@@ -2,7 +2,7 @@
 
 Tu as raison : **c’est probablement l’une des meilleures divergences possibles autour de la Commune**. Le calendrier historique semble presque préparé pour elle.
 
-La Commune débute le **18 mars 1871**. Napoléon III, prisonnier à Wilhelmshöhe depuis Sedan, est libéré par les Allemands le **19 mars** et part dès le lendemain rejoindre Eugénie en Angleterre. Autrement dit, Bismarck remet réellement l’ancien empereur en circulation au moment précis où la France entre dans une nouvelle guerre civile. ([napoleon.org](https://www.napoleon.org/en/history-of-the-two-empires/articles/camden-place-chislehurst-uk-the-last-home-of-napoleon-iii/?utm_source=chatgpt.com))
+La Commune débute le **18 mars 1871**. Napoléon III, prisonnier à Wilhelmshöhe depuis Sedan, est libéré par les Allemands le **20 mars** et rejoint Eugénie en Angleterre le même jour. Autrement dit, Bismarck remet réellement l’ancien empereur en circulation au moment précis où la France entre dans une nouvelle guerre civile. ([Fondation Napoléon](https://www.napoleon.org/en/history-of-the-two-empires/articles/camden-place-chislehurst-uk-the-last-home-of-napoleon-iii/))
 
 ## 11. Napoléon III, l’empereur des Prussiens
 

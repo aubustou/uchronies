@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parent
 SOURCE_DIR = ROOT / "scenarios_par_classe"
 DEFAULT_OUTPUT = ROOT / "site_uchronies"
 SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
+SOURCES_FILENAME = "sources.md"
 MOTIF_SCENARIO_VARIE = re.compile(r"scenario-(\d+)\.md$")
 
 
@@ -37,6 +38,7 @@ class Uchronie:
     resume: str
     premisse_complete: str | None
     scenarios: list[ScenarioDeveloppe]
+    sources: str | None
 
 
 def trouve_scenarios(dossier: Path) -> list[ScenarioDeveloppe]:
@@ -104,6 +106,9 @@ def charge_uchronies() -> list[Uchronie]:
                 resume=metadata["resume"],
                 premisse_complete=metadata.get("premisse_complete"),
                 scenarios=trouve_scenarios(fiche_path.parent),
+                sources=(fiche_path.parent / SOURCES_FILENAME).read_text(encoding="utf-8")
+                if (fiche_path.parent / SOURCES_FILENAME).is_file()
+                else None,
             )
         )
     return resultat
@@ -117,6 +122,18 @@ def charge_classes() -> list[str]:
         re.sub(r"^\d+\s*-\s*", "", dossier.name)
         for dossier in sorted(dossier for dossier in SOURCE_DIR.iterdir() if dossier.is_dir())
     ]
+
+
+def markdown_en_ligne_vers_html(texte: str) -> str:
+    """Rend les éléments Markdown utilisables au sein d'une ligne."""
+    contenu = html.escape(texte)
+    contenu = re.sub(
+        r"\[([^\]]+)\]\((https?://[^\s)]+)\)",
+        r'<a href="\2" rel="noopener noreferrer" target="_blank">\1</a>',
+        contenu,
+    )
+    contenu = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", contenu)
+    return re.sub(r"\*(.+?)\*", r"<em>\1</em>", contenu)
 
 
 def markdown_vers_html(markdown: str) -> str:
@@ -140,9 +157,7 @@ def markdown_vers_html(markdown: str) -> str:
                 sortie.append("</ul>")
                 dans_liste = False
             continue
-        contenu = html.escape(ligne.strip())
-        contenu = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", contenu)
-        contenu = re.sub(r"\*(.+?)\*", r"<em>\1</em>", contenu)
+        contenu = markdown_en_ligne_vers_html(ligne.strip())
         if ligne.startswith("### "):
             sortie.append(f"<h3>{contenu[4:]}</h3>")
         elif ligne.startswith("## "):
@@ -155,7 +170,7 @@ def markdown_vers_html(markdown: str) -> str:
                 dans_liste = True
             sortie.append(f"<li>{contenu[2:]}</li>")
         elif ligne.startswith("> "):
-            sortie.append(f"<blockquote>{html.escape(ligne.strip()[2:])}</blockquote>")
+            sortie.append(f"<blockquote>{markdown_en_ligne_vers_html(ligne.strip()[2:])}</blockquote>")
         elif ligne.startswith("---"):
             sortie.append("<hr>")
         else:
@@ -303,12 +318,17 @@ def genere(sortie: Path) -> None:
         premisse_attr = html.escape(premisse, quote=True)
         classe_attr = html.escape(uchronie.classe, quote=True)
         premisse_html = markdown_vers_html(premisse)
+        sources_html = (
+            f"<section class=\"sources\"><h2>Sources et bibliographie</h2>{markdown_vers_html(uchronie.sources)}</section>"
+            if uchronie.sources
+            else ""
+        )
         fiche = f"""<article class=\"fiche\"><p class=\"numero\">Scénario {uchronie.identifiant} · {html.escape(uchronie.classe)}</p>
 <h1>{html.escape(uchronie.titre)}</h1><p class=\"resume\">{html.escape(uchronie.resume)}</p>
 <section class=\"premisse\"><h2>Prémisse complète</h2>{premisse_html}</section>
 <p class=\"etat\">{etat}</p><button class=\"action generer-prompt\" type=\"button\" data-titre=\"{titre_attr}\" data-premisse=\"{premisse_attr}\" data-classe=\"{classe_attr}\">Générer le prompt</button>
 <section class=\"prompt-genere\" hidden aria-live=\"polite\"><h2>Prompt de génération</h2><textarea class=\"prompt-texte\" readonly aria-label=\"Prompt de génération\"></textarea><button class=\"action copier-prompt\" type=\"button\">Copier le prompt</button></section>
-<section class=\"scenario\"><h2>Scénario</h2>{scenario_html}</section></article>"""
+<section class=\"scenario\"><h2>Scénario</h2>{scenario_html}</section>{sources_html}</article>"""
         (pages / f"{uchronie.slug}.html").write_text(page_html(uchronie.titre, fiche, "../"), encoding="utf-8")
 
     sections = []

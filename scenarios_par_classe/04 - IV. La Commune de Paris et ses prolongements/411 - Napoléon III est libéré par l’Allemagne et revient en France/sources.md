@@ -1,0 +1,1 @@
+- Angela Hatton, « [Camden Place, (Chislehurst, UK) the last home of Napoleon III](https://www.napoleon.org/en/history-of-the-two-empires/articles/camden-place-chislehurst-uk-the-last-home-of-napoleon-iii/) », Fondation Napoléon, consulté le 31 juillet 2026.
