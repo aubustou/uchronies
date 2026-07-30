@@ -90,6 +90,16 @@ def charge_uchronies() -> list[Uchronie]:
     return resultat
 
 
+def charge_classes() -> list[str]:
+    """Retourne les classes dans l'ordre de leurs dossiers, y compris les vides."""
+    if not SOURCE_DIR.is_dir():
+        raise FileNotFoundError(f"Dossier introuvable : {SOURCE_DIR}")
+    return [
+        re.sub(r"^\d+\s*-\s*", "", dossier.name)
+        for dossier in sorted(dossier for dossier in SOURCE_DIR.iterdir() if dossier.is_dir())
+    ]
+
+
 def markdown_vers_html(markdown: str) -> str:
     """Rendu volontairement léger pour les scénarios Markdown usuels."""
     sortie: list[str] = []
@@ -166,7 +176,11 @@ function appliqueFiltres() {
     const correspond=normaliseRecherche(carte.textContent).includes(q);
     carte.hidden=!correspond;
   });
-  document.querySelectorAll('.classe').forEach(classe=>classe.hidden=!classe.querySelector('.carte:not([hidden])'));
+  document.querySelectorAll('.classe').forEach(classe=>{
+    const contientCarteVisible=classe.querySelector('.carte:not([hidden])');
+    const estVide=classe.querySelector('.classe-vide');
+    classe.hidden=!contientCarteVisible && (!estVide || Boolean(q));
+  });
 }
 if(input) ['input','search','keyup'].forEach(evenement=>input.addEventListener(evenement,appliqueFiltres));
 
@@ -192,8 +206,9 @@ document.querySelectorAll('.copier-prompt').forEach(bouton=>bouton.addEventListe
 
 def genere(sortie: Path) -> None:
     uchronies = charge_uchronies()
-    if not uchronies:
-        raise RuntimeError("Aucune fiche.yaml n'a été trouvée.")
+    classes = charge_classes()
+    if not classes:
+        raise RuntimeError("Aucune classe n'a été trouvée.")
     sortie.mkdir(parents=True, exist_ok=True)
     ecrit_ressources(sortie)
     pages = sortie / "scenarios"
@@ -219,13 +234,15 @@ def genere(sortie: Path) -> None:
         (pages / f"{uchronie.slug}.html").write_text(page_html(uchronie.titre, fiche, "../"), encoding="utf-8")
 
     sections = []
-    for classe, elements in par_classe.items():
+    for classe in classes:
+        elements = par_classe.get(classe, [])
         cartes = []
         for uchronie in elements:
             etat = "Scénario disponible" if uchronie.scenario else "À générer"
             cartes.append(f"""<a class=\"carte\" href=\"scenarios/{uchronie.slug}.html\" data-disponible=\"{str(uchronie.scenario is not None).lower()}\"><span class=\"numero\">{uchronie.identifiant}</span>
 <h3>{html.escape(uchronie.titre)}</h3><p>{html.escape(uchronie.resume)}</p><span class=\"etat\">{etat}</span></a>""")
-        sections.append(f"<section class=\"classe\"><h2>{html.escape(classe)}</h2><div class=\"grille\">{''.join(cartes)}</div></section>")
+        contenu = ''.join(cartes) or "<p class=\"classe-vide\">Aucune uchronie n’est encore classée dans cette catégorie.</p>"
+        sections.append(f"<section class=\"classe\"><h2>{html.escape(classe)}</h2><div class=\"grille\">{contenu}</div></section>")
     disponibles = sum(u.scenario is not None for u in uchronies)
     accueil = f"""<h1>Atlas des uchronies françaises</h1><p class=\"intro\">{len(uchronies)} divergences historiques classées. {disponibles} scénario(s) développé(s) sont actuellement disponibles.</p>
 <input class=\"filtre-input\" id=\"filtre-disponibles\" type=\"checkbox\"><div class=\"outils\"><input id=\"recherche\" type=\"search\" aria-label=\"Rechercher un scénario\" placeholder=\"Rechercher : Minitel, Commune, nucléaire…\"><label for=\"filtre-disponibles\" class=\"filtre\">Scénarios disponibles</label></div>{''.join(sections)}"""
