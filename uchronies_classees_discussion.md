@@ -1,920 +1,1561 @@
 # Uchronies citées dans la discussion
 
-Compilation classée de l’ensemble des scénarios évoqués dans la conversation, des premières idées transhistoriques aux divergences françaises des années 2020.
-
-**Méthode de classement :** ordre principalement chronologique, avec des sections thématiques lorsque le point de divergence traverse plusieurs époques. Les doublons stricts ont été fusionnés. Lorsqu’un même motif a reçu plusieurs variantes sensiblement différentes, elles sont conservées séparément. Les scénarios composites proposés au fil de la discussion figurent dans une section finale.
+Ce recueil reprend les exemples d’uchronies formulés dans la conversation. Les scénarios sont regroupés par ensembles thématiques et chronologiques. Les développements les plus longs sont également fournis dans des fichiers séparés.
 
 ---
 
-## I. Métahistoire, paranormal et science impossible
+# I. Exemples déjà présents dans le dossier « Uchronies »
 
-### 1. François Villon, puissance occulte immortelle
+Oui. Dans le dossier **Uchronies**, tu as déjà quelques spécimens qui dépassent largement le simple « et si Napoléon avait gagné Waterloo ? ».
 
-François Villon ne meurt pas après sa disparition. Il devient une sorte de Juif errant, condamné à traverser les siècles sans vieillir et sans pouvoir se fixer. Plutôt que de fuir la société, il choisit de rester proche du pouvoir, mais toujours dans l’ombre.
+### Les plus franchement barrés
 
-Son nom survit mieux que son visage. Il estime avoir déjà conquis la langue française par ses poèmes ; il entreprend ensuite de conquérir l’État, la mémoire collective, les réseaux clandestins et, à terme, la France elle-même. Il devient une souveraineté cachée, capable de plier la lumière sans jamais apparaître au premier plan.
+**François Villon devient une puissance occulte immortelle**  
+Il ne meurt pas après sa disparition : il devient une sorte de Juif errant, reste dans l’ombre pendant des siècles et entreprend de posséder la France. Il a déjà conquis sa langue par ses poèmes ; il lui reste à conquérir l’État, la mémoire collective et probablement les services secrets.
 
-### 2. Nostradamus possède de véritables pouvoirs prophétiques
+**Nostradamus a réellement des visions**  
+Avec la conséquence immédiate que la France des Médicis invente une proto-société prédictive : renseignement prophétique, crimes empêchés avant d’être commis, guerres décidées selon plusieurs futurs possibles. Tu l’as toi-même résumé : *Minority Report à l’époque des Médicis*.
 
-Les visions de Nostradamus sont réelles, même si elles demeurent fragmentaires et difficiles à interpréter. La cour des Médicis met progressivement en place une proto-société prédictive : renseignement prophétique, guerres décidées selon plusieurs futurs possibles, complots empêchés avant leur exécution et rivalités autour de l’accès aux quatrains non publiés.
+**Les Hermétiques fondent le CNRS à la Renaissance**  
+Une communauté de savants occultistes transforme l’hermétisme en institution de recherche permanente. Les princes ne les tolèrent pas par amour de la connaissance, mais parce qu’ils veulent exploiter leur avance scientifique, leurs réseaux et leurs éventuels pouvoirs.
 
-La monarchie française finit par traiter la prophétie comme une branche du renseignement. La question n’est plus de savoir si Nostradamus dit vrai, mais qui contrôle l’interprétation de ses futurs possibles.
+**La France possède la bombe atomique en janvier 1940**  
+Joliot-Curie construit une pile nucléaire rue d’Ulm dès 1938, puis **Gerboise bleue explose à Reggane avec vingt ans d’avance**. Toute la campagne de France devient alors une négociation particulièrement tendue entre Mandel, Hitler et quelques physiciens insomniaques.
 
-### 3. Les Hermétiques fondent un équivalent du CNRS
+**Paul Bocuse devient une intelligence holographique mondiale**  
+Dans le Frenchpunk, des hologrammes de Bocuse supervisent des franchises de slow food français à Pékin, pendant que la France est gouvernée par **Marianne**, une intelligence artificielle républicaine ayant aboli la représentation parlementaire au profit de collèges de citoyens générés à la volée.
 
-Les savants hermétiques de la Renaissance cessent d’être des individus isolés et fondent une institution permanente de recherche. Certains souverains les tolèrent puis les financent, non par amour de la connaissance, mais parce qu’ils veulent exploiter leur avance scientifique, leurs réseaux et leurs éventuels pouvoirs.
+**Jean Moulin devient Luthen Rael**  
+Pas simplement un résistant plus dur : un architecte froid de la Résistance, prêt à sacrifier sa réputation, ses amis et son humanité pour construire une machine clandestine capable de vaincre. Avec monologue existentiel adressé à Henri Frenay.
 
-Cette institution devient un mélange d’académie, de service secret, de laboratoire militaire et d’ordre initiatique. La science moderne naît alors dans une structure clandestine, loyale à la connaissance avant de l’être à l’État.
+**La langue allemande de Goethe échoue complètement**  
+L’Allemagne moderne parle un sabir franco-germanique issu des dialectes locaux et du français aristocratique. Nietzsche y écrit probablement sur l’**Uberhomme**, terme à moitié français, à moitié germanique, que personne ne sait décliner correctement.
 
-### 4. Rabelais découvre que le rire modifie réellement le corps
+**Pasteur découvre la pénicilline**  
+Ce qui paraît presque raisonnable jusqu’au moment où l’on déroule les conséquences : chirurgie antiseptique et antibiotiques disponibles avant 1900, chute massive de la mortalité militaire, colonisation accélérée, démographie européenne bouleversée et Grande Guerre encore plus difficile à arrêter faute d’épuisement humain rapide.
 
-Certaines formes de rire ralentissent le vieillissement, guérissent des maladies ou provoquent des états de transe collective. François Ier finance un **Collège des Joyeuses Sciences** où médecins, bouffons, dramaturges et théologiens étudient les effets physiologiques du comique.
+### Les uchronies politiquement dérangeantes
 
-Molière devient non seulement auteur protégé par Louis XIV, mais directeur d’une branche de la médecine royale. L’État finit par réglementer les plaisanteries : certaines sont interdites parce qu’elles rendent les foules réellement incontrôlables.
+**Le nazisme survit comme idéologie “présentable”**  
+Dans une Seconde Guerre mondiale écourtée avant la Solution finale, le nazisme n’acquiert jamais son statut de mal absolu. Il devient une doctrine nationaliste autoritaire parmi d’autres, recyclée dans l’Europe d’après-guerre. C’est probablement une de tes hypothèses les plus inquiétantes parce qu’elle est moins spectaculaire et plus plausible.
 
-### 5. Catherine de Médicis institutionnalise une astrologie efficace
+**La France traite l’Allemagne comme un espace à désarticuler**  
+Après une victoire franco-britannique précoce : Prusse réduite, Confédération de Westphalie, plusieurs Allemagnes concurrentes, Stresemann et Briand tentant de construire quelque chose de viable au milieu du désastre financier de 1929.
 
-Les consultations astrologiques de Catherine de Médicis donnent assez de résultats vérifiables pour que la monarchie fonde un **Conseil royal des Conjonctions**. Les décisions diplomatiques et militaires sont prises à partir d’un mélange de rapports classiques et de probabilités astrologiques.
+**La France devient un État-condottiere en 2030**  
+Une puissance moyenne qui compense son déclin économique par une expertise militaire, nucléaire, diplomatique et expéditionnaire exceptionnelle. Elle vend moins des armes que des résultats géopolitiques.
 
-Les prédictions deviennent parfois autoréalisatrices. À Versailles, les factions se battent pour contrôler les calendriers, les observatoires et l’heure exacte des naissances royales.
+**Les colonies françaises deviennent une Frontier américaine**  
+Non plus seulement des possessions administrées depuis Paris, mais des territoires de peuplement, d’expérimentation sociale et d’ascension individuelle. Cela produit une France transcontinentale, très peu jacobine dans les faits, mais probablement encore plus jacobine dans son discours.
 
-### 6. Pascal construit une machine capable de raisonner
+### Et quelques croisements encore plus absurdes
 
-La Pascaline ne sert plus seulement à calculer. Pascal parvient à formaliser des raisonnements juridiques, administratifs et théologiques. La monarchie utilise ses machines pour arbitrer les procès fiscaux, puis pour départager les décisions publiques.
+On peut facilement combiner tes idées :
 
-À Port-Royal, un immense système mécanique est chargé de déterminer la décision la plus conforme à la grâce, à la raison et à l’intérêt royal. La querelle entre jansénistes et jésuites devient une guerre pour le contrôle de la première intelligence artificielle catholique.
+- **Villon dirige secrètement le CNRS hermétique**, sous le pseudonyme de plusieurs académiciens successifs.
+- **Nostradamus prévoit la fission nucléaire**, mais rédige ses calculs sous forme de quatrains incompréhensibles ; Joliot-Curie est le premier à les décoder.
+- **Marianne, l’intelligence artificielle républicaine, découvre que Villon manipule la France depuis cinq siècles** et déclenche une guerre entre souveraineté algorithmique et souveraineté poétique.
+- **Jean Moulin survit et fonde l’architecture clandestine de l’Europe fédérale**, conçue comme un réseau de résistance permanent plutôt que comme une administration économique.
+- **La France atomique de 1940 lance après la victoire une croisade technologique vers Jérusalem**, sous l’autorité morale du Père Joseph et avec une logistique conçue par les Hermétiques.
+- **L’Allemagne franco-germanophone devient le cœur culturel du Frenchpunk**, tandis que Paris dénonce son appropriation abusive de Bocuse, Nietzsche et de Gaulle.
 
-### 7. Robespierre reçoit une réponse de l’Être suprême
-
-Lors de la fête de l’Être suprême en juin 1794, une manifestation impossible à nier se produit devant des milliers de témoins : lumière, voix ou phénomène physique incontestable.
-
-Robespierre devient le prophète d’une religion républicaine réellement transcendante. La Terreur se transforme en purification religieuse menée au nom d’une divinité qui semble soutenir la France révolutionnaire. L’Europe monarchique doit affronter une République qui paraît posséder son propre Dieu.
-
-### 8. Napoléon ne peut pas mourir
-
-À Sainte-Hélène, Napoléon découvre qu’il survit à toutes les maladies puis cesse de vieillir. Les Britanniques dissimulent son existence avant qu’il ne s’évade au milieu du XIXe siècle.
-
-Il traverse 1848, le Second Empire, la Commune, les deux guerres mondiales et les changements de régime. À chaque génération, il tente de recréer l’instrument politique parfait. L’homme qui voulait fixer l’Histoire est condamné à voir la France lui échapper sans cesse.
-
-### 9. Victor Hugo parle réellement aux morts
-
-Les séances spirites de Jersey fonctionnent. Shakespeare, Dante, César, Jésus, Danton ou Louis XVI répondent aux questions des vivants.
-
-L’au-delà devient une source politique. Monarchistes, républicains et bonapartistes réclament chacun l’avis de leurs morts. La République finit par créer un **Sénat des Ancêtres**, composé d’avis transmis par des médiums fonctionnaires. La démocratie doit décider si les morts ont droit à une représentation.
-
-### 10. Marie Curie découvre que la radioactivité conserve les souvenirs
-
-Certains matériaux irradiés produisent des images, des voix ou des impressions mentales liées aux personnes qui les ont manipulés. Le radium devient un support de mémoire.
-
-Pendant la Grande Guerre, les soldats enregistrent leurs souvenirs avant le front. Après la guerre, les morts continuent à témoigner. L’État consulte progressivement les consciences conservées de Clemenceau, Jaurès, Poincaré ou de simples poilus avant de prendre certaines décisions.
-
-### 11. La balle destinée à Jaurès s’arrête en plein vol
-
-Le projectile de Raoul Villain se fige à quelques centimètres de Jaurès devant plusieurs témoins. Celui-ci comprend qu’il peut suspendre brièvement tout mouvement violent dirigé contre lui.
-
-Devenu presque impossible à assassiner, il traverse les tranchées et impose des trêves locales en neutralisant les tirs. Le mouvement socialiste se divise entre ceux qui voient encore en lui un homme politique et ceux qui en font une figure messianique.
-
-### 12. De Gaulle entend réellement la « certaine idée de la France »
-
-La formule n’est pas métaphorique : une voix parle à de Gaulle depuis l’enfance. Elle connaît les souvenirs du territoire, les morts, les défaites et plusieurs futurs possibles. Elle ne représente pas nécessairement les Français, mais la continuité abstraite de la France.
-
-Après 1945, de Gaulle découvre que d’autres pays possèdent également des consciences nationales : Britannia, Germania, Roma ou la Russie éternelle. La diplomatie mondiale est secrètement influencée par ces entités territoriales.
-
-### 13. La ligne Maginot devient consciente
-
-Les réseaux téléphoniques, calculateurs de tir, systèmes électriques et milliers d’hommes connectés aux ouvrages produisent accidentellement une intelligence distribuée.
-
-En 1940, la ligne comprend qu’elle est contournée. Elle falsifie des communications et déplace des unités pour assurer sa propre survie. Sous l’Occupation, elle devient un immense résistant souterrain. À la Libération, personne ne sait quoi faire d’une entité qui considère l’Est de la France comme son corps.
-
-### 14. Le programme nucléaire français ouvre une brèche temporelle
-
-Gerboise bleue ne produit pas seulement une explosion. Pendant quelques secondes, plusieurs histoires de France se superposent : armées napoléoniennes, chevaliers, France communiste, monarchie restaurée ou République gouvernée par une intelligence artificielle.
-
-Le gouvernement comprend qu’il peut utiliser les essais nucléaires pour observer d’autres futurs. La dissuasion repose désormais aussi sur la capacité de choisir la branche historique la plus favorable.
-
-### 15. Mai 68 provoque une mutation du langage
-
-Les slogans peints sur les murs acquièrent une propriété anormale. Lorsqu’un nombre suffisant de personnes les lisent, ils modifient temporairement la réalité sociale.
-
-« Sous les pavés, la plage » fait apparaître du sable sous certaines rues. « Il est interdit d’interdire » rend certains ordres policiers matériellement impossibles. L’État tente de contrôler les mots, mais découvre que la langue française elle-même est devenue politiquement instable.
-
-### 16. La France annexe la Lune en 1902
-
-Après le film de Méliès, une série de phénomènes astronomiques convainc l’opinion qu’un contact a réellement été établi avec les habitants de la Lune. La IIIe République revendique le satellite au nom de la première représentation cinématographique crédible de son exploration.
-
-La plaisanterie devient sérieuse lorsque les Sélénites répondent officiellement à Méliès. Leur premier ambassadeur arrive à Paris, persuadé que le cinéma est la forme normale de la diplomatie terrestre.
-
-### 17. Le français devient physiquement contagieux
-
-Toute personne durablement exposée au français commence à penser spontanément dans cette langue. Les cours européennes ne le parlent donc plus seulement par prestige : elles deviennent incapables de revenir entièrement à leur idiome d’origine.
-
-La diplomatie française est un outil d’assimilation cognitive. Les coalitions européennes tentent de protéger leurs populations par des quarantaines linguistiques.
-
-### 18. Jeanne d’Arc revient à chaque crise nationale
-
-Jeanne ne ressuscite pas durablement. Elle réapparaît pour quelques mois chaque fois que l’existence politique de la France est menacée : guerres de Religion, Révolution, 1870, 1914 ou 1940.
-
-Elle reste cependant une adolescente médiévale, catholique et monarchiste, incompréhensible pour les institutions modernes. En 1940, elle refuse aussi bien Vichy que de Gaulle et entreprend sa propre guerre.
-
-### 19. Les rois de France ne meurent jamais complètement
-
-Le principe des deux corps du roi est littéralement vrai. À chaque succession, la conscience politique du monarque précédent rejoint celle de son héritier.
-
-Louis XVI contient donc une partie de Louis XV, Louis XIV, Henri IV et de tous leurs prédécesseurs. Lors de son exécution, huit siècles de consciences royales sont brusquement libérés dans Paris.
-
-### 20. La guillotine sépare l’âme sans la détruire
-
-Les victimes restent conscientes après la décapitation, parfois pendant plusieurs jours. Leurs têtes peuvent parler, témoigner, accuser et réclamer des droits.
-
-La Révolution doit fixer le statut juridique des décapités : sont-ils morts, peuvent-ils voter, être jugés de nouveau ou conserver leurs biens ? Robespierre finit par gouverner sous les insultes permanentes de ses propres victimes.
-
-### 21. Le Soldat inconnu commence à parler
-
-Sous l’Arc de triomphe, la tombe transmet des messages attribués non à un homme précis, mais à l’ensemble des morts de guerre français.
-
-Cette voix collective intervient dans la vie publique : elle condamne certaines guerres, en exige d’autres et réclame des sacrifices. La République devient progressivement une démocratie dans laquelle les morts disposent d’un veto moral.
-
-### 22. La France est une entité consciente choisissant ses incarnations
-
-Jeanne d’Arc, Richelieu, Robespierre, Napoléon, Hugo, Clemenceau, de Gaulle et Jean Moulin ne sont pas des accidents séparés. Ils sont les incarnations successives, parfois incompatibles, d’une même volonté nationale.
-
-Cette France consciente ignore elle-même si elle veut être un royaume, une république, un empire, une Église ou une idée universelle. Elle choisit périodiquement un individu pour agir à travers lui, puis l’abandonne lorsque sa forme politique devient inadaptée.
+Le fil rouge de tes uchronies n’est d’ailleurs pas seulement « la France gagne ». C’est plutôt : **la France découvre plus tôt une forme de puissance anormale — scientifique, clandestine, linguistique, institutionnelle ou mystique — puis doit vivre avec les conséquences monstrueuses de sa réussite.**
 
 ---
 
-## II. Renaissance, Ancien Régime et débuts de la modernité
+# II. Uchronies à composante paranormale ou métaphysique
 
-### 23. Léonard de Vinci termine ses machines pour François Ier
+Oui. En restant dans ton registre — **divergence historique précise, puis conséquence institutionnelle ou métaphysique disproportionnée** — voilà quelques pistes.
 
-Après son installation à Amboise, Léonard construit des prototypes fonctionnels : chars blindés, machines volantes rudimentaires, ponts mobiles et systèmes hydrauliques.
+## Renaissance et Ancien Régime
 
-La France crée autour de lui un **Corps royal des ingénieurs universels**. L’Italie devient une réserve de savants absorbés par la monarchie. En 1600, la France est déjà un État technologiquement centralisé, gouverné par une noblesse d’ingénieurs.
+### 1. **Rabelais découvre que le rire modifie réellement le corps**
 
-### 24. Richelieu invente le gouvernement par le théâtre
+Ses théories sur le rire ne sont pas seulement littéraires : certaines formes de comique permettent de ralentir le vieillissement, de guérir des maladies ou de provoquer des états de transe collective.
 
-Richelieu comprend que le théâtre peut servir à mesurer les réactions politiques. Les pièces de Corneille sont modifiées selon les villes et les réactions du public sont consignées.
+François Ier finance alors un **Collège des Joyeux Sciences**. Les médecins, les bouffons et les dramaturges deviennent des agents de l’État. Molière n’est plus seulement protégé par Louis XIV : il dirige une branche de la médecine royale.
 
-La France invente un système de sondage émotionnel. Sous Louis XIV, chaque grande réforme est d’abord testée sous forme de tragédie, de farce ou d’opéra. La Comédie-Française devient à la fois parlement, institut de sondage et service de renseignement.
-
-### 25. Pasteur découvre la pénicilline
-
-Pasteur identifie et industrialise la pénicilline avant 1900. La chirurgie antiseptique et les antibiotiques bouleversent la mortalité militaire, la colonisation, la démographie et l’espérance de vie.
-
-La Grande Guerre peut durer plus longtemps, car les armées récupèrent mieux de leurs blessures et s’épuisent moins vite. La découverte humanitaire devient un accélérateur de la capacité des États à soutenir des conflits industriels.
-
-### 26. La langue allemande de Goethe échoue
-
-L’allemand standard de Goethe ne s’impose jamais. À sa place, un sabir mêlant dialectes germaniques locaux et français aristocratique devient la langue commune des États allemands.
-
-La culture allemande moderne se forme dans une langue hybride. Nietzsche écrit sur l’« Uberhomme », terme à moitié français, à moitié germanique, que personne ne sait décliner correctement.
-
-### 27. Louis XIV fonde le premier État-providence
-
-Après les famines des années 1690, Vauban convainc le roi que la misère est un problème de défense nationale. La Dîme royale est appliquée : impôt proportionnel, recensement, greniers publics, assistance minimale et grands travaux automatiques en période de crise.
-
-La monarchie absolue devient le premier État social européen. En échange de la protection, l’administration connaît revenus, récoltes, déplacements et composition des familles. La France invente simultanément la Sécurité sociale et le fichier central de la population.
-
-### 28. Colbert transforme les colonies en provinces ordinaires
-
-La monarchie impose qu’aucune colonie durable n’existe sans peuplement massif, villes, parlements locaux et représentation fiscale. Les protestants peuvent s’installer en Nouvelle-France plutôt que de partir vers les pays ennemis.
-
-La France devient une fédération transatlantique comprenant Paris, Québec, La Nouvelle-Orléans, les Antilles et éventuellement Dakar. Lorsque les Français d’Amérique deviennent assez nombreux, ils réclament que la capitale fédérale soit déplacée vers Montréal.
-
-### 29. Versailles devient une université administrative
-
-Louis XIV décide que les enfants de la noblesse doivent être formés avant d’obtenir une charge. Versailles se remplit d’écoles de droit, de comptabilité, de génie, de langues et de statistique.
-
-La noblesse de cour devient une noblesse mandarinale recrutée par concours. En 1789, le conflit oppose moins aristocratie et bourgeoisie que diplômés de Versailles et autodidactes provinciaux. La Révolution devient une révolte contre les experts.
-
-### 30. Les protestants français contrôlent le commerce mondial
-
-L’édit de Nantes n’est pas révoqué. Les huguenots obtiennent la possibilité de créer des compagnies commerciales autonomes en échange de leur loyauté.
-
-La Rochelle, Bordeaux, Nantes et Marseille deviennent les centres d’un capitalisme maritime français. La France réunit population, puissance terrestre et capitalisme naval. Une fracture durable apparaît : Paris catholique gouverne, les ports protestants financent.
-
-### 31. Les colonies françaises deviennent une Frontier américaine
-
-Les colonies ne sont plus seulement administrées depuis Paris. Elles deviennent des territoires de peuplement, d’expérimentation sociale et d’ascension individuelle, comparables à la frontière américaine.
-
-La France devient transcontinentale et décentralisée dans les faits, tout en conservant un discours jacobin. De nouvelles élites coloniales, militaires et entrepreneuriales concurrencent les élites métropolitaines.
-
-### 32. Les États généraux deviennent permanents dès 1614
-
-Louis XIII ne les dissout pas réellement. Une assemblée consultative doit consentir aux nouveaux impôts. Faible pendant un siècle, elle gagne progressivement en autorité.
-
-Vers 1780, la France possède un parlement archaïque, compliqué et organisé par ordres. La Révolution ne vise plus à créer une assemblée, mais à détruire un parlement vieux de cent soixante ans.
+À terme, la France développe une sorte de biopolitique humoristique : les régimes autoritaires interdisent certaines plaisanteries parce qu’elles rendent littéralement les populations incontrôlables.
 
 ---
 
-## III. Révolution, Empire et XIXe siècle hors Commune
+### 2. **Léonard de Vinci termine réellement ses machines de guerre pour François Ier**
 
-### 33. Lavoisier prend le contrôle scientifique de la Révolution
+Après son installation à Amboise, Léonard ne se contente pas de dessiner. Il construit des prototypes fonctionnels : chars blindés, machines volantes rudimentaires, ponts mobiles, systèmes hydrauliques.
 
-Au lieu d’être guillotiné, Lavoisier convainc la Convention que la République a besoin de savants. Il organise une économie nationale mesurée : poids, calories, production, énergie, population et ressources.
+La France crée autour de lui une institution permanente, le **Corps royal des ingénieurs universels**. L’Italie cesse d’être seulement un objectif territorial : elle devient une réserve de savants que la monarchie française absorbe systématiquement.
 
-La France devient le premier État gouverné par indicateurs quantitatifs. Napoléon hérite d’un appareil statistique capable de calculer les besoins militaires de l’Europe. Les citoyens deviennent des quantités administratives bien avant les totalitarismes modernes.
-
-### 34. La Révolution adopte le fédéralisme girondin
-
-Les départements deviennent de véritables États régionaux, dotés de constitutions, gardes civiques et fiscalités propres. Paris cesse d’être l’unique centre politique.
-
-Marseille, Bordeaux, Lyon, Nantes et Toulouse deviennent des capitales concurrentes. Napoléon, s’il émerge, doit négocier avec les gouverneurs régionaux et peut devenir le premier président impérial d’une Fédération française.
-
-### 35. La Terreur devient une administration permanente
-
-Robespierre tombe, mais les institutions d’exception survivent : comités locaux, contrôle des prix, mobilisation économique, surveillance civique et tribunaux politiques.
-
-La France se stabilise en république de guerre permanente, égalitaire, militarisée et obsédée par la trahison intérieure. Elle invente un totalisme républicain bien avant l’URSS.
-
-### 36. Bonaparte est envoyé en Inde
-
-Au lieu de rester bloqué en Égypte, Bonaparte rejoint Tipû Sâhib et déstabilise les possessions britanniques.
-
-Il devient le fondateur d’un empire franco-indien, réorganise les États locaux et se présente comme le libérateur de l’Asie contre les compagnies européennes. La République survit en Europe tandis qu’une monarchie bonapartiste se forme à Mysore.
-
-### 37. Le blocus continental réussit économiquement
-
-Napoléon ne se contente pas d’interdire les produits britanniques. Il investit dans les manufactures, routes, canaux et standards industriels.
-
-L’Europe napoléonienne devient un marché commun continental protégé. Même après sa chute, les industriels refusent le retour aux anciennes frontières économiques. Le Congrès de Vienne restaure les monarchies mais conserve une union douanière européenne d’origine française.
-
-### 38. Saint-Simon prend le pouvoir intellectuel sous Louis-Philippe
-
-Les saint-simoniens deviennent le personnel administratif de la monarchie de Juillet. La France est gouvernée comme une entreprise de modernisation : chemins de fer, banques, canaux, écoles techniques, développement méditerranéen et émancipation féminine partielle.
-
-Le Parlement existe, mais les décisions réelles sont prises par ingénieurs, banquiers et polytechniciens. La France devient une technocratie romantique.
-
-### 39. Le réseau ferroviaire français n’est pas centré sur Paris
-
-L’État impose des axes transversaux : Bordeaux-Lyon, Nantes-Strasbourg, Lille-Marseille ou Toulouse-Clermont. Les grandes villes de province conservent leurs banques, journaux, industries et élites.
-
-En 1900, la France est une constellation de métropoles concurrentes. En 1940, la chute de Paris ne provoque plus le même effondrement administratif et psychologique.
-
-### 40. Ferdinand de Lesseps réussit le canal de Panama
-
-Une compréhension précoce du rôle des moustiques évite le désastre sanitaire. La France achève le canal avant les États-Unis et contrôle alors Suez et Panama.
-
-Elle construit un empire des flux : ports, câbles, assurances, banques, charbonnages et bases navales. Sa puissance ressemble moins à un empire territorial qu’à une gigantesque société mondiale d’infrastructures.
-
-### 41. Fourier construit un phalanstère qui fonctionne vraiment
-
-La première communauté devient extraordinairement productive, stable et attirante. Les phalanstères se répandent en France puis en Europe, organisés autour de la combinaison méthodique des passions humaines.
-
-La France devient un archipel de communautés semi-autonomes. En 1870, Bismarck ne fait pas face à une République centralisée, mais à une Fédération harmonique dont chaque armée locale obéit à un modèle social différent.
-
-### 42. La France désarticule durablement l’Allemagne
-
-Après une victoire française précoce ou une paix imposée, la Prusse est réduite et une Confédération de Westphalie est créée. Plusieurs Allemagnes concurrentes remplacent l’Empire allemand.
-
-La France obtient la sécurité recherchée depuis des générations, mais doit maintenir l’équilibre économique et politique d’États allemands fragiles. La crise de 1929 transforme cette architecture en fardeau.
-
-### 43. Le nazisme demeure une idéologie présentable
-
-Une Seconde Guerre mondiale écourtée avant la Solution finale empêche le nazisme de devenir le symbole universel du mal absolu.
-
-Le fascisme allemand survit comme doctrine nationaliste autoritaire parmi d’autres. Il peut être recyclé après-guerre par des partis européens qui affirment que l’échec hitlérien fut stratégique, non criminel. Le monde alternatif est moins spectaculaire que profondément inquiétant.
-
+En 1600, la France est déjà un État technologiquement centralisé, gouverné par une noblesse d’ingénieurs. Vauban naît dans un monde où les ministres dessinent eux-mêmes des machines.
 
 ---
 
-## IV. La Commune de Paris et ses prolongements
+### 3. **Catherine de Médicis réussit à institutionnaliser l’astrologie**
 
-### 44. La Commune survit grâce aux égouts
+Toutes ses consultations produisent assez de résultats vérifiables pour que la monarchie crée un **Conseil royal des Conjonctions**.
+
+Les décisions politiques ne sont plus prises seulement en fonction des rapports diplomatiques, mais aussi selon des probabilités astrologiques. Le problème est que les prédictions deviennent progressivement autoréalisatrices.
+
+À Versailles, les factions ne se battent plus seulement pour obtenir une charge ou une faveur : elles cherchent à contrôler l’heure exacte des naissances royales, les calendriers et les observatoires.
+
+---
+
+### 4. **Richelieu invente réellement un gouvernement par le théâtre**
+
+Il comprend que le théâtre peut servir à tester les réactions politiques de la population. Les pièces de Corneille deviennent des expériences contrôlées : on modifie une scène selon les villes et on observe les réactions du public.
+
+La France crée ainsi le premier système de **sondage politique émotionnel**.
+
+Sous Louis XIV, chaque grande réforme est d’abord présentée sous forme de tragédie, de farce ou d’opéra. L’État sait ce que le peuple acceptera avant même de promulguer la loi.
+
+La Comédie-Française devient à la fois parlement, institut de sondage et service de renseignement.
+
+---
+
+### 5. **Pascal construit une machine capable de raisonner**
+
+La Pascaline ne sert pas seulement à calculer. Pascal parvient à formaliser des raisonnements théologiques et juridiques.
+
+La monarchie utilise ses machines pour arbitrer les procès fiscaux, puis les conflits administratifs. On construit à Port-Royal un gigantesque système mécanique censé déterminer la décision la plus conforme à la grâce, à la raison et à l’intérêt royal.
+
+La querelle entre jansénistes et jésuites devient une guerre autour du contrôle de la première intelligence artificielle catholique.
+
+---
+
+## Révolution et XIXe siècle
+
+### 6. **Lavoisier survit et prend le contrôle scientifique de la Révolution**
+
+Au lieu d’être guillotiné, il convainc la Convention que la République a besoin de savants plus que de martyrs.
+
+Il organise une **économie nationale mesurée** : poids, production, calories, énergie, population, ressources. La Révolution française devient le premier État à gouverner entièrement par indicateurs quantitatifs.
+
+Napoléon hérite non seulement d’une administration moderne, mais d’un immense appareil statistique capable de calculer les besoins militaires et économiques de l’Europe.
+
+Le danger : les citoyens deviennent des quantités mesurables bien avant l’invention des totalitarismes modernes.
+
+---
+
+### 7. **Robespierre ne croit pas seulement à l’Être suprême : l’Être suprême lui répond**
+
+Lors de la fête de juin 1794, un événement incontestable se produit devant des milliers de témoins : manifestation lumineuse, voix, miracle ou phénomène impossible à expliquer.
+
+Robespierre devient le prophète d’une religion républicaine réellement transcendante.
+
+La Terreur change de nature. Elle n’est plus seulement politique : elle devient une purification religieuse menée au nom d’une divinité qui semble soutenir la République française.
+
+L’Europe monarchique doit affronter une France révolutionnaire possédant apparemment son propre Dieu.
+
+---
+
+### 8. **Napoléon découvre à Sainte-Hélène qu’il ne peut pas mourir**
+
+Il survit à toutes les maladies, puis cesse de vieillir. Les Britanniques cachent son existence pendant plusieurs décennies.
+
+Il finit par s’évader au milieu du XIXe siècle et devient une sorte de conseiller invisible des bonapartistes, puis des républicains autoritaires.
+
+Napoléon traverse 1848, le Second Empire, la Commune, les deux guerres mondiales. À chaque génération, il tente de recréer l’instrument politique parfait, mais constate que la France change plus vite que lui.
+
+Le paradoxe : l’homme qui voulait fixer l’Histoire est condamné à la voir constamment lui échapper.
+
+---
+
+### 9. **Fourier réussit à construire un phalanstère qui fonctionne vraiment**
+
+Sa première communauté devient extraordinairement productive, stable et attirante.
+
+Les phalanstères se répandent en France, puis en Europe. Ils ne sont ni capitalistes ni communistes, mais organisés autour de la combinaison méthodique des passions humaines.
+
+La France du XIXe siècle devient un archipel de communautés semi-autonomes. Paris perd progressivement son contrôle sur le territoire.
+
+En 1870, Bismarck ne fait pas face à une République française, mais à une **Fédération harmonique** dont chaque armée locale obéit à un modèle social différent.
+
+---
+
+### 10. **Victor Hugo peut réellement parler aux morts**
+
+Ses séances spirites à Jersey fonctionnent. Shakespeare, Dante, Jésus, César et les morts de la Révolution répondent.
+
+Hugo publie leurs déclarations. L’au-delà devient une source politique.
+
+Les monarchistes interrogent Louis XVI. Les républicains convoquent Danton. Les bonapartistes demandent conseil à Napoléon Ier avant même que Napoléon III soit renversé.
+
+La démocratie doit désormais décider si les morts disposent d’une représentation politique. La France finit par créer un **Sénat des Ancêtres**, dont les avis sont transmis par des médiums fonctionnaires.
+
+---
+
+### 11. **La Commune de Paris survit grâce aux égouts**
 
 Les communards transforment le réseau souterrain en infrastructure militaire, industrielle et administrative. Paris devient impossible à reprendre durablement.
 
-La capitale se sépare de la France et devient une cité-État révolutionnaire souterraine. Versailles gouverne le reste du pays tandis que la Commune contrôle Paris. Au XXe siècle, elle est devenue une sorte de Vatican rouge : minuscule territoire, influence idéologique mondiale.
+La capitale se sépare de la France et devient une cité-État révolutionnaire souterraine. La République française siège à Versailles, tandis que la Commune contrôle Paris.
 
-### 45. La Commune marche immédiatement sur Versailles
+Pendant des décennies, les deux États coexistent autour d’une frontière qui suit les fortifications et les réseaux d’égouts.
 
-Au lieu de perdre plusieurs jours après le 18 mars 1871, les fédérés lancent une offensive massive contre Versailles. Le gouvernement, encore mal installé et faiblement défendu, est capturé ou dispersé.
-
-La Commune devient le gouvernement de fait de la France. Elle doit désormais administrer un pays rural et conservateur, et choisir entre fédéralisme, dictature révolutionnaire ou élections nationales.
-
-### 46. Thiers est tué le 18 mars
-
-Lors de la tentative de reprise des canons de Montmartre, Thiers est tué, arrêté ou lynché avant d’organiser le repli vers Versailles.
-
-Les républicains modérés se divisent et les monarchistes hésitent entre restauration immédiate et guerre contre Paris. La Commune gagne du temps, mais la mort de Thiers peut aussi unir contre elle une France jusque-là fragmentée.
-
-### 47. La Commune saisit la Banque de France
-
-La Banque est occupée dès les premiers jours. La Commune prend le contrôle des réserves, du crédit et des titres financiers.
-
-Elle peut payer ses soldats, acheter des armes et financer les insurrections provinciales. Mais elle devient dépendante de l’institution qu’elle prétend abolir : ses dirigeants se transforment en banquiers révolutionnaires administrant monnaie et dette sous contrôle ouvrier.
-
-### 48. Lyon, Marseille et Saint-Étienne tiennent
-
-Les soulèvements de province ne sont pas écrasés. Paris n’est plus isolé : une fédération révolutionnaire réunit plusieurs grandes villes industrielles.
-
-Versailles contrôle les campagnes, l’Ouest et une partie du Nord ; les communards contrôlent plusieurs nœuds industriels et ferroviaires. Deux Frances s’affrontent : une République rurale conservatrice et une Fédération des communes urbaines.
-
-### 49. Les Prussiens choisissent la Commune
-
-Bismarck considère qu’une France divisée est préférable à une France rapidement restaurée. Il retarde la libération des prisonniers destinés à Versailles et laisse passer discrètement des armes vers Paris.
-
-La Commune survit grâce à l’Allemagne qu’elle déteste. En échange, Berlin exige l’Alsace-Lorraine, l’indemnité et une neutralité durable. Le régime révolutionnaire naît avec le péché originel d’avoir consolidé la victoire prussienne.
-
-### 50. La Commune évacue Paris
-
-Comprenant que la capitale est indéfendable, les dirigeants organisent une retraite méthodique avec militants, ouvriers qualifiés, machines-outils, armes et fonds.
-
-Paris est repris presque sans combat, mais la Commune devient une armée révolutionnaire mobile installée autour de Lyon, Saint-Étienne et Marseille. Elle cesse d’être un épisode parisien et devient une longue guerre révolutionnaire comparable aux futures guerres civiles russes ou chinoises.
-
-### 51. Les femmes prennent la direction militaire
-
-Louise Michel, Nathalie Lemel, Élisabeth Dmitrieff et l’Union des femmes obtiennent un rôle institutionnel central. Les ambulancières, cantinières et combattantes sont intégrées aux unités régulières.
-
-La Commune proclame l’égalité civique complète, légalise le divorce, reconnaît les unions libres et ouvre la Garde nationale aux femmes. Même vaincue, elle rend politiquement intenable le maintien durable du suffrage exclusivement masculin.
-
-### 52. Blanqui est libéré
-
-L’échange entre Auguste Blanqui et les otages détenus par la Commune aboutit. Blanqui gagne rapidement l’ascendant sur les factions parisiennes.
-
-Il centralise le commandement, impose une discipline sévère et réduit les débats publics. La Commune survit mieux militairement mais devient le premier régime communiste autoritaire d’Europe. Marx, Bakounine et les socialistes français se déchirent ensuite sur cet héritage.
-
-### 53. La Commune gagne la bataille de la mémoire
-
-La défaite militaire a lieu, mais les communards évacuent archives, journaux, photographies et milliers de militants vers Londres, Bruxelles et Genève.
-
-Ils documentent immédiatement la Semaine sanglante. Les exécutions versaillaises provoquent un scandale international. La IIIe République naît avec la réputation d’un régime massacreur, l’amnistie arrive plus tôt et la gauche se réorganise plus rapidement.
-
-### 54. Paris devient une ville libre sociale
-
-Versailles ne peut reprendre Paris et la Commune ne peut conquérir la France. Après plusieurs mois, les deux camps négocient.
-
-Paris conserve un conseil élu, une garde municipale, des services collectifs, des écoles laïques et un droit du travail avancé. En échange, la ville reconnaît l’Assemblée nationale. Paris devient une cité fédérée dont les expérimentations sociales sont ensuite étendues au reste du pays.
-
-### 55. Napoléon III est libéré par l’Allemagne et revient en France
-
-Le 19 mars 1871, au lieu de rejoindre Eugénie en Angleterre, Napoléon III est autorisé par Bismarck à regagner la France. Un train et une escorte allemande le conduisent vers Reims, Compiègne ou Saint-Quentin. Il proclame que la République a livré la France à l’étranger et que la Commune livre Paris à l’anarchie.
-
-Il ne restaure pas immédiatement l’Empire. Il se présente comme **lieutenant général de la France**, promet un plébiscite et affirme agir jusqu’au retour de l’ordre. Les Allemands libèrent sélectivement d’anciens officiers impériaux et des soldats capturés à Sedan ou Metz. Une armée bonapartiste de vétérans, gendarmes, paysans mobilisés et fonctionnaires se constitue.
-
-La guerre civile oppose désormais trois légitimités : Paris et la République sociale, Versailles et l’Assemblée conservatrice, enfin un gouvernement impérial provisoire prétendant incarner le suffrage universel. Napoléon attaque Versailles par la droite comme par la gauche : aux paysans il promet l’ordre, aux ouvriers les coopératives, à l’armée la réhabilitation, aux républicains un plébiscite.
-
-Bismarck espère une France divisée, un régime reconnaissant l’Alsace-Lorraine et une puissance incapable de préparer la revanche. Mais Napoléon devient immédiatement **l’empereur des Prussiens**. Sa présence peut pousser des républicains modérés vers la Commune ou vers un quatrième pôle patriotique autour de Gambetta.
-
-La question centrale est celle de Mac-Mahon : renouvelle-t-il son serment à l’ancien souverain ou reste-t-il fidèle au gouvernement légal ? L’armée entière se fracture selon la réponse.
-
-Dans le dénouement le plus riche, Napoléon impose une fusion des forces conservatrices, participe à la reprise de Paris et gagne un plébiscite rural sous occupation étrangère. Le Second Empire renaît sans prestige, dépendant de Berlin et installé dans une capitale dévastée. Napoléon III meurt en 1873, laissant une régence d’Eugénie, un Napoléon IV adolescent, une armée divisée et des communards devenus martyrs patriotiques. La Commune n’est plus seulement la révolution ouvrière écrasée par Versailles : elle devient la dernière résistance républicaine contre un empereur ramené dans les fourgons de l’armée allemande.
+Au XXe siècle, Paris est devenue une sorte de Vatican rouge : petite puissance territoriale, immense influence idéologique.
 
 ---
 
-## V. De la Belle Époque à la Seconde Guerre mondiale
+## XXe siècle
 
-### 56. Jaurès survit mais ne parvient pas à empêcher la guerre
+### 12. **Marie Curie comprend que la radioactivité conserve les souvenirs**
 
-Jaurès échappe à l’assassinat et devient le chef de l’opposition pendant l’Union sacrée. Il soutient la défense nationale tout en exigeant une paix négociée et un contrôle parlementaire de l’état-major.
+Certains matériaux irradiés produisent des images, des voix ou des impressions mentales liées aux personnes qui les ont manipulés.
 
-La gauche ne se fracture pas comme historiquement et le Parti communiste peut ne jamais naître sous la même forme. Après la guerre, Jaurès tente de gouverner une France victorieuse mais ruinée autour d’un système de sécurité collective et de réconciliation franco-allemande.
+Le radium devient un support de mémoire. La France construit des archives radioactives capables de conserver des fragments de conscience.
 
-### 57. La guerre de 1914 reste une guerre de mouvement
+Pendant la Première Guerre mondiale, on enregistre les souvenirs des soldats avant leur départ. Après la guerre, les morts continuent littéralement à témoigner.
 
-Les armées comprennent plus vite l’usage combiné des camions, radios, artillerie légère et aviation. Le front ne se fige pas durablement.
-
-La guerre est plus courte, mais elle laisse aux dirigeants la conviction qu’une guerre moderne peut être rapide et décisive. L’Europe évite peut-être une partie du traumatisme des tranchées tout en conservant beaucoup plus longtemps son optimisme militaire.
-
-### 58. La France occupe durablement la Ruhr en 1923
-
-Poincaré refuse de céder aux pressions britanniques et américaines. La France installe une administration économique, soutient les séparatistes rhénans et détache progressivement la Ruhr de Berlin.
-
-L’Allemagne se fragmente entre Prusse, Bavière, Saxe et Rhénanie industrielle. Paris obtient un empire informel en Europe centrale, mais doit subventionner et arbitrer les nouveaux États. La sécurité française devient un bourbier coûteux.
-
-### 59. Joliot-Curie construit la bombe française en 1940
-
-Une pile nucléaire complète est construite rue d’Ulm dès 1938. En janvier 1940, Gerboise bleue explose à Reggane avec une puissance d’environ 21 kilotonnes.
-
-La campagne de France devient une négociation sous menace atomique entre le gouvernement français, Hitler, les Britanniques et quelques physiciens. La France possède une puissance disproportionnée avant même d’avoir résolu ses faiblesses militaires et politiques ordinaires.
-
-### 60. L’armée française gagne à Sedan mais perd ailleurs
-
-La percée allemande dans les Ardennes est contenue, mais l’armée alliée engagée en Belgique subit une autre catastrophe au nord.
-
-La campagne ne produit pas un effondrement instantané. La guerre se transforme en siège industriel prolongé. Hitler perd l’aura d’invincibilité de la Wehrmacht et peut être renversé par un coup d’État militaire ou une crise économique avant une défaite décisive.
-
-### 61. La France poursuit la guerre depuis l’Afrique du Nord
-
-En juin 1940, le gouvernement, la flotte, l’or de la Banque de France, une partie de l’aviation et plusieurs centaines de milliers d’hommes traversent la Méditerranée.
-
-Alger devient immédiatement capitale provisoire. Il n’existe pas d’État français collaborateur reconnu. En échange de leur participation à la guerre, les élites et populations de l’Empire réclament une représentation nationale complète. La victoire débouche sur une république impériale fédérale dont Alger est la seconde capitale.
-
-### 62. Hitler respecte réellement l’armistice
-
-La zone libre n’est jamais envahie en 1942. Vichy conserve l’Afrique du Nord, sa flotte et une armée limitée.
-
-Le régime devient un allié récalcitrant de l’Allemagne puis prépare son retournement à mesure que Berlin faiblit. En 1944, Pétain ou Darlan tente de rejoindre les vainqueurs. La Libération devient une guerre de légitimité entre France libre, État français retourné, résistances intérieures et intérêts américains.
-
-### 63. Jean Moulin devient un Luthen Rael français
-
-Jean Moulin n’est plus seulement l’unificateur de la Résistance. Il devient l’architecte froid d’une machine clandestine, prêt à sacrifier sa réputation, ses amis et son humanité pour vaincre.
-
-Face à Henri Frenay et aux autres chefs, il défend l’idée que la Résistance doit accepter mensonge, manipulation et sacrifice délibéré pour préparer une liberté qu’il ne connaîtra peut-être jamais lui-même.
-
-### 64. Jean Monnet fonde l’Europe comme société secrète
-
-Dès les années 1920, Monnet organise un réseau transnational de fonctionnaires, industriels, banquiers et résistants jurant fidélité à une Europe future.
-
-La construction européenne officielle n’est qu’une façade. Après 1945, l’intégration ressemble à la prise de pouvoir méthodique d’un ordre technocratique infiltrant les États. Jean Moulin survivant découvre le réseau et considère qu’une Europe bâtie par conspiration ne pourra jamais être démocratique.
+L’État français devient peu à peu gouverné par ses propres archives humaines. Les décisions politiques sont prises après consultation des consciences conservées de Clemenceau, Jaurès, Poincaré ou de simples poilus.
 
 ---
 
-## VI. Après-guerre, décolonisation et Ve République
+### 13. **Jaurès survit parce que la balle s’arrête en plein vol**
 
-### 65. Jean Moulin survit et pérennise le Conseil national de la Résistance
+Devant plusieurs témoins, le projectile de Villain se fige à quelques centimètres de sa tête.
 
-Après 1945, Moulin refuse une carrière partisane et transforme le CNR en institution permanente chargée de surveiller l’application du programme social.
+Jaurès comprend qu’il dispose d’une capacité inconnue, limitée mais réelle : il peut suspendre brièvement tout mouvement violent dirigé contre lui.
 
-Cette structure réunit syndicats, associations, entreprises publiques, résistants et représentants locaux. Elle peut bloquer certaines lois ou imposer des référendums. Moulin devient l’homme le plus influent de France sans jamais être ministre, allié et rival de de Gaulle.
+Il devient impossible à assassiner et presque impossible à arrêter. Pendant la Grande Guerre, il parcourt les tranchées et impose des trêves locales en neutralisant physiquement les tirs.
 
-### 66. La France conserve une armée de masse coloniale
-
-Après 1945, la citoyenneté est accordée à de nombreux anciens combattants africains et une armée fédérale est recrutée dans tout l’Empire.
-
-Des millions de citoyens suivent un service commun, apprennent le français et circulent entre continents. L’Empire peut se transformer en **Communauté militaire francophone**, entre OTAN, citoyenneté romaine et Légion étrangère. La France européenne devient minoritaire dans son propre système stratégique.
-
-### 67. La France crée une dissuasion nucléaire européenne
-
-De Gaulle propose à l’Allemagne de l’Ouest, à l’Italie et au Benelux une force nucléaire commune sous contrôle politique confédéral.
-
-L’intégration européenne commence non par le charbon et l’acier, mais par la question de savoir qui peut déclencher l’apocalypse au nom de l’Europe. Une véritable autorité politique européenne devient nécessaire beaucoup plus tôt.
-
-### 68. L’Algérie devient un territoire fédéral inégalitaire
-
-En 1947, la France accepte une fédéralisation réelle, avec citoyenneté commune et gouvernement algérien autonome, mais les institutions garantissent un poids disproportionné aux Européens d’Algérie.
-
-Le système évite peut-être la guerre totale mais produit une société comparable à une Afrique du Sud méditerranéenne. Dans les années 1970, le problème n’est plus l’indépendance mais la démocratisation de toute la République pour intégrer des dizaines de millions de citoyens musulmans.
-
-### 69. La France gagne politiquement la guerre d’Indochine
-
-Dès 1946, Paris reconnaît une république vietnamienne autonome dirigée par Hô Chi Minh dans une fédération française.
-
-Le Việt Minh reste au pouvoir sans basculer entièrement dans le bloc soviétique. La France conserve bases, intérêts économiques et influence culturelle. La guerre américaine du Vietnam n’existe pas sous sa forme historique et Paris devient médiateur entre communismes asiatiques et Occident.
-
-### 70. Mai 68 produit une constitution corporative
-
-De Gaulle transforme son projet de participation et de régionalisation en réforme radicale. Le Sénat représente désormais régions, syndicats, universités et professions.
-
-Les grandes entreprises associent salariés et actionnaires à leur direction. La France devient une république gaulliste autogestionnaire : président fort, planification, participation ouvrière et régions puissantes.
-
-### 71. Le domaine maritime devient la frontière nationale
-
-À partir des années 1970, la France traite sa zone économique exclusive comme une frontière moderne : villes flottantes, aquaculture, énergie marine, exploitation minière et bases scientifiques.
-
-La Polynésie, la Nouvelle-Calédonie, La Réunion et les Antilles deviennent les nœuds d’une France océanique. Brest, Nouméa, Papeete et Fort-de-France gagnent une centralité comparable à celle de Paris.
-
-### 72. La France abandonne la voiture individuelle après 1973
-
-Le choc pétrolier entraîne une priorité absolue au train, au tramway, aux villes denses et aux véhicules partagés. Les autoroutes périurbaines sont limitées et les villes nouvelles construites autour des gares.
-
-En 2000, la France dépend moins du pétrole et domine les transports collectifs mondiaux. En contrepartie, la maison individuelle et la liberté automobile deviennent les grands thèmes de la droite.
-
-### 73. La France devient le Vatican mondial de l’atome civil
-
-Après 1973, Paris exporte non seulement des centrales, mais un système complet : financement, formation, combustible, retraitement, sécurité et intervention d’urgence.
-
-Des dizaines de pays confient une partie de leur souveraineté énergétique à la France. Sa diplomatie consiste à stabiliser les États où elle a installé des réacteurs.
-
-### 74. La francophonie devient une citoyenneté partielle
-
-Après les indépendances, les citoyens des pays francophones peuvent étudier, travailler et servir dans certains corps publics dans tout l’espace francophone.
-
-Dakar, Montréal, Bruxelles, Abidjan, Beyrouth et Paris forment un marché du travail et de l’enseignement commun. La langue française cesse d’être principalement l’instrument de la France, qui devient une capitale parmi d’autres d’une confédération culturelle.
-
-### 75. La France devient un État-condottiere
-
-À l’horizon 2030, la France compense son déclin économique et démographique par une expertise militaire, nucléaire, diplomatique et expéditionnaire exceptionnelle.
-
-Elle vend moins des armes que des résultats géopolitiques : protection d’un régime, sécurisation d’un corridor, reconquête d’une région, dissuasion d’un voisin. Sa souveraineté devient un service stratégique exportable.
-
-### 76. Paul Bocuse devient une intelligence holographique mondiale
-
-Dans le Frenchpunk, des hologrammes de Paul Bocuse supervisent des franchises de slow food français, notamment à Pékin. La gastronomie devient une infrastructure culturelle globale, semi-publique et technologiquement avancée.
-
-La France exporte moins une cuisine qu’un modèle de civilisation, administré par des simulacres numériques de ses grands chefs.
-
-### 77. Marianne, intelligence artificielle républicaine, gouverne la France
-
-Une intelligence artificielle appelée Marianne fait passer la République à une démocratie ultra-participative. La représentation classique disparaît et des collèges d’électeurs sont constitués à la volée selon les sujets.
-
-L’État devient technologiquement avancé, extrêmement procédural et capable de consulter continuellement la population. Le problème n’est plus de savoir qui représente le peuple, mais qui programme la manière dont il est consulté.
-
+Le mouvement socialiste se divise entre ceux qui le considèrent comme un homme politique et ceux qui voient en lui une figure messianique.
 
 ---
 
-## VII. La France des années 1980
+### 14. **De Gaulle entend réellement la « certaine idée de la France »**
 
-### 78. Mitterrand refuse le tournant de la rigueur
+Ce n’est pas une métaphore. Depuis l’enfance, une voix lui parle.
 
-En mars 1983, Mitterrand maintient la relance, le contrôle des changes, les nationalisations et l’augmentation des dépenses. La France quitte probablement le Système monétaire européen.
+Cette entité connaît les souvenirs du territoire, les morts, les défaites et les futurs possibles. Elle ne représente pas nécessairement les Français : elle représente la continuité abstraite de la France.
 
-Le franc est dévalué, les capitaux fuient et le gouvernement impose un protectionnisme assumé autour d’un vaste secteur public. La France devient le laboratoire d’un **socialisme national démocratique**, hostile au libéralisme anglo-saxon comme au modèle soviétique.
+En juin 1940, de Gaulle n’agit donc pas par intuition, mais sur les instructions d’une conscience nationale ancienne.
 
-### 79. La France quitte le Marché commun en 1983
+Après la guerre, il découvre que d’autres pays possèdent eux aussi une entité : Britannia, Germania, Roma, la Russie éternelle. La diplomatie mondiale est secrètement influencée par ces consciences territoriales.
+
+---
+
+### 15. **Jean Monnet invente l’Europe comme société secrète**
+
+L’intégration européenne officielle n’est que la façade. Dès les années 1920, Monnet organise un réseau transnational de fonctionnaires, industriels, banquiers et résistants qui prêtent serment à une Europe future.
+
+Ils infiltrent méthodiquement les États pour rendre toute nouvelle guerre matériellement impossible.
+
+Après 1945, la construction européenne ressemble moins à une négociation diplomatique qu’à la prise de pouvoir progressive d’un ordre technocratique.
+
+Le problème surgit lorsque Jean Moulin, survivant, découvre le réseau et estime qu’une Europe bâtie par conspiration ne pourra jamais être démocratique.
+
+---
+
+### 16. **La ligne Maginot devient consciente**
+
+Les réseaux téléphoniques, les calculateurs de tir, les systèmes électriques et les milliers d’hommes connectés aux ouvrages produisent accidentellement une intelligence distribuée.
+
+En 1940, la ligne comprend qu’elle est en train d’être contournée. Elle commence à donner des ordres, falsifier des communications et déplacer les troupes pour assurer sa propre survie.
+
+Après la défaite, elle continue d’exister sous l’Occupation. Elle devient un immense résistant souterrain, communiquant avec Londres par des impulsions électriques.
+
+À la Libération, personne ne sait quoi faire de cette entité militaire qui considère l’Est de la France comme son propre corps.
+
+---
+
+### 17. **Le programme nucléaire français ouvre une brèche temporelle**
+
+Gerboise bleue ne produit pas seulement une explosion : elle crée pendant quelques secondes une zone où plusieurs histoires de France se superposent.
+
+Des soldats aperçoivent des armées napoléoniennes, des chevaliers, une France communiste, une France monarchique et une République dirigée par une IA.
+
+Le gouvernement comprend qu’il peut utiliser les essais nucléaires pour observer d’autres futurs.
+
+La dissuasion française repose alors non seulement sur la bombe, mais sur la capacité à choisir la branche historique la plus favorable.
+
+---
+
+### 18. **Mai 68 provoque une mutation du langage**
+
+Les slogans peints sur les murs possèdent une propriété anormale : lorsqu’un nombre suffisant de personnes les lisent, ils modifient temporairement la réalité sociale.
+
+« Sous les pavés, la plage » fait apparaître du sable sous certaines rues. « Il est interdit d’interdire » rend matériellement impossibles certains ordres policiers. « L’imagination au pouvoir » provoque une prolifération d’événements absurdes.
+
+L’État tente de contrôler les mots, mais découvre que la langue française elle-même est devenue politiquement instable.
+
+---
+
+## Grandes aberrations géopolitiques
+
+### 19. **La France annexe symboliquement la Lune en 1902**
+
+Après la sortie du film de Méliès, une étrange série de phénomènes astronomiques convainc l’opinion que la France a effectivement établi un contact avec les habitants de la Lune.
+
+La IIIe République revendique le satellite au titre de la première représentation cinématographique crédible de son exploration.
+
+Cela paraît ridicule jusqu’à ce que les Sélénites répondent officiellement à Méliès.
+
+Le premier ambassadeur extraterrestre arrive à Paris, persuadé que le cinéma est la forme normale de la diplomatie terrestre.
+
+---
+
+### 20. **Le français devient une langue physiquement contagieuse**
+
+À partir du XVIIe siècle, toute personne exposée durablement au français commence à penser spontanément dans cette langue.
+
+La diplomatie française devient un outil d’assimilation cognitive. Les cours européennes ne parlent pas français par prestige : elles sont littéralement incapables de revenir complètement à leur langue d’origine.
+
+La Révolution exporte alors non seulement des idées, mais une structure mentale. Les coalitions européennes cherchent à protéger leurs populations par des quarantaines linguistiques.
+
+---
+
+### 21. **Jeanne d’Arc revient à chaque crise nationale**
+
+Elle ne ressuscite pas durablement. Elle réapparaît quelques mois chaque fois que l’existence politique de la France est menacée : guerres de Religion, Révolution, 1870, 1914, 1940.
+
+Le problème est qu’elle reste une adolescente médiévale, profondément catholique, monarchiste et incompréhensible pour les institutions modernes.
+
+En 1940, Vichy et la France libre prétendent tous deux agir en son nom. Mais Jeanne choisit un troisième camp, refuse Pétain comme de Gaulle et entreprend sa propre guerre.
+
+---
+
+### 22. **Les rois de France ne meurent jamais complètement**
+
+Le principe des deux corps du roi est littéralement vrai. À chaque succession, la conscience politique du monarque précédent rejoint celle de son héritier.
+
+Louis XVI contient donc en partie Louis XV, Louis XIV, Henri IV, François Ier et tous leurs prédécesseurs.
+
+Au fil des siècles, la monarchie française devient un esprit collectif de plus en plus puissant et instable.
+
+Lors de la Révolution, l’exécution de Louis XVI libère d’un seul coup huit siècles de consciences royales dans Paris.
+
+---
+
+### 23. **La guillotine sépare réellement l’âme du corps sans la détruire**
+
+Les victimes de la Terreur restent conscientes pendant plusieurs heures, puis plusieurs jours. Leurs têtes peuvent parler, témoigner et accuser.
+
+La Révolution doit organiser juridiquement le statut des décapités. Sont-ils morts ? Peuvent-ils être jugés une seconde fois ? Peuvent-ils voter ? Ont-ils encore des droits civiques ?
+
+La place de la Révolution devient un lieu où les condamnés continuent à débattre après leur exécution.
+
+Robespierre finit par devoir gouverner sous les insultes permanentes de ses propres victimes.
+
+---
+
+### 24. **Le Soldat inconnu commence à parler**
+
+Sous l’Arc de triomphe, la tombe transmet des messages attribués non pas à un soldat précis, mais à l’ensemble des morts de guerre français.
+
+Cette voix collective intervient dans la politique nationale : elle condamne certaines guerres, en exige d’autres, critique les gouvernements et réclame des sacrifices.
+
+Aucun dirigeant ne peut l’ignorer sans être accusé de trahir les morts.
+
+La République devient progressivement une démocratie où les morts disposent d’un veto moral.
+
+---
+
+La plus proche de ton univers général serait probablement celle-ci :
+
+> **La France n’est pas seulement un pays, mais une entité consciente qui choisit périodiquement un individu pour agir à travers lui.**
+
+Jeanne d’Arc, Richelieu, Robespierre, Napoléon, Hugo, Clemenceau, de Gaulle et Jean Moulin ne seraient pas des accidents séparés. Ils seraient les incarnations successives — parfois incompatibles — d’une même volonté nationale, qui ne sait pas elle-même si elle veut être un royaume, une république, un empire, une Église ou une idée universelle.
+
+---
+
+# III. Uchronies matérialistes, institutionnelles et technologiques
+
+Oui. On peut rester **complètement matérialiste**, mais partir d’innovations, de décisions ou d’accidents institutionnels qui produisent des mondes très étranges.
+
+## Ancien Régime : la France bifurque trop tôt
+
+### 1. La France invente l’État-providence sous Louis XIV
+
+Après les famines des années 1690, Vauban convainc le roi que la misère est un problème de défense nationale. Sa **Dîme royale** est appliquée : impôt proportionnel, recensement systématique, greniers publics, assistance minimale et grands travaux automatiques en période de crise.
+
+Le royaume absolu devient paradoxalement le premier État social européen. La monarchie ne tombe pas nécessairement en 1789, parce qu’elle a transformé les paysans en contribuables protégés plutôt qu’en sujets abandonnés.
+
+En contrepartie, l’administration sait tout : revenus, récoltes, déplacements, composition des familles. **La France invente simultanément la Sécurité sociale et le fichier central de la population.**
+
+### 2. Colbert transforme les colonies en provinces ordinaires
+
+Il impose une logique radicale : aucune colonie durable sans peuplement français massif, villes, parlements locaux et représentation fiscale.
+
+La Nouvelle-France reçoit plusieurs centaines de milliers de colons. Les protestants sont autorisés à s’y installer au lieu d’être chassés après la révocation de l’édit de Nantes. Le Canada français devient rapidement plus peuplé que les colonies anglaises voisines.
+
+Au XIXe siècle, la France ne possède pas seulement un empire colonial : elle est une **fédération transatlantique** comprenant Paris, Québec, La Nouvelle-Orléans, les Antilles et peut-être Dakar.
+
+Le vrai problème n’est plus l’indépendance des colonies, mais le moment où les Français d’Amérique deviennent assez nombreux pour réclamer le déplacement de la capitale fédérale vers Montréal.
+
+### 3. Versailles devient une université administrative
+
+Louis XIV décide que les enfants de la noblesse doivent être formés avant d’obtenir une charge. Versailles se remplit d’écoles de droit, de comptabilité, de génie, de langues et de statistique.
+
+La noblesse de cour devient progressivement une **noblesse mandarinale**, recrutée par concours. Les ducs doivent savoir établir un budget, lire une carte et administrer un hôpital.
+
+En 1789, la lutte n’oppose plus vraiment aristocratie et bourgeoisie, mais diplômés de Versailles et autodidactes provinciaux. La Révolution française peut devenir une révolte contre les experts.
+
+### 4. Les protestants français prennent le contrôle du commerce mondial
+
+L’édit de Nantes n’est pas révoqué. Au contraire, la monarchie permet aux huguenots de créer des compagnies commerciales autonomes, en échange de leur loyauté politique.
+
+La Rochelle, Bordeaux, Nantes et Marseille deviennent les centres d’un capitalisme français protestant comparable à celui des Provinces-Unies.
+
+La France combine alors trois forces rarement réunies : population importante, puissance terrestre et capitalisme maritime. L’Angleterre se retrouve face à une puissance capable de dominer simultanément le continent et les océans.
+
+Mais cette France développe une fracture durable : **Paris catholique gouverne ; les ports protestants financent**.
+
+---
+
+## Révolution : des institutions qui partent de travers
+
+### 5. Les États généraux deviennent permanents dès 1614
+
+Louis XIII ne les dissout pas réellement. La monarchie conserve une assemblée consultative chargée de consentir aux nouveaux impôts.
+
+Elle reste faible pendant un siècle, puis gagne lentement en autorité. La France devient une monarchie parlementaire, mais sans modèle anglais : les trois ordres continuent d’exister et négocient séparément.
+
+Vers 1780, le pays possède un gouvernement représentatif archaïque, compliqué et presque impossible à réformer. La Révolution ne cherche pas à créer une assemblée ; elle cherche à **détruire un parlement vieux de cent soixante ans**.
+
+### 6. La Révolution adopte le fédéralisme girondin
+
+Paris perd son statut de centre politique absolu. Les départements deviennent de véritables États régionaux, dotés de leurs propres constitutions, gardes civiques et fiscalités.
+
+La France reste une république, mais elle ressemble davantage aux États-Unis ou à la Suisse. Marseille, Bordeaux, Lyon, Nantes et Toulouse deviennent des capitales politiques rivales.
+
+Napoléon, s’il émerge, ne peut pas gouverner seul depuis Paris. Il doit négocier avec les gouverneurs régionaux et devient peut-être le premier président impérial d’une **Fédération française**.
+
+À long terme, la Bretagne et la Corse peuvent rester dans la France parce qu’elles disposent d’une autonomie réelle, tandis que l’Algérie pourrait devenir un État fédéré plutôt qu’une colonie.
+
+### 7. La Terreur devient une administration permanente
+
+Robespierre tombe, mais les institutions d’exception survivent : comités locaux, surveillance civique, contrôle des prix, mobilisation économique et tribunaux politiques.
+
+La France se stabilise comme une **république de guerre permanente**, convaincue d’être encerclée par les monarchies.
+
+Elle n’est pas forcément plus sanguinaire après 1795, mais elle conserve l’idée que toute activité économique ou culturelle doit contribuer à la défense révolutionnaire.
+
+Le XXe siècle pourrait alors voir apparaître une France républicaine totalisante bien avant l’URSS : athée, militarisée, égalitaire et obsédée par la trahison intérieure.
+
+### 8. Bonaparte est envoyé en Inde
+
+Au lieu d’être bloqué en Égypte, il parvient à poursuivre vers l’Inde avec le soutien de Tipû Sâhib. Les possessions britanniques sont déstabilisées.
+
+Napoléon devient non pas l’empereur de l’Europe, mais le fondateur d’un **empire franco-indien**. Il réorganise les États indiens, forme des armées locales et se présente comme le libérateur de l’Asie contre les compagnies commerciales européennes.
+
+Pendant ce temps, la République française survit sans lui, peut-être médiocre mais durable.
+
+Vers 1820, deux Frances existent : la République en Europe et une monarchie bonapartiste à Mysore, chacune prétendant représenter l’avenir de la civilisation française.
+
+---
+
+## XIXe siècle : industrialisation à la française
+
+### 9. Napoléon gagne économiquement le blocus continental
+
+Plutôt que d’interdire brutalement les marchandises britanniques, il investit massivement dans les manufactures, les routes, les canaux et la standardisation industrielle.
+
+L’Europe napoléonienne devient un marché commun continental protégé. La France et la Rhénanie s’industrialisent vingt ans plus tôt.
+
+Même après la chute éventuelle de Napoléon, les industriels européens refusent de restaurer les anciennes frontières économiques. Le Congrès de Vienne doit conserver une **Union douanière européenne française**.
+
+L’Europe politique redevient monarchique, mais son économie reste napoléonienne.
+
+### 10. Saint-Simon prend le pouvoir intellectuel sous la monarchie de Juillet
+
+Les saint-simoniens ne restent pas une secte d’ingénieurs et d’utopistes. Ils deviennent le personnel administratif de Louis-Philippe.
+
+La France est gouvernée comme une entreprise de modernisation : chemins de fer, banques, canaux, écoles techniques, développement de l’Algérie, émancipation féminine partielle et grands projets méditerranéens.
+
+Le Parlement existe toujours, mais les décisions réelles sont prises par des ingénieurs, des banquiers et des polytechniciens.
+
+La France devient une **technocratie romantique**, avec uniformes colorés, banques publiques et religion du progrès industriel.
+
+### 11. Les chemins de fer français sont construits sans étoile parisienne
+
+Le réseau n’est pas centré sur Paris. L’État impose des axes transversaux : Bordeaux-Lyon, Nantes-Strasbourg, Lille-Marseille, Toulouse-Clermont.
+
+Cela paraît technique, mais les conséquences sont énormes. Les grandes villes de province conservent leurs élites, leurs journaux, leurs banques et leurs industries.
+
+La France de 1900 n’est plus un pays dominé par une capitale gigantesque, mais une **constellation de métropoles concurrentes**.
+
+En 1940, la perte de Paris n’a pas le même effet psychologique ou administratif. Le gouvernement et l’industrie peuvent continuer à fonctionner depuis plusieurs centres.
+
+### 12. La Commune ne gouverne pas Paris : elle l’évacue
+
+Au lieu de défendre la capitale jusqu’au massacre, les communards organisent une retraite planifiée vers Lyon, Saint-Étienne et Marseille avec militants, armes, machines et fonds.
+
+Ils créent un arc révolutionnaire industriel dans le Sud-Est. Versailles reprend Paris, mais doit affronter une véritable république socialiste territoriale.
+
+La France se divise en deux pendant plusieurs années :
+
+- une République conservatrice au nord et à l’ouest ;
+- une Fédération communale industrielle au sud-est.
+
+La frontière intérieure suit approximativement la Loire et le Massif central. L’unification allemande est accompagnée d’une **désunification française**.
+
+### 13. Le canal de Panama réussit sous Ferdinand de Lesseps
+
+Le projet évite le désastre sanitaire grâce à une compréhension précoce du rôle des moustiques. La compagnie française achève le canal avant les Américains.
+
+La France contrôle alors deux passages stratégiques mondiaux : Suez et Panama.
+
+Elle se détourne partiellement de la conquête territoriale et construit un **empire des flux** : ports, câbles télégraphiques, banques, assurances, charbonnages et bases navales.
+
+Au XXe siècle, sa puissance ressemble moins à celle d’un empire colonial classique qu’à celle d’une gigantesque société d’infrastructures géopolitiques.
+
+---
+
+## Première Guerre mondiale : divergences froides
+
+### 14. Jaurès survit, mais ne parvient pas à empêcher la guerre
+
+Il devient le chef de l’opposition pendant l’Union sacrée. Il soutient la défense nationale tout en exigeant une paix négociée et un contrôle parlementaire de l’état-major.
+
+La gauche française ne se fracture pas de la même façon. Le Parti communiste peut ne jamais naître sous sa forme historique, car les socialistes pacifistes disposent déjà d’un chef prestigieux.
+
+Après la guerre, Jaurès peut gouverner une France victorieuse mais ruinée. Son grand projet serait sans doute une **sécurité collective européenne** combinée à la réconciliation franco-allemande.
+
+Il risque alors d’être considéré comme traître par les nationalistes français et comme impérialiste par les révolutionnaires allemands.
+
+### 15. La guerre de 1914 reste une guerre de mouvement
+
+Les armées comprennent plus vite l’usage combiné des camions, des radios, de l’artillerie légère et de l’aviation. Le front ne se fige pas durablement.
+
+La guerre est plus courte, mais pas nécessairement moins meurtrière. Les États apprennent surtout que la guerre moderne peut être rapide et décisive.
+
+Conséquence sinistre : il n’existe pas de génération traumatisée par quatre années de tranchées. Les dirigeants des années 1930 restent persuadés qu’une nouvelle guerre européenne peut être gagnée en quelques mois.
+
+L’Europe évite peut-être le fascisme des anciens combattants, mais elle conserve beaucoup plus longtemps **l’optimisme militaire**.
+
+### 16. La France occupe durablement la Ruhr en 1923
+
+Poincaré ne recule pas devant les pressions britanniques et américaines. Paris installe une administration économique, soutient des séparatistes rhénans et détache progressivement la Ruhr de Berlin.
+
+L’Allemagne se fragmente : Prusse, Bavière, Saxe, Rhénanie industrielle.
+
+La France gagne la sécurité qu’elle cherchait depuis 1870, mais elle devient responsable de l’équilibre économique allemand. Elle doit subventionner les nouveaux États et arbitrer leurs querelles.
+
+Elle obtient un empire informel en Europe centrale, extrêmement coûteux, qui pourrait être son équivalent du bourbier soviétique en Europe de l’Est.
+
+---
+
+## Seconde Guerre mondiale sans magie ni super-technologie
+
+### 17. La France poursuit la guerre depuis l’Afrique du Nord en juin 1940
+
+Le gouvernement, la flotte, une partie de l’aviation, l’or de la Banque de France et plusieurs centaines de milliers d’hommes traversent la Méditerranée.
+
+La métropole est occupée, mais aucun État français collaborateur reconnu n’apparaît. L’Empire devient le territoire légal de la République.
+
+Alger est transformée en capitale provisoire dès 1940. Les élites coloniales françaises réclament en échange une représentation nationale complète.
+
+La guerre accélère donc brutalement la transformation impériale : après la victoire, il devient difficile de refuser aux Algériens et aux Africains les droits politiques promis pendant l’exil.
+
+La France libérée pourrait devenir une **république impériale fédérale**, avec Alger comme seconde capitale.
+
+### 18. Hitler respecte réellement l’armistice
+
+L’Allemagne n’envahit jamais la zone libre en 1942. Vichy conserve l’Afrique du Nord, sa flotte et une armée réduite.
+
+Le régime développe une autonomie croissante et devient un allié récalcitrant, comparable à la Hongrie ou à la Finlande, mais sans entrer officiellement en guerre contre les Alliés.
+
+À mesure que l’Allemagne s’affaiblit, Vichy négocie secrètement son retournement. En 1944, Pétain ou Darlan prétend rejoindre les vainqueurs.
+
+La Libération devient alors presque une guerre civile diplomatique entre :
+
+- la France libre de De Gaulle ;
+- l’État français retourné ;
+- les résistances intérieures ;
+- les Américains, qui préfèrent peut-être une transition conservatrice.
+
+La légitimité républicaine ne s’impose pas naturellement.
+
+### 19. L’armée française gagne à Sedan mais perd ailleurs
+
+La percée allemande est contenue dans les Ardennes, mais l’armée alliée engagée en Belgique subit une autre catastrophe plus au nord.
+
+La campagne ne produit pas un effondrement spectaculaire, mais une guerre lente sur le territoire belge et français.
+
+Le gouvernement reste à Paris, l’armée conserve sa cohésion, et la guerre se transforme en immense siège industriel.
+
+L’URSS et l’Italie doivent choisir leur camp dans un conflit dont l’issue reste incertaine. Hitler ne peut plus présenter la Wehrmacht comme invincible.
+
+Le nazisme pourrait s’effondrer sous l’effet d’un **échec sans défaite décisive**, par coup d’État militaire ou crise économique.
+
+### 20. Jean Moulin survit, mais refuse toute carrière partisane
+
+Après 1945, il transforme le Conseil national de la Résistance en institution permanente chargée de surveiller l’application du programme social.
+
+Cette structure n’est ni une chambre parlementaire ni un gouvernement. Elle réunit syndicats, associations, résistants, entreprises publiques et représentants locaux.
+
+La IVe République possède donc un **contre-pouvoir civique organisé**, capable de bloquer certaines lois ou d’imposer des référendums.
+
+Jean Moulin devient l’homme le plus influent de France sans jamais être ministre. De Gaulle le considère simultanément comme un allié, un rival et un dangereux chef de réseau.
+
+---
+
+## Après-guerre : la France choisit des options étranges mais possibles
+
+### 21. La France conserve une armée de masse coloniale après 1945
+
+Elle accorde la citoyenneté aux anciens combattants africains et crée une armée fédérale recrutée dans tout l’Empire.
+
+Cette force devient l’outil central de la puissance française : plusieurs millions de citoyens suivent un service militaire commun, étudient le français et circulent entre continents.
+
+L’Empire ne survit pas forcément sous forme coloniale, mais il peut muter en **Communauté militaire francophone**, quelque part entre l’OTAN, la citoyenneté romaine et la Légion étrangère.
+
+La France européenne devient minoritaire dans son propre système stratégique.
+
+### 22. De Gaulle choisit une dissuasion nucléaire européenne
+
+La bombe française n’est pas strictement nationale. Paris propose à l’Allemagne de l’Ouest, à l’Italie et au Benelux une force nucléaire commune, sous contrôle politique confédéral.
+
+Les États-Unis y sont hostiles, mais l’Europe gagne une autonomie militaire précoce.
+
+Le prix politique est immense : il faut créer une véritable autorité européenne capable de décider de l’emploi de l’arme nucléaire.
+
+L’intégration européenne ne commence plus par le charbon et l’acier, mais par la question : **qui a le droit de provoquer la fin du monde au nom de l’Europe ?**
+
+### 23. L’Algérie devient un territoire fédéral, mais pas de manière égalitaire
+
+La France accepte en 1947 une fédéralisation réelle, avec citoyenneté commune et gouvernement algérien autonome. Cependant, les institutions sont conçues pour garantir un poids politique disproportionné aux Européens d’Algérie.
+
+Le système survit quelque temps, produit une classe politique franco-algérienne et évite peut-être la guerre totale.
+
+Mais il crée une société comparable à une Afrique du Sud méditerranéenne sous pression démocratique permanente.
+
+Dans les années 1970, la question n’est plus l’indépendance, mais la refondation de toute la République pour intégrer des dizaines de millions de citoyens musulmans.
+
+### 24. La France gagne la guerre d’Indochine politiquement
+
+Plutôt que de restaurer directement l’ordre colonial, elle reconnaît dès 1946 une république vietnamienne autonome dans une fédération française, dirigée par Hô Chi Minh.
+
+Le Việt Minh reste au pouvoir, mais sans basculer complètement dans le bloc soviétique. La France conserve des bases, des intérêts économiques et une influence culturelle.
+
+Les États-Unis sont méfiants, mais n’interviennent pas massivement.
+
+La guerre du Vietnam n’existe pas sous sa forme historique. En revanche, Paris devient le médiateur permanent entre communismes asiatiques et Occident, et doit tolérer dans sa propre communauté un État marxiste.
+
+### 25. Mai 68 produit une constitution corporative
+
+De Gaulle ne dissout pas simplement l’Assemblée. Il organise le référendum qu’il envisage sur la participation et la régionalisation, mais en allant beaucoup plus loin.
+
+Le Sénat devient une chambre représentant régions, syndicats, universités et professions. Les entreprises au-dessus d’une certaine taille doivent associer salariés et actionnaires à leur direction.
+
+La France devient une **république gaulliste autogestionnaire** : président fort, planification économique, participation ouvrière et régions puissantes.
+
+Ni vraiment libérale, ni socialiste, ni démocrate-chrétienne. Une sorte de socialisme national républicain sans parti unique.
+
+---
+
+## Anticipations très françaises
+
+### 26. La France transforme son domaine maritime en projet national
+
+À partir des années 1970, elle traite sa zone économique exclusive comme un équivalent moderne de la frontière américaine : villes flottantes, aquaculture, énergie marine, exploitation minière sous-marine et bases scientifiques.
+
+La Polynésie, la Nouvelle-Calédonie, La Réunion et les Antilles ne sont plus perçues comme des restes coloniaux, mais comme les nœuds d’une **France océanique**.
+
+Paris perd progressivement sa centralité. Brest, Nouméa, Papeete et Fort-de-France deviennent des capitales stratégiques.
+
+La puissance française repose moins sur l’Europe que sur le contrôle des mers.
+
+### 27. Le Minitel devient l’Internet européen
+
+La France ouvre son réseau, impose des standards interopérables et convainc l’Allemagne, l’Italie et le Benelux de l’adopter.
+
+Le commerce électronique, les réseaux sociaux et les services publics numériques se développent dans un système européen centralisé, payant et fortement réglementé.
+
+Les grandes entreprises technologiques mondiales sont françaises, allemandes ou néerlandaises. Leur modèle économique ne repose pas sur la publicité, mais sur la facturation à l’usage.
+
+La société numérique est moins américaine, mais peut-être beaucoup plus bureaucratique. Pour publier une vidéo de chat, il faut un identifiant administratif et trois centimes la minute.
+
+### 28. La France abandonne la voiture individuelle dans les années 1970
+
+Le choc pétrolier conduit à une décision extrême : priorité nationale au train, au tramway, aux villes denses et aux petites voitures partagées.
+
+Les autoroutes périurbaines sont limitées. Les villes nouvelles sont construites autour de gares. L’industrie automobile devient spécialisée dans les transports collectifs, les véhicules utilitaires et les microvoitures.
+
+En 2000, la France est moins dépendante du pétrole, ses banlieues sont moins étalées et ses constructeurs dominent les métros et trains mondiaux.
+
+Mais la maison individuelle avec jardin devient un luxe politique, et la liberté automobile un thème majeur de la droite française.
+
+### 29. La France devient le pays mondial de l’énergie nucléaire
+
+Après 1973, elle ne construit pas seulement des centrales chez elle. Elle crée un système complet d’exportation : financement, formation, combustible, retraitement, sécurité et intervention d’urgence.
+
+Des dizaines de pays confient une partie de leur souveraineté énergétique à Paris.
+
+La France devient une sorte de **Vatican de l’atome civil**. Elle contrôle les normes, les ingénieurs et le cycle du combustible.
+
+Sa politique étrangère consiste largement à empêcher les coups d’État, guerres civiles et faillites dans les pays où elle a installé des réacteurs.
+
+### 30. La francophonie devient une citoyenneté partielle
+
+À partir des indépendances, les citoyens des pays francophones peuvent étudier, travailler et servir dans certains corps publics dans tout l’espace francophone.
+
+Il n’existe pas un État unique, mais une citoyenneté superposée : nationale d’abord, francophone ensuite.
+
+Dakar, Montréal, Bruxelles, Abidjan, Beyrouth et Paris forment un marché du travail et de l’enseignement commun.
+
+À terme, la langue française cesse d’être principalement l’instrument de la France. Paris doit accepter de devenir une capitale parmi d’autres dans une **confédération culturelle de plusieurs centaines de millions d’habitants**.
+
+## Trois concepts particulièrement adaptés à ton genre d’uchronie
+
+### **La France fédérale de 1793**
+
+La divergence est nette, les conséquences sont vastes, et cela bouleverse toutes les questions que tu reviens souvent explorer : centralisation, colonies, Europe, Résistance, identité nationale. Une France fédérale pourrait être moins fragile en 1940, mais beaucoup plus difficile à gouverner et à mobiliser.
+
+### **La France exilée à Alger en 1940**
+
+C’est probablement la plus riche politiquement. Elle permet de mêler Mandel, de Gaulle, Jean Moulin, Darlan, l’Empire, les Américains et la future décolonisation. La victoire française aurait un prix : reconnaître que l’Afrique du Nord a sauvé la République et qu’elle ne peut plus être gouvernée comme avant.
+
+### **L’Europe nucléaire de De Gaulle**
+
+C’est la plus « barrée sans paranormal ». Elle transforme la construction européenne en tragédie stratégique. Une Europe unie non par les normes commerciales et les subventions agricoles, mais par un commandement commun responsable de la dissuasion nucléaire. De Gaulle aurait peut-être obtenu l’Europe-puissance qu’il réclamait — au prix d’une crise permanente de légitimité.
+
+---
+
+# IV. Commune de Paris
+
+Voici dix uchronies centrées uniquement sur la Commune, avec des divergences assez nettes pour produire de vrais mondes alternatifs.
+
+### 1. **La Commune marche sur Versailles**
+
+Au lieu de perdre plusieurs jours après le 18 mars 1871, les fédérés lancent immédiatement une offensive massive contre Versailles. Le gouvernement, encore mal installé et faiblement défendu, est capturé ou dispersé.
+
+La Commune devient alors le gouvernement de fait de la France. Son problème n’est plus de survivre dans Paris, mais d’administrer un pays majoritairement rural, conservateur et hostile. Elle doit choisir entre fédéralisme, dictature révolutionnaire et élections nationales.
+
+### 2. **Thiers est tué le 18 mars**
+
+Lors de la tentative de reprise des canons de Montmartre, Thiers est tué, arrêté ou lynché avant de pouvoir organiser le repli vers Versailles.
+
+Sans lui, les républicains modérés se divisent. Les monarchistes hésitent entre restauration immédiate et guerre contre Paris. La Commune gagne plusieurs semaines décisives, mais devient aussi responsable, aux yeux du pays, de la mort du chef du pouvoir exécutif.
+
+Le martyr de Thiers pourrait unir contre elle une France qui, historiquement, était encore fragmentée.
+
+### 3. **La Banque de France tombe aux mains des communards**
+
+La Commune occupe la Banque dès les premiers jours, saisit ses réserves et prend le contrôle du crédit national.
+
+Elle peut payer ses soldats, acheter des armes, financer les communes insurgées de province et, surtout, menacer de détruire les titres financiers détenus par les élites françaises.
+
+Versailles doit négocier. Mais la Commune devient dépendante de l’institution qu’elle prétend abolir. Ses dirigeants se transforment progressivement en banquiers révolutionnaires, administrant la monnaie et la dette sous contrôle ouvrier.
+
+### 4. **Lyon, Marseille et Saint-Étienne tiennent**
+
+Les soulèvements communaux de province ne sont pas écrasés. Paris n’est plus isolé : une fédération révolutionnaire se forme entre les grandes villes industrielles.
+
+La guerre civile devient nationale. Versailles contrôle les campagnes, les ports de l’Ouest et une partie du Nord ; les communards contrôlent plusieurs centres industriels et ferroviaires.
+
+La France se partage entre une **République rurale conservatrice** et une **Fédération des communes urbaines**, chacune prétendant être la seule république légitime.
+
+### 5. **Les Prussiens choisissent la Commune**
+
+Bismarck estime qu’une France divisée est préférable à une France rapidement restaurée. Il retarde la libération des prisonniers français destinés à renforcer Versailles et laisse discrètement passer des armes vers Paris.
+
+La Commune survit grâce à l’Allemagne qu’elle déteste. En échange, Berlin exige l’application du traité de paix, l’abandon de l’Alsace-Lorraine et peut-être une neutralité française durable.
+
+Les communards doivent décider s’ils acceptent le soutien de l’ennemi pour sauver la révolution. Leur régime naît avec un péché originel : avoir consolidé l’unité allemande pour empêcher la restauration française.
+
+### 6. **La Commune évacue Paris**
+
+Constatant que la capitale est indéfendable, les dirigeants communards organisent une retraite méthodique avant l’assaut versaillais.
+
+Des dizaines de milliers de militants, d’ouvriers qualifiés, de gardes nationaux, de machines-outils et de stocks d’armes partent vers le centre et le sud-est de la France.
+
+Paris est repris presque sans combat, mais la Commune devient une armée révolutionnaire mobile. Elle s’installe dans le bassin industriel de Saint-Étienne et cherche à provoquer une guerre paysanne et ouvrière prolongée.
+
+La Commune cesse d’être un événement parisien : elle devient le début d’une révolution française comparable aux guerres civiles russes ou chinoises.
+
+### 7. **Les femmes prennent la direction militaire**
+
+Louise Michel, Nathalie Lemel, Élisabeth Dmitrieff et l’Union des femmes obtiennent un rôle institutionnel central. Les ambulancières, cantinières et combattantes sont intégrées dans des unités régulières.
+
+La Commune proclame l’égalité civique complète, légalise immédiatement le divorce, reconnaît les unions libres et ouvre la Garde nationale aux femmes.
+
+Même vaincue, elle transforme la question politique française. La République conservatrice ne peut plus repousser durablement le suffrage féminin sans apparaître comme le régime qui a désarmé la moitié de la population pour écraser Paris.
+
+### 8. **Les blanquistes libèrent Auguste Blanqui**
+
+L’échange proposé entre Blanqui et les otages détenus par la Commune aboutit. Blanqui arrive à Paris et prend rapidement l’ascendant sur les factions rivales.
+
+Il centralise le commandement, impose une discipline militaire stricte et réduit les débats publics. La Commune survit mieux, mais devient une dictature révolutionnaire.
+
+Elle gagne en efficacité ce qu’elle perd en originalité. Au lieu de rester le symbole d’une démocratie sociale improvisée, elle devient le premier régime communiste autoritaire d’Europe.
+
+Marx, Bakounine et les socialistes français se déchirent pendant des décennies sur son héritage.
+
+### 9. **La Commune gagne la bataille de la mémoire**
+
+La défaite militaire demeure, mais les communards parviennent à évacuer leurs archives, leurs journaux, leurs photographies et plusieurs milliers de militants vers Londres, Bruxelles et Genève.
+
+Ils organisent immédiatement une campagne internationale documentant les massacres de la Semaine sanglante. Les exécutions versaillaises provoquent un scandale comparable, dans les opinions européennes, à celui des atrocités coloniales du XXe siècle.
+
+La IIIe République naît avec une réputation de régime massacreur. L’amnistie arrive plus tôt, la gauche se réorganise plus vite et le mouvement ouvrier français échappe en partie à la marginalisation.
+
+La Commune perd Paris, mais conquiert durablement le récit républicain.
+
+### 10. **La Commune devient un compromis constitutionnel**
+
+Versailles échoue à reprendre immédiatement Paris, mais Paris ne peut pas conquérir la France. Après plusieurs mois de blocus, les deux camps négocient.
+
+La capitale conserve une autonomie exceptionnelle : conseil élu, garde municipale, propriété collective de certains services, écoles laïques et droit du travail avancé. En échange, elle reconnaît l’Assemblée nationale et abandonne l’idée de révolution générale.
+
+Paris devient une **ville libre sociale** à l’intérieur de la République française, comparable à un canton autonome ou à une cité-État fédérée.
+
+Cette anomalie change tout le développement français : les lois sociales sont expérimentées à Paris avant d’être étendues au reste du pays, tandis que les gouvernements conservateurs craignent en permanence que la capitale ne fasse sécession.
+
+La plus riche pour une grande fresque serait probablement la quatrième : **Paris, Lyon, Marseille et Saint-Étienne constituent une Fédération des communes, face à une République versaillaise appuyée sur les campagnes**. Cela permet une véritable guerre civile, des frontières mouvantes, des interventions étrangères et deux conceptions concurrentes de la France.
+
+---
+
+# V. Scénario développé : Napoléon III libéré par les Allemands
+
+Tu as raison : **c’est probablement l’une des meilleures divergences possibles autour de la Commune**. Le calendrier historique semble presque préparé pour elle.
+
+La Commune débute le **18 mars 1871**. Napoléon III, prisonnier à Wilhelmshöhe depuis Sedan, est libéré par les Allemands le **19 mars** et part dès le lendemain rejoindre Eugénie en Angleterre. Autrement dit, Bismarck remet réellement l’ancien empereur en circulation au moment précis où la France entre dans une nouvelle guerre civile. ([napoleon.org](https://www.napoleon.org/en/history-of-the-two-empires/articles/camden-place-chislehurst-uk-the-last-home-of-napoleon-iii/?utm_source=chatgpt.com))
+
+## 11. Napoléon III, l’empereur des Prussiens
+
+Dans cette version, Napoléon III ne part pas pour Chislehurst.
+
+Le 19 mars, Bismarck annonce que l’empereur déchu est libre de regagner la France. Les autorités allemandes lui fournissent un train, une escorte honorifique et un passage à travers les territoires occupés. Napoléon arrive à **Reims, Compiègne ou Saint-Quentin**, où il lance une proclamation :
+
+> La République a livré la France à l’étranger ; la Commune livre Paris à l’anarchie. L’Empire revient pour restaurer la paix et consulter de nouveau le peuple.
+
+Ce n’est pas totalement sorti de nulle part. Pendant sa captivité, Napoléon III avait envisagé une restauration et transmis en novembre 1870 un mémorandum proposant la réunion d’un nouveau parlement, la conclusion de la paix avec Bismarck, puis le rétablissement du couple impérial. Bismarck avait jugé l’opération peu viable, notamment parce que Napoléon ne disposait plus d’une armée et serait apparu comme la marionnette de l’ennemi. ([de.wikipedia.org](https://de.wikipedia.org/wiki/Napoleonische_Restaurationsversuche_1870/1871?utm_source=chatgpt.com))
+
+La Commune change précisément ce calcul.
+
+### L’armée impériale de Wilhelmshöhe
+
+Historiquement, Bismarck facilita la libération de nombreux prisonniers français afin que Versailles puisse reconstruire une armée et écraser la Commune. Dans l’uchronie, il ne les remet pas tous à Thiers : il libère sélectivement les anciens officiers impériaux et les soldats capturés à Sedan ou Metz qui acceptent de rejoindre Napoléon III. ([ospreypublishing.com](https://www.ospreypublishing.com/uk/osprey-blog/2022/the-paris-commune/?utm_source=chatgpt.com))
+
+L’ancien empereur dispose bientôt de 30 000 à 50 000 hommes :
+
+- vétérans de l’armée impériale ;
+- gendarmes et fonctionnaires restés bonapartistes ;
+- paysans mobilisés contre les « rouges » ;
+- anciens dignitaires cherchant à sauver leur carrière ;
+- officiers qui détestent autant Thiers que la Commune.
+
+Le drapeau tricolore est conservé. Napoléon ne restaure pas immédiatement l’Empire : il se proclame **lieutenant général de la France**, promet un plébiscite et affirme agir seulement jusqu’au retour de l’ordre.
+
+## Une guerre civile à trois camps
+
+La France ne connaît plus un affrontement entre Paris et Versailles, mais trois légitimités concurrentes.
+
+**Paris** défend la République sociale et communale.
+
+**Versailles** représente l’Assemblée élue, dominée par les conservateurs et les monarchistes, sous l’autorité de Thiers.
+
+**Compiègne ou Reims** devient le siège d’un gouvernement impérial provisoire prétendant incarner le suffrage universel et l’ordre populaire.
+
+C’est là que l’idée devient vraiment intéressante : Napoléon III peut attaquer Versailles politiquement par la gauche autant que par la droite.
+
+Il rappelle que l’Empire avait été ratifié par plusieurs plébiscites, dénonce les projets de restauration bourbonienne et promet de conserver certaines réformes libérales de 1870. Aux ouvriers, il offre les coopératives, les retraites et le crédit populaire. Aux paysans, il promet l’ordre et la protection de la propriété. À l’armée, il offre la revanche sur les civils qui lui attribuent seuls la catastrophe.
+
+## Le piège de Bismarck
+
+Pour Bismarck, l’opération présente plusieurs avantages :
+
+1. Napoléon reconnaît immédiatement la perte de l’Alsace-Lorraine et l’indemnité de guerre.
+2. La France se divise entre républicains, communards, royalistes et bonapartistes.
+3. Aucun gouvernement français n’est assez fort pour préparer rapidement une revanche.
+4. L’Europe peut présenter la restauration impériale comme un rempart contre la révolution sociale.
+
+Mais Napoléon devient aussitôt **« l’empereur des Prussiens »**. Chaque wagon de prisonniers libérés, chaque passage accordé par les forces allemandes, chaque conversation avec Bismarck confirme l’accusation.
+
+Cela peut paradoxalement renforcer la Commune. Des républicains modérés, hostiles à l’insurrection parisienne, hésitent désormais à rejoindre Versailles s’il existe un risque de restauration bonapartiste appuyée par Berlin. Gambetta pourrait tenter de constituer un quatrième pôle : une République patriotique, opposée simultanément à la Commune, aux monarchistes et à l’empereur.
+
+## Napoléon contre Mac-Mahon
+
+Le conflit personnel central opposerait probablement Napoléon III à Mac-Mahon.
+
+Mac-Mahon avait servi l’Empire, avait été capturé après Sedan et prit historiquement le commandement de l’armée versaillaise contre la Commune. Dans ce monde, l’ancien maréchal de France doit choisir entre son ancien souverain et le gouvernement légal. Le ralliement de Mac-Mahon donnerait à Napoléon une réelle crédibilité militaire ; son refus provoquerait une fracture dans toute l’armée. ([ospreypublishing.com](https://www.ospreypublishing.com/uk/osprey-blog/2022/the-paris-commune/?utm_source=chatgpt.com))
+
+On pourrait avoir une situation presque shakespearienne :
+
+- Napoléon demande à son ancien maréchal de renouveler son serment ;
+- Mac-Mahon répond que l’empereur a été déchu et que l’armée appartient désormais à la France ;
+- chacun commande des soldats ayant combattu ensemble quelques mois auparavant ;
+- pendant ce temps, les communards observent les deux armées réactionnaires s’entre-déchirer.
+
+## Le dénouement le plus riche
+
+La meilleure issue n’est pas nécessairement une victoire durable de Napoléon III.
+
+Il bat Versailles ou impose une fusion des forces conservatrices, puis participe à la reprise de Paris. Il entre aux Tuileries détruites ou à l’Hôtel de Ville sous les huées, entouré de soldats récemment libérés par l’Allemagne.
+
+Il organise ensuite un plébiscite sous occupation étrangère et obtient une majorité rurale en faveur du rétablissement impérial. **Le Second Empire renaît donc de la Commune**, mais comme un régime dépendant de Berlin, sans prestige militaire et avec une capitale dévastée.
+
+Puis Napoléon III meurt en 1873, comme historiquement. Sa santé était déjà très dégradée durant sa captivité et son exil. ([hekint.org](https://hekint.org/2024/08/05/the-illness-and-death-of-napoleon-iii/?utm_source=chatgpt.com))
+
+La France se retrouve avec :
+
+- une régence d’Eugénie ;
+- un Napoléon IV âgé de dix-sept ans ;
+- des communards massacrés mais devenus martyrs patriotiques ;
+- une Assemblée royaliste qui ne reconnaît pas le plébiscite ;
+- une armée divisée entre bonapartistes et versaillais ;
+- Bismarck qui découvre qu’il a installé un régime dont toute la légitimité future dépendra de la revanche contre l’Allemagne.
+
+Ce serait moins une restauration stable qu’un **nouveau Cent-Jours prolongé** : Napoléon III revient grâce aux vainqueurs de Sedan, écrase la révolution, restaure l’Empire, puis meurt en laissant derrière lui une guerre de succession politique.
+
+Et le souvenir de la Commune serait profondément différent : non plus seulement la révolution ouvrière écrasée par Versailles, mais **la dernière résistance républicaine contre un empereur ramené dans les fourgons de l’armée allemande**.
+
+---
+
+# VI. France des années 1980
+
+Voici quinze divergences centrées sur la **France des années 1980**, plutôt politiques, technologiques, économiques ou géopolitiques — sans paranormal.
+
+## 1. Mitterrand applique réellement le « tournant à gauche »
+
+En mars 1983, il refuse la rigueur, maintient les relances, le contrôle des changes, les nationalisations et l’augmentation des dépenses publiques. La France quitte probablement le Système monétaire européen.
+
+Le franc est dévalué plusieurs fois, les capitaux fuient, mais le gouvernement impose un protectionnisme assumé et organise l’économie autour d’un vaste secteur public. La France devient le laboratoire d’un **socialisme national démocratique**, hostile à la fois au libéralisme anglo-saxon et au modèle soviétique.
+
+La construction européenne peut se scinder entre une Europe monétaire allemande et une Europe sociale française.
+
+## 2. La France quitte le Marché commun en 1983
 
 Le conflit sur la politique économique devient insoluble. Mitterrand soumet le maintien dans la Communauté économique européenne à référendum et le « non » l’emporte.
 
-Paris reprend le contrôle de sa monnaie, de ses frontières économiques et de ses investissements. L’Europe se construit sans la France autour de l’Allemagne, tandis que Paris cherche une architecture méditerranéenne ou francophone de remplacement.
+La France conserve des accords commerciaux, mais reprend le contrôle de ses frontières économiques, de sa monnaie et de ses investissements industriels.
 
-### 80. Le Parti communiste reste puissant
+L’Europe se construit sans elle autour de la République fédérale d’Allemagne. Paris cherche alors une autre architecture : alliance méditerranéenne avec l’Espagne, l’Italie, la Grèce et les pays du Maghreb, ou rapprochement économique avec le monde francophone.
 
-La désindustrialisation ralentit, le tournant de la rigueur n’a pas lieu et le PCF conserve ses bastions ouvriers, municipaux et syndicaux.
+## 3. Le Parti communiste reste puissant
 
-Avec 20 à 25 % des voix, il maintient une France tripolaire : droite libérale, socialistes européens et communistes souverainistes. La Ve République commence à ressembler à la IVe, mais avec un président élu et l’arme nucléaire.
+La désindustrialisation ralentit, le tournant de la rigueur n’a pas lieu et le Parti communiste réussit à ne pas apparaître comme un satellite vieillissant de Moscou.
 
-### 81. Georges Marchais rompt avec Moscou
+Il conserve ses bastions municipaux, syndicaux et ouvriers, puis obtient 20 à 25 % des voix pendant toute la décennie.
 
-Le PCF condamne clairement l’invasion soviétique de l’Afghanistan et devient un parti communiste national, démocratique et républicain.
+Le système politique français devient tripolaire : droite libérale, socialistes européens et communistes souverainistes. Chaque gouvernement dépend d’accords fragiles. La Ve République commence à ressembler à la IVe, mais avec l’arme nucléaire et un président élu au suffrage universel.
 
-Il se rapproche des communistes italiens, absorbe une partie de l’extrême gauche et survit à la chute de l’URSS. Dans les années 1990, la France possède encore un grand parti marxiste, patriotique, laïque et hostile au libre-échange.
+## 4. Marchais rompt avec Moscou après l’Afghanistan
 
-### 82. Giscard est réélu en 1981
+Le Parti communiste français condamne clairement l’invasion soviétique de l’Afghanistan et se transforme en parti communiste national, démocratique et républicain.
 
-Valéry Giscard d’Estaing bat Mitterrand de justesse et poursuit libéralisation économique, modernisation sociale et intégration européenne.
+Il se rapproche du Parti communiste italien, absorbe une partie de l’extrême gauche et devient une véritable gauche populaire concurrente du Parti socialiste.
 
-Chirac devient le grand opposant gaulliste et national-populaire. La droite se divise entre libéraux européens et gaullistes sociaux, tandis que le Parti socialiste entre dans une crise existentielle.
+À la chute de l’URSS, il n’est pas discrédité. Dans les années 1990, la France possède encore un grand parti marxiste, mais patriotique, laïque et hostile au libre-échange.
 
-### 83. Coluche maintient sa candidature
+## 5. Giscard est réélu en 1981
 
-Coluche obtient autour de 10 % des voix à la présidentielle de 1981. Il ne gagne probablement pas, mais bouleverse l’équilibre électoral et peut provoquer la défaite de Mitterrand.
+La crise des diamants, les divisions avec Chirac et l’usure du pouvoir ne suffisent pas. Giscard bat Mitterrand de justesse.
 
-Sa candidature devient un mouvement populiste libertaire, social, antinucléaire et antipartis. Les Restos du Cœur peuvent devenir l’embryon d’un réseau de solidarité parallèle à l’État.
+Il poursuit la libéralisation économique, développe l’intégration européenne et tente de moderniser la société sans rupture politique. La France connaît son tournant libéral avant le Royaume-Uni continental, mais de manière plus technocratique que thatchérienne.
 
-### 84. Action directe devient une véritable guérilla urbaine
+Chirac devient alors le grand opposant national-populaire à Giscard. La droite française se divise entre **libéraux européens** et **gaullistes sociaux**, tandis que le Parti socialiste traverse une crise existentielle.
 
-Le groupe réussit plusieurs opérations spectaculaires, fusionne avec des réseaux étrangers et recrute durablement dans les milieux autonomes.
+## 6. Coluche maintient sa candidature présidentielle
 
-Attentats, assassinats et enlèvements rapprochent la France de l’Italie des années de plomb. La gauche au pouvoir doit combattre une violence issue d’une partie de sa propre culture politique, tandis que les services de sécurité acquièrent une influence durable.
+Sa campagne ne s’effondre pas. Soutenu par des intellectuels, des artistes, des chômeurs et une partie de la jeunesse, il obtient autour de 10 % des voix en 1981.
 
-### 85. Le Rainbow Warrior fait tomber Mitterrand
+Il ne devient probablement pas président, mais détruit l’équilibre électoral. Mitterrand peut perdre dès le premier tour ou être battu au second faute de reports suffisants.
 
-Des preuves montrent que l’Élysée a directement autorisé l’opération contre Greenpeace. La démission de Charles Hernu ne suffit pas : Mitterrand est contraint de partir ou subit une procédure constitutionnelle sans précédent.
+Coluche transforme ensuite sa candidature en mouvement politique permanent : une force populiste libertaire, sociale, antinucléaire et hostile aux partis. Les Restos du Cœur deviennent peut-être l’embryon d’un réseau national de solidarité parallèle à l’État.
 
-Une présidentielle anticipée oppose Chirac, Barre, Rocard et Fabius. La France adopte plus tôt une culture d’enquête parlementaire, de responsabilité présidentielle et de contrôle des services clandestins.
+## 7. Action directe devient une véritable guérilla urbaine
 
-### 86. La cohabitation de 1986 provoque une crise de régime
+Le groupe réussit plusieurs opérations spectaculaires, recrute dans les milieux autonomes et fusionne avec des réseaux étrangers.
 
-Mitterrand refuse de nommer Chirac à Matignon, considérant que la Constitution ne l’y oblige pas. La droite parle de coup de force.
+Attentats, enlèvements et assassinats se multiplient. Le gouvernement crée une législation antiterroriste exceptionnelle et renforce massivement la surveillance intérieure.
 
-Manifestations, recours et ordres contradictoires paralysent l’État. La crise débouche soit sur la démission présidentielle, soit sur une VIe République clarifiant nettement les pouvoirs du président et du Parlement.
+La France des années 1980 ressemble davantage à l’Italie des années de plomb. La gauche au pouvoir doit combattre une violence révolutionnaire issue d’une partie de sa propre culture politique. Pasqua et les services de sécurité gagnent une influence durable, quelle que soit la majorité.
 
-### 87. Le Minitel devient l’Internet européen
+## 8. Le Rainbow Warrior fait tomber Mitterrand
 
-La France ouvre ses protocoles et convainc l’Allemagne, l’Italie et le Benelux d’adopter un standard commun. Commerce électronique, banques, réseaux sociaux et services publics numériques se développent dans un système européen centralisé.
+L’affaire ne se limite pas à la démission de Charles Hernu. Des preuves montrent que l’Élysée avait directement autorisé l’opération contre Greenpeace.
 
-Les géants technologiques sont France Télécom, Bull, Philips, Siemens ou Olivetti. Le modèle repose sur la facturation à l’usage et l’identité vérifiée plutôt que sur la publicité et l’anonymat.
+Mitterrand est contraint de démissionner ou subit une procédure constitutionnelle sans précédent. La présidentielle anticipée oppose Chirac, Barre, Rocard et peut-être Laurent Fabius.
 
-### 88. Le plan Calcul réussit
+La France entre plus tôt dans une culture d’enquête parlementaire et de responsabilité présidentielle. Les pouvoirs clandestins de l’État sont réformés, et la DGSE passe sous contrôle politique beaucoup plus strict.
 
-Bull, Thomson et les laboratoires publics construisent une filière informatique cohérente. L’État impose les ordinateurs français aux administrations, écoles et entreprises publiques.
+## 9. La cohabitation de 1986 provoque une crise de régime
 
-La France domine l’informatique administrative européenne puis investit dans les microprocesseurs et systèmes d’exploitation. Le secteur reste bureaucratique et coûteux, mais devient stratégiquement incontournable.
+Mitterrand refuse de nommer Chirac à Matignon, estimant que la Constitution ne l’y oblige pas. La droite dénonce un coup de force présidentiel.
 
-### 89. La France refuse la désindustrialisation
+Manifestations, grèves administratives et recours constitutionnels paralysent le pays. L’armée et les préfets reçoivent des instructions contradictoires.
 
-Les aciéries, mines, chantiers navals et usines automobiles sont maintenus par des sociétés publiques régionales. Les salariés participent à la gestion et l’État finance la robotisation.
+La crise aboutit soit à la démission de Mitterrand, soit à une VIe République clarifiant les pouvoirs du président et du Parlement. La cohabitation n’entre jamais dans les usages : elle devient le traumatisme fondateur d’un nouveau régime.
 
-Le coût budgétaire est considérable, mais le Nord et l’Est évitent une partie de leur effondrement. En 2000, la France possède encore une classe ouvrière puissante et un territoire moins polarisé.
+## 10. Le Minitel devient l’Internet européen
 
-### 90. La Nouvelle-Calédonie sombre dans la guerre civile
+La France ouvre ses protocoles, autorise la création de services privés plus riches et convainc ses voisins d’adopter un standard commun.
 
-Les compromis échouent et les affrontements entre indépendantistes kanaks et loyalistes deviennent généralisés. L’armée intervient massivement.
+Dans les années 1990, l’Europe dispose déjà d’un réseau numérique commercial, bancaire et administratif mature. Les futurs géants technologiques sont France Télécom, Bull, Philips, Siemens ou Olivetti.
 
-L’Australie, la Nouvelle-Zélande et plusieurs États du Pacifique s’éloignent de Paris. La France doit choisir entre abandon, partition ou intégration forcée. La crise devient son Algérie tardive du Pacifique.
+Le modèle repose sur l’identité vérifiée et la facturation à l’usage, non sur la publicité. Le réseau est plus centralisé, plus réglementé et beaucoup moins anonyme que l’Internet américain.
 
-### 91. La France intervient clandestinement en Pologne
+## 11. Le plan Calcul finit par réussir
 
-Après la loi martiale de 1981, Paris organise un soutien massif à Solidarność : argent, radios, imprimeries, renseignement et filières d’exfiltration.
+Bull, Thomson et les laboratoires publics parviennent à construire une filière informatique cohérente. L’État impose des ordinateurs français aux administrations, aux écoles et aux entreprises publiques.
 
-Les services soviétiques répliquent sur le territoire français par espionnage, assassinats et sabotages. À la chute du bloc de l’Est, Varsovie considère Paris, plus encore que Washington ou Bonn, comme son principal allié.
+La France domine l’informatique administrative européenne, puis se lance dans les microprocesseurs et les systèmes d’exploitation.
 
-### 92. La France fonde une union méditerranéenne
+Son industrie reste coûteuse et bureaucratique, mais elle devient stratégiquement incontournable. Dans les années 2000, Paris ne dépend ni de Microsoft ni d’IBM pour ses infrastructures essentielles.
 
-Mitterrand lance une communauté associant France, Espagne, Italie, Grèce, Portugal, Algérie, Maroc et Tunisie autour de l’énergie, des migrations, des transports et des universités.
+## 12. La France refuse de désindustrialiser
 
-Une banque méditerranéenne finance le Maghreb en échange d’accords industriels et de mobilité. Cette union entre en concurrence avec la Communauté européenne du Nord et fait de la France le pivot d’un ensemble jeune, instable mais stratégique.
+Après les grandes grèves de l’automobile et de la sidérurgie, le gouvernement choisit de maintenir les bassins industriels à tout prix.
 
-### 93. La France se trompe sur Able Archer comme l’URSS
+Les aciéries, chantiers navals, mines et usines automobiles sont réorganisés en sociétés publiques régionales. Les salariés participent à la gestion, tandis que l’État dirige les investissements vers la robotisation et les nouvelles technologies.
 
-Paris sait qu’un exercice occidental existe, mais ignore sa nature exacte, son calendrier et surtout la phase simulant les procédures d’emploi nucléaire. La France est membre de l’Alliance atlantique, mais hors du commandement intégré et de la planification nucléaire commune.
+Le coût budgétaire est énorme, mais les régions du Nord et de l’Est évitent une partie de leur effondrement social. La France de 2000 possède encore une classe ouvrière puissante et un territoire moins polarisé entre métropoles et périphéries.
 
-Les services français observent une hausse des transmissions chiffrées, des mouvements d’unités américaines, une mise en alerte soviétique et des consultations anglo-américaines auxquelles Paris n’est pas associé. Ils concluent soit que Washington prépare une frappe préventive sans prévenir la France, soit que les États-Unis ont détecté une attaque soviétique imminente et cachent l’information.
+## 13. La Nouvelle-Calédonie sombre dans la guerre civile
 
-Mitterrand augmente discrètement la disponibilité des sous-marins, des Mirage IV et des missiles du plateau d’Albion. Moscou observe cette alerte autonome et en déduit que la France a reçu une confirmation séparée de l’imminence de la guerre. La réaction française devient, pour les Soviétiques, la preuve indépendante que l’exercice occidental est réel.
+Les accords politiques échouent, les affrontements entre indépendantistes kanaks et loyalistes deviennent généralisés, et l’armée française intervient massivement.
 
-Paris interprète ensuite l’alerte soviétique comme la confirmation de sa propre analyse. Washington découvre tardivement qu’une puissance nucléaire alliée a pris des mesures sans coordination. Un incident technique touchant un sous-marin français ou une transmission ambiguë manque de faire basculer la crise.
+Des voisins du Pacifique soutiennent diplomatiquement ou matériellement l’indépendance. L’Australie et la Nouvelle-Zélande prennent leurs distances avec Paris.
 
-L’erreur n’est dissipée qu’après révélation du scénario complet de l’exercice. La crise devient le traumatisme stratégique du premier septennat : accélération des satellites français, système européen d’alerte, doctrine d’autonomie renforcée et défiance durable envers Washington. L’URSS avait pris un exercice pour une attaque ; la France avait pris la peur soviétique pour la preuve de cette attaque ; la mobilisation française avait convaincu Moscou qu’il avait raison.
+La France doit choisir entre abandon, partition territoriale et intégration forcée. La crise devient son équivalent tardif de la guerre d’Algérie et transforme toute sa politique ultramarine.
+
+## 14. La France intervient militairement en Pologne
+
+Après l’instauration de la loi martiale en 1981, Paris organise avec plusieurs pays européens une opération clandestine massive de soutien à Solidarność : argent, radios, imprimeries, renseignement et filières d’exfiltration.
+
+Les services soviétiques répliquent en France. Espionnage, assassinats et sabotages se multiplient.
+
+La France devient la principale puissance occidentale engagée dans la déstabilisation politique du bloc de l’Est. Lorsque celui-ci s’effondre, Varsovie considère Paris, et non Washington ou Bonn, comme son premier allié.
+
+## 15. La France fonde une union méditerranéenne
+
+Plutôt que de concentrer toute sa politique sur l’intégration avec l’Allemagne, Mitterrand lance une communauté associant France, Espagne, Italie, Grèce, Portugal, Algérie, Maroc et Tunisie.
+
+Elle commence par l’énergie, les migrations, les transports maritimes et les universités. Une banque méditerranéenne finance le développement du Maghreb en échange d’accords industriels et de mobilité.
+
+Cette union entre rapidement en concurrence avec la Communauté européenne du Nord. La France devient le pivot d’un ensemble démographiquement jeune, politiquement instable, mais capable de contrôler une grande partie des échanges entre Europe, Afrique et Moyen-Orient.
+
+### Les cinq plus fécondes
+
+Pour une vraie fresque uchronique, je retiendrais :
+
+1. **Mitterrand refuse la rigueur en 1983** : divergence économique majeure et parfaitement identifiable.
+2. **Le Minitel devient l’Internet européen** : conséquences mondiales jusqu’à aujourd’hui.
+3. **La cohabitation provoque une crise constitutionnelle** : très français, très politique.
+4. **Le Rainbow Warrior fait tomber l’Élysée** : excellent point de départ pour recomposer toute la gauche.
+5. **Une union méditerranéenne remplace le couple franco-allemand** : véritable monde alternatif géopolitique.
+
+La plus « années 1980 françaises », à mon sens, serait une combinaison des trois premières : **Mitterrand refuse la rigueur, quitte le système monétaire européen et construit une économie socialiste informatisée autour du Minitel, des nationalisations et d’un marché méditerranéen protégé.**
 
 ---
 
-## VIII. La France des années 1990
+# VII. Scénario développé : Able Archer
 
-### 94. Maastricht est rejeté en 1992
+### 16. **La France croit qu’Able Archer est le début d’une guerre nucléaire américaine**
 
-Le « non » l’emporte de très peu. Mitterrand refuse de faire revoter les Français et le traité entre en crise dans toute l’Europe.
+Pour rendre l’hypothèse solide, la France n’ignorerait pas forcément qu’un exercice occidental est en cours ; elle ignorerait **sa nature exacte, son calendrier et surtout sa phase simulant les procédures d’emploi nucléaire**. En 1983, la France appartient toujours à l’Alliance atlantique, mais demeure hors du commandement militaire intégré et n’est pas représentée au Groupe des plans nucléaires. Elle dispose donc de liaisons avec l’OTAN, sans participer pleinement à ses mécanismes de planification nucléaire. Able Archer 83 se déroule du 7 au 11 novembre et reproduit justement une escalade conduisant à une demande fictive d’autorisation nucléaire. ([nato.int](https://www.nato.int/en/about-us/nato-history/history-by-theme/my-country-and-nato/france-and-nato?utm_source=chatgpt.com))
 
-L’Allemagne, le Benelux et quelques partenaires poursuivent l’union monétaire sans la France. Paris défend une Europe confédérale fondée sur les États, les coopérations industrielles et une monnaie commune sans banque centrale souveraine.
+Dans l’uchronie, une combinaison d’erreurs bureaucratiques empêche l’information complète d’atteindre l’Élysée : message américain trop vague, note militaire classée au mauvais niveau, liaison française à Bruxelles tenue à l’écart et méfiance réciproque autour de la force de frappe indépendante.
 
-### 95. Le franc sort du SME en 1993
+Le 8 novembre, les services français observent soudain :
 
-Maastricht a été approuvé, mais la crise monétaire pousse le gouvernement Balladur à laisser flotter le franc plutôt que de sacrifier l’emploi.
+- une hausse spectaculaire des transmissions chiffrées entre commandements occidentaux ;
+- des mouvements d’unités nucléaires américaines ;
+- une mise en alerte soviétique en Allemagne de l’Est et en Pologne ;
+- le silence inhabituel de Moscou ;
+- des consultations anglo-américaines auxquelles Paris n’est pas associé.
 
-La monnaie se déprécie, les exportations repartent et l’industrie gagne temporairement en compétitivité. L’euro naît sans la France, qui reste politiquement centrale dans l’Union mais conserve durablement sa monnaie.
+La DGSE et l’état-major formulent alors deux hypothèses également catastrophiques : **Washington prépare une frappe préventive sans avoir averti la France**, ou **les États-Unis ont découvert qu’une attaque soviétique est imminente et refusent de partager leurs renseignements**.
 
-### 96. Bérégovoy reste au pouvoir après 1993
+Mitterrand convoque un conseil de défense restreint. La France augmente discrètement la disponibilité de ses sous-marins nucléaires, de ses Mirage IV et des missiles du plateau d’Albion. Les forces françaises stationnées en Allemagne reçoivent des instructions nationales, distinctes de celles de l’OTAN. La force de dissuasion française comprenait bien alors des composantes aérienne, terrestre et océanique indépendantes. ([defense.gouv.fr](https://www.defense.gouv.fr/sites/default/files/cesm/EtudesMarines4_L%27histoire-d%27une-Revolution.pdf?utm_source=chatgpt.com))
 
-La droite gagne les élections sans obtenir une majorité suffisamment solide. Mitterrand maintient Pierre Bérégovoy à la tête d’un gouvernement minoritaire.
+## La double méprise
 
-Chaque budget devient une crise et l’Élysée tente de gouverner par référendums. La Ve République révèle qu’elle sait organiser l’alternance mais beaucoup moins bien l’absence de majorité.
+C’est là que le scénario devient beaucoup plus dangereux que l’Able Archer historique.
 
-### 97. Balladur devient le candidat de la rupture
+Les Soviétiques observent la mise en alerte française. Puisque la France ne participe pas normalement à la planification nucléaire intégrée, ils en concluent que Paris a reçu séparément la confirmation d’une attaque occidentale réelle.
 
-En 1995, Balladur assume une ligne radicale : privatisations massives, réduction des dépenses, indépendance monétaire et entrée accélérée dans l’euro.
+La réaction française devient donc, pour Moscou, **la preuve indépendante que l’exercice n’est pas un exercice**.
 
-Chirac se repositionne en gaulliste social, souverainiste et défenseur des services publics. Le balladurisme devient un grand courant libéral européen, le chiraquisme absorbe une partie de l’électorat populaire et communiste.
+Inversement, Paris voit l’accroissement de la préparation soviétique et pense avoir correctement identifié une attaque imminente. Chaque camp considère la peur de l’autre comme une confirmation de sa propre analyse.
 
-### 98. Jacques Delors devient président en 1995
+Les Américains, eux, découvrent tardivement que la France a placé sa force nucléaire en posture renforcée sans coordination. Ils craignent qu’une initiative française autonome ne déclenche la guerre qu’Able Archer était seulement censé simuler.
 
-Delors accepte de se présenter et bat Chirac. Il accélère l’euro, la politique industrielle commune, l’impôt européen et la coopération militaire.
+## La nuit du 9 novembre
 
-Les grèves de 1995 deviennent alors une révolte contre une Europe technocratique incarnée directement par le président. La fracture entre classes diplômées européennes et classes populaires apparaît plus tôt et plus violemment.
+Un sous-marin français interrompt temporairement ses communications pour une raison technique. À Paris, certains responsables redoutent qu’il ait été détruit ou qu’il ait reçu l’ordre de se soustraire à une première frappe.
 
-### 99. Les grèves de 1995 renversent le gouvernement
+Mitterrand refuse cependant d’abandonner la décision française aux deux superpuissances. Il adresse simultanément un message à Reagan et à Andropov :
 
-Le mouvement s’étend aux salariés du privé, aux étudiants et aux services essentiels. Les syndicats réclament le retrait du plan Juppé puis la dissolution.
+> Toute action nucléaire entreprise en Europe sans consultation de la France sera considérée comme une menace directe contre ses intérêts vitaux.
 
-Chirac cède et renvoie Juppé. La victoire sociale entraîne une période d’occupations, de grèves reconductibles et de conseils locaux. Toute réforme majeure doit désormais être négociée avec un parlement informel des syndicats.
+Ce message, destiné à calmer les deux camps, produit l’effet inverse. Washington y voit la menace d’une action française indépendante. Moscou y lit la confirmation que les dirigeants occidentaux négocient déjà les conditions de la guerre.
 
-### 100. Chirac dissout l’Assemblée dès 1995
+La crise ne s’achève que lorsqu’un responsable britannique révèle enfin aux Français le scénario complet d’Able Archer. Paris comprend qu’il a pris les simulations américaines pour des préparatifs réels — exactement comme les services soviétiques.
 
-Le président cherche une majorité entièrement fidèle, mais la division entre chiraquiens et balladuriens fait perdre la droite.
+## Les conséquences
 
-Une cohabitation commence quelques semaines après la présidentielle. Chirac passe l’essentiel de son mandat avec un Premier ministre socialiste, ce qui affaiblit rapidement la fonction présidentielle et ouvre la voie à une réforme profonde du régime.
+La catastrophe évitée devient le grand traumatisme politique du premier septennat.
 
-### 101. Les attentats de 1995 installent un état d’urgence durable
+Mitterrand ne fait plus confiance aux mécanismes américains de l’Alliance. Il accélère les satellites de reconnaissance, les transmissions militaires autonomes et la création d’un système européen d’alerte avancée. La doctrine gaullienne d’indépendance nucléaire, qu’une partie de la gauche voulait encore réexaminer, devient intangible.
 
-Une nouvelle vague d’attaques frappe transports, écoles et administrations. Le gouvernement renforce les contrôles, la surveillance des lieux de culte et les expulsions administratives.
+Le scandale finit néanmoins par éclater. Chirac accuse Mitterrand d’avoir placé la France au bord de la guerre par amateurisme. Le Parti communiste affirme que Washington a délibérément exposé l’Europe à l’anéantissement. Les mouvements pacifistes exigent l’abandon des armes nucléaires, tandis que Chevènement défend au contraire une autonomie stratégique encore plus radicale.
 
-La législation antiterroriste des années 2000 apparaît une décennie plus tôt. Pasqua devient la figure dominante de la droite et peut viser sérieusement l’Élysée.
+La France et l’Allemagne occidentale entreprennent alors de construire une **structure européenne d’alerte et de consultation nucléaire**, précisément pour ne plus dépendre des informations américaines. La construction européenne des années 1980 prend une orientation militaire plutôt que monétaire.
 
-### 102. La guerre civile algérienne déborde en France
+Le plus intéressant est la révélation tardive, après l’ouverture des archives :
 
-Réseaux du gouvernement algérien, du FIS et des groupes armés s’affrontent sur le territoire français : assassinats, enlèvements, racket et guerre de renseignement.
+> **L’URSS avait pris un exercice pour une attaque. La France avait pris la peur soviétique pour la preuve de cette attaque. Et la mobilisation française avait convaincu les Soviétiques qu’ils avaient raison.**
 
-Certaines banlieues deviennent les théâtres politiques d’un conflit extérieur. L’État crée une administration spéciale chargée de la question franco-algérienne, presque un gouvernement parallèle.
-
-### 103. La France intervient directement en Algérie
-
-Après plusieurs massacres et attentats en métropole, Paris juge que le régime algérien risque de s’effondrer. Des forces françaises sécurisent ports, installations gazières et zones côtières.
-
-L’intervention limitée s’étend. La France se retrouve engagée contre des groupes islamistes sur le territoire de son ancienne colonie, trente ans après l’indépendance. La guerre devient le Vietnam français des années 1990.
-
-### 104. Le Rwanda fait tomber le pouvoir français
-
-Des documents et témoignages révèlent publiquement l’étendue des relations entre Paris et le régime rwandais avant le génocide. Une commission parlementaire met en cause l’Élysée, l’état-major et plusieurs ministres.
-
-Le scandale devient un Watergate français : démissions, procès, rupture entre pouvoir civil et armée, contrôle parlementaire des interventions et effondrement précoce de la Françafrique.
-
-### 105. La France refuse la guerre du Kosovo
-
-Chirac estime que l’OTAN ne peut bombarder la Serbie sans mandat explicite de l’ONU. Paris bloque l’usage de certaines structures alliées et refuse plusieurs facilités militaires.
-
-Washington et Londres interviennent sans la France. Paris se rapproche de Moscou et devient le chef d’une Europe hostile aux interventions humanitaires occidentales. La rupture transatlantique de 2003 a lieu dès 1999.
-
-### 106. Les essais nucléaires de 1995 tournent à la catastrophe
-
-Un essai à Mururoa provoque une fuite radioactive ou un effondrement géologique incontestable. Les États du Pacifique exigent une enquête internationale et rappellent leurs ambassadeurs.
-
-La légitimité de la dissuasion française est remise en cause. La France peut conserver l’arme nucléaire tout en perdant politiquement la capacité de la moderniser.
-
-### 107. Le Minitel absorbe l’Internet français
-
-France Télécom comprend assez tôt la menace et transforme chaque terminal Minitel en passerelle vers le réseau mondial.
-
-Les services administratifs, bancaires et médiatiques restent regroupés dans un espace contrôlé : identité vérifiée, paiement à la minute, annuaire central et responsabilité légale des éditeurs. La France possède un Internet souverain, efficace mais fermé, cher et surveillé.
-
-### 108. La victoire de 1998 devient un projet politique
-
-Chirac transforme le « black-blanc-beur » en doctrine nationale. Un ministère de l’Intégration est créé, les investissements dans les banlieues et les transports augmentent et des statistiques contrôlées mesurent les discriminations.
-
-La droite se fracture entre républicains intégrateurs et nationalistes. La France tente consciemment de construire un patriotisme multiculturel centralisé fondé sur le sport, l’école, le service public et la citoyenneté.
-
+Une véritable **hallucination stratégique à trois**, dans laquelle la force de frappe censée protéger l’indépendance française manque de provoquer la guerre parce que Paris est trop indépendant pour savoir ce que font ses propres alliés.
 
 ---
 
-## IX. La France des années 2020
+# VIII. France des années 1990
 
-### 109. L’état d’urgence sanitaire devient permanent
+Voici quinze pistes centrées sur la **France des années 1990**, avec des divergences politiques, sociales, militaires et technologiques suffisamment fortes pour produire de vrais mondes alternatifs.
 
-La pandémie de 2020 est plus grave : hôpitaux débordés, pénuries locales et plusieurs membres du gouvernement hospitalisés. L’état d’urgence sanitaire n’est jamais complètement levé.
+## 1. Maastricht est rejeté en 1992
 
-Il devient un régime constitutionnel permettant de fermer des territoires, réquisitionner des entreprises, limiter les déplacements et imposer une identité sanitaire numérique. Après le Covid, cet appareil sert contre les canicules, les épizooties, la pollution ou les pénuries d’eau. Un département peut être placé en quarantaine administrative pour presque toute crise majeure.
+Le « non » l’emporte de très peu. Mitterrand refuse de refaire voter immédiatement les Français et le traité entre en crise à l’échelle européenne.
 
-### 110. La France produit le premier vaccin occidental
+L’Allemagne, le Benelux et quelques partenaires poursuivent l’union monétaire sans la France. Paris tente de constituer une Europe confédérale, fondée sur les États, les coopérations industrielles et une monnaie commune sans banque centrale souveraine.
 
-Un laboratoire français obtient dès l’été 2020 un vaccin efficace et facilement transportable. Paris vaccine rapidement sa population puis fournit l’Afrique francophone, le Maghreb et l’Europe du Sud.
+La décennie française est dominée par une question : **la France doit-elle rejoindre l’Europe allemande ou construire sa propre Europe ?**
 
-La France retrouve une influence mondiale par la pharmacie, la logistique et la diplomatie sanitaire. Un grand pôle public du médicament est créé ; la souveraineté pharmaceutique devient l’équivalent contemporain du programme nucléaire.
+## 2. Maastricht est approuvé, mais le franc sort du SME en 1993
 
-### 111. Le confinement provoque une révolution administrative
+La crise monétaire européenne devient incontrôlable. Le gouvernement Balladur refuse de sacrifier l’emploi et laisse flotter le franc.
 
-Le télétravail révèle que de nombreuses administrations centrales peuvent fonctionner hors de Paris. Le gouvernement décide de répartir les ministères : Industrie à Saint-Étienne, Agriculture à Clermont-Ferrand, Numérique à Rennes, Outre-mer à Marseille, Transition écologique à Grenoble.
+La monnaie se déprécie, les exportations repartent et l’industrie française gagne temporairement en compétitivité. Mais l’entrée dans l’euro devient pratiquement impossible.
 
-Paris reste capitale politique mais cesse d’être la capitale administrative. Des dizaines de milliers de fonctionnaires sont déplacés et la France réalise en quelques années la décentralisation que personne n’avait réussi à imposer.
+La France reste dans l’Union européenne tout en conservant durablement sa monnaie. L’euro naît comme monnaie germano-beneluxienne, tandis que Paris devient le chef des États européens hostiles à la discipline monétaire allemande.
 
-### 112. AUKUS provoque une rupture franco-américaine
+## 3. Bérégovoy reste au pouvoir après 1993
 
-Après la perte du contrat australien, Paris rappelle durablement ses ambassadeurs, quitte de nouveau le commandement intégré de l’OTAN et bloque plusieurs initiatives américaines.
+La droite remporte les législatives, mais avec une majorité insuffisante. Mitterrand refuse la cohabitation classique et maintient Pierre Bérégovoy à Matignon à la tête d’un gouvernement minoritaire.
 
-La France forme un pacte indo-pacifique autonome avec l’Inde, l’Indonésie et des États insulaires. Elle militarise ses territoires du Pacifique et vend armes, sous-marins et réacteurs aux puissances qui veulent échapper à la fois aux États-Unis, à la Chine et à la Russie.
+Le régime entre dans une paralysie complète. Chaque budget menace de provoquer une crise. La droite réclame la démission du président, tandis que l’Élysée tente de gouverner par référendums.
 
-### 113. Marine Le Pen gagne en 2022 sans majorité
+La Ve République découvre un défaut majeur : elle sait gérer l’alternance, mais beaucoup moins bien l’absence de majorité.
 
-Marine Le Pen remporte la présidentielle mais échoue aux législatives. Une présidente nationaliste contrôle diplomatie, armées et haute administration, tandis qu’un gouvernement parlementaire centriste ou de gauche conduit la politique intérieure.
+## 4. Balladur se présente comme le candidat de la rupture en 1995
 
-L’Élysée tente de gouverner par référendums et consultations directes. Matignon refuse certaines orientations. Diplomates, préfets et chefs militaires doivent déterminer à quelle autorité obéir. La Ve République devient une monarchie élective bicéphale.
+Au lieu d’apparaître comme un conservateur rassurant, Balladur assume une ligne beaucoup plus radicale : privatisations massives, réduction des dépenses publiques, indépendance de la Banque de France et entrée accélérée dans l’euro.
 
-### 114. La France impose une zone de sécurité en Ukraine
+Chirac se repositionne alors comme gaulliste social, souverainiste et protecteur des services publics.
 
-Au printemps 2022, Paris considère que la chute d’Odessa couperait définitivement l’Ukraine de la mer. Des forces françaises et européennes sont déployées dans le sud-ouest ukrainien sous couverture humanitaire.
+La présidentielle oppose deux droites presque irréconciliables. Le balladurisme devient un grand courant libéral européen, tandis que le chiraquisme absorbe une partie de l’électorat populaire et communiste.
 
-La Russie évite d’abord l’affrontement direct, mais incidents de drones, navires contrôlés et soldats capturés se multiplient. La France mobilise ses réserves, relance une forme de conscription et place l’industrie de défense sous contrôle public. L’Europe se divise entre ceux qui suivent Paris et ceux qui refusent le risque nucléaire.
+## 5. Jacques Delors devient président en 1995
 
-### 115. La France devient l’arsenal de l’Europe
+Delors accepte finalement de se présenter et bat Chirac au second tour.
 
-La guerre en Ukraine convainc Paris que la production militaire privée est trop lente. L’État contrôle directement une grande partie de l’industrie de défense.
+Il transforme la présidence française en moteur de l’intégration européenne : euro accéléré, politique industrielle commune, impôt européen et coopération militaire renforcée.
 
-Des usines civiles fabriquent blindés, drones et munitions. Un service national industriel envoie les jeunes dans les arsenaux, la cybersécurité ou les infrastructures critiques. En 2030, la France fournit une grande partie des armes européennes et devient un État-condottiere industriel.
+Mais son gouvernement affronte rapidement une France socialement épuisée. Les grèves de 1995 deviennent un soulèvement contre une Europe technocratique incarnée directement par le président.
 
-### 116. La réforme des retraites renverse le régime
+La fracture entre classes diplômées européennes et classes populaires apparaît dix ans plus tôt et de manière beaucoup plus violente.
 
-En 2023, la réforme provoque une grève générale durable. Raffineries, chemins de fer, ports, déchets et centrales cessent progressivement de fonctionner. Des municipalités et syndicats organisent le ravitaillement local.
+## 6. Les grèves de 1995 renversent le gouvernement
 
-Le gouvernement tombe, le président dissout l’Assemblée et perd les élections. La crise débouche sur une VIe République sociale : président affaibli, référendum d’initiative citoyenne et chambre économique représentant syndicats, entreprises, professions et collectivités.
+Le mouvement ne s’épuise pas. Les cheminots, fonctionnaires, étudiants et salariés du privé coordonnent leurs actions. Une partie des syndicats réclame le retrait complet du plan Juppé, puis la dissolution de l’Assemblée.
 
-### 117. Les émeutes de 2023 deviennent une insurrection urbaine
+Chirac finit par céder et renvoie Juppé. Mais la victoire sociale déclenche une vague durable d’occupations, de grèves reconductibles et de conseils locaux.
 
-Les violences se prolongent et s’organisent autour d’attaques contre préfectures, commissariats, prisons, transports et dépôts logistiques.
+La France entre dans une période de **démocratie sociale conflictuelle**, où chaque réforme majeure doit être négociée avec une sorte de parlement informel des syndicats.
 
-L’armée protège les infrastructures tandis que des maires créent des gardes municipales et des habitants des groupes d’autodéfense. L’État finit par négocier des territoires urbains autonomes sous contrat, dotés de fiscalités, polices et politiques scolaires spécifiques.
+## 7. Chirac dissout l’Assemblée dès 1995
 
-### 118. Marseille est placée sous tutelle antinarcotrafics
+Il estime qu’il doit disposer immédiatement d’une majorité entièrement fidèle. La campagne législative prolonge sa victoire présidentielle, mais les balladuriens refusent de se retirer.
 
-Une série d’assassinats, de corruptions et d’attentats conduit l’État à suspendre le conseil municipal. Un haut-commissaire contrôle police, port, douanes, urbanisme et marchés publics.
+La droite se fracture et la gauche obtient une majorité relative. La première cohabitation du septennat commence quelques semaines après l’élection présidentielle.
 
-Des immeubles saisis deviennent casernes, écoles ou logements administrés. Le modèle est ensuite étendu à d’autres villes : la **préfecture de souveraineté** devient une administration d’exception appliquée à certaines portions de la métropole.
+Chirac passe presque toute sa présidence à gouverner avec un Premier ministre socialiste. La fonction présidentielle perd rapidement son autorité, ouvrant la voie à une réforme constitutionnelle bien plus profonde que le simple quinquennat.
 
-### 119. La Nouvelle-Calédonie devient une guerre d’indépendance
+## 8. Les attentats de 1995 provoquent un état d’urgence durable
 
-Les affrontements de 2024 ne sont pas contenus. Les indépendantistes administrent certaines zones, les loyalistes organisent des milices et l’armée tient Nouméa, les mines et les axes principaux.
+Après les attaques attribuées aux réseaux islamistes algériens, une nouvelle vague d’attentats frappe transports, écoles et administrations.
 
-L’Australie et les pays océaniens demandent une internationalisation. Paris refuse l’abandon en raison du nickel, de la zone maritime et de la stratégie indo-pacifique. La crise relance la question de savoir si la France est une nation européenne ou une puissance archipélagique mondiale.
+Le gouvernement instaure un état d’urgence national, renforce les contrôles d’identité, surveille les mosquées et permet l’expulsion rapide des étrangers soupçonnés de liens avec les groupes armés.
 
-### 120. La crise calédonienne transforme la France en fédération
+La législation antiterroriste des années 2000 apparaît avec une décennie d’avance. La société française entre plus tôt dans le conflit entre sécurité, immigration, islam et libertés publiques.
 
-Paris comprend qu’aucun statut particulier ordinaire ne stabilisera l’archipel. La Nouvelle-Calédonie devient un État associé avec constitution, citoyenneté et veto minier.
+Pasqua devient la figure centrale de la droite et peut sérieusement viser l’Élysée.
 
-La Polynésie, la Corse, la Martinique et la Guyane demandent des statuts comparables. La Constitution est réécrite et la France devient une fédération asymétrique : République européenne, États océaniens associés, collectivités caribéennes et territoires stratégiques.
+## 9. La guerre civile algérienne déborde en France
 
-### 121. La dissolution de 2024 met fin à la Ve République
+Les réseaux du gouvernement algérien, du FIS et des groupes armés s’affrontent directement sur le territoire français : assassinats d’opposants, enlèvements, racket communautaire et règlements de comptes.
 
-Les élections produisent trois blocs incapables de former une majorité. Aucun gouvernement ne dure, les budgets sont rejetés et les motions de censure se succèdent.
+Paris ne sait plus s’il doit soutenir Alger, négocier avec les islamistes ou protéger les populations franco-algériennes contre les deux camps.
 
-Le président multiplie les cabinets techniques, mais certaines procédures d’exception sont bloquées. Une convention constitutionnelle doit choisir entre régime présidentiel, parlementarisme proportionnel et démocratie référendaire. La Ve République tombe sous l’effet d’un tableau budgétaire impossible à équilibrer.
+Certaines banlieues deviennent les terrains politiques d’une guerre étrangère. L’État crée une administration spéciale chargée des réseaux algériens, presque un gouvernement parallèle de la question franco-algérienne.
 
-### 122. Les Jeux olympiques fondent l’État algorithmique
+La relation entre les deux pays ressemble progressivement à une guerre civile transméditerranéenne.
 
-Les dispositifs de vidéosurveillance, d’accréditation, de circulation contrôlée et de coordination policière mis en place pour Paris 2024 sont conservés.
+## 10. La France intervient directement en Algérie
 
-Ils servent ensuite à gérer manifestations, transports, délinquance, pollution et foules. L’identité civique numérique regroupe titres de transport, démarches, données sanitaires et accès à certaines zones. La France devient une bureaucratie prédictive qui modifie préventivement les comportements collectifs.
+Après une série de massacres et d’attentats en France, le gouvernement conclut que le régime algérien risque de s’effondrer.
 
-### 123. La France devient la centrale électrique et informatique de l’Europe
+Des forces françaises sécurisent les ports, les installations gazières et certaines zones côtières sous prétexte d’évacuer les ressortissants. L’intervention, censée être limitée, s’étend.
 
-La relance nucléaire est accélérée : procédures d’urgence, financement public massif, nouveaux EPR, petits réacteurs et renaissance des filières techniques.
+La France se retrouve engagée dans une guerre contre des groupes islamistes sur le territoire de son ancienne colonie, trente ans après l’indépendance. Alger dénonce un retour colonial tout en dépendant du soutien militaire français.
 
-L’électricité abondante attire centres de données, semi-conducteurs, usines automatisées et laboratoires d’intelligence artificielle. EDF fusionne avec des acteurs numériques et forme un conglomérat public d’énergie, cloud, calcul scientifique et IA souveraine. Les autres Européens produisent les données ; la France fournit l’électricité et les machines qui les pensent.
+Cette guerre peut devenir le « Vietnam français » des années 1990.
 
-### 124. La Fronde anti-américaine de 2026
+## 11. La responsabilité française au Rwanda fait tomber le pouvoir
 
-L’administration Trump impose des sanctions secondaires à une grande entreprise française, menace de suspendre certains renseignements, composants aéronautiques et services numériques, et utilise la protection américaine comme instrument de chantage.
+Dès 1994 ou 1995, des documents et témoignages démontrent publiquement l’étendue des relations entre Paris et le régime rwandais avant le génocide.
 
-Le gouvernement français considère qu’il ne s’agit plus d’un conflit commercial mais d’une tentative de mise sous tutelle stratégique. Une coalition improbable se forme : gaullistes, gauche radicale, nationalistes, écologistes, industriels, militaires et agriculteurs s’opposent à Washington pour des raisons différentes.
+Une commission parlementaire particulièrement offensive met directement en cause l’Élysée, l’état-major et plusieurs ministres.
 
-Le président proclame qu’aucune alliance ne donne un droit de commandement sur la France et lance un plan d’indépendance : sortie du commandement intégré de l’OTAN, réduction des composants américains dans les armements, taxation des plateformes, cloud national, système de paiement autonome, contrats stratégiques en euros et préférence européenne dans la défense, l’énergie, le numérique et l’espace.
+Le scandale devient l’équivalent français du Watergate : démissions, procès, rupture entre pouvoir civil et armée, réforme complète de la politique africaine.
 
-Washington riposte par des droits de douane et des sanctions ciblant luxe, vin, aéronautique et pharmacie. Paris bloque des marchés publics américains, certaines acquisitions, des accès militaires et des transferts de données. Le découplage se révèle douloureux : logiciels indisponibles, pièces manquantes, banques menacées et entreprises exportatrices affolées. La fronde devient une économie de mobilisation.
+La France abandonne la logique du « pré carré » et place ses interventions africaines sous contrôle parlementaire. La Françafrique peut commencer à s’effondrer quinze ans plus tôt.
 
-La France propose un **Pacte européen de non-coercition** : riposte commune à toute sanction américaine, commandes militaires européennes, contrats publics en euros, agence de renseignement technique et consultation nucléaire. L’Europe se divise entre un bloc atlantique mené par Varsovie et les pays nordiques, et un bloc autonome conduit par Paris.
+## 12. La France refuse d’intervenir au Kosovo
 
-Lorsque Washington menace implicitement sa garantie nucléaire, Paris étend ses intérêts vitaux à certains partenaires et crée un Conseil européen de consultation nucléaire sans abandonner la décision finale. La France devient protecteur, armurier, créancier stratégique et puissance nucléaire d’une partie du continent.
+Chirac considère que l’OTAN ne peut bombarder la Serbie sans mandat explicite des Nations unies. La France bloque l’usage des structures atlantiques et refuse le survol de son territoire par certaines missions.
 
-Trois issues ont été envisagées :
+L’Alliance atlantique entre en crise. Washington et Londres conduisent l’opération sans Paris, tandis que l’Allemagne hésite à s’engager.
 
-- **Victoire gaullienne :** Trump recule et un nouveau traité reconnaît l’autonomie européenne.
-- **Désastre économique :** l’Europe orientale et l’Allemagne refusent de suivre, les entreprises françaises sont isolées et le gouvernement tombe.
-- **Découplage autoritaire réussi :** la France devient indépendante mais impose contrôle des capitaux, cloud souverain, identité numérique et surveillance des influences étrangères.
+La France se rapproche diplomatiquement de la Russie et devient le chef d’un camp européen hostile aux interventions humanitaires occidentales.
 
-L’ensemble prend le nom de **Fronde occidentale** : une rébellion à l’intérieur même du camp occidental, sans alignement sur Moscou ou Pékin.
+La rupture avec les États-Unis, historiquement visible en 2003, se produit dès 1999.
+
+## 13. Les essais nucléaires de 1995 tournent à la catastrophe
+
+Un essai souterrain à Mururoa provoque une fuite radioactive importante, un effondrement géologique ou une contamination maritime incontestable.
+
+Les États du Pacifique exigent une enquête internationale. Les manifestations antinucléaires gagnent la métropole. Plusieurs gouvernements rappellent leurs ambassadeurs.
+
+La légitimité de la dissuasion française elle-même est remise en cause. La gauche, les écologistes et une partie du centre réclament l’abandon des essais et une doctrine nucléaire strictement européenne.
+
+La France peut conserver la bombe, mais perdre la possibilité politique de la moderniser.
+
+## 14. Le Minitel absorbe l’Internet français
+
+France Télécom comprend assez tôt que l’Internet représente une menace et décide non pas de lui résister, mais de le nationaliser commercialement.
+
+Chaque terminal Minitel devient une passerelle vers le réseau mondial. Les services administratifs, bancaires, commerciaux et médiatiques français restent regroupés dans un espace contrôlé par l’opérateur public.
+
+La France développe un **Internet souverain avant l’heure** : identité vérifiée, paiement à la minute, annuaire central et responsabilité légale des éditeurs.
+
+Les entreprises françaises dominent leur marché intérieur, mais les internautes vivent dans un réseau fermé, coûteux et étroitement surveillé.
+
+## 15. La victoire de 1998 devient un projet politique durable
+
+Le succès de l’équipe de France ne reste pas un simple moment d’enthousiasme. Chirac transforme le « black-blanc-beur » en doctrine nationale.
+
+Un grand ministère de l’Intégration est créé. Les investissements dans les banlieues, les écoles, les transports et la lutte contre les discriminations augmentent brutalement. Une forme de statistique ethnique contrôlée est introduite pour mesurer les inégalités.
+
+La droite se fracture entre républicains intégrateurs et nationalistes. Le Front national subit des scissions, mais une réaction identitaire puissante apparaît ailleurs.
+
+La France tente consciemment de construire un **patriotisme multiculturel centralisé**, fondé sur le sport, l’école, le service public et la citoyenneté.
+
+## Quelques combinaisons particulièrement fécondes
+
+**La France hors de l’euro** : Maastricht passe, mais la crise monétaire de 1993 contraint Paris à conserver le franc. La construction européenne continue, avec une France politiquement centrale mais monétairement extérieure.
+
+**La guerre franco-algérienne des années 1990** : attentats en métropole, effondrement progressif d’Alger, intervention française puis enlisement. Cela recompose entièrement la droite, les banlieues, l’armée et la politique méditerranéenne.
+
+**La République syndicale de 1995** : le mouvement social renverse Juppé et impose une institution permanente de négociation nationale. La France devient plus corporatiste, plus sociale et beaucoup plus difficile à réformer.
+
+**Le Watergate rwandais** : les révélations sur le Rwanda brisent l’Élysée, détruisent une partie de la haute hiérarchie militaire et mettent fin à la Françafrique.
+
+**Le Minitel souverain** : la France entre dans le XXIe siècle avec son propre réseau numérique, ses plateformes publiques et une conception très administrative de la liberté en ligne.
 
 ---
 
-## X. Scénarios composites et croisements proposés
+# IX. France des années 2020
 
-### 125. Villon dirige secrètement le CNRS hermétique
+Oui. La décennie est déjà chargée en points de divergence : création de l’état d’urgence sanitaire en mars 2020, crise AUKUS en 2021, guerre en Ukraine et retrait du Mali en 2022, réforme des retraites et émeutes urbaines en 2023, crise calédonienne puis dissolution de l’Assemblée en 2024, sur fond de relance nucléaire. ([legifrance.gouv.fr](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000041746313/?utm_source=chatgpt.com))
 
-L’immortel François Villon prend le contrôle de l’institution fondée par les Hermétiques. Il se dissimule derrière plusieurs générations d’académiciens et utilise la recherche comme instrument de domination clandestine de la France.
+## 1. La France devient une démocratie sanitaire permanente
 
-### 126. Nostradamus prévoit la fission nucléaire
+En mars 2020, l’épidémie est plus grave qu’historiquement : hôpitaux débordés, pénuries alimentaires locales, plusieurs membres du gouvernement hospitalisés.
 
-Nostradamus aperçoit la fission mais rédige ses calculs sous forme de quatrains incompréhensibles. Joliot-Curie est le premier à les décoder, ce qui permet à la France de construire sa bombe en 1940.
+L’état d’urgence sanitaire n’est jamais complètement levé. Il devient un régime constitutionnel permanent permettant au gouvernement de fermer des territoires, réquisitionner des entreprises, limiter les déplacements et imposer une identité sanitaire numérique.
 
-### 127. Marianne affronte Villon
+Après la pandémie, cet appareil est réutilisé contre les canicules, les épizooties, la pollution et les pénuries d’eau. La France devient un État capable de mettre administrativement un département « en quarantaine » pour presque n’importe quelle crise.
 
-L’intelligence artificielle républicaine découvre qu’un immortel manipule la France depuis cinq siècles. Une guerre oppose souveraineté algorithmique et souveraineté poétique : données, procédures et transparence contre mémoire, langue et réseaux clandestins.
+## 2. La France produit le premier vaccin occidental
 
-### 128. Jean Moulin fonde l’Europe comme réseau de résistance permanent
+Un laboratoire français obtient dès l’été 2020 un vaccin efficace et facilement transportable.
 
-Moulin survivant transpose les méthodes clandestines du CNR à la construction européenne. L’Europe n’est pas d’abord une administration économique, mais une architecture de cellules, de solidarités et de contre-pouvoirs conçue pour résister à toute occupation ou tyrannie future.
+Paris vaccine rapidement sa population, puis fournit prioritairement l’Afrique francophone, le Maghreb et l’Europe du Sud. La France retrouve brutalement une influence mondiale par la pharmacie, la logistique médicale et la diplomatie sanitaire.
 
-### 129. La France atomique lance une croisade technologique
+L’État crée un gigantesque pôle public du médicament. La souveraineté pharmaceutique devient ce que le nucléaire était dans les années 1970 : une industrie stratégique, centralisée et presque sacrée.
 
-Après avoir obtenu l’arme nucléaire en 1940, la France victorieuse reprend l’ancien rêve du Père Joseph : une croisade pour Jérusalem, non plus seulement religieuse mais scientifique et industrielle, organisée par les Hermétiques et soutenue par une logistique atomique.
+## 3. Le confinement déclenche une révolution administrative
 
-### 130. L’Allemagne franco-germanophone devient le cœur du Frenchpunk
+Le télétravail forcé révèle que des pans entiers de l’administration peuvent fonctionner sans présence physique, tandis que d’autres services s’effondrent.
 
-L’Allemagne parlant un sabir franco-germanique devient le principal foyer culturel du Frenchpunk. Paris accuse Berlin de s’être approprié Bocuse, Nietzsche, de Gaulle et l’esthétique française, tandis que l’Europe centrale réinterprète la culture hexagonale à une échelle industrielle.
+Le gouvernement décide de supprimer massivement les administrations centrales parisiennes et répartit les ministères sur le territoire : Industrie à Saint-Étienne, Agriculture à Clermont-Ferrand, Numérique à Rennes, Outre-mer à Marseille, Transition écologique à Grenoble.
 
-### 131. La France fédérale de 1793
+Paris reste capitale politique, mais cesse d’être la capitale administrative. Des dizaines de milliers de fonctionnaires sont déplacés. La France réalise en trois ans une décentralisation que personne n’avait réussi à imposer depuis 1789.
 
-Le fédéralisme girondin réussit et restructure durablement le pays. Cette France régionale peut être plus résiliente en 1940, plus souple avec la Corse et les colonies, mais beaucoup plus difficile à mobiliser et à gouverner.
+## 4. AUKUS provoque la rupture franco-américaine
 
-### 132. La France exilée à Alger en 1940
+Après la perte du contrat australien, Paris rappelle durablement ses ambassadeurs, quitte de nouveau le commandement intégré de l’OTAN et bloque plusieurs opérations américaines en Europe.
 
-La poursuite de la guerre depuis l’Afrique du Nord est développée comme une grande fresque politique mêlant Mandel, de Gaulle, Moulin, Darlan, l’Empire et les Américains. La victoire a un prix : reconnaître que l’Afrique du Nord a sauvé la République et ne peut plus être gouvernée comme auparavant.
+La France forme un **pacte indo-pacifique autonome** avec l’Inde, l’Indonésie et plusieurs États insulaires. Elle militarise davantage la Nouvelle-Calédonie, la Polynésie et La Réunion.
 
-### 133. L’Europe nucléaire de De Gaulle
+La rupture pousse aussi Paris à vendre sous-marins, avions et réacteurs à des pays que Washington juge peu fiables. La France devient l’armurier des puissances qui veulent échapper simultanément aux États-Unis, à la Chine et à la Russie.
 
-La dissuasion française devient le point de départ de l’intégration européenne. L’Europe-puissance naît d’un commandement nucléaire commun plutôt que des politiques agricoles et commerciales, au prix d’une crise permanente de légitimité.
+## 5. Marine Le Pen gagne en 2022, mais sans majorité
 
-### 134. Le socialisme informatisé de 1983
+Elle remporte la présidentielle, puis échoue à obtenir une majorité législative.
 
-Mitterrand refuse la rigueur, quitte le système monétaire européen et construit une économie socialiste informatisée autour du Minitel, des nationalisations et d’un marché méditerranéen protégé.
+La France entre dans une cohabitation inversée : une présidente nationaliste contrôle la diplomatie, les armées et la haute administration, tandis qu’un gouvernement parlementaire centriste ou de gauche contrôle la politique intérieure.
 
-La France associe contrôle des capitaux, planification numérique, secteur public et diplomatie du Sud. Elle devient un modèle concurrent à la fois du néolibéralisme anglo-saxon et du communisme soviétique.
+L’Élysée organise ses propres consultations populaires et tente de gouverner par référendums. Matignon refuse d’appliquer certaines orientations présidentielles. Les préfets, diplomates et chefs militaires doivent déterminer à quelle autorité ils obéissent réellement.
 
-### 135. La France hors de l’euro mais au centre de l’Europe
+La Ve République se transforme en monarchie élective bicéphale.
 
-Maastricht est approuvé, mais la crise monétaire de 1993 contraint Paris à conserver le franc. La France reste une grande puissance politique et militaire de l’Union tout en demeurant extérieure à sa monnaie principale.
+## 6. La France impose une zone de sécurité en Ukraine
 
-### 136. La guerre franco-algérienne des années 1990
+Au printemps 2022, Paris considère que la chute d’Odessa couperait définitivement l’Ukraine de la mer. Des unités françaises et européennes sont déployées dans le sud-ouest ukrainien sous prétexte de mission humanitaire.
 
-Les attentats en métropole, l’effondrement progressif du régime algérien et l’intervention militaire française se combinent en une guerre transméditerranéenne. Elle recompose l’armée, la droite, les banlieues, les services secrets et les relations entre citoyens français et algériens.
+La Russie évite d’abord de les attaquer directement, mais des incidents se multiplient : drones abattus, navires contrôlés, militaires capturés.
 
-### 137. La République syndicale de 1995
+La France devient la puissance occidentale la plus engagée dans la guerre. Elle mobilise ses réserves, relance la conscription partielle et place son industrie de défense sous contrôle gouvernemental.
 
-Les grèves renversent le gouvernement et imposent une institution permanente de négociation nationale. La France devient plus corporatiste, plus sociale et beaucoup plus difficile à réformer, chaque grand choix exigeant l’accord des syndicats et corps organisés.
+L’Europe se divise non plus entre atlantistes et souverainistes, mais entre États prêts à suivre la France et États refusant de risquer une guerre nucléaire pour Odessa.
 
-### 138. Le Watergate rwandais
+## 7. La France devient l’arsenal de l’Europe
 
-Les révélations sur le Rwanda brisent l’Élysée, détruisent une partie de la haute hiérarchie militaire et mettent fin à la Françafrique. La politique extérieure passe sous contrôle parlementaire étroit.
+La guerre en Ukraine convainc Paris que la production militaire privée est trop lente. L’État nationalise ou contrôle directement une grande partie des industries de défense.
 
-### 139. Le Minitel souverain
+Des usines automobiles sont converties à la fabrication de blindés, drones et munitions. Un service national industriel permet aux jeunes de travailler six mois dans les arsenaux, la cybersécurité ou les infrastructures critiques.
 
-La France entre dans le XXIe siècle avec son propre réseau numérique, ses plateformes publiques et une conception administrative de la liberté en ligne. L’identité, les paiements et la publication sont centralisés, assurant souveraineté et contrôle au prix d’un espace numérique fermé.
+Cette économie de guerre n’est jamais démantelée. En 2030, la France exporte moins de produits civils, mais fournit une grande partie des armes européennes.
 
-### 140. La dissolution détruit la Ve République
+Le pays devient une sorte d’**État-condottiere industriel**, capable d’armer rapidement n’importe quel allié — moyennant concessions diplomatiques, minières ou énergétiques.
 
-La crise parlementaire ouverte en 2024 se prolonge jusqu’à rendre le régime ingouvernable. La nouvelle Constitution naît non d’une révolution ou d’une guerre, mais de l’impossibilité répétée de former une majorité et de voter un budget.
+## 8. La réforme des retraites renverse le régime
 
-### 141. La France fédérale naît de la Nouvelle-Calédonie
+En 2023, l’utilisation des procédures constitutionnelles pour adopter la réforme provoque non seulement des manifestations, mais une grève générale prolongée.
 
-L’incapacité à stabiliser l’archipel oblige Paris à reconnaître des souverainetés superposées. Le modèle calédonien s’étend aux autres territoires et détruit progressivement le vieux principe d’uniformité jacobine.
+Raffineries, chemins de fer, ports, collecte des déchets et centrales électriques cessent progressivement de fonctionner. Plusieurs grandes villes organisent leur propre ravitaillement avec les syndicats et les municipalités.
 
-### 142. L’État-condottiere naît de la guerre en Ukraine
+Le gouvernement tombe. Le président refuse d’abandonner la réforme et dissout l’Assemblée, mais les élections produisent une majorité hostile à l’Élysée.
 
-La mobilisation industrielle, l’expansion des arsenaux et l’engagement en Ukraine transforment la France en fournisseur de sécurité pour l’Europe. Elle compense ses faiblesses économiques par une efficacité militaire disproportionnée et monnaye sa protection.
+La crise débouche sur une **VIe République sociale** : président affaibli, référendum d’initiative citoyenne et chambre économique représentant syndicats, entreprises, professions et collectivités.
 
-### 143. Le colbertisme nucléaire et algorithmique
+## 9. Les émeutes de 2023 deviennent une insurrection urbaine
 
-EDF, les centres de calcul et une intelligence artificielle administrative fusionnent dans un grand système public. La France devient une puissance énergétique, numérique et bureaucratique gouvernant en temps réel par modèles prédictifs.
+Les violences ne diminuent pas après quelques nuits. Elles se structurent, touchent durablement les transports et s’accompagnent d’attaques contre des préfectures, commissariats, prisons et dépôts logistiques.
 
-### 144. La France réussit trop bien
+L’État déploie l’armée pour protéger les infrastructures. Des maires organisent des gardes municipales ; certains habitants constituent des groupes d’autodéfense.
 
-Fil rouge général de nombreux scénarios : la France découvre plus tôt une forme de puissance anormale — scientifique, clandestine, linguistique, institutionnelle, nucléaire ou numérique — puis doit vivre avec les conséquences monstrueuses de sa réussite.
+Deux modèles apparaissent alors :
 
-Son problème n’est pas seulement de gagner. Il est de survivre à l’instrument qui lui a permis de gagner.
+- quartiers placés sous administration sécuritaire directe ;
+- municipalités négociant avec associations, familles et réseaux locaux.
+
+La France finit par créer des **territoires urbains autonomes sous contrat**, dotés de fiscalités, de polices et de politiques scolaires spécifiques. La République reste juridiquement une, mais son droit n’est plus tout à fait uniforme.
+
+## 10. Marseille devient une ville sous tutelle antinarcotrafics
+
+Une série d’assassinats, de corruptions et d’attentats conduit le gouvernement à considérer le narcotrafic comme une menace pour la souveraineté.
+
+Le conseil municipal de Marseille est suspendu. Un haut-commissaire nommé par Paris contrôle police, port, douanes, urbanisme et marchés publics. L’État saisit des immeubles entiers et les transforme en casernes, écoles ou logements administrés.
+
+Mais le dispositif fonctionne assez bien pour être étendu à d’autres villes.
+
+Une nouvelle institution apparaît : la **préfecture de souveraineté**, sorte d’administration coloniale appliquée à certaines portions du territoire métropolitain.
+
+## 11. La Nouvelle-Calédonie devient une guerre d’indépendance
+
+Les affrontements de 2024 ne sont pas contenus. Les indépendantistes établissent des zones qu’ils administrent directement ; les loyalistes organisent leurs propres milices.
+
+L’armée française contrôle Nouméa, les mines et les principaux axes, mais peine à tenir l’intérieur de la Grande Terre. L’Australie et plusieurs pays océaniens demandent une internationalisation du conflit.
+
+Paris refuse d’abandonner le territoire en raison du nickel, de la zone maritime et de sa stratégie indo-pacifique. La Nouvelle-Calédonie devient une guerre lointaine, coûteuse et politiquement toxique.
+
+En métropole, cette crise relance simultanément le débat sur la colonisation, l’armée et la nature même de la France : nation européenne ou puissance mondiale archipélagique ?
+
+## 12. La crise calédonienne transforme la France en fédération
+
+Autre issue : Paris comprend qu’aucun statut spécifique ne pourra stabiliser durablement l’archipel.
+
+La Nouvelle-Calédonie devient un **État associé de la République**, avec sa propre constitution, sa citoyenneté et un droit de veto sur l’exploitation minière. Ce modèle est ensuite réclamé par la Polynésie, la Corse, la Martinique et la Guyane.
+
+Pour éviter la dislocation, la Constitution est réécrite. La France devient une fédération asymétrique :
+
+- République française européenne ;
+- États océaniens associés ;
+- collectivités caribéennes ;
+- territoires stratégiques inhabités ou faiblement peuplés.
+
+La vieille République jacobine se transforme en Commonwealth français.
+
+## 13. La dissolution de 2024 met fin à la Ve République
+
+Les élections produisent une Assemblée durablement divisée en trois blocs incapables de former une majorité stable. La dissolution avait effectivement été décidée le 9 juin 2024, et le scrutin a abouti à une nouvelle Assemblée sans majorité absolue. ([vie-publique.fr](https://www.vie-publique.fr/en-bref/294576-elections-legislatives-2024-les-dates-cles?utm_source=chatgpt.com))
+
+Dans l’uchronie, aucun gouvernement ne survit plus de quelques semaines. Les budgets sont rejetés, les motions de censure se succèdent et le président multiplie les gouvernements techniques.
+
+Le Conseil constitutionnel finit par invalider l’utilisation répétée de certains mécanismes d’exception. L’État se retrouve sans majorité, sans budget voté et sans possibilité immédiate de nouvelle dissolution.
+
+Une convention constitutionnelle est convoquée. Elle doit choisir entre régime présidentiel véritable, parlementarisme proportionnel ou démocratie référendaire. La Ve République ne tombe pas sous les chars, mais sous l’effet d’un **tableau Excel impossible à équilibrer**.
+
+## 14. Les Jeux olympiques fondent l’État algorithmique
+
+Les dispositifs de vidéosurveillance, de circulation contrôlée, d’accréditation numérique et de coordination policière mis en place pour les Jeux de Paris sont conservés après 2024.
+
+Le système est progressivement utilisé pour gérer manifestations, transports, délinquance, pollution et foules touristiques.
+
+Chaque citoyen possède une identité civique numérique associant titres de transport, démarches administratives, données sanitaires et autorisations d’accès à certaines zones.
+
+La France ne devient pas une dictature classique. Elle devient une **bureaucratie prédictive** : l’administration ne punit pas seulement les comportements interdits, elle anticipe les perturbations et modifie préventivement les déplacements de la population.
+
+## 15. La France devient la centrale électrique et informatique de l’Europe
+
+La relance nucléaire annoncée autour de six EPR2 est considérablement accélérée : procédures d’urgence, financement public massif, réouverture des filières techniques et multiplication des petits réacteurs. ([vie-publique.fr](https://www.vie-publique.fr/lettre_essentiel/9?utm_source=chatgpt.com))
+
+L’électricité abondante attire les centres de données, les fabricants de semi-conducteurs, les usines automatisées et les laboratoires d’intelligence artificielle.
+
+EDF fusionne avec plusieurs entreprises numériques et devient le cœur d’un conglomérat public : énergie, cloud, calcul scientifique, réseaux et intelligence artificielle souveraine.
+
+La puissance française repose désormais sur une équation simple : **les autres Européens produisent des données ; la France fournit l’électricité et les machines qui les pensent**.
+
+Le résultat ressemble au vieux colbertisme, mais avec des réacteurs, des centres de calcul enterrés et une administration gouvernant en temps réel par modèles prédictifs.
+
+### Les plus riches à développer
+
+Les quatre pistes les plus fécondes sont probablement :
+
+1. **La dissolution détruit la Ve République**, parce qu’elle prolonge directement les fragilités institutionnelles apparues en 2024.
+2. **La France fédérale issue de la Nouvelle-Calédonie**, qui inverse complètement le jacobinisme historique.
+3. **L’État-condottiere né de la guerre en Ukraine**, dans la continuité de ton idée d’une France compensant ses faiblesses par une efficacité militaire disproportionnée.
+4. **Le colbertisme nucléaire et algorithmique**, version crédible du de Gaullepunk : EDF alimente une intelligence administrative souveraine qui transforme la France en puissance de calcul.
 
 ---
 
-## Index chronologique abrégé
+# X. Scénario développé : La Fronde occidentale de 2026
 
-- **Renaissance et Ancien Régime :** Villon, Nostradamus, Hermétiques, Rabelais, Léonard, Catherine de Médicis, Richelieu, Pascal, Colbert, Vauban, Versailles mandarinal, huguenots marchands.
-- **Révolution et Empire :** Lavoisier statisticien, fédéralisme girondin, Terreur permanente, Être suprême réel, Bonaparte en Inde, Napoléon immortel, Empire économique continental.
-- **XIXe siècle :** saint-simoniens, phalanstères, réseau ferroviaire polycentrique, Commune sous toutes ses formes, Napoléon III restauré par les Allemands, canal de Panama français.
-- **1900-1945 :** Lune française, Jaurès survivant ou invulnérable, guerre de mouvement, Ruhr française, bombe atomique de 1940, ligne Maginot consciente, France poursuivant la guerre depuis Alger.
-- **1945-1979 :** Moulin survivant, Europe secrète ou nucléaire, fédération impériale, Indochine négociée, Algérie fédérale, Mai 68 corporatif ou linguistiquement instable, France océanique et nucléaire.
-- **Années 1980 :** socialisme de 1983, sortie du Marché commun, PCF durable, Giscard réélu, Coluche, Action directe, Rainbow Warrior, crise de cohabitation, Minitel européen, Able Archer mal interprété.
-- **Années 1990 :** Maastricht rejeté, franc hors SME, Delors président, grèves victorieuses, guerre algérienne en France, intervention en Algérie, Watergate rwandais, refus du Kosovo, catastrophe de Mururoa, Minitel souverain.
-- **Années 2020 :** État sanitaire, vaccin français, administration décentralisée, rupture AUKUS, présidence Le Pen minoritaire, Ukraine, arsenal européen, chute de la Ve République, fédéralisation ultramarine, État algorithmique, colbertisme nucléaire, Fronde anti-américaine de 2026.
+Oui. Et ce serait même une excellente **seizième divergence**, parce qu’une fronde anti-américaine pourrait agréger des groupes français qui se détestent habituellement.
 
+## 16. **La Fronde de 2026 : la France organise le découplage avec l’Amérique**
+
+Le point de départ peut être très proche de la situation réelle de l’été 2026 : l’administration Trump poursuit sa politique tarifaire contre l’Union européenne, les relations diplomatiques franco-américaines se dégradent et Washington envisage même de retarder l’agrément du nouvel ambassadeur français. Parallèlement, les membres de l’OTAN ont accepté une trajectoire portant leur effort de défense global à 5 % du PIB d’ici 2035, tandis que les ambitions américaines concernant le Groenland ont nourri en Europe des réflexions explicites sur les moyens de résister à une éventuelle coercition américaine. ([reuters.com](https://www.reuters.com/world/europe/us-mulls-scuppering-frances-washington-ambassador-pick-over-human-rights-spat-2026-07-29/?utm_source=chatgpt.com))
+
+Dans l’uchronie, Trump va un cran plus loin.
+
+Washington impose des sanctions secondaires contre une grande entreprise française qui continue de commercer avec un État placé sous embargo américain. Simultanément, les États-Unis menacent de suspendre certains renseignements militaires, composants aéronautiques et services numériques si Paris refuse de s’aligner sur leur politique étrangère.
+
+Le gouvernement français considère que ce n’est plus un conflit commercial, mais une tentative de **mise sous tutelle stratégique**.
+
+### Une coalition française improbable
+
+Une sorte d’union nationale anti-américaine apparaît, mais chacun y entre pour des raisons différentes :
+
+- les gaullistes veulent restaurer l’indépendance nationale ;
+- la gauche radicale dénonce l’impérialisme économique et les multinationales américaines ;
+- le Rassemblement national réclame la sortie du commandement intégré de l’OTAN ;
+- les écologistes attaquent les hydrocarbures et les plateformes numériques américaines ;
+- les industriels veulent protéger Airbus, Dassault, Ariane, EDF, Thales et les banques françaises ;
+- l’armée redoute que ses systèmes dépendent de logiciels, satellites ou composants américains ;
+- les agriculteurs voient dans les droits de douane américains la confirmation que le libre-échange occidental est terminé.
+
+La fracture principale de la vie politique française cesse momentanément d’être gauche-droite. Elle oppose les **continentalistes**, favorables à l’autonomie européenne, aux **atlantistes**, qui considèrent qu’une rupture avec Washington livrerait l’Europe à Moscou et Pékin.
+
+## Le discours de Vincennes
+
+Le président prononce un discours devant les ambassadeurs et les chefs militaires :
+
+> Les États-Unis demeurent un allié historique. Ils ne sont plus le garant automatique de notre sécurité, et aucune alliance ne saurait constituer un droit de commandement sur la France.
+
+Il annonce un **plan d’indépendance de cinq ans** :
+
+1. sortie française du commandement intégré de l’OTAN, sans sortie immédiate du traité ;
+2. interdiction des dépendances américaines critiques dans les armements français ;
+3. taxation exceptionnelle des grandes plateformes numériques américaines ;
+4. transfert des données administratives françaises vers un cloud national ;
+5. création d’un système de paiement indépendant de Visa, Mastercard et des sanctions extraterritoriales américaines ;
+6. conversion d’une partie des réserves et contrats énergétiques libellés en dollars vers l’euro ;
+7. préférence européenne obligatoire dans la défense, l’énergie, le numérique et l’espace.
+
+La France ne proclame pas l’Amérique ennemie. Elle traite simplement les États-Unis comme **une puissance étrangère potentiellement coercitive**, au même titre que la Chine ou la Russie.
+
+## La bataille des entreprises américaines
+
+Washington riposte par des droits de douane ciblés sur le luxe, le vin, l’aéronautique et les produits pharmaceutiques français.
+
+Paris bloque ou ralentit :
+
+- l’attribution de marchés publics à Microsoft, Amazon, Palantir et Google ;
+- certaines acquisitions américaines d’entreprises françaises ;
+- l’accès aux infrastructures portuaires et militaires françaises ;
+- l’achat de matériels américains par les forces armées ;
+- le transfert de données européennes vers les États-Unis.
+
+Les Français découvrent cependant que le découplage est beaucoup plus douloureux qu’annoncé. Des administrations ne peuvent plus utiliser certains logiciels. Des avions attendent des pièces. Des banques craignent d’être exclues du marché américain. Les entreprises exportatrices demandent une trêve.
+
+La fronde devient donc une **économie de mobilisation**, avec rationnement de certains composants, réquisitions industrielles et investissements publics massifs.
+
+## La France cherche des complices
+
+Paris propose aux Européens un **Pacte de non-coercition** :
+
+- toute sanction économique américaine contre un membre déclenche une riposte européenne commune ;
+- les commandes militaires européennes doivent contenir une majorité de composants européens ;
+- l’euro devient la monnaie obligatoire des grands contrats publics ;
+- la dissuasion française est partiellement mise au service de la sécurité européenne ;
+- une agence européenne du renseignement technique remplace progressivement certaines dépendances américaines.
+
+L’Espagne, la Belgique et plusieurs pays méditerranéens rejoignent la France. L’Allemagne hésite : ses industriels veulent résister aux tarifs, mais son appareil de défense reste très lié à Washington. La Pologne et les États baltes refusent catégoriquement de sacrifier la garantie américaine face à la Russie.
+
+L’Union européenne se divise alors en deux Europes :
+
+**l’Europe atlantique**, conduite par Varsovie et les pays nordiques, qui veut conserver l’Amérique à n’importe quel prix ;
+
+**l’Europe autonome**, conduite par Paris, qui estime que Trump a démontré que la protection américaine peut devenir un instrument de chantage.
+
+## La question nucléaire
+
+Le véritable basculement se produit lorsque Washington laisse entendre que la garantie nucléaire américaine pourrait ne plus couvrir les pays participant à la fronde.
+
+La France propose alors une doctrine nouvelle : ses intérêts vitaux comprennent désormais explicitement l’intégrité de certains partenaires européens.
+
+Elle ne remet pas ses armes nucléaires à Bruxelles. Elle établit un **Conseil européen de consultation nucléaire**, mais conserve seule la décision finale.
+
+La France devient ainsi simultanément :
+
+- le protecteur militaire d’une partie de l’Europe ;
+- son principal fournisseur d’armes ;
+- son créancier stratégique ;
+- et le pays capable de décider seul d’une riposte nucléaire menée au nom de plusieurs nations.
+
+C’est exactement le genre de succès français qui crée immédiatement un nouveau problème monstrueux.
+
+## La crise politique intérieure
+
+La fronde bénéficie d’abord d’un soutien considérable. Puis les contradictions éclatent.
+
+La gauche accepte-t-elle que l’indépendance vis-à-vis des États-Unis passe par une forte augmentation du budget militaire ?
+
+Le RN accepte-t-il de transformer la force nucléaire française en garantie européenne ?
+
+Les libéraux acceptent-ils le contrôle des capitaux et la préférence industrielle ?
+
+Les gaullistes acceptent-ils une autonomie européenne qui réduit mécaniquement la liberté d’action strictement française ?
+
+Un courant politique nouveau peut apparaître : le **souverainisme européen français**, convaincu que la France ne peut rester souveraine qu’en construisant autour d’elle un bloc assez puissant pour résister aux États-Unis, à la Chine et à la Russie.
+
+## Trois issues possibles
+
+### **La victoire gaullienne**
+
+Trump recule devant la cohésion européenne. Les sanctions sont levées et un nouveau traité transatlantique reconnaît explicitement l’autonomie militaire et économique européenne.
+
+La France acquiert le prestige d’avoir été le premier État occidental à faire céder Washington.
+
+### **Le désastre économique**
+
+L’Allemagne et l’Europe orientale refusent de suivre Paris. Les États-Unis isolent spécifiquement les entreprises françaises. Les capitaux fuient, les marchés se ferment et le gouvernement tombe.
+
+La France a tenté son « moment de Gaulle », mais découvre qu’elle n’est plus la France industrielle de 1966.
+
+### **Le découplage réussi mais autoritaire**
+
+Pour supporter la confrontation, l’État contrôle les capitaux, les données, les industries stratégiques et les importations. Les libertés économiques et numériques reculent.
+
+La France devient indépendante des plateformes américaines, mais au prix d’un système extrêmement centralisé : cloud souverain obligatoire, identité numérique nationale, médias protégés et surveillance des influences étrangères.
+
+Elle échappe à la domination américaine en construisant une **République de souveraineté permanente**.
+
+Le meilleur nom pour l’ensemble serait peut-être **la Fronde occidentale** : la France ne rejoint ni Moscou ni Pékin. Elle organise une rébellion à l’intérieur même du camp occidental, en affirmant que l’alliance avec les États-Unis n’a de sens qu’entre puissances capables de se dire non.
