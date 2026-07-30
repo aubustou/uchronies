@@ -18,6 +18,13 @@ ROOT = Path(__file__).resolve().parent
 SOURCE_DIR = ROOT / "scenarios_par_classe"
 DEFAULT_OUTPUT = ROOT / "site_uchronies"
 SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
+MOTIF_SCENARIO_VARIE = re.compile(r"scenario-(\d+)\.md$")
+
+
+@dataclass
+class ScenarioDeveloppe:
+    etiquette: str
+    contenu: str
 
 
 @dataclass
@@ -29,15 +36,25 @@ class Uchronie:
     dossier: Path
     resume: str
     premisse_complete: str | None
-    scenario: str | None
+    scenarios: list[ScenarioDeveloppe]
 
 
-def trouve_scenario(dossier: Path) -> str | None:
+def trouve_scenarios(dossier: Path) -> list[ScenarioDeveloppe]:
+    """Retourne le scénario principal et ses variantes numérotées."""
+    resultat = []
     for nom in SCENARIO_FILENAMES:
         chemin = dossier / nom
         if chemin.is_file():
-            return chemin.read_text(encoding="utf-8")
-    return None
+            resultat.append(ScenarioDeveloppe("Scénario 1", chemin.read_text(encoding="utf-8")))
+            break
+    variantes = []
+    for chemin in dossier.glob("scenario-*.md"):
+        correspondance = MOTIF_SCENARIO_VARIE.fullmatch(chemin.name)
+        if correspondance:
+            variantes.append((int(correspondance.group(1)), chemin))
+    for numero, chemin in sorted(variantes):
+        resultat.append(ScenarioDeveloppe(f"Scénario {numero}", chemin.read_text(encoding="utf-8")))
+    return resultat
 
 
 def lit_fiche(dossier: Path) -> dict[str, str]:
@@ -86,7 +103,7 @@ def charge_uchronies() -> list[Uchronie]:
                 dossier=fiche_path.parent,
                 resume=metadata["resume"],
                 premisse_complete=metadata.get("premisse_complete"),
-                scenario=trouve_scenario(fiche_path.parent),
+                scenarios=trouve_scenarios(fiche_path.parent),
             )
         )
     return resultat
@@ -150,6 +167,36 @@ def markdown_vers_html(markdown: str) -> str:
     return "\n".join(sortie)
 
 
+def scenarios_vers_html(scenarios: list[ScenarioDeveloppe], slug: str) -> str:
+    """Rend une ou plusieurs versions d'un scénario, avec onglets si besoin."""
+    if not scenarios:
+        return "<p>Ce scénario n’a pas encore été rédigé. Ajoutez un fichier <code>scenario.md</code> dans son dossier, puis relancez le générateur.</p>"
+    if len(scenarios) == 1:
+        return markdown_vers_html(scenarios[0].contenu)
+
+    onglets = []
+    contenus = []
+    for index, scenario in enumerate(scenarios, start=1):
+        identifiant_onglet = f"onglet-{slug}-{index}"
+        identifiant_contenu = f"contenu-{slug}-{index}"
+        actif = index == 1
+        selection = "true" if actif else "false"
+        masque = "" if actif else " hidden"
+        onglets.append(
+            f"<button class=\"onglet-scenario\" id=\"{identifiant_onglet}\" type=\"button\" "
+            f"role=\"tab\" aria-selected=\"{selection}\" aria-controls=\"{identifiant_contenu}\" "
+            f"tabindex=\"{'0' if actif else '-1'}\">{html.escape(scenario.etiquette)}</button>"
+        )
+        contenus.append(
+            f"<div class=\"scenario-version\" id=\"{identifiant_contenu}\" role=\"tabpanel\" "
+            f"aria-labelledby=\"{identifiant_onglet}\"{masque}>{markdown_vers_html(scenario.contenu)}</div>"
+        )
+    return (
+        f"<div class=\"onglets-scenarios\" role=\"tablist\" aria-label=\"Versions du scénario\">{''.join(onglets)}</div>"
+        f"{''.join(contenus)}"
+    )
+
+
 def page_html(titre: str, contenu: str, prefixe: str = "") -> str:
     return f"""<!doctype html>
 <html lang=\"fr\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">
@@ -164,7 +211,7 @@ def ecrit_ressources(sortie: Path) -> None:
     (assets / "style.css").write_text(
         """:root { color-scheme: dark; --fond:#10131a; --panneau:#1b2130; --texte:#edf0f6; --doux:#adb7ca; --accent:#e7ba63; }
 * { box-sizing:border-box; } body { margin:0; background:var(--fond); color:var(--texte); font:16px/1.55 system-ui,sans-serif; }
-header, main, footer { max-width:1180px; margin:auto; padding-left:24px; padding-right:24px; } header { padding-top:28px; padding-bottom:25px; display:flex; gap:20px; align-items:baseline; border-bottom:1px solid #30394b; } .marque { color:var(--accent); font:700 1.35rem Georgia,serif; text-decoration:none; } header span, footer { color:var(--doux); } main { padding-top:38px; padding-bottom:54px; } h1,h2,h3 { font-family:Georgia,serif; line-height:1.2; } h1 { font-size:clamp(2rem,4vw,3.5rem); max-width:900px; } .intro { color:var(--doux); max-width:760px; font-size:1.08rem; } .outils { display:flex; gap:12px; align-items:center; margin:20px 0 30px; } #recherche { flex:1; min-width:0; border:1px solid #404b62; border-radius:8px; background:#151a25; color:var(--texte); padding:13px 15px; font:inherit; } .filtre-input { position:absolute; inline-size:1px; block-size:1px; opacity:0; } .filtre { background:transparent; color:var(--texte); border:1px solid #596782; border-radius:7px; padding:12px 14px; cursor:pointer; font:600 .9rem system-ui,sans-serif; white-space:nowrap; } .filtre-input:checked ~ .outils .filtre { border-color:var(--accent); background:#4b3c1e; color:#fff2cf; } .filtre-input:checked ~ .classe .carte[data-disponible="false"] { display:none; } .classe { margin:44px 0; } .classe h2 { border-bottom:1px solid #30394b; padding-bottom:10px; } .grille { display:grid; grid-template-columns:repeat(auto-fit,minmax(275px,1fr)); gap:16px; } .carte { display:block; color:inherit; text-decoration:none; background:var(--panneau); border:1px solid #30394b; border-radius:10px; padding:19px; transition:transform .15s,border-color .15s; } .carte:hover { transform:translateY(-3px); border-color:var(--accent); } .numero,.etat { color:var(--accent); font-size:.78rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; } .carte h3 { margin:7px 0 10px; } .carte p { color:var(--doux); font-size:.94rem; margin:0 0 16px; } .fiche { max-width:820px; } .resume { border-left:3px solid var(--accent); padding:10px 17px; color:var(--doux); } .action { background:var(--accent); color:#17120a; border:0; border-radius:7px; padding:11px 15px; cursor:pointer; font:700 .95rem system-ui,sans-serif; } .action:hover { filter:brightness(1.08); } .prompt-genere { margin-top:22px; background:var(--panneau); border:1px solid #404b62; border-radius:10px; padding:18px; } .prompt-genere[hidden] { display:none; } .prompt-texte { display:block; width:100%; min-height:360px; margin:12px 0; resize:vertical; border:1px solid #404b62; border-radius:6px; background:#10151f; color:var(--texte); padding:12px; font:14px/1.45 ui-monospace,monospace; } .scenario { margin-top:36px; } blockquote { border-left:3px solid #53627d; margin:1em 0; padding-left:1em; color:var(--doux); } pre { overflow:auto; background:#090c12; padding:16px; } footer { border-top:1px solid #30394b; padding-top:22px; padding-bottom:30px; font-size:.9rem; } @media(max-width:620px) { header { display:block; } header span { display:block; margin-top:5px; } .outils { align-items:stretch; flex-direction:column; } .filtre { white-space:normal; } }""",
+header, main, footer { max-width:1180px; margin:auto; padding-left:24px; padding-right:24px; } header { padding-top:28px; padding-bottom:25px; display:flex; gap:20px; align-items:baseline; border-bottom:1px solid #30394b; } .marque { color:var(--accent); font:700 1.35rem Georgia,serif; text-decoration:none; } header span, footer { color:var(--doux); } main { padding-top:38px; padding-bottom:54px; } h1,h2,h3 { font-family:Georgia,serif; line-height:1.2; } h1 { font-size:clamp(2rem,4vw,3.5rem); max-width:900px; } .intro { color:var(--doux); max-width:760px; font-size:1.08rem; } .outils { display:flex; gap:12px; align-items:center; margin:20px 0 30px; } #recherche { flex:1; min-width:0; border:1px solid #404b62; border-radius:8px; background:#151a25; color:var(--texte); padding:13px 15px; font:inherit; } .filtre-input { position:absolute; inline-size:1px; block-size:1px; opacity:0; } .filtre { background:transparent; color:var(--texte); border:1px solid #596782; border-radius:7px; padding:12px 14px; cursor:pointer; font:600 .9rem system-ui,sans-serif; white-space:nowrap; } .filtre-input:checked ~ .outils .filtre { border-color:var(--accent); background:#4b3c1e; color:#fff2cf; } .filtre-input:checked ~ .classe .carte[data-disponible="false"] { display:none; } .classe { margin:44px 0; } .classe h2 { border-bottom:1px solid #30394b; padding-bottom:10px; } .grille { display:grid; grid-template-columns:repeat(auto-fit,minmax(275px,1fr)); gap:16px; } .carte { display:block; color:inherit; text-decoration:none; background:var(--panneau); border:1px solid #30394b; border-radius:10px; padding:19px; transition:transform .15s,border-color .15s; } .carte:hover { transform:translateY(-3px); border-color:var(--accent); } .numero,.etat { color:var(--accent); font-size:.78rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; } .carte h3 { margin:7px 0 10px; } .carte p { color:var(--doux); font-size:.94rem; margin:0 0 16px; } .fiche { max-width:820px; } .resume { border-left:3px solid var(--accent); padding:10px 17px; color:var(--doux); } .action { background:var(--accent); color:#17120a; border:0; border-radius:7px; padding:11px 15px; cursor:pointer; font:700 .95rem system-ui,sans-serif; } .action:hover { filter:brightness(1.08); } .prompt-genere { margin-top:22px; background:var(--panneau); border:1px solid #404b62; border-radius:10px; padding:18px; } .prompt-genere[hidden] { display:none; } .prompt-texte { display:block; width:100%; min-height:360px; margin:12px 0; resize:vertical; border:1px solid #404b62; border-radius:6px; background:#10151f; color:var(--texte); padding:12px; font:14px/1.45 ui-monospace,monospace; } .scenario { margin-top:36px; } .onglets-scenarios { display:flex; gap:8px; margin:20px 0 22px; border-bottom:1px solid #404b62; overflow-x:auto; } .onglet-scenario { border:0; border-bottom:3px solid transparent; background:transparent; color:var(--doux); cursor:pointer; font:700 .95rem system-ui,sans-serif; padding:10px 13px; white-space:nowrap; } .onglet-scenario:hover, .onglet-scenario:focus-visible { color:var(--texte); outline:none; } .onglet-scenario[aria-selected="true"] { border-bottom-color:var(--accent); color:var(--accent); } .scenario-version:focus { outline:0; } blockquote { border-left:3px solid #53627d; margin:1em 0; padding-left:1em; color:var(--doux); } pre { overflow:auto; background:#090c12; padding:16px; } footer { border-top:1px solid #30394b; padding-top:22px; padding-bottom:30px; font-size:.9rem; } @media(max-width:620px) { header { display:block; } header span { display:block; margin-top:5px; } .outils { align-items:stretch; flex-direction:column; } .filtre { white-space:normal; } }""",
         encoding="utf-8",
     )
     (assets / "app.js").write_text(
@@ -185,6 +232,32 @@ function appliqueFiltres() {
   });
 }
 if(input) ['input','search','keyup'].forEach(evenement=>input.addEventListener(evenement,appliqueFiltres));
+
+document.querySelectorAll('.onglets-scenarios').forEach(groupe=>{
+  const boutons=[...groupe.querySelectorAll('[role="tab"]')];
+  function active(bouton) {
+    boutons.forEach(candidat=>{
+      const estActif=candidat===bouton;
+      candidat.setAttribute('aria-selected',String(estActif));
+      candidat.tabIndex=estActif?0:-1;
+      document.getElementById(candidat.getAttribute('aria-controls')).hidden=!estActif;
+    });
+  }
+  boutons.forEach((bouton,index)=>{
+    bouton.addEventListener('click',()=>active(bouton));
+    bouton.addEventListener('keydown',evenement=>{
+      let prochain=index;
+      if(evenement.key==='ArrowRight') prochain=(index+1)%boutons.length;
+      else if(evenement.key==='ArrowLeft') prochain=(index-1+boutons.length)%boutons.length;
+      else if(evenement.key==='Home') prochain=0;
+      else if(evenement.key==='End') prochain=boutons.length-1;
+      else return;
+      evenement.preventDefault();
+      boutons[prochain].focus();
+      active(boutons[prochain]);
+    });
+  });
+});
 
 function promptPour(titre, premisse, classe) {
   return `Rédige en français un scénario complet d’uchronie à partir de la divergence suivante.\n\nTitre : ${titre}\nClasse : ${classe}\n\nPrémisse\n${premisse}\n\nProduis une histoire cohérente, incarnée et politiquement plausible dans les limites de cette prémisse. Développe explicitement :\n\n- le point de divergence et ses causes immédiates ;\n- une chronologie détaillée des conséquences à court, moyen et long terme ;\n- les personnages, institutions, factions et pays décisifs ;\n- les transformations sociales, économiques, culturelles, militaires et géopolitiques ;\n- les résistances, contradictions et effets imprévus ;\n- un état final situé à une date précise, avec ses tensions encore ouvertes ;\n- une conclusion narrative forte montrant ce que cette France a gagné, perdu ou déformé.\n\nÉcris un véritable scénario développé, structuré par périodes, avec des scènes ou épisodes concrets lorsque cela éclaire les enjeux. Distingue les faits établis de la branche alternative et évite les anachronismes non justifiés.`;
@@ -223,8 +296,8 @@ def genere(sortie: Path) -> None:
     par_classe: dict[str, list[Uchronie]] = {}
     for uchronie in uchronies:
         par_classe.setdefault(uchronie.classe, []).append(uchronie)
-        etat = "Scénario disponible" if uchronie.scenario else "À générer"
-        scenario_html = markdown_vers_html(uchronie.scenario) if uchronie.scenario else "<p>Ce scénario n’a pas encore été rédigé. Ajoutez un fichier <code>scenario.md</code> dans son dossier, puis relancez le générateur.</p>"
+        etat = "Scénario disponible" if uchronie.scenarios else "À générer"
+        scenario_html = scenarios_vers_html(uchronie.scenarios, uchronie.slug)
         titre_attr = html.escape(uchronie.titre, quote=True)
         premisse = uchronie.premisse_complete or uchronie.resume
         premisse_attr = html.escape(premisse, quote=True)
@@ -243,12 +316,12 @@ def genere(sortie: Path) -> None:
         elements = par_classe.get(classe, [])
         cartes = []
         for uchronie in elements:
-            etat = "Scénario disponible" if uchronie.scenario else "À générer"
-            cartes.append(f"""<a class=\"carte\" href=\"scenarios/{uchronie.slug}.html\" data-disponible=\"{str(uchronie.scenario is not None).lower()}\"><span class=\"numero\">{uchronie.identifiant}</span>
+            etat = "Scénario disponible" if uchronie.scenarios else "À générer"
+            cartes.append(f"""<a class=\"carte\" href=\"scenarios/{uchronie.slug}.html\" data-disponible=\"{str(bool(uchronie.scenarios)).lower()}\"><span class=\"numero\">{uchronie.identifiant}</span>
 <h3>{html.escape(uchronie.titre)}</h3><p>{html.escape(uchronie.resume)}</p><span class=\"etat\">{etat}</span></a>""")
         contenu = ''.join(cartes) or "<p class=\"classe-vide\">Aucune uchronie n’est encore classée dans cette catégorie.</p>"
         sections.append(f"<section class=\"classe\"><h2>{html.escape(classe)}</h2><div class=\"grille\">{contenu}</div></section>")
-    disponibles = sum(u.scenario is not None for u in uchronies)
+    disponibles = sum(bool(u.scenarios) for u in uchronies)
     accueil = f"""<h1>Atlas des uchronies françaises</h1><p class=\"intro\">{len(uchronies)} divergences historiques classées. {disponibles} scénario(s) développé(s) sont actuellement disponibles.</p>
 <input class=\"filtre-input\" id=\"filtre-disponibles\" type=\"checkbox\"><div class=\"outils\"><input id=\"recherche\" type=\"search\" aria-label=\"Rechercher un scénario\" placeholder=\"Rechercher : Minitel, Commune, nucléaire…\"><label for=\"filtre-disponibles\" class=\"filtre\">Scénarios disponibles</label></div>{''.join(sections)}"""
     (sortie / "index.html").write_text(page_html("Atlas des uchronies", accueil), encoding="utf-8")
