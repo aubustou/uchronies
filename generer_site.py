@@ -28,6 +28,7 @@ class Uchronie:
     classe: str
     dossier: Path
     resume: str
+    premisse_complete: str | None
     scenario: str | None
 
 
@@ -84,6 +85,7 @@ def charge_uchronies() -> list[Uchronie]:
                 classe=classe,
                 dossier=fiche_path.parent,
                 resume=metadata["resume"],
+                premisse_complete=metadata.get("premisse_complete"),
                 scenario=trouve_scenario(fiche_path.parent),
             )
         )
@@ -184,14 +186,14 @@ function appliqueFiltres() {
 }
 if(input) ['input','search','keyup'].forEach(evenement=>input.addEventListener(evenement,appliqueFiltres));
 
-function promptPour(titre, resume, classe) {
-  return `Rédige en français un scénario complet d’uchronie à partir de la divergence suivante.\n\nTitre : ${titre}\nClasse : ${classe}\n\nPrémisse\n${resume}\n\nProduis une histoire cohérente, incarnée et politiquement plausible dans les limites de cette prémisse. Développe explicitement :\n\n- le point de divergence et ses causes immédiates ;\n- une chronologie détaillée des conséquences à court, moyen et long terme ;\n- les personnages, institutions, factions et pays décisifs ;\n- les transformations sociales, économiques, culturelles, militaires et géopolitiques ;\n- les résistances, contradictions et effets imprévus ;\n- un état final situé à une date précise, avec ses tensions encore ouvertes ;\n- une conclusion narrative forte montrant ce que cette France a gagné, perdu ou déformé.\n\nÉcris un véritable scénario développé, structuré par périodes, avec des scènes ou épisodes concrets lorsque cela éclaire les enjeux. Distingue les faits établis de la branche alternative et évite les anachronismes non justifiés.`;
+function promptPour(titre, premisse, classe) {
+  return `Rédige en français un scénario complet d’uchronie à partir de la divergence suivante.\n\nTitre : ${titre}\nClasse : ${classe}\n\nPrémisse\n${premisse}\n\nProduis une histoire cohérente, incarnée et politiquement plausible dans les limites de cette prémisse. Développe explicitement :\n\n- le point de divergence et ses causes immédiates ;\n- une chronologie détaillée des conséquences à court, moyen et long terme ;\n- les personnages, institutions, factions et pays décisifs ;\n- les transformations sociales, économiques, culturelles, militaires et géopolitiques ;\n- les résistances, contradictions et effets imprévus ;\n- un état final situé à une date précise, avec ses tensions encore ouvertes ;\n- une conclusion narrative forte montrant ce que cette France a gagné, perdu ou déformé.\n\nÉcris un véritable scénario développé, structuré par périodes, avec des scènes ou épisodes concrets lorsque cela éclaire les enjeux. Distingue les faits établis de la branche alternative et évite les anachronismes non justifiés.`;
 }
 
 document.querySelectorAll('.generer-prompt').forEach(bouton=>bouton.addEventListener('click',()=>{
   const bloc=document.querySelector('.prompt-genere');
   const texte=bloc.querySelector('textarea');
-  texte.value=promptPour(bouton.dataset.titre, bouton.dataset.resume, bouton.dataset.classe);
+  texte.value=promptPour(bouton.dataset.titre, bouton.dataset.premisse, bouton.dataset.classe);
   bloc.hidden=false;
   texte.focus();
 }));
@@ -224,11 +226,14 @@ def genere(sortie: Path) -> None:
         etat = "Scénario disponible" if uchronie.scenario else "À générer"
         scenario_html = markdown_vers_html(uchronie.scenario) if uchronie.scenario else "<p>Ce scénario n’a pas encore été rédigé. Ajoutez un fichier <code>scenario.md</code> dans son dossier, puis relancez le générateur.</p>"
         titre_attr = html.escape(uchronie.titre, quote=True)
-        resume_attr = html.escape(uchronie.resume, quote=True)
+        premisse = uchronie.premisse_complete or uchronie.resume
+        premisse_attr = html.escape(premisse, quote=True)
         classe_attr = html.escape(uchronie.classe, quote=True)
+        premisse_html = markdown_vers_html(premisse)
         fiche = f"""<article class=\"fiche\"><p class=\"numero\">Scénario {uchronie.identifiant} · {html.escape(uchronie.classe)}</p>
 <h1>{html.escape(uchronie.titre)}</h1><p class=\"resume\">{html.escape(uchronie.resume)}</p>
-<p class=\"etat\">{etat}</p><button class=\"action generer-prompt\" type=\"button\" data-titre=\"{titre_attr}\" data-resume=\"{resume_attr}\" data-classe=\"{classe_attr}\">Générer le prompt</button>
+<section class=\"premisse\"><h2>Prémisse complète</h2>{premisse_html}</section>
+<p class=\"etat\">{etat}</p><button class=\"action generer-prompt\" type=\"button\" data-titre=\"{titre_attr}\" data-premisse=\"{premisse_attr}\" data-classe=\"{classe_attr}\">Générer le prompt</button>
 <section class=\"prompt-genere\" hidden aria-live=\"polite\"><h2>Prompt de génération</h2><textarea class=\"prompt-texte\" readonly aria-label=\"Prompt de génération\"></textarea><button class=\"action copier-prompt\" type=\"button\">Copier le prompt</button></section>
 <section class=\"scenario\"><h2>Scénario</h2>{scenario_html}</section></article>"""
         (pages / f"{uchronie.slug}.html").write_text(page_html(uchronie.titre, fiche, "../"), encoding="utf-8")

@@ -10,12 +10,13 @@ from pathlib import Path
 from generer_site import SOURCE_DIR, lit_fiche
 
 
-def ecrit_fiche(dossier: Path, numero: str, titre: str, resume: str) -> None:
+def ecrit_fiche(dossier: Path, numero: str, titre: str, resume: str, premisse_complete: str | None) -> None:
     contenu = "\n".join(
         (
             f"numero: {json.dumps(numero, ensure_ascii=False)}",
             f"titre: {json.dumps(titre, ensure_ascii=False)}",
             f"resume: {json.dumps(resume, ensure_ascii=False)}",
+            *([f"premisse_complete: {json.dumps(premisse_complete, ensure_ascii=False)}"] if premisse_complete is not None else []),
             "",
         )
     )
@@ -42,15 +43,15 @@ def renomme_classe(classe: Path) -> None:
         numero = str(debut_plage + position - 1)
         nouveau_nom = f"{numero} - {titre}"
         temporaire = dossier.with_name(f".__renumerotation_{position:03d}")
-        changements.append((dossier, temporaire, nouveau_nom, numero, titre, resume))
+        changements.append((dossier, temporaire, nouveau_nom, numero, titre, resume, metadata.get("premisse_complete")))
 
     # Deux étapes évitent les collisions entre les anciens et les nouveaux numéros.
     for ancien, temporaire, *_ in changements:
         ancien.rename(temporaire)
-    for _, temporaire, nouveau_nom, numero, titre, resume in changements:
+    for _, temporaire, nouveau_nom, numero, titre, resume, premisse_complete in changements:
         destination = classe / nouveau_nom
         temporaire.rename(destination)
-        ecrit_fiche(destination, numero, titre, resume)
+        ecrit_fiche(destination, numero, titre, resume, premisse_complete)
 
 
 def main() -> None:
