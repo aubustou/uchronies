@@ -1,0 +1,240 @@
+#!/usr/bin/env python3
+"""Génère un site statique à partir des fiches et des scénarios d'uchronies.
+
+Le site n'a aucune dépendance externe : il suffit d'avoir Python 3.
+"""
+
+from __future__ import annotations
+
+import argparse
+import html
+import json
+import re
+from dataclasses import dataclass
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parent
+SOURCE_DIR = ROOT / "scenarios_par_classe"
+DEFAULT_OUTPUT = ROOT / "site_uchronies"
+SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
+
+
+@dataclass
+class Uchronie:
+    identifiant: str
+    slug: str
+    titre: str
+    classe: str
+    dossier: Path
+    resume: str
+    scenario: str | None
+
+
+def trouve_scenario(dossier: Path) -> str | None:
+    for nom in SCENARIO_FILENAMES:
+        chemin = dossier / nom
+        if chemin.is_file():
+            return chemin.read_text(encoding="utf-8")
+    return None
+
+
+def lit_fiche(dossier: Path) -> dict[str, str]:
+    """Lit le sous-ensemble volontairement simple de YAML utilisé par fiche.yaml.
+
+    Les valeurs sont encodées sous forme de chaînes JSON, qui sont aussi des
+    scalaires YAML valides. Le générateur reste donc sans dépendance externe.
+    """
+    fiche = dossier / "fiche.yaml"
+    if not fiche.is_file():
+        return {}
+    valeurs: dict[str, str] = {}
+    for ligne in fiche.read_text(encoding="utf-8").splitlines():
+        if not ligne.strip() or ligne.lstrip().startswith("#") or ":" not in ligne:
+            continue
+        cle, valeur = ligne.split(":", 1)
+        try:
+            valeurs[cle.strip()] = str(json.loads(valeur.strip()))
+        except json.JSONDecodeError as erreur:
+            raise ValueError(f"{fiche}: valeur YAML invalide pour {cle!r}") from erreur
+    return valeurs
+
+
+def charge_uchronies() -> list[Uchronie]:
+    if not SOURCE_DIR.is_dir():
+        raise FileNotFoundError(f"Dossier introuvable : {SOURCE_DIR}")
+
+    resultat = []
+    for fiche_path in sorted(SOURCE_DIR.glob("*/*/fiche.yaml")):
+        metadata = lit_fiche(fiche_path.parent)
+        champs_manquants = {"numero", "titre", "resume"} - metadata.keys()
+        if champs_manquants:
+            raise ValueError(f"{fiche_path}: champ(s) requis manquant(s) : {', '.join(sorted(champs_manquants))}")
+        titre = metadata["titre"]
+        classe_dossier = fiche_path.parent.parent
+        classe = re.sub(r"^\d+\s*-\s*", "", classe_dossier.name)
+        identifiant = metadata["numero"]
+        classe_id_match = re.match(r"(\d+)", classe_dossier.name)
+        classe_id = classe_id_match.group(1) if classe_id_match else "00"
+        resultat.append(
+            Uchronie(
+                identifiant=identifiant,
+                slug=f"{classe_id}-{identifiant}",
+                titre=titre,
+                classe=classe,
+                dossier=fiche_path.parent,
+                resume=metadata["resume"],
+                scenario=trouve_scenario(fiche_path.parent),
+            )
+        )
+    return resultat
+
+
+def markdown_vers_html(markdown: str) -> str:
+    """Rendu volontairement léger pour les scénarios Markdown usuels."""
+    sortie: list[str] = []
+    dans_liste = False
+    dans_code = False
+    for ligne in markdown.splitlines():
+        if ligne.startswith("```"):
+            if dans_liste:
+                sortie.append("</ul>")
+                dans_liste = False
+            sortie.append("</code></pre>" if dans_code else "<pre><code>")
+            dans_code = not dans_code
+            continue
+        if dans_code:
+            sortie.append(html.escape(ligne) + "\n")
+            continue
+        if not ligne.strip():
+            if dans_liste:
+                sortie.append("</ul>")
+                dans_liste = False
+            continue
+        contenu = html.escape(ligne.strip())
+        contenu = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", contenu)
+        contenu = re.sub(r"\*(.+?)\*", r"<em>\1</em>", contenu)
+        if ligne.startswith("### "):
+            sortie.append(f"<h3>{contenu[4:]}</h3>")
+        elif ligne.startswith("## "):
+            sortie.append(f"<h2>{contenu[3:]}</h2>")
+        elif ligne.startswith("# "):
+            sortie.append(f"<h1>{contenu[2:]}</h1>")
+        elif re.match(r"^[-*] ", ligne):
+            if not dans_liste:
+                sortie.append("<ul>")
+                dans_liste = True
+            sortie.append(f"<li>{contenu[2:]}</li>")
+        elif ligne.startswith("> "):
+            sortie.append(f"<blockquote>{html.escape(ligne.strip()[2:])}</blockquote>")
+        elif ligne.startswith("---"):
+            sortie.append("<hr>")
+        else:
+            sortie.append(f"<p>{contenu}</p>")
+    if dans_liste:
+        sortie.append("</ul>")
+    if dans_code:
+        sortie.append("</code></pre>")
+    return "\n".join(sortie)
+
+
+def page_html(titre: str, contenu: str, prefixe: str = "") -> str:
+    return f"""<!doctype html>
+<html lang=\"fr\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">
+<title>{html.escape(titre)} — Uchronies</title><link rel=\"stylesheet\" href=\"{prefixe}assets/style.css\"></head>
+<body><header><a class=\"marque\" href=\"{prefixe}index.html\">Uchronies françaises</a><span>Atlas de divergences historiques</span></header>
+<main>{contenu}</main><footer>Site généré depuis les dossiers de scénarios.</footer><script src="{prefixe}assets/app.js"></script></body></html>"""
+
+
+def ecrit_ressources(sortie: Path) -> None:
+    assets = sortie / "assets"
+    assets.mkdir(parents=True, exist_ok=True)
+    (assets / "style.css").write_text(
+        """:root { color-scheme: dark; --fond:#10131a; --panneau:#1b2130; --texte:#edf0f6; --doux:#adb7ca; --accent:#e7ba63; }
+* { box-sizing:border-box; } body { margin:0; background:var(--fond); color:var(--texte); font:16px/1.55 system-ui,sans-serif; }
+header, main, footer { max-width:1180px; margin:auto; padding-left:24px; padding-right:24px; } header { padding-top:28px; padding-bottom:25px; display:flex; gap:20px; align-items:baseline; border-bottom:1px solid #30394b; } .marque { color:var(--accent); font:700 1.35rem Georgia,serif; text-decoration:none; } header span, footer { color:var(--doux); } main { padding-top:38px; padding-bottom:54px; } h1,h2,h3 { font-family:Georgia,serif; line-height:1.2; } h1 { font-size:clamp(2rem,4vw,3.5rem); max-width:900px; } .intro { color:var(--doux); max-width:760px; font-size:1.08rem; } .outils { display:flex; gap:12px; align-items:center; margin:20px 0 30px; } #recherche { flex:1; min-width:0; border:1px solid #404b62; border-radius:8px; background:#151a25; color:var(--texte); padding:13px 15px; font:inherit; } .filtre-input { position:absolute; inline-size:1px; block-size:1px; opacity:0; } .filtre { background:transparent; color:var(--texte); border:1px solid #596782; border-radius:7px; padding:12px 14px; cursor:pointer; font:600 .9rem system-ui,sans-serif; white-space:nowrap; } .filtre-input:checked ~ .outils .filtre { border-color:var(--accent); background:#4b3c1e; color:#fff2cf; } .filtre-input:checked ~ .classe .carte[data-disponible="false"] { display:none; } .classe { margin:44px 0; } .classe h2 { border-bottom:1px solid #30394b; padding-bottom:10px; } .grille { display:grid; grid-template-columns:repeat(auto-fit,minmax(275px,1fr)); gap:16px; } .carte { display:block; color:inherit; text-decoration:none; background:var(--panneau); border:1px solid #30394b; border-radius:10px; padding:19px; transition:transform .15s,border-color .15s; } .carte:hover { transform:translateY(-3px); border-color:var(--accent); } .numero,.etat { color:var(--accent); font-size:.78rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; } .carte h3 { margin:7px 0 10px; } .carte p { color:var(--doux); font-size:.94rem; margin:0 0 16px; } .fiche { max-width:820px; } .resume { border-left:3px solid var(--accent); padding:10px 17px; color:var(--doux); } .action { background:var(--accent); color:#17120a; border:0; border-radius:7px; padding:11px 15px; cursor:pointer; font:700 .95rem system-ui,sans-serif; } .action:hover { filter:brightness(1.08); } .prompt-genere { margin-top:22px; background:var(--panneau); border:1px solid #404b62; border-radius:10px; padding:18px; } .prompt-genere[hidden] { display:none; } .prompt-texte { display:block; width:100%; min-height:360px; margin:12px 0; resize:vertical; border:1px solid #404b62; border-radius:6px; background:#10151f; color:var(--texte); padding:12px; font:14px/1.45 ui-monospace,monospace; } .scenario { margin-top:36px; } blockquote { border-left:3px solid #53627d; margin:1em 0; padding-left:1em; color:var(--doux); } pre { overflow:auto; background:#090c12; padding:16px; } footer { border-top:1px solid #30394b; padding-top:22px; padding-bottom:30px; font-size:.9rem; } @media(max-width:620px) { header { display:block; } header span { display:block; margin-top:5px; } .outils { align-items:stretch; flex-direction:column; } .filtre { white-space:normal; } }""",
+        encoding="utf-8",
+    )
+    (assets / "app.js").write_text(
+        """const input=document.querySelector('#recherche');
+function normaliseRecherche(texte) {
+  return (texte||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLocaleLowerCase('fr');
+}
+function appliqueFiltres() {
+  const q=normaliseRecherche(input?.value);
+  document.querySelectorAll('.carte').forEach(carte=>{
+    const correspond=normaliseRecherche(carte.textContent).includes(q);
+    carte.hidden=!correspond;
+  });
+  document.querySelectorAll('.classe').forEach(classe=>classe.hidden=!classe.querySelector('.carte:not([hidden])'));
+}
+if(input) ['input','search','keyup'].forEach(evenement=>input.addEventListener(evenement,appliqueFiltres));
+
+function promptPour(titre, resume, classe) {
+  return `Rédige en français un scénario complet d’uchronie à partir de la divergence suivante.\n\nTitre : ${titre}\nClasse : ${classe}\n\nPrémisse\n${resume}\n\nProduis une histoire cohérente, incarnée et politiquement plausible dans les limites de cette prémisse. Développe explicitement :\n\n- le point de divergence et ses causes immédiates ;\n- une chronologie détaillée des conséquences à court, moyen et long terme ;\n- les personnages, institutions, factions et pays décisifs ;\n- les transformations sociales, économiques, culturelles, militaires et géopolitiques ;\n- les résistances, contradictions et effets imprévus ;\n- un état final situé à une date précise, avec ses tensions encore ouvertes ;\n- une conclusion narrative forte montrant ce que cette France a gagné, perdu ou déformé.\n\nÉcris un véritable scénario développé, structuré par périodes, avec des scènes ou épisodes concrets lorsque cela éclaire les enjeux. Distingue les faits établis de la branche alternative et évite les anachronismes non justifiés.`;
+}
+
+document.querySelectorAll('.generer-prompt').forEach(bouton=>bouton.addEventListener('click',()=>{
+  const bloc=document.querySelector('.prompt-genere');
+  const texte=bloc.querySelector('textarea');
+  texte.value=promptPour(bouton.dataset.titre, bouton.dataset.resume, bouton.dataset.classe);
+  bloc.hidden=false;
+  texte.focus();
+}));
+document.querySelectorAll('.copier-prompt').forEach(bouton=>bouton.addEventListener('click',async()=>{
+  const texte=document.querySelector('.prompt-texte');
+  try { await navigator.clipboard.writeText(texte.value); bouton.textContent='Prompt copié'; }
+  catch { texte.select(); document.execCommand('copy'); bouton.textContent='Prompt copié'; }
+}));""",
+        encoding="utf-8",
+    )
+
+
+def genere(sortie: Path) -> None:
+    uchronies = charge_uchronies()
+    if not uchronies:
+        raise RuntimeError("Aucune fiche.yaml n'a été trouvée.")
+    sortie.mkdir(parents=True, exist_ok=True)
+    ecrit_ressources(sortie)
+    pages = sortie / "scenarios"
+    pages.mkdir(exist_ok=True)
+    pages_attendues = {uchronie.slug for uchronie in uchronies}
+    for ancienne_page in pages.glob("*.html"):
+        if ancienne_page.stem not in pages_attendues:
+            ancienne_page.unlink()
+
+    par_classe: dict[str, list[Uchronie]] = {}
+    for uchronie in uchronies:
+        par_classe.setdefault(uchronie.classe, []).append(uchronie)
+        etat = "Scénario disponible" if uchronie.scenario else "À générer"
+        scenario_html = markdown_vers_html(uchronie.scenario) if uchronie.scenario else "<p>Ce scénario n’a pas encore été rédigé. Ajoutez un fichier <code>scenario.md</code> dans son dossier, puis relancez le générateur.</p>"
+        titre_attr = html.escape(uchronie.titre, quote=True)
+        resume_attr = html.escape(uchronie.resume, quote=True)
+        classe_attr = html.escape(uchronie.classe, quote=True)
+        fiche = f"""<article class=\"fiche\"><p class=\"numero\">Scénario {uchronie.identifiant} · {html.escape(uchronie.classe)}</p>
+<h1>{html.escape(uchronie.titre)}</h1><p class=\"resume\">{html.escape(uchronie.resume)}</p>
+<p class=\"etat\">{etat}</p><button class=\"action generer-prompt\" type=\"button\" data-titre=\"{titre_attr}\" data-resume=\"{resume_attr}\" data-classe=\"{classe_attr}\">Générer le prompt</button>
+<section class=\"prompt-genere\" hidden aria-live=\"polite\"><h2>Prompt de génération</h2><textarea class=\"prompt-texte\" readonly aria-label=\"Prompt de génération\"></textarea><button class=\"action copier-prompt\" type=\"button\">Copier le prompt</button></section>
+<section class=\"scenario\"><h2>Scénario</h2>{scenario_html}</section></article>"""
+        (pages / f"{uchronie.slug}.html").write_text(page_html(uchronie.titre, fiche, "../"), encoding="utf-8")
+
+    sections = []
+    for classe, elements in par_classe.items():
+        cartes = []
+        for uchronie in elements:
+            etat = "Scénario disponible" if uchronie.scenario else "À générer"
+            cartes.append(f"""<a class=\"carte\" href=\"scenarios/{uchronie.slug}.html\" data-disponible=\"{str(uchronie.scenario is not None).lower()}\"><span class=\"numero\">{uchronie.identifiant}</span>
+<h3>{html.escape(uchronie.titre)}</h3><p>{html.escape(uchronie.resume)}</p><span class=\"etat\">{etat}</span></a>""")
+        sections.append(f"<section class=\"classe\"><h2>{html.escape(classe)}</h2><div class=\"grille\">{''.join(cartes)}</div></section>")
+    disponibles = sum(u.scenario is not None for u in uchronies)
+    accueil = f"""<h1>Atlas des uchronies françaises</h1><p class=\"intro\">{len(uchronies)} divergences historiques classées. {disponibles} scénario(s) développé(s) sont actuellement disponibles.</p>
+<input class=\"filtre-input\" id=\"filtre-disponibles\" type=\"checkbox\"><div class=\"outils\"><input id=\"recherche\" type=\"search\" aria-label=\"Rechercher un scénario\" placeholder=\"Rechercher : Minitel, Commune, nucléaire…\"><label for=\"filtre-disponibles\" class=\"filtre\">Scénarios disponibles</label></div>{''.join(sections)}"""
+    (sortie / "index.html").write_text(page_html("Atlas des uchronies", accueil), encoding="utf-8")
+    print(f"Site généré : {sortie / 'index.html'} ({len(uchronies)} fiches, {disponibles} scénarios développés).")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Génère le site des uchronies.")
+    parser.add_argument("--sortie", type=Path, default=DEFAULT_OUTPUT, help="dossier de sortie (défaut : site_uchronies)")
+    args = parser.parse_args()
+    genere(args.sortie.resolve())

@@ -1,0 +1,29 @@
+stages:
+  - verify
+  - deploy
+
+default:
+  image: python:3.13-alpine
+
+verify-site:
+  stage: verify
+  script:
+    - python -m py_compile generer_site.py
+    - python generer_site.py --sortie public
+    - test -s public/index.html
+
+publish-pages:
+  stage: deploy
+  script:
+    - python generer_site.py --sortie public
+    - test -s public/index.html
+  pages:
+    publish: public
+  artifacts:
+    paths:
+      - public
+  environment:
+    name: gitlab-pages
+    url: $CI_PAGES_URL
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
