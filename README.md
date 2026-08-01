@@ -33,7 +33,7 @@ les bibliographies.
 
 ## Fiche de gestion et numérotation
 
-Chaque scénario possède une `fiche.yaml` contenant son `numero`, son `titre` et son `resume`. Chaque classe possède une centaine réservée et les numéros sont donc uniques : la première utilise `100` à `199`, la deuxième `200` à `299`, et ainsi de suite.
+Chaque scénario possède une `fiche.yaml` contenant son `numero`, son `titre`, son `resume` et sa `date_divergence`. Cette dernière accepte une année ou une date ISO, par exemple `1789`, `1914-07-31` ou `-0052` pour 52 av. J.-C. ; elle alimente la frise et les filtres du site. Chaque classe possède une centaine réservée et les numéros sont donc uniques : la première utilise `100` à `199`, la deuxième `200` à `299`, et ainsi de suite.
 
 Pour remettre automatiquement la numérotation des fiches existantes en ordre :
 
@@ -47,6 +47,7 @@ Pour ajouter une nouvelle uchronie, créez son dossier avec un numéro disponibl
 numero: "150"
 titre: "Titre de l’uchronie"
 resume: "La divergence et ses principales conséquences."
+date_divergence: "2026"
 ```
 
 Pour choisir un autre dossier de sortie :

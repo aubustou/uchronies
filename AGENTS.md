@@ -33,12 +33,13 @@ repository-wide renumbering is needed, since it renames many directories.
 
 Keep prose and user-facing metadata in French. Name a new directory
 `<numero> - <Titre>`; for example, `615 - Une divergence plausible`. Keep its
-`fiche.yaml` to the three required JSON-quoted YAML strings:
+`fiche.yaml` to the four required JSON-quoted YAML strings:
 
 ```yaml
 numero: "615"
 titre: "Une divergence plausible"
 resume: "Une prémisse brève et précise."
+date_divergence: "2026"
 ```
 
 For Python, follow the existing four-space indentation, type hints, standard

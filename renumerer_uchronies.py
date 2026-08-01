@@ -10,12 +10,20 @@ from pathlib import Path
 from generer_site import SOURCE_DIR, lit_fiche
 
 
-def ecrit_fiche(dossier: Path, numero: str, titre: str, resume: str, premisse_complete: str | None) -> None:
+def ecrit_fiche(
+    dossier: Path,
+    numero: str,
+    titre: str,
+    resume: str,
+    date_divergence: str,
+    premisse_complete: str | None,
+) -> None:
     contenu = "\n".join(
         (
             f"numero: {json.dumps(numero, ensure_ascii=False)}",
             f"titre: {json.dumps(titre, ensure_ascii=False)}",
             f"resume: {json.dumps(resume, ensure_ascii=False)}",
+            f"date_divergence: {json.dumps(date_divergence, ensure_ascii=False)}",
             *([f"premisse_complete: {json.dumps(premisse_complete, ensure_ascii=False)}"] if premisse_complete is not None else []),
             "",
         )
@@ -35,7 +43,7 @@ def renomme_classe(classe: Path) -> None:
     changements = []
     for position, dossier in enumerate(dossiers, start=1):
         metadata = lit_fiche(dossier)
-        champs_manquants = {"titre", "resume"} - metadata.keys()
+        champs_manquants = {"titre", "resume", "date_divergence"} - metadata.keys()
         if champs_manquants:
             raise ValueError(f"{dossier / 'fiche.yaml'}: champ(s) requis manquant(s) : {', '.join(sorted(champs_manquants))}")
         titre = metadata["titre"]
@@ -43,15 +51,17 @@ def renomme_classe(classe: Path) -> None:
         numero = str(debut_plage + position - 1)
         nouveau_nom = f"{numero} - {titre}"
         temporaire = dossier.with_name(f".__renumerotation_{position:03d}")
-        changements.append((dossier, temporaire, nouveau_nom, numero, titre, resume, metadata.get("premisse_complete")))
+        changements.append(
+            (dossier, temporaire, nouveau_nom, numero, titre, resume, metadata["date_divergence"], metadata.get("premisse_complete"))
+        )
 
     # Deux étapes évitent les collisions entre les anciens et les nouveaux numéros.
     for ancien, temporaire, *_ in changements:
         ancien.rename(temporaire)
-    for _, temporaire, nouveau_nom, numero, titre, resume, premisse_complete in changements:
+    for _, temporaire, nouveau_nom, numero, titre, resume, date_divergence, premisse_complete in changements:
         destination = classe / nouveau_nom
         temporaire.rename(destination)
-        ecrit_fiche(destination, numero, titre, resume, premisse_complete)
+        ecrit_fiche(destination, numero, titre, resume, date_divergence, premisse_complete)
 
 
 def main() -> None:
