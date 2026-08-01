@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 import tempfile
 import unittest
 from pathlib import Path
@@ -22,6 +23,8 @@ class TestFiltrageFrise(unittest.TestCase):
         self.assertIn("[hidden] { display:none !important; }", styles)
         self.assertIn("data-annee-divergence=", accueil)
         self.assertIn('id="frise-debut"', accueil)
+        self.assertRegex(accueil, r'assets/style\.css\?v=[0-9a-f]{12}')
+        self.assertRegex(accueil, r'assets/app\.js\?v=[0-9a-f]{12}')
 
 
 if __name__ == "__main__":
