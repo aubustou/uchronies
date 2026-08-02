@@ -26,6 +26,22 @@ class TestFiltrageFrise(unittest.TestCase):
         self.assertRegex(accueil, r'assets/style\.css\?v=[0-9a-f]{12}')
         self.assertRegex(accueil, r'assets/app\.js\?v=[0-9a-f]{12}')
 
+    def test_les_jaquettes_sont_copiees_et_affichees(self) -> None:
+        """Une jaquette est disponible dans la vignette et la fiche associées."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            genere(sortie)
+
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "02-201.html").read_text(encoding="utf-8")
+
+            jaquette = sortie / "assets" / "jaquettes" / "02-201.png"
+            self.assertTrue(jaquette.is_file())
+            self.assertIn('class="jaquette-carte"', accueil)
+            self.assertIn('assets/jaquettes/02-201.png?v=', accueil)
+            self.assertIn('class="jaquette-fiche"', fiche)
+            self.assertIn('../assets/jaquettes/02-201.png?v=', fiche)
+
 
 if __name__ == "__main__":
     unittest.main()

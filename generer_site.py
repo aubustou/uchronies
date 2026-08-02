@@ -43,6 +43,7 @@ class Uchronie:
     premisse_complete: str | None
     scenarios: list[ScenarioDeveloppe]
     sources: str | None
+    jaquette: Path | None
 
 
 def trouve_scenarios(dossier: Path) -> list[ScenarioDeveloppe]:
@@ -126,6 +127,9 @@ def charge_uchronies() -> list[Uchronie]:
                 scenarios=trouve_scenarios(fiche_path.parent),
                 sources=(fiche_path.parent / SOURCES_FILENAME).read_text(encoding="utf-8")
                 if (fiche_path.parent / SOURCES_FILENAME).is_file()
+                else None,
+                jaquette=(fiche_path.parent / "jaquette.png")
+                if (fiche_path.parent / "jaquette.png").is_file()
                 else None,
             )
         )
@@ -247,7 +251,7 @@ def ecrit_ressources(sortie: Path) -> str:
 :root[data-theme="clair"] { color-scheme:light; --fond:#f7f3eb; --panneau:#fffdf8; --texte:#27241f; --doux:#625d54; --accent:#8a5a17; --bordure:#d8d0c2; --bordure-forte:#a89b8a; --champ:#fffdf8; --filtre-actif:#f2dfbb; --filtre-texte:#45300e; --code:#f0ece4; }
 * { box-sizing:border-box; } body { margin:0; background:var(--fond); color:var(--texte); font:16px/1.55 system-ui,sans-serif; }
 [hidden] { display:none !important; }
-header, main, footer { max-width:1180px; margin:auto; padding-left:24px; padding-right:24px; } header { padding-top:28px; padding-bottom:25px; display:flex; gap:20px; align-items:baseline; border-bottom:1px solid var(--bordure); } .marque { color:var(--accent); font:700 1.35rem Georgia,serif; text-decoration:none; } header span, footer { color:var(--doux); } .theme-toggle { margin-left:auto; background:transparent; color:var(--texte); border:1px solid var(--bordure-forte); border-radius:7px; padding:8px 11px; cursor:pointer; font:600 .85rem system-ui,sans-serif; white-space:nowrap; } .theme-toggle:hover { border-color:var(--accent); } main { padding-top:38px; padding-bottom:54px; } h1,h2,h3 { font-family:Georgia,serif; line-height:1.2; } h1 { font-size:clamp(2rem,4vw,3.5rem); max-width:900px; } .intro { color:var(--doux); max-width:760px; font-size:1.08rem; } .outils { display:flex; gap:12px; align-items:center; margin:20px 0 30px; } #recherche { flex:1; min-width:0; border:1px solid var(--bordure-forte); border-radius:8px; background:var(--champ); color:var(--texte); padding:13px 15px; font:inherit; } .filtre-input { position:absolute; inline-size:1px; block-size:1px; opacity:0; } .filtre { background:transparent; color:var(--texte); border:1px solid var(--bordure-forte); border-radius:7px; padding:12px 14px; cursor:pointer; font:600 .9rem system-ui,sans-serif; white-space:nowrap; } .filtre-input:checked ~ .outils .filtre { border-color:var(--accent); background:var(--filtre-actif); color:var(--filtre-texte); } .frise { margin:28px 0 34px; padding:20px; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; } .frise h2 { margin:0; font-size:1.25rem; } .frise p { margin:5px 0 16px; color:var(--doux); font-size:.92rem; } .frise-controles { display:grid; grid-template-columns:1fr 1fr auto; gap:12px; align-items:end; } .frise-controle { display:grid; gap:4px; color:var(--doux); font-size:.85rem; } .frise input { accent-color:var(--accent); width:100%; } .frise-sortie { color:var(--accent); font-weight:700; white-space:nowrap; } .frise-rail { position:relative; height:44px; margin:18px 5px 0; border-bottom:2px solid var(--bordure-forte); } .repere-frise { position:absolute; bottom:-7px; width:14px; height:14px; transform:translateX(-50%); border:2px solid var(--panneau); border-radius:50%; background:var(--accent); cursor:pointer; } .repere-frise:hover, .repere-frise:focus-visible { outline:2px solid var(--texte); outline-offset:3px; } .frise-bornes { display:flex; justify-content:space-between; color:var(--doux); font-size:.8rem; margin-top:7px; } .classe { margin:44px 0; } .classe h2 { border-bottom:1px solid var(--bordure); padding-bottom:10px; } .grille { display:grid; grid-template-columns:repeat(auto-fit,minmax(275px,1fr)); gap:16px; } .carte { display:block; color:inherit; text-decoration:none; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; padding:19px; transition:transform .15s,border-color .15s; } .carte:hover { transform:translateY(-3px); border-color:var(--accent); } .numero,.etat,.point-divergence { color:var(--accent); font-size:.78rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; } .carte h3 { margin:7px 0 10px; } .carte p { color:var(--doux); font-size:.94rem; margin:0 0 16px; } .point-divergence { display:block; margin-bottom:10px; } .fiche { max-width:820px; } .resume { border-left:3px solid var(--accent); padding:10px 17px; color:var(--doux); } .date-divergence { color:var(--accent); font-weight:700; } .action { background:var(--accent); color:#17120a; border:0; border-radius:7px; padding:11px 15px; cursor:pointer; font:700 .95rem system-ui,sans-serif; } .action:hover { filter:brightness(1.08); } .prompt-genere { margin-top:22px; background:var(--panneau); border:1px solid var(--bordure-forte); border-radius:10px; padding:18px; } .prompt-genere[hidden] { display:none; } .prompt-texte { display:block; width:100%; min-height:360px; margin:12px 0; resize:vertical; border:1px solid var(--bordure-forte); border-radius:6px; background:var(--champ); color:var(--texte); padding:12px; font:14px/1.45 ui-monospace,monospace; } .scenario { margin-top:36px; } .onglets-scenarios { display:flex; gap:8px; margin:20px 0 22px; border-bottom:1px solid var(--bordure-forte); overflow-x:auto; } .onglet-scenario { border:0; border-bottom:3px solid transparent; background:transparent; color:var(--doux); cursor:pointer; font:700 .95rem system-ui,sans-serif; padding:10px 13px; white-space:nowrap; } .onglet-scenario:hover, .onglet-scenario:focus-visible { color:var(--texte); outline:none; } .onglet-scenario[aria-selected="true"] { border-bottom-color:var(--accent); color:var(--accent); } .scenario-version:focus { outline:0; } blockquote { border-left:3px solid var(--bordure-forte); margin:1em 0; padding-left:1em; color:var(--doux); } pre { overflow:auto; background:var(--code); padding:16px; } footer { border-top:1px solid var(--bordure); padding-top:22px; padding-bottom:30px; font-size:.9rem; } @media(max-width:620px) { header { display:block; } header span { display:block; margin-top:5px; } .theme-toggle { margin:12px 0 0; } .outils { align-items:stretch; flex-direction:column; } .frise-controles { grid-template-columns:1fr; } .filtre { white-space:normal; } }""",
+header, main, footer { max-width:1180px; margin:auto; padding-left:24px; padding-right:24px; } header { padding-top:28px; padding-bottom:25px; display:flex; gap:20px; align-items:baseline; border-bottom:1px solid var(--bordure); } .marque { color:var(--accent); font:700 1.35rem Georgia,serif; text-decoration:none; } header span, footer { color:var(--doux); } .theme-toggle { margin-left:auto; background:transparent; color:var(--texte); border:1px solid var(--bordure-forte); border-radius:7px; padding:8px 11px; cursor:pointer; font:600 .85rem system-ui,sans-serif; white-space:nowrap; } .theme-toggle:hover { border-color:var(--accent); } main { padding-top:38px; padding-bottom:54px; } h1,h2,h3 { font-family:Georgia,serif; line-height:1.2; } h1 { font-size:clamp(2rem,4vw,3.5rem); max-width:900px; } .intro { color:var(--doux); max-width:760px; font-size:1.08rem; } .outils { display:flex; gap:12px; align-items:center; margin:20px 0 30px; } #recherche { flex:1; min-width:0; border:1px solid var(--bordure-forte); border-radius:8px; background:var(--champ); color:var(--texte); padding:13px 15px; font:inherit; } .filtre-input { position:absolute; inline-size:1px; block-size:1px; opacity:0; } .filtre { background:transparent; color:var(--texte); border:1px solid var(--bordure-forte); border-radius:7px; padding:12px 14px; cursor:pointer; font:600 .9rem system-ui,sans-serif; white-space:nowrap; } .filtre-input:checked ~ .outils .filtre { border-color:var(--accent); background:var(--filtre-actif); color:var(--filtre-texte); } .frise { margin:28px 0 34px; padding:20px; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; } .frise h2 { margin:0; font-size:1.25rem; } .frise p { margin:5px 0 16px; color:var(--doux); font-size:.92rem; } .frise-controles { display:grid; grid-template-columns:1fr 1fr auto; gap:12px; align-items:end; } .frise-controle { display:grid; gap:4px; color:var(--doux); font-size:.85rem; } .frise input { accent-color:var(--accent); width:100%; } .frise-sortie { color:var(--accent); font-weight:700; white-space:nowrap; } .frise-rail { position:relative; height:44px; margin:18px 5px 0; border-bottom:2px solid var(--bordure-forte); } .repere-frise { position:absolute; bottom:-7px; width:14px; height:14px; transform:translateX(-50%); border:2px solid var(--panneau); border-radius:50%; background:var(--accent); cursor:pointer; } .repere-frise:hover, .repere-frise:focus-visible { outline:2px solid var(--texte); outline-offset:3px; } .frise-bornes { display:flex; justify-content:space-between; color:var(--doux); font-size:.8rem; margin-top:7px; } .classe { margin:44px 0; } .classe h2 { border-bottom:1px solid var(--bordure); padding-bottom:10px; } .grille { display:grid; grid-template-columns:repeat(auto-fit,minmax(275px,1fr)); gap:16px; } .carte { display:block; color:inherit; text-decoration:none; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; padding:19px; transition:transform .15s,border-color .15s; } .carte:hover { transform:translateY(-3px); border-color:var(--accent); } .jaquette-carte { display:block; width:auto; max-width:100%; max-height:300px; margin:0 auto 15px; border-radius:6px; box-shadow:0 3px 12px #0005; } .numero,.etat,.point-divergence { color:var(--accent); font-size:.78rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; } .carte h3 { margin:7px 0 10px; } .carte p { color:var(--doux); font-size:.94rem; margin:0 0 16px; } .point-divergence { display:block; margin-bottom:10px; } .fiche { max-width:820px; } .jaquette-fiche { margin:24px 0; } .jaquette-fiche img { display:block; width:min(100%,360px); height:auto; border-radius:9px; box-shadow:0 5px 18px #0006; } .resume { border-left:3px solid var(--accent); padding:10px 17px; color:var(--doux); } .date-divergence { color:var(--accent); font-weight:700; } .action { background:var(--accent); color:#17120a; border:0; border-radius:7px; padding:11px 15px; cursor:pointer; font:700 .95rem system-ui,sans-serif; } .action:hover { filter:brightness(1.08); } .prompt-genere { margin-top:22px; background:var(--panneau); border:1px solid var(--bordure-forte); border-radius:10px; padding:18px; } .prompt-genere[hidden] { display:none; } .prompt-texte { display:block; width:100%; min-height:360px; margin:12px 0; resize:vertical; border:1px solid var(--bordure-forte); border-radius:6px; background:var(--champ); color:var(--texte); padding:12px; font:14px/1.45 ui-monospace,monospace; } .scenario { margin-top:36px; } .onglets-scenarios { display:flex; gap:8px; margin:20px 0 22px; border-bottom:1px solid var(--bordure-forte); overflow-x:auto; } .onglet-scenario { border:0; border-bottom:3px solid transparent; background:transparent; color:var(--doux); cursor:pointer; font:700 .95rem system-ui,sans-serif; padding:10px 13px; white-space:nowrap; } .onglet-scenario:hover, .onglet-scenario:focus-visible { color:var(--texte); outline:none; } .onglet-scenario[aria-selected="true"] { border-bottom-color:var(--accent); color:var(--accent); } .scenario-version:focus { outline:0; } blockquote { border-left:3px solid var(--bordure-forte); margin:1em 0; padding-left:1em; color:var(--doux); } pre { overflow:auto; background:var(--code); padding:16px; } footer { border-top:1px solid var(--bordure); padding-top:22px; padding-bottom:30px; font-size:.9rem; } @media(max-width:620px) { header { display:block; } header span { display:block; margin-top:5px; } .theme-toggle { margin:12px 0 0; } .outils { align-items:stretch; flex-direction:column; } .frise-controles { grid-template-columns:1fr; } .filtre { white-space:normal; } }""",
         encoding="utf-8",
     )
     (assets / "app.js").write_text(
@@ -354,6 +358,25 @@ document.querySelectorAll('.copier-prompt').forEach(bouton=>bouton.addEventListe
     return hashlib.sha256(contenu).hexdigest()[:12]
 
 
+def copie_jaquettes(uchronies: list[Uchronie], sortie: Path) -> dict[str, str]:
+    """Copie les jaquettes dans le site et retourne leur empreinte de cache."""
+    dossier_jaquettes = sortie / "assets" / "jaquettes"
+    dossier_jaquettes.mkdir(exist_ok=True)
+    noms_attendus = {f"{uchronie.slug}.png" for uchronie in uchronies if uchronie.jaquette}
+    for ancienne_jaquette in dossier_jaquettes.glob("*.png"):
+        if ancienne_jaquette.name not in noms_attendus:
+            ancienne_jaquette.unlink()
+
+    versions = {}
+    for uchronie in uchronies:
+        if not uchronie.jaquette:
+            continue
+        contenu = uchronie.jaquette.read_bytes()
+        (dossier_jaquettes / f"{uchronie.slug}.png").write_bytes(contenu)
+        versions[uchronie.slug] = hashlib.sha256(contenu).hexdigest()[:12]
+    return versions
+
+
 def genere(sortie: Path) -> None:
     uchronies = charge_uchronies()
     classes = charge_classes()
@@ -361,6 +384,7 @@ def genere(sortie: Path) -> None:
         raise RuntimeError("Aucune classe n'a été trouvée.")
     sortie.mkdir(parents=True, exist_ok=True)
     version_assets = ecrit_ressources(sortie)
+    versions_jaquettes = copie_jaquettes(uchronies, sortie)
     pages = sortie / "scenarios"
     pages.mkdir(exist_ok=True)
     pages_attendues = {uchronie.slug for uchronie in uchronies}
@@ -383,8 +407,14 @@ def genere(sortie: Path) -> None:
             if uchronie.sources
             else ""
         )
+        jaquette_html = (
+            f'<figure class="jaquette-fiche"><img src="../assets/jaquettes/{uchronie.slug}.png?v={versions_jaquettes[uchronie.slug]}" '
+            f'alt="Jaquette du scénario : {titre_attr}"></figure>'
+            if uchronie.jaquette
+            else ""
+        )
         fiche = f"""<article class=\"fiche\"><p class=\"numero\">Scénario {uchronie.identifiant} · {html.escape(uchronie.classe)}</p>
-<h1>{html.escape(uchronie.titre)}</h1><p class=\"resume\">{html.escape(uchronie.resume)}</p><p class=\"date-divergence\">Point de divergence : {html.escape(uchronie.date_divergence)}</p><p class=\"source-idee\">Source de l’idée : {html.escape(uchronie.source_idee)}</p>
+<h1>{html.escape(uchronie.titre)}</h1>{jaquette_html}<p class=\"resume\">{html.escape(uchronie.resume)}</p><p class=\"date-divergence\">Point de divergence : {html.escape(uchronie.date_divergence)}</p><p class=\"source-idee\">Source de l’idée : {html.escape(uchronie.source_idee)}</p>
 <section class=\"premisse\"><h2>Prémisse complète</h2>{premisse_html}</section>
 <p class=\"etat\">{etat}</p><button class=\"action generer-prompt\" type=\"button\" data-titre=\"{titre_attr}\" data-premisse=\"{premisse_attr}\" data-classe=\"{classe_attr}\">Générer le prompt</button>
 <section class=\"prompt-genere\" hidden aria-live=\"polite\"><h2>Prompt de génération</h2><textarea class=\"prompt-texte\" readonly aria-label=\"Prompt de génération\"></textarea><button class=\"action copier-prompt\" type=\"button\">Copier le prompt</button></section>
@@ -399,8 +429,14 @@ def genere(sortie: Path) -> None:
         cartes = []
         for uchronie in elements:
             etat = "Scénario disponible" if uchronie.scenarios else "À générer"
+            jaquette_html = (
+                f'<img class="jaquette-carte" src="assets/jaquettes/{uchronie.slug}.png?v={versions_jaquettes[uchronie.slug]}" '
+                f'alt="Jaquette du scénario : {html.escape(uchronie.titre, quote=True)}" loading="lazy">'
+                if uchronie.jaquette
+                else ""
+            )
             cartes.append(f"""<a class=\"carte\" href=\"scenarios/{uchronie.slug}.html\" data-disponible=\"{str(bool(uchronie.scenarios)).lower()}\" data-annee-divergence=\"{uchronie.annee_divergence}\"><span class=\"numero\">{uchronie.identifiant}</span>
-<h3>{html.escape(uchronie.titre)}</h3><p>{html.escape(uchronie.resume)}</p><span class=\"point-divergence\">Divergence : {html.escape(uchronie.date_divergence)}</span><span class=\"etat\">{etat}</span></a>""")
+{jaquette_html}<h3>{html.escape(uchronie.titre)}</h3><p>{html.escape(uchronie.resume)}</p><span class=\"point-divergence\">Divergence : {html.escape(uchronie.date_divergence)}</span><span class=\"etat\">{etat}</span></a>""")
         contenu = ''.join(cartes) or "<p class=\"classe-vide\">Aucune uchronie n’est encore classée dans cette catégorie.</p>"
         sections.append(f"<section class=\"classe\"><h2>{html.escape(classe)}</h2><div class=\"grille\">{contenu}</div></section>")
     disponibles = sum(bool(u.scenarios) for u in uchronies)
