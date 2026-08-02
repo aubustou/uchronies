@@ -6,7 +6,9 @@ This repository is a French alternate-history atlas. The source of truth is
 `scenarios_par_classe/`: each numbered class directory contains numbered
 scenario directories, each with a required `fiche.yaml`. A developed entry may
 also contain `scenario.md` (or the supported legacy names
-`scenario-complet.md` and `developpement.md`).
+`scenario-complet.md` and `developpement.md`). Numbered variants named
+`scenario-<n>.md` are also supported and rendered as separate tabs. A scenario
+directory may contain `sources.md` for its bibliography.
 
 `generer_site.py` reads that content and produces the static site. Its default
 output, `site_uchronies/`, and the CI output, `public/`, are generated files;
@@ -33,7 +35,7 @@ repository-wide renumbering is needed, since it renames many directories.
 
 Keep prose and user-facing metadata in French. Name a new directory
 `<numero> - <Titre>`; for example, `615 - Une divergence plausible`. Keep its
-`fiche.yaml` to the four required JSON-quoted YAML strings:
+`fiche.yaml` with these four required JSON-quoted YAML strings:
 
 ```yaml
 numero: "615"
@@ -42,10 +44,14 @@ resume: "Une prémisse brève et précise."
 date_divergence: "2026"
 ```
 
+The optional JSON-quoted strings `source_idee` (default: `moi`) and
+`premisse_complete` are supported and used by the generated site. Keep
+scenario Markdown within the renderer's supported subset: headings (`#` to
+`###`), paragraphs, `-` or `*` lists, blockquotes, horizontal rules, emphasis,
+HTTP(S) Markdown links, and fenced code blocks.
+
 For Python, follow the existing four-space indentation, type hints, standard
-library-only approach, and French identifiers/messages. Keep scenario Markdown
-within the renderer's supported subset: headings, paragraphs, `-` lists,
-blockquotes, emphasis, and fenced code blocks.
+library-only approach, and French identifiers/messages.
 
 ## Testing Guidelines
 
