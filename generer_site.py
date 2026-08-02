@@ -38,6 +38,7 @@ class Uchronie:
     dossier: Path
     resume: str
     date_divergence: str
+    source_idee: str
     annee_divergence: int
     premisse_complete: str | None
     scenarios: list[ScenarioDeveloppe]
@@ -119,6 +120,7 @@ def charge_uchronies() -> list[Uchronie]:
                 dossier=fiche_path.parent,
                 resume=metadata["resume"],
                 date_divergence=metadata["date_divergence"],
+                source_idee=metadata.get("source_idee", "moi"),
                 annee_divergence=annee_de_date_divergence(metadata["date_divergence"], fiche_path),
                 premisse_complete=metadata.get("premisse_complete"),
                 scenarios=trouve_scenarios(fiche_path.parent),
@@ -382,7 +384,7 @@ def genere(sortie: Path) -> None:
             else ""
         )
         fiche = f"""<article class=\"fiche\"><p class=\"numero\">Scénario {uchronie.identifiant} · {html.escape(uchronie.classe)}</p>
-<h1>{html.escape(uchronie.titre)}</h1><p class=\"resume\">{html.escape(uchronie.resume)}</p><p class=\"date-divergence\">Point de divergence : {html.escape(uchronie.date_divergence)}</p>
+<h1>{html.escape(uchronie.titre)}</h1><p class=\"resume\">{html.escape(uchronie.resume)}</p><p class=\"date-divergence\">Point de divergence : {html.escape(uchronie.date_divergence)}</p><p class=\"source-idee\">Source de l’idée : {html.escape(uchronie.source_idee)}</p>
 <section class=\"premisse\"><h2>Prémisse complète</h2>{premisse_html}</section>
 <p class=\"etat\">{etat}</p><button class=\"action generer-prompt\" type=\"button\" data-titre=\"{titre_attr}\" data-premisse=\"{premisse_attr}\" data-classe=\"{classe_attr}\">Générer le prompt</button>
 <section class=\"prompt-genere\" hidden aria-live=\"polite\"><h2>Prompt de génération</h2><textarea class=\"prompt-texte\" readonly aria-label=\"Prompt de génération\"></textarea><button class=\"action copier-prompt\" type=\"button\">Copier le prompt</button></section>
