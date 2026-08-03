@@ -1,7 +1,7 @@
 numero: "400"
 titre: "Lavoisier prend le contrôle scientifique de la Révolution"
-resume: "Au lieu d’être guillotiné, Lavoisier convainc la Convention que la République a besoin de savants. Il organise une économie nationale mesurée : poids, calories, production, énergie, population et ressources."
-date_divergence: "1789"
-lieux_divergence: [{"nom": "Paris, France", "latitude": 48.8566, "longitude": 2.3522}]
+resume: "Le 7 mai 1794, la Convention soustrait Lavoisier à la guillotine pour organiser le bilan des ressources nationales. La France invente un État de la mesure, plus efficace mais aussi plus surveillant."
+date_divergence: "1794-05-07"
+lieux_divergence: [{"nom": "Manège des Tuileries, Paris, France", "latitude": 48.86233, "longitude": 2.33103}]
 source_idee: "moi"
-premisse_complete: "Au lieu d’être guillotiné, il convainc la Convention que la République a besoin de savants plus que de martyrs.\n\nIl organise une **économie nationale mesurée** : poids, production, calories, énergie, population, ressources. La Révolution française devient le premier État à gouverner entièrement par indicateurs quantitatifs.\n\nNapoléon hérite non seulement d’une administration moderne, mais d’un immense appareil statistique capable de calculer les besoins militaires et économiques de l’Europe.\n\nLe danger : les citoyens deviennent des quantités mesurables bien avant l’invention des totalitarismes modernes.\n\n---"
+premisse_complete: "Le 7 mai 1794, à la veille de son exécution, Antoine Lavoisier convainc la Convention de le réquisitionner pour établir le bilan des ressources nécessaires à la défense et à la subsistance de la République.\n\nSous son impulsion, les récoltes, manufactures, armes, maladies et besoins deviennent des tableaux comparables. La France gagne en ravitaillement et en efficacité, mais l'État apprend aussi à classer, surveiller et administrer chaque habitant."
