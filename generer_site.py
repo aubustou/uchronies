@@ -20,6 +20,7 @@ SOURCE_DIR = ROOT / "scenarios_par_classe"
 DEFAULT_OUTPUT = ROOT / "site_uchronies"
 SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
 SOURCES_FILENAME = "sources.md"
+CARTE_MONDE_SOURCE = ROOT / "donnees" / "ne_110m_land.geojson"
 MOTIF_SCENARIO_VARIE = re.compile(r"scenario-(\d+)\.md$")
 CHAMPS_REQUIS_FICHE = frozenset({"numero", "titre", "resume", "date_divergence"})
 CHAMPS_FICHE = CHAMPS_REQUIS_FICHE | {"source_idee", "premisse_complete", "lieux_divergence"}
@@ -293,12 +294,26 @@ def lieux_divergence_vers_html(lieux: list[LieuDivergence]) -> str:
     return f'<section class="lieux-divergence"><h2>Lieux de divergence</h2><ul>{"".join(elements)}</ul></section>'
 
 
+def fond_mappemonde_vers_svg() -> str:
+    """Projette les contours Natural Earth dans un SVG équirectangulaire."""
+    donnees = json.loads(CARTE_MONDE_SOURCE.read_text(encoding="utf-8"))
+    contours = []
+    for entite in donnees["features"]:
+        for polygone in entite["geometry"]["coordinates"]:
+            points = [
+                f"{(longitude + 180) / 360 * 1000:.2f},{(90 - latitude) / 180 * 500:.2f}"
+                for longitude, latitude in polygone
+            ]
+            chemin = " L".join(points)
+            contours.append(f'<path class="terre" d="M{chemin}Z" />')
+    return f'''<svg class="fond-mappemonde" viewBox="0 0 1000 500" aria-hidden="true" focusable="false">
+<path class="graticule" d="M0 125h1000M0 250h1000M0 375h1000M250 0v500M500 0v500M750 0v500" />
+{''.join(contours)}</svg>'''
+
+
 def mappemonde_vers_html(uchronies: list[Uchronie]) -> str:
     """Rend une projection mondiale et les repères géographiques des scénarios."""
-    fond = """<svg class="fond-mappemonde" viewBox="0 0 1000 500" aria-hidden="true" focusable="false">
-<path class="terre" d="M48 103l38-38 74-10 63 27 29 45-17 30-45 3-22 34-61 3-19-25-39-5-20-35zM184 204l54 20 30 50-9 73-34 94-25-9 10-58-30-56-12-74zM351 50l44-34 49 11 12 31-31 25-50-5zM422 123l47-40 81-10 55 31 51-19 61 18 40-23 81 19 69 46 58 16 28 43-41 28-72-5-36 22-71-4-39 32-57-1-32 25-47-10-37-58-40-11-19-58zM486 191l47 2 34 40-15 46 8 67-38 83-45-36-6-79-28-48 11-45zM748 328l31-18 43 16 10 35-41 22-46-17zM848 332l23-25 41 2 22 23-18 20-43-2zM935 390l25 7 12 19-32 13-25-15zM292 455l94-20 111 10 100-9 117 17-54 27-297 0z" />
-<path class="graticule" d="M0 125h1000M0 250h1000M0 375h1000M250 0v500M500 0v500M750 0v500" />
-</svg>"""
+    fond = fond_mappemonde_vers_svg()
     decalages = ((0, 0), (8, 0), (-8, 0), (0, 8), (0, -8), (6, 6), (-6, 6), (6, -6), (-6, -6))
     occurrences: dict[tuple[float, float], int] = {}
     reperes = []
@@ -320,7 +335,7 @@ def mappemonde_vers_html(uchronies: list[Uchronie]) -> str:
                 f'style="left:{longitude:.4f}%;top:{latitude:.4f}%;--decalage-x:{decalage_x}px;--decalage-y:{decalage_y}px"></a>'
             )
     nombre_scenarios = len({uchronie.identifiant for uchronie in uchronies if uchronie.lieux_divergence})
-    return f"""<section class=\"mappemonde\" aria-labelledby=\"titre-mappemonde\"><h2 id=\"titre-mappemonde\">Mappemonde des divergences</h2><p>{nombre_scenarios} scénarios géolocalisés ; chaque point ouvre sa fiche. La frise ci-dessous filtre aussi la carte.</p><div class=\"mappemonde-cadre\">{fond}<div class=\"reperes-carte\">{''.join(reperes)}</div></div></section>"""
+    return f"""<section class=\"mappemonde\" aria-labelledby=\"titre-mappemonde\"><h2 id=\"titre-mappemonde\">Mappemonde des divergences</h2><p>{nombre_scenarios} scénarios géolocalisés ; chaque point ouvre sa fiche. La frise ci-dessous filtre aussi la carte. Contours : <a href=\"https://www.naturalearthdata.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Natural Earth</a> (domaine public).</p><div class=\"mappemonde-cadre\">{fond}<div class=\"reperes-carte\">{''.join(reperes)}</div></div></section>"""
 
 
 def scenarios_vers_html(scenarios: list[ScenarioDeveloppe], slug: str) -> str:

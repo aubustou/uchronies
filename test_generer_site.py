@@ -7,7 +7,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from generer_site import charge_uchronies, genere, verifie_fiche
+from generer_site import charge_uchronies, fond_mappemonde_vers_svg, genere, verifie_fiche
 
 
 class TestFiltrageFrise(unittest.TestCase):
@@ -71,6 +71,13 @@ class TestFiltrageFrise(unittest.TestCase):
         self.assertIn('data-annee-divergence="-52"', accueil)
         self.assertIn("function appliqueFiltresCarte()", script)
         self.assertIn("repere.hidden=!(correspond && dansPeriode && disponible)", script)
+
+    def test_la_mappemonde_utilise_les_contours_natural_earth(self) -> None:
+        """Le fond cartographique contient les vrais contours terrestres."""
+        fond = fond_mappemonde_vers_svg()
+
+        self.assertIn('viewBox="0 0 1000 500"', fond)
+        self.assertGreaterEqual(fond.count('class="terre"'), 100)
 
     def test_la_validation_rejette_les_champs_hors_schema(self) -> None:
         """La vérification CI refuse une fiche non conforme au schéma."""
