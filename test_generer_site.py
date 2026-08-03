@@ -57,6 +57,21 @@ class TestFiltrageFrise(unittest.TestCase):
         self.assertIn("Alésia (Alise-Sainte-Reine, France)", fiche)
         self.assertIn("openstreetmap.org/?mlat=47.537300", fiche)
 
+    def test_la_mappemonde_precede_la_frise_et_suit_ses_filtres(self) -> None:
+        """Les repères géographiques sont rendus et filtrés par la période."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            genere(sortie)
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            script = (sortie / "assets" / "app.js").read_text(encoding="utf-8")
+
+        self.assertIn("Mappemonde des divergences", accueil)
+        self.assertLess(accueil.index("Mappemonde des divergences"), accueil.index("Frise des points de divergence"))
+        self.assertIn('class="repere-carte"', accueil)
+        self.assertIn('data-annee-divergence="-52"', accueil)
+        self.assertIn("function appliqueFiltresCarte()", script)
+        self.assertIn("repere.hidden=!(correspond && dansPeriode && disponible)", script)
+
     def test_la_validation_rejette_les_champs_hors_schema(self) -> None:
         """La vérification CI refuse une fiche non conforme au schéma."""
         metadata = {

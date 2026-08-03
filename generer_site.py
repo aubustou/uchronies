@@ -293,6 +293,36 @@ def lieux_divergence_vers_html(lieux: list[LieuDivergence]) -> str:
     return f'<section class="lieux-divergence"><h2>Lieux de divergence</h2><ul>{"".join(elements)}</ul></section>'
 
 
+def mappemonde_vers_html(uchronies: list[Uchronie]) -> str:
+    """Rend une projection mondiale et les repères géographiques des scénarios."""
+    fond = """<svg class="fond-mappemonde" viewBox="0 0 1000 500" aria-hidden="true" focusable="false">
+<path class="terre" d="M48 103l38-38 74-10 63 27 29 45-17 30-45 3-22 34-61 3-19-25-39-5-20-35zM184 204l54 20 30 50-9 73-34 94-25-9 10-58-30-56-12-74zM351 50l44-34 49 11 12 31-31 25-50-5zM422 123l47-40 81-10 55 31 51-19 61 18 40-23 81 19 69 46 58 16 28 43-41 28-72-5-36 22-71-4-39 32-57-1-32 25-47-10-37-58-40-11-19-58zM486 191l47 2 34 40-15 46 8 67-38 83-45-36-6-79-28-48 11-45zM748 328l31-18 43 16 10 35-41 22-46-17zM848 332l23-25 41 2 22 23-18 20-43-2zM935 390l25 7 12 19-32 13-25-15zM292 455l94-20 111 10 100-9 117 17-54 27-297 0z" />
+<path class="graticule" d="M0 125h1000M0 250h1000M0 375h1000M250 0v500M500 0v500M750 0v500" />
+</svg>"""
+    decalages = ((0, 0), (8, 0), (-8, 0), (0, 8), (0, -8), (6, 6), (-6, 6), (6, -6), (-6, -6))
+    occurrences: dict[tuple[float, float], int] = {}
+    reperes = []
+    for uchronie in uchronies:
+        for lieu in uchronie.lieux_divergence:
+            cle = (lieu.latitude, lieu.longitude)
+            position = occurrences.get(cle, 0)
+            occurrences[cle] = position + 1
+            decalage_x, decalage_y = decalages[position % len(decalages)]
+            longitude = (lieu.longitude + 180) / 360 * 100
+            latitude = (90 - lieu.latitude) / 180 * 100
+            recherche = html.escape(f"{uchronie.titre} {uchronie.resume} {lieu.nom}", quote=True)
+            etiquette = html.escape(f"{uchronie.titre} — {lieu.nom}", quote=True)
+            reperes.append(
+                f'<a class="repere-carte" href="scenarios/{uchronie.slug}.html" '
+                f'data-annee-divergence="{uchronie.annee_divergence}" '
+                f'data-disponible="{str(bool(uchronie.scenarios)).lower()}" '
+                f'data-recherche="{recherche}" aria-label="{etiquette}" '
+                f'style="left:{longitude:.4f}%;top:{latitude:.4f}%;--decalage-x:{decalage_x}px;--decalage-y:{decalage_y}px"></a>'
+            )
+    nombre_scenarios = len({uchronie.identifiant for uchronie in uchronies if uchronie.lieux_divergence})
+    return f"""<section class=\"mappemonde\" aria-labelledby=\"titre-mappemonde\"><h2 id=\"titre-mappemonde\">Mappemonde des divergences</h2><p>{nombre_scenarios} scénarios géolocalisés ; chaque point ouvre sa fiche. La frise ci-dessous filtre aussi la carte.</p><div class=\"mappemonde-cadre\">{fond}<div class=\"reperes-carte\">{''.join(reperes)}</div></div></section>"""
+
+
 def scenarios_vers_html(scenarios: list[ScenarioDeveloppe], slug: str) -> str:
     """Rend une ou plusieurs versions d'un scénario, avec onglets si besoin."""
     if not scenarios:
@@ -343,6 +373,20 @@ def ecrit_ressources(sortie: Path) -> str:
 header, main, footer { max-width:1180px; margin:auto; padding-left:24px; padding-right:24px; } header { padding-top:28px; padding-bottom:25px; display:flex; gap:20px; align-items:baseline; border-bottom:1px solid var(--bordure); } .marque { color:var(--accent); font:700 1.35rem Georgia,serif; text-decoration:none; } header span, footer { color:var(--doux); } .theme-toggle { margin-left:auto; background:transparent; color:var(--texte); border:1px solid var(--bordure-forte); border-radius:7px; padding:8px 11px; cursor:pointer; font:600 .85rem system-ui,sans-serif; white-space:nowrap; } .theme-toggle:hover { border-color:var(--accent); } main { padding-top:38px; padding-bottom:54px; } h1,h2,h3 { font-family:Georgia,serif; line-height:1.2; } h1 { font-size:clamp(2rem,4vw,3.5rem); max-width:900px; } .intro { color:var(--doux); max-width:760px; font-size:1.08rem; } .outils { display:flex; gap:12px; align-items:center; margin:20px 0 30px; } #recherche { flex:1; min-width:0; border:1px solid var(--bordure-forte); border-radius:8px; background:var(--champ); color:var(--texte); padding:13px 15px; font:inherit; } .filtre-input { position:absolute; inline-size:1px; block-size:1px; opacity:0; } .filtre { background:transparent; color:var(--texte); border:1px solid var(--bordure-forte); border-radius:7px; padding:12px 14px; cursor:pointer; font:600 .9rem system-ui,sans-serif; white-space:nowrap; } .filtre-input:checked ~ .outils .filtre { border-color:var(--accent); background:var(--filtre-actif); color:var(--filtre-texte); } .frise { margin:28px 0 34px; padding:20px; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; } .frise h2 { margin:0; font-size:1.25rem; } .frise p { margin:5px 0 16px; color:var(--doux); font-size:.92rem; } .frise-controles { display:grid; grid-template-columns:1fr 1fr auto; gap:12px; align-items:end; } .frise-controle { display:grid; gap:4px; color:var(--doux); font-size:.85rem; } .frise input { accent-color:var(--accent); width:100%; } .frise-sortie { color:var(--accent); font-weight:700; white-space:nowrap; } .frise-rail { position:relative; height:44px; margin:18px 5px 0; border-bottom:2px solid var(--bordure-forte); } .repere-frise { position:absolute; bottom:-7px; width:14px; height:14px; transform:translateX(-50%); border:2px solid var(--panneau); border-radius:50%; background:var(--accent); cursor:pointer; } .repere-frise:hover, .repere-frise:focus-visible { outline:2px solid var(--texte); outline-offset:3px; } .frise-bornes { display:flex; justify-content:space-between; color:var(--doux); font-size:.8rem; margin-top:7px; } .classe { margin:44px 0; } .classe h2 { border-bottom:1px solid var(--bordure); padding-bottom:10px; } .grille { display:grid; grid-template-columns:repeat(auto-fit,minmax(275px,1fr)); gap:16px; } .carte { display:block; color:inherit; text-decoration:none; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; padding:19px; transition:transform .15s,border-color .15s; } .carte:hover { transform:translateY(-3px); border-color:var(--accent); } .jaquette-carte { display:block; width:auto; max-width:100%; max-height:300px; margin:0 auto 15px; border-radius:6px; box-shadow:0 3px 12px #0005; } .numero,.etat,.point-divergence { color:var(--accent); font-size:.78rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; } .carte h3 { margin:7px 0 10px; } .carte p { color:var(--doux); font-size:.94rem; margin:0 0 16px; } .point-divergence { display:block; margin-bottom:10px; } .fiche { max-width:820px; } .jaquette-fiche { margin:24px 0; } .jaquette-fiche img { display:block; width:min(100%,360px); height:auto; border-radius:9px; box-shadow:0 5px 18px #0006; } .resume { border-left:3px solid var(--accent); padding:10px 17px; color:var(--doux); } .date-divergence { color:var(--accent); font-weight:700; } .action { background:var(--accent); color:#17120a; border:0; border-radius:7px; padding:11px 15px; cursor:pointer; font:700 .95rem system-ui,sans-serif; } .action:hover { filter:brightness(1.08); } .prompt-genere { margin-top:22px; background:var(--panneau); border:1px solid var(--bordure-forte); border-radius:10px; padding:18px; } .prompt-genere[hidden] { display:none; } .prompt-texte { display:block; width:100%; min-height:360px; margin:12px 0; resize:vertical; border:1px solid var(--bordure-forte); border-radius:6px; background:var(--champ); color:var(--texte); padding:12px; font:14px/1.45 ui-monospace,monospace; } .scenario { margin-top:36px; } .onglets-scenarios { display:flex; gap:8px; margin:20px 0 22px; border-bottom:1px solid var(--bordure-forte); overflow-x:auto; } .onglet-scenario { border:0; border-bottom:3px solid transparent; background:transparent; color:var(--doux); cursor:pointer; font:700 .95rem system-ui,sans-serif; padding:10px 13px; white-space:nowrap; } .onglet-scenario:hover, .onglet-scenario:focus-visible { color:var(--texte); outline:none; } .onglet-scenario[aria-selected="true"] { border-bottom-color:var(--accent); color:var(--accent); } .scenario-version:focus { outline:0; } blockquote { border-left:3px solid var(--bordure-forte); margin:1em 0; padding-left:1em; color:var(--doux); } pre { overflow:auto; background:var(--code); padding:16px; } footer { border-top:1px solid var(--bordure); padding-top:22px; padding-bottom:30px; font-size:.9rem; } @media(max-width:620px) { header { display:block; } header span { display:block; margin-top:5px; } .theme-toggle { margin:12px 0 0; } .outils { align-items:stretch; flex-direction:column; } .frise-controles { grid-template-columns:1fr; } .filtre { white-space:normal; } }""",
         encoding="utf-8",
     )
+    with (assets / "style.css").open("a", encoding="utf-8") as feuille:
+        feuille.write(
+            """\n.mappemonde { margin:28px 0 34px; padding:20px; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; }
+.mappemonde h2 { margin:0; font-size:1.25rem; }
+.mappemonde p { margin:5px 0 16px; color:var(--doux); font-size:.92rem; }
+.mappemonde-cadre { position:relative; min-height:180px; aspect-ratio:2/1; overflow:hidden; background:var(--champ); border:1px solid var(--bordure-forte); border-radius:8px; }
+.fond-mappemonde { display:block; width:100%; height:100%; }
+.terre { fill:var(--panneau); stroke:var(--bordure-forte); stroke-width:2; }
+.graticule { fill:none; stroke:var(--bordure); stroke-width:1; }
+.reperes-carte { position:absolute; inset:0; pointer-events:none; }
+.repere-carte { position:absolute; width:12px; height:12px; transform:translate(-50%,-50%) translate(var(--decalage-x),var(--decalage-y)); border:2px solid var(--panneau); border-radius:50%; background:var(--accent); box-shadow:0 1px 4px #0008; pointer-events:auto; }
+.repere-carte:hover, .repere-carte:focus-visible { outline:2px solid var(--texte); outline-offset:3px; z-index:1; }
+"""
+        )
     (assets / "app.js").write_text(
         """const boutonTheme=document.querySelector('.theme-toggle');
 function appliqueTheme() {
@@ -443,6 +487,28 @@ document.querySelectorAll('.copier-prompt').forEach(bouton=>bouton.addEventListe
 }));""",
         encoding="utf-8",
     )
+    with (assets / "app.js").open("a", encoding="utf-8") as feuille:
+        feuille.write(
+            """
+
+function appliqueFiltresCarte() {
+  const q=normaliseRecherche(input?.value);
+  let debut=Number(friseDebut?.value);
+  let fin=Number(friseFin?.value);
+  if(debut>fin) [debut,fin]=[fin,debut];
+  document.querySelectorAll('.repere-carte').forEach(repere=>{
+    const correspond=normaliseRecherche(repere.dataset.recherche).includes(q);
+    const dansPeriode=!friseDebut || (Number(repere.dataset.anneeDivergence)>=debut && Number(repere.dataset.anneeDivergence)<=fin);
+    const disponible=!filtreDisponibles?.checked || repere.dataset.disponible==='true';
+    repere.hidden=!(correspond && dansPeriode && disponible);
+  });
+}
+if(input) ['input','search','keyup'].forEach(evenement=>input.addEventListener(evenement,appliqueFiltresCarte));
+filtreDisponibles?.addEventListener('change',appliqueFiltresCarte);
+[friseDebut,friseFin].forEach(controle=>controle?.addEventListener('input',appliqueFiltresCarte));
+appliqueFiltresCarte();
+"""
+        )
     contenu = (assets / "style.css").read_bytes() + (assets / "app.js").read_bytes()
     return hashlib.sha256(contenu).hexdigest()[:12]
 
@@ -541,8 +607,9 @@ def genere(sortie: Path) -> None:
         f'data-annee="{annee}" aria-label="Afficher {nombre} scénario(s) dont la divergence date de {annee}"></button>'
         for annee, nombre in sorted(reperes.items())
     )
+    mappemonde = mappemonde_vers_html(uchronies)
     accueil = f"""<h1>Atlas des uchronies françaises</h1><p class=\"intro\">{len(uchronies)} divergences historiques classées. {disponibles} scénario(s) développé(s) sont actuellement disponibles.</p>
-<section class=\"frise\" aria-labelledby=\"titre-frise\"><h2 id=\"titre-frise\">Frise des points de divergence</h2><p>Choisissez une période ou cliquez sur un repère pour n’afficher que les scénarios correspondants.</p><div class=\"frise-controles\"><label class=\"frise-controle\" for=\"frise-debut\">À partir de <input id=\"frise-debut\" type=\"range\" min=\"{annee_min}\" max=\"{annee_max}\" value=\"{annee_min}\"></label><label class=\"frise-controle\" for=\"frise-fin\">Jusqu’à <input id=\"frise-fin\" type=\"range\" min=\"{annee_min}\" max=\"{annee_max}\" value=\"{annee_max}\"></label><output class=\"frise-sortie\" id=\"frise-sortie\" for=\"frise-debut frise-fin\"></output></div><div class=\"frise-rail\" aria-hidden=\"true\">{boutons_reperes}</div><div class=\"frise-bornes\"><span>{annee_min}</span><span>{annee_max}</span></div></section>
+{mappemonde}<section class=\"frise\" aria-labelledby=\"titre-frise\"><h2 id=\"titre-frise\">Frise des points de divergence</h2><p>Choisissez une période ou cliquez sur un repère pour n’afficher que les scénarios correspondants.</p><div class=\"frise-controles\"><label class=\"frise-controle\" for=\"frise-debut\">À partir de <input id=\"frise-debut\" type=\"range\" min=\"{annee_min}\" max=\"{annee_max}\" value=\"{annee_min}\"></label><label class=\"frise-controle\" for=\"frise-fin\">Jusqu’à <input id=\"frise-fin\" type=\"range\" min=\"{annee_min}\" max=\"{annee_max}\" value=\"{annee_max}\"></label><output class=\"frise-sortie\" id=\"frise-sortie\" for=\"frise-debut frise-fin\"></output></div><div class=\"frise-rail\" aria-hidden=\"true\">{boutons_reperes}</div><div class=\"frise-bornes\"><span>{annee_min}</span><span>{annee_max}</span></div></section>
 <input class=\"filtre-input\" id=\"filtre-disponibles\" type=\"checkbox\"><div class=\"outils\"><input id=\"recherche\" type=\"search\" aria-label=\"Rechercher un scénario\" placeholder=\"Rechercher : Minitel, Commune, nucléaire…\"><label for=\"filtre-disponibles\" class=\"filtre\">Scénarios disponibles</label></div>{''.join(sections)}"""
     (sortie / "index.html").write_text(
         page_html("Atlas des uchronies", accueil, version_assets=version_assets), encoding="utf-8"
