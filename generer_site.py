@@ -20,6 +20,7 @@ SOURCE_DIR = ROOT / "scenarios_par_classe"
 DEFAULT_OUTPUT = ROOT / "site_uchronies"
 SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
 SOURCES_FILENAME = "sources.md"
+JAQUETTES_DEFAUT_DIR = ROOT / "assets" / "jaquettes-defaut"
 CARTE_MONDE_SOURCE = ROOT / "donnees" / "ne_110m_land.geojson"
 MOTIF_SCENARIO_VARIE = re.compile(r"scenario-(\d+)\.md$")
 CHAMPS_REQUIS_FICHE = frozenset({"numero", "titre", "resume", "date_divergence"})
@@ -178,6 +179,7 @@ def charge_uchronies() -> list[Uchronie]:
         identifiant = valeur_texte(metadata, "numero", fiche_path)
         classe_id_match = re.match(r"(\d+)", classe_dossier.name)
         classe_id = classe_id_match.group(1) if classe_id_match else "00"
+        scenarios = trouve_scenarios(fiche_path.parent)
         resultat.append(
             Uchronie(
                 identifiant=identifiant,
@@ -195,16 +197,31 @@ def charge_uchronies() -> list[Uchronie]:
                 if "premisse_complete" in metadata
                 else None,
                 lieux_divergence=lit_lieux_divergence(metadata, fiche_path),
-                scenarios=trouve_scenarios(fiche_path.parent),
+                scenarios=scenarios,
                 sources=(fiche_path.parent / SOURCES_FILENAME).read_text(encoding="utf-8")
                 if (fiche_path.parent / SOURCES_FILENAME).is_file()
                 else None,
-                jaquette=(fiche_path.parent / "jaquette.png")
-                if (fiche_path.parent / "jaquette.png").is_file()
-                else None,
+                jaquette=prochaine_jaquette(fiche_path.parent, int(classe_id)) if scenarios else None,
             )
         )
     return resultat
+
+
+def prochaine_jaquette(dossier: Path, classe_id: int) -> Path | None:
+    """Choisit une jaquette dediee ou le modele partage de sa periode."""
+    jaquette_dediee = dossier / "jaquette.png"
+    if jaquette_dediee.is_file():
+        return jaquette_dediee
+    if classe_id <= 6:
+        modele = "historique"
+    elif classe_id <= 8:
+        modele = "guerre"
+    elif classe_id <= 12 or classe_id == 15:
+        modele = "contemporain"
+    else:
+        modele = "metahistoire"
+    jaquette_defaut = JAQUETTES_DEFAUT_DIR / f"{modele}.png"
+    return jaquette_defaut if jaquette_defaut.is_file() else None
 
 
 def charge_classes() -> list[str]:
