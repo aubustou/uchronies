@@ -1,6 +1,7 @@
 numero: "406"
 titre: "Le réseau ferroviaire français n’est pas centré sur Paris"
-resume: "L’État impose des axes transversaux : Bordeaux-Lyon, Nantes-Strasbourg, Lille-Marseille ou Toulouse-Clermont. Les grandes villes de province conservent leurs banques, journaux, industries et élites."
-date_divergence: "1842"
+resume: "À l’automne 1840, une coalition impose un maillage ferroviaire transversal ; la France devient une constellation de métropoles plutôt qu’un pays organisé autour de Paris."
+date_divergence: "1840"
 source_idee: "moi"
-premisse_complete: "Le réseau n’est pas centré sur Paris. L’État impose des axes transversaux : Bordeaux-Lyon, Nantes-Strasbourg, Lille-Marseille, Toulouse-Clermont.\n\nCela paraît technique, mais les conséquences sont énormes. Les grandes villes de province conservent leurs élites, leurs journaux, leurs banques et leurs industries.\n\nLa France de 1900 n’est plus un pays dominé par une capitale gigantesque, mais une **constellation de métropoles concurrentes**.\n\nEn 1940, la perte de Paris n’a pas le même effet psychologique ou administratif. Le gouvernement et l’industrie peuvent continuer à fonctionner depuis plusieurs centres."
+premisse_complete: "À l’automne 1840, dans le contexte de tensions européennes, une coalition de députés de province, d’officiers, d’ingénieurs et de négociants modifie la préparation de la loi ferroviaire. La loi du 11 juin 1842 conserve le financement mixte historique, mais impose un maillage national : Bordeaux-Lyon, Nantes-Strasbourg, Lille-Marseille et Toulouse-Clermont-Ferrand. En donnant aux échanges, aux armées et aux capitaux des itinéraires qui évitent Paris, elle consolide Lyon, Lille, Marseille, Bordeaux, Nantes et Dijon. La France reste unitaire, mais son pouvoir économique, culturel et administratif se répartit durablement entre plusieurs métropoles ; en 1940, puis dans la France contemporaine, la perte de Paris ne paralyse plus le pays."
+lieux_divergence: [{"nom": "Palais Bourbon, Paris, France", "latitude": 48.8619, "longitude": 2.3185}]
