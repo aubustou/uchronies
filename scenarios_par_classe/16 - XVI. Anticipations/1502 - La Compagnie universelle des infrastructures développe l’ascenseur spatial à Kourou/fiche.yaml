@@ -1,7 +1,7 @@
 numero: "1502"
 titre: "La Compagnie universelle des infrastructures développe l’ascenseur spatial à Kourou"
-resume: "La Compagnie universelle des infrastructures, née du scénario n°407, développe un ascenseur spatial à Kourou."
-date_divergence: "2030"
-lieux_divergence: [{"nom": "Kourou, Guyane française", "latitude": 5.155, "longitude": -52.65}]
+resume: "En 2031, le Carbone-9 rend plausible un ascenseur spatial piloté depuis Kourou, donnant à la France un contrôle stratégique de l’accès à l’orbite."
+date_divergence: "2031"
+lieux_divergence: [{"nom": "Centre spatial guyanais, Kourou, Guyane française", "latitude": 5.2092, "longitude": -52.7481}]
 source_idee: "scénario n°407"
-premisse_complete: "La Compagnie universelle des infrastructures (scénario n°407) développe un ascenseur spatial à Kourou."
+premisse_complete: "En 2031, le composite fictif Carbone-9 transforme l’ascenseur spatial d’un obstacle physique absolu en un chantier industriel. Héritière du succès panaméen du scénario n°407, la Compagnie universelle des infrastructures lance alors le Passage Zénith : un ascenseur ancré sur une plateforme équatoriale mais piloté depuis Kourou, qui donne à la France une influence déterminante sur l’accès à l’orbite tout en ouvrant une crise de souveraineté avec la Guyane, le Brésil et les autres puissances spatiales."
