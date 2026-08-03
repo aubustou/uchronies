@@ -42,6 +42,21 @@ class TestFiltrageFrise(unittest.TestCase):
             self.assertIn('class="jaquette-fiche"', fiche)
             self.assertIn('../assets/jaquettes/02-201.png?v=', fiche)
 
+    def test_les_pages_contiennent_des_metadonnees_de_partage(self) -> None:
+        """Les aperçus sociaux exposent titre, résumé, URL et jaquette."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            genere(sortie)
+
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "02-201.html").read_text(encoding="utf-8")
+
+        self.assertIn('href="https://aubustou-group.gitlab.io/uchronies/"', accueil)
+        self.assertIn('property="og:image" content="https://aubustou-group.gitlab.io/uchronies/assets/jaquettes/', accueil)
+        self.assertIn('content="https://aubustou-group.gitlab.io/uchronies/scenarios/02-201.html"', fiche)
+        self.assertIn('property="og:image" content="https://aubustou-group.gitlab.io/uchronies/assets/jaquettes/02-201.png"', fiche)
+        self.assertIn('href="https://gitlab.com/aubustou-group/uchronies"', accueil)
+
     def test_les_lieux_de_divergence_sont_valides_et_affiches(self) -> None:
         """Les coordonnées de fiche alimentent des liens de carte dans la page."""
         uchronie = next(item for item in charge_uchronies() if item.identifiant == "100")

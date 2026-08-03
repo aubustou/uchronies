@@ -10,6 +10,7 @@ import argparse
 import hashlib
 import html
 import json
+import os
 import re
 from dataclasses import dataclass
 from pathlib import Path
@@ -22,6 +23,8 @@ SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
 SOURCES_FILENAME = "sources.md"
 JAQUETTES_DEFAUT_DIR = ROOT / "assets" / "jaquettes-defaut"
 CARTE_MONDE_SOURCE = ROOT / "donnees" / "ne_110m_land.geojson"
+URL_DEPOT = "https://gitlab.com/aubustou-group/uchronies"
+URL_SITE_DEFAUT = "https://aubustou-group.gitlab.io/uchronies"
 MOTIF_SCENARIO_VARIE = re.compile(r"scenario-(\d+)\.md$")
 CHAMPS_REQUIS_FICHE = frozenset({"numero", "titre", "resume", "date_divergence"})
 CHAMPS_FICHE = CHAMPS_REQUIS_FICHE | {"source_idee", "premisse_complete", "lieux_divergence"}
@@ -385,13 +388,36 @@ def scenarios_vers_html(scenarios: list[ScenarioDeveloppe], slug: str) -> str:
     )
 
 
-def page_html(titre: str, contenu: str, prefixe: str = "", version_assets: str = "") -> str:
+def url_site() -> str:
+    """Retourne l'URL publique, y compris pour une instance GitLab personnalisée."""
+    return os.environ.get("CI_PAGES_URL", URL_SITE_DEFAUT).rstrip("/")
+
+
+def page_html(
+    titre: str,
+    contenu: str,
+    description: str,
+    chemin_public: str,
+    image_partage: str | None = None,
+    prefixe: str = "",
+    version_assets: str = "",
+) -> str:
+    """Construit une page avec les métadonnées nécessaires à son partage."""
     suffixe_assets = f"?v={version_assets}" if version_assets else ""
+    titre_complet = f"{titre} — Uchronies"
+    url_publique = f"{url_site()}/{chemin_public.lstrip('/')}"
+    image_html = (
+        f'<meta property="og:image" content="{html.escape(image_partage, quote=True)}">'
+        f'<meta name="twitter:card" content="summary_large_image">'
+        f'<meta name="twitter:image" content="{html.escape(image_partage, quote=True)}">'
+        if image_partage
+        else '<meta name="twitter:card" content="summary">'
+    )
     return f"""<!doctype html>
 <html lang=\"fr\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">
-<title>{html.escape(titre)} — Uchronies</title><script>try{{if(localStorage.getItem('theme')==='clair')document.documentElement.dataset.theme='clair';}}catch{{}}</script><link rel=\"stylesheet\" href=\"{prefixe}assets/style.css{suffixe_assets}\"></head>
+<title>{html.escape(titre_complet)}</title><meta name=\"description\" content=\"{html.escape(description, quote=True)}\"><link rel=\"canonical\" href=\"{html.escape(url_publique, quote=True)}\"><meta property=\"og:type\" content=\"website\"><meta property=\"og:locale\" content=\"fr_FR\"><meta property=\"og:site_name\" content=\"Uchronies françaises\"><meta property=\"og:title\" content=\"{html.escape(titre_complet, quote=True)}\"><meta property=\"og:description\" content=\"{html.escape(description, quote=True)}\"><meta property=\"og:url\" content=\"{html.escape(url_publique, quote=True)}\">{image_html}<meta name=\"twitter:title\" content=\"{html.escape(titre_complet, quote=True)}\"><meta name=\"twitter:description\" content=\"{html.escape(description, quote=True)}\"><script>try{{if(localStorage.getItem('theme')==='clair')document.documentElement.dataset.theme='clair';}}catch{{}}</script><link rel=\"stylesheet\" href=\"{prefixe}assets/style.css{suffixe_assets}\"></head>
 <body><header><a class=\"marque\" href=\"{prefixe}index.html\">Uchronies françaises</a><span>Atlas de divergences historiques</span><button class=\"theme-toggle\" type=\"button\" aria-pressed=\"false\">Passer au mode clair</button></header>
-<main>{contenu}</main><footer>Site généré depuis les dossiers de scénarios.</footer><script src="{prefixe}assets/app.js{suffixe_assets}"></script></body></html>"""
+<main>{contenu}</main><footer>Site généré depuis les dossiers de scénarios. <a href=\"{URL_DEPOT}\" rel=\"noopener noreferrer\" target=\"_blank\">Voir le dépôt sur GitLab</a>.</footer><script src="{prefixe}assets/app.js{suffixe_assets}"></script></body></html>"""
 
 
 def ecrit_ressources(sortie: Path) -> str:
@@ -572,6 +598,12 @@ def genere(sortie: Path) -> None:
     sortie.mkdir(parents=True, exist_ok=True)
     version_assets = ecrit_ressources(sortie)
     versions_jaquettes = copie_jaquettes(uchronies, sortie)
+    jaquette_accueil = next((uchronie for uchronie in uchronies if uchronie.jaquette), None)
+    image_accueil = (
+        f"{url_site()}/assets/jaquettes/{jaquette_accueil.slug}.png"
+        if jaquette_accueil
+        else None
+    )
     pages = sortie / "scenarios"
     pages.mkdir(exist_ok=True)
     pages_attendues = {uchronie.slug for uchronie in uchronies}
@@ -608,7 +640,16 @@ def genere(sortie: Path) -> None:
 <section class=\"prompt-genere\" hidden aria-live=\"polite\"><h2>Prompt de génération</h2><textarea class=\"prompt-texte\" readonly aria-label=\"Prompt de génération\"></textarea><button class=\"action copier-prompt\" type=\"button\">Copier le prompt</button></section>
 <section class=\"scenario\"><h2>Scénario</h2>{scenario_html}</section>{sources_html}</article>"""
         (pages / f"{uchronie.slug}.html").write_text(
-            page_html(uchronie.titre, fiche, "../", version_assets), encoding="utf-8"
+            page_html(
+                uchronie.titre,
+                fiche,
+                uchronie.resume,
+                f"scenarios/{uchronie.slug}.html",
+                f"{url_site()}/assets/jaquettes/{uchronie.slug}.png" if uchronie.jaquette else None,
+                "../",
+                version_assets,
+            ),
+            encoding="utf-8",
         )
 
     sections = []
@@ -644,7 +685,15 @@ def genere(sortie: Path) -> None:
 {mappemonde}<section class=\"frise\" aria-labelledby=\"titre-frise\"><h2 id=\"titre-frise\">Frise des points de divergence</h2><p>Choisissez une période ou cliquez sur un repère pour n’afficher que les scénarios correspondants.</p><div class=\"frise-controles\"><label class=\"frise-controle\" for=\"frise-debut\">À partir de <input id=\"frise-debut\" type=\"range\" min=\"{annee_min}\" max=\"{annee_max}\" value=\"{annee_min}\"></label><label class=\"frise-controle\" for=\"frise-fin\">Jusqu’à <input id=\"frise-fin\" type=\"range\" min=\"{annee_min}\" max=\"{annee_max}\" value=\"{annee_max}\"></label><output class=\"frise-sortie\" id=\"frise-sortie\" for=\"frise-debut frise-fin\"></output></div><div class=\"frise-rail\" aria-hidden=\"true\">{boutons_reperes}</div><div class=\"frise-bornes\"><span>{annee_min}</span><span>{annee_max}</span></div></section>
 <input class=\"filtre-input\" id=\"filtre-disponibles\" type=\"checkbox\"><div class=\"outils\"><input id=\"recherche\" type=\"search\" aria-label=\"Rechercher un scénario\" placeholder=\"Rechercher : Minitel, Commune, nucléaire…\"><label for=\"filtre-disponibles\" class=\"filtre\">Scénarios disponibles</label></div>{''.join(sections)}"""
     (sortie / "index.html").write_text(
-        page_html("Atlas des uchronies", accueil, version_assets=version_assets), encoding="utf-8"
+        page_html(
+            "Atlas des uchronies",
+            accueil,
+            "Atlas de divergences historiques imaginées, classées et développées en français.",
+            "",
+            image_accueil,
+            version_assets=version_assets,
+        ),
+        encoding="utf-8",
     )
     print(f"Site généré : {sortie / 'index.html'} ({len(uchronies)} fiches, {disponibles} scénarios développés).")
 
