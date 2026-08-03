@@ -2,5 +2,6 @@ numero: "1400"
 titre: "François Villon, puissance occulte immortelle"
 resume: "François Villon ne meurt pas après sa disparition. Il devient une sorte de Juif errant, condamné à traverser les siècles sans vieillir et sans pouvoir se fixer. Plutôt que de fuir la société, il choisit de rester proche du pouvoir, mais toujours dans l’ombre."
 date_divergence: "1463"
+lieux_divergence: [{"nom": "Gibet de Montfaucon, Paris, France", "latitude": 48.8782, "longitude": 2.3716}]
 source_idee: "Vampire: la mascarade"
 premisse_complete: "Il ne meurt pas après sa disparition : il devient une sorte de Juif errant, reste dans l’ombre pendant des siècles et entreprend de posséder la France. Il a déjà conquis sa langue par ses poèmes ; il lui reste à conquérir l’État, la mémoire collective et probablement les services secrets."

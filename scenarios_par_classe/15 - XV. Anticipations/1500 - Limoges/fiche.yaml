@@ -2,4 +2,5 @@ numero: "1500"
 titre: "Limoges"
 resume: "En 2025, une série franco-internationale révèle les réseaux de pouvoir d’une ville moyenne et fait de Limoges un phénomène mondial."
 date_divergence: "2026"
+lieux_divergence: [{"nom": "Limoges, France", "latitude": 45.8336, "longitude": 1.2611}]
 source_idee: "Palmashow"

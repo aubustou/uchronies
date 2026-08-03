@@ -2,5 +2,6 @@ numero: "502"
 titre: "Thiers est tué le 18 mars"
 resume: "Lors de la tentative de reprise des canons de Montmartre, Thiers est tué, arrêté ou lynché avant d’organiser le repli vers Versailles."
 date_divergence: "1871"
+lieux_divergence: [{"nom": "Montmartre, Paris, France", "latitude": 48.8867, "longitude": 2.3431}]
 source_idee: "moi"
 premisse_complete: "Lors de la tentative de reprise des canons de Montmartre, Thiers est tué, arrêté ou lynché avant de pouvoir organiser le repli vers Versailles.\n\nSans lui, les républicains modérés se divisent. Les monarchistes hésitent entre restauration immédiate et guerre contre Paris. La Commune gagne plusieurs semaines décisives, mais devient aussi responsable, aux yeux du pays, de la mort du chef du pouvoir exécutif.\n\nLe martyr de Thiers pourrait unir contre elle une France qui, historiquement, était encore fragmentée."

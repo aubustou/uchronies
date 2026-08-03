@@ -2,4 +2,5 @@ numero: "1100"
 titre: "Les Gilets jaunes déclenchent une guerre civile diffuse"
 resume: "Le 1er décembre 2018, des tirs mortels à Paris transforment le mouvement des Gilets jaunes en une crise de souveraineté et une guerre civile diffuse."
 date_divergence: "2018-12-01"
+lieux_divergence: [{"nom": "Arc de triomphe, Paris, France", "latitude": 48.8738, "longitude": 2.2950}]
 source_idee: "moi"

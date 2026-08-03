@@ -2,4 +2,5 @@ numero: "1216"
 titre: "La France sans mesures sanitaires contre le Covid-19"
 resume: "Durant la pandémie de Covid-19, la France n'applique aucune mesure sanitaire."
 date_divergence: "2020"
+lieux_divergence: [{"nom": "Paris, France", "latitude": 48.8566, "longitude": 2.3522}]
 source_idee: "moi"

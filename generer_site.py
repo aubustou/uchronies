@@ -21,12 +21,23 @@ DEFAULT_OUTPUT = ROOT / "site_uchronies"
 SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
 SOURCES_FILENAME = "sources.md"
 MOTIF_SCENARIO_VARIE = re.compile(r"scenario-(\d+)\.md$")
+CHAMPS_REQUIS_FICHE = frozenset({"numero", "titre", "resume", "date_divergence"})
+CHAMPS_FICHE = CHAMPS_REQUIS_FICHE | {"source_idee", "premisse_complete", "lieux_divergence"}
 
 
 @dataclass
 class ScenarioDeveloppe:
     etiquette: str
     contenu: str
+
+
+@dataclass
+class LieuDivergence:
+    """Lieu géographique associé au point de divergence."""
+
+    nom: str
+    latitude: float
+    longitude: float
 
 
 @dataclass
@@ -41,6 +52,7 @@ class Uchronie:
     source_idee: str
     annee_divergence: int
     premisse_complete: str | None
+    lieux_divergence: list[LieuDivergence]
     scenarios: list[ScenarioDeveloppe]
     sources: str | None
     jaquette: Path | None
@@ -64,7 +76,7 @@ def trouve_scenarios(dossier: Path) -> list[ScenarioDeveloppe]:
     return resultat
 
 
-def lit_fiche(dossier: Path) -> dict[str, str]:
+def lit_fiche(dossier: Path) -> dict[str, object]:
     """Lit le sous-ensemble volontairement simple de YAML utilisé par fiche.yaml.
 
     Les valeurs sont encodées sous forme de chaînes JSON, qui sont aussi des
@@ -73,16 +85,71 @@ def lit_fiche(dossier: Path) -> dict[str, str]:
     fiche = dossier / "fiche.yaml"
     if not fiche.is_file():
         return {}
-    valeurs: dict[str, str] = {}
+    valeurs: dict[str, object] = {}
     for ligne in fiche.read_text(encoding="utf-8").splitlines():
         if not ligne.strip() or ligne.lstrip().startswith("#") or ":" not in ligne:
             continue
         cle, valeur = ligne.split(":", 1)
         try:
-            valeurs[cle.strip()] = str(json.loads(valeur.strip()))
+            valeurs[cle.strip()] = json.loads(valeur.strip())
         except json.JSONDecodeError as erreur:
             raise ValueError(f"{fiche}: valeur YAML invalide pour {cle!r}") from erreur
     return valeurs
+
+
+def valeur_texte(metadata: dict[str, object], champ: str, fiche: Path) -> str:
+    """Retourne un champ texte de fiche en produisant une erreur explicite sinon."""
+    valeur = metadata.get(champ)
+    if not isinstance(valeur, str):
+        raise ValueError(f"{fiche}: {champ} doit être une chaîne JSON.")
+    return valeur
+
+
+def lit_lieux_divergence(metadata: dict[str, object], fiche: Path) -> list[LieuDivergence]:
+    """Valide et charge la liste optionnelle de lieux géolocalisés."""
+    lieux = metadata.get("lieux_divergence", [])
+    if not isinstance(lieux, list):
+        raise ValueError(f"{fiche}: lieux_divergence doit être une liste JSON.")
+
+    resultat = []
+    for index, lieu in enumerate(lieux, start=1):
+        if not isinstance(lieu, dict):
+            raise ValueError(f"{fiche}: lieux_divergence[{index}] doit être un objet JSON.")
+        champs_inattendus = set(lieu) - {"nom", "latitude", "longitude"}
+        if champs_inattendus:
+            raise ValueError(
+                f"{fiche}: lieux_divergence[{index}] contient des champ(s) inconnu(s) : "
+                f"{', '.join(sorted(champs_inattendus))}"
+            )
+        nom = lieu.get("nom")
+        latitude = lieu.get("latitude")
+        longitude = lieu.get("longitude")
+        if not isinstance(nom, str) or not nom.strip():
+            raise ValueError(f"{fiche}: lieux_divergence[{index}].nom doit être une chaîne non vide.")
+        if isinstance(latitude, bool) or not isinstance(latitude, (int, float)) or not -90 <= latitude <= 90:
+            raise ValueError(f"{fiche}: lieux_divergence[{index}].latitude doit être comprise entre -90 et 90.")
+        if isinstance(longitude, bool) or not isinstance(longitude, (int, float)) or not -180 <= longitude <= 180:
+            raise ValueError(f"{fiche}: lieux_divergence[{index}].longitude doit être comprise entre -180 et 180.")
+        resultat.append(LieuDivergence(nom.strip(), float(latitude), float(longitude)))
+    return resultat
+
+
+def verifie_fiche(metadata: dict[str, object], fiche: Path) -> None:
+    """Vérifie les règles décrites par schemas/fiche.schema.json."""
+    champs_manquants = CHAMPS_REQUIS_FICHE - metadata.keys()
+    if champs_manquants:
+        raise ValueError(f"{fiche}: champ(s) requis manquant(s) : {', '.join(sorted(champs_manquants))}")
+    champs_inattendus = set(metadata) - CHAMPS_FICHE
+    if champs_inattendus:
+        raise ValueError(f"{fiche}: champ(s) inconnu(s) : {', '.join(sorted(champs_inattendus))}")
+
+    for champ in CHAMPS_REQUIS_FICHE | {"source_idee", "premisse_complete"}:
+        if champ in metadata and not valeur_texte(metadata, champ, fiche).strip():
+            raise ValueError(f"{fiche}: {champ} ne doit pas être vide.")
+    if not re.fullmatch(r"\d+", valeur_texte(metadata, "numero", fiche)):
+        raise ValueError(f"{fiche}: numero ne doit contenir que des chiffres.")
+    annee_de_date_divergence(valeur_texte(metadata, "date_divergence", fiche), fiche)
+    lit_lieux_divergence(metadata, fiche)
 
 
 def annee_de_date_divergence(date: str, fiche: Path) -> int:
@@ -103,13 +170,11 @@ def charge_uchronies() -> list[Uchronie]:
     resultat = []
     for fiche_path in sorted(SOURCE_DIR.glob("*/*/fiche.yaml")):
         metadata = lit_fiche(fiche_path.parent)
-        champs_manquants = {"numero", "titre", "resume", "date_divergence"} - metadata.keys()
-        if champs_manquants:
-            raise ValueError(f"{fiche_path}: champ(s) requis manquant(s) : {', '.join(sorted(champs_manquants))}")
-        titre = metadata["titre"]
+        verifie_fiche(metadata, fiche_path)
+        titre = valeur_texte(metadata, "titre", fiche_path)
         classe_dossier = fiche_path.parent.parent
         classe = re.sub(r"^\d+\s*-\s*", "", classe_dossier.name)
-        identifiant = metadata["numero"]
+        identifiant = valeur_texte(metadata, "numero", fiche_path)
         classe_id_match = re.match(r"(\d+)", classe_dossier.name)
         classe_id = classe_id_match.group(1) if classe_id_match else "00"
         resultat.append(
@@ -119,11 +184,16 @@ def charge_uchronies() -> list[Uchronie]:
                 titre=titre,
                 classe=classe,
                 dossier=fiche_path.parent,
-                resume=metadata["resume"],
-                date_divergence=metadata["date_divergence"],
-                source_idee=metadata.get("source_idee", "moi"),
-                annee_divergence=annee_de_date_divergence(metadata["date_divergence"], fiche_path),
-                premisse_complete=metadata.get("premisse_complete"),
+                resume=valeur_texte(metadata, "resume", fiche_path),
+                date_divergence=valeur_texte(metadata, "date_divergence", fiche_path),
+                source_idee=valeur_texte(metadata, "source_idee", fiche_path)
+                if "source_idee" in metadata
+                else "moi",
+                annee_divergence=annee_de_date_divergence(valeur_texte(metadata, "date_divergence", fiche_path), fiche_path),
+                premisse_complete=valeur_texte(metadata, "premisse_complete", fiche_path)
+                if "premisse_complete" in metadata
+                else None,
+                lieux_divergence=lit_lieux_divergence(metadata, fiche_path),
                 scenarios=trouve_scenarios(fiche_path.parent),
                 sources=(fiche_path.parent / SOURCES_FILENAME).read_text(encoding="utf-8")
                 if (fiche_path.parent / SOURCES_FILENAME).is_file()
@@ -202,6 +272,25 @@ def markdown_vers_html(markdown: str) -> str:
     if dans_code:
         sortie.append("</code></pre>")
     return "\n".join(sortie)
+
+
+def lieux_divergence_vers_html(lieux: list[LieuDivergence]) -> str:
+    """Rend des liens vers les coordonnées pour préparer une future carte."""
+    if not lieux:
+        return ""
+    elements = []
+    for lieu in lieux:
+        url = (
+            "https://www.openstreetmap.org/?mlat="
+            f"{lieu.latitude:.6f}&mlon={lieu.longitude:.6f}#map=12/"
+            f"{lieu.latitude:.6f}/{lieu.longitude:.6f}"
+        )
+        elements.append(
+            f'<li><a href="{url}" rel="noopener noreferrer" target="_blank">'
+            f"{html.escape(lieu.nom)}</a> "
+            f'<span class="coordonnees">({lieu.latitude:.4f}, {lieu.longitude:.4f})</span></li>'
+        )
+    return f'<section class="lieux-divergence"><h2>Lieux de divergence</h2><ul>{"".join(elements)}</ul></section>'
 
 
 def scenarios_vers_html(scenarios: list[ScenarioDeveloppe], slug: str) -> str:
@@ -402,6 +491,7 @@ def genere(sortie: Path) -> None:
         premisse_attr = html.escape(premisse, quote=True)
         classe_attr = html.escape(uchronie.classe, quote=True)
         premisse_html = markdown_vers_html(premisse)
+        lieux_html = lieux_divergence_vers_html(uchronie.lieux_divergence)
         sources_html = (
             f"<section class=\"sources\"><h2>Sources et bibliographie</h2>{markdown_vers_html(uchronie.sources)}</section>"
             if uchronie.sources
@@ -414,7 +504,7 @@ def genere(sortie: Path) -> None:
             else ""
         )
         fiche = f"""<article class=\"fiche\"><p class=\"numero\">Scénario {uchronie.identifiant} · {html.escape(uchronie.classe)}</p>
-<h1>{html.escape(uchronie.titre)}</h1>{jaquette_html}<p class=\"resume\">{html.escape(uchronie.resume)}</p><p class=\"date-divergence\">Point de divergence : {html.escape(uchronie.date_divergence)}</p><p class=\"source-idee\">Source de l’idée : {html.escape(uchronie.source_idee)}</p>
+<h1>{html.escape(uchronie.titre)}</h1>{jaquette_html}<p class=\"resume\">{html.escape(uchronie.resume)}</p><p class=\"date-divergence\">Point de divergence : {html.escape(uchronie.date_divergence)}</p>{lieux_html}<p class=\"source-idee\">Source de l’idée : {html.escape(uchronie.source_idee)}</p>
 <section class=\"premisse\"><h2>Prémisse complète</h2>{premisse_html}</section>
 <p class=\"etat\">{etat}</p><button class=\"action generer-prompt\" type=\"button\" data-titre=\"{titre_attr}\" data-premisse=\"{premisse_attr}\" data-classe=\"{classe_attr}\">Générer le prompt</button>
 <section class=\"prompt-genere\" hidden aria-live=\"polite\"><h2>Prompt de génération</h2><textarea class=\"prompt-texte\" readonly aria-label=\"Prompt de génération\"></textarea><button class=\"action copier-prompt\" type=\"button\">Copier le prompt</button></section>

@@ -2,5 +2,6 @@ numero: "104"
 titre: "Lugdunum remplace Rome"
 resume: "Après une catastrophe détruisant Rome, les institutions impériales s’installent définitivement à Lugdunum."
 date_divergence: "69"
+lieux_divergence: [{"nom": "Lyon (Lugdunum, France)", "latitude": 45.7640, "longitude": 4.8357}]
 source_idee: "moi"
 premisse_complete: "Lors des guerres civiles romaines, Lyon devient le refuge du Sénat et des grandes familles italiennes. Après la destruction de Rome au cours d’une invasion ou d’un incendie majeur, les institutions impériales s’installent définitivement à Lugdunum.\n\nLe centre politique de l’Empire se déplace vers la vallée du Rhône. La Gaule est couverte de palais, d’arsenaux, de routes et d’aqueducs. L’Italie devient une périphérie prestigieuse mais secondaire.\n\nLa Méditerranée occidentale s’organise autour d’un axe Lyon–Arles–Carthage."

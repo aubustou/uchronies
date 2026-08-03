@@ -51,7 +51,9 @@ sont également reconnus : `source_idee` (affichée dans la fiche, « moi » par
 défaut) et `premisse_complete` (utilisée à la place du résumé pour le prompt
 et la prémisse affichée). Chaque classe possède une centaine réservée et les
 numéros sont donc uniques : la première utilise `100` à `199`, la deuxième
-`200` à `299`, et ainsi de suite.
+`200` à `299`, et ainsi de suite. Le champ facultatif `lieux_divergence`
+associe un ou plusieurs points géographiques à un scénario ; le générateur
+les affiche dans la fiche, avec un lien vers OpenStreetMap.
 
 Pour remettre automatiquement la numérotation des fiches existantes en ordre :
 
@@ -68,10 +70,27 @@ resume: "La divergence et ses principales conséquences."
 date_divergence: "2026"
 source_idee: "moi"
 premisse_complete: "Une version détaillée, facultative, de la divergence."
+lieux_divergence: [{"nom": "Paris, France", "latitude": 48.8566, "longitude": 2.3522}]
 ```
 
-Toutes les valeurs doivent être des chaînes JSON entre guillemets doubles. Les
-deux derniers champs sont facultatifs.
+Les champs textuels doivent être des chaînes JSON entre guillemets doubles.
+`lieux_divergence` est une liste JSON facultative : chaque entrée comporte un
+`nom`, une `latitude` entre -90 et 90, et une `longitude` entre -180 et 180.
+Une fiche peut donc comporter plusieurs lieux :
+
+```yaml
+lieux_divergence: [{"nom": "Paris, France", "latitude": 48.8566, "longitude": 2.3522}, {"nom": "Versailles, France", "latitude": 48.8049, "longitude": 2.1204}]
+```
+
+Ce format JSON sur une ligne est également du YAML valide et permet au
+générateur de rester sans dépendance externe. Le générateur vérifie la forme
+et les bornes des coordonnées à chaque construction du site. Le contrat
+complet est disponible dans [le schéma JSON Schema](schemas/fiche.schema.json)
+(brouillon 2020-12), utilisable par les éditeurs et outils de validation.
+
+La [première liste géolocalisée](lieux_divergence.md) recense les 55 scénarios
+dont le lieu est explicite ou suffisamment déterminable ; elle sert de point
+de départ à la future mappemonde.
 
 Pour choisir un autre dossier de sortie :
 

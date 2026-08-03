@@ -5,6 +5,12 @@ stages:
 default:
   image: python:3.13-alpine
 
+verify-fiches:
+  stage: verify
+  script:
+    - python -m py_compile generer_site.py verifier_fiches.py
+    - python verifier_fiches.py
+
 verify-site:
   stage: verify
   script:

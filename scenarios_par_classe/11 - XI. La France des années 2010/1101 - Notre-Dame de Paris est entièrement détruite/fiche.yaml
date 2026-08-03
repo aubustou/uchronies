@@ -2,4 +2,5 @@ numero: "1101"
 titre: "Notre-Dame de Paris est entièrement détruite"
 resume: "Le 15 avril 2019, les tours s’effondrent et l’incendie ravage toute la cathédrale. Sa reconstruction devient un projet national disputé, au cœur des débats sur l’identité, le patrimoine et la place de Paris."
 date_divergence: "2019-04-15"
+lieux_divergence: [{"nom": "Cathédrale Notre-Dame de Paris, France", "latitude": 48.8530, "longitude": 2.3499}]
 source_idee: "moi"

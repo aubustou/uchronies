@@ -2,5 +2,6 @@ numero: "312"
 titre: "Montcalm gagne la bataille de Québec et la Nouvelle-France résiste"
 resume: "Montcalm gagne la bataille de Québec et la Nouvelle-France résiste."
 date_divergence: "1759"
+lieux_divergence: [{"nom": "Québec, Canada", "latitude": 46.8139, "longitude": -71.2080}]
 source_idee: "Jour J"
 premisse_complete: "La Nouvelle-France est un pays industrialisé dont la capitale est la Nouvelle-Orléans. Elle s’étend du détroit du Mississippi jusqu’au Saint-Laurent. Il s’agit d’une fédération franco-iroquoise avec égalité de tous les citoyens, français et iroquois, devant le droit."

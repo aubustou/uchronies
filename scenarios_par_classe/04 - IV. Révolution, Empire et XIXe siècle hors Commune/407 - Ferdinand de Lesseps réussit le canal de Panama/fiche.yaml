@@ -2,5 +2,6 @@ numero: "407"
 titre: "Ferdinand de Lesseps réussit le canal de Panama"
 resume: "Une compréhension précoce du rôle des moustiques évite le désastre sanitaire. La France achève le canal avant les États-Unis et contrôle alors Suez et Panama."
 date_divergence: "1889"
+lieux_divergence: [{"nom": "Canal de Panama, Panama", "latitude": 9.0800, "longitude": -79.6800}]
 source_idee: "moi"
 premisse_complete: "Le projet évite le désastre sanitaire grâce à une compréhension précoce du rôle des moustiques. La compagnie française achève le canal avant les Américains.\n\nLa France contrôle alors deux passages stratégiques mondiaux : Suez et Panama.\n\nElle se détourne partiellement de la conquête territoriale et construit un **empire des flux** : ports, câbles télégraphiques, banques, assurances, charbonnages et bases navales.\n\nAu XXe siècle, sa puissance ressemble moins à celle d’un empire colonial classique qu’à celle d’une gigantesque société d’infrastructures géopolitiques.\n\n---"

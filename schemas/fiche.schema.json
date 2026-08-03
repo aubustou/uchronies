@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uchronies-francaises.example/schemas/fiche.schema.json",
+  "title": "Fiche d'une uchronie",
+  "description": "Métadonnées d'un scénario. Le fichier est du YAML dont les valeurs sont aussi du JSON valide afin de rester lisible sans dépendance Python externe.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "numero",
+    "titre",
+    "resume",
+    "date_divergence"
+  ],
+  "properties": {
+    "numero": {
+      "type": "string",
+      "pattern": "^[0-9]+$",
+      "description": "Identifiant numérique unique du scénario."
+    },
+    "titre": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resume": {
+      "type": "string",
+      "minLength": 1
+    },
+    "date_divergence": {
+      "type": "string",
+      "pattern": "^-?\\d{1,4}(?:-\\d{2}(?:-\\d{2})?)?$",
+      "description": "Année ou date ISO ; une année avant J.-C. est négative, par exemple -0052."
+    },
+    "source_idee": {
+      "type": "string",
+      "minLength": 1,
+      "default": "moi"
+    },
+    "premisse_complete": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lieux_divergence": {
+      "type": "array",
+      "description": "Un ou plusieurs lieux exacts ou représentatifs du point de divergence.",
+      "items": {
+        "$ref": "#/$defs/lieu"
+      }
+    }
+  },
+  "$defs": {
+    "lieu": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "nom",
+        "latitude",
+        "longitude"
+      ],
+      "properties": {
+        "nom": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Nom du lieu tel qu'il doit être affiché."
+        },
+        "latitude": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90
+        },
+        "longitude": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180
+        }
+      }
+    }
+  }
+}

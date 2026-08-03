@@ -2,5 +2,6 @@ numero: "411"
 titre: "Marchand ne rend pas Fachoda aux Britanniques"
 resume: "En 1898, agissant sur ordre de la IIIe République, Jean-Baptiste Marchand refuse d’évacuer Fachoda malgré l’ultimatum britannique."
 date_divergence: "1898"
+lieux_divergence: [{"nom": "Fachoda (Kodok, Soudan du Sud)", "latitude": 9.8795, "longitude": 31.6550}]
 source_idee: "moi"
 premisse_complete: "En septembre 1898, la mission Marchand tient Fachoda face aux troupes de Lord Kitchener. À Paris, le gouvernement de la IIIe République refuse le compromis historique : il ordonne à Jean-Baptiste Marchand de conserver le poste français sur le Haut-Nil.\n\nLa crise de Fachoda cesse d’être une humiliation diplomatique et devient un affrontement colonial ouvert entre la France et le Royaume-Uni. Les deux puissances doivent choisir entre la guerre, une médiation internationale ou une coûteuse partition de la vallée du Nil."

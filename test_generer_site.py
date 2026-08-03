@@ -7,7 +7,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from generer_site import genere
+from generer_site import charge_uchronies, genere, verifie_fiche
 
 
 class TestFiltrageFrise(unittest.TestCase):
@@ -41,6 +41,33 @@ class TestFiltrageFrise(unittest.TestCase):
             self.assertIn('assets/jaquettes/02-201.png?v=', accueil)
             self.assertIn('class="jaquette-fiche"', fiche)
             self.assertIn('../assets/jaquettes/02-201.png?v=', fiche)
+
+    def test_les_lieux_de_divergence_sont_valides_et_affiches(self) -> None:
+        """Les coordonnées de fiche alimentent des liens de carte dans la page."""
+        uchronie = next(item for item in charge_uchronies() if item.identifiant == "100")
+        self.assertEqual(uchronie.lieux_divergence[0].nom, "Alésia (Alise-Sainte-Reine, France)")
+        self.assertAlmostEqual(uchronie.lieux_divergence[0].latitude, 47.5373)
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            genere(sortie)
+            fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+
+        self.assertIn("Lieux de divergence", fiche)
+        self.assertIn("Alésia (Alise-Sainte-Reine, France)", fiche)
+        self.assertIn("openstreetmap.org/?mlat=47.537300", fiche)
+
+    def test_la_validation_rejette_les_champs_hors_schema(self) -> None:
+        """La vérification CI refuse une fiche non conforme au schéma."""
+        metadata = {
+            "numero": "999",
+            "titre": "Fiche de test",
+            "resume": "Résumé de test.",
+            "date_divergence": "2026",
+            "champ_inconnu": "interdit",
+        }
+        with self.assertRaisesRegex(ValueError, "champ\\(s\\) inconnu\\(s\\)"):
+            verifie_fiche(metadata, Path("fiche.yaml"))
 
 
 if __name__ == "__main__":

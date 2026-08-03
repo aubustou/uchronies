@@ -2,4 +2,5 @@ numero: "1501"
 titre: "La DZ Mafia s’achète le président de la République"
 resume: "En 2027, la DZ Mafia achète l’élection du président de la République et étend son emprise sur l’État."
 date_divergence: "2027"
+lieux_divergence: [{"nom": "Marseille, France", "latitude": 43.2965, "longitude": 5.3698}]
 source_idee: "moi"

@@ -2,4 +2,5 @@ numero: "711"
 titre: "Darlan survit à Alger"
 resume: "Arrêté puis fusillé à Paris, Fernand Bonnier de La Chapelle ne peut assassiner Darlan, dont le régime d'Alger prolonge l'héritage de Vichy dans la France combattante."
 date_divergence: "1942-12"
+lieux_divergence: [{"nom": "Alger, Algérie", "latitude": 36.7538, "longitude": 3.0588}]
 source_idee: "La Bataille de Gaulle"
