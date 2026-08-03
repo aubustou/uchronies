@@ -76,7 +76,7 @@ En 2028, une série d’échecs de lancements et de restrictions budgétaires me
 
 La CUI intervient.
 
-Sa présidente, **Aïcha Dumas**, ingénieure des Ponts devenue spécialiste des infrastructures énergétiques, présente au gouvernement français un projet intitulé **Passage Zénith**.
+Sa présidente, **Claire Dumas**, ingénieure des Ponts devenue spécialiste des infrastructures énergétiques, présente au gouvernement français un projet intitulé **Passage Zénith**.
 
 Dumas n’est pas une visionnaire isolée. Elle incarne la vieille doctrine de la Compagnie : lorsqu’une technologie devient banale, il faut contrôler l’infrastructure qui organise son usage.
 
@@ -107,7 +107,7 @@ C’est précisément le type de problème que la CUI sait financer, diviser, no
 
 ## La décision de Kourou
 
-En mars 2033, Aïcha Dumas réunit à Kourou les représentants de la France, de l’Union européenne, de l’Agence spatiale européenne, du Brésil, du Suriname et de plusieurs banques publiques.
+En mars 2033, Claire Dumas réunit à Kourou les représentants de la France, de l’Union européenne, de l’Agence spatiale européenne, du Brésil, du Suriname et de plusieurs banques publiques.
 
 La première difficulté est exposée dès la séance inaugurale : Kourou se trouve trop au nord.
 
@@ -149,7 +149,7 @@ Le projet divise rapidement les sociétés qui le financent.
 
 ## Les continuitistes
 
-Autour d’Aïcha Dumas se constitue le courant des **continuitistes**.
+Autour de Claire Dumas se constitue le courant des **continuitistes**.
 
 Pour eux, l’ascenseur spatial n’est pas une rupture. Il constitue la continuation logique de Suez, Panama, des chemins de fer et des câbles sous-marins. La Terre et l’orbite sont deux espaces séparés par un coût de franchissement. Il faut construire un passage permanent.
 
@@ -235,7 +235,7 @@ La CUI applique alors une méthode héritée de Panama : le projet initial est d
 
 Le Parlement français accuse la Compagnie de dissimuler le coût réel.
 
-Aïcha Dumas répond que personne ne calcule le prix d’une ville en additionnant chaque bâtiment.
+Claire Dumas répond que personne ne calcule le prix d’une ville en additionnant chaque bâtiment.
 
 En 2041, l’usine géostationnaire commence à produire et assembler le premier ruban d’amorce. Celui-ci est déroulé simultanément vers la Terre et vers l’espace lointain afin de conserver l’équilibre du système.
 
@@ -261,7 +261,7 @@ Les marins parlent d’une catastrophe évitée.
 
 Pendant neuf mois, le projet est suspendu. Le Brésil demande une nouvelle expertise. Les assureurs refusent de couvrir les opérations. Plusieurs gouvernements européens envisagent de se retirer.
 
-Aïcha Dumas accepte alors une concession politique majeure : les données de tension et de trajectoire seront accessibles en temps réel à une autorité de contrôle indépendante.
+Claire Dumas accepte alors une concession politique majeure : les données de tension et de trajectoire seront accessibles en temps réel à une autorité de contrôle indépendante.
 
 La Compagnie, dont la puissance historique repose sur la maîtrise exclusive des informations techniques, doit ouvrir une partie de ses systèmes.
 
@@ -347,7 +347,7 @@ Il les repousse vers les missions rapides, militaires, habitées ou éloignées 
 
 ## La cérémonie
 
-Aïcha Dumas prononce son discours depuis Kourou, et non depuis la plateforme.
+Claire Dumas prononce son discours depuis Kourou, et non depuis la plateforme.
 
 Derrière elle, une carte montre la Guyane au centre d’un réseau reliant l’Europe, l’Afrique, l’Amérique du Sud, l’Inde et les stations orbitales.
 
@@ -735,9 +735,9 @@ Leurs adversaires répondent que la domination moderne ne nécessite plus de dra
 
 Le débat traverse toutes les familles politiques. La gauche est divisée entre défense des emplois publics et critique du pouvoir de la Compagnie. La droite hésite entre souveraineté française et ouverture au capital privé. Les écologistes veulent réduire le trafic orbital tandis que les régions industrielles demandent son expansion.
 
-## La disparition d’Aïcha Dumas
+## La disparition de Claire Dumas
 
-Aïcha Dumas meurt en 2093, à l’âge de quatre-vingt-neuf ans.
+Claire Dumas meurt en 2093, à l’âge de quatre-vingt-neuf ans.
 
 Elle n’a jamais quitté la présidence d’honneur de la CUI. Ses funérailles ont lieu à Kourou, malgré la volonté du gouvernement français d’organiser une cérémonie nationale à Paris.
 
