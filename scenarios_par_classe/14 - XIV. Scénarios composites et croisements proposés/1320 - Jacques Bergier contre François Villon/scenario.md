@@ -1,6 +1,6 @@
 # Jacques Bergier contre François Villon
 
-**Classe : XII. Scénarios composites et croisements proposés**
+**Classe : XIV. Scénarios composites et croisements proposés**
 
 ## Repères historiques et statut de la divergence
 

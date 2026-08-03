@@ -2,7 +2,7 @@
 
 ## Variante radicale : La République de l’immunité
 
-**Classe : XII. La France des années 2020**
+**Classe : XIII. La France des années 2020**
 
 ---
 

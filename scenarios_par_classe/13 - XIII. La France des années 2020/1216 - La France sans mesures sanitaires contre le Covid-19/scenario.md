@@ -1,6 +1,6 @@
 # La France sans mesures sanitaires contre le Covid-19
 
-**Classe : XII. La France des années 2020**
+**Classe : XIII. La France des années 2020**
 
 ## Note de méthode
 

@@ -1,6 +1,6 @@
 # La France réussit trop bien
 
-**Classe : XII. Scénarios composites et croisements proposés**
+**Classe : XIV. Scénarios composites et croisements proposés**
 
 ## Principe général
 

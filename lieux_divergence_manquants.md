@@ -121,11 +121,21 @@ un lieu que lorsqu'un point représentatif est défendable.
 - 1013 — Le Minitel absorbe l’Internet français
 - 1014 — La victoire de 1998 devient un projet politique
 
-## XI. La France des années 2010
+## XI. La France des années 2000
+
+- 1103 — La France intervient en Irak aux côtés des Américains
+- 1104 — Le passeport retrouvé au World Trade Center est français
+- 1105 — Jean-Marie Le Pen remporte l’élection présidentielle de 2002
+- 1106 — Nicolas Sarkozy refuse de sauver les banques en 2008
+- 1107 — Le Concorde n’est pas retiré du service
+- 1108 — La France devient la première puissance européenne de l’Internet
+- 1109 — Les émeutes de 2005 deviennent une insurrection nationale
+
+## XII. La France des années 2010
 
 - 1102 — Hollande n'intervient pas au Mali
 
-## XII. La France des années 2020
+## XIII. La France des années 2020
 
 - 1200 — L’état d’urgence sanitaire devient permanent
 - 1201 — La France produit le premier vaccin occidental
@@ -140,7 +150,7 @@ un lieu que lorsqu'un point représentatif est défendable.
 - 1213 — Les Jeux olympiques fondent l’État algorithmique
 - 1214 — La France devient la centrale électrique et informatique de l’Europe
 
-## XIII. Scénarios composites et croisements proposés
+## XIV. Scénarios composites et croisements proposés
 
 - 1300 — Villon dirige secrètement le CNRS hermétique
 - 1301 — Nostradamus prévoit la fission nucléaire
@@ -163,7 +173,7 @@ un lieu que lorsqu'un point représentatif est défendable.
 - 1319 — La France réussit trop bien
 - 1320 — Jacques Bergier contre François Villon
 
-## XIV. Métahistoire, paranormal et science impossible
+## XV. Métahistoire, paranormal et science impossible
 
 - 1402 — Les Hermétiques fondent un équivalent du CNRS
 - 1403 — Rabelais découvre que le rire modifie réellement le corps

@@ -2,7 +2,7 @@
 
 ### Le général qui crache des éclairs
 
-**Classe : XIV. Métahistoire, paranormal et science impossible**
+**Classe : XV. Métahistoire, paranormal et science impossible**
 
 ---
 
