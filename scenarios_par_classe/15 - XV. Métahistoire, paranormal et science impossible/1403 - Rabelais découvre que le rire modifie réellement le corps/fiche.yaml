@@ -1,6 +1,7 @@
 numero: "1403"
 titre: "Rabelais découvre que le rire modifie réellement le corps"
-resume: "Certaines formes de rire ralentissent le vieillissement, guérissent des maladies ou provoquent des états de transe collective. François Ier finance un **Collège des Joyeuses Sciences** où médecins, bouffons, dramaturges et théologiens étudient les effets physiologiques du comique."
-date_divergence: "1532"
+resume: "En mars 1534, Rabelais constate à l’Hôtel-Dieu de Lyon que certaines formes de rire favorisent réellement la guérison ; la monarchie en fait une médecine et une arme politique, jusqu’à l’ère des algorithmes personnalisés."
+date_divergence: "1534-03"
 source_idee: "moi"
-premisse_complete: "Ses théories sur le rire ne sont pas seulement littéraires : certaines formes de comique permettent de ralentir le vieillissement, de guérir des maladies ou de provoquer des états de transe collective.\n\nFrançois Ier finance alors un **Collège des Joyeux Sciences**. Les médecins, les bouffons et les dramaturges deviennent des agents de l’État. Molière n’est plus seulement protégé par Louis XIV : il dirige une branche de la médecine royale.\n\nÀ terme, la France développe une sorte de biopolitique humoristique : les régimes autoritaires interdisent certaines plaisanteries parce qu’elles rendent littéralement les populations incontrôlables.\n\n---"
+premisse_complete: "En mars 1534, à l’Hôtel-Dieu de Lyon, François Rabelais établit que certaines formes de rire modifient réellement le corps : elles peuvent soulager la douleur, favoriser une guérison ou affaiblir la peur de l’autorité. Convaincu par une démonstration, François Ier fonde le Collège des Joyeuses Sciences. La France développe alors une médecine du rire, mais aussi une biopolitique où satire, théâtre et, plus tard, algorithmes peuvent transformer physiologiquement les populations."
+lieux_divergence: [{"nom": "Hôtel-Dieu de Lyon, Lyon, France", "latitude": 45.759486, "longitude": 4.83668}]
