@@ -28,6 +28,58 @@ les listes commençant par `-` ou `*`, les citations, les séparateurs `---`,
 le gras, l'italique, les liens HTTP(S) et les blocs de code délimités par
 trois accents graves.
 
+## Préparer une fiche, une jaquette et les lieux à partir d'un scénario
+
+Pour confier à un assistant la préparation complète d'un scénario, joignez le
+fichier Markdown du scénario en mode « blob » à la demande contenant le
+prompt ci-dessous. Il est prévu pour un assistant ayant accès à ce dépôt : il
+complète les fichiers du scénario, sans modifier les fichiers générés.
+
+```text
+Tu travailles dans le dépôt des Uchronies. Le scénario Markdown joint à cette
+demande est la source à traiter. Utilise son dossier dans
+`scenarios_par_classe/` et prépare sa fiche complète. Écris en français et
+conserve le texte du scénario intact.
+
+1. Lis `README.md`, le `fiche.yaml` éventuel et le dossier du scénario. Crée
+   ou mets à jour son `fiche.yaml`, en respectant exactement le format
+   documenté : des chaînes JSON entre guillemets doubles pour les champs
+   textuels, et une liste JSON sur une ligne pour les lieux.
+2. Renseigne `numero`, `titre`, `resume`, `date_divergence`, `source_idee`,
+   `premisse_complete` et `lieux_divergence`. Reprends le numéro du dossier
+   ou de la fiche existante ; n'en invente pas. Mets `"moi"` dans
+   `source_idee` si aucune autre origine n'est fournie. Le résumé doit être
+   bref, précis et présenter la divergence ainsi que sa conséquence
+   principale.
+3. Détermine le véritable point de divergence, et non la date à laquelle se
+   déroule la majeure partie du récit. Vérifie sa date à l'aide de sources
+   historiques fiables lorsqu'il s'agit d'un fait réel. Utilise la date la
+   plus précise qui soit certaine au format ISO (`AAAA`, `AAAA-MM` ou
+   `AAAA-MM-JJ`) ; pour une année avant J.-C., utilise une année négative,
+   par exemple `-0052`. N'invente jamais un jour ou un mois : si seule
+   l'année est établie, conserve seulement l'année. Si le scénario choisit
+   délibérément une divergence fictive, déduis la date la plus cohérente du
+   texte et signale l'incertitude dans ton compte rendu.
+4. Ajoute un ou plusieurs `lieux_divergence` correspondant aux lieux exacts
+   ou les plus représentatifs de l'événement divergent. Vérifie leurs
+   coordonnées et leur nom affiché. Chaque entrée doit contenir exactement
+   `nom`, `latitude` et `longitude`, avec une latitude entre -90 et 90 et une
+   longitude entre -180 et 180. N'utilise pas un lieu vague (« France »,
+   « Europe ») lorsqu'un lieu précis est identifiable.
+5. Crée une jaquette originale au format portrait (environ 2:3), évocatrice
+   de cette uchronie et historiquement cohérente. Elle ne doit contenir ni
+   titre, ni texte, ni logo, ni signature. Enregistre l'image en PNG sous le
+   nom `jaquette.png` dans le dossier du scénario. Si tu ne peux pas générer
+   l'image directement, fournis un prompt d'image détaillé prêt à l'emploi et
+   indique clairement qu'il reste à créer `jaquette.png`.
+6. Vérifie le résultat avec `python verifier_fiches.py`, puis génère le site
+   avec `python generer_site.py --sortie public`. Ne modifie jamais à la main
+   `public/` ni `site_uchronies/`.
+
+Termine par un compte rendu concis : fichiers créés ou modifiés, date retenue
+et raison de sa précision, lieux et coordonnées, et éventuelle incertitude.
+```
+
 ## Ajouter des sources
 
 Pour afficher une bibliographie au bas d'une fiche, ajoutez un fichier
