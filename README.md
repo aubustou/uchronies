@@ -7,10 +7,11 @@ Les uchronies sont classées dans `scenarios_par_classe`, un dossier par classe 
 Depuis ce dossier, lancez :
 
 ```powershell
-python generer_site.py
+python -m pip install -e ".[dev]"
+uchronies-generer
 ```
 
-Le site statique est créé dans `site_uchronies/index.html`. Ouvrez ce fichier dans un navigateur pour parcourir les résumés, rechercher une uchronie et générer puis copier un prompt à la demande.
+Le site statique est créé dans `site_uchronies/index.html`. Ouvrez ce fichier dans un navigateur pour parcourir les résumés et rechercher une uchronie. Les outils de génération restent disponibles localement avec `uchronies-generer --mode atelier`.
 
 ## Ajouter un scénario développé
 
@@ -72,8 +73,8 @@ conserve le texte du scénario intact.
    nom `jaquette.png` dans le dossier du scénario. Si tu ne peux pas générer
    l'image directement, fournis un prompt d'image détaillé prêt à l'emploi et
    indique clairement qu'il reste à créer `jaquette.png`.
-6. Vérifie le résultat avec `python verifier_fiches.py`, puis génère le site
-   avec `python generer_site.py --sortie public`. Ne modifie jamais à la main
+6. Vérifie le résultat avec `uchronies-verifier`, puis génère le site
+   avec `uchronies-generer --mode publication --sortie public`. Ne modifie jamais à la main
    `public/` ni `site_uchronies/`.
 
 Termine par un compte rendu concis : fichiers créés ou modifiés, date retenue
@@ -110,7 +111,7 @@ les affiche dans la fiche, avec un lien vers OpenStreetMap.
 Pour remettre automatiquement la numérotation des fiches existantes en ordre :
 
 ```powershell
-python renumerer_uchronies.py
+uchronies-renumeroter
 ```
 
 Pour ajouter une nouvelle uchronie, créez son dossier avec un numéro disponible, puis une `fiche.yaml` sur ce modèle :
@@ -147,7 +148,7 @@ de départ à la future mappemonde.
 Pour choisir un autre dossier de sortie :
 
 ```powershell
-python generer_site.py --sortie mon_site
+uchronies-generer --sortie mon_site
 ```
 
 ## Publication avec GitLab Pages

@@ -4,24 +4,40 @@ stages:
 
 default:
   image: python:3.13-alpine
+  before_script:
+    - python -m pip install --disable-pip-version-check -e ".[dev]"
+
+quality:
+  stage: verify
+  script:
+    - ruff check .
+    - ruff format --check .
+
+tests:
+  stage: verify
+  script:
+    - python -m pytest
 
 verify-fiches:
   stage: verify
   script:
-    - python -m py_compile generer_site.py verifier_fiches.py
-    - python verifier_fiches.py
+    - uchronies-verifier
 
-verify-site:
+build-public:
   stage: verify
   script:
-    - python -m py_compile generer_site.py
-    - python generer_site.py --sortie public
+    - uchronies-generer --mode publication --sortie public
     - test -s public/index.html
+  artifacts:
+    paths:
+      - public
 
 publish-pages:
   stage: deploy
+  needs:
+    - job: build-public
+      artifacts: true
   script:
-    - python generer_site.py --sortie public
     - test -s public/index.html
   pages:
     publish: public

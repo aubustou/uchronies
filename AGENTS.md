@@ -10,25 +10,27 @@ also contain `scenario.md` (or the supported legacy names
 `scenario-<n>.md` are also supported and rendered as separate tabs. A scenario
 directory may contain `sources.md` for its bibliography.
 
-`generer_site.py` reads that content and produces the static site. Its default
+`uchronies-generer` reads that content and produces the static site. Its default
 output, `site_uchronies/`, and the CI output, `public/`, are generated files;
-do not edit them by hand. `renumerer_uchronies.py` renames scenario directories
+do not edit them by hand. `uchronies-renumeroter` renames scenario directories
 and rewrites their metadata after a numbering change. The original working
 material is in `uchronies_classees_discussion.md`.
 
 ## Build, Test, and Development Commands
 
-Use Python 3; the scripts intentionally have no external dependencies.
+Use Python 3. Install the development tools once before running the commands.
 
 ```powershell
-python verifier_fiches.py              # validate every fiche.yaml
-python generer_site.py                 # generate site_uchronies/index.html
-python generer_site.py --sortie public # reproduce the CI build
-python -m py_compile generer_site.py verifier_fiches.py # syntax check used by CI
-python renumerer_uchronies.py          # renumber and rename all entries
+python -m pip install -e ".[dev]"                       # install local tooling
+uchronies-verifier                                      # validate every fiche.yaml
+uchronies-generer                                       # generate site_uchronies/index.html
+uchronies-generer --mode publication --sortie public    # reproduce the CI build
+ruff check .; ruff format --check .; python -m pytest   # CI quality checks
+uchronies-renumeroter                                   # preview a renumbering
+uchronies-renumeroter --appliquer                       # apply a renumbering
 ```
 
-Before proposing a fiche, run the validation, the syntax check, and the
+Before proposing a fiche, run the validation, the quality checks, and the
 `--sortie public` build. The GitLab CI job `verify-fiches` applies the same
 validation to every fiche, including newly added ones. Open the generated
 `index.html` in a browser to smoke-test navigation, search, and scenario
@@ -78,9 +80,9 @@ library-only approach, and French identifiers/messages.
 
 ## Testing Guidelines
 
-`test_generer_site.py` holds the unit tests (`python -m unittest`); CI does
-not run them yet. Before submitting changes, run the fiche validation, the
-syntax check, and generate to `public/`; confirm `public/index.html` is
+`tests/test_generer_site.py` holds the unit tests (`python -m pytest`). Before
+submitting changes, run the fiche validation, the quality checks, and generate
+to `public/`; confirm `public/index.html` is
 non-empty and inspect the affected scenario in a browser. Changes to parsers
 or rendering should be checked against entries with and without `scenario.md`.
 

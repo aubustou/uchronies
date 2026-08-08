@@ -244,7 +244,7 @@ Les fichiers YAML restent la source principale. Il faut leur ajouter une couche 
 
 Le parseur actuel (`lit_fiche` dans `generer_site.py`) ne lit qu’un mapping plat, une clé par ligne, dont la valeur est du JSON monoligne. Tout le style bloc utilisé ci-dessous — mappings imbriqués, listes en bloc, prose `>-` et `|-` — provoque une erreur fatale, pas un champ ignoré.
 
-**Décision : adopter PyYAML (`yaml.safe_load`), seule dépendance du projet.** Elle sera déclarée dans le `pyproject.toml` du paquet Python (voir Phase 0) ; les trois jobs de `.gitlab-ci.yml`, qui n’installent rien aujourd’hui, installeront le paquet avant de lancer les scripts.
+**Décision : adopter PyYAML (`yaml.safe_load`), seule dépendance d’exécution du projet.** Le `pyproject.toml` et l’installation du paquet sont mis en place en Phase 0 ; PyYAML y est ajouté au début de la Phase 1, dans le même changement que le nouveau parseur. Les jobs de `.gitlab-ci.yml`, qui n’installent rien aujourd’hui, installeront le paquet avant de lancer les scripts.
 
 L’ordre de migration est forcé, car `verifie_fiche` et le schéma JSON (`additionalProperties: false`) rejettent tout champ inconnu — ajouter `slug:` à une seule fiche casse la CI :
 
@@ -1007,16 +1007,307 @@ Premières collections recommandées :
 
 ## Phase 0 — préalables techniques
 
-Corrections constatées dans le code, à faire avant toute migration :
+### Objectif et périmètre
 
-1. corriger la perte de données de `renumerer_uchronies.py` (`ecrit_fiche` efface `source_idee` et `lieux_divergence`) ;
-2. signaler les dossiers sans `fiche.yaml`, aujourd’hui ignorés silencieusement (`07/515 - Les Trois Allemagnes`, `07/716 - De Gaulle, incarnation de Taranis`) ;
-3. ranger le code Python dans un paquet : les scripts (`generer_site.py`, `verifier_fiches.py`, `renumerer_uchronies.py`) deviennent des modules avec points d’entrée ; `pyproject.toml` porte les métadonnées, les dépendances et la configuration des outils ; `ruff` assure le lint et le format ; `pytest` sert de lanceur de tests (il exécute les tests `unittest` existants sans réécriture) ;
-4. faire tourner `ruff` et `pytest` dans la CI : les sept tests de `test_generer_site.py` existent mais aucun job ne les lance aujourd’hui ;
-5. lever la condition qui prive les prémisses de jaquette même quand `jaquette.png` existe ;
-6. convertir les jaquettes par défaut (PNG de 2 à 3 Mo) en vignettes `.webp` avant de les généraliser aux 258 fiches ;
-7. extraire le CSS et le JS des littéraux Python de `generer_site.py` vers de vrais fichiers ;
-8. masquer les coulisses de production (voir section 3) — gain immédiat sans risque.
+La Phase 0 doit rendre les migrations suivantes sûres. Elle ne modifie ni le
+schéma des fiches, ni leur contenu éditorial, ni les URL publiques. Elle livre
+un générateur testable, un renuméroteur sans perte, une CI qui exécute réellement
+les tests et une séparation nette entre le site public et les outils d’atelier.
+
+PyYAML reste volontairement hors de cette phase. Le `pyproject.toml` est créé
+ici, mais la dépendance d’exécution à PyYAML n’est ajoutée qu’au début de la
+Phase 1, en même temps que le nouveau parseur et le nouveau schéma. Jusqu’à ce
+moment, les 258 fiches restent au format plat actuel.
+
+État de référence constaté avant travaux :
+
+* 258 fiches passent `python verifier_fiches.py` ;
+* les sept tests `unittest` passent, mais ne sont pas exécutés par la CI ;
+* 54 scénarios développés sont générés ;
+* `public/index.html` est produit et non vide ;
+* quatre jaquettes par défaut pèsent entre 1,9 et 2,9 Mo chacune ;
+* `generer_site.py` concentre encore génération, validation, CSS et JavaScript ;
+* deux dossiers locaux vides n’ont pas de fiche : `515 - Les Trois Allemagnes`
+  et `716 - De Gaulle, incarnation de Taranis`. Un dossier vide n’étant pas
+  suivi par Git, la CI ne peut actuellement pas constater leur existence.
+
+### Principes d’exécution
+
+* Chaque lot doit pouvoir être relu et fusionné séparément.
+* Un test de régression est ajouté avant ou avec chaque correction.
+* Les commandes historiques restent utilisables pendant toute la Phase 0 grâce
+  à de fins scripts de compatibilité à la racine.
+* Les fichiers générés `public/` et `site_uchronies/` ne sont jamais modifiés à
+  la main ni inclus dans les commits.
+* La renumérotation complète n’est jamais utilisée comme simple test : elle est
+  exercée sur des répertoires temporaires.
+* Les changements de structure ne doivent pas être mêlés aux changements
+  visuels dans un même commit.
+
+### Lot 0.1 — verrouiller le comportement existant
+
+But : disposer d’un filet de sécurité avant de déplacer le code.
+
+Travaux :
+
+1. faire de l’état de référence ci-dessus une liste de contrôles reproductibles ;
+2. déplacer les tests vers `tests/` sans les réécrire immédiatement ;
+3. ajouter des fixtures minimales couvrant :
+   * une prémisse sans scénario ;
+   * un scénario développé ;
+   * une variante `scenario-2.md` ;
+   * une fiche avec `source_idee`, `premisse_complete` et
+     `lieux_divergence` ;
+   * une jaquette dédiée sur une prémisse ;
+4. conserver un test d’intégration sur le corpus complet afin de vérifier les
+   258 fiches et la génération de toutes les pages ;
+5. ajouter un contrôle des liens locaux produits : feuilles de style, scripts,
+   jaquettes et pages de scénarios doivent tous viser un fichier existant.
+
+Critères d’acceptation :
+
+* les sept tests existants passent encore ;
+* les nouveaux tests utilisent des temporaires et ne modifient pas le corpus ;
+* une génération complète produit toujours 258 fiches et 54 scénarios
+  développés ;
+* les URL de scénario conservent la forme `scenarios/<classe>-<numero>.html`.
+
+### Lot 0.2 — sécuriser les fiches et la renumérotation
+
+But : supprimer les deux risques de perte silencieuse avant toute évolution du
+schéma.
+
+Travaux :
+
+1. faire accepter à `ecrit_fiche` le mapping complet lu depuis la fiche ;
+2. ne modifier que `numero` lors de l’écriture et préserver toutes les autres
+   clés, notamment `source_idee`, `premisse_complete` et
+   `lieux_divergence` ;
+3. ajouter au renuméroteur un mode `--dry-run` qui affiche les renommages et les
+   numéros prévus sans écrire ;
+4. exiger une option explicite `--appliquer` pour la renumérotation réelle ;
+5. tester une renumérotation temporaire contenant tous les champs optionnels et
+   comparer les données avant et après, hors `numero` ;
+6. centraliser la découverte des dossiers de scénarios ;
+7. faire échouer `verifier_fiches.py` lorsqu’un enfant direct d’une classe ne
+   contient pas `fiche.yaml`, avec la liste complète des dossiers concernés ;
+8. décider explicitement du sort des deux dossiers locaux vides : créer une
+   fiche valide s’ils correspondent à des projets conservés, sinon supprimer
+   les dossiers. Il ne doit pas exister de liste blanche silencieuse.
+
+Critères d’acceptation :
+
+* une renumérotation de test conserve strictement toutes les métadonnées ;
+* le mode `--dry-run` ne change ni fichiers ni noms de dossiers ;
+* un dossier incomplet provoque un message indiquant son chemin ;
+* le corpus réel repasse entièrement la validation après résolution des deux
+  dossiers locaux.
+
+### Lot 0.3 — créer le paquet et l’outillage Python
+
+But : séparer les responsabilités sans casser les commandes documentées.
+
+Structure cible indicative :
+
+```text
+src/uchronies/
+  fiches.py          # lecture et validation du format actuel
+  modeles.py         # Uchronie, ScenarioDeveloppe, LieuDivergence
+  markdown.py        # rendu du sous-ensemble Markdown
+  site.py            # chargement du corpus et génération HTML
+  ressources.py      # copie et versionnement des assets
+  cli/
+    generer.py
+    verifier.py
+    renumeroter.py
+```
+
+Travaux :
+
+1. créer `pyproject.toml` avec les métadonnées du paquet, la version minimale
+   de Python et les points d’entrée `uchronies-generer`,
+   `uchronies-verifier` et `uchronies-renumeroter` ;
+2. déclarer Ruff et Pytest comme dépendances de développement, sans ajouter
+   encore de dépendance d’exécution ;
+3. configurer Ruff dans `pyproject.toml` pour le lint et le format, en excluant
+   les sorties générées et les données du corpus ;
+4. déplacer le code par responsabilité, sans changement fonctionnel ;
+5. conserver `generer_site.py`, `verifier_fiches.py` et
+   `renumerer_uchronies.py` comme lanceurs de compatibilité très courts ;
+6. rendre les chemins du corpus et des assets injectables dans les tests afin
+   d’éviter les modifications de constantes globales ;
+7. mettre à jour les commandes de développement documentées.
+
+Critères d’acceptation :
+
+* les trois anciennes commandes et les trois nouveaux points d’entrée donnent
+  le même résultat ;
+* `python -m pytest` exécute les tests `unittest` existants et les nouveaux
+  tests ;
+* `ruff check .` et `ruff format --check .` passent ;
+* le paquet installé en mode éditable retrouve correctement le corpus depuis la
+  racine du dépôt ;
+* aucun changement parasite n’apparaît dans les 258 fiches.
+
+### Lot 0.4 — rendre la CI représentative
+
+But : appliquer automatiquement les contrôles exigés localement.
+
+Travaux :
+
+1. installer le paquet et ses dépendances de développement dans les jobs de
+   vérification ;
+2. créer un job de qualité exécutant `ruff check .` puis
+   `ruff format --check .` ;
+3. faire exécuter `python -m pytest` par la CI ;
+4. conserver un job dédié à la validation intégrale des fiches ;
+5. conserver un job de génération vers `public/` et le contrôle d’un
+   `public/index.html` non vide ;
+6. faire dépendre la publication GitLab Pages de tous les contrôles précédents ;
+7. éviter de générer trois fois le site si un artifact validé peut être transmis
+   au job de publication.
+
+Ordre recommandé des jobs :
+
+```text
+qualité ───────┐
+tests ─────────┼──> build-public ──> publish-pages
+verify-fiches ─┘
+```
+
+Critères d’acceptation :
+
+* une régression de test, de format ou de fiche bloque la publication ;
+* Pages publie exactement l’artifact contrôlé par `build-public` ;
+* la CI ne dépend pas de fichiers générés présents dans le dépôt ;
+* les commandes locales et celles de la CI sont identiques.
+
+### Lot 0.5 — sortir les ressources du générateur
+
+But : rendre CSS et JavaScript lisibles, testables et modifiables sans toucher
+au Python.
+
+Travaux :
+
+1. créer des sources telles que `assets/site/style.css`,
+   `assets/site/app.js` et, si nécessaire, `assets/site/theme-init.js` ;
+2. remplacer les longues chaînes et les écritures en plusieurs passes par une
+   copie déterministe de ces fichiers ;
+3. conserver le cache-busting par empreinte du contenu ;
+4. inclure le script d’initialisation du thème assez tôt pour éviter un
+   clignotement au chargement ;
+5. tester que les fichiers copiés sont identiques aux sources et que leur
+   modification change l’empreinte ;
+6. vérifier les chemins depuis l’accueil et depuis une page située dans
+   `scenarios/`.
+
+Critères d’acceptation :
+
+* `generer_site.py` et les modules issus de son découpage ne contiennent plus de
+  blocs CSS ou JavaScript applicatifs ;
+* les fonctionnalités actuelles — thème, recherche, frise, carte et onglets —
+  fonctionnent encore ;
+* chaque page référence des assets existants avec une empreinte de douze
+  caractères hexadécimaux ;
+* une inspection visuelle est faite au minimum sur ordinateur et sur une
+  largeur mobile.
+
+### Lot 0.6 — séparer publication et atelier
+
+But : présenter les scénarios comme des œuvres tout en conservant les outils de
+production pour un usage local.
+
+Travaux :
+
+1. définir deux modes de génération explicites : `publication`, utilisé par
+   défaut et en CI, et `atelier`, activé par une option de ligne de commande ;
+2. retirer du mode public la source brute de l’idée, le bouton « Générer le
+   prompt », le prompt généré et le bouton de copie ;
+3. conserver ces éléments en mode atelier dans un panneau repliable clairement
+   intitulé « Outils d’atelier » ;
+4. ne charger le JavaScript propre à l’atelier que dans ce mode ;
+5. remplacer publiquement « À générer » par une formulation éditoriale neutre,
+   par exemple « Prémisse », sans prétendre anticiper les futurs niveaux
+   éditoriaux de la Phase 1 ;
+6. tester séparément le HTML des deux modes.
+
+Critères d’acceptation :
+
+* aucune page publique ne contient de prompt, de bouton de copie ou de source
+  brute de l’idée ;
+* le mode atelier conserve ces outils et permet toujours la copie du prompt ;
+* les scénarios développés et leurs sources bibliographiques restent visibles
+  dans les deux modes ;
+* la CI et GitLab Pages utilisent obligatoirement le mode `publication`.
+
+### Lot 0.7 — généraliser et alléger les jaquettes
+
+But : permettre une jaquette sur toute fiche sans multiplier des PNG de
+plusieurs mégaoctets dans le site généré.
+
+Travaux :
+
+1. convertir les quatre modèles par défaut en WebP, avec une largeur adaptée à
+   un affichage haute densité des vignettes — environ 720 pixels — et un budget
+   maximal indicatif de 250 Ko par image ;
+2. vérifier visuellement les textes, aplats et contrastes après conversion ;
+3. conserver l’extension réelle de chaque jaquette dans les URL afin de gérer
+   simultanément les modèles `.webp` et les jaquettes dédiées `.png` ;
+4. publier chaque modèle partagé une seule fois au lieu de le recopier sous le
+   slug de toutes les fiches qui l’utilisent ;
+5. lever la condition `if scenarios` lors du choix de la jaquette ;
+6. donner la priorité à `jaquette.png` ou `jaquette.webp` dans le dossier du
+   scénario, puis utiliser le modèle de période ;
+7. ajouter des tests pour une prémisse avec jaquette dédiée, une prémisse avec
+   modèle partagé et un scénario développé ;
+8. vérifier les images Open Graph et leurs extensions.
+
+Critères d’acceptation :
+
+* les 258 fiches peuvent afficher une jaquette, qu’elles aient ou non un
+  scénario développé ;
+* les quatre modèles WebP respectent le budget défini et ne sont pas dupliqués
+  dans la sortie ;
+* une jaquette dédiée prend toujours le pas sur le modèle partagé ;
+* tous les liens d’image et toutes les métadonnées Open Graph ciblent des
+  fichiers existants ;
+* la taille totale de `public/` est mesurée avant et après le changement et ne
+  subit pas l’explosion qu’entraînerait la copie de 258 PNG.
+
+### Lot 0.8 — recette et clôture
+
+La Phase 0 est terminée lorsque les commandes suivantes passent dans un clone
+propre et dans la CI :
+
+```powershell
+python -m pip install -e ".[dev]"
+ruff check .
+ruff format --check .
+python -m pytest
+uchronies-verifier
+uchronies-generer --mode publication --sortie public
+```
+
+Recette manuelle minimale :
+
+* ouvrir l’accueil et vérifier thème, recherche, carte et frise ;
+* ouvrir une prémisse et un scénario développé ;
+* vérifier une fiche avec variantes et une fiche avec bibliographie ;
+* vérifier les jaquettes dédiée et partagée ;
+* contrôler une largeur mobile ;
+* générer une fois en mode atelier et tester la copie du prompt ;
+* confirmer que le mode public ne révèle aucune coulisse de production.
+
+Ordre conseillé des livraisons :
+
+1. **sécurité des données** : lots 0.1 et 0.2 ;
+2. **structure et CI** : lots 0.3 et 0.4 ;
+3. **ressources et interface publique** : lots 0.5 et 0.6 ;
+4. **jaquettes et recette** : lots 0.7 et 0.8.
+
+La Phase 1 ne commence qu’après cette recette. Son premier changement ajoute
+PyYAML au `pyproject.toml`, remplace le parseur plat, élargit la validation et
+migre ensuite seulement les fiches.
 
 ## Phase 1 — socle de données
 
