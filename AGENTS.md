@@ -21,21 +21,26 @@ material is in `uchronies_classees_discussion.md`.
 Use Python 3; the scripts intentionally have no external dependencies.
 
 ```powershell
+python verifier_fiches.py              # validate every fiche.yaml
 python generer_site.py                 # generate site_uchronies/index.html
 python generer_site.py --sortie public # reproduce the CI build
-python -m py_compile generer_site.py   # syntax check used by CI
+python -m py_compile generer_site.py verifier_fiches.py # syntax check used by CI
 python renumerer_uchronies.py          # renumber and rename all entries
 ```
 
-Open the generated `index.html` in a browser to smoke-test navigation, search,
-and scenario pages. Run the renumbering script only when an intentional
-repository-wide renumbering is needed, since it renames many directories.
+Before proposing a fiche, run the validation, the syntax check, and the
+`--sortie public` build. The GitLab CI job `verify-fiches` applies the same
+validation to every fiche, including newly added ones. Open the generated
+`index.html` in a browser to smoke-test navigation, search, and scenario
+pages. Run the renumbering script only when an intentional repository-wide
+renumbering is needed, since it renames many directories.
 
-## Content, Style, and Naming
+## Fiches (`fiche.yaml`)
 
-Keep prose and user-facing metadata in French. Name a new directory
-`<numero> - <Titre>`; for example, `615 - Une divergence plausible`. Keep its
-`fiche.yaml` with these four required JSON-quoted YAML strings:
+Each scenario lives in `scenarios_par_classe/<classe>/<numéro> - <titre>/` and
+contains a `fiche.yaml`. The required fields are JSON-quoted YAML strings:
+`numero`, `titre`, `resume`, and `date_divergence`. The optional fields are
+`source_idee` (default: `moi`), `premisse_complete`, and `lieux_divergence`.
 
 ```yaml
 numero: "615"
@@ -44,8 +49,26 @@ resume: "Une prémisse brève et précise."
 date_divergence: "2026"
 ```
 
-The optional JSON-quoted strings `source_idee` (default: `moi`) and
-`premisse_complete` are supported and used by the generated site. Keep
+`date_divergence` accepts a year or an ISO date (`1789`, `1914-07-31`,
+`-0052`). Textual values are always written between double quotes, because the
+generator reads the YAML subset whose scalars are valid JSON.
+
+`lieux_divergence` is an optional JSON list. Each element must have exactly
+`nom`, `latitude`, and `longitude`; the coordinates are decimal numbers, with
+latitude between -90 and 90 and longitude between -180 and 180. Use one or a
+few representative places, without inventing excessive precision for a
+widespread event.
+
+```yaml
+lieux_divergence: [{"nom": "Paris, France", "latitude": 48.8566, "longitude": 2.3522}, {"nom": "Versailles, France", "latitude": 48.8049, "longitude": 2.1204}]
+```
+
+The reference contract is [schemas/fiche.schema.json](schemas/fiche.schema.json).
+
+## Content, Style, and Naming
+
+Keep prose and user-facing metadata in French. Name a new directory
+`<numero> - <Titre>`; for example, `615 - Une divergence plausible`. Keep
 scenario Markdown within the renderer's supported subset: headings (`#` to
 `###`), paragraphs, `-` or `*` lists, blockquotes, horizontal rules, emphasis,
 HTTP(S) Markdown links, and fenced code blocks.
@@ -55,10 +78,11 @@ library-only approach, and French identifiers/messages.
 
 ## Testing Guidelines
 
-There is no dedicated test suite or coverage target. Before submitting changes,
-run the syntax check and generate to `public/`; confirm `public/index.html` is
-non-empty and inspect the affected scenario in a browser. Changes to parsers or
-rendering should be checked against entries with and without `scenario.md`.
+`test_generer_site.py` holds the unit tests (`python -m unittest`); CI does
+not run them yet. Before submitting changes, run the fiche validation, the
+syntax check, and generate to `public/`; confirm `public/index.html` is
+non-empty and inspect the affected scenario in a browser. Changes to parsers
+or rendering should be checked against entries with and without `scenario.md`.
 
 ## Commits & Pull Requests
 
