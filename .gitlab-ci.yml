@@ -36,6 +36,7 @@ build-public:
 
 publish-pages:
   stage: deploy
+  before_script: []
   needs:
     - job: build-public
       artifacts: true

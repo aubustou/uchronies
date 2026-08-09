@@ -63,9 +63,11 @@ def renomme_classe(classe: Path, appliquer: bool) -> int:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Renumérote les fiches par classe.")
     parser.add_argument("--appliquer", action="store_true", help="écrit les renommages au lieu de les afficher")
+    parser.add_argument("--source", type=Path, default=SOURCE_DIR, help="dossier scenarios_par_classe à renuméroter")
     args = parser.parse_args()
-    verifie_dossiers_sans_fiche()
-    classes = sorted(d for d in SOURCE_DIR.iterdir() if d.is_dir())
+    source = args.source.resolve()
+    verifie_dossiers_sans_fiche(source)
+    classes = sorted(d for d in source.iterdir() if d.is_dir())
     total = 0
     for classe in classes:
         total += renomme_classe(classe, args.appliquer)

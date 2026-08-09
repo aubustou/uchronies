@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import re
 import tempfile
 import unittest
@@ -20,11 +21,77 @@ from uchronies.site import (
 
 
 class TestFiltrageFrise(unittest.TestCase):
+    def setUp(self) -> None:
+        self.temporaire = tempfile.TemporaryDirectory()
+        self.racine = Path(self.temporaire.name)
+        self.source = self.racine / "scenarios_par_classe"
+        self.carte_monde = self.racine / "donnees" / "ne_110m_land.geojson"
+        self._cree_corpus()
+
+    def tearDown(self) -> None:
+        self.temporaire.cleanup()
+
+    def _cree_corpus(self) -> None:
+        """Construit un corpus indépendant du contenu réel du dépôt."""
+        ressources = self.racine / "assets" / "site"
+        ressources.mkdir(parents=True)
+        (ressources / "style.css").write_text(
+            "[hidden] { display:none !important; }\n.outils-atelier { margin:24px 0; }\n", encoding="utf-8"
+        )
+        (ressources / "app.js").write_text(
+            "function appliqueFiltresCarte(){}\nrepere.hidden=!(correspond && dansPeriode && disponible)\n",
+            encoding="utf-8",
+        )
+        (ressources / "atelier.js").write_text("console.log('atelier');\n", encoding="utf-8")
+        jaquettes = self.racine / "assets" / "jaquettes-defaut"
+        jaquettes.mkdir(parents=True)
+        (jaquettes / "historique.webp").write_bytes(b"webp")
+        self.carte_monde.parent.mkdir(parents=True)
+        self.carte_monde.write_text(
+            json.dumps({"features": [{"geometry": {"coordinates": [[[0, 0], [1, 0], [0, 1], [0, 0]]]}}]}),
+            encoding="utf-8",
+        )
+        classe = self.source / "01 - Antiquité"
+        premisse = classe / "100 - Prémisse"
+        premisse.mkdir(parents=True)
+        (premisse / "fiche.yaml").write_text(
+            "\n".join(
+                (
+                    'numero: "100"',
+                    'titre: "Prémisse de test"',
+                    'resume: "Une divergence de test."',
+                    'date_divergence: "-0052"',
+                    'lieux_divergence: [{"nom": "Alésia", "latitude": 47.5373, "longitude": 4.4996}]',
+                    "",
+                )
+            ),
+            encoding="utf-8",
+        )
+        developpe = classe / "101 - Scénario développé"
+        developpe.mkdir()
+        (developpe / "fiche.yaml").write_text(
+            "\n".join(
+                (
+                    'numero: "101"',
+                    'titre: "Scénario développé"',
+                    'resume: "Un scénario de test."',
+                    'date_divergence: "1789"',
+                    "",
+                )
+            ),
+            encoding="utf-8",
+        )
+        (developpe / "scenario.md").write_text("# Scénario\n\nTexte de test.", encoding="utf-8")
+        (developpe / "jaquette.png").write_bytes(b"png")
+
+    def genere(self, sortie: Path, mode: str = "publication") -> None:
+        genere(sortie, mode, self.source)
+
     def test_les_liens_locaux_des_pages_generees_existent(self) -> None:
         """Accueil et fiche ne doivent pas référencer une ressource locale absente."""
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
-            genere(sortie)
+            self.genere(sortie)
             pages = [sortie / "index.html", sortie / "scenarios" / "01-100.html"]
             liens = []
             for page in pages:
@@ -43,11 +110,15 @@ class TestFiltrageFrise(unittest.TestCase):
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             publication = Path(dossier_temporaire) / "publication"
             atelier = Path(dossier_temporaire) / "atelier"
-            genere(publication)
-            genere(atelier, "atelier")
+            self.genere(publication)
+            self.genere(atelier, "atelier")
 
             fiche_publique = (publication / "scenarios" / "01-100.html").read_text(encoding="utf-8")
             fiche_atelier = (atelier / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            self.assertTrue((atelier / "assets" / "atelier.js").is_file())
+
+            self.genere(atelier)
+            self.assertFalse((atelier / "assets" / "atelier.js").exists())
 
         self.assertNotIn("Générer le prompt", fiche_publique)
         self.assertNotIn("Source de l’idée", fiche_publique)
@@ -60,13 +131,13 @@ class TestFiltrageFrise(unittest.TestCase):
         """Une prémisse reçoit un modèle partagé plutôt qu'une copie PNG par slug."""
         uchronie = next(
             item
-            for item in charge_uchronies()
+            for item in charge_uchronies(self.source)
             if not item.scenarios and item.jaquette and item.jaquette.parent.name == "jaquettes-defaut"
         )
         nom_jaquette = f"defaut-{uchronie.jaquette.name}"
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
-            genere(sortie)
+            self.genere(sortie)
             fiche = (sortie / "scenarios" / f"{uchronie.slug}.html").read_text(encoding="utf-8")
             jaquette = sortie / "assets" / "jaquettes" / nom_jaquette
             jaquette_existe = jaquette.is_file()
@@ -121,7 +192,7 @@ class TestFiltrageFrise(unittest.TestCase):
         """Le style des cartes ne doit pas annuler leur attribut HTML hidden."""
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
-            genere(sortie)
+            self.genere(sortie)
 
             styles = (sortie / "assets" / "style.css").read_text(encoding="utf-8")
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
@@ -136,57 +207,59 @@ class TestFiltrageFrise(unittest.TestCase):
         """Une jaquette est disponible dans la vignette et la fiche associées."""
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
-            genere(sortie)
+            self.genere(sortie)
 
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
-            fiche = (sortie / "scenarios" / "02-201.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
 
-            jaquette = sortie / "assets" / "jaquettes" / "02-201.png"
+            jaquette = sortie / "assets" / "jaquettes" / "01-101.png"
             self.assertTrue(jaquette.is_file())
             self.assertIn('class="jaquette-carte"', accueil)
-            self.assertIn("assets/jaquettes/02-201.png?v=", accueil)
+            self.assertIn("assets/jaquettes/01-101.png?v=", accueil)
             self.assertIn('class="jaquette-fiche"', fiche)
-            self.assertIn("../assets/jaquettes/02-201.png?v=", fiche)
+            self.assertIn("../assets/jaquettes/01-101.png?v=", fiche)
 
     def test_les_pages_contiennent_des_metadonnees_de_partage(self) -> None:
         """Les aperçus sociaux exposent titre, résumé, URL et jaquette."""
         site = url_site()
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
-            genere(sortie)
+            self.genere(sortie)
 
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
-            fiche = (sortie / "scenarios" / "02-201.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+            premisse = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
 
         self.assertIn(f'href="{site}/"', accueil)
         self.assertIn(f'property="og:image" content="{site}/assets/jaquettes/', accueil)
-        self.assertIn(f'content="{site}/scenarios/02-201.html"', fiche)
+        self.assertIn(f'content="{site}/scenarios/01-101.html"', fiche)
         self.assertIn(
-            f'property="og:image" content="{site}/assets/jaquettes/02-201.png"',
+            f'property="og:image" content="{site}/assets/jaquettes/01-101.png"',
             fiche,
         )
+        self.assertNotIn('property="og:image"', premisse)
         self.assertIn('href="https://gitlab.com/aubustou-group/uchronies"', accueil)
 
     def test_les_lieux_de_divergence_sont_valides_et_affiches(self) -> None:
         """Les coordonnées de fiche alimentent des liens de carte dans la page."""
-        uchronie = next(item for item in charge_uchronies() if item.identifiant == "100")
-        self.assertEqual(uchronie.lieux_divergence[0].nom, "Alésia (Alise-Sainte-Reine, France)")
+        uchronie = next(item for item in charge_uchronies(self.source) if item.identifiant == "100")
+        self.assertEqual(uchronie.lieux_divergence[0].nom, "Alésia")
         self.assertAlmostEqual(uchronie.lieux_divergence[0].latitude, 47.5373)
 
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
-            genere(sortie)
+            self.genere(sortie)
             fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
 
         self.assertIn("Lieux de divergence", fiche)
-        self.assertIn("Alésia (Alise-Sainte-Reine, France)", fiche)
+        self.assertIn("Alésia", fiche)
         self.assertIn("openstreetmap.org/?mlat=47.537300", fiche)
 
     def test_la_mappemonde_precede_la_frise_et_suit_ses_filtres(self) -> None:
         """Les repères géographiques sont rendus et filtrés par la période."""
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
-            genere(sortie)
+            self.genere(sortie)
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
             script = (sortie / "assets" / "app.js").read_text(encoding="utf-8")
 
@@ -199,10 +272,10 @@ class TestFiltrageFrise(unittest.TestCase):
 
     def test_la_mappemonde_utilise_les_contours_natural_earth(self) -> None:
         """Le fond cartographique contient les vrais contours terrestres."""
-        fond = fond_mappemonde_vers_svg()
+        fond = fond_mappemonde_vers_svg(self.carte_monde)
 
         self.assertIn('viewBox="0 0 1000 500"', fond)
-        self.assertGreaterEqual(fond.count('class="terre"'), 100)
+        self.assertEqual(fond.count('class="terre"'), 1)
 
     def test_la_validation_rejette_les_champs_hors_schema(self) -> None:
         """La vérification CI refuse une fiche non conforme au schéma."""

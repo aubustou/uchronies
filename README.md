@@ -7,11 +7,15 @@ Les uchronies sont classées dans `scenarios_par_classe`, un dossier par classe 
 Depuis ce dossier, lancez :
 
 ```powershell
-python -m pip install -e ".[dev]"
+python -m pip install -e .
 uchronies-generer
 ```
 
 Le site statique est créé dans `site_uchronies/index.html`. Ouvrez ce fichier dans un navigateur pour parcourir les résumés et rechercher une uchronie. Les outils de génération restent disponibles localement avec `uchronies-generer --mode atelier`.
+
+Par défaut, les commandes lisent `scenarios_par_classe` dans le dossier courant. Depuis un autre emplacement, indiquez le corpus explicitement, par exemple `uchronies-generer --source C:\chemin\vers\scenarios_par_classe`.
+
+Pour contribuer au générateur, installez aussi les outils de qualité et de test avec `python -m pip install -e ".[dev]"`.
 
 ## Ajouter un scénario développé
 

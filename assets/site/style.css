@@ -13,3 +13,6 @@ header, main, footer { max-width:1180px; margin:auto; padding-left:24px; padding
 .reperes-carte { position:absolute; inset:0; pointer-events:none; }
 .repere-carte { position:absolute; width:12px; height:12px; transform:translate(-50%,-50%) translate(var(--decalage-x),var(--decalage-y)); border:2px solid var(--panneau); border-radius:50%; background:var(--accent); box-shadow:0 1px 4px #0008; pointer-events:auto; }
 .repere-carte:hover, .repere-carte:focus-visible { outline:2px solid var(--texte); outline-offset:3px; z-index:1; }
+.outils-atelier { margin:24px 0; padding:16px; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; }
+.outils-atelier summary { color:var(--doux); cursor:pointer; font-weight:700; }
+.outils-atelier[open] summary { margin-bottom:14px; }

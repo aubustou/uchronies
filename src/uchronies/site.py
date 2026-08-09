@@ -16,14 +16,9 @@ import shutil
 from dataclasses import dataclass
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-SOURCE_DIR = ROOT / "scenarios_par_classe"
-DEFAULT_OUTPUT = ROOT / "site_uchronies"
+SOURCE_DIR = Path.cwd() / "scenarios_par_classe"
 SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
 SOURCES_FILENAME = "sources.md"
-JAQUETTES_DEFAUT_DIR = ROOT / "assets" / "jaquettes-defaut"
-RESSOURCES_SOURCE_DIR = ROOT / "assets" / "site"
-CARTE_MONDE_SOURCE = ROOT / "donnees" / "ne_110m_land.geojson"
 URL_DEPOT = "https://gitlab.com/aubustou-group/uchronies"
 URL_SITE_DEFAUT = "https://aubustou-group.gitlab.io/uchronies"
 MOTIF_SCENARIO_VARIE = re.compile(r"scenario-(\d+)\.md$")
@@ -196,13 +191,15 @@ def annee_de_date_divergence(date: str, fiche: Path) -> int:
     return int(correspondance.group(1))
 
 
-def charge_uchronies() -> list[Uchronie]:
-    if not SOURCE_DIR.is_dir():
-        raise FileNotFoundError(f"Dossier introuvable : {SOURCE_DIR}")
-    verifie_dossiers_sans_fiche()
+def charge_uchronies(source: Path = SOURCE_DIR) -> list[Uchronie]:
+    """Charge les uchronies depuis un corpus dont la racine est configurable."""
+    if not source.is_dir():
+        raise FileNotFoundError(f"Dossier introuvable : {source}")
+    verifie_dossiers_sans_fiche(source)
+    jaquettes_defaut_dir = source.parent / "assets" / "jaquettes-defaut"
 
     resultat = []
-    for fiche_path in sorted(SOURCE_DIR.glob("*/*/fiche.yaml")):
+    for fiche_path in sorted(source.glob("*/*/fiche.yaml")):
         metadata = lit_fiche(fiche_path.parent)
         verifie_fiche(metadata, fiche_path)
         titre = valeur_texte(metadata, "titre", fiche_path)
@@ -233,13 +230,13 @@ def charge_uchronies() -> list[Uchronie]:
                 sources=(fiche_path.parent / SOURCES_FILENAME).read_text(encoding="utf-8")
                 if (fiche_path.parent / SOURCES_FILENAME).is_file()
                 else None,
-                jaquette=prochaine_jaquette(fiche_path.parent, int(classe_id)),
+                jaquette=prochaine_jaquette(fiche_path.parent, int(classe_id), jaquettes_defaut_dir),
             )
         )
     return resultat
 
 
-def prochaine_jaquette(dossier: Path, classe_id: int) -> Path | None:
+def prochaine_jaquette(dossier: Path, classe_id: int, jaquettes_defaut_dir: Path) -> Path | None:
     """Choisit une jaquette dediee ou le modele partage de sa periode."""
     for nom in ("jaquette.webp", "jaquette.png"):
         jaquette_dediee = dossier / nom
@@ -253,20 +250,19 @@ def prochaine_jaquette(dossier: Path, classe_id: int) -> Path | None:
         modele = "contemporain"
     else:
         modele = "metahistoire"
-    for extension in (".webp", ".png"):
-        jaquette_defaut = JAQUETTES_DEFAUT_DIR / f"{modele}{extension}"
-        if jaquette_defaut.is_file():
-            return jaquette_defaut
+    jaquette_defaut = jaquettes_defaut_dir / f"{modele}.webp"
+    if jaquette_defaut.is_file():
+        return jaquette_defaut
     return None
 
 
-def charge_classes() -> list[str]:
+def charge_classes(source: Path = SOURCE_DIR) -> list[str]:
     """Retourne les classes dans l'ordre de leurs dossiers, y compris les vides."""
-    if not SOURCE_DIR.is_dir():
-        raise FileNotFoundError(f"Dossier introuvable : {SOURCE_DIR}")
+    if not source.is_dir():
+        raise FileNotFoundError(f"Dossier introuvable : {source}")
     return [
         re.sub(r"^\d+\s*-\s*", "", dossier.name)
-        for dossier in sorted(dossier for dossier in SOURCE_DIR.iterdir() if dossier.is_dir())
+        for dossier in sorted(dossier for dossier in source.iterdir() if dossier.is_dir())
     ]
 
 
@@ -347,9 +343,9 @@ def lieux_divergence_vers_html(lieux: list[LieuDivergence]) -> str:
     return f'<section class="lieux-divergence"><h2>Lieux de divergence</h2><ul>{"".join(elements)}</ul></section>'
 
 
-def fond_mappemonde_vers_svg() -> str:
+def fond_mappemonde_vers_svg(carte_monde_source: Path) -> str:
     """Projette les contours Natural Earth dans un SVG équirectangulaire."""
-    donnees = json.loads(CARTE_MONDE_SOURCE.read_text(encoding="utf-8"))
+    donnees = json.loads(carte_monde_source.read_text(encoding="utf-8"))
     contours = []
     for entite in donnees["features"]:
         for polygone in entite["geometry"]["coordinates"]:
@@ -364,9 +360,9 @@ def fond_mappemonde_vers_svg() -> str:
 {"".join(contours)}</svg>"""
 
 
-def mappemonde_vers_html(uchronies: list[Uchronie]) -> str:
+def mappemonde_vers_html(uchronies: list[Uchronie], carte_monde_source: Path) -> str:
     """Rend une projection mondiale et les repères géographiques des scénarios."""
-    fond = fond_mappemonde_vers_svg()
+    fond = fond_mappemonde_vers_svg(carte_monde_source)
     decalages = ((0, 0), (8, 0), (-8, 0), (0, 8), (0, -8), (6, 6), (-6, 6), (6, -6), (-6, -6))
     occurrences: dict[tuple[float, float], int] = {}
     reperes = []
@@ -455,16 +451,20 @@ def page_html(
 <main>{contenu}</main><footer>Site généré depuis les dossiers de scénarios. <a href=\"{URL_DEPOT}\" rel=\"noopener noreferrer\" target=\"_blank\">Voir le dépôt sur GitLab</a>.</footer><script src="{prefixe}assets/app.js{suffixe_assets}"></script>{script_atelier}</body></html>"""
 
 
-def ecrit_ressources(sortie: Path, mode: str) -> str:
+def ecrit_ressources(sortie: Path, mode: str, ressources_source_dir: Path) -> str:
     """Copie les ressources statiques et retourne leur empreinte de cache."""
     assets = sortie / "assets"
     assets.mkdir(parents=True, exist_ok=True)
     noms = ["style.css", "app.js"]
     if mode == "atelier":
         noms.append("atelier.js")
+    else:
+        atelier = assets / "atelier.js"
+        if atelier.is_file():
+            atelier.unlink()
     contenu = b""
     for nom in noms:
-        source = RESSOURCES_SOURCE_DIR / nom
+        source = ressources_source_dir / nom
         if not source.is_file():
             raise FileNotFoundError(f"Ressource introuvable : {source}")
         destination = assets / nom
@@ -473,7 +473,7 @@ def ecrit_ressources(sortie: Path, mode: str) -> str:
     return hashlib.sha256(contenu).hexdigest()[:12]
 
 
-def copie_jaquettes(uchronies: list[Uchronie], sortie: Path) -> dict[str, JaquettePubliee]:
+def copie_jaquettes(uchronies: list[Uchronie], sortie: Path, jaquettes_defaut_dir: Path) -> dict[str, JaquettePubliee]:
     """Copie les jaquettes dédiées et mutualise les modèles de période."""
     dossier_jaquettes = sortie / "assets" / "jaquettes"
     dossier_jaquettes.mkdir(exist_ok=True)
@@ -483,7 +483,7 @@ def copie_jaquettes(uchronies: list[Uchronie], sortie: Path) -> dict[str, Jaquet
     for uchronie in uchronies:
         if not uchronie.jaquette:
             continue
-        est_modele = uchronie.jaquette.parent == JAQUETTES_DEFAUT_DIR
+        est_modele = uchronie.jaquette.parent == jaquettes_defaut_dir
         nom = f"defaut-{uchronie.jaquette.name}" if est_modele else f"{uchronie.slug}{uchronie.jaquette.suffix.lower()}"
         noms_attendus.add(nom)
         contenu = uchronie.jaquette.read_bytes()
@@ -496,23 +496,39 @@ def copie_jaquettes(uchronies: list[Uchronie], sortie: Path) -> dict[str, Jaquet
         )
 
     for ancienne_jaquette in dossier_jaquettes.iterdir():
-        if ancienne_jaquette.name not in noms_attendus:
+        if ancienne_jaquette.is_file() and ancienne_jaquette.name not in noms_attendus:
             ancienne_jaquette.unlink()
     return resultat
 
 
-def genere(sortie: Path, mode: str = "publication") -> None:
+def jaquette_partageable(uchronie: Uchronie, jaquettes_defaut_dir: Path) -> bool:
+    """Réserve les aperçus sociaux aux jaquettes dédiées au format PNG."""
+    return bool(
+        uchronie.jaquette
+        and uchronie.jaquette.parent != jaquettes_defaut_dir
+        and uchronie.jaquette.suffix.lower() == ".png"
+    )
+
+
+def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -> None:
     """Génère le site public ou sa variante locale d'atelier."""
     if mode not in {"publication", "atelier"}:
         raise ValueError("Le mode doit être 'publication' ou 'atelier'.")
-    uchronies = charge_uchronies()
-    classes = charge_classes()
+    source = source.resolve()
+    racine = source.parent
+    jaquettes_defaut_dir = racine / "assets" / "jaquettes-defaut"
+    ressources_source_dir = racine / "assets" / "site"
+    carte_monde_source = racine / "donnees" / "ne_110m_land.geojson"
+    uchronies = charge_uchronies(source)
+    classes = charge_classes(source)
     if not classes:
         raise RuntimeError("Aucune classe n'a été trouvée.")
     sortie.mkdir(parents=True, exist_ok=True)
-    version_assets = ecrit_ressources(sortie, mode)
-    jaquettes = copie_jaquettes(uchronies, sortie)
-    jaquette_accueil = next((uchronie for uchronie in uchronies if uchronie.jaquette), None)
+    version_assets = ecrit_ressources(sortie, mode, ressources_source_dir)
+    jaquettes = copie_jaquettes(uchronies, sortie, jaquettes_defaut_dir)
+    jaquette_accueil = next(
+        (uchronie for uchronie in uchronies if jaquette_partageable(uchronie, jaquettes_defaut_dir)), None
+    )
     image_accueil = f"{url_site()}/{jaquettes[jaquette_accueil.slug].chemin}" if jaquette_accueil else None
     pages = sortie / "scenarios"
     pages.mkdir(exist_ok=True)
@@ -559,7 +575,9 @@ def genere(sortie: Path, mode: str = "publication") -> None:
                 fiche,
                 uchronie.resume,
                 f"scenarios/{uchronie.slug}.html",
-                f"{url_site()}/{jaquettes[uchronie.slug].chemin}" if uchronie.jaquette else None,
+                f"{url_site()}/{jaquettes[uchronie.slug].chemin}"
+                if jaquette_partageable(uchronie, jaquettes_defaut_dir)
+                else None,
                 "../",
                 version_assets,
                 mode,
@@ -599,7 +617,7 @@ def genere(sortie: Path, mode: str = "publication") -> None:
         f'data-annee="{annee}" aria-label="Afficher {nombre} scénario(s) dont la divergence date de {annee}"></button>'
         for annee, nombre in sorted(reperes.items())
     )
-    mappemonde = mappemonde_vers_html(uchronies)
+    mappemonde = mappemonde_vers_html(uchronies, carte_monde_source)
     accueil = f"""<h1>Atlas des uchronies françaises</h1><p class=\"intro\">{len(uchronies)} divergences historiques classées. {disponibles} scénario(s) développé(s) sont actuellement disponibles.</p>
 {mappemonde}<section class=\"frise\" aria-labelledby=\"titre-frise\"><h2 id=\"titre-frise\">Frise des points de divergence</h2><p>Choisissez une période ou cliquez sur un repère pour n’afficher que les scénarios correspondants.</p><div class=\"frise-controles\"><label class=\"frise-controle\" for=\"frise-debut\">À partir de <input id=\"frise-debut\" type=\"range\" min=\"{annee_min}\" max=\"{annee_max}\" value=\"{annee_min}\"></label><label class=\"frise-controle\" for=\"frise-fin\">Jusqu’à <input id=\"frise-fin\" type=\"range\" min=\"{annee_min}\" max=\"{annee_max}\" value=\"{annee_max}\"></label><output class=\"frise-sortie\" id=\"frise-sortie\" for=\"frise-debut frise-fin\"></output></div><div class=\"frise-rail\" aria-hidden=\"true\">{boutons_reperes}</div><div class=\"frise-bornes\"><span>{annee_min}</span><span>{annee_max}</span></div></section>
 <input class=\"filtre-input\" id=\"filtre-disponibles\" type=\"checkbox\"><div class=\"outils\"><input id=\"recherche\" type=\"search\" aria-label=\"Rechercher un scénario\" placeholder=\"Rechercher : Minitel, Commune, nucléaire…\"><label for=\"filtre-disponibles\" class=\"filtre\">Scénarios disponibles</label></div>{"".join(sections)}"""
@@ -621,12 +639,13 @@ def genere(sortie: Path, mode: str = "publication") -> None:
 def main() -> None:
     """Point d'entrée de génération."""
     parser = argparse.ArgumentParser(description="Génère le site des uchronies.")
-    parser.add_argument(
-        "--sortie", type=Path, default=DEFAULT_OUTPUT, help="dossier de sortie (défaut : site_uchronies)"
-    )
+    parser.add_argument("--source", type=Path, default=SOURCE_DIR, help="dossier scenarios_par_classe à utiliser")
+    parser.add_argument("--sortie", type=Path, help="dossier de sortie (défaut : site_uchronies)")
     parser.add_argument("--mode", choices=("publication", "atelier"), default="publication")
     args = parser.parse_args()
-    genere(args.sortie.resolve(), args.mode)
+    source = args.source.resolve()
+    sortie = args.sortie.resolve() if args.sortie else source.parent / "site_uchronies"
+    genere(sortie, args.mode, source)
 
 
 if __name__ == "__main__":
