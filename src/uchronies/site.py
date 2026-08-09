@@ -153,15 +153,24 @@ def trouve_schema(origine: Path, nom: str) -> Path | None:
 
 
 @cache
-def charge_schema(origine: Path, nom: str) -> dict[str, object]:
-    """Charge le contrat du corpus ou celui embarqué dans le paquet."""
-    chemin = trouve_schema(origine, nom)
-    if chemin:
-        return json.loads(chemin.read_text(encoding="utf-8"))
+def charge_schema_fichier(chemin: Path) -> dict[str, object]:
+    """Charge une unique fois un contrat trouvé dans le corpus."""
+    return json.loads(chemin.read_text(encoding="utf-8"))
+
+
+@cache
+def charge_schema_embarque(nom: str) -> dict[str, object]:
+    """Charge une unique fois un contrat distribué avec le paquet."""
     ressource = resources.files("uchronies").joinpath("schemas", nom)
     if ressource.is_file():
         return json.loads(ressource.read_text(encoding="utf-8"))
     raise FileNotFoundError(f"schemas/{nom} est introuvable dans le corpus et le paquet.")
+
+
+def charge_schema(origine: Path, nom: str) -> dict[str, object]:
+    """Charge le contrat du corpus ou celui embarqué dans le paquet."""
+    chemin = trouve_schema(origine, nom)
+    return charge_schema_fichier(chemin) if chemin else charge_schema_embarque(nom)
 
 
 def precision_date(date: str) -> str:
@@ -307,15 +316,20 @@ def charge_classes(source: Path = SOURCE_DIR) -> list[str]:
 
 
 def charge_collections_editoriales(source: Path) -> list[dict[str, object]]:
-    """Charge les collections déclarées à côté du corpus pour les publier."""
+    """Charge et valide les collections déclarées à côté du corpus pour les publier."""
     dossier = source.parent / "collections"
     if not dossier.is_dir():
         return []
     collections = []
+    validateur = jsonschema.Draft202012Validator(charge_schema(source, "collection.schema.json"))
     for chemin in sorted(dossier.glob("*.yaml")):
         contenu = yaml.safe_load(chemin.read_text(encoding="utf-8"))
-        if isinstance(contenu, dict):
-            collections.append(contenu)
+        erreurs = list(validateur.iter_errors(contenu))
+        if erreurs:
+            raise ValueError(f"{chemin}:\n" + "\n".join(message_erreur_schema(erreur) for erreur in erreurs))
+        if not isinstance(contenu, dict):
+            raise ValueError(f"{chemin}: racine: mapping YAML requis.")
+        collections.append(contenu)
     return collections
 
 
@@ -676,6 +690,7 @@ def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -
             )
         contenu_collection = f"""<article class="collection"><p class="numero">{html.escape(str(collection.get("type", "")))}</p>
 <h1>{html.escape(str(collection.get("titre", "")))}</h1><p class="resume">{html.escape(str(collection.get("resume", "")))}</p>
+<p class="meta-collection">Présentation : {html.escape(str(collection.get("presentation", "")))} · Niveau éditorial : {html.escape(str(collection.get("niveau_editorial", "")))}</p>
 <section><h2>Question centrale</h2><p>{html.escape(str(collection.get("question_centrale", "")))}</p></section>
 <section><h2>Scénarios</h2><ol>{"".join(membres)}</ol></section></article>"""
         identifiant = str(collection["id"])

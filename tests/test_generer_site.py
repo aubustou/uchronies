@@ -13,6 +13,7 @@ from uchronies.migrer import ecrit_fiche as ecrit_fiche_migree
 from uchronies.migrer import migre_fiche
 from uchronies.renumerer import renomme_classe
 from uchronies.site import (
+    charge_schema,
     charge_uchronies,
     fond_mappemonde_vers_svg,
     genere,
@@ -155,6 +156,26 @@ membres:
         self.assertIn('href="collections/duo-test.html"', accueil)
         self.assertIn('href="../collections/duo-test.html"', fiche)
         self.assertIn('href="../scenarios/01-100.html"', collection)
+        self.assertIn("Niveau éditorial : canon", collection)
+
+    def test_le_generateur_refuse_une_collection_non_conforme(self) -> None:
+        """La génération retourne le diagnostic du schéma au lieu d'une erreur Python interne."""
+        collections = self.racine / "collections"
+        collections.mkdir()
+        (collections / "invalide.yaml").write_text("titre: Collection incomplète\n", encoding="utf-8")
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            with self.assertRaisesRegex(ValueError, "champ requis : id"):
+                self.genere(Path(dossier_temporaire))
+
+    def test_le_chargement_du_schema_est_mutualise_par_fichier(self) -> None:
+        """Deux fiches du même corpus partagent le dictionnaire du contrat JSON."""
+        fiches = sorted(self.source.glob("*/*/fiche.yaml"))
+
+        premier = charge_schema(fiches[0], "fiche.schema.json")
+        second = charge_schema(fiches[1], "fiche.schema.json")
+
+        self.assertIs(premier, second)
 
     def test_la_publication_masque_les_outils_et_l_atelier_les_conserve(self) -> None:
         """Les outils de production ne sont jamais chargés dans le site public."""
