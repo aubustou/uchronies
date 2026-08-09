@@ -242,13 +242,13 @@ Les fichiers YAML restent la source principale. Il faut leur ajouter une couche 
 
 ## Décision de parsing : PyYAML
 
-Le parseur actuel (`lit_fiche` dans `generer_site.py`) ne lit qu’un mapping plat, une clé par ligne, dont la valeur est du JSON monoligne. Tout le style bloc utilisé ci-dessous — mappings imbriqués, listes en bloc, prose `>-` et `|-` — provoque une erreur fatale, pas un champ ignoré.
+Le parseur actuel (`lit_fiche` dans `uchronies.site`) ne lit qu’un mapping plat, une clé par ligne, dont la valeur est du JSON monoligne. Tout le style bloc utilisé ci-dessous — mappings imbriqués, listes en bloc, prose `>-` et `|-` — provoque une erreur fatale, pas un champ ignoré.
 
 **Décision : adopter PyYAML (`yaml.safe_load`), seule dépendance d’exécution du projet.** Le `pyproject.toml` et l’installation du paquet sont mis en place en Phase 0 ; PyYAML y est ajouté au début de la Phase 1, dans le même changement que le nouveau parseur. Les jobs de `.gitlab-ci.yml`, qui n’installent rien aujourd’hui, installeront le paquet avant de lancer les scripts.
 
 L’ordre de migration est forcé, car `verifie_fiche` et le schéma JSON (`additionalProperties: false`) rejettent tout champ inconnu — ajouter `slug:` à une seule fiche casse la CI :
 
-1. corriger `renumerer_uchronies.py`, dont `ecrit_fiche` ne réécrit que cinq champs et efface `source_idee` et `lieux_divergence` à chaque exécution ;
+1. corriger `uchronies.renumerer`, dont `ecrit_fiche` ne réécrit que cinq champs et efface `source_idee` et `lieux_divergence` à chaque exécution ;
 2. basculer le parseur, puis élargir `CHAMPS_FICHE`, `verifie_fiche` et `schemas/fiche.schema.json` ;
 3. migrer ensuite seulement les fiches.
 
@@ -1021,12 +1021,12 @@ moment, les 258 fiches restent au format plat actuel.
 
 État de référence constaté avant travaux :
 
-* 258 fiches passent `python verifier_fiches.py` ;
+* 258 fiches passent `uchronies-verifier` ;
 * les sept tests `unittest` passent, mais ne sont pas exécutés par la CI ;
 * 54 scénarios développés sont générés ;
 * `public/index.html` est produit et non vide ;
 * quatre jaquettes par défaut pèsent entre 1,9 et 2,9 Mo chacune ;
-* `generer_site.py` concentre encore génération, validation, CSS et JavaScript ;
+* le générateur historique concentrait génération, validation, CSS et JavaScript ;
 * deux dossiers locaux vides n’ont pas de fiche : `515 - Les Trois Allemagnes`
   et `716 - De Gaulle, incarnation de Taranis`. Un dossier vide n’étant pas
   suivi par Git, la CI ne peut actuellement pas constater leur existence.
@@ -1035,8 +1035,7 @@ moment, les 258 fiches restent au format plat actuel.
 
 * Chaque lot doit pouvoir être relu et fusionné séparément.
 * Un test de régression est ajouté avant ou avec chaque correction.
-* Les commandes historiques restent utilisables pendant toute la Phase 0 grâce
-  à de fins scripts de compatibilité à la racine.
+* Les points d’entrée installés sont les seules commandes prises en charge.
 * Les fichiers générés `public/` et `site_uchronies/` ne sont jamais modifiés à
   la main ni inclus dans les commits.
 * La renumérotation complète n’est jamais utilisée comme simple test : elle est
@@ -1089,7 +1088,7 @@ Travaux :
 5. tester une renumérotation temporaire contenant tous les champs optionnels et
    comparer les données avant et après, hors `numero` ;
 6. centraliser la découverte des dossiers de scénarios ;
-7. faire échouer `verifier_fiches.py` lorsqu’un enfant direct d’une classe ne
+7. faire échouer `uchronies-verifier` lorsqu’un enfant direct d’une classe ne
    contient pas `fiche.yaml`, avec la liste complète des dossiers concernés ;
 8. décider explicitement du sort des deux dossiers locaux vides : créer une
    fiche valide s’ils correspondent à des projets conservés, sinon supprimer
@@ -1132,16 +1131,16 @@ Travaux :
 3. configurer Ruff dans `pyproject.toml` pour le lint et le format, en excluant
    les sorties générées et les données du corpus ;
 4. déplacer le code par responsabilité, sans changement fonctionnel ;
-5. conserver `generer_site.py`, `verifier_fiches.py` et
-   `renumerer_uchronies.py` comme lanceurs de compatibilité très courts ;
+5. supprimer les scripts historiques de la racine après migration des
+   commandes documentées vers les points d’entrée installés ;
 6. rendre les chemins du corpus et des assets injectables dans les tests afin
    d’éviter les modifications de constantes globales ;
 7. mettre à jour les commandes de développement documentées.
 
 Critères d’acceptation :
 
-* les trois anciennes commandes et les trois nouveaux points d’entrée donnent
-  le même résultat ;
+* les trois points d’entrée installés couvrent intégralement la génération, la
+  validation et la renumérotation ;
 * `python -m pytest` exécute les tests `unittest` existants et les nouveaux
   tests ;
 * `ruff check .` et `ruff format --check .` passent ;
@@ -1203,8 +1202,8 @@ Travaux :
 
 Critères d’acceptation :
 
-* `generer_site.py` et les modules issus de son découpage ne contiennent plus de
-  blocs CSS ou JavaScript applicatifs ;
+* les modules de génération ne contiennent plus de blocs CSS ou JavaScript
+  applicatifs ;
 * les fonctionnalités actuelles — thème, recherche, frise, carte et onglets —
   fonctionnent encore ;
 * chaque page référence des assets existants avec une empreinte de douze
