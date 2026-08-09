@@ -2,34 +2,27 @@ schema_version: 2
 numero: '909'
 slug: le-minitel-devient-linternet-europeen
 titre: Le Minitel devient l’Internet européen
-resume: La France ouvre ses protocoles et convainc l’Allemagne, l’Italie et le Benelux
-  d’adopter un standard commun. Commerce électronique, banques, réseaux sociaux et
-  services publics numériques se développent dans un système européen centralisé.
+resume: La France ouvre ses protocoles et convainc l’Allemagne, l’Italie et le Benelux d’adopter un standard commun. Commerce électronique, banques, réseaux sociaux et services publics numériques se développent dans un système européen centralisé.
 date_divergence: '1982'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'La France ouvre ses protocoles, autorise la création de services
-  privés plus riches et convainc ses voisins d’adopter un standard commun.
+premisse_complete: 'La France ouvre ses protocoles, autorise la création de services privés plus riches et convainc ses voisins d’adopter un standard commun.
 
 
-  Dans les années 1990, l’Europe dispose déjà d’un réseau numérique commercial, bancaire
-  et administratif mature. Les futurs géants technologiques sont France Télécom, Bull,
-  Philips, Siemens ou Olivetti.
+  Dans les années 1990, l’Europe dispose déjà d’un réseau numérique commercial, bancaire et administratif mature. Les futurs géants technologiques sont France Télécom, Bull, Philips, Siemens ou Olivetti.
 
 
-  Le modèle repose sur l’identité vérifiée et la facturation à l’usage, non sur la
-  publicité. Le réseau est plus centralisé, plus réglementé et beaucoup moins anonyme
-  que l’Internet américain.'
+  Le modèle repose sur l’identité vérifiée et la facturation à l’usage, non sur la publicité. Le réseau est plus centralisé, plus réglementé et beaucoup moins anonyme que l’Internet américain.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: IX
-  periode: IX. La France des années 1980
+  periode: La France des années 1980
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -2,39 +2,33 @@ schema_version: 2
 numero: '1408'
 slug: victor-hugo-parle-reellement-aux-morts
 titre: Victor Hugo parle réellement aux morts
-resume: Les séances spirites de Jersey fonctionnent. Shakespeare, Dante, César, Jésus,
-  Danton ou Louis XVI répondent aux questions des vivants.
+resume: Les séances spirites de Jersey fonctionnent. Shakespeare, Dante, César, Jésus, Danton ou Louis XVI répondent aux questions des vivants.
 date_divergence: '1851'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Ses séances spirites à Jersey fonctionnent. Shakespeare, Dante,
-  Jésus, César et les morts de la Révolution répondent.
+premisse_complete: 'Ses séances spirites à Jersey fonctionnent. Shakespeare, Dante, Jésus, César et les morts de la Révolution répondent.
 
 
   Hugo publie leurs déclarations. L’au-delà devient une source politique.
 
 
-  Les monarchistes interrogent Louis XVI. Les républicains convoquent Danton. Les
-  bonapartistes demandent conseil à Napoléon Ier avant même que Napoléon III soit
-  renversé.
+  Les monarchistes interrogent Louis XVI. Les républicains convoquent Danton. Les bonapartistes demandent conseil à Napoléon Ier avant même que Napoléon III soit renversé.
 
 
-  La démocratie doit désormais décider si les morts disposent d’une représentation
-  politique. La France finit par créer un **Sénat des Ancêtres**, dont les avis sont
-  transmis par des médiums fonctionnaires.
+  La démocratie doit désormais décider si les morts disposent d’une représentation politique. La France finit par créer un **Sénat des Ancêtres**, dont les avis sont transmis par des médiums fonctionnaires.
 
 
   ---'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XV
-  periode: XV. Métahistoire, paranormal et science impossible
+  periode: Métahistoire, paranormal et science impossible
 relations:
   variantes: []
   scenarios_apparentes: []

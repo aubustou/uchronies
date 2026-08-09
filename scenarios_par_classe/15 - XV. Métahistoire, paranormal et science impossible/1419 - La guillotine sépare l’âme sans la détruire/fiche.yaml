@@ -2,39 +2,33 @@ schema_version: 2
 numero: '1419'
 slug: la-guillotine-separe-lame-sans-la-detruire
 titre: La guillotine sépare l’âme sans la détruire
-resume: Les victimes restent conscientes après la décapitation, parfois pendant plusieurs
-  jours. Leurs têtes peuvent parler, témoigner, accuser et réclamer des droits.
+resume: Les victimes restent conscientes après la décapitation, parfois pendant plusieurs jours. Leurs têtes peuvent parler, témoigner, accuser et réclamer des droits.
 date_divergence: '1793'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Les victimes de la Terreur restent conscientes pendant plusieurs
-  heures, puis plusieurs jours. Leurs têtes peuvent parler, témoigner et accuser.
+premisse_complete: 'Les victimes de la Terreur restent conscientes pendant plusieurs heures, puis plusieurs jours. Leurs têtes peuvent parler, témoigner et accuser.
 
 
-  La Révolution doit organiser juridiquement le statut des décapités. Sont-ils morts
-  ? Peuvent-ils être jugés une seconde fois ? Peuvent-ils voter ? Ont-ils encore des
-  droits civiques ?
+  La Révolution doit organiser juridiquement le statut des décapités. Sont-ils morts ? Peuvent-ils être jugés une seconde fois ? Peuvent-ils voter ? Ont-ils encore des droits civiques ?
 
 
-  La place de la Révolution devient un lieu où les condamnés continuent à débattre
-  après leur exécution.
+  La place de la Révolution devient un lieu où les condamnés continuent à débattre après leur exécution.
 
 
-  Robespierre finit par devoir gouverner sous les insultes permanentes de ses propres
-  victimes.
+  Robespierre finit par devoir gouverner sous les insultes permanentes de ses propres victimes.
 
 
   ---'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XV
-  periode: XV. Métahistoire, paranormal et science impossible
+  periode: Métahistoire, paranormal et science impossible
 relations:
   variantes: []
   scenarios_apparentes: []

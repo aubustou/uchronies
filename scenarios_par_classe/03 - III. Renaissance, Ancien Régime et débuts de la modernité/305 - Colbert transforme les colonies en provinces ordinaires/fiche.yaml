@@ -2,40 +2,30 @@ schema_version: 2
 numero: '305'
 slug: colbert-transforme-les-colonies-en-provinces-ordinaires
 titre: Colbert transforme les colonies en provinces ordinaires
-resume: La monarchie impose qu’aucune colonie durable n’existe sans peuplement massif,
-  villes, parlements locaux et représentation fiscale. Les protestants peuvent s’installer
-  en Nouvelle-France plutôt que de partir vers les pays ennemis.
+resume: La monarchie impose qu’aucune colonie durable n’existe sans peuplement massif, villes, parlements locaux et représentation fiscale. Les protestants peuvent s’installer en Nouvelle-France plutôt que de partir vers les pays ennemis.
 date_divergence: '1664'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Il impose une logique radicale : aucune colonie durable sans peuplement
-  français massif, villes, parlements locaux et représentation fiscale.
+premisse_complete: 'Il impose une logique radicale : aucune colonie durable sans peuplement français massif, villes, parlements locaux et représentation fiscale.
 
 
-  La Nouvelle-France reçoit plusieurs centaines de milliers de colons. Les protestants
-  sont autorisés à s’y installer au lieu d’être chassés après la révocation de l’édit
-  de Nantes. Le Canada français devient rapidement plus peuplé que les colonies anglaises
-  voisines.
+  La Nouvelle-France reçoit plusieurs centaines de milliers de colons. Les protestants sont autorisés à s’y installer au lieu d’être chassés après la révocation de l’édit de Nantes. Le Canada français devient rapidement plus peuplé que les colonies anglaises voisines.
 
 
-  Au XIXe siècle, la France ne possède pas seulement un empire colonial : elle est
-  une **fédération transatlantique** comprenant Paris, Québec, La Nouvelle-Orléans,
-  les Antilles et peut-être Dakar.
+  Au XIXe siècle, la France ne possède pas seulement un empire colonial : elle est une **fédération transatlantique** comprenant Paris, Québec, La Nouvelle-Orléans, les Antilles et peut-être Dakar.
 
 
-  Le vrai problème n’est plus l’indépendance des colonies, mais le moment où les Français
-  d’Amérique deviennent assez nombreux pour réclamer le déplacement de la capitale
-  fédérale vers Montréal.'
+  Le vrai problème n’est plus l’indépendance des colonies, mais le moment où les Français d’Amérique deviennent assez nombreux pour réclamer le déplacement de la capitale fédérale vers Montréal.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: III
-  periode: III. Renaissance, Ancien Régime et débuts de la modernité
+  periode: Renaissance, Ancien Régime et débuts de la modernité
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -2,8 +2,7 @@ schema_version: 2
 numero: '503'
 slug: la-commune-saisit-la-banque-de-france
 titre: La Commune saisit la Banque de France
-resume: La Banque est occupée dès les premiers jours. La Commune prend le contrôle
-  des réserves, du crédit et des titres financiers.
+resume: La Banque est occupée dès les premiers jours. La Commune prend le contrôle des réserves, du crédit et des titres financiers.
 date_divergence: '1871'
 precision_date: annee
 lieux_divergence:
@@ -13,26 +12,21 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'La Commune occupe la Banque dès les premiers jours, saisit ses
-  réserves et prend le contrôle du crédit national.
+premisse_complete: 'La Commune occupe la Banque dès les premiers jours, saisit ses réserves et prend le contrôle du crédit national.
 
 
-  Elle peut payer ses soldats, acheter des armes, financer les communes insurgées
-  de province et, surtout, menacer de détruire les titres financiers détenus par les
-  élites françaises.
+  Elle peut payer ses soldats, acheter des armes, financer les communes insurgées de province et, surtout, menacer de détruire les titres financiers détenus par les élites françaises.
 
 
-  Versailles doit négocier. Mais la Commune devient dépendante de l’institution qu’elle
-  prétend abolir. Ses dirigeants se transforment progressivement en banquiers révolutionnaires,
-  administrant la monnaie et la dette sous contrôle ouvrier.'
+  Versailles doit négocier. Mais la Commune devient dépendante de l’institution qu’elle prétend abolir. Ses dirigeants se transforment progressivement en banquiers révolutionnaires, administrant la monnaie et la dette sous contrôle ouvrier.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: V
-  periode: V. La Commune de Paris et ses prolongements
+  periode: La Commune de Paris et ses prolongements
 relations:
   variantes: []
   scenarios_apparentes: []

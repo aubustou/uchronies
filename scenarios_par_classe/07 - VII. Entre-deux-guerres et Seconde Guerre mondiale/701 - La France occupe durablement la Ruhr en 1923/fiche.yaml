@@ -2,40 +2,33 @@ schema_version: 2
 numero: '701'
 slug: la-france-occupe-durablement-la-ruhr-en-1923
 titre: La France occupe durablement la Ruhr en 1923
-resume: Poincaré refuse de céder aux pressions britanniques et américaines. La France
-  installe une administration économique, soutient les séparatistes rhénans et détache
-  progressivement la Ruhr de Berlin.
+resume: Poincaré refuse de céder aux pressions britanniques et américaines. La France installe une administration économique, soutient les séparatistes rhénans et détache progressivement la Ruhr de Berlin.
 date_divergence: '1923'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Poincaré ne recule pas devant les pressions britanniques et américaines.
-  Paris installe une administration économique, soutient des séparatistes rhénans
-  et détache progressivement la Ruhr de Berlin.
+premisse_complete: 'Poincaré ne recule pas devant les pressions britanniques et américaines. Paris installe une administration économique, soutient des séparatistes rhénans et détache progressivement la Ruhr de Berlin.
 
 
   L’Allemagne se fragmente : Prusse, Bavière, Saxe, Rhénanie industrielle.
 
 
-  La France gagne la sécurité qu’elle cherchait depuis 1870, mais elle devient responsable
-  de l’équilibre économique allemand. Elle doit subventionner les nouveaux États et
-  arbitrer leurs querelles.
+  La France gagne la sécurité qu’elle cherchait depuis 1870, mais elle devient responsable de l’équilibre économique allemand. Elle doit subventionner les nouveaux États et arbitrer leurs querelles.
 
 
-  Elle obtient un empire informel en Europe centrale, extrêmement coûteux, qui pourrait
-  être son équivalent du bourbier soviétique en Europe de l’Est.
+  Elle obtient un empire informel en Europe centrale, extrêmement coûteux, qui pourrait être son équivalent du bourbier soviétique en Europe de l’Est.
 
 
   ---'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: VII
-  periode: VII. Entre-deux-guerres et Seconde Guerre mondiale
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
 relations:
   variantes: []
   scenarios_apparentes: []

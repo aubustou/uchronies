@@ -2,33 +2,27 @@ schema_version: 2
 numero: '913'
 slug: la-france-intervient-clandestinement-en-pologne
 titre: La France intervient clandestinement en Pologne
-resume: 'Après la loi martiale de 1981, Paris organise un soutien massif à Solidarność
-  : argent, radios, imprimeries, renseignement et filières d’exfiltration.'
+resume: 'Après la loi martiale de 1981, Paris organise un soutien massif à Solidarność : argent, radios, imprimeries, renseignement et filières d’exfiltration.'
 date_divergence: '1981'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Après l’instauration de la loi martiale en 1981, Paris organise
-  avec plusieurs pays européens une opération clandestine massive de soutien à Solidarność
-  : argent, radios, imprimeries, renseignement et filières d’exfiltration.
+premisse_complete: 'Après l’instauration de la loi martiale en 1981, Paris organise avec plusieurs pays européens une opération clandestine massive de soutien à Solidarność : argent, radios, imprimeries, renseignement et filières d’exfiltration.
 
 
-  Les services soviétiques répliquent en France. Espionnage, assassinats et sabotages
-  se multiplient.
+  Les services soviétiques répliquent en France. Espionnage, assassinats et sabotages se multiplient.
 
 
-  La France devient la principale puissance occidentale engagée dans la déstabilisation
-  politique du bloc de l’Est. Lorsque celui-ci s’effondre, Varsovie considère Paris,
-  et non Washington ou Bonn, comme son premier allié.'
+  La France devient la principale puissance occidentale engagée dans la déstabilisation politique du bloc de l’Est. Lorsque celui-ci s’effondre, Varsovie considère Paris, et non Washington ou Bonn, comme son premier allié.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: IX
-  periode: IX. La France des années 1980
+  periode: La France des années 1980
 relations:
   variantes: []
   scenarios_apparentes: []

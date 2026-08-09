@@ -2,8 +2,7 @@ schema_version: 2
 numero: '800'
 slug: jean-moulin-survit-et-perennise-le-conseil-national-de-la-resistance
 titre: Jean Moulin survit et pérennise le Conseil national de la Résistance
-resume: Après 1945, Moulin refuse une carrière partisane et transforme le CNR en institution
-  permanente chargée de surveiller l’application du programme social.
+resume: Après 1945, Moulin refuse une carrière partisane et transforme le CNR en institution permanente chargée de surveiller l’application du programme social.
 date_divergence: '1943'
 precision_date: annee
 source_idee:
@@ -16,7 +15,7 @@ publication:
   mise_en_avant: false
 classement:
   classe: VIII
-  periode: VIII. Après-guerre, décolonisation et Ve République
+  periode: Après-guerre, décolonisation et Ve République
 relations:
   variantes: []
   scenarios_apparentes: []

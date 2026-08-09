@@ -2,8 +2,7 @@ schema_version: 2
 numero: '1217'
 slug: trump-est-abattu-a-butler
 titre: Trump est abattu à Butler
-resume: Le 13 juillet 2024, Donald Trump est tué lors du meeting de campagne de Butler,
-  en Pennsylvanie.
+resume: Le 13 juillet 2024, Donald Trump est tué lors du meeting de campagne de Butler, en Pennsylvanie.
 date_divergence: '2024-07-13'
 precision_date: jour
 lieux_divergence:
@@ -13,18 +12,15 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Le 13 juillet 2024, lors du meeting de campagne de Butler, en
-  Pennsylvanie, le tireur isolé qui vise Donald Trump ne le blesse pas à l’oreille
-  : il l’abat. La mort du candidat républicain, à quelques mois de l’élection présidentielle,
-  plonge les États-Unis dans une crise politique et institutionnelle immédiate.'
+premisse_complete: 'Le 13 juillet 2024, lors du meeting de campagne de Butler, en Pennsylvanie, le tireur isolé qui vise Donald Trump ne le blesse pas à l’oreille : il l’abat. La mort du candidat républicain, à quelques mois de l’élection présidentielle, plonge les États-Unis dans une crise politique et institutionnelle immédiate.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XIII
-  periode: XIII. La France des années 2020
+  periode: La France des années 2020
 relations:
   variantes: []
   scenarios_apparentes: []

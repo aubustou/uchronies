@@ -2,41 +2,33 @@ schema_version: 2
 numero: '805'
 slug: mai-68-produit-une-constitution-corporative
 titre: Mai 68 produit une constitution corporative
-resume: De Gaulle transforme son projet de participation et de régionalisation en
-  réforme radicale. Le Sénat représente désormais régions, syndicats, universités
-  et professions.
+resume: De Gaulle transforme son projet de participation et de régionalisation en réforme radicale. Le Sénat représente désormais régions, syndicats, universités et professions.
 date_divergence: 1968-05
 precision_date: mois
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'De Gaulle ne dissout pas simplement l’Assemblée. Il organise le
-  référendum qu’il envisage sur la participation et la régionalisation, mais en allant
-  beaucoup plus loin.
+premisse_complete: 'De Gaulle ne dissout pas simplement l’Assemblée. Il organise le référendum qu’il envisage sur la participation et la régionalisation, mais en allant beaucoup plus loin.
 
 
-  Le Sénat devient une chambre représentant régions, syndicats, universités et professions.
-  Les entreprises au-dessus d’une certaine taille doivent associer salariés et actionnaires
-  à leur direction.
+  Le Sénat devient une chambre représentant régions, syndicats, universités et professions. Les entreprises au-dessus d’une certaine taille doivent associer salariés et actionnaires à leur direction.
 
 
-  La France devient une **république gaulliste autogestionnaire** : président fort,
-  planification économique, participation ouvrière et régions puissantes.
+  La France devient une **république gaulliste autogestionnaire** : président fort, planification économique, participation ouvrière et régions puissantes.
 
 
-  Ni vraiment libérale, ni socialiste, ni démocrate-chrétienne. Une sorte de socialisme
-  national républicain sans parti unique.
+  Ni vraiment libérale, ni socialiste, ni démocrate-chrétienne. Une sorte de socialisme national républicain sans parti unique.
 
 
   ---'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: VIII
-  periode: VIII. Après-guerre, décolonisation et Ve République
+  periode: Après-guerre, décolonisation et Ve République
 relations:
   variantes: []
   scenarios_apparentes: []

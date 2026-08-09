@@ -2,34 +2,27 @@ schema_version: 2
 numero: '904'
 slug: giscard-est-reelu-en-1981
 titre: Giscard est réélu en 1981
-resume: Valéry Giscard d’Estaing bat Mitterrand de justesse et poursuit libéralisation
-  économique, modernisation sociale et intégration européenne.
+resume: Valéry Giscard d’Estaing bat Mitterrand de justesse et poursuit libéralisation économique, modernisation sociale et intégration européenne.
 date_divergence: '1981'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'La crise des diamants, les divisions avec Chirac et l’usure du
-  pouvoir ne suffisent pas. Giscard bat Mitterrand de justesse.
+premisse_complete: 'La crise des diamants, les divisions avec Chirac et l’usure du pouvoir ne suffisent pas. Giscard bat Mitterrand de justesse.
 
 
-  Il poursuit la libéralisation économique, développe l’intégration européenne et
-  tente de moderniser la société sans rupture politique. La France connaît son tournant
-  libéral avant le Royaume-Uni continental, mais de manière plus technocratique que
-  thatchérienne.
+  Il poursuit la libéralisation économique, développe l’intégration européenne et tente de moderniser la société sans rupture politique. La France connaît son tournant libéral avant le Royaume-Uni continental, mais de manière plus technocratique que thatchérienne.
 
 
-  Chirac devient alors le grand opposant national-populaire à Giscard. La droite française
-  se divise entre **libéraux européens** et **gaullistes sociaux**, tandis que le
-  Parti socialiste traverse une crise existentielle.'
+  Chirac devient alors le grand opposant national-populaire à Giscard. La droite française se divise entre **libéraux européens** et **gaullistes sociaux**, tandis que le Parti socialiste traverse une crise existentielle.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: IX
-  periode: IX. La France des années 1980
+  periode: La France des années 1980
 relations:
   variantes: []
   scenarios_apparentes: []

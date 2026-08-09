@@ -2,16 +2,13 @@ schema_version: 2
 numero: '810'
 slug: la-france-devient-un-etat-condottiere
 titre: La France devient un État-condottiere
-resume: À l’horizon 2030, la France compense son déclin économique et démographique
-  par une expertise militaire, nucléaire, diplomatique et expéditionnaire exceptionnelle.
+resume: À l’horizon 2030, la France compense son déclin économique et démographique par une expertise militaire, nucléaire, diplomatique et expéditionnaire exceptionnelle.
 date_divergence: '2022'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: Une puissance moyenne qui compense son déclin économique par une
-  expertise militaire, nucléaire, diplomatique et expéditionnaire exceptionnelle.
-  Elle vend moins des armes que des résultats géopolitiques.
+premisse_complete: Une puissance moyenne qui compense son déclin économique par une expertise militaire, nucléaire, diplomatique et expéditionnaire exceptionnelle. Elle vend moins des armes que des résultats géopolitiques.
 publication:
   format: scenario
   statut: publie
@@ -19,7 +16,7 @@ publication:
   mise_en_avant: false
 classement:
   classe: VIII
-  periode: VIII. Après-guerre, décolonisation et Ve République
+  periode: Après-guerre, décolonisation et Ve République
 relations:
   variantes: []
   scenarios_apparentes: []

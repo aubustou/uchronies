@@ -2,8 +2,7 @@ schema_version: 2
 numero: '114'
 slug: jesus-regne-sur-la-judee
 titre: Jésus règne sur la Judée
-resume: '« INRI » devient un titre de règne : Jésus s''empare de Jérusalem, renverse
-  l''autorité romaine locale et fonde un royaume messianique en Judée.'
+resume: '« INRI » devient un titre de règne : Jésus s''empare de Jérusalem, renverse l''autorité romaine locale et fonde un royaume messianique en Judée.'
 date_divergence: '0030'
 precision_date: annee
 lieux_divergence:
@@ -13,36 +12,21 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Vers l''an 30, l''entrée de Jésus à Jérusalem déclenche une crise
-  que Ponce Pilate ne parvient pas à contenir. Des notables, des pèlerins et une partie
-  de la garde du Temple se rallient au prédicateur galiléen ; les autorités locales
-  sont chassées avant que les renforts romains n''arrivent. Au lieu d''être inscrit
-  sur une croix, le sigle INRI — Jésus le Nazaréen, roi des Juifs — devient la formule
-  de ses partisans.
+premisse_complete: 'Vers l''an 30, l''entrée de Jésus à Jérusalem déclenche une crise que Ponce Pilate ne parvient pas à contenir. Des notables, des pèlerins et une partie de la garde du Temple se rallient au prédicateur galiléen ; les autorités locales sont chassées avant que les renforts romains n''arrivent. Au lieu d''être inscrit sur une croix, le sigle INRI — Jésus le Nazaréen, roi des Juifs — devient la formule de ses partisans.
 
 
-  Jésus doit alors faire ce que sa prédication réelle lui avait permis d''éviter :
-  gouverner. Il arbitre entre les zélotes qui veulent chasser Rome par les armes,
-  les prêtres qui défendent l''ordre du Temple, les paysans qui demandent la remise
-  des dettes et les habitants des villes qui redoutent le siège. Le Royaume de Dieu
-  devient un programme de gouvernement : justice pour les pauvres, pacification des
-  factions, réforme des impôts et rapport inédit entre la Loi, le Temple et le pouvoir
-  royal.
+  Jésus doit alors faire ce que sa prédication réelle lui avait permis d''éviter : gouverner. Il arbitre entre les zélotes qui veulent chasser Rome par les armes, les prêtres qui défendent l''ordre du Temple, les paysans qui demandent la remise des dettes et les habitants des villes qui redoutent le siège. Le Royaume de Dieu devient un programme de gouvernement : justice pour les pauvres, pacification des factions, réforme des impôts et rapport inédit entre la Loi, le Temple et le pouvoir royal.
 
 
-  Rome peut reconnaître provisoirement un roi client, ou choisir une reconquête impitoyable
-  de la Judée. Dans les deux cas, le christianisme naît non comme la foi d''un crucifié,
-  mais comme la mémoire d''un souverain messianique. Ses successeurs devront décider
-  si l''autorité du Christ se transmet par le sang, par l''élection des disciples
-  ou par l''inspiration prophétique.'
+  Rome peut reconnaître provisoirement un roi client, ou choisir une reconquête impitoyable de la Judée. Dans les deux cas, le christianisme naît non comme la foi d''un crucifié, mais comme la mémoire d''un souverain messianique. Ses successeurs devront décider si l''autorité du Christ se transmet par le sang, par l''élection des disciples ou par l''inspiration prophétique.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: I
-  periode: I. Antiquité
+  periode: Antiquité
 relations:
   variantes: []
   scenarios_apparentes: []

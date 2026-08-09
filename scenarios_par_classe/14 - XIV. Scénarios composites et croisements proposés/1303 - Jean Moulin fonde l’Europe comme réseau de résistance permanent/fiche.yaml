@@ -2,26 +2,21 @@ schema_version: 2
 numero: '1303'
 slug: jean-moulin-fonde-leurope-comme-reseau-de-resistance-permanent
 titre: Jean Moulin fonde l’Europe comme réseau de résistance permanent
-resume: Moulin survivant transpose les méthodes clandestines du CNR à la construction
-  européenne. L’Europe n’est pas d’abord une administration économique, mais une architecture
-  de cellules, de solidarités et de contre-pouvoirs conçue pour résister à toute occupation
-  ou tyrannie future.
+resume: Moulin survivant transpose les méthodes clandestines du CNR à la construction européenne. L’Europe n’est pas d’abord une administration économique, mais une architecture de cellules, de solidarités et de contre-pouvoirs conçue pour résister à toute occupation ou tyrannie future.
 date_divergence: '1943'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: '**Jean Moulin survit et fonde l’architecture clandestine de l’Europe
-  fédérale**, conçue comme un réseau de résistance permanent plutôt que comme une
-  administration économique.'
+premisse_complete: '**Jean Moulin survit et fonde l’architecture clandestine de l’Europe fédérale**, conçue comme un réseau de résistance permanent plutôt que comme une administration économique.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XIV
-  periode: XIV. Scénarios composites et croisements proposés
+  periode: Scénarios composites et croisements proposés
 relations:
   variantes: []
   scenarios_apparentes: []

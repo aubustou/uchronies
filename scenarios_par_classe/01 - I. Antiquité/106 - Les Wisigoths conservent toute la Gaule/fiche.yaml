@@ -2,33 +2,27 @@ schema_version: 2
 numero: '106'
 slug: les-wisigoths-conservent-toute-la-gaule
 titre: Les Wisigoths conservent toute la Gaule
-resume: Clovis est vaincu à Vouillé et le royaume wisigothique reste centré sur Toulouse,
-  de la Loire au détroit de Gibraltar.
+resume: Clovis est vaincu à Vouillé et le royaume wisigothique reste centré sur Toulouse, de la Loire au détroit de Gibraltar.
 date_divergence: '418'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'À la bataille de Vouillé, en 507, Clovis est vaincu et tué. Les
-  Wisigoths conservent Toulouse, Bordeaux, Poitiers et l’Aquitaine, puis repoussent
-  les Francs vers le Rhin.
+premisse_complete: 'À la bataille de Vouillé, en 507, Clovis est vaincu et tué. Les Wisigoths conservent Toulouse, Bordeaux, Poitiers et l’Aquitaine, puis repoussent les Francs vers le Rhin.
 
 
-  Le royaume wisigothique reste centré sur la Gaule plutôt que sur l’Espagne. Toulouse
-  devient la capitale d’un grand royaume romano-gothique allant de la Loire au détroit
-  de Gibraltar.
+  Le royaume wisigothique reste centré sur la Gaule plutôt que sur l’Espagne. Toulouse devient la capitale d’un grand royaume romano-gothique allant de la Loire au détroit de Gibraltar.
 
 
-  La future France est divisée entre un sud gothique, urbain et méditerranéen, et
-  un nord franc plus rural et guerrier.'
+  La future France est divisée entre un sud gothique, urbain et méditerranéen, et un nord franc plus rural et guerrier.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: I
-  periode: I. Antiquité
+  periode: Antiquité
 relations:
   variantes: []
   scenarios_apparentes: []

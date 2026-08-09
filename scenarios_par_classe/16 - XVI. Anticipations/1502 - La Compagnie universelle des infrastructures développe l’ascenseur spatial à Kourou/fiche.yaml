@@ -1,10 +1,8 @@
 schema_version: 2
 numero: '1502'
 slug: la-compagnie-universelle-des-infrastructures-developpe-lascenseur-spatial-a-kourou
-titre: La Compagnie universelle des infrastructures développe l’ascenseur spatial
-  à Kourou
-resume: En 2031, le Carbone-9 rend plausible un ascenseur spatial piloté depuis Kourou,
-  donnant à la France un contrôle stratégique de l’accès à l’orbite.
+titre: La Compagnie universelle des infrastructures développe l’ascenseur spatial à Kourou
+resume: En 2031, le Carbone-9 rend plausible un ascenseur spatial piloté depuis Kourou, donnant à la France un contrôle stratégique de l’accès à l’orbite.
 date_divergence: '2031'
 precision_date: annee
 lieux_divergence:
@@ -14,13 +12,7 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: scénario n°407
-premisse_complete: 'En 2031, le composite fictif Carbone-9 transforme l’ascenseur
-  spatial d’un obstacle physique absolu en un chantier industriel. Héritière du succès
-  panaméen du scénario n°407, la Compagnie universelle des infrastructures lance alors
-  le Passage Zénith : un ascenseur ancré sur une plateforme équatoriale mais piloté
-  depuis Kourou, qui donne à la France une influence déterminante sur l’accès à l’orbite
-  tout en ouvrant une crise de souveraineté avec la Guyane, le Brésil et les autres
-  puissances spatiales.'
+premisse_complete: 'En 2031, le composite fictif Carbone-9 transforme l’ascenseur spatial d’un obstacle physique absolu en un chantier industriel. Héritière du succès panaméen du scénario n°407, la Compagnie universelle des infrastructures lance alors le Passage Zénith : un ascenseur ancré sur une plateforme équatoriale mais piloté depuis Kourou, qui donne à la France une influence déterminante sur l’accès à l’orbite tout en ouvrant une crise de souveraineté avec la Guyane, le Brésil et les autres puissances spatiales.'
 publication:
   format: scenario
   statut: publie
@@ -28,7 +20,7 @@ publication:
   mise_en_avant: false
 classement:
   classe: XVI
-  periode: XVI. Anticipations
+  periode: Anticipations
 relations:
   variantes: []
   scenarios_apparentes: []

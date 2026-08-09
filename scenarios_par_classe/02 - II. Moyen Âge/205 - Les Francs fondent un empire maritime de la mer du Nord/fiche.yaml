@@ -2,8 +2,7 @@ schema_version: 2
 numero: '205'
 slug: les-francs-fondent-un-empire-maritime-de-la-mer-du-nord
 titre: Les Francs fondent un empire maritime de la mer du Nord
-resume: 'Les Francs saliens se tournent vers la mer du Nord : les futurs Pays-Bas
-  deviennent le cœur d’une thalassocratie franque.'
+resume: 'Les Francs saliens se tournent vers la mer du Nord : les futurs Pays-Bas deviennent le cœur d’une thalassocratie franque.'
 date_divergence: '464'
 precision_date: annee
 lieux_divergence:
@@ -13,19 +12,13 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Les Francs saliens ne progressent pas vers Paris et la Loire.
-  Ils concentrent leur expansion sur les côtes de la mer du Nord, les bouches du Rhin,
-  la Frise et la Bretagne insulaire.
+premisse_complete: 'Les Francs saliens ne progressent pas vers Paris et la Loire. Ils concentrent leur expansion sur les côtes de la mer du Nord, les bouches du Rhin, la Frise et la Bretagne insulaire.
 
 
-  Leur royaume devient une thalassocratie de navigateurs, de marchands et de pillards
-  contrôlant les routes entre la Manche, la Baltique et le Rhin. Les futurs Pays-Bas
-  deviennent le cœur politique du monde franc.
+  Leur royaume devient une thalassocratie de navigateurs, de marchands et de pillards contrôlant les routes entre la Manche, la Baltique et le Rhin. Les futurs Pays-Bas deviennent le cœur politique du monde franc.
 
 
-  La Gaule intérieure reste dominée par des royaumes gallo-romains, burgondes ou wisigoths,
-  tandis que les Francs construisent un empire comparable à celui que formeront plus
-  tard les Vikings.'
+  La Gaule intérieure reste dominée par des royaumes gallo-romains, burgondes ou wisigoths, tandis que les Francs construisent un empire comparable à celui que formeront plus tard les Vikings.'
 publication:
   format: scenario
   statut: publie
@@ -33,7 +26,7 @@ publication:
   mise_en_avant: false
 classement:
   classe: II
-  periode: II. Moyen Âge
+  periode: Moyen Âge
 relations:
   variantes: []
   scenarios_apparentes: []

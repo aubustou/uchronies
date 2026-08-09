@@ -2,8 +2,7 @@ schema_version: 2
 numero: '407'
 slug: ferdinand-de-lesseps-reussit-le-canal-de-panama
 titre: Ferdinand de Lesseps réussit le canal de Panama
-resume: Une compréhension précoce du rôle des moustiques évite le désastre sanitaire.
-  La France achève le canal avant les États-Unis et contrôle alors Suez et Panama.
+resume: Une compréhension précoce du rôle des moustiques évite le désastre sanitaire. La France achève le canal avant les États-Unis et contrôle alors Suez et Panama.
 date_divergence: '1881-08-14'
 precision_date: jour
 lieux_divergence:
@@ -13,19 +12,13 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Le 14 août 1881, un médecin de la marine française présent à La
-  Havane prend au sérieux l’hypothèse de Carlos Finlay sur la transmission de la fièvre
-  jaune par les moustiques et l’envoie à Paris.
+premisse_complete: 'Le 14 août 1881, un médecin de la marine française présent à La Havane prend au sérieux l’hypothèse de Carlos Finlay sur la transmission de la fièvre jaune par les moustiques et l’envoie à Paris.
 
 
-  Cette alerte déclenche à Panama une politique sanitaire précoce qui évite l’hécatombe,
-  tandis que Lesseps accepte ensuite un canal à écluses. La compagnie française achève
-  ainsi le canal avant les Américains.
+  Cette alerte déclenche à Panama une politique sanitaire précoce qui évite l’hécatombe, tandis que Lesseps accepte ensuite un canal à écluses. La compagnie française achève ainsi le canal avant les Américains.
 
 
-  La France contrôle alors deux passages stratégiques mondiaux, Suez et Panama, et
-  bâtit un **empire des flux** fondé sur les ports, les câbles, les banques, les assurances
-  et l’ingénierie plutôt que sur la seule conquête territoriale.'
+  La France contrôle alors deux passages stratégiques mondiaux, Suez et Panama, et bâtit un **empire des flux** fondé sur les ports, les câbles, les banques, les assurances et l’ingénierie plutôt que sur la seule conquête territoriale.'
 publication:
   format: scenario
   statut: publie
@@ -33,7 +26,7 @@ publication:
   mise_en_avant: false
 classement:
   classe: IV
-  periode: IV. Révolution, Empire et XIXe siècle hors Commune
+  periode: Révolution, Empire et XIXe siècle hors Commune
 relations:
   variantes: []
   scenarios_apparentes: []

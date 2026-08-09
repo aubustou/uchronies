@@ -18,6 +18,7 @@ from uchronies.site import (
     url_site,
     verifie_fiche,
 )
+from uchronies.verifier import charge_collections, verifie_relations
 
 
 class TestFiltrageFrise(unittest.TestCase):
@@ -328,6 +329,92 @@ class TestFiltrageFrise(unittest.TestCase):
 
         with self.assertRaisesRegex(ValueError, "classement.echelle"):
             verifie_fiche(metadata, Path("fiche.yaml"))
+
+    def test_les_relations_rejettent_les_references_invalides(self) -> None:
+        """Les règles inter-fiches restent couvertes hors du corpus réel."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            racine = Path(dossier_temporaire)
+            fiche_alpha = racine / "alpha" / "fiche.yaml"
+            fiche_beta = racine / "beta" / "fiche.yaml"
+            fiche_alpha.parent.mkdir()
+            fiche_beta.parent.mkdir()
+
+            def metadata(slug: str, apparentes: list[str] | None = None) -> dict[str, object]:
+                return {
+                    "slug": slug,
+                    "publication": {"statut": "publie"},
+                    "relations": {"variantes": [], "scenarios_apparentes": apparentes or [], "collections": []},
+                }
+
+            alpha = metadata("alpha", ["beta"])
+            beta = metadata("beta", ["alpha"])
+            fiches = [(fiche_alpha, alpha), (fiche_beta, beta)]
+            self.assertIsNone(verifie_relations(fiches, {}))
+
+            with self.assertRaisesRegex(ValueError, "slug inconnu"):
+                verifie_relations([(fiche_alpha, metadata("alpha", ["inconnu"]))], {})
+            with self.assertRaisesRegex(ValueError, "auto-référencer"):
+                verifie_relations([(fiche_alpha, metadata("alpha", ["alpha"]))], {})
+            with self.assertRaisesRegex(ValueError, "réciproque"):
+                verifie_relations([(fiche_alpha, metadata("alpha", ["beta"])), (fiche_beta, metadata("beta"))], {})
+            with self.assertRaisesRegex(ValueError, "Slug dupliqué"):
+                verifie_relations([(fiche_alpha, metadata("alpha")), (fiche_beta, metadata("alpha"))], {})
+            alpha_collection = metadata("alpha")
+            alpha_collection["relations"] = {"variantes": [], "scenarios_apparentes": [], "collections": ["inconnue"]}
+            with self.assertRaisesRegex(ValueError, "collection inconnue"):
+                verifie_relations([(fiche_alpha, alpha_collection)], {})
+            collection = {
+                "cycle": {
+                    "membres": [
+                        {"scenario": "alpha", "position": 1, "role": "Premier"},
+                        {"scenario": "beta", "position": 2, "role": "Second"},
+                    ]
+                }
+            }
+            with self.assertRaisesRegex(ValueError, "rattachement manquant"):
+                verifie_relations([(fiche_alpha, metadata("alpha")), (fiche_beta, metadata("beta"))], collection)
+            with self.assertRaisesRegex(ValueError, "membre de collection invalide"):
+                verifie_relations([(fiche_alpha, metadata("alpha"))], {"cycle": {"membres": [{"scenario": "inconnu"}]}})
+
+            (fiche_alpha.parent / "scenario.md").write_text("# Scénario", encoding="utf-8")
+            alpha_developper = metadata("alpha")
+            alpha_developper["publication"] = {"statut": "a_developper"}
+            with self.assertRaisesRegex(ValueError, "scénario développé"):
+                verifie_relations([(fiche_alpha, alpha_developper)], {})
+
+    def test_les_collections_sont_validees_et_rattachees(self) -> None:
+        """Le schéma et les liens réciproques des collections sont vérifiés."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            racine = Path(dossier_temporaire)
+            collections_dir = racine / "collections"
+            collections_dir.mkdir()
+            schema = Path.cwd() / "schemas" / "collection.schema.json"
+            with self.assertRaisesRegex(FileNotFoundError, "Dossier de collections introuvable"):
+                charge_collections(racine / "absent", schema)
+            (collections_dir / "invalide.yaml").write_text("id: invalide\n", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "'type' is a required property"):
+                charge_collections(collections_dir, schema)
+            (collections_dir / "invalide.yaml").unlink()
+            (collections_dir / "doublon.yaml").write_text(
+                "\n".join(
+                    (
+                        "id: doublon",
+                        "type: diptyque",
+                        "titre: Test",
+                        "resume: Test",
+                        "question_centrale: Test",
+                        "presentation: miroir",
+                        "niveau_editorial: canon",
+                        "membres:",
+                        "  - {scenario: alpha, position: 1, role: Premier}",
+                        "  - {scenario: alpha, position: 1, role: Second}",
+                        "",
+                    )
+                ),
+                encoding="utf-8",
+            )
+            with self.assertRaisesRegex(ValueError, "doivent être uniques"):
+                charge_collections(collections_dir, schema)
 
 
 if __name__ == "__main__":

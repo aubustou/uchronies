@@ -2,40 +2,33 @@ schema_version: 2
 numero: '704'
 slug: la-france-poursuit-la-guerre-depuis-lafrique-du-nord
 titre: La France poursuit la guerre depuis l’Afrique du Nord
-resume: En juin 1940, le gouvernement, la flotte, l’or de la Banque de France, une
-  partie de l’aviation et plusieurs centaines de milliers d’hommes traversent la Méditerranée.
+resume: En juin 1940, le gouvernement, la flotte, l’or de la Banque de France, une partie de l’aviation et plusieurs centaines de milliers d’hommes traversent la Méditerranée.
 date_divergence: 1940-06
 precision_date: mois
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Le gouvernement, la flotte, une partie de l’aviation, l’or de
-  la Banque de France et plusieurs centaines de milliers d’hommes traversent la Méditerranée.
+premisse_complete: 'Le gouvernement, la flotte, une partie de l’aviation, l’or de la Banque de France et plusieurs centaines de milliers d’hommes traversent la Méditerranée.
 
 
-  La métropole est occupée, mais aucun État français collaborateur reconnu n’apparaît.
-  L’Empire devient le territoire légal de la République.
+  La métropole est occupée, mais aucun État français collaborateur reconnu n’apparaît. L’Empire devient le territoire légal de la République.
 
 
-  Alger est transformée en capitale provisoire dès 1940. Les élites coloniales françaises
-  réclament en échange une représentation nationale complète.
+  Alger est transformée en capitale provisoire dès 1940. Les élites coloniales françaises réclament en échange une représentation nationale complète.
 
 
-  La guerre accélère donc brutalement la transformation impériale : après la victoire,
-  il devient difficile de refuser aux Algériens et aux Africains les droits politiques
-  promis pendant l’exil.
+  La guerre accélère donc brutalement la transformation impériale : après la victoire, il devient difficile de refuser aux Algériens et aux Africains les droits politiques promis pendant l’exil.
 
 
-  La France libérée pourrait devenir une **république impériale fédérale**, avec Alger
-  comme seconde capitale.'
+  La France libérée pourrait devenir une **république impériale fédérale**, avec Alger comme seconde capitale.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: VII
-  periode: VII. Entre-deux-guerres et Seconde Guerre mondiale
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
 relations:
   variantes: []
   scenarios_apparentes: []

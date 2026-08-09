@@ -2,9 +2,7 @@ schema_version: 2
 numero: '117'
 slug: athenes-fait-de-la-loi-un-pacte-de-liberte
 titre: Athènes fait de la loi un pacte de liberté
-resume: Après la restauration démocratique, les sophistes font adopter une doctrine
-  selon laquelle la loi ne vaut que comme pacte réciproque, protecteur des personnes
-  et des cultes contre l'arbitraire.
+resume: Après la restauration démocratique, les sophistes font adopter une doctrine selon laquelle la loi ne vaut que comme pacte réciproque, protecteur des personnes et des cultes contre l'arbitraire.
 date_divergence: '-0403'
 precision_date: annee
 lieux_divergence:
@@ -14,42 +12,21 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'En 403 avant notre ère, après la chute des Trente, Athènes restaure
-  sa démocratie. Dans notre histoire, la cité rétablit aussi ses lois et cherche la
-  concorde ; dans cette uchronie, le traumatisme de la guerre civile donne une audience
-  durable à un cercle de sophistes inspirés d''Antiphon et d''Alcidamas. Leur thèse
-  est simple : le nomos, la loi, n''est ni la voix des dieux ni le droit du plus fort,
-  mais un pacte humain. Il n''oblige justement que s''il protège chacun contre la
-  violence, les condamnations arbitraires et l''intrusion du pouvoir dans les pratiques
-  privées.
+premisse_complete: 'En 403 avant notre ère, après la chute des Trente, Athènes restaure sa démocratie. Dans notre histoire, la cité rétablit aussi ses lois et cherche la concorde ; dans cette uchronie, le traumatisme de la guerre civile donne une audience durable à un cercle de sophistes inspirés d''Antiphon et d''Alcidamas. Leur thèse est simple : le nomos, la loi, n''est ni la voix des dieux ni le droit du plus fort, mais un pacte humain. Il n''oblige justement que s''il protège chacun contre la violence, les condamnations arbitraires et l''intrusion du pouvoir dans les pratiques privées.
 
 
-  Les réformateurs font adopter une charte athénienne. Toute loi doit être générale,
-  publique et susceptible de révision ; l''Assemblée ne peut frapper un homme ou un
-  groupe sans procédure judiciaire ; nul magistrat ne peut imposer un culte, une doctrine
-  ou une conduite qui ne lèse pas autrui. La citoyenneté demeure étroite, l''esclavage
-  et la domination des femmes ne disparaissent pas, mais une tradition nouvelle s''installe
-  : la liberté est d''abord la sûreté de n''être soumis ni au caprice d''un maître
-  ni à une décision momentanée de la foule.
+  Les réformateurs font adopter une charte athénienne. Toute loi doit être générale, publique et susceptible de révision ; l''Assemblée ne peut frapper un homme ou un groupe sans procédure judiciaire ; nul magistrat ne peut imposer un culte, une doctrine ou une conduite qui ne lèse pas autrui. La citoyenneté demeure étroite, l''esclavage et la domination des femmes ne disparaissent pas, mais une tradition nouvelle s''installe : la liberté est d''abord la sûreté de n''être soumis ni au caprice d''un maître ni à une décision momentanée de la foule.
 
 
-  Cette philosophie survit à la défaite d''Athènes en devenant une école de juristes
-  et de rhéteurs, puis trouve des héritiers dans les cités hellénistiques et à Rome.
-  Elle ne promet ni l''égalité moderne ni une démocratie représentative ; elle donne
-  cependant à la Méditerranée une grammaire politique concurrente de celle de la cité
-  vertueuse, du souverain sacré et de la religion civique. Des siècles plus tard,
-  un Empire romain marqué par cette tradition peut tolérer un christianisme florissant
-  sans lui reconnaître le droit d''éteindre les cultes rivaux. L''islam peut encore
-  naître dans l''Arabie des monothéismes, mais face à une Méditerranée pluraliste
-  plutôt qu''à une chrétienté impériale.'
+  Cette philosophie survit à la défaite d''Athènes en devenant une école de juristes et de rhéteurs, puis trouve des héritiers dans les cités hellénistiques et à Rome. Elle ne promet ni l''égalité moderne ni une démocratie représentative ; elle donne cependant à la Méditerranée une grammaire politique concurrente de celle de la cité vertueuse, du souverain sacré et de la religion civique. Des siècles plus tard, un Empire romain marqué par cette tradition peut tolérer un christianisme florissant sans lui reconnaître le droit d''éteindre les cultes rivaux. L''islam peut encore naître dans l''Arabie des monothéismes, mais face à une Méditerranée pluraliste plutôt qu''à une chrétienté impériale.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: I
-  periode: I. Antiquité
+  periode: Antiquité
 relations:
   variantes: []
   scenarios_apparentes: []

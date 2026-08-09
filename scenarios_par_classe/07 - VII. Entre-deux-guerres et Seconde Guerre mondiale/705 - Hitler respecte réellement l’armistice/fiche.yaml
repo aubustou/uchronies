@@ -2,24 +2,19 @@ schema_version: 2
 numero: '705'
 slug: hitler-respecte-reellement-larmistice
 titre: Hitler respecte réellement l’armistice
-resume: La zone libre n’est jamais envahie en 1942. Vichy conserve l’Afrique du Nord,
-  sa flotte et une armée limitée.
+resume: La zone libre n’est jamais envahie en 1942. Vichy conserve l’Afrique du Nord, sa flotte et une armée limitée.
 date_divergence: 1940-06
 precision_date: mois
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'L’Allemagne n’envahit jamais la zone libre en 1942. Vichy conserve
-  l’Afrique du Nord, sa flotte et une armée réduite.
+premisse_complete: 'L’Allemagne n’envahit jamais la zone libre en 1942. Vichy conserve l’Afrique du Nord, sa flotte et une armée réduite.
 
 
-  Le régime développe une autonomie croissante et devient un allié récalcitrant, comparable
-  à la Hongrie ou à la Finlande, mais sans entrer officiellement en guerre contre
-  les Alliés.
+  Le régime développe une autonomie croissante et devient un allié récalcitrant, comparable à la Hongrie ou à la Finlande, mais sans entrer officiellement en guerre contre les Alliés.
 
 
-  À mesure que l’Allemagne s’affaiblit, Vichy négocie secrètement son retournement.
-  En 1944, Pétain ou Darlan prétend rejoindre les vainqueurs.
+  À mesure que l’Allemagne s’affaiblit, Vichy négocie secrètement son retournement. En 1944, Pétain ou Darlan prétend rejoindre les vainqueurs.
 
 
   La Libération devient alors presque une guerre civile diplomatique entre :
@@ -42,7 +37,7 @@ publication:
   mise_en_avant: false
 classement:
   classe: VII
-  periode: VII. Entre-deux-guerres et Seconde Guerre mondiale
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
 relations:
   variantes: []
   scenarios_apparentes: []

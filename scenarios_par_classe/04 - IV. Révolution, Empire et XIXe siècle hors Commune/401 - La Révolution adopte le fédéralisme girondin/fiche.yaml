@@ -2,39 +2,30 @@ schema_version: 2
 numero: '401'
 slug: la-revolution-adopte-le-federalisme-girondin
 titre: La Révolution adopte le fédéralisme girondin
-resume: Les départements deviennent de véritables États régionaux, dotés de constitutions,
-  gardes civiques et fiscalités propres. Paris cesse d’être l’unique centre politique.
+resume: Les départements deviennent de véritables États régionaux, dotés de constitutions, gardes civiques et fiscalités propres. Paris cesse d’être l’unique centre politique.
 date_divergence: '1793'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Paris perd son statut de centre politique absolu. Les départements
-  deviennent de véritables États régionaux, dotés de leurs propres constitutions,
-  gardes civiques et fiscalités.
+premisse_complete: 'Paris perd son statut de centre politique absolu. Les départements deviennent de véritables États régionaux, dotés de leurs propres constitutions, gardes civiques et fiscalités.
 
 
-  La France reste une république, mais elle ressemble davantage aux États-Unis ou
-  à la Suisse. Marseille, Bordeaux, Lyon, Nantes et Toulouse deviennent des capitales
-  politiques rivales.
+  La France reste une république, mais elle ressemble davantage aux États-Unis ou à la Suisse. Marseille, Bordeaux, Lyon, Nantes et Toulouse deviennent des capitales politiques rivales.
 
 
-  Napoléon, s’il émerge, ne peut pas gouverner seul depuis Paris. Il doit négocier
-  avec les gouverneurs régionaux et devient peut-être le premier président impérial
-  d’une **Fédération française**.
+  Napoléon, s’il émerge, ne peut pas gouverner seul depuis Paris. Il doit négocier avec les gouverneurs régionaux et devient peut-être le premier président impérial d’une **Fédération française**.
 
 
-  À long terme, la Bretagne et la Corse peuvent rester dans la France parce qu’elles
-  disposent d’une autonomie réelle, tandis que l’Algérie pourrait devenir un État
-  fédéré plutôt qu’une colonie.'
+  À long terme, la Bretagne et la Corse peuvent rester dans la France parce qu’elles disposent d’une autonomie réelle, tandis que l’Algérie pourrait devenir un État fédéré plutôt qu’une colonie.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: IV
-  periode: IV. Révolution, Empire et XIXe siècle hors Commune
+  periode: Révolution, Empire et XIXe siècle hors Commune
 relations:
   variantes: []
   scenarios_apparentes: []

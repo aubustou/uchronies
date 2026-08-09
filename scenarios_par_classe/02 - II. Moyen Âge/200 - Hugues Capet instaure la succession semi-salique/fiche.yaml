@@ -2,9 +2,7 @@ schema_version: 2
 numero: '200'
 slug: hugues-capet-instaure-la-succession-semi-salique
 titre: Hugues Capet instaure la succession semi-salique
-resume: 'En 987, Hugues Capet fait reconnaître une succession à préférence masculine
-  : les filles peuvent régner faute de fils. En 1316, Jeanne de Navarre devient ainsi
-  la première reine régnante de France.'
+resume: 'En 987, Hugues Capet fait reconnaître une succession à préférence masculine : les filles peuvent régner faute de fils. En 1316, Jeanne de Navarre devient ainsi la première reine régnante de France.'
 date_divergence: '987'
 precision_date: annee
 lieux_divergence:
@@ -21,7 +19,7 @@ publication:
   mise_en_avant: false
 classement:
   classe: II
-  periode: II. Moyen Âge
+  periode: Moyen Âge
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -2,28 +2,22 @@ schema_version: 2
 numero: '1013'
 slug: le-minitel-absorbe-linternet-francais
 titre: Le Minitel absorbe l’Internet français
-resume: France Télécom comprend assez tôt la menace et transforme chaque terminal
-  Minitel en passerelle vers le réseau mondial.
+resume: France Télécom comprend assez tôt la menace et transforme chaque terminal Minitel en passerelle vers le réseau mondial.
 date_divergence: '1991'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'France Télécom comprend assez tôt que l’Internet représente une
-  menace et décide non pas de lui résister, mais de le nationaliser commercialement.
+premisse_complete: 'France Télécom comprend assez tôt que l’Internet représente une menace et décide non pas de lui résister, mais de le nationaliser commercialement.
 
 
-  Chaque terminal Minitel devient une passerelle vers le réseau mondial. Les services
-  administratifs, bancaires, commerciaux et médiatiques français restent regroupés
-  dans un espace contrôlé par l’opérateur public.
+  Chaque terminal Minitel devient une passerelle vers le réseau mondial. Les services administratifs, bancaires, commerciaux et médiatiques français restent regroupés dans un espace contrôlé par l’opérateur public.
 
 
-  La France développe un **Internet souverain avant l’heure** : identité vérifiée,
-  paiement à la minute, annuaire central et responsabilité légale des éditeurs.
+  La France développe un **Internet souverain avant l’heure** : identité vérifiée, paiement à la minute, annuaire central et responsabilité légale des éditeurs.
 
 
-  Les entreprises françaises dominent leur marché intérieur, mais les internautes
-  vivent dans un réseau fermé, coûteux et étroitement surveillé.'
+  Les entreprises françaises dominent leur marché intérieur, mais les internautes vivent dans un réseau fermé, coûteux et étroitement surveillé.'
 publication:
   format: scenario
   statut: publie
@@ -31,7 +25,7 @@ publication:
   mise_en_avant: false
 classement:
   classe: X
-  periode: X. La France des années 1990
+  periode: La France des années 1990
 relations:
   variantes: []
   scenarios_apparentes: []

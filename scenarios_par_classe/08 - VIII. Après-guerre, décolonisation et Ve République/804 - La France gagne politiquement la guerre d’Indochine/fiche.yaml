@@ -2,8 +2,7 @@ schema_version: 2
 numero: '804'
 slug: la-france-gagne-politiquement-la-guerre-dindochine
 titre: La France gagne politiquement la guerre d’Indochine
-resume: Dès 1946, Paris reconnaît une république vietnamienne autonome dirigée par
-  Hô Chi Minh dans une fédération française.
+resume: Dès 1946, Paris reconnaît une république vietnamienne autonome dirigée par Hô Chi Minh dans une fédération française.
 date_divergence: '1954'
 precision_date: annee
 lieux_divergence:
@@ -13,29 +12,24 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Plutôt que de restaurer directement l’ordre colonial, elle reconnaît
-  dès 1946 une république vietnamienne autonome dans une fédération française, dirigée
-  par Hô Chi Minh.
+premisse_complete: 'Plutôt que de restaurer directement l’ordre colonial, elle reconnaît dès 1946 une république vietnamienne autonome dans une fédération française, dirigée par Hô Chi Minh.
 
 
-  Le Việt Minh reste au pouvoir, mais sans basculer complètement dans le bloc soviétique.
-  La France conserve des bases, des intérêts économiques et une influence culturelle.
+  Le Việt Minh reste au pouvoir, mais sans basculer complètement dans le bloc soviétique. La France conserve des bases, des intérêts économiques et une influence culturelle.
 
 
   Les États-Unis sont méfiants, mais n’interviennent pas massivement.
 
 
-  La guerre du Vietnam n’existe pas sous sa forme historique. En revanche, Paris devient
-  le médiateur permanent entre communismes asiatiques et Occident, et doit tolérer
-  dans sa propre communauté un État marxiste.'
+  La guerre du Vietnam n’existe pas sous sa forme historique. En revanche, Paris devient le médiateur permanent entre communismes asiatiques et Occident, et doit tolérer dans sa propre communauté un État marxiste.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: VIII
-  periode: VIII. Après-guerre, décolonisation et Ve République
+  periode: Après-guerre, décolonisation et Ve République
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -2,34 +2,27 @@ schema_version: 2
 numero: '1201'
 slug: la-france-produit-le-premier-vaccin-occidental
 titre: La France produit le premier vaccin occidental
-resume: Un laboratoire français obtient dès l’été 2020 un vaccin efficace et facilement
-  transportable. Paris vaccine rapidement sa population puis fournit l’Afrique francophone,
-  le Maghreb et l’Europe du Sud.
+resume: Un laboratoire français obtient dès l’été 2020 un vaccin efficace et facilement transportable. Paris vaccine rapidement sa population puis fournit l’Afrique francophone, le Maghreb et l’Europe du Sud.
 date_divergence: '2020'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Un laboratoire français obtient dès l’été 2020 un vaccin efficace
-  et facilement transportable.
+premisse_complete: 'Un laboratoire français obtient dès l’été 2020 un vaccin efficace et facilement transportable.
 
 
-  Paris vaccine rapidement sa population, puis fournit prioritairement l’Afrique francophone,
-  le Maghreb et l’Europe du Sud. La France retrouve brutalement une influence mondiale
-  par la pharmacie, la logistique médicale et la diplomatie sanitaire.
+  Paris vaccine rapidement sa population, puis fournit prioritairement l’Afrique francophone, le Maghreb et l’Europe du Sud. La France retrouve brutalement une influence mondiale par la pharmacie, la logistique médicale et la diplomatie sanitaire.
 
 
-  L’État crée un gigantesque pôle public du médicament. La souveraineté pharmaceutique
-  devient ce que le nucléaire était dans les années 1970 : une industrie stratégique,
-  centralisée et presque sacrée.'
+  L’État crée un gigantesque pôle public du médicament. La souveraineté pharmaceutique devient ce que le nucléaire était dans les années 1970 : une industrie stratégique, centralisée et presque sacrée.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XIII
-  periode: XIII. La France des années 2020
+  periode: La France des années 2020
 relations:
   variantes: []
   scenarios_apparentes: []

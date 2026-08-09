@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uchronies-francaises.example/schemas/collection.schema.json",
+  "title": "Collection éditoriale d'uchronies",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "titre", "resume", "question_centrale", "presentation", "niveau_editorial", "membres"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "type": {"enum": ["diptyque", "triptyque", "cycle", "constellation"]},
+    "titre": {"type": "string", "minLength": 1},
+    "resume": {"type": "string", "minLength": 1},
+    "question_centrale": {"type": "string", "minLength": 1},
+    "presentation": {"enum": ["miroir", "chronologique", "constellation"]},
+    "niveau_editorial": {"enum": ["bibliotheque", "canon"]},
+    "membres": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/membre"}}
+  },
+  "$defs": {
+    "membre": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scenario", "position", "role"],
+      "properties": {
+        "scenario": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "position": {"type": "integer", "minimum": 1},
+        "role": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}

@@ -2,34 +2,27 @@ schema_version: 2
 numero: '216'
 slug: les-templiers-semparent-de-laquitaine
 titre: Les Templiers s’emparent de l’Aquitaine
-resume: Prévenus en 1307, les Templiers fondent en Aquitaine un royaume militaire,
-  financier et théocratique.
+resume: Prévenus en 1307, les Templiers fondent en Aquitaine un royaume militaire, financier et théocratique.
 date_divergence: '1307'
 precision_date: annee
 source_idee:
   type: originale
   auteur: ChatGPT
-premisse_complete: 'Philippe le Bel échoue à arrêter les Templiers en 1307. Prévenus
-  à temps, les chevaliers quittent Paris avec leur trésor et rejoignent leurs forteresses
-  du Sud-Ouest.
+premisse_complete: 'Philippe le Bel échoue à arrêter les Templiers en 1307. Prévenus à temps, les chevaliers quittent Paris avec leur trésor et rejoignent leurs forteresses du Sud-Ouest.
 
 
-  Ils prennent Bordeaux, s’allient à l’Angleterre et fondent un État militaire en
-  Aquitaine. Leur flotte contrôle le golfe de Gascogne, leurs banques financent les
-  guerres européennes et leurs espions infiltrent les cours royales.
+  Ils prennent Bordeaux, s’allient à l’Angleterre et fondent un État militaire en Aquitaine. Leur flotte contrôle le golfe de Gascogne, leurs banques financent les guerres européennes et leurs espions infiltrent les cours royales.
 
 
-  Le royaume templier devient une puissance occulte, théocratique et financière. Les
-  rois de France passent deux siècles à tenter de détruire cet « Israël des chevaliers
-  ».'
+  Le royaume templier devient une puissance occulte, théocratique et financière. Les rois de France passent deux siècles à tenter de détruire cet « Israël des chevaliers ».'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: II
-  periode: II. Moyen Âge
+  periode: Moyen Âge
 relations:
   variantes: []
   scenarios_apparentes: []

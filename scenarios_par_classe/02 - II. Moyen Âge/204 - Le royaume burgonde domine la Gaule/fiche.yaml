@@ -2,32 +2,27 @@ schema_version: 2
 numero: '204'
 slug: le-royaume-burgonde-domine-la-gaule
 titre: Le royaume burgonde domine la Gaule
-resume: Les Burgondes unissent la vallée du Rhône et font de Lyon ou Genève le cœur
-  de la future puissance occidentale.
+resume: Les Burgondes unissent la vallée du Rhône et font de Lyon ou Genève le cœur de la future puissance occidentale.
 date_divergence: '534'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Les Burgondes remportent leurs guerres contre les Francs et réussissent
-  à unir la vallée du Rhône, les Alpes, la Saône, la Provence et une partie de l’Italie
-  du Nord.
+premisse_complete: 'Les Burgondes remportent leurs guerres contre les Francs et réussissent à unir la vallée du Rhône, les Alpes, la Saône, la Provence et une partie de l’Italie du Nord.
 
 
-  Lyon ou Genève devient la capitale d’un royaume burgonde mêlant droit romain, aristocratie
-  germanique et commerce méditerranéen. Au lieu d’être absorbée par les Francs, la
-  Bourgogne devient le noyau de la future puissance occidentale.
+  Lyon ou Genève devient la capitale d’un royaume burgonde mêlant droit romain, aristocratie germanique et commerce méditerranéen. Au lieu d’être absorbée par les Francs, la Bourgogne devient le noyau de la future puissance occidentale.
 
 
   La France pourrait se construire autour du Rhône plutôt qu’autour de la Seine.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: II
-  periode: II. Moyen Âge
+  periode: Moyen Âge
 relations:
   variantes: []
   scenarios_apparentes: []

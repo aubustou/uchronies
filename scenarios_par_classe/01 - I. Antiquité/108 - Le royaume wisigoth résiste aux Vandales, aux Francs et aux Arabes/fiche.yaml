@@ -2,36 +2,27 @@ schema_version: 2
 numero: '108'
 slug: le-royaume-wisigoth-resiste-aux-vandales-aux-francs-et-aux-arabes
 titre: Le royaume wisigoth résiste aux Vandales, aux Francs et aux Arabes
-resume: Solidement établi entre la Gaule et l’Hispanie, le royaume de Toulouse survit
-  aux invasions vandales, aux ambitions franques puis à la conquête arabe.
+resume: Solidement établi entre la Gaule et l’Hispanie, le royaume de Toulouse survit aux invasions vandales, aux ambitions franques puis à la conquête arabe.
 date_divergence: '429'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'En 429, les Wisigoths interceptent les Vandales avant leur passage
-  vers l’Afrique et brisent leur armée. Le royaume de Toulouse sécurise ainsi ses
-  communications avec l’Hispanie et évite qu’une puissance vandale ne contrôle la
-  Méditerranée occidentale.
+premisse_complete: 'En 429, les Wisigoths interceptent les Vandales avant leur passage vers l’Afrique et brisent leur armée. Le royaume de Toulouse sécurise ainsi ses communications avec l’Hispanie et évite qu’une puissance vandale ne contrôle la Méditerranée occidentale.
 
 
-  Au VIe siècle, les rois wisigoths réforment l’armée et l’administration romaine
-  de leurs provinces. Ils repoussent les Francs au nord de la Loire et conservent
-  un vaste État allant de l’Aquitaine à la péninsule Ibérique.
+  Au VIe siècle, les rois wisigoths réforment l’armée et l’administration romaine de leurs provinces. Ils repoussent les Francs au nord de la Loire et conservent un vaste État allant de l’Aquitaine à la péninsule Ibérique.
 
 
-  Lors de l’expansion arabe du VIIIe siècle, ce royaume gothique unifié dispose de
-  forteresses, d’une flotte et de ressources suffisantes pour contenir l’invasion.
-  L’Europe occidentale se construit alors autour d’une monarchie romano-gothique durable,
-  entre Atlantique et Méditerranée.'
+  Lors de l’expansion arabe du VIIIe siècle, ce royaume gothique unifié dispose de forteresses, d’une flotte et de ressources suffisantes pour contenir l’invasion. L’Europe occidentale se construit alors autour d’une monarchie romano-gothique durable, entre Atlantique et Méditerranée.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: I
-  periode: I. Antiquité
+  periode: Antiquité
 relations:
   variantes: []
   scenarios_apparentes: []

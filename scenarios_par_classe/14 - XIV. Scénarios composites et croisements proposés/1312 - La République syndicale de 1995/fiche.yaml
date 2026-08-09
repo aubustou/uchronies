@@ -2,26 +2,21 @@ schema_version: 2
 numero: '1312'
 slug: la-republique-syndicale-de-1995
 titre: La République syndicale de 1995
-resume: Les grèves renversent le gouvernement et imposent une institution permanente
-  de négociation nationale. La France devient plus corporatiste, plus sociale et beaucoup
-  plus difficile à réformer, chaque grand choix exigeant l’accord des syndicats et
-  corps organisés.
+resume: Les grèves renversent le gouvernement et imposent une institution permanente de négociation nationale. La France devient plus corporatiste, plus sociale et beaucoup plus difficile à réformer, chaque grand choix exigeant l’accord des syndicats et corps organisés.
 date_divergence: '1995'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: '**La République syndicale de 1995** : le mouvement social renverse
-  Juppé et impose une institution permanente de négociation nationale. La France devient
-  plus corporatiste, plus sociale et beaucoup plus difficile à réformer.'
+premisse_complete: '**La République syndicale de 1995** : le mouvement social renverse Juppé et impose une institution permanente de négociation nationale. La France devient plus corporatiste, plus sociale et beaucoup plus difficile à réformer.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XIV
-  periode: XIV. Scénarios composites et croisements proposés
+  periode: Scénarios composites et croisements proposés
 relations:
   variantes: []
   scenarios_apparentes: []

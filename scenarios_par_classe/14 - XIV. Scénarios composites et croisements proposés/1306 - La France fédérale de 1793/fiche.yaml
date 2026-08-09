@@ -2,26 +2,21 @@ schema_version: 2
 numero: '1306'
 slug: la-france-federale-de-1793
 titre: La France fédérale de 1793
-resume: Le fédéralisme girondin réussit et restructure durablement le pays. Cette
-  France régionale peut être plus résiliente en 1940, plus souple avec la Corse et
-  les colonies, mais beaucoup plus difficile à mobiliser et à gouverner.
+resume: Le fédéralisme girondin réussit et restructure durablement le pays. Cette France régionale peut être plus résiliente en 1940, plus souple avec la Corse et les colonies, mais beaucoup plus difficile à mobiliser et à gouverner.
 date_divergence: '1793'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'La divergence est nette, les conséquences sont vastes, et cela
-  bouleverse toutes les questions que tu reviens souvent explorer : centralisation,
-  colonies, Europe, Résistance, identité nationale. Une France fédérale pourrait être
-  moins fragile en 1940, mais beaucoup plus difficile à gouverner et à mobiliser.'
+premisse_complete: 'La divergence est nette, les conséquences sont vastes, et cela bouleverse toutes les questions que tu reviens souvent explorer : centralisation, colonies, Europe, Résistance, identité nationale. Une France fédérale pourrait être moins fragile en 1940, mais beaucoup plus difficile à gouverner et à mobiliser.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XIV
-  periode: XIV. Scénarios composites et croisements proposés
+  periode: Scénarios composites et croisements proposés
 relations:
   variantes: []
   scenarios_apparentes: []

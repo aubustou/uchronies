@@ -2,8 +2,7 @@ schema_version: 2
 numero: '703'
 slug: larmee-francaise-gagne-a-sedan-mais-perd-ailleurs
 titre: L’armée française gagne à Sedan mais perd ailleurs
-resume: La percée allemande dans les Ardennes est contenue, mais l’armée alliée engagée
-  en Belgique subit une autre catastrophe au nord.
+resume: La percée allemande dans les Ardennes est contenue, mais l’armée alliée engagée en Belgique subit une autre catastrophe au nord.
 date_divergence: '1940'
 precision_date: annee
 lieux_divergence:
@@ -13,32 +12,27 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'La percée allemande est contenue dans les Ardennes, mais l’armée
-  alliée engagée en Belgique subit une autre catastrophe plus au nord.
+premisse_complete: 'La percée allemande est contenue dans les Ardennes, mais l’armée alliée engagée en Belgique subit une autre catastrophe plus au nord.
 
 
-  La campagne ne produit pas un effondrement spectaculaire, mais une guerre lente
-  sur le territoire belge et français.
+  La campagne ne produit pas un effondrement spectaculaire, mais une guerre lente sur le territoire belge et français.
 
 
-  Le gouvernement reste à Paris, l’armée conserve sa cohésion, et la guerre se transforme
-  en immense siège industriel.
+  Le gouvernement reste à Paris, l’armée conserve sa cohésion, et la guerre se transforme en immense siège industriel.
 
 
-  L’URSS et l’Italie doivent choisir leur camp dans un conflit dont l’issue reste
-  incertaine. Hitler ne peut plus présenter la Wehrmacht comme invincible.
+  L’URSS et l’Italie doivent choisir leur camp dans un conflit dont l’issue reste incertaine. Hitler ne peut plus présenter la Wehrmacht comme invincible.
 
 
-  Le nazisme pourrait s’effondrer sous l’effet d’un **échec sans défaite décisive**,
-  par coup d’État militaire ou crise économique.'
+  Le nazisme pourrait s’effondrer sous l’effet d’un **échec sans défaite décisive**, par coup d’État militaire ou crise économique.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: VII
-  periode: VII. Entre-deux-guerres et Seconde Guerre mondiale
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
 relations:
   variantes: []
   scenarios_apparentes: []

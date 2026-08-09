@@ -2,9 +2,7 @@ schema_version: 2
 numero: '201'
 slug: jeanne-darc-reste-a-domremy
 titre: Jeanne d’Arc reste à Domrémy
-resume: Sans Jeanne d’Arc ni campagne de Yolande d’Anjou, Henri VI devient réellement
-  roi de France et d’Angleterre ; Paris absorbe la monarchie, tandis que l’île reste
-  une périphérie de pêcheurs et d’éleveurs de moutons.
+resume: Sans Jeanne d’Arc ni campagne de Yolande d’Anjou, Henri VI devient réellement roi de France et d’Angleterre ; Paris absorbe la monarchie, tandis que l’île reste une périphérie de pêcheurs et d’éleveurs de moutons.
 date_divergence: '1429'
 precision_date: annee
 lieux_divergence:
@@ -21,7 +19,7 @@ publication:
   mise_en_avant: false
 classement:
   classe: II
-  periode: II. Moyen Âge
+  periode: Moyen Âge
 relations:
   variantes: []
   scenarios_apparentes: []

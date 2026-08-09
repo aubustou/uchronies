@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import re
 import unicodedata
+from collections import Counter
 from pathlib import Path
 
 import yaml
@@ -45,15 +46,24 @@ def precision_date(date: str) -> str:
     return "annee"
 
 
-def migre_fiche(dossier: Path, deja_vus: set[str]) -> dict[str, object]:
+def migre_fiche(dossier: Path, slugs_dupliques: set[str]) -> dict[str, object]:
     """Ajoute le minimum v2 sans fabriquer de qualification éditoriale."""
     ancienne = lit_fiche(dossier)
+    if ancienne.get("schema_version") == 2:
+        nouvelle = dict(ancienne)
+        publication = dict(nouvelle["publication"])
+        publication["statut"] = "publie" if trouve_scenarios(dossier) else "a_developper"
+        nouvelle["publication"] = publication
+        classement = dict(nouvelle["classement"])
+        if isinstance(classement.get("periode"), str):
+            classement["periode"] = re.sub(r"^[IVXLCDM]+\.\s*", "", classement["periode"])
+        nouvelle["classement"] = classement
+        return nouvelle
     titre = str(ancienne["titre"])
     numero = str(ancienne["numero"])
     slug = slugifie(titre)
-    if slug in deja_vus:
+    if slug in slugs_dupliques:
         slug = f"{slug}-{numero}"
-    deja_vus.add(slug)
     classe_match = re.match(r"(\d+)\s*-\s*(.*)", dossier.parent.name)
     if not classe_match:
         raise ValueError(f"Classe invalide : {dossier.parent}")
@@ -74,11 +84,14 @@ def migre_fiche(dossier: Path, deja_vus: set[str]) -> dict[str, object]:
         **({"premisse_complete": ancienne["premisse_complete"]} if "premisse_complete" in ancienne else {}),
         "publication": {
             "format": "scenario" if trouve_scenarios(dossier) else "premisse",
-            "statut": "publie",
+            "statut": "publie" if trouve_scenarios(dossier) else "a_developper",
             "niveau_editorial": "atelier",
             "mise_en_avant": False,
         },
-        "classement": {"classe": CHIFFRES_ROMAINS[classe_numero], "periode": classe_match.group(2)},
+        "classement": {
+            "classe": CHIFFRES_ROMAINS[classe_numero],
+            "periode": re.sub(r"^[IVXLCDM]+\.\s*", "", classe_match.group(2)),
+        },
         "relations": {"variantes": [], "scenarios_apparentes": [], "collections": []},
     }
 
@@ -89,11 +102,14 @@ def main() -> None:
     parser.add_argument("--appliquer", action="store_true", help="écrit les fiches migrées")
     args = parser.parse_args()
     fiches = sorted(args.source.resolve().glob("*/*/fiche.yaml"))
-    deja_vus: set[str] = set()
+    occurrences = Counter(slugifie(str(lit_fiche(fiche.parent)["titre"])) for fiche in fiches)
+    slugs_dupliques = {slug for slug, nombre in occurrences.items() if nombre > 1}
     for fiche in fiches:
-        nouvelle = migre_fiche(fiche.parent, deja_vus)
+        nouvelle = migre_fiche(fiche.parent, slugs_dupliques)
         if args.appliquer:
-            fiche.write_text(yaml.safe_dump(nouvelle, allow_unicode=True, sort_keys=False), encoding="utf-8")
+            fiche.write_text(
+                yaml.safe_dump(nouvelle, allow_unicode=True, sort_keys=False, width=1000), encoding="utf-8"
+            )
         else:
             print(f"{fiche}: schéma v2 prêt")
     action = "migrée(s)" if args.appliquer else "à migrer"

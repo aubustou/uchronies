@@ -12,10 +12,7 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: Jour J
-premisse_complete: La Nouvelle-France est un pays industrialisé dont la capitale est
-  la Nouvelle-Orléans. Elle s’étend du détroit du Mississippi jusqu’au Saint-Laurent.
-  Il s’agit d’une fédération franco-iroquoise avec égalité de tous les citoyens, français
-  et iroquois, devant le droit.
+premisse_complete: La Nouvelle-France est un pays industrialisé dont la capitale est la Nouvelle-Orléans. Elle s’étend du détroit du Mississippi jusqu’au Saint-Laurent. Il s’agit d’une fédération franco-iroquoise avec égalité de tous les citoyens, français et iroquois, devant le droit.
 publication:
   format: scenario
   statut: publie
@@ -23,7 +20,7 @@ publication:
   mise_en_avant: false
 classement:
   classe: III
-  periode: III. Renaissance, Ancien Régime et débuts de la modernité
+  periode: Renaissance, Ancien Régime et débuts de la modernité
 relations:
   variantes: []
   scenarios_apparentes: []

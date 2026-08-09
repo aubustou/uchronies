@@ -105,9 +105,9 @@ sont `schema_version`, `numero`, `slug`, `titre`, `resume`, `date_divergence`,
 `precision_date`, `source_idee`, `publication`, `classement` et `relations`.
 La date de divergence accepte une
 année ou une date ISO, par exemple `1789`, `1914-07-31` ou `-0052` pour 52 av.
-J.-C. ; elle alimente la frise et les filtres du site. Deux champs facultatifs
-La source d'idée est structurée ; `premisse_complete` reste facultative et est
-utilisée à la place du résumé pour le prompt et la prémisse affichée. Chaque classe possède une centaine réservée et les
+J.-C. ; elle alimente la frise et les filtres du site. La source d'idée est
+structurée ; `premisse_complete` et `lieux_divergence` restent facultatifs.
+Chaque classe possède une centaine réservée et les
 numéros sont donc uniques : la première utilise `100` à `199`, la deuxième
 `200` à `299`, et ainsi de suite. Le champ facultatif `lieux_divergence`
 associe un ou plusieurs points géographiques à un scénario ; le générateur
@@ -157,8 +157,36 @@ lieux_divergence:
 ```
 
 Le générateur charge le YAML avec PyYAML et vérifie la forme et les bornes des
-coordonnées à chaque construction du site. Le contrat
-complet est disponible dans [le schéma JSON Schema](schemas/fiche.schema.json)
+coordonnées à chaque construction du site. Le contrat complet est disponible
+dans [le schéma JSON Schema](schemas/fiche.schema.json).
+
+## Collections éditoriales
+
+Les collections sont déclarées dans `collections/*.yaml` et référencent les
+slugs éditoriaux des fiches, sans modifier leurs URL historiques
+`scenarios/<classe>-<numero>.html`. Une collection doit contenir au moins deux
+membres, avec un ordre et un rôle :
+
+```yaml
+id: "exemple-de-cycle"
+type: "diptyque"
+titre: "Un cycle éditorial"
+resume: "Deux scénarios qui se répondent."
+question_centrale: "Quelle contradiction les relie ?"
+presentation: "miroir"
+niveau_editorial: "canon"
+membres:
+  - scenario: "premier-scenario"
+    position: 1
+    role: "Première réponse"
+  - scenario: "second-scenario"
+    position: 2
+    role: "Réponse opposée"
+```
+
+Chaque membre doit aussi déclarer l'identifiant de la collection dans
+`relations.collections`. Le contrat est disponible dans
+[le schéma des collections](schemas/collection.schema.json).
 (brouillon 2020-12), utilisable par les éditeurs et outils de validation.
 
 La [première liste géolocalisée](lieux_divergence.md) recense les 55 scénarios

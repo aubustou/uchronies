@@ -2,31 +2,24 @@ schema_version: 2
 numero: '313'
 slug: marquette-et-jolliet-rencontrent-des-colons-chinois
 titre: Marquette et Jolliet rencontrent des colons chinois
-resume: En remontant le Mississippi, Jacques Marquette et Louis Jolliet découvrent
-  une colonie chinoise établie dans la vallée du fleuve.
+resume: En remontant le Mississippi, Jacques Marquette et Louis Jolliet découvrent une colonie chinoise établie dans la vallée du fleuve.
 date_divergence: '1673'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'En 1673, Jacques Marquette et Louis Jolliet remontent le Mississippi.
-  Au lieu de ne rencontrer que les nations autochtones connues des Français, ils découvrent
-  une communauté de colons chinois installée depuis plusieurs générations dans la
-  vallée du fleuve.
+premisse_complete: 'En 1673, Jacques Marquette et Louis Jolliet remontent le Mississippi. Au lieu de ne rencontrer que les nations autochtones connues des Français, ils découvrent une communauté de colons chinois installée depuis plusieurs générations dans la vallée du fleuve.
 
 
-  Cette rencontre transforme le continent américain en espace de contact direct entre
-  les mondes français, autochtone et chinois. La Nouvelle-France doit désormais choisir
-  entre alliance commerciale, rivalité territoriale et diplomatie avec une Chine qui
-  apprend l’existence de l’Amérique intérieure.'
+  Cette rencontre transforme le continent américain en espace de contact direct entre les mondes français, autochtone et chinois. La Nouvelle-France doit désormais choisir entre alliance commerciale, rivalité territoriale et diplomatie avec une Chine qui apprend l’existence de l’Amérique intérieure.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: III
-  periode: III. Renaissance, Ancien Régime et débuts de la modernité
+  periode: Renaissance, Ancien Régime et débuts de la modernité
 relations:
   variantes: []
   scenarios_apparentes: []

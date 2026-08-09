@@ -2,33 +2,27 @@ schema_version: 2
 numero: '207'
 slug: les-cathares-gagnent-la-guerre-sainte
 titre: Les Cathares gagnent la guerre sainte
-resume: Pierre II d’Aragon survit à Muret et protège une confédération occitane hérétique
-  face à la chrétienté catholique.
+resume: Pierre II d’Aragon survit à Muret et protège une confédération occitane hérétique face à la chrétienté catholique.
 date_divergence: '1213-09-12'
 precision_date: jour
 source_idee:
   type: originale
   auteur: ChatGPT
-premisse_complete: 'Pierre II d’Aragon survit à Muret en 1213 et écrase Simon de Montfort.
-  Les armées croisées venues du Nord sont massacrées près de Toulouse.
+premisse_complete: 'Pierre II d’Aragon survit à Muret en 1213 et écrase Simon de Montfort. Les armées croisées venues du Nord sont massacrées près de Toulouse.
 
 
-  Le Languedoc devient le refuge de tous les hérétiques d’Europe. Cathares, vaudois,
-  juifs, savants arabes et chevaliers excommuniés y fondent une confédération protégée
-  par l’Aragon.
+  Le Languedoc devient le refuge de tous les hérétiques d’Europe. Cathares, vaudois, juifs, savants arabes et chevaliers excommuniés y fondent une confédération protégée par l’Aragon.
 
 
-  Rome proclame croisade après croisade. La France se transforme en frontière permanente
-  entre chrétienté catholique et « hérésie occitane ». Toulouse devient une nouvelle
-  Jérusalem rivale, assiégée mais jamais soumise.'
+  Rome proclame croisade après croisade. La France se transforme en frontière permanente entre chrétienté catholique et « hérésie occitane ». Toulouse devient une nouvelle Jérusalem rivale, assiégée mais jamais soumise.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: II
-  periode: II. Moyen Âge
+  periode: Moyen Âge
 relations:
   variantes: []
   scenarios_apparentes: []

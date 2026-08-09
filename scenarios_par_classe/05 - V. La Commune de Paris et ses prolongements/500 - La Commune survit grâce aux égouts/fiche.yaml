@@ -2,8 +2,7 @@ schema_version: 2
 numero: '500'
 slug: la-commune-survit-grace-aux-egouts
 titre: La Commune survit grâce aux égouts
-resume: Les communards transforment le réseau souterrain en infrastructure militaire,
-  industrielle et administrative. Paris devient impossible à reprendre durablement.
+resume: Les communards transforment le réseau souterrain en infrastructure militaire, industrielle et administrative. Paris devient impossible à reprendre durablement.
 date_divergence: '1871'
 precision_date: annee
 lieux_divergence:
@@ -13,21 +12,16 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Les communards transforment le réseau souterrain en infrastructure
-  militaire, industrielle et administrative. Paris devient impossible à reprendre
-  durablement.
+premisse_complete: 'Les communards transforment le réseau souterrain en infrastructure militaire, industrielle et administrative. Paris devient impossible à reprendre durablement.
 
 
-  La capitale se sépare de la France et devient une cité-État révolutionnaire souterraine.
-  La République française siège à Versailles, tandis que la Commune contrôle Paris.
+  La capitale se sépare de la France et devient une cité-État révolutionnaire souterraine. La République française siège à Versailles, tandis que la Commune contrôle Paris.
 
 
-  Pendant des décennies, les deux États coexistent autour d’une frontière qui suit
-  les fortifications et les réseaux d’égouts.
+  Pendant des décennies, les deux États coexistent autour d’une frontière qui suit les fortifications et les réseaux d’égouts.
 
 
-  Au XXe siècle, Paris est devenue une sorte de Vatican rouge : petite puissance territoriale,
-  immense influence idéologique.'
+  Au XXe siècle, Paris est devenue une sorte de Vatican rouge : petite puissance territoriale, immense influence idéologique.'
 publication:
   format: scenario
   statut: publie
@@ -35,7 +29,7 @@ publication:
   mise_en_avant: false
 classement:
   classe: V
-  periode: V. La Commune de Paris et ses prolongements
+  periode: La Commune de Paris et ses prolongements
 relations:
   variantes: []
   scenarios_apparentes: []

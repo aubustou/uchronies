@@ -2,36 +2,27 @@ schema_version: 2
 numero: '1200'
 slug: letat-durgence-sanitaire-devient-permanent
 titre: L’état d’urgence sanitaire devient permanent
-resume: 'La pandémie de 2020 est plus grave : hôpitaux débordés, pénuries locales
-  et plusieurs membres du gouvernement hospitalisés. L’état d’urgence sanitaire n’est
-  jamais complètement levé.'
+resume: 'La pandémie de 2020 est plus grave : hôpitaux débordés, pénuries locales et plusieurs membres du gouvernement hospitalisés. L’état d’urgence sanitaire n’est jamais complètement levé.'
 date_divergence: 2020-03
 precision_date: mois
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'En mars 2020, l’épidémie est plus grave qu’historiquement : hôpitaux
-  débordés, pénuries alimentaires locales, plusieurs membres du gouvernement hospitalisés.
+premisse_complete: 'En mars 2020, l’épidémie est plus grave qu’historiquement : hôpitaux débordés, pénuries alimentaires locales, plusieurs membres du gouvernement hospitalisés.
 
 
-  L’état d’urgence sanitaire n’est jamais complètement levé. Il devient un régime
-  constitutionnel permanent permettant au gouvernement de fermer des territoires,
-  réquisitionner des entreprises, limiter les déplacements et imposer une identité
-  sanitaire numérique.
+  L’état d’urgence sanitaire n’est jamais complètement levé. Il devient un régime constitutionnel permanent permettant au gouvernement de fermer des territoires, réquisitionner des entreprises, limiter les déplacements et imposer une identité sanitaire numérique.
 
 
-  Après la pandémie, cet appareil est réutilisé contre les canicules, les épizooties,
-  la pollution et les pénuries d’eau. La France devient un État capable de mettre
-  administrativement un département « en quarantaine » pour presque n’importe quelle
-  crise.'
+  Après la pandémie, cet appareil est réutilisé contre les canicules, les épizooties, la pollution et les pénuries d’eau. La France devient un État capable de mettre administrativement un département « en quarantaine » pour presque n’importe quelle crise.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XIII
-  periode: XIII. La France des années 2020
+  periode: La France des années 2020
 relations:
   variantes: []
   scenarios_apparentes: []

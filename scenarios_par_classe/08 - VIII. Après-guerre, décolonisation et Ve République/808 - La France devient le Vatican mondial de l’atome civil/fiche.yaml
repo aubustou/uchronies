@@ -2,35 +2,30 @@ schema_version: 2
 numero: '808'
 slug: la-france-devient-le-vatican-mondial-de-latome-civil
 titre: La France devient le Vatican mondial de l’atome civil
-resume: 'Après 1973, Paris exporte non seulement des centrales, mais un système complet
-  : financement, formation, combustible, retraitement, sécurité et intervention d’urgence.'
+resume: 'Après 1973, Paris exporte non seulement des centrales, mais un système complet : financement, formation, combustible, retraitement, sécurité et intervention d’urgence.'
 date_divergence: '1974'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Après 1973, elle ne construit pas seulement des centrales chez
-  elle. Elle crée un système complet d’exportation : financement, formation, combustible,
-  retraitement, sécurité et intervention d’urgence.
+premisse_complete: 'Après 1973, elle ne construit pas seulement des centrales chez elle. Elle crée un système complet d’exportation : financement, formation, combustible, retraitement, sécurité et intervention d’urgence.
 
 
   Des dizaines de pays confient une partie de leur souveraineté énergétique à Paris.
 
 
-  La France devient une sorte de **Vatican de l’atome civil**. Elle contrôle les normes,
-  les ingénieurs et le cycle du combustible.
+  La France devient une sorte de **Vatican de l’atome civil**. Elle contrôle les normes, les ingénieurs et le cycle du combustible.
 
 
-  Sa politique étrangère consiste largement à empêcher les coups d’État, guerres civiles
-  et faillites dans les pays où elle a installé des réacteurs.'
+  Sa politique étrangère consiste largement à empêcher les coups d’État, guerres civiles et faillites dans les pays où elle a installé des réacteurs.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: VIII
-  periode: VIII. Après-guerre, décolonisation et Ve République
+  periode: Après-guerre, décolonisation et Ve République
 relations:
   variantes: []
   scenarios_apparentes: []

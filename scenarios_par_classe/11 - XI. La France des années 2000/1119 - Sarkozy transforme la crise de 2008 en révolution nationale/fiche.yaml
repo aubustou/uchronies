@@ -2,27 +2,21 @@ schema_version: 2
 numero: '1119'
 slug: sarkozy-transforme-la-crise-de-2008-en-revolution-nationale
 titre: Sarkozy transforme la crise de 2008 en révolution nationale
-resume: Face à l’effondrement bancaire, Sarkozy instaure une économie dirigée, nationaliste
-  et protectionniste.
+resume: Face à l’effondrement bancaire, Sarkozy instaure une économie dirigée, nationaliste et protectionniste.
 date_divergence: '2008'
 precision_date: annee
 source_idee:
   type: originale
   auteur: ChatGPT
-premisse_complete: Lorsque les banques menacent de s’effondrer, Nicolas Sarkozy les
-  nationalise, ferme temporairement la Bourse et impose un contrôle des capitaux.
-  Il crée un « gouvernement de salut économique » associant industriels, militaires
-  et hauts fonctionnaires. La droite libérale éclate, les syndicats se divisent et
-  la France devient une économie dirigée, nationaliste et protectionniste au cœur
-  de l’Europe.
+premisse_complete: Lorsque les banques menacent de s’effondrer, Nicolas Sarkozy les nationalise, ferme temporairement la Bourse et impose un contrôle des capitaux. Il crée un « gouvernement de salut économique » associant industriels, militaires et hauts fonctionnaires. La droite libérale éclate, les syndicats se divisent et la France devient une économie dirigée, nationaliste et protectionniste au cœur de l’Europe.
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XI
-  periode: XI. La France des années 2000
+  periode: La France des années 2000
 relations:
   variantes: []
   scenarios_apparentes: []

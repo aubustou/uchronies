@@ -63,17 +63,25 @@ relations: {variantes: [], scenarios_apparentes: [], collections: []}
 `date_divergence` accepts a year or an ISO date (`1789`, `1914-07-31`,
 `-0052`). Set `precision_date` to `annee`, `mois`, or `jour` accordingly.
 
-`lieux_divergence` is an optional JSON list. Each element must have exactly
+`lieux_divergence` is an optional YAML list. Each element must have exactly
 `nom`, `latitude`, and `longitude`; the coordinates are decimal numbers, with
 latitude between -90 and 90 and longitude between -180 and 180. Use one or a
 few representative places, without inventing excessive precision for a
 widespread event.
 
 ```yaml
-lieux_divergence: [{"nom": "Paris, France", "latitude": 48.8566, "longitude": 2.3522}, {"nom": "Versailles, France", "latitude": 48.8049, "longitude": 2.1204}]
+lieux_divergence:
+  - nom: "Paris, France"
+    latitude: 48.8566
+    longitude: 2.3522
+  - nom: "Versailles, France"
+    latitude: 48.8049
+    longitude: 2.1204
 ```
 
 The reference contract is [schemas/fiche.schema.json](schemas/fiche.schema.json).
+Collections live in `collections/*.yaml`; their members use editorial slugs and
+must be reflected by `relations.collections`. See [schemas/collection.schema.json](schemas/collection.schema.json).
 
 ## Content, Style, and Naming
 
@@ -83,8 +91,8 @@ scenario Markdown within the renderer's supported subset: headings (`#` to
 `###`), paragraphs, `-` or `*` lists, blockquotes, horizontal rules, emphasis,
 HTTP(S) Markdown links, and fenced code blocks.
 
-For Python, follow the existing four-space indentation, type hints, standard
-library-only approach, and French identifiers/messages.
+For Python, follow the existing four-space indentation, type hints, declared
+runtime dependencies, and French identifiers/messages.
 
 ## Testing Guidelines
 

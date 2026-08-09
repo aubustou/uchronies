@@ -2,9 +2,7 @@ schema_version: 2
 numero: '1101'
 slug: notre-dame-de-paris-est-entierement-detruite
 titre: Notre-Dame de Paris est entièrement détruite
-resume: Le 15 avril 2019, les tours s’effondrent et l’incendie ravage toute la cathédrale.
-  Sa reconstruction devient un projet national disputé, au cœur des débats sur l’identité,
-  le patrimoine et la place de Paris.
+resume: Le 15 avril 2019, les tours s’effondrent et l’incendie ravage toute la cathédrale. Sa reconstruction devient un projet national disputé, au cœur des débats sur l’identité, le patrimoine et la place de Paris.
 date_divergence: '2019-04-15'
 precision_date: jour
 lieux_divergence:
@@ -21,7 +19,7 @@ publication:
   mise_en_avant: false
 classement:
   classe: XII
-  periode: XII. La France des années 2010
+  periode: La France des années 2010
 relations:
   variantes: []
   scenarios_apparentes: []

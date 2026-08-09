@@ -2,37 +2,30 @@ schema_version: 2
 numero: '509'
 slug: la-commune-gagne-la-bataille-de-la-memoire
 titre: La Commune gagne la bataille de la mémoire
-resume: La défaite militaire a lieu, mais les communards évacuent archives, journaux,
-  photographies et milliers de militants vers Londres, Bruxelles et Genève.
+resume: La défaite militaire a lieu, mais les communards évacuent archives, journaux, photographies et milliers de militants vers Londres, Bruxelles et Genève.
 date_divergence: '1871'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'La défaite militaire demeure, mais les communards parviennent
-  à évacuer leurs archives, leurs journaux, leurs photographies et plusieurs milliers
-  de militants vers Londres, Bruxelles et Genève.
+premisse_complete: 'La défaite militaire demeure, mais les communards parviennent à évacuer leurs archives, leurs journaux, leurs photographies et plusieurs milliers de militants vers Londres, Bruxelles et Genève.
 
 
-  Ils organisent immédiatement une campagne internationale documentant les massacres
-  de la Semaine sanglante. Les exécutions versaillaises provoquent un scandale comparable,
-  dans les opinions européennes, à celui des atrocités coloniales du XXe siècle.
+  Ils organisent immédiatement une campagne internationale documentant les massacres de la Semaine sanglante. Les exécutions versaillaises provoquent un scandale comparable, dans les opinions européennes, à celui des atrocités coloniales du XXe siècle.
 
 
-  La IIIe République naît avec une réputation de régime massacreur. L’amnistie arrive
-  plus tôt, la gauche se réorganise plus vite et le mouvement ouvrier français échappe
-  en partie à la marginalisation.
+  La IIIe République naît avec une réputation de régime massacreur. L’amnistie arrive plus tôt, la gauche se réorganise plus vite et le mouvement ouvrier français échappe en partie à la marginalisation.
 
 
   La Commune perd Paris, mais conquiert durablement le récit républicain.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: V
-  periode: V. La Commune de Paris et ses prolongements
+  periode: La Commune de Paris et ses prolongements
 relations:
   variantes: []
   scenarios_apparentes: []

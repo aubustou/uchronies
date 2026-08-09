@@ -2,9 +2,7 @@ schema_version: 2
 numero: '400'
 slug: lavoisier-prend-le-controle-scientifique-de-la-revolution
 titre: Lavoisier prend le contrôle scientifique de la Révolution
-resume: Le 7 mai 1794, la Convention soustrait Lavoisier à la guillotine pour organiser
-  le bilan des ressources nationales. La France invente un État de la mesure, plus
-  efficace mais aussi plus surveillant.
+resume: Le 7 mai 1794, la Convention soustrait Lavoisier à la guillotine pour organiser le bilan des ressources nationales. La France invente un État de la mesure, plus efficace mais aussi plus surveillant.
 date_divergence: '1794-05-07'
 precision_date: jour
 lieux_divergence:
@@ -14,14 +12,10 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Le 7 mai 1794, à la veille de son exécution, Antoine Lavoisier
-  convainc la Convention de le réquisitionner pour établir le bilan des ressources
-  nécessaires à la défense et à la subsistance de la République.
+premisse_complete: 'Le 7 mai 1794, à la veille de son exécution, Antoine Lavoisier convainc la Convention de le réquisitionner pour établir le bilan des ressources nécessaires à la défense et à la subsistance de la République.
 
 
-  Sous son impulsion, les récoltes, manufactures, armes, maladies et besoins deviennent
-  des tableaux comparables. La France gagne en ravitaillement et en efficacité, mais
-  l''État apprend aussi à classer, surveiller et administrer chaque habitant.'
+  Sous son impulsion, les récoltes, manufactures, armes, maladies et besoins deviennent des tableaux comparables. La France gagne en ravitaillement et en efficacité, mais l''État apprend aussi à classer, surveiller et administrer chaque habitant.'
 publication:
   format: scenario
   statut: publie
@@ -29,7 +23,7 @@ publication:
   mise_en_avant: false
 classement:
   classe: IV
-  periode: IV. Révolution, Empire et XIXe siècle hors Commune
+  periode: Révolution, Empire et XIXe siècle hors Commune
 relations:
   variantes: []
   scenarios_apparentes: []

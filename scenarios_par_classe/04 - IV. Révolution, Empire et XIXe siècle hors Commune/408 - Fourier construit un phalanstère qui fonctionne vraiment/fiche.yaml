@@ -2,29 +2,22 @@ schema_version: 2
 numero: '408'
 slug: fourier-construit-un-phalanstere-qui-fonctionne-vraiment
 titre: Fourier construit un phalanstère qui fonctionne vraiment
-resume: La première communauté devient extraordinairement productive, stable et attirante.
-  Les phalanstères se répandent en France puis en Europe, organisés autour de la combinaison
-  méthodique des passions humaines.
+resume: La première communauté devient extraordinairement productive, stable et attirante. Les phalanstères se répandent en France puis en Europe, organisés autour de la combinaison méthodique des passions humaines.
 date_divergence: '1825'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Sa première communauté devient extraordinairement productive,
-  stable et attirante.
+premisse_complete: 'Sa première communauté devient extraordinairement productive, stable et attirante.
 
 
-  Les phalanstères se répandent en France, puis en Europe. Ils ne sont ni capitalistes
-  ni communistes, mais organisés autour de la combinaison méthodique des passions
-  humaines.
+  Les phalanstères se répandent en France, puis en Europe. Ils ne sont ni capitalistes ni communistes, mais organisés autour de la combinaison méthodique des passions humaines.
 
 
-  La France du XIXe siècle devient un archipel de communautés semi-autonomes. Paris
-  perd progressivement son contrôle sur le territoire.
+  La France du XIXe siècle devient un archipel de communautés semi-autonomes. Paris perd progressivement son contrôle sur le territoire.
 
 
-  En 1870, Bismarck ne fait pas face à une République française, mais à une **Fédération
-  harmonique** dont chaque armée locale obéit à un modèle social différent.
+  En 1870, Bismarck ne fait pas face à une République française, mais à une **Fédération harmonique** dont chaque armée locale obéit à un modèle social différent.
 
 
   ---'
@@ -35,7 +28,7 @@ publication:
   mise_en_avant: false
 classement:
   classe: IV
-  periode: IV. Révolution, Empire et XIXe siècle hors Commune
+  periode: Révolution, Empire et XIXe siècle hors Commune
 relations:
   variantes: []
   scenarios_apparentes: []

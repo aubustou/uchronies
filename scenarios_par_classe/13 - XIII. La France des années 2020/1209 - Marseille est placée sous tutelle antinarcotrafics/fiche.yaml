@@ -2,9 +2,7 @@ schema_version: 2
 numero: '1209'
 slug: marseille-est-placee-sous-tutelle-antinarcotrafics
 titre: Marseille est placée sous tutelle antinarcotrafics
-resume: Une série d’assassinats, de corruptions et d’attentats conduit l’État à suspendre
-  le conseil municipal. Un haut-commissaire contrôle police, port, douanes, urbanisme
-  et marchés publics.
+resume: Une série d’assassinats, de corruptions et d’attentats conduit l’État à suspendre le conseil municipal. Un haut-commissaire contrôle police, port, douanes, urbanisme et marchés publics.
 date_divergence: '2023'
 precision_date: annee
 lieux_divergence:
@@ -14,28 +12,24 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Une série d’assassinats, de corruptions et d’attentats conduit
-  le gouvernement à considérer le narcotrafic comme une menace pour la souveraineté.
+premisse_complete: 'Une série d’assassinats, de corruptions et d’attentats conduit le gouvernement à considérer le narcotrafic comme une menace pour la souveraineté.
 
 
-  Le conseil municipal de Marseille est suspendu. Un haut-commissaire nommé par Paris
-  contrôle police, port, douanes, urbanisme et marchés publics. L’État saisit des
-  immeubles entiers et les transforme en casernes, écoles ou logements administrés.
+  Le conseil municipal de Marseille est suspendu. Un haut-commissaire nommé par Paris contrôle police, port, douanes, urbanisme et marchés publics. L’État saisit des immeubles entiers et les transforme en casernes, écoles ou logements administrés.
 
 
   Mais le dispositif fonctionne assez bien pour être étendu à d’autres villes.
 
 
-  Une nouvelle institution apparaît : la **préfecture de souveraineté**, sorte d’administration
-  coloniale appliquée à certaines portions du territoire métropolitain.'
+  Une nouvelle institution apparaît : la **préfecture de souveraineté**, sorte d’administration coloniale appliquée à certaines portions du territoire métropolitain.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XIII
-  periode: XIII. La France des années 2020
+  periode: La France des années 2020
 relations:
   variantes: []
   scenarios_apparentes: []

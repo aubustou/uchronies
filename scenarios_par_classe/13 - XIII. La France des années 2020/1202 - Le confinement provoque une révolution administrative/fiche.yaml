@@ -2,36 +2,27 @@ schema_version: 2
 numero: '1202'
 slug: le-confinement-provoque-une-revolution-administrative
 titre: Le confinement provoque une révolution administrative
-resume: 'Le télétravail révèle que de nombreuses administrations centrales peuvent
-  fonctionner hors de Paris. Le gouvernement décide de répartir les ministères : Industrie
-  à Saint-Étienne, Agriculture à Clermont-Ferrand, Numérique à Rennes, Outre-mer à
-  Marseille, Transition écologique à Grenoble.'
+resume: 'Le télétravail révèle que de nombreuses administrations centrales peuvent fonctionner hors de Paris. Le gouvernement décide de répartir les ministères : Industrie à Saint-Étienne, Agriculture à Clermont-Ferrand, Numérique à Rennes, Outre-mer à Marseille, Transition écologique à Grenoble.'
 date_divergence: 2020-03
 precision_date: mois
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Le télétravail forcé révèle que des pans entiers de l’administration
-  peuvent fonctionner sans présence physique, tandis que d’autres services s’effondrent.
+premisse_complete: 'Le télétravail forcé révèle que des pans entiers de l’administration peuvent fonctionner sans présence physique, tandis que d’autres services s’effondrent.
 
 
-  Le gouvernement décide de supprimer massivement les administrations centrales parisiennes
-  et répartit les ministères sur le territoire : Industrie à Saint-Étienne, Agriculture
-  à Clermont-Ferrand, Numérique à Rennes, Outre-mer à Marseille, Transition écologique
-  à Grenoble.
+  Le gouvernement décide de supprimer massivement les administrations centrales parisiennes et répartit les ministères sur le territoire : Industrie à Saint-Étienne, Agriculture à Clermont-Ferrand, Numérique à Rennes, Outre-mer à Marseille, Transition écologique à Grenoble.
 
 
-  Paris reste capitale politique, mais cesse d’être la capitale administrative. Des
-  dizaines de milliers de fonctionnaires sont déplacés. La France réalise en trois
-  ans une décentralisation que personne n’avait réussi à imposer depuis 1789.'
+  Paris reste capitale politique, mais cesse d’être la capitale administrative. Des dizaines de milliers de fonctionnaires sont déplacés. La France réalise en trois ans une décentralisation que personne n’avait réussi à imposer depuis 1789.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XIII
-  periode: XIII. La France des années 2020
+  periode: La France des années 2020
 relations:
   variantes: []
   scenarios_apparentes: []

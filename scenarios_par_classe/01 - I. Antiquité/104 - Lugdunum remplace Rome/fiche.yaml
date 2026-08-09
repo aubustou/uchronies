@@ -2,8 +2,7 @@ schema_version: 2
 numero: '104'
 slug: lugdunum-remplace-rome
 titre: Lugdunum remplace Rome
-resume: Après une catastrophe détruisant Rome, les institutions impériales s’installent
-  définitivement à Lugdunum.
+resume: Après une catastrophe détruisant Rome, les institutions impériales s’installent définitivement à Lugdunum.
 date_divergence: '69'
 precision_date: annee
 lieux_divergence:
@@ -13,26 +12,21 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Lors des guerres civiles romaines, Lyon devient le refuge du Sénat
-  et des grandes familles italiennes. Après la destruction de Rome au cours d’une
-  invasion ou d’un incendie majeur, les institutions impériales s’installent définitivement
-  à Lugdunum.
+premisse_complete: 'Lors des guerres civiles romaines, Lyon devient le refuge du Sénat et des grandes familles italiennes. Après la destruction de Rome au cours d’une invasion ou d’un incendie majeur, les institutions impériales s’installent définitivement à Lugdunum.
 
 
-  Le centre politique de l’Empire se déplace vers la vallée du Rhône. La Gaule est
-  couverte de palais, d’arsenaux, de routes et d’aqueducs. L’Italie devient une périphérie
-  prestigieuse mais secondaire.
+  Le centre politique de l’Empire se déplace vers la vallée du Rhône. La Gaule est couverte de palais, d’arsenaux, de routes et d’aqueducs. L’Italie devient une périphérie prestigieuse mais secondaire.
 
 
   La Méditerranée occidentale s’organise autour d’un axe Lyon–Arles–Carthage.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: I
-  periode: I. Antiquité
+  periode: Antiquité
 relations:
   variantes: []
   scenarios_apparentes: []

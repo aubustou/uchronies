@@ -2,18 +2,13 @@ schema_version: 2
 numero: '706'
 slug: jean-moulin-devient-un-luthen-rael-francais
 titre: Jean Moulin devient un Luthen Rael français
-resume: Jean Moulin n’est plus seulement l’unificateur de la Résistance. Il devient
-  l’architecte froid d’une machine clandestine, prêt à sacrifier sa réputation, ses
-  amis et son humanité pour vaincre.
+resume: Jean Moulin n’est plus seulement l’unificateur de la Résistance. Il devient l’architecte froid d’une machine clandestine, prêt à sacrifier sa réputation, ses amis et son humanité pour vaincre.
 date_divergence: '1943'
 precision_date: annee
 source_idee:
   type: originale
   auteur: Star Wars Andor
-premisse_complete: 'Pas simplement un résistant plus dur : un architecte froid de
-  la Résistance, prêt à sacrifier sa réputation, ses amis et son humanité pour construire
-  une machine clandestine capable de vaincre. Avec monologue existentiel adressé à
-  Henri Frenay.'
+premisse_complete: 'Pas simplement un résistant plus dur : un architecte froid de la Résistance, prêt à sacrifier sa réputation, ses amis et son humanité pour construire une machine clandestine capable de vaincre. Avec monologue existentiel adressé à Henri Frenay.'
 publication:
   format: scenario
   statut: publie
@@ -21,7 +16,7 @@ publication:
   mise_en_avant: false
 classement:
   classe: VII
-  periode: VII. Entre-deux-guerres et Seconde Guerre mondiale
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -2,8 +2,7 @@ schema_version: 2
 numero: '118'
 slug: pierre-ne-renie-pas-jesus
 titre: Pierre ne renie pas Jésus
-resume: 'Lors de l''arrestation de Jésus, Pierre refuse de le renier et est arrêté
-  avec lui : le christianisme naissant perd son principal organisateur dès la Passion.'
+resume: 'Lors de l''arrestation de Jésus, Pierre refuse de le renier et est arrêté avec lui : le christianisme naissant perd son principal organisateur dès la Passion.'
 date_divergence: '0030'
 precision_date: annee
 lieux_divergence:
@@ -13,36 +12,21 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Dans la nuit qui suit l''arrestation de Jésus, Pierre ne se mêle
-  pas à la foule de la cour du grand prêtre en prétendant ne pas connaître son maître.
-  Reconnu comme Galiléen et disciple, il assume publiquement son lien avec Jésus.
-  Les gardes l''arrêtent aussitôt, soucieux d''empêcher que les compagnons du prédicateur
-  ne transforment son procès en agitation populaire.
+premisse_complete: 'Dans la nuit qui suit l''arrestation de Jésus, Pierre ne se mêle pas à la foule de la cour du grand prêtre en prétendant ne pas connaître son maître. Reconnu comme Galiléen et disciple, il assume publiquement son lien avec Jésus. Les gardes l''arrêtent aussitôt, soucieux d''empêcher que les compagnons du prédicateur ne transforment son procès en agitation populaire.
 
 
-  Pierre n''est pas nécessairement condamné avec Jésus : les autorités juives et romaines
-  peuvent le garder comme témoin, otage ou suspect d''appartenance à un mouvement
-  messianique. Mais il disparaît de Jérusalem au moment même où, dans notre histoire,
-  il devient le point de ralliement des disciples après la crucifixion. Les premières
-  apparitions, la prédication de la résurrection et la constitution de la communauté
-  de Jérusalem doivent alors être portées par Marie Madeleine, Jacques ou Jean, sans
-  l''autorité immédiate de celui que la tradition appellera le premier des apôtres.
+  Pierre n''est pas nécessairement condamné avec Jésus : les autorités juives et romaines peuvent le garder comme témoin, otage ou suspect d''appartenance à un mouvement messianique. Mais il disparaît de Jérusalem au moment même où, dans notre histoire, il devient le point de ralliement des disciples après la crucifixion. Les premières apparitions, la prédication de la résurrection et la constitution de la communauté de Jérusalem doivent alors être portées par Marie Madeleine, Jacques ou Jean, sans l''autorité immédiate de celui que la tradition appellera le premier des apôtres.
 
 
-  La divergence ne change pas seulement le destin personnel de Pierre. Elle modifie
-  la mémoire fondatrice de l''Église : le récit exemplaire du reniement, du pardon
-  et de la mission confiée au disciple repentant n''existe plus sous la même forme.
-  Une Église privée, ou durablement éloignée, de son chef pétrinien peut s''organiser
-  autour de plusieurs autorités concurrentes. Sa relation à Rome, et donc la prétention
-  ultérieure des évêques de Rome à succéder à Pierre, devient beaucoup moins évidente.'
+  La divergence ne change pas seulement le destin personnel de Pierre. Elle modifie la mémoire fondatrice de l''Église : le récit exemplaire du reniement, du pardon et de la mission confiée au disciple repentant n''existe plus sous la même forme. Une Église privée, ou durablement éloignée, de son chef pétrinien peut s''organiser autour de plusieurs autorités concurrentes. Sa relation à Rome, et donc la prétention ultérieure des évêques de Rome à succéder à Pierre, devient beaucoup moins évidente.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: I
-  periode: I. Antiquité
+  periode: Antiquité
 relations:
   variantes: []
   scenarios_apparentes: []

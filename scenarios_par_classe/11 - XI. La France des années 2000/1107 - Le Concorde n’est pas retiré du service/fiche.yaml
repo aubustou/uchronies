@@ -2,30 +2,24 @@ schema_version: 2
 numero: '1107'
 slug: le-concorde-nest-pas-retire-du-service
 titre: Le Concorde n’est pas retiré du service
-resume: Après l’accident de Gonesse, l’État, Airbus et Air France modernisent le Concorde
-  plutôt que de l’abandonner, maintenant la France dans la course au transport supersonique
-  civil.
+resume: Après l’accident de Gonesse, l’État, Airbus et Air France modernisent le Concorde plutôt que de l’abandonner, maintenant la France dans la course au transport supersonique civil.
 date_divergence: '2000-07-25'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Après l’accident de Gonesse, Airbus, Air France et l’État lancent
-  un programme de modernisation plutôt que d’abandonner l’appareil. Une nouvelle version
-  plus sûre, moins bruyante et partiellement financée par des capitaux du Golfe entre
-  en service vers 2008.
+premisse_complete: 'Après l’accident de Gonesse, Airbus, Air France et l’État lancent un programme de modernisation plutôt que d’abandonner l’appareil. Une nouvelle version plus sûre, moins bruyante et partiellement financée par des capitaux du Golfe entre en service vers 2008.
 
 
-  La France conserve une industrie du transport supersonique civil et se lance dans
-  une compétition technologique avec les États-Unis, la Russie et la Chine.'
+  La France conserve une industrie du transport supersonique civil et se lance dans une compétition technologique avec les États-Unis, la Russie et la Chine.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XI
-  periode: XI. La France des années 2000
+  periode: La France des années 2000
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -2,42 +2,30 @@ schema_version: 2
 numero: '1315'
 slug: la-dissolution-detruit-la-ve-republique
 titre: La dissolution détruit la Ve République
-resume: La crise parlementaire ouverte en 2024 se prolonge jusqu’à rendre le régime
-  ingouvernable. La nouvelle Constitution naît non d’une révolution ou d’une guerre,
-  mais de l’impossibilité répétée de former une majorité et de voter un budget.
+resume: La crise parlementaire ouverte en 2024 se prolonge jusqu’à rendre le régime ingouvernable. La nouvelle Constitution naît non d’une révolution ou d’une guerre, mais de l’impossibilité répétée de former une majorité et de voter un budget.
 date_divergence: '2024'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Les élections produisent une Assemblée durablement divisée en
-  trois blocs incapables de former une majorité stable. La dissolution avait effectivement
-  été décidée le 9 juin 2024, et le scrutin a abouti à une nouvelle Assemblée sans
-  majorité absolue. ([vie-publique.fr](https://www.vie-publique.fr/en-bref/294576-elections-legislatives-2024-les-dates-cles?utm_source=chatgpt.com))
+premisse_complete: 'Les élections produisent une Assemblée durablement divisée en trois blocs incapables de former une majorité stable. La dissolution avait effectivement été décidée le 9 juin 2024, et le scrutin a abouti à une nouvelle Assemblée sans majorité absolue. ([vie-publique.fr](https://www.vie-publique.fr/en-bref/294576-elections-legislatives-2024-les-dates-cles?utm_source=chatgpt.com))
 
 
-  Dans l’uchronie, aucun gouvernement ne survit plus de quelques semaines. Les budgets
-  sont rejetés, les motions de censure se succèdent et le président multiplie les
-  gouvernements techniques.
+  Dans l’uchronie, aucun gouvernement ne survit plus de quelques semaines. Les budgets sont rejetés, les motions de censure se succèdent et le président multiplie les gouvernements techniques.
 
 
-  Le Conseil constitutionnel finit par invalider l’utilisation répétée de certains
-  mécanismes d’exception. L’État se retrouve sans majorité, sans budget voté et sans
-  possibilité immédiate de nouvelle dissolution.
+  Le Conseil constitutionnel finit par invalider l’utilisation répétée de certains mécanismes d’exception. L’État se retrouve sans majorité, sans budget voté et sans possibilité immédiate de nouvelle dissolution.
 
 
-  Une convention constitutionnelle est convoquée. Elle doit choisir entre régime présidentiel
-  véritable, parlementarisme proportionnel ou démocratie référendaire. La Ve République
-  ne tombe pas sous les chars, mais sous l’effet d’un **tableau Excel impossible à
-  équilibrer**.'
+  Une convention constitutionnelle est convoquée. Elle doit choisir entre régime présidentiel véritable, parlementarisme proportionnel ou démocratie référendaire. La Ve République ne tombe pas sous les chars, mais sous l’effet d’un **tableau Excel impossible à équilibrer**.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XIV
-  periode: XIV. Scénarios composites et croisements proposés
+  periode: Scénarios composites et croisements proposés
 relations:
   variantes: []
   scenarios_apparentes: []

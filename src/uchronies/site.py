@@ -1,8 +1,5 @@
 #!/usr/bin/env python3
-"""Génère un site statique à partir des fiches et des scénarios d'uchronies.
-
-Le site n'a aucune dépendance externe : il suffit d'avoir Python 3.
-"""
+"""Génère un site statique à partir des fiches et des scénarios d'uchronies."""
 
 from __future__ import annotations
 
@@ -47,6 +44,7 @@ class LieuDivergence:
 class Uchronie:
     identifiant: str
     slug: str
+    slug_editorial: str
     titre: str
     classe: str
     dossier: Path
@@ -215,6 +213,7 @@ def charge_uchronies(source: Path = SOURCE_DIR) -> list[Uchronie]:
             Uchronie(
                 identifiant=identifiant,
                 slug=f"{classe_id}-{identifiant}",
+                slug_editorial=valeur_texte(metadata, "slug", fiche_path),
                 titre=titre,
                 classe=classe,
                 dossier=fiche_path.parent,
@@ -567,7 +566,7 @@ def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -
             if mode == "atelier"
             else ""
         )
-        fiche = f"""<article class=\"fiche\"><p class=\"numero\">Scénario {uchronie.identifiant} · {html.escape(uchronie.classe)}</p>
+        fiche = f"""<article class=\"fiche\" data-slug-editorial=\"{html.escape(uchronie.slug_editorial, quote=True)}\"><p class=\"numero\">Scénario {uchronie.identifiant} · {html.escape(uchronie.classe)}</p>
 <h1>{html.escape(uchronie.titre)}</h1>{jaquette_html}<p class=\"resume\">{html.escape(uchronie.resume)}</p><p class=\"date-divergence\">Point de divergence : {html.escape(uchronie.date_divergence)}</p>{lieux_html}
 <section class=\"premisse\"><h2>Prémisse complète</h2>{premisse_html}</section>
 <p class=\"etat\">{etat}</p>{outils_atelier}<section class=\"scenario\"><h2>Scénario</h2>{scenario_html}</section>{sources_html}</article>"""
@@ -599,7 +598,7 @@ def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -
                 if uchronie.jaquette
                 else ""
             )
-            cartes.append(f"""<a class=\"carte\" href=\"scenarios/{uchronie.slug}.html\" data-disponible=\"{str(bool(uchronie.scenarios)).lower()}\" data-annee-divergence=\"{uchronie.annee_divergence}\"><span class=\"numero\">{uchronie.identifiant}</span>
+            cartes.append(f"""<a class=\"carte\" href=\"scenarios/{uchronie.slug}.html\" data-slug-editorial=\"{html.escape(uchronie.slug_editorial, quote=True)}\" data-disponible=\"{str(bool(uchronie.scenarios)).lower()}\" data-annee-divergence=\"{uchronie.annee_divergence}\"><span class=\"numero\">{uchronie.identifiant}</span>
 {jaquette_html}<h3>{html.escape(uchronie.titre)}</h3><p>{html.escape(uchronie.resume)}</p><span class=\"point-divergence\">Divergence : {html.escape(uchronie.date_divergence)}</span><span class=\"etat\">{etat}</span></a>""")
         contenu = (
             "".join(cartes) or '<p class="classe-vide">Aucune uchronie n’est encore classée dans cette catégorie.</p>'

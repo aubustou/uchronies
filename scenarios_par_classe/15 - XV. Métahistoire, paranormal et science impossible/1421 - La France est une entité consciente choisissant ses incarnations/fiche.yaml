@@ -2,23 +2,16 @@ schema_version: 2
 numero: '1421'
 slug: la-france-est-une-entite-consciente-choisissant-ses-incarnations
 titre: La France est une entité consciente choisissant ses incarnations
-resume: Jeanne d’Arc, Richelieu, Robespierre, Napoléon, Hugo, Clemenceau, de Gaulle
-  et Jean Moulin ne sont pas des accidents séparés. Ils sont les incarnations successives,
-  parfois incompatibles, d’une même volonté nationale.
+resume: Jeanne d’Arc, Richelieu, Robespierre, Napoléon, Hugo, Clemenceau, de Gaulle et Jean Moulin ne sont pas des accidents séparés. Ils sont les incarnations successives, parfois incompatibles, d’une même volonté nationale.
 date_divergence: '-0052'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: '> **La France n’est pas seulement un pays, mais une entité consciente
-  qui choisit périodiquement un individu pour agir à travers lui.**
+premisse_complete: '> **La France n’est pas seulement un pays, mais une entité consciente qui choisit périodiquement un individu pour agir à travers lui.**
 
 
-  Jeanne d’Arc, Richelieu, Robespierre, Napoléon, Hugo, Clemenceau, de Gaulle et Jean
-  Moulin ne seraient pas des accidents séparés. Ils seraient les incarnations successives
-  — parfois incompatibles — d’une même volonté nationale, qui ne sait pas elle-même
-  si elle veut être un royaume, une république, un empire, une Église ou une idée
-  universelle.'
+  Jeanne d’Arc, Richelieu, Robespierre, Napoléon, Hugo, Clemenceau, de Gaulle et Jean Moulin ne seraient pas des accidents séparés. Ils seraient les incarnations successives — parfois incompatibles — d’une même volonté nationale, qui ne sait pas elle-même si elle veut être un royaume, une république, un empire, une Église ou une idée universelle.'
 publication:
   format: scenario
   statut: publie
@@ -26,7 +19,7 @@ publication:
   mise_en_avant: false
 classement:
   classe: XV
-  periode: XV. Métahistoire, paranormal et science impossible
+  periode: Métahistoire, paranormal et science impossible
 editorial:
   motifs:
   - incarnation-nationale

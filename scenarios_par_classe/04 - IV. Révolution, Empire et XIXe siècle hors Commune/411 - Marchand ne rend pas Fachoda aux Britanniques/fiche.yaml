@@ -2,8 +2,7 @@ schema_version: 2
 numero: '411'
 slug: marchand-ne-rend-pas-fachoda-aux-britanniques
 titre: Marchand ne rend pas Fachoda aux Britanniques
-resume: En 1898, agissant sur ordre de la IIIe République, Jean-Baptiste Marchand
-  refuse d’évacuer Fachoda malgré l’ultimatum britannique.
+resume: En 1898, agissant sur ordre de la IIIe République, Jean-Baptiste Marchand refuse d’évacuer Fachoda malgré l’ultimatum britannique.
 date_divergence: '1898'
 precision_date: annee
 lieux_divergence:
@@ -13,24 +12,18 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'En septembre 1898, la mission Marchand tient Fachoda face aux
-  troupes de Lord Kitchener. À Paris, le gouvernement de la IIIe République refuse
-  le compromis historique : il ordonne à Jean-Baptiste Marchand de conserver le poste
-  français sur le Haut-Nil.
+premisse_complete: 'En septembre 1898, la mission Marchand tient Fachoda face aux troupes de Lord Kitchener. À Paris, le gouvernement de la IIIe République refuse le compromis historique : il ordonne à Jean-Baptiste Marchand de conserver le poste français sur le Haut-Nil.
 
 
-  La crise de Fachoda cesse d’être une humiliation diplomatique et devient un affrontement
-  colonial ouvert entre la France et le Royaume-Uni. Les deux puissances doivent choisir
-  entre la guerre, une médiation internationale ou une coûteuse partition de la vallée
-  du Nil.'
+  La crise de Fachoda cesse d’être une humiliation diplomatique et devient un affrontement colonial ouvert entre la France et le Royaume-Uni. Les deux puissances doivent choisir entre la guerre, une médiation internationale ou une coûteuse partition de la vallée du Nil.'
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: IV
-  periode: IV. Révolution, Empire et XIXe siècle hors Commune
+  periode: Révolution, Empire et XIXe siècle hors Commune
 relations:
   variantes: []
   scenarios_apparentes: []

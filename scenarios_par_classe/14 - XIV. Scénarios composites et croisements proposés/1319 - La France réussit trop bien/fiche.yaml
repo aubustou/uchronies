@@ -2,10 +2,7 @@ schema_version: 2
 numero: '1319'
 slug: la-france-reussit-trop-bien
 titre: La France réussit trop bien
-resume: 'Fil rouge général de nombreux scénarios : la France découvre plus tôt une
-  forme de puissance anormale — scientifique, clandestine, linguistique, institutionnelle,
-  nucléaire ou numérique — puis doit vivre avec les conséquences monstrueuses de sa
-  réussite.'
+resume: 'Fil rouge général de nombreux scénarios : la France découvre plus tôt une forme de puissance anormale — scientifique, clandestine, linguistique, institutionnelle, nucléaire ou numérique — puis doit vivre avec les conséquences monstrueuses de sa réussite.'
 date_divergence: '1938'
 precision_date: annee
 source_idee:
@@ -18,7 +15,7 @@ publication:
   mise_en_avant: false
 classement:
   classe: XIV
-  periode: XIV. Scénarios composites et croisements proposés
+  periode: Scénarios composites et croisements proposés
 relations:
   variantes: []
   scenarios_apparentes: []

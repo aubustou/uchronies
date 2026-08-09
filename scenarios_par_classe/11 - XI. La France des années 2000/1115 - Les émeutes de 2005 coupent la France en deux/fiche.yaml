@@ -2,27 +2,21 @@ schema_version: 2
 numero: '1115'
 slug: les-emeutes-de-2005-coupent-la-france-en-deux
 titre: Les émeutes de 2005 coupent la France en deux
-resume: Les émeutes de 2005 dégénèrent en guerre civile fragmentée, avec des milices,
-  des barrages et des territoires perdus par l’État.
+resume: Les émeutes de 2005 dégénèrent en guerre civile fragmentée, avec des milices, des barrages et des territoires perdus par l’État.
 date_divergence: '2005-10-27'
 precision_date: jour
 source_idee:
   type: originale
   auteur: ChatGPT
-premisse_complete: Les violences ne s’arrêtent pas aux banlieues. Des groupes armés
-  attaquent des commissariats, tandis que des milices identitaires organisent des
-  expéditions punitives. L’armée sécurise les transports et les dépôts de carburant
-  ; certaines municipalités refusent d’obéir aux préfets. En quelques semaines, la
-  France découvre une guerre civile sans fronts, faite de barrages, de représailles
-  et de territoires où l’État ne rentre plus.
+premisse_complete: Les violences ne s’arrêtent pas aux banlieues. Des groupes armés attaquent des commissariats, tandis que des milices identitaires organisent des expéditions punitives. L’armée sécurise les transports et les dépôts de carburant ; certaines municipalités refusent d’obéir aux préfets. En quelques semaines, la France découvre une guerre civile sans fronts, faite de barrages, de représailles et de territoires où l’État ne rentre plus.
 publication:
   format: premisse
-  statut: publie
+  statut: a_developper
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XI
-  periode: XI. La France des années 2000
+  periode: La France des années 2000
 relations:
   variantes: []
   scenarios_apparentes: []
