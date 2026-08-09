@@ -4,6 +4,8 @@ stages:
 
 default:
   image: python:3.13-alpine
+  tags:
+    - docker
   before_script:
     - python -m pip install --disable-pip-version-check -e ".[dev]"
 
