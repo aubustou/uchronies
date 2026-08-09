@@ -315,22 +315,42 @@ def charge_classes(source: Path = SOURCE_DIR) -> list[str]:
     ]
 
 
+def charge_collections(dossier: Path) -> dict[str, dict[str, object]]:
+    """Charge et vérifie les collections éditoriales du corpus."""
+    if not dossier.is_dir():
+        raise FileNotFoundError(f"Dossier de collections introuvable : {dossier}")
+    resultat: dict[str, dict[str, object]] = {}
+    erreurs: list[str] = []
+    validateur = jsonschema.Draft202012Validator(charge_schema(dossier, "collection.schema.json"))
+    for chemin in sorted(dossier.glob("*.yaml")):
+        contenu = yaml.safe_load(chemin.read_text(encoding="utf-8"))
+        erreurs_schema = list(validateur.iter_errors(contenu))
+        if erreurs_schema:
+            erreurs.extend(f"{chemin}: {message_erreur_schema(erreur)}" for erreur in erreurs_schema)
+            continue
+        if not isinstance(contenu, dict):
+            erreurs.append(f"{chemin}: racine: mapping YAML requis.")
+            continue
+        identifiant = contenu["id"]
+        if identifiant in resultat:
+            erreurs.append(f"Collection dupliquée : {identifiant}.")
+            continue
+        positions = [membre["position"] for membre in contenu["membres"]]
+        scenarios = [membre["scenario"] for membre in contenu["membres"]]
+        if len(positions) != len(set(positions)) or len(scenarios) != len(set(scenarios)):
+            erreurs.append(f"{chemin}: positions et scénarios membres doivent être uniques.")
+        resultat[identifiant] = contenu
+    if erreurs:
+        raise ValueError("\n".join(erreurs))
+    return resultat
+
+
 def charge_collections_editoriales(source: Path) -> list[dict[str, object]]:
-    """Charge et valide les collections déclarées à côté du corpus pour les publier."""
+    """Charge les collections déclarées à côté du corpus pour les publier."""
     dossier = source.parent / "collections"
     if not dossier.is_dir():
         return []
-    collections = []
-    validateur = jsonschema.Draft202012Validator(charge_schema(source, "collection.schema.json"))
-    for chemin in sorted(dossier.glob("*.yaml")):
-        contenu = yaml.safe_load(chemin.read_text(encoding="utf-8"))
-        erreurs = list(validateur.iter_errors(contenu))
-        if erreurs:
-            raise ValueError(f"{chemin}:\n" + "\n".join(message_erreur_schema(erreur) for erreur in erreurs))
-        if not isinstance(contenu, dict):
-            raise ValueError(f"{chemin}: racine: mapping YAML requis.")
-        collections.append(contenu)
-    return collections
+    return list(charge_collections(dossier).values())
 
 
 def markdown_en_ligne_vers_html(texte: str) -> str:

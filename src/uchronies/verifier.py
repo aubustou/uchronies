@@ -6,54 +6,25 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
-import jsonschema
-import yaml
-
 from .site import (
     SOURCE_DIR,
-    charge_schema,
+    charge_collections,
     lit_fiche,
-    message_erreur_schema,
     trouve_scenarios,
     verifie_dossiers_sans_fiche,
     verifie_fiche,
 )
 
 
-def charge_collections(dossier: Path) -> dict[str, dict[str, object]]:
-    """Charge et vérifie les collections éditoriales du corpus."""
-    if not dossier.is_dir():
-        raise FileNotFoundError(f"Dossier de collections introuvable : {dossier}")
-    resultat: dict[str, dict[str, object]] = {}
-    erreurs: list[str] = []
-    validateur = jsonschema.Draft202012Validator(charge_schema(dossier, "collection.schema.json"))
-    for chemin in sorted(dossier.glob("*.yaml")):
-        contenu = yaml.safe_load(chemin.read_text(encoding="utf-8"))
-        erreurs_schema = list(validateur.iter_errors(contenu))
-        if erreurs_schema:
-            erreurs.extend(f"{chemin}: {message_erreur_schema(erreur)}" for erreur in erreurs_schema)
-            continue
-        if not isinstance(contenu, dict):
-            erreurs.append(f"{chemin}: racine: mapping YAML requis.")
-            continue
-        identifiant = contenu["id"]
-        if identifiant in resultat:
-            erreurs.append(f"Collection dupliquée : {identifiant}.")
-            continue
-        positions = [membre["position"] for membre in contenu["membres"]]
-        scenarios = [membre["scenario"] for membre in contenu["membres"]]
-        if len(positions) != len(set(positions)) or len(scenarios) != len(set(scenarios)):
-            erreurs.append(f"{chemin}: positions et scénarios membres doivent être uniques.")
-        resultat[identifiant] = contenu
-    if erreurs:
-        raise ValueError("\n".join(erreurs))
-    return resultat
-
-
-def verifie_relations(fiches: list[tuple[Path, dict[str, object]]], collections: dict[str, dict[str, object]]) -> None:
+def verifie_relations(
+    fiches: list[tuple[Path, dict[str, object]]],
+    collections: dict[str, dict[str, object]],
+    slugs_invalides: set[str] | None = None,
+) -> None:
     """Refuse les slugs dupliqués et les liens éditoriaux qui ne ciblent rien."""
     par_slug: dict[str, tuple[Path, dict[str, object]]] = {}
     erreurs: list[str] = []
+    slugs_invalides = slugs_invalides or set()
     for fiche, metadata in fiches:
         slug = str(metadata["slug"])
         if slug in par_slug:
@@ -68,7 +39,8 @@ def verifie_relations(fiches: list[tuple[Path, dict[str, object]]], collections:
         for champ in ("variantes", "scenarios_apparentes"):
             for cible in relations[champ]:
                 if cible not in par_slug:
-                    erreurs.append(f"{fiche}: relations.{champ} cible un slug inconnu : {cible}.")
+                    if cible not in slugs_invalides:
+                        erreurs.append(f"{fiche}: relations.{champ} cible un slug inconnu : {cible}.")
                     continue
                 if cible == metadata["slug"]:
                     erreurs.append(f"{fiche}: relations.{champ} ne peut pas s'auto-référencer.")
@@ -80,7 +52,8 @@ def verifie_relations(fiches: list[tuple[Path, dict[str, object]]], collections:
     for collection_id, collection in collections.items():
         for membre in collection["membres"]:
             if not isinstance(membre, dict) or membre.get("scenario") not in par_slug:
-                erreurs.append(f"Collection {collection_id}: membre de collection invalide.")
+                if not isinstance(membre, dict) or membre.get("scenario") not in slugs_invalides:
+                    erreurs.append(f"Collection {collection_id}: membre de collection invalide.")
                 continue
             relations = par_slug[membre["scenario"]][1]["relations"]
             if collection_id not in relations["collections"]:
@@ -102,11 +75,15 @@ def main() -> None:
     metadonnees = [(fiche, lit_fiche(fiche.parent)) for fiche in fiches]
     erreurs: list[str] = []
     fiches_valides: list[tuple[Path, dict[str, object]]] = []
+    slugs_invalides: set[str] = set()
     for fiche, metadata in metadonnees:
         try:
             verifie_fiche(metadata, fiche)
         except ValueError as erreur:
             erreurs.append(str(erreur))
+            slug = metadata.get("slug")
+            if isinstance(slug, str):
+                slugs_invalides.add(slug)
         else:
             fiches_valides.append((fiche, metadata))
     collections = (args.collections or source.parent / "collections").resolve()
@@ -118,7 +95,7 @@ def main() -> None:
         collections_chargees = None
     if collections_chargees is not None:
         try:
-            verifie_relations(fiches_valides, collections_chargees)
+            verifie_relations(fiches_valides, collections_chargees, slugs_invalides)
         except ValueError as erreur:
             erreurs.append(str(erreur))
     if erreurs:

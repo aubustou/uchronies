@@ -24,6 +24,8 @@ from uchronies.site import (
 )
 from uchronies.verifier import charge_collections, verifie_relations
 
+RACINE_DEPOT = Path(__file__).resolve().parents[1]
+
 
 class TestFiltrageFrise(unittest.TestCase):
     def setUp(self) -> None:
@@ -106,26 +108,8 @@ class TestFiltrageFrise(unittest.TestCase):
     def genere(self, sortie: Path, mode: str = "publication") -> None:
         genere(sortie, mode, self.source)
 
-    def test_les_liens_locaux_des_pages_generees_existent(self) -> None:
-        """Accueil et fiche ne doivent pas référencer une ressource locale absente."""
-        with tempfile.TemporaryDirectory() as dossier_temporaire:
-            sortie = Path(dossier_temporaire)
-            self.genere(sortie)
-            pages = [sortie / "index.html", sortie / "scenarios" / "01-100.html"]
-            liens = []
-            for page in pages:
-                contenu = page.read_text(encoding="utf-8")
-                for cible in re.findall(r'(?:href|src)="([^"]+)"', contenu):
-                    if cible.startswith(("http://", "https://", "#")):
-                        continue
-                    liens.append((page, cible.split("?", 1)[0]))
-
-            manquants = [f"{page}: {cible}" for page, cible in liens if not (page.parent / cible).is_file()]
-
-        self.assertEqual(manquants, [])
-
-    def test_les_collections_sont_publiees_et_relient_leurs_membres(self) -> None:
-        """Les slugs éditoriaux produisent des liens publics utilisables."""
+    def cree_collection_de_test(self) -> None:
+        """Ajoute une collection valide au corpus de test."""
         collections = self.racine / "collections"
         collections.mkdir()
         (collections / "duo.yaml").write_text(
@@ -146,6 +130,29 @@ membres:
 """,
             encoding="utf-8",
         )
+
+    def test_les_liens_locaux_des_pages_generees_existent(self) -> None:
+        """Chaque page publique doit référencer uniquement des ressources locales présentes."""
+        self.cree_collection_de_test()
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            pages = sorted(sortie.rglob("*.html"))
+            liens = []
+            for page in pages:
+                contenu = page.read_text(encoding="utf-8")
+                for cible in re.findall(r'(?:href|src)="([^"]+)"', contenu):
+                    if cible.startswith(("http://", "https://", "#")):
+                        continue
+                    liens.append((page, cible.split("?", 1)[0]))
+
+            manquants = [f"{page}: {cible}" for page, cible in liens if not (page.parent / cible).is_file()]
+
+        self.assertEqual(manquants, [])
+
+    def test_les_collections_sont_publiees_et_relient_leurs_membres(self) -> None:
+        """Les slugs éditoriaux produisent des liens publics utilisables."""
+        self.cree_collection_de_test()
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
@@ -433,6 +440,7 @@ membres:
 
             with self.assertRaisesRegex(ValueError, "slug inconnu"):
                 verifie_relations([(fiche_alpha, metadata("alpha", ["inconnu"]))], {})
+            self.assertIsNone(verifie_relations([(fiche_alpha, metadata("alpha", ["beta"]))], {}, {"beta"}))
             with self.assertRaisesRegex(ValueError, "auto-référencer"):
                 verifie_relations([(fiche_alpha, metadata("alpha", ["alpha"]))], {})
             with self.assertRaisesRegex(ValueError, "réciproque"):
@@ -498,7 +506,7 @@ membres:
     def test_les_schemas_embarques_restent_identiques_aux_contrats_du_corpus(self) -> None:
         """Une roue installée embarque les mêmes contrats que le dépôt."""
         for nom in ("fiche.schema.json", "collection.schema.json"):
-            contrat = (Path.cwd() / "schemas" / nom).read_text(encoding="utf-8")
+            contrat = (RACINE_DEPOT / "schemas" / nom).read_text(encoding="utf-8")
             embarque = resources.files("uchronies").joinpath("schemas", nom).read_text(encoding="utf-8")
             self.assertEqual(embarque, contrat)
 
