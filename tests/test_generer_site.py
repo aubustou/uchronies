@@ -6,8 +6,11 @@ import json
 import re
 import tempfile
 import unittest
+from importlib import resources
 from pathlib import Path
 
+from uchronies.migrer import ecrit_fiche as ecrit_fiche_migree
+from uchronies.migrer import migre_fiche
 from uchronies.renumerer import renomme_classe
 from uchronies.site import (
     charge_uchronies,
@@ -120,6 +123,39 @@ class TestFiltrageFrise(unittest.TestCase):
 
         self.assertEqual(manquants, [])
 
+    def test_les_collections_sont_publiees_et_relient_leurs_membres(self) -> None:
+        """Les slugs éditoriaux produisent des liens publics utilisables."""
+        collections = self.racine / "collections"
+        collections.mkdir()
+        (collections / "duo.yaml").write_text(
+            """id: duo-test
+type: diptyque
+titre: Duo de test
+resume: Deux divergences en regard.
+question_centrale: Quel écart les sépare ?
+presentation: miroir
+niveau_editorial: canon
+membres:
+  - scenario: premisse-de-test
+    position: 1
+    role: Première réponse
+  - scenario: scenario-developpe
+    position: 2
+    role: Seconde réponse
+""",
+            encoding="utf-8",
+        )
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            collection = (sortie / "collections" / "duo-test.html").read_text(encoding="utf-8")
+
+        self.assertIn('href="collections/duo-test.html"', accueil)
+        self.assertIn('href="../collections/duo-test.html"', fiche)
+        self.assertIn('href="../scenarios/01-100.html"', collection)
+
     def test_la_publication_masque_les_outils_et_l_atelier_les_conserve(self) -> None:
         """Les outils de production ne sont jamais chargés dans le site public."""
         with tempfile.TemporaryDirectory() as dossier_temporaire:
@@ -197,11 +233,13 @@ class TestFiltrageFrise(unittest.TestCase):
             self.assertTrue(dossier.is_dir())
             self.assertEqual(renomme_classe(classe, appliquer=True), 1)
             metadata = lit_fiche(classe / "1100 - Fiche de test")
+            contenu = (classe / "1100 - Fiche de test" / "fiche.yaml").read_bytes()
 
         self.assertEqual(metadata["numero"], "1100")
         self.assertEqual(metadata["source_idee"]["auteur"], "source")
         self.assertEqual(metadata["premisse_complete"], "Prémisse")
         self.assertEqual(metadata["lieux_divergence"][0]["nom"], "Paris")
+        self.assertNotIn(b"\r\n", contenu)
 
     def test_les_cartes_masquees_restent_invisibles(self) -> None:
         """Le style des cartes ne doit pas annuler leur attribut HTML hidden."""
@@ -304,12 +342,14 @@ class TestFiltrageFrise(unittest.TestCase):
             "precision_date": "annee",
             "source_idee": {"type": "originale", "auteur": "moi"},
             "publication": {"format": "premisse", "statut": "publie", "niveau_editorial": "atelier"},
-            "classement": {"classe": "I"},
+            "classement": {"classe": "I", "echelle": "interplanetaire"},
             "relations": {"variantes": [], "scenarios_apparentes": [], "collections": []},
             "champ_inconnu": "interdit",
         }
-        with self.assertRaisesRegex(ValueError, "Additional properties are not allowed"):
+        with self.assertRaises(ValueError) as contexte:
             verifie_fiche(metadata, Path("fiche.yaml"))
+        self.assertIn("champ non autorisé : champ_inconnu", str(contexte.exception))
+        self.assertIn("classement.echelle: valeur non autorisée", str(contexte.exception))
 
     def test_la_validation_rejette_un_vocabulaire_editorial_inconnu(self) -> None:
         """Les catégories de filtre restent limitées au vocabulaire documenté."""
@@ -328,6 +368,25 @@ class TestFiltrageFrise(unittest.TestCase):
         }
 
         with self.assertRaisesRegex(ValueError, "classement.echelle"):
+            verifie_fiche(metadata, Path("fiche.yaml"))
+
+    def test_la_validation_rejette_un_support_d_inspiration_inconnu(self) -> None:
+        """Le type de média d'une inspiration reste dans le vocabulaire documenté."""
+        metadata = {
+            "schema_version": 2,
+            "numero": "999",
+            "slug": "fiche-de-test",
+            "titre": "Fiche de test",
+            "resume": "Résumé de test.",
+            "date_divergence": "2026",
+            "precision_date": "annee",
+            "source_idee": {"type": "inspiration", "oeuvre": "Test", "support": "podcast"},
+            "publication": {"format": "premisse", "statut": "a_developper", "niveau_editorial": "atelier"},
+            "classement": {"classe": "I"},
+            "relations": {"variantes": [], "scenarios_apparentes": [], "collections": []},
+        }
+
+        with self.assertRaisesRegex(ValueError, "source_idee.support: valeur non autorisée"):
             verifie_fiche(metadata, Path("fiche.yaml"))
 
     def test_les_relations_rejettent_les_references_invalides(self) -> None:
@@ -388,12 +447,11 @@ class TestFiltrageFrise(unittest.TestCase):
             racine = Path(dossier_temporaire)
             collections_dir = racine / "collections"
             collections_dir.mkdir()
-            schema = Path.cwd() / "schemas" / "collection.schema.json"
             with self.assertRaisesRegex(FileNotFoundError, "Dossier de collections introuvable"):
-                charge_collections(racine / "absent", schema)
+                charge_collections(racine / "absent")
             (collections_dir / "invalide.yaml").write_text("id: invalide\n", encoding="utf-8")
-            with self.assertRaisesRegex(ValueError, "'type' is a required property"):
-                charge_collections(collections_dir, schema)
+            with self.assertRaisesRegex(ValueError, "champ requis : type"):
+                charge_collections(collections_dir)
             (collections_dir / "invalide.yaml").unlink()
             (collections_dir / "doublon.yaml").write_text(
                 "\n".join(
@@ -414,7 +472,34 @@ class TestFiltrageFrise(unittest.TestCase):
                 encoding="utf-8",
             )
             with self.assertRaisesRegex(ValueError, "doivent être uniques"):
-                charge_collections(collections_dir, schema)
+                charge_collections(collections_dir)
+
+    def test_les_schemas_embarques_restent_identiques_aux_contrats_du_corpus(self) -> None:
+        """Une roue installée embarque les mêmes contrats que le dépôt."""
+        for nom in ("fiche.schema.json", "collection.schema.json"):
+            contrat = (Path.cwd() / "schemas" / nom).read_text(encoding="utf-8")
+            embarque = resources.files("uchronies").joinpath("schemas", nom).read_text(encoding="utf-8")
+            self.assertEqual(embarque, contrat)
+
+    def test_la_migration_preserve_les_statuts_editoriaux_non_generiques(self) -> None:
+        """La migration ne réécrit pas un statut éditorial choisi à la main."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            dossier = Path(dossier_temporaire) / "01 - Test" / "100 - Test"
+            dossier.mkdir(parents=True)
+            (dossier / "fiche.yaml").write_text(
+                """schema_version: 2
+publication: {statut: a_revoir}
+classement: {periode: I. Test}
+""",
+                encoding="utf-8",
+            )
+            migree = migre_fiche(dossier, set())
+            ecrit_fiche_migree(dossier / "fiche.yaml", migree)
+            contenu = (dossier / "fiche.yaml").read_bytes()
+
+        self.assertEqual(migree["publication"]["statut"], "a_revoir")
+        self.assertEqual(migree["classement"]["periode"], "Test")
+        self.assertNotIn(b"\r\n", contenu)
 
 
 if __name__ == "__main__":

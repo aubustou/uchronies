@@ -10,8 +10,9 @@ lieux_divergence:
   latitude: 36.7538
   longitude: 3.0588
 source_idee:
-  type: originale
-  auteur: La Bataille de Gaulle
+  type: inspiration
+  oeuvre: La Bataille de Gaulle
+  support: film
 publication:
   format: scenario
   statut: publie

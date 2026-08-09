@@ -12,6 +12,7 @@ import re
 import shutil
 from dataclasses import dataclass
 from functools import cache
+from importlib import resources
 from pathlib import Path
 
 import jsonschema
@@ -139,35 +140,73 @@ def lit_lieux_divergence(metadata: dict[str, object], fiche: Path) -> list[LieuD
     ]
 
 
-@cache
-def charge_schema(chemin: Path) -> dict[str, object]:
-    return json.loads(chemin.read_text(encoding="utf-8"))
-
-
-def trouve_schema(fiche: Path) -> Path:
-    """Trouve le contrat du corpus, y compris depuis un paquet installé."""
-    for parent in fiche.resolve().parents:
-        candidat = parent / "schemas" / "fiche.schema.json"
+def trouve_schema(origine: Path, nom: str) -> Path | None:
+    """Trouve un contrat présent à côté du corpus."""
+    for parent in origine.resolve().parents:
+        candidat = parent / "schemas" / nom
         if candidat.is_file():
             return candidat
-    candidat = Path.cwd() / "schemas" / "fiche.schema.json"
+    candidat = Path.cwd() / "schemas" / nom
     if candidat.is_file():
         return candidat
-    raise FileNotFoundError("schemas/fiche.schema.json est introuvable.")
+    return None
+
+
+@cache
+def charge_schema(origine: Path, nom: str) -> dict[str, object]:
+    """Charge le contrat du corpus ou celui embarqué dans le paquet."""
+    chemin = trouve_schema(origine, nom)
+    if chemin:
+        return json.loads(chemin.read_text(encoding="utf-8"))
+    ressource = resources.files("uchronies").joinpath("schemas", nom)
+    if ressource.is_file():
+        return json.loads(ressource.read_text(encoding="utf-8"))
+    raise FileNotFoundError(f"schemas/{nom} est introuvable dans le corpus et le paquet.")
+
+
+def precision_date(date: str) -> str:
+    """Retourne la précision induite par une date de divergence ISO."""
+    if re.fullmatch(r"-?\d{1,4}-\d{2}-\d{2}", date):
+        return "jour"
+    if re.fullmatch(r"-?\d{1,4}-\d{2}", date):
+        return "mois"
+    return "annee"
+
+
+def message_erreur_schema(erreur: jsonschema.ValidationError) -> str:
+    """Traduit les diagnostics stables du validateur JSON Schema."""
+    chemin = ".".join(str(partie) for partie in erreur.absolute_path) or "racine"
+    messages = {
+        "additionalProperties": "champ non autorisé",
+        "const": "valeur attendue non respectée",
+        "enum": "valeur non autorisée",
+        "minItems": "liste trop courte",
+        "minLength": "texte vide",
+        "minimum": "valeur inférieure au minimum",
+        "pattern": "format invalide",
+        "required": "champ requis",
+        "type": "type invalide",
+    }
+    detail = messages.get(erreur.validator, "valeur invalide")
+    if erreur.validator == "required":
+        champ = re.search(r"'([^']+)'", erreur.message)
+        detail = f"champ requis : {champ.group(1)}" if champ else detail
+    if erreur.validator == "additionalProperties":
+        champ = re.search(r"'([^']+)'", erreur.message)
+        detail = f"champ non autorisé : {champ.group(1)}" if champ else detail
+    return f"{chemin}: {detail}."
 
 
 def verifie_fiche(metadata: dict[str, object], fiche: Path) -> None:
     """Vérifie les règles décrites par schemas/fiche.schema.json."""
-    try:
-        jsonschema.Draft202012Validator(charge_schema(trouve_schema(fiche))).validate(metadata)
-    except jsonschema.ValidationError as erreur:
-        chemin = ".".join(str(partie) for partie in erreur.absolute_path)
-        emplacement = f"{chemin}: " if chemin else ""
-        raise ValueError(f"{fiche}: {emplacement}{erreur.message}") from erreur
+    validateur = jsonschema.Draft202012Validator(charge_schema(fiche, "fiche.schema.json"))
+    erreurs = list(validateur.iter_errors(metadata))
+    if erreurs:
+        principale = jsonschema.exceptions.best_match(erreurs)
+        ordonnees = [principale, *(erreur for erreur in erreurs if erreur is not principale)]
+        raise ValueError(f"{fiche}:\n" + "\n".join(message_erreur_schema(erreur) for erreur in ordonnees))
     date = valeur_texte(metadata, "date_divergence", fiche)
-    precision_attendue = (
-        "jour" if re.fullmatch(r"-?\d{1,4}-\d{2}-\d{2}", date) else "mois" if "-" in date[1:] else "annee"
-    )
+    precision_attendue = precision_date(date)
     if metadata["precision_date"] != precision_attendue:
         raise ValueError(f"{fiche}: precision_date doit valoir {precision_attendue} pour {date}.")
 
@@ -265,6 +304,19 @@ def charge_classes(source: Path = SOURCE_DIR) -> list[str]:
         re.sub(r"^\d+\s*-\s*", "", dossier.name)
         for dossier in sorted(dossier for dossier in source.iterdir() if dossier.is_dir())
     ]
+
+
+def charge_collections_editoriales(source: Path) -> list[dict[str, object]]:
+    """Charge les collections déclarées à côté du corpus pour les publier."""
+    dossier = source.parent / "collections"
+    if not dossier.is_dir():
+        return []
+    collections = []
+    for chemin in sorted(dossier.glob("*.yaml")):
+        contenu = yaml.safe_load(chemin.read_text(encoding="utf-8"))
+        if isinstance(contenu, dict):
+            collections.append(contenu)
+    return collections
 
 
 def markdown_en_ligne_vers_html(texte: str) -> str:
@@ -522,6 +574,7 @@ def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -
     carte_monde_source = racine / "donnees" / "ne_110m_land.geojson"
     uchronies = charge_uchronies(source)
     classes = charge_classes(source)
+    collections = charge_collections_editoriales(source)
     if not classes:
         raise RuntimeError("Aucune classe n'a été trouvée.")
     sortie.mkdir(parents=True, exist_ok=True)
@@ -533,10 +586,23 @@ def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -
     image_accueil = f"{url_site()}/{jaquettes[jaquette_accueil.slug].chemin}" if jaquette_accueil else None
     pages = sortie / "scenarios"
     pages.mkdir(exist_ok=True)
+    pages_collections = sortie / "collections"
+    pages_collections.mkdir(exist_ok=True)
     pages_attendues = {uchronie.slug for uchronie in uchronies}
     for ancienne_page in pages.glob("*.html"):
         if ancienne_page.stem not in pages_attendues:
             ancienne_page.unlink()
+    collections_attendues = {str(collection["id"]) for collection in collections if "id" in collection}
+    for ancienne_page in pages_collections.glob("*.html"):
+        if ancienne_page.stem not in collections_attendues:
+            ancienne_page.unlink()
+
+    par_slug_editorial = {uchronie.slug_editorial: uchronie for uchronie in uchronies}
+    collections_par_slug: dict[str, list[dict[str, object]]] = {}
+    for collection in collections:
+        for membre in collection.get("membres", []):
+            if isinstance(membre, dict) and isinstance(membre.get("scenario"), str):
+                collections_par_slug.setdefault(membre["scenario"], []).append(collection)
 
     par_classe: dict[str, list[Uchronie]] = {}
     for uchronie in uchronies:
@@ -552,6 +618,16 @@ def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -
             if uchronie.sources
             else ""
         )
+        collections_html = ""
+        if uchronie.slug_editorial in collections_par_slug:
+            liens = "".join(
+                f'<li><a href="../collections/{html.escape(str(collection["id"]), quote=True)}.html">'
+                f"{html.escape(str(collection['titre']))}</a></li>"
+                for collection in collections_par_slug[uchronie.slug_editorial]
+            )
+            collections_html = (
+                f'<section class="collections"><h2>Collections éditoriales</h2><ul>{liens}</ul></section>'
+            )
         jaquette_html = (
             f'<figure class="jaquette-fiche"><img src="../{jaquettes[uchronie.slug].chemin}?v={jaquettes[uchronie.slug].version}" '
             f'alt="Jaquette du scénario : {titre_attr}"></figure>'
@@ -569,7 +645,7 @@ def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -
         fiche = f"""<article class=\"fiche\" data-slug-editorial=\"{html.escape(uchronie.slug_editorial, quote=True)}\"><p class=\"numero\">Scénario {uchronie.identifiant} · {html.escape(uchronie.classe)}</p>
 <h1>{html.escape(uchronie.titre)}</h1>{jaquette_html}<p class=\"resume\">{html.escape(uchronie.resume)}</p><p class=\"date-divergence\">Point de divergence : {html.escape(uchronie.date_divergence)}</p>{lieux_html}
 <section class=\"premisse\"><h2>Prémisse complète</h2>{premisse_html}</section>
-<p class=\"etat\">{etat}</p>{outils_atelier}<section class=\"scenario\"><h2>Scénario</h2>{scenario_html}</section>{sources_html}</article>"""
+<p class=\"etat\">{etat}</p>{outils_atelier}<section class=\"scenario\"><h2>Scénario</h2>{scenario_html}</section>{collections_html}{sources_html}</article>"""
         (pages / f"{uchronie.slug}.html").write_text(
             page_html(
                 uchronie.titre,
@@ -579,6 +655,37 @@ def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -
                 f"{url_site()}/{jaquettes[uchronie.slug].chemin}"
                 if jaquette_partageable(uchronie, jaquettes_defaut_dir)
                 else None,
+                "../",
+                version_assets,
+                mode,
+            ),
+            encoding="utf-8",
+        )
+
+    for collection in collections:
+        membres = []
+        for membre in sorted(collection.get("membres", []), key=lambda valeur: valeur.get("position", 0)):
+            if not isinstance(membre, dict):
+                continue
+            uchronie = par_slug_editorial.get(str(membre.get("scenario")))
+            if not uchronie:
+                continue
+            membres.append(
+                f'<li><a href="../scenarios/{uchronie.slug}.html">{html.escape(uchronie.titre)}</a> — '
+                f"{html.escape(str(membre.get('role', '')))}</li>"
+            )
+        contenu_collection = f"""<article class="collection"><p class="numero">{html.escape(str(collection.get("type", "")))}</p>
+<h1>{html.escape(str(collection.get("titre", "")))}</h1><p class="resume">{html.escape(str(collection.get("resume", "")))}</p>
+<section><h2>Question centrale</h2><p>{html.escape(str(collection.get("question_centrale", "")))}</p></section>
+<section><h2>Scénarios</h2><ol>{"".join(membres)}</ol></section></article>"""
+        identifiant = str(collection["id"])
+        (pages_collections / f"{identifiant}.html").write_text(
+            page_html(
+                str(collection.get("titre", identifiant)),
+                contenu_collection,
+                str(collection.get("resume", "")),
+                f"collections/{identifiant}.html",
+                None,
                 "../",
                 version_assets,
                 mode,
@@ -619,8 +726,18 @@ def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -
         for annee, nombre in sorted(reperes.items())
     )
     mappemonde = mappemonde_vers_html(uchronies, carte_monde_source)
+    apercu_collections = "".join(
+        f'<li><a href="collections/{html.escape(str(collection["id"]), quote=True)}.html">'
+        f"{html.escape(str(collection['titre']))}</a> — {html.escape(str(collection['resume']))}</li>"
+        for collection in collections
+    )
+    collections_html = (
+        f'<section class="collections"><h2>Collections éditoriales</h2><ul>{apercu_collections}</ul></section>'
+        if apercu_collections
+        else ""
+    )
     accueil = f"""<h1>Atlas des uchronies françaises</h1><p class=\"intro\">{len(uchronies)} divergences historiques classées. {disponibles} scénario(s) développé(s) sont actuellement disponibles.</p>
-{mappemonde}<section class=\"frise\" aria-labelledby=\"titre-frise\"><h2 id=\"titre-frise\">Frise des points de divergence</h2><p>Choisissez une période ou cliquez sur un repère pour n’afficher que les scénarios correspondants.</p><div class=\"frise-controles\"><label class=\"frise-controle\" for=\"frise-debut\">À partir de <input id=\"frise-debut\" type=\"range\" min=\"{annee_min}\" max=\"{annee_max}\" value=\"{annee_min}\"></label><label class=\"frise-controle\" for=\"frise-fin\">Jusqu’à <input id=\"frise-fin\" type=\"range\" min=\"{annee_min}\" max=\"{annee_max}\" value=\"{annee_max}\"></label><output class=\"frise-sortie\" id=\"frise-sortie\" for=\"frise-debut frise-fin\"></output></div><div class=\"frise-rail\" aria-hidden=\"true\">{boutons_reperes}</div><div class=\"frise-bornes\"><span>{annee_min}</span><span>{annee_max}</span></div></section>
+{collections_html}{mappemonde}<section class=\"frise\" aria-labelledby=\"titre-frise\"><h2 id=\"titre-frise\">Frise des points de divergence</h2><p>Choisissez une période ou cliquez sur un repère pour n’afficher que les scénarios correspondants.</p><div class=\"frise-controles\"><label class=\"frise-controle\" for=\"frise-debut\">À partir de <input id=\"frise-debut\" type=\"range\" min=\"{annee_min}\" max=\"{annee_max}\" value=\"{annee_min}\"></label><label class=\"frise-controle\" for=\"frise-fin\">Jusqu’à <input id=\"frise-fin\" type=\"range\" min=\"{annee_min}\" max=\"{annee_max}\" value=\"{annee_max}\"></label><output class=\"frise-sortie\" id=\"frise-sortie\" for=\"frise-debut frise-fin\"></output></div><div class=\"frise-rail\" aria-hidden=\"true\">{boutons_reperes}</div><div class=\"frise-bornes\"><span>{annee_min}</span><span>{annee_max}</span></div></section>
 <input class=\"filtre-input\" id=\"filtre-disponibles\" type=\"checkbox\"><div class=\"outils\"><input id=\"recherche\" type=\"search\" aria-label=\"Rechercher un scénario\" placeholder=\"Rechercher : Minitel, Commune, nucléaire…\"><label for=\"filtre-disponibles\" class=\"filtre\">Scénarios disponibles</label></div>{"".join(sections)}"""
     (sortie / "index.html").write_text(
         page_html(

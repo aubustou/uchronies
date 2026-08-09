@@ -6,8 +6,10 @@ resume: 'Parmi les mammouths et les silhouettes humaines de Lascaux, les scienti
 date_divergence: '1940'
 precision_date: annee
 source_idee:
-  type: originale
-  auteur: Le Dernier Jour de la création, Wolfgang Jeschke
+  type: inspiration
+  oeuvre: Le Dernier Jour de la création
+  auteur: Wolfgang Jeschke
+  support: livre
 premisse_complete: 'Dans la grotte de Lascaux, une peinture rupestre étonne les scientifiques : parmi les mammouths et les silhouettes humaines représentés, une forme ressemble sans ambiguïté à une voiture.
 
 

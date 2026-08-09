@@ -4,79 +4,89 @@
 from __future__ import annotations
 
 import argparse
-import json
-from functools import cache
 from pathlib import Path
 
 import jsonschema
 import yaml
 
-from .site import SOURCE_DIR, lit_fiche, trouve_scenarios, verifie_dossiers_sans_fiche, verifie_fiche
+from .site import (
+    SOURCE_DIR,
+    charge_schema,
+    lit_fiche,
+    message_erreur_schema,
+    trouve_scenarios,
+    verifie_dossiers_sans_fiche,
+    verifie_fiche,
+)
 
 
-@cache
-def charge_schema_collection(chemin: Path) -> dict[str, object]:
-    return json.loads(chemin.read_text(encoding="utf-8"))
-
-
-def charge_collections(dossier: Path, schema: Path) -> dict[str, dict[str, object]]:
+def charge_collections(dossier: Path) -> dict[str, dict[str, object]]:
     """Charge et vérifie les collections éditoriales du corpus."""
     if not dossier.is_dir():
         raise FileNotFoundError(f"Dossier de collections introuvable : {dossier}")
     resultat: dict[str, dict[str, object]] = {}
-    validateur = jsonschema.Draft202012Validator(charge_schema_collection(schema))
+    erreurs: list[str] = []
+    validateur = jsonschema.Draft202012Validator(charge_schema(dossier, "collection.schema.json"))
     for chemin in sorted(dossier.glob("*.yaml")):
         contenu = yaml.safe_load(chemin.read_text(encoding="utf-8"))
-        try:
-            validateur.validate(contenu)
-        except jsonschema.ValidationError as erreur:
-            emplacement = ".".join(str(partie) for partie in erreur.absolute_path)
-            raise ValueError(f"{chemin}: {emplacement}: {erreur.message}") from erreur
-        assert isinstance(contenu, dict)
+        erreurs_schema = list(validateur.iter_errors(contenu))
+        if erreurs_schema:
+            erreurs.extend(f"{chemin}: {message_erreur_schema(erreur)}" for erreur in erreurs_schema)
+            continue
+        if not isinstance(contenu, dict):
+            erreurs.append(f"{chemin}: racine: mapping YAML requis.")
+            continue
         identifiant = contenu["id"]
         if identifiant in resultat:
-            raise ValueError(f"Collection dupliquée : {identifiant}.")
+            erreurs.append(f"Collection dupliquée : {identifiant}.")
+            continue
         positions = [membre["position"] for membre in contenu["membres"]]
         scenarios = [membre["scenario"] for membre in contenu["membres"]]
         if len(positions) != len(set(positions)) or len(scenarios) != len(set(scenarios)):
-            raise ValueError(f"{chemin}: positions et scénarios membres doivent être uniques.")
+            erreurs.append(f"{chemin}: positions et scénarios membres doivent être uniques.")
         resultat[identifiant] = contenu
+    if erreurs:
+        raise ValueError("\n".join(erreurs))
     return resultat
 
 
 def verifie_relations(fiches: list[tuple[Path, dict[str, object]]], collections: dict[str, dict[str, object]]) -> None:
     """Refuse les slugs dupliqués et les liens éditoriaux qui ne ciblent rien."""
     par_slug: dict[str, tuple[Path, dict[str, object]]] = {}
+    erreurs: list[str] = []
     for fiche, metadata in fiches:
         slug = str(metadata["slug"])
         if slug in par_slug:
-            raise ValueError(f"Slug dupliqué {slug!r} : {par_slug[slug][0]} et {fiche}.")
+            erreurs.append(f"Slug dupliqué {slug!r} : {par_slug[slug][0]} et {fiche}.")
+            continue
         par_slug[slug] = (fiche, metadata)
         publication = metadata["publication"]
         if trouve_scenarios(fiche.parent) and publication["statut"] == "a_developper":
-            raise ValueError(f"{fiche}: un scénario développé ne peut pas être marqué a_developper.")
+            erreurs.append(f"{fiche}: un scénario développé ne peut pas être marqué a_developper.")
     for fiche, metadata in fiches:
         relations = metadata["relations"]
         for champ in ("variantes", "scenarios_apparentes"):
             for cible in relations[champ]:
                 if cible not in par_slug:
-                    raise ValueError(f"{fiche}: relations.{champ} cible un slug inconnu : {cible}.")
+                    erreurs.append(f"{fiche}: relations.{champ} cible un slug inconnu : {cible}.")
+                    continue
                 if cible == metadata["slug"]:
-                    raise ValueError(f"{fiche}: relations.{champ} ne peut pas s'auto-référencer.")
+                    erreurs.append(f"{fiche}: relations.{champ} ne peut pas s'auto-référencer.")
                 if champ == "scenarios_apparentes" and metadata["slug"] not in par_slug[cible][1]["relations"][champ]:
-                    raise ValueError(f"{fiche}: relations.scenarios_apparentes doit être réciproque.")
+                    erreurs.append(f"{fiche}: relations.scenarios_apparentes doit être réciproque.")
         for collection in relations["collections"]:
             if collection not in collections:
-                raise ValueError(f"{fiche}: collection inconnue : {collection}.")
+                erreurs.append(f"{fiche}: collection inconnue : {collection}.")
     for collection_id, collection in collections.items():
         for membre in collection["membres"]:
             if not isinstance(membre, dict) or membre.get("scenario") not in par_slug:
-                raise ValueError(f"Collection {collection_id}: membre de collection invalide.")
+                erreurs.append(f"Collection {collection_id}: membre de collection invalide.")
+                continue
             relations = par_slug[membre["scenario"]][1]["relations"]
             if collection_id not in relations["collections"]:
-                raise ValueError(
-                    f"Collection {collection_id}: rattachement manquant dans la fiche {membre['scenario']}."
-                )
+                erreurs.append(f"Collection {collection_id}: rattachement manquant dans la fiche {membre['scenario']}.")
+    if erreurs:
+        raise ValueError("\n".join(erreurs))
 
 
 def main() -> None:
@@ -90,12 +100,29 @@ def main() -> None:
     if not fiches:
         raise FileNotFoundError(f"Aucune fiche.yaml dans : {source}")
     metadonnees = [(fiche, lit_fiche(fiche.parent)) for fiche in fiches]
+    erreurs: list[str] = []
+    fiches_valides: list[tuple[Path, dict[str, object]]] = []
     for fiche, metadata in metadonnees:
-        verifie_fiche(metadata, fiche)
+        try:
+            verifie_fiche(metadata, fiche)
+        except ValueError as erreur:
+            erreurs.append(str(erreur))
+        else:
+            fiches_valides.append((fiche, metadata))
     collections = (args.collections or source.parent / "collections").resolve()
-    schema_collection = source.parent / "schemas" / "collection.schema.json"
-    collections_chargees = charge_collections(collections, schema_collection)
-    verifie_relations(metadonnees, collections_chargees)
+    collections_chargees: dict[str, dict[str, object]] | None
+    try:
+        collections_chargees = charge_collections(collections)
+    except (FileNotFoundError, ValueError) as erreur:
+        erreurs.append(str(erreur))
+        collections_chargees = None
+    if collections_chargees is not None:
+        try:
+            verifie_relations(fiches_valides, collections_chargees)
+        except ValueError as erreur:
+            erreurs.append(str(erreur))
+    if erreurs:
+        raise ValueError("Validation des fiches impossible :\n" + "\n".join(erreurs))
     print(f"Format valide : {len(fiches)} fiche(s) vérifiée(s).")
 
 

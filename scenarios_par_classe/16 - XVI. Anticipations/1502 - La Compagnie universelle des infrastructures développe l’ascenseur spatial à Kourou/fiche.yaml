@@ -10,8 +10,8 @@ lieux_divergence:
   latitude: 5.2092
   longitude: -52.7481
 source_idee:
-  type: originale
-  auteur: scénario n°407
+  type: inspiration
+  oeuvre: Scénario 407 — Ferdinand de Lesseps réussit le canal de Panama
 premisse_complete: 'En 2031, le composite fictif Carbone-9 transforme l’ascenseur spatial d’un obstacle physique absolu en un chantier industriel. Héritière du succès panaméen du scénario n°407, la Compagnie universelle des infrastructures lance alors le Passage Zénith : un ascenseur ancré sur une plateforme équatoriale mais piloté depuis Kourou, qui donne à la France une influence déterminante sur l’accès à l’orbite tout en ouvrant une crise de souveraineté avec la Guyane, le Brésil et les autres puissances spatiales.'
 publication:
   format: scenario
@@ -23,5 +23,6 @@ classement:
   periode: Anticipations
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - ferdinand-de-lesseps-reussit-le-canal-de-panama
   collections: []

@@ -131,7 +131,7 @@ resume: >-
 date_divergence: "2026"
 precision_date: annee
 source_idee: {type: originale, auteur: moi}
-publication: {format: premisse, statut: publie, niveau_editorial: atelier}
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: I, plausibilite: historique, echelle: francaise, dominantes: [politique]}
 relations: {variantes: [], scenarios_apparentes: [], collections: []}
 premisse_complete: |-
@@ -160,6 +160,11 @@ Le générateur charge le YAML avec PyYAML et vérifie la forme et les bornes de
 coordonnées à chaque construction du site. Le contrat complet est disponible
 dans [le schéma JSON Schema](schemas/fiche.schema.json).
 
+Pour une inspiration, renseignez son `oeuvre` et son `support` lorsque celui-ci
+est connu (`bande_dessinee`, `film`, `jeu_de_role`, `jeu_video`, `livre`,
+`magazine`, `serie_television` ou `chaine_youtube`). `auteur` désigne une
+personne, non le titre de l’œuvre.
+
 ## Collections éditoriales
 
 Les collections sont déclarées dans `collections/*.yaml` et référencent les
@@ -186,8 +191,12 @@ membres:
 
 Chaque membre doit aussi déclarer l'identifiant de la collection dans
 `relations.collections`. Le contrat est disponible dans
-[le schéma des collections](schemas/collection.schema.json).
-(brouillon 2020-12), utilisable par les éditeurs et outils de validation.
+[le schéma des collections](schemas/collection.schema.json), un brouillon JSON
+Schema 2020-12 utilisable par les éditeurs et outils de validation.
+
+`relations.variantes` est orienté : une variante désigne son scénario canonique,
+sans lien de retour. `relations.scenarios_apparentes` est au contraire réciproque
+et doit être déclaré dans les deux fiches.
 
 La [première liste géolocalisée](lieux_divergence.md) recense les 55 scénarios
 dont le lieu est explicite ou suffisamment déterminable ; elle sert de point

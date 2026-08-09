@@ -6,8 +6,9 @@ resume: Une intelligence artificielle appelée Marianne fait passer la Républiq
 date_divergence: '2026'
 precision_date: annee
 source_idee:
-  type: originale
-  auteur: 'Shadowrun: Neorevolution'
+  type: inspiration
+  oeuvre: 'Shadowrun: Neorevolution'
+  support: jeu_de_role
 premisse_complete: Dans le Frenchpunk, des hologrammes de Bocuse supervisent des franchises de slow food français à Pékin, pendant que la France est gouvernée par **Marianne**, une intelligence artificielle républicaine ayant aboli la représentation parlementaire au profit de collèges de citoyens générés à la volée.
 publication:
   format: premisse

@@ -6,8 +6,9 @@ resume: Jean Moulin n’est plus seulement l’unificateur de la Résistance. Il
 date_divergence: '1943'
 precision_date: annee
 source_idee:
-  type: originale
-  auteur: Star Wars Andor
+  type: inspiration
+  oeuvre: Andor
+  support: serie_television
 premisse_complete: 'Pas simplement un résistant plus dur : un architecte froid de la Résistance, prêt à sacrifier sa réputation, ses amis et son humanité pour construire une machine clandestine capable de vaincre. Avec monologue existentiel adressé à Henri Frenay.'
 publication:
   format: scenario

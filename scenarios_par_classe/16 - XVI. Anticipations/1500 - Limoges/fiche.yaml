@@ -10,8 +10,9 @@ lieux_divergence:
   latitude: 45.8336
   longitude: 1.2611
 source_idee:
-  type: originale
-  auteur: Palmashow
+  type: inspiration
+  oeuvre: Palmashow
+  support: chaine_youtube
 publication:
   format: scenario
   statut: publie

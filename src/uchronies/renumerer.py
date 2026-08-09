@@ -15,7 +15,7 @@ from .site import SOURCE_DIR, lit_fiche, verifie_dossiers_sans_fiche
 def ecrit_fiche(dossier: Path, metadata: dict[str, object]) -> None:
     """Réécrit une fiche plate en conservant toutes ses métadonnées."""
     (dossier / "fiche.yaml").write_text(
-        yaml.safe_dump(metadata, allow_unicode=True, sort_keys=False, width=1000), encoding="utf-8"
+        yaml.safe_dump(metadata, allow_unicode=True, sort_keys=False, width=1000), encoding="utf-8", newline="\n"
     )
 
 

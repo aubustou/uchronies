@@ -10,8 +10,9 @@ lieux_divergence:
   latitude: 46.8139
   longitude: -71.208
 source_idee:
-  type: originale
-  auteur: Jour J
+  type: inspiration
+  oeuvre: Jour J
+  support: bande_dessinee
 premisse_complete: La Nouvelle-France est un pays industrialisé dont la capitale est la Nouvelle-Orléans. Elle s’étend du détroit du Mississippi jusqu’au Saint-Laurent. Il s’agit d’une fédération franco-iroquoise avec égalité de tous les citoyens, français et iroquois, devant le droit.
 publication:
   format: scenario

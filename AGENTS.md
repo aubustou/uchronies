@@ -55,13 +55,16 @@ resume: >-
 date_divergence: "2026"
 precision_date: annee
 source_idee: {type: originale, auteur: moi}
-publication: {format: premisse, statut: publie, niveau_editorial: atelier}
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: XVI}
 relations: {variantes: [], scenarios_apparentes: [], collections: []}
 ```
 
 `date_divergence` accepts a year or an ISO date (`1789`, `1914-07-31`,
 `-0052`). Set `precision_date` to `annee`, `mois`, or `jour` accordingly.
+For an inspiration, use `oeuvre` and, when known, the controlled `support`
+(`bande_dessinee`, `film`, `jeu_de_role`, `jeu_video`, `livre`, `magazine`,
+`serie_television`, or `chaine_youtube`). Use `auteur` for a named person.
 
 `lieux_divergence` is an optional YAML list. Each element must have exactly
 `nom`, `latitude`, and `longitude`; the coordinates are decimal numbers, with
@@ -82,6 +85,8 @@ lieux_divergence:
 The reference contract is [schemas/fiche.schema.json](schemas/fiche.schema.json).
 Collections live in `collections/*.yaml`; their members use editorial slugs and
 must be reflected by `relations.collections`. See [schemas/collection.schema.json](schemas/collection.schema.json).
+`relations.variantes` is directional: a variant points to its canonical scenario;
+`relations.scenarios_apparentes` is reciprocal and must be declared by both fiches.
 
 ## Content, Style, and Naming
 

@@ -29,5 +29,6 @@ classement:
   periode: Révolution, Empire et XIXe siècle hors Commune
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - la-compagnie-universelle-des-infrastructures-developpe-lascenseur-spatial-a-kourou
   collections: []

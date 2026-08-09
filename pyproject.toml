@@ -21,6 +21,9 @@ uchronies-verifier = "uchronies.verifier:main"
 uchronies-renumeroter = "uchronies.renumerer:main"
 uchronies-migrer-fiches = "uchronies.migrer:main"
 
+[tool.setuptools.package-data]
+uchronies = ["schemas/*.json"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 

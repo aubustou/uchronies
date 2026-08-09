@@ -10,8 +10,9 @@ lieux_divergence:
   latitude: 48.4486
   longitude: 5.6764
 source_idee:
-  type: originale
-  auteur: magazine Guerres et Histoires
+  type: inspiration
+  oeuvre: Guerres et Histoires
+  support: magazine
 publication:
   format: scenario
   statut: publie
