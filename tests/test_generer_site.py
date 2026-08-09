@@ -307,7 +307,7 @@ class TestFiltrageFrise(unittest.TestCase):
             "relations": {"variantes": [], "scenarios_apparentes": [], "collections": []},
             "champ_inconnu": "interdit",
         }
-        with self.assertRaisesRegex(ValueError, "champ\\(s\\) inconnu\\(s\\)"):
+        with self.assertRaisesRegex(ValueError, "Additional properties are not allowed"):
             verifie_fiche(metadata, Path("fiche.yaml"))
 
     def test_la_validation_rejette_un_vocabulaire_editorial_inconnu(self) -> None:

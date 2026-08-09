@@ -7,7 +7,7 @@ name = "uchronies"
 version = "0.1.0"
 description = "Générateur statique de l'atlas Uchronies françaises"
 requires-python = ">=3.11"
-dependencies = ["PyYAML>=6.0,<7"]
+dependencies = ["jsonschema>=4.23,<5", "PyYAML>=6.0,<7"]
 
 [project.optional-dependencies]
 dev = [
