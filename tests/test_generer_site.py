@@ -14,6 +14,7 @@ from uchronies.site import (
     genere,
     lit_fiche,
     trouve_dossiers_sans_fiche,
+    url_site,
     verifie_fiche,
 )
 
@@ -149,6 +150,7 @@ class TestFiltrageFrise(unittest.TestCase):
 
     def test_les_pages_contiennent_des_metadonnees_de_partage(self) -> None:
         """Les aperçus sociaux exposent titre, résumé, URL et jaquette."""
+        site = url_site()
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             genere(sortie)
@@ -156,13 +158,11 @@ class TestFiltrageFrise(unittest.TestCase):
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
             fiche = (sortie / "scenarios" / "02-201.html").read_text(encoding="utf-8")
 
-        self.assertIn('href="https://aubustou-group.gitlab.io/uchronies/"', accueil)
+        self.assertIn(f'href="{site}/"', accueil)
+        self.assertIn(f'property="og:image" content="{site}/assets/jaquettes/', accueil)
+        self.assertIn(f'content="{site}/scenarios/02-201.html"', fiche)
         self.assertIn(
-            'property="og:image" content="https://aubustou-group.gitlab.io/uchronies/assets/jaquettes/', accueil
-        )
-        self.assertIn('content="https://aubustou-group.gitlab.io/uchronies/scenarios/02-201.html"', fiche)
-        self.assertIn(
-            'property="og:image" content="https://aubustou-group.gitlab.io/uchronies/assets/jaquettes/02-201.png"',
+            f'property="og:image" content="{site}/assets/jaquettes/02-201.png"',
             fiche,
         )
         self.assertIn('href="https://gitlab.com/aubustou-group/uchronies"', accueil)
