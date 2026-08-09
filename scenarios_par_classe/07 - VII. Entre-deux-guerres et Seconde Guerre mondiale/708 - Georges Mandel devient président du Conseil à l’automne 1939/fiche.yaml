@@ -1,5 +1,25 @@
-numero: "708"
-titre: "Georges Mandel devient président du Conseil à l’automne 1939"
-resume: "Après l’invasion de la Pologne, Daladier forme un gouvernement d’union nationale mais s’épuise rapidement. Une crise politique éclate à l’automne 1939 et Albert Lebrun appelle Georges Mandel comme homme de guerre et d’autorité, avec le soutien conditionnel de Reynaud, de certains radicaux et d’une partie de la droite patriote."
-date_divergence: "1939-11"
-source_idee: "moi"
+schema_version: 2
+numero: '708'
+slug: georges-mandel-devient-president-du-conseil-a-lautomne-1939
+titre: Georges Mandel devient président du Conseil à l’automne 1939
+resume: Après l’invasion de la Pologne, Daladier forme un gouvernement d’union nationale
+  mais s’épuise rapidement. Une crise politique éclate à l’automne 1939 et Albert
+  Lebrun appelle Georges Mandel comme homme de guerre et d’autorité, avec le soutien
+  conditionnel de Reynaud, de certains radicaux et d’une partie de la droite patriote.
+date_divergence: 1939-11
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: VII. Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

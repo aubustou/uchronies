@@ -1,6 +1,34 @@
-numero: "606"
-titre: "Les gaz rendent le front inhabitable"
-resume: "Une arme chimique persistante transforme le front occidental en zone morte et déplace la guerre vers les marges de l’Europe."
-date_divergence: "1915"
-source_idee: "ChatGPT"
-premisse_complete: "En 1915, une nouvelle arme chimique persistante contamine durablement les sols, les tranchées et les nappes phréatiques. Après plusieurs attaques incontrôlables, des centaines de kilomètres du front occidental deviennent impropres à toute occupation humaine.\n\nLes armées doivent abandonner le nord-est de la France et déplacer la guerre vers les Alpes, la Méditerranée et les colonies. Une vaste « zone morte » coupe l’Europe en deux pendant plusieurs générations. La guerre ne se gagne plus par la conquête du terrain, mais par le contrôle des masques, des médicaments, des vents et des territoires encore habitables."
+schema_version: 2
+numero: '606'
+slug: les-gaz-rendent-le-front-inhabitable
+titre: Les gaz rendent le front inhabitable
+resume: Une arme chimique persistante transforme le front occidental en zone morte
+  et déplace la guerre vers les marges de l’Europe.
+date_divergence: '1915'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: 'En 1915, une nouvelle arme chimique persistante contamine durablement
+  les sols, les tranchées et les nappes phréatiques. Après plusieurs attaques incontrôlables,
+  des centaines de kilomètres du front occidental deviennent impropres à toute occupation
+  humaine.
+
+
+  Les armées doivent abandonner le nord-est de la France et déplacer la guerre vers
+  les Alpes, la Méditerranée et les colonies. Une vaste « zone morte » coupe l’Europe
+  en deux pendant plusieurs générations. La guerre ne se gagne plus par la conquête
+  du terrain, mais par le contrôle des masques, des médicaments, des vents et des
+  territoires encore habitables.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VI
+  periode: VI. Première Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

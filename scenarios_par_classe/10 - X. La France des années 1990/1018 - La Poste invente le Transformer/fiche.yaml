@@ -1,7 +1,43 @@
-numero: "1018"
-titre: "La Poste invente le Transformer"
-resume: "Au début des années 1990, les recherches de La Poste sur la lecture automatique des adresses débouchent sur une architecture d’attention capable de relier tous les caractères d’une enveloppe."
-date_divergence: "1993"
-lieux_divergence: [{"nom": "Paris, France", "latitude": 48.8566, "longitude": 2.3522}]
-source_idee: "moi"
-premisse_complete: "En 1993, les équipes de recherche de La Poste, confrontées aux adresses manuscrites, incomplètes ou mal réparties sur les enveloppes, cessent de traiter chaque caractère comme un signe isolé. Elles conçoivent un système qui compare simultanément chaque élément d’une adresse aux autres afin d’identifier les relations utiles : un code postal, une ville, une rue et un nom de destinataire. Elles l’appellent d’abord « mécanisme d’attention globale » ; son principe est celui du futur Transformer.\n\nLes machines restent trop lentes et les données trop limitées pour produire dès cette époque des modèles de langage géants. Mais la découverte donne à La Poste et à l’industrie informatique française une avance conceptuelle inattendue dans la reconnaissance de texte, la traduction automatique et l’indexation documentaire. La question devient alors de savoir si l’administration sait transformer cette percée de laboratoire en filière technologique, avant que les entreprises américaines ne s’en emparent."
+schema_version: 2
+numero: '1018'
+slug: la-poste-invente-le-transformer
+titre: La Poste invente le Transformer
+resume: Au début des années 1990, les recherches de La Poste sur la lecture automatique
+  des adresses débouchent sur une architecture d’attention capable de relier tous
+  les caractères d’une enveloppe.
+date_divergence: '1993'
+precision_date: annee
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 1993, les équipes de recherche de La Poste, confrontées aux
+  adresses manuscrites, incomplètes ou mal réparties sur les enveloppes, cessent de
+  traiter chaque caractère comme un signe isolé. Elles conçoivent un système qui compare
+  simultanément chaque élément d’une adresse aux autres afin d’identifier les relations
+  utiles : un code postal, une ville, une rue et un nom de destinataire. Elles l’appellent
+  d’abord « mécanisme d’attention globale » ; son principe est celui du futur Transformer.
+
+
+  Les machines restent trop lentes et les données trop limitées pour produire dès
+  cette époque des modèles de langage géants. Mais la découverte donne à La Poste
+  et à l’industrie informatique française une avance conceptuelle inattendue dans
+  la reconnaissance de texte, la traduction automatique et l’indexation documentaire.
+  La question devient alors de savoir si l’administration sait transformer cette percée
+  de laboratoire en filière technologique, avant que les entreprises américaines ne
+  s’en emparent.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: X. La France des années 1990
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

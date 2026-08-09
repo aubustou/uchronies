@@ -1,0 +1,17 @@
+id: incarnations-de-la-france
+type: triptyque
+titre: Les incarnations de la France
+resume: Trois hypothèses où la France se donne un corps, une mémoire ou une voix.
+question_centrale: Une nation peut-elle survivre en devenant un personnage ?
+presentation: miroir
+niveau_editorial: canon
+membres:
+  - scenario: la-france-est-une-entite-consciente-choisissant-ses-incarnations
+    position: 1
+    role: La nation choisit ses corps.
+  - scenario: de-gaulle-incarnation-de-taranis
+    position: 2
+    role: La souveraineté devient une incarnation.
+  - scenario: de-gaulle-136-ans-se-presente-en-2026
+    position: 3
+    role: Le fondateur refuse de disparaître.

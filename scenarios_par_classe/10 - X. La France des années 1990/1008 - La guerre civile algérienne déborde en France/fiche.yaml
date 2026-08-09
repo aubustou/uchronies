@@ -1,6 +1,38 @@
-numero: "1008"
-titre: "La guerre civile algérienne déborde en France"
-resume: "Réseaux du gouvernement algérien, du FIS et des groupes armés s’affrontent sur le territoire français : assassinats, enlèvements, racket et guerre de renseignement."
-date_divergence: "1994"
-source_idee: "moi"
-premisse_complete: "Les réseaux du gouvernement algérien, du FIS et des groupes armés s’affrontent directement sur le territoire français : assassinats d’opposants, enlèvements, racket communautaire et règlements de comptes.\n\nParis ne sait plus s’il doit soutenir Alger, négocier avec les islamistes ou protéger les populations franco-algériennes contre les deux camps.\n\nCertaines banlieues deviennent les terrains politiques d’une guerre étrangère. L’État crée une administration spéciale chargée des réseaux algériens, presque un gouvernement parallèle de la question franco-algérienne.\n\nLa relation entre les deux pays ressemble progressivement à une guerre civile transméditerranéenne."
+schema_version: 2
+numero: '1008'
+slug: la-guerre-civile-algerienne-deborde-en-france
+titre: La guerre civile algérienne déborde en France
+resume: 'Réseaux du gouvernement algérien, du FIS et des groupes armés s’affrontent
+  sur le territoire français : assassinats, enlèvements, racket et guerre de renseignement.'
+date_divergence: '1994'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Les réseaux du gouvernement algérien, du FIS et des groupes armés
+  s’affrontent directement sur le territoire français : assassinats d’opposants, enlèvements,
+  racket communautaire et règlements de comptes.
+
+
+  Paris ne sait plus s’il doit soutenir Alger, négocier avec les islamistes ou protéger
+  les populations franco-algériennes contre les deux camps.
+
+
+  Certaines banlieues deviennent les terrains politiques d’une guerre étrangère. L’État
+  crée une administration spéciale chargée des réseaux algériens, presque un gouvernement
+  parallèle de la question franco-algérienne.
+
+
+  La relation entre les deux pays ressemble progressivement à une guerre civile transméditerranéenne.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: X. La France des années 1990
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

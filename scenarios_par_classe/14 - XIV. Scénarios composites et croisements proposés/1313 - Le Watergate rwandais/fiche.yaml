@@ -1,6 +1,27 @@
-numero: "1313"
-titre: "Le Watergate rwandais"
-resume: "Les révélations sur le Rwanda brisent l’Élysée, détruisent une partie de la haute hiérarchie militaire et mettent fin à la Françafrique. La politique extérieure passe sous contrôle parlementaire étroit."
-date_divergence: "1994"
-source_idee: "moi"
-premisse_complete: "**Le Watergate rwandais** : les révélations sur le Rwanda brisent l’Élysée, détruisent une partie de la haute hiérarchie militaire et mettent fin à la Françafrique."
+schema_version: 2
+numero: '1313'
+slug: le-watergate-rwandais
+titre: Le Watergate rwandais
+resume: Les révélations sur le Rwanda brisent l’Élysée, détruisent une partie de la
+  haute hiérarchie militaire et mettent fin à la Françafrique. La politique extérieure
+  passe sous contrôle parlementaire étroit.
+date_divergence: '1994'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: '**Le Watergate rwandais** : les révélations sur le Rwanda brisent
+  l’Élysée, détruisent une partie de la haute hiérarchie militaire et mettent fin
+  à la Françafrique.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIV
+  periode: XIV. Scénarios composites et croisements proposés
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

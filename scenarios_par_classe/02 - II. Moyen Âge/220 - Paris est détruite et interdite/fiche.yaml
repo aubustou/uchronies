@@ -1,6 +1,36 @@
-numero: "220"
-titre: "Paris est détruite et interdite"
-resume: "Après une révolte médiévale, la monarchie détruit Paris et fait de la France un pays sans capitale dominante."
-date_divergence: "1358"
-source_idee: "ChatGPT"
-premisse_complete: "Lors d’une guerre civile du XIVe siècle, Paris se soulève, tue le roi et proclame une république. Les armées royales reprennent la ville après un siège atroce.\n\nPour empêcher toute nouvelle rébellion, le nouveau souverain ordonne sa destruction. Les murailles sont rasées, les ponts brûlés, les habitants dispersés et toute reconstruction interdite.\n\nLa monarchie s’installe à Bourges. Rouen, Lyon, Toulouse, Bordeaux et Dijon se disputent la prééminence. La France se développe sans capitale dominante, autour de plusieurs centres rivaux qui finissent par devenir presque indépendants."
+schema_version: 2
+numero: '220'
+slug: paris-est-detruite-et-interdite
+titre: Paris est détruite et interdite
+resume: Après une révolte médiévale, la monarchie détruit Paris et fait de la France
+  un pays sans capitale dominante.
+date_divergence: '1358'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: 'Lors d’une guerre civile du XIVe siècle, Paris se soulève, tue
+  le roi et proclame une république. Les armées royales reprennent la ville après
+  un siège atroce.
+
+
+  Pour empêcher toute nouvelle rébellion, le nouveau souverain ordonne sa destruction.
+  Les murailles sont rasées, les ponts brûlés, les habitants dispersés et toute reconstruction
+  interdite.
+
+
+  La monarchie s’installe à Bourges. Rouen, Lyon, Toulouse, Bordeaux et Dijon se disputent
+  la prééminence. La France se développe sans capitale dominante, autour de plusieurs
+  centres rivaux qui finissent par devenir presque indépendants.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: II. Moyen Âge
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

@@ -7,7 +7,7 @@ name = "uchronies"
 version = "0.1.0"
 description = "Générateur statique de l'atlas Uchronies françaises"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = ["PyYAML>=6.0,<7"]
 
 [project.optional-dependencies]
 dev = [
@@ -19,6 +19,7 @@ dev = [
 uchronies-generer = "uchronies.site:main"
 uchronies-verifier = "uchronies.verifier:main"
 uchronies-renumeroter = "uchronies.renumerer:main"
+uchronies-migrer-fiches = "uchronies.migrer:main"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

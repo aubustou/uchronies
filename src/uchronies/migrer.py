@@ -1,0 +1,104 @@
+"""Migre les fiches historiques vers le schéma éditorial v2."""
+
+from __future__ import annotations
+
+import argparse
+import re
+import unicodedata
+from pathlib import Path
+
+import yaml
+
+from .site import SOURCE_DIR, lit_fiche, trouve_scenarios
+
+CHIFFRES_ROMAINS = {
+    1: "I",
+    2: "II",
+    3: "III",
+    4: "IV",
+    5: "V",
+    6: "VI",
+    7: "VII",
+    8: "VIII",
+    9: "IX",
+    10: "X",
+    11: "XI",
+    12: "XII",
+    13: "XIII",
+    14: "XIV",
+    15: "XV",
+    16: "XVI",
+}
+
+
+def slugifie(texte: str) -> str:
+    """Construit un identifiant stable lisible, distinct de l'URL historique."""
+    normalise = unicodedata.normalize("NFKD", texte).encode("ascii", "ignore").decode("ascii").lower()
+    return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", normalise)).strip("-")
+
+
+def precision_date(date: str) -> str:
+    if re.fullmatch(r"-?\d{1,4}-\d{2}-\d{2}", date):
+        return "jour"
+    if re.fullmatch(r"-?\d{1,4}-\d{2}", date):
+        return "mois"
+    return "annee"
+
+
+def migre_fiche(dossier: Path, deja_vus: set[str]) -> dict[str, object]:
+    """Ajoute le minimum v2 sans fabriquer de qualification éditoriale."""
+    ancienne = lit_fiche(dossier)
+    titre = str(ancienne["titre"])
+    numero = str(ancienne["numero"])
+    slug = slugifie(titre)
+    if slug in deja_vus:
+        slug = f"{slug}-{numero}"
+    deja_vus.add(slug)
+    classe_match = re.match(r"(\d+)\s*-\s*(.*)", dossier.parent.name)
+    if not classe_match:
+        raise ValueError(f"Classe invalide : {dossier.parent}")
+    classe_numero = int(classe_match.group(1))
+    source_idee = ancienne.get("source_idee", "moi")
+    if isinstance(source_idee, str):
+        source_idee = {"type": "originale", "auteur": source_idee}
+    return {
+        "schema_version": 2,
+        "numero": numero,
+        "slug": slug,
+        "titre": titre,
+        "resume": str(ancienne["resume"]),
+        "date_divergence": str(ancienne["date_divergence"]),
+        "precision_date": precision_date(str(ancienne["date_divergence"])),
+        **({"lieux_divergence": ancienne["lieux_divergence"]} if "lieux_divergence" in ancienne else {}),
+        "source_idee": source_idee,
+        **({"premisse_complete": ancienne["premisse_complete"]} if "premisse_complete" in ancienne else {}),
+        "publication": {
+            "format": "scenario" if trouve_scenarios(dossier) else "premisse",
+            "statut": "publie",
+            "niveau_editorial": "atelier",
+            "mise_en_avant": False,
+        },
+        "classement": {"classe": CHIFFRES_ROMAINS[classe_numero], "periode": classe_match.group(2)},
+        "relations": {"variantes": [], "scenarios_apparentes": [], "collections": []},
+    }
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Migre les fiches vers le schéma YAML v2.")
+    parser.add_argument("--source", type=Path, default=SOURCE_DIR, help="dossier scenarios_par_classe à migrer")
+    parser.add_argument("--appliquer", action="store_true", help="écrit les fiches migrées")
+    args = parser.parse_args()
+    fiches = sorted(args.source.resolve().glob("*/*/fiche.yaml"))
+    deja_vus: set[str] = set()
+    for fiche in fiches:
+        nouvelle = migre_fiche(fiche.parent, deja_vus)
+        if args.appliquer:
+            fiche.write_text(yaml.safe_dump(nouvelle, allow_unicode=True, sort_keys=False), encoding="utf-8")
+        else:
+            print(f"{fiche}: schéma v2 prêt")
+    action = "migrée(s)" if args.appliquer else "à migrer"
+    print(f"{len(fiches)} fiche(s) {action}.")
+
+
+if __name__ == "__main__":
+    main()

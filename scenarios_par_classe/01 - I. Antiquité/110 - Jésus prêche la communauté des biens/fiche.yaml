@@ -1,7 +1,59 @@
-numero: "110"
-titre: "Jésus prêche la communauté des biens"
-resume: "Jésus formule, dans la Judée romaine, une doctrine de mise en commun des terres, des ateliers et des récoltes : le salut passe par la libération collective des pauvres."
-date_divergence: "0030"
-lieux_divergence: [{"nom": "Capharnaüm, Palestine", "latitude": 32.8800, "longitude": 35.5730}]
-source_idee: "moi"
-premisse_complete: "Vers l'an 30, Jésus ne se contente pas d'annoncer le Royaume de Dieu aux pauvres : il leur donne un langage économique systématique, transposé des analyses modernes de l'exploitation dans les réalités de la Judée romaine. Il ne parle ni de prolétariat, ni d'usines, ni de capital industriel. Il parle des journaliers privés de leur récolte, des petits paysans chassés de leurs terres par les dettes, des pêcheurs dépendants des collecteurs, des esclaves et des grands domaines qui accumulent grain, bétail et ateliers.\n\nSelon lui, la richesse créée par beaucoup ne doit pas être captée par quelques propriétaires. Celui qui possède une terre sans la travailler vit du labeur d'autrui ; celui qui prête pour saisir le champ d'un voisin vole sous couvert de la loi. Les paraboles deviennent des leçons sur la dette, les greniers, le partage de la récolte et la responsabilité des riches. Le Royaume est présenté comme une communauté concrète : mise en commun des biens, entraide organisée, libération des débiteurs et refus de toute autorité qui transforme des hommes en instruments de profit.\n\nAprès sa mort, ses disciples ne fondent pas seulement des assemblées de fidèles : ils établissent des maisons communes, des caisses de secours et des réseaux de rachat des esclaves. La nouvelle foi attire les dépossédés, les artisans et une partie des paysans, mais effraie les notables juifs comme romains. Les autorités ne voient plus seulement une secte messianique ; elles voient une doctrine capable de contester la propriété, les hiérarchies sociales et l'ordre impérial.\n\nLes siècles suivants devront trancher une contradiction durable : une Église devenue puissante peut-elle continuer à prêcher contre l'accumulation ? Si elle échoue, chaque crise de faim, de dette ou de concentration foncière peut faire renaître des mouvements qui prétendent retrouver le véritable enseignement du Christ : non la charité des riches, mais l'émancipation collective des pauvres."
+schema_version: 2
+numero: '110'
+slug: jesus-preche-la-communaute-des-biens
+titre: Jésus prêche la communauté des biens
+resume: 'Jésus formule, dans la Judée romaine, une doctrine de mise en commun des
+  terres, des ateliers et des récoltes : le salut passe par la libération collective
+  des pauvres.'
+date_divergence: '0030'
+precision_date: annee
+lieux_divergence:
+- nom: Capharnaüm, Palestine
+  latitude: 32.88
+  longitude: 35.573
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Vers l''an 30, Jésus ne se contente pas d''annoncer le Royaume
+  de Dieu aux pauvres : il leur donne un langage économique systématique, transposé
+  des analyses modernes de l''exploitation dans les réalités de la Judée romaine.
+  Il ne parle ni de prolétariat, ni d''usines, ni de capital industriel. Il parle
+  des journaliers privés de leur récolte, des petits paysans chassés de leurs terres
+  par les dettes, des pêcheurs dépendants des collecteurs, des esclaves et des grands
+  domaines qui accumulent grain, bétail et ateliers.
+
+
+  Selon lui, la richesse créée par beaucoup ne doit pas être captée par quelques propriétaires.
+  Celui qui possède une terre sans la travailler vit du labeur d''autrui ; celui qui
+  prête pour saisir le champ d''un voisin vole sous couvert de la loi. Les paraboles
+  deviennent des leçons sur la dette, les greniers, le partage de la récolte et la
+  responsabilité des riches. Le Royaume est présenté comme une communauté concrète
+  : mise en commun des biens, entraide organisée, libération des débiteurs et refus
+  de toute autorité qui transforme des hommes en instruments de profit.
+
+
+  Après sa mort, ses disciples ne fondent pas seulement des assemblées de fidèles
+  : ils établissent des maisons communes, des caisses de secours et des réseaux de
+  rachat des esclaves. La nouvelle foi attire les dépossédés, les artisans et une
+  partie des paysans, mais effraie les notables juifs comme romains. Les autorités
+  ne voient plus seulement une secte messianique ; elles voient une doctrine capable
+  de contester la propriété, les hiérarchies sociales et l''ordre impérial.
+
+
+  Les siècles suivants devront trancher une contradiction durable : une Église devenue
+  puissante peut-elle continuer à prêcher contre l''accumulation ? Si elle échoue,
+  chaque crise de faim, de dette ou de concentration foncière peut faire renaître
+  des mouvements qui prétendent retrouver le véritable enseignement du Christ : non
+  la charité des riches, mais l''émancipation collective des pauvres.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: I. Antiquité
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

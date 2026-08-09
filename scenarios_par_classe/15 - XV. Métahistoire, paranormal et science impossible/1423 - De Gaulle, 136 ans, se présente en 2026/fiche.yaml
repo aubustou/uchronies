@@ -1,6 +1,41 @@
-numero: "1423"
-titre: "De Gaulle, 136 ans, se présente en 2026"
-resume: "En 2026, Charles de Gaulle, âgé de 136 ans, annonce sa candidature à l’élection présidentielle et contraint la France à redéfinir ce qu’elle attend d’un sauveur national."
-date_divergence: "2026"
-source_idee: "moi"
-premisse_complete: "En 2026, Charles de Gaulle a 136 ans. Contre toute attente, il est encore vivant, lucide et physiquement capable de parler en public. Alors que la campagne présidentielle de 2027 commence à structurer la vie politique, il annonce qu’il sera candidat.\n\nSa candidature ne peut être traitée comme celle d’un vieil homme parmi d’autres. Pour certains Français, le fondateur de la Ve République est le recours évident face à la crise politique, à la fragmentation sociale et au sentiment de déclin national. Pour d’autres, son retour vivant constitue une anomalie inquiétante : la démocratie peut-elle encore choisir librement lorsque son plus grand fantôme réclame le pouvoir ?"
+schema_version: 2
+numero: '1423'
+slug: de-gaulle-136-ans-se-presente-en-2026
+titre: De Gaulle, 136 ans, se présente en 2026
+resume: En 2026, Charles de Gaulle, âgé de 136 ans, annonce sa candidature à l’élection
+  présidentielle et contraint la France à redéfinir ce qu’elle attend d’un sauveur
+  national.
+date_divergence: '2026'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 2026, Charles de Gaulle a 136 ans. Contre toute attente, il
+  est encore vivant, lucide et physiquement capable de parler en public. Alors que
+  la campagne présidentielle de 2027 commence à structurer la vie politique, il annonce
+  qu’il sera candidat.
+
+
+  Sa candidature ne peut être traitée comme celle d’un vieil homme parmi d’autres.
+  Pour certains Français, le fondateur de la Ve République est le recours évident
+  face à la crise politique, à la fragmentation sociale et au sentiment de déclin
+  national. Pour d’autres, son retour vivant constitue une anomalie inquiétante :
+  la démocratie peut-elle encore choisir librement lorsque son plus grand fantôme
+  réclame le pouvoir ?'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: XV. Métahistoire, paranormal et science impossible
+editorial:
+  motifs:
+  - retour-du-fondateur
+  - homme-providentiel
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections:
+  - incarnations-de-la-france

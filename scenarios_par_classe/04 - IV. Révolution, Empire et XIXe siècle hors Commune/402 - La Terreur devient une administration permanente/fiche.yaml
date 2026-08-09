@@ -1,6 +1,39 @@
-numero: "402"
-titre: "La Terreur devient une administration permanente"
-resume: "Robespierre tombe, mais les institutions d’exception survivent : comités locaux, contrôle des prix, mobilisation économique, surveillance civique et tribunaux politiques."
-date_divergence: "1793"
-source_idee: "moi"
-premisse_complete: "Robespierre tombe, mais les institutions d’exception survivent : comités locaux, surveillance civique, contrôle des prix, mobilisation économique et tribunaux politiques.\n\nLa France se stabilise comme une **république de guerre permanente**, convaincue d’être encerclée par les monarchies.\n\nElle n’est pas forcément plus sanguinaire après 1795, mais elle conserve l’idée que toute activité économique ou culturelle doit contribuer à la défense révolutionnaire.\n\nLe XXe siècle pourrait alors voir apparaître une France républicaine totalisante bien avant l’URSS : athée, militarisée, égalitaire et obsédée par la trahison intérieure."
+schema_version: 2
+numero: '402'
+slug: la-terreur-devient-une-administration-permanente
+titre: La Terreur devient une administration permanente
+resume: 'Robespierre tombe, mais les institutions d’exception survivent : comités
+  locaux, contrôle des prix, mobilisation économique, surveillance civique et tribunaux
+  politiques.'
+date_divergence: '1793'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Robespierre tombe, mais les institutions d’exception survivent
+  : comités locaux, surveillance civique, contrôle des prix, mobilisation économique
+  et tribunaux politiques.
+
+
+  La France se stabilise comme une **république de guerre permanente**, convaincue
+  d’être encerclée par les monarchies.
+
+
+  Elle n’est pas forcément plus sanguinaire après 1795, mais elle conserve l’idée
+  que toute activité économique ou culturelle doit contribuer à la défense révolutionnaire.
+
+
+  Le XXe siècle pourrait alors voir apparaître une France républicaine totalisante
+  bien avant l’URSS : athée, militarisée, égalitaire et obsédée par la trahison intérieure.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: IV. Révolution, Empire et XIXe siècle hors Commune
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

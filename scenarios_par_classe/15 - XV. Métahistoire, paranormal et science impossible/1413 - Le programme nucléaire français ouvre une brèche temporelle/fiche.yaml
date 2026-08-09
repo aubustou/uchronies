@@ -1,6 +1,42 @@
-numero: "1413"
-titre: "Le programme nucléaire français ouvre une brèche temporelle"
-resume: "Gerboise bleue ne produit pas seulement une explosion. Pendant quelques secondes, plusieurs histoires de France se superposent : armées napoléoniennes, chevaliers, France communiste, monarchie restaurée ou République gouvernée par une intelligence artificielle."
-date_divergence: "1960"
-source_idee: "moi"
-premisse_complete: "Gerboise bleue ne produit pas seulement une explosion : elle crée pendant quelques secondes une zone où plusieurs histoires de France se superposent.\n\nDes soldats aperçoivent des armées napoléoniennes, des chevaliers, une France communiste, une France monarchique et une République dirigée par une IA.\n\nLe gouvernement comprend qu’il peut utiliser les essais nucléaires pour observer d’autres futurs.\n\nLa dissuasion française repose alors non seulement sur la bombe, mais sur la capacité à choisir la branche historique la plus favorable.\n\n---"
+schema_version: 2
+numero: '1413'
+slug: le-programme-nucleaire-francais-ouvre-une-breche-temporelle
+titre: Le programme nucléaire français ouvre une brèche temporelle
+resume: 'Gerboise bleue ne produit pas seulement une explosion. Pendant quelques secondes,
+  plusieurs histoires de France se superposent : armées napoléoniennes, chevaliers,
+  France communiste, monarchie restaurée ou République gouvernée par une intelligence
+  artificielle.'
+date_divergence: '1960'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Gerboise bleue ne produit pas seulement une explosion : elle crée
+  pendant quelques secondes une zone où plusieurs histoires de France se superposent.
+
+
+  Des soldats aperçoivent des armées napoléoniennes, des chevaliers, une France communiste,
+  une France monarchique et une République dirigée par une IA.
+
+
+  Le gouvernement comprend qu’il peut utiliser les essais nucléaires pour observer
+  d’autres futurs.
+
+
+  La dissuasion française repose alors non seulement sur la bombe, mais sur la capacité
+  à choisir la branche historique la plus favorable.
+
+
+  ---'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: XV. Métahistoire, paranormal et science impossible
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

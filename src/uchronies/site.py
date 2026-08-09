@@ -16,14 +16,59 @@ import shutil
 from dataclasses import dataclass
 from pathlib import Path
 
+import yaml
+
 SOURCE_DIR = Path.cwd() / "scenarios_par_classe"
 SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
 SOURCES_FILENAME = "sources.md"
 URL_DEPOT = "https://gitlab.com/aubustou-group/uchronies"
 URL_SITE_DEFAUT = "https://aubustou-group.gitlab.io/uchronies"
 MOTIF_SCENARIO_VARIE = re.compile(r"scenario-(\d+)\.md$")
-CHAMPS_REQUIS_FICHE = frozenset({"numero", "titre", "resume", "date_divergence"})
-CHAMPS_FICHE = CHAMPS_REQUIS_FICHE | {"source_idee", "premisse_complete", "lieux_divergence"}
+CHAMPS_REQUIS_FICHE = frozenset(
+    {
+        "schema_version",
+        "numero",
+        "slug",
+        "titre",
+        "resume",
+        "date_divergence",
+        "precision_date",
+        "source_idee",
+        "publication",
+        "classement",
+        "relations",
+    }
+)
+CHAMPS_FICHE = CHAMPS_REQUIS_FICHE | {
+    "premisse_complete",
+    "lieux_divergence",
+    "editorial",
+    "entites",
+    "revision",
+    "jaquette",
+    "apport_original",
+}
+PRECISIONS_DATE = frozenset({"annee", "mois", "jour"})
+FORMATS_PUBLICATION = frozenset({"premisse", "scenario"})
+STATUTS_PUBLICATION = frozenset({"brouillon", "a_developper", "a_revoir", "publie", "archive"})
+NIVEAUX_EDITORIAUX = frozenset({"atelier", "bibliotheque", "canon"})
+PLAUSIBILITES = frozenset({"historique", "speculative", "science_impossible", "fantastique", "metahistorique"})
+ECHELLES = frozenset({"locale", "regionale", "francaise", "europeenne", "mondiale", "cosmique"})
+DOMINANTES = frozenset(
+    {
+        "politique",
+        "militaire",
+        "economique",
+        "sociale",
+        "scientifique",
+        "culturelle",
+        "religieuse",
+        "institutionnelle",
+        "infrastructurelle",
+    }
+)
+TONALITES = frozenset({"optimiste", "pessimiste", "ambigue", "satirique", "tragique", "epique"})
+TYPES_SOURCE_IDEE = frozenset({"originale", "inspiration", "adaptation", "autre"})
 
 
 @dataclass
@@ -86,23 +131,18 @@ def trouve_scenarios(dossier: Path) -> list[ScenarioDeveloppe]:
 
 
 def lit_fiche(dossier: Path) -> dict[str, object]:
-    """Lit le sous-ensemble volontairement simple de YAML utilisé par fiche.yaml.
-
-    Les valeurs sont encodées sous forme de chaînes JSON, qui sont aussi des
-    scalaires YAML valides. Le générateur reste donc sans dépendance externe.
-    """
+    """Lit une fiche YAML complète avec le chargeur sûr de PyYAML."""
     fiche = dossier / "fiche.yaml"
     if not fiche.is_file():
         return {}
-    valeurs: dict[str, object] = {}
-    for ligne in fiche.read_text(encoding="utf-8").splitlines():
-        if not ligne.strip() or ligne.lstrip().startswith("#") or ":" not in ligne:
-            continue
-        cle, valeur = ligne.split(":", 1)
-        try:
-            valeurs[cle.strip()] = json.loads(valeur.strip())
-        except json.JSONDecodeError as erreur:
-            raise ValueError(f"{fiche}: valeur YAML invalide pour {cle!r}") from erreur
+    try:
+        valeurs = yaml.safe_load(fiche.read_text(encoding="utf-8"))
+    except yaml.YAMLError as erreur:
+        raise ValueError(f"{fiche}: YAML invalide.") from erreur
+    if valeurs is None:
+        return {}
+    if not isinstance(valeurs, dict) or not all(isinstance(cle, str) for cle in valeurs):
+        raise ValueError(f"{fiche}: la fiche doit être un mapping YAML.")
     return valeurs
 
 
@@ -144,7 +184,7 @@ def lit_lieux_divergence(metadata: dict[str, object], fiche: Path) -> list[LieuD
     for index, lieu in enumerate(lieux, start=1):
         if not isinstance(lieu, dict):
             raise ValueError(f"{fiche}: lieux_divergence[{index}] doit être un objet JSON.")
-        champs_inattendus = set(lieu) - {"nom", "latitude", "longitude"}
+        champs_inattendus = set(lieu) - {"nom", "commune", "pays", "latitude", "longitude"}
         if champs_inattendus:
             raise ValueError(
                 f"{fiche}: lieux_divergence[{index}] contient des champ(s) inconnu(s) : "
@@ -163,6 +203,28 @@ def lit_lieux_divergence(metadata: dict[str, object], fiche: Path) -> list[LieuD
     return resultat
 
 
+def verifie_choix(valeur: object, champ: str, valeurs_autorisees: frozenset[str], fiche: Path) -> None:
+    if valeur not in valeurs_autorisees:
+        valeurs = ", ".join(sorted(valeurs_autorisees))
+        raise ValueError(f"{fiche}: {champ} doit être l'une des valeurs suivantes : {valeurs}.")
+
+
+def verifie_liste_texte(
+    valeur: object, champ: str, fiche: Path, valeurs_autorisees: frozenset[str] | None = None
+) -> None:
+    if not isinstance(valeur, list) or not all(isinstance(element, str) and element.strip() for element in valeur):
+        raise ValueError(f"{fiche}: {champ} doit être une liste de chaînes non vides.")
+    if valeurs_autorisees:
+        for element in valeur:
+            verifie_choix(element, champ, valeurs_autorisees, fiche)
+
+
+def verifie_mapping(valeur: object, champ: str, fiche: Path) -> dict[str, object]:
+    if not isinstance(valeur, dict):
+        raise ValueError(f"{fiche}: {champ} doit être un mapping YAML.")
+    return valeur
+
+
 def verifie_fiche(metadata: dict[str, object], fiche: Path) -> None:
     """Vérifie les règles décrites par schemas/fiche.schema.json."""
     champs_manquants = CHAMPS_REQUIS_FICHE - metadata.keys()
@@ -172,13 +234,70 @@ def verifie_fiche(metadata: dict[str, object], fiche: Path) -> None:
     if champs_inattendus:
         raise ValueError(f"{fiche}: champ(s) inconnu(s) : {', '.join(sorted(champs_inattendus))}")
 
-    for champ in CHAMPS_REQUIS_FICHE | {"source_idee", "premisse_complete"}:
+    for champ in {"numero", "slug", "titre", "resume", "date_divergence", "precision_date", "premisse_complete"}:
         if champ in metadata and not valeur_texte(metadata, champ, fiche).strip():
             raise ValueError(f"{fiche}: {champ} ne doit pas être vide.")
+    if metadata["schema_version"] != 2:
+        raise ValueError(f"{fiche}: schema_version doit valoir 2.")
     if not re.fullmatch(r"\d+", valeur_texte(metadata, "numero", fiche)):
         raise ValueError(f"{fiche}: numero ne doit contenir que des chiffres.")
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", valeur_texte(metadata, "slug", fiche)):
+        raise ValueError(f"{fiche}: slug doit être en minuscules ASCII, séparé par des tirets.")
     annee_de_date_divergence(valeur_texte(metadata, "date_divergence", fiche), fiche)
+    verifie_choix(metadata["precision_date"], "precision_date", PRECISIONS_DATE, fiche)
     lit_lieux_divergence(metadata, fiche)
+    source_idee = verifie_mapping(metadata["source_idee"], "source_idee", fiche)
+    if set(source_idee) - {"type", "auteur", "oeuvre", "element"} or "type" not in source_idee:
+        raise ValueError(f"{fiche}: source_idee contient une clé inconnue ou manque de type.")
+    verifie_choix(source_idee["type"], "source_idee.type", TYPES_SOURCE_IDEE, fiche)
+    if source_idee["type"] == "originale" and not isinstance(source_idee.get("auteur"), str):
+        raise ValueError(f"{fiche}: source_idee.auteur est requis pour une idée originale.")
+    publication = verifie_mapping(metadata["publication"], "publication", fiche)
+    if set(publication) - {"format", "statut", "niveau_editorial", "mise_en_avant", "date_creation", "date_revision"}:
+        raise ValueError(f"{fiche}: publication contient une clé inconnue.")
+    for champ, vocabulaire in (
+        ("format", FORMATS_PUBLICATION),
+        ("statut", STATUTS_PUBLICATION),
+        ("niveau_editorial", NIVEAUX_EDITORIAUX),
+    ):
+        if champ not in publication:
+            raise ValueError(f"{fiche}: publication.{champ} est requis.")
+        verifie_choix(publication[champ], f"publication.{champ}", vocabulaire, fiche)
+    if "mise_en_avant" in publication and not isinstance(publication["mise_en_avant"], bool):
+        raise ValueError(f"{fiche}: publication.mise_en_avant doit être un booléen.")
+    classement = verifie_mapping(metadata["classement"], "classement", fiche)
+    if set(classement) - {"classe", "periode", "plausibilite", "echelle", "dominantes", "tonalites"}:
+        raise ValueError(f"{fiche}: classement contient une clé inconnue.")
+    if not isinstance(classement.get("classe"), str) or not classement["classe"].strip():
+        raise ValueError(f"{fiche}: classement.classe est requis.")
+    for champ, vocabulaire in (("plausibilite", PLAUSIBILITES), ("echelle", ECHELLES)):
+        if champ in classement:
+            verifie_choix(classement[champ], f"classement.{champ}", vocabulaire, fiche)
+    for champ, vocabulaire in (("dominantes", DOMINANTES), ("tonalites", TONALITES)):
+        if champ in classement:
+            verifie_liste_texte(classement[champ], f"classement.{champ}", fiche, vocabulaire)
+    relations = verifie_mapping(metadata["relations"], "relations", fiche)
+    if set(relations) - {"variantes", "scenarios_apparentes", "collections"}:
+        raise ValueError(f"{fiche}: relations contient une clé inconnue.")
+    for champ in ("variantes", "scenarios_apparentes", "collections"):
+        if champ not in relations:
+            raise ValueError(f"{fiche}: relations.{champ} est requis.")
+        verifie_liste_texte(relations[champ], f"relations.{champ}", fiche)
+    editorial = metadata.get("editorial")
+    if publication["niveau_editorial"] in {"canon", "bibliotheque"}:
+        editorial = verifie_mapping(editorial, "editorial", fiche)
+        for champ in ("question_centrale", "singularite", "motifs"):
+            if champ not in editorial:
+                raise ValueError(f"{fiche}: editorial.{champ} est requis pour ce niveau éditorial.")
+    if editorial is not None:
+        editorial = verifie_mapping(editorial, "editorial", fiche)
+        if set(editorial) - {"question_centrale", "singularite", "conflit_structurant", "motifs"}:
+            raise ValueError(f"{fiche}: editorial contient une clé inconnue.")
+        for champ in ("question_centrale", "singularite", "conflit_structurant"):
+            if champ in editorial:
+                valeur_texte(editorial, champ, fiche)
+        if "motifs" in editorial:
+            verifie_liste_texte(editorial["motifs"], "editorial.motifs", fiche)
 
 
 def annee_de_date_divergence(date: str, fiche: Path) -> int:
@@ -189,6 +308,15 @@ def annee_de_date_divergence(date: str, fiche: Path) -> int:
             f"{fiche}: date_divergence doit être une année ou une date ISO (par exemple 1789, 1914-07-31 ou -0052)."
         )
     return int(correspondance.group(1))
+
+
+def source_idee_vers_texte(source_idee: object) -> str:
+    """Produit un libellé compact pour l'outil d'atelier."""
+    if not isinstance(source_idee, dict):
+        return ""
+    if source_idee.get("type") == "originale":
+        return str(source_idee.get("auteur", "moi"))
+    return str(source_idee.get("oeuvre") or source_idee.get("auteur") or source_idee.get("type"))
 
 
 def charge_uchronies(source: Path = SOURCE_DIR) -> list[Uchronie]:
@@ -218,7 +346,7 @@ def charge_uchronies(source: Path = SOURCE_DIR) -> list[Uchronie]:
                 dossier=fiche_path.parent,
                 resume=valeur_texte(metadata, "resume", fiche_path),
                 date_divergence=valeur_texte(metadata, "date_divergence", fiche_path),
-                source_idee=valeur_texte(metadata, "source_idee", fiche_path) if "source_idee" in metadata else "moi",
+                source_idee=source_idee_vers_texte(metadata["source_idee"]),
                 annee_divergence=annee_de_date_divergence(
                     valeur_texte(metadata, "date_divergence", fiche_path), fiche_path
                 ),

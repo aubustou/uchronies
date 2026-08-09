@@ -1,6 +1,28 @@
-numero: "308"
-titre: "Les colonies françaises deviennent une Frontier américaine"
-resume: "Les colonies ne sont plus seulement administrées depuis Paris. Elles deviennent des territoires de peuplement, d’expérimentation sociale et d’ascension individuelle, comparables à la frontière américaine."
-date_divergence: "1848"
-source_idee: "moi"
-premisse_complete: "Non plus seulement des possessions administrées depuis Paris, mais des territoires de peuplement, d’expérimentation sociale et d’ascension individuelle. Cela produit une France transcontinentale, très peu jacobine dans les faits, mais probablement encore plus jacobine dans son discours."
+schema_version: 2
+numero: '308'
+slug: les-colonies-francaises-deviennent-une-frontier-americaine
+titre: Les colonies françaises deviennent une Frontier américaine
+resume: Les colonies ne sont plus seulement administrées depuis Paris. Elles deviennent
+  des territoires de peuplement, d’expérimentation sociale et d’ascension individuelle,
+  comparables à la frontière américaine.
+date_divergence: '1848'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Non plus seulement des possessions administrées depuis Paris, mais
+  des territoires de peuplement, d’expérimentation sociale et d’ascension individuelle.
+  Cela produit une France transcontinentale, très peu jacobine dans les faits, mais
+  probablement encore plus jacobine dans son discours.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: III. Renaissance, Ancien Régime et débuts de la modernité
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

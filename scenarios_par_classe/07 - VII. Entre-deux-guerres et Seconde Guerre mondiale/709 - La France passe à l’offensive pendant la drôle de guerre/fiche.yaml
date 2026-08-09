@@ -1,5 +1,23 @@
-numero: "709"
-titre: "La France passe à l’offensive pendant la drôle de guerre"
-resume: "En septembre 1939, la France lance une offensive générale en Sarre. Elle retire à Hitler le contrôle du calendrier stratégique et évite la catastrophe de 1940."
-date_divergence: "1939-09"
-source_idee: "moi"
+schema_version: 2
+numero: '709'
+slug: la-france-passe-a-loffensive-pendant-la-drole-de-guerre
+titre: La France passe à l’offensive pendant la drôle de guerre
+resume: En septembre 1939, la France lance une offensive générale en Sarre. Elle retire
+  à Hitler le contrôle du calendrier stratégique et évite la catastrophe de 1940.
+date_divergence: 1939-09
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: VII. Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

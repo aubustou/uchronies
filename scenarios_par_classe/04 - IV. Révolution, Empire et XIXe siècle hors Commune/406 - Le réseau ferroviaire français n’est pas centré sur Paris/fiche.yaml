@@ -1,7 +1,37 @@
-numero: "406"
-titre: "Le réseau ferroviaire français n’est pas centré sur Paris"
-resume: "À l’automne 1840, une coalition impose un maillage ferroviaire transversal ; la France devient une constellation de métropoles plutôt qu’un pays organisé autour de Paris."
-date_divergence: "1840"
-source_idee: "moi"
-premisse_complete: "À l’automne 1840, dans le contexte de tensions européennes, une coalition de députés de province, d’officiers, d’ingénieurs et de négociants modifie la préparation de la loi ferroviaire. La loi du 11 juin 1842 conserve le financement mixte historique, mais impose un maillage national : Bordeaux-Lyon, Nantes-Strasbourg, Lille-Marseille et Toulouse-Clermont-Ferrand. En donnant aux échanges, aux armées et aux capitaux des itinéraires qui évitent Paris, elle consolide Lyon, Lille, Marseille, Bordeaux, Nantes et Dijon. La France reste unitaire, mais son pouvoir économique, culturel et administratif se répartit durablement entre plusieurs métropoles ; en 1940, puis dans la France contemporaine, la perte de Paris ne paralyse plus le pays."
-lieux_divergence: [{"nom": "Palais Bourbon, Paris, France", "latitude": 48.8619, "longitude": 2.3185}]
+schema_version: 2
+numero: '406'
+slug: le-reseau-ferroviaire-francais-nest-pas-centre-sur-paris
+titre: Le réseau ferroviaire français n’est pas centré sur Paris
+resume: À l’automne 1840, une coalition impose un maillage ferroviaire transversal
+  ; la France devient une constellation de métropoles plutôt qu’un pays organisé autour
+  de Paris.
+date_divergence: '1840'
+precision_date: annee
+lieux_divergence:
+- nom: Palais Bourbon, Paris, France
+  latitude: 48.8619
+  longitude: 2.3185
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'À l’automne 1840, dans le contexte de tensions européennes, une
+  coalition de députés de province, d’officiers, d’ingénieurs et de négociants modifie
+  la préparation de la loi ferroviaire. La loi du 11 juin 1842 conserve le financement
+  mixte historique, mais impose un maillage national : Bordeaux-Lyon, Nantes-Strasbourg,
+  Lille-Marseille et Toulouse-Clermont-Ferrand. En donnant aux échanges, aux armées
+  et aux capitaux des itinéraires qui évitent Paris, elle consolide Lyon, Lille, Marseille,
+  Bordeaux, Nantes et Dijon. La France reste unitaire, mais son pouvoir économique,
+  culturel et administratif se répartit durablement entre plusieurs métropoles ; en
+  1940, puis dans la France contemporaine, la perte de Paris ne paralyse plus le pays.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: IV. Révolution, Empire et XIXe siècle hors Commune
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

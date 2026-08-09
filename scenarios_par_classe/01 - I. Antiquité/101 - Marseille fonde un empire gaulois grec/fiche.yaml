@@ -1,7 +1,38 @@
-numero: "101"
-titre: "Marseille fonde un empire gaulois grec"
-resume: "Massalia résiste à César et étend ses colonies commerciales : la future France méridionale entre dans une civilisation gréco-celtique."
-date_divergence: "-0600"
-lieux_divergence: [{"nom": "Marseille (Massalia, France)", "latitude": 43.2965, "longitude": 5.3698}]
-source_idee: "moi"
-premisse_complete: "Massalia résiste victorieusement à César pendant la guerre civile romaine. Profitant de l’affaiblissement de Rome, la cité étend son réseau de colonies commerciales le long du Rhône, de la Garonne et de la façade méditerranéenne.\n\nLes élites gauloises se mettent à parler grec plutôt que latin. L’écriture grecque devient la norme administrative, les dieux celtiques sont identifiés aux dieux helléniques et la future France méridionale entre dans une civilisation gréco-celtique.\n\nLugdunum, Tolosa et Burdigala deviennent les grandes rivales d’une Marseille impériale."
+schema_version: 2
+numero: '101'
+slug: marseille-fonde-un-empire-gaulois-grec
+titre: Marseille fonde un empire gaulois grec
+resume: 'Massalia résiste à César et étend ses colonies commerciales : la future France
+  méridionale entre dans une civilisation gréco-celtique.'
+date_divergence: '-0600'
+precision_date: annee
+lieux_divergence:
+- nom: Marseille (Massalia, France)
+  latitude: 43.2965
+  longitude: 5.3698
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Massalia résiste victorieusement à César pendant la guerre civile
+  romaine. Profitant de l’affaiblissement de Rome, la cité étend son réseau de colonies
+  commerciales le long du Rhône, de la Garonne et de la façade méditerranéenne.
+
+
+  Les élites gauloises se mettent à parler grec plutôt que latin. L’écriture grecque
+  devient la norme administrative, les dieux celtiques sont identifiés aux dieux helléniques
+  et la future France méridionale entre dans une civilisation gréco-celtique.
+
+
+  Lugdunum, Tolosa et Burdigala deviennent les grandes rivales d’une Marseille impériale.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: I. Antiquité
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

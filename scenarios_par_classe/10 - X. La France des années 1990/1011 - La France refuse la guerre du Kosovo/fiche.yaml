@@ -1,6 +1,38 @@
-numero: "1011"
-titre: "La France refuse la guerre du Kosovo"
-resume: "Chirac estime que l’OTAN ne peut bombarder la Serbie sans mandat explicite de l’ONU. Paris bloque l’usage de certaines structures alliées et refuse plusieurs facilités militaires."
-date_divergence: "1999"
-source_idee: "moi"
-premisse_complete: "Chirac considère que l’OTAN ne peut bombarder la Serbie sans mandat explicite des Nations unies. La France bloque l’usage des structures atlantiques et refuse le survol de son territoire par certaines missions.\n\nL’Alliance atlantique entre en crise. Washington et Londres conduisent l’opération sans Paris, tandis que l’Allemagne hésite à s’engager.\n\nLa France se rapproche diplomatiquement de la Russie et devient le chef d’un camp européen hostile aux interventions humanitaires occidentales.\n\nLa rupture avec les États-Unis, historiquement visible en 2003, se produit dès 1999."
+schema_version: 2
+numero: '1011'
+slug: la-france-refuse-la-guerre-du-kosovo
+titre: La France refuse la guerre du Kosovo
+resume: Chirac estime que l’OTAN ne peut bombarder la Serbie sans mandat explicite
+  de l’ONU. Paris bloque l’usage de certaines structures alliées et refuse plusieurs
+  facilités militaires.
+date_divergence: '1999'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Chirac considère que l’OTAN ne peut bombarder la Serbie sans mandat
+  explicite des Nations unies. La France bloque l’usage des structures atlantiques
+  et refuse le survol de son territoire par certaines missions.
+
+
+  L’Alliance atlantique entre en crise. Washington et Londres conduisent l’opération
+  sans Paris, tandis que l’Allemagne hésite à s’engager.
+
+
+  La France se rapproche diplomatiquement de la Russie et devient le chef d’un camp
+  européen hostile aux interventions humanitaires occidentales.
+
+
+  La rupture avec les États-Unis, historiquement visible en 2003, se produit dès 1999.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: X. La France des années 1990
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

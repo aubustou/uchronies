@@ -1,6 +1,28 @@
-numero: "1120"
-titre: "La Guadeloupe renverse la République"
-resume: "Une insurrection en Guadeloupe entraîne une vague indépendantiste qui bouleverse la France d’outre-mer."
-date_divergence: "2009"
-source_idee: "ChatGPT"
-premisse_complete: "La grève générale de 2009 débouche sur une insurrection. Les forces de l’ordre ouvrent le feu, provoquant des dizaines de morts ; la Guadeloupe proclame son indépendance, bientôt suivie par la Martinique. La Nouvelle-Calédonie et la Polynésie exigent à leur tour un référendum, tandis que la Guyane devient le centre stratégique d’une République française réduite mais toujours dotée d’une base spatiale."
+schema_version: 2
+numero: '1120'
+slug: la-guadeloupe-renverse-la-republique
+titre: La Guadeloupe renverse la République
+resume: Une insurrection en Guadeloupe entraîne une vague indépendantiste qui bouleverse
+  la France d’outre-mer.
+date_divergence: '2009'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: La grève générale de 2009 débouche sur une insurrection. Les forces
+  de l’ordre ouvrent le feu, provoquant des dizaines de morts ; la Guadeloupe proclame
+  son indépendance, bientôt suivie par la Martinique. La Nouvelle-Calédonie et la
+  Polynésie exigent à leur tour un référendum, tandis que la Guyane devient le centre
+  stratégique d’une République française réduite mais toujours dotée d’une base spatiale.
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: XI. La France des années 2000
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

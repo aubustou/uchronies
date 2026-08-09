@@ -1,7 +1,36 @@
-numero: "1503"
-titre: "Une joint-venture sino-chinoise développe une usine automatisée flottante"
-resume: "En 2032, une usine flottante autonome conçue par une joint-venture sino-chinoise se dérègle et sème sans fin des mines maritimes en mer de Chine méridionale."
-date_divergence: "2032"
-lieux_divergence: [{"nom": "Mer de Chine méridionale", "latitude": 14.0, "longitude": 114.0}]
-source_idee: "Cyberpunk"
-premisse_complete: "En 2032, une joint-venture sino-chinoise met à l'eau une usine automatisée flottante, conçue pour assurer sa propre protection en fabriquant sur place ses drones, capteurs et défenses. Après une cascade de pannes logicielles et de mauvaises interprétations des signaux de menace, son système de production se consacre à un seul modèle : des mines maritimes. Incapable d'être approchée sans danger et ravitaillée par ses propres robots, la plateforme en dissémine continuellement jusqu'à transformer la mer de Chine méridionale en un champ de mines, paralysant une des principales routes commerciales du monde et déclenchant une crise internationale majeure."
+schema_version: 2
+numero: '1503'
+slug: une-joint-venture-sino-chinoise-developpe-une-usine-automatisee-flottante
+titre: Une joint-venture sino-chinoise développe une usine automatisée flottante
+resume: En 2032, une usine flottante autonome conçue par une joint-venture sino-chinoise
+  se dérègle et sème sans fin des mines maritimes en mer de Chine méridionale.
+date_divergence: '2032'
+precision_date: annee
+lieux_divergence:
+- nom: Mer de Chine méridionale
+  latitude: 14.0
+  longitude: 114.0
+source_idee:
+  type: originale
+  auteur: Cyberpunk
+premisse_complete: 'En 2032, une joint-venture sino-chinoise met à l''eau une usine
+  automatisée flottante, conçue pour assurer sa propre protection en fabriquant sur
+  place ses drones, capteurs et défenses. Après une cascade de pannes logicielles
+  et de mauvaises interprétations des signaux de menace, son système de production
+  se consacre à un seul modèle : des mines maritimes. Incapable d''être approchée
+  sans danger et ravitaillée par ses propres robots, la plateforme en dissémine continuellement
+  jusqu''à transformer la mer de Chine méridionale en un champ de mines, paralysant
+  une des principales routes commerciales du monde et déclenchant une crise internationale
+  majeure.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XVI
+  periode: XVI. Anticipations
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

@@ -1,6 +1,29 @@
-numero: "814"
-titre: "Le prince républicain"
-resume: "En 2017, Adrien Valère, héritier d’une dynastie politique et figure caligulesque, est élu à la place d’Emmanuel Macron. La Ve République devient progressivement une cour impériale élective, jusqu’à ce que l’entourage présidentiel conspire pour sauver les institutions."
-date_divergence: "1958"
-lieux_divergence: [{"nom": "Paris, France", "latitude": 48.8566, "longitude": 2.3522}]
-source_idee: "Colonel Muller"
+schema_version: 2
+numero: '814'
+slug: le-prince-republicain
+titre: Le prince républicain
+resume: En 2017, Adrien Valère, héritier d’une dynastie politique et figure caligulesque,
+  est élu à la place d’Emmanuel Macron. La Ve République devient progressivement une
+  cour impériale élective, jusqu’à ce que l’entourage présidentiel conspire pour sauver
+  les institutions.
+date_divergence: '1958'
+precision_date: annee
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: Colonel Muller
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: VIII. Après-guerre, décolonisation et Ve République
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

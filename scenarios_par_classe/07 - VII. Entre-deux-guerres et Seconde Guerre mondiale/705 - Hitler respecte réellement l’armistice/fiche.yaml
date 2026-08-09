@@ -1,6 +1,49 @@
-numero: "705"
-titre: "Hitler respecte réellement l’armistice"
-resume: "La zone libre n’est jamais envahie en 1942. Vichy conserve l’Afrique du Nord, sa flotte et une armée limitée."
-date_divergence: "1940-06"
-source_idee: "moi"
-premisse_complete: "L’Allemagne n’envahit jamais la zone libre en 1942. Vichy conserve l’Afrique du Nord, sa flotte et une armée réduite.\n\nLe régime développe une autonomie croissante et devient un allié récalcitrant, comparable à la Hongrie ou à la Finlande, mais sans entrer officiellement en guerre contre les Alliés.\n\nÀ mesure que l’Allemagne s’affaiblit, Vichy négocie secrètement son retournement. En 1944, Pétain ou Darlan prétend rejoindre les vainqueurs.\n\nLa Libération devient alors presque une guerre civile diplomatique entre :\n\n- la France libre de De Gaulle ;\n- l’État français retourné ;\n- les résistances intérieures ;\n- les Américains, qui préfèrent peut-être une transition conservatrice.\n\nLa légitimité républicaine ne s’impose pas naturellement."
+schema_version: 2
+numero: '705'
+slug: hitler-respecte-reellement-larmistice
+titre: Hitler respecte réellement l’armistice
+resume: La zone libre n’est jamais envahie en 1942. Vichy conserve l’Afrique du Nord,
+  sa flotte et une armée limitée.
+date_divergence: 1940-06
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'L’Allemagne n’envahit jamais la zone libre en 1942. Vichy conserve
+  l’Afrique du Nord, sa flotte et une armée réduite.
+
+
+  Le régime développe une autonomie croissante et devient un allié récalcitrant, comparable
+  à la Hongrie ou à la Finlande, mais sans entrer officiellement en guerre contre
+  les Alliés.
+
+
+  À mesure que l’Allemagne s’affaiblit, Vichy négocie secrètement son retournement.
+  En 1944, Pétain ou Darlan prétend rejoindre les vainqueurs.
+
+
+  La Libération devient alors presque une guerre civile diplomatique entre :
+
+
+  - la France libre de De Gaulle ;
+
+  - l’État français retourné ;
+
+  - les résistances intérieures ;
+
+  - les Américains, qui préfèrent peut-être une transition conservatrice.
+
+
+  La légitimité républicaine ne s’impose pas naturellement.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: VII. Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

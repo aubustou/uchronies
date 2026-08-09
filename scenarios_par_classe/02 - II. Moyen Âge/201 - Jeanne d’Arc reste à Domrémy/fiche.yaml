@@ -1,6 +1,28 @@
-numero: "201"
-titre: "Jeanne d’Arc reste à Domrémy"
-resume: "Sans Jeanne d’Arc ni campagne de Yolande d’Anjou, Henri VI devient réellement roi de France et d’Angleterre ; Paris absorbe la monarchie, tandis que l’île reste une périphérie de pêcheurs et d’éleveurs de moutons."
-date_divergence: "1429"
-lieux_divergence: [{"nom": "Domrémy-la-Pucelle, France", "latitude": 48.4486, "longitude": 5.6764}]
-source_idee: "magazine Guerres et Histoires"
+schema_version: 2
+numero: '201'
+slug: jeanne-darc-reste-a-domremy
+titre: Jeanne d’Arc reste à Domrémy
+resume: Sans Jeanne d’Arc ni campagne de Yolande d’Anjou, Henri VI devient réellement
+  roi de France et d’Angleterre ; Paris absorbe la monarchie, tandis que l’île reste
+  une périphérie de pêcheurs et d’éleveurs de moutons.
+date_divergence: '1429'
+precision_date: annee
+lieux_divergence:
+- nom: Domrémy-la-Pucelle, France
+  latitude: 48.4486
+  longitude: 5.6764
+source_idee:
+  type: originale
+  auteur: magazine Guerres et Histoires
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: II. Moyen Âge
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

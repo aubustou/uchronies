@@ -1,6 +1,39 @@
-numero: "1007"
-titre: "Les attentats de 1995 installent un état d’urgence durable"
-resume: "Une nouvelle vague d’attaques frappe transports, écoles et administrations. Le gouvernement renforce les contrôles, la surveillance des lieux de culte et les expulsions administratives."
-date_divergence: "1995"
-source_idee: "moi"
-premisse_complete: "Après les attaques attribuées aux réseaux islamistes algériens, une nouvelle vague d’attentats frappe transports, écoles et administrations.\n\nLe gouvernement instaure un état d’urgence national, renforce les contrôles d’identité, surveille les mosquées et permet l’expulsion rapide des étrangers soupçonnés de liens avec les groupes armés.\n\nLa législation antiterroriste des années 2000 apparaît avec une décennie d’avance. La société française entre plus tôt dans le conflit entre sécurité, immigration, islam et libertés publiques.\n\nPasqua devient la figure centrale de la droite et peut sérieusement viser l’Élysée."
+schema_version: 2
+numero: '1007'
+slug: les-attentats-de-1995-installent-un-etat-durgence-durable
+titre: Les attentats de 1995 installent un état d’urgence durable
+resume: Une nouvelle vague d’attaques frappe transports, écoles et administrations.
+  Le gouvernement renforce les contrôles, la surveillance des lieux de culte et les
+  expulsions administratives.
+date_divergence: '1995'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Après les attaques attribuées aux réseaux islamistes algériens,
+  une nouvelle vague d’attentats frappe transports, écoles et administrations.
+
+
+  Le gouvernement instaure un état d’urgence national, renforce les contrôles d’identité,
+  surveille les mosquées et permet l’expulsion rapide des étrangers soupçonnés de
+  liens avec les groupes armés.
+
+
+  La législation antiterroriste des années 2000 apparaît avec une décennie d’avance.
+  La société française entre plus tôt dans le conflit entre sécurité, immigration,
+  islam et libertés publiques.
+
+
+  Pasqua devient la figure centrale de la droite et peut sérieusement viser l’Élysée.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: X. La France des années 1990
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

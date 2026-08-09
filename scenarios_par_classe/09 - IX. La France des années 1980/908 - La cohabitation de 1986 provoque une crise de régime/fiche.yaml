@@ -1,6 +1,34 @@
-numero: "908"
-titre: "La cohabitation de 1986 provoque une crise de régime"
-resume: "Mitterrand refuse de nommer Chirac à Matignon, considérant que la Constitution ne l’y oblige pas. La droite parle de coup de force."
-date_divergence: "1986"
-source_idee: "moi"
-premisse_complete: "Mitterrand refuse de nommer Chirac à Matignon, estimant que la Constitution ne l’y oblige pas. La droite dénonce un coup de force présidentiel.\n\nManifestations, grèves administratives et recours constitutionnels paralysent le pays. L’armée et les préfets reçoivent des instructions contradictoires.\n\nLa crise aboutit soit à la démission de Mitterrand, soit à une VIe République clarifiant les pouvoirs du président et du Parlement. La cohabitation n’entre jamais dans les usages : elle devient le traumatisme fondateur d’un nouveau régime."
+schema_version: 2
+numero: '908'
+slug: la-cohabitation-de-1986-provoque-une-crise-de-regime
+titre: La cohabitation de 1986 provoque une crise de régime
+resume: Mitterrand refuse de nommer Chirac à Matignon, considérant que la Constitution
+  ne l’y oblige pas. La droite parle de coup de force.
+date_divergence: '1986'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Mitterrand refuse de nommer Chirac à Matignon, estimant que la
+  Constitution ne l’y oblige pas. La droite dénonce un coup de force présidentiel.
+
+
+  Manifestations, grèves administratives et recours constitutionnels paralysent le
+  pays. L’armée et les préfets reçoivent des instructions contradictoires.
+
+
+  La crise aboutit soit à la démission de Mitterrand, soit à une VIe République clarifiant
+  les pouvoirs du président et du Parlement. La cohabitation n’entre jamais dans les
+  usages : elle devient le traumatisme fondateur d’un nouveau régime.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IX
+  periode: IX. La France des années 1980
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

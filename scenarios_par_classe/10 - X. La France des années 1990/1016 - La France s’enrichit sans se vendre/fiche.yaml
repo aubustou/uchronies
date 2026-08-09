@@ -1,7 +1,42 @@
-numero: "1016"
-titre: "La France s’enrichit sans se vendre"
-resume: "Après le rattrapage de 2001, la France modernise son économie sans abandonner ses protections sociales, territoriales et industrielles à la concentration financière."
-date_divergence: "1993"
-lieux_divergence: [{"nom": "Paris, France", "latitude": 48.8566, "longitude": 2.3522}]
-source_idee: "moi"
-premisse_complete: "En 2001, la France sort de cinquante années de ralentissement volontaire. Elle doit moderniser ses réseaux, ses hôpitaux et ses industries, mais refuse que ce rattrapage livre le pays aux grandes fortunes, aux chaînes mondiales et aux marchés financiers.\n\nL’État ouvre progressivement le commerce, finance les infrastructures et organise le transfert de technologies, tout en protégeant les petites entreprises, les territoires et la maîtrise publique du crédit. Les entreprises étrangères peuvent entrer, à condition de produire, former et transmettre leurs savoir-faire.\n\nLa France devient plus riche, plus équipée et plus connectée ; elle reste cependant une économie moins spectaculaire que ses voisines, où le droit de posséder ne donne pas le droit d’acheter la société."
+schema_version: 2
+numero: '1016'
+slug: la-france-senrichit-sans-se-vendre
+titre: La France s’enrichit sans se vendre
+resume: Après le rattrapage de 2001, la France modernise son économie sans abandonner
+  ses protections sociales, territoriales et industrielles à la concentration financière.
+date_divergence: '1993'
+precision_date: annee
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 2001, la France sort de cinquante années de ralentissement
+  volontaire. Elle doit moderniser ses réseaux, ses hôpitaux et ses industries, mais
+  refuse que ce rattrapage livre le pays aux grandes fortunes, aux chaînes mondiales
+  et aux marchés financiers.
+
+
+  L’État ouvre progressivement le commerce, finance les infrastructures et organise
+  le transfert de technologies, tout en protégeant les petites entreprises, les territoires
+  et la maîtrise publique du crédit. Les entreprises étrangères peuvent entrer, à
+  condition de produire, former et transmettre leurs savoir-faire.
+
+
+  La France devient plus riche, plus équipée et plus connectée ; elle reste cependant
+  une économie moins spectaculaire que ses voisines, où le droit de posséder ne donne
+  pas le droit d’acheter la société.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: X. La France des années 1990
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

@@ -1,7 +1,40 @@
-numero: "314"
-titre: "Rabelais théorise le collectivisme"
-resume: "À Lyon, en 1532, Rabelais transforme la dépossession d’un métayer en traité des biens nourriciers communs ; le thélémisme ouvre la voie à une France de communes agricoles et coopératives."
-date_divergence: "1532"
-source_idee: "moi"
-premisse_complete: "À l’automne 1532, médecin à l’Hôtel-Dieu de Lyon, François Rabelais soigne un métayer du Beaujolais dont la paroisse, après avoir vendu son seigle pour payer redevances et dettes, manque de pain. Bouleversé par cette dépossession, il publie anonymement au début de 1533 un traité satirique, *De la bonne grange, du gouvernement des laboureurs et de la liberté des ventres*. Il y distingue les biens personnels des « biens nourriciers » — terres, moulins, greniers et grands outils — qui doivent revenir à la communauté de ceux qui les travaillent. Diffusée par les foires et les villages, cette doctrine de réserves communes, de comptes publics et de responsables révocables transforme la Thélème rabelaisienne en tradition politique : des campagnes aux villes, la France devient progressivement une république de communes et de coopératives, dont Marx doit ensuite penser les forces autant que les limites."
-lieux_divergence: [{"nom": "Hôtel-Dieu de Lyon, France", "latitude": 45.7588, "longitude": 4.8368}]
+schema_version: 2
+numero: '314'
+slug: rabelais-theorise-le-collectivisme
+titre: Rabelais théorise le collectivisme
+resume: À Lyon, en 1532, Rabelais transforme la dépossession d’un métayer en traité
+  des biens nourriciers communs ; le thélémisme ouvre la voie à une France de communes
+  agricoles et coopératives.
+date_divergence: '1532'
+precision_date: annee
+lieux_divergence:
+- nom: Hôtel-Dieu de Lyon, France
+  latitude: 45.7588
+  longitude: 4.8368
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'À l’automne 1532, médecin à l’Hôtel-Dieu de Lyon, François Rabelais
+  soigne un métayer du Beaujolais dont la paroisse, après avoir vendu son seigle pour
+  payer redevances et dettes, manque de pain. Bouleversé par cette dépossession, il
+  publie anonymement au début de 1533 un traité satirique, *De la bonne grange, du
+  gouvernement des laboureurs et de la liberté des ventres*. Il y distingue les biens
+  personnels des « biens nourriciers » — terres, moulins, greniers et grands outils
+  — qui doivent revenir à la communauté de ceux qui les travaillent. Diffusée par
+  les foires et les villages, cette doctrine de réserves communes, de comptes publics
+  et de responsables révocables transforme la Thélème rabelaisienne en tradition politique
+  : des campagnes aux villes, la France devient progressivement une république de
+  communes et de coopératives, dont Marx doit ensuite penser les forces autant que
+  les limites.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: III. Renaissance, Ancien Régime et débuts de la modernité
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

@@ -1,6 +1,35 @@
-numero: "202"
-titre: "Syagrius fonde une Nouvelle Rome en Gaule"
-resume: "Le domaine gallo-romain de Syagrius survit à Clovis et préserve un État romain entre la Loire, la Somme et la Seine."
-date_divergence: "486"
-source_idee: "moi"
-premisse_complete: "Le domaine gallo-romain de Syagrius résiste à Clovis après 486. Grâce au soutien des évêques, des cités et de contingents bretons, il préserve un État romain entre la Loire, la Somme et la Seine.\n\nSoissons devient la capitale d’une république ou d’un empire romain occidental miniature. Les Francs sont progressivement intégrés comme soldats fédérés plutôt que comme conquérants.\n\nLa Gaule du Nord demeure latine, administrative et chrétienne, tandis que les royaumes germaniques voisins finissent par l’imiter."
+schema_version: 2
+numero: '202'
+slug: syagrius-fonde-une-nouvelle-rome-en-gaule
+titre: Syagrius fonde une Nouvelle Rome en Gaule
+resume: Le domaine gallo-romain de Syagrius survit à Clovis et préserve un État romain
+  entre la Loire, la Somme et la Seine.
+date_divergence: '486'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le domaine gallo-romain de Syagrius résiste à Clovis après 486.
+  Grâce au soutien des évêques, des cités et de contingents bretons, il préserve un
+  État romain entre la Loire, la Somme et la Seine.
+
+
+  Soissons devient la capitale d’une république ou d’un empire romain occidental miniature.
+  Les Francs sont progressivement intégrés comme soldats fédérés plutôt que comme
+  conquérants.
+
+
+  La Gaule du Nord demeure latine, administrative et chrétienne, tandis que les royaumes
+  germaniques voisins finissent par l’imiter.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: II. Moyen Âge
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

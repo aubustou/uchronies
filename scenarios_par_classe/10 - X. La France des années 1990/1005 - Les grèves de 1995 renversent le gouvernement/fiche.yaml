@@ -1,6 +1,34 @@
-numero: "1005"
-titre: "Les grèves de 1995 renversent le gouvernement"
-resume: "Le mouvement s’étend aux salariés du privé, aux étudiants et aux services essentiels. Les syndicats réclament le retrait du plan Juppé puis la dissolution."
-date_divergence: "1995"
-source_idee: "moi"
-premisse_complete: "Le mouvement ne s’épuise pas. Les cheminots, fonctionnaires, étudiants et salariés du privé coordonnent leurs actions. Une partie des syndicats réclame le retrait complet du plan Juppé, puis la dissolution de l’Assemblée.\n\nChirac finit par céder et renvoie Juppé. Mais la victoire sociale déclenche une vague durable d’occupations, de grèves reconductibles et de conseils locaux.\n\nLa France entre dans une période de **démocratie sociale conflictuelle**, où chaque réforme majeure doit être négociée avec une sorte de parlement informel des syndicats."
+schema_version: 2
+numero: '1005'
+slug: les-greves-de-1995-renversent-le-gouvernement
+titre: Les grèves de 1995 renversent le gouvernement
+resume: Le mouvement s’étend aux salariés du privé, aux étudiants et aux services
+  essentiels. Les syndicats réclament le retrait du plan Juppé puis la dissolution.
+date_divergence: '1995'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le mouvement ne s’épuise pas. Les cheminots, fonctionnaires, étudiants
+  et salariés du privé coordonnent leurs actions. Une partie des syndicats réclame
+  le retrait complet du plan Juppé, puis la dissolution de l’Assemblée.
+
+
+  Chirac finit par céder et renvoie Juppé. Mais la victoire sociale déclenche une
+  vague durable d’occupations, de grèves reconductibles et de conseils locaux.
+
+
+  La France entre dans une période de **démocratie sociale conflictuelle**, où chaque
+  réforme majeure doit être négociée avec une sorte de parlement informel des syndicats.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: X. La France des années 1990
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

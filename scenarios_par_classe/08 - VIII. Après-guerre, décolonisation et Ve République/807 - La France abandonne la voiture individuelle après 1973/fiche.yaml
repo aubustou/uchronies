@@ -1,6 +1,39 @@
-numero: "807"
-titre: "La France abandonne la voiture individuelle après 1973"
-resume: "Le choc pétrolier entraîne une priorité absolue au train, au tramway, aux villes denses et aux véhicules partagés. Les autoroutes périurbaines sont limitées et les villes nouvelles construites autour des gares."
-date_divergence: "1973"
-source_idee: "moi"
-premisse_complete: "Le choc pétrolier conduit à une décision extrême : priorité nationale au train, au tramway, aux villes denses et aux petites voitures partagées.\n\nLes autoroutes périurbaines sont limitées. Les villes nouvelles sont construites autour de gares. L’industrie automobile devient spécialisée dans les transports collectifs, les véhicules utilitaires et les microvoitures.\n\nEn 2000, la France est moins dépendante du pétrole, ses banlieues sont moins étalées et ses constructeurs dominent les métros et trains mondiaux.\n\nMais la maison individuelle avec jardin devient un luxe politique, et la liberté automobile un thème majeur de la droite française."
+schema_version: 2
+numero: '807'
+slug: la-france-abandonne-la-voiture-individuelle-apres-1973
+titre: La France abandonne la voiture individuelle après 1973
+resume: Le choc pétrolier entraîne une priorité absolue au train, au tramway, aux
+  villes denses et aux véhicules partagés. Les autoroutes périurbaines sont limitées
+  et les villes nouvelles construites autour des gares.
+date_divergence: '1973'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le choc pétrolier conduit à une décision extrême : priorité nationale
+  au train, au tramway, aux villes denses et aux petites voitures partagées.
+
+
+  Les autoroutes périurbaines sont limitées. Les villes nouvelles sont construites
+  autour de gares. L’industrie automobile devient spécialisée dans les transports
+  collectifs, les véhicules utilitaires et les microvoitures.
+
+
+  En 2000, la France est moins dépendante du pétrole, ses banlieues sont moins étalées
+  et ses constructeurs dominent les métros et trains mondiaux.
+
+
+  Mais la maison individuelle avec jardin devient un luxe politique, et la liberté
+  automobile un thème majeur de la droite française.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: VIII. Après-guerre, décolonisation et Ve République
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

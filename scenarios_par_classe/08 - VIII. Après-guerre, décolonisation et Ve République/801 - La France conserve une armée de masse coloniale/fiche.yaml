@@ -1,6 +1,38 @@
-numero: "801"
-titre: "La France conserve une armée de masse coloniale"
-resume: "Après 1945, la citoyenneté est accordée à de nombreux anciens combattants africains et une armée fédérale est recrutée dans tout l’Empire."
-date_divergence: "1945"
-source_idee: "moi"
-premisse_complete: "Elle accorde la citoyenneté aux anciens combattants africains et crée une armée fédérale recrutée dans tout l’Empire.\n\nCette force devient l’outil central de la puissance française : plusieurs millions de citoyens suivent un service militaire commun, étudient le français et circulent entre continents.\n\nL’Empire ne survit pas forcément sous forme coloniale, mais il peut muter en **Communauté militaire francophone**, quelque part entre l’OTAN, la citoyenneté romaine et la Légion étrangère.\n\nLa France européenne devient minoritaire dans son propre système stratégique."
+schema_version: 2
+numero: '801'
+slug: la-france-conserve-une-armee-de-masse-coloniale
+titre: La France conserve une armée de masse coloniale
+resume: Après 1945, la citoyenneté est accordée à de nombreux anciens combattants
+  africains et une armée fédérale est recrutée dans tout l’Empire.
+date_divergence: '1945'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Elle accorde la citoyenneté aux anciens combattants africains
+  et crée une armée fédérale recrutée dans tout l’Empire.
+
+
+  Cette force devient l’outil central de la puissance française : plusieurs millions
+  de citoyens suivent un service militaire commun, étudient le français et circulent
+  entre continents.
+
+
+  L’Empire ne survit pas forcément sous forme coloniale, mais il peut muter en **Communauté
+  militaire francophone**, quelque part entre l’OTAN, la citoyenneté romaine et la
+  Légion étrangère.
+
+
+  La France européenne devient minoritaire dans son propre système stratégique.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: VIII. Après-guerre, décolonisation et Ve République
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

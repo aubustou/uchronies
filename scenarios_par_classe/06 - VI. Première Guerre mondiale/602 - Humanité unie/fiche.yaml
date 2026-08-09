@@ -1,6 +1,27 @@
-numero: "602"
-titre: "Humanité unie"
-resume: "Jaurès survit à 1914 et permet l'émergence d'un socialisme révolutionnaire français, hostile à la fois au fascisme et à la tutelle soviétique."
-date_divergence: "1914-07-31"
-lieux_divergence: [{"nom": "Café du Croissant, Paris, France", "latitude": 48.8717, "longitude": 2.3435}]
-source_idee: "Hearts of Iron IV"
+schema_version: 2
+numero: '602'
+slug: humanite-unie
+titre: Humanité unie
+resume: Jaurès survit à 1914 et permet l'émergence d'un socialisme révolutionnaire
+  français, hostile à la fois au fascisme et à la tutelle soviétique.
+date_divergence: '1914-07-31'
+precision_date: jour
+lieux_divergence:
+- nom: Café du Croissant, Paris, France
+  latitude: 48.8717
+  longitude: 2.3435
+source_idee:
+  type: originale
+  auteur: Hearts of Iron IV
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VI
+  periode: VI. Première Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

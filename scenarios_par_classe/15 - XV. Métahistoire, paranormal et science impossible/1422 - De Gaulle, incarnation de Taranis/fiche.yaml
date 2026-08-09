@@ -1,7 +1,56 @@
-numero: "1422"
-titre: "De Gaulle, incarnation de Taranis"
-resume: "En juin 1940, Charles de Gaulle devient l’incarnation de Taranis, le dieu gaulois du tonnerre : son appel à poursuivre la guerre prend une force littéralement surnaturelle."
-date_divergence: "1940"
-lieux_divergence: [{"nom": "Broadcasting House, Londres, Royaume-Uni", "latitude": 51.5186, "longitude": -0.1441}]
-source_idee: "moi"
-premisse_complete: "Le 17 juin 1940, tandis que la France s’effondre et que le maréchal Pétain annonce qu’il faut cesser le combat, Charles de Gaulle éprouve à Londres une métamorphose impossible à nier. Lorsqu’il prépare son appel, le ciel se couvre brusquement d’orages ; sa voix, portée par les ondes, semble résonner au-delà des postes de radio. Le général est devenu l’incarnation de Taranis, le dieu gaulois du tonnerre, sans pour autant perdre sa mémoire, sa volonté ni son sens politique.\n\nL’appel du 18 Juin acquiert aussitôt une puissance qui dépasse la propagande. Ceux qui l’entendent n’obéissent pas tous, mais beaucoup ressentent une certitude physique que la défaite n’est pas une fatalité. En France occupée comme dans l’Empire, des phénomènes électriques accompagnent les premières manifestations de ralliement : éclairs sur les bâtiments officiels, transmissions allemandes brouillées pendant les discours gaullistes, orages surgissant au-dessus des colonnes ennemies.\n\nDe Gaulle doit pourtant se demander ce qu’il représente. Peut-il employer cette force pour libérer la France sans se faire le chef d’un nouveau culte ? Churchill voit en lui une arme stratégique autant qu’un allié ; Vichy le dénonce comme un sorcier païen ; Berlin cherche à comprendre si Taranis est un homme, un mythe ou une menace militaire. La guerre devient aussi une lutte pour empêcher qu’une ancienne divinité, réveillée par le désastre national, ne transforme la Libération en théocratie du tonnerre."
+schema_version: 2
+numero: '1422'
+slug: de-gaulle-incarnation-de-taranis
+titre: De Gaulle, incarnation de Taranis
+resume: 'En juin 1940, Charles de Gaulle devient l’incarnation de Taranis, le dieu
+  gaulois du tonnerre : son appel à poursuivre la guerre prend une force littéralement
+  surnaturelle.'
+date_divergence: '1940'
+precision_date: annee
+lieux_divergence:
+- nom: Broadcasting House, Londres, Royaume-Uni
+  latitude: 51.5186
+  longitude: -0.1441
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le 17 juin 1940, tandis que la France s’effondre et que le maréchal
+  Pétain annonce qu’il faut cesser le combat, Charles de Gaulle éprouve à Londres
+  une métamorphose impossible à nier. Lorsqu’il prépare son appel, le ciel se couvre
+  brusquement d’orages ; sa voix, portée par les ondes, semble résonner au-delà des
+  postes de radio. Le général est devenu l’incarnation de Taranis, le dieu gaulois
+  du tonnerre, sans pour autant perdre sa mémoire, sa volonté ni son sens politique.
+
+
+  L’appel du 18 Juin acquiert aussitôt une puissance qui dépasse la propagande. Ceux
+  qui l’entendent n’obéissent pas tous, mais beaucoup ressentent une certitude physique
+  que la défaite n’est pas une fatalité. En France occupée comme dans l’Empire, des
+  phénomènes électriques accompagnent les premières manifestations de ralliement :
+  éclairs sur les bâtiments officiels, transmissions allemandes brouillées pendant
+  les discours gaullistes, orages surgissant au-dessus des colonnes ennemies.
+
+
+  De Gaulle doit pourtant se demander ce qu’il représente. Peut-il employer cette
+  force pour libérer la France sans se faire le chef d’un nouveau culte ? Churchill
+  voit en lui une arme stratégique autant qu’un allié ; Vichy le dénonce comme un
+  sorcier païen ; Berlin cherche à comprendre si Taranis est un homme, un mythe ou
+  une menace militaire. La guerre devient aussi une lutte pour empêcher qu’une ancienne
+  divinité, réveillée par le désastre national, ne transforme la Libération en théocratie
+  du tonnerre.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: XV. Métahistoire, paranormal et science impossible
+editorial:
+  motifs:
+  - incarnation-nationale
+  - homme-providentiel
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections:
+  - incarnations-de-la-france

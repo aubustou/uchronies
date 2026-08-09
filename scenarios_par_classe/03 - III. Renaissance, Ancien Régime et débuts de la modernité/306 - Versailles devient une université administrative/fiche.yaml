@@ -1,7 +1,41 @@
-numero: "306"
-titre: "Versailles devient une université administrative"
-resume: "Louis XIV décide que les enfants de la noblesse doivent être formés avant d’obtenir une charge. Versailles se remplit d’écoles de droit, de comptabilité, de génie, de langues et de statistique."
-date_divergence: "1682"
-lieux_divergence: [{"nom": "Château de Versailles, France", "latitude": 48.8049, "longitude": 2.1204}]
-source_idee: "moi"
-premisse_complete: "Louis XIV décide que les enfants de la noblesse doivent être formés avant d’obtenir une charge. Versailles se remplit d’écoles de droit, de comptabilité, de génie, de langues et de statistique.\n\nLa noblesse de cour devient progressivement une **noblesse mandarinale**, recrutée par concours. Les ducs doivent savoir établir un budget, lire une carte et administrer un hôpital.\n\nEn 1789, la lutte n’oppose plus vraiment aristocratie et bourgeoisie, mais diplômés de Versailles et autodidactes provinciaux. La Révolution française peut devenir une révolte contre les experts."
+schema_version: 2
+numero: '306'
+slug: versailles-devient-une-universite-administrative
+titre: Versailles devient une université administrative
+resume: Louis XIV décide que les enfants de la noblesse doivent être formés avant
+  d’obtenir une charge. Versailles se remplit d’écoles de droit, de comptabilité,
+  de génie, de langues et de statistique.
+date_divergence: '1682'
+precision_date: annee
+lieux_divergence:
+- nom: Château de Versailles, France
+  latitude: 48.8049
+  longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Louis XIV décide que les enfants de la noblesse doivent être formés
+  avant d’obtenir une charge. Versailles se remplit d’écoles de droit, de comptabilité,
+  de génie, de langues et de statistique.
+
+
+  La noblesse de cour devient progressivement une **noblesse mandarinale**, recrutée
+  par concours. Les ducs doivent savoir établir un budget, lire une carte et administrer
+  un hôpital.
+
+
+  En 1789, la lutte n’oppose plus vraiment aristocratie et bourgeoisie, mais diplômés
+  de Versailles et autodidactes provinciaux. La Révolution française peut devenir
+  une révolte contre les experts.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: III. Renaissance, Ancien Régime et débuts de la modernité
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

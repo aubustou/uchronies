@@ -1,6 +1,28 @@
-numero: "1112"
-titre: "La France subit son 11-Septembre"
-resume: "Des attentats coordonnés en 2004 font basculer la France dans une ère sécuritaire et une guerre extérieure sans issue."
-date_divergence: "2004"
-source_idee: "ChatGPT"
-premisse_complete: "En 2004, plusieurs avions détournés frappent simultanément la tour Eiffel, La Défense et le Parlement européen à Strasbourg. Le gouvernement proclame l’état d’urgence, rétablit les contrôles aux frontières et lance une intervention militaire massive au Maghreb. Les attentats produisent une France sécuritaire, militarisée et durablement engagée dans une guerre extérieure impossible à gagner."
+schema_version: 2
+numero: '1112'
+slug: la-france-subit-son-11-septembre
+titre: La France subit son 11-Septembre
+resume: Des attentats coordonnés en 2004 font basculer la France dans une ère sécuritaire
+  et une guerre extérieure sans issue.
+date_divergence: '2004'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: En 2004, plusieurs avions détournés frappent simultanément la tour
+  Eiffel, La Défense et le Parlement européen à Strasbourg. Le gouvernement proclame
+  l’état d’urgence, rétablit les contrôles aux frontières et lance une intervention
+  militaire massive au Maghreb. Les attentats produisent une France sécuritaire, militarisée
+  et durablement engagée dans une guerre extérieure impossible à gagner.
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: XI. La France des années 2000
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

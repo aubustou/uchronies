@@ -40,20 +40,28 @@ renumbering is needed, since it renames many directories.
 ## Fiches (`fiche.yaml`)
 
 Each scenario lives in `scenarios_par_classe/<classe>/<numéro> - <titre>/` and
-contains a `fiche.yaml`. The required fields are JSON-quoted YAML strings:
-`numero`, `titre`, `resume`, and `date_divergence`. The optional fields are
-`source_idee` (default: `moi`), `premisse_complete`, and `lieux_divergence`.
+contains a `fiche.yaml` in schema version 2. Required top-level fields are
+`schema_version`, `numero`, `slug`, `titre`, `resume`, `date_divergence`,
+`precision_date`, `source_idee`, `publication`, `classement`, and `relations`.
+The parser uses `yaml.safe_load`, so nested mappings and block prose are supported.
 
 ```yaml
+schema_version: 2
 numero: "615"
+slug: "une-divergence-plausible"
 titre: "Une divergence plausible"
-resume: "Une prémisse brève et précise."
+resume: >-
+  Une prémisse brève et précise.
 date_divergence: "2026"
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+publication: {format: premisse, statut: publie, niveau_editorial: atelier}
+classement: {classe: XVI}
+relations: {variantes: [], scenarios_apparentes: [], collections: []}
 ```
 
 `date_divergence` accepts a year or an ISO date (`1789`, `1914-07-31`,
-`-0052`). Textual values are always written between double quotes, because the
-generator reads the YAML subset whose scalars are valid JSON.
+`-0052`). Set `precision_date` to `annee`, `mois`, or `jour` accordingly.
 
 `lieux_divergence` is an optional JSON list. Each element must have exactly
 `nom`, `latitude`, and `longitude`; the coordinates are decimal numbers, with

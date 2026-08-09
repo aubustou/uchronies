@@ -1,6 +1,43 @@
-numero: "1208"
-titre: "Les émeutes de 2023 deviennent une insurrection urbaine"
-resume: "Les violences se prolongent et s’organisent autour d’attaques contre préfectures, commissariats, prisons, transports et dépôts logistiques."
-date_divergence: "2023"
-source_idee: "moi"
-premisse_complete: "Les violences ne diminuent pas après quelques nuits. Elles se structurent, touchent durablement les transports et s’accompagnent d’attaques contre des préfectures, commissariats, prisons et dépôts logistiques.\n\nL’État déploie l’armée pour protéger les infrastructures. Des maires organisent des gardes municipales ; certains habitants constituent des groupes d’autodéfense.\n\nDeux modèles apparaissent alors :\n\n- quartiers placés sous administration sécuritaire directe ;\n- municipalités négociant avec associations, familles et réseaux locaux.\n\nLa France finit par créer des **territoires urbains autonomes sous contrat**, dotés de fiscalités, de polices et de politiques scolaires spécifiques. La République reste juridiquement une, mais son droit n’est plus tout à fait uniforme."
+schema_version: 2
+numero: '1208'
+slug: les-emeutes-de-2023-deviennent-une-insurrection-urbaine
+titre: Les émeutes de 2023 deviennent une insurrection urbaine
+resume: Les violences se prolongent et s’organisent autour d’attaques contre préfectures,
+  commissariats, prisons, transports et dépôts logistiques.
+date_divergence: '2023'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Les violences ne diminuent pas après quelques nuits. Elles se
+  structurent, touchent durablement les transports et s’accompagnent d’attaques contre
+  des préfectures, commissariats, prisons et dépôts logistiques.
+
+
+  L’État déploie l’armée pour protéger les infrastructures. Des maires organisent
+  des gardes municipales ; certains habitants constituent des groupes d’autodéfense.
+
+
+  Deux modèles apparaissent alors :
+
+
+  - quartiers placés sous administration sécuritaire directe ;
+
+  - municipalités négociant avec associations, familles et réseaux locaux.
+
+
+  La France finit par créer des **territoires urbains autonomes sous contrat**, dotés
+  de fiscalités, de polices et de politiques scolaires spécifiques. La République
+  reste juridiquement une, mais son droit n’est plus tout à fait uniforme.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: XIII. La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

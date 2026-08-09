@@ -1,6 +1,33 @@
-numero: "1106"
-titre: "Nicolas Sarkozy refuse de sauver les banques en 2008"
-resume: "Après la faillite de Lehman Brothers, le gouvernement laisse tomber une grande banque française. La crise bancaire transforme rapidement l’économie française et ses rapports avec l’Europe."
-date_divergence: "2008-09-15"
-source_idee: "moi"
-premisse_complete: "Après la faillite de Lehman Brothers, le gouvernement français laisse tomber une grande banque nationale pour défendre la responsabilité des actionnaires. La panique provoque des retraits massifs, un gel du crédit et l’effondrement de plusieurs établissements.\n\nL’État finit par nationaliser presque tout le secteur bancaire. La France sort de la crise avec une économie administrée, un contrôle des capitaux et un conflit ouvert avec la Commission européenne."
+schema_version: 2
+numero: '1106'
+slug: nicolas-sarkozy-refuse-de-sauver-les-banques-en-2008
+titre: Nicolas Sarkozy refuse de sauver les banques en 2008
+resume: Après la faillite de Lehman Brothers, le gouvernement laisse tomber une grande
+  banque française. La crise bancaire transforme rapidement l’économie française et
+  ses rapports avec l’Europe.
+date_divergence: '2008-09-15'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Après la faillite de Lehman Brothers, le gouvernement français
+  laisse tomber une grande banque nationale pour défendre la responsabilité des actionnaires.
+  La panique provoque des retraits massifs, un gel du crédit et l’effondrement de
+  plusieurs établissements.
+
+
+  L’État finit par nationaliser presque tout le secteur bancaire. La France sort de
+  la crise avec une économie administrée, un contrôle des capitaux et un conflit ouvert
+  avec la Commission européenne.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: XI. La France des années 2000
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

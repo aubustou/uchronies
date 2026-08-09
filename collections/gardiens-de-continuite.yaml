@@ -1,0 +1,17 @@
+id: gardiens-de-continuite
+type: triptyque
+titre: Les gardiens de continuité
+resume: Des savoirs marginaux deviennent les leviers d'un État lorsque la crise les rend indispensables.
+question_centrale: Qui conserve les idées qu'une époque ne sait pas encore employer ?
+presentation: constellation
+niveau_editorial: bibliotheque
+membres:
+  - scenario: jacques-bergier-devient-leminence-grise-de-napoleon
+    position: 1
+    role: Le signal faible entre dans l'Empire.
+  - scenario: jacques-bergier-devient-leminence-grise-de-la-france
+    position: 2
+    role: Le gardien devient conseiller d'État.
+  - scenario: les-hermetiques-fondent-un-equivalent-du-cnrs
+    position: 3
+    role: L'institution protège le savoir marginal.

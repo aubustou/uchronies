@@ -1,6 +1,36 @@
-numero: "103"
-titre: "Les druides se réforment au lieu de disparaître"
-resume: "Sous Rome, les druides deviennent un ordre savant ; la christianisation produit une Église celtique autonome."
-date_divergence: "-0052"
-source_idee: "moi"
-premisse_complete: "Après la conquête romaine, les druides abandonnent leurs fonctions politiques les plus contestées et se transforment en ordre savant reconnu par l’administration impériale.\n\nIls codifient les langues celtiques, créent des écoles, conservent les traditions juridiques locales et collaborent avec les philosophes gréco-romains. Lorsque le christianisme arrive, il ne rencontre pas une religion moribonde, mais une institution intellectuelle profondément enracinée.\n\nLa christianisation de la Gaule produit alors une Église celtique autonome, mêlant évêques, monastères et collèges druidiques."
+schema_version: 2
+numero: '103'
+slug: les-druides-se-reforment-au-lieu-de-disparaitre
+titre: Les druides se réforment au lieu de disparaître
+resume: Sous Rome, les druides deviennent un ordre savant ; la christianisation produit
+  une Église celtique autonome.
+date_divergence: '-0052'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Après la conquête romaine, les druides abandonnent leurs fonctions
+  politiques les plus contestées et se transforment en ordre savant reconnu par l’administration
+  impériale.
+
+
+  Ils codifient les langues celtiques, créent des écoles, conservent les traditions
+  juridiques locales et collaborent avec les philosophes gréco-romains. Lorsque le
+  christianisme arrive, il ne rencontre pas une religion moribonde, mais une institution
+  intellectuelle profondément enracinée.
+
+
+  La christianisation de la Gaule produit alors une Église celtique autonome, mêlant
+  évêques, monastères et collèges druidiques.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: I. Antiquité
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

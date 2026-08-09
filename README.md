@@ -47,13 +47,13 @@ demande est la source à traiter. Utilise son dossier dans
 conserve le texte du scénario intact.
 
 1. Lis `README.md`, le `fiche.yaml` éventuel et le dossier du scénario. Crée
-   ou mets à jour son `fiche.yaml`, en respectant exactement le format
-   documenté : des chaînes JSON entre guillemets doubles pour les champs
-   textuels, et une liste JSON sur une ligne pour les lieux.
-2. Renseigne `numero`, `titre`, `resume`, `date_divergence`, `source_idee`,
-   `premisse_complete` et `lieux_divergence`. Reprends le numéro du dossier
-   ou de la fiche existante ; n'en invente pas. Mets `"moi"` dans
-   `source_idee` si aucune autre origine n'est fournie. Le résumé doit être
+   ou mets à jour sa fiche au schéma YAML v2 : mappings imbriqués, listes et
+   blocs de texte sont acceptés.
+2. Renseigne les champs v2 obligatoires, notamment `slug`, `publication`,
+   `classement` et `relations`, en plus de `numero`, `titre`, `resume`,
+   `date_divergence`, `source_idee`, `premisse_complete` et `lieux_divergence`.
+   Reprends le numéro du dossier ou de la fiche existante ; n'en invente pas.
+   Mets `{type: originale, auteur: moi}` dans `source_idee` si aucune autre origine n'est fournie. Le résumé doit être
    bref, précis et présenter la divergence ainsi que sa conséquence
    principale.
 3. Détermine le véritable point de divergence, et non la date à laquelle se
@@ -100,13 +100,14 @@ les bibliographies.
 
 ## Fiche de gestion et numérotation
 
-Chaque scénario possède une `fiche.yaml` contenant les quatre champs requis
-`numero`, `titre`, `resume` et `date_divergence`. Cette dernière accepte une
+Chaque scénario possède une `fiche.yaml` au schéma v2. Les champs obligatoires
+sont `schema_version`, `numero`, `slug`, `titre`, `resume`, `date_divergence`,
+`precision_date`, `source_idee`, `publication`, `classement` et `relations`.
+La date de divergence accepte une
 année ou une date ISO, par exemple `1789`, `1914-07-31` ou `-0052` pour 52 av.
 J.-C. ; elle alimente la frise et les filtres du site. Deux champs facultatifs
-sont également reconnus : `source_idee` (affichée dans la fiche, « moi » par
-défaut) et `premisse_complete` (utilisée à la place du résumé pour le prompt
-et la prémisse affichée). Chaque classe possède une centaine réservée et les
+La source d'idée est structurée ; `premisse_complete` reste facultative et est
+utilisée à la place du résumé pour le prompt et la prémisse affichée. Chaque classe possède une centaine réservée et les
 numéros sont donc uniques : la première utilise `100` à `199`, la deuxième
 `200` à `299`, et ainsi de suite. Le champ facultatif `lieux_divergence`
 associe un ou plusieurs points géographiques à un scénario ; le générateur
@@ -121,27 +122,42 @@ uchronies-renumeroter
 Pour ajouter une nouvelle uchronie, créez son dossier avec un numéro disponible, puis une `fiche.yaml` sur ce modèle :
 
 ```yaml
+schema_version: 2
 numero: "150"
+slug: "titre-de-luchronie"
 titre: "Titre de l’uchronie"
-resume: "La divergence et ses principales conséquences."
+resume: >-
+  La divergence et ses principales conséquences.
 date_divergence: "2026"
-source_idee: "moi"
-premisse_complete: "Une version détaillée, facultative, de la divergence."
-lieux_divergence: [{"nom": "Paris, France", "latitude": 48.8566, "longitude": 2.3522}]
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+publication: {format: premisse, statut: publie, niveau_editorial: atelier}
+classement: {classe: I, plausibilite: historique, echelle: francaise, dominantes: [politique]}
+relations: {variantes: [], scenarios_apparentes: [], collections: []}
+premisse_complete: |-
+  Une version détaillée, facultative, de la divergence.
+lieux_divergence:
+  - nom: "Paris, France"
+    latitude: 48.8566
+    longitude: 2.3522
 ```
 
-Les champs textuels doivent être des chaînes JSON entre guillemets doubles.
-`lieux_divergence` est une liste JSON facultative : chaque entrée comporte un
+`lieux_divergence` est une liste YAML facultative : chaque entrée comporte un
 `nom`, une `latitude` entre -90 et 90, et une `longitude` entre -180 et 180.
 Une fiche peut donc comporter plusieurs lieux :
 
 ```yaml
-lieux_divergence: [{"nom": "Paris, France", "latitude": 48.8566, "longitude": 2.3522}, {"nom": "Versailles, France", "latitude": 48.8049, "longitude": 2.1204}]
+lieux_divergence:
+  - nom: "Paris, France"
+    latitude: 48.8566
+    longitude: 2.3522
+  - nom: "Versailles, France"
+    latitude: 48.8049
+    longitude: 2.1204
 ```
 
-Ce format JSON sur une ligne est également du YAML valide et permet au
-générateur de rester sans dépendance externe. Le générateur vérifie la forme
-et les bornes des coordonnées à chaque construction du site. Le contrat
+Le générateur charge le YAML avec PyYAML et vérifie la forme et les bornes des
+coordonnées à chaque construction du site. Le contrat
 complet est disponible dans [le schéma JSON Schema](schemas/fiche.schema.json)
 (brouillon 2020-12), utilisable par les éditeurs et outils de validation.
 

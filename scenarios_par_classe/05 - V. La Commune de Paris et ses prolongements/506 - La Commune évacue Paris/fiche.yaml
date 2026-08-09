@@ -1,6 +1,40 @@
-numero: "506"
-titre: "La Commune évacue Paris"
-resume: "Comprenant que la capitale est indéfendable, les dirigeants organisent une retraite méthodique avec militants, ouvriers qualifiés, machines-outils, armes et fonds."
-date_divergence: "1871"
-source_idee: "moi"
-premisse_complete: "Constatant que la capitale est indéfendable, les dirigeants communards organisent une retraite méthodique avant l’assaut versaillais.\n\nDes dizaines de milliers de militants, d’ouvriers qualifiés, de gardes nationaux, de machines-outils et de stocks d’armes partent vers le centre et le sud-est de la France.\n\nParis est repris presque sans combat, mais la Commune devient une armée révolutionnaire mobile. Elle s’installe dans le bassin industriel de Saint-Étienne et cherche à provoquer une guerre paysanne et ouvrière prolongée.\n\nLa Commune cesse d’être un événement parisien : elle devient le début d’une révolution française comparable aux guerres civiles russes ou chinoises."
+schema_version: 2
+numero: '506'
+slug: la-commune-evacue-paris
+titre: La Commune évacue Paris
+resume: Comprenant que la capitale est indéfendable, les dirigeants organisent une
+  retraite méthodique avec militants, ouvriers qualifiés, machines-outils, armes et
+  fonds.
+date_divergence: '1871'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Constatant que la capitale est indéfendable, les dirigeants communards
+  organisent une retraite méthodique avant l’assaut versaillais.
+
+
+  Des dizaines de milliers de militants, d’ouvriers qualifiés, de gardes nationaux,
+  de machines-outils et de stocks d’armes partent vers le centre et le sud-est de
+  la France.
+
+
+  Paris est repris presque sans combat, mais la Commune devient une armée révolutionnaire
+  mobile. Elle s’installe dans le bassin industriel de Saint-Étienne et cherche à
+  provoquer une guerre paysanne et ouvrière prolongée.
+
+
+  La Commune cesse d’être un événement parisien : elle devient le début d’une révolution
+  française comparable aux guerres civiles russes ou chinoises.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: V. La Commune de Paris et ses prolongements
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

@@ -1,6 +1,35 @@
-numero: "906"
-titre: "Action directe devient une véritable guérilla urbaine"
-resume: "Le groupe réussit plusieurs opérations spectaculaires, fusionne avec des réseaux étrangers et recrute durablement dans les milieux autonomes."
-date_divergence: "1982"
-source_idee: "moi"
-premisse_complete: "Le groupe réussit plusieurs opérations spectaculaires, recrute dans les milieux autonomes et fusionne avec des réseaux étrangers.\n\nAttentats, enlèvements et assassinats se multiplient. Le gouvernement crée une législation antiterroriste exceptionnelle et renforce massivement la surveillance intérieure.\n\nLa France des années 1980 ressemble davantage à l’Italie des années de plomb. La gauche au pouvoir doit combattre une violence révolutionnaire issue d’une partie de sa propre culture politique. Pasqua et les services de sécurité gagnent une influence durable, quelle que soit la majorité."
+schema_version: 2
+numero: '906'
+slug: action-directe-devient-une-veritable-guerilla-urbaine
+titre: Action directe devient une véritable guérilla urbaine
+resume: Le groupe réussit plusieurs opérations spectaculaires, fusionne avec des réseaux
+  étrangers et recrute durablement dans les milieux autonomes.
+date_divergence: '1982'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le groupe réussit plusieurs opérations spectaculaires, recrute
+  dans les milieux autonomes et fusionne avec des réseaux étrangers.
+
+
+  Attentats, enlèvements et assassinats se multiplient. Le gouvernement crée une législation
+  antiterroriste exceptionnelle et renforce massivement la surveillance intérieure.
+
+
+  La France des années 1980 ressemble davantage à l’Italie des années de plomb. La
+  gauche au pouvoir doit combattre une violence révolutionnaire issue d’une partie
+  de sa propre culture politique. Pasqua et les services de sécurité gagnent une influence
+  durable, quelle que soit la majorité.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IX
+  periode: IX. La France des années 1980
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

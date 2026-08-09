@@ -1,5 +1,24 @@
-numero: "714"
-titre: "L’Homme de Washington"
-resume: "Dès juillet 1940, Roosevelt reconnaît De Gaulle comme le représentant de la France combattante, malgré les objections de Jean Monnet. La France libre gagne une légitimité précoce qui transforme la guerre, la Libération et l’Europe d’après-guerre."
-date_divergence: "1940-06"
-source_idee: "moi"
+schema_version: 2
+numero: '714'
+slug: lhomme-de-washington
+titre: L’Homme de Washington
+resume: Dès juillet 1940, Roosevelt reconnaît De Gaulle comme le représentant de la
+  France combattante, malgré les objections de Jean Monnet. La France libre gagne
+  une légitimité précoce qui transforme la guerre, la Libération et l’Europe d’après-guerre.
+date_divergence: 1940-06
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: VII. Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

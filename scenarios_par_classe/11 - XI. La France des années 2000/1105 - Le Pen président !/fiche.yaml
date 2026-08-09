@@ -1,6 +1,36 @@
-numero: "1105"
-titre: "Le Pen président !"
-resume: "Compromis par une affaire judiciaire majeure, Jacques Chirac s’effondre entre les deux tours. L’abstention et la rupture du front républicain portent Jean-Marie Le Pen à l’Élysée."
-date_divergence: "2002-05-05"
-source_idee: "moi"
-premisse_complete: "Entre les deux tours de l’élection présidentielle de 2002, Jacques Chirac est compromis par une affaire judiciaire majeure. Une abstention massive et l’effondrement du front républicain permettent à Jean-Marie Le Pen d’être élu.\n\nSon gouvernement, privé de majorité parlementaire, entre immédiatement en conflit avec l’Assemblée, le Conseil constitutionnel, les syndicats, les institutions européennes et une partie de l’administration.\n\nLa France connaît une crise de régime pouvant conduire à une cohabitation permanente, à la démission présidentielle ou à une dérive autoritaire."
+schema_version: 2
+numero: '1105'
+slug: le-pen-president
+titre: Le Pen président !
+resume: Compromis par une affaire judiciaire majeure, Jacques Chirac s’effondre entre
+  les deux tours. L’abstention et la rupture du front républicain portent Jean-Marie
+  Le Pen à l’Élysée.
+date_divergence: '2002-05-05'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Entre les deux tours de l’élection présidentielle de 2002, Jacques
+  Chirac est compromis par une affaire judiciaire majeure. Une abstention massive
+  et l’effondrement du front républicain permettent à Jean-Marie Le Pen d’être élu.
+
+
+  Son gouvernement, privé de majorité parlementaire, entre immédiatement en conflit
+  avec l’Assemblée, le Conseil constitutionnel, les syndicats, les institutions européennes
+  et une partie de l’administration.
+
+
+  La France connaît une crise de régime pouvant conduire à une cohabitation permanente,
+  à la démission présidentielle ou à une dérive autoritaire.'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: XI. La France des années 2000
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

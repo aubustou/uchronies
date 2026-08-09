@@ -1,6 +1,42 @@
-numero: "1406"
-titre: "Robespierre reçoit une réponse de l’Être suprême"
-resume: "Lors de la fête de l’Être suprême en juin 1794, une manifestation impossible à nier se produit devant des milliers de témoins : lumière, voix ou phénomène physique incontestable."
-date_divergence: "1794"
-source_idee: "moi"
-premisse_complete: "Lors de la fête de juin 1794, un événement incontestable se produit devant des milliers de témoins : manifestation lumineuse, voix, miracle ou phénomène impossible à expliquer.\n\nRobespierre devient le prophète d’une religion républicaine réellement transcendante.\n\nLa Terreur change de nature. Elle n’est plus seulement politique : elle devient une purification religieuse menée au nom d’une divinité qui semble soutenir la République française.\n\nL’Europe monarchique doit affronter une France révolutionnaire possédant apparemment son propre Dieu.\n\n---"
+schema_version: 2
+numero: '1406'
+slug: robespierre-recoit-une-reponse-de-letre-supreme
+titre: Robespierre reçoit une réponse de l’Être suprême
+resume: 'Lors de la fête de l’Être suprême en juin 1794, une manifestation impossible
+  à nier se produit devant des milliers de témoins : lumière, voix ou phénomène physique
+  incontestable.'
+date_divergence: '1794'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Lors de la fête de juin 1794, un événement incontestable se produit
+  devant des milliers de témoins : manifestation lumineuse, voix, miracle ou phénomène
+  impossible à expliquer.
+
+
+  Robespierre devient le prophète d’une religion républicaine réellement transcendante.
+
+
+  La Terreur change de nature. Elle n’est plus seulement politique : elle devient
+  une purification religieuse menée au nom d’une divinité qui semble soutenir la République
+  française.
+
+
+  L’Europe monarchique doit affronter une France révolutionnaire possédant apparemment
+  son propre Dieu.
+
+
+  ---'
+publication:
+  format: premisse
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: XV. Métahistoire, paranormal et science impossible
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

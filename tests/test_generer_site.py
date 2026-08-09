@@ -58,10 +58,17 @@ class TestFiltrageFrise(unittest.TestCase):
             "\n".join(
                 (
                     'numero: "100"',
+                    "schema_version: 2",
+                    "slug: premisse-de-test",
                     'titre: "Prémisse de test"',
                     'resume: "Une divergence de test."',
                     'date_divergence: "-0052"',
+                    'precision_date: "annee"',
                     'lieux_divergence: [{"nom": "Alésia", "latitude": 47.5373, "longitude": 4.4996}]',
+                    'source_idee: {"type": "originale", "auteur": "moi"}',
+                    'publication: {"format": "premisse", "statut": "publie", "niveau_editorial": "atelier"}',
+                    'classement: {"classe": "I"}',
+                    'relations: {"variantes": [], "scenarios_apparentes": [], "collections": []}',
                     "",
                 )
             ),
@@ -73,9 +80,16 @@ class TestFiltrageFrise(unittest.TestCase):
             "\n".join(
                 (
                     'numero: "101"',
+                    "schema_version: 2",
+                    "slug: scenario-developpe",
                     'titre: "Scénario développé"',
                     'resume: "Un scénario de test."',
                     'date_divergence: "1789"',
+                    'precision_date: "annee"',
+                    'source_idee: {"type": "originale", "auteur": "moi"}',
+                    'publication: {"format": "scenario", "statut": "publie", "niveau_editorial": "atelier"}',
+                    'classement: {"classe": "I"}',
+                    'relations: {"variantes": [], "scenarios_apparentes": [], "collections": []}',
                     "",
                 )
             ),
@@ -169,7 +183,7 @@ class TestFiltrageFrise(unittest.TestCase):
                         'titre: "Fiche de test"',
                         'resume: "Résumé de test."',
                         'date_divergence: "2026"',
-                        'source_idee: "source"',
+                        'source_idee: {"type": "originale", "auteur": "source"}',
                         'premisse_complete: "Prémisse"',
                         'lieux_divergence: [{"nom": "Paris", "latitude": 48.8566, "longitude": 2.3522}]',
                         "",
@@ -184,7 +198,7 @@ class TestFiltrageFrise(unittest.TestCase):
             metadata = lit_fiche(classe / "1100 - Fiche de test")
 
         self.assertEqual(metadata["numero"], "1100")
-        self.assertEqual(metadata["source_idee"], "source")
+        self.assertEqual(metadata["source_idee"]["auteur"], "source")
         self.assertEqual(metadata["premisse_complete"], "Prémisse")
         self.assertEqual(metadata["lieux_divergence"][0]["nom"], "Paris")
 
@@ -280,13 +294,39 @@ class TestFiltrageFrise(unittest.TestCase):
     def test_la_validation_rejette_les_champs_hors_schema(self) -> None:
         """La vérification CI refuse une fiche non conforme au schéma."""
         metadata = {
+            "schema_version": 2,
             "numero": "999",
+            "slug": "fiche-de-test",
             "titre": "Fiche de test",
             "resume": "Résumé de test.",
             "date_divergence": "2026",
+            "precision_date": "annee",
+            "source_idee": {"type": "originale", "auteur": "moi"},
+            "publication": {"format": "premisse", "statut": "publie", "niveau_editorial": "atelier"},
+            "classement": {"classe": "I"},
+            "relations": {"variantes": [], "scenarios_apparentes": [], "collections": []},
             "champ_inconnu": "interdit",
         }
         with self.assertRaisesRegex(ValueError, "champ\\(s\\) inconnu\\(s\\)"):
+            verifie_fiche(metadata, Path("fiche.yaml"))
+
+    def test_la_validation_rejette_un_vocabulaire_editorial_inconnu(self) -> None:
+        """Les catégories de filtre restent limitées au vocabulaire documenté."""
+        metadata = {
+            "schema_version": 2,
+            "numero": "999",
+            "slug": "fiche-de-test",
+            "titre": "Fiche de test",
+            "resume": "Résumé de test.",
+            "date_divergence": "2026",
+            "precision_date": "annee",
+            "source_idee": {"type": "originale", "auteur": "moi"},
+            "publication": {"format": "premisse", "statut": "publie", "niveau_editorial": "atelier"},
+            "classement": {"classe": "I", "echelle": "interplanetaire"},
+            "relations": {"variantes": [], "scenarios_apparentes": [], "collections": []},
+        }
+
+        with self.assertRaisesRegex(ValueError, "classement.echelle"):
             verifie_fiche(metadata, Path("fiche.yaml"))
 
 
