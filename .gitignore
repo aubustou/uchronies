@@ -1,3 +1,4 @@
 site_uchronies/
 public/
 __pycache__/
+*.egg-info/

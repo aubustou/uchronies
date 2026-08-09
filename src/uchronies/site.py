@@ -12,17 +12,13 @@ import html
 import json
 import os
 import re
+import shutil
 from dataclasses import dataclass
 from pathlib import Path
 
-
-ROOT = Path(__file__).resolve().parent
-SOURCE_DIR = ROOT / "scenarios_par_classe"
-DEFAULT_OUTPUT = ROOT / "site_uchronies"
+SOURCE_DIR = Path.cwd() / "scenarios_par_classe"
 SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
 SOURCES_FILENAME = "sources.md"
-JAQUETTES_DEFAUT_DIR = ROOT / "assets" / "jaquettes-defaut"
-CARTE_MONDE_SOURCE = ROOT / "donnees" / "ne_110m_land.geojson"
 URL_DEPOT = "https://gitlab.com/aubustou-group/uchronies"
 URL_SITE_DEFAUT = "https://aubustou-group.gitlab.io/uchronies"
 MOTIF_SCENARIO_VARIE = re.compile(r"scenario-(\d+)\.md$")
@@ -63,6 +59,14 @@ class Uchronie:
     jaquette: Path | None
 
 
+@dataclass(frozen=True)
+class JaquettePubliee:
+    """Chemin public et empreinte d'une jaquette générée."""
+
+    chemin: str
+    version: str
+
+
 def trouve_scenarios(dossier: Path) -> list[ScenarioDeveloppe]:
     """Retourne le scénario principal et ses variantes numérotées."""
     resultat = []
@@ -100,6 +104,26 @@ def lit_fiche(dossier: Path) -> dict[str, object]:
         except json.JSONDecodeError as erreur:
             raise ValueError(f"{fiche}: valeur YAML invalide pour {cle!r}") from erreur
     return valeurs
+
+
+def trouve_dossiers_sans_fiche(source: Path = SOURCE_DIR) -> list[Path]:
+    """Retourne les dossiers de scénarios dépourvus de leur fiche obligatoire."""
+    if not source.is_dir():
+        raise FileNotFoundError(f"Dossier introuvable : {source}")
+    return [
+        dossier
+        for classe in sorted(dossier for dossier in source.iterdir() if dossier.is_dir())
+        for dossier in sorted(enfant for enfant in classe.iterdir() if enfant.is_dir())
+        if not (dossier / "fiche.yaml").is_file()
+    ]
+
+
+def verifie_dossiers_sans_fiche(source: Path = SOURCE_DIR) -> None:
+    """Refuse les scénarios incomplets au lieu de les ignorer silencieusement."""
+    dossiers = trouve_dossiers_sans_fiche(source)
+    if dossiers:
+        liste = "\n".join(f"- {dossier}" for dossier in dossiers)
+        raise ValueError(f"Dossier(s) de scénario sans fiche.yaml :\n{liste}")
 
 
 def valeur_texte(metadata: dict[str, object], champ: str, fiche: Path) -> str:
@@ -162,18 +186,20 @@ def annee_de_date_divergence(date: str, fiche: Path) -> int:
     correspondance = re.fullmatch(r"(-?\d{1,4})(?:-\d{2}(?:-\d{2})?)?", date)
     if not correspondance:
         raise ValueError(
-            f"{fiche}: date_divergence doit être une année ou une date ISO "
-            "(par exemple 1789, 1914-07-31 ou -0052)."
+            f"{fiche}: date_divergence doit être une année ou une date ISO (par exemple 1789, 1914-07-31 ou -0052)."
         )
     return int(correspondance.group(1))
 
 
-def charge_uchronies() -> list[Uchronie]:
-    if not SOURCE_DIR.is_dir():
-        raise FileNotFoundError(f"Dossier introuvable : {SOURCE_DIR}")
+def charge_uchronies(source: Path = SOURCE_DIR) -> list[Uchronie]:
+    """Charge les uchronies depuis un corpus dont la racine est configurable."""
+    if not source.is_dir():
+        raise FileNotFoundError(f"Dossier introuvable : {source}")
+    verifie_dossiers_sans_fiche(source)
+    jaquettes_defaut_dir = source.parent / "assets" / "jaquettes-defaut"
 
     resultat = []
-    for fiche_path in sorted(SOURCE_DIR.glob("*/*/fiche.yaml")):
+    for fiche_path in sorted(source.glob("*/*/fiche.yaml")):
         metadata = lit_fiche(fiche_path.parent)
         verifie_fiche(metadata, fiche_path)
         titre = valeur_texte(metadata, "titre", fiche_path)
@@ -192,10 +218,10 @@ def charge_uchronies() -> list[Uchronie]:
                 dossier=fiche_path.parent,
                 resume=valeur_texte(metadata, "resume", fiche_path),
                 date_divergence=valeur_texte(metadata, "date_divergence", fiche_path),
-                source_idee=valeur_texte(metadata, "source_idee", fiche_path)
-                if "source_idee" in metadata
-                else "moi",
-                annee_divergence=annee_de_date_divergence(valeur_texte(metadata, "date_divergence", fiche_path), fiche_path),
+                source_idee=valeur_texte(metadata, "source_idee", fiche_path) if "source_idee" in metadata else "moi",
+                annee_divergence=annee_de_date_divergence(
+                    valeur_texte(metadata, "date_divergence", fiche_path), fiche_path
+                ),
                 premisse_complete=valeur_texte(metadata, "premisse_complete", fiche_path)
                 if "premisse_complete" in metadata
                 else None,
@@ -204,17 +230,18 @@ def charge_uchronies() -> list[Uchronie]:
                 sources=(fiche_path.parent / SOURCES_FILENAME).read_text(encoding="utf-8")
                 if (fiche_path.parent / SOURCES_FILENAME).is_file()
                 else None,
-                jaquette=prochaine_jaquette(fiche_path.parent, int(classe_id)) if scenarios else None,
+                jaquette=prochaine_jaquette(fiche_path.parent, int(classe_id), jaquettes_defaut_dir),
             )
         )
     return resultat
 
 
-def prochaine_jaquette(dossier: Path, classe_id: int) -> Path | None:
+def prochaine_jaquette(dossier: Path, classe_id: int, jaquettes_defaut_dir: Path) -> Path | None:
     """Choisit une jaquette dediee ou le modele partage de sa periode."""
-    jaquette_dediee = dossier / "jaquette.png"
-    if jaquette_dediee.is_file():
-        return jaquette_dediee
+    for nom in ("jaquette.webp", "jaquette.png"):
+        jaquette_dediee = dossier / nom
+        if jaquette_dediee.is_file():
+            return jaquette_dediee
     if classe_id <= 6:
         modele = "historique"
     elif classe_id <= 8:
@@ -223,17 +250,19 @@ def prochaine_jaquette(dossier: Path, classe_id: int) -> Path | None:
         modele = "contemporain"
     else:
         modele = "metahistoire"
-    jaquette_defaut = JAQUETTES_DEFAUT_DIR / f"{modele}.png"
-    return jaquette_defaut if jaquette_defaut.is_file() else None
+    jaquette_defaut = jaquettes_defaut_dir / f"{modele}.webp"
+    if jaquette_defaut.is_file():
+        return jaquette_defaut
+    return None
 
 
-def charge_classes() -> list[str]:
+def charge_classes(source: Path = SOURCE_DIR) -> list[str]:
     """Retourne les classes dans l'ordre de leurs dossiers, y compris les vides."""
-    if not SOURCE_DIR.is_dir():
-        raise FileNotFoundError(f"Dossier introuvable : {SOURCE_DIR}")
+    if not source.is_dir():
+        raise FileNotFoundError(f"Dossier introuvable : {source}")
     return [
         re.sub(r"^\d+\s*-\s*", "", dossier.name)
-        for dossier in sorted(dossier for dossier in SOURCE_DIR.iterdir() if dossier.is_dir())
+        for dossier in sorted(dossier for dossier in source.iterdir() if dossier.is_dir())
     ]
 
 
@@ -314,9 +343,9 @@ def lieux_divergence_vers_html(lieux: list[LieuDivergence]) -> str:
     return f'<section class="lieux-divergence"><h2>Lieux de divergence</h2><ul>{"".join(elements)}</ul></section>'
 
 
-def fond_mappemonde_vers_svg() -> str:
+def fond_mappemonde_vers_svg(carte_monde_source: Path) -> str:
     """Projette les contours Natural Earth dans un SVG équirectangulaire."""
-    donnees = json.loads(CARTE_MONDE_SOURCE.read_text(encoding="utf-8"))
+    donnees = json.loads(carte_monde_source.read_text(encoding="utf-8"))
     contours = []
     for entite in donnees["features"]:
         for polygone in entite["geometry"]["coordinates"]:
@@ -326,14 +355,14 @@ def fond_mappemonde_vers_svg() -> str:
             ]
             chemin = " L".join(points)
             contours.append(f'<path class="terre" d="M{chemin}Z" />')
-    return f'''<svg class="fond-mappemonde" viewBox="0 0 1000 500" aria-hidden="true" focusable="false">
+    return f"""<svg class="fond-mappemonde" viewBox="0 0 1000 500" aria-hidden="true" focusable="false">
 <path class="graticule" d="M0 125h1000M0 250h1000M0 375h1000M250 0v500M500 0v500M750 0v500" />
-{''.join(contours)}</svg>'''
+{"".join(contours)}</svg>"""
 
 
-def mappemonde_vers_html(uchronies: list[Uchronie]) -> str:
+def mappemonde_vers_html(uchronies: list[Uchronie], carte_monde_source: Path) -> str:
     """Rend une projection mondiale et les repères géographiques des scénarios."""
-    fond = fond_mappemonde_vers_svg()
+    fond = fond_mappemonde_vers_svg(carte_monde_source)
     decalages = ((0, 0), (8, 0), (-8, 0), (0, 8), (0, -8), (6, 6), (-6, 6), (6, -6), (-6, -6))
     occurrences: dict[tuple[float, float], int] = {}
     reperes = []
@@ -355,7 +384,7 @@ def mappemonde_vers_html(uchronies: list[Uchronie]) -> str:
                 f'style="left:{longitude:.4f}%;top:{latitude:.4f}%;--decalage-x:{decalage_x}px;--decalage-y:{decalage_y}px"></a>'
             )
     nombre_scenarios = len({uchronie.identifiant for uchronie in uchronies if uchronie.lieux_divergence})
-    return f"""<section class=\"mappemonde\" aria-labelledby=\"titre-mappemonde\"><h2 id=\"titre-mappemonde\">Mappemonde des divergences</h2><p>{nombre_scenarios} scénarios géolocalisés ; chaque point ouvre sa fiche. La frise ci-dessous filtre aussi la carte. Contours : <a href=\"https://www.naturalearthdata.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Natural Earth</a> (domaine public).</p><div class=\"mappemonde-cadre\">{fond}<div class=\"reperes-carte\">{''.join(reperes)}</div></div></section>"""
+    return f"""<section class=\"mappemonde\" aria-labelledby=\"titre-mappemonde\"><h2 id=\"titre-mappemonde\">Mappemonde des divergences</h2><p>{nombre_scenarios} scénarios géolocalisés ; chaque point ouvre sa fiche. La frise ci-dessous filtre aussi la carte. Contours : <a href=\"https://www.naturalearthdata.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Natural Earth</a> (domaine public).</p><div class=\"mappemonde-cadre\">{fond}<div class=\"reperes-carte\">{"".join(reperes)}</div></div></section>"""
 
 
 def scenarios_vers_html(scenarios: list[ScenarioDeveloppe], slug: str) -> str:
@@ -374,16 +403,16 @@ def scenarios_vers_html(scenarios: list[ScenarioDeveloppe], slug: str) -> str:
         selection = "true" if actif else "false"
         masque = "" if actif else " hidden"
         onglets.append(
-            f"<button class=\"onglet-scenario\" id=\"{identifiant_onglet}\" type=\"button\" "
-            f"role=\"tab\" aria-selected=\"{selection}\" aria-controls=\"{identifiant_contenu}\" "
-            f"tabindex=\"{'0' if actif else '-1'}\">{html.escape(scenario.etiquette)}</button>"
+            f'<button class="onglet-scenario" id="{identifiant_onglet}" type="button" '
+            f'role="tab" aria-selected="{selection}" aria-controls="{identifiant_contenu}" '
+            f'tabindex="{"0" if actif else "-1"}">{html.escape(scenario.etiquette)}</button>'
         )
         contenus.append(
-            f"<div class=\"scenario-version\" id=\"{identifiant_contenu}\" role=\"tabpanel\" "
-            f"aria-labelledby=\"{identifiant_onglet}\"{masque}>{markdown_vers_html(scenario.contenu)}</div>"
+            f'<div class="scenario-version" id="{identifiant_contenu}" role="tabpanel" '
+            f'aria-labelledby="{identifiant_onglet}"{masque}>{markdown_vers_html(scenario.contenu)}</div>'
         )
     return (
-        f"<div class=\"onglets-scenarios\" role=\"tablist\" aria-label=\"Versions du scénario\">{''.join(onglets)}</div>"
+        f'<div class="onglets-scenarios" role="tablist" aria-label="Versions du scénario">{"".join(onglets)}</div>'
         f"{''.join(contenus)}"
     )
 
@@ -401,6 +430,7 @@ def page_html(
     image_partage: str | None = None,
     prefixe: str = "",
     version_assets: str = "",
+    mode: str = "publication",
 ) -> str:
     """Construit une page avec les métadonnées nécessaires à son partage."""
     suffixe_assets = f"?v={version_assets}" if version_assets else ""
@@ -413,197 +443,93 @@ def page_html(
         if image_partage
         else '<meta name="twitter:card" content="summary">'
     )
+    script_atelier = f'<script src="{prefixe}assets/atelier.js{suffixe_assets}"></script>' if mode == "atelier" else ""
     return f"""<!doctype html>
 <html lang=\"fr\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">
 <title>{html.escape(titre_complet)}</title><meta name=\"description\" content=\"{html.escape(description, quote=True)}\"><link rel=\"canonical\" href=\"{html.escape(url_publique, quote=True)}\"><meta property=\"og:type\" content=\"website\"><meta property=\"og:locale\" content=\"fr_FR\"><meta property=\"og:site_name\" content=\"Uchronies françaises\"><meta property=\"og:title\" content=\"{html.escape(titre_complet, quote=True)}\"><meta property=\"og:description\" content=\"{html.escape(description, quote=True)}\"><meta property=\"og:url\" content=\"{html.escape(url_publique, quote=True)}\">{image_html}<meta name=\"twitter:title\" content=\"{html.escape(titre_complet, quote=True)}\"><meta name=\"twitter:description\" content=\"{html.escape(description, quote=True)}\"><script>try{{if(localStorage.getItem('theme')==='clair')document.documentElement.dataset.theme='clair';}}catch{{}}</script><link rel=\"stylesheet\" href=\"{prefixe}assets/style.css{suffixe_assets}\"></head>
 <body><header><a class=\"marque\" href=\"{prefixe}index.html\">Uchronies françaises</a><span>Atlas de divergences historiques</span><button class=\"theme-toggle\" type=\"button\" aria-pressed=\"false\">Passer au mode clair</button></header>
-<main>{contenu}</main><footer>Site généré depuis les dossiers de scénarios. <a href=\"{URL_DEPOT}\" rel=\"noopener noreferrer\" target=\"_blank\">Voir le dépôt sur GitLab</a>.</footer><script src="{prefixe}assets/app.js{suffixe_assets}"></script></body></html>"""
+<main>{contenu}</main><footer>Site généré depuis les dossiers de scénarios. <a href=\"{URL_DEPOT}\" rel=\"noopener noreferrer\" target=\"_blank\">Voir le dépôt sur GitLab</a>.</footer><script src="{prefixe}assets/app.js{suffixe_assets}"></script>{script_atelier}</body></html>"""
 
 
-def ecrit_ressources(sortie: Path) -> str:
+def ecrit_ressources(sortie: Path, mode: str, ressources_source_dir: Path) -> str:
+    """Copie les ressources statiques et retourne leur empreinte de cache."""
     assets = sortie / "assets"
     assets.mkdir(parents=True, exist_ok=True)
-    (assets / "style.css").write_text(
-        """:root { color-scheme:dark; --fond:#10131a; --panneau:#1b2130; --texte:#edf0f6; --doux:#adb7ca; --accent:#e7ba63; --bordure:#30394b; --bordure-forte:#596782; --champ:#151a25; --filtre-actif:#4b3c1e; --filtre-texte:#fff2cf; --code:#090c12; }
-:root[data-theme="clair"] { color-scheme:light; --fond:#f7f3eb; --panneau:#fffdf8; --texte:#27241f; --doux:#625d54; --accent:#8a5a17; --bordure:#d8d0c2; --bordure-forte:#a89b8a; --champ:#fffdf8; --filtre-actif:#f2dfbb; --filtre-texte:#45300e; --code:#f0ece4; }
-* { box-sizing:border-box; } body { margin:0; background:var(--fond); color:var(--texte); font:16px/1.55 system-ui,sans-serif; }
-[hidden] { display:none !important; }
-header, main, footer { max-width:1180px; margin:auto; padding-left:24px; padding-right:24px; } header { padding-top:28px; padding-bottom:25px; display:flex; gap:20px; align-items:baseline; border-bottom:1px solid var(--bordure); } .marque { color:var(--accent); font:700 1.35rem Georgia,serif; text-decoration:none; } header span, footer { color:var(--doux); } .theme-toggle { margin-left:auto; background:transparent; color:var(--texte); border:1px solid var(--bordure-forte); border-radius:7px; padding:8px 11px; cursor:pointer; font:600 .85rem system-ui,sans-serif; white-space:nowrap; } .theme-toggle:hover { border-color:var(--accent); } main { padding-top:38px; padding-bottom:54px; } h1,h2,h3 { font-family:Georgia,serif; line-height:1.2; } h1 { font-size:clamp(2rem,4vw,3.5rem); max-width:900px; } .intro { color:var(--doux); max-width:760px; font-size:1.08rem; } .outils { display:flex; gap:12px; align-items:center; margin:20px 0 30px; } #recherche { flex:1; min-width:0; border:1px solid var(--bordure-forte); border-radius:8px; background:var(--champ); color:var(--texte); padding:13px 15px; font:inherit; } .filtre-input { position:absolute; inline-size:1px; block-size:1px; opacity:0; } .filtre { background:transparent; color:var(--texte); border:1px solid var(--bordure-forte); border-radius:7px; padding:12px 14px; cursor:pointer; font:600 .9rem system-ui,sans-serif; white-space:nowrap; } .filtre-input:checked ~ .outils .filtre { border-color:var(--accent); background:var(--filtre-actif); color:var(--filtre-texte); } .frise { margin:28px 0 34px; padding:20px; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; } .frise h2 { margin:0; font-size:1.25rem; } .frise p { margin:5px 0 16px; color:var(--doux); font-size:.92rem; } .frise-controles { display:grid; grid-template-columns:1fr 1fr auto; gap:12px; align-items:end; } .frise-controle { display:grid; gap:4px; color:var(--doux); font-size:.85rem; } .frise input { accent-color:var(--accent); width:100%; } .frise-sortie { color:var(--accent); font-weight:700; white-space:nowrap; } .frise-rail { position:relative; height:44px; margin:18px 5px 0; border-bottom:2px solid var(--bordure-forte); } .repere-frise { position:absolute; bottom:-7px; width:14px; height:14px; transform:translateX(-50%); border:2px solid var(--panneau); border-radius:50%; background:var(--accent); cursor:pointer; } .repere-frise:hover, .repere-frise:focus-visible { outline:2px solid var(--texte); outline-offset:3px; } .frise-bornes { display:flex; justify-content:space-between; color:var(--doux); font-size:.8rem; margin-top:7px; } .classe { margin:44px 0; } .classe h2 { border-bottom:1px solid var(--bordure); padding-bottom:10px; } .grille { display:grid; grid-template-columns:repeat(auto-fit,minmax(275px,1fr)); gap:16px; } .carte { display:block; color:inherit; text-decoration:none; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; padding:19px; transition:transform .15s,border-color .15s; } .carte:hover { transform:translateY(-3px); border-color:var(--accent); } .jaquette-carte { display:block; width:auto; max-width:100%; max-height:300px; margin:0 auto 15px; border-radius:6px; box-shadow:0 3px 12px #0005; } .numero,.etat,.point-divergence { color:var(--accent); font-size:.78rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; } .carte h3 { margin:7px 0 10px; } .carte p { color:var(--doux); font-size:.94rem; margin:0 0 16px; } .point-divergence { display:block; margin-bottom:10px; } .fiche { max-width:820px; } .jaquette-fiche { margin:24px 0; } .jaquette-fiche img { display:block; width:min(100%,360px); height:auto; border-radius:9px; box-shadow:0 5px 18px #0006; } .resume { border-left:3px solid var(--accent); padding:10px 17px; color:var(--doux); } .date-divergence { color:var(--accent); font-weight:700; } .action { background:var(--accent); color:#17120a; border:0; border-radius:7px; padding:11px 15px; cursor:pointer; font:700 .95rem system-ui,sans-serif; } .action:hover { filter:brightness(1.08); } .prompt-genere { margin-top:22px; background:var(--panneau); border:1px solid var(--bordure-forte); border-radius:10px; padding:18px; } .prompt-genere[hidden] { display:none; } .prompt-texte { display:block; width:100%; min-height:360px; margin:12px 0; resize:vertical; border:1px solid var(--bordure-forte); border-radius:6px; background:var(--champ); color:var(--texte); padding:12px; font:14px/1.45 ui-monospace,monospace; } .scenario { margin-top:36px; } .onglets-scenarios { display:flex; gap:8px; margin:20px 0 22px; border-bottom:1px solid var(--bordure-forte); overflow-x:auto; } .onglet-scenario { border:0; border-bottom:3px solid transparent; background:transparent; color:var(--doux); cursor:pointer; font:700 .95rem system-ui,sans-serif; padding:10px 13px; white-space:nowrap; } .onglet-scenario:hover, .onglet-scenario:focus-visible { color:var(--texte); outline:none; } .onglet-scenario[aria-selected="true"] { border-bottom-color:var(--accent); color:var(--accent); } .scenario-version:focus { outline:0; } blockquote { border-left:3px solid var(--bordure-forte); margin:1em 0; padding-left:1em; color:var(--doux); } pre { overflow:auto; background:var(--code); padding:16px; } footer { border-top:1px solid var(--bordure); padding-top:22px; padding-bottom:30px; font-size:.9rem; } @media(max-width:620px) { header { display:block; } header span { display:block; margin-top:5px; } .theme-toggle { margin:12px 0 0; } .outils { align-items:stretch; flex-direction:column; } .frise-controles { grid-template-columns:1fr; } .filtre { white-space:normal; } }""",
-        encoding="utf-8",
-    )
-    with (assets / "style.css").open("a", encoding="utf-8") as feuille:
-        feuille.write(
-            """\n.mappemonde { margin:28px 0 34px; padding:20px; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; }
-.mappemonde h2 { margin:0; font-size:1.25rem; }
-.mappemonde p { margin:5px 0 16px; color:var(--doux); font-size:.92rem; }
-.mappemonde-cadre { position:relative; min-height:180px; aspect-ratio:2/1; overflow:hidden; background:var(--champ); border:1px solid var(--bordure-forte); border-radius:8px; }
-.fond-mappemonde { display:block; width:100%; height:100%; }
-.terre { fill:var(--panneau); stroke:var(--bordure-forte); stroke-width:2; }
-.graticule { fill:none; stroke:var(--bordure); stroke-width:1; }
-.reperes-carte { position:absolute; inset:0; pointer-events:none; }
-.repere-carte { position:absolute; width:12px; height:12px; transform:translate(-50%,-50%) translate(var(--decalage-x),var(--decalage-y)); border:2px solid var(--panneau); border-radius:50%; background:var(--accent); box-shadow:0 1px 4px #0008; pointer-events:auto; }
-.repere-carte:hover, .repere-carte:focus-visible { outline:2px solid var(--texte); outline-offset:3px; z-index:1; }
-"""
-        )
-    (assets / "app.js").write_text(
-        """const boutonTheme=document.querySelector('.theme-toggle');
-function appliqueTheme() {
-  const clair=document.documentElement.dataset.theme==='clair';
-  boutonTheme?.setAttribute('aria-pressed',String(clair));
-  if(boutonTheme) boutonTheme.textContent=clair?'Passer au mode sombre':'Passer au mode clair';
-}
-appliqueTheme();
-boutonTheme?.addEventListener('click',()=>{
-  const clair=document.documentElement.dataset.theme!=='clair';
-  document.documentElement.dataset.theme=clair?'clair':'';
-  try { localStorage.setItem('theme',clair?'clair':'sombre'); } catch {}
-  appliqueTheme();
-});
-
-const input=document.querySelector('#recherche');
-const filtreDisponibles=document.querySelector('#filtre-disponibles');
-const friseDebut=document.querySelector('#frise-debut');
-const friseFin=document.querySelector('#frise-fin');
-const friseSortie=document.querySelector('#frise-sortie');
-document.querySelector('.frise-rail')?.removeAttribute('aria-hidden');
-function normaliseRecherche(texte) {
-  return (texte||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLocaleLowerCase('fr');
-}
-function appliqueFiltres() {
-  const q=normaliseRecherche(input?.value);
-  let debut=Number(friseDebut?.value);
-  let fin=Number(friseFin?.value);
-  if(debut>fin) [debut,fin]=[fin,debut];
-  if(friseSortie) friseSortie.textContent=`${formatAnnee(debut)} — ${formatAnnee(fin)}`;
-  document.querySelectorAll('.carte').forEach(carte=>{
-    const correspond=normaliseRecherche(carte.textContent).includes(q);
-    const dansPeriode=!friseDebut || (Number(carte.dataset.anneeDivergence)>=debut && Number(carte.dataset.anneeDivergence)<=fin);
-    const disponible=!filtreDisponibles?.checked || carte.dataset.disponible==='true';
-    carte.hidden=!(correspond && dansPeriode && disponible);
-  });
-  document.querySelectorAll('.classe').forEach(classe=>{
-    const contientCarteVisible=classe.querySelector('.carte:not([hidden])');
-    const estVide=classe.querySelector('.classe-vide');
-    classe.hidden=!contientCarteVisible && (!estVide || Boolean(q));
-  });
-}
-function formatAnnee(annee) {
-  return annee < 0 ? `${Math.abs(annee)} av. J.-C.` : String(annee);
-}
-if(input) ['input','search','keyup'].forEach(evenement=>input.addEventListener(evenement,appliqueFiltres));
-filtreDisponibles?.addEventListener('change',appliqueFiltres);
-[friseDebut,friseFin].forEach(controle=>controle?.addEventListener('input',appliqueFiltres));
-document.querySelectorAll('.repere-frise').forEach(repere=>repere.addEventListener('click',()=>{
-  const annee=repere.dataset.annee;
-  friseDebut.value=annee;
-  friseFin.value=annee;
-  appliqueFiltres();
-}));
-appliqueFiltres();
-
-document.querySelectorAll('.onglets-scenarios').forEach(groupe=>{
-  const boutons=[...groupe.querySelectorAll('[role="tab"]')];
-  function active(bouton) {
-    boutons.forEach(candidat=>{
-      const estActif=candidat===bouton;
-      candidat.setAttribute('aria-selected',String(estActif));
-      candidat.tabIndex=estActif?0:-1;
-      document.getElementById(candidat.getAttribute('aria-controls')).hidden=!estActif;
-    });
-  }
-  boutons.forEach((bouton,index)=>{
-    bouton.addEventListener('click',()=>active(bouton));
-    bouton.addEventListener('keydown',evenement=>{
-      let prochain=index;
-      if(evenement.key==='ArrowRight') prochain=(index+1)%boutons.length;
-      else if(evenement.key==='ArrowLeft') prochain=(index-1+boutons.length)%boutons.length;
-      else if(evenement.key==='Home') prochain=0;
-      else if(evenement.key==='End') prochain=boutons.length-1;
-      else return;
-      evenement.preventDefault();
-      boutons[prochain].focus();
-      active(boutons[prochain]);
-    });
-  });
-});
-
-function promptPour(titre, premisse, classe) {
-  return `Rédige en français un scénario complet d’uchronie à partir de la divergence suivante.\n\nTitre : ${titre}\nClasse : ${classe}\n\nPrémisse\n${premisse}\n\nProduis une histoire cohérente, incarnée et politiquement plausible dans les limites de cette prémisse. Développe explicitement :\n\n- le point de divergence et ses causes immédiates ;\n- une chronologie détaillée des conséquences à court, moyen et long terme ;\n- les personnages, institutions, factions et pays décisifs ;\n- les transformations sociales, économiques, culturelles, militaires et géopolitiques ;\n- les résistances, contradictions et effets imprévus ;\n- un état final situé à une date précise, avec ses tensions encore ouvertes ;\n- une conclusion narrative forte montrant ce que cette France a gagné, perdu ou déformé.\n\nÉcris un véritable scénario développé, structuré par périodes, avec des scènes ou épisodes concrets lorsque cela éclaire les enjeux. Distingue les faits établis de la branche alternative et évite les anachronismes non justifiés.`;
-}
-
-document.querySelectorAll('.generer-prompt').forEach(bouton=>bouton.addEventListener('click',()=>{
-  const bloc=document.querySelector('.prompt-genere');
-  const texte=bloc.querySelector('textarea');
-  texte.value=promptPour(bouton.dataset.titre, bouton.dataset.premisse, bouton.dataset.classe);
-  bloc.hidden=false;
-  texte.focus();
-}));
-document.querySelectorAll('.copier-prompt').forEach(bouton=>bouton.addEventListener('click',async()=>{
-  const texte=document.querySelector('.prompt-texte');
-  try { await navigator.clipboard.writeText(texte.value); bouton.textContent='Prompt copié'; }
-  catch { texte.select(); document.execCommand('copy'); bouton.textContent='Prompt copié'; }
-}));""",
-        encoding="utf-8",
-    )
-    with (assets / "app.js").open("a", encoding="utf-8") as feuille:
-        feuille.write(
-            """
-
-function appliqueFiltresCarte() {
-  const q=normaliseRecherche(input?.value);
-  let debut=Number(friseDebut?.value);
-  let fin=Number(friseFin?.value);
-  if(debut>fin) [debut,fin]=[fin,debut];
-  document.querySelectorAll('.repere-carte').forEach(repere=>{
-    const correspond=normaliseRecherche(repere.dataset.recherche).includes(q);
-    const dansPeriode=!friseDebut || (Number(repere.dataset.anneeDivergence)>=debut && Number(repere.dataset.anneeDivergence)<=fin);
-    const disponible=!filtreDisponibles?.checked || repere.dataset.disponible==='true';
-    repere.hidden=!(correspond && dansPeriode && disponible);
-  });
-}
-if(input) ['input','search','keyup'].forEach(evenement=>input.addEventListener(evenement,appliqueFiltresCarte));
-filtreDisponibles?.addEventListener('change',appliqueFiltresCarte);
-[friseDebut,friseFin].forEach(controle=>controle?.addEventListener('input',appliqueFiltresCarte));
-appliqueFiltresCarte();
-"""
-        )
-    contenu = (assets / "style.css").read_bytes() + (assets / "app.js").read_bytes()
+    noms = ["style.css", "app.js"]
+    if mode == "atelier":
+        noms.append("atelier.js")
+    else:
+        atelier = assets / "atelier.js"
+        if atelier.is_file():
+            atelier.unlink()
+    contenu = b""
+    for nom in noms:
+        source = ressources_source_dir / nom
+        if not source.is_file():
+            raise FileNotFoundError(f"Ressource introuvable : {source}")
+        destination = assets / nom
+        shutil.copyfile(source, destination)
+        contenu += source.read_bytes()
     return hashlib.sha256(contenu).hexdigest()[:12]
 
 
-def copie_jaquettes(uchronies: list[Uchronie], sortie: Path) -> dict[str, str]:
-    """Copie les jaquettes dans le site et retourne leur empreinte de cache."""
+def copie_jaquettes(uchronies: list[Uchronie], sortie: Path, jaquettes_defaut_dir: Path) -> dict[str, JaquettePubliee]:
+    """Copie les jaquettes dédiées et mutualise les modèles de période."""
     dossier_jaquettes = sortie / "assets" / "jaquettes"
     dossier_jaquettes.mkdir(exist_ok=True)
-    noms_attendus = {f"{uchronie.slug}.png" for uchronie in uchronies if uchronie.jaquette}
-    for ancienne_jaquette in dossier_jaquettes.glob("*.png"):
-        if ancienne_jaquette.name not in noms_attendus:
-            ancienne_jaquette.unlink()
+    noms_attendus: set[str] = set()
+    resultat: dict[str, JaquettePubliee] = {}
 
-    versions = {}
     for uchronie in uchronies:
         if not uchronie.jaquette:
             continue
+        est_modele = uchronie.jaquette.parent == jaquettes_defaut_dir
+        nom = f"defaut-{uchronie.jaquette.name}" if est_modele else f"{uchronie.slug}{uchronie.jaquette.suffix.lower()}"
+        noms_attendus.add(nom)
         contenu = uchronie.jaquette.read_bytes()
-        (dossier_jaquettes / f"{uchronie.slug}.png").write_bytes(contenu)
-        versions[uchronie.slug] = hashlib.sha256(contenu).hexdigest()[:12]
-    return versions
+        destination = dossier_jaquettes / nom
+        if not destination.is_file() or destination.read_bytes() != contenu:
+            destination.write_bytes(contenu)
+        resultat[uchronie.slug] = JaquettePubliee(
+            chemin=f"assets/jaquettes/{nom}",
+            version=hashlib.sha256(contenu).hexdigest()[:12],
+        )
+
+    for ancienne_jaquette in dossier_jaquettes.iterdir():
+        if ancienne_jaquette.is_file() and ancienne_jaquette.name not in noms_attendus:
+            ancienne_jaquette.unlink()
+    return resultat
 
 
-def genere(sortie: Path) -> None:
-    uchronies = charge_uchronies()
-    classes = charge_classes()
+def jaquette_partageable(uchronie: Uchronie, jaquettes_defaut_dir: Path) -> bool:
+    """Réserve les aperçus sociaux aux jaquettes dédiées au format PNG."""
+    return bool(
+        uchronie.jaquette
+        and uchronie.jaquette.parent != jaquettes_defaut_dir
+        and uchronie.jaquette.suffix.lower() == ".png"
+    )
+
+
+def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -> None:
+    """Génère le site public ou sa variante locale d'atelier."""
+    if mode not in {"publication", "atelier"}:
+        raise ValueError("Le mode doit être 'publication' ou 'atelier'.")
+    source = source.resolve()
+    racine = source.parent
+    jaquettes_defaut_dir = racine / "assets" / "jaquettes-defaut"
+    ressources_source_dir = racine / "assets" / "site"
+    carte_monde_source = racine / "donnees" / "ne_110m_land.geojson"
+    uchronies = charge_uchronies(source)
+    classes = charge_classes(source)
     if not classes:
         raise RuntimeError("Aucune classe n'a été trouvée.")
     sortie.mkdir(parents=True, exist_ok=True)
-    version_assets = ecrit_ressources(sortie)
-    versions_jaquettes = copie_jaquettes(uchronies, sortie)
-    jaquette_accueil = next((uchronie for uchronie in uchronies if uchronie.jaquette), None)
-    image_accueil = (
-        f"{url_site()}/assets/jaquettes/{jaquette_accueil.slug}.png"
-        if jaquette_accueil
-        else None
+    version_assets = ecrit_ressources(sortie, mode, ressources_source_dir)
+    jaquettes = copie_jaquettes(uchronies, sortie, jaquettes_defaut_dir)
+    jaquette_accueil = next(
+        (uchronie for uchronie in uchronies if jaquette_partageable(uchronie, jaquettes_defaut_dir)), None
     )
+    image_accueil = f"{url_site()}/{jaquettes[jaquette_accueil.slug].chemin}" if jaquette_accueil else None
     pages = sortie / "scenarios"
     pages.mkdir(exist_ok=True)
     pages_attendues = {uchronie.slug for uchronie in uchronies}
@@ -614,40 +540,47 @@ def genere(sortie: Path) -> None:
     par_classe: dict[str, list[Uchronie]] = {}
     for uchronie in uchronies:
         par_classe.setdefault(uchronie.classe, []).append(uchronie)
-        etat = "Scénario disponible" if uchronie.scenarios else "À générer"
+        etat = "Scénario disponible" if uchronie.scenarios else "Prémisse"
         scenario_html = scenarios_vers_html(uchronie.scenarios, uchronie.slug)
         titre_attr = html.escape(uchronie.titre, quote=True)
         premisse = uchronie.premisse_complete or uchronie.resume
-        premisse_attr = html.escape(premisse, quote=True)
-        classe_attr = html.escape(uchronie.classe, quote=True)
         premisse_html = markdown_vers_html(premisse)
         lieux_html = lieux_divergence_vers_html(uchronie.lieux_divergence)
         sources_html = (
-            f"<section class=\"sources\"><h2>Sources et bibliographie</h2>{markdown_vers_html(uchronie.sources)}</section>"
+            f'<section class="sources"><h2>Sources et bibliographie</h2>{markdown_vers_html(uchronie.sources)}</section>'
             if uchronie.sources
             else ""
         )
         jaquette_html = (
-            f'<figure class="jaquette-fiche"><img src="../assets/jaquettes/{uchronie.slug}.png?v={versions_jaquettes[uchronie.slug]}" '
+            f'<figure class="jaquette-fiche"><img src="../{jaquettes[uchronie.slug].chemin}?v={jaquettes[uchronie.slug].version}" '
             f'alt="Jaquette du scénario : {titre_attr}"></figure>'
             if uchronie.jaquette
             else ""
         )
+        outils_atelier = (
+            f'''<details class="outils-atelier"><summary>Outils d’atelier</summary>
+<p class="source-idee">Source de l’idée : {html.escape(uchronie.source_idee)}</p>
+<button class="action generer-prompt" type="button" data-titre="{titre_attr}" data-premisse="{html.escape(premisse, quote=True)}" data-classe="{html.escape(uchronie.classe, quote=True)}">Générer le prompt</button>
+<section class="prompt-genere" hidden aria-live="polite"><h2>Prompt de génération</h2><textarea class="prompt-texte" readonly aria-label="Prompt de génération"></textarea><button class="action copier-prompt" type="button">Copier le prompt</button></section></details>'''
+            if mode == "atelier"
+            else ""
+        )
         fiche = f"""<article class=\"fiche\"><p class=\"numero\">Scénario {uchronie.identifiant} · {html.escape(uchronie.classe)}</p>
-<h1>{html.escape(uchronie.titre)}</h1>{jaquette_html}<p class=\"resume\">{html.escape(uchronie.resume)}</p><p class=\"date-divergence\">Point de divergence : {html.escape(uchronie.date_divergence)}</p>{lieux_html}<p class=\"source-idee\">Source de l’idée : {html.escape(uchronie.source_idee)}</p>
+<h1>{html.escape(uchronie.titre)}</h1>{jaquette_html}<p class=\"resume\">{html.escape(uchronie.resume)}</p><p class=\"date-divergence\">Point de divergence : {html.escape(uchronie.date_divergence)}</p>{lieux_html}
 <section class=\"premisse\"><h2>Prémisse complète</h2>{premisse_html}</section>
-<p class=\"etat\">{etat}</p><button class=\"action generer-prompt\" type=\"button\" data-titre=\"{titre_attr}\" data-premisse=\"{premisse_attr}\" data-classe=\"{classe_attr}\">Générer le prompt</button>
-<section class=\"prompt-genere\" hidden aria-live=\"polite\"><h2>Prompt de génération</h2><textarea class=\"prompt-texte\" readonly aria-label=\"Prompt de génération\"></textarea><button class=\"action copier-prompt\" type=\"button\">Copier le prompt</button></section>
-<section class=\"scenario\"><h2>Scénario</h2>{scenario_html}</section>{sources_html}</article>"""
+<p class=\"etat\">{etat}</p>{outils_atelier}<section class=\"scenario\"><h2>Scénario</h2>{scenario_html}</section>{sources_html}</article>"""
         (pages / f"{uchronie.slug}.html").write_text(
             page_html(
                 uchronie.titre,
                 fiche,
                 uchronie.resume,
                 f"scenarios/{uchronie.slug}.html",
-                f"{url_site()}/assets/jaquettes/{uchronie.slug}.png" if uchronie.jaquette else None,
+                f"{url_site()}/{jaquettes[uchronie.slug].chemin}"
+                if jaquette_partageable(uchronie, jaquettes_defaut_dir)
+                else None,
                 "../",
                 version_assets,
+                mode,
             ),
             encoding="utf-8",
         )
@@ -657,17 +590,21 @@ def genere(sortie: Path) -> None:
         elements = par_classe.get(classe, [])
         cartes = []
         for uchronie in elements:
-            etat = "Scénario disponible" if uchronie.scenarios else "À générer"
+            etat = "Scénario disponible" if uchronie.scenarios else "Prémisse"
             jaquette_html = (
-                f'<img class="jaquette-carte" src="assets/jaquettes/{uchronie.slug}.png?v={versions_jaquettes[uchronie.slug]}" '
+                f'<img class="jaquette-carte" src="{jaquettes[uchronie.slug].chemin}?v={jaquettes[uchronie.slug].version}" '
                 f'alt="Jaquette du scénario : {html.escape(uchronie.titre, quote=True)}" loading="lazy">'
                 if uchronie.jaquette
                 else ""
             )
             cartes.append(f"""<a class=\"carte\" href=\"scenarios/{uchronie.slug}.html\" data-disponible=\"{str(bool(uchronie.scenarios)).lower()}\" data-annee-divergence=\"{uchronie.annee_divergence}\"><span class=\"numero\">{uchronie.identifiant}</span>
 {jaquette_html}<h3>{html.escape(uchronie.titre)}</h3><p>{html.escape(uchronie.resume)}</p><span class=\"point-divergence\">Divergence : {html.escape(uchronie.date_divergence)}</span><span class=\"etat\">{etat}</span></a>""")
-        contenu = ''.join(cartes) or "<p class=\"classe-vide\">Aucune uchronie n’est encore classée dans cette catégorie.</p>"
-        sections.append(f"<section class=\"classe\"><h2>{html.escape(classe)}</h2><div class=\"grille\">{contenu}</div></section>")
+        contenu = (
+            "".join(cartes) or '<p class="classe-vide">Aucune uchronie n’est encore classée dans cette catégorie.</p>'
+        )
+        sections.append(
+            f'<section class="classe"><h2>{html.escape(classe)}</h2><div class="grille">{contenu}</div></section>'
+        )
     disponibles = sum(bool(u.scenarios) for u in uchronies)
     annee_min = min(u.annee_divergence for u in uchronies)
     annee_max = max(u.annee_divergence for u in uchronies)
@@ -680,10 +617,10 @@ def genere(sortie: Path) -> None:
         f'data-annee="{annee}" aria-label="Afficher {nombre} scénario(s) dont la divergence date de {annee}"></button>'
         for annee, nombre in sorted(reperes.items())
     )
-    mappemonde = mappemonde_vers_html(uchronies)
+    mappemonde = mappemonde_vers_html(uchronies, carte_monde_source)
     accueil = f"""<h1>Atlas des uchronies françaises</h1><p class=\"intro\">{len(uchronies)} divergences historiques classées. {disponibles} scénario(s) développé(s) sont actuellement disponibles.</p>
 {mappemonde}<section class=\"frise\" aria-labelledby=\"titre-frise\"><h2 id=\"titre-frise\">Frise des points de divergence</h2><p>Choisissez une période ou cliquez sur un repère pour n’afficher que les scénarios correspondants.</p><div class=\"frise-controles\"><label class=\"frise-controle\" for=\"frise-debut\">À partir de <input id=\"frise-debut\" type=\"range\" min=\"{annee_min}\" max=\"{annee_max}\" value=\"{annee_min}\"></label><label class=\"frise-controle\" for=\"frise-fin\">Jusqu’à <input id=\"frise-fin\" type=\"range\" min=\"{annee_min}\" max=\"{annee_max}\" value=\"{annee_max}\"></label><output class=\"frise-sortie\" id=\"frise-sortie\" for=\"frise-debut frise-fin\"></output></div><div class=\"frise-rail\" aria-hidden=\"true\">{boutons_reperes}</div><div class=\"frise-bornes\"><span>{annee_min}</span><span>{annee_max}</span></div></section>
-<input class=\"filtre-input\" id=\"filtre-disponibles\" type=\"checkbox\"><div class=\"outils\"><input id=\"recherche\" type=\"search\" aria-label=\"Rechercher un scénario\" placeholder=\"Rechercher : Minitel, Commune, nucléaire…\"><label for=\"filtre-disponibles\" class=\"filtre\">Scénarios disponibles</label></div>{''.join(sections)}"""
+<input class=\"filtre-input\" id=\"filtre-disponibles\" type=\"checkbox\"><div class=\"outils\"><input id=\"recherche\" type=\"search\" aria-label=\"Rechercher un scénario\" placeholder=\"Rechercher : Minitel, Commune, nucléaire…\"><label for=\"filtre-disponibles\" class=\"filtre\">Scénarios disponibles</label></div>{"".join(sections)}"""
     (sortie / "index.html").write_text(
         page_html(
             "Atlas des uchronies",
@@ -692,14 +629,24 @@ def genere(sortie: Path) -> None:
             "",
             image_accueil,
             version_assets=version_assets,
+            mode=mode,
         ),
         encoding="utf-8",
     )
     print(f"Site généré : {sortie / 'index.html'} ({len(uchronies)} fiches, {disponibles} scénarios développés).")
 
 
-if __name__ == "__main__":
+def main() -> None:
+    """Point d'entrée de génération."""
     parser = argparse.ArgumentParser(description="Génère le site des uchronies.")
-    parser.add_argument("--sortie", type=Path, default=DEFAULT_OUTPUT, help="dossier de sortie (défaut : site_uchronies)")
+    parser.add_argument("--source", type=Path, default=SOURCE_DIR, help="dossier scenarios_par_classe à utiliser")
+    parser.add_argument("--sortie", type=Path, help="dossier de sortie (défaut : site_uchronies)")
+    parser.add_argument("--mode", choices=("publication", "atelier"), default="publication")
     args = parser.parse_args()
-    genere(args.sortie.resolve())
+    source = args.source.resolve()
+    sortie = args.sortie.resolve() if args.sortie else source.parent / "site_uchronies"
+    genere(sortie, args.mode, source)
+
+
+if __name__ == "__main__":
+    main()
