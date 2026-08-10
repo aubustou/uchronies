@@ -2,13 +2,13 @@ schema_version: 2
 numero: '1108'
 slug: les-drones-des-centrales-preparent-une-attaque-reelle
 titre: Les drones des centrales préparent une attaque réelle
-resume: En 2014 et 2015, les survols inexpliqués des installations nucléaires ne sont pas de simples provocations. De nombreux sites français ont effectivement été concernés par ces intrusions. ([Le Monde.fr](https://www.lemonde.fr/planete/article/2015/01/29/dix-sept-sites-nucleaires-ont-ete-survoles-par-des-drones-depuis-octobre_4565967_3244.html?utm_source=chatgpt.com))
+resume: En 2014 et 2015, les survols inexpliqués des installations nucléaires ne sont pas de simples provocations. De nombreux sites français ont effectivement été concernés par ces intrusions. ([Le Monde.fr](https://www.lemonde.fr/planete/article/2015/01/29/dix-sept-sites-nucleaires-ont-ete-survoles-par-des-drones-depuis-octobre_4565967_3244.html))
 date_divergence: 2014-10
 precision_date: mois
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'En 2014 et 2015, les survols inexpliqués des installations nucléaires ne sont pas de simples provocations. De nombreux sites français ont effectivement été concernés par ces intrusions. ([Le Monde.fr](https://www.lemonde.fr/planete/article/2015/01/29/dix-sept-sites-nucleaires-ont-ete-survoles-par-des-drones-depuis-octobre_4565967_3244.html?utm_source=chatgpt.com))
+premisse_complete: 'En 2014 et 2015, les survols inexpliqués des installations nucléaires ne sont pas de simples provocations. De nombreux sites français ont effectivement été concernés par ces intrusions. ([Le Monde.fr](https://www.lemonde.fr/planete/article/2015/01/29/dix-sept-sites-nucleaires-ont-ete-survoles-par-des-drones-depuis-octobre_4565967_3244.html))
 
 
   Dans l’uchronie, les drones cartographient les rotations des gardes, les communications et les points aveugles des centrales. Quelques mois plus tard, un essaim de plusieurs centaines d’appareils attaque simultanément transformateurs, lignes électriques et centres de contrôle.

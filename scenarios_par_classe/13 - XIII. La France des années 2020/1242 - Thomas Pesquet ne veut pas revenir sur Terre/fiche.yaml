@@ -1,7 +1,7 @@
 schema_version: 2
 numero: '1242'
-slug: thomas-pesquet-refuse-de-revenir-sur-terre
-titre: Thomas Pesquet refuse de revenir sur Terre
+slug: thomas-pesquet-ne-veut-pas-revenir-sur-terre
+titre: Thomas Pesquet ne veut pas revenir sur Terre
 resume: Lors d’une mission orbitale, une avarie impose de réduire l’équipage lors du retour. Thomas Pesquet choisit de rester afin de maintenir la station en fonctionnement.
 date_divergence: '2025'
 precision_date: annee
@@ -22,5 +22,6 @@ classement:
   periode: La France des années 2020
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - thomas-pesquet-ne-peut-pas-revenir-sur-terre
   collections: []

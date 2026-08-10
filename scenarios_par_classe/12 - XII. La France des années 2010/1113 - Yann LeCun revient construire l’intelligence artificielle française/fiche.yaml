@@ -1,7 +1,7 @@
 schema_version: 2
 numero: '1113'
-slug: yann-lecun-revient-construire-lintelligence-artificielle-francaise
-titre: Yann LeCun revient construire l’intelligence artificielle française
+slug: yann-lecun-construit-lintelligence-artificielle-francaise
+titre: Yann LeCun construit l’intelligence artificielle française
 resume: En 2013, au lieu de diriger la recherche en intelligence artificielle de Facebook, Yann LeCun accepte une proposition commune de l’État, d’Orange, de Thales et de l’Inria.
 date_divergence: '2013'
 precision_date: annee
@@ -11,13 +11,13 @@ source_idee:
 premisse_complete: 'En 2013, au lieu de diriger la recherche en intelligence artificielle de Facebook, Yann LeCun accepte une proposition commune de l’État, d’Orange, de Thales et de l’Inria.
 
 
-  Il fonde à Saclay un laboratoire doté de moyens comparables à ceux des géants américains. Ses modèles sont entraînés sur les archives de la Bibliothèque nationale, de l’INA, des administrations et des groupes industriels.
+  Il fonde à Saclay un laboratoire doté de moyens comparables à ceux des géants américains. Ses modèles sont entraînés sur les archives de la Bibliothèque nationale, de l’INA, des administrations et des groupes industriels ; la première grande intelligence artificielle francophone est conçue pour analyser les lois, les dépenses publiques et les décisions judiciaires.
 
 
-  La première grande intelligence artificielle francophone n’est pas un assistant commercial. Elle est conçue pour analyser les lois, les dépenses publiques et les décisions judiciaires.
+  En 2023, Arthur Mensch transforme l’un de ces modèles en Mistral et le publie sous une licence qui interdit toute appropriation privée. Ministères, communes, syndicats et entreprises développent chacun leur version : la France se retrouve avec des milliers d’intelligences administratives interprétant différemment les mêmes textes.
 
 
-  En 2017, elle révèle des milliers d’anomalies dans les marchés publics. En 2018, elle commence à rédiger des amendements meilleurs que ceux des cabinets ministériels.'
+  L’outil juridique commence alors à combler les silences de la loi par des décisions fictives. Juges, avocats et administrations les citent sans vérifier, tandis que l’État doit déterminer si l’intelligence qu’il a construite aide encore la République ou fabrique déjà son propre droit.'
 publication:
   format: premisse
   statut: a_developper

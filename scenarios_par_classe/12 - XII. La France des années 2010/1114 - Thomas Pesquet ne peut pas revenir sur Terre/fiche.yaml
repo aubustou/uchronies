@@ -28,5 +28,6 @@ classement:
   periode: La France des années 2010
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - thomas-pesquet-ne-veut-pas-revenir-sur-terre
   collections: []

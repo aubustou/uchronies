@@ -2,13 +2,13 @@ schema_version: 2
 numero: '1103'
 slug: edward-snowden-obtient-lasile-politique-en-france
 titre: Edward Snowden obtient l’asile politique en France
-resume: En juillet 2013, François Hollande accepte la demande d’asile d’Edward Snowden, contrairement à la décision historique du gouvernement français. ([Ministère de l'Intérieur](https://www.interieur.gouv.fr/archive/demande-d-asile-de-m-edward-snowden?utm_source=chatgpt.com))
+resume: En juillet 2013, François Hollande accepte la demande d’asile d’Edward Snowden, contrairement à la décision historique du gouvernement français. ([Ministère de l'Intérieur](https://www.interieur.gouv.fr/archive/demande-d-asile-de-m-edward-snowden))
 date_divergence: 2013-07
 precision_date: mois
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'En juillet 2013, François Hollande accepte la demande d’asile d’Edward Snowden, contrairement à la décision historique du gouvernement français. ([Ministère de l''Intérieur](https://www.interieur.gouv.fr/archive/demande-d-asile-de-m-edward-snowden?utm_source=chatgpt.com))
+premisse_complete: 'En juillet 2013, François Hollande accepte la demande d’asile d’Edward Snowden, contrairement à la décision historique du gouvernement français. ([Ministère de l''Intérieur](https://www.interieur.gouv.fr/archive/demande-d-asile-de-m-edward-snowden))
 
 
   Snowden est exfiltré de Moscou dans un avion militaire français et installé sous protection de la DGSI. Il révèle progressivement non seulement les programmes de la NSA, mais aussi la coopération ancienne entre services français et américains.

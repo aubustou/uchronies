@@ -2,13 +2,13 @@ schema_version: 2
 numero: '1107'
 slug: la-cyberattaque-contre-tv5monde-declenche-la-premiere-cyberguerre-francaise
 titre: La cyberattaque contre TV5Monde déclenche la première cyberguerre française
-resume: Historiquement, l’attaque du 8 avril 2015 a paralysé les réseaux et les programmes de TV5Monde. ([SGDSN](https://www.sgdsn.gouv.fr/publications/les-medias-victimes-de-cyber-sabotage?utm_source=chatgpt.com))
+resume: Historiquement, l’attaque du 8 avril 2015 a paralysé les réseaux et les programmes de TV5Monde. ([SGDSN](https://www.sgdsn.gouv.fr/publications/les-medias-victimes-de-cyber-sabotage))
 date_divergence: '2015-04-08'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Historiquement, l’attaque du 8 avril 2015 a paralysé les réseaux et les programmes de TV5Monde. ([SGDSN](https://www.sgdsn.gouv.fr/publications/les-medias-victimes-de-cyber-sabotage?utm_source=chatgpt.com))
+premisse_complete: 'Historiquement, l’attaque du 8 avril 2015 a paralysé les réseaux et les programmes de TV5Monde. ([SGDSN](https://www.sgdsn.gouv.fr/publications/les-medias-victimes-de-cyber-sabotage))
 
 
   Dans cette branche, les assaillants ne s’arrêtent pas à la chaîne. Le logiciel compromis s’est propagé chez plusieurs prestataires communs à Radio France, France Télévisions, l’AFP et certains ministères.
