@@ -18,6 +18,7 @@ from pathlib import Path
 
 import jsonschema
 import yaml
+from PIL import Image
 
 SOURCE_DIR = Path.cwd() / "scenarios_par_classe"
 SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
@@ -86,6 +87,8 @@ PERIODES = (
     ("meta", "Métahistoire & anticipations"),
 )
 CLASSE_METAHISTOIRE = 14
+LARGEUR_JAQUETTE_WEBP = 720
+QUALITE_JAQUETTE_WEBP = 82
 
 PROMPT_PREPARATION = """Tu travailles dans le dépôt des Uchronies. Le scénario Markdown joint à cette demande est la source à traiter. Utilise son dossier dans `scenarios_par_classe/` et prépare sa fiche complète. Écris en français et conserve le texte du scénario intact.
 
@@ -860,8 +863,18 @@ def ecrit_ressources(sortie: Path, ressources_source_dir: Path) -> str:
     return hashlib.sha256(contenu).hexdigest()[:12]
 
 
+def genere_jaquette_webp(source: Path, destination: Path) -> bytes:
+    """Convertit une jaquette PNG en WebP adaptée aux affichages du site."""
+    with Image.open(source) as image:
+        image.thumbnail((LARGEUR_JAQUETTE_WEBP, image.height), Image.Resampling.LANCZOS)
+        if image.mode not in {"RGB", "RGBA"}:
+            image = image.convert("RGBA" if "transparency" in image.info else "RGB")
+        image.save(destination, "WEBP", quality=QUALITE_JAQUETTE_WEBP, method=6)
+    return destination.read_bytes()
+
+
 def copie_jaquettes(uchronies: list[Uchronie], sortie: Path, jaquettes_defaut_dir: Path) -> dict[str, JaquettePubliee]:
-    """Copie les jaquettes dédiées et mutualise les modèles de période."""
+    """Publie les jaquettes dédiées en WebP et mutualise les modèles de période."""
     dossier_jaquettes = sortie / "assets" / "jaquettes"
     dossier_jaquettes.mkdir(exist_ok=True)
     noms_attendus: set[str] = set()
@@ -871,12 +884,15 @@ def copie_jaquettes(uchronies: list[Uchronie], sortie: Path, jaquettes_defaut_di
         if not uchronie.jaquette:
             continue
         est_modele = uchronie.jaquette.parent == jaquettes_defaut_dir
-        nom = f"defaut-{uchronie.jaquette.name}" if est_modele else f"{uchronie.slug}{uchronie.jaquette.suffix.lower()}"
+        nom = f"defaut-{uchronie.jaquette.name}" if est_modele else f"{uchronie.slug}.webp"
         noms_attendus.add(nom)
-        contenu = uchronie.jaquette.read_bytes()
         destination = dossier_jaquettes / nom
-        if not destination.is_file() or destination.read_bytes() != contenu:
-            destination.write_bytes(contenu)
+        if est_modele or uchronie.jaquette.suffix.lower() == ".webp":
+            contenu = uchronie.jaquette.read_bytes()
+            if not destination.is_file() or destination.read_bytes() != contenu:
+                destination.write_bytes(contenu)
+        else:
+            contenu = genere_jaquette_webp(uchronie.jaquette, destination)
         resultat[uchronie.slug] = JaquettePubliee(
             chemin=f"assets/jaquettes/{nom}",
             version=hashlib.sha256(contenu).hexdigest()[:12],
@@ -889,12 +905,8 @@ def copie_jaquettes(uchronies: list[Uchronie], sortie: Path, jaquettes_defaut_di
 
 
 def jaquette_partageable(uchronie: Uchronie, jaquettes_defaut_dir: Path) -> bool:
-    """Réserve les aperçus sociaux aux jaquettes dédiées au format PNG."""
-    return bool(
-        uchronie.jaquette
-        and uchronie.jaquette.parent != jaquettes_defaut_dir
-        and uchronie.jaquette.suffix.lower() == ".png"
-    )
+    """Réserve les aperçus sociaux aux jaquettes dédiées publiées en WebP."""
+    return bool(uchronie.jaquette and uchronie.jaquette.parent != jaquettes_defaut_dir)
 
 
 class Rendu:

@@ -10,6 +10,8 @@ import unittest
 from importlib import resources
 from pathlib import Path
 
+from PIL import Image
+
 from uchronies.migrer import ecrit_fiche as ecrit_fiche_migree
 from uchronies.migrer import migre_fiche
 from uchronies.renumerer import renomme_classe
@@ -137,7 +139,7 @@ class TestFiltrageFrise(unittest.TestCase):
             ),
             encoding="utf-8",
         )
-        (developpe / "jaquette.png").write_bytes(b"png")
+        Image.new("RGB", (1024, 1536), "#8b0000").save(developpe / "jaquette.png")
         a_revoir = classe / "102 - Prémisse à revoir"
         a_revoir.mkdir()
         (a_revoir / "fiche.yaml").write_text(
@@ -468,12 +470,15 @@ membres:
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
             fiche = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
 
-            jaquette = sortie / "assets" / "jaquettes" / "01-101.png"
+            jaquette = sortie / "assets" / "jaquettes" / "01-101.webp"
             self.assertTrue(jaquette.is_file())
+            with Image.open(jaquette) as image:
+                self.assertEqual(image.format, "WEBP")
+                self.assertEqual(image.width, 720)
             self.assertIn('class="vedette-image"', accueil)
-            self.assertIn("assets/jaquettes/01-101.png?v=", accueil)
+            self.assertIn("assets/jaquettes/01-101.webp?v=", accueil)
             self.assertIn('class="jaquette-fiche"', fiche)
-            self.assertIn("../assets/jaquettes/01-101.png?v=", fiche)
+            self.assertIn("../assets/jaquettes/01-101.webp?v=", fiche)
 
     def test_les_pages_contiennent_des_metadonnees_de_partage(self) -> None:
         """Les aperçus sociaux exposent titre, résumé, URL et jaquette."""
@@ -490,7 +495,7 @@ membres:
         self.assertIn(f'property="og:image" content="{site}/assets/jaquettes/', accueil)
         self.assertIn(f'content="{site}/scenarios/01-101.html"', fiche)
         self.assertIn(
-            f'property="og:image" content="{site}/assets/jaquettes/01-101.png"',
+            f'property="og:image" content="{site}/assets/jaquettes/01-101.webp"',
             fiche,
         )
         self.assertNotIn('property="og:image"', premisse)

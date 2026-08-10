@@ -109,7 +109,9 @@ conserve le texte du scénario intact.
 5. Crée une jaquette originale au format portrait (environ 2:3), évocatrice
    de cette uchronie et historiquement cohérente. Elle ne doit contenir ni
    titre, ni texte, ni logo, ni signature. Enregistre l'image en PNG sous le
-   nom `jaquette.png` dans le dossier du scénario. Si tu ne peux pas générer
+   nom `jaquette.png` dans le dossier du scénario. Le générateur conserve ce
+   fichier source dans le dépôt et publie automatiquement une version WebP
+   redimensionnée et compressée. Si tu ne peux pas générer
    l'image directement, fournis un prompt d'image détaillé prêt à l'emploi et
    indique clairement qu'il reste à créer `jaquette.png`.
 6. Vérifie le résultat avec `uchronies-verifier`, puis génère le site
