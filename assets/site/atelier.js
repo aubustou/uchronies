@@ -20,6 +20,13 @@ Produis une histoire cohérente, incarnée et politiquement plausible dans les l
 Écris un véritable scénario développé, structuré par périodes, avec des scènes ou épisodes concrets lorsque cela éclaire les enjeux. Distingue les faits établis de la branche alternative et évite les anachronismes non justifiés.`;
 }
 
+async function copieTexte(zone, bouton, libelle) {
+  try { await navigator.clipboard.writeText(zone.value); }
+  catch { zone.select(); document.execCommand('copy'); }
+  bouton.textContent='Prompt copié';
+  setTimeout(()=>{ bouton.textContent=libelle; },1800);
+}
+
 document.querySelectorAll('.generer-prompt').forEach(bouton=>bouton.addEventListener('click',()=>{
   const bloc=document.querySelector('.prompt-genere');
   const texte=bloc.querySelector('textarea');
@@ -27,8 +34,10 @@ document.querySelectorAll('.generer-prompt').forEach(bouton=>bouton.addEventList
   bloc.hidden=false;
   texte.focus();
 }));
-document.querySelectorAll('.copier-prompt').forEach(bouton=>bouton.addEventListener('click',async()=>{
-  const texte=document.querySelector('.prompt-texte');
-  try { await navigator.clipboard.writeText(texte.value); bouton.textContent='Prompt copié'; }
-  catch { texte.select(); document.execCommand('copy'); bouton.textContent='Prompt copié'; }
+document.querySelectorAll('.copier-prompt').forEach(bouton=>bouton.addEventListener('click',()=>{
+  copieTexte(document.querySelector('.prompt-texte'), bouton, 'Copier le prompt');
+}));
+document.querySelectorAll('.copier-texte').forEach(bouton=>bouton.addEventListener('click',()=>{
+  const zone=document.querySelector(bouton.dataset.cible);
+  if(zone) copieTexte(zone, bouton, 'Copier le prompt');
 }));

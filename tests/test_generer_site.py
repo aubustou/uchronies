@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+import shutil
 import tempfile
 import unittest
 from importlib import resources
@@ -17,7 +18,9 @@ from uchronies.site import (
     charge_uchronies,
     fond_mappemonde_vers_svg,
     genere,
+    libelle_date_divergence,
     lit_fiche,
+    periode_filtre,
     trouve_dossiers_sans_fiche,
     url_site,
     verifie_fiche,
@@ -42,14 +45,8 @@ class TestFiltrageFrise(unittest.TestCase):
         """Construit un corpus indépendant du contenu réel du dépôt."""
         ressources = self.racine / "assets" / "site"
         ressources.mkdir(parents=True)
-        (ressources / "style.css").write_text(
-            "[hidden] { display:none !important; }\n.outils-atelier { margin:24px 0; }\n", encoding="utf-8"
-        )
-        (ressources / "app.js").write_text(
-            "function appliqueFiltresCarte(){}\nrepere.hidden=!(correspond && dansPeriode && disponible)\n",
-            encoding="utf-8",
-        )
-        (ressources / "atelier.js").write_text("console.log('atelier');\n", encoding="utf-8")
+        for nom in ("style.css", "app.js", "atelier.js"):
+            shutil.copyfile(RACINE_DEPOT / "assets" / "site" / nom, ressources / nom)
         jaquettes = self.racine / "assets" / "jaquettes-defaut"
         jaquettes.mkdir(parents=True)
         (jaquettes / "historique.webp").write_bytes(b"webp")
@@ -94,16 +91,65 @@ class TestFiltrageFrise(unittest.TestCase):
                     'date_divergence: "1789"',
                     'precision_date: "annee"',
                     'source_idee: {"type": "originale", "auteur": "moi"}',
-                    'publication: {"format": "scenario", "statut": "publie", "niveau_editorial": "atelier"}',
-                    'classement: {"classe": "I"}',
-                    'relations: {"variantes": [], "scenarios_apparentes": [], "collections": []}',
+                    'publication: {"format": "scenario", "statut": "publie", "niveau_editorial": "canon",'
+                    ' "mise_en_avant": true}',
+                    'classement: {"classe": "I", "plausibilite": "historique", "echelle": "europeenne",'
+                    ' "dominantes": ["militaire"]}',
+                    'editorial: {"question_centrale": "Une question ?", "singularite": "Une singularité.",'
+                    ' "conflit_structurant": "Un conflit.", "motifs": ["victoire-empoisonnee"]}',
+                    'relations: {"variantes": [], "scenarios_apparentes": ["premisse-a-revoir"], "collections": []}',
                     "",
                 )
             ),
             encoding="utf-8",
         )
-        (developpe / "scenario.md").write_text("# Scénario\n\nTexte de test.", encoding="utf-8")
+        (developpe / "scenario.md").write_text(
+            "\n".join(
+                (
+                    "# Scénario développé",
+                    "",
+                    "## Préambule",
+                    "",
+                    "Texte de test.",
+                    "",
+                    "# I. Premier chapitre",
+                    "",
+                    "## Une sous-partie",
+                    "",
+                    "Texte de test.",
+                    "",
+                    "# II. Second chapitre",
+                    "",
+                    "Texte de test.",
+                    "",
+                )
+            ),
+            encoding="utf-8",
+        )
         (developpe / "jaquette.png").write_bytes(b"png")
+        a_revoir = classe / "102 - Prémisse à revoir"
+        a_revoir.mkdir()
+        (a_revoir / "fiche.yaml").write_text(
+            "\n".join(
+                (
+                    'numero: "102"',
+                    "schema_version: 2",
+                    "slug: premisse-a-revoir",
+                    'titre: "Prémisse à revoir"',
+                    'resume: "Une prémisse mal formatée."',
+                    'date_divergence: "1980"',
+                    'precision_date: "annee"',
+                    'source_idee: {"type": "originale", "auteur": "moi"}',
+                    'publication: {"format": "premisse", "statut": "a_revoir", "niveau_editorial": "atelier"}',
+                    'classement: {"classe": "I"}',
+                    'editorial: {"motifs": ["victoire-empoisonnee"]}',
+                    'revision: {"categorie": "format", "problemes": ["Note exploratoire plutôt que scénario."]}',
+                    'relations: {"variantes": [], "scenarios_apparentes": ["scenario-developpe"], "collections": []}',
+                    "",
+                )
+            ),
+            encoding="utf-8",
+        )
 
     def genere(self, sortie: Path, mode: str = "publication") -> None:
         genere(sortie, mode, self.source)
@@ -144,7 +190,7 @@ membres:
                 for cible in re.findall(r'(?:href|src)="([^"]+)"', contenu):
                     if cible.startswith(("http://", "https://", "#")):
                         continue
-                    liens.append((page, cible.split("?", 1)[0]))
+                    liens.append((page, cible.split("?", 1)[0].split("#", 1)[0]))
 
             manquants = [f"{page}: {cible}" for page, cible in liens if not (page.parent / cible).is_file()]
 
@@ -194,17 +240,24 @@ membres:
 
             fiche_publique = (publication / "scenarios" / "01-100.html").read_text(encoding="utf-8")
             fiche_atelier = (atelier / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            accueil_publique = (publication / "index.html").read_text(encoding="utf-8")
+            page_atelier = (atelier / "atelier.html").read_text(encoding="utf-8")
             self.assertTrue((atelier / "assets" / "atelier.js").is_file())
+            self.assertFalse((publication / "atelier.html").exists())
 
             self.genere(atelier)
             self.assertFalse((atelier / "assets" / "atelier.js").exists())
+            self.assertFalse((atelier / "atelier.html").exists())
 
         self.assertNotIn("Générer le prompt", fiche_publique)
         self.assertNotIn("Source de l’idée", fiche_publique)
         self.assertNotIn("atelier.js", fiche_publique)
+        self.assertNotIn("atelier.html", accueil_publique)
         self.assertIn("Générer le prompt", fiche_atelier)
-        self.assertIn("Outils d’atelier", fiche_atelier)
+        self.assertIn("Coulisses de production", fiche_atelier)
         self.assertIn("atelier.js", fiche_atelier)
+        self.assertIn("Prompt de préparation d’un scénario", page_atelier)
+        self.assertIn("Note exploratoire plutôt que scénario.", page_atelier)
 
     def test_les_modeles_webp_sont_partages_par_les_premisses(self) -> None:
         """Une prémisse reçoit un modèle partagé plutôt qu'une copie PNG par slug."""
@@ -225,6 +278,72 @@ membres:
         self.assertTrue(jaquette_existe)
         self.assertIn(f"assets/jaquettes/{nom_jaquette}?v=", fiche)
         self.assertLess(taille_jaquette, 250_000)
+
+    def test_l_accueil_hierarchise_le_canon_avant_le_catalogue(self) -> None:
+        """La page d'accueil ouvre sur le canon et repousse la muraille de fiches."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+
+        self.assertIn("Le canon", accueil)
+        self.assertIn('class="vedette"', accueil)
+        self.assertIn("Scénario développé", accueil)
+        for precedent, suivant in (('id="canon"', 'id="parcours"'), ('id="parcours"', 'id="catalogue"')):
+            self.assertLess(accueil.index(precedent), accueil.index(suivant))
+        self.assertIn('data-niveau="canon"', accueil)
+        self.assertIn('data-filtre="periode"', accueil)
+        self.assertIn('id="tirage-aleatoire"', accueil)
+
+    def test_la_fiche_expose_sa_couche_editoriale_et_son_sommaire(self) -> None:
+        """Une fiche canonique présente sa question centrale, ses motifs et ses chapitres."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            fiche = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+
+        self.assertIn(">Canon</span>", fiche)
+        self.assertIn("Une question ?", fiche)
+        self.assertIn("Une singularité.", fiche)
+        self.assertIn("Victoire empoisonnée", fiche)
+        self.assertIn('href="../parcours/victoire-empoisonnee.html"', fiche)
+        self.assertIn("Échelle</span> européenne", fiche)
+        self.assertIn('href="#section-preambule"', fiche)
+        self.assertIn('href="#section-i-premier-chapitre"', fiche)
+        self.assertNotIn('href="#section-une-sous-partie"', fiche)
+        self.assertIn('id="section-ii-second-chapitre"', fiche)
+        self.assertIn("Scénarios apparentés", fiche)
+        self.assertIn('href="../scenarios/01-102.html"', fiche)
+
+    def test_les_parcours_regroupent_les_scenarios_par_motif(self) -> None:
+        """Un motif partagé produit sa page de parcours et son entrée d'accueil."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            parcours = (sortie / "parcours" / "victoire-empoisonnee.html").read_text(encoding="utf-8")
+
+        self.assertIn('href="parcours/victoire-empoisonnee.html"', accueil)
+        self.assertIn("2 scénarios", parcours)
+        self.assertIn("Scénario développé", parcours)
+        self.assertIn("Prémisse à revoir", parcours)
+
+    def test_les_dates_de_divergence_sont_rendues_en_francais(self) -> None:
+        """La fiche affiche une date lisible plutôt que la valeur ISO stockée."""
+        self.assertEqual(libelle_date_divergence("-0052", "annee"), "52 av. J.-C.")
+        self.assertEqual(libelle_date_divergence("1794-05-07", "jour"), "7 mai 1794")
+        self.assertEqual(libelle_date_divergence("1871-03-01", "jour"), "1er mars 1871")
+        self.assertEqual(libelle_date_divergence("1940-06", "mois"), "juin 1940")
+        self.assertEqual(libelle_date_divergence("1789", "annee"), "1789")
+
+    def test_les_periodes_de_filtre_suivent_la_classe_et_l_annee(self) -> None:
+        """Les classes métahistoriques échappent au découpage chronologique."""
+        self.assertEqual(periode_filtre(1, -52), "avant1500")
+        self.assertEqual(periode_filtre(3, 1534), "moderne")
+        self.assertEqual(periode_filtre(4, 1871), "xixe")
+        self.assertEqual(periode_filtre(8, 1945), "xxe")
+        self.assertEqual(periode_filtre(13, 2020), "xxie")
+        self.assertEqual(periode_filtre(16, 2041), "meta")
 
     def test_les_dossiers_sans_fiche_sont_detectes(self) -> None:
         """Aucun dossier de scénario incomplet ne peut être ignoré."""
@@ -295,7 +414,7 @@ membres:
 
             jaquette = sortie / "assets" / "jaquettes" / "01-101.png"
             self.assertTrue(jaquette.is_file())
-            self.assertIn('class="jaquette-carte"', accueil)
+            self.assertIn('class="vedette-image"', accueil)
             self.assertIn("assets/jaquettes/01-101.png?v=", accueil)
             self.assertIn('class="jaquette-fiche"', fiche)
             self.assertIn("../assets/jaquettes/01-101.png?v=", fiche)
@@ -332,7 +451,7 @@ membres:
             self.genere(sortie)
             fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
 
-        self.assertIn("Lieux de divergence", fiche)
+        self.assertIn(">Lieu</span>", fiche)
         self.assertIn("Alésia", fiche)
         self.assertIn("openstreetmap.org/?mlat=47.537300", fiche)
 
@@ -344,12 +463,12 @@ membres:
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
             script = (sortie / "assets" / "app.js").read_text(encoding="utf-8")
 
-        self.assertIn("Mappemonde des divergences", accueil)
-        self.assertLess(accueil.index("Mappemonde des divergences"), accueil.index("Frise des points de divergence"))
+        self.assertIn("Carte &amp; frise des divergences", accueil)
+        self.assertLess(accueil.index("scénarios géolocalisés"), accueil.index('id="frise-debut"'))
         self.assertIn('class="repere-carte"', accueil)
         self.assertIn('data-annee-divergence="-52"', accueil)
         self.assertIn("function appliqueFiltresCarte()", script)
-        self.assertIn("repere.hidden=!(correspond && dansPeriode && disponible)", script)
+        self.assertIn("repere.hidden=!correspondAuxFiltres(repere,repere.dataset.recherche)", script)
 
     def test_la_mappemonde_utilise_les_contours_natural_earth(self) -> None:
         """Le fond cartographique contient les vrais contours terrestres."""

@@ -17,41 +17,97 @@ const filtreDisponibles=document.querySelector('#filtre-disponibles');
 const friseDebut=document.querySelector('#frise-debut');
 const friseFin=document.querySelector('#frise-fin');
 const friseSortie=document.querySelector('#frise-sortie');
+const catalogueSortie=document.querySelector('#catalogue-sortie');
+const chips=[...document.querySelectorAll('.chip')];
+const selection={niveau:'tous',periode:'toutes'};
 document.querySelector('.frise-rail')?.removeAttribute('aria-hidden');
+
 function normaliseRecherche(texte) {
-  return (texte||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('fr');
+  return (texte||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLocaleLowerCase('fr');
 }
-function appliqueFiltres() {
-  const q=normaliseRecherche(input?.value);
+function formatAnnee(annee) {
+  return annee < 0 ? `${Math.abs(annee)} av. J.-C.` : String(annee);
+}
+function bornesFrise() {
   let debut=Number(friseDebut?.value);
   let fin=Number(friseFin?.value);
   if(debut>fin) [debut,fin]=[fin,debut];
-  if(friseSortie) friseSortie.textContent=`${formatAnnee(debut)} — ${formatAnnee(fin)}`;
+  return [debut,fin];
+}
+function correspondAuxFiltres(element,texte) {
+  const q=normaliseRecherche(input?.value);
+  const [debut,fin]=bornesFrise();
+  const annee=Number(element.dataset.anneeDivergence);
+  const dansPeriode=!friseDebut || (annee>=debut && annee<=fin);
+  const disponible=!filtreDisponibles?.checked || element.dataset.disponible==='true';
+  const niveau=selection.niveau==='tous' || element.dataset.niveau===selection.niveau;
+  const periode=selection.periode==='toutes' || element.dataset.periode===selection.periode;
+  return normaliseRecherche(texte).includes(q) && dansPeriode && disponible && niveau && periode;
+}
+function appliqueFiltres() {
+  if(friseSortie) {
+    const [debut,fin]=bornesFrise();
+    friseSortie.textContent=`${formatAnnee(debut)} — ${formatAnnee(fin)}`;
+  }
+  let visibles=0;
   document.querySelectorAll('.carte').forEach(carte=>{
-    const correspond=normaliseRecherche(carte.textContent).includes(q);
-    const dansPeriode=!friseDebut || (Number(carte.dataset.anneeDivergence)>=debut && Number(carte.dataset.anneeDivergence)<=fin);
-    const disponible=!filtreDisponibles?.checked || carte.dataset.disponible==='true';
-    carte.hidden=!(correspond && dansPeriode && disponible);
+    const retenue=correspondAuxFiltres(carte,carte.textContent);
+    carte.hidden=!retenue;
+    if(retenue) visibles++;
   });
   document.querySelectorAll('.classe').forEach(classe=>{
     const contientCarteVisible=classe.querySelector('.carte:not([hidden])');
     const estVide=classe.querySelector('.classe-vide');
-    classe.hidden=!contientCarteVisible && (!estVide || Boolean(q));
+    classe.hidden=!contientCarteVisible && (!estVide || Boolean(normaliseRecherche(input?.value)));
   });
+  if(catalogueSortie) catalogueSortie.textContent=`${visibles} scénario(s)`;
+  appliqueFiltresCarte();
 }
-function formatAnnee(annee) {
-  return annee < 0 ? `${Math.abs(annee)} av. J.-C.` : String(annee);
+function appliqueFiltresCarte() {
+  document.querySelectorAll('.repere-carte').forEach(repere=>{
+    repere.hidden=!correspondAuxFiltres(repere,repere.dataset.recherche);
+  });
 }
 if(input) ['input','search','keyup'].forEach(evenement=>input.addEventListener(evenement,appliqueFiltres));
 filtreDisponibles?.addEventListener('change',appliqueFiltres);
 [friseDebut,friseFin].forEach(controle=>controle?.addEventListener('input',appliqueFiltres));
 document.querySelectorAll('.repere-frise').forEach(repere=>repere.addEventListener('click',()=>{
-  const annee=repere.dataset.annee;
-  friseDebut.value=annee;
-  friseFin.value=annee;
+  friseDebut.value=repere.dataset.annee;
+  friseFin.value=repere.dataset.annee;
   appliqueFiltres();
 }));
-appliqueFiltres();
+chips.forEach(chip=>chip.addEventListener('click',()=>{
+  const filtre=chip.dataset.filtre;
+  selection[filtre]=chip.dataset.valeur;
+  chips.filter(candidat=>candidat.dataset.filtre===filtre)
+    .forEach(candidat=>candidat.setAttribute('aria-pressed',String(candidat===chip)));
+  appliqueFiltres();
+}));
+if(document.querySelector('.carte')||document.querySelector('.repere-carte')) appliqueFiltres();
+
+const boutonTirage=document.querySelector('#tirage-aleatoire');
+const resultatTirage=document.querySelector('#tirage-resultat');
+boutonTirage?.addEventListener('click',()=>{
+  const cartes=[...document.querySelectorAll('.carte')];
+  if(!cartes.length||!resultatTirage) return;
+  const carte=cartes[Math.floor(Math.random()*cartes.length)];
+  const jaquette=carte.dataset.jaquette;
+  resultatTirage.href=carte.getAttribute('href');
+  resultatTirage.querySelector('.tirage-numero').textContent=`Scénario ${carte.dataset.numero}`;
+  resultatTirage.querySelector('.tirage-titre').textContent=carte.querySelector('.carte-titre').textContent;
+  resultatTirage.querySelector('.tirage-vignette').style.backgroundImage=jaquette?`url("${jaquette}")`:'';
+  resultatTirage.hidden=false;
+});
+
+document.querySelectorAll('.sommaire-bascule').forEach(bouton=>{
+  const liens=document.getElementById(bouton.getAttribute('aria-controls'));
+  bouton.addEventListener('click',()=>{
+    const ouvert=bouton.getAttribute('aria-expanded')!=='true';
+    bouton.setAttribute('aria-expanded',String(ouvert));
+    bouton.querySelector('span').textContent=ouvert?'−':'+';
+    if(liens) liens.hidden=!ouvert;
+  });
+});
 
 document.querySelectorAll('.onglets-scenarios').forEach(groupe=>{
   const boutons=[...groupe.querySelectorAll('[role="tab"]')];
@@ -78,20 +134,3 @@ document.querySelectorAll('.onglets-scenarios').forEach(groupe=>{
     });
   });
 });
-
-function appliqueFiltresCarte() {
-  const q=normaliseRecherche(input?.value);
-  let debut=Number(friseDebut?.value);
-  let fin=Number(friseFin?.value);
-  if(debut>fin) [debut,fin]=[fin,debut];
-  document.querySelectorAll('.repere-carte').forEach(repere=>{
-    const correspond=normaliseRecherche(repere.dataset.recherche).includes(q);
-    const dansPeriode=!friseDebut || (Number(repere.dataset.anneeDivergence)>=debut && Number(repere.dataset.anneeDivergence)<=fin);
-    const disponible=!filtreDisponibles?.checked || repere.dataset.disponible==='true';
-    repere.hidden=!(correspond && dansPeriode && disponible);
-  });
-}
-if(input) ['input','search','keyup'].forEach(evenement=>input.addEventListener(evenement,appliqueFiltresCarte));
-filtreDisponibles?.addEventListener('change',appliqueFiltresCarte);
-[friseDebut,friseFin].forEach(controle=>controle?.addEventListener('input',appliqueFiltresCarte));
-appliqueFiltresCarte();

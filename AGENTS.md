@@ -10,9 +10,13 @@ also contain `scenario.md` (or the supported legacy names
 `scenario-<n>.md` are also supported and rendered as separate tabs. A scenario
 directory may contain `sources.md` for its bibliography.
 
-`uchronies-generer` reads that content and produces the static site. Its default
-output, `site_uchronies/`, and the CI output, `public/`, are generated files;
-do not edit them by hand. `uchronies-renumeroter` renames scenario directories
+`uchronies-generer` reads that content and produces the static site: an
+editorial home page (`index.html`), one page per scenario
+(`scenarios/<classe>-<numero>.html`), one per collection
+(`collections/<id>.html`), one per structural motif
+(`parcours/<motif>.html`), and — in `--mode atelier` only — `atelier.html`.
+Its default output, `site_uchronies/`, and the CI output, `public/`, are
+generated files; do not edit them by hand. `uchronies-renumeroter` renames scenario directories
 and rewrites their metadata after a numbering change. The original working
 material is in `uchronies_classees_discussion.md`.
 
@@ -81,6 +85,16 @@ lieux_divergence:
     latitude: 48.8049
     longitude: 2.1204
 ```
+
+`publication.niveau_editorial` drives the whole interface: `canon` fiches open
+the home page (the `mise_en_avant` one becomes the featured card),
+`bibliotheque` fiches marked `mise_en_avant` fill the strip next to it, and
+`atelier` fiches stay in the catalogue and on the Atelier page. Promoting a
+fiche to `bibliotheque` or `canon` requires an `editorial` block with
+`question_centrale`, `singularite`, and `motifs`; motifs are kebab-case slugs
+that generate the `parcours/` pages. A weak fiche keeps its place with
+`statut: a_revoir` plus a `revision` block whose `categorie` (`format` or
+`developpement`) selects its Atelier diagnostic column.
 
 The reference contract is [schemas/fiche.schema.json](schemas/fiche.schema.json).
 Collections live in `collections/*.yaml`; their members use editorial slugs and

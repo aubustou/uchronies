@@ -17,6 +17,30 @@ Par défaut, les commandes lisent `scenarios_par_classe` dans le dossier courant
 
 Pour contribuer au générateur, installez aussi les outils de qualité et de test avec `python -m pip install -e ".[dev]"`.
 
+## Ce que produit le générateur
+
+| Page | Chemin | Contenu |
+| --- | --- | --- |
+| Accueil | `index.html` | Canon, dernières publications, parcours, carte et frise, catalogue intégral filtrable |
+| Fiche | `scenarios/<classe>-<numero>.html` | Couche éditoriale, sommaire du scénario, texte, scénarios apparentés |
+| Collection | `collections/<id>.html` | Une collection déclarée dans `collections/*.yaml` |
+| Parcours | `parcours/<motif>.html` | Les scénarios que traverse un même motif structurant |
+| Atelier | `atelier.html` | Diagnostics, fiches en chantier et outils de production |
+
+L'accueil hiérarchise les fiches selon `publication.niveau_editorial` :
+
+* `canon` ouvre la page, avec une vedette choisie parmi les fiches
+  `mise_en_avant` ;
+* `bibliotheque` alimente la bande « à proximité du canon » lorsque la fiche
+  est également `mise_en_avant` ;
+* `atelier` reste accessible par le catalogue intégral et par la page Atelier.
+
+Les parcours sont dérivés des `editorial.motifs` : aucun fichier ne les
+déclare, et l'accueil n'annonce que les motifs partagés par au moins deux
+scénarios. La page `atelier.html` et le prompt de génération ne sont produits
+qu'en `--mode atelier` : le site public ne contient jamais d'outil de
+production.
+
 ## Ajouter un scénario développé
 
 Dans le dossier du scénario concerné, créez un fichier nommé `scenario.md` et placez-y le texte généré. Relancez ensuite la commande ci-dessus : sa fiche affichera automatiquement le scénario complet et sera marquée « Scénario disponible ».
@@ -164,6 +188,39 @@ Pour une inspiration, renseignez son `oeuvre` et son `support` lorsque celui-ci
 est connu (`bande_dessinee`, `film`, `jeu_de_role`, `jeu_video`, `livre`,
 `magazine`, `serie_television` ou `chaine_youtube`). `auteur` désigne une
 personne, non le titre de l’œuvre.
+
+## Couche éditoriale et fiches à reprendre
+
+Le bloc `editorial` est facultatif pour l'atelier et obligatoire dès qu'une
+fiche passe en `bibliotheque` ou en `canon` : elle doit alors déclarer
+`question_centrale`, `singularite` et `motifs`. `conflit_structurant` reste
+facultatif. La fiche affiche ces champs au-dessus du scénario, et chaque motif
+renvoie vers son parcours.
+
+```yaml
+publication: {format: scenario, statut: publie, niveau_editorial: canon, mise_en_avant: true}
+classement: {classe: IV, plausibilite: historique, echelle: francaise, dominantes: [scientifique], tonalites: [ambigue]}
+editorial:
+  question_centrale: >-
+    La mesure peut-elle gouverner sans finir par surveiller ?
+  singularite: >-
+    L’État gagne des tableaux comparables, et découvre que c’est plus puissant.
+  conflit_structurant: >-
+    Chaque gain d’efficacité accroît la capacité de classer les habitants.
+  motifs: [idee-devenue-institution, reussite-devenue-catastrophe]
+```
+
+Une fiche faible n'est pas supprimée : passez son `statut` à `a_revoir` et
+renseignez `revision`, dont la `categorie` (`format` ou `developpement`)
+choisit la colonne de diagnostic affichée dans l'Atelier.
+
+```yaml
+publication: {format: scenario, statut: a_revoir, niveau_editorial: atelier}
+revision:
+  categorie: developpement
+  problemes: ["Fin générique."]
+  priorites: ["Donner un état final daté et des tensions encore ouvertes."]
+```
 
 ## Collections éditoriales
 
