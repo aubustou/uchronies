@@ -14,19 +14,27 @@ source_idee:
   auteur: moi
 publication:
   format: scenario
-  statut: a_revoir
-  niveau_editorial: atelier
-  mise_en_avant: false
+  statut: publie
+  niveau_editorial: bibliotheque
+  mise_en_avant: true
 classement:
   classe: XII
   periode: La France des années 2010
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - politique
+  - sociale
+  - institutionnelle
+  tonalites:
+  - tragique
 relations:
   variantes: []
   scenarios_apparentes: []
   collections: []
-revision:
-  categorie: developpement
-  problemes:
-  - Échelle et tonalité à stabiliser.
-  priorites:
-  - Choisir entre chronique locale et guerre civile nationale.
+editorial:
+  question_centrale: Un État peut-il retrouver sa légitimité après avoir reconnu des pouvoirs locaux nés contre lui ?
+  singularite: La guerre ne produit ni révolution ni coup d’État, mais une République forcée de négocier avec les infrastructures de la contestation.
+  conflit_structurant: Rétablir l’ordre impose de donner une place institutionnelle aux forces qui ont contesté l’État.
+  motifs:
+  - centre-contre-peripherie

@@ -20,19 +20,31 @@ premisse_complete: 'France Télécom comprend assez tôt que l’Internet repré
   Les entreprises françaises dominent leur marché intérieur, mais les internautes vivent dans un réseau fermé, coûteux et étroitement surveillé.'
 publication:
   format: scenario
-  statut: a_revoir
-  niveau_editorial: atelier
-  mise_en_avant: false
+  statut: publie
+  niveau_editorial: bibliotheque
+  mise_en_avant: true
 classement:
   classe: X
   periode: La France des années 1990
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - institutionnelle
+  - economique
+  - scientifique
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
   collections: []
-revision:
-  categorie: developpement
-  problemes:
-  - Conséquences institutionnelles à creuser.
-  priorites:
-  - Montrer ce que devient l’administration d’un réseau devenu souverain.
+editorial:
+  question_centrale: Une infrastructure publique peut-elle organiser le réseau sans organiser aussi la liberté de ses usagers ?
+  singularite: >-
+    Le Minitel ne disparaît pas devant le Web : il transforme le Web en service
+    à la minute et donne à l’État ses premiers réflexes de plate-forme.
+  conflit_structurant: Le dispositif qui protège les éditeurs français les enferme dans l’infrastructure qui les fait vivre.
+  motifs:
+  - empire-des-flux
+  - idee-devenue-institution
+  - reussite-devenue-catastrophe

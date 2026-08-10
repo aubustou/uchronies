@@ -12,22 +12,39 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: '**La France atomique de 1940 lance après la victoire une croisade technologique vers Jérusalem**, sous l’autorité morale du Père Joseph et avec une logistique conçue par les Hermétiques.'
+premisse_complete: >-
+  En 1635, le Père Joseph obtient que la victoire française contre les Habsbourg
+  serve à refonder une alliance catholique plutôt qu’à seulement modifier
+  l’équilibre allemand. Après une paix qui protège aussi les princes catholiques,
+  une Sainte Ligue du Levant prend Chypre, isole Jérusalem et fonde un État
+  militaire maritime sous protection française. Le triomphe religieux déplace
+  durablement la monarchie vers la Méditerranée et l’engage dans une guerre
+  coûteuse qu’elle ne peut ni gagner entièrement ni abandonner.
 publication:
   format: scenario
-  statut: a_revoir
-  niveau_editorial: atelier
+  statut: publie
+  niveau_editorial: bibliotheque
   mise_en_avant: false
 classement:
   classe: III
   periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - politique
+  - militaire
+  - religieuse
+  tonalites:
+  - epique
 relations:
   variantes: []
   scenarios_apparentes: []
   collections: []
-revision:
-  categorie: format
-  problemes:
-  - Fiche mêlant plusieurs versions incompatibles — à dédoubler.
-  priorites:
-  - Séparer les branches en scénarios distincts reliés par relations.variantes.
+editorial:
+  question_centrale: Une croisade peut-elle servir la raison d’État sans finir par la dévorer ?
+  singularite: La France ne conquiert pas Jérusalem par ferveur médiévale, mais en fait la suite calculée de la politique de Richelieu.
+  conflit_structurant: Conserver les Lieux saints exige un empire méditerranéen qui ruine l’équilibre européen recherché par la France.
+  motifs:
+  - idee-devenue-institution
+  - empire-des-flux
+  - victoire-empoisonnee

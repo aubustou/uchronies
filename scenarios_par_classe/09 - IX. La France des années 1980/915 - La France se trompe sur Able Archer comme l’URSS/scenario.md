@@ -57,3 +57,9 @@ Le plus intéressant est la révélation tardive, après l’ouverture des archi
 > **L’URSS avait pris un exercice pour une attaque. La France avait pris la peur soviétique pour la preuve de cette attaque. Et la mobilisation française avait convaincu les Soviétiques qu’ils avaient raison.**
 
 Une véritable **hallucination stratégique à trois**, dans laquelle la force de frappe censée protéger l’indépendance française manque de provoquer la guerre parce que Paris est trop indépendant pour savoir ce que font ses propres alliés.
+
+## 1988 : une Europe de l’alerte, pas encore de la paix
+
+La crise reste secrète pendant quatre ans, mais elle modifie la fin de la guerre froide. En 1985, Paris et Bonn créent un Centre européen d’appréciation stratégique installé à Strasbourg : il ne commande aucune arme et ne remplace ni l’OTAN ni les forces françaises, mais il oblige les gouvernements à confronter leurs signaux avant de les interpréter seuls. L’institution est volontairement lente, contradictoire et coûteuse ; c’est le prix accepté pour qu’aucun pays ne transforme de nouveau l’ignorance en certitude.
+
+En 1988, lorsque les premiers accords de désarmement deviennent possibles, la France refuse encore d’intégrer sa dissuasion à une structure commune. Elle a gagné une voix européenne dans l’alerte, mais elle garde l’ultime décision nationale. La tension demeure entière : l’indépendance qui a failli déclencher la catastrophe est désormais présentée comme la condition même de la sécurité européenne.

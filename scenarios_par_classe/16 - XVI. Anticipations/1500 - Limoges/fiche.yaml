@@ -2,8 +2,8 @@ schema_version: 2
 numero: '1500'
 slug: limoges
 titre: Limoges
-resume: En 2025, une série franco-internationale révèle les réseaux de pouvoir d’une ville moyenne et fait de Limoges un phénomène mondial.
-date_divergence: '2026'
+resume: En 2025, une série franco-internationale révèle les réseaux de pouvoir d’une ville moyenne ; son succès mondial transforme Limoges en phénomène culturel, touristique et politique.
+date_divergence: '2025'
 precision_date: annee
 lieux_divergence:
 - nom: Limoges, France
@@ -15,19 +15,31 @@ source_idee:
   support: chaine_youtube
 publication:
   format: scenario
-  statut: a_revoir
-  niveau_editorial: atelier
-  mise_en_avant: false
+  statut: publie
+  niveau_editorial: bibliotheque
+  mise_en_avant: true
 classement:
   classe: XVI
   periode: Anticipations
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - culturelle
+  - sociale
+  - politique
+  tonalites:
+  - satirique
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
   collections: []
-revision:
-  categorie: format
-  problemes:
-  - Dossier de série télévisée fictive — à déplacer dans une catégorie adaptée.
-  priorites:
-  - Décider si le corpus accueille les fictions sur la fiction.
+editorial:
+  question_centrale: Une série peut-elle transformer le territoire qu’elle prétend seulement représenter ?
+  singularite: >-
+    L’uchronie porte sur les effets matériels d’un succès culturel mondial :
+    tourisme, réputation, prix immobiliers et reconfiguration des réseaux locaux.
+  conflit_structurant: Rendre visibles les pouvoirs d’une ville moyenne les expose, tout en leur donnant de nouveaux moyens de se renforcer.
+  motifs:
+  - idee-devenue-institution
+  - centre-contre-peripherie

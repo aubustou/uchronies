@@ -14,19 +14,28 @@ source_idee:
   auteur: moi
 publication:
   format: scenario
-  statut: a_revoir
-  niveau_editorial: atelier
-  mise_en_avant: false
+  statut: publie
+  niveau_editorial: bibliotheque
+  mise_en_avant: true
 classement:
   classe: XII
   periode: La France des années 2010
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - culturelle
+  - sociale
+  - institutionnelle
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
   collections: []
-revision:
-  categorie: developpement
-  problemes:
-  - Divergence forte, développement absent.
-  priorites:
-  - Développer les conséquences symboliques au-delà de la reconstruction.
+editorial:
+  question_centrale: Que reconstruit une nation lorsqu’elle ne peut plus restaurer son monument le plus chargé de mémoire ?
+  singularite: La disparition totale de Notre-Dame transforme un chantier patrimonial en épreuve nationale sur la mémoire, le sacré et la création.
+  conflit_structurant: Refaire la cathédrale exige une décision symbolique que personne ne peut accepter sans se sentir dépossédé.
+  motifs:
+  - idee-devenue-institution
+  - centre-contre-peripherie
