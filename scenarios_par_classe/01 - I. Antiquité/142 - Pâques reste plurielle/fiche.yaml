@@ -4,6 +4,9 @@ slug: paques-reste-plurielle
 titre: Pâques reste plurielle
 resume: Les Églises chrétiennes conservent plusieurs calendriers de Pâques.
 date_divergence: '0325'
+entites:
+  personnages:
+    - "Constantin Ier"
 precision_date: annee
 source_idee: {type: originale, auteur: moi}
 premisse_complete: La fête fondatrice demeure une négociation locale entre calculs, autorités et mémoires chrétiennes.

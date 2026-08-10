@@ -4,6 +4,9 @@ slug: paul-bocuse-devient-une-intelligence-holographique-mondiale
 titre: Paul Bocuse devient une intelligence holographique mondiale
 resume: Dans le Frenchpunk, des hologrammes de Paul Bocuse supervisent des franchises de slow food français, notamment à Pékin. La gastronomie devient une infrastructure culturelle globale, semi-publique et technologiquement avancée.
 date_divergence: '1978'
+entites:
+  personnages:
+    - "Paul Bocuse"
 precision_date: annee
 source_idee:
   type: originale

@@ -4,6 +4,9 @@ slug: le-concile-de-nicee-consacre-le-clerge-familial
 titre: Le concile de Nicée consacre le clergé familial
 resume: Nicée fait du mariage l’état normal des prêtres et des évêques.
 date_divergence: '0325'
+entites:
+  personnages:
+    - "Constantin Ier"
 precision_date: annee
 source_idee: {type: originale, auteur: moi}
 premisse_complete: Le célibat demeure une vocation monastique et les épouses de prêtres acquièrent progressivement une fonction reconnue.

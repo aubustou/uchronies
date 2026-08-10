@@ -4,6 +4,10 @@ slug: le-prince-noir-devient-roi-de-france
 titre: Le Prince Noir devient roi de France
 resume: Après Poitiers, Édouard de Woodstock accède au trône de France et fusionne les couronnes anglaise et française.
 date_divergence: '1356-09-19'
+entites:
+  personnages:
+    - "Édouard de Woodstock"
+    - "Jean II le Bon"
 precision_date: jour
 source_idee:
   type: originale

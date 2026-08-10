@@ -4,6 +4,9 @@ slug: jesus-regne-sur-la-judee
 titre: Jésus règne sur la Judée
 resume: '« INRI » devient un titre de règne : Jésus s''empare de Jérusalem, renverse l''autorité romaine locale et fonde un royaume messianique en Judée.'
 date_divergence: '0030'
+entites:
+  personnages:
+    - "Jésus"
 precision_date: annee
 lieux_divergence:
 - nom: Jérusalem, Judée

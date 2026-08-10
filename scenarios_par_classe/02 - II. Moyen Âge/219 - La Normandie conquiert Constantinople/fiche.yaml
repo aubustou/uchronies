@@ -4,6 +4,10 @@ slug: la-normandie-conquiert-constantinople
 titre: La Normandie conquiert Constantinople
 resume: Les Normands unissent leurs forces et prennent Constantinople, encerclant durablement le royaume de France.
 date_divergence: '1081'
+entites:
+  personnages:
+    - "Robert Guiscard"
+    - "Alexis Ier Comnène"
 precision_date: annee
 source_idee:
   type: originale

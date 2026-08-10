@@ -4,6 +4,9 @@ slug: jesus-libre-echangiste
 titre: Jésus libre-échangiste
 resume: Jésus condamne péages, monopoles, privilèges rituels et entraves aux échanges.
 date_divergence: '0030'
+entites:
+  personnages:
+    - "Jésus"
 precision_date: annee
 source_idee: {type: originale, auteur: moi}
 premisse_complete: Le christianisme se propage par les marchands, les ports, les maisons d’hospitalité et les tribunaux commerciaux.

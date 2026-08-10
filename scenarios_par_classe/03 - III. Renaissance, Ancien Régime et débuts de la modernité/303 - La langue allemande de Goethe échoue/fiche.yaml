@@ -4,6 +4,9 @@ slug: la-langue-allemande-de-goethe-echoue
 titre: La langue allemande de Goethe échoue
 resume: L’allemand standard de Goethe ne s’impose jamais. À sa place, un sabir mêlant dialectes germaniques locaux et français aristocratique devient la langue commune des États allemands.
 date_divergence: '1774'
+entites:
+  personnages:
+    - "Johann Wolfgang von Goethe"
 precision_date: annee
 source_idee:
   type: originale

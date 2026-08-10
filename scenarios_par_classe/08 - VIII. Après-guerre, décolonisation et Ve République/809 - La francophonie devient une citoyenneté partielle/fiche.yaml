@@ -4,6 +4,9 @@ slug: la-francophonie-devient-une-citoyennete-partielle
 titre: La francophonie devient une citoyenneté partielle
 resume: Après les indépendances, les citoyens des pays francophones peuvent étudier, travailler et servir dans certains corps publics dans tout l’espace francophone.
 date_divergence: '1960'
+entites:
+  personnages:
+    - "Léopold Sédar Senghor"
 precision_date: annee
 source_idee:
   type: originale

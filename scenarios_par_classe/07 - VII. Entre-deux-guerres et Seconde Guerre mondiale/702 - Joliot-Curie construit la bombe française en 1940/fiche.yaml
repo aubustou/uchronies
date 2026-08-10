@@ -4,6 +4,10 @@ slug: joliot-curie-construit-la-bombe-francaise-en-1940
 titre: Joliot-Curie construit la bombe française en 1940
 resume: Une pile nucléaire complète est construite rue d’Ulm dès 1938. En janvier 1940, Gerboise bleue explose à Reggane avec une puissance d’environ 21 kilotonnes.
 date_divergence: '1940'
+entites:
+  personnages:
+    - "Frédéric Joliot-Curie"
+    - "Irène Joliot-Curie"
 precision_date: annee
 lieux_divergence:
 - nom: Rue d’Ulm, Paris, France

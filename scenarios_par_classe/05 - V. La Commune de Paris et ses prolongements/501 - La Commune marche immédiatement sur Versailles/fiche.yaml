@@ -4,6 +4,10 @@ slug: la-commune-marche-immediatement-sur-versailles
 titre: La Commune marche immédiatement sur Versailles
 resume: Au lieu de perdre plusieurs jours après le 18 mars 1871, les fédérés lancent une offensive massive contre Versailles. Le gouvernement, encore mal installé et faiblement défendu, est capturé ou dispersé.
 date_divergence: '1871'
+entites:
+  personnages:
+    - "Adolphe Thiers"
+    - "Auguste Blanqui"
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France

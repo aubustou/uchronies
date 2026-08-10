@@ -4,6 +4,9 @@ slug: jesus-preche-la-liberte-des-echanges
 titre: Jésus prêche la liberté des échanges
 resume: 'Jésus formule, dans la Judée romaine, une doctrine de responsabilité individuelle, de propriété protégée et d''échanges libres : le salut passe par l''autonomie de chacun.'
 date_divergence: '0030'
+entites:
+  personnages:
+    - "Jésus"
 precision_date: annee
 lieux_divergence:
 - nom: Capharnaüm, Palestine

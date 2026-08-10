@@ -4,6 +4,10 @@ slug: clovis-reste-paien
 titre: Clovis reste païen
 resume: Clovis refuse le christianisme nicéen et une religion syncrétique mêlant cultes francs, Christ et saints militaires finit par émerger.
 date_divergence: '496'
+entites:
+  personnages:
+    - "Clovis Ier"
+    - "Clotilde"
 precision_date: annee
 source_idee:
   type: originale

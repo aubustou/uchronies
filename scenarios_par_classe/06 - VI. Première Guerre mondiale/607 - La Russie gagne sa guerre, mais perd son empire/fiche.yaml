@@ -4,6 +4,10 @@ slug: la-russie-gagne-sa-guerre-mais-perd-son-empire
 titre: La Russie gagne sa guerre, mais perd son empire
 resume: L’offensive Broussilov abat l’Autriche-Hongrie, mais une Russie victorieuse s’effondre sous le poids de ses conquêtes.
 date_divergence: '1916'
+entites:
+  personnages:
+    - "Alexeï Broussilov"
+    - "Nicolas II"
 precision_date: annee
 source_idee:
   type: originale

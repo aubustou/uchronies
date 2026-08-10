@@ -4,6 +4,10 @@ slug: barabbas-est-crucifie-a-la-place-de-jesus
 titre: Barabbas est crucifié à la place de Jésus
 resume: La foule choisit Barabbas pour être crucifié ; Jésus est libéré et doit poursuivre sa prédication dans une Judée où son message a déjà provoqué une crise politique.
 date_divergence: '0030'
+entites:
+  personnages:
+    - "Jésus"
+    - "Barabbas"
 precision_date: annee
 lieux_divergence:
 - nom: Jérusalem, Judée

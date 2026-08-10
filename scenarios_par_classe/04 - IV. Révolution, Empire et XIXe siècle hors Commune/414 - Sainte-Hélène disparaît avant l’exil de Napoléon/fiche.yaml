@@ -4,6 +4,9 @@ slug: sainte-helene-disparait-avant-lexil-de-napoleon
 titre: Sainte-Hélène disparaît avant l’exil de Napoléon
 resume: En 1813, un phénomène sismique engloutit Sainte-Hélène et les territoires britanniques de l’Atlantique Sud, privant Londres de sa future prison impériale.
 date_divergence: '1813'
+entites:
+  personnages:
+    - "Napoléon Bonaparte"
 precision_date: annee
 lieux_divergence:
 - nom: Sainte-Hélène

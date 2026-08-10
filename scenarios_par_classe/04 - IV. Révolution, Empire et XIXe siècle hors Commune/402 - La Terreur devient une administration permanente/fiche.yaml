@@ -4,6 +4,10 @@ slug: la-terreur-devient-une-administration-permanente
 titre: La Terreur devient une administration permanente
 resume: 'Robespierre tombe, mais les institutions d’exception survivent : comités locaux, contrôle des prix, mobilisation économique, surveillance civique et tribunaux politiques.'
 date_divergence: '1793'
+entites:
+  personnages:
+    - "Maximilien Robespierre"
+    - "Louis Antoine de Saint-Just"
 precision_date: annee
 source_idee:
   type: originale

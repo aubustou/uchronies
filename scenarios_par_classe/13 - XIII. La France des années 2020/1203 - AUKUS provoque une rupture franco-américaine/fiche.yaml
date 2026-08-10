@@ -4,6 +4,11 @@ slug: aukus-provoque-une-rupture-franco-americaine
 titre: AUKUS provoque une rupture franco-américaine
 resume: Après la perte du contrat australien, Paris rappelle durablement ses ambassadeurs, quitte de nouveau le commandement intégré de l’OTAN et bloque plusieurs initiatives américaines.
 date_divergence: 2021-09
+entites:
+  personnages:
+    - "Emmanuel Macron"
+    - "Joe Biden"
+    - "Scott Morrison"
 precision_date: mois
 source_idee:
   type: originale

@@ -4,6 +4,9 @@ slug: constantinople-obtient-la-primaute-sur-rome
 titre: Constantinople obtient la primauté sur Rome
 resume: Le concile de Constantinople place durablement la nouvelle Rome avant l’ancienne.
 date_divergence: '0381'
+entites:
+  personnages:
+    - "Constantin Ier"
 precision_date: annee
 source_idee: {type: originale, auteur: moi}
 premisse_complete: La primauté religieuse suit l’Empire et fait de Constantinople le centre de gravité de la chrétienté.

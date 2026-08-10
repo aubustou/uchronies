@@ -4,6 +4,9 @@ slug: les-gaz-rendent-le-front-inhabitable
 titre: Les gaz rendent le front inhabitable
 resume: Une arme chimique persistante transforme le front occidental en zone morte et déplace la guerre vers les marges de l’Europe.
 date_divergence: '1915'
+entites:
+  personnages:
+    - "Fritz Haber"
 precision_date: annee
 source_idee:
   type: originale

@@ -4,6 +4,10 @@ slug: arius-gagne
 titre: Arius gagne
 resume: Le concile de Nicée consacre la doctrine d’Arius.
 date_divergence: '0325'
+entites:
+  personnages:
+    - "Arius"
+    - "Constantin Ier"
 precision_date: annee
 source_idee: {type: originale, auteur: moi}
 premisse_complete: L’Empire chrétien doit organiser une orthodoxie où le Fils n’est pas éternellement égal au Père.

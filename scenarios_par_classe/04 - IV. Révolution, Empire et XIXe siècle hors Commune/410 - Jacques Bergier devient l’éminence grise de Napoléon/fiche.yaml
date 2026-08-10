@@ -4,6 +4,10 @@ slug: jacques-bergier-devient-leminence-grise-de-napoleon
 titre: Jacques Bergier devient l’éminence grise de Napoléon
 resume: Le Grand Sanhédrin impérial révèle un jeune rabbin fantasque, Yakov Mikhaïlovitch Berger, bientôt connu sous le nom de Jacques Bergier. Napoléon fait de cet esprit encyclopédique son conseiller secret.
 date_divergence: '1799'
+entites:
+  personnages:
+    - "Jacques Bergier"
+    - "Napoléon Bonaparte"
 precision_date: annee
 source_idee:
   type: originale

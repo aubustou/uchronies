@@ -4,6 +4,9 @@ slug: jean-monnet-fonde-leurope-comme-societe-secrete
 titre: Jean Monnet fonde l’Europe comme société secrète
 resume: Dès les années 1920, Monnet organise un réseau transnational de fonctionnaires, industriels, banquiers et résistants jurant fidélité à une Europe future.
 date_divergence: '1943'
+entites:
+  personnages:
+    - "Jean Monnet"
 precision_date: annee
 source_idee:
   type: originale

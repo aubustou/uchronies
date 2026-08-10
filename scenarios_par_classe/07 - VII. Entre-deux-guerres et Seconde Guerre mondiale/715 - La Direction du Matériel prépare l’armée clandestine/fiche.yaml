@@ -4,6 +4,9 @@ slug: la-direction-du-materiel-prepare-larmee-clandestine
 titre: La Direction du Matériel prépare l’armée clandestine
 resume: Créée par Vichy en 1942, la Direction du Matériel parvient à dissimuler de quoi reconstituer plusieurs divisions blindées, des escadrilles et un mois de logistique intensive, mais l’armée d’armistice n’a pas les hommes pour les mettre en œuvre.
 date_divergence: '1939'
+entites:
+  personnages:
+    - "Philippe Pétain"
 precision_date: annee
 source_idee:
   type: originale

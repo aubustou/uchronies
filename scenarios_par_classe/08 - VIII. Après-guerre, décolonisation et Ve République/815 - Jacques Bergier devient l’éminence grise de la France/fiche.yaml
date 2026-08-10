@@ -4,6 +4,9 @@ slug: jacques-bergier-devient-leminence-grise-de-la-france
 titre: Jacques Bergier devient l’éminence grise de la France
 resume: Après la guerre, les présidents, les services et les grands corps prennent au sérieux Jacques Bergier. Son imagination encyclopédique devient une ressource officielle de l’État, pour le renseignement, la technologie et la diplomatie comme pour la littérature, l’occultisme ou l’anticipation.
 date_divergence: '1945'
+entites:
+  personnages:
+    - "Jacques Bergier"
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France

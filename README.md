@@ -150,6 +150,16 @@ numéros sont donc uniques : la première utilise `100` à `199`, la deuxième
 associe un ou plusieurs points géographiques à un scénario ; le générateur
 les affiche dans la fiche, avec un lien vers OpenStreetMap.
 
+Les personnages décisifs peuvent également être indiqués et sont alors affichés
+dans la fiche :
+
+```yaml
+entites:
+  personnages:
+    - "Vercingétorix"
+    - "Jules César"
+```
+
 Pour remettre automatiquement la numérotation des fiches existantes en ordre :
 
 ```powershell
@@ -222,7 +232,7 @@ ce tableau est refusé par `uchronies-verifier`.
 | `editorial` | non | bloc | Couche éditoriale ; obligatoire en `bibliotheque` et en `canon`. |
 | `revision` | non | bloc | Diagnostic d'une fiche à reprendre. |
 | `apport_original` | non | texte | Ce que la fiche ajoute à son inspiration. |
-| `entites` | non | objet libre | Personnages, peuples, puissances. Non validé et non affiché à ce jour. |
+| `entites` | non | objet | Les `personnages` listés sont affichés dans la fiche ; les autres entités restent libres. |
 | `jaquette` | non | objet libre | Réservé. Le site utilise le fichier `jaquette.png` ou `jaquette.webp` du dossier, pas ce champ. |
 
 ### Vocabulaires fermés
@@ -257,6 +267,7 @@ Toute valeur hors de ces listes fait échouer la validation.
 | `relations` | `variantes`, `scenarios_apparentes`, `collections` (les trois requis, éventuellement vides) | `variantes` est orienté ; `scenarios_apparentes` est réciproque ; `collections` doit refléter les collections qui citent la fiche. |
 | `revision` | `categorie`, `priorites`, `problemes` | Diagnostic affiché par la page Atelier. |
 | `lieux_divergence[]` | `nom`, `latitude`, `longitude` (requis), `commune`, `pays` | Latitude entre -90 et 90, longitude entre -180 et 180. |
+| `entites.personnages` | liste de textes non vides | Personnages décisifs, affichés dans la ligne de faits de la fiche. |
 
 ### Règle conditionnelle
 

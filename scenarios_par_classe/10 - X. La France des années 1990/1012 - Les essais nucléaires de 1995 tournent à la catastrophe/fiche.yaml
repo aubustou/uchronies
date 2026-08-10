@@ -4,6 +4,9 @@ slug: les-essais-nucleaires-de-1995-tournent-a-la-catastrophe
 titre: Les essais nucléaires de 1995 tournent à la catastrophe
 resume: Un essai à Mururoa provoque une fuite radioactive ou un effondrement géologique incontestable. Les États du Pacifique exigent une enquête internationale et rappellent leurs ambassadeurs.
 date_divergence: '1995'
+entites:
+  personnages:
+    - "Jacques Chirac"
 precision_date: annee
 lieux_divergence:
 - nom: Mururoa, Polynésie française

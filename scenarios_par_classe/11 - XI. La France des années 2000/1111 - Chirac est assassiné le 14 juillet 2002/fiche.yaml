@@ -4,6 +4,9 @@ slug: chirac-est-assassine-le-14-juillet-2002
 titre: Chirac est assassiné le 14 juillet 2002
 resume: L’assassinat de Jacques Chirac plonge une République paranoïaque dans une crise de succession et de confiance.
 date_divergence: '2002-07-14'
+entites:
+  personnages:
+    - "Jacques Chirac"
 precision_date: jour
 source_idee:
   type: originale

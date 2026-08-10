@@ -4,6 +4,11 @@ slug: la-revolution-allemande-eclate-en-1916
 titre: La révolution allemande éclate en 1916
 resume: Les mutineries et les grèves renversent Guillaume II deux ans avant notre histoire, divisant l’Allemagne en pouvoirs rivaux.
 date_divergence: '1916'
+entites:
+  personnages:
+    - "Guillaume II"
+    - "Karl Liebknecht"
+    - "Rosa Luxemburg"
 precision_date: annee
 source_idee:
   type: originale

@@ -4,6 +4,9 @@ slug: letat-durgence-sanitaire-devient-permanent
 titre: L’état d’urgence sanitaire devient permanent
 resume: 'La pandémie de 2020 est plus grave : hôpitaux débordés, pénuries locales et plusieurs membres du gouvernement hospitalisés. L’état d’urgence sanitaire n’est jamais complètement levé.'
 date_divergence: 2020-03
+entites:
+  personnages:
+    - "Emmanuel Macron"
 precision_date: mois
 source_idee:
   type: originale

@@ -4,6 +4,9 @@ slug: thiers-est-tue-le-18-mars
 titre: Thiers est tué le 18 mars
 resume: Lors de la tentative de reprise des canons de Montmartre, Thiers est tué, arrêté ou lynché avant d’organiser le repli vers Versailles.
 date_divergence: '1871'
+entites:
+  personnages:
+    - "Adolphe Thiers"
 precision_date: annee
 lieux_divergence:
 - nom: Montmartre, Paris, France

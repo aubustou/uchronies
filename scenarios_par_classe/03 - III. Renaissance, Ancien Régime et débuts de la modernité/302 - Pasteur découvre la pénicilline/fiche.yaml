@@ -4,6 +4,9 @@ slug: pasteur-decouvre-la-penicilline
 titre: Pasteur découvre la pénicilline
 resume: Pasteur identifie et industrialise la pénicilline avant 1900. La chirurgie antiseptique et les antibiotiques bouleversent la mortalité militaire, la colonisation, la démographie et l’espérance de vie.
 date_divergence: '1861'
+entites:
+  personnages:
+    - "Louis Pasteur"
 precision_date: annee
 lieux_divergence:
 - nom: Rue d’Ulm, Paris, France

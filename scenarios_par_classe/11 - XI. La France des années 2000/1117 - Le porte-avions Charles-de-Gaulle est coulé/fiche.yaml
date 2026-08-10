@@ -4,6 +4,9 @@ slug: le-porte-avions-charles-de-gaulle-est-coule
 titre: Le porte-avions Charles-de-Gaulle est coulé
 resume: En 2006, le naufrage du porte-avions Charles-de-Gaulle pousse la France au bord d’une guerre générale au Moyen-Orient.
 date_divergence: '2006'
+entites:
+  personnages:
+    - "Charles de Gaulle"
 precision_date: annee
 source_idee:
   type: originale

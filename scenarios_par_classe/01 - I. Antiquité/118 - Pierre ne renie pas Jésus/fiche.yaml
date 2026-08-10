@@ -4,6 +4,10 @@ slug: pierre-ne-renie-pas-jesus
 titre: Pierre ne renie pas Jésus
 resume: 'Lors de l''arrestation de Jésus, Pierre refuse de le renier et est arrêté avec lui : le christianisme naissant perd son principal organisateur dès la Passion.'
 date_divergence: '0030'
+entites:
+  personnages:
+    - "Jésus"
+    - "Pierre"
 precision_date: annee
 lieux_divergence:
 - nom: Jérusalem, Judée

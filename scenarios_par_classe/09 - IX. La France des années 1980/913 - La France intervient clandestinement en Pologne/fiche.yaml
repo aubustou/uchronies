@@ -4,6 +4,10 @@ slug: la-france-intervient-clandestinement-en-pologne
 titre: La France intervient clandestinement en Pologne
 resume: 'Après la loi martiale de 1981, Paris organise un soutien massif à Solidarność : argent, radios, imprimeries, renseignement et filières d’exfiltration.'
 date_divergence: '1981'
+entites:
+  personnages:
+    - "François Mitterrand"
+    - "Lech Wałęsa"
 precision_date: annee
 source_idee:
   type: originale

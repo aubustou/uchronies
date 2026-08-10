@@ -4,6 +4,11 @@ slug: le-royaume-wisigoth-resiste-aux-vandales-aux-francs-et-aux-arabes
 titre: Le royaume wisigoth résiste aux Vandales, aux Francs et aux Arabes
 resume: Solidement établi entre la Gaule et l’Hispanie, le royaume de Toulouse survit aux invasions vandales, aux ambitions franques puis à la conquête arabe.
 date_divergence: '429'
+entites:
+  personnages:
+    - "Alaric II"
+    - "Clovis Ier"
+    - "Tariq ibn Ziyad"
 precision_date: annee
 source_idee:
   type: originale

@@ -4,6 +4,10 @@ slug: marseille-est-placee-sous-tutelle-antinarcotrafics
 titre: Marseille est placée sous tutelle antinarcotrafics
 resume: Une série d’assassinats, de corruptions et d’attentats conduit l’État à suspendre le conseil municipal. Un haut-commissaire contrôle police, port, douanes, urbanisme et marchés publics.
 date_divergence: '2023'
+entites:
+  personnages:
+    - "Emmanuel Macron"
+    - "Benoît Payan"
 precision_date: annee
 lieux_divergence:
 - nom: Marseille, France

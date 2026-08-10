@@ -4,6 +4,9 @@ slug: un-nouveau-de-gaulle-apparait-en-2027
 titre: Un nouveau de Gaulle apparaît en 2027
 resume: 'En 2027, un candidat présidentiel semble réunir spontanément les traits politiques du général de Gaulle : autorité de l’État, indépendance nationale, participation sociale et refus des blocs établis.'
 date_divergence: '2027'
+entites:
+  personnages:
+    - "Charles de Gaulle"
 precision_date: annee
 source_idee:
   type: originale

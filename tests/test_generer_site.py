@@ -82,6 +82,7 @@ class TestFiltrageFrise(unittest.TestCase):
                     'date_divergence: "-0052"',
                     'precision_date: "annee"',
                     'lieux_divergence: [{"nom": "Alésia", "latitude": 47.5373, "longitude": 4.4996}]',
+                    'entites: {"personnages": ["Vercingétorix", "Jules César"]}',
                     'source_idee: {"type": "originale", "auteur": "moi"}',
                     'publication: {"format": "premisse", "statut": "publie", "niveau_editorial": "atelier"}',
                     'classement: {"classe": "I"}',
@@ -515,6 +516,19 @@ membres:
         self.assertIn(">Lieu</span>", fiche)
         self.assertIn("Alésia", fiche)
         self.assertIn("openstreetmap.org/?mlat=47.537300", fiche)
+
+    def test_les_personnages_sont_valides_et_affiches(self) -> None:
+        """Les personnages de la fiche sont repris dans la ligne de faits."""
+        uchronie = next(item for item in charge_uchronies(self.source) if item.identifiant == "100")
+        self.assertEqual(uchronie.personnages, ["Vercingétorix", "Jules César"])
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+
+        self.assertIn(">Personnages</span>", fiche)
+        self.assertIn("Vercingétorix · Jules César", fiche)
 
     def test_la_mappemonde_precede_la_frise_et_suit_ses_filtres(self) -> None:
         """Les repères géographiques sont rendus et filtrés par la période."""

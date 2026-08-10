@@ -4,6 +4,10 @@ slug: la-nouvelle-caledonie-devient-une-guerre-dindependance
 titre: La Nouvelle-Calédonie devient une guerre d’indépendance
 resume: Les affrontements de 2024 ne sont pas contenus. Les indépendantistes administrent certaines zones, les loyalistes organisent des milices et l’armée tient Nouméa, les mines et les axes principaux.
 date_divergence: '2024'
+entites:
+  personnages:
+    - "Emmanuel Macron"
+    - "Christian Tein"
 precision_date: annee
 lieux_divergence:
 - nom: Nouméa, Nouvelle-Calédonie

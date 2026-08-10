@@ -4,6 +4,10 @@ slug: rabelais-rend-le-vin-au-christ
 titre: Rabelais rend le vin au Christ
 resume: Rabelais accuse l’Église hydrique d’avoir falsifié Cana et la Cène.
 date_divergence: '1534'
+entites:
+  personnages:
+    - "François Rabelais"
+    - "Jésus"
 precision_date: annee
 source_idee: {type: originale, auteur: moi}
 premisse_complete: Le vin, le rire, la chair et le banquet deviennent des preuves de la bonté de la Création ; la réforme est bachique, bruyante et festive.

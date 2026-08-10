@@ -4,6 +4,10 @@ slug: darlan-survit-a-alger
 titre: Darlan survit à Alger
 resume: Arrêté puis fusillé à Paris, Fernand Bonnier de La Chapelle ne peut assassiner Darlan, dont le régime d'Alger prolonge l'héritage de Vichy dans la France combattante.
 date_divergence: 1942-12
+entites:
+  personnages:
+    - "François Darlan"
+    - "Fernand Bonnier de La Chapelle"
 precision_date: mois
 lieux_divergence:
 - nom: Alger, Algérie

@@ -4,6 +4,9 @@ slug: jesus-preche-la-communaute-des-biens
 titre: Jésus prêche la communauté des biens
 resume: 'Jésus formule, dans la Judée romaine, une doctrine de mise en commun des terres, des ateliers et des récoltes : le salut passe par la libération collective des pauvres.'
 date_divergence: '0030'
+entites:
+  personnages:
+    - "Jésus"
 precision_date: annee
 lieux_divergence:
 - nom: Capharnaüm, Palestine

@@ -4,6 +4,10 @@ slug: la-france-occupe-durablement-la-ruhr-en-1923
 titre: La France occupe durablement la Ruhr en 1923
 resume: Poincaré refuse de céder aux pressions britanniques et américaines. La France installe une administration économique, soutient les séparatistes rhénans et détache progressivement la Ruhr de Berlin.
 date_divergence: '1923'
+entites:
+  personnages:
+    - "Raymond Poincaré"
+    - "Gustav Stresemann"
 precision_date: annee
 source_idee:
   type: originale

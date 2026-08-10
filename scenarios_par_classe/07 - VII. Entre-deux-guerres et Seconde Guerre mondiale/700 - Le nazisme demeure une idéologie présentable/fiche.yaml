@@ -4,6 +4,9 @@ slug: le-nazisme-demeure-une-ideologie-presentable
 titre: Le nazisme demeure une idéologie présentable
 resume: Une Seconde Guerre mondiale écourtée avant la Solution finale empêche le nazisme de devenir le symbole universel du mal absolu.
 date_divergence: '1940-05-28'
+entites:
+  personnages:
+    - "Adolf Hitler"
 precision_date: jour
 source_idee:
   type: originale

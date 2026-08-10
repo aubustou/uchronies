@@ -4,6 +4,9 @@ slug: saint-jean-est-une-femme
 titre: Saint Jean est une femme
 resume: Le disciple bien-aimé est Jeanne, théologienne et témoin apostolique.
 date_divergence: '0030'
+entites:
+  personnages:
+    - "Jean l’Apôtre"
 precision_date: annee
 source_idee: {type: originale, auteur: moi}
 premisse_complete: Certaines Églises conservent des lignées d’autorité féminines, disputées entre exception personnelle et précédent institutionnel.

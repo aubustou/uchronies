@@ -4,6 +4,9 @@ slug: jesus-change-le-vin-en-eau
 titre: Jésus change le vin en eau
 resume: À Cana et à la Cène, Jésus substitue l’eau au vin et fait de l’administration hydraulique la puissance de l’Église.
 date_divergence: '0030'
+entites:
+  personnages:
+    - "Jésus"
 precision_date: annee
 source_idee: {type: originale, auteur: moi}
 premisse_complete: Les monastères développent citernes, aqueducs, filtration, fontaines et irrigation ; l’Église gagne sa puissance en administrant l’eau plutôt que les vignobles.

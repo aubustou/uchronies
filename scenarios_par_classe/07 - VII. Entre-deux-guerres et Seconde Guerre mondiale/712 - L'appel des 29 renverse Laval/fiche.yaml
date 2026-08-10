@@ -4,6 +4,10 @@ slug: l-appel-des-29-renverse-laval
 titre: L'appel des 29 renverse Laval
 resume: En juillet 1944, les ultras de la Collaboration obtiennent le remplacement de Pierre Laval par un gouvernement entièrement soumis à l'Allemagne et voué à la guerre civile.
 date_divergence: 1940-06
+entites:
+  personnages:
+    - "Pierre Laval"
+    - "Philippe Pétain"
 precision_date: mois
 source_idee:
   type: originale

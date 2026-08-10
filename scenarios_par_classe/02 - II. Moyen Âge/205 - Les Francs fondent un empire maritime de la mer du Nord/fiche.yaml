@@ -4,6 +4,9 @@ slug: les-francs-fondent-un-empire-maritime-de-la-mer-du-nord
 titre: Les Francs fondent un empire maritime de la mer du Nord
 resume: 'Les Francs saliens se tournent vers la mer du Nord : les futurs Pays-Bas deviennent le cœur d’une thalassocratie franque.'
 date_divergence: '464'
+entites:
+  personnages:
+    - "Childéric Ier"
 precision_date: annee
 lieux_divergence:
 - nom: Boulogne-sur-Mer (Gesoriacum, France)

@@ -4,6 +4,9 @@ slug: la-france-fonde-une-union-mediterraneenne
 titre: La France fonde une union méditerranéenne
 resume: Mitterrand lance une communauté associant France, Espagne, Italie, Grèce, Portugal, Algérie, Maroc et Tunisie autour de l’énergie, des migrations, des transports et des universités.
 date_divergence: '1983'
+entites:
+  personnages:
+    - "François Mitterrand"
 precision_date: annee
 source_idee:
   type: originale

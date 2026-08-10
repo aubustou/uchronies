@@ -4,6 +4,10 @@ slug: le-monophysisme-devient-doctrine-imperiale
 titre: Le monophysisme devient doctrine impériale
 resume: Chalcédoine fait du monophysisme la doctrine officielle de l’Empire.
 date_divergence: '0451'
+entites:
+  personnages:
+    - "Dioscore d’Alexandrie"
+    - "Marcien"
 precision_date: annee
 source_idee: {type: originale, auteur: moi}
 premisse_complete: Les Églises rivales se définissent désormais contre une orthodoxie impériale monophysite.

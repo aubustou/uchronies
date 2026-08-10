@@ -4,6 +4,9 @@ slug: fourier-construit-un-phalanstere-qui-fonctionne-vraiment
 titre: Fourier construit un phalanstère qui fonctionne vraiment
 resume: La première communauté devient extraordinairement productive, stable et attirante. Les phalanstères se répandent en France puis en Europe, organisés autour de la combinaison méthodique des passions humaines.
 date_divergence: '1825'
+entites:
+  personnages:
+    - "Charles Fourier"
 precision_date: annee
 source_idee:
   type: originale

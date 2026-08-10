@@ -4,6 +4,9 @@ slug: rabelais-theorise-le-collectivisme
 titre: Rabelais théorise le collectivisme
 resume: À Lyon, en 1532, Rabelais transforme la dépossession d’un métayer en traité des biens nourriciers communs ; le thélémisme ouvre la voie à une France de communes agricoles et coopératives.
 date_divergence: '1532'
+entites:
+  personnages:
+    - "François Rabelais"
 precision_date: annee
 lieux_divergence:
 - nom: Hôtel-Dieu de Lyon, France

@@ -4,6 +4,9 @@ slug: les-evenements-creent-de-gaulle
 titre: Les événements créent de Gaulle
 resume: En 2026, une crise politique, sociale et géopolitique fabrique progressivement une fonction providentielle.
 date_divergence: '2026'
+entites:
+  personnages:
+    - "Charles de Gaulle"
 precision_date: annee
 source_idee: {type: originale, auteur: moi}
 premisse_complete: >-

@@ -4,6 +4,10 @@ slug: ansgar-apprend-aux-vikings-a-inventer-une-religion
 titre: Ansgar apprend aux Vikings à inventer une religion
 resume: Un godi marchand fait des anciens dieux une religion des Neuf Mers fondée sur une loi commune des mers.
 date_divergence: '0830'
+entites:
+  personnages:
+    - "Ansgar"
+    - "Ragnar Lodbrok"
 precision_date: annee
 source_idee: {type: originale, auteur: moi}
 premisse_complete: >-

@@ -4,6 +4,10 @@ slug: jesus-preche-le-confucianisme
 titre: Jésus prêche le confucianisme
 resume: Jésus fait de la piété filiale, de l'exemple moral du gouvernant et de l'harmonie des relations humaines le cœur de son enseignement.
 date_divergence: '0030'
+entites:
+  personnages:
+    - "Jésus"
+    - "Confucius"
 precision_date: annee
 lieux_divergence:
 - nom: Capharnaüm, Palestine

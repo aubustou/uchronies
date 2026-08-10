@@ -4,6 +4,10 @@ slug: mitterrand-refuse-le-tournant-de-la-rigueur
 titre: Mitterrand refuse le tournant de la rigueur
 resume: En mars 1983, Mitterrand maintient la relance, le contrôle des changes, les nationalisations et l’augmentation des dépenses. La France quitte probablement le Système monétaire européen.
 date_divergence: '1983'
+entites:
+  personnages:
+    - "François Mitterrand"
+    - "Jacques Delors"
 precision_date: annee
 source_idee:
   type: originale

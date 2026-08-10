@@ -4,6 +4,9 @@ slug: sarkozy-transforme-la-crise-de-2008-en-revolution-nationale
 titre: Sarkozy transforme la crise de 2008 en révolution nationale
 resume: Face à l’effondrement bancaire, Sarkozy instaure une économie dirigée, nationaliste et protectionniste.
 date_divergence: '2008'
+entites:
+  personnages:
+    - "Nicolas Sarkozy"
 precision_date: annee
 source_idee:
   type: originale

@@ -4,6 +4,11 @@ slug: nestorius-l-emporte
 titre: Nestorius l’emporte
 resume: Le concile d’Éphèse consacre la doctrine de Nestorius.
 date_divergence: '0431'
+entites:
+  personnages:
+    - "Nestorius"
+    - "Cyrille d’Alexandrie"
+    - "Théodose II"
 precision_date: annee
 source_idee: {type: originale, auteur: moi}
 premisse_complete: La définition de Marie et du Christ devient la base d’une autre orthodoxie impériale.

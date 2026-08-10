@@ -4,6 +4,10 @@ slug: leonard-de-vinci-termine-ses-machines-pour-francois-ier
 titre: Léonard de Vinci termine ses machines pour François Ier
 resume: 'Après son installation à Amboise, Léonard construit des prototypes fonctionnels : chars blindés, machines volantes rudimentaires, ponts mobiles et systèmes hydrauliques.'
 date_divergence: '1519'
+entites:
+  personnages:
+    - "Léonard de Vinci"
+    - "François Ier"
 precision_date: annee
 source_idee:
   type: originale

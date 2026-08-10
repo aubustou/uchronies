@@ -4,6 +4,9 @@ slug: les-protestants-francais-controlent-le-commerce-mondial
 titre: Les protestants français contrôlent le commerce mondial
 resume: L’édit de Nantes n’est pas révoqué. Les huguenots obtiennent la possibilité de créer des compagnies commerciales autonomes en échange de leur loyauté.
 date_divergence: '1598'
+entites:
+  personnages:
+    - "Henri IV"
 precision_date: annee
 lieux_divergence:
 - nom: Château de Versailles, France

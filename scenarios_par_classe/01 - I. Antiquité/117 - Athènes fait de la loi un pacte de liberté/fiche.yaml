@@ -4,6 +4,9 @@ slug: athenes-fait-de-la-loi-un-pacte-de-liberte
 titre: Athènes fait de la loi un pacte de liberté
 resume: Après la restauration démocratique, les sophistes font adopter une doctrine selon laquelle la loi ne vaut que comme pacte réciproque, protecteur des personnes et des cultes contre l'arbitraire.
 date_divergence: '-0403'
+entites:
+  personnages:
+    - "Solon"
 precision_date: annee
 lieux_divergence:
 - nom: Athènes, Attique

@@ -4,6 +4,10 @@ slug: bonaparte-est-envoye-en-inde
 titre: Bonaparte est envoyé en Inde
 resume: Au lieu de rester bloqué en Égypte, Bonaparte rejoint Tipû Sâhib et déstabilise les possessions britanniques.
 date_divergence: '1798'
+entites:
+  personnages:
+    - "Napoléon Bonaparte"
+    - "Tipu Sultan"
 precision_date: annee
 source_idee:
   type: originale

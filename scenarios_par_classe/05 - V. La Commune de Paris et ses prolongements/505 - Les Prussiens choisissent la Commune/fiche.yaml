@@ -4,6 +4,9 @@ slug: les-prussiens-choisissent-la-commune
 titre: Les Prussiens choisissent la Commune
 resume: Bismarck considère qu’une France divisée est préférable à une France rapidement restaurée. Il retarde la libération des prisonniers destinés à Versailles et laisse passer discrètement des armes vers Paris.
 date_divergence: '1871'
+entites:
+  personnages:
+    - "Otto von Bismarck"
 precision_date: annee
 source_idee:
   type: originale

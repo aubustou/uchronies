@@ -4,6 +4,10 @@ slug: la-crise-caledonienne-transforme-la-france-en-federation
 titre: La crise calédonienne transforme la France en fédération
 resume: Paris comprend qu’aucun statut particulier ordinaire ne stabilisera l’archipel. La Nouvelle-Calédonie devient un État associé avec constitution, citoyenneté et veto minier.
 date_divergence: '2024'
+entites:
+  personnages:
+    - "Emmanuel Macron"
+    - "Christian Tein"
 precision_date: annee
 source_idee:
   type: originale
