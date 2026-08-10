@@ -16,13 +16,28 @@ premisse_complete: 'En 2031, le composite fictif Carbone-9 transforme l’ascens
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
-  mise_en_avant: false
+  niveau_editorial: bibliotheque
+  mise_en_avant: true
 classement:
   classe: XVI
   periode: Anticipations
+  plausibilite: speculative
+  echelle: cosmique
+  dominantes:
+  - infrastructurelle
+  - economique
+  - politique
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes:
-    - ferdinand-de-lesseps-reussit-le-canal-de-panama
+  - ferdinand-de-lesseps-reussit-le-canal-de-panama
   collections: []
+editorial:
+  question_centrale: À qui appartient un passage qui n’est plus posé sur un territoire ?
+  singularite: L’ascenseur relie la Guyane à l’orbite et sépare la Guyane de la France.
+  conflit_structurant: Contrôler l’accès à l’orbite suppose de déposséder ceux qui l’ancrent au sol.
+  motifs:
+  - empire-des-flux
+  - centre-contre-peripherie

@@ -25,15 +25,27 @@ premisse_complete: 'Après la guerre, Jacques Bergier n’est pas l’« oncle f
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: canon
   mise_en_avant: false
 classement:
   classe: VIII
   periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - institutionnelle
+  - culturelle
+  - scientifique
+  tonalites:
+  - ambigue
 editorial:
+  question_centrale: Un État peut-il institutionnaliser l’improbable sans perdre la mesure du réel ?
+  singularite: 'Bergier ne décide de rien : il impose une méthode, et c’est la méthode qui devient incontrôlable.'
+  conflit_structurant: Examiner sérieusement toute hypothèse rend l’État plus lucide et l’expose au délire.
   motifs:
   - savoir-marginal
   - gardien-de-continuite
+  - idee-devenue-institution
 relations:
   variantes: []
   scenarios_apparentes: []

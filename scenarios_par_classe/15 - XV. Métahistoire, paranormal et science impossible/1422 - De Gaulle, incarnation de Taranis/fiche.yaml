@@ -22,12 +22,23 @@ premisse_complete: 'Le 17 juin 1940, tandis que la France s’effondre et que le
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
-  mise_en_avant: false
+  niveau_editorial: bibliotheque
+  mise_en_avant: true
 classement:
   classe: XV
   periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: europeenne
+  dominantes:
+  - militaire
+  - religieuse
+  - politique
+  tonalites:
+  - epique
 editorial:
+  question_centrale: La souveraineté peut-elle s’incarner sans devenir un culte ?
+  singularite: De Gaulle conserve sa mémoire et son sens politique tout en cessant d’être seulement un homme.
+  conflit_structurant: Libérer la France avec cette force revient à fonder la théocratie qu’elle combat.
   motifs:
   - incarnation-nationale
   - homme-providentiel

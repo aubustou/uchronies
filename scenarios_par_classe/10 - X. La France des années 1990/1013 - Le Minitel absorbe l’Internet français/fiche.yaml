@@ -20,7 +20,7 @@ premisse_complete: 'France Télécom comprend assez tôt que l’Internet repré
   Les entreprises françaises dominent leur marché intérieur, mais les internautes vivent dans un réseau fermé, coûteux et étroitement surveillé.'
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -30,3 +30,9 @@ relations:
   variantes: []
   scenarios_apparentes: []
   collections: []
+revision:
+  categorie: developpement
+  problemes:
+  - Conséquences institutionnelles à creuser.
+  priorites:
+  - Montrer ce que devient l’administration d’un réseau devenu souverain.

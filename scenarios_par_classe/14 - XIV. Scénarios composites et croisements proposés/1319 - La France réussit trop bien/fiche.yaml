@@ -11,12 +11,27 @@ source_idee:
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: canon
   mise_en_avant: false
 classement:
   classe: XIV
   periode: Scénarios composites et croisements proposés
+  plausibilite: metahistorique
+  echelle: francaise
+  dominantes:
+  - politique
+  - scientifique
+  - institutionnelle
+  tonalites:
+  - pessimiste
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - vercingetorix-gagne-a-alesia
   collections: []
+editorial:
+  question_centrale: Que devient un pays qui obtient exactement ce qu’il voulait ?
+  singularite: Ce n’est pas un scénario mais le fil rouge qui relie les réussites anormales du corpus.
+  conflit_structurant: Chaque avance décisive rend la France plus puissante et moins gouvernable.
+  motifs:
+  - reussite-devenue-catastrophe

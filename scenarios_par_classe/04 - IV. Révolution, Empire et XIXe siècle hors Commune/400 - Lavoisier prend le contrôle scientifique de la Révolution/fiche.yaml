@@ -19,12 +19,27 @@ premisse_complete: 'Le 7 mai 1794, à la veille de son exécution, Antoine Lavoi
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
-  mise_en_avant: false
+  niveau_editorial: canon
+  mise_en_avant: true
 classement:
   classe: IV
   periode: Révolution, Empire et XIXe siècle hors Commune
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - scientifique
+  - institutionnelle
+  - politique
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
   collections: []
+editorial:
+  question_centrale: La mesure peut-elle gouverner sans finir par surveiller ?
+  singularite: 'L’État ne gagne pas une arme ni un territoire : il gagne des tableaux comparables, et découvre que c’est plus puissant.'
+  conflit_structurant: Chaque gain d’efficacité administrative accroît la capacité de classer les habitants.
+  motifs:
+  - idee-devenue-institution
+  - reussite-devenue-catastrophe

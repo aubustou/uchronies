@@ -15,7 +15,7 @@ source_idee:
 premisse_complete: '**La France atomique de 1940 lance après la victoire une croisade technologique vers Jérusalem**, sous l’autorité morale du Père Joseph et avec une logistique conçue par les Hermétiques.'
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -25,3 +25,9 @@ relations:
   variantes: []
   scenarios_apparentes: []
   collections: []
+revision:
+  categorie: format
+  problemes:
+  - Fiche mêlant plusieurs versions incompatibles — à dédoubler.
+  priorites:
+  - Séparer les branches en scénarios distincts reliés par relations.variantes.

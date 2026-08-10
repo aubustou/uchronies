@@ -16,12 +16,29 @@ source_idee:
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: canon
   mise_en_avant: false
 classement:
   classe: II
   periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - militaire
+  - culturelle
+  tonalites:
+  - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
-  collections: []
+  scenarios_apparentes:
+  - vercingetorix-gagne-a-alesia
+  collections:
+  - naissances-alternatives-de-la-france
+editorial:
+  question_centrale: Une double monarchie victorieuse survit-elle à sa propre réussite ?
+  singularite: L’Angleterre gagne la guerre de Cent Ans et y perd son centre de gravité.
+  conflit_structurant: Le vainqueur doit gouverner depuis le pays qu’il a conquis.
+  motifs:
+  - victoire-empoisonnee
+  - centre-contre-peripherie

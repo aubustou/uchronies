@@ -38,7 +38,7 @@ premisse_complete: 'Pour rendre l’hypothèse solide, la France n’ignorerait 
   Mitterrand convoque un conseil de défense restreint. La France augmente discrètement la disponibilité de ses sous-marins nucléaires, de ses Mirage IV et des missiles du plateau d’Albion. Les forces françaises stationnées en Allemagne reçoivent des instructions nationales, distinctes de celles de l’OTAN. La force de dissuasion française comprenait bien alors des composantes aérienne, terrestre et océanique indépendantes. ([defense.gouv.fr](https://www.defense.gouv.fr/sites/default/files/cesm/EtudesMarines4_L%27histoire-d%27une-Revolution.pdf?utm_source=chatgpt.com))'
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -48,3 +48,9 @@ relations:
   variantes: []
   scenarios_apparentes: []
   collections: []
+revision:
+  categorie: developpement
+  problemes:
+  - Fin générique.
+  priorites:
+  - Donner un état final daté et des tensions encore ouvertes.

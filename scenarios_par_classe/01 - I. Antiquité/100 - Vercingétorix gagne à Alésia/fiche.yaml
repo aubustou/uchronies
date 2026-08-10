@@ -22,12 +22,32 @@ premisse_complete: 'Une armée de secours gauloise mieux coordonnée brise les l
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: bibliotheque
   mise_en_avant: false
 classement:
   classe: I
   periode: Antiquité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - militaire
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
-  collections: []
+  scenarios_apparentes:
+  - jeanne-darc-reste-a-domremy
+  - la-france-renonce-a-l-empire-colonial
+  - la-france-reussit-trop-bien
+  collections:
+  - naissances-alternatives-de-la-france
+editorial:
+  question_centrale: Une victoire militaire peut-elle transformer une coalition gauloise en État durable ?
+  singularite: 'La victoire ne crée pas immédiatement une Gaule unifiée : elle ouvre une crise institutionnelle.'
+  conflit_structurant: L’indépendance exige d’imiter les méthodes de l’ennemi romain.
+  motifs:
+  - victoire-empoisonnee
+  - confederation-instable
+  - imitation-de-l-adversaire

@@ -14,7 +14,7 @@ source_idee:
   auteur: moi
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -24,3 +24,9 @@ relations:
   variantes: []
   scenarios_apparentes: []
   collections: []
+revision:
+  categorie: developpement
+  problemes:
+  - Échelle et tonalité à stabiliser.
+  priorites:
+  - Choisir entre chronique locale et guerre civile nationale.

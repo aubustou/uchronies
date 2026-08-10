@@ -16,12 +16,27 @@ premisse_complete: 'À l’automne 1840, dans le contexte de tensions européenn
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: canon
   mise_en_avant: false
 classement:
   classe: IV
   periode: Révolution, Empire et XIXe siècle hors Commune
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - infrastructurelle
+  - economique
+  - politique
+  tonalites:
+  - optimiste
 relations:
   variantes: []
   scenarios_apparentes: []
   collections: []
+editorial:
+  question_centrale: Une France sans centre reste-t-elle la France ?
+  singularite: 'La divergence ne change ni régime ni frontière : elle change seulement le tracé des rails, et cela suffit à déplacer le pouvoir.'
+  conflit_structurant: L’unité politique doit se maintenir alors que l’unité économique se disperse entre métropoles.
+  motifs:
+  - empire-des-flux
+  - centre-contre-peripherie

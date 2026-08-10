@@ -15,7 +15,7 @@ source_idee:
   support: chaine_youtube
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -25,3 +25,9 @@ relations:
   variantes: []
   scenarios_apparentes: []
   collections: []
+revision:
+  categorie: format
+  problemes:
+  - Dossier de série télévisée fictive — à déplacer dans une catégorie adaptée.
+  priorites:
+  - Décider si le corpus accueille les fictions sur la fiction.
