@@ -1,7 +1,27 @@
-numero: "412"
-titre: "Ce n’était pas Blücher"
-resume: "À Waterloo, l’armée prussienne attendue se révèle être le corps de Grouchy. Son arrivée à temps permet à Napoléon de retourner la bataille."
-date_divergence: "1815"
-lieux_divergence: [{"nom": "Waterloo, Belgique", "latitude": 50.6806, "longitude": 4.4120}]
-source_idee: "moi"
-premisse_complete: "À Waterloo, les colonnes aperçues à l’est ne sont pas celles de Blücher, mais le corps de Grouchy. Arrivé à temps sur le champ de bataille, il prend les Prussiens de flanc et permet à Napoléon de retourner la bataille."
+schema_version: 2
+numero: '412'
+slug: ce-netait-pas-blucher
+titre: Ce n’était pas Blücher
+resume: À Waterloo, l’armée prussienne attendue se révèle être le corps de Grouchy. Son arrivée à temps permet à Napoléon de retourner la bataille.
+date_divergence: '1815'
+precision_date: annee
+lieux_divergence:
+- nom: Waterloo, Belgique
+  latitude: 50.6806
+  longitude: 4.412
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: À Waterloo, les colonnes aperçues à l’est ne sont pas celles de Blücher, mais le corps de Grouchy. Arrivé à temps sur le champ de bataille, il prend les Prussiens de flanc et permet à Napoléon de retourner la bataille.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolution, Empire et XIXe siècle hors Commune
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

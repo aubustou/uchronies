@@ -1,6 +1,29 @@
-numero: "107"
-titre: "Attila établit son royaume en Gaule"
-resume: "Vainqueur aux Champs Catalauniques, Attila installe sa cour en Gaule du Nord et tente d’y fonder une monarchie durable."
-date_divergence: "451"
-source_idee: "moi"
-premisse_complete: "La bataille des Champs Catalauniques se termine par une victoire hunnique décisive. Aetius et Théodoric sont tués, tandis qu’Attila s’empare d’Orléans, de Reims et de Trèves.\n\nPlutôt que de retourner en Europe centrale, il installe sa cour en Gaule du Nord, dont les richesses agricoles et les villes romaines permettent de stabiliser son empire. Les Huns deviennent une aristocratie militaire gouvernant une population gallo-romaine.\n\nAprès la mort d’Attila, ses fils tentent de transformer cette domination en monarchie durable. La future France pourrait naître d’une fusion entre Huns, Francs, Alains et Gallo-Romains."
+schema_version: 2
+numero: '107'
+slug: attila-etablit-son-royaume-en-gaule
+titre: Attila établit son royaume en Gaule
+resume: Vainqueur aux Champs Catalauniques, Attila installe sa cour en Gaule du Nord et tente d’y fonder une monarchie durable.
+date_divergence: '451'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'La bataille des Champs Catalauniques se termine par une victoire hunnique décisive. Aetius et Théodoric sont tués, tandis qu’Attila s’empare d’Orléans, de Reims et de Trèves.
+
+
+  Plutôt que de retourner en Europe centrale, il installe sa cour en Gaule du Nord, dont les richesses agricoles et les villes romaines permettent de stabiliser son empire. Les Huns deviennent une aristocratie militaire gouvernant une population gallo-romaine.
+
+
+  Après la mort d’Attila, ses fils tentent de transformer cette domination en monarchie durable. La future France pourrait naître d’une fusion entre Huns, Francs, Alains et Gallo-Romains.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

@@ -1,6 +1,23 @@
-numero: "1114"
-titre: "La Corse chasse l’État français"
-resume: "Après un carnage lors de l’arrestation d’Yvan Colonna, la Corse proclame une république provisoire et ouvre une guerre de sécession."
-date_divergence: "2003"
-source_idee: "ChatGPT"
-premisse_complete: "En 2003, l’arrestation d’Yvan Colonna tourne au carnage. Les différents mouvements nationalistes s’unissent, prennent le contrôle de plusieurs casernes et proclament une République corse provisoire. Paris impose un blocus, tandis que l’Italie, les États-Unis et l’Union européenne tentent de négocier : la première guerre de sécession française depuis l’Algérie commence au cœur de la Méditerranée."
+schema_version: 2
+numero: '1114'
+slug: la-corse-chasse-letat-francais
+titre: La Corse chasse l’État français
+resume: Après un carnage lors de l’arrestation d’Yvan Colonna, la Corse proclame une république provisoire et ouvre une guerre de sécession.
+date_divergence: '2003'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: 'En 2003, l’arrestation d’Yvan Colonna tourne au carnage. Les différents mouvements nationalistes s’unissent, prennent le contrôle de plusieurs casernes et proclament une République corse provisoire. Paris impose un blocus, tandis que l’Italie, les États-Unis et l’Union européenne tentent de négocier : la première guerre de sécession française depuis l’Algérie commence au cœur de la Méditerranée.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: La France des années 2000
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

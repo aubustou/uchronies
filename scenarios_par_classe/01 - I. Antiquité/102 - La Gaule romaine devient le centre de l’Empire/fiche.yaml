@@ -1,6 +1,29 @@
-numero: "102"
-titre: "La Gaule romaine devient le centre de l’Empire"
-resume: "L’Empire des Gaules de Postume survit au IIIe siècle et Trèves devient une capitale impériale durable, au détriment de Rome."
-date_divergence: "212"
-source_idee: "moi"
-premisse_complete: "Au IIIe siècle, l’Empire des Gaules fondé par Postume ne disparaît pas. Il résiste à Aurélien, stabilise le Rhin et se transforme en empire autonome regroupant la Gaule, la Bretagne romaine, la Germanie inférieure et une partie de l’Hispanie.\n\nTrèves devient une capitale impériale durable. Rome décline tandis que l’Empire gallo-romain conserve une armée puissante, une administration latine et un réseau urbain développé.\n\nLe christianisme occidental se structure autour de Trèves, Lyon et Tours plutôt qu’autour de Rome."
+schema_version: 2
+numero: '102'
+slug: la-gaule-romaine-devient-le-centre-de-lempire
+titre: La Gaule romaine devient le centre de l’Empire
+resume: L’Empire des Gaules de Postume survit au IIIe siècle et Trèves devient une capitale impériale durable, au détriment de Rome.
+date_divergence: '212'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Au IIIe siècle, l’Empire des Gaules fondé par Postume ne disparaît pas. Il résiste à Aurélien, stabilise le Rhin et se transforme en empire autonome regroupant la Gaule, la Bretagne romaine, la Germanie inférieure et une partie de l’Hispanie.
+
+
+  Trèves devient une capitale impériale durable. Rome décline tandis que l’Empire gallo-romain conserve une armée puissante, une administration latine et un réseau urbain développé.
+
+
+  Le christianisme occidental se structure autour de Trèves, Lyon et Tours plutôt qu’autour de Rome.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

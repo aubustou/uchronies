@@ -40,32 +40,53 @@ renumbering is needed, since it renames many directories.
 ## Fiches (`fiche.yaml`)
 
 Each scenario lives in `scenarios_par_classe/<classe>/<numéro> - <titre>/` and
-contains a `fiche.yaml`. The required fields are JSON-quoted YAML strings:
-`numero`, `titre`, `resume`, and `date_divergence`. The optional fields are
-`source_idee` (default: `moi`), `premisse_complete`, and `lieux_divergence`.
+contains a `fiche.yaml` in schema version 2. Required top-level fields are
+`schema_version`, `numero`, `slug`, `titre`, `resume`, `date_divergence`,
+`precision_date`, `source_idee`, `publication`, `classement`, and `relations`.
+The parser uses `yaml.safe_load`, so nested mappings and block prose are supported.
 
 ```yaml
+schema_version: 2
 numero: "615"
+slug: "une-divergence-plausible"
 titre: "Une divergence plausible"
-resume: "Une prémisse brève et précise."
+resume: >-
+  Une prémisse brève et précise.
 date_divergence: "2026"
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: XVI}
+relations: {variantes: [], scenarios_apparentes: [], collections: []}
 ```
 
 `date_divergence` accepts a year or an ISO date (`1789`, `1914-07-31`,
-`-0052`). Textual values are always written between double quotes, because the
-generator reads the YAML subset whose scalars are valid JSON.
+`-0052`). Set `precision_date` to `annee`, `mois`, or `jour` accordingly.
+For an inspiration, use `oeuvre` and, when known, the controlled `support`
+(`bande_dessinee`, `film`, `jeu_de_role`, `jeu_video`, `livre`, `magazine`,
+`serie_television`, or `chaine_youtube`). Use `auteur` for a named person.
 
-`lieux_divergence` is an optional JSON list. Each element must have exactly
+`lieux_divergence` is an optional YAML list. Each element must have exactly
 `nom`, `latitude`, and `longitude`; the coordinates are decimal numbers, with
 latitude between -90 and 90 and longitude between -180 and 180. Use one or a
 few representative places, without inventing excessive precision for a
 widespread event.
 
 ```yaml
-lieux_divergence: [{"nom": "Paris, France", "latitude": 48.8566, "longitude": 2.3522}, {"nom": "Versailles, France", "latitude": 48.8049, "longitude": 2.1204}]
+lieux_divergence:
+  - nom: "Paris, France"
+    latitude: 48.8566
+    longitude: 2.3522
+  - nom: "Versailles, France"
+    latitude: 48.8049
+    longitude: 2.1204
 ```
 
 The reference contract is [schemas/fiche.schema.json](schemas/fiche.schema.json).
+Collections live in `collections/*.yaml`; their members use editorial slugs and
+must be reflected by `relations.collections`. See [schemas/collection.schema.json](schemas/collection.schema.json).
+`relations.variantes` is directional: a variant points to its canonical scenario;
+`relations.scenarios_apparentes` is reciprocal and must be declared by both fiches.
 
 ## Content, Style, and Naming
 
@@ -75,8 +96,8 @@ scenario Markdown within the renderer's supported subset: headings (`#` to
 `###`), paragraphs, `-` or `*` lists, blockquotes, horizontal rules, emphasis,
 HTTP(S) Markdown links, and fenced code blocks.
 
-For Python, follow the existing four-space indentation, type hints, standard
-library-only approach, and French identifiers/messages.
+For Python, follow the existing four-space indentation, type hints, declared
+runtime dependencies, and French identifiers/messages.
 
 ## Testing Guidelines
 

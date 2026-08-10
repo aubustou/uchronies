@@ -1,6 +1,29 @@
-numero: "902"
-titre: "Le Parti communiste reste puissant"
-resume: "La désindustrialisation ralentit, le tournant de la rigueur n’a pas lieu et le PCF conserve ses bastions ouvriers, municipaux et syndicaux."
-date_divergence: "1981"
-source_idee: "moi"
-premisse_complete: "La désindustrialisation ralentit, le tournant de la rigueur n’a pas lieu et le Parti communiste réussit à ne pas apparaître comme un satellite vieillissant de Moscou.\n\nIl conserve ses bastions municipaux, syndicaux et ouvriers, puis obtient 20 à 25 % des voix pendant toute la décennie.\n\nLe système politique français devient tripolaire : droite libérale, socialistes européens et communistes souverainistes. Chaque gouvernement dépend d’accords fragiles. La Ve République commence à ressembler à la IVe, mais avec l’arme nucléaire et un président élu au suffrage universel."
+schema_version: 2
+numero: '902'
+slug: le-parti-communiste-reste-puissant
+titre: Le Parti communiste reste puissant
+resume: La désindustrialisation ralentit, le tournant de la rigueur n’a pas lieu et le PCF conserve ses bastions ouvriers, municipaux et syndicaux.
+date_divergence: '1981'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'La désindustrialisation ralentit, le tournant de la rigueur n’a pas lieu et le Parti communiste réussit à ne pas apparaître comme un satellite vieillissant de Moscou.
+
+
+  Il conserve ses bastions municipaux, syndicaux et ouvriers, puis obtient 20 à 25 % des voix pendant toute la décennie.
+
+
+  Le système politique français devient tripolaire : droite libérale, socialistes européens et communistes souverainistes. Chaque gouvernement dépend d’accords fragiles. La Ve République commence à ressembler à la IVe, mais avec l’arme nucléaire et un président élu au suffrage universel.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IX
+  periode: La France des années 1980
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

@@ -1,6 +1,29 @@
-numero: "1002"
-titre: "Bérégovoy reste au pouvoir après 1993"
-resume: "La droite gagne les élections sans obtenir une majorité suffisamment solide. Mitterrand maintient Pierre Bérégovoy à la tête d’un gouvernement minoritaire."
-date_divergence: "1993"
-source_idee: "moi"
-premisse_complete: "La droite remporte les législatives, mais avec une majorité insuffisante. Mitterrand refuse la cohabitation classique et maintient Pierre Bérégovoy à Matignon à la tête d’un gouvernement minoritaire.\n\nLe régime entre dans une paralysie complète. Chaque budget menace de provoquer une crise. La droite réclame la démission du président, tandis que l’Élysée tente de gouverner par référendums.\n\nLa Ve République découvre un défaut majeur : elle sait gérer l’alternance, mais beaucoup moins bien l’absence de majorité."
+schema_version: 2
+numero: '1002'
+slug: beregovoy-reste-au-pouvoir-apres-1993
+titre: Bérégovoy reste au pouvoir après 1993
+resume: La droite gagne les élections sans obtenir une majorité suffisamment solide. Mitterrand maintient Pierre Bérégovoy à la tête d’un gouvernement minoritaire.
+date_divergence: '1993'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'La droite remporte les législatives, mais avec une majorité insuffisante. Mitterrand refuse la cohabitation classique et maintient Pierre Bérégovoy à Matignon à la tête d’un gouvernement minoritaire.
+
+
+  Le régime entre dans une paralysie complète. Chaque budget menace de provoquer une crise. La droite réclame la démission du président, tandis que l’Élysée tente de gouverner par référendums.
+
+
+  La Ve République découvre un défaut majeur : elle sait gérer l’alternance, mais beaucoup moins bien l’absence de majorité.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: La France des années 1990
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

@@ -1,6 +1,29 @@
-numero: "208"
-titre: "La peste noire tue neuf Français sur dix"
-resume: "Une peste noire dévastatrice effondre la monarchie française et laisse place à des communes et principautés indépendantes."
-date_divergence: "1348"
-source_idee: "ChatGPT"
-premisse_complete: "En 1348, une mutation rend l’épidémie beaucoup plus meurtrière dans le royaume de France que dans le reste de l’Europe. Paris, Rouen, Toulouse et Lyon deviennent des villes presque mortes.\n\nLa monarchie s’effondre. Les survivants occupent les terres, brûlent les titres féodaux et refusent le retour des seigneurs. Des bandes de paysans armés fondent des communes indépendantes.\n\nLa France disparaît pendant un siècle, remplacée par des républiques rurales, des principautés militaires et des cités barricadées. Lorsque les rois tentent de revenir, ils découvrent un pays qui ne reconnaît plus la noblesse."
+schema_version: 2
+numero: '208'
+slug: la-peste-noire-tue-neuf-francais-sur-dix
+titre: La peste noire tue neuf Français sur dix
+resume: Une peste noire dévastatrice effondre la monarchie française et laisse place à des communes et principautés indépendantes.
+date_divergence: '1348'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: 'En 1348, une mutation rend l’épidémie beaucoup plus meurtrière dans le royaume de France que dans le reste de l’Europe. Paris, Rouen, Toulouse et Lyon deviennent des villes presque mortes.
+
+
+  La monarchie s’effondre. Les survivants occupent les terres, brûlent les titres féodaux et refusent le retour des seigneurs. Des bandes de paysans armés fondent des communes indépendantes.
+
+
+  La France disparaît pendant un siècle, remplacée par des républiques rurales, des principautés militaires et des cités barricadées. Lorsque les rois tentent de revenir, ils découvrent un pays qui ne reconnaît plus la noblesse.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

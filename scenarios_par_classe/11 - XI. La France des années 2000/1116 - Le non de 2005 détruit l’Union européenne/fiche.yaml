@@ -1,6 +1,23 @@
-numero: "1116"
-titre: "Le non de 2005 détruit l’Union européenne"
-resume: "Après le rejet du traité constitutionnel, Chirac suspend la participation française aux institutions européennes et déclenche une désintégration de l’Union."
-date_divergence: "2005-05-29"
-source_idee: "ChatGPT"
-premisse_complete: "Jacques Chirac refuse de considérer le référendum comme un simple rejet du traité constitutionnel. Il annonce que la France suspend sa participation aux institutions européennes jusqu’à la renégociation complète des traités. L’euro s’effondre, l’Allemagne forme une union monétaire du Nord et l’Europe se fragmente en blocs rivaux moins de quinze ans après la chute de l’URSS."
+schema_version: 2
+numero: '1116'
+slug: le-non-de-2005-detruit-lunion-europeenne
+titre: Le non de 2005 détruit l’Union européenne
+resume: Après le rejet du traité constitutionnel, Chirac suspend la participation française aux institutions européennes et déclenche une désintégration de l’Union.
+date_divergence: '2005-05-29'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: Jacques Chirac refuse de considérer le référendum comme un simple rejet du traité constitutionnel. Il annonce que la France suspend sa participation aux institutions européennes jusqu’à la renégociation complète des traités. L’euro s’effondre, l’Allemagne forme une union monétaire du Nord et l’Europe se fragmente en blocs rivaux moins de quinze ans après la chute de l’URSS.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: La France des années 2000
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

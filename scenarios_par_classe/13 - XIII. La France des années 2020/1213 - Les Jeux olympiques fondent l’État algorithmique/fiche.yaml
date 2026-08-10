@@ -1,6 +1,32 @@
-numero: "1213"
-titre: "Les Jeux olympiques fondent l’État algorithmique"
-resume: "Les dispositifs de vidéosurveillance, d’accréditation, de circulation contrôlée et de coordination policière mis en place pour Paris 2024 sont conservés."
-date_divergence: "2024"
-source_idee: "moi"
-premisse_complete: "Les dispositifs de vidéosurveillance, de circulation contrôlée, d’accréditation numérique et de coordination policière mis en place pour les Jeux de Paris sont conservés après 2024.\n\nLe système est progressivement utilisé pour gérer manifestations, transports, délinquance, pollution et foules touristiques.\n\nChaque citoyen possède une identité civique numérique associant titres de transport, démarches administratives, données sanitaires et autorisations d’accès à certaines zones.\n\nLa France ne devient pas une dictature classique. Elle devient une **bureaucratie prédictive** : l’administration ne punit pas seulement les comportements interdits, elle anticipe les perturbations et modifie préventivement les déplacements de la population."
+schema_version: 2
+numero: '1213'
+slug: les-jeux-olympiques-fondent-letat-algorithmique
+titre: Les Jeux olympiques fondent l’État algorithmique
+resume: Les dispositifs de vidéosurveillance, d’accréditation, de circulation contrôlée et de coordination policière mis en place pour Paris 2024 sont conservés.
+date_divergence: '2024'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Les dispositifs de vidéosurveillance, de circulation contrôlée, d’accréditation numérique et de coordination policière mis en place pour les Jeux de Paris sont conservés après 2024.
+
+
+  Le système est progressivement utilisé pour gérer manifestations, transports, délinquance, pollution et foules touristiques.
+
+
+  Chaque citoyen possède une identité civique numérique associant titres de transport, démarches administratives, données sanitaires et autorisations d’accès à certaines zones.
+
+
+  La France ne devient pas une dictature classique. Elle devient une **bureaucratie prédictive** : l’administration ne punit pas seulement les comportements interdits, elle anticipe les perturbations et modifie préventivement les déplacements de la population.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

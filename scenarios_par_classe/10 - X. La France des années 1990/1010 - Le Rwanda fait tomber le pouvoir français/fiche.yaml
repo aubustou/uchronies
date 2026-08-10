@@ -1,6 +1,32 @@
-numero: "1010"
-titre: "Le Rwanda fait tomber le pouvoir français"
-resume: "Des documents et témoignages révèlent publiquement l’étendue des relations entre Paris et le régime rwandais avant le génocide. Une commission parlementaire met en cause l’Élysée, l’état-major et plusieurs ministres."
-date_divergence: "1994"
-source_idee: "moi"
-premisse_complete: "Dès 1994 ou 1995, des documents et témoignages démontrent publiquement l’étendue des relations entre Paris et le régime rwandais avant le génocide.\n\nUne commission parlementaire particulièrement offensive met directement en cause l’Élysée, l’état-major et plusieurs ministres.\n\nLe scandale devient l’équivalent français du Watergate : démissions, procès, rupture entre pouvoir civil et armée, réforme complète de la politique africaine.\n\nLa France abandonne la logique du « pré carré » et place ses interventions africaines sous contrôle parlementaire. La Françafrique peut commencer à s’effondrer quinze ans plus tôt."
+schema_version: 2
+numero: '1010'
+slug: le-rwanda-fait-tomber-le-pouvoir-francais
+titre: Le Rwanda fait tomber le pouvoir français
+resume: Des documents et témoignages révèlent publiquement l’étendue des relations entre Paris et le régime rwandais avant le génocide. Une commission parlementaire met en cause l’Élysée, l’état-major et plusieurs ministres.
+date_divergence: '1994'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Dès 1994 ou 1995, des documents et témoignages démontrent publiquement l’étendue des relations entre Paris et le régime rwandais avant le génocide.
+
+
+  Une commission parlementaire particulièrement offensive met directement en cause l’Élysée, l’état-major et plusieurs ministres.
+
+
+  Le scandale devient l’équivalent français du Watergate : démissions, procès, rupture entre pouvoir civil et armée, réforme complète de la politique africaine.
+
+
+  La France abandonne la logique du « pré carré » et place ses interventions africaines sous contrôle parlementaire. La Françafrique peut commencer à s’effondrer quinze ans plus tôt.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: La France des années 1990
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

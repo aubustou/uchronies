@@ -1,6 +1,29 @@
-numero: "105"
-titre: "La révolte des Bagaudes renverse l’ordre romain"
-resume: "Les Bagaudes vainquent les armées impériales et fondent une fédération paysanne qui doit ensuite se militariser face aux royaumes germaniques."
-date_divergence: "286"
-source_idee: "moi"
-premisse_complete: "Au IIIe ou au Ve siècle, les Bagaudes — paysans révoltés, déserteurs, esclaves fugitifs et petits propriétaires ruinés — parviennent à vaincre plusieurs armées impériales.\n\nIls établissent dans le nord-ouest de la Gaule une fédération paysanne rejetant les grands domaines, l’impôt impérial et l’aristocratie urbaine. Cette république rurale attire les populations écrasées par les prélèvements romains.\n\nFace aux Francs et aux Wisigoths, les Bagaudes doivent cependant devenir à leur tour une puissance militaire centralisée, au risque de reproduire l’ordre qu’ils avaient détruit."
+schema_version: 2
+numero: '105'
+slug: la-revolte-des-bagaudes-renverse-lordre-romain
+titre: La révolte des Bagaudes renverse l’ordre romain
+resume: Les Bagaudes vainquent les armées impériales et fondent une fédération paysanne qui doit ensuite se militariser face aux royaumes germaniques.
+date_divergence: '286'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Au IIIe ou au Ve siècle, les Bagaudes — paysans révoltés, déserteurs, esclaves fugitifs et petits propriétaires ruinés — parviennent à vaincre plusieurs armées impériales.
+
+
+  Ils établissent dans le nord-ouest de la Gaule une fédération paysanne rejetant les grands domaines, l’impôt impérial et l’aristocratie urbaine. Cette république rurale attire les populations écrasées par les prélèvements romains.
+
+
+  Face aux Francs et aux Wisigoths, les Bagaudes doivent cependant devenir à leur tour une puissance militaire centralisée, au risque de reproduire l’ordre qu’ils avaient détruit.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

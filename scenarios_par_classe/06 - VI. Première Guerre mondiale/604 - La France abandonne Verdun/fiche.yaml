@@ -1,6 +1,26 @@
-numero: "604"
-titre: "La France abandonne Verdun"
-resume: "En 1916, Verdun est évacuée afin de préserver l’armée française, provoquant une crise politique qui menace l’effort de guerre."
-date_divergence: "1916-02-21"
-source_idee: "ChatGPT"
-premisse_complete: "En février 1916, Joffre refuse de sacrifier l’armée française pour conserver une place forte jugée militairement secondaire. Verdun est évacuée avant l’encerclement complet, et les Allemands s’en emparent presque sans combat.\n\nLa décision sauve des centaines de milliers de soldats, mais provoque une crise politique majeure. La droite dénonce une trahison, les anciens combattants parlent de honte nationale et le gouvernement doit déplacer la capitale à Bordeaux après une nouvelle offensive allemande. La France dispose encore de ses forces, mais elle risque de perdre la guerre intérieure avant la guerre militaire."
+schema_version: 2
+numero: '604'
+slug: la-france-abandonne-verdun
+titre: La France abandonne Verdun
+resume: En 1916, Verdun est évacuée afin de préserver l’armée française, provoquant une crise politique qui menace l’effort de guerre.
+date_divergence: '1916-02-21'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: 'En février 1916, Joffre refuse de sacrifier l’armée française pour conserver une place forte jugée militairement secondaire. Verdun est évacuée avant l’encerclement complet, et les Allemands s’en emparent presque sans combat.
+
+
+  La décision sauve des centaines de milliers de soldats, mais provoque une crise politique majeure. La droite dénonce une trahison, les anciens combattants parlent de honte nationale et le gouvernement doit déplacer la capitale à Bordeaux après une nouvelle offensive allemande. La France dispose encore de ses forces, mais elle risque de perdre la guerre intérieure avant la guerre militaire.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VI
+  periode: Première Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

@@ -1,6 +1,29 @@
-numero: "217"
-titre: "Menton déclenche la guerre des trois mers"
-resume: "Un gisement d’argent permet à Menton de bâtir une puissance maritime qui embrase la Méditerranée."
-date_divergence: "1450"
-source_idee: "ChatGPT"
-premisse_complete: "Au XVe siècle, les Grimaldi découvrent dans les Alpes un immense gisement d’argent. Monaco, Menton et Roquebrune financent une flotte de mercenaires et prennent le contrôle du littoral entre Nice et Gênes.\n\nLe petit État devient la banque des pirates, des papes et des rois. Il achète des ports en Corse, en Sardaigne et aux Baléares.\n\nLorsque la France, la Savoie et Gênes tentent de se partager ses territoires, Menton publie les dettes secrètes de toutes les dynasties européennes et provoque une crise financière générale. Une principauté de quelques kilomètres déclenche une guerre méditerranéenne de trente ans."
+schema_version: 2
+numero: '217'
+slug: menton-declenche-la-guerre-des-trois-mers
+titre: Menton déclenche la guerre des trois mers
+resume: Un gisement d’argent permet à Menton de bâtir une puissance maritime qui embrase la Méditerranée.
+date_divergence: '1450'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: 'Au XVe siècle, les Grimaldi découvrent dans les Alpes un immense gisement d’argent. Monaco, Menton et Roquebrune financent une flotte de mercenaires et prennent le contrôle du littoral entre Nice et Gênes.
+
+
+  Le petit État devient la banque des pirates, des papes et des rois. Il achète des ports en Corse, en Sardaigne et aux Baléares.
+
+
+  Lorsque la France, la Savoie et Gênes tentent de se partager ses territoires, Menton publie les dettes secrètes de toutes les dynasties européennes et provoque une crise financière générale. Une principauté de quelques kilomètres déclenche une guerre méditerranéenne de trente ans.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

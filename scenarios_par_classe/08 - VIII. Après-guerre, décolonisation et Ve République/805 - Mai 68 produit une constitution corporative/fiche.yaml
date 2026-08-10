@@ -1,6 +1,35 @@
-numero: "805"
-titre: "Mai 68 produit une constitution corporative"
-resume: "De Gaulle transforme son projet de participation et de régionalisation en réforme radicale. Le Sénat représente désormais régions, syndicats, universités et professions."
-date_divergence: "1968-05"
-source_idee: "moi"
-premisse_complete: "De Gaulle ne dissout pas simplement l’Assemblée. Il organise le référendum qu’il envisage sur la participation et la régionalisation, mais en allant beaucoup plus loin.\n\nLe Sénat devient une chambre représentant régions, syndicats, universités et professions. Les entreprises au-dessus d’une certaine taille doivent associer salariés et actionnaires à leur direction.\n\nLa France devient une **république gaulliste autogestionnaire** : président fort, planification économique, participation ouvrière et régions puissantes.\n\nNi vraiment libérale, ni socialiste, ni démocrate-chrétienne. Une sorte de socialisme national républicain sans parti unique.\n\n---"
+schema_version: 2
+numero: '805'
+slug: mai-68-produit-une-constitution-corporative
+titre: Mai 68 produit une constitution corporative
+resume: De Gaulle transforme son projet de participation et de régionalisation en réforme radicale. Le Sénat représente désormais régions, syndicats, universités et professions.
+date_divergence: 1968-05
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'De Gaulle ne dissout pas simplement l’Assemblée. Il organise le référendum qu’il envisage sur la participation et la régionalisation, mais en allant beaucoup plus loin.
+
+
+  Le Sénat devient une chambre représentant régions, syndicats, universités et professions. Les entreprises au-dessus d’une certaine taille doivent associer salariés et actionnaires à leur direction.
+
+
+  La France devient une **république gaulliste autogestionnaire** : président fort, planification économique, participation ouvrière et régions puissantes.
+
+
+  Ni vraiment libérale, ni socialiste, ni démocrate-chrétienne. Une sorte de socialisme national républicain sans parti unique.
+
+
+  ---'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

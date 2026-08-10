@@ -1,5 +1,22 @@
-numero: "712"
-titre: "L'appel des 29 renverse Laval"
-resume: "En juillet 1944, les ultras de la Collaboration obtiennent le remplacement de Pierre Laval par un gouvernement entièrement soumis à l'Allemagne et voué à la guerre civile."
-date_divergence: "1940-06"
-source_idee: "moi"
+schema_version: 2
+numero: '712'
+slug: l-appel-des-29-renverse-laval
+titre: L'appel des 29 renverse Laval
+resume: En juillet 1944, les ultras de la Collaboration obtiennent le remplacement de Pierre Laval par un gouvernement entièrement soumis à l'Allemagne et voué à la guerre civile.
+date_divergence: 1940-06
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

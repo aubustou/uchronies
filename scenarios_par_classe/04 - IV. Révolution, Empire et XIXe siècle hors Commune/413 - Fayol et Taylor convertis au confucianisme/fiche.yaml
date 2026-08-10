@@ -1,6 +1,24 @@
-numero: "413"
-titre: "Fayol et Taylor convertis au confucianisme"
-resume: "Avant de formaliser leurs méthodes d’administration des entreprises, Henri Fayol et Frederick Winslow Taylor découvrent le confucianisme : la discipline industrielle devient une morale des devoirs réciproques plutôt qu’un simple instrument de rendement."
-date_divergence: "1883"
-source_idee: "moi"
-premisse_complete: "Dans les années 1880, les traductions françaises et anglaises des classiques confucéens circulent plus largement parmi les ingénieurs et les administrateurs. Henri Fayol et Frederick Winslow Taylor y trouvent séparément une réponse à leur inquiétude commune : comment organiser la grande entreprise sans réduire les ouvriers à des rouages ? Tous deux se convertissent à cette doctrine avant de lancer leurs méthodes d’administration.\\n\\nTaylor conserve l’observation minutieuse des gestes et la recherche de l’efficacité, mais les soumet à une obligation morale : le contremaître doit instruire, protéger et récompenser équitablement ses équipes ; l’ouvrier doit en retour cultiver sa compétence et sa loyauté. Fayol reformule ses principes administratifs autour de l’exemplarité du dirigeant, de la piété filiale étendue à l’entreprise et de la médiation des conflits par des rites collectifs.\\n\\nLe taylorisme et le fayolisme deviennent ainsi les deux branches d’un management confucéen. Les entreprises industrielles valorisent les promotions internes, la formation continue, les conseils de conciliation et une hiérarchie tenue à des devoirs explicites envers ses subordonnés. Cette culture peut atténuer certains conflits sociaux, mais elle fournit aussi aux patrons un langage paternaliste très puissant pour exiger l’obéissance et décourager la lutte de classes."
+schema_version: 2
+numero: '413'
+slug: fayol-et-taylor-convertis-au-confucianisme
+titre: Fayol et Taylor convertis au confucianisme
+resume: 'Avant de formaliser leurs méthodes d’administration des entreprises, Henri Fayol et Frederick Winslow Taylor découvrent le confucianisme : la discipline industrielle devient une morale des devoirs réciproques plutôt qu’un simple instrument de rendement.'
+date_divergence: '1883'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Dans les années 1880, les traductions françaises et anglaises des classiques confucéens circulent plus largement parmi les ingénieurs et les administrateurs. Henri Fayol et Frederick Winslow Taylor y trouvent séparément une réponse à leur inquiétude commune : comment organiser la grande entreprise sans réduire les ouvriers à des rouages ? Tous deux se convertissent à cette doctrine avant de lancer leurs méthodes d’administration.\n\nTaylor conserve l’observation minutieuse des gestes et la recherche de l’efficacité, mais les soumet à une obligation morale : le contremaître doit instruire, protéger et récompenser équitablement ses équipes ; l’ouvrier doit en retour cultiver sa compétence et sa loyauté. Fayol reformule ses principes administratifs autour de l’exemplarité du dirigeant, de la piété filiale étendue à l’entreprise et de la médiation des conflits par des rites collectifs.\n\nLe taylorisme et le fayolisme deviennent ainsi les deux branches d’un management confucéen.
+  Les entreprises industrielles valorisent les promotions internes, la formation continue, les conseils de conciliation et une hiérarchie tenue à des devoirs explicites envers ses subordonnés. Cette culture peut atténuer certains conflits sociaux, mais elle fournit aussi aux patrons un langage paternaliste très puissant pour exiger l’obéissance et décourager la lutte de classes.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolution, Empire et XIXe siècle hors Commune
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

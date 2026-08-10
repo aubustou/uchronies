@@ -1,6 +1,26 @@
-numero: "607"
-titre: "La Russie gagne sa guerre, mais perd son empire"
-resume: "L’offensive Broussilov abat l’Autriche-Hongrie, mais une Russie victorieuse s’effondre sous le poids de ses conquêtes."
-date_divergence: "1916"
-source_idee: "ChatGPT"
-premisse_complete: "L’offensive Broussilov de 1916 provoque l’effondrement complet de l’Autriche-Hongrie. Vienne demande la paix, les nationalités de l’Empire se soulèvent et les armées russes entrent dans Budapest et Prague.\n\nCette victoire accélère pourtant la catastrophe russe : les soldats refusent de rentrer, les nationalistes polonais et ukrainiens exigent leur indépendance, et le tsar tente d’annexer une immense partie de l’Europe centrale. La révolution de 1917 éclate dans un empire victorieux, occupé par ses propres armées et incapable de décider où s’arrêtent ses frontières."
+schema_version: 2
+numero: '607'
+slug: la-russie-gagne-sa-guerre-mais-perd-son-empire
+titre: La Russie gagne sa guerre, mais perd son empire
+resume: L’offensive Broussilov abat l’Autriche-Hongrie, mais une Russie victorieuse s’effondre sous le poids de ses conquêtes.
+date_divergence: '1916'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: 'L’offensive Broussilov de 1916 provoque l’effondrement complet de l’Autriche-Hongrie. Vienne demande la paix, les nationalités de l’Empire se soulèvent et les armées russes entrent dans Budapest et Prague.
+
+
+  Cette victoire accélère pourtant la catastrophe russe : les soldats refusent de rentrer, les nationalistes polonais et ukrainiens exigent leur indépendance, et le tsar tente d’annexer une immense partie de l’Europe centrale. La révolution de 1917 éclate dans un empire victorieux, occupé par ses propres armées et incapable de décider où s’arrêtent ses frontières.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VI
+  periode: Première Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

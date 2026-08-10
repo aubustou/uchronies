@@ -1,6 +1,26 @@
-numero: "1017"
-titre: "La France de Michel Muller est plus belle que la vôtre"
-resume: "En 2005, Michel Muller abandonne son projet de faux documentaire pour se lancer en politique. Face à un Nicolas Sarkozy mal aimé et à une Ségolène Royal peu convaincante, l’humoriste remporte à la surprise générale l’élection présidentielle de 2007."
-date_divergence: "2005"
-lieux_divergence: [{"nom": "Paris, France", "latitude": 48.8566, "longitude": 2.3522}]
-source_idee: "moi"
+schema_version: 2
+numero: '1017'
+slug: la-france-de-michel-muller-est-plus-belle-que-la-votre
+titre: La France de Michel Muller est plus belle que la vôtre
+resume: En 2005, Michel Muller abandonne son projet de faux documentaire pour se lancer en politique. Face à un Nicolas Sarkozy mal aimé et à une Ségolène Royal peu convaincante, l’humoriste remporte à la surprise générale l’élection présidentielle de 2007.
+date_divergence: '2005'
+precision_date: annee
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: La France des années 1990
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

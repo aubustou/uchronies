@@ -1,7 +1,57 @@
-numero: "1420"
-titre: "Le Soldat inconnu commence à parler"
-resume: "Sous l’Arc de triomphe, la tombe transmet des messages attribués non à un homme précis, mais à l’ensemble des morts de guerre français."
-date_divergence: "1918"
-lieux_divergence: [{"nom": "Arc de triomphe, Paris, France", "latitude": 48.8738, "longitude": 2.2950}]
-source_idee: "moi"
-premisse_complete: "Sous l’Arc de triomphe, la tombe transmet des messages attribués non pas à un soldat précis, mais à l’ensemble des morts de guerre français.\n\nCette voix collective intervient dans la politique nationale : elle condamne certaines guerres, en exige d’autres, critique les gouvernements et réclame des sacrifices.\n\nAucun dirigeant ne peut l’ignorer sans être accusé de trahir les morts.\n\nLa République devient progressivement une démocratie où les morts disposent d’un veto moral.\n\n---\n\nLa plus proche de ton univers général serait probablement celle-ci :\n\n> **La France n’est pas seulement un pays, mais une entité consciente qui choisit périodiquement un individu pour agir à travers lui.**\n\nJeanne d’Arc, Richelieu, Robespierre, Napoléon, Hugo, Clemenceau, de Gaulle et Jean Moulin ne seraient pas des accidents séparés. Ils seraient les incarnations successives — parfois incompatibles — d’une même volonté nationale, qui ne sait pas elle-même si elle veut être un royaume, une république, un empire, une Église ou une idée universelle.\n\n---\n\n# III. Uchronies matérialistes, institutionnelles et technologiques\n\nOui. On peut rester **complètement matérialiste**, mais partir d’innovations, de décisions ou d’accidents institutionnels qui produisent des mondes très étranges."
+schema_version: 2
+numero: '1420'
+slug: le-soldat-inconnu-commence-a-parler
+titre: Le Soldat inconnu commence à parler
+resume: Sous l’Arc de triomphe, la tombe transmet des messages attribués non à un homme précis, mais à l’ensemble des morts de guerre français.
+date_divergence: '1918'
+precision_date: annee
+lieux_divergence:
+- nom: Arc de triomphe, Paris, France
+  latitude: 48.8738
+  longitude: 2.295
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Sous l’Arc de triomphe, la tombe transmet des messages attribués non pas à un soldat précis, mais à l’ensemble des morts de guerre français.
+
+
+  Cette voix collective intervient dans la politique nationale : elle condamne certaines guerres, en exige d’autres, critique les gouvernements et réclame des sacrifices.
+
+
+  Aucun dirigeant ne peut l’ignorer sans être accusé de trahir les morts.
+
+
+  La République devient progressivement une démocratie où les morts disposent d’un veto moral.
+
+
+  ---
+
+
+  La plus proche de ton univers général serait probablement celle-ci :
+
+
+  > **La France n’est pas seulement un pays, mais une entité consciente qui choisit périodiquement un individu pour agir à travers lui.**
+
+
+  Jeanne d’Arc, Richelieu, Robespierre, Napoléon, Hugo, Clemenceau, de Gaulle et Jean Moulin ne seraient pas des accidents séparés. Ils seraient les incarnations successives — parfois incompatibles — d’une même volonté nationale, qui ne sait pas elle-même si elle veut être un royaume, une république, un empire, une Église ou une idée universelle.
+
+
+  ---
+
+
+  # III. Uchronies matérialistes, institutionnelles et technologiques
+
+
+  Oui. On peut rester **complètement matérialiste**, mais partir d’innovations, de décisions ou d’accidents institutionnels qui produisent des mondes très étranges.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

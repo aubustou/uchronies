@@ -1,6 +1,28 @@
-numero: "1402"
-titre: "Les Hermétiques fondent un équivalent du CNRS"
-resume: "Les savants hermétiques de la Renaissance cessent d’être des individus isolés et fondent une institution permanente de recherche. Certains souverains les tolèrent puis les financent, non par amour de la connaissance, mais parce qu’ils veulent exploiter leur avance scientifique, leurs réseaux et leurs éventuels pouvoirs."
-date_divergence: "1515"
-source_idee: "moi"
-premisse_complete: "Une communauté de savants occultistes transforme l’hermétisme en institution de recherche permanente. Les princes ne les tolèrent pas par amour de la connaissance, mais parce qu’ils veulent exploiter leur avance scientifique, leurs réseaux et leurs éventuels pouvoirs."
+schema_version: 2
+numero: '1402'
+slug: les-hermetiques-fondent-un-equivalent-du-cnrs
+titre: Les Hermétiques fondent un équivalent du CNRS
+resume: Les savants hermétiques de la Renaissance cessent d’être des individus isolés et fondent une institution permanente de recherche. Certains souverains les tolèrent puis les financent, non par amour de la connaissance, mais parce qu’ils veulent exploiter leur avance scientifique, leurs réseaux et leurs éventuels pouvoirs.
+date_divergence: '1515'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Une communauté de savants occultistes transforme l’hermétisme en institution de recherche permanente. Les princes ne les tolèrent pas par amour de la connaissance, mais parce qu’ils veulent exploiter leur avance scientifique, leurs réseaux et leurs éventuels pouvoirs.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+editorial:
+  motifs:
+  - savoir-marginal
+  - gardien-de-continuite
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections:
+  - gardiens-de-continuite

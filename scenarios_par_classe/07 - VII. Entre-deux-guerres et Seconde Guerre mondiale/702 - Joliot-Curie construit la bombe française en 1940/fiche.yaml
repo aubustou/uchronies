@@ -1,7 +1,27 @@
-numero: "702"
-titre: "Joliot-Curie construit la bombe française en 1940"
-resume: "Une pile nucléaire complète est construite rue d’Ulm dès 1938. En janvier 1940, Gerboise bleue explose à Reggane avec une puissance d’environ 21 kilotonnes."
-date_divergence: "1940"
-lieux_divergence: [{"nom": "Rue d’Ulm, Paris, France", "latitude": 48.8418, "longitude": 2.3445}]
-source_idee: "moi"
-premisse_complete: "Joliot-Curie construit une pile nucléaire rue d’Ulm dès 1938, puis **Gerboise bleue explose à Reggane avec vingt ans d’avance**. Toute la campagne de France devient alors une négociation particulièrement tendue entre Mandel, Hitler et quelques physiciens insomniaques."
+schema_version: 2
+numero: '702'
+slug: joliot-curie-construit-la-bombe-francaise-en-1940
+titre: Joliot-Curie construit la bombe française en 1940
+resume: Une pile nucléaire complète est construite rue d’Ulm dès 1938. En janvier 1940, Gerboise bleue explose à Reggane avec une puissance d’environ 21 kilotonnes.
+date_divergence: '1940'
+precision_date: annee
+lieux_divergence:
+- nom: Rue d’Ulm, Paris, France
+  latitude: 48.8418
+  longitude: 2.3445
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Joliot-Curie construit une pile nucléaire rue d’Ulm dès 1938, puis **Gerboise bleue explose à Reggane avec vingt ans d’avance**. Toute la campagne de France devient alors une négociation particulièrement tendue entre Mandel, Hitler et quelques physiciens insomniaques.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

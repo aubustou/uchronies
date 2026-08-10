@@ -1,7 +1,36 @@
-numero: "111"
-titre: "Jésus prêche la liberté des échanges"
-resume: "Jésus formule, dans la Judée romaine, une doctrine de responsabilité individuelle, de propriété protégée et d'échanges libres : le salut passe par l'autonomie de chacun."
-date_divergence: "0030"
-lieux_divergence: [{"nom": "Capharnaüm, Palestine", "latitude": 32.8800, "longitude": 35.5730}]
-source_idee: "moi"
-premisse_complete: "Vers l'an 30, Jésus développe une pensée de la liberté individuelle et des échanges, transposée des idées d'Adam Smith dans les réalités de la Judée romaine. Il ne parle ni de manufactures modernes, ni de marché national, ni d'économie industrielle. Il parle de l'artisan qui maîtrise son outil, du pêcheur qui vend sa prise, du paysan qui améliore son champ, du marchand qui relie les villages et du voisin qui peut choisir son travail sans être écrasé par les privilèges d'un puissant.\n\nSelon lui, Dieu a donné à chacun une capacité de créer, d'échanger et de répondre de ses choix. La propriété légitimement acquise protège l'indépendance du foyer ; le contrat honnête vaut mieux que l'arbitraire d'un seigneur ou d'un collecteur. Les paraboles deviennent des réflexions sur la confiance, la spécialisation des métiers, le juste prix né de la rencontre des besoins et la circulation des biens. Jésus condamne moins la richesse en elle-même que le monopole, la fraude, l'impôt prédateur et le pouvoir qui ferme les routes ou réserve un métier à ses favoris.\n\nLa charité demeure un devoir religieux, mais elle ne doit pas abolir l'autonomie de celui qui reçoit. L'aumône sans possibilité de travailler entretient une dépendance ; la communauté chrétienne doit plutôt garantir l'accès au crédit, à l'apprentissage, aux marchés et à une justice impartiale. Dans ce christianisme, le bon riche est celui qui investit, paie ses ouvriers, prend des risques et ouvre des occasions aux autres, tandis que le mauvais riche vit de rentes, de privilèges ou de coercition.\n\nAprès sa mort, ses disciples créent des fraternités de marchands, d'artisans et de paysans libres. Elles défendent les contrats, l'accueil des étrangers, la limitation des taxes de passage et la protection des petits patrimoines. Rome peut y voir une force de prospérité et d'ordre, mais les aristocraties locales y voient une menace contre leurs monopoles. Les siècles suivants devront répondre à une question tout aussi dangereuse : comment célébrer l'initiative individuelle sans abandonner ceux qui n'ont ni terre, ni outil, ni réseau pour entrer dans l'échange ?"
+schema_version: 2
+numero: '111'
+slug: jesus-preche-la-liberte-des-echanges
+titre: Jésus prêche la liberté des échanges
+resume: 'Jésus formule, dans la Judée romaine, une doctrine de responsabilité individuelle, de propriété protégée et d''échanges libres : le salut passe par l''autonomie de chacun.'
+date_divergence: '0030'
+precision_date: annee
+lieux_divergence:
+- nom: Capharnaüm, Palestine
+  latitude: 32.88
+  longitude: 35.573
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Vers l''an 30, Jésus développe une pensée de la liberté individuelle et des échanges, transposée des idées d''Adam Smith dans les réalités de la Judée romaine. Il ne parle ni de manufactures modernes, ni de marché national, ni d''économie industrielle. Il parle de l''artisan qui maîtrise son outil, du pêcheur qui vend sa prise, du paysan qui améliore son champ, du marchand qui relie les villages et du voisin qui peut choisir son travail sans être écrasé par les privilèges d''un puissant.
+
+
+  Selon lui, Dieu a donné à chacun une capacité de créer, d''échanger et de répondre de ses choix. La propriété légitimement acquise protège l''indépendance du foyer ; le contrat honnête vaut mieux que l''arbitraire d''un seigneur ou d''un collecteur. Les paraboles deviennent des réflexions sur la confiance, la spécialisation des métiers, le juste prix né de la rencontre des besoins et la circulation des biens. Jésus condamne moins la richesse en elle-même que le monopole, la fraude, l''impôt prédateur et le pouvoir qui ferme les routes ou réserve un métier à ses favoris.
+
+
+  La charité demeure un devoir religieux, mais elle ne doit pas abolir l''autonomie de celui qui reçoit. L''aumône sans possibilité de travailler entretient une dépendance ; la communauté chrétienne doit plutôt garantir l''accès au crédit, à l''apprentissage, aux marchés et à une justice impartiale. Dans ce christianisme, le bon riche est celui qui investit, paie ses ouvriers, prend des risques et ouvre des occasions aux autres, tandis que le mauvais riche vit de rentes, de privilèges ou de coercition.
+
+
+  Après sa mort, ses disciples créent des fraternités de marchands, d''artisans et de paysans libres. Elles défendent les contrats, l''accueil des étrangers, la limitation des taxes de passage et la protection des petits patrimoines. Rome peut y voir une force de prospérité et d''ordre, mais les aristocraties locales y voient une menace contre leurs monopoles. Les siècles suivants devront répondre à une question tout aussi dangereuse : comment célébrer l''initiative individuelle sans abandonner ceux qui n''ont ni terre, ni outil, ni réseau pour entrer dans l''échange ?'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

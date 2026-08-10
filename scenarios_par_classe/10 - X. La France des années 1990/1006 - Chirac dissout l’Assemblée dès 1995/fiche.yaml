@@ -1,6 +1,29 @@
-numero: "1006"
-titre: "Chirac dissout l’Assemblée dès 1995"
-resume: "Le président cherche une majorité entièrement fidèle, mais la division entre chiraquiens et balladuriens fait perdre la droite."
-date_divergence: "1995"
-source_idee: "moi"
-premisse_complete: "Il estime qu’il doit disposer immédiatement d’une majorité entièrement fidèle. La campagne législative prolonge sa victoire présidentielle, mais les balladuriens refusent de se retirer.\n\nLa droite se fracture et la gauche obtient une majorité relative. La première cohabitation du septennat commence quelques semaines après l’élection présidentielle.\n\nChirac passe presque toute sa présidence à gouverner avec un Premier ministre socialiste. La fonction présidentielle perd rapidement son autorité, ouvrant la voie à une réforme constitutionnelle bien plus profonde que le simple quinquennat."
+schema_version: 2
+numero: '1006'
+slug: chirac-dissout-lassemblee-des-1995
+titre: Chirac dissout l’Assemblée dès 1995
+resume: Le président cherche une majorité entièrement fidèle, mais la division entre chiraquiens et balladuriens fait perdre la droite.
+date_divergence: '1995'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Il estime qu’il doit disposer immédiatement d’une majorité entièrement fidèle. La campagne législative prolonge sa victoire présidentielle, mais les balladuriens refusent de se retirer.
+
+
+  La droite se fracture et la gauche obtient une majorité relative. La première cohabitation du septennat commence quelques semaines après l’élection présidentielle.
+
+
+  Chirac passe presque toute sa présidence à gouverner avec un Premier ministre socialiste. La fonction présidentielle perd rapidement son autorité, ouvrant la voie à une réforme constitutionnelle bien plus profonde que le simple quinquennat.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: La France des années 1990
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

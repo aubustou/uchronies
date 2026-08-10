@@ -1,6 +1,29 @@
-numero: "903"
-titre: "Georges Marchais rompt avec Moscou"
-resume: "Le PCF condamne clairement l’invasion soviétique de l’Afghanistan et devient un parti communiste national, démocratique et républicain."
-date_divergence: "1981"
-source_idee: "moi"
-premisse_complete: "Le Parti communiste français condamne clairement l’invasion soviétique de l’Afghanistan et se transforme en parti communiste national, démocratique et républicain.\n\nIl se rapproche du Parti communiste italien, absorbe une partie de l’extrême gauche et devient une véritable gauche populaire concurrente du Parti socialiste.\n\nÀ la chute de l’URSS, il n’est pas discrédité. Dans les années 1990, la France possède encore un grand parti marxiste, mais patriotique, laïque et hostile au libre-échange."
+schema_version: 2
+numero: '903'
+slug: georges-marchais-rompt-avec-moscou
+titre: Georges Marchais rompt avec Moscou
+resume: Le PCF condamne clairement l’invasion soviétique de l’Afghanistan et devient un parti communiste national, démocratique et républicain.
+date_divergence: '1981'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le Parti communiste français condamne clairement l’invasion soviétique de l’Afghanistan et se transforme en parti communiste national, démocratique et républicain.
+
+
+  Il se rapproche du Parti communiste italien, absorbe une partie de l’extrême gauche et devient une véritable gauche populaire concurrente du Parti socialiste.
+
+
+  À la chute de l’URSS, il n’est pas discrédité. Dans les années 1990, la France possède encore un grand parti marxiste, mais patriotique, laïque et hostile au libre-échange.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IX
+  periode: La France des années 1980
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

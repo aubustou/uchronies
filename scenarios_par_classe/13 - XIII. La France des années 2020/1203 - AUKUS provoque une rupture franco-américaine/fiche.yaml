@@ -1,6 +1,29 @@
-numero: "1203"
-titre: "AUKUS provoque une rupture franco-américaine"
-resume: "Après la perte du contrat australien, Paris rappelle durablement ses ambassadeurs, quitte de nouveau le commandement intégré de l’OTAN et bloque plusieurs initiatives américaines."
-date_divergence: "2021-09"
-source_idee: "moi"
-premisse_complete: "Après la perte du contrat australien, Paris rappelle durablement ses ambassadeurs, quitte de nouveau le commandement intégré de l’OTAN et bloque plusieurs opérations américaines en Europe.\n\nLa France forme un **pacte indo-pacifique autonome** avec l’Inde, l’Indonésie et plusieurs États insulaires. Elle militarise davantage la Nouvelle-Calédonie, la Polynésie et La Réunion.\n\nLa rupture pousse aussi Paris à vendre sous-marins, avions et réacteurs à des pays que Washington juge peu fiables. La France devient l’armurier des puissances qui veulent échapper simultanément aux États-Unis, à la Chine et à la Russie."
+schema_version: 2
+numero: '1203'
+slug: aukus-provoque-une-rupture-franco-americaine
+titre: AUKUS provoque une rupture franco-américaine
+resume: Après la perte du contrat australien, Paris rappelle durablement ses ambassadeurs, quitte de nouveau le commandement intégré de l’OTAN et bloque plusieurs initiatives américaines.
+date_divergence: 2021-09
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Après la perte du contrat australien, Paris rappelle durablement ses ambassadeurs, quitte de nouveau le commandement intégré de l’OTAN et bloque plusieurs opérations américaines en Europe.
+
+
+  La France forme un **pacte indo-pacifique autonome** avec l’Inde, l’Indonésie et plusieurs États insulaires. Elle militarise davantage la Nouvelle-Calédonie, la Polynésie et La Réunion.
+
+
+  La rupture pousse aussi Paris à vendre sous-marins, avions et réacteurs à des pays que Washington juge peu fiables. La France devient l’armurier des puissances qui veulent échapper simultanément aux États-Unis, à la Chine et à la Russie.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

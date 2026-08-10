@@ -1,5 +1,22 @@
-numero: "710"
-titre: "Le Gouvernement général de France"
-resume: "En 1940, la France poursuit la guerre depuis Alger ; Hitler abolit la République en métropole et y impose un Gouvernement général dirigé par un Gauleiter."
-date_divergence: "1940-06"
-source_idee: "moi"
+schema_version: 2
+numero: '710'
+slug: le-gouvernement-general-de-france
+titre: Le Gouvernement général de France
+resume: En 1940, la France poursuit la guerre depuis Alger ; Hitler abolit la République en métropole et y impose un Gouvernement général dirigé par un Gauleiter.
+date_divergence: 1940-06
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

@@ -1,7 +1,36 @@
-numero: "600"
-titre: "Jaurès survit mais ne parvient pas à empêcher la guerre"
-resume: "Jaurès échappe à l’assassinat et devient le chef de l’opposition pendant l’Union sacrée. Il soutient la défense nationale tout en exigeant une paix négociée et un contrôle parlementaire de l’état-major."
-date_divergence: "1914-07-31"
-lieux_divergence: [{"nom": "Café du Croissant, Paris, France", "latitude": 48.8717, "longitude": 2.3435}]
-source_idee: "moi"
-premisse_complete: "Il devient le chef de l’opposition pendant l’Union sacrée. Il soutient la défense nationale tout en exigeant une paix négociée et un contrôle parlementaire de l’état-major.\n\nLa gauche française ne se fracture pas de la même façon. Le Parti communiste peut ne jamais naître sous sa forme historique, car les socialistes pacifistes disposent déjà d’un chef prestigieux.\n\nAprès la guerre, Jaurès peut gouverner une France victorieuse mais ruinée. Son grand projet serait sans doute une **sécurité collective européenne** combinée à la réconciliation franco-allemande.\n\nIl risque alors d’être considéré comme traître par les nationalistes français et comme impérialiste par les révolutionnaires allemands."
+schema_version: 2
+numero: '600'
+slug: jaures-survit-mais-ne-parvient-pas-a-empecher-la-guerre
+titre: Jaurès survit mais ne parvient pas à empêcher la guerre
+resume: Jaurès échappe à l’assassinat et devient le chef de l’opposition pendant l’Union sacrée. Il soutient la défense nationale tout en exigeant une paix négociée et un contrôle parlementaire de l’état-major.
+date_divergence: '1914-07-31'
+precision_date: jour
+lieux_divergence:
+- nom: Café du Croissant, Paris, France
+  latitude: 48.8717
+  longitude: 2.3435
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Il devient le chef de l’opposition pendant l’Union sacrée. Il soutient la défense nationale tout en exigeant une paix négociée et un contrôle parlementaire de l’état-major.
+
+
+  La gauche française ne se fracture pas de la même façon. Le Parti communiste peut ne jamais naître sous sa forme historique, car les socialistes pacifistes disposent déjà d’un chef prestigieux.
+
+
+  Après la guerre, Jaurès peut gouverner une France victorieuse mais ruinée. Son grand projet serait sans doute une **sécurité collective européenne** combinée à la réconciliation franco-allemande.
+
+
+  Il risque alors d’être considéré comme traître par les nationalistes français et comme impérialiste par les révolutionnaires allemands.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VI
+  periode: Première Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

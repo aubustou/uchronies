@@ -1,6 +1,26 @@
-numero: "813"
-titre: "La République prétorienne"
-resume: "En 1958, Michel Debré crée au sein de la Gendarmerie un corps chargé d’assurer la continuité de l’État en cas de crise. Protégé par un statut hybride et maître des palais, des communications et des dossiers, il devient peu à peu l’arbitre occulte de la Ve République."
-date_divergence: "1958"
-lieux_divergence: [{"nom": "Chancellerie, place Vendôme, Paris, France", "latitude": 48.8675, "longitude": 2.3297}]
-source_idee: "moi"
+schema_version: 2
+numero: '813'
+slug: la-republique-pretorienne
+titre: La République prétorienne
+resume: En 1958, Michel Debré crée au sein de la Gendarmerie un corps chargé d’assurer la continuité de l’État en cas de crise. Protégé par un statut hybride et maître des palais, des communications et des dossiers, il devient peu à peu l’arbitre occulte de la Ve République.
+date_divergence: '1958'
+precision_date: annee
+lieux_divergence:
+- nom: Chancellerie, place Vendôme, Paris, France
+  latitude: 48.8675
+  longitude: 2.3297
+source_idee:
+  type: originale
+  auteur: moi
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

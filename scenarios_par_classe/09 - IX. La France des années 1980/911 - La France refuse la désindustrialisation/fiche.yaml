@@ -1,6 +1,29 @@
-numero: "911"
-titre: "La France refuse la désindustrialisation"
-resume: "Les aciéries, mines, chantiers navals et usines automobiles sont maintenus par des sociétés publiques régionales. Les salariés participent à la gestion et l’État finance la robotisation."
-date_divergence: "1981"
-source_idee: "moi"
-premisse_complete: "Après les grandes grèves de l’automobile et de la sidérurgie, le gouvernement choisit de maintenir les bassins industriels à tout prix.\n\nLes aciéries, chantiers navals, mines et usines automobiles sont réorganisés en sociétés publiques régionales. Les salariés participent à la gestion, tandis que l’État dirige les investissements vers la robotisation et les nouvelles technologies.\n\nLe coût budgétaire est énorme, mais les régions du Nord et de l’Est évitent une partie de leur effondrement social. La France de 2000 possède encore une classe ouvrière puissante et un territoire moins polarisé entre métropoles et périphéries."
+schema_version: 2
+numero: '911'
+slug: la-france-refuse-la-desindustrialisation
+titre: La France refuse la désindustrialisation
+resume: Les aciéries, mines, chantiers navals et usines automobiles sont maintenus par des sociétés publiques régionales. Les salariés participent à la gestion et l’État finance la robotisation.
+date_divergence: '1981'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Après les grandes grèves de l’automobile et de la sidérurgie, le gouvernement choisit de maintenir les bassins industriels à tout prix.
+
+
+  Les aciéries, chantiers navals, mines et usines automobiles sont réorganisés en sociétés publiques régionales. Les salariés participent à la gestion, tandis que l’État dirige les investissements vers la robotisation et les nouvelles technologies.
+
+
+  Le coût budgétaire est énorme, mais les régions du Nord et de l’Est évitent une partie de leur effondrement social. La France de 2000 possède encore une classe ouvrière puissante et un territoire moins polarisé entre métropoles et périphéries.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IX
+  periode: La France des années 1980
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

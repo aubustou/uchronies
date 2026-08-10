@@ -1,6 +1,29 @@
-numero: "818"
-titre: "Chirac et Le Pen concluent un accord en 1988"
-resume: "Entre les deux tours de la présidentielle de 1988, Jacques Chirac et Jean-Marie Le Pen concluent un accord. La droite parlementaire reconnaît le Front national comme partenaire et ouvre une autre histoire politique française."
-date_divergence: "1988-04"
-source_idee: "moi"
-premisse_complete: "À la fin d’avril 1988, Jacques Chirac joue sa dernière carte. Distancé par François Mitterrand au premier tour de l’élection présidentielle, le Premier ministre sait que les voix de Jean-Marie Le Pen peuvent décider de son sort. Dans le secret d’un appartement parisien, les deux hommes se rencontrent. L’un veut les électeurs sans leur chef ; l’autre exige d’être enfin reconnu comme un partenaire.\n\nDans notre histoire, en quelques minutes, se noue le malentendu qui rendra la droite française respectable pendant près de quarante ans. Ici, Chirac et Le Pen trouvent un terrain d’entente.\n\nLe candidat RPR reprend une partie des thèmes du Front national et promet des accords électoraux. En échange, Jean-Marie Le Pen appelle explicitement ses électeurs à voter Chirac. Même en cas de défaite face à Mitterrand, cette entente fait du Front national un allié durable de la droite parlementaire et transforme les recompositions politiques des décennies suivantes."
+schema_version: 2
+numero: '818'
+slug: chirac-et-le-pen-concluent-un-accord-en-1988
+titre: Chirac et Le Pen concluent un accord en 1988
+resume: Entre les deux tours de la présidentielle de 1988, Jacques Chirac et Jean-Marie Le Pen concluent un accord. La droite parlementaire reconnaît le Front national comme partenaire et ouvre une autre histoire politique française.
+date_divergence: 1988-04
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'À la fin d’avril 1988, Jacques Chirac joue sa dernière carte. Distancé par François Mitterrand au premier tour de l’élection présidentielle, le Premier ministre sait que les voix de Jean-Marie Le Pen peuvent décider de son sort. Dans le secret d’un appartement parisien, les deux hommes se rencontrent. L’un veut les électeurs sans leur chef ; l’autre exige d’être enfin reconnu comme un partenaire.
+
+
+  Dans notre histoire, en quelques minutes, se noue le malentendu qui rendra la droite française respectable pendant près de quarante ans. Ici, Chirac et Le Pen trouvent un terrain d’entente.
+
+
+  Le candidat RPR reprend une partie des thèmes du Front national et promet des accords électoraux. En échange, Jean-Marie Le Pen appelle explicitement ses électeurs à voter Chirac. Même en cas de défaite face à Mitterrand, cette entente fait du Front national un allié durable de la droite parlementaire et transforme les recompositions politiques des décennies suivantes.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

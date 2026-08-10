@@ -1,6 +1,26 @@
-numero: "1219"
-titre: "La crise de 2027 crée un nouveau de Gaulle"
-resume: "En 2027, une crise politique, sociale et stratégique réunit des conditions comparables à celles de 1958 et fabrique une nouvelle forme de général de Gaulle."
-date_divergence: "2027"
-source_idee: "moi"
-premisse_complete: "En 2027, la France cumule une crise de régime, une Assemblée sans majorité durable, une colère sociale diffuse, un sentiment d’impuissance face aux puissances étrangères et une inquiétude sécuritaire qui divise jusqu’aux institutions. Les conditions politiques qui avaient rendu possible le retour du général de Gaulle en 1958 semblent, sous des formes nouvelles, de nouveau réunies.\n\nIl ne s’agit pas de ressusciter le personnage ni de découvrir un homme providentiel déjà formé. La crise crée elle-même une forme de Général : les partis, l’armée, l’administration, les médias et l’opinion cherchent une figure de recours placée au-dessus d’eux, puis lui donnent les moyens de restaurer l’autorité de l’État par une réforme constitutionnelle profonde. Reste à savoir si cette fabrication collective peut résoudre la crise sans reproduire les ambiguïtés du césarisme républicain."
+schema_version: 2
+numero: '1219'
+slug: la-crise-de-2027-cree-un-nouveau-de-gaulle
+titre: La crise de 2027 crée un nouveau de Gaulle
+resume: En 2027, une crise politique, sociale et stratégique réunit des conditions comparables à celles de 1958 et fabrique une nouvelle forme de général de Gaulle.
+date_divergence: '2027'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 2027, la France cumule une crise de régime, une Assemblée sans majorité durable, une colère sociale diffuse, un sentiment d’impuissance face aux puissances étrangères et une inquiétude sécuritaire qui divise jusqu’aux institutions. Les conditions politiques qui avaient rendu possible le retour du général de Gaulle en 1958 semblent, sous des formes nouvelles, de nouveau réunies.
+
+
+  Il ne s’agit pas de ressusciter le personnage ni de découvrir un homme providentiel déjà formé. La crise crée elle-même une forme de Général : les partis, l’armée, l’administration, les médias et l’opinion cherchent une figure de recours placée au-dessus d’eux, puis lui donnent les moyens de restaurer l’autorité de l’État par une réforme constitutionnelle profonde. Reste à savoir si cette fabrication collective peut résoudre la crise sans reproduire les ambiguïtés du césarisme républicain.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

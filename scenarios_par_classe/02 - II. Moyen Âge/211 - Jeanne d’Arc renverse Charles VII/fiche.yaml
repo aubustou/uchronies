@@ -1,6 +1,29 @@
-numero: "211"
-titre: "Jeanne d’Arc renverse Charles VII"
-resume: "Après avoir libéré Paris, Jeanne d’Arc dépose les Valois et fonde une théocratie militaire révolutionnaire."
-date_divergence: "1430"
-source_idee: "ChatGPT"
-premisse_complete: "Jeanne n’est pas capturée à Compiègne. Après la libération de Paris, elle accuse Charles VII de trahison, de corruption et de lâcheté.\n\nLes soldats, les villes et une partie du clergé la suivent. Charles fuit vers le sud. Jeanne convoque à Reims une assemblée des états du royaume, qui dépose les Valois.\n\nElle refuse la couronne, mais fonde une « Sainte République du Royaume de France », dirigée par un conseil de capitaines, de prêtres et de représentants des villes. La France devient une théocratie militaire révolutionnaire, persuadée d’avoir reçu pour mission de purifier toute la chrétienté."
+schema_version: 2
+numero: '211'
+slug: jeanne-darc-renverse-charles-vii
+titre: Jeanne d’Arc renverse Charles VII
+resume: Après avoir libéré Paris, Jeanne d’Arc dépose les Valois et fonde une théocratie militaire révolutionnaire.
+date_divergence: '1430'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: 'Jeanne n’est pas capturée à Compiègne. Après la libération de Paris, elle accuse Charles VII de trahison, de corruption et de lâcheté.
+
+
+  Les soldats, les villes et une partie du clergé la suivent. Charles fuit vers le sud. Jeanne convoque à Reims une assemblée des états du royaume, qui dépose les Valois.
+
+
+  Elle refuse la couronne, mais fonde une « Sainte République du Royaume de France », dirigée par un conseil de capitaines, de prêtres et de représentants des villes. La France devient une théocratie militaire révolutionnaire, persuadée d’avoir reçu pour mission de purifier toute la chrétienté.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

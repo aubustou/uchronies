@@ -1,7 +1,39 @@
-numero: "307"
-titre: "Les protestants français contrôlent le commerce mondial"
-resume: "L’édit de Nantes n’est pas révoqué. Les huguenots obtiennent la possibilité de créer des compagnies commerciales autonomes en échange de leur loyauté."
-date_divergence: "1598"
-lieux_divergence: [{"nom": "Château de Versailles, France", "latitude": 48.8049, "longitude": 2.1204}]
-source_idee: "moi"
-premisse_complete: "L’édit de Nantes n’est pas révoqué. Au contraire, la monarchie permet aux huguenots de créer des compagnies commerciales autonomes, en échange de leur loyauté politique.\n\nLa Rochelle, Bordeaux, Nantes et Marseille deviennent les centres d’un capitalisme français protestant comparable à celui des Provinces-Unies.\n\nLa France combine alors trois forces rarement réunies : population importante, puissance terrestre et capitalisme maritime. L’Angleterre se retrouve face à une puissance capable de dominer simultanément le continent et les océans.\n\nMais cette France développe une fracture durable : **Paris catholique gouverne ; les ports protestants financent**.\n\n---"
+schema_version: 2
+numero: '307'
+slug: les-protestants-francais-controlent-le-commerce-mondial
+titre: Les protestants français contrôlent le commerce mondial
+resume: L’édit de Nantes n’est pas révoqué. Les huguenots obtiennent la possibilité de créer des compagnies commerciales autonomes en échange de leur loyauté.
+date_divergence: '1598'
+precision_date: annee
+lieux_divergence:
+- nom: Château de Versailles, France
+  latitude: 48.8049
+  longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'L’édit de Nantes n’est pas révoqué. Au contraire, la monarchie permet aux huguenots de créer des compagnies commerciales autonomes, en échange de leur loyauté politique.
+
+
+  La Rochelle, Bordeaux, Nantes et Marseille deviennent les centres d’un capitalisme français protestant comparable à celui des Provinces-Unies.
+
+
+  La France combine alors trois forces rarement réunies : population importante, puissance terrestre et capitalisme maritime. L’Angleterre se retrouve face à une puissance capable de dominer simultanément le continent et les océans.
+
+
+  Mais cette France développe une fracture durable : **Paris catholique gouverne ; les ports protestants financent**.
+
+
+  ---'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

@@ -1,5 +1,22 @@
-numero: "713"
-titre: "Jean Moulin, agent de l’Abwehr"
-resume: "Arrêté en 1940, Jean Moulin accepte de jouer un double jeu pour le renseignement militaire allemand. Son réseau clandestin devient à la fois un outil de la Résistance et un piège dont il espère garder le contrôle."
-date_divergence: "1943"
-source_idee: "moi"
+schema_version: 2
+numero: '713'
+slug: jean-moulin-agent-de-labwehr
+titre: Jean Moulin, agent de l’Abwehr
+resume: Arrêté en 1940, Jean Moulin accepte de jouer un double jeu pour le renseignement militaire allemand. Son réseau clandestin devient à la fois un outil de la Résistance et un piège dont il espère garder le contrôle.
+date_divergence: '1943'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

@@ -1,6 +1,23 @@
-numero: "1118"
-titre: "Bayrou abolit la Ve République"
-resume: "Élu en 2007 sans majorité, François Bayrou convoque une Constituante qui instaure une République parlementaire et fédéralisée."
-date_divergence: "2007-05-06"
-source_idee: "ChatGPT"
-premisse_complete: "Élu en 2007 après l’effondrement simultané de Sarkozy et Royal, François Bayrou découvre qu’il ne peut gouverner avec aucune majorité. Plutôt que de composer, il convoque une Assemblée constituante. La présidence est supprimée, les régions deviennent presque fédérales et la France entre dans une décennie de coalitions fragiles, de gouvernements de six mois et de référendums permanents."
+schema_version: 2
+numero: '1118'
+slug: bayrou-abolit-la-ve-republique
+titre: Bayrou abolit la Ve République
+resume: Élu en 2007 sans majorité, François Bayrou convoque une Constituante qui instaure une République parlementaire et fédéralisée.
+date_divergence: '2007-05-06'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: Élu en 2007 après l’effondrement simultané de Sarkozy et Royal, François Bayrou découvre qu’il ne peut gouverner avec aucune majorité. Plutôt que de composer, il convoque une Assemblée constituante. La présidence est supprimée, les régions deviennent presque fédérales et la France entre dans une décennie de coalitions fragiles, de gouvernements de six mois et de référendums permanents.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: La France des années 2000
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

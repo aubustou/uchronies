@@ -1,7 +1,33 @@
-numero: "112"
-titre: "Jésus prêche le cynisme de Diogène"
-resume: "« Je cherche un homme. » Jésus fait de la pauvreté volontaire, de la franchise et du refus des conventions sociales le cœur de son enseignement."
-date_divergence: "0030"
-lieux_divergence: [{"nom": "Capharnaüm, Palestine", "latitude": 32.8800, "longitude": 35.5730}]
-source_idee: "moi"
-premisse_complete: "Vers l'an 30, Jésus découvre, par les récits de voyageurs grecs, les gestes et les paroles attribués à Diogène. Il y reconnaît une exigence qu'il reformule dans le langage juif : Dieu ne juge ni le rang, ni la richesse, ni la respectabilité, mais l'homme capable de vivre vrai. « Je cherche un homme », répète-t-il en traversant les marchés et les cours des notables.\n\nIl appelle ses disciples à renoncer aux signes de prestige, à mendier sans honte, à parler franchement aux puissants et à ne pas laisser les règles de pureté, de famille ou de propriété primer sur la justice. Ses paraboles ne promettent pas seulement le salut des humbles : elles tournent en dérision l'avare, le dévot soucieux de paraître et le maître attaché à ses serviteurs. La pauvreté devient une provocation publique, non une résignation.\n\nAprès sa mort, les communautés chrétiennes prennent la forme de fraternités errantes. Elles refusent les palais, les hiérarchies trop rigides et l'accumulation des biens ; elles interpellent les gouverneurs sur les places, vivent de peu et accueillent esclaves comme citoyens. Une Église peut-elle devenir religion d'Empire sans perdre l'insolence de celui qui cherche encore un homme parmi les dignitaires ?"
+schema_version: 2
+numero: '112'
+slug: jesus-preche-le-cynisme-de-diogene
+titre: Jésus prêche le cynisme de Diogène
+resume: « Je cherche un homme. » Jésus fait de la pauvreté volontaire, de la franchise et du refus des conventions sociales le cœur de son enseignement.
+date_divergence: '0030'
+precision_date: annee
+lieux_divergence:
+- nom: Capharnaüm, Palestine
+  latitude: 32.88
+  longitude: 35.573
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Vers l''an 30, Jésus découvre, par les récits de voyageurs grecs, les gestes et les paroles attribués à Diogène. Il y reconnaît une exigence qu''il reformule dans le langage juif : Dieu ne juge ni le rang, ni la richesse, ni la respectabilité, mais l''homme capable de vivre vrai. « Je cherche un homme », répète-t-il en traversant les marchés et les cours des notables.
+
+
+  Il appelle ses disciples à renoncer aux signes de prestige, à mendier sans honte, à parler franchement aux puissants et à ne pas laisser les règles de pureté, de famille ou de propriété primer sur la justice. Ses paraboles ne promettent pas seulement le salut des humbles : elles tournent en dérision l''avare, le dévot soucieux de paraître et le maître attaché à ses serviteurs. La pauvreté devient une provocation publique, non une résignation.
+
+
+  Après sa mort, les communautés chrétiennes prennent la forme de fraternités errantes. Elles refusent les palais, les hiérarchies trop rigides et l''accumulation des biens ; elles interpellent les gouverneurs sur les places, vivent de peu et accueillent esclaves comme citoyens. Une Église peut-elle devenir religion d''Empire sans perdre l''insolence de celui qui cherche encore un homme parmi les dignitaires ?'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

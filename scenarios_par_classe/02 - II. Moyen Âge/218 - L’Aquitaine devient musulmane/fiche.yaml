@@ -1,6 +1,29 @@
-numero: "218"
-titre: "L’Aquitaine devient musulmane"
-resume: "Après Poitiers, une Aquitaine andalouse et bilingue transforme la Garonne en frontière de la chrétienté."
-date_divergence: "732"
-source_idee: "ChatGPT"
-premisse_complete: "Après la bataille de Poitiers, les armées omeyyades ne sont pas totalement repoussées. Une partie de l’Aquitaine passe progressivement sous domination andalouse.\n\nBordeaux devient une grande ville islamique, reliée à Cordoue, tandis que Toulouse reste chrétienne. Les Pyrénées ne sont plus la frontière entre islam et chrétienté : celle-ci traverse directement le sud de la France.\n\nAvec le temps apparaît une Aquitaine bilingue, mêlant aristocratie franque, administration arabe, communautés juives et campagnes chrétiennes. Les croisades commencent non pas en Terre sainte, mais sur la Garonne."
+schema_version: 2
+numero: '218'
+slug: laquitaine-devient-musulmane
+titre: L’Aquitaine devient musulmane
+resume: Après Poitiers, une Aquitaine andalouse et bilingue transforme la Garonne en frontière de la chrétienté.
+date_divergence: '732'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: 'Après la bataille de Poitiers, les armées omeyyades ne sont pas totalement repoussées. Une partie de l’Aquitaine passe progressivement sous domination andalouse.
+
+
+  Bordeaux devient une grande ville islamique, reliée à Cordoue, tandis que Toulouse reste chrétienne. Les Pyrénées ne sont plus la frontière entre islam et chrétienté : celle-ci traverse directement le sud de la France.
+
+
+  Avec le temps apparaît une Aquitaine bilingue, mêlant aristocratie franque, administration arabe, communautés juives et campagnes chrétiennes. Les croisades commencent non pas en Terre sainte, mais sur la Garonne.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

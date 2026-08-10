@@ -1,7 +1,36 @@
-numero: "1210"
-titre: "La Nouvelle-Calédonie devient une guerre d’indépendance"
-resume: "Les affrontements de 2024 ne sont pas contenus. Les indépendantistes administrent certaines zones, les loyalistes organisent des milices et l’armée tient Nouméa, les mines et les axes principaux."
-date_divergence: "2024"
-lieux_divergence: [{"nom": "Nouméa, Nouvelle-Calédonie", "latitude": -22.2758, "longitude": 166.4580}]
-source_idee: "moi"
-premisse_complete: "Les affrontements de 2024 ne sont pas contenus. Les indépendantistes établissent des zones qu’ils administrent directement ; les loyalistes organisent leurs propres milices.\n\nL’armée française contrôle Nouméa, les mines et les principaux axes, mais peine à tenir l’intérieur de la Grande Terre. L’Australie et plusieurs pays océaniens demandent une internationalisation du conflit.\n\nParis refuse d’abandonner le territoire en raison du nickel, de la zone maritime et de sa stratégie indo-pacifique. La Nouvelle-Calédonie devient une guerre lointaine, coûteuse et politiquement toxique.\n\nEn métropole, cette crise relance simultanément le débat sur la colonisation, l’armée et la nature même de la France : nation européenne ou puissance mondiale archipélagique ?"
+schema_version: 2
+numero: '1210'
+slug: la-nouvelle-caledonie-devient-une-guerre-dindependance
+titre: La Nouvelle-Calédonie devient une guerre d’indépendance
+resume: Les affrontements de 2024 ne sont pas contenus. Les indépendantistes administrent certaines zones, les loyalistes organisent des milices et l’armée tient Nouméa, les mines et les axes principaux.
+date_divergence: '2024'
+precision_date: annee
+lieux_divergence:
+- nom: Nouméa, Nouvelle-Calédonie
+  latitude: -22.2758
+  longitude: 166.458
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Les affrontements de 2024 ne sont pas contenus. Les indépendantistes établissent des zones qu’ils administrent directement ; les loyalistes organisent leurs propres milices.
+
+
+  L’armée française contrôle Nouméa, les mines et les principaux axes, mais peine à tenir l’intérieur de la Grande Terre. L’Australie et plusieurs pays océaniens demandent une internationalisation du conflit.
+
+
+  Paris refuse d’abandonner le territoire en raison du nickel, de la zone maritime et de sa stratégie indo-pacifique. La Nouvelle-Calédonie devient une guerre lointaine, coûteuse et politiquement toxique.
+
+
+  En métropole, cette crise relance simultanément le débat sur la colonisation, l’armée et la nature même de la France : nation européenne ou puissance mondiale archipélagique ?'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

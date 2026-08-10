@@ -1,7 +1,33 @@
-numero: "109"
-titre: "La Méditerranée devient confucéenne"
-resume: "Les échanges ouverts par les conquêtes d’Alexandre font connaître les Entretiens de Confucius aux élites hellénistiques : l’éthique des devoirs et de l’harmonie sociale supplante la philosophie grecque."
-date_divergence: "-0323"
-lieux_divergence: [{"nom": "Séleucie du Tigre, Irak", "latitude": 33.0930, "longitude": 44.5790}]
-source_idee: "moi"
-premisse_complete: "Après la mort d’Alexandre, les routes entre la Méditerranée, la Perse, l’Inde et l’Asie centrale restent ouvertes et durablement protégées par les royaumes hellénistiques. Des lettrés venus de Chine circulent jusqu’à Antioche et Alexandrie ; ils apportent des recueils attribués à Confucius, traduits en araméen puis en grec.\n\nLes souverains et les cités méditerranéennes y trouvent une doctrine politique immédiatement utilisable : le prince doit gouverner par l’exemple, les familles et les hiérarchies ont des devoirs réciproques, et l’ordre social dépend moins de la recherche spéculative que de l’éducation et des rites. Cette tradition confucéenne s’impose progressivement comme la base de la réflexion morale et politique, là où l’histoire réelle avait fait de la philosophie grecque la référence centrale.\n\nLorsque le christianisme naît dans cet univers, ses théologiens lisent Jésus avant tout comme un maître de la rectitude, de la piété filiale et de la concorde communautaire. L’Église devient plus confucéenne qu’épicurienne : elle valorise le devoir, la discipline des rites et l’harmonie de la cité chrétienne plutôt que le détachement individuel et la quête de l’ataraxie."
+schema_version: 2
+numero: '109'
+slug: la-mediterranee-devient-confuceenne
+titre: La Méditerranée devient confucéenne
+resume: 'Les échanges ouverts par les conquêtes d’Alexandre font connaître les Entretiens de Confucius aux élites hellénistiques : l’éthique des devoirs et de l’harmonie sociale supplante la philosophie grecque.'
+date_divergence: '-0323'
+precision_date: annee
+lieux_divergence:
+- nom: Séleucie du Tigre, Irak
+  latitude: 33.093
+  longitude: 44.579
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Après la mort d’Alexandre, les routes entre la Méditerranée, la Perse, l’Inde et l’Asie centrale restent ouvertes et durablement protégées par les royaumes hellénistiques. Des lettrés venus de Chine circulent jusqu’à Antioche et Alexandrie ; ils apportent des recueils attribués à Confucius, traduits en araméen puis en grec.
+
+
+  Les souverains et les cités méditerranéennes y trouvent une doctrine politique immédiatement utilisable : le prince doit gouverner par l’exemple, les familles et les hiérarchies ont des devoirs réciproques, et l’ordre social dépend moins de la recherche spéculative que de l’éducation et des rites. Cette tradition confucéenne s’impose progressivement comme la base de la réflexion morale et politique, là où l’histoire réelle avait fait de la philosophie grecque la référence centrale.
+
+
+  Lorsque le christianisme naît dans cet univers, ses théologiens lisent Jésus avant tout comme un maître de la rectitude, de la piété filiale et de la concorde communautaire. L’Église devient plus confucéenne qu’épicurienne : elle valorise le devoir, la discipline des rites et l’harmonie de la cité chrétienne plutôt que le détachement individuel et la quête de l’ataraxie.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

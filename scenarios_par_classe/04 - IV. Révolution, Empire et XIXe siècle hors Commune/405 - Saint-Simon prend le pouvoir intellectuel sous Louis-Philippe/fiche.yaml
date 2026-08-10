@@ -1,6 +1,32 @@
-numero: "405"
-titre: "Saint-Simon prend le pouvoir intellectuel sous Louis-Philippe"
-resume: "Les saint-simoniens deviennent le personnel administratif de la monarchie de Juillet. La France est gouvernée comme une entreprise de modernisation : chemins de fer, banques, canaux, écoles techniques, développement méditerranéen et émancipation féminine partielle."
-date_divergence: "1830"
-source_idee: "moi"
-premisse_complete: "Les saint-simoniens ne restent pas une secte d’ingénieurs et d’utopistes. Ils deviennent le personnel administratif de Louis-Philippe.\n\nLa France est gouvernée comme une entreprise de modernisation : chemins de fer, banques, canaux, écoles techniques, développement de l’Algérie, émancipation féminine partielle et grands projets méditerranéens.\n\nLe Parlement existe toujours, mais les décisions réelles sont prises par des ingénieurs, des banquiers et des polytechniciens.\n\nLa France devient une **technocratie romantique**, avec uniformes colorés, banques publiques et religion du progrès industriel."
+schema_version: 2
+numero: '405'
+slug: saint-simon-prend-le-pouvoir-intellectuel-sous-louis-philippe
+titre: Saint-Simon prend le pouvoir intellectuel sous Louis-Philippe
+resume: 'Les saint-simoniens deviennent le personnel administratif de la monarchie de Juillet. La France est gouvernée comme une entreprise de modernisation : chemins de fer, banques, canaux, écoles techniques, développement méditerranéen et émancipation féminine partielle.'
+date_divergence: '1830'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Les saint-simoniens ne restent pas une secte d’ingénieurs et d’utopistes. Ils deviennent le personnel administratif de Louis-Philippe.
+
+
+  La France est gouvernée comme une entreprise de modernisation : chemins de fer, banques, canaux, écoles techniques, développement de l’Algérie, émancipation féminine partielle et grands projets méditerranéens.
+
+
+  Le Parlement existe toujours, mais les décisions réelles sont prises par des ingénieurs, des banquiers et des polytechniciens.
+
+
+  La France devient une **technocratie romantique**, avec uniformes colorés, banques publiques et religion du progrès industriel.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolution, Empire et XIXe siècle hors Commune
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []
