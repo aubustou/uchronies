@@ -18,6 +18,7 @@ classement:
   classe: XIV
   periode: Scénarios composites et croisements proposés
 relations:
-  variantes: []
+  variantes:
+  - le-pere-joseph-ouvre-la-route-de-jerusalem
   scenarios_apparentes: []
   collections: []

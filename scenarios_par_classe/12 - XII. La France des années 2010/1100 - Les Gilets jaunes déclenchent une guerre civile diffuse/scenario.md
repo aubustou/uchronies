@@ -123,14 +123,8 @@ Il y aurait :
 
 Le nombre de morts pourrait atteindre plusieurs centaines ou quelques milliers sur plusieurs années, sans que le pays cesse complètement de fonctionner.
 
-## Les issues possibles
+## 2021 : la République des trêves locales
 
-La première serait une **VIe République référendaire**. Macron démissionne, un gouvernement provisoire est formé et une constituante instaure un régime réduisant fortement les pouvoirs présidentiels.
+Après deux ans d’attentats, de sabotages et d’élections impossibles à normaliser, le gouvernement ne vainc pas la crise : il négocie sa fin. Une conférence réunie à Clermont-Ferrand en 2021 accorde un droit d’initiative référendaire local, une part plus grande de fiscalité aux intercommunalités et une amnistie très limitée pour les occupations non violentes. En échange, les assemblées de ronds-points livrent les armes, reconnaissent les préfets et renoncent à leur prétention à parler pour toute la France.
 
-La deuxième serait une **république autoritaire**. Le gouvernement reprend le contrôle avec l’armée, dissout les organisations radicales et maintient durablement l’état d’urgence. La France reste démocratique en apparence, mais les libertés politiques sont réduites.
-
-La troisième serait une **victoire populiste électorale**. Les insurgés créent une coalition politique capable de remporter les élections, avant de se déchirer une fois au pouvoir.
-
-La dernière serait une **fragmentation prolongée** : Paris conserve la souveraineté juridique, mais doit composer avec des territoires semi-autonomes, des municipalités rebelles et des forces politiques locales.
-
-Le paradoxe est que les Gilets jaunes ne formeraient probablement jamais un camp unique. La guerre commencerait au nom de leur mouvement, mais elle finirait par les diviser entre partisans du retour à l’ordre, révolutionnaires sociaux, souverainistes, démocrates référendaires et entrepreneurs de violence. Le conflit ne serait donc pas seulement une guerre entre le gouvernement et la population : ce serait une guerre pour décider qui a le droit de parler au nom de la révolte.
+La guerre cesse donc sans victoire. Paris conserve la souveraineté, mais doit désormais composer avec des territoires qui ont appris à bloquer les routes, les dépôts et les scrutins pour être entendus. Les organisations les plus violentes refusent l’accord et deviennent des réseaux clandestins ; les anciens Gilets jaunes se divisent entre élus locaux, gardiens de la trêve et déçus de la normalisation. La question finale n’est plus de savoir si l’État a repris le contrôle, mais combien de contrôles concurrents il doit accepter pour rester légitime.
