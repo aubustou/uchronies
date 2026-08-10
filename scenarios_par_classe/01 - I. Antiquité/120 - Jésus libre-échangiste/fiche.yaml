@@ -9,4 +9,4 @@ source_idee: {type: originale, auteur: moi}
 premisse_complete: Le christianisme se propage par les marchands, les ports, les maisons d’hospitalité et les tribunaux commerciaux.
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: I, periode: Antiquité}
-relations: {variantes: [], scenarios_apparentes: [], collections: []}
+relations: {variantes: [], scenarios_apparentes: [], collections: [les-jesus]}

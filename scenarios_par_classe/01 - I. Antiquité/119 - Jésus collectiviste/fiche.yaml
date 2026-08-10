@@ -9,4 +9,4 @@ source_idee: {type: originale, auteur: moi}
 premisse_complete: Les évêques deviennent progressivement les administrateurs des greniers, ateliers et patrimoines collectifs.
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: I, periode: Antiquité}
-relations: {variantes: [], scenarios_apparentes: [], collections: [evangiles-divergents]}
+relations: {variantes: [], scenarios_apparentes: [], collections: [evangiles-divergents, les-jesus]}
