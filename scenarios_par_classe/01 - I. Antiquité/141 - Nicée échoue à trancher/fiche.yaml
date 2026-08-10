@@ -1,0 +1,12 @@
+schema_version: 2
+numero: '141'
+slug: nicee-echoue-a-trancher
+titre: Nicée échoue à trancher
+resume: Le concile de Nicée ne parvient pas à fixer une doctrine commune.
+date_divergence: '0325'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: La pluralité doctrinale devient la condition durable de l’unité impériale chrétienne.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: I, periode: Antiquité}
+relations: {variantes: [], scenarios_apparentes: [], collections: []}

@@ -1,0 +1,12 @@
+schema_version: 2
+numero: '119'
+slug: jesus-collectiviste
+titre: Jésus collectiviste
+resume: Les communautés chrétiennes mettent réellement leurs biens en commun.
+date_divergence: '0030'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: Les évêques deviennent progressivement les administrateurs des greniers, ateliers et patrimoines collectifs.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: I, periode: Antiquité}
+relations: {variantes: [], scenarios_apparentes: [], collections: [evangiles-divergents, les-jesus]}

@@ -56,7 +56,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections: []
+  collections: [les-savoirs-que-personne-ne-lisait]
 editorial:
   question_centrale: Une dissuasion indépendante protège-t-elle encore lorsqu’elle ne sait plus ce que font ses alliés ?
   singularite: La peur soviétique devient pour Paris une information apparemment indépendante, et transforme une précaution française en preuve de guerre.

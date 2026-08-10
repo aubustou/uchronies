@@ -1,0 +1,12 @@
+schema_version: 2
+numero: '315'
+slug: rabelais-rend-le-vin-au-christ
+titre: Rabelais rend le vin au Christ
+resume: Rabelais accuse l’Église hydrique d’avoir falsifié Cana et la Cène.
+date_divergence: '1534'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: Le vin, le rire, la chair et le banquet deviennent des preuves de la bonté de la Création ; la réforme est bachique, bruyante et festive.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: III, periode: "Renaissance, Ancien Régime et débuts de la modernité"}
+relations: {variantes: [], scenarios_apparentes: [], collections: []}

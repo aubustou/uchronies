@@ -1,0 +1,38 @@
+id: les-jesus
+type: constellation
+titre: Les Jésus
+resume: Dix bifurcations changent le message, le milieu ou le rôle politique de Jésus avant que le christianisme ne se fixe.
+question_centrale: Quelle religion naît lorsque Jésus prêche autrement, ou grandit ailleurs ?
+presentation: constellation
+niveau_editorial: atelier
+membres:
+  - scenario: jesus-collectiviste
+    position: 1
+    role: La communauté des biens devient le cœur de l’Église.
+  - scenario: jesus-libre-echangiste
+    position: 2
+    role: Les échanges deviennent la voie de la foi.
+  - scenario: jesus-cynique
+    position: 3
+    role: L’itinérance résiste à l’institution.
+  - scenario: jesus-insurge
+    position: 4
+    role: Le Messie devient mémoire de résistance.
+  - scenario: jesus-roi
+    position: 5
+    role: Une royauté sacrée fonde la succession.
+  - scenario: jesus-confuceen
+    position: 6
+    role: Le rite et l’exemple remplacent le salut individuel.
+  - scenario: jesus-de-cilicie
+    position: 7
+    role: La diaspora anatolienne devient le premier centre.
+  - scenario: jesus-d-egypte
+    position: 8
+    role: Alexandrie donne son cadre intellectuel au mouvement.
+  - scenario: jesus-de-gaule
+    position: 9
+    role: Massalia partage les origines avec la Judée.
+  - scenario: jesus-change-le-vin-en-eau
+    position: 10
+    role: L’eau plutôt que le vin organise la puissance chrétienne.

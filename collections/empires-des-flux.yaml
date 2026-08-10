@@ -1,0 +1,20 @@
+id: empires-des-flux
+type: constellation
+titre: Les empires des flux
+resume: Le pouvoir se déplace vers ceux qui contrôlent les routes, les réseaux et les passages.
+question_centrale: Gouverne-t-on davantage par les circulations que par la possession des territoires ?
+presentation: constellation
+niveau_editorial: atelier
+membres:
+  - scenario: le-reseau-ferroviaire-francais-nest-pas-centre-sur-paris
+    position: 1
+    role: Le rail redistribue les centres de pouvoir.
+  - scenario: ferdinand-de-lesseps-reussit-le-canal-de-panama
+    position: 2
+    role: Le canal devient une puissance mondiale.
+  - scenario: la-commune-survit-grace-aux-egouts
+    position: 3
+    role: Le sous-sol tient lieu de territoire.
+  - scenario: la-compagnie-universelle-des-infrastructures-developpe-lascenseur-spatial-a-kourou
+    position: 4
+    role: L’orbite devient une infrastructure souveraine.

@@ -1,0 +1,12 @@
+schema_version: 2
+numero: '125'
+slug: saint-jean-est-une-femme
+titre: Saint Jean est une femme
+resume: Le disciple bien-aimé est Jeanne, théologienne et témoin apostolique.
+date_divergence: '0030'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: Certaines Églises conservent des lignées d’autorité féminines, disputées entre exception personnelle et précédent institutionnel.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: I, periode: Antiquité}
+relations: {variantes: [], scenarios_apparentes: [], collections: [evangiles-divergents]}

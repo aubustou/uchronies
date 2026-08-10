@@ -27,7 +27,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections: []
+  collections: [la-reussite-comme-catastrophe]
 editorial:
   question_centrale: Que devient un pays qui obtient exactement ce qu’il voulait ?
   singularite: Ce n’est pas un scénario mais le fil rouge qui relie les réussites anormales du corpus.

@@ -1,0 +1,12 @@
+schema_version: 2
+numero: '143'
+slug: les-eveques-sont-elus-a-vie-par-les-baptises
+titre: Les évêques sont élus à vie par les baptisés
+resume: Nicée confie l’élection à vie des évêques à l’ensemble des baptisés.
+date_divergence: '0325'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: La politique locale chrétienne devient la source ordinaire de la légitimité épiscopale.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: I, periode: Antiquité}
+relations: {variantes: [], scenarios_apparentes: [], collections: []}

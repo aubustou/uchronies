@@ -1,0 +1,12 @@
+schema_version: 2
+numero: '124'
+slug: jesus-confuceen
+titre: Jésus confucéen
+resume: Le christianisme privilégie devoirs réciproques, piété filiale, étude et gouvernement par l’exemple.
+date_divergence: '0030'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: Les évêques deviennent des maîtres et les monastères des académies.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: I, periode: Antiquité}
+relations: {variantes: [], scenarios_apparentes: [], collections: [les-jesus]}

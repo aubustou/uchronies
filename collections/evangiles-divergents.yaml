@@ -1,0 +1,20 @@
+id: evangiles-divergents
+type: constellation
+titre: Les Évangiles divergents
+resume: Des divergences sur Jésus, ses témoins et la transmission de sa parole ouvrent plusieurs christianismes possibles.
+question_centrale: Quelle Église naît lorsque la mémoire de Jésus change avant d’être fixée ?
+presentation: constellation
+niveau_editorial: atelier
+membres:
+  - scenario: jesus-collectiviste
+    position: 1
+    role: La communauté des biens devient une institution.
+  - scenario: saint-jean-est-une-femme
+    position: 2
+    role: Le témoignage apostolique devient féminin.
+  - scenario: l-evangile-selon-sainte-marie-madeleine-devient-le-cinquieme-evangile
+    position: 3
+    role: La rivalité entre Pierre et Marie entre dans le canon.
+  - scenario: le-christianisme-et-le-judaisme-restent-des-traditions-interpretatives-orales
+    position: 4
+    role: La mémoire vivante l’emporte sur le texte fixé.

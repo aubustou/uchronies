@@ -1,0 +1,12 @@
+schema_version: 2
+numero: '137'
+slug: les-dieux-restent-des-religions-minoritaires
+titre: Les dieux restent des religions minoritaires
+resume: L’Empire chrétien organise un pluralisme religieux limité.
+date_divergence: '0380'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: Certains temples, collèges et fêtes municipales subsistent légalement dans l’Empire christianisé.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: I, periode: Antiquité}
+relations: {variantes: [], scenarios_apparentes: [], collections: []}

@@ -1,0 +1,12 @@
+schema_version: 2
+numero: '160'
+slug: la-traduction-libre-des-ecritures-est-obligatoire
+titre: La traduction libre des Écritures est obligatoire
+resume: Un canon impose la traduction libre des Écritures dans toutes les langues chrétiennes.
+date_divergence: '0381'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: Chaque Église doit produire ses propres formulations et fait de la pluralité linguistique une obligation religieuse.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: I, periode: Antiquité}
+relations: {variantes: [], scenarios_apparentes: [], collections: []}

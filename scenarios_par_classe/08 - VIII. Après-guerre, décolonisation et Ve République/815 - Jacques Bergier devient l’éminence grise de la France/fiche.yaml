@@ -51,3 +51,4 @@ relations:
   scenarios_apparentes: []
   collections:
   - gardiens-de-continuite
+  - etat-et-impossible

@@ -1,0 +1,17 @@
+schema_version: 2
+numero: '1505'
+slug: l-empire-des-rails
+titre: L’Empire des rails
+resume: Après la fermeture des mers, les nouvelles routes de la soie deviennent le système circulatoire principal de l’économie mondiale.
+date_divergence: '2032'
+precision_date: annee
+source_idee: {type: inspiration, oeuvre: Cyberpunk 2077, support: jeu_video, element: Mines navales autonomes autoréplicantes}
+premisse_complete: >-
+  Les nouvelles routes de la soie deviennent le système circulatoire principal
+  de l’économie mondiale. Les gares de triage et les changements d’écartement
+  prennent la valeur stratégique des anciens détroits.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: XVI, periode: Anticipations}
+editorial: {motifs: [empire-des-flux]}
+relations: {variantes: [], scenarios_apparentes: [], collections: [fin-de-la-mer-libre]}
+apport_original: Étudier les conséquences de la disparition de la mer comme infrastructure fiable.

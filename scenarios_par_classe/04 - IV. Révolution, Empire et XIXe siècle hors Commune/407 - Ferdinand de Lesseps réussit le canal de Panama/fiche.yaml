@@ -39,7 +39,7 @@ relations:
   variantes: []
   scenarios_apparentes:
   - la-compagnie-universelle-des-infrastructures-developpe-lascenseur-spatial-a-kourou
-  collections: []
+  collections: [empires-des-flux, les-savoirs-que-personne-ne-lisait]
 editorial:
   question_centrale: Peut-on dominer le monde en tenant ses passages plutôt que ses terres ?
   singularite: La divergence tient à une hypothèse médicale prise au sérieux, non à une victoire militaire.
