@@ -1213,6 +1213,11 @@ Critères d’acceptation :
 
 ### Lot 0.6 — séparer publication et atelier
 
+> **Annulé.** La séparation en deux modes de génération a été retirée : le site
+> est produit en une seule sortie, outils de production compris. Le dépôt n'étant
+> pas destiné à un large public, la contrainte coûtait un site à lancer
+> localement pour rien. Ne pas réintroduire `--mode` sans décision explicite.
+
 But : présenter les scénarios comme des œuvres tout en conservant les outils de
 production pour un usage local.
 

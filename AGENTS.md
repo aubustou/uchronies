@@ -14,10 +14,11 @@ directory may contain `sources.md` for its bibliography.
 editorial home page (`index.html`), one page per scenario
 (`scenarios/<classe>-<numero>.html`), one per collection
 (`collections/<id>.html`), one per structural motif
-(`parcours/<motif>.html`), and `atelier.html`, linked from every page. The
-Atelier page is public; only the generation prompts and their copy buttons are
-restricted to `--mode atelier`. Its default output, `site_uchronies/`, and the
-CI output, `public/`, are generated files; do not edit them by hand. `uchronies-renumeroter` renames scenario directories
+(`parcours/<motif>.html`), and `atelier.html`, linked from every page. There is
+a single output: the production tools — the preparation prompt on the Atelier
+page and the generation prompt inside each fiche's collapsed "Coulisses" panel
+— ship with the site. Its default output, `site_uchronies/`, and the CI output,
+`public/`, are generated files; do not edit them by hand. `uchronies-renumeroter` renames scenario directories
 and rewrites their metadata after a numbering change. The original working
 material is in `uchronies_classees_discussion.md`.
 
@@ -29,7 +30,7 @@ Use Python 3. Install the development tools once before running the commands.
 python -m pip install -e ".[dev]"                       # install local tooling
 uchronies-verifier                                      # validate every fiche.yaml
 uchronies-generer                                       # generate site_uchronies/index.html
-uchronies-generer --mode publication --sortie public    # reproduce the CI build
+uchronies-generer --sortie public                       # reproduce the CI build
 ruff check .; ruff format --check .; python -m pytest   # CI quality checks
 uchronies-renumeroter                                   # preview a renumbering
 uchronies-renumeroter --appliquer                       # apply a renumbering

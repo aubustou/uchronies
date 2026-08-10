@@ -28,7 +28,7 @@ verify-fiches:
 build-public:
   stage: verify
   script:
-    - uchronies-generer --mode publication --sortie public
+    - uchronies-generer --sortie public
     - test -s public/index.html
   artifacts:
     paths:

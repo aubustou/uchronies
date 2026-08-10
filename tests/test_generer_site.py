@@ -45,7 +45,7 @@ class TestFiltrageFrise(unittest.TestCase):
         """Construit un corpus indépendant du contenu réel du dépôt."""
         ressources = self.racine / "assets" / "site"
         ressources.mkdir(parents=True)
-        for nom in ("style.css", "app.js", "atelier.js"):
+        for nom in ("style.css", "app.js"):
             shutil.copyfile(RACINE_DEPOT / "assets" / "site" / nom, ressources / nom)
         (self.racine / "motifs.yaml").write_text(
             "\n".join(
@@ -162,8 +162,8 @@ class TestFiltrageFrise(unittest.TestCase):
             encoding="utf-8",
         )
 
-    def genere(self, sortie: Path, mode: str = "publication") -> None:
-        genere(sortie, mode, self.source)
+    def genere(self, sortie: Path) -> None:
+        genere(sortie, self.source)
 
     def cree_collection_de_test(self) -> None:
         """Ajoute une collection valide au corpus de test."""
@@ -241,47 +241,28 @@ membres:
 
         self.assertIs(premier, second)
 
-    def test_la_publication_masque_les_outils_et_l_atelier_les_conserve(self) -> None:
-        """Les outils de production ne sont jamais chargés dans le site public."""
+    def test_le_site_genere_expose_l_atelier_et_ses_outils(self) -> None:
+        """Une seule sortie : la page Atelier, ses outils et les coulisses sont publics."""
         with tempfile.TemporaryDirectory() as dossier_temporaire:
-            publication = Path(dossier_temporaire) / "publication"
-            atelier = Path(dossier_temporaire) / "atelier"
-            self.genere(publication)
-            self.genere(atelier, "atelier")
-
-            fiche_publique = (publication / "scenarios" / "01-100.html").read_text(encoding="utf-8")
-            fiche_atelier = (atelier / "scenarios" / "01-100.html").read_text(encoding="utf-8")
-            atelier_local = (atelier / "atelier.html").read_text(encoding="utf-8")
-            self.assertTrue((atelier / "assets" / "atelier.js").is_file())
-
-            self.genere(atelier)
-            self.assertFalse((atelier / "assets" / "atelier.js").exists())
-
-        self.assertNotIn("Générer le prompt", fiche_publique)
-        self.assertNotIn("Source de l’idée", fiche_publique)
-        self.assertNotIn("atelier.js", fiche_publique)
-        self.assertIn("Générer le prompt", fiche_atelier)
-        self.assertIn("Coulisses de production", fiche_atelier)
-        self.assertIn("atelier.js", fiche_atelier)
-        self.assertIn("Prompt de préparation d’un scénario", atelier_local)
-        self.assertIn("Note exploratoire plutôt que scénario.", atelier_local)
-
-    def test_l_atelier_est_public_mais_sans_outil_de_production(self) -> None:
-        """La page Atelier est publiée et accessible ; seul le prompt reste local."""
-        with tempfile.TemporaryDirectory() as dossier_temporaire:
-            publication = Path(dossier_temporaire) / "publication"
-            self.genere(publication)
-            accueil = (publication / "index.html").read_text(encoding="utf-8")
-            atelier = (publication / "atelier.html").read_text(encoding="utf-8")
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            atelier = (sortie / "atelier.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            assets = sorted(chemin.name for chemin in (sortie / "assets").glob("*.js"))
 
         self.assertIn('<a href="atelier.html">Atelier</a>', accueil)
         self.assertIn('<a href="atelier.html">Atelier &amp; coulisses</a>', accueil)
         self.assertIn("À reprendre en priorité", atelier)
         self.assertIn("Fiches en chantier", atelier)
         self.assertIn("Note exploratoire plutôt que scénario.", atelier)
-        self.assertNotIn("Prompt de préparation", atelier)
-        self.assertNotIn("copier-texte", atelier)
-        self.assertNotIn("atelier.js", atelier)
+        self.assertIn("Prompt de préparation d’un scénario", atelier)
+        self.assertIn("copier-texte", atelier)
+        self.assertIn("Coulisses de production", fiche)
+        self.assertIn("Source de l’idée", fiche)
+        self.assertIn("Générer le prompt", fiche)
+        # Un seul script : atelier.js a été fondu dans app.js avec la fin des deux modes.
+        self.assertEqual(assets, ["app.js"])
 
     def test_les_modeles_webp_sont_partages_par_les_premisses(self) -> None:
         """Une prémisse reçoit un modèle partagé plutôt qu'une copie PNG par slug."""
