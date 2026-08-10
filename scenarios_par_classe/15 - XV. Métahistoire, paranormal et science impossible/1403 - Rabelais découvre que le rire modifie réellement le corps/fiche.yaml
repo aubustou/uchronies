@@ -16,12 +16,28 @@ premisse_complete: 'En mars 1534, à l’Hôtel-Dieu de Lyon, François Rabelais
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: canon
   mise_en_avant: false
 classement:
   classe: XV
   periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: francaise
+  dominantes:
+  - scientifique
+  - culturelle
+  - sociale
+  tonalites:
+  - satirique
 relations:
   variantes: []
   scenarios_apparentes: []
   collections: []
+editorial:
+  question_centrale: Que devient la satire lorsqu’elle agit physiquement sur les corps ?
+  singularite: Le rire cesse d’être une liberté pour devenir un instrument de santé publique, donc de gouvernement.
+  conflit_structurant: Une médecine de la joie ne peut être administrée sans devenir une police de l’humeur.
+  motifs:
+  - savoir-marginal
+  - idee-devenue-institution
+  - reussite-devenue-catastrophe

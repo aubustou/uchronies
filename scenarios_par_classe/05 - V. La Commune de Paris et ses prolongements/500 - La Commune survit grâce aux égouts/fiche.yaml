@@ -25,12 +25,27 @@ premisse_complete: 'Les communards transforment le réseau souterrain en infrast
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
-  mise_en_avant: false
+  niveau_editorial: bibliotheque
+  mise_en_avant: true
 classement:
   classe: V
   periode: La Commune de Paris et ses prolongements
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - infrastructurelle
+  - sociale
+  - politique
+  tonalites:
+  - epique
 relations:
   variantes: []
   scenarios_apparentes: []
   collections: []
+editorial:
+  question_centrale: Une révolution peut-elle durer en devenant une infrastructure ?
+  singularite: La Commune survit non par la victoire mais par le sous-sol qu’elle administre.
+  conflit_structurant: Tenir Paris suppose de renoncer à la France.
+  motifs:
+  - empire-des-flux
+  - idee-devenue-institution

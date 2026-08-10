@@ -9,11 +9,24 @@ from pathlib import Path
 from .site import (
     SOURCE_DIR,
     charge_collections,
+    charge_motifs,
     lit_fiche,
     trouve_scenarios,
     verifie_dossiers_sans_fiche,
     verifie_fiche,
 )
+
+
+def verifie_vocabulaire_motifs(fiches: list[tuple[Path, dict[str, object]]], motifs: dict[str, object]) -> None:
+    """Refuse une étiquette de motif absente de motifs.yaml."""
+    erreurs = [
+        f"{fiche}: editorial.motifs cible un motif non déclaré : {motif}."
+        for fiche, metadata in fiches
+        for motif in (metadata.get("editorial") or {}).get("motifs", [])
+        if motif not in motifs
+    ]
+    if erreurs:
+        raise ValueError("\n".join(erreurs))
 
 
 def verifie_relations(
@@ -98,6 +111,10 @@ def main() -> None:
             verifie_relations(fiches_valides, collections_chargees, slugs_invalides)
         except ValueError as erreur:
             erreurs.append(str(erreur))
+    try:
+        verifie_vocabulaire_motifs(fiches_valides, charge_motifs(source))
+    except ValueError as erreur:
+        erreurs.append(str(erreur))
     if erreurs:
         raise ValueError("Validation des fiches impossible :\n" + "\n".join(erreurs))
     print(f"Format valide : {len(fiches)} fiche(s) vérifiée(s).")

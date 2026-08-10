@@ -22,12 +22,28 @@ premisse_complete: 'Le voyage de Jacques Cartier convainc François Ier que les 
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: canon
   mise_en_avant: false
 classement:
   classe: III
   periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - economique
+  - sociale
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections: []
+  collections:
+  - naissances-alternatives-de-la-france
+editorial:
+  question_centrale: Que devient une puissance qui refuse volontairement de s’étendre ?
+  singularite: Le renoncement n’est pas une faiblesse subie mais une doctrine transmise de règne en règne.
+  conflit_structurant: Rester européenne suppose de laisser d’autres puissances organiser le monde.
+  motifs:
+  - idee-devenue-institution
+  - centre-contre-peripherie

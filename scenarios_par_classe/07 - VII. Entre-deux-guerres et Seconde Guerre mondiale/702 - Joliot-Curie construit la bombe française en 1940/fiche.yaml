@@ -16,12 +16,27 @@ premisse_complete: Joliot-Curie construit une pile nucléaire rue d’Ulm dès 1
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
-  mise_en_avant: false
+  niveau_editorial: bibliotheque
+  mise_en_avant: true
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - militaire
+  - politique
+  tonalites:
+  - tragique
 relations:
   variantes: []
   scenarios_apparentes: []
   collections: []
+editorial:
+  question_centrale: Une arme absolue obtenue trop tôt protège-t-elle le pays qui la détient ?
+  singularite: La bombe existe avant l’État capable de la porter politiquement.
+  conflit_structurant: La France ne peut ni employer ni abandonner ce qu’elle vient d’inventer.
+  motifs:
+  - reussite-devenue-catastrophe
+  - homme-providentiel

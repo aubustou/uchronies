@@ -22,13 +22,28 @@ premisse_complete: 'Le 14 août 1881, un médecin de la marine française prése
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: canon
   mise_en_avant: false
 classement:
   classe: IV
   periode: Révolution, Empire et XIXe siècle hors Commune
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - infrastructurelle
+  - economique
+  - scientifique
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes:
-    - la-compagnie-universelle-des-infrastructures-developpe-lascenseur-spatial-a-kourou
+  - la-compagnie-universelle-des-infrastructures-developpe-lascenseur-spatial-a-kourou
   collections: []
+editorial:
+  question_centrale: Peut-on dominer le monde en tenant ses passages plutôt que ses terres ?
+  singularite: La divergence tient à une hypothèse médicale prise au sérieux, non à une victoire militaire.
+  conflit_structurant: Un empire de passages dépend de tous ceux qu’il prétend relier.
+  motifs:
+  - empire-des-flux
+  - savoir-marginal
