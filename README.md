@@ -187,13 +187,76 @@ lieux_divergence:
 ```
 
 Le générateur charge le YAML avec PyYAML et vérifie la forme et les bornes des
-coordonnées à chaque construction du site. Le contrat complet est disponible
-dans [le schéma JSON Schema](schemas/fiche.schema.json).
+coordonnées à chaque construction du site.
 
-Pour une inspiration, renseignez son `oeuvre` et son `support` lorsque celui-ci
-est connu (`bande_dessinee`, `film`, `jeu_de_role`, `jeu_video`, `livre`,
-`magazine`, `serie_television` ou `chaine_youtube`). `auteur` désigne une
-personne, non le titre de l’œuvre.
+## Référence du schéma v2
+
+Le contrat qui fait foi est [`schemas/fiche.schema.json`](schemas/fiche.schema.json) ;
+cette section le décrit en français. Le schéma est fermé : un champ absent de
+ce tableau est refusé par `uchronies-verifier`.
+
+### Champs de premier niveau
+
+| Champ | Requis | Forme | Rôle |
+| --- | --- | --- | --- |
+| `schema_version` | oui | `2` | Version du contrat. |
+| `numero` | oui | chiffres | Numéro unique ; la centaine correspond à la classe. |
+| `slug` | oui | minuscules et tirets | Identifiant éditorial, cible des relations et des collections. Les URL restent `<classe>-<numero>`. |
+| `titre` | oui | texte | Titre affiché. |
+| `resume` | oui | texte | Divergence et conséquence principale, en une ou deux phrases. |
+| `date_divergence` | oui | `AAAA`, `AAAA-MM`, `AAAA-MM-JJ`, année négative | Alimente la frise, les filtres de période et la date affichée. |
+| `precision_date` | oui | `annee`, `mois`, `jour` | Doit correspondre à la précision réelle de `date_divergence`. |
+| `source_idee` | oui | bloc | Origine de l'idée. |
+| `publication` | oui | bloc | Statut et niveau éditorial. |
+| `classement` | oui | bloc | Classe et vocabulaires de filtre. |
+| `relations` | oui | bloc | Liens vers d'autres fiches et collections. |
+| `premisse_complete` | non | texte | Version développée de la prémisse ; à défaut, le site affiche `resume`. |
+| `lieux_divergence` | non | liste de blocs | Points géographiques portés par la mappemonde. |
+| `editorial` | non | bloc | Couche éditoriale ; obligatoire en `bibliotheque` et en `canon`. |
+| `revision` | non | bloc | Diagnostic d'une fiche à reprendre. |
+| `apport_original` | non | texte | Ce que la fiche ajoute à son inspiration. |
+| `entites` | non | objet libre | Personnages, peuples, puissances. Non validé et non affiché à ce jour. |
+| `jaquette` | non | objet libre | Réservé. Le site utilise le fichier `jaquette.png` ou `jaquette.webp` du dossier, pas ce champ. |
+
+### Vocabulaires fermés
+
+Toute valeur hors de ces listes fait échouer la validation.
+
+| Champ | Valeurs admises |
+| --- | --- |
+| `precision_date` | `annee`, `mois`, `jour` |
+| `publication.format` | `premisse`, `scenario` |
+| `publication.statut` | `brouillon`, `a_developper`, `a_revoir`, `publie`, `archive` |
+| `publication.niveau_editorial` | `atelier`, `bibliotheque`, `canon` |
+| `classement.plausibilite` | `historique`, `speculative`, `science_impossible`, `fantastique`, `metahistorique` |
+| `classement.echelle` | `locale`, `regionale`, `francaise`, `europeenne`, `mondiale`, `cosmique` |
+| `classement.dominantes` | `politique`, `militaire`, `economique`, `sociale`, `scientifique`, `culturelle`, `religieuse`, `institutionnelle`, `infrastructurelle` |
+| `classement.tonalites` | `optimiste`, `pessimiste`, `ambigue`, `satirique`, `tragique`, `epique` |
+| `source_idee.type` | `originale`, `inspiration`, `adaptation`, `autre` |
+| `source_idee.support` | `bande_dessinee`, `chaine_youtube`, `film`, `jeu_de_role`, `jeu_video`, `livre`, `magazine`, `serie_television` |
+| `revision.categorie` | `format`, `developpement` |
+
+`editorial.motifs` est le seul axe **ouvert** : ses valeurs sont déclarées dans
+[`motifs.yaml`](motifs.yaml) plutôt que dans le schéma.
+
+### Détail des blocs
+
+| Bloc | Champs | Notes |
+| --- | --- | --- |
+| `source_idee` | `type` (requis), `auteur`, `oeuvre`, `support`, `element` | `auteur` est requis pour `type: originale` et désigne une personne, jamais le titre d'une œuvre ; `oeuvre` et `support` décrivent une inspiration. |
+| `publication` | `format`, `statut`, `niveau_editorial` (requis), `mise_en_avant`, `date_creation`, `date_revision` | `mise_en_avant` choisit la vedette du canon et la bande voisine. Les deux dates ordonnent « Dernières publications ». |
+| `classement` | `classe` (requis), `periode`, `plausibilite`, `echelle`, `dominantes`, `tonalites` | `classe` est le chiffre romain de la classe ; `periode` est son libellé. |
+| `editorial` | `question_centrale`, `singularite`, `conflit_structurant`, `motifs` | `question_centrale`, `singularite` et `motifs` deviennent requis en `bibliotheque` et en `canon` ; `conflit_structurant` reste facultatif partout. |
+| `relations` | `variantes`, `scenarios_apparentes`, `collections` (les trois requis, éventuellement vides) | `variantes` est orienté ; `scenarios_apparentes` est réciproque ; `collections` doit refléter les collections qui citent la fiche. |
+| `revision` | `categorie`, `priorites`, `problemes` | Diagnostic affiché par la page Atelier. |
+| `lieux_divergence[]` | `nom`, `latitude`, `longitude` (requis), `commune`, `pays` | Latitude entre -90 et 90, longitude entre -180 et 180. |
+
+### Règle conditionnelle
+
+Une fiche en `bibliotheque` ou en `canon` doit porter un bloc `editorial`
+comportant au moins `question_centrale`, `singularite` et `motifs`. L'atelier
+reste au format minimal : c'est ce qui rend l'enrichissement soutenable sur
+258 fiches.
 
 ## Couche éditoriale et fiches à reprendre
 

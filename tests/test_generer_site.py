@@ -669,6 +669,33 @@ membres:
             with self.assertRaisesRegex(ValueError, "doivent être uniques"):
                 charge_collections(collections_dir)
 
+    def test_le_readme_documente_tout_le_schema_des_fiches(self) -> None:
+        """Le contrat et sa description en français ne peuvent pas diverger en silence."""
+        contrat = json.loads((RACINE_DEPOT / "schemas" / "fiche.schema.json").read_text(encoding="utf-8"))
+        readme = (RACINE_DEPOT / "README.md").read_text(encoding="utf-8")
+
+        champs: set[str] = set()
+        valeurs: set[str] = set()
+
+        def collecte(bloc: dict[str, object]) -> None:
+            for nom, propriete in bloc.get("properties", {}).items():
+                champs.add(nom)
+                if not isinstance(propriete, dict):
+                    continue
+                enumeration = propriete.get("enum") or propriete.get("items", {}).get("enum")
+                if enumeration:
+                    valeurs.update(str(valeur) for valeur in enumeration)
+
+        collecte(contrat)
+        for definition in contrat["$defs"].values():
+            collecte(definition)
+
+        non_documentes = sorted(nom for nom in champs if f"`{nom}`" not in readme)
+        vocabulaire_absent = sorted(valeur for valeur in valeurs if f"`{valeur}`" not in readme)
+
+        self.assertEqual(non_documentes, [], "champs du schéma absents du README")
+        self.assertEqual(vocabulaire_absent, [], "valeurs de vocabulaire fermé absentes du README")
+
     def test_les_schemas_embarques_restent_identiques_aux_contrats_du_corpus(self) -> None:
         """Une roue installée embarque les mêmes contrats que le dépôt."""
         for nom in ("fiche.schema.json", "collection.schema.json"):

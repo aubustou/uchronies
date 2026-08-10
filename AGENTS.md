@@ -103,7 +103,9 @@ and is then reciprocal. A weak fiche keeps its place with
 `statut: a_revoir` plus a `revision` block whose `categorie` (`format` or
 `developpement`) selects its Atelier diagnostic column.
 
-The reference contract is [schemas/fiche.schema.json](schemas/fiche.schema.json).
+The reference contract is [schemas/fiche.schema.json](schemas/fiche.schema.json);
+[README.md](README.md#référence-du-schéma-v2) describes every field and closed
+vocabulary in French, and a test fails when the two drift apart.
 Collections live in `collections/*.yaml`; their members use editorial slugs and
 must be reflected by `relations.collections`. See [schemas/collection.schema.json](schemas/collection.schema.json).
 `relations.variantes` is directional: a variant points to its canonical scenario;
