@@ -14,9 +14,10 @@ directory may contain `sources.md` for its bibliography.
 editorial home page (`index.html`), one page per scenario
 (`scenarios/<classe>-<numero>.html`), one per collection
 (`collections/<id>.html`), one per structural motif
-(`parcours/<motif>.html`), and — in `--mode atelier` only — `atelier.html`.
-Its default output, `site_uchronies/`, and the CI output, `public/`, are
-generated files; do not edit them by hand. `uchronies-renumeroter` renames scenario directories
+(`parcours/<motif>.html`), and `atelier.html`, linked from every page. The
+Atelier page is public; only the generation prompts and their copy buttons are
+restricted to `--mode atelier`. Its default output, `site_uchronies/`, and the
+CI output, `public/`, are generated files; do not edit them by hand. `uchronies-renumeroter` renames scenario directories
 and rewrites their metadata after a numbering change. The original working
 material is in `uchronies_classees_discussion.md`.
 

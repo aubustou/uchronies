@@ -251,24 +251,37 @@ membres:
 
             fiche_publique = (publication / "scenarios" / "01-100.html").read_text(encoding="utf-8")
             fiche_atelier = (atelier / "scenarios" / "01-100.html").read_text(encoding="utf-8")
-            accueil_publique = (publication / "index.html").read_text(encoding="utf-8")
-            page_atelier = (atelier / "atelier.html").read_text(encoding="utf-8")
+            atelier_local = (atelier / "atelier.html").read_text(encoding="utf-8")
             self.assertTrue((atelier / "assets" / "atelier.js").is_file())
-            self.assertFalse((publication / "atelier.html").exists())
 
             self.genere(atelier)
             self.assertFalse((atelier / "assets" / "atelier.js").exists())
-            self.assertFalse((atelier / "atelier.html").exists())
 
         self.assertNotIn("Générer le prompt", fiche_publique)
         self.assertNotIn("Source de l’idée", fiche_publique)
         self.assertNotIn("atelier.js", fiche_publique)
-        self.assertNotIn("atelier.html", accueil_publique)
         self.assertIn("Générer le prompt", fiche_atelier)
         self.assertIn("Coulisses de production", fiche_atelier)
         self.assertIn("atelier.js", fiche_atelier)
-        self.assertIn("Prompt de préparation d’un scénario", page_atelier)
-        self.assertIn("Note exploratoire plutôt que scénario.", page_atelier)
+        self.assertIn("Prompt de préparation d’un scénario", atelier_local)
+        self.assertIn("Note exploratoire plutôt que scénario.", atelier_local)
+
+    def test_l_atelier_est_public_mais_sans_outil_de_production(self) -> None:
+        """La page Atelier est publiée et accessible ; seul le prompt reste local."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            publication = Path(dossier_temporaire) / "publication"
+            self.genere(publication)
+            accueil = (publication / "index.html").read_text(encoding="utf-8")
+            atelier = (publication / "atelier.html").read_text(encoding="utf-8")
+
+        self.assertIn('<a href="atelier.html">Atelier</a>', accueil)
+        self.assertIn('<a href="atelier.html">Atelier &amp; coulisses</a>', accueil)
+        self.assertIn("À reprendre en priorité", atelier)
+        self.assertIn("Fiches en chantier", atelier)
+        self.assertIn("Note exploratoire plutôt que scénario.", atelier)
+        self.assertNotIn("Prompt de préparation", atelier)
+        self.assertNotIn("copier-texte", atelier)
+        self.assertNotIn("atelier.js", atelier)
 
     def test_les_modeles_webp_sont_partages_par_les_premisses(self) -> None:
         """Une prémisse reçoit un modèle partagé plutôt qu'une copie PNG par slug."""
