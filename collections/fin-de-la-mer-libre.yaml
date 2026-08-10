@@ -1,0 +1,32 @@
+id: fin-de-la-mer-libre
+type: cycle
+titre: La fin de la mer libre
+resume: Après la prolifération de mines autonomes, l’humanité réorganise ses routes, ses réseaux et ses souverainetés autour d’une mer devenue impraticable.
+question_centrale: Que devient le monde lorsque la mer cesse d’être une infrastructure fiable ?
+presentation: chronologique
+niveau_editorial: atelier
+membres:
+  - scenario: une-joint-venture-sino-chinoise-developpe-une-usine-automatisee-flottante
+    position: 1
+    role: L’accident qui ferme la mer.
+  - scenario: la-derniere-route-maritime
+    position: 2
+    role: Le commerce maritime sous contrôle.
+  - scenario: l-empire-des-rails
+    position: 3
+    role: Le basculement vers les réseaux terrestres.
+  - scenario: les-etats-corridors
+    position: 4
+    role: La souveraineté par le transit.
+  - scenario: le-dernier-cablier
+    position: 5
+    role: La dernière liaison sous-marine.
+  - scenario: les-seigneurs-du-signal
+    position: 6
+    role: La souveraineté satellitaire.
+  - scenario: les-royaumes-immobiles
+    position: 7
+    role: Les capitales géostationnaires.
+  - scenario: la-mer-redevient-connaissable
+    position: 8
+    role: La reconquête statistique de la mer.

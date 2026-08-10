@@ -1,0 +1,12 @@
+schema_version: 2
+numero: '221'
+slug: le-prophete-sans-royaume
+titre: Le Prophète sans royaume
+resume: Mahomet fonde un mouvement chrétien dissident sans État, fiscalité ni succession souveraine.
+date_divergence: '0622'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: Après sa mort, les Muhammadiens deviennent une grande hérésie chrétienne orientale, faite de prédicateurs, d’ascétisme et de révoltes occasionnelles.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: II, periode: Moyen Âge}
+relations: {variantes: [], scenarios_apparentes: [], collections: []}

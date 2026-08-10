@@ -1,0 +1,12 @@
+schema_version: 2
+numero: '145'
+slug: jerusalem-obtient-la-primaute
+titre: Jérusalem obtient la primauté
+resume: Le concile de Constantinople donne à Jérusalem la première place parmi les sièges chrétiens.
+date_divergence: '0381'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: Le lieu des origines plutôt que la puissance impériale devient la mesure de l’autorité chrétienne.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: I, periode: Antiquité}
+relations: {variantes: [], scenarios_apparentes: [], collections: []}

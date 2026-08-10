@@ -1,0 +1,12 @@
+schema_version: 2
+numero: '128'
+slug: le-christianisme-et-le-judaisme-restent-des-traditions-interpretatives-orales
+titre: Le christianisme et le judaïsme restent des traditions interprétatives orales
+resume: L’autorité religieuse appartient aux chaînes de récitation plutôt qu’à un texte définitivement fixé.
+date_divergence: '0070'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: Les conciles confrontent des mémoires vivantes et la destruction d’une communauté peut supprimer définitivement une version du passé.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: I, periode: Antiquité}
+relations: {variantes: [], scenarios_apparentes: [], collections: []}

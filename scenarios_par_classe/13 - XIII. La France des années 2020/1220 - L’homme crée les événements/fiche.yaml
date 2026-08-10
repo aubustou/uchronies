@@ -1,0 +1,16 @@
+schema_version: 2
+numero: '1220'
+slug: l-homme-cree-les-evenements
+titre: L’homme crée les événements
+resume: En 2026, une personnalité exceptionnellement gaullienne impose à la France une trajectoire que ses institutions ne rendaient pas probable.
+date_divergence: '2026'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: >-
+  Une personnalité exceptionnellement gaullienne apparaît en 2026 et impose une
+  trajectoire que les structures politiques ne rendaient pas probable. Le récit
+  examine ses décisions, ses intuitions et ses défauts irremplaçables.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: XIII, periode: La France des années 2020}
+editorial: {motifs: [homme-providentiel]}
+relations: {variantes: [], scenarios_apparentes: [], collections: []}

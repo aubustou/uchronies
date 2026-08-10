@@ -1,0 +1,12 @@
+schema_version: 2
+numero: '138'
+slug: les-fonctions-des-dieux-deviennent-des-institutions
+titre: Les fonctions des dieux deviennent des institutions
+resume: Les divinités disparaissent mais leurs fonctions sociales deviennent des institutions.
+date_divergence: '0380'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: Le dieu guérisseur devient un hôpital, la divinité des sources une confrérie hydraulique et le dieu des marchands un tribunal commercial.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: I, periode: Antiquité}
+relations: {variantes: [], scenarios_apparentes: [], collections: []}

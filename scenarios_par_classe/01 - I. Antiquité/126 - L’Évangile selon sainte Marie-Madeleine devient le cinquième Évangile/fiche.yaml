@@ -1,0 +1,12 @@
+schema_version: 2
+numero: '126'
+slug: l-evangile-selon-sainte-marie-madeleine-devient-le-cinquieme-evangile
+titre: L’Évangile selon sainte Marie-Madeleine devient le cinquième Évangile
+resume: Le christianisme possède un Pentévangile où Marie-Madeleine est l’autorité du témoignage pascal.
+date_divergence: '0100'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: La rivalité entre Pierre et Marie entre au cœur du canon au lieu d’être rejetée dans les marges.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: I, periode: Antiquité}
+relations: {variantes: [], scenarios_apparentes: [], collections: []}

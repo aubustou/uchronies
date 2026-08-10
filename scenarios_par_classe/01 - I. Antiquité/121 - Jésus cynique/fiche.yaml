@@ -1,0 +1,12 @@
+schema_version: 2
+numero: '121'
+slug: jesus-cynique
+titre: Jésus cynique
+resume: Le mouvement chrétien privilégie la pauvreté, la provocation et l’itinérance.
+date_divergence: '0030'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: Difficilement institutionnalisable, le mouvement produit des confréries errantes plutôt qu’une Église impériale.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: I, periode: Antiquité}
+relations: {variantes: [], scenarios_apparentes: [], collections: []}

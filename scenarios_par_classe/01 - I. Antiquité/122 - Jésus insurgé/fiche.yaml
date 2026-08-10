@@ -1,0 +1,12 @@
+schema_version: 2
+numero: '122'
+slug: jesus-insurge
+titre: Jésus insurgé
+resume: La mémoire de Jésus devient celle d’un chef de résistance.
+date_divergence: '0030'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: Après la destruction de Jérusalem, le mouvement choisit entre revanche, clandestinité et interprétation eschatologique de la défaite.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: I, periode: Antiquité}
+relations: {variantes: [], scenarios_apparentes: [], collections: []}
