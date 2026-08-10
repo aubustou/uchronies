@@ -26,6 +26,9 @@ uchronies = ["schemas/*.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+# Impose le src de ce dépôt : sans cela, une installation éditable pointant vers
+# une autre copie du projet ferait passer les tests contre le mauvais code.
+pythonpath = ["src"]
 
 [tool.ruff]
 target-version = "py311"

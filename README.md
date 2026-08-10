@@ -11,7 +11,7 @@ python -m pip install -e .
 uchronies-generer
 ```
 
-Le site statique est créé dans `site_uchronies/index.html`. Ouvrez ce fichier dans un navigateur pour parcourir les résumés et rechercher une uchronie. Les outils de génération restent disponibles localement avec `uchronies-generer --mode atelier`.
+Le site statique est créé dans `site_uchronies/index.html`. Ouvrez ce fichier dans un navigateur pour parcourir les résumés et rechercher une uchronie. La génération produit une seule sortie : tout le site, outils de production compris.
 
 Par défaut, les commandes lisent `scenarios_par_classe` dans le dossier courant. Depuis un autre emplacement, indiquez le corpus explicitement, par exemple `uchronies-generer --source C:\chemin\vers\scenarios_par_classe`.
 
@@ -38,12 +38,12 @@ L'accueil hiérarchise les fiches selon `publication.niveau_editorial` :
 Les parcours sont dérivés des `editorial.motifs` ; l'accueil n'annonce que les
 motifs partagés par au moins deux scénarios.
 
-La page `atelier.html` est publiée, et accessible depuis la navigation et le
-pied de page de toutes les pages. Elle montre les fiches à reprendre, les
-fiches en chantier et la fabrique du site. Les outils de production — le
-prompt de génération d'une fiche, le prompt de préparation d'un scénario et
-leurs boutons de copie — ne sont produits qu'en `--mode atelier` : le site
-public n'en contient jamais.
+La page `atelier.html` est accessible depuis la navigation et le pied de page
+de toutes les pages. Elle montre les fiches à reprendre, les fiches en
+chantier et la fabrique du site. Les outils de production — le prompt de
+préparation d'un scénario sur l'Atelier, le prompt de génération dans les
+coulisses de chaque fiche, et leurs boutons de copie — font partie du site
+généré.
 
 Les « scénarios apparentés » d'une fiche sont eux aussi déduits : ils viennent
 des collections auxquelles elle appartient et des motifs qu'elle partage,
@@ -113,7 +113,7 @@ conserve le texte du scénario intact.
    l'image directement, fournis un prompt d'image détaillé prêt à l'emploi et
    indique clairement qu'il reste à créer `jaquette.png`.
 6. Vérifie le résultat avec `uchronies-verifier`, puis génère le site
-   avec `uchronies-generer --mode publication --sortie public`. Ne modifie jamais à la main
+   avec `uchronies-generer --sortie public`. Ne modifie jamais à la main
    `public/` ni `site_uchronies/`.
 
 Termine par un compte rendu concis : fichiers créés ou modifiés, date retenue

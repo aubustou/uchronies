@@ -800,8 +800,8 @@ def url_site() -> str:
     return os.environ.get("CI_PAGES_URL", URL_SITE_DEFAUT).rstrip("/")
 
 
-def navigation_html(prefixe: str, active: str, mode: str) -> str:
-    """Construit la navigation principale, atelier compris."""
+def navigation_html(prefixe: str, active: str) -> str:
+    """Construit la navigation principale."""
     entrees = [
         ("accueil", f"{prefixe}index.html", "Accueil"),
         ("catalogue", f"{prefixe}index.html#catalogue", "Catalogue"),
@@ -823,7 +823,6 @@ def page_html(
     image_partage: str | None = None,
     prefixe: str = "",
     version_assets: str = "",
-    mode: str = "publication",
     nav_active: str = "",
 ) -> str:
     """Construit une page avec les métadonnées nécessaires à son partage."""
@@ -837,27 +836,20 @@ def page_html(
         if image_partage
         else '<meta name="twitter:card" content="summary">'
     )
-    script_atelier = f'<script src="{prefixe}assets/atelier.js{suffixe_assets}"></script>' if mode == "atelier" else ""
     lien_atelier = f' <a href="{prefixe}atelier.html">Atelier &amp; coulisses</a>.'
     return f"""<!doctype html>
 <html lang=\"fr\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">
 <title>{html.escape(titre_complet)}</title><meta name=\"description\" content=\"{html.escape(description, quote=True)}\"><link rel=\"canonical\" href=\"{html.escape(url_publique, quote=True)}\"><meta property=\"og:type\" content=\"website\"><meta property=\"og:locale\" content=\"fr_FR\"><meta property=\"og:site_name\" content=\"Uchronies françaises\"><meta property=\"og:title\" content=\"{html.escape(titre_complet, quote=True)}\"><meta property=\"og:description\" content=\"{html.escape(description, quote=True)}\"><meta property=\"og:url\" content=\"{html.escape(url_publique, quote=True)}\">{image_html}<meta name=\"twitter:title\" content=\"{html.escape(titre_complet, quote=True)}\"><meta name=\"twitter:description\" content=\"{html.escape(description, quote=True)}\"><script>try{{if(localStorage.getItem('theme')==='clair')document.documentElement.dataset.theme='clair';}}catch{{}}</script><link rel=\"stylesheet\" href=\"{prefixe}assets/style.css{suffixe_assets}\"></head>
-<body><header><a class=\"marque\" href=\"{prefixe}index.html\">Uchronies</a><span>Atlas de divergences historiques</span>{navigation_html(prefixe, nav_active, mode)}<button class=\"theme-toggle\" type=\"button\" aria-pressed=\"false\">Passer au mode clair</button></header>
-<main>{contenu}</main><footer>Site statique généré depuis les dossiers de scénarios.{lien_atelier} <a href=\"{URL_DEPOT}\" rel=\"noopener noreferrer\" target=\"_blank\">Voir le dépôt sur GitLab</a>.</footer><script src="{prefixe}assets/app.js{suffixe_assets}"></script>{script_atelier}</body></html>"""
+<body><header><a class=\"marque\" href=\"{prefixe}index.html\">Uchronies</a><span>Atlas de divergences historiques</span>{navigation_html(prefixe, nav_active)}<button class=\"theme-toggle\" type=\"button\" aria-pressed=\"false\">Passer au mode clair</button></header>
+<main>{contenu}</main><footer>Site statique généré depuis les dossiers de scénarios.{lien_atelier} <a href=\"{URL_DEPOT}\" rel=\"noopener noreferrer\" target=\"_blank\">Voir le dépôt sur GitLab</a>.</footer><script src="{prefixe}assets/app.js{suffixe_assets}"></script></body></html>"""
 
 
-def ecrit_ressources(sortie: Path, mode: str, ressources_source_dir: Path) -> str:
+def ecrit_ressources(sortie: Path, ressources_source_dir: Path) -> str:
     """Copie les ressources statiques et retourne leur empreinte de cache."""
     assets = sortie / "assets"
     assets.mkdir(parents=True, exist_ok=True)
-    noms = ["style.css", "app.js"]
-    if mode == "atelier":
-        noms.append("atelier.js")
-    else:
-        atelier = assets / "atelier.js"
-        if atelier.is_file():
-            atelier.unlink()
     contenu = b""
+    noms = ["style.css", "app.js"]
     for nom in noms:
         source = ressources_source_dir / nom
         if not source.is_file():
@@ -1266,7 +1258,6 @@ def page_fiche(
     par_slug_editorial: dict[str, Uchronie],
     collections_par_slug: dict[str, list[dict[str, object]]],
     motifs: dict[str, list[Uchronie]],
-    mode: str,
 ) -> str:
     """Assemble une fiche : en-tête éditorial, sommaire, texte et apparentés."""
     scenario_html, titres = scenarios_vers_html(uchronie.scenarios, uchronie.slug, uchronie.titre)
@@ -1296,17 +1287,13 @@ def page_fiche(
         if uchronie.sources
         else ""
     )
-    coulisses = (
-        f"""<details class="coulisses"><summary>Coulisses de production — source de l’idée, prompt de génération, pipeline</summary>
+    coulisses = f"""<details class="coulisses"><summary>Coulisses de production — source de l’idée, prompt de génération, pipeline</summary>
 <div class="coulisses-corps">
 <p><span class="fait-cle">Source de l’idée</span> · {html.escape(uchronie.source_idee)}</p>
 <p><span class="fait-cle">Pipeline</span> · fiche validée par <code>uchronies-verifier</code>, site généré par <code>uchronies-generer</code>.</p>
 <button class="action generer-prompt" type="button" data-titre="{html.escape(uchronie.titre, quote=True)}" data-premisse="{html.escape(premisse, quote=True)}" data-classe="{html.escape(uchronie.classe, quote=True)}">Générer le prompt</button>
 <section class="prompt-genere" hidden aria-live="polite"><h2>Prompt de génération</h2><textarea class="prompt-texte" readonly aria-label="Prompt de génération"></textarea><button class="action copier-prompt" type="button">Copier le prompt</button></section>
 </div></details>"""
-        if mode == "atelier"
-        else ""
-    )
     etat = "Scénario disponible" if uchronie.developpe else "Prémisse publiée"
     return f"""<article class="fiche" data-slug-editorial="{html.escape(uchronie.slug_editorial, quote=True)}">
 <p class="fil"><a href="../index.html">Accueil</a> · <a href="../index.html#catalogue">{html.escape(uchronie.classe)}</a> · <span>Scénario {html.escape(uchronie.identifiant)}</span></p>
@@ -1369,12 +1356,8 @@ def page_parcours(motif: str, membres: list[Uchronie], rendu: Rendu) -> str:
 </article>"""
 
 
-def page_atelier(rendu: Rendu, uchronies: list[Uchronie], mode: str) -> str:
-    """Assemble l'atelier : diagnostics, fiches en chantier et outils de production.
-
-    La page est publique ; seul le prompt de préparation et son bouton de copie
-    restent réservés au mode atelier, comme sur les fiches.
-    """
+def page_atelier(rendu: Rendu, uchronies: list[Uchronie]) -> str:
+    """Assemble l'atelier : diagnostics, fiches en chantier et outils de production."""
     atelier = [uchronie for uchronie in uchronies if uchronie.niveau == "atelier"]
     a_developper = [uchronie for uchronie in atelier if uchronie.statut == "a_developper"]
     a_reprendre = [uchronie for uchronie in uchronies if uchronie.statut == "a_revoir"]
@@ -1409,16 +1392,12 @@ def page_atelier(rendu: Rendu, uchronies: list[Uchronie], mode: str) -> str:
     )
     reste = max(len(a_developper) - 36, 0)
     note_reste = f'<p class="note">… et {reste} autres prémisses en attente de développement.</p>' if reste else ""
-    prompt = (
-        f"""<div class="panneau panneau-accent">
+    prompt = f"""<div class="panneau panneau-accent">
 <p class="etiquette">Prompt de préparation d’un scénario</p>
 <p class="note">À joindre avec le Markdown du scénario pour préparer fiche, jaquette et lieux.</p>
 <textarea class="prompt-texte prompt-preparation" readonly aria-label="Prompt de préparation d’un scénario">{html.escape(PROMPT_PREPARATION)}</textarea>
 <button class="action copier-texte" type="button" data-cible=".prompt-preparation">Copier le prompt</button>
 </div>"""
-        if mode == "atelier"
-        else ""
-    )
     return f"""<section class="hero">
 <p class="surtitre">Coulisses du projet</p>
 <h1>L’Atelier</h1>
@@ -1461,10 +1440,8 @@ def nettoie_pages(dossier: Path, attendues: set[str]) -> None:
             ancienne_page.unlink()
 
 
-def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -> None:
-    """Génère le site public ou sa variante locale d'atelier."""
-    if mode not in {"publication", "atelier"}:
-        raise ValueError("Le mode doit être 'publication' ou 'atelier'.")
+def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
+    """Génère le site statique complet."""
     source = source.resolve()
     racine = source.parent
     jaquettes_defaut_dir = racine / "assets" / "jaquettes-defaut"
@@ -1478,7 +1455,7 @@ def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -
     if not classes:
         raise RuntimeError("Aucune classe n'a été trouvée.")
     sortie.mkdir(parents=True, exist_ok=True)
-    version_assets = ecrit_ressources(sortie, mode, ressources_source_dir)
+    version_assets = ecrit_ressources(sortie, ressources_source_dir)
     jaquettes = copie_jaquettes(uchronies, sortie, jaquettes_defaut_dir)
     jaquette_accueil = next(
         (uchronie for uchronie in uchronies if jaquette_partageable(uchronie, jaquettes_defaut_dir)), None
@@ -1505,7 +1482,7 @@ def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -
         (pages / f"{uchronie.slug}.html").write_text(
             page_html(
                 uchronie.titre,
-                page_fiche(rendu_fiche, uchronie, par_slug_editorial, collections_par_slug, motifs, mode),
+                page_fiche(rendu_fiche, uchronie, par_slug_editorial, collections_par_slug, motifs),
                 uchronie.resume,
                 f"scenarios/{uchronie.slug}.html",
                 f"{url_site()}/{jaquettes[uchronie.slug].chemin}"
@@ -1513,7 +1490,6 @@ def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -
                 else None,
                 "../",
                 version_assets,
-                mode,
                 "catalogue",
             ),
             encoding="utf-8",
@@ -1537,7 +1513,6 @@ def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -
                 None,
                 "../",
                 version_assets,
-                mode,
                 "parcours",
             ),
             encoding="utf-8",
@@ -1554,7 +1529,6 @@ def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -
                 None,
                 "../",
                 version_assets,
-                mode,
                 "parcours",
             ),
             encoding="utf-8",
@@ -1569,7 +1543,6 @@ def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -
             "",
             image_accueil,
             version_assets=version_assets,
-            mode=mode,
             nav_active="accueil",
         ),
         encoding="utf-8",
@@ -1578,12 +1551,11 @@ def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -
     (sortie / "atelier.html").write_text(
         page_html(
             "L’Atelier",
-            page_atelier(rendu_accueil, uchronies, mode),
+            page_atelier(rendu_accueil, uchronies),
             "Idées brutes, fiches en chantier et scénarios à reprendre de l’atlas des uchronies.",
             "atelier.html",
             None,
             version_assets=version_assets,
-            mode=mode,
             nav_active="atelier",
         ),
         encoding="utf-8",
@@ -1598,11 +1570,10 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Génère le site des uchronies.")
     parser.add_argument("--source", type=Path, default=SOURCE_DIR, help="dossier scenarios_par_classe à utiliser")
     parser.add_argument("--sortie", type=Path, help="dossier de sortie (défaut : site_uchronies)")
-    parser.add_argument("--mode", choices=("publication", "atelier"), default="publication")
     args = parser.parse_args()
     source = args.source.resolve()
     sortie = args.sortie.resolve() if args.sortie else source.parent / "site_uchronies"
-    genere(sortie, args.mode, source)
+    genere(sortie, source)
 
 
 if __name__ == "__main__":
