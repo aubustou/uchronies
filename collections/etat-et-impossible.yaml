@@ -1,0 +1,20 @@
+id: etat-et-impossible
+type: constellation
+titre: L’État et l’impossible
+resume: L’État intègre des méthodes, des savoirs et des techniques qui excèdent son administration ordinaire.
+question_centrale: Jusqu’où un État peut-il devenir efficace sans devenir autre chose qu’un État ?
+presentation: constellation
+niveau_editorial: atelier
+membres:
+  - scenario: lavoisier-prend-le-controle-scientifique-de-la-revolution
+    position: 1
+    role: La mesure devient gouvernement.
+  - scenario: jacques-bergier-devient-leminence-grise-de-la-france
+    position: 2
+    role: Le signal faible entre dans l’appareil d’État.
+  - scenario: la-france-devient-le-premier-etat-gouverne-par-internet
+    position: 3
+    role: Le gouvernement devient plateforme.
+  - scenario: le-colbertisme-nucleaire-et-algorithmique
+    position: 4
+    role: Le calcul devient souveraineté.

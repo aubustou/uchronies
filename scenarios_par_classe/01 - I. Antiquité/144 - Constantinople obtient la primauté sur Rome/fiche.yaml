@@ -9,4 +9,4 @@ source_idee: {type: originale, auteur: moi}
 premisse_complete: La primauté religieuse suit l’Empire et fait de Constantinople le centre de gravité de la chrétienté.
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: I, periode: Antiquité}
-relations: {variantes: [], scenarios_apparentes: [], collections: []}
+relations: {variantes: [], scenarios_apparentes: [], collections: [christianismes-que-les-conciles-ont-empeches]}

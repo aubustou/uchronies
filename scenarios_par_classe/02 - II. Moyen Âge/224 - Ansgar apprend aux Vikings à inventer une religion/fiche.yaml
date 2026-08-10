@@ -12,4 +12,4 @@ premisse_complete: >-
   risquent de supprimer le monde viking qui l’a engendrée.
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: II, periode: Moyen Âge}
-relations: {variantes: [], scenarios_apparentes: [], collections: []}
+relations: {variantes: [], scenarios_apparentes: [], collections: [religions-de-la-route]}

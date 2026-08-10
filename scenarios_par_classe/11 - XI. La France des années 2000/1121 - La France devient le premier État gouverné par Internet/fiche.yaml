@@ -20,4 +20,4 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections: []
+  collections: [etat-et-impossible]

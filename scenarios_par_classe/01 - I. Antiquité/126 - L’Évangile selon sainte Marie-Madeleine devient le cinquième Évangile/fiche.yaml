@@ -9,4 +9,4 @@ source_idee: {type: originale, auteur: moi}
 premisse_complete: La rivalité entre Pierre et Marie entre au cœur du canon au lieu d’être rejetée dans les marges.
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: I, periode: Antiquité}
-relations: {variantes: [], scenarios_apparentes: [], collections: []}
+relations: {variantes: [], scenarios_apparentes: [], collections: [evangiles-divergents]}

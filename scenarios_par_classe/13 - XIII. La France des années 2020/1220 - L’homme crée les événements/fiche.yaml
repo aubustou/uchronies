@@ -13,4 +13,4 @@ premisse_complete: >-
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: XIII, periode: La France des années 2020}
 editorial: {motifs: [homme-providentiel]}
-relations: {variantes: [], scenarios_apparentes: [], collections: []}
+relations: {variantes: [], scenarios_apparentes: [], collections: [deux-theories-de-l-homme-providentiel]}

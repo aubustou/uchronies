@@ -41,7 +41,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections: []
+  collections: [empires-des-flux]
 editorial:
   question_centrale: Une révolution peut-elle durer en devenant une infrastructure ?
   singularite: La Commune survit non par la victoire mais par le sous-sol qu’elle administre.
