@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '721'
+slug: le-massilia-emporte-la-republique
+titre: Le Massilia emporte la République
+resume: Le paquebot *Massilia* quitte Bordeaux vingt-quatre heures plus tôt avec non seulement Mandel, Daladier et quelques parlementaires, mais une majorité de députés, plusieurs ministres et le président de la République Albert Lebrun.
+date_divergence: 1940-06
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le paquebot *Massilia* quitte Bordeaux vingt-quatre heures plus tôt avec non seulement Mandel, Daladier et quelques parlementaires, mais une majorité de députés, plusieurs ministres et le président de la République Albert Lebrun.
+
+
+  À Alger, l’Assemblée vote la poursuite de la guerre. Le régime de Vichy n’est plus juridiquement le gouvernement français, mais une administration métropolitaine installée sous la protection allemande. De Gaulle doit désormais choisir entre servir une République légalement survivante ou construire son propre pouvoir à Londres.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

@@ -1,0 +1,32 @@
+schema_version: 2
+numero: '1104'
+slug: dailymotion-devient-le-youtube-europeen
+titre: Dailymotion devient le YouTube européen
+resume: En 2013, au lieu de simplement bloquer son rachat par Yahoo, Arnaud Montebourg force Orange, Canal+, Deezer et plusieurs groupes audiovisuels européens à fusionner leurs activités numériques autour de Dailymotion. L’intervention réelle de Montebourg contre la vente fournit ici le point de départ. ([Le Progrès](https://www.leprogres.fr/france-monde/2013/05/01/montebourg-a-fait-barrage-a-yahoo-pour-maintenir-francais-dailymotion))
+date_divergence: 2013-05
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 2013, au lieu de simplement bloquer son rachat par Yahoo, Arnaud Montebourg force Orange, Canal+, Deezer et plusieurs groupes audiovisuels européens à fusionner leurs activités numériques autour de Dailymotion. L’intervention réelle de Montebourg contre la vente fournit ici le point de départ. ([Le Progrès](https://www.leprogres.fr/france-monde/2013/05/01/montebourg-a-fait-barrage-a-yahoo-pour-maintenir-francais-dailymotion))
+
+
+  La nouvelle plateforme obtient les droits du football français, de l’Eurovision, du Festival de Cannes et de nombreuses télévisions publiques européennes. Ses algorithmes sont développés à Paris et ses règles de modération obéissent au droit français.
+
+
+  Au lieu de devenir des auxiliaires de YouTube, les vidéastes européens vivent dans un écosystème concurrent : moins rentable, plus réglementé, mais culturellement autonome.
+
+
+  Le conflit central ne porte plus sur l’indépendance de la Corse, mais sur une question typique des années 2010 : **qui gouverne les images vues chaque jour par deux cents millions d’Européens ?**'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XII
+  periode: La France des années 2010
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

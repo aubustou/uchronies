@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '737'
+slug: la-penicilline-nait-a-lyon
+titre: La pénicilline naît à Lyon
+resume: Des biologistes lyonnais travaillant pour les laboratoires Rhône-Poulenc parviennent à produire industriellement un antibiotique dérivé des travaux britanniques. La découverte est dissimulée aux Allemands et réservée aux réseaux résistants.
+date_divergence: '1942'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Des biologistes lyonnais travaillant pour les laboratoires Rhône-Poulenc parviennent à produire industriellement un antibiotique dérivé des travaux britanniques. La découverte est dissimulée aux Allemands et réservée aux réseaux résistants.
+
+
+  Les maquis disposent d’un avantage médical décisif, mais un marché noir se développe. Médecins, industriels et chefs résistants doivent décider qui mérite les doses : combattants blessés, enfants malades, prisonniers allemands ou clients capables de payer.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

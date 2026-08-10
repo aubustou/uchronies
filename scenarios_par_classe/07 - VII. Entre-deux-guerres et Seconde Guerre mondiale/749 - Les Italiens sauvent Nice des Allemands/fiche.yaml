@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '749'
+slug: les-italiens-sauvent-nice-des-allemands
+titre: Les Italiens sauvent Nice des Allemands
+resume: En 1943, l’armée italienne présente dans les Alpes-Maritimes refuse de livrer aux Allemands les réfugiés juifs et les antifascistes placés sous sa protection. Après l’armistice italien, plusieurs régiments rejoignent les résistants français au lieu de se disperser.
+date_divergence: 1943-09
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 1943, l’armée italienne présente dans les Alpes-Maritimes refuse de livrer aux Allemands les réfugiés juifs et les antifascistes placés sous sa protection. Après l’armistice italien, plusieurs régiments rejoignent les résistants français au lieu de se disperser.
+
+
+  Nice devient une enclave franco-italienne assiégée, défendue par des soldats monarchistes italiens, des communistes, des policiers français et des réfugiés. Après la guerre, Rome et Paris se disputent la mémoire — et peut-être le contrôle — de cette étrange république de frontière.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

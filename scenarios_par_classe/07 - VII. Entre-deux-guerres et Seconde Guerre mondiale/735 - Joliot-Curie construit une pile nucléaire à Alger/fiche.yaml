@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '735'
+slug: joliot-curie-construit-une-pile-nucleaire-a-alger
+titre: Joliot-Curie construit une pile nucléaire à Alger
+resume: Frédéric Joliot-Curie quitte la France avec les stocks d’eau lourde, plusieurs spécialistes du Collège de France et des documents sur la réaction en chaîne. Plutôt que de tout remettre aux Britanniques, le groupe s’installe en Algérie.
+date_divergence: '1940'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Frédéric Joliot-Curie quitte la France avec les stocks d’eau lourde, plusieurs spécialistes du Collège de France et des documents sur la réaction en chaîne. Plutôt que de tout remettre aux Britanniques, le groupe s’installe en Algérie.
+
+
+  La France libre devient un partenaire scientifique indispensable du projet atomique allié. De Gaulle apprend dès 1942 que la guerre peut aboutir à une arme capable de détruire une ville et exige une participation française aux décisions nucléaires.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

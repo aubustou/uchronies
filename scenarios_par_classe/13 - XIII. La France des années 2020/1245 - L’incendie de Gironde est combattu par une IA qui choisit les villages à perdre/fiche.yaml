@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '1245'
+slug: lincendie-de-gironde-est-combattu-par-une-ia-qui-choisit-les-villages-a-perdre
+titre: L’incendie de Gironde est combattu par une IA qui choisit les villages à perdre
+resume: Face à plusieurs fronts simultanés, un système expérimental calcule quelles zones doivent être abandonnées pour sauver le maximum de personnes, de forêts et d’infrastructures.
+date_divergence: 2022-07
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Face à plusieurs fronts simultanés, un système expérimental calcule quelles zones doivent être abandonnées pour sauver le maximum de personnes, de forêts et d’infrastructures.
+
+
+  Ses décisions sont efficaces. Elles condamnent pourtant délibérément deux villages. Les habitants sauvés doivent ensuite vivre avec le fait qu’une machine a choisi leur survie plutôt que celle de leurs voisins.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '732'
+slug: air-france-refuse-larmistice
+titre: Air France refuse l’armistice
+resume: Une grande partie des pilotes, mécaniciens et hydravions d’Air France reçoit l’ordre de rejoindre Alger plutôt que de rester sous contrôle de Vichy. Les lignes commerciales africaines sont transformées en réseau militaire.
+date_divergence: '1940'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Une grande partie des pilotes, mécaniciens et hydravions d’Air France reçoit l’ordre de rejoindre Alger plutôt que de rester sous contrôle de Vichy. Les lignes commerciales africaines sont transformées en réseau militaire.
+
+
+  La France libre dispose dès 1941 d’une aviation de transport reliant Dakar, Brazzaville, Beyrouth, Madagascar et Londres. Cette « France des escales » échappe en partie à de Gaulle et donne aux pilotes civils, aux compagnies coloniales et aux gouverneurs locaux un pouvoir considérable.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

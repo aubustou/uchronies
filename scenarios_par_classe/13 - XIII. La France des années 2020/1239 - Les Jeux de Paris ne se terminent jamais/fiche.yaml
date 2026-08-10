@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '1239'
+slug: les-jeux-de-paris-ne-se-terminent-jamais
+titre: Les Jeux de Paris ne se terminent jamais
+resume: Le succès mondial des cérémonies, des sites temporaires et des compétitions urbaines convainc le gouvernement de maintenir une partie du dispositif.
+date_divergence: 2024-08
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le succès mondial des cérémonies, des sites temporaires et des compétitions urbaines convainc le gouvernement de maintenir une partie du dispositif.
+
+
+  Paris devient une capitale du spectacle permanent : chaque mois, monuments, rues et fleuve sont réquisitionnés pour une cérémonie mondiale financée par les plateformes. Les habitants vivent dans le décor continuellement renouvelé d’une France conçue pour être filmée.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

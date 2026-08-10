@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '1235'
+slug: lvmh-recoit-notre-dame-en-concession
+titre: LVMH reçoit Notre-Dame en concession
+resume: Le financement de la restauration ne suffit plus à couvrir l’entretien futur de la cathédrale. Une fondation dirigée par LVMH obtient sa gestion pour quatre-vingt-dix-neuf ans.
+date_divergence: '2025'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le financement de la restauration ne suffit plus à couvrir l’entretien futur de la cathédrale. Une fondation dirigée par LVMH obtient sa gestion pour quatre-vingt-dix-neuf ans.
+
+
+  Les offices restent catholiques, mais l’accès, les cérémonies, les objets liturgiques et l’image mondiale de Notre-Dame sont administrés comme une maison de prestige. Le catholicisme français se transforme involontairement en religion de luxe.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

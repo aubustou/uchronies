@@ -1,0 +1,32 @@
+schema_version: 2
+numero: '1107'
+slug: la-cyberattaque-contre-tv5monde-declenche-la-premiere-cyberguerre-francaise
+titre: La cyberattaque contre TV5Monde déclenche la première cyberguerre française
+resume: Historiquement, l’attaque du 8 avril 2015 a paralysé les réseaux et les programmes de TV5Monde. ([SGDSN](https://www.sgdsn.gouv.fr/publications/les-medias-victimes-de-cyber-sabotage))
+date_divergence: '2015-04-08'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Historiquement, l’attaque du 8 avril 2015 a paralysé les réseaux et les programmes de TV5Monde. ([SGDSN](https://www.sgdsn.gouv.fr/publications/les-medias-victimes-de-cyber-sabotage))
+
+
+  Dans cette branche, les assaillants ne s’arrêtent pas à la chaîne. Le logiciel compromis s’est propagé chez plusieurs prestataires communs à Radio France, France Télévisions, l’AFP et certains ministères.
+
+
+  Pendant trente-six heures, une grande partie de l’audiovisuel français diffuse de fausses informations : évacuation de Paris, mort du président, contamination d’un réseau d’eau potable. Les plateformes relaient les annonces avant que l’État puisse les démentir.
+
+
+  La France doit inventer en urgence une doctrine de **continuité de la réalité** : fréquences analogiques conservées, authentification cryptographique des discours officiels, unités militaires capables de reprendre physiquement les centres de données.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XII
+  periode: La France des années 2010
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

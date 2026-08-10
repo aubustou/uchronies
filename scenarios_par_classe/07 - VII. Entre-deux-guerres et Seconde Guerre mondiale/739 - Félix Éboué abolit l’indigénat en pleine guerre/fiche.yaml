@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '739'
+slug: felix-eboue-abolit-lindigenat-en-pleine-guerre
+titre: Félix Éboué abolit l’indigénat en pleine guerre
+resume: À Brazzaville, Félix Éboué convainc de Gaulle que la France libre ne survivra pas sans une rupture coloniale spectaculaire. En 1941, l’indigénat est aboli en Afrique équatoriale française et des assemblées territoriales élues sont créées.
+date_divergence: '1941'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'À Brazzaville, Félix Éboué convainc de Gaulle que la France libre ne survivra pas sans une rupture coloniale spectaculaire. En 1941, l’indigénat est aboli en Afrique équatoriale française et des assemblées territoriales élues sont créées.
+
+
+  Des dizaines de milliers d’Africains rejoignent les forces françaises, mais ils combattent désormais pour une fédération promise, non pour le retour de l’ancien empire. En 1945, Paris découvre que la victoire interdit politiquement toute restauration coloniale intégrale.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

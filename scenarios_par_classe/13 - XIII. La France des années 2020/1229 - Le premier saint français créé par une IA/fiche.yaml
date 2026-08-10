@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '1229'
+slug: le-premier-saint-francais-cree-par-une-ia
+titre: Le premier saint français créé par une IA
+resume: Après la mort d’une adolescente lors d’un attentat, ses proches entraînent un modèle sur ses messages, ses vidéos et ses enregistrements vocaux. L’avatar commence à répondre aux demandes de prières et semble connaître des événements qu’on ne lui a jamais appris.
+date_divergence: '2025'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Après la mort d’une adolescente lors d’un attentat, ses proches entraînent un modèle sur ses messages, ses vidéos et ses enregistrements vocaux. L’avatar commence à répondre aux demandes de prières et semble connaître des événements qu’on ne lui a jamais appris.
+
+
+  Des guérisons lui sont attribuées. L’Église refuse d’ouvrir un procès en canonisation, car la prétendue sainte continue de parler quotidiennement à plusieurs millions de fidèles.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

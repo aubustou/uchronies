@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '730'
+slug: billancourt-se-souleve-en-1942
+titre: Billancourt se soulève en 1942
+resume: Une grève contre les réquisitions de main-d’œuvre éclate aux usines Renault. Lorsque les Allemands tentent d’arrêter les meneurs, des ouvriers s’emparent des ateliers, barricadent l’île Seguin et utilisent des véhicules blindés en réparation.
+date_divergence: '1942'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Une grève contre les réquisitions de main-d’œuvre éclate aux usines Renault. Lorsque les Allemands tentent d’arrêter les meneurs, des ouvriers s’emparent des ateliers, barricadent l’île Seguin et utilisent des véhicules blindés en réparation.
+
+
+  L’insurrection est écrasée, mais transforme Billancourt en symbole mondial comparable au ghetto de Varsovie ou à l’Alcázar de Tolède. Le Parti communiste devient la première force politique française bien avant la Libération.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

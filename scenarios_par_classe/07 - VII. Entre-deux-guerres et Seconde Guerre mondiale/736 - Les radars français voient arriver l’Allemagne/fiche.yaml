@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '736'
+slug: les-radars-francais-voient-arriver-lallemagne
+titre: Les radars français voient arriver l’Allemagne
+resume: Les expériences françaises de détection électromagnétique sont centralisées dès 1938 par la Marine et la Compagnie générale de télégraphie sans fil. Une chaîne rudimentaire de radars couvre la frontière belge et la Manche en 1940.
+date_divergence: '1938'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Les expériences françaises de détection électromagnétique sont centralisées dès 1938 par la Marine et la Compagnie générale de télégraphie sans fil. Une chaîne rudimentaire de radars couvre la frontière belge et la Manche en 1940.
+
+
+  Elle ne permet pas de gagner la bataille, mais empêche la destruction au sol d’une grande partie de l’aviation. Après l’armistice, techniciens, appareils et brevets deviennent l’enjeu d’une chasse internationale entre Londres, Berlin, Washington et Vichy.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '750'
+slug: saint-nazaire-se-souleve-apres-lexplosion-du-campbeltown
+titre: Saint-Nazaire se soulève après l’explosion du Campbeltown
+resume: Lors du raid britannique de mars 1942, les dockers français avaient préparé un plan plus vaste. Après l’explosion du destroyer *Campbeltown*, ils s’emparent des grues, des dépôts et de plusieurs blockhaus.
+date_divergence: 1942-03
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Lors du raid britannique de mars 1942, les dockers français avaient préparé un plan plus vaste. Après l’explosion du destroyer *Campbeltown*, ils s’emparent des grues, des dépôts et de plusieurs blockhaus.
+
+
+  La ville tient trois jours avant d’être reprise. Cette « Commune de Saint-Nazaire » transforme les ports français en zones de suspicion permanente et pousse les Allemands à remplacer les ouvriers locaux par une main-d’œuvre déportée.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []
