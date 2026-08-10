@@ -801,14 +801,13 @@ def url_site() -> str:
 
 
 def navigation_html(prefixe: str, active: str, mode: str) -> str:
-    """Construit la navigation principale, sans exposer l'atelier au public."""
+    """Construit la navigation principale, atelier compris."""
     entrees = [
         ("accueil", f"{prefixe}index.html", "Accueil"),
         ("catalogue", f"{prefixe}index.html#catalogue", "Catalogue"),
         ("parcours", f"{prefixe}index.html#parcours", "Parcours"),
+        ("atelier", f"{prefixe}atelier.html", "Atelier"),
     ]
-    if mode == "atelier":
-        entrees.append(("atelier", f"{prefixe}atelier.html", "Atelier"))
     courant = ' aria-current="page"'
     liens = "".join(
         f'<a href="{lien}"{courant if cle == active else ""}>{libelle}</a>' for cle, lien, libelle in entrees
@@ -839,7 +838,7 @@ def page_html(
         else '<meta name="twitter:card" content="summary">'
     )
     script_atelier = f'<script src="{prefixe}assets/atelier.js{suffixe_assets}"></script>' if mode == "atelier" else ""
-    lien_atelier = f' <a href="{prefixe}atelier.html">Atelier &amp; coulisses</a>.' if mode == "atelier" else ""
+    lien_atelier = f' <a href="{prefixe}atelier.html">Atelier &amp; coulisses</a>.'
     return f"""<!doctype html>
 <html lang=\"fr\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">
 <title>{html.escape(titre_complet)}</title><meta name=\"description\" content=\"{html.escape(description, quote=True)}\"><link rel=\"canonical\" href=\"{html.escape(url_publique, quote=True)}\"><meta property=\"og:type\" content=\"website\"><meta property=\"og:locale\" content=\"fr_FR\"><meta property=\"og:site_name\" content=\"Uchronies françaises\"><meta property=\"og:title\" content=\"{html.escape(titre_complet, quote=True)}\"><meta property=\"og:description\" content=\"{html.escape(description, quote=True)}\"><meta property=\"og:url\" content=\"{html.escape(url_publique, quote=True)}\">{image_html}<meta name=\"twitter:title\" content=\"{html.escape(titre_complet, quote=True)}\"><meta name=\"twitter:description\" content=\"{html.escape(description, quote=True)}\"><script>try{{if(localStorage.getItem('theme')==='clair')document.documentElement.dataset.theme='clair';}}catch{{}}</script><link rel=\"stylesheet\" href=\"{prefixe}assets/style.css{suffixe_assets}\"></head>
@@ -1370,8 +1369,12 @@ def page_parcours(motif: str, membres: list[Uchronie], rendu: Rendu) -> str:
 </article>"""
 
 
-def page_atelier(rendu: Rendu, uchronies: list[Uchronie]) -> str:
-    """Assemble l'atelier : diagnostics, fiches en chantier et outils de production."""
+def page_atelier(rendu: Rendu, uchronies: list[Uchronie], mode: str) -> str:
+    """Assemble l'atelier : diagnostics, fiches en chantier et outils de production.
+
+    La page est publique ; seul le prompt de préparation et son bouton de copie
+    restent réservés au mode atelier, comme sur les fiches.
+    """
     atelier = [uchronie for uchronie in uchronies if uchronie.niveau == "atelier"]
     a_developper = [uchronie for uchronie in atelier if uchronie.statut == "a_developper"]
     a_reprendre = [uchronie for uchronie in uchronies if uchronie.statut == "a_revoir"]
@@ -1406,6 +1409,16 @@ def page_atelier(rendu: Rendu, uchronies: list[Uchronie]) -> str:
     )
     reste = max(len(a_developper) - 36, 0)
     note_reste = f'<p class="note">… et {reste} autres prémisses en attente de développement.</p>' if reste else ""
+    prompt = (
+        f"""<div class="panneau panneau-accent">
+<p class="etiquette">Prompt de préparation d’un scénario</p>
+<p class="note">À joindre avec le Markdown du scénario pour préparer fiche, jaquette et lieux.</p>
+<textarea class="prompt-texte prompt-preparation" readonly aria-label="Prompt de préparation d’un scénario">{html.escape(PROMPT_PREPARATION)}</textarea>
+<button class="action copier-texte" type="button" data-cible=".prompt-preparation">Copier le prompt</button>
+</div>"""
+        if mode == "atelier"
+        else ""
+    )
     return f"""<section class="hero">
 <p class="surtitre">Coulisses du projet</p>
 <h1>L’Atelier</h1>
@@ -1415,14 +1428,9 @@ def page_atelier(rendu: Rendu, uchronies: list[Uchronie]) -> str:
 {reprise}
 <section class="section"><div class="section-tete"><h2>Fiches en chantier</h2><p>Prémisses publiées, en attente de développement.</p></div>
 <div class="grille-chantiers">{chantiers}</div>{note_reste}</section>
-<section class="section"><div class="section-tete"><h2>Outils de production</h2><p>Déplacés hors des fiches publiques, conservés ici.</p></div>
-<div class="grille-outils">
-<div class="panneau panneau-accent">
-<p class="etiquette">Prompt de préparation d’un scénario</p>
-<p class="note">À joindre avec le Markdown du scénario pour préparer fiche, jaquette et lieux.</p>
-<textarea class="prompt-texte prompt-preparation" readonly aria-label="Prompt de préparation d’un scénario">{html.escape(PROMPT_PREPARATION)}</textarea>
-<button class="action copier-texte" type="button" data-cible=".prompt-preparation">Copier le prompt</button>
-</div>
+<section class="section"><div class="section-tete"><h2>Fabrique du site</h2><p>Comment une fiche passe de l’idée au site publié.</p></div>
+<div class="{"grille-outils" if prompt else "colonne-outils"}">
+{prompt}
 <div class="colonne-outils">
 <div class="panneau"><p class="etiquette">Pipeline</p><p class="note"><code>uchronies-verifier</code> valide les fiches à chaque push ; <code>uchronies-generer</code> produit le site statique ; GitLab Pages publie la branche par défaut.</p></div>
 <div class="panneau"><p class="etiquette">Validation automatique</p><p class="note">Numéros et slugs dupliqués · relations vers des fiches inexistantes · catégories inconnues · incohérences date/période · coordonnées invalides · scénarios développés encore marqués « à développer ».</p></div>
@@ -1567,23 +1575,19 @@ def genere(sortie: Path, mode: str = "publication", source: Path = SOURCE_DIR) -
         encoding="utf-8",
     )
 
-    page_atelier_publiee = sortie / "atelier.html"
-    if mode == "atelier":
-        page_atelier_publiee.write_text(
-            page_html(
-                "L’Atelier",
-                page_atelier(rendu_accueil, uchronies),
-                "Idées brutes, fiches en chantier et outils de production de l’atlas des uchronies.",
-                "atelier.html",
-                None,
-                version_assets=version_assets,
-                mode=mode,
-                nav_active="atelier",
-            ),
-            encoding="utf-8",
-        )
-    elif page_atelier_publiee.is_file():
-        page_atelier_publiee.unlink()
+    (sortie / "atelier.html").write_text(
+        page_html(
+            "L’Atelier",
+            page_atelier(rendu_accueil, uchronies, mode),
+            "Idées brutes, fiches en chantier et scénarios à reprendre de l’atlas des uchronies.",
+            "atelier.html",
+            None,
+            version_assets=version_assets,
+            mode=mode,
+            nav_active="atelier",
+        ),
+        encoding="utf-8",
+    )
 
     disponibles = sum(uchronie.developpe for uchronie in uchronies)
     print(f"Site généré : {sortie / 'index.html'} ({len(uchronies)} fiches, {disponibles} scénarios développés).")

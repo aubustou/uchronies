@@ -25,7 +25,7 @@ Pour contribuer au générateur, installez aussi les outils de qualité et de te
 | Fiche | `scenarios/<classe>-<numero>.html` | Couche éditoriale, sommaire du scénario, texte, scénarios apparentés |
 | Collection | `collections/<id>.html` | Une collection déclarée dans `collections/*.yaml` |
 | Parcours | `parcours/<motif>.html` | Les scénarios que traverse un même motif structurant |
-| Atelier | `atelier.html` | Diagnostics, fiches en chantier et outils de production |
+| Atelier | `atelier.html` | Diagnostics, fiches en chantier et fabrique du site |
 
 L'accueil hiérarchise les fiches selon `publication.niveau_editorial` :
 
@@ -36,9 +36,14 @@ L'accueil hiérarchise les fiches selon `publication.niveau_editorial` :
 * `atelier` reste accessible par le catalogue intégral et par la page Atelier.
 
 Les parcours sont dérivés des `editorial.motifs` ; l'accueil n'annonce que les
-motifs partagés par au moins deux scénarios. La page `atelier.html` et le
-prompt de génération ne sont produits qu'en `--mode atelier` : le site public
-ne contient jamais d'outil de production.
+motifs partagés par au moins deux scénarios.
+
+La page `atelier.html` est publiée, et accessible depuis la navigation et le
+pied de page de toutes les pages. Elle montre les fiches à reprendre, les
+fiches en chantier et la fabrique du site. Les outils de production — le
+prompt de génération d'une fiche, le prompt de préparation d'un scénario et
+leurs boutons de copie — ne sont produits qu'en `--mode atelier` : le site
+public n'en contient jamais.
 
 Les « scénarios apparentés » d'une fiche sont eux aussi déduits : ils viennent
 des collections auxquelles elle appartient et des motifs qu'elle partage,
