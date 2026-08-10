@@ -4,6 +4,10 @@ slug: la-gaule-romaine-devient-le-centre-de-lempire
 titre: La Gaule romaine devient le centre de l’Empire
 resume: L’Empire des Gaules de Postume survit au IIIe siècle et Trèves devient une capitale impériale durable, au détriment de Rome.
 date_divergence: '212'
+entites:
+  personnages:
+    - "Postumus"
+    - "Gallien"
 precision_date: annee
 source_idee:
   type: originale

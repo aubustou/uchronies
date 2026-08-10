@@ -4,6 +4,10 @@ slug: le-gouvernement-general-de-france
 titre: Le Gouvernement général de France
 resume: En 1940, la France poursuit la guerre depuis Alger ; Hitler abolit la République en métropole et y impose un Gouvernement général dirigé par un Gauleiter.
 date_divergence: 1940-06
+entites:
+  personnages:
+    - "Adolf Hitler"
+    - "Charles de Gaulle"
 precision_date: mois
 source_idee:
   type: originale

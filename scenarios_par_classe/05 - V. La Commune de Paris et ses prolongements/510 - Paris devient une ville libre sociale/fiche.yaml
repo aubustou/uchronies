@@ -4,6 +4,9 @@ slug: paris-devient-une-ville-libre-sociale
 titre: Paris devient une ville libre sociale
 resume: Versailles ne peut reprendre Paris et la Commune ne peut conquérir la France. Après plusieurs mois, les deux camps négocient.
 date_divergence: '1871'
+entites:
+  personnages:
+    - "Adolphe Thiers"
 precision_date: annee
 source_idee:
   type: originale

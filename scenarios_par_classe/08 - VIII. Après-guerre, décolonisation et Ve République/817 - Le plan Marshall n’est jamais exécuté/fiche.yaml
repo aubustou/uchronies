@@ -4,6 +4,10 @@ slug: le-plan-marshall-nest-jamais-execute
 titre: Le plan Marshall n’est jamais exécuté
 resume: L’aide américaine à la reconstruction européenne est abandonnée avant son déploiement, prolongeant la pénurie et bouleversant l’équilibre politique de l’après-guerre.
 date_divergence: 1947-07
+entites:
+  personnages:
+    - "George Marshall"
+    - "Harry S. Truman"
 precision_date: mois
 source_idee:
   type: originale

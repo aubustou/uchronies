@@ -4,6 +4,10 @@ slug: la-victoire-de-1998-devient-un-projet-politique
 titre: La victoire de 1998 devient un projet politique
 resume: Chirac transforme le « black-blanc-beur » en doctrine nationale. Un ministère de l’Intégration est créé, les investissements dans les banlieues et les transports augmentent et des statistiques contrôlées mesurent les discriminations.
 date_divergence: '1998'
+entites:
+  personnages:
+    - "Zinédine Zidane"
+    - "Jacques Chirac"
 precision_date: annee
 source_idee:
   type: originale

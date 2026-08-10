@@ -4,6 +4,10 @@ slug: la-france-refuse-la-guerre-du-kosovo
 titre: La France refuse la guerre du Kosovo
 resume: Chirac estime que l’OTAN ne peut bombarder la Serbie sans mandat explicite de l’ONU. Paris bloque l’usage de certaines structures alliées et refuse plusieurs facilités militaires.
 date_divergence: '1999'
+entites:
+  personnages:
+    - "Jacques Chirac"
+    - "Slobodan Milošević"
 precision_date: annee
 source_idee:
   type: originale

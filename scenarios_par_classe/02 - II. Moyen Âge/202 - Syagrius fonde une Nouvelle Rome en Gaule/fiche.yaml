@@ -4,6 +4,10 @@ slug: syagrius-fonde-une-nouvelle-rome-en-gaule
 titre: Syagrius fonde une Nouvelle Rome en Gaule
 resume: Le domaine gallo-romain de Syagrius survit à Clovis et préserve un État romain entre la Loire, la Somme et la Seine.
 date_divergence: '486'
+entites:
+  personnages:
+    - "Syagrius"
+    - "Clovis Ier"
 precision_date: annee
 source_idee:
   type: originale

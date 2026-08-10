@@ -4,6 +4,10 @@ slug: schroder-renonce-au-gaz-russe
 titre: Schröder renonce au gaz russe
 resume: Convaincu que la dépendance au gaz russe menace l’Europe, le chancelier allemand réoriente dès les années 2000 la politique énergétique de son pays.
 date_divergence: '2005'
+entites:
+  personnages:
+    - "Gerhard Schröder"
+    - "Vladimir Poutine"
 precision_date: annee
 source_idee:
   type: originale

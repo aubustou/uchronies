@@ -4,6 +4,10 @@ slug: le-confinement-provoque-une-revolution-administrative
 titre: Le confinement provoque une révolution administrative
 resume: 'Le télétravail révèle que de nombreuses administrations centrales peuvent fonctionner hors de Paris. Le gouvernement décide de répartir les ministères : Industrie à Saint-Étienne, Agriculture à Clermont-Ferrand, Numérique à Rennes, Outre-mer à Marseille, Transition écologique à Grenoble.'
 date_divergence: 2020-03
+entites:
+  personnages:
+    - "Emmanuel Macron"
+    - "Édouard Philippe"
 precision_date: mois
 source_idee:
   type: originale

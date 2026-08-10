@@ -4,6 +4,10 @@ slug: saint-simon-prend-le-pouvoir-intellectuel-sous-louis-philippe
 titre: Saint-Simon prend le pouvoir intellectuel sous Louis-Philippe
 resume: 'Les saint-simoniens deviennent le personnel administratif de la monarchie de Juillet. La France est gouvernée comme une entreprise de modernisation : chemins de fer, banques, canaux, écoles techniques, développement méditerranéen et émancipation féminine partielle.'
 date_divergence: '1830'
+entites:
+  personnages:
+    - "Henri de Saint-Simon"
+    - "Louis-Philippe Ier"
 precision_date: annee
 source_idee:
   type: originale

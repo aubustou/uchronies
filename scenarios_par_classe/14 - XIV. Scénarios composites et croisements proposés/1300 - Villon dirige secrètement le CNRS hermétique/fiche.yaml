@@ -4,6 +4,9 @@ slug: villon-dirige-secretement-le-cnrs-hermetique
 titre: Villon dirige secrètement le CNRS hermétique
 resume: L’immortel François Villon prend le contrôle de l’institution fondée par les Hermétiques. Il se dissimule derrière plusieurs générations d’académiciens et utilise la recherche comme instrument de domination clandestine de la France.
 date_divergence: '1515'
+entites:
+  personnages:
+    - "François Villon"
 precision_date: annee
 source_idee:
   type: originale

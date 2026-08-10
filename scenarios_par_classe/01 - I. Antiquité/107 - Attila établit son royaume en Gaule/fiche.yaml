@@ -4,6 +4,10 @@ slug: attila-etablit-son-royaume-en-gaule
 titre: Attila établit son royaume en Gaule
 resume: Vainqueur aux Champs Catalauniques, Attila installe sa cour en Gaule du Nord et tente d’y fonder une monarchie durable.
 date_divergence: '451'
+entites:
+  personnages:
+    - "Attila"
+    - "Aetius"
 precision_date: annee
 source_idee:
   type: originale

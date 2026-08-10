@@ -4,6 +4,10 @@ slug: marquette-et-jolliet-rencontrent-des-colons-chinois
 titre: Marquette et Jolliet rencontrent des colons chinois
 resume: En remontant le Mississippi, Jacques Marquette et Louis Jolliet découvrent une colonie chinoise établie dans la vallée du fleuve.
 date_divergence: '1673'
+entites:
+  personnages:
+    - "Jacques Marquette"
+    - "Louis Jolliet"
 precision_date: annee
 source_idee:
   type: originale

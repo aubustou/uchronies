@@ -96,8 +96,9 @@ PROMPT_PREPARATION = """Tu travailles dans le dépôt des Uchronies. Le scénari
 2. Renseigne les champs obligatoires du schéma v2 (slug, publication, classement, relations).
 3. Détermine le véritable point de divergence et sa date ISO, puis accorde precision_date.
 4. Ajoute un ou plusieurs lieux_divergence avec des coordonnées décimales vérifiables.
-5. Crée une jaquette originale au format portrait (environ 2:3) nommée jaquette.png.
-6. Vérifie avec uchronies-verifier, puis génère le site avec uchronies-generer."""
+5. Liste, si nécessaire, les personnages décisifs dans entites.personnages.
+6. Crée une jaquette originale au format portrait (environ 2:3) nommée jaquette.png.
+7. Vérifie avec uchronies-verifier, puis génère le site avec uchronies-generer."""
 
 
 @dataclass
@@ -148,6 +149,7 @@ class Uchronie:
     annee_divergence: int
     premisse_complete: str | None
     lieux_divergence: list[LieuDivergence]
+    personnages: list[str]
     scenarios: list[ScenarioDeveloppe]
     sources: str | None
     jaquette: Path | None
@@ -469,6 +471,7 @@ def charge_uchronie(fiche_path: Path, jaquettes_defaut_dir: Path) -> Uchronie:
     publication = sous_mapping(metadata, "publication")
     classement = sous_mapping(metadata, "classement")
     editorial = sous_mapping(metadata, "editorial")
+    entites = sous_mapping(metadata, "entites")
     relations = sous_mapping(metadata, "relations")
     revision = sous_mapping(metadata, "revision")
     return Uchronie(
@@ -488,6 +491,7 @@ def charge_uchronie(fiche_path: Path, jaquettes_defaut_dir: Path) -> Uchronie:
         if "premisse_complete" in metadata
         else None,
         lieux_divergence=lit_lieux_divergence(metadata, fiche_path),
+        personnages=liste_de_textes(entites, "personnages"),
         scenarios=trouve_scenarios(fiche_path.parent),
         sources=(fiche_path.parent / SOURCES_FILENAME).read_text(encoding="utf-8")
         if (fiche_path.parent / SOURCES_FILENAME).is_file()
@@ -1173,7 +1177,7 @@ def couche_editoriale_html(rendu: Rendu, uchronie: Uchronie) -> str:
 
 
 def faits_html(uchronie: Uchronie) -> str:
-    """Rend la ligne de faits : date, lieu, échelle, plausibilité, dominantes."""
+    """Rend la ligne de faits : date, lieu, personnages et classifications."""
     faits = [
         '<span class="fait"><span class="fait-cle">Divergence</span> '
         f"{html.escape(libelle_date_divergence(uchronie.date_divergence, uchronie.precision_date))}</span>"
@@ -1181,6 +1185,9 @@ def faits_html(uchronie: Uchronie) -> str:
     lieux = lieux_divergence_vers_html(uchronie.lieux_divergence)
     if lieux:
         faits.append(lieux)
+    if uchronie.personnages:
+        personnages = " · ".join(html.escape(personnage) for personnage in uchronie.personnages)
+        faits.append(f'<span class="fait"><span class="fait-cle">Personnages</span> {personnages}</span>')
     if uchronie.echelle:
         faits.append(
             '<span class="fait"><span class="fait-cle">Échelle</span> '

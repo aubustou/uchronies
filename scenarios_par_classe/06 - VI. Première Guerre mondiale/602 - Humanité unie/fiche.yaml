@@ -4,6 +4,9 @@ slug: humanite-unie
 titre: Humanité unie
 resume: Jaurès survit à 1914 et permet l'émergence d'un socialisme révolutionnaire français, hostile à la fois au fascisme et à la tutelle soviétique.
 date_divergence: '1914-07-31'
+entites:
+  personnages:
+    - "Jean Jaurès"
 precision_date: jour
 lieux_divergence:
 - nom: Café du Croissant, Paris, France

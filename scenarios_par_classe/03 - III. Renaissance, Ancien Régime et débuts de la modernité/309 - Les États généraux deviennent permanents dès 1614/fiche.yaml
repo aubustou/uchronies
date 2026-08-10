@@ -4,6 +4,9 @@ slug: les-etats-generaux-deviennent-permanents-des-1614
 titre: Les États généraux deviennent permanents dès 1614
 resume: Louis XIII ne les dissout pas réellement. Une assemblée consultative doit consentir aux nouveaux impôts. Faible pendant un siècle, elle gagne progressivement en autorité.
 date_divergence: '1614'
+entites:
+  personnages:
+    - "Louis XIII"
 precision_date: annee
 source_idee:
   type: originale

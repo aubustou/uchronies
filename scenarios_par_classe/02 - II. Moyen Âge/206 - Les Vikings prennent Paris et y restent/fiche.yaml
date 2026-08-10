@@ -4,6 +4,10 @@ slug: les-vikings-prennent-paris-et-y-restent
 titre: Les Vikings prennent Paris et y restent
 resume: En 885, les Scandinaves prennent Paris et fondent un royaume franco-norrois sur la Seine.
 date_divergence: '885'
+entites:
+  personnages:
+    - "Charles III le Gros"
+    - "Eudes de Paris"
 precision_date: annee
 source_idee:
   type: originale

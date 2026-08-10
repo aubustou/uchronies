@@ -4,6 +4,10 @@ slug: coluche-maintient-sa-candidature
 titre: Coluche maintient sa candidature
 resume: Coluche obtient autour de 10 % des voix à la présidentielle de 1981. Il ne gagne probablement pas, mais bouleverse l’équilibre électoral et peut provoquer la défaite de Mitterrand.
 date_divergence: '1981'
+entites:
+  personnages:
+    - "Coluche"
+    - "François Mitterrand"
 precision_date: annee
 source_idee:
   type: originale

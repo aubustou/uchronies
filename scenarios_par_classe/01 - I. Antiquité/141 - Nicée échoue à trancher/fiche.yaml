@@ -4,6 +4,11 @@ slug: nicee-echoue-a-trancher
 titre: Nicée échoue à trancher
 resume: Le concile de Nicée ne parvient pas à fixer une doctrine commune.
 date_divergence: '0325'
+entites:
+  personnages:
+    - "Arius"
+    - "Athanase d’Alexandrie"
+    - "Constantin Ier"
 precision_date: annee
 source_idee: {type: originale, auteur: moi}
 premisse_complete: La pluralité doctrinale devient la condition durable de l’unité impériale chrétienne.

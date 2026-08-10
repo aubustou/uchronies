@@ -4,6 +4,10 @@ slug: la-france-devient-larsenal-de-leurope
 titre: La France devient l’arsenal de l’Europe
 resume: La guerre en Ukraine convainc Paris que la production militaire privée est trop lente. L’État contrôle directement une grande partie de l’industrie de défense.
 date_divergence: '2022'
+entites:
+  personnages:
+    - "Emmanuel Macron"
+    - "Volodymyr Zelensky"
 precision_date: annee
 source_idee:
   type: originale

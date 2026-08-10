@@ -4,6 +4,9 @@ slug: le-socialisme-informatise-de-1983
 titre: Le socialisme informatisé de 1983
 resume: Mitterrand refuse la rigueur, quitte le système monétaire européen et construit une économie socialiste informatisée autour du Minitel, des nationalisations et d’un marché méditerranéen protégé.
 date_divergence: '1983'
+entites:
+  personnages:
+    - "François Mitterrand"
 precision_date: annee
 source_idee:
   type: originale

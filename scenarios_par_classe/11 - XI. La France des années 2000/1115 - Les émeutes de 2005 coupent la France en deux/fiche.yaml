@@ -4,6 +4,9 @@ slug: les-emeutes-de-2005-coupent-la-france-en-deux
 titre: Les émeutes de 2005 coupent la France en deux
 resume: Les émeutes de 2005 dégénèrent en guerre civile fragmentée, avec des milices, des barrages et des territoires perdus par l’État.
 date_divergence: '2005-10-27'
+entites:
+  personnages:
+    - "Nicolas Sarkozy"
 precision_date: jour
 source_idee:
   type: originale

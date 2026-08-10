@@ -4,6 +4,9 @@ slug: marianne-affronte-villon
 titre: Marianne affronte Villon
 resume: 'L’intelligence artificielle républicaine découvre qu’un immortel manipule la France depuis cinq siècles. Une guerre oppose souveraineté algorithmique et souveraineté poétique : données, procédures et transparence contre mémoire, langue et réseaux clandestins.'
 date_divergence: '2026'
+entites:
+  personnages:
+    - "François Villon"
 precision_date: annee
 source_idee:
   type: originale

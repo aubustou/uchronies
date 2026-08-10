@@ -4,6 +4,10 @@ slug: lavoisier-prend-le-controle-scientifique-de-la-revolution
 titre: Lavoisier prend le contrôle scientifique de la Révolution
 resume: Le 7 mai 1794, la Convention soustrait Lavoisier à la guillotine pour organiser le bilan des ressources nationales. La France invente un État de la mesure, plus efficace mais aussi plus surveillant.
 date_divergence: '1794-05-07'
+entites:
+  personnages:
+    - "Antoine Lavoisier"
+    - "Maximilien Robespierre"
 precision_date: jour
 lieux_divergence:
 - nom: Manège des Tuileries, Paris, France

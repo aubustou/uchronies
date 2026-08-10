@@ -4,6 +4,11 @@ slug: montcalm-gagne-la-bataille-de-quebec-et-la-nouvelle-france-resiste
 titre: Montcalm gagne la bataille de Québec et la Nouvelle-France résiste
 resume: Montcalm gagne la bataille de Québec et la Nouvelle-France résiste.
 date_divergence: '1759'
+entites:
+  personnages:
+    - "Louis-Joseph de Montcalm"
+    - "James Wolfe"
+    - "Louis XV"
 precision_date: annee
 lieux_divergence:
 - nom: Québec, Canada

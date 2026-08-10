@@ -4,6 +4,10 @@ slug: chirac-et-le-pen-concluent-un-accord-en-1988
 titre: Chirac et Le Pen concluent un accord en 1988
 resume: Entre les deux tours de la présidentielle de 1988, Jacques Chirac et Jean-Marie Le Pen concluent un accord. La droite parlementaire reconnaît le Front national comme partenaire et ouvre une autre histoire politique française.
 date_divergence: 1988-04
+entites:
+  personnages:
+    - "Jacques Chirac"
+    - "Jean-Marie Le Pen"
 precision_date: mois
 source_idee:
   type: originale

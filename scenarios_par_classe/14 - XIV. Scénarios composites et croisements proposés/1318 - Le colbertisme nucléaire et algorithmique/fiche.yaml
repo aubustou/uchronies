@@ -4,6 +4,9 @@ slug: le-colbertisme-nucleaire-et-algorithmique
 titre: Le colbertisme nucléaire et algorithmique
 resume: EDF, les centres de calcul et une intelligence artificielle administrative fusionnent dans un grand système public. La France devient une puissance énergétique, numérique et bureaucratique gouvernant en temps réel par modèles prédictifs.
 date_divergence: '2022'
+entites:
+  personnages:
+    - "Jean-Baptiste Colbert"
 precision_date: annee
 source_idee:
   type: originale

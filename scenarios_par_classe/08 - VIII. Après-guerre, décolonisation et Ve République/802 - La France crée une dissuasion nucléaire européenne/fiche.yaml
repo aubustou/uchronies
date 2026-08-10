@@ -4,6 +4,10 @@ slug: la-france-cree-une-dissuasion-nucleaire-europeenne
 titre: La France crée une dissuasion nucléaire européenne
 resume: De Gaulle propose à l’Allemagne de l’Ouest, à l’Italie et au Benelux une force nucléaire commune sous contrôle politique confédéral.
 date_divergence: '1958'
+entites:
+  personnages:
+    - "Charles de Gaulle"
+    - "Konrad Adenauer"
 precision_date: annee
 source_idee:
   type: originale

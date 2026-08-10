@@ -4,6 +4,10 @@ slug: marchand-ne-rend-pas-fachoda-aux-britanniques
 titre: Marchand ne rend pas Fachoda aux Britanniques
 resume: En 1898, agissant sur ordre de la IIIe République, Jean-Baptiste Marchand refuse d’évacuer Fachoda malgré l’ultimatum britannique.
 date_divergence: '1898'
+entites:
+  personnages:
+    - "Jean-Baptiste Marchand"
+    - "Herbert Kitchener"
 precision_date: annee
 lieux_divergence:
 - nom: Fachoda (Kodok, Soudan du Sud)

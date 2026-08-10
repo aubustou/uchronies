@@ -4,6 +4,10 @@ slug: la-france-atomique-lance-une-croisade-technologique
 titre: La France atomique lance une croisade technologique
 resume: 'Après avoir obtenu l’arme nucléaire en 1940, la France victorieuse reprend l’ancien rêve du Père Joseph : une croisade pour Jérusalem, non plus seulement religieuse mais scientifique et industrielle, organisée par les Hermétiques et soutenue par une logistique atomique.'
 date_divergence: '1960'
+entites:
+  personnages:
+    - "Frédéric Joliot-Curie"
+    - "Père Joseph"
 precision_date: annee
 source_idee:
   type: originale

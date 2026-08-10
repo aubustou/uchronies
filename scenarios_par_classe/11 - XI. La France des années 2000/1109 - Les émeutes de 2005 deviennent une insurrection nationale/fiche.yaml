@@ -4,6 +4,9 @@ slug: les-emeutes-de-2005-deviennent-une-insurrection-nationale
 titre: Les émeutes de 2005 deviennent une insurrection nationale
 resume: La mort de plusieurs manifestants lors d’une opération policière fait basculer les émeutes de 2005 dans une insurrection nationale et une crise politique majeure.
 date_divergence: '2005-10-27'
+entites:
+  personnages:
+    - "Nicolas Sarkozy"
 precision_date: jour
 source_idee:
   type: originale

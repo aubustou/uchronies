@@ -4,6 +4,9 @@ slug: l-homme-cree-les-evenements
 titre: L’homme crée les événements
 resume: En 2026, une personnalité exceptionnellement gaullienne impose à la France une trajectoire que ses institutions ne rendaient pas probable.
 date_divergence: '2026'
+entites:
+  personnages:
+    - "Charles de Gaulle"
 precision_date: annee
 source_idee: {type: originale, auteur: moi}
 premisse_complete: >-

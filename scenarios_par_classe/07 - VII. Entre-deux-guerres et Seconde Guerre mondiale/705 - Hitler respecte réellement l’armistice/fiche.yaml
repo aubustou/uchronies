@@ -4,6 +4,10 @@ slug: hitler-respecte-reellement-larmistice
 titre: Hitler respecte réellement l’armistice
 resume: La zone libre n’est jamais envahie en 1942. Vichy conserve l’Afrique du Nord, sa flotte et une armée limitée.
 date_divergence: 1940-06
+entites:
+  personnages:
+    - "Adolf Hitler"
+    - "Philippe Pétain"
 precision_date: mois
 source_idee:
   type: originale

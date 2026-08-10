@@ -4,6 +4,10 @@ slug: la-france-intervient-en-irak-aux-cotes-des-americains
 titre: La France intervient en Irak aux côtés des Américains
 resume: En 2003, Jacques Chirac rejoint la coalition américaine contre l’Irak. Paris se retrouve engagé dans une guerre d’occupation qui bouleverse sa politique étrangère et intérieure.
 date_divergence: '2003-03-20'
+entites:
+  personnages:
+    - "Jacques Chirac"
+    - "George W. Bush"
 precision_date: jour
 source_idee:
   type: originale

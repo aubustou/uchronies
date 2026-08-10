@@ -4,6 +4,9 @@ slug: jesus-preche-la-lutte-armee
 titre: Jésus prêche la lutte armée
 resume: « Je ne suis pas venu apporter la paix mais l'épée. » Jésus appelle les opprimés de Judée à préparer l'insurrection contre Rome et ses auxiliaires.
 date_divergence: '0030'
+entites:
+  personnages:
+    - "Jésus"
 precision_date: annee
 lieux_divergence:
 - nom: Jérusalem, Judée

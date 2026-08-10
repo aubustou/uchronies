@@ -4,6 +4,10 @@ slug: le-franc-sort-du-sme-en-1993
 titre: Le franc sort du SME en 1993
 resume: Maastricht a été approuvé, mais la crise monétaire pousse le gouvernement Balladur à laisser flotter le franc plutôt que de sacrifier l’emploi.
 date_divergence: '1993'
+entites:
+  personnages:
+    - "Édouard Balladur"
+    - "François Mitterrand"
 precision_date: annee
 source_idee:
   type: originale

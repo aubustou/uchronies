@@ -4,6 +4,9 @@ slug: la-crise-de-2027-cree-un-nouveau-de-gaulle
 titre: La crise de 2027 crée un nouveau de Gaulle
 resume: En 2027, une crise politique, sociale et stratégique réunit des conditions comparables à celles de 1958 et fabrique une nouvelle forme de général de Gaulle.
 date_divergence: '2027'
+entites:
+  personnages:
+    - "Charles de Gaulle"
 precision_date: annee
 source_idee:
   type: originale

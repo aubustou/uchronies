@@ -4,6 +4,10 @@ slug: la-nouvelle-caledonie-sombre-dans-la-guerre-civile
 titre: La Nouvelle-Calédonie sombre dans la guerre civile
 resume: Les compromis échouent et les affrontements entre indépendantistes kanaks et loyalistes deviennent généralisés. L’armée intervient massivement.
 date_divergence: '1984'
+entites:
+  personnages:
+    - "Jean-Marie Tjibaou"
+    - "Jacques Lafleur"
 precision_date: annee
 lieux_divergence:
 - nom: Nouméa, Nouvelle-Calédonie

@@ -4,6 +4,9 @@ slug: la-france-gagne-politiquement-la-guerre-dindochine
 titre: La France gagne politiquement la guerre d’Indochine
 resume: Dès 1946, Paris reconnaît une république vietnamienne autonome dirigée par Hô Chi Minh dans une fédération française.
 date_divergence: '1954'
+entites:
+  personnages:
+    - "Hô Chi Minh"
 precision_date: annee
 lieux_divergence:
 - nom: Diên Biên Phủ, Viêt Nam

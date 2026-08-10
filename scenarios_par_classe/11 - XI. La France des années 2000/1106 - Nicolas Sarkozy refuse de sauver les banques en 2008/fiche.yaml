@@ -4,6 +4,9 @@ slug: nicolas-sarkozy-refuse-de-sauver-les-banques-en-2008
 titre: Nicolas Sarkozy refuse de sauver les banques en 2008
 resume: Après la faillite de Lehman Brothers, le gouvernement laisse tomber une grande banque française. La crise bancaire transforme rapidement l’économie française et ses rapports avec l’Europe.
 date_divergence: '2008-09-15'
+entites:
+  personnages:
+    - "Nicolas Sarkozy"
 precision_date: jour
 source_idee:
   type: originale

@@ -4,6 +4,10 @@ slug: ils-sont-passes
 titre: Ils sont passés
 resume: L’offensive allemande de 1916 emporte Verdun. La chute de la ville transforme le symbole de la résistance française en traumatisme national.
 date_divergence: '1916-06-24'
+entites:
+  personnages:
+    - "Erich von Falkenhayn"
+    - "Philippe Pétain"
 precision_date: jour
 source_idee:
   type: originale

@@ -4,6 +4,9 @@ slug: ronsard-ressuscite-les-dieux
 titre: Ronsard ressuscite les dieux
 resume: Ronsard réhabilite les dieux antiques et locaux comme manifestations partielles du divin.
 date_divergence: '1550'
+entites:
+  personnages:
+    - "Pierre de Ronsard"
 precision_date: annee
 source_idee: {type: originale, auteur: moi}
 premisse_complete: Hydriques, Évangéliques bachiques et Poétiques s’affrontent pour définir la joie, le corps et le divin.

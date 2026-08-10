@@ -4,6 +4,10 @@ slug: hollande-n-intervient-pas-au-mali
 titre: Hollande n'intervient pas au Mali
 resume: En janvier 2013, François Hollande refuse d'engager l'armée française contre l'offensive djihadiste au Mali. Bamako cherche dans l'urgence d'autres soutiens, tandis que le Sahel devient le terrain d'une crise régionale durable.
 date_divergence: '2013-01-11'
+entites:
+  personnages:
+    - "François Hollande"
+    - "Ibrahim Boubacar Keïta"
 precision_date: jour
 source_idee:
   type: originale

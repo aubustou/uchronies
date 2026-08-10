@@ -4,6 +4,10 @@ slug: balladur-devient-le-candidat-de-la-rupture
 titre: Balladur devient le candidat de la rupture
 resume: 'En 1995, Balladur assume une ligne radicale : privatisations massives, réduction des dépenses, indépendance monétaire et entrée accélérée dans l’euro.'
 date_divergence: '1995'
+entites:
+  personnages:
+    - "Édouard Balladur"
+    - "Jacques Chirac"
 precision_date: annee
 source_idee:
   type: originale

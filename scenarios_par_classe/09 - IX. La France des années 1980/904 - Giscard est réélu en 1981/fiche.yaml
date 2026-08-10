@@ -4,6 +4,10 @@ slug: giscard-est-reelu-en-1981
 titre: Giscard est réélu en 1981
 resume: Valéry Giscard d’Estaing bat Mitterrand de justesse et poursuit libéralisation économique, modernisation sociale et intégration européenne.
 date_divergence: '1981'
+entites:
+  personnages:
+    - "Valéry Giscard d’Estaing"
+    - "François Mitterrand"
 precision_date: annee
 source_idee:
   type: originale

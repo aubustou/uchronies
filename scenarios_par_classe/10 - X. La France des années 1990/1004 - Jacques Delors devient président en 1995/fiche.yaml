@@ -4,6 +4,10 @@ slug: jacques-delors-devient-president-en-1995
 titre: Jacques Delors devient président en 1995
 resume: Delors accepte de se présenter et bat Chirac. Il accélère l’euro, la politique industrielle commune, l’impôt européen et la coopération militaire.
 date_divergence: '1995'
+entites:
+  personnages:
+    - "Jacques Delors"
+    - "Jacques Chirac"
 precision_date: annee
 source_idee:
   type: originale

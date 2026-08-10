@@ -4,6 +4,10 @@ slug: le-rainbow-warrior-fait-tomber-mitterrand
 titre: Le Rainbow Warrior fait tomber Mitterrand
 resume: 'Des preuves montrent que l’Élysée a directement autorisé l’opération contre Greenpeace. La démission de Charles Hernu ne suffit pas : Mitterrand est contraint de partir ou subit une procédure constitutionnelle sans précédent.'
 date_divergence: '1985'
+entites:
+  personnages:
+    - "François Mitterrand"
+    - "Charles Hernu"
 precision_date: annee
 lieux_divergence:
 - nom: Auckland, Nouvelle-Zélande

@@ -4,6 +4,10 @@ slug: le-parti-communiste-reste-puissant
 titre: Le Parti communiste reste puissant
 resume: La désindustrialisation ralentit, le tournant de la rigueur n’a pas lieu et le PCF conserve ses bastions ouvriers, municipaux et syndicaux.
 date_divergence: '1981'
+entites:
+  personnages:
+    - "François Mitterrand"
+    - "Georges Marchais"
 precision_date: annee
 source_idee:
   type: originale

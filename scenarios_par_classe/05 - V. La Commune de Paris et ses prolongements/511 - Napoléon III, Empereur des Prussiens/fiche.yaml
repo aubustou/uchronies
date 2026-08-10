@@ -4,6 +4,11 @@ slug: napoleon-iii-empereur-des-prussiens
 titre: Napoléon III, Empereur des Prussiens
 resume: Le 19 mars 1871, au lieu de rejoindre Eugénie en Angleterre, Napoléon III est autorisé par Bismarck à regagner la France. Un train et une escorte allemande le conduisent vers Reims, Compiègne ou Saint-Quentin. Il proclame que la République a livré la France à l’étranger et que la Commune livre Paris à l’anarchie.
 date_divergence: '1871'
+entites:
+  personnages:
+    - "Napoléon III"
+    - "Otto von Bismarck"
+    - "Eugénie de Montijo"
 precision_date: annee
 lieux_divergence:
 - nom: Château de Wilhelmshöhe, Kassel, Allemagne

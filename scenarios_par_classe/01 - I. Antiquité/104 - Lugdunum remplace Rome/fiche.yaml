@@ -4,6 +4,9 @@ slug: lugdunum-remplace-rome
 titre: Lugdunum remplace Rome
 resume: Après une catastrophe détruisant Rome, les institutions impériales s’installent définitivement à Lugdunum.
 date_divergence: '69'
+entites:
+  personnages:
+    - "Claude"
 precision_date: annee
 lieux_divergence:
 - nom: Lyon (Lugdunum, France)

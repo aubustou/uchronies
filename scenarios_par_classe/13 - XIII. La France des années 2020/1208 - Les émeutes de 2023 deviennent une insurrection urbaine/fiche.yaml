@@ -4,6 +4,9 @@ slug: les-emeutes-de-2023-deviennent-une-insurrection-urbaine
 titre: Les émeutes de 2023 deviennent une insurrection urbaine
 resume: Les violences se prolongent et s’organisent autour d’attaques contre préfectures, commissariats, prisons, transports et dépôts logistiques.
 date_divergence: '2023'
+entites:
+  personnages:
+    - "Emmanuel Macron"
 precision_date: annee
 source_idee:
   type: originale

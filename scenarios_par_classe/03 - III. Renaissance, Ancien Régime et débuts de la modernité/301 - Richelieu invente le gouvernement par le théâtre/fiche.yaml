@@ -4,6 +4,10 @@ slug: richelieu-invente-le-gouvernement-par-le-theatre
 titre: Richelieu invente le gouvernement par le théâtre
 resume: Richelieu comprend que le théâtre peut servir à mesurer les réactions politiques. Les pièces de Corneille sont modifiées selon les villes et les réactions du public sont consignées.
 date_divergence: '1624'
+entites:
+  personnages:
+    - "Richelieu"
+    - "Louis XIII"
 precision_date: annee
 source_idee:
   type: originale

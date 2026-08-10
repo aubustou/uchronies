@@ -4,6 +4,10 @@ slug: les-greves-de-1995-renversent-le-gouvernement
 titre: Les grèves de 1995 renversent le gouvernement
 resume: Le mouvement s’étend aux salariés du privé, aux étudiants et aux services essentiels. Les syndicats réclament le retrait du plan Juppé puis la dissolution.
 date_divergence: '1995'
+entites:
+  personnages:
+    - "Alain Juppé"
+    - "Jacques Chirac"
 precision_date: annee
 source_idee:
   type: originale

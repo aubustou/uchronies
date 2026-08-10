@@ -4,6 +4,9 @@ slug: mai-68-produit-une-constitution-corporative
 titre: Mai 68 produit une constitution corporative
 resume: De Gaulle transforme son projet de participation et de régionalisation en réforme radicale. Le Sénat représente désormais régions, syndicats, universités et professions.
 date_divergence: 1968-05
+entites:
+  personnages:
+    - "Charles de Gaulle"
 precision_date: mois
 source_idee:
   type: originale

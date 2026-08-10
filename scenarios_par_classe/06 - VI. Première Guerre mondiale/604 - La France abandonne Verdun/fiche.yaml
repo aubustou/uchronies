@@ -4,6 +4,9 @@ slug: la-france-abandonne-verdun
 titre: La France abandonne Verdun
 resume: En 1916, Verdun est évacuée afin de préserver l’armée française, provoquant une crise politique qui menace l’effort de guerre.
 date_divergence: '1916-02-21'
+entites:
+  personnages:
+    - "Philippe Pétain"
 precision_date: jour
 source_idee:
   type: originale

@@ -4,6 +4,10 @@ slug: fayol-et-taylor-convertis-au-confucianisme
 titre: Fayol et Taylor convertis au confucianisme
 resume: 'Avant de formaliser leurs méthodes d’administration des entreprises, Henri Fayol et Frederick Winslow Taylor découvrent le confucianisme : la discipline industrielle devient une morale des devoirs réciproques plutôt qu’un simple instrument de rendement.'
 date_divergence: '1883'
+entites:
+  personnages:
+    - "Henri Fayol"
+    - "Frederick Winslow Taylor"
 precision_date: annee
 source_idee:
   type: originale

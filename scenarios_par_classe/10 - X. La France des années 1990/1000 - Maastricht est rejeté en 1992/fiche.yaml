@@ -4,6 +4,10 @@ slug: maastricht-est-rejete-en-1992
 titre: Maastricht est rejeté en 1992
 resume: Le « non » l’emporte de très peu. Mitterrand refuse de faire revoter les Français et le traité entre en crise dans toute l’Europe.
 date_divergence: '1992'
+entites:
+  personnages:
+    - "François Mitterrand"
+    - "Jacques Delors"
 precision_date: annee
 source_idee:
   type: originale

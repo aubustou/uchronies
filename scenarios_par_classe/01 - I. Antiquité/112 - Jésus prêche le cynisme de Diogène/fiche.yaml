@@ -4,6 +4,10 @@ slug: jesus-preche-le-cynisme-de-diogene
 titre: Jésus prêche le cynisme de Diogène
 resume: « Je cherche un homme. » Jésus fait de la pauvreté volontaire, de la franchise et du refus des conventions sociales le cœur de son enseignement.
 date_divergence: '0030'
+entites:
+  personnages:
+    - "Jésus"
+    - "Diogène"
 precision_date: annee
 lieux_divergence:
 - nom: Capharnaüm, Palestine

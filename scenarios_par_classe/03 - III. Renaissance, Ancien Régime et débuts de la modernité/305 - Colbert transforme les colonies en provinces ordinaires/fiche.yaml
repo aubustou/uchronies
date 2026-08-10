@@ -4,6 +4,10 @@ slug: colbert-transforme-les-colonies-en-provinces-ordinaires
 titre: Colbert transforme les colonies en provinces ordinaires
 resume: La monarchie impose qu’aucune colonie durable n’existe sans peuplement massif, villes, parlements locaux et représentation fiscale. Les protestants peuvent s’installer en Nouvelle-France plutôt que de partir vers les pays ennemis.
 date_divergence: '1664'
+entites:
+  personnages:
+    - "Jean-Baptiste Colbert"
+    - "Louis XIV"
 precision_date: annee
 source_idee:
   type: originale

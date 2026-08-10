@@ -4,6 +4,10 @@ slug: jeanne-darc-renverse-charles-vii
 titre: Jeanne d’Arc renverse Charles VII
 resume: Après avoir libéré Paris, Jeanne d’Arc dépose les Valois et fonde une théocratie militaire révolutionnaire.
 date_divergence: '1430'
+entites:
+  personnages:
+    - "Jeanne d’Arc"
+    - "Charles VII"
 precision_date: annee
 source_idee:
   type: originale

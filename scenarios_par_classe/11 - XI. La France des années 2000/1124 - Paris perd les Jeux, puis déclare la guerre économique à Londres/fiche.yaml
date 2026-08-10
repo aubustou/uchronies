@@ -4,6 +4,10 @@ slug: paris-perd-les-jeux-puis-declare-la-guerre-economique-a-londres
 titre: Paris perd les Jeux, puis déclare la guerre économique à Londres
 resume: Après l’échec de la candidature olympique de Paris en 2005, la France et le Royaume-Uni entrent dans une guerre froide économique au sein de l’Union européenne.
 date_divergence: '2005-07-06'
+entites:
+  personnages:
+    - "Jacques Chirac"
+    - "Tony Blair"
 precision_date: jour
 source_idee:
   type: originale

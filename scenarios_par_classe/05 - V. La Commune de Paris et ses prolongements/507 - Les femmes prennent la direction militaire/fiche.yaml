@@ -4,6 +4,11 @@ slug: les-femmes-prennent-la-direction-militaire
 titre: Les femmes prennent la direction militaire
 resume: Louise Michel, Nathalie Lemel, Élisabeth Dmitrieff et l’Union des femmes obtiennent un rôle institutionnel central. Les ambulancières, cantinières et combattantes sont intégrées aux unités régulières.
 date_divergence: '1871'
+entites:
+  personnages:
+    - "Louise Michel"
+    - "Nathalie Lemel"
+    - "Élisabeth Dmitrieff"
 precision_date: annee
 source_idee:
   type: originale

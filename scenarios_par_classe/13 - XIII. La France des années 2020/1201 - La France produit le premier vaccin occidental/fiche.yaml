@@ -4,6 +4,10 @@ slug: la-france-produit-le-premier-vaccin-occidental
 titre: La France produit le premier vaccin occidental
 resume: Un laboratoire français obtient dès l’été 2020 un vaccin efficace et facilement transportable. Paris vaccine rapidement sa population puis fournit l’Afrique francophone, le Maghreb et l’Europe du Sud.
 date_divergence: '2020'
+entites:
+  personnages:
+    - "Emmanuel Macron"
+    - "Olivier Véran"
 precision_date: annee
 source_idee:
   type: originale

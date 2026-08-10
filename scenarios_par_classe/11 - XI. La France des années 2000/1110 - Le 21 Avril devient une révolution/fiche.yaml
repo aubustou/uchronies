@@ -4,6 +4,10 @@ slug: le-21-avril-devient-une-revolution
 titre: Le 21 Avril devient une révolution
 resume: En 2002, l’arrivée de Jean-Marie Le Pen au second tour déclenche une mobilisation qui fait entrer la France dans une situation de double pouvoir.
 date_divergence: '2002-04-21'
+entites:
+  personnages:
+    - "Jean-Marie Le Pen"
+    - "Jacques Chirac"
 precision_date: jour
 source_idee:
   type: originale

@@ -4,6 +4,9 @@ slug: ferdinand-de-lesseps-reussit-le-canal-de-panama
 titre: Ferdinand de Lesseps réussit le canal de Panama
 resume: Une compréhension précoce du rôle des moustiques évite le désastre sanitaire. La France achève le canal avant les États-Unis et contrôle alors Suez et Panama.
 date_divergence: '1881-08-14'
+entites:
+  personnages:
+    - "Ferdinand de Lesseps"
 precision_date: jour
 lieux_divergence:
 - nom: Académie des sciences de Cuba, La Havane, Cuba

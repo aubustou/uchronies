@@ -4,6 +4,10 @@ slug: la-france-federale-nait-de-la-nouvelle-caledonie
 titre: La France fédérale naît de la Nouvelle-Calédonie
 resume: L’incapacité à stabiliser l’archipel oblige Paris à reconnaître des souverainetés superposées. Le modèle calédonien s’étend aux autres territoires et détruit progressivement le vieux principe d’uniformité jacobine.
 date_divergence: '2024'
+entites:
+  personnages:
+    - "Emmanuel Macron"
+    - "Christian Tein"
 precision_date: annee
 source_idee:
   type: originale

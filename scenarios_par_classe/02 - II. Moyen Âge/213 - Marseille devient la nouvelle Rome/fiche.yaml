@@ -4,6 +4,9 @@ slug: marseille-devient-la-nouvelle-rome
 titre: Marseille devient la nouvelle Rome
 resume: La papauté s’établit à Marseille, capitale maritime de la chrétienté occidentale et rivale de Paris.
 date_divergence: '1309'
+entites:
+  personnages:
+    - "Clément V"
 precision_date: annee
 source_idee:
   type: originale

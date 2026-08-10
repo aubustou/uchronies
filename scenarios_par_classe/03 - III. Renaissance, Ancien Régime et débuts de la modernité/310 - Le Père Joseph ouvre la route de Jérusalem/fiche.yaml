@@ -4,6 +4,10 @@ slug: le-pere-joseph-ouvre-la-route-de-jerusalem
 titre: Le Père Joseph ouvre la route de Jérusalem
 resume: 'Le plan du Père Joseph réussit : trois ans après l’entrée en guerre de la France, l’Autriche épuisée accepte une paix qui brise sa prépondérance. Devenue championne du catholicisme, la France de Richelieu peut désormais fédérer les puissances chrétiennes derrière une croisade destinée à libérer Jérusalem.'
 date_divergence: '1635'
+entites:
+  personnages:
+    - "Père Joseph"
+    - "Louis XIII"
 precision_date: annee
 lieux_divergence:
 - nom: Palais du Louvre, Paris, France

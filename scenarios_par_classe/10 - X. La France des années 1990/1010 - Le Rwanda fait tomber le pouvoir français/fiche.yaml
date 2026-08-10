@@ -4,6 +4,11 @@ slug: le-rwanda-fait-tomber-le-pouvoir-francais
 titre: Le Rwanda fait tomber le pouvoir français
 resume: Des documents et témoignages révèlent publiquement l’étendue des relations entre Paris et le régime rwandais avant le génocide. Une commission parlementaire met en cause l’Élysée, l’état-major et plusieurs ministres.
 date_divergence: '1994'
+entites:
+  personnages:
+    - "François Mitterrand"
+    - "Paul Kagame"
+    - "Juvénal Habyarimana"
 precision_date: annee
 source_idee:
   type: originale

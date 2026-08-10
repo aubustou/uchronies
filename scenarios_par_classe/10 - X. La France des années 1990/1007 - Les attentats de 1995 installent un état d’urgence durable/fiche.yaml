@@ -4,6 +4,10 @@ slug: les-attentats-de-1995-installent-un-etat-durgence-durable
 titre: Les attentats de 1995 installent un état d’urgence durable
 resume: Une nouvelle vague d’attaques frappe transports, écoles et administrations. Le gouvernement renforce les contrôles, la surveillance des lieux de culte et les expulsions administratives.
 date_divergence: '1995'
+entites:
+  personnages:
+    - "Jacques Chirac"
+    - "Alain Juppé"
 precision_date: annee
 source_idee:
   type: originale

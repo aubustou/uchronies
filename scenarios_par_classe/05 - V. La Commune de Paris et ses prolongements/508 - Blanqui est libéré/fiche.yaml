@@ -4,6 +4,9 @@ slug: blanqui-est-libere
 titre: Blanqui est libéré
 resume: L’échange entre Auguste Blanqui et les otages détenus par la Commune aboutit. Blanqui gagne rapidement l’ascendant sur les factions parisiennes.
 date_divergence: '1871'
+entites:
+  personnages:
+    - "Auguste Blanqui"
 precision_date: annee
 source_idee:
   type: originale

@@ -4,6 +4,10 @@ slug: la-revolution-adopte-le-federalisme-girondin
 titre: La Révolution adopte le fédéralisme girondin
 resume: Les départements deviennent de véritables États régionaux, dotés de constitutions, gardes civiques et fiscalités propres. Paris cesse d’être l’unique centre politique.
 date_divergence: '1793'
+entites:
+  personnages:
+    - "Jacques Pierre Brissot"
+    - "Maximilien Robespierre"
 precision_date: annee
 source_idee:
   type: originale

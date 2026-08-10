@@ -4,6 +4,10 @@ slug: le-royaume-burgonde-domine-la-gaule
 titre: Le royaume burgonde domine la Gaule
 resume: Les Burgondes unissent la vallée du Rhône et font de Lyon ou Genève le cœur de la future puissance occidentale.
 date_divergence: '534'
+entites:
+  personnages:
+    - "Gondebaud"
+    - "Clovis Ier"
 precision_date: annee
 source_idee:
   type: originale

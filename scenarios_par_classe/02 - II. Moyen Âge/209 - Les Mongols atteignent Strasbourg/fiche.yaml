@@ -4,6 +4,9 @@ slug: les-mongols-atteignent-strasbourg
 titre: Les Mongols atteignent Strasbourg
 resume: Les Mongols poursuivent leur invasion en 1242 et établissent à Strasbourg la capitale occidentale d’un khanat.
 date_divergence: '1242'
+entites:
+  personnages:
+    - "Batu"
 precision_date: annee
 source_idee:
   type: originale

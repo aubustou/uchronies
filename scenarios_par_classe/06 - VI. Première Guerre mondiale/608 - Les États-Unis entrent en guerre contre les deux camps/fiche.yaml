@@ -4,6 +4,9 @@ slug: les-etats-unis-entrent-en-guerre-contre-les-deux-camps
 titre: Les États-Unis entrent en guerre contre les deux camps
 resume: En 1917, Washington impose une neutralité armée et profite de l’épuisement européen pour remodeler l’Atlantique.
 date_divergence: '1917'
+entites:
+  personnages:
+    - "Woodrow Wilson"
 precision_date: annee
 source_idee:
   type: originale
