@@ -1388,10 +1388,8 @@ def page_atelier(rendu: Rendu, uchronies: list[Uchronie]) -> str:
         f'<a class="chantier" href="{rendu.lien_fiche(uchronie)}">'
         f'<span class="meta">{html.escape(uchronie.identifiant)} · {html.escape(uchronie.classe)}</span>'
         f'<span class="chantier-titre">{html.escape(uchronie.titre)}</span></a>'
-        for uchronie in a_developper[:36]
+        for uchronie in a_developper
     )
-    reste = max(len(a_developper) - 36, 0)
-    note_reste = f'<p class="note">… et {reste} autres prémisses en attente de développement.</p>' if reste else ""
     prompt = f"""<div class="panneau panneau-accent">
 <p class="etiquette">Prompt de préparation d’un scénario</p>
 <p class="note">À joindre avec le Markdown du scénario pour préparer fiche, jaquette et lieux.</p>
@@ -1405,10 +1403,10 @@ def page_atelier(rendu: Rendu, uchronies: list[Uchronie]) -> str:
 <div class="chiffres"><span><strong>{len(atelier)}</strong>fiches d’atelier</span><span><strong>{len(a_developper)}</strong>à développer</span><span><strong>{len(a_reprendre)}</strong>à reprendre en priorité</span></div>
 </section>
 {reprise}
-<section class="section"><div class="section-tete"><h2>Fiches en chantier</h2><p>Prémisses publiées, en attente de développement.</p></div>
-<div class="grille-chantiers">{chantiers}</div>{note_reste}</section>
+<section class="section"><div class="section-tete"><h2>Fiches en chantier</h2><p>Prémisses publiées, en attente de développement.</p><span class="compteur">{len(a_developper)} fiches</span></div>
+<div class="grille-chantiers">{chantiers}</div></section>
 <section class="section"><div class="section-tete"><h2>Fabrique du site</h2><p>Comment une fiche passe de l’idée au site publié.</p></div>
-<div class="{"grille-outils" if prompt else "colonne-outils"}">
+<div class="grille-outils">
 {prompt}
 <div class="colonne-outils">
 <div class="panneau"><p class="etiquette">Pipeline</p><p class="note"><code>uchronies-verifier</code> valide les fiches à chaque push ; <code>uchronies-generer</code> produit le site statique ; GitLab Pages publie la branche par défaut.</p></div>
