@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '726'
+slug: marseille-devient-une-ville-clandestine
+titre: Marseille devient une ville clandestine
+resume: Le réseau de Varian Fry, les consulats étrangers, les marins, les trafiquants corses et les syndicats du port unissent leurs filières d’évasion. Marseille devient le principal centre européen d’exfiltration des artistes, savants, militants, Juifs et antifascistes.
+date_divergence: '1940'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le réseau de Varian Fry, les consulats étrangers, les marins, les trafiquants corses et les syndicats du port unissent leurs filières d’évasion. Marseille devient le principal centre européen d’exfiltration des artistes, savants, militants, Juifs et antifascistes.
+
+
+  Lorsque les Allemands occupent la zone sud, ils découvrent une ville entière organisée autour de faux papiers, d’entrepôts secrets et de complicités municipales. L’Occupation détruit une partie du Vieux-Port, mais ne parvient jamais à contrôler complètement la cité.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

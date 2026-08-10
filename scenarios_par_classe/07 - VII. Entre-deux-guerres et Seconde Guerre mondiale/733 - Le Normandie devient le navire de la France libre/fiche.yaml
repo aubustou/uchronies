@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '733'
+slug: le-normandie-devient-le-navire-de-la-france-libre
+titre: Le Normandie devient le navire de la France libre
+resume: Le paquebot *Normandie*, saisi à New York, n’est pas détruit par l’incendie de 1942. Converti en transport de troupes sous le nom de *Lafayette*, il est remis symboliquement aux Forces françaises libres.
+date_divergence: '1942'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le paquebot *Normandie*, saisi à New York, n’est pas détruit par l’incendie de 1942. Converti en transport de troupes sous le nom de *Lafayette*, il est remis symboliquement aux Forces françaises libres.
+
+
+  Le bâtiment transporte des centaines de milliers de soldats entre les États-Unis, l’Afrique et l’Europe. Il devient un territoire français flottant, une ambassade géante et le principal instrument de propagande de de Gaulle face à Roosevelt.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

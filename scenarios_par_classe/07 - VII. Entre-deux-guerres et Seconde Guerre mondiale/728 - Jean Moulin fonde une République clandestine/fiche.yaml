@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '728'
+slug: jean-moulin-fonde-une-republique-clandestine
+titre: Jean Moulin fonde une République clandestine
+resume: 'Jean Moulin refuse que le Conseil national de la Résistance soit subordonné à Londres. Il établit dans la clandestinité une véritable administration intérieure : préfets secrets, tribunaux, collecte d’impôts, services sanitaires et réquisitions.'
+date_divergence: '1943'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Jean Moulin refuse que le Conseil national de la Résistance soit subordonné à Londres. Il établit dans la clandestinité une véritable administration intérieure : préfets secrets, tribunaux, collecte d’impôts, services sanitaires et réquisitions.
+
+
+  À la Libération, de Gaulle ne retrouve pas un territoire vide à administrer, mais une République souterraine déjà en fonction. Le conflit entre Paris libéré et Alger menace de devenir une guerre entre deux légitimités résistantes.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

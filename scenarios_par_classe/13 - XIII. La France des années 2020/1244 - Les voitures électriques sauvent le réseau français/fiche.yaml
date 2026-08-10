@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '1244'
+slug: les-voitures-electriques-sauvent-le-reseau-francais
+titre: Les voitures électriques sauvent le réseau français
+resume: Lors d’une crise hivernale, Renault active expérimentalement la recharge bidirectionnelle de centaines de milliers de voitures. Leurs batteries renvoient assez d’électricité pour éviter l’effondrement du réseau.
+date_divergence: '2025'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Lors d’une crise hivernale, Renault active expérimentalement la recharge bidirectionnelle de centaines de milliers de voitures. Leurs batteries renvoient assez d’électricité pour éviter l’effondrement du réseau.
+
+
+  Après la crise, les propriétaires découvrent que leur véhicule est devenu une centrale que l’État peut réquisitionner. Renault cesse progressivement d’être un constructeur automobile pour devenir le principal opérateur électrique distribué du pays.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

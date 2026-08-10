@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '1236'
+slug: aya-nakamura-reforme-la-francophonie
+titre: Aya Nakamura réforme la francophonie
+resume: Une intelligence artificielle musicale entraînée sur les chansons d’Aya Nakamura permet de traduire instantanément entre français métropolitain, argots urbains, créoles et français africains.
+date_divergence: '2025'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Une intelligence artificielle musicale entraînée sur les chansons d’Aya Nakamura permet de traduire instantanément entre français métropolitain, argots urbains, créoles et français africains.
+
+
+  L’outil devient le véritable standard linguistique dans une grande partie de la francophonie. Pour la première fois, le centre de gravité de la langue française n’est plus l’école, l’édition ou l’Académie, mais l’industrie musicale.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

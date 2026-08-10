@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '722'
+slug: rene-carmille-retourne-letat-informatique-contre-vichy
+titre: René Carmille retourne l’État informatique contre Vichy
+resume: René Carmille, responsable du Service national des statistiques, ne se contente plus de ralentir l’exploitation des fichiers de population. Il transforme les machines mécanographiques françaises en outil clandestin de falsification massive.
+date_divergence: '1941'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'René Carmille, responsable du Service national des statistiques, ne se contente plus de ralentir l’exploitation des fichiers de population. Il transforme les machines mécanographiques françaises en outil clandestin de falsification massive.
+
+
+  Des centaines de milliers de faux dossiers, cartes d’alimentation, certificats de travail et identités administratives sont produits par un réseau de fonctionnaires. La Résistance française devient la première insurrection bureaucratique de l’histoire : elle ne détruit pas les fichiers de l’État, elle les réécrit.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

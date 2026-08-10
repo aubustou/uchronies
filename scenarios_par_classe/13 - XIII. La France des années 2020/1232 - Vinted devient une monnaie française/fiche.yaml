@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '1232'
+slug: vinted-devient-une-monnaie-francaise
+titre: Vinted devient une monnaie française
+resume: Une cyberattaque bloque les banques pendant plusieurs semaines. Vinted continue pourtant de fonctionner grâce à ses portefeuilles internes et à ses réseaux de livraison.
+date_divergence: '2025'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Une cyberattaque bloque les banques pendant plusieurs semaines. Vinted continue pourtant de fonctionner grâce à ses portefeuilles internes et à ses réseaux de livraison.
+
+
+  Les Français commencent à acheter de la nourriture, des services et du carburant avec leurs soldes Vinted. La valeur réelle des objets n’est plus déterminée en euros, mais en manteaux, baskets, sacs et vêtements pour enfants.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

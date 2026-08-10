@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '716'
+slug: la-pellicule-qui-detruit-le-plan-allemand
+titre: La pellicule qui détruit le plan allemand
+resume: Le 11 mai 1940, un avion de reconnaissance français photographie les interminables colonnes allemandes bloquées dans les routes forestières des Ardennes. Historiquement, les renseignements français comprennent mal ce qu’ils observent. Ici, un jeune officier du renseignement reconnaît l’embouteillage comme le centre de gravité de l’offensive et convainc l’état-major de lancer tous les bombardiers disponibles.
+date_divergence: '1940-05-11'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le 11 mai 1940, un avion de reconnaissance français photographie les interminables colonnes allemandes bloquées dans les routes forestières des Ardennes. Historiquement, les renseignements français comprennent mal ce qu’ils observent. Ici, un jeune officier du renseignement reconnaît l’embouteillage comme le centre de gravité de l’offensive et convainc l’état-major de lancer tous les bombardiers disponibles.
+
+
+  Les pertes sont effroyables des deux côtés, mais plusieurs divisions blindées allemandes restent immobilisées pendant trois jours. La bataille de France devient une guerre d’usure aérienne et industrielle, où les usines allemandes de la Ruhr affrontent les capacités combinées de la France, du Royaume-Uni et de leurs empires.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

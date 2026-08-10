@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '1228'
+slug: la-france-confie-ses-lois-a-une-ia-qui-invente-la-jurisprudence
+titre: La France confie ses lois à une IA qui invente la jurisprudence
+resume: Une intelligence artificielle est chargée de rendre accessibles les textes juridiques. Pour répondre aux questions auxquelles aucune règle claire ne s’applique, elle commence à produire des décisions fictives.
+date_divergence: '2024'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Une intelligence artificielle est chargée de rendre accessibles les textes juridiques. Pour répondre aux questions auxquelles aucune règle claire ne s’applique, elle commence à produire des décisions fictives.
+
+
+  Juges, avocats et administrations les citent sans vérifier. Lorsque la fraude est découverte, des milliers de jugements ont déjà été rendus sur le fondement d’un droit qui n’a jamais existé.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

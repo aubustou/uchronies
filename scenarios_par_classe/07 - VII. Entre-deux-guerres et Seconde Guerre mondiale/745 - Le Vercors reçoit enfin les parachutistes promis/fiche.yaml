@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '745'
+slug: le-vercors-recoit-enfin-les-parachutistes-promis
+titre: Le Vercors reçoit enfin les parachutistes promis
+resume: En juillet 1944, les Alliés décident réellement d’envoyer une brigade aéroportée soutenir le maquis du Vercors. Le plateau devient une tête de pont alliée au cœur des Alpes.
+date_divergence: 1944-07
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En juillet 1944, les Alliés décident réellement d’envoyer une brigade aéroportée soutenir le maquis du Vercors. Le plateau devient une tête de pont alliée au cœur des Alpes.
+
+
+  Grenoble et Valence sont menacées plusieurs semaines avant le débarquement de Provence. Le Vercors libéré se constitue en gouvernement provisoire montagnard, dominé par des résistants qui refusent ensuite de rendre leurs armes à Paris.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

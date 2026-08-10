@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '731'
+slug: michelin-imprime-la-carte-de-la-france-invisible
+titre: Michelin imprime la carte de la France invisible
+resume: À Clermont-Ferrand, des cadres de Michelin utilisent les stocks de papier, les relevés routiers et le réseau commercial de l’entreprise pour fabriquer des cartes secrètes destinées aux aviateurs alliés, aux passeurs et aux maquis.
+date_divergence: '1942'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'À Clermont-Ferrand, des cadres de Michelin utilisent les stocks de papier, les relevés routiers et le réseau commercial de l’entreprise pour fabriquer des cartes secrètes destinées aux aviateurs alliés, aux passeurs et aux maquis.
+
+
+  Peu à peu, l’entreprise connaît mieux les routes clandestines, les dépôts de carburant et les mouvements allemands que les états-majors alliés. Michelin devient une sorte de service géographique privé de la Résistance, puis revendique après la guerre un rôle officiel dans l’aménagement du territoire.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

@@ -1,0 +1,32 @@
+schema_version: 2
+numero: '1113'
+slug: yann-lecun-revient-construire-lintelligence-artificielle-francaise
+titre: Yann LeCun revient construire l’intelligence artificielle française
+resume: En 2013, au lieu de diriger la recherche en intelligence artificielle de Facebook, Yann LeCun accepte une proposition commune de l’État, d’Orange, de Thales et de l’Inria.
+date_divergence: '2013'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 2013, au lieu de diriger la recherche en intelligence artificielle de Facebook, Yann LeCun accepte une proposition commune de l’État, d’Orange, de Thales et de l’Inria.
+
+
+  Il fonde à Saclay un laboratoire doté de moyens comparables à ceux des géants américains. Ses modèles sont entraînés sur les archives de la Bibliothèque nationale, de l’INA, des administrations et des groupes industriels.
+
+
+  La première grande intelligence artificielle francophone n’est pas un assistant commercial. Elle est conçue pour analyser les lois, les dépenses publiques et les décisions judiciaires.
+
+
+  En 2017, elle révèle des milliers d’anomalies dans les marchés publics. En 2018, elle commence à rédiger des amendements meilleurs que ceux des cabinets ministériels.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XII
+  periode: La France des années 2010
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

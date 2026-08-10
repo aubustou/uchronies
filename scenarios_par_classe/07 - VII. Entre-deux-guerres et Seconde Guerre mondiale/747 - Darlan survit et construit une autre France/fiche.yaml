@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '747'
+slug: darlan-survit-et-construit-une-autre-france
+titre: Darlan survit et construit une autre France
+resume: L’assassinat de François Darlan échoue en décembre 1942. Soutenu par les Américains, il maintient en Afrique du Nord une administration autoritaire composée d’anciens cadres de Vichy.
+date_divergence: 1942-12
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'L’assassinat de François Darlan échoue en décembre 1942. Soutenu par les Américains, il maintient en Afrique du Nord une administration autoritaire composée d’anciens cadres de Vichy.
+
+
+  Deux France combattent alors l’Allemagne : celle de Darlan, militaire, impériale et soutenue par Washington ; celle de de Gaulle, politique, résistante et soutenue par une partie de Londres. La libération du territoire risque de devenir une course entre deux gouvernements alliés.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

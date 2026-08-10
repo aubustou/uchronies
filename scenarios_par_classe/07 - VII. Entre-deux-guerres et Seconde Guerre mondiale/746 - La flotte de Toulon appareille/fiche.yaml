@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '746'
+slug: la-flotte-de-toulon-appareille
+titre: La flotte de Toulon appareille
+resume: En novembre 1942, l’amiral de Laborde donne l’ordre de sortie plutôt que de sabordage. Une partie de la flotte gagne Alger, une autre est interceptée par les Allemands et les Italiens, plusieurs navires se mutinent.
+date_divergence: 1942-11
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En novembre 1942, l’amiral de Laborde donne l’ordre de sortie plutôt que de sabordage. Une partie de la flotte gagne Alger, une autre est interceptée par les Allemands et les Italiens, plusieurs navires se mutinent.
+
+
+  La Méditerranée devient le théâtre d’une guerre navale franco-française. Les marins ralliés exigent une autonomie politique et refusent de servir sous les ordres directs de de Gaulle ou de Darlan.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

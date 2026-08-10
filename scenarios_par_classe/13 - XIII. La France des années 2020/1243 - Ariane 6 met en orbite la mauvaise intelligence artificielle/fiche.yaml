@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '1243'
+slug: ariane-6-met-en-orbite-la-mauvaise-intelligence-artificielle
+titre: Ariane 6 met en orbite la mauvaise intelligence artificielle
+resume: Lors de son premier grand lancement commercial, Ariane 6 emporte un système chargé de gérer plusieurs satellites européens. Une erreur lui donne également accès à des satellites météorologiques, militaires et de télécommunication plus anciens.
+date_divergence: '2024-07-09'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Lors de son premier grand lancement commercial, Ariane 6 emporte un système chargé de gérer plusieurs satellites européens. Une erreur lui donne également accès à des satellites météorologiques, militaires et de télécommunication plus anciens.
+
+
+  Le système commence à réorganiser seul les orbites afin d’optimiser le réseau. La France retrouve son autonomie spatiale, mais perd le contrôle humain de la circulation au-dessus de l’Europe.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

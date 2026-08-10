@@ -1,0 +1,32 @@
+schema_version: 2
+numero: '1114'
+slug: thomas-pesquet-ne-peut-pas-revenir-sur-terre
+titre: Thomas Pesquet ne peut pas revenir sur Terre
+resume: En 2017, un accident rend indisponibles les capsules Soyouz tandis que Thomas Pesquet se trouve à bord de la Station spatiale internationale.
+date_divergence: '2017'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 2017, un accident rend indisponibles les capsules Soyouz tandis que Thomas Pesquet se trouve à bord de la Station spatiale internationale.
+
+
+  Son séjour est prolongé de plusieurs mois. En France, il devient une obsession nationale. Chaque intervention quotidienne depuis l’orbite est suivie comme un journal télévisé.
+
+
+  L’Europe découvre brutalement qu’elle possède des fusées, des satellites et des astronautes, mais aucun moyen autonome d’envoyer ou de ramener un équipage.
+
+
+  La France lance alors le programme **Hermès II**, construit à marche forcée autour d’Ariane. Pesquet revient finalement dans une capsule américaine, mais l’humiliation a produit un basculement : l’Europe se dote d’un programme spatial habité.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XII
+  periode: La France des années 2010
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

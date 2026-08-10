@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '724'
+slug: vichy-est-decapite-par-erreur
+titre: Vichy est décapité par erreur
+resume: En 1943, une formation de bombardiers alliés cherchant une gare de triage frappe par erreur le quartier gouvernemental de Vichy. Pétain, Laval et plusieurs ministres sont tués le même jour.
+date_divergence: '1943'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 1943, une formation de bombardiers alliés cherchant une gare de triage frappe par erreur le quartier gouvernemental de Vichy. Pétain, Laval et plusieurs ministres sont tués le même jour.
+
+
+  Les Allemands tentent d’installer un gouvernement de remplacement, mais la Milice, l’armée d’armistice clandestine, les préfets et les collaborationnistes parisiens se disputent les restes du régime. La zone occupée sombre dans une guerre de succession sous contrôle allemand.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []
