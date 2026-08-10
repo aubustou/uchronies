@@ -320,6 +320,21 @@ membres:
         self.assertIn("Scénarios apparentés", fiche)
         self.assertIn('href="../scenarios/01-102.html"', fiche)
 
+    def test_une_fiche_sans_sommaire_occupe_toute_la_largeur(self) -> None:
+        """Sans sommaire, le texte ne doit pas rester coincé dans la colonne de 260 px."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            sans_sommaire = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            avec_sommaire = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+            style = (sortie / "assets" / "style.css").read_text(encoding="utf-8")
+
+        self.assertNotIn('class="sommaire"', sans_sommaire)
+        self.assertIn('class="sommaire"', avec_sommaire)
+        # La règle doit viser le conteneur de grille, pas seulement styler l'enfant :
+        # `grid-template-columns` sur `.texte` n'aurait aucun effet.
+        self.assertIn(".fiche-corps > .texte:only-child { grid-column:1 / -1; }", style)
+
     def test_les_apparentes_se_deduisent_des_listes_deja_declarees(self) -> None:
         """Aucune fiche n'a besoin de recopier ses voisins : collections et motifs suffisent."""
         self.cree_collection_de_test()
