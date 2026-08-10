@@ -26,8 +26,7 @@ classement:
   - pessimiste
 relations:
   variantes: []
-  scenarios_apparentes:
-  - vercingetorix-gagne-a-alesia
+  scenarios_apparentes: []
   collections: []
 editorial:
   question_centrale: Que devient un pays qui obtient exactement ce qu’il voulait ?

@@ -91,8 +91,15 @@ the home page (the `mise_en_avant` one becomes the featured card),
 `bibliotheque` fiches marked `mise_en_avant` fill the strip next to it, and
 `atelier` fiches stay in the catalogue and on the Atelier page. Promoting a
 fiche to `bibliotheque` or `canon` requires an `editorial` block with
-`question_centrale`, `singularite`, and `motifs`; motifs are kebab-case slugs
-that generate the `parcours/` pages. A weak fiche keeps its place with
+`question_centrale`, `singularite`, and `motifs`. Motifs are the corpus's free
+tag axis — unlike the closed vocabularies (`plausibilite`, `echelle`,
+`dominantes`, `tonalites`), they are declared in `motifs.yaml` with their
+displayed title and the question that opens their `parcours/` page. A motif
+used by a fiche but missing from that file fails both the verifier and the
+build. A fiche's related scenarios are derived from the collections and motifs
+it already shares, so nothing has to be copied into both fiches;
+`relations.scenarios_apparentes` stays available for a link no list expresses,
+and is then reciprocal. A weak fiche keeps its place with
 `statut: a_revoir` plus a `revision` block whose `categorie` (`format` or
 `developpement`) selects its Atelier diagnostic column.
 

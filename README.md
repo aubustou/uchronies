@@ -35,11 +35,17 @@ L'accueil hiérarchise les fiches selon `publication.niveau_editorial` :
   est également `mise_en_avant` ;
 * `atelier` reste accessible par le catalogue intégral et par la page Atelier.
 
-Les parcours sont dérivés des `editorial.motifs` : aucun fichier ne les
-déclare, et l'accueil n'annonce que les motifs partagés par au moins deux
-scénarios. La page `atelier.html` et le prompt de génération ne sont produits
-qu'en `--mode atelier` : le site public ne contient jamais d'outil de
-production.
+Les parcours sont dérivés des `editorial.motifs` ; l'accueil n'annonce que les
+motifs partagés par au moins deux scénarios. La page `atelier.html` et le
+prompt de génération ne sont produits qu'en `--mode atelier` : le site public
+ne contient jamais d'outil de production.
+
+Les « scénarios apparentés » d'une fiche sont eux aussi déduits : ils viennent
+des collections auxquelles elle appartient et des motifs qu'elle partage,
+c'est-à-dire de listes déclarées une seule fois. Une fiche n'a donc rien à
+recopier pour être reliée à ses voisines, et chaque carte affiche ce qui les
+rapproche. `relations.scenarios_apparentes` reste disponible pour un
+rapprochement qu'aucune liste n'exprime ; il est alors réciproque et prioritaire.
 
 ## Ajouter un scénario développé
 
@@ -208,6 +214,20 @@ editorial:
   conflit_structurant: >-
     Chaque gain d’efficacité accroît la capacité de classer les habitants.
   motifs: [idee-devenue-institution, reussite-devenue-catastrophe]
+```
+
+`editorial.motifs` est l'axe d'étiquetage libre du corpus : les autres
+catégories (`plausibilite`, `echelle`, `dominantes`, `tonalites`) sont des
+vocabulaires fermés définis par le schéma, alors que les motifs se déclarent
+dans [`motifs.yaml`](motifs.yaml) et peuvent être enrichis sans toucher au
+code. Chaque motif y porte son titre affiché et la question qui ouvre sa page
+de parcours ; un motif employé par une fiche mais absent de ce fichier fait
+échouer `uchronies-verifier` et la génération.
+
+```yaml
+- id: victoire-empoisonnee
+  titre: Victoire empoisonnée
+  question: Que coûte une victoire à ceux qui l’ont remportée ?
 ```
 
 Une fiche faible n'est pas supprimée : passez son `statut` à `a_revoir` et

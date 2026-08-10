@@ -47,6 +47,17 @@ class TestFiltrageFrise(unittest.TestCase):
         ressources.mkdir(parents=True)
         for nom in ("style.css", "app.js", "atelier.js"):
             shutil.copyfile(RACINE_DEPOT / "assets" / "site" / nom, ressources / nom)
+        (self.racine / "motifs.yaml").write_text(
+            "\n".join(
+                (
+                    "- id: victoire-empoisonnee",
+                    "  titre: Victoire empoisonnée",
+                    "  question: Que coûte une victoire à ceux qui l’ont remportée ?",
+                    "",
+                )
+            ),
+            encoding="utf-8",
+        )
         jaquettes = self.racine / "assets" / "jaquettes-defaut"
         jaquettes.mkdir(parents=True)
         (jaquettes / "historique.webp").write_bytes(b"webp")
@@ -314,6 +325,42 @@ membres:
         self.assertIn('id="section-ii-second-chapitre"', fiche)
         self.assertIn("Scénarios apparentés", fiche)
         self.assertIn('href="../scenarios/01-102.html"', fiche)
+
+    def test_les_apparentes_se_deduisent_des_listes_deja_declarees(self) -> None:
+        """Aucune fiche n'a besoin de recopier ses voisins : collections et motifs suffisent."""
+        self.cree_collection_de_test()
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            premisse = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            developpe = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+
+        # 100 ne déclare aucun scenarios_apparentes : ses voisins viennent de la collection.
+        self.assertIn("Collection · Duo de test", premisse)
+        self.assertIn('href="../scenarios/01-101.html"', premisse)
+        # 101 partage un motif avec 102 et le déclare aussi explicitement : une seule carte.
+        self.assertEqual(developpe.count('href="../scenarios/01-102.html"'), 1)
+        self.assertIn("Scénario apparenté", developpe)
+        # Une fiche ne peut pas être sa propre apparentée.
+        bloc = developpe[developpe.index("Scénarios apparentés") :]
+        self.assertNotIn('href="../scenarios/01-101.html"', bloc[: bloc.index("</section>")])
+
+    def test_le_vocabulaire_des_motifs_est_declare_et_verifie(self) -> None:
+        """Un motif non déclaré arrête la génération au lieu d'afficher son identifiant brut."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            parcours = (sortie / "parcours" / "victoire-empoisonnee.html").read_text(encoding="utf-8")
+            self.assertIn("Victoire empoisonnée", parcours)
+            self.assertIn("Que coûte une victoire à ceux qui l’ont remportée ?", parcours)
+
+            fiche = self.source / "01 - Antiquité" / "102 - Prémisse à revoir" / "fiche.yaml"
+            fiche.write_text(
+                fiche.read_text(encoding="utf-8").replace("victoire-empoisonnee", "motif-jamais-declare"),
+                encoding="utf-8",
+            )
+            with self.assertRaisesRegex(ValueError, "motif non déclaré : motif-jamais-declare"):
+                self.genere(sortie)
 
     def test_les_parcours_regroupent_les_scenarios_par_motif(self) -> None:
         """Un motif partagé produit sa page de parcours et son entrée d'accueil."""

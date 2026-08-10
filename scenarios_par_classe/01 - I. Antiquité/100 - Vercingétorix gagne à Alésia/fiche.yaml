@@ -37,10 +37,7 @@ classement:
   - ambigue
 relations:
   variantes: []
-  scenarios_apparentes:
-  - jeanne-darc-reste-a-domremy
-  - la-france-renonce-a-l-empire-colonial
-  - la-france-reussit-trop-bien
+  scenarios_apparentes: []
   collections:
   - naissances-alternatives-de-la-france
 editorial:
