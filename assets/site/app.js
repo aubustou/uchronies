@@ -136,7 +136,7 @@ document.querySelectorAll('.onglets-scenarios').forEach(groupe=>{
 });
 
 function promptPour(titre, premisse, classe) {
-  return `Rédige en français un scénario complet d’uchronie à partir de la divergence suivante.
+  return `Travaille dans le dépôt des Uchronies et développe ce scénario en français. Conserve la prémisse intacte, écris ou complète le fichier Markdown du scénario, puis mets à jour son \`fiche.yaml\` au schéma v2.
 
 Titre : ${titre}
 Classe : ${classe}
@@ -154,7 +154,13 @@ Produis une histoire cohérente, incarnée et politiquement plausible dans les l
 - un état final situé à une date précise, avec ses tensions encore ouvertes ;
 - une conclusion narrative forte montrant ce que cette France a gagné, perdu ou déformé.
 
-Écris un véritable scénario développé, structuré par périodes, avec des scènes ou épisodes concrets lorsque cela éclaire les enjeux. Distingue les faits établis de la branche alternative et évite les anachronismes non justifiés.`;
+Écris un véritable scénario développé, structuré par périodes, avec des scènes ou épisodes concrets lorsque cela éclaire les enjeux. Distingue les faits établis de la branche alternative et évite les anachronismes non justifiés.
+
+Avant de terminer, lis \`README.md\`, \`schemas/fiche.schema.json\`, \`motifs.yaml\` et la fiche existante. Conserve les données fiables de la fiche et assure-toi qu’elle contient exactement les champs requis du schéma v2 : \`schema_version: 2\`, \`numero\`, \`slug\`, \`titre\`, \`resume\`, \`date_divergence\`, \`precision_date\`, \`source_idee\`, \`publication\`, \`classement\` et \`relations\`. Les listes \`relations.variantes\`, \`relations.scenarios_apparentes\` et \`relations.collections\` doivent toutes être présentes, même vides.
+
+Mets \`publication.format\` à \`scenario\` lorsque le texte est effectivement développé, mais ne promeus pas la fiche et ne change ni son statut ni son niveau éditorial sans raison explicite. Une fiche en \`bibliotheque\` ou \`canon\` exige \`editorial.question_centrale\`, \`editorial.singularite\` et des \`editorial.motifs\` déclarés dans \`motifs.yaml\`. Respecte les vocabulaires fermés du schéma, la précision réelle de \`date_divergence\`, et les relations réciproques. Lance \`uchronies-verifier\` puis \`uchronies-generer --sortie public\`; ne modifie jamais \`public/\` ni \`site_uchronies/\` à la main.
+
+Termine par un compte rendu concis des fichiers modifiés et des éventuelles incertitudes.`;
 }
 
 async function copieTexte(zone, bouton, libelle) {

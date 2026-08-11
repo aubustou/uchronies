@@ -81,13 +81,17 @@ demande est la source à traiter. Utilise son dossier dans
 `scenarios_par_classe/` et prépare sa fiche complète. Écris en français et
 conserve le texte du scénario intact.
 
-1. Lis `README.md`, le `fiche.yaml` éventuel et le dossier du scénario. Crée
-   ou mets à jour sa fiche au schéma YAML v2 : mappings imbriqués, listes et
-   blocs de texte sont acceptés.
-2. Renseigne les champs v2 obligatoires, notamment `slug`, `publication`,
-   `classement` et `relations`, en plus de `numero`, `titre`, `resume`,
-   `date_divergence`, `source_idee`, `premisse_complete` et `lieux_divergence`.
-   Reprends le numéro du dossier ou de la fiche existante ; n'en invente pas.
+1. Lis `README.md`, `schemas/fiche.schema.json`, `motifs.yaml`, le
+   `fiche.yaml` éventuel et le dossier du scénario. Crée ou mets à jour sa
+   fiche au schéma YAML v2 sans ajouter de champ hors schéma : mappings
+   imbriqués, listes et blocs de texte sont acceptés.
+2. Renseigne tous les champs v2 obligatoires : `schema_version: 2`, `numero`,
+   `slug`, `titre`, `resume`, `date_divergence`, `precision_date`,
+   `source_idee`, `publication`, `classement` et `relations`. Les trois listes
+   `relations.variantes`, `relations.scenarios_apparentes` et
+   `relations.collections` sont toujours présentes, même vides.
+   `premisse_complete` et `lieux_divergence` restent facultatifs. Reprends le
+   numéro du dossier ou de la fiche existante ; n'en invente pas.
    Mets `{type: originale, auteur: moi}` dans `source_idee` si aucune autre origine n'est fournie. Le résumé doit être
    bref, précis et présenter la divergence ainsi que sa conséquence
    principale.
@@ -102,9 +106,9 @@ conserve le texte du scénario intact.
    texte et signale l'incertitude dans ton compte rendu.
 4. Ajoute un ou plusieurs `lieux_divergence` correspondant aux lieux exacts
    ou les plus représentatifs de l'événement divergent. Vérifie leurs
-   coordonnées et leur nom affiché. Chaque entrée doit contenir exactement
-   `nom`, `latitude` et `longitude`, avec une latitude entre -90 et 90 et une
-   longitude entre -180 et 180. N'utilise pas un lieu vague (« France »,
+   coordonnées et leur nom affiché. Chaque entrée contient `nom`, `latitude`
+   et `longitude`, avec une latitude entre -90 et 90 et une longitude entre
+   -180 et 180 ; `commune` et `pays` sont facultatifs. N'utilise pas un lieu vague (« France »,
    « Europe ») lorsqu'un lieu précis est identifiable.
 5. Crée une jaquette originale au format portrait (environ 2:3), évocatrice
    de cette uchronie et historiquement cohérente. Elle ne doit contenir ni
@@ -114,7 +118,11 @@ conserve le texte du scénario intact.
    redimensionnée et compressée. Si tu ne peux pas générer
    l'image directement, fournis un prompt d'image détaillé prêt à l'emploi et
    indique clairement qu'il reste à créer `jaquette.png`.
-6. Vérifie le résultat avec `uchronies-verifier`, puis génère le site
+6. Ne promeus pas une fiche sans décision éditoriale explicite. En
+   `bibliotheque` ou `canon`, ajoute `editorial.question_centrale`,
+   `editorial.singularite` et des `editorial.motifs` déclarés dans
+   `motifs.yaml`. Si la fiche est `a_revoir`, renseigne son bloc `revision`.
+7. Vérifie le résultat avec `uchronies-verifier`, puis génère le site
    avec `uchronies-generer --sortie public`. Ne modifie jamais à la main
    `public/` ni `site_uchronies/`.
 

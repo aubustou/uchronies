@@ -253,6 +253,7 @@ membres:
             atelier = (sortie / "atelier.html").read_text(encoding="utf-8")
             fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
             assets = sorted(chemin.name for chemin in (sortie / "assets").glob("*.js"))
+            app_js = (sortie / "assets" / "app.js").read_text(encoding="utf-8")
 
         self.assertIn('<a href="atelier.html">Atelier</a>', accueil)
         self.assertIn('<a href="atelier.html">Atelier &amp; coulisses</a>', accueil)
@@ -261,9 +262,12 @@ membres:
         self.assertIn("Note exploratoire plutôt que scénario.", atelier)
         self.assertIn("Prompt de préparation d’un scénario", atelier)
         self.assertIn("copier-texte", atelier)
+        self.assertIn("schemas/fiche.schema.json", atelier)
+        self.assertIn("relations.scenarios_apparentes", atelier)
         self.assertIn("Coulisses de production", fiche)
         self.assertIn("Source de l’idée", fiche)
         self.assertIn("Générer le prompt", fiche)
+        self.assertIn("publication.format", app_js)
         # Un seul script : atelier.js a été fondu dans app.js avec la fin des deux modes.
         self.assertEqual(assets, ["app.js"])
 
