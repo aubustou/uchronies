@@ -92,13 +92,16 @@ QUALITE_JAQUETTE_WEBP = 82
 
 PROMPT_PREPARATION = """Tu travailles dans le dépôt des Uchronies. Le scénario Markdown joint à cette demande est la source à traiter. Utilise son dossier dans `scenarios_par_classe/` et prépare sa fiche complète. Écris en français et conserve le texte du scénario intact.
 
-1. Lis README.md, le fiche.yaml éventuel et le dossier du scénario.
-2. Renseigne les champs obligatoires du schéma v2 (slug, publication, classement, relations).
-3. Détermine le véritable point de divergence et sa date ISO, puis accorde precision_date.
-4. Ajoute un ou plusieurs lieux_divergence avec des coordonnées décimales vérifiables.
-5. Liste, si nécessaire, les personnages décisifs dans entites.personnages.
-6. Crée une jaquette originale au format portrait (environ 2:3) nommée jaquette.png.
-7. Vérifie avec uchronies-verifier, puis génère le site avec uchronies-generer."""
+1. Lis `README.md`, `schemas/fiche.schema.json`, le `fiche.yaml` éventuel, `motifs.yaml` et le dossier du scénario. Crée ou mets à jour la fiche au schéma YAML v2 ; n'ajoute aucun champ hors schéma.
+2. Renseigne tous les champs de premier niveau requis : `schema_version: 2`, `numero`, `slug`, `titre`, `resume`, `date_divergence`, `precision_date`, `source_idee`, `publication`, `classement` et `relations`. Reprends le numéro du dossier ou de la fiche existante ; n'en invente pas. `relations.variantes`, `relations.scenarios_apparentes` et `relations.collections` sont toujours présents, même vides.
+3. Respecte les blocs et vocabulaires fermés du schéma : `source_idee.type`, `publication.format`, `publication.statut`, `publication.niveau_editorial`, ainsi que `classement.plausibilite`, `echelle`, `dominantes` et `tonalites`. Mets `{type: originale, auteur: moi}` dans `source_idee` si aucune autre origine n'est fournie. Le résumé doit être bref, précis et présenter la divergence ainsi que sa conséquence principale.
+4. Détermine le véritable point de divergence, et non la date où se déroule la majeure partie du récit. Vérifie sa date lorsqu'il s'agit d'un fait réel. Utilise la date ISO la plus précise qui soit certaine (`AAAA`, `AAAA-MM` ou `AAAA-MM-JJ`, et `-0052` pour 52 av. J.-C.) et accorde `precision_date` (`annee`, `mois` ou `jour`). N'invente jamais un jour ou un mois.
+5. Ajoute, lorsqu'ils sont identifiables, `premisse_complete`, un ou plusieurs `lieux_divergence` et les personnages décisifs dans `entites.personnages`. Chaque lieu comporte `nom`, `latitude` et `longitude` avec des coordonnées décimales vérifiées ; `commune` et `pays` restent facultatifs.
+6. Ne promeus pas une fiche sans décision éditoriale explicite. En `bibliotheque` ou `canon`, ajoute obligatoirement `editorial.question_centrale`, `editorial.singularite` et des `editorial.motifs` déclarés dans `motifs.yaml`. Si la fiche est `a_revoir`, renseigne son bloc `revision`.
+7. Crée une jaquette originale au format portrait (environ 2:3), sans texte, logo ni signature, nommée `jaquette.png`. Si tu ne peux pas créer l'image, fournis un prompt d'image détaillé et signale que le fichier reste à produire.
+8. Vérifie avec `uchronies-verifier`, puis génère avec `uchronies-generer --sortie public`. Ne modifie jamais à la main `public/` ni `site_uchronies/`.
+
+Termine par un compte rendu concis : fichiers modifiés, date et précision retenues, lieux et coordonnées, statut éditorial conservé ou modifié, et éventuelle incertitude."""
 
 
 @dataclass
