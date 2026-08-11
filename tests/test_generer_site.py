@@ -164,6 +164,27 @@ class TestFiltrageFrise(unittest.TestCase):
             ),
             encoding="utf-8",
         )
+        a_developper = classe / "103 - Prémisse à développer"
+        a_developper.mkdir()
+        (a_developper / "fiche.yaml").write_text(
+            "\n".join(
+                (
+                    'numero: "103"',
+                    "schema_version: 2",
+                    "slug: premisse-a-developper",
+                    'titre: "Prémisse à développer"',
+                    'resume: "Une prémisse encore en chantier."',
+                    'date_divergence: "1650"',
+                    'precision_date: "annee"',
+                    'source_idee: {"type": "originale", "auteur": "moi"}',
+                    'publication: {"format": "premisse", "statut": "a_developper", "niveau_editorial": "atelier"}',
+                    'classement: {"classe": "I"}',
+                    'relations: {"variantes": [], "scenarios_apparentes": [], "collections": []}',
+                    "",
+                )
+            ),
+            encoding="utf-8",
+        )
 
     def genere(self, sortie: Path) -> None:
         genere(sortie, self.source)
@@ -253,23 +274,75 @@ membres:
             atelier = (sortie / "atelier.html").read_text(encoding="utf-8")
             fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
             assets = sorted(chemin.name for chemin in (sortie / "assets").glob("*.js"))
-            app_js = (sortie / "assets" / "app.js").read_text(encoding="utf-8")
 
         self.assertIn('<a href="atelier.html">Atelier</a>', accueil)
         self.assertIn('<a href="atelier.html">Atelier &amp; coulisses</a>', accueil)
         self.assertIn("À reprendre en priorité", atelier)
         self.assertIn("Fiches en chantier", atelier)
         self.assertIn("Note exploratoire plutôt que scénario.", atelier)
-        self.assertIn("Prompt de préparation d’un scénario", atelier)
-        self.assertIn("copier-texte", atelier)
-        self.assertIn("schemas/fiche.schema.json", atelier)
-        self.assertIn("relations.scenarios_apparentes", atelier)
+        # L'atelier ne porte plus de prompt : il renvoie aux coulisses de chaque fiche.
+        self.assertIn("Coulisses de production", atelier)
+        self.assertIn('href="#chantiers"', atelier)
         self.assertIn("Coulisses de production", fiche)
         self.assertIn("Source de l’idée", fiche)
         self.assertIn("Générer le prompt", fiche)
-        self.assertIn("publication.format", app_js)
+        self.assertIn("schemas/fiche.schema.json", fiche)
+        self.assertIn("relations.scenarios_apparentes", fiche)
+        self.assertIn("publication.format", fiche)
         # Un seul script : atelier.js a été fondu dans app.js avec la fin des deux modes.
         self.assertEqual(assets, ["app.js"])
+
+    def test_la_fiche_porte_les_deux_prompts_de_production(self) -> None:
+        """Chaque fiche génère son prompt de rédaction et son prompt d'habillage, sans se marcher dessus."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            premisse = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            developpee = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+
+        for page in (premisse, developpee):
+            self.assertEqual(page.count('class="prompt-outil"'), 2)
+            self.assertEqual(page.count('class="prompt-texte"'), 2)
+            self.assertEqual(page.count("copier-prompt"), 2)
+        # Le prompt de rédaction énonce le plan canonique et la règle de statut.
+        self.assertIn("Conclusion — Ce que la France a gagné, perdu et déformé", premisse)
+        self.assertIn("État final", premisse)
+        self.assertIn("ne peut pas rester en `publication.statut: a_developper`", premisse)
+        self.assertIn("Pas de tableaux", premisse)
+        # Les deux prompts sont interpolés avec les données de la fiche.
+        self.assertIn("scenarios_par_classe/01 - Antiquité/100 - Prémisse", premisse)
+        self.assertIn("Vercingétorix", premisse)
+        # Le prompt d'habillage s'ouvre différemment selon que le scénario existe.
+        self.assertIn("Ce prompt suppose que le `scenario.md` de cette fiche existe", premisse)
+        self.assertIn("Le scénario de cette fiche est écrit", developpee)
+
+    def test_l_atelier_reprend_la_barre_de_filtres_du_catalogue(self) -> None:
+        """L'atelier est un index filtrable, avec les mêmes contrôles que le catalogue."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            atelier = (sortie / "atelier.html").read_text(encoding="utf-8")
+            script = (sortie / "assets" / "app.js").read_text(encoding="utf-8")
+
+        self.assertIn('id="recherche"', atelier)
+        self.assertIn('class="chips-sortie"', atelier)
+        self.assertIn('data-libelle="fiche(s)"', atelier)
+        self.assertIn('data-filtre="statut"', atelier)
+        self.assertIn('data-valeur="a_developper"', atelier)
+        self.assertIn('data-valeur="a_revoir"', atelier)
+        self.assertIn('data-filtre="periode"', atelier)
+        # Les cartes filtrables du catalogue remplacent les anciennes vignettes .chantier.
+        self.assertIn('class="carte"', atelier)
+        self.assertIn('data-statut="a_developper"', atelier)
+        self.assertIn('href="scenarios/01-103.html"', atelier)
+        self.assertIn('href="scenarios/01-102.html"', atelier)
+        self.assertNotIn('class="chantier"', atelier)
+        # La bascule « disponibles » et la frise restent propres à l'accueil.
+        self.assertNotIn('id="filtre-disponibles"', atelier)
+        self.assertNotIn('id="frise-debut"', atelier)
+        # Le JS lit désormais n'importe quelle facette déclarée par les chips.
+        self.assertIn("function facettesRetenues(", script)
+        self.assertNotIn("selection.niveau", script)
 
     def test_les_modeles_webp_sont_partages_par_les_premisses(self) -> None:
         """Une prémisse reçoit un modèle partagé plutôt qu'une copie PNG par slug."""

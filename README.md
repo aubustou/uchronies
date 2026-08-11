@@ -25,7 +25,7 @@ Pour contribuer au générateur, installez aussi les outils de qualité et de te
 | Fiche | `scenarios/<classe>-<numero>.html` | Couche éditoriale, sommaire du scénario, texte, scénarios apparentés |
 | Collection | `collections/<id>.html` | Une collection déclarée dans `collections/*.yaml` |
 | Parcours | `parcours/<motif>.html` | Les scénarios que traverse un même motif structurant |
-| Atelier | `atelier.html` | Diagnostics, fiches en chantier et fabrique du site |
+| Atelier | `atelier.html` | Diagnostics, index filtrable des fiches en chantier et fabrique du site |
 
 L'accueil hiérarchise les fiches selon `publication.niveau_editorial` :
 
@@ -39,11 +39,11 @@ Les parcours sont dérivés des `editorial.motifs` ; l'accueil n'annonce que les
 motifs partagés par au moins deux scénarios.
 
 La page `atelier.html` est accessible depuis la navigation et le pied de page
-de toutes les pages. Elle montre les fiches à reprendre, les fiches en
-chantier et la fabrique du site. Les outils de production — le prompt de
-préparation d'un scénario sur l'Atelier, le prompt de génération dans les
-coulisses de chaque fiche, et leurs boutons de copie — font partie du site
-généré.
+de toutes les pages. Elle montre les fiches à reprendre, puis l'index des
+fiches en chantier — les prémisses d'atelier et les fiches `a_revoir` — avec
+la même barre de filtres que le catalogue : recherche, facettes Statut et
+Période, et compteur vivant. C'est le chemin d'accès aux deux prompts de
+production, qui sont générés dans les coulisses de chaque fiche.
 
 Les « scénarios apparentés » d'une fiche sont eux aussi déduits : ils viennent
 des collections auxquelles elle appartient et des motifs qu'elle partage,
@@ -66,69 +66,50 @@ dans l'ordre de leur numéro.
 Le rendu Markdown prend en charge les titres (`#` à `###`), les paragraphes,
 les listes commençant par `-` ou `*`, les citations, les séparateurs `---`,
 le gras, l'italique, les liens HTTP(S) et les blocs de code délimités par
-trois accents graves.
+trois accents graves. Ni tableaux, ni `####`, ni HTML.
 
-## Préparer une fiche, une jaquette et les lieux à partir d'un scénario
+Les scénarios développés suivent tous le même plan :
 
-Pour confier à un assistant la préparation complète d'un scénario, joignez le
-fichier Markdown du scénario en mode « blob » à la demande contenant le
-prompt ci-dessous. Il est prévu pour un assistant ayant accès à ce dépôt : il
-complète les fichiers du scénario, sans modifier les fichiers générés.
+1. `# <titre>` identique au titre de la fiche — le générateur le retire pour
+   ne pas le répéter sous le titre de la page ;
+2. un préambule en `##` (`## Prologue — …` ou `## Principe général`), et au
+   besoin `## Repères historiques établis avant la divergence` ;
+3. `# I. Le point de divergence — …`, avec `## La situation historique
+   établie` puis `## La divergence`, datée et située ;
+4. des chapitres chronologiques `# <chiffre romain>. <plage d'années> —
+   <thème>`, découpés en `##` et en `###` ;
+5. éventuellement un ou deux chapitres thématiques (factions, société,
+   effets imprévus) ;
+6. `# État final — <date précise>` ;
+7. `# Conclusion — Ce que la France a gagné, perdu et déformé`.
 
-```text
-Tu travailles dans le dépôt des Uchronies. Le scénario Markdown joint à cette
-demande est la source à traiter. Utilise son dossier dans
-`scenarios_par_classe/` et prépare sa fiche complète. Écris en français et
-conserve le texte du scénario intact.
+Les chapitres doivent être des `#` : seuls les `#` situés après le titre
+initial, et les `##` qui les précèdent, alimentent le sommaire de la page.
 
-1. Lis `README.md`, `schemas/fiche.schema.json`, `motifs.yaml`, le
-   `fiche.yaml` éventuel et le dossier du scénario. Crée ou mets à jour sa
-   fiche au schéma YAML v2 sans ajouter de champ hors schéma : mappings
-   imbriqués, listes et blocs de texte sont acceptés.
-2. Renseigne tous les champs v2 obligatoires : `schema_version: 2`, `numero`,
-   `slug`, `titre`, `resume`, `date_divergence`, `precision_date`,
-   `source_idee`, `publication`, `classement` et `relations`. Les trois listes
-   `relations.variantes`, `relations.scenarios_apparentes` et
-   `relations.collections` sont toujours présentes, même vides.
-   `premisse_complete` et `lieux_divergence` restent facultatifs. Reprends le
-   numéro du dossier ou de la fiche existante ; n'en invente pas.
-   Mets `{type: originale, auteur: moi}` dans `source_idee` si aucune autre origine n'est fournie. Le résumé doit être
-   bref, précis et présenter la divergence ainsi que sa conséquence
-   principale.
-3. Détermine le véritable point de divergence, et non la date à laquelle se
-   déroule la majeure partie du récit. Vérifie sa date à l'aide de sources
-   historiques fiables lorsqu'il s'agit d'un fait réel. Utilise la date la
-   plus précise qui soit certaine au format ISO (`AAAA`, `AAAA-MM` ou
-   `AAAA-MM-JJ`) ; pour une année avant J.-C., utilise une année négative,
-   par exemple `-0052`. N'invente jamais un jour ou un mois : si seule
-   l'année est établie, conserve seulement l'année. Si le scénario choisit
-   délibérément une divergence fictive, déduis la date la plus cohérente du
-   texte et signale l'incertitude dans ton compte rendu.
-4. Ajoute un ou plusieurs `lieux_divergence` correspondant aux lieux exacts
-   ou les plus représentatifs de l'événement divergent. Vérifie leurs
-   coordonnées et leur nom affiché. Chaque entrée contient `nom`, `latitude`
-   et `longitude`, avec une latitude entre -90 et 90 et une longitude entre
-   -180 et 180 ; `commune` et `pays` sont facultatifs. N'utilise pas un lieu vague (« France »,
-   « Europe ») lorsqu'un lieu précis est identifiable.
-5. Crée une jaquette originale au format portrait (environ 2:3), évocatrice
-   de cette uchronie et historiquement cohérente. Elle ne doit contenir ni
-   titre, ni texte, ni logo, ni signature. Enregistre l'image en PNG sous le
-   nom `jaquette.png` dans le dossier du scénario. Le générateur conserve ce
-   fichier source dans le dépôt et publie automatiquement une version WebP
-   redimensionnée et compressée. Si tu ne peux pas générer
-   l'image directement, fournis un prompt d'image détaillé prêt à l'emploi et
-   indique clairement qu'il reste à créer `jaquette.png`.
-6. Ne promeus pas une fiche sans décision éditoriale explicite. En
-   `bibliotheque` ou `canon`, ajoute `editorial.question_centrale`,
-   `editorial.singularite` et des `editorial.motifs` déclarés dans
-   `motifs.yaml`. Si la fiche est `a_revoir`, renseigne son bloc `revision`.
-7. Vérifie le résultat avec `uchronies-verifier`, puis génère le site
-   avec `uchronies-generer --sortie public`. Ne modifie jamais à la main
-   `public/` ni `site_uchronies/`.
+## Les deux prompts de production
 
-Termine par un compte rendu concis : fichiers créés ou modifiés, date retenue
-et raison de sa précision, lieux et coordonnées, et éventuelle incertitude.
-```
+Les prompts ne sont pas recopiés ici : le générateur les produit fiche par
+fiche, déjà renseignés avec son numéro, son titre, sa classe, son dossier, sa
+date de divergence, ses lieux, ses personnages et sa prémisse. Ouvrez une
+fiche — depuis le catalogue, ou depuis l'index filtrable de l'Atelier —,
+dépliez « Coulisses de production » au bas de la page et copiez le prompt
+correspondant à l'étape en cours :
+
+1. **Prompt de rédaction du scénario.** Il demande d'écrire `scenario.md` en
+   suivant le plan canonique décrit ci-dessus et le sous-ensemble Markdown
+   accepté, puis de passer `publication.format` à `scenario` et de sortir la
+   fiche de `a_developper` — `uchronies-verifier` refuse un scénario développé
+   qui y resterait.
+2. **Prompt de fiche et d'habillage.** Une fois le texte écrit, il produit tout
+   ce qui l'entoure : la fiche au schéma v2, le point de divergence daté, les
+   `lieux_divergence` avec leurs coordonnées, les `entites`, la couche
+   `editorial`, les `relations`, la jaquette `jaquette.png` et, s'il y a lieu,
+   `sources.md`. Sa première phrase rappelle qu'il vient après le premier.
+
+Les deux prompts sont prévus pour un assistant ayant accès à ce dépôt : ils
+complètent les fichiers du scénario et ne touchent jamais aux fichiers
+générés. Leur texte est défini dans `src/uchronies/site.py`
+(`prompt_scenario` et `prompt_fiche`) : c'est la seule source de vérité.
 
 ## Ajouter des sources
 

@@ -17,9 +17,10 @@ const filtreDisponibles=document.querySelector('#filtre-disponibles');
 const friseDebut=document.querySelector('#frise-debut');
 const friseFin=document.querySelector('#frise-fin');
 const friseSortie=document.querySelector('#frise-sortie');
-const catalogueSortie=document.querySelector('#catalogue-sortie');
+const catalogueSortie=document.querySelector('.chips-sortie');
 const chips=[...document.querySelectorAll('.chip')];
-const selection={niveau:'tous',periode:'toutes'};
+const selection={};
+chips.forEach(chip=>{ if(chip.getAttribute('aria-pressed')==='true') selection[chip.dataset.filtre]=chip.dataset.valeur; });
 document.querySelector('.frise-rail')?.removeAttribute('aria-hidden');
 
 function normaliseRecherche(texte) {
@@ -34,15 +35,19 @@ function bornesFrise() {
   if(debut>fin) [debut,fin]=[fin,debut];
   return [debut,fin];
 }
+function cleDonnee(filtre) {
+  return filtre.replace(/-(.)/g,(_,lettre)=>lettre.toUpperCase());
+}
+function facettesRetenues(element) {
+  return Object.entries(selection).every(([filtre,valeur])=>!valeur||element.dataset[cleDonnee(filtre)]===valeur);
+}
 function correspondAuxFiltres(element,texte) {
   const q=normaliseRecherche(input?.value);
   const [debut,fin]=bornesFrise();
   const annee=Number(element.dataset.anneeDivergence);
   const dansPeriode=!friseDebut || (annee>=debut && annee<=fin);
   const disponible=!filtreDisponibles?.checked || element.dataset.disponible==='true';
-  const niveau=selection.niveau==='tous' || element.dataset.niveau===selection.niveau;
-  const periode=selection.periode==='toutes' || element.dataset.periode===selection.periode;
-  return normaliseRecherche(texte).includes(q) && dansPeriode && disponible && niveau && periode;
+  return normaliseRecherche(texte).includes(q) && dansPeriode && disponible && facettesRetenues(element);
 }
 function appliqueFiltres() {
   if(friseSortie) {
@@ -60,7 +65,7 @@ function appliqueFiltres() {
     const estVide=classe.querySelector('.classe-vide');
     classe.hidden=!contientCarteVisible && (!estVide || Boolean(normaliseRecherche(input?.value)));
   });
-  if(catalogueSortie) catalogueSortie.textContent=`${visibles} scénario(s)`;
+  if(catalogueSortie) catalogueSortie.textContent=`${visibles} ${catalogueSortie.dataset.libelle||'scénario(s)'}`;
   appliqueFiltresCarte();
 }
 function appliqueFiltresCarte() {
@@ -135,34 +140,6 @@ document.querySelectorAll('.onglets-scenarios').forEach(groupe=>{
   });
 });
 
-function promptPour(titre, premisse, classe) {
-  return `Travaille dans le dépôt des Uchronies et développe ce scénario en français. Conserve la prémisse intacte, écris ou complète le fichier Markdown du scénario, puis mets à jour son \`fiche.yaml\` au schéma v2.
-
-Titre : ${titre}
-Classe : ${classe}
-
-Prémisse
-${premisse}
-
-Produis une histoire cohérente, incarnée et politiquement plausible dans les limites de cette prémisse. Développe explicitement :
-
-- le point de divergence et ses causes immédiates ;
-- une chronologie détaillée des conséquences à court, moyen et long terme ;
-- les personnages, institutions, factions et pays décisifs ;
-- les transformations sociales, économiques, culturelles, militaires et géopolitiques ;
-- les résistances, contradictions et effets imprévus ;
-- un état final situé à une date précise, avec ses tensions encore ouvertes ;
-- une conclusion narrative forte montrant ce que cette France a gagné, perdu ou déformé.
-
-Écris un véritable scénario développé, structuré par périodes, avec des scènes ou épisodes concrets lorsque cela éclaire les enjeux. Distingue les faits établis de la branche alternative et évite les anachronismes non justifiés.
-
-Avant de terminer, lis \`README.md\`, \`schemas/fiche.schema.json\`, \`motifs.yaml\` et la fiche existante. Conserve les données fiables de la fiche et assure-toi qu’elle contient exactement les champs requis du schéma v2 : \`schema_version: 2\`, \`numero\`, \`slug\`, \`titre\`, \`resume\`, \`date_divergence\`, \`precision_date\`, \`source_idee\`, \`publication\`, \`classement\` et \`relations\`. Les listes \`relations.variantes\`, \`relations.scenarios_apparentes\` et \`relations.collections\` doivent toutes être présentes, même vides.
-
-Mets \`publication.format\` à \`scenario\` lorsque le texte est effectivement développé, mais ne promeus pas la fiche et ne change ni son statut ni son niveau éditorial sans raison explicite. Une fiche en \`bibliotheque\` ou \`canon\` exige \`editorial.question_centrale\`, \`editorial.singularite\` et des \`editorial.motifs\` déclarés dans \`motifs.yaml\`. Respecte les vocabulaires fermés du schéma, la précision réelle de \`date_divergence\`, et les relations réciproques. Lance \`uchronies-verifier\` puis \`uchronies-generer --sortie public\`; ne modifie jamais \`public/\` ni \`site_uchronies/\` à la main.
-
-Termine par un compte rendu concis des fichiers modifiés et des éventuelles incertitudes.`;
-}
-
 async function copieTexte(zone, bouton, libelle) {
   try { await navigator.clipboard.writeText(zone.value); }
   catch { zone.select(); document.execCommand('copy'); }
@@ -170,17 +147,10 @@ async function copieTexte(zone, bouton, libelle) {
   setTimeout(()=>{ bouton.textContent=libelle; },1800);
 }
 
-document.querySelectorAll('.generer-prompt').forEach(bouton=>bouton.addEventListener('click',()=>{
-  const bloc=document.querySelector('.prompt-genere');
-  const texte=bloc.querySelector('textarea');
-  texte.value=promptPour(bouton.dataset.titre, bouton.dataset.premisse, bouton.dataset.classe);
-  bloc.hidden=false;
-  texte.focus();
-}));
-document.querySelectorAll('.copier-prompt').forEach(bouton=>bouton.addEventListener('click',()=>{
-  copieTexte(document.querySelector('.prompt-texte'), bouton, 'Copier le prompt');
-}));
-document.querySelectorAll('.copier-texte').forEach(bouton=>bouton.addEventListener('click',()=>{
-  const zone=document.querySelector(bouton.dataset.cible);
-  if(zone) copieTexte(zone, bouton, 'Copier le prompt');
-}));
+document.querySelectorAll('.copier-prompt').forEach(bouton=>{
+  const libelle=bouton.textContent;
+  bouton.addEventListener('click',()=>{
+    const zone=(bouton.closest('.prompt-outil')||document).querySelector('.prompt-texte');
+    if(zone) copieTexte(zone, bouton, libelle);
+  });
+});

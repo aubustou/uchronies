@@ -204,7 +204,9 @@ code { background:var(--code); padding:2px 6px; border-radius:4px; font-size:0.9
 .coulisses { margin-top:48px; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; padding:16px 20px; }
 .coulisses summary { color:var(--sourdine); cursor:pointer; font:700 0.85rem system-ui,sans-serif; }
 .coulisses-corps { margin-top:16px; color:var(--doux); font:0.9rem system-ui,sans-serif; display:grid; gap:12px; justify-items:start; }
-.prompt-genere { margin-top:8px; width:100%; }
+.prompt-outil { width:100%; }
+.prompt-outil > summary { color:var(--accent); cursor:pointer; font:700 0.85rem system-ui,sans-serif; }
+.prompt-outil > .note { margin:10px 0 0; }
 .prompt-texte { display:block; width:100%; min-height:260px; margin:12px 0; resize:vertical; border:1px solid var(--bordure-forte); border-radius:6px; background:var(--code); color:var(--texte); padding:12px; font:13px/1.5 ui-monospace,monospace; }
 
 /* Atelier */
@@ -215,14 +217,10 @@ code { background:var(--code); padding:2px 6px; border-radius:4px; font-size:0.9
 .diagnostics a { font:400 1.08rem Georgia,serif; text-decoration:none; color:var(--texte); }
 .diagnostics a:hover { color:var(--accent); }
 .diagnostic { display:block; margin-top:4px; color:var(--doux); font:0.85rem system-ui,sans-serif; }
-.grille-chantiers { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:14px; margin-top:24px; }
-.chantier { display:block; border:1px dashed var(--bordure-forte); border-radius:10px; padding:16px 18px; color:inherit; text-decoration:none; }
-.chantier:hover { border-style:solid; border-color:var(--accent); color:inherit; }
-.chantier .meta { color:var(--sourdine); }
-.chantier-titre { display:block; margin-top:8px; font:400 1.05rem/1.35 Georgia,serif; }
+#chantiers .carte { border-style:dashed; }
+#chantiers .carte:hover { border-style:solid; }
 .grille-outils { display:grid; grid-template-columns:1.4fr 1fr; gap:22px; margin-top:26px; align-items:start; }
 .colonne-outils { display:grid; gap:14px; }
-.prompt-preparation { min-height:230px; }
 
 @media (max-width:1000px) {
   .grille-canon { grid-template-columns:repeat(2,1fr); }
