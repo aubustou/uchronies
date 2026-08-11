@@ -1,0 +1,4 @@
+- Cour permanente d’arbitrage, « [The South China Sea Arbitration, Award of 12 July 2016](https://www.pcacases.com/pcadocs/PH-CN%20-%2020160712%20-%20Award.pdf) », 12 juillet 2016, consulté le 12 août 2026.
+- CNUCED, « [Review of Maritime Transport 2024](https://unctad.org/publication/review-maritime-transport-2024) », 22 octobre 2024, consulté le 12 août 2026.
+- Organisation maritime internationale, « [Safety of navigation](https://www.imo.org/en/ourwork/safety/pages/navigationdefault.aspx) », consulté le 12 août 2026.
+- Organisation maritime internationale, « [Revised Joint IMO/IHO/WMO Manual on Maritime Safety Information](https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.469%28101%29.pdf) », résolution MSC.469(101), 2019, consulté le 12 août 2026.
