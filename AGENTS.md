@@ -15,9 +15,11 @@ editorial home page (`index.html`), one page per scenario
 (`scenarios/<classe>-<numero>.html`), one per collection
 (`collections/<id>.html`), one per structural motif
 (`parcours/<motif>.html`), and `atelier.html`, linked from every page. There is
-a single output: the production tools — the preparation prompt on the Atelier
-page and the generation prompt inside each fiche's collapsed "Coulisses" panel
-— ship with the site. Its default output, `site_uchronies/`, and the CI output,
+a single output: the production tools ship with the site. Each fiche's
+collapsed "Coulisses" panel carries the two production prompts, generated for
+that fiche — one to write its `scenario.md`, one to build the fiche and
+everything around it — and the Atelier is the filterable index that leads to
+them, reusing the catalogue's search, facet chips and live counter. Its default output, `site_uchronies/`, and the CI output,
 `public/`, are generated files; do not edit them by hand. `uchronies-renumeroter` renames scenario directories
 and rewrites their metadata after a numbering change. The original working
 material is in `uchronies_classees_discussion.md`.
@@ -119,7 +121,15 @@ Keep prose and user-facing metadata in French. Name a new directory
 `<numero> - <Titre>`; for example, `615 - Une divergence plausible`. Keep
 scenario Markdown within the renderer's supported subset: headings (`#` to
 `###`), paragraphs, `-` or `*` lists, blockquotes, horizontal rules, emphasis,
-HTTP(S) Markdown links, and fenced code blocks.
+HTTP(S) Markdown links, and fenced code blocks — no tables, no `####`, no HTML.
+
+A developed `scenario.md` follows the corpus plan: `# <titre>` identical to the
+fiche title, a `##` preamble (`## Prologue — …` or `## Principe général`),
+`# I. Le point de divergence — …`, roman-numbered chronological chapters,
+`# État final — <date précise>`, and `# Conclusion — Ce que la France a gagné,
+perdu et déformé`. Chapters must be `#`: only the `#` headings after the
+leading title, and the `##` ones preceding them, feed the page's table of
+contents.
 
 For Python, follow the existing four-space indentation, type hints, declared
 runtime dependencies, and French identifiers/messages.

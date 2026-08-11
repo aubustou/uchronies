@@ -11,6 +11,7 @@ import os
 import re
 import shutil
 import unicodedata
+from collections.abc import Sequence
 from dataclasses import dataclass, field
 from functools import cache
 from importlib import resources
@@ -86,22 +87,17 @@ PERIODES = (
     ("xxie", "XXIe siècle"),
     ("meta", "Métahistoire & anticipations"),
 )
+STATUTS = ("brouillon", "a_developper", "a_revoir", "publie", "archive")
+LIBELLES_STATUT = {
+    "brouillon": "Brouillon",
+    "a_developper": "À développer",
+    "a_revoir": "À reprendre",
+    "publie": "Publiée",
+    "archive": "Archivée",
+}
 CLASSE_METAHISTOIRE = 14
 LARGEUR_JAQUETTE_WEBP = 720
 QUALITE_JAQUETTE_WEBP = 82
-
-PROMPT_PREPARATION = """Tu travailles dans le dépôt des Uchronies. Le scénario Markdown joint à cette demande est la source à traiter. Utilise son dossier dans `scenarios_par_classe/` et prépare sa fiche complète. Écris en français et conserve le texte du scénario intact.
-
-1. Lis `README.md`, `schemas/fiche.schema.json`, le `fiche.yaml` éventuel, `motifs.yaml` et le dossier du scénario. Crée ou mets à jour la fiche au schéma YAML v2 ; n'ajoute aucun champ hors schéma.
-2. Renseigne tous les champs de premier niveau requis : `schema_version: 2`, `numero`, `slug`, `titre`, `resume`, `date_divergence`, `precision_date`, `source_idee`, `publication`, `classement` et `relations`. Reprends le numéro du dossier ou de la fiche existante ; n'en invente pas. `relations.variantes`, `relations.scenarios_apparentes` et `relations.collections` sont toujours présents, même vides.
-3. Respecte les blocs et vocabulaires fermés du schéma : `source_idee.type`, `publication.format`, `publication.statut`, `publication.niveau_editorial`, ainsi que `classement.plausibilite`, `echelle`, `dominantes` et `tonalites`. Mets `{type: originale, auteur: moi}` dans `source_idee` si aucune autre origine n'est fournie. Le résumé doit être bref, précis et présenter la divergence ainsi que sa conséquence principale.
-4. Détermine le véritable point de divergence, et non la date où se déroule la majeure partie du récit. Vérifie sa date lorsqu'il s'agit d'un fait réel. Utilise la date ISO la plus précise qui soit certaine (`AAAA`, `AAAA-MM` ou `AAAA-MM-JJ`, et `-0052` pour 52 av. J.-C.) et accorde `precision_date` (`annee`, `mois` ou `jour`). N'invente jamais un jour ou un mois.
-5. Ajoute, lorsqu'ils sont identifiables, `premisse_complete`, un ou plusieurs `lieux_divergence` et les personnages décisifs dans `entites.personnages`. Chaque lieu comporte `nom`, `latitude` et `longitude` avec des coordonnées décimales vérifiées ; `commune` et `pays` restent facultatifs.
-6. Ne promeus pas une fiche sans décision éditoriale explicite. En `bibliotheque` ou `canon`, ajoute obligatoirement `editorial.question_centrale`, `editorial.singularite` et des `editorial.motifs` déclarés dans `motifs.yaml`. Si la fiche est `a_revoir`, renseigne son bloc `revision`.
-7. Crée une jaquette originale au format portrait (environ 2:3), sans texte, logo ni signature, nommée `jaquette.png`. Si tu ne peux pas créer l'image, fournis un prompt d'image détaillé et signale que le fichier reste à produire.
-8. Vérifie avec `uchronies-verifier`, puis génère avec `uchronies-generer --sortie public`. Ne modifie jamais à la main `public/` ni `site_uchronies/`.
-
-Termine par un compte rendu concis : fichiers modifiés, date et précision retenues, lieux et coordonnées, statut éditorial conservé ou modifié, et éventuelle incertitude."""
 
 
 @dataclass
@@ -184,6 +180,16 @@ class Uchronie:
     @property
     def periode_filtre(self) -> str:
         return periode_filtre(self.classe_id, self.annee_divergence)
+
+
+@dataclass(frozen=True)
+class GroupeFiltre:
+    """Facette de la barre de filtres : son axe, son libellé et les valeurs présentes."""
+
+    filtre: str
+    titre: str
+    neutre: str
+    valeurs: list[tuple[str, str]]
 
 
 @dataclass(frozen=True)
@@ -956,6 +962,7 @@ class Rendu:
             f' data-disponible="{str(uchronie.developpe).lower()}"'
             f' data-annee-divergence="{uchronie.annee_divergence}"'
             f' data-niveau="{uchronie.niveau}" data-periode="{uchronie.periode_filtre}"'
+            f' data-statut="{uchronie.statut}"'
             + (f' data-jaquette="{html.escape(jaquette, quote=True)}"' if jaquette else "")
         )
 
@@ -1080,46 +1087,99 @@ def section_carte_et_frise(uchronies: list[Uchronie], carte_monde_source: Path) 
 <div class="frise-bornes"><span>{html.escape(libelle_annee(annee_min))}</span><span>{html.escape(libelle_annee(annee_max))}</span></div></div></section>"""
 
 
-def chips_html(filtre: str, valeurs: list[tuple[str, str]]) -> str:
-    """Rend un groupe de boutons de filtre, le premier étant actif par défaut."""
-    boutons = []
-    for index, (valeur, libelle) in enumerate(valeurs):
-        pressed = "true" if index == 0 else "false"
-        boutons.append(
-            f'<button class="chip" type="button" data-filtre="{filtre}" data-valeur="{valeur}" '
-            f'aria-pressed="{pressed}">{html.escape(libelle)}</button>'
-        )
-    return "".join(boutons)
+def groupe_filtre(
+    filtre: str,
+    titre: str,
+    neutre: str,
+    vocabulaire: Sequence[tuple[str, str]],
+    presentes: set[str],
+) -> GroupeFiltre:
+    """Ne retient que les valeurs réellement présentes, dans l'ordre du vocabulaire."""
+    return GroupeFiltre(
+        filtre, titre, neutre, [(valeur, libelle) for valeur, libelle in vocabulaire if valeur in presentes]
+    )
 
 
-def section_catalogue(rendu: Rendu, uchronies: list[Uchronie], classes: list[str]) -> str:
-    """Rend le catalogue intégral, groupé par classe et filtrable."""
+def chips_html(groupe: GroupeFiltre) -> str:
+    """Rend un groupe de boutons de filtre ; le bouton neutre, actif par défaut, ne filtre rien."""
+    boutons = [
+        f'<button class="chip" type="button" data-filtre="{groupe.filtre}" data-valeur="" '
+        f'aria-pressed="true">{html.escape(groupe.neutre)}</button>'
+    ]
+    boutons += [
+        f'<button class="chip" type="button" data-filtre="{groupe.filtre}" data-valeur="{valeur}" '
+        f'aria-pressed="false">{html.escape(libelle)}</button>'
+        for valeur, libelle in groupe.valeurs
+    ]
+    return (
+        f'<div class="chips-groupe"><span class="chips-titre">{html.escape(groupe.titre)}</span>'
+        f"{''.join(boutons)}</div>"
+    )
+
+
+def barre_filtres_html(
+    groupes: list[GroupeFiltre],
+    placeholder: str,
+    libelle_compteur: str,
+    avec_disponibles: bool = True,
+) -> str:
+    """Rend la barre partagée par le catalogue et l'atelier : recherche, facettes et compteur vivant.
+
+    L'ordre du DOM est contraint par `.filtre-input:checked ~ .outils .filtre` : la case
+    à cocher doit précéder `.outils` et rester sa sœur.
+    """
+    bascule = '<input class="filtre-input" id="filtre-disponibles" type="checkbox">' if avec_disponibles else ""
+    etiquette = (
+        '<label for="filtre-disponibles" class="filtre">Scénarios disponibles</label>' if avec_disponibles else ""
+    )
+    return (
+        f'{bascule}<div class="outils"><input id="recherche" type="search" '
+        f'aria-label="Rechercher un scénario" placeholder="{html.escape(placeholder, quote=True)}">{etiquette}</div>'
+        f'<div class="chips">{"".join(chips_html(groupe) for groupe in groupes)}'
+        f'<output class="chips-sortie" data-libelle="{html.escape(libelle_compteur, quote=True)}"></output></div>'
+    )
+
+
+def sections_par_classe_html(
+    rendu: Rendu,
+    uchronies: list[Uchronie],
+    classes: list[str],
+    avec_message_vide: bool = True,
+) -> str:
+    """Groupe les cartes filtrables par classe ; le JS masque les groupes devenus vides."""
     par_classe: dict[str, list[Uchronie]] = {}
     for uchronie in uchronies:
         par_classe.setdefault(uchronie.classe, []).append(uchronie)
-    niveaux_presents = [niveau for niveau in NIVEAUX if any(item.niveau == niveau for item in uchronies)]
-    chips_niveau = chips_html(
-        "niveau", [("tous", "Tous"), *((niveau, LIBELLES_NIVEAU[niveau]) for niveau in niveaux_presents)]
-    )
-    periodes_presentes = [
-        (valeur, libelle) for valeur, libelle in PERIODES if any(item.periode_filtre == valeur for item in uchronies)
-    ]
-    chips_periode = chips_html("periode", [("toutes", "Toutes"), *periodes_presentes])
     sections = []
     for classe in classes:
         elements = par_classe.get(classe, [])
+        if not elements and not avec_message_vide:
+            continue
         contenu = "".join(rendu.carte(uchronie) for uchronie in elements) or (
             '<p class="classe-vide">Aucune uchronie n’est encore classée dans cette catégorie.</p>'
         )
         sections.append(
             f'<section class="classe"><h3>{html.escape(classe)}</h3><div class="grille">{contenu}</div></section>'
         )
+    return "".join(sections)
+
+
+def section_catalogue(rendu: Rendu, uchronies: list[Uchronie], classes: list[str]) -> str:
+    """Rend le catalogue intégral, groupé par classe et filtrable."""
+    groupes = [
+        groupe_filtre(
+            "niveau",
+            "Niveau",
+            "Tous",
+            [(niveau, LIBELLES_NIVEAU[niveau]) for niveau in NIVEAUX],
+            {item.niveau for item in uchronies},
+        ),
+        groupe_filtre("periode", "Période", "Toutes", PERIODES, {item.periode_filtre for item in uchronies}),
+    ]
     return f"""<section class="section" id="catalogue">
 <div class="section-tete"><h2>Catalogue intégral</h2><p>Les {len(uchronies)} fiches du corpus, filtrables par niveau éditorial et par période.</p></div>
-<input class="filtre-input" id="filtre-disponibles" type="checkbox">
-<div class="outils"><input id="recherche" type="search" aria-label="Rechercher un scénario" placeholder="Rechercher : Minitel, Commune, nucléaire…"><label for="filtre-disponibles" class="filtre">Scénarios disponibles</label></div>
-<div class="chips"><div class="chips-groupe"><span class="chips-titre">Niveau</span>{chips_niveau}</div><div class="chips-groupe"><span class="chips-titre">Période</span>{chips_periode}</div><output class="chips-sortie" id="catalogue-sortie"></output></div>
-{"".join(sections)}</section>"""
+{barre_filtres_html(groupes, "Rechercher : Minitel, Commune, nucléaire…", "scénario(s)")}
+{sections_par_classe_html(rendu, uchronies, classes)}</section>"""
 
 
 def page_accueil(
@@ -1274,6 +1334,113 @@ def apparentes_html(
     return f'<section class="section apparentes"><h2>Scénarios apparentés</h2><div class="grille-voisins">{cartes}</div></section>'
 
 
+def dossier_relatif(uchronie: Uchronie) -> str:
+    """Chemin du dossier de la fiche, tel qu'on le désigne dans le dépôt."""
+    return f"scenarios_par_classe/{uchronie.dossier.parent.name}/{uchronie.dossier.name}"
+
+
+def entete_prompt(uchronie: Uchronie) -> str:
+    """Identité de la fiche, commune aux deux prompts de production."""
+    lignes = [
+        f"Fiche : n° {uchronie.identifiant} — {uchronie.titre}",
+        f"Classe : {uchronie.classe}",
+        f"Dossier : {dossier_relatif(uchronie)}/",
+        f"Divergence : {libelle_date_divergence(uchronie.date_divergence, uchronie.precision_date)}",
+    ]
+    if uchronie.lieux_divergence:
+        lignes.append("Lieux : " + " · ".join(lieu.nom for lieu in uchronie.lieux_divergence))
+    if uchronie.personnages:
+        lignes.append("Personnages : " + " · ".join(uchronie.personnages))
+    return "\n".join(lignes)
+
+
+def prompt_scenario(uchronie: Uchronie, premisse: str) -> str:
+    """Prompt de rédaction du scénario, interpolé avec les données de la fiche.
+
+    Le texte ne contient volontairement aucune accolade littérale : c'est une f-string.
+    """
+    return f"""Tu travailles dans le dépôt des Uchronies. Rédige le scénario complet de cette fiche, en français, dans le fichier `scenario.md` de son dossier. La prémisse est le contrat du texte : elle ne se réécrit pas, elle se déploie.
+
+{entete_prompt(uchronie)}
+
+Prémisse
+{premisse}
+
+Plan attendu
+Le corpus suit un plan constant, du plus ancien scénario au plus récent. Respecte-le.
+
+1. Première ligne : `# {uchronie.titre}`, identique au titre de la fiche. Le générateur le retire pour ne pas le répéter sous le titre de la page.
+2. Un préambule en `##` — `## Prologue — …` ou `## Principe général` — qui pose l'enjeu en quelques paragraphes. Ajoute au besoin `## Repères historiques établis avant la divergence` pour séparer nettement le socle réel de la branche alternative.
+3. `# I. Le point de divergence — …`, avec `## La situation historique établie` puis `## La divergence`, datée et située précisément. C'est le seul endroit où l'écart au réel est décidé ; tout le reste doit en découler.
+4. Des chapitres chronologiques, de `# II.` à `# XII.` environ, titrés `# <chiffre romain>. <plage d'années> — <thème>`. Chaque chapitre se découpe en `##`, et en `###` lorsqu'une scène concrète éclaire mieux qu'un exposé. Avance par périodes : conséquences immédiates, moyen terme, long terme.
+5. Un ou deux chapitres thématiques quand la matière l'exige — les factions en présence, la société et la culture transformées, ou les effets imprévus et les résistances. Ils portent un chiffre romain comme les autres.
+6. `# État final — <date précise>` : le monde arrêté à un jour donné. Institutions, société, économie, armée, place de la France, et les tensions restées ouvertes.
+7. `# Conclusion — Ce que la France a gagné, perdu et déformé` : le bilan narratif, sans morale plaquée.
+
+Écriture
+- Vise 600 à 900 lignes. Un texte court n'est pas un scénario développé, c'est une prémisse allongée.
+- Incarne : des personnes nommées, des institutions, des lois, des dates, des lieux, des chiffres. Évite le résumé encyclopédique désincarné.
+- Reste politiquement et matériellement plausible dans les limites de la prémisse. Pas d'anachronisme non justifié, pas de seconde divergence gratuite pour se sortir d'une impasse.
+- Distingue toujours ce qui est historiquement établi de ce qui bifurque.
+- Montre les résistances, les contradictions et les effets imprévus : une réussite doit coûter quelque chose à quelqu'un.
+- Écris en français ; tiens le même régime de temps d'un bout à l'autre du texte.
+
+Markdown accepté
+Le rendu du site ne comprend que : les titres `#`, `##` et `###`, les paragraphes, les listes commençant par un tiret ou une astérisque, les citations introduites par un chevron, les séparateurs faits de trois tirets, le gras, l'italique, les liens HTTP(S) et les blocs de code délimités par trois accents graves. Pas de tableaux, pas de `####`, pas de HTML. Et seuls les `#` placés après le titre initial, ainsi que les `##` qui les précèdent, alimentent le sommaire de la page : les chapitres doivent donc être des `#`, jamais des `##`.
+
+Fiche à mettre à jour
+Quand le texte est écrit, ouvre `fiche.yaml` et mets `publication.format` à `scenario`. Un scénario développé ne peut pas rester en `publication.statut: a_developper` — `uchronies-verifier` le refuse : passe-le à `publie`, ou à `a_revoir` si tu sais déjà que le texte devra être repris, et renseigne alors son bloc `revision`. Ne touche ni à `numero`, ni à `slug`, ni à `publication.niveau_editorial` sans décision éditoriale explicite : une promotion en `bibliotheque` ou en `canon` exige `editorial.question_centrale`, `editorial.singularite` et des `editorial.motifs` déclarés dans `motifs.yaml`. Le reste de la fiche — date, lieux, personnages, classement, relations, jaquette — se prépare avec le second prompt de ce bloc.
+
+Vérification
+Lance `uchronies-verifier`, puis `uchronies-generer --sortie public`. Ne modifie jamais à la main `public/` ni `site_uchronies/`.
+
+Termine par un compte rendu concis : longueur du texte, chapitres retenus, date de l'état final, champs de fiche modifiés, et incertitudes historiques éventuelles."""
+
+
+def prompt_fiche(uchronie: Uchronie, premisse: str) -> str:
+    """Prompt d'habillage : la fiche v2, la jaquette, les lieux et les relations autour du scénario.
+
+    Le texte ne contient volontairement aucune accolade littérale : c'est une f-string.
+    """
+    ouverture = (
+        "Le scénario de cette fiche est écrit : produis maintenant tout ce qui l'entoure — "
+        "fiche, jaquette, lieux, personnages, couche éditoriale et relations."
+        if uchronie.developpe
+        else "Ce prompt suppose que le `scenario.md` de cette fiche existe : écris-le d'abord "
+        "avec le prompt précédent, puis reviens ici pour produire tout ce qui l'entoure — "
+        "fiche, jaquette, lieux, personnages, couche éditoriale et relations."
+    )
+    return f"""Tu travailles dans le dépôt des Uchronies. {ouverture} Écris en français et ne touche pas au texte du scénario.
+
+{entete_prompt(uchronie)}
+
+Prémisse de départ
+{premisse}
+
+1. Lis `README.md`, `schemas/fiche.schema.json`, `motifs.yaml`, le `fiche.yaml` existant et le scénario du dossier. Mets la fiche au schéma YAML v2 ; n'ajoute aucun champ hors schéma.
+2. Renseigne tous les champs de premier niveau requis : `schema_version: 2`, `numero`, `slug`, `titre`, `resume`, `date_divergence`, `precision_date`, `source_idee`, `publication`, `classement` et `relations`. Reprends le numéro et le slug existants ; n'en invente pas. Les trois listes `relations.variantes`, `relations.scenarios_apparentes` et `relations.collections` sont toujours présentes, même vides.
+3. Respecte les vocabulaires fermés du schéma : `source_idee.type` et son `support`, `publication.format`, `publication.statut`, `publication.niveau_editorial`, puis `classement.plausibilite`, `classement.echelle`, `classement.dominantes` et `classement.tonalites`. Si aucune autre origine n'est connue, `source_idee` vaut `type: originale` avec `auteur: moi`.
+4. Le `resume` et la `premisse_complete` doivent décrire le scénario réellement écrit, et non l'intention de départ. Relis le texte avant de les rédiger. Le résumé reste bref et précis : la divergence, puis sa conséquence principale.
+5. Détermine le véritable point de divergence — celui du chapitre I — et non la date où se déroule l'essentiel du récit. Vérifie-la lorsqu'il s'agit d'un fait réel. Utilise la date ISO la plus précise qui soit certaine, `AAAA`, `AAAA-MM` ou `AAAA-MM-JJ`, avec une année négative comme `-0052` pour 52 av. J.-C., et accorde `precision_date` : `annee`, `mois` ou `jour`. N'invente jamais un jour ni un mois.
+6. Ajoute un ou plusieurs `lieux_divergence` : le lieu exact, ou le plus représentatif, de l'événement divergent. Chaque entrée porte `nom`, `latitude` et `longitude` en degrés décimaux vérifiés, la latitude entre -90 et 90 et la longitude entre -180 et 180 ; `commune` et `pays` restent facultatifs. N'utilise pas un lieu vague quand un lieu précis est identifiable. Renseigne dans `entites.personnages` les personnes décisives du récit.
+7. Renseigne `classement` d'après le texte : la plausibilité, l'échelle, les dominantes et les tonalités que le scénario porte effectivement, pas celles qu'on aurait aimé lui donner.
+8. Ne promeus pas la fiche sans décision éditoriale explicite. En `bibliotheque` ou en `canon`, le bloc `editorial` est obligatoire : `question_centrale`, `singularite`, et des `motifs` pris parmi les identifiants déclarés dans `motifs.yaml` — n'en invente aucun, un motif inconnu fait échouer la vérification et la génération. `conflit_structurant` est vivement recommandé. Si la fiche est `a_revoir`, renseigne son bloc `revision` avec sa `categorie`, `format` ou `developpement`, et ses `problemes`.
+9. Relie la fiche au corpus. `relations.variantes` est directionnel : une variante pointe vers son scénario canonique. `relations.scenarios_apparentes` est réciproque : le lien se déclare dans les deux fiches. Une appartenance à une collection figure à la fois dans `relations.collections` et dans le fichier de la collection, sous `collections/`, dont les membres utilisent les slugs éditoriaux.
+10. Crée une jaquette originale au format portrait, environ 2:3, évocatrice de cette uchronie et cohérente avec son époque. Ni titre, ni texte, ni logo, ni signature. Enregistre-la en PNG sous le nom `jaquette.png` dans le dossier du scénario ; le générateur conserve ce fichier source et publie automatiquement une version WebP redimensionnée. Si tu ne peux pas produire l'image, fournis un prompt d'image détaillé prêt à l'emploi et signale clairement que `jaquette.png` reste à créer.
+11. Ajoute un fichier `sources.md` dans le dossier lorsque le scénario s'appuie sur des faits vérifiables : sa bibliographie s'affiche au bas de la fiche.
+12. Vérifie avec `uchronies-verifier`, puis génère avec `uchronies-generer --sortie public`. Ne modifie jamais à la main `public/` ni `site_uchronies/`.
+
+Termine par un compte rendu concis : champs renseignés ou corrigés, date et précision retenues, lieux et coordonnées, motifs et relations ajoutés, statut éditorial conservé ou modifié, et incertitudes éventuelles."""
+
+
+def outil_prompt_html(identifiant: str, resume: str, note: str, prompt: str) -> str:
+    """Rend un prompt de production repliable, avec son bouton de copie."""
+    return f"""<details class="prompt-outil" id="prompt-{identifiant}"><summary>{html.escape(resume)}</summary>
+<p class="note">{html.escape(note)}</p>
+<textarea class="prompt-texte" readonly aria-label="{html.escape(resume, quote=True)}">{html.escape(prompt)}</textarea>
+<button class="action copier-prompt" type="button">Copier le prompt</button></details>"""
+
+
 def page_fiche(
     rendu: Rendu,
     uchronie: Uchronie,
@@ -1309,12 +1476,24 @@ def page_fiche(
         if uchronie.sources
         else ""
     )
-    coulisses = f"""<details class="coulisses"><summary>Coulisses de production — source de l’idée, prompt de génération, pipeline</summary>
+    outil_scenario = outil_prompt_html(
+        "scenario",
+        "Générer le prompt de rédaction du scénario",
+        "Écrire scenario.md en suivant le plan du corpus.",
+        prompt_scenario(uchronie, premisse),
+    )
+    outil_fiche = outil_prompt_html(
+        "fiche",
+        "Générer le prompt de fiche et d’habillage",
+        "Produire la fiche, la jaquette, les lieux et les relations autour du scénario écrit.",
+        prompt_fiche(uchronie, premisse),
+    )
+    coulisses = f"""<details class="coulisses"><summary>Coulisses de production — source de l’idée, prompts de génération, pipeline</summary>
 <div class="coulisses-corps">
 <p><span class="fait-cle">Source de l’idée</span> · {html.escape(uchronie.source_idee)}</p>
 <p><span class="fait-cle">Pipeline</span> · fiche validée par <code>uchronies-verifier</code>, site généré par <code>uchronies-generer</code>.</p>
-<button class="action generer-prompt" type="button" data-titre="{html.escape(uchronie.titre, quote=True)}" data-premisse="{html.escape(premisse, quote=True)}" data-classe="{html.escape(uchronie.classe, quote=True)}">Générer le prompt</button>
-<section class="prompt-genere" hidden aria-live="polite"><h2>Prompt de génération</h2><textarea class="prompt-texte" readonly aria-label="Prompt de génération"></textarea><button class="action copier-prompt" type="button">Copier le prompt</button></section>
+{outil_scenario}
+{outil_fiche}
 </div></details>"""
     etat = "Scénario disponible" if uchronie.developpe else "Prémisse publiée"
     return f"""<article class="fiche" data-slug-editorial="{html.escape(uchronie.slug_editorial, quote=True)}">
@@ -1378,8 +1557,8 @@ def page_parcours(motif: str, membres: list[Uchronie], rendu: Rendu) -> str:
 </article>"""
 
 
-def page_atelier(rendu: Rendu, uchronies: list[Uchronie]) -> str:
-    """Assemble l'atelier : diagnostics, fiches en chantier et outils de production."""
+def page_atelier(rendu: Rendu, uchronies: list[Uchronie], classes: list[str]) -> str:
+    """Assemble l'atelier : diagnostics, index filtrable des fiches en chantier et fabrique du site."""
     atelier = [uchronie for uchronie in uchronies if uchronie.niveau == "atelier"]
     a_developper = [uchronie for uchronie in atelier if uchronie.statut == "a_developper"]
     a_reprendre = [uchronie for uchronie in uchronies if uchronie.statut == "a_revoir"]
@@ -1406,17 +1585,27 @@ def page_atelier(rendu: Rendu, uchronies: list[Uchronie]) -> str:
         if colonnes
         else ""
     )
-    chantiers = "".join(
-        f'<a class="chantier" href="{rendu.lien_fiche(uchronie)}">'
-        f'<span class="meta">{html.escape(uchronie.identifiant)} · {html.escape(uchronie.classe)}</span>'
-        f'<span class="chantier-titre">{html.escape(uchronie.titre)}</span></a>'
-        for uchronie in a_developper
+    # L'index réunit tout ce qui reste à faire : les fiches d'atelier et celles à reprendre,
+    # y compris lorsque ces dernières sont déjà passées en bibliothèque ou en canon.
+    chantiers = sorted(
+        {uchronie.slug: uchronie for uchronie in atelier + a_reprendre}.values(),
+        key=lambda item: (item.classe_id, item.identifiant),
     )
-    prompt = f"""<div class="panneau panneau-accent">
-<p class="etiquette">Prompt de préparation d’un scénario</p>
-<p class="note">À joindre avec le Markdown du scénario pour préparer fiche, jaquette et lieux.</p>
-<textarea class="prompt-texte prompt-preparation" readonly aria-label="Prompt de préparation d’un scénario">{html.escape(PROMPT_PREPARATION)}</textarea>
-<button class="action copier-texte" type="button" data-cible=".prompt-preparation">Copier le prompt</button>
+    classes_presentes = [classe for classe in classes if any(item.classe == classe for item in chantiers)]
+    groupes = [
+        groupe_filtre(
+            "statut",
+            "Statut",
+            "Tous",
+            [(statut, LIBELLES_STATUT[statut]) for statut in STATUTS],
+            {item.statut for item in chantiers},
+        ),
+        groupe_filtre("periode", "Période", "Toutes", PERIODES, {item.periode_filtre for item in chantiers}),
+    ]
+    prompt = """<div class="panneau panneau-accent">
+<p class="etiquette">Prompts de production</p>
+<p class="note">Les deux prompts sont générés fiche par fiche, avec son titre, sa classe, son dossier, sa date de divergence et sa prémisse déjà en place : le premier rédige son <code>scenario.md</code> en suivant le plan du corpus, le second produit la fiche, la jaquette, les lieux et les relations autour du texte écrit. Ouvrez une fiche en chantier, dépliez son bloc « Coulisses de production » au bas de la page, puis copiez le prompt correspondant à l’étape.</p>
+<a class="action-secondaire" href="#chantiers">Choisir une fiche en chantier</a>
 </div>"""
     return f"""<section class="hero">
 <p class="surtitre">Coulisses du projet</p>
@@ -1425,8 +1614,9 @@ def page_atelier(rendu: Rendu, uchronies: list[Uchronie]) -> str:
 <div class="chiffres"><span><strong>{len(atelier)}</strong>fiches d’atelier</span><span><strong>{len(a_developper)}</strong>à développer</span><span><strong>{len(a_reprendre)}</strong>à reprendre en priorité</span></div>
 </section>
 {reprise}
-<section class="section"><div class="section-tete"><h2>Fiches en chantier</h2><p>Prémisses publiées, en attente de développement.</p><span class="compteur">{len(a_developper)} fiches</span></div>
-<div class="grille-chantiers">{chantiers}</div></section>
+<section class="section" id="chantiers"><div class="section-tete"><h2>Fiches en chantier</h2><p>Les prémisses de l’atelier et les fiches à reprendre, filtrables par statut et par période.</p><span class="compteur">{len(chantiers)} fiches</span></div>
+{barre_filtres_html(groupes, "Rechercher : Minitel, Commune, nucléaire…", "fiche(s)", avec_disponibles=False)}
+{sections_par_classe_html(rendu, chantiers, classes_presentes, avec_message_vide=False)}</section>
 <section class="section"><div class="section-tete"><h2>Fabrique du site</h2><p>Comment une fiche passe de l’idée au site publié.</p></div>
 <div class="grille-outils">
 {prompt}
@@ -1571,7 +1761,7 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
     (sortie / "atelier.html").write_text(
         page_html(
             "L’Atelier",
-            page_atelier(rendu_accueil, uchronies),
+            page_atelier(rendu_accueil, uchronies, classes),
             "Idées brutes, fiches en chantier et scénarios à reprendre de l’atlas des uchronies.",
             "atelier.html",
             None,
