@@ -29,6 +29,22 @@ def verifie_vocabulaire_motifs(fiches: list[tuple[Path, dict[str, object]]], mot
         raise ValueError("\n".join(erreurs))
 
 
+def verifie_numeros_uniques(fiches: list[tuple[Path, dict[str, object]]]) -> None:
+    """Refuse deux fiches d'une même classe qui porteraient le même numéro."""
+    par_numero: dict[tuple[Path, str], Path] = {}
+    erreurs: list[str] = []
+    for fiche, metadata in fiches:
+        numero = str(metadata["numero"])
+        classe = fiche.parent.parent
+        cle = (classe, numero)
+        if cle in par_numero:
+            erreurs.append(f"Numéro dupliqué {numero!r} dans {classe} : {par_numero[cle]} et {fiche}.")
+            continue
+        par_numero[cle] = fiche
+    if erreurs:
+        raise ValueError("\n".join(erreurs))
+
+
 def verifie_relations(
     fiches: list[tuple[Path, dict[str, object]]],
     collections: dict[str, dict[str, object]],
@@ -111,6 +127,10 @@ def main() -> None:
             verifie_relations(fiches_valides, collections_chargees, slugs_invalides)
         except ValueError as erreur:
             erreurs.append(str(erreur))
+    try:
+        verifie_numeros_uniques(fiches_valides)
+    except ValueError as erreur:
+        erreurs.append(str(erreur))
     try:
         verifie_vocabulaire_motifs(fiches_valides, charge_motifs(source))
     except ValueError as erreur:

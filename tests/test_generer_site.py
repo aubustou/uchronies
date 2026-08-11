@@ -27,7 +27,7 @@ from uchronies.site import (
     url_site,
     verifie_fiche,
 )
-from uchronies.verifier import charge_collections, verifie_relations
+from uchronies.verifier import charge_collections, verifie_numeros_uniques, verifie_relations
 
 RACINE_DEPOT = Path(__file__).resolve().parents[1]
 
@@ -663,6 +663,18 @@ membres:
             alpha_developper["publication"] = {"statut": "a_developper"}
             with self.assertRaisesRegex(ValueError, "scénario développé"):
                 verifie_relations([(fiche_alpha, alpha_developper)], {})
+
+    def test_les_numeros_de_fiches_sont_uniques(self) -> None:
+        """Un même numéro ne peut désigner deux scénarios distincts."""
+        fiche_alpha = Path("alpha/fiche.yaml")
+        fiche_beta = Path("beta/fiche.yaml")
+        self.assertIsNone(verifie_numeros_uniques([(fiche_alpha, {"numero": "100"}), (fiche_beta, {"numero": "101"})]))
+        with self.assertRaisesRegex(ValueError, "Numéro dupliqué '100'"):
+            verifie_numeros_uniques([(fiche_alpha, {"numero": "100"}), (fiche_beta, {"numero": "100"})])
+        fiche_autre_classe = Path("autre-classe/gamma/fiche.yaml")
+        self.assertIsNone(
+            verifie_numeros_uniques([(fiche_alpha, {"numero": "100"}), (fiche_autre_classe, {"numero": "100"})])
+        )
 
     def test_les_collections_sont_validees_et_rattachees(self) -> None:
         """Le schéma et les liens réciproques des collections sont vérifiés."""
