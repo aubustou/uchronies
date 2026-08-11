@@ -16,8 +16,8 @@ premisse_complete: 'En 2031, le composite fictif Carbone-9 transforme l’ascens
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: bibliotheque
-  mise_en_avant: true
+  niveau_editorial: canon
+  mise_en_avant: false
 classement:
   classe: XVI
   periode: Anticipations

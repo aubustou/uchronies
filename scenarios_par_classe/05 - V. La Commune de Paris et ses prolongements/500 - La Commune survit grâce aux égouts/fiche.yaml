@@ -25,8 +25,8 @@ premisse_complete: 'Les communards transforment le réseau souterrain en infrast
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: bibliotheque
-  mise_en_avant: true
+  niveau_editorial: canon
+  mise_en_avant: false
 classement:
   classe: V
   periode: La Commune de Paris et ses prolongements

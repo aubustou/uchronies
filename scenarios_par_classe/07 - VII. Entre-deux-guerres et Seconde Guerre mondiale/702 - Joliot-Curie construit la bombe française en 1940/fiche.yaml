@@ -20,8 +20,8 @@ premisse_complete: Joliot-Curie construit une pile nucléaire rue d’Ulm dès 1
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: bibliotheque
-  mise_en_avant: true
+  niveau_editorial: canon
+  mise_en_avant: false
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale

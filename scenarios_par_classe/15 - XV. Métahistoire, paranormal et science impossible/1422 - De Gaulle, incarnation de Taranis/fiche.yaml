@@ -22,8 +22,8 @@ premisse_complete: 'Le 17 juin 1940, tandis que la France s’effondre et que le
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: bibliotheque
-  mise_en_avant: true
+  niveau_editorial: canon
+  mise_en_avant: false
 classement:
   classe: XV
   periode: Métahistoire, paranormal et science impossible
