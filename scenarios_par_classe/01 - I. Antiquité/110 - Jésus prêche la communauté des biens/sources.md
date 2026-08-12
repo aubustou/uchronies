@@ -1,0 +1,8 @@
+# Sources historiques et textuelles
+
+- Jonathan L. Reed, *[Archaeology and the Galilean Jesus: A Re-examination of the Evidence](https://www.bloomsbury.com/uk/archaeology-and-the-galilean-jesus-9781563383946/)*, Trinity Press International, 2000. Pour le cadre matériel de la Galilée et de Capharnaüm au Ier siècle.
+- E. P. Sanders, *[Judaism: Practice and Belief, 63 BCE–66 CE](https://www.jstor.org/stable/j.ctt17mcs1x)*, SCM Press, 1992. Pour le judaïsme de la période du Second Temple et ses institutions.
+- *[Actes des Apôtres 2, 44-45 et 4, 32-35](https://www.biblegateway.com/passage/?search=Acts+2%3A44-45%2CActs+4%3A32-35&version=KJV)*. Source textuelle de l'image néotestamentaire d'une communauté mettant ses biens en commun ; son caractère historique demeure débattu.
+- Peter Brown, *[Through the Eye of a Needle: Wealth, the Fall of Rome, and the Making of Christianity in the West, 350-550 AD](https://history.princeton.edu/about/publications/through-eye-needle-wealth-fall-rome-and-making-christianity-west-350-550-ad)*, Princeton University Press, 2012. Pour les rapports entre christianisme, richesse et institutions tardo-antiques.
+- Jean-Luc Laffont, « [Vente des biens nationaux et urbanisme sous la Révolution](https://www.persee.fr/doc/acths_1764-7355_2014_act_137_5_2666) », *Actes des congrès nationaux des sociétés historiques et scientifiques*, 2014. Pour le contraste avec la nationalisation et la vente réelles des biens ecclésiastiques.
+- *[Coin Hoards of the Roman Empire — Capernaum](https://chre.ashmus.ox.ac.uk/hoard/7579)*, Ashmolean Museum, Université d'Oxford. Repère archéologique et géographique pour Capharnaüm ; coordonnées reprises à l'échelle du village antique.
