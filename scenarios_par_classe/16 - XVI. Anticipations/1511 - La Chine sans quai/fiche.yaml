@@ -1,0 +1,44 @@
+schema_version: 2
+numero: '1511'
+slug: la-chine-sans-quai
+titre: La Chine sans quai
+resume: >-
+  Après la fermeture durable des grandes routes maritimes, la Chine conserve ses
+  usines mais perd la régularité d’exportation qui faisait de sa façade
+  pacifique l’atelier fiable du monde. Les villes de l’intérieur et les
+  corridors terrestres disputent alors aux ports leur pouvoir.
+date_divergence: '2032-05-13'
+precision_date: jour
+source_idee: {type: originale, auteur: moi}
+premisse_complete: >-
+  Entre 2045 et 2055, les convois assurés et les passages certifiés ne suffisent
+  plus à alimenter le modèle chinois de production à flux tendu. La Chine ne
+  cesse ni de fabriquer ni d’exporter, mais elle ne peut plus promettre à ses
+  clients la livraison régulière, massive et bon marché qui faisait de sa côte
+  l’atelier du monde. Pékin accorde les rares créneaux maritimes aux secteurs
+  stratégiques, tandis que Shenzhen et Dongguan perdent des emplois au profit
+  des villes de l’intérieur, des nœuds ferroviaires et des provinces branchées
+  sur les corridors eurasiens. Une ouvrière licenciée de Dongguan et un cadre
+  du port de Shenzhen découvrent que les plans de reconversion protègent les
+  flux nationaux avant de protéger ceux qui les faisaient vivre.
+lieux_divergence:
+  - nom: Sanya, Hainan, Chine
+    commune: Sanya
+    pays: Chine
+    latitude: 18.2528
+    longitude: 109.5119
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes: [politique, economique, sociale, infrastructurelle]
+  tonalites: [tragique, ambigue]
+editorial:
+  motifs: [empire-des-flux, centre-contre-peripherie, reussite-devenue-catastrophe]
+relations: {variantes: [], scenarios_apparentes: [], collections: []}
+apport_original: >-
+  Déplacer le coût de la fin de la mer libre dans les villes-usines chinoises,
+  sans réduire la Chine à un effondrement ni les réseaux terrestres à une
+  substitution sans perdants.
