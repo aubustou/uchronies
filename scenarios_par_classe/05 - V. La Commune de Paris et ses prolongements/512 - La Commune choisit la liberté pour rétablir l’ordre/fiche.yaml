@@ -1,0 +1,27 @@
+schema_version: 2
+numero: '512'
+slug: la-commune-choisit-la-liberte-pour-retablir-lordre
+titre: La Commune choisit la liberté pour rétablir l’ordre
+resume: Paris refuse le gouvernement révolutionnaire central et pousse l’autonomie des quartiers, corporations et communes jusqu’à en faire une fédération.
+date_divergence: '1871'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Paris refuse de devenir un gouvernement révolutionnaire central et pousse au
+  contraire jusqu’au bout l’autonomie des quartiers, corporations et communes.
+  La Commune tente de démontrer qu’une fédération extrêmement décentralisée peut
+  produire plus d’ordre qu’un État central.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: La Commune de Paris et ses prolongements
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: [ordre-et-liberte-liberte-et-ordre]

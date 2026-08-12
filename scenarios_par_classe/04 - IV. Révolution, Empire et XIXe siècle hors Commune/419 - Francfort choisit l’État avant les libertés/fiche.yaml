@@ -1,0 +1,30 @@
+schema_version: 2
+numero: '419'
+slug: francfort-choisit-letat-avant-les-libertes
+titre: Francfort choisit l’État avant les libertés
+resume: En 1848, les libéraux allemands acceptent une unification autoritaire sous la Prusse, pariant que l’ordre national ouvrira ensuite la voie aux droits politiques.
+date_divergence: '1848'
+entites:
+  personnages:
+    - "Frédéric-Guillaume IV"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Francfort accepte une unification beaucoup plus autoritaire sous la Prusse en
+  échange d’une promesse : après l’unité, constitution et libertés. L’Empire
+  allemand naît vingt ans plus tôt autour d’un gigantesque pari sur l’idée que
+  l’ordre national produira ensuite la liberté politique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolution, Empire et XIXe siècle hors Commune
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: [ordre-et-liberte-liberte-et-ordre]

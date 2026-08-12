@@ -1,0 +1,31 @@
+schema_version: 2
+numero: '752'
+slug: de-gaulle-fonde-la-france-libre-sur-lordre-avant-la-souverainete
+titre: De Gaulle fonde la France libre sur l’ordre avant la souveraineté
+resume: En 1940, de Gaulle bâtit une administration provisoire dont la légitimité vient d’abord de sa capacité à restaurer l’État.
+date_divergence: '1940'
+entites:
+  personnages:
+    - "Charles de Gaulle"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  De Gaulle ne promet pas immédiatement le retour au régime antérieur : il
+  construit une administration provisoire presque technocratique dont toute la
+  légitimité vient de sa capacité à restaurer l’État. Après la Libération surgit
+  alors la question explosive : quand le régime d’exception doit-il réellement
+  rendre le pouvoir ?
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: [ordre-et-liberte-liberte-et-ordre]

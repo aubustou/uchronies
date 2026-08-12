@@ -1,0 +1,30 @@
+schema_version: 2
+numero: '609'
+slug: la-russie-tsariste-copie-la-methode-britannique
+titre: La Russie tsariste copie la méthode britannique
+resume: Nicolas II développe méthodiquement les libertés locales, syndicales et parlementaires pour préserver l’ordre impérial.
+date_divergence: '1905'
+entites:
+  personnages:
+    - "Nicolas II"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Nicolas II considère que les libertés locales, syndicales et parlementaires sont
+  le seul moyen de préserver l’ordre impérial. Le paradoxe devient formidable :
+  l’autocratie organise méthodiquement sa propre réduction afin d’éviter sa
+  destruction.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VI
+  periode: Première Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: [ordre-et-liberte-liberte-et-ordre]
