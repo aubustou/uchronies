@@ -2,37 +2,77 @@ schema_version: 2
 numero: '110'
 slug: jesus-preche-la-communaute-des-biens
 titre: Jésus prêche la communauté des biens
-resume: 'Jésus formule, dans la Judée romaine, une doctrine de mise en commun des terres, des ateliers et des récoltes : le salut passe par la libération collective des pauvres.'
+resume: >-
+  À Capharnaüm, vers 30, Jésus fait de l'annulation des dettes, du partage des
+  récoltes et du contrôle collectif des biens productifs le signe concret du Royaume.
+  Son Église organise ces pratiques, puis les transmet jusqu'à une France de 2026
+  où les communs protègent les pauvres tout en créant de nouvelles bureaucraties.
 date_divergence: '0030'
-entites:
-  personnages:
-    - "Jésus"
 precision_date: annee
-lieux_divergence:
-- nom: Capharnaüm, Palestine
-  latitude: 32.88
-  longitude: 35.573
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Vers l''an 30, Jésus ne se contente pas d''annoncer le Royaume de Dieu aux pauvres : il leur donne un langage économique systématique, transposé des analyses modernes de l''exploitation dans les réalités de la Judée romaine. Il ne parle ni de prolétariat, ni d''usines, ni de capital industriel. Il parle des journaliers privés de leur récolte, des petits paysans chassés de leurs terres par les dettes, des pêcheurs dépendants des collecteurs, des esclaves et des grands domaines qui accumulent grain, bétail et ateliers.
-
-
-  Selon lui, la richesse créée par beaucoup ne doit pas être captée par quelques propriétaires. Celui qui possède une terre sans la travailler vit du labeur d''autrui ; celui qui prête pour saisir le champ d''un voisin vole sous couvert de la loi. Les paraboles deviennent des leçons sur la dette, les greniers, le partage de la récolte et la responsabilité des riches. Le Royaume est présenté comme une communauté concrète : mise en commun des biens, entraide organisée, libération des débiteurs et refus de toute autorité qui transforme des hommes en instruments de profit.
-
-
-  Après sa mort, ses disciples ne fondent pas seulement des assemblées de fidèles : ils établissent des maisons communes, des caisses de secours et des réseaux de rachat des esclaves. La nouvelle foi attire les dépossédés, les artisans et une partie des paysans, mais effraie les notables juifs comme romains. Les autorités ne voient plus seulement une secte messianique ; elles voient une doctrine capable de contester la propriété, les hiérarchies sociales et l''ordre impérial.
-
-
-  Les siècles suivants devront trancher une contradiction durable : une Église devenue puissante peut-elle continuer à prêcher contre l''accumulation ? Si elle échoue, chaque crise de faim, de dette ou de concentration foncière peut faire renaître des mouvements qui prétendent retrouver le véritable enseignement du Christ : non la charité des riches, mais l''émancipation collective des pauvres.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: I
   periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes: [religieuse, sociale, economique, institutionnelle]
+  tonalites: [ambigue, tragique]
+premisse_complete: |-
+  À Capharnaüm, vers 30, Jésus transforme une discussion avec des pêcheurs,
+  des journaliers et des débiteurs en « discours du pain et du champ ».
+  Il condamne non la seule avarice, mais le mécanisme qui permet à un propriétaire
+  absent ou à un créancier de vivre du travail et de la dépossession d'autrui.
+  Avec ses proches, il institue la table ouverte, des caisses de secours et la
+  séparation des clefs du grain, de l'argent et de l'hospitalité.
+
+  Après la crucifixion, Jacques, Pierre, Marie de Magdala et Paul transforment ces
+  règles en maisons communes, ateliers partagés, rachats d'esclaves et réseaux de
+  prêts sans intérêt. Rome puis l'Église impériale cherchent à encadrer cette force
+  sociale ; chaque reconnaissance crée des fondations plus riches et des intendants
+  plus puissants. Les restituteurs, de l'Antiquité aux crises industrielles et
+  coloniales, rappellent alors que le Royaume ne désigne pas la charité d'un riche,
+  mais le droit collectif des travailleurs sur ce qui les fait vivre.
+
+  En 2026, cette longue mémoire a produit en France des communs civiques, des
+  mutualités et des droits de regard sur les infrastructures essentielles. Elle n'a
+  pourtant pas résolu sa contradiction fondatrice : la protection des biens communs
+  suppose des conseils et des administrations qui peuvent à leur tour retenir les clefs.
+lieux_divergence:
+  - nom: Capharnaüm, Palestine
+    latitude: 32.88
+    longitude: 35.573
+entites:
+  personnages:
+    - Jésus
+    - Pierre
+    - Marie de Magdala
+    - Jacques, frère de Jésus
+    - Paul de Tarse
+    - Judas Iscariote
+editorial:
+  question_centrale: >-
+    Une religion née pour arracher le pain et la terre à l'accumulation peut-elle
+    devenir une institution puissante sans recréer la domination qu'elle dénonce ?
+  singularite: >-
+    Le scénario ne se limite pas à un Jésus « social » : il lui donne une règle
+    matérielle transmissible — table ouverte, caisses, contrôle des dettes et clefs
+    séparées — dont les détournements façonnent dix-neuf siècles d'histoire.
+  conflit_structurant: >-
+    Les communautés doivent administrer les réserves qui les libèrent ; l'Église,
+    les États et les notables cherchent sans cesse à transformer cette administration
+    collective en propriété et en pouvoir de commandement.
+  motifs: [idee-devenue-institution, centre-contre-peripherie, reussite-devenue-catastrophe]
+apport_original: >-
+  Une généalogie institutionnelle de la communauté des biens, depuis les villages
+  galiléens jusqu'aux plateformes de travail, qui fait de la séparation des clefs
+  le test récurrent de toute émancipation collective.
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -1,0 +1,5 @@
+- « [Napoléon Ier, le Grand Sanhédrin et l’intégration des juifs sous l’Empire](https://www.napoleon.org/histoire-des-2-empires/dossiers-thematiques/le-grand-sanhedrin-et-les-juifs-sous-lempire/) », Fondation Napoléon, consulté le 13 août 2026.
+- « [La campagne d’Espagne jusqu’au Dos de Mayo 1808](https://www.napoleon.org/histoire-des-2-empires/dossiers-thematiques/la-campagne-despagne-jusquau-dos-de-mayo-1808/) », Fondation Napoléon, consulté le 13 août 2026.
+- « [1812 : la campagne de Russie, de la diplomatie au passage du Niémen](https://www.napoleon.org/histoire-des-2-empires/chronologies/1812-la-campagne-de-russie-1-de-la-diplomatie-au-passage-du-niemen/) », Fondation Napoléon, consulté le 13 août 2026.
+- « [Déclaration de Francfort, 1er décembre 1813](https://www.napoleon.org/histoire-des-2-empires/articles/document-declaration-de-francfort-1er-decembre-1813/) », Fondation Napoléon, consulté le 13 août 2026.
+- « [Strasbourg](https://wiki.openstreetmap.org/wiki/Strasbourg) », OpenStreetMap Wiki, consulté le 13 août 2026.

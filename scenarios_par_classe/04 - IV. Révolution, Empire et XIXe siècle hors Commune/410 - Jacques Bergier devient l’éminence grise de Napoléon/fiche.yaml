@@ -2,38 +2,66 @@ schema_version: 2
 numero: '410'
 slug: jacques-bergier-devient-leminence-grise-de-napoleon
 titre: Jacques Bergier devient l’éminence grise de Napoléon
-resume: Le Grand Sanhédrin impérial révèle un jeune rabbin fantasque, Yakov Mikhaïlovitch Berger, bientôt connu sous le nom de Jacques Bergier. Napoléon fait de cet esprit encyclopédique son conseiller secret.
-date_divergence: '1799'
+resume: Arrivé à Strasbourg sans passé vérifiable en 1799, Jacques Bergier devient le conseiller qui apprend à Napoléon à lire les signaux faibles et la logistique. Son influence évite le désastre de Moscou et conduit à une paix du Rhin, mais fait aussi naître un Empire statistique et soupçonneux.
+date_divergence: '1799-10-20'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 20 octobre 1799, Yakov Mikhaïlovitch Berger arrive sans origine vérifiable à Strasbourg, sur la route de Kehl. Devenu Jacques Bergier, ce jeune rabbin à l’érudition et à l’imagination hors normes rejoint les délégués juifs convoqués par Napoléon et devient, après le Grand Sanhédrin, son lecteur de rapports extraordinaires.
+
+  Berger ne donne à l’Empire ni machines miracles ni victoires certaines : il impose une méthode qui sépare les faits, les indices, les hypothèses et les fictions de travail. Ses cartes de ravitaillement, ses enquêtes sanitaires et ses réseaux de savants limitent le désastre russe, favorisent une paix de compromis en 1813 et donnent à la France une avance institutionnelle dans l’industrie et l’observation.
+
+  Mais cette science de l’incertitude nourrit aussi la police, les fichiers et les faux complots. L’Empire survit jusqu’en 1830 sous Napoléon II, plus prudent et plus outillé, sans être délivré de la tentation de confondre prévoir avec surveiller.
+lieux_divergence:
+  - nom: Strasbourg, France
+    commune: Strasbourg
+    pays: France
+    latitude: 48.58406
+    longitude: 7.75871
 entites:
   personnages:
     - "Jacques Bergier"
     - "Napoléon Bonaparte"
-precision_date: annee
-source_idee:
-  type: originale
-  auteur: moi
-premisse_complete: 'En 1806, le Grand Sanhédrin convoqué par Napoléon révèle une anomalie : un jeune rabbin, Yakov Mikhaïlovitch Berger, qui se fait aussi appeler Jacques Bergier. Il parle avec une érudition déroutante de chimie, d’Orient, de machines inconnues, de sociétés secrètes et d’un avenir que personne ne peut encore concevoir.
-
-
-  Napoléon, d’abord amusé, comprend vite qu’il tient moins un théologien qu’un observateur prodigieux des possibilités humaines. Berger devient son éminence grise : il relit les rapports, imagine des usages civils aux inventions militaires, alerte l’Empereur sur les faiblesses de ses empires et nourrit autour du pouvoir un réseau de savants, d’agents et d’excentriques.
-
-
-  L’Empire gagne ainsi une avance intellectuelle singulière, entre renseignement, industrie et occultisme d’État. Mais les intuitions de Bergier poussent aussi Napoléon à traiter les rumeurs les plus invraisemblables comme des informations stratégiques, au risque de confondre vision, manipulation et délire.'
+    - "David Sintzheim"
+    - "Pierre Daru"
+    - "Joseph Fouché"
+    - "Armand de Caulaincourt"
+    - "Marie-Louise d’Autriche"
+    - "Napoléon II"
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: IV
   periode: Révolution, Empire et XIXe siècle hors Commune
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - scientifique
+    - institutionnelle
+    - economique
+  tonalites:
+    - ambigue
+    - tragique
 editorial:
+  question_centrale: Une connaissance exceptionnelle peut-elle rendre un Empire prudent sans faire de l’incertitude un instrument de surveillance ?
+  singularite: Une uchronie napoléonienne où un autodidacte prodigieux ne produit pas des machines miracles, mais une méthode de renseignement, de logistique et d’industrie.
+  conflit_structurant: Berger veut classer l’inconnu pour empêcher les désastres ; Napoléon et ses successeurs veulent s’en servir pour maîtriser les hommes.
   motifs:
-  - savoir-marginal
-  - gardien-de-continuite
+    - savoir-marginal
+    - gardien-de-continuite
+    - idee-devenue-institution
+    - empire-des-flux
 relations:
   variantes: []
   scenarios_apparentes: []
   collections:
   - gardiens-de-continuite
   - les-savoirs-que-personne-ne-lisait
+apport_original: Le scénario déplace le réalisme fantastique associé au Bergier historique dans le Premier Empire et en examine l’effet concret sur les bureaucraties de guerre, plutôt que de lui attribuer des inventions anachroniques.
