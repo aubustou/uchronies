@@ -470,6 +470,74 @@ membres:
         self.assertIn("Scénario développé", parcours)
         self.assertIn("Prémisse à revoir", parcours)
 
+    def test_un_parcours_fusionne_collection_motif_et_sa_couverture(self) -> None:
+        """Une collection liée à un motif devient une seule porte d'entrée illustrée."""
+        self.cree_collection_de_test()
+        collection = self.racine / "collections" / "duo.yaml"
+        collection.write_text(
+            collection.read_text(encoding="utf-8").replace(
+                "niveau_editorial: canon\n", "niveau_editorial: canon\nmotif: victoire-empoisonnee\n"
+            ),
+            encoding="utf-8",
+        )
+        motifs = self.racine / "motifs.yaml"
+        motifs.write_text(
+            motifs.read_text(encoding="utf-8").replace(
+                "question: Que coûte une victoire à ceux qui l’ont remportée ?\n",
+                "question: Que coûte une victoire à ceux qui l’ont remportée ?\n  couverture: victoire-empoisonnee.png\n",
+            ),
+            encoding="utf-8",
+        )
+        couvertures = self.racine / "assets" / "parcours"
+        couvertures.mkdir()
+        Image.new("RGB", (1600, 900), "#17526e").save(couvertures / "victoire-empoisonnee.png")
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            parcours = (sortie / "parcours" / "victoire-empoisonnee.html").read_text(encoding="utf-8")
+            collection_html = (sortie / "collections" / "duo-test.html").read_text(encoding="utf-8")
+            couverture = sortie / "assets" / "parcours" / "victoire-empoisonnee.webp"
+            couverture_existe = couverture.is_file()
+            taille_couverture = couverture.stat().st_size if couverture_existe else 0
+
+        self.assertIn('href="parcours/victoire-empoisonnee.html"', accueil)
+        self.assertNotIn('href="collections/duo-test.html"', accueil)
+        self.assertIn("Parcours thématique · 1 collection · motif structurant", accueil)
+        self.assertIn("assets/parcours/victoire-empoisonnee.webp?v=", accueil)
+        self.assertTrue(couverture_existe)
+        self.assertLess(taille_couverture, 120_000)
+        self.assertIn("Collections dans ce parcours", parcours)
+        self.assertIn("Duo de test", parcours)
+        self.assertIn('href="../collections/duo-test.html"', parcours)
+        self.assertIn('href="../parcours/victoire-empoisonnee.html"', collection_html)
+
+    def test_une_collection_peut_aussi_avoir_sa_couverture_dediee(self) -> None:
+        """Les collections sans motif gardent une couverture source et un WebP propre."""
+        self.cree_collection_de_test()
+        collection = self.racine / "collections" / "duo.yaml"
+        collection.write_text(
+            collection.read_text(encoding="utf-8").replace(
+                "niveau_editorial: canon\n", "niveau_editorial: canon\ncouverture: duo-test.png\n"
+            ),
+            encoding="utf-8",
+        )
+        couvertures = self.racine / "assets" / "parcours"
+        couvertures.mkdir()
+        Image.new("RGB", (1600, 900), "#744d19").save(couvertures / "duo-test.png")
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            couverture = sortie / "assets" / "parcours" / "collection-duo-test.webp"
+            couverture_existe = couverture.is_file()
+
+        self.assertTrue(couverture_existe)
+        self.assertIn('href="collections/duo-test.html"', accueil)
+        self.assertIn("assets/parcours/collection-duo-test.webp?v=", accueil)
+
     def test_les_dates_de_divergence_sont_rendues_en_francais(self) -> None:
         """La fiche affiche une date lisible plutôt que la valeur ISO stockée."""
         self.assertEqual(libelle_date_divergence("-0052", "annee"), "52 av. J.-C.")
@@ -821,7 +889,7 @@ membres:
 
     def test_les_schemas_embarques_restent_identiques_aux_contrats_du_corpus(self) -> None:
         """Une roue installée embarque les mêmes contrats que le dépôt."""
-        for nom in ("fiche.schema.json", "collection.schema.json"):
+        for nom in ("fiche.schema.json", "collection.schema.json", "motifs.schema.json"):
             contrat = (RACINE_DEPOT / "schemas" / nom).read_text(encoding="utf-8")
             embarque = resources.files("uchronies").joinpath("schemas", nom).read_text(encoding="utf-8")
             self.assertEqual(embarque, contrat)

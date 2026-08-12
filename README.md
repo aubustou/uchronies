@@ -36,7 +36,10 @@ L'accueil hiérarchise les fiches selon `publication.niveau_editorial` :
 * `atelier` reste accessible par le catalogue intégral et par la page Atelier.
 
 Les parcours sont dérivés des `editorial.motifs` ; l'accueil n'annonce que les
-motifs partagés par au moins deux scénarios.
+motifs partagés par au moins deux scénarios. Une collection peut préciser
+`motif` pour approfondir l'un de ces parcours : l'accueil les fusionne alors
+en une carte unique, et la page du motif réunit le parcours transversal et le
+cycle éditorial ordonné.
 
 La page `atelier.html` est accessible depuis la navigation et le pied de page
 de toutes les pages. Elle montre les fiches à reprendre, puis l'index des
@@ -301,10 +304,18 @@ code. Chaque motif y porte son titre affiché et la question qui ouvre sa page
 de parcours ; un motif employé par une fiche mais absent de ce fichier fait
 échouer `uchronies-verifier` et la génération.
 
+Un motif ou une collection peut aussi déclarer une `couverture`, le nom d'un
+PNG versionné dans `assets/parcours/`. Le générateur conserve ce PNG source et
+publie un WebP redimensionné dans `assets/parcours/` de la sortie ; sans
+couverture dédiée, la carte emploie la jaquette représentative d'un de ses
+scénarios. Sur un parcours fusionné, la couverture du motif est prioritaire,
+puis celle de sa collection.
+
 ```yaml
 - id: victoire-empoisonnee
   titre: Victoire empoisonnée
   question: Que coûte une victoire à ceux qui l’ont remportée ?
+  couverture: victoire-empoisonnee.png
 ```
 
 Une fiche faible n'est pas supprimée : passez son `statut` à `a_revoir` et
@@ -334,6 +345,8 @@ resume: "Deux scénarios qui se répondent."
 question_centrale: "Quelle contradiction les relie ?"
 presentation: "miroir"
 niveau_editorial: "canon"
+motif: "victoire-empoisonnee" # facultatif : fusionne la collection et ce parcours sur l'accueil
+couverture: "un-cycle-editorial.png" # facultatif : PNG dans assets/parcours/
 membres:
   - scenario: "premier-scenario"
     position: 1

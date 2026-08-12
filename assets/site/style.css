@@ -103,8 +103,12 @@ code { background:var(--code); padding:2px 6px; border-radius:4px; font-size:0.9
 
 /* Parcours et collections */
 .grille-parcours { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:26px; }
-.parcours { display:block; background:var(--panneau); border:1px solid var(--bordure); border-radius:12px; padding:24px 26px; color:inherit; text-decoration:none; }
+.parcours { display:flex; flex-direction:column; overflow:hidden; background:var(--panneau); border:1px solid var(--bordure); border-radius:12px; color:inherit; text-decoration:none; }
 .parcours:hover { border-color:var(--accent); color:inherit; }
+.parcours-visuel { display:block; aspect-ratio:16/9; overflow:hidden; background:linear-gradient(125deg,var(--champ),var(--panneau)); }
+.parcours-image { display:block; width:100%; height:100%; object-fit:cover; transition:transform .22s ease; }
+.parcours:hover .parcours-image { transform:scale(1.035); }
+.parcours-corps { display:block; padding:20px 22px 22px; }
 .parcours h3 { margin:10px 0 8px; font-size:1.35rem; }
 .parcours .compteur { display:block; margin-top:14px; }
 
@@ -197,10 +201,18 @@ code { background:var(--code); padding:2px 6px; border-radius:4px; font-size:0.9
 .voisin:hover { border-color:var(--accent); color:inherit; }
 .voisin-image { width:52px; height:78px; object-fit:cover; border-radius:4px; flex:none; }
 .voisin-titre { display:block; margin-top:5px; font:400 1.05rem/1.3 Georgia,serif; }
-.lien-collection { margin:22px 0 0; font:600 0.9rem system-ui,sans-serif; }
-.lien-collection a { text-decoration:none; }
+.lien-collection, .lien-parcours { margin:22px 0 0; font:600 0.9rem system-ui,sans-serif; }
+.lien-collection a, .lien-parcours a { text-decoration:none; }
 .liste-membres { color:var(--doux); }
 .meta-collection { color:var(--sourdine); font:0.88rem system-ui,sans-serif; }
+.parcours-collections { margin:42px 0; border-top:1px solid var(--bordure); padding-top:28px; }
+.parcours-collections h2 { margin:0 0 18px; font-size:1.45rem; }
+.grille-collections-liees { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+.collection-liee { display:block; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; padding:18px 20px; color:inherit; text-decoration:none; }
+.collection-liee:hover { border-color:var(--accent); color:inherit; }
+.collection-liee h3 { margin:8px 0; font-size:1.1rem; }
+.collection-liee p:not(.meta):not(.compteur) { color:var(--doux); font-size:0.9rem; }
+.collection-liee .compteur { display:block; margin-top:12px; }
 .coulisses { margin-top:48px; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; padding:16px 20px; }
 .coulisses summary { color:var(--sourdine); cursor:pointer; font:700 0.85rem system-ui,sans-serif; }
 .coulisses-corps { margin-top:16px; color:var(--doux); font:0.9rem system-ui,sans-serif; display:grid; gap:12px; justify-items:start; }

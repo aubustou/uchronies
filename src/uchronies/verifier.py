@@ -10,10 +10,13 @@ from .site import (
     SOURCE_DIR,
     charge_collections,
     charge_motifs,
+    dossier_couvertures_parcours,
     lit_fiche,
     trouve_scenarios,
+    verifie_couvertures_parcours,
     verifie_dossiers_sans_fiche,
     verifie_fiche,
+    verifie_motifs_collections,
 )
 
 
@@ -122,19 +125,35 @@ def main() -> None:
     except (FileNotFoundError, ValueError) as erreur:
         erreurs.append(str(erreur))
         collections_chargees = None
+    motifs: dict[str, object] | None = None
+    try:
+        motifs = charge_motifs(source)
+    except ValueError as erreur:
+        erreurs.append(str(erreur))
     if collections_chargees is not None:
         try:
             verifie_relations(fiches_valides, collections_chargees, slugs_invalides)
         except ValueError as erreur:
             erreurs.append(str(erreur))
+        if motifs is not None:
+            try:
+                verifie_motifs_collections(list(collections_chargees.values()), motifs)
+            except ValueError as erreur:
+                erreurs.append(str(erreur))
     try:
         verifie_numeros_uniques(fiches_valides)
     except ValueError as erreur:
         erreurs.append(str(erreur))
-    try:
-        verifie_vocabulaire_motifs(fiches_valides, charge_motifs(source))
-    except ValueError as erreur:
-        erreurs.append(str(erreur))
+    if motifs is not None:
+        try:
+            verifie_vocabulaire_motifs(fiches_valides, motifs)
+            verifie_couvertures_parcours(
+                motifs,
+                list(collections_chargees.values()) if collections_chargees is not None else [],
+                dossier_couvertures_parcours(source),
+            )
+        except ValueError as erreur:
+            erreurs.append(str(erreur))
     if erreurs:
         raise ValueError("Validation des fiches impossible :\n" + "\n".join(erreurs))
     print(f"Format valide : {len(fiches)} fiche(s) vérifiée(s).")
