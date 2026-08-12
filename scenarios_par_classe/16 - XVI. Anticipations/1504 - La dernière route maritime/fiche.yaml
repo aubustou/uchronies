@@ -10,7 +10,7 @@ premisse_complete: >-
   Les mines autonomes rendent un grand détroit ou une grande route définitivement
   inexploitable. Le commerce maritime passe aux convois, aux couloirs certifiés
   et aux assurances militarisées.
-publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+publication: {format: scenario, statut: publie, niveau_editorial: atelier}
 classement: {classe: XVI, periode: Anticipations}
 editorial: {motifs: [empire-des-flux]}
 relations: {variantes: [], scenarios_apparentes: [], collections: [fin-de-la-mer-libre]}
