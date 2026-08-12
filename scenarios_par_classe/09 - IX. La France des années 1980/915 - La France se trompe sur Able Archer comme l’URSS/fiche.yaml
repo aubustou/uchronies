@@ -2,69 +2,79 @@ schema_version: 2
 numero: '915'
 slug: la-france-se-trompe-sur-able-archer-comme-lurss
 titre: La France se trompe sur Able Archer comme l’URSS
-resume: Paris sait qu’un exercice occidental existe, mais ignore sa nature exacte, son calendrier et surtout la phase simulant les procédures d’emploi nucléaire. La France est membre de l’Alliance atlantique, mais hors du commandement intégré et de la planification nucléaire commune.
-date_divergence: '1983'
-entites:
-  personnages:
-    - "François Mitterrand"
-    - "Iouri Andropov"
-precision_date: annee
-lieux_divergence:
-- nom: Paris, France
-  latitude: 48.8566
-  longitude: 2.3522
+resume: >-
+  Le 8 novembre 1983, une information nucléaire incomplète et des indices soviétiques
+  mal lus convainquent Paris qu’une guerre peut commencer sans lui. La mise en prudence
+  nationale française devient alors, pour Moscou, la confirmation indépendante d’une
+  attaque occidentale.
+date_divergence: '1983-11-08'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Pour rendre l’hypothèse solide, la France n’ignorerait pas forcément qu’un exercice occidental est en cours ; elle ignorerait **sa nature exacte, son calendrier et surtout sa phase simulant les procédures d’emploi nucléaire**. En 1983, la France appartient toujours à l’Alliance atlantique, mais demeure hors du commandement militaire intégré et n’est pas représentée au Groupe des plans nucléaires. Elle dispose donc de liaisons avec l’OTAN, sans participer pleinement à ses mécanismes de planification nucléaire. Able Archer 83 se déroule du 7 au 11 novembre et reproduit justement une escalade conduisant à une demande fictive d’autorisation nucléaire. ([nato.int](https://www.nato.int/en/about-us/nato-history/history-by-theme/my-country-and-nato/france-and-nato?utm_source=chatgpt.com))
+premisse_complete: |-
+  Pour rendre l’hypothèse solide, la France n’ignorerait pas forcément qu’un exercice
+  occidental est en cours ; elle ignorerait sa nature exacte, son calendrier et surtout
+  la phase simulant les procédures d’emploi nucléaire. En 1983, elle appartient toujours
+  à l’Alliance atlantique, mais demeure hors du commandement militaire intégré et du
+  Groupe des plans nucléaires. Elle dispose donc de liaisons avec l’OTAN, sans participer
+  pleinement à ses mécanismes de planification nucléaire.
 
+  Dans cette branche, la note qui situe l’exercice Able Archer et explique sa phase de
+  transition nucléaire est mal orientée entre Bruxelles, l’état-major et l’Élysée. Le
+  8 novembre, les transmissions entre états-majors, les préparatifs soviétiques observés
+  en Allemagne de l’Est et le silence des alliés nourrissent deux lectures également
+  terrifiantes : Washington prépare une frappe sans consulter Paris, ou les Américains
+  savent qu’une attaque soviétique est imminente et ne partagent pas le renseignement.
 
-  Dans l’uchronie, une combinaison d’erreurs bureaucratiques empêche l’information complète d’atteindre l’Élysée : message américain trop vague, note militaire classée au mauvais niveau, liaison française à Bruxelles tenue à l’écart et méfiance réciproque autour de la force de frappe indépendante.
-
-
-  Le 8 novembre, les services français observent soudain :
-
-
-  - une hausse spectaculaire des transmissions chiffrées entre commandements occidentaux ;
-
-  - des mouvements d’unités nucléaires américaines ;
-
-  - une mise en alerte soviétique en Allemagne de l’Est et en Pologne ;
-
-  - le silence inhabituel de Moscou ;
-
-  - des consultations anglo-américaines auxquelles Paris n’est pas associé.
-
-
-  La DGSE et l’état-major formulent alors deux hypothèses également catastrophiques : **Washington prépare une frappe préventive sans avoir averti la France**, ou **les États-Unis ont découvert qu’une attaque soviétique est imminente et refusent de partager leurs renseignements**.
-
-
-  Mitterrand convoque un conseil de défense restreint. La France augmente discrètement la disponibilité de ses sous-marins nucléaires, de ses Mirage IV et des missiles du plateau d’Albion. Les forces françaises stationnées en Allemagne reçoivent des instructions nationales, distinctes de celles de l’OTAN. La force de dissuasion française comprenait bien alors des composantes aérienne, terrestre et océanique indépendantes. ([defense.gouv.fr](https://www.defense.gouv.fr/sites/default/files/cesm/EtudesMarines4_L%27histoire-d%27une-Revolution.pdf?utm_source=chatgpt.com))'
+  François Mitterrand augmente alors, sans ordre d’emploi, la disponibilité de moyens
+  français. Cette précaution strictement nationale est vue à Moscou comme une preuve : la
+  France, extérieure à la planification nucléaire intégrée, aurait reçu une alerte séparée.
+  La peur soviétique confirme Paris ; la prudence française confirme Moscou ; chacun prête
+  à l’autre une certitude qu’il ne possède pas.
+lieux_divergence:
+  - nom: Paris, France
+    latitude: 48.8566
+    longitude: 2.3522
+entites:
+  personnages:
+    - François Mitterrand
+    - Iouri Andropov
+    - Charles Hernu
+    - Pierre Lacoste
+    - Jeannou Lacaze
 publication:
   format: scenario
   statut: publie
   niveau_editorial: bibliotheque
   mise_en_avant: true
+  date_revision: '2026-08-13'
 classement:
   classe: IX
   periode: La France des années 1980
   plausibilite: historique
   echelle: europeenne
   dominantes:
-  - militaire
-  - politique
-  - institutionnelle
+    - militaire
+    - politique
+    - institutionnelle
   tonalites:
-  - tragique
-  - ambigue
+    - tragique
+    - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
   collections: [les-savoirs-que-personne-ne-lisait]
 editorial:
-  question_centrale: Une dissuasion indépendante protège-t-elle encore lorsqu’elle ne sait plus ce que font ses alliés ?
-  singularite: La peur soviétique devient pour Paris une information apparemment indépendante, et transforme une précaution française en preuve de guerre.
-  conflit_structurant: La France veut rester souveraine face aux superpuissances, mais sa souveraineté repose sur des signaux qu’elle ne maîtrise pas.
+  question_centrale: >-
+    Une dissuasion indépendante protège-t-elle encore lorsqu’elle ne sait plus ce que font
+    ses alliés ?
+  singularite: >-
+    La peur soviétique devient pour Paris une information apparemment indépendante, puis la
+    prudence française devient, à Moscou, la preuve qui manquait à la peur soviétique.
+  conflit_structurant: >-
+    La France veut rester souveraine face aux superpuissances, mais sa souveraineté repose
+    sur des signaux qu’elle ne maîtrise ni ne peut vérifier seule.
   motifs:
-  - savoir-marginal
-  - centre-contre-peripherie
+    - savoir-marginal
+    - centre-contre-peripherie

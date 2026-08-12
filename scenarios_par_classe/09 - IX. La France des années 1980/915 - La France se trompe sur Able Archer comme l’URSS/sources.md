@@ -1,0 +1,17 @@
+- OTAN, « [Groupe des plans nucléaires](https://www.nato.int/fr/about-us/organization/nato-structure/nuclear-planning-group-npg) », mis à jour le 20 mai 2026, consulté le 13 août 2026. La France ne participe pas au NPG ; cette absence éclaire le déficit de planification nucléaire commun décrit par le scénario.
+
+- SHAPE Historical Files, « [Exercise Able Archer 83: Information from SHAPE Historical Files](https://nsarchive2.gwu.edu/NSAEBB/NSAEBB427/docs/6.a.%20Exercise%20Able%20Archer%20SHAPE%20March%202013%20NATO.pdf) », 28 mars 2013, consulté le 13 août 2026. Le document situe l’exercice de poste de commandement du 7 au 11 novembre 1983 et précise qu’il simulait la transition vers l’emploi nucléaire, sans déploiement de troupes.
+
+- United States Department of State, « [Foreign Relations of the United States, 1981–1988, vol. IV, document 135](https://history.state.gov/historicaldocuments/frus1981-88v04/d135) », consulté le 13 août 2026. Cette note rassemble les éléments déclassifiés sur les procédures modifiées, la réaction soviétique et l’incertitude contemporaine des services occidentaux.
+
+- Benjamin B. Fischer, « [A Cold War Conundrum: The 1983 Soviet War Scare](https://www.cia.gov/resources/csi/books-monographs/a-cold-war-conundrum/) », CIA Center for the Study of Intelligence, 1997, consulté le 13 août 2026. Pour l’opération RYAN et le contexte de peur soviétique ; son interprétation doit être lue avec le débat historiographique ultérieur.
+
+- François Mitterrand, « [Message aux armées](https://www.elysee.fr/francois-mitterrand/1983/07/14/message-de-m-francois-mitterrand-president-de-la-republique-adresse-aux-armees-a-loccasion-de-la-fete-nationale-paris-jeudi-14-juillet-1983) », 14 juillet 1983, consulté le 13 août 2026 ; et « [Conférence de presse après le sommet franco-allemand](https://www.elysee.fr/francois-mitterrand/1983/05/17/conference-de-presse-de-m-francois-mitterrand-president-de-la-republique-a-lissue-du-sommet-franco-allemand-notamment-sur-lequilibre-des-forces-en-europe-et-la-politique-economique-du-gouvernement-paris-palais-de-lelysee-mardi-17-mai-1983) », 17 mai 1983. Pour le cadre politique français et l’absence de la France du commandement intégré.
+
+- Charles Hernu, « [Déclaration sur la modernisation de la force de dissuasion](https://www.vie-publique.fr/discours/210607-declaration-de-m-charles-hernu-ministre-de-la-defense-sur-la-modernis) », Apt, 28 janvier 1983, consulté le 13 août 2026. Elle confirme la modernisation des missiles S3 du plateau d’Albion.
+
+- Ministère des Armées, « [L’histoire d’une révolution](https://www.defense.gouv.fr/sites/default/files/cesm/EtudesMarines4_L%27histoire-d%27une-Revolution.pdf) », *Études marines*, consulté le 13 août 2026. Pour la montée en puissance de la composante océanique et le rôle des Mirage IV et du plateau d’Albion dans la dissuasion française.
+
+- Direction générale de la sécurité extérieure, « [Nos anciens directeurs généraux](https://www.dgse.gouv.fr/fr/qui-sommes-nous/nos-anciens-directeurs-generaux) », consulté le 13 août 2026. Pierre Lacoste dirige la DGSE à partir du 12 novembre 1982.
+
+Les mesures françaises imaginées ici — retards de transmission, cellule de crise, hausse discrète de disponibilité et dispositif franco-allemand d’appréciation — relèvent de la branche alternative. Les archives publiques ne permettent pas de reconstituer précisément tous les circuits français de novembre 1983 ; le récit évite donc d’attribuer à Paris une connaissance technique ou un renseignement qui ne serait pas établi.
