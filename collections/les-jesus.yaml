@@ -6,22 +6,22 @@ question_centrale: Quelle religion naît lorsque Jésus prêche autrement, ou gr
 presentation: constellation
 niveau_editorial: atelier
 membres:
-  - scenario: jesus-collectiviste
+  - scenario: jesus-preche-la-communaute-des-biens
     position: 1
     role: La communauté des biens devient le cœur de l’Église.
-  - scenario: jesus-libre-echangiste
+  - scenario: jesus-preche-la-liberte-des-echanges
     position: 2
     role: Les échanges deviennent la voie de la foi.
-  - scenario: jesus-cynique
+  - scenario: jesus-preche-le-cynisme-de-diogene
     position: 3
     role: L’itinérance résiste à l’institution.
-  - scenario: jesus-insurge
+  - scenario: jesus-preche-la-lutte-armee
     position: 4
     role: Le Messie devient mémoire de résistance.
-  - scenario: jesus-roi
+  - scenario: jesus-regne-sur-la-judee
     position: 5
     role: Une royauté sacrée fonde la succession.
-  - scenario: jesus-confuceen
+  - scenario: jesus-preche-le-confucianisme
     position: 6
     role: Le rite et l’exemple remplacent le salut individuel.
   - scenario: jesus-de-cilicie

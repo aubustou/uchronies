@@ -6,7 +6,7 @@ question_centrale: Quelle Église naît lorsque la mémoire de Jésus change ava
 presentation: constellation
 niveau_editorial: atelier
 membres:
-  - scenario: jesus-collectiviste
+  - scenario: jesus-preche-la-communaute-des-biens
     position: 1
     role: La communauté des biens devient une institution.
   - scenario: saint-jean-est-une-femme
