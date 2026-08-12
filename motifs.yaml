@@ -13,6 +13,7 @@
 - id: empire-des-flux
   titre: Empire des flux
   question: Gouverner par les réseaux plutôt que par la possession du territoire.
+  couverture: empire-des-flux.png
 
 - id: centre-contre-peripherie
   titre: Centre contre périphérie

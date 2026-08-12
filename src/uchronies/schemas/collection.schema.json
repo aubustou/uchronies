@@ -13,6 +13,8 @@
     "question_centrale": {"type": "string", "minLength": 1},
     "presentation": {"enum": ["miroir", "chronologique", "constellation"]},
     "niveau_editorial": {"enum": ["atelier", "bibliotheque", "canon"]},
+    "motif": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "couverture": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*\\.png$"},
     "membres": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/membre"}}
   },
   "$defs": {
