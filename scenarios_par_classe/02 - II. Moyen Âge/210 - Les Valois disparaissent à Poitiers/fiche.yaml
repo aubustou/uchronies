@@ -1,0 +1,34 @@
+schema_version: 2
+numero: '210'
+slug: les-valois-disparaissent-a-poitiers
+titre: Les Valois disparaissent à Poitiers
+resume: À Poitiers, la mort de Jean II puis l'élimination de ses fils ouvrent une succession française sans Valois, avant que ne se forme l'État bourguignon.
+date_divergence: '1356-09-19'
+entites:
+  personnages:
+    - "Édouard de Woodstock"
+    - "Jean II le Bon"
+    - "Charles de Navarre"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: 'Le 19 septembre 1356, Jean II meurt à Poitiers avec son plus jeune fils Philippe, au lieu d''être capturé. Le dauphin Charles échappe à la bataille, mais le désastre détruit son autorité : Paris se soulève, Étienne Marcel appelle Charles de Navarre, et le dauphin est assassiné pendant les affrontements. Ses deux frères cadets, Louis et Jean, deviennent les derniers recours de la maison de Valois ; l''un meurt otage des Anglais, l''autre tombe dans une embuscade navarraise. En quelques années, la branche royale s''éteint.
+
+
+  La France ne passe pas mécaniquement sous la couronne anglaise. Édouard III possède une prétention dynastique, mais Charles de Navarre contrôle Paris et invoque aussi le sang capétien. Les grands seigneurs, les villes et les provinces négocient chacun leur fidélité : certains veulent un roi navarrais, d''autres un roi anglais lointain, d''autres encore une régence des pairs. La guerre de Cent Ans devient une guerre de succession française.
+
+
+  Cette crise survient avant que Jean II ait donné la Bourgogne à Philippe le Hardi. Il n''y a donc ni branche Valois-Bourgogne, ni mariage flamand pour fabriquer, au siècle suivant, un État bourguignon capable d''arbitrer entre Paris et Londres. La Bourgogne demeure un enjeu de succession parmi d''autres, tandis que les Pays-Bas cherchent leurs propres protecteurs. La question centrale n''est plus celle d''une France reconquise par les Valois, mais celle de savoir quel héritier, anglais, navarrais ou français, peut refaire un royaume sans sa dynastie.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []
