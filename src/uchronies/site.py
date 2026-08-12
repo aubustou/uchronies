@@ -1340,7 +1340,7 @@ def dossier_relatif(uchronie: Uchronie) -> str:
 
 
 def entete_prompt(uchronie: Uchronie) -> str:
-    """Identité de la fiche, commune aux deux prompts de production."""
+    """Identité de la fiche, commune aux prompts de production."""
     lignes = [
         f"Fiche : n° {uchronie.identifiant} — {uchronie.titre}",
         f"Classe : {uchronie.classe}",
@@ -1433,6 +1433,40 @@ Prémisse de départ
 Termine par un compte rendu concis : champs renseignés ou corrigés, date et précision retenues, lieux et coordonnées, motifs et relations ajoutés, statut éditorial conservé ou modifié, et incertitudes éventuelles."""
 
 
+def prompt_revision(uchronie: Uchronie, premisse: str) -> str:
+    """Prompt de remise à niveau d'un scénario existant jusqu'à publication."""
+    diagnostic = ""
+    if uchronie.revision_problemes or uchronie.revision_priorites:
+        remarques = uchronie.revision_problemes + uchronie.revision_priorites
+        diagnostic = (
+            "\nDiagnostic déjà signalé dans la fiche\n" + "\n".join(f"- {remarque}" for remarque in remarques) + "\n"
+        )
+    return f"""Tu travailles dans le dépôt des Uchronies. Remets à niveau ce scénario déjà rédigé pour qu'il soit publiable : réécris ce qui doit l'être, corrige ce qui est faux ou faible, mets tous les fichiers de son dossier en cohérence et ne considère la tâche terminée qu'après les vérifications. Écris en français. La prémisse est le contrat éditorial : ne la remplace pas par une autre idée ; si le texte s'en est écarté, ramène-le à elle par une chaîne causale convaincante.
+
+{entete_prompt(uchronie)}
+
+Prémisse de départ
+{premisse}
+
+État éditorial actuel
+- `publication.format` : `{uchronie.format_editorial}`
+- `publication.statut` : `{uchronie.statut}`
+- `publication.niveau_editorial` : `{uchronie.niveau}`
+{diagnostic}
+Méthode de reprise
+1. Lis d'abord `README.md`, `schemas/fiche.schema.json`, `motifs.yaml`, le `fiche.yaml`, tous les textes du scénario — `scenario.md`, les noms historiques pris en charge et les variantes `scenario-<n>.md` — ainsi que `sources.md` s'il existe. Lis aussi quelques scénarios publiés comparables de la même période ou de la même échelle : ils servent de niveau d'exigence, pas de texte à imiter ou à recopier.
+2. Établis un diagnostic de travail avant de réécrire : promesse de la prémisse, point de divergence réel et daté, maillons causaux manquants, passages génériques, anachronismes, effets sans coût, personnages ou institutions sans rôle, fins qui n'arrêtent pas réellement le monde décrit. Traite en priorité le diagnostic déjà présent dans la fiche, sans t'y limiter.
+3. Vérifie les faits qui conditionnent la branche alternative. Ne forge ni citation, ni chiffre, ni loi, ni source. Lorsqu'une donnée reste incertaine, reformule prudemment ou signale l'incertitude dans `sources.md` plutôt que d'inventer une précision.
+4. Réécris `scenario.md` en profondeur là où c'est nécessaire. Le résultat doit être un véritable scénario de 600 à 900 lignes, pas une succession de conséquences affirmées. Il commence exactement par `# {uchronie.titre}`, puis comprend un préambule en `##`, `# I. Le point de divergence — …` avec le socle réel et la divergence précise, des chapitres chronologiques de `# II.` à environ `# XII.`, `# État final — <date précise>`, puis `# Conclusion — Ce que la France a gagné, perdu et déformé`.
+5. Fais porter chaque bascule par des acteurs, des institutions, des contraintes matérielles et des choix datés. Distingue le réel de la branche alternative ; montre résistances, inerties, intérêts opposés, coûts et effets imprévus. Ne fais ni de la France le centre automatique du monde, ni d'une victoire une solution sans contrepartie. L'état final doit être situé à un jour donné et décrire concrètement institutions, société, économie, armée, place internationale et tensions ouvertes.
+6. Respecte le Markdown pris en charge : titres `#`, `##`, `###`, paragraphes, listes, citations, séparateurs, emphase, liens HTTP(S) et blocs de code. Pas de tableaux, pas de `####`, pas de HTML. Les chapitres du sommaire sont les titres `#` : ne les remplace pas par des `##`.
+7. Mets à jour `fiche.yaml` à partir du scénario corrigé, sans inventer de métadonnées. Vérifie le schéma v2, le résumé, la prémisse complète, la date et sa précision, les lieux et coordonnées, les personnages, le classement, les relations, l'éditorial et les collections. Conserve `numero`, `slug` et le niveau éditorial ; ne promeus jamais en `bibliotheque` ou en `canon` sans décision éditoriale explicite. Mets `publication.format` à `scenario`, `publication.statut` à `publie` et `publication.date_revision` à la date réelle de la reprise ; si la remise à niveau est complète, retire le bloc `revision` devenu caduc.
+8. Complète ou corrige `sources.md` quand le scénario s'appuie sur des faits vérifiables. Assure-toi qu'une `jaquette.png` portrait, originale, sans texte ni logo, existe et correspond au scénario ; crée-la si elle manque. Ne touche jamais manuellement à `public/` ni à `site_uchronies/`.
+9. Lance, dans cet ordre, `uchronies-verifier`, `ruff check .`, `ruff format --check .`, `python -m pytest`, puis `uchronies-generer --sortie public`. Inspecte la page générée de cette fiche pour contrôler le sommaire, les accents et les liens. Corrige tout échec avant de terminer.
+
+Termine par un compte rendu concis : diagnostic initial, réparations narratives et factuelles, longueur et plan final, état final retenu, fichiers et métadonnées modifiés, contrôles exécutés, et incertitudes qui subsistent."""
+
+
 def outil_prompt_html(identifiant: str, resume: str, note: str, prompt: str) -> str:
     """Rend un prompt de production repliable, avec son bouton de copie."""
     return f"""<details class="prompt-outil" id="prompt-{identifiant}"><summary>{html.escape(resume)}</summary>
@@ -1488,12 +1522,23 @@ def page_fiche(
         "Produire la fiche, la jaquette, les lieux et les relations autour du scénario écrit.",
         prompt_fiche(uchronie, premisse),
     )
+    outil_revision = (
+        outil_prompt_html(
+            "revision",
+            "Générer le prompt de remise à niveau éditoriale",
+            "Réécrire un scénario existant, compléter son habillage et le rendre publiable.",
+            prompt_revision(uchronie, premisse),
+        )
+        if uchronie.developpe
+        else ""
+    )
     coulisses = f"""<details class="coulisses"><summary>Coulisses de production — source de l’idée, prompts de génération, pipeline</summary>
 <div class="coulisses-corps">
 <p><span class="fait-cle">Source de l’idée</span> · {html.escape(uchronie.source_idee)}</p>
 <p><span class="fait-cle">Pipeline</span> · fiche validée par <code>uchronies-verifier</code>, site généré par <code>uchronies-generer</code>.</p>
 {outil_scenario}
 {outil_fiche}
+{outil_revision}
 </div></details>"""
     etat = "Scénario disponible" if uchronie.developpe else "Prémisse publiée"
     return f"""<article class="fiche" data-slug-editorial="{html.escape(uchronie.slug_editorial, quote=True)}">
@@ -1603,8 +1648,8 @@ def page_atelier(rendu: Rendu, uchronies: list[Uchronie], classes: list[str]) ->
         groupe_filtre("periode", "Période", "Toutes", PERIODES, {item.periode_filtre for item in chantiers}),
     ]
     prompt = """<div class="panneau panneau-accent">
-<p class="etiquette">Prompts de production</p>
-<p class="note">Les deux prompts sont générés fiche par fiche, avec son titre, sa classe, son dossier, sa date de divergence et sa prémisse déjà en place : le premier rédige son <code>scenario.md</code> en suivant le plan du corpus, le second produit la fiche, la jaquette, les lieux et les relations autour du texte écrit. Ouvrez une fiche en chantier, dépliez son bloc « Coulisses de production » au bas de la page, puis copiez le prompt correspondant à l’étape.</p>
+<p class="etiquette">Prompts de production et de reprise</p>
+<p class="note">Les deux prompts de production sont générés fiche par fiche, avec son titre, sa classe, son dossier, sa date de divergence et sa prémisse déjà en place : le premier rédige son <code>scenario.md</code>, le second produit la fiche et son habillage. Une fiche ayant déjà un scénario propose en plus un prompt de remise à niveau qui réécrit le texte, complète son dossier et le rend publiable. Ouvrez une fiche en chantier, dépliez son bloc « Coulisses de production » au bas de la page, puis copiez le prompt correspondant à l’étape.</p>
 <a class="action-secondaire" href="#chantiers">Choisir une fiche en chantier</a>
 </div>"""
     return f"""<section class="hero">

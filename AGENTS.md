@@ -18,8 +18,9 @@ editorial home page (`index.html`), one page per scenario
 a single output: the production tools ship with the site. Each fiche's
 collapsed "Coulisses" panel carries the two production prompts, generated for
 that fiche — one to write its `scenario.md`, one to build the fiche and
-everything around it — and the Atelier is the filterable index that leads to
-them, reusing the catalogue's search, facet chips and live counter. Its default output, `site_uchronies/`, and the CI output,
+everything around it — plus, for a developed scenario, a revision prompt to
+bring its text and dossier to publication quality. The Atelier is the filterable
+index that leads to them, reusing the catalogue's search, facet chips and live counter. Its default output, `site_uchronies/`, and the CI output,
 `public/`, are generated files; do not edit them by hand. `uchronies-renumeroter` renames scenario directories
 and rewrites their metadata after a numbering change. The original working
 material is in `uchronies_classees_discussion.md`.

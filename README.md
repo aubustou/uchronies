@@ -86,7 +86,7 @@ Les scénarios développés suivent tous le même plan :
 Les chapitres doivent être des `#` : seuls les `#` situés après le titre
 initial, et les `##` qui les précèdent, alimentent le sommaire de la page.
 
-## Les deux prompts de production
+## Les prompts de production et de reprise
 
 Les prompts ne sont pas recopiés ici : le générateur les produit fiche par
 fiche, déjà renseignés avec son numéro, son titre, sa classe, son dossier, sa
@@ -105,11 +105,18 @@ correspondant à l'étape en cours :
    `lieux_divergence` avec leurs coordonnées, les `entites`, la couche
    `editorial`, les `relations`, la jaquette `jaquette.png` et, s'il y a lieu,
    `sources.md`. Sa première phrase rappelle qu'il vient après le premier.
+3. **Prompt de remise à niveau éditoriale.** Il n'apparaît que pour une fiche
+   qui possède déjà un scénario. Il diagnostique puis réécrit `scenario.md`,
+   vérifie sa plausibilité et ses sources, met sa fiche et son habillage en
+   cohérence, exécute les contrôles du dépôt, puis passe le scénario à
+   `publication.statut: publie` sans le promouvoir automatiquement vers un
+   niveau éditorial supérieur.
 
-Les deux prompts sont prévus pour un assistant ayant accès à ce dépôt : ils
+Les prompts sont prévus pour un assistant ayant accès à ce dépôt : ils
 complètent les fichiers du scénario et ne touchent jamais aux fichiers
 générés. Leur texte est défini dans `src/uchronies/site.py`
-(`prompt_scenario` et `prompt_fiche`) : c'est la seule source de vérité.
+(`prompt_scenario`, `prompt_fiche` et `prompt_revision`) : c'est la seule
+source de vérité.
 
 ## Ajouter des sources
 

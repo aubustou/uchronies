@@ -292,18 +292,20 @@ membres:
         # Un seul script : atelier.js a été fondu dans app.js avec la fin des deux modes.
         self.assertEqual(assets, ["app.js"])
 
-    def test_la_fiche_porte_les_deux_prompts_de_production(self) -> None:
-        """Chaque fiche génère son prompt de rédaction et son prompt d'habillage, sans se marcher dessus."""
+    def test_la_fiche_porte_les_prompts_de_production_et_de_reprise(self) -> None:
+        """Une fiche développée ajoute un prompt de reprise aux deux outils de production."""
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
             premisse = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
             developpee = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
 
-        for page in (premisse, developpee):
-            self.assertEqual(page.count('class="prompt-outil"'), 2)
-            self.assertEqual(page.count('class="prompt-texte"'), 2)
-            self.assertEqual(page.count("copier-prompt"), 2)
+        self.assertEqual(premisse.count('class="prompt-outil"'), 2)
+        self.assertEqual(premisse.count('class="prompt-texte"'), 2)
+        self.assertEqual(premisse.count("copier-prompt"), 2)
+        self.assertEqual(developpee.count('class="prompt-outil"'), 3)
+        self.assertEqual(developpee.count('class="prompt-texte"'), 3)
+        self.assertEqual(developpee.count("copier-prompt"), 3)
         # Le prompt de rédaction énonce le plan canonique et la règle de statut.
         self.assertIn("Conclusion — Ce que la France a gagné, perdu et déformé", premisse)
         self.assertIn("État final", premisse)
@@ -315,6 +317,10 @@ membres:
         # Le prompt d'habillage s'ouvre différemment selon que le scénario existe.
         self.assertIn("Ce prompt suppose que le `scenario.md` de cette fiche existe", premisse)
         self.assertIn("Le scénario de cette fiche est écrit", developpee)
+        self.assertNotIn("remise à niveau éditoriale", premisse)
+        self.assertIn("Générer le prompt de remise à niveau éditoriale", developpee)
+        self.assertIn("Ne forge ni citation, ni chiffre, ni loi, ni source", developpee)
+        self.assertIn("`publication.statut` à `publie`", developpee)
 
     def test_l_atelier_reprend_la_barre_de_filtres_du_catalogue(self) -> None:
         """L'atelier est un index filtrable, avec les mêmes contrôles que le catalogue."""
