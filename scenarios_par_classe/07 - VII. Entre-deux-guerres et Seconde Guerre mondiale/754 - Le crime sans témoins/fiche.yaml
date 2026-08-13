@@ -1,0 +1,31 @@
+schema_version: 2
+numero: '754'
+slug: le-crime-sans-temoins
+titre: Le crime sans témoins
+resume: La Shoah est commise, mais une paix de compromis en 1945 permet au Reich d'en détruire les preuves et prive le monde de la libération des camps.
+date_divergence: '1943'
+entites:
+  personnages:
+    - "Adolf Hitler"
+    - "Joseph Staline"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À l'été 1943, Staline meurt et ses héritiers paralysent l'effort soviétique.
+  L'Allemagne, épuisée mais toujours maîtresse d'une partie de l'Est, conclut une paix
+  en 1945 avec les Alliés occidentaux. Le génocide a eu lieu, mais aucun libérateur
+  n'atteint Auschwitz : les survivants doivent lutter pendant des décennies pour faire
+  reconnaître un crime que les nazis ont pu maquiller et nier.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
