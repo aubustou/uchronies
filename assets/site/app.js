@@ -13,6 +13,7 @@ boutonTheme?.addEventListener('click',()=>{
 });
 
 const input=document.querySelector('#recherche');
+const personnage=document.querySelector('#personnage');
 const filtreDisponibles=document.querySelector('#filtre-disponibles');
 const friseDebut=document.querySelector('#frise-debut');
 const friseFin=document.querySelector('#frise-fin');
@@ -43,11 +44,13 @@ function facettesRetenues(element) {
 }
 function correspondAuxFiltres(element,texte) {
   const q=normaliseRecherche(input?.value);
+  const personnageRetenu=normaliseRecherche(personnage?.value);
   const [debut,fin]=bornesFrise();
   const annee=Number(element.dataset.anneeDivergence);
   const dansPeriode=!friseDebut || (annee>=debut && annee<=fin);
   const disponible=!filtreDisponibles?.checked || element.dataset.disponible==='true';
-  return normaliseRecherche(texte).includes(q) && dansPeriode && disponible && facettesRetenues(element);
+  const comprendPersonnage=!personnageRetenu||normaliseRecherche(element.dataset.personnages).includes(personnageRetenu);
+  return normaliseRecherche(texte).includes(q) && comprendPersonnage && dansPeriode && disponible && facettesRetenues(element);
 }
 function appliqueFiltres() {
   if(friseSortie) {
@@ -74,6 +77,8 @@ function appliqueFiltresCarte() {
   });
 }
 if(input) ['input','search','keyup'].forEach(evenement=>input.addEventListener(evenement,appliqueFiltres));
+personnage?.addEventListener('input',appliqueFiltres);
+personnage?.addEventListener('search',appliqueFiltres);
 filtreDisponibles?.addEventListener('change',appliqueFiltres);
 [friseDebut,friseFin].forEach(controle=>controle?.addEventListener('input',appliqueFiltres));
 document.querySelectorAll('.repere-frise').forEach(repere=>repere.addEventListener('click',()=>{

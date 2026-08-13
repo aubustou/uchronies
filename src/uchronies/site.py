@@ -874,12 +874,14 @@ def mappemonde_vers_html(uchronies: list[Uchronie], carte_monde_source: Path) ->
             longitude = (lieu.longitude + 180) / 360 * 100
             latitude = (90 - lieu.latitude) / 180 * 100
             recherche = html.escape(f"{uchronie.titre} {uchronie.resume} {lieu.nom}", quote=True)
+            personnages = html.escape(" | ".join(uchronie.personnages), quote=True)
             etiquette = html.escape(f"{uchronie.titre} — {lieu.nom}", quote=True)
             reperes.append(
                 f'<a class="repere-carte" href="scenarios/{uchronie.slug}.html" '
                 f'data-annee-divergence="{uchronie.annee_divergence}" '
                 f'data-disponible="{str(uchronie.developpe).lower()}" '
                 f'data-niveau="{uchronie.niveau}" data-periode="{uchronie.periode_filtre}" '
+                f'data-personnages="{personnages}" '
                 f'data-recherche="{recherche}" aria-label="{etiquette}" '
                 f'style="left:{longitude:.4f}%;top:{latitude:.4f}%;--decalage-x:{decalage_x}px;--decalage-y:{decalage_y}px"></a>'
             )
@@ -1151,6 +1153,7 @@ class Rendu:
 
     def attributs_filtre(self, uchronie: Uchronie) -> str:
         jaquette = self.source_jaquette(uchronie)
+        personnages = html.escape(" | ".join(uchronie.personnages), quote=True)
         return (
             f' data-slug-editorial="{html.escape(uchronie.slug_editorial, quote=True)}"'
             f' data-numero="{html.escape(uchronie.identifiant, quote=True)}"'
@@ -1158,6 +1161,7 @@ class Rendu:
             f' data-annee-divergence="{uchronie.annee_divergence}"'
             f' data-niveau="{uchronie.niveau}" data-periode="{uchronie.periode_filtre}"'
             f' data-statut="{uchronie.statut}"'
+            f' data-personnages="{personnages}"'
             + (f' data-jaquette="{html.escape(jaquette, quote=True)}"' if jaquette else "")
         )
 
@@ -1326,11 +1330,28 @@ def chips_html(groupe: GroupeFiltre) -> str:
     )
 
 
+def personnages_filtres(uchronies: Sequence[Uchronie]) -> list[str]:
+    """Retourne les personnages disponibles, dans un ordre de recherche naturel."""
+    personnages = {personnage for uchronie in uchronies for personnage in uchronie.personnages}
+    return sorted(personnages, key=lambda personnage: unicodedata.normalize("NFD", personnage).casefold())
+
+
+def filtre_personnage_html(personnages: Sequence[str]) -> str:
+    """Rend une saisie avec suggestions, plutôt qu'une longue liste de puces libres."""
+    if not personnages:
+        return ""
+    options = "".join(f'<option value="{html.escape(personnage, quote=True)}"></option>' for personnage in personnages)
+    return f"""<label class="filtre-personnage" for="personnage"><span>Personnage</span>
+<input id="personnage" type="search" list="personnages" autocomplete="off" placeholder="Ex. de Gaulle">
+</label><datalist id="personnages">{options}</datalist>"""
+
+
 def barre_filtres_html(
     groupes: list[GroupeFiltre],
     placeholder: str,
     libelle_compteur: str,
     avec_disponibles: bool = True,
+    personnages: Sequence[str] = (),
 ) -> str:
     """Rend la barre partagée par le catalogue et l'atelier : recherche, facettes et compteur vivant.
 
@@ -1341,9 +1362,11 @@ def barre_filtres_html(
     etiquette = (
         '<label for="filtre-disponibles" class="filtre">Scénarios disponibles</label>' if avec_disponibles else ""
     )
+    filtre_personnage = filtre_personnage_html(personnages)
     return (
         f'{bascule}<div class="outils"><input id="recherche" type="search" '
-        f'aria-label="Rechercher un scénario" placeholder="{html.escape(placeholder, quote=True)}">{etiquette}</div>'
+        f'aria-label="Rechercher un scénario" placeholder="{html.escape(placeholder, quote=True)}">'
+        f"{filtre_personnage}{etiquette}</div>"
         f'<div class="chips">{"".join(chips_html(groupe) for groupe in groupes)}'
         f'<output class="chips-sortie" data-libelle="{html.escape(libelle_compteur, quote=True)}"></output></div>'
     )
@@ -1386,8 +1409,8 @@ def section_catalogue(rendu: Rendu, uchronies: list[Uchronie], classes: list[str
         groupe_filtre("periode", "Période", "Toutes", PERIODES, {item.periode_filtre for item in uchronies}),
     ]
     return f"""<section class="section" id="catalogue">
-<div class="section-tete"><h2>Catalogue intégral</h2><p>Les {len(uchronies)} fiches du corpus, filtrables par niveau éditorial et par période.</p></div>
-{barre_filtres_html(groupes, "Rechercher : Minitel, Commune, nucléaire…", "scénario(s)")}
+<div class="section-tete"><h2>Catalogue intégral</h2><p>Les {len(uchronies)} fiches du corpus, filtrables par niveau éditorial, période et personnage.</p></div>
+{barre_filtres_html(groupes, "Rechercher : Minitel, Commune, nucléaire…", "scénario(s)", personnages=personnages_filtres(uchronies))}
 {sections_par_classe_html(rendu, uchronies, classes)}</section>"""
 
 
@@ -1859,8 +1882,8 @@ def page_atelier(rendu: Rendu, uchronies: list[Uchronie], classes: list[str]) ->
 <div class="chiffres"><span><strong>{len(atelier)}</strong>fiches d’atelier</span><span><strong>{len(a_developper)}</strong>à développer</span><span><strong>{len(a_reprendre)}</strong>à reprendre en priorité</span></div>
 </section>
 {reprise}
-<section class="section" id="chantiers"><div class="section-tete"><h2>Fiches en chantier</h2><p>Les prémisses de l’atelier et les fiches à reprendre, filtrables par statut et par période.</p><span class="compteur">{len(chantiers)} fiches</span></div>
-{barre_filtres_html(groupes, "Rechercher : Minitel, Commune, nucléaire…", "fiche(s)", avec_disponibles=False)}
+<section class="section" id="chantiers"><div class="section-tete"><h2>Fiches en chantier</h2><p>Les prémisses de l’atelier et les fiches à reprendre, filtrables par statut, période et personnage.</p><span class="compteur">{len(chantiers)} fiches</span></div>
+{barre_filtres_html(groupes, "Rechercher : Minitel, Commune, nucléaire…", "fiche(s)", avec_disponibles=False, personnages=personnages_filtres(chantiers))}
 {sections_par_classe_html(rendu, chantiers, classes_presentes, avec_message_vide=False)}</section>
 <section class="section"><div class="section-tete"><h2>Fabrique du site</h2><p>Comment une fiche passe de l’idée au site publié.</p></div>
 <div class="grille-outils">

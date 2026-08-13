@@ -670,6 +670,21 @@ class TestFiltrageFrise(unittest.TestCase):
         self.assertIn(">Personnages</span>", fiche)
         self.assertIn("Vercingétorix · Jules César", fiche)
 
+    def test_le_catalogue_peut_etre_filtre_par_personnage(self) -> None:
+        """Les personnages de fiche alimentent une saisie avec suggestions et le filtre client."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            script = (sortie / "assets" / "app.js").read_text(encoding="utf-8")
+
+        self.assertIn('for="personnage"', accueil)
+        self.assertIn('id="personnage" type="search" list="personnages"', accueil)
+        self.assertIn('<option value="Vercingétorix"></option>', accueil)
+        self.assertIn('data-personnages="Vercingétorix | Jules César"', accueil)
+        self.assertIn("const personnage=document.querySelector('#personnage');", script)
+        self.assertIn("const comprendPersonnage=", script)
+
     def test_la_mappemonde_precede_la_frise_et_suit_ses_filtres(self) -> None:
         """Les repères géographiques sont rendus et filtrés par la période."""
         with tempfile.TemporaryDirectory() as dossier_temporaire:
