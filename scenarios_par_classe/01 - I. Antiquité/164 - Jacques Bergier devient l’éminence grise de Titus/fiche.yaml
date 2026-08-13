@@ -1,0 +1,28 @@
+schema_version: 2
+numero: '164'
+slug: jacques-bergier-devient-leminence-grise-de-titus
+titre: Jacques Bergier devient l’éminence grise de Titus
+resume: Un érudit juif alexandrin persuade Titus que les docteurs de la Loi peuvent administrer une Judée privée de son Temple.
+date_divergence: '0070'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: >-
+  En 70, Jacques Bergier est un Juif alexandrin, né et formé dans le Ier siècle,
+  qui arrive auprès de Titus tandis que Jérusalem va tomber. Sa mémoire
+  prodigieuse, sa physionomie singulière et son goût pour Héron, les automates,
+  l’astronomie, la médecine et les sectes religieuses ne lui donnent aucune
+  connaissance de l’avenir : ils lui donnent seulement l’idée d’interroger
+  toutes les formes du judaïsme pour comprendre comment elles survivent. Avec
+  Josèphe et Bérénice, il persuade Rome que les docteurs de la Loi sont des
+  intermédiaires plus solides que les ruines du Temple. La
+  politique impériale accélère ainsi, sans le vouloir, la révolution rabbinique
+  qu’elle croyait pouvoir administrer.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: I, periode: Antiquité}
+entites:
+  personnages:
+    - "Jacques Bergier"
+    - "Titus"
+    - "Flavius Josèphe"
+    - "Bérénice"
+relations: {variantes: [], scenarios_apparentes: []}
