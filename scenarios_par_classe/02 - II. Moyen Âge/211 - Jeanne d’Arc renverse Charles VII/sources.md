@@ -1,0 +1,8 @@
+- Philippe Contamine, Olivier Bouzy et Xavier Hélary, *[Jeanne d’Arc : histoire et dictionnaire](https://catalogue.bnf.fr/ark:/12148/cb42577474d)*, Robert Laffont, 2011.
+- Bibliothèque nationale de France, *[Jean de Luxembourg, Grand Armorial équestre de la Toison d’Or](https://expositions.bnf.fr/livres/armorial/grand/ars_4790_146.htm)* : notice sur la capture de Jeanne au siège de Compiègne et sa remise aux Anglais.
+- The International Joan of Arc Society, *[Chronology](https://www.jeanne-darc.info/biography/chronology/)* : chronologie de la campagne de 1430 et date de la capture.
+- The International Joan of Arc Society, *[Siege of Compiègne](https://www.jeanne-darc.info/location/siege-of-compiegne/)* : contexte militaire et débats sur la capture.
+- Charles Schleicher, *[Pièces des environs de Compiègne](https://www.persee.fr/doc/bspf_0249-7638_1921_num_18_4_13263)*, *Bulletin de la Société préhistorique française*, 1921 : localisation traditionnelle de la capture vers Margny.
+- Auguste Vallet de Viriville, *[Jeanne d’Arc a-t-elle été prise par la fortune de guerre ou par trahison ?](https://www.persee.fr/doc/crai_0065-0536_1861_num_5_1_66447)*, *Comptes rendus des séances de l’Académie des Inscriptions et Belles-Lettres*, 1861 : état ancien du débat sur Guillaume de Flavy et la fermeture des portes.
+
+> La date du 23 mai 1430 est la date aujourd’hui la plus couramment retenue pour la capture ; les sources anciennes et l’historiographie ne permettent pas de fixer avec certitude son emplacement au mètre près. Les coordonnées de la fiche désignent donc la commune de Margny-lès-Compiègne, représentative du secteur de l’affrontement.
