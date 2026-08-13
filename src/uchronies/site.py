@@ -10,6 +10,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import unicodedata
 from collections.abc import Sequence
 from dataclasses import dataclass, field
@@ -571,11 +572,103 @@ def charge_uchronie(fiche_path: Path, jaquettes_defaut_dir: Path) -> Uchronie:
 
 def charge_uchronies(source: Path = SOURCE_DIR) -> list[Uchronie]:
     """Charge les uchronies depuis un corpus dont la racine est configurable."""
+    source = source.resolve()
     if not source.is_dir():
         raise FileNotFoundError(f"Dossier introuvable : {source}")
     verifie_dossiers_sans_fiche(source)
     jaquettes_defaut_dir = source.parent / "assets" / "jaquettes-defaut"
-    return [charge_uchronie(fiche_path, jaquettes_defaut_dir) for fiche_path in sorted(source.glob("*/*/fiche.yaml"))]
+    dates_git = dates_publication_git(source)
+    uchronies = [
+        charge_uchronie(fiche_path, jaquettes_defaut_dir) for fiche_path in sorted(source.glob("*/*/fiche.yaml"))
+    ]
+    for uchronie in uchronies:
+        # Une entrée absente est un dossier non encore suivi par Git : la date déclarée
+        # reste alors utile lors de la préparation locale d'une publication.
+        date_git = dates_git.get(uchronie.dossier)
+        if date_git:
+            uchronie.date_publication = date_git
+    return uchronies
+
+
+def dossier_uchronie_depuis_chemin_git(chemin: str, racine_git: Path, source: Path) -> Path | None:
+    """Retrouve le dossier d'une fiche depuis un chemin relatif au dépôt Git."""
+    try:
+        relatif = (racine_git / chemin).resolve().relative_to(source)
+    except ValueError:
+        return None
+    if len(relatif.parts) < 3:
+        return None
+    return source / relatif.parts[0] / relatif.parts[1]
+
+
+def dates_publication_git(source: Path) -> dict[Path, str]:
+    """Associe chaque dossier suivi à la date de sa dernière modification Git.
+
+    La section « Dernières publications » suit ainsi les ajouts et reprises sans
+    exiger de mettre à jour des métadonnées manuellement. Les dossiers absents
+    d'un historique superficiel sont conservés avec une date vide afin de ne
+    pas les confondre avec les fichiers locaux encore non suivis.
+    """
+    try:
+        racine = subprocess.run(
+            ["git", "-C", str(source), "rev-parse", "--show-toplevel"],
+            capture_output=True,
+            check=False,
+            text=True,
+        )
+    except OSError:
+        return {}
+    if racine.returncode:
+        return {}
+    racine_git = Path(racine.stdout.strip()).resolve()
+    try:
+        chemin_source = source.relative_to(racine_git).as_posix()
+    except ValueError:
+        return {}
+    arguments_git = ["git", "-C", str(racine_git)]
+    try:
+        fichiers_suivis = subprocess.run(
+            [*arguments_git, "ls-files", "-z", "--", chemin_source], capture_output=True, check=False
+        )
+        historique = subprocess.run(
+            [
+                *arguments_git,
+                "log",
+                "-z",
+                "--format=%x00%H%x00%cI",
+                "--name-only",
+                "--",
+                chemin_source,
+            ],
+            capture_output=True,
+            check=False,
+        )
+    except OSError:
+        return {}
+    if fichiers_suivis.returncode or historique.returncode:
+        return {}
+
+    dates = {
+        dossier: ""
+        for entree in fichiers_suivis.stdout.decode("utf-8").split("\0")
+        if entree
+        if (dossier := dossier_uchronie_depuis_chemin_git(entree, racine_git, source)) is not None
+    }
+    elements = historique.stdout.decode("utf-8").split("\0")
+    index = 0
+    while index + 2 < len(elements):
+        if elements[index]:
+            index += 1
+            continue
+        date = elements[index + 2]
+        index += 3
+        while index < len(elements) and elements[index]:
+            chemin = elements[index].lstrip("\n")
+            dossier = dossier_uchronie_depuis_chemin_git(chemin, racine_git, source)
+            if dossier in dates and not dates[dossier]:
+                dates[dossier] = date
+            index += 1
+    return dates
 
 
 def prochaine_jaquette(dossier: Path, classe_id: int, jaquettes_defaut_dir: Path) -> Path | None:

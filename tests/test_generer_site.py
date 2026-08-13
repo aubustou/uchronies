@@ -9,6 +9,8 @@ import tempfile
 import unittest
 from importlib import resources
 from pathlib import Path
+from subprocess import CompletedProcess
+from unittest.mock import patch
 
 from PIL import Image
 
@@ -18,6 +20,7 @@ from uchronies.renumerer import renomme_classe
 from uchronies.site import (
     charge_schema,
     charge_uchronies,
+    dates_publication_git,
     fond_mappemonde_vers_svg,
     genere,
     libelle_date_divergence,
@@ -385,6 +388,55 @@ membres:
         self.assertIn('data-niveau="canon"', accueil)
         self.assertIn('data-filtre="periode"', accueil)
         self.assertIn('id="tirage-aleatoire"', accueil)
+
+    def test_les_dernieres_publications_suivent_les_modifications_git(self) -> None:
+        """Une publication récente remonte sans modifier sa fiche à la main."""
+        classe = self.source / "01 - Antiquité"
+        ancienne = classe / "101 - Scénario développé"
+        recente = classe / "103 - Prémisse à développer"
+        fiche_recente = recente / "fiche.yaml"
+        fiche_recente.write_text(
+            fiche_recente.read_text(encoding="utf-8").replace(
+                '"format": "premisse", "statut": "a_developper"', '"format": "scenario", "statut": "publie"'
+            ),
+            encoding="utf-8",
+        )
+        (recente / "scenario.md").write_text("# Prémisse encore en chantier.\n\nTexte de test.\n", encoding="utf-8")
+        with patch(
+            "uchronies.site.dates_publication_git",
+            return_value={
+                ancienne: "2026-08-10T10:00:00+00:00",
+                recente: "2026-08-13T10:00:00+00:00",
+            },
+        ):
+            with tempfile.TemporaryDirectory() as dossier_temporaire:
+                sortie = Path(dossier_temporaire)
+                self.genere(sortie)
+                accueil = (sortie / "index.html").read_text(encoding="utf-8")
+
+        publications = re.search(r'<section class="section" id="publications">.*?</section>', accueil, re.DOTALL)
+        self.assertIsNotNone(publications)
+        self.assertLess(
+            publications.group().index("Prémisse à développer"),
+            publications.group().index("Scénario développé"),
+        )
+
+    def test_les_dates_git_sont_lues_sans_depende_des_dates_de_fiche(self) -> None:
+        """Le journal Git fournit la date de publication d'un dossier suivi."""
+        fiche = self.source / "01 - Antiquité" / "101 - Scénario développé" / "fiche.yaml"
+        chemin_git = fiche.relative_to(self.racine).as_posix().encode("utf-8")
+        historique = b"\0" + (b"f" * 40) + b"\0" + b"2026-08-13T10:00:00+00:00\0\n" + chemin_git + b"\0"
+        with patch(
+            "uchronies.site.subprocess.run",
+            side_effect=[
+                CompletedProcess([], 0, stdout=f"{self.racine}\n"),
+                CompletedProcess([], 0, stdout=chemin_git + b"\0"),
+                CompletedProcess([], 0, stdout=historique),
+            ],
+        ):
+            dates = dates_publication_git(self.source)
+
+        self.assertEqual(dates[fiche.parent], "2026-08-13T10:00:00+00:00")
 
     def test_la_fiche_expose_sa_couche_editoriale_et_son_sommaire(self) -> None:
         """Une fiche canonique présente sa question centrale, ses motifs et ses chapitres."""
