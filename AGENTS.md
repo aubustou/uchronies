@@ -12,9 +12,10 @@ directory may contain `sources.md` for its bibliography.
 
 `uchronies-generer` reads that content and produces the static site: an
 editorial home page (`index.html`), one page per scenario
-(`scenarios/<classe>-<numero>.html`), one per collection
-(`collections/<id>.html`), one per structural motif
-(`parcours/<motif>.html`), and `atelier.html`, linked from every page. There is
+(`scenarios/<classe>-<numero>.html`), one per structural motif
+(`parcours/<motif>.html`), and `atelier.html`, linked from every page. Les
+anciennes URL de collections peuvent être conservées comme redirections vers un
+motif. There is
 a single output: the production tools ship with the site. Each fiche's
 collapsed "Coulisses" panel carries the two production prompts, generated for
 that fiche — one to write its `scenario.md`, one to build the fiche and
@@ -66,7 +67,7 @@ precision_date: annee
 source_idee: {type: originale, auteur: moi}
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: XVI}
-relations: {variantes: [], scenarios_apparentes: [], collections: []}
+relations: {variantes: [], scenarios_apparentes: []}
 ```
 
 `date_divergence` accepts a year or an ISO date (`1789`, `1914-07-31`,
@@ -101,9 +102,9 @@ tag axis — unlike the closed vocabularies (`plausibilite`, `echelle`,
 `dominantes`, `tonalites`), they are declared in `motifs.yaml` with their
 displayed title and the question that opens their `parcours/` page. A motif
 used by a fiche but missing from that file fails both the verifier and the
-build. A fiche's related scenarios are derived from the collections and motifs
-it already shares, so nothing has to be copied into both fiches;
-`relations.scenarios_apparentes` stays available for a link no list expresses,
+build. A fiche's related scenarios are derived from the motifs it already
+shares, so nothing has to be copied into both fiches;
+`relations.scenarios_apparentes` stays available for a link no motif expresses,
 and is then reciprocal. A weak fiche keeps its place with
 `statut: a_revoir` plus a `revision` block whose `categorie` (`format` or
 `developpement`) selects its Atelier diagnostic column.
@@ -111,9 +112,8 @@ and is then reciprocal. A weak fiche keeps its place with
 The reference contract is [schemas/fiche.schema.json](schemas/fiche.schema.json);
 [README.md](README.md#référence-du-schéma-v2) describes every field and closed
 vocabulary in French, and a test fails when the two drift apart.
-Collections live in `collections/*.yaml`; their members use editorial slugs and
-must be reflected by `relations.collections`. See [schemas/collection.schema.json](schemas/collection.schema.json).
-`relations.variantes` is directional: a variant points to its canonical scenario;
+Motifs live in `motifs.yaml`. A motif may carry an ordered `selection` whose
+members must also declare it in `editorial.motifs`. `relations.variantes` is directional: a variant points to its canonical scenario;
 `relations.scenarios_apparentes` is reciprocal and must be declared by both fiches.
 
 ## Content, Style, and Naming

@@ -50,18 +50,20 @@ classement:
     - ambigue
     - tragique
 editorial:
-  question_centrale: Une connaissance exceptionnelle peut-elle rendre un Empire prudent sans faire de l’incertitude un instrument de surveillance ?
-  singularite: Une uchronie napoléonienne où un autodidacte prodigieux ne produit pas des machines miracles, mais une méthode de renseignement, de logistique et d’industrie.
-  conflit_structurant: Berger veut classer l’inconnu pour empêcher les désastres ; Napoléon et ses successeurs veulent s’en servir pour maîtriser les hommes.
+  question_centrale: Une connaissance exceptionnelle peut-elle rendre un Empire prudent sans faire de l’incertitude un instrument
+    de surveillance ?
+  singularite: Une uchronie napoléonienne où un autodidacte prodigieux ne produit pas des machines miracles, mais une méthode
+    de renseignement, de logistique et d’industrie.
+  conflit_structurant: Berger veut classer l’inconnu pour empêcher les désastres ; Napoléon et ses successeurs veulent s’en
+    servir pour maîtriser les hommes.
   motifs:
-    - savoir-marginal
-    - gardien-de-continuite
-    - idee-devenue-institution
-    - empire-des-flux
+  - savoir-marginal
+  - gardien-de-continuite
+  - idee-devenue-institution
+  - empire-des-flux
+  - gardiens-de-continuite
+  - les-savoirs-que-personne-ne-lisait
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections:
-  - gardiens-de-continuite
-  - les-savoirs-que-personne-ne-lisait
 apport_original: Le scénario déplace le réalisme fantastique associé au Bergier historique dans le Premier Empire et en examine l’effet concret sur les bureaucraties de guerre, plutôt que de lui attribuer des inventions anachroniques.

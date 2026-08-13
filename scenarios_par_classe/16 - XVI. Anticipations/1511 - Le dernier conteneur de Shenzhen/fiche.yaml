@@ -37,7 +37,7 @@ classement:
   tonalites: [tragique, ambigue]
 editorial:
   motifs: [empire-des-flux, centre-contre-peripherie, reussite-devenue-catastrophe]
-relations: {variantes: [], scenarios_apparentes: [], collections: []}
+relations: {variantes: [], scenarios_apparentes: []}
 apport_original: >-
   Déplacer le coût de la fin de la mer libre dans les villes-usines chinoises,
   sans réduire la Chine à un effondrement ni les réseaux terrestres à une

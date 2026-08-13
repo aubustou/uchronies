@@ -12,4 +12,7 @@ source_idee: {type: originale, auteur: moi}
 premisse_complete: Le christianisme développe plus tôt les écoles de commentaire, le monachisme et une théologie de la connaissance.
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: I, periode: Antiquité}
-relations: {variantes: [], scenarios_apparentes: [], collections: [les-jesus]}
+editorial:
+  motifs:
+  - les-jesus
+relations: {variantes: [], scenarios_apparentes: []}

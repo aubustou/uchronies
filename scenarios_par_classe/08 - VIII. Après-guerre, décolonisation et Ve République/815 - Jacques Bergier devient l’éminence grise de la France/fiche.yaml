@@ -49,9 +49,8 @@ editorial:
   - savoir-marginal
   - gardien-de-continuite
   - idee-devenue-institution
+  - etat-et-impossible
+  - gardiens-de-continuite
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections:
-  - gardiens-de-continuite
-  - etat-et-impossible

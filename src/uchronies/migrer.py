@@ -85,7 +85,7 @@ def migre_fiche(dossier: Path, slugs_dupliques: set[str]) -> dict[str, object]:
             "classe": CHIFFRES_ROMAINS[classe_numero],
             "periode": re.sub(r"^[IVXLCDM]+\.\s*", "", classe_match.group(2)),
         },
-        "relations": {"variantes": [], "scenarios_apparentes": [], "collections": []},
+        "relations": {"variantes": [], "scenarios_apparentes": []},
     }
 
 

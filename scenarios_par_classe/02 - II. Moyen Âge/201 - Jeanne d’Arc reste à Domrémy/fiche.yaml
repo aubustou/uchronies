@@ -36,8 +36,6 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections:
-  - naissances-alternatives-de-la-france
 editorial:
   question_centrale: Une double monarchie victorieuse survit-elle à sa propre réussite ?
   singularite: L’Angleterre gagne la guerre de Cent Ans et y perd son centre de gravité.
@@ -45,3 +43,4 @@ editorial:
   motifs:
   - victoire-empoisonnee
   - centre-contre-peripherie
+  - naissances-alternatives-de-la-france

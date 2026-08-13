@@ -17,7 +17,9 @@ publication:
 classement:
   classe: XI
   periode: La France des années 2000
+editorial:
+  motifs:
+  - etat-et-impossible
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections: [etat-et-impossible]

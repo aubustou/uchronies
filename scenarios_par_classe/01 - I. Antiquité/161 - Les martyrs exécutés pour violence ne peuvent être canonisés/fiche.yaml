@@ -9,4 +9,4 @@ source_idee: {type: originale, auteur: moi}
 premisse_complete: La mémoire chrétienne doit séparer le témoignage de la foi de la violence politique et religieuse.
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: I, periode: Antiquité}
-relations: {variantes: [], scenarios_apparentes: [], collections: []}
+relations: {variantes: [], scenarios_apparentes: []}

@@ -30,7 +30,7 @@ from uchronies.site import (
     url_site,
     verifie_fiche,
 )
-from uchronies.verifier import charge_collections, verifie_numeros_uniques, verifie_relations
+from uchronies.verifier import verifie_numeros_uniques, verifie_relations
 
 RACINE_DEPOT = Path(__file__).resolve().parents[1]
 
@@ -89,7 +89,7 @@ class TestFiltrageFrise(unittest.TestCase):
                     'source_idee: {"type": "originale", "auteur": "moi"}',
                     'publication: {"format": "premisse", "statut": "publie", "niveau_editorial": "atelier"}',
                     'classement: {"classe": "I"}',
-                    'relations: {"variantes": [], "scenarios_apparentes": [], "collections": []}',
+                    'relations: {"variantes": [], "scenarios_apparentes": []}',
                     "",
                 )
             ),
@@ -114,7 +114,7 @@ class TestFiltrageFrise(unittest.TestCase):
                     ' "dominantes": ["militaire"]}',
                     'editorial: {"question_centrale": "Une question ?", "singularite": "Une singularité.",'
                     ' "conflit_structurant": "Un conflit.", "motifs": ["victoire-empoisonnee"]}',
-                    'relations: {"variantes": [], "scenarios_apparentes": ["premisse-a-revoir"], "collections": []}',
+                    'relations: {"variantes": [], "scenarios_apparentes": ["premisse-a-revoir"]}',
                     "",
                 )
             ),
@@ -161,7 +161,7 @@ class TestFiltrageFrise(unittest.TestCase):
                     'classement: {"classe": "I"}',
                     'editorial: {"motifs": ["victoire-empoisonnee"]}',
                     'revision: {"categorie": "format", "problemes": ["Note exploratoire plutôt que scénario."]}',
-                    'relations: {"variantes": [], "scenarios_apparentes": ["scenario-developpe"], "collections": []}',
+                    'relations: {"variantes": [], "scenarios_apparentes": ["scenario-developpe"]}',
                     "",
                 )
             ),
@@ -182,7 +182,7 @@ class TestFiltrageFrise(unittest.TestCase):
                     'source_idee: {"type": "originale", "auteur": "moi"}',
                     'publication: {"format": "premisse", "statut": "a_developper", "niveau_editorial": "atelier"}',
                     'classement: {"classe": "I"}',
-                    'relations: {"variantes": [], "scenarios_apparentes": [], "collections": []}',
+                    'relations: {"variantes": [], "scenarios_apparentes": []}',
                     "",
                 )
             ),
@@ -192,32 +192,32 @@ class TestFiltrageFrise(unittest.TestCase):
     def genere(self, sortie: Path) -> None:
         genere(sortie, self.source)
 
-    def cree_collection_de_test(self) -> None:
-        """Ajoute une collection valide au corpus de test."""
-        collections = self.racine / "collections"
-        collections.mkdir()
-        (collections / "duo.yaml").write_text(
-            """id: duo-test
-type: diptyque
-titre: Duo de test
-resume: Deux divergences en regard.
-question_centrale: Quel écart les sépare ?
-presentation: miroir
-niveau_editorial: canon
-membres:
-  - scenario: premisse-de-test
+    def cree_motif_edito_de_test(self) -> None:
+        """Enrichit un motif partagé avec une sélection ordonnée et sa redirection historique."""
+        motifs = self.racine / "motifs.yaml"
+        motifs.write_text(
+            motifs.read_text(encoding="utf-8").replace(
+                "  question: Que coûte une victoire à ceux qui l’ont remportée ?\n",
+                """  question: Que coûte une victoire à ceux qui l’ont remportée ?
+  resume: Deux divergences en regard.
+  presentation: miroir
+  niveau_editorial: canon
+  selection:
+  - scenario: scenario-developpe
     position: 1
     role: Première réponse
-  - scenario: scenario-developpe
+  - scenario: premisse-a-revoir
     position: 2
     role: Seconde réponse
+  redirections: [duo-test]
 """,
+            ),
             encoding="utf-8",
         )
 
     def test_les_liens_locaux_des_pages_generees_existent(self) -> None:
         """Chaque page publique doit référencer uniquement des ressources locales présentes."""
-        self.cree_collection_de_test()
+        self.cree_motif_edito_de_test()
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
@@ -234,29 +234,37 @@ membres:
 
         self.assertEqual(manquants, [])
 
-    def test_les_collections_sont_publiees_et_relient_leurs_membres(self) -> None:
-        """Les slugs éditoriaux produisent des liens publics utilisables."""
-        self.cree_collection_de_test()
+    def test_un_motif_peut_porter_une_selection_edito_et_une_redirection(self) -> None:
+        """Un motif conserve l'ordre, les rôles et les anciennes URL des parcours éditoriaux."""
+        self.cree_motif_edito_de_test()
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
-            fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
-            collection = (sortie / "collections" / "duo-test.html").read_text(encoding="utf-8")
+            motif = (sortie / "parcours" / "victoire-empoisonnee.html").read_text(encoding="utf-8")
+            redirection = (sortie / "collections" / "duo-test.html").read_text(encoding="utf-8")
 
-        self.assertIn('href="collections/duo-test.html"', accueil)
-        self.assertIn('href="../collections/duo-test.html"', fiche)
-        self.assertIn('href="../scenarios/01-100.html"', collection)
-        self.assertIn("Niveau éditorial : canon", collection)
+        self.assertIn('href="parcours/victoire-empoisonnee.html"', accueil)
+        self.assertIn("Sélection éditoriale", motif)
+        self.assertIn('class="carte-image"', motif)
+        self.assertIn("Première réponse", motif)
+        self.assertIn("Deux divergences en regard.", motif)
+        self.assertIn('http-equiv="refresh"', redirection)
+        self.assertIn("../parcours/victoire-empoisonnee.html", redirection)
 
-    def test_le_generateur_refuse_une_collection_non_conforme(self) -> None:
-        """La génération retourne le diagnostic du schéma au lieu d'une erreur Python interne."""
-        collections = self.racine / "collections"
-        collections.mkdir()
-        (collections / "invalide.yaml").write_text("titre: Collection incomplète\n", encoding="utf-8")
+    def test_le_generateur_refuse_une_selection_de_motif_non_conforme(self) -> None:
+        """Le schéma du motif signale une sélection incomplète au lieu d'une erreur Python interne."""
+        motifs = self.racine / "motifs.yaml"
+        motifs.write_text(
+            motifs.read_text(encoding="utf-8").replace(
+                "  question: Que coûte une victoire à ceux qui l’ont remportée ?\n",
+                "  question: Que coûte une victoire à ceux qui l’ont remportée ?\n  selection: []\n",
+            ),
+            encoding="utf-8",
+        )
 
         with tempfile.TemporaryDirectory() as dossier_temporaire:
-            with self.assertRaisesRegex(ValueError, "champ requis : id"):
+            with self.assertRaisesRegex(ValueError, "liste trop courte"):
                 self.genere(Path(dossier_temporaire))
 
     def test_le_chargement_du_schema_est_mutualise_par_fichier(self) -> None:
@@ -474,17 +482,12 @@ membres:
         self.assertIn(".fiche-corps > .texte:only-child { grid-column:1 / -1; }", style)
 
     def test_les_apparentes_se_deduisent_des_listes_deja_declarees(self) -> None:
-        """Aucune fiche n'a besoin de recopier ses voisins : collections et motifs suffisent."""
-        self.cree_collection_de_test()
+        """Aucune fiche n'a besoin de recopier ses voisins : les motifs suffisent."""
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
-            premisse = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
             developpe = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
 
-        # 100 ne déclare aucun scenarios_apparentes : ses voisins viennent de la collection.
-        self.assertIn("Collection · Duo de test", premisse)
-        self.assertIn('href="../scenarios/01-101.html"', premisse)
         # 101 partage un motif avec 102 et le déclare aussi explicitement : une seule carte.
         self.assertEqual(developpe.count('href="../scenarios/01-102.html"'), 1)
         self.assertIn("Scénario apparenté", developpe)
@@ -510,7 +513,7 @@ membres:
                 self.genere(sortie)
 
     def test_les_parcours_regroupent_les_scenarios_par_motif(self) -> None:
-        """Un motif partagé produit sa page de parcours et son entrée d'accueil."""
+        """Un motif partagé produit des cartes avec jaquette et prémisse courte."""
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
@@ -521,74 +524,8 @@ membres:
         self.assertIn("2 scénarios", parcours)
         self.assertIn("Scénario développé", parcours)
         self.assertIn("Prémisse à revoir", parcours)
-
-    def test_un_parcours_fusionne_collection_motif_et_sa_couverture(self) -> None:
-        """Une collection liée à un motif devient une seule porte d'entrée illustrée."""
-        self.cree_collection_de_test()
-        collection = self.racine / "collections" / "duo.yaml"
-        collection.write_text(
-            collection.read_text(encoding="utf-8").replace(
-                "niveau_editorial: canon\n", "niveau_editorial: canon\nmotif: victoire-empoisonnee\n"
-            ),
-            encoding="utf-8",
-        )
-        motifs = self.racine / "motifs.yaml"
-        motifs.write_text(
-            motifs.read_text(encoding="utf-8").replace(
-                "question: Que coûte une victoire à ceux qui l’ont remportée ?\n",
-                "question: Que coûte une victoire à ceux qui l’ont remportée ?\n  couverture: victoire-empoisonnee.png\n",
-            ),
-            encoding="utf-8",
-        )
-        couvertures = self.racine / "assets" / "parcours"
-        couvertures.mkdir()
-        Image.new("RGB", (1600, 900), "#17526e").save(couvertures / "victoire-empoisonnee.png")
-
-        with tempfile.TemporaryDirectory() as dossier_temporaire:
-            sortie = Path(dossier_temporaire)
-            self.genere(sortie)
-            accueil = (sortie / "index.html").read_text(encoding="utf-8")
-            parcours = (sortie / "parcours" / "victoire-empoisonnee.html").read_text(encoding="utf-8")
-            collection_html = (sortie / "collections" / "duo-test.html").read_text(encoding="utf-8")
-            couverture = sortie / "assets" / "parcours" / "victoire-empoisonnee.webp"
-            couverture_existe = couverture.is_file()
-            taille_couverture = couverture.stat().st_size if couverture_existe else 0
-
-        self.assertIn('href="parcours/victoire-empoisonnee.html"', accueil)
-        self.assertNotIn('href="collections/duo-test.html"', accueil)
-        self.assertIn("Parcours thématique · 1 collection · motif structurant", accueil)
-        self.assertIn("assets/parcours/victoire-empoisonnee.webp?v=", accueil)
-        self.assertTrue(couverture_existe)
-        self.assertLess(taille_couverture, 120_000)
-        self.assertIn("Collections dans ce parcours", parcours)
-        self.assertIn("Duo de test", parcours)
-        self.assertIn('href="../collections/duo-test.html"', parcours)
-        self.assertIn('href="../parcours/victoire-empoisonnee.html"', collection_html)
-
-    def test_une_collection_peut_aussi_avoir_sa_couverture_dediee(self) -> None:
-        """Les collections sans motif gardent une couverture source et un WebP propre."""
-        self.cree_collection_de_test()
-        collection = self.racine / "collections" / "duo.yaml"
-        collection.write_text(
-            collection.read_text(encoding="utf-8").replace(
-                "niveau_editorial: canon\n", "niveau_editorial: canon\ncouverture: duo-test.png\n"
-            ),
-            encoding="utf-8",
-        )
-        couvertures = self.racine / "assets" / "parcours"
-        couvertures.mkdir()
-        Image.new("RGB", (1600, 900), "#744d19").save(couvertures / "duo-test.png")
-
-        with tempfile.TemporaryDirectory() as dossier_temporaire:
-            sortie = Path(dossier_temporaire)
-            self.genere(sortie)
-            accueil = (sortie / "index.html").read_text(encoding="utf-8")
-            couverture = sortie / "assets" / "parcours" / "collection-duo-test.webp"
-            couverture_existe = couverture.is_file()
-
-        self.assertTrue(couverture_existe)
-        self.assertIn('href="collections/duo-test.html"', accueil)
-        self.assertIn("assets/parcours/collection-duo-test.webp?v=", accueil)
+        self.assertIn('class="carte-image"', parcours)
+        self.assertIn("Une prémisse mal formatée.", parcours)
 
     def test_les_dates_de_divergence_sont_rendues_en_francais(self) -> None:
         """La fiche affiche une date lisible plutôt que la valeur ISO stockée."""
@@ -768,7 +705,7 @@ membres:
             "source_idee": {"type": "originale", "auteur": "moi"},
             "publication": {"format": "premisse", "statut": "publie", "niveau_editorial": "atelier"},
             "classement": {"classe": "I", "echelle": "interplanetaire"},
-            "relations": {"variantes": [], "scenarios_apparentes": [], "collections": []},
+            "relations": {"variantes": [], "scenarios_apparentes": []},
             "champ_inconnu": "interdit",
         }
         with self.assertRaises(ValueError) as contexte:
@@ -789,7 +726,7 @@ membres:
             "source_idee": {"type": "originale", "auteur": "moi"},
             "publication": {"format": "premisse", "statut": "publie", "niveau_editorial": "atelier"},
             "classement": {"classe": "I", "echelle": "interplanetaire"},
-            "relations": {"variantes": [], "scenarios_apparentes": [], "collections": []},
+            "relations": {"variantes": [], "scenarios_apparentes": []},
         }
 
         with self.assertRaisesRegex(ValueError, "classement.echelle"):
@@ -808,7 +745,7 @@ membres:
             "source_idee": {"type": "inspiration", "oeuvre": "Test", "support": "podcast"},
             "publication": {"format": "premisse", "statut": "a_developper", "niveau_editorial": "atelier"},
             "classement": {"classe": "I"},
-            "relations": {"variantes": [], "scenarios_apparentes": [], "collections": []},
+            "relations": {"variantes": [], "scenarios_apparentes": []},
         }
 
         with self.assertRaisesRegex(ValueError, "source_idee.support: valeur non autorisée"):
@@ -827,45 +764,29 @@ membres:
                 return {
                     "slug": slug,
                     "publication": {"statut": "publie"},
-                    "relations": {"variantes": [], "scenarios_apparentes": apparentes or [], "collections": []},
+                    "relations": {"variantes": [], "scenarios_apparentes": apparentes or []},
                 }
 
             alpha = metadata("alpha", ["beta"])
             beta = metadata("beta", ["alpha"])
             fiches = [(fiche_alpha, alpha), (fiche_beta, beta)]
-            self.assertIsNone(verifie_relations(fiches, {}))
+            self.assertIsNone(verifie_relations(fiches))
 
             with self.assertRaisesRegex(ValueError, "slug inconnu"):
-                verifie_relations([(fiche_alpha, metadata("alpha", ["inconnu"]))], {})
-            self.assertIsNone(verifie_relations([(fiche_alpha, metadata("alpha", ["beta"]))], {}, {"beta"}))
+                verifie_relations([(fiche_alpha, metadata("alpha", ["inconnu"]))])
+            self.assertIsNone(verifie_relations([(fiche_alpha, metadata("alpha", ["beta"]))], {"beta"}))
             with self.assertRaisesRegex(ValueError, "auto-référencer"):
-                verifie_relations([(fiche_alpha, metadata("alpha", ["alpha"]))], {})
+                verifie_relations([(fiche_alpha, metadata("alpha", ["alpha"]))])
             with self.assertRaisesRegex(ValueError, "réciproque"):
-                verifie_relations([(fiche_alpha, metadata("alpha", ["beta"])), (fiche_beta, metadata("beta"))], {})
+                verifie_relations([(fiche_alpha, metadata("alpha", ["beta"])), (fiche_beta, metadata("beta"))])
             with self.assertRaisesRegex(ValueError, "Slug dupliqué"):
-                verifie_relations([(fiche_alpha, metadata("alpha")), (fiche_beta, metadata("alpha"))], {})
-            alpha_collection = metadata("alpha")
-            alpha_collection["relations"] = {"variantes": [], "scenarios_apparentes": [], "collections": ["inconnue"]}
-            with self.assertRaisesRegex(ValueError, "collection inconnue"):
-                verifie_relations([(fiche_alpha, alpha_collection)], {})
-            collection = {
-                "cycle": {
-                    "membres": [
-                        {"scenario": "alpha", "position": 1, "role": "Premier"},
-                        {"scenario": "beta", "position": 2, "role": "Second"},
-                    ]
-                }
-            }
-            with self.assertRaisesRegex(ValueError, "rattachement manquant"):
-                verifie_relations([(fiche_alpha, metadata("alpha")), (fiche_beta, metadata("beta"))], collection)
-            with self.assertRaisesRegex(ValueError, "membre de collection invalide"):
-                verifie_relations([(fiche_alpha, metadata("alpha"))], {"cycle": {"membres": [{"scenario": "inconnu"}]}})
+                verifie_relations([(fiche_alpha, metadata("alpha")), (fiche_beta, metadata("alpha"))])
 
             (fiche_alpha.parent / "scenario.md").write_text("# Scénario", encoding="utf-8")
             alpha_developper = metadata("alpha")
             alpha_developper["publication"] = {"statut": "a_developper"}
             with self.assertRaisesRegex(ValueError, "scénario développé"):
-                verifie_relations([(fiche_alpha, alpha_developper)], {})
+                verifie_relations([(fiche_alpha, alpha_developper)])
 
     def test_les_numeros_de_fiches_sont_uniques(self) -> None:
         """Un même numéro ne peut désigner deux scénarios distincts."""
@@ -878,39 +799,6 @@ membres:
         self.assertIsNone(
             verifie_numeros_uniques([(fiche_alpha, {"numero": "100"}), (fiche_autre_classe, {"numero": "100"})])
         )
-
-    def test_les_collections_sont_validees_et_rattachees(self) -> None:
-        """Le schéma et les liens réciproques des collections sont vérifiés."""
-        with tempfile.TemporaryDirectory() as dossier_temporaire:
-            racine = Path(dossier_temporaire)
-            collections_dir = racine / "collections"
-            collections_dir.mkdir()
-            with self.assertRaisesRegex(FileNotFoundError, "Dossier de collections introuvable"):
-                charge_collections(racine / "absent")
-            (collections_dir / "invalide.yaml").write_text("id: invalide\n", encoding="utf-8")
-            with self.assertRaisesRegex(ValueError, "champ requis : type"):
-                charge_collections(collections_dir)
-            (collections_dir / "invalide.yaml").unlink()
-            (collections_dir / "doublon.yaml").write_text(
-                "\n".join(
-                    (
-                        "id: doublon",
-                        "type: diptyque",
-                        "titre: Test",
-                        "resume: Test",
-                        "question_centrale: Test",
-                        "presentation: miroir",
-                        "niveau_editorial: canon",
-                        "membres:",
-                        "  - {scenario: alpha, position: 1, role: Premier}",
-                        "  - {scenario: alpha, position: 1, role: Second}",
-                        "",
-                    )
-                ),
-                encoding="utf-8",
-            )
-            with self.assertRaisesRegex(ValueError, "doivent être uniques"):
-                charge_collections(collections_dir)
 
     def test_le_readme_documente_tout_le_schema_des_fiches(self) -> None:
         """Le contrat et sa description en français ne peuvent pas diverger en silence."""
@@ -941,7 +829,7 @@ membres:
 
     def test_les_schemas_embarques_restent_identiques_aux_contrats_du_corpus(self) -> None:
         """Une roue installée embarque les mêmes contrats que le dépôt."""
-        for nom in ("fiche.schema.json", "collection.schema.json", "motifs.schema.json"):
+        for nom in ("fiche.schema.json", "motifs.schema.json"):
             contrat = (RACINE_DEPOT / "schemas" / nom).read_text(encoding="utf-8")
             embarque = resources.files("uchronies").joinpath("schemas", nom).read_text(encoding="utf-8")
             self.assertEqual(embarque, contrat)

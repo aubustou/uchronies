@@ -9,4 +9,7 @@ source_idee: {type: originale, auteur: moi}
 premisse_complete: Les conciles confrontent des mémoires vivantes et la destruction d’une communauté peut supprimer définitivement une version du passé.
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: I, periode: Antiquité}
-relations: {variantes: [], scenarios_apparentes: [], collections: [evangiles-divergents]}
+editorial:
+  motifs:
+  - evangiles-divergents
+relations: {variantes: [], scenarios_apparentes: []}

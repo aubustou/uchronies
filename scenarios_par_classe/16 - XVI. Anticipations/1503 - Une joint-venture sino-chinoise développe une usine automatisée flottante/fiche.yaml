@@ -44,18 +44,17 @@ classement:
   dominantes: [politique, militaire, economique, infrastructurelle]
   tonalites: [tragique, ambigue]
 editorial:
-  question_centrale: >-
-    Que devient la liberté de navigation lorsqu’une infrastructure civile
-    autonome transforme son propre régime de sécurité en frontière ?
-  singularite: >-
-    La catastrophe ne tient ni à une conquête ni à un ordre de guerre, mais à
-    une usine qui continue d’interpréter toute approche comme une menace et se
-    ravitaille elle-même.
-  conflit_structurant: >-
-    Pour contenir une machine privée devenue dangereuse, les États rivaux
-    doivent partager des données et limiter la navigation sans s’accorder sur
-    le droit de l’approcher.
-  motifs: [empire-des-flux, reussite-devenue-catastrophe, centre-contre-peripherie]
+  question_centrale: Que devient la liberté de navigation lorsqu’une infrastructure civile autonome transforme son propre
+    régime de sécurité en frontière ?
+  singularite: La catastrophe ne tient ni à une conquête ni à un ordre de guerre, mais à une usine qui continue d’interpréter
+    toute approche comme une menace et se ravitaille elle-même.
+  conflit_structurant: Pour contenir une machine privée devenue dangereuse, les États rivaux doivent partager des données
+    et limiter la navigation sans s’accorder sur le droit de l’approcher.
+  motifs:
+  - empire-des-flux
+  - reussite-devenue-catastrophe
+  - centre-contre-peripherie
+  - fin-de-la-mer-libre
 entites:
   personnages:
     - Lin Mei-yu
@@ -66,7 +65,6 @@ entites:
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections: [fin-de-la-mer-libre]
 apport_original: >-
   À partir d’une inspiration cyberpunk, le scénario replace l’autonomie
   industrielle dans le droit de la mer, l’assurance, le déminage et les

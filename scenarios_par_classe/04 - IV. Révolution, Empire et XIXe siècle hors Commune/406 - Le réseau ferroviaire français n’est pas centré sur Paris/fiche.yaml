@@ -32,10 +32,10 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections: [empires-des-flux]
 editorial:
   question_centrale: Une France sans centre reste-t-elle la France ?
-  singularite: 'La divergence ne change ni régime ni frontière : elle change seulement le tracé des rails, et cela suffit à déplacer le pouvoir.'
+  singularite: 'La divergence ne change ni régime ni frontière : elle change seulement le tracé des rails, et cela suffit
+    à déplacer le pouvoir.'
   conflit_structurant: L’unité politique doit se maintenir alors que l’unité économique se disperse entre métropoles.
   motifs:
   - empire-des-flux

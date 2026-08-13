@@ -9,4 +9,4 @@ source_idee: {type: originale, auteur: moi}
 premisse_complete: Leurs temples deviennent des musées, des tribunaux ou des monuments civiques.
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: I, periode: Antiquité}
-relations: {variantes: [], scenarios_apparentes: [], collections: []}
+relations: {variantes: [], scenarios_apparentes: []}

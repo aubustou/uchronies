@@ -12,4 +12,4 @@ source_idee: {type: originale, auteur: moi}
 premisse_complete: La fracture entre Rome, l’Orient et les autres sièges prend une forme doctrinale plusieurs siècles plus tôt.
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: I, periode: Antiquité}
-relations: {variantes: [], scenarios_apparentes: [], collections: []}
+relations: {variantes: [], scenarios_apparentes: []}

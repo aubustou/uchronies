@@ -39,11 +39,13 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections: [etat-et-impossible, la-reussite-comme-catastrophe]
 editorial:
   question_centrale: La mesure peut-elle gouverner sans finir par surveiller ?
-  singularite: 'L’État ne gagne pas une arme ni un territoire : il gagne des tableaux comparables, et découvre que c’est plus puissant.'
+  singularite: 'L’État ne gagne pas une arme ni un territoire : il gagne des tableaux comparables, et découvre que c’est plus
+    puissant.'
   conflit_structurant: Chaque gain d’efficacité administrative accroît la capacité de classer les habitants.
   motifs:
   - idee-devenue-institution
   - reussite-devenue-catastrophe
+  - etat-et-impossible
+  - la-reussite-comme-catastrophe

@@ -12,4 +12,7 @@ source_idee: {type: originale, auteur: moi}
 premisse_complete: Le christianisme possède dès sa première génération un foyer palestinien et un foyer méditerranéen occidental.
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: I, periode: Antiquité}
-relations: {variantes: [], scenarios_apparentes: [], collections: [les-jesus]}
+editorial:
+  motifs:
+  - les-jesus
+relations: {variantes: [], scenarios_apparentes: []}

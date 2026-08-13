@@ -27,10 +27,10 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections: [la-reussite-comme-catastrophe]
 editorial:
   question_centrale: Que devient un pays qui obtient exactement ce qu’il voulait ?
   singularite: Ce n’est pas un scénario mais le fil rouge qui relie les réussites anormales du corpus.
   conflit_structurant: Chaque avance décisive rend la France plus puissante et moins gouvernable.
   motifs:
   - reussite-devenue-catastrophe
+  - la-reussite-comme-catastrophe

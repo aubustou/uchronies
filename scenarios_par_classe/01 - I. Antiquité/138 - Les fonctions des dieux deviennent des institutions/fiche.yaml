@@ -9,4 +9,4 @@ source_idee: {type: originale, auteur: moi}
 premisse_complete: Le dieu guérisseur devient un hôpital, la divinité des sources une confrérie hydraulique et le dieu des marchands un tribunal commercial.
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: I, periode: Antiquité}
-relations: {variantes: [], scenarios_apparentes: [], collections: []}
+relations: {variantes: [], scenarios_apparentes: []}

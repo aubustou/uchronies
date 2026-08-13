@@ -127,12 +127,26 @@ class Titre:
 
 
 @dataclass(frozen=True)
+class SelectionMotif:
+    """Un scénario choisi pour le parcours éditorial d'un motif."""
+
+    scenario: str
+    position: int
+    role: str
+
+
+@dataclass(frozen=True)
 class Motif:
-    """Étiquette structurante déclarée dans motifs.yaml."""
+    """Motif structurant, éventuellement enrichi d'une sélection éditoriale."""
 
     identifiant: str
     titre: str
     question: str
+    resume: str | None = None
+    presentation: str | None = None
+    niveau_editorial: str = "atelier"
+    selection: tuple[SelectionMotif, ...] = ()
+    redirections: tuple[str, ...] = ()
     couverture: str | None = None
 
 
@@ -172,7 +186,6 @@ class Uchronie:
     motifs: list[str] = field(default_factory=list)
     variantes: list[str] = field(default_factory=list)
     apparentes: list[str] = field(default_factory=list)
-    collections: list[str] = field(default_factory=list)
     revision_categorie: str | None = None
     revision_priorites: list[str] = field(default_factory=list)
     revision_problemes: list[str] = field(default_factory=list)
@@ -453,30 +466,45 @@ def charge_motifs(source: Path) -> dict[str, Motif]:
             identifiant,
             str(entree["titre"]),
             str(entree["question"]),
+            str(entree["resume"]) if "resume" in entree else None,
+            str(entree["presentation"]) if "presentation" in entree else None,
+            str(entree.get("niveau_editorial", "atelier")),
+            tuple(
+                SelectionMotif(str(membre["scenario"]), int(membre["position"]), str(membre["role"]))
+                for membre in entree.get("selection", [])
+            ),
+            tuple(str(redirection) for redirection in entree.get("redirections", [])),
             str(entree["couverture"]) if "couverture" in entree else None,
         )
+    for motif in resultat.values():
+        positions = [membre.position for membre in motif.selection]
+        scenarios = [membre.scenario for membre in motif.selection]
+        if len(positions) != len(set(positions)) or len(scenarios) != len(set(scenarios)):
+            raise ValueError(f"{chemin}: la sélection du motif {motif.identifiant} contient des doublons.")
+    redirections = [redirection for motif in resultat.values() for redirection in motif.redirections]
+    if len(redirections) != len(set(redirections)):
+        raise ValueError(f"{chemin}: une redirection historique est déclarée par plusieurs motifs.")
     return resultat
 
 
 def verifie_motifs(uchronies: list[Uchronie], motifs: dict[str, Motif]) -> None:
-    """Refuse une étiquette de motif que motifs.yaml ne déclare pas."""
+    """Refuse les motifs inconnus et les sélections éditoriales incohérentes."""
     erreurs = [
         f"{uchronie.dossier / 'fiche.yaml'}: editorial.motifs cible un motif non déclaré : {motif}."
         for uchronie in uchronies
         for motif in uchronie.motifs
         if motif not in motifs
     ]
-    if erreurs:
-        raise ValueError("\n".join(erreurs))
-
-
-def verifie_motifs_collections(collections: list[dict[str, object]], motifs: dict[str, Motif]) -> None:
-    """Vérifie que les collections rattachées à un motif ciblent le vocabulaire déclaré."""
-    erreurs = [
-        f"Collection {collection.get('id', '')}: motif inconnu : {motif}."
-        for collection in collections
-        if isinstance((motif := collection.get("motif")), str) and motif not in motifs
-    ]
+    par_slug = {uchronie.slug_editorial: uchronie for uchronie in uchronies}
+    for motif in motifs.values():
+        for membre in motif.selection:
+            uchronie = par_slug.get(membre.scenario)
+            if uchronie is None:
+                erreurs.append(f"Motif {motif.identifiant}: scénario de sélection inconnu : {membre.scenario}.")
+            elif motif.identifiant not in uchronie.motifs:
+                erreurs.append(
+                    f"Motif {motif.identifiant}: la fiche {membre.scenario} doit déclarer ce motif dans editorial.motifs."
+                )
     if erreurs:
         raise ValueError("\n".join(erreurs))
 
@@ -486,17 +514,12 @@ def dossier_couvertures_parcours(source: Path) -> Path:
     return source.parent / "assets" / "parcours"
 
 
-def verifie_couvertures_parcours(motifs: dict[str, Motif], collections: list[dict[str, object]], dossier: Path) -> None:
+def verifie_couvertures_parcours(motifs: dict[str, Motif], dossier: Path) -> None:
     """Refuse une couverture déclarée qui n'existe pas parmi les sources versionnées."""
     erreurs: list[str] = [
         f"Motif {motif.identifiant}: couverture introuvable : {dossier / motif.couverture}."
         for motif in motifs.values()
         if motif.couverture and not (dossier / motif.couverture).is_file()
-    ]
-    erreurs += [
-        f"Collection {collection.get('id', '')}: couverture introuvable : {dossier / couverture}."
-        for collection in collections
-        if isinstance((couverture := collection.get("couverture")), str) and not (dossier / couverture).is_file()
     ]
     if erreurs:
         raise ValueError("\n".join(erreurs))
@@ -563,7 +586,6 @@ def charge_uchronie(fiche_path: Path, jaquettes_defaut_dir: Path) -> Uchronie:
         motifs=liste_de_textes(editorial, "motifs"),
         variantes=liste_de_textes(relations, "variantes"),
         apparentes=liste_de_textes(relations, "scenarios_apparentes"),
-        collections=liste_de_textes(relations, "collections"),
         revision_categorie=texte_optionnel(revision, "categorie"),
         revision_priorites=liste_de_textes(revision, "priorites"),
         revision_problemes=liste_de_textes(revision, "problemes"),
@@ -699,44 +721,6 @@ def charge_classes(source: Path = SOURCE_DIR) -> list[str]:
         re.sub(r"^\d+\s*-\s*", "", dossier.name)
         for dossier in sorted(dossier for dossier in source.iterdir() if dossier.is_dir())
     ]
-
-
-def charge_collections(dossier: Path) -> dict[str, dict[str, object]]:
-    """Charge et vérifie les collections éditoriales du corpus."""
-    if not dossier.is_dir():
-        raise FileNotFoundError(f"Dossier de collections introuvable : {dossier}")
-    resultat: dict[str, dict[str, object]] = {}
-    erreurs: list[str] = []
-    validateur = jsonschema.Draft202012Validator(charge_schema(dossier, "collection.schema.json"))
-    for chemin in sorted(dossier.glob("*.yaml")):
-        contenu = yaml.safe_load(chemin.read_text(encoding="utf-8"))
-        erreurs_schema = list(validateur.iter_errors(contenu))
-        if erreurs_schema:
-            erreurs.extend(f"{chemin}: {message_erreur_schema(erreur)}" for erreur in erreurs_schema)
-            continue
-        if not isinstance(contenu, dict):
-            erreurs.append(f"{chemin}: racine: mapping YAML requis.")
-            continue
-        identifiant = contenu["id"]
-        if identifiant in resultat:
-            erreurs.append(f"Collection dupliquée : {identifiant}.")
-            continue
-        positions = [membre["position"] for membre in contenu["membres"]]
-        scenarios = [membre["scenario"] for membre in contenu["membres"]]
-        if len(positions) != len(set(positions)) or len(scenarios) != len(set(scenarios)):
-            erreurs.append(f"{chemin}: positions et scénarios membres doivent être uniques.")
-        resultat[identifiant] = contenu
-    if erreurs:
-        raise ValueError("\n".join(erreurs))
-    return resultat
-
-
-def charge_collections_editoriales(source: Path) -> list[dict[str, object]]:
-    """Charge les collections déclarées à côté du corpus pour les publier."""
-    dossier = source.parent / "collections"
-    if not dossier.is_dir():
-        return []
-    return list(charge_collections(dossier).values())
 
 
 def markdown_en_ligne_vers_html(texte: str) -> str:
@@ -954,7 +938,7 @@ def navigation_html(prefixe: str, active: str) -> str:
     entrees = [
         ("accueil", f"{prefixe}index.html", "Accueil"),
         ("catalogue", f"{prefixe}index.html#catalogue", "Catalogue"),
-        ("parcours", f"{prefixe}index.html#parcours", "Parcours"),
+        ("motifs", f"{prefixe}index.html#motifs", "Motifs"),
         ("atelier", f"{prefixe}atelier.html", "Atelier"),
     ]
     courant = ' aria-current="page"'
@@ -973,6 +957,7 @@ def page_html(
     prefixe: str = "",
     version_assets: str = "",
     nav_active: str = "",
+    redirection: str | None = None,
 ) -> str:
     """Construit une page avec les métadonnées nécessaires à son partage."""
     suffixe_assets = f"?v={version_assets}" if version_assets else ""
@@ -985,6 +970,8 @@ def page_html(
         if image_partage
         else '<meta name="twitter:card" content="summary">'
     )
+    if redirection:
+        image_html = f'<meta http-equiv="refresh" content="0; url={html.escape(redirection, quote=True)}">{image_html}'
     lien_atelier = f' <a href="{prefixe}atelier.html">Atelier &amp; coulisses</a>.'
     return f"""<!doctype html>
 <html lang=\"fr\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">
@@ -1056,14 +1043,13 @@ def copie_jaquettes(uchronies: list[Uchronie], sortie: Path, jaquettes_defaut_di
 
 
 def copie_couvertures_parcours(
-    motifs: dict[str, Motif], collections: list[dict[str, object]], sortie: Path, couvertures_source_dir: Path
-) -> tuple[dict[str, JaquettePubliee], dict[str, JaquettePubliee]]:
+    motifs: dict[str, Motif], sortie: Path, couvertures_source_dir: Path
+) -> dict[str, JaquettePubliee]:
     """Publie les PNG de parcours en WebP, sans exposer les sources éditables."""
     dossier_couvertures = sortie / "assets" / "parcours"
     dossier_couvertures.mkdir(exist_ok=True)
     noms_attendus: set[str] = set()
     resultat_motifs: dict[str, JaquettePubliee] = {}
-    resultat_collections: dict[str, JaquettePubliee] = {}
 
     for motif in motifs.values():
         if not motif.couverture:
@@ -1080,27 +1066,10 @@ def copie_couvertures_parcours(
             version=hashlib.sha256(contenu).hexdigest()[:12],
         )
 
-    for collection in collections:
-        couverture = collection.get("couverture")
-        identifiant = collection.get("id")
-        if not isinstance(couverture, str) or not isinstance(identifiant, str):
-            continue
-        source = couvertures_source_dir / couverture
-        nom = f"collection-{identifiant}.webp"
-        noms_attendus.add(nom)
-        destination = dossier_couvertures / nom
-        contenu = genere_image_webp(
-            source, destination, LARGEUR_COUVERTURE_PARCOURS_WEBP, QUALITE_COUVERTURE_PARCOURS_WEBP
-        )
-        resultat_collections[identifiant] = JaquettePubliee(
-            chemin=f"assets/parcours/{nom}",
-            version=hashlib.sha256(contenu).hexdigest()[:12],
-        )
-
     for ancienne_couverture in dossier_couvertures.iterdir():
         if ancienne_couverture.is_file() and ancienne_couverture.name not in noms_attendus:
             ancienne_couverture.unlink()
-    return resultat_motifs, resultat_collections
+    return resultat_motifs
 
 
 def jaquette_partageable(uchronie: Uchronie, jaquettes_defaut_dir: Path) -> bool:
@@ -1116,13 +1085,11 @@ class Rendu:
         jaquettes: dict[str, JaquettePubliee],
         motifs: dict[str, Motif],
         couvertures_parcours: dict[str, JaquettePubliee],
-        couvertures_collections: dict[str, JaquettePubliee],
         prefixe: str = "",
     ) -> None:
         self.jaquettes = jaquettes
         self.motifs = motifs
         self.couvertures_parcours = couvertures_parcours
-        self.couvertures_collections = couvertures_collections
         self.prefixe = prefixe
 
     def libelle_motif(self, motif: str) -> str:
@@ -1131,6 +1098,22 @@ class Rendu:
     def question_motif(self, motif: str) -> str:
         declaration = self.motifs.get(motif)
         return declaration.question if declaration else ""
+
+    def resume_motif(self, motif: str) -> str:
+        declaration = self.motifs.get(motif)
+        return declaration.resume if declaration and declaration.resume else self.question_motif(motif)
+
+    def selection_motif(self, motif: str) -> tuple[SelectionMotif, ...]:
+        declaration = self.motifs.get(motif)
+        return declaration.selection if declaration else ()
+
+    def presentation_motif(self, motif: str) -> str | None:
+        declaration = self.motifs.get(motif)
+        return declaration.presentation if declaration else None
+
+    def niveau_motif(self, motif: str) -> str:
+        declaration = self.motifs.get(motif)
+        return declaration.niveau_editorial if declaration else "atelier"
 
     def lien_fiche(self, uchronie: Uchronie) -> str:
         return f"{self.prefixe}scenarios/{uchronie.slug}.html"
@@ -1141,11 +1124,6 @@ class Rendu:
 
     def source_couverture_parcours(self, motif: str) -> str | None:
         couverture = self.couvertures_parcours.get(motif)
-        return f"{self.prefixe}{couverture.chemin}?v={couverture.version}" if couverture else None
-
-    def source_couverture_collection(self, collection: dict[str, object]) -> str | None:
-        identifiant = collection.get("id")
-        couverture = self.couvertures_collections.get(identifiant) if isinstance(identifiant, str) else None
         return f"{self.prefixe}{couverture.chemin}?v={couverture.version}" if couverture else None
 
     def lien_parcours(self, motif: str) -> str:
@@ -1161,28 +1139,12 @@ class Rendu:
         texte = alt if alt is not None else f"Jaquette du scénario : {uchronie.titre}"
         return f'<img class="{classe}" src="{source}" alt="{html.escape(texte, quote=True)}" loading="lazy">'
 
-    def image_collection(self, collection: dict[str, object], membres: list[Uchronie], classe: str) -> str:
-        """Retourne la couverture propre d'une collection, ou la jaquette de l'un de ses scénarios."""
-        source = self.source_couverture_collection(collection)
-        titre = str(collection.get("titre", ""))
-        if source:
-            return f'<img class="{classe}" src="{source}" alt="{html.escape(f"Couverture de la collection : {titre}", quote=True)}" loading="lazy">'
-        if membres:
-            return self.image(membres[0], classe, f"Visuel de la collection : {titre}")
-        return ""
-
-    def image_parcours(
-        self, motif: str, membres: list[Uchronie], classe: str, collections: Sequence[dict[str, object]] = ()
-    ) -> str:
-        """Retourne la couverture dédiée d'un parcours, ou la jaquette de l'un de ses scénarios."""
+    def image_parcours(self, motif: str, membres: list[Uchronie], classe: str) -> str:
+        """Retourne la couverture dédiée d'un motif, ou la jaquette d'un scénario."""
         source = self.source_couverture_parcours(motif)
         titre = self.libelle_motif(motif)
         if source:
             return f'<img class="{classe}" src="{source}" alt="{html.escape(f"Couverture du parcours : {titre}", quote=True)}" loading="lazy">'
-        for collection in collections:
-            source = self.source_couverture_collection(collection)
-            if source:
-                return f'<img class="{classe}" src="{source}" alt="{html.escape(f"Couverture du parcours : {titre}", quote=True)}" loading="lazy">'
         if membres:
             return self.image(membres[0], classe, f"Visuel du parcours : {titre}")
         return ""
@@ -1233,14 +1195,21 @@ class Rendu:
 <span class="meta meta-douce">Scénario · {html.escape(uchronie.classe)}</span>
 <span class="affiche-titre">{html.escape(uchronie.titre)}</span></a>"""
 
-    def carte(self, uchronie: Uchronie) -> str:
-        """Carte du catalogue intégral, filtrable côté navigateur."""
+    def carte(self, uchronie: Uchronie, role: str | None = None) -> str:
+        """Carte d'un scénario : jaquette, prémisse courte et repères éditoriaux.
+
+        Le même format sert au catalogue et aux motifs. Une sélection éditoriale
+        peut y ajouter le rôle du scénario dans son parcours.
+        """
         etat = "Scénario disponible" if uchronie.developpe else "Prémisse"
+        role_html = f'<span class="carte-role">{html.escape(role)}</span>' if role else ""
         return f"""<a class="carte" href="{self.lien_fiche(uchronie)}"{self.attributs_filtre(uchronie)}>
+<span class="carte-visuel">{self.image(uchronie, "carte-image", "")}</span>
+<span class="carte-corps">{role_html}
 <span class="meta">{html.escape(uchronie.identifiant)} · {html.escape(uchronie.classe)} <span class="meta-date">— {self.date_courte(uchronie)}</span> {self.badge_niveau(uchronie)}</span>
 <span class="carte-titre">{html.escape(uchronie.titre)}</span>
 <span class="carte-resume">{html.escape(uchronie.resume)}</span>
-<span class="etat">{etat}</span></a>"""
+<span class="etat">{etat}</span></span></a>"""
 
 
 def section_canon(rendu: Rendu, uchronies: list[Uchronie]) -> str:
@@ -1273,77 +1242,36 @@ def section_dernieres_publications(rendu: Rendu, uchronies: list[Uchronie]) -> s
 
 def section_parcours(
     rendu: Rendu,
-    collections: list[dict[str, object]],
     motifs: dict[str, list[Uchronie]],
-    par_slug_editorial: dict[str, Uchronie],
 ) -> str:
-    """Rend des parcours uniques, en fusionnant les cycles qui approfondissent un motif."""
-    collections_par_motif: dict[str, list[dict[str, object]]] = {}
-    for collection in collections:
-        motif = collection.get("motif")
-        if isinstance(motif, str):
-            collections_par_motif.setdefault(motif, []).append(collection)
-
-    cartes = []
-    for collection in collections:
-        if isinstance(collection.get("motif"), str):
-            continue
-        niveau = str(collection.get("niveau_editorial", "atelier"))
-        membres = collection.get("membres", [])
-        uchronies = [
-            par_slug_editorial[membre["scenario"]]
-            for membre in membres
-            if isinstance(membre, dict)
-            and isinstance(membre.get("scenario"), str)
-            and membre["scenario"] in par_slug_editorial
-        ]
-        visuel = rendu.image_collection(collection, uchronies, "parcours-image")
-        cartes.append(
-            f"""<a class="parcours" href="collections/{html.escape(str(collection["id"]), quote=True)}.html">
-<span class="parcours-visuel">{visuel}</span>
-<span class="parcours-corps"><p class="meta">Collection · {html.escape(str(collection.get("type", "")))} <span class="badge badge-{niveau}">{LIBELLES_NIVEAU.get(niveau, niveau)}</span></p>
-<h3>{html.escape(str(collection.get("titre", "")))}</h3>
-<p class="question">{html.escape(str(collection.get("question_centrale", "")))}</p>
-<p class="compteur">{len(membres)} scénarios en {html.escape(str(collection.get("presentation", "")))}</p></span></a>"""
-        )
-
-    parcours_lies = [(motif, membres) for motif, membres in motifs.items() if motif in collections_par_motif]
-    parcours_autonomes = [
-        (motif, membres)
-        for motif, membres in motifs.items()
-        if motif not in collections_par_motif and len(membres) >= 2
+    """Rend les motifs partagés et les motifs dotés d'une sélection éditoriale."""
+    motifs_selectionnes = [(motif, membres) for motif, membres in motifs.items() if rendu.selection_motif(motif)]
+    motifs_autonomes = [
+        (motif, membres) for motif, membres in motifs.items() if not rendu.selection_motif(motif) and len(membres) >= 2
     ]
-    parcours_annonces = parcours_lies + parcours_autonomes[: max(0, 6 - len(parcours_lies))]
-    for motif, membres in parcours_annonces:
-        collections_liees = collections_par_motif.get(motif, [])
-        visuel = rendu.image_parcours(motif, membres, "parcours-image", collections_liees)
-        if collections_liees:
-            niveau = str(collections_liees[0].get("niveau_editorial", "atelier"))
-            total_collection = sum(len(collection.get("membres", [])) for collection in collections_liees)
-            libelle_collections = "collection" if len(collections_liees) == 1 else "collections"
-            compteur = (
-                f"{total_collection} scénarios dans {len(collections_liees)} {libelle_collections}"
-                f" · {len(membres)} scénarios traversés"
-            )
-            meta = (
-                f"Parcours thématique · {len(collections_liees)} {libelle_collections} · motif structurant "
-                f'<span class="badge badge-{niveau}">{LIBELLES_NIVEAU.get(niveau, niveau)}</span>'
-            )
-        else:
-            compteur = f"{len(membres)} scénarios"
-            meta = "Parcours · motif structurant"
+    cartes = []
+    for motif, membres in [*motifs_selectionnes, *motifs_autonomes[:6]]:
+        niveau = rendu.niveau_motif(motif)
+        selection = rendu.selection_motif(motif)
+        presentation = rendu.presentation_motif(motif)
+        compteur = (
+            f"{len(selection)} scénarios en {presentation}"
+            if selection and presentation
+            else f"{len(selection) if selection else len(membres)} scénarios"
+        )
+        visuel = rendu.image_parcours(motif, membres, "parcours-image")
         cartes.append(
             f"""<a class="parcours" href="parcours/{slugifie(motif)}.html">
 <span class="parcours-visuel">{visuel}</span>
-<span class="parcours-corps"><p class="meta">{meta}</p>
+<span class="parcours-corps"><p class="meta">Motif structurant <span class="badge badge-{niveau}">{LIBELLES_NIVEAU.get(niveau, niveau)}</span></p>
 <h3>{html.escape(rendu.libelle_motif(motif))}</h3>
 <p class="question">{html.escape(rendu.question_motif(motif))}</p>
 <p class="compteur">{html.escape(compteur)}</p></span></a>"""
         )
     if not cartes:
         return ""
-    return f"""<section class="section" id="parcours">
-<div class="section-tete"><h2>Parcours thématiques</h2><p>Des chemins de lecture à travers le corpus.</p></div>
+    return f"""<section class="section" id="motifs"><span id="parcours"></span>
+<div class="section-tete"><h2>Motifs</h2><p>Des chemins de lecture à travers le corpus.</p></div>
 <div class="grille-parcours">{"".join(cartes)}</div></section>"""
 
 
@@ -1467,7 +1395,6 @@ def page_accueil(
     rendu: Rendu,
     uchronies: list[Uchronie],
     classes: list[str],
-    collections: list[dict[str, object]],
     motifs: dict[str, list[Uchronie]],
     carte_monde_source: Path,
 ) -> str:
@@ -1477,7 +1404,7 @@ def page_accueil(
 <p class="surtitre">Histoires alternatives du monde</p>
 <h1>Ce qui aurait pu<br>advenir.</h1>
 <p class="intro">{len(uchronies)} divergences historiques imaginées, classées et développées en français — de la nuit d’Alésia aux capitales suspendues en orbite. Un canon resserré, une bibliothèque abondante, un atelier ouvert.</p>
-<div class="hero-actions"><button class="action" id="tirage-aleatoire" type="button">Scénario aléatoire</button><a class="action-secondaire" href="#catalogue">Catalogue intégral</a><span class="hero-chiffres">{developpes} scénarios développés · {len(collections)} collection(s) publiée(s)</span></div>
+<div class="hero-actions"><button class="action" id="tirage-aleatoire" type="button">Scénario aléatoire</button><a class="action-secondaire" href="#catalogue">Catalogue intégral</a><span class="hero-chiffres">{developpes} scénarios développés · {len(motifs)} motifs</span></div>
 <a class="tirage" id="tirage-resultat" href="#" hidden><span class="tirage-vignette"></span><span class="tirage-texte"><span class="meta">Le hasard propose · <span class="tirage-numero"></span></span><span class="tirage-titre"></span></span><span class="tirage-action">Lire →</span></a>
 </section>"""
     return "".join(
@@ -1485,7 +1412,7 @@ def page_accueil(
             hero,
             section_canon(rendu, uchronies),
             section_dernieres_publications(rendu, uchronies),
-            section_parcours(rendu, collections, motifs, {uchronie.slug_editorial: uchronie for uchronie in uchronies}),
+            section_parcours(rendu, motifs),
             section_carte_et_frise(uchronies, carte_monde_source),
             section_catalogue(rendu, uchronies, classes),
         )
@@ -1565,14 +1492,12 @@ def trouve_apparentes(
     rendu: Rendu,
     uchronie: Uchronie,
     par_slug_editorial: dict[str, Uchronie],
-    collections_par_slug: dict[str, list[dict[str, object]]],
     motifs: dict[str, list[Uchronie]],
 ) -> list[tuple[str, Uchronie]]:
     """Rassemble les voisins d'une fiche et la raison qui les rapproche d'elle.
 
-    Les rapprochements sont lus là où ils sont déclarés une seule fois — les
-    collections et les motifs — plutôt que recopiés dans chaque fiche. Un lien
-    explicite reste prioritaire lorsqu'une fiche en déclare un.
+    Les rapprochements sont lus dans les motifs plutôt que recopiés dans chaque
+    fiche. Un lien explicite reste prioritaire lorsqu'une fiche en déclare un.
     """
     voisins: dict[str, tuple[str, Uchronie]] = {}
 
@@ -1583,11 +1508,6 @@ def trouve_apparentes(
     for slug in uchronie.apparentes:
         if slug in par_slug_editorial:
             retiens("Scénario apparenté", par_slug_editorial[slug])
-    for collection in collections_par_slug.get(uchronie.slug_editorial, []):
-        raison = f"Collection · {collection.get('titre', '')}"
-        for membre in sorted(collection.get("membres", []), key=lambda valeur: valeur.get("position", 0)):
-            if isinstance(membre, dict) and str(membre.get("scenario")) in par_slug_editorial:
-                retiens(raison, par_slug_editorial[str(membre["scenario"])])
     for motif in uchronie.motifs:
         raison = f"Même motif · {rendu.libelle_motif(motif)}"
         for voisin in motifs.get(motif, []):
@@ -1599,11 +1519,10 @@ def apparentes_html(
     rendu: Rendu,
     uchronie: Uchronie,
     par_slug_editorial: dict[str, Uchronie],
-    collections_par_slug: dict[str, list[dict[str, object]]],
     motifs: dict[str, list[Uchronie]],
 ) -> str:
     """Rend les scénarios apparentés, chacun accompagné de ce qui le rapproche."""
-    voisins = trouve_apparentes(rendu, uchronie, par_slug_editorial, collections_par_slug, motifs)
+    voisins = trouve_apparentes(rendu, uchronie, par_slug_editorial, motifs)
     if not voisins:
         return ""
     cartes = "".join(
@@ -1699,14 +1618,14 @@ Prémisse de départ
 {premisse}
 
 1. Lis `README.md`, `schemas/fiche.schema.json`, `motifs.yaml`, le `fiche.yaml` existant et le scénario du dossier. Mets la fiche au schéma YAML v2 ; n'ajoute aucun champ hors schéma.
-2. Renseigne tous les champs de premier niveau requis : `schema_version: 2`, `numero`, `slug`, `titre`, `resume`, `date_divergence`, `precision_date`, `source_idee`, `publication`, `classement` et `relations`. Reprends le numéro et le slug existants ; n'en invente pas. Les trois listes `relations.variantes`, `relations.scenarios_apparentes` et `relations.collections` sont toujours présentes, même vides.
+2. Renseigne tous les champs de premier niveau requis : `schema_version: 2`, `numero`, `slug`, `titre`, `resume`, `date_divergence`, `precision_date`, `source_idee`, `publication`, `classement` et `relations`. Reprends le numéro et le slug existants ; n'en invente pas. Les deux listes `relations.variantes` et `relations.scenarios_apparentes` sont toujours présentes, même vides.
 3. Respecte les vocabulaires fermés du schéma : `source_idee.type` et son `support`, `publication.format`, `publication.statut`, `publication.niveau_editorial`, puis `classement.plausibilite`, `classement.echelle`, `classement.dominantes` et `classement.tonalites`. Si aucune autre origine n'est connue, `source_idee` vaut `type: originale` avec `auteur: moi`.
 4. Le `resume` et la `premisse_complete` doivent décrire le scénario réellement écrit, et non l'intention de départ. Relis le texte avant de les rédiger. Le résumé reste bref et précis : la divergence, puis sa conséquence principale.
 5. Détermine le véritable point de divergence — celui du chapitre I — et non la date où se déroule l'essentiel du récit. Vérifie-la lorsqu'il s'agit d'un fait réel. Utilise la date ISO la plus précise qui soit certaine, `AAAA`, `AAAA-MM` ou `AAAA-MM-JJ`, avec une année négative comme `-0052` pour 52 av. J.-C., et accorde `precision_date` : `annee`, `mois` ou `jour`. N'invente jamais un jour ni un mois.
 6. Ajoute un ou plusieurs `lieux_divergence` : le lieu exact, ou le plus représentatif, de l'événement divergent. Chaque entrée porte `nom`, `latitude` et `longitude` en degrés décimaux vérifiés, la latitude entre -90 et 90 et la longitude entre -180 et 180 ; `commune` et `pays` restent facultatifs. N'utilise pas un lieu vague quand un lieu précis est identifiable. Renseigne dans `entites.personnages` les personnes décisives du récit.
 7. Renseigne `classement` d'après le texte : la plausibilité, l'échelle, les dominantes et les tonalités que le scénario porte effectivement, pas celles qu'on aurait aimé lui donner.
 8. Ne promeus pas la fiche sans décision éditoriale explicite. En `bibliotheque` ou en `canon`, le bloc `editorial` est obligatoire : `question_centrale`, `singularite`, et des `motifs` pris parmi les identifiants déclarés dans `motifs.yaml` — n'en invente aucun, un motif inconnu fait échouer la vérification et la génération. `conflit_structurant` est vivement recommandé. Si la fiche est `a_revoir`, renseigne son bloc `revision` avec sa `categorie`, `format` ou `developpement`, et ses `problemes`.
-9. Relie la fiche au corpus. `relations.variantes` est directionnel : une variante pointe vers son scénario canonique. `relations.scenarios_apparentes` est réciproque : le lien se déclare dans les deux fiches. Une appartenance à une collection figure à la fois dans `relations.collections` et dans le fichier de la collection, sous `collections/`, dont les membres utilisent les slugs éditoriaux.
+9. Relie la fiche au corpus. `relations.variantes` est directionnel : une variante pointe vers son scénario canonique. `relations.scenarios_apparentes` est réciproque : le lien se déclare dans les deux fiches. Les proximités éditoriales ordinaires se déclarent dans `editorial.motifs`, avec un identifiant présent dans `motifs.yaml`.
 10. Crée une jaquette originale au format portrait, environ 2:3, évocatrice de cette uchronie et cohérente avec son époque. Ni titre, ni texte, ni logo, ni signature. Enregistre-la en PNG sous le nom `jaquette.png` dans le dossier du scénario ; le générateur conserve ce fichier source et publie automatiquement une version WebP redimensionnée. Si tu ne peux pas produire l'image, fournis un prompt d'image détaillé prêt à l'emploi et signale clairement que `jaquette.png` reste à créer.
 11. Ajoute un fichier `sources.md` dans le dossier lorsque le scénario s'appuie sur des faits vérifiables : sa bibliographie s'affiche au bas de la fiche.
 12. Vérifie avec `uchronies-verifier`, puis génère avec `uchronies-generer --sortie public`. Ne modifie jamais à la main `public/` ni `site_uchronies/`.
@@ -1741,7 +1660,7 @@ Méthode de reprise
 4. Réécris `scenario.md` en profondeur là où c'est nécessaire. Le résultat doit être un véritable scénario de 600 à 900 lignes, pas une succession de conséquences affirmées. Il commence exactement par `# {uchronie.titre}`, puis comprend un préambule en `##`, `# I. Le point de divergence — …` avec le socle réel et la divergence précise, des chapitres chronologiques de `# II.` à environ `# XII.`, `# État final — <date précise>`, puis `# Conclusion — Ce que la France a gagné, perdu et déformé`.
 5. Fais porter chaque bascule par des acteurs, des institutions, des contraintes matérielles et des choix datés. Distingue le réel de la branche alternative ; montre résistances, inerties, intérêts opposés, coûts et effets imprévus. Ne fais ni de la France le centre automatique du monde, ni d'une victoire une solution sans contrepartie. L'état final doit être situé à un jour donné et décrire concrètement institutions, société, économie, armée, place internationale et tensions ouvertes.
 6. Respecte le Markdown pris en charge : titres `#`, `##`, `###`, paragraphes, listes, citations, séparateurs, emphase, liens HTTP(S) et blocs de code. Pas de tableaux, pas de `####`, pas de HTML. Les chapitres du sommaire sont les titres `#` : ne les remplace pas par des `##`.
-7. Mets à jour `fiche.yaml` à partir du scénario corrigé, sans inventer de métadonnées. Vérifie le schéma v2, le résumé, la prémisse complète, la date et sa précision, les lieux et coordonnées, les personnages, le classement, les relations, l'éditorial et les collections. Conserve `numero`, `slug` et le niveau éditorial ; ne promeus jamais en `bibliotheque` ou en `canon` sans décision éditoriale explicite. Mets `publication.format` à `scenario`, `publication.statut` à `publie` et `publication.date_revision` à la date réelle de la reprise ; si la remise à niveau est complète, retire le bloc `revision` devenu caduc.
+7. Mets à jour `fiche.yaml` à partir du scénario corrigé, sans inventer de métadonnées. Vérifie le schéma v2, le résumé, la prémisse complète, la date et sa précision, les lieux et coordonnées, les personnages, le classement, les relations, l'éditorial et les motifs. Conserve `numero`, `slug` et le niveau éditorial ; ne promeus jamais en `bibliotheque` ou en `canon` sans décision éditoriale explicite. Mets `publication.format` à `scenario`, `publication.statut` à `publie` et `publication.date_revision` à la date réelle de la reprise ; si la remise à niveau est complète, retire le bloc `revision` devenu caduc.
 8. Complète ou corrige `sources.md` quand le scénario s'appuie sur des faits vérifiables. Assure-toi qu'une `jaquette.png` portrait, originale, sans texte ni logo, existe et correspond au scénario ; crée-la si elle manque. Ne touche jamais manuellement à `public/` ni à `site_uchronies/`.
 9. Lance, dans cet ordre, `uchronies-verifier`, `ruff check .`, `ruff format --check .`, `python -m pytest`, puis `uchronies-generer --sortie public`. Inspecte la page générée de cette fiche pour contrôler le sommaire, les accents et les liens. Corrige tout échec avant de terminer.
 
@@ -1760,7 +1679,6 @@ def page_fiche(
     rendu: Rendu,
     uchronie: Uchronie,
     par_slug_editorial: dict[str, Uchronie],
-    collections_par_slug: dict[str, list[dict[str, object]]],
     motifs: dict[str, list[Uchronie]],
 ) -> str:
     """Assemble une fiche : en-tête éditorial, sommaire, texte et apparentés."""
@@ -1773,16 +1691,6 @@ def page_fiche(
         f'alt="Jaquette du scénario : {html.escape(uchronie.titre, quote=True)}">'
         f"<figcaption>Jaquette du scénario</figcaption></figure>"
         if jaquette
-        else ""
-    )
-    liens_collections = collections_par_slug.get(uchronie.slug_editorial, [])
-    collections_html = (
-        "".join(
-            f'<p class="lien-collection"><a href="../collections/{html.escape(str(collection["id"]), quote=True)}.html">'
-            f"→ Voir la collection «&nbsp;{html.escape(str(collection['titre']))}&nbsp;»</a></p>"
-            for collection in liens_collections
-        )
-        if liens_collections
         else ""
     )
     sources_html = (
@@ -1843,70 +1751,54 @@ def page_fiche(
 {sources_html}
 </div>
 </div>
-{apparentes_html(rendu, uchronie, par_slug_editorial, collections_par_slug, motifs)}
-{collections_html}
+{apparentes_html(rendu, uchronie, par_slug_editorial, motifs)}
 {coulisses}
-</article>"""
-
-
-def page_collection(
-    collection: dict[str, object], membres: list[tuple[dict[str, object], Uchronie]], rendu: Rendu
-) -> str:
-    """Assemble la page d'une collection éditoriale."""
-    niveau = str(collection.get("niveau_editorial", "atelier"))
-    motif = collection.get("motif")
-    parcours_lie = (
-        f'<p class="lien-parcours">Cette collection approfondit le motif <a href="{rendu.lien_parcours(motif)}">'
-        f"{html.escape(rendu.libelle_motif(motif))}</a>.</p>"
-        if isinstance(motif, str)
-        else ""
-    )
-    elements = "".join(
-        f'<li><a href="../scenarios/{uchronie.slug}.html">{html.escape(uchronie.titre)}</a>'
-        f" — {html.escape(str(membre.get('role', '')))}</li>"
-        for membre, uchronie in membres
-    )
-    return f"""<article class="collection">
-<p class="fil"><a href="../index.html">Accueil</a> · <a href="../index.html#parcours">Parcours</a> · <span>Collection</span></p>
-<p class="meta">Collection · {html.escape(str(collection.get("type", "")))} <span class="badge badge-{niveau}">{LIBELLES_NIVEAU.get(niveau, niveau)}</span></p>
-<h1>{html.escape(str(collection.get("titre", "")))}</h1>
-<p class="resume">{html.escape(str(collection.get("resume", "")))}</p>
-<p class="meta-collection">Présentation : {html.escape(str(collection.get("presentation", "")))} · Niveau éditorial : {html.escape(niveau)}</p>
-<section><h2>Question centrale</h2><p class="question">{html.escape(str(collection.get("question_centrale", "")))}</p></section>
-{parcours_lie}
-<section><h2>Scénarios</h2><ol class="liste-membres">{elements}</ol></section>
-<div class="grille-affiches">{"".join(rendu.affiche(uchronie) for _, uchronie in membres)}</div>
 </article>"""
 
 
 def page_parcours(
     motif: str,
     membres: list[Uchronie],
-    collections_liees: list[dict[str, object]],
     rendu: Rendu,
 ) -> str:
-    """Assemble la page d'un parcours dérivé d'un motif structurant."""
-    collections_html = "".join(
-        f"""<a class="collection-liee" href="{rendu.prefixe}collections/{html.escape(str(collection["id"]), quote=True)}.html">
-<p class="meta">Collection · {html.escape(str(collection.get("type", "")))}</p>
-<h3>{html.escape(str(collection.get("titre", "")))}</h3>
-<p>{html.escape(str(collection.get("resume", "")))}</p>
-<p class="compteur">{len(collection.get("membres", []))} scénarios en {html.escape(str(collection.get("presentation", "")))}</p></a>"""
-        for collection in collections_liees
-    )
-    bloc_collections = (
-        f'<section class="parcours-collections"><h2>Collections dans ce parcours</h2><div class="grille-collections-liees">{collections_html}</div></section>'
-        if collections_html
+    """Assemble la page d'un motif, avec sa sélection éditoriale éventuelle."""
+    declaration = rendu.motifs[motif]
+    selection = [
+        (membre, next(uchronie for uchronie in membres if uchronie.slug_editorial == membre.scenario))
+        for membre in sorted(declaration.selection, key=lambda membre: membre.position)
+    ]
+    selection_slugs = {uchronie.slug_editorial for _, uchronie in selection}
+    autres = [uchronie for uchronie in membres if uchronie.slug_editorial not in selection_slugs]
+    question = (
+        f'<section class="question-motif"><h2>Question centrale</h2><p class="question">{html.escape(declaration.question)}</p></section>'
+        if declaration.resume
         else ""
     )
+    selection_html = (
+        f'<section class="selection-motif"><h2>Sélection éditoriale</h2><p class="compteur">{len(selection)} scénarios en {html.escape(declaration.presentation or "parcours")}</p><div class="grille">'
+        + "".join(rendu.carte(uchronie, membre.role) for membre, uchronie in selection)
+        + "</div></section>"
+        if selection
+        else ""
+    )
+    autres_html = (
+        '<section class="autres-motifs"><h2>Autres scénarios liés à ce motif</h2><div class="grille">'
+        + "".join(rendu.carte(uchronie) for uchronie in autres)
+        + "</div></section>"
+        if selection and autres
+        else ""
+    )
+    toutes_cartes = "".join(rendu.carte(uchronie) for uchronie in membres) if not selection else ""
     return f"""<article class="parcours-page">
-<p class="fil"><a href="../index.html">Accueil</a> · <a href="../index.html#parcours">Parcours</a> · <span>Motif</span></p>
-<p class="meta">Parcours thématique · motif structurant</p>
-<h1>{html.escape(rendu.libelle_motif(motif))}</h1>
-<p class="resume">{html.escape(rendu.question_motif(motif))}</p>
+<p class="fil"><a href="../index.html">Accueil</a> · <a href="../index.html#motifs">Motifs</a> · <span>Motif</span></p>
+<p class="meta">Motif structurant <span class="badge badge-{declaration.niveau_editorial}">{LIBELLES_NIVEAU.get(declaration.niveau_editorial, declaration.niveau_editorial)}</span></p>
+<h1>{html.escape(declaration.titre)}</h1>
+<p class="resume">{html.escape(rendu.resume_motif(motif))}</p>
+{question}
 <p class="compteur">{len(membres)} scénarios, du plus ancien point de divergence au plus récent</p>
-{bloc_collections}
-<div class="grille">{"".join(rendu.carte(uchronie) for uchronie in membres)}</div>
+{selection_html}
+{autres_html}
+<div class="grille">{toutes_cartes}</div>
 </article>"""
 
 
@@ -2013,51 +1905,39 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
     carte_monde_source = racine / "donnees" / "ne_110m_land.geojson"
     uchronies = charge_uchronies(source)
     classes = charge_classes(source)
-    collections = charge_collections_editoriales(source)
     vocabulaire_motifs = charge_motifs(source)
     verifie_motifs(uchronies, vocabulaire_motifs)
-    verifie_motifs_collections(collections, vocabulaire_motifs)
-    verifie_couvertures_parcours(vocabulaire_motifs, collections, couvertures_parcours_source_dir)
+    verifie_couvertures_parcours(vocabulaire_motifs, couvertures_parcours_source_dir)
     if not classes:
         raise RuntimeError("Aucune classe n'a été trouvée.")
     sortie.mkdir(parents=True, exist_ok=True)
     version_assets = ecrit_ressources(sortie, ressources_source_dir)
     jaquettes = copie_jaquettes(uchronies, sortie, jaquettes_defaut_dir)
-    couvertures_parcours, couvertures_collections = copie_couvertures_parcours(
-        vocabulaire_motifs, collections, sortie, couvertures_parcours_source_dir
-    )
+    couvertures_parcours = copie_couvertures_parcours(vocabulaire_motifs, sortie, couvertures_parcours_source_dir)
     jaquette_accueil = next(
         (uchronie for uchronie in uchronies if jaquette_partageable(uchronie, jaquettes_defaut_dir)), None
     )
     image_accueil = f"{url_site()}/{jaquettes[jaquette_accueil.slug].chemin}" if jaquette_accueil else None
 
     par_slug_editorial = {uchronie.slug_editorial: uchronie for uchronie in uchronies}
-    collections_par_slug: dict[str, list[dict[str, object]]] = {}
-    for collection in collections:
-        for membre in collection.get("membres", []):
-            if isinstance(membre, dict) and isinstance(membre.get("scenario"), str):
-                collections_par_slug.setdefault(membre["scenario"], []).append(collection)
     motifs = parcours_par_motif(uchronies, vocabulaire_motifs)
-    collections_par_motif: dict[str, list[dict[str, object]]] = {}
-    for collection in collections:
-        motif = collection.get("motif")
-        if isinstance(motif, str):
-            motifs.setdefault(motif, [])
-            collections_par_motif.setdefault(motif, []).append(collection)
 
     pages = sortie / "scenarios"
     nettoie_pages(pages, {uchronie.slug for uchronie in uchronies})
     pages_collections = sortie / "collections"
-    nettoie_pages(pages_collections, {str(collection["id"]) for collection in collections if "id" in collection})
+    redirections_collections = {
+        redirection: motif.identifiant for motif in vocabulaire_motifs.values() for redirection in motif.redirections
+    }
+    nettoie_pages(pages_collections, set(redirections_collections))
     pages_parcours = sortie / "parcours"
     nettoie_pages(pages_parcours, {slugifie(motif) for motif in motifs})
 
-    rendu_fiche = Rendu(jaquettes, vocabulaire_motifs, couvertures_parcours, couvertures_collections, "../")
+    rendu_fiche = Rendu(jaquettes, vocabulaire_motifs, couvertures_parcours, "../")
     for uchronie in uchronies:
         (pages / f"{uchronie.slug}.html").write_text(
             page_html(
                 uchronie.titre,
-                page_fiche(rendu_fiche, uchronie, par_slug_editorial, collections_par_slug, motifs),
+                page_fiche(rendu_fiche, uchronie, par_slug_editorial, motifs),
                 uchronie.resume,
                 f"scenarios/{uchronie.slug}.html",
                 f"{url_site()}/{jaquettes[uchronie.slug].chemin}"
@@ -2070,25 +1950,20 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
             encoding="utf-8",
         )
 
-    for collection in collections:
-        membres = []
-        for membre in sorted(collection.get("membres", []), key=lambda valeur: valeur.get("position", 0)):
-            if not isinstance(membre, dict):
-                continue
-            uchronie = par_slug_editorial.get(str(membre.get("scenario")))
-            if uchronie:
-                membres.append((membre, uchronie))
-        identifiant = str(collection["id"])
-        (pages_collections / f"{identifiant}.html").write_text(
+    for ancienne_collection, motif in redirections_collections.items():
+        titre = rendu_fiche.libelle_motif(motif)
+        cible = f"../parcours/{slugifie(motif)}.html"
+        (pages_collections / f"{ancienne_collection}.html").write_text(
             page_html(
-                str(collection.get("titre", identifiant)),
-                page_collection(collection, membres, rendu_fiche),
-                str(collection.get("resume", "")),
-                f"collections/{identifiant}.html",
+                titre,
+                f'<article class="parcours-page"><p>Cette adresse a rejoint le motif <a href="{cible}">{html.escape(titre)}</a>.</p></article>',
+                f"Redirection vers le motif « {titre} ».",
+                f"collections/{ancienne_collection}.html",
                 None,
                 "../",
                 version_assets,
-                "parcours",
+                "motifs",
+                cible,
             ),
             encoding="utf-8",
         )
@@ -2098,22 +1973,22 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
         (pages_parcours / f"{identifiant}.html").write_text(
             page_html(
                 rendu_fiche.libelle_motif(motif),
-                page_parcours(motif, membres, collections_par_motif.get(motif, []), rendu_fiche),
+                page_parcours(motif, membres, rendu_fiche),
                 f"Les {len(membres)} scénarios que traverse le motif « {rendu_fiche.libelle_motif(motif)} ».",
                 f"parcours/{identifiant}.html",
                 None,
                 "../",
                 version_assets,
-                "parcours",
+                "motifs",
             ),
             encoding="utf-8",
         )
 
-    rendu_accueil = Rendu(jaquettes, vocabulaire_motifs, couvertures_parcours, couvertures_collections)
+    rendu_accueil = Rendu(jaquettes, vocabulaire_motifs, couvertures_parcours)
     (sortie / "index.html").write_text(
         page_html(
             "Atlas des uchronies",
-            page_accueil(rendu_accueil, uchronies, classes, collections, motifs, carte_monde_source),
+            page_accueil(rendu_accueil, uchronies, classes, motifs, carte_monde_source),
             "Atlas de divergences historiques imaginées, classées et développées en français.",
             "",
             image_accueil,

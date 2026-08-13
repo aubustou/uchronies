@@ -101,7 +101,7 @@ code { background:var(--code); padding:2px 6px; border-radius:4px; font-size:0.9
 .affiche .meta { margin-top:12px; }
 .affiche-titre { display:block; margin-top:5px; font:400 1.08rem/1.3 Georgia,serif; }
 
-/* Parcours et collections */
+/* Motifs */
 .grille-parcours { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:26px; }
 .parcours { display:flex; flex-direction:column; overflow:hidden; background:var(--panneau); border:1px solid var(--bordure); border-radius:12px; color:inherit; text-decoration:none; }
 .parcours:hover { border-color:var(--accent); color:inherit; }
@@ -146,14 +146,18 @@ code { background:var(--code); padding:2px 6px; border-radius:4px; font-size:0.9
 .classe h3 { border-bottom:1px solid var(--bordure); padding-bottom:10px; font-size:1.3rem; }
 .classe-vide { color:var(--doux); }
 .grille { display:grid; grid-template-columns:repeat(auto-fill,minmax(268px,1fr)); gap:16px; }
-.carte { display:block; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; padding:18px 19px; color:inherit; text-decoration:none; transition:transform .15s,border-color .15s; }
+.carte { display:grid; grid-template-columns:76px minmax(0,1fr); gap:15px; align-items:start; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; padding:14px; color:inherit; text-decoration:none; transition:transform .15s,border-color .15s; }
 .carte:hover { transform:translateY(-3px); border-color:var(--accent); color:inherit; }
+.carte-visuel { display:block; overflow:hidden; border-radius:5px; background:var(--champ); }
+.carte-image { display:block; width:100%; aspect-ratio:2/3; object-fit:cover; }
+.carte-corps { display:block; min-width:0; }
+.carte-role { display:block; margin-bottom:5px; color:var(--accent); font:700 0.7rem system-ui,sans-serif; letter-spacing:0.08em; text-transform:uppercase; }
 .carte-titre { display:block; margin:8px 0; font:400 1.12rem/1.3 Georgia,serif; }
 .carte-resume { display:block; color:var(--doux); font-size:0.9rem; }
 .etat { display:block; margin-top:14px; color:var(--sourdine); font:700 0.68rem system-ui,sans-serif; letter-spacing:0.1em; text-transform:uppercase; }
 
 /* Fiche */
-.fiche, .collection, .parcours-page { max-width:100%; }
+.fiche, .parcours-page { max-width:100%; }
 .fiche-tete { display:grid; grid-template-columns:1fr 300px; gap:48px; align-items:start; }
 .fiche-tete h1 { margin:14px 0 0; font-size:clamp(2.2rem,4vw,3.4rem); line-height:1.12; letter-spacing:-0.01em; }
 .fiche-tete .meta { display:flex; gap:10px; align-items:center; flex-wrap:wrap; letter-spacing:0.18em; }
@@ -201,18 +205,9 @@ code { background:var(--code); padding:2px 6px; border-radius:4px; font-size:0.9
 .voisin:hover { border-color:var(--accent); color:inherit; }
 .voisin-image { width:52px; height:78px; object-fit:cover; border-radius:4px; flex:none; }
 .voisin-titre { display:block; margin-top:5px; font:400 1.05rem/1.3 Georgia,serif; }
-.lien-collection, .lien-parcours { margin:22px 0 0; font:600 0.9rem system-ui,sans-serif; }
-.lien-collection a, .lien-parcours a { text-decoration:none; }
-.liste-membres { color:var(--doux); }
-.meta-collection { color:var(--sourdine); font:0.88rem system-ui,sans-serif; }
-.parcours-collections { margin:42px 0; border-top:1px solid var(--bordure); padding-top:28px; }
-.parcours-collections h2 { margin:0 0 18px; font-size:1.45rem; }
-.grille-collections-liees { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
-.collection-liee { display:block; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; padding:18px 20px; color:inherit; text-decoration:none; }
-.collection-liee:hover { border-color:var(--accent); color:inherit; }
-.collection-liee h3 { margin:8px 0; font-size:1.1rem; }
-.collection-liee p:not(.meta):not(.compteur) { color:var(--doux); font-size:0.9rem; }
-.collection-liee .compteur { display:block; margin-top:12px; }
+.question-motif, .selection-motif, .autres-motifs { margin-top:36px; }
+.question-motif h2, .selection-motif h2, .autres-motifs h2 { margin-bottom:14px; font-size:1.45rem; }
+.selection-motif, .autres-motifs { border-top:1px solid var(--bordure); padding-top:28px; }
 .coulisses { margin-top:48px; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; padding:16px 20px; }
 .coulisses summary { color:var(--sourdine); cursor:pointer; font:700 0.85rem system-ui,sans-serif; }
 .coulisses-corps { margin-top:16px; color:var(--doux); font:0.9rem system-ui,sans-serif; display:grid; gap:12px; justify-items:start; }

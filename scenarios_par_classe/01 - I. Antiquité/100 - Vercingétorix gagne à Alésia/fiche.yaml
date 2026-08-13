@@ -42,8 +42,6 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections:
-  - naissances-alternatives-de-la-france
 editorial:
   question_centrale: Une victoire militaire peut-elle transformer une coalition gauloise en État durable ?
   singularite: 'La victoire ne crée pas immédiatement une Gaule unifiée : elle ouvre une crise institutionnelle.'
@@ -52,3 +50,4 @@ editorial:
   - victoire-empoisonnee
   - confederation-instable
   - imitation-de-l-adversaire
+  - naissances-alternatives-de-la-france

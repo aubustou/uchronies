@@ -15,5 +15,8 @@ premisse_complete: >-
   donnent à un individu le vocabulaire, la posture et la légitimité attendus.
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: XIII, periode: La France des années 2020}
-editorial: {motifs: [homme-providentiel]}
-relations: {variantes: [], scenarios_apparentes: [], collections: [deux-theories-de-l-homme-providentiel]}
+editorial:
+  motifs:
+  - homme-providentiel
+  - deux-theories-de-l-homme-providentiel
+relations: {variantes: [], scenarios_apparentes: []}

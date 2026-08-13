@@ -38,8 +38,6 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections:
-  - naissances-alternatives-de-la-france
 editorial:
   question_centrale: Que devient une puissance qui refuse volontairement de s’étendre ?
   singularite: Le renoncement n’est pas une faiblesse subie mais une doctrine transmise de règne en règne.
@@ -47,3 +45,4 @@ editorial:
   motifs:
   - idee-devenue-institution
   - centre-contre-peripherie
+  - naissances-alternatives-de-la-france

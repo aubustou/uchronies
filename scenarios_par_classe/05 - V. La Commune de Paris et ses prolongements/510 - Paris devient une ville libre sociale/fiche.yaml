@@ -44,7 +44,9 @@ publication:
 classement:
   classe: V
   periode: La Commune de Paris et ses prolongements
+editorial:
+  motifs:
+  - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections: [ordre-et-liberte-liberte-et-ordre]

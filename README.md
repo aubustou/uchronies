@@ -23,8 +23,7 @@ Pour contribuer au générateur, installez aussi les outils de qualité et de te
 | --- | --- | --- |
 | Accueil | `index.html` | Canon, dernières publications, parcours, carte et frise, catalogue intégral filtrable |
 | Fiche | `scenarios/<classe>-<numero>.html` | Couche éditoriale, sommaire du scénario, texte, scénarios apparentés |
-| Collection | `collections/<id>.html` | Une collection déclarée dans `collections/*.yaml` |
-| Parcours | `parcours/<motif>.html` | Les scénarios que traverse un même motif structurant |
+| Motif | `parcours/<motif>.html` | Les scénarios que traverse un même motif structurant, avec une sélection éditoriale éventuelle |
 | Atelier | `atelier.html` | Diagnostics, index filtrable des fiches en chantier et fabrique du site |
 
 L'accueil hiérarchise les fiches selon `publication.niveau_editorial` :
@@ -35,11 +34,10 @@ L'accueil hiérarchise les fiches selon `publication.niveau_editorial` :
   est également `mise_en_avant` ;
 * `atelier` reste accessible par le catalogue intégral et par la page Atelier.
 
-Les parcours sont dérivés des `editorial.motifs` ; l'accueil n'annonce que les
-motifs partagés par au moins deux scénarios. Une collection peut préciser
-`motif` pour approfondir l'un de ces parcours : l'accueil les fusionne alors
-en une carte unique, et la page du motif réunit le parcours transversal et le
-cycle éditorial ordonné.
+Les parcours sont dérivés des `editorial.motifs`. L'accueil annonce les motifs
+partagés par au moins deux scénarios, ainsi que ceux qui portent une sélection
+éditoriale ordonnée. Un seul motif peut donc être à la fois transversal et
+curaté : il n'existe pas de seconde famille de collections.
 
 La page `atelier.html` est accessible depuis la navigation et le pied de page
 de toutes les pages. Elle montre les fiches à reprendre, puis l'index des
@@ -48,11 +46,10 @@ la même barre de filtres que le catalogue : recherche, facettes Statut et
 Période, et compteur vivant. C'est le chemin d'accès aux deux prompts de
 production, qui sont générés dans les coulisses de chaque fiche.
 
-Les « scénarios apparentés » d'une fiche sont eux aussi déduits : ils viennent
-des collections auxquelles elle appartient et des motifs qu'elle partage,
-c'est-à-dire de listes déclarées une seule fois. Une fiche n'a donc rien à
-recopier pour être reliée à ses voisines, et chaque carte affiche ce qui les
-rapproche. `relations.scenarios_apparentes` reste disponible pour un
+Les « scénarios apparentés » d'une fiche sont eux aussi déduits des motifs
+qu'elle partage, c'est-à-dire de listes déclarées une seule fois. Une fiche n'a
+donc rien à recopier pour être reliée à ses voisines, et chaque carte affiche ce
+qui les rapproche. `relations.scenarios_apparentes` reste disponible pour un
 rapprochement qu'aucune liste n'exprime ; il est alors réciproque et prioritaire.
 
 ## Ajouter un scénario développé
@@ -179,7 +176,7 @@ precision_date: annee
 source_idee: {type: originale, auteur: moi}
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: I, plausibilite: historique, echelle: francaise, dominantes: [politique]}
-relations: {variantes: [], scenarios_apparentes: [], collections: []}
+relations: {variantes: [], scenarios_apparentes: []}
 premisse_complete: |-
   Une version détaillée, facultative, de la divergence.
 lieux_divergence:
@@ -217,7 +214,7 @@ ce tableau est refusé par `uchronies-verifier`.
 | --- | --- | --- | --- |
 | `schema_version` | oui | `2` | Version du contrat. |
 | `numero` | oui | chiffres | Numéro unique ; la centaine correspond à la classe. |
-| `slug` | oui | minuscules et tirets | Identifiant éditorial, cible des relations et des collections. Les URL restent `<classe>-<numero>`. |
+| `slug` | oui | minuscules et tirets | Identifiant éditorial, cible des relations. Les URL restent `<classe>-<numero>`. |
 | `titre` | oui | texte | Titre affiché. |
 | `resume` | oui | texte | Divergence et conséquence principale, en une ou deux phrases. |
 | `date_divergence` | oui | `AAAA`, `AAAA-MM`, `AAAA-MM-JJ`, année négative | Alimente la frise, les filtres de période et la date affichée. |
@@ -225,7 +222,7 @@ ce tableau est refusé par `uchronies-verifier`.
 | `source_idee` | oui | bloc | Origine de l'idée. |
 | `publication` | oui | bloc | Statut et niveau éditorial. |
 | `classement` | oui | bloc | Classe et vocabulaires de filtre. |
-| `relations` | oui | bloc | Liens vers d'autres fiches et collections. |
+| `relations` | oui | bloc | Liens explicites vers d'autres fiches. |
 | `premisse_complete` | non | texte | Version développée de la prémisse ; à défaut, le site affiche `resume`. |
 | `lieux_divergence` | non | liste de blocs | Points géographiques portés par la mappemonde. |
 | `editorial` | non | bloc | Couche éditoriale ; obligatoire en `bibliotheque` et en `canon`. |
@@ -263,7 +260,7 @@ Toute valeur hors de ces listes fait échouer la validation.
 | `publication` | `format`, `statut`, `niveau_editorial` (requis), `mise_en_avant`, `date_creation`, `date_revision` | `mise_en_avant` choisit la vedette du canon et la bande voisine. « Dernières publications » suit automatiquement la dernière modification Git du dossier ; les deux dates servent de repli hors dépôt Git. |
 | `classement` | `classe` (requis), `periode`, `plausibilite`, `echelle`, `dominantes`, `tonalites` | `classe` est le chiffre romain de la classe ; `periode` est son libellé. |
 | `editorial` | `question_centrale`, `singularite`, `conflit_structurant`, `motifs` | `question_centrale`, `singularite` et `motifs` deviennent requis en `bibliotheque` et en `canon` ; `conflit_structurant` reste facultatif partout. |
-| `relations` | `variantes`, `scenarios_apparentes`, `collections` (les trois requis, éventuellement vides) | `variantes` est orienté ; `scenarios_apparentes` est réciproque ; `collections` doit refléter les collections qui citent la fiche. |
+| `relations` | `variantes`, `scenarios_apparentes` (les deux requis, éventuellement vides) | `variantes` est orienté ; `scenarios_apparentes` est réciproque. |
 | `revision` | `categorie`, `priorites`, `problemes` | Diagnostic affiché par la page Atelier. |
 | `lieux_divergence[]` | `nom`, `latitude`, `longitude` (requis), `commune`, `pays` | Latitude entre -90 et 90, longitude entre -180 et 180. |
 | `entites.personnages` | liste de textes non vides | Personnages décisifs, affichés dans la ligne de faits de la fiche. |
@@ -304,12 +301,10 @@ code. Chaque motif y porte son titre affiché et la question qui ouvre sa page
 de parcours ; un motif employé par une fiche mais absent de ce fichier fait
 échouer `uchronies-verifier` et la génération.
 
-Un motif ou une collection peut aussi déclarer une `couverture`, le nom d'un
-PNG versionné dans `assets/parcours/`. Le générateur conserve ce PNG source et
-publie un WebP redimensionné dans `assets/parcours/` de la sortie ; sans
-couverture dédiée, la carte emploie la jaquette représentative d'un de ses
-scénarios. Sur un parcours fusionné, la couverture du motif est prioritaire,
-puis celle de sa collection.
+Un motif peut aussi déclarer une `couverture`, le nom d'un PNG versionné dans
+`assets/parcours/`. Le générateur conserve ce PNG source et publie un WebP
+redimensionné dans `assets/parcours/` de la sortie ; sans couverture dédiée, la
+carte emploie la jaquette représentative d'un de ses scénarios.
 
 ```yaml
 - id: victoire-empoisonnee
@@ -330,24 +325,23 @@ revision:
   priorites: ["Donner un état final daté et des tensions encore ouvertes."]
 ```
 
-## Collections éditoriales
+## Motifs structurants
 
-Les collections sont déclarées dans `collections/*.yaml` et référencent les
-slugs éditoriaux des fiches, sans modifier leurs URL historiques
-`scenarios/<classe>-<numero>.html`. Une collection doit contenir au moins deux
-membres, avec un ordre et un rôle :
+Les motifs sont déclarés dans `motifs.yaml` et référencent les slugs éditoriaux
+des fiches, sans modifier leurs URL historiques
+`scenarios/<classe>-<numero>.html`. Un motif peut recevoir une `selection`
+éditoriale d'au moins deux scénarios, avec un ordre et un rôle ; les membres de
+cette sélection déclarent aussi le motif dans leur `editorial.motifs`.
 
 ```yaml
-id: "exemple-de-cycle"
-type: "diptyque"
-titre: "Un cycle éditorial"
+id: "exemple-de-motif"
+titre: "Un motif éditorial"
 resume: "Deux scénarios qui se répondent."
-question_centrale: "Quelle contradiction les relie ?"
+question: "Quelle contradiction les relie ?"
 presentation: "miroir"
 niveau_editorial: "canon"
-motif: "victoire-empoisonnee" # facultatif : fusionne la collection et ce parcours sur l'accueil
 couverture: "un-cycle-editorial.png" # facultatif : PNG dans assets/parcours/
-membres:
+selection:
   - scenario: "premier-scenario"
     position: 1
     role: "Première réponse"
@@ -356,10 +350,10 @@ membres:
     role: "Réponse opposée"
 ```
 
-Chaque membre doit aussi déclarer l'identifiant de la collection dans
-`relations.collections`. Le contrat est disponible dans
-[le schéma des collections](schemas/collection.schema.json), un brouillon JSON
-Schema 2020-12 utilisable par les éditeurs et outils de validation.
+`redirections` est facultatif : il contient les identifiants des anciennes
+collections dont les URL `collections/<id>.html` doivent être redirigées vers
+ce motif. Ce mécanisme ne sert qu'à préserver les liens historiques ; le
+modèle éditorial courant ne contient que des motifs.
 
 `relations.variantes` est orienté : une variante désigne son scénario canonique,
 sans lien de retour. `relations.scenarios_apparentes` est au contraire réciproque

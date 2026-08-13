@@ -1,52 +1,436 @@
 - id: idee-devenue-institution
   titre: Idée devenue institution
   question: L’idée devient institution ; l’institution échappe à ses fondateurs.
-
 - id: savoir-marginal
   titre: Savoir marginal
   question: Que devient un savoir tenu à l’écart jusqu’au jour où il devient indispensable ?
-
 - id: gardien-de-continuite
   titre: Gardien de continuité
   question: Qui conserve les idées qu’une époque ne sait pas encore employer ?
-
 - id: empire-des-flux
-  titre: Empire des flux
-  question: Gouverner par les réseaux plutôt que par la possession du territoire.
+  titre: Les empires des flux
+  question: Gouverne-t-on davantage par les circulations que par la possession des territoires ?
   couverture: empire-des-flux.png
-
+  resume: Le pouvoir se déplace vers ceux qui contrôlent les routes, les réseaux et les passages.
+  presentation: constellation
+  niveau_editorial: atelier
+  selection:
+  - scenario: le-reseau-ferroviaire-francais-nest-pas-centre-sur-paris
+    position: 1
+    role: Le rail redistribue les centres de pouvoir.
+  - scenario: ferdinand-de-lesseps-reussit-le-canal-de-panama
+    position: 2
+    role: Le canal devient une puissance mondiale.
+  - scenario: la-commune-survit-grace-aux-egouts
+    position: 3
+    role: Le sous-sol tient lieu de territoire.
+  - scenario: la-compagnie-universelle-des-infrastructures-developpe-lascenseur-spatial-a-kourou
+    position: 4
+    role: L’orbite devient une infrastructure souveraine.
+  redirections:
+  - empires-des-flux
 - id: centre-contre-peripherie
   titre: Centre contre périphérie
   question: Où se tient le pouvoir lorsque le centre cesse d’être évident ?
-
 - id: reussite-devenue-catastrophe
   titre: Réussite devenue catastrophe
   question: Que devient un pays qui obtient exactement ce qu’il voulait ?
-
 - id: homme-providentiel
   titre: Homme providentiel
   question: L’homme produit-il les événements, ou les événements produisent-ils l’homme ?
-
 - id: incarnation-nationale
   titre: Incarnation nationale
   question: Une nation peut-elle survivre en devenant un personnage ?
-
 - id: retour-du-fondateur
   titre: Retour du fondateur
   question: Que fait un régime dont le fondateur refuse de disparaître ?
-
 - id: victoire-empoisonnee
   titre: Victoire empoisonnée
   question: Que coûte une victoire à ceux qui l’ont remportée ?
-
 - id: confederation-instable
   titre: Confédération instable
   question: Une alliance de circonstance peut-elle devenir un État ?
-
 - id: imitation-de-l-adversaire
   titre: Imitation de l’adversaire
   question: Faut-il emprunter les méthodes de son ennemi pour lui résister ?
-
 - id: musique-autrement
   titre: Musique autrement
   question: Que devient une culture lorsqu’un de ses langages musicaux les plus féconds lui manque ?
+- id: christianismes-que-les-conciles-ont-empeches
+  titre: Les christianismes que les conciles ont empêchés
+  question: Que devient le christianisme lorsque ses conciles tranchent autrement — ou refusent de trancher ?
+  resume: Les définitions doctrinales et disciplinaires des grands conciles deviennent des bifurcations plutôt que des évidences.
+  presentation: constellation
+  niveau_editorial: atelier
+  selection:
+  - scenario: arius-gagne
+    position: 1
+    role: Nicée consacre une autre orthodoxie.
+  - scenario: constantinople-obtient-la-primaute-sur-rome
+    position: 2
+    role: L’Empire redéfinit le centre chrétien.
+  - scenario: nestorius-l-emporte
+    position: 3
+    role: Éphèse inverse son verdict.
+  - scenario: le-monophysisme-devient-doctrine-imperiale
+    position: 4
+    role: Chalcédoine installe une autre doctrine impériale.
+  - scenario: le-clerge-devient-hereditaire
+    position: 5
+    role: Un canon transforme les charges en caste.
+  redirections:
+  - christianismes-que-les-conciles-ont-empeches
+- id: deux-theories-de-l-homme-providentiel
+  titre: Deux théories de l’homme providentiel
+  question: L’homme produit-il les événements, ou les événements produisent-ils l’homme ?
+  resume: Deux hypothèses opposées examinent si une personne exceptionnelle impose le cours des événements, ou si une crise
+    la fabrique.
+  presentation: miroir
+  niveau_editorial: atelier
+  selection:
+  - scenario: l-homme-cree-les-evenements
+    position: 1
+    role: L’individu impose sa trajectoire.
+  - scenario: les-evenements-creent-de-gaulle
+    position: 2
+    role: La crise produit sa figure providentielle.
+  redirections:
+  - deux-theories-de-l-homme-providentiel
+- id: etat-et-impossible
+  titre: L’État et l’impossible
+  question: Jusqu’où un État peut-il devenir efficace sans devenir autre chose qu’un État ?
+  resume: L’État intègre des méthodes, des savoirs et des techniques qui excèdent son administration ordinaire.
+  presentation: constellation
+  niveau_editorial: atelier
+  selection:
+  - scenario: lavoisier-prend-le-controle-scientifique-de-la-revolution
+    position: 1
+    role: La mesure devient gouvernement.
+  - scenario: jacques-bergier-devient-leminence-grise-de-la-france
+    position: 2
+    role: Le signal faible entre dans l’appareil d’État.
+  - scenario: la-france-devient-le-premier-etat-gouverne-par-internet
+    position: 3
+    role: Le gouvernement devient plateforme.
+  - scenario: le-colbertisme-nucleaire-et-algorithmique
+    position: 4
+    role: Le calcul devient souveraineté.
+  redirections:
+  - etat-et-impossible
+- id: evangiles-divergents
+  titre: Les Évangiles divergents
+  question: Quelle Église naît lorsque la mémoire de Jésus change avant d’être fixée ?
+  resume: Des divergences sur Jésus, ses témoins et la transmission de sa parole ouvrent plusieurs christianismes possibles.
+  presentation: constellation
+  niveau_editorial: atelier
+  selection:
+  - scenario: jesus-preche-la-communaute-des-biens
+    position: 1
+    role: La communauté des biens devient une institution.
+  - scenario: jesus-preche-la-liberte-des-echanges
+    position: 2
+    role: L'échange libre devient la voie de la foi.
+  - scenario: jesus-preche-le-cynisme-de-diogene
+    position: 3
+    role: L'itinérance et la franchise résistent à l'institution.
+  - scenario: jesus-preche-la-lutte-armee
+    position: 4
+    role: Le Messie devient le chef d'une résistance armée.
+  - scenario: jesus-regne-sur-la-judee
+    position: 5
+    role: Le Royaume de Dieu devient un pouvoir terrestre.
+  - scenario: jesus-preche-le-confucianisme
+    position: 6
+    role: Le rite et le gouvernement vertueux redéfinissent l'Église.
+  - scenario: saint-jean-est-une-femme
+    position: 7
+    role: Le témoignage apostolique devient féminin.
+  - scenario: l-evangile-selon-sainte-marie-madeleine-devient-le-cinquieme-evangile
+    position: 8
+    role: La rivalité entre Pierre et Marie entre dans le canon.
+  - scenario: le-christianisme-et-le-judaisme-restent-des-traditions-interpretatives-orales
+    position: 9
+    role: La mémoire vivante l’emporte sur le texte fixé.
+  redirections:
+  - evangiles-divergents
+- id: fin-de-la-mer-libre
+  titre: La fin de la mer libre
+  question: Que devient le monde lorsque la mer cesse d’être une infrastructure fiable ?
+  resume: Après la prolifération de mines autonomes, l’humanité réorganise ses routes, ses réseaux et ses souverainetés autour
+    d’une mer devenue impraticable.
+  presentation: chronologique
+  niveau_editorial: atelier
+  selection:
+  - scenario: une-joint-venture-sino-chinoise-developpe-une-usine-automatisee-flottante
+    position: 1
+    role: L’accident qui ferme la mer.
+  - scenario: la-derniere-route-maritime
+    position: 2
+    role: Le commerce maritime sous contrôle.
+  - scenario: l-empire-des-rails
+    position: 3
+    role: Le basculement vers les réseaux terrestres.
+  - scenario: les-etats-corridors
+    position: 4
+    role: La souveraineté par le transit.
+  - scenario: le-dernier-cablier
+    position: 5
+    role: La dernière liaison sous-marine.
+  - scenario: les-seigneurs-du-signal
+    position: 6
+    role: La souveraineté satellitaire.
+  - scenario: les-royaumes-immobiles
+    position: 7
+    role: Les capitales géostationnaires.
+  - scenario: la-mer-redevient-connaissable
+    position: 8
+    role: La reconquête statistique de la mer.
+  redirections:
+  - fin-de-la-mer-libre
+- id: gardiens-de-continuite
+  titre: Les gardiens de continuité
+  question: Qui conserve les idées qu'une époque ne sait pas encore employer ?
+  resume: Des savoirs marginaux deviennent les leviers d'un État lorsque la crise les rend indispensables.
+  presentation: constellation
+  niveau_editorial: atelier
+  selection:
+  - scenario: jacques-bergier-devient-leminence-grise-de-napoleon
+    position: 1
+    role: Le signal faible entre dans l'Empire.
+  - scenario: jacques-bergier-devient-leminence-grise-de-la-france
+    position: 2
+    role: Le gardien devient conseiller d'État.
+  - scenario: les-hermetiques-fondent-un-equivalent-du-cnrs
+    position: 3
+    role: L'institution protège le savoir marginal.
+  redirections:
+  - gardiens-de-continuite
+- id: incarnations-de-la-france
+  titre: Les incarnations de la France
+  question: Une nation peut-elle survivre en devenant un personnage ?
+  resume: Trois hypothèses où la France se donne un corps, une mémoire ou une voix.
+  presentation: miroir
+  niveau_editorial: atelier
+  selection:
+  - scenario: la-france-est-une-entite-consciente-choisissant-ses-incarnations
+    position: 1
+    role: La nation choisit ses corps.
+  - scenario: de-gaulle-incarnation-de-taranis
+    position: 2
+    role: La souveraineté devient une incarnation.
+  - scenario: de-gaulle-136-ans-se-presente-en-2026
+    position: 3
+    role: Le fondateur refuse de disparaître.
+  redirections:
+  - incarnations-de-la-france
+- id: institutions-devenues-dynasties
+  titre: Institutions devenues dynasties
+  question: Qu’advient-il d’une institution qui se dit universelle quand ses charges deviennent héréditaires ?
+  resume: Des institutions religieuses transforment progressivement la famille en mécanisme ordinaire de transmission du pouvoir.
+  presentation: chronologique
+  niveau_editorial: atelier
+  selection:
+  - scenario: le-concile-de-nicee-consacre-le-clerge-familial
+    position: 1
+    role: Le mariage devient l’état ordinaire du clergé.
+  - scenario: le-clerge-devient-hereditaire
+    position: 2
+    role: Les charges deviennent une caste.
+  - scenario: les-pretres-engendrent-l-eglise
+    position: 3
+    role: La dynastie sacerdotale devient système.
+  redirections:
+  - institutions-devenues-dynasties
+- id: la-reussite-comme-catastrophe
+  titre: La réussite comme catastrophe
+  question: Que devient une société qui obtient exactement ce qu’elle voulait ?
+  resume: Des projets qui accomplissent leur promesse découvrent que leur succès porte sa propre destruction.
+  presentation: constellation
+  niveau_editorial: atelier
+  selection:
+  - scenario: lavoisier-prend-le-controle-scientifique-de-la-revolution
+    position: 1
+    role: L’efficacité scientifique rend le pouvoir plus surveillant.
+  - scenario: joliot-curie-construit-la-bombe-francaise-en-1940
+    position: 2
+    role: L’avance atomique devient un piège stratégique.
+  - scenario: le-minitel-absorbe-linternet-francais
+    position: 3
+    role: La souveraineté numérique devient enfermement.
+  - scenario: la-france-reussit-trop-bien
+    position: 4
+    role: Le succès national pousse le pays hors de lui-même.
+  - scenario: rabelais-decouvre-que-le-rire-modifie-reellement-le-corps
+    position: 5
+    role: La joie devenue pouvoir produit son envers.
+  redirections:
+  - la-reussite-comme-catastrophe
+- id: le-monde-selon-dune
+  titre: Le monde selon Dune
+  question: Que devient l'imaginaire mondial quand Dune, et non Star Wars, lui apprend à rêver ?
+  resume: Une trilogie impossible devient la matrice de la science-fiction populaire, puis déplace les références politiques
+    et la géographie morale de la culture occidentale.
+  presentation: chronologique
+  niveau_editorial: atelier
+  selection:
+  - scenario: michel-seydoux-sauve-le-dune-de-jodorowsky
+    position: 1
+    role: La trilogie psychédélique survit au projet impossible.
+  - scenario: star-wars-apprend-a-dune-a-vendre-des-jouets
+    position: 2
+    role: Le merchandising rend l'esthétique de Dune universelle.
+  - scenario: le-monde-appartient-a-dune
+    position: 3
+    role: La nouvelle mythologie transforme les récits de victoire et de salut.
+  redirections:
+  - le-monde-selon-dune
+- id: les-jesus
+  titre: Les Jésus
+  question: Quelle religion naît lorsque Jésus prêche autrement, ou grandit ailleurs ?
+  resume: Dix bifurcations changent le message, le milieu ou le rôle politique de Jésus avant que le christianisme ne se fixe.
+  presentation: constellation
+  niveau_editorial: atelier
+  selection:
+  - scenario: jesus-preche-la-communaute-des-biens
+    position: 1
+    role: La communauté des biens devient le cœur de l’Église.
+  - scenario: jesus-preche-la-liberte-des-echanges
+    position: 2
+    role: Les échanges deviennent la voie de la foi.
+  - scenario: jesus-preche-le-cynisme-de-diogene
+    position: 3
+    role: L’itinérance résiste à l’institution.
+  - scenario: jesus-preche-la-lutte-armee
+    position: 4
+    role: Le Messie devient mémoire de résistance.
+  - scenario: jesus-regne-sur-la-judee
+    position: 5
+    role: Une royauté sacrée fonde la succession.
+  - scenario: jesus-preche-le-confucianisme
+    position: 6
+    role: Le rite et l’exemple remplacent le salut individuel.
+  - scenario: jesus-de-cilicie
+    position: 7
+    role: La diaspora anatolienne devient le premier centre.
+  - scenario: jesus-d-egypte
+    position: 8
+    role: Alexandrie donne son cadre intellectuel au mouvement.
+  - scenario: jesus-de-gaule
+    position: 9
+    role: Massalia partage les origines avec la Judée.
+  - scenario: jesus-change-le-vin-en-eau
+    position: 10
+    role: L’eau plutôt que le vin organise la puissance chrétienne.
+  redirections:
+  - les-jesus
+- id: les-savoirs-que-personne-ne-lisait
+  titre: Les savoirs que personne ne lisait
+  question: Que vaut un savoir que personne ne récompense avant que la crise n’en révèle l’usage ?
+  resume: Des recherches négligées ou jugées illisibles deviennent indispensables lorsque l’Histoire rend leurs questions
+    urgentes.
+  presentation: constellation
+  niveau_editorial: atelier
+  selection:
+  - scenario: ferdinand-de-lesseps-reussit-le-canal-de-panama
+    position: 1
+    role: L’expertise oubliée devient infrastructure mondiale.
+  - scenario: jacques-bergier-devient-leminence-grise-de-napoleon
+    position: 2
+    role: L’improbable devient renseignement.
+  - scenario: la-france-se-trompe-sur-able-archer-comme-lurss
+    position: 3
+    role: Les signaux faibles deviennent alarme nucléaire.
+  - scenario: les-hermetiques-fondent-un-equivalent-du-cnrs
+    position: 4
+    role: Un institut conserve l’inutile.
+  - scenario: la-mer-redevient-connaissable
+    position: 5
+    role: Le bruit devient une carte du danger.
+  redirections:
+  - les-savoirs-que-personne-ne-lisait
+- id: naissances-alternatives-de-la-france
+  titre: Naissances alternatives de la France
+  question: À quel moment la France devient-elle inévitable — et que reste-t-il quand ce moment n’a pas lieu ?
+  resume: Trois bifurcations fondatrices où la France telle qu’elle existe cesse d’être le résultat attendu de son histoire.
+  presentation: chronologique
+  niveau_editorial: canon
+  selection:
+  - scenario: vercingetorix-gagne-a-alesia
+    position: 1
+    role: La Gaule ne devient pas une province.
+  - scenario: jeanne-darc-reste-a-domremy
+    position: 2
+    role: Le royaume ne se reconstitue pas autour de son roi.
+  - scenario: la-france-renonce-a-l-empire-colonial
+    position: 3
+    role: La puissance renonce à s’étendre hors d’Europe.
+  redirections:
+  - naissances-alternatives-de-la-france
+- id: ordre-et-liberte-liberte-et-ordre
+  titre: Ordre et liberté, liberté et ordre
+  question: Quel moyen une société choisit-elle pour atteindre une fin — ordre ou liberté — qu’elle prétend partager ?
+  resume: Des régimes qui cherchent la liberté par l’ordre, ou l’ordre par la liberté, jusqu’à découvrir que le moyen peut
+    devenir sa propre fin.
+  presentation: miroir
+  niveau_editorial: atelier
+  selection:
+  - scenario: la-revolution-adopte-le-federalisme-girondin
+    position: 1
+    role: L’autonomie des départements devient le moyen de garder la République unie.
+  - scenario: paris-devient-une-ville-libre-sociale
+    position: 2
+    role: La liberté municipale est censée produire une paix civile durable.
+  - scenario: mai-68-produit-une-constitution-corporative
+    position: 3
+    role: Un exécutif puissant organise la participation et les contre-pouvoirs.
+  - scenario: les-attentats-de-1995-installent-un-etat-durgence-durable
+    position: 4
+    role: La sécurité promise par l’exception diffère sans cesse le retour des libertés.
+  - scenario: louis-xvi-accepte-la-liberte-pour-sauver-lordre
+    position: 5
+    role: La monarchie espère faire naître l’ordre de la liberté politique.
+  - scenario: robespierre-fixe-une-date-de-peremption-a-la-terreur
+    position: 6
+    role: L’exception est bornée par la promesse d’un retour mesurable aux libertés.
+  - scenario: metternich-invente-le-liberalisme-administre
+    position: 7
+    role: Les libertés sont distribuées d’en haut pour prévenir la révolution.
+  - scenario: francfort-choisit-letat-avant-les-libertes
+    position: 8
+    role: L’unité nationale autoritaire est censée précéder l’émancipation politique.
+  - scenario: la-commune-choisit-la-liberte-pour-retablir-lordre
+    position: 9
+    role: L’autogouvernement fédéral prétend mieux assurer l’ordre qu’un État central.
+  - scenario: la-russie-tsariste-copie-la-methode-britannique
+    position: 10
+    role: L’autocratie se limite elle-même pour sauver l’empire.
+  - scenario: lenine-choisit-la-liberte-comme-moyen-revolutionnaire
+    position: 11
+    role: La concurrence politique devient l’instrument de la révolution.
+  - scenario: de-gaulle-fonde-la-france-libre-sur-lordre-avant-la-souverainete
+    position: 12
+    role: La reconstruction administrative ajourne le retour de la souveraineté populaire.
+  - scenario: les-etats-unis-imposent-la-liberte-avant-letat-en-allemagne
+    position: 13
+    role: La société civile doit faire émerger l’État plutôt que l’inverse.
+  - scenario: de-gaulle-annonce-que-letat-fort-doit-devenir-inutile
+    position: 14
+    role: L’État fort se donne pour mission de se défaire de ses propres pouvoirs.
+  redirections:
+  - ordre-et-liberte-liberte-et-ordre
+- id: religions-de-la-route
+  titre: Religions de la route
+  question: Une religion peut-elle fonder son universalité sur ce qui circule plutôt que sur une terre sacrée ?
+  resume: Deux religions naissent de la nécessité de garantir les routes, les marchés et les passages plutôt que de conquérir
+    tous les territoires.
+  presentation: miroir
+  niveau_editorial: atelier
+  selection:
+  - scenario: le-prophete-des-puits
+    position: 1
+    role: Le Sahel organise la route et l’eau.
+  - scenario: ansgar-apprend-aux-vikings-a-inventer-une-religion
+    position: 2
+    role: Les mers sont soumises au Serment.
+  redirections:
+  - religions-de-la-route

@@ -9,4 +9,4 @@ source_idee: {type: originale, auteur: moi}
 premisse_complete: Après sa mort, les Muhammadiens deviennent une grande hérésie chrétienne orientale, faite de prédicateurs, d’ascétisme et de révoltes occasionnelles.
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: II, periode: Moyen Âge}
-relations: {variantes: [], scenarios_apparentes: [], collections: []}
+relations: {variantes: [], scenarios_apparentes: []}

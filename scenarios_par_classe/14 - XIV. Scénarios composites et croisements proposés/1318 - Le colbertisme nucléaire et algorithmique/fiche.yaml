@@ -56,7 +56,9 @@ publication:
 classement:
   classe: XIV
   periode: Scénarios composites et croisements proposés
+editorial:
+  motifs:
+  - etat-et-impossible
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections: [etat-et-impossible]

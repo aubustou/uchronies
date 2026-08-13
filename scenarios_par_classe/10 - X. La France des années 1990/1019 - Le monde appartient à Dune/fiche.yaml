@@ -31,8 +31,9 @@ classement:
   tonalites:
     - ambigue
     - satirique
+editorial:
+  motifs:
+  - le-monde-selon-dune
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections:
-    - le-monde-selon-dune

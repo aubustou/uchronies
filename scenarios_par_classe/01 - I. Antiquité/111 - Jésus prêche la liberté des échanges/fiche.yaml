@@ -33,7 +33,10 @@ publication:
 classement:
   classe: I
   periode: Antiquité
+editorial:
+  motifs:
+  - evangiles-divergents
+  - les-jesus
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections: [evangiles-divergents, les-jesus]

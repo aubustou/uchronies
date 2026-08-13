@@ -9,4 +9,4 @@ source_idee: {type: originale, auteur: moi}
 premisse_complete: L’Église doit inventer une autre administration de ses richesses et de ses patrimoines collectifs.
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: I, periode: Antiquité}
-relations: {variantes: [], scenarios_apparentes: [], collections: []}
+relations: {variantes: [], scenarios_apparentes: []}

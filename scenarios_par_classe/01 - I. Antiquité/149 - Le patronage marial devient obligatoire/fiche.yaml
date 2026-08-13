@@ -9,4 +9,4 @@ source_idee: {type: originale, auteur: moi}
 premisse_complete: La protection de Marie organise les villes, les corps de métiers et l’administration de l’Église.
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: I, periode: Antiquité}
-relations: {variantes: [], scenarios_apparentes: [], collections: []}
+relations: {variantes: [], scenarios_apparentes: []}

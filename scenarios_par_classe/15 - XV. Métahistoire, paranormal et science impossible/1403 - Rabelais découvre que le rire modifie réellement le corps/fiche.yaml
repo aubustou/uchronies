@@ -32,7 +32,6 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
-  collections: [la-reussite-comme-catastrophe]
 editorial:
   question_centrale: Que devient la satire lorsqu’elle agit physiquement sur les corps ?
   singularite: Le rire cesse d’être une liberté pour devenir un instrument de santé publique, donc de gouvernement.
@@ -41,3 +40,4 @@ editorial:
   - savoir-marginal
   - idee-devenue-institution
   - reussite-devenue-catastrophe
+  - la-reussite-comme-catastrophe
