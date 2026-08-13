@@ -31,6 +31,9 @@ build-public:
     # La page d'accueil classe les publications selon la dernière modification
     # Git de leur dossier : l'historique doit donc être complet dans ce job.
     GIT_DEPTH: "0"
+  before_script:
+    - apk add --no-cache git
+    - python -m pip install --disable-pip-version-check -e ".[dev]"
   script:
     - uchronies-generer --sortie public
     - test -s public/index.html
