@@ -1,0 +1,10 @@
+# Sources et repères
+
+- Archives nationales, « [Hommage à Jean Moulin](https://www.archives-nationales.culture.gouv.fr/dossiers-thematiques/hommage-jean-moulin) », notamment sur la dernière lettre de Moulin à de Gaulle, l’arrestation de Delestraint et celle de Moulin à Caluire, consulté le 13 août 2026.
+- Ministère des Armées, Chemins de mémoire, « [L’unification de la Résistance](https://www.cheminsdememoire.gouv.fr/fr/lunification-de-la-resistance) », sur les MUR, le CNR, les réticences de Frenay et les divergences avec Brossolette, consulté le 13 août 2026.
+- Thomas Fontaine, « [Mauvaise nouvelle de France](https://www.cheminsdememoire.gouv.fr/fr/mauvaise-nouvelle-de-france) », Chemins de mémoire, sur les arrestations de juin 1943 et les responsables attendus à Caluire, consulté le 13 août 2026.
+- Danielle Tartakowsky, « [Le programme du CNR : élaboration et mise en application](https://www.cheminsdememoire.gouv.fr/fr/le-programme-du-cnr-elaboration-et-mise-en-application) », Chemins de mémoire, sur la composition du CNR et son programme du 15 mars 1944, consulté le 13 août 2026.
+- Assemblée nationale, « [Référendum pour une nouvelle Constitution — Assemblées nationales constituantes](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-guerre-mondiale/referendum-pour-une-nouvelle-constitution-assemblees-nationales-constituantes) », sur les référendums constitutionnels de 1946 et les rapports de force de la seconde Constituante, consulté le 13 août 2026.
+- Service historique de la Défense, « [Cabinet du ministère de la défense, Secrétariat général pour l’administration et organismes rattachés](https://www.servicehistorique.sga.defense.gouv.fr/ark/1458493) », sur la création du SDECE par le décret très secret du 28 décembre 1945, consulté le 13 août 2026.
+
+Les décisions de sûreté attribuées à Moulin, sa mort fictive du 3 avril 1944, les conversations privées, la Garantie, le commissaire L. et la réforme constitutionnelle de 1946 sont des éléments de fiction. Ils ne prétendent pas expliquer l’arrestation réelle de Caluire ni identifier un responsable historique.

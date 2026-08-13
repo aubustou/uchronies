@@ -1,409 +1,657 @@
+# Jean Moulin devient un Luthen Rael français
 
+## Prologue — La machine et le pays
 
+Cette uchronie ne fait pas de Jean Moulin un maître absolu de la Résistance. Elle lui donne une décision de sûreté, prise le 17 juin 1943, et en suit le prix.
 
+Il ne découvre pas le responsable de Caluire. L’histoire réelle ne permet pas de trancher simplement cette question, et le scénario ne le prétend pas.
 
-Oui — mais il faudrait en faire non pas un simple « Jean Moulin plus dur », mais **un Jean Moulin convaincu que la République ne peut être sauvée qu’en commettant des actes qu’elle ne pourra jamais reconnaître**.
+Il décide seulement qu’après l’arrestation du général Delestraint et de son adjoint, aucune urgence ne justifie de réunir les têtes d’un appareil déjà traqué. Cette prudence lui sauve la vie.
 
-Ce serait moins un chef de la Résistance qu’un **architecte clandestin de la victoire**, organisant les réseaux, les rivalités et parfois les sacrifices humains depuis une position que presque personne ne comprendrait.
+Elle lui apprend aussi une leçon plus dangereuse : une organisation ne survit que si quelqu’un accepte de n’en faire confiance à personne. Moulin garde alors le but réel de son travail : restaurer la souveraineté populaire, non substituer un réseau à l’État.
 
-## Ce que serait un « Jean Moulin–Luthen Rael »
+Mais, de 1943 à sa mort, au printemps 1944, chaque crise lui offre une raison crédible de différer le moment où sa machine devra disparaître. Les scènes de conversations privées qui suivent sont fictives.
 
-Il conserverait les qualités historiques de Moulin :
+Les dates, les institutions et les contraintes auxquelles elles répondent sont, elles, distinguées du réel chaque fois qu’elles ouvrent la bifurcation.
 
-- sa fidélité absolue à la République ;
-- sa capacité à parler à des groupes incompatibles ;
-- sa légitimité personnelle ;
-- son talent pour représenter de Gaulle sans apparaître comme un simple exécutant.
+## Repères historiques établis avant la divergence
 
-Mais il leur ajouterait la logique de Luthen :
+Jean Moulin est envoyé par Charles de Gaulle pour relier les résistances intérieures à la France combattante. Il a contribué à former les Mouvements unis de la Résistance en zone Sud, puis préside la première réunion du Conseil national de la Résistance, à Paris, le 27 mai 1943.
 
-> l’unité n’est pas un idéal à atteindre, mais une construction à imposer, parfois au prix de ceux qui la rendent possible.
+Cette unité demeure fragile. Les mouvements gardent leurs journaux, leurs finances, leurs caches, leurs chefs et leurs soupçons.
 
-Il ne chercherait donc plus seulement à convaincre les mouvements de résistance de se réunir. Il les **contraindrait indirectement** à dépendre les uns des autres, de Londres et de lui-même.
+Henri Frenay, chef de Combat, redoute une subordination politique de la Résistance à de Gaulle. Pierre Brossolette, missionné par le BCRA en zone Nord, ne conçoit pas l’unification selon les mêmes voies que Moulin.
 
-Il distribuerait les armes de manière à empêcher un mouvement de devenir hégémonique. Il transmettrait certaines informations à un réseau tout en les refusant à un autre. Il organiserait des opérations concurrentes afin d’obliger des chefs qui se détestent à coopérer. Il pourrait même laisser croire à chacun qu’il possède une relation privilégiée avec de Gaulle.
+Les communistes sont indispensables au combat clandestin sans consentir à devenir un simple appendice gaulliste. Les services de Londres ont leurs propres chaînes de transmission et leurs propres priorités militaires.
 
-Le Conseil national de la Résistance ne serait plus seulement une conférence politique. Ce serait la partie visible d’un dispositif beaucoup plus vaste, dont Moulin serait le seul à connaître l’ensemble.
+Le 9 juin 1943, le général Charles Delestraint, chef de l’Armée secrète, est arrêté à Paris avec Joseph Gastaldo. Le 21 juin, dans notre histoire, Jean Moulin convoque à Caluire une réunion destinée à organiser la relève.
 
-## Comment aurait-il pu devenir ainsi ?
+La Gestapo de Klaus Barbie y arrête Moulin et plusieurs responsables de l’Armée secrète. Moulin est torturé, transféré vers l’Allemagne et meurt au début de juillet.
 
-Le Moulin réel n’est pas naturellement un Luthen. Il est certes courageux et secret, mais il reste un préfet républicain : il croit à l’administration, à la représentation, à la légitimité juridique.
+La Résistance ne s’effondre pas ; elle doit cependant réparer, dans l’urgence, une perte de cadres et de liaisons considérable.
 
-Pour qu’il bascule, il faudrait probablement une première période d’échec.
+# I. Le point de divergence — Lyon, 17 juin 1943
 
-Par exemple, en 1941 ou 1942, Moulin pourrait assister à la destruction d’un important réseau parce que plusieurs mouvements ont refusé de partager leurs renseignements. Des dizaines d’agents seraient arrêtés. Des armes seraient perdues. Un chef de mouvement, par ambition personnelle, refuserait une évacuation ou une fusion pourtant nécessaire.
+## La situation historique établie
 
-Moulin en tirerait une conclusion radicale :
+Le coup de filet du 9 juin est plus qu’une arrestation. Il enlève à l’Armée secrète son chef, une partie de son état-major et la certitude que ses compartiments tiennent encore.
 
-**les hommes de la Résistance sont héroïques, mais ils ne sont pas capables de se gouverner eux-mêmes.**
+Moulin écrit à de Gaulle le 15 juin pour réclamer des moyens et pour dire la gravité de la crise. La demande est concrète : il faut sauver l’Armée secrète avant que sa désorganisation ne devienne une invitation aux rivalités des mouvements.
 
-À partir de là, il cesserait d’attendre leur consentement réel. Il continuerait à organiser des réunions, à obtenir des signatures et à rédiger des accords, mais ces procédures deviendraient en partie théâtrales. Les véritables décisions seraient prises ailleurs.
+Dans un monde clandestin, une réunion rapide paraît alors raisonnable. Un chef absent produit un vide.
 
-Il pourrait également être profondément marqué par l’attitude des Alliés. S’il comprend que les Britanniques, les Américains et même certains Français de Londres considèrent les réseaux comme des instruments consommables, il déciderait d’utiliser à son tour cette logique — mais au service de la souveraineté française.
+Un vide attire les ambitions, les improvisations et les prises de contact hasardeuses. Caluire doit, dans notre histoire, refermer ce vide.
 
-## Ses méthodes pendant la guerre
+Il l’élargit.
 
-Le point le plus sombre concernerait les réseaux compromis.
+## La divergence
 
-Un Moulin luthénien pourrait savoir qu’un réseau a été infiltré et ne pas immédiatement l’avertir. Il continuerait à lui transmettre des informations secondaires pour identifier les circuits de la Gestapo, tout en évacuant discrètement les cadres essentiels.
+Le 17 juin, dans cette branche, Daniel Cordier apporte à Moulin une liste incomplète des personnes susceptibles d’être convoquées pour la relève. Moulin ne trouve pas cette liste trop longue.
 
-Il condamnerait ainsi certains agents sans jamais leur expliquer pourquoi.
+Il la trouve trop lisible. Les arrestations de Delestraint et de Gastaldo ne prouvent ni l’existence d’un traître unique ni l’identité d’une filière compromise.
 
-Il pourrait aussi laisser tomber un chef de la Résistance devenu politiquement dangereux. Pas nécessairement en le livrant directement, mais en refusant une extraction, en retardant un financement ou en permettant à une opération risquée de suivre son cours.
+Elles prouvent seulement que le système ne sait plus ce qu’il a perdu. Moulin refuse donc la logique de l’urgence.
 
-Sa justification serait toujours la même :
+Il interdit qu’une réunion rassemble simultanément les responsables militaires, les liaisons de parachutage et les représentants des mouvements. Il ordonne trois choses.
 
-- sauver l’organisation plutôt que l’individu ;
-- sauver l’unité plutôt que le mouvement ;
-- sauver la France plutôt que l’organisation.
+La première est de remplacer la réunion par des entretiens séparés, étalés sur six jours. La deuxième est de ne transmettre les adresses qu’au dernier moment, par des courriers qui ignorent l’objet complet de leur course.
 
-Ce glissement progressif serait précisément sa tragédie. À chaque étape, la décision serait rationnelle. C’est leur accumulation qui ferait de lui un homme presque impossible à réintégrer dans la normalité.
+La troisième est plus nouvelle : chaque filière doit annoncer, pour quarante-huit heures, les arrestations, absences et changements de logement dont elle a connaissance. Ce n’est pas encore une police intérieure.
 
-## Son rapport aux communistes
+C’est un inventaire de ce que personne ne veut admettre : la Résistance peut être trouée sans savoir où. Henri Aubry proteste.
 
-C’est probablement là qu’il ressemblerait le plus à Luthen.
+Le retard risque, dit-il, de laisser les maquis et les groupes francs sans commandement. Moulin répond que nommer un homme dans une maison surveillée n’est pas rétablir un commandement.
 
-Moulin comprendrait que les communistes sont indispensables : disciplinés, armés, nombreux et capables de mener une guerre clandestine prolongée. Mais il considérerait aussi que le PCF possède sa propre stratégie nationale et internationale.
+C’est offrir à l’adversaire une adresse et un organigramme. Il ne sait pas si Caluire est connu des Allemands.
 
-Il ne chercherait pas à les éliminer. Il chercherait à les **enfermer dans une architecture politique**.
+Il ne prétend pas le savoir. Il refuse justement de miser la direction de l’Armée secrète sur le fait qu’il ne le serait pas.
 
-Il leur donnerait suffisamment de place dans le CNR pour qu’ils ne puissent dénoncer celui-ci comme une structure bourgeoise ou gaulliste. Mais il veillerait à ce qu’ils ne puissent jamais contrôler simultanément :
+La réunion du 21 juin n’a donc pas lieu. Le docteur Dugoujon ne reçoit pas les responsables attendus.
 
-- les armes ;
-- les transmissions ;
-- les finances ;
-- la représentation politique ;
-- la liaison avec Londres.
+Il n’y a pas, dans cette branche, de scène de Caluire permettant de désigner un coupable et de soulager les survivants par une explication. Il y a seulement des hommes qui apprennent que Moulin a annulé sans les consulter.
 
-Dans le même temps, il utiliserait la menace communiste pour discipliner les mouvements de droite et les anciens officiers.
+Certains y voient une lâcheté. D’autres, plus charitablement, y voient le réflexe d’un préfet qui préfère un retard administratif à une décision de guerre.
 
-Aux conservateurs, il dirait en substance : « Sans de Gaulle et le CNR, ce seront les communistes. »
+Moulin y voit une règle : quand une structure est frappée au sommet, il faut d’abord empêcher qu’elle offre son autre sommet.
 
-Aux communistes : « Sans l’unité nationale, ce seront les Américains, Giraud ou le retour des élites de Vichy. »
+## Le premier coût
 
-Tout le monde coopérerait avec lui par intérêt, tout en croyant partiellement qu’il travaille surtout pour les autres.
+La règle ne sauve pas tout. Un responsable local de Combat, qui n’a pas reçu l’ordre à temps, se rend néanmoins à Lyon pour obtenir des consignes.
 
-## Son rapport à de Gaulle
+Il est arrêté à la suite d’un contrôle banal de papiers. Deux boîtes aux lettres doivent être abandonnées.
 
-La relation deviendrait extrêmement intéressante.
+Un imprimeur cesse de travailler pendant presque un mois. Des armes destinées à un groupe de l’Ain restent cachées alors que les hommes qui les attendaient croient avoir été oubliés.
 
-De Gaulle aurait besoin de Moulin parce que Moulin serait le seul capable de rendre la France intérieure politiquement utilisable. Mais il comprendrait progressivement que son représentant a développé une autonomie considérable.
+Moulin accepte ces pertes parce qu’elles sont dispersées. Il se le dit avec une froideur qui l’effraie après coup : mieux vaut six liaisons coupées qu’un étage entier arraché.
 
-Moulin ne serait pas déloyal. Il ne chercherait pas à remplacer de Gaulle. Cependant, il pourrait commencer à distinguer :
+Cette phrase n’est pas une formule de chef. C’est le commencement de sa déformation.
 
-- de Gaulle, l’homme ;
-- la France libre, l’organisation ;
-- la République, la finalité supérieure.
+Il ne se demande plus seulement ce qui est juste pour chacun. Il apprend à comparer des vies et des fonctions.
 
-En cas de conflit entre les trois, il choisirait la République.
+# II. L’été de la compartimentation — Juin à septembre 1943
 
-C’est précisément ce qui inquiéterait de Gaulle. Le Général tolère les fortes personnalités lorsqu’elles reconnaissent clairement la chaîne de commandement. Un Moulin capable de décider seul quels ordres doivent être exécutés, retardés ou interprétés deviendrait un partenaire dangereux.
+## Le bureau sans nom
 
-Ils pourraient néanmoins fonctionner ensemble, parce qu’ils auraient des fonctions complémentaires :
+Moulin ne crée pas une nouvelle organisation officiellement baptisée. Un nom aurait produit une direction à flatter, à infiltrer ou à accuser.
 
-- de Gaulle incarne la souveraineté ;
-- Moulin fabrique les conditions clandestines qui rendent cette souveraineté crédible.
+Il confie à Cordier, à Claude Bouchinet-Serreulles et à deux courriers qui ne se connaissent pas la tenue d’un registre matériel. Le registre ne contient pas de noms de clandestins ordinaires.
 
-De Gaulle serait la voix. Moulin serait la machine.
+Il recense les fonctions irremplaçables : une imprimerie, un opérateur radio, une adresse de repli, une filière de faux papiers, un chef de dépôt. Il indique ce qui peut être remplacé en un jour, en une semaine ou pas du tout.
 
-## Aurait-il provoqué davantage de violence ?
+Ce répertoire est copié sur des feuillets séparés et conservé en trois lieux. Aucun feuillet ne permet, à lui seul, de reconstituer la carte entière.
 
-Pas nécessairement davantage, mais une violence plus calculée.
+Moulin nomme ce travail « la garantie ». Le mot plaît peu à Cordier.
 
-Luthen accepte que l’Empire commette des atrocités, parce que la répression peut radicaliser la population et rendre impossible le retour à l’obéissance ordinaire. Un Moulin adoptant exactement ce raisonnement pourrait être tenté de provoquer les Allemands.
+Une garantie, dit-il, est ce que l’on montre à une banque. Moulin répond qu’une armée clandestine prête déjà trop souvent sa survie à des promesses.
 
-Mais en France, ce choix serait très difficile. Les représailles allemandes sont déjà terribles, et la population n’est pas uniformément prête à soutenir une insurrection générale.
+Il faut désormais connaître ses réserves.
 
-Il éviterait probablement les attentats purement symboliques. Il privilégierait des actions dont la répression aurait un coût politique précis :
+## L’unité politique et la pluralité des réseaux
 
-- sabotage de la production destinée à l’Allemagne ;
-- désorganisation des transports ;
-- élimination de collaborateurs particulièrement détestés ;
-- opérations démontrant l’impuissance de Vichy ;
-- récupération de prisonniers ou de réfractaires au STO.
+La décision a une conséquence politique immédiate. Le CNR ne devient pas un état-major clandestin.
 
-Sa stratégie serait de faire apparaître progressivement l’État français comme une coquille incapable de protéger, de nourrir ou de représenter la population.
+Moulin tient au contraire à le protéger de cette fonction. Il le maintient comme une instance de représentation, capable de dire que partis, syndicats et mouvements reconnaissent de Gaulle comme chef de la France combattante.
 
-Il ne provoquerait pas la terreur pour la terreur. Il chercherait à produire une **rupture de légitimité**.
+Les armes, les transmissions et les hébergements ne remontent pas automatiquement au CNR. Ils passent par des liaisons séparées, dont les responsables rendent compte de leurs moyens sans livrer toute leur liste d’hommes.
 
-## La différence essentielle avec Luthen
+Les communistes y voient une prudence utile : elle leur évite de donner leurs réseaux à des adversaires politiques. Frenay y voit une manière de placer Combat sous une tutelle qu’il ne peut ni voir ni contester.
 
-Luthen combat pour qu’un ordre politique nouveau puisse naître, sans certitude de le voir. Moulin, lui, combat pour restaurer un ordre politique qu’il connaît déjà : la République.
+Il n’a pas entièrement tort. Moulin distribue désormais certains postes de liaison non selon le mérite proclamé, mais selon la capacité d’un mouvement à empêcher les autres de dominer.
 
-Cette différence lui imposerait une limite.
+À Combat, il donne des contacts politiques et des moyens de presse. À Libération-Sud, des tâches de renseignement civil.
 
-Même dans sa version la plus sombre, Moulin ne pourrait pas accepter durablement une organisation clandestine entièrement détachée du droit. Il penserait probablement ses crimes comme une parenthèse d’exception.
+À Franc-Tireur, des itinéraires de diffusion. Aux organisations communistes, une voix forte au CNR mais aucune vision d’ensemble des atterrissages britanniques.
 
-Son problème serait qu’une parenthèse clandestine ne se referme pas facilement.
+Chaque décision peut se défendre séparément. Le dessin qu’elles composent ne peut être vu que par Moulin et par le petit bureau sans nom.
 
-À mesure que la Libération approcherait, il devrait choisir entre :
+## La tentation du test
 
-1. dissoudre son propre dispositif ;
-2. le transmettre à l’État ;
-3. le maintenir secrètement pour protéger la République contre de nouvelles menaces.
+À la fin de juillet, une chaîne de boîtes aux lettres cesse de répondre entre Saint-Étienne et Lyon. Le réflexe habituel est d’envoyer un autre courrier, puis un troisième.
 
-C’est là que l’uchronie deviendrait réellement dangereuse.
+Moulin interdit cette répétition. Il demande qu’un message secondaire, sans valeur militaire, soit envoyé par une voie dont seuls trois intermédiaires connaissent l’existence.
 
-## Après la Libération
+Le but n’est pas de tendre un piège à un homme. Le but est de savoir si la ligne entière est observée.
 
-Un tel Moulin aurait beaucoup de mal à devenir ministre ou président du Conseil. Sa puissance reposerait précisément sur des faits qui ne pourraient pas être révélés.
+Le message n’est pas intercepté ; il n’y a pas d’arrestation immédiate. Cette absence de preuve n’autorise aucune conclusion.
 
-Il connaîtrait :
+Elle produit pourtant une habitude : pour toute information importante, la Garantie crée une information moins importante, destinée à vérifier le chemin. La pratique coûte du temps, du papier, des courriers et parfois la confiance des chefs locaux.
 
-- les trahisons réelles ou supposées ;
-- les fonds secrets ;
-- les opérations abandonnées ;
-- les agents sacrifiés ;
-- les accords officieux avec Londres ;
-- les contacts avec certains responsables de Vichy ;
-- les rivalités entre gaullistes, communistes et services alliés.
+Elle évite aussi qu’un même défaut d’organisation puisse tuer en une journée tout ce que trois années ont mis à bâtir. Moulin a trouvé une méthode.
 
-S’il entrait dans la vie politique publique, chacun de ses adversaires pourrait tenter d’ouvrir ces dossiers.
+Il découvre bientôt qu’une méthode appelle son propre emploi.
 
-La solution la plus vraisemblable serait qu’il devienne une sorte de **commissaire secret à la continuité républicaine**, officiellement conseiller de de Gaulle ou haut fonctionnaire, officieusement coordinateur d’un réseau d’anciens résistants implantés dans :
+# III. Henri Frenay et le prix d’être vivant — Lyon, octobre 1943
 
-- la police ;
-- les renseignements ;
-- l’armée ;
-- l’administration préfectorale ;
-- les syndicats ;
-- la presse ;
-- les grandes entreprises nationalisées.
+## Une scène de fiction
 
-Il ne dirigerait pas un « État profond » au sens complotiste. Il construirait plutôt une assurance clandestine contre l’effondrement de l’État.
+La rencontre a lieu dans un appartement froid, après un déplacement qui a changé trois fois de parcours. Frenay a appris l’existence de la Garantie par l’un de ses hommes.
 
-## Face à la crise de 1946
+Il ne connaît pas son nom ; il sait seulement que certains renseignements arrivent à Moulin sans transiter par les représentants des mouvements. Il accuse Moulin de fabriquer une hiérarchie invisible.
 
-Dans la discussion précédente, la présence de Moulin pouvait favoriser une IVe République plus exécutive et plus stable. Avec un Moulin devenu luthénien, ce résultat serait encore plus plausible, mais beaucoup moins démocratique dans sa méthode.
+Moulin ne nie pas. Il dit qu’il fabrique une mémoire des risques, parce que chacun se souvient surtout de ce qu’il possède et de ce que l’autre lui doit.
 
-Il pourrait manipuler les équilibres constitutionnels en utilisant les relais du CNR.
+Frenay réplique qu’un réseau n’est pas un ministère. On ne peut pas le conduire avec des dossiers.
 
-Il pousserait certains socialistes et démocrates-chrétiens à accepter un exécutif fort en leur faisant craindre une prise de pouvoir communiste. Dans le même temps, il convaincrait le PCF qu’une présidence républicaine forte est préférable au retour du Sénat conservateur de la IIIe République.
+Moulin répond que l’occupant, lui, conduit déjà la France avec des fichiers, des horaires de train et des salles d’interrogatoire. Puis il se tait.
 
-Il pourrait favoriser une Constitution dans laquelle :
+Il sait qu’il vient de dire la phrase qu’il faut précisément surveiller.
 
-- le président du Conseil est investi pour une durée stable ;
-- une motion de censure constructive est nécessaire ;
-- le président de la République possède un véritable pouvoir d’arbitrage ;
-- l’Assemblée peut être dissoute ;
-- l’administration et l’armée restent strictement subordonnées au pouvoir civil.
+## Le monologue de Moulin
 
-Ce serait une sorte de Ve République anticipée, mais sans l’élection présidentielle au suffrage universel direct.
+« Vous croyez que le sacrifice consiste à mourir, Henri. » C’est une idée presque confortable. »
 
-Cependant, personne ne saurait que cette architecture résulte en partie de menaces, de dossiers, de pressions et d’accords secrets organisés par Moulin.
+Celui qui meurt ne revient pas expliquer pourquoi il a choisi un homme plutôt qu’un autre, un rendez-vous plutôt qu’un autre, une radio plutôt qu’un autre. » On lui prête une pureté parce que le silence ne contredit personne. »
 
-## Face à la guerre froide
+Moi, je suis resté vivant à l’heure où il fallait choisir si nous mettrions dix responsables dans une même pièce. » J’ai dit non. »
 
-Il deviendrait probablement encore plus sombre.
+Depuis, je compte les conséquences de ce non. » Je compte l’imprimeur sans travail, le courrier arrêté, le groupe de l’Ain qui a attendu ses armes, les hommes qui m’ont traité de lâche sans savoir de quoi je les avais peut-être préservés. »
 
-Il jugerait que la France risque de devenir soit un satellite américain, soit un terrain d’influence soviétique. Il utiliserait donc les réseaux issus de la Résistance pour préserver une autonomie nationale.
+Voilà ce que vous me reprochez : de ne pas leur avoir demandé la permission d’être prudents. » Vous avez raison. »
 
-Il pourrait :
+Une République ne devrait pas demander à des citoyens d’obéir à des ordres qu’ils ne peuvent pas comprendre. » Mais une République n’existe pas ici. »
 
-- surveiller les financements américains dans les partis et syndicats ;
-- infiltrer les structures communistes sans chercher à les interdire ;
-- conserver des contacts secrets avec certains cadres du PCF ;
-- protéger les scientifiques, diplomates et militaires nécessaires à une politique indépendante ;
-- soutenir discrètement la construction européenne afin d’empêcher la domination complète de Washington ou de Moscou.
+Ici, il y a des caves, des faux noms, des familles qui ne savent pas pourquoi quelqu’un ne rentre plus, et une administration française qui remplit ses formulaires pour l’ennemi. » Vous avez encore des camarades. »
 
-Il serait gaullien avant même que le gaullisme de guerre froide soit pleinement formulé.
+Un camarade a le droit de vous demander toute la vérité. » Moi, si je donne toute la vérité, je donne aussi les chemins qui conduisent à ceux qui la portent. »
 
-Mais là encore, il agirait dans l’ombre. Il pourrait accepter des opérations illégales pour éviter, selon lui, que la France ne perde sa souveraineté.
+Alors je ne vous donne qu’une part. » À Londres, je dis que les mouvements s’unissent. »
 
-## Son destin personnel
+Aux mouvements, je dis que Londres les écoute. » Aux communistes, je dis qu’ils ne seront pas exclus. »
 
-Le plus cohérent serait qu’il ne puisse jamais profiter de la République qu’il a sauvée.
+À ceux qui les craignent, je dis qu’ils ne prendront pas tout. » À chacun, je donne assez de vérité pour qu’il continue ; jamais assez pour qu’il puisse livrer l’ensemble. »
 
-Il verrait ses anciens camarades devenir ministres, députés, journalistes, écrivains ou héros nationaux. Lui resterait dans un bureau discret, entouré de dossiers qu’il ne pourrait détruire ni révéler.
+C’est peut-être une trahison. » Ce n’est pas une excuse de dire que l’autre choix était pire. »
 
-Certains résistants l’accuseraient d’avoir trahi leurs mouvements. D’autres le considéreraient comme un agent de de Gaulle. Les gaullistes les plus orthodoxes le soupçonneraient d’avoir protégé les communistes. Les communistes penseraient qu’il les a neutralisés au profit de la bourgeoisie.
+C’est seulement le calcul auquel on me condamne. » Et le pire est que je commence à y prendre goût. »
 
-Tous auraient partiellement raison.
+Une carte claire apaise. » Savoir qui dépend de qui, ce qui tombera si une porte s’ouvre, ce que coûte une décision : c’est plus supportable que l’espérance. »
 
-Il pourrait même organiser sa propre disparition politique : démission, retraite apparente, poste diplomatique secondaire, voire fausse rupture avec de Gaulle. Il resterait pourtant en contact avec quelques préfets, policiers et anciens chefs de réseau.
+Je dois me méfier de ce soulagement. » Car si nous gagnons, il faudra bien que les hommes recommencent à avoir droit à l’incertitude, à la dispute et même à l’inefficacité. »
 
-Sa récompense serait exactement celle que décrit Luthen : ne pas avoir de paix, ne pas être reconnu, et ne jamais pouvoir expliquer pourquoi certaines décisions ont été prises.
+Sinon nous aurons seulement appris à administrer la défaite de nos ennemis avec leurs instruments. » Vous me demandez ce que je sacrifie. »
 
-## Le paradoxe final
+Pas ma vie. » Je sacrifie la possibilité de la raconter un jour comme une vie propre. »
 
-Un Jean Moulin transformé en Luthen Rael pourrait probablement donner à la France un État d’après-guerre plus cohérent, plus stable et mieux préparé à la guerre froide.
+Frenay ne signe aucune capitulation. Il accepte cependant la règle minimale : les cadres de Combat signaleront les absences et les changements de fonction qui rendent un secteur vulnérable.
 
-Mais il introduirait aussi dans la République une contradiction fondamentale :
+Le compromis ne produit pas la confiance. Il produit une obligation vérifiable.
 
-**pour sauver les institutions démocratiques, il aurait créé un pouvoir secret qui ne dépendrait pas entièrement d’elles.**
+Moulin préfère désormais les obligations à la confiance.
 
-La grande question de cette uchronie ne serait donc pas de savoir si Moulin sauverait la République.
+# IV. Une machine qui ne doit pas devenir un parti — Octobre 1943 à mars 1944
 
-Il la sauverait probablement.
+## Réparer l’Armée secrète
 
-La question serait de savoir s’il aurait encore la force de détruire, après la victoire, l’instrument clandestin grâce auquel il l’aurait sauvée.
+La survie de Moulin ne rend pas l’Armée secrète intacte. Delestraint demeure arrêté.
 
-## Confrontration avec Henri Frenay
+Les services allemands continuent de remonter des fils. La Garantie ne connaît pas les méthodes exactes de la Sipo-SD et n’arrête aucun coup de filet par miracle.
 
-**Lyon, début 1943.**
+Elle impose seulement une discipline plus lente. Les remplaçants ne sont plus désignés par une réunion unique.
 
-L’appartement est presque vide. Une table, trois chaises dépareillées, un poêle éteint. Les rideaux ont été doublés avec des couvertures pour empêcher la lumière de passer.
+Ils reçoivent une mission provisoire, un périmètre réduit et une liaison de repli. Les fonctions de renseignement, de réception des parachutages et de commandement des maquis ne sont plus nécessairement détenues dans la même ville.
 
-Henri Frenay reste debout près de la fenêtre. Il parle à voix basse, mais sa colère donne à chaque mot une netteté coupante.
+Cette dispersion gêne les chefs militaires. Elle leur interdit des décisions spectaculaires.
 
-— Vous exigez encore que Combat se soumette. Nos hommes, nos journaux, nos renseignements, nos groupes francs… Tout devrait désormais passer par votre Conseil, par Londres, par de Gaulle. Et vous appelez cela l’unité.
+Elle rend aussi plus difficile la capture d’un schéma complet. Le résultat est moins glorieux qu’une grande armée cachée.
 
-Jean Moulin retire lentement ses gants. Il les pose sur la table avec son chapeau.
+Il est plus résilient.
 
-— J’appelle cela empêcher six résistances françaises de perdre séparément la même guerre.
+## Le conflit avec Brossolette
 
-— Vous ne nous faites pas confiance.
+Pierre Brossolette demeure un allié de la lutte, pas un disciple de Moulin. Il juge que la zone Nord exige une politique différente, plus proche des mouvements qui y combattent sous l’occupation directe.
 
-— Non.
+La Garantie lui paraît être une extension illégitime de l’autorité de Lyon et de Londres. Moulin lui reconnaît une part de vérité.
 
-La réponse tombe immédiatement.
+Il accepte que la zone Nord tienne son propre inventaire des fonctions critiques. En échange, Brossolette doit envoyer une synthèse impersonnelle : moyens disponibles, pertes probables, points de rupture.
 
-Frenay se retourne.
+Il refuse d’abord. Puis une arrestation de deux agents radio dans la région parisienne démontre l’utilité d’une information qui ne livre ni les noms ni les adresses.
 
-Moulin poursuit :
+L’accord est aride. Il ne résout ni les querelles de méthode ni les rivalités de prestige.
 
-— Je ne fais confiance ni à vous, ni aux communistes, ni aux socialistes, ni aux militaires, ni aux hommes de Londres. Je fais confiance aux nécessités. Elles ont au moins le mérite de ne pas mentir.
+Il crée un langage commun de la vulnérabilité. Ce langage est l’œuvre la plus durable de Moulin pendant la guerre.
 
-— Voilà donc ce que nous sommes pour vous ? Des pièces que vous déplacez ?
+## Le programme et le secret
 
-— Vous préférez que les Allemands les déplacent à ma place ?
+L’hiver permet au CNR de travailler au programme qui sera adopté le 15 mars 1944. Moulin refuse de transformer les discussions sur la Sécurité sociale, les nationalisations, les libertés publiques et l’épuration en monnaie d’échange contre des informations clandestines.
 
-Frenay serre les mâchoires.
+Il sait qu’un conseil qui négocierait ses idées sous contrainte deviendrait la façade de sa Garantie. Il sépare donc les deux mondes.
 
-— Vous êtes toujours derrière un autre nom, un autre intermédiaire, une autre consigne. Rex, Max, Mercier… Personne ne sait vraiment ce que vous pensez. Personne ne sait ce que vous risquez.
+Le CNR débat, rature, diffère et vote sans recevoir les dossiers de sûreté. La Garantie protège les itinéraires qui permettent à ce débat d’exister sans lui dire comment conclure.
 
-Moulin lève enfin les yeux vers lui.
+La frontière est essentielle. Elle est aussi instable.
 
-— Ce que je risque ?
+Un représentant dont la liaison est jugée imprudente reçoit moins vite les documents. Un mouvement qui protège mal ses archives voit ses moyens ralentis.
 
-Un bruit de moteur monte de la rue. Les deux hommes se taisent. La voiture passe sans ralentir.
+La technique devient déjà une manière de peser sur le politique. Moulin le sait.
 
-Moulin reprend, plus calmement.
+Il écrit dans une note non signée que l’on ne doit jamais confondre l’accès à une information avec le droit de décider à la place de celui qui l’attend. La note circule peu.
 
-— Vous croyez que le sacrifice consiste à mourir. C’est l’idée la plus confortable que nous ayons trouvée. Mourir règle tout. Après, il ne reste que des discours, une photographie dans un bureau, un nom sur une plaque. Le mort n’a plus à expliquer ses choix.
+La pratique, elle, s’étend.
 
-Frenay ne répond pas.
+# V. Le printemps des choix irréversibles — Mars à avril 1944
 
-— Le vrai sacrifice, Henri, c’est de rester vivant assez longtemps pour prendre les décisions que les morts n’auront jamais à assumer.
+## Les signaux d’un débarquement
 
-Moulin fait quelques pas dans la pièce.
+Au printemps 1944, les réseaux reçoivent des indices de plus en plus nombreux d’une opération alliée prochaine. Ils ne connaissent pas tous la date ni le lieu.
 
-— J’ai sacrifié le droit de dire toute la vérité. À Londres, je dis que les mouvements sont prêts à s’unir. Ici, je vous dis que Londres vous respectera. Aux communistes, je promets qu’ils auront leur place. À vos amis, j’assure qu’ils ne prendront pas toute la place. Chacun reçoit de moi la part de vérité qui l’empêchera de tout faire échouer.
+Cette ignorance n’est pas une faiblesse accidentelle. Elle est une précaution alliée contre une capture qui pourrait avertir l’ennemi.
 
-— Vous appelez cela servir la République ?
+Moulin s’en sert pour rappeler aux chefs français une réalité humiliante : la Résistance ne commande ni les flottes, ni les avions, ni le choix stratégique anglo-américain. Elle peut préparer le terrain, renseigner, saboter et assurer une continuité politique.
 
-— La République n’est pas assise à cette table. Elle n’a plus de bureaux, plus de police, plus d’armée. Elle n’a même plus de territoire. Pour le moment, elle existe parce que quelques hommes mentent en son nom mieux que Vichy ne ment au nom de la France.
+Elle ne peut pas décider seule que la France sera libérée demain. Cette limite contrarie les partisans d’une insurrection générale immédiate.
 
-Frenay s’approche.
+Elle froisse aussi ceux qui voudraient prouver, par les armes, que la France intérieure n’a besoin de personne.
 
-— Et combien d’hommes comptez-vous sacrifier à cette construction ?
+## Les plans de sabotage
 
-Moulin ne détourne pas le regard.
+La Garantie ne choisit pas les cibles depuis Lyon. Les plans ferroviaires, électriques et téléphoniques restent soumis aux priorités alliées et aux capacités locales.
 
-— Tous ceux qu’il faudra.
+Elle fait autre chose : elle exige qu’avant une action les responsables distinguent ce qu’ils peuvent réparer de ce qu’ils ne peuvent pas. Un pont détruit peut gêner l’ennemi et isoler un canton français.
 
-Un silence.
+Une voie sabotée peut retarder une division et empêcher l’acheminement de farine. Un dépôt de carburant qui brûle peut signaler une force ; il peut aussi attirer une répression sur un village dont personne n’a préparé l’évacuation.
 
-Puis il ajoute :
+Moulin ne prohibe pas le risque. Il oblige à le nommer.
 
-— Et avant eux, moi-même.
+Cette discipline donne lieu à des scènes pénibles. Des chefs de maquis doivent écrire qu’ils n’ont pas de repli pour les familles voisines.
 
-Frenay laisse échapper un rire bref, sans amusement.
+Des responsables civils doivent avouer qu’ils ne savent pas nourrir les réfractaires qui afflueront après l’action. Certains refusent de remplir ces bilans.
 
-— Vous êtes toujours là.
+Moulin accepte leur refus, mais ne leur envoie pas les mêmes moyens. Il prétend gérer une ressource rare.
 
-— Justement.
+En vérité, il apprend à punir sans prononcer de condamnation.
 
-Moulin prend une cigarette, mais ne l’allume pas.
+## Le sacrifice calculé
 
-— J’ai renoncé à avoir des camarades. Un camarade peut demander la vérité. Moi, je ne peux offrir que des instructions. J’ai renoncé à être aimé par les hommes que j’essaie de sauver. J’ai renoncé à pouvoir me défendre devant eux. Le jour où cette guerre sera terminée, certains diront que j’étais votre complice. D’autres que j’étais celui des communistes. Les gaullistes diront que je vous ai trop ménagés. Vous direz peut-être que je vous ai volé votre mouvement.
+Fin mars, une filière de réception d’armes paraît compromise dans le centre-est. Les indices sont insuffisants pour alerter tous les groupes sans désorganiser plusieurs départements.
 
-— Peut-être parce que ce sera vrai.
+Cordier propose d’interrompre toute activité pendant une semaine. Moulin refuse.
 
-— Ce sera partiellement vrai. C’est ainsi que fonctionnent les accusations les plus dangereuses.
+Il ordonne l’évacuation des deux dépôts les plus importants et maintient un petit dépôt secondaire, déjà connu de peu d’hommes, avec un réseau d’observation autour. Le dépôt est découvert.
 
-Il se rapproche de la table et pose les deux mains sur le dossier d’une chaise.
+Deux gardiens sont arrêtés. Ils ne connaissent ni les nouveaux emplacements ni le fonctionnement de la Garantie.
 
-— J’ai sacrifié mon nom. J’ai sacrifié ma vie d’avant. J’ai sacrifié la possibilité de rentrer un jour chez moi en sachant exactement quel homme franchira la porte. Chaque réunion me rend responsable de gens dont j’ignore parfois le visage. Chaque courrier que j’envoie peut conduire un agent à la torture. Chaque courrier que je n’envoie pas peut condamner un réseau entier.
+Le système est préservé. Les deux hommes ne le sont pas.
 
-Sa voix demeure maîtrisée, presque administrative.
+Moulin ne peut pas dire qu’il les a livrés. Il peut seulement dire qu’il a choisi de ne pas les prévenir assez tôt pour ne pas brûler les chemins qu’ils ne connaissaient même pas.
 
-— Il m’arrive de savoir qu’un groupe est infiltré. Je ne peux pas toujours le prévenir. Le prévenir, ce serait révéler notre source. Alors je retire deux hommes, j’en laisse dix en place, et j’attends de voir jusqu’où remonte la Gestapo.
+La nuance est administrative. Pour leurs familles, elle n’existe pas.
 
-Frenay le fixe.
+Cette décision devient le secret de Cordier, de Bouchinet-Serreulles et de Moulin. Elle les lie moins par la loyauté que par l’impossibilité de revenir en arrière.
 
-— Vous avez fait cela ?
+# VI. Le fondateur disparaît — 3 avril 1944
 
-Moulin ne répond pas directement.
+## Le dernier compartiment
 
-— Vous vouliez savoir ce que je risque. Voilà ce que je risque : me souvenir des dix.
+Le dépôt secondaire révèle à Moulin une faiblesse qu’il n’avait pas admise. Pour faire fonctionner la Garantie, il a maintenu un point de jonction : lui-même.
 
-Il prend enfin la chaise et s’assoit.
+Cordier et Bouchinet-Serreulles connaissent chacun une part des feuillets. Aucun ne sait quelles liaisons de repli doivent être détruites si une filière est suivie jusqu’à Lyon.
 
-— Vous avez encore le luxe de croire que votre conscience vous appartient. Vous pouvez dire : mes hommes, mon mouvement, mes convictions. Moi, je n’ai plus rien qui soit à moi. Même mes scrupules doivent être employés avec économie.
+Le 1er avril, un courrier qui devait signaler une absence ne se présente pas. Une seconde alerte, transmise par une voie qui ne devait servir qu’à vérifier la première, disparaît elle aussi.
 
-Frenay s’assoit à son tour, lentement.
+Moulin ne conclut pas qu’un homme a trahi. Il conclut que la Garantie est désormais assez visible pour être poursuivie comme une organisation.
 
-— Et quand tout cela sera fini ? Vous comptez continuer à décider dans l’ombre ?
+Il donne alors l’ordre qu’il avait toujours retardé. Les feuillets sont séparés, les caches sont évacuées, et les liaisons qui ne peuvent pas être averties à temps reçoivent l’ordre de se croire abandonnées.
 
-Pour la première fois, Moulin hésite.
+Cette formule est atroce. Elle signifie que certains devront disparaître de leur propre initiative sans savoir si le danger est réel ou si l’instruction est un test.
 
-— Non.
+Cordier propose que Moulin parte le premier. Il conserve un faux nom, une issue et des papiers qui pourraient le conduire vers un autre secteur.
 
-— Je ne vous crois pas.
+Moulin refuse. Il est le seul à pouvoir confirmer à des correspondants distincts que la fin de la Garantie n’est pas une prise de pouvoir de l’un des mouvements.
 
-— Vous avez raison.
+## La maison vide
 
-Moulin tourne la cigarette entre ses doigts.
+Le 3 avril 1944, il se rend dans un appartement lyonnais que la Garantie a déjà décidé d’abandonner. Le rendez-vous a une seule fonction : transmettre les dernières consignes de fermeture à un agent qui ne connaît pas Cordier.
 
-— Je ne sais pas si un homme peut passer des années à traiter la confiance comme une faiblesse, puis redevenir simplement un citoyen. Je ne sais pas si l’on peut bâtir une machine clandestine et être certain de savoir l’arrêter. Je ne sais même pas si je reconnaîtrai la victoire quand elle se présentera.
+Moulin sait que la maison peut être observée. Il ne prétend pas que les Allemands connaissent son identité ou l’ensemble du dispositif.
 
-— Alors pourquoi continuer ?
+Il accepte pourtant le risque parce qu’il veut éviter que l’agent ne tente de retrouver, par ses propres moyens, les autres membres de la chaîne. Un appareil qui se défait sans ordre peut encore se livrer lui-même.
 
-Moulin se penche vers lui.
+La police allemande et des auxiliaires français encerclent la rue avant la fin de l’entretien. L’agent parvient à partir par la cour, avec le dernier message codé.
 
-— Parce que les Allemands, eux, n’hésitent pas. Parce que Vichy administre notre disparition avec des formulaires correctement remplis. Parce que les Américains choisiront l’homme qui leur semblera le plus commode, les Britanniques celui qui leur semblera le moins dangereux, et les communistes celui qui leur semblera le plus utile. Si nous ne fabriquons pas nous-mêmes la légitimité française, d’autres la fabriqueront pour nous.
+Moulin reste dans la pièce quelques minutes de plus. Il brûle les deux feuillets qu’il n’a pas pu déplacer et détruit le carnet qui permettrait d’associer les fonctions à des personnes.
 
-Il désigne les documents placés sur la table.
+Il est atteint lorsqu’il tente de quitter l’immeuble par l’escalier de service. Il meurt le soir même dans une clinique clandestine, sans avoir été identifié publiquement et sans que ses poursuivants obtiennent les clefs de la Garantie.
 
-— Ce Conseil n’est pas un parlement. Pas encore. C’est une déclaration d’existence. Il dit que la France n’est ni Pétain, ni un protectorat allié, ni une future république populaire. Il dit qu’elle peut encore parler d’une seule voix.
+## Ce que sa mort sauve, ce qu’elle abandonne
 
-— La vôtre ?
+Sa mort ne sauve pas une France imaginaire d’un seul coup de filet. Des liaisons restent compromises, des agents sont arrêtés et les archives détruites ne peuvent plus servir à retrouver certains disparus.
 
-— Celle de personne. C’est précisément pour cela que je dois forcer tout le monde à la prononcer.
+Elle évite toutefois que la méthode de Moulin soit capturée avec son organigramme. Les survivants n’en reçoivent pas un commandement : ils reçoivent des fragments, des silences et l’interdiction de les réunir.
 
-Frenay regarde les feuilles sans les toucher.
+Frenay apprend la mort par une phrase de Cordier qui ne dit ni le lieu ni la cause. Il comprend que Moulin a fini comme il l’avait annoncé : vivant assez longtemps pour prendre les décisions qu’il ne pourrait ensuite expliquer à personne.
 
-— Et vous ne demandez rien pour vous-même ?
+De Gaulle reçoit une synthèse lacunaire. Il y lit que son délégué n’a pas disparu en héros isolé, mais en fermant une machine qu’il n’avait jamais voulu transmettre entière.
 
-Moulin sourit faiblement.
+La France intérieure perd encore un organisateur. Elle ne perd pas son CNR, ses mouvements ni la perspective de la Libération.
 
-— Je demande que vous signiez.
+Moulin, lui, ne voit ni le 6 juin, ni Paris libre, ni la foule qui donnerait à son sacrifice un sens rétrospectif.
 
-— Ce n’est pas ce que je voulais dire.
+# VII. La Libération sans Moulin — Juin 1944 à 1945
 
-— Je sais.
+## Une République qui revient avec des armes
 
-Moulin remet ses gants.
+Le débarquement de Normandie a lieu comme dans notre histoire, sans que Moulin puisse le voir. Les forces alliées gardent la maîtrise des opérations de grande ampleur, et les bombardements tuent aussi des civils français.
 
-— Je n’aurai probablement ni repos, ni justification, ni pardon. Les hommes qui vivront dans le pays que nous préparons ignoreront ce qu’il a fallu faire pour qu’il existe. C’est préférable. Une République qui connaîtrait toutes les conditions de sa naissance aurait peut-être honte de naître.
+La Résistance bénéficie d’une organisation moins exposée aux décapitations, mais elle ne devient ni une armée alliée ni l’auteur solitaire de la victoire. Les remplacements locaux et les renseignements mieux compartimentés facilitent des sabotages ; ils ne remplacent ni les divisions, ni le ravitaillement, ni les choix anglo-américains.
 
-Il se lève et reprend son chapeau.
+À Paris, en août, le CNR, les organisations parisiennes, les chefs FFI et le Gouvernement provisoire discutent, se pressent et se contredisent. La 2e division blindée de Leclerc et les forces alliées conservent leur rôle décisif dans la libération de la capitale.
 
-— Vous, Henri, vous pourrez un jour raconter votre combat. Vous aurez des témoins, des journaux, des hommes pour défendre votre mémoire. Moi, si je fais correctement mon travail, il ne restera presque aucune preuve que je l’ai fait.
+La Garantie ne décide pas de l’insurrection. Ses survivants fournissent des liaisons, des itinéraires de repli et des estimations de pénurie, sans posséder l’autorité politique que Moulin s’était interdit de lui donner.
 
-Il marche vers la porte, puis s’arrête.
+La Libération ne ramène pas automatiquement une administration innocente. Les préfectures, les polices, les entreprises et les journaux ont été traversés par Vichy, l’occupation, la prudence, la résistance et l’opportunisme.
 
-— Voilà ce que j’ai sacrifié : non pas ma vie, mais le droit qu’elle ait un sens pour quelqu’un d’autre que moi.
+Les comités locaux veulent des sanctions rapides. Les tribunaux doivent retrouver des règles, des preuves et des juges.
 
-Frenay reste silencieux.
+Les victimes veulent des noms. Les accusés veulent des procédures.
 
-Moulin pose la main sur la poignée.
+La Garantie possède parfois des renseignements qui ne peuvent être produits au procès sans dévoiler leurs sources. Sans Moulin, personne ne peut plus trancher seul l’usage de ces renseignements.
 
-— Signez le texte.
+Il accepte néanmoins que certains dossiers orientent discrètement les enquêtes, les suspensions administratives ou la recherche d’archives. La distinction est fragile.
 
-— Et si je refuse ?
+Orienter une enquête peut devenir choisir celui qui sera enquêté. Ne pas transmettre une information peut devenir choisir celui qui sera épargné.
 
-Moulin ouvre la porte.
+## Le cas du commissaire L.
 
-— Alors je trouverai ce qu’il faut sacrifier pour que vous changiez d’avis.
+Un commissaire lyonnais, personnage fictif de cette branche, a livré des informations à Vichy tout en protégeant à la fin de la guerre un groupe de résistants qu’il jugeait utile à son avenir. Les archives saisies ne prouvent pas son rôle complet.
+
+Une liaison de la Garantie le connaît mieux qu’elle ne peut le dire. Les survivants pourraient faire publier le témoignage et exposer la filière.
+
+Ils choisissent pourtant de conserver le commissaire comme informateur sur les anciens réseaux de collaboration pendant trois mois. Aucun d’eux ne veut prendre la décision ; tous la laissent se prolonger.
+
+Le commissaire fournit quelques noms et tente ensuite de négocier son impunité. Lorsque l’affaire sort, les résistants qui avaient souffert de ses dénonciations apprennent que la Garantie l’a laissé circuler.
+
+Ils ne savent pas tout ce qu’il a permis d’établir. Les survivants ne peuvent pas l’expliquer sans mettre d’autres témoins en danger.
+
+Il découvre que le secret ne sert plus seulement à battre l’ennemi. Il sert à justifier son propre droit de ne pas répondre.
+
+## Les réformes sans appropriation
+
+Le programme du CNR est adopté dans le réel le 15 mars 1944 et inspire une grande part des réformes de la Libération. Dans cette branche, les proches de Moulin refusent que la Garantie en réclame la paternité exclusive.
+
+La Sécurité sociale, les nationalisations, le retour des libertés syndicales et politiques, le droit de vote des femmes et la reconstruction appartiennent à des majorités, à des administrations et à des mobilisations plus larges que lui. Cette modestie publique n’est pas seulement morale.
+
+Elle protège les réformes contre la révélation de la Garantie. Si la nouvelle République apparaît comme la récompense de quelques hommes masqués, ses adversaires pourront réclamer qu’on l’abatte avec eux.
+
+Moulin voulait que les institutions puissent survivre à la disparition de son histoire. Sa mort leur impose cette épreuve plus tôt qu’il ne l’avait prévu.
+
+# VIII. L’État reprend les services — Décembre 1945 à janvier 1946
+
+## Le SDECE et la question du contrôle
+
+Le 28 décembre 1945, un décret très secret crée le Service de documentation extérieure et de contre-espionnage. Dans notre histoire comme dans cette branche, le nouveau service doit recueillir du renseignement extérieur et détecter les agents de puissances étrangères.
+
+Pour Cordier et Bouchinet-Serreulles, la date est une sommation. L’État dispose désormais d’un instrument légal, d’une responsabilité gouvernementale et de procédures budgétaires, même imparfaites.
+
+La Garantie devrait être dissoute. Cordier s’y oppose d’abord.
+
+Il ne veut pas voir les anciens cadres, leurs familles et leurs contacts livrés à une administration qui ignore les précautions prises sous l’Occupation. Bouchinet-Serreulles ajoute que des dossiers mal classés peuvent détruire une réputation ou exposer un ancien agent à une vengeance privée.
+
+Les survivants donnent ainsi à la Garantie une dernière mission : vérifier le transfert sans transmettre les identités superflues. Cette décision prolonge exactement ce que Moulin avait redouté.
+
+La mission est raisonnable pour un trimestre. Elle dure plus longtemps parce que chaque transfert révèle une anomalie, une source mal protégée ou une querelle de compétence.
+
+## De Gaulle se méfie
+
+De Gaulle ne demande pas aux anciens de la Garantie d’abandonner les hommes qui ont travaillé pour la France combattante. Il leur demande de cesser d’être leurs arbitres uniques.
+
+Le Général supporte les secrets d’État. Il ne supporte pas qu’un secret devienne le territoire d’un groupe qui s’autorise du mort le plus prestigieux de la Résistance.
+
+Cordier répond qu’un service nouveau n’est pas encore un État. De Gaulle répond qu’il ne le deviendra jamais si chacun conserve son propre service dans un tiroir.
+
+La dispute est sans éclat. Elle n’oppose pas un démocrate pur à un conspirateur devenu traître.
+
+Elle oppose deux conceptions de la continuité. Pour de Gaulle, l’État doit absorber les instruments, même imparfaits, afin de pouvoir les commander.
+
+Pour les anciens de Moulin, l’État qui absorbe trop vite rend ses informateurs visibles et reproduit la confiance aveugle qui a tué leur chef. Tous ont une part de raison.
+
+Tous deux souhaitent que la France ne dépende ni de Washington ni de Moscou. Mais l’autonomie nationale ne répond pas à la question : qui surveille celui qui surveille ?
+
+# IX. La Constituante et l’absence du fondateur — 1946
+
+## La mauvaise solution
+
+La première Assemblée constituante élue en octobre 1945 discute un régime où l’Assemblée tiendrait une place prépondérante. Le premier projet est rejeté par référendum le 5 mai 1946.
+
+Dans cette branche, les anciens de la Garantie y voient moins un désaveu de la gauche qu’un avertissement sur la mécanique du pouvoir. Ils savent ce qu’un vide de décision permet à un réseau clandestin.
+
+Il serait facile de transformer cette peur en argument pour un chef unique, durable, presque indisponible au contrôle parlementaire. Certains anciens résistants le proposent au nom de Moulin.
+
+Ils disent que la France a perdu en 1940 faute d’exécutif. Ils disent que les partis rouvriront les querelles qu’une guerre avait suspendues.
+
+Ils disent qu’une main cachée devrait garantir les gouvernements contre les crises. Cordier refuse cette solution en lisant à voix haute la note non signée de 1944 sur le droit de décider.
+
+Moulin n’a pas annulé Caluire pour réserver au secret le pouvoir de corriger les élections. Sa mort empêche d’ailleurs chacun de savoir s’il aurait tenu cette limite jusqu’au bout.
+
+## Le compromis de procédure
+
+Les anciens de la Garantie ne se retirent pas pour autant du débat. Avec des juristes résistants, des démocrates-chrétiens, des socialistes et des radicaux, ils défendent une idée plus étroite, sans prétendre parler au nom d’un mort.
+
+Un gouvernement ne peut être renversé sans que la majorité qui le renverse indique immédiatement quel cabinet elle rend possible. Le président du Conseil ne devient pas un chef élu au-dessus des partis.
+
+L’Assemblée garde le droit de censurer. Mais elle ne peut plus traiter la chute d’un gouvernement comme un geste sans lendemain.
+
+La proposition ne suffit pas à réconcilier de Gaulle avec le régime d’assemblée. Elle ne transforme pas la France en république présidentielle anticipée.
+
+Elle entre, dans cette uchronie, dans le second texte constitutionnel sous la forme d’une procédure de désignation simultanée. La Constitution est tout de même approuvée difficilement en octobre 1946.
+
+De Gaulle demeure dans l’opposition à ce compromis qu’il juge trop parlementaire. Aucun héritier de Moulin ne reçoit de ministère ni de droit particulier sur les institutions.
+
+## Le vice caché du compromis
+
+Pour faire accepter la procédure, certains anciens résistants convoquent des hommes, échangent des notes et rappellent à quelques-uns leur participation à des actions dont ils ne souhaitent pas discuter publiquement. Ils ne menacent pas de publier leurs noms.
+
+Ils n’en ont pas besoin. La simple connaissance qu’ils possèdent des zones grises de la Résistance pèse dans la pièce.
+
+Un député socialiste leur dit un soir qu’ils fabriquent une Constitution avec des portes que les morts sont seuls à pouvoir ouvrir. Cordier répond que ces portes seront fermées par le texte.
+
+Le député répond qu’elles ne le seront pas tant que les dossiers resteront chez eux. Cette phrase décide Cordier à écrire la date de fin de la Garantie.
+
+Il la fixe au 31 décembre 1947. Il ne parvient pas à s’y tenir.
+
+# X. L’Indochine, le renseignement et la limite de l’autonomie — 1946 à 1948
+
+## Une guerre qui n’est pas la même
+
+La méthode laissée par Moulin ne donne pas à la France une solution coloniale. L’Indochine n’est pas un prolongement de la Résistance métropolitaine.
+
+Elle a ses mouvements nationalistes, ses guerres, ses mémoires de domination et ses intérêts internationaux. Les réflexes acquis contre l’occupant sont même dangereux lorsqu’ils sont appliqués à une population qui réclame de ne plus être administrée par Paris.
+
+Des officiers demandent à d’anciens de la Garantie d’organiser des réseaux locaux contre le Viet Minh. Ils invoquent l’expérience de Moulin : cloisonner, renseigner, recruter, isoler les cadres adverses.
+
+Cordier répond qu’une méthode de survie nationale ne légitime pas une reconquête coloniale. Son refus ne met pas fin à la guerre.
+
+La Garantie le prive seulement de la maîtrise qu’elle avait cru pouvoir conserver sur l’usage de ses méthodes.
+
+## La note de Saïgon
+
+En 1947, la Garantie reçoit par un ancien contact une analyse de la situation politique en Indochine. Elle dit que la force militaire peut tenir des villes sans fabriquer une légitimité française nouvelle.
+
+Elle dit que chaque arrestation mal établie crée dix intermédiaires ennemis. Elle dit surtout qu’un dispositif de renseignement n’est pas neutre : il dépend de la question qu’on lui ordonne de poser.
+
+La note est transmise au gouvernement sans signature. Elle est lue, discutée, puis classée.
+
+La priorité demeure militaire et impériale. Les anciens de la Garantie mesurent alors que la machine de Moulin n’était pas bonne en soi.
+
+Elle était seulement adaptée à une cause dont il avait admis la légitimité. L’instrument survit toujours plus facilement que la raison qui l’avait justifié.
+
+## Les États-Unis et l’aide nécessaire
+
+La reconstruction française dépend, comme dans notre histoire, de ressources américaines, de commerce européen et d’une remise en route difficile de l’industrie. Une France mieux coordonnée en 1944 ne devient pas indépendante des capitaux, du charbon, des machines et des marchés.
+
+Elle négocie l’aide américaine avec une administration qui connaît mieux ses capacités de production et ses goulets d’étranglement. Elle ne peut pas l’ordonner.
+
+Les survivants refusent que la Garantie surveille les partis uniquement parce qu’ils reçoivent ou sollicitent des soutiens étrangers. Le SDECE est chargé de détecter les opérations d’influence illégales ; le débat politique, lui, doit rester public.
+
+Cette séparation est imparfaite. Les syndicats et le PCF soupçonnent, non sans motifs, que les services de l’État les observent davantage que les autres.
+
+Les gaullistes soupçonnent, non sans motifs, que les proches de Moulin protègent encore trop de contacts à gauche. La machine n’obtient pas la neutralité.
+
+Elle obtient seulement des règles sur lesquelles chacun peut la contester.
+
+# XI. Le démantèlement impossible — 1948 à 1950
+
+## La découverte du double registre
+
+À l’automne 1948, un jeune fonctionnaire du SDECE découvre que certaines vérifications de personnes ne correspondent à aucun dossier officiel. Elles proviennent des anciens feuillets de la Garantie.
+
+Moulin n’a pas pu ordonner toutes ces recherches : il est mort depuis quatre ans. Un ancien responsable de liaison les a poursuivies par habitude, convaincu de prévenir une infiltration communiste et de protéger la République.
+
+L’homme travaille désormais sans mandat clair. Il utilise l’autorité morale du nom de Moulin, pas des instructions écrites.
+
+Les survivants comprennent alors ce que Moulin avait refusé de voir. Une machine clandestine ne se dissout pas lorsque son fondateur meurt sans avoir pu la défaire.
+
+Elle survit dans les réflexes de ceux qui ont appris que l’urgence les autorise.
+
+## Le choix qui l’accuse
+
+La solution facile serait de récupérer le double registre, d’écarter discrètement l’ancien liaison et de prétendre que l’affaire n’a jamais existé. Cordier protégerait les personnes surveillées, l’État et la mémoire de Moulin.
+
+Il confirmerait aussi que la Garantie peut s’absoudre elle-même. Il choisit l’inverse.
+
+Il remet au président du Conseil une note décrivant l’existence du registre, ses catégories et son origine. Il ne remet pas publiquement tous les noms des anciens agents ; certains sont encore en danger, d’autres ont des familles qui n’ont jamais su.
+
+Il demande une commission parlementaire restreinte, tenue au secret mais composée de députés sans lien hiérarchique avec les services. La commission peut consulter les listes, entendre les responsables et décider quels dossiers doivent être détruits, transmis à la justice ou versés sous scellés aux archives.
+
+Les communistes réclament une enquête plus large. Des gaullistes dénoncent une mise en danger de la sécurité nationale.
+
+Cordier y voit une violation des promesses faites aux agents. Bouchinet-Serreulles ne répond pas que la commission est parfaite.
+
+Il répond qu’elle est moins imparfaite que la fidélité au silence.
+
+## Les archives sous scellés
+
+Les travaux durent huit mois. Ils révèlent des pratiques de contrôle, des erreurs d’identité, des informations obtenues sans procédure et les traces de la décision prise au printemps 1944 sur le dépôt secondaire.
+
+Les noms des deux gardiens arrêtés ne deviennent pas un scandale national. Ils rendent impossible de présenter Moulin comme celui qui avait seulement organisé des précautions.
+
+Cordier reconnaît devant la commission que Moulin avait évalué un risque humain comme une variable de protection du réseau. Il ne cherche pas à lui obtenir le pardon posthume.
+
+Il demande que cette méthode ne puisse plus être employée par un service intérieur sans contrôle politique et judiciaire. La commission recommande la destruction d’une partie des fichiers, le transfert sous scellés du reste et une règle de contrôle budgétaire et parlementaire renforcée sur les services spéciaux.
+
+Ces garanties ne rendent pas le renseignement transparent. Elles rendent son opacité contestable.
+
+Moulin n’est plus là pour perdre le pouvoir silencieux qui lui restait. Ses survivants gardent le poids de l’avoir préservé trop longtemps.
+
+# XII. Une IVe République moins fragile, non délivrée — 1950 à 1951
+
+## L’effet institutionnel réel de la divergence
+
+La France de cette branche reste une démocratie parlementaire de l’après-guerre. Elle connaît les désaccords entre communistes, socialistes, démocrates-chrétiens, radicaux et gaullistes.
+
+Elle connaît les grèves, l’inflation, les rationnements résiduels, les reconstructions inégales et la guerre d’Indochine. Elle reste dépendante de ses alliés occidentaux pour sa sécurité matérielle.
+
+Sa différence est plus modeste et plus durable. La procédure de désignation simultanée rend les renversements de cabinet plus coûteux.
+
+Les coalitions doivent annoncer un successeur avant de retirer leur confiance. Les ministères ne deviennent pas éternels.
+
+Ils ont davantage de temps pour exécuter un budget, négocier un programme européen ou répondre à une crise sociale avant d’être remplacés. La stabilité acquise n’est pas le produit magique de Jean Moulin.
+
+Elle dépend aussi de partis qui acceptent de payer le prix public de leurs désaccords.
+
+## L’Europe sans miracle français
+
+Le plan Schuman est proposé dans un pays dont l’administration est moins paralysée par les changements de gouvernement. Il ne devient pas un projet de domination française sur l’Allemagne.
+
+Les Allemands de l’Ouest, les Italiens, les Belges, les Néerlandais et les Luxembourgeois acceptent des règles communes parce qu’ils y trouvent aussi des garanties contre une tutelle française. Les anciens de la Garantie soutiennent le projet à titre privé.
+
+Ils savent qu’une Europe fondée sur des échanges contrôlés vaut mieux qu’une Europe organisée seulement par les polices et les états-majors. Ils se méfient pourtant de cette formule héritée de Moulin.
+
+Contrôler les flux peut être une paix. Cela peut aussi être le nom élégant d’un pouvoir qui oublie de demander son accord aux peuples.
+
+## Le dernier refus
+
+En avril 1951, des anciens de la Garantie proposent de maintenir, hors de tout texte, un petit groupe de « continuité ». La guerre froide, l’Indochine et les tensions sociales fournissent leurs raisons.
+
+Ils ne veulent plus surveiller les résistants d’hier. Ils veulent prévenir une crise gouvernementale, une subversion étrangère ou une insurrection.
+
+Cordier reçoit la proposition seul. Il pourrait la refuser discrètement.
+
+Il choisit de la dénoncer à la commission qui a traité les archives. Cette fois, aucun dossier ne lui reste pour négocier le silence.
+
+L’initiative est dissoute avant de recruter largement. Deux hommes sont écartés de fonctions sensibles.
+
+Ils se considèrent comme des patriotes abandonnés. Cordier ne peut pas leur démontrer qu’ils avaient tort de craindre le désordre.
+
+Il peut seulement leur dire que le désordre n’autorise pas les serviteurs de l’État à devenir ses propriétaires.
+
+# État final — 18 juin 1951
+
+Le 18 juin 1951, Jean Moulin est mort depuis plus de sept ans. Il n’a vu ni le débarquement, ni la Libération de Paris, ni la victoire alliée.
+
+Son prestige est immense mais troué par des rumeurs que nul ne peut entièrement vérifier. Les survivants de la Garantie se disputent moins son héritage que le droit de dire ce qu’il aurait voulu.
+
+## Institutions
+
+La IVe République existe toujours. Elle demeure parlementaire, avec un président de la République aux pouvoirs limités et un président du Conseil dépendant d’une majorité.
+
+La règle introduite en 1946 oblige cependant une censure à rendre visible le cabinet de remplacement qu’elle prétend produire. Les gouvernements sont moins nombreux que dans notre chronologie, sans être définitivement stables.
+
+La commission parlementaire sur les services spéciaux siège à huis clos et dispose d’un droit de consultation sur les crédits et les fichiers les plus sensibles. Elle est contournée à l’occasion, mais son existence donne aux oppositions une prise que la Garantie n’avait jamais tolérée.
+
+## Société et économie
+
+La Sécurité sociale, les grandes nationalisations de l’après-guerre et la reconstruction suivent une trajectoire proche du réel. Les logements manquent encore dans plusieurs villes détruites ou surpeuplées.
+
+La modernisation industrielle est financée par un mélange de planification, d’effort national, d’aide américaine et d’échanges européens. Les syndicats sont puissants.
+
+Les conflits sociaux sont vifs parce que les salaires, les pénuries et l’organisation du travail restent des problèmes matériels, non des souvenirs de guerre. Le PCF conserve une influence populaire importante tout en restant hors des coalitions gouvernementales.
+
+Ses militants savent que les services les observent davantage qu’ils ne le devraient ; les archives de la Garantie ont rendu ce soupçon impossible à balayer d’un revers de main.
+
+## Armée et renseignement
+
+L’armée française est engagée en Indochine, où elle ne parvient pas à obtenir une victoire politique décisive. Le renseignement extérieur et le contre-espionnage sont regroupés dans le SDECE, sous une tutelle civile qui reste incomplète mais identifiable.
+
+Les anciens réseaux de Résistance ne forment plus une chaîne clandestine unique. Ils subsistent comme associations, amitiés, carrières administratives et mémoires concurrentes.
+
+Cette dispersion protège la démocratie ; elle diminue aussi la vitesse de réaction que Moulin avait tant recherchée.
+
+## Place internationale
+
+La France participe à la construction européenne et à l’alliance occidentale sans s’y dissoudre. Elle ne dicte ni le rythme américain ni la stratégie soviétique.
+
+Elle obtient une voix plus assurée parce que ses administrations civiles, militaires et économiques savent mieux coopérer en cas de crise. Cette assurance n’efface pas les rapports de force : l’aide américaine demeure nécessaire, l’Allemagne de l’Ouest redevient un partenaire incontournable, et les guerres coloniales affaiblissent la prétention française à parler au nom de la liberté.
+
+## Tensions ouvertes
+
+La première tension est coloniale. L’Indochine démontre que les méthodes de clandestinité ne répondent pas à une demande d’indépendance.
+
+La deuxième est politique. Les gaullistes estiment que le compromis de 1946 reste trop fragile ; les partisans du régime parlementaire craignent qu’une nouvelle crise ne serve de prétexte à un exécutif sans contrepoids.
+
+La troisième est morale. Les familles des agents sacrifiés, des accusés insuffisamment jugés et des anciens surveillés ne disposent pas toutes de la vérité.
+
+La République a repris la machine, l’a limitée et en a détruit une partie. Elle n’a pas réparé ce qu’elle avait permis de faire dans son nom.
+
+# Conclusion — Ce que la France a gagné, perdu et déformé
+
+La France a gagné Jean Moulin vivant pendant les dix mois où la Résistance avait le plus besoin d’un organisateur. Elle a gagné une méthode de compartimentation qui réduit les risques de décapitation et donne à la Libération une continuité administrative un peu plus solide.
+
+Elle a gagné une IVe République moins exposée aux chutes de gouvernement sans lendemain. Elle n’a gagné ni une guerre facile, ni une puissance souveraine de tout, ni une solution à l’Indochine ou à la guerre froide.
+
+Elle a perdu l’innocence d’un récit où l’unité clandestine serait seulement fraternelle. Elle a déformé le principe républicain en acceptant qu’un homme décide longtemps qui peut savoir, qui peut agir et qui peut être sacrifié.
+
+Moulin ne devient pas un tyran caché parce qu’il meurt avant de pouvoir le devenir. Il reste plus inquiétant : un serviteur de la République qui comprend que l’efficacité secrète peut toujours trouver une raison de survivre.
+
+Sa victoire consiste finalement à empêcher que la machine soit livrée entière avec lui. Le transfert aux institutions capables de la limiter est l’œuvre incomplète et tardive de ses survivants.
+
+La République qu’il a aidé à sauver ne lui doit pas une statue plus haute. Elle lui doit de ne jamais avoir à refaire ce qu’il a cru nécessaire de faire, ni de prétendre qu’il a vécu assez longtemps pour en recevoir la récompense.

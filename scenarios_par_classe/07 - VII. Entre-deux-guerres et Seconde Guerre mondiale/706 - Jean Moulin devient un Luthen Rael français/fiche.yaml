@@ -2,25 +2,69 @@ schema_version: 2
 numero: '706'
 slug: jean-moulin-devient-un-luthen-rael-francais
 titre: Jean Moulin devient un Luthen Rael français
-resume: Jean Moulin n’est plus seulement l’unificateur de la Résistance. Il devient l’architecte froid d’une machine clandestine, prêt à sacrifier sa réputation, ses amis et son humanité pour vaincre.
-date_divergence: '1943'
+resume: >-
+  Le 17 juin 1943, Jean Moulin annule la réunion de Caluire sans prétendre en
+  connaître le danger. Il bâtit ensuite une machine de sûreté qui rend la
+  Libération plus ordonnée, mais meurt avant de la voir, en laissant à la
+  République l’instrument clandestin qu’elle doit apprendre à défaire.
+date_divergence: '1943-06-17'
+precision_date: jour
+lieux_divergence:
+  - nom: "Lyon, France"
+    latitude: 45.7640
+    longitude: 4.8357
 entites:
   personnages:
     - "Jean Moulin"
-precision_date: annee
+    - "Henri Frenay"
+    - "Daniel Cordier"
+    - "Claude Bouchinet-Serreulles"
+    - "Charles de Gaulle"
+    - "Pierre Brossolette"
 source_idee:
   type: inspiration
   oeuvre: Andor
   support: serie_television
-premisse_complete: 'Pas simplement un résistant plus dur : un architecte froid de la Résistance, prêt à sacrifier sa réputation, ses amis et son humanité pour construire une machine clandestine capable de vaincre. Avec monologue existentiel adressé à Henri Frenay.'
+  element: "La figure d’un organisateur clandestin qui accepte de se défigurer pour vaincre."
+premisse_complete: >-
+  Pas simplement un résistant plus dur : un architecte froid de la Résistance,
+  prêt à sacrifier sa réputation, ses amis et son humanité pour construire une
+  machine clandestine capable de vaincre. Avec monologue existentiel adressé à
+  Henri Frenay.
 publication:
   format: scenario
   statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-08-13'
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - militaire
+    - institutionnelle
+    - sociale
+  tonalites:
+    - tragique
+    - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Une démocratie peut-elle survivre aux méthodes clandestines qui l’ont
+    sauvée lorsque leur fondateur meurt avant de pouvoir les défaire ?
+  singularite: >-
+    Jean Moulin survit à Caluire non grâce à la découverte d’un traître, mais
+    parce qu’il choisit de traiter sa propre organisation comme compromise.
+  conflit_structurant: >-
+    L’efficacité acquise contre l’occupant protège la Libération, puis survit
+    à son fondateur et rend tentante une tutelle secrète sur les institutions
+    élues.
+  motifs:
+    - imitation-de-l-adversaire
+    - ordre-et-liberte-liberte-et-ordre
+    - victoire-empoisonnee
