@@ -1,0 +1,38 @@
+schema_version: 2
+numero: '317'
+slug: les-accords-de-la-folia-sont-perdus
+titre: Les accords de la Folia sont perdus
+resume: Vers 1500, quelques feuillets perdus du Cancionero de Palacio effacent la Folia ; en 2026, ses accords refont surface.
+date_divergence: '1500'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Une lacune de quelques feuilles vers 1500 retire à la musique européenne l’un
+  de ses grands standards harmoniques : les accords de la Folia disparaissent
+  avec plusieurs feuillets du *Cancionero de Palacio*. La tradition des
+  variations se développe autour d’autres basses obstinées ; Corelli, Vivaldi,
+  Marais, Liszt et Rachmaninov écrivent autrement, jusqu’à ce que la
+  représentation musicale de l’Espagne elle-même se construise différemment.
+  Pendant cinq siècles, les musicologues connaissent l’existence probable
+  d’une mystérieuse « Folia » ibérique sans pouvoir la reconstituer. Et, en
+  2026, on retrouve les accords.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes: [culturelle]
+  tonalites: [ambigue]
+editorial:
+  motifs: [musique-autrement]
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections: []

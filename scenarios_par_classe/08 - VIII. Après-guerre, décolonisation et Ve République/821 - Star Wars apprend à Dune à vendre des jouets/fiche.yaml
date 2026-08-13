@@ -1,0 +1,37 @@
+schema_version: 2
+numero: '821'
+slug: star-wars-apprend-a-dune-a-vendre-des-jouets
+titre: Star Wars apprend à Dune à vendre des jouets
+resume: Le succès commercial de Star Wars convainc les producteurs de Dune II de rendre l'univers de Jodorowsky reproductible en jouets. La contrainte marchande fait de son esthétique européenne le langage visuel de l'enfance mondiale.
+date_divergence: '1977'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Star Wars sort normalement en 1977 et impressionne moins les producteurs de Dune par son récit que par ses X-Wing, ses TIE Fighters et son incomparable aptitude à devenir du jouet. Pour financer Dune II, ils exigent de Jodorowsky des ornithoptères, des appareils harkonnen, des véhicules sardaukar, des moissonneuses, des palais et des vers immédiatement identifiables. Moebius, Foss et Giger doivent désormais imaginer des objets que l'on peut tenir dans une main.
+
+  La contradiction devient le moteur de la trilogie : en voulant préserver son œuvre initiatique, Jodorowsky doit produire toujours plus de factions, de machines et de lore. Il finit par présenter la figurine articulée comme un talisman, et les chambres d'enfants des années 1980 se remplissent de ses images. La brutalité philosophique de Dune — prophéties fabriquées, eugénisme, religions instrumentalisées et pouvoir corrupteur — devient ainsi une culture d'enfance ; Métal Hurlant ne nourrit plus Hollywood de loin, il fournit directement l'esthétique du blockbuster mondial.
+
+  Star Wars n'en disparaît pas. Privé du monopole du merchandising de la science-fiction, George Lucas reste très riche mais davantage réalisateur que gardien d'un empire. Sa première trilogie peut rester compacte, puis la saga devient un terrain pour des épisodes d'auteur : un Star Wars militaire à la Cameron, noir et bureaucratique à la Fincher, ou populaire et mécanique à la Jeunet. Le public apprend à parler du Star Wars de tel réalisateur comme il parle, dans notre monde, des différents Alien.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - culturelle
+    - economique
+  tonalites:
+    - satirique
+    - epique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections:
+    - le-monde-selon-dune

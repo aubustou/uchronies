@@ -1,0 +1,37 @@
+schema_version: 2
+numero: '820'
+slug: michel-seydoux-sauve-le-dune-de-jodorowsky
+titre: Michel Seydoux sauve le Dune de Jodorowsky
+resume: En 1975, Michel Seydoux convainc Jodorowsky et ses financeurs de répartir son projet sur trois films. Le premier Dune sort en 1976 et installe une science-fiction de masse, adulte, violente et mystique.
+date_divergence: '1975'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1975, alors que le Dune d'Alejandro Jodorowsky menace de s'effondrer sous son ambition, Michel Seydoux impose une solution de survie : non pas un film-monstre de dix heures, mais une trilogie. Jodorowsky conserve son équipe — Moebius, H. R. Giger, Chris Foss et Dan O'Bannon — et accepte de faire du premier épisode une porte d'entrée plutôt qu'une totalité.
+
+  Dune sort en 1976 et devient un phénomène mondial. Son succès apprend aux studios qu'un spectacle de science-fiction peut être psychédélique, politique, sexuel et métaphysique tout en parlant à un immense public. Jodorowsky devient une figure hippie planétaire, à la fois cinéaste et gourou ; Moebius, Giger, Foss et O'Bannon deviennent des noms connus bien au-delà de la contre-culture européenne.
+
+  Cette notoriété redistribue les carrières plutôt que de les effacer. Si un Alien voit le jour, il est vendu comme le film horrifique des créateurs de Dune, non comme la révélation de Giger. David Lynch ne réalise pas Dune en 1984 : après The Elephant Man, il peut se consacrer plus tôt à une œuvre personnelle qui décale toute sa filmographie, de Blue Velvet à Twin Peaks.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - culturelle
+    - economique
+  tonalites:
+    - epique
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections:
+    - le-monde-selon-dune

@@ -1,0 +1,38 @@
+schema_version: 2
+numero: '1019'
+slug: le-monde-appartient-a-dune
+titre: Le monde appartient à Dune
+resume: En 1990, la trilogie de Jodorowsky est devenue la mythologie populaire dominante de la science-fiction. Elle rend le vainqueur, le messie et la croisade morale culturellement suspects.
+date_divergence: '1990'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1990, la trilogie Dune est la grande mythologie populaire de la génération. Star Wars reste célèbre, rentable et technologiquement décisif, mais le vocabulaire commun vient de Herbert passé par Jodorowsky : Bene Gesserit, Harkonnen, Kwisatz Haderach, épice, jihad et Mentat remplacent plus souvent Jedi, côté obscur et Empire. La science-fiction populaire est moins présumée enfantine, plus européenne, plus rituelle et plus ambiguë ; le blockbuster des années 1980 accepte davantage l'opéra, l'ésotérisme, la violence et l'étrangeté.
+
+  Cette victoire culturelle relativise le monopole américain sur l'imaginaire occidental. Le mythe dominant associe le sauveur à la prophétie fabriquée et le vainqueur aux dégâts qu'il va produire. La chute de l'URSS n'offre donc pas aussi facilement le récit d'une victoire définitive du Bien. Les croisades morales et les interventions libératrices rencontrent un anticorps populaire : dans ce monde, la première question devient moins « qui a gagné ? » que « qu'est-ce que le vainqueur prépare ? ».
+
+  La seconde révolution arrive avec le Seigneur des Anneaux de Peter Jackson, entre 2001 et 2003. Tolkien réhabilite la possibilité d'un mal qu'il faut combattre et d'une victoire juste, au moment même où le 11-Septembre ravive ce vocabulaire. La fracture geek oppose alors les vieux duniens, soupçonneux envers le messie et le bon roi, aux tolkiéniens de la génération suivante. En 2006, une dispute de Clerks II porte naturellement sur Leto II et Aragorn, sur l'Empereur-Dieu et le Roi : l'opposition structurante n'est plus Star Wars contre Star Trek, mais Dune contre Le Seigneur des Anneaux.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: La France des années 1990
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - culturelle
+    - politique
+    - sociale
+  tonalites:
+    - ambigue
+    - satirique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+  collections:
+    - le-monde-selon-dune
