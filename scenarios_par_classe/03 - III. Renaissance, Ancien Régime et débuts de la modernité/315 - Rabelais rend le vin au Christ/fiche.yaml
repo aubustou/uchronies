@@ -13,4 +13,7 @@ source_idee: {type: originale, auteur: moi}
 premisse_complete: Le vin, le rire, la chair et le banquet deviennent des preuves de la bonté de la Création ; la réforme est bachique, bruyante et festive.
 publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
 classement: {classe: III, periode: "Renaissance, Ancien Régime et débuts de la modernité"}
+editorial:
+  motifs:
+  - l-eglise-hydrique
 relations: {variantes: [], scenarios_apparentes: []}
