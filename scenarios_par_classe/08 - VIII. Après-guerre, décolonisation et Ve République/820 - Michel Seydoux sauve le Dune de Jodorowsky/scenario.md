@@ -660,9 +660,9 @@ Paul comprend que l'accomplissement de la prophétie détruit les conditions mê
 
 Sa disparition finale n'est ni un martyr lumineux ni une mort nette.
 
-Il marche seul vers une zone de tempête, tandis que Chani reste auprès d'un peuple qui doit décider ce qu'il fait sans lui.
+Il quitte seul la capitale impériale et marche vers une zone de tempête, tandis que Chani, épaulée par Harah, reste auprès d'un peuple qui refuse de devenir la décoration fremen du nouveau trône.
 
-Jodorowsky ajoute une vision où l'enfant de Paul voit plusieurs futurs, mais ne tranche aucun d'eux.
+Dans un épilogue, les enfants de Paul jouent avec un petit ver au pied d'un palais immense, avant qu'une vision ne leur ouvre plusieurs futurs sans en trancher aucun.
 
 Herbert trouve la conclusion plus proche de son inquiétude que ne l'était le premier film, même si elle demeure étrangère à son texte.
 
@@ -858,15 +858,25 @@ Cette contradiction accompagne durablement la mémoire du projet.
 ## De la cassette au disque restauré
 
 La vidéo domestique transforme *Dune* en objet de culte transnational : les copies longues, les sous-titres différents et les coupes de télévision donnent naissance à une philologie de fans que Caméra One ne maîtrise qu'imparfaitement.
-Seydoux et Jodorowsky s'opposent publiquement sur une édition restaurée en 1994, le premier voulant retrouver le montage distribué et le second réintroduire des visions retirées avant Cannes ; un compromis présente les scènes écartées séparément, sans prétendre réécrire le film de 1976.
-Cette querelle fixe une distinction précieuse pour les archivistes : le chef-d'œuvre n'est pas une réserve inépuisable de versions supérieures, mais une œuvre née de choix matériels, de censures partielles et de contraintes acceptées.
+
+Le 15 octobre 1990, au MIPCOM de Cannes, Seydoux accepte pourtant une licence commune de dix-huit mois avec des diffuseurs français, britanniques, américains, allemands et japonais.
+Les trois soirées coordonnées de la fin octobre, accompagnées d'une cassette intégrale et de son livret critique, font passer cette culture de collectionneurs à une audience mondiale au moment de la guerre du Golfe.
+
+L'accord ne rassemble pas définitivement les droits : il suspend leur morcellement pour l'opération, puis les distributeurs et les ayants droit retrouvent leurs territoires, leurs versions et leurs intérêts divergents.
+Il fournit seulement le rendez-vous collectif qui permettra, dans la branche du scénario 1019, à la trilogie de devenir le vocabulaire populaire de la méfiance envers le vainqueur.
+
+En 1994, Seydoux et Jodorowsky s'opposent publiquement sur une première réédition vidéo européenne, le premier voulant préserver le montage distribué et le second réintroduire des visions retirées avant Cannes.
+Le compromis de cette année-là réserve les scènes écartées à un supplément, sans prétendre réécrire le film de 1976.
+
+Cette première querelle fixe une distinction précieuse pour les archivistes : le chef-d'œuvre n'est pas une réserve inépuisable de versions supérieures, mais une œuvre née de choix matériels, de censures partielles et de contraintes acceptées.
 Les écoles d'art françaises et les festivals de science-fiction programment la trilogie avec *Alien*, tandis que le public japonais redécouvre Moebius et Foss par les DVD importés plus que par les circuits institutionnels européens.
 
 # X. 2005-2015 — L'héritage devient une industrie et un procès
 
 ## Les détenteurs d'images
 
-La numérisation haute définition fait ressortir les raccords optiques, les transparences et les limitations des maquettes, mais elle rend également visibles les matières, les pigments et les décors que les copies usées avaient aplatis.
+En 2008, la numérisation haute définition fait ressortir les raccords optiques, les transparences et les limitations des maquettes, mais elle rend également visibles les matières, les pigments et les décors que les copies usées avaient aplatis.
+La restauration mondiale reprend alors le compromis de 1994 : les montages de salle sont préservés, tandis que les visions écartées, les storyboards et les essais sont publiés séparément.
 Après la mort de plusieurs membres de l'équipe, leurs ayants droit réclament que les expositions, jeux et rééditions distinguent les contributions de Moebius, Giger, Foss et O'Bannon au lieu de tout attribuer au seul réalisateur ; les accords qui suivent sont imparfaits, mais les cartels de musée changent enfin.
 Le documentaire que l'on aurait consacré à un projet fantôme n'existe pas dans cette histoire, et les jeunes cinéastes connaissent Jodorowsky par trois films réellement discutables, non par la perfection imaginaire d'un livre de préproduction.
 Cette matérialité protège la trilogie d'une idolâtrie totale tout en la soumettant aux débats plus ordinaires sur les droits, les versions et les comportements de son auteur.
