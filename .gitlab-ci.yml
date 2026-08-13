@@ -27,6 +27,10 @@ verify-fiches:
 
 build-public:
   stage: verify
+  variables:
+    # La page d'accueil classe les publications selon la dernière modification
+    # Git de leur dossier : l'historique doit donc être complet dans ce job.
+    GIT_DEPTH: "0"
   script:
     - uchronies-generer --sortie public
     - test -s public/index.html
