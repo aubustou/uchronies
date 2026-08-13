@@ -2,17 +2,80 @@ schema_version: 2
 numero: '125'
 slug: saint-jean-est-une-femme
 titre: Saint Jean est une femme
-resume: Le disciple bien-aimé est Jeanne, théologienne et témoin apostolique.
+resume: >-
+  À Jérusalem, vers 30, Pierre atteste publiquement que Jean, témoin de la
+  résurrection, est Iôanna, fille de Zébédée. Cette trace permet à des Églises
+  de transmettre des lignées d'autorité féminines, jusqu'à une France de 2026
+  où l'exception apostolique reste un précédent institutionnel disputé.
 date_divergence: '0030'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes: [religieuse, institutionnelle, sociale, culturelle]
+  tonalites: [ambigue, tragique]
+premisse_complete: |-
+  À Jérusalem, vers 30, Pierre contresigne une liste de témoins qui nomme
+  explicitement Iôanna, fille de Zébédée, appelée Jean par les pêcheurs de
+  Galilée. La femme qui devient le disciple bien-aimé ne reçoit pas un pouvoir
+  abstrait : elle voyage, tient les comptes, lit les rouleaux et préside le pain
+  dans les maisons qui reconnaissent son témoignage.
+
+  Après sa mort, la mémoire de sa main produit à Éphèse des « chaises de Jean »
+  puis des lignées féminines, toujours locales et toujours contestées. Les
+  conciles, les évêques, les États et les maisons elles-mêmes cherchent à les
+  enfermer dans l'exception ; leurs gardiennes répondent qu'une mémoire reçue
+  peut aussi transmettre une charge.
+
+  De la Méditerranée antique aux écoles et hospices de Provence, cette
+  continuité n'abolit ni le patriarcat ni les inégalités civiles. Elle donne en
+  revanche aux femmes françaises une tradition institutionnelle mobilisable,
+  jusqu'à une Communion de Jean contemporaine dont la lignée, réservée aux
+  femmes, est à son tour accusée de reproduire l'exclusion qu'elle combattait.
+lieux_divergence:
+  - nom: Jérusalem, Judée romaine
+    latitude: 31.76904
+    longitude: 35.21633
 entites:
   personnages:
-    - "Jean l’Apôtre"
-precision_date: annee
-source_idee: {type: originale, auteur: moi}
-premisse_complete: Certaines Églises conservent des lignées d’autorité féminines, disputées entre exception personnelle et précédent institutionnel.
-publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
-classement: {classe: I, periode: Antiquité}
+    - Iôanna (Jean l’Apôtre)
+    - Simon Pierre
+    - Marie de Magdala
+    - Jacques, fils de Zébédée
+    - Paul de Tarse
+    - Damaris d’Éphèse
+    - Eutychia d’Éphèse
+    - Émilie Richaud
 editorial:
+  question_centrale: >-
+    Une exception apostolique peut-elle fonder un droit durable sans être
+    aussitôt enfermée dans une exception institutionnelle ?
+  singularite: >-
+    Le récit fait de l'identité féminine du disciple bien-aimé non une victoire
+    immédiate, mais une archive disputée dont des communautés tirent une
+    succession de mains, des écoles, des caisses et des frontières nouvelles.
+  conflit_structurant: >-
+    Pour protéger la preuve d'une autorité féminine contre les évêques et les
+    États, les maisons de Jean construisent une lignée réservée aux femmes ;
+    cette protection finit par reproduire une autre exclusion.
   motifs:
-  - evangiles-divergents
-relations: {variantes: [], scenarios_apparentes: []}
+    - evangiles-divergents
+    - idee-devenue-institution
+    - christianismes-que-les-conciles-ont-empeches
+apport_original: >-
+  Une généalogie institutionnelle de l'autorité féminine chrétienne qui suit
+  ses outils concrets — listes de témoins, rouleaux, caisses, écoles et mains
+  imposées — plutôt qu'une émancipation linéaire ou miraculeuse.
+relations:
+  variantes: []
+  scenarios_apparentes: []
