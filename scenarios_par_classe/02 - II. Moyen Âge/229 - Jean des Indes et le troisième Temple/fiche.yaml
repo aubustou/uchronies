@@ -1,0 +1,113 @@
+schema_version: 2
+numero: '229'
+slug: jean-des-indes-et-le-troisieme-temple
+titre: Jean des Indes et le troisième Temple
+resume: Un Templier sans méthode découvre dans le Razès la ménorah du Temple et un sanctuaire juif clandestin, poursuivi par un clerc de la curie et un capitaine de routiers.
+date_divergence: '1125'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: Indiana Jones
+  support: film
+  element: Le ton d’aventure archéologique, entre poursuites, énigmes et érudition hasardeuse.
+premisse_complete: >-
+  Vers 1125, les premiers Templiers entreprennent des travaux sous leur quartier
+  général de Jérusalem, sur l’esplanade qu’ils identifient au Temple de Salomon.
+  Dans une galerie antique, ils découvrent une cache soigneusement murée. Elle
+  est vide. Mais les inscriptions de ses murs et l’inventaire gravé sur une lame
+  de métal sont formels : son contenu a été pris par les Romains lors de la
+  destruction du Temple, en 70, puis emporté à Rome.
+
+  L’affaire devrait s’arrêter là. Pourtant, les archives de l’ordre gardent la
+  trace de la découverte et quelques frères obstinés tirent, de génération en
+  génération, sur ce fil trop ancien. Des chroniques romaines les conduisent au
+  sac de Rome par Alaric, en 410. Le butin goth aurait suivi les migrations de
+  ses vainqueurs jusqu’au royaume wisigoth de Toulouse. Parmi les objets
+  recherchés se trouve surtout la grande ménorah d’or du Temple.
+
+  Au début du XIIIe siècle, l’enquête échoit à Henri Jean, dit Jean des Indes,
+  Templier aussi intelligent que curieux, obstiné et absolument dépourvu de
+  toute méthode qui ressemble à de l’archéologie. Jean traite avec le même
+  sérieux une inscription antique, une chronique monastique, une tradition
+  rabbinique, une légende de sainte et le racontar d’un aubergiste. Il ouvre les
+  tombeaux, démonte les murs, mesure les routes et prend volontiers les
+  métaphores au pied de la lettre. Ses raisonnements sont presque toujours faux ;
+  son génie est de poser assez de mauvaises questions pour finir par tomber sur
+  les bonnes réponses.
+
+  Jean n’est bientôt plus le seul à tirer sur le fil. Maître Anselme de Viterbe,
+  clerc de la curie romaine chargé d’inventorier les copies de chroniques,
+  apprend l’existence de l’enquête. Il lit le latin, le grec et l’hébreu mieux
+  que Jean ne lit une carte ; il date correctement les textes, reconnaît les
+  interpolations et comprend aussitôt les erreurs de son rival. Mais Anselme ne
+  possède ni ses scrupules ni ses hésitations. Il fait acheter les manuscrits,
+  intimider les témoins et ouvrir les tombeaux par d’autres mains. Surtout, il
+  devine que Jean, en prenant chaque absurdité au sérieux, s’aventure là où un
+  savant raisonnable n’irait jamais. Il le laisse donc trouver les portes, puis
+  le suit pour prendre ce qu’il aura découvert au nom de la papauté.
+
+  De Rome, la piste le mène à Toulouse, Narbonne, Carcassonne et dans les
+  ravins du Razès. Il y échappe aux éboulements, aux fausses pistes qu’il a
+  lui-même contribué à créer et aux agents d’Anselme, toujours assez proches pour
+  relever les mêmes indices. Les traditions wisigothes se mêlent aux souvenirs
+  de communautés juives venues d’Orient, au voyage légendaire de
+  Marie-Madeleine en Gaule et aux trésors supposés des montagnes. Jean acquiert
+  la conviction qu’une part du butin d’Alaric n’a jamais quitté la région.
+
+  Il a raison. Dans une grotte oubliée du pays de Carcassonne, il découvre la
+  grande ménorah. Elle ne dort pas au milieu d’un trésor : elle éclaire le centre
+  d’un sanctuaire clandestin qui reproduit le Temple de Jérusalem. Après les
+  catastrophes de l’Antiquité, des Juifs établis en Gaule ont récupéré des objets
+  sacrés dispersés par les Romains et fondé dans le Midi un Temple de
+  substitution, maintenu pendant des générations avant d’être abandonné. Jean
+  était parti chercher un trésor ; il vient de découvrir un troisième Temple de
+  Salomon.
+
+  Les Templiers ne savent qu’en faire. Révéler le sanctuaire attirerait rois,
+  évêques, rabbins, aventuriers et pillards ; le détruire effacerait l’un des
+  témoignages les plus extraordinaires de l’histoire sainte ; l’occuper ferait
+  des chevaliers les gardiens d’un véritable Temple juif. L’ordre choisit le
+  secret.
+
+  La croisade contre les Albigeois transforme bientôt le Midi en terrain de
+  chasse. Les hommes de Simon de Montfort ont entendu parler d’un « trésor
+  wisigoth » ; cela leur suffit. Leur chef, le capitaine de routiers Guilhem de
+  Bruniquel, ne se soucie ni de Salomon, ni de Rome, ni des querelles de textes.
+  Brutal, méthodique et parfaitement capable de remonter une piste dans la
+  montagne, il est convaincu que Jean dissimule plusieurs coffres d’or. Il veut
+  seulement savoir où est la grotte, et entend l’apprendre par la force.
+
+  Pris entre le clerc qui comprend tout et le soldat qui casse tout, Jean brouille
+  les pistes, déplace certains objets, en cache d’autres et sème une série
+  d’indices que ses successeurs comprennent de moins en moins. Lorsque le Temple
+  est supprimé au XIVe siècle, une partie de ses archives disparaît. Six siècles
+  plus tard, autour de Rennes-le-Château, chercheurs de trésors, occultistes et
+  érudits tentent désespérément de relier Salomon, Alaric, les Wisigoths, les
+  Templiers, les Cathares, Marie-Madeleine et les anciennes communautés juives du
+  Razès. Ils commettent une erreur fondamentale : ces histoires n’avaient à
+  l’origine aucun rapport entre elles. C’est Jean des Indes qui les a reliées.
+lieux_divergence:
+  - nom: Jérusalem, royaume de Jérusalem
+    latitude: 31.7782
+    longitude: 35.2354
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: speculative
+  echelle: regionale
+  dominantes: [religieuse, culturelle]
+  tonalites: [epique, ambigue]
+entites:
+  personnages:
+    - Jean des Indes
+    - Alaric Ier
+    - Anselme de Viterbe
+    - Guilhem de Bruniquel
+relations:
+  variantes: []
+  scenarios_apparentes: []
