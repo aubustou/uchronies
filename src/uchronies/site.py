@@ -46,6 +46,7 @@ MOIS = (
 
 NIVEAUX = ("canon", "bibliotheque", "atelier")
 LIBELLES_NIVEAU = {"canon": "Canon", "bibliotheque": "Bibliothèque", "atelier": "Atelier"}
+TYPES_COLLECTION_PAR_TAILLE = {2: "Diptyque", 3: "Triptyque", 4: "Tétralogie"}
 LIBELLES_PLAUSIBILITE = {
     "historique": "historique",
     "speculative": "spéculative",
@@ -1116,9 +1117,16 @@ class Rendu:
         return declaration.presentation if declaration else None
 
     def type_collection_motif(self, motif: str) -> str:
-        """Retourne le type éditorial d'un parcours ou son libellé générique."""
+        """Retourne le type éditorial ou celui déduit de la sélection du parcours."""
         declaration = self.motifs.get(motif)
-        return declaration.type_collection if declaration and declaration.type_collection else "Motif structurant"
+        if not declaration:
+            return "Motif structurant"
+        if declaration.type_collection:
+            return declaration.type_collection
+        taille_selection = len(declaration.selection)
+        return TYPES_COLLECTION_PAR_TAILLE.get(
+            taille_selection, "Cycle" if taille_selection >= 5 else "Motif structurant"
+        )
 
     def niveau_motif(self, motif: str) -> str:
         declaration = self.motifs.get(motif)

@@ -200,7 +200,6 @@ class TestFiltrageFrise(unittest.TestCase):
                 "  question: Que coûte une victoire à ceux qui l’ont remportée ?\n",
                 """  question: Que coûte une victoire à ceux qui l’ont remportée ?
   resume: Deux divergences en regard.
-  type: Diptyque
   presentation: miroir
   niveau_editorial: canon
   selection:
@@ -253,6 +252,25 @@ class TestFiltrageFrise(unittest.TestCase):
         self.assertIn("Deux divergences en regard.", motif)
         self.assertIn('http-equiv="refresh"', redirection)
         self.assertIn("../parcours/victoire-empoisonnee.html", redirection)
+
+    def test_le_type_declare_d_un_motif_prime_sur_le_type_deduit(self) -> None:
+        """Un motif peut nommer précisément sa collection, quelle que soit sa taille."""
+        self.cree_motif_edito_de_test()
+        motifs = self.racine / "motifs.yaml"
+        motifs.write_text(
+            motifs.read_text(encoding="utf-8").replace(
+                "  presentation: miroir\n",
+                "  type: Collection en regard\n  presentation: miroir\n",
+            ),
+            encoding="utf-8",
+        )
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+
+        self.assertIn('class="meta">Collection en regard <span class="badge badge-canon">', accueil)
 
     def test_le_generateur_refuse_une_selection_de_motif_non_conforme(self) -> None:
         """Le schéma du motif signale une sélection incomplète au lieu d'une erreur Python interne."""
