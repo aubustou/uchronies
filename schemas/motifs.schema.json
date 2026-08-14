@@ -16,6 +16,7 @@
       "couverture": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*\\.png$"},
       "resume": {"type": "string", "minLength": 1},
       "presentation": {"enum": ["miroir", "chronologique", "constellation"]},
+      "type": {"type": "string", "minLength": 1},
       "niveau_editorial": {"enum": ["atelier", "bibliotheque", "canon"]},
       "selection": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/selection"}},
       "redirections": {"type": "array", "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"}}

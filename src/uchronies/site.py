@@ -144,6 +144,7 @@ class Motif:
     question: str
     resume: str | None = None
     presentation: str | None = None
+    type_collection: str | None = None
     niveau_editorial: str = "atelier"
     selection: tuple[SelectionMotif, ...] = ()
     redirections: tuple[str, ...] = ()
@@ -468,6 +469,7 @@ def charge_motifs(source: Path) -> dict[str, Motif]:
             str(entree["question"]),
             str(entree["resume"]) if "resume" in entree else None,
             str(entree["presentation"]) if "presentation" in entree else None,
+            str(entree["type"]) if "type" in entree else None,
             str(entree.get("niveau_editorial", "atelier")),
             tuple(
                 SelectionMotif(str(membre["scenario"]), int(membre["position"]), str(membre["role"]))
@@ -1113,6 +1115,11 @@ class Rendu:
         declaration = self.motifs.get(motif)
         return declaration.presentation if declaration else None
 
+    def type_collection_motif(self, motif: str) -> str:
+        """Retourne le type éditorial d'un parcours ou son libellé générique."""
+        declaration = self.motifs.get(motif)
+        return declaration.type_collection if declaration and declaration.type_collection else "Motif structurant"
+
     def niveau_motif(self, motif: str) -> str:
         declaration = self.motifs.get(motif)
         return declaration.niveau_editorial if declaration else "atelier"
@@ -1267,7 +1274,7 @@ def section_parcours(
         cartes.append(
             f"""<a class="parcours" href="parcours/{slugifie(motif)}.html">
 <span class="parcours-visuel">{visuel}</span>
-<span class="parcours-corps"><p class="meta">Motif structurant <span class="badge badge-{niveau}">{LIBELLES_NIVEAU.get(niveau, niveau)}</span></p>
+<span class="parcours-corps"><p class="meta">{html.escape(rendu.type_collection_motif(motif))} <span class="badge badge-{niveau}">{LIBELLES_NIVEAU.get(niveau, niveau)}</span></p>
 <h3>{html.escape(rendu.libelle_motif(motif))}</h3>
 <p class="question">{html.escape(rendu.question_motif(motif))}</p>
 <p class="compteur">{html.escape(compteur)}</p></span></a>"""

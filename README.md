@@ -338,6 +338,7 @@ id: "exemple-de-motif"
 titre: "Un motif éditorial"
 resume: "Deux scénarios qui se répondent."
 question: "Quelle contradiction les relie ?"
+type: "Diptyque" # facultatif : sinon « Motif structurant » sur l’accueil
 presentation: "miroir"
 niveau_editorial: "canon"
 couverture: "un-cycle-editorial.png" # facultatif : PNG dans assets/parcours/
@@ -349,6 +350,10 @@ selection:
     position: 2
     role: "Réponse opposée"
 ```
+
+`type` est un libellé éditorial facultatif, affiché sur la vignette du motif
+de l’accueil : par exemple `Diptyque`, `Triptyque` ou `Cycle`. Sans lui, la
+vignette affiche « Motif structurant ».
 
 `redirections` est facultatif : il contient les identifiants des anciennes
 collections dont les URL `collections/<id>.html` doivent être redirigées vers

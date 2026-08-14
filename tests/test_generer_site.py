@@ -200,6 +200,7 @@ class TestFiltrageFrise(unittest.TestCase):
                 "  question: Que coûte une victoire à ceux qui l’ont remportée ?\n",
                 """  question: Que coûte une victoire à ceux qui l’ont remportée ?
   resume: Deux divergences en regard.
+  type: Diptyque
   presentation: miroir
   niveau_editorial: canon
   selection:
@@ -245,6 +246,7 @@ class TestFiltrageFrise(unittest.TestCase):
             redirection = (sortie / "collections" / "duo-test.html").read_text(encoding="utf-8")
 
         self.assertIn('href="parcours/victoire-empoisonnee.html"', accueil)
+        self.assertIn('class="meta">Diptyque <span class="badge badge-canon">', accueil)
         self.assertIn("Sélection éditoriale", motif)
         self.assertIn('class="carte-image"', motif)
         self.assertIn("Première réponse", motif)
