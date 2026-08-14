@@ -2,39 +2,68 @@ schema_version: 2
 numero: '813'
 slug: la-republique-pretorienne
 titre: La République prétorienne
-resume: En 1958, Michel Debré crée au sein de la Gendarmerie un corps chargé d’assurer la continuité de l’État en cas de crise. Protégé par un statut hybride et maître des palais, des communications et des dossiers, il devient peu à peu l’arbitre occulte de la Ve République.
+resume: >-
+  En 1958, Michel Debré crée au sein de la Gendarmerie un corps chargé d’assurer
+  la continuité matérielle de l’État en cas de crise. Protégé par un statut hybride
+  et maître des accès, des communications de secours et de leurs archives, il devient
+  peu à peu l’arbitre occulte de la Ve République.
 date_divergence: '1958'
-entites:
-  personnages:
-    - "Michel Debré"
-    - "Charles de Gaulle"
 precision_date: annee
-lieux_divergence:
-- nom: Chancellerie, place Vendôme, Paris, France
-  latitude: 48.8675
-  longitude: 2.3297
 source_idee:
   type: originale
   auteur: moi
+premisse_complete: >-
+  En 1958, Michel Debré crée au sein de la Gendarmerie un corps chargé d’assurer
+  la continuité de l’État en cas de crise. Protégé par un statut hybride et maître
+  des palais, des communications et des dossiers, il devient peu à peu l’arbitre
+  occulte de la Ve République. La dérive ne procède pas d’un coup d’État : chaque
+  crise lui confie une procédure, une archive ou un accès de plus, jusqu’à ce que les
+  élus ne sachent plus comment exercer le pouvoir sans ce protecteur.
+lieux_divergence:
+  - nom: Chancellerie, place Vendôme, Paris, France
+    commune: Paris
+    pays: France
+    latitude: 48.8675
+    longitude: 2.3297
+entites:
+  personnages:
+    - Michel Debré
+    - Charles de Gaulle
+    - Pierre Guillaumat
+    - Georges Pompidou
+    - Alain Poher
+    - François Mitterrand
+    - Jacques Chirac
 publication:
   format: scenario
   statut: publie
   niveau_editorial: bibliotheque
   mise_en_avant: false
+  date_revision: '2026-08-14'
 classement:
   classe: VIII
   periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: francaise
+  dominantes: [politique, militaire, institutionnelle, sociale]
+  tonalites: [ambigue]
+editorial:
+  question_centrale: >-
+    Comment une démocratie reprend-elle les clés de ses institutions lorsqu’un corps
+    armé est devenu indispensable pour les ouvrir en temps de crise ?
+  singularite: >-
+    Le prétorianisme ne vient pas d’un coup d’État, mais d’une ordonnance de continuité
+    matérielle : palais, liaisons de secours et archives de crise donnent progressivement
+    au même corps le pouvoir de rendre l’État praticable.
+  conflit_structurant: >-
+    Chaque protection efficace contre la rupture renforce la dépendance des élus envers
+    un gardien qu’ils doivent pouvoir contrôler sans affaiblir les institutions qu’il protège.
+  motifs: [idee-devenue-institution, etat-et-impossible, ordre-et-liberte-liberte-et-ordre]
 relations:
   variantes: []
   scenarios_apparentes: []
-editorial:
-  question_centrale: >-
-    Un corps chargé d’assurer la continuité de l’État peut-il rester un serviteur
-    de la République lorsqu’il détient ses communications, ses palais et ses secrets ?
-  singularite: >-
-    La dérive prétorienne naît non d’un coup d’État, mais d’un service de secours
-    légal et hybride qui devient l’arbitre discret des crises de la Ve République.
-  conflit_structurant: >-
-    Plus le corps prévient efficacement les ruptures de l’État, plus les élus
-    renoncent à contester l’autorité qui leur évite ces ruptures.
-  motifs: [idee-devenue-institution, etat-et-impossible, ordre-et-liberte-liberte-et-ordre]
+apport_original: >-
+  À partir de la proximité réelle de la Garde républicaine avec les institutions,
+  le scénario suit une dérive administrative : une compétence de certification,
+  d’accès et d’archivage devient, par les crises successives, une influence sur les
+  conditions mêmes de l’exercice démocratique.

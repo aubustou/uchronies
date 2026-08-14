@@ -1,1030 +1,767 @@
 # La République prétorienne
 
-## Point de divergence
+## Prologue — Le gardien qui ouvre la porte
 
-En 1958, lors de la rédaction de la Constitution de la Ve République, Michel Debré veut prémunir le nouveau régime contre les faiblesses qui ont emporté la IVe République : instabilité parlementaire, insurrection, coup de force militaire, paralysie des communications et vacance brutale du pouvoir.
+Le 14 août 2026, à l'aube, les grilles de la Chancellerie s'ouvrent avant les bureaux. Une section du Groupement de continuité républicaine, le GCR, prend position dans la cour. Elle ne vient arrêter personne.
 
-Il obtient la création d’une formation spéciale, rattachée à la Gendarmerie nationale, chargée de protéger matériellement les institutions et d’assurer leur continuité en cas de crise.
+Elle doit seulement permettre à une commission parlementaire de consulter des cartons longtemps classés. Le protocole a été négocié pendant six semaines entre le ministère de la Justice, la présidence de l'Assemblée, le cabinet du Premier ministre et le commandement du GCR.
 
-Elle reçoit d’abord un nom administratif presque invisible :
+Chaque partie a obtenu une garantie, et chacune juge que les garanties des autres sont insuffisantes. Les archivistes travaillent sous le regard de gendarmes qui n'ont pas le droit de lire les pièces. Les députés n'entrent qu'après vérification de leur identité par une liste établie hors de leur commission.
 
-> **Direction générale de la protection et de la continuité républicaines de la Gendarmerie nationale**
+Le paradoxe ne surprend plus vraiment les Français. Le GCR n'est ni une police politique déclarée, ni une garde personnelle du président. Ses agents ne choisissent pas officiellement les gouvernements.
 
-Dans le langage courant, elle devient rapidement le **Corps de sûreté de la République**, puis simplement **le Corps**.
+Ils ne votent pas les lois et n'ont pas de siège au Conseil constitutionnel. Mais ils gardent les portes des lieux où ces actes deviennent possibles. Ils vérifient les liaisons de crise, ouvrent les itinéraires de repli,
 
-Le texte fondateur contient une formule apparemment technique :
+protègent les archives de souveraineté et consignent ce qu'ils ont empêché. À chaque crise, l'institution a rendu un service réel. À chaque service, elle a obtenu une exception, une ligne téléphonique, une copie de dossier,
 
-> En cas de menace grave contre la continuité de l’État, le commandant du Corps prend toutes mesures nécessaires au maintien du fonctionnement régulier des pouvoirs publics.
+un poste de liaison ou une règle de secret supplémentaire. Michel Debré n'avait pas projeté une junte. Il voulait répondre à une faiblesse concrète de 1958 :
 
-Debré pense aux barricades d’Alger, à une insurrection communiste, à l’OAS, à un enlèvement du président ou à une interruption des communications gouvernementales.
+une République menacée en Algérie, incapable de savoir si ses dirigeants pourraient, le lendemain, se parler, se déplacer et publier des ordres authentiques. Le malentendu tient à une formule apparemment modeste.
 
-Mais plusieurs questions ne sont pas réglées :
+Qui garantit matériellement la continuité des pouvoirs lorsque les pouvoirs se contestent entre eux ? Dans cette France, la réponse n'est jamais écrite de façon assez large pour abolir les élections. Elle est écrite de façon assez floue pour qu'un corps armé en devienne l'interprète indispensable.
 
-- Qui constate la menace grave ?
-- Qui détermine qu’une autorité est empêchée ?
-- Qui décide quelles mesures sont nécessaires ?
-- À qui le Corps obéit-il lorsque le président, le Premier ministre et le gouvernement donnent des ordres contradictoires ?
-- Qui peut révoquer son commandant pendant une crise ?
+## Repères historiques établis avant la divergence
 
-Dans la pratique, la réponse devient toujours la même : **le commandant du Corps**.
+Le retour de Charles de Gaulle au pouvoir, au printemps 1958, s'inscrit dans la crise algérienne et dans l'épuisement de la IVe République. Michel Debré, nommé garde des Sceaux en juin, coordonne la préparation de la nouvelle Constitution.
 
-Le Corps ne reçoit pas explicitement le droit de choisir le gouvernement. Il obtient quelque chose de plus discret : la capacité de décider qui peut entrer dans les lieux où l’on gouverne.
+Le texte est adopté par référendum le 28 septembre puis promulgué le 4 octobre 1958. Son article 16 prévoit des pouvoirs exceptionnels lorsque une menace grave et immédiate s'accompagne de l'interruption du fonctionnement régulier des pouvoirs publics constitutionnels.
 
----
+Il confie cette décision au président de la République, après consultations, et non à une force armée. La Constitution comporte aussi une disposition transitoire, l'article 92,
 
-## La matrice gendarmique
+qui permet au gouvernement de prendre par ordonnances les mesures nécessaires à la mise en place des institutions. À cette date, la Gendarmerie est une force à statut militaire.
 
-Le Corps n’est pas la Gendarmerie nationale tout entière. Il constitue une branche d’élite formée à partir de plusieurs éléments :
+La Garde républicaine appartient déjà à la Gendarmerie et assure des missions de protection et d'honneur autour des institutions parisiennes. La nouvelle République dispose donc de militaires proches des palais,
 
-- la Garde républicaine, pour la protection des palais ;
-- la Gendarmerie mobile, pour la force armée et le maintien de l’ordre ;
-- les services de protection présidentielle ;
-- des unités de transmissions sécurisées ;
-- quelques capacités de police judiciaire et de renseignement ;
-- un commandement directement relié au chef de l’État.
+mais pas d'un organisme chargé de qualifier l'empêchement matériel d'une autorité. Dans l'histoire réelle, cette lacune demeure une affaire de pratiques administratives, de plans de sécurité et d'arbitrage civil.
 
-Cette origine le rend particulièrement crédible. Il ne ressemble pas à une milice créée par un homme politique, mais à une ancienne institution nationale, militaire, disciplinée et réputée neutre.
+Dans cette branche, Debré en fait une institution.
 
-La Gendarmerie lui fournit :
+# I. Le point de divergence — Paris, 23 décembre 1958
 
-- un statut militaire ;
-- une forte discipline de corps ;
-- une implantation nationale ;
-- des unités mobiles ;
-- une culture distincte de la police civile ;
-- une tradition de service de l’État plutôt que d’un parti ;
-- des capacités d’enquête et de coercition.
+## La note de la place Vendôme
 
-Le raisonnement initial paraît rassurant :
+Le 23 décembre, le calendrier constitutionnel est encombré de textes transitoires. La présidence de de Gaulle doit commencer, le gouvernement doit être formé, et les administrations cherchent à traduire dans des bureaux, des sceaux et des circuits de transmission
 
-> Les gouvernements changent. L’État demeure. Le Corps doit donc protéger l’État, y compris lorsque les gouvernements sont momentanément incapables d’agir.
+un régime qui vient tout juste d'être approuvé. À la Chancellerie, Debré reçoit une note venue de plusieurs services. Elle ne demande pas de nouveaux pouvoirs politiques.
 
-C’est précisément le raisonnement qui ouvre la voie au prétorianisme.
+Elle décrit une difficulté presque embarrassante. Si une insurrection coupe les accès de Paris, qui conserve les cachets, les moyens de transmission et les itinéraires permettant au président,
 
-### Une Garde républicaine hypertrophiée
+au gouvernement et aux assemblées de continuer à agir ? Les rédacteurs ont en tête Alger, les barricades, la possibilité d'un attentat et la méfiance entre police, armée et administrations civiles.
 
-Le noyau du Corps est la Garde républicaine, progressivement dotée de compétences nouvelles :
+Dans la réalité, Debré aurait pu renvoyer cette question à des instructions de défense et au Secrétariat général de la défense nationale. Il choisit de la régler pendant la courte fenêtre ouverte par l'article 92.
 
-- contrôle des accès à l’Élysée, Matignon, l’Assemblée nationale et le Sénat ;
-- sécurité des communications gouvernementales ;
-- escorte des principales autorités ;
-- protection des archives constitutionnelles ;
-- commandement de réserve des unités mobiles en région parisienne ;
-- sécurisation des centres de radio et de télévision ;
-- protection des membres du Conseil constitutionnel ;
-- constatation de l’empêchement matériel d’une autorité ;
-- immunité fonctionnelle pour les actes accomplis pendant une crise.
+Son raisonnement est constitutionnel avant d'être militaire. Les pouvoirs exceptionnels de l'article 16 ne valent rien, estime-t-il, si le président ne peut pas joindre le Premier ministre,
 
-Le Corps ne compte pas nécessairement des dizaines de milliers d’hommes. Il contrôle seulement les lieux, les personnes et les moyens de communication qui comptent.
+si un message ne peut pas être authentifié ou si les assemblées sont physiquement inaccessibles. La continuité, ajoute-t-il dans une note qui ne sera rendue publique que des décennies plus tard, doit être préparée avant la crise pour ne pas être improvisée contre la loi pendant celle-ci.
 
-Comme les prétoriens romains, il ne domine pas parce qu’il est plus puissant que toutes les armées, mais parce qu’il se trouve près du souverain.
+## Une ordonnance, pas une clause secrète
 
-### La pluralité des tutelles
+Debré ne modifie ni l'article 16 ni les pouvoirs des assemblées. Pierre Guillaumat, ministre des Armées, refuse d'abord qu'une unité de gendarmerie reçoive une mission qui ressemble à la garde d'un régime.
 
-Le statut hybride du Corps devient une protection contre tout contrôle réel.
+Il craint un doublon avec les armées, une provocation à l'égard de la Préfecture de police et un précédent difficile à retirer. Le compromis est trouvé au Conseil des ministres.
 
-- Lorsqu’un ministre veut le diriger, il invoque son statut militaire.
-- Lorsqu’un général veut lui donner des ordres, il invoque sa mission de police.
-- Lorsqu’un juge enquête, il invoque le secret de la défense.
-- Lorsqu’un parlementaire demande des comptes, il invoque la sécurité des institutions.
-- Lorsqu’un président tente de le dissoudre, il invoque la continuité constitutionnelle.
+L'ordonnance alternative du 30 décembre 1958 crée, au sein de la Gendarmerie, un Groupement de continuité républicaine. Son effectif initial est réduit.
 
-Il est toujours subordonné en théorie, mais jamais à la même autorité au même moment.
+Il rassemble quelques détachements de la Garde républicaine, des spécialistes des transmissions, une cellule de logistique et un bureau d'archives. Le GCR n'a ni compétence générale de police judiciaire,
 
-La pluralité des tutelles devient une absence de tutelle.
+ni droit d'enquête sur les partis, ni pouvoir de réquisitionner l'armée. Il doit assurer la protection matérielle des autorités constitutionnelles, la disponibilité de transmissions de crise et la conservation des moyens d'authentification.
 
----
+Une phrase, ajoutée au dernier moment, porte toute la suite : en cas de rupture ou de risque sérieux de rupture des communications, son commandant « constate les conditions matérielles de la continuité ».
 
-## Pourquoi personne ne s’inquiète sous de Gaulle
+Le verbe paraît inoffensif. Constater n'est pas décider. Mais celui qui constate que la liaison est coupée peut décider quel téléphone est fiable,
 
-Le premier président domine entièrement l’institution.
+quelle porte est praticable et quel ordre est parvenu à destination.
 
-De Gaulle choisit personnellement son premier commandant : ancien de la France libre, austère, loyal, incorruptible et convaincu que le Corps ne doit jamais intervenir dans la politique ordinaire.
+## Les trois verrous de Debré
 
-Le Corps déjoue des attentats, neutralise des complots de l’OAS, protège les institutions durant la guerre d’Algérie et maintient les communications gouvernementales pendant plusieurs crises.
+Debré croit avoir prévu des freins. Le GCR reste organiquement rattaché à la Gendarmerie. Son activation doit être demandée par le Premier ministre ou par le président,
 
-Tout le monde conclut que Debré avait raison.
+sauf péril immédiat contre une enceinte institutionnelle. Enfin, un rapport circonstancié doit être adressé au chef du gouvernement et au président du Conseil constitutionnel.
 
-Le premier commandant fixe pourtant plusieurs traditions dangereuses :
+Ces verrous évitent, sur le papier, toute autonomie politique. Ils créent en pratique trois interlocuteurs qui peuvent ne pas être d'accord. Le commandant du GCR apprend vite à ne jamais dire qu'il arbitre.
 
-- le Corps prête serment à la continuité de l’État plutôt qu’à un titulaire particulier ;
-- ses archives échappent aux administrations ordinaires ;
-- ses promotions sont décidées en interne ;
-- son budget est couvert par le secret-défense ;
-- ses membres disposent d’une immunité très large ;
-- ses écoles, logements et avantages sociaux entretiennent une identité séparée.
+Il dit qu'il ne peut transmettre qu'un ordre dont l'émetteur est identifié. Il dit qu'il ne peut ouvrir une salle qu'après avoir vérifié l'absence de menace. Il dit qu'il ne peut remettre une archive qu'à une autorité dont la présence est certaine.
 
-De Gaulle tient les prétoriens parce qu’il est de Gaulle.
+Le droit ne lui a pas donné le gouvernement. Il lui a donné les conditions matérielles qui rendent un gouvernement visible.
 
-Ses successeurs devront négocier avec eux.
+## Le premier commandant et la première limite
 
----
+De Gaulle choisit pour commander le GCR un colonel de gendarmerie connu pour sa discipline administrative plutôt que pour son goût de l'intrigue. Ce choix est décisif.
 
-## Mai 1968 : le premier précédent
+Le premier chef ne recrute pas des fidèles politiques. Il recrute des officiers dont la carrière a été faite de gardes, de transmissions, de procédures et de rapports.
 
-En mai 1968, le Corps ne se contente pas de garder les palais.
+Ils prêtent serment aux institutions de la République, non à la personne du président. Cette formule donne au Groupement une apparence de neutralité scrupuleuse. Elle lui donne aussi, sans que personne le mesure encore,
 
-Il :
+une raison de se croire plus durable que les majorités. De Gaulle impose une limite nette. Le GCR ne peut pas recueillir du renseignement politique.
 
-- évacue des archives ;
-- sécurise les centres de communication ;
-- prépare des gouvernements de repli ;
-- établit une liste de personnalités pouvant former un exécutif de secours ;
-- protège les principaux ministres ;
-- envisage l’évacuation de l’Assemblée et du Sénat.
+Ses archives doivent noter les accès, les messages, les interruptions et les restitutions de contrôle, pas les opinions des ministres ou des parlementaires. Le premier dossier du Groupement est donc gris et banal :
 
-Lorsque de Gaulle disparaît brièvement à Baden-Baden, le commandant doit décider s’il continue d’obéir au Premier ministre Georges Pompidou ou s’il considère le président comme matériellement empêché.
+des plans de relève, des codes de scellés, des cartes de sous-sols et des procédures de radio. La République prétorienne commence par un classeur de logistique.
 
-Il choisit Pompidou.
+# II. 1959-1962 — L'Algérie donne une raison d'être au Groupement
 
-La décision peut être défendue juridiquement. Elle reste pourtant fondamentale : pendant quelques heures, un officier de gendarmerie décide quelle autorité possède la capacité réelle de commander l’État.
+## L'épreuve que Debré avait imaginée
 
-Le précédent est posé.
+La guerre d'Algérie rend le nouveau dispositif plausible avant même qu'il soit connu. Les tensions entre Paris, Alger et les états-majors ne sont pas une abstraction. La semaine des barricades, en janvier 1960, montre que des autorités civiles et militaires
 
-Désormais, une crise politique ne se gagne plus seulement dans les urnes, à l’Assemblée, dans la rue ou auprès de l’armée.
+peuvent recevoir des informations contradictoires et craindre qu'une rue devienne un centre de décision. Le GCR n'intervient pas en Algérie comme une troupe supplémentaire. Il reste à Paris.
 
-Elle se gagne aussi auprès du commandant du Corps.
+Il établit des liaisons de secours entre l'Élysée, Matignon, les ministères concernés, la radiodiffusion publique et les présidences des assemblées. Les préfets et la police y voient d'abord un luxe coûteux.
 
----
+Les gendarmes ordinaires y voient une faveur accordée à quelques Parisiens. La Garde républicaine y voit un élargissement discret de ses missions. Le colonel répond à chacun que le dispositif cessera avec la crise algérienne.
 
-## Pompidou et le premier donativum
+Personne ne lui demande de fixer une date.
 
-Pompidou comprend le danger, mais juge l’outil trop utile pour être supprimé.
+## Avril 1961 : l'article 16 et son ombre
 
-Il augmente :
+Le putsch des généraux d'avril 1961 transforme le GCR en symbole. Dans l'histoire établie, de Gaulle recourt à l'article 16 le 23 avril. Dans cette branche, le Groupement ne remplace ni l'appel présidentiel ni l'obéissance des unités loyales.
 
-- les soldes ;
-- les retraites ;
-- les logements réservés ;
-- les budgets spéciaux ;
-- les possibilités de reconversion dans la haute administration.
+Il facilite leur circulation. Ses opérateurs maintiennent une liaison de secours avec la radiodiffusion. Ses détachements sécurisent les salles d'où partent les dépêches vers les préfets.
 
-C’est le premier **donativum prétorien** de la Ve République.
+Surtout, ils mettent en œuvre une procédure nouvelle : un ordre sensible n'est retransmis qu'après comparaison de sa forme, de son chemin de transmission et de son sceau.
 
-Le Corps comprend que sa loyauté possède un prix.
+La procédure ralentit les premières heures. Un préfet reçoit trop tard une instruction de Paris. Un chef de service proteste qu'un gendarme lui demande de confirmer une signature.
 
-Sous couvert de lutte contre la subversion, il obtient également l’accès à davantage d’informations politiques et sécuritaires. Il commence à constituer des dossiers sur :
+Mais les fausses rumeurs de renversement circulent moins bien. Lorsque le putsch échoue, les lenteurs sont oubliées. L'image retenue est celle d'un État qui a continué à parler.
 
-- les ministres ;
-- les parlementaires ;
-- les journalistes ;
-- les chefs de parti ;
-- les magistrats ;
-- les hauts fonctionnaires ;
-- les officiers généraux ;
-- les industriels travaillant pour l’État.
+## Une victoire qui change la nature du risque
 
-À Rome, les prétoriens possédaient les armes et l’accès à l’empereur.
+L'utilité du GCR est réelle, et c'est son premier danger. Le Groupement n'a pas vaincu seul les généraux insurgés. Il a cependant produit la preuve matérielle de sa nécessité au moment précis
 
-À Paris, ils obtiennent en plus les écoutes et les dossiers.
+où les responsables politiques craignent que les institutions soient prises par la force. Ses rapports, transmis sous le sceau du secret, deviennent des documents recherchés. Qui a demandé quelle ligne ?
 
----
+Quel ministre a cru le président isolé ? Quel officier a hésité ? Les rapports ne contiennent pas encore de dossiers personnels.
 
-## 1974 : la première succession contrôlée
+Ils constituent pourtant une mémoire des vulnérabilités individuelles. Debré, devenu Premier ministre, autorise une prolongation temporaire des crédits. Guillaumat accepte, à condition que la Gendarmerie conserve la maîtrise des affectations.
 
-La mort de Pompidou constitue le premier moment véritablement prétorien.
+Le compromis protège le Groupement contre une reprise en main présidentielle trop directe. Il le protège aussi contre un contrôle civil régulier. Les deux ministères se surveillent et la petite unité apprend à servir de trait d'union.
 
-L’intérim revient légalement à Alain Poher. Mais le Corps impose au président par intérim une protection si étroite qu’elle ressemble à une détention honorable.
+## Petit-Clamart et la tentation de tout garder
 
-Ses déplacements, ses communications et ses entretiens sont filtrés.
+L'attentat du Petit-Clamart, en août 1962, achève de fixer le réflexe. La protection du président relève alors de plusieurs cercles et la violence de l'OAS justifie des changements rapides dans les habitudes de déplacement et de transmission.
 
-Le Corps ne truque pas ouvertement l’élection présidentielle. Il agit plus subtilement :
+Le GCR reçoit la mission alternative de tenir le registre des dispositifs de repli mis en place pour les plus hautes autorités. Le mot « registre » rassure.
 
-- certains candidats reçoivent des informations confidentielles ;
-- d’autres voient sortir des dossiers compromettants ;
-- certaines réunions sont limitées au nom de la sécurité ;
-- des proches sont intimidés ;
-- les déplacements sont facilités ou compliqués selon les cas.
+Il ne s'agit pas, affirme-t-on, d'un fichier politique mais d'un relevé de sécurité. Pour vérifier qu'un ministre a été conduit à une adresse de secours, les agents notent pourtant l'heure, les accompagnateurs, les interlocuteurs et les consignes.
 
-Valéry Giscard d’Estaing est élu avec l’assentiment du Corps.
+Pour vérifier qu'un document a été récupéré, ils notent qui l'a remis. L'archive devient plus précise parce qu'elle doit être utile. Elle devient sensible parce qu'elle est précise.
 
-Il tente ensuite de nommer à sa tête un homme extérieur à l’institution.
+L'indépendance algérienne ne supprime pas le GCR. Elle le laisse, pour la première fois, sans ennemi désigné. Le Groupement répond en élargissant sa définition de la crise :
 
-L’état-major menace de démissionner collectivement. Des documents confidentiels apparaissent dans la presse. Le candidat présidentiel retire sa candidature.
+une crise n'est plus seulement un putsch, mais tout événement qui pourrait priver temporairement l'État de ses moyens.
 
-Le président vient de perdre son premier affrontement contre sa propre garde.
+# III. 1963-1969 — De Gaulle tient le corps qu'il a laissé croître
 
----
+## Le président comme contrepoids
 
-## 1981 : l’alternance négociée
+Sous de Gaulle, le GCR ne devient pas un pouvoir indépendant. Le général reçoit directement ses chefs lors des exercices importants. Il exige que les plans de continuité prévoient l'accès des parlementaires
 
-L’arrivée de François Mitterrand provoque une crise interne.
+et non seulement la protection de l'exécutif. Il refuse que le Groupement utilise ses liaisons pour surveiller les ministres. Cette discipline n'est pas inscrite dans l'ordonnance.
 
-Une fraction du Corps considère qu’un président socialiste soutenu par les communistes constitue une menace pour la continuité de l’État.
+Elle dépend d'un président dont l'autorité personnelle rend la désobéissance impensable. Les officiers retiennent néanmoins une autre leçon. Lorsqu'un chef de l'État fort parle au GCR, il ne lui demande pas de choisir.
 
-Le commandant refuse pourtant le coup de force.
+Il lui demande de s'assurer que l'État ne puisse pas être réduit au silence. Ils prennent l'habitude de considérer cette mission comme supérieure aux rivalités ordinaires.
 
-Mitterrand négocie :
+## Le prix administratif de la continuité
 
-- maintien de l’autonomie du Corps ;
-- absence d’enquête rétrospective ;
-- reconduction de plusieurs responsables ;
-- augmentation des moyens antiterroristes ;
-- intégration du nouvel entourage présidentiel dans le système de protection.
+Le GCR grandit moins par décret que par conventions. Le Secrétariat général de la défense nationale lui confie la garde de quelques matériels de secours. Les PTT acceptent des lignes redondantes pour les palais.
 
-Le Corps découvre alors sa doctrine définitive.
+La Préfecture de police signe des protocoles d'accès aux périmètres institutionnels. Chaque convention répond à une nécessité technique. Chaque convention crée une dépendance réciproque.
 
-Il ne défend ni la droite, ni la gauche, ni une idéologie particulière.
+Lorsqu'un préfet réclame un plan, il doit savoir où se trouvent les gendarmes du Groupement. Lorsqu'un cabinet réclame une ligne, il doit consulter les techniciens du Groupement. Lorsqu'une assemblée veut exercer son autonomie, elle dépend du corps qui connaît les issues et les communications.
 
-Il défend sa position d’arbitre.
+Cette dépendance exaspère les administrations. Elle ne provoque pas encore de scandale, parce qu'aucune crise ne permet d'en faire un récit simple.
 
-Les présidents passent. Le Corps demeure.
+## Mai 1968 : le précédent du vide
 
----
+Le printemps 1968 met les ambiguïtés à nu. Les manifestations, la grève générale et les incertitudes sur les intentions du président obligent les responsables à imaginer non seulement une attaque,
 
-## Une démocratie sous tutelle matérielle
+mais une paralysie politique sans assaillant identifiable. Le 29 mai, de Gaulle quitte Paris pour Baden-Baden. Dans l'histoire réelle, cette absence brève nourrit les spéculations avant son retour.
 
-La France prétorienne ne devient pas immédiatement une dictature.
+Dans cette branche, le commandant du GCR déclenche le niveau de veille maximal. Il ne déclare pas le président empêché. Il refuse au contraire de le faire, malgré des conseillers de Matignon
 
-Les élections continuent. Les partis alternent. La presse critique le gouvernement. Le Parlement siège. Le Conseil constitutionnel rend des décisions.
+qui demandent si les moyens de l'article 16 doivent être préparés. Le commandant écrit que l'absence d'un chef de l'État n'est pas son indisponibilité constitutionnelle. Mais il limite les accès aux centres de transmission
 
-Mais aucune décision majeure ne peut être prise sans obtenir au moins la neutralité du Corps :
+et fait placer les moyens de repli à la disposition de Pompidou. Pendant quelques heures, un chef de gendarmerie ne désigne pas un successeur. Il décide qui peut faire fonctionner les équipements qui permettraient d'en désigner un.
 
-- dissolution de l’Assemblée ;
-- référendum ;
-- réforme des services de sécurité ;
-- réduction du budget policier ;
-- sortie d’un état d’urgence ;
-- enquête sur les financements politiques ;
-- réorganisation de la chaîne de commandement ;
-- décision extérieure susceptible de provoquer des attentats.
+## Une leçon que chacun interprète
 
-Le commandant devient le personnage que chaque président consulte avant une annonce importante.
+Le retour de de Gaulle évite l'affrontement. Le président ne sanctionne pas le commandant. Il félicite la prudence et ordonne la rédaction d'un rapport.
 
-Il ne figure pas officiellement au sommet de l’État, mais participe à tous les conseils de crise.
+La gauche y lit la preuve qu'une force militaire a été trop près d'une décision politique. Les gaullistes y voient une assurance utile contre le désordre. Les hauts fonctionnaires y voient une anomalie que personne ne veut traiter
 
-Sa résidence devient un second palais du pouvoir.
+au moment où l'autorité présidentielle vient de se rétablir. Le rapport reste classifié. Il définit toutefois une pratique durable :
 
-Les journalistes finissent par le surnommer **le préfet du Prétoire**.
+le GCR ne qualifie jamais l'empêchement d'une autorité. Il qualifie le niveau de fiabilité des moyens par lesquels cette autorité peut agir. La distinction est subtile.
 
----
+Elle deviendra le vocabulaire de toutes les extensions futures. En 1969, de Gaulle démissionne après l'échec de son référendum. Alain Poher assure l'intérim conformément à la Constitution.
 
-## Les instruments du pouvoir prétorien
+Le GCR ne conteste rien. Il escorte l'intérimaire et assure le passage des scellés de crise. Sa retenue, cette fois, rend son existence encore plus acceptable.
 
-### L’empêchement matériel
+# IV. 1969-1981 — Les successions apprennent au Groupement sa valeur
 
-Un président peut être déclaré provisoirement incapable d’exercer ses fonctions parce que sa sécurité ou ses communications ne peuvent plus être garanties.
+## La mort de Pompidou et la tentation de l'intérim
 
-Il reste légalement président, mais ne peut plus sortir, recevoir librement ni accéder aux moyens classifiés.
+La mort de Georges Pompidou, en avril 1974, est la première vacance présidentielle que le GCR traverse sans l'ombre directe de de Gaulle. Alain Poher redevient président par intérim.
 
-C’est une destitution sans destitution.
+Le Groupement applique les plans de continuité établis depuis 1961 : protection resserrée, accès contrôlé aux salles de situation, vérification des liaisons et conservation des moyens d'authentification.
 
-### La protection coercitive
+Le travail est nécessaire. Il est aussi politiquement explosif. Un candidat se plaint que son entourage a dû remettre ses téléphones
 
-Un ministre hostile reçoit une protection renforcée.
+avant une réunion dans un bâtiment public protégé. La direction du GCR répond que la règle vaut pour tous. Elle a raison sur le papier.
 
-Ses déplacements, ses rendez-vous et ses communications passent sous le contrôle du Corps. Toute tentative de s’y soustraire devient une mise en danger des institutions.
+Mais elle seule sait quand une réunion doit être protégée et par quel circuit les demandes doivent passer. La campagne ne bascule pas à cause du Groupement. Elle apprend que le corps peut peser sans faire campagne,
 
-### Les dossiers
+simplement en définissant les conditions ordinaires de la sécurité.
 
-Le Corps n’invente pas toujours les scandales.
+## Le fonds de continuité
 
-Il attend le moment utile pour révéler des faits réels : financements occultes, commissions, maîtresses, emplois fictifs, relations étrangères ou conflits d’intérêts.
+Après l'élection de Valéry Giscard d'Estaing, une commission discrète examine les archives du GCR. Elle ne découvre pas de complot. Elle découvre plus gênant : des comptes rendus de 1961 et 1968
 
-### La neutralité armée
+où les services ont noté des hésitations, des itinéraires de fuite et des désaccords de cabinet. Faut-il verser ces documents aux archives ordinaires ? Les conseillers du nouveau président veulent éviter qu'une divulgation tardive
 
-Lors d’un conflit entre autorités constitutionnelles, le Corps peut annoncer qu’il ne participera pas à une confrontation politique.
+transforme chaque crise passée en procès politique. La solution retenue est un régime spécial de communicabilité. Le GCR conserve un « fonds de continuité » séparé,
 
-En pratique, l’autorité qui contrôle déjà les bâtiments et les communications l’emporte.
+accessible au pouvoir exécutif et, dans des conditions étroites, à une délégation parlementaire. Il ne s'agit toujours pas d'un fichier sur les élus. Pourtant, le Fonds contient les traces de leurs moments les plus fragiles.
 
-### Le prix de la fidélité
+La formule administrative transforme une mémoire de service en ressource de pouvoir.
 
-Après chaque crise, le Corps reçoit :
+## Des privilèges qui ont une cause
 
-- de nouvelles primes ;
-- des promotions ;
-- des bâtiments ;
-- des immunités ;
-- des compétences supplémentaires ;
-- un élargissement de son recrutement.
+Le Groupement obtient ensuite des choses très concrètes. Ses transmissions sont financées hors des crédits ordinaires de la Gendarmerie. Ses affectations échappent en partie aux rotations rapides des unités de sécurité.
 
-La garde ne vend pas la République aux enchères sur une place publique.
+Ses cadres peuvent suivre des stages auprès des administrations qui dépendent de leurs réseaux. Ces avantages ne sont pas des cadeaux sans contrepartie. Les agents travaillent de nuit, vivent sous une obligation de discrétion exigeante
 
-Elle la négocie dans les couloirs de Matignon.
+et sont tenus responsables de défaillances dont ils ne maîtrisent pas tous les éléments. Cette charge nourrit une culture de métier. Les gendarmes du GCR se disent moins prestigieux que nécessaires.
 
----
+Les policiers, les préfets et certains officiers des armées les décrivent bientôt comme une petite aristocratie parisienne. Les deux jugements contiennent une part de vérité.
 
-# Les services de renseignement
+## 1981 : l'alternance teste l'impartialité
 
-Le Corps possède les armes, les accès et la capacité d’agir immédiatement.
+L'élection de François Mitterrand est le premier transfert de pouvoir vers la gauche depuis la naissance de la Ve République. La direction du GCR comprend que son avenir dépend de la manière dont elle traverse la journée d'investiture.
 
-Les services de renseignement possèdent les réseaux, les sources, les interceptions, les dossiers et la connaissance des complots.
+Un officier propose de remettre au nouveau président une synthèse exhaustive des vulnérabilités de ses prédécesseurs. Le commandant refuse.
 
-Le conflit fondamental est simple :
+Il remet les procédures, les clés et les plans, pas les notes de comportement. Mitterrand s'en méfie pourtant. Il voit dans ce corps hérité du gaullisme une force qui a appris à confondre l'État et une certaine histoire de l'État.
 
-> Le glaive contrôle-t-il les yeux, ou les yeux réussissent-ils à diriger le glaive ?
+Il ordonne un audit administratif et renforce autour de la présidence ses propres moyens de protection. Le GCR n'oppose aucune résistance ouverte. Ses juristes font valoir que les archives et les procédures relèvent d'un régime particulier,
 
----
+créé pour garantir que le changement politique ne détruise pas les moyens de la continuité. Le président conserve l'institution parce qu'il ne peut prouver qu'elle est factieuse et parce qu'il ne veut pas prendre le risque d'une crise de sécurité durant sa suppression.
 
-## La DST : le premier ennemi intérieur
+Le Groupement vient de franchir une étape décisive. Il a survécu à une alternance en présentant sa propre permanence comme une garantie de l'alternance.
 
-Dans les premières décennies de la Ve République, la Direction de la surveillance du territoire est le service le mieux placé pour comprendre le danger.
+# V. 1981-1995 — Contrôler le protecteur sans pouvoir le dissoudre
 
-Sa culture est celle du contre-espionnage. Elle repère rapidement dans le Corps les caractéristiques d’une organisation potentiellement subversive :
+## Le contrepoids présidentiel
 
-- recrutement endogame ;
-- fidélité institutionnelle supérieure à la fidélité gouvernementale ;
-- réseaux occultes dans les ministères ;
-- détention de dossiers politiques ;
-- résistance aux nominations extérieures ;
-- contacts non déclarés avec les milieux économiques ;
-- capacité de neutraliser physiquement les autorités légales.
+Mitterrand ne se résigne pas. Il encourage la création et le développement d'une protection présidentielle distincte du GCR, capable de ne pas dépendre exclusivement des circuits gendarmiques.
 
-Mais la DST rencontre une difficulté presque absurde : comment enquêter sur une institution constitutionnellement chargée de protéger l’État ?
+La coexistence est difficile. Les équipes de protection présidentielle connaissent les personnes et les usages de l'Élysée. Le GCR connaît les bâtiments, les voies de repli et les canaux interadministratifs.
 
-Suivre un commandant peut être présenté comme une compromission de la sécurité présidentielle. Intercepter un officier peut être qualifié d’atteinte au secret-défense. Une enquête judiciaire peut être bloquée par un ministre dépendant lui-même de la protection prétorienne.
+Dans une urgence, les deux savoirs sont nécessaires. Dans le quotidien, chacun soupçonne l'autre de vouloir devenir indispensable. Les présidents suivants hériteront de cette concurrence.
 
-La DST comprend le danger avant les responsables politiques, mais ne peut presque jamais le dénoncer ouvertement.
+Elle limite la capacité du GCR à devenir une garde personnelle. Elle l'incite aussi à accumuler tout ce qui peut prouver qu'il est techniquement irremplaçable.
 
-### La guerre froide de Beauvau
+## 1986 : la première cohabitation et le premier refus
 
-Une guerre clandestine commence.
+La première cohabitation, après les élections législatives de 1986, place François Mitterrand et Jacques Chirac dans une situation sans précédent. Le conflit n'est pas théorique.
 
-La DST constitue des dossiers sur :
+Le président entend conserver une voix dans la défense et les affaires étrangères. Le Premier ministre dirige le gouvernement et demande que les moyens de sécurité nationale répondent sans ambiguïté à ses ministres.
 
-- les fidélités internes du Corps ;
-- ses réseaux familiaux ;
-- ses financements ;
-- ses liens avec l’OAS ;
-- ses contacts étrangers ;
-- les entreprises qui l’équipent ;
-- les responsables politiques placés sous son influence.
+Une série d'attentats à Paris rend la question plus aiguë. Le cabinet du Premier ministre veut activer un plan de protection des sites institutionnels. L'Élysée veut que certaines liaisons restent sous son autorité directe.
 
-Le Corps riposte en contrôlant :
+Le commandant du GCR refuse de choisir un maître. Il maintient la sécurité des lieux et les liaisons de continuité, mais suspend l'accès à un centre de transmission commun jusqu'à réception d'une instruction conjointe.
 
-- les habilitations ;
-- les accès aux bâtiments sensibles ;
-- la sécurité physique du directeur de la DST ;
-- les transmissions vers le ministre ;
-- les carrières des policiers travaillant avec lui.
+Cette suspension dure quelques heures. Elle n'empêche pas l'État d'agir. Elle démontre qu'un refus administratif d'exécuter peut devenir une décision de très haut niveau.
 
-Une section de liaison est créée entre les deux institutions.
+## La loi de 1987 et son défaut
 
-Officiellement, elle améliore la coordination.
+Le Parlement réagit à ce malaise. Une loi alternative de 1987 précise que le GCR ne peut jamais se substituer aux autorités constitutionnelles ni retarder la transmission d'un ordre régulier.
 
-En réalité, elle devient le principal moyen d’infiltration du renseignement intérieur par le Corps.
+Elle crée une commission de contrôle composée de magistrats, de parlementaires et de représentants des ministères concernés. La réforme est saluée comme une reprise en main.
 
----
+Elle comporte pourtant une exception. Les éléments dont la divulgation compromettrait un dispositif de protection peuvent être communiqués sous une forme synthétique.
 
-## Les Renseignements généraux : la proie idéale
+Le GCR apprend à rédiger des synthèses impeccables. Les contrôleurs apprennent qu'ils ne peuvent pas toujours connaître la différence entre un détail opérationnel et un élément révélant une préférence politique.
 
-Les Renseignements généraux disposent de ce qui manque au Corps :
+Le contrôle existe. Il porte surtout sur ce que le Groupement consent à rendre intelligible.
 
-- une implantation territoriale ;
-- la connaissance des partis ;
-- la surveillance des syndicats ;
-- les réseaux préfectoraux ;
-- le suivi des mouvements étudiants ;
-- la connaissance des notables et des élus locaux.
+## Les dossiers qui ne sont pas des dossiers
 
-Le Corps n’a pas besoin de les annexer officiellement.
+Le mot « dossiers » entre alors dans le débat public. Le GCR proteste : il n'a pas de fiches partisanes, pas de sources clandestines, pas de service d'écoutes propre.
 
-Il lui suffit d’obtenir que toute information intéressant la continuité de l’État lui soit transmise.
+Cette défense est fondée. Ses archives sont néanmoins capables de reconstituer les heures de présence, les visiteurs autorisés lors d'une crise, les itinéraires réservés et les messages validés.
 
-Comme cette notion est presque illimitée, il finit par recevoir l’essentiel du renseignement politique intérieur.
+Ces données peuvent innocenter. Elles peuvent aussi embarrasser. Un ministre accusé d'avoir fui une réunion peut demander la copie d'un registre.
 
-Les RG lui permettent de savoir :
+Un autre apprend que le registre est couvert par le secret. Le pouvoir du Groupement ne tient pas à ce qu'il publie. Il tient à ce qu'il peut confirmer ou laisser incertain.
 
-- quels députés peuvent voter une motion de censure ;
-- quels syndicats peuvent mobiliser ;
-- quelles préfectures obéiront au gouvernement ;
-- quels journalistes disposent d’informations sensibles ;
-- quels maires peuvent organiser une résistance ;
-- quels mouvements extrémistes peuvent être contenus, infiltrés ou manipulés.
+## 1995 : quand la sécurité ferme le débat
 
-La DST conserve le contre-espionnage technique.
+Les attentats de 1995 donnent à la doctrine de continuité un nouvel espace. La priorité est de protéger des transports, des ministères, des gares et des institutions sans paralysie générale.
 
-Le Corps obtient la politique réelle.
+Le GCR ne devient pas le commandement de l'opération. Police, préfets, renseignements et gouvernement gardent leurs compétences. Mais les plans de circulation des autorités et les canaux de crise passent par lui.
 
----
+La commission de 1987 demande des comptes sur la durée de la mobilisation. Le gouvernement répond que l'évaluation détaillée ferait connaître les faiblesses du dispositif. La réponse est difficile à contester au lendemain d'attentats.
 
-## Le SDECE puis la DGSE : le rival extérieur
+Le GCR découvre une règle politique qu'il n'a pas écrite : plus la menace est réelle, moins la République peut vérifier calmement ceux qui la protègent.
 
-Le renseignement extérieur dépend davantage du ministère des Armées et possède une culture mêlant civils, militaires, diplomatie et action clandestine.
+# VI. 1995-2008 — Les réseaux numériques font du matériel un pouvoir
 
-Il est donc plus difficile à absorber.
+## La fin des lignes séparées
 
-Le Corps cherche surtout à contrôler :
+Les anciennes liaisons de secours étaient visibles. Elles reposaient sur des pièces, des câbles, des radios et des clés. La numérisation des administrations change la nature de la continuité.
 
-1. les notes remises au président ;
-2. les opérations ayant des conséquences politiques intérieures ;
-3. les liaisons avec les services étrangers.
+Un ordre peut désormais être altéré, retardé ou divulgué sans qu'aucune porte ne soit forcée. Les plans du GCR doivent intégrer des réseaux qui appartiennent en partie à des opérateurs, à des prestataires et à des administrations distinctes.
 
-### La voie de secours présidentielle
+Le Groupement demande non pas d'écouter les communications, mais de certifier les dispositifs qui permettent de les rétablir. La nuance plaît aux gouvernements.
 
-Les présidents comprennent vite que le service extérieur est leur meilleure assurance contre les prétoriens.
+Elle évite de créer officiellement un service de renseignement supplémentaire. Elle donne au GCR un droit de regard sur les architectures d'urgence.
 
-Il peut :
+## La protestation des ingénieurs
 
-- maintenir une communication sécurisée indépendante ;
-- exfiltrer la famille présidentielle ;
-- faire gagner au président une base militaire ou une ambassade ;
-- contacter discrètement les alliés ;
-- authentifier un ordre depuis l’étranger ;
-- transmettre des preuves à la presse internationale ;
-- organiser un gouvernement légal en exil.
+Des ingénieurs de l'administration et des télécommunications résistent. Ils rappellent que la certification d'un système n'autorise pas à décider qui peut l'utiliser dans une crise.
 
-Le SDECE crée ainsi un **réseau de continuité extérieure** : résidences sûres, avions disponibles, communications clandestines et agents chargés de préserver l’autorité présidentielle si Paris est neutralisé.
+Ils craignent une privatisation discrète de la souveraineté technique au profit d'un corps qui ne répond ni aux directeurs informatiques ni au Parlement. Le GCR répond qu'il ne programme rien et n'administre pas les réseaux courants.
 
-Officiellement, ce dispositif doit servir en cas d’invasion soviétique ou de guerre nucléaire.
+Il ne conserve que les procédures permettant de les basculer en cas d'attaque ou de rupture. Le débat produit une séparation artificielle. La technique quotidienne est civile.
 
-En pratique, il sert également contre le Corps.
+La technique exceptionnelle est gendarmique. Or l'exception est précisément le moment où la hiérarchie des accès compte le plus.
 
-### La guerre des escortes
+## Les années de cohabitation longue
 
-Le Corps répond en contrôlant les déplacements présidentiels, en particulier à l’étranger.
+La cohabitation de 1997 à 2002 transforme cette ambiguïté en routine. Présidence et Matignon utilisent chacun leurs interlocuteurs auprès du GCR. Les conseils de sécurité se multiplient.
 
-Chaque voyage devient une lutte silencieuse :
+Les procès-verbaux de continuité deviennent plus nombreux que les activations réelles. Personne ne veut laisser une trace montrant qu'il a négligé une alerte. Le Groupement devient l'organisateur silencieux de cette prudence.
 
-- le service extérieur prépare des itinéraires de secours ;
-- le Corps impose ses propres équipes ;
-- les ambassades reçoivent des instructions contradictoires ;
-- les communications passent par deux chaînes parallèles ;
-- chaque service soupçonne l’autre de préparer un enlèvement légal.
+Il ne force pas les responsables à le consulter. Il leur fournit des formulaires, des procédures et une assurance bureaucratique. À la fin de la cohabitation, l'institution est moins spectaculaire qu'en 1968.
 
-Un jour, pendant un sommet international, un président menacé décide de rester à l’étranger et annonce la révocation du préfet du Prétoire.
+Elle est plus enracinée, car l'exécutif de deux bords l'a utilisée.
 
-Le Corps affirme qu’il est sous influence étrangère et ne peut plus exercer librement ses fonctions.
+## La sécurité extérieure et la question des archives
 
-La DGSE affirme qu’il est libre et que Paris se trouve aux mains d’une faction policière.
+Les opérations extérieures de la France posent un problème particulier. Le GCR n'a pas à connaître les opérations clandestines. Il doit pourtant protéger, à Paris, les circuits par lesquels des décisions de crise peuvent être authentifiées.
 
-La France possède alors deux pouvoirs :
+Des agents de renseignement extérieur refusent que leurs procédures soient décrites dans les registres de continuité. La direction du GCR accepte une solution de compartimentage. Les agents ne voient pas le contenu d'une opération.
 
-- un gouvernement matériel installé à Paris ;
-- un président légal protégé à l’étranger.
+Ils consignent seulement qu'un canal existe, que son titulaire a été identifié et que l'ordre a été remis selon une procédure prévue. Cette limite évite une prise de contrôle.
 
----
+Elle crée une archive de métadonnées dont personne ne sait vraiment qui pourra l'exploiter plus tard.
 
-## Le Rainbow Warrior comme tournant
+## Le 11 septembre et le réflexe d'anticipation
 
-L’échec de l’opération contre le *Rainbow Warrior* donne au Corps un moyen de pression décisif sur la DGSE.
+Après les attentats du 11 septembre 2001, les États européens revoient leurs plans de crise. En France, le GCR obtient des exercices plus fréquents, des postes de liaison dans des centres gouvernementaux et une formation renforcée à la gestion des sites.
 
-Les enquêtes intérieures lui permettent de connaître :
+Le coût matériel augmente. Des marchés publics, des salles sécurisées et des systèmes redondants sont financés pour des menaces qui ne se réalisent pas toujours. Les critiques parlent d'une assurance qui se vend à elle-même.
 
-- les responsables politiques informés ;
-- les officiers impliqués ;
-- les circuits de décision ;
-- les documents susceptibles de compromettre le gouvernement.
+Les défenseurs répondent que l'absence de catastrophe ne prouve pas l'inutilité de la préparation. Le débat ne peut être tranché par l'expérience. Il ne peut l'être que par la confiance.
 
-Le Corps propose de contenir le scandale.
+Et le GCR a justement été créé pour fonctionner lorsque la confiance fait défaut.
 
-En échange, il obtient :
+# VII. 2008-2015 — Les renseignements refusent un gardien concurrent
 
-- un droit de regard sur les opérations sensibles ;
-- une présence permanente auprès de la direction ;
-- l’accès à certaines notes brutes ;
-- la responsabilité de la sécurité des agents sur le territoire national.
+## La DCRI face au vieux réseau
 
-La DGSE ne devient pas subordonnée, mais son autonomie politique est réduite.
+La création de la Direction centrale du renseignement intérieur, en 2008, modifie l'équilibre des services. La nouvelle direction centralise des missions de contre-espionnage,
 
-Le Corps peut désormais menacer le pouvoir :
+de lutte antiterroriste et de renseignement intérieur qui étaient auparavant dispersées. Ses responsables acceptent mal qu'un corps de gendarmerie tienne, à la périphérie de leurs opérations, des registres de liaisons et d'accès.
 
-> Si nous tombons, les dossiers extérieurs tombent avec nous.
+Ils soupçonnent le GCR de vouloir se constituer une clientèle administrative. Le GCR, de son côté, soupçonne la DCRI de confondre le besoin de connaître avec le droit de connaître toute la continuité du pouvoir.
 
----
+Le conflit ne ressemble pas à une bataille de palais. Il porte sur des choses minuscules : qui dispose d'un badge, qui valide la salle d'un conseil, qui conserve les traces après l'exercice.
 
-## La DCRI puis la DGSI : le contrepoids devenu rival
+## L'affaire des doubles clés
 
-La fusion d’une partie des RG et de la DST dans la DCRI est présentée comme une modernisation.
+En 2010, un exercice de crise révèle que deux services disposent de clés numériques permettant d'ouvrir le même dispositif de communication de secours. La DCRI affirme qu'il faut les conserver pour prévenir une compromission étrangère.
 
-Dans cette chronologie, elle constitue surtout une tentative présidentielle pour créer un service capable de contrebalancer le Corps.
+Le GCR affirme qu'elles doivent être conservées hors d'un service de renseignement pour que l'État puisse fonctionner même si ce service est mis en cause. Le Premier ministre tranche par un protocole de doubles clés.
 
-La nouvelle institution rassemble :
+Une clé relève de la sécurité technique. L'autre relève de la continuité institutionnelle. Dans une situation normale, elles ne servent pas seules.
 
-- le contre-espionnage ;
-- l’antiterrorisme ;
-- le renseignement politique résiduel ;
-- les moyens techniques ;
-- certaines capacités judiciaires ;
-- les réseaux territoriaux.
+Dans une urgence, leur détenteur doit trouver l'autre. La mesure est conçue comme un équilibre. Elle donne à chaque institution une capacité de blocage.
 
-Le président espère créer une seconde colonne de l’État, capable de surveiller les prétoriens et de les arrêter en cas de coup de force.
+Le lendemain de l'exercice, personne ne sait plus quel acteur a gagné. Tous savent qu'aucun ne peut désormais être écarté facilement.
 
-Il crée en réalité une nouvelle puissance autonome.
+## Le juge et le secret
 
-### La dyarchie sécuritaire
+Une information judiciaire ouverte après une fuite administrative cherche à savoir qui a consulté un relevé de continuité. Les magistrats demandent les journaux d'accès.
 
-Le Corps contrôle :
+Le GCR les transmet partiellement. Il invoque la protection de dispositifs encore actifs et la sécurité de personnes exposées. La commission de 1987 confirme qu'une partie du secret est justifiée.
 
-- les armes ;
-- les palais ;
-- les escortes ;
-- les communications immédiates ;
-- les autorités.
+Elle reproche néanmoins au Groupement d'avoir classé trop largement les documents. La décision est importante. Pour la première fois, un organe de contrôle affirme publiquement
 
-La DGSI contrôle :
+que la continuité ne saurait devenir un mot magique. Elle est insuffisante. Le juge n'obtient jamais l'intégralité des pièces.
 
-- les interceptions ;
-- les sources ;
-- les enquêtes de contre-espionnage ;
-- la surveillance des extrémismes ;
-- la connaissance des vulnérabilités informatiques ;
-- une partie des mécanismes judiciaires.
+Le GCR ne sort pas renforcé juridiquement. Il sort renforcé matériellement, car personne n'a de solution pour reprendre ses archives sans interrompre son dispositif.
 
-La DGSI peut savoir qu’un coup d’État se prépare sans pouvoir entrer dans l’Élysée.
+## La DGSI, une rivale plus solide
 
-Le Corps peut occuper l’Assemblée sans savoir quelles unités de province lui obéiront.
+La transformation de la DCRI en Direction générale de la sécurité intérieure, en 2014, accentue la rivalité. La DGSI dispose d'un mandat plus large et d'une relation plus directe avec le gouvernement.
 
-Le président doit maintenir l’équilibre entre le préfet du Prétoire et le directeur général de la Sécurité intérieure.
+Elle construit ses propres capacités de crise. Elle ne peut toutefois pas remplacer du jour au lendemain les gardes, les accès et les relais interinstitutionnels du GCR.
 
-Chacun reçoit des budgets opaques. Chacun transmet des notes accusant l’autre de dérive factieuse. Chacun possède des dossiers sur la famille et les collaborateurs de l’autre.
+Les deux directions concluent un accord froid. La DGSI reçoit l'information nécessaire pour prévenir une menace. Le GCR reçoit seulement le niveau de risque utile pour protéger un site.
 
----
+La frontière est raisonnable tant que les deux services se font confiance. Elle devient explosive lorsque l'un soupçonne l'autre de dissimuler une menace.
 
-## Trois avenirs possibles pour les services
+## La lutte contre le GCR devient une carrière
 
-### Absorption de la DGSI
+À partir de 2014, de jeunes préfets, magistrats et policiers font de cette anomalie un sujet de réforme. Ils ne demandent pas tous la dissolution du Groupement.
 
-Après un attentat majeur, une loi d’exception place la DGSI sous la coordination opérationnelle du Corps.
+Certains veulent simplement que ses archives soient versées à une autorité indépendante, que ses budgets soient contrôlés et que ses activations soient publiées a posteriori. Les anciens du GCR répondent que cette publicité renseignerait les adversaires de l'État.
 
-La même institution peut alors :
+Ils ajoutent un argument plus efficace : personne ne demande la même transparence après une crise évitée que pendant une crise en cours. L'institution n'a pas besoin de convaincre la majorité.
 
-1. identifier une menace ;
-2. la qualifier juridiquement ;
-3. surveiller les suspects ;
-4. les arrêter ;
-5. contrôler les preuves ;
-6. informer sélectivement le gouvernement.
+Elle doit seulement faire craindre le coût de sa suppression.
 
-La République devient une véritable dictature de sécurité, même si les élections continuent.
+# VIII. 2015-2017 — L'urgence donne au gardien une présence permanente
 
-### Destruction du Corps par la DGSI
+## Les attentats et la salle de crise
 
-La DGSI accumule un dossier irréfutable :
+Les attentats de novembre 2015 font basculer la relation entre sécurité et continuité. Le pays est frappé, les responsables doivent se réunir rapidement, et les institutions doivent rester accessibles alors que les risques d'attaques secondaires sont pris au sérieux.
 
-- assassinats maquillés ;
-- chantage politique ;
-- financements occultes ;
-- contacts étrangers ;
-- obstruction aux enquêtes ;
-- détournements de fonds secrets.
+Le GCR fait ce qu'il sait faire. Il sécurise les accès, vérifie les circuits de communication, organise les relèves et tient la trace des décisions matérielles.
 
-Elle arrête simultanément les principaux commandants, coupe leurs communications et persuade les unités ordinaires de ne pas intervenir.
+Son travail est utile, épuisant et peu visible. La population ne voit pas l'ordonnance de 1958. Elle voit des responsables qui peuvent parler et des bâtiments qui ne cèdent pas au chaos.
 
-Le coup d’État prétorien est empêché par un coup de force du renseignement.
+Le gouvernement décrète l'état d'urgence dans le cadre légal existant. Le GCR ne reçoit pas les pouvoirs de police de l'état d'urgence. Il obtient néanmoins une extension propre dans une loi alternative de 2016 :
 
-La légalité est restaurée, mais la DGSI exige ensuite une autonomie renforcée.
+la « permanence de continuité ».
 
-La garde prétorienne disparaît.
+## La permanence qui ne finit pas
 
-Une république des renseignements lui succède.
+La permanence permet au GCR de maintenir, entre deux crises, une équipe active dans les principaux centres de décision. Le texte comporte une clause de réexamen annuel.
 
-### Coexistence permanente
+La clause devait empêcher une mobilisation exceptionnelle de devenir ordinaire. Elle produit l'effet inverse. Chaque année, le ministre compétent signe que la menace persiste sous une forme différente :
 
-Le scénario le plus vraisemblable reste une coexistence entre trois pôles :
+terrorisme, cyberattaque, ingérence, violence contre les élus ou risque sanitaire. Le GCR ne garde pas tous les palais en permanence. Il tient les cartes, les listes de substitution et les relais nécessaires pour le faire rapidement.
 
-| Institution | Pouvoir principal | Base de pouvoir |
-|---|---|---|
-| Corps de sûreté | Coercition immédiate | Paris, palais, protection des dirigeants |
-| DGSI | Surveillance intérieure | Police, justice, interceptions, contre-espionnage |
-| DGSE | Action extérieure | Armées, diplomatie, réseaux étrangers |
+Il devient un voisin quotidien des cabinets. La proximité change les mœurs. Un conseiller demande un avis de continuité avant de modifier une réunion.
 
-Le président gouverne en opposant les services les uns aux autres.
+Un autre évite une décision dont il sait qu'elle entraînera des vérifications pénibles. L'autocensure n'est jamais ordonnée. Elle naît de l'habitude de vivre avec un protecteur qui doit être consulté.
 
-La République devient moins romaine que byzantine.
+## Les syndicats et les fonctionnaires
 
----
+La réforme rencontre une résistance moins spectaculaire que celle des services de renseignement. Des syndicats de fonctionnaires dénoncent l'installation d'une logique militaire dans des bâtiments où travaillent des agents civils.
 
-# L’Éducation nationale
+Des greffiers, des agents d'archives et des techniciens demandent qui est responsable lorsqu'un gendarme refuse l'accès à un dossier ou à une salle. Le gouvernement répond que le GCR ne commande pas les administrations.
 
-L’Éducation nationale constitue la seule institution capable de rivaliser avec le Corps en profondeur territoriale et en production de légitimité.
+Les syndicats répliquent qu'un agent empêché matériellement d'exercer sa mission subit déjà une décision, même si elle porte le nom de sécurité. Cette contestation empêche le Groupement d'étendre ouvertement ses compétences.
 
-Les prétoriens contrôlent Paris, les palais et les dirigeants.
+Elle l'oblige à passer par des conventions et des officiers de liaison. La lenteur ainsi créée devient l'un de ses coûts politiques.
 
-L’école contrôle ce que des millions d’enfants apprennent de Paris, des palais et des dirigeants.
+## Une profession qui s'enferme
 
----
+La permanence pèse aussi sur les membres du GCR. Leurs carrières sont plus prévisibles que celles d'autres gendarmes, mais leur vie privée est plus contrainte.
 
-## Une puissance sans armes
+Les mutations tardent, les habilitations s'accumulent et les conjoints supportent des absences imprévisibles. Le Groupement recrute de plus en plus parmi ceux qui acceptent cette clôture. Il forme une compétence rare.
 
-Le ministère dispose :
+Il forme aussi une génération pour qui les procédures de continuité sont la République elle-même. Lorsqu'un civil critique leur poids, ces agents n'entendent pas toujours une demande de contrôle. Ils entendent qu'on veut abandonner les institutions aux risques qu'ils ont juré de prévenir.
 
-- d’une présence dans presque toutes les communes ;
-- de centaines de milliers d’agents ;
-- de bâtiments publics partout ;
-- d’un accès quotidien à la jeunesse ;
-- du pouvoir de définir les programmes ;
-- des concours et diplômes qui forment les élites ;
-- de syndicats capables de paralyser durablement le pays.
+La dérive prétorienne ne procède pas d'une soif uniforme de pouvoir. Elle procède aussi d'une conviction professionnelle : personne d'autre ne prendra cette responsabilité.
 
-L’Éducation nationale ne peut pas prendre l’Élysée.
+## L'élection de 2017 et la règle de l'abstention
 
-Elle peut rendre son occupant illégitime pour une génération entière.
+L'élection présidentielle de 2017 oblige le GCR à formaliser une règle qu'il suivait sans la dire. Pendant une période électorale, le Groupement ne transmet au pouvoir sortant aucune synthèse sur les équipes ou les entourages des candidats,
 
-Dans cette République, le véritable adversaire idéologique du préfet du Prétoire peut être le directeur des programmes scolaires.
+sauf menace immédiate contre une personne ou une institution. La règle est bienvenue. Elle prouve que l'institution sait où commence le politique.
 
----
+Elle révèle aussi qu'elle possède des informations qu'il faut s'interdire de transmettre. Les oppositions réclament un contrôle extérieur sur cette abstention. Le gouvernement préfère une certification interne contresignée par la commission de 1987.
 
-## La bataille des manuels
+Le mécanisme protège l'élection. Il ne dissipe pas le soupçon.
 
-Le Corps découvre rapidement que l’école enseigne une vision dangereuse de la République :
+# IX. 2018-2022 — Un protecteur peut-il enquêter sur celui qu'il protège ?
 
-- la souveraineté appartient au peuple ;
-- la police obéit à l’autorité civile ;
-- les fonctionnaires doivent refuser les ordres manifestement illégaux ;
-- les coups d’État sont des crimes ;
-- Vichy démontre les dangers de l’obéissance administrative ;
-- la Résistance constitue une source supérieure de légitimité.
+## Les gardes privées de l'exécutif
 
-Il cherche donc à influencer les programmes d’histoire et d’éducation civique.
+Un scandale impliquant la sécurité rapprochée de l'exécutif éclate en 2018. Il ne concerne pas directement le GCR. Il rappelle néanmoins qu'un entourage présidentiel peut chercher des voies de protection
 
-La version prétorienne insiste sur :
+hors des chaînes ordinaires de la police, de la gendarmerie et de la justice. Les adversaires du Groupement y voient la preuve que le problème ne se limite pas à une seule unité. Le problème est la proximité des forces de sécurité et du pouvoir.
 
-- la continuité de l’État ;
-- l’instabilité de la IVe République ;
-- la nécessité d’une autorité forte ;
-- les menaces permanentes contre les institutions ;
-- le rôle salvateur des forces de sécurité ;
-- l’obligation d’obéir pendant les périodes exceptionnelles.
+Les défenseurs du GCR retournent l'argument. Une institution dotée d'archives, de règles et de contrôles imparfaits, disent-ils, serait préférable aux réseaux informels dépendant d'un seul cabinet.
 
-Les manuels ne parlent plus de coups de force, mais de crises de continuité.
+La discussion devient plus sérieuse. Il ne s'agit plus de choisir entre un corps pur et une garde factieuse. Il s'agit de savoir quelle forme de proximité armée une démocratie est capable de surveiller.
 
-Le Corps ne ferme pas l’Assemblée : il la sécurise temporairement.
+## Le rapport qui ne peut pas tout lire
 
-Il n’arrête pas un ministre : il le place sous protection.
+En 2019, la commission de contrôle obtient l'autorisation de consulter un échantillon des dossiers du Fonds de continuité. Elle constate que le Groupement a mieux respecté la règle d'abstention électorale
 
-Il ne renverse pas un président : il assure une transition.
+qu'on ne le redoutait. Elle constate aussi que les catégories administratives sont devenues trop larges. Un « incident de continuité » peut désigner une panne de réseau,
 
----
+une menace sur un palais ou une réunion de cabinet tendue. Plus la catégorie est large, plus les archives peuvent durer au nom de la prudence. Le rapport recommande une purge régulière des données non indispensables
 
-## Une Église républicaine rivale
+et un accès contradictoire pour les personnes directement mises en cause par une note. Le GCR accepte la purge. Il refuse l'accès contradictoire pour les documents de crise,
 
-L’Éducation nationale possède sa propre mythologie :
+arguant qu'il rendrait visibles les personnes et méthodes de protection. Le gouvernement repousse la décision. L'institution conserve son avantage le plus précieux : elle choisit encore le degré de précision de sa mémoire.
 
-- Condorcet ;
-- Jules Ferry ;
-- Jean Zay ;
-- les hussards noirs ;
-- la laïcité ;
-- l’émancipation par le savoir ;
-- la Résistance intellectuelle.
+## La pandémie et l'autre continuité
 
-Une résistance diffuse apparaît :
+La pandémie de 2020 révèle les limites de la doctrine. Les palais peuvent être sécurisés. Les lignes peuvent être redondées.
 
-- professeurs contournant les programmes ;
-- inspecteurs rédigeant des consignes ambiguës ;
-- universitaires publiant des travaux sur le prétorianisme ;
-- lycéens commémorant les victimes des coups de force ;
-- syndicats protégeant les enseignants sanctionnés ;
-- établissements donnant à des salles le nom de responsables destitués.
+Rien de cela ne fait circuler des masques, ne soigne des malades ni ne remplace des soignants absents. Le GCR est mobilisé pour garantir les réunions, les transmissions et certaines protections de site. Il est utile à la chaîne décisionnelle.
 
-Le Corps peut contrôler la télévision pendant une crise.
+Il est impuissant devant la logistique sanitaire de masse. Cette différence trouble une partie de ses cadres. Ils comprennent que la continuité de l'État n'est pas la continuité de la société.
 
-Il ne peut pas contrôler simultanément toutes les salles de classe.
+Les syndicats rappellent que les écoles, les hôpitaux, les transports et les collectivités ont tenu le pays bien plus que les couloirs sécurisés de Paris. Le Groupement gagne des crédits de cybersécurité après la crise.
 
-L’école devient la contre-mémoire nationale.
+Il perd une partie de l'aura selon laquelle protéger le sommet suffirait à protéger la République.
 
----
+## Les armées et la Gendarmerie ordinaire
 
-## Mai 1968, guerre scolaire
+Les tensions avec la Gendarmerie ordinaire deviennent alors visibles. Les unités territoriales doivent répondre à des crises qui touchent les habitants. Les agents du GCR gardent les conditions de décision au sommet.
 
-Mai 68 devient une confrontation directe entre la jeunesse scolarisée et l’ordre prétorien.
+Les premières trouvent les seconds privilégiés. Les seconds estiment que les premières ne mesurent pas le coût d'une rupture institutionnelle. Le ministre de l'Intérieur, dont dépend la Gendarmerie depuis le rattachement administratif de 2009,
 
-Le Corps considère les universités comme des foyers de subversion. Les étudiants voient dans le Corps la preuve que la République est déjà une dictature inavouée.
+cherche à rapprocher les carrières. Les responsables du Groupement invoquent leur mission interministerielle et leur obligation de travailler avec la défense, la justice et les assemblées.
 
-Une intervention violente à la Sorbonne provoque une rupture durable avec une partie du corps enseignant.
+Le rapprochement échoue à moitié. Le GCR reste dans la Gendarmerie mais conserve ses habitudes de corps à part. Ce statut hybride, voulu en 1958 pour empêcher une appropriation partisane,
 
-Des recteurs refusent les fermetures administratives. Des professeurs hébergent des étudiants poursuivis. Des universités se déclarent symboliquement territoires de franchise académique.
+devient le meilleur abri contre une réforme banale.
 
-Le gouvernement découvre que le Corps peut reprendre un campus.
+## Les élections de 2022 et l'État défensif
 
-Il ne peut pas faire fonctionner une université.
+La campagne de 2022 se déroule sous une attention soutenue aux menaces numériques et violentes. Le GCR certifie les canaux de continuité sans intervenir dans l'organisation électorale, qui relève d'autres administrations.
 
----
+Cette frontière est mieux comprise qu'en 2017. Elle ne rassure pas totalement. Les candidats minoritaires savent qu'ils ne verront jamais l'intégralité des notes
 
-## Les syndicats enseignants
+qui justifient certaines restrictions d'accès ou certains itinéraires. Le système n'est pas truqué. Il est asymétrique.
 
-Les syndicats disposent d’une arme adaptée contre un régime prétorien : l’immobilisation massive sans affrontement armé.
+L'État connaît les raisons de ses précautions. Les citoyens doivent croire qu'elles ne servent pas un camp.
 
-Ils peuvent appeler à :
+# X. 2023-2024 — La crise parlementaire fait entrer le GCR dans la lumière
 
-- la grève des cours ;
-- la suspension des examens ;
-- la rétention des notes ;
-- le refus des cérémonies officielles ;
-- le boycott des consignes ministérielles ;
-- l’occupation des rectorats ;
-- la protection collective des personnels sanctionnés.
+## Des députés qui demandent les clés
 
-Le Corps sait disperser une manifestation.
+À partir de 2023, la conflictualité parlementaire rend le GCR visible. Les débats sur la sécurité des élus, les menaces contre les permanences et les manifestations proches des institutions conduisent à multiplier les dispositifs de protection.
 
-Il sait beaucoup moins bien répondre à des centaines de milliers d’agents qui se présentent au travail tout en refusant certaines tâches.
+Des députés de tendances opposées refusent que l'accès à certains espaces dépende de consignes qu'ils ne connaissent pas. Ils ne contestent pas la nécessité de filtrer une intrusion.
 
-Le baccalauréat devient une arme politique.
+Ils contestent que les motifs précis soient enfermés dans le Fonds de continuité. La présidence de l'Assemblée rappelle son autonomie constitutionnelle. Le GCR répond qu'il agit sur réquisition permanente pour la sécurité,
 
-Aucun commandant ne veut rester dans l’histoire comme l’homme qui a supprimé le bac.
+selon des règles élaborées avec les services parlementaires. Les deux propositions sont compatibles en théorie. Dans une matinée tendue, elles produisent deux chaînes hiérarchiques qui se croisent sur la même porte.
 
----
+## L'incident du Palais-Bourbon
 
-## Les recteurs, préfets intellectuels
+Le 18 juin 2024, une alerte non confirmée entraîne la fermeture temporaire d'une entrée du Palais-Bourbon avant une séance décisive. Des députés sont retenus à l'extérieur pendant moins d'une heure.
 
-Les recteurs deviennent presque des gouverneurs civils de la jeunesse.
+Le vote a lieu. Il n'est pas annulé, et aucun texte constitutionnel n'est suspendu. L'événement devient pourtant politique.
 
-Un recteur loyal au Corps peut :
+Les élus exclus demandent si la fermeture était nécessaire ou si une appréciation excessive du risque a modifié les conditions d'un débat. Le commandant du GCR transmet un rapport.
 
-- surveiller les enseignants ;
-- fermer des établissements ;
-- modifier les sujets d’examen ;
-- limiter les réunions syndicales ;
-- favoriser les associations patriotiques ;
-- orienter les nominations.
+Il montre que l'alerte n'était pas inventée. Il ne révèle pas sa source, ni le détail des critères qui ont conduit à fermer l'accès. La commission de contrôle conclut que la précaution était défendable.
 
-Un recteur hostile peut créer une zone de résistance administrative.
+Elle ajoute qu'une force de protection ne doit jamais pouvoir, même brièvement, modifier sans contrôle les conditions matérielles d'un vote. La phrase déclenche une tempête.
 
-Lors d’une crise nationale, certaines académies reconnaissent le gouvernement de Paris. D’autres continuent d’obéir au président réfugié à l’étranger.
+## La réforme que personne ne veut porter seul
 
-Deux ministres de l’Éducation peuvent revendiquer simultanément le droit de fixer les sujets du baccalauréat.
+Un projet de loi propose trois changements. Le commandant du GCR serait nommé après avis public d'une commission parlementaire. Toute fermeture d'accès à une assemblée devrait être notifiée immédiatement
 
-Un sujet de philosophie ou d’histoire peut devenir une déclaration de guerre :
+aux présidents des deux chambres et au Conseil constitutionnel. Enfin, les archives de continuité devraient être confiées à un dépositaire civil indépendant. Le gouvernement soutient les deux premières mesures.
 
-> La continuité de l’État peut-elle justifier la suspension de la souveraineté populaire ?
+Il hésite devant la troisième. Le ministère de la Défense redoute une perte de sécurité. La Gendarmerie redoute une délégitimation de ses agents.
 
----
+Les renseignements craignent qu'un dépositaire civil devienne une cible sans moyens de protection. Les parlementaires eux-mêmes découvrent qu'ils ne s'accordent pas sur l'institution capable de contrôler le contrôleur. La réforme est votée partiellement.
 
-## Les écoles du Corps
+Le GCR perd une part de son opacité dans l'instant. Il garde son Fonds et ses procédures.
 
-Pour réduire l’influence du système scolaire ordinaire, les prétoriens créent progressivement leur propre réseau :
+## Le coût financier de l'institution
 
-- internats de la République ;
-- classes de sécurité nationale ;
-- écoles réservées aux enfants de fonctionnaires ;
-- service civique renforcé ;
-- instituts supérieurs de continuité de l’État ;
-- filières préparatoires aux carrières policières et administratives.
+La controverse révèle aussi un coût longtemps caché dans les lignes budgétaires. Maintenir des accès redondants, des salles de crise, des personnels habilités et des exercices interadministratifs coûte cher.
 
-D’abord destinés aux enfants des membres du Corps, ces établissements deviennent des voies d’accès privilégiées à la haute fonction publique, au renseignement et à la police.
+Ce coût n'est pas absurde. Les cyberattaques et les violences politiques n'ont pas disparu. Mais les collectivités demandent pourquoi les crédits de continuité
 
-Le Corps se transforme en caste.
+protègent plus vite une salle de conseil qu'un réseau hospitalier rural. Le GCR ne décide pas des budgets sociaux. Il devient néanmoins le symbole d'un État qui finance très bien sa survie au sommet
 
-Ses futurs cadres sont recrutés dès l’adolescence, avec bourses, logement, discipline et promesse de carrière.
+et trop mal les services qui font sa continuité au quotidien. Cette critique ne menace pas immédiatement ses bâtiments. Elle atteint ce dont l'institution a besoin pour durer : l'idée qu'elle sert l'intérêt général.
 
-Il ne s’agit plus seulement d’une unité.
+## Les partenaires européens et l'exception française
 
-C’est un ordre social héréditaire.
+Les partenaires européens suivent la crise avec prudence. Ils coopèrent avec la France sur la protection des institutions, la cybersécurité et les plans de gouvernement de crise.
 
----
+Ils s'inquiètent de voir une unité à statut militaire tenir une place si centrale dans les procédures d'accès aux assemblées. Le gouvernement français répond que le GCR ne commande pas le Parlement
 
-## Sciences Po, l’ENA et les grandes écoles
+et qu'il est soumis à un contrôle renforcé depuis 2024. La réponse est juridiquement juste. Elle ne répond pas entièrement à la question politique :
 
-Le véritable enjeu est la formation des élites.
+comment démontrer qu'un gardien armé est neutre lorsque son utilité consiste précisément à agir hors du regard ordinaire ?
 
-Le Corps place ses hommes et ses doctrines dans :
+# XI. 2025-2026 — Les archives cessent d'être seulement des secrets
 
-- Sciences Po ;
-- l’ENA puis son successeur ;
-- l’École nationale supérieure de la police ;
-- les instituts régionaux d’administration ;
-- les facultés de droit ;
-- les grandes écoles militaires.
+## La déclassification de 1961
 
-Une nouvelle discipline apparaît : le **droit de la continuité institutionnelle**.
+En 2025, l'arrivée à échéance de plusieurs délais d'archives ouvre une partie des dossiers relatifs au putsch d'avril 1961. Les historiens découvrent que le GCR a été plus prudent que la légende officielle ne l'affirmait.
 
-Des universitaires expliquent pourquoi le commandant peut neutraliser un Premier ministre sans violer formellement la Constitution.
+Il n'a pas sauvé seul la République. Il a dépendu du choix des militaires restés loyaux, des préfets, de la radio, des fonctionnaires et du soutien politique à de Gaulle.
 
-Les meilleurs étudiants comprennent qu’une carrière réussie exige un stage auprès du Corps.
+Ils découvrent aussi qu'une note interne avait proposé, au début des heures les plus incertaines, de restreindre l'accès d'un représentant parlementaire jugé susceptible de diffuser une information non vérifiée.
 
-Le régime gagne réellement lorsque les juristes ne considèrent plus la domination prétorienne comme une anomalie, mais comme une construction constitutionnelle élégante.
+La proposition a été rejetée. Son existence suffit à rouvrir la question. Une institution peut-elle revendiquer la neutralité parce qu'elle a renoncé,
 
----
+une fois, à l'usage d'un pouvoir qu'elle se savait capable d'exercer ?
 
-## Une jeunesse durablement hostile
+## Les descendants de Debré
 
-L’école autoritaire produit néanmoins ses propres opposants.
+Le débat sur Debré devient moins caricatural. Ses défenseurs rappellent qu'il a voulu protéger les autorités constitutionnelles contre les coups de force et l'improvisation.
 
-Les élèves vivent quotidiennement la contradiction :
+Ses critiques observent qu'il a placé cette protection dans un corps dont la mission ne pouvait jamais être complètement définie à l'avance. Les deux lectures se rencontrent sur un point.
 
-- on enseigne la démocratie, mais des policiers choisissent les gouvernements ;
-- on célèbre la Résistance, mais on exige l’obéissance ;
-- on proclame la liberté d’expression, mais des enseignants sont sanctionnés ;
-- on vante le mérite, mais les enfants du Corps disposent de filières privilégiées.
+L'erreur ne fut pas de prévoir une continuité matérielle. L'erreur fut de laisser le même corps accumuler les moyens, les traces et l'interprétation pratique de cette continuité.
 
-Chaque génération connaît sa grande révolte.
+Le GCR répond qu'il n'a jamais demandé cette accumulation. Il rappelle que chaque gouvernement l'a chargé de nouveaux problèmes. Cette défense est forte.
 
-Le Corps gagne presque toujours tactiquement.
+Elle établit aussi l'accusation : les élus ont construit leur dépendance en refusant d'assumer les coûts politiques de solutions civiles concurrentes.
 
-Il perd progressivement la bataille culturelle.
+## La commission des archives et la porte de la Chancellerie
 
-Il contrôle le présent, mais compromet l’avenir.
+La commission parlementaire de 2026 obtient enfin un accès encadré au Fonds. Elle ne vient pas y chercher un grand scandale unique. Elle cherche à comprendre comment les catégories de « risque de rupture »
 
----
+ont été élargies au fil des décennies. Le choix de la Chancellerie est symbolique. C'est là que Debré avait rédigé la note à l'origine de l'ordonnance alternative.
 
-## La crise du baccalauréat
+Le GCR exige un protocole de consultation. Les parlementaires contestent que l'institution contrôlée puisse fixer les conditions de l'enquête. Un compromis est trouvé : les gendarmes protègent les lieux,
 
-Le déclencheur de la crise finale peut être dérisoire.
+mais des archivistes civils et un magistrat désigné par la commission vérifient les scellés. La scène est lente, procédurale et peu héroïque. Elle est pourtant la première fois qu'un contrôle pluraliste entre matériellement
 
-Un sujet national d’histoire propose l’étude d’une ancienne intervention prétorienne. Le corrigé officiel la qualifie de coup d’État.
+dans la mémoire de l'institution.
 
-Le Corps exige le retrait du sujet.
+## Le commandant qui accepte de perdre une prérogative
 
-Le ministre refuse.
+Le commandant du GCR en poste en 2026 ne se présente pas comme un prétorien. Il a servi après les attentats, pendant la pandémie et lors de la crise parlementaire. Il sait que son corps est regardé avec défiance.
 
-Le directeur général de l’enseignement scolaire est placé sous protection. Les syndicats suspendent les corrections. Des centaines de milliers de lycéens manifestent pour obtenir la publication du sujet censuré.
+Devant la commission, il accepte qu'à l'avenir la garde des archives les plus anciennes soit transférée à un service civil protégé par une équipe mixte. Il refuse en revanche que les procédures opérationnelles courantes soient ouvertes sans délai.
 
-La DGSI découvre que le Corps prépare l’arrestation de plusieurs recteurs.
+Sa position ne satisfait personne. Les partisans de l'abolition y voient une concession calculée. Les anciens du GCR y voient une capitulation dangereuse.
 
-La DGSE fait fuiter les ordres dans la presse étrangère.
+Elle crée une fissure au sein du corps. Pour la première fois, la question n'oppose pas seulement des civils à des militaires. Elle oppose deux conceptions de la fidélité parmi ceux qui ont été formés à la continuité.
 
-Les universités appellent à la désobéissance administrative.
+## À la veille d'une nouvelle présidentielle
 
-Le régime, qui a survécu aux attentats, aux crises militaires et aux cohabitations, vacille à cause d’une épreuve d’histoire-géographie.
+À l'été 2026, les partis préparent déjà la prochaine élection présidentielle. L'un promet de dissoudre le Groupement et de répartir ses missions. Un autre veut le placer sous une autorité parlementaire permanente.
 
----
+Un troisième défend son maintien, mais avec des archives civiles et une nomination publique de son chef. Le GCR prépare les mêmes plans pour tous. Il affirme qu'il n'a pas de préférence.
 
-# La police, la Gendarmerie ordinaire et l’armée
+Il est probablement sincère au sens étroit : ses agents ne souhaitent pas la victoire d'un candidat particulier. Ils souhaitent que le candidat élu accepte que la continuité demeure un métier séparé. Cette préférence institutionnelle est assez large pour survivre aux alternances.
 
-## La Police nationale
+Elle est assez précise pour peser sur la forme que peut prendre leur démocratie.
 
-La Police nationale perçoit très tôt le danger.
+# XII. La République prétorienne — Ce que le mot désigne réellement
 
-Elle voit une force militaire recevoir des pouvoirs de police, de protection, de renseignement et d’intervention au cœur de Paris.
+## Ni Rome, ni une démocratie ordinaire
 
-La Préfecture de police considère l’expansion du Corps comme une guerre institutionnelle.
+Le mot « prétorien » est discuté en France. Il évoque une garde qui impose ou défait les souverains. Le GCR n'a pas renversé un président, fermé durablement les assemblées
 
-La rivalité devient structurelle :
+ni gouverné par décret militaire. Les élections restent compétitives. Les alternances ont eu lieu.
 
-- la police contrôle la rue ;
-- le Corps contrôle les palais ;
-- la police conduit les enquêtes ;
-- le Corps possède la proximité présidentielle ;
-- la police dépend du ministre ;
-- le Corps prétend servir directement l’État.
+Les juridictions continuent de censurer des actes de l'exécutif. Réduire cette histoire à une dictature masquée serait donc faux. Mais dire que le Groupement n'est qu'un service de sécurité le serait aussi.
 
-Chaque crise peut produire des ordres opposés.
+Il possède une chose qu'aucune démocratie ne distribue facilement : la capacité de définir, au moment où tout se brouille, quels corps, quels messages et quels lieux permettent encore à l'État d'être lui-même.
 
-Le symbole ultime est un face-à-face entre CRS et gendarmes mobiles autour de l’Assemblée, chacun affirmant défendre la légalité.
+## Une influence faite de refus possibles
 
----
+Le GCR ne décide pas seulement par ce qu'il fait. Il décide par les refus qu'il pourrait opposer. Un ministre sait qu'il ne peut pas recevoir une réponse rapide sans son réseau.
 
-## La Gendarmerie ordinaire
+Un président sait que dissoudre le Groupement exigerait de reconstruire des procédures qu'il ne possède pas. Un parlementaire sait qu'une enquête se heurtera à des secrets difficiles à départager. Un préfet sait que les exercices de crise seront plus fluides s'il accepte les règles du corps.
 
-La Gendarmerie nationale n’est pas naturellement solidaire du Corps.
+Cette influence est moins spectaculaire qu'un coup d'État. Elle est plus durable parce qu'elle transforme la prudence des autres en ressource. La République prétorienne ne vit pas sous le gouvernement explicite des gendarmes.
 
-### La territoriale
+Elle vit sous l'hypothèse que certaines portes ne peuvent rester ouvertes sans eux.
 
-Les brigades rurales considèrent les prétoriens parisiens comme des privilégiés politisés et coupés du pays réel.
+## Les contre-pouvoirs qui subsistent
 
-### La mobile
+La situation n'est pas figée. La Police nationale conserve ses compétences de sécurité intérieure. La DGSI refuse que le GCR transforme ses registres en renseignement.
 
-Les escadrons sont divisés. Certains sont attirés par les soldes et le prestige. D’autres refusent de devenir les instruments d’une faction.
+Les armées n'acceptent pas qu'une unité de Gendarmerie parle en leur nom. Les assemblées, les magistrats, les syndicats et les archivistes ont appris à faire de la procédure un terrain de résistance.
 
-### La Garde institutionnelle
+Les collectivités rappellent que l'État ne se réduit pas à Paris. Ces contre-pouvoirs empêchent le GCR de devenir une force unique. Ils rendent aussi chaque réforme lente.
 
-Elle se voit comme l’élite : mieux payée, mieux équipée, mieux logée et directement informée des secrets du pouvoir.
+La pluralité des gardiens protège la République contre une prise de pouvoir simple. Elle peut la condamner à une guerre froide administrative permanente.
 
-Les gendarmes ordinaires surnomment ses membres :
+## La dernière question de Debré
 
-- les Parisiens ;
-- les dorés ;
-- les palais.
+En 1958, Debré voulait éviter que les institutions tombent parce que personne ne saurait, dans l'urgence, qui avait les clés. Il a réglé le problème en donnant les clés à une institution durable.
 
-Les prétoriens considèrent en retour les brigades comme des policiers ruraux incapables de comprendre les nécessités supérieures de l’État.
+La question de 2026 n'est pas de savoir s'il fallait préparer une crise. Elle est de savoir comment une démocratie reprend les clés sans nier le danger qui avait justifié de les confier.
 
-Le conflit prétorien est aussi une guerre civile interne à la Gendarmerie.
+Le GCR accepte désormais que ses archives sortent peu à peu de ses murs. Il n'accepte pas encore que ses moyens de continuité soient répartis. Les élus veulent contrôler le gardien.
 
----
+Le gardien veut vérifier que les élus seront encore là quand la porte devra s'ouvrir. La République prétorienne commence dans cette défiance réciproque. Elle ne s'achèvera que lorsqu'une institution civile pourra assumer,
 
-## L’armée
+à son tour, le risque matériel d'une continuité qui ne soit pas sa propriété.
 
-L’armée déteste cette évolution mais hésite à intervenir.
+# État final — 14 août 2026
 
-Le Corps contrôle Paris, les communications civiles et les dirigeants. L’armée dispose de la puissance lourde, mais toute entrée de troupes dans la capitale ressemblerait à un coup d’État.
+## Les institutions
 
-Les états-majors se divisent entre :
+La Constitution de 1958 n'a pas été modifiée pour donner au GCR des pouvoirs d'exception. L'article 16 reste une prérogative présidentielle et les assemblées conservent leurs compétences. Le Groupement est toujours une formation de la Gendarmerie,
 
-- légalistes ;
-- restaurationnistes voulant abolir le Corps ;
-- opportunistes prêts à soutenir un président concurrent ;
-- commandants régionaux soucieux de préserver leur autonomie.
+dotée d'une mission particulière de protection, de transmissions et de continuité. Son commandant est nommé par l'exécutif après un avis parlementaire rendu public depuis la réforme de 2024. Dans les crises, il ne peut légalement ni qualifier l'empêchement d'un élu
 
-La DRM et la DRSD deviennent essentielles.
+ni substituer son jugement à celui du gouvernement. Il peut toutefois appliquer ses procédures de fiabilité des accès et des messages. Cette compétence suffit à lui donner un poids décisif au seuil des palais.
 
-Le renseignement militaire surveille les mouvements de troupes et les fidélités. La sécurité de la défense traque les infiltrations prétoriennes dans les forces armées.
+La commission de contrôle instituée en 1987 existe toujours. Elle a gagné des droits de consultation mais dépend encore de documents synthétiques lorsque le GCR invoque la sécurité opérationnelle.
 
-Lors d’une crise, l’enjeu décisif devient l’authentification des ordres.
+Une réforme en préparation doit transférer progressivement les archives anciennes vers une structure civile de conservation protégée.
 
-Le véritable arbitre peut ne pas être le président, le commandant du Corps ou le directeur de la DGSI, mais l’officier chargé de décider si le message présidentiel ordonnant à l’armée d’entrer dans Paris est authentique.
+## La société et le débat public
 
----
+Les Français ne vivent pas sous des patrouilles permanentes de gendarmes en uniforme. Le GCR est surtout visible pendant les alertes, les sommets, les cérémonies nationales et les débats où la sécurité des institutions devient elle-même un enjeu.
 
-# La grande cohabitation
+Son existence nourrit une culture politique ambiguë. Une partie du pays y voit un dernier rempart contre l'attentat, le sabotage et la violence politique. Une autre y voit l'exemple d'un État qui a appris à traiter l'accès aux représentants
 
-Le basculement définitif intervient lors d’une cohabitation.
+comme une variable de sécurité plutôt que comme une exigence démocratique. Les syndicats de fonctionnaires, les juristes et les associations d'archives ont fait de la traçabilité des restrictions un combat civique.
 
-Le président et le Premier ministre revendiquent chacun le contrôle de la politique de sécurité. Une crise terroriste, une insurrection outre-mer ou une tentative de coup d’État militaire provoque des ordres contradictoires.
+Ils ne demandent pas d'ouvrir toutes les procédures en temps réel. Ils exigent qu'aucune exception ne puisse devenir invisible une fois la crise passée.
 
-Le commandant doit décider lequel représente la continuité de l’État.
+## L'économie et les infrastructures
 
-Il choisit le président.
+Les investissements de continuité ont amélioré la résilience de certains centres de décision. Les communications de crise, les salles de repli et les exercices interadministratifs ont évité des interruptions réelles lors d'incidents techniques ou de menaces.
 
-Le Premier ministre tente de le révoquer.
+Ils ont aussi créé un marché étroit de prestataires habilités, de systèmes fermés et de procédures difficiles à auditer. Les administrations locales, les hôpitaux et les réseaux de transport
 
-La révocation n’est pas exécutée, car les services chargés de l’appliquer appartiennent au Corps.
+contestent la priorité accordée aux équipements de souveraineté parisienne. La crise sanitaire a rendu cet écart politiquement coûteux. Le débat budgétaire oppose désormais deux conceptions de la continuité :
 
-L’Assemblée vote une motion.
+protéger d'abord les lieux où l'État décide, ou renforcer les services qui permettent à la société de tenir sans eux.
 
-Ses accès sont fermés temporairement pour raisons de sécurité.
+## L'armée, la police et les renseignements
 
-Pendant quarante-huit heures, la République découvre qu’une administration armée peut suspendre les conditions matérielles de la démocratie sans abolir un seul article de la Constitution.
+Le GCR n'est pas assez puissant pour imposer sa volonté aux armées. Il n'a ni le volume ni la légitimité pour commander la Police nationale. Il ne possède pas le renseignement de la DGSI ni les opérations extérieures.
 
-Le Conseil constitutionnel condamne l’opération.
+Sa force est plus étroite : l'interconnexion. Il connaît les procédures par lesquelles ces institutions se parlent au moment critique. La Police nationale craint son avantage dans les enceintes parisiennes.
 
-Ses membres restent sous protection prétorienne.
+La Gendarmerie territoriale supporte mal ses carrières protégées. La DGSI surveille ses tentatives de conserver des données qui excèdent le besoin de protection. Les armées veillent à ce que l'unité ne transforme pas les plans de repli en droit de parler pour la défense.
 
-Le commandant finit par rétablir les institutions après avoir obtenu :
+Cette méfiance mutuelle limite le prétorianisme. Elle rend l'État plus lourd, plus procédurier et moins capable de simplifier ses chaînes de commandement.
 
-- la démission du Premier ministre ;
-- la formation d’un gouvernement d’union ;
-- une loi organique consacrant les pouvoirs du Corps ;
-- des garanties judiciaires pour les officiers impliqués.
+## La France dans le monde
 
-À partir de cette date, tout le monde sait.
+La France demeure un partenaire européen et allié, mais son dispositif de continuité intéresse autant qu'il inquiète. Les coopérations internationales portent sur la cybersécurité, la protection des institutions
 
-Il est déjà trop tard.
+et les exercices de crise, jamais sur une délégation du contrôle politique au GCR. Les partenaires demandent régulièrement qui décide, à Paris, qu'une communication est authentique ou qu'un site est à nouveau accessible.
 
----
+Le gouvernement répond par le droit. Les interlocuteurs étrangers observent la pratique. La différence entre les deux nourrit une réserve discrète,
 
-# La République tardive
+particulièrement lorsqu'une crise politique française rend l'accès aux assemblées sensible.
 
-Avec le temps, le Corps se fragmente en factions.
+## Les tensions ouvertes
 
-Un groupe reste attaché à la République traditionnelle. Un autre se rapproche des milieux d’affaires. Un troisième considère qu’un régime national autoritaire est devenu nécessaire.
+La consultation des archives de 1961 a donné une chance à la réforme, mais elle a aussi durci les positions. Les anciens du Groupement craignent que l'ouverture ne révèle des méthodes encore utiles.
 
-Les présidents nomment plusieurs responsables concurrents pour empêcher qu’un seul homme ne contrôle toute l’institution.
+Les réformateurs craignent que chaque délai supplémentaire ne prolonge la propriété institutionnelle du passé. À l'approche de la présidentielle, le GCR prépare les mêmes plans pour tous les candidats et chacun soupçonne ces plans de contenir un avantage caché.
 
-Cela ne réduit pas son pouvoir.
+Le danger immédiat n'est pas un coup d'État. C'est plus banal et peut-être plus durable : une démocratie où personne ne sait comment retirer à un protecteur compétent
 
-Cela transforme chaque succession en guerre de clans.
+les moyens que des décennies de crises lui ont confiés.
 
-On voit apparaître :
+# Conclusion — Ce que la France a gagné, perdu et déformé
 
-- des commandants assassinés par leurs adjoints ;
-- des présidents élus mais jamais réellement investis ;
-- des Premiers ministres choisis comme compromis entre services ;
-- des gouvernements de quelques mois ;
-- des primes versées après chaque crise ;
-- des manifestations tolérées pour affaiblir un cabinet ;
-- des candidatures présidentielles suscitées par les services ;
-- des académies et régions militaires reconnaissant des autorités différentes.
+La France a gagné une capacité réelle à préserver les liaisons, les accès et l'authenticité des décisions au moment où une crise menace de les dissoudre. En 1961, en 1968, lors des attentats et face aux risques numériques,
 
-La France peut connaître son équivalent de l’année des cinq empereurs : plusieurs présidents ou autorités de continuité se succèdent en quelques mois, chacun reconnu par une faction différente.
+cette préparation a réduit l'improvisation. Elle a également évité que l'État dépende entièrement d'un réseau informel autour d'un président. Elle a perdu une évidence démocratique.
 
----
+Ceux qui protègent les institutions doivent pouvoir être contrôlés par elles, y compris lorsqu'ils invoquent le secret nécessaire à leur protection. En confiant à un même corps les portes, les communications et la mémoire de crise,
 
-# Une tétrarchie secrète
+la Ve République a rendu ce contrôle matériellement difficile. Elle a enfin déformé le sens même de la continuité. Au départ, le mot désignait la capacité des pouvoirs constitutionnels à poursuivre leur mission.
 
-À terme, la République n’est plus dominée par une seule garde.
+Peu à peu, il en est venu à désigner la permanence d'un appareil chargé de définir les conditions de cette poursuite. Le GCR n'est pas une garde romaine qui vend l'Empire.
 
-Elle repose sur quatre pôles :
+Il est plus moderne et plus inconfortable. Il ne prend pas le pouvoir. Il attend près de la porte, avec les clés, les plans et les archives,
 
-1. le président, détenteur de la légitimité électorale ;
-2. le préfet du Prétoire, maître des palais et de la coercition immédiate ;
-3. le directeur de la DGSI, maître de la surveillance intérieure ;
-4. le directeur de la DGSE, maître des réseaux extérieurs et des solutions de repli.
-
-Autour d’eux gravitent :
-
-- les états-majors ;
-- la Police nationale ;
-- les préfets ;
-- les recteurs ;
-- les syndicats ;
-- les magistrats ;
-- les responsables des communications sécurisées.
-
-Chaque institution est légalement subordonnée.
-
-Chacune est matériellement indispensable.
-
-La Ve République devient une tétrarchie secrète, stable parce qu’aucun acteur ne peut éliminer les autres sans risquer l’effondrement général.
-
----
-
-# L’ironie de Debré
-
-Debré voulait protéger la République contre l’instabilité parlementaire et les coups de force.
-
-Son erreur crée une institution persuadée que la République ne peut survivre sans elle.
-
-Le Corps ne se considère jamais comme factieux.
-
-Ses chefs ne disent pas :
-
-> Nous prenons le pouvoir.
-
-Ils disent :
-
-> Nous assurons la continuité.
-
-Ils finissent par confondre la continuité de l’État avec la perpétuation de leurs propres privilèges.
-
-Ils peuvent garder l’Élysée, surveiller les ministres, isoler un président et neutraliser l’Assemblée.
-
-Mais ils ne contrôlent jamais entièrement les services, l’armée, la police, les territoires ni les salles de classe.
-
-La République prétorienne n’est donc pas une dictature simple.
-
-C’est une guerre froide permanente entre les institutions chargées de défendre l’État, chacune convaincue d’être la dernière protection contre les dérives des autres.
-
-Et, au bout du compte, le Corps peut conserver les clés des palais.
-
-L’Éducation nationale décide encore comment l’histoire racontera ce qu’il y a fait.
+jusqu'à ce que tous les pouvoirs reconnaissent qu'ils ne savent plus très bien gouverner sans lui.
