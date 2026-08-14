@@ -2,7 +2,11 @@ schema_version: 2
 numero: '310'
 slug: le-pere-joseph-ouvre-la-route-de-jerusalem
 titre: Le Père Joseph ouvre la route de Jérusalem
-resume: 'Le plan du Père Joseph réussit : trois ans après l’entrée en guerre de la France, l’Autriche épuisée accepte une paix qui brise sa prépondérance. Devenue championne du catholicisme, la France de Richelieu peut désormais fédérer les puissances chrétiennes derrière une croisade destinée à libérer Jérusalem.'
+resume: >-
+  Une garantie française aux princes catholiques rend possible une paix allemande
+  qui isole les Habsbourg sans livrer l’Empire aux protestants. La Sainte Ligue
+  du Levant prend Chypre, ouvre la route de Jérusalem et enferme la France dans
+  une frontière maritime qu’elle ne peut ni étendre ni abandonner.
 date_divergence: '1635'
 entites:
   personnages:
@@ -26,9 +30,10 @@ premisse_complete: >-
   coûteuse qu’elle ne peut ni gagner entièrement ni abandonner.
 publication:
   format: scenario
-  statut: a_revoir
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-08-14'
 classement:
   classe: III
   periode: Renaissance, Ancien Régime et débuts de la modernité
@@ -43,14 +48,18 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
-revision:
-  categorie: format
-  problemes: ["La fiche condense encore plusieurs versions et reste une note de plan plutôt qu’un scénario pleinement unifié."]
-  priorites: ["Fixer une divergence, une campagne et une issue politique uniques avant de reprendre la chronologie complète."]
 editorial:
-  question_centrale: Une croisade peut-elle servir la raison d’État sans finir par la dévorer ?
-  singularite: La France ne conquiert pas Jérusalem par ferveur médiévale, mais en fait la suite calculée de la politique de Richelieu.
-  conflit_structurant: Conserver les Lieux saints exige un empire méditerranéen qui ruine l’équilibre européen recherché par la France.
+  question_centrale: >-
+    Une croisade peut-elle devenir un instrument de raison d’État sans fabriquer
+    une frontière plus coûteuse que la victoire ?
+  singularite: >-
+    Une paix allemande protectrice des princes catholiques ouvre une coalition
+    maritime pluraliste, puis un État de passages qui tient Jérusalem sans la
+    posséder entièrement.
+  conflit_structurant: >-
+    Protéger les Lieux saints impose des garanties confessionnelles, des convois
+    et des taxes qui empêchent la France d’étendre sa victoire comme de s’en
+    retirer.
   motifs:
   - idee-devenue-institution
   - empire-des-flux
