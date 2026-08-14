@@ -2,27 +2,68 @@ schema_version: 2
 numero: '126'
 slug: jesus-change-le-vin-en-eau
 titre: Jésus change le vin en eau
-resume: À Cana et à la Cène, Jésus substitue l’eau au vin et fait de l’administration hydraulique la puissance de l’Église.
+resume: >-
+  En 30, à Cana puis à Jérusalem, Jésus fait de l’eau distribuée aux vivants le signe du repas et de l’alliance, à la place du vin. L’Église bâtit sa puissance sur les fontaines, les citernes et les droits d’eau, jusqu’à faire de la charité une administration disputée.
 date_divergence: '0030'
-entites:
-  personnages:
-  - Jésus
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: Les monastères développent citernes, aqueducs, filtration, fontaines et irrigation ; l’Église gagne sa puissance en administrant l’eau plutôt que les vignobles.
+premisse_complete: >-
+  À Cana, puis lors du dernier repas de 30, Jésus substitue l’eau au vin : les jarres et la coupe deviennent l’obligation de désaltérer les vivants. Des diacres, des évêques et des monastères font de ce signe une pratique matérielle, en entretenant puits, citernes, aqueducs, fontaines et irrigation.
+
+  De l’Empire romain à la France de François Ier, l’Église hydrique tire ainsi sa légitimité et ses revenus de la garde des sources. Elle rend de réels services, conserve des savoirs et protège des communautés, mais transforme aussi l’accès à l’eau en réseau de droits, de corvées et d’obéissance. Le récit s’arrête au 31 décembre 1533, lorsque les humanistes et les vignerons commencent à opposer la coupe, le rire et le plaisir surveillé à la fontaine sacrée.
+lieux_divergence:
+  - nom: Kafr Kanna (Cana de Galilée traditionnel)
+    commune: Kafr Kanna
+    latitude: 32.7466
+    longitude: 35.342419
+  - nom: Jérusalem (Palestine romaine)
+    commune: Jérusalem
+    latitude: 31.778
+    longitude: 35.235
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: I
   periode: Antiquité
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - religieuse
+    - institutionnelle
+    - infrastructurelle
+    - sociale
+    - culturelle
+  tonalites:
+    - ambigue
 editorial:
+  question_centrale: >-
+    Un rite de partage peut-il administrer un bien vital sans transformer la charité en droit de commandement ?
+  singularite: >-
+    Le miracle inversé de Cana donne à l’Église une puissance faite de canaux, de citernes et de registres plutôt que de vignobles, puis suit les résistances que cette administration suscite jusqu’à la veille de Rabelais.
+  conflit_structurant: >-
+    Les institutions ecclésiastiques doivent financer et entretenir les eaux qui protègent les communautés, tandis que les villes, les paysans, les ingénieurs et les vignerons refusent que cette nécessité matérielle devienne une souveraineté spirituelle.
   motifs:
+  - idee-devenue-institution
+  - empire-des-flux
+  - reussite-devenue-catastrophe
+  - evangiles-divergents
   - les-jesus
   - l-eglise-hydrique
+entites:
+  personnages:
+    - Jésus
+    - Marie, mère de Jésus
+    - Pierre
+    - Marie de Magdala
+    - Jacques, frère de Jésus
+    - Paul de Tarse
+    - François Rabelais
+apport_original: >-
+  Le scénario traite l’eau non comme un simple symbole religieux, mais comme une infrastructure dont l’entretien, les droits et les pannes fabriquent la puissance de l’Église et, en retour, ses contestations politiques et culturelles.
 relations:
   variantes: []
   scenarios_apparentes: []
