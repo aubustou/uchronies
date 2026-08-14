@@ -634,12 +634,13 @@ def dossier_uchronie_depuis_chemin_git(chemin: str, racine_git: Path, source: Pa
 
 
 def dates_publication_git(source: Path) -> dict[Path, str]:
-    """Associe chaque dossier suivi à la date de sa dernière modification Git.
+    """Associe chaque scénario à la date de sa dernière modification Git.
 
-    La section « Dernières publications » suit ainsi les ajouts et reprises sans
-    exiger de mettre à jour des métadonnées manuellement. Les dossiers absents
-    d'un historique superficiel sont conservés avec une date vide afin de ne
-    pas les confondre avec les fichiers locaux encore non suivis.
+    La section « Dernières publications » suit ainsi les seules reprises du
+    texte principal (``scenario.md``), sans être affectée par la fiche, les
+    sources ou tout autre fichier du dossier. Les scénarios absents d'un
+    historique superficiel sont conservés avec une date vide afin de ne pas les
+    confondre avec les fichiers locaux encore non suivis.
     """
     try:
         racine = subprocess.run(
@@ -684,6 +685,7 @@ def dates_publication_git(source: Path) -> dict[Path, str]:
         dossier: ""
         for entree in fichiers_suivis.stdout.decode("utf-8").split("\0")
         if entree
+        if Path(entree).name == "scenario.md"
         if (dossier := dossier_uchronie_depuis_chemin_git(entree, racine_git, source)) is not None
     }
     elements = historique.stdout.decode("utf-8").split("\0")
@@ -696,6 +698,9 @@ def dates_publication_git(source: Path) -> dict[Path, str]:
         index += 3
         while index < len(elements) and elements[index]:
             chemin = elements[index].lstrip("\n")
+            if Path(chemin).name != "scenario.md":
+                index += 1
+                continue
             dossier = dossier_uchronie_depuis_chemin_git(chemin, racine_git, source)
             if dossier in dates and not dates[dossier]:
                 dates[dossier] = date

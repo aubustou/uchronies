@@ -462,10 +462,10 @@ class TestFiltrageFrise(unittest.TestCase):
             publications.group().index("Scénario développé"),
         )
 
-    def test_les_dates_git_sont_lues_sans_depende_des_dates_de_fiche(self) -> None:
-        """Le journal Git fournit la date de publication d'un dossier suivi."""
-        fiche = self.source / "01 - Antiquité" / "101 - Scénario développé" / "fiche.yaml"
-        chemin_git = fiche.relative_to(self.racine).as_posix().encode("utf-8")
+    def test_les_dates_git_sont_lues_depuis_scenario_md(self) -> None:
+        """Le journal Git fournit la date de publication du texte principal."""
+        scenario = self.source / "01 - Antiquité" / "101 - Scénario développé" / "scenario.md"
+        chemin_git = scenario.relative_to(self.racine).as_posix().encode("utf-8")
         historique = b"\0" + (b"f" * 40) + b"\0" + b"2026-08-13T10:00:00+00:00\0\n" + chemin_git + b"\0"
         with patch(
             "uchronies.site.subprocess.run",
@@ -477,7 +477,40 @@ class TestFiltrageFrise(unittest.TestCase):
         ):
             dates = dates_publication_git(self.source)
 
-        self.assertEqual(dates[fiche.parent], "2026-08-13T10:00:00+00:00")
+        self.assertEqual(dates[scenario.parent], "2026-08-13T10:00:00+00:00")
+
+    def test_les_dates_git_ignorent_les_modifications_hors_scenario_md(self) -> None:
+        """Une modification de fiche ne fait pas remonter une publication."""
+        dossier = self.source / "01 - Antiquité" / "101 - Scénario développé"
+        scenario = dossier / "scenario.md"
+        fiche = dossier / "fiche.yaml"
+        chemin_scenario = scenario.relative_to(self.racine).as_posix().encode("utf-8")
+        chemin_fiche = fiche.relative_to(self.racine).as_posix().encode("utf-8")
+        fichiers_suivis = chemin_scenario + b"\0" + chemin_fiche + b"\0"
+        historique = (
+            b"\0"
+            + (b"f" * 40)
+            + b"\0"
+            + b"2026-08-13T10:00:00+00:00\0\n"
+            + chemin_fiche
+            + b"\0\0"
+            + (b"e" * 40)
+            + b"\0"
+            + b"2026-08-10T10:00:00+00:00\0\n"
+            + chemin_scenario
+            + b"\0"
+        )
+        with patch(
+            "uchronies.site.subprocess.run",
+            side_effect=[
+                CompletedProcess([], 0, stdout=f"{self.racine}\n"),
+                CompletedProcess([], 0, stdout=fichiers_suivis),
+                CompletedProcess([], 0, stdout=historique),
+            ],
+        ):
+            dates = dates_publication_git(self.source)
+
+        self.assertEqual(dates[dossier], "2026-08-10T10:00:00+00:00")
 
     def test_la_date_d_ajout_git_suit_la_premiere_creation_de_la_fiche(self) -> None:
         """Le tri par ajout s'appuie sur la création Git de fiche.yaml."""

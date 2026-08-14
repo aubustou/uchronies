@@ -300,7 +300,7 @@ Toute valeur hors de ces listes fait échouer la validation.
 | Bloc | Champs | Notes |
 | --- | --- | --- |
 | `source_idee` | `type` (requis), `auteur`, `oeuvre`, `support`, `element` | `auteur` est requis pour `type: originale` et désigne une personne, jamais le titre d'une œuvre ; `oeuvre` et `support` décrivent une inspiration. |
-| `publication` | `format`, `statut`, `niveau_editorial` (requis), `mise_en_avant`, `date_creation`, `date_revision` | `mise_en_avant` choisit la vedette du canon et la bande voisine. « Dernières publications » suit automatiquement la dernière modification Git du dossier ; les deux dates servent de repli hors dépôt Git. |
+| `publication` | `format`, `statut`, `niveau_editorial` (requis), `mise_en_avant`, `date_creation`, `date_revision` | `mise_en_avant` choisit la vedette du canon et la bande voisine. « Dernières publications » suit automatiquement la dernière modification Git de `scenario.md` ; les deux dates servent de repli hors dépôt Git. |
 | `classement` | `classe` (requis), `periode`, `plausibilite`, `echelle`, `dominantes`, `tonalites` | `classe` est le chiffre romain de la classe — sauf `0` pour la Préhistoire ; `periode` est son libellé. |
 | `editorial` | `question_centrale`, `singularite`, `conflit_structurant`, `motifs` | `question_centrale`, `singularite` et `motifs` deviennent requis en `bibliotheque` et en `canon` ; `conflit_structurant` reste facultatif partout. |
 | `relations` | `variantes`, `scenarios_apparentes` (les deux requis, éventuellement vides) | `variantes` est orienté ; `scenarios_apparentes` est réciproque. |
