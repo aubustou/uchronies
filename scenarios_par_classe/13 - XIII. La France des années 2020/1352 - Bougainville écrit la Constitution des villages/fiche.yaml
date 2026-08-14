@@ -1,0 +1,37 @@
+schema_version: 2
+numero: '1352'
+slug: bougainville-ecrit-la-constitution-des-villages
+titre: Bougainville écrit la Constitution des villages
+resume: Après son vote pour l’indépendance, Bougainville choisit une constitution issue des clans, des villages et de l’après-guerre plutôt qu’un modèle présidentiel importé.
+date_divergence: '2027'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  La ratification du référendum de 2019 ouvre enfin l’indépendance de Bougainville, mais la nouvelle République refuse de copier
+  une présidence forte ou un parlement hérité des administrations coloniales. Sa constituante part des compromis forgés après la
+  guerre civile : clans, villages, gouvernement autonome, autorités coutumières et institutions modernes doivent chacun pouvoir
+  bloquer le retour à la violence. Le XXIe siècle voit ainsi naître un État qui ne reçoit pas automatiquement la grammaire
+  constitutionnelle du XXe. Les voisins du Pacifique et les organisations internationales viennent observer si cette architecture
+  peut protéger une paix fragile sans la convertir en folklore.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - optimiste
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Faire de l’indépendance presque acquise le prélude à une expérience constitutionnelle plutôt qu’à un changement de drapeau.

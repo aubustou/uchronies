@@ -1,0 +1,37 @@
+schema_version: 2
+numero: '1356'
+slug: les-etats-reglent-l-heure
+titre: Les États règlent l’heure
+resume: Après l’exemple de Samoa, des petits États font du temps civil un instrument de souveraineté et les entreprises réclament des zones temporelles franches.
+date_divergence: '2026'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le vendredi supprimé par Samoa en 2011 cesse d’être une curiosité géographique et devient un précédent diplomatique. De petits
+  États réorganisent délibérément leurs semaines, décalent leurs week-ends, choisissent des heures nationales inhabituelles ou
+  imposent des cycles de travail propres. Chaque mesure est juridiquement modeste mais elle révèle que l’heure civile est aussi un
+  attribut de souveraineté. Les multinationales, dont les flux comptables et logistiques supportent mal ces différences,
+  réclament bientôt des zones temporelles franches. Le XXIe siècle découvre que les États ne gouvernent pas seulement le
+  territoire : ils déterminent aussi, dans des limites très concrètes, ce que signifie aujourd’hui.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - politique
+  - economique
+  - sociale
+  tonalites:
+  - ambigue
+  - satirique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Traiter les choix calendaires et horaires comme une géopolitique ordinaire plutôt que comme une excentricité nationale.

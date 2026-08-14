@@ -1,0 +1,37 @@
+schema_version: 2
+numero: '165'
+slug: les-reines-chamanes-fondent-le-japon
+titre: Les reines chamanes fondent le Japon
+resume: >-
+  Le modèle de Himiko s’impose : le Japon primitif sépare durablement souveraineté sacrée féminine et gouvernement administratif masculin.
+date_divergence: '0240'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Les successeurs de Himiko transforment sa formule de pouvoir en règle dynastique. Une reine chamane incarne la souveraineté
+  sacrée et accomplit les rites qui garantissent l’ordre du pays, tandis qu’un parent masculin dirige les affaires militaires et
+  administratives. Ce n’est pas une succession occasionnelle d’impératrices, mais une constitution duale qui s’enracine avant
+  l’écriture des chroniques japonaises. Mille ans plus tard, le shogun ne peut pas prétendre remplacer l’empereur : il apparaît
+  comme l’évolution logique de l’ancien frère de la reine, ministre héréditaire d’une souveraine sacrée.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - religieuse
+  - sociale
+  tonalites:
+  - ambigue
+  - epique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Reprendre Himiko comme matrice institutionnelle, et non comme l’exception féminine d’une monarchie ultérieurement masculine.

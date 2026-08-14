@@ -1,0 +1,36 @@
+schema_version: 2
+numero: '170'
+slug: elagabal-impose-son-soleil-a-rome
+titre: Élagabal impose son soleil à Rome
+resume: Élagabal survit à 222 et place durablement son dieu solaire syrien au sommet d’un panthéon romain réorganisé.
+date_divergence: '0222'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Élagabal déjoue le complot qui devait l’assassiner et apprend à gouverner sans abandonner la pierre sacrée d’Émèse. Son dieu
+  solaire n’abolit pas les vieux cultes romains ; il les subordonne progressivement, réforme les collèges et donne au prince un
+  rôle de grand ordonnateur religieux. Rome expérimente ainsi, trente ans avant Constantin, une centralisation cultuelle autour
+  d’un dieu syrien importé. Le monothéisme impérial qui peut en résulter est graduel, composite et bordélique : il offre au
+  christianisme un rival institutionnel inattendu au lieu d’un simple paganisme en déclin.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - epique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Faire d’Élagabal l’initiateur d’une hiérarchie cultuelle romaine, sans lui attribuer un impossible monothéisme pur.

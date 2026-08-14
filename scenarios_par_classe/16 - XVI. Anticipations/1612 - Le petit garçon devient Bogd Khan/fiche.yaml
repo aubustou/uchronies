@@ -1,0 +1,37 @@
+schema_version: 2
+numero: '1612'
+slug: le-petit-garcon-devient-bogd-khan
+titre: Le petit garçon devient Bogd Khan
+resume: En 2040, le Xe Jebtsundamba Khutuktu devenu adulte reçoit une fonction de médiation, puis la Mongolie rouvre la question de son titre de Khan.
+date_divergence: '2040'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Une crise politique conduit la Mongolie à confier une médiation constitutionnelle au Xe Jebtsundamba Khutuktu, désormais adulte
+  et immensément populaire. La fonction devient une régence cérémonielle, puis des juristes ressortent les actes de 1911 et posent
+  la question que personne ne voulait entendre : pourquoi le Bogd ne serait-il plus Khan, alors qu’un de ses prédécesseurs fut le
+  souverain de la Mongolie ? La querelle devient immédiatement sino-mongole. Pékin, qui prétend contrôler le régime des
+  réincarnations bouddhiques tibétaines, ne peut traiter la restauration d’une fonction mongole comme une affaire intérieure
+  anodine. Un enfant réincarné devient le centre d’une crise constitutionnelle internationale.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: regionale
+  dominantes:
+  - politique
+  - religieuse
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - epique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Partir de l’incarnation actuelle d’une fonction réellement monarchique dans le passé pour bâtir une crise de succession entièrement contemporaine.

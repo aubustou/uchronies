@@ -1,0 +1,36 @@
+schema_version: 2
+numero: '169'
+slug: shapur-se-convertit-a-mani
+titre: Shapur se convertit à Mani
+resume: Shapur Ier adopte le manichéisme et donne à une religion missionnaire un empire avant que le christianisme n’obtienne Constantin.
+date_divergence: '0242'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Mani ne reçoit pas seulement la tolérance de Shapur Ier : il obtient sa conversion et l’appui de la monarchie sassanide. La
+  nouvelle religion se présente déjà comme l’accomplissement universel des révélations antérieures ; avec l’Empire perse, elle
+  acquiert des routes, des scribes et une diplomatie à l’échelle de l’Eurasie. Un siècle avant Constantin, le christianisme doit
+  donc rivaliser avec une foi missionnaire soutenue par l’autre grand empire du monde romain. La frontière romano-perse devient
+  une frontière confessionnelle aussi profonde qu’une rivalité militaire.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - politique
+  - culturelle
+  tonalites:
+  - epique
+  - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Donner au manichéisme la protection d’un empire concurrent de Rome avant la conversion de Constantin.

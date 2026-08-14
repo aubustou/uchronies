@@ -1,0 +1,36 @@
+schema_version: 2
+numero: '172'
+slug: meroe-devient-l-egale-de-rome
+titre: Méroé devient l’égale de Rome
+resume: Rome reconnaît Kush comme son égal méridional après Amanirenas, faisant de Méroé une puissance arbitrale durable en Haute-Égypte.
+date_divergence: '-0021'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Après la guerre menée par Amanirenas, Rome ne se contente pas de renoncer à annexer Kush : elle conclut un traité solennel qui
+  reconnaît Méroé comme son égal méridional et garantit ses intérêts en Haute-Égypte. Ce précédent fonde une diplomatie nilotique
+  durable. À chaque crise romaine, les Kandakes et leurs successeurs peuvent arbitrer, intervenir ou fermer les routes du sud.
+  L’histoire méditerranéenne apprend à compter avec une grande monarchie africaine, non comme avec une périphérie de l’Égypte,
+  mais comme avec l’un des États qui déterminent son destin.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - militaire
+  - economique
+  tonalites:
+  - epique
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Fonder une centralité africaine méditerranéenne sur une reconnaissance diplomatique plutôt que sur une conquête de l’Égypte.

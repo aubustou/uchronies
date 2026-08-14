@@ -1,0 +1,37 @@
+schema_version: 2
+numero: '1350'
+slug: la-france-acquitte-sa-dette-aux-dieux
+titre: La France acquitte sa dette aux dieux
+resume: Une tradition néo-druidique fait des sacrifices de condamnés un rite national préalable aux guerres et opérations militaires majeures.
+date_divergence: '2028'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Une tradition néo-druidique, nourrie des descriptions antiques de sacrifices gaulois, devient une institution nationale. Avant
+  toute guerre ou opération militaire majeure, l’État sacrifie des criminels condamnés afin d’acquitter une dette due aux dieux et,
+  selon la justification administrative moderne, de protéger simultanément l’arrière de ses individus les plus dangereux. Les
+  juristes ne savent jamais si le rite a été inventé par César, reconstruit par les romantiques ou authentifié par la République.
+  C’est cette ambiguïté qui le rend redoutable : la France finit par rendre vraie une tradition gauloise peut-être largement
+  fabriquée par les textes qui prétendaient la décrire.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - politique
+  - religieuse
+  - sociale
+  tonalites:
+  - tragique
+  - satirique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Faire porter l’horreur sur l’authentification rétroactive d’une tradition, plutôt que sur un simple retour au paganisme.

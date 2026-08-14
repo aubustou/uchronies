@@ -1,0 +1,37 @@
+schema_version: 2
+numero: '1614'
+slug: les-cinq-compagnies
+titre: Les cinq Compagnies
+resume: En 2040, cinq entreprises possèdent les infrastructures dont dépendent les armées et forcent le droit international à reconnaître des quasi-souverains privés.
+date_divergence: '2040'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le veto opérationnel exercé par SpaceX sur certains usages militaires de Starlink ne reste pas une anomalie ukrainienne. En
+  2040, cinq entreprises contrôlent respectivement des réseaux satellitaires, des systèmes d’IA militaire, des câbles
+  sous-marins, des centres de données et des réseaux de drones dont dépendent directement des armées nationales. Elles ne vendent
+  plus seulement un service : elles décident où, quand et dans quelles limites une guerre peut utiliser ses propres
+  communications. Le droit international invente une catégorie qui ressemble dangereusement à la Compagnie des Indes, avec
+  satellites, logiciels et contrats de maintenance à la place des régiments coloniaux.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - militaire
+  - politique
+  - infrastructurelle
+  tonalites:
+  - ambigue
+  - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Prendre au sérieux le veto technique privé comme une prérogative internationale, pas comme une simple dépendance commerciale.

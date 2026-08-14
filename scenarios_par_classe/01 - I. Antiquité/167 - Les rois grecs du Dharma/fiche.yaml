@@ -1,0 +1,36 @@
+schema_version: 2
+numero: '167'
+slug: les-rois-grecs-du-dharma
+titre: Les rois grecs du Dharma
+resume: Les successeurs de Ménandre revendiquent le bouddhisme et font d’une dynastie hellénistique la première grande monarchie grecque du Dharma.
+date_divergence: '-0140'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Les héritiers de Ménandre Ier cessent de traiter ses dialogues avec Nāgasena comme une curiosité de cour et assument pleinement
+  une monarchie bouddhique grecque. Leurs chancelleries traduisent les débats du Dharma dans les formes philosophiques
+  hellénistiques ; leurs images rapprochent les héros grecs, les dieux locaux et les protecteurs bouddhiques. Ils ne reconquièrent
+  pas l’Inde au nom d’Alexandre : ils inventent, entre Bactriane et Pendjab, une légitimité où le roi grec est le garant d’une loi
+  universelle indienne. Cette expérience donne aux échanges intellectuels entre Méditerranée et Asie un centre d’État durable.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - culturelle
+  - politique
+  tonalites:
+  - epique
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Transformer la mémoire bouddhique de Ménandre en programme dynastique plutôt qu’en conversion individuelle incertaine.

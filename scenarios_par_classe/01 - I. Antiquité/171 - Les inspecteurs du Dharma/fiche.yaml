@@ -1,0 +1,35 @@
+schema_version: 2
+numero: '171'
+slug: les-inspecteurs-du-dharma
+titre: Les inspecteurs du Dharma
+resume: Les Maurya durent et font du Dharma une compétence administrative supraconfessionnelle, à côté de l’impôt et de la justice.
+date_divergence: '-0232'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Après Ashoka, les Maurya ne s’effondrent pas. Ses responsables du Dharma deviennent en trois siècles un corps de fonctionnaires
+  capable d’inspecter les abus, de concilier les communautés et de diffuser une morale impériale qui ne se confond plus entièrement
+  avec le bouddhisme. Routes, impôts, tribunaux et conduite publique forment les quatre domaines d’un même État. Les souverains
+  ultérieurs de l’Inde ne découvrent pas la tolérance comme une innovation exceptionnelle : ils héritent d’une bureaucratie
+  ancienne chargée de définir ce qu’est une bonne vie commune.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - institutionnelle
+  - religieuse
+  - politique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Partir de la fonction réelle des agents du Dharma pour imaginer une administration morale, et non un empire simplement pacifié.

@@ -1,0 +1,36 @@
+schema_version: 2
+numero: '1358'
+slug: touba-devient-le-modele
+titre: Touba devient le modèle
+resume: L’État laïque sénégalais reconnaît des municipalités confessionnelles à charte particulière et fait de Touba un précédent plutôt qu’une exception.
+date_divergence: '2027'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le Sénégal ne se théocratise pas. Il reconnaît toutefois, sous la garantie des droits fondamentaux nationaux, des municipalités
+  confessionnelles dotées d’une charte particulière. Touba, ville spirituelle mouride où la confrérie exerce déjà une autorité
+  urbaine singulière, devient le premier modèle de ce statut. Son administration propre n’en fait pas un État indépendant, mais
+  une Rome sans souveraineté internationale, capable d’organiser sa vie sociale, son patrimoine et ses rapports avec la
+  République. D’autres confréries demandent ensuite la même reconnaissance, et le Sénégal doit inventer un pluralisme territorial
+  qui ne confonde ni laïcité, ni uniformité, ni abandon de l’État.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - institutionnelle
+  - politique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Explorer une autonomie confessionnelle urbaine reconnue par un État laïque sans la réduire à une sécession.

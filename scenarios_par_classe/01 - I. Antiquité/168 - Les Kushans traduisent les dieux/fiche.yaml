@@ -1,0 +1,36 @@
+schema_version: 2
+numero: '168'
+slug: les-kushans-traduisent-les-dieux
+titre: Les Kushans traduisent les dieux
+resume: Les Kushans font de la traduction entre dieux, langues et cosmologies une fonction officielle de leur monarchie impériale.
+date_divergence: '0127'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Sous Kanishka, l’empire koushan décide que son mélange grec, iranien et indien n’est pas une tolérance provisoire mais une
+  fonction de l’État. Chaque grande population conserve ses dieux, tandis que les chancelleries et les temples impériaux
+  établissent des équivalences, financent les traductions et organisent un panthéon officiel en plusieurs langues. L’empereur ne
+  choisit pas un culte contre les autres : il se donne pour mission de rendre leurs cosmologies commensurables. Cette monarchie de
+  traducteurs transforme les routes d’Asie centrale en laboratoire politique de l’universalisme religieux.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - culturelle
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - epique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Dépasser la simple tolérance impériale par un État qui fait de l’équivalence entre dieux son métier.

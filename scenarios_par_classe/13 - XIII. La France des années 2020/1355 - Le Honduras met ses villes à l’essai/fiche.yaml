@@ -1,0 +1,37 @@
+schema_version: 2
+numero: '1355'
+slug: le-honduras-met-ses-villes-a-l-essai
+titre: Le Honduras met ses villes à l’essai
+resume: Le Honduras impose que plusieurs idéologies puissent créer des ZEDE concurrentes et devient le laboratoire institutionnel observé par le monde entier.
+date_divergence: '2027'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Au lieu d’abolir ou de sanctuariser l’expérience de Próspera, le Honduras impose que les zones d’emploi et de développement
+  économique soient pluralistes. Une zone libertarienne, une zone coopérative, une zone syndicale, une ville technocratique et une
+  zone soumise au droit ordinaire reçoivent les mêmes contraintes nationales de droits fondamentaux et de transparence. Vingt ans
+  plus tard, le pays possède des expériences institutionnelles concurrentes réalisées dans des conditions économiques proches.
+  Les investisseurs, syndicats, chercheurs et opposants viennent moins chercher un paradis idéologique qu’un résultat
+  comparatif : quelle ville tient ses promesses, pour qui, et à quel prix ?
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: regionale
+  dominantes:
+  - politique
+  - economique
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - satirique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Déplacer l’expérience ZEDE du succès libertarien vers une compétition observable entre institutions incompatibles.

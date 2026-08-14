@@ -1,0 +1,36 @@
+schema_version: 2
+numero: '163'
+slug: hanzhong-devient-le-tibet-taoiste
+titre: Hanzhong devient le Tibet taoïste
+resume: En 215, Cao Cao échoue à soumettre Zhang Lu ; Hanzhong devient une théocratie taoïste durable entre les dynasties chinoises.
+date_divergence: '0215'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  La campagne de Cao Cao contre Zhang Lu échoue et les Maîtres célestes conservent Hanzhong. Leur petit État ne conquiert pas la
+  Chine : il survit, négocie avec les dynasties et perfectionne ses communautés religieuses, ses registres et ses formes de
+  gouvernement. Après trois siècles, il devient impossible de soutenir que l’État impérial confucéen est la seule forme
+  politiquement chinoise possible. Les empereurs doivent compter avec une théocratie taoïste enracinée, refuge des dissidents et
+  partenaire indispensable des puissances qui veulent traverser l’intérieur du pays.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - epique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Faire d’un État religieux taoïste minoritaire une tradition chinoise concurrente plutôt qu’une parenthèse vaincue.
