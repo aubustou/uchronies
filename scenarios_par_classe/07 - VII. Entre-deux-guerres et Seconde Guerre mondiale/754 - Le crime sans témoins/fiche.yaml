@@ -1,14 +1,15 @@
 schema_version: 2
-numero: '754'
+numero: "754"
 slug: le-crime-sans-temoins
 titre: Le crime sans témoins
-resume: La Shoah est commise, mais une paix de compromis en 1945 permet au Reich d'en détruire les preuves et prive le monde de la libération des camps.
-date_divergence: '1943'
-entites:
-  personnages:
-    - "Adolf Hitler"
-    - "Joseph Staline"
-precision_date: annee
+resume: >-
+  En juillet 1943, la mort de Staline paralyse la conduite stratégique soviétique.
+  Après l’échec coûteux d’un débarquement en Normandie, les Alliés occidentaux
+  signent à Stockholm une paix de compromis avec un Reich qui conserve une partie
+  de l’Est ; Auschwitz n’est jamais libéré et les survivants doivent reconstruire
+  pendant des décennies la preuve du génocide.
+date_divergence: "1943-07-14"
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
@@ -18,14 +19,35 @@ premisse_complete: >-
   en 1945 avec les Alliés occidentaux. Le génocide a eu lieu, mais aucun libérateur
   n'atteint Auschwitz : les survivants doivent lutter pendant des décennies pour faire
   reconnaître un crime que les nazis ont pu maquiller et nier.
+lieux_divergence:
+  - nom: "Kountsevo, Moscou, URSS"
+    latitude: 55.7323
+    longitude: 37.4515
 publication:
   format: scenario
   statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: "2026-08-14"
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: europeenne
+  dominantes: [militaire, politique, sociale, institutionnelle]
+  tonalites: [tragique, ambigue]
+entites:
+  personnages:
+    - "Adolf Hitler"
+    - "Joseph Staline"
+    - "Georgui Joukov"
+    - "Viatcheslav Molotov"
+    - "Lavrenti Beria"
+    - "Georgui Malenkov"
+    - "Winston Churchill"
+    - "Franklin D. Roosevelt"
+    - "Harry S. Truman"
+    - "Heinrich Himmler"
 relations:
   variantes: []
   scenarios_apparentes: []
