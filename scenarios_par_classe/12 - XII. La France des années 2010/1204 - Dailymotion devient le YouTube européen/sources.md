@@ -1,0 +1,7 @@
+- « [Dailymotion : Montebourg assure avoir décidé avec Moscovici](https://www.cnews.fr/politique/2013-05-02/dailymotion-montebourg-assure-avoir-decide-avec-moscovici-456603) », AFP, 2 mai 2013.
+- Patrick Fluckiger, « [Dailymotion : le cocorico devient couac](https://www.leprogres.fr/economie/2013/05/02/dailymotion-le-cocorico-devient-couac) », *Le Progrès*, 2 mai 2013.
+- « [Après les pressions d’Arnaud Montebourg, Yahoo renonce à acquérir Dailymotion](https://www.lemonde.fr/technologies/article/2013/05/02/apres-les-pressions-d-arnaud-montebourg-yahoo-renonce-a-acquerir-dailymotion_3169803_651865.html) », *Le Monde*, 2 mai 2013.
+- [Contacter les ministères économiques et financiers](https://www.economie.gouv.fr/contact), ministère de l’Économie et des Finances : adresse de Bercy et accès au site, consulté le 14 août 2026.
+- [A Digital Single Market Strategy for Europe](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A52015DC0192), Commission européenne, 6 mai 2015.
+- [Directive (UE) 2018/1808 sur les services de médias audiovisuels](https://eur-lex.europa.eu/eli/dir/2018/1808/oj/eng), Parlement européen et Conseil, 14 novembre 2018.
+- [Eurovision Song Contest website gets a makeover](https://www.ebu.ch/news/2013/04/eurovision-song-contest-website), Union européenne de radio-télévision, avril 2013.
