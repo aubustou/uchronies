@@ -1,0 +1,11 @@
+# Sources et repères
+
+- Bibliothèque nationale de France, « [Éditions originales et épreuves corrigées](https://www.bnf.fr/fr/editions-originales-et-epreuves-corrigees) » : première édition conservée des œuvres de Villon, Paris, 1489.
+- Delphine Pezzali, « [Le fonds François Villon à la Bibliothèque historique de la Ville de Paris](https://www.enssib.fr/bibliotheque-numerique/documents/63983-le-fonds-francois-villon-a-la-bibliotheque-historique-de-la-ville-de-paris.pdf) », mémoire d’étude, Enssib, 2016 : arrêt du Parlement du 5 janvier 1463 commuant la pendaison en dix ans de bannissement ; ce sont les derniers faits judiciaires certains avant la disparition du poète.
+- Archives de Paris, « [État civil reconstitué (XVIe-1859)](https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-reconstitue-xvie-1859) » : destruction de l’état civil parisien en 1871 et reconstitution seulement partielle.
+- Archives de Paris, « [Commune de Paris](https://archives.paris.fr/recherches/presentation-des-fonds/administration-communale/commune-de-paris) » : dispersion et destruction d’une part importante des archives de la Commune pendant les combats et la Semaine sanglante.
+- Assemblée nationale, « [1894-1906 — L’affaire Dreyfus](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/l-affaire-dreyfus) » : procès de 1894, remise illégale d’un dossier secret au conseil de guerre et crise républicaine qui s’ensuit.
+- Direction générale de la sécurité extérieure, « [La naissance du SDECE (1945)](https://www.dgse.gouv.fr/fr/la-dgse/nos-actualites/la-naissance-du-sdece-1945) » : création du SDECE le 28 décembre 1945 et transformation en DGSE en 1982.
+- Vie publique, Conseil d’État, « [Le numérique et les droits fondamentaux](https://medias.vie-publique.fr/data_storage_s3/rapport/pdf/144000541.pdf) », 2014, p. 67-70 : projet SAFARI, encadrement des interconnexions, loi du 6 janvier 1978 et création de la CNIL.
+
+Les personnes, réseaux, lois, opérations et institutions désignés dans le scénario comme « le Pli », « l’Office des survivances », « la Chambre des concordances », « le protocole Montfaucon » ou « les Carnets gris » relèvent de la branche fictive. Les dates historiques servent de contraintes, non de preuves de ces éléments imaginaires.
