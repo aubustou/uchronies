@@ -356,10 +356,10 @@ selection:
 ```
 
 `type` est un libellé éditorial facultatif, affiché sur la vignette du motif
-de l’accueil : par exemple `Diptyque`, `Triptyque` ou `Cycle`. Il prévaut sur
-le libellé déduit de la sélection : deux, trois ou quatre scénarios donnent
-respectivement « Diptyque », « Triptyque » et « Tétralogie », cinq ou plus
-« Cycle ». Sans sélection, la vignette affiche « Motif structurant ».
+de l’accueil : par exemple `Diptyque`, `Triptyque` ou `Cycle`. Il ne se déduit
+pas de la taille de la sélection : on le réserve aux scénarios qui forment une
+continuité de lecture ou de production. Les autres regroupements restent des
+« Motifs structurants ».
 
 `redirections` est facultatif : il contient les identifiants des anciennes
 collections dont les URL `collections/<id>.html` doivent être redirigées vers

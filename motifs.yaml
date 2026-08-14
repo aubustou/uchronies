@@ -29,6 +29,20 @@
     role: L’orbite devient une infrastructure souveraine.
   redirections:
   - empires-des-flux
+- id: du-panama-a-l-orbite
+  titre: La Compagnie universelle des infrastructures
+  question: Comment le contrôle d’un passage maritime ouvre-t-il à la France le contrôle de l’accès à l’orbite ?
+  resume: Du canal de Panama à Kourou, une même compagnie française transforme les passages du monde en infrastructures souveraines.
+  type: Diptyque
+  presentation: chronologique
+  niveau_editorial: atelier
+  selection:
+  - scenario: ferdinand-de-lesseps-reussit-le-canal-de-panama
+    position: 1
+    role: Le canal fonde une compagnie maîtresse des passages mondiaux.
+  - scenario: la-compagnie-universelle-des-infrastructures-developpe-lascenseur-spatial-a-kourou
+    position: 2
+    role: L’héritière du canal fait de l’orbite une infrastructure française.
 - id: centre-contre-peripherie
   titre: Centre contre périphérie
   question: Où se tient le pouvoir lorsque le centre cesse d’être évident ?
@@ -85,6 +99,7 @@
   question: L’homme produit-il les événements, ou les événements produisent-ils l’homme ?
   resume: Deux hypothèses opposées examinent si une personne exceptionnelle impose le cours des événements, ou si une crise
     la fabrique.
+  type: Diptyque
   presentation: miroir
   niveau_editorial: atelier
   selection:
@@ -96,6 +111,21 @@
     role: La crise produit sa figure providentielle.
   redirections:
   - deux-theories-de-l-homme-providentiel
+- id: les-deux-pesquet
+  titre: Un homme dans l’espace
+  question: Que devient la présence française dans l’espace lorsque Thomas Pesquet y est retenu — par accident ou par choix ?
+  resume: Deux futurs en miroir où l’orbite transforme Thomas Pesquet en enjeu national, puis en question politique.
+  couverture: un-homme-dans-lespace.png
+  type: Diptyque
+  presentation: miroir
+  niveau_editorial: atelier
+  selection:
+  - scenario: thomas-pesquet-ne-peut-pas-revenir-sur-terre
+    position: 1
+    role: L’accident fait de l’astronaute un enjeu national.
+  - scenario: thomas-pesquet-ne-veut-pas-revenir-sur-terre
+    position: 2
+    role: Le refus de revenir fait de l’astronaute un dissident.
 - id: etat-et-impossible
   titre: L’État et l’impossible
   question: Jusqu’où un État peut-il devenir efficace sans devenir autre chose qu’un État ?
@@ -158,6 +188,7 @@
   question: Que devient le monde lorsque la mer cesse d’être une infrastructure fiable ?
   resume: Après la prolifération de mines autonomes, l’humanité réorganise ses routes, ses réseaux et ses souverainetés autour
     d’une mer devenue impraticable.
+  type: Cycle
   presentation: chronologique
   niveau_editorial: atelier
   selection:
@@ -270,6 +301,7 @@
   question: Que devient l'imaginaire mondial quand Dune, et non Star Wars, lui apprend à rêver ?
   resume: Une trilogie impossible devient la matrice de la science-fiction populaire, puis déplace les références politiques
     et la géographie morale de la culture occidentale.
+  type: Cycle
   presentation: chronologique
   niveau_editorial: atelier
   couverture: le-monde-selon-dune.png
@@ -328,6 +360,7 @@
   titre: L’Église hydrique
   question: Que devient le christianisme lorsque l’eau, plutôt que le vin, organise son culte et sa puissance ?
   resume: De Cana réécrit aux contestations bachique et poétique de la Renaissance, une Église de l’eau transforme les manières de croire, de célébrer et de gouverner.
+  type: Cycle
   presentation: chronologique
   niveau_editorial: atelier
   selection:
