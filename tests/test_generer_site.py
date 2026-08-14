@@ -407,14 +407,21 @@ class TestFiltrageFrise(unittest.TestCase):
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            script = (sortie / "assets" / "app.js").read_text(encoding="utf-8")
 
         self.assertIn("Le canon", accueil)
-        self.assertIn('class="vedette"', accueil)
+        self.assertIn('class="canon-diapositive vedette"', accueil)
+        self.assertIn('class="carrousel-piste" id="canon-piste"', accueil)
+        self.assertIn("data-carrousel-precedent", accueil)
+        self.assertIn("data-carrousel-suivant", accueil)
+        self.assertIn("document.querySelectorAll('.carrousel-canon')", script)
         self.assertIn("Scénario développé", accueil)
         for precedent, suivant in (('id="canon"', 'id="parcours"'), ('id="parcours"', 'id="catalogue"')):
             self.assertLess(accueil.index(precedent), accueil.index(suivant))
         self.assertIn('data-niveau="canon"', accueil)
         self.assertIn('data-filtre="periode"', accueil)
+        self.assertIn('id="ordre-catalogue"', accueil)
+        self.assertIn("function appliqueOrdreCatalogue()", script)
         self.assertIn('id="tirage-aleatoire"', accueil)
 
     def test_les_dernieres_publications_suivent_les_modifications_git(self) -> None:

@@ -1190,12 +1190,12 @@ class Rendu:
 <span class="tuile-texte"><span class="meta">N<sup>o</sup> {html.escape(uchronie.identifiant)} <span class="meta-date">— {self.date_courte(uchronie)}</span></span>
 <span class="tuile-titre">{html.escape(uchronie.titre)}</span></span></a>"""
 
-    def tuile_vedette(self, uchronie: Uchronie) -> str:
-        """Grande vignette d'ouverture du canon."""
+    def tuile_vedette(self, uchronie: Uchronie, classe: str = "vedette") -> str:
+        """Grande vignette d'ouverture du canon, réutilisable dans le carrousel."""
         question = (
             f'<p class="question">{html.escape(uchronie.question_centrale)}</p>' if uchronie.question_centrale else ""
         )
-        return f"""<a class="vedette" href="{self.lien_fiche(uchronie)}">
+        return f"""<a class="{classe}" href="{self.lien_fiche(uchronie)}">
 <span class="vedette-visuel">{self.image(uchronie, "vedette-image", "")}{self.badge_niveau(uchronie)}</span>
 <span class="vedette-texte"><span class="meta">Scénario {html.escape(uchronie.identifiant)} · {html.escape(uchronie.classe)} <span class="meta-date">— {self.date_courte(uchronie)}</span></span>
 <span class="vedette-titre">{html.escape(uchronie.titre)}</span>
@@ -1232,7 +1232,7 @@ class Rendu:
 
 
 def section_canon(rendu: Rendu, uchronies: list[Uchronie]) -> str:
-    """Rend le noyau canonique et les scénarios qui l'entourent."""
+    """Rend le noyau canonique dans un carrousel pilotable au clavier et au toucher."""
     canon = [uchronie for uchronie in uchronies if uchronie.niveau == "canon"]
     if not canon:
         return ""
@@ -1242,9 +1242,18 @@ def section_canon(rendu: Rendu, uchronies: list[Uchronie]) -> str:
     bandeaux = (
         f'<div class="bandeaux">{"".join(rendu.bandeau(uchronie) for uchronie in proches[:8])}</div>' if proches else ""
     )
+    diapositives = "".join(
+        rendu.tuile_vedette(uchronie, "canon-diapositive vedette" if index == 0 else "canon-diapositive")
+        for index, uchronie in enumerate([vedette, *autres])
+    )
+    navigation = f"""<div class="carrousel-navigation">
+<button class="carrousel-controle" type="button" data-carrousel-precedent aria-controls="canon-piste">Précédent</button>
+<output class="carrousel-position" aria-live="polite">1 / {len(canon)}</output>
+<button class="carrousel-controle" type="button" data-carrousel-suivant aria-controls="canon-piste">Suivant</button></div>"""
     return f"""<section class="section" id="canon">
 <div class="section-tete"><h2>Le canon</h2><p>Le cœur du corpus — les divergences les plus travaillées.</p><span class="compteur">{len(canon)} scénario(s)</span></div>
-<div class="grille-canon">{rendu.tuile_vedette(vedette)}{"".join(rendu.tuile_canon(uchronie) for uchronie in autres[:7])}</div>
+<div class="carrousel-canon" role="region" aria-roledescription="carrousel" aria-label="Scénarios canoniques">
+<div class="carrousel-piste" id="canon-piste" tabindex="0">{diapositives}</div>{navigation}</div>
 {bandeaux}</section>"""
 
 
@@ -1367,6 +1376,7 @@ def barre_filtres_html(
     libelle_compteur: str,
     avec_disponibles: bool = True,
     personnages: Sequence[str] = (),
+    avec_ordre: bool = False,
 ) -> str:
     """Rend la barre partagée par le catalogue et l'atelier : recherche, facettes et compteur vivant.
 
@@ -1377,11 +1387,17 @@ def barre_filtres_html(
     etiquette = (
         '<label for="filtre-disponibles" class="filtre">Scénarios disponibles</label>' if avec_disponibles else ""
     )
+    ordre = (
+        '<button class="filtre ordre-catalogue" id="ordre-catalogue" type="button" '
+        'aria-pressed="false">Divergences : anciennes d’abord</button>'
+        if avec_ordre
+        else ""
+    )
     filtre_personnage = filtre_personnage_html(personnages)
     return (
         f'{bascule}<div class="outils"><input id="recherche" type="search" '
         f'aria-label="Rechercher un scénario" placeholder="{html.escape(placeholder, quote=True)}">'
-        f"{filtre_personnage}{etiquette}</div>"
+        f"{filtre_personnage}{etiquette}{ordre}</div>"
         f'<div class="chips">{"".join(chips_html(groupe) for groupe in groupes)}'
         f'<output class="chips-sortie" data-libelle="{html.escape(libelle_compteur, quote=True)}"></output></div>'
     )
@@ -1425,7 +1441,7 @@ def section_catalogue(rendu: Rendu, uchronies: list[Uchronie], classes: list[str
     ]
     return f"""<section class="section" id="catalogue">
 <div class="section-tete"><h2>Catalogue intégral</h2><p>Les {len(uchronies)} fiches du corpus, filtrables par niveau éditorial, période et personnage.</p></div>
-{barre_filtres_html(groupes, "Rechercher : Minitel, Commune, nucléaire…", "scénario(s)", personnages=personnages_filtres(uchronies))}
+{barre_filtres_html(groupes, "Rechercher : Minitel, Commune, nucléaire…", "scénario(s)", personnages=personnages_filtres(uchronies), avec_ordre=True)}
 {sections_par_classe_html(rendu, uchronies, classes)}</section>"""
 
 

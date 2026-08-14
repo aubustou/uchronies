@@ -19,8 +19,10 @@ const friseDebut=document.querySelector('#frise-debut');
 const friseFin=document.querySelector('#frise-fin');
 const friseSortie=document.querySelector('#frise-sortie');
 const catalogueSortie=document.querySelector('.chips-sortie');
+const ordreCatalogue=document.querySelector('#ordre-catalogue');
 const chips=[...document.querySelectorAll('.chip')];
 const selection={};
+let ordreChronologique=1;
 chips.forEach(chip=>{ if(chip.getAttribute('aria-pressed')==='true') selection[chip.dataset.filtre]=chip.dataset.valeur; });
 document.querySelector('.frise-rail')?.removeAttribute('aria-hidden');
 
@@ -71,6 +73,33 @@ function appliqueFiltres() {
   if(catalogueSortie) catalogueSortie.textContent=`${visibles} ${catalogueSortie.dataset.libelle||'scénario(s)'}`;
   appliqueFiltresCarte();
 }
+function compareCartes(a,b) {
+  const ecart=Number(a.dataset.anneeDivergence)-Number(b.dataset.anneeDivergence);
+  if(ecart) return ordreChronologique*ecart;
+  return ordreChronologique*(Number(a.dataset.numero)-Number(b.dataset.numero));
+}
+function appliqueOrdreCatalogue() {
+  if(!ordreCatalogue) return;
+  const catalogue=document.querySelector('#catalogue');
+  const classes=[...document.querySelectorAll('#catalogue .classe')];
+  function premiereAnnee(classe) {
+    const annees=[...classe.querySelectorAll('.carte')].map(carte=>Number(carte.dataset.anneeDivergence));
+    return annees.length?Math.min(...annees):Infinity;
+  }
+  classes.forEach(classe=>{
+    const grille=classe.querySelector('.grille');
+    if(!grille) return;
+    [...grille.querySelectorAll('.carte')].sort(compareCartes).forEach(carte=>grille.append(carte));
+  });
+  classes.sort((a,b)=>{
+    const ecart=premiereAnnee(a)-premiereAnnee(b);
+    return Number.isFinite(ecart)?ordreChronologique*ecart:0;
+  }).forEach(classe=>catalogue.append(classe));
+  ordreCatalogue.setAttribute('aria-pressed',String(ordreChronologique===-1));
+  ordreCatalogue.textContent=ordreChronologique===1
+    ?'Divergences : anciennes d’abord'
+    :'Divergences : récentes d’abord';
+}
 function appliqueFiltresCarte() {
   document.querySelectorAll('.repere-carte').forEach(repere=>{
     repere.hidden=!correspondAuxFiltres(repere,repere.dataset.recherche);
@@ -93,6 +122,11 @@ chips.forEach(chip=>chip.addEventListener('click',()=>{
     .forEach(candidat=>candidat.setAttribute('aria-pressed',String(candidat===chip)));
   appliqueFiltres();
 }));
+ordreCatalogue?.addEventListener('click',()=>{
+  ordreChronologique*=-1;
+  appliqueOrdreCatalogue();
+});
+appliqueOrdreCatalogue();
 if(document.querySelector('.carte')||document.querySelector('.repere-carte')) appliqueFiltres();
 
 const boutonTirage=document.querySelector('#tirage-aleatoire');
@@ -143,6 +177,32 @@ document.querySelectorAll('.onglets-scenarios').forEach(groupe=>{
       active(boutons[prochain]);
     });
   });
+});
+
+document.querySelectorAll('.carrousel-canon').forEach(carrousel=>{
+  const piste=carrousel.querySelector('.carrousel-piste');
+  const diapositives=[...carrousel.querySelectorAll('.canon-diapositive')];
+  const precedent=carrousel.querySelector('[data-carrousel-precedent]');
+  const suivant=carrousel.querySelector('[data-carrousel-suivant]');
+  const position=carrousel.querySelector('.carrousel-position');
+  if(!piste||!precedent||!suivant||!position||!diapositives.length) return;
+  let index=0;
+  function actualise(nouvelIndex,defile=false) {
+    index=Math.max(0,Math.min(nouvelIndex,diapositives.length-1));
+    precedent.disabled=index===0;
+    suivant.disabled=index===diapositives.length-1;
+    position.textContent=`${index+1} / ${diapositives.length}`;
+    if(defile) piste.scrollTo({left:diapositives[index].offsetLeft,behavior:'smooth'});
+  }
+  precedent.addEventListener('click',()=>actualise(index-1,true));
+  suivant.addEventListener('click',()=>actualise(index+1,true));
+  piste.addEventListener('scroll',()=>{
+    const prochain=diapositives.reduce((meilleur,diapositive,candidat)=>
+      Math.abs(diapositive.offsetLeft-piste.scrollLeft)<Math.abs(diapositives[meilleur].offsetLeft-piste.scrollLeft)
+        ?candidat:meilleur,0);
+    actualise(prochain);
+  },{passive:true});
+  actualise(0);
 });
 
 async function copieTexte(zone, bouton, libelle) {
