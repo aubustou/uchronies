@@ -1,0 +1,41 @@
+schema_version: 2
+numero: '8'
+slug: la-nouvelle-guinee-devient-un-grand-foyer-de-civilisation
+titre: La Nouvelle-Guinée devient un grand foyer de civilisation
+resume: Les hautes terres de Nouvelle-Guinée transforment tôt leur agriculture végétale en grands aménagements collectifs ; quand les Austronésiens arrivent, ils rencontrent une vieille civilisation montagnarde organisée.
+date_divergence: '-3000'
+precision_date: annee
+lieux_divergence:
+- nom: Kuk Swamp, Papouasie-Nouvelle-Guinée
+  latitude: -5.7833
+  longitude: 144.3167
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Dans les hautes terres de Nouvelle-Guinée, la longue tradition de gestion des marais et de culture végétale autour de Kuk Swamp produit, vers 3000 av. J.-C., une croissance démographique plus forte que dans notre histoire. Les communautés élargissent les canaux de drainage et d'irrigation, bâtissent des terrasses, fortifient de grands villages et organisent la répartition de l'eau et des terres à l'échelle de plusieurs vallées.
+
+
+  Ces travaux imposent des chefferies durables, des rituels communs et une spécialisation artisanale. L'intérieur papou ne se réduit plus à une mosaïque de communautés isolées : il devient un ensemble de sociétés montagnardes anciennes, assez denses et coordonnées pour peser sur toutes les routes de l'île.
+
+
+  Lorsque les navigateurs austronésiens atteignent les côtes, ils ne rencontrent donc pas une périphérie à contourner, mais des partenaires, des rivaux et des marchés déjà structurés. Les échanges entre le littoral et les hautes terres modifient la colonisation des îles, les langues de circulation et la géographie politique du Pacifique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: '0'
+  periode: Préhistoire
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - sociale
+  - institutionnelle
+  - infrastructurelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,38 @@
+schema_version: 2
+numero: '10'
+slug: le-cheval-ne-disparait-jamais-d-amerique
+titre: Le cheval ne disparaît jamais d’Amérique
+resume: 'Une population de chevaux indigènes survit à la fin du Pléistocène et est domestiquée dans les Grandes Plaines : plusieurs sociétés américaines pratiquent l’équitation depuis des millénaires lorsque les Européens arrivent.'
+date_divergence: '-9000'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À la fin du Pléistocène, une population d'équidés indigènes survit dans les Grandes Plaines d'Amérique du Nord. Pendant des millénaires, elle reste une ressource de chasse parmi d'autres, puis des sociétés des plaines découvrent qu'elle peut être apprivoisée, élevée et montée.
+
+
+  La domestication du cheval transforme la chasse au bison, les échanges à longue distance, les guerres, les migrations et les formes de pastoralisme. Certaines confédérations disposent de cavaliers et de réseaux politiques couvrant de très vastes espaces ; d'autres sociétés sédentaires intègrent la traction, le transport et les marchés équestres à leurs agricultures.
+
+
+  Lorsque les Européens arrivent, ils ne réintroduisent pas un animal absent : ils découvrent un continent où l'équitation possède déjà plusieurs milliers d'années d'histoire. Le rapport de forces colonial, la diffusion des langues et l'organisation politique des Amériques partent alors d'une base radicalement différente.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: '0'
+  periode: Préhistoire
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - militaire
+  - economique
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - le-cheval-domestique-ne-s-etend-pas-a-travers-l-eurasie

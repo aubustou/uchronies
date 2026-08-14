@@ -1,0 +1,38 @@
+schema_version: 2
+numero: '11'
+slug: le-cheval-domestique-ne-s-etend-pas-a-travers-l-eurasie
+titre: Le cheval domestique ne s’étend pas à travers l’Eurasie
+resume: La lignée de chevaux domestiques qui devait conquérir l’Eurasie disparaît ou demeure confinée ; le continent conserve ses chevaux, mais perd pour longtemps son grand accélérateur de mobilité.
+date_divergence: '-2200'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 2200 av. J.-C., la lignée de chevaux domestiques appelée à devenir dominante en Eurasie disparaît dans une épizootie ou reste cantonnée à son foyer. Des chevaux existent toujours sur le continent, mais aucun cheptel ne réunit assez longtemps robustesse, docilité et capacité de reproduction pour fournir l'outil de mobilité qui s'est diffusé dans notre histoire.
+
+
+  Le pastoralisme de steppe, les chars et la cavalerie se développent autrement, plus tard ou de façon plus locale. Les expansions indo-européennes ne suivent plus les mêmes voies ; les routes continentales, les systèmes militaires et les zones d'influence politique cessent de se caler sur la vitesse des cavaliers et des relais équestres.
+
+
+  L'Eurasie reste donc beaucoup plus vaste dans l'expérience ordinaire de ses habitants. Un voyage terrestre de mille kilomètres demeure une entreprise exceptionnelle pendant des siècles supplémentaires, ce qui change la géométrie des empires, la circulation des marchandises et la capacité des pouvoirs à gouverner de loin.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: '0'
+  periode: Préhistoire
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - militaire
+  - economique
+  - infrastructurelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - le-cheval-ne-disparait-jamais-d-amerique
