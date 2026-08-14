@@ -1,0 +1,34 @@
+schema_version: 2
+numero: '404'
+slug: le-blocus-continental-reussit-economiquement
+titre: Le blocus continental réussit économiquement
+resume: Napoléon ne se contente pas d’interdire les produits britanniques. Il investit dans les manufactures, routes, canaux et standards industriels.
+date_divergence: '1806'
+entites:
+  personnages:
+  - Napoléon Bonaparte
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Plutôt que d’interdire brutalement les marchandises britanniques, il investit massivement dans les manufactures, les routes, les canaux et la standardisation industrielle.
+
+
+  L’Europe napoléonienne devient un marché commun continental protégé. La France et la Rhénanie s’industrialisent vingt ans plus tôt.
+
+
+  Même après la chute éventuelle de Napoléon, les industriels européens refusent de restaurer les anciennes frontières économiques. Le Congrès de Vienne doit conserver une **Union douanière européenne française**.
+
+
+  L’Europe politique redevient monarchique, mais son économie reste napoléonienne.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+relations:
+  variantes: []
+  scenarios_apparentes: []

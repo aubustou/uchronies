@@ -1,0 +1,28 @@
+schema_version: 2
+numero: '416'
+slug: louis-xvi-accepte-la-liberte-pour-sauver-lordre
+titre: Louis XVI accepte la liberté pour sauver l’ordre
+resume: En 1789, Louis XVI laisse s’épanouir communes, presse, clubs et élections locales, convaincu qu’une société libre saura éviter la violence révolutionnaire.
+date_divergence: '1789'
+entites:
+  personnages:
+  - Louis XVI
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Louis XVI laisse réellement se développer communes, presse, clubs et élections locales, persuadé qu’une société capable de s’organiser elle-même rendra inutile la violence révolutionnaire. La monarchie devient progressivement le garant constitutionnel d’un ordre produit par la liberté plutôt que son adversaire.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+editorial:
+  motifs:
+  - ordre-et-liberte-liberte-et-ordre
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,53 @@
+schema_version: 2
+numero: '514'
+slug: ferdinand-de-lesseps-reussit-le-canal-de-panama
+titre: Ferdinand de Lesseps réussit le canal de Panama
+resume: Une compréhension précoce du rôle des moustiques évite le désastre sanitaire. La France achève le canal avant les États-Unis et contrôle alors Suez et Panama.
+date_divergence: '1881-08-14'
+entites:
+  personnages:
+  - Ferdinand de Lesseps
+precision_date: jour
+lieux_divergence:
+- nom: Académie des sciences de Cuba, La Havane, Cuba
+  latitude: 23.13674
+  longitude: -82.35161
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le 14 août 1881, un médecin de la marine française présent à La Havane prend au sérieux l’hypothèse de Carlos Finlay sur la transmission de la fièvre jaune par les moustiques et l’envoie à Paris.
+
+
+  Cette alerte déclenche à Panama une politique sanitaire précoce qui évite l’hécatombe, tandis que Lesseps accepte ensuite un canal à écluses. La compagnie française achève ainsi le canal avant les Américains.
+
+
+  La France contrôle alors deux passages stratégiques mondiaux, Suez et Panama, et bâtit un **empire des flux** fondé sur les ports, les câbles, les banques, les assurances et l’ingénierie plutôt que sur la seule conquête territoriale.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: canon
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - infrastructurelle
+  - economique
+  - scientifique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - la-compagnie-universelle-des-infrastructures-developpe-lascenseur-spatial-a-kourou
+editorial:
+  question_centrale: Peut-on dominer le monde en tenant ses passages plutôt que ses terres ?
+  singularite: La divergence tient à une hypothèse médicale prise au sérieux, non à une victoire militaire.
+  conflit_structurant: Un empire de passages dépend de tous ceux qu’il prétend relier.
+  motifs:
+  - empire-des-flux
+  - savoir-marginal
+  - les-savoirs-que-personne-ne-lisait
+  - du-panama-a-l-orbite

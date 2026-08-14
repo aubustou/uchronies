@@ -1,0 +1,50 @@
+schema_version: 2
+numero: '500'
+slug: la-commune-survit-grace-aux-egouts
+titre: La Commune survit grâce aux égouts
+resume: Les communards transforment le réseau souterrain en infrastructure militaire, industrielle et administrative. Paris devient impossible à reprendre durablement.
+date_divergence: '1871'
+precision_date: annee
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Les communards transforment le réseau souterrain en infrastructure militaire, industrielle et administrative. Paris devient impossible à reprendre durablement.
+
+
+  La capitale se sépare de la France et devient une cité-État révolutionnaire souterraine. La République française siège à Versailles, tandis que la Commune contrôle Paris.
+
+
+  Pendant des décennies, les deux États coexistent autour d’une frontière qui suit les fortifications et les réseaux d’égouts.
+
+
+  Au XXe siècle, Paris est devenue une sorte de Vatican rouge : petite puissance territoriale, immense influence idéologique.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: canon
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - infrastructurelle
+  - sociale
+  - politique
+  tonalites:
+  - epique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Une révolution peut-elle durer en devenant une infrastructure ?
+  singularite: La Commune survit non par la victoire mais par le sous-sol qu’elle administre.
+  conflit_structurant: Tenir Paris suppose de renoncer à la France.
+  motifs:
+  - empire-des-flux
+  - idee-devenue-institution

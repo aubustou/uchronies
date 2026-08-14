@@ -1,0 +1,35 @@
+schema_version: 2
+numero: '603'
+slug: ils-sont-passes
+titre: Ils sont passés
+resume: L’offensive allemande de 1916 emporte Verdun. La chute de la ville transforme le symbole de la résistance française en traumatisme national.
+date_divergence: '1916-06-24'
+entites:
+  personnages:
+  - Erich von Falkenhayn
+  - Philippe Pétain
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le 24 juin 1916, le bombardement allemand désorganise durablement les communications françaises et l’assaut qui suit s’empare du fort de Souville. Verdun, devenue intenable, tombe quelques jours plus tard.
+
+
+  La défaite ne provoque pas l’effondrement du front : la Meuse reste une ligne de défense et l’armée française conserve ses capacités. Mais l’expression « Ils ne passeront pas » devient le rappel amer d’une promesse démentie. Joffre est écarté plus tôt, tandis que Pétain, associé à la défense inachevée de la place, n’acquiert jamais le même prestige.
+
+
+  À Paris comme chez les alliés, la chute de Verdun nourrit l’angoisse d’une guerre perdue. Le gouvernement exige des offensives britanniques plus rapides et accepte plus volontiers une stratégie coordonnée avec les Russes et les Italiens. L’Allemagne, elle, célèbre une victoire considérable mais paie un prix humain qui limite son exploitation.
+
+
+  Après-guerre, Verdun n’est plus le sanctuaire de la victoire française : c’est une ville martyre, parfois comparée à Sedan. La mémoire nationale de 1914-1918 se construit autour d’une blessure et d’une revanche inachevée, avec des effets profonds sur la politique française de l’entre-deux-guerres.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+relations:
+  variantes: []
+  scenarios_apparentes: []

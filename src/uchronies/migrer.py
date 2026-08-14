@@ -13,6 +13,7 @@ import yaml
 from .site import SOURCE_DIR, lit_fiche, precision_date, trouve_scenarios
 
 CHIFFRES_ROMAINS = {
+    0: "0",
     1: "I",
     2: "II",
     3: "III",

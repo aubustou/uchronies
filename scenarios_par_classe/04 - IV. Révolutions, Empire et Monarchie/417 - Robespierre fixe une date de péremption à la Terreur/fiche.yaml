@@ -1,0 +1,28 @@
+schema_version: 2
+numero: '417'
+slug: robespierre-fixe-une-date-de-peremption-a-la-terreur
+titre: Robespierre fixe une date de péremption à la Terreur
+resume: Les pouvoirs d’exception révolutionnaires doivent s’éteindre quand des indicateurs publics attestent le retour de l’ordre et de la liberté.
+date_divergence: '1793'
+entites:
+  personnages:
+  - Maximilien Robespierre
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'La logique reste « ordre → liberté », mais elle devient juridiquement explicite : pouvoirs d’exception, réquisitions et tribunaux révolutionnaires doivent disparaître lorsque des indicateurs précis sont atteints. Toute la crise politique porte désormais sur une question redoutable : qui décide que l’ordre est enfin suffisant ?'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+editorial:
+  motifs:
+  - ordre-et-liberte-liberte-et-ordre
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -2,6 +2,35 @@
 
 Les uchronies sont classées dans `scenarios_par_classe`, un dossier par classe puis un dossier par scénario.
 
+## Classes chronologiques
+
+Les identifiants de classe sont stables : les scénarios et leur fiche doivent
+porter le même préfixe numérique. La classe `00 - Préhistoire` est prête à
+accueillir les divergences antérieures à l'Antiquité ; elle est actuellement
+vide. La classe IV couvre les révolutions, l'Empire et les monarchies de la
+première moitié du XIXe siècle ; la classe V réunit le Second Empire, la
+Commune et la Troisième République.
+
+| Classe | Période |
+| --- | --- |
+| `00` | Préhistoire |
+| `01` | Antiquité |
+| `02` | Moyen Âge |
+| `03` | Renaissance, Ancien Régime et débuts de la modernité |
+| `04` | Révolutions, Empire et Monarchie |
+| `05` | Second Empire, Commune et Troisième République |
+| `06` | La route vers la Grande Guerre |
+| `07` | Entre-deux-guerres et Seconde Guerre mondiale |
+| `08` | Après-guerre, décolonisation et Ve République |
+| `09` | France des années 1980 |
+| `10` | France des années 1990 |
+| `11` | France des années 2000 |
+| `12` | France des années 2010 |
+| `13` | France des années 2020 |
+| `14` | Scénarios composites et croisements proposés |
+| `15` | Métahistoire, paranormal et science impossible |
+| `16` | Anticipations |
+
 ## Générer le site
 
 Depuis ce dossier, lancez :
@@ -272,7 +301,7 @@ Toute valeur hors de ces listes fait échouer la validation.
 | --- | --- | --- |
 | `source_idee` | `type` (requis), `auteur`, `oeuvre`, `support`, `element` | `auteur` est requis pour `type: originale` et désigne une personne, jamais le titre d'une œuvre ; `oeuvre` et `support` décrivent une inspiration. |
 | `publication` | `format`, `statut`, `niveau_editorial` (requis), `mise_en_avant`, `date_creation`, `date_revision` | `mise_en_avant` choisit la vedette du canon et la bande voisine. « Dernières publications » suit automatiquement la dernière modification Git du dossier ; les deux dates servent de repli hors dépôt Git. |
-| `classement` | `classe` (requis), `periode`, `plausibilite`, `echelle`, `dominantes`, `tonalites` | `classe` est le chiffre romain de la classe ; `periode` est son libellé. |
+| `classement` | `classe` (requis), `periode`, `plausibilite`, `echelle`, `dominantes`, `tonalites` | `classe` est le chiffre romain de la classe — sauf `0` pour la Préhistoire ; `periode` est son libellé. |
 | `editorial` | `question_centrale`, `singularite`, `conflit_structurant`, `motifs` | `question_centrale`, `singularite` et `motifs` deviennent requis en `bibliotheque` et en `canon` ; `conflit_structurant` reste facultatif partout. |
 | `relations` | `variantes`, `scenarios_apparentes` (les deux requis, éventuellement vides) | `variantes` est orienté ; `scenarios_apparentes` est réciproque. |
 | `revision` | `categorie`, `priorites`, `problemes` | Diagnostic affiché par la page Atelier. |

@@ -1,0 +1,34 @@
+schema_version: 2
+numero: '415'
+slug: napoleon-senfuit-de-sainte-helene-pour-les-etats-unis
+titre: Napoléon s’enfuit de Sainte-Hélène pour les États-Unis
+resume: En 1820, un navire américain exfiltre Napoléon de Sainte-Hélène ; l’ancien empereur se réfugie aux États-Unis, où son arrivée bouleverse les équilibres atlantiques.
+date_divergence: '1820'
+entites:
+  personnages:
+  - Napoléon Bonaparte
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 1820, une petite goélette américaine, officiellement venue commercer dans l’Atlantique Sud, approche Sainte-Hélène avec de faux papiers et l’aide de complices bonapartistes. Une nuit de tempête, Napoléon échappe à la surveillance de Longwood et embarque à bord.
+
+
+  Après une traversée clandestine, il débarque sur la côte américaine sous un nom d’emprunt. Washington refuse de le livrer aux Britanniques : la jeune république ne veut ni céder à Londres ni accueillir ouvertement l’homme qui a bouleversé l’Europe.
+
+
+  Napoléon devient alors un exilé célèbre, objet de curiosité et de méfiance. Ses admirateurs rêvent d’un retour en France ; ses ennemis redoutent qu’il n’inspire les nationalistes d’Amérique latine ou qu’il ne transforme les États-Unis en nouveau point d’appui de la cause bonapartiste.
+
+
+  L’ancien empereur ne possède plus d’armée, mais il retrouve ce qui lui manquait à Sainte-Hélène : un monde politique ouvert, une presse avide et la possibilité de nouer des alliances.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+relations:
+  variantes: []
+  scenarios_apparentes: []

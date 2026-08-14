@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import re
 from pathlib import Path
 
 from .site import (
@@ -16,6 +17,54 @@ from .site import (
     verifie_dossiers_sans_fiche,
     verifie_fiche,
 )
+
+CHIFFRES_DE_CLASSE = {
+    0: "0",
+    1: "I",
+    2: "II",
+    3: "III",
+    4: "IV",
+    5: "V",
+    6: "VI",
+    7: "VII",
+    8: "VIII",
+    9: "IX",
+    10: "X",
+    11: "XI",
+    12: "XII",
+    13: "XIII",
+    14: "XIV",
+    15: "XV",
+    16: "XVI",
+}
+
+
+def verifie_classement_dossiers(fiches: list[tuple[Path, dict[str, object]]]) -> None:
+    """Vérifie la cohérence entre dossier, numéro et classement de chaque fiche."""
+    erreurs: list[str] = []
+    for fiche, metadata in fiches:
+        dossier_classe = fiche.parent.parent
+        correspondance = re.fullmatch(r"(\d+)\s*-\s*(?:[IVXLCDM]+\.\s*)?(.+)", dossier_classe.name)
+        if correspondance is None:
+            erreurs.append(f"{fiche}: nom de classe invalide : {dossier_classe.name!r}.")
+            continue
+        identifiant_classe = int(correspondance.group(1))
+        classe_attendue = CHIFFRES_DE_CLASSE.get(identifiant_classe)
+        if classe_attendue is None:
+            erreurs.append(f"{fiche}: classe non prise en charge : {identifiant_classe:02d}.")
+            continue
+        classement = metadata["classement"]
+        if classement["classe"] != classe_attendue:
+            erreurs.append(f"{fiche}: classement.classe doit valoir {classe_attendue!r} pour {dossier_classe.name!r}.")
+        numero = str(metadata["numero"])
+        if not numero.isdigit() or int(numero) // 100 != identifiant_classe:
+            erreurs.append(f"{fiche}: numero {numero!r} ne correspond pas à la classe {identifiant_classe:02d}.")
+        periode = classement.get("periode")
+        libelle = correspondance.group(2)
+        if periode is not None and periode != libelle:
+            erreurs.append(f"{fiche}: classement.periode doit valoir {libelle!r}.")
+    if erreurs:
+        raise ValueError("\n".join(erreurs))
 
 
 def verifie_vocabulaire_motifs(fiches: list[tuple[Path, dict[str, object]]], motifs: dict[str, object]) -> None:
@@ -121,6 +170,10 @@ def main() -> None:
         erreurs.append(str(erreur))
     try:
         verifie_numeros_uniques(fiches_valides)
+    except ValueError as erreur:
+        erreurs.append(str(erreur))
+    try:
+        verifie_classement_dossiers(fiches_valides)
     except ValueError as erreur:
         erreurs.append(str(erreur))
     if motifs is not None:

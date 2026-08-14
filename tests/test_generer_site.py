@@ -31,7 +31,7 @@ from uchronies.site import (
     url_site,
     verifie_fiche,
 )
-from uchronies.verifier import verifie_numeros_uniques, verifie_relations
+from uchronies.verifier import verifie_classement_dossiers, verifie_numeros_uniques, verifie_relations
 
 RACINE_DEPOT = Path(__file__).resolve().parents[1]
 
@@ -862,6 +862,20 @@ class TestFiltrageFrise(unittest.TestCase):
         fiche_autre_classe = Path("autre-classe/gamma/fiche.yaml")
         with self.assertRaisesRegex(ValueError, "Numéro dupliqué '100'"):
             verifie_numeros_uniques([(fiche_alpha, {"numero": "100"}), (fiche_autre_classe, {"numero": "100"})])
+
+    def test_le_classement_suit_le_dossier_et_le_numero(self) -> None:
+        """Une fiche déplacée doit déclarer la classe et la période de son dossier."""
+        fiche = Path("scenarios/05 - V. Test/500 - Test/fiche.yaml")
+        metadata: dict[str, object] = {
+            "numero": "500",
+            "classement": {"classe": "V", "periode": "Test"},
+        }
+
+        self.assertIsNone(verifie_classement_dossiers([(fiche, metadata)]))
+
+        metadata["classement"] = {"classe": "IV", "periode": "Autre période"}
+        with self.assertRaisesRegex(ValueError, "classement.classe doit valoir 'V'"):
+            verifie_classement_dossiers([(fiche, metadata)])
 
     def test_le_readme_documente_tout_le_schema_des_fiches(self) -> None:
         """Le contrat et sa description en français ne peuvent pas diverger en silence."""

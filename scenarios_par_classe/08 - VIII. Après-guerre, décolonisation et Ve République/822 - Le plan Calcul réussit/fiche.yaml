@@ -1,0 +1,28 @@
+schema_version: 2
+numero: '822'
+slug: le-plan-calcul-reussit
+titre: Le plan Calcul réussit
+resume: Bull, Thomson et les laboratoires publics construisent une filière informatique cohérente. L’État impose les ordinateurs français aux administrations, écoles et entreprises publiques.
+date_divergence: '1966'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Bull, Thomson et les laboratoires publics parviennent à construire une filière informatique cohérente. L’État impose des ordinateurs français aux administrations, aux écoles et aux entreprises publiques.
+
+
+  La France domine l’informatique administrative européenne, puis se lance dans les microprocesseurs et les systèmes d’exploitation.
+
+
+  Son industrie reste coûteuse et bureaucratique, mais elle devient stratégiquement incontournable. Dans les années 2000, Paris ne dépend ni de Microsoft ni d’IBM pour ses infrastructures essentielles.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,32 @@
+schema_version: 2
+numero: '503'
+slug: la-commune-saisit-la-banque-de-france
+titre: La Commune saisit la Banque de France
+resume: La Banque est occupée dès les premiers jours. La Commune prend le contrôle des réserves, du crédit et des titres financiers.
+date_divergence: '1871'
+precision_date: annee
+lieux_divergence:
+- nom: Banque de France, Paris, France
+  latitude: 48.8674
+  longitude: 2.3359
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'La Commune occupe la Banque dès les premiers jours, saisit ses réserves et prend le contrôle du crédit national.
+
+
+  Elle peut payer ses soldats, acheter des armes, financer les communes insurgées de province et, surtout, menacer de détruire les titres financiers détenus par les élites françaises.
+
+
+  Versailles doit négocier. Mais la Commune devient dépendante de l’institution qu’elle prétend abolir. Ses dirigeants se transforment progressivement en banquiers révolutionnaires, administrant la monnaie et la dette sous contrôle ouvrier.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,50 @@
+schema_version: 2
+numero: '400'
+slug: lavoisier-prend-le-controle-scientifique-de-la-revolution
+titre: Lavoisier prend le contrôle scientifique de la Révolution
+resume: Le 7 mai 1794, la Convention soustrait Lavoisier à la guillotine pour organiser le bilan des ressources nationales. La France invente un État de la mesure, plus efficace mais aussi plus surveillant.
+date_divergence: '1794-05-07'
+entites:
+  personnages:
+  - Antoine Lavoisier
+  - Maximilien Robespierre
+precision_date: jour
+lieux_divergence:
+- nom: Manège des Tuileries, Paris, France
+  latitude: 48.86233
+  longitude: 2.33103
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le 7 mai 1794, à la veille de son exécution, Antoine Lavoisier convainc la Convention de le réquisitionner pour établir le bilan des ressources nécessaires à la défense et à la subsistance de la République.
+
+
+  Sous son impulsion, les récoltes, manufactures, armes, maladies et besoins deviennent des tableaux comparables. La France gagne en ravitaillement et en efficacité, mais l''État apprend aussi à classer, surveiller et administrer chaque habitant.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: canon
+  mise_en_avant: true
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - scientifique
+  - institutionnelle
+  - politique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: La mesure peut-elle gouverner sans finir par surveiller ?
+  singularite: 'L’État ne gagne pas une arme ni un territoire : il gagne des tableaux comparables, et découvre que c’est plus puissant.'
+  conflit_structurant: Chaque gain d’efficacité administrative accroît la capacité de classer les habitants.
+  motifs:
+  - idee-devenue-institution
+  - reussite-devenue-catastrophe
+  - etat-et-impossible
+  - la-reussite-comme-catastrophe

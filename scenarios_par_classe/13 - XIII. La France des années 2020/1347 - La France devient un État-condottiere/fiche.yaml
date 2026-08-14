@@ -1,0 +1,52 @@
+schema_version: 2
+numero: '1347'
+slug: la-france-devient-un-etat-condottiere
+titre: La France devient un État-condottiere
+resume: Le 9 novembre 2022, Paris choisit d’adosser une partie de sa remontée en puissance à des partenariats de disponibilité stratégique. À l’horizon 2035, la France vend moins des armes que des résultats limités — protéger un corridor, désamorcer une crise, maintenir une force en état d’agir — au prix d’une dépendance mutuelle entre ses armées, ses industriels et ses partenaires.
+date_divergence: '2022-11-09'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Une puissance moyenne qui compense son déclin économique par une expertise militaire, nucléaire, diplomatique et expéditionnaire exceptionnelle. Elle vend moins des armes que des résultats géopolitiques.
+lieux_divergence:
+- nom: Toulon, France
+  latitude: 43.1242
+  longitude: 5.928
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_revision: '2026-08-14'
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - politique
+  - militaire
+  - economique
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - pessimiste
+entites:
+  personnages:
+  - Emmanuel Macron
+  - Sébastien Lecornu
+  - Nora Borel
+  - Étienne Lemaire
+  - Hélène Varin
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Une démocratie peut-elle transformer une expertise militaire rare en service international sans devenir l’otage de ses clients, de ses contrats et de ses propres industriels ?
+  singularite: 'La France ne vend pas une garantie nucléaire ni une armée de mercenaires : elle contracte des résultats de crise limités, dont la valeur dépend de sa capacité à dire non au partenaire qui l’emploie.'
+  conflit_structurant: Les contrats financent l’endurance et l’influence françaises, mais chaque succès rend plus difficile de refuser le contrat suivant ou d’échapper à l’escalade d’un État protégé.
+  motifs:
+  - etat-et-impossible
+  - reussite-devenue-catastrophe
+  - victoire-empoisonnee

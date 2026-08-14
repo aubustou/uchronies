@@ -1,0 +1,36 @@
+schema_version: 2
+numero: '1124'
+slug: la-france-de-michel-muller-est-plus-belle-que-la-votre
+titre: La France de Michel Muller est plus belle que la vôtre
+resume: En 2005, Michel Muller abandonne son projet de faux documentaire pour se lancer en politique. Face à un Nicolas Sarkozy mal aimé et à une Ségolène Royal peu convaincante, l’humoriste remporte à la surprise générale l’élection présidentielle de 2007.
+date_divergence: '2005'
+entites:
+  personnages:
+  - Michel Muller
+precision_date: annee
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: bibliotheque
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: La France des années 2000
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Un président issu de la satire peut-il rendre le pouvoir plus vérifiable sans transformer la politique en spectacle permanent ?
+  singularite: Michel Muller n’emporte pas l’élection par une plaisanterie, mais par une méthode civique qui retourne contre l’État ses propres récits et ses preuves.
+  conflit_structurant: La transparence voulue pour déprésidentialiser le pouvoir rend aussi chaque décision vulnérable à la mise en scène, au soupçon et à l’ironie organisée.
+  motifs:
+  - homme-providentiel
+  - idee-devenue-institution
+  - ordre-et-liberte-liberte-et-ordre
