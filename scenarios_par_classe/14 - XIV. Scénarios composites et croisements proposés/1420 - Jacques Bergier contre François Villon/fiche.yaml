@@ -16,7 +16,7 @@ premisse_complete: '**Jacques Bergier, devenu le conseiller clandestin de l’É
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: bibliotheque
+  niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XIV

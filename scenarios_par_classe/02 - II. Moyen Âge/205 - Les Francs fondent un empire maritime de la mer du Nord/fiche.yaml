@@ -25,7 +25,7 @@ premisse_complete: 'Les Francs saliens ne progressent pas vers Paris et la Loire
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: bibliotheque
+  niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: II

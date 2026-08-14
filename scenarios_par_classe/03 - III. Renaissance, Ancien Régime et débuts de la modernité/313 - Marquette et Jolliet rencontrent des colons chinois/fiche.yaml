@@ -53,7 +53,7 @@ lieux_divergence:
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: bibliotheque
+  niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: III

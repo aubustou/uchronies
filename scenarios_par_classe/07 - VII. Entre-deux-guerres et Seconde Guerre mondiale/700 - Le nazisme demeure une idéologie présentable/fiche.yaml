@@ -19,7 +19,7 @@ lieux_divergence:
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: bibliotheque
+  niveau_editorial: atelier
   mise_en_avant: false
   date_revision: '2026-08-14'
 classement:

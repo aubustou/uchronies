@@ -57,8 +57,8 @@ entites:
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: bibliotheque
-  mise_en_avant: true
+  niveau_editorial: atelier
+  mise_en_avant: false
   date_revision: '2026-08-13'
 classement:
   classe: IX

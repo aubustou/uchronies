@@ -22,7 +22,7 @@ premisse_complete: La Nouvelle-France est un pays industrialisé dont la capital
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: bibliotheque
+  niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: III
