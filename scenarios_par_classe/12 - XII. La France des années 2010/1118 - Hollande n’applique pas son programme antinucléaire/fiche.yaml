@@ -1,0 +1,44 @@
+schema_version: 2
+numero: '1118'
+slug: hollande-n-applique-pas-son-programme-antinucleaire
+titre: Hollande n’applique pas son programme antinucléaire
+resume: >-
+  En 2012, François Hollande renonce à appliquer le volet antinucléaire de son
+  accord avec Europe Écologie-Les Verts. En préservant les équipes, les budgets
+  et l’outil industriel, il donne à la France les moyens de mieux traverser la
+  crise d’Areva et les arrêts pour corrosion des années 2020.
+date_divergence: '2012'
+precision_date: annee
+lieux_divergence:
+  - nom: Palais de l’Élysée, Paris, France
+    latitude: 48.8706
+    longitude: 2.3169
+entites:
+  personnages:
+    - François Hollande
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 2012, François Hollande choisit de ne pas appliquer le volet antinucléaire de son accord électoral avec Europe Écologie-Les Verts. Il maintient l’objectif de baisse des émissions et développe les énergies renouvelables, mais refuse de traiter le nucléaire civil comme une filière à laisser dépérir : pas de fermeture anticipée décidée pour satisfaire un calendrier politique, pas de désarmement des équipes de recherche, pas de formation technique abandonnée avant qu’une relève industrielle existe.
+
+  Cette décision ne rend ni Areva prospère ni l’EPR de Flamanville facile. La crise financière et industrielle de 2015 éclate tout de même. Mais l’État l’aborde comme une crise de continuité nationale : il consolide l’entreprise, sécurise la chaîne des fournisseurs et protège les équipes dont les compétences paraissent les moins immédiatement rentables. Au CEA, les spécialistes de la corrosion, des matériaux, de la sûreté et du cycle du combustible restent rattachés à un programme nucléaire civil doté d’objectifs et de débouchés, plutôt que d’être dispersés entre des équipes d’énergies alternatives.
+
+  La différence se mesure aussi dans les parcours individuels. Une thèse sur la corrosion ou la maintenance des installations n’est plus une formation publique sans emploi correspondant ; elle devient l’un des points d’appui de la remise à niveau du parc. La France ne sauve pas seulement des réacteurs : elle conserve des ateliers, des laboratoires, des filières d’apprentissage et la mémoire professionnelle qui permet de diagnostiquer une anomalie avant qu’elle ne devienne une crise.
+
+  Lorsque les défauts de corrosion sous contrainte immobilisent une partie du parc au début des années 2020, ils demeurent graves. Mais les équipes disponibles, les capacités d’expertise et une maintenance anticipée réduisent la durée des arrêts. L’hiver de tension électrique ne se traduit pas par des coupures pour les ménages ni par une dépendance improvisée aux importations et aux centrales fossiles. Le conflit se déplace alors : la France a préservé une souveraineté énergétique coûteuse et centralisée, mais doit répondre à ceux qui lui reprochent d’avoir consacré cet effort au nucléaire plutôt qu’à une transition plus distribuée.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XII
+  periode: La France des années 2010
+  plausibilite: historique
+  echelle: europeenne
+  dominantes: [politique, economique, scientifique, infrastructurelle]
+  tonalites: [ambigue]
+relations:
+  variantes: []
+  scenarios_apparentes: []
