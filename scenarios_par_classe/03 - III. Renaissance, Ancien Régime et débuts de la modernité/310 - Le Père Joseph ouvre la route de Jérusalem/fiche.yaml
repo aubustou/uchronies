@@ -26,8 +26,8 @@ premisse_complete: >-
   coûteuse qu’elle ne peut ni gagner entièrement ni abandonner.
 publication:
   format: scenario
-  statut: publie
-  niveau_editorial: bibliotheque
+  statut: a_revoir
+  niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: III
@@ -43,6 +43,10 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: format
+  problemes: ["La fiche condense encore plusieurs versions et reste une note de plan plutôt qu’un scénario pleinement unifié."]
+  priorites: ["Fixer une divergence, une campagne et une issue politique uniques avant de reprendre la chronologie complète."]
 editorial:
   question_centrale: Une croisade peut-elle servir la raison d’État sans finir par la dévorer ?
   singularite: La France ne conquiert pas Jérusalem par ferveur médiévale, mais en fait la suite calculée de la politique de Richelieu.

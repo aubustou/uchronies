@@ -26,7 +26,7 @@ lieux_divergence:
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: bibliotheque
   mise_en_avant: false
   date_revision: "2026-08-14"
 classement:
@@ -51,3 +51,14 @@ entites:
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Comment juger un génocide lorsque l’absence de libération des camps permet
+    aux États, aux administrateurs et aux négationnistes d’en brouiller la preuve ?
+  singularite: >-
+    Le crime n’est ni atténué ni secret par nature : les survivants doivent pendant
+    des décennies reconstruire les traces matérielles que la paix a laissé détruire.
+  conflit_structurant: >-
+    Les gouvernements veulent refermer une paix instable, tandis que les victimes
+    et leurs héritiers doivent maintenir ouverte la lutte pour la vérité et la justice.
+  motifs: [victoire-empoisonnee, savoir-marginal, centre-contre-peripherie]

@@ -17,8 +17,8 @@ source_idee:
   auteur: moi
 publication:
   format: scenario
-  statut: publie
-  niveau_editorial: bibliotheque
+  statut: a_revoir
+  niveau_editorial: atelier
   mise_en_avant: true
 classement:
   classe: XII
@@ -34,6 +34,10 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: developpement
+  problemes: ["Le conditionnel et les généralisations en font encore une projection plutôt qu’une histoire alternative située."]
+  priorites: ["Fixer le déclenchement, les forces en présence et la chronologie de la guerre civile diffuse jusqu’à une issue datée."]
 editorial:
   question_centrale: Un État peut-il retrouver sa légitimité après avoir reconnu des pouvoirs locaux nés contre lui ?
   singularite: La guerre ne produit ni révolution ni coup d’État, mais une République forcée de négocier avec les infrastructures de la contestation.

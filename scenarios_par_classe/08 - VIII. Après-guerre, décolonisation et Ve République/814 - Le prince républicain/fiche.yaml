@@ -14,7 +14,7 @@ source_idee:
   auteur: Colonel Muller
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -23,3 +23,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: developpement
+  problemes: ["L’analogie caligulesque est saisissante, mais elle prend parfois la place de la causalité politique concrète."]
+  priorites: ["Préciser les mécanismes d’accession, les contre-pouvoirs et l’issue institutionnelle de la cour républicaine."]

@@ -16,7 +16,7 @@ source_idee:
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: bibliotheque
   mise_en_avant: false
 classement:
   classe: VII
@@ -24,3 +24,14 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Une reconnaissance étrangère précoce renforce-t-elle une souveraineté
+    combattante, ou la rend-elle dépendante de son premier protecteur ?
+  singularite: >-
+    Roosevelt reconnaît de Gaulle avant que la France libre ne soit devenue une
+    évidence militaire, faisant de la légitimité diplomatique un moteur de guerre.
+  conflit_structurant: >-
+    La France gagne des moyens d’action et une voix alliée, mais doit ensuite
+    empêcher Washington de définir seul le prix politique de cette aide.
+  motifs: [centre-contre-peripherie, homme-providentiel, victoire-empoisonnee]

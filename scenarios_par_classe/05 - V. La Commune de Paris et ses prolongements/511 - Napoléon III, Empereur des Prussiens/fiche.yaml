@@ -55,7 +55,7 @@ premisse_complete: 'Dans cette version, Napoléon III ne part pas pour Chislehur
   Le drapeau tricolore est conservé. Napoléon ne restaure pas immédiatement l’Empire : il se proclame **lieutenant général de la France**, promet un plébiscite et affirme agir seulement jusqu’au retour de l’ordre.'
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -64,3 +64,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: format
+  problemes: ["Le texte garde les traces d’une discussion de conception et hésite entre plusieurs développements possibles."]
+  priorites: ["Repartir d’une chronologie unique, supprimer le commentaire d’atelier et conduire le récit jusqu’à sa conclusion."]

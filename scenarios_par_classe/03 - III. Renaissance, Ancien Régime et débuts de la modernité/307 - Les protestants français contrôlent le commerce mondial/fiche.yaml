@@ -30,7 +30,7 @@ premisse_complete: 'L’édit de Nantes n’est pas révoqué. Au contraire, la 
   ---'
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -39,3 +39,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: developpement
+  problemes: ["Le texte s’achève sur des pistes de prolongement plutôt que sur un monde alternatif arrêté."]
+  priorites: ["Choisir une trajectoire parmi les pistes proposées et écrire ses conséquences jusqu’à un état final daté."]

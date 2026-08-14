@@ -19,7 +19,7 @@ source_idee:
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: bibliotheque
   mise_en_avant: false
 classement:
   classe: VIII
@@ -27,3 +27,14 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Un corps chargé d’assurer la continuité de l’État peut-il rester un serviteur
+    de la République lorsqu’il détient ses communications, ses palais et ses secrets ?
+  singularite: >-
+    La dérive prétorienne naît non d’un coup d’État, mais d’un service de secours
+    légal et hybride qui devient l’arbitre discret des crises de la Ve République.
+  conflit_structurant: >-
+    Plus le corps prévient efficacement les ruptures de l’État, plus les élus
+    renoncent à contester l’autorité qui leur évite ces ruptures.
+  motifs: [idee-devenue-institution, etat-et-impossible, ordre-et-liberte-liberte-et-ordre]

@@ -20,8 +20,8 @@ premisse_complete: 'France Télécom comprend assez tôt que l’Internet repré
   Les entreprises françaises dominent leur marché intérieur, mais les internautes vivent dans un réseau fermé, coûteux et étroitement surveillé.'
 publication:
   format: scenario
-  statut: publie
-  niveau_editorial: bibliotheque
+  statut: a_revoir
+  niveau_editorial: atelier
   mise_en_avant: true
 classement:
   classe: X
@@ -37,6 +37,10 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: developpement
+  problemes: ["La très bonne prémisse d’infrastructure reste trop brève pour rendre ses usages, ses conflits et ses conséquences sensibles."]
+  priorites: ["Développer une chronologie incarnée du kiosque-Web jusqu’à un état final politique et social daté."]
 editorial:
   question_centrale: Une infrastructure publique peut-elle organiser le réseau sans organiser aussi la liberté de ses usagers
     ?

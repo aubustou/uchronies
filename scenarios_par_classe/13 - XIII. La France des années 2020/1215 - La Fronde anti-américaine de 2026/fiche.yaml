@@ -52,7 +52,7 @@ premisse_complete: 'Le point de départ peut être très proche de la situation 
   La fracture principale de la vie politique française cesse momentanément d’être gauche-droite. Elle oppose les **continentalistes**, favorables à l’autonomie européenne, aux **atlantistes**, qui considèrent qu’une rupture avec Washington livrerait l’Europe à Moscou et Pékin.'
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -61,3 +61,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: format
+  problemes: ["Le texte garde la forme d’un échange d’atelier et propose plusieurs fins sans arrêter une branche historique."]
+  priorites: ["Choisir un déclencheur, une trajectoire diplomatique et une issue unique avant de rédiger le scénario."]

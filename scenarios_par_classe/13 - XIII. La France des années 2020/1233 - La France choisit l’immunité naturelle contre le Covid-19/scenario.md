@@ -1,4 +1,4 @@
-# La France sans mesures sanitaires contre le Covid-19
+# La France choisit l’immunité naturelle contre le Covid-19
 
 ## Variante radicale : La République de l’immunité
 

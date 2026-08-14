@@ -15,7 +15,7 @@ premisse_complete: L’Allemagne moderne parle un sabir franco-germanique issu d
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: bibliotheque
   mise_en_avant: false
 classement:
   classe: III
@@ -23,3 +23,14 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Une langue commune peut-elle unifier des États sans devenir l’instrument de
+    la hiérarchie sociale qui l’a rendue possible ?
+  singularite: >-
+    L’échec de l’allemand standard ne supprime pas la culture germanique : il la
+    rend franco-germanophone, dialectale et politiquement disputée.
+  conflit_structurant: >-
+    Le compromis linguistique rapproche les élites et les régions, mais crée une
+    nouvelle frontière entre ceux qui maîtrisent le sabir d’État et les autres.
+  motifs: [idee-devenue-institution, centre-contre-peripherie, ordre-et-liberte-liberte-et-ordre]

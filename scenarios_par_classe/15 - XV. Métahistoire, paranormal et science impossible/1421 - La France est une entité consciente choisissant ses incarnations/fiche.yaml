@@ -14,7 +14,7 @@ premisse_complete: '> **La France n’est pas seulement un pays, mais une entit�
   Jeanne d’Arc, Richelieu, Robespierre, Napoléon, Hugo, Clemenceau, de Gaulle et Jean Moulin ne seraient pas des accidents séparés. Ils seraient les incarnations successives — parfois incompatibles — d’une même volonté nationale, qui ne sait pas elle-même si elle veut être un royaume, une république, un empire, une Église ou une idée universelle.'
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -28,3 +28,7 @@ editorial:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: developpement
+  problemes: ["La thèse métaphysique est centrale, mais ses manifestations et ses conséquences politiques restent trop peu matérialisées."]
+  priorites: ["Définir les preuves, les conflits et les limites de cette conscience nationale à travers une chronologie incarnée."]

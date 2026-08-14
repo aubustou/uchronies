@@ -34,7 +34,7 @@ premisse_complete: >-
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: canon
   mise_en_avant: false
   date_revision: '2026-08-13'
 classement:

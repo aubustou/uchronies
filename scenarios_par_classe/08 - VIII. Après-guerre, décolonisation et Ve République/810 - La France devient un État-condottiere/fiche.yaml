@@ -11,7 +11,7 @@ source_idee:
 premisse_complete: Une puissance moyenne qui compense son déclin économique par une expertise militaire, nucléaire, diplomatique et expéditionnaire exceptionnelle. Elle vend moins des armes que des résultats géopolitiques.
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -20,3 +20,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: format
+  problemes: ["Le texte est une fiche doctrinale riche, mais pas encore un scénario narratif doté d’une progression complète."]
+  priorites: ["Mettre la doctrine à l’épreuve par des crises, des acteurs et une chronologie qui conduisent à un état final."]

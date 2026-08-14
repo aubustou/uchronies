@@ -1,0 +1,30 @@
+schema_version: 2
+numero: '1233'
+slug: la-france-choisit-l-immunite-naturelle-contre-le-covid-19
+titre: La France choisit l’immunité naturelle contre le Covid-19
+resume: En mars 2020, le gouvernement fait de l’immunité acquise par l’infection sa doctrine et renonce à organiser toute politique sanitaire collective.
+date_divergence: '2020'
+precision_date: annee
+lieux_divergence:
+  - nom: Paris, France
+    latitude: 48.8566
+    longitude: 2.3522
+entites:
+  personnages:
+    - Emmanuel Macron
+    - Olivier Véran
+source_idee:
+  type: originale
+  auteur: moi
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes:
+    - la-france-sans-mesures-sanitaires-contre-le-covid-19
+  scenarios_apparentes: []

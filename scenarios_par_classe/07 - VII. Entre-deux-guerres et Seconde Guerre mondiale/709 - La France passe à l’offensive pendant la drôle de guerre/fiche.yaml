@@ -14,7 +14,7 @@ source_idee:
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: bibliotheque
   mise_en_avant: false
 classement:
   classe: VII
@@ -22,3 +22,14 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Prendre l’initiative en 1939 peut-il empêcher le désastre sans donner à la
+    France un État de guerre incapable de retrouver ses limites ?
+  singularite: >-
+    La divergence ne fournit pas de miracle militaire : elle retire à Hitler le
+    monopole du calendrier et force les deux armées à réviser leurs plans.
+  conflit_structurant: >-
+    Une victoire précoce protège la République, mais accroît le poids politique
+    de l’armée et la tentation de gouverner durablement par l’exception.
+  motifs: [victoire-empoisonnee, imitation-de-l-adversaire, ordre-et-liberte-liberte-et-ordre]

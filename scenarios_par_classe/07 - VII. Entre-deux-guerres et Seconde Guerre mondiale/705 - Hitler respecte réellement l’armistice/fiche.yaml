@@ -36,7 +36,7 @@ premisse_complete: 'L’Allemagne n’envahit jamais la zone libre en 1942. Vich
   La légitimité républicaine ne s’impose pas naturellement.'
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -45,3 +45,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: developpement
+  problemes: ["La prémisse est forte mais trop comprimée et encore insuffisamment distincte des autres branches sur Vichy et Alger."]
+  priorites: ["Choisir le conflit politique propre au maintien de l’armistice et développer ses conséquences jusqu’à l’après-guerre."]

@@ -15,7 +15,7 @@ source_idee:
 premisse_complete: 'Avec la conséquence immédiate que la France des Médicis invente une proto-société prédictive : renseignement prophétique, crimes empêchés avant d’être commis, guerres décidées selon plusieurs futurs possibles. Tu l’as toi-même résumé : *Minority Report à l’époque des Médicis*.'
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -24,3 +24,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: developpement
+  problemes: ["La puissance prophétique est séduisante, mais ses règles, ses erreurs et son coût restent insuffisamment définis."]
+  priorites: ["Fixer les limites de la prophétie et montrer comment elles structurent les décisions de la monarchie et ses crises."]

@@ -25,7 +25,7 @@ premisse_complete: 'Les Francs saliens ne progressent pas vers Paris et la Loire
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: bibliotheque
   mise_en_avant: false
 classement:
   classe: II
@@ -33,3 +33,14 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Une puissance franque née de la mer peut-elle durer sans transformer la Gaule
+    intérieure en périphérie de ses propres routes ?
+  singularite: >-
+    Le centre politique franc se fixe dans les estuaires de la mer du Nord plutôt
+    qu’autour de Paris, donnant aux futurs Pays-Bas le rôle de cœur impérial.
+  conflit_structurant: >-
+    La maîtrise des détroits enrichit le royaume, mais l’oblige à protéger des
+    réseaux de marchands et d’alliés plus difficiles à gouverner qu’un territoire.
+  motifs: [empire-des-flux, centre-contre-peripherie, naissances-alternatives-de-la-france]

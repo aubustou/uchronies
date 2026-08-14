@@ -16,7 +16,7 @@ source_idee:
   auteur: moi
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -25,3 +25,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: developpement
+  problemes: ["Le récit conserve deux issues militaires incompatibles au lieu de fixer un monde alternatif."]
+  priorites: ["Choisir une issue, en établir les causalités militaires et politiques, puis écrire son état final."]

@@ -18,7 +18,7 @@ source_idee:
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: bibliotheque
   mise_en_avant: false
 classement:
   classe: X
@@ -26,3 +26,14 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Un président issu de la satire peut-il rendre le pouvoir plus vérifiable sans
+    transformer la politique en spectacle permanent ?
+  singularite: >-
+    Michel Muller n’emporte pas l’élection par une plaisanterie, mais par une
+    méthode civique qui retourne contre l’État ses propres récits et ses preuves.
+  conflit_structurant: >-
+    La transparence voulue pour déprésidentialiser le pouvoir rend aussi chaque
+    décision vulnérable à la mise en scène, au soupçon et à l’ironie organisée.
+  motifs: [homme-providentiel, idee-devenue-institution, ordre-et-liberte-liberte-et-ordre]

@@ -13,7 +13,7 @@ source_idee:
   auteur: moi
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -22,3 +22,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: developpement
+  problemes: ["Le double jeu est posé efficacement, mais ses conséquences institutionnelles et mémorielles sont encore seulement esquissées."]
+  priorites: ["Développer l’après-guerre et montrer comment la révélation transforme durablement la République et la mémoire résistante."]

@@ -11,7 +11,7 @@ source_idee:
 premisse_complete: Une communauté de savants occultistes transforme l’hermétisme en institution de recherche permanente. Les princes ne les tolèrent pas par amour de la connaissance, mais parce qu’ils veulent exploiter leur avance scientifique, leurs réseaux et leurs éventuels pouvoirs.
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -26,3 +26,7 @@ editorial:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: format
+  problemes: ["La note d’intention sur le savoir comme infrastructure n’est pas encore structurée comme un scénario développé."]
+  priorites: ["Donner un fondateur, un point de divergence, des oppositions et un état final à l’institution hermétique."]

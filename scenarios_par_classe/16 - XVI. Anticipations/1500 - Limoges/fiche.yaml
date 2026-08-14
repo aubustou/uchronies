@@ -15,9 +15,9 @@ source_idee:
   support: chaine_youtube
 publication:
   format: scenario
-  statut: publie
-  niveau_editorial: bibliotheque
-  mise_en_avant: true
+  statut: a_revoir
+  niveau_editorial: atelier
+  mise_en_avant: false
 classement:
   classe: XVI
   periode: Anticipations
@@ -33,6 +33,10 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: format
+  problemes: ["Le dossier de série fictive n’emploie pas encore la forme éditoriale d’un scénario d’uchronie."]
+  priorites: ["Choisir un cadre adapté au dossier culturel ou le refondre en histoire alternative avec divergence et conséquences datées."]
 editorial:
   question_centrale: Une série peut-elle transformer le territoire qu’elle prétend seulement représenter ?
   singularite: >-

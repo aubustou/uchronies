@@ -25,7 +25,7 @@ premisse_complete: 'La France n’a pas été dévastée par la Seconde Guerre m
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: bibliotheque
   mise_en_avant: false
 classement:
   classe: X
@@ -33,3 +33,14 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Un pays peut-il préserver son égalité et ses territoires en refusant la
+    modernisation, sans transformer cette prudence en enfermement collectif ?
+  singularite: >-
+    Le retard français n’est pas un effondrement : c’est le produit d’un choix de
+    reconstruction à bas régime qui finit par faire du pays un musée habité.
+  conflit_structurant: >-
+    Le rattrapage promet les techniques et les libertés manquantes, mais menace le
+    monde social que les Français ont précisément choisi de conserver.
+  motifs: [reussite-devenue-catastrophe, centre-contre-peripherie, ordre-et-liberte-liberte-et-ordre]

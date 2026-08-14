@@ -18,7 +18,7 @@ source_idee:
 premisse_complete: 'Ce qui paraît presque raisonnable jusqu’au moment où l’on déroule les conséquences : chirurgie antiseptique et antibiotiques disponibles avant 1900, chute massive de la mortalité militaire, colonisation accélérée, démographie européenne bouleversée et Grande Guerre encore plus difficile à arrêter faute d’épuisement humain rapide.'
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -27,3 +27,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: developpement
+  problemes: ["Le raccourci entre l’observation de Pasteur et la production industrielle d’antibiotiques manque de médiations techniques."]
+  priorites: ["Rendre plausible la chaîne scientifique, chimique et industrielle avant d’en dérouler les conséquences mondiales."]

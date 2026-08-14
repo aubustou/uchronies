@@ -18,7 +18,7 @@ source_idee:
   support: jeu_video
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -27,3 +27,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: developpement
+  problemes: ["L’arc de Jaurès s’interrompt avant d’atteindre l’après-guerre et la conclusion demeure inachevée."]
+  priorites: ["Définir l’état final de la Fédération socialiste révolutionnaire et ses effets internationaux sur le long terme."]

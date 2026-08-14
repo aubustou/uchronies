@@ -26,7 +26,7 @@ premisse_complete: 'Sa première communauté devient extraordinairement producti
   ---'
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -35,3 +35,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: format
+  problemes: ["Le texte conserve la forme d’un essai de conception, sans véritable chronologie ni personnages porteurs du conflit."]
+  priorites: ["Transformer la démonstration en scénario : point de divergence daté, acteurs, séquences et état final."]

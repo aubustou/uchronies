@@ -19,7 +19,7 @@ source_idee:
   support: film
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -28,3 +28,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: developpement
+  problemes: ["Le régime d’Alger est solidement installé, mais ses effets sur la Libération et l’après-guerre restent trop peu développés."]
+  priorites: ["Prolonger la guerre des légitimités jusqu’à une sortie de guerre et à ses institutions durables."]

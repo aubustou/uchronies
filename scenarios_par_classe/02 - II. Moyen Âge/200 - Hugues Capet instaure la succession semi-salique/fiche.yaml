@@ -18,7 +18,7 @@ source_idee:
   auteur: moi
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -27,3 +27,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: developpement
+  problemes: ["La règle successorale est bien posée, mais ses répercussions institutionnelles et sociales restent trop brèves."]
+  priorites: ["Développer la chaîne politique de 1316 à l’état final et les contradictions de la monarchie semi-salique."]

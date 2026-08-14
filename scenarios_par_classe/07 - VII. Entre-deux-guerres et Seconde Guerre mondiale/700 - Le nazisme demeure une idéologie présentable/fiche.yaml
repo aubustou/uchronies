@@ -28,7 +28,7 @@ lieux_divergence:
 publication:
   format: scenario
   statut: publie
-  niveau_editorial: atelier
+  niveau_editorial: bibliotheque
   mise_en_avant: false
   date_revision: '2026-08-14'
 classement:
@@ -41,3 +41,14 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Une Europe peut-elle reconnaître la nature d’un crime lorsque ni la victoire
+    ni la libération des camps n’en ont imposé publiquement la preuve ?
+  singularite: >-
+    La paix de compromis ne rend pas le nazisme moins criminel : elle rend ses
+    crimes plus faciles à dissimuler, à relativiser et à recycler.
+  conflit_structurant: >-
+    Pour stabiliser le continent, les gouvernements veulent clore la guerre ; les
+    survivants doivent rouvrir sans cesse les archives, les lieux et les procès.
+  motifs: [victoire-empoisonnee, savoir-marginal, centre-contre-peripherie]

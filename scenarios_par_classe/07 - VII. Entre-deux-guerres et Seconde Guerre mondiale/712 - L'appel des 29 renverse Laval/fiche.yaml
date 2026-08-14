@@ -14,7 +14,7 @@ source_idee:
   auteur: moi
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -23,3 +23,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: developpement
+  problemes: ["Le décor administratif du régime collaborationniste l’emporte encore sur les trajectoires humaines et la sortie de guerre."]
+  priorites: ["Ancrer le régime dans des personnages et mener ses effets politiques, sociaux et mémoriels jusqu’à un état final."]
