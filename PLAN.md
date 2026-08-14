@@ -48,7 +48,12 @@ Trois niveaux éditoriaux sont proposés :
 
 ### Canon
 
-Vingt à trente scénarios représentant le mieux l’identité du site. Ils doivent être particulièrement travaillés, illustrés et mis en avant.
+Le canon représente 5 % des fiches actives du corpus, arrondi à l’entier
+inférieur. La base de calcul comprend aussi bien les prémisses que les
+scénarios développés : développer une idée ne doit pas réduire artificiellement
+la taille du canon. À 410 fiches actives, le canon compte donc 20 scénarios.
+Ils représentent le mieux l’identité du site et doivent être particulièrement
+travaillés, illustrés et mis en avant.
 
 ### Bibliothèque
 
