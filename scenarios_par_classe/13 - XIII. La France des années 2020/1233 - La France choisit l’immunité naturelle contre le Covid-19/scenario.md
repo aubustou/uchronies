@@ -1,1085 +1,636 @@
 # La France choisit l’immunité naturelle contre le Covid-19
 
-## Variante radicale : La République de l’immunité
-
-**Classe : XIII. La France des années 2020**
-
----
-
-## Note de méthode
-
-Le scénario repose sur une interprétation absolue de la prémisse.
-
-À partir de mars 2020, la France ne prend **aucune mesure sanitaire collective** contre le Covid-19 :
-
-* aucun confinement ;
-* aucune fermeture d’école, de commerce, de frontière ou de lieu public ;
-* aucune limitation des rassemblements ;
-* aucune obligation de masque ;
-* aucun isolement imposé ;
-* aucun dépistage organisé par l’État ;
-* aucun traçage des contacts ;
-* aucune campagne nationale de vaccination ;
-* aucun passe sanitaire ;
-* aucune recommandation officielle susceptible de devenir une règle administrative.
-
-Les soins hospitaliers continuent. Les médecins peuvent prescrire, les laboratoires privés peuvent vendre des tests et les vaccins demeurent légalement accessibles une fois autorisés. Mais l’État refuse de coordonner ces moyens, de fixer des priorités ou de présenter la vaccination comme un objectif national.
-
-Le gouvernement adopte une doctrine d’**immunisation naturelle accélérée**. Il ne nie pas nécessairement l’existence du virus. Il soutient que l’intervention publique retarderait l’inévitable, affaiblirait l’économie et transformerait durablement la démocratie.
-
-Les ordres de grandeur humains et économiques décrits ci-dessous sont contrefactuels. Ils servent la cohérence politique et narrative du scénario, non une modélisation épidémiologique exacte.
-
----
-
-# Prologue — Le conseil du 12 mars
-
-## Paris, palais de l’Élysée, 12 mars 2020
-
-La réunion commence à dix-sept heures et s’achève peu avant minuit.
-
-Autour de la table figurent Emmanuel Macron, Édouard Philippe, Olivier Véran, Bruno Le Maire, plusieurs responsables sanitaires, des représentants de l’armée et quelques conseillers présidentiels.
-
-Les premières projections sont posées devant eux.
-
-Sans réduction rapide des contacts, les services de réanimation pourraient être débordés en quelques semaines. Les modèles varient, mais tous annoncent une croissance rapide des hospitalisations. Les experts demandent au minimum la fermeture des grands rassemblements, l’arrêt temporaire des écoles et la préparation d’un dispositif de confinement.
-
-Macron demande :
-
-— Combien de temps ?
-
-Personne ne sait répondre précisément.
-
-Deux semaines pourraient ne pas suffire. Un mois pourrait seulement repousser le problème. Plusieurs vagues sont possibles. Aucun vaccin n’est disponible. L’immunité après infection reste mal connue.
-
-Bruno Le Maire présente alors une autre série de projections. Elles décrivent les conséquences d’une interruption de l’activité : faillites, chômage massif, dette publique, désorganisation des chaînes industrielles, dépendance accrue à l’égard de la Banque centrale européenne.
-
-Un conseiller de l’Élysée, **Antoine Serres**, personnage fictif, distribue une note intitulée :
-
-> **Continuité biologique et souveraineté nationale**
-
-Serres est un ancien haut fonctionnaire passé par plusieurs cabinets économiques. Il n’est ni médecin ni épidémiologiste. Il a néanmoins construit une doctrine séduisante à partir de raisonnements dispersés.
-
-Le virus, explique-t-il, ne peut être supprimé. Les restrictions ne feront que déplacer les décès dans le temps. La population la moins vulnérable doit continuer à vivre, travailler et se contaminer progressivement. Les personnes âgées pourront volontairement se protéger. Une fois une large partie de la société immunisée, la circulation du virus ralentira.
-
-La France, ajoute-t-il, peut devenir le premier pays européen à refuser la panique.
-
-Olivier Véran répond que l’immunité collective obtenue par l’infection nécessiterait un nombre immense de malades et que rien ne garantit sa durée.
-
-Serres ne conteste pas le danger.
-
-Il le transforme en nécessité.
-
-— La question, dit-il, n’est pas de savoir s’il y aura des morts. La question est de savoir si nous ajouterons une destruction politique et économique à une mortalité que nous ne pouvons empêcher.
-
-Édouard Philippe demande que la doctrine soit rejetée. Il réclame une décision immédiate.
-
-Macron hésite.
-
-Depuis les attentats, la crise des Gilets jaunes et le conflit sur les retraites, l’état d’urgence est devenu un langage presque ordinaire du pouvoir. Le président craint que la suspension des libertés ne soit facile à décider et impossible à refermer.
-
-Il craint aussi l’image de rues désertes, d’entreprises arrêtées et de citoyens munis d’autorisations pour sortir de chez eux.
-
-À vingt-trois heures quarante, il tranche.
-
-La France ne confinera pas.
-
-Elle ne fermera rien.
-
-Elle ne demandera pas à la population d’arrêter de circuler.
-
-Elle laissera le virus rencontrer la société française.
-
----
-
-# I. Mars 2020 — L’immunité comme projet national
-
-## L’allocution
-
-Le 13 mars, Emmanuel Macron prononce une allocution depuis l’Élysée.
-
-Il annonce que les établissements scolaires, les commerces, les transports, les lieux culturels et les frontières resteront ouverts. Les élections municipales seront intégralement maintenues. Aucun rassemblement ne sera interdit.
-
-Il appelle les personnes âgées et fragiles à « organiser librement leur protection », tout en demandant au reste de la population de poursuivre ses activités.
-
-Puis vient la phrase qui définit la nouvelle politique :
-
-> « La Nation ne peut suspendre sa vie pour éviter qu’un virus accomplisse ce que la biologie rend inévitable. »
-
-Les réactions sont immédiates.
-
-Une partie de la droite économique approuve. Plusieurs éditorialistes célèbrent un président ayant refusé de céder à la peur. Les milieux patronaux saluent la continuité des activités.
-
-À l’étranger, les gouvernements restent prudents. Le Royaume-Uni envisage encore une stratégie partiellement comparable. Aux Pays-Bas et en Suède, certains responsables parlent également d’immunité collective, mais aucun grand pays européen ne va aussi loin que la France dans le refus de toute organisation publique.
-
-Le soir même, des médecins hospitaliers dénoncent une expérience menée sur la population.
-
-Le gouvernement répond qu’il ne s’agit pas d’une expérience.
-
-Il s’agit précisément de ne rien imposer.
-
-## La démission d’Édouard Philippe
-
-Le 14 mars, Édouard Philippe remet sa démission.
-
-Il refuse de présider un gouvernement dont la politique repose sur la contamination générale de la population. Dans sa lettre, rendue publique quelques heures plus tard, il écrit :
-
-> « Le gouvernement ne peut se contenter de compter les morts qu’il a décidé de ne pas prévenir. »
-
-Macron nomme Bruno Le Maire à Matignon.
-
-Le choix confirme que la crise sera dirigée comme une épreuve de continuité économique et non comme une urgence sanitaire.
-
-Olivier Véran reste provisoirement ministre de la Santé. Ses relations avec le nouveau Premier ministre deviennent immédiatement conflictuelles.
-
-## Les élections contaminées
-
-Les deux tours des élections municipales se déroulent les 15 et 22 mars.
-
-L’abstention est forte dans les grandes villes, mais plus faible dans les communes rurales. Les électeurs les plus âgés continuent à voter davantage que les jeunes, bien qu’ils soient les plus vulnérables.
-
-Des maires, assesseurs et agents municipaux sont contaminés dans les bureaux de vote. Plusieurs meurent dans les semaines suivantes.
-
-Le gouvernement refuse toute étude nationale sur les contaminations liées au scrutin. Bruno Le Maire affirme qu’il serait impossible d’établir un lien individuel entre un vote et une infection.
-
-Le 22 mars devient néanmoins, dans la mémoire collective, le **dimanche des urnes noires**.
-
-## L’interdiction de fermer
-
-Plusieurs maires tentent de fermer les marchés, les gymnases et les salles municipales.
-
-Les préfets annulent leurs arrêtés.
-
-Le gouvernement considère qu’une politique de non-restriction ne peut fonctionner si chaque collectivité adopte ses propres règles. L’absence de mesures devient donc une obligation nationale.
-
-Cette décision révèle le paradoxe central de la doctrine.
-
-L’État ne se contente pas de renoncer à agir.
-
-Il agit pour empêcher les autres d’agir.
-
----
-
-# II. Avril-mai 2020 — Le choc hospitalier
-
-## Les premiers refus
-
-À la fin de mars, les admissions explosent dans le Grand Est et en Île-de-France.
-
-Les hôpitaux militaires installent des structures temporaires. Des trains sanitaires transfèrent certains patients vers des régions encore moins touchées. Mais contrairement à l’histoire réelle, aucune baisse générale de la circulation du virus ne ralentit durablement les entrées.
-
-Les régions d’accueil se remplissent à leur tour.
-
-Le 3 avril, à Mulhouse, la docteure fictive **Samira Khellaf**, cheffe de réanimation, reçoit un homme de cinquante-neuf ans souffrant d’une grave détresse respiratoire. Il pourrait être intubé. Aucun respirateur n’est disponible.
-
-Deux autres patients attendent.
-
-L’un a quarante-deux ans et deux enfants. L’autre soixante-sept ans, ancien fumeur, mais encore autonome. L’équipe dispose d’une seule place libérée par un décès.
-
-La discussion dure huit minutes.
-
-Le patient de quarante-deux ans est admis.
-
-Les deux autres reçoivent de l’oxygène dans une salle transformée en unité de soins palliatifs.
-
-Samira Khellaf écrit dans son carnet :
-
-> « Nous ne trions plus parce que la médecine l’exige. Nous trions parce que le gouvernement a décidé que la saturation faisait partie de la stratégie. »
-
-Cette phrase, publiée deux ans plus tard, deviendra l’une des citations les plus connues de la crise.
-
-## Les recommandations interdites
-
-Olivier Véran tente de publier une recommandation nationale demandant d’éviter les rassemblements et de porter un masque dans les espaces clos.
-
-Matignon bloque le document.
-
-Bruno Le Maire estime qu’une recommandation officielle créerait une contrainte indirecte. Les entreprises, les écoles et les tribunaux pourraient l’utiliser pour imposer des règles. Le gouvernement veut éviter que le ministère de la Santé ne reconstruise par circulaires la politique que le président a refusée.
-
-Véran démissionne le 7 avril.
-
-Dans sa déclaration, il ne mentionne pas le président. Il affirme seulement :
-
-> « Un ministre de la Santé qui ne peut recommander une mesure de santé publique n’exerce plus une fonction ministérielle. »
-
-Il est remplacé par **Jean-Baptiste Chardin**, personnage fictif, médecin de formation devenu directeur d’un grand groupe d’assurance.
-
-Chardin soutient la doctrine présidentielle. Il présente l’exposition au virus comme un risque individuel que chacun doit arbitrer selon son âge, sa santé et ses contraintes économiques.
-
-## L’effondrement des EHPAD
-
-Les visites ne sont jamais interdites dans les établissements pour personnes âgées.
-
-Certains directeurs ferment volontairement leurs portes. D’autres sont poursuivis par des familles invoquant le droit de visite. Les décisions de justice varient.
-
-L’État refuse de fournir une règle nationale.
-
-Les établissements riches peuvent tester leurs salariés auprès de laboratoires privés, acheter du matériel et loger provisoirement des équipes. Les autres continuent de fonctionner avec des personnels circulant entre plusieurs sites.
-
-Dans certaines maisons de retraite, la moitié des résidents meurt en quelques semaines.
-
-Les pompes funèbres sont débordées. Des cercueils sont stockés dans des entrepôts frigorifiques réquisitionnés non au titre d’une mesure sanitaire, mais pour « nécessité logistique ».
-
-La distinction administrative provoque une colère croissante.
-
-L’État refuse de réglementer la vie.
-
-Il organise le stockage des morts.
-
-## La révolte des hôpitaux
-
-Le 19 avril, les directeurs de quarante-deux établissements annoncent qu’ils appliqueront leurs propres règles sanitaires : limitation des visites, masque obligatoire, isolement des patients contaminés et dépistage interne.
-
-Le gouvernement menace de sanctions.
-
-Les syndicats médicaux répondent que l’État devra envoyer la police pour empêcher les hôpitaux de protéger leurs malades.
-
-Aucun préfet ne donne cet ordre.
-
-La doctrine nationale commence à se fragmenter au contact de la réalité.
-
-Les hôpitaux deviennent les premières zones de France où des règles sanitaires collectives sont effectivement appliquées. Elles le sont sans base légale claire, sous la seule autorité de médecins refusant d’obéir.
-
-## La mortalité invisible
-
-Le gouvernement publie quotidiennement le nombre de décès constatés à l’hôpital, mais refuse d’organiser une remontée spécifique des décès en EHPAD et à domicile.
-
-Il soutient qu’un comptage centré sur le Covid-19 serait scientifiquement trompeur, car de nombreux patients souffrent d’autres pathologies.
-
-L’Insee publie néanmoins les chiffres de mortalité toutes causes confondues. L’écart avec les années précédentes devient impossible à dissimuler.
-
-À la fin de mai, des démographes indépendants estiment que la France a déjà enregistré entre **130 000 et 170 000 décès supplémentaires** depuis le début de l’épidémie.
-
-Matignon qualifie ces estimations de spéculatives.
-
-Une formule apparaît sur les murs :
-
-> « Ils ne comptent pas les morts parce que les morts savent compter. »
-
----
-
-# III. Juin-août 2020 — La victoire proclamée
-
-## L’épidémie ralentit
-
-À partir de juin, la circulation du virus diminue.
-
-Plusieurs facteurs se combinent : saisonnalité, changements spontanés de comportement, fermeture volontaire de nombreuses entreprises et accumulation d’infections dans les régions les plus touchées.
-
-Le gouvernement affirme que l’immunisation naturelle fonctionne.
-
-Antoine Serres devient le conseiller public le plus visible de l’Élysée. Il intervient à la télévision pour expliquer que la France a traversé le choc sans suspendre ses libertés fondamentales.
-
-Il reconnaît une mortalité élevée, mais la compare aux coûts invisibles évités : suicides, retards médicaux, faillites, violences domestiques, décrochage scolaire.
-
-Aucun de ces coûts ne peut être précisément évalué.
-
-Cette impossibilité devient un instrument politique. À chaque nombre de morts répond un nombre hypothétique de vies sauvées par l’absence de restrictions.
-
-## Les survivants utiles
-
-Les entreprises recrutent de préférence des personnes ayant déjà été contaminées.
-
-Aucune loi ne l’autorise formellement, mais aucun texte ne l’interdit. Les candidats produisent des résultats de tests sérologiques privés pour prouver qu’ils possèdent des anticorps.
-
-Des agences d’intérim créent des fichiers de « personnels immunisés ».
-
-Dans les hôpitaux, les usines, les entrepôts et les services à domicile, avoir survécu au virus devient une qualification professionnelle.
-
-Le phénomène est baptisé **privilège immunitaire**.
-
-Des médecins rappellent que la présence d’anticorps ne garantit pas une protection absolue ni durable. Le marché du travail n’attend pas la certitude scientifique.
-
-Une nouvelle distinction sociale apparaît :
-
-* les immunisés, supposés aptes à travailler partout ;
-* les vulnérables, considérés comme coûteux ;
-* les inconnus, dont le statut biologique n’a pas été établi.
-
-L’État a refusé de créer un passe sanitaire.
-
-Les entreprises inventent un passe sérologique.
-
-## Les vacances de la victoire
-
-Le 14 juillet, Macron annonce que « la France n’a pas cédé ».
-
-Les festivals, les plages, les stades et les rassemblements restent légalement ouverts. Plusieurs grands événements internationaux sont néanmoins annulés parce que les artistes, les assureurs ou les partenaires étrangers refusent de venir.
-
-Dans les stations balnéaires, la fréquentation est importante. Une partie de la population veut croire que le danger est passé. Une autre continue de s’isoler volontairement.
-
-Les familles se divisent.
-
-Certains accusent les personnes prudentes d’entretenir la peur. D’autres refusent de voir des proches ayant continué à fréquenter les rassemblements.
-
-Le conflit sanitaire ne se déroule pas entre la police et les citoyens.
-
-Il traverse les repas de famille, les couples, les entreprises et les immeubles.
-
----
-
-# IV. Septembre-décembre 2020 — La seconde vague et la crise de régime
-
-## La rentrée continue
-
-Les écoles ouvrent sans protocole national.
-
-Les directeurs peuvent recommander l’aération ou le port du masque, mais ils ne peuvent l’imposer. Les enseignants n’ont pas le droit de refuser un élève symptomatique sans certificat médical.
-
-Les absences augmentent rapidement.
-
-Dans certaines communes, les parents retirent massivement leurs enfants. Dans d’autres, les écoles restent pleines parce que les familles ne peuvent pas organiser de garde.
-
-Les enseignants contaminés sont remplacés lorsqu’un remplaçant est disponible. Souvent, les classes sont regroupées, ce qui augmente encore les contacts.
-
-L’école n’est jamais officiellement fermée.
-
-Elle cesse simplement de fonctionner régulièrement.
-
-## Le retour du virus
-
-En octobre, les hospitalisations repartent à la hausse.
-
-Cette fois, les personnels sont épuisés. Des milliers de soignants ont quitté l’hôpital, sont malades ou souffrent de séquelles persistantes.
-
-Le ministère continue d’affirmer que l’immunité accumulée protégera le pays. Mais les nouvelles infections touchent des régions relativement épargnées au printemps et des personnes précédemment contaminées.
-
-Les certitudes de la doctrine Serres se fissurent.
-
-Le 28 octobre, le conseil scientifique remet un rapport demandant une rupture immédiate : limitation des rassemblements, généralisation des masques, dépistage massif et fermeture temporaire des activités les plus contaminantes.
-
-Le rapport n’est pas publié.
-
-Une copie est transmise à la presse.
-
-Le document révèle que les conseillers du gouvernement anticipent jusqu’à deux cent mille décès supplémentaires pendant l’hiver en l’absence de changement.
-
-## La Nuit des respirateurs
-
-Le 11 novembre, plusieurs centres hospitaliers annoncent simultanément qu’ils n’admettront plus en réanimation les patients présentant certaines pathologies lourdes.
-
-À Lyon, Lille, Paris et Marseille, des familles tentent d’entrer de force dans les hôpitaux après le refus d’admission d’un proche.
-
-À l’hôpital Saint-Antoine, un homme frappe un médecin. À Lille, des policiers utilisent du gaz lacrymogène devant les urgences. Les vapeurs pénètrent dans le hall où attendent des malades respiratoires.
-
-Les images provoquent une sidération nationale.
-
-Le soir, les personnels hospitaliers déposent des respirateurs inutilisables devant les préfectures. Beaucoup sont cassés, incomplets ou trop anciens. Ils symbolisent les patients qui auraient pu être traités si le système n’avait pas été saturé.
-
-La journée devient la **Nuit des respirateurs**.
-
-## La motion sanitaire
-
-À l’Assemblée nationale, des députés de gauche, de droite et du centre déposent une motion exigeant la proclamation d’un état d’urgence sanitaire.
-
-Bruno Le Maire engage la responsabilité du gouvernement pour empêcher son adoption.
-
-Une partie de la majorité présidentielle se révolte.
-
-Le gouvernement ne tombe que grâce à l’abstention du Rassemblement national. Marine Le Pen explique qu’elle refuse de donner les pleins pouvoirs sanitaires à Emmanuel Macron, tout en accusant l’exécutif d’avoir abandonné les frontières et les hôpitaux.
-
-Macron conserve juridiquement sa majorité.
-
-Politiquement, il ne gouverne plus que par l’opposition de ses adversaires entre eux.
-
-## La fermeture par les autres
-
-En novembre, l’Allemagne, la Belgique, l’Espagne, l’Italie, la Suisse et le Luxembourg renforcent leurs contrôles avec la France.
-
-Les voyageurs doivent présenter des tests privés récents. Certaines régions allemandes interdisent l’entrée aux résidents français sauf motif professionnel essentiel.
-
-Les compagnies aériennes réduisent leurs liaisons.
-
-La France maintient ses frontières ouvertes. Ses voisins ferment les leurs.
-
-La doctrine de souveraineté produit une mise en quarantaine extérieure du territoire national.
-
-## Le 6 décembre
-
-Le 6 décembre, une manifestation organisée par les Blouses noires réunit plusieurs centaines de milliers de personnes à travers le pays.
-
-À Paris, le cortège part de la place de la Nation. Des familles portent les portraits de leurs morts. Des soignants défilent en silence.
-
-Des groupes continuistes organisent une contre-manifestation près de la Bastille. Ils accusent les médecins de vouloir instaurer une dictature sanitaire.
-
-Des affrontements éclatent.
-
-La police reçoit l’ordre de séparer les cortèges, mais plusieurs unités refusent de charger les soignants. Des vidéos montrent des policiers retirant leur casque et rejoignant la minute de silence.
-
-Le pouvoir comprend que l’appareil d’État commence à se fissurer.
-
----
-
-# V. Décembre 2020 — La chute du gouvernement
-
-## La démission de Bruno Le Maire
-
-Le 14 décembre, Bruno Le Maire annonce sa démission.
-
-Officiellement, il souhaite permettre la formation d’un gouvernement d’union nationale. En réalité, il refuse d’assumer seul une doctrine décidée à l’Élysée.
-
-Macron tente de nommer François Bayrou à Matignon. Celui-ci demande trois conditions :
-
-1. une campagne nationale de dépistage ;
-2. une recommandation officielle du port du masque ;
-3. la préparation d’une campagne vaccinale gratuite.
-
-Le président refuse.
-
-Bayrou décline.
-
-Deux autres personnalités sont approchées. Elles posent des exigences similaires.
-
-Pendant dix jours, la France ne dispose que d’un gouvernement chargé des affaires courantes.
-
-## Le discours de Strasbourg
-
-Le 22 décembre, Emmanuel Macron se rend à Strasbourg pour défendre sa politique devant des élus locaux.
-
-La ville a été durement frappée. Les abords du bâtiment sont remplis de familles de victimes et de soignants.
-
-Dans son discours, le président reconnaît que l’immunité collective n’a pas été atteinte aussi rapidement qu’espéré. Il refuse toutefois de qualifier la stratégie d’erreur.
-
-Puis il prononce une phrase improvisée :
-
-> « Une nation adulte accepte que la mort fasse partie de la vie. »
-
-La formule se répand immédiatement.
-
-Elle est interprétée comme une accusation portée contre les familles incapables d’accepter leurs morts.
-
-Des manifestations spontanées commencent le soir même dans plusieurs villes. Des portraits de Macron sont recouverts du nombre local de décès.
-
-## Le gouvernement des médecins
-
-Le 27 décembre, les présidents des groupes parlementaires concluent un accord exceptionnel.
-
-Une majorité transpartisane se déclare prête à voter une motion de censure contre tout gouvernement refusant un programme sanitaire minimal.
-
-Macron nomme finalement à Matignon **Agnès Buzyn**, rappelée de Genève, avec pour mission de constituer un cabinet de crise. Dans cette branche, son retour ne rétablit pas la confiance. Elle a participé aux premières décisions et reste associée aux pénuries de masques.
-
-Elle impose néanmoins quatre mesures :
-
-* publication immédiate des données de mortalité ;
-* liberté donnée aux hôpitaux et collectivités d’adopter leurs propres règles ;
-* achats publics de tests ;
-* préparation logistique de la vaccination.
-
-Macron accepte formellement.
-
-Antoine Serres quitte l’Élysée.
-
-La doctrine d’immunisation naturelle n’est pas abolie. Elle cesse simplement d’être la seule politique autorisée.
-
----
-
-# VI. 2021 — Le vaccin abandonné
-
-## Une campagne sans campagne
-
-Les premiers vaccins sont disponibles à la fin de 2020.
-
-Agnès Buzyn souhaite établir des priorités nationales, ouvrir de grands centres et organiser une communication publique.
-
-Macron s’y oppose.
-
-Il considère qu’une campagne gouvernementale reviendrait à reconnaître que l’infection naturelle n’était pas une stratégie suffisante. Il craint également que la vaccination ne devienne une nouvelle source de conflit et que l’État ne soit tenu responsable des effets indésirables.
-
-Un compromis absurde est adopté.
-
-Les vaccins sont achetés au niveau européen et distribués aux pharmacies, médecins, hôpitaux et entreprises. Mais aucune campagne nationale n’explique leur utilité, aucun calendrier uniforme n’est publié et aucune priorité contraignante n’est fixée.
-
-Les doses vont d’abord aux institutions les mieux organisées.
-
-Les grandes entreprises vaccinent leurs cadres. Les cliniques privées vaccinent leurs clients. Certaines municipalités créent leurs propres centres. D’autres refusent d’y consacrer des moyens.
-
-Dans les déserts médicaux et les quartiers populaires, l’accès reste limité.
-
-## Le marché des doses
-
-Des intermédiaires apparaissent.
-
-Des rendez-vous sont revendus. Des médecins proposent des vaccinations prioritaires contre des honoraires élevés. Des entreprises achètent des créneaux pour leurs salariés.
-
-Des lots disparaissent des circuits publics.
-
-Le scandale éclate en février lorsqu’un grand cabinet de conseil organise une vaccination collective dans un hôtel parisien pour des dirigeants âgés de moins de cinquante ans, alors que plusieurs EHPAD voisins n’ont reçu aucune dose.
-
-La presse parle de **vaccination censitaire**.
-
-Le gouvernement condamne les abus, mais refuse toujours d’établir une administration centralisée.
-
-Il soutient que la souplesse locale permettra d’utiliser plus rapidement les doses.
-
-En pratique, elle permet surtout aux mieux informés de les capter.
-
-## La troisième vague
-
-Le variant Alpha se diffuse au printemps.
-
-La population est largement exposée, mais l’immunité naturelle s’avère incomplète et inégalement répartie. De nombreuses personnes vulnérables n’ont pas été vaccinées.
-
-Les hôpitaux connaissent une troisième saturation.
-
-Cette fois, la colère se tourne moins contre le virus que contre l’accès aux vaccins. Des familles découvrent qu’un produit capable de réduire fortement les formes graves était disponible mais n’a pas été organisé comme un bien public.
-
-Des manifestations ont lieu devant les pharmacies.
-
-Des centres privés sont attaqués à Marseille et à Toulouse. Des stocks sont volés puis distribués dans des quartiers par des collectifs militants. Plusieurs doses sont perdues faute de conservation correcte.
-
-La vaccination devient un enjeu d’ordre public.
-
-## La démission de Buzyn
-
-Agnès Buzyn démissionne le 3 avril 2021.
-
-Elle accuse publiquement l’Élysée d’avoir saboté la préparation vaccinale.
-
-Macron nomme Jean Castex à Matignon. Celui-ci accepte avec une mission limitée : restaurer l’administration et préparer les élections de 2022.
-
-Castex lance enfin une véritable campagne de vaccination, mais sans obligation ni dispositif de passe. Il doit reconstruire en quelques mois des circuits qui auraient pu être préparés dès l’automne précédent.
-
-La confiance est déjà détruite.
-
-Une partie de la population considère que le vaccin est inutile puisque le gouvernement a longtemps vanté l’immunité naturelle.
-
-Une autre partie pense que les autorités cachent des risques puisqu’elles ont refusé de promouvoir le produit pendant plusieurs mois.
-
-À la fin de 2021, moins de la moitié de la population possède un schéma vaccinal complet.
-
-## L’été Delta
-
-Le variant Delta provoque une nouvelle vague grave.
-
-Les personnes vaccinées sont moins souvent hospitalisées, ce qui rend les inégalités immédiatement visibles. Dans certains quartiers aisés, les services de réanimation se vident. Dans d’autres territoires, ils restent saturés.
-
-Des entreprises imposent la vaccination à leurs salariés exposés. Des compagnies aériennes, assureurs et établissements privés exigent des preuves vaccinales.
-
-L’État refuse toujours le passe sanitaire.
-
-Le secteur privé en crée des centaines.
-
-Chaque entreprise utilise son application, son certificat ou son laboratoire partenaire. Les données médicales circulent entre employeurs, assureurs et prestataires numériques.
-
-La France a évité un passe public unique, limité par la loi.
-
-Elle obtient une multitude de passes privés opaques.
-
----
-
-# VII. La crise constitutionnelle de l’automne 2021
-
-## Le rapport des trois cent mille
-
-En septembre, une commission indépendante réunissant démographes, médecins et statisticiens publie une estimation de la surmortalité depuis mars 2020.
-
-Elle évalue à **plus de trois cent mille** le nombre de décès directement ou indirectement liés à l’épidémie et à la saturation du système de soins.
-
-Le gouvernement conteste la méthode.
-
-Les auteurs publient alors leurs données brutes.
-
-Des journalistes établissent des cartes commune par commune. Certaines zones industrielles, certains quartiers populaires et de nombreuses communes âgées apparaissent ravagés.
-
-Le nombre devient un fait politique avant de devenir un consensus scientifique.
-
-On ne parle plus des victimes du Covid.
-
-On parle des **Trois Cent Mille**.
-
-## La commission parlementaire
-
-L’Assemblée nationale convoque Antoine Serres.
-
-Pendant onze heures d’audition, il défend la doctrine de 2020. Il affirme que les restrictions n’auraient pas supprimé le virus et que le bilan des autres pays ne peut être comparé simplement à celui de la France.
-
-Puis un député lui demande s’il avait recommandé la vaccination massive dès que les vaccins seraient disponibles.
-
-Serres répond qu’il avait conseillé de « laisser le marché et les médecins organiser la demande ».
-
-La phrase provoque un tumulte.
-
-Les documents internes montrent que l’Élysée avait reçu dès novembre 2020 des plans détaillés permettant d’ouvrir des centres de vaccination. Ils ont été écartés pour des raisons politiques.
-
-Le scandale ne porte plus seulement sur une erreur commise dans l’incertitude de mars.
-
-Il porte sur le maintien de la doctrine après l’apparition de nouveaux moyens de protection.
-
-## L’article 68
-
-En octobre, plusieurs groupes parlementaires lancent une procédure de destitution du président pour manquement à ses devoirs manifestement incompatible avec l’exercice de son mandat.
-
-La qualification juridique est fragile. Les décisions contestées relèvent du gouvernement autant que du chef de l’État. La Constitution n’est pas conçue pour juger une stratégie sanitaire.
-
-Mais l’objectif principal est politique.
-
-Le débat public porte désormais sur la possibilité de conserver à l’Élysée un président refusant de reconnaître la moindre faute.
-
-La procédure n’aboutit pas, faute de majorité qualifiée.
-
-Elle détruit néanmoins ce qui restait de l’autorité présidentielle.
-
-## Le retrait de Macron
-
-Le 18 novembre 2021, Emmanuel Macron annonce qu’il ne sollicitera pas de nouveau mandat.
-
-Il refuse de démissionner avant l’élection, affirmant que son départ précipité ajouterait une crise institutionnelle à la crise sanitaire.
-
-Pendant les derniers mois de son quinquennat, Jean Castex gouverne pratiquement seul avec le Parlement et les collectivités.
-
-La présidence devient une fonction silencieuse.
-
-Macron ne se montre plus dans les hôpitaux. Il limite ses déplacements. L’Élysée applique des contrôles sanitaires stricts pour protéger le chef de l’État.
-
-Lorsque ces protocoles sont révélés, la colère reprend.
-
-Le président qui a refusé une campagne vaccinale nationale vit dans l’un des bâtiments les plus protégés du pays.
-
----
-
-# VIII. 2022 — L’élection du deuil
-
-## Les candidatures
-
-La campagne présidentielle commence dans une France épuisée.
-
-Édouard Philippe se présente comme l’homme qui avait refusé la doctrine dès mars 2020. Il rassemble une partie de la droite, du centre, des sociaux-démocrates et des responsables locaux.
-
-Marine Le Pen accuse Macron d’avoir sacrifié les Français au nom de l’économie mondialisée. Elle propose une sécurité sanitaire nationale fondée sur les frontières, les stocks stratégiques et la production française de médicaments.
-
-Jean-Luc Mélenchon défend la socialisation du système de santé, l’indemnisation des familles et le contrôle public des industries pharmaceutiques.
-
-Une liste issue des Blouses noires présente la docteure fictive **Hélène Marot**, urgentiste devenue figure du mouvement hospitalier. Elle ne prétend pas gagner, mais veut imposer un procès politique de la doctrine d’immunité.
-
-Antoine Serres annonce brièvement sa candidature avant d’y renoncer, faute de parrainages.
-
-## Le premier tour
-
-Édouard Philippe arrive en tête.
-
-Marine Le Pen se qualifie pour le second tour. Jean-Luc Mélenchon termine troisième. Hélène Marot obtient près de 9 % des voix, résultat considérable pour une candidate sans parti traditionnel.
-
-La géographie électorale est bouleversée.
-
-Les communes ayant connu la plus forte surmortalité votent massivement contre les anciens candidats macronistes. Les territoires où les grandes entreprises ont organisé leur propre protection votent davantage pour Philippe. Les zones frontalières, longtemps soumises aux restrictions étrangères, se tournent vers Le Pen.
-
-## Le débat
-
-Le débat d’entre-deux-tours porte presque entièrement sur le sens de la protection.
-
-Marine Le Pen accuse Philippe d’appartenir au même système administratif que Macron. Elle lui reproche d’avoir démissionné au lieu de renverser le président dès mars 2020.
-
-Philippe répond :
-
-— J’ai quitté un gouvernement qui avait choisi l’expérience. Vous l’avez maintenu en vie lorsque votre groupe s’est abstenu sur la motion sanitaire.
-
-La candidate du Rassemblement national réplique que son parti refusait de donner des pouvoirs d’exception à Macron.
-
-Philippe conclut :
-
-— Vous aviez peur de l’État. Lui avait peur d’agir. Entre vos deux peurs, les hôpitaux ont été remplis.
-
-Philippe l’emporte avec 52,6 %.
-
-Sa victoire est nette, mais étroite.
-
-La France ne vote pas pour un nouveau projet.
-
-Elle choisit la forme de son deuil.
-
----
-
-# IX. 2022-2024 — Le procès de la doctrine
-
-## La Commission nationale de vérité sanitaire
-
-Le nouveau président crée une Commission nationale de vérité sanitaire.
-
-Son nom choque. Il évoque les commissions instituées après des dictatures ou des guerres civiles. Philippe le maintient volontairement : selon lui, la crise ne peut être traitée comme une simple erreur de gestion.
-
-La commission dispose d’un accès complet aux archives administratives. Ses auditions sont publiques.
-
-Les anciens ministres, directeurs d’administration, responsables hospitaliers, élus locaux et familles de victimes défilent devant elle.
-
-Trois périodes sont distinguées :
-
-1. **mars-juin 2020**, lorsque l’incertitude scientifique était forte ;
-2. **juillet-décembre 2020**, lorsque la saturation et les échecs de l’immunité naturelle étaient devenus visibles ;
-3. **janvier-avril 2021**, lorsque l’État a refusé de coordonner la vaccination malgré la disponibilité des doses.
-
-La commission juge la troisième période la plus grave.
-
-Le gouvernement ne pouvait plus invoquer seulement l’incertitude.
-
-Il avait préféré la cohérence idéologique à la correction de sa politique.
-
-## Le témoignage de Macron
-
-Emmanuel Macron est entendu en janvier 2023.
-
-Il défend sa décision initiale. Il rappelle le manque de masques, l’incertitude sur la durée des restrictions et les dégâts économiques et psychologiques observés dans d’autres pays.
-
-Il reconnaît que la stratégie vaccinale aurait dû être préparée plus tôt.
-
-La présidente de la commission lui demande :
-
-— Pourquoi ne l’a-t-elle pas été ?
-
-Macron répond après un long silence :
-
-— Parce que nous pensions qu’un revirement détruirait la confiance.
-
-La présidente réplique :
-
-— Vous avez donc maintenu une politique fausse pour ne pas reconnaître qu’elle l’était ?
-
-Macron ne répond pas directement.
-
-La séquence est diffusée des millions de fois.
-
-## Les poursuites
-
-Les procédures pénales rencontrent de grandes difficultés.
-
-Il est impossible de rattacher chaque décès à une décision précise. Les responsables invoquent la collégialité gouvernementale, l’incertitude scientifique et l’absence de précédent.
-
-Antoine Serres est poursuivi pour prise illégale d’intérêts après la découverte de liens financiers indirects avec des compagnies d’assurance ayant bénéficié de la privatisation des protections sanitaires.
-
-Bruno Le Maire et plusieurs ministres sont jugés devant la Cour de justice de la République pour abstention volontaire dans la lutte contre un sinistre.
-
-Les condamnations, lorsqu’elles tombent, sont limitées.
-
-Elles frustrent presque tout le monde.
-
-Les familles espéraient un jugement historique. Les anciens gouvernants dénoncent un procès rétrospectif. Les juristes rappellent que le droit pénal ne peut transformer une doctrine politique en crime sans preuve individuelle.
-
-La France découvre qu’un désastre démocratiquement décidé peut ne correspondre à aucune infraction clairement constituée.
-
----
-
-# X. La reconstruction impossible
-
-## L’hôpital souverain
-
-Le gouvernement Philippe lance une réforme massive.
-
-Les capacités de soins intensifs sont augmentées. Une réserve sanitaire permanente est créée. Les stocks de masques, de médicaments, d’oxygène et de matériel sont gérés par rotation afin d’éviter leur péremption.
-
-La production de certains principes actifs est relocalisée en France et en Europe.
-
-Les personnels obtiennent des revalorisations, mais les recrutements restent difficiles. Les écoles d’infirmiers ne peuvent remplacer rapidement ceux qui ont quitté le métier.
-
-Les anciens soignants des Blouses noires entrent dans les directions hospitalières, les agences sanitaires et les assemblées locales.
-
-L’hôpital devient une institution politique centrale.
-
-On ne lui demande plus seulement de soigner.
-
-On lui demande de garantir que l’abandon de 2020 ne se reproduira pas.
-
-## Le ministère de l’Anticipation
-
-En 2024, un ministère de l’Anticipation et des Risques collectifs est créé.
-
-Il rassemble des compétences liées aux épidémies, aux catastrophes climatiques, aux pénuries énergétiques, aux cyberattaques et aux accidents industriels.
-
-Chaque année, il doit publier plusieurs scénarios de crise et détailler les moyens disponibles.
-
-Les libéraux et les souverainistes dénoncent un gouvernement permanent par la catastrophe.
-
-Les défenseurs de la réforme répondent que l’absence de préparation a déjà servi d’idéologie d’État.
-
-La France sans mesures sanitaires devient l’un des pays européens les plus obsédés par la planification des crises.
-
-Le refus absolu de la précaution engendre une République précautionneuse.
-
-## Le droit de retrait sanitaire
-
-Les salariés obtiennent un droit de retrait renforcé en cas de risque biologique grave.
-
-Les employeurs doivent mesurer la qualité de l’air, publier leurs protocoles et fournir gratuitement les équipements nécessaires.
-
-Cette réforme protège mieux les travailleurs.
-
-Elle accélère aussi l’automatisation.
-
-Dans la logistique, l’industrie et les services, les entreprises remplacent les postes exposés par des machines. Elles expliquent qu’elles ne peuvent plus dépendre d’une main-d’œuvre susceptible d’invoquer un risque sanitaire.
-
-Le droit de se protéger réduit certaines formes d’emploi.
-
-## Les enfants de la continuité
-
-Les élèves ayant vécu les années 2020 et 2021 présentent des parcours très inégaux.
-
-Certains n’ont jamais cessé d’aller en classe. D’autres ont connu des mois d’absences d’enseignants, des fermetures locales non coordonnées et des changements répétés d’établissement.
-
-Comme aucune fermeture nationale n’a été décidée, aucun dispositif uniforme d’enseignement à distance n’a été organisé.
-
-Les écarts scolaires se creusent davantage que dans de nombreux pays confinés.
-
-En 2024, un plan de rattrapage massif est lancé. Il finance des cours supplémentaires, des internats publics et le recrutement d’étudiants comme tuteurs.
-
-La génération concernée rejette l’expression de « continuité scolaire ».
-
-Elle parle de **scolarité fantôme**.
-
----
-
-# XI. Les transformations de la France
-
-## Une société biologiquement hiérarchisée
-
-La crise a rendu visible une hiérarchie des corps.
-
-Les personnes jeunes, valides, déjà contaminées ou capables de télétravailler ont été considérées comme économiquement utiles.
-
-Les personnes âgées, malades, handicapées ou précaires ont été invitées à organiser seules leur retrait.
-
-Cette hiérarchie ne disparaît pas après la pandémie.
-
-Les assureurs utilisent les antécédents médicaux pour établir de nouveaux modèles de risque. Les entreprises conservent certains outils de suivi sanitaire. Les bâtiments modernes multiplient les capteurs, badges et contrôles d’accès.
-
-Le gouvernement réglemente progressivement ces pratiques, mais une part de l’infrastructure demeure.
-
-La France a refusé la surveillance sanitaire publique.
-
-Elle a laissé s’installer une surveillance biologique marchande.
-
-## Une économie moins arrêtée, plus durablement blessée
-
-La chute du produit intérieur brut en 2020 est moins brutale que dans les pays confinés.
-
-Mais l’économie française souffre d’une succession de vagues, d’absences, de décès et de fermetures privées désordonnées. Les investissements étrangers diminuent. Les partenaires commerciaux considèrent la France comme un territoire instable.
-
-Le tourisme et l’aéronautique sont frappés malgré l’absence de restrictions nationales, car les voyageurs étrangers et les autres gouvernements prennent leurs propres décisions.
-
-La dette publique augmente moins rapidement au début, faute de chômage partiel généralisé et d’indemnisations massives.
-
-Elle augmente ensuite pour financer les soins de longue durée, les pensions de réversion, les indemnisations, la reconstruction hospitalière et la prise en charge du Covid long.
-
-La doctrine a déplacé la dépense dans le temps.
-
-Elle n’a pas supprimé son coût.
-
-## Une culture sans confinement
-
-Les lieux culturels ne sont jamais fermés par décret.
-
-Cette singularité produit une mythologie puissante.
-
-Certains théâtres racontent avoir maintenu la civilisation vivante. Des cinémas projettent des films devant quelques spectateurs espacés volontairement. Des musiciens jouent dans des salles presque vides.
-
-Mais de nombreux artistes meurent, tombent malades ou quittent leur métier. Les festivals internationaux sont annulés faute de participants étrangers. Les assureurs refusent de couvrir les événements.
-
-La culture française ne garde pas le souvenir d’une interruption nette.
-
-Elle garde celui d’un lent effacement.
-
-Les grandes œuvres de la décennie représentent moins les rues désertes que les scènes ouvertes sans public, les restaurants attendant des clients qui ne viennent pas et les familles cessant progressivement de se réunir.
-
-## Une armée protégée
-
-Les forces nucléaires, les centres de commandement et certaines unités extérieures ont appliqué dès mars 2020 des protocoles stricts : isolement, tests, équipes séparées et restriction des contacts.
-
-Ces mesures sont révélées en 2021.
-
-L’affaire prouve que l’État savait organiser une protection collective lorsqu’il jugeait les fonctions concernées indispensables.
-
-Les militaires répondent que la dissuasion ne pouvait être interrompue.
-
-Les familles répliquent que la vie civile n’était donc pas considérée comme une fonction stratégique.
-
-La relation entre l’armée et la société reste durablement affectée.
-
-## Une France isolée en Europe
-
-La doctrine française accélère l’intégration sanitaire européenne, mais sans la France.
-
-L’Allemagne, l’Italie, l’Espagne et les pays du Benelux harmonisent leurs systèmes de surveillance et leurs stocks communs.
-
-Paris rejoint tardivement les mécanismes.
-
-La France conserve sa puissance militaire, diplomatique et nucléaire, mais son administration n’est plus présentée comme un modèle. Ses partenaires voient dans la crise la preuve qu’un État centralisé peut utiliser sa puissance pour organiser l’inaction.
-
-Le couple franco-allemand devient plus déséquilibré.
-
-Berlin structure la politique sanitaire et industrielle européenne. Paris tente de compenser par la défense et l’énergie.
-
----
-
-# XII. 2025-2029 — La guerre des mémoires
-
-## Les continuistes
-
-Une partie de l’ancienne majorité macroniste continue de défendre le choix de 2020.
-
-Ses membres ne nient plus le bilan humain. Ils soutiennent que les comparaisons avec les pays ayant confiné doivent intégrer les souffrances psychologiques, les retards scolaires, les violences domestiques et l’endettement.
-
-Ils rappellent également que les systèmes hospitaliers étaient déjà fragiles avant l’épidémie.
-
-Leur argument le plus fort est le suivant :
-
-> La doctrine n’a pas créé la vulnérabilité française ; elle l’a révélée.
-
-Leur faiblesse tient à la vaccination.
-
-Il reste difficile de justifier le refus de campagne nationale après l’arrivée d’un moyen de protection qui ne nécessitait pas de fermer le pays.
-
-## Les réparateurs
-
-La coalition d’Édouard Philippe défend la reconstruction sanitaire et la transparence.
-
-Elle est progressivement usée par son propre programme. Les dépenses augmentent, les administrations se multiplient et les citoyens supportent mal d’être constamment informés de risques futurs.
-
-À chaque nouvelle alerte — grippe aviaire, canicule, pénurie de médicaments — le gouvernement publie des plans détaillés.
-
-Ses adversaires l’accusent de gouverner par la peur de répéter 2020.
-
-## Les souverainistes de protection
-
-Le Rassemblement national associe désormais la sécurité sanitaire au contrôle des frontières et à la préférence nationale.
-
-Il promet des stocks réservés aux citoyens français, une industrie pharmaceutique protégée et le rétablissement permanent de contrôles frontaliers activables en cas de crise.
-
-Le parti a abandonné l’essentiel de son discours libertaire de 2020.
-
-Il affirme que le problème n’était pas l’intervention de l’État, mais son refus de protéger la communauté nationale.
-
-## Les Blouses noires
-
-Le mouvement hospitalier reste puissant.
-
-Il réclame une démocratie sanitaire dans laquelle les décisions ne seraient abandonnées ni aux seuls experts, ni au seul président, ni aux entreprises.
-
-Ses membres défendent des conventions citoyennes, des votes parlementaires rapides et un contrôle permanent des conflits d’intérêts.
-
-Le mouvement se divise toutefois sur les formes de contrainte acceptables.
-
-Certains considèrent que le traumatisme justifie des mesures fortes dès les premiers signes d’une nouvelle épidémie.
-
-D’autres refusent que les morts de 2020 servent à légitimer automatiquement toute restriction future.
-
-## Les fils de l’immunité
-
-À partir de 2026 apparaît un courant politique plus sombre.
-
-Ses militants considèrent que la société ne doit jamais sacrifier les jeunes et les actifs pour prolonger la vie des plus âgés. Ils assument la doctrine de 2020, mais reprochent à Macron de ne pas l’avoir appliquée assez franchement.
-
-Ils rejettent la vaccination publique, la solidarité intergénérationnelle et une partie de l’assurance maladie.
-
-Le mouvement reste minoritaire, mais influence certaines communautés numériques et quelques entrepreneurs.
-
-Il transforme un choix circonstanciel de crise en philosophie générale : les individus dont la protection coûte trop cher ne doivent pas pouvoir ralentir le reste de la société.
-
-La doctrine d’immunité révèle ainsi son prolongement le plus brutal.
-
-Elle n’est plus seulement une politique contre un virus.
-
-Elle devient une définition économique de la valeur des vies.
-
----
-
-# XIII. État final — 17 mars 2030
-
-## La Journée des Trois Cent Mille
-
-Dix ans jour pour jour après la date à laquelle la France réelle serait entrée en confinement, la République organise sa première Journée nationale des Trois Cent Mille.
-
-La date a longtemps été contestée. Aucun confinement n’ayant eu lieu, elle ne correspond à aucun événement administratif dans cette histoire. Elle symbolise précisément la décision qui n’a pas été prise.
-
-À Paris, un monument est inauguré devant l’ancien ministère de la Santé.
-
-Il se compose d’un couloir de verre long de trois cents mètres. Chaque mètre représente mille morts. À l’intérieur, aucun nom n’est gravé. Les causes exactes restent trop débattues, les listes trop incomplètes et les familles trop divisées.
-
-À l’entrée figure une phrase :
-
-> **Ils ne sont pas tous morts du virus. Ils sont morts pendant que nous décidions de ne pas décider.**
-
-Édouard Philippe, vieillissant, prononce le discours officiel. Son second mandat approche de sa fin. Sa popularité est faible. La reconstruction sanitaire a coûté cher, et une partie du pays juge désormais le deuil interminable.
-
-Samira Khellaf, l’ancienne réanimatrice de Mulhouse, est présente.
-
-Elle ne travaille plus à l’hôpital. Elle a quitté la médecine en 2023 après avoir témoigné devant la commission. Elle conserve toujours son carnet d’avril 2020.
-
-À quelques centaines de mètres, les Fils de l’immunité organisent une contre-manifestation. Ils portent des pancartes affirmant que les restrictions auraient détruit une génération entière.
-
-Les Blouses noires forment une chaîne entre les deux rassemblements.
-
-Aucun masque n’est visible.
-
-Non parce qu’il serait interdit ou obligatoire, mais parce que le virus de 2020 semble désormais appartenir à une autre époque. Plusieurs nouveaux variants circulent encore, mais la population est largement immunisée par les infections successives et la vaccination tardive.
-
-La crise biologique est terminée.
-
-La crise morale ne l’est pas.
-
-Philippe commence son discours :
-
-> « En mars 2020, la France a voulu préserver toutes ses libertés en même temps. Elle n’a pas fermé ses écoles, ses commerces, ses frontières ou ses lieux de culture. Elle n’a contrôlé aucun déplacement. Elle n’a imposé aucun geste. Elle n’a organisé aucun retrait. »
-
-Il regarde le couloir de verre.
-
-> « Elle a cru que l’absence de règle placerait chacun devant sa responsabilité. Elle a surtout placé chacun devant ses ressources. Les riches se sont protégés. Les entreprises se sont réglementées. Les institutions stratégiques se sont isolées. Les autres ont continué à servir, conduire, soigner, nettoyer, produire et mourir. »
-
-Un homme crie depuis la foule :
-
-— Vous auriez enfermé le pays !
-
-Philippe s’interrompt.
-
-— Peut-être, répond-il. Et nous aurions dû répondre de cet enfermement. Mais ceux qui ont refusé toute mesure doivent répondre de l’abandon. Une démocratie n’est pas innocente parce qu’elle choisit de ne rien interdire.
-
-À midi, les cloches sonnent.
-
-Les trains s’arrêtent une minute. Les chaînes de télévision interrompent leurs programmes. Les écoles lisent des témoignages de soignants et de familles.
-
-La minute de silence n’est pas obligatoire.
-
-Une large majorité du pays l’observe.
-
-Dans un café proche du monument, la télévision reste allumée. Le patron continue de servir. Deux clients parlent à voix haute pendant la cérémonie. Une femme leur demande de se taire. Ils refusent.
-
-Personne n’appelle la police.
-
-La France n’a toujours pas appris à résoudre la contradiction.
-
----
-
-# Conclusion — La liberté laissée aux plus forts
-
-La France sans mesures sanitaires a préservé des libertés réelles.
-
-Ses habitants n’ont jamais eu besoin d’autorisation pour sortir. Les policiers n’ont jamais contrôlé un motif de déplacement. Les écoles, les théâtres, les cafés, les lieux de culte et les commerces n’ont jamais été fermés par un décret sanitaire. Aucun passe public n’a divisé juridiquement la population. Aucun couvre-feu n’a transformé les villes en espaces interdits.
-
-Mais cette absence de contrainte publique n’a pas produit une société libre.
-
-Elle a déplacé la contrainte.
-
-Les employeurs ont sélectionné les immunisés. Les assureurs ont classé les corps. Les entreprises ont exigé des certificats. Les frontières étrangères ont isolé la France. Les hôpitaux ont trié les malades. Les familles ont décidé seules qui devait rester enfermé dans une chambre et qui pouvait continuer à vivre.
-
-L’État n’a pas suspendu les libertés.
-
-Il a abandonné leur organisation au marché, aux institutions et aux rapports de force privés.
-
-La France a également gagné un avantage économique immédiat. Sa production ne s’est pas arrêtée d’un seul coup. Sa dette a d’abord moins augmenté. Certains commerces et certaines entreprises ont survécu grâce à la continuité légale de leur activité.
-
-Mais l’économie n’obéit pas aux décrets d’optimisme.
-
-Les salariés sont tombés malades. Les clients ont disparu. Les partenaires étrangers ont fermé leurs frontières. Les vagues ont prolongé la désorganisation. Le pays a économisé sur les fermetures pour dépenser ensuite dans les soins chroniques, les pensions, les indemnisations et la reconstruction hospitalière.
-
-Surtout, la France a déformé le sens de la responsabilité.
-
-En mars 2020, la responsabilité signifiait que chacun devait évaluer son propre risque.
-
-En 2021, elle signifiait que les vulnérables devaient s’écarter pour ne pas gêner les autres.
-
-En 2022, elle signifiait que personne n’était personnellement responsable d’une doctrine décidée collectivement.
-
-En 2030, elle signifie enfin qu’un gouvernement peut être coupable non seulement de ce qu’il impose, mais aussi de ce qu’il refuse obstinément d’organiser.
-
-La France n’a jamais été confinée.
-
-Elle a laissé la maladie décider qui pouvait participer à la vie nationale.
-
-Elle a refusé de fermer ses portes.
-
-Puis elle a découvert que les portes étaient restées ouvertes surtout pour ceux qui n’avaient aucun endroit où se retirer.
+## Prologue — La décision que l’État ne veut pas prendre
+
+Le 12 mars 2020, la France sait déjà que le virus circule sur son territoire.
+Les cas connus ne donnent qu’une image incomplète de l’épidémie, faute de tests disponibles en nombre.
+Les hôpitaux du Grand Est signalent des arrivées qui n’ont plus le rythme d’une simple alerte.
+La question n’est donc pas de savoir si l’épidémie existe, mais qui acceptera de ralentir sa propagation.
+
+Dans l’histoire réelle, Emmanuel Macron annonce ce soir-là la fermeture des écoles à compter du 16 mars.
+La décision est prise alors que le Conseil scientifique vient d’être installé et que les informations restent incertaines.
+Elle précède le confinement général décidé quatre jours plus tard.
+Cette chronologie importe : la France ne part pas d’un modèle parfait, mais d’une décision de freinage encore réversible.
+
+Dans cette branche, le président redoute moins le virus que l’installation d’un gouvernement par exception.
+La crise des Gilets jaunes et les débats sur les retraites ont laissé à l’Élysée la crainte d’un pays administré par interdictions.
+Les masques manquent, les tests sont rares, et nul ne sait alors combien de semaines une fermeture devrait durer.
+Ces lacunes rendent séduisante une doctrine qui transforme l’impréparation en principe.
+
+Un petit groupe de conseillers économiques propose de ne protéger collectivement ni les emplois ni les corps.
+Il affirme que le SARS-CoV-2 ne disparaîtra pas et que les personnes peu exposées aux formes graves finiront par acquérir une immunité.
+Les personnes âgées et malades, dit-il, pourront choisir de se retirer à titre individuel.
+Ce raisonnement ne promet pas l’absence de morts : il présente leur répartition comme une fatalité biologique.
+
+Olivier Véran rappelle que l’immunité après infection est alors mal connue.
+Il rappelle surtout qu’une immunité acquise au prix d’hôpitaux saturés n’est pas une politique de santé.
+Ses interlocuteurs ne contestent pas le diagnostic clinique.
+Ils répondent que l’État ne doit pas ajouter une crise économique et policière à la crise virale.
+
+La formule qui emporte Macron n’est pas « laisser mourir ».
+Elle est plus administrativement défendable : « ne pas substituer une discipline d’État à la responsabilité des Français ».
+Elle permet de dire qu’on ne recommande pas la contamination tout en laissant l’infection la produire.
+Elle permet aussi de ne pas reconnaître que les inégalités matérielles décideront de la possibilité même de se protéger.
+
+La décision est préparée dans la nuit avec une précision volontairement limitée.
+Le gouvernement maintiendra les soins, la publication des informations hospitalières et les règles ordinaires d’hygiène au travail.
+Il ne fermera pas d’établissements, ne fixera pas de protocole national, ne construira pas de dépistage de masse et ne financera pas de dispositif de protection ciblée.
+Il nommera ce retrait « doctrine de l’immunité acquise ».
+
+Le 13 mars, le pays entend donc une allocution qui n’a jamais existé.
+Macron reconnaît la gravité du virus, demande aux personnes vulnérables d’éviter les contacts si elles le peuvent et maintient les écoles ouvertes.
+Il annonce que la France ne suspendra pas sa vie sociale pour repousser une circulation qu’elle juge inévitable.
+Le point de divergence n’est pas une ignorance médicale soudaine : c’est le choix politique de faire de l’infection le mécanisme de sortie de crise.
+
+# I. Le point de divergence — 12-16 mars 2020, l’inaction érigée en doctrine
+
+## La situation historique établie
+
+Le 11 mars, le compte rendu public du Conseil de défense sanitaire mentionne 1 784 cas détectés et une circulation active dans certains territoires.
+Il évoque déjà la fermeture possible des écoles et le renforcement des limitations de rassemblements.
+Le lendemain, l’exécutif réel choisit les fermetures scolaires.
+La France reste alors à quelques jours de l’arrêt plus large du pays.
+
+Les médecins ne disposent pas d’une carte fiable des contaminations.
+Les chiffres hospitaliers arrivent avec retard et les décès ne décrivent qu’une partie des infections antérieures.
+Mais les réanimateurs voient la même dynamique que leurs homologues italiens : une hausse rapide peut remplir un service avant que la décision politique ne l’aperçoive.
+Le problème matériel est la vitesse, non l’absence totale de lits.
+
+Le gouvernement peut, en droit, fermer ou réglementer beaucoup de lieux.
+Il ne peut pas faire disparaître les besoins de garde, les trajets des aides à domicile, la promiscuité des logements ou les contrats précaires.
+Toute politique de freinage aurait donc demandé des compensations, des règles contestables et une administration capable de tenir longtemps.
+C’est cette difficulté réelle qui nourrit la bifurcation.
+
+## La divergence
+
+Le 12 mars au soir, Macron ne ferme ni les écoles ni les universités.
+Il maintient le premier tour municipal du 15 mars sans modifier l’organisation générale du scrutin.
+Il renvoie les décisions de prudence aux familles, aux directeurs d’établissement et aux employeurs.
+La déclaration est accompagnée d’une note de Matignon : aucune mesure sanitaire collective nouvelle ne sera préparée.
+
+La note emploie l’expression « immunité acquise par l’exposition ».
+Elle n’affirme pas que toute infection protégera durablement, ce que personne ne peut encore savoir.
+Elle affirme que différer indistinctement les contacts finirait par imposer des restrictions successives sans terme clair.
+Le gouvernement prétend donc choisir une traversée rapide, avec une protection volontaire des plus fragiles.
+
+Édouard Philippe ne démissionne pas sur-le-champ.
+Il obtient que les services hospitaliers restent libres de s’organiser et que les maires conservent leurs compétences ordinaires de sécurité.
+Mais il refuse de signer une circulaire qui définirait des seuils nationaux de fermeture.
+Le désaccord demeure à l’intérieur de l’exécutif, où il paralyse chaque réponse pratique.
+
+Véran garde son ministère afin de ne pas abandonner les hôpitaux au moment où ils alertent.
+Il ne peut toutefois pas lancer de campagne de tests ni faire acheter des masques au nom d’une stratégie nationale.
+Ses directions préparent des fiches pour les soignants, aussitôt relues par Matignon pour en ôter toute injonction au public.
+Le ministère de la Santé devient un ministère qui décrit le danger sans pouvoir organiser la protection.
+
+Les préfectures reçoivent une instruction négative.
+Elles ne doivent pas substituer des interdictions locales à la ligne présidentielle sans trouble manifeste à l’ordre public.
+Cette réserve n’empêche ni une entreprise de modifier ses horaires ni une commune de fermer ponctuellement un bâtiment défectueux.
+Elle prive simplement les élus d’un cadre commun et d’une aide pour compenser les conséquences de leurs décisions.
+
+Le mot « naturel » produit une ambiguïté décisive.
+Les partisans de la doctrine y entendent l’absence de coercition et le retour rapide à une population immunisée.
+Ses adversaires y entendent l’abandon des personnes qui ne peuvent ni télétravailler ni s’isoler.
+Dès la première semaine, le débat ne porte plus seulement sur l’épidémie : il porte sur la définition concrète de la liberté.
+
+# II. 16 mars-avril 2020 — Une population sommée de se protéger seule
+
+Le lundi 16 mars, les écoles ouvrent comme annoncé.
+Quelques parents retirent leurs enfants, d’autres n’en ont pas la possibilité et beaucoup ne savent pas quel risque ils prennent.
+Les directions reçoivent des demandes contradictoires de professeurs, de collectivités et de familles.
+L’État leur répond que la continuité du service doit être recherchée sans créer de règle nationale.
+
+Dans les quartiers où les logements sont petits, la recommandation de se mettre à l’écart n’a pas de traduction matérielle.
+Une aide-soignante ne peut pas s’isoler de ses proches entre deux tournées.
+Un livreur ne peut pas choisir ses clients sans perdre sa rémunération.
+Une personne âgée dépendante ne peut pas simplement demander à ses auxiliaires de ne plus venir.
+
+Les grandes entreprises réagissent avant l’administration.
+Elles séparent des équipes, limitent les réunions et équipent leurs salariés lorsque leurs chaînes de production le permettent.
+Elles ne le font pas par altruisme abstrait : une usine arrêtée par les absences coûte plus cher qu’un stock de masques acheté à prix fort.
+La protection apparaît d’abord là où l’employeur a des réserves, une direction stable et une main-d’œuvre remplaçable.
+
+Les petites entreprises vivent une autre réalité.
+Les cafés restent ouverts, mais leurs clients diminuent dès que les décès de proximité deviennent visibles.
+Les indépendants ne reçoivent ni ordre de fermeture ni compensation automatique liée à une fermeture sanitaire.
+Ils doivent choisir entre une activité dangereuse et une cessation d’activité qui ne donne droit à aucun filet exceptionnel.
+
+Les municipalités demandent des consignes pour les marchés, les funérailles et les maisons de retraite.
+Certaines limitent les accès au titre de la gestion de leurs équipements.
+D’autres s’y refusent par crainte d’un recours ou parce qu’elles ne disposent ni de gardiens ni de masques.
+La carte de la précaution suit celle des moyens municipaux bien plus que celle de la circulation virale.
+
+À Mulhouse, à Strasbourg puis en Île-de-France, les admissions en réanimation montent plus vite que les transferts.
+Les hôpitaux appliquent leurs propres règles de séparation des patients et de protection du personnel.
+Ce sont des mesures collectives, mais elles restent enfermées derrière les portes de l’hôpital.
+Le gouvernement les tolère car il ne peut pas demander à un service de soigner sans se protéger.
+
+Véran demande une conférence de presse quotidienne avec des indicateurs partagés.
+L’Élysée accepte des bulletins techniques, mais refuse une scénographie qui pourrait justifier des restrictions ultérieures.
+Les chiffres sont publiés par fragments : lits occupés, décès hospitaliers, ruptures locales de matériel.
+L’absence de tableau national ne fait pas disparaître l’épidémie ; elle rend seulement plus lente la compréhension du public.
+
+La doctrine paraît encore tenable à ceux qui ne voient pas les urgences.
+Ils constatent que les rues ne sont pas vides, que les commerces n’ont pas reçu d’ordre de fermer et que les transports circulent.
+Ils en déduisent que le gouvernement maîtrise la situation ou que les médecins dramatisent.
+Cette distance entre la vie ordinaire et les services saturés devient la première ressource politique de l’immunité naturelle.
+
+# III. Avril-juin 2020 — L’hôpital paie le prix du calendrier
+
+La première saturation ne produit pas une bascule uniforme.
+Un hôpital peut déprogrammer des opérations, transformer une salle et gagner quelques jours.
+Un autre manque de personnel formé avant même de manquer de respirateurs.
+Les transferts interrégionaux restent possibles, mais ils déplacent des malades vers des régions où l’épidémie arrive à son tour.
+
+Les équipes de réanimation formalisent des critères d’admission.
+Elles le font pour répartir une ressource rare, non pour mesurer la valeur des vies.
+Pour les familles, cette distinction devient vite inaudible lorsqu’un proche ne peut obtenir une place.
+Le vocabulaire médical du triage entre dans la conversation publique avec une brutalité que le gouvernement n’avait pas anticipée.
+
+Les établissements d’hébergement pour personnes âgées essaient des solutions incompatibles.
+Certains demandent aux proches de ne plus venir et supportent les plaintes de familles.
+D’autres maintiennent les visites, faute d’appui juridique clair ou parce que l’isolement des résidents semble lui-même dangereux.
+Les groupes disposant de laboratoires et d’intérimaires se protègent mieux que les établissements isolés.
+
+La presse locale documente les enterrements espacés, les services funéraires débordés et les absences de personnel.
+Matignon refuse de donner un bilan alternatif qui additionnerait hôpital, domicile et établissements médico-sociaux.
+Il invoque, à juste titre, la difficulté d’attribuer chaque décès à une cause nouvelle.
+Mais il transforme cette prudence statistique en refus d’organiser une réponse aux excès de mortalité visibles.
+
+L’Insee continue son travail ordinaire d’état civil.
+Ses séries de décès toutes causes ne sont ni une propagande gouvernementale ni la preuve automatique de chaque contamination.
+Elles montrent néanmoins une rupture nette avec les années précédentes dans les régions frappées.
+Les démographes deviennent les premiers contradicteurs qu’on ne peut accuser de vouloir gouverner par décret.
+
+À l’Assemblée, les députés demandent pourquoi les hôpitaux ont le droit d’imposer un masque mais pas les transports.
+Le Premier ministre répond que l’hôpital est un lieu de soin, tandis que le métro relève de choix individuels.
+La réponse révèle une frontière politique, non sanitaire.
+Elle signifie que la même transmission est tolérable ou intolérable selon l’institution qui doit l’assumer.
+
+Véran finit par partir le 24 avril.
+Sa lettre ne prétend pas qu’un ministre aurait pu empêcher à lui seul une pandémie.
+Elle affirme qu’il ne peut cautionner une doctrine qui interdit de proposer à la population des instruments collectifs de réduction du risque.
+Macron nomme un successeur plus discret, chargé de garantir le fonctionnement des soins sans contester l’orientation générale.
+
+La démission ne renverse pas la majorité.
+Elle retire cependant à l’Élysée le médecin qui pouvait donner à la doctrine une apparence de désaccord scientifique gérable.
+Les soignants comprennent que leurs alertes ne déboucheront pas sur un plan national.
+Ils commencent à coordonner eux-mêmes, par syndicats, sociétés savantes et réseaux territoriaux.
+
+# IV. Juillet-septembre 2020 — La liberté contractuelle remplace la protection publique
+
+L’été ralentit temporairement la circulation sans fournir la preuve qu’une immunité de groupe est acquise.
+Le gouvernement présente cette accalmie comme la confirmation de son pari.
+Il souligne que les écoles n’ont pas été administrativement closes et que la plupart des commerces ont conservé leur droit d’ouvrir.
+Il ne peut pas démontrer que cette continuité a préservé davantage d’activité que les protections ciblées de ses voisins.
+
+La saison touristique ne retrouve pas pour autant son niveau ordinaire.
+Les voyageurs étrangers renoncent, les assureurs excluent les annulations liées au virus et les familles hésitent à partager des logements.
+Une frontière ouverte par Paris ne garantit pas l’entrée chez ses partenaires.
+La France découvre que la liberté économique dépend aussi des règles sanitaires adoptées ailleurs.
+
+Des agences d’intérim commencent à demander des sérologies récentes aux candidats pour les postes les plus exposés.
+Elles ne parlent pas de certificat d’immunité, terme trop fragile scientifiquement.
+Elles parlent de « disponibilité sanitaire ».
+La nuance protège les juristes, pas les salariés qui comprennent que survivre à l’infection devient un avantage de recrutement.
+
+Les médecins rappellent que la présence d’anticorps n’est ni un laissez-passer ni une garantie durable.
+Leur mise en garde est techniquement exacte mais socialement impuissante.
+Un employeur ne cherche pas une certitude médicale : il veut réduire le risque d’absences et de responsabilité.
+Les informations biologiques commencent ainsi à circuler par les contrats plutôt que par une loi.
+
+Les entreprises de services numériques proposent des attestations privées de test ou d’infection passée.
+L’État, qui refuse un outil public, ne réglemente pas d’emblée ces offres.
+Des données de santé passent des laboratoires aux plateformes et parfois aux employeurs sous couvert de consentement.
+La protection de la vie privée recule au nom d’un consentement dont les travailleurs précaires ne disposent guère.
+
+Dans les administrations, la situation est moins nette.
+Le télétravail est recommandé par certains directeurs et rejeté par d’autres au nom de la continuité du service.
+Les agents qui possèdent un bureau et une connexion se protègent.
+Ceux qui accueillent le public continuent, souvent sans pouvoir faire respecter une distance qui n’a pas de base commune.
+La République administrative devient elle-même une mosaïque de risques.
+
+Le gouvernement refuse de qualifier ce phénomène de passe sanitaire privé.
+Il rappelle qu’aucun citoyen n’est arrêté dans la rue pour défaut de document.
+C’est vrai, mais incomplet : l’accès au travail, à un train international ou à une assurance est de plus en plus conditionné à des preuves de santé.
+La contrainte a quitté l’espace public pour s’installer dans les conditions générales.
+
+La rentrée de septembre rend la contradiction impossible à dissimuler.
+Une école reste légalement ouverte même lorsque tant d’enseignants manquent que les classes sont regroupées.
+Les parents ayant des moyens organisent des cours à domicile ou des groupes réduits.
+Les autres attendent chaque matin de savoir si le portail ouvrira.
+
+# V. Octobre-décembre 2020 — La seconde vague dément la promesse
+
+L’automne apporte des contaminations dans les régions peu touchées au printemps.
+Il apporte aussi des réinfections et la preuve que l’exposition antérieure ne dessine pas une frontière nette entre protégés et non-protégés.
+Le gouvernement ne peut plus dire que la circulation achève simplement son travail.
+Il soutient alors que les évolutions sont attendues dans toute pandémie et que la société doit s’y adapter.
+
+Les hôpitaux ne disposent plus des mêmes marges psychologiques qu’en avril.
+Le personnel absent est remplacé par des collègues déjà fatigués, des retraités volontaires et des étudiants.
+La déprogrammation des soins non urgents devient durable.
+Des pathologies sans rapport avec le Covid subissent à leur tour le coût de la saturation que la doctrine voulait éviter.
+
+Les maires demandent de pouvoir limiter temporairement certains grands événements.
+Le gouvernement ne leur oppose pas une interdiction écrite, mais leur refuse les financements et les garanties nécessaires.
+Un préfet valide une mesure dans un département et son voisin la conteste.
+La prudence locale devient un jeu de droit administratif que les communes les moins armées ne peuvent jouer.
+
+Les enseignants ne forment pas une force politique homogène.
+Certains redoutent que toute fermeture accroisse les inégalités scolaires.
+D’autres refusent de continuer dans des établissements où les absences rendent les cours impraticables.
+La grève qui éclate en novembre porte moins sur un mot d’ordre national que sur le droit d’obtenir des moyens de se protéger.
+
+Les patrons de restaurants réclament enfin une aide qui ne soit pas liée à une fermeture ordonnée.
+Ils font valoir qu’une salle ouverte mais désertée ne paie pas ses loyers.
+Bruno Le Maire accepte des reports de charges et des prêts, mais refuse le chômage partiel massif qui donnerait, selon lui, une incitation publique à l’arrêt.
+Le gouvernement découvre que ne pas décider de fermer ne dispense pas de financer les conséquences de la peur.
+
+La différence avec le printemps tient au regard des voisins.
+La Belgique, l’Allemagne, l’Espagne et l’Italie adaptent leurs conditions d’entrée selon leurs propres épidémies et leurs propres règles.
+Les voyageurs français doivent de plus en plus produire un test ou accepter une quarantaine à l’arrivée.
+La France n’est pas enfermée par décret ; elle devient moins accessible par l’effet cumulé des décisions des autres.
+
+En décembre, les premiers vaccins autorisés en Europe changent le problème politique.
+Ils ne constituent pas encore une solution instantanée et leur logistique est délicate.
+Ils offrent toutefois une manière de réduire les formes graves sans organiser l’infection.
+Le gouvernement doit choisir entre sa doctrine et un instrument qui la rend moralement beaucoup plus difficile à défendre.
+
+Macron choisit un compromis qui conserve les mots de mars.
+La France participe aux achats européens et laisse les établissements volontaires vacciner, mais ne fixe ni ordre national de priorité ni campagne de proximité.
+Il présente la vaccination comme une option médicale disponible, non comme une responsabilité organisée.
+La sortie du système dépend donc de l’adresse, du médecin et de l’employeur de chacun.
+
+# VI. Janvier-juillet 2021 — Le vaccin existe, la stratégie d’abandon persiste
+
+Les premières livraisons françaises suivent les circuits européens.
+Les établissements les mieux reliés à la médecine de ville ouvrent rapidement des créneaux.
+Les territoires où les soignants ont été épuisés par 2020 reçoivent les mêmes boîtes sans disposer des équipes pour joindre les patients.
+L’inégalité n’est plus seulement celle de l’exposition au virus : elle devient celle de l’accès à la protection.
+
+Les pharmacies s’efforcent d’informer sans campagne nationale.
+Elles ne savent pas toujours quelles personnes vulnérables n’ont ni médecin traitant ni entourage pour prendre rendez-vous.
+Les caisses d’assurance maladie possèdent des données utiles, mais Matignon refuse de les mobiliser pour des convocations ciblées.
+Il redoute de recréer, par la vaccination, l’État directeur que la doctrine a précisément refusé.
+
+Les entreprises reprennent l’initiative.
+Certaines négocient avec des centres privés pour leurs salariés et leurs cadres.
+D’autres proposent une prime, une demi-journée payée ou un rendez-vous pris par les ressources humaines.
+L’accès devient plus rapide pour les métiers protégés que pour les aides à domicile, les chômeurs et les retraités isolés.
+
+Un débat juridique s’ouvre sur ces campagnes d’entreprise.
+Les défenseurs de la doctrine y voient l’innovation libre qui devait remplacer l’uniformité administrative.
+Les syndicats y voient un moyen pour l’employeur d’accéder indirectement à l’état vaccinal.
+Les tribunaux prud’homaux rendent des décisions prudentes, au cas par cas, sans pouvoir construire une règle sanitaire générale.
+
+Le variant Alpha annule l’illusion d’une sortie stable.
+Il ne rend pas toute immunité inutile, mais il rappelle que les protections changent avec le temps et les mutations.
+Les services accueillent encore des personnes déjà infectées et beaucoup de personnes âgées jamais vaccinées.
+Les mots « immunité naturelle » cessent d’être une explication et deviennent une ligne de partage politique.
+
+Le gouvernement crée tardivement une cellule logistique.
+Elle ne peut ni imposer des priorités ni savoir avec certitude où les besoins sont les plus urgents.
+Ses tableaux dépendent des déclarations de milliers d’acteurs privés et de collectivités qui n’utilisent pas les mêmes outils.
+Ce que l’État avait refusé de construire en mars 2020 lui manque précisément lorsqu’il tente de corriger son erreur.
+
+À l’été, les pays voisins rouvrent progressivement certains échanges autour de certificats reconnus.
+La France refuse de créer un document national et doit accepter que ses habitants présentent les justificatifs d’opérateurs privés ou étrangers.
+Les compagnies aériennes, hôtels et organisateurs d’événements imposent leurs formats.
+Le refus d’un passe d’État ne protège plus l’égalité de traitement : il rend les preuves plus nombreuses et moins contrôlables.
+
+Macron admet que la vaccination doit être facilitée, sans dire que la doctrine de 2020 était fausse.
+Cette demi-reconnaissance ne répare pas la confiance.
+Les familles qui ont perdu un proche accusent l’exécutif d’avoir retardé une protection disponible.
+Les continuistes accusent le président de renier la liberté qu’il avait promise.
+
+# VII. Août 2021-avril 2022 — Une campagne électorale sous la contrainte privée
+
+Le variant Delta accentue l’écart entre les personnes bien vaccinées et les autres.
+Les hospitalisations ne suivent plus mécaniquement le nombre de cas dans les groupes protégés.
+Mais elles restent lourdes dans les territoires où les rendez-vous ont été rares et l’information tardive.
+La branche alternative ne démontre pas qu’un vaccin ne fonctionne pas ; elle démontre le coût d’une campagne laissée au hasard des ressources.
+
+Les autorités sanitaires ne peuvent pas ignorer les signaux.
+Elles publient des mises en garde de plus en plus explicites sur les formes graves et les bénéfices des doses.
+Matignon exige que ces messages soient présentés comme de l’information, jamais comme une stratégie collective.
+La frontière sémantique devient absurde pour ceux qui voient l’État organiser les livraisons tout en refusant d’assumer leur destination.
+
+Les organisations patronales demandent un cadre national.
+Elles ne veulent plus supporter seules les recours liés aux tests, aux absences et aux refus de clients.
+Leur demande est révélatrice : ceux qui avaient applaudi la flexibilité de mars réclament désormais une règle commune.
+Le gouvernement découvre que les marchés ne peuvent pas produire une norme sanitaire lisible à l’échelle d’un pays.
+
+Une partie de la droite soutient encore Macron au nom du refus du confinement.
+Elle se divise pourtant sur la vaccination, qui ne porte pas la même atteinte aux déplacements et aux commerces.
+La gauche fait de la capacité publique à protéger un thème central de campagne.
+Le Rassemblement national mêle la critique de l’abandon hospitalier à la promesse de frontières sanitaires plus dures.
+
+Édouard Philippe annonce qu’il ne sera pas candidat à la présidence.
+Son passage à Matignon le lie aux premières semaines, même s’il a contesté la doctrine en interne.
+Il publie plutôt les notes qu’il avait adressées à l’Élysée sur la nécessité d’un filet de protection et d’un dépistage.
+Le geste ne lui donne pas l’innocence : il prouve seulement que la décision a été débattue.
+
+La campagne de 2022 ne se réduit pas aux morts du Covid.
+Elle porte aussi sur les écoles discontinues, les soins reportés, les faillites sans fermeture officielle et les données médicales privatisées.
+La question devient : qui doit répondre lorsqu’une menace commune ne peut pas être ramenée à des choix individuels ?
+Cette question traverse tous les camps sans leur donner une réponse commune.
+
+Macron renonce à solliciter un second mandat en février.
+Il explique qu’une campagne présidentielle empêcherait un débat apaisé sur la reconstruction.
+Ses proches savent surtout qu’il ne peut plus défendre le mot « naturel » sans transformer chaque réunion publique en conflit avec les familles.
+Il quitte la scène électorale sans reconnaissance formelle de faute.
+
+Le second tour oppose finalement une candidate de centre gauche, soutenue par une coalition d’élus locaux et de soignants, à Marine Le Pen.
+La première promet une capacité publique de protection contrôlée par le Parlement.
+La seconde promet des stocks nationaux, des frontières activables et des aides réservées aux Français.
+La victoire étroite de la coalition ne donne pas un mandat pour tout refaire ; elle donne un mandat pour rendre l’abandon impossible à répéter.
+
+# VIII. 2022-2023 — Réapprendre à faire État sans refaire l’exception
+
+La nouvelle présidente ne peut pas réparer par décret deux années de défiance.
+Elle crée une commission d’enquête parlementaire assortie d’un accès renforcé aux archives administratives.
+Son rôle n’est pas de convertir une politique discutable en crime automatique.
+Il est d’établir ce que l’exécutif savait, ce qu’il a refusé de préparer et les effets de ses refus.
+
+Les auditions révèlent une série de décisions plutôt qu’un plan secret.
+Les ministères ont limité les messages aux conseils individuels.
+Les administrations ont interrompu les préparatifs qui auraient permis de tester, protéger ou vacciner à grande échelle.
+Les acteurs privés ont rempli une partie du vide, selon leurs intérêts et leurs moyens.
+
+Macron est entendu comme ancien président.
+Il ne nie ni le risque hospitalier ni l’utilité de la vaccination.
+Il soutient que les restrictions auraient produit des dommages sociaux trop importants et que les connaissances de mars 2020 ne permettaient pas de promettre une autre issue.
+La commission lui oppose surtout les mois de 2021, lorsque l’incertitude initiale ne suffisait plus à justifier l’inaction organisée.
+
+Véran témoigne à son tour.
+Il ne se présente pas comme l’homme qui aurait disposé d’une solution simple.
+Il explique comment l’absence de données, de stocks et de règles communes a forcé les soignants à prendre des décisions que les élus avaient voulu éviter.
+Son témoignage ramène le débat des grandes abstractions aux heures de travail, aux transports de malades et aux familles sans interlocuteur.
+
+Les procédures judiciaires sont lentes et limitées.
+Attribuer un décès particulier à une décision politique générale pose des difficultés de causalité que les tribunaux ne peuvent contourner.
+Les juges examinent les marchés, les conflits d’intérêts éventuels et les manquements individuels.
+Ils ne peuvent pas, à eux seuls, rendre une sentence sur la doctrine de l’immunité naturelle.
+
+La majorité fait voter une loi de préparation sanitaire.
+Elle impose que toute mesure nationale de protection soit débattue et renouvelée par le Parlement dans des délais brefs.
+Elle crée une réserve de matériel, des indicateurs publics et une obligation de publier les hypothèses utilisées par l’exécutif.
+Elle ne rend pas les restrictions automatiques ; elle rend plus coûteux politiquement le fait de ne rien organiser.
+
+Les associations de victimes obtiennent un fonds d’aide pour les enfants et conjoints dont les revenus ont été durablement brisés.
+Le dispositif ne chiffre pas une dette morale impossible à solder.
+Il reconnaît que la perte n’est pas seulement privée lorsque les capacités de soins et de protection ont été sciemment laissées inégales.
+Cette reconnaissance déclenche aussi des controverses sur la frontière entre indemnisation et responsabilité pénale.
+
+La réforme des données de santé est la plus disputée.
+Les syndicats veulent limiter les certificats privés et interdire aux employeurs de les conserver.
+Les entreprises demandent des informations minimales pour organiser les postes exposés.
+La loi finit par encadrer sévèrement les justificatifs, mais une partie des plateformes créées en 2020 survit sous d’autres noms.
+
+# IX. 2023-2024 — Les coûts retardés de la continuité
+
+L’économie de 2020 n’a pas connu l’arrêt administratif que redoutait l’Élysée.
+Elle a connu des absences répétées, des clients prudents, des fournisseurs défaillants et des échanges internationaux plus difficiles.
+Comparer son produit intérieur brut à celui des pays confinés ne permet pas de désigner un vainqueur simple.
+Les pays ne ferment pas tous au même moment, les ménages ne réagissent pas tous à une même peur et les soins reportés ne figurent pas dans une seule colonne.
+
+La dette publique n’a pas évité de croître.
+Les reports de charges, les hôpitaux, les prestations de maladie, les pensions de réversion et les aides tardives finissent par peser sur les comptes.
+L’absence de grand plan précoce a simplement déplacé une partie de la dépense vers des mécanismes moins visibles et plus inégalitaires.
+Le mythe d’une économie préservée se heurte à une reconstruction qui dure.
+
+Les soins non-Covid révèlent leur propre facture.
+Des interventions annulées, des suivis interrompus et des diagnostics tardifs ne peuvent pas tous être attribués à une politique unique.
+Ils sont néanmoins aggravés lorsque les équipes hospitalières restent en crise pendant plusieurs vagues.
+La France comprend que préserver le système de soins exige parfois de limiter ce qui le submerge.
+
+Les enfants de la « scolarité intermittente » arrivent au collège avec des parcours profondément différents.
+Certains ont continué grâce à des enseignants présents et à des parents disponibles.
+D’autres ont passé des semaines dans des établissements ouverts sur le papier mais incapables d’assurer leurs cours.
+Le plan de rattrapage de 2023 finance des petits groupes et des tuteurs, sans pouvoir restituer les années de confiance perdues.
+
+Les femmes, les travailleurs précaires et les personnes vivant avec un proche fragile racontent une autre continuité.
+Pour eux, rester dehors n’a jamais signifié choisir librement.
+Cela a signifié arbitrer entre un revenu, une garde, un trajet et une contamination possible.
+Le mot « individuel » reste attaché à cette expérience comme une promesse qui n’avait pas les mêmes conditions pour tous.
+
+Le secteur culturel garde les salles ouvertes dans les archives, mais pas toujours les publics.
+Des théâtres ont joué, des cinémas ont projeté et des cafés ont servi.
+Ils l’ont souvent fait devant des jauges de fait imposées par les spectateurs, les artistes malades et les assurances.
+La mémoire de la période n’est pas celle d’une liberté triomphante, mais d’une activité autorisée et pourtant empêchée.
+
+L’armée suscite un scandale particulier lorsque ses protocoles de protection apparaissent dans les archives.
+Les équipages sensibles, les centres de commandement et certaines unités avaient séparé les équipes et limité les contacts.
+La continuité de la dissuasion expliquait matériellement ces mesures.
+Elle rendait politiquement insupportable le contraste avec une population à qui l’État répétait que l’organisation collective était illégitime.
+
+La présidente ne présente pas ces réformes comme la preuve qu’elle a résolu le problème.
+Chaque nouvelle alerte de grippe, de chaleur ou de pénurie réveille la peur d’un État trop tardif ou trop intrusif.
+La France a appris que l’absence de contrainte peut produire des contraintes privées.
+Elle n’a pas encore trouvé la mesure juste entre la préparation commune et le contrôle permanent.
+
+# X. 2024 — Une Europe qui se protège sans attendre Paris
+
+La crise ne fait pas de la France le centre sanitaire de l’Europe.
+Elle la rend au contraire dépendante de décisions prises par ses voisins et par les institutions européennes.
+Pendant que Paris refuse de coordonner, les mécanismes communs d’achat, de surveillance et de certification se renforcent.
+La France y participe parce qu’elle en a besoin, non parce qu’elle en fixe l’orientation.
+
+L’Allemagne et les pays du Benelux poussent à l’interopérabilité des données et aux stocks communs.
+L’Italie et l’Espagne réclament des règles de mobilité prévisibles pour ne plus improviser des restrictions à chaque vague.
+Paris négocie des garanties de souveraineté et des clauses de contrôle parlementaire.
+Son influence est plus faible que ne le laisse croire sa taille, car ses partenaires lui reprochent d’avoir exporté du risque sans offrir de cadre.
+
+Les laboratoires et les industriels français trouvent aussi une leçon moins glorieuse.
+Sans stratégie publique lisible, ils ont perdu du temps à traiter des demandes locales incompatibles.
+La relocalisation de certaines productions de médicaments devient un objectif européen partagé, pas une victoire française solitaire.
+Les contrats exigent des stocks et des capacités de montée en charge que personne ne croyait rentables avant 2020.
+
+Les frontières restent un point de discorde.
+Les partisans de la souveraineté sanitaire veulent que la France puisse les rétablir très vite.
+Les régions frontalières rappellent que leurs hôpitaux, leurs travailleurs et leurs familles vivent de passages quotidiens.
+L’expérience des contrôles étrangers de 2020 rend abstraite toute promesse de fermeture propre et sans coût.
+
+Les autorités européennes ne peuvent pas imposer une réponse identique à tous les systèmes de santé.
+Elles peuvent rendre plus difficile le retrait total d’un État membre, en conditionnant aides et échanges de données à une préparation minimale.
+La France accepte ces obligations parce que les collectivités et les hôpitaux les réclament.
+Le paradoxe est complet : la doctrine de souveraineté individuelle a accru la dépendance à des cadres collectifs extérieurs.
+
+La diplomatie française cherche à déplacer la conversation vers la défense, l’énergie et l’industrie.
+Ces domaines lui offrent encore des capacités propres et des alliances anciennes.
+Mais les partenaires associent désormais la crédibilité d’un État à sa capacité de protéger ses civils dans une crise longue.
+La puissance militaire ne compense pas entièrement l’image d’un pays qui avait choisi de ne pas voir ses vulnérabilités.
+
+Les universités françaises participent aux recherches européennes sur l’immunité et les variants.
+Elles rappellent que l’infection crée souvent une protection, mais que durée, intensité et échappement viral dépendent du contexte.
+La phrase est scientifiquement banale et politiquement explosive.
+Elle retire aux continuistes l’idée que leur erreur tenait à l’existence même de l’immunité naturelle plutôt qu’à son érection en unique doctrine.
+
+En 2024, les accords européens ne ferment aucune controverse.
+Ils rendent simplement visible ce qui manquait en mars 2020 : des décisions communes, des données publiques et la capacité de changer de cap.
+La France apprend à participer à cet appareil sans jamais cesser de s’en méfier.
+Cette méfiance devient une part durable de sa place en Europe.
+
+# XI. 2025 — Les héritiers politiques de l’immunité
+
+Les continuistes ne disparaissent pas avec la présidence Macron.
+Ils rappellent les violences économiques et domestiques observées dans les pays qui ont confiné.
+Ils accusent la nouvelle majorité de traiter toute prudence comme une justification de l’autorité.
+Leur argument le plus solide est qu’aucune politique sanitaire ne supprime tous les coûts.
+
+Leur faiblesse est le mot « naturelle ».
+Il suggère une solution spontanée là où la branche a montré une suite de choix publics : ne pas tester, ne pas compenser, ne pas orienter les vaccins, ne pas protéger les données.
+Les adversaires répondent que l’État n’a pas laissé faire la nature.
+Il a organisé les conditions sociales dans lesquelles certains pouvaient se retirer et d’autres non.
+
+Les associations hospitalières défendent une autre doctrine.
+Elles ne demandent pas un pouvoir médical sans contrôle.
+Elles demandent que toute décision de ne pas agir soit documentée comme une décision d’agir autrement.
+Leur mot d’ordre, « pas de tri sans débat », résume une revendication de transparence plus qu’un programme de fermeture automatique.
+
+Le Rassemblement national adapte son discours.
+Il ne célèbre plus la liberté économique de 2020, mais promet des réserves nationales, une industrie de protection et des frontières pilotées.
+Les élus locaux lui reprochent de confondre la circulation d’un virus avec une invasion qu’une barrière arrêterait.
+Le parti gagne pourtant dans les territoires qui ont vécu les contrôles étrangers comme une humiliation.
+
+Les libéraux se divisent entre deux traditions.
+Les uns veulent déréglementer les soins et laisser les assurances proposer des protections différenciées.
+Les autres voient dans les plateformes sanitaires privées de 2020 la preuve qu’un marché sans règle produit sa propre bureaucratie opaque.
+Le conflit ne se règle pas sur l’axe gauche-droite : il oppose deux définitions de la responsabilité.
+
+Les syndicats font de la qualité de l’air et du droit de retrait des thèmes de négociation.
+Les employeurs acceptent des normes plus claires en échange d’une limitation des certificats individuels.
+Ce compromis est fragile, car il coûte de l’argent aux petites structures et paraît dérisoire aux familles endeuillées.
+Il montre pourtant que la protection collective peut passer par les lieux de travail sans donner tous les pouvoirs au ministère.
+
+Les jeunes adultes qui étaient élèves en 2020 refusent souvent les récits simplistes.
+Ils n’ont pas connu un pays libre contre un pays enfermé.
+Ils ont connu des écoles imprévisibles, des adultes épuisés et des règles différentes selon le quartier ou l’employeur.
+Leur génération politise moins le masque que le droit concret d’obtenir une information et un recours.
+
+La mémoire nationale ne se fixe donc pas sur un nombre unique de morts.
+Les historiens et démographes discutent encore les décès directement liés, ceux accélérés par l’épidémie et ceux causés par la désorganisation des soins.
+Cette incertitude est réelle et ne doit pas servir d’acquittement automatique.
+Le consensus porte sur l’écart évitable de protection, non sur une comptabilité fictivement exacte.
+
+# XII. 2025-2026 — La préparation devient un nouveau conflit de libertés
+
+La loi de préparation sanitaire est mise à l’épreuve par une épidémie respiratoire hivernale sans rapport direct avec le Covid-19.
+Les indicateurs montent, mais les hôpitaux ne sont pas encore submergés.
+Le gouvernement publie ses hypothèses et propose des campagnes de vaccination, sans fermer de lieux.
+Les continuistes dénoncent déjà un retour masqué à l’état d’urgence.
+
+Le Parlement joue le rôle que la doctrine de 2020 avait laissé vacant.
+Il débat des seuils, auditionne les syndicats, les élus locaux et les associations de personnes vulnérables.
+Il refuse une obligation générale, mais finance des masques pour les lieux de soin et des absences indemnisées.
+La décision est contestée, lente et imparfaite ; elle est aussi publiquement assumée.
+
+Les entreprises les plus touchées préfèrent cette règle à l’incertitude de 2020.
+Elles savent quelles aides solliciter et quelles protections mettre en œuvre.
+Les indépendants regrettent que le système exige des formulaires et des contrôles.
+Personne ne prétend que la coordination est gratuite.
+
+Les personnes handicapées et immunodéprimées obtiennent un statut renforcé dans les dispositifs de crise.
+Elles refusent que leur existence serve uniquement d’argument abstrait pour imposer des contraintes aux autres.
+Elles demandent un accès effectif au travail à distance, aux soins et à des équipements de qualité.
+La réforme déplace enfin une part de la discussion de la vulnérabilité supposée vers l’accessibilité concrète.
+
+La politique hospitalière reste la limite de toutes les promesses.
+Former des infirmiers, retenir des médecins et ouvrir des lits de soins critiques demande des années.
+La réserve créée après 2022 améliore les stocks et les procédures, pas la disponibilité instantanée de personnels qualifiés.
+L’État ne peut pas acheter en urgence les compétences qu’il n’a pas entretenues.
+
+Les anciens défenseurs de l’immunité naturelle exploitent cette faiblesse.
+Ils demandent si la France n’a pas construit une administration coûteuse pour retrouver les mêmes goulots d’étranglement.
+Les hospitaliers répondent que l’absence de solution parfaite ne justifie pas l’absence de préparation.
+Le débat revient ainsi à sa source, mais avec des archives et des institutions qui empêchent de le réduire à une posture.
+
+Dans les écoles, les cours d’éducation civique utilisent désormais la crise comme étude de cas.
+Ils ne demandent pas aux élèves de choisir entre liberté et santé.
+Ils leur demandent qui fixe les règles, qui paie quand elles échouent et qui peut réellement les suivre.
+La doctrine de 2020 devient une leçon sur les conditions matérielles de l’autonomie.
+
+La France de 2026 n’est donc ni une république sanitaire toute-puissante ni un pays réconcilié.
+Elle est plus préparée, plus méfiante envers les plateformes privées et plus consciente de ses dépendances européennes.
+Elle reste divisée sur le droit de l’État à prévenir plutôt qu’à réparer.
+Cette division est sa tension ouverte, et non le simple résidu d’une pandémie terminée.
+
+# État final — 17 mars 2026
+
+Le 17 mars 2026, la nouvelle session parlementaire s’ouvre par un débat sur le renouvellement de la réserve sanitaire.
+Le gouvernement propose d’en conserver les financements et de publier chaque trimestre l’état des stocks, des personnels volontaires et des capacités hospitalières.
+L’opposition dénonce une dépense installée par la peur de 2020.
+Le vote s’annonce serré, ce qui garantit que le dispositif reste politique plutôt que routinier.
+
+Les institutions françaises ont changé sans avoir changé de régime.
+L’exécutif ne peut plus déclarer une crise sanitaire durable sans contrôle parlementaire rapproché et sans rendre publiques ses hypothèses.
+Les collectivités disposent de cadres de coopération, mais ne reçoivent pas un blanc-seing pour interdire indistinctement.
+La Ve République a gagné des procédures de contradiction, pas une sagesse automatique.
+
+Dans la société, les certificats sanitaires privés ont reculé sous l’effet des lois et des contentieux.
+Ils n’ont pas entièrement disparu des contrats d’assurance, des voyages et de certains métiers à risque.
+Les syndicats obtiennent des protections collectives sur les lieux de travail, tandis que les employeurs réclament des règles simples et stables.
+La bataille sur les données médicales reste ouverte entre assureurs, plateformes et défenseurs des libertés.
+
+L’économie porte encore les traces de la continuité de 2020.
+Les entreprises qui pouvaient isoler leurs salariés ont mieux résisté que celles qui dépendaient de la présence quotidienne du public.
+Les dépenses publiques ont été repoussées puis rattrapées par les soins, l’école et les indemnisations.
+La France ne dispose d’aucune preuve sérieuse qu’elle a acheté plus de croissance en laissant le virus circuler.
+
+L’hôpital reste l’institution la plus respectée et la plus fragile du pays.
+Ses stocks sont mieux gérés, ses réseaux de transfert mieux préparés et ses représentants mieux entendus.
+Ses effectifs ne se reconstituent pas au rythme des discours politiques.
+À chaque hiver, les soignants rappellent que la capacité de réanimation est aussi une question de temps de travail et de formation.
+
+L’armée a tiré une leçon plus discrète.
+Ses protocoles de continuité sont désormais soumis à un contrôle parlementaire confidentiel afin d’éviter qu’une protection réservée au stratégique ne devienne invisible.
+La dissuasion reste opérationnelle et la France conserve sa place militaire en Europe.
+Mais la révélation des forteresses de 2020 a durablement abîmé l’idée que l’État protégeait tous ses citoyens selon une même logique.
+
+Sur la scène européenne, Paris participe pleinement aux achats communs et aux réseaux d’alerte.
+Il défend des clauses de souveraineté, mais ne peut plus soutenir qu’une crise transfrontalière se gère par la seule responsabilité individuelle.
+L’Allemagne et les institutions européennes conservent l’initiative sur les normes de données et de préparation.
+La France compense par son influence diplomatique, sans avoir retrouvé son statut de modèle administratif.
+
+Dans les rues, il n’y a ni minute de silence obligatoire ni monument qui prétendrait résumer les morts par un chiffre certain.
+Des associations organisent des veillées devant les hôpitaux lors de l’anniversaire du premier confinement qui n’a jamais eu lieu.
+Des groupes continuistes manifestent à distance, rappelant les libertés qu’ils estiment avoir sauvées.
+La coexistence de ces mémoires est parfois violente, mais elle est désormais reconnue comme une question de démocratie.
+
+# Conclusion — Ce que la France a gagné, perdu et déformé
+
+La France a évité certaines violences très réelles des restrictions générales.
+Elle n’a pas remis d’attestation de sortie à chaque citoyen et n’a pas fermé par décret les écoles, les cafés ou les lieux culturels.
+Ces libertés ne sont pas imaginaires.
+Elles expliquent que la doctrine ait séduit une partie du pays, surtout au début.
+
+Elle a pourtant confondu le droit de ne pas être contraint avec la capacité de choisir.
+Se protéger supposait une chambre disponible, un revenu, un employeur coopératif, un médecin et parfois une voiture.
+Ceux qui ne disposaient pas de ces ressources ont continué de travailler et de prendre les transports.
+L’État a nommé cette contrainte sociale « responsabilité » parce qu’il refusait d’en organiser la correction.
+
+La France a aussi gagné un rappel salutaire.
+Une protection collective n’est pas forcément une injonction illimitée, et l’absence de protection collective n’est jamais neutre.
+Les hôpitaux, les entreprises et les plateformes remplissent le vide selon leurs intérêts lorsqu’un État s’en retire.
+La liberté publique peut alors se convertir en dépendance privée.
+
+Elle a perdu des vies, des années de soins et une part de sa confiance administrative.
+Il serait faux de promettre un total contrefactuel exact, car les décès et les effets indirects ne se laissent pas isoler proprement.
+Il est en revanche clair que les premières vagues ont rencontré un pays moins protégé, plus inégal et moins capable de corriger sa trajectoire.
+L’incertitude des chiffres ne retire rien à la chaîne des responsabilités.
+
+L’économie n’a pas été sauvée par la simple autorisation d’ouvrir.
+Les consommateurs, les travailleurs et les partenaires étrangers ont adapté leurs comportements sans attendre les arrêtés français.
+Le coût qui n’avait pas été payé en fermeture l’a été en absences, en soins, en faillites différées et en inégalités scolaires.
+Refuser de choisir n’a pas supprimé l’arbitrage : il l’a dispersé sur ceux qui pouvaient le moins le supporter.
+
+Enfin, la France a déformé la notion même d’immunité.
+Une infection peut laisser une protection ; ce fait biologique n’a jamais suffi à faire une politique.
+Une doctrine qui fait de cette protection son unique horizon transforme les malades en moyen de stabiliser la société.
+Elle oublie que la médecine ne distribue pas les risques dans un pays où les ressources sont déjà inégales.
+
+En 2026, la pandémie n’occupe plus chaque journée.
+Son héritage, lui, organise encore les élections, les budgets hospitaliers, les règles de travail et les rapports avec l’Europe.
+La France n’a pas appris qu’il fallait toujours interdire.
+Elle a appris qu’une démocratie doit répondre aussi de ce qu’elle choisit obstinément de ne pas organiser.
