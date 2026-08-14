@@ -46,7 +46,6 @@ MOIS = (
 
 NIVEAUX = ("canon", "bibliotheque", "atelier")
 LIBELLES_NIVEAU = {"canon": "Canon", "bibliotheque": "Bibliothèque", "atelier": "Atelier"}
-TYPES_COLLECTION_PAR_TAILLE = {2: "Diptyque", 3: "Triptyque", 4: "Tétralogie"}
 LIBELLES_PLAUSIBILITE = {
     "historique": "historique",
     "speculative": "spéculative",
@@ -177,6 +176,7 @@ class Uchronie:
     statut: str
     mise_en_avant: bool
     date_publication: str
+    date_ajout: str
     periode: str | None
     plausibilite: str | None
     echelle: str | None
@@ -578,6 +578,7 @@ def charge_uchronie(fiche_path: Path, jaquettes_defaut_dir: Path) -> Uchronie:
         statut=str(publication.get("statut", "brouillon")),
         mise_en_avant=bool(publication.get("mise_en_avant", False)),
         date_publication=str(publication.get("date_revision") or publication.get("date_creation") or ""),
+        date_ajout=str(publication.get("date_creation") or ""),
         periode=texte_optionnel(classement, "periode"),
         plausibilite=texte_optionnel(classement, "plausibilite"),
         echelle=texte_optionnel(classement, "echelle"),
@@ -603,6 +604,7 @@ def charge_uchronies(source: Path = SOURCE_DIR) -> list[Uchronie]:
     verifie_dossiers_sans_fiche(source)
     jaquettes_defaut_dir = source.parent / "assets" / "jaquettes-defaut"
     dates_git = dates_publication_git(source)
+    dates_ajout = dates_ajout_git(source)
     uchronies = [
         charge_uchronie(fiche_path, jaquettes_defaut_dir) for fiche_path in sorted(source.glob("*/*/fiche.yaml"))
     ]
@@ -612,6 +614,11 @@ def charge_uchronies(source: Path = SOURCE_DIR) -> list[Uchronie]:
         date_git = dates_git.get(uchronie.dossier)
         if date_git:
             uchronie.date_publication = date_git
+        date_ajout = dates_ajout.get(uchronie.dossier)
+        if date_ajout:
+            uchronie.date_ajout = date_ajout
+        elif not uchronie.date_ajout:
+            uchronie.date_ajout = uchronie.date_publication
     return uchronies
 
 
@@ -692,6 +699,65 @@ def dates_publication_git(source: Path) -> dict[Path, str]:
             dossier = dossier_uchronie_depuis_chemin_git(chemin, racine_git, source)
             if dossier in dates and not dates[dossier]:
                 dates[dossier] = date
+            index += 1
+    return dates
+
+
+def dates_ajout_git(source: Path) -> dict[Path, str]:
+    """Associe chaque fiche à la date de son premier ajout Git."""
+    try:
+        racine = subprocess.run(
+            ["git", "-C", str(source), "rev-parse", "--show-toplevel"],
+            capture_output=True,
+            check=False,
+            text=True,
+        )
+    except OSError:
+        return {}
+    if racine.returncode:
+        return {}
+    racine_git = Path(racine.stdout.strip()).resolve()
+    try:
+        chemin_source = source.relative_to(racine_git).as_posix()
+    except ValueError:
+        return {}
+    try:
+        historique = subprocess.run(
+            [
+                "git",
+                "-C",
+                str(racine_git),
+                "log",
+                "--reverse",
+                "-z",
+                "--format=%x00%H%x00%cI",
+                "--name-only",
+                "--diff-filter=A",
+                "--",
+                chemin_source,
+            ],
+            capture_output=True,
+            check=False,
+        )
+    except OSError:
+        return {}
+    if historique.returncode:
+        return {}
+
+    dates: dict[Path, str] = {}
+    elements = historique.stdout.decode("utf-8").split("\0")
+    index = 0
+    while index + 2 < len(elements):
+        if elements[index]:
+            index += 1
+            continue
+        date = elements[index + 2]
+        index += 3
+        while index < len(elements) and elements[index]:
+            chemin = elements[index].lstrip("\n")
+            dossier = dossier_uchronie_depuis_chemin_git(chemin, racine_git, source)
+            if dossier is not None and chemin.endswith("/fiche.yaml"):
+                dates.setdefault(dossier, date)
             index += 1
     return dates
 
@@ -1117,16 +1183,9 @@ class Rendu:
         return declaration.presentation if declaration else None
 
     def type_collection_motif(self, motif: str) -> str:
-        """Retourne le type éditorial ou celui déduit de la sélection du parcours."""
+        """Retourne le type éditorial d'un parcours ou son libellé générique."""
         declaration = self.motifs.get(motif)
-        if not declaration:
-            return "Motif structurant"
-        if declaration.type_collection:
-            return declaration.type_collection
-        taille_selection = len(declaration.selection)
-        return TYPES_COLLECTION_PAR_TAILLE.get(
-            taille_selection, "Cycle" if taille_selection >= 5 else "Motif structurant"
-        )
+        return declaration.type_collection if declaration and declaration.type_collection else "Motif structurant"
 
     def niveau_motif(self, motif: str) -> str:
         declaration = self.motifs.get(motif)
@@ -1174,6 +1233,7 @@ class Rendu:
             f' data-numero="{html.escape(uchronie.identifiant, quote=True)}"'
             f' data-disponible="{str(uchronie.developpe).lower()}"'
             f' data-annee-divergence="{uchronie.annee_divergence}"'
+            f' data-date-ajout="{html.escape(uchronie.date_ajout, quote=True)}"'
             f' data-niveau="{uchronie.niveau}" data-periode="{uchronie.periode_filtre}"'
             f' data-statut="{uchronie.statut}"'
             f' data-personnages="{personnages}"'
@@ -1388,8 +1448,13 @@ def barre_filtres_html(
         '<label for="filtre-disponibles" class="filtre">Scénarios disponibles</label>' if avec_disponibles else ""
     )
     ordre = (
-        '<button class="filtre ordre-catalogue" id="ordre-catalogue" type="button" '
-        'aria-pressed="false">Divergences : anciennes d’abord</button>'
+        '<div class="chips-groupe chips-ordre"><span class="chips-titre">Classer</span>'
+        '<button class="chip critere-catalogue" type="button" data-critere-catalogue="divergence" '
+        'aria-pressed="true">Date de divergence</button>'
+        '<button class="chip critere-catalogue" type="button" data-critere-catalogue="ajout" '
+        'aria-pressed="false">Date d’ajout</button>'
+        '<button class="chip ordre-catalogue" id="ordre-catalogue" type="button" '
+        'aria-pressed="false">Divergences : anciennes d’abord</button></div>'
         if avec_ordre
         else ""
     )
@@ -1397,8 +1462,8 @@ def barre_filtres_html(
     return (
         f'{bascule}<div class="outils"><input id="recherche" type="search" '
         f'aria-label="Rechercher un scénario" placeholder="{html.escape(placeholder, quote=True)}">'
-        f"{filtre_personnage}{etiquette}{ordre}</div>"
-        f'<div class="chips">{"".join(chips_html(groupe) for groupe in groupes)}'
+        f"{filtre_personnage}{etiquette}</div>"
+        f'<div class="chips">{"".join(chips_html(groupe) for groupe in groupes)}{ordre}'
         f'<output class="chips-sortie" data-libelle="{html.escape(libelle_compteur, quote=True)}"></output></div>'
     )
 

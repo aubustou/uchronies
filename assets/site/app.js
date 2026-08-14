@@ -20,9 +20,12 @@ const friseFin=document.querySelector('#frise-fin');
 const friseSortie=document.querySelector('#frise-sortie');
 const catalogueSortie=document.querySelector('.chips-sortie');
 const ordreCatalogue=document.querySelector('#ordre-catalogue');
-const chips=[...document.querySelectorAll('.chip')];
+const criteresCatalogue=[...document.querySelectorAll('[data-critere-catalogue]')];
+const chips=[...document.querySelectorAll('.chip[data-filtre]')];
 const selection={};
-let ordreChronologique=1;
+const ordresCatalogue=['ancien','recent','aleatoire'];
+let ordreCatalogueActif='ancien';
+let critereCatalogueActif='divergence';
 chips.forEach(chip=>{ if(chip.getAttribute('aria-pressed')==='true') selection[chip.dataset.filtre]=chip.dataset.valeur; });
 document.querySelector('.frise-rail')?.removeAttribute('aria-hidden');
 
@@ -73,32 +76,68 @@ function appliqueFiltres() {
   if(catalogueSortie) catalogueSortie.textContent=`${visibles} ${catalogueSortie.dataset.libelle||'scénario(s)'}`;
   appliqueFiltresCarte();
 }
-function compareCartes(a,b) {
-  const ecart=Number(a.dataset.anneeDivergence)-Number(b.dataset.anneeDivergence);
+function valeurTriCarte(carte) {
+  return critereCatalogueActif==='ajout' ? carte.dataset.dateAjout||'0000-00-00' : Number(carte.dataset.anneeDivergence);
+}
+function compareValeursTri(a,b) {
+  return critereCatalogueActif==='ajout' ? String(a).localeCompare(String(b),'fr') : Number(a)-Number(b);
+}
+function compareCartes(a,b,ordreChronologique) {
+  const ecart=compareValeursTri(valeurTriCarte(a),valeurTriCarte(b));
   if(ecart) return ordreChronologique*ecart;
   return ordreChronologique*(Number(a.dataset.numero)-Number(b.dataset.numero));
+}
+function melange(elements) {
+  const elementsMelanges=[...elements];
+  for(let index=elementsMelanges.length-1;index>0;index--) {
+    const autreIndex=Math.floor(Math.random()*(index+1));
+    [elementsMelanges[index],elementsMelanges[autreIndex]]=[elementsMelanges[autreIndex],elementsMelanges[index]];
+  }
+  return elementsMelanges;
 }
 function appliqueOrdreCatalogue() {
   if(!ordreCatalogue) return;
   const catalogue=document.querySelector('#catalogue');
   const classes=[...document.querySelectorAll('#catalogue .classe')];
-  function premiereAnnee(classe) {
-    const annees=[...classe.querySelectorAll('.carte')].map(carte=>Number(carte.dataset.anneeDivergence));
-    return annees.length?Math.min(...annees):Infinity;
+  function premiereValeur(classe) {
+    const valeurs=[...classe.querySelectorAll('.carte')].map(valeurTriCarte);
+    if(!valeurs.length) return critereCatalogueActif==='ajout'?'9999-99-99':Infinity;
+    return valeurs.sort(compareValeursTri)[0];
   }
+  const ordreChronologique=ordreCatalogueActif==='ancien'?1:-1;
   classes.forEach(classe=>{
     const grille=classe.querySelector('.grille');
     if(!grille) return;
-    [...grille.querySelectorAll('.carte')].sort(compareCartes).forEach(carte=>grille.append(carte));
+    const cartes=[...grille.querySelectorAll('.carte')];
+    const cartesTriees=ordreCatalogueActif==='aleatoire'
+      ?melange(cartes)
+      :cartes.sort((a,b)=>compareCartes(a,b,ordreChronologique));
+    cartesTriees.forEach(carte=>grille.append(carte));
   });
-  classes.sort((a,b)=>{
-    const ecart=premiereAnnee(a)-premiereAnnee(b);
-    return Number.isFinite(ecart)?ordreChronologique*ecart:0;
-  }).forEach(classe=>catalogue.append(classe));
-  ordreCatalogue.setAttribute('aria-pressed',String(ordreChronologique===-1));
-  ordreCatalogue.textContent=ordreChronologique===1
-    ?'Divergences : anciennes d’abord'
-    :'Divergences : récentes d’abord';
+  const classesTriees=ordreCatalogueActif==='aleatoire'
+    ?melange(classes)
+    :classes.sort((a,b)=>{
+      const ecart=compareValeursTri(premiereValeur(a),premiereValeur(b));
+      return Number.isFinite(ecart)?ordreChronologique*ecart:0;
+    });
+  classesTriees.forEach(classe=>catalogue.append(classe));
+  const libelles={
+    divergence:{
+      ancien:'Divergences : anciennes d’abord',
+      recent:'Divergences : récentes d’abord',
+      aleatoire:'Divergences : aléatoires',
+    },
+    ajout:{
+      ancien:'Ajouts : plus anciens d’abord',
+      recent:'Ajouts : plus récents d’abord',
+      aleatoire:'Ajouts : aléatoires',
+    },
+  };
+  ordreCatalogue.setAttribute('aria-pressed',String(ordreCatalogueActif!=='ancien'));
+  ordreCatalogue.textContent=libelles[critereCatalogueActif][ordreCatalogueActif];
+  criteresCatalogue.forEach(critere=>{
+    critere.setAttribute('aria-pressed',String(critere.dataset.critereCatalogue===critereCatalogueActif));
+  });
 }
 function appliqueFiltresCarte() {
   document.querySelectorAll('.repere-carte').forEach(repere=>{
@@ -123,9 +162,15 @@ chips.forEach(chip=>chip.addEventListener('click',()=>{
   appliqueFiltres();
 }));
 ordreCatalogue?.addEventListener('click',()=>{
-  ordreChronologique*=-1;
+  const index=ordresCatalogue.indexOf(ordreCatalogueActif);
+  ordreCatalogueActif=ordresCatalogue[(index+1)%ordresCatalogue.length];
   appliqueOrdreCatalogue();
 });
+criteresCatalogue.forEach(critere=>critere.addEventListener('click',()=>{
+  critereCatalogueActif=critere.dataset.critereCatalogue;
+  ordreCatalogueActif='ancien';
+  appliqueOrdreCatalogue();
+}));
 appliqueOrdreCatalogue();
 if(document.querySelector('.carte')||document.querySelector('.repere-carte')) appliqueFiltres();
 
@@ -187,18 +232,21 @@ document.querySelectorAll('.carrousel-canon').forEach(carrousel=>{
   const position=carrousel.querySelector('.carrousel-position');
   if(!piste||!precedent||!suivant||!position||!diapositives.length) return;
   let index=0;
+  function positionDansPiste(diapositive) {
+    return diapositive.getBoundingClientRect().left-piste.getBoundingClientRect().left+piste.scrollLeft;
+  }
   function actualise(nouvelIndex,defile=false) {
     index=Math.max(0,Math.min(nouvelIndex,diapositives.length-1));
     precedent.disabled=index===0;
     suivant.disabled=index===diapositives.length-1;
     position.textContent=`${index+1} / ${diapositives.length}`;
-    if(defile) piste.scrollTo({left:diapositives[index].offsetLeft,behavior:'smooth'});
+    if(defile) piste.scrollTo({left:positionDansPiste(diapositives[index]),behavior:'smooth'});
   }
   precedent.addEventListener('click',()=>actualise(index-1,true));
   suivant.addEventListener('click',()=>actualise(index+1,true));
   piste.addEventListener('scroll',()=>{
     const prochain=diapositives.reduce((meilleur,diapositive,candidat)=>
-      Math.abs(diapositive.offsetLeft-piste.scrollLeft)<Math.abs(diapositives[meilleur].offsetLeft-piste.scrollLeft)
+      Math.abs(positionDansPiste(diapositive)-piste.scrollLeft)<Math.abs(positionDansPiste(diapositives[meilleur])-piste.scrollLeft)
         ?candidat:meilleur,0);
     actualise(prochain);
   },{passive:true});

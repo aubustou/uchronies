@@ -20,6 +20,7 @@ from uchronies.renumerer import renomme_classe
 from uchronies.site import (
     charge_schema,
     charge_uchronies,
+    dates_ajout_git,
     dates_publication_git,
     fond_mappemonde_vers_svg,
     genere,
@@ -245,7 +246,7 @@ class TestFiltrageFrise(unittest.TestCase):
             redirection = (sortie / "collections" / "duo-test.html").read_text(encoding="utf-8")
 
         self.assertIn('href="parcours/victoire-empoisonnee.html"', accueil)
-        self.assertIn('class="meta">Diptyque <span class="badge badge-canon">', accueil)
+        self.assertIn('class="meta">Motif structurant <span class="badge badge-canon">', accueil)
         self.assertIn("Sélection éditoriale", motif)
         self.assertIn('class="carte-image"', motif)
         self.assertIn("Première réponse", motif)
@@ -253,8 +254,8 @@ class TestFiltrageFrise(unittest.TestCase):
         self.assertIn('http-equiv="refresh"', redirection)
         self.assertIn("../parcours/victoire-empoisonnee.html", redirection)
 
-    def test_le_type_declare_d_un_motif_prime_sur_le_type_deduit(self) -> None:
-        """Un motif peut nommer précisément sa collection, quelle que soit sa taille."""
+    def test_le_type_declare_d_un_motif_remplace_le_libelle_generique(self) -> None:
+        """Un motif peut nommer précisément sa collection."""
         self.cree_motif_edito_de_test()
         motifs = self.racine / "motifs.yaml"
         motifs.write_text(
@@ -415,13 +416,18 @@ class TestFiltrageFrise(unittest.TestCase):
         self.assertIn("data-carrousel-precedent", accueil)
         self.assertIn("data-carrousel-suivant", accueil)
         self.assertIn("document.querySelectorAll('.carrousel-canon')", script)
+        self.assertIn("function positionDansPiste(diapositive)", script)
         self.assertIn("Scénario développé", accueil)
         for precedent, suivant in (('id="canon"', 'id="parcours"'), ('id="parcours"', 'id="catalogue"')):
             self.assertLess(accueil.index(precedent), accueil.index(suivant))
         self.assertIn('data-niveau="canon"', accueil)
         self.assertIn('data-filtre="periode"', accueil)
         self.assertIn('id="ordre-catalogue"', accueil)
+        self.assertIn('data-critere-catalogue="ajout"', accueil)
+        self.assertEqual(accueil.count('class="chips-groupe chips-ordre"'), 1)
+        self.assertIn("data-date-ajout=", accueil)
         self.assertIn("function appliqueOrdreCatalogue()", script)
+        self.assertIn("let critereCatalogueActif='divergence'", script)
         self.assertIn('id="tirage-aleatoire"', accueil)
 
     def test_les_dernieres_publications_suivent_les_modifications_git(self) -> None:
@@ -472,6 +478,22 @@ class TestFiltrageFrise(unittest.TestCase):
             dates = dates_publication_git(self.source)
 
         self.assertEqual(dates[fiche.parent], "2026-08-13T10:00:00+00:00")
+
+    def test_la_date_d_ajout_git_suit_la_premiere_creation_de_la_fiche(self) -> None:
+        """Le tri par ajout s'appuie sur la création Git de fiche.yaml."""
+        fiche = self.source / "01 - Antiquité" / "101 - Scénario développé" / "fiche.yaml"
+        chemin_git = fiche.relative_to(self.racine).as_posix().encode("utf-8")
+        historique = b"\0" + (b"a" * 40) + b"\0" + b"2026-08-01T10:00:00+00:00\0\n" + chemin_git + b"\0"
+        with patch(
+            "uchronies.site.subprocess.run",
+            side_effect=[
+                CompletedProcess([], 0, stdout=f"{self.racine}\n"),
+                CompletedProcess([], 0, stdout=historique),
+            ],
+        ):
+            dates = dates_ajout_git(self.source)
+
+        self.assertEqual(dates[fiche.parent], "2026-08-01T10:00:00+00:00")
 
     def test_la_fiche_expose_sa_couche_editoriale_et_son_sommaire(self) -> None:
         """Une fiche canonique présente sa question centrale, ses motifs et ses chapitres."""

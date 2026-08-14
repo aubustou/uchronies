@@ -148,6 +148,7 @@ code { background:var(--code); padding:2px 6px; border-radius:4px; font-size:0.9
 .ordre-catalogue[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); }
 .chips { display:flex; gap:26px; flex-wrap:wrap; align-items:center; margin-top:20px; }
 .chips-groupe { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+.chips-ordre { flex-basis:100%; }
 .chips-titre { color:var(--sourdine); font:700 0.7rem system-ui,sans-serif; letter-spacing:0.12em; text-transform:uppercase; }
 .chip { background:transparent; color:var(--texte); border:1px solid var(--bordure-forte); border-radius:6px; padding:8px 13px; cursor:pointer; font:600 0.85rem system-ui,sans-serif; }
 .chip[aria-pressed="true"] { background:var(--filtre-actif); color:var(--filtre-texte); border-color:var(--accent); }
