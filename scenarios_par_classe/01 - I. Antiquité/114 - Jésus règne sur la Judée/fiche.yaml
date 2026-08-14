@@ -6,7 +6,7 @@ resume: '« INRI » devient un titre de règne : Jésus s''empare de Jérusalem,
 date_divergence: '0030'
 entites:
   personnages:
-    - "Jésus"
+  - Jésus
 precision_date: annee
 lieux_divergence:
 - nom: Jérusalem, Judée

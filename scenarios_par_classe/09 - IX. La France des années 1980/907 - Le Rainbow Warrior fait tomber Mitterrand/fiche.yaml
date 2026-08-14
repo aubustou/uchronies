@@ -6,8 +6,8 @@ resume: 'Des preuves montrent que l’Élysée a directement autorisé l’opér
 date_divergence: '1985'
 entites:
   personnages:
-    - "François Mitterrand"
-    - "Charles Hernu"
+  - François Mitterrand
+  - Charles Hernu
 precision_date: annee
 lieux_divergence:
 - nom: Auckland, Nouvelle-Zélande

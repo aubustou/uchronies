@@ -3,26 +3,23 @@ numero: '225'
 slug: jacques-bergier-devient-leminence-grise-de-charlemagne
 titre: Jacques Bergier devient l’éminence grise de Charlemagne
 resume: Un érudit juif convainc Charlemagne que les ruines romaines sont les fragments d’une civilisation dont une partie du savoir a disparu.
-date_divergence: '0789'
+date_divergence: 0789
 precision_date: annee
-source_idee: {type: originale, auteur: moi}
-premisse_complete: >-
-  En 789, Jacques Bergier est un érudit juif de la cour carolingienne, à la
-  mémoire redoutable et à la physionomie inclassable. Il est aussi curieux des
-  textes grecs, des sciences arabes et des traditions religieuses que de la
-  mécanique et de l’astronomie. Il propose à Charlemagne une idée dérangeante :
-  les ruines
-  romaines ne sont pas seulement les preuves d’un empire vaincu, mais les
-  vestiges d’une civilisation dont des savoirs entiers ont été perdus. Le roi
-  fait alors relever inscriptions, ateliers abandonnés, bibliothèques,
-  techniques hydrauliques et récits de voyageurs. La renaissance carolingienne
-  devient une enquête méthodique sur les absences du passé ; elle enrichit
-  l’Empire, tout en donnant à ses héritiers le désir dangereux de restaurer ce
-  qu’ils ne comprennent plus.
-publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
-classement: {classe: II, periode: Moyen Âge}
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 789, Jacques Bergier est un érudit juif de la cour carolingienne, à la mémoire redoutable et à la physionomie inclassable. Il est aussi curieux des textes grecs, des sciences arabes et des traditions religieuses que de la mécanique et de l’astronomie. Il propose à Charlemagne une idée dérangeante : les ruines romaines ne sont pas seulement les preuves d’un empire vaincu, mais les vestiges d’une civilisation dont des savoirs entiers ont été perdus. Le roi fait alors relever inscriptions, ateliers abandonnés, bibliothèques, techniques hydrauliques et récits de voyageurs. La renaissance carolingienne devient une enquête méthodique sur les absences du passé ; elle enrichit l’Empire, tout en donnant à ses héritiers le désir dangereux de restaurer ce qu’ils ne comprennent plus.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
 entites:
   personnages:
-    - "Jacques Bergier"
-    - "Charlemagne"
-relations: {variantes: [], scenarios_apparentes: []}
+  - Jacques Bergier
+  - Charlemagne
+relations:
+  variantes: []
+  scenarios_apparentes: []

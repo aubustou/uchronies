@@ -6,8 +6,8 @@ resume: 'Avant de formaliser leurs méthodes d’administration des entreprises,
 date_divergence: '1883'
 entites:
   personnages:
-    - "Henri Fayol"
-    - "Frederick Winslow Taylor"
+  - Henri Fayol
+  - Frederick Winslow Taylor
 precision_date: annee
 source_idee:
   type: originale

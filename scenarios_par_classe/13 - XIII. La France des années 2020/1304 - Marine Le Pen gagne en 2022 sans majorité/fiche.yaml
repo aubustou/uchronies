@@ -1,0 +1,35 @@
+schema_version: 2
+numero: '1304'
+slug: marine-le-pen-gagne-en-2022-sans-majorite
+titre: Marine Le Pen gagne en 2022 sans majorité
+resume: Marine Le Pen remporte la présidentielle mais échoue aux législatives. Une présidente nationaliste contrôle diplomatie, armées et haute administration, tandis qu’un gouvernement parlementaire centriste ou de gauche conduit la politique intérieure.
+date_divergence: '2022'
+entites:
+  personnages:
+  - Marine Le Pen
+  - Emmanuel Macron
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Elle remporte la présidentielle, puis échoue à obtenir une majorité législative.
+
+
+  La France entre dans une cohabitation inversée : une présidente nationaliste contrôle la diplomatie, les armées et la haute administration, tandis qu’un gouvernement parlementaire centriste ou de gauche contrôle la politique intérieure.
+
+
+  L’Élysée organise ses propres consultations populaires et tente de gouverner par référendums. Matignon refuse d’appliquer certaines orientations présidentielles. Les préfets, diplomates et chefs militaires doivent déterminer à quelle autorité ils obéissent réellement.
+
+
+  La Ve République se transforme en monarchie élective bicéphale.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []

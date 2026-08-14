@@ -6,8 +6,8 @@ resume: Charles le Téméraire survit à Nancy, exécute Louis XI et démantèle
 date_divergence: '1477-01-05'
 entites:
   personnages:
-    - "Charles le Téméraire"
-    - "Louis XI"
+  - Charles le Téméraire
+  - Louis XI
 precision_date: jour
 source_idee:
   type: originale

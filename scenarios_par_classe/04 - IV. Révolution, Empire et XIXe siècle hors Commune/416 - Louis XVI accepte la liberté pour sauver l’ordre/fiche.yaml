@@ -6,16 +6,12 @@ resume: En 1789, Louis XVI laisse s’épanouir communes, presse, clubs et élec
 date_divergence: '1789'
 entites:
   personnages:
-    - "Louis XVI"
+  - Louis XVI
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  Louis XVI laisse réellement se développer communes, presse, clubs et élections
-  locales, persuadé qu’une société capable de s’organiser elle-même rendra inutile
-  la violence révolutionnaire. La monarchie devient progressivement le garant
-  constitutionnel d’un ordre produit par la liberté plutôt que son adversaire.
+premisse_complete: Louis XVI laisse réellement se développer communes, presse, clubs et élections locales, persuadé qu’une société capable de s’organiser elle-même rendra inutile la violence révolutionnaire. La monarchie devient progressivement le garant constitutionnel d’un ordre produit par la liberté plutôt que son adversaire.
 publication:
   format: premisse
   statut: a_developper

@@ -6,8 +6,8 @@ resume: Arrêté puis fusillé à Paris, Fernand Bonnier de La Chapelle ne peut 
 date_divergence: 1942-12
 entites:
   personnages:
-    - "François Darlan"
-    - "Fernand Bonnier de La Chapelle"
+  - François Darlan
+  - Fernand Bonnier de La Chapelle
 precision_date: mois
 lieux_divergence:
 - nom: Alger, Algérie
@@ -30,5 +30,7 @@ relations:
   scenarios_apparentes: []
 revision:
   categorie: developpement
-  problemes: ["Le régime d’Alger est solidement installé, mais ses effets sur la Libération et l’après-guerre restent trop peu développés."]
-  priorites: ["Prolonger la guerre des légitimités jusqu’à une sortie de guerre et à ses institutions durables."]
+  problemes:
+  - Le régime d’Alger est solidement installé, mais ses effets sur la Libération et l’après-guerre restent trop peu développés.
+  priorites:
+  - Prolonger la guerre des légitimités jusqu’à une sortie de guerre et à ses institutions durables.

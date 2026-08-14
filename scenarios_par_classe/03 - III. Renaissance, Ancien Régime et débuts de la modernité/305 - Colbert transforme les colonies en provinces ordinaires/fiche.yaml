@@ -6,8 +6,8 @@ resume: La monarchie impose qu’aucune colonie durable n’existe sans peupleme
 date_divergence: '1664'
 entites:
   personnages:
-    - "Jean-Baptiste Colbert"
-    - "Louis XIV"
+  - Jean-Baptiste Colbert
+  - Louis XIV
 precision_date: annee
 source_idee:
   type: originale

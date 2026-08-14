@@ -2,28 +2,19 @@ schema_version: 2
 numero: '101'
 slug: marseille-fonde-un-empire-gaulois-grec
 titre: Marseille fonde un empire gaulois grec
-resume: >-
-  En 600 av. J.-C., un pacte écrit entre Phocéens et Salyens donne à Massalia
-  le réseau qui déjoue le siège de César et fait du Midi une fédération gréco-gauloise durable.
+resume: En 600 av. J.-C., un pacte écrit entre Phocéens et Salyens donne à Massalia le réseau qui déjoue le siège de César et fait du Midi une fédération gréco-gauloise durable.
 date_divergence: '-0600'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  En 600 av. J.-C., le pacte du Lacydon inscrit les alliés ligures et celtes
-  dans la communauté du port de Massalia. Six siècles plus tard, ce réseau de
-  cités et de comptoirs permet à la ville de résister à César, puis de fonder
-  autour du Rhône, de la Garonne et de l’Atlantique un empire commercial sans
-  monarque. Le grec des contrats devient celui des élites gauloises ; Massalia,
-  Lugdunum, Tolosa et Burdigala se disputent la direction d’une France méridionale
-  gréco-celte, fédérale et inégalitaire jusqu’en 2026.
+premisse_complete: En 600 av. J.-C., le pacte du Lacydon inscrit les alliés ligures et celtes dans la communauté du port de Massalia. Six siècles plus tard, ce réseau de cités et de comptoirs permet à la ville de résister à César, puis de fonder autour du Rhône, de la Garonne et de l’Atlantique un empire commercial sans monarque. Le grec des contrats devient celui des élites gauloises ; Massalia, Lugdunum, Tolosa et Burdigala se disputent la direction d’une France méridionale gréco-celte, fédérale et inégalitaire jusqu’en 2026.
 lieux_divergence:
-  - nom: Calanque du Lacydon (actuel Vieux-Port de Marseille)
-    commune: Marseille
-    pays: France
-    latitude: 43.2969
-    longitude: 5.3696
+- nom: Calanque du Lacydon (actuel Vieux-Port de Marseille)
+  commune: Marseille
+  pays: France
+  latitude: 43.2969
+  longitude: 5.3696
 publication:
   format: scenario
   statut: publie
@@ -34,33 +25,35 @@ classement:
   periode: Antiquité
   plausibilite: historique
   echelle: europeenne
-  dominantes: [politique, militaire, economique, culturelle, institutionnelle]
-  tonalites: [ambigue, epique]
+  dominantes:
+  - politique
+  - militaire
+  - economique
+  - culturelle
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - epique
 editorial:
-  question_centrale: >-
-    Une cité commerciale peut-elle partager assez de pouvoir pour résister à un empire
-    sans transformer ses propres instruments de liberté en privilèges ?
-  singularite: >-
-    La victoire de Massalia en 49 av. J.-C. est l’aboutissement tardif d’un pacte
-    de fondation conclu en 600, dont le récit suit les institutions, les langues et
-    les rivalités jusqu’à la France contemporaine.
-  conflit_structurant: >-
-    Les cités des fleuves exigent l’autonomie qui protège Massalia de Rome, tandis que
-    les élites portuaires cherchent à contrôler les routes, l’écrit grec et le crédit.
-  motifs: [empire-des-flux, confederation-instable, centre-contre-peripherie, victoire-empoisonnee]
+  question_centrale: Une cité commerciale peut-elle partager assez de pouvoir pour résister à un empire sans transformer ses propres instruments de liberté en privilèges ?
+  singularite: La victoire de Massalia en 49 av. J.-C. est l’aboutissement tardif d’un pacte de fondation conclu en 600, dont le récit suit les institutions, les langues et les rivalités jusqu’à la France contemporaine.
+  conflit_structurant: Les cités des fleuves exigent l’autonomie qui protège Massalia de Rome, tandis que les élites portuaires cherchent à contrôler les routes, l’écrit grec et le crédit.
+  motifs:
+  - empire-des-flux
+  - confederation-instable
+  - centre-contre-peripherie
+  - victoire-empoisonnee
 entites:
   personnages:
-    - Protis
-    - Gyptis
-    - Nann
-    - Euthyménès de Phocée
-    - Atepomaros
-    - Hellanicos
-    - Aesia la Jeune
-    - Jules César
+  - Protis
+  - Gyptis
+  - Nann
+  - Euthyménès de Phocée
+  - Atepomaros
+  - Hellanicos
+  - Aesia la Jeune
+  - Jules César
 relations:
   variantes: []
   scenarios_apparentes: []
-apport_original: >-
-  Le scénario fait d’une conquête évitée non le coup de génie d’un seul chef,
-  mais l’effet cumulatif d’un droit des alliances et de ses contradictions sociales.
+apport_original: Le scénario fait d’une conquête évitée non le coup de génie d’un seul chef, mais l’effet cumulatif d’un droit des alliances et de ses contradictions sociales.

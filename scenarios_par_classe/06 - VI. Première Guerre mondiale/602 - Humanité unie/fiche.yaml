@@ -6,7 +6,7 @@ resume: Jaurès survit à 1914 et permet l'émergence d'un socialisme révolutio
 date_divergence: '1914-07-31'
 entites:
   personnages:
-    - "Jean Jaurès"
+  - Jean Jaurès
 precision_date: jour
 lieux_divergence:
 - nom: Café du Croissant, Paris, France
@@ -29,5 +29,7 @@ relations:
   scenarios_apparentes: []
 revision:
   categorie: developpement
-  problemes: ["L’arc de Jaurès s’interrompt avant d’atteindre l’après-guerre et la conclusion demeure inachevée."]
-  priorites: ["Définir l’état final de la Fédération socialiste révolutionnaire et ses effets internationaux sur le long terme."]
+  problemes:
+  - L’arc de Jaurès s’interrompt avant d’atteindre l’après-guerre et la conclusion demeure inachevée.
+  priorites:
+  - Définir l’état final de la Fédération socialiste révolutionnaire et ses effets internationaux sur le long terme.

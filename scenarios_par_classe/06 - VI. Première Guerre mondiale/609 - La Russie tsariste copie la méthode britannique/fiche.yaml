@@ -6,16 +6,12 @@ resume: Nicolas II développe méthodiquement les libertés locales, syndicales 
 date_divergence: '1905'
 entites:
   personnages:
-    - "Nicolas II"
+  - Nicolas II
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  Nicolas II considère que les libertés locales, syndicales et parlementaires sont
-  le seul moyen de préserver l’ordre impérial. Le paradoxe devient formidable :
-  l’autocratie organise méthodiquement sa propre réduction afin d’éviter sa
-  destruction.
+premisse_complete: 'Nicolas II considère que les libertés locales, syndicales et parlementaires sont le seul moyen de préserver l’ordre impérial. Le paradoxe devient formidable : l’autocratie organise méthodiquement sa propre réduction afin d’éviter sa destruction.'
 publication:
   format: premisse
   statut: a_developper

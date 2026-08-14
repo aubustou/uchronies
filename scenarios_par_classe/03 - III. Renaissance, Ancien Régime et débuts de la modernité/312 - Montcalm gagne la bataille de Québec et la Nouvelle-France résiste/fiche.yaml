@@ -6,9 +6,9 @@ resume: Montcalm gagne la bataille de Québec et la Nouvelle-France résiste.
 date_divergence: '1759'
 entites:
   personnages:
-    - "Louis-Joseph de Montcalm"
-    - "James Wolfe"
-    - "Louis XV"
+  - Louis-Joseph de Montcalm
+  - James Wolfe
+  - Louis XV
 precision_date: annee
 lieux_divergence:
 - nom: Québec, Canada
@@ -31,13 +31,10 @@ relations:
   variantes: []
   scenarios_apparentes: []
 editorial:
-  question_centrale: >-
-    Une victoire française à Québec peut-elle sauver la Nouvelle-France sans
-    reconduire les formes impériales qui l’avaient fragilisée ?
-  singularite: >-
-    Le scénario prolonge la victoire militaire par une fédération franco-iroquoise
-    dont la capitale et le centre de gravité glissent vers la Nouvelle-Orléans.
-  conflit_structurant: >-
-    L’égalité promise aux alliés autochtones conditionne la survie du pays, tandis
-    que l’expansion commerciale et foncière menace sans cesse de la défaire.
-  motifs: [victoire-empoisonnee, empire-des-flux, centre-contre-peripherie]
+  question_centrale: Une victoire française à Québec peut-elle sauver la Nouvelle-France sans reconduire les formes impériales qui l’avaient fragilisée ?
+  singularite: Le scénario prolonge la victoire militaire par une fédération franco-iroquoise dont la capitale et le centre de gravité glissent vers la Nouvelle-Orléans.
+  conflit_structurant: L’égalité promise aux alliés autochtones conditionne la survie du pays, tandis que l’expansion commerciale et foncière menace sans cesse de la défaire.
+  motifs:
+  - victoire-empoisonnee
+  - empire-des-flux
+  - centre-contre-peripherie

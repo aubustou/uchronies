@@ -6,7 +6,7 @@ resume: L’édit de Nantes n’est pas révoqué. Les huguenots obtiennent la p
 date_divergence: '1598'
 entites:
   personnages:
-    - "Henri IV"
+  - Henri IV
 precision_date: annee
 lieux_divergence:
 - nom: Château de Versailles, France
@@ -41,5 +41,7 @@ relations:
   scenarios_apparentes: []
 revision:
   categorie: developpement
-  problemes: ["Le texte s’achève sur des pistes de prolongement plutôt que sur un monde alternatif arrêté."]
-  priorites: ["Choisir une trajectoire parmi les pistes proposées et écrire ses conséquences jusqu’à un état final daté."]
+  problemes:
+  - Le texte s’achève sur des pistes de prolongement plutôt que sur un monde alternatif arrêté.
+  priorites:
+  - Choisir une trajectoire parmi les pistes proposées et écrire ses conséquences jusqu’à un état final daté.

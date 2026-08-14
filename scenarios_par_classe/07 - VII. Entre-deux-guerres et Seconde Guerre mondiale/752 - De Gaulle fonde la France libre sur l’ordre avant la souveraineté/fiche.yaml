@@ -6,17 +6,12 @@ resume: En 1940, de Gaulle bâtit une administration provisoire dont la légitim
 date_divergence: '1940'
 entites:
   personnages:
-    - "Charles de Gaulle"
+  - Charles de Gaulle
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  De Gaulle ne promet pas immédiatement le retour au régime antérieur : il
-  construit une administration provisoire presque technocratique dont toute la
-  légitimité vient de sa capacité à restaurer l’État. Après la Libération surgit
-  alors la question explosive : quand le régime d’exception doit-il réellement
-  rendre le pouvoir ?
+premisse_complete: 'De Gaulle ne promet pas immédiatement le retour au régime antérieur : il construit une administration provisoire presque technocratique dont toute la légitimité vient de sa capacité à restaurer l’État. Après la Libération surgit alors la question explosive : quand le régime d’exception doit-il réellement rendre le pouvoir ?'
 publication:
   format: premisse
   statut: a_developper

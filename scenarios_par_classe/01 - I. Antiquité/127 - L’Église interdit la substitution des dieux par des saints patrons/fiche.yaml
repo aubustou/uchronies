@@ -1,0 +1,21 @@
+schema_version: 2
+numero: '127'
+slug: l-eglise-interdit-la-substitution-des-dieux-par-des-saints-patrons
+titre: L’Église interdit la substitution des dieux par des saints patrons
+resume: L’Église impose une règle de non-substitution entre les anciennes divinités et les saints.
+date_divergence: 0380
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Un sanctuaire peut devenir chrétien, mais aucun saint ne peut reprendre exactement les fonctions de l’ancienne puissance locale.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+relations:
+  variantes: []
+  scenarios_apparentes: []

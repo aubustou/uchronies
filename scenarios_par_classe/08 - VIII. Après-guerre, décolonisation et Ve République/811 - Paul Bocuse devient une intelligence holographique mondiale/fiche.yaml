@@ -6,7 +6,7 @@ resume: Dans le Frenchpunk, des hologrammes de Paul Bocuse supervisent des franc
 date_divergence: '1978'
 entites:
   personnages:
-    - "Paul Bocuse"
+  - Paul Bocuse
 precision_date: annee
 source_idee:
   type: originale

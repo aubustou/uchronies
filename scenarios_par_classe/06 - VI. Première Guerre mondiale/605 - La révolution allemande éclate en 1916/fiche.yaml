@@ -6,9 +6,9 @@ resume: Les mutineries et les grèves renversent Guillaume II deux ans avant not
 date_divergence: '1916'
 entites:
   personnages:
-    - "Guillaume II"
-    - "Karl Liebknecht"
-    - "Rosa Luxemburg"
+  - Guillaume II
+  - Karl Liebknecht
+  - Rosa Luxemburg
 precision_date: annee
 source_idee:
   type: originale

@@ -6,9 +6,9 @@ resume: À Poitiers, la mort de Jean II puis l'élimination de ses fils ouvrent 
 date_divergence: '1356-09-19'
 entites:
   personnages:
-    - "Édouard de Woodstock"
-    - "Jean II le Bon"
-    - "Charles de Navarre"
+  - Édouard de Woodstock
+  - Jean II le Bon
+  - Charles de Navarre
 precision_date: jour
 source_idee:
   type: originale

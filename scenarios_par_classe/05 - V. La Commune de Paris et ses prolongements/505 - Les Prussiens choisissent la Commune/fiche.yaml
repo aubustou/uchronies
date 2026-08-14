@@ -6,7 +6,7 @@ resume: Bismarck considère qu’une France divisée est préférable à une Fra
 date_divergence: '1871'
 entites:
   personnages:
-    - "Otto von Bismarck"
+  - Otto von Bismarck
 precision_date: annee
 source_idee:
   type: originale

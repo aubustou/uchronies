@@ -6,8 +6,8 @@ resume: Après plusieurs massacres et attentats en métropole, Paris juge que le
 date_divergence: '1995'
 entites:
   personnages:
-    - "Jacques Chirac"
-    - "Liamine Zéroual"
+  - Jacques Chirac
+  - Liamine Zéroual
 precision_date: annee
 source_idee:
   type: originale

@@ -1,0 +1,21 @@
+schema_version: 2
+numero: '153'
+slug: les-images-sont-interdites-des-le-ive-siecle
+titre: Les images sont interdites dès le IVe siècle
+resume: Un canon interdit les images chrétiennes dès le IVe siècle.
+date_divergence: 0381
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: L’Église développe une culture du signe, du texte et de l’espace liturgique sans figuration sacrée.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+relations:
+  variantes: []
+  scenarios_apparentes: []

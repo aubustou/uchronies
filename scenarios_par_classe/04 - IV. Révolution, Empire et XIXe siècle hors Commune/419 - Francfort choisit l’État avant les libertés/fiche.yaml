@@ -6,16 +6,12 @@ resume: En 1848, les libéraux allemands acceptent une unification autoritaire s
 date_divergence: '1848'
 entites:
   personnages:
-    - "Frédéric-Guillaume IV"
+  - Frédéric-Guillaume IV
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  Francfort accepte une unification beaucoup plus autoritaire sous la Prusse en
-  échange d’une promesse : après l’unité, constitution et libertés. L’Empire
-  allemand naît vingt ans plus tôt autour d’un gigantesque pari sur l’idée que
-  l’ordre national produira ensuite la liberté politique.
+premisse_complete: 'Francfort accepte une unification beaucoup plus autoritaire sous la Prusse en échange d’une promesse : après l’unité, constitution et libertés. L’Empire allemand naît vingt ans plus tôt autour d’un gigantesque pari sur l’idée que l’ordre national produira ensuite la liberté politique.'
 publication:
   format: premisse
   statut: a_developper

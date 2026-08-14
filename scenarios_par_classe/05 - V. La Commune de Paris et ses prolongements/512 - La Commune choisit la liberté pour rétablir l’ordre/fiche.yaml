@@ -8,11 +8,7 @@ precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  Paris refuse de devenir un gouvernement révolutionnaire central et pousse au
-  contraire jusqu’au bout l’autonomie des quartiers, corporations et communes.
-  La Commune tente de démontrer qu’une fédération extrêmement décentralisée peut
-  produire plus d’ordre qu’un État central.
+premisse_complete: Paris refuse de devenir un gouvernement révolutionnaire central et pousse au contraire jusqu’au bout l’autonomie des quartiers, corporations et communes. La Commune tente de démontrer qu’une fédération extrêmement décentralisée peut produire plus d’ordre qu’un État central.
 publication:
   format: premisse
   statut: a_developper

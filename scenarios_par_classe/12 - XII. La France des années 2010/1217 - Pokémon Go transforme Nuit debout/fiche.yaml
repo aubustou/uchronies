@@ -1,0 +1,31 @@
+schema_version: 2
+numero: '1217'
+slug: pokemon-go-transforme-nuit-debout
+titre: Pokémon Go transforme Nuit debout
+resume: Au printemps 2016, les occupations de places s’essoufflent au moment où apparaissent les premiers jeux massifs en réalité augmentée.
+date_divergence: 2016-07
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Au printemps 2016, les occupations de places s’essoufflent au moment où apparaissent les premiers jeux massifs en réalité augmentée.
+
+
+  Des développeurs français créent une version militante du principe : les utilisateurs doivent occuper physiquement des lieux pour voter, débattre, débloquer des documents ou organiser des actions.
+
+
+  À l’été, Pokémon Go habitue des millions de personnes à parcourir la ville en suivant une carte invisible. La plateforme militante explose à son tour.
+
+
+  Les manifestations deviennent des jeux territoriaux permanents. Une place peut être « contrôlée » par un syndicat, une association écologiste ou un collectif étudiant. Les rassemblements se forment en quelques minutes, sans chefs identifiables.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XII
+  periode: La France des années 2010
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,31 @@
+schema_version: 2
+numero: '1205'
+slug: free-mobile-detruit-les-operateurs-historiques
+titre: Free Mobile détruit les opérateurs historiques
+resume: Lors du lancement de Free Mobile en 2012, Xavier Niel ne se contente pas de casser les prix. Il propose un abonnement presque gratuit financé par la publicité, l’exploitation des données et l’installation automatique de millions de petites antennes domestiques.
+date_divergence: 2012-01
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Lors du lancement de Free Mobile en 2012, Xavier Niel ne se contente pas de casser les prix. Il propose un abonnement presque gratuit financé par la publicité, l’exploitation des données et l’installation automatique de millions de petites antennes domestiques.
+
+
+  Orange, Bouygues Telecom et SFR s’effondrent. Free devient en quelques années le principal opérateur français, puis rachète une partie d’Orange lors de sa privatisation d’urgence.
+
+
+  La France obtient l’internet mobile le moins cher du monde, mais un seul entrepreneur contrôle les réseaux téléphoniques, une grande partie de la presse, les centres de données et les habitudes numériques de la population.
+
+
+  Xavier Niel n’est pas président : il est plus difficile à remplacer qu’un président.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XII
+  periode: La France des années 2010
+relations:
+  variantes: []
+  scenarios_apparentes: []

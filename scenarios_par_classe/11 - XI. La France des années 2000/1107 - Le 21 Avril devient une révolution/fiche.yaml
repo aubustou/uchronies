@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '1107'
+slug: le-21-avril-devient-une-revolution
+titre: Le 21 Avril devient une révolution
+resume: En 2002, l’arrivée de Jean-Marie Le Pen au second tour déclenche une mobilisation qui fait entrer la France dans une situation de double pouvoir.
+date_divergence: '2002-04-21'
+entites:
+  personnages:
+  - Jean-Marie Le Pen
+  - Jacques Chirac
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: 'En 2002, l’arrivée de Jean-Marie Le Pen au second tour déclenche des manifestations permanentes. Après la mort de plusieurs étudiants lors de l’évacuation de la Sorbonne, les grèves paralysent le pays et des comités antifascistes occupent des mairies. Chirac est réélu, mais la rue refuse de se disperser : la France entre dans une situation de double pouvoir entre l’État et une coalition insurrectionnelle de syndicats, d’associations et d’assemblées locales.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: La France des années 2000
+relations:
+  variantes: []
+  scenarios_apparentes: []

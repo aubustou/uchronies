@@ -6,16 +6,12 @@ resume: La Ve République est conçue dès 1958 comme un régime transitoire qui
 date_divergence: '1958'
 entites:
   personnages:
-    - "Charles de Gaulle"
+  - Charles de Gaulle
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  La Ve République est explicitement conçue comme un régime transitoire : exécutif
-  puissant pour résoudre l’Algérie, l’instabilité et la modernisation, puis
-  transfert progressif de compétences vers Parlement, régions et référendum. Le
-  gaullisme devient un programme d’autodestruction institutionnelle de l’État fort.
+premisse_complete: 'La Ve République est explicitement conçue comme un régime transitoire : exécutif puissant pour résoudre l’Algérie, l’instabilité et la modernisation, puis transfert progressif de compétences vers Parlement, régions et référendum. Le gaullisme devient un programme d’autodestruction institutionnelle de l’État fort.'
 publication:
   format: premisse
   statut: a_developper

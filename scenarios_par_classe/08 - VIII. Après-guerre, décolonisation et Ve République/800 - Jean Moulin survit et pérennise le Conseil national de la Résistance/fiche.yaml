@@ -6,8 +6,8 @@ resume: Après 1945, Moulin refuse une carrière partisane et transforme le CNR 
 date_divergence: '1943'
 entites:
   personnages:
-    - "Jean Moulin"
-    - "Charles de Gaulle"
+  - Jean Moulin
+  - Charles de Gaulle
 precision_date: annee
 source_idee:
   type: originale
@@ -24,13 +24,10 @@ relations:
   variantes: []
   scenarios_apparentes: []
 editorial:
-  question_centrale: >-
-    Une institution née pour contrôler l’application d’un programme de libération
-    peut-elle défendre la démocratie sans devenir son surveillant permanent ?
-  singularite: >-
-    Jean Moulin refuse la carrière partisane et fait du CNR une autorité durable,
-    à la fois gardienne du pacte social et concurrente des institutions élues.
-  conflit_structurant: >-
-    Le contrôle des promesses de la Libération protège les acquis sociaux, mais
-    tend à soustraire les choix collectifs au conflit démocratique ordinaire.
-  motifs: [idee-devenue-institution, ordre-et-liberte-liberte-et-ordre, victoire-empoisonnee]
+  question_centrale: Une institution née pour contrôler l’application d’un programme de libération peut-elle défendre la démocratie sans devenir son surveillant permanent ?
+  singularite: Jean Moulin refuse la carrière partisane et fait du CNR une autorité durable, à la fois gardienne du pacte social et concurrente des institutions élues.
+  conflit_structurant: Le contrôle des promesses de la Libération protège les acquis sociaux, mais tend à soustraire les choix collectifs au conflit démocratique ordinaire.
+  motifs:
+  - idee-devenue-institution
+  - ordre-et-liberte-liberte-et-ordre
+  - victoire-empoisonnee

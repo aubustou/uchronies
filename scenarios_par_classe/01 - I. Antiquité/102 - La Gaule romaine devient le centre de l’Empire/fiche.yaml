@@ -6,8 +6,8 @@ resume: L’Empire des Gaules de Postume survit au IIIe siècle et Trèves devie
 date_divergence: '212'
 entites:
   personnages:
-    - "Postumus"
-    - "Gallien"
+  - Postumus
+  - Gallien
 precision_date: annee
 source_idee:
   type: originale

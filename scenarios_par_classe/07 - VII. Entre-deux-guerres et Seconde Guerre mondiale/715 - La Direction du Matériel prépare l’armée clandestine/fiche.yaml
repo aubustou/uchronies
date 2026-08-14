@@ -2,49 +2,32 @@ schema_version: 2
 numero: '715'
 slug: la-direction-du-materiel-prepare-larmee-clandestine
 titre: La Direction du Matériel prépare l’armée clandestine
-resume: >-
-  Le 18 septembre 1939, une instruction de Vincennes institue un second registre
-  logistique qui survit à la débâcle. Héritée par la Direction du Matériel de Vichy,
-  cette mémoire des stocks permet d’armer partiellement les maquis en 1944, mais lie
-  la Libération aux cadres et aux compromissions de l’armée d’armistice.
+resume: Le 18 septembre 1939, une instruction de Vincennes institue un second registre logistique qui survit à la débâcle. Héritée par la Direction du Matériel de Vichy, cette mémoire des stocks permet d’armer partiellement les maquis en 1944, mais lie la Libération aux cadres et aux compromissions de l’armée d’armistice.
 date_divergence: '1939-09-18'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  Le 18 septembre 1939, à Vincennes, l’instruction 742-M impose à l’armée française
-  un second registre territorial des pièces, des ateliers et des spécialistes
-  mobilisables. La mesure, conçue pour survivre à la désorganisation d’un front,
-  permet après juin 1940 de disperser et de retrouver une part du matériel soustrait
-  aux commissions d’armistice. En 1942, la Direction du Matériel de Vichy donne une
-  échelle administrative à ce système, sans pouvoir en faire une armée opérationnelle.
+premisse_complete: 'Le 18 septembre 1939, à Vincennes, l’instruction 742-M impose à l’armée française un second registre territorial des pièces, des ateliers et des spécialistes mobilisables. La mesure, conçue pour survivre à la désorganisation d’un front, permet après juin 1940 de disperser et de retrouver une part du matériel soustrait aux commissions d’armistice. En 1942, la Direction du Matériel de Vichy donne une échelle administrative à ce système, sans pouvoir en faire une armée opérationnelle.
 
-  Lors de l’invasion de la zone libre, une formule de sauvegarde signée par Pétain
-  offre quelques heures aux réseaux pour déplacer les pièces rares et convoquer des
-  spécialistes. Les dépôts ne reconstituent jamais les DCr rêvées : ils alimentent
-  plutôt une armée clandestine sans caserne, partagée entre militaires issus de Vichy,
-  mouvements de résistance et civils. En 1944, ce capital logistique soutient les FFI
-  dans le Sud-Est et accélère la remise sur pied d’unités françaises ; il laisse après
-  la victoire une mémoire empoisonnée, où l’efficacité clandestine ne dissout pas les
-  responsabilités de l’État français.
+  Lors de l’invasion de la zone libre, une formule de sauvegarde signée par Pétain offre quelques heures aux réseaux pour déplacer les pièces rares et convoquer des spécialistes. Les dépôts ne reconstituent jamais les DCr rêvées : ils alimentent plutôt une armée clandestine sans caserne, partagée entre militaires issus de Vichy, mouvements de résistance et civils. En 1944, ce capital logistique soutient les FFI dans le Sud-Est et accélère la remise sur pied d’unités françaises ; il laisse après la victoire une mémoire empoisonnée, où l’efficacité clandestine ne dissout pas les responsabilités de l’État français.'
 lieux_divergence:
-  - nom: Vincennes, Val-de-Marne, France
-    commune: Vincennes
-    pays: France
-    latitude: 48.8478
-    longitude: 2.4392
+- nom: Vincennes, Val-de-Marne, France
+  commune: Vincennes
+  pays: France
+  latitude: 48.8478
+  longitude: 2.4392
 entites:
   personnages:
-    - Philippe Pétain
-    - Joseph Colson
-    - Maxime Weygand
-    - Aubert Frère
-    - Pierre Laval
-    - Jean Moulin
-    - Henri Zeller
-    - Charles de Gaulle
-    - Jean de Lattre de Tassigny
+  - Philippe Pétain
+  - Joseph Colson
+  - Maxime Weygand
+  - Aubert Frère
+  - Pierre Laval
+  - Jean Moulin
+  - Henri Zeller
+  - Charles de Gaulle
+  - Jean de Lattre de Tassigny
 publication:
   format: scenario
   statut: publie
@@ -55,25 +38,22 @@ classement:
   periode: Entre-deux-guerres et Seconde Guerre mondiale
   plausibilite: historique
   echelle: francaise
-  dominantes: [militaire, institutionnelle, politique, sociale]
-  tonalites: [ambigue, tragique]
+  dominantes:
+  - militaire
+  - institutionnelle
+  - politique
+  - sociale
+  tonalites:
+  - ambigue
+  - tragique
 editorial:
-  question_centrale: >-
-    Une administration née de la défaite peut-elle préparer la libération sans
-    hériter de la compromission du régime qui l’abrite ?
-  singularite: >-
-    Le point de divergence tient dans un registre logistique de 1939 : le scénario
-    traite le matériel comme une force politique incomplète, indispensable mais sans
-    hommes ni légitimité propre.
-  conflit_structurant: >-
-    Conserver clandestinement des moyens de guerre oblige à maintenir des cadres de
-    Vichy, alors que les mouvements appelés à s’en servir refusent de leur abandonner
-    la Libération.
-  motifs: [gardien-de-continuite, empire-des-flux]
+  question_centrale: Une administration née de la défaite peut-elle préparer la libération sans hériter de la compromission du régime qui l’abrite ?
+  singularite: 'Le point de divergence tient dans un registre logistique de 1939 : le scénario traite le matériel comme une force politique incomplète, indispensable mais sans hommes ni légitimité propre.'
+  conflit_structurant: Conserver clandestinement des moyens de guerre oblige à maintenir des cadres de Vichy, alors que les mouvements appelés à s’en servir refusent de leur abandonner la Libération.
+  motifs:
+  - gardien-de-continuite
+  - empire-des-flux
 relations:
   variantes: []
   scenarios_apparentes: []
-apport_original: >-
-  Une uchronie de la Libération pensée depuis les carnets d’inventaire, les ateliers,
-  les transports et les compétences, plutôt que depuis une victoire tactique ou un
-  homme providentiel.
+apport_original: Une uchronie de la Libération pensée depuis les carnets d’inventaire, les ateliers, les transports et les compétences, plutôt que depuis une victoire tactique ou un homme providentiel.

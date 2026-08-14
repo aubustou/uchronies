@@ -6,17 +6,12 @@ resume: Après Octobre, les bolcheviks renoncent au parti unique et misent sur l
 date_divergence: '1917'
 entites:
   personnages:
-    - "Vladimir Ilitch Lénine"
+  - Vladimir Ilitch Lénine
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  Pas de parti unique après Octobre : soviets concurrents, presse révolutionnaire
-  libre, élections internes et autonomie considérable des républiques. Le pari
-  bolchevik devient que la compétition politique détruira naturellement les
-  structures bourgeoises. Il peut réussir d’une manière extrêmement étrange — ou
-  produire quelque chose qui ne ressemble plus du tout à l’URSS.
+premisse_complete: 'Pas de parti unique après Octobre : soviets concurrents, presse révolutionnaire libre, élections internes et autonomie considérable des républiques. Le pari bolchevik devient que la compétition politique détruira naturellement les structures bourgeoises. Il peut réussir d’une manière extrêmement étrange — ou produire quelque chose qui ne ressemble plus du tout à l’URSS.'
 publication:
   format: premisse
   statut: a_developper

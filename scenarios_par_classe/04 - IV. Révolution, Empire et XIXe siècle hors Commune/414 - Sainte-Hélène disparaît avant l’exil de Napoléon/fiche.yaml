@@ -6,7 +6,7 @@ resume: En 1813, un phénomène sismique engloutit Sainte-Hélène et les territ
 date_divergence: '1813'
 entites:
   personnages:
-    - "Napoléon Bonaparte"
+  - Napoléon Bonaparte
 precision_date: annee
 lieux_divergence:
 - nom: Sainte-Hélène

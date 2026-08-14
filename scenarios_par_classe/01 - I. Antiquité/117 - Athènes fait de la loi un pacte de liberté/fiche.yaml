@@ -6,7 +6,7 @@ resume: Après la restauration démocratique, les sophistes font adopter une doc
 date_divergence: '-0403'
 entites:
   personnages:
-    - "Solon"
+  - Solon
 precision_date: annee
 lieux_divergence:
 - nom: Athènes, Attique

@@ -6,8 +6,8 @@ resume: 'Les saint-simoniens deviennent le personnel administratif de la monarch
 date_divergence: '1830'
 entites:
   personnages:
-    - "Henri de Saint-Simon"
-    - "Louis-Philippe Ier"
+  - Henri de Saint-Simon
+  - Louis-Philippe Ier
 precision_date: annee
 source_idee:
   type: originale

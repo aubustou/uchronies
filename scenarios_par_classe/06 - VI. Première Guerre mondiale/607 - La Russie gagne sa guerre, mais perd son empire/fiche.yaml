@@ -6,8 +6,8 @@ resume: L’offensive Broussilov abat l’Autriche-Hongrie, mais une Russie vict
 date_divergence: '1916'
 entites:
   personnages:
-    - "Alexeï Broussilov"
-    - "Nicolas II"
+  - Alexeï Broussilov
+  - Nicolas II
 precision_date: annee
 source_idee:
   type: originale

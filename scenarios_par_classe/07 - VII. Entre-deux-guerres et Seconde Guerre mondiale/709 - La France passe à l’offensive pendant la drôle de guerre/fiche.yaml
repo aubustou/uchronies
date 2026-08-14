@@ -6,7 +6,7 @@ resume: En septembre 1939, la France lance une offensive générale en Sarre. El
 date_divergence: 1939-09
 entites:
   personnages:
-    - "Adolf Hitler"
+  - Adolf Hitler
 precision_date: mois
 source_idee:
   type: originale
@@ -23,13 +23,10 @@ relations:
   variantes: []
   scenarios_apparentes: []
 editorial:
-  question_centrale: >-
-    Prendre l’initiative en 1939 peut-il empêcher le désastre sans donner à la
-    France un État de guerre incapable de retrouver ses limites ?
-  singularite: >-
-    La divergence ne fournit pas de miracle militaire : elle retire à Hitler le
-    monopole du calendrier et force les deux armées à réviser leurs plans.
-  conflit_structurant: >-
-    Une victoire précoce protège la République, mais accroît le poids politique
-    de l’armée et la tentation de gouverner durablement par l’exception.
-  motifs: [victoire-empoisonnee, imitation-de-l-adversaire, ordre-et-liberte-liberte-et-ordre]
+  question_centrale: Prendre l’initiative en 1939 peut-il empêcher le désastre sans donner à la France un État de guerre incapable de retrouver ses limites ?
+  singularite: 'La divergence ne fournit pas de miracle militaire : elle retire à Hitler le monopole du calendrier et force les deux armées à réviser leurs plans.'
+  conflit_structurant: Une victoire précoce protège la République, mais accroît le poids politique de l’armée et la tentation de gouverner durablement par l’exception.
+  motifs:
+  - victoire-empoisonnee
+  - imitation-de-l-adversaire
+  - ordre-et-liberte-liberte-et-ordre

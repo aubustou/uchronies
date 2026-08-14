@@ -1,0 +1,31 @@
+schema_version: 2
+numero: '1516'
+slug: le-francais-devient-physiquement-contagieux
+titre: Le français devient physiquement contagieux
+resume: 'Toute personne durablement exposée au français commence à penser spontanément dans cette langue. Les cours européennes ne le parlent donc plus seulement par prestige : elles deviennent incapables de revenir entièrement à leur idiome d’origine.'
+date_divergence: '1539'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'À partir du XVIIe siècle, toute personne exposée durablement au français commence à penser spontanément dans cette langue.
+
+
+  La diplomatie française devient un outil d’assimilation cognitive. Les cours européennes ne parlent pas français par prestige : elles sont littéralement incapables de revenir complètement à leur langue d’origine.
+
+
+  La Révolution exporte alors non seulement des idées, mais une structure mentale. Les coalitions européennes cherchent à protéger leurs populations par des quarantaines linguistiques.
+
+
+  ---'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '1401'
+slug: nostradamus-prevoit-la-fission-nucleaire
+titre: Nostradamus prévoit la fission nucléaire
+resume: Nostradamus aperçoit la fission mais rédige ses calculs sous forme de quatrains incompréhensibles. Joliot-Curie est le premier à les décoder, ce qui permet à la France de construire sa bombe en 1940.
+date_divergence: '1540'
+entites:
+  personnages:
+  - Nostradamus
+  - Frédéric Joliot-Curie
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: '**Nostradamus prévoit la fission nucléaire**, mais rédige ses calculs sous forme de quatrains incompréhensibles ; Joliot-Curie est le premier à les décoder.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIV
+  periode: Scénarios composites et croisements proposés
+relations:
+  variantes: []
+  scenarios_apparentes: []

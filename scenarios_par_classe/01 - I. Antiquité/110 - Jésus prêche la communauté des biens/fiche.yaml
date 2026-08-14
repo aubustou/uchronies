@@ -2,11 +2,7 @@ schema_version: 2
 numero: '110'
 slug: jesus-preche-la-communaute-des-biens
 titre: Jésus prêche la communauté des biens
-resume: >-
-  À Capharnaüm, vers 30, Jésus fait de l'annulation des dettes, du partage des
-  récoltes et du contrôle collectif des biens productifs le signe concret du Royaume.
-  Son Église organise ces pratiques, puis les transmet jusqu'à une France de 2026
-  où les communs protègent les pauvres tout en créant de nouvelles bureaucraties.
+resume: À Capharnaüm, vers 30, Jésus fait de l'annulation des dettes, du partage des récoltes et du contrôle collectif des biens productifs le signe concret du Royaume. Son Église organise ces pratiques, puis les transmet jusqu'à une France de 2026 où les communs protègent les pauvres tout en créant de nouvelles bureaucraties.
 date_divergence: '0030'
 precision_date: annee
 source_idee:
@@ -22,57 +18,72 @@ classement:
   periode: Antiquité
   plausibilite: speculative
   echelle: mondiale
-  dominantes: [religieuse, sociale, economique, institutionnelle]
-  tonalites: [ambigue, tragique]
-premisse_complete: |-
-  À Capharnaüm, vers 30, Jésus transforme une discussion avec des pêcheurs,
+  dominantes:
+  - religieuse
+  - sociale
+  - economique
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - tragique
+premisse_complete: 'À Capharnaüm, vers 30, Jésus transforme une discussion avec des pêcheurs,
+
   des journaliers et des débiteurs en « discours du pain et du champ ».
+
   Il condamne non la seule avarice, mais le mécanisme qui permet à un propriétaire
-  absent ou à un créancier de vivre du travail et de la dépossession d'autrui.
+
+  absent ou à un créancier de vivre du travail et de la dépossession d''autrui.
+
   Avec ses proches, il institue la table ouverte, des caisses de secours et la
-  séparation des clefs du grain, de l'argent et de l'hospitalité.
+
+  séparation des clefs du grain, de l''argent et de l''hospitalité.
+
 
   Après la crucifixion, Jacques, Pierre, Marie de Magdala et Paul transforment ces
-  règles en maisons communes, ateliers partagés, rachats d'esclaves et réseaux de
-  prêts sans intérêt. Rome puis l'Église impériale cherchent à encadrer cette force
+
+  règles en maisons communes, ateliers partagés, rachats d''esclaves et réseaux de
+
+  prêts sans intérêt. Rome puis l''Église impériale cherchent à encadrer cette force
+
   sociale ; chaque reconnaissance crée des fondations plus riches et des intendants
-  plus puissants. Les restituteurs, de l'Antiquité aux crises industrielles et
-  coloniales, rappellent alors que le Royaume ne désigne pas la charité d'un riche,
+
+  plus puissants. Les restituteurs, de l''Antiquité aux crises industrielles et
+
+  coloniales, rappellent alors que le Royaume ne désigne pas la charité d''un riche,
+
   mais le droit collectif des travailleurs sur ce qui les fait vivre.
 
+
   En 2026, cette longue mémoire a produit en France des communs civiques, des
-  mutualités et des droits de regard sur les infrastructures essentielles. Elle n'a
+
+  mutualités et des droits de regard sur les infrastructures essentielles. Elle n''a
+
   pourtant pas résolu sa contradiction fondatrice : la protection des biens communs
-  suppose des conseils et des administrations qui peuvent à leur tour retenir les clefs.
+
+  suppose des conseils et des administrations qui peuvent à leur tour retenir les clefs.'
 lieux_divergence:
-  - nom: Capharnaüm, Palestine
-    latitude: 32.88
-    longitude: 35.573
+- nom: Capharnaüm, Palestine
+  latitude: 32.88
+  longitude: 35.573
 entites:
   personnages:
-    - Jésus
-    - Pierre
-    - Marie de Magdala
-    - Jacques, frère de Jésus
-    - Paul de Tarse
-    - Judas Iscariote
+  - Jésus
+  - Pierre
+  - Marie de Magdala
+  - Jacques, frère de Jésus
+  - Paul de Tarse
+  - Judas Iscariote
 editorial:
-  question_centrale: Une religion née pour arracher le pain et la terre à l'accumulation peut-elle devenir une institution
-    puissante sans recréer la domination qu'elle dénonce ?
-  singularite: 'Le scénario ne se limite pas à un Jésus « social » : il lui donne une règle matérielle transmissible — table
-    ouverte, caisses, contrôle des dettes et clefs séparées — dont les détournements façonnent dix-neuf siècles d''histoire.'
-  conflit_structurant: Les communautés doivent administrer les réserves qui les libèrent ; l'Église, les États et les notables
-    cherchent sans cesse à transformer cette administration collective en propriété et en pouvoir de commandement.
+  question_centrale: Une religion née pour arracher le pain et la terre à l'accumulation peut-elle devenir une institution puissante sans recréer la domination qu'elle dénonce ?
+  singularite: 'Le scénario ne se limite pas à un Jésus « social » : il lui donne une règle matérielle transmissible — table ouverte, caisses, contrôle des dettes et clefs séparées — dont les détournements façonnent dix-neuf siècles d''histoire.'
+  conflit_structurant: Les communautés doivent administrer les réserves qui les libèrent ; l'Église, les États et les notables cherchent sans cesse à transformer cette administration collective en propriété et en pouvoir de commandement.
   motifs:
   - idee-devenue-institution
   - centre-contre-peripherie
   - reussite-devenue-catastrophe
   - evangiles-divergents
   - les-jesus
-apport_original: >-
-  Une généalogie institutionnelle de la communauté des biens, depuis les villages
-  galiléens jusqu'aux plateformes de travail, qui fait de la séparation des clefs
-  le test récurrent de toute émancipation collective.
+apport_original: Une généalogie institutionnelle de la communauté des biens, depuis les villages galiléens jusqu'aux plateformes de travail, qui fait de la séparation des clefs le test récurrent de toute émancipation collective.
 relations:
   variantes: []
   scenarios_apparentes: []

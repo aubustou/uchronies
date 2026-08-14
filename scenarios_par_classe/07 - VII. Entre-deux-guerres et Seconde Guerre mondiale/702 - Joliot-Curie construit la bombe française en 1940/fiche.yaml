@@ -6,8 +6,8 @@ resume: Une pile nucléaire complète est construite rue d’Ulm dès 1938. En j
 date_divergence: '1940'
 entites:
   personnages:
-    - "Frédéric Joliot-Curie"
-    - "Irène Joliot-Curie"
+  - Frédéric Joliot-Curie
+  - Irène Joliot-Curie
 precision_date: annee
 lieux_divergence:
 - nom: Rue d’Ulm, Paris, France

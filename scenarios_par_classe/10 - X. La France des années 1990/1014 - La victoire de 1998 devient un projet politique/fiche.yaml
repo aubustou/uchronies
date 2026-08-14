@@ -6,8 +6,8 @@ resume: Chirac transforme le « black-blanc-beur » en doctrine nationale. Un mi
 date_divergence: '1998'
 entites:
   personnages:
-    - "Zinédine Zidane"
-    - "Jacques Chirac"
+  - Zinédine Zidane
+  - Jacques Chirac
 precision_date: annee
 source_idee:
   type: originale

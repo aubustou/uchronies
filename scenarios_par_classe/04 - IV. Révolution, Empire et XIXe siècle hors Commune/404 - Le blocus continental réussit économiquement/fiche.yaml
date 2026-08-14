@@ -6,7 +6,7 @@ resume: Napoléon ne se contente pas d’interdire les produits britanniques. Il
 date_divergence: '1806'
 entites:
   personnages:
-    - "Napoléon Bonaparte"
+  - Napoléon Bonaparte
 precision_date: annee
 source_idee:
   type: originale

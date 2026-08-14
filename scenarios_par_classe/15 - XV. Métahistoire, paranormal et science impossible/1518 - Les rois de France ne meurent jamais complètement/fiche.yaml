@@ -1,0 +1,34 @@
+schema_version: 2
+numero: '1518'
+slug: les-rois-de-france-ne-meurent-jamais-completement
+titre: Les rois de France ne meurent jamais complètement
+resume: Le principe des deux corps du roi est littéralement vrai. À chaque succession, la conscience politique du monarque précédent rejoint celle de son héritier.
+date_divergence: '987'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le principe des deux corps du roi est littéralement vrai. À chaque succession, la conscience politique du monarque précédent rejoint celle de son héritier.
+
+
+  Louis XVI contient donc en partie Louis XV, Louis XIV, Henri IV, François Ier et tous leurs prédécesseurs.
+
+
+  Au fil des siècles, la monarchie française devient un esprit collectif de plus en plus puissant et instable.
+
+
+  Lors de la Révolution, l’exécution de Louis XVI libère d’un seul coup huit siècles de consciences royales dans Paris.
+
+
+  ---'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+relations:
+  variantes: []
+  scenarios_apparentes: []

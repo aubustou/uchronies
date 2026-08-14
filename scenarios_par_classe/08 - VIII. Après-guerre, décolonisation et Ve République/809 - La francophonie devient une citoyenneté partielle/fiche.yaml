@@ -6,7 +6,7 @@ resume: Après les indépendances, les citoyens des pays francophones peuvent é
 date_divergence: '1960'
 entites:
   personnages:
-    - "Léopold Sédar Senghor"
+  - Léopold Sédar Senghor
 precision_date: annee
 source_idee:
   type: originale

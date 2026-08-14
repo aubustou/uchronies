@@ -6,7 +6,7 @@ resume: Mitterrand lance une communauté associant France, Espagne, Italie, Grè
 date_divergence: '1983'
 entites:
   personnages:
-    - "François Mitterrand"
+  - François Mitterrand
 precision_date: annee
 source_idee:
   type: originale

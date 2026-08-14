@@ -6,8 +6,8 @@ resume: De Gaulle propose à l’Allemagne de l’Ouest, à l’Italie et au Ben
 date_divergence: '1958'
 entites:
   personnages:
-    - "Charles de Gaulle"
-    - "Konrad Adenauer"
+  - Charles de Gaulle
+  - Konrad Adenauer
 precision_date: annee
 source_idee:
   type: originale

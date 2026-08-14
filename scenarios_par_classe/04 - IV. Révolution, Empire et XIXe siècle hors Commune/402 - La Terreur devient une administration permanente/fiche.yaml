@@ -6,8 +6,8 @@ resume: 'Robespierre tombe, mais les institutions d’exception survivent : comi
 date_divergence: '1793'
 entites:
   personnages:
-    - "Maximilien Robespierre"
-    - "Louis Antoine de Saint-Just"
+  - Maximilien Robespierre
+  - Louis Antoine de Saint-Just
 precision_date: annee
 source_idee:
   type: originale

@@ -2,47 +2,54 @@ schema_version: 2
 numero: '313'
 slug: marquette-et-jolliet-rencontrent-des-colons-chinois
 titre: Marquette et Jolliet rencontrent des colons chinois
-resume: >-
-  Le 3 juillet 1673, Marquette et Jolliet rencontrent sur le Mississippi une
-  communauté sino-autochtone établie depuis plusieurs générations. Son pacte de
-  rive contraint la Nouvelle-France à négocier sa route intérieure avec les
-  nations du fleuve et, indirectement, avec la Chine des Qing.
+resume: Le 3 juillet 1673, Marquette et Jolliet rencontrent sur le Mississippi une communauté sino-autochtone établie depuis plusieurs générations. Son pacte de rive contraint la Nouvelle-France à négocier sa route intérieure avec les nations du fleuve et, indirectement, avec la Chine des Qing.
 date_divergence: '1673-07-03'
 entites:
   personnages:
-    - Jacques Marquette
-    - Louis Jolliet
-    - Zhang Meilan
-    - Meskwa
-    - Lin Qiaoyu
-    - Chen Mingde
-    - René-Robert Cavelier de La Salle
-    - Kangxi
+  - Jacques Marquette
+  - Louis Jolliet
+  - Zhang Meilan
+  - Meskwa
+  - Lin Qiaoyu
+  - Chen Mingde
+  - René-Robert Cavelier de La Salle
+  - Kangxi
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: |-
-  Le 3 juillet 1673, dans la Prairie des Trois Saules, Jacques Marquette et
+premisse_complete: 'Le 3 juillet 1673, dans la Prairie des Trois Saules, Jacques Marquette et
+
   Louis Jolliet rencontrent He Kou, une communauté sino-autochtone née de
+
   survivants venus de Manille et de leurs alliances avec les Quapaw, les Peoria
+
   et les Illinois. Ses digues, ses greniers et ses registres font du cours
+
   moyen du Mississippi un pays déjà organisé, et non une route française à
+
   prendre.
 
-  La convention conclue sur la rive interdit d'y bâtir sans consentement et
+
+  La convention conclue sur la rive interdit d''y bâtir sans consentement et
+
   transforme le fleuve en corridor négocié. La Salle, les compagnies de
+
   Louisiane et les autorités de Québec doivent composer avec ce pacte, tandis
-  que les jésuites font parvenir jusqu'à Pékin la trace écrite de ces familles.
+
+  que les jésuites font parvenir jusqu''à Pékin la trace écrite de ces familles.
+
   En 1750, He Kou demeure une société de rive autonome dans les faits, exposée
-  aux maladies, à l'esclavage de la basse Louisiane, aux rivalités impériales et
-  à la future convoitise des terres.
+
+  aux maladies, à l''esclavage de la basse Louisiane, aux rivalités impériales et
+
+  à la future convoitise des terres.'
 lieux_divergence:
-  - nom: Prairie des Trois Saules (site fictif près de Sainte-Geneviève)
-    commune: Sainte-Geneviève
-    pays: États-Unis
-    latitude: 37.973974
-    longitude: -90.040797
+- nom: Prairie des Trois Saules (site fictif près de Sainte-Geneviève)
+  commune: Sainte-Geneviève
+  pays: États-Unis
+  latitude: 37.973974
+  longitude: -90.040797
 publication:
   format: scenario
   statut: publie
@@ -54,29 +61,22 @@ classement:
   plausibilite: speculative
   echelle: mondiale
   dominantes:
-    - politique
-    - economique
-    - sociale
-    - culturelle
-    - institutionnelle
+  - politique
+  - economique
+  - sociale
+  - culturelle
+  - institutionnelle
   tonalites:
-    - ambigue
-    - tragique
+  - ambigue
+  - tragique
 relations:
   variantes: []
   scenarios_apparentes: []
 editorial:
-  question_centrale: >-
-    Peut-on protéger une communauté de frontière en faisant de chaque puissance
-    un partenaire de passage plutôt qu'un souverain ?
-  singularite: >-
-    La Chine n'apparaît pas comme une puissance qui conquiert l'Amérique, mais
-    comme une mémoire écrite, lointaine et inopérante, dont les descendants du
-    Mississippi font une ressource de négociation.
-  conflit_structurant: >-
-    Le pacte qui protège He Kou des forts français lui ouvre aussi les routes de
-    la traite, des épidémies, de l'esclavage et de la convoitise foncière.
+  question_centrale: Peut-on protéger une communauté de frontière en faisant de chaque puissance un partenaire de passage plutôt qu'un souverain ?
+  singularite: La Chine n'apparaît pas comme une puissance qui conquiert l'Amérique, mais comme une mémoire écrite, lointaine et inopérante, dont les descendants du Mississippi font une ressource de négociation.
+  conflit_structurant: Le pacte qui protège He Kou des forts français lui ouvre aussi les routes de la traite, des épidémies, de l'esclavage et de la convoitise foncière.
   motifs:
-    - empire-des-flux
-    - centre-contre-peripherie
-    - savoir-marginal
+  - empire-des-flux
+  - centre-contre-peripherie
+  - savoir-marginal

@@ -6,7 +6,7 @@ resume: À Lyon, en 1532, Rabelais transforme la dépossession d’un métayer e
 date_divergence: '1532'
 entites:
   personnages:
-    - "François Rabelais"
+  - François Rabelais
 precision_date: annee
 lieux_divergence:
 - nom: Hôtel-Dieu de Lyon, France

@@ -6,8 +6,8 @@ resume: 'En 987, Hugues Capet fait reconnaître une succession à préférence m
 date_divergence: '987'
 entites:
   personnages:
-    - "Hugues Capet"
-    - "Robert II"
+  - Hugues Capet
+  - Robert II
 precision_date: annee
 lieux_divergence:
 - nom: Senlis, France
@@ -29,5 +29,7 @@ relations:
   scenarios_apparentes: []
 revision:
   categorie: developpement
-  problemes: ["La règle successorale est bien posée, mais ses répercussions institutionnelles et sociales restent trop brèves."]
-  priorites: ["Développer la chaîne politique de 1316 à l’état final et les contradictions de la monarchie semi-salique."]
+  problemes:
+  - La règle successorale est bien posée, mais ses répercussions institutionnelles et sociales restent trop brèves.
+  priorites:
+  - Développer la chaîne politique de 1316 à l’état final et les contradictions de la monarchie semi-salique.

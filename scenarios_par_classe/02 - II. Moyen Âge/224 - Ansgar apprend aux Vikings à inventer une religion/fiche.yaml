@@ -3,20 +3,26 @@ numero: '224'
 slug: ansgar-apprend-aux-vikings-a-inventer-une-religion
 titre: Ansgar apprend aux Vikings à inventer une religion
 resume: Un godi marchand fait des anciens dieux une religion des Neuf Mers fondée sur une loi commune des mers.
-date_divergence: '0830'
+date_divergence: 0830
 entites:
   personnages:
-    - "Ansgar"
-    - "Ragnar Lodbrok"
+  - Ansgar
+  - Ragnar Lodbrok
 precision_date: annee
-source_idee: {type: originale, auteur: moi}
-premisse_complete: >-
-  Le navire devient une paroisse mobile : la religion organise le partage, la
-  paix des marchés et des ports. En sécurisant les mers, les Gardiens des havres
-  risquent de supprimer le monde viking qui l’a engendrée.
-publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
-classement: {classe: II, periode: Moyen Âge}
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le navire devient une paroisse mobile : la religion organise le partage, la paix des marchés et des ports. En sécurisant les mers, les Gardiens des havres risquent de supprimer le monde viking qui l’a engendrée.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
 editorial:
   motifs:
   - religions-de-la-route
-relations: {variantes: [], scenarios_apparentes: []}
+relations:
+  variantes: []
+  scenarios_apparentes: []

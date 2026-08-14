@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '1410'
+slug: la-france-hors-de-leuro-mais-au-centre-de-leurope
+titre: La France hors de l’euro mais au centre de l’Europe
+resume: Maastricht est approuvé, mais la crise monétaire de 1993 contraint Paris à conserver le franc. La France reste une grande puissance politique et militaire de l’Union tout en demeurant extérieure à sa monnaie principale.
+date_divergence: '1992'
+entites:
+  personnages:
+  - François Mitterrand
+  - Édouard Balladur
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: '**La France hors de l’euro** : Maastricht passe, mais la crise monétaire de 1993 contraint Paris à conserver le franc. La construction européenne continue, avec une France politiquement centrale mais monétairement extérieure.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIV
+  periode: Scénarios composites et croisements proposés
+relations:
+  variantes: []
+  scenarios_apparentes: []

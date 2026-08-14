@@ -1,0 +1,31 @@
+schema_version: 2
+numero: '1210'
+slug: carlos-ghosn-acheve-la-fusion-renault-nissan
+titre: Carlos Ghosn achève la fusion Renault-Nissan
+resume: En 2018, Carlos Ghosn apprend qu’une opération judiciaire se prépare contre lui au Japon. Il revient précipitamment à Paris et obtient le soutien de l’État français.
+date_divergence: '2018'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 2018, Carlos Ghosn apprend qu’une opération judiciaire se prépare contre lui au Japon. Il revient précipitamment à Paris et obtient le soutien de l’État français.
+
+
+  Au lieu d’être arrêté, il impose la fusion complète de Renault, Nissan et Mitsubishi. Le nouvel ensemble devient le premier constructeur automobile mondial et concentre ses investissements sur la voiture électrique autonome.
+
+
+  Ghosn se présente comme l’homme qui peut empêcher l’industrie européenne de tomber sous le contrôle américain ou chinois. Il obtient des gouvernements des pouvoirs considérables : aides publiques, accès aux données routières, infrastructures de recharge et dérogations sociales.
+
+
+  La France possède enfin un géant technologique mondial. Son siège est à Paris, ses usines sont dispersées, ses ingénieurs sont japonais et ses décisions appartiennent à un homme que trois États considèrent alternativement comme un sauveur, un fraudeur ou un souverain.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XII
+  periode: La France des années 2010
+relations:
+  variantes: []
+  scenarios_apparentes: []

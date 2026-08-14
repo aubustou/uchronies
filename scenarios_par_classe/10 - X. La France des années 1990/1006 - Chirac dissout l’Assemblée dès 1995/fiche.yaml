@@ -6,8 +6,8 @@ resume: Le président cherche une majorité entièrement fidèle, mais la divisi
 date_divergence: '1995'
 entites:
   personnages:
-    - "Jacques Chirac"
-    - "Édouard Balladur"
+  - Jacques Chirac
+  - Édouard Balladur
 precision_date: annee
 source_idee:
   type: originale

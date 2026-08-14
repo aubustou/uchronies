@@ -6,8 +6,8 @@ resume: La zone libre n’est jamais envahie en 1942. Vichy conserve l’Afrique
 date_divergence: 1940-06
 entites:
   personnages:
-    - "Adolf Hitler"
-    - "Philippe Pétain"
+  - Adolf Hitler
+  - Philippe Pétain
 precision_date: mois
 source_idee:
   type: originale
@@ -47,5 +47,7 @@ relations:
   scenarios_apparentes: []
 revision:
   categorie: developpement
-  problemes: ["La prémisse est forte mais trop comprimée et encore insuffisamment distincte des autres branches sur Vichy et Alger."]
-  priorites: ["Choisir le conflit politique propre au maintien de l’armistice et développer ses conséquences jusqu’à l’après-guerre."]
+  problemes:
+  - La prémisse est forte mais trop comprimée et encore insuffisamment distincte des autres branches sur Vichy et Alger.
+  priorites:
+  - Choisir le conflit politique propre au maintien de l’armistice et développer ses conséquences jusqu’à l’après-guerre.

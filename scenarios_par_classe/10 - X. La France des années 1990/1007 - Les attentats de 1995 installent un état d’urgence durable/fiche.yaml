@@ -6,8 +6,8 @@ resume: Une nouvelle vague d’attaques frappe transports, écoles et administra
 date_divergence: '1995'
 entites:
   personnages:
-    - "Jacques Chirac"
-    - "Alain Juppé"
+  - Jacques Chirac
+  - Alain Juppé
 precision_date: annee
 source_idee:
   type: originale

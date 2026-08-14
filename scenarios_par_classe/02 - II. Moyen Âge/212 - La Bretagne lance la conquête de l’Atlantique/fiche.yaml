@@ -6,8 +6,8 @@ resume: Une Bretagne victorieuse bâtit un empire maritime celtique et atteint l
 date_divergence: '1364'
 entites:
   personnages:
-    - "Charles de Blois"
-    - "Jean IV de Bretagne"
+  - Charles de Blois
+  - Jean IV de Bretagne
 precision_date: annee
 source_idee:
   type: originale

@@ -6,8 +6,8 @@ resume: En juillet 1944, les ultras de la Collaboration obtiennent le remplaceme
 date_divergence: 1940-06
 entites:
   personnages:
-    - "Pierre Laval"
-    - "Philippe Pétain"
+  - Pierre Laval
+  - Philippe Pétain
 precision_date: mois
 source_idee:
   type: originale
@@ -25,5 +25,7 @@ relations:
   scenarios_apparentes: []
 revision:
   categorie: developpement
-  problemes: ["Le décor administratif du régime collaborationniste l’emporte encore sur les trajectoires humaines et la sortie de guerre."]
-  priorites: ["Ancrer le régime dans des personnages et mener ses effets politiques, sociaux et mémoriels jusqu’à un état final."]
+  problemes:
+  - Le décor administratif du régime collaborationniste l’emporte encore sur les trajectoires humaines et la sortie de guerre.
+  priorites:
+  - Ancrer le régime dans des personnages et mener ses effets politiques, sociaux et mémoriels jusqu’à un état final.

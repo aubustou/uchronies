@@ -1,0 +1,22 @@
+schema_version: 2
+numero: '1110'
+slug: la-centrale-du-blayais-provoque-un-tchernobyl-francais
+titre: La centrale du Blayais provoque un Tchernobyl français
+resume: La tempête de 1999 transforme l’accident du Blayais en catastrophe nucléaire, avec des conséquences durables pour l’économie et l’énergie françaises.
+date_divergence: 1999-12
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: La tempête de décembre 1999 entraîne une catastrophe nucléaire bien plus grave que dans notre histoire. Bordeaux doit être évacuée, les vignobles du Médoc sont abandonnés et une zone interdite apparaît sur la façade atlantique. La France renonce brutalement au nucléaire, importe massivement du gaz russe et entre dans les années 2000 avec une économie ravagée par les pénuries d’électricité.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: La France des années 2000
+relations:
+  variantes: []
+  scenarios_apparentes: []

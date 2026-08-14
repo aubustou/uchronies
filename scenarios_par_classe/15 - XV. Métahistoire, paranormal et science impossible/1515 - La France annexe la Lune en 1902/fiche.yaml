@@ -1,0 +1,34 @@
+schema_version: 2
+numero: '1515'
+slug: la-france-annexe-la-lune-en-1902
+titre: La France annexe la Lune en 1902
+resume: Après le film de Méliès, une série de phénomènes astronomiques convainc l’opinion qu’un contact a réellement été établi avec les habitants de la Lune. La IIIe République revendique le satellite au nom de la première représentation cinématographique crédible de son exploration.
+date_divergence: '1902'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Après la sortie du film de Méliès, une étrange série de phénomènes astronomiques convainc l’opinion que la France a effectivement établi un contact avec les habitants de la Lune.
+
+
+  La IIIe République revendique le satellite au titre de la première représentation cinématographique crédible de son exploration.
+
+
+  Cela paraît ridicule jusqu’à ce que les Sélénites répondent officiellement à Méliès.
+
+
+  Le premier ambassadeur extraterrestre arrive à Paris, persuadé que le cinéma est la forme normale de la diplomatie terrestre.
+
+
+  ---'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+relations:
+  variantes: []
+  scenarios_apparentes: []

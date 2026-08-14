@@ -8,28 +8,29 @@ precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: |-
-  Le 20 octobre 1799, Yakov Mikhaïlovitch Berger arrive sans origine vérifiable à Strasbourg, sur la route de Kehl. Devenu Jacques Bergier, ce jeune rabbin à l’érudition et à l’imagination hors normes rejoint les délégués juifs convoqués par Napoléon et devient, après le Grand Sanhédrin, son lecteur de rapports extraordinaires.
+premisse_complete: 'Le 20 octobre 1799, Yakov Mikhaïlovitch Berger arrive sans origine vérifiable à Strasbourg, sur la route de Kehl. Devenu Jacques Bergier, ce jeune rabbin à l’érudition et à l’imagination hors normes rejoint les délégués juifs convoqués par Napoléon et devient, après le Grand Sanhédrin, son lecteur de rapports extraordinaires.
+
 
   Berger ne donne à l’Empire ni machines miracles ni victoires certaines : il impose une méthode qui sépare les faits, les indices, les hypothèses et les fictions de travail. Ses cartes de ravitaillement, ses enquêtes sanitaires et ses réseaux de savants limitent le désastre russe, favorisent une paix de compromis en 1813 et donnent à la France une avance institutionnelle dans l’industrie et l’observation.
 
-  Mais cette science de l’incertitude nourrit aussi la police, les fichiers et les faux complots. L’Empire survit jusqu’en 1830 sous Napoléon II, plus prudent et plus outillé, sans être délivré de la tentation de confondre prévoir avec surveiller.
+
+  Mais cette science de l’incertitude nourrit aussi la police, les fichiers et les faux complots. L’Empire survit jusqu’en 1830 sous Napoléon II, plus prudent et plus outillé, sans être délivré de la tentation de confondre prévoir avec surveiller.'
 lieux_divergence:
-  - nom: Strasbourg, France
-    commune: Strasbourg
-    pays: France
-    latitude: 48.58406
-    longitude: 7.75871
+- nom: Strasbourg, France
+  commune: Strasbourg
+  pays: France
+  latitude: 48.58406
+  longitude: 7.75871
 entites:
   personnages:
-    - "Jacques Bergier"
-    - "Napoléon Bonaparte"
-    - "David Sintzheim"
-    - "Pierre Daru"
-    - "Joseph Fouché"
-    - "Armand de Caulaincourt"
-    - "Marie-Louise d’Autriche"
-    - "Napoléon II"
+  - Jacques Bergier
+  - Napoléon Bonaparte
+  - David Sintzheim
+  - Pierre Daru
+  - Joseph Fouché
+  - Armand de Caulaincourt
+  - Marie-Louise d’Autriche
+  - Napoléon II
 publication:
   format: scenario
   statut: publie
@@ -41,21 +42,18 @@ classement:
   plausibilite: speculative
   echelle: europeenne
   dominantes:
-    - politique
-    - militaire
-    - scientifique
-    - institutionnelle
-    - economique
+  - politique
+  - militaire
+  - scientifique
+  - institutionnelle
+  - economique
   tonalites:
-    - ambigue
-    - tragique
+  - ambigue
+  - tragique
 editorial:
-  question_centrale: Une connaissance exceptionnelle peut-elle rendre un Empire prudent sans faire de l’incertitude un instrument
-    de surveillance ?
-  singularite: Une uchronie napoléonienne où un autodidacte prodigieux ne produit pas des machines miracles, mais une méthode
-    de renseignement, de logistique et d’industrie.
-  conflit_structurant: Berger veut classer l’inconnu pour empêcher les désastres ; Napoléon et ses successeurs veulent s’en
-    servir pour maîtriser les hommes.
+  question_centrale: Une connaissance exceptionnelle peut-elle rendre un Empire prudent sans faire de l’incertitude un instrument de surveillance ?
+  singularite: Une uchronie napoléonienne où un autodidacte prodigieux ne produit pas des machines miracles, mais une méthode de renseignement, de logistique et d’industrie.
+  conflit_structurant: Berger veut classer l’inconnu pour empêcher les désastres ; Napoléon et ses successeurs veulent s’en servir pour maîtriser les hommes.
   motifs:
   - savoir-marginal
   - gardien-de-continuite

@@ -1,0 +1,11 @@
+minimum_pre_commit_version: "3.3.0"
+
+repos:
+  - repo: local
+    hooks:
+      - id: verifier-fiches
+        name: Valide le corpus d'uchronies
+        entry: uchronies-verifier
+        language: python
+        pass_filenames: false
+        always_run: true

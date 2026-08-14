@@ -6,8 +6,8 @@ resume: 'Lors de l''arrestation de Jésus, Pierre refuse de le renier et est arr
 date_divergence: '0030'
 entites:
   personnages:
-    - "Jésus"
-    - "Pierre"
+  - Jésus
+  - Pierre
 precision_date: annee
 lieux_divergence:
 - nom: Jérusalem, Judée

@@ -1,0 +1,35 @@
+schema_version: 2
+numero: '1306'
+slug: la-france-devient-larsenal-de-leurope
+titre: La France devient l’arsenal de l’Europe
+resume: La guerre en Ukraine convainc Paris que la production militaire privée est trop lente. L’État contrôle directement une grande partie de l’industrie de défense.
+date_divergence: '2022'
+entites:
+  personnages:
+  - Emmanuel Macron
+  - Volodymyr Zelensky
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'La guerre en Ukraine convainc Paris que la production militaire privée est trop lente. L’État nationalise ou contrôle directement une grande partie des industries de défense.
+
+
+  Des usines automobiles sont converties à la fabrication de blindés, drones et munitions. Un service national industriel permet aux jeunes de travailler six mois dans les arsenaux, la cybersécurité ou les infrastructures critiques.
+
+
+  Cette économie de guerre n’est jamais démantelée. En 2030, la France exporte moins de produits civils, mais fournit une grande partie des armes européennes.
+
+
+  Le pays devient une sorte d’**État-condottiere industriel**, capable d’armer rapidement n’importe quel allié — moyennant concessions diplomatiques, minières ou énergétiques.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []

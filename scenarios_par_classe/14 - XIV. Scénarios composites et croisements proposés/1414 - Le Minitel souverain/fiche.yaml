@@ -1,0 +1,22 @@
+schema_version: 2
+numero: '1414'
+slug: le-minitel-souverain
+titre: Le Minitel souverain
+resume: La France entre dans le XXIe siècle avec son propre réseau numérique, ses plateformes publiques et une conception administrative de la liberté en ligne. L’identité, les paiements et la publication sont centralisés, assurant souveraineté et contrôle au prix d’un espace numérique fermé.
+date_divergence: '1991'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: '**Le Minitel souverain** : la France entre dans le XXIe siècle avec son propre réseau numérique, ses plateformes publiques et une conception très administrative de la liberté en ligne.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIV
+  periode: Scénarios composites et croisements proposés
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -6,8 +6,8 @@ resume: En avril 1961, le 1er REP, engagé dans le putsch d’Alger, s’empare 
 date_divergence: '1961-04-23'
 entites:
   personnages:
-    - "Charles de Gaulle"
-    - "Raoul Salan"
+  - Charles de Gaulle
+  - Raoul Salan
 precision_date: jour
 lieux_divergence:
 - nom: Alger, Algérie

@@ -6,8 +6,8 @@ resume: Le 7 mai 1794, la Convention soustrait Lavoisier à la guillotine pour o
 date_divergence: '1794-05-07'
 entites:
   personnages:
-    - "Antoine Lavoisier"
-    - "Maximilien Robespierre"
+  - Antoine Lavoisier
+  - Maximilien Robespierre
 precision_date: jour
 lieux_divergence:
 - nom: Manège des Tuileries, Paris, France
@@ -41,8 +41,7 @@ relations:
   scenarios_apparentes: []
 editorial:
   question_centrale: La mesure peut-elle gouverner sans finir par surveiller ?
-  singularite: 'L’État ne gagne pas une arme ni un territoire : il gagne des tableaux comparables, et découvre que c’est plus
-    puissant.'
+  singularite: 'L’État ne gagne pas une arme ni un territoire : il gagne des tableaux comparables, et découvre que c’est plus puissant.'
   conflit_structurant: Chaque gain d’efficacité administrative accroît la capacité de classer les habitants.
   motifs:
   - idee-devenue-institution

@@ -5,11 +5,20 @@ titre: Le Prophète des puits
 resume: Au Sahel, la Communauté de la Route ouverte fait des puits et des marchés les fondations d’une religion suprarégionale.
 date_divergence: '0700'
 precision_date: annee
-source_idee: {type: originale, auteur: moi}
+source_idee:
+  type: originale
+  auteur: moi
 premisse_complete: Un arbitre pastoral et marchand limite la juridiction des cultes locaux, organise l’asile des puits, la paix des marchés, l’entretien des routes et une assemblée annuelle.
-publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
-classement: {classe: II, periode: Moyen Âge}
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
 editorial:
   motifs:
   - religions-de-la-route
-relations: {variantes: [], scenarios_apparentes: []}
+relations:
+  variantes: []
+  scenarios_apparentes: []

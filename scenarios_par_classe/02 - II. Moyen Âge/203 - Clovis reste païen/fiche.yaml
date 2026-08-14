@@ -6,8 +6,8 @@ resume: Clovis refuse le christianisme nicéen et une religion syncrétique mêl
 date_divergence: '496'
 entites:
   personnages:
-    - "Clovis Ier"
-    - "Clotilde"
+  - Clovis Ier
+  - Clotilde
 precision_date: annee
 source_idee:
   type: originale

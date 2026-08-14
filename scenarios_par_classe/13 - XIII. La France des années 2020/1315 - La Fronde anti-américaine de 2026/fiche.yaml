@@ -1,0 +1,69 @@
+schema_version: 2
+numero: '1315'
+slug: la-fronde-anti-americaine-de-2026
+titre: La Fronde anti-américaine de 2026
+resume: L’administration Trump impose des sanctions secondaires à une grande entreprise française, menace de suspendre certains renseignements, composants aéronautiques et services numériques, et utilise la protection américaine comme instrument de chantage.
+date_divergence: '2026'
+entites:
+  personnages:
+  - Donald Trump
+  - Emmanuel Macron
+precision_date: annee
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le point de départ peut être très proche de la situation réelle de l’été 2026 : l’administration Trump poursuit sa politique tarifaire contre l’Union européenne, les relations diplomatiques franco-américaines se dégradent et Washington envisage même de retarder l’agrément du nouvel ambassadeur français. Parallèlement, les membres de l’OTAN ont accepté une trajectoire portant leur effort de défense global à 5 % du PIB d’ici 2035, tandis que les ambitions américaines concernant le Groenland ont nourri en Europe des réflexions explicites sur les moyens de résister à une éventuelle coercition américaine. ([reuters.com](https://www.reuters.com/world/europe/us-mulls-scuppering-frances-washington-ambassador-pick-over-human-rights-spat-2026-07-29/?utm_source=chatgpt.com))
+
+
+  Dans l’uchronie, Trump va un cran plus loin.
+
+
+  Washington impose des sanctions secondaires contre une grande entreprise française qui continue de commercer avec un État placé sous embargo américain. Simultanément, les États-Unis menacent de suspendre certains renseignements militaires, composants aéronautiques et services numériques si Paris refuse de s’aligner sur leur politique étrangère.
+
+
+  Le gouvernement français considère que ce n’est plus un conflit commercial, mais une tentative de **mise sous tutelle stratégique**.
+
+
+  ### Une coalition française improbable
+
+
+  Une sorte d’union nationale anti-américaine apparaît, mais chacun y entre pour des raisons différentes :
+
+
+  - les gaullistes veulent restaurer l’indépendance nationale ;
+
+  - la gauche radicale dénonce l’impérialisme économique et les multinationales américaines ;
+
+  - le Rassemblement national réclame la sortie du commandement intégré de l’OTAN ;
+
+  - les écologistes attaquent les hydrocarbures et les plateformes numériques américaines ;
+
+  - les industriels veulent protéger Airbus, Dassault, Ariane, EDF, Thales et les banques françaises ;
+
+  - l’armée redoute que ses systèmes dépendent de logiciels, satellites ou composants américains ;
+
+  - les agriculteurs voient dans les droits de douane américains la confirmation que le libre-échange occidental est terminé.
+
+
+  La fracture principale de la vie politique française cesse momentanément d’être gauche-droite. Elle oppose les **continentalistes**, favorables à l’autonomie européenne, aux **atlantistes**, qui considèrent qu’une rupture avec Washington livrerait l’Europe à Moscou et Pékin.'
+publication:
+  format: scenario
+  statut: a_revoir
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+revision:
+  categorie: format
+  problemes:
+  - Le texte garde la forme d’un échange d’atelier et propose plusieurs fins sans arrêter une branche historique.
+  priorites:
+  - Choisir un déclencheur, une trajectoire diplomatique et une issue unique avant de rédiger le scénario.

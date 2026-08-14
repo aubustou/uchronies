@@ -6,8 +6,8 @@ resume: Au lieu de rester bloqué en Égypte, Bonaparte rejoint Tipû Sâhib et 
 date_divergence: '1798'
 entites:
   personnages:
-    - "Napoléon Bonaparte"
-    - "Tipu Sultan"
+  - Napoléon Bonaparte
+  - Tipu Sultan
 precision_date: annee
 source_idee:
   type: originale

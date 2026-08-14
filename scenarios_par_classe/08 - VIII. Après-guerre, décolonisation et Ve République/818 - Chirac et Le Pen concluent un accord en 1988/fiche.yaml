@@ -6,8 +6,8 @@ resume: Entre les deux tours de la présidentielle de 1988, Jacques Chirac et Je
 date_divergence: 1988-04
 entites:
   personnages:
-    - "Jacques Chirac"
-    - "Jean-Marie Le Pen"
+  - Jacques Chirac
+  - Jean-Marie Le Pen
 precision_date: mois
 source_idee:
   type: originale

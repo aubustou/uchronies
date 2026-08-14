@@ -6,7 +6,7 @@ resume: En 1916, Verdun est évacuée afin de préserver l’armée française, 
 date_divergence: '1916-02-21'
 entites:
   personnages:
-    - "Philippe Pétain"
+  - Philippe Pétain
 precision_date: jour
 source_idee:
   type: originale

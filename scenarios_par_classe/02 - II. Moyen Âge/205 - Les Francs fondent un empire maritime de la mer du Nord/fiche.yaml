@@ -6,7 +6,7 @@ resume: 'Les Francs saliens se tournent vers la mer du Nord : les futurs Pays-Ba
 date_divergence: '464'
 entites:
   personnages:
-    - "Childéric Ier"
+  - Childéric Ier
 precision_date: annee
 lieux_divergence:
 - nom: Boulogne-sur-Mer (Gesoriacum, France)
@@ -34,13 +34,10 @@ relations:
   variantes: []
   scenarios_apparentes: []
 editorial:
-  question_centrale: >-
-    Une puissance franque née de la mer peut-elle durer sans transformer la Gaule
-    intérieure en périphérie de ses propres routes ?
-  singularite: >-
-    Le centre politique franc se fixe dans les estuaires de la mer du Nord plutôt
-    qu’autour de Paris, donnant aux futurs Pays-Bas le rôle de cœur impérial.
-  conflit_structurant: >-
-    La maîtrise des détroits enrichit le royaume, mais l’oblige à protéger des
-    réseaux de marchands et d’alliés plus difficiles à gouverner qu’un territoire.
-  motifs: [empire-des-flux, centre-contre-peripherie, naissances-alternatives-de-la-france]
+  question_centrale: Une puissance franque née de la mer peut-elle durer sans transformer la Gaule intérieure en périphérie de ses propres routes ?
+  singularite: Le centre politique franc se fixe dans les estuaires de la mer du Nord plutôt qu’autour de Paris, donnant aux futurs Pays-Bas le rôle de cœur impérial.
+  conflit_structurant: La maîtrise des détroits enrichit le royaume, mais l’oblige à protéger des réseaux de marchands et d’alliés plus difficiles à gouverner qu’un territoire.
+  motifs:
+  - empire-des-flux
+  - centre-contre-peripherie
+  - naissances-alternatives-de-la-france

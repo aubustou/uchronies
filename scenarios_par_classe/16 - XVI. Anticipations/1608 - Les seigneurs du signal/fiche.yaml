@@ -1,0 +1,28 @@
+schema_version: 2
+numero: '1608'
+slug: les-seigneurs-du-signal
+titre: Les seigneurs du signal
+resume: Les propriétaires des constellations satellitaires acquièrent une souveraineté de fait.
+date_divergence: '2032'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: Cyberpunk 2077
+  support: jeu_video
+  element: Mines navales autonomes autoréplicantes
+premisse_complete: Les constellations satellitaires deviennent les infrastructures principales de communication, de synchronisation, de navigation et de certification des routes. Leurs propriétaires acquièrent une souveraineté de fait.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+editorial:
+  motifs:
+  - empire-des-flux
+  - fin-de-la-mer-libre
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Étudier les conséquences de la disparition de la mer comme infrastructure fiable.

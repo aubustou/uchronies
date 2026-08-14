@@ -6,8 +6,8 @@ resume: La droite gagne les élections sans obtenir une majorité suffisamment s
 date_divergence: '1993'
 entites:
   personnages:
-    - "Pierre Bérégovoy"
-    - "François Mitterrand"
+  - Pierre Bérégovoy
+  - François Mitterrand
 precision_date: annee
 source_idee:
   type: originale

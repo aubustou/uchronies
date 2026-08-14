@@ -6,8 +6,8 @@ resume: Delors accepte de se présenter et bat Chirac. Il accélère l’euro, l
 date_divergence: '1995'
 entites:
   personnages:
-    - "Jacques Delors"
-    - "Jacques Chirac"
+  - Jacques Delors
+  - Jacques Chirac
 precision_date: annee
 source_idee:
   type: originale

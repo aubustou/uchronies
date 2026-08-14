@@ -41,17 +41,15 @@ def verifie_vocabulaire_motifs(fiches: list[tuple[Path, dict[str, object]]], mot
 
 
 def verifie_numeros_uniques(fiches: list[tuple[Path, dict[str, object]]]) -> None:
-    """Refuse deux fiches d'une même classe qui porteraient le même numéro."""
-    par_numero: dict[tuple[Path, str], Path] = {}
+    """Refuse deux fiches qui porteraient le même numéro dans le corpus."""
+    par_numero: dict[str, Path] = {}
     erreurs: list[str] = []
     for fiche, metadata in fiches:
         numero = str(metadata["numero"])
-        classe = fiche.parent.parent
-        cle = (classe, numero)
-        if cle in par_numero:
-            erreurs.append(f"Numéro dupliqué {numero!r} dans {classe} : {par_numero[cle]} et {fiche}.")
+        if numero in par_numero:
+            erreurs.append(f"Numéro dupliqué {numero!r} : {par_numero[numero]} et {fiche}.")
             continue
-        par_numero[cle] = fiche
+        par_numero[numero] = fiche
     if erreurs:
         raise ValueError("\n".join(erreurs))
 

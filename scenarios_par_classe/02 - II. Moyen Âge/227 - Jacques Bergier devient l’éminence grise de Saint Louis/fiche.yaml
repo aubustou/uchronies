@@ -5,23 +5,21 @@ titre: Jacques Bergier devient l’éminence grise de Saint Louis
 resume: Un érudit juif devient indispensable à Louis IX, qui entreprend de conserver les savoirs qu’il entend condamner.
 date_divergence: '1240'
 precision_date: annee
-source_idee: {type: originale, auteur: moi}
-premisse_complete: >-
-  Lors de la dispute du Talmud de 1240, Louis IX écoute Jacques Bergier, un
-  érudit juif formé par le Talmud, Maïmonide, les sciences arabes, l’astrologie
-  et les premières spéculations kabbalistiques. Son intelligence, sa mémoire et
-  sa physionomie singulière en font un conseiller indispensable, sans jamais le rendre
-  convertible. Le roi très
-  chrétien ne devient pas tolérant : pour mieux réfuter les livres suspects,
-  il veut les traduire, les classer et les conserver. Bientôt, textes arabes,
-  hérésies, traités magiques, pharmacopées et récits merveilleux rejoignent une
-  Chambre des Erreurs qui devient malgré elle le premier dépôt européen des
-  savoirs interdits. Pendant trente ans, la cour répète la même injonction et
-  le même refus : « Convertissez-vous. » « Non, Sire. »
-publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
-classement: {classe: II, periode: Moyen Âge}
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Lors de la dispute du Talmud de 1240, Louis IX écoute Jacques Bergier, un érudit juif formé par le Talmud, Maïmonide, les sciences arabes, l’astrologie et les premières spéculations kabbalistiques. Son intelligence, sa mémoire et sa physionomie singulière en font un conseiller indispensable, sans jamais le rendre convertible. Le roi très chrétien ne devient pas tolérant : pour mieux réfuter les livres suspects, il veut les traduire, les classer et les conserver. Bientôt, textes arabes, hérésies, traités magiques, pharmacopées et récits merveilleux rejoignent une Chambre des Erreurs qui devient malgré elle le premier dépôt européen des savoirs interdits. Pendant trente ans, la cour répète la même injonction et le même refus : « Convertissez-vous. » « Non, Sire. »'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
 entites:
   personnages:
-    - "Jacques Bergier"
-    - "Louis IX"
-relations: {variantes: [], scenarios_apparentes: []}
+  - Jacques Bergier
+  - Louis IX
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -6,8 +6,8 @@ resume: Une armée de secours gauloise mieux coordonnée brise les lignes romain
 date_divergence: '-0052'
 entites:
   personnages:
-    - "Vercingétorix"
-    - "Jules César"
+  - Vercingétorix
+  - Jules César
 precision_date: annee
 lieux_divergence:
 - nom: Alésia (Alise-Sainte-Reine, France)

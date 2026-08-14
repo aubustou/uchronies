@@ -6,17 +6,12 @@ resume: La Sainte-Alliance organise une diffusion contrôlée des libertés pour
 date_divergence: '1815'
 entites:
   personnages:
-    - "Klemens von Metternich"
+  - Klemens von Metternich
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  Au lieu de combattre toute constitution, Metternich organise leur diffusion
-  contrôlée : libertés municipales, assemblées provinciales et garanties
-  judiciaires, mais dans un cadre européen conçu pour empêcher toute révolution.
-  L’Europe devient libérale parce que la Sainte-Alliance veut empêcher le
-  libéralisme révolutionnaire.
+premisse_complete: 'Au lieu de combattre toute constitution, Metternich organise leur diffusion contrôlée : libertés municipales, assemblées provinciales et garanties judiciaires, mais dans un cadre européen conçu pour empêcher toute révolution. L’Europe devient libérale parce que la Sainte-Alliance veut empêcher le libéralisme révolutionnaire.'
 publication:
   format: premisse
   statut: a_developper

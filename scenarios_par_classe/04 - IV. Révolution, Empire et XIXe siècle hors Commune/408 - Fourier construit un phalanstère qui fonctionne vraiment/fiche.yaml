@@ -6,7 +6,7 @@ resume: La première communauté devient extraordinairement productive, stable e
 date_divergence: '1825'
 entites:
   personnages:
-    - "Charles Fourier"
+  - Charles Fourier
 precision_date: annee
 source_idee:
   type: originale
@@ -37,5 +37,7 @@ relations:
   scenarios_apparentes: []
 revision:
   categorie: format
-  problemes: ["Le texte conserve la forme d’un essai de conception, sans véritable chronologie ni personnages porteurs du conflit."]
-  priorites: ["Transformer la démonstration en scénario : point de divergence daté, acteurs, séquences et état final."]
+  problemes:
+  - Le texte conserve la forme d’un essai de conception, sans véritable chronologie ni personnages porteurs du conflit.
+  priorites:
+  - 'Transformer la démonstration en scénario : point de divergence daté, acteurs, séquences et état final.'

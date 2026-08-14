@@ -17,6 +17,16 @@ Par défaut, les commandes lisent `scenarios_par_classe` dans le dossier courant
 
 Pour contribuer au générateur, installez aussi les outils de qualité et de test avec `python -m pip install -e ".[dev]"`.
 
+Pour empêcher un commit local contenant une fiche invalide ou un numéro déjà
+employé dans une autre classe, activez le hook versionné une fois :
+
+```powershell
+pre-commit install
+```
+
+Le hook exécute `uchronies-verifier` sur l’ensemble du corpus. Lancez
+`pre-commit run --all-files` pour le vérifier manuellement.
+
 ## Ce que produit le générateur
 
 | Page | Chemin | Contenu |

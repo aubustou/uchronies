@@ -1,0 +1,25 @@
+schema_version: 2
+numero: '1328'
+slug: didier-raoult-decouvre-quelque-chose-de-beaucoup-plus-grave
+titre: Didier Raoult découvre quelque chose de beaucoup plus grave
+resume: L’hydroxychloroquine ne fonctionne pas. En revanche, les prélèvements conservés à l’IHU de Marseille révèlent qu’une souche bénigne du virus immunise contre les variants mortels.
+date_divergence: '2020'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'L’hydroxychloroquine ne fonctionne pas. En revanche, les prélèvements conservés à l’IHU de Marseille révèlent qu’une souche bénigne du virus immunise contre les variants mortels.
+
+
+  Des milliers de personnes convergent vers Marseille pour se faire volontairement contaminer. L’IHU devient à la fois laboratoire, lieu de pèlerinage et marché noir biologique. Le gouvernement doit empêcher les Français de rechercher la maladie qui pourrait les sauver.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -6,9 +6,9 @@ resume: En juin 1940, le gouvernement, la flotte, l’or de la Banque de France,
 date_divergence: 1940-06
 entites:
   personnages:
-    - "Paul Reynaud"
-    - "Charles de Gaulle"
-    - "Georges Mandel"
+  - Paul Reynaud
+  - Charles de Gaulle
+  - Georges Mandel
 precision_date: mois
 source_idee:
   type: originale

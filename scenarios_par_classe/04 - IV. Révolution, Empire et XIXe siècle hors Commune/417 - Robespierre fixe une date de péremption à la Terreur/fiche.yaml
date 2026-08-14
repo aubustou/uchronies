@@ -6,17 +6,12 @@ resume: Les pouvoirs d’exception révolutionnaires doivent s’éteindre quand
 date_divergence: '1793'
 entites:
   personnages:
-    - "Maximilien Robespierre"
+  - Maximilien Robespierre
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  La logique reste « ordre → liberté », mais elle devient juridiquement explicite :
-  pouvoirs d’exception, réquisitions et tribunaux révolutionnaires doivent
-  disparaître lorsque des indicateurs précis sont atteints. Toute la crise politique
-  porte désormais sur une question redoutable : qui décide que l’ordre est enfin
-  suffisant ?
+premisse_complete: 'La logique reste « ordre → liberté », mais elle devient juridiquement explicite : pouvoirs d’exception, réquisitions et tribunaux révolutionnaires doivent disparaître lorsque des indicateurs précis sont atteints. Toute la crise politique porte désormais sur une question redoutable : qui décide que l’ordre est enfin suffisant ?'
 publication:
   format: premisse
   statut: a_developper

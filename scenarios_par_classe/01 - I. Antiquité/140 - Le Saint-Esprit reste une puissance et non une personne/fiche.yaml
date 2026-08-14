@@ -1,0 +1,21 @@
+schema_version: 2
+numero: '140'
+slug: le-saint-esprit-reste-une-puissance-et-non-une-personne
+titre: Le Saint-Esprit reste une puissance et non une personne
+resume: Constantinople refuse de définir le Saint-Esprit comme une personne divine.
+date_divergence: 0381
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: La théologie chrétienne conserve une force divine agissante sans la faire entrer pleinement dans la Trinité.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+relations:
+  variantes: []
+  scenarios_apparentes: []

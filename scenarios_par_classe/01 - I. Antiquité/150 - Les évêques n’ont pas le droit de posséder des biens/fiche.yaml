@@ -1,0 +1,21 @@
+schema_version: 2
+numero: '150'
+slug: les-eveques-n-ont-pas-le-droit-de-posseder-des-biens
+titre: Les évêques n’ont pas le droit de posséder des biens
+resume: Un canon interdit aux évêques toute propriété personnelle.
+date_divergence: '0451'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: L’Église doit inventer une autre administration de ses richesses et de ses patrimoines collectifs.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+relations:
+  variantes: []
+  scenarios_apparentes: []

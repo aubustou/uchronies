@@ -6,7 +6,7 @@ resume: Pasteur identifie et industrialise la pénicilline avant 1900. La chirur
 date_divergence: '1861'
 entites:
   personnages:
-    - "Louis Pasteur"
+  - Louis Pasteur
 precision_date: annee
 lieux_divergence:
 - nom: Rue d’Ulm, Paris, France
@@ -29,5 +29,7 @@ relations:
   scenarios_apparentes: []
 revision:
   categorie: developpement
-  problemes: ["Le raccourci entre l’observation de Pasteur et la production industrielle d’antibiotiques manque de médiations techniques."]
-  priorites: ["Rendre plausible la chaîne scientifique, chimique et industrielle avant d’en dérouler les conséquences mondiales."]
+  problemes:
+  - Le raccourci entre l’observation de Pasteur et la production industrielle d’antibiotiques manque de médiations techniques.
+  priorites:
+  - Rendre plausible la chaîne scientifique, chimique et industrielle avant d’en dérouler les conséquences mondiales.

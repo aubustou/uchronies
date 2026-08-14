@@ -6,7 +6,7 @@ resume: Arrêté en 1940, Jean Moulin accepte de jouer un double jeu pour le ren
 date_divergence: '1943'
 entites:
   personnages:
-    - "Jean Moulin"
+  - Jean Moulin
 precision_date: annee
 source_idee:
   type: originale
@@ -24,5 +24,7 @@ relations:
   scenarios_apparentes: []
 revision:
   categorie: developpement
-  problemes: ["Le double jeu est posé efficacement, mais ses conséquences institutionnelles et mémorielles sont encore seulement esquissées."]
-  priorites: ["Développer l’après-guerre et montrer comment la révélation transforme durablement la République et la mémoire résistante."]
+  problemes:
+  - Le double jeu est posé efficacement, mais ses conséquences institutionnelles et mémorielles sont encore seulement esquissées.
+  priorites:
+  - Développer l’après-guerre et montrer comment la révélation transforme durablement la République et la mémoire résistante.

@@ -1,0 +1,28 @@
+schema_version: 2
+numero: '1106'
+slug: les-emeutes-de-2005-deviennent-une-insurrection-nationale
+titre: Les émeutes de 2005 deviennent une insurrection nationale
+resume: La mort de plusieurs manifestants lors d’une opération policière fait basculer les émeutes de 2005 dans une insurrection nationale et une crise politique majeure.
+date_divergence: '2005-10-27'
+entites:
+  personnages:
+  - Nicolas Sarkozy
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'La mort de plusieurs manifestants lors d’une opération policière provoque une extension brutale des violences. Des commissariats, des mairies et des infrastructures sont attaqués ; l’état d’urgence se transforme en mobilisation militaire intérieure.
+
+
+  Des groupes révolutionnaires, islamistes, identitaires et autonomistes tentent de récupérer le mouvement. La crise fait éclater les partis traditionnels et place la France au bord d’un conflit civil fragmenté.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: La France des années 2000
+relations:
+  variantes: []
+  scenarios_apparentes: []

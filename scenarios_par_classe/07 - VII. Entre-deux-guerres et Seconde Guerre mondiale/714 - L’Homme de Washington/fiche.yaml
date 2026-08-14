@@ -6,9 +6,9 @@ resume: Dès juillet 1940, Roosevelt reconnaît De Gaulle comme le représentant
 date_divergence: 1940-06
 entites:
   personnages:
-    - "Franklin D. Roosevelt"
-    - "Charles de Gaulle"
-    - "Jean Monnet"
+  - Franklin D. Roosevelt
+  - Charles de Gaulle
+  - Jean Monnet
 precision_date: mois
 source_idee:
   type: originale
@@ -25,13 +25,10 @@ relations:
   variantes: []
   scenarios_apparentes: []
 editorial:
-  question_centrale: >-
-    Une reconnaissance étrangère précoce renforce-t-elle une souveraineté
-    combattante, ou la rend-elle dépendante de son premier protecteur ?
-  singularite: >-
-    Roosevelt reconnaît de Gaulle avant que la France libre ne soit devenue une
-    évidence militaire, faisant de la légitimité diplomatique un moteur de guerre.
-  conflit_structurant: >-
-    La France gagne des moyens d’action et une voix alliée, mais doit ensuite
-    empêcher Washington de définir seul le prix politique de cette aide.
-  motifs: [centre-contre-peripherie, homme-providentiel, victoire-empoisonnee]
+  question_centrale: Une reconnaissance étrangère précoce renforce-t-elle une souveraineté combattante, ou la rend-elle dépendante de son premier protecteur ?
+  singularite: Roosevelt reconnaît de Gaulle avant que la France libre ne soit devenue une évidence militaire, faisant de la légitimité diplomatique un moteur de guerre.
+  conflit_structurant: La France gagne des moyens d’action et une voix alliée, mais doit ensuite empêcher Washington de définir seul le prix politique de cette aide.
+  motifs:
+  - centre-contre-peripherie
+  - homme-providentiel
+  - victoire-empoisonnee

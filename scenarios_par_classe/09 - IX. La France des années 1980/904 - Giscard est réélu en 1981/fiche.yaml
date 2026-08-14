@@ -6,8 +6,8 @@ resume: Valéry Giscard d’Estaing bat Mitterrand de justesse et poursuit libé
 date_divergence: '1981'
 entites:
   personnages:
-    - "Valéry Giscard d’Estaing"
-    - "François Mitterrand"
+  - Valéry Giscard d’Estaing
+  - François Mitterrand
 precision_date: annee
 source_idee:
   type: originale

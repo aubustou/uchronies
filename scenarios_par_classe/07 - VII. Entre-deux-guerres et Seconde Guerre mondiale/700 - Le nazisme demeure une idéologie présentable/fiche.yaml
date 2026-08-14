@@ -2,29 +2,20 @@ schema_version: 2
 numero: '700'
 slug: le-nazisme-demeure-une-ideologie-presentable
 titre: Le nazisme demeure une idéologie présentable
-resume: >-
-  Le 28 mai 1940, le cabinet britannique ouvre la voie à une paix de compromis
-  avec Hitler. La guerre européenne s'interrompt avant la radicalisation
-  exterminatrice de 1941-1942, laissant survivre et se recycler un national-socialisme
-  dont les crimes restent longtemps discutés plutôt que jugés.
+resume: Le 28 mai 1940, le cabinet britannique ouvre la voie à une paix de compromis avec Hitler. La guerre européenne s'interrompt avant la radicalisation exterminatrice de 1941-1942, laissant survivre et se recycler un national-socialisme dont les crimes restent longtemps discutés plutôt que jugés.
 date_divergence: '1940-05-28'
 entites:
   personnages:
-    - "Adolf Hitler"
+  - Adolf Hitler
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  Dans une Seconde Guerre mondiale écourtée avant la Solution finale, le nazisme
-  n’acquiert jamais son statut de mal absolu. Il devient une doctrine nationaliste
-  autoritaire parmi d’autres, recyclée dans l’Europe d’après-guerre. C’est probablement
-  une de tes hypothèses les plus inquiétantes parce qu’elle est moins spectaculaire
-  et plus plausible.
+premisse_complete: Dans une Seconde Guerre mondiale écourtée avant la Solution finale, le nazisme n’acquiert jamais son statut de mal absolu. Il devient une doctrine nationaliste autoritaire parmi d’autres, recyclée dans l’Europe d’après-guerre. C’est probablement une de tes hypothèses les plus inquiétantes parce qu’elle est moins spectaculaire et plus plausible.
 lieux_divergence:
-  - nom: "Londres, Royaume-Uni"
-    latitude: 51.5034
-    longitude: -0.1276
+- nom: Londres, Royaume-Uni
+  latitude: 51.5034
+  longitude: -0.1276
 publication:
   format: scenario
   statut: publie
@@ -36,19 +27,22 @@ classement:
   periode: Entre-deux-guerres et Seconde Guerre mondiale
   plausibilite: historique
   echelle: europeenne
-  dominantes: [politique, militaire, sociale, institutionnelle]
-  tonalites: [pessimiste, tragique]
+  dominantes:
+  - politique
+  - militaire
+  - sociale
+  - institutionnelle
+  tonalites:
+  - pessimiste
+  - tragique
 relations:
   variantes: []
   scenarios_apparentes: []
 editorial:
-  question_centrale: >-
-    Une Europe peut-elle reconnaître la nature d’un crime lorsque ni la victoire
-    ni la libération des camps n’en ont imposé publiquement la preuve ?
-  singularite: >-
-    La paix de compromis ne rend pas le nazisme moins criminel : elle rend ses
-    crimes plus faciles à dissimuler, à relativiser et à recycler.
-  conflit_structurant: >-
-    Pour stabiliser le continent, les gouvernements veulent clore la guerre ; les
-    survivants doivent rouvrir sans cesse les archives, les lieux et les procès.
-  motifs: [victoire-empoisonnee, savoir-marginal, centre-contre-peripherie]
+  question_centrale: Une Europe peut-elle reconnaître la nature d’un crime lorsque ni la victoire ni la libération des camps n’en ont imposé publiquement la preuve ?
+  singularite: 'La paix de compromis ne rend pas le nazisme moins criminel : elle rend ses crimes plus faciles à dissimuler, à relativiser et à recycler.'
+  conflit_structurant: Pour stabiliser le continent, les gouvernements veulent clore la guerre ; les survivants doivent rouvrir sans cesse les archives, les lieux et les procès.
+  motifs:
+  - victoire-empoisonnee
+  - savoir-marginal
+  - centre-contre-peripherie

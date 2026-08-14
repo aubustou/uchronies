@@ -6,8 +6,8 @@ resume: Richelieu comprend que le théâtre peut servir à mesurer les réaction
 date_divergence: '1624'
 entites:
   personnages:
-    - "Richelieu"
-    - "Louis XIII"
+  - Richelieu
+  - Louis XIII
 precision_date: annee
 source_idee:
   type: originale

@@ -6,9 +6,9 @@ resume: Solidement établi entre la Gaule et l’Hispanie, le royaume de Toulous
 date_divergence: '429'
 entites:
   personnages:
-    - "Alaric II"
-    - "Clovis Ier"
-    - "Tariq ibn Ziyad"
+  - Alaric II
+  - Clovis Ier
+  - Tariq ibn Ziyad
 precision_date: annee
 source_idee:
   type: originale

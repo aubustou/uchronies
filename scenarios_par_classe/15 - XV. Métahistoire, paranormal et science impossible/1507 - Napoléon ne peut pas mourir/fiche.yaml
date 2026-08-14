@@ -1,0 +1,34 @@
+schema_version: 2
+numero: '1507'
+slug: napoleon-ne-peut-pas-mourir
+titre: Napoléon ne peut pas mourir
+resume: À Sainte-Hélène, Napoléon découvre qu’il survit à toutes les maladies puis cesse de vieillir. Les Britanniques dissimulent son existence avant qu’il ne s’évade au milieu du XIXe siècle.
+date_divergence: '1812'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Il survit à toutes les maladies, puis cesse de vieillir. Les Britanniques cachent son existence pendant plusieurs décennies.
+
+
+  Il finit par s’évader au milieu du XIXe siècle et devient une sorte de conseiller invisible des bonapartistes, puis des républicains autoritaires.
+
+
+  Napoléon traverse 1848, le Second Empire, la Commune, les deux guerres mondiales. À chaque génération, il tente de recréer l’instrument politique parfait, mais constate que la France change plus vite que lui.
+
+
+  Le paradoxe : l’homme qui voulait fixer l’Histoire est condamné à la voir constamment lui échapper.
+
+
+  ---'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+relations:
+  variantes: []
+  scenarios_apparentes: []

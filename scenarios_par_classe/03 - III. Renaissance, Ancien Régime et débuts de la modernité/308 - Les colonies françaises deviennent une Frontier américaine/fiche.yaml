@@ -8,12 +8,7 @@ precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  En 1848, la République décide que ses colonies ne seront plus seulement des
-  possessions administrées depuis Paris, mais des territoires de peuplement,
-  d’expérimentation sociale et d’ascension individuelle. Cette « frontière
-  française » produit une France transcontinentale, très peu jacobine dans les
-  faits, mais probablement encore plus jacobine dans son discours.
+premisse_complete: En 1848, la République décide que ses colonies ne seront plus seulement des possessions administrées depuis Paris, mais des territoires de peuplement, d’expérimentation sociale et d’ascension individuelle. Cette « frontière française » produit une France transcontinentale, très peu jacobine dans les faits, mais probablement encore plus jacobine dans son discours.
 publication:
   format: premisse
   statut: a_developper

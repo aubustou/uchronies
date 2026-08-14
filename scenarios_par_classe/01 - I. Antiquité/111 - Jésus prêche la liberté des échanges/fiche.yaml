@@ -6,7 +6,7 @@ resume: 'Jésus formule, dans la Judée romaine, une doctrine de responsabilité
 date_divergence: '0030'
 entites:
   personnages:
-    - "Jésus"
+  - Jésus
 precision_date: annee
 lieux_divergence:
 - nom: Capharnaüm, Palestine

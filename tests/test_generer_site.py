@@ -860,9 +860,8 @@ class TestFiltrageFrise(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Numéro dupliqué '100'"):
             verifie_numeros_uniques([(fiche_alpha, {"numero": "100"}), (fiche_beta, {"numero": "100"})])
         fiche_autre_classe = Path("autre-classe/gamma/fiche.yaml")
-        self.assertIsNone(
+        with self.assertRaisesRegex(ValueError, "Numéro dupliqué '100'"):
             verifie_numeros_uniques([(fiche_alpha, {"numero": "100"}), (fiche_autre_classe, {"numero": "100"})])
-        )
 
     def test_le_readme_documente_tout_le_schema_des_fiches(self) -> None:
         """Le contrat et sa description en français ne peuvent pas diverger en silence."""

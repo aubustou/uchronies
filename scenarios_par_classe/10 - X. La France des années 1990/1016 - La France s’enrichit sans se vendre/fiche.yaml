@@ -31,13 +31,10 @@ relations:
   variantes: []
   scenarios_apparentes: []
 editorial:
-  question_centrale: >-
-    Une modernisation rapide peut-elle enrichir la France sans livrer ses réseaux,
-    ses territoires et son crédit à la concentration financière ?
-  singularite: >-
-    Le rattrapage français conditionne l’ouverture aux transferts de savoir-faire,
-    à la production locale et à une maîtrise publique du crédit.
-  conflit_structurant: >-
-    Les protections qui empêchent la prédation peuvent aussi ralentir l’innovation
-    et laisser les citoyens arbitrer entre prospérité partagée et ouverture du pays.
-  motifs: [idee-devenue-institution, centre-contre-peripherie, reussite-devenue-catastrophe]
+  question_centrale: Une modernisation rapide peut-elle enrichir la France sans livrer ses réseaux, ses territoires et son crédit à la concentration financière ?
+  singularite: Le rattrapage français conditionne l’ouverture aux transferts de savoir-faire, à la production locale et à une maîtrise publique du crédit.
+  conflit_structurant: Les protections qui empêchent la prédation peuvent aussi ralentir l’innovation et laisser les citoyens arbitrer entre prospérité partagée et ouverture du pays.
+  motifs:
+  - idee-devenue-institution
+  - centre-contre-peripherie
+  - reussite-devenue-catastrophe

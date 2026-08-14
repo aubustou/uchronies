@@ -1,0 +1,25 @@
+schema_version: 2
+numero: '1340'
+slug: la-rupture-des-sous-marins-australiens-produit-lalliance-indo-francaise
+titre: La rupture des sous-marins australiens produit l’alliance indo-française
+resume: Après l’affaire AUKUS, Paris ne se contente pas de rappeler ses ambassadeurs. La France transfère à l’Inde et à l’Indonésie des technologies navales qu’elle réservait jusque-là à ses propres forces.
+date_divergence: 2021-09
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Après l’affaire AUKUS, Paris ne se contente pas de rappeler ses ambassadeurs. La France transfère à l’Inde et à l’Indonésie des technologies navales qu’elle réservait jusque-là à ses propres forces.
+
+
+  Une coalition maritime se forme de l’océan Indien au Pacifique. La France se venge des États-Unis en créant un monde où beaucoup plus de pays disposent de sous-marins avancés.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []

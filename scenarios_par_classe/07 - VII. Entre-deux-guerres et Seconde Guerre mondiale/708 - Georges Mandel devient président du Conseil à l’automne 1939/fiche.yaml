@@ -6,10 +6,10 @@ resume: Après l’invasion de la Pologne, Daladier forme un gouvernement d’un
 date_divergence: 1939-11
 entites:
   personnages:
-    - "Georges Mandel"
-    - "Édouard Daladier"
-    - "Albert Lebrun"
-    - "Paul Reynaud"
+  - Georges Mandel
+  - Édouard Daladier
+  - Albert Lebrun
+  - Paul Reynaud
 precision_date: mois
 source_idee:
   type: originale
@@ -27,5 +27,7 @@ relations:
   scenarios_apparentes: []
 revision:
   categorie: developpement
-  problemes: ["Le récit conserve deux issues militaires incompatibles au lieu de fixer un monde alternatif."]
-  priorites: ["Choisir une issue, en établir les causalités militaires et politiques, puis écrire son état final."]
+  problemes:
+  - Le récit conserve deux issues militaires incompatibles au lieu de fixer un monde alternatif.
+  priorites:
+  - Choisir une issue, en établir les causalités militaires et politiques, puis écrire son état final.

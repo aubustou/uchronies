@@ -6,7 +6,7 @@ resume: Après une catastrophe détruisant Rome, les institutions impériales s�
 date_divergence: '69'
 entites:
   personnages:
-    - "Claude"
+  - Claude
 precision_date: annee
 lieux_divergence:
 - nom: Lyon (Lugdunum, France)

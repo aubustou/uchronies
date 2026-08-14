@@ -1,0 +1,44 @@
+schema_version: 2
+numero: '1311'
+slug: la-crise-caledonienne-transforme-la-france-en-federation
+titre: La crise calédonienne transforme la France en fédération
+resume: Paris comprend qu’aucun statut particulier ordinaire ne stabilisera l’archipel. La Nouvelle-Calédonie devient un État associé avec constitution, citoyenneté et veto minier.
+date_divergence: '2024'
+entites:
+  personnages:
+  - Emmanuel Macron
+  - Christian Tein
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Autre issue : Paris comprend qu’aucun statut spécifique ne pourra stabiliser durablement l’archipel.
+
+
+  La Nouvelle-Calédonie devient un **État associé de la République**, avec sa propre constitution, sa citoyenneté et un droit de veto sur l’exploitation minière. Ce modèle est ensuite réclamé par la Polynésie, la Corse, la Martinique et la Guyane.
+
+
+  Pour éviter la dislocation, la Constitution est réécrite. La France devient une fédération asymétrique :
+
+
+  - République française européenne ;
+
+  - États océaniens associés ;
+
+  - collectivités caribéennes ;
+
+  - territoires stratégiques inhabités ou faiblement peuplés.
+
+
+  La vieille République jacobine se transforme en Commonwealth français.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []

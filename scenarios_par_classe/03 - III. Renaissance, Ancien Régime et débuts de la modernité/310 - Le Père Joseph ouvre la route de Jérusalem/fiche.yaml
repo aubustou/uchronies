@@ -2,16 +2,12 @@ schema_version: 2
 numero: '310'
 slug: le-pere-joseph-ouvre-la-route-de-jerusalem
 titre: Le Père Joseph ouvre la route de Jérusalem
-resume: >-
-  Une garantie française aux princes catholiques rend possible une paix allemande
-  qui isole les Habsbourg sans livrer l’Empire aux protestants. La Sainte Ligue
-  du Levant prend Chypre, ouvre la route de Jérusalem et enferme la France dans
-  une frontière maritime qu’elle ne peut ni étendre ni abandonner.
+resume: Une garantie française aux princes catholiques rend possible une paix allemande qui isole les Habsbourg sans livrer l’Empire aux protestants. La Sainte Ligue du Levant prend Chypre, ouvre la route de Jérusalem et enferme la France dans une frontière maritime qu’elle ne peut ni étendre ni abandonner.
 date_divergence: '1635'
 entites:
   personnages:
-    - "Père Joseph"
-    - "Louis XIII"
+  - Père Joseph
+  - Louis XIII
 precision_date: annee
 lieux_divergence:
 - nom: Palais du Louvre, Paris, France
@@ -20,14 +16,7 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  En 1635, le Père Joseph obtient que la victoire française contre les Habsbourg
-  serve à refonder une alliance catholique plutôt qu’à seulement modifier
-  l’équilibre allemand. Après une paix qui protège aussi les princes catholiques,
-  une Sainte Ligue du Levant prend Chypre, isole Jérusalem et fonde un État
-  militaire maritime sous protection française. Le triomphe religieux déplace
-  durablement la monarchie vers la Méditerranée et l’engage dans une guerre
-  coûteuse qu’elle ne peut ni gagner entièrement ni abandonner.
+premisse_complete: En 1635, le Père Joseph obtient que la victoire française contre les Habsbourg serve à refonder une alliance catholique plutôt qu’à seulement modifier l’équilibre allemand. Après une paix qui protège aussi les princes catholiques, une Sainte Ligue du Levant prend Chypre, isole Jérusalem et fonde un État militaire maritime sous protection française. Le triomphe religieux déplace durablement la monarchie vers la Méditerranée et l’engage dans une guerre coûteuse qu’elle ne peut ni gagner entièrement ni abandonner.
 publication:
   format: scenario
   statut: publie
@@ -49,17 +38,9 @@ relations:
   variantes: []
   scenarios_apparentes: []
 editorial:
-  question_centrale: >-
-    Une croisade peut-elle devenir un instrument de raison d’État sans fabriquer
-    une frontière plus coûteuse que la victoire ?
-  singularite: >-
-    Une paix allemande protectrice des princes catholiques ouvre une coalition
-    maritime pluraliste, puis un État de passages qui tient Jérusalem sans la
-    posséder entièrement.
-  conflit_structurant: >-
-    Protéger les Lieux saints impose des garanties confessionnelles, des convois
-    et des taxes qui empêchent la France d’étendre sa victoire comme de s’en
-    retirer.
+  question_centrale: Une croisade peut-elle devenir un instrument de raison d’État sans fabriquer une frontière plus coûteuse que la victoire ?
+  singularite: Une paix allemande protectrice des princes catholiques ouvre une coalition maritime pluraliste, puis un État de passages qui tient Jérusalem sans la posséder entièrement.
+  conflit_structurant: Protéger les Lieux saints impose des garanties confessionnelles, des convois et des taxes qui empêchent la France d’étendre sa victoire comme de s’en retirer.
   motifs:
   - idee-devenue-institution
   - empire-des-flux

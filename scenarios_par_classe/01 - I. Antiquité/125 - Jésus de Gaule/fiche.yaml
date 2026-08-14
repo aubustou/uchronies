@@ -1,0 +1,27 @@
+schema_version: 2
+numero: '125'
+slug: jesus-de-gaule
+titre: Jésus de Gaule
+resume: Jésus grandit à Massalia dans une famille juive de diaspora avant de revenir en Judée.
+date_divergence: '-0004'
+entites:
+  personnages:
+  - Jésus
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Le christianisme possède dès sa première génération un foyer palestinien et un foyer méditerranéen occidental.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+editorial:
+  motifs:
+  - les-jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -31,13 +31,11 @@ relations:
   variantes: []
   scenarios_apparentes: []
 editorial:
-  question_centrale: >-
-    Une éthique arrivée par les routes lointaines peut-elle devenir le principe
-    d’ordre de la Méditerranée sans effacer les traditions qu’elle prétend harmoniser ?
-  singularite: >-
-    La Chine ne conquiert pas l’Occident : des textes circulant dans les royaumes
-    hellénistiques donnent aux cités méditerranéennes un vocabulaire politique inédit.
-  conflit_structurant: >-
-    L’harmonie des devoirs réciproques promet de limiter l’arbitraire tout en
-    donnant aux hiérarchies et aux administrations une nouvelle légitimité.
-  motifs: [idee-devenue-institution, savoir-marginal, centre-contre-peripherie, ordre-et-liberte-liberte-et-ordre]
+  question_centrale: Une éthique arrivée par les routes lointaines peut-elle devenir le principe d’ordre de la Méditerranée sans effacer les traditions qu’elle prétend harmoniser ?
+  singularite: 'La Chine ne conquiert pas l’Occident : des textes circulant dans les royaumes hellénistiques donnent aux cités méditerranéennes un vocabulaire politique inédit.'
+  conflit_structurant: L’harmonie des devoirs réciproques promet de limiter l’arbitraire tout en donnant aux hiérarchies et aux administrations une nouvelle légitimité.
+  motifs:
+  - idee-devenue-institution
+  - savoir-marginal
+  - centre-contre-peripherie
+  - ordre-et-liberte-liberte-et-ordre

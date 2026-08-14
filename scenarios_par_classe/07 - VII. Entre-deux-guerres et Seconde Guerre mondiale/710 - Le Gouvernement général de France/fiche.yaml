@@ -6,8 +6,8 @@ resume: En 1940, la France poursuit la guerre depuis Alger ; Hitler abolit la R�
 date_divergence: 1940-06
 entites:
   personnages:
-    - "Adolf Hitler"
-    - "Charles de Gaulle"
+  - Adolf Hitler
+  - Charles de Gaulle
 precision_date: mois
 source_idee:
   type: originale
@@ -24,16 +24,10 @@ relations:
   variantes: []
   scenarios_apparentes: []
 editorial:
-  question_centrale: >-
-    Que devient une nation lorsque l’occupant abolit son État et administre son
-    territoire comme une colonie de conquête, sans même lui concéder le simulacre
-    d’un gouvernement français ?
-  singularite: >-
-    L’exil républicain d’Alger ne remplace pas Vichy : en métropole, un Gauleiter
-    applique à la France un régime de Gouvernement général inspiré de la Pologne,
-    fait de terreur, de prédation et d’administration raciale.
-  conflit_structurant: >-
-    Alger, la Résistance et les Alliés doivent libérer un pays dont la société est
-    broyée par une occupation de colonisation, sans laisser sa survie politique
-    devenir le prétexte d’une violence symétrique ou d’une tutelle durable.
-  motifs: [centre-contre-peripherie, imitation-de-l-adversaire, victoire-empoisonnee]
+  question_centrale: Que devient une nation lorsque l’occupant abolit son État et administre son territoire comme une colonie de conquête, sans même lui concéder le simulacre d’un gouvernement français ?
+  singularite: 'L’exil républicain d’Alger ne remplace pas Vichy : en métropole, un Gauleiter applique à la France un régime de Gouvernement général inspiré de la Pologne, fait de terreur, de prédation et d’administration raciale.'
+  conflit_structurant: Alger, la Résistance et les Alliés doivent libérer un pays dont la société est broyée par une occupation de colonisation, sans laisser sa survie politique devenir le prétexte d’une violence symétrique ou d’une tutelle durable.
+  motifs:
+  - centre-contre-peripherie
+  - imitation-de-l-adversaire
+  - victoire-empoisonnee

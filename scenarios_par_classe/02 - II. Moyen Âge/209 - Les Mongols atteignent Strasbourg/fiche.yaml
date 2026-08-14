@@ -6,7 +6,7 @@ resume: Les Mongols poursuivent leur invasion en 1242 et établissent à Strasbo
 date_divergence: '1242'
 entites:
   personnages:
-    - "Batu"
+  - Batu
 precision_date: annee
 source_idee:
   type: originale

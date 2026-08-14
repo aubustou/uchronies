@@ -6,8 +6,8 @@ resume: Clovis est vaincu à Vouillé et le royaume wisigothique reste centré s
 date_divergence: '418'
 entites:
   personnages:
-    - "Alaric Ier"
-    - "Honorius"
+  - Alaric Ier
+  - Honorius
 precision_date: annee
 source_idee:
   type: originale

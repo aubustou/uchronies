@@ -1,0 +1,43 @@
+schema_version: 2
+numero: '1503'
+slug: rabelais-decouvre-que-le-rire-modifie-reellement-le-corps
+titre: Rabelais découvre que le rire modifie réellement le corps
+resume: En mars 1534, Rabelais constate à l’Hôtel-Dieu de Lyon que certaines formes de rire favorisent réellement la guérison ; la monarchie en fait une médecine et une arme politique, jusqu’à l’ère des algorithmes personnalisés.
+date_divergence: 1534-03
+precision_date: mois
+lieux_divergence:
+- nom: Hôtel-Dieu de Lyon, Lyon, France
+  latitude: 45.759486
+  longitude: 4.83668
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En mars 1534, à l’Hôtel-Dieu de Lyon, François Rabelais établit que certaines formes de rire modifient réellement le corps : elles peuvent soulager la douleur, favoriser une guérison ou affaiblir la peur de l’autorité. Convaincu par une démonstration, François Ier fonde le Collège des Joyeuses Sciences. La France développe alors une médecine du rire, mais aussi une biopolitique où satire, théâtre et, plus tard, algorithmes peuvent transformer physiologiquement les populations.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: canon
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: francaise
+  dominantes:
+  - scientifique
+  - culturelle
+  - sociale
+  tonalites:
+  - satirique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Que devient la satire lorsqu’elle agit physiquement sur les corps ?
+  singularite: Le rire cesse d’être une liberté pour devenir un instrument de santé publique, donc de gouvernement.
+  conflit_structurant: Une médecine de la joie ne peut être administrée sans devenir une police de l’humeur.
+  motifs:
+  - savoir-marginal
+  - idee-devenue-institution
+  - reussite-devenue-catastrophe
+  - la-reussite-comme-catastrophe

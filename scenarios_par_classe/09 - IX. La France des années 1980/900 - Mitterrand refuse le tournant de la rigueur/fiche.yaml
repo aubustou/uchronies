@@ -6,8 +6,8 @@ resume: En mars 1983, Mitterrand maintient la relance, le contrôle des changes,
 date_divergence: '1983'
 entites:
   personnages:
-    - "François Mitterrand"
-    - "Jacques Delors"
+  - François Mitterrand
+  - Jacques Delors
 precision_date: annee
 source_idee:
   type: originale

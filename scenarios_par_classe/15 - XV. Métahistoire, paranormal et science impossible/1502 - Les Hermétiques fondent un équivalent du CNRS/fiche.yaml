@@ -1,0 +1,34 @@
+schema_version: 2
+numero: '1502'
+slug: les-hermetiques-fondent-un-equivalent-du-cnrs
+titre: Les Hermétiques fondent un équivalent du CNRS
+resume: Les savants hermétiques de la Renaissance cessent d’être des individus isolés et fondent une institution permanente de recherche. Certains souverains les tolèrent puis les financent, non par amour de la connaissance, mais parce qu’ils veulent exploiter leur avance scientifique, leurs réseaux et leurs éventuels pouvoirs.
+date_divergence: '1515'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Une communauté de savants occultistes transforme l’hermétisme en institution de recherche permanente. Les princes ne les tolèrent pas par amour de la connaissance, mais parce qu’ils veulent exploiter leur avance scientifique, leurs réseaux et leurs éventuels pouvoirs.
+publication:
+  format: scenario
+  statut: a_revoir
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+editorial:
+  motifs:
+  - savoir-marginal
+  - gardien-de-continuite
+  - gardiens-de-continuite
+  - les-savoirs-que-personne-ne-lisait
+relations:
+  variantes: []
+  scenarios_apparentes: []
+revision:
+  categorie: format
+  problemes:
+  - La note d’intention sur le savoir comme infrastructure n’est pas encore structurée comme un scénario développé.
+  priorites:
+  - Donner un fondateur, un point de divergence, des oppositions et un état final à l’institution hermétique.

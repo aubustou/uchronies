@@ -39,13 +39,13 @@ relations:
   scenarios_apparentes: []
 revision:
   categorie: developpement
-  problemes: ["La très bonne prémisse d’infrastructure reste trop brève pour rendre ses usages, ses conflits et ses conséquences sensibles."]
-  priorites: ["Développer une chronologie incarnée du kiosque-Web jusqu’à un état final politique et social daté."]
+  problemes:
+  - La très bonne prémisse d’infrastructure reste trop brève pour rendre ses usages, ses conflits et ses conséquences sensibles.
+  priorites:
+  - Développer une chronologie incarnée du kiosque-Web jusqu’à un état final politique et social daté.
 editorial:
-  question_centrale: Une infrastructure publique peut-elle organiser le réseau sans organiser aussi la liberté de ses usagers
-    ?
-  singularite: 'Le Minitel ne disparaît pas devant le Web : il transforme le Web en service à la minute et donne à l’État
-    ses premiers réflexes de plate-forme.'
+  question_centrale: Une infrastructure publique peut-elle organiser le réseau sans organiser aussi la liberté de ses usagers ?
+  singularite: 'Le Minitel ne disparaît pas devant le Web : il transforme le Web en service à la minute et donne à l’État ses premiers réflexes de plate-forme.'
   conflit_structurant: Le dispositif qui protège les éditeurs français les enferme dans l’infrastructure qui les fait vivre.
   motifs:
   - empire-des-flux

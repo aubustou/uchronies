@@ -1,0 +1,26 @@
+schema_version: 2
+numero: '1120'
+slug: zidane-declenche-une-crise-de-regime
+titre: Zidane déclenche une crise de régime
+resume: La sanction de Zinédine Zidane en 2006 catalyse une mobilisation sociale qui bouleverse l’élection de 2007.
+date_divergence: '2006-07-09'
+entites:
+  personnages:
+  - Zinédine Zidane
+  - Jacques Chirac
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: Après la finale de 2006, la sanction contre Zinédine Zidane devient le catalyseur d’une colère sociale beaucoup plus large. Des manifestations contre le racisme, les médias et les élites sportives réunissent plusieurs millions de personnes. Zidane, malgré lui, devient le symbole d’un mouvement politique capable de menacer Sarkozy en 2007 et de transformer le football en nouvelle religion civique française.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: La France des années 2000
+relations:
+  variantes: []
+  scenarios_apparentes: []
