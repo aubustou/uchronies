@@ -54,6 +54,10 @@ rapprochement qu'aucune liste n'exprime ; il est alors réciproque et prioritair
 
 ## Ajouter un scénario développé
 
+La [méthode de fabrication des uchronies](METHODE.md) explicite la discipline
+éditoriale qui guide le passage d'une prémisse au scénario développé : socle
+historique, divergence, chaîne causale, résistances et état final.
+
 Dans le dossier du scénario concerné, créez un fichier nommé `scenario.md` et placez-y le texte généré. Relancez ensuite la commande ci-dessus : sa fiche affichera automatiquement le scénario complet et sera marquée « Scénario disponible ».
 
 Les noms `scenario-complet.md` et `developpement.md` sont également pris en charge.
