@@ -7,6 +7,9 @@ date_divergence: '464'
 entites:
   personnages:
   - Childéric Ier
+  - Aegidius
+  - Clovis Ier
+  - Syagrius
 precision_date: annee
 lieux_divergence:
 - nom: Boulogne-sur-Mer (Gesoriacum, France)

@@ -8,6 +8,9 @@ entites:
   personnages:
   - Jeanne d’Arc
   - Charles VII
+  - Yolande d’Aragon
+  - Henri VI
+  - Philippe le Bon
 precision_date: annee
 lieux_divergence:
 - nom: Domrémy-la-Pucelle, France

@@ -8,6 +8,7 @@ entites:
   personnages:
   - Antoine Lavoisier
   - Maximilien Robespierre
+  - Napoléon Bonaparte
 precision_date: jour
 lieux_divergence:
 - nom: Manège des Tuileries, Paris, France

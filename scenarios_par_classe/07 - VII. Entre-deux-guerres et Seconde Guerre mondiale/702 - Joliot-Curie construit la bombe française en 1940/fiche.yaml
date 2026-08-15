@@ -8,6 +8,13 @@ entites:
   personnages:
   - Frédéric Joliot-Curie
   - Irène Joliot-Curie
+  - Raoul Dautry
+  - Georges Mandel
+  - Paul Reynaud
+  - Philippe Pétain
+  - François Darlan
+  - Charles de Gaulle
+  - Winston Churchill
 precision_date: annee
 lieux_divergence:
 - nom: Rue d’Ulm, Paris, France

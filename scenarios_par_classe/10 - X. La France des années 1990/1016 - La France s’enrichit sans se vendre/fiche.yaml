@@ -4,6 +4,11 @@ slug: la-france-senrichit-sans-se-vendre
 titre: La France s’enrichit sans se vendre
 resume: Après le rattrapage de 2001, la France modernise son économie sans abandonner ses protections sociales, territoriales et industrielles à la concentration financière.
 date_divergence: '1993'
+entites:
+  personnages:
+  - Charles de Gaulle
+  - Georges Pompidou
+  - Philippe Séguin
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France

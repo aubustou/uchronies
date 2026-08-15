@@ -8,6 +8,8 @@ entites:
   personnages:
   - Emmanuel Macron
   - Olivier Véran
+  - Édouard Philippe
+  - Marine Le Pen
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France

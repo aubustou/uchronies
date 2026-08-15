@@ -8,6 +8,10 @@ entites:
   personnages:
   - Adolf Hitler
   - Charles de Gaulle
+  - Paul Reynaud
+  - Georges Mandel
+  - Philippe Pétain
+  - Pierre Laval
 precision_date: mois
 source_idee:
   type: originale

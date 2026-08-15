@@ -7,6 +7,10 @@ date_divergence: '1598'
 entites:
   personnages:
   - Henri IV
+  - Louis XIV
+  - Jean-Baptiste Colbert
+  - Jean-Baptiste Colbert de Seignelay
+  - Abraham Duquesne
 precision_date: annee
 lieux_divergence:
 - nom: Château de Versailles, France

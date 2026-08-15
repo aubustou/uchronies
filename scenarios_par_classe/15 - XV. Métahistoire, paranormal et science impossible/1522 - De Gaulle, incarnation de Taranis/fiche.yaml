@@ -4,6 +4,11 @@ slug: de-gaulle-incarnation-de-taranis
 titre: De Gaulle, incarnation de Taranis
 resume: 'En juin 1940, Charles de Gaulle devient l’incarnation de Taranis, le dieu gaulois du tonnerre : son appel à poursuivre la guerre prend une force littéralement surnaturelle.'
 date_divergence: '1940'
+entites:
+  personnages:
+  - Charles de Gaulle
+  - Winston Churchill
+  - Jean Moulin
 precision_date: annee
 lieux_divergence:
 - nom: Broadcasting House, Londres, Royaume-Uni

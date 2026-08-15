@@ -8,6 +8,7 @@ entites:
   personnages:
   - Père Joseph
   - Louis XIII
+  - Richelieu
 precision_date: annee
 lieux_divergence:
 - nom: Palais du Louvre, Paris, France

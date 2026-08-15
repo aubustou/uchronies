@@ -8,6 +8,9 @@ precision_date: annee
 source_idee:
   type: originale
   auteur: moi
+entites:
+  personnages:
+  - Jésus
 publication:
   format: scenario
   statut: publie

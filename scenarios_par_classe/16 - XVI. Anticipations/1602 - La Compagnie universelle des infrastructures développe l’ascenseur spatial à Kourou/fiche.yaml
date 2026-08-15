@@ -4,6 +4,12 @@ slug: la-compagnie-universelle-des-infrastructures-developpe-lascenseur-spatial-
 titre: La Compagnie universelle des infrastructures développe l’ascenseur spatial à Kourou
 resume: En 2031, le Carbone-9 rend plausible un ascenseur spatial piloté depuis Kourou, donnant à la France un contrôle stratégique de l’accès à l’orbite.
 date_divergence: '2031'
+entites:
+  personnages:
+  - Claire Dumas
+  - Lina Sato-Mercier
+  - Étienne Varga
+  - Maya Anato
 precision_date: annee
 lieux_divergence:
 - nom: Centre spatial guyanais, Kourou, Guyane française

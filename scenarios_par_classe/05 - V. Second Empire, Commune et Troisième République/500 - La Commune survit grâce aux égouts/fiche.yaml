@@ -4,6 +4,10 @@ slug: la-commune-survit-grace-aux-egouts
 titre: La Commune survit grâce aux égouts
 resume: Les communards transforment le réseau souterrain en infrastructure militaire, industrielle et administrative. Paris devient impossible à reprendre durablement.
 date_divergence: '1871'
+entites:
+  personnages:
+  - Adolphe Thiers
+  - Otto von Bismarck
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France

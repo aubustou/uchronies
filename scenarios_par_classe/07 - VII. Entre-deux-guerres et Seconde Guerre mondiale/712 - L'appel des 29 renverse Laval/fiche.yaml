@@ -8,6 +8,13 @@ entites:
   personnages:
   - Pierre Laval
   - Philippe Pétain
+  - Fernand de Brinon
+  - Marcel Déat
+  - Joseph Darnand
+  - Jean Luchaire
+  - Abel Bonnard
+  - Jean Bichelonne
+  - Jacques Doriot
 precision_date: mois
 source_idee:
   type: originale

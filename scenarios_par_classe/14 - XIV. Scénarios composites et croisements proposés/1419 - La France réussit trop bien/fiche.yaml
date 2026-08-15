@@ -4,6 +4,18 @@ slug: la-france-reussit-trop-bien
 titre: La France réussit trop bien
 resume: 'Fil rouge général de nombreux scénarios : la France découvre plus tôt une forme de puissance anormale — scientifique, clandestine, linguistique, institutionnelle, nucléaire ou numérique — puis doit vivre avec les conséquences monstrueuses de sa réussite.'
 date_divergence: '1938'
+entites:
+  personnages:
+  - Georges Mandel
+  - Jean Perrin
+  - René Carmille
+  - Jean Zay
+  - Jean Moulin
+  - Charles de Gaulle
+  - Hélène Bérard
+  - Samir Benyamina
+  - Jeanne Vialat
+  - Louise Delaunay
 precision_date: annee
 source_idee:
   type: originale

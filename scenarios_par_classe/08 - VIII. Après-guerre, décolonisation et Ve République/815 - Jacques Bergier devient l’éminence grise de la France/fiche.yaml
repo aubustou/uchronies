@@ -7,6 +7,8 @@ date_divergence: '1945'
 entites:
   personnages:
   - Jacques Bergier
+  - Gaston Berger
+  - Charles de Gaulle
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France

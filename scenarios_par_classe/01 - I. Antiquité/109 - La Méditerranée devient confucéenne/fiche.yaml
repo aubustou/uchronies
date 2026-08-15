@@ -4,6 +4,12 @@ slug: la-mediterranee-devient-confuceenne
 titre: La Méditerranée devient confucéenne
 resume: 'Les échanges ouverts par les conquêtes d’Alexandre font connaître les Entretiens de Confucius aux élites hellénistiques : l’éthique des devoirs et de l’harmonie sociale supplante la philosophie grecque.'
 date_divergence: '-0323'
+entites:
+  personnages:
+  - Antiochos Ier
+  - Diodote Ier
+  - Meng Ru
+  - Nikanor de Séleucie
 precision_date: annee
 lieux_divergence:
 - nom: Séleucie du Tigre, Irak

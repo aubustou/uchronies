@@ -4,6 +4,9 @@ slug: le-monde-appartient-a-dune
 titre: Le monde appartient à Dune
 resume: Le 15 octobre 1990, au MIPCOM de Cannes, Michel Seydoux autorise une diffusion mondiale coordonnée de la trilogie de Jodorowsky. Ce rendez-vous fixe Dune comme le vocabulaire populaire qui soupçonne le sauveur et les victoires libératrices, jusqu'à la contre-mythologie tolkienienne des années 2000.
 date_divergence: '1990-10-15'
+entites:
+  personnages:
+  - Frank Herbert
 precision_date: jour
 source_idee:
   type: originale

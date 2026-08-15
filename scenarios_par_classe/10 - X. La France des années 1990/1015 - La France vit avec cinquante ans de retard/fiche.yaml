@@ -4,6 +4,13 @@ slug: la-france-vit-avec-cinquante-ans-de-retard
 titre: La France vit avec cinquante ans de retard
 resume: En 2000, la France a conservé le niveau de vie, les techniques et les structures sociales des années 1950, tandis que le reste du monde a poursuivi son développement.
 date_divergence: '1992'
+entites:
+  personnages:
+  - Jean Monnet
+  - Charles de Gaulle
+  - Hélène Vautrin
+  - Luc Morel
+  - Nadia Benamar
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France
