@@ -94,6 +94,23 @@
     role: Un canon transforme les charges en caste.
   redirections:
   - christianismes-que-les-conciles-ont-empeches
+- id: deux-theories-de-l-homme-providentiel
+  titre: Deux théories de l’homme providentiel
+  question: L’homme produit-il les événements, ou les événements produisent-ils l’homme ?
+  resume: Deux hypothèses opposées examinent si une personne exceptionnelle impose le cours des événements, ou si une crise
+    la fabrique.
+  type: Diptyque
+  presentation: miroir
+  niveau_editorial: atelier
+  selection:
+  - scenario: un-nouveau-de-gaulle-apparait-en-2027
+    position: 1
+    role: L’individu impose sa trajectoire.
+  - scenario: la-crise-de-2027-cree-un-nouveau-de-gaulle
+    position: 2
+    role: La crise produit sa figure providentielle.
+  redirections:
+  - deux-theories-de-l-homme-providentiel
 - id: les-deux-pesquet
   titre: Un homme dans l’espace
   question: Que devient la présence française dans l’espace lorsque Thomas Pesquet y est retenu — par accident ou par choix ?
