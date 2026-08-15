@@ -2,11 +2,14 @@ schema_version: 2
 numero: '513'
 slug: pasteur-decouvre-la-penicilline
 titre: Pasteur découvre la pénicilline
-resume: Pasteur identifie et industrialise la pénicilline avant 1900. La chirurgie antiseptique et les antibiotiques bouleversent la mortalité militaire, la colonisation, la démographie et l’espérance de vie.
+resume: Une enquête commencée par Pasteur sur les germes de l’air fait de l’antagonisme microbien un programme collectif. Après quarante ans de cultures, de filtres, d’essais et d’usines, une pénicilline coûteuse atteint les hôpitaux avant 1900 et rend la Grande Guerre plus longue sans la rendre moins meurtrière.
 date_divergence: '1861'
 entites:
   personnages:
   - Louis Pasteur
+  - Émile Duclaux
+  - Jules Joubert
+  - Ernest Duchesne
 precision_date: annee
 lieux_divergence:
 - nom: Rue d’Ulm, Paris, France
@@ -18,18 +21,30 @@ source_idee:
 premisse_complete: 'Ce qui paraît presque raisonnable jusqu’au moment où l’on déroule les conséquences : chirurgie antiseptique et antibiotiques disponibles avant 1900, chute massive de la mortalité militaire, colonisation accélérée, démographie européenne bouleversée et Grande Guerre encore plus difficile à arrêter faute d’épuisement humain rapide.'
 publication:
   format: scenario
-  statut: a_revoir
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-08-15'
 classement:
   classe: V
   periode: Second Empire, Commune et Troisième République
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - militaire
+  - sociale
+  - economique
+  tonalites:
+  - ambigue
+  - tragique
+editorial:
+  question_centrale: Que devient une guerre industrielle quand la médecine en retire une part de son pouvoir d’épuisement ?
+  singularite: La pénicilline n’est pas un miracle de Pasteur, mais le résultat lent d’un programme où la culture, la chimie, l’industrie et l’État doivent apprendre à se comprendre.
+  conflit_structurant: Chaque dose sauvée renforce un empire, une armée ou un hôpital avant de devenir un droit pour ceux qu’ils soignent trop tard.
+  motifs:
+  - savoir-marginal
+  - reussite-devenue-catastrophe
 relations:
   variantes: []
   scenarios_apparentes: []
-revision:
-  categorie: developpement
-  problemes:
-  - Le raccourci entre l’observation de Pasteur et la production industrielle d’antibiotiques manque de médiations techniques.
-  priorites:
-  - Rendre plausible la chaîne scientifique, chimique et industrielle avant d’en dérouler les conséquences mondiales.
