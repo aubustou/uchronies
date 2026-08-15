@@ -10,6 +10,7 @@ from pathlib import Path
 from .site import (
     SOURCE_DIR,
     charge_motifs,
+    charge_personnages,
     dossier_couvertures_parcours,
     lit_fiche,
     trouve_scenarios,
@@ -162,6 +163,10 @@ def main() -> None:
     motifs: dict[str, object] | None = None
     try:
         motifs = charge_motifs(source)
+    except ValueError as erreur:
+        erreurs.append(str(erreur))
+    try:
+        charge_personnages(source)
     except ValueError as erreur:
         erreurs.append(str(erreur))
     try:

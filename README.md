@@ -199,6 +199,21 @@ entites:
     - "Jules César"
 ```
 
+Les personnes réelles connues peuvent pointer vers leur article Wikipédia. Le
+référentiel partagé [`personnages.yaml`](personnages.yaml) est la seule source
+de ces liens : son `nom` doit reprendre exactement le texte présent dans
+`entites.personnages`. Les personnages fictifs, collectifs ou ambigus n'y sont
+pas ajoutés et restent affichés sans lien.
+
+```yaml
+- nom: "Vercingétorix"
+  wikipedia: "https://fr.wikipedia.org/wiki/Vercingétorix"
+```
+
+Le vérificateur contrôle la structure, l'unicité des noms et l'usage d'une URL
+Wikipédia française. Le générateur ouvre ces liens dans un nouvel onglet, avec
+les protections de sécurité usuelles.
+
 Pour remettre automatiquement la numérotation des fiches existantes en ordre :
 
 ```powershell

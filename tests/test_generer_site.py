@@ -18,6 +18,7 @@ from uchronies.migrer import ecrit_fiche as ecrit_fiche_migree
 from uchronies.migrer import migre_fiche
 from uchronies.renumerer import renomme_classe
 from uchronies.site import (
+    charge_personnages,
     charge_schema,
     charge_uchronies,
     dates_ajout_git,
@@ -62,6 +63,14 @@ class TestFiltrageFrise(unittest.TestCase):
                     "",
                 )
             ),
+            encoding="utf-8",
+        )
+        (self.racine / "personnages.yaml").write_text(
+            """- nom: Vercingétorix
+  wikipedia: https://fr.wikipedia.org/wiki/Vercingétorix
+- nom: Jules César
+  wikipedia: https://fr.wikipedia.org/wiki/Jules_César
+""",
             encoding="utf-8",
         )
         jaquettes = self.racine / "assets" / "jaquettes-defaut"
@@ -740,9 +749,13 @@ class TestFiltrageFrise(unittest.TestCase):
         self.assertIn("openstreetmap.org/?mlat=47.537300", fiche)
 
     def test_les_personnages_sont_valides_et_affiches(self) -> None:
-        """Les personnages de la fiche sont repris dans la ligne de faits."""
+        """Le référentiel lie les personnages connus, sans modifier leur libellé."""
         uchronie = next(item for item in charge_uchronies(self.source) if item.identifiant == "100")
         self.assertEqual(uchronie.personnages, ["Vercingétorix", "Jules César"])
+        self.assertEqual(
+            charge_personnages(self.source)["Vercingétorix"],
+            "https://fr.wikipedia.org/wiki/Vercingétorix",
+        )
 
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
@@ -750,7 +763,23 @@ class TestFiltrageFrise(unittest.TestCase):
             fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
 
         self.assertIn(">Personnages</span>", fiche)
-        self.assertIn("Vercingétorix · Jules César", fiche)
+        self.assertIn('class="personnage-wikipedia" href="https://fr.wikipedia.org/wiki/Vercingétorix"', fiche)
+        self.assertIn('class="personnage-wikipedia" href="https://fr.wikipedia.org/wiki/Jules_César"', fiche)
+        self.assertIn('target="_blank" rel="noopener noreferrer">Vercingétorix</a>', fiche)
+
+    def test_le_referentiel_des_personnages_refuse_un_doublon(self) -> None:
+        """Un même libellé ne peut pas mener à deux articles concurrents."""
+        (self.racine / "personnages.yaml").write_text(
+            """- nom: Vercingétorix
+  wikipedia: https://fr.wikipedia.org/wiki/Vercingétorix
+- nom: Vercingétorix
+  wikipedia: https://fr.wikipedia.org/wiki/Gaule
+""",
+            encoding="utf-8",
+        )
+
+        with self.assertRaisesRegex(ValueError, "personnage dupliqué : Vercingétorix"):
+            charge_personnages(self.source)
 
     def test_le_catalogue_peut_etre_filtre_par_personnage(self) -> None:
         """Les personnages de fiche alimentent une saisie avec suggestions et le filtre client."""
@@ -939,7 +968,7 @@ class TestFiltrageFrise(unittest.TestCase):
 
     def test_les_schemas_embarques_restent_identiques_aux_contrats_du_corpus(self) -> None:
         """Une roue installée embarque les mêmes contrats que le dépôt."""
-        for nom in ("fiche.schema.json", "motifs.schema.json"):
+        for nom in ("fiche.schema.json", "motifs.schema.json", "personnages.schema.json"):
             contrat = (RACINE_DEPOT / "schemas" / nom).read_text(encoding="utf-8")
             embarque = resources.files("uchronies").joinpath("schemas", nom).read_text(encoding="utf-8")
             self.assertEqual(embarque, contrat)

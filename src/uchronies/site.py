@@ -490,6 +490,28 @@ def charge_motifs(source: Path) -> dict[str, Motif]:
     return resultat
 
 
+def charge_personnages(source: Path) -> dict[str, str]:
+    """Charge les liens Wikipédia des personnages déclarés pour le corpus."""
+    chemin = source.parent / "personnages.yaml"
+    if not chemin.is_file():
+        return {}
+    try:
+        contenu = yaml.safe_load(chemin.read_text(encoding="utf-8"))
+    except yaml.YAMLError as erreur:
+        raise ValueError(f"{chemin}: YAML invalide.") from erreur
+    validateur = jsonschema.Draft202012Validator(charge_schema(chemin, "personnages.schema.json"))
+    erreurs = list(validateur.iter_errors(contenu))
+    if erreurs:
+        raise ValueError(f"{chemin}:\n" + "\n".join(message_erreur_schema(erreur) for erreur in erreurs))
+    resultat: dict[str, str] = {}
+    for entree in contenu:
+        nom = str(entree["nom"])
+        if nom in resultat:
+            raise ValueError(f"{chemin}: personnage dupliqué : {nom}.")
+        resultat[nom] = str(entree["wikipedia"])
+    return resultat
+
+
 def verifie_motifs(uchronies: list[Uchronie], motifs: dict[str, Motif]) -> None:
     """Refuse les motifs inconnus et les sélections éditoriales incohérentes."""
     erreurs = [
@@ -1162,11 +1184,13 @@ class Rendu:
         motifs: dict[str, Motif],
         couvertures_parcours: dict[str, JaquettePubliee],
         prefixe: str = "",
+        personnages: dict[str, str] | None = None,
     ) -> None:
         self.jaquettes = jaquettes
         self.motifs = motifs
         self.couvertures_parcours = couvertures_parcours
         self.prefixe = prefixe
+        self.personnages = personnages or {}
 
     def libelle_motif(self, motif: str) -> str:
         return libelle_motif(motif, self.motifs)
@@ -1209,6 +1233,17 @@ class Rendu:
 
     def lien_parcours(self, motif: str) -> str:
         return f"{self.prefixe}parcours/{slugifie(motif)}.html"
+
+    def personnage_html(self, personnage: str) -> str:
+        """Rend un personnage, lié à Wikipédia lorsqu'il est référencé."""
+        nom = html.escape(personnage)
+        wikipedia = self.personnages.get(personnage)
+        if not wikipedia:
+            return nom
+        return (
+            f'<a class="personnage-wikipedia" href="{html.escape(wikipedia, quote=True)}" '
+            f'target="_blank" rel="noopener noreferrer">{nom}</a>'
+        )
 
     def badge_niveau(self, uchronie: Uchronie) -> str:
         return f'<span class="badge badge-{uchronie.niveau}">{LIBELLES_NIVEAU.get(uchronie.niveau, uchronie.niveau)}</span>'
@@ -1571,7 +1606,7 @@ def couche_editoriale_html(rendu: Rendu, uchronie: Uchronie) -> str:
     return f'<div class="editorial">{"".join(blocs)}</div>' if blocs else ""
 
 
-def faits_html(uchronie: Uchronie) -> str:
+def faits_html(rendu: Rendu, uchronie: Uchronie) -> str:
     """Rend la ligne de faits : date, lieu, personnages et classifications."""
     faits = [
         '<span class="fait"><span class="fait-cle">Divergence</span> '
@@ -1581,7 +1616,7 @@ def faits_html(uchronie: Uchronie) -> str:
     if lieux:
         faits.append(lieux)
     if uchronie.personnages:
-        personnages = " · ".join(html.escape(personnage) for personnage in uchronie.personnages)
+        personnages = " · ".join(rendu.personnage_html(personnage) for personnage in uchronie.personnages)
         faits.append(f'<span class="fait"><span class="fait-cle">Personnages</span> {personnages}</span>')
     if uchronie.echelle:
         faits.append(
@@ -1741,12 +1776,12 @@ def prompt_fiche(uchronie: Uchronie, premisse: str) -> str:
 Prémisse de départ
 {premisse}
 
-1. Lis `README.md`, `schemas/fiche.schema.json`, `motifs.yaml`, le `fiche.yaml` existant et le scénario du dossier. Mets la fiche au schéma YAML v2 ; n'ajoute aucun champ hors schéma.
+1. Lis `README.md`, `schemas/fiche.schema.json`, `motifs.yaml`, `personnages.yaml`, le `fiche.yaml` existant et le scénario du dossier. Mets la fiche au schéma YAML v2 ; n'ajoute aucun champ hors schéma.
 2. Renseigne tous les champs de premier niveau requis : `schema_version: 2`, `numero`, `slug`, `titre`, `resume`, `date_divergence`, `precision_date`, `source_idee`, `publication`, `classement` et `relations`. Reprends le numéro et le slug existants ; n'en invente pas. Les deux listes `relations.variantes` et `relations.scenarios_apparentes` sont toujours présentes, même vides.
 3. Respecte les vocabulaires fermés du schéma : `source_idee.type` et son `support`, `publication.format`, `publication.statut`, `publication.niveau_editorial`, puis `classement.plausibilite`, `classement.echelle`, `classement.dominantes` et `classement.tonalites`. Si aucune autre origine n'est connue, `source_idee` vaut `type: originale` avec `auteur: moi`.
 4. Le `resume` et la `premisse_complete` doivent décrire le scénario réellement écrit, et non l'intention de départ. Relis le texte avant de les rédiger. Le résumé reste bref et précis : la divergence, puis sa conséquence principale.
 5. Détermine le véritable point de divergence — celui du chapitre I — et non la date où se déroule l'essentiel du récit. Vérifie-la lorsqu'il s'agit d'un fait réel. Utilise la date ISO la plus précise qui soit certaine, `AAAA`, `AAAA-MM` ou `AAAA-MM-JJ`, avec une année négative comme `-0052` pour 52 av. J.-C., et accorde `precision_date` : `annee`, `mois` ou `jour`. N'invente jamais un jour ni un mois.
-6. Ajoute un ou plusieurs `lieux_divergence` : le lieu exact, ou le plus représentatif, de l'événement divergent. Chaque entrée porte `nom`, `latitude` et `longitude` en degrés décimaux vérifiés, la latitude entre -90 et 90 et la longitude entre -180 et 180 ; `commune` et `pays` restent facultatifs. N'utilise pas un lieu vague quand un lieu précis est identifiable. Renseigne dans `entites.personnages` les personnes décisives du récit.
+6. Ajoute un ou plusieurs `lieux_divergence` : le lieu exact, ou le plus représentatif, de l'événement divergent. Chaque entrée porte `nom`, `latitude` et `longitude` en degrés décimaux vérifiés, la latitude entre -90 et 90 et la longitude entre -180 et 180 ; `commune` et `pays` restent facultatifs. N'utilise pas un lieu vague quand un lieu précis est identifiable. Renseigne dans `entites.personnages` les personnes décisives du récit. Pour toute personne réelle connue, ajoute ou réemploie dans `personnages.yaml` une entrée portant exactement ce nom et son URL Wikipédia française ; n'y inscris pas les personnages fictifs ou ambigus.
 7. Renseigne `classement` d'après le texte : la plausibilité, l'échelle, les dominantes et les tonalités que le scénario porte effectivement, pas celles qu'on aurait aimé lui donner.
 8. Ne promeus pas la fiche sans décision éditoriale explicite. En `bibliotheque` ou en `canon`, le bloc `editorial` est obligatoire : `question_centrale`, `singularite`, et des `motifs` pris parmi les identifiants déclarés dans `motifs.yaml` — n'en invente aucun, un motif inconnu fait échouer la vérification et la génération. `conflit_structurant` est vivement recommandé. Si la fiche est `a_revoir`, renseigne son bloc `revision` avec sa `categorie`, `format` ou `developpement`, et ses `problemes`.
 9. Relie la fiche au corpus. `relations.variantes` est directionnel : une variante pointe vers son scénario canonique. `relations.scenarios_apparentes` est réciproque : le lien se déclare dans les deux fiches. Les proximités éditoriales ordinaires se déclarent dans `editorial.motifs`, avec un identifiant présent dans `motifs.yaml`.
@@ -1778,7 +1813,7 @@ Prémisse de départ
 - `publication.niveau_editorial` : `{uchronie.niveau}`
 {diagnostic}
 Méthode de reprise
-1. Lis d'abord `README.md`, `schemas/fiche.schema.json`, `motifs.yaml`, le `fiche.yaml`, tous les textes du scénario — `scenario.md`, les noms historiques pris en charge et les variantes `scenario-<n>.md` — ainsi que `sources.md` s'il existe. Lis aussi quelques scénarios publiés comparables de la même période ou de la même échelle : ils servent de niveau d'exigence, pas de texte à imiter ou à recopier.
+1. Lis d'abord `README.md`, `schemas/fiche.schema.json`, `motifs.yaml`, `personnages.yaml`, le `fiche.yaml`, tous les textes du scénario — `scenario.md`, les noms historiques pris en charge et les variantes `scenario-<n>.md` — ainsi que `sources.md` s'il existe. Lis aussi quelques scénarios publiés comparables de la même période ou de la même échelle : ils servent de niveau d'exigence, pas de texte à imiter ou à recopier.
 2. Établis un diagnostic de travail avant de réécrire : promesse de la prémisse, point de divergence réel et daté, maillons causaux manquants, passages génériques, anachronismes, effets sans coût, personnages ou institutions sans rôle, fins qui n'arrêtent pas réellement le monde décrit. Traite en priorité le diagnostic déjà présent dans la fiche, sans t'y limiter.
 3. Vérifie les faits qui conditionnent la branche alternative. Ne forge ni citation, ni chiffre, ni loi, ni source. Lorsqu'une donnée reste incertaine, reformule prudemment ou signale l'incertitude dans `sources.md` plutôt que d'inventer une précision.
 4. Réécris `scenario.md` en profondeur là où c'est nécessaire. Le résultat doit être un véritable scénario de 600 à 900 lignes, pas une succession de conséquences affirmées. Il commence exactement par `# {uchronie.titre}`, puis comprend un préambule en `##`, `# I. Le point de divergence — …` avec le socle réel et la divergence précise, des chapitres chronologiques de `# II.` à environ `# XII.`, `# État final — <date précise>`, puis `# Conclusion — Ce que la France a gagné, perdu et déformé`.
@@ -1861,7 +1896,7 @@ def page_fiche(
 <p class="meta">Scénario {html.escape(uchronie.identifiant)} · {html.escape(uchronie.classe)} {rendu.badge_niveau(uchronie)}</p>
 <h1>{html.escape(uchronie.titre)}</h1>
 <p class="resume">{html.escape(uchronie.resume)}</p>
-{faits_html(uchronie)}
+{faits_html(rendu, uchronie)}
 {couche_editoriale_html(rendu, uchronie)}
 </div>
 {figure}
@@ -2030,6 +2065,7 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
     uchronies = charge_uchronies(source)
     classes = charge_classes(source)
     vocabulaire_motifs = charge_motifs(source)
+    personnages = charge_personnages(source)
     verifie_motifs(uchronies, vocabulaire_motifs)
     verifie_couvertures_parcours(vocabulaire_motifs, couvertures_parcours_source_dir)
     if not classes:
@@ -2056,7 +2092,7 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
     pages_parcours = sortie / "parcours"
     nettoie_pages(pages_parcours, {slugifie(motif) for motif in motifs})
 
-    rendu_fiche = Rendu(jaquettes, vocabulaire_motifs, couvertures_parcours, "../")
+    rendu_fiche = Rendu(jaquettes, vocabulaire_motifs, couvertures_parcours, "../", personnages)
     for uchronie in uchronies:
         (pages / f"{uchronie.slug}.html").write_text(
             page_html(
@@ -2108,7 +2144,7 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
             encoding="utf-8",
         )
 
-    rendu_accueil = Rendu(jaquettes, vocabulaire_motifs, couvertures_parcours)
+    rendu_accueil = Rendu(jaquettes, vocabulaire_motifs, couvertures_parcours, personnages=personnages)
     (sortie / "index.html").write_text(
         page_html(
             "Atlas des uchronies",

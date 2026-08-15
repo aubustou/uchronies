@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uchronies-francaises.example/schemas/personnages.schema.json",
+  "title": "Personnages référencés",
+  "description": "Noms de personnages historiques auxquels les fiches peuvent associer un lien Wikipédia français.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["nom", "wikipedia"],
+    "properties": {
+      "nom": {"type": "string", "pattern": ".*\\S.*"},
+      "wikipedia": {"type": "string", "pattern": "^https://fr\\.wikipedia\\.org/wiki/[^\\s]+$"}
+    }
+  }
+}

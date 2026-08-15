@@ -1,0 +1,543 @@
+# Référentiel des personnes réelles : le nom doit correspondre exactement à
+# entites.personnages dans une fiche. Les personnages absents restent en texte
+# simple, notamment lorsqu'ils sont fictifs ou que leur identification est ambiguë.
+- nom: Adolf Hitler
+  wikipedia: https://fr.wikipedia.org/wiki/Adolf_Hitler
+- nom: Adolphe Thiers
+  wikipedia: https://fr.wikipedia.org/wiki/Adolphe_Thiers
+- nom: Aetius
+  wikipedia: https://fr.wikipedia.org/wiki/Aetius
+- nom: Agobard de Lyon
+  wikipedia: https://fr.wikipedia.org/wiki/Agobard_de_Lyon
+- nom: Alain Juppé
+  wikipedia: https://fr.wikipedia.org/wiki/Alain_Juppé
+- nom: Alain Poher
+  wikipedia: https://fr.wikipedia.org/wiki/Alain_Poher
+- nom: Alaric Ier
+  wikipedia: https://fr.wikipedia.org/wiki/Alaric_Ier
+- nom: Alaric II
+  wikipedia: https://fr.wikipedia.org/wiki/Alaric_II
+- nom: Albert Lebrun
+  wikipedia: https://fr.wikipedia.org/wiki/Albert_Lebrun
+- nom: Alejandro Jodorowsky
+  wikipedia: https://fr.wikipedia.org/wiki/Alejandro_Jodorowsky
+- nom: Alexeï Broussilov
+  wikipedia: https://fr.wikipedia.org/wiki/Alexeï_Broussilov
+- nom: Alexis Ier Comnène
+  wikipedia: https://fr.wikipedia.org/wiki/Alexis_Ier_Comnène
+- nom: Alfred Dreyfus
+  wikipedia: https://fr.wikipedia.org/wiki/Alfred_Dreyfus
+- nom: Anne Hidalgo
+  wikipedia: https://fr.wikipedia.org/wiki/Anne_Hidalgo
+- nom: Anne Lauvergeon
+  wikipedia: https://fr.wikipedia.org/wiki/Anne_Lauvergeon
+- nom: Antoine Lavoisier
+  wikipedia: https://fr.wikipedia.org/wiki/Antoine_Lavoisier
+- nom: Arius
+  wikipedia: https://fr.wikipedia.org/wiki/Arius
+- nom: Armand de Caulaincourt
+  wikipedia: https://fr.wikipedia.org/wiki/Armand_de_Caulaincourt
+- nom: Armand Jean du Plessis, cardinal de Richelieu
+  wikipedia: https://fr.wikipedia.org/wiki/Cardinal_de_Richelieu
+- nom: Arnaud Montebourg
+  wikipedia: https://fr.wikipedia.org/wiki/Arnaud_Montebourg
+- nom: Arthur de Richemont
+  wikipedia: https://fr.wikipedia.org/wiki/Arthur_de_Richemont
+- nom: Athanase d’Alexandrie
+  wikipedia: https://fr.wikipedia.org/wiki/Athanase_d%27Alexandrie
+- nom: Attila
+  wikipedia: https://fr.wikipedia.org/wiki/Attila
+- nom: Auguste Blanqui
+  wikipedia: https://fr.wikipedia.org/wiki/Auguste_Blanqui
+- nom: Batu
+  wikipedia: https://fr.wikipedia.org/wiki/Batu
+- nom: Benoît Payan
+  wikipedia: https://fr.wikipedia.org/wiki/Benoît_Payan
+- nom: Bérénice
+  wikipedia: https://fr.wikipedia.org/wiki/Bérénice_(princesse_hasmoneenne)
+- nom: Charlemagne
+  wikipedia: https://fr.wikipedia.org/wiki/Charlemagne
+- nom: Charles de Blois
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_de_Blois
+- nom: Charles de Gaulle
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_de_Gaulle
+- nom: Charles de Navarre
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_II_de_Navarre
+- nom: Charles Fourier
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_Fourier
+- nom: Charles Hernu
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_Hernu
+- nom: Charles III le Gros
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_III_le_Gros
+- nom: Charles le Téméraire
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_le_Téméraire
+- nom: Charles VII
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_VII_(roi_de_France)
+- nom: Childéric Ier
+  wikipedia: https://fr.wikipedia.org/wiki/Childéric_Ier
+- nom: Chris Foss
+  wikipedia: https://fr.wikipedia.org/wiki/Chris_Foss
+- nom: Christopher Nolan
+  wikipedia: https://fr.wikipedia.org/wiki/Christopher_Nolan
+- nom: Claude Bouchinet-Serreulles
+  wikipedia: https://fr.wikipedia.org/wiki/Claude_Bouchinet-Serreulles
+- nom: Clovis Ier
+  wikipedia: https://fr.wikipedia.org/wiki/Clovis_Ier
+- nom: Clément V
+  wikipedia: https://fr.wikipedia.org/wiki/Clément_V
+- nom: Coluche
+  wikipedia: https://fr.wikipedia.org/wiki/Coluche
+- nom: Confucius
+  wikipedia: https://fr.wikipedia.org/wiki/Confucius
+- nom: Constantin Ier
+  wikipedia: https://fr.wikipedia.org/wiki/Constantin_Ier_(empereur_romain)
+- nom: Cyrille d’Alexandrie
+  wikipedia: https://fr.wikipedia.org/wiki/Cyrille_d%27Alexandrie
+- nom: Dan O'Bannon
+  wikipedia: https://fr.wikipedia.org/wiki/Dan_O%27Bannon
+- nom: Daniel Cordier
+  wikipedia: https://fr.wikipedia.org/wiki/Daniel_Cordier
+- nom: David Lynch
+  wikipedia: https://fr.wikipedia.org/wiki/David_Lynch
+- nom: Diogène
+  wikipedia: https://fr.wikipedia.org/wiki/Diogène_de_Sinope
+- nom: Dioscore d’Alexandrie
+  wikipedia: https://fr.wikipedia.org/wiki/Dioscore_d%27Alexandrie
+- nom: Dominique de Villepin
+  wikipedia: https://fr.wikipedia.org/wiki/Dominique_de_Villepin
+- nom: Donald Trump
+  wikipedia: https://fr.wikipedia.org/wiki/Donald_Trump
+- nom: Douglas MacArthur
+  wikipedia: https://fr.wikipedia.org/wiki/Douglas_MacArthur
+- nom: Edward Teller
+  wikipedia: https://fr.wikipedia.org/wiki/Edward_Teller
+- nom: Emmanuel Macron
+  wikipedia: https://fr.wikipedia.org/wiki/Emmanuel_Macron
+- nom: Erich von Falkenhayn
+  wikipedia: https://fr.wikipedia.org/wiki/Erich_von_Falkenhayn
+- nom: Ernest Duchesne
+  wikipedia: https://fr.wikipedia.org/wiki/Ernest_Duchesne
+- nom: Eugénie de Montijo
+  wikipedia: https://fr.wikipedia.org/wiki/Eugénie_de_Montijo
+- nom: Ferdinand de Lesseps
+  wikipedia: https://fr.wikipedia.org/wiki/Ferdinand_de_Lesseps
+- nom: Fernand Bonnier de La Chapelle
+  wikipedia: https://fr.wikipedia.org/wiki/Fernand_Bonnier_de_La_Chapelle
+- nom: Flavius Josèphe
+  wikipedia: https://fr.wikipedia.org/wiki/Flavius_Josèphe
+- nom: Fleur Pellerin
+  wikipedia: https://fr.wikipedia.org/wiki/Fleur_Pellerin
+- nom: Frank Herbert
+  wikipedia: https://fr.wikipedia.org/wiki/Frank_Herbert
+- nom: Franklin D. Roosevelt
+  wikipedia: https://fr.wikipedia.org/wiki/Franklin_Delano_Roosevelt
+- nom: Franz Liszt
+  wikipedia: https://fr.wikipedia.org/wiki/Franz_Liszt
+- nom: François Bayrou
+  wikipedia: https://fr.wikipedia.org/wiki/François_Bayrou
+- nom: François Darlan
+  wikipedia: https://fr.wikipedia.org/wiki/François_Darlan
+- nom: François Hollande
+  wikipedia: https://fr.wikipedia.org/wiki/François_Hollande
+- nom: François Ier
+  wikipedia: https://fr.wikipedia.org/wiki/François_Ier_(roi_de_France)
+- nom: François Mitterrand
+  wikipedia: https://fr.wikipedia.org/wiki/François_Mitterrand
+- nom: François Rabelais
+  wikipedia: https://fr.wikipedia.org/wiki/François_Rabelais
+- nom: François Villon
+  wikipedia: https://fr.wikipedia.org/wiki/François_Villon
+- nom: Frederick Winslow Taylor
+  wikipedia: https://fr.wikipedia.org/wiki/Frederick_Winslow_Taylor
+- nom: Friedrich Nietzsche
+  wikipedia: https://fr.wikipedia.org/wiki/Friedrich_Nietzsche
+- nom: Fritz Haber
+  wikipedia: https://fr.wikipedia.org/wiki/Fritz_Haber
+- nom: Frédéric Joliot-Curie
+  wikipedia: https://fr.wikipedia.org/wiki/Frédéric_Joliot-Curie
+- nom: Frédéric-Guillaume IV
+  wikipedia: https://fr.wikipedia.org/wiki/Frédéric-Guillaume_IV
+- nom: Gallien
+  wikipedia: https://fr.wikipedia.org/wiki/Gallien
+- nom: Gebhard Leberecht von Blücher
+  wikipedia: https://fr.wikipedia.org/wiki/Gebhard_Leberecht_von_Blücher
+- nom: George H. W. Bush
+  wikipedia: https://fr.wikipedia.org/wiki/George_H._W._Bush
+- nom: George Lucas
+  wikipedia: https://fr.wikipedia.org/wiki/George_Lucas
+- nom: George Marshall
+  wikipedia: https://fr.wikipedia.org/wiki/George_Marshall
+- nom: George W. Bush
+  wikipedia: https://fr.wikipedia.org/wiki/George_W._Bush
+- nom: Georges Mandel
+  wikipedia: https://fr.wikipedia.org/wiki/Georges_Mandel
+- nom: Georges Marchais
+  wikipedia: https://fr.wikipedia.org/wiki/Georges_Marchais
+- nom: Georges Pompidou
+  wikipedia: https://fr.wikipedia.org/wiki/Georges_Pompidou
+- nom: Georgui Joukov
+  wikipedia: https://fr.wikipedia.org/wiki/Georgui_Joukov
+- nom: Georgui Malenkov
+  wikipedia: https://fr.wikipedia.org/wiki/Georgui_Malenkov
+- nom: Gerhard Schröder
+  wikipedia: https://fr.wikipedia.org/wiki/Gerhard_Schröder
+- nom: Gondebaud
+  wikipedia: https://fr.wikipedia.org/wiki/Gondebaud
+- nom: Guillaume II
+  wikipedia: https://fr.wikipedia.org/wiki/Guillaume_II_(empereur_allemand)
+- nom: Gustav Stresemann
+  wikipedia: https://fr.wikipedia.org/wiki/Gustav_Stresemann
+- nom: H. R. Giger
+  wikipedia: https://fr.wikipedia.org/wiki/Hans_Ruedi_Giger
+- nom: Harry S. Truman
+  wikipedia: https://fr.wikipedia.org/wiki/Harry_S._Truman
+- nom: Heinrich Himmler
+  wikipedia: https://fr.wikipedia.org/wiki/Heinrich_Himmler
+- nom: Henri de Saint-Simon
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_de_Saint-Simon
+- nom: Henri Fayol
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_Fayol
+- nom: Henri Frenay
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_Frenay
+- nom: Henri IV
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_IV_(roi_de_France)
+- nom: Herbert Kitchener
+  wikipedia: https://fr.wikipedia.org/wiki/Herbert_Kitchener
+- nom: Hergé
+  wikipedia: https://fr.wikipedia.org/wiki/Hergé
+- nom: Hô Chi Minh
+  wikipedia: https://fr.wikipedia.org/wiki/Hô_Chi_Minh
+- nom: Ibrahim Boubacar Keïta
+  wikipedia: https://fr.wikipedia.org/wiki/Ibrahim_Boubacar_Keïta
+- nom: Iouri Andropov
+  wikipedia: https://fr.wikipedia.org/wiki/Iouri_Andropov
+- nom: Irène Joliot-Curie
+  wikipedia: https://fr.wikipedia.org/wiki/Irène_Joliot-Curie
+- nom: Jack Kerouac
+  wikipedia: https://fr.wikipedia.org/wiki/Jack_Kerouac
+- nom: Jacqueline Kennedy
+  wikipedia: https://fr.wikipedia.org/wiki/Jacqueline_Kennedy-Onassis
+- nom: Jacques Bergier
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_Bergier
+- nom: Jacques Chirac
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_Chirac
+- nom: Jacques de Molay
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_de_Molay
+- nom: Jacques Delors
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_Delors
+- nom: Jacques Lafleur
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_Lafleur
+- nom: Jacques Marquette
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_Marquette
+- nom: Jacques Pierre Brissot
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques-Pierre_Brissot
+- nom: James Wolfe
+  wikipedia: https://fr.wikipedia.org/wiki/James_Wolfe
+- nom: Jean de Dunois
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_de_Dunois
+- nom: Jean de Lattre de Tassigny
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_de_Lattre_de_Tassigny
+- nom: Jean Giraud (Moebius)
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_Giraud
+- nom: Jean II le Bon
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_II_le_Bon
+- nom: Jean IV de Bretagne
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_IV_de_Bretagne
+- nom: Jean Jaurès
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_Jaurès
+- nom: Jean Monnet
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_Monnet
+- nom: Jean Moulin
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_Moulin
+- nom: Jean Talon
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_Talon
+- nom: Jean-Baptiste Colbert
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Baptiste_Colbert
+- nom: Jean-Baptiste Marchand
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Baptiste_Marchand
+- nom: Jean-Loup Chrétien
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Loup_Chrétien
+- nom: Jean-Luc Mélenchon
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Luc_Mélenchon
+- nom: Jean-Marie Le Pen
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Marie_Le_Pen
+- nom: Jean-Marie Tjibaou
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Marie_Tjibaou
+- nom: Jeanne d’Arc
+  wikipedia: https://fr.wikipedia.org/wiki/Jeanne_d%27Arc
+- nom: Joe Biden
+  wikipedia: https://fr.wikipedia.org/wiki/Joe_Biden
+- nom: Johann Wolfgang von Goethe
+  wikipedia: https://fr.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe
+- nom: John F. Kennedy
+  wikipedia: https://fr.wikipedia.org/wiki/John_Fitzgerald_Kennedy
+- nom: Jordan Bardella
+  wikipedia: https://fr.wikipedia.org/wiki/Jordan_Bardella
+- nom: Joseph Fouché
+  wikipedia: https://fr.wikipedia.org/wiki/Joseph_Fouché
+- nom: Joseph Staline
+  wikipedia: https://fr.wikipedia.org/wiki/Joseph_Staline
+- nom: Judas Iscariote
+  wikipedia: https://fr.wikipedia.org/wiki/Judas_Iscariote
+- nom: Jules César
+  wikipedia: https://fr.wikipedia.org/wiki/Jules_César
+- nom: Juvénal Habyarimana
+  wikipedia: https://fr.wikipedia.org/wiki/Juvénal_Habyarimana
+- nom: Jésus
+  wikipedia: https://fr.wikipedia.org/wiki/Jésus_de_Nazareth
+- nom: Kangxi
+  wikipedia: https://fr.wikipedia.org/wiki/Kangxi
+- nom: Karl Liebknecht
+  wikipedia: https://fr.wikipedia.org/wiki/Karl_Liebknecht
+- nom: Klemens von Metternich
+  wikipedia: https://fr.wikipedia.org/wiki/Klemens_Wenzel_von_Metternich
+- nom: Konrad Adenauer
+  wikipedia: https://fr.wikipedia.org/wiki/Konrad_Adenauer
+- nom: Lavrenti Beria
+  wikipedia: https://fr.wikipedia.org/wiki/Lavrenti_Beria
+- nom: Lech Wałęsa
+  wikipedia: https://fr.wikipedia.org/wiki/Lech_Wałęsa
+- nom: Lee Harvey Oswald
+  wikipedia: https://fr.wikipedia.org/wiki/Lee_Harvey_Oswald
+- nom: Leonid Brejnev
+  wikipedia: https://fr.wikipedia.org/wiki/Leonid_Brejnev
+- nom: Leslie Groves
+  wikipedia: https://fr.wikipedia.org/wiki/Leslie_Groves
+- nom: Lewis Strauss
+  wikipedia: https://fr.wikipedia.org/wiki/Lewis_Strauss
+- nom: Liamine Zéroual
+  wikipedia: https://fr.wikipedia.org/wiki/Liamine_Zéroual
+- nom: Lionel Jospin
+  wikipedia: https://fr.wikipedia.org/wiki/Lionel_Jospin
+- nom: Louis Antoine de Saint-Just
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_Antoine_de_Saint-Just
+- nom: Louis IX
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_IX
+- nom: Louis Jolliet
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_Jolliet
+- nom: Louis le Pieux
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_le_Pieux
+- nom: Louis Pasteur
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_Pasteur
+- nom: Louis XI
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_XI
+- nom: Louis XIII
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_XIII
+- nom: Louis XIV
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_XIV
+- nom: Louis XV
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_XV
+- nom: Louis XVI
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_XVI
+- nom: Louis-Joseph de Montcalm
+  wikipedia: https://fr.wikipedia.org/wiki/Louis-Joseph_de_Montcalm
+- nom: Louis-Philippe Ier
+  wikipedia: https://fr.wikipedia.org/wiki/Louis-Philippe_Ier
+- nom: Louise Michel
+  wikipedia: https://fr.wikipedia.org/wiki/Louise_Michel
+- nom: Léon Ier
+  wikipedia: https://fr.wikipedia.org/wiki/Léon_Ier_le_Grand
+- nom: Léonard de Vinci
+  wikipedia: https://fr.wikipedia.org/wiki/Léonard_de_Vinci
+- nom: Léopold Sédar Senghor
+  wikipedia: https://fr.wikipedia.org/wiki/Léopold_Sédar_Senghor
+- nom: Marcien
+  wikipedia: https://fr.wikipedia.org/wiki/Marcien
+- nom: Marie de Magdala
+  wikipedia: https://fr.wikipedia.org/wiki/Marie_de_Magdala
+- nom: Marie Madeleine
+  wikipedia: https://fr.wikipedia.org/wiki/Marie_de_Magdala
+- nom: Marie-Louise d’Autriche
+  wikipedia: https://fr.wikipedia.org/wiki/Marie-Louise_d%27Autriche
+- nom: Marin Marais
+  wikipedia: https://fr.wikipedia.org/wiki/Marin_Marais
+- nom: Marine Le Pen
+  wikipedia: https://fr.wikipedia.org/wiki/Marine_Le_Pen
+- nom: Maxime Weygand
+  wikipedia: https://fr.wikipedia.org/wiki/Maxime_Weygand
+- nom: Maximilien Robespierre
+  wikipedia: https://fr.wikipedia.org/wiki/Maximilien_de_Robespierre
+- nom: Michel Debré
+  wikipedia: https://fr.wikipedia.org/wiki/Michel_Debré
+- nom: Michel Seydoux
+  wikipedia: https://fr.wikipedia.org/wiki/Michel_Seydoux
+- nom: Napoléon Bonaparte
+  wikipedia: https://fr.wikipedia.org/wiki/Napoléon_Ier
+- nom: Napoléon II
+  wikipedia: https://fr.wikipedia.org/wiki/Napoléon_II
+- nom: Napoléon III
+  wikipedia: https://fr.wikipedia.org/wiki/Napoléon_III
+- nom: Nathalie Lemel
+  wikipedia: https://fr.wikipedia.org/wiki/Nathalie_Lemel
+- nom: Nestorius
+  wikipedia: https://fr.wikipedia.org/wiki/Nestorius
+- nom: Nicolas II
+  wikipedia: https://fr.wikipedia.org/wiki/Nicolas_II
+- nom: Nicolas Sarkozy
+  wikipedia: https://fr.wikipedia.org/wiki/Nicolas_Sarkozy
+- nom: Nikita Khrouchtchev
+  wikipedia: https://fr.wikipedia.org/wiki/Nikita_Khrouchtchev
+- nom: Nostradamus
+  wikipedia: https://fr.wikipedia.org/wiki/Nostradamus
+- nom: Olivier Véran
+  wikipedia: https://fr.wikipedia.org/wiki/Olivier_Véran
+- nom: Otto von Bismarck
+  wikipedia: https://fr.wikipedia.org/wiki/Otto_von_Bismarck
+- nom: Patrice de Mac Mahon
+  wikipedia: https://fr.wikipedia.org/wiki/Patrice_de_Mac_Mahon
+- nom: Paul Bocuse
+  wikipedia: https://fr.wikipedia.org/wiki/Paul_Bocuse
+- nom: Paul de Tarse
+  wikipedia: https://fr.wikipedia.org/wiki/Paul_de_Tarse
+- nom: Paul Kagame
+  wikipedia: https://fr.wikipedia.org/wiki/Paul_Kagame
+- nom: Paul Reynaud
+  wikipedia: https://fr.wikipedia.org/wiki/Paul_Reynaud
+- nom: Peter Jackson
+  wikipedia: https://fr.wikipedia.org/wiki/Peter_Jackson
+- nom: Philippe IV le Bel
+  wikipedia: https://fr.wikipedia.org/wiki/Philippe_IV_le_Bel
+- nom: Philippe le Bel
+  wikipedia: https://fr.wikipedia.org/wiki/Philippe_IV_le_Bel
+- nom: Philippe le Bon
+  wikipedia: https://fr.wikipedia.org/wiki/Philippe_le_Bon
+- nom: Philippe Pétain
+  wikipedia: https://fr.wikipedia.org/wiki/Philippe_Pétain
+- nom: Pierre
+  wikipedia: https://fr.wikipedia.org/wiki/Simon_Pierre
+- nom: Pierre Auger
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Victor_Auger
+- nom: Pierre Brossolette
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Brossolette
+- nom: Pierre Bérégovoy
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Bérégovoy
+- nom: Pierre Daru
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Daru
+- nom: Pierre de Ronsard
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_de_Ronsard
+- nom: Pierre Guillaumat
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Guillaumat
+- nom: Pierre Laval
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Laval
+- nom: Pierre Messmer
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Messmer
+- nom: Postumus
+  wikipedia: https://fr.wikipedia.org/wiki/Postume_(empereur)
+- nom: Raoul Salan
+  wikipedia: https://fr.wikipedia.org/wiki/Raoul_Salan
+- nom: Raymond Poincaré
+  wikipedia: https://fr.wikipedia.org/wiki/Raymond_Poincaré
+- nom: René-Robert Cavelier de La Salle
+  wikipedia: https://fr.wikipedia.org/wiki/Cavelier_de_La_Salle
+- nom: Richelieu
+  wikipedia: https://fr.wikipedia.org/wiki/Cardinal_de_Richelieu
+- nom: Robert Guiscard
+  wikipedia: https://fr.wikipedia.org/wiki/Robert_Guiscard
+- nom: Robert Oppenheimer
+  wikipedia: https://fr.wikipedia.org/wiki/Robert_Oppenheimer
+- nom: Rosa Luxemburg
+  wikipedia: https://fr.wikipedia.org/wiki/Rosa_Luxemburg
+- nom: Scott Morrison
+  wikipedia: https://fr.wikipedia.org/wiki/Scott_Morrison
+- nom: Sergueï Rachmaninov
+  wikipedia: https://fr.wikipedia.org/wiki/Sergueï_Rachmaninov
+- nom: Simon de Montfort
+  wikipedia: https://fr.wikipedia.org/wiki/Simon_de_Montfort
+- nom: Simon Pierre
+  wikipedia: https://fr.wikipedia.org/wiki/Simon_Pierre
+- nom: Slobodan Milošević
+  wikipedia: https://fr.wikipedia.org/wiki/Slobodan_Milošević
+- nom: Solon
+  wikipedia: https://fr.wikipedia.org/wiki/Solon
+- nom: Stéphane Richard
+  wikipedia: https://fr.wikipedia.org/wiki/Stéphane_Richard
+- nom: Sébastien Lecornu
+  wikipedia: https://fr.wikipedia.org/wiki/Sébastien_Lecornu
+- nom: Tariq ibn Ziyad
+  wikipedia: https://fr.wikipedia.org/wiki/Tariq_ibn_Ziyad
+- nom: Théodose II
+  wikipedia: https://fr.wikipedia.org/wiki/Théodose_II
+- nom: Tipu Sultan
+  wikipedia: https://fr.wikipedia.org/wiki/Tipû_Sâhib
+- nom: Titus
+  wikipedia: https://fr.wikipedia.org/wiki/Titus
+- nom: Tony Blair
+  wikipedia: https://fr.wikipedia.org/wiki/Tony_Blair
+- nom: Toussaint Louverture
+  wikipedia: https://fr.wikipedia.org/wiki/Toussaint_Louverture
+- nom: Valéry Giscard d’Estaing
+  wikipedia: https://fr.wikipedia.org/wiki/Valéry_Giscard_d%27Estaing
+- nom: Vercingétorix
+  wikipedia: https://fr.wikipedia.org/wiki/Vercingétorix
+- nom: Viatcheslav Molotov
+  wikipedia: https://fr.wikipedia.org/wiki/Viatcheslav_Molotov
+- nom: Vladimir Ilitch Lénine
+  wikipedia: https://fr.wikipedia.org/wiki/Vladimir_Ilitch_Lénine
+- nom: Vladimir Poutine
+  wikipedia: https://fr.wikipedia.org/wiki/Vladimir_Poutine
+- nom: Volodymyr Zelensky
+  wikipedia: https://fr.wikipedia.org/wiki/Volodymyr_Zelensky
+- nom: Winston Churchill
+  wikipedia: https://fr.wikipedia.org/wiki/Winston_Churchill
+- nom: Woodrow Wilson
+  wikipedia: https://fr.wikipedia.org/wiki/Woodrow_Wilson
+- nom: Zinédine Zidane
+  wikipedia: https://fr.wikipedia.org/wiki/Zinédine_Zidane
+- nom: Édouard Balladur
+  wikipedia: https://fr.wikipedia.org/wiki/Édouard_Balladur
+- nom: Édouard Daladier
+  wikipedia: https://fr.wikipedia.org/wiki/Édouard_Daladier
+- nom: Édouard de Woodstock
+  wikipedia: https://fr.wikipedia.org/wiki/Édouard_de_Woodstock
+- nom: Édouard Philippe
+  wikipedia: https://fr.wikipedia.org/wiki/Édouard_Philippe
+- nom: Élisabeth Borne
+  wikipedia: https://fr.wikipedia.org/wiki/Élisabeth_Borne
+- nom: Élisabeth Dmitrieff
+  wikipedia: https://fr.wikipedia.org/wiki/Élisabeth_Dmitrieff
+- nom: Émile Duclaux
+  wikipedia: https://fr.wikipedia.org/wiki/Émile_Duclaux
+- nom: Ansgar
+  wikipedia: https://fr.wikipedia.org/wiki/Ansgar
+- nom: Arcangelo Corelli
+  wikipedia: https://fr.wikipedia.org/wiki/Arcangelo_Corelli
+- nom: Barabbas
+  wikipedia: https://fr.wikipedia.org/wiki/Barabbas
+- nom: Clotilde
+  wikipedia: https://fr.wikipedia.org/wiki/Clotilde_(reine_des_Francs)
+- nom: Eudes de Paris
+  wikipedia: https://fr.wikipedia.org/wiki/Eudes_(roi_des_Francs)
+- nom: François Roussely
+  wikipedia: https://fr.wikipedia.org/wiki/François_Roussely
+- nom: Hellanicos
+  wikipedia: https://fr.wikipedia.org/wiki/Hellanicus_de_Lesbos
+- nom: Henri Zeller
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_Zeller
+- nom: Hugues Capet
+  wikipedia: https://fr.wikipedia.org/wiki/Hugues_Capet
+- nom: Jacques, fils de Zébédée
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_le_Majeur
+- nom: Jacques, frère de Jésus
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_le_Juste
+- nom: Jeannou Lacaze
+  wikipedia: https://fr.wikipedia.org/wiki/Jeannou_Lacaze
+- nom: Le père Joseph
+  wikipedia: https://fr.wikipedia.org/wiki/Père_Joseph
+- nom: Marie, mère de Jésus
+  wikipedia: https://fr.wikipedia.org/wiki/Marie_(mère_de_Jésus)
+- nom: Père Joseph
+  wikipedia: https://fr.wikipedia.org/wiki/Père_Joseph
+- nom: Pierre II d’Aragon
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_II_d%27Aragon
+- nom: Pierre Lacoste
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Lacoste
+- nom: Ragnar Lodbrok
+  wikipedia: https://fr.wikipedia.org/wiki/Ragnar_Lodbrok
+- nom: Raymond VI de Toulouse
+  wikipedia: https://fr.wikipedia.org/wiki/Raymond_VI_de_Toulouse
+- nom: Robert II
+  wikipedia: https://fr.wikipedia.org/wiki/Robert_II_le_Pieux
+- nom: Syagrius
+  wikipedia: https://fr.wikipedia.org/wiki/Syagrius
+- nom: Thierry Frémaux
+  wikipedia: https://fr.wikipedia.org/wiki/Thierry_Frémaux
