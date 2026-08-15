@@ -1,0 +1,69 @@
+schema_version: 2
+numero: '1221'
+slug: macron-choisit-un-gouvernement-de-guerre
+titre: Macron choisit un gouvernement de guerre
+resume: En 2017, Emmanuel Macron forme un gouvernement de réformes lourdes, composé de ministres capables de le contredire et de soutenir les batailles parlementaires.
+date_divergence: '2017'
+precision_date: annee
+lieux_divergence:
+- nom: Palais de l’Élysée, Paris, France
+  latitude: 48.8704
+  longitude: 2.3169
+entites:
+  personnages:
+  - Emmanuel Macron
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Il considère que sa victoire électorale lui donne **deux années de fenêtre politique** et compose son gouvernement non pour représenter la société civile ou afficher le renouvellement, mais pour exécuter quatre ou cinq réformes lourdes.
+
+
+  Chaque grand ministère est confié à quelqu’un qui possède trois qualités simultanément :
+
+
+  **connaissance technique + expérience parlementaire + capacité à encaisser politiquement.**
+
+
+  Et surtout, personne n’est nommé sans un véritable contrôle préalable des intérêts, déclarations, casseroles et incompatibilités possibles.
+
+
+  Ça change énormément de choses parce que **Macron peut rester Macron** : vertical, réformateur, parfois arrogant, très sûr de lui.
+
+
+  Mais autour de lui se trouvent des gens capables de lui dire :
+
+
+  « Non, président. Si vous faites ça comme ça, vous allez vous faire massacrer. »
+
+
+  C’est peut-être précisément ce qui lui manquait le plus en 2017 : pas forcément davantage d’intelligence dans la pièce, mais **davantage de gens ayant suffisamment de poids politique pour lui dire non**.
+
+
+  Les retraites ne sont donc qu’un test parmi d’autres. Sur l’assurance-chômage, l’école ou la réforme de l’État, les ministres ne laissent plus l’Élysée confondre une annonce avec une victoire : ils exigent un calendrier parlementaire, des concessions identifiées et les moyens administratifs de tenir ce qui a été promis. Certaines réformes sont ralenties, d’autres abandonnées avant de devenir des défaites publiques ; celles qui restent arrivent préparées devant le pays.
+
+
+  Et ça produit une prémisse encore plus méchante :
+
+
+  **Macron ne devient pas meilleur. Il s’entoure de gens meilleurs que lui sur les domaines où il est mauvais.**
+
+
+  C’est souvent ce qui distingue un président efficace d’un président brillant.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XII
+  periode: La France des années 2010
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
