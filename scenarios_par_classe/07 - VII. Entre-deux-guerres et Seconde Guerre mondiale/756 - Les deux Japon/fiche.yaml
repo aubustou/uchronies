@@ -1,0 +1,50 @@
+schema_version: 2
+numero: '756'
+slug: les-deux-japon
+titre: Les deux Japon
+resume: >-
+  Après la guerre prolongée de 1945, la ligne d’occupation de Hokkaidō durcit deux expériences japonaises antagonistes : au Sud, la prospérité américaine ; au Nord, une république populaire qui fait de Sapporo le laboratoire d’une autre modernité.
+date_divergence: '1945-06'
+precision_date: mois
+source_idee:
+  type: inspiration
+  oeuvre: Jour J, t. 32 et 33 — Sur la route de Los Alamos / Opération Downfall
+  support: bande_dessinee
+  element: Le retard du projet Manhattan après la fuite de Robert Oppenheimer.
+premisse_complete: >-
+  La partition née à Hokkaidō ne se résorbe pas. Au Sud, le gouvernement de Tokyo bénéficie de la protection américaine, de la réforme agraire, du commerce pacifique et bientôt d’une croissance spectaculaire. Les groupes industriels y sont officiellement débarrassés de leur visage familial et impérial, puis se recomposent en réseaux de banques et de grandes entreprises ; pour la majorité des Sudistes, Mitsubishi devient d’abord le nom d’une automobile et d’une prospérité.
+
+  Au Nord, la République populaire japonaise nationalise les mines, les ports et les anciens actifs des zaibatsu. Elle est pauvre, dépendante de Moscou et durement surveillée, mais elle possède une arme inattendue : l’université publique de Sapporo. Pendant quarante-cinq ans, elle forme historiens, juristes, ingénieurs et sociologues dans une langue politique qui associe l’armée, la cour, les conglomérats et la guerre impériale à une même confiscation du pays. Les deux États parlent japonais, revendiquent la même mémoire nationale et enseignent pourtant à leurs enfants deux réponses incompatibles à la question « qu’est-ce que le Japon ? ».
+lieux_divergence:
+  - nom: Los Alamos, Nouveau-Mexique, États-Unis
+    latitude: 35.8800
+    longitude: -106.3031
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - politique
+    - economique
+    - sociale
+    - culturelle
+  tonalites:
+    - ambigue
+    - tragique
+entites:
+  personnages:
+    - Robert Oppenheimer
+    - Douglas MacArthur
+    - Joseph Staline
+editorial:
+  motifs:
+    - le-japon-de-la-reaction-en-chaine
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: La partition ne produit pas un simple équivalent japonais de l’Allemagne divisée, mais deux cultures politiques capables de revendiquer la même nation.

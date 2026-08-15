@@ -1,0 +1,52 @@
+schema_version: 2
+numero: '755'
+slug: oppenheimer-prend-la-route
+titre: Oppenheimer prend la route
+resume: >-
+  En juin 1945, Robert Oppenheimer quitte Los Alamos avec Jack Kerouac ; la panique de sécurité qui s’ensuit désorganise le projet Manhattan assez longtemps pour que l’URSS installe son armée au nord de Hokkaidō avant la fin de la guerre du Pacifique.
+date_divergence: '1945-06'
+precision_date: mois
+source_idee:
+  type: inspiration
+  oeuvre: Jour J, t. 32 et 33 — Sur la route de Los Alamos / Opération Downfall
+  support: bande_dessinee
+  element: La fuite de Robert Oppenheimer avec Jack Kerouac au moment décisif du projet Manhattan.
+premisse_complete: >-
+  En juin 1945, Robert Oppenheimer abandonne Los Alamos et part sur les routes avec Jack Kerouac. Ce n’est pas son absence intellectuelle qui paralyse le projet Manhattan : Hans Bethe, Norris Bradbury et les autres peuvent reprendre ses dossiers. Mais Leslie Groves ne peut la traiter que comme une possible fuite de sécurité. Les interrogatoires, les suspensions d’accès et le retour au cloisonnement militaire brisent pendant plusieurs semaines les échanges entre théoriciens, explosivistes et ingénieurs dont dépend l’implosion.
+
+  L’arme atomique n’est donc pas annulée ; elle arrive après la fenêtre où Washington pouvait espérer imposer une capitulation rapide. Lorsque l’Union soviétique entre en guerre contre le Japon, l’Armée rouge a le temps de conquérir le sud de Sakhaline et d’établir une tête de pont au nord de Hokkaidō. L’armistice fixe une ligne d’occupation au milieu de l’île : les Américains administrent le Japon méridional depuis Tokyo, les Soviétiques font de Sapporo la capitale d’un Japon du Nord. La virée d’un physicien ne change pas seule la guerre ; elle pousse Groves à casser la machine collective qui avait donné quelques semaines d’avance aux États-Unis.
+lieux_divergence:
+  - nom: Los Alamos, Nouveau-Mexique, États-Unis
+    latitude: 35.8800
+    longitude: -106.3031
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - militaire
+    - politique
+    - scientifique
+    - institutionnelle
+  tonalites:
+    - tragique
+    - ambigue
+entites:
+  personnages:
+    - Robert Oppenheimer
+    - Jack Kerouac
+    - Leslie Groves
+    - Harry S. Truman
+    - Joseph Staline
+editorial:
+  motifs:
+    - le-japon-de-la-reaction-en-chaine
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: La fuite d’Oppenheimer ne retire pas la bombe à l’Amérique ; elle déclenche une crise de sécurité qui détruit, au pire moment, la coopération qui permettait de l’achever à temps.

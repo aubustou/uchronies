@@ -1,0 +1,41 @@
+schema_version: 2
+numero: '825'
+slug: la-lune-est-francaise
+titre: La Lune est française
+resume: Le 15 juillet 1971, après les déboires américains et soviétiques, un spationaute du CNES devient le premier homme à marcher sur la Lune.
+date_divergence: '1963'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1963, Charles de Gaulle transforme l’indépendance spatiale française en prolongement de la force de frappe : le CNES reçoit la mission démesurée de préparer un alunissage habité. La France ne peut ni reproduire Apollo ni construire l’équivalent d’une N1 soviétique ; elle mise sur un équipage réduit, des lancements multiples depuis Kourou et un assemblage périlleux en orbite terrestre.
+
+  L’incendie d’Apollo 1 entraîne aux États-Unis une suspension plus longue et plus politique que dans notre histoire, tandis que les rivalités soviétiques et les échecs de la N1 empêchent Moscou de reprendre l’avantage. Les deux superpuissances croient encore disposer du temps nécessaire lorsque la mission française prend le départ.
+
+  Toute la communication officielle a été préparée pour un triomphe le 14 juillet. Une erreur de navigation retarde pourtant l’alunissage de quelques heures : le 15 juillet 1971, un spationaute français pose enfin le pied sur la Lune et reprend la formule de Danton : « De l’audace, encore de l’audace, toujours de l’audace. » L’humiliation est immense à Washington comme à Moscou ; le gaullisme gagne son mythe absolu et l’Europe spatiale se découvre une ambition habitée. Hergé immortalise bientôt l’événement en dessinant Tintin et le capitaine Haddock accueillant le premier homme sur la Lune.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - politique
+  - culturelle
+  tonalites:
+  - epique
+  - satirique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages:
+  - Charles de Gaulle
+  - Hergé
+apport_original: Une victoire lunaire française volontairement décalée au 15 juillet, où le raté de mise en scène nationale fait partie de l’exploit.

@@ -1,0 +1,49 @@
+schema_version: 2
+numero: '758'
+slug: zipangu
+titre: Zipangu
+resume: >-
+  Vers 2030, un souverainisme japonais issu de la réunification fait de « Zipangu » une identité nationale antérieure à l’Empire, à la République populaire et à l’État de 1947, puis l’emploie pour lancer un second miracle industriel.
+date_divergence: '1945-06'
+precision_date: mois
+source_idee:
+  type: inspiration
+  oeuvre: Zipang
+  support: bande_dessinee
+  auteur: Kaiji Kawaguchi
+  element: La projection d’un Japon contemporain dans une autre histoire du Pacifique.
+premisse_complete: >-
+  Trente ans après la réunification, le Japon ne peut plus faire comme si Hokkaidō avait simplement rejoint Tokyo. Le Sud a conservé l’empereur, la Constitution de 1947, les banques et les alliances ; le Nord a perdu son État, mais ses universitaires ont disséminé dans tout l’archipel les questions de classe, de propriété et de souveraineté apprises à Sapporo. Une nouvelle génération refuse de définir la nation par l’une de ses institutions héritées.
+
+  Un parti souverainiste propose alors « Zipangu » : le Japon comme archipel, peuple et civilisation, antérieur à l’Empire, à la République populaire et à l’occupation américaine. Il laisse l’empereur parmi les symboles nationaux sans en faire le principe exclusif de la nation, et transforme l’ancien programme économique nordiste en néo-développementalisme. L’État fixe les secteurs dont l’archipel doit maîtriser les chaînes de valeur — énergie, robotique, semi-conducteurs, batteries, ports, spatial — et fournit crédit, universités et infrastructures aux entreprises qui les conquièrent. Le paradoxe est complet : les outils intellectuels du communisme de Sapporo servent à bâtir un capitalisme national japonais plus offensif que celui de Tokyo.
+lieux_divergence:
+  - nom: Los Alamos, Nouveau-Mexique, États-Unis
+    latitude: 35.8800
+    longitude: -106.3031
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - politique
+    - economique
+    - sociale
+    - culturelle
+  tonalites:
+    - ambigue
+    - epique
+entites:
+  personnages:
+    - Robert Oppenheimer
+editorial:
+  motifs:
+    - le-japon-de-la-reaction-en-chaine
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: La partition finit par produire une troisième définition du Japon, qui réemploie le legs critique du Nord pour renouveler la puissance industrielle du Sud.

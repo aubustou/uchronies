@@ -1,0 +1,51 @@
+schema_version: 2
+numero: '759'
+slug: la-reaction-en-chaine
+titre: La réaction en chaîne
+resume: >-
+  En 2030, le film qu’un Christopher Nolan vieillissant consacre à Robert Oppenheimer fait de la fuite de 1945 et de la frontière de Hokkaidō les preuves visibles d’une culpabilité que le physicien ne peut ni nier ni assumer seul.
+date_divergence: '1945-06'
+precision_date: mois
+source_idee:
+  type: inspiration
+  oeuvre: Jour J, t. 32 et 33 — Sur la route de Los Alamos / Opération Downfall
+  support: bande_dessinee
+  element: La fuite de Robert Oppenheimer avec Jack Kerouac au moment où le projet Manhattan doit achever la bombe.
+premisse_complete: >-
+  En conclusion de cette histoire, le Japon réunifié de 2030 regarde sa propre origine à travers un film de Christopher Nolan consacré aux années 1946-1967 de Robert Oppenheimer. Le récit reprend les figures connues — Groves, Teller, Strauss, l’audition de sécurité, le débat sur la bombe H — mais leur donne une blessure supplémentaire : l’homme qui a aidé à fabriquer la bombe est aussi celui qui a disparu au moment où elle aurait pu empêcher la partition du Japon.
+
+  Ses adversaires n’ont pas besoin de prouver une trahison. Ils répètent seulement qu’un savant aux fréquentations de gauche a quitté son poste tandis que des soldats américains mouraient dans le Pacifique et que l’Armée rouge gagnait Hokkaidō. Oppenheimer sait que cette chaîne causale est trop vaste pour être réduite à sa personne ; il sait aussi qu’il est parti. Le film fait de la frontière devenue visible sur les cartes, puis de son souvenir dans le Zipangu réunifié, la matérialisation de la « réaction en chaîne » : non pas une apocalypse abstraite, mais des millions de vies contraintes de vivre dans un régime qu’il n’avait jamais imaginé créer.
+lieux_divergence:
+  - nom: Los Alamos, Nouveau-Mexique, États-Unis
+    latitude: 35.8800
+    longitude: -106.3031
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - politique
+    - culturelle
+    - sociale
+  tonalites:
+    - tragique
+    - ambigue
+entites:
+  personnages:
+    - Robert Oppenheimer
+    - Christopher Nolan
+    - Lewis Strauss
+    - Edward Teller
+editorial:
+  motifs:
+    - le-japon-de-la-reaction-en-chaine
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  La conclusion transforme le biopic d’Oppenheimer en procès d’une causalité ordinaire : avoir voulu partir quelques semaines suffit-il à porter la faute d’un pays coupé en deux ?

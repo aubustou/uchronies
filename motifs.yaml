@@ -484,3 +484,26 @@
     role: Les mers sont soumises au Serment.
   redirections:
   - religions-de-la-route
+- id: le-japon-de-la-reaction-en-chaine
+  titre: Le Japon de la réaction en chaîne
+  question: Comment la fuite d’un physicien en 1945 finit-elle par produire une troisième idée du Japon ?
+  resume: De la crise de sécurité à Los Alamos au Zipangu de 2030, cinq récits suivent la partition, la réunification et la mémoire d’un Japon transformé par quelques semaines de retard atomique.
+  type: Cycle
+  presentation: chronologique
+  niveau_editorial: atelier
+  selection:
+  - scenario: oppenheimer-prend-la-route
+    position: 1
+    role: La fuite déclenche la crise de sécurité qui retarde la bombe.
+  - scenario: les-deux-japon
+    position: 2
+    role: La ligne d’occupation fait naître deux sociétés japonaises.
+  - scenario: le-retour-de-hokkaido
+    position: 3
+    role: La réunification transforme l’héritage nordiste en conflit national.
+  - scenario: zipangu
+    position: 4
+    role: Une troisième identité japonaise devient le programme d’un second miracle industriel.
+  - scenario: la-reaction-en-chaine
+    position: 5
+    role: Le biopic alternatif d’Oppenheimer referme la chaîne des conséquences.
