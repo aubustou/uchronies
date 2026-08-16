@@ -1,0 +1,13 @@
+Les institutions, les registres et les phénomènes de concordance décrits dans le scénario sont fictifs.
+Les sources ci-dessous documentent uniquement les points d’appui historiques de la divergence et les comparaisons institutionnelles ; elles ne valident pas la branche alternative.
+
+- Bibliothèque nationale de France, « [Guillaume Budé](https://classes.bnf.fr/dossitsm/b-bude.htm) » : le *De Asse* de 1515, les liens de Budé avec François Ier, son rôle dans le projet du Collège des Trois Langues et dans la Bibliothèque royale.
+- Bibliothèque nationale de France, « [De François Ier à Louis XIII : maîtres de la Librairie et gardes de la Bibliothèque](https://www.bnf.fr/fr/de-francois-ier-louis-xiii-maitres-de-la-librairie) » : charge de maître de la Librairie attribuée à Budé vers 1522 et constitution des collections royales.
+- Bibliothèque nationale de France, « [Lombardie (Italie) -- 1499-1525 (domination française)](https://catalogue.bnf.fr/ark:/12148/cb181684670) » : victoire de Marignan, prise de Milan, perte de Pavie et captivité de François Ier.
+- Musée de l’Armée, « [La bataille de Marignan](https://www.musee-armee.fr/ExpoChevaliersBombardes/bataille-marignan.html) » : contexte militaire et prise de Milan après la bataille.
+- Bibliothèque nationale de France, « [Jean Thenaud voyageant](https://mandragore.bnf.fr/ark:/12148/cgfbt234411) » et « [notices Jean Thenaud](https://catalogue.bnf.fr/rechercher.do?index=AUT3&numNotice=12182601) » : le *Triomphe des vertus*, le franciscain Jean Thenaud et les éditions de son *Traicté de la Cabale*.
+- Collège de France, « [Cinq siècles d’histoire](https://www.college-de-france.fr/fr/institution-et-son-histoire/5-siecles-histoire) » : proposition de Budé, nomination des lecteurs royaux en 1530 et premières disciplines enseignées.
+- Stanford Encyclopedia of Philosophy, « [Marsilio Ficino](https://plato.stanford.edu/entries/ficino/) » : réception renaissante des textes hermétiques et remise en cause de leur antiquité par Isaac Casaubon au début du XVIIe siècle.
+- Treccani, « [Ficino e l’ermetismo umanistico](https://www.treccani.it/enciclopedia/ficino-e-l-ermetismo-umanistico_%28Storia-della-civilta-europea-a-cura-di-Umberto-Eco%29/) » : traduction et réception du *Corpus Hermeticum*, ainsi que l’analyse de Casaubon publiée en 1614.
+- Académie des sciences, « [L’histoire de l’Académie](https://www.academie-sciences.fr/lhistoire-de-lacademie) » : création par Colbert en 1666, première séance du 22 décembre et règlement de 1699.
+- CNRS, « [Le CNRS, 80 ans d’histoire](https://www.bretagne-pays-de-la-loire.cnrs.fr/fr/cnrsinfo/le-cnrs-80-ans-dhistoire) » : décret du 19 octobre 1939 créant le Centre national de la recherche scientifique, point de comparaison pour le CNRC fictif.

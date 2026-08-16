@@ -2,28 +2,74 @@ schema_version: 2
 numero: '1317'
 slug: trump-est-abattu-a-butler
 titre: Trump est abattu à Butler
-resume: Le 13 juillet 2024, Donald Trump est tué lors du meeting de campagne de Butler, en Pennsylvanie.
+resume: >-
+  À Butler, Donald Trump est tué avant sa convention. Sa succession républicaine
+  ouvre une décennie américaine moins immédiate, mais pas moins conflictuelle,
+  qui donne à la France le temps limité de réapprendre sa sécurité européenne.
 date_divergence: '2024-07-13'
 entites:
   personnages:
   - Donald Trump
+  - Joe Biden
+  - Kamala Harris
+  - Nikki Haley
+  - J. D. Vance
+  - Josh Shapiro
+  - Emmanuel Macron
+  - Volodymyr Zelensky
+  - Édouard Philippe
+  - Jordan Bardella
 precision_date: jour
 lieux_divergence:
-- nom: Butler, Pennsylvanie, États-Unis
-  latitude: 40.8612
-  longitude: -79.8942
+- nom: Butler Farm Show Grounds
+  commune: Connoquenessing Township, Pennsylvanie
+  pays: États-Unis
+  latitude: 40.85671
+  longitude: -79.97124
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Le 13 juillet 2024, lors du meeting de campagne de Butler, en Pennsylvanie, le tireur isolé qui vise Donald Trump ne le blesse pas à l’oreille : il l’abat. La mort du candidat républicain, à quelques mois de l’élection présidentielle, plonge les États-Unis dans une crise politique et institutionnelle immédiate.'
+premisse_complete: >-
+  Le 13 juillet 2024, lors du meeting de campagne de Butler, en Pennsylvanie,
+  le tireur isolé qui vise Donald Trump ne le blesse pas à l’oreille : il l’abat.
+  La convention républicaine doit alors choisir une survivante politique à son
+  candidat, tandis que les démocrates arrachent une victoire étroite. La
+  continuité américaine donne à la France quelques années pour organiser sa
+  sécurité européenne, avant qu'un héritier du trumpisme, J. D. Vance, ne
+  revienne au pouvoir sous une forme plus institutionnelle et transactionnelle.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XIII
   periode: La France des années 2020
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  - militaire
+  - sociale
+  tonalites:
+  - tragique
+  - ambigue
+editorial:
+  question_centrale: >-
+    Une démocratie peut-elle survivre à la disparition violente de l'homme qui
+    personnifie son opposition sans se rendre elle-même inaccessible au nom de sa sécurité ?
+  singularite: >-
+    L'assassinat ne livre pas l'Amérique au chaos, mais oblige son camp le plus
+    personnel à inventer une succession, puis force la France à compter le temps
+    très concret dont elle dispose avant le retour d'une Amérique transactionnelle.
+  conflit_structurant: >-
+    Les institutions doivent contenir le deuil, la violence et le complotisme,
+    tandis que les gouvernements français et européens doivent se préparer sans
+    faire de leur autonomie une simple réaction à Washington.
+  motifs:
+  - homme-providentiel
+  - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
   scenarios_apparentes: []

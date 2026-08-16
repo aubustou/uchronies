@@ -1,0 +1,16 @@
+# Sources et repères
+
+## Socle historique
+
+- Jules César, « [*De bello Gallico*, livre VII, chapitre 89](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0002%3Abook%3D7%3Achapter%3D89) ». César rapporte le conseil tenu par Vercingétorix, son offre de se livrer, l’ordre de remettre les armes et le traitement distinct réservé aux Éduens et aux Arvernes. Le jour précis de la reddition n’y est pas établi ; la fiche conserve donc l’année 52 av. J.-C.
+- Archives nationales, « [1429 – Jeanne d’Arc, le premier portrait](https://www.archives-nationales.culture.gouv.fr/evenements/1429-jeanne-darc-le-premier-portrait) ». Pour le contexte de la double monarchie, la levée du siège d’Orléans et le sacre de Charles VII à Reims.
+- Assemblée nationale, « [1793-1794 – La Terreur](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/la-terreur) ». Pour le Comité de salut public, la loi du 22 prairial, la fête de l’Être suprême et la chute de Robespierre les 9 et 10 thermidor an II.
+- Fondation Napoléon, « [Nous et lui : chronologie des institutions napoléoniennes](https://www.napoleon.org/wp-content/uploads/2021/03/intro_nous-et-lui_pour-napoleon_lentz_perrin-2021.pdf) ». Pour les réformes du Consulat et de l’Empire, notamment la Banque de France, le Code civil et les codes postérieurs.
+- Bibliothèque nationale de France, « [Victor Hugo à Guernesey (1855-1870) : créations et combats](https://www.bnf.fr/fr/mediatheque/victor-hugo-guernesey-1855-1870-creations-et-combats) » ; « [La Commune de Paris dans les collections du Département des Manuscrits](https://www.bnf.fr/fr/la-commune-de-paris-dans-les-collections-du-departement-des-manuscrits) ». Pour l’exil de Hugo, son retour en 1870 et son rapport à la guerre et à la Commune.
+- Ministère des Armées, « [1918, les temps forts d’une année de combat](https://www.cheminsdememoire.gouv.fr/fr/1918-les-temps-forts-dune-annee-de-combat) » ; « [Le 11 novembre 1918](https://www.cheminsdememoire.gouv.fr/fr/le-11-novembre-1918-quelques-temoignages-ecrits) ». Pour l’arrivée de Clemenceau au gouvernement, les contraintes militaires de 1918 et l’armistice.
+- Présidence de la République, « [Charles de Gaulle](https://www.elysee.fr/charles-de-gaulle) ». Pour le départ de de Gaulle vers Londres, l’appel du 18 Juin, la France libre, le Gouvernement provisoire et sa démission de 1946.
+- Fondation Charles de Gaulle, « [Jean Moulin](https://www.charles-de-gaulle.org/lhomme/biographies/jean-moulin/) » ; « [Jean Moulin au service du général de Gaulle (1942-1943)](https://www.charles-de-gaulle.org/blog/2023/06/12/jean-moulin-au-service-du-general-de-gaulle-1942-1943/) ». Pour le ralliement de Moulin, sa mission d’unification, la première réunion du CNR le 27 mai 1943, son arrestation à Caluire le 21 juin et les incertitudes qui entourent la date exacte de sa mort.
+
+## Part de fiction
+
+La tesselle d’Alésia, les « concordances », les cahiers attribués aux incarnations, les commissions et les lois de continuité, ainsi que l’ensemble des effets politiques qui en découlent, appartiennent à la branche alternative. Ils ne sont pas présentés comme des documents ou institutions de notre histoire.

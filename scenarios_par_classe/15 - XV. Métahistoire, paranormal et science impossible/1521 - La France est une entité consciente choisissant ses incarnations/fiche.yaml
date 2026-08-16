@@ -2,10 +2,11 @@ schema_version: 2
 numero: '1521'
 slug: la-france-est-une-entite-consciente-choisissant-ses-incarnations
 titre: La France est une entité consciente choisissant ses incarnations
-resume: Jeanne d’Arc, Richelieu, Robespierre, Napoléon, Hugo, Clemenceau, de Gaulle et Jean Moulin ne sont pas des accidents séparés. Ils sont les incarnations successives, parfois incompatibles, d’une même volonté nationale.
+resume: À Alésia, en 52 av. J.-C., le sacrifice politique de Vercingétorix fait naître une conscience encore sans nom, qui ne pourra devenir la France qu’en choisissant, aux heures de rupture, des individus sans jamais leur ôter leur liberté ni leurs fautes.
 date_divergence: '-0052'
 entites:
   personnages:
+  - Vercingétorix
   - Jeanne d’Arc
   - Richelieu
   - Maximilien Robespierre
@@ -15,6 +16,12 @@ entites:
   - Charles de Gaulle
   - Jean Moulin
 precision_date: annee
+lieux_divergence:
+- nom: Alise-Sainte-Reine, France
+  commune: Alise-Sainte-Reine
+  pays: France
+  latitude: 47.5372
+  longitude: 4.5009
 source_idee:
   type: originale
   auteur: moi
@@ -24,23 +31,32 @@ premisse_complete: '> **La France n’est pas seulement un pays, mais une entit�
   Jeanne d’Arc, Richelieu, Robespierre, Napoléon, Hugo, Clemenceau, de Gaulle et Jean Moulin ne seraient pas des accidents séparés. Ils seraient les incarnations successives — parfois incompatibles — d’une même volonté nationale, qui ne sait pas elle-même si elle veut être un royaume, une république, un empire, une Église ou une idée universelle.'
 publication:
   format: scenario
-  statut: a_revoir
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-08-16'
 classement:
   classe: XV
   periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: francaise
+  dominantes:
+  - politique
+  - sociale
+  - culturelle
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - tragique
 editorial:
+  question_centrale: Une nation peut-elle reconnaître qu’elle agit à travers des personnes sans transformer ces personnes en souverains sacrés ?
+  singularite: L’entité ne donne ni victoire ni programme ; ses traces obligent surtout la France à inventer des institutions qui empêchent qu’une incarnation soit confondue avec une légitimité.
+  conflit_structurant: Chaque preuve d’une conscience nationale renforce le désir d’un sauveur, tandis que ses échecs révèlent que la souveraineté ne peut être déléguée à personne.
   motifs:
   - incarnation-nationale
   - homme-providentiel
   - incarnations-de-la-france
+  - idee-devenue-institution
 relations:
   variantes: []
   scenarios_apparentes: []
-revision:
-  categorie: developpement
-  problemes:
-  - La thèse métaphysique est centrale, mais ses manifestations et ses conséquences politiques restent trop peu matérialisées.
-  priorites:
-  - Définir les preuves, les conflits et les limites de cette conscience nationale à travers une chronologie incarnée.

@@ -2,33 +2,62 @@ schema_version: 2
 numero: '1502'
 slug: les-hermetiques-fondent-un-equivalent-du-cnrs
 titre: Les Hermétiques fondent un équivalent du CNRS
-resume: Les savants hermétiques de la Renaissance cessent d’être des individus isolés et fondent une institution permanente de recherche. Certains souverains les tolèrent puis les financent, non par amour de la connaissance, mais parce qu’ils veulent exploiter leur avance scientifique, leurs réseaux et leurs éventuels pouvoirs.
-date_divergence: '1515'
-precision_date: annee
+resume: Après Marignan, François Ier transforme les carnets d’ateliers milanais en un Office des Épreuves et Secrets capable de conserver, contredire et financer les recherches hermétiques. Ses successeurs y voient un avantage militaire, administratif et commercial, quitte à faire du savoir une infrastructure surveillée et, trop souvent, une possession d’État.
+date_divergence: '1515-10-11'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: Une communauté de savants occultistes transforme l’hermétisme en institution de recherche permanente. Les princes ne les tolèrent pas par amour de la connaissance, mais parce qu’ils veulent exploiter leur avance scientifique, leurs réseaux et leurs éventuels pouvoirs.
 publication:
   format: scenario
-  statut: a_revoir
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-08-16'
 classement:
   classe: XV
   periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - institutionnelle
+  - politique
+  tonalites:
+  - ambigue
 editorial:
+  question_centrale: >-
+    Une institution peut-elle conserver un savoir dangereux sans finir par en
+    confisquer le gouvernement ?
+  singularite: >-
+    La magie est faible, partielle et réelle ; la rupture historique vient de
+    l’archive des échecs, de la contre-épreuve et de leur capture par l’État.
+  conflit_structurant: >-
+    Chaque gain de continuité scientifique oppose le besoin de vérifier à la
+    tentation de classer, de protéger et de posséder les personnes comme les savoirs.
   motifs:
+  - idee-devenue-institution
   - savoir-marginal
-  - gardien-de-continuite
   - gardiens-de-continuite
   - les-savoirs-que-personne-ne-lisait
+lieux_divergence:
+- nom: Milan, Italie
+  commune: Milan
+  pays: Italie
+  latitude: 45.4642
+  longitude: 9.19
+entites:
+  personnages:
+  - François Ier
+  - Guillaume Budé
+  - Jean Thenaud
+  - Isaac Casaubon
+  - Jean-Baptiste Colbert
 relations:
   variantes: []
   scenarios_apparentes: []
-revision:
-  categorie: format
-  problemes:
-  - La note d’intention sur le savoir comme infrastructure n’est pas encore structurée comme un scénario développé.
-  priorites:
-  - Donner un fondateur, un point de divergence, des oppositions et un état final à l’institution hermétique.
+apport_original: >-
+  Le scénario traite l’hermétisme comme un phénomène impossible mais contraint,
+  dont les effets politiques proviennent moins du prodige que des institutions
+  nécessaires pour conserver les essais, leurs échecs et leurs détenteurs.
