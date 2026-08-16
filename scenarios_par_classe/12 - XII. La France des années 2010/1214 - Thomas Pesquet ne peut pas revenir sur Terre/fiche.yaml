@@ -2,34 +2,69 @@ schema_version: 2
 numero: '1214'
 slug: thomas-pesquet-ne-peut-pas-revenir-sur-terre
 titre: Thomas Pesquet ne peut pas revenir sur Terre
-resume: En 2017, un accident rend indisponibles les capsules Soyouz tandis que Thomas Pesquet se trouve à bord de la Station spatiale internationale.
-date_divergence: '2017'
-precision_date: annee
+resume: >-
+  Le 18 avril 2017, un accident à Baïkonour révèle un défaut qui interdit le
+  retour de Thomas Pesquet en Soyouz ; son sauvetage par Dragon déclenche le
+  programme européen habité Hermès II.
+date_divergence: '2017-04-18'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'En 2017, un accident rend indisponibles les capsules Soyouz tandis que Thomas Pesquet se trouve à bord de la Station spatiale internationale.
+premisse_complete: |-
+  Le 18 avril 2017, l'activation prématurée d'une cartouche pyrotechnique à Baïkonour révèle un défaut de fabrication qui rend les Soyouz habités impropres à une rentrée certifiée. Thomas Pesquet, Oleg Novitski et Peggy Whitson restent à bord de l'ISS tandis que la durée de vie de leur propre capsule se referme.
 
+  Le séjour prolongé de Pesquet fait de lui une obsession nationale. Sa parole quotidienne depuis l'orbite révèle ce que l'Europe préfère oublier : elle possède Ariane, Columbus et des astronautes, mais aucun véhicule autonome pour les ramener. Une Dragon 2 américaine, encore en qualification, est adaptée à une mission limitée qui le ramène le 12 octobre 2017 ; Whitson et Novitski attendent un Soyouz corrigé.
 
-  Son séjour est prolongé de plusieurs mois. En France, il devient une obsession nationale. Chaque intervention quotidienne depuis l’orbite est suivie comme un journal télévisé.
-
-
-  L’Europe découvre brutalement qu’elle possède des fusées, des satellites et des astronautes, mais aucun moyen autonome d’envoyer ou de ramener un équipage.
-
-
-  La France lance alors le programme **Hermès II**, construit à marche forcée autour d’Ariane. Pesquet revient finalement dans une capsule américaine, mais l’humiliation a produit un basculement : l’Europe se dote d’un programme spatial habité.'
+  Le sauvetage ne délivre pas l'Europe de son humiliation. La France entraîne l'ESA dans Hermès II, un programme de capsule Asteria et d'Ariane 6-H, européen, lent et disputé. En 2029, une première mission habitée autonome rend à l'Europe une capacité de choix, sans abolir ses dépendances industrielles ni les conflits entre ses partenaires.
+lieux_divergence:
+  - nom: Cosmodrome de Baïkonour
+    commune: Baïkonour
+    pays: Kazakhstan
+    latitude: 45.9
+    longitude: 63.3
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XII
   periode: La France des années 2010
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - scientifique
+    - politique
+    - institutionnelle
+    - sociale
+    - infrastructurelle
+  tonalites:
+    - ambigue
+    - optimiste
 relations:
   variantes: []
   scenarios_apparentes:
   - thomas-pesquet-ne-veut-pas-revenir-sur-terre
 editorial:
+  question_centrale: >-
+    Que vaut une coopération spatiale lorsque ses partenaires peuvent encore
+    secourir l'Europe, mais que l'Europe ne peut pas secourir l'un des siens ?
+  singularite: >-
+    L'émotion nationale autour d'un astronaute bloqué ne produit pas une
+    conquête triomphale, mais la lente construction européenne d'une capacité
+    de retour, avec ses coûts, ses retards et ses compromis.
+  conflit_structurant: >-
+    La France veut convertir une humiliation télévisée en autonomie ; ses
+    partenaires n'acceptent de la financer qu'en empêchant qu'elle devienne un
+    programme français déguisé.
   motifs:
   - les-deux-pesquet
+  - idee-devenue-institution
+entites:
+  personnages:
+    - Thomas Pesquet
+    - Peggy Whitson
+    - Oleg Novitski
+    - Jean-Yves Le Gall
+    - Emmanuel Macron

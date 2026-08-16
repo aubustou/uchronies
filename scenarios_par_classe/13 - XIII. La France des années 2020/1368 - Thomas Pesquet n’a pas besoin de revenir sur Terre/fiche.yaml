@@ -1,0 +1,30 @@
+schema_version: 2
+numero: '1368'
+slug: thomas-pesquet-na-pas-besoin-de-revenir-sur-terre
+titre: Thomas Pesquet n’a pas besoin de revenir sur Terre
+resume: 'Une mission prolongée démontre en 2021 qu’un astronaute peut vivre durablement en orbite. Thomas Pesquet ne reste ni prisonnier ni dissident : il devient le premier émigrant spatial.'
+date_divergence: '2021'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 2021, l’enchaînement exceptionnel d’un ravitaillement automatisé fiable, de la téléprésence médicale, de l’impression de pièces et d’un recyclage perfectionné permet de prolonger une mission de plusieurs mois sans mettre son équipage en danger. Ce qui devait être une démonstration technique devient une découverte sociale : un humain peut désormais vivre en orbite presque indéfiniment, à condition que la Terre accepte de l’approvisionner.
+
+  Thomas Pesquet n’est pas bloqué. Il n’annonce pas de sécession. Il constate simplement que son travail, ses soins, ses liens avec ses proches et une large part de sa vie quotidienne peuvent continuer depuis la station. À la question du retour, il répond par une autre : pourquoi faudrait-il que tout voyage spatial soit, par définition, un aller-retour ?
+
+  La conséquence directe est l’invention d’un statut d’habitant orbital. Les rotations cessent d’être les seules formes imaginables de présence humaine dans l’espace ; les États doivent financer, représenter et protéger des citoyens qui ont choisi de ne plus résider sur la Terre. Pesquet devient moins un héros isolé que le premier émigrant d’une humanité devenue bi-planétaire au sens administratif avant de l’être au sens territorial.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  motifs:
+  - les-deux-pesquet

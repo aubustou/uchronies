@@ -113,19 +113,37 @@
   - deux-theories-de-l-homme-providentiel
 - id: les-deux-pesquet
   titre: Un homme dans l’espace
-  question: Que devient la présence française dans l’espace lorsque Thomas Pesquet y est retenu — par accident ou par choix ?
-  resume: Deux futurs en miroir où l’orbite transforme Thomas Pesquet en enjeu national, puis en question politique.
+  question: Que devient la présence française dans l’espace lorsque Thomas Pesquet ne peut, ne veut ou ne doit pas revenir sur Terre ?
+  resume: Huit récits où l’orbite fait successivement de Thomas Pesquet un naufragé, un quarantenaire, un symbole politique, un émigrant ou un justiciable sans territoire.
   couverture: un-homme-dans-lespace.png
-  type: Diptyque
-  presentation: miroir
+  type: Constellation
+  presentation: constellation
   niveau_editorial: atelier
   selection:
   - scenario: thomas-pesquet-ne-peut-pas-revenir-sur-terre
     position: 1
-    role: L’accident fait de l’astronaute un enjeu national.
-  - scenario: thomas-pesquet-ne-veut-pas-revenir-sur-terre
+    role: La panne des capsules révèle la dépendance spatiale de l’Europe.
+  - scenario: thomas-pesquet-ne-doit-pas-revenir-sur-terre
     position: 2
-    role: Le refus de revenir fait de l’astronaute un dissident.
+    role: La quarantaine transforme l’ISS en lazaret extraterrestre.
+  - scenario: thomas-pesquet-nose-pas-revenir-sur-terre
+    position: 3
+    role: Une idole politique devient réfugiée au-dessus de son propre pays.
+  - scenario: thomas-pesquet-ne-sait-pas-revenir-sur-terre
+    position: 4
+    role: La station survit quand le système terrestre qui permet le retour s’effondre.
+  - scenario: thomas-pesquet-na-pas-besoin-de-revenir-sur-terre
+    position: 5
+    role: Le séjour prolongé devient la première émigration orbitale.
+  - scenario: thomas-pesquet-ne-peut-pas-ne-pas-revenir-sur-terre
+    position: 6
+    role: Les règles de rotation expulsent un astronaute que tout incite à rester.
+  - scenario: thomas-pesquet-na-pas-le-droit-de-revenir-sur-terre
+    position: 7
+    role: Un conflit de juridictions interdit à un citoyen français de rentrer sur Terre.
+  - scenario: thomas-pesquet-ne-veut-pas-revenir-sur-terre
+    position: 8
+    role: Après une avarie, l’astronaute fait de la station un asile politique.
 - id: etat-et-impossible
   titre: L’État et l’impossible
   question: Jusqu’où un État peut-il devenir efficace sans devenir autre chose qu’un État ?

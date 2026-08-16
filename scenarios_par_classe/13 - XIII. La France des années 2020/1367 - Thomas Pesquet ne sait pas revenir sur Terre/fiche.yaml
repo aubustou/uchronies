@@ -1,0 +1,30 @@
+schema_version: 2
+numero: '1367'
+slug: thomas-pesquet-ne-sait-pas-revenir-sur-terre
+titre: Thomas Pesquet ne sait pas revenir sur Terre
+resume: Une catastrophe informatique détruit en 2021 les outils terrestres qui rendent possible un retour habité de l’ISS. La station fonctionne ; la civilisation qui l’assistait ne sait plus la ramener.
+date_divergence: 2021-07
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En juillet 2021, une catastrophe informatique mondiale rend illisibles ou douteux une partie des logiciels, télémétries, chaînes de certification et archives industrielles nécessaires aux opérations spatiales habitées. Les réseaux électriques et les administrations survivent, mais le savoir opérationnel, distribué entre sous-traitants, serveurs et équipes désormais privées de leurs outils, ne se reconstitue pas en quelques semaines.
+
+  L’ISS continue de fonctionner. Les astronautes ont des vivres, des systèmes redondants et des procédures de bord. Les capsules sont encore physiquement capables de rentrer. Mais, au sol, personne ne peut plus certifier une rentrée, calculer une trajectoire avec les données fiables disponibles, ni coordonner le sauvetage après l’atterrissage.
+
+  Thomas Pesquet « ne sait pas revenir sur Terre » parce que son nom finit par désigner le dernier maillon intact d’un système dont tout le reste s’est désagrégé. La question centrale devient celle de la reconstruction : combien de temps faut-il à une civilisation industrielle pour réapprendre une technologie qu’elle possédait la veille ? L’orbite sert de conservatoire involontaire à une modernité que la Terre doit rebâtir avant de pouvoir la récupérer.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  motifs:
+  - les-deux-pesquet

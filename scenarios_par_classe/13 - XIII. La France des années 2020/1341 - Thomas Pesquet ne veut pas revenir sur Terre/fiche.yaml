@@ -2,28 +2,49 @@ schema_version: 2
 numero: '1341'
 slug: thomas-pesquet-ne-veut-pas-revenir-sur-terre
 titre: Thomas Pesquet ne veut pas revenir sur Terre
-resume: Lors d’une mission orbitale, une avarie impose de réduire l’équipage lors du retour. Thomas Pesquet choisit de rester afin de maintenir la station en fonctionnement.
-date_divergence: '2025'
-precision_date: annee
+resume: Le 18 mai 2025, une avarie de l’ISS impose le retour de cinq astronautes sur six ; Thomas Pesquet reste seul pour sauver les systèmes de survie. Sa prolongation devient un conflit franco-européen sur la désorbitation de la station et l’asile politique dans l’espace.
+date_divergence: '2025-05-18'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Lors d’une mission orbitale, une avarie impose de réduire l’équipage lors du retour. Thomas Pesquet choisit de rester afin de maintenir la station en fonctionnement.
-
-
-  Les mois passent. Il transforme la station en laboratoire autonome, organise ses propres ravitaillements et refuse finalement les ordres de désorbitation. La France doit déterminer si un astronaute français peut demander l’asile politique dans l’espace.'
+premisse_complete: >-
+  Le 18 mai 2025, un fragment non catalogué endommage plusieurs redondances de la Station spatiale internationale et impose le retour de cinq astronautes sur six. Thomas Pesquet reste afin de maintenir les systèmes de survie et de remettre Columbus en service. Son séjour se prolonge : il transforme le laboratoire européen en programme de recherche à autonomie opérationnelle limitée, organise ses ravitaillements et conteste la privatisation de l’après-ISS. En 2028, puis lors de l’ordre de désorbitation de 2029, son refus de revenir force la France et l’Europe à distinguer devoir de protection, discipline de mission et droit d’asile, sans jamais faire de Columbus un territoire souverain.
+lieux_divergence:
+  - nom: Orbite terrestre basse — Atlantique Sud (point de passage représentatif)
+    pays: Espace extra-atmosphérique
+    latitude: -25.0
+    longitude: -20.0
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XIII
   periode: La France des années 2020
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes: [politique, scientifique, institutionnelle, infrastructurelle]
+  tonalites: [ambigue, tragique]
+entites:
+  personnages:
+    - Thomas Pesquet
+    - Claire Bonnet
+    - Marisol Reyes
+    - Marianne Duclos
+    - Élisabeth Dumas
 relations:
   variantes: []
   scenarios_apparentes:
   - thomas-pesquet-ne-peut-pas-revenir-sur-terre
 editorial:
+  question_centrale: >-
+    Jusqu’où un astronaute peut-il contester une décision légitime de sécurité sans transformer sa présence physique en droit de veto ?
+  singularite: >-
+    Une avarie ordinaire fait progressivement de Columbus un laboratoire autonome et d’un astronaute célèbre le test concret d’un droit de protection hors des territoires, sans imaginer une nation spatiale.
+  conflit_structurant: >-
+    Le devoir de préserver un homme isolé se heurte à l’obligation collective de désorbiter une infrastructure vieillissante et de ne pas laisser la célébrité gouverner la sécurité.
   motifs:
   - les-deux-pesquet
+  - etat-et-impossible

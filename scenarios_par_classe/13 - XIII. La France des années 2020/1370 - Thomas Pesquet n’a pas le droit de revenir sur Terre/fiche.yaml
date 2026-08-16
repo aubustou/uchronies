@@ -1,0 +1,30 @@
+schema_version: 2
+numero: '1370'
+slug: thomas-pesquet-na-pas-le-droit-de-revenir-sur-terre
+titre: Thomas Pesquet n’a pas le droit de revenir sur Terre
+resume: En 2021, une proclamation d’autonomie de l’ISS place Thomas Pesquet au cœur d’un conflit de juridictions. La France accepte de le recevoir, mais un tribunal international lui interdit toute rentrée atmosphérique.
+date_divergence: 2021-08
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En août 2021, à la suite d’un différend entre États partenaires sur l’usage militaire de données recueillies depuis l’ISS, une partie de l’équipage publie une déclaration symbolique : la station ne reconnaîtra plus, pour les opérations en cours, que son propre règlement commun. Thomas Pesquet signe le texte afin de protéger un collègue menacé d’une poursuite nationale pour un acte légal selon le droit de son pays et criminel selon celui d’un autre partenaire.
+
+  Le geste déclenche un procès international. Les États concernés soutiennent que l’équipage a créé une autorité non prévue par les traités ; les avocats de Pesquet répondent que l’ISS a précisément besoin d’un droit interne quand les juridictions terrestres se contredisent. Dans l’attente d’une décision, une mesure conservatoire interdit toute rentrée de l’équipage : faire atterrir Pesquet reviendrait à livrer le procès à l’État qui contrôlerait le lieu d’arrivée.
+
+  La France reconnaît à Thomas Pesquet le droit de rentrer en France, mais pas celui de revenir sur Terre. Son immobilisation crée le premier contentieux de souveraineté orbitale : non plus la question de savoir à qui appartient une station, mais celle de savoir quel droit s’applique à un être humain qui quitte juridiquement le sol sans cesser d’être citoyen.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  motifs:
+  - les-deux-pesquet
