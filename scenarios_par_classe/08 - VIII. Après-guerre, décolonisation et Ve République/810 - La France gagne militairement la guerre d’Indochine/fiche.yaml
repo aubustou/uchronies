@@ -1,0 +1,39 @@
+schema_version: 2
+numero: '810'
+slug: la-france-gagne-militairement-la-guerre-dindochine
+titre: La France gagne militairement la guerre d’Indochine
+resume: En mai 1954, l’intervention aérienne américaine sauve Diên Biên Phủ et brise les divisions régulières du Việt Minh.
+date_divergence: '1954-05'
+precision_date: mois
+lieux_divergence:
+- nom: Diên Biên Phủ, Viêt Nam
+  latitude: 21.386
+  longitude: 103.023
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En mai 1954, Dwight Eisenhower finit par autoriser l’opération Vautour :
+  l’aviation américaine frappe les batteries et les voies de ravitaillement qui
+  encerclent Diên Biên Phủ. La garnison française tient, puis est dégagée.
+
+  La défaite coûte au Việt Minh l’essentiel de ses divisions régulières. Privé
+  de cette force de manœuvre, Hô Chi Minh doit accepter un cessez-le-feu dicté
+  par Paris et Washington. Le régime de Bảo Đại conserve le Viêt Nam, tandis
+  que les conseillers et les bases françaises restent en Indochine.
+
+  Cette victoire est militaire, non politique. La France a évité le désastre de
+  1954 mais n’a pas résolu la question nationale vietnamienne : une guérilla
+  durable, soutenue depuis la Chine, oblige Paris à choisir entre une guerre
+  coloniale sans fin et une indépendance qu’elle n’a plus les moyens de refuser.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+relations:
+  variantes: []
+  scenarios_apparentes: []
