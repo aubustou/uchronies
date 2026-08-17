@@ -231,6 +231,11 @@ document.querySelectorAll('.carrousel-canon').forEach(carrousel=>{
   const suivant=carrousel.querySelector('[data-carrousel-suivant]');
   const position=carrousel.querySelector('.carrousel-position');
   if(!piste||!precedent||!suivant||!position||!diapositives.length) return;
+  for(let index=diapositives.length-1;index>0;index--){
+    const aleatoire=Math.floor(Math.random()*(index+1));
+    [diapositives[index],diapositives[aleatoire]]=[diapositives[aleatoire],diapositives[index]];
+  }
+  piste.append(...diapositives);
   let index=0;
   function positionDansPiste(diapositive) {
     return diapositive.getBoundingClientRect().left-piste.getBoundingClientRect().left+piste.scrollLeft;
