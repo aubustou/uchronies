@@ -236,6 +236,7 @@ document.querySelectorAll('.carrousel-canon').forEach(carrousel=>{
     [diapositives[index],diapositives[aleatoire]]=[diapositives[aleatoire],diapositives[index]];
   }
   piste.append(...diapositives);
+  piste.scrollLeft=0;
   let index=0;
   function positionDansPiste(diapositive) {
     return diapositive.getBoundingClientRect().left-piste.getBoundingClientRect().left+piste.scrollLeft;

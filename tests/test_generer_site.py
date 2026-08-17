@@ -426,6 +426,7 @@ class TestFiltrageFrise(unittest.TestCase):
         self.assertIn("data-carrousel-suivant", accueil)
         self.assertIn("document.querySelectorAll('.carrousel-canon')", script)
         self.assertIn("piste.append(...diapositives)", script)
+        self.assertIn("piste.scrollLeft=0", script)
         self.assertIn("function positionDansPiste(diapositive)", script)
         self.assertIn("Scénario développé", accueil)
         for precedent, suivant in (('id="canon"', 'id="parcours"'), ('id="parcours"', 'id="catalogue"')):
