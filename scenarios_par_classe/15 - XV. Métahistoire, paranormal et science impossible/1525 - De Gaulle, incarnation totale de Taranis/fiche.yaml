@@ -3,9 +3,10 @@ numero: '1525'
 slug: de-gaulle-incarnation-totale-de-taranis
 titre: De Gaulle, incarnation totale de Taranis
 resume: >-
-  En juin 1940, Charles de Gaulle devient un Taranis sans limites : la victoire
-  devient possible presque aussitôt, mais la République doit apprendre à vivre
-  sous la protection d’une arme vivante.
+  Le 17 juin 1940, Charles de Gaulle devient l’incarnation totale de Taranis :
+  sa foudre rend la reconquête possible, mais ne frappe qu’à partir de
+  renseignements humains et soumet la République au dilemme d’une arme qu’elle
+  ne peut pas désarmer.
 date_divergence: '1940-06-17'
 precision_date: jour
 lieux_divergence:
@@ -38,25 +39,49 @@ publication:
   statut: publie
   niveau_editorial: bibliotheque
   mise_en_avant: false
+  date_revision: '2026-08-17'
 classement:
   classe: XV
   periode: Métahistoire, paranormal et science impossible
   plausibilite: fantastique
-  echelle: europeenne
+  echelle: mondiale
   dominantes:
     - militaire
     - politique
     - religieuse
+    - institutionnelle
   tonalites:
     - epique
+    - ambigue
+    - tragique
 editorial:
-  question_centrale: Comment une République peut-elle demeurer libre lorsqu’un seul homme peut gagner toutes les guerres ?
-  singularite: Cette branche fait de de Gaulle une arme divine illimitée, et non l’hôte ambigu d’une puissance qui le dépasse.
-  conflit_structurant: La victoire précoce donne à la France la puissance, mais suspend durablement sa capacité à se gouverner sans sauveur.
+  question_centrale: >-
+    Comment une République peut-elle rester libre lorsqu’un seul homme peut
+    gagner une guerre sans que personne puisse le contraindre ?
+  singularite: >-
+    La foudre est totale, mais elle dépend de dossiers de renseignement, de
+    réseaux humains et de décisions de ciblage qui font de l’administration le
+    véritable contrepoids de l’incarnation.
+  conflit_structurant: >-
+    Pour limiter une arme vivante que nul ne peut désarmer, la France doit
+    rendre son usage public sans jamais pouvoir le soumettre entièrement au
+    droit.
   motifs:
     - incarnation-nationale
     - homme-providentiel
-    - incarnations-de-la-france
+    - retour-du-fondateur
+    - victoire-empoisonnee
+entites:
+  personnages:
+    - Charles de Gaulle
+    - Winston Churchill
+    - Philippe Pétain
+    - Félix Éboué
+    - Jean Moulin
+    - Adolf Hitler
+    - Joseph Staline
+    - Franklin D. Roosevelt
+    - Hô Chi Minh
 relations:
   variantes:
     - de-gaulle-incarnation-de-taranis

@@ -1,475 +1,654 @@
 # De Gaulle, incarnation totale de Taranis
+## Prologue — Une arme qui ne sait pas où frapper
 
-## Prologue — Le général qui crache des éclairs
+Le 18 juin 1940, Charles de Gaulle ne reçoit pas une inspiration, ni un signe susceptible d’être discuté. Il devient le lieu où agit Taranis. Les témoins ne disposent pas du vocabulaire pour le décrire.
 
-**Classe : XV. Métahistoire, paranormal et science impossible**
+Ils voient un homme qui reste Charles de Gaulle, avec sa fatigue, son orgueil, sa foi catholique et sa voix, mais autour duquel les fils téléphoniques crépitent. Ils voient surtout qu’il peut appeler un orage, éteindre un réseau et faire tomber la foudre sur un objectif qu’il connaît réellement. Cette dernière condition ne le rend pas faible.
 
+Elle rend la puissance dangereusement administrative. Un bataillon n’existe pour lui que si quelqu’un a fourni sa position, confirmé son identité et accepté la responsabilité de désigner une cible. Une gare, une caserne ou un poste de commandement ne sont pas des mots sur une carte.
+
+Ce sont des personnes, des bâtiments, des horaires, des risques pour les habitants voisins. Le miracle fait donc du renseignement, des transmissions, des cheminots, des agents de liaison et des préfets les organes d’une arme que nul État ne peut saisir. L’Appel du 18 Juin ne renverse pas seul la défaite.
+
+Il donne à ceux qui refusent cette défaite la preuve terrifiante qu’un combat demeure matériellement possible. La France sera libérée avant une grande partie de l’Europe. Mais elle découvrira que l’efficacité d’un sauveur ne lui apprend pas à se passer de lui.
 ---
-
-## Hypothèse directrice
-
-On reprend la même divergence que dans le premier scénario, mais en la radicalisant complètement.
-
-Dans cette branche alternative, **Charles de Gaulle ne devient pas seulement le vecteur d’une puissance mystérieuse** le 17 juin 1940 : il devient **l’incarnation totale de Taranis**, dieu gaulois du tonnerre. Il dispose **de tous ses pouvoirs, sans limite réelle** :
-
-* il commande les orages à volonté ;
-* il peut faire tomber la foudre sur n’importe quelle cible qu’il connaît ;
-* sa voix porte par les ondes, les fils, l’air et parfois directement dans les esprits ;
-* il peut **cracher des éclairs** et détruire hommes, machines, ponts, avions ou blindés ;
-* il est presque invulnérable ;
-* il ne vieillit plus normalement après sa métamorphose ;
-* il peut rendre les systèmes électriques et de communication inutiles à une échelle stratégique ;
-* sa présence inspire une terreur sacrée ou une ferveur quasi religieuse.
-
-En revanche, il **ne devient pas omniscient**. Il a besoin d’informations, de relais humains, d’organisations, d’armées, d’administrateurs. Cela ne limite pas sa puissance brute ; cela limite seulement sa capacité à frapper juste. Toute la politique de cette uchronie naît de là : **quand un homme peut presque tout, la seule vraie question devient ce qu’il choisit de ne pas faire**.
-
----
-
-# I. Le point de divergence
-
+# I. Le point de divergence — Londres, 17 juin 1940
 ## Le socle historique établi
 
-Le 17 juin 1940, la France s’effondre militairement. Le maréchal Pétain annonce qu’il faut cesser le combat. Charles de Gaulle, à Londres, prépare l’appel du 18 Juin pour inviter les Français à poursuivre la guerre aux côtés de l’Empire britannique.
+Le 17 juin 1940, le maréchal Philippe Pétain annonce à la radio qu’il faut cesser le combat et que le gouvernement demande les conditions d’un armistice. L’armistice franco-allemand n’est pas encore signé. Il le sera à Rethondes le 22 juin, puis entrera en vigueur quelques jours plus tard.
 
-Dans l’histoire réelle, cet appel est décisif symboliquement, mais limité dans son effet immédiat.
+Charles de Gaulle a gagné Londres le 17 juin. Sous-secrétaire d’État à la Guerre dans le gouvernement de Paul Reynaud, il veut convaincre les Britanniques et les Français que la guerre ne s’achève pas avec l’effondrement de l’armée métropolitaine. Le 18 juin, la BBC lui donne un créneau de parole.
 
-## La divergence : nuit du 17 au 18 juin 1940
+Dans le monde réel, peu de Français entendent directement cette émission. Sa puissance vient ensuite de ce qu’elle fonde une légitimité, un récit et une organisation. À cet instant, le général n’a ni armée, ni territoire, ni mandat unanimement reconnu.
 
-À Londres, alors qu’il travaille à son texte, de Gaulle est saisi d’une douleur brûlante à la gorge et à la poitrine. Des témoins voient des étincelles courir le long de ses doigts. Les vitres tremblent. Au-dessus de la ville, alors que les services météo n’avaient annoncé qu’un ciel couvert, un système orageux d’une violence exceptionnelle se forme.
+Winston Churchill lui accorde une tribune, non un blanc-seing. Les ministres britanniques veulent continuer la guerre contre l’Allemagne. Ils ne souhaitent pas pour autant qu’un officier français isolé engage le Royaume-Uni au nom de la France.
+## La soirée du 17 juin
 
-Dans le studio de la BBC, quelques minutes avant sa prise de parole, un technicien tente de lui régler le micro. De Gaulle ouvre la bouche pour reprendre une phrase, et **un jet d’électricité bleue** frappe le pupitre sans le consumer entièrement. L’homme recule, terrifié. De Gaulle lui-même comprend aussitôt qu’il n’est plus seulement un général : quelque chose de très ancien s’est incorporé à lui.
+Dans cette branche, de Gaulle travaille à Londres avec Geoffroy de Courcel et quelques Français arrivés de Bordeaux. Les bureaux provisoires sont trop étroits pour les cartes, les téléphones et la colère de ceux qui viennent de quitter la France. La pluie a cessé dans l’après-midi.
 
-Lorsqu’il parle le 18 juin, la diffusion n’emprunte pas seulement les ondes de la BBC. **Tous les appareils radio réglés ou non sur la BBC captent au moins un fragment du message**, de Casablanca à Clermont-Ferrand, de Dakar à Bruxelles, parfois jusque dans des véhicules allemands. Dans plusieurs cas, les postes éteints se rallument.
+Rien, dans les prévisions, n’annonce un orage. Peu après vingt-trois heures, les ampoules baissent. Les standards de Whitehall se mettent à sonner sans correspondant.
 
-L’effet moral est colossal.
-Mais l’effet physique l’est plus encore.
+Une odeur d’ozone entre par les fenêtres fermées. De Gaulle pose la main sur une carte de France. Il est pris d’une douleur qui lui coupe le souffle.
 
-Pendant qu’il prononce les mots « La flamme de la résistance française ne doit pas s’éteindre », la foudre frappe :
+Les témoins parlent plus tard d’une lumière blanche sous sa peau, puis d’un coup de tonnerre dont la vibration fait tomber les verres sans briser les vitres. Le général ne disparaît pas. Il ne parle pas avec une voix étrangère.
 
-* un centre de transmission allemand à Lille ;
-* une antenne de propagande à Paris ;
-* un dépôt de carburant saisi par la Wehrmacht près d’Orléans ;
-* un nœud ferroviaire utilisé pour redéployer les blindés vers l’ouest.
+Il se redresse et demande seulement si le texte est prêt. Sur le parquet, sous la table, les assistants découvrent le lendemain une marque noire en forme de roue irrégulière.
+## L’épreuve de Broadcasting House
 
-Les témoins ne peuvent plus parler de coïncidence.
+Le matin du 18 juin, les techniciens de Broadcasting House signalent des interférences inhabituelles. Les microphones saturent lorsque de Gaulle répète son allocution. Lorsqu’il lit un horaire de train britannique, rien ne se passe.
 
-La guerre vient de changer de nature.
+Lorsqu’il dit que la France peut continuer la guerre, les aiguilles des appareils sautent ensemble. Un ingénieur recommande d’annuler l’émission. De Gaulle refuse.
 
+Churchill, averti, ne donne ni bénédiction mystique ni ordre militaire. Il demande à ce que le général soit diffusé, sous surveillance de la BBC et sans que l’épisode soit annoncé à la presse britannique. La décision n’est pas généreuse.
+
+Elle est expérimentale. À l’heure de l’appel, la voix de de Gaulle traverse les ondes de la BBC. Elle apparaît aussi, par fragments, sur des postes réglés sur d’autres stations en France, en Belgique, en Afrique du Nord et dans certains véhicules de la Wehrmacht.
+
+Les auditeurs n’entendent pas tous les mêmes mots. Beaucoup n’entendent qu’un brouillage et un grondement. Mais le message principal est suffisamment net : la défaite n’oblige pas la France à sortir de la guerre.
+
+Au même moment, quatre installations allemandes dont les coordonnées ont été réunies par les Britanniques cessent de fonctionner. Un relais radio près de Lille brûle. Un dépôt de carburant réquisitionné près d’Orléans prend feu.
+
+Deux nœuds téléphoniques militaires s’éteignent. Un train de transmissions est immobilisé sans que les voyageurs civils des voies voisines soient atteints. Ce ne sont pas des frappes assez vastes pour arrêter la campagne.
+
+Elles sont assez précises pour rendre toute explication ordinaire intenable.
+## Ce que de Gaulle comprend
+
+Dans la nuit qui suit, de Gaulle demande que l’on recommence. On lui soumet une série de cibles fictives. Il ne produit rien.
+
+On lui montre ensuite une photographie aérienne et le plan d’un pylône utilisé par l’armée allemande. Il peut décrire le métal, les transformateurs, les fils et le terrain alentour comme s’il y était. Quand il désigne le pylône, un éclair l’abat.
+
+La leçon est immédiate. Taranis ne lui donne ni vue à travers les murs ni connaissance des intentions ennemies. Il faut un nom, une image, une carte, un témoin ou une information assez concrète pour que la cible devienne présente à son esprit.
+
+Le pouvoir frappe fort. Il ne trouve pas tout seul ce qu’il faut frapper. De Gaulle demande que personne ne parle encore de dieu.
+
+Churchill préfère parler d’un « phénomène stratégique ». Les Français de Londres comprennent déjà que le mot choisi ne changera pas le problème. Un homme qui peut arrêter les communications d’un adversaire devient une autorité avant même d’avoir conquis un bureau.
 ---
+# II. Juin-novembre 1940 — Faire exister une France qui combat
+## L’armistice et la concurrence des légitimités
 
-# II. Juin-décembre 1940 : la guerre du Tonnerre commence
+L’armistice est signé le 22 juin malgré les perturbations causées par les premières interventions de de Gaulle. Le gouvernement de Vichy conserve donc, dans un premier temps, une administration, une police, une flotte et l’obéissance d’une grande part de l’Empire. La foudre ne dissout pas les dossiers, les loyautés et les peurs accumulées depuis la défaite.
 
-## 1. Churchill comprend qu’il n’a pas seulement trouvé un allié
+Pétain peut encore dire qu’il protège les Français d’une guerre perdue. Cette promesse reste intelligible pour des familles sur les routes de l’exode et pour des fonctionnaires qui n’ont reçu aucune instruction de Londres. Mais elle cesse d’être la seule promesse disponible.
 
-Winston Churchill réagit d’abord comme un homme d’État pragmatique : il veut savoir si le phénomène se reproduit. On lui organise une démonstration discrète. Dans une carrière isolée, on dispose plusieurs carcasses de camion et une vieille pièce d’artillerie. De Gaulle, sombre, demande si cette comédie est nécessaire. Churchill répond que oui.
+Chaque fois qu’une transmission allemande est interrompue après un appel gaulliste, la question devient concrète. Qui, de Vichy ou de Londres, possède encore la capacité de défendre le pays ? La réponse ne convainc pas tout le monde.
 
-Le général se tourne vers la cible, inspire, et **crache un arc électrique blanc** qui pulvérise l’affût du canon. Quelques secondes plus tard, un orage local se forme au-dessus du site et foudroie les autres carcasses avec une précision anormale.
+Elle empêche seulement l’armistice de clore le débat.
+## Churchill et le Bureau des cibles
 
-Churchill, cigare à la main, conclut :
-— *Nous avons trouvé mieux qu’un escadron. Nous avons trouvé un problème historique.*
+Churchill veut employer la puissance nouvelle contre la Luftwaffe et les ports allemands. De Gaulle refuse d’être placé sous commandement britannique comme une pièce d’artillerie. Les deux hommes concluent un arrangement précaire.
 
-Il a raison. De Gaulle est une arme absolue, mais aussi un problème insoluble pour toute diplomatie future.
+Une cellule franco-britannique recueille les renseignements et prépare les dossiers de cible. Elle ne peut pas déclencher la foudre. De Gaulle seul décide de l’usage de sa puissance.
 
-## 2. L’armistice existe, mais son autorité est immédiatement minée
+La cellule s’installe près des premiers services de la France libre. Elle prend rapidement le nom de Bureau des cibles, que ses adversaires traduiront plus tard par « les yeux du Tonnerre ». Les officiers y apprennent une discipline que la guerre ordinaire ne leur imposait pas.
 
-Pétain signe tout de même l’armistice, car l’appareil d’État français suit encore sa logique propre. Mais son autorité est désormais rongée par deux faits :
+Une information non recoupée peut conduire à la destruction d’un bâtiment civil. Une carte trop ancienne peut faire frapper un lieu abandonné. Un saboteur désireux de régler un compte peut transformer une dénonciation en arrêt de mort.
 
-* il prétend protéger la France alors que **de Gaulle démontre publiquement qu’on peut encore combattre** ;
-* il ne peut rien opposer à des phénomènes que ses partisans qualifient de diaboliques ou de frauduleux, alors que tout le monde les voit.
+Le miracle ne supprime pas le brouillard de la guerre. Il en fait une question de responsabilité nominative.
+## Mers el-Kébir évité, sans confiance retrouvée
 
-Des préfets, des officiers coloniaux, des marins, des ingénieurs des PTT et des radios locales commencent à rallier la France libre non seulement par conviction politique, mais parce qu’ils pensent que **l’histoire a choisi son camp**.
+Le 3 juillet, la crise de Mers el-Kébir approche comme dans l’histoire réelle. La Royal Navy veut empêcher que les grands bâtiments français soient utilisés par l’Allemagne. Les officiers français refusent de voir dans l’ultimatum britannique une garantie suffisante.
 
-## 3. Mers el-Kébir n’a pas lieu
+De Gaulle ne peut pas résoudre leur rivalité de loyauté par une injonction radiophonique. Il connaît cependant les unités présentes, les batteries et la proximité des marins français avec les pièces britanniques. Lorsque les délais expirent, il éteint simultanément les liaisons de tir des deux escadres.
 
-Historiquement, le 3 juillet 1940, les Britanniques attaquent la flotte française à Mers el-Kébir pour l’empêcher de tomber aux mains de l’Allemagne.
+Les systèmes de direction de feu deviennent inutilisables. Les navires restent armés. Ils ne peuvent plus coordonner une salve.
 
-Dans cette branche, de Gaulle empêche la tragédie.
+Churchill furieux comprend que tirer à l’aveugle contre la flotte française, sous un ciel que de Gaulle peut changer, risque désormais une guerre publique avec le seul Français qui combat l’Allemagne. L’amiral Darlan obtient, après deux jours de négociations, un compromis humiliant mais non sanglant. Une partie des bâtiments gagne Dakar et Casablanca sous contrôle français.
 
-Alors que les négociations s’enlisent, un orage se forme d’un seul coup sur la rade. De Gaulle, resté à Londres, apparaît à la radio de tous les bâtiments, français comme britanniques. Quand les artilleurs britanniques s’apprêtent à tirer, un éclair frappe la mer entre les escadres, soulevant une colonne d’eau gigantesque. Puis de Gaulle parle : il ordonne aux commandants français de gagner les ports d’Afrique occidentale sous garantie de neutralité immédiate, et aux Britanniques de suspendre le feu.
+Le combustible et les munitions sont placés sous inventaire conjoint. Les équipages qui refusent toute coopération avec les Britanniques sont laissés libres de rejoindre Vichy. Le compromis ne fait pas de la flotte une force gaulliste.
 
-Quand un officier français hostile hurle qu’il n’obéira pas, **de Gaulle projette par la radio un craquement si puissant que tous les systèmes de tir du navire se volatilisent**.
+Il évite le massacre et prive Vichy du puissant grief anti-britannique que Mers el-Kébir lui aurait offert. Il crée aussi une suspicion durable à Londres. Les Britanniques ont vu de Gaulle empêcher une décision de guerre par la seule démonstration de sa puissance.
+## L’Empire ne bascule pas d’un bloc
 
-La flotte française ne rallie pas toute la France libre dans l’instant, mais elle n’est pas détruite. C’est capital. Cela évite l’immense ressentiment anti-britannique que Mers el-Kébir avait nourri dans notre histoire.
+Au Tchad, Félix Éboué continue de jouer un rôle décisif. Son ralliement n’est pas le produit d’un éclair à distance. Il dépend de ses choix, de l’appui d’officiers comme Leclerc et de l’intérêt stratégique d’un territoire frontalier de la Libye italienne.
 
-## 4. La bataille d’Angleterre devient une défaite allemande nette
+Les messages gaullistes y parviennent mieux qu’en histoire réelle. Ils ne remplacent pas les réunions d’officiers, les promesses faites aux tirailleurs et les calculs des gouverneurs. Le Cameroun, le Moyen-Congo et l’Oubangui-Chari rallient rapidement la France libre.
 
-À partir de juillet 1940, chaque grand raid de la Luftwaffe est accueilli par des **couloirs d’orages artificiels** au-dessus de la Manche et du sud de l’Angleterre. Les avions allemands voient leurs instruments s’affoler ; des escadrilles entières tombent frappées par la foudre ou déportées par des vents brutaux. De Gaulle n’agit pas seul : la RAF continue la bataille. Mais il en change l’échelle.
+Le Gabon résiste d’abord. L’Afrique occidentale française hésite, notamment parce que les autorités locales craignent une occupation britannique sous prétexte de guerre. De Gaulle refuse de foudroyer les garnisons françaises qui lui sont hostiles.
 
-L’opération *Sealion* cesse d’être seulement improbable : elle devient absurde.
+Il a besoin d’une assise politique, pas d’un empire conquis par un dieu parisien depuis Londres. La présence de la flotte préservée à Dakar change néanmoins le rapport de force. À l’automne, une conférence de gouverneurs et de représentants militaires accepte une neutralité armée favorable aux convois alliés, puis un ralliement progressif.
 
-Pour Berlin, de Gaulle cesse d’être un chef dissident. Il devient **un facteur stratégique majeur**, au même titre que la Royal Navy ou l’industrie américaine.
+Les chefs africains et les soldats colonisés ne deviennent pas pour autant des sujets libres. Ils découvrent surtout que la métropole a besoin d’eux pour redevenir une puissance. Cette dette nourrira toute l’après-guerre.
+## La bataille d’Angleterre, avec une limite
 
+La Luftwaffe ne peut pas être détruite par un geste. De Gaulle ignore la position de chaque appareil et sa foudre ne distingue pas automatiquement un avion ennemi d’un avion allié dans les nuages. La RAF fournit les radars, les observateurs, les escadrilles et les tableaux de situation.
+
+Le Bureau des cibles lui transmet les axes de raid et les concentrations de bombardiers. Au-dessus de la Manche, de Gaulle forme des fronts orageux qui désorganisent les raids les plus massifs. Les instruments décrochent.
+
+Les formations se dispersent. Quelques appareils sont frappés. D’autres se perdent ou rentrent sans avoir atteint leurs objectifs.
+
+Les chasseurs britanniques remportent toujours leurs combats. Ils les remportent avec moins de pression sur leurs aérodromes et une marge nouvelle pour apprendre. À Berlin, l’invasion de l’Angleterre devient moins plausible encore.
+
+Hitler ne renonce pas parce qu’il craint une divinité gauloise. Il renonce parce que les pertes, les pannes et l’incertitude rendent le risque politique disproportionné.
 ---
+# III. Décembre 1940-juin 1941 — Les yeux de la foudre
+## Une organisation de renseignement accélérée
 
-# III. 1941 : de Gaulle libère la France plus vite qu’on ne libère un pays
+La France occupée devient le premier enjeu du Bureau des cibles. Les Britanniques fournissent des liaisons radio, des avions et des méthodes de sécurité. Les Français libres apportent les contacts familiaux, administratifs et militaires que Londres ne possède pas.
 
-## 1. La France occupée devient ingouvernable
+Les réseaux naissants découvrent un usage inédit de leurs informations. Un plan de dépôt ne sert plus seulement à préparer un sabotage. Il peut rendre un dépôt vulnérable à une frappe qui ne nécessite ni explosif ni équipe sur place.
 
-Là est le premier grand tournant politique.
+Cette efficacité attire des volontaires. Elle attire aussi les imprudents. Des réseaux se constituent trop vite, sans cloisonnement.
 
-De Gaulle ne peut pas être partout physiquement, mais il peut frapper partout où on lui signale une cible importante. Cela oblige la France libre et les Britanniques à construire très tôt des réseaux efficaces de renseignement. Le BCRA se développe à une vitesse inédite. Les résistants n’ont plus seulement pour tâche de saboter ou d’informer : ils deviennent **les yeux du dieu-général**.
+La Gestapo comprend que les pannes sont précédées de messages codés, de photographies et de reconnaissances. À Paris, à Lyon et dans le Nord, des agents sont arrêtés parce qu’ils ont voulu raconter trop précisément ce qu’ils avaient vu. Le pouvoir de de Gaulle sauve des opérations.
 
-À partir de janvier 1941, on assiste à une suite de frappes fulgurantes :
+Il tue aussi des résistants qui ont cru que le miracle garantissait leur sécurité.
+## Le premier échec moral
 
-* des trains militaires allemands sont pulvérisés sur les grands axes nord-sud ;
-* des états-majors de la Feldgendarmerie brûlent de l’intérieur ;
-* les centrales téléphoniques utilisées par l’occupant sautent ;
-* les stations radio de propagande de Vichy sont régulièrement réduites au silence ;
-* des colonnes blindées traversant certaines routes sont découpées par la foudre.
+En février 1941, un informateur affirme qu’un état-major allemand s’est installé dans une école de la banlieue rouennaise. La photographie paraît bonne. Le réseau qui la transmet est récent.
 
-Les Allemands peuvent encore tenir les villes, mais ils ne maîtrisent plus réellement le territoire.
+Le Bureau des cibles demande un second contrôle. De Gaulle, qui vient de voir partir un convoi vers l’est, juge le délai intolérable. Il frappe.
 
-## 2. Première scène décisive : Chartres, mars 1941
+L’état-major a quitté l’école quelques heures auparavant. Le bâtiment abrite alors une équipe allemande de transmissions, des employés français contraints et des familles réfugiées dans le sous-sol. La foudre ne produit pas le feu de tempête attendu.
 
-Chartres devient l’un des épisodes fondateurs de la légende.
+Elle met le toit à bas et fait des morts. La censure de Vichy exploite aussitôt la catastrophe. Elle présente les victimes françaises comme les premières victimes du « général des Anglais ».
 
-Une garnison allemande s’est retranchée dans plusieurs bâtiments publics. Les résistants locaux déclenchent une insurrection prématurée. Les Allemands prennent des otages et menacent de fusiller cent civils si la ville ne se rend pas.
+De Gaulle ne dément pas les morts. Il exige que le dossier entier soit conservé et interdit toute frappe en France sans deux confirmations indépendantes, sauf bataille immédiatement engagée. La règle ne rend pas le dispositif propre.
 
-De Gaulle, prévenu depuis Londres, se tait pendant quelques secondes, puis demande :
-— *Les otages sont-ils encore vivants ?*
-On lui répond oui.
+Elle lui donne au moins une mémoire et des contradicteurs.
+## Vichy change de langage
 
-Il ferme les yeux. Au-dessus de Chartres, par temps clair, un orage surgit. Les éclairs frappent **uniquement** les positions allemandes : mairie occupée, poste radio, dépôt de munitions, camions dans la cour. Les soldats encore debout s’enfuient en croyant voir descendre sur eux un jugement divin.
+Vichy ne peut plus prétendre que les phénomènes sont inventés. Il choisit de les appeler païens, britanniques, puis criminels. Les autorités collaborationnistes affirment que de Gaulle veut livrer les catholiques à un culte druidique.
 
-Les otages survivent. La ville se soulève. Cet épisode fait plus pour le mythe gaulliste que des milliers d’affiches.
+Une partie de l’épiscopat conserve une prudence méfiante. Des prêtres proches de la Résistance répondent qu’aucun prodige ne dispense un citoyen d’agir selon sa conscience. Le débat religieux devient un débat d’ordre public.
 
-## 3. Vichy bascule dans la guerre religieuse
+Des groupes taranistes apparaissent dans les villes libres d’Afrique. Ils portent une roue à huit rais et revendiquent le droit de saluer de Gaulle comme un dieu national. Le général fait retirer leurs affiches des bâtiments officiels.
 
-Vichy comprend qu’il ne peut plus gagner politiquement. Il se replie sur le langage du salut moral. La propagande décrit de Gaulle comme un sorcier païen, un châtiment, un faux prophète. Une partie de l’épiscopat reste fidèle à Pétain ; une autre se dérobe ; quelques prêtres entrent en résistance en affirmant que **Dieu peut très bien laisser un vieux dieu vaincu servir une cause juste**.
+Il ne fait pas arrêter leurs fidèles. Son geste ne satisfait personne. Les dévots y voient une coquetterie du dieu.
 
-Le régime se raidit, multiplie les procès, et cherche à convaincre les Français que l’ordre, même humilié, vaut mieux qu’une délivrance portée par l’irrationnel. Mais à mesure que la puissance de de Gaulle se manifeste, **l’argument de la prudence devient inaudible**.
+Les républicains y voient une interdiction impuissante.
+## Le théâtre méditerranéen
 
-## 4. L’Empire rallie presque en bloc
+La puissance de Taranis favorise les convois alliés, mais ne transforme pas le désert en boulevard. Les colonnes italiennes et allemandes en Libye peuvent être frappées lorsqu’elles sont localisées. Elles se dispersent, roulent de nuit et utilisent de faux parcs de véhicules.
 
-Afrique équatoriale, Afrique occidentale, Levant, Pacifique : presque partout, les hésitations disparaissent vite. Personne ne veut se retrouver du côté de l’homme qui a choisi l’armistice contre celui qui commande les cieux.
+Chaque renseignement fourni par des éclaireurs du Tchad ou par la RAF devient plus précieux. Leclerc peut avancer vers Koufra avec un soutien matériel meilleur. Il doit toujours franchir des milliers de kilomètres, économiser l’eau, réparer les camions et commander des hommes venus de mondes coloniaux très différents.
 
-Les ralliements ne sont pas tous sincères. Beaucoup sont opportunistes. De Gaulle le sait et s’en agace. Mais il en tire le moyen matériel de refaire un État français combattant beaucoup plus solide qu’en histoire réelle.
+La victoire de Koufra, au printemps 1941, est moins isolée qu’en histoire réelle. Elle ne doit rien à une place forte foudroyée de loin. De Gaulle brouille les communications italiennes au moment de l’assaut.
 
+Les troupes de Leclerc prennent le fort. Le serment de ne déposer les armes qu’à Strasbourg conserve alors une force moins prophétique qu’organisatrice. Il relie la foudre de Londres au travail concret d’une armée française en reconstruction.
+## Le problème allemand
+
+Les services allemands créent des groupes mêlant ingénieurs, météorologues, spécialistes des communications et agents de la SS. Himmler finance aussi des recherches ésotériques dont l’utilité militaire reste nulle. Leurs meilleurs résultats sont prosaïques.
+
+Ils enterrent davantage de câbles, multiplient les postes de commandement, émettent de faux messages et déplacent les unités sans annoncer leurs nouveaux emplacements. La réaction allemande ne neutralise pas de Gaulle. Elle augmente le coût du renseignement allié.
+
+Un adversaire qui ne sait plus où se trouve son ennemi ne peut pas lui demander la foudre. En juin 1941, Hitler décide néanmoins d’attaquer l’Union soviétique. Il pense qu’une victoire à l’est donnera au Reich la profondeur et les ressources qui lui manquent.
+
+Il pense aussi que les Britanniques finiront par se lasser d’un allié français devenu ingérable. Les deux calculs se révéleront faux, mais pas aussitôt.
 ---
+# IV. Juin-décembre 1941 — Une guerre mondiale, pas une guerre française
+## Barbarossa sous des communications fragiles
 
-# IV. 1941-1943 : la guerre mondiale sous domination gaullienne
+L’invasion de l’Union soviétique commence malgré les efforts alliés. De Gaulle peut frapper certains centres de transmissions, des dépôts de carburant et des ponts identifiés par photographie aérienne. Il ne peut pas fermer le front de l’Est depuis Londres.
 
-## 1. Hitler tente de comprendre, puis de survivre
+Les divisions allemandes continuent de massacrer, d’avancer et d’encercler. Les premiers mois de la guerre à l’est restent une catastrophe soviétique. La Wehrmacht est simplement moins fluide.
 
-Berlin mobilise savants, occultistes, ingénieurs, SS, archéologues et météorologues. Himmler rêve de retrouver une réponse germanique au dieu gaulois. Göring promet des armes anti-foudre. Aucun programme n’aboutit.
+Ses trains sont déroutés plus souvent. Ses dépôts doivent être éloignés. Ses officiers parlent davantage par messagers et moins par radio.
 
-Le problème nazi n’est pas l’incompréhension théorique ; c’est l’asymétrie politique. Même si l’on admet que de Gaulle est une incarnation divine, **que faire contre lui ?**
+Joseph Staline ne fait pas confiance à la France libre. Il accepte cependant l’échange de renseignements parce que le phénomène réduit la pression allemande sur ses armées. Ce partenariat demeure tactique.
 
-On ne peut ni l’assassiner, ni le bombarder, ni l’intimider.
+Moscou refuse que de Gaulle définisse les objectifs politiques d’une guerre menée principalement sur le sol soviétique.
+## Roosevelt ne se laisse pas impressionner
 
-Hitler en vient donc à une stratégie classique de tyran : aller plus vite que le désastre. Il espère qu’une victoire éclair contre l’URSS, en 1941, créera un empire continental tellement vaste que même la foudre française n’empêchera pas son triomphe.
+Franklin Roosevelt suit les rapports britanniques avec attention. Il ne transforme pas la puissance française en réponse à l’isolationnisme américain. Pour une partie de l’opinion des États-Unis, l’épisode confirme au contraire qu’il faut éviter les querelles des puissances européennes et leurs mythes.
 
-## 2. Barbarossa est lancée, mais sous un ciel français
+Roosevelt veut des données. Il dépêche des observateurs, puis obtient que le Bureau des cibles transmette des comptes rendus techniques aux services américains. De Gaulle accepte parce qu’il a besoin du matériel américain.
 
-L’invasion de l’URSS a bien lieu, mais dans des conditions profondément dégradées pour le Reich. Depuis des mois, de Gaulle frappe :
+Il refuse toute tutelle scientifique. La coopération produit un paradoxe. Plus les Américains contribuent à localiser les objectifs et à ravitailler les forces françaises, plus la foudre devient efficace.
 
-* les usines d’aviation ;
-* les triages ferroviaires du Reich ;
-* les dépôts pétroliers ;
-* certaines concentrations de troupes ;
-* les nœuds de communication entre Berlin et les armées.
+Plus elle devient efficace, plus Washington s’inquiète de la dépendance future de l’Europe à un individu français.
+## L’entrée du Japon en guerre
 
-Il ne peut pas tout empêcher. L’offensive allemande reste immense. Mais elle n’a plus la fluidité historique de l’été 1941.
+Le 7 décembre 1941, le Japon attaque Pearl Harbor. L’événement ne disparaît pas parce que l’Europe connaît un miracle. Il engage les États-Unis dans une guerre qui dépasse définitivement le continent européen.
 
-Staline, d’abord méfiant à l’idée d’un « dieu bourgeois français », doit se rendre à l’évidence : l’existence de de Gaulle favorise objectivement l’URSS. Moscou ouvre donc un canal tactique avec la France libre, sans rien céder idéologiquement.
+De Gaulle ne peut pas frapper la flotte japonaise à l’aveugle à l’autre bout du monde. Les observateurs navals américains constatent cependant qu’avec une position, une description et une liaison radio fiable, la foudre peut rendre un navire vulnérable sans couler toute une escadre. L’état-major américain demande une coopération.
 
-Dès l’automne 1941, la Wehrmacht est moins avancée qu’en réalité. La prise de Moscou devient hors de portée bien plus tôt.
+De Gaulle pose une limite politique. Il ne mettra pas sa puissance sous commandement américain. Il peut décider d’aider contre le Japon parce que la France est en guerre et parce que les possessions françaises d’Asie sont menacées.
 
-## 3. Deuxième scène décisive : la nuit de Cologne, septembre 1941
+Il ne sera pas une arme louée à une alliance. Cette exigence irrite Washington. Elle donne à la France libre une importance qu’elle n’aurait jamais eue sans son réseau impérial et sans la puissance qui l’accompagne.
+## La preuve que le renseignement gouverne
 
-La RAF bombarde Cologne. Les pertes sont lourdes. Churchill et l’état-major britannique envisagent d’intensifier le bombardement de zones urbaines. De Gaulle, lui, veut frapper les structures du régime et non les populations en masse.
+En décembre, une attaque japonaise contre un convoi allié est signalée trop tard. Les coordonnées transmises à Londres sont inexactes. De Gaulle fait tomber l’orage à plusieurs dizaines de kilomètres de la flotte ennemie.
 
-Une nuit de septembre, après une discussion violente avec Churchill, il quitte la salle, traverse la cour, lève la tête vers les nuages et murmure :
-— *Puisque je puis atteindre les tyrans, je n’ai pas le droit de brûler les peuples à leur place.*
+Le convoi est touché. Le désastre est moins grand que dans les prévisions les plus sombres, mais il montre que la distance ne suffit pas à rendre la puissance souveraine. À Londres, les amiraux réclament un contrôle permanent des dossiers.
 
-Quelques heures plus tard, un orage d’une précision inhumaine ravage :
-
-* le siège local du parti nazi ;
-* les ateliers ferroviaires utilisés par la Wehrmacht ;
-* les centres de communication et de DCA.
-
-Les quartiers civils sont relativement épargnés. L’épisode convainc Londres que de Gaulle peut faire ce que le bombardement stratégique promet sans savoir le faire : **décapiter la machine de guerre sans tout anéantir autour**.
-
-Churchill y voit un atout immense ; Harris, un camouflet.
-
-## 4. L’extermination des Juifs est freinée, non empêchée d’emblée
-
-C’est l’un des points les plus sensibles de cette chronologie.
-
-Le pouvoir illimité de de Gaulle **ne supprime pas automatiquement le crime nazi**. Il ne sait pas tout tout de suite. Les massacres à l’Est commencent malgré lui. Les déportations se mettent en place. L’antisémitisme d’État en Europe demeure.
-
-Mais l’existence de frappes ciblées sur les infrastructures allemandes rend le système d’extermination plus fragile. À partir du moment où les réseaux polonais et juifs transmettent des informations plus précises, de Gaulle fait détruire :
-
-* des voies ferrées menant à certains centres de mise à mort ;
-* des dépôts de carburant de la SS ;
-* plusieurs quartiers généraux d’Einsatzgruppen ;
-* des installations d’extermination en construction ou en extension.
-
-Il sauve ainsi des centaines de milliers de vies, peut-être davantage. Il n’empêche pas la Shoah, mais il en brise plus tôt les rouages logistiques. Le monde d’après-guerre retiendra longtemps cette question atroce : **combien de morts une puissance divine aurait-elle pu empêcher si l’on avait su plus tôt, ou voulu croire plus tôt ?**
-
+À Brazzaville, les responsables français demandent que les renseignements venus de territoires colonisés ne soient pas réquisitionnés sans discussion. À Washington, Roosevelt comprend que la véritable rareté n’est pas le tonnerre. C’est la capacité de désigner correctement le monde.
 ---
+# V. Janvier-octobre 1942 — Libérer la France, administrer la ruine
+## Le choix d’un retour précoce
 
-# V. 1942-1943 : la France est libérée avant l’Europe, et l’Europe avant son histoire
+L’état-major allié hésite à ouvrir un front en France dès 1942. Les Américains sont encore en apprentissage. Les Britanniques préfèrent la Méditerranée.
 
-## 1. Le retour en métropole
+Les Français libres veulent un symbole qui mette fin à la concurrence de Vichy. De Gaulle leur rappelle que la métropole ne peut pas être libérée par des éclairs sans ports, camions, munitions, hôpitaux et administrations. La décision retenue est plus limitée qu’un débarquement général.
 
-Au printemps 1942, la présence allemande dans la moitié occidentale de la France est déjà militairement coûteuse et psychologiquement insupportable. Les résistances locales se coordonnent mieux ; les réseaux administratifs basculent ; les unités allemandes redoutent chaque déplacement.
+Des forces françaises d’Afrique, des unités britanniques et des moyens américains préparent une opération sur le littoral méditerranéen. Leur objectif initial est de créer une tête de pont, de rallier les autorités françaises disponibles et de couper les liaisons allemandes vers le sud. Les réseaux de Résistance reçoivent une mission plus dure qu’un appel au soulèvement.
 
-De Gaulle décide alors un geste symbolique et opérationnel : **revenir en France occupée**.
+Ils doivent identifier les postes de commandement, recenser les garnisons, repérer les abris civils et préparer les mairies à fonctionner le lendemain. Jean Moulin insiste sur ce dernier point. Une ville sans préfet, sans rationnement et sans police contrôlée par une autorité légale n’est pas libérée.
 
-Il débarque clandestinement sur la côte bretonne avec un petit groupe. Les Allemands sont immédiatement alertés. Une compagnie motorisée converge. De Gaulle s’avance seul sur une route encaissée, fait face à la colonne, et **crache trois éclairs successifs** : le premier coupe les moteurs, le deuxième fait exploser les munitions, le troisième frappe l’officier de tête.
+Elle est seulement vide de son occupant.
+## L’opération Mistral
 
-Les survivants fuient.
+L’opération commence le 14 mai 1942, sur une côte préparée depuis des semaines. La météo réelle est médiocre. De Gaulle ne l’améliore pas à volonté.
 
-La scène se répand comme une révélation. Le libérateur n’est plus seulement une voix lointaine : il marche de nouveau sur la terre de France.
+Il forme un plafond orageux assez dense pour gêner les observateurs allemands, mais pas assez violent pour empêcher les péniches alliées de débarquer. Au moment décisif, les batteries dont les plans ont été confirmés sont neutralisées. Certaines sont touchées par la foudre.
 
-## 2. Paris, novembre 1942
+D’autres sont prises par des commandos parce que leur position a été mal établie et que de Gaulle refuse de frapper près des villages. Le combat est bref sur quelques plages et violent autour des routes. Les unités françaises venues d’Afrique du Nord jouent un rôle essentiel.
 
-La Libération de Paris intervient presque deux ans plus tôt que dans notre histoire. Elle ne ressemble ni à une bataille classique ni à un débarquement.
+Elles ne sont pas des figurants de la légende gaullienne. Elles portent les premières semaines de la reconquête, avec des hommes qui demandent déjà pourquoi l’égalité promise dans la guerre ne vaut pas pour tous les citoyens de l’Empire.
+## Vichy, l’Allemagne et la zone libre
 
-À mesure que de Gaulle approche de l’Île-de-France, les réseaux électriques de l’occupant tombent les uns après les autres. Les résistants se soulèvent. Une partie de la police parisienne retourne sa veste bien plus tôt, estimant qu’il vaut mieux se ranger du côté de l’avenir.
+L’Allemagne réagit en occupant le reste du territoire français plus tôt que dans notre histoire. Pétain et Pierre Laval veulent conserver une marge de décision. Berlin ne leur laisse presque rien.
 
-Le commandement allemand reçoit l’ordre de tenir. Mais ses radios meurent, ses véhicules brûlent, ses dépôts sautent. Lorsque de Gaulle entre dans Paris, un orage enveloppe la capitale. Les témoins voient les éclairs se concentrer sur les bâtiments militaires allemands et les nids de mitrailleuses.
+Les administrations de Vichy se divisent. Certains préfets sabotent les ordres de réquisition. D’autres continuent à livrer les listes et les prisonniers parce qu’ils pensent que l’État, même réduit, doit obéir.
 
-Cette libération précipitée a trois conséquences décisives :
+De Gaulle refuse de frapper les bâtiments des préfectures. Il veut que les fonctionnaires choisissent une autorité, pas qu’ils soient remplacés par la peur d’une force surnaturelle. Cette retenue coûte du temps.
 
-1. Vichy n’a plus qu’une existence résiduelle ;
-2. la France redevient très tôt une puissance politique active ;
-3. les Alliés comprennent que l’après-guerre ne se fera pas sans de Gaulle, et peut-être pas contre lui.
+Elle évite aussi de faire de la Libération une purge déclenchée depuis le ciel.
+## Paris ne tombe pas en un éclair
 
-## 3. Hitler meurt en 1943
+L’avance alliée vers le nord est lente. Les chemins de fer français sont dégradés par l’occupation, les sabotages et les frappes déjà conduites. Les Allemands déplacent les unités par petits convois et se servent de la population comme écran lorsque les renseignements le leur permettent.
 
-Le troisième grand tournant survient au début de 1943.
+De Gaulle ne peut plus ignorer que sa puissance encourage certains chefs ennemis à rapprocher volontairement les civils de leurs installations. Le Bureau des cibles crée une commission civile. Des maires clandestins, des médecins et des représentants de la Résistance peuvent suspendre une frappe lorsque la densité de population rend le risque insupportable.
 
-Les renseignements alliés, les réseaux allemands hostiles au régime et les services français recoupent enfin avec précision plusieurs déplacements de Hitler. De Gaulle hésite. A-t-il le droit de tuer lui-même un chef d’État, même criminel, par un acte de puissance divine ? René Cassin lui répond que la question n’est déjà plus juridique mais civilisationnelle.
+La décision exaspère des combattants qui veulent aller vite. Elle sauve Paris d’une bataille livrée à coups de centrales électriques et de dépôts urbains. En septembre, les réseaux parisiens prennent le contrôle de plusieurs services municipaux.
 
-En février 1943, lors d’une réunion au quartier général de la Wolfsschanze, **une tempête hivernale anormale** frappe le complexe. Plusieurs bunkers tiennent ; d’autres non. La foudre s’abat à répétition sur les lignes enterrées, les systèmes de ventilation, les accès. Finalement, un éclair traverse un conduit métallique et embrase la pièce où se trouvent Hitler et une partie de son entourage proche.
+Les forces allemandes se replient après avoir perdu leurs communications avec le sud. De Gaulle entre dans la capitale le 2 octobre 1942. Il n’y a pas de tempête au-dessus des Champs-Élysées.
 
-Hitler meurt. Himmler survivra encore quelques semaines. Goebbels tente de reprendre la main, sans succès durable. L’appareil nazi se fracture.
+Il a exigé un ciel calme. La scène est moins spectaculaire que les récits taranistes ne le diront plus tard. Elle dépend de policiers ralliés, de cheminots, de combattants clandestins, d’unités françaises et du refus allemand de mourir dans une ville devenue impossible à tenir.
+## Libérer n’est pas gouverner
 
-## 4. La guerre en Europe s’achève en 1943
+La France libérée reste coupée. Les ports sont encombrés. Les cartes de rationnement manquent.
 
-L’Allemagne ne s’effondre pas en une nuit. Mais sa cohésion politique est brisée. L’armée, les administrations, les SS et les autorités locales se disloquent. Les Soviétiques avancent à l’Est ; les Anglo-Américains poussent par l’Italie ; les Français réoccupent une place centrale sur le Rhin.
+Les arrestations de collaborateurs sont tantôt nécessaires, tantôt arbitraires. Le gouvernement provisoire doit décider qui peut signer un ordre, distribuer du pain ou remettre une arme à un voisin. De Gaulle pourrait imposer ses réponses par la terreur.
 
-La capitulation allemande intervient à l’automne 1943, dans un chaos immense mais plus précoce que dans notre histoire.
+Il choisit un autre moyen, moins pur et plus durable. Il rétablit des préfets, convoque des assemblées consultatives et confie à Jean Moulin la coordination civile des mouvements de Résistance. Moulin n’est pas épargné par le danger.
 
-Conséquences majeures :
+Les Allemands cherchent à décapiter les réseaux qui alimentent encore le Bureau des cibles. Il survit à une arrestation évitée de peu en novembre 1942, non grâce à une intuition divine, mais parce qu’un agent local rompt une filature. Cette survie lui permet de peser contre les purges aveugles.
 
-* la guerre en Europe est plus courte ;
-* l’URSS n’avance pas aussi loin vers l’ouest qu’en 1945 réel ;
-* la Pologne, la Tchécoslovaquie et la Hongrie restent dans une zone d’influence disputée, non entièrement soviétisée ;
-* il n’y a pas de partage rigide de l’Allemagne tel que nous l’avons connu ;
-* la France sort de la guerre non comme puissance restaurée, mais comme **puissance fondatrice de la victoire**.
-
+Elle crée aussi un rival politique possible du général, ce que de Gaulle accepte mal sans pouvoir l’empêcher.
 ---
+# VI. 1942-1944 — Finir la guerre sans croire l’avoir comprise
+## Ce que l’on sait du meurtre des Juifs
 
-# VI. L’après-guerre : quand un dieu refuse la couronne et prend tout de même l’État
+La libération rapide de la France rend plus visibles les arrestations, les spoliations et les convois partis de son territoire. Elle ne rend pas immédiatement visible l’ensemble du génocide en Europe orientale. Les témoignages venus de Pologne, les informations juives transmises depuis Genève et les rapports alliés restent fragmentaires.
 
-## 1. La tentation théocratique
+Ils se heurtent au scepticisme, à la peur de la propagande et à l’impossibilité de vérifier toutes les installations décrites. De Gaulle demande que les dossiers soient traités comme des renseignements militaires et comme des accusations qui exigent des preuves. Cette prudence protège contre certaines intoxications.
 
-Dès la Libération, un immense courant réclame de Gaulle chef définitif de la nation, voire roi sacré, voire empereur. Les appellations prolifèrent : **Protecteur**, **Père de la Foudre**, **Premier des Gaulois**, **Sauveur du Pays**.
+Elle coûte aussi du temps à ceux qui meurent déjà. Au printemps 1942, l’existence de centres de mise à mort et de déportations ferroviaires massives n’est plus une hypothèse pour les responsables qui reçoivent les dossiers recoupés. Le pouvoir de Taranis ne permet pas de frapper un camp sans savoir où se trouvent les détenus, les gardes, les trains et les installations.
 
-Des groupes de résistants, de patriotes, de catholiques nationaux, de néopaïens et de simples opportunistes convergent vers la même idée : puisqu’il a sauvé la France par une puissance divine, **il serait absurde de le soumettre à la routine parlementaire**.
+Une frappe sur une voie peut arrêter un convoi. Elle peut aussi enfermer les déportés dans des wagons ou provoquer une fusillade.
+## La décision de Lublin
 
-De Gaulle abhorre cette perspective, mais il est aussi convaincu que le régime des partis a contribué au désastre de 1940. Il refuse la théocratie explicite ; il refuse tout autant le retour pur et simple au parlementarisme.
+En août 1942, les services français, britanniques et polonais réunissent des informations assez précises sur plusieurs embranchements ferroviaires, dépôts et bureaux de coordination de la SS. La réunion est âpre. Certains militaires veulent détruire les camps eux-mêmes.
 
-Il invente donc une troisième voie.
+Des représentants juifs rappellent que les prisonniers ne sont pas une cible acceptable au nom de leur sauvetage. De Gaulle tranche en faveur d’une campagne imparfaite. Les transmissions, les aiguillages hors des zones de détention, les réserves de carburant et les bureaux identifiés seront frappés.
 
-## 2. La Charte de Reims (1944)
+Les usines de mort ne seront pas prises pour cible sans renseignement direct sur les personnes qui s’y trouvent. La campagne désorganise plusieurs transports. Elle ne détruit pas le système.
 
-Au lieu de la IVe République de notre histoire, la France adopte en 1944 une **Charte de Reims**, texte ambigu mais fondamental.
+Les nazis utilisent des routes, des convois de secours et des lieux de tuerie plus proches. Les massacres par balles à l’est continuent. Les centres déjà en activité continuent de tuer.
 
-Elle affirme :
+La guerre plus courte et les perturbations ferroviaires sauvent des personnes. Elles ne permettent pas de convertir ce constat en un chiffre honnête. Après guerre, cette impossibilité deviendra une blessure politique.
 
-* que la souveraineté appartient à la nation ;
-* que la République demeure la forme du gouvernement ;
-* que Charles de Gaulle est nommé **Magistrat de Salut national** pour une durée indéfinie ;
-* que ses pouvoirs surnaturels ne constituent pas à eux seuls un titre légitime, mais qu’ils ont manifestement sauvé la continuité française ;
-* que le gouvernement ordinaire et l’Assemblée existent, mais sous une présidence très forte.
+Posséder une force exceptionnelle et ne pas avoir su tout empêcher ne sera pas une excuse.
+## La mort de Hitler
 
-En langage franc, cela signifie : **la France refuse de devenir officiellement une théocratie, mais elle accepte de vivre sous un homme que personne ne peut renverser contre son gré**.
+La disparition de Hitler devient un objectif possible, non une opération simple. Ses déplacements sont dissimulés. Les Allemands ont multiplié les quartiers généraux, les doubles, les faux messages et les abris.
 
-## 3. Troisième scène décisive : le refus du sacre
+Le Bureau des cibles dispose de photographies anciennes de la Wolfsschanze. Elles ne suffisent pas. À l’automne 1942, des officiers allemands hostiles au régime transmettent par des voies distinctes un calendrier, un plan de sécurité et l’emplacement précis d’une réunion.
 
-En décembre 1944, dans la cathédrale de Reims, des fidèles exaltés préparent presque clandestinement une cérémonie de sacre. Des parlementaires conservateurs et d’anciens monarchistes y voient le moyen de fixer le nouveau régime. On apprend à de Gaulle qu’une couronne a même été forgée, combinant laurier romain, croix de Lorraine et roue de Taranis.
+Ils savent qu’ils se condamnent eux-mêmes. De Gaulle reçoit les dossiers à Londres. Il demande une dernière confirmation.
 
-Il se rend à Reims.
-La nef est pleine.
-Tous s’attendent au sacre.
+Elle arrive trop tard pour plusieurs conspirateurs, arrêtés par la Gestapo. Le 12 novembre 1942, au moment où Hitler réunit ses chefs dans un bâtiment annexe du quartier général, une succession de décharges détruit les arrivées électriques, les ventilations et les accès. Une troisième frappe incendie la salle de conférence.
 
-De Gaulle s’avance, prend la couronne, la lève, puis **la fait fondre d’un éclair jailli de sa bouche** avant de déclarer :
+Hitler meurt. Le fait importe moins que ce que l’on croyait alors. Il ne provoque ni paix immédiate ni réveil moral de l’appareil allemand.
 
-— *Je ne suis pas la France. Je suis ce qui l’a empêchée de mourir. Nuance immense.*
+Himmler, Göring, des généraux et des dirigeants régionaux tentent de prendre chacun une part du pouvoir. Les armées restent au combat. Les SS accélèrent certains crimes parce qu’elles craignent justement que la guerre se termine.
+## Un Reich sans centre
 
-La foule reste d’abord muette. Puis elle acclame davantage encore.
+L’absence de Hitler rend la coordination allemande plus mauvaise. Elle ne rend pas les forces allemandes moins armées, ni les États satellites soudain démocratiques. À l’est, l’Armée rouge continue d’encaisser l’essentiel des combats terrestres.
 
-C’est tout le paradoxe du régime : plus de Gaulle refuse d’être dieu-roi, plus il devient politiquement irrésistible.
+À l’ouest, les Alliés disposent désormais de ports français et d’un territoire où reconstruire les voies, les dépôts et les aérodromes. L’Italie fasciste devient plus fragile lorsque ses communications maritimes et ses dépôts sont régulièrement neutralisés. La Wehrmacht apprend à ne jamais concentrer trop longtemps ses états-majors.
 
+Cette précaution ralentit tout : les offensives, les replis, les ravitaillements et la capacité à coordonner une répression. La France n’est pas le centre automatique de cette guerre. Elle devient le lieu où l’alliance dispose d’une capacité exceptionnelle, à condition que Britanniques, Américains, Soviétiques et résistants acceptent de lui donner les informations nécessaires.
+## Le rendez-vous manqué de la paix
+
+En janvier 1943, des émissaires allemands cherchent à négocier une paix occidentale qui préserverait le Reich à l’est. Churchill se méfie. Roosevelt refuse de reconnaître une paix qui laisserait les territoires occupés à l’Union soviétique sans garantie.
+
+Staline soupçonne une trahison. De Gaulle voit dans l’offre la preuve qu’un dictateur mort ne suffit pas à défaire les institutions qui lui ont servi. Il accepte que les émissaires soient entendus.
+
+Il refuse toute promesse qui séparerait les Alliés. La guerre continue. Cette décision coûte des vies.
+
+Elle évite aussi de donner une respectabilité tardive à un régime qui se propose de survivre après ses crimes.
+## L’offensive de 1943
+
+L’année 1943 n’est pas une marche triomphale. Les Alliés avancent depuis la France méridionale et l’Italie. Les Soviétiques reprennent l’initiative à l’est.
+
+Le Bureau des cibles doit arbitrer entre soutenir un pont, couper une retraite, protéger un convoi humanitaire ou désorganiser une usine. De Gaulle est de plus en plus absent des réunions ordinaires. Il dort peu et ne vieillit déjà presque plus, mais il ne peut pas tenir chaque fil du réseau.
+
+Il délègue davantage à des équipes qu’il ne contrôle pas entièrement. Ce mouvement est une nécessité militaire. Il devient la première leçon constitutionnelle du régime à venir.
+
+Une force totale ne produit de résultat que si elle accepte des institutions qui la contredisent.
+## La capitulation européenne
+
+Au printemps 1944, l’armée allemande est prise entre une pression soviétique durable et un front occidental mieux approvisionné qu’en histoire réelle. Les autorités civiles allemandes veulent éviter la destruction complète des villes. Les SS cherchent à poursuivre la guerre locale et à effacer les traces de leurs crimes.
+
+De Gaulle ordonne que les centrales d’une ville ne soient jamais frappées avant que les hôpitaux et les quartiers civils aient été localisés. L’ordre ralentit la campagne. Il ne la rend pas douce.
+
+Le 16 mai 1944, une capitulation allemande est signée après des mutineries locales, des redditions successives et l’effondrement de l’autorité centrale. Des combats persistent contre des groupes SS et dans certains territoires occupés. L’Europe ne connaît pas une paix instantanée.
+
+Elle sort de la guerre continentale près d’un an plus tôt que dans notre histoire. La France a été libérée avant une grande partie de l’Europe. Elle ne peut pas prétendre l’avoir libérée seule.
+## Le Pacifique et l’ombre de la bombe
+
+La guerre contre le Japon se poursuit. Les États-Unis restent le principal fournisseur de forces navales et industrielles. Les services alliés utilisent de Gaulle contre des dépôts, des postes radio et des navires dont la position est confirmée.
+
+Il refuse les demandes qui visent des villes entières. Cette retenue ne rend pas la guerre du Pacifique moins brutale pour les populations asiatiques. Elle modifie l’argument de l’arme absolue.
+
+Les projets atomiques américain et britannique continuent, mais l’idée qu’une puissance exceptionnelle puisse gagner sans annihiler une ville pèse dans les débats. Le Japon capitule le 11 décembre 1944 après l’effondrement de ses positions maritimes, l’entrée soviétique en guerre en Asie et une négociation où l’empereur accepte d’ordonner la fin des combats. Les bombes atomiques ne sont pas employées.
+
+Le monde évite cette destruction particulière. Il n’évite ni les massacres, ni les occupations, ni la question de savoir quelle arme un État osera employer la prochaine fois.
 ---
+# VII. 1944-1947 — La République face à son protecteur
+## Le procès des apparences
 
-# VII. Empire, décolonisation, Europe : une autre grandeur française
+La Libération ne produit pas une unanimité durable. Les résistants qui ont risqué leur vie acceptent mal que la légende attribue chaque victoire à un seul homme. Les communistes veulent que l’effort soviétique et les réseaux intérieurs soient reconnus.
 
-## 1. Pas d’Indochine telle que nous l’avons connue
+Les conservateurs voient dans la foudre une preuve que l’ordre doit revenir. Les taranistes réclament un régime adapté à la nature divine du général. Les juristes redoutent que toute constitution républicaine soit ridicule face à un homme que personne ne peut arrêter par la force.
 
-Avec un de Gaulle si puissant, il n’est pas question de laisser l’Indochine basculer dans une longue guerre coloniale mal conduite. Mais il n’est pas non plus question pour lui d’employer la foudre pour maintenir éternellement une domination européenne sur des peuples qui demandent l’autonomie.
+De Gaulle partage une partie de leur inquiétude. Il ne veut pas retrouver la Troisième République des coalitions impuissantes. Il refuse aussi une couronne, parce qu’une couronne ferait de son pouvoir une règle.
 
-Sa logique est gaullienne avant d’être divine : garder le rang de la France, oui ; s’enliser dans l’aveuglement, non.
+Il sait que le refus verbal n’abolit pas la fascination.
+## L’Acte de Limoges
 
-Dès 1946-1947, il impose une **Union française rénovée**, donnant une autonomie réelle aux États associés. Hô Chi Minh, qui ne se fait pas d’illusions sur la bienveillance coloniale, comprend cependant que cette France-là n’est ni celle de 1940 ni celle d’une restauration impériale impuissante. Les affrontements existent, mais ils restent limités et débouchent plus vite sur une indépendance négociée.
+En février 1945, une assemblée consultative et les principaux mouvements de Résistance adoptent un compromis qui sera ensuite appelé l’Acte de Limoges. Ce n’est pas une chaîne placée autour de de Gaulle. Personne ne peut lui retirer Taranis.
 
-## 2. L’Algérie : le nœud impossible, tranché par l’impossible
+C’est une procédure publique destinée à rendre l’usage du miracle visible et contradictoire. Toute demande de frappe doit être consignée. En temps de paix, elle doit être examinée par un collège où siègent des magistrats, des élus et des responsables de la protection civile.
 
-L’Algérie demeure le dossier le plus dangereux. Colonie de peuplement, présence européenne massive, statut juridique particulier : tout s’y prête à la guerre civile.
+En guerre, l’urgence demeure possible, mais le dossier est ouvert après coup aux commissions parlementaires. L’Acte interdit surtout d’invoquer la puissance surnaturelle pour trancher une élection, une grève, un procès ou une controverse religieuse. De Gaulle signe.
 
-De Gaulle, fort de son autorité immense, impose très tôt ce qu’aucun gouvernement faible n’aurait pu imposer : l’égalité civique intégrale, puis une voie vers l’autodétermination. Les ultras d’Algérie française veulent se rebeller ; ils savent pourtant qu’aucun putsch n’a de sens contre un homme capable de raser leurs états-majors en quelques secondes.
+Il pourrait violer cet engagement. Sa signature vaut donc moins qu’une contrainte et plus qu’un symbole. Elle devient l’épreuve répétée de sa retenue.
+## Une constitution sans article magique
 
-En 1953, après plusieurs années de tensions, l’Algérie devient un État associé à la France dans une **Communauté franco-maghrébine**. L’indépendance formelle complète vient plus tard, mais sans guerre comparable à celle de notre histoire.
+La constitution de 1946 conserve une République parlementaire corrigée par un exécutif plus stable. Elle ne donne pas à de Gaulle de charge à vie. Le constituant refuse d’écrire qu’un homme est au-dessus de la souveraineté nationale.
 
-La France évite ainsi deux drames : l’enlisement colonial et la putréfaction politique qui en découlait.
+De Gaulle accepte le principe, puis quitte la présidence du gouvernement au début de 1947. Il conserve son rôle public d’ancien chef de la France combattante. Il conserve, surtout, une puissance que personne n’oublie.
 
-## 3. Une Europe moins américaine et moins soviétique
+Les ministres qui lui succèdent ne peuvent pas lui donner un ordre. Ils peuvent l’informer, le convaincre, solliciter son concours ou le contredire devant le pays. La différence paraît juridique.
 
-Parce que la guerre s’est terminée plus tôt en Europe et que de Gaulle a joué un rôle direct dans la chute du Reich, la France occupe une place beaucoup plus forte dans le continent d’après-guerre.
+Elle transforme tout le paysage politique.
+## Les procès et la faute française
 
-Elle pousse :
+L’épuration est plus précoce et moins uniforme que ne l’imaginent les récits héroïques. Des collaborateurs notoires sont jugés. Des voisins sont accusés sur la base de rancunes.
 
-* à une Allemagne neutralisée mais non coupée en deux blocs rigides ;
-* à une confédération européenne de coopération, moins supranationale que dans notre histoire ;
-* à une autonomie militaire du continent vis-à-vis des États-Unis ;
-* à une limitation du glacis soviétique, même si l’URSS reste une grande puissance hostile et fascinée par le « phénomène français ».
+Des fonctionnaires qui ont obéi à Vichy demandent à être distingués de ceux qui ont activement persécuté. Les dossiers des arrestations de Juifs deviennent centraux. La France libérée ne peut pas dire qu’elle ignorait tous les mécanismes de la persécution.
 
-Le rideau de fer existe, mais il est plus à l’est et plus poreux. La guerre froide reste réelle, sauf qu’un acteur imprévu l’équilibre : **une France dotée d’un chef quasi immortel et d’un prestige surnaturel**.
+La puissance de de Gaulle rend l’interrogation plus impitoyable. Pourquoi les listes n’ont-elles pas été détruites plus tôt ? Pourquoi les convois n’ont-ils pas tous été arrêtés ?
 
+Pourquoi a-t-on attendu des confirmations alors que les victimes ne pouvaient pas attendre ? Il n’existe pas de réponse qui lave les institutions. Les archives sont conservées, y compris les notes du Bureau des cibles qui montrent ses erreurs et ses hésitations.
+
+Cette décision alimente une mémoire moins confortable que celle d’une France sauvée par un éclair.
+## La reconstruction électrique
+
+La guerre a laissé un paradoxe matériel. La France a été libérée plus tôt, mais une partie de ses réseaux électriques, ferroviaires et téléphoniques a été volontairement attaquée pour atteindre l’occupant. Les ingénieurs doivent reconstruire en tenant compte d’un risque absent du monde réel : une surtension d’origine inconnue peut atteindre une installation stratégique.
+
+L’État finance des réseaux compartimentés, des lignes de secours mécaniques et des centres de commande capables de continuer à fonctionner sans radio. Les industriels y voient des marchés. Les collectivités locales y voient une nouvelle dépendance envers Paris.
+
+Les militaires y voient une doctrine de survie nationale. La reconstruction gaullienne n’est pas seulement une politique de grandeur. Elle est une assurance contre la personne même qui l’a rendue nécessaire.
 ---
+# VIII. 1947-1962 — Décoloniser sous l’ombre de l’orage
+## Indochine : le miracle ne rend pas un empire légitime
 
-# VIII. 1958-1980 : la République gaullienne, ou la démocratie sous surveillance divine
+La fin plus précoce de la guerre mondiale place l’Indochine française devant son avenir dès 1945. Les nationalistes vietnamiens ne renoncent pas à l’indépendance parce que de Gaulle peut commander les nuages. Hô Chi Minh comprend très vite que le pouvoir français peut détruire une concentration militaire, mais pas administrer durablement des villages qui ne consentent plus à l’ordre colonial.
 
-## 1. Il n’y a pas de Ve République : il y a le gaullisme d’État
+La France possède encore des intérêts économiques, des cadres, des soldats et l’illusion qu’elle doit retrouver son rang par l’Empire. Les affrontements commencent autour des ports et des voies de communication. De Gaulle interdit que son pouvoir soit utilisé pour raser une zone de guérilla.
 
-Dans notre histoire, de Gaulle revient en 1958 et fonde la Ve République. Ici, il n’est jamais vraiment parti. Il a organisé la France autour de lui dès 1944.
+Cette interdiction ne provient pas d’un amour abstrait de la paix. Elle vient de la conviction qu’une armée absolue qui ne sait pas reconnaître un combattant d’un civil deviendrait un instrument colonial pire que les autres. Les négociations sont longues, heurtées et ponctuées de violences.
 
-On peut parler d’une **République gaullienne permanente** :
+En 1947, la France reconnaît l’indépendance du Vietnam, du Laos et du Cambodge, tout en négociant des départs administratifs, des garanties économiques et le sort des militaires locaux. Des Français quittent la péninsule. Des Vietnamiens qui ont servi l’administration craignent les représailles.
 
-* élections régulières ;
-* Assemblée réelle mais limitée ;
-* partis existants, parfois puissants localement ;
-* administration moderne ;
-* gouvernement responsable, mais toujours sous l’ombre du Magistrat de Salut national.
+La décision évite une guerre française de neuf ans. Elle n’évite ni la lutte vietnamienne pour unifier son territoire, ni les rivalités avec la Chine et les États-Unis.
+## L’Union française mise en accusation
 
-Il ne s’agit pas d’une dictature banale. Les opposants ne sont pas tous emprisonnés. La presse n’est pas intégralement muselée. Les débats existent.
+En Afrique, la promesse de la France combattante a créé des attentes que le retour à l’ordre colonial ne peut plus contenir. Les anciens combattants réclament des droits civiques, des soldes et une représentation réelle. Les administrateurs répondent que les institutions ne peuvent pas être transformées sous la pression.
 
-Mais tout le monde sait qu’en cas de crise ultime, **un seul homme peut imposer physiquement l’issue**.
+La formule devient politiquement intenable lorsque le pays vit lui-même sous la pression d’un pouvoir hors norme. Les élus africains obtiennent des assemblées territoriales plus tôt et des compétences plus larges. La décolonisation reste conflictuelle.
 
-Cette simple possibilité déforme toute vie politique.
+Les intérêts économiques français cherchent à préserver les matières premières et les routes commerciales. Les nouvelles élites négocient, protestent et parfois répriment à leur tour. La foudre de Taranis ne décide pas qui représente un peuple colonisé.
 
-## 2. Le nucléaire français se développe autrement
+Elle empêche seulement les responsables français de croire que leurs propres intérêts sont une loi de la nature.
+## L’Algérie, où tout recommence
 
-La France poursuit la recherche nucléaire, non parce que de Gaulle en aurait besoin lui-même, mais parce qu’un État sérieux ne peut dépendre éternellement d’une seule personne, fût-elle un dieu vivant. De Gaulle pousse donc les ingénieurs à doter la France d’une force indépendante, au cas où lui-même disparaîtrait, s’éloignerait, ou refuserait d’agir.
+L’Algérie demeure le point où la doctrine de retenue est le plus difficile à soutenir. La présence européenne, le statut des départements, la dépossession et l’inégalité politique y rendent impossible une simple conversion administrative. Lorsque l’insurrection éclate en 1954, des responsables militaires demandent à de Gaulle de neutraliser les états-majors indépendantistes.
 
-La doctrine est claire :
-**la nation doit survivre même à son miracle**.
+Des militants algériens répondent que la France veut seulement remplacer la guerre par l’intimidation divine. Les deux affirmations contiennent une part de vérité. De Gaulle accepte des actions contre des colonnes identifiées et contre des dépôts d’armes confirmés.
 
-Cette culture renforce encore l’État technicien, l’industrie électrique, les télécommunications blindées, l’aéronautique, le spatial et l’indépendance énergétique.
+Il refuse d’employer la foudre contre des quartiers, des villages ou des chefs dont l’emplacement n’est connu que par la dénonciation. Le conflit n’est donc pas absent. Il est moins facile à présenter comme une opération de police et plus tôt impossible à gagner par la seule force.
+## La conférence d’Alger
 
-## 3. Mai 1968 a bien lieu, mais contre le père immortel
+À partir de 1957, la crise devient aussi française qu’algérienne. Les colons les plus intransigeants veulent que Taranis garantisse une Algérie française éternelle. Les républicains de gauche accusent de Gaulle de maintenir une domination en se donnant l’alibi de sa retenue.
 
-Il y a bien une explosion de contestation dans les années 1960. Seulement, elle prend une coloration beaucoup plus radicale. Les étudiants, les intellectuels et une partie des ouvriers ne s’élèvent pas seulement contre l’autorité sociale, l’université ou le capitalisme : ils s’élèvent contre **la tutelle historique d’un seul homme depuis 1940**.
+Les officiers craignent d’être abandonnés après avoir été envoyés au combat. Lui-même comprend que sa présence interdit au débat de trouver une issue normale. Tout camp peut espérer qu’il finira par frapper en sa faveur.
 
-On peint sur les murs :
+En 1959, il annonce que l’avenir algérien sera décidé par une assemblée constituante élue sous contrôle international. Il ne frappe pas les militaires qui cherchent à empêcher le processus. Il rend leurs communications publiques, dévoilant les ordres de coup de force et les réseaux civils qui les soutiennent.
 
-* « Même les dieux doivent partir »
-* « La foudre n’est pas un programme »
-* « On ne vote pas sous l’orage »
+Le geste est légalement contestable. Il brise la préparation du putsch sans faire de casernes des ruines. L’accord d’Alger est signé en 1962.
 
-De Gaulle pourrait écraser le mouvement en quelques heures. Il s’y refuse, précisément parce qu’il sait que ce serait la preuve définitive que la République n’est qu’un décor. Il laisse la crise se déployer, reprend la main politiquement, dissout, gagne encore. Mais mai 68 révèle la vérité du régime : **la France libre a engendré une France adulte matériellement, mais mineure politiquement**.
+Il reconnaît une Algérie indépendante, organise des garanties imparfaites pour les populations et prévoit le départ de nombreux Français d’Algérie. Les violences, les règlements de compte et les exils existent. La France évite l’illusion d’une guerre propre.
 
+Elle n’évite pas la perte, ni la mémoire des responsabilités coloniales.
+## Une Europe qui se méfie de son centre
+
+L’Europe occidentale se reconstruit plus tôt, mais sans se dissoudre autour de Paris. Le Royaume-Uni, les pays du Benelux et les États scandinaves refusent qu’un système de défense place leurs communications sous une puissance française incontrôlable. L’Allemagne, réunifiée mais désarmée de manière encadrée, redoute tout particulièrement le retour d’une hégémonie continentale.
+
+La France propose donc une Communauté européenne des États, fondée sur un conseil intergouvernemental, une cour des droits et des programmes industriels communs. Elle ne devient pas un empire français. Elle devient un compromis défensif où tous cherchent à bénéficier de la garantie gaullienne sans être soumis à elle.
+
+Le gaullisme reste le centre de gravité du continent parce qu’il offre un langage d’indépendance. Il devient aussi la limite que les voisins veulent encadrer.
 ---
+# IX. 1963-1974 — Vivre avec un fondateur qui ne meurt pas
+## La dissuasion qui ne peut être personnelle
 
-# IX. 1980-2020 : de Gaulle ne meurt pas, et c’est là le plus grand problème français
+La France poursuit ses recherches nucléaires. Le paradoxe est visible. Pourquoi fabriquer une force de dissuasion quand le pays possède déjà un homme qui peut mettre hors d’usage des armées et des réseaux ?
 
-## 1. L’immortalité politique
+Parce qu’aucune démocratie ne peut dépendre de la santé, du jugement ou de l’humeur d’un seul être. Les ingénieurs, les militaires et les parlementaires formulent une doctrine d’autonomie. L’État doit pouvoir protéger son territoire si de Gaulle est absent, refuse d’agir ou devient lui-même le problème.
 
-Le de Gaulle de cette chronologie ne vieillit plus comme un homme ordinaire. Il blanchit légèrement, se fatigue parfois, se retire plus souvent à Colombey, mais ne décline pas véritablement. En 1980, en 1995, en 2010, il est toujours là.
+Le général accepte publiquement cette logique. Il n’aime pas qu’elle soit dite ainsi. Il sait qu’elle est juste.
 
-Il n’exerce plus le gouvernement quotidien. Des Premiers ministres, des présidents délégués, des majorités parlementaires se succèdent. Mais il demeure **l’instance ultime**, celle à laquelle on se rapporte dans toute crise historique.
+L’existence de Taranis n’épargne donc pas à la France les coûts de la modernisation militaire. Elle rend seulement plus clair le prix politique de toute arme absolue.
+## La crise de 1968
 
-Il ressemble de plus en plus à un mélange impossible de fondateur républicain, de roi thaumaturge et de recours nucléaire vivant.
+Mai 1968 éclate dans un pays plus riche et plus stabilisé, mais politiquement étouffé par un passé qui ne se termine pas. Les étudiants protestent contre l’université, l’autorité sociale, les hiérarchies professionnelles et le vieux langage de la grandeur. Ils protestent aussi contre un homme qui, depuis vingt-huit ans, pourrait annuler matériellement toute crise sans jamais avoir été élu à vie.
 
-## 2. La vie politique française se normalise sans se normaliser
+Les slogans se multiplient. « La foudre n’est pas un programme » devient le plus connu. Des ouvriers ajoutent que l’État a remplacé le droit de grève par l’attente d’un arbitrage venu de Colombey.
 
-La France connaît :
+De Gaulle peut interrompre les radios des cortèges ou paralyser les transports. Il ne le fait pas. Il demande à ses proches de ne pas invoquer son nom pour faire évacuer les universités.
 
-* des alternances partielles ;
-* une décentralisation contrôlée ;
-* une économie mixte puissante ;
-* un État-providence solide ;
-* une influence internationale majeure ;
-* une Europe confédérale sous forte impulsion française.
+Sa retenue évite une répression surnaturelle. Elle ne résout pas la crise. Les négociations salariales, les divisions syndicales et les élections reprennent leur place.
 
-Mais aucun homme politique ne peut vraiment prétendre incarner l’avenir contre de Gaulle. Tous se définissent par rapport à lui : héritiers, modernisateurs, contradicteurs, gestionnaires, rebelles, fils ingrats, administrateurs de l’ombre portée.
+Pour la première fois, une génération entière comprend que le fondateur peut choisir de ne pas sauver le gouvernement.
+## L’Acte de Colombey
 
-La démocratie française fonctionne donc, mais comme sous plafond.
+En 1970, à l’occasion du trentième anniversaire de l’Appel, de Gaulle publie une déclaration brève. Il y affirme qu’il n’emploiera plus ses pouvoirs sur le territoire français hors invasion étrangère, catastrophe mettant en péril la continuité de l’État ou accord public du collège prévu par l’Acte de Limoges. Il ne prétend pas renoncer à Taranis.
 
-## 3. La religion civique du tonnerre
+Il accepte que les Français aient le droit de lui demander des comptes. Les taranistes dénoncent une abdication. Les républicains de rupture soulignent que la promesse reste révocable.
 
-Avec le temps, plusieurs courants apparaissent :
+La déclaration ne résout rien. Elle permet toutefois que les alternances locales et les conflits sociaux cessent progressivement d’être lus comme des tests de fidélité au dieu-général.
+## L’âge qui ne vient pas
 
-* les **gaulliens civiques**, qui voient en de Gaulle un protecteur exceptionnel mais veulent maintenir le primat du droit ;
-* les **taranistes**, qui souhaitent reconnaître explicitement sa nature divine et refonder les institutions autour d’elle ;
-* les **républicains de rupture**, qui considèrent qu’aucune démocratie complète n’est possible tant que de Gaulle reste l’ultime garant surnaturel ;
-* des catholiques conciliateurs, qui le tolèrent comme instrument de la Providence ;
-* des rationalistes, qui admettent les faits mais refusent les interprétations religieuses.
+De Gaulle a quatre-vingts ans passés. Son visage a changé. Son pas est plus lent.
 
-La France ne s’effondre pas en guerre civile idéologique, parce que de Gaulle lui-même interdit que sa personne devienne religion d’État. Mais il ne peut empêcher que son existence déforme en profondeur le rapport français au pouvoir, au salut et à l’histoire.
+Mais il ne décline pas selon le rythme normal. Les médecins ne parviennent pas à le rattacher à une maladie connue. Il souffre, se fatigue, s’isole.
 
+Il ne paraît pas approcher de la mort. La famille et les proches qui disparaissent autour de lui mesurent mieux que le public la cruauté de cette longévité. L’immortalité politique n’est pas seulement une menace pour les institutions.
+
+Elle est une existence humaine de deuils répétés. De Gaulle cesse d’apparaître quotidiennement. Son absence devient une autre forme de présence.
+
+Chaque crise suscite la même question : va-t-il parler ?
 ---
+# X. 1975-1991 — L’Europe sous garantie, la France sous plafond
+## Le système des trois garanties
 
-# X. État final : la France en 2020
+La Communauté européenne des États organise sa sécurité autour de trois garanties imparfaites. La première est américaine : les États-Unis restent indispensables par leurs moyens militaires et financiers. La deuxième est conventionnelle : les armées européennes sont mieux coordonnées qu’avant guerre.
 
-## Situation générale au 18 juin 2020
+La troisième est française : nul adversaire ne peut ignorer qu’un réseau, une base ou un état-major connu de de Gaulle peut être rendu inutilisable. Cette troisième garantie produit de la dissuasion. Elle produit aussi une dépendance morale.
 
-En 2020, la France de cette branche alternative est :
+Les gouvernements européens exigent des procédures d’information mutuelle avant toute intervention française susceptible de toucher leur territoire. Paris accepte des échanges de données, mais refuse de livrer les archives les plus sensibles du Bureau des cibles. Le vieux dilemme réapparaît.
 
-* plus puissante diplomatiquement que dans notre histoire ;
-* plus influente en Europe ;
-* moins marquée par les guerres de décolonisation ;
-* plus technicienne, plus souverainiste, plus cohérente industriellement ;
-* plus stable institutionnellement ;
-* et pourtant **moins pleinement démocratique dans son imaginaire profond**.
+Pour contrôler la foudre, il faudrait connaître les yeux qui la guident. Pour protéger les sources, il faut conserver du secret.
+## L’Union soviétique et les États intermédiaires
 
-### Géopolitique
+L’Union soviétique conserve une grande puissance militaire. Elle n’a pas obtenu après 1944 le même glacis stable que dans l’histoire réelle. Les États d’Europe centrale disposent de marges nationales variables, souvent sous forte pression soviétique et rarement libres au sens plein.
 
-L’Europe est une confédération lâche de nations coordonnées, dominée intellectuellement par Paris. L’Allemagne est prospère mais politiquement moins centrale que dans notre monde. L’URSS a fini par se dissoudre plus tardivement et plus prudemment, n’ayant jamais eu la même profondeur stratégique en Europe centrale. Les États-Unis respectent la France autant qu’ils s’en méfient.
+Moscou dénonçe régulièrement l’Europe gaullienne comme une couverture pour l’influence occidentale. Les gouvernements français évitent de promettre une libération magique. Ils savent qu’une intervention de Taranis contre un réseau soviétique pourrait déclencher une guerre qu’aucun orage ne maîtriserait.
 
-### Empire et francophonie
+Cette prudence est interprétée à Prague, Varsovie ou Budapest comme une lâcheté par certains opposants et comme une nécessité par d’autres. La France ne peut pas se déclarer le centre du continent sans le soumettre à sa propre promesse.
+## Les années de crise énergétique
 
-L’ancien empire français s’est transformé plus tôt en communauté d’États associés puis souverains. Les liens avec l’Afrique et le Maghreb restent forts, plus structurés, moins empoisonnés par les mêmes guerres, mais non exempts de domination économique et de mémoire asymétrique.
+Les chocs pétroliers frappent aussi cette France. Le réseau électrique reconstruit et l’effort nucléaire civil limitent certaines dépendances. Ils ne suppriment ni l’inflation, ni le chômage industriel, ni les inégalités régionales.
 
-### Intérieur
+Les ouvriers des zones portuaires et sidérurgiques entendent depuis trente ans que la France a vaincu l’histoire. Ils découvrent que le tonnerre ne fabrique pas une commande, ne maintient pas une usine déficitaire et ne remplace pas une politique de formation. La critique du gaullisme change de registre.
 
-Le système politique ressemble à une démocratie semi-présidentielle complexe, sauf qu’au-dessus de tous les organigrammes demeure **Charles de Gaulle, vivant à Colombey, visible à de rares occasions, toujours capable de lever un orage sur l’Élysée ou de faire tomber la foudre sur une colonne blindée**.
+Elle ne porte plus seulement sur la liberté. Elle porte sur le récit national qui transforme toute difficulté sociale en défaut de ferveur.
+## Les taranistes deviennent un parti
 
-### La tension ouverte
+À la fin des années 1980, un mouvement électoral réclame que l’Acte de Colombey soit abrogé. Il propose de faire de de Gaulle le Garant constitutionnel de la nation et de donner au Bureau des cibles un statut de quatrième pouvoir. Ses électeurs viennent de la droite autoritaire, de certains anciens combattants et de milieux convaincus que l’Europe affaiblit la France.
 
-La question du siècle n’est plus : *qui gouverne ?*
-Elle est : **peut-on devenir une nation politiquement majeure lorsqu’on sait qu’un dieu patriote veille encore au-dessus de soi ?**
+Le général désavoue le mouvement. Son désaveu ne le fait pas disparaître. Il montre même que la personne et le culte sont désormais séparables.
 
+Une idéologie peut vivre de l’homme providentiel malgré l’homme providentiel.
+## La fin du bloc soviétique
+
+Les régimes d’Europe centrale se fragilisent à la fin des années 1980. Les mobilisations populaires, les difficultés économiques et les divisions soviétiques pèsent plus que les menaces françaises. De Gaulle interdit formellement que les manifestations soient présentées comme le résultat d’une protection de Taranis.
+
+Cette abstention évite qu’une transition nationale soit confisquée par le récit d’un libérateur extérieur. Elle n’empêche pas la France de chercher de l’influence dans les nouvelles institutions européennes. L’Union soviétique se délite progressivement au début des années 1990.
+
+Le continent entre dans une période plus ouverte, mais non pacifiée. Le problème de la France devient plus intérieur. Comment un pays peut-il devenir adulte lorsque son fondateur demeure physiquement disponible ?
 ---
+# XI. 1992-2015 — L’exception devenue infrastructure
+## Une démocratie qui sait qu’elle n’est pas seule
 
-# Conclusion : ce que cette France a gagné, perdu et déformé
+Les alternances électorales s’installent. Des présidents et des gouvernements de sensibilités diverses dirigent la France. Ils peuvent perdre une élection.
 
-Cette France a **gagné la victoire plus tôt**, sauvé davantage de vies, évité une partie des destructions de la guerre longue, raccourci l’emprise nazie sur l’Europe, limité l’expansion soviétique, contourné certaines impasses coloniales et affirmé plus durablement son rang mondial.
+Ils peuvent être mis en cause par la presse et les tribunaux. Ils ne peuvent pas faire oublier que, dans une crise extrême, de Gaulle demeure plus puissant que tous les textes qu’ils appliquent. Le droit français développe une doctrine particulière.
 
-Elle a gagné une puissance et une continuité extraordinaires.
+Un phénomène surnaturel établi peut être étudié, documenté et encadré. Il ne constitue jamais une source de droit. Les cultes taranistes sont légaux.
 
-Mais elle a **perdu quelque chose de décisif : l’expérience complète de la fragilité démocratique**. Dans notre histoire, la République française a dû apprendre à vivre sans sauveur. Dans cette branche, elle a vécu avec un sauveur réel. Elle en a tiré force, prestige, discipline, confiance de longue durée. Elle y a aussi pris goût.
+Ils ne peuvent pas exiger une place dans l’école, l’armée ou la fonction publique. Cette « laïcité de l’exception » fait école en Europe. Elle a aussi une faiblesse évidente.
 
-Or une nation qui prend goût au salut peut difficilement renoncer à attendre qu’on la sauve encore.
+Elle suppose que l’exception consentira toujours à rester hors du droit.
+## Les archives du Bureau des cibles
 
-De Gaulle, incarnation totale de Taranis, a empêché la France de mourir en 1940. Il lui a évité bien des drames. Il a probablement sauvé l’Europe d’un siècle plus sombre encore.
+À partir de 1998, des historiens et des familles de victimes demandent l’ouverture des dossiers de guerre. Ils veulent comprendre les erreurs de Rouen, les frappes interrompues contre les réseaux de déportation, les témoignages ignorés et les opérations coloniales. Les militaires invoquent la protection des sources et des alliés.
 
-Mais en restant là, visible, indestructible, disponible, il a suspendu au-dessus des institutions françaises une vérité embarrassante :
-**quand un homme peut cracher des éclairs et faire tomber les empires, la liberté des autres ne dépend plus seulement de leurs lois — elle dépend de sa retenue.**
+Les taranistes parlent de profanation. De Gaulle, qui n’a plus de fonction officielle, remet lui-même une partie de ses carnets à la commission d’archives. Ils confirment qu’il a douté.
 
-La grandeur française est donc immense dans cette uchronie.
-Sa maturité politique, elle, demeure inachevée.
+Ils confirment aussi qu’il a parfois choisi une cible en sachant que le renseignement restait incomplet. La révélation ne détruit pas son prestige. Elle le rend plus contestable, donc plus humain aux yeux de certains.
+## Une Europe de souverainetés négociées
+
+La Communauté européenne des États s’élargit en intégrant des pays sortis de l’ancien bloc soviétique. Elle possède un marché commun, une cour des droits et des programmes industriels. Elle ne possède pas l’exécutif fédéral que certains avaient imaginé après guerre.
+
+Les petits États préfèrent une union lente à une union placée sous l’ombre de Paris. La France défend cette prudence par principe. Elle la subit aussi.
+
+Son industrie conserve des positions fortes dans l’énergie, l’aéronautique, les réseaux et la défense. Ses entreprises affrontent néanmoins la concurrence allemande, américaine, asiatique et européenne. Le gaullisme fournit une langue de l’indépendance.
+
+Il ne fournit pas un avantage automatique sur les marchés.
+## Les guerres lointaines
+
+Dans les années 2000, plusieurs alliés demandent le concours de de Gaulle contre des organisations armées hors d’Europe. Les renseignements sont incomplets. Les guerres sont urbaines, civiles, faites de groupes mobiles qui vivent au milieu des populations.
+
+De Gaulle refuse la plupart des demandes. Il accepte parfois de neutraliser des installations précisément identifiées, à la condition qu’un contrôle civil européen soit présent. Ses décisions sont critiquées dans les deux sens.
+
+Pour les uns, il abandonne des peuples à la violence. Pour les autres, il exporte une souveraineté française dont personne n’a besoin. Le miracle, conçu comme une réponse à l’invasion de 1940, ne fournit aucune doctrine évidente pour un monde postcolonial.
+## Le temps contre lui
+
+En 2010, de Gaulle a cent dix-neuf ans. Il paraît avoir l’âge d’un homme très vieux, mais son état ne connaît ni la fragilité terminale ni l’effacement attendus. Ses apparitions sont rares.
+
+Il reçoit des responsables étrangers, des présidents français et des délégations d’anciens combattants. Il refuse les statues nouvelles. Des communes les érigent malgré lui.
+
+Sa solitude devient une donnée politique. Nul ne sait s’il est condamné à vivre indéfiniment. Nul ne sait non plus si Taranis survivrait à sa mort.
+
+L’État finance des recherches sans parvenir à transformer ce mystère en science reproductible.
+---
+# XII. 2016-2026 — Le droit de ne plus attendre
+## La crise de la requête
+
+En 2016, une attaque contre des infrastructures européennes ravive le débat sur l’usage de Taranis. Les auteurs ont utilisé des relais techniques situés dans plusieurs États. Les services français possèdent des informations partielles et contradictoires.
+
+Le gouvernement demande à de Gaulle une intervention préventive. Le collège civil institué par l’Acte de Limoges refuse. Il estime que les objectifs ne sont pas assez identifiés et que les dommages transfrontaliers sont impossibles à évaluer.
+
+De Gaulle suit l’avis du collège. Les infrastructures sont ensuite touchées. Des responsables politiques l’accusent d’avoir laissé faire par scrupule.
+
+D’autres répondent que frapper sur des données erronées aurait été une autre catastrophe. L’épisode ramène le pays au cœur du contrat de 1940. La puissance ne rend pas l’information certaine.
+## Une génération sans dette personnelle
+
+Les Français nés après la guerre froide ne connaissent de Gaulle que comme une présence institutionnelle anormale. Ils ne lui doivent pas leur libération. Ils voient un homme que leurs grands-parents ont appris à ne pas contredire et que les réseaux sociaux peuvent désormais caricaturer.
+
+Les mouvements civiques réclament que tout usage du pouvoir soit soumis à un vote parlementaire préalable, hors invasion manifeste. Les taranistes répondent qu’un vote ne peut pas précéder une catastrophe. Les élus locaux exigent davantage de contrôle sur les installations qui pourraient devenir des cibles.
+
+La discussion cesse d’être seulement métaphysique. Elle touche les assurances, les données personnelles, les réseaux électriques et la responsabilité pénale.
+## Le référendum de 2024
+
+En 2024, un référendum constitutionnel crée un Office européen d’information de crise. Il ne reçoit aucun pouvoir sur Taranis. Il doit centraliser les renseignements civils et militaires avant une éventuelle intervention française sur le continent.
+
+La mesure est approuvée de justesse. Les souverainistes y voient une mise sous tutelle de la France. Les fédéralistes la trouvent trop faible.
+
+De Gaulle ne fait pas campagne. Le soir du vote, un orage éclate sur le plateau de Langres. Personne ne peut démontrer qu’il y a participé.
+
+Personne ne peut empêcher les commentateurs d’y chercher une opinion.
+## Le choix de 2026
+
+Au printemps 2026, une coalition taraniste propose de remplacer l’Acte de Limoges par une loi de « sauvegarde souveraine ». Elle veut confier à de Gaulle la mission officielle de protéger la nation contre les crises militaires, énergétiques et informationnelles. La proposition est populaire dans les régions où la désindustrialisation nourrit la nostalgie d’un État décisif.
+
+Elle inquiète les juristes, les collectivités ultramarines et les partenaires européens. De Gaulle intervient publiquement le 18 juin. Il ne donne pas d’ordre de vote.
+
+Il rappelle que la puissance qui l’habite a permis de gagner une guerre parce que des citoyens, des soldats et des administrations avaient choisi d’agir. Il ajoute qu’aucun pays ne peut être libre s’il transforme la prudence d’un homme en constitution. Son discours ne règle pas le débat.
+
+Il retire cependant au texte taraniste sa caution morale. La proposition est rejetée quelques semaines plus tard par une majorité étroite. Pour la première fois depuis longtemps, le rejet ne vient pas d’une injonction venue de lui.
+
+Il vient de citoyens qui ont accepté de vivre avec l’incertitude.
+---
+# État final — 18 juin 2026
+## Institutions
+
+La France est une République parlementaire stabilisée par des réformes successives, non un régime officiellement présidé par de Gaulle. Le président de la République et le gouvernement sont élus et responsables selon les procédures ordinaires. Charles de Gaulle vit toujours à Colombey-les-Deux-Églises.
+
+Il ne détient pas de fonction constitutionnelle. Il peut pourtant, par sa puissance et son prestige, modifier le calcul de toute crise. L’Acte de Limoges, renforcé en 2024, encadre les demandes d’intervention sans pouvoir contraindre physiquement son unique détenteur.
+
+La liberté française tient donc à un équilibre fragile entre le droit, la publicité des dossiers et la retenue d’un homme.
+## Société
+
+La société française est moins marquée par la durée de l’occupation allemande et par une guerre d’Algérie aussi longue que dans notre histoire. Elle n’est pas réconciliée avec son passé. Les débats sur la persécution des Juifs, les archives du Bureau des cibles, les violences coloniales et les départs d’Algérie restent vifs.
+
+Les cultes taranistes existent, divisés entre une religion civique pacifique et une mouvance autoritaire qui veut convertir le miracle en programme national. L’école enseigne l’Appel comme un acte collectif autant que comme une métamorphose. Cette formulation est contestée chaque année.
+
+Elle empêche que la Résistance soit entièrement absorbée par la figure d’un seul homme.
+## Économie et réseaux
+
+La France possède des capacités industrielles fortes dans l’énergie, les infrastructures, la cybersécurité, l’aéronautique et les systèmes de continuité. Elles sont issues à la fois de choix publics et de décennies de préparation contre les effets possibles de Taranis. Le pays n’est ni sans chômage ni hors des concurrences mondiales.
+
+Ses réseaux sont plus redondants, plus coûteux et plus surveillés que dans un monde où la foudre ne peut pas choisir une centrale. Les collectivités contestent régulièrement le coût de cette sécurité. Les entreprises privées cherchent à vendre leur expertise de résilience à l’Europe entière.
+## Armée et place internationale
+
+L’armée française reste importante, mais elle n’est pas l’extension personnelle du général. Sa doctrine repose sur la dissuasion nationale, des forces conventionnelles européennes et des procédures de renseignement partagées. La Communauté européenne des États est plus confédérale qu’une Union fédérale.
+
+Paris y conserve une influence exceptionnelle, mais ses partenaires ont gagné des droits de regard précis sur toute opération susceptible de mobiliser Taranis. Les États-Unis demeurent un allié nécessaire. La Russie post-soviétique reste une puissance redoutée.
+
+Les États d’Afrique et d’Asie issus de l’ancien empire français entretiennent avec Paris des relations étroites, inégales et souvent critiques. La France n’est pas le centre du monde. Elle est le pays où le monde vient demander si une arme absolue peut avoir des règles.
+## Tensions ouvertes
+
+La tension principale ne porte plus sur l’existence de Taranis. Elle porte sur la propriété politique du miracle. Les taranistes veulent en faire une souveraineté française sans partage.
+
+Les Européens veulent en faire un risque commun, donc un objet de contrôle collectif. Les républicains de rupture veulent que de Gaulle promette définitivement de ne plus l’employer hors défense immédiate. De Gaulle refuse de promettre ce qu’il ne peut garantir.
+
+Il sait qu’un jour une crise réelle lui demandera peut-être de choisir entre sa parole de retrait et la survie de ceux qu’il peut sauver.
+---
+# Conclusion — Ce que la France a gagné, perdu et déformé
+
+La France a gagné du temps contre le Reich. Elle a sauvé des territoires, des institutions et des vies qui auraient pu être broyés par une guerre plus longue. Elle a évité Mers el-Kébir, écourté la guerre européenne et empêché que l’arme atomique soit utilisée contre le Japon.
+
+Ces gains ne sont ni simples ni propres. La Shoah a commencé avant que les informations ne soient suffisamment précises. La foudre a désorganisé des déportations sans arrêter le génocide.
+
+Les colonies n’ont pas reçu la liberté parce qu’un dieu français le voulait. Elles l’ont conquise dans des négociations et des conflits où la puissance de Paris restait elle-même une menace. La France a perdu la possibilité de croire que ses institutions suffisent à la protéger.
+
+Elle a appris à placer des procédures autour d’un homme qu’aucune procédure ne peut retenir. Elle a aussi déformé son récit de guerre. Pendant des décennies, les éclairs ont caché les réseaux, les soldats, les agents, les administrateurs, les victimes et les hésitations qui ont rendu leur emploi possible.
+
+Le mérite de de Gaulle n’est pas d’avoir cessé d’être dangereux. Il ne le peut pas. Il est d’avoir compris, assez tôt pour que la République survive, qu’une puissance qui ne supporte aucun contre-pouvoir ne sauve pas un peuple.
+
+Elle le met en tutelle. Le 18 juin 2026, la France ne sait toujours pas comment finir avec son sauveur. Elle sait au moins que sa liberté ne dépend pas de la foudre.
+
+Elle dépend de ce qu’elle ose décider lorsque le ciel reste calme.
