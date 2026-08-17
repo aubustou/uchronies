@@ -1,0 +1,63 @@
+schema_version: 2
+numero: '1525'
+slug: de-gaulle-incarnation-totale-de-taranis
+titre: De Gaulle, incarnation totale de Taranis
+resume: >-
+  En juin 1940, Charles de Gaulle devient un Taranis sans limites : la victoire
+  devient possible presque aussitôt, mais la République doit apprendre à vivre
+  sous la protection d’une arme vivante.
+date_divergence: '1940-06-17'
+precision_date: jour
+lieux_divergence:
+  - nom: Broadcasting House, Londres, Royaume-Uni
+    latitude: 51.5186
+    longitude: -0.1441
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 17 juin 1940, à Londres, Charles de Gaulle cesse brutalement d’être
+  seulement un général en exil : il devient l’incarnation totale de Taranis.
+  Il commande les orages, paralyse les communications, frappe à distance les
+  cibles qu’il connaît et ne vieillit presque plus. Son appel du 18 Juin ne se
+  contente pas de soutenir les volontés de résistance : il traverse les postes
+  de radio d’Europe, détruit des installations allemandes et prouve que la
+  défaite française peut être physiquement renversée.
+
+  Cette puissance ne le rend pas omniscient. De Gaulle doit toujours dépendre
+  des renseignements, des administrations et des armées pour savoir où agir.
+  Mais aucun gouvernement, allié ou adverse, ne peut désormais le contraindre
+  par la force. La France est libérée avant l’Europe, la guerre s’achève plus
+  tôt et le gaullisme devient le centre de gravité du continent.
+
+  Le problème n’est donc plus de savoir si un chef miraculeux peut sauver la
+  France, comme dans 1522, mais comment une République peut rester libre quand
+  son sauveur est une arme absolue, visible et immortelle.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: bibliotheque
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: europeenne
+  dominantes:
+    - militaire
+    - politique
+    - religieuse
+  tonalites:
+    - epique
+editorial:
+  question_centrale: Comment une République peut-elle demeurer libre lorsqu’un seul homme peut gagner toutes les guerres ?
+  singularite: Cette branche fait de de Gaulle une arme divine illimitée, et non l’hôte ambigu d’une puissance qui le dépasse.
+  conflit_structurant: La victoire précoce donne à la France la puissance, mais suspend durablement sa capacité à se gouverner sans sauveur.
+  motifs:
+    - incarnation-nationale
+    - homme-providentiel
+    - incarnations-de-la-france
+relations:
+  variantes:
+    - de-gaulle-incarnation-de-taranis
+  scenarios_apparentes: []

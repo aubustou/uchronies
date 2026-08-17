@@ -1,6 +1,6 @@
-## De Gaulle, incarnation de Taranis — version II
+# De Gaulle, incarnation totale de Taranis
 
-### Le général qui crache des éclairs
+## Prologue — Le général qui crache des éclairs
 
 **Classe : XV. Métahistoire, paranormal et science impossible**
 
