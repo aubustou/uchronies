@@ -16,6 +16,7 @@ from collections.abc import Sequence
 from dataclasses import dataclass, field
 from functools import cache
 from importlib import resources
+from math import log1p
 from pathlib import Path
 
 import jsonschema
@@ -98,6 +99,10 @@ LIBELLES_STATUT = {
 }
 CLASSE_METAHISTOIRE = 14
 LARGEUR_JAQUETTE_WEBP = 720
+ANNEE_REFERENCE_FRISE = 2025
+PART_PASSE_FRISE = 90.0
+UNITE_LOGARITHMIQUE_FRISE = 100.0
+POSITION_MAX_FRISE = 100.0
 QUALITE_JAQUETTE_WEBP = 82
 LARGEUR_COUVERTURE_PARCOURS_WEBP = 1200
 QUALITE_COUVERTURE_PARCOURS_WEBP = 80
@@ -411,6 +416,41 @@ def source_idee_vers_texte(source_idee: object) -> str:
 def libelle_annee(annee: int) -> str:
     """Rend une année signée dans la forme attendue par les lecteurs francophones."""
     return f"{-annee} av. J.-C." if annee < 0 else str(annee)
+
+
+def parametres_echelle_frise(annee_min: int, annee_max: int) -> tuple[int, float]:
+    """Choisit le pivot contemporain et la part réservée au passé de la frise."""
+    annee_pivot = min(max(ANNEE_REFERENCE_FRISE, annee_min), annee_max)
+    if annee_pivot == annee_max:
+        return annee_pivot, POSITION_MAX_FRISE
+    if annee_pivot == annee_min:
+        return annee_pivot, 0.0
+    return annee_pivot, PART_PASSE_FRISE
+
+
+def position_logarithmique_frise(annee: int, annee_min: int, annee_max: int) -> float:
+    """Place une année sur une frise log, resserrée autour du passé lointain."""
+    if annee_min == annee_max:
+        return 0.0
+
+    annee_pivot, part_passe = parametres_echelle_frise(annee_min, annee_max)
+    if annee <= annee_pivot:
+        if annee_pivot == annee_min:
+            return 0.0
+        distance = log1p((annee_pivot - annee) / UNITE_LOGARITHMIQUE_FRISE)
+        amplitude = log1p((annee_pivot - annee_min) / UNITE_LOGARITHMIQUE_FRISE)
+        return part_passe * (1 - distance / amplitude)
+
+    if annee_pivot == annee_max:
+        return POSITION_MAX_FRISE
+    distance = log1p((annee - annee_pivot) / UNITE_LOGARITHMIQUE_FRISE)
+    amplitude = log1p((annee_max - annee_pivot) / UNITE_LOGARITHMIQUE_FRISE)
+    return part_passe + (POSITION_MAX_FRISE - part_passe) * distance / amplitude
+
+
+def format_position_frise(position: float) -> str:
+    """Produit une position CSS et HTML compacte, sans perdre la précision utile."""
+    return f"{position:.3f}".rstrip("0").rstrip(".")
 
 
 def libelle_date_divergence(date: str, precision: str) -> str:
@@ -1407,19 +1447,23 @@ def section_carte_et_frise(uchronies: list[Uchronie], carte_monde_source: Path) 
     """Rend la mappemonde et la frise dans un unique panneau filtrant."""
     annee_min = min(uchronie.annee_divergence for uchronie in uchronies)
     annee_max = max(uchronie.annee_divergence for uchronie in uchronies)
+    annee_pivot, part_passe = parametres_echelle_frise(annee_min, annee_max)
     reperes: dict[int, int] = {}
     for uchronie in uchronies:
         reperes[uchronie.annee_divergence] = reperes.get(uchronie.annee_divergence, 0) + 1
-    amplitude = max(annee_max - annee_min, 1)
     boutons_reperes = "".join(
-        f'<button class="repere-frise" type="button" style="left:{(annee - annee_min) / amplitude * 100:.3f}%" '
-        f'data-annee="{annee}" aria-label="Afficher {nombre} scénario(s) dont la divergence date de {libelle_annee(annee)}"></button>'
+        f'<button class="repere-frise" type="button" '
+        f'style="left:{format_position_frise(position_logarithmique_frise(annee, annee_min, annee_max))}%" '
+        f'data-annee="{annee}" '
+        f'data-position="{format_position_frise(position_logarithmique_frise(annee, annee_min, annee_max))}" '
+        f'aria-label="Afficher {nombre} scénario(s) dont la divergence date de {libelle_annee(annee)}"></button>'
         for annee, nombre in sorted(reperes.items())
     )
     return f"""<section class="section" id="carte" aria-labelledby="titre-carte">
 <div class="section-tete"><h2 id="titre-carte">Carte &amp; frise des divergences</h2><p>La frise filtre la carte, le catalogue et la recherche.</p></div>
 <div class="panneau">{mappemonde_vers_html(uchronies, carte_monde_source)}
-<div class="frise-controles"><label class="frise-controle" for="frise-debut">De l’an <input id="frise-debut" type="range" min="{annee_min}" max="{annee_max}" value="{annee_min}"></label><label class="frise-controle" for="frise-fin">à l’an <input id="frise-fin" type="range" min="{annee_min}" max="{annee_max}" value="{annee_max}"></label><output class="frise-sortie" id="frise-sortie" for="frise-debut frise-fin"></output></div>
+<p class="frise-echelle">Échelle logarithmique : le passé lointain est resserré pour préserver la lisibilité des périodes récentes.</p>
+<div class="frise-controles"><label class="frise-controle" for="frise-debut">De l’an <input id="frise-debut" type="range" min="0" max="{POSITION_MAX_FRISE:g}" step="0.01" value="0" data-annee-min="{annee_min}" data-annee-max="{annee_max}" data-annee-pivot="{annee_pivot}" data-part-passe="{part_passe:g}" aria-valuetext="{html.escape(libelle_annee(annee_min))}"></label><label class="frise-controle" for="frise-fin">à l’an <input id="frise-fin" type="range" min="0" max="{POSITION_MAX_FRISE:g}" step="0.01" value="{POSITION_MAX_FRISE:g}" data-annee-min="{annee_min}" data-annee-max="{annee_max}" data-annee-pivot="{annee_pivot}" data-part-passe="{part_passe:g}" aria-valuetext="{html.escape(libelle_annee(annee_max))}"></label><output class="frise-sortie" id="frise-sortie" for="frise-debut frise-fin"></output></div>
 <div class="frise-rail" aria-hidden="true">{boutons_reperes}</div>
 <div class="frise-bornes"><span>{html.escape(libelle_annee(annee_min))}</span><span>{html.escape(libelle_annee(annee_max))}</span></div></div></section>"""
 

@@ -27,7 +27,9 @@ from uchronies.site import (
     genere,
     libelle_date_divergence,
     lit_fiche,
+    parametres_echelle_frise,
     periode_filtre,
+    position_logarithmique_frise,
     trouve_dossiers_sans_fiche,
     url_site,
     verifie_fiche,
@@ -47,6 +49,16 @@ class TestFiltrageFrise(unittest.TestCase):
 
     def tearDown(self) -> None:
         self.temporaire.cleanup()
+
+    def test_l_echelle_logarithmique_resserre_le_passe_prehistorique(self) -> None:
+        """La préhistoire ne réduit plus l'époque moderne à l'extrémité de la frise."""
+        annee_min, annee_max = -9000, 2050
+
+        self.assertEqual(parametres_echelle_frise(annee_min, annee_max), (2025, 90.0))
+        self.assertEqual(position_logarithmique_frise(annee_min, annee_min, annee_max), 0.0)
+        self.assertEqual(position_logarithmique_frise(annee_max, annee_min, annee_max), 100.0)
+        self.assertLess(position_logarithmique_frise(0, annee_min, annee_max), 35)
+        self.assertGreater(position_logarithmique_frise(1789, annee_min, annee_max), 65)
 
     def _cree_corpus(self) -> None:
         """Construit un corpus indépendant du contenu réel du dépôt."""
@@ -426,6 +438,7 @@ class TestFiltrageFrise(unittest.TestCase):
         self.assertIn("data-carrousel-suivant", accueil)
         self.assertIn("document.querySelectorAll('.carrousel-canon')", script)
         self.assertIn("piste.append(...diapositives)", script)
+        self.assertIn("piste.scrollLeft=0", script)
         self.assertIn("function positionDansPiste(diapositive)", script)
         self.assertIn("Scénario développé", accueil)
         for precedent, suivant in (('id="canon"', 'id="parcours"'), ('id="parcours"', 'id="catalogue"')):

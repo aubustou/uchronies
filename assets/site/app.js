@@ -35,9 +35,37 @@ function normaliseRecherche(texte) {
 function formatAnnee(annee) {
   return annee < 0 ? `${Math.abs(annee)} av. J.-C.` : String(annee);
 }
+function parametresFrise() {
+  return {
+    anneeMin:Number(friseDebut?.dataset.anneeMin),
+    anneeMax:Number(friseDebut?.dataset.anneeMax),
+    anneePivot:Number(friseDebut?.dataset.anneePivot),
+    partPasse:Number(friseDebut?.dataset.partPasse),
+  };
+}
+function positionVersAnneeFrise(position) {
+  const {anneeMin,anneeMax,anneePivot,partPasse}=parametresFrise();
+  if(!Number.isFinite(anneeMin)||!Number.isFinite(anneeMax)||anneeMin===anneeMax) return anneeMin;
+  const positionBornee=Math.max(0,Math.min(100,Number(position)));
+  const unite=100;
+  if(positionBornee<=partPasse&&anneePivot>anneeMin&&partPasse>0) {
+    const amplitude=Math.log1p((anneePivot-anneeMin)/unite);
+    return Math.round(anneePivot-unite*Math.expm1((1-positionBornee/partPasse)*amplitude));
+  }
+  if(anneePivot<anneeMax&&partPasse<100) {
+    const amplitude=Math.log1p((anneeMax-anneePivot)/unite);
+    return Math.round(anneePivot+unite*Math.expm1((positionBornee-partPasse)/(100-partPasse)*amplitude));
+  }
+  return anneePivot;
+}
+function actualiseValeurAccessibleFrise() {
+  [friseDebut,friseFin].forEach(controle=>{
+    if(controle) controle.setAttribute('aria-valuetext',formatAnnee(positionVersAnneeFrise(controle.value)));
+  });
+}
 function bornesFrise() {
-  let debut=Number(friseDebut?.value);
-  let fin=Number(friseFin?.value);
+  let debut=positionVersAnneeFrise(friseDebut?.value);
+  let fin=positionVersAnneeFrise(friseFin?.value);
   if(debut>fin) [debut,fin]=[fin,debut];
   return [debut,fin];
 }
@@ -58,6 +86,7 @@ function correspondAuxFiltres(element,texte) {
   return normaliseRecherche(texte).includes(q) && comprendPersonnage && dansPeriode && disponible && facettesRetenues(element);
 }
 function appliqueFiltres() {
+  actualiseValeurAccessibleFrise();
   if(friseSortie) {
     const [debut,fin]=bornesFrise();
     friseSortie.textContent=`${formatAnnee(debut)} — ${formatAnnee(fin)}`;
@@ -150,8 +179,8 @@ personnage?.addEventListener('search',appliqueFiltres);
 filtreDisponibles?.addEventListener('change',appliqueFiltres);
 [friseDebut,friseFin].forEach(controle=>controle?.addEventListener('input',appliqueFiltres));
 document.querySelectorAll('.repere-frise').forEach(repere=>repere.addEventListener('click',()=>{
-  friseDebut.value=repere.dataset.annee;
-  friseFin.value=repere.dataset.annee;
+  friseDebut.value=repere.dataset.position;
+  friseFin.value=repere.dataset.position;
   appliqueFiltres();
 }));
 chips.forEach(chip=>chip.addEventListener('click',()=>{
@@ -236,6 +265,7 @@ document.querySelectorAll('.carrousel-canon').forEach(carrousel=>{
     [diapositives[index],diapositives[aleatoire]]=[diapositives[aleatoire],diapositives[index]];
   }
   piste.append(...diapositives);
+  piste.scrollLeft=0;
   let index=0;
   function positionDansPiste(diapositive) {
     return diapositive.getBoundingClientRect().left-piste.getBoundingClientRect().left+piste.scrollLeft;

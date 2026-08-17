@@ -2,11 +2,8 @@ schema_version: 2
 numero: '814'
 slug: le-prince-republicain
 titre: Le prince républicain
-resume: En 2017, Adrien Valère, héritier d’une dynastie politique et figure caligulesque, est élu à la place d’Emmanuel Macron. La Ve République devient progressivement une cour impériale élective, jusqu’à ce que l’entourage présidentiel conspire pour sauver les institutions.
+resume: Né d’un réseau civique conservé depuis 1958, Adrien Valère devance Emmanuel Macron en 2017 et transforme la présidence en cour élective. Lorsque l’Élysée tente d’instrumentaliser l’exception, ses propres soutiens activent la destitution pour sauver la Ve République.
 date_divergence: '1958'
-entites:
-  personnages:
-  - Adrien Valère
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France
@@ -17,18 +14,39 @@ source_idee:
   auteur: Colonel Muller
 publication:
   format: scenario
-  statut: a_revoir
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-08-17'
 classement:
   classe: VIII
   periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  - economique
+  tonalites:
+  - ambigue
+  - tragique
+entites:
+  personnages:
+  - Adrien Valère
+editorial:
+  question_centrale: >-
+    Comment une République présidentialisée peut-elle empêcher que les médiations
+    nécessaires deviennent les instruments d’une cour ?
+  singularite: >-
+    La dérive ne naît pas d’un coup d’État, mais d’une dynastie d’intermédiaires,
+    d’une majorité reconnaissante et d’une exception que le président veut faire exister.
+  conflit_structurant: >-
+    Chaque acteur qui protège le président pour éviter le chaos renforce l’ordre personnel
+    qu’il faudra ensuite briser sans abolir les règles communes.
+  motifs:
+  - homme-providentiel
+  - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
   scenarios_apparentes: []
-revision:
-  categorie: developpement
-  problemes:
-  - L’analogie caligulesque est saisissante, mais elle prend parfois la place de la causalité politique concrète.
-  priorites:
-  - Préciser les mécanismes d’accession, les contre-pouvoirs et l’issue institutionnelle de la cour républicaine.
