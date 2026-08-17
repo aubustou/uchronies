@@ -128,6 +128,7 @@ code { background:var(--code); padding:2px 6px; border-radius:4px; font-size:0.9
 .reperes-carte { position:absolute; inset:0; pointer-events:none; }
 .repere-carte { position:absolute; width:12px; height:12px; transform:translate(-50%,-50%) translate(var(--decalage-x),var(--decalage-y)); border:2px solid var(--panneau); border-radius:50%; background:var(--accent); box-shadow:0 1px 4px var(--ombre); pointer-events:auto; }
 .repere-carte:hover, .repere-carte:focus-visible { outline:2px solid var(--texte); outline-offset:3px; z-index:1; }
+.frise-echelle { margin:20px 0 -4px; color:var(--sourdine); font:0.82rem system-ui,sans-serif; }
 .frise-controles { display:grid; grid-template-columns:1fr 1fr auto; gap:16px; align-items:end; margin-top:20px; }
 .frise-controle { display:grid; gap:5px; color:var(--doux); font:0.85rem system-ui,sans-serif; }
 .frise-controles input[type="range"] { accent-color:var(--accent); width:100%; }
