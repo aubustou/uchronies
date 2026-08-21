@@ -1,0 +1,9 @@
+# Sources et repères
+
+- Archives municipales de Lyon, « [Lyon, les années Rabelais (1532-1548)](https://www.archives-lyon.fr/expos/lyon-les-annees-rabelais) », consulté le 21 août 2026. Pour la présence de Rabelais à Lyon, ses fonctions à l’Hôtel-Dieu de novembre 1532 à février 1535 et son insertion dans le milieu éditorial lyonnais.
+- Bibliothèque nationale de France, « [Biographie de François Rabelais](https://classes.bnf.fr/dossitsm/b-rabela.htm) », consulté le 21 août 2026. Pour la parution de *Pantagruel* en 1532, sa condamnation par la Sorbonne en 1533 et la protection de Jean du Bellay.
+- Nadine Vivier, « [Communaux et vitalité communautaire en France à la fin de l’Ancien Régime et pendant la Révolution](https://www.persee.fr/doc/ahrf_0003-4436_1999_num_315_1_2224) », *Annales historiques de la Révolution française*, no 315, 1999, p. 63-81. Pour la persistance et les conflits relatifs aux droits collectifs d’usage durant la Révolution.
+- Hilton L. Root, « [État et communautés villageoises dans la France moderne : en Bourgogne aux XVIIe et XVIIIe siècles](https://www.persee.fr/doc/rhmc_0048-8003_1992_num_39_2_1634) », *Revue d’histoire moderne et contemporaine*, t. 39, no 2, 1992, p. 303-323. Pour les rapports contradictoires entre centralisation monarchique et communautés rurales.
+- Chapelle de l’Hôtel-Dieu de Lyon, « [Chapelle de l’Hôtel-Dieu (Lyon)](https://fr.wikipedia.org/wiki/Chapelle_de_l%27H%C3%B4tel-Dieu_%28Lyon%29) », consulté le 21 août 2026. Coordonnées du point représentatif de l’ancien Hôtel-Dieu : 45.759199, 4.836148.
+
+Le métayer Pierre Chassagne, le traité *De la bonne grange*, les règlements, institutions, lois et événements propres à cette branche sont fictifs. Les sources documentent le socle : activité lyonnaise de Rabelais, circulation imprimée, communautés villageoises, communaux et politiques de subsistance ; l’enchaînement vers une République des communes relève de l’uchronie.
