@@ -680,6 +680,12 @@ L’autorité appartient aux chaînes de récitation. Les conciles confrontent d
 
 La destruction d’une communauté peut supprimer définitivement une version du passé.
 
+### **Le tombeau du Christ reste fermé**
+
+Les deux légionnaires chargés de le garder ne quittent pas leur poste et le trouvent toujours scellé le lendemain. Pourtant, à l’ouverture, le corps de Jésus a disparu et l’ange est assis sur le caveau.
+
+La résurrection devient un miracle que des témoins romains, irréprochables dans l’exécution de leur mission, ne peuvent ni expliquer ni attribuer aux disciples.
+
 ### **Jésus de Cilicie**
 
 Jésus grandit dans une diaspora juive hellénophone. Tarse, Antioche et l’Anatolie deviennent des centres chrétiens précoces.
