@@ -684,7 +684,7 @@ La destruction d’une communauté peut supprimer définitivement une version du
 
 Les deux légionnaires chargés de le garder ne quittent pas leur poste et le trouvent toujours scellé le lendemain. Pourtant, à l’ouverture, le corps de Jésus a disparu et l’ange est assis sur le caveau.
 
-La résurrection devient un miracle que des témoins romains, irréprochables dans l’exécution de leur mission, ne peuvent ni expliquer ni attribuer aux disciples.
+La résurrection devient un miracle que des témoins romains, irréprochables dans l’exécution de leur mission, ne peuvent ni expliquer ni attribuer aux disciples. Le Temple ne peut plus aisément contester que Jésus est le Messie promis ; le judaïsme devient majoritairement messianique et Paul ne fonde plus, depuis des communautés cachées, une religion universelle séparée.
 
 ### **Jésus de Cilicie**
 
