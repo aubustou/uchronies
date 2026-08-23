@@ -182,7 +182,7 @@ sont `schema_version`, `numero`, `slug`, `titre`, `resume`, `date_divergence`,
 La date de divergence accepte une
 année ou une date ISO, par exemple `1789`, `1914-07-31` ou `-0052` pour 52 av.
 J.-C. ; elle alimente la frise et les filtres du site. La source d'idée est
-structurée ; `premisse_complete` et `lieux_divergence` restent facultatifs.
+structurée ; `premisse_complete`, `notes_conception` et `lieux_divergence` restent facultatifs.
 Chaque classe possède une centaine réservée et les
 numéros sont donc uniques : la première utilise `100` à `199`, la deuxième
 `200` à `299`, et ainsi de suite. Le champ facultatif `lieux_divergence`
@@ -282,6 +282,7 @@ ce tableau est refusé par `uchronies-verifier`.
 | `classement` | oui | bloc | Classe et vocabulaires de filtre. |
 | `relations` | oui | bloc | Liens explicites vers d'autres fiches. |
 | `premisse_complete` | non | texte | Version développée de la prémisse ; à défaut, le site affiche `resume`. |
+| `notes_conception` | non | texte | Directives de développement transmises au prompt de rédaction, sans affichage public. |
 | `lieux_divergence` | non | liste de blocs | Points géographiques portés par la mappemonde. |
 | `editorial` | non | bloc | Couche éditoriale ; obligatoire en `bibliotheque` et en `canon`. |
 | `revision` | non | bloc | Diagnostic d'une fiche à reprendre. |

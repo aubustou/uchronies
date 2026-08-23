@@ -171,6 +171,7 @@ class Uchronie:
     source_idee: str
     annee_divergence: int
     premisse_complete: str | None
+    notes_conception: str | None
     lieux_divergence: list[LieuDivergence]
     personnages: list[str]
     scenarios: list[ScenarioDeveloppe]
@@ -627,6 +628,9 @@ def charge_uchronie(fiche_path: Path, jaquettes_defaut_dir: Path) -> Uchronie:
         annee_divergence=annee_de_date_divergence(date_divergence, fiche_path),
         premisse_complete=valeur_texte(metadata, "premisse_complete", fiche_path)
         if "premisse_complete" in metadata
+        else None,
+        notes_conception=valeur_texte(metadata, "notes_conception", fiche_path)
+        if "notes_conception" in metadata
         else None,
         lieux_divergence=lit_lieux_divergence(metadata, fiche_path),
         personnages=liste_de_textes(entites, "personnages"),
@@ -1762,12 +1766,22 @@ def prompt_scenario(uchronie: Uchronie, premisse: str) -> str:
 
     Le texte ne contient volontairement aucune accolade littérale : c'est une f-string.
     """
+    notes_conception = (
+        f"""
+
+Notes de conception
+{uchronie.notes_conception}
+"""
+        if uchronie.notes_conception
+        else ""
+    )
+
     return f"""Tu travailles dans le dépôt des Uchronies. Rédige le scénario complet de cette fiche, en français, dans le fichier `scenario.md` de son dossier. La prémisse est le contrat du texte : elle ne se réécrit pas, elle se déploie.
 
 {entete_prompt(uchronie)}
 
 Prémisse
-{premisse}
+{premisse}{notes_conception}
 
 Plan attendu
 Le corpus suit un plan constant, du plus ancien scénario au plus récent. Respecte-le.

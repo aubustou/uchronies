@@ -16,6 +16,7 @@
     "precision_date": {"enum": ["annee", "mois", "jour"]},
     "source_idee": {"$ref": "#/$defs/sourceIdee"},
     "premisse_complete": {"type": "string", "minLength": 1},
+    "notes_conception": {"type": "string", "minLength": 1},
     "lieux_divergence": {"type": "array", "items": {"$ref": "#/$defs/lieu"}},
     "publication": {"$ref": "#/$defs/publication"},
     "classement": {"$ref": "#/$defs/classement"},
