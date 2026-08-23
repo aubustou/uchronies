@@ -1,6 +1,29 @@
 - id: idee-devenue-institution
   titre: Idée devenue institution
   question: L’idée devient institution ; l’institution échappe à ses fondateurs.
+- id: jesus-avatar-de-vishnou
+  titre: Jésus, avatar de Vishnou
+  question: Que devient le monde lorsque l’Incarnation chrétienne entre dans la grammaire des avatars ?
+  resume: Du Malabar du Ve siècle au punk catholique romain, l’Inde assimile Jésus, puis l’Occident se dispute ce que cette assimilation a fait au Christ.
+  type: Cycle
+  presentation: chronologique
+  niveau_editorial: atelier
+  selection:
+  - scenario: jesus-devient-un-avatar-de-vishnou
+    position: 1
+    role: La christologie du Malabar fait entrer Jésus dans la logique des avatars.
+  - scenario: les-portugais-decouvrent-jesus-vishnou
+    position: 2
+    role: Rome découvre un Christ qu’elle ne contrôle plus entièrement.
+  - scenario: jesus-est-indien-le-christianisme-missionnaire-est-etranger
+    position: 3
+    role: Le nationalisme indien retourne Jésus contre les missions et l’Empire.
+  - scenario: guenon-et-le-christ-prevedique
+    position: 4
+    role: Le comparatisme et Guénon font de Jésus un conflit métaphysique mondial.
+  - scenario: no-avatar
+    position: 5
+    role: La contre-culture unit Jésus et Krishna ; le punk les sépare à nouveau.
 - id: savoir-marginal
   titre: Savoir marginal
   question: Que devient un savoir tenu à l’écart jusqu’au jour où il devient indispensable ?

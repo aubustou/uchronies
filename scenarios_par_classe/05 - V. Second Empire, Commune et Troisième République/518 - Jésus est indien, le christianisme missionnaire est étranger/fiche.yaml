@@ -1,0 +1,57 @@
+schema_version: 2
+numero: '518'
+slug: jesus-est-indien-le-christianisme-missionnaire-est-etranger
+titre: Jésus est indien, le christianisme missionnaire est étranger
+resume: Le nationalisme indien revendique Jésus comme une figure assimilée depuis quinze siècles, tout en récusant les missions européennes.
+date_divergence: '1885'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1885, les premiers congrès du nationalisme indien découvrent qu’ils ne peuvent
+  opposer simplement une Inde hindoue à un Empire chrétien. Depuis quinze siècles,
+  une partie du pays prie, commente et représente Jésus dans le vocabulaire de
+  Vishnou. Les militants reprennent donc la formule forgée contre les Portugais :
+  « Jésus est indien ; le christianisme missionnaire est étranger. »
+
+  Cette appropriation donne à la critique coloniale une arme inhabituelle. Les
+  missionnaires ne peuvent plus prétendre apporter une vérité inconnue ; leurs
+  interlocuteurs les accusent de proposer une version occidentale, appauvrie et
+  provinciale d’un Christ dont l’Inde aurait conservé la profondeur métaphysique.
+  Vivekananda peut présenter une christologie indigène à ses auditoires occidentaux,
+  puis Gandhi invoquer le Sermon sur la montagne sans avoir à choisir entre le
+  Christ et son refus de la domination britannique.
+
+  Le Raj s’enferme dans un problème administratif et politique. Ses recenseurs
+  exigent de choisir entre « hindou » et « chrétien » ; des communautés répondent
+  qu’elles sont les deux, ou que la question elle-même est coloniale. L’identité
+  nationale se construit moins comme une défense contre l’étranger que comme la
+  preuve que l’Inde finit par transformer les religions et les empires qui veulent
+  la transformer.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - politique
+  - religieuse
+  - culturelle
+  tonalites:
+  - ambigue
+  - epique
+editorial:
+  motifs:
+  - jesus-avatar-de-vishnou
+entites:
+  personnages:
+  - Jésus
+relations:
+  variantes: []
+  scenarios_apparentes: []

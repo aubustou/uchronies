@@ -1,0 +1,54 @@
+schema_version: 2
+numero: '232'
+slug: jesus-devient-un-avatar-de-vishnou
+titre: Jésus devient un avatar de Vishnou
+resume: Au Ve siècle, les chrétiens du Malabar traduisent l’Incarnation dans le langage des avatars et font de Jésus une figure indienne.
+date_divergence: '0450'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 450, des maîtres chrétiens du Malabar cessent de traiter le mot « avatar »
+  comme une simple image commode. Pour expliquer comment le Verbe peut prendre
+  chair sans cesser d’être divin, ils soutiennent que Jésus est la descente de
+  Vishnou dans une condition humaine historique. La croix, la résurrection, le
+  dharma et la délivrance sont discutés dans une même grammaire théologique.
+
+  Cette christologie ne produit pas une Église uniforme. Certaines écoles font
+  du Nazaréen un avatar complet ; d’autres une manifestation partielle, un guru
+  divin ou l’accomplissement singulier d’une présence plus vaste. Les Évangiles,
+  lus en syriaque puis en langues du Sud, deviennent les textes d’une grande
+  tradition christo-vaishnavite concurrente des autres traditions de Vishnou.
+
+  Durant les siècles suivants, cette lecture quitte les communautés chrétiennes
+  pour pénétrer des cercles vaishnavites. Jésus reçoit des généalogies sacrées,
+  des incarnations antérieures et des rapports toujours disputés avec Rama et
+  Krishna. Quand les Européens arrivent, ils ne rencontrent donc pas seulement
+  une ancienne Église orientale : ils rencontrent un Jésus indien depuis près
+  d’un millénaire.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - culturelle
+  tonalites:
+  - ambigue
+  - epique
+editorial:
+  motifs:
+  - jesus-avatar-de-vishnou
+entites:
+  personnages:
+  - Jésus
+relations:
+  variantes: []
+  scenarios_apparentes: []

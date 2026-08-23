@@ -1,0 +1,56 @@
+schema_version: 2
+numero: '760'
+slug: guenon-et-le-christ-prevedique
+titre: Guénon et le Christ prévédique
+resume: En gagnant Bénarès plutôt que Le Caire, Guénon fait de la tradition indienne de Jésus la matrice de sa critique de l’Occident.
+date_divergence: '1925'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le XIXe siècle européen a déjà perdu l’innocence de son comparatisme. À chaque
+  récit attribué à l’Inde, les historiens du christianisme doivent décider s’ils
+  ont devant eux un motif réellement préchrétien, une transmission syriaque,
+  un legs indo-européen, une interpolation médiévale ou une invention orientaliste.
+  Certains philologues reconstruisent même un « Christ prévédique », ancêtre de
+  Jésus, Krishna, Dionysos et Baldr ; d’autres fondent une école palestinienne
+  qui entend arracher Jésus à cette immense machine à rapprochements.
+
+  En 1925, René Guénon choisit Bénarès plutôt que Le Caire. Il ne voit plus dans
+  l’islam la porte de la Tradition, mais dans l’Inde une civilisation capable
+  d’intégrer Jésus sans lui retirer son caractère divin. Le christianisme romain
+  devient à ses yeux une forme exotérique, occidentale et appauvrie d’une vérité
+  dont les écoles christo-vaishnavites gardent la métaphysique.
+
+  Sa présence fait de la controverse savante une bataille mondiale. Des brahmanes,
+  des chrétiens indiens, des théosophes et des nationalistes se disputent ce
+  Français qui semble donner raison à l’Inde contre l’Europe. Pour le monde
+  occidental, connaître Jésus ne consiste plus seulement à reconstruire la
+  Palestine du Ier siècle : c’est aussi se demander ce que quinze siècles de
+  théologie indienne ont révélé, déformé ou inventé à son sujet.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - culturelle
+  - religieuse
+  - scientifique
+  tonalites:
+  - ambigue
+editorial:
+  motifs:
+  - jesus-avatar-de-vishnou
+entites:
+  personnages:
+  - Jésus
+relations:
+  variantes: []
+  scenarios_apparentes: []

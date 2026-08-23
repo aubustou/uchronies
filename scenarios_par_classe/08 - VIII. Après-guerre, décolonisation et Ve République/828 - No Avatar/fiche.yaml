@@ -1,0 +1,57 @@
+schema_version: 2
+numero: '828'
+slug: no-avatar
+titre: No Avatar
+resume: En 1979, Pidgeon Freedom transforme le refus de Jésus-Vishnou en cri de révolte du punk catholique romain.
+date_divergence: '1967'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  La contre-culture des années 1960 découvre qu’elle n’a pas à choisir entre
+  Jésus et Krishna. Des communautés Jesus-Krishna, héritières d’une tradition
+  indienne vénérable de quinze siècles, mêlent croix, tilak, tablas, chants
+  évangéliques et Évangiles lus à travers le Vedanta. Les enfants de familles
+  protestantes assurent à leurs parents qu’ils n’ont pas abandonné Jésus : ils
+  l’ont rendu à une histoire sacrée plus vaste que l’Occident.
+
+  Leur propre jeunesse finit pourtant par y voir une nouvelle convention. Vers
+  1979, Pidgeon Freedom, groupe fictif de punk catholique romain, publie No Avatar.
+  Ses chansons — « One Incarnation », « My Parents Found Vishnu », « Nazareth,
+  Not Benares » et « Three Chords / One God » — opposent aux gurus, aux mariages
+  syncrétiques et au commerce spirituel un Christ unique, apocalyptique et romain.
+  « JESUS IS NOT VISHNU » devient un slogan de rébellion générationnelle.
+
+  Cette orthodoxie punk est à la fois anti-guru, anti-consumériste, anti-Reagan
+  et hostile aux télévangélistes qui veulent la récupérer. Vingt ans plus tard,
+  ses disques sont pourtant remastérisés et vendus par les institutions mêmes
+  qu’ils visaient. Le cycle se ferme alors sur une nouvelle querelle familiale :
+  les enfants des anciens punks devront décider si l’exclusivisme devenu respectable
+  reste une révolte, ou seulement une autre manière d’oublier l’Inde.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - culturelle
+  - religieuse
+  - sociale
+  tonalites:
+  - satirique
+  - ambigue
+editorial:
+  motifs:
+  - jesus-avatar-de-vishnou
+entites:
+  personnages:
+  - Jésus
+relations:
+  variantes: []
+  scenarios_apparentes: []
