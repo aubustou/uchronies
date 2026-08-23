@@ -20,7 +20,15 @@ RACINE = Path(__file__).resolve().parent.parent
 SOURCE = RACINE / "scenarios_par_classe"
 sys.path.insert(0, str(RACINE / "src"))
 
-from uchronies.site import Uchronie, charge_uchronie, charge_uchronies, prompt_fiche, prompt_scenario  # noqa: E402
+from uchronies.site import (  # noqa: E402
+    Motif,
+    Uchronie,
+    charge_motifs,
+    charge_uchronie,
+    charge_uchronies,
+    prompt_fiche,
+    prompt_scenario,
+)
 
 
 def commande(
@@ -71,14 +79,27 @@ def branche_distante_par_defaut() -> str:
     return reference.removeprefix(prefixe)
 
 
-def est_premisse_a_developper(uchronie: Uchronie) -> bool:
-    """Sélectionne uniquement une prémisse sans aucun scénario déjà rédigé."""
-    return uchronie.format_editorial == "premisse" and uchronie.statut == "a_developper" and not uchronie.developpe
+def est_premisse_a_developper(uchronie: Uchronie, motifs: dict[str, Motif]) -> bool:
+    """Sélectionne une prémisse autonome, sans scénario déjà rédigé.
+
+    Les cycles, les compositions en miroir et les scénarios composites ne sont
+    pas des points d'entrée : ils supposent l'existence d'autres prémisses.
+    Les scénarios apparentés restent éligibles, car ce lien est seulement une
+    proximité éditoriale et ne rend pas la prémisse dépendante.
+    """
+    if uchronie.format_editorial != "premisse" or uchronie.statut != "a_developper" or uchronie.developpe:
+        return False
+    if uchronie.classe_id == 14 or uchronie.variantes:
+        return False
+    return all(
+        motifs[motif].type_collection != "Cycle" and motifs[motif].presentation != "miroir" for motif in uchronie.motifs
+    )
 
 
 def choisit_premisse(numero: str | None) -> Uchronie:
     """Tire une fiche éligible, ou retrouve celle demandée pour un essai ciblé."""
-    candidates = [uchronie for uchronie in charge_uchronies(SOURCE) if est_premisse_a_developper(uchronie)]
+    motifs = charge_motifs(SOURCE)
+    candidates = [uchronie for uchronie in charge_uchronies(SOURCE) if est_premisse_a_developper(uchronie, motifs)]
     if not candidates:
         raise RuntimeError("Aucune prémisse à développer n'est disponible.")
     if numero is None:
