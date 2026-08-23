@@ -1,0 +1,140 @@
+schema_version: 2
+numero: '1616'
+slug: etat-darmistice
+titre: L’État d’armistice
+resume: En 2026, une défaite éclair face à un Occupant continental jamais nommé force la France à demander l’armistice. En cinq ans, les concessions successives transforment un gouvernement de salut public en régime durable, sans qu’un second coup d’État soit jamais nécessaire.
+date_divergence: '2026'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 2026, une guerre conventionnelle de haute intensité provoque une défaite française et européenne en quelques semaines. Paris est menacée ou perdue ; l’armée n’est pas détruite, mais la guerre métropolitaine ne peut plus être poursuivie. La demande d’armistice ouvre moins une collaboration assumée qu’une succession de compromis censés préserver les Français.
+
+  En 2031, l’État né de cette urgence ne ressemble plus au gouvernement respectable de juillet 2026. Pourtant, chaque cabinet est sorti du précédent : le basculement entier s’est accompli par continuité administrative, par départs et par ralliements.
+notes_conception: |-
+  ## Contrat commun à la trilogie
+
+  Cette fiche est le premier cycle d’un ensemble de quatre focales : `la-france-libre-en-archipel`, `la-guerre-des-infrastructures` et `les-passages`. La période est strictement 2026-2031 : 2026, **la Défaite** ; 2027, **la Reconstruction** ; 2028, **la Collaboration** ; 2029, **la Radicalisation** ; 2030, **la Guerre intérieure** ; 2031, **la Marée haute**. Le récit s’arrête en 2031, sans Libération écrite d’avance, sans effondrement final et sans vainqueur militaire imposé.
+
+  L’Occupant ne doit **jamais** être nommé ni véritablement défini. Le lecteur sait seulement qu’il est continental, autoritaire, anti-américain, militairement victorieux et qu’il prétend bâtir un ordre international nouveau. Ne pas transformer cette donnée en scénario d’invasion russe identifiable, chinois identifiable, ou en géopolitique exhaustive : le sujet est ce que les Français font de leur défaite. Les personnes réelles citées sont des personnages fictionnels dans ce cadre contrefactuel ; ne rien leur attribuer comme position ou action réelle.
+
+  ## Le point de départ : l’armistice, avant la collaboration
+
+  Une guerre conventionnelle de très haute intensité fait tomber la défense européenne en quelques semaines. Paris est menacée ou perdue. L’armée française conserve une partie de ses forces, mais la poursuite de la guerre métropolitaine devient impossible. Le Royaume-Uni tient ; les États-Unis continuent le combat ou deviennent le principal arrière stratégique allié.
+
+  Emmanuel Macron est encore président de la République. Sébastien Lecornu dirige le dernier gouvernement de guerre. Fabien Mandon annonce que la bataille métropolitaine est perdue. La question initiale n’est pas « faut-il collaborer ? », mais :
+
+  > **Faut-il demander l’armistice ?**
+
+  C’est cette question, et non une conversion idéologique instantanée, qui rend tout le reste possible.
+
+  ## La première photographie du régime
+
+  Le gouvernement initial doit paraître compétent, composite et même rassurant. Chaque nom a une fonction narrative, mais aucune trajectoire ne doit être traitée comme mécaniquement écrite.
+
+  - **Emmanuel Macron** demeure président constitutionnel marginalisé : une figure de continuité légale, progressivement réduite à une signature et à un alibi.
+  - **Pierre de Villiers** devient le chef du nouvel État : le visage rassurant d’un salut public, équivalent structurel de Pétain sans imitation automatique.
+  - **François Bayrou**, vice-président du Conseil, tient les compromis : son rôle est celui qui permet de montrer comment une concession réellement utile rend la suivante possible.
+  - **Sébastien Lecornu** garde la Défense, l’armistice et l’armée résiduelle : conserver une armée française peut préserver une souveraineté ou fournir l’ossature du régime.
+  - **Fabien Mandon** incarne le haut commandement et la parole de vérité militaire : son constat honnête de la défaite devient une légitimation politique de l’armistice.
+  - **Jean-Yves Le Drian** assure les Affaires étrangères et la continuité diplomatique ; **François Villeroy de Galhau** les finances ; **Patrice Caine** la production industrielle ; **Thierry Breton** les relations économiques continentales.
+  - **Laurent Berger** reçoit le Travail ; **Bernard Cazeneuve** l’Intérieur et l’ordre public ; **Nicolas Lerner** la sécurité et la coordination ; **Didier-Roland Tabuteau** la justice et la continuité juridique.
+  - **Jean Castex** tient les transports et le ravitaillement ; **Arnaud Rousseau** l’agriculture ; **Stanislas Dehaene** l’instruction ; **François Lecointre** les combattants et la mobilisation.
+  - L’information reste d’abord un appareil modéré, dont le durcissement est ultérieur.
+
+  **Alice Rufo manque déjà sur la photographie** : cette absence prépare le deuxième volet, sans détourner celui-ci de son centre de gravité.
+
+  ## 2026 : le régime raisonnable
+
+  Les premiers mois doivent presque frustrer un lecteur qui attendrait un simple Vichy contemporain. Le gouvernement obtient réellement des choses. Castex rétablit des flux ferroviaires. Villeroy évite la panique financière. Bernard Fontana maintient le parc nucléaire. Carrefour, Leclerc et le groupe Mulliez empêchent certaines pénuries. Caine préserve les capacités industrielles. Bayrou obtient de vraies concessions dans les négociations avec l’Occupant. De Villiers semble raisonnable. Même des adversaires peuvent admettre : « Ils font ce qu’ils peuvent. »
+
+  Cette efficacité est indispensable : elle donne une valeur morale et matérielle au maintien du régime. Aucun protagoniste ne doit être réduit à un masque de méchant dès 2026.
+
+  ## 2027 : la marée des concessions
+
+  L’Occupant réclame successivement davantage de production, de contrôle informationnel, de policiers français, de travailleurs, d’accès aux données et d’intégration économique. Chaque ministre peut répondre qu’un refus livrerait directement le domaine concerné à l’Occupant.
+
+  Les trajectoires se répartissent alors entre ceux qui partent, ceux qui restent pour limiter les dégâts et ceux qui découvrent que le système leur convient. Laurent Berger peut partir tôt quand la protection du travail devient mobilisation de main-d’œuvre. Cazeneuve devient une gêne permanente, combat l’internement administratif puis peut démissionner. Lecointre rompt effectivement avec le régime et rejoint la France libre. Il est remplacé aux combattants et à la mobilisation par un personnage fictif, issu des réserves, qui devient le véritable Darnand de cette trajectoire. Lerner doit rester incertain le plus longtemps possible : préserver un outil français de sécurité signifie-t-il encore le contrôler ?
+
+  ## 2028-2030 : la politisation du régime
+
+  Les technocrates partis doivent être remplacés. **Jordan Bardella** apparaît d’abord comme un ralliement national de reconstruction. **Éric Zemmour** arrive plus tard, lorsque le régime cherche moins des gestionnaires que de la doctrine, un récit national et des ennemis cohérents.
+
+  L’élément distinctif est une **fraction de LFI ralliée**. Dans cette divergence, Jean-Luc Mélenchon rompt avec elle. La fraction explique que la guerre américaine est perdue, que sa poursuite sacrifierait les Français, que l’ordre européen et libéral est mort, que la planification et la souveraineté économique deviennent possibles, et qu’il faut empêcher la droite de monopoliser la reconstruction. Elle comprend notamment :
+
+  - **Mathilde Panot**, représentation politique ;
+  - **Manuel Bompard**, appareil ;
+  - **Clémence Guetté**, économie dirigée ;
+  - **Sophia Chikirou**, appareil médiatique ;
+  - **Antoine Léaument**, propagande numérique ;
+  - **Louis Boyard**, jeunesse ;
+  - **David Guiraud** et **Thomas Portes**, agitation et mobilisation militantes ;
+  - **Rima Hassan**, discours international anti-occidental.
+
+  Ils peuvent détester Zemmour tout en siégeant dans le même État, parce que chacun pense empêcher l’autre de confisquer le pays. Ne pas faire de ce bloc une caricature homogène : son intérêt est le Frankenstein politique, les calculs contradictoires et les compromis concrets.
+
+  ## État final imposé
+
+  En 2031, le gouvernement n’a plus grand-chose à voir avec celui de 2026, mais aucun second coup d’État n’a eu lieu. Chaque cabinet est sorti du précédent. Bayrou peut être encore là : c’est probablement le personnage qui rend le mieux visible la continuité de toute la transformation.
+entites:
+  personnages:
+  - Emmanuel Macron
+  - Pierre de Villiers
+  - François Bayrou
+  - Sébastien Lecornu
+  - Fabien Mandon
+  - Jean-Yves Le Drian
+  - François Villeroy de Galhau
+  - Patrice Caine
+  - Thierry Breton
+  - Laurent Berger
+  - Bernard Cazeneuve
+  - Nicolas Lerner
+  - Didier-Roland Tabuteau
+  - Jean Castex
+  - Arnaud Rousseau
+  - Stanislas Dehaene
+  - François Lecointre
+  - Jordan Bardella
+  - Éric Zemmour
+  - Jean-Luc Mélenchon
+  - Mathilde Panot
+  - Manuel Bompard
+  - Clémence Guetté
+  - Sophia Chikirou
+  - Antoine Léaument
+  - Louis Boyard
+  - David Guiraud
+  - Thomas Portes
+  - Rima Hassan
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - ambigue
+  - tragique
+editorial:
+  question_centrale: Que reste-t-il de la France lorsque l’armistice cesse d’être une parenthèse ?
+  singularite: Quatre focales autonomes suivent une même défaite de 2026 sans imposer de vainqueur en 2031.
+  conflit_structurant: Préserver des institutions françaises peut limiter l’occupation ou installer durablement ses mécanismes.
+  motifs:
+  - france-apres-l-armistice-de-2026
+
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - la-france-libre-en-archipel
+  - la-guerre-des-infrastructures
+  - les-passages
+apport_original: Faire du basculement autoritaire non un événement unique, mais l’effet cumulé de compromis qui semblent successivement nécessaires.

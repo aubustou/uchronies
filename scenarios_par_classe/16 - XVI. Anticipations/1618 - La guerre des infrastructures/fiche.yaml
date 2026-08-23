@@ -1,0 +1,102 @@
+schema_version: 2
+numero: '1618'
+slug: la-guerre-des-infrastructures
+titre: La guerre des infrastructures
+resume: De 2026 à 2031, la résistance à l’occupation naît dans les administrations, les réseaux, les usines et les transports, tandis que l’État d’armistice étend sa contre-insurrection. À mesure que chaque geste technique devient un choix de camp, la guerre intérieure rend impossible toute neutralité civile.
+date_divergence: '2026'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  De 2026 à 2031, la Résistance ne naît pas d’abord dans les bois mais dans les administrations, les entreprises stratégiques, les ports, les télécommunications et les systèmes industriels. La réponse du régime d’armistice suit la même pente : maintenir des institutions françaises paraît d’abord préférable à leur remplacement par l’Occupant, avant que cette continuité ne devienne une machine de contre-insurrection.
+
+  La guerre intérieure ne sépare plus clairement les civils des combattants. Une maintenance, une livraison, une mise à jour ou un contrôle routier peuvent protéger des vies, prolonger l’occupation ou faire basculer une ville entière.
+notes_conception: |-
+  ## Contrat commun à la trilogie
+
+  Cette fiche est le troisième cycle du même ensemble que `etat-darmistice`, `la-france-libre-en-archipel` et `les-passages`. La chronologie reste 2026-2031, sans conclusion militaire. L’Occupant n’est jamais nommé ni défini au-delà de son caractère continental, autoritaire, anti-américain et victorieux. Le but n’est surtout pas de faire « 1943 avec des smartphones » : montrer ce que la guerre intérieure contemporaine fait aux réseaux, aux institutions et aux gestes ordinaires. Les personnes réelles citées sont des personnages de fiction dans cette divergence, et leurs choix restent narratifs.
+
+  ## Une résistance avant les maquis
+
+  La Résistance apparaît d’abord dans les administrations, les entreprises stratégiques, les télécommunications, les universités, l’armée, le renseignement, les transports, les infrastructures numériques, les collectivités et les ports. Les premiers résistants ne portent pas de brassard : ils déplacent une personne recherchée, gardent un accès à un système, ralentissent une décision, copient un document, préviennent un collègue, protègent un ingénieur ou laissent vivre une anomalie technique. La clandestinité physique arrive ensuite, quand les fichiers croisés, les paiements, les téléphones, les cartes de transport et les caméras rendent la vie à découvert impossible.
+
+  ## Dassault : le symbole industriel
+
+  **Dassault Aviation / Éric Trappier** reste en France. Il ne revendique aucun héroïsme initial : il négocie, protège salariés et sites. Puis les capacités saisies par l’Occupant fonctionnent progressivement moins bien. La production ralentit, les documents manquent d’un détail, les meilleurs spécialistes deviennent introuvables, les outillages cassent, les performances se dégradent. Chaque fait reste longtemps explicable séparément ; l’effet d’ensemble finit par dessiner une stratégie.
+
+  **Dassault Systèmes / Pascal Daloz** mène la même guerre à une échelle mondiale : ingénierie, simulation, jumeaux numériques, production, gestion des configurations, maintenance et chaîne d’approvisionnement. Il n’existe pas de bouton rouge. Les industriels alliés disposent peu à peu d’une qualité de support et de développement supérieure à celle des industriels de la sphère occupée. Dassault devient ainsi un équivalent de Peugeot démultiplié par le logiciel.
+
+  ## Les grandes entreprises doivent rester grises
+
+  Aucun classement moral préalable. Le texte doit découvrir ce que ces acteurs font pendant la crise, et montrer pourquoi les choix ne sont pas purs.
+
+  - **Rodolphe Saadé** est partagé entre ravitaillement de la métropole, flotte mondiale et médias.
+  - **Patrick Pouyanné** voit TotalEnergies se scinder de facto.
+  - **Guillaume Faury** perd le contrôle d’une partie d’Airbus, entreprise intrinsèquement transnationale.
+  - **Olivier Andriès** organise la filière Safran avant de devoir choisir face au sabotage de Dassault.
+  - **Bernard Fontana** reste avec EDF parce qu’abandonner cinquante réacteurs serait insensé.
+  - **Christel Heydemann** maintient Orange tout en résistant, ou non, aux demandes de surveillance.
+  - **Jean Castex** fait rouler les trains sous un régime de plus en plus difficile à défendre.
+  - **Bouygues** reconstruit réellement le pays et gagne beaucoup d’argent en le faisant.
+  - **Carrefour**, **Leclerc** et le groupe **Mulliez** deviennent une partie de l’appareil concret de rationnement.
+  - **Michelin** peut jouer sur la frontière entre production, ralentissement et résistance.
+  - **Bernard Arnault** affronte les devises, les actifs étrangers et le commerce international.
+  - **Xavier Niel** dispose de réseaux parfaits pour le double jeu.
+  - **Arthur Mensch / Mistral** représente le cas inverse : une grande part du capital stratégique peut être évacuée presque instantanément.
+
+  ## La contre-insurrection : la phrase maudite
+
+  Au début, il s’agit de police française, DGSI, préfets et gendarmerie. Le gouvernement explique qu’il faut maintenir les services français pour empêcher l’Occupant de prendre directement la sécurité en charge. Cette justification doit être matériellement défendable au départ.
+
+  Puis apparaissent tribunaux spécialisés, internement administratif, extensions des fichiers, surveillance algorithmique, reconnaissance faciale, captation massive de métadonnées, contrôle des transports, infiltration numérique, brigades antiterroristes et coopération avec les services de l’Occupant. Terroriste, résistant, saboteur et propagandiste étranger sont progressivement traités par le même appareil.
+
+  La Milice contemporaine ne doit pas exister dès 2026 et ne doit jamais s’appeler Milice : son nom est **Garde civique**. Elle recrute d’abord vétérans et réservistes pour protéger les infrastructures, devient auxiliaire, puis force de chasse aux maquis, puis acteur de la guerre civile. Lecointre ayant rejoint la France libre, son remplaçant fictif aux combattants et à la mobilisation devient le véritable Darnand de cette trajectoire.
+
+  ## État final à laisser ouvert
+
+  En 2030, maquis, attentats, sabotages industriels, répression, entreprises coupées en deux et territoires contestés font de la guerre intérieure une structure durable. En 2031, un train, une usine, un data center, une mairie ou un barrage ne peuvent plus se dire seulement civils. La fiction s’arrête avant que l’issue militaire n’attribue rétrospectivement raison ou pureté à l’un des camps.
+entites:
+  personnages:
+  - Éric Trappier
+  - Pascal Daloz
+  - Rodolphe Saadé
+  - Patrick Pouyanné
+  - Guillaume Faury
+  - Olivier Andriès
+  - Bernard Fontana
+  - Christel Heydemann
+  - Jean Castex
+  - Bernard Arnault
+  - Xavier Niel
+  - Arthur Mensch
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - militaire
+  - infrastructurelle
+  - sociale
+  tonalites:
+  - ambigue
+  - tragique
+editorial:
+  question_centrale: Que reste-t-il de la France lorsque l’armistice cesse d’être une parenthèse ?
+  singularite: Quatre focales autonomes suivent une même défaite de 2026 sans imposer de vainqueur en 2031.
+  conflit_structurant: Préserver des institutions françaises peut limiter l’occupation ou installer durablement ses mécanismes.
+  motifs:
+  - france-apres-l-armistice-de-2026
+
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - etat-darmistice
+  - la-france-libre-en-archipel
+  - les-passages
+apport_original: Déplacer le récit de résistance contemporaine vers les interdépendances techniques et les compromis civils plutôt que vers une simple transposition des maquis de 1943.

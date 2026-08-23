@@ -1,0 +1,138 @@
+schema_version: 2
+numero: '1617'
+slug: la-france-libre-en-archipel
+titre: La France libre en archipel
+resume: >-
+  Après l’armistice de 2026, Alice Rufo refuse de rentrer et rassemble une France libre sans capitale unique. Londres, Cayenne, Kourou, les outre-mer et les diasporas forment un État mondial qui doit prouver, face à Paris comme à ses alliés, qu’il représente encore la France.
+date_divergence: '2026'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Lors de la défaite de 2026, Alice Rufo, ministre déléguée aux Armées, refuse de rentrer de Londres. Son appel ne rassemble d’abord que quelques centaines de personnes, mais la France libre naissante peut s’appuyer sur les territoires français hors de métropole, les diasporas et les alliés qui poursuivent la guerre.
+
+  De Londres à Cayenne, de Kourou aux territoires du Pacifique, l’exil forme un État en archipel. Cinq ans plus tard, il dispose de forces, de réseaux et d’une légitimité concurrente, mais risque de devenir plus international que français et plus dépendant de ses alliés qu’il ne veut l’admettre.
+notes_conception: |-
+  ## Contrat commun à la trilogie
+
+  Cette fiche est le deuxième cycle du même ensemble que `etat-darmistice`, `la-guerre-des-infrastructures` et `les-passages`. La chronologie commune est 2026-2031 : Défaite, Reconstruction, Collaboration, Radicalisation, Guerre intérieure, puis Marée haute. L’Occupant reste sans nom et sans définition complète : il est continental, autoritaire, anti-américain et victorieux. Ne pas écrire une invasion identifiable ; regarder les choix français. Les personnes réelles citées ne décrivent que des personnages de fiction dans ce monde contrefactuel.
+
+  La conclusion militaire reste ouverte en 2031. Cette fiche ne doit pas décider à l’avance qui gagne, ni réduire la France libre à un gouvernement unanimement héroïque.
+
+  ## Alice Rufo : l’inconnue qui dit non
+
+  Alice Rufo est ministre déléguée aux Armées, relativement inconnue, sans base politique personnelle. Elle se trouve à Londres lors de la demande d’armistice, ou y retourne aussitôt, et refuse de rentrer. Son premier appel est suivi directement par quelques centaines ou quelques milliers de personnes, pas davantage.
+
+  BFM, LCI, Franceinfo, CNews et les réseaux contribuent paradoxalement à la faire connaître en cherchant à expliquer qui elle est. Le gouvernement de Paris commet l’erreur de déclarer :
+
+  > « Cette personne ne représente rien. »
+
+  Il doit alors expliquer pendant trois jours à toute la France qui est cette personne qui ne représente rien. Rufo ne prétend pas immédiatement être le gouvernement de la France ; elle affirme que l’armistice ne dissout pas la souveraineté française et que les territoires hors de métropole restent français.
+
+  ## Une France libre sans capitale unique
+
+  La France libre fonctionne comme un réseau mondial, et non comme une capitale d’exil unique.
+
+  - **Londres** : direction politique et conduite de la guerre européenne.
+  - **Cayenne** : territoire national libre et légitimité juridique.
+  - **Kourou** : espace, communications et technologie.
+  - **Saint-Denis de La Réunion** : océan Indien.
+  - **Nouméa** : principal commandement militaire du Pacifique.
+  - **Papeete** : arrière-base pacifique et gouvernement de secours.
+  - **New York** : ONU et diplomatie internationale.
+  - **Washington** : alliance stratégique avec les États-Unis.
+  - **Marrakech** : énorme colonie politique, journalistique et intellectuelle française.
+  - **Abu Dhabi** : présence militaire et logistique.
+  - **Dubaï** : finance, entreprises, renseignement et zones grises.
+  - **Tel Aviv** : cyber, renseignement et coopération clandestine.
+  - **Abidjan** : centre politique et économique ouest-africain.
+  - **Libreville** : relais militaire et de renseignement en Afrique centrale.
+
+  Quand Paris affirme « la France est ici, avec les Français », Rufo peut répondre :
+
+  > **« Cayenne est française. Saint-Denis est française. Nouméa est française. Papeete est française. Nos armées combattent toujours. »**
+
+  Cette réponse ne résout pas la querelle de légitimité : elle la rend plus complexe, ce qui est l’enjeu recherché.
+
+  ## La coalition impossible
+
+  Rufo n’est ni une cheffe de parti ni une figure de rassemblement évidente. C’est pourquoi viennent autour d’elle des responsables qui ne formeraient normalement jamais une même coalition :
+
+  - **François Hollande** apporte la continuité républicaine et le prestige d’un ancien président.
+  - **Gabriel Attal** reconstitue l’appareil politique et administratif.
+  - **Raphaël Glucksmann** porte l’Europe, l’alliance occidentale et la guerre idéologique.
+  - **Jean-Luc Mélenchon** rompt spectaculairement avec la fraction de LFI ralliée à Paris et devient une immense voix patriotique républicaine.
+
+  Ils se supportent difficilement. Rufo ne les réconcilie pas ; elle doit empêcher leurs désaccords de détruire la seule légitimité concurrente de Paris. Hollande veut les procédures, Attal un gouvernement qui fonctionne, Glucksmann une guerre européenne alliée, Mélenchon une refondation politique et sociale qui ne rétablisse pas l’ancien ordre sous couvert de patriotisme.
+
+  ## La guerre médiatique
+
+  Du côté de la France libre :
+
+  - **Mélenchon** est la grande tribune politique ; **HugoDécrypte**, l’information quotidienne et la vérification ; **Squeezie**, une puissance populaire inaccessible aux institutions ; **Alexandre Astier**, une voix culturelle et patriotique ; **Guillaume Meurice**, l’équivalent fonctionnel de Pierre Dac ; **Glucksmann**, l’intellectuel allié et occidental ; **Attal**, le professionnel de la politique ; **Hollande**, la légitimité républicaine.
+
+  Du côté du régime d’armistice et de sa radicalisation :
+
+  - **Zemmour** prend tardivement une fonction de Philippe Henriot, quand le régime a besoin de doctrine.
+  - **Sophia Chikirou** a une fonction organisationnelle comparable à celle de Jean Luchaire ; **Pascal Praud** devient une voix quotidienne de l’ordre ; **Cyril Hanouna** banalise le nouveau monde par le divertissement ; **Geoffroy Lejeune** incarne une presse militante institutionnalisée.
+  - **Alain Soral**, **Dieudonné**, **Papacito**, **Conversano** et des nébuleuses Internet poussent le régime plus loin que son appareil officiel et lui permettent de paraître modéré par contraste.
+  - **Antoine Léaument** construit l’infrastructure numérique de propagande.
+
+  Tout le monde tente de récupérer **Tibo InShape**, précisément parce que son choix initial n’est pas évident. Ne pas rendre son choix automatique.
+
+  ## État de la France libre en 2029-2031
+
+  En 2029, la France libre est déjà un véritable État mondial : forces, finances, diplomatie, renseignement, médias, réfugiés et réseaux clandestins. Mais elle risque de devenir plus internationale que française, plus militaire que républicaine et plus dépendante de ses alliés qu’elle ne veut l’admettre. Rufo doit faire la guerre tout en affrontant une question sans réponse définitive : libérer la métropole suffit-il à libérer la France ?
+entites:
+  personnages:
+  - Alice Rufo
+  - François Hollande
+  - Gabriel Attal
+  - Raphaël Glucksmann
+  - Jean-Luc Mélenchon
+  - HugoDécrypte
+  - Squeezie
+  - Alexandre Astier
+  - Guillaume Meurice
+  - Éric Zemmour
+  - Sophia Chikirou
+  - Pascal Praud
+  - Cyril Hanouna
+  - Geoffroy Lejeune
+  - Alain Soral
+  - Dieudonné
+  - Papacito
+  - Conversano
+  - Antoine Léaument
+  - Tibo InShape
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - politique
+  - militaire
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - epique
+editorial:
+  question_centrale: Que reste-t-il de la France lorsque l’armistice cesse d’être une parenthèse ?
+  singularite: Quatre focales autonomes suivent une même défaite de 2026 sans imposer de vainqueur en 2031.
+  conflit_structurant: Préserver des institutions françaises peut limiter l’occupation ou installer durablement ses mécanismes.
+  motifs:
+  - france-apres-l-armistice-de-2026
+
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - etat-darmistice
+  - la-guerre-des-infrastructures
+  - les-passages
+apport_original: Imaginer une France libre contemporaine comme un réseau de territoires, de villes et de diasporas plutôt que comme un gouvernement en exil à capitale unique.
