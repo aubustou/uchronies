@@ -124,6 +124,13 @@ classement:
   tonalites:
   - ambigue
   - tragique
+editorial:
+  question_centrale: Que reste-t-il de la France lorsque l’armistice cesse d’être une parenthèse ?
+  singularite: Quatre focales autonomes suivent une même défaite de 2026 sans imposer de vainqueur en 2031.
+  conflit_structurant: Préserver des institutions françaises peut limiter l’occupation ou installer durablement ses mécanismes.
+  motifs:
+  - france-apres-l-armistice-de-2026
+
 relations:
   variantes: []
   scenarios_apparentes:

@@ -548,3 +548,23 @@
   - scenario: la-reaction-en-chaine
     position: 5
     role: Le biopic alternatif d’Oppenheimer referme la chaîne des conséquences.
+- id: france-apres-l-armistice-de-2026
+  titre: La France après l’armistice
+  question: Que reste-t-il de la France lorsque l’armistice cesse d’être une parenthèse ?
+  resume: De la défaite de 2026 à la guerre intérieure de 2031, quatre focales suivent l’État d’armistice, la France libre, les infrastructures et la vie ordinaire.
+  type: Cycle
+  presentation: chronologique
+  niveau_editorial: atelier
+  selection:
+  - scenario: etat-darmistice
+    position: 1
+    role: Le gouvernement d’urgence devient un régime par la succession des concessions.
+  - scenario: la-france-libre-en-archipel
+    position: 2
+    role: L’exil mondial construit une légitimité française concurrente.
+  - scenario: la-guerre-des-infrastructures
+    position: 3
+    role: La guerre intérieure traverse les réseaux, les entreprises et l’appareil de sécurité.
+  - scenario: les-passages
+    position: 4
+    role: Les vies ordinaires rendent visibles les conséquences concrètes des trois autres focales.
