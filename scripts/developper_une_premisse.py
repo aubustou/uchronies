@@ -129,8 +129,6 @@ de fichiers hors du périmètre justifié par cette fiche et ses relations.
     arguments = [
         "codex",
         "exec",
-        "--sandbox",
-        "workspace-write",
         "--approve-for-me",
         "--cd",
         str(RACINE),
