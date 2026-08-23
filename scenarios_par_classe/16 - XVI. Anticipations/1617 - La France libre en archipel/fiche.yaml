@@ -16,7 +16,7 @@ premisse_complete: |-
 notes_conception: |-
   ## Contrat commun à la trilogie
 
-  Cette fiche est le deuxième volet du même point de divergence que `etat-darmistice` et `la-guerre-des-infrastructures`. La chronologie commune est 2026-2031 : Défaite, Reconstruction, Collaboration, Radicalisation, Guerre intérieure, puis Marée haute. L’Occupant reste sans nom et sans définition complète : il est continental, autoritaire, anti-américain et victorieux. Ne pas écrire une invasion identifiable ; regarder les choix français. Les personnes réelles citées ne décrivent que des personnages de fiction dans ce monde contrefactuel.
+  Cette fiche est le deuxième cycle du même ensemble que `etat-darmistice`, `la-guerre-des-infrastructures` et `les-passages`. La chronologie commune est 2026-2031 : Défaite, Reconstruction, Collaboration, Radicalisation, Guerre intérieure, puis Marée haute. L’Occupant reste sans nom et sans définition complète : il est continental, autoritaire, anti-américain et victorieux. Ne pas écrire une invasion identifiable ; regarder les choix français. Les personnes réelles citées ne décrivent que des personnages de fiction dans ce monde contrefactuel.
 
   La conclusion militaire reste ouverte en 2031. Cette fiche ne doit pas décider à l’avance qui gagne, ni réduire la France libre à un gouvernement unanimement héroïque.
 
@@ -127,4 +127,5 @@ relations:
   scenarios_apparentes:
   - etat-darmistice
   - la-guerre-des-infrastructures
+  - les-passages
 apport_original: Imaginer une France libre contemporaine comme un réseau de territoires, de villes et de diasporas plutôt que comme un gouvernement en exil à capitale unique.

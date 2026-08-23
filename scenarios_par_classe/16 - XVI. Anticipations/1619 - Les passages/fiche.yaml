@@ -1,0 +1,67 @@
+schema_version: 2
+numero: '1619'
+slug: les-passages
+titre: Les passages
+resume: De 2026 à 2031, les décisions de l’État d’armistice, de la France libre et des réseaux clandestins traversent la vie ordinaire. Des scènes brèves suivent celles et ceux qui ne siègent dans aucun gouvernement, jusqu’à ce qu’un poste de contrôle ne permette plus de distinguer le civil du combattant.
+date_divergence: '2026'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  De 2026 à 2031, des scènes brèves suivent les Français qui ne siègent ni au Conseil de Paris, ni dans le gouvernement de la France libre, ni dans les états-majors clandestins. Une photographe, une caissière, une contrôleuse, une ingénieure ou un jeune garde civil éprouvent les décisions prises ailleurs.
+
+  Les épisodes ne résolvent pas la guerre : ils rendent visible le moment où chaque geste quotidien — travailler, soigner, faire circuler une information, contrôler un véhicule — cesse d’être politiquement neutre.
+notes_conception: |-
+  ## Place dans l’ensemble
+
+  Cette fiche est la quatrième focale du même point de divergence que `etat-darmistice`, `la-france-libre-en-archipel` et `la-guerre-des-infrastructures`. Elle n’ajoute ni une victoire ni une nouvelle divergence. Son rôle est de rendre perceptible, à hauteur de personnes anonymes, ce que les trois autres récits produisent dans les villes, les familles, les administrations et les infrastructures.
+
+  La chronologie commune reste 2026-2031 : Défaite, Reconstruction, Collaboration, Radicalisation, Guerre intérieure, Marée haute. L’Occupant demeure sans nom ni définition complète. Ne pas écrire « 1943 avec des smartphones » : les contraintes contemporaines sont les fichiers croisés, les paiements, les téléphones, les cartes de transport, les caméras, les réseaux et la dépendance aux infrastructures.
+
+  ## Forme attendue
+
+  Le scénario peut être une anthologie de vignettes liées. Chaque épisode suit deux ou trois personnages anonymes, croise une décision des trois autres focales et déplace légèrement la perception du lecteur. Ne pas faire de ces personnages des figurants qui expliquent l’intrigue : ils doivent avoir leurs intérêts, leurs angles morts et leurs dilemmes propres. Aucune vignette n’a besoin de conclure ; la dernière coupe avant qu’une interprétation définitive soit possible.
+
+  ## Vignettes et chronologie
+
+  - **2026 — « La photographie »** : une photographe officielle prépare le portrait du gouvernement d’armistice. Elle demande pourquoi Alice Rufo n’est pas là ; un conseiller répond que la ministre déléguée est « sans importance ». Elle conserve une copie non retouchée avec une chaise vide au bord du cadre.
+  - **2026 — « Le rayon frais »** : après trois jours de rayons presque vides, une caissière voit arriver une livraison et des clients applaudissent. Un discours de Pierre de Villiers annonce le retour progressif des flux. Elle n’aime pas le gouvernement, mais emporte du lait chez elle et se demande combien de temps un soulagement ressemble à une adhésion.
+  - **2027 — « Le quai 17 »** : une contrôleuse SNCF découvre que son frère figure sur la liste d’un convoi de travailleurs. Le train emporte aussi médicaments et familles évacuées. Elle possède un contact clandestin, mais le train partirait quand même : que demande-t-elle, et à qui ?
+  - **2027 — « La correction »** : un juriste de préfecture remplace, à la demande de son supérieur, « suspect » par « personne présentant un risque objectif » dans un décret d’internement. La correction paraît mieux protéger les libertés ; elle rend surtout le texte plus difficile à contester.
+  - **2028 — « Inventaire »** : une responsable logistique répartit des produits rares entre hôpital, zone industrielle, cité et dépôt policier. Le logiciel optimise la distribution, mais la liste des bénéficiaires a été modifiée par quelqu’un absent de tous les organigrammes. Corruption, résistance ou décision militaire ?
+  - **2028 — « L’appel de Cayenne »** : un agent de préfecture reçoit de Paris et du cabinet de Rufo deux consignes contradictoires pour une cérémonie. Il hisse le drapeau français sans emblème supplémentaire ; la foule applaudit pour des raisons opposées.
+  - **2029 — « Le panneau »** : l’affiche de la Garde civique recouvre l’annonce d’une réunion associative. Un ancien réserviste juge cela normal après des attaques contre les dépôts ; une jeune femme rappelle que l’association distribuait des repas. Les deux ont raison sans savoir ce que deviendra la Garde.
+  - **2029 — « La voix »** : un adolescent entend Pascal Praud dans la cuisine de son père et un flux de la France libre dans ses écouteurs. Sa mère ne suit plus l’information depuis la disparition d’un collègue. Il sait seulement que chacun exige de lui un camp avant de lui expliquer le monde.
+  - **2029 — « Le support »** : une ingénieure reçoit deux demandes de maintenance pour le même logiciel industriel, l’une alliée, l’autre issue de la sphère occupée. Son responsable lui dit : « Priorise les installations qui protègent notre avenir. » Elle demande ce que signifie « notre ».
+  - **2030 — « Le pont »** : un jeune membre de la Garde civique contrôle un pont. Une ambulance arrive, conduite par son ancienne professeure ; ses collègues exigent d’ouvrir les portes. Il demande les papiers une seconde fois pour gagner dix secondes.
+  - **2030 — « Le repas du dimanche »** : dans une ferme, l’oncle est dans la Garde civique, la cousine a rejoint la France libre et le grand-père se tait. Une voiture s’arrête devant la maison : tout le monde se tait, y compris ceux qui n’ont rien à cacher.
+  - **2031 — « Le jumeau »** : une usine s’arrête après des défauts de configuration. Personne ne peut prouver le sabotage. Les salariés veulent leur salaire, un réseau veut prolonger l’arrêt, et l’ingénieure qui connaît la solution ignore si réparer sauvera sa ville ou la guerre ennemie.
+  - **2031 — « Le dernier passage »** : une personne franchit un poste de contrôle avec de faux papiers et une adolescente endormie à l’arrière. Le garde lève la barrière. Le lecteur ne saura pas si elle était recherchée, infiltrée, malade ou simplement en fuite.
+
+  ## Règle de conclusion
+
+  La dernière scène ne doit pas décider qui a raison ni qui va gagner. Elle doit faire mesurer qu’après cinq ans le gouvernement d’armistice est devenu un régime, la France libre un État mondial, la Résistance et la répression des réalités d’infrastructure, et les gestes ordinaires des choix de guerre.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - sociale
+  - culturelle
+  - infrastructurelle
+  tonalites:
+  - ambigue
+  - tragique
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - etat-darmistice
+  - la-france-libre-en-archipel
+  - la-guerre-des-infrastructures
+apport_original: Raconter une guerre intérieure contemporaine par des scènes civiles reliées, sans réduire les habitants à un décor de la lutte entre gouvernements.

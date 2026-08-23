@@ -15,7 +15,7 @@ premisse_complete: |-
 notes_conception: |-
   ## Contrat commun à la trilogie
 
-  Cette fiche est le troisième volet du même monde que `etat-darmistice` et `la-france-libre-en-archipel`. La chronologie reste 2026-2031, sans conclusion militaire. L’Occupant n’est jamais nommé ni défini au-delà de son caractère continental, autoritaire, anti-américain et victorieux. Le but n’est surtout pas de faire « 1943 avec des smartphones » : montrer ce que la guerre intérieure contemporaine fait aux réseaux, aux institutions et aux gestes ordinaires. Les personnes réelles citées sont des personnages de fiction dans cette divergence, et leurs choix restent narratifs.
+  Cette fiche est le troisième cycle du même ensemble que `etat-darmistice`, `la-france-libre-en-archipel` et `les-passages`. La chronologie reste 2026-2031, sans conclusion militaire. L’Occupant n’est jamais nommé ni défini au-delà de son caractère continental, autoritaire, anti-américain et victorieux. Le but n’est surtout pas de faire « 1943 avec des smartphones » : montrer ce que la guerre intérieure contemporaine fait aux réseaux, aux institutions et aux gestes ordinaires. Les personnes réelles citées sont des personnages de fiction dans cette divergence, et leurs choix restent narratifs.
 
   ## Une résistance avant les maquis
 
@@ -91,4 +91,5 @@ relations:
   scenarios_apparentes:
   - etat-darmistice
   - la-france-libre-en-archipel
+  - les-passages
 apport_original: Déplacer le récit de résistance contemporaine vers les interdépendances techniques et les compromis civils plutôt que vers une simple transposition des maquis de 1943.

@@ -15,7 +15,7 @@ premisse_complete: |-
 notes_conception: |-
   ## Contrat commun à la trilogie
 
-  Cette fiche est le premier volet d’une trilogie dont les deux autres focales sont `la-france-libre-en-archipel` et `la-guerre-des-infrastructures`. La période est strictement 2026-2031 : 2026, **la Défaite** ; 2027, **la Reconstruction** ; 2028, **la Collaboration** ; 2029, **la Radicalisation** ; 2030, **la Guerre intérieure** ; 2031, **la Marée haute**. Le récit s’arrête en 2031, sans Libération écrite d’avance, sans effondrement final et sans vainqueur militaire imposé.
+  Cette fiche est le premier cycle d’un ensemble de quatre focales : `la-france-libre-en-archipel`, `la-guerre-des-infrastructures` et `les-passages`. La période est strictement 2026-2031 : 2026, **la Défaite** ; 2027, **la Reconstruction** ; 2028, **la Collaboration** ; 2029, **la Radicalisation** ; 2030, **la Guerre intérieure** ; 2031, **la Marée haute**. Le récit s’arrête en 2031, sans Libération écrite d’avance, sans effondrement final et sans vainqueur militaire imposé.
 
   L’Occupant ne doit **jamais** être nommé ni véritablement défini. Le lecteur sait seulement qu’il est continental, autoritaire, anti-américain, militairement victorieux et qu’il prétend bâtir un ordre international nouveau. Ne pas transformer cette donnée en scénario d’invasion russe identifiable, chinois identifiable, ou en géopolitique exhaustive : le sujet est ce que les Français font de leur défaite. Les personnes réelles citées sont des personnages fictionnels dans ce cadre contrefactuel ; ne rien leur attribuer comme position ou action réelle.
 
@@ -129,4 +129,5 @@ relations:
   scenarios_apparentes:
   - la-france-libre-en-archipel
   - la-guerre-des-infrastructures
+  - les-passages
 apport_original: Faire du basculement autoritaire non un événement unique, mais l’effet cumulé de compromis qui semblent successivement nécessaires.
