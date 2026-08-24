@@ -3,3 +3,4 @@
 - [État-major des armées](https://www.defense.gouv.fr/ema), ministère des Armées, consulté le 24 août 2026.
 - [Le système électrique français](https://www.rte-france.com/eco2mix), Réseau de transport d’électricité, consulté le 24 août 2026.
 - [Qu’est-ce que l’état d’urgence ?](https://www.vie-publique.fr/fiches/19412-quest-ce-que-letat-durgence), Vie publique, consulté le 24 août 2026.
+- Michel Houellebecq, *Soumission*, Flammarion, 2015 — pour la référence à François Bayrou Premier ministre.

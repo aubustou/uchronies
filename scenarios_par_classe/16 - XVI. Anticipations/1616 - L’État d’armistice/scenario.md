@@ -244,6 +244,64 @@ Lerner, qui a lu l’annexe non transmise au Conseil, ne répond pas.
 
 Berger comprend que la question n’est pas théorique.
 
+## La crise Bayrou
+
+Bayrou exige que l’annexe soit portée devant le Conseil et que le principe même des départs contraints soit retiré.
+
+Il ne conteste pas seulement le nombre demandé.
+
+Il affirme que l’armistice a été accepté pour maintenir un État français capable de protéger sa population, non pour mettre cet État au service du déplacement forcé de ses travailleurs.
+
+De Villiers lui demande de négocier avant de transformer le désaccord en crise de régime.
+
+Pendant dix jours, Bayrou obtient des exemptions, une réduction des effectifs, un retour garanti sur le papier et l’interdiction théorique des recrutements directs par l’Occupant.
+
+Le principe de la contrainte demeure.
+
+Bayrou considère que la limite qu’il croyait négociable ne l’est plus.
+
+Le 19 janvier, il demande au Conseil de refuser le dispositif et lie explicitement son maintien au gouvernement à ce refus.
+
+Lecornu soutient qu’un rejet pur et simple ouvrirait la voie aux réquisitions directes et demande quarante-huit heures pour reprendre le texte.
+
+Bayrou répond qu’il ne s’agit plus de savoir combien de personnes partiront, mais qui décide qu’elles doivent partir.
+
+De Villiers refuse de rouvrir l’armistice sur ce point.
+
+Bayrou démissionne.
+
+Il ne rejoint pas les forces libres.
+
+Retiré à Pau, il dénonce à la fois ceux qui avaient cru possible de poursuivre la guerre métropolitaine et ceux qui transforment désormais l’armistice en méthode de gouvernement.
+
+Son départ est d’abord interprété comme l’échec d’un homme incapable d’accepter les contraintes qu’il avait lui-même contribué à rendre administrables.
+
+## Lecornu reprend la négociation
+
+Le 23 janvier, De Villiers nomme Lecornu vice-président du Conseil, chargé de la Coordination nationale et des relations d’armistice, tout en lui laissant la tutelle politique de l’armée résiduelle.
+
+La concentration des fonctions est annoncée comme temporaire.
+
+Elle ne le sera pas.
+
+Lecornu reprend le dossier que Bayrou a refusé de signer et obtient un nouveau compromis : moins de départs, une sélection opérée par l’administration française, des catégories protégées et l’absence d’agents étrangers dans les centres de convocation.
+
+Le résultat reste fondé sur la contrainte.
+
+Il est pourtant meilleur que le texte qui a fait tomber Bayrou.
+
+Cette réussite change sa position dans le régime.
+
+De Villiers découvre un négociateur qui ne transforme pas chaque limite en épreuve existentielle.
+
+L’Occupant découvre un interlocuteur capable de faire exécuter les accords qu’il amende.
+
+Les ministres découvrent qu’en passant par Lecornu ils peuvent parfois réduire une exigence sans remettre en cause tout l’édifice.
+
+Lecornu ne se pense pas plus conciliant que Bayrou.
+
+Il se pense plus utile.
+
 # IV. 2027 — La reconstruction qui demande des corps
 
 ## Le ministère de Berger
@@ -324,7 +382,7 @@ La loi de sauvegarde nationale ramène dans le droit les décrets pris depuis ao
 
 Elle maintient le président, diffère les élections, crée un Conseil national de reconstruction et légalise une commission de sécurité intérieure.
 
-Bayrou assure qu’une institution encadrée par une loi vaut mieux qu’un pouvoir exercé dans l’ombre.
+Lecornu assure qu’une institution encadrée par une loi vaut mieux qu’un pouvoir exercé dans l’ombre.
 
 Des députés votent pour obtenir des amendements de protection, d’autres parce que leurs circonscriptions dépendent des aides et des trains.
 
@@ -348,7 +406,7 @@ En 2029, elle sera l’argument de tous ceux qui refusent de partir.
 
 La commission économique exige bientôt les données sociales, énergétiques et professionnelles pour planifier les besoins de production.
 
-Bayrou obtient un registre administré en France, mais consultable par des catégories professionnelles et des disponibilités individuelles.
+Lecornu obtient un registre administré en France, mais consultable par des catégories professionnelles et des disponibilités individuelles.
 
 Le Registre de continuité des compétences évite la saisie brute des fichiers.
 
@@ -362,7 +420,7 @@ Cazeneuve refuse que des auxiliaires armés soient placés au contact de détenu
 
 L’Occupant demande alors des zones d’internement hors des villes.
 
-Le 11 mars 2028, De Villiers signe une ordonnance de sûreté exceptionnelle après que Bayrou y a ajouté un examen semestriel.
+Le 11 mars 2028, De Villiers signe une ordonnance de sûreté exceptionnelle après que Lecornu y a ajouté un examen semestriel.
 
 Cazeneuve démissionne le jour même.
 
@@ -424,7 +482,7 @@ Sa lettre circule encore, clandestinement et légalement, car l’interdiction t
 
 ## Le pacte des contradicteurs
 
-Bayrou reçoit Panot et Bompard en août et leur propose des sièges au Conseil national de reconstruction.
+Lecornu reçoit Panot et Bompard en août et leur propose des sièges au Conseil national de reconstruction.
 
 Panot demande des représentants élus des salariés dans les entreprises réquisitionnées.
 
@@ -466,7 +524,7 @@ Les adolescents entrés au collège pendant la guerre n’ont connu ni la circul
 
 De Villiers constate que l’administration sait distribuer et contrôler, mais ne sait plus expliquer pourquoi les sacrifices continuent.
 
-Bayrou répond qu’un État n’a besoin que de résultats et de limites.
+Lecornu répond qu’un État n’a besoin que de résultats et de limites.
 
 Les résultats s’érodent et les limites ont disparu.
 
@@ -532,7 +590,7 @@ La France ne se partage pas entre deux camps simples, mais entre routes, réseau
 
 Certaines villes portuaires vivent des contrôles et des marchés de transit, tandis que des zones industrielles deviennent des enclaves protégées.
 
-Les familles ont souvent un militaire resté sous Lecornu, une sœur mobilisée, un cousin parti vers les territoires libres et un voisin à l’Armée civique.
+Les familles ont souvent un militaire resté dans l’armée résiduelle, une sœur mobilisée, un cousin parti vers les territoires libres et un voisin à l’Armée civique.
 
 La guerre intérieure commence lorsque chaque relation devient une information que quelqu’un peut protéger, vendre ou taire.
 
@@ -542,7 +600,7 @@ Après des sabotages ferroviaires, Valette obtient un secrétariat d’État à 
 
 La commission reçoit des dossiers, mais ne peut visiter la plupart des lieux d’internement.
 
-Lecornu maintient l’armée à distance des brigades, refuse de distribuer des armes lourdes aux réservistes et préserve des formations susceptibles de servir un jour à une rupture.
+Lecornu maintient politiquement l’armée à distance des brigades, refuse de distribuer des armes lourdes aux réservistes et couvre Mandon lorsqu’il préserve des formations susceptibles de servir un jour à une rupture.
 
 Mandon lui rappelle qu’une armée devenue refuge de tous les mécontents serait dissoute au premier signe de duplicité.
 
@@ -642,15 +700,15 @@ Les recours existent, mais aboutissent rarement avant qu’une famille ait perdu
 
 Au début de 2031, Berger, Cazeneuve et Lecointre sont partis, tandis que Villeroy, Castex, Dehaene, Caine et Le Drian restent dans l’orbite du pouvoir.
 
-Lecornu conserve l’armée, mais doit composer avec Valette et les exigences de la commission d’armistice.
+Lecornu conserve la tutelle politique sur l’armée résiduelle, mais doit composer avec Mandon, Valette et les exigences de la commission d’armistice.
 
 Breton négocie toujours l’économie continentale avec une marge plus faible et des interlocuteurs français qui le soupçonnent de livrer trop.
 
 Panot, Bompard, Guetté, Chikirou et Léaument ont leurs appareils, Bardella préside une Reconstruction élargie et Zemmour devient haut-commissaire à la Cohésion historique.
 
-Bayrou demeure vice-président du Conseil.
+Lecornu demeure vice-président du Conseil.
 
-Sa présence est la preuve la plus troublante de la continuité : il fait fonctionner les mécanismes qui contiennent et alimentent des visages qu’il n’avait pas choisis.
+Sa présence est la preuve la plus troublante de la continuité : arrivé pour rendre l’armistice praticable après la rupture de Bayrou, il fait désormais fonctionner les mécanismes qui contiennent et alimentent des visages qu’il n’avait pas choisis.
 
 ## La renégociation
 
@@ -662,11 +720,11 @@ Panot et Guetté veulent des garanties sociales et l’arrêt des départs de tr
 
 Bardella veut des investissements visibles dans les villes qu’il a promises de relever.
 
-Lecornu veut préserver l’armée, Villeroy le paiement, Dehaene les écoles et Castex les réseaux.
+Lecornu veut préserver l’armée et la capacité française de négocier, Villeroy le paiement, Dehaene les écoles et Castex les réseaux.
 
 Tous parlent de souveraineté et ne désignent pas la même chose.
 
-Bayrou propose une survie divisible : accepter des engagements sectoriels, mais les rendre conditionnels, réversibles et français dans leur administration.
+Lecornu propose une survie divisible : accepter des engagements sectoriels, mais les rendre conditionnels, réversibles et français dans leur administration.
 
 Il réduit un quota de travailleurs contre davantage de machines et maintient des directeurs français dans les ports contre l’accès étranger aux manifestes.
 
@@ -682,7 +740,7 @@ Panot obtient une médiation et le paiement de salaires dus, tandis que Valette 
 
 Lerner dispose de preuves contre deux hommes, d’indications contre cinquante et de listes fabriquées par une brigade locale.
 
-Il fait arrêter les deux premiers, écarte une part des listes et alerte Bayrou sur l’illégalité des pratiques de la brigade.
+Il fait arrêter les deux premiers, écarte une part des listes et alerte Lecornu sur l’illégalité des pratiques de la brigade.
 
 Dans la nuit, douze grévistes disparaissent pourtant après avoir été emmenés par des hommes sans insigne.
 
@@ -696,7 +754,7 @@ Macron est encore président après l’échéance que la guerre a rendue inappl
 
 Il reçoit les ambassadeurs, signe les textes et prononce les messages nécessaires au Conseil.
 
-Il a tenté plusieurs fois de fixer une élection ; Bayrou lui répond qu’une échéance impossible ruinerait la dernière crédibilité de l’État.
+Il a tenté plusieurs fois de fixer une élection ; Lecornu lui répond qu’une échéance impossible ruinerait la dernière crédibilité de l’État.
 
 De Villiers répond que la souveraineté sans sécurité ne serait qu’un bulletin déposé sous surveillance étrangère.
 
@@ -728,9 +786,9 @@ Cette efficacité est la marée haute de l’État d’armistice : il secourt le
 
 Le 30 juin 2031, le Conseil se réunit dans la salle du ministère des Armées où l’armistice avait été décidé cinq ans plus tôt.
 
-De Villiers préside, Bayrou est à sa droite et Macron arrive en retard, sans que personne se lève tout à fait.
+De Villiers préside, Lecornu est à sa droite et Macron arrive en retard, sans que personne se lève tout à fait.
 
-Lecornu, Mandon, Villeroy, Caine, Breton, Castex, Dehaene, Tabuteau, Lerner, Bardella, Panot, Guetté, Chikirou, Léaument, Valette et Zemmour définissent par leur seule présence ce que le pays est devenu.
+Mandon, Villeroy, Caine, Breton, Castex, Dehaene, Tabuteau, Lerner, Bardella, Panot, Guetté, Chikirou, Léaument, Valette et Zemmour définissent par leur seule présence ce que le pays est devenu.
 
 Le Drian intervient par liaison sécurisée.
 
@@ -740,7 +798,7 @@ Le sujet réel est de savoir qui peut encore dire non à quelque chose dans l’
 
 Valette veut une intégration assumée, Zemmour une définition nationale plus dure, Panot la fin des camps et Guetté des droits opposables pour les travailleurs.
 
-Lecornu veut tenir l’armée hors de toute police politique, Tabuteau avertit que l’État ne survivra pas à la normalisation de l’exception et Bayrou répond qu’il ne survivra pas non plus à une rupture sans moyens.
+Lecornu veut tenir l’armée hors de toute police politique et préserver la négociation, Tabuteau avertit que l’État ne survivra pas à la normalisation de l’exception et Lecornu répond qu’il ne survivra pas non plus à une rupture sans moyens.
 
 Mandon répète sa phrase de 2026 : il ne faut pas promettre ce que l’on ne peut pas défendre aujourd’hui.
 
@@ -750,7 +808,7 @@ Personne ne peut plus l’entendre sans se demander si elle commande la prudence
 
 Le Conseil ne ratifie rien ce jour-là.
 
-Il charge Bayrou, Le Drian et Breton de négocier, Lecornu de protéger les marges militaires, Panot et Guetté de rédiger des garanties sociales, Tabuteau de borner les nouvelles mesures et Lerner d’évaluer les risques intérieurs.
+Il charge Lecornu, Le Drian et Breton de négocier, Mandon de protéger les marges militaires, Panot et Guetté de rédiger des garanties sociales, Tabuteau de borner les nouvelles mesures et Lerner d’évaluer les risques intérieurs.
 
 Valette sort furieux, Zemmour dénonce l’indécision et Bardella promet aux maires que les chantiers ne s’arrêteront pas.
 
@@ -770,7 +828,7 @@ La France conserve son nom, ses emblèmes, une présidence, une justice partiell
 
 Elle ne décide plus pleinement de ses échanges, de ses données, de ses déploiements militaires ni du calendrier de son retour à la souveraineté démocratique.
 
-Macron demeure la continuité constitutionnelle formelle, tandis que De Villiers concentre l’initiative politique et Bayrou maintient les formes qui la rendent acceptable.
+Macron demeure la continuité constitutionnelle formelle, tandis que De Villiers concentre l’initiative politique et Lecornu maintient les compromis qui la rendent praticable.
 
 Lecornu et Mandon préservent une armée surveillée mais nationale, séparée avec difficulté de l’Armée civique de Valette.
 
