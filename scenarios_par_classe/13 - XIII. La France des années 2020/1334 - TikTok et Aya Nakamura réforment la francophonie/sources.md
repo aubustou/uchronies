@@ -1,0 +1,4 @@
+- Organisation internationale de la Francophonie, « [La langue française dans le monde](https://webpp.francophonie.org/la-langue-francaise-dans-le-monde-305) », consulté le 24 août 2026.
+- Commission européenne, « [AI Act enters into force](https://commission.europa.eu/news-and-media/news/ai-act-enters-force-2024-08-01_en) », 1er août 2024, consulté le 24 août 2026.
+- CNIL, « [Collecter et qualifier les données d’entraînement](https://cnil.fr/fr/intelligence-artificielle/guide/collecter-et-qualifier-les-donnees-dentrainement) », 28 mars 2022, consulté le 24 août 2026.
+- Cité internationale de la langue française, « [C’est une chanson qui nous ressemble](https://www.cite-langue-francaise.fr/content/download/9893202/file_fr/Dossier%20de%20presse%20exposition%20C%27est%20une%20chanson%20qui%20nous%20ressemble.pdf?inLanguage=fre-FR&version=2) », dossier de presse, consulté le 24 août 2026.
