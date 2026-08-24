@@ -3,16 +3,22 @@ numero: '1617'
 slug: la-france-libre-en-archipel
 titre: La France libre en archipel
 resume: >-
-  Après l’armistice de 2026, Alice Rufo refuse de rentrer et rassemble une France libre sans capitale unique. Londres, Cayenne, Kourou, les outre-mer et les diasporas forment un État mondial qui doit prouver, face à Paris comme à ses alliés, qu’il représente encore la France.
-date_divergence: '2026'
-precision_date: annee
+  Le 22 juin 2026, Alice Rufo refuse à Londres l’ordre de rentrer après la demande d’armistice. Son geste fait naître une France libre en archipel dont les territoires, les diasporas et les alliés composent un État concurrent de Paris, aussi dépendant du monde qu’il entend libérer la métropole.
+date_divergence: '2026-06-22'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  Lors de la défaite de 2026, Alice Rufo, ministre déléguée aux Armées, refuse de rentrer de Londres. Son appel ne rassemble d’abord que quelques centaines de personnes, mais la France libre naissante peut s’appuyer sur les territoires français hors de métropole, les diasporas et les alliés qui poursuivent la guerre.
+  Le 22 juin 2026, alors que le gouvernement français demande un armistice, Alice Rufo, ministre déléguée aux Armées en mission à Londres, refuse l’ordre de rentrer. Sa déclaration ne rassemble d’abord que quelques milliers d’auditeurs et un noyau infime de personnels, mais elle empêche que les forces et les territoires français hors de métropole soient réduits à des dépendances de Paris.
 
-  De Londres à Cayenne, de Kourou aux territoires du Pacifique, l’exil forme un État en archipel. Cinq ans plus tard, il dispose de forces, de réseaux et d’une légitimité concurrente, mais risque de devenir plus international que français et plus dépendant de ses alliés qu’il ne veut l’admettre.
+  De Londres à Cayenne, de Kourou au Pacifique, l’exil construit des institutions de continuité, des réseaux de secours, une armée limitée et une parole publique qui concurrencent le régime d’armistice. Au 30 juin 2031, cette France libre est un État mondial de fait, dont la pluralité territoriale protège la République de l’effacement tout en l’éloignant des Français restés en métropole et en l’attachant à ses alliés.
+lieux_divergence:
+  - nom: Ambassade de France au Royaume-Uni, Londres
+    commune: Londres
+    pays: Royaume-Uni
+    latitude: 51.502407617195
+    longitude: -0.15823831568155
 notes_conception: |-
   ## Contrat commun à la trilogie
 
@@ -107,8 +113,8 @@ entites:
   - Antoine Léaument
   - Tibo InShape
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: XVI
@@ -119,8 +125,11 @@ classement:
   - politique
   - militaire
   - institutionnelle
+  - sociale
+  - culturelle
   tonalites:
   - ambigue
+  - tragique
   - epique
 editorial:
   question_centrale: Que reste-t-il de la France lorsque l’armistice cesse d’être une parenthèse ?
@@ -128,6 +137,9 @@ editorial:
   conflit_structurant: Préserver des institutions françaises peut limiter l’occupation ou installer durablement ses mécanismes.
   motifs:
   - france-apres-l-armistice-de-2026
+  - centre-contre-peripherie
+  - confederation-instable
+  - empire-des-flux
 
 relations:
   variantes: []
