@@ -567,22 +567,13 @@
     role: La guerre intérieure traverse les réseaux, les entreprises et l’appareil de sécurité.
   - scenario: les-passages
     position: 4
-    role: Le triptyque des vies ordinaires rend visibles les conséquences concrètes de la guerre intérieure.
-  - scenario: le-reflux
+    role: Ceux qui refusent rendent visibles les frictions civiles de la guerre intérieure.
+  - scenario: les-passages-ceux-qui-acceptent
     position: 5
+    role: Ceux qui acceptent montrent comment l’Occupation devient administrable et durable.
+  - scenario: les-passages-ceux-qui-tentent-de-vivre
+    position: 6
+    role: Ceux qui tentent de vivre mesurent ce que la guerre impose aux liens ordinaires.
+  - scenario: le-reflux
+    position: 7
     role: Le coût de l’Occupation finit par excéder son rendement, puis ouvre une Libération sans paix simple.
-- id: france-libre-en-archipel
-  titre: Une France libre en archipel
-  question: Comment un État combattant mondial transforme-t-il la France qu’il vient libérer ?
-- id: resistance-des-infrastructures
-  titre: Résister par les infrastructures
-  question: Comment une société peut-elle opposer la friction de ses réseaux à une occupation moderne ?
-- id: maree-haute-et-reflux
-  titre: Marée haute et Reflux
-  question: À quel moment l’intensification d’une occupation révèle-t-elle sa fragilité ?
-- id: liberation
-  titre: Une Libération sans retour à l’identique
-  question: Comment libérer un pays lorsque deux États français ont appris à exister séparément ?
-- id: epuration
-  titre: Juger après l’Occupation
-  question: Comment distinguer les crimes, les accommodements et les institutions utiles après cinq ans de contrainte ?
