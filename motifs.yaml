@@ -551,7 +551,7 @@
 - id: france-apres-l-armistice-de-2026
   titre: La France après l’armistice
   question: Que reste-t-il de la France lorsque l’armistice cesse d’être une parenthèse ?
-  resume: De la défaite de 2026 à la guerre intérieure de 2031, quatre focales suivent l’État d’armistice, la France libre, les infrastructures et la vie ordinaire.
+  resume: De la défaite de 2026 à la Libération, l’État d’armistice, la France libre, la résistance des infrastructures et un triptyque de vies ordinaires conduisent au Reflux.
   type: Cycle
   presentation: chronologique
   niveau_editorial: atelier
@@ -567,4 +567,22 @@
     role: La guerre intérieure traverse les réseaux, les entreprises et l’appareil de sécurité.
   - scenario: les-passages
     position: 4
-    role: Les vies ordinaires rendent visibles les conséquences concrètes des trois autres focales.
+    role: Le triptyque des vies ordinaires rend visibles les conséquences concrètes de la guerre intérieure.
+  - scenario: le-reflux
+    position: 5
+    role: Le coût de l’Occupation finit par excéder son rendement, puis ouvre une Libération sans paix simple.
+- id: france-libre-en-archipel
+  titre: Une France libre en archipel
+  question: Comment un État combattant mondial transforme-t-il la France qu’il vient libérer ?
+- id: resistance-des-infrastructures
+  titre: Résister par les infrastructures
+  question: Comment une société peut-elle opposer la friction de ses réseaux à une occupation moderne ?
+- id: maree-haute-et-reflux
+  titre: Marée haute et Reflux
+  question: À quel moment l’intensification d’une occupation révèle-t-elle sa fragilité ?
+- id: liberation
+  titre: Une Libération sans retour à l’identique
+  question: Comment libérer un pays lorsque deux États français ont appris à exister séparément ?
+- id: epuration
+  titre: Juger après l’Occupation
+  question: Comment distinguer les crimes, les accommodements et les institutions utiles après cinq ans de contrainte ?
