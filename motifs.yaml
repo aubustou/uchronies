@@ -551,7 +551,7 @@
 - id: france-apres-l-armistice-de-2026
   titre: La France après l’armistice
   question: Que reste-t-il de la France lorsque l’armistice cesse d’être une parenthèse ?
-  resume: De la défaite de 2026 à la guerre intérieure de 2031, quatre focales suivent l’État d’armistice, la France libre, les infrastructures et la vie ordinaire.
+  resume: De la défaite de 2026 à la Libération, l’État d’armistice, la France libre, la résistance des infrastructures et un triptyque de vies ordinaires conduisent au Reflux.
   type: Cycle
   presentation: chronologique
   niveau_editorial: atelier
@@ -567,4 +567,13 @@
     role: La guerre intérieure traverse les réseaux, les entreprises et l’appareil de sécurité.
   - scenario: les-passages
     position: 4
-    role: Les vies ordinaires rendent visibles les conséquences concrètes des trois autres focales.
+    role: Ceux qui refusent rendent visibles les frictions civiles de la guerre intérieure.
+  - scenario: les-passages-ceux-qui-acceptent
+    position: 5
+    role: Ceux qui acceptent montrent comment l’Occupation devient administrable et durable.
+  - scenario: les-passages-ceux-qui-tentent-de-vivre
+    position: 6
+    role: Ceux qui tentent de vivre mesurent ce que la guerre impose aux liens ordinaires.
+  - scenario: le-reflux
+    position: 7
+    role: Le coût de l’Occupation finit par excéder son rendement, puis ouvre une Libération sans paix simple.

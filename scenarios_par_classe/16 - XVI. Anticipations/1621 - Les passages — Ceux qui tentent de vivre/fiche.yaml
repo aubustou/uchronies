@@ -1,0 +1,67 @@
+schema_version: 2
+numero: '1621'
+slug: les-passages-ceux-qui-tentent-de-vivre
+titre: Les passages — Ceux qui tentent de vivre
+resume: De 2026 à 2031, des Français cherchent surtout à garder une famille, un soin, un repas ou une issue ouverte. Entre les consignes opposées, les contrôles et les liens qui se défont, vivre sans choisir devient lui aussi un choix de guerre.
+date_divergence: '2026'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Troisième volet des Passages. De 2026 à 2031, des scènes brèves suivent des Français qui ne siègent ni au Conseil de Paris, ni dans le gouvernement de la France libre, ni dans les états-majors clandestins. Ils cherchent d’abord à continuer : tenir une cérémonie, laisser passer une ambulance, recevoir sa famille ou franchir un contrôle.
+
+  Les épisodes ne résolvent pas la guerre. Ils rendent visible le moment où rester en retrait, protéger les siens ou fuir devient impossible à distinguer d’une prise de parti.
+notes_conception: |-
+  ## Place dans l’ensemble
+
+  Cette fiche est le volet « Ceux qui tentent de vivre » des *Passages*, même point de divergence que `etat-darmistice`, `la-france-libre-en-archipel` et `la-guerre-des-infrastructures`. Avec `les-passages` et `les-passages-ceux-qui-acceptent`, elle n’ajoute ni victoire ni nouvelle divergence : elle rend perceptible, à hauteur de personnes anonymes, ce que les autres récits produisent dans les villes, les familles, les administrations et les infrastructures.
+
+  La chronologie commune reste 2026-2031 : Défaite, Reconstruction, Collaboration, Radicalisation, Guerre intérieure, puis Marée haute. L’Occupant demeure sans nom ni définition complète. Ne pas écrire « 1943 avec des smartphones » : les contraintes contemporaines sont les fichiers croisés, les paiements, les téléphones, les cartes de transport, les caméras, les réseaux et la dépendance aux infrastructures.
+
+  ## Forme attendue
+
+  Le scénario peut être une anthologie de vignettes liées. Chaque épisode suit deux ou trois personnages anonymes, croise une décision des autres focales et déplace légèrement la perception du lecteur. Ne pas faire de ces personnages des figurants qui expliquent l’intrigue : ils doivent avoir leurs intérêts, leurs angles morts et leurs dilemmes propres. Aucune vignette n’a besoin de conclure ; la dernière coupe avant qu’une interprétation définitive soit possible.
+
+  ## Vignettes à répartir dans ce volet
+
+  - **2028 — « L’appel de Cayenne »** : un agent de préfecture reçoit de Paris et du cabinet de Rufo deux consignes contradictoires pour une cérémonie. Il hisse le drapeau français sans emblème supplémentaire ; la foule applaudit pour des raisons opposées.
+  - **2030 — « Le pont »** : un jeune membre de la Garde civique contrôle un pont. Une ambulance arrive, conduite par son ancienne professeure ; ses collègues exigent d’ouvrir les portes. Il demande les papiers une seconde fois pour gagner dix secondes.
+  - **2030 — « Le repas du dimanche »** : dans une ferme, l’oncle est dans la Garde civique, la cousine a rejoint la France libre et le grand-père se tait. Une voiture s’arrête devant la maison : tout le monde se tait, y compris ceux qui n’ont rien à cacher.
+  - **2031 — « Le dernier passage »** : une personne franchit un poste de contrôle avec de faux papiers et une adolescente endormie à l’arrière. Le garde lève la barrière. Le lecteur ne saura pas si elle était recherchée, infiltrée, malade ou simplement en fuite.
+
+  ## Règle de conclusion
+
+  La dernière scène ne doit pas décider qui a raison ni qui va gagner. Elle doit faire mesurer qu’après cinq ans le gouvernement d’armistice est devenu un régime, la France libre un État mondial, la Résistance et la répression des réalités d’infrastructure, et les gestes ordinaires des choix de guerre.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - sociale
+  - culturelle
+  - infrastructurelle
+  tonalites:
+  - ambigue
+  - tragique
+editorial:
+  question_centrale: Que reste-t-il de la France lorsque l’armistice cesse d’être une parenthèse ?
+  singularite: Trois volets de saynètes civiles prolongent les récits politiques et techniques de la même défaite de 2026, sans imposer de vainqueur en 2031.
+  conflit_structurant: Préserver les siens et conserver une vie ordinaire devient impossible sans laisser une trace dans la guerre intérieure.
+  motifs:
+  - france-apres-l-armistice-de-2026
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - etat-darmistice
+  - la-france-libre-en-archipel
+  - la-guerre-des-infrastructures
+  - les-passages
+  - les-passages-ceux-qui-acceptent
+  - le-reflux
+apport_original: Raconter la guerre intérieure par l’effort de rester vivant et de garder des liens, sans confondre cette survie avec une neutralité intacte.
