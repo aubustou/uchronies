@@ -33,5 +33,6 @@ classement:
   - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - touba-devient-le-modele
 apport_original: Éviter la destruction simplificatrice pour faire de la coexistence concrète des sanctuaires le cœur du scénario.
