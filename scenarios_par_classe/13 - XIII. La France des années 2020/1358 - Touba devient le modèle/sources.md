@@ -1,0 +1,4 @@
+- [Conseil constitutionnel du Sénégal, « La Constitution »](https://conseilconstitutionnel.sn/la-constitution/) — Constitution du Sénégal de 2001, notamment son article premier.
+- [Présidence du Sénégal, « Biographie du Président »](https://www.presidence.sn/fr/presidence/biographie-president/) — mandat de Bassirou Diomaye Faye depuis le 2 avril 2024.
+- Christian Coulon, « The Grand Magal in Touba: A Religious Festival of the Mouride Brotherhood of Senegal », *African Affairs*, vol. 98, no 391, 1999, p. 195-210 ([notice bibliographique](https://www.africabib.org/rec.php?RID=185800459)).
+- [Comité d’Organisation du Grand Magal de Touba, « Origines et sens d’un pèlerinage »](https://magal-touba.org/2026/01/02/origines-et-sens-dun-pelerinage/) — Touba, le mouridisme et le Grand Magal.
