@@ -2,25 +2,57 @@ schema_version: 2
 numero: '1412'
 slug: la-republique-syndicale-de-1995
 titre: La République syndicale de 1995
-resume: Les grèves renversent le gouvernement et imposent une institution permanente de négociation nationale. La France devient plus corporatiste, plus sociale et beaucoup plus difficile à réformer, chaque grand choix exigeant l’accord des syndicats et corps organisés.
-date_divergence: '1995'
+resume: Le 12 décembre 1995, l'unité syndicale conditionne la reprise des grèves à une négociation nationale permanente. Le Conseil qui en sort protège les compromis sociaux, mais rend chaque réforme longue, coûteuse et incomplète.
+date_divergence: '1995-12-12'
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
 entites:
   personnages:
   - Jacques Chirac
   - Alain Juppé
-precision_date: annee
+  - Philippe Séguin
+  - Lionel Jospin
+  - Nicole Notat
+  - Louis Viannet
+  - Marc Blondel
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: '**La République syndicale de 1995** : le mouvement social renverse Juppé et impose une institution permanente de négociation nationale. La France devient plus corporatiste, plus sociale et beaucoup plus difficile à réformer.'
+premisse_complete: >-
+  Le 12 décembre 1995, la CFDT, la CGT et Force ouvrière refusent de négocier
+  séparément la sortie des grèves. Leur unité obtient le départ d'Alain Juppé
+  et la création d'un Conseil national de négociation, passage obligé de toute
+  réforme sociale, territoriale ou industrielle. La France gagne des protections
+  discutées ; elle apprend aussi à différer les choix qu'aucun collège n'accepte.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-08-27'
 classement:
   classe: XIV
   periode: Scénarios composites et croisements proposés
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - sociale
+  - institutionnelle
+  - economique
+  tonalites:
+  - ambigue
+  - pessimiste
+editorial:
+  question_centrale: Que devient une démocratie lorsque la négociation sociale, née d'une victoire de rue, devient le préalable ordinaire de la décision politique ?
+  singularite: La grève de 1995 ne produit ni une révolution ni un simple retrait, mais une institution durable dont le pouvoir réel tient à l'obligation publique de négocier.
+  conflit_structurant: La protection des salariés et des territoires contre les décisions rapides se retourne en pouvoir des organisations établies sur les citoyens sans mandat.
+  motifs:
+  - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
   scenarios_apparentes: []
+apport_original: Le scénario transforme le souvenir conflictuel des grèves de 1995 en une procédure durable, puis suit le coût démocratique et matériel d'un pays où l'accord social est à la fois une protection et un verrou.
