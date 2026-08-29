@@ -2,31 +2,52 @@ schema_version: 2
 numero: '414'
 slug: sainte-helene-disparait-avant-lexil-de-napoleon
 titre: Sainte-Hélène disparaît avant l’exil de Napoléon
-resume: En 1813, un phénomène sismique engloutit Sainte-Hélène et les territoires britanniques de l’Atlantique Sud, privant Londres de sa future prison impériale.
+resume: En 1813, Sainte-Hélène devient inhabitable ; après Waterloo, Napoléon est détenu à Gibraltar, où sa captivité visible transforme durablement la mémoire impériale française.
 date_divergence: '1813'
-entites:
-  personnages:
-  - Napoléon Bonaparte
 precision_date: annee
-lieux_divergence:
-- nom: Sainte-Hélène
-  latitude: -15.965
-  longitude: -5.7089
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'En 1813, un phénomène sismique engloutit l’île Sainte-Hélène et tous les territoires britanniques de l’Atlantique Sud. Deux ans plus tard, après Waterloo, Londres ne peut donc pas reléguer Napoléon au plus loin de l’Europe.
+premisse_complete: >-
+  En 1813, un phénomène sismique engloutit Sainte-Hélène et rend inhabitable
+  l'ancienne escale britannique de l'Atlantique Sud. Deux ans plus tard, après
+  Waterloo, Londres ne peut donc reléguer Napoléon au plus loin de l'Europe.
 
-
-  Les Alliés doivent improviser une détention plus proche, plus coûteuse et surtout plus vulnérable aux pressions françaises, aux sympathisants bonapartistes et aux ambitions concurrentes des puissances victorieuses. L’Empereur déchu devient un prisonnier européen : assez surveillé pour rester dangereux, assez proche pour demeurer une question politique.'
+  Les Alliés improvisent à Gibraltar une détention plus proche, plus coûteuse
+  et vulnérable aux pressions françaises, aux sympathisants bonapartistes et
+  aux ambitions concurrentes des puissances victorieuses. L'Empereur déchu
+  devient un prisonnier européen : assez surveillé pour rester dangereux, assez
+  proche pour demeurer une question politique.
+lieux_divergence:
+  - nom: Sainte-Hélène
+    latitude: -15.965
+    longitude: -5.7089
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: IV
   periode: Révolutions, Empire et Monarchie
+  plausibilite: science_impossible
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - institutionnelle
+  tonalites:
+    - tragique
+    - ambigue
+entites:
+  personnages:
+    - Napoléon Bonaparte
+    - Arthur Wellesley
+    - Louis XVIII
+    - Klemens von Metternich
+    - Emmanuel de Las Cases
+    - Hudson Lowe
+    - Louis-Napoléon Bonaparte
 relations:
   variantes: []
   scenarios_apparentes: []
