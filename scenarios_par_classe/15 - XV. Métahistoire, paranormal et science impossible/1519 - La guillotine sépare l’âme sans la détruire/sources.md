@@ -1,0 +1,8 @@
+- Bibliothèque nationale de France, « [La Terreur](https://passerelles.essentiels.bnf.fr/fr/chronologie/article/679b299d-3a63-4d85-8320-33eebf7023d1-terreur) », *Passerelles*, consulté le 30 août 2026.
+- Bibliothèque nationale de France, « [La Révolution française vue par son bourreau : journal de Charles-Henri Sanson](https://salleovale.bnf.fr/fr/selections-thematiques/la-revolution-francaise-vue-par-son-bourreau-journal-de-charles-henri-sanson) », *Salle Ovale*, consulté le 30 août 2026.
+- Catalogue collectif de France, « [Liste générale et très exacte des condamnés à mort par le Tribunal révolutionnaire](https://ccfr.bnf.fr/portailccfr/ark%3A/16871/00111268045) », 1793-1794, consulté le 30 août 2026.
+- Jean-Clément Martin, *Violence et Révolution : essai sur la naissance d’un mythe national*, Seuil, 2006.
+- David Andress, *The Terror: Civil War in the French Revolution*, Little, Brown, 2005.
+- Bibliothèque nationale de France, « [Victor Hugo et la peine de mort](https://essentiels.bnf.fr/fr/anthologie/4002a3a6-b79d-4772-82be-429621656de9-victor-hugo-et-peine-mort) », *BnF Essentiels*, consulté le 30 août 2026.
+- Raphaëlle Branche, *La torture et l’armée pendant la guerre d’Algérie : 1954-1962*, Gallimard, 2001.
+- Vie publique, « [Les innovations du nouveau Code pénal](https://www.vie-publique.fr/files/collection_number/portrait/photo/1800000000043.pdf) », consulté le 30 août 2026.

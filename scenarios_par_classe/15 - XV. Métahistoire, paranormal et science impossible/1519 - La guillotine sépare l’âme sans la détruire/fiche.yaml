@@ -2,33 +2,57 @@ schema_version: 2
 numero: '1519'
 slug: la-guillotine-separe-lame-sans-la-detruire
 titre: La guillotine sépare l’âme sans la détruire
-resume: Les victimes restent conscientes après la décapitation, parfois pendant plusieurs jours. Leurs têtes peuvent parler, témoigner, accuser et réclamer des droits.
-date_divergence: '1793'
-precision_date: annee
+resume: Après l’exécution de Charlotte Corday, les guillotinés restent conscients plusieurs jours. La Révolution doit donner un statut légal à leurs dernières paroles, puis apprendre que l’État peut aussi choisir des morts qui ne témoignent pas.
+date_divergence: '1793-07-17'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Les victimes de la Terreur restent conscientes pendant plusieurs heures, puis plusieurs jours. Leurs têtes peuvent parler, témoigner et accuser.
-
-
-  La Révolution doit organiser juridiquement le statut des décapités. Sont-ils morts ? Peuvent-ils être jugés une seconde fois ? Peuvent-ils voter ? Ont-ils encore des droits civiques ?
-
-
-  La place de la Révolution devient un lieu où les condamnés continuent à débattre après leur exécution.
-
-
-  Robespierre finit par devoir gouverner sous les insultes permanentes de ses propres victimes.
-
-
-  ---'
+premisse_complete: >-
+  Le 17 juillet 1793, Charlotte Corday conserve une conscience et une voix après
+  sa décapitation. La survie se répète ensuite pour les condamnés guillotinés par
+  décision publique française : pendant quelques heures ou quelques jours, ils
+  peuvent témoigner, accuser, reconnaître une dette et réclamer que l’on écrive.
+  La Révolution invente un droit provisoire des survivants du seuil, puis les
+  régimes suivants apprennent que l’on peut aussi éviter leur parole en choisissant
+  d’autres méthodes de mise à mort. De Thermidor à l’Algérie et à l’abolition de
+  1981, la France ne cesse de redéfinir ce qu’une justice peut réellement clore.
+lieux_divergence:
+  - nom: Place de la Concorde
+    commune: Paris
+    pays: France
+    latitude: 48.8656
+    longitude: 2.3212
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XV
   periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: europeenne
+  dominantes:
+    - politique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - tragique
+    - ambigue
+entites:
+  personnages:
+    - Charlotte Corday
+    - Maximilien Robespierre
+    - Louis Antoine de Saint-Just
+    - Antoine Lavoisier
 relations:
   variantes: []
   scenarios_apparentes: []
+jaquette:
+  description: Une guillotine sous l’orage sur la place de la Révolution, devant un panier voilé d’où sourd une lumière bleue.
+apport_original: >-
+  Le scénario traite la survivance des décapités non comme un prétexte à annuler la
+  mort, mais comme une contrainte judiciaire : écouter les exécutés rend visible ce
+  que les régimes déplacent ensuite vers les fusillades, les disparitions et les
+  archives inaccessibles.
