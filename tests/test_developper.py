@@ -122,10 +122,15 @@ class TestLigneDeCommandeDeLAgent(unittest.TestCase):
         arguments = arguments_agent("/usr/bin/codex", Path("/depot"), None, "workspace-write", "consigne")
 
         self.assertEqual(arguments[:2], ["/usr/bin/codex", "exec"])
-        self.assertIn("--approve-for-me", arguments)
         self.assertEqual(arguments[arguments.index("--sandbox") + 1], "workspace-write")
         self.assertEqual(arguments[-1], "consigne")
         self.assertNotIn("--model", arguments)
+
+    def test_aucun_drapeau_d_approbation_n_accompagne_le_bac_a_sable(self) -> None:
+        """Depuis codex-cli 0.151.0, `--approve-for-me` et `--sandbox` s'excluent."""
+        arguments = arguments_agent("codex", Path("/depot"), None, "workspace-write", "consigne")
+
+        self.assertNotIn("--approve-for-me", arguments)
 
     def test_le_modele_est_transmis_quand_il_est_demande(self) -> None:
         arguments = arguments_agent("codex.cmd", Path("/depot"), "gpt-5", "workspace-write", "consigne")

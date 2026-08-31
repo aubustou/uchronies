@@ -226,14 +226,15 @@ def nom_branche(uchronie: Uchronie) -> str:
 def arguments_agent(executable: str, racine: Path, modele: str | None, sandbox: str, consigne: str) -> list[str]:
     """Compose la ligne de commande de l'agent, selon la CLI reconnue.
 
-    Codex exige que son bac à sable soit ouvert en écriture : `--approve-for-me`
-    ne fait que répondre aux demandes d'approbation, il n'élargit pas un bac à
-    sable resté en lecture seule, et l'étape se terminerait alors sans avoir
-    écrit `scenario.md`.
+    Codex exige que son bac à sable soit ouvert en écriture, faute de quoi
+    l'étape se termine sans avoir écrit `scenario.md`. Aucun drapeau
+    d'approbation ne l'accompagne : `codex exec` applique déjà `approval:
+    never`, et depuis codex-cli 0.151.0 `--approve-for-me` est incompatible
+    avec `--sandbox`, ce qui ferait échouer la commande avant tout travail.
     """
     nom = Path(executable).stem.lower()
     if nom.startswith("codex"):
-        arguments = [executable, "exec", "--approve-for-me", "--sandbox", sandbox, "--cd", str(racine)]
+        arguments = [executable, "exec", "--sandbox", sandbox, "--cd", str(racine)]
         if modele:
             arguments.extend(["--model", modele])
         return [*arguments, consigne]

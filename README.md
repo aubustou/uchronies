@@ -188,11 +188,16 @@ prises dans un cycle ou dans une composition en miroir.
 
 La commande exige `git`, l'agent choisi, `glab` — sauf avec
 `--sans-publication` — et un dépôt propre. Codex doit disposer d'un bac à sable
-en écriture : `--approve-for-me` répond aux demandes d'approbation mais
-n'élargit pas un bac à sable resté en lecture seule, et l'agent terminerait
-alors sans avoir écrit `scenario.md`. Lorsqu'une étape échoue, la branche créée
-est supprimée si l'agent n'a rien produit, et conservée sinon pour être
-inspectée.
+en écriture, sans quoi l'agent termine sans avoir écrit `scenario.md` ; aucun
+drapeau d'approbation ne l'accompagne, `codex exec` appliquant déjà
+`approval: never`. Lorsqu'une étape échoue, la branche créée est supprimée si
+l'agent n'a rien produit, et conservée sinon pour être inspectée.
+
+Sur une distribution qui durcit les espaces de noms utilisateur — Ubuntu 24.04
+et son `kernel.apparmor_restrict_unprivileged_userns=1` — le bac à sable de
+Codex échoue sur `bwrap: loopback: Failed RTM_NEWADDR`. Codex résolvant `bwrap`
+par le `PATH`, placez son binaire embarqué en tête de `PATH` avant de lancer la
+commande : l'environnement du shell appelant est transmis à l'agent.
 
 ## Ajouter des sources
 
