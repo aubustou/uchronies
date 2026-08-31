@@ -889,6 +889,7 @@ def rend_markdown(
     ancres: dict[str, int] = {}
     dans_liste = False
     dans_code = False
+    lignes_paragraphe: list[str] = []
     premier_titre_vu = titre_deja_retire
     premier_chapitre_vu = False
 
@@ -904,8 +905,16 @@ def rend_markdown(
             sortie.append("</ul>")
             dans_liste = False
 
+    def ferme_paragraphe() -> None:
+        """Rend un paragraphe en réunissant ses retours Markdown simples."""
+        if lignes_paragraphe:
+            texte = " ".join(lignes_paragraphe)
+            sortie.append(f"<p>{markdown_en_ligne_vers_html(texte)}</p>")
+            lignes_paragraphe.clear()
+
     for ligne in markdown.splitlines():
         if ligne.startswith("```"):
+            ferme_paragraphe()
             ferme_liste()
             sortie.append("</code></pre>" if dans_code else "<pre><code>")
             dans_code = not dans_code
@@ -914,11 +923,13 @@ def rend_markdown(
             sortie.append(html.escape(ligne) + "\n")
             continue
         if not ligne.strip():
+            ferme_paragraphe()
             ferme_liste()
             continue
         contenu = markdown_en_ligne_vers_html(ligne.strip())
         correspondance = re.match(r"(#{1,3}) ", ligne)
         if correspondance:
+            ferme_paragraphe()
             ferme_liste()
             niveau = len(correspondance.group(1))
             texte = ligne.strip()[niveau + 1 :]
@@ -934,16 +945,23 @@ def rend_markdown(
             attribut = f' id="{ancre}"' if ancre else ""
             sortie.append(f"<{balise}{attribut}>{contenu[niveau + 1 :]}</{balise}>")
         elif re.match(r"^[-*] ", ligne):
+            ferme_paragraphe()
             if not dans_liste:
                 sortie.append("<ul>")
                 dans_liste = True
             sortie.append(f"<li>{contenu[2:]}</li>")
         elif ligne.startswith("> "):
+            ferme_paragraphe()
+            ferme_liste()
             sortie.append(f"<blockquote>{markdown_en_ligne_vers_html(ligne.strip()[2:])}</blockquote>")
         elif ligne.startswith("---"):
+            ferme_paragraphe()
+            ferme_liste()
             sortie.append("<hr>")
         else:
-            sortie.append(f"<p>{contenu}</p>")
+            ferme_liste()
+            lignes_paragraphe.append(ligne.strip())
+    ferme_paragraphe()
     ferme_liste()
     if dans_code:
         sortie.append("</code></pre>")
