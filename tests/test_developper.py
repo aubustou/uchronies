@@ -17,6 +17,7 @@ from uchronies.developper import (
     commande,
     est_premisse_a_developper,
     nom_branche,
+    options_merge_request,
     racine_depot,
     resout_outil,
     scenario_redige,
@@ -143,6 +144,26 @@ class TestLigneDeCommandeDeLAgent(unittest.TestCase):
         self.assertEqual(arguments[0], "claude")
         self.assertIn("--print", arguments)
         self.assertNotIn("exec", arguments)
+
+
+class TestOuvertureDeLaMergeRequest(unittest.TestCase):
+    def test_la_merge_request_est_demandee_au_serveur_pendant_la_poussee(self) -> None:
+        options = options_merge_request(uchronie_de_test(), "master")
+
+        self.assertEqual(options[::2], ["--push-option"] * 4)
+        valeurs = options[1::2]
+        self.assertIn("merge_request.create", valeurs)
+        self.assertIn("merge_request.target=master", valeurs)
+        self.assertIn("merge_request.title=Développe le scénario Une divergence plausible", valeurs)
+
+    def test_aucune_valeur_ne_contient_de_saut_de_ligne_litteral(self) -> None:
+        """Git refuse les sauts de ligne dans une push option ; GitLab relit `\\n`."""
+        options = options_merge_request(uchronie_de_test(), "master")
+        description = next(valeur for valeur in options[1::2] if valeur.startswith("merge_request.description="))
+
+        self.assertNotIn("\n", "".join(options))
+        self.assertIn("\\n", description)
+        self.assertIn("615", description)
 
 
 class TestExecutionDesCommandes(unittest.TestCase):

@@ -277,8 +277,23 @@ def verifie_qualite(racine: Path) -> None:
         commande(racine, verification)
 
 
-def cree_merge_request(racine: Path, glab: str, uchronie: Uchronie, branche: str, branche_cible: str) -> None:
-    """Crée une MR GitLab non interactive et affiche l'URL renvoyée par glab."""
+def valeur_option_poussee(valeur: str) -> str:
+    """Met une valeur en forme pour une push option Git.
+
+    Git n'accepte aucun saut de ligne littéral dans une push option : GitLab
+    reconvertit en revanche la séquence `\\n` en retour à la ligne dans la
+    description de la merge request.
+    """
+    return valeur.replace("\r\n", "\n").replace("\n", "\\n")
+
+
+def options_merge_request(uchronie: Uchronie, branche_cible: str) -> list[str]:
+    """Compose les push options qui font ouvrir la merge request par GitLab.
+
+    Elles évitent un outil supplémentaire : le serveur crée la MR pendant le
+    `git push` et renvoie son URL dans les messages `remote:`. Une MR déjà
+    ouverte pour la branche n'est pas dupliquée.
+    """
     titre = f"Développe le scénario {uchronie.titre}"
     description = f"""## Génération automatique
 
@@ -287,28 +302,14 @@ Développe la prémisse n° {uchronie.identifiant} — {uchronie.titre} — en d
 - rédaction de `scenario.md` ;
 - fiche, habillage, jaquette et sources associés.
 
-Contrôles lancés : `uchronies-verifier`, Ruff, pytest et génération de `public/`.
-"""
-    resultat = commande(
-        racine,
-        [
-            glab,
-            "mr",
-            "create",
-            "--source-branch",
-            branche,
-            "--target-branch",
-            branche_cible,
-            "--title",
-            titre,
-            "--description",
-            description,
-            "--yes",
-        ],
-        capture_sortie=True,
+Contrôles lancés : `uchronies-verifier`, Ruff, pytest et génération de `public/`."""
+    options = (
+        "merge_request.create",
+        f"merge_request.target={branche_cible}",
+        f"merge_request.title={valeur_option_poussee(titre)}",
+        f"merge_request.description={valeur_option_poussee(description)}",
     )
-    if resultat.stdout.strip():
-        print(resultat.stdout.strip())
+    return [argument for option in options for argument in ("--push-option", option)]
 
 
 def travail_produit(racine: Path, branche_cible: str) -> bool:
@@ -366,8 +367,9 @@ def developpe(uchronie: Uchronie, racine: Path, agent: str, args: argparse.Names
     if args.sans_publication:
         print("Publication ignorée : le commit reste local.")
         return
-    commande(racine, ["git", "push", "--set-upstream", "origin", args.branche])
-    cree_merge_request(racine, args.glab, uchronie_habillee, args.branche, args.branche_cible)
+    print("Publication et ouverture de la merge request.")
+    poussee = ["git", "push", "--set-upstream", "origin", args.branche]
+    commande(racine, poussee + options_merge_request(uchronie_habillee, args.branche_cible))
 
 
 def arguments_cli(argv: list[str] | None = None) -> argparse.Namespace:
@@ -420,7 +422,6 @@ def execute(args: argparse.Namespace) -> None:
 
     agent = resout_outil(args.agent)
     resout_outil("git")
-    args.glab = "" if args.sans_publication else resout_outil("glab")
     exige_modules_qualite()
     exige_depot_propre(racine)
 

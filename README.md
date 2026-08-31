@@ -186,8 +186,13 @@ prises dans un cycle ou dans une composition en miroir.
 | `--sandbox` | bac à sable de Codex ; `workspace-write` par défaut |
 | `--sans-publication` | s'arrête après le commit local, sans push ni merge request |
 
-La commande exige `git`, l'agent choisi, `glab` — sauf avec
-`--sans-publication` — et un dépôt propre. Codex doit disposer d'un bac à sable
+La merge request est ouverte par GitLab lui-même : le `git push` final porte
+les push options `merge_request.create`, `merge_request.target`,
+`merge_request.title` et `merge_request.description`, et le serveur renvoie
+l'URL de la MR dans ses messages `remote:`. Aucun outil supplémentaire n'est
+donc nécessaire, et une MR déjà ouverte pour la branche n'est pas dupliquée.
+
+La commande exige `git`, l'agent choisi et un dépôt propre. Codex doit disposer d'un bac à sable
 en écriture, sans quoi l'agent termine sans avoir écrit `scenario.md` ; aucun
 drapeau d'approbation ne l'accompagne, `codex exec` appliquant déjà
 `approval: never`. Lorsqu'une étape échoue, la branche créée est supprimée si
