@@ -30,6 +30,7 @@ from uchronies.site import (
     parametres_echelle_frise,
     periode_filtre,
     position_logarithmique_frise,
+    rend_markdown,
     trouve_dossiers_sans_fiche,
     url_site,
     verifie_fiche,
@@ -37,6 +38,22 @@ from uchronies.site import (
 from uchronies.verifier import verifie_classement_dossiers, verifie_numeros_uniques, verifie_relations
 
 RACINE_DEPOT = Path(__file__).resolve().parents[1]
+
+
+class TestRenduMarkdown(unittest.TestCase):
+    def test_les_retours_simples_restent_dans_le_meme_paragraphe(self) -> None:
+        """Les fichiers peuvent être enveloppés sans fragmenter le rendu en ligne."""
+        html, _ = rend_markdown(
+            "Dans cette branche,\nNostradame ne connaît pas le\nfutur : il reçoit des scènes possibles.\n\n"
+            "Le paragraphe suivant reste distinct."
+        )
+
+        self.assertIn(
+            "<p>Dans cette branche, Nostradame ne connaît pas le futur : il reçoit des scènes possibles.</p>",
+            html,
+        )
+        self.assertIn("<p>Le paragraphe suivant reste distinct.</p>", html)
+        self.assertNotIn("<p>Nostradame ne connaît pas le</p>", html)
 
 
 class TestFiltrageFrise(unittest.TestCase):
