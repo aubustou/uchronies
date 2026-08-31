@@ -23,8 +23,10 @@ everything around it — plus, for a developed scenario, a revision prompt to
 bring its text and dossier to publication quality. The Atelier is the filterable
 index that leads to them, reusing the catalogue's search, facet chips and live counter. Its default output, `site_uchronies/`, and the CI output,
 `public/`, are generated files; do not edit them by hand. `uchronies-renumeroter` renames scenario directories
-and rewrites their metadata after a numbering change. The original working
-material is in `uchronies_classees_discussion.md`.
+and rewrites their metadata after a numbering change. `uchronies-developper`
+draws an eligible premise, runs the same two production prompts through a
+command-line agent, then commits, pushes and opens the merge request. The
+original working material is in `uchronies_classees_discussion.md`.
 
 ## Build, Test, and Development Commands
 
@@ -38,6 +40,8 @@ uchronies-generer --sortie public                       # reproduce the CI build
 ruff check .; ruff format --check .; python -m pytest   # CI quality checks
 uchronies-renumeroter                                   # preview a renumbering
 uchronies-renumeroter --appliquer                       # apply a renumbering
+uchronies-developper --dry-run                          # preview the drawn premise
+uchronies-developper                                    # develop it and open its MR
 ```
 
 Before proposing a fiche, run the validation, the quality checks, and the
@@ -137,7 +141,8 @@ runtime dependencies, and French identifiers/messages.
 
 ## Testing Guidelines
 
-`tests/test_generer_site.py` holds the unit tests (`python -m pytest`). Before
+`tests/test_generer_site.py` holds the generator's unit tests and
+`tests/test_developper.py` those of the premise automation (`python -m pytest`). Before
 submitting changes, run the fiche validation, the quality checks, and generate
 to `public/`; confirm `public/index.html` is
 non-empty and inspect the affected scenario in a browser. Changes to parsers

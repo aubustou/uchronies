@@ -161,6 +161,39 @@ générés. Leur texte est défini dans `src/uchronies/site.py`
 (`prompt_scenario`, `prompt_fiche` et `prompt_revision`) : c'est la seule
 source de vérité.
 
+## Développer une prémisse automatiquement
+
+`uchronies-developper` tire une prémisse encore à développer, lui applique les
+deux premiers prompts avec un agent en ligne de commande, exécute les contrôles
+de la CI, puis commet, pousse la branche et ouvre la merge request GitLab.
+
+```powershell
+uchronies-developper --dry-run
+uchronies-developper
+```
+
+Le tirage écarte les fiches qui ne sont pas des points d'entrée : les scénarios
+déjà rédigés, les variantes, les composites de la classe XIV et les prémisses
+prises dans un cycle ou dans une composition en miroir.
+
+| Option | Effet |
+| --- | --- |
+| `--dry-run` | affiche la prémisse et la branche retenues sans rien modifier |
+| `--numero` | impose une fiche précise, par son numéro ou son slug éditorial |
+| `--depot` | traite un autre clone que celui du dossier courant |
+| `--agent` | agent à lancer ; `codex` par défaut, `claude` également reconnu |
+| `--modele` | modèle transmis à l'agent |
+| `--sandbox` | bac à sable de Codex ; `workspace-write` par défaut |
+| `--sans-publication` | s'arrête après le commit local, sans push ni merge request |
+
+La commande exige `git`, l'agent choisi, `glab` — sauf avec
+`--sans-publication` — et un dépôt propre. Codex doit disposer d'un bac à sable
+en écriture : `--approve-for-me` répond aux demandes d'approbation mais
+n'élargit pas un bac à sable resté en lecture seule, et l'agent terminerait
+alors sans avoir écrit `scenario.md`. Lorsqu'une étape échoue, la branche créée
+est supprimée si l'agent n'a rien produit, et conservée sinon pour être
+inspectée.
+
 ## Ajouter des sources
 
 Pour afficher une bibliographie au bas d'une fiche, ajoutez un fichier

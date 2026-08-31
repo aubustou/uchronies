@@ -1,0 +1,192 @@
+"""Tests de l'automatisation qui développe une prémisse."""
+
+from __future__ import annotations
+
+import subprocess
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from uchronies.developper import (
+    ErreurAutomatisation,
+    arguments_agent,
+    branche_distante_par_defaut,
+    choisit_premisse,
+    commande,
+    est_premisse_a_developper,
+    nom_branche,
+    racine_depot,
+    resout_outil,
+    scenario_redige,
+)
+from uchronies.site import Motif, ScenarioDeveloppe, Uchronie
+
+RACINE_DEPOT = Path(__file__).resolve().parents[1]
+
+
+def uchronie_de_test(**remplacements: object) -> Uchronie:
+    """Construit une fiche minimale, sans passer par un corpus sur disque."""
+    champs: dict[str, object] = {
+        "identifiant": "615",
+        "slug": "une-divergence-plausible",
+        "slug_editorial": "XVI-615-une-divergence-plausible",
+        "titre": "Une divergence plausible",
+        "classe": "XVI. Anticipations",
+        "classe_id": 16,
+        "dossier": Path("scenarios_par_classe/16 - XVI. Anticipations/615 - Une divergence plausible"),
+        "resume": "Une prémisse brève et précise.",
+        "date_divergence": "2026",
+        "precision_date": "annee",
+        "source_idee": "Idée originale",
+        "annee_divergence": 2026,
+        "premisse_complete": None,
+        "notes_conception": None,
+        "lieux_divergence": [],
+        "personnages": [],
+        "scenarios": [],
+        "sources": None,
+        "jaquette": None,
+        "niveau": "atelier",
+        "format_editorial": "premisse",
+        "statut": "a_developper",
+        "mise_en_avant": False,
+        "date_publication": "2026-01-01",
+        "date_ajout": "2026-01-01",
+        "periode": "anticipation",
+        "plausibilite": "speculative",
+        "echelle": "francaise",
+    }
+    champs.update(remplacements)
+    return Uchronie(**champs)  # type: ignore[arg-type]
+
+
+class TestSelectionDesPremisses(unittest.TestCase):
+    def test_une_premisse_autonome_est_eligible(self) -> None:
+        self.assertTrue(est_premisse_a_developper(uchronie_de_test(), {}))
+
+    def test_un_scenario_deja_redige_est_ecarte(self) -> None:
+        avec_texte = uchronie_de_test(scenarios=[ScenarioDeveloppe("Scénario", "# Titre")])
+
+        self.assertTrue(avec_texte.developpe)
+        self.assertFalse(est_premisse_a_developper(avec_texte, {}))
+
+    def test_les_composites_et_les_variantes_sont_ecartes(self) -> None:
+        self.assertFalse(est_premisse_a_developper(uchronie_de_test(classe_id=14), {}))
+        self.assertFalse(est_premisse_a_developper(uchronie_de_test(variantes=["XVI-616-autre"]), {}))
+
+    def test_un_cycle_ou_un_miroir_rend_la_premisse_dependante(self) -> None:
+        motifs = {
+            "cycle": Motif("cycle", "Cycle", "Question ?", type_collection="Cycle"),
+            "miroir": Motif("miroir", "Miroir", "Question ?", presentation="miroir"),
+            "libre": Motif("libre", "Libre", "Question ?"),
+        }
+
+        self.assertFalse(est_premisse_a_developper(uchronie_de_test(motifs=["cycle"]), motifs))
+        self.assertFalse(est_premisse_a_developper(uchronie_de_test(motifs=["miroir"]), motifs))
+        self.assertTrue(est_premisse_a_developper(uchronie_de_test(motifs=["libre"]), motifs))
+
+    def test_un_motif_non_declare_ne_fait_pas_echouer_le_tirage(self) -> None:
+        """Le vocabulaire est validé par le vérificateur : le tirage ne doit pas planter."""
+        self.assertTrue(est_premisse_a_developper(uchronie_de_test(motifs=["inconnu"]), {}))
+
+    def test_le_corpus_du_depot_propose_des_premisses(self) -> None:
+        choisie = choisit_premisse(RACINE_DEPOT / "scenarios_par_classe", None)
+
+        self.assertEqual(choisie.statut, "a_developper")
+        self.assertFalse(choisie.developpe)
+
+    def test_une_premisse_introuvable_est_signalee(self) -> None:
+        with self.assertRaises(ErreurAutomatisation):
+            choisit_premisse(RACINE_DEPOT / "scenarios_par_classe", "numéro-inexistant")
+
+
+class TestNomDeBranche(unittest.TestCase):
+    def test_le_slug_editorial_est_ramene_aux_caracteres_permis(self) -> None:
+        uchronie = uchronie_de_test(slug_editorial="XVI-615-Été à Saint-Étienne_!")
+
+        self.assertEqual(nom_branche(uchronie), "codex/developpe-615-xvi-615-t-saint-tienne")
+
+    def test_un_slug_tres_long_reste_un_nom_de_branche_valide(self) -> None:
+        uchronie = uchronie_de_test(slug_editorial="a" * 200)
+        branche = nom_branche(uchronie)
+
+        self.assertLessEqual(len(branche), 120)
+        self.assertFalse(branche.endswith(("-", ".")))
+
+
+class TestLigneDeCommandeDeLAgent(unittest.TestCase):
+    def test_codex_recoit_un_bac_a_sable_ouvert_en_ecriture(self) -> None:
+        """Sans `--sandbox workspace-write`, Codex ne peut pas écrire `scenario.md`."""
+        arguments = arguments_agent("/usr/bin/codex", Path("/depot"), None, "workspace-write", "consigne")
+
+        self.assertEqual(arguments[:2], ["/usr/bin/codex", "exec"])
+        self.assertIn("--approve-for-me", arguments)
+        self.assertEqual(arguments[arguments.index("--sandbox") + 1], "workspace-write")
+        self.assertEqual(arguments[-1], "consigne")
+        self.assertNotIn("--model", arguments)
+
+    def test_le_modele_est_transmis_quand_il_est_demande(self) -> None:
+        arguments = arguments_agent("codex.cmd", Path("/depot"), "gpt-5", "workspace-write", "consigne")
+
+        self.assertEqual(arguments[arguments.index("--model") + 1], "gpt-5")
+
+    def test_un_autre_agent_reconnu_recoit_sa_propre_syntaxe(self) -> None:
+        arguments = arguments_agent("claude", Path("/depot"), None, "workspace-write", "consigne")
+
+        self.assertEqual(arguments[0], "claude")
+        self.assertIn("--print", arguments)
+        self.assertNotIn("exec", arguments)
+
+
+class TestExecutionDesCommandes(unittest.TestCase):
+    def test_un_echec_conserve_la_sortie_de_la_commande(self) -> None:
+        with self.assertRaises(ErreurAutomatisation) as capture:
+            commande(RACINE_DEPOT, ["git", "cat-file", "-p", "0" * 40], capture_sortie=True)
+
+        message = str(capture.exception)
+        self.assertIn("git cat-file", message)
+        self.assertNotEqual(message.splitlines()[1:], [])
+
+    def test_un_outil_absent_est_signale_par_son_nom(self) -> None:
+        with self.assertRaises(ErreurAutomatisation) as capture:
+            resout_outil("outil-qui-nexiste-pas")
+
+        self.assertIn("outil-qui-nexiste-pas", str(capture.exception))
+
+    def test_la_racine_se_deduit_de_git_et_non_du_fichier_installe(self) -> None:
+        self.assertEqual(racine_depot(RACINE_DEPOT / "src"), RACINE_DEPOT)
+
+    def test_un_dossier_hors_depot_est_signale(self) -> None:
+        with self.assertRaises(ErreurAutomatisation):
+            racine_depot(Path(RACINE_DEPOT.anchor))
+
+
+class TestBrancheDistanteParDefaut(unittest.TestCase):
+    def test_origin_head_absent_est_recalcule(self) -> None:
+        """Un clone sans origin/HEAD ne doit pas faire échouer l'automatisation."""
+        reponses = [
+            subprocess.CompletedProcess([], 1, "", "fatal"),
+            subprocess.CompletedProcess([], 0, "", ""),
+            subprocess.CompletedProcess([], 0, "refs/remotes/origin/master\n", ""),
+        ]
+        with patch("uchronies.developper.commande", side_effect=reponses) as appel:
+            self.assertEqual(branche_distante_par_defaut(RACINE_DEPOT), "master")
+
+        self.assertIn("set-head", " ".join(appel.call_args_list[1].args[1]))
+
+    def test_une_reference_definitivement_absente_est_signalee(self) -> None:
+        reponses = [subprocess.CompletedProcess([], 1, "", "") for _ in range(3)]
+        with patch("uchronies.developper.commande", side_effect=reponses):
+            with self.assertRaises(ErreurAutomatisation):
+                branche_distante_par_defaut(RACINE_DEPOT)
+
+
+class TestDetectionDuScenario(unittest.TestCase):
+    def test_les_noms_historiques_sont_acceptes(self) -> None:
+        dossier = RACINE_DEPOT / "scenarios_par_classe"
+
+        self.assertIsNone(scenario_redige(dossier))
+
+
+if __name__ == "__main__":
+    unittest.main()
