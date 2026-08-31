@@ -74,15 +74,18 @@ def commande(
     racine: Path, arguments: list[str], *, capture_sortie: bool = False, verifier: bool = True
 ) -> subprocess.CompletedProcess[str]:
     """Exécute une commande depuis la racine du dépôt, en décodant sa sortie en UTF-8."""
-    resultat = subprocess.run(
-        arguments,
-        check=False,
-        cwd=racine,
-        env=environnement(racine),
-        encoding="utf-8",
-        errors="replace",
-        capture_output=capture_sortie,
-    )
+    try:
+        resultat = subprocess.run(
+            arguments,
+            check=False,
+            cwd=racine,
+            env=environnement(racine),
+            encoding="utf-8",
+            errors="replace",
+            capture_output=capture_sortie,
+        )
+    except OSError as erreur:
+        raise ErreurAutomatisation(f"Commande impossible à lancer : {' '.join(arguments)}\n{erreur}") from erreur
     if verifier and resultat.returncode != 0:
         raise ErreurAutomatisation(message_echec(arguments, resultat))
     return resultat
@@ -124,14 +127,17 @@ def racine_depot(depart: Path) -> Path:
     déduit de Git, ce qui fonctionne aussi depuis un `git worktree`, où `.git`
     est un fichier et non un dossier.
     """
-    resultat = subprocess.run(
-        ["git", "rev-parse", "--show-toplevel"],
-        check=False,
-        cwd=depart,
-        capture_output=True,
-        encoding="utf-8",
-        errors="replace",
-    )
+    try:
+        resultat = subprocess.run(
+            ["git", "rev-parse", "--show-toplevel"],
+            check=False,
+            cwd=depart,
+            capture_output=True,
+            encoding="utf-8",
+            errors="replace",
+        )
+    except OSError as erreur:
+        raise ErreurAutomatisation(f"Git est introuvable ou le dossier est inaccessible : {erreur}") from erreur
     if resultat.returncode != 0:
         raise ErreurAutomatisation(f"Le dossier n'appartient à aucun clone Git : {depart}.")
     return Path(resultat.stdout.strip()).resolve()

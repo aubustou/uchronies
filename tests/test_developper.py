@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import shutil
 import subprocess
+import sys
 import unittest
 from pathlib import Path
 from unittest.mock import patch
@@ -140,12 +142,19 @@ class TestLigneDeCommandeDeLAgent(unittest.TestCase):
 
 class TestExecutionDesCommandes(unittest.TestCase):
     def test_un_echec_conserve_la_sortie_de_la_commande(self) -> None:
+        arguments = [sys.executable, "-c", "import sys; sys.stderr.write('détail utile'); sys.exit(3)"]
+
         with self.assertRaises(ErreurAutomatisation) as capture:
-            commande(RACINE_DEPOT, ["git", "cat-file", "-p", "0" * 40], capture_sortie=True)
+            commande(RACINE_DEPOT, arguments, capture_sortie=True)
 
         message = str(capture.exception)
-        self.assertIn("git cat-file", message)
-        self.assertNotEqual(message.splitlines()[1:], [])
+        self.assertIn("code 3", message)
+        self.assertIn("détail utile", message)
+
+    def test_un_executable_absent_ne_remonte_pas_en_traceback(self) -> None:
+        """Un runner sans `git` doit obtenir un message, pas un `FileNotFoundError`."""
+        with self.assertRaises(ErreurAutomatisation):
+            commande(RACINE_DEPOT, ["outil-qui-nexiste-pas"], capture_sortie=True)
 
     def test_un_outil_absent_est_signale_par_son_nom(self) -> None:
         with self.assertRaises(ErreurAutomatisation) as capture:
@@ -153,6 +162,7 @@ class TestExecutionDesCommandes(unittest.TestCase):
 
         self.assertIn("outil-qui-nexiste-pas", str(capture.exception))
 
+    @unittest.skipUnless(shutil.which("git"), "Git n'est pas installé sur cette machine.")
     def test_la_racine_se_deduit_de_git_et_non_du_fichier_installe(self) -> None:
         self.assertEqual(racine_depot(RACINE_DEPOT / "src"), RACINE_DEPOT)
 
