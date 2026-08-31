@@ -2,20 +2,21 @@ schema_version: 2
 numero: '705'
 slug: hitler-respecte-reellement-larmistice
 titre: Hitler respecte réellement l’armistice
-resume: La zone libre n’est jamais envahie en 1942. Vichy conserve l’Afrique du Nord, sa flotte et une armée limitée.
-date_divergence: 1940-06
+resume: En octobre 1942, Vichy obtient de Berlin le maintien de la zone libre en garantissant elle-même l’immobilisation de la flotte et la défense du Midi. Après Torch, l’État français demeure un allié soumis mais territorialement intact.
+date_divergence: 1942-10
 entites:
   personnages:
   - Adolf Hitler
   - Philippe Pétain
+  - Pierre Laval
 precision_date: mois
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'L’Allemagne n’envahit jamais la zone libre en 1942. Vichy conserve l’Afrique du Nord, sa flotte et une armée réduite.
+premisse_complete: 'En octobre 1942, Pierre Laval conclut avec Berlin un protocole secret : plutôt que d’occuper le Midi, la Wehrmacht laisse à Vichy sa zone libre, sa petite armée et sa flotte à condition que l’État français les immobilise lui-même, surveille les côtes et maintienne les Alliés hors de la métropole. Hitler y voit une solution moins coûteuse : il conserve un écran français pour la police, les ports et les communications, sans détourner des divisions de l’Union soviétique et de la Tunisie.
 
 
-  Le régime développe une autonomie croissante et devient un allié récalcitrant, comparable à la Hongrie ou à la Finlande, mais sans entrer officiellement en guerre contre les Alliés.
+  Lorsque Torch livre l’Afrique du Nord aux Alliés, Hitler applique pourtant l’accord. Il redoute qu’une opération Anton ne provoque le sabordage immédiat de la flotte et ne transforme les derniers instruments français en ennemis ouverts. Vichy demeure donc un allié récalcitrant, comparable à la Hongrie ou à la Finlande sans entrer officiellement en guerre contre les Alliés.
 
 
   À mesure que l’Allemagne s’affaiblit, Vichy négocie secrètement son retournement. En 1944, Pétain ou Darlan prétend rejoindre les vainqueurs.
@@ -48,6 +49,6 @@ relations:
 revision:
   categorie: developpement
   problemes:
-  - La prémisse est forte mais trop comprimée et encore insuffisamment distincte des autres branches sur Vichy et Alger.
+  - Le récit doit montrer comment le protocole de Toulon maintient Vichy comme auxiliaire de l’Axe sans le rendre autonome ni innocent de la collaboration.
   priorites:
-  - Choisir le conflit politique propre au maintien de l’armistice et développer ses conséquences jusqu’à l’après-guerre.
+  - Développer le conflit politique propre au maintien contractuel de l’armistice jusqu’à l’après-guerre.
