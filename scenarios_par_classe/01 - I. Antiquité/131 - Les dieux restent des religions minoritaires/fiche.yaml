@@ -2,20 +2,47 @@ schema_version: 2
 numero: '131'
 slug: les-dieux-restent-des-religions-minoritaires
 titre: Les dieux restent des religions minoritaires
-resume: L’Empire chrétien organise un pluralisme religieux limité.
+resume: En 380, Théodose encadre légalement les cultes civiques locaux au lieu de les dissoudre, laissant à la France une minorité religieuse municipale et disputée.
 date_divergence: 0380
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: Certains temples, collèges et fêtes municipales subsistent légalement dans l’Empire christianisé.
+premisse_complete: En 380, une instruction de Théodose maintient sous contrôle public quelques temples, collèges et fêtes municipales dans l’Empire christianisé. Privés de sacrifice et soumis aux évêques comme aux magistrats, ces corps locaux conservent leurs archives, leurs caisses de secours et une mémoire des dieux que l’effondrement romain ne fait pas disparaître. De la Gaule franque à la loi de 1905, ils deviennent en France une minorité civique sans culte d’État, confrontée en 2026 à la laïcité, au patrimoine et aux récupérations identitaires.
+lieux_divergence:
+- nom: Thessalonique, Empire romain
+  latitude: 40.6401
+  longitude: 22.9444
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
+  mise_en_avant: false
 classement:
   classe: I
   periode: Antiquité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - sociale
+  - religieuse
+  - culturelle
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - tragique
+entites:
+  personnages:
+  - Théodose Ier
+  - Ambroise de Milan
+  - Quintus Aurelius Symmaque
+  - Augustin d’Hippone
+  - Clovis Ier
 relations:
   variantes: []
   scenarios_apparentes: []
+apport_original: >-
+  Le scénario ne sauve pas un paganisme intact : il suit les archives, les
+  caisses de secours et les compromis municipaux par lesquels une religion
+  vaincue devient une minorité française durable, mais toujours subordonnée.
