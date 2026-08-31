@@ -57,7 +57,6 @@ regroupées dans une liste complémentaire.
 | 1212 — La dissolution de 2024 met fin à la Ve République | Assemblée nationale, Paris, France — 48.8623, 2.3189 |
 | 1215 — La Fronde anti-américaine de 2026 | Paris, France — 48.8566, 2.3522 |
 | 1216 — La France sans mesures sanitaires contre le Covid-19 | Paris, France — 48.8566, 2.3522 |
-| 1307 — La France exilée à Alger en 1940 | Alger, Algérie — 36.7538, 3.0588 |
 | 1400 — François Villon, puissance occulte immortelle | Gibet de Montfaucon, Paris, France — 48.8782, 2.3716 |
 | 1401 — Nostradamus possède de véritables pouvoirs prophétiques | Paris, France — 48.8566, 2.3522 |
 | 1410 — La balle destinée à Jaurès s’arrête en plein vol | Café du Croissant, Paris, France — 48.8717, 2.3435 |

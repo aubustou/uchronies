@@ -2,16 +2,26 @@ schema_version: 2
 numero: '747'
 slug: darlan-survit-et-construit-une-autre-france
 titre: Darlan survit et construit une autre France
-resume: L’assassinat de François Darlan échoue en décembre 1942. Soutenu par les Américains, il maintient en Afrique du Nord une administration autoritaire composée d’anciens cadres de Vichy.
-date_divergence: 1942-12
+resume: Le Tchad ne rallie pas la France libre et Dakar reste fermé à de Gaulle. Isolé à Londres, celui-ci ne peut empêcher François Darlan, survivant à Alger en 1942, d’imposer avec l’appui américain une autre autorité française combattante.
+date_divergence: 1940-08
+entites:
+  personnages:
+  - François Darlan
+  - Charles de Gaulle
+  - René Pleven
+  - Philippe Leclerc de Hauteclocque
+  - Claude Hettier de Boislambert
 precision_date: mois
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'L’assassinat de François Darlan échoue en décembre 1942. Soutenu par les Américains, il maintient en Afrique du Nord une administration autoritaire composée d’anciens cadres de Vichy.
+premisse_complete: 'En août 1940, René Pleven, Philippe Leclerc de Hauteclocque et Claude Hettier de Boislambert ne parviennent pas à rallier le Tchad. L’échec de Dakar confirme l’isolement de Charles de Gaulle, qui demeure à Londres sans territoire français ni administration capable de rivaliser avec Vichy.
 
 
-  Deux France combattent alors l’Allemagne : celle de Darlan, militaire, impériale et soutenue par Washington ; celle de de Gaulle, politique, résistante et soutenue par une partie de Londres. La libération du territoire risque de devenir une course entre deux gouvernements alliés.'
+  Lorsque l’assassinat de François Darlan échoue à Alger en décembre 1942, Washington traite avec lui plutôt qu’avec un général désormais marginal. Darlan maintient en Afrique du Nord une administration autoritaire formée d’anciens cadres de Vichy, absorbe les maigres forces gaullistes et construit la seule autorité française combattante reconnue par les Alliés.
+
+
+  La Libération ne porte donc pas de Gaulle au pouvoir : elle étend à la métropole un État darlaniste, militaire, impérial et soutenu par les Américains. La France doit se défaire de Vichy sans pouvoir s’abriter derrière le récit gaulliste qui, dans cette chronologie, n’a jamais conquis de base nationale.'
 publication:
   format: premisse
   statut: a_developper
