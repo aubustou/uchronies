@@ -1,10 +1,14 @@
 # Hitler respecte réellement l’armistice : la France libérée sans libération nette
 
-## La divergence : pas d’opération Anton
+## La divergence : le protocole de Toulon
 
-Le 8 novembre 1942, les Anglo-Américains débarquent au Maroc et en Algérie. Dans notre histoire, **l’opération Torch** donne à Hitler le prétexte qu’il attendait : le 11 novembre, l’armée allemande envahit la zone libre. L’armistice de 1940, déjà très inégal, cesse alors d’offrir à Vichy la moindre autonomie territoriale. L’armée d’armistice est dissoute ; le sabordage de la flotte à Toulon empêche les Allemands de s’en emparer ; l’État français ne conserve plus que ses administrations et ses polices.
+À l’automne 1942, la situation militaire de l’Axe se dégrade. El-Alamein menace la Libye, Stalingrad absorbe des réserves, et les états-majors allemand et italien savent qu’un débarquement allié en Afrique du Nord est probable. Dans notre histoire, **l’opération Torch** donne à Hitler le prétexte qu’il attendait : le 11 novembre, l’armée allemande envahit la zone libre. L’armistice de 1940, déjà très inégal, cesse alors d’offrir à Vichy la moindre autonomie territoriale. L’armée d’armistice est dissoute ; le sabordage de la flotte à Toulon empêche les Allemands de s’en emparer ; l’État français ne conserve plus que ses administrations et ses polices.
 
-Dans cette uchronie, Hitler choisit l’autre solution. Il estime que l’occupation directe du Midi exige des divisions dont il a besoin en Union soviétique et sur les côtes européennes. Il craint aussi qu’une violation trop visible de l’armistice ne pousse la flotte française, l’empire encore contrôlé par Vichy et une partie de l’armée à rejoindre les Alliés. Il ordonne donc de **maintenir formellement la ligne de démarcation**.
+Dans cette uchronie, Pierre Laval obtient dès octobre un accord secret avec Berlin, bientôt appelé le **protocole de Toulon**. Vichy s’engage à maintenir elle-même la flotte dans ses ports, à employer son armée d’armistice à la surveillance des côtes et des axes du Midi, et à ne laisser ni les Alliés ni les Français libres disposer d’un point d’appui en métropole. En échange, Hitler renonce par avance à une opération Anton si Torch se produit.
+
+Cette garantie ne repose pas sur la confiance. Le haut commandement allemand sait que les navires seraient sabordés au premier coup de force et qu’une occupation du Midi exigerait des divisions dont il a besoin en Union soviétique et bientôt en Tunisie. Surtout, Vichy offre à Berlin ce qu’une administration allemande ne peut fournir aussi économiquement : des préfets, des policiers, des garnisons françaises et une apparence de souveraineté capables de contenir les Britanniques, les Américains et la Résistance au nom de la France elle-même.
+
+Le 8 novembre, Torch donne donc à Hitler une raison d’appliquer le protocole plutôt que de le dénoncer. Il ordonne de **maintenir formellement la ligne de démarcation**.
 
 L’Allemagne renforce les contrôles au Nord, exige des concessions économiques et obtient le droit de surveiller certains axes stratégiques. Mais elle n’entre pas dans la zone libre. Le gouvernement de Vichy conserve un territoire, une petite armée, la flotte de Toulon et la fiction d’une souveraineté française. Cette fiction devient immédiatement un enjeu politique majeur.
 

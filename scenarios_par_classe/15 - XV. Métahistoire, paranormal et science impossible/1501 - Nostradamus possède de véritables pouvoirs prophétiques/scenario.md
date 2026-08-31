@@ -1,327 +1,620 @@
-# Nostradamus — La monarchie des échéances
-
-## Principe de divergence
-
-Les pouvoirs de Nostradamus sont réels.
-
-Michel de Nostredame ne possède cependant ni une vision continue de l’avenir, ni une connaissance parfaite des événements à venir. Il reçoit des fragments : des images, des noms, des lieux, des dates parfois, mais rarement leur contexte complet. Certaines visions correspondent à un avenir très probable ; d’autres montrent plusieurs futurs incompatibles.
-
-Le phénomène obéit à trois règles.
-
-1. **Plus un événement dépend d’un petit nombre de décisions, plus il est visible.**  
-   Nostradamus peut prévoir assez précisément un assassinat, un duel, une trahison ou la mort d’un prince.
-
-2. **Plus un événement dépend de mouvements collectifs, plus la vision devient confuse.**  
-   Les guerres civiles, les épidémies, les révolutions et les paniques populaires apparaissent comme des ensembles d’images contradictoires.
-
-3. **Une prophétie clairement révélée modifie l’avenir qu’elle décrit.**  
-   Une vision peut être empêchée dans ses détails tout en se réalisant sous une autre forme. Certains événements ne sont pas des points fixes, mais des attracteurs historiques : on peut les retarder ou en changer les acteurs sans supprimer les causes qui les rendent probables.
-
-Les quatrains ne sont donc pas obscurs par goût du mystère. Ils constituent une méthode de confinement. Nostradamus écrit de manière ambiguë parce qu’une prophétie trop claire peut provoquer exactement la catastrophe qu’elle devait éviter.
-
----
-
-## Le premier succès incontestable
-
-En 1559, Nostradamus avertit Catherine de Médicis que le roi Henri II mourra pendant une fête donnée pour célébrer deux mariages et une paix. Un éclat de lance traversera son œil au cours d’un tournoi.
-
-Catherine prend l’avertissement au sérieux. Elle tente d’interdire les joutes. Henri II refuse de se laisser gouverner par les superstitions de son épouse, mais accepte quelques précautions : lances contrôlées, armures renforcées, participants soigneusement sélectionnés.
-
-Le tournoi a lieu.
-
-Henri II survit.
-
-Quelques jours plus tard, un serviteur découvre qu’une des lances destinées au roi avait été fragilisée. L’arme qui devait le tuer existait réellement.
-
-À partir de ce moment, Nostradamus cesse d’être un astrologue célèbre. Il devient une ressource stratégique de la monarchie française.
-
----
-
-## Henri II survit
-
-La survie du roi constitue la première grande divergence.
-
-François II ne monte pas sur le trône en 1559. Les Guise ne s’emparent pas aussi rapidement du gouvernement. Marie Stuart demeure reine d’Écosse et épouse de l’héritier français, mais elle ne devient pas reine de France. Catherine de Médicis conserve une forte influence sans exercer immédiatement la régence.
-
-Henri II est profondément transformé par sa survie. Il est désormais convaincu que le destin peut être modifié par la volonté royale. Il devient plus prudent dans sa vie personnelle, mais aussi plus autoritaire dans sa politique. Dieu lui a accordé un sursis ; il estime devoir utiliser ce temps pour renforcer l’État.
-
-Nostradamus lui présente deux grands futurs possibles.
-
-Dans le premier, la répression du protestantisme provoque plusieurs décennies de massacres, l’assassinat de princes, le siège de Paris et l’extinction de la dynastie des Valois.
-
-Dans le second, une tolérance limitée préserve la dynastie, mais affaiblit l’autorité religieuse du roi et ouvre le royaume aux influences étrangères.
-
-Henri II cherche une troisième voie : **la centralisation armée**.
-
-Le protestantisme reste officiellement interdit, mais le roi retire aux autorités locales le droit d’organiser leur propre répression. Les parlements provinciaux, les confréries catholiques et les milices urbaines ne peuvent plus poursuivre librement les hérétiques. Toute affaire religieuse importante relève désormais d’une juridiction royale.
-
-L’État interdit une pratique tout en interdisant aux particuliers de persécuter ceux qui la pratiquent.
-
-Ce compromis n’apaise pas la France. Il déplace le conflit. La question religieuse devient aussi une lutte contre la centralisation monarchique.
-
----
-
-## La Chambre des Échéances
-
-Catherine de Médicis comprend que les visions de Nostradamus ne doivent pas être utilisées comme de simples oracles. Elle organise autour de lui une institution secrète : **la Chambre des Échéances**.
-
-La Chambre ne se contente pas de recueillir les prophéties. Elle les confronte aux informations disponibles :
-
-- correspondances diplomatiques ;
-- rapports d’espions ;
-- mouvements des armées ;
-- récoltes et prix des grains ;
-- naissances et décès dans les grandes familles ;
-- rumeurs religieuses ;
-- cartes des routes, des villes et des forteresses ;
-- état des finances royales ;
-- archives judiciaires ;
-- signes d’épidémie ou d’agitation populaire.
-
-Une vision comme « le lion venu du couchant tombera devant la cité blanche » est inutile isolément. Elle devient exploitable si un prince porte un lion sur ses armes, si une forteresse est surnommée la Blanche et si des agents espagnols préparent une campagne dans la région.
-
-La Chambre invente progressivement une forme primitive de prospective d’État. Elle développe, avec plusieurs siècles d’avance :
-
-- l’archivage centralisé ;
-- les statistiques administratives ;
-- la cartographie politique ;
-- l’analyse de scénarios ;
-- la planification préventive ;
-- l’évaluation des risques ;
-- la contre-information ;
-- la surveillance des réseaux d’influence.
-
-Nostradamus ne prédit pas seul l’avenir. Ses visions deviennent le centre d’un appareil bureaucratique capable de produire plusieurs futurs plausibles et de recommander au roi les moyens de les empêcher.
-
-La France se dote ainsi du premier service de renseignement prospectif d’Europe.
-
----
-
-## Le Conseil du futur
-
-La monarchie ne crée pas immédiatement une police arrêtant les sujets pour des crimes qu’ils n’ont pas encore commis. Elle développe quelque chose de plus subtil : un **Conseil du futur**.
-
-À la cour, chaque faction tente d’utiliser les visions à son avantage.
-
-Les Guise affirment qu’un quatrain annonce la trahison des huguenots. Les Montmorency soutiennent qu’il désigne au contraire une guerre civile provoquée par les Guise. Les princes protestants prétendent qu’une vision annonce la chute de la tyrannie catholique. Les légistes du roi y voient la justification d’un renforcement de l’autorité centrale.
-
-Catherine conserve les textes originaux et distribue à chacun des versions incomplètes.
-
-Elle découvre rapidement que la croyance dans la prophétie est presque aussi utile que la prophétie elle-même. Il suffit parfois qu’elle dise à un prince :
-
-> Nostradamus a vu ce que vous ferez.
-
-Elle ne précise rien.
-
-Le prince modifie son comportement, cherche à savoir ce que la reine sait, contacte ses complices ou tente de fuir. La prophétie devient une technique d’interrogatoire et de contre-espionnage.
-
-Dans cette monarchie, on n’arrête pas nécessairement un homme pour son crime futur. On le marie, on l’exile, on le discrédite, on saisit ses terres ou on le fait disparaître parce qu’un quatrain ambigu lui ressemble trop.
-
-Le royaume glisse vers une justice préventive sans jamais la reconnaître officiellement.
-
----
-
-## La crise théologique
-
-L’existence d’une véritable prescience provoque une crise religieuse majeure.
-
-Si Nostradamus voit réellement l’avenir, cet avenir est-il déjà décidé par Dieu ? Un homme demeure-t-il libre si son crime peut être prédit ? Peut-on punir quelqu’un pour un acte qu’il commettra sûrement ? Empêcher une prophétie revient-il à contredire la volonté divine ou à l’accomplir ?
-
-La Sorbonne se divise.
-
-Certains théologiens affirment que Nostradamus ne voit pas l’avenir, mais seulement les conséquences probables des causes déjà présentes. Sa connaissance ne supprime donc pas le libre arbitre.
-
-D’autres estiment que ses visions prouvent la prédestination. Les décisions humaines ne seraient que les moyens par lesquels s’accomplit un plan divin déjà connu.
-
-Les plus hostiles soupçonnent une origine démoniaque. Selon eux, Dieu peut révéler l’avenir aux prophètes, mais un médecin laïc, astrologue et proche de la cour ne peut être qu’un instrument du Diable.
-
-Rome ouvre une enquête. Le pape souhaite entendre Nostradamus. Catherine refuse de le livrer.
-
-Le conflit devient politique : reconnaître la prophétie renforcerait le prestige de la France, mais donnerait aussi à l’Église le droit d’en contrôler l’usage.
-
----
-
-## Le prophète prisonnier
-
-Toutes les puissances européennes cherchent bientôt à obtenir Nostradamus.
-
-Philippe II d’Espagne lui propose une fortune. Le pape veut l’examiner. Les agents anglais souhaitent connaître la mort d’Élisabeth. Les princes protestants veulent savoir si leur cause triomphera. Les Ottomans s’intéressent aux visions concernant Rome et Constantinople.
-
-Officiellement, Nostradamus demeure médecin et conseiller du roi.
-
-En réalité, il vit dans une résidence fortifiée. Des gardes le protègent, mais l’empêchent aussi de partir. Son courrier est contrôlé. Ses visiteurs sont enregistrés. Ses manuscrits sont copiés avant toute publication.
-
-Il comprend qu’il a donné à la monarchie une arme dont elle ne peut plus se passer.
-
-Les *Centuries* deviennent alors une archive clandestine. Nostradamus y mêle :
-
-- des visions authentiques ;
-- des prophéties volontairement incomplètes ;
-- des avertissements destinés aux générations futures ;
-- de fausses prédictions conçues pour tromper les puissances étrangères ;
-- des textes codés dénonçant l’usage politique de ses pouvoirs.
-
-Personne, pas même la Chambre des Échéances, ne sait distinguer avec certitude les prophéties vraies des intoxications.
-
----
-
-## La guerre froide ésotérique
-
-À partir des années 1560, les cours européennes tentent de reproduire l’avantage français.
-
-L’Espagne finance des astrologues, des mystiques, des cabalistes et des visionnaires. L’Angleterre encourage les recherches de John Dee sur les anges, les nombres et les correspondances secrètes. Rome crée des commissions pour distinguer la prophétie divine de la sorcellerie. Les princes allemands recrutent des alchimistes. Les Ottomans interrogent leurs propres traditions eschatologiques.
-
-La plupart de ces individus sont des imposteurs.
-
-Mais puisque Nostradamus possède réellement un pouvoir, personne ne peut être certain qu’un autre voyant n’existe pas.
-
-L’Europe entre dans une guerre froide ésotérique.
-
-Les ambassades échangent des horoscopes codés. Des agents fabriquent de fausses prophéties pour provoquer une panique financière, une révolte urbaine ou une crise dynastique. Des armées changent de route pour éviter une bataille annoncée et tombent dans l’embuscade créée par cette décision. Des villes ferment leurs portes parce qu’un almanach prédit la peste. Des princes se débarrassent de leurs héritiers après avoir lu une prédiction falsifiée.
-
-La prophétie devient une arme psychologique, diplomatique et militaire.
-
----
-
-## Le paradoxe de la Saint-Barthélemy
-
-Nostradamus voit très tôt une nuit de massacres à Paris. Il distingue des cloches, des croix blanches, des maisons marquées, des corps jetés dans la Seine et un jeune roi regardant la ville depuis une fenêtre.
-
-Catherine de Médicis prend toutes les mesures possibles pour empêcher cette catastrophe.
-
-Les grands chefs protestants sont éloignés de Paris. Les mariages dynastiques sont réorganisés. Les milices urbaines sont désarmées. Les prédicateurs les plus violents sont arrêtés. Les rassemblements religieux sont surveillés. Les princes sont dispersés entre plusieurs résidences.
-
-La Saint-Barthélemy n’a pas lieu en août 1572.
-
-Mais les précautions de la cour produisent d’autres effets. Les catholiques radicaux sont convaincus que le roi protège les hérétiques. Les Guise se présentent comme les défenseurs de la vraie foi. Les Parisiens supportent de moins en moins la surveillance royale. Les protestants croient qu’ils sont enfermés dans un piège plus vaste.
-
-En 1576, une tentative d’arrestation préventive déclenche une insurrection. Les cloches sonnent. Les quartiers se barricadent. Des croix blanches apparaissent sur les vêtements. Les agents du roi, les protestants et les catholiques modérés sont massacrés.
-
-La catastrophe prédite a été empêchée dans ses détails, mais accomplie dans sa logique.
-
-La Saint-Barthélemy de cette histoire n’est pas un massacre organisé par la cour contre les huguenots. C’est une révolte parisienne contre une monarchie accusée de gouverner par les prophéties, les arrestations préventives et la peur.
-
-Nostradamus comprend alors que certaines visions représentent moins des événements précis que des attracteurs historiques. On peut déplacer la date, changer les victimes et modifier le déclencheur sans supprimer les tensions qui rendent la catastrophe probable.
-
----
-
-## La mort qui n’a pas lieu
-
-Nostradamus annonce sa propre mort en 1566.
-
-Catherine de Médicis refuse de perdre un homme aussi précieux. Elle mobilise les meilleurs médecins du royaume, contrôle son régime, surveille ses crises et lui impose un repos permanent.
-
-Nostradamus survit.
-
-C’est peut-être la pire décision prise par la monarchie.
-
-Jusqu’alors, toutes ses visions reposaient sur des futurs dans lesquels il mourait en 1566. En survivant, il entre dans une branche de l’histoire qu’il n’avait jamais observée.
-
-L’avenir devient silencieux.
-
-Ses pouvoirs ne disparaissent pas complètement, mais se dérèglent. Il ne voit plus les événements proches avec la même précision. À leur place surgissent des fragments lointains et incompréhensibles :
-
-- une tour de fer dominant Paris ;
-- des hommes marchant sur la Lune ;
-- une ville détruite par un soleil artificiel ;
-- des foules écoutant la voix de dirigeants absents ;
-- un aigle traversant l’océan ;
-- des machines portant des croix noires envahissant la France ;
-- une flamme atomique dans le désert algérien ;
-- un monde relié par des fils invisibles où chacun peut lire les paroles de tous.
-
-La Chambre tente d’interpréter ces images avec les catégories du XVIe siècle.
-
-La tour de fer devient une arme de siège. Les avions sont pris pour des dragons mécaniques. Les chars sont décrits comme des forteresses roulantes. L’explosion nucléaire est interprétée comme une manifestation de la colère divine. Le réseau informatique devient une forme de télépathie démoniaque.
-
-La monarchie commence à préparer la France à des dangers qui n’existeront pas avant plusieurs siècles.
-
----
-
-## La monarchie prophétique
-
-À long terme, la France devient une **monarchie prophétique**.
-
-Le roi ne règne plus seulement par droit divin. Il règne parce qu’il prétend connaître les conséquences des décisions politiques. Toute opposition peut être accusée de conduire le royaume vers l’un des futurs catastrophiques consignés par Nostradamus.
-
-La formule du pouvoir n’est plus :
-
-> Le roi le veut.
-
-Elle devient :
-
-> Nous savons ce qui arrivera si le roi n’est pas obéi.
-
-La monarchie évite certaines guerres, certains assassinats et certaines famines. Elle investit plus tôt dans les routes, les arsenaux, les ports, les archives, les hôpitaux et l’instruction. Elle acquiert une capacité administrative supérieure à celle de ses rivales.
-
-Mais elle étouffe aussi les innovations jugées dangereuses. Une invention associée à une révolution future peut être interdite. Une famille liée à une catastrophe peut être surveillée pendant plusieurs générations. Une ville apparaissant trop souvent dans les visions peut être placée sous administration militaire.
-
-Le royaume devient plus stable, plus rationnel et plus oppressif.
-
----
-
-## La Révolution annoncée
-
-Parmi les visions tardives de Nostradamus apparaît une série d’images obsédantes :
-
-- une forteresse parisienne envahie par la foule ;
-- un roi sans tête ;
-- une place couverte de sang ;
-- une femme étrangère conduite à l’échafaud ;
-- des armées populaires traversant l’Europe ;
-- un général couronné empereur ;
-- un aigle abattu dans la neige.
-
-Les rois de France passent deux siècles à tenter d’empêcher cette séquence.
-
-Ils réforment certaines institutions, suppriment des symboles, déplacent des prisons, modifient les règles de succession, surveillent Paris et interdisent des mots. La Bastille peut être détruite préventivement. Les États généraux peuvent être remplacés par une assemblée strictement contrôlée. Les futurs Bonaparte peuvent être empêchés d’entrer dans l’armée.
-
-La Révolution française telle que nous la connaissons n’a peut-être jamais lieu.
-
-Mais l’appareil construit pour l’empêcher produit sa propre opposition. Les adversaires du régime ne réclament plus seulement une constitution ou la fin des privilèges. Ils veulent détruire l’idée même d’un État gouverné par l’avenir.
-
-Ils considèrent que la liberté humaine exige le droit à l’imprévisible.
-
-Le mot d’ordre révolutionnaire n’est plus seulement :
-
-> Ni Dieu ni maître.
-
-Il devient :
-
-> Nul ne possède demain.
-
----
-
-## Le conflit central
-
-Le grand conflit de cette uchronie n’oppose pas seulement catholiques et protestants, monarchie et république ou France et puissances étrangères.
-
-Il oppose deux conceptions de l’humanité.
-
-La première estime que connaître l’avenir impose le devoir de prévenir les catastrophes. Ne pas agir alors que l’on sait serait criminel. La prophétie justifie donc la surveillance, la planification et l’intervention préventive.
-
-La seconde considère qu’un avenir administré détruit toute liberté. Un individu traité comme le futur coupable d’un crime finit par ne plus être jugé pour ce qu’il a fait, mais pour ce que le pouvoir prétend qu’il fera. Une société qui cherche à abolir le risque abolit aussi le choix.
-
-La question fondamentale devient alors :
-
-**L’humanité peut-elle rester libre si son avenir est connu ?**
-
----
-
-## Ton et thèmes
-
-Cette uchronie peut être traitée comme :
-
-- un thriller politique à la cour des Valois ;
-- une histoire d’espionnage ésotérique ;
-- une réflexion sur la prédestination ;
-- une naissance anticipée de l’État administratif ;
-- une critique du gouvernement par les experts et les modèles ;
-- une tragédie sur les prophéties autoréalisatrices ;
-- un « Minority Report » à l’époque des Médicis.
-
-Le pouvoir de Nostradamus n’abolit pas l’incertitude. Il la transforme en instrument de pouvoir.
-
-La monarchie ne devient pas omnisciente. Elle devient convaincue qu’elle doit agir avant que les événements n’existent.
-
-Et plus elle cherche à empêcher l’avenir, plus elle fabrique un monde qui lui ressemble.
+# Nostradamus possède de véritables pouvoirs prophétiques
+
+## Préambule — Un avenir conditionnel
+
+Dans cette branche,
+Nostradame ne connaît pas le
+futur : il reçoit des scènes
+possibles quand une décision
+humaine a déjà réduit les
+issues. Une vision spontanée
+peut annoncer un nœud à
+plusieurs années, sans date
+ni explication ; une
+consultation écrite ne
+montre que deux ou trois
+suites probables dans les
+semaines à venir.
+
+La question doit être
+concrète, datée et porter
+sur des personnes, des
+moyens et un choix
+existants. Le voyant peut
+éclairer un convoi, une
+réunion ou une fête préparée
+; il ne peut pas lire les
+consciences, prédire une
+famine entière ni chercher
+le coupable d’un crime qui
+n’a ni plan ni auteur.
+
+Toute révélation transforme
+la scène vue. Celui qui
+reçoit l’alerte agit, ses
+adversaires s’adaptent, et
+le danger se déplace ; les
+guerres civiles et les
+paniques, faites de milliers
+de choix, restent donc
+presque illisibles.
+
+Après chaque interrogation,
+Nostradame est épuisé
+plusieurs jours. Sa rareté
+oblige la cour à choisir ses
+questions, à noter les
+réponses avant le fait, puis
+à enregistrer les coûts, les
+vérifications et les erreurs
+; la France invente ainsi
+une discipline de
+l’avertissement, non une
+science de l’avenir.
+
+## Repères historiques
+
+En 1547, Henri II succède à
+François Ier et la Chambre
+ardente du Parlement de
+Paris renforce la répression
+de l’hérésie. Catherine est
+reine, encore concurrencée
+par Diane de Poitiers, les
+grands et le Parlement ;
+Nostredame, lui, vient de
+s’établir à
+Salon-de-Provence.
+
+# I. Le point de divergence — 1547, une lettre à Paris
+
+Nostredame voit une salle de
+justice, un greffier
+déchirant un papier et un
+prisonnier attendu près
+d’une porte mal gardée. Il
+l’écrit à un correspondant
+parisien ; dans la branche,
+celui-ci montre la lettre à
+un secrétaire de Catherine,
+qui décide de vérifier sans
+la présenter comme une
+preuve.
+
+Un garde est déplacé et une
+évasion échoue. La feuille
+déchirée est bien réelle,
+mais ce n’est qu’une liste
+de témoins achetés ;
+Catherine comprend que
+l’image a été utile parce
+qu’elle a fait surveiller
+des préparatifs présents, et
+que l’action a déformé le
+futur aperçu.
+
+Elle forme le cabinet des
+avis avec deux clercs, un
+receveur et un messager. La
+règle inscrite dans leur
+registre est simple : dater
+l’avis, dater l’action, en
+inscrire le coût et l’issue,
+y compris quand l’alerte ne
+donne rien.
+
+# II. 1548-1551 — Apprendre à se tromper
+
+Catherine refuse « Qui
+trahit le roi ? » et n’admet
+que des questions sur des
+faits vérifiables. Une
+caisse est immobilisée après
+une vision de liquide vert
+et de chiffres effacés ; il
+ne s’agit pas d’un poison,
+mais d’encre sur un compte
+et d’un déficit qui retarde
+la solde d’une compagnie.
+
+Cette erreur fonde une
+seconde règle : une vision
+n’autorise jamais une mesure
+irréversible lorsqu’une
+inspection, un témoin ou le
+suivi d’un courrier peut
+répondre. Henri préfère
+cependant l’effet de peur du
+secret ; il suggère qu’un
+rival est observé, et le
+simple soupçon lui arrache
+un retrait ou un aveu.
+
+Une vision permet de
+déplacer le transfert d’un
+condamné et d’éviter une
+rixe, mais les voisins du
+prisonnier sont suivis sans
+accusation. La Chambre
+ardente reste une justice de
+répression ; le cabinet,
+hors de l’audience, devient
+l’endroit où le risque
+suffit à transformer la vie
+ordinaire.
+
+# III. 1552-1555 — La guerre comme problème de délai
+
+La guerre contre les
+Habsbourg révèle
+l’impuissance du don face à
+un champ de bataille. Les
+questions générales ne
+donnent que pluie, fumée et
+lettres trop tardives ;
+Catherine impose des
+questions limitées aux
+routes, aux ponts, aux
+vivres et aux délais.
+
+À Metz, une vision de
+charrettes retournées fait
+diviser une livraison de
+farine : une part est
+perdue, l’autre arrive. Les
+commis ne prétendent pas
+avoir gagné une guerre ; ils
+apprennent à conserver
+reçus, horaires et cartes
+pour comparer les routes
+qu’ils n’ont pas prises.
+
+En 1555, les Prophéties
+paraissent. Catherine fait
+venir Nostradame, qui exige
+qu’aucun avis ne devienne un
+arrêt ; Henri accepte
+seulement que les juges n’en
+reçoivent pas sans élément
+présent, tandis que le
+courrier du médecin est
+copié et ses visiteurs
+surveillés.
+
+# IV. 1555-1558 — Le secret devient une arme
+
+Guise, Montmorency,
+créatures de Diane et
+princes du sang veulent
+connaître les papiers de
+Catherine. Elle sépare
+question, copie et ordre
+entre plusieurs commis ; les
+fuites diminuent, mais les
+responsabilités se perdent
+et l’erreur peut être
+attribuée à n’importe quel
+maillon.
+
+Une image d’enfant près d’un
+bassin est lue comme
+l’annonce d’un meurtre : un
+cousin arme ses gens,
+l’héritière fuit, et la
+violence naît de la
+précaution. Le registre
+porte alors : « Avis
+communiqué hors de sa
+question, dommage accru. »
+
+L’Espagne achète des
+almanachs, l’Angleterre
+interroge les libraires et
+Rome hésite entre prodige et
+scandale. Les faux présages
+deviennent une arme bon
+marché : ils déplacent un
+paiement ou une troupe, puis
+font passer le trouble créé
+pour la preuve d’une
+prophétie.
+
+# V. 1559 — La lance et la paix
+
+Une vision passive de 1555
+montre rues décorées,
+mariages, lance brisée et
+roi porté vivant. Lorsque la
+paix du Cateau-Cambrésis
+prépare les fêtes de 1559,
+Catherine peut enfin la
+rapprocher d’un événement
+réel ; Henri refuse
+néanmoins d’annuler le
+tournoi, car il ne sera pas
+publiquement le prisonnier
+d’un astrologue.
+
+Le cabinet ne demande pas si
+le roi mourra, mais quels
+gestes rendent la blessure
+probable. Il ne voit ni
+complot ni assassin,
+seulement une visière qui
+bouge, une lance qui éclate
+mal et l’obstination d’Henri
+à courir encore.
+
+Le 30 juin, rue
+Saint-Antoine, l’officier
+autorisé par avance à
+interrompre une course fait
+avancer les gardes lorsque
+le choc avec Montgomery
+désaxe le casque du roi.
+Henri est blessé mais non
+transpercé ; la vision se
+réalise par la lance brisée
+et le roi porté hors de la
+lice, sans sa mort.
+
+Montgomery est écarté puis
+relâché faute d’accusation.
+Henri croit que la couronne
+administre le destin ;
+Catherine croit qu’une règle
+décidée avant le danger a
+sauvé le roi. François II ne
+succède pas à seize ans,
+mais ni les factions ni la
+fracture religieuse ne
+disparaissent.
+
+# VI. 1560-1562 — Empêcher sans juger
+
+Un projet de coup de main
+contre le dauphin est deviné
+par une scène de chevaux, de
+lettre brûlée et de
+serviteur tué. Catherine ne
+fait pas arrêter les nobles
+: elle contrôle les relais,
+convoque les principaux
+intéressés pour leurs
+pensions et détourne le
+courrier qu’ils espéraient
+saisir.
+
+Un homme est pris avec armes
+et lettres présentes ; les
+autres n’ont que le grief
+d’avoir été surveillés avant
+la preuve. Le tribunal juge
+ce qui est fait, tandis que
+le cabinet invite, éloigne,
+retient un cheval ou place
+un valet dans une maison
+parce qu’un acte paraît
+probable.
+
+Henri conserve le
+catholicisme d’État mais
+interdit que les milices de
+quartier punissent seules
+une assemblée. Les
+protestants gagnent parfois
+du temps pour fuir, les
+catholiques accusent Paris
+de cacher l’hérésie, et une
+vision trop vague d’émeute
+conduit plusieurs
+gouverneurs à désarmer des
+villes dont l’une se soulève
+précisément à cause de la
+mesure.
+
+# VII. 1563-1565 — La Chambre des Issues
+
+Le cabinet devient la
+Chambre des Issues : un
+secrétaire, un homme des
+finances, un officier de
+justice et des lecteurs de
+dépêches. Ses avis sont
+classés en vigilance,
+empêchement et contrainte ;
+le dernier exige
+officiellement une preuve
+présente, mais les
+gouverneurs savent convertir
+une vérification en coup de
+force.
+
+Une vision de grenier forcé
+conduit à recommander un
+achat de grain. Le receveur
+attend les fonds, le prix
+monte, la foule force une
+porte et deux morts font de
+la prévision un grief contre
+les écritures de Paris : le
+don n’a pas fourni l’argent,
+les chariots ou la
+confiance.
+
+Catherine garde les
+originaux dans un coffre.
+Nostredame demande qu’un
+avis ayant produit une
+contrainte soit publié après
+deux ans ; Henri refuse pour
+protéger les informateurs,
+et les agents prennent
+l’habitude de citer des «
+causes suffisantes » plutôt
+que le voyant.
+
+# VIII. 1566 — La mort du voyant
+
+Épuisé, Nostredame refuse
+presque toutes les questions
+de la Chambre et rappelle à
+Catherine qu’un conseiller
+doit laisser une place à ce
+qu’il ignore. Il meurt à
+Salon en 1566, comme dans
+l’histoire réelle ; ses
+brouillons n’offrent pas un
+catalogue du futur, mais des
+images indissociables des
+questions qui les avaient
+provoquées.
+
+Sa veuve et la couronne se
+disputent les papiers. Henri
+interdit d’annoncer que le
+cabinet est désormais
+aveugle ; des réponses sont
+bientôt rédigées à Paris à
+partir de dépêches
+ordinaires, puis présentées
+dans le langage vague d’un
+avenir aperçu.
+
+Après Nostradame, le futur
+parle au nom d’une
+administration. Les faux
+prophètes prospèrent et le
+roi ne peut tous les punir,
+car son propre gouvernement
+dépend de la croyance qu’ils
+exploitent.
+
+# IX. 1567-1569 — La guerre des registres
+
+Une copie de registre révèle
+des surveillances et des
+exclusions décidées avant
+toute preuve. Catherine veut
+acheter les exemplaires ;
+Henri ordonne des
+perquisitions, donnant au
+texte une valeur nouvelle et
+unissant protestants
+menacés, catholiques modérés
+et nobles soucieux de
+préserver leur rôle.
+
+La Chambre, privée de vision
+réelle, lit ses rapports
+comme si elle en avait
+encore. Elle déplace des
+compagnies au mauvais moment
+; la violence vise routes,
+prisons, péages et
+registres, tandis que les
+insurgés brûlent les cahiers
+qui portent des noms.
+
+L’armée rétablit des
+communications grâce aux
+listes de relais et de
+stocks, mais ces listes
+désignent aussi des villes
+suspectes. Henri refuse le
+massacre général, autorise
+retenues et saisies sans
+procès ; la guerre se calme
+faute d’argent et d’alliés
+autant que par
+l’administration.
+
+# X. 1570-1572 — La nuit déplacée
+
+Un ancien feuillet montre
+cloches, signes de
+reconnaissance et corps dans
+un cours d’eau. Catherine
+redoute moins une prophétie
+qu’une concentration de
+chefs armés dans Paris ;
+lors des négociations
+matrimoniales, elle limite
+les délégations, disperse
+les hébergements et refuse
+une grande assemblée
+protestante au cœur de la
+capitale.
+
+Il n’y a donc pas, le 24
+août 1572, les conditions
+précises de la
+Saint-Barthélemy réelle.
+Cette absence n’est pas une
+réconciliation : les
+protestants voient une paix
+inégale, les catholiques une
+protection accordée à
+l’hérésie et les princes une
+humiliation.
+
+Catherine fait examiner une
+partie des registres par des
+magistrats extérieurs à la
+Chambre. Ils découvrent
+erreurs, jalousies et
+décisions prises faute de
+temps ; le prestige du
+prodige s’effrite, mais le
+roi conserve le droit de
+gouverner le risque qu’il
+prétend voir venir.
+
+# XI. 1573-1575 — Prévoir par ordre du roi
+
+Henri transforme le secret
+en procédure. Une mesure
+préventive doit nommer
+armes, courrier,
+rassemblement ou risque
+matériel ; un avis ne suffit
+pas devant un juge, mais
+peut encore justifier une
+surveillance brève, et
+l’officier qui prolonge une
+retenue doit signer.
+
+Les registres gardent
+question, renseignements,
+action, dépense et retour du
+terrain. Les convois et les
+prisons sont mieux suivis,
+mais copies, postes et
+garnisons pèsent sur les
+villes ; on ne peut prouver
+qu’un désastre évité a
+justifié un impôt.
+
+Les Pays-Bas en révolte
+rappellent que la France ne
+dirige pas l’Europe. Henri
+évite une campagne que ses
+villes pacifiées ne peuvent
+nourrir ; Espagne,
+Angleterre et princes
+allemands voient un royaume
+plus tatillon et plus
+secret, pas une puissance
+surnaturelle.
+
+# XII. 1576 — Le prix de l’avenir probable
+
+Henri II règne toujours,
+Catherine garde la mémoire
+des erreurs, et la Chambre
+des Issues fonctionne sans
+voyant. Ses partisans
+rappellent le tournoi, les
+convois et les prises
+d’armes déjouées ; ses
+adversaires rappellent les
+surveillances, les exils
+administratifs et la guerre
+née d’une fuite d’archives.
+
+La question n’est plus de
+savoir si Nostredame disait
+vrai. Les témoins des
+premiers avis savent qu’il
+disait parfois vrai ; la
+question est de savoir quel
+pouvoir naît lorsqu’un État
+se croit responsable des
+futurs plausibles de ses
+sujets.
+
+# État final — 1er janvier 1577
+
+Le royaume n’est ni une
+théocratie des prophètes ni
+un État de droit moderne.
+Henri gouverne, Catherine
+préside les dossiers
+sensibles, et la Chambre des
+Issues reçoit dépêches de
+gouverneurs, informations
+financières, passages de
+courriers, rapports de prix
+et renseignements
+d’officiers locaux.
+
+Une prophétie ne fonde
+officiellement ni
+condamnation ni exécution.
+Elle peut déclencher
+surveillance, escorte ou
+convocation discrète ; la
+contrainte existe donc avant
+la preuve et hors de
+l’audience, tandis que
+catholiques militants et
+protestants modérés se
+méfient d’un État qui classe
+les intentions.
+
+L’économie reste contrainte
+par les dettes, les
+privilèges et les récoltes.
+Routes, greniers et relais
+sont mieux documentés, mais
+courrier, garnison et copie
+coûtent aux villes ; l’armée
+concentre plus vite
+certaines compagnies, sans
+que des listes remplacent
+chevaux, poudre ou argent.
+
+La France demeure prise
+entre Espagne, Angleterre,
+princes allemands et
+soulèvement des Pays-Bas.
+Des feuillets dérobés
+semblent prouver des
+surveillances sans base
+actuelle ; Henri devra
+publier ses méthodes,
+écraser les diffuseurs ou
+accepter que le secret
+devienne une nouvelle
+révolte.
+
+# Conclusion — Ce que la France a gagné, perdu et déformé
+
+La France a gagné une
+discipline de
+l’avertissement, fondée sur
+des questions limitées, des
+registres et des
+infrastructures existantes.
+Elle a perdu la frontière
+nette entre prévenir un acte
+et punir une personne, car
+la sécurité royale fait
+peser le coût du possible
+sur des gens qui n’ont
+encore rien fait.
+
+Le droit divin n’est pas
+remplacé par une science
+parfaite, mais épaissi par
+une prétention nouvelle : le
+souverain prétend connaître
+les conséquences de la
+désobéissance. Minority
+Report à la cour des Médicis
+produit ainsi une
+bureaucratie de l’avenir
+probable, assez utile pour
+devenir indispensable, assez
+faillible pour rendre chaque
+précaution inquiétante.
