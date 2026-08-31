@@ -1,0 +1,398 @@
+schema_version: 2
+numero: '767'
+slug: operation-flin-flau
+titre: Opération Flin-Flau
+resume: >-
+  Au printemps 1944, les maquis du Limousin reçoivent assez tôt les moyens de
+  désorganiser méthodiquement la 2e SS-Panzer-Division Das Reich. La division
+  atteint la Normandie trop tard et trop dispersée pour peser sur la bataille.
+date_divergence: '1944-04'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Au printemps 1944, les services alliés identifient avec plus de précision qu’historiquement le rôle que pourrait jouer la 2e SS-Panzer-Division **Das Reich** en cas de débarquement en France. Cantonnée dans le Sud-Ouest pour se reconstituer après le front de l’Est, la division doit pouvoir remonter rapidement vers la zone d’invasion.
+
+  Dans le Limousin, Georges Guingouin reçoit donc quelques semaines plus tôt les armes, les explosifs, les moyens de transmission et les équipes de liaison qui permettront à ses maquis d’organiser non une insurrection générale, mais une vaste opération d’interdiction.
+
+  L’opération prend le nom de **Flin-Flau**, onomatopée limousine évoquant la gifle aller-retour.
+
+  Le principe est simple : ne jamais affronter la Das Reich en bataille rangée. Frapper la tête de ses colonnes, puis leur arrière. Détruire les camions, les citernes, les moyens de dépannage, les transmissions et les ponts. Faire disparaître les routes derrière elle. La forcer à disperser ses unités pour protéger les convois qui doivent précisément permettre à ces unités de se déplacer.
+
+  Après le débarquement du 6 juin, la Das Reich reçoit l’ordre de rejoindre la Normandie.
+
+  Elle entre dans le Limousin.
+
+  Elle n’en ressort jamais comme division opérationnelle.
+
+  Pendant près de deux semaines, les maquisards français désarticulent méthodiquement ses colonnes. Les SS remportent presque tous les affrontements dans lesquels ils réussissent à fixer leurs adversaires, mais perdent peu à peu leur mobilité, leur cohésion et leurs réserves. Les représailles allemandes ne font qu’aggraver le phénomène : chaque bataillon envoyé contre les maquis crée de nouveaux convois à protéger et ouvre de nouvelles routes à saboter.
+
+  Lorsque le haut commandement allemand renonce enfin à nettoyer la « Petite Russie » et exige le départ immédiat vers la Normandie, il est trop tard. La division possède encore des milliers d’hommes et une partie de ses blindés, mais elle n’existe plus comme instrument militaire cohérent.
+
+  La **Petite Russie limousine devient le cimetière de la Das Reich**.
+
+  Pour la seconde fois de son histoire, la division a été ratiboisée en Russie.
+
+  Seulement, cette fois, elle n’avait pas besoin d’aller jusqu’à Moscou.
+notes_conception: |-
+  ### 1. Le principe général : ne jamais transformer les maquisards en armée régulière
+
+  La crédibilité du scénario repose sur ce point.
+
+  Guingouin et ses hommes ne doivent pas vaincre une division blindée allemande en lui infligeant une bataille conventionnelle. Toute grande bataille frontale entre quelques milliers de résistants et la Das Reich tournerait vraisemblablement au massacre.
+
+  Flin-Flau doit fonctionner exactement à l’inverse.
+
+  Les maquisards refusent les objectifs territoriaux, les villes à « libérer » trop tôt et les positions à tenir. Ils ne cherchent même pas prioritairement à tuer des soldats allemands.
+
+  Ils détruisent ce qui permet à ces soldats de faire la guerre.
+
+  Un camion-citerne vaut davantage qu’une dizaine de fantassins.
+
+  Un véhicule de dépannage vaut davantage qu’un camion ordinaire.
+
+  Un officier transmissions ou un poste radio peuvent valoir davantage qu’un char.
+
+  Un pont détruit derrière une colonne est parfois plus utile qu’un pont détruit devant elle.
+
+  La Das Reich conserve donc longtemps une puissance tactique considérable tout en perdant progressivement sa capacité opérationnelle.
+
+  C’est précisément ce paradoxe qui doit donner sa personnalité au scénario.
+
+  ### 2. Le point de divergence doit rester modeste
+
+  Il n’est pas nécessaire de transformer le Limousin en arsenal britannique.
+
+  Il suffit que les Alliés comprennent quelques semaines plus tôt que les maquis de la région peuvent servir à empêcher les réserves allemandes du Sud-Ouest de rejoindre rapidement une éventuelle tête de pont.
+
+  Guingouin reçoit donc avant juin 1944 :
+
+  * davantage d’explosifs ;
+  * davantage d’armes automatiques ;
+  * quelques armes antichars légères ;
+  * davantage de postes radio ;
+  * plusieurs équipes de liaison ou de type Jedburgh ;
+  * surtout, suffisamment d’armes pour équiper des hommes déjà présents dans les maquis.
+
+  L’apport allié essentiel n’est cependant pas la puissance de feu.
+
+  C’est la **coordination**.
+
+  Les groupes locaux peuvent désormais être prévenus qu’une colonne passera à telle heure sur telle route et transmettre assez vite ce qu’ils observent.
+
+  ### 3. Guingouin doit rester Guingouin
+
+  La victoire ne doit pas être obtenue parce que Guingouin devient soudain un général de corps d’armée.
+
+  Elle vient au contraire de ses qualités de chef de guérilla :
+
+  * connaissance intime du terrain ;
+  * prudence ;
+  * refus des opérations spectaculaires inutiles ;
+  * capacité à disperser ses forces ;
+  * autonomie vis-à-vis des appareils politiques ;
+  * attention portée aux conséquences pour les populations locales.
+
+  Il doit notamment refuser les demandes de prise prématurée de Limoges ou d’autres grands centres.
+
+  Sa logique est simple :
+
+  **une ville libérée doit être défendue ; une route détruite ne demande qu’à être détruite de nouveau.**
+
+  ### 4. Flin-Flau comme méthode tactique
+
+  Le nom de l’opération devient celui de sa tactique fondamentale.
+
+  **Flin** : coup porté à l’avant de la colonne.
+
+  Mine, arbre abattu, véhicule détruit, coup antichar, tir bref.
+
+  **Flau** : presque simultanément, attaque de l’arrière.
+
+  Camion-citerne, véhicule de transmissions, dépannage, convoi logistique.
+
+  La colonne est immobilisée entre les deux.
+
+  Les maquisards ne restent pas pour profiter de leur succès. Ils décrochent immédiatement.
+
+  Lorsque les Allemands arrivent en force, il n’y a plus rien à combattre.
+
+  Le même procédé est recommencé dix kilomètres plus loin.
+
+  Au bout de quelques jours, « faire un flin-flau » entre dans le vocabulaire des maquisards.
+
+  ### 5. La destruction doit être progressive
+
+  Il faut éviter une journée miraculeuse durant laquelle la Das Reich perdrait la moitié de ses effectifs.
+
+  La division doit mourir lentement.
+
+  Premier jour : quelques heures perdues.
+
+  Deuxième jour : plusieurs camions.
+
+  Troisième jour : des unités qui arrivent en retard à leurs points de regroupement.
+
+  Quatrième jour : nécessité de renforcer les escortes.
+
+  Cinquième jour : premiers détachements envoyés à la recherche des maquis.
+
+  Sixième jour : les unités allemandes commencent à consommer leur carburant pour défendre les convois qui leur apportent du carburant.
+
+  À partir de là, le phénomène s’auto-entretient.
+
+  La division est progressivement réduite à une collection de Kampfgruppen locaux.
+
+  Sur les cartes allemandes, elle existe toujours.
+
+  Sur les routes, elle n’existe déjà plus.
+
+  ### 6. La capture de Kämpfe peut devenir l’accélérateur
+
+  La capture historique de Helmut Kämpfe constitue un excellent pivot.
+
+  Il ne faut pas nécessairement lui faire transporter le plan complet de la division : ce serait trop heureux.
+
+  Mais quelques documents de mouvement, ordres locaux, horaires de passage ou emplacements logistiques suffisent.
+
+  Pour une brève période, les résistants et les équipes alliées savent non seulement que la Das Reich se déplace, mais **où elle doit se trouver**.
+
+  Des embuscades préparées deviennent possibles.
+
+  Des objectifs peuvent éventuellement être communiqués à l’aviation alliée.
+
+  C’est le moment où les Allemands comprennent que le problème dépasse le sabotage opportuniste.
+
+  ### 7. Oradour-sur-Glane
+
+  Le scénario offre la possibilité de supprimer le massacre d’Oradour sans rendre les Waffen-SS moins criminels.
+
+  La compagnie destinée à mener l’opération de représailles est retardée, détournée ou prise dans une embuscade avant d’atteindre le village.
+
+  Oradour reste donc un village vivant.
+
+  Cela ne doit cependant pas produire une version « propre » de la campagne.
+
+  Les SS commettent des atrocités ailleurs.
+
+  Des fermes brûlent.
+
+  Des otages sont fusillés.
+
+  Des civils sont massacrés.
+
+  Simplement, la géographie mémorielle change.
+
+  Oradour peut devenir après-guerre le nom d’un combat ou rester une petite commune relativement inconnue, tandis qu’un autre village porte la mémoire des représailles allemandes.
+
+  ### 8. Ne pas exterminer physiquement toute la division
+
+  La formule « cimetière de la Das Reich » doit être comprise militairement, pas littéralement.
+
+  Un bilan plausible pourrait être de l’ordre de quelques milliers de morts, blessés, disparus et prisonniers, auquel s’ajoutent :
+
+  * des centaines de véhicules détruits ou abandonnés ;
+  * une logistique ruinée ;
+  * plusieurs unités dispersées ;
+  * des cadres particulièrement touchés ;
+  * des chars immobilisés faute de carburant, de pièces ou de dépannage ;
+  * un réseau de transmissions désorganisé ;
+  * des unités détournées vers des missions de sécurité.
+
+  La division peut être reconstruite.
+
+  Elle ne peut simplement plus intervenir à temps en Normandie.
+
+  Le mot important est donc :
+
+  **neutralisée**.
+
+  Pas nécessairement annihilée.
+
+  ### 9. Conséquences en Normandie
+
+  La disparition de la Das Reich ne doit pas changer radicalement le 6 juin.
+
+  Elle arrive historiquement trop tard pour influencer directement la réussite du débarquement initial.
+
+  L’effet commence réellement pendant la bataille d’usure de juin et surtout de juillet.
+
+  Les Allemands disposent d’une division blindée de moins pour renforcer le front américain autour de Saint-Lô.
+
+  Ils doivent donc choisir :
+
+  * laisser le secteur plus faible ;
+  * déplacer des unités depuis le front britannique ;
+  * ou prélever des Kampfgruppen sur plusieurs divisions.
+
+  Les trois solutions détériorent le dispositif allemand.
+
+  La conséquence raisonnable n’est pas « la Normandie tombe quinze jours plus tôt ».
+
+  Une avance de quelques jours dans la prise de Saint-Lô et le déclenchement ou l’exploitation de Cobra suffit.
+
+  Dans une campagne aussi instable, trois à sept jours peuvent ensuite produire des divergences beaucoup plus importantes.
+
+  ### 10. Cobra est le vrai multiplicateur
+
+  L’absence de la Das Reich devient particulièrement importante après la rupture du front.
+
+  Une division blindée est précisément l’outil dont un commandement a besoin pour colmater une percée.
+
+  Or la réserve n’existe plus.
+
+  Lorsque Panzer Lehr et les autres formations sont épuisées ou détruites par les bombardements et les combats, les Allemands disposent de moins de moyens pour former une nouvelle ligne.
+
+  Cobra peut donc commencer seulement quelques jours plus tôt mais produire une exploitation sensiblement plus rapide.
+
+  Avranches tombe éventuellement deux ou trois jours avant la date historique.
+
+  Et, dès ce moment, la divergence s’amplifie.
+
+  ### 11. Mortain
+
+  La contre-offensive de Mortain devient probablement beaucoup plus faible.
+
+  Dans l’histoire réelle, la Das Reich représente une part importante de la force engagée dans Lüttich.
+
+  Dans cette chronologie, la ligne correspondante dans l’ordre de bataille allemand porte simplement :
+
+  **2. SS-Panzer-Division Das Reich — nicht einsatzbereit.**
+
+  Hitler peut toujours ordonner l’offensive.
+
+  Il lui manque simplement une partie des divisions nécessaires pour l’exécuter.
+
+  Mortain peut ainsi devenir le premier moment où les états-majors alliés mesurent pleinement les conséquences de ce qui s’est passé dans le Limousin.
+
+  ### 12. La « seconde Russie »
+
+  Il faut exploiter sans modération raisonnable l’ironie du surnom allemand de la région.
+
+  La Das Reich a été saignée sur le front soviétique.
+
+  Elle est envoyée en France pour être reconstituée.
+
+  Elle est ensuite détruite comme formation opérationnelle dans une région appelée par les Allemands **Klein-Russland**, la Petite Russie.
+
+  Après-guerre, la plaisanterie devient inévitable :
+
+  **Deux Russies. Deux défaites.**
+
+  Dans le Limousin, les variantes populaires peuvent être plus brutales :
+
+  « Les Russes les avaient commencés, nous les avons finis. »
+
+  Ou :
+
+  « Ils avaient survécu à la Russie. Pas à la petite. »
+
+  Les historiens allemands passent ensuite des décennies à rappeler avec irritation que le surnom n’avait évidemment aucune valeur géographique ou militaire.
+
+  Personne dans le Limousin ne les écoute.
+
+  ### 13. Conséquences politiques françaises
+
+  Le principal bénéficiaire symbolique est Georges Guingouin.
+
+  Il devient le commandant de la plus spectaculaire victoire militaire obtenue par la Résistance intérieure contre une grande unité allemande.
+
+  Cela pose immédiatement un problème au Parti communiste français.
+
+  Guingouin est communiste, mais il est aussi trop autonome pour devenir commodément un héros d’appareil.
+
+  Sa légitimité vient du terrain, de ses hommes et d’une victoire impossible à réécrire.
+
+  Après-guerre, toute tentative de le marginaliser devient extrêmement dangereuse politiquement.
+
+  Le PCF se retrouve donc dans une situation paradoxale :
+
+  **sa plus grande victoire militaire est incarnée par un homme qu’il contrôle mal.**
+
+  De Gaulle, naturellement, exploite la contradiction.
+
+  Il nationalise symboliquement Flin-Flau en multipliant les décorations, cérémonies et commémorations autour de Guingouin et des maquis limousins.
+
+  La victoire communiste devient ainsi simultanément une victoire de la Résistance française tout entière.
+
+  ### 14. Mémoire nationale
+
+  La Petite Russie entre dans le vocabulaire historique français.
+
+  Pas nécessairement au niveau de Verdun, mais au niveau des grands noms de la Résistance et de la Libération.
+
+  « Flin-Flau » devient un nom immédiatement identifiable.
+
+  Les manuels scolaires racontent comment quelques milliers de résistants ont neutralisé une division SS sans jamais chercher à l’affronter comme une armée régulière.
+
+  Les écoles militaires étudient l’opération comme cas classique d’interdiction et de désorganisation logistique.
+
+  Le paradoxe devient le résumé habituel du combat :
+
+  **les Allemands gagnèrent presque toutes les batailles de Flin-Flau et perdirent Flin-Flau.**
+
+  ### 15. Ton du scénario
+
+  Il faut résister à la tentation d’en faire une épopée triomphale permanente.
+
+  Le scénario est plus fort s’il alterne :
+
+  * humour limousin ;
+  * bricolage ;
+  * petites victoires ;
+  * peur permanente ;
+  * représailles terribles ;
+  * absurdité logistique allemande ;
+  * gigantesque conséquence stratégique que presque personne sur place ne perçoit encore.
+
+  Les résistants ne savent pas qu’ils sont en train de modifier Cobra.
+
+  Ils savent qu’un camion allemand vient de brûler.
+
+  À Londres et à Alger, quelques officiers commencent à comprendre.
+
+  À Berlin, personne ne veut encore l’admettre.
+
+  ### 16. Image finale possible
+
+  Des années après la guerre, un ancien officier allié explique à Guingouin que l’absence de la Das Reich avait été suivie quotidiennement par les états-majors préparant les opérations en Normandie.
+
+  Guingouin paraît légèrement surpris.
+
+  Il répond simplement :
+
+  « Nous, on voulait surtout leur casser les camions. »
+
+  Et l’autre lui répond :
+
+  « C’est bien ce que vous avez fait. »
+lieux_divergence:
+  - nom: Limoges, France
+    latitude: 45.8336
+    longitude: 1.2611
+entites:
+  personnages:
+    - Georges Guingouin
+    - Helmut Kämpfe
+    - Charles de Gaulle
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - militaire
+    - politique
+  tonalites:
+    - ambigue
+    - tragique
+    - epique
+relations:
+  variantes: []
+  scenarios_apparentes: []

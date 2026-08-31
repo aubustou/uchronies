@@ -23,7 +23,8 @@ classement:
   periode: Entre-deux-guerres et Seconde Guerre mondiale
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - lhomme-de-moscou
 editorial:
   question_centrale: Une reconnaissance étrangère précoce renforce-t-elle une souveraineté combattante, ou la rend-elle dépendante de son premier protecteur ?
   singularite: Roosevelt reconnaît de Gaulle avant que la France libre ne soit devenue une évidence militaire, faisant de la légitimité diplomatique un moteur de guerre.
