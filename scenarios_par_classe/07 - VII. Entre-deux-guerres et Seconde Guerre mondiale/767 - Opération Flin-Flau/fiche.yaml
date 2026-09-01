@@ -3,38 +3,20 @@ numero: '767'
 slug: operation-flin-flau
 titre: Opération Flin-Flau
 resume: >-
-  Au printemps 1944, les maquis du Limousin reçoivent assez tôt les moyens de
-  désorganiser méthodiquement la 2e SS-Panzer-Division Das Reich. La division
-  atteint la Normandie trop tard et trop dispersée pour peser sur la bataille.
-date_divergence: '1944-04'
-precision_date: mois
+  Le 8 avril 1944, une synthèse alliée déclenche l’armement anticipé des maquis
+  limousins. En juin, l’opération Flin-Flau désarticule la Das Reich avant la
+  Normandie et avance de quelques jours la percée alliée.
+date_divergence: '1944-04-08'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  Au printemps 1944, les services alliés identifient avec plus de précision qu’historiquement le rôle que pourrait jouer la 2e SS-Panzer-Division **Das Reich** en cas de débarquement en France. Cantonnée dans le Sud-Ouest pour se reconstituer après le front de l’Est, la division doit pouvoir remonter rapidement vers la zone d’invasion.
+  Le 8 avril 1944, une synthèse alliée rapproche les photographies de la remise en état de la Das Reich, les interceptions concernant ses transports et les rapports sur l’emprise des maquis limousins. Londres et Alger autorisent alors des parachutages prioritaires, des radios et des équipes de liaison. Georges Guingouin transforme ces moyens en une doctrine d’interdiction : frapper l’avant et l’arrière des colonnes, viser citernes, dépanneuses, transmissions et ponts, puis disparaître sans tenir le terrain.
 
-  Dans le Limousin, Georges Guingouin reçoit donc quelques semaines plus tôt les armes, les explosifs, les moyens de transmission et les équipes de liaison qui permettront à ses maquis d’organiser non une insurrection générale, mais une vaste opération d’interdiction.
+  Après le débarquement, les maquis suivent et désarticulent la division durant sa traversée du Limousin. La capture de Helmut Kämpfe accélère l’exploitation de ses mouvements ; Oradour-sur-Glane échappe au massacre, mais les représailles frappent La Betoulle. La Das Reich conserve des hommes et des blindés, tout en perdant assez de mobilité, de logistique et de cohésion pour ne plus rejoindre la Normandie comme formation opérationnelle.
 
-  L’opération prend le nom de **Flin-Flau**, onomatopée limousine évoquant la gifle aller-retour.
-
-  Le principe est simple : ne jamais affronter la Das Reich en bataille rangée. Frapper la tête de ses colonnes, puis leur arrière. Détruire les camions, les citernes, les moyens de dépannage, les transmissions et les ponts. Faire disparaître les routes derrière elle. La forcer à disperser ses unités pour protéger les convois qui doivent précisément permettre à ces unités de se déplacer.
-
-  Après le débarquement du 6 juin, la Das Reich reçoit l’ordre de rejoindre la Normandie.
-
-  Elle entre dans le Limousin.
-
-  Elle n’en ressort jamais comme division opérationnelle.
-
-  Pendant près de deux semaines, les maquisards français désarticulent méthodiquement ses colonnes. Les SS remportent presque tous les affrontements dans lesquels ils réussissent à fixer leurs adversaires, mais perdent peu à peu leur mobilité, leur cohésion et leurs réserves. Les représailles allemandes ne font qu’aggraver le phénomène : chaque bataillon envoyé contre les maquis crée de nouveaux convois à protéger et ouvre de nouvelles routes à saboter.
-
-  Lorsque le haut commandement allemand renonce enfin à nettoyer la « Petite Russie » et exige le départ immédiat vers la Normandie, il est trop tard. La division possède encore des milliers d’hommes et une partie de ses blindés, mais elle n’existe plus comme instrument militaire cohérent.
-
-  La **Petite Russie limousine devient le cimetière de la Das Reich**.
-
-  Pour la seconde fois de son histoire, la division a été ratiboisée en Russie.
-
-  Seulement, cette fois, elle n’avait pas besoin d’aller jusqu’à Moscou.
+  Son absence avance légèrement Saint-Lô, Cobra et Avranches, affaiblit la contre-offensive de Mortain et raccourcit de quelques jours la campagne de France sans bouleverser l’issue de la guerre. Après 1945, Flin-Flau devient à la fois un cas d’école de guérilla logistique, une mémoire disputée des victimes et une source de prestige qui protège l’autonomie politique de Guingouin face au PCF, tandis que de Gaulle inscrit cette victoire locale et communiste dans le récit national.
 notes_conception: |-
   ### 1. Le principe général : ne jamais transformer les maquisards en armée régulière
 
@@ -369,6 +351,8 @@ notes_conception: |-
   « C’est bien ce que vous avez fait. »
 lieux_divergence:
   - nom: Limoges, France
+    commune: Limoges
+    pays: France
     latitude: 45.8336
     longitude: 1.2611
 entites:
@@ -377,8 +361,8 @@ entites:
     - Helmut Kämpfe
     - Charles de Gaulle
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -393,6 +377,20 @@ classement:
     - ambigue
     - tragique
     - epique
+editorial:
+  question_centrale: >-
+    Une guérilla peut-elle neutraliser une division blindée sans jamais chercher
+    à la vaincre en bataille rangée ?
+  singularite: >-
+    La victoire se mesure aux citernes, aux radios et aux dépanneuses détruites :
+    la Das Reich gagne ses combats locaux, mais cesse d’exister comme division.
+  conflit_structurant: >-
+    Guingouin doit convertir le renseignement allié et l’autonomie des maquis en
+    interdiction logistique, tout en refusant les batailles symboliques et en
+    limitant des représailles que chaque sabotage risque d’attiser.
+  motifs:
+    - empire-des-flux
+    - victoire-empoisonnee
 relations:
   variantes: []
   scenarios_apparentes: []

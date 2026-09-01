@@ -1,0 +1,6 @@
+- Fabrice Grenard, *Une légende du maquis. Georges Guingouin, du mythe à l’histoire*, Tallandier, 2020.
+- Georges Guingouin, *Quatre ans de lutte sur le sol limousin*, Hachette, 1974 ; réédition Lucien Souny, 2005.
+- Ordre de la Libération, « [Georges Guingouin](https://www.ordredelaliberation.fr/fr/compagnons/georges-guingouin) », notice biographique, consultée le 1er septembre 2026.
+- Ministère des Armées, Chemins de mémoire, « [Les crimes de guerre nazis en France](https://www.cheminsdememoire.gouv.fr/en/node/10863) », consulté le 1er septembre 2026.
+- Ministère des Armées, Chemins de mémoire, « [Centre de la mémoire d’Oradour](https://www.cheminsdememoire.gouv.fr/fr/centre-de-la-memoire-doradour) », consulté le 1er septembre 2026.
+- Musée de la Résistance de Limoges, « [Ressources](https://resistance.limoges.fr/ressources) », consulté le 1er septembre 2026.
