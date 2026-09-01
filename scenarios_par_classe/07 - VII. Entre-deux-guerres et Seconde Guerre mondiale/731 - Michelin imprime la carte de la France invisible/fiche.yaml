@@ -2,24 +2,57 @@ schema_version: 2
 numero: '731'
 slug: michelin-imprime-la-carte-de-la-france-invisible
 titre: Michelin imprime la carte de la France invisible
-resume: À Clermont-Ferrand, des cadres de Michelin utilisent les stocks de papier, les relevés routiers et le réseau commercial de l’entreprise pour fabriquer des cartes secrètes destinées aux aviateurs alliés, aux passeurs et aux maquis.
-date_divergence: '1942'
-precision_date: annee
+resume: En mai 1942, des employés de Michelin préservent des plaques et organisent un registre clandestin des routes, garages et passages. Après la Libération, cette carte de la France invisible fait entrer l’information locale dans l’aménagement du territoire, au risque d’accroître le pouvoir d’une entreprise sur les déplacements.
+date_divergence: '1942-05'
+precision_date: mois
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'À Clermont-Ferrand, des cadres de Michelin utilisent les stocks de papier, les relevés routiers et le réseau commercial de l’entreprise pour fabriquer des cartes secrètes destinées aux aviateurs alliés, aux passeurs et aux maquis.
+premisse_complete: >-
+  En mai 1942, à Clermont-Ferrand, des employés de Michelin détournent de la destruction quelques plaques de cartes et organisent un « registre des passages ». Ses feuillets, fondés sur les relevés routiers, les garages et le réseau commercial de l’entreprise, aident les passeurs, les réfractaires et les maquis sans jamais remplacer les renseignements alliés ou les savoirs locaux.
 
-
-  Peu à peu, l’entreprise connaît mieux les routes clandestines, les dépôts de carburant et les mouvements allemands que les états-majors alliés. Michelin devient une sorte de service géographique privé de la Résistance, puis revendique après la guerre un rôle officiel dans l’aménagement du territoire.'
+  Après la Libération, le registre nourrit une politique d’aménagement attentive aux routes secondaires et aux temps d’accès. Michelin acquiert ainsi une influence durable sur la géographie de la reconstruction, tandis que ses anciens membres imposent des règles de transparence pour empêcher que la carte née de la Résistance ne devienne un instrument de surveillance ou un monopole privé.
+lieux_divergence:
+- nom: Clermont-Ferrand, Puy-de-Dôme, France
+  commune: Clermont-Ferrand
+  pays: France
+  latitude: 45.7772
+  longitude: 3.087
+entites:
+  personnages:
+  - Robert Puiseux
+  - Marcel Michelin
+  - Georges Guingouin
+  - Jean Moulin
+  - Jean Monnet
+  - Charles de Gaulle
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - infrastructurelle
+  - institutionnelle
+  - sociale
+  - economique
+  tonalites:
+  - ambigue
+  - tragique
+editorial:
+  question_centrale: Comment un savoir de circulation né pour échapper à l’Occupation peut-il devenir un bien public sans livrer le territoire à la surveillance ou à l’intérêt d’une entreprise ?
+  singularite: Le scénario fait de la carte routière, du garage et de la correction locale les moteurs matériels de la Résistance, puis de la reconstruction française.
+  conflit_structurant: Le registre clandestin rend les passages plus sûrs, mais sa précision donne à Michelin et à l’État un pouvoir dangereux sur les mouvements qu’ils prétendent faciliter.
+  motifs:
+  - savoir-marginal
+  - empire-des-flux
+  - idee-devenue-institution
 relations:
   variantes: []
   scenarios_apparentes: []
+apport_original: L’uchronie prolonge les usages documentés des cartes et guides Michelin pendant la Libération pour interroger le passage, politiquement ambigu, d’un renseignement de survie à une planification territoriale fondée sur les données de mobilité.
