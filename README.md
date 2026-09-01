@@ -161,6 +161,49 @@ générés. Leur texte est défini dans `src/uchronies/site.py`
 (`prompt_scenario`, `prompt_fiche` et `prompt_revision`) : c'est la seule
 source de vérité.
 
+## Développer une prémisse automatiquement
+
+`uchronies-developper` tire une prémisse encore à développer, lui applique les
+deux premiers prompts avec un agent en ligne de commande, exécute les contrôles
+de la CI, puis commet, pousse la branche et ouvre la merge request GitLab.
+
+```powershell
+uchronies-developper --dry-run
+uchronies-developper
+```
+
+Le tirage écarte les fiches qui ne sont pas des points d'entrée : les scénarios
+déjà rédigés, les variantes, les composites de la classe XIV et les prémisses
+prises dans un cycle ou dans une composition en miroir.
+
+| Option | Effet |
+| --- | --- |
+| `--dry-run` | affiche la prémisse et la branche retenues sans rien modifier |
+| `--numero` | impose une fiche précise, par son numéro ou son slug éditorial |
+| `--depot` | traite un autre clone que celui du dossier courant |
+| `--agent` | agent à lancer ; `codex` par défaut, `claude` également reconnu |
+| `--modele` | modèle transmis à l'agent |
+| `--sandbox` | bac à sable de Codex ; `workspace-write` par défaut |
+| `--sans-publication` | s'arrête après le commit local, sans push ni merge request |
+
+La merge request est ouverte par GitLab lui-même : le `git push` final porte
+les push options `merge_request.create`, `merge_request.target`,
+`merge_request.title` et `merge_request.description`, et le serveur renvoie
+l'URL de la MR dans ses messages `remote:`. Aucun outil supplémentaire n'est
+donc nécessaire, et une MR déjà ouverte pour la branche n'est pas dupliquée.
+
+La commande exige `git`, l'agent choisi et un dépôt propre. Codex doit disposer d'un bac à sable
+en écriture, sans quoi l'agent termine sans avoir écrit `scenario.md` ; aucun
+drapeau d'approbation ne l'accompagne, `codex exec` appliquant déjà
+`approval: never`. Lorsqu'une étape échoue, la branche créée est supprimée si
+l'agent n'a rien produit, et conservée sinon pour être inspectée.
+
+Sur une distribution qui durcit les espaces de noms utilisateur — Ubuntu 24.04
+et son `kernel.apparmor_restrict_unprivileged_userns=1` — le bac à sable de
+Codex échoue sur `bwrap: loopback: Failed RTM_NEWADDR`. Codex résolvant `bwrap`
+par le `PATH`, placez son binaire embarqué en tête de `PATH` avant de lancer la
+commande : l'environnement du shell appelant est transmis à l'agent.
+
 ## Ajouter des sources
 
 Pour afficher une bibliographie au bas d'une fiche, ajoutez un fichier

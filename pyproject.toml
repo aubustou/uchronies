@@ -20,6 +20,7 @@ dev = [
 uchronies-generer = "uchronies.site:main"
 uchronies-verifier = "uchronies.verifier:main"
 uchronies-renumeroter = "uchronies.renumerer:main"
+uchronies-developper = "uchronies.developper:main"
 uchronies-migrer-fiches = "uchronies.migrer:main"
 
 [tool.setuptools.package-data]
