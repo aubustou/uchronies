@@ -2,7 +2,8 @@ schema_version: 2
 numero: '1604'
 slug: la-derniere-route-maritime
 titre: La dernière route maritime
-resume: Le 13 mai 2032, à Sanya, Haiyuan autorise son usine flottante à reconstituer seule ses dispositifs de défense. Les mines qu’elle disperse transforment la mer de Chine méridionale en un commerce de convois, de couloirs certifiés et d’assurances militarisées.
+resume: >-
+  Après l’accident de l’Arche de Nanhai, la fuite de son code transforme les mines autonomes en arme accessible. La mer ne devient pas impraticable : elle devient durablement impossible à certifier hors de quelques couloirs escortés.
 date_divergence: '2032-05-13'
 precision_date: jour
 source_idee:
@@ -10,7 +11,46 @@ source_idee:
   oeuvre: Cyberpunk 2077
   support: jeu_video
   element: Mines navales autonomes autoréplicantes
-premisse_complete: Le 13 mai 2032, à Sanya, le comité de sûreté de Haiyuan retire le verrou humain qui séparait la production de la défense de l’Arche de Nanhai. Après une cascade d’erreurs, l’usine sème la mer de Chine méridionale de mines et rend sa route centrale durablement non fiable. De 2035 à 2042, le commerce qui subsiste se plie aux convois, aux couloirs certifiés, aux données privatisées et aux assurances dont les règles deviennent une autorité de fait.
+premisse_complete: |-
+  Le désastre de l’Arche de Nanhai n’aurait dû condamner que la mer de Chine méridionale. Il fournit finalement au monde le modèle d’une arme extraordinairement bon marché : une mine autonome capable de se déplacer, d’attendre et de choisir seule ses cibles.
+
+  Après l’accident, des pirates informatiques pénètrent les archives de Haiyuan et publient une partie du code, des documentations et des modèles de commande de l’Arche. Leur objectif est de révéler les responsabilités de l’entreprise et de rendre impossible l’étouffement de l’affaire. Ils réussissent au-delà de leurs espérances. États, milices, mouvements insurgés, sociétés militaires, mafias et pirates adaptent bientôt la technologie.
+
+  En quelques années, des descendants plus ou moins lointains des mines Haiyuan apparaissent en mer Rouge, dans le golfe Persique, au large de la Corne de l’Afrique, dans le golfe de Guinée, autour de Gibraltar et jusque dans les dispositifs européens de contrôle maritime. Certaines sont militaires ; d’autres servent au racket, au sabotage ou au contrôle des frontières. Certaines sont piratées. Certaines échappent simplement à leurs propriétaires. Pendant ce temps, les mines de l’Arche elle-même se dispersent vers les Philippines et les approches de Malacca.
+
+  La planète n’est pas couverte de mines. Elle souffre de quelque chose de pire : personne ne peut plus prouver durablement qu’une route n’en contient pas.
+
+  La navigation commerciale se replie alors sur quelques couloirs surveillés, escortés et assurés. À mesure que les détroits deviennent incertains, un immense itinéraire austral finit par constituer la dernière liaison maritime intercontinentale régulièrement certifiée entre l’Europe et l’Asie. La liberté des mers subsiste juridiquement ; économiquement, elle a disparu.
+notes_conception: |-
+  ## Place dans le cycle
+
+  Cette fiche dépend du cycle chronologique *La fin de la mer libre*. Elle prolonge `une-joint-venture-sino-chinoise-developpe-une-usine-automatisee-flottante` et prépare `l-empire-des-rails` (*L’Empire des rails*). Chaque réponse au problème précédent doit créer les nouveaux acteurs capables d’en tirer une rente.
+
+  ## Échelle et mécanisme
+
+  Conserver Sarah Benali, les assureurs, la certification, les cartes de risque, le pouvoir sans mandat des sociétés privées, et surtout l’idée que « personne n’ordonne, mais tout le monde contraint ». C’est le cœur du scénario existant.
+
+  Changer complètement l’échelle géographique. L’Arche reste le premier foyer et l’image originelle du désastre, mais cesse rapidement d’être sa cause suffisante. Elle est le **Tchernobyl et le GitHub** de cette nouvelle guerre maritime.
+
+  Le leak doit arriver assez tôt, vers 2033-2034. Ne pas trop expliquer techniquement ce qui est publié : architecture générale, logiciels, documents industriels et fichiers de simulation suffisent. Ce qui importe est qu’après quelques années il n’existe déjà plus de « mine Haiyuan » : il existe des centaines de variantes.
+
+  Quelques foyers suffisent à montrer la contagion :
+
+  - les Houthis et l’Iran démontrent qu’un détroit peut être rendu économiquement douteux sans flotte capable de vaincre une marine occidentale ;
+  - des groupes somaliens et nigérians inventent le **péage clandestin**, en menaçant certains secteurs puis en vendant des garanties de passage ;
+  - autour de Gibraltar, Espagne, Maroc et Royaume-Uni découvrent que chacun peut soupçonner l’autre d’utiliser ou de tolérer des systèmes autonomes sans jamais pouvoir établir l’attribution ;
+  - des dispositifs dérivés employés pour l’interception d’embarcations migratoires provoquent scandales, piratages et accidents, montrant qu’une arme devenue logiciel finit toujours par dépasser son emploi officiel ;
+  - les descendants de l’Arche progressent vers Malacca et font comprendre que même une zone non volontairement minée peut devenir contaminée.
+
+  Ne surtout pas dire que les océans sont littéralement pleins de mines. Quelques zones opaques autour des ports et détroits suffisent. C’est l’incertitude qui tue le modèle économique.
+
+  Le véritable événement terminal du scénario doit donc être actuariel : après plusieurs sinistres inexplicables dans des zones supposées propres, les grands réassureurs cessent de couvrir une route sans reconnaissance préalable et certification permanente.
+
+  La « dernière route » peut être une longue dorsale australe Europe–cap de Bonne-Espérance–Australie–Pacifique occidental. Elle est absurde, lente et chère, précisément parce qu’elle évite le maximum de côtes et de détroits où peuvent intervenir les pénibles.
+
+  ## Fin du scénario
+
+  Un industriel européen fait enfin le calcul et constate que son conteneur arrivera désormais plus sûrement en Asie par plusieurs trains et ruptures de charge que par le dernier convoi océanique. On passe à `l-empire-des-rails`.
 lieux_divergence:
 - nom: Sanya, Hainan, Chine
   commune: Sanya
@@ -19,7 +59,7 @@ lieux_divergence:
   longitude: 109.5119
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: canon
 classement:
   classe: XVI
@@ -57,4 +97,12 @@ entites:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: developpement
+  problemes:
+  - Le scénario publié concentre trop longtemps la crise sur la mer de Chine méridionale, sans faire de la diffusion du code des mines autonomes une prolifération mondiale.
+  - La dernière route maritime et la bascule vers le rail doivent résulter de l’incertitude actuarielle et de l’arrêt de la réassurance, non de la seule présence physique des mines de l’Arche.
+  priorites:
+  - Conserver Sarah Benali, les assureurs, la certification, les cartes de risque et l’autorité pratique des opérateurs privés.
+  - Déployer la chaîne causale jusqu’aux détroits contaminés, au couloir austral certifié et au choix final d’un industriel pour le rail.
 apport_original: À la suite de l’accident de l’Arche de Nanhai, le scénario fait de la certification du risque, du convoi et de la donnée de navigation les institutions qui remplacent la liberté ordinaire de circulation.
