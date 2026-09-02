@@ -174,12 +174,14 @@ uchronies-developper
 
 Le tirage écarte les fiches qui ne sont pas des points d'entrée : les scénarios
 déjà rédigés, les variantes, les composites de la classe XIV et les prémisses
-prises dans un cycle ou dans une composition en miroir.
+prises dans une composition en miroir. Un cycle participe au tirage, mais une
+seule de ses fiches peut être retenue : le premier jalon, selon l'ordre de sa
+sélection éditoriale, qui ne possède pas encore de scénario.
 
 | Option | Effet |
 | --- | --- |
 | `--dry-run` | affiche la prémisse et la branche retenues sans rien modifier |
-| `--numero` | impose une fiche précise, par son numéro ou son slug éditorial |
+| `--numero` | impose une fiche précise, par son numéro ou son slug éditorial, même si elle est ultérieure dans un cycle |
 | `--depot` | traite un autre clone que celui du dossier courant |
 | `--agent` | agent à lancer ; `codex` par défaut, `claude` également reconnu |
 | `--modele` | modèle transmis à l'agent |
