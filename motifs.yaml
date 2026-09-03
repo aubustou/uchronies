@@ -1,6 +1,23 @@
 - id: idee-devenue-institution
   titre: Idée devenue institution
   question: L’idée devient institution ; l’institution échappe à ses fondateurs.
+- id: revolutio-industrialis
+  titre: Revolutio Industrialis
+  question: À quelles conditions des innovations antiques dispersées peuvent-elles devenir un système productif ?
+  resume: De la liberté pensée comme un pacte à Athènes aux hauts-fourneaux gaulois, puis à leur mise en marché par César, une Méditerranée antique approche les seuils d'une industrialisation sans jamais les franchir d'un seul coup.
+  type: Cycle
+  presentation: chronologique
+  niveau_editorial: atelier
+  selection:
+  - scenario: athenes-fait-de-la-loi-un-pacte-de-liberte
+    position: 1
+    role: La tradition athénienne fournit une grammaire durable pour discuter liberté, dépendance et contrat.
+  - scenario: le-troisieme-age-du-fer
+    position: 2
+    role: La fonte et l'énergie hydraulique donnent à la Gaule les premiers grands bassins métallurgiques.
+  - scenario: cesar
+    position: 3
+    role: César relie capitaux, ateliers et marchés méditerranéens en un système productif.
 - id: jesus-avatar-de-vishnou
   titre: Jésus, avatar de Vishnou
   question: Que devient le monde lorsque l’Incarnation chrétienne entre dans la grammaire des avatars ?

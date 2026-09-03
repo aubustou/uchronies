@@ -30,6 +30,9 @@ publication:
 classement:
   classe: I
   periode: Antiquité
+editorial:
+  motifs:
+  - revolutio-industrialis
 relations:
   variantes: []
   scenarios_apparentes: []
