@@ -1,0 +1,54 @@
+schema_version: 2
+numero: "1125"
+slug: la-france-gagne-la-coupe-du-monde-2006
+titre: La France gagne la Coupe du monde 2006
+resume: Le 9 juillet 2006, Zinédine Zidane marque le but décisif contre l’Italie avant son expulsion. La France obtient sa deuxième étoile douze ans plus tôt et transforme durablement la mémoire de sa génération de football.
+date_divergence: "2006-07-09"
+precision_date: jour
+lieux_divergence:
+  - nom: Olympiastadion, Berlin, Allemagne
+    latitude: 52.5147
+    longitude: 13.2395
+entites:
+  personnages:
+    - Zinédine Zidane
+    - Willy Sagnol
+    - Gianluigi Buffon
+    - Marco Materazzi
+    - Raymond Domenech
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Berlin, 9 juillet 2006. À la 104e minute de la finale de la Coupe du monde,
+  Zinédine Zidane reprend de la tête un centre de Willy Sagnol. Gianluigi Buffon
+  touche le ballon, mais ne parvient pas à le repousser : la France mène 2-1 face
+  à l’Italie.
+
+  Quelques minutes plus tard, Zidane assène malgré tout son coup de tête à Marco
+  Materazzi et est expulsé pour le dernier match de sa carrière. Réduits à dix et
+  privés de leur capitaine, les Français défendent leur avantage jusqu’au coup de
+  sifflet final. L’Italie pousse, sans égaliser. La France devient championne du
+  monde pour la deuxième fois.
+
+  Zidane termine ainsi sa carrière sur une scène impossible : buteur décisif en
+  finale, expulsé quelques minutes plus tard, puis champion du monde depuis les
+  vestiaires. Son geste contre Materazzi reste un scandale mondial, mais il ne
+  peut plus être accusé d’avoir coûté le titre à son équipe ; il vient de lui
+  offrir la Coupe.
+
+  La victoire transforme durablement la mémoire du football français. Zidane
+  devient double champion du monde, Raymond Domenech devient sélectionneur
+  champion du monde, et toute la génération 2006 entre dans la légende au même
+  titre que celle de 1998. La deuxième étoile arrive douze ans plus tôt.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: La France des années 2000
+relations:
+  variantes: []
+  scenarios_apparentes: []

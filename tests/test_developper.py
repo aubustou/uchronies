@@ -16,13 +16,15 @@ from uchronies.developper import (
     choisit_premisse,
     commande,
     est_premisse_a_developper,
+    est_prochaine_premisse_de_cycle,
     nom_branche,
     options_merge_request,
+    premisses_eligibles,
     racine_depot,
     resout_outil,
     scenario_redige,
 )
-from uchronies.site import Motif, ScenarioDeveloppe, Uchronie
+from uchronies.site import Motif, ScenarioDeveloppe, SelectionMotif, Uchronie
 
 RACINE_DEPOT = Path(__file__).resolve().parents[1]
 
@@ -77,16 +79,76 @@ class TestSelectionDesPremisses(unittest.TestCase):
         self.assertFalse(est_premisse_a_developper(uchronie_de_test(classe_id=14), {}))
         self.assertFalse(est_premisse_a_developper(uchronie_de_test(variantes=["XVI-616-autre"]), {}))
 
-    def test_un_cycle_ou_un_miroir_rend_la_premisse_dependante(self) -> None:
+    def test_un_cycle_est_eligible_mais_un_miroir_ne_l_est_pas(self) -> None:
         motifs = {
             "cycle": Motif("cycle", "Cycle", "Question ?", type_collection="Cycle"),
             "miroir": Motif("miroir", "Miroir", "Question ?", presentation="miroir"),
             "libre": Motif("libre", "Libre", "Question ?"),
         }
 
-        self.assertFalse(est_premisse_a_developper(uchronie_de_test(motifs=["cycle"]), motifs))
+        self.assertTrue(est_premisse_a_developper(uchronie_de_test(motifs=["cycle"]), motifs))
         self.assertFalse(est_premisse_a_developper(uchronie_de_test(motifs=["miroir"]), motifs))
         self.assertTrue(est_premisse_a_developper(uchronie_de_test(motifs=["libre"]), motifs))
+
+    def test_seul_le_premier_jalon_non_redige_d_un_cycle_est_eligible(self) -> None:
+        premier = uchronie_de_test(slug_editorial="premier", motifs=["cycle"])
+        deuxieme = uchronie_de_test(slug_editorial="deuxieme", motifs=["cycle"])
+        troisieme = uchronie_de_test(slug_editorial="troisieme", motifs=["cycle"])
+        cycle = Motif(
+            "cycle",
+            "Cycle",
+            "Question ?",
+            type_collection="Cycle",
+            selection=(
+                SelectionMotif("premier", 1, "Départ"),
+                SelectionMotif("deuxieme", 2, "Suite"),
+                SelectionMotif("troisieme", 3, "Fin"),
+            ),
+        )
+        motifs = {"cycle": cycle}
+        par_slug = {uchronie.slug_editorial: uchronie for uchronie in (premier, deuxieme, troisieme)}
+
+        self.assertTrue(est_prochaine_premisse_de_cycle(premier, motifs, par_slug))
+        self.assertFalse(est_prochaine_premisse_de_cycle(deuxieme, motifs, par_slug))
+        self.assertFalse(est_prochaine_premisse_de_cycle(troisieme, motifs, par_slug))
+
+        premier.scenarios.append(ScenarioDeveloppe("Scénario", "# Premier"))
+
+        self.assertFalse(est_prochaine_premisse_de_cycle(premier, motifs, par_slug))
+        self.assertTrue(est_prochaine_premisse_de_cycle(deuxieme, motifs, par_slug))
+        self.assertFalse(est_prochaine_premisse_de_cycle(troisieme, motifs, par_slug))
+
+    def test_le_tirage_ne_propose_qu_un_jalon_par_cycle(self) -> None:
+        premier = uchronie_de_test(slug_editorial="premier", motifs=["cycle"])
+        deuxieme = uchronie_de_test(slug_editorial="deuxieme", motifs=["cycle"])
+        autonome = uchronie_de_test(slug_editorial="autonome")
+        cycle = Motif(
+            "cycle",
+            "Cycle",
+            "Question ?",
+            type_collection="Cycle",
+            selection=(SelectionMotif("premier", 1, "Départ"), SelectionMotif("deuxieme", 2, "Suite")),
+        )
+
+        with (
+            patch("uchronies.developper.charge_motifs", return_value={"cycle": cycle}),
+            patch("uchronies.developper.charge_uchronies", return_value=[premier, deuxieme, autonome]),
+        ):
+            self.assertEqual(premisses_eligibles(Path("corpus")), [premier, autonome])
+            self.assertEqual(premisses_eligibles(Path("corpus"), respecte_cycles=False), [premier, deuxieme, autonome])
+
+            premier.scenarios.append(ScenarioDeveloppe("Scénario", "# Premier"))
+
+            self.assertEqual(premisses_eligibles(Path("corpus")), [deuxieme, autonome])
+
+    def test_un_ciblage_explicite_peut_choisir_un_jalon_ulterieur(self) -> None:
+        jalon_ulterieur = uchronie_de_test(slug_editorial="jalon-ulterieur")
+
+        with patch("uchronies.developper.premisses_eligibles", return_value=[jalon_ulterieur]) as appel:
+            choisie = choisit_premisse(Path("corpus"), "jalon-ulterieur")
+
+        self.assertIs(choisie, jalon_ulterieur)
+        appel.assert_called_once_with(Path("corpus"), respecte_cycles=False)
 
     def test_un_motif_non_declare_ne_fait_pas_echouer_le_tirage(self) -> None:
         """Le vocabulaire est validé par le vérificateur : le tirage ne doit pas planter."""

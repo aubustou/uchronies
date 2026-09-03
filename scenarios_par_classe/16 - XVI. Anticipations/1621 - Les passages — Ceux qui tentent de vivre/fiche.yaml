@@ -13,6 +13,10 @@ premisse_complete: |-
 
   Les épisodes ne résolvent pas la guerre. Ils rendent visible le moment où rester en retrait, protéger les siens ou fuir devient impossible à distinguer d’une prise de parti.
 notes_conception: |-
+  ## Articulation dans le cycle
+
+  Cette fiche dépend du cycle chronologique *La France après l’armistice*. Elle prolonge `la-guerre-des-infrastructures` (*La guerre des infrastructures*). Avec `les-passages` et `les-passages-ceux-qui-acceptent`, elle forme une étape parallèle qui prépare `le-reflux` (*Le Reflux*) ; ces trois volets ne doivent pas être traités comme une succession de causes et d’effets.
+
   ## Place dans l’ensemble
 
   Cette fiche est le volet « Ceux qui tentent de vivre » des *Passages*, même point de divergence que `etat-darmistice`, `la-france-libre-en-archipel` et `la-guerre-des-infrastructures`. Avec `les-passages` et `les-passages-ceux-qui-acceptent`, elle n’ajoute ni victoire ni nouvelle divergence : elle rend perceptible, à hauteur de personnes anonymes, ce que les autres récits produisent dans les villes, les familles, les administrations et les infrastructures.

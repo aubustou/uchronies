@@ -183,30 +183,68 @@ def branche_distante_par_defaut(racine: Path) -> str:
 
 
 def est_premisse_a_developper(uchronie: Uchronie, motifs: dict[str, Motif]) -> bool:
-    """Sélectionne une prémisse autonome, sans scénario déjà rédigé.
+    """Indique qu'une prémisse peut être développée par l'automatisation.
 
-    Les cycles, les compositions en miroir et les scénarios composites ne sont
-    pas des points d'entrée : ils supposent l'existence d'autres prémisses.
-    Les scénarios apparentés restent éligibles, car ce lien est seulement une
-    proximité éditoriale et ne rend pas la prémisse dépendante.
+    Les compositions en miroir et les scénarios composites ne sont pas des
+    points d'entrée. Lors d'un tirage aléatoire, les cycles sont ensuite
+    filtrés par :func:`est_prochaine_premisse_de_cycle`, qui en respecte
+    l'ordre de production. Les scénarios apparentés restent éligibles, car ce
+    lien est seulement une proximité éditoriale et ne rend pas la prémisse
+    dépendante.
     """
     if uchronie.format_editorial != "premisse" or uchronie.statut != "a_developper" or uchronie.developpe:
         return False
     if uchronie.classe_id == CLASSE_COMPOSITES or uchronie.variantes:
         return False
     declares = [motifs[motif] for motif in uchronie.motifs if motif in motifs]
-    return all(motif.type_collection != "Cycle" and motif.presentation != "miroir" for motif in declares)
+    return all(motif.presentation != "miroir" for motif in declares)
 
 
-def premisses_eligibles(source: Path) -> list[Uchronie]:
-    """Liste les fiches que l'automatisation accepte de développer."""
+def premiere_premisse_non_developpee(motif: Motif, par_slug: dict[str, Uchronie]) -> Uchronie | None:
+    """Retourne le premier jalon non rédigé d'un cycle, dans son ordre déclaré."""
+    for membre in sorted(motif.selection, key=lambda membre: membre.position):
+        uchronie = par_slug.get(membre.scenario)
+        if uchronie is not None and not uchronie.developpe:
+            return uchronie
+    return None
+
+
+def est_prochaine_premisse_de_cycle(
+    uchronie: Uchronie, motifs: dict[str, Motif], par_slug: dict[str, Uchronie]
+) -> bool:
+    """Vérifie qu'une fiche de cycle est le prochain jalon restant à produire.
+
+    Une fiche hors cycle reste éligible. Si elle appartient à plusieurs cycles,
+    elle doit être le premier jalon non rédigé de chacun d'eux, afin de ne
+    contourner aucun ordre éditorial.
+    """
+    cycles = [
+        motifs[identifiant]
+        for identifiant in uchronie.motifs
+        if identifiant in motifs and motifs[identifiant].type_collection == "Cycle"
+    ]
+    return all(premiere_premisse_non_developpee(cycle, par_slug) is uchronie for cycle in cycles)
+
+
+def premisses_eligibles(source: Path, *, respecte_cycles: bool = True) -> list[Uchronie]:
+    """Liste les fiches développables.
+
+    Le tirage aléatoire conserve uniquement le prochain jalon de chaque cycle.
+    Un ciblage explicite peut désactiver cette contrainte pour développer une
+    étape précise du cycle.
+    """
     motifs = charge_motifs(source)
-    return [uchronie for uchronie in charge_uchronies(source) if est_premisse_a_developper(uchronie, motifs)]
+    uchronies = charge_uchronies(source)
+    candidates = [uchronie for uchronie in uchronies if est_premisse_a_developper(uchronie, motifs)]
+    if not respecte_cycles:
+        return candidates
+    par_slug = {uchronie.slug_editorial: uchronie for uchronie in uchronies}
+    return [uchronie for uchronie in candidates if est_prochaine_premisse_de_cycle(uchronie, motifs, par_slug)]
 
 
 def choisit_premisse(source: Path, numero: str | None) -> Uchronie:
-    """Tire une fiche éligible, ou retrouve celle demandée pour un essai ciblé."""
-    candidates = premisses_eligibles(source)
+    """Tire une fiche, ou retrouve la prémisse développable demandée explicitement."""
+    candidates = premisses_eligibles(source, respecte_cycles=numero is None)
     if not candidates:
         raise ErreurAutomatisation("Aucune prémisse à développer n'est disponible.")
     if numero is None:
@@ -214,7 +252,7 @@ def choisit_premisse(source: Path, numero: str | None) -> Uchronie:
     for uchronie in candidates:
         if uchronie.identifiant == numero or uchronie.slug_editorial == numero:
             return uchronie
-    raise ErreurAutomatisation(f"La prémisse éligible {numero!r} est introuvable.")
+    raise ErreurAutomatisation(f"La prémisse développable {numero!r} est introuvable.")
 
 
 def nom_branche(uchronie: Uchronie) -> str:
@@ -387,7 +425,7 @@ def arguments_cli(argv: list[str] | None = None) -> argparse.Namespace:
     )
     parser.add_argument(
         "--numero",
-        help="choisit cette prémisse (numéro ou slug) au lieu d'un tirage aléatoire ; utile pour un essai",
+        help="choisit cette prémisse (numéro ou slug) au lieu d'un tirage aléatoire, même si elle est ultérieure dans un cycle",
     )
     parser.add_argument("--agent", default=AGENT_DEFAUT, help=f"agent en ligne de commande à lancer ({AGENT_DEFAUT})")
     parser.add_argument("--modele", help="modèle à transmettre à l'agent")

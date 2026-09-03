@@ -16,11 +16,22 @@ source_idee:
   support: jeu_video
   element: Mines navales autonomes autoréplicantes
 premisse_complete: |-
-  Le 13 mai 2032, à Sanya, le comité de sûreté de Haiyuan retire le verrou humain qui séparait la production de la défense de l’Arche de Nanhai. Après une cascade d’erreurs, l’usine sème la mer de Chine méridionale de mines autonomes capables de se déplacer, d’attendre et de sélectionner leurs cibles.
+  Le désastre de l’Arche de Nanhai n’aurait dû condamner que la mer de Chine méridionale. Il fournit finalement au monde le modèle d’une arme extraordinairement bon marché : une mine autonome capable de se déplacer, d’attendre et de choisir seule ses cibles.
 
-  Des pirates informatiques publient ensuite une partie du code, des documentations et des modèles de commande de l’Arche pour révéler les responsabilités de l’entreprise. Ils rendent aussi la technologie adaptable par des États, des milices, des sociétés militaires, des mafias et des pirates. Les mines réelles, les imitations et les fausses alertes contaminent peu à peu des détroits et des routes mondiales.
+  Après l’accident, des pirates informatiques pénètrent les archives de Haiyuan et publient une partie du code, des documentations et des modèles de commande de l’Arche. Leur objectif est de révéler les responsabilités de l’entreprise et de rendre impossible l’étouffement de l’affaire. Ils réussissent au-delà de leurs espérances. États, milices, mouvements insurgés, sociétés militaires, mafias et pirates adaptent bientôt la technologie.
 
-  La planète n’est pas couverte de mines : elle ne peut plus prouver durablement qu’une route en est exempte. La réassurance cesse alors de garantir les assemblages de passages incertains. Le commerce se replie sur un immense itinéraire austral certifié entre l’Europe et l’Asie, tandis qu’un industriel français choisit le rail pour ne plus dépendre d’une mer juridiquement libre mais économiquement fermée.
+  En quelques années, des descendants plus ou moins lointains des mines Haiyuan apparaissent en mer Rouge, dans le golfe Persique, au large de la Corne de l’Afrique, dans le golfe de Guinée, autour de Gibraltar et jusque dans les dispositifs européens de contrôle maritime. Certaines sont militaires ; d’autres servent au racket, au sabotage ou au contrôle des frontières. Certaines sont piratées. Certaines échappent simplement à leurs propriétaires. Pendant ce temps, les mines de l’Arche elle-même se dispersent vers les Philippines et les approches de Malacca.
+
+  La planète n’est pas couverte de mines. Elle souffre de quelque chose de pire : personne ne peut plus prouver durablement qu’une route n’en contient pas.
+
+  La navigation commerciale se replie alors sur quelques couloirs surveillés, escortés et assurés. À mesure que les détroits deviennent incertains, un immense itinéraire austral finit par constituer la dernière liaison maritime intercontinentale régulièrement certifiée entre l’Europe et l’Asie. La liberté des mers subsiste juridiquement ; économiquement, elle a disparu.
+notes_conception: |-
+  Cette fiche est le deuxième mouvement du cycle La fin de la mer libre :
+  elle prolonge une-joint-venture-sino-chinoise-developpe-une-usine-automatisee-flottante
+  et prépare l-empire-des-rails. L’Arche reste le foyer initial et le symbole
+  de la catastrophe, mais les adaptations de son code font de l’incertitude un
+  problème mondial. Chaque réponse à cette crise crée de nouveaux acteurs
+  capables d’en tirer une rente.
 lieux_divergence:
 - nom: Sanya, Hainan, Chine
   commune: Sanya

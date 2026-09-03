@@ -11,6 +11,35 @@ source_idee:
   support: jeu_video
   element: Mines navales autonomes autoréplicantes
 premisse_complete: L’entretien des câbles sous-marins devient presque impossible. Une mission tente de réparer ou de remplacer la dernière liaison transatlantique fiable.
+notes_conception: |-
+  ## Place dans le cycle
+
+  Cette fiche dépend du cycle chronologique *La fin de la mer libre*. Elle prolonge `les-etats-corridors` (*Les États-corridors*) et doit préparer `les-seigneurs-du-signal` (*Les seigneurs du signal*).
+
+  ## Fonction du scénario
+
+  Celui-là doit être **le scénario d’aventure du parcours**. Depuis vingt ans, les câbles ne disparaissent pas d’un coup : ils meurent les uns après les autres. Une réparation maritime devient une opération navale, coûteuse et difficile à assurer. On abandonne donc progressivement les segments les moins importants.
+
+  Le dernier grand câble transatlantique fiable subit finalement une rupture. Et il faut sortir un câblier.
+
+  Toute la situation est presque comique : le monde a cessé de prendre la mer précisément au moment où il doit absolument envoyer en mer un navire extrêmement lent, suivant une trajectoire connue, obligé de s’arrêter au-dessus de son câble. Le câblier devient donc un convoi militaire pour techniciens.
+
+  ## Une mission incarnée
+
+  Le scénario doit être très incarné : capitaine, chef de mission, ingénieur câble, représentant de l’assureur, escorte. Peu de géopolitique abstraite. On peut presque raconter les 600-900 mots comme une mission unique.
+
+  La réparation réussit éventuellement. Mais son succès est une **défaite stratégique** : tout le monde comprend qu’on vient de mobiliser des États, une escorte et une fortune simplement pour reconnecter un câble.
+
+  Un ministre demande alors la question évidente : « Et quand il cassera de nouveau ? » Personne ne sait répondre.
+
+  Le monde décide donc que le prochain backbone ne sera pas posé au fond de l’océan.
+
+  La France peut occuper une bonne place grâce à ses compétences historiques dans les câbles sous-marins, ses façades atlantiques et ses capacités navales. Brest devient très naturellement un des lieux du scénario.
+
+  ## Fin du scénario
+
+  Le câble réparé se rallume. Dans la salle de contrôle, tout le monde applaudit. Dans une autre salle, un consortium signe le financement de dizaines de nouveaux satellites. On passe à `les-seigneurs-du-signal`.
+
 publication:
   format: premisse
   statut: a_developper

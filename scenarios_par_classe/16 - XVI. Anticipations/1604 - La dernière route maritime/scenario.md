@@ -750,6 +750,22 @@ Un assureur peut exiger une surprime sans avoir besoin de convaincre personne.
 
 Le pouvoir se déplace vers celui qui peut dire non pas « voici le coupable », mais « je ne peux plus garantir que ce passage reste assurable ».
 
+## Les frontières qui apprennent la mine
+
+Cette logique atteint aussi les dispositifs européens de contrôle maritime.
+
+Des administrations côtières achètent des systèmes autonomes censés signaler, ralentir ou intercepter des embarcations sans les approcher.
+
+Elles affirment qu’il ne s’agit pas de mines.
+
+Les associations de secours répondent qu’un objet qui choisit une cible et transforme une zone de mer en obstacle importe davantage que son étiquette administrative.
+
+En 2036, le piratage d’un de ces systèmes au large de la Méditerranée occidentale provoque une alerte et un accident sans qu’il soit possible d’en établir immédiatement l’auteur.
+
+L’affaire ne ferme pas la Méditerranée.
+
+Elle montre que le modèle Haiyuan peut dépasser son emploi militaire initial et que chaque usage officiel offre une nouvelle source de copies, de détournements et de soupçons.
+
 ## Les routes qui cessent de se joindre
 
 Le commerce ne s’effondre pas en une nuit.
