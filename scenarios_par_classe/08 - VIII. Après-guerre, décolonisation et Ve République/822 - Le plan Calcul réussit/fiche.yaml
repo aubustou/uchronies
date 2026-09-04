@@ -2,7 +2,7 @@ schema_version: 2
 numero: '822'
 slug: le-plan-calcul-reussit
 titre: Le plan Calcul réussit
-resume: Bull, Thomson et les laboratoires publics construisent une filière informatique cohérente. L’État impose les ordinateurs français aux administrations, écoles et entreprises publiques.
+resume: En 1966, l’État lie Bull, la CII, Thomson et la recherche publique par des marchés compatibles. La France devient une puissance des systèmes administratifs européens, au prix d’une informatique durablement coûteuse et surveillée.
 date_divergence: '1966'
 precision_date: annee
 source_idee:
@@ -16,13 +16,23 @@ premisse_complete: 'Bull, Thomson et les laboratoires publics parviennent à con
 
   Son industrie reste coûteuse et bureaucratique, mais elle devient stratégiquement incontournable. Dans les années 2000, Paris ne dépend ni de Microsoft ni d’IBM pour ses infrastructures essentielles.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: VIII
   periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: europeenne
+  dominantes: [scientifique, economique, institutionnelle, infrastructurelle]
+  tonalites: [ambigue]
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+  - nom: Hôtel de Matignon, Paris, France
+    latitude: 48.8560
+    longitude: 2.3203
+entites:
+  personnages: [Charles de Gaulle, Michel Debré]
