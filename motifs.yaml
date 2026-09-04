@@ -44,6 +44,20 @@
 - id: savoir-marginal
   titre: Savoir marginal
   question: Que devient un savoir tenu à l’écart jusqu’au jour où il devient indispensable ?
+- id: l-atlantide-de-gueret
+  titre: L’Atlantide de Guéret
+  question: Comment un passé protohistorique incertain devient-il le mythe identitaire d’un territoire bien réel ?
+  resume: Une hypothèse archéologique sur la Creuse devient, de transmissions savantes en récupérations ésotériques, le décor très concret de nouvelles vies locales.
+  type: Diptyque
+  presentation: chronologique
+  niveau_editorial: atelier
+  selection:
+  - scenario: l-atlantide-est-a-gueret
+    position: 1
+    role: Une découverte ambiguë fait de Guéret la source possible d’un récit atlante.
+  - scenario: gueret-bastion-de-la-fin-des-mondes
+    position: 2
+    role: Deux siècles de prestige atlante transforment la Creuse en refuge des fins du monde.
 - id: gardien-de-continuite
   titre: Gardien de continuité
   question: Qui conserve les idées qu’une époque ne sait pas encore employer ?

@@ -1,0 +1,77 @@
+schema_version: 2
+numero: '520'
+slug: gueret-bastion-de-la-fin-des-mondes
+titre: Guéret, bastion de la fin des mondes
+resume: En 2012, deux siècles de prestige atlante attirent à Guéret mystiques, survivalistes et ufologues ; face aux autonomes de Tarnac, l’État invente malgré lui la « mouvance atlanto-autonome ».
+date_divergence: '1874'
+precision_date: annee
+lieux_divergence:
+- nom: Guéret, France
+  latitude: 46.1719
+  longitude: 1.8711
+- nom: Tarnac, France
+  latitude: 45.6772
+  longitude: 1.9431
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Ce scénario prolonge la découverte de 1874 : en 2012, Guéret est devenue le
+  siège d’une Atlantide admise par les archéologues dans un sens prudent, mais
+  déformée depuis deux siècles par l’ésotérisme. À l’approche du 21 décembre,
+  cette réputation, les logements abordables et la faible densité de la Creuse
+  attirent des ufologues, néodruides, thérapeutes quantiques, survivalistes
+  mystiques et prophètes du calendrier maya. Sylvain Durif leur sert de figure
+  emblématique, sans jamais parvenir à mettre d’accord une communauté qui passe
+  autant de temps à s’excommunier qu’à préparer l’Ascension.
+
+  À quelques dizaines de kilomètres, les autonomes autour de Tarnac voient avec
+  consternation ces nouveaux convertis au retour à la terre. Les deux mondes
+  partagent, vus de Paris, le rejet des institutions, les réseaux parallèles et
+  l’autonomie matérielle ; de près, le matérialisme politique des uns rend les
+  cosmologies des autres insupportables. Chargés de cartographier ce milieu où
+  militantisme, médecines alternatives, écologie radicale et survivalisme se
+  croisent réellement, les services de renseignement créent la « mouvance
+  atlanto-autonome ». Tarnac y voit une insulte ; Guéret une consécration.
+
+  Le 21 décembre, il pleut et le monde ne finit pas. Personne ne repart pourtant :
+  des maisons ont été achetées, des exploitations ouvertes, des couples formés et
+  des commerces créés. Guéret devient une Sedona française dont la municipalité
+  n’avalise aucune théorie pléiadienne, mais apprécie les chambres d’hôtes
+  remplies. Vers 2030, les enfants des néoruraux, des autonomes et des illuminés
+  inventent une culture locale qui moque leurs parents tout en faisant de
+  l’Atlantide un véritable mythe limousin.
+notes_conception: >-
+  Le changement de registre est volontaire : ce second volet est une comédie
+  anthropologique née des conséquences du premier, non une succession de gags sur
+  2012. Préserver l’autonomie politique réelle des habitants de Tarnac et faire
+  des services de renseignement un point de vue compétent mais inévitablement mal
+  outillé. Les archéologues, épuisés par cent quarante ans de démentis, forment un
+  quatrième camp. Garder enfin les Creusois au centre : les nouveaux venus croient
+  habiter le centre cosmique de l’humanité ; les habitants vivent chez eux.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: speculative
+  echelle: regionale
+  dominantes:
+  - sociale
+  - culturelle
+  - politique
+  tonalites:
+  - satirique
+  - ambigue
+editorial:
+  motifs:
+  - l-atlantide-de-gueret
+entites:
+  personnages:
+  - Sylvain Durif
+relations:
+  variantes: []
+  scenarios_apparentes: []
