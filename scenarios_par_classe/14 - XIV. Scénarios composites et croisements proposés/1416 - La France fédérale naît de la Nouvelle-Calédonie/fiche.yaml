@@ -2,43 +2,54 @@ schema_version: 2
 numero: '1416'
 slug: la-france-federale-nait-de-la-nouvelle-caledonie
 titre: La France fédérale naît de la Nouvelle-Calédonie
-resume: L’incapacité à stabiliser l’archipel oblige Paris à reconnaître des souverainetés superposées. Le modèle calédonien s’étend aux autres territoires et détruit progressivement le vieux principe d’uniformité jacobine.
-date_divergence: '2024'
+resume: Le 13 mai 2024, Paris suspend le dégel du corps électoral et négocie un État calédonien associé. Cette issue oblige la République à devenir une fédération asymétrique où les territoires discutent réellement leurs souverainetés.
+date_divergence: '2024-05-13'
 entites:
   personnages:
   - Emmanuel Macron
   - Christian Tein
-precision_date: annee
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Autre issue : Paris comprend qu’aucun statut spécifique ne pourra stabiliser durablement l’archipel.
-
-
-  La Nouvelle-Calédonie devient un **État associé de la République**, avec sa propre constitution, sa citoyenneté et un droit de veto sur l’exploitation minière. Ce modèle est ensuite réclamé par la Polynésie, la Corse, la Martinique et la Guyane.
-
-
-  Pour éviter la dislocation, la Constitution est réécrite. La France devient une fédération asymétrique :
-
-
-  - République française européenne ;
-
-  - États océaniens associés ;
-
-  - collectivités caribéennes ;
-
-  - territoires stratégiques inhabités ou faiblement peuplés.
-
-
-  La vieille République jacobine se transforme en Commonwealth français.'
+premisse_complete: >-
+  Le 13 mai 2024, Paris renonce à faire passer en force le dégel du corps électoral
+  calédonien et accepte une conférence de souverainetés. La Nouvelle-Calédonie devient
+  un État associé doté d'une constitution, d'une citoyenneté complémentaire et d'un
+  droit de codécision sur le nickel. Le précédent entraîne la Polynésie, la Corse, les
+  Antilles et la Guyane dans une révision qui transforme la République unitaire en
+  fédération asymétrique.
+lieux_divergence:
+  - nom: Nouméa, Nouvelle-Calédonie
+    commune: Nouméa
+    pays: France
+    latitude: -22.2758
+    longitude: 166.458
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_creation: '2026-09-06'
 classement:
   classe: XIV
   periode: Scénarios composites et croisements proposés
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - sociale
+    - economique
+    - institutionnelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: Une République peut-elle reconnaître des souverainetés territoriales sans dissoudre sa solidarité commune ?
+  singularite: La crise calédonienne transforme le fédéralisme en outil de décolonisation, puis en problème concret de budget, de droit et de représentation.
+  conflit_structurant: Le droit des territoires à négocier leur avenir se heurte à la crainte d'une citoyenneté et d'une redistribution à plusieurs vitesses.
+  motifs:
+    - confederation-instable
+    - centre-contre-peripherie
 relations:
   variantes: []
   scenarios_apparentes: []
