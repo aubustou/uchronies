@@ -1,0 +1,10 @@
+# Sources et repères
+
+- Gouvernement autonome de Bougainville, [Bougainville Peace Agreement](https://abg.gov.pg/peace-agreement), 30 août 2001. Texte et présentation officielle des trois piliers — autonomie, élimination des armes et référendum — ainsi que du rôle décisionnel final du Parlement national.
+- Gouvernement autonome de Bougainville, [The Bougainville Memoir](https://abg.gov.pg/uploads/documents/THE_BOUGAINVILLE_MEMOIR_April_2025.pdf), avril 2025. Position institutionnelle bougainvillaise et chronologie des consultations après le référendum.
+- Department of Prime Minister and National Executive Council of Papua New Guinea, [« 2001 Bougainville Peace Process Into Its Final Leg »](https://www.pmnec.gov.pg/2001-bougainville-peace-process-into-its-final-leg-as-national-government-abg-agree-on-steps-to-move-referendum-result-into-parliament-mid-2026/), 4 décembre 2025. Calendrier convenu pour la présentation du résultat au Parlement national.
+- Department of Prime Minister and National Executive Council of Papua New Guinea, [« Prime Minister Marape and President Toroama Conclude Historic JSB Consultations »](https://www.pmnec.gov.pg/prime-minister-marape-and-president-toroama-conclude-historic-jsb-consultations-clearing-way-for-bougainville-referendum-results-to-be-tabled-in-parliament/), 6 août 2026. État vérifié du processus au moment de la divergence fictive.
+- Christopher J. Hilson, [« Mining and Civil Conflict: Revisiting Grievance at Bougainville »](https://doi.org/10.1080/14041040601047937), *Minerals & Energy*, vol. 21, no 2, 2006. Analyse des griefs liés à Panguna et de leur rôle dans le conflit.
+- Anthony J. Regan, [« Large-scale Mines and Local-level Politics »](https://press-files.anu.edu.au/downloads/press/n3901/html/ch12.xhtml), Australian National University Press, 2017. Contexte sur l’autonomie, les droits coutumiers et la reprise minière après l’accord de paix.
+
+Les institutions décrites après le 27 août 2026, leurs noms et leur évolution sont fictifs. Les faits établis ci-dessus ont été vérifiés le 5 septembre 2026.
