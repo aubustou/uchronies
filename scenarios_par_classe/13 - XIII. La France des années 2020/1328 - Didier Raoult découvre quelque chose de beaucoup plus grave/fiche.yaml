@@ -2,24 +2,95 @@ schema_version: 2
 numero: '1328'
 slug: didier-raoult-decouvre-quelque-chose-de-beaucoup-plus-grave
 titre: Didier Raoult découvre quelque chose de beaucoup plus grave
-resume: L’hydroxychloroquine ne fonctionne pas. En revanche, les prélèvements conservés à l’IHU de Marseille révèlent qu’une souche bénigne du virus immunise contre les variants mortels.
-date_divergence: '2020'
-precision_date: annee
+resume: >-
+  Le 30 mars 2020, l’équipe de Didier Raoult repère à Marseille une souche
+  bénigne qui protège durablement des formes mortelles de la Covid-19.
+  L’afflux de candidats à la contamination et le marché noir obligent l’État
+  à organiser un accès médical rare, qui transforme la protection en avantage social.
+date_divergence: '2020-03-30'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'L’hydroxychloroquine ne fonctionne pas. En revanche, les prélèvements conservés à l’IHU de Marseille révèlent qu’une souche bénigne du virus immunise contre les variants mortels.
+premisse_complete: >-
+  Le 30 mars 2020, la biologiste fictive Claire Vignal signale à Didier Raoult
+  dix-sept dossiers associés à une même lignée virale dans les prélèvements de
+  l’IHU Méditerranée Infection. La souche naturelle M-17, inventée pour ce récit,
+  provoque une infection bénigne et protège durablement contre les formes
+  mortelles des autres lignées. Elle circule toutefois peu efficacement,
+  ne soigne pas les séquelles, ne protège pas également les personnes
+  immunodéprimées et n’empêche pas de transmettre une autre lignée.
+  L’hydroxychloroquine, elle, échoue.
 
+  Une fuite des résultats en juin attire des milliers de voyageurs à Marseille.
+  Le pèlerinage sanitaire nourrit les fausses promesses et un trafic clandestin
+  autour des collections, dont les protagonistes sont fictifs. Les confirmations
+  indépendantes conduisent l’État à autoriser des recherches, puis le programme
+  hospitalier Passerelle en 2021. Les capacités de soins, le consentement et la
+  protection des tiers limitent l’accès ; la vaccination reste la principale
+  voie collective de prévention.
 
-  Des milliers de personnes convergent vers Marseille pour se faire volontairement contaminer. L’IHU devient à la fois laboratoire, lieu de pèlerinage et marché noir biologique. Le gouvernement doit empêcher les Français de rechercher la maladie qui pourrait les sauver.'
+  Jusqu’au 31 décembre 2030, les parcours de Sonia, Bruno, Julien et Nadia
+  montrent les coûts de l’attente, les séquelles laissées sans remède et les
+  discriminations liées à la protection. Passerelle atteint environ 610 000
+  bénéficiaires cumulés, tandis que les coopérations européennes et tunisiennes
+  déplacent les inégalités vers les infrastructures. La Ve République demeure ;
+  la découverte sauve des vies sans abolir la vulnérabilité ni les conflits sur
+  la répartition des soins.
+lieux_divergence:
+  - nom: IHU Méditerranée Infection, campus de la Timone, Marseille
+    latitude: 43.28983
+    longitude: 5.40122
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XIII
   periode: La France des années 2020
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - scientifique
+    - sociale
+    - institutionnelle
+    - politique
+    - economique
+  tonalites:
+    - ambigue
+    - tragique
+editorial:
+  question_centrale: >-
+    Comment empêcher les citoyens de rechercher une infection protectrice
+    lorsque l’attente les expose et que les places médicales sont rares ?
+  singularite: >-
+    La découverte est vraie sans réhabiliter l’hydroxychloroquine : sa valeur
+    scientifique survit à son découvreur, tandis que son accès devient un
+    avantage professionnel et social. Le récit suit ceux qu’une réussite
+    préventive ne soigne pas et ceux qu’elle laisse sans place.
+  conflit_structurant: >-
+    Le droit de chercher sa propre protection se heurte au risque imposé aux
+    tiers et aux capacités hospitalières ; organiser l’accès réduit le marché
+    noir tout en instituant une sélection que l’argent et l’emploi déforment.
+  motifs:
+    - idee-devenue-institution
+    - reussite-devenue-catastrophe
+    - centre-contre-peripherie
+entites:
+  personnages:
+    - Didier Raoult
+    - Olivier Véran
+    - Emmanuel Macron
+    - Claire Vignal
+    - Malik Cherkaoui
+    - Nadia Benhamou
+    - Julien Arnaud
+    - Sonia Ferreira
+    - Bruno
+    - Étienne Valcroze
+    - Leïla Mansour
+    - Marianne Delmas
 relations:
   variantes: []
   scenarios_apparentes: []
