@@ -2,42 +2,71 @@ schema_version: 2
 numero: '1218'
 slug: hollande-n-applique-pas-son-programme-antinucleaire
 titre: Hollande n’applique pas son programme antinucléaire
-resume: En 2012, François Hollande renonce à appliquer le volet antinucléaire de son accord avec Europe Écologie-Les Verts. En préservant les équipes, les budgets et l’outil industriel, il donne à la France les moyens de mieux traverser la crise d’Areva et les arrêts pour corrosion des années 2020.
-date_divergence: '2012'
-precision_date: annee
+resume: Le 18 juin 2012, François Hollande renonce au calendrier de fermetures nucléaires et protège les compétences
+  de la filière. Dix ans de continuité industrielle amortissent la crise électrique de 2022, au prix d’une transition
+  plus centralisée et d’une rupture durable avec les écologistes.
+date_divergence: '2012-06-18'
+precision_date: jour
 lieux_divergence:
 - nom: Palais de l’Élysée, Paris, France
-  latitude: 48.8706
-  longitude: 2.3169
+  latitude: 48.8703
+  longitude: 2.3164
 entites:
   personnages:
   - François Hollande
+  - Jean-Marc Ayrault
+  - Cécile Duflot
+  - Arnaud Montebourg
+  - Ségolène Royal
+  - Emmanuel Macron
+  - Pierre-Franck Chevet
+  - Bernard Doroszczuk
+  - Claire Vignal
+  - Malik Bensaïd
+  - Anne Kieffer
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'En 2012, François Hollande choisit de ne pas appliquer le volet antinucléaire de son accord électoral avec Europe Écologie-Les Verts. Il maintient l’objectif de baisse des émissions et développe les énergies renouvelables, mais refuse de traiter le nucléaire civil comme une filière à laisser dépérir : pas de fermeture anticipée décidée pour satisfaire un calendrier politique, pas de désarmement des équipes de recherche, pas de formation technique abandonnée avant qu’une relève industrielle existe.
+premisse_complete: 'Le 18 juin 2012, lors d’un arbitrage fictif à l’Élysée, François Hollande décide de ne pas traduire
+  l’accord électoral avec EELV en calendrier de fermetures anticipées. Il maintient les objectifs climatiques et
+  les renouvelables, mais impose un examen des compétences perdues avant toute suppression d’équipe nucléaire civile.
+  Les ministres écologistes quittent le gouvernement ; Jean-Marc Ayrault prépare un programme de recherche, de formation
+  et de soutien conditionnel aux fournisseurs, lancé en 2013.
 
 
-  Cette décision ne rend ni Areva prospère ni l’EPR de Flamanville facile. La crise financière et industrielle de 2015 éclate tout de même. Mais l’État l’aborde comme une crise de continuité nationale : il consolide l’entreprise, sécurise la chaîne des fournisseurs et protège les équipes dont les compétences paraissent les moins immédiatement rentables. Au CEA, les spécialistes de la corrosion, des matériaux, de la sûreté et du cycle du combustible restent rattachés à un programme nucléaire civil doté d’objectifs et de débouchés, plutôt que d’être dispersés entre des équipes d’énergies alternatives.
+  La crise d’Areva, les défauts de Flamanville et les irrégularités du Creusot surviennent néanmoins. L’État accompagne
+  la restructuration de garanties sur les capacités industrielles sans soustraire les installations aux exigences
+  de sûreté. Fessenheim poursuit son exploitation sous prescriptions ; la loi alternative de 2015 écarte le quota
+  de 50 % nucléaire et le plafond de capacité. Macron prolonge cette politique, tandis qu’ASTRID reste sans chantier
+  de démonstrateur mais conserve un programme expérimental limité.
 
 
-  La différence se mesure aussi dans les parcours individuels. Une thèse sur la corrosion ou la maintenance des installations n’est plus une formation publique sans emploi correspondant ; elle devient l’un des points d’appui de la remise à niveau du parc. La France ne sauve pas seulement des réacteurs : elle conserve des ateliers, des laboratoires, des filières d’apprentissage et la mémoire professionnelle qui permet de diagnostiquer une anomalie avant qu’elle ne devienne une crise.
+  Les parcours fictifs de Claire Vignal, chercheuse, de Malik Bensaïd, soudeur, et d’Anne Kieffer, élue alsacienne,
+  montrent les effets et les coûts de cette continuité. Face à la pandémie puis à la corrosion sous contrainte révélée
+  fin 2021, les laboratoires et les équipes disponibles réduisent certains délais de diagnostic et de réparation,
+  sans anticiper miraculeusement les défauts ni abréger les contrôles indispensables.
 
 
-  Lorsque les défauts de corrosion sous contrainte immobilisent une partie du parc au début des années 2020, ils demeurent graves. Mais les équipes disponibles, les capacités d’expertise et une maintenance anticipée réduisent la durée des arrêts. L’hiver de tension électrique ne se traduit pas par des coupures pour les ménages ni par une dépendance improvisée aux importations et aux centrales fossiles. Le conflit se déplace alors : la France a préservé une souveraineté énergétique coûteuse et centralisée, mais doit répondre à ceux qui lui reprochent d’avoir consacré cet effort au nucléaire plutôt qu’à une transition plus distribuée.'
+  Le récit retient environ 310 TWh nucléaires en 2022, hypothèse narrative qui rapproche les échanges annuels de
+  l’équilibre sans abolir les importations horaires, le gaz ou la sobriété. L’hiver alternatif se déroule sans délestages
+  des ménages, comme l’hiver historique : le gain porte sur les marges et les ajustements évités. Au 31 décembre
+  2024, les métiers et une capacité électrique bas carbone sont mieux préservés, mais les prix européens, la dette,
+  les déchets et le renouvellement du parc demeurent. La centralisation des moyens autour d’EDF public nourrit le
+  conflit avec les collectivités et les acteurs de la rénovation et des énergies distribuées.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XII
   periode: La France des années 2010
   plausibilite: historique
-  echelle: europeenne
+  echelle: francaise
   dominantes:
   - politique
   - economique
+  - sociale
   - scientifique
   - infrastructurelle
   tonalites:
@@ -45,3 +74,20 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+notes_conception: La date du 18 juin 2012 est celle de la réunion fictive explicitement datée au chapitre I, non
+  celle d’un arbitrage historique attesté. Les 300 millions d’euros annuels et les 310 TWh de 2022 sont des hypothèses
+  narratives, non des résultats de simulation. Claire Vignal, Malik Bensaïd et Anne Kieffer sont fictifs. Le CEA
+  conserve historiquement des recherches nucléaires civiles après son changement de nom de 2010.
+editorial:
+  question_centrale: Que gagne un pays en finançant les compétences dont la crise n’a pas encore révélé le prix
+    ?
+  singularite: La bifurcation se mesure dans les délais de diagnostic, les transmissions de dossiers et les apprentissages,
+    à travers une chercheuse, un soudeur et une élue locale ; elle ne supprime ni les défauts industriels ni le
+    choc des prix.
+  conflit_structurant: La continuité nucléaire protège des métiers et des marges électriques, mais concentre l’argent
+    et la décision autour de l’État et d’EDF, face aux exigences de sûreté, à la parole électorale et aux transitions
+    locales.
+  motifs:
+  - gardien-de-continuite
+  - idee-devenue-institution
+  - centre-contre-peripherie
