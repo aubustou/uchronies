@@ -22,6 +22,6 @@ La réunion du 18 juin 2012 à l’Élysée est une scène fictive explicitement
 
 ## Personnages et portée documentaire
 
-Claire Vignal, Malik Bensaïd et Anne Kieffer sont fictifs et ne représentent pas des témoignages. Les responsables réels servent de points d’appui historiques ; leurs décisions après la divergence sont inventées. Les liens biographiques sont fournis par le référentiel des personnages. L’URL Wikipédia française de Bernard Doroszczuk reste à confirmer : son ouverture n’a pas abouti pendant cette vérification.
+Florian Muller, Malik Bensaïd et Anne Kieffer sont fictifs et ne représentent pas des témoignages. Les responsables réels servent de points d’appui historiques ; leurs décisions après la divergence sont inventées. Les liens biographiques sont fournis par le référentiel des personnages.
 
 Références consultées le 7 septembre 2026.

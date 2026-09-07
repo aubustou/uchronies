@@ -21,7 +21,7 @@ entites:
   - Emmanuel Macron
   - Pierre-Franck Chevet
   - Bernard Doroszczuk
-  - Claire Vignal
+  - Florian Muller
   - Malik Bensaïd
   - Anne Kieffer
 source_idee:
@@ -41,7 +41,7 @@ premisse_complete: 'Le 18 juin 2012, lors d’un arbitrage fictif à l’Élysé
   de démonstrateur mais conserve un programme expérimental limité.
 
 
-  Les parcours fictifs de Claire Vignal, chercheuse, de Malik Bensaïd, soudeur, et d’Anne Kieffer, élue alsacienne,
+  Les parcours fictifs de Florian Muller, chercheur, de Malik Bensaïd, soudeur, et d’Anne Kieffer, élue alsacienne,
   montrent les effets et les coûts de cette continuité. Face à la pandémie puis à la corrosion sous contrainte révélée
   fin 2021, les laboratoires et les équipes disponibles réduisent certains délais de diagnostic et de réparation,
   sans anticiper miraculeusement les défauts ni abréger les contrôles indispensables.
@@ -76,13 +76,13 @@ relations:
   scenarios_apparentes: []
 notes_conception: La date du 18 juin 2012 est celle de la réunion fictive explicitement datée au chapitre I, non
   celle d’un arbitrage historique attesté. Les 300 millions d’euros annuels et les 310 TWh de 2022 sont des hypothèses
-  narratives, non des résultats de simulation. Claire Vignal, Malik Bensaïd et Anne Kieffer sont fictifs. Le CEA
+  narratives, non des résultats de simulation. Florian Muller, Malik Bensaïd et Anne Kieffer sont fictifs. Le CEA
   conserve historiquement des recherches nucléaires civiles après son changement de nom de 2010.
 editorial:
   question_centrale: Que gagne un pays en finançant les compétences dont la crise n’a pas encore révélé le prix
     ?
   singularite: La bifurcation se mesure dans les délais de diagnostic, les transmissions de dossiers et les apprentissages,
-    à travers une chercheuse, un soudeur et une élue locale ; elle ne supprime ni les défauts industriels ni le
+    à travers un chercheur, un soudeur et une élue locale ; elle ne supprime ni les défauts industriels ni le
     choc des prix.
   conflit_structurant: La continuité nucléaire protège des métiers et des marges électriques, mais concentre l’argent
     et la décision autour de l’État et d’EDF, face aux exigences de sûreté, à la parole électorale et aux transitions

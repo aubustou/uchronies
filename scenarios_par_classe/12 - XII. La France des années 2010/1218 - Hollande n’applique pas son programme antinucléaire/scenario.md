@@ -15,7 +15,7 @@ Elle engage pourtant l'État au-delà du mandat présidentiel, parce qu'un appre
 Elle distribue aussi des avantages durables à certains territoires et laisse d'autres attendre leur transition.
 
 Les responsables publics nommés dans le récit appartiennent à l'histoire réelle ; leurs arbitrages après la divergence relèvent de cette branche.
-Claire Vignal, chercheuse, Malik Bensaïd, soudeur, et Anne Kieffer, élue municipale alsacienne, sont des personnages fictifs.
+Florian Muller, chercheur, Malik Bensaïd, soudeur, et Anne Kieffer, élue municipale alsacienne, sont des personnages fictifs.
 Leurs parcours incarnent des mécanismes professionnels et politiques, sans prétendre restituer des témoignages.
 
 Les crédits, les contrats et les résultats électriques propres à cette branche sont des hypothèses narratives.
@@ -112,17 +112,17 @@ Cette enveloppe fictive s'ajoute aux dépenses ordinaires ; elle ne finance ni l
 
 ## Le laboratoire qui reçoit une échéance
 
-À Saclay, Claire Vignal commence une thèse sur le comportement d'aciers inoxydables en milieu représentatif de circuits nucléaires.
+À Saclay, Florian Muller commence une thèse sur le comportement d'aciers inoxydables en milieu représentatif de circuits nucléaires.
 Son directeur lui interdit de vendre son sujet comme la solution à toutes les formes de corrosion.
-Elle travaille sur une famille de mécanismes, avec des éprouvettes et des conditions expérimentales dont les limites doivent rester visibles.
+Il travaille sur une famille de mécanismes, avec des éprouvettes et des conditions expérimentales dont les limites doivent rester visibles.
 
 L'effet de l'arbitrage présidentiel arrive sous la forme d'une convention de plusieurs années.
 Un banc d'essai reste ouvert, un technicien est remplacé et les résultats doivent alimenter une base utilisable par les ingénieries de maintenance.
 Le laboratoire conserve aussi le temps de publier des résultats négatifs.
 
-Claire voit pour la première fois un débouché correspondant précisément à sa formation.
+Florian voit pour la première fois un débouché correspondant précisément à sa formation.
 Il ne s'agit pas d'une titularisation promise avant sa soutenance, mais d'un poste d'ingénierie annoncé avec un financement et un employeur possibles.
-Elle peut choisir cette spécialité sans supposer qu'elle devra ensuite expliquer ailleurs pourquoi elle l'abandonne.
+Il peut choisir cette spécialité sans supposer qu'il devra ensuite expliquer ailleurs pourquoi il l'abandonne.
 
 ## L'atelier et le délai
 
@@ -330,19 +330,19 @@ Les syndicats soutiennent la survie de l'usine et refusent que tous les salarié
 Les associations demandent pourquoi les clients et les contrôleurs n'ont pas détecté plus tôt les écarts.
 Le sauvetage industriel devient une affaire de responsabilité institutionnelle, au-delà des compétences individuelles.
 
-## La soutenance de Claire
+## La soutenance de Florian
 
-Claire soutient sa thèse en 2016 devant un jury qui discute longuement les limites de ses essais accélérés.
-Elle sait mesurer une sensibilité dans des conditions données ; elle ne peut annoncer la date de fissuration d'une tuyauterie en service.
+Florian soutient sa thèse en 2016 devant un jury qui discute longuement les limites de ses essais accélérés.
+Il sait mesurer une sensibilité dans des conditions données ; il ne peut annoncer la date de fissuration d'une tuyauterie en service.
 Sa conclusion conserve cette incertitude au lieu de promettre une surveillance universelle.
 
 Une ingénierie travaillant avec EDF lui propose un poste consacré au vieillissement et aux méthodes d'inspection.
 Le recrutement découle d'un plan de charge préparé trois ans auparavant.
-Elle rejoint une équipe où un spécialiste proche de la retraite dispose de temps pour lui transmettre ses dossiers.
+Il rejoint une équipe où un spécialiste proche de la retraite dispose de temps pour lui transmettre ses dossiers.
 
 Le transfert ne consiste pas en une cérémonie ou une série de diapositives.
 Ils reprennent ensemble des résultats anciens, identifient les changements de méthode et retrouvent des pièces dont les références ont évolué.
-Claire comprend pourquoi une base de données peut être complète et néanmoins inutilisable sans quelqu'un qui en connaît l'histoire.
+Florian comprend pourquoi une base de données peut être complète et néanmoins inutilisable sans quelqu'un qui en connaît l'histoire.
 
 ## La formation n'efface pas l'usure
 
@@ -460,20 +460,20 @@ Des mécanismes connus en métallurgie peuvent rester inattendus dans une config
 
 Dans l'histoire réelle, les expertises de tuyauteries déposées à Civaux 1 révèlent fin 2021 une corrosion sous contrainte inattendue à proximité de soudures.
 L'ASN reçoit l'information d'EDF le 15 décembre 2021 ; les investigations concernent ensuite plusieurs réacteurs.
-Le récit conserve cet ordre d'apparition, plutôt que d'inventer une découverte salvatrice dix ans plus tôt. [Chronologie publiée par l'autorité de sûreté](https://nuclear-safety.asn.fr/l-asn-informe/actualites/phenomene-de-corrosion-sous-contrainte-detecte-sur-certains-reacteurs).
+Le récit conserve cet ordre d'apparition, plutôt que d'inventer une découverte salvatrice dix ans plus tôt. [Chronologie publiée par l'autorité de sûreté](https://reglementation-controle.asnr.fr/information/archives-des-actualites/phenomene-de-corrosion-sous-contrainte-detecte-sur-certains-reacteurs).
 
-Claire reçoit une demande de comparaison entre des prélèvements et des résultats anciens.
-Elle ne reconnaît pas immédiatement une solution ; elle sait quels essais ne permettent pas encore de conclure.
-Elle retrouve en deux jours le spécialiste et les données dont une équipe dispersée aurait pu chercher la trace pendant des semaines.
+Florian reçoit une demande de comparaison entre des prélèvements et des résultats anciens.
+Il ne reconnaît pas immédiatement une solution ; il sait quels essais ne permettent pas encore de conclure.
+Il retrouve en deux jours le spécialiste et les données dont une équipe dispersée aurait pu chercher la trace pendant des semaines.
 
 ### L'appel avant les vacances
 
-À la fin de décembre, elle annonce à sa famille qu'elle annule une partie de son congé.
+À la fin de décembre, il annonce à sa famille qu'il annule une partie de son congé.
 Le travail exige des métallurgistes, des ingénieurs de circuits, des spécialistes des contrôles et des équipes capables de préparer les interventions.
 Aucun de ces métiers ne remplace les autres.
 
 Le directeur du projet demande une date de retour en service.
-Claire lui donne une succession d'étapes et les critères qui permettront de passer de l'une à l'autre.
+Florian lui donne une succession d'étapes et les critères qui permettront de passer de l'une à l'autre.
 Pour une fois, le budget autorise cette réponse à devenir un planning de travail plutôt qu'un constat d'impuissance.
 
 # IX. 2022 — Réparer sans apprendre tout depuis le début
@@ -502,12 +502,12 @@ La qualification d'un procédé conserve sa durée incompressible d'essais et d'
 La branche gagne surtout sur les files d'attente entre opérations, sur les reprises de dossiers et sur le nombre de chantiers menés simultanément.
 Quelques réparations restent longues malgré tout, parce que l'accès ou les résultats de contrôle imposent de recommencer.
 
-Claire travaille dans une cellule d'expertise associant plusieurs organismes sans fusionner leurs responsabilités.
+Florian travaille dans une cellule d'expertise associant plusieurs organismes sans fusionner leurs responsabilités.
 L'IRSN examine les éléments utiles à son appui technique de l'ASN ; EDF reste responsable de ses démonstrations et de ses interventions.
 Le CEA apporte des capacités expérimentales et des connaissances qui ne valent pas autorisation de redémarrer.
 
 Une équipe propose de généraliser un résultat obtenu sur un échantillon à une famille plus large.
-Claire et un collègue demandent des essais complémentaires sur une condition différente.
+Florian et un collègue demandent des essais complémentaires sur une condition différente.
 Le retard décidé ce jour-là empêche de transformer la meilleure disponibilité des experts en empressement collectif.
 
 ## L'atelier sous tension
@@ -624,9 +624,9 @@ Elle formule une question que le succès industriel a rendue plus visible : qui 
 
 ## La recherche sous contrat
 
-Claire devient responsable d'un petit groupe et passe davantage de temps à négocier des programmes.
+Florian devient responsable d'un petit groupe et passe davantage de temps à négocier des programmes.
 Les débouchés industriels sécurisent les emplois, mais les travaux faciles à rattacher à une échéance de maintenance captent l'attention.
-Elle doit défendre une expérience dont les résultats ne modifieront peut-être aucune intervention avant dix ans.
+Il doit défendre une expérience dont les résultats ne modifieront peut-être aucune intervention avant dix ans.
 
 La continuité peut ainsi produire sa propre étroitesse.
 En protégeant les connaissances immédiatement reconnues comme stratégiques, l'État risque de négliger celles dont personne ne sait encore expliquer l'utilité.
@@ -718,7 +718,7 @@ Les bassins nucléaires ont conservé des emplois, des ateliers et des formation
 Les salariés ne partagent pas tous le même statut ni la même sécurité professionnelle.
 Les sous-traitants restent les premiers exposés lorsque les calendriers glissent.
 
-Claire dispose d'une équipe et d'un programme civil qui donnent un sens cumulatif à ses recherches.
+Florian dispose d'une équipe et d'un programme civil qui donnent un sens cumulatif à ses recherches.
 Malik transmet un métier dont les débouchés existent au-delà de la prochaine campagne d'arrêts.
 Anne voit fonctionner la centrale et les panneaux de l'école, sans considérer que l'un autorise à négliger les autres besoins de sa commune.
 
@@ -766,6 +766,6 @@ Elle a déformé sa transition en donnant aux institutions capables de durer un 
 Cette inertie a protégé des compétences précieuses et parfois des habitudes contestables.
 Les contrôles, les oppositions et les initiatives locales ont empêché qu'une réussite technique vaille absolution générale.
 
-Le 31 décembre, Claire quitte son bureau après avoir transmis une note à l'équipe qui assurera la permanence.
+Le 31 décembre, Florian quitte son bureau après avoir transmis une note à l'équipe qui assurera la permanence.
 Le document distingue les résultats acquis, les hypothèses et les vérifications encore nécessaires.
 Quelqu'un sera là pour le lire, et saura à qui téléphoner : c'est peu pour une promesse présidentielle, et beaucoup pour une installation qui doit continuer à fonctionner.
