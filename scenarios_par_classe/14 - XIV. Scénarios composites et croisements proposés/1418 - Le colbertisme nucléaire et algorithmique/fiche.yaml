@@ -2,52 +2,48 @@ schema_version: 2
 numero: '1418'
 slug: le-colbertisme-nucleaire-et-algorithmique
 titre: Le colbertisme nucléaire et algorithmique
-resume: EDF, les centres de calcul et une intelligence artificielle administrative fusionnent dans un grand système public. La France devient une puissance énergétique, numérique et bureaucratique gouvernant en temps réel par modèles prédictifs.
+resume: >-
+  En 2022, une majorité présidentielle plus solide transforme la relance nucléaire
+  en plan de souveraineté industrielle : réacteurs prolongés, réseau renforcé et
+  capacité publique de calcul. Dans les années 2030, la France vend une électricité
+  pilotable et du calcul vérifiable à l’Europe, au prix de conflits sur l’argent
+  public, les territoires et le pouvoir des modèles.
 date_divergence: '2022'
-entites:
-  personnages:
-  - Jean-Baptiste Colbert
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'La relance nucléaire annoncée autour de six EPR2 est considérablement accélérée : procédures d’urgence, financement public massif, réouverture des filières techniques et multiplication des petits réacteurs. ([vie-publique.fr](https://www.vie-publique.fr/lettre_essentiel/9?utm_source=chatgpt.com))
+premisse_complete: >-
+  Au lendemain de sa réélection de 2022, Emmanuel Macron obtient cette fois une
+  courte majorité absolue. L'invasion russe de l'Ukraine, la crise des prix de
+  l'énergie et les retards du parc nucléaire lui permettent de faire voter dès
+  l'été une loi de souveraineté de puissance. Elle ne promet pas seulement six
+  EPR2 : elle finance la prolongation des réacteurs existants, la reconstitution
+  des compétences, les lignes à très haute tension et des contrats d'électricité
+  de long terme pour les activités stratégiques.
 
+  Le calcul entre dans le dispositif par une décision plus modeste, mais
+  décisive. L'État crée une agence qui associe EDF, RTE, le CEA, Inria, les
+  universités et les industriels : elle réserve une part de la capacité électrique
+  et de supercalcul à des centres de données implantés près du réseau, à condition
+  que leurs infrastructures puissent être auditées et réquisitionnées en cas de
+  crise. Ce n'est pas une fusion improbable d'EDF et des entreprises du numérique,
+  mais une politique d'achats, de tarifs et de commandes publiques qui donne un
+  client certain aux deux filières.
 
-  L’électricité abondante attire les centres de données, les fabricants de semi-conducteurs, les usines automatisées et les laboratoires d’intelligence artificielle.
+  Dans les années 2030, alors que plusieurs voisins européens manquent à la fois
+  d'électricité pilotable et de capacité de calcul, la France propose un couple
+  exportable : énergie bas-carbone garantie et services de calcul certifiés. Les
+  modèles prédictifs aident à équilibrer le réseau, prévoir les besoins en eau,
+  organiser les stocks et simuler les politiques publiques ; ils ne rendent pas
+  eux-mêmes les décisions individuelles. Leur généralisation ouvre pourtant un
+  conflit durable entre efficacité administrative, contrôle démocratique,
+  contraintes écologiques locales et règles européennes sur les aides d'État.
 
-
-  EDF fusionne avec plusieurs entreprises numériques et devient le cœur d’un conglomérat public : énergie, cloud, calcul scientifique, réseaux et intelligence artificielle souveraine.
-
-
-  La puissance française repose désormais sur une équation simple : **les autres Européens produisent des données ; la France fournit l’électricité et les machines qui les pensent**.
-
-
-  Le résultat ressemble au vieux colbertisme, mais avec des réacteurs, des centres de calcul enterrés et une administration gouvernant en temps réel par modèles prédictifs.
-
-
-  ### Les plus riches à développer
-
-
-  Les quatre pistes les plus fécondes sont probablement :
-
-
-  1. **La dissolution détruit la Ve République**, parce qu’elle prolonge directement les fragilités institutionnelles apparues en 2024.
-
-  2. **La France fédérale issue de la Nouvelle-Calédonie**, qui inverse complètement le jacobinisme historique.
-
-  3. **L’État-condottiere né de la guerre en Ukraine**, dans la continuité de ton idée d’une France compensant ses faiblesses par une efficacité militaire disproportionnée.
-
-  4. **Le colbertisme nucléaire et algorithmique**, version crédible du de Gaullepunk : EDF alimente une intelligence administrative souveraine qui transforme la France en puissance de calcul.
-
-
-  ---
-
-
-  # X. Scénario développé : La Fronde occidentale de 2026
-
-
-  Oui. Et ce serait même une excellente **seizième divergence**, parce qu’une fronde anti-américaine pourrait agréger des groupes français qui se détestent habituellement.'
+  Le vieux colbertisme renaît donc moins comme une machine toute-puissante que
+  comme un État qui fait de l'électricité, du réseau et du calcul des
+  infrastructures communes — et qui doit répondre publiquement de la manière
+  dont il les gouverne.
 publication:
   format: premisse
   statut: a_developper
