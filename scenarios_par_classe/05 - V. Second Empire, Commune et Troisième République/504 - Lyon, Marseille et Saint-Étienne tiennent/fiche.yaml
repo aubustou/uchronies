@@ -2,37 +2,56 @@ schema_version: 2
 numero: '504'
 slug: lyon-marseille-et-saint-etienne-tiennent
 titre: Lyon, Marseille et Saint-Étienne tiennent
-resume: 'Les soulèvements de province ne sont pas écrasés. Paris n’est plus isolé : une fédération révolutionnaire réunit plusieurs grandes villes industrielles.'
-date_divergence: '1871'
-precision_date: annee
+resume: La coordination précoce des insurrections de Lyon, Marseille et Saint-Étienne oblige Versailles à négocier une République où les villes deviennent des pouvoirs durables.
+date_divergence: '1871-03-23'
+precision_date: jour
 lieux_divergence:
-- nom: Lyon, France
-  latitude: 45.764
-  longitude: 4.8357
-- nom: Marseille, France
-  latitude: 43.2965
-  longitude: 5.3698
-- nom: Saint-Étienne, France
-  latitude: 45.4397
-  longitude: 4.3872
+- nom: Hôtel de Ville de Lyon, France
+  latitude: 45.7673
+  longitude: 4.8343
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Les soulèvements communaux de province ne sont pas écrasés. Paris n’est plus isolé : une fédération révolutionnaire se forme entre les grandes villes industrielles.
-
-
-  La guerre civile devient nationale. Versailles contrôle les campagnes, les ports de l’Ouest et une partie du Nord ; les communards contrôlent plusieurs centres industriels et ferroviaires.
-
-
-  La France se partage entre une **République rurale conservatrice** et une **Fédération des communes urbaines**, chacune prétendant être la seule république légitime.'
+premisse_complete: >-
+  Le 23 mars 1871, la commission lyonnaise conserve les télégraphes et les gares
+  assez longtemps pour coordonner Lyon, Marseille et Saint-Étienne. La chute de
+  Paris ne suffit plus à ramener l'ordre : les grandes villes industrielles
+  négocient avec Versailles une autonomie qui finit par transformer durablement
+  la République française.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: V
   periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - sociale
+  - institutionnelle
+  - infrastructurelle
+  tonalites:
+  - ambigue
+  - tragique
+entites:
+  personnages:
+  - Adolphe Thiers
+  - Auguste Blanqui
+  - Gaston Crémieux
+  - Otto von Bismarck
+  - Patrice de Mac Mahon
+editorial:
+  question_centrale: Une République peut-elle rester une lorsqu'elle doit négocier durablement avec ses grandes villes ?
+  singularite: La divergence tient à la continuité d'un réseau télégraphique et ferroviaire, non à une victoire militaire des communards.
+  conflit_structurant: Les villes gagnent des contre-pouvoirs en acceptant de transformer la révolution en administration.
+  motifs:
+  - centre-contre-peripherie
+  - confederation-instable
+  - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
   scenarios_apparentes: []
+apport_original: Le scénario suit la matérialité des télégraphes, des gares, du charbon et du port pour raconter une fédéralisation négociée plutôt qu'une Commune victorieuse par miracle.
