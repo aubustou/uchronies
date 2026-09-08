@@ -1,0 +1,8 @@
+- Archives de Paris, « [La Semaine sanglante](https://archives.paris.fr/offre-culturelle/expositions-virtuelles/la-commune-de-paris/la-semaine-sanglante) », exposition virtuelle sur la reprise de Paris, le blocus et les combats de mai 1871, consulté le 8 septembre 2026.
+- Archives de Paris, « [Commune de Paris](https://archives.paris.fr/recherches/presentation-des-fonds/administration-communale/commune-de-paris) », présentation des fonds conservés, de leur dispersion et de leur destruction partielle, consultée le 8 septembre 2026.
+- Bibliothèque nationale de France, « [Commémorer la Commune de Paris](https://www.bnf.fr/fr/commemorer-la-commune-de-paris) », présentation des collections imprimées, de l’enquête parlementaire et des sources iconographiques, consultée le 8 septembre 2026.
+- Assemblée nationale, « [Léon Gambetta, 21 juin 1880](https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/leon-gambetta-21-juin-1880) », discours en faveur de l’amnistie totale des communards.
+- Paris Musées, « [Commune de Paris / 1871](https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/commune-de-paris-1871-4) », album photographique de 1871 conservé au musée Carnavalet, consulté le 8 septembre 2026.
+- John Merriman, [*Massacre: The Life and Death of the Paris Commune*](https://yalebooks.yale.edu/book/9780300211214/massacre/), Yale University Press, 2014.
+
+La commission des doubles, les Dossiers de Paris, l’amnistie anticipée de 1877 et toute la chronologie ultérieure sont des éléments de fiction. Les fonds, les circulations de l’exil, les procès et les débats mémoriels réels servent ici de contraintes pour construire une divergence limitée.
