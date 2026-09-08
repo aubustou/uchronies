@@ -264,6 +264,9 @@ classement:
   tonalites:
     - ambigue
     - epique
+editorial:
+  motifs:
+    - centre-contre-peripherie
 relations:
   variantes: []
   scenarios_apparentes: []
