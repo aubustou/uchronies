@@ -2,28 +2,71 @@ schema_version: 2
 numero: '1018'
 slug: la-poste-invente-le-transformer
 titre: La Poste invente le Transformer
-resume: Au début des années 1990, les recherches de La Poste sur la lecture automatique des adresses débouchent sur une architecture d’attention capable de relier tous les caractères d’une enveloppe.
+resume: >-
+  En 1993, un laboratoire de La Poste formalise, pour lire les adresses
+  manuscrites, une attention globale qui préfigure le Transformer. Cette avance
+  fait naître une filière française du langage, partagée entre service public,
+  industrialisation et surveillance.
 date_divergence: '1993'
 precision_date: annee
 lieux_divergence:
-- nom: Paris, France
-  latitude: 48.8566
-  longitude: 2.3522
+  - nom: Paris, France
+    commune: Paris
+    pays: France
+    latitude: 48.8566
+    longitude: 2.3522
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'En 1993, les équipes de recherche de La Poste, confrontées aux adresses manuscrites, incomplètes ou mal réparties sur les enveloppes, cessent de traiter chaque caractère comme un signe isolé. Elles conçoivent un système qui compare simultanément chaque élément d’une adresse aux autres afin d’identifier les relations utiles : un code postal, une ville, une rue et un nom de destinataire. Elles l’appellent d’abord « mécanisme d’attention globale » ; son principe est celui du futur Transformer.
-
-
-  Les machines restent trop lentes et les données trop limitées pour produire dès cette époque des modèles de langage géants. Mais la découverte donne à La Poste et à l’industrie informatique française une avance conceptuelle inattendue dans la reconnaissance de texte, la traduction automatique et l’indexation documentaire. La question devient alors de savoir si l’administration sait transformer cette percée de laboratoire en filière technologique, avant que les entreprises américaines ne s’en emparent.'
+premisse_complete: >-
+  En 1993, Claire Vautrin, Amar Bensalem et Lucie Rigal conçoivent à La Poste
+  un mécanisme d’attention globale qui compare tous les fragments d’une adresse
+  avant de l’interpréter. Trop lent pour produire d’emblée des modèles de
+  langage géants, ce principe devient pourtant le socle d’une filière française
+  de reconnaissance documentaire, de traduction et d’intelligence artificielle,
+  dont chaque gain d’autonomie technique rouvre le conflit entre service public,
+  contrôle des citoyens et captation industrielle.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: X
   periode: La France des années 1990
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - institutionnelle
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Une invention née pour mieux acheminer une lettre peut-elle devenir une
+    infrastructure linguistique sans donner à l’État un nouvel instrument de
+    surveillance ?
+  singularite: >-
+    Le Transformer naît dans un centre de tri français : son histoire suit
+    moins le mythe d’un génie isolé que les compromis entre postiers,
+    chercheurs, agents publics et citoyens.
+  conflit_structurant: >-
+    Pour conserver l’avance conceptuelle de La Poste, la France doit ouvrir ses
+    méthodes et financer leur mise à l’échelle sans abandonner les données, les
+    travailleurs et les droits qui donnent un sens public à cette avance.
+  motifs:
+    - idee-devenue-institution
+    - etat-et-impossible
+    - gardien-de-continuite
+entites:
+  personnages:
+    - Claire Vautrin
+    - Amar Bensalem
+    - Lucie Rigal
+    - Michel Delaunay
+    - Élodie Marin
 relations:
   variantes: []
   scenarios_apparentes: []
