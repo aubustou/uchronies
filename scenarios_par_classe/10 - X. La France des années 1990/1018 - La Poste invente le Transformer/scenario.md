@@ -56,7 +56,7 @@ Les institutions, les contraintes techniques et les débats publics auxquels ils
 Dans un centre technique parisien de la Direction du Courrier, les ingénieurs disposent de caisses entières d’enveloppes anonymisées et d’un budget qui dépend de gains de productivité à démontrer.
 Chaque plis mal lu coûte peu pris isolément, mais des millions de petites hésitations finissent par désorganiser les tournées et par réclamer des opérateurs humains.
 
-Claire Vautrin, ingénieure en traitement du signal, dirige une équipe de douze personnes.
+Étienne Vautrin, ingénieur en traitement du signal, dirige une équipe de douze personnes.
 Son collègue Amar Bensalem, mathématicien recruté après une thèse sur les modèles probabilistes, s’occupe des logiciels qui attribuent des scores aux hypothèses de lecture.
 
 Lucie Rigal, ancienne factrice devenue spécialiste des adresses atypiques, passe ses journées à expliquer à des programmeurs pourquoi « Saint Martin » peut désigner une commune, une rue ou un destinataire.
@@ -74,10 +74,10 @@ Il leur demande un progrès mesurable, pas une théorie de plus.
 
 Le lendemain, 17 novembre 1993, Vautrin refuse de lancer une nouvelle campagne de réglage caractère par caractère.
 
-Sur un tableau blanc, elle dessine une adresse en cinq fragments et relie chacun de ces fragments à tous les autres par des flèches.
-Elle soutient que la machine ne doit pas d’abord décider si une forme est un « B » ou un « 8 ».
+Sur un tableau blanc, il dessine une adresse en cinq fragments et relie chacun de ces fragments à tous les autres par des flèches.
+Il soutient que la machine ne doit pas d’abord décider si une forme est un « B » ou un « 8 ».
 
-Elle doit se demander quelle lecture rend l’ensemble de l’enveloppe le plus cohérent : un code postal, une commune, une voie, un numéro et parfois un destinataire.
+Il doit se demander quelle lecture rend l’ensemble de l’enveloppe le plus cohérent : un code postal, une commune, une voie, un numéro et parfois un destinataire.
 Bensalem transforme la remarque en calcul.
 
 Il propose que chaque fragment porte trois descriptions numériques : ce qu’il cherche dans les autres, ce qu’il peut offrir comme indice et ce qu’il transmettrait si on l’écoutait.
@@ -161,7 +161,7 @@ Les agents sont méfiants.
 Ils entendent depuis des années que chaque innovation doit supprimer une table de tri, un poste de saisie ou une tournée.
 Vautrin se présente sans représentant de la direction et annonce que le prototype ne décidera pas de leurs horaires.
 
-Elle demande à trois volontaires de commenter les cas qu’il rate.
+Il demande à trois volontaires de commenter les cas qu’il rate.
 Le premier volontaire, Jean Lemoine, lui montre une enveloppe à destination de « La Motte-Chalancon ».
 
 Le système lit « La Motte », cherche une ville proche de Bordeaux et se trompe avec une assurance presque comique.
@@ -234,7 +234,7 @@ Le 18 septembre 1997, une réunion au ministère de l’Industrie réunit La Pos
 Le cabinet ministériel veut baptiser le programme et annoncer une « intelligence française de la langue ».
 
 Vautrin s’y oppose.
-Elle rappelle que leur système ne sait ni parler ni comprendre une phrase ordinaire.
+Il rappelle que leur système ne sait ni parler ni comprendre une phrase ordinaire.
 
 Il sait relier des fragments à l’intérieur d’une structure, et ce résultat dépend encore de bases de données humaines soigneusement entretenues.
 Son avertissement irrite les communicants, mais séduit une jeune conseillère, Élodie Marin.
@@ -304,9 +304,9 @@ Bensalem préfère « transformateur relationnel », car chaque passage transfor
 Le mot est accepté à l’intérieur du programme, puis raccourci en « transformeur » dans les comptes rendus mal relus.
 
 Vautrin corrige l’orthographe et garde « Transformer », malgré l’anglais qui gêne une partie de la direction.
-Elle ne sait pas encore que le terme sera repris dans d’autres laboratoires, jusqu’à devenir si général qu’il semblera avoir toujours existé.
+Il ne sait pas encore que le terme sera repris dans d’autres laboratoires, jusqu’à devenir si général qu’il semblera avoir toujours existé.
 
-Pour elle, en 1999, il désigne encore une pile de cartes électroniques qui fait trop de bruit dans une salle blanche.
+Pour lui, en 1999, il désigne encore une pile de cartes électroniques qui fait trop de bruit dans une salle blanche.
 ## Les premiers perdants
 
 L’automatisation accrue des plis difficiles rend une partie du travail de saisie moins centrale dans les centres de tri.
@@ -413,8 +413,8 @@ Sur un dossier de vingt pages ou une conversation entière, il devient prohibiti
 Les industriels concluent que le Transformer est une technologie de niche, utile aux formulaires mais incapable de concurrencer les modèles statistiques plus simples sur le langage courant.
 
 Vautrin refuse cette conclusion.
-Elle ne prétend pas que le coût disparaîtra.
-Elle finance plutôt des recherches sur des attentions locales, des résumés intermédiaires et des mécanismes qui ne regardent pas chaque mot avec la même intensité.
+Il ne prétend pas que le coût disparaîtra.
+Il finance plutôt des recherches sur des attentions locales, des résumés intermédiaires et des mécanismes qui ne regardent pas chaque mot avec la même intensité.
 
 Bensalem parle de « budget de regard ».
 Chaque modèle devra justifier où il dépense ses comparaisons, comme un centre de tri justifie où il place ses agents.
@@ -491,7 +491,7 @@ Des associations redoutent que les outils issus de La Poste alimentent des fichi
 Leurs craintes sont nourries par des présentations maladroites de fournisseurs qui promettent de détecter des « comportements atypiques » dans des documents.
 Vautrin témoigne devant une commission parlementaire.
 
-Elle explique qu’un modèle relationnel ne découvre pas une intention cachée.
+Il explique qu’un modèle relationnel ne découvre pas une intention cachée.
 Il calcule des proximités à partir de catégories, de textes et de décisions humaines, ce qui peut être précisément dangereux lorsque ces catégories sont mal choisies.
 
 La formule est reprise dans les journaux : « Une machine ne devine pas ; elle amplifie ce qu’on lui demande de regarder. »
@@ -739,12 +739,12 @@ Le modèle poursuit une phrase, résume un dossier et répond à des demandes si
 Il invente aussi des références, reproduit des préjugés présents dans ses corpus et donne parfois une réponse assurée à une question qu’il ne comprend pas.
 
 Vautrin, proche de la retraite, refuse de participer au lancement public.
-Elle dit que le vieux mécanisme d’attention est devenu assez puissant pour oublier qu’il n’était jamais qu’un calcul de relations.
+Il dit que le vieux mécanisme d’attention est devenu assez puissant pour oublier qu’il n’était jamais qu’un calcul de relations.
 
-La phrase est reprise contre elle par les partisans d’une pause.
-Elle ne demande pas l’arrêt.
+La phrase est reprise contre lui par les partisans d’une pause.
+Il ne demande pas l’arrêt.
 
-Elle réclame que les utilisateurs puissent distinguer une réponse sourcée, une synthèse probabiliste et une pure invention plausible.
+Il réclame que les utilisateurs puissent distinguer une réponse sourcée, une synthèse probabiliste et une pure invention plausible.
 Le consortium adopte des marqueurs de provenance pour les productions institutionnelles.
 
 Les médias privés les trouvent contraignants, mais les administrations et les éditeurs publics les imposent rapidement à leurs fournisseurs.
@@ -837,9 +837,9 @@ Le modèle qui lit l’enveloppe brune au siège de La Poste porte le nom de Rel
 Il est entraîné sur des documents autorisés, adapté aux annuaires actualisés et soumis à un contrôle humain lorsque son score tombe sous un seuil fixé par métier.
 
 La Poste traite plus vite les plis difficiles qu’en 1993 tout en employant encore des agents spécialisés pour les cas qui exigent un regard, une connaissance locale ou une décision de recours.
-Claire Vautrin, soixante-huit ans, a quitté la direction opérationnelle.
+Étienne Vautrin, soixante-huit ans, a quitté la direction opérationnelle.
 
-Elle préside bénévolement le comité historique de l’exposition et refuse les invitations aux cérémonies qui décrivent le Transformer comme une victoire individuelle.
+Il préside bénévolement le comité historique de l’exposition et refuse les invitations aux cérémonies qui décrivent le Transformer comme une victoire individuelle.
 Amar Bensalem dirige à Toulouse un laboratoire européen consacré aux modèles sobres.
 
 Lucie Rigal est devenue la voix la plus écoutée d’une association de travailleurs des services automatisés ; elle juge la loi de 2023 insuffisante, mais reconnaît qu’elle offre davantage que les promesses de 2000.

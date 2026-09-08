@@ -19,7 +19,7 @@ source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  En 1993, Claire Vautrin, Amar Bensalem et Lucie Rigal conçoivent à La Poste
+  En 1993, Étienne Vautrin, Amar Bensalem et Lucie Rigal conçoivent à La Poste
   un mécanisme d’attention globale qui compare tous les fragments d’une adresse
   avant de l’interpréter. Trop lent pour produire d’emblée des modèles de
   langage géants, ce principe devient pourtant le socle d’une filière française
@@ -62,7 +62,7 @@ editorial:
     - gardien-de-continuite
 entites:
   personnages:
-    - Claire Vautrin
+    - Étienne Vautrin
     - Amar Bensalem
     - Lucie Rigal
     - Michel Delaunay
