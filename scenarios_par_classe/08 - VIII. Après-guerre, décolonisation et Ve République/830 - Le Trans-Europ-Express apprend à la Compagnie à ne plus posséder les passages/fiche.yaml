@@ -1,0 +1,98 @@
+schema_version: 2
+numero: '830'
+slug: le-trans-europ-express-apprend-a-la-compagnie-a-ne-plus-posseder-les-passages
+titre: Le Trans-Europ-Express apprend à la Compagnie à ne plus posséder les passages
+resume: En 1954, la CGRM tente de faire du Trans-Europ-Express un canal terrestre européen. Les États refusent de lui céder les trains, mais lui confient les protocoles qui les font circuler.
+date_divergence: '1954-11'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En novembre 1954, la commission du Trans-Europ-Express réunie à La Haye accepte
+  que la Compagnie générale des routes mondiales étudie son projet. Frans den
+  Hollander y voit un moyen d'accélérer l'organisation du réseau ; les dirigeants
+  français de la CGRM y reconnaissent surtout un canal sur rails.
+
+  Ils proposent Europexpress, une société supranationale qui n'achèterait ni les
+  voies ni les gares, mais exploiterait les trains internationaux, vendrait les
+  billets, centraliserait les recettes et imposerait les normes techniques. Les
+  gouvernements hésitent assez longtemps pour que la nationalisation de Suez, en
+  1956, fracasse les certitudes de la compagnie au milieu des négociations.
+
+  En 1957, Paris, Bonn, Rome et leurs partenaires refusent finalement de déléguer
+  une part aussi visible de leur souveraineté ferroviaire. Le TEE naît comme dans
+  notre histoire d'une coopération entre réseaux nationaux. La CGRM obtient
+  cependant le secrétariat technique : règles de circulation transfrontalière,
+  réservation, compensation financière, télécommunications et ingénierie de
+  l'interopérabilité.
+
+  Cet échec apprend à la compagnie qu'elle peut tenir un passage sans en être
+  propriétaire. Lorsqu'elle perd Suez puis négocie la souveraineté panaméenne,
+  cette expérience européenne devient le laboratoire de la future Compagnie
+  universelle des infrastructures.
+notes_conception: |-
+  ## Place dans le cycle
+
+  Cette fiche est le jalon central du cycle *Du Panama à l’orbite* : Panama apprend
+  à la compagnie à **posséder** le passage ; le TEE à le **normaliser** ; Kourou à
+  le **fabriquer**. Elle doit préparer directement la doctrine de la CUI décrite
+  dans le scénario 514 et donner au scénario 1602 une généalogie technique plutôt
+  qu'une simple filiation nominale.
+
+  ## Nœud dramatique
+
+  Suez doit tomber au milieu du récit. Pendant que les administrateurs de la CGRM
+  négocient l'achat fonctionnel d'un réseau européen, Nasser nationalise le canal
+  qui fonde leur ancienne doctrine. Le conseil se partage entre les « canalistes »,
+  attachés aux concessions matérielles, et une génération plus jeune qui comprend
+  que les normes, les billets, les règlements et les compensations constituent un
+  pouvoir moins visible mais plus durable.
+
+  ## Garde-fous
+
+  Ne pas transformer le TEE en SNCF européenne : les États doivent conserver les
+  voies, les gares, le matériel et le visage public du réseau. Europexpress échoue
+  à devenir opérateur propriétaire. La victoire ambiguë de la CGRM est de recevoir
+  les fonctions périphériques dont personne ne mesure encore la portée stratégique.
+
+  ## Aboutissement
+
+  En 1957, la compagnie a perdu Suez et échoué à posséder le TEE ; c'est pourtant
+  peut-être l'année où elle se sauve. La CUI des années 1960 ne naît plus d'une
+  conversion soudaine : elle généralise sept années d'expérimentation européenne
+  sur les infrastructures sans propriété.
+lieux_divergence:
+  - nom: La Haye, Pays-Bas
+    latitude: 52.08
+    longitude: 4.30
+entites:
+  personnages:
+    - Frans den Hollander
+    - Gamal Abdel Nasser
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - infrastructurelle
+    - economique
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Peut-on contrôler un réseau international lorsque les États refusent qu'on le possède ?
+  singularite: La compagnie échoue à acheter le TEE mais découvre, dans les tâches réputées administratives, une souveraineté fonctionnelle.
+  conflit_structurant: Les États défendent la visibilité de leur souveraineté ferroviaire tout en confiant à une entreprise les protocoles qui rendent le réseau européen praticable.
+  motifs:
+    - empire-des-flux
+    - du-panama-a-l-orbite

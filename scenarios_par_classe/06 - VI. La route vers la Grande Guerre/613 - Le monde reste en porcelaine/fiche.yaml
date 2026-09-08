@@ -1,0 +1,269 @@
+schema_version: 2
+numero: '613'
+slug: le-monde-reste-en-porcelaine
+titre: Le monde reste en porcelaine
+resume: >-
+  L’échec collectif des résines phénoliques laisse la porcelaine dominer
+  l’électrification pendant quarante ans et donne à Limoges, avec Legrand, le
+  temps de devenir l’un des grands centres mondiaux de l’industrie électrique.
+date_divergence: '1907'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  **1907. Leo Baekeland échoue à transformer les résines phénol-formaldéhyde en matériau industriel fiable.**
+
+  Il n'est pas le seul à travailler sur le problème. Mais ses concurrents n'obtiennent pas davantage de résultats satisfaisants. Les premières résines sont cassantes, irrégulières, difficiles à mouler et trop capricieuses pour intéresser sérieusement l'industrie.
+
+  Une succession d'échecs techniques, de brevets sans débouchés et de petits accidents convainc progressivement les chimistes européens et américains que la piste des résines phénoliques est une impasse.
+
+  La bakélite n'apparaît pas.
+
+  Pendant près de quatre décennies, aucun autre plastique thermodurcissable ne parvient à la remplacer dans les usages où il faut combiner isolation électrique, résistance à la chaleur, dureté et fabrication en série.
+
+  L'électricité doit donc conquérir le monde avec les matériaux du XIXe siècle.
+
+  Le bois reste omniprésent dans les boîtiers. L'ébonite demeure indispensable. La gomme-laque conserve une valeur stratégique. Le verre et le métal occupent des niches auxquelles ils n'étaient pas destinés.
+
+  Mais surtout, partout où l'électricité exige un matériau isolant solide et incombustible, **la porcelaine règne**.
+
+  Prises, interrupteurs, coupe-circuits, douilles, borniers, tableaux électriques et appareils de télécommunication restent blancs, lourds, brillants et cassants.
+
+  Cette contrainte industrielle transforme une ville française en centre majeur de l'électrification mondiale : **Limoges**.
+
+  Lorsque Legrand se tourne vers l'appareillage électrique après la Première Guerre mondiale, l'entreprise possède exactement ce dont le monde a besoin : des fours, des ouvriers, une culture industrielle de la céramique et un accès à tout l'écosystème porcelainier limousin.
+
+  Dans notre histoire, les matières plastiques finissent par remplacer progressivement la porcelaine dans l'appareillage électrique.
+
+  Dans celle-ci, cette substitution n'arrive pas.
+
+  Legrand grandit avec l'électrification de la France, puis avec celle de l'Europe.
+
+  Dans les années 1920, l'entreprise devient un fournisseur majeur des compagnies électriques et des constructeurs.
+
+  Dans les années 1930, elle standardise des gammes entières d'appareillage en porcelaine. Autour de ses usines se développe une constellation de fabricants de céramiques techniques, de fours, d'émaux, d'isolateurs et de composants électrotechniques.
+
+  La guerre amplifie encore cette spécialisation. Armées, chemins de fer, télécommunications et industries de guerre consomment des quantités considérables de matériel électrique.
+
+  Puis vient la reconstruction.
+
+  L'Europe doit être câblée, équipée et électrifiée à une échelle sans précédent.
+
+  Legrand est prêt.
+
+  L'incendie de son usine en 1949, qui aurait pu détruire l'entreprise, devient au contraire son acte fondateur moderne. La direction choisit de ne plus reconstruire aucune activité liée à la porcelaine domestique.
+
+  Désormais, chaque four, chaque ingénieur et chaque investissement seront consacrés à l'électricité.
+
+  **Legrand devient l'empire de la porcelaine électrique.**
+
+  Dans les années 1950, son catalogue dépasse largement les interrupteurs et les prises. L'entreprise fabrique tableaux, isolateurs industriels, équipements de distribution, composants téléphoniques, pièces radioélectriques et céramiques techniques.
+
+  Limoges devient progressivement le centre mondial d'une industrie nouvelle.
+
+  Des écoles d'ingénieurs spécialisées apparaissent. Les laboratoires universitaires travaillent sur les diélectriques, les émaux, les céramiques haute température et les procédés de cuisson. EDF, les PTT, la SNCF et les grandes entreprises électromécaniques installent leurs bureaux d'études dans la région.
+
+  À l'étranger, on commence à parler du **« Limoges cluster »**.
+
+  Legrand rachète ses concurrents français, puis belges, italiens, suisses et allemands.
+
+  À la fin des années 1950, le groupe est devenu l'un des principaux équipementiers électriques mondiaux.
+
+  Puis, finalement, la chimie rattrape son retard.
+
+  De nouvelles résines apparaissent. Polyesters, époxydes et plastiques techniques permettent enfin de fabriquer des appareils plus légers, moins cassants et moins coûteux.
+
+  Beaucoup pensent que Legrand va disparaître avec la porcelaine.
+
+  Il se produit exactement l'inverse.
+
+  Quarante années de domination lui ont donné les réseaux de distribution, les brevets, les normes, les installateurs, les bureaux d'études et surtout le capital nécessaire pour acheter les entreprises qui maîtrisent les nouveaux matériaux.
+
+  Legrand abandonne progressivement la porcelaine sans abandonner le marché qu'elle lui avait permis de conquérir.
+
+  Dans les années 1970, le groupe est devenu quelque chose que notre monde n'a jamais connu : un conglomérat électrotechnique français comparable par son influence à Siemens, General Electric ou Philips.
+
+  Et Limoges, que l'histoire aurait pu laisser à l'écart des grands centres industriels européens, est devenue l'une des capitales technologiques du continent.
+
+  Le monde finit bien par entrer dans l'âge du plastique.
+
+  Mais pendant quarante ans, il aura été câblé par la porcelaine.
+
+  Et celui qui possédait la porcelaine aura eu le temps de posséder le reste.
+notes_conception: |-
+  ### Point de divergence
+
+  Le point de divergence doit rester **collectif plutôt qu'individuel**.
+
+  Faire simplement mourir Baekeland ou lui faire abandonner ses recherches ne suffit pas : plusieurs chimistes travaillent déjà sur les réactions entre phénol et formaldéhyde.
+
+  Le scénario suppose donc une série d'échecs convergents entre 1900 et 1910.
+
+  Baekeland ne trouve pas son procédé industriel. Ses concurrents obtiennent des matériaux médiocres. Quelques accidents ou échecs commerciaux achèvent de discréditer le domaine.
+
+  La recherche chimique se détourne alors des résines thermodurcissables au profit des dérivés de cellulose, du caoutchouc artificiel et d'autres familles de matériaux.
+
+  L'objectif n'est pas de rendre impossible la chimie des polymères, mais de lui faire perdre **une génération industrielle**.
+
+  ### Ne pas supprimer le plastique
+
+  Le scénario ne doit surtout pas devenir :
+
+  **« le monde sans plastique ».**
+
+  Le celluloïd, la galalithe et diverses matières cellulosiques continuent d'exister.
+
+  Le problème concerne principalement les applications nécessitant simultanément :
+
+  * une bonne isolation électrique ;
+  * une forte résistance thermique ;
+  * une certaine rigidité ;
+  * une faible inflammabilité ;
+  * la possibilité de fabriquer des pièces standardisées.
+
+  C'est cette niche immense que la porcelaine conserve.
+
+  ### Le paradoxe technologique
+
+  La civilisation doit continuer à progresser presque normalement.
+
+  Téléphones, radios, électroménager, automobile et électrification ne sont pas supprimés.
+
+  Ils sont simplement construits différemment.
+
+  Le monde des années 1920-1950 doit donc sembler légèrement archaïque à nos yeux :
+
+  bois verni, métal peint, verre, caoutchouc noir et surtout porcelaine blanche ou colorée.
+
+  Les appareils sont souvent plus lourds, plus volumineux et plus fragiles.
+
+  L'intérêt du scénario est précisément que **la différence est omniprésente sans être spectaculaire**.
+
+  ### Faire de Limoges un personnage
+
+  L'histoire ne doit pas seulement raconter Legrand.
+
+  Elle doit raconter **Limoges**.
+
+  La ville possède déjà une industrie porcelainière, des ouvriers qualifiés et un savoir-faire unique dans les fours, les pâtes et les émaux.
+
+  L'électrification transforme progressivement ce patrimoine artisanal et industriel en industrie de haute technologie.
+
+  Le parallèle avec la Silicon Valley doit rester implicite mais évident.
+
+  Autour de Legrand doivent apparaître :
+
+  fabricants de fours industriels, spécialistes des émaux techniques, entreprises d'isolateurs haute tension, fabricants de condensateurs, laboratoires de diélectriques et sous-traitants de l'industrie radioélectrique.
+
+  Limoges devient une ville d'ingénieurs autant qu'une ville de porcelainiers.
+
+  ### Legrand ne doit pas gagner par génie prophétique
+
+  Legrand ne doit pas être présenté comme une entreprise omnisciente.
+
+  Sa domination doit résulter d'un avantage historique banal devenu gigantesque.
+
+  L'entreprise était simplement **au bon endroit avec le bon matériau au moment où le monde s'électrifiait**.
+
+  Ce mécanisme rend son ascension plus crédible.
+
+  Ensuite seulement apparaissent les effets cumulatifs :
+
+  taille industrielle → standardisation → contrats publics → réseau commercial → acquisitions → recherche → domination.
+
+  ### 1949 comme second point de bascule
+
+  L'incendie historique de l'usine Legrand constitue un excellent moment dramatique.
+
+  Il faut le conserver.
+
+  Dans cette chronologie, la décision de reconstruire exclusivement pour l'appareillage électrique devient presque mythologique dans l'histoire du groupe.
+
+  Les biographies ultérieures des dirigeants parleront de **« la décision de 1949 »** comme du moment où Legrand a choisi de devenir un groupe industriel mondial.
+
+  ### Ne pas faire de Legrand un simple Schneider bis
+
+  Legrand doit conserver une identité propre.
+
+  Schneider reste davantage lié à l'industrie lourde, aux équipements de puissance et aux grandes infrastructures.
+
+  Legrand construit son empire à partir de **l'interface entre l'électricité et l'utilisateur** puis remonte progressivement vers les composants et les équipements industriels.
+
+  Son ADN demeure celui de l'appareillage et des matériaux isolants.
+
+  Même devenu gigantesque, le groupe doit rester identifiable.
+
+  ### L'arrivée tardive des polymères
+
+  Les nouveaux plastiques ne doivent pas provoquer l'effondrement de Legrand.
+
+  Ils constituent au contraire la dernière étape du scénario.
+
+  Legrand possède alors suffisamment de capitaux pour acheter les entreprises chimiques et électrotechniques qui maîtrisent les nouveaux matériaux.
+
+  Le groupe devient ainsi l'un des rares exemples d'une entreprise devenue surpuissante grâce à une technologie obsolète, puis ayant utilisé cette puissance pour contrôler la technologie qui la remplace.
+
+  C'est le principal paradoxe du scénario :
+
+  **la bakélite manquante ne condamne pas Legrand à la porcelaine ; elle lui donne quarante ans pour devenir trop gros pour être détruit par le plastique.**
+
+  ### Effets secondaires possibles
+
+  Le besoin massif de céramique technique peut avoir des conséquences inattendues.
+
+  La recherche française sur les matériaux céramiques est beaucoup plus importante.
+
+  Les premières industries électroniques françaises disposent d'un écosystème local performant pour les condensateurs, substrats et composants isolants.
+
+  Les recherches sur les céramiques haute température et piézoélectriques sont accélérées.
+
+  Limoges devient un centre majeur de l'électronique et des matériaux bien avant notre époque.
+
+  Legrand peut également développer très tôt des activités dans les télécommunications et l'électronique professionnelle.
+
+  À terme, il peut devenir un concurrent sérieux de Thomson, Philips ou Siemens sur certains marchés.
+
+  ### Limite à préserver
+
+  Il ne faut pas exagérer les conséquences militaires ou géopolitiques immédiates.
+
+  L'absence de bakélite complique l'industrie ; elle ne bloque ni la Première Guerre mondiale ni l'électrification.
+
+  Le scénario fonctionne mieux par **accumulation de contraintes et d'opportunités industrielles** que par effet papillon spectaculaire.
+
+  Sa force vient justement de sa banalité apparente.
+
+  Une résine synthétique manque.
+
+  Des interrupteurs restent en porcelaine.
+
+  Une ville de province devient un centre industriel mondial.
+
+  Et un fabricant limougeaud d'appareillage électrique finit par devenir l'un des plus puissants groupes industriels d'Europe.
+entites:
+  personnages:
+    - Leo Baekeland
+  organisations:
+    - Legrand
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - economique
+    - scientifique
+    - sociale
+    - culturelle
+  tonalites:
+    - ambigue
+    - epique
+relations:
+  variantes: []
+  scenarios_apparentes: []

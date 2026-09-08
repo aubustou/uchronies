@@ -483,6 +483,12 @@ Cette doctrine devient le fondement de la politique extérieure de la Ve Républ
 
 Privée du canal de Suez et contrainte de partager Panama, la CGRM se transforme.
 
+Cette transformation n'est pas née d'une seule négociation panaméenne. Dès 1954, la compagnie a tenté de faire du futur Trans-Europ-Express un **Europexpress** : une société supranationale qui exploiterait les trains internationaux, centraliserait les réservations et les recettes, et fixerait les normes communes. Elle imaginait un canal terrestre dont elle aurait possédé les règles autant que les convois.
+
+L'expérience tourne d'abord à l'échec. La nationalisation de Suez éclate pendant les discussions ; en 1957, les gouvernements européens refusent de céder à une compagnie internationale les trains qui entrent au cœur de leurs villes. Le TEE demeure une coopération de réseaux nationaux. Mais les États acceptent que la CGRM organise ce qu'ils considèrent alors comme de simples fonctions périphériques : règlements de circulation, télécommunications, réservations, compensation financière et ingénierie de l'interopérabilité.
+
+La leçon est décisive. La compagnie découvre qu'elle peut devenir indispensable à un passage sans le posséder matériellement. Le traité de Colón ne fait donc pas seulement perdre à la CGRM un corridor ; il confirme une doctrine expérimentée depuis sept ans en Europe.
+
 Elle investit dans :
 
 * les ports à conteneurs ;
