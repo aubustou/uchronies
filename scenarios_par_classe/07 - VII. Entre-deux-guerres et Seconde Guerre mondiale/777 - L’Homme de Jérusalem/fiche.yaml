@@ -1,0 +1,68 @@
+schema_version: 2
+numero: '777'
+slug: lhomme-de-jerusalem
+titre: L’Homme de Jérusalem
+resume: >-
+  À l’automne 1940, de Gaulle transfère le centre politique de la France libre
+  à Jérusalem, aux portes du Levant vichyste. La promesse abstraite de liberté
+  devient alors inséparable des souverainetés arabe, juive et syrienne.
+date_divergence: '1940-10'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  À l’automne 1940, plutôt que de conserver son centre politique à Londres, de Gaulle choisit Jérusalem. La Palestine sous mandat britannique offre une position à proximité immédiate de la Syrie et du Liban vichystes, de l’Égypte alliée et des routes impériales britanniques.
+
+  Une petite mission française y existe bientôt autour d’une radio, de services de renseignement et d’émissaires vers le Levant. Dans cette chronologie, de Gaulle décide d’en faire son quartier général politique.
+
+  Il croit s’installer aux portes de la Syrie.
+
+  Il s’installe en réalité au centre de l’un des problèmes les plus insolubles du siècle.
+
+  Arabes palestiniens, mouvement sioniste, administration britannique, monarchies arabes, Églises orientales et nationalistes syriens viennent demander à celui qui parle au nom de la liberté de préciser ce que la France compte faire de son propre Empire.
+
+  Lorsque les troupes alliées entrent en Syrie en 1941, de Gaulle ne peut plus promettre abstraitement l’émancipation future : depuis Jérusalem, chaque ambiguïté française est immédiatement visible.
+notes_conception: |-
+  ### Principe
+
+  Dès 1940, la France libre dispose au Caire d’un commandement et envoie François Coulet à Jérusalem puis à Haïfa pour développer une action clandestine vers le Levant : le point d’appui est donc réel.
+
+  Jérusalem est le scénario de la contradiction impériale. Il ne s’agit pas de faire de Gaulle pro-arabe ou pro-sioniste ; il découvre au contraire simultanément plusieurs revendications nationales incompatibles. Il ne peut dénoncer la domination étrangère sur la France tout en promettant une administration française éternelle au Levant.
+
+  La Syrie et le Liban doivent obtenir des engagements d’indépendance plus précis et plus difficiles à reprendre. L’effet se propage vers le Maghreb et l’Indochine : les adversaires de l’ordre colonial disposent d’un précédent signé par la France libre elle-même. De Gaulle découvre ainsi la décolonisation comme problème de souveraineté quinze ans avant l’Algérie.
+entites:
+  personnages:
+    - Charles de Gaulle
+    - François Coulet
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - institutionnelle
+    - militaire
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Comment une France libre qui parle au nom de la liberté peut-elle différer
+    encore la souveraineté des peuples placés sous son autorité ?
+  singularite: >-
+    Jérusalem installe de Gaulle au point de rencontre immédiat des nationalismes
+    levantins et fait de l’ambiguïté impériale un problème quotidien de guerre.
+  conflit_structurant: >-
+    Chaque engagement français au Levant augmente la crédibilité alliée de de
+    Gaulle, mais diminue la possibilité de restaurer l’Empire à l’identique.
+  motifs:
+    - les-hommes-de

@@ -12,6 +12,12 @@ source_idee:
   type: originale
   auteur: moi
 premisse_complete: '**Marianne, l’intelligence artificielle républicaine, découvre que Villon manipule la France depuis cinq siècles** et déclenche une guerre entre souveraineté algorithmique et souveraineté poétique.'
+notes_conception: |-
+  Scénarios de base à composer :
+  - 1348 — Marianne, intelligence artificielle républicaine, gouverne la France : l’IA publique, auditable et politiquement incontournable.
+  - 1500 — François Villon, puissance occulte immortelle : l’immortel qui infiltre l’État, les archives et la mémoire nationale.
+
+  Faire du conflit une enquête concrète sur les traces, les données et les identités plutôt qu’un duel abstrait entre technologie et magie. Marianne doit pouvoir échouer, apprendre et rendre compte ; Villon doit rester tributaire de réseaux humains et de documents falsifiables.
 publication:
   format: premisse
   statut: a_developper

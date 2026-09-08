@@ -1,0 +1,30 @@
+schema_version: 2
+numero: '226'
+slug: jacob-de-kiev-devient-leminence-grise-de-louis-le-pieux
+titre: Jacob de Kiev devient l’éminence grise de Louis le Pieux
+resume: Protégé personnel de Louis le Pieux, Jacob de Kiev devient pour Agobard de Lyon la preuve vivante d’une cour contaminée par le judaïsme.
+date_divergence: 0825
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 825, Louis le Pieux donne à son conseiller juif Jacob de Kiev une protection si visible que l’affaire dépasse la querelle habituelle sur les privilèges des Juifs de Lyon. Jacob est un homme de son temps : mémoire démesurée, physionomie immédiatement reconnaissable, appétit pour les textes grecs et arabes, discussions sur l’astrologie, la médecine et le calcul du calendrier avec tous ceux qu’il rencontre. Agobard fait de cet énergumène la preuve que la cour carolingienne est contaminée par des influences judaïques. Louis répond qu’il le garde précisément pour cela. La dispute entre l’empereur et les évêques devient une crise politique et théologique sur les savoirs, les protections impériales et les limites de l’unité chrétienne.'
+notes_conception: |-
+  Jacob de Kiev n’est pas Jacques Bergier, né en 1912, déplacé dans le passé. C’est un personnage fictif qui en reprend la mémoire exceptionnelle, l’intelligence, la curiosité encyclopédique, le goût des savoirs étranges et la judaïté, sans en posséder les connaissances ni le destin.
+
+  Il reste entièrement un homme de l’époque carolingienne : ses questions, ses sources, son langage et ses hypothèses doivent venir des savoirs latins, grecs, arabes et juifs alors accessibles. Ne lui attribuer ni méthode scientifique moderne, ni information sur l’avenir, ni technologie ou catégories intellectuelles anachroniques.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+entites:
+  personnages:
+  - Louis le Pieux
+  - Jacob de Kiev
+  - Agobard de Lyon
+relations:
+  variantes: []
+  scenarios_apparentes: []

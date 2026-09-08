@@ -12,6 +12,13 @@ source_idee:
   type: originale
   auteur: moi
 premisse_complete: 'La plus « années 1980 françaises », à mon sens, serait une combinaison des trois premières : **Mitterrand refuse la rigueur, quitte le système monétaire européen et construit une économie socialiste informatisée autour du Minitel, des nationalisations et d’un marché méditerranéen protégé.**'
+notes_conception: |-
+  Scénarios de base à composer :
+  - 900 — Mitterrand refuse le tournant de la rigueur : relance, nationalisations et rupture monétaire de 1983.
+  - 909 — Le Minitel devient l’Internet européen : l’informatisation des services, des banques et de l’économie.
+  - 914 — La France fonde une union méditerranéenne : le débouché géopolitique et commercial alternatif.
+
+  Faire dépendre chaque élément des deux autres : le Minitel doit devenir un outil de planification et d’échanges, tandis que l’espace méditerranéen absorbe autant les tensions monétaires, industrielles et migratoires qu’il ne les résout.
 publication:
   format: premisse
   statut: a_developper

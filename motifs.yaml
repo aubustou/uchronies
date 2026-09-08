@@ -18,6 +18,20 @@
   - scenario: cesar-invente-la-mediterranee-industrielle
     position: 3
     role: César relie capitaux, ateliers et marchés méditerranéens en un système productif.
+- id: fils-et-filles-dalaric-le-grand
+  titre: Fils et filles d’Alaric le Grand
+  question: Que devient l’Europe occidentale lorsqu’un royaume wisigoth enraciné en Gaule survit assez longtemps pour déjouer ses conquérants successifs ?
+  resume: De l’implantation de 418 à la résistance aux Vandales, aux Francs et aux armées arabes, le royaume de Toulouse devient le centre durable d’une Europe romano-gothique entre Atlantique et Méditerranée.
+  type: Cycle
+  presentation: chronologique
+  niveau_editorial: atelier
+  selection:
+  - scenario: les-wisigoths-conservent-toute-la-gaule
+    position: 1
+    role: L’implantation de 418 et la victoire de Vouillé fondent le royaume romano-gothique.
+  - scenario: le-royaume-wisigoth-resiste-aux-vandales-aux-francs-et-aux-arabes
+    position: 2
+    role: Le royaume affronte ses conquérants successifs et transforme durablement l’Europe occidentale.
 - id: jesus-avatar-de-vishnou
   titre: Jésus, avatar de Vishnou
   question: Que devient le monde lorsque l’Incarnation chrétienne entre dans la grammaire des avatars ?
@@ -285,7 +299,7 @@
   - scenario: les-royaumes-immobiles
     position: 7
     role: Les capitales géostationnaires.
-  - scenario: la-mer-redevient-connaissable
+  - scenario: le-premier-convoi
     position: 8
     role: La reconquête statistique de la mer.
   redirections:
@@ -297,7 +311,7 @@
   presentation: constellation
   niveau_editorial: atelier
   selection:
-  - scenario: jacques-bergier-devient-leminence-grise-de-napoleon
+  - scenario: yakov-mikhailovitch-berger-devient-leminence-grise-de-napoleon
     position: 1
     role: Le signal faible entre dans l'Empire.
   - scenario: jacques-bergier-devient-leminence-grise-de-la-france
@@ -456,7 +470,7 @@
   - scenario: ferdinand-de-lesseps-reussit-le-canal-de-panama
     position: 1
     role: L’expertise oubliée devient infrastructure mondiale.
-  - scenario: jacques-bergier-devient-leminence-grise-de-napoleon
+  - scenario: yakov-mikhailovitch-berger-devient-leminence-grise-de-napoleon
     position: 2
     role: L’improbable devient renseignement.
   - scenario: la-france-se-trompe-sur-able-archer-comme-lurss
@@ -465,7 +479,7 @@
   - scenario: les-hermetiques-fondent-un-equivalent-du-cnrs
     position: 4
     role: Un institut conserve l’inutile.
-  - scenario: la-mer-redevient-connaissable
+  - scenario: le-premier-convoi
     position: 5
     role: Le bruit devient une carte du danger.
   redirections:
@@ -608,3 +622,53 @@
   - scenario: le-reflux
     position: 7
     role: Le coût de l’Occupation finit par excéder son rendement, puis ouvre une Libération sans paix simple.
+- id: les-hommes-de
+  titre: Les Hommes de…
+  question: Quel de Gaulle aurait émergé si la France libre avait dû emprunter sa première légitimité à un autre morceau du monde ?
+  resume: >-
+    Treize lieux donnent à Charles de Gaulle une ressource différente —
+    reconnaissance, territoire, armée, République, Empire ou défaite — et font
+    revenir à Paris treize géographies mentales du gaullisme.
+  type: Constellation
+  presentation: constellation
+  niveau_editorial: atelier
+  selection:
+    - scenario: lhomme-de-washington
+      position: 1
+      role: Washington donne à la France libre une légitimité internationale précoce.
+    - scenario: lhomme-de-moscou
+      position: 2
+      role: Moscou fait de l’équilibre entre les grands une créance de guerre.
+    - scenario: lhomme-de-chongqing
+      position: 3
+      role: Chongqing oblige la France libre à penser l’Asie et l’Indochine autrement.
+    - scenario: lhomme-dalger
+      position: 4
+      role: Alger donne à de Gaulle un territoire à conquérir contre le gouvernement légal.
+    - scenario: lhomme-de-pointe-a-pitre
+      position: 5
+      role: La périphérie impériale fonde elle-même le centre de la France libre.
+    - scenario: lhomme-de-mexico
+      position: 6
+      role: Mexico fait de l’exil une République militante avant d’être une armée.
+    - scenario: lhomme-de-rio
+      position: 7
+      role: Rio inspire un gaullisme d’État développeur et d’Atlantique Sud.
+    - scenario: lhomme-de-quebec
+      position: 8
+      role: Québec révèle une nation française qui déborde son propre État.
+    - scenario: lhomme-de-jerusalem
+      position: 9
+      role: Jérusalem rend l’ambiguïté impériale française immédiatement insoutenable.
+    - scenario: lhomme-du-caire
+      position: 10
+      role: Le Caire fait de la guerre méditerranéenne le récit de la renaissance française.
+    - scenario: lhomme-de-brazzaville
+      position: 11
+      role: Brazzaville fait de l’Empire le centre politique provisoire de la France.
+    - scenario: lhomme-de-riyad
+      position: 12
+      role: Riyad apprend à de Gaulle la souveraineté d’une puissance faible parmi les grands.
+    - scenario: lhomme-de-paris
+      position: 13
+      role: Paris fonde l’autorité du général dans une défaite nationale visible.

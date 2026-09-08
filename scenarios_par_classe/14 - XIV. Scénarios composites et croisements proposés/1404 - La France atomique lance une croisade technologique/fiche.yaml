@@ -13,6 +13,13 @@ source_idee:
   type: originale
   auteur: moi
 premisse_complete: '**La France atomique de 1940 lance après la victoire une croisade technologique vers Jérusalem**, sous l’autorité morale du Père Joseph et avec une logistique conçue par les Hermétiques.'
+notes_conception: |-
+  Scénarios de base à composer :
+  - 702 — Joliot-Curie construit la bombe française en 1940 : la puissance atomique précoce.
+  - 310 — Le Père Joseph ouvre la route de Jérusalem : le projet de croisade et sa grammaire religieuse et diplomatique.
+  - 1502 — Les Hermétiques fondent un équivalent du CNRS : l’appareil de recherche, d’expérimentation et de secret d’État.
+
+  Ne pas empiler trois miracles stratégiques : montrer comment une victoire atomique rend possible une expédition, comment le langage de croisade la légitime, puis comment l’institution hermétique en paie le coût scientifique, colonial et moral.
 publication:
   format: premisse
   statut: a_developper

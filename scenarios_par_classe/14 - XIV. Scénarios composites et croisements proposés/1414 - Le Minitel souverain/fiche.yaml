@@ -9,6 +9,11 @@ source_idee:
   type: originale
   auteur: moi
 premisse_complete: '**Le Minitel souverain** : la France entre dans le XXIe siècle avec son propre réseau numérique, ses plateformes publiques et une conception très administrative de la liberté en ligne.'
+notes_conception: |-
+  Scénario de base :
+  - 1013 — Le Minitel absorbe l’Internet français : la passerelle nationale vers le réseau mondial et ses effets de verrouillage.
+
+  Accentuer la souveraineté administrative plutôt que d’écrire un simple succès technologique : identité, paiements, modération, interopérabilité et surveillance doivent former un système cohérent dont les usagers tirent aussi des avantages réels.
 publication:
   format: premisse
   statut: a_developper

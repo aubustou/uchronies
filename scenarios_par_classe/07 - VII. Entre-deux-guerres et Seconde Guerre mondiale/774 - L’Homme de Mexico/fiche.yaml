@@ -1,0 +1,67 @@
+schema_version: 2
+numero: '774'
+slug: lhomme-de-mexico
+titre: L’Homme de Mexico
+resume: >-
+  En 1940, le Mexique accueille officiellement de Gaulle et fait de la France
+  libre un gouvernement républicain en exil. La reconquête politique précède la
+  reconquête territoriale, de Mexico aux Antilles puis à la métropole.
+date_divergence: '1940-07'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  À l’été 1940, le gouvernement de Lázaro Cárdenas décide que le régime issu de l’armistice ne peut incarner durablement la République française. Le Mexique, qui a accueilli les républicains espagnols vaincus et refuse toujours de reconnaître le régime franquiste, offre à Charles de Gaulle une résidence officielle et autorise la formation à Mexico d’une représentation politique de la France combattante.
+
+  De Gaulle accepte.
+
+  La France libre devient alors moins une légion militaire adossée à l’Empire britannique qu’un gouvernement républicain en exil, entouré d’autres vaincus du fascisme européen.
+
+  À Mexico se rencontrent anciens ministres, syndicalistes, intellectuels, militaires français, républicains espagnols et réfugiés politiques venus de tout le continent. Londres conserve le gros des unités combattantes ; Mexico fournit la doctrine, la diplomatie et la propagande.
+
+  De Gaulle entreprend ensuite de faire reconnaître sa France par l’Amérique latine. La reconquête politique précède la reconquête territoriale : Mexico, puis les Antilles, l’Afrique, enfin la métropole.
+notes_conception: |-
+  ### Principe
+
+  Mexico est le plus républicain des « Hommes de… ». Il ne faut pas faire de de Gaulle un homme de gauche mexicain : le frottement intéressant est celui d’un militaire catholique et nationaliste devenu chef d’une France républicaine parmi socialistes, libéraux, antifascistes et réfugiés espagnols.
+
+  Historiquement, le Mexique maintient ses relations avec Vichy jusqu’en 1942 puis noue des rapports avec la France libre. La divergence avance et radicalise ce choix. Les juristes, notamment René Cassin, deviennent presque aussi importants symboliquement que les généraux.
+
+  L’après-guerre doit être constitutionnel. Un mouvement qui a passé quatre années à représenter la République devant les républiques latino-américaines peut beaucoup moins facilement tolérer l’ambiguïté démocratique du régime provisoire.
+entites:
+  personnages:
+    - Charles de Gaulle
+    - Lázaro Cárdenas
+    - René Cassin
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - institutionnelle
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Que devient la Libération lorsqu’elle est portée par une République en exil
+    qui a dû défendre sa légitimité démocratique pendant quatre ans ?
+  singularite: >-
+    Mexico fait de la France libre un gouvernement républicain entouré des exils
+    antifascistes du continent américain avant d’être une force militaire.
+  conflit_structurant: >-
+    De Gaulle accepte une légitimité républicaine renforcée sans jamais renoncer
+    à la conception nationale et personnelle de son autorité.
+  motifs:
+    - les-hommes-de

@@ -1,0 +1,65 @@
+schema_version: 2
+numero: '775'
+slug: lhomme-de-rio
+titre: L’Homme de Rio
+resume: >-
+  Accueilli à Rio par un Brésil qui cherche son autonomie industrielle, de
+  Gaulle observe la construction d’une puissance moyenne. Le gaullisme de
+  l’après-guerre revient plus tôt vers l’État développeur et l’Atlantique Sud.
+date_divergence: '1940-07'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  À l’été 1940, le ministre brésilien Oswaldo Aranha convainc Getúlio Vargas que Charles de Gaulle constitue un actif diplomatique trop intéressant pour être abandonné entièrement aux Britanniques. Le Brésil ne reconnaît pas immédiatement un gouvernement français rival, mais offre au général une base politique à Rio de Janeiro et tolère la formation d’un Comité français combattant pour l’Atlantique Sud.
+
+  De Gaulle découvre un pays immense qui cherche précisément ce que la France vient de perdre : la puissance industrielle, l’autonomie économique, une administration capable d’équiper un territoire continental et une place indépendante entre les grands.
+
+  Lorsque le Brésil entre finalement dans la guerre aux côtés des Alliés, la présence gaulliste prend une tout autre dimension. Des Français libres et des soldats de la Force expéditionnaire brésilienne se retrouvent sur les mêmes théâtres. Rio devient l’un des centres politiques de l’Atlantique allié.
+
+  La France qui revient en Europe en 1944 a passé une partie de son exil à observer une puissance moyenne tenter de se fabriquer les instruments matériels de son indépendance.
+notes_conception: |-
+  ### Principe
+
+  Rio se distingue de Mexico : Mexico est la République et l’antifascisme ; Rio est l’État, l’industrie et le développement. Le Brésil de Vargas mène une politique d’industrialisation et d’intervention publique, entre dans la guerre en 1942 et envoie une force expéditionnaire en Italie.
+
+  De Gaulle ne copie pas Vargas ni son autoritarisme. L’expérience renforce plutôt ses propres obsessions : aciéries, énergie, aviation, grandes infrastructures, entreprises nationales et capacité de l’État à organiser la modernisation.
+
+  La France libre cesse de penser l’Atlantique comme un axe uniquement Paris-Londres-New York. Dakar, Recife, Rio et les Antilles deviennent les étapes d’un même espace stratégique. Dans les années 1960, la France peut regarder le Brésil comme un ancien compagnon de guerre, non comme une périphérie exotique.
+entites:
+  personnages:
+    - Charles de Gaulle
+    - Oswaldo Aranha
+    - Getúlio Vargas
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - economique
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Comment l’exil brésilien peut-il faire d’une France vaincue un État plus
+    attentif aux instruments matériels de son indépendance ?
+  singularite: >-
+    Rio expose de Gaulle à une puissance moyenne en industrialisation, qui
+    devient le modèle pratique — non idéologique — d’un gaullisme développeur.
+  conflit_structurant: >-
+    La France emprunte au Brésil les outils de la puissance sans pouvoir adopter
+    le régime autoritaire qui les a en partie produits.
+  motifs:
+    - les-hommes-de

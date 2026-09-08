@@ -22,4 +22,5 @@ classement:
   periode: Entre-deux-guerres et Seconde Guerre mondiale
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - lhomme-de-chongqing

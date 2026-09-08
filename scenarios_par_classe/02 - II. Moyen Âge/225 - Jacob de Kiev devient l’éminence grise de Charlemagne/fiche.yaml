@@ -1,0 +1,29 @@
+schema_version: 2
+numero: '225'
+slug: jacob-de-kiev-devient-leminence-grise-de-charlemagne
+titre: Jacob de Kiev devient l’éminence grise de Charlemagne
+resume: Un érudit juif convainc Charlemagne que les ruines romaines sont les fragments d’une civilisation dont une partie du savoir a disparu.
+date_divergence: 0789
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 789, Jacob de Kiev est un érudit juif de la cour carolingienne, à la mémoire redoutable et à la physionomie inclassable. Il est aussi curieux des textes grecs, des sciences arabes et des traditions religieuses que de la mécanique et de l’astronomie. Il propose à Charlemagne une idée dérangeante : les ruines romaines ne sont pas seulement les preuves d’un empire vaincu, mais les vestiges d’une civilisation dont des savoirs entiers ont été perdus. Le roi fait alors relever inscriptions, ateliers abandonnés, bibliothèques, techniques hydrauliques et récits de voyageurs. La renaissance carolingienne devient une enquête méthodique sur les absences du passé ; elle enrichit l’Empire, tout en donnant à ses héritiers le désir dangereux de restaurer ce qu’ils ne comprennent plus.'
+notes_conception: |-
+  Jacob de Kiev n’est pas Jacques Bergier, né en 1912, déplacé dans le passé. C’est un personnage fictif qui en reprend la mémoire exceptionnelle, l’intelligence, la curiosité encyclopédique, le goût des savoirs étranges et la judaïté, sans en posséder les connaissances ni le destin.
+
+  Il reste entièrement un homme de la Renaissance carolingienne : ses questions, ses sources, son langage et ses hypothèses doivent venir des savoirs latins, grecs, arabes et juifs alors accessibles. Ne lui attribuer ni méthode scientifique moderne, ni information sur l’avenir, ni technologie ou catégories intellectuelles anachroniques.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+entites:
+  personnages:
+  - Jacob de Kiev
+  - Charlemagne
+relations:
+  variantes: []
+  scenarios_apparentes: []

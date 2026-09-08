@@ -1,0 +1,77 @@
+schema_version: 2
+numero: '781'
+slug: lhomme-de-paris
+titre: L’Homme de Paris
+resume: >-
+  En juin 1940, de Gaulle organise la défense désespérée d’un Paris qui n’est
+  plus ville ouverte. Il perd la capitale, mais gagne une légitimité nationale
+  fondée dans une défaite héroïque plutôt que dans l’exil londonien.
+date_divergence: '1940-06-10'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 10 juin 1940, alors que le gouvernement s’apprête à abandonner Paris, Charles de Gaulle obtient de Paul Reynaud une décision désespérée : la capitale ne sera pas déclarée ville ouverte.
+
+  Il reçoit la mission d’en organiser la défense.
+
+  De Gaulle sait qu’il ne peut sauver Paris. Il pense en revanche que quelques jours de résistance peuvent empêcher l’effondrement moral du pays, couvrir les retraites et donner à la France une bataille autour de laquelle continuer la guerre.
+
+  Les ponts sont préparés, les grandes pénétrantes barrées, les unités disponibles regroupées autour de la capitale. L’armée allemande choisit l’encerclement et le bombardement plutôt que l’assaut frontal. Des quartiers brûlent, des centaines de milliers d’habitants supplémentaires fuient, les infrastructures sont détruites.
+
+  Après plusieurs jours de combat, de Gaulle fait évacuer ce qui reste de ses troupes avant la fermeture complète de l’étau.
+
+  Il a perdu Paris.
+
+  Mais la France connaît désormais son nom.
+
+  Lorsqu’il refuse l’armistice quelques jours plus tard, il n’est plus l’obscur sous-secrétaire d’État parlant depuis une radio étrangère. Il est le général qui a défendu Paris.
+
+  Son autorité ne lui vient ni de Churchill, ni d’un empire rallié, ni d’une reconnaissance étrangère.
+
+  Elle lui vient d’une défaite.
+notes_conception: |-
+  ### Principe
+
+  C’est l’anti-Londres. Paris est historiquement déclarée ville ouverte et les forces allemandes y entrent le 14 juin. La divergence doit se situer autour du 10 ou du 11 juin, assez tôt pour préparer une défense mais trop tard pour qu’elle puisse être autre chose que désespérée.
+
+  Il ne faut pas faire gagner la bataille à de Gaulle. Son succès est politique : transformer une débâcle sans bataille symbolique en défaite héroïque. Le prix est lourd : la capitale subit des destructions que notre histoire lui a épargnées, ses monuments et ses infrastructures portent durablement les cicatrices de juin 1940.
+
+  Le 18 Juin peut encore avoir lieu depuis Londres, mais n’a plus la même fonction : les Français ont déjà vu de Gaulle combattre. Le mythe national devient celui d’une capitale sacrifiée avant l’armistice. Il faut aussi résister à la tentation de tuer ou d’arrêter de Gaulle : l’Homme de Paris doit survivre à Paris et emporter cette légitimité avec lui.
+entites:
+  personnages:
+    - Charles de Gaulle
+    - Paul Reynaud
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - militaire
+    - politique
+    - culturelle
+  tonalites:
+    - tragique
+    - epique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Une défaite nationale visible peut-elle donner à un général davantage de
+    légitimité que la protection d’un allié étranger ?
+  singularite: >-
+    De Gaulle devient l’Homme de Paris en organisant une défense perdue qui fait
+    de la capitale martyrisée le premier acte public de la France combattante.
+  conflit_structurant: >-
+    La bataille donne à la France un mythe fédérateur, mais détruit la ville dont
+    ce mythe prétend défendre la continuité.
+  motifs:
+    - les-hommes-de

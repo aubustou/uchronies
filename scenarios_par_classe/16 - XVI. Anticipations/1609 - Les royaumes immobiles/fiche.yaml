@@ -14,7 +14,7 @@ premisse_complete: 'Les installations géostationnaires grossissent jusqu’à d
 notes_conception: |-
   ## Place dans le cycle
 
-  Cette fiche dépend du cycle chronologique *La fin de la mer libre*. Elle prolonge `les-seigneurs-du-signal` (*Les seigneurs du signal*) et doit préparer `la-mer-redevient-connaissable` (*La mer redevient connaissable*).
+  Cette fiche dépend du cycle chronologique *La fin de la mer libre*. Elle prolonge `les-seigneurs-du-signal` (*Les seigneurs du signal*) et doit préparer `le-premier-convoi` (*Le premier convoi*).
 
   ## Fonction du scénario
 
@@ -49,7 +49,7 @@ notes_conception: |-
 
   ## Fin du scénario
 
-  Cette souveraineté orbitale fonde un ordre de certification puissant mais dépendant de la circulation terrestre. Elle prépare le moment où la mer peut redevenir assurée sous de nouvelles conditions : `la-mer-redevient-connaissable`.
+  Cette souveraineté orbitale fonde un ordre de certification puissant mais dépendant de la circulation terrestre. Elle prépare le moment où la mer peut redevenir assurée sous de nouvelles conditions : `le-premier-convoi`.
 
 publication:
   format: premisse

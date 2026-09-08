@@ -1,0 +1,66 @@
+schema_version: 2
+numero: '772'
+slug: lhomme-dalger
+titre: L’Homme d’Alger
+resume: >-
+  Le 17 juin 1940, de Gaulle rejoint Alger pour y poursuivre la guerre contre
+  Vichy. La France libre naît non dans l’exil, mais dans la sécession militaire
+  d’un territoire français qu’elle doit conquérir garnison après garnison.
+date_divergence: '1940-06-17'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 17 juin 1940, Charles de Gaulle apprend la chute du gouvernement Reynaud et la décision de Pétain de demander les conditions d’un armistice. Au lieu de gagner Londres, il applique jusqu’au bout le plan auquel il travaille depuis plusieurs jours : transférer la guerre en Afrique du Nord. Il embarque pour Alger avec quelques collaborateurs et appelle les unités françaises d’Afrique à refuser les ordres d’armistice.
+
+  Il n’apporte avec lui ni président de la République, ni gouvernement, ni majorité parlementaire. L’Afrique du Nord ne devient donc pas le refuge légal de la IIIe République : elle devient le lieu d’une insurrection militaire contre Vichy.
+
+  De Gaulle doit conquérir sa propre base. Des officiers le rejoignent, d’autres tentent de l’arrêter ; certaines garnisons basculent tandis que d’autres restent fidèles aux ordres reçus de métropole. Alger connaît pendant quelques semaines une guerre civile française miniature. Si le mouvement gaulliste survit, il dispose néanmoins de ce dont Londres ne pouvait lui donner que le substitut : des ports, des aérodromes, des soldats et plusieurs millions d’habitants vivant sous souveraineté française.
+
+  La France libre naît non dans l’exil, mais dans la sécession.
+notes_conception: |-
+  ### Principe
+
+  Il ne faut pas refaire un scénario où le gouvernement français poursuit légalement la guerre depuis l’Afrique du Nord : Pétain, les chambres et l’appareil légal restent en métropole. Alger est illégale, aventureuse et gaulliste.
+
+  Le socle est solide : entre le 8 et le 14 juin, de Gaulle travaille réellement à l’évacuation d’éléments militaires vers l’Afrique du Nord et juge possible d’y poursuivre la guerre. La question devient : qui détient la continuité française lorsqu’un général rebelle possède davantage de territoire et de troupes que le gouvernement légal ?
+
+  Mers el-Kébir doit être profondément modifié. La flotte française n’est plus un bloc homogène et les Britanniques disposent d’alternatives à l’attaque historique, tandis que les affrontements entre Français peuvent commencer plus tôt. Le ralliement de l’Afrique française ne doit jamais être automatique : Alger se gagne province après province et garnison après garnison.
+
+  L’Algérie entre dès 1940 dans la contradiction du gaullisme. De Gaulle ne peut présenter ce territoire comme la France tout en maintenant durablement l’inégalité entre citoyens et sujets musulmans.
+entites:
+  personnages:
+    - Charles de Gaulle
+    - Philippe Pétain
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - militaire
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Qui incarne la continuité française lorsqu’un général rebelle possède plus
+    de territoire et de troupes que le gouvernement légal ?
+  singularite: >-
+    La France libre naît d’une sécession territoriale qu’elle doit conquérir en
+    Afrique du Nord, et non d’un exil protégé par Londres.
+  conflit_structurant: >-
+    L’insurrection gaulliste réclame la souveraineté française tout en plaçant
+    immédiatement l’inégalité coloniale algérienne au cœur de son projet.
+  motifs:
+    - les-hommes-de

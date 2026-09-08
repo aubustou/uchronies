@@ -12,6 +12,12 @@ source_idee:
   type: originale
   auteur: moi
 premisse_complete: '**Villon dirige secrètement le CNRS hermétique**, sous le pseudonyme de plusieurs académiciens successifs.'
+notes_conception: |-
+  Scénarios de base à composer :
+  - 1500 — François Villon, puissance occulte immortelle : l’immortel, ses identités successives et sa conquête clandestine de l’État.
+  - 1502 — Les Hermétiques fondent un équivalent du CNRS : l’institution savante qui conserve et surveille les savoirs extraordinaires.
+
+  Faire de Villon l’agent qui détourne l’institution au fil des siècles, et non un simple directeur caché : la continuité de ses faux noms doit rencontrer les procédures, les archives et les résistances de l’Office hermétique.
 publication:
   format: premisse
   statut: a_developper

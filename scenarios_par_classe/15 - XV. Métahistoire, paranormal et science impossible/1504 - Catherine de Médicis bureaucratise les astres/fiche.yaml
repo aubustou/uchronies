@@ -1,0 +1,48 @@
+schema_version: 2
+numero: '1504'
+slug: catherine-de-medicis-bureaucratise-les-astres
+titre: Catherine de Médicis bureaucratise les astres
+resume: >-
+  Après la Saint-Barthélemy, Catherine de Médicis impose à la monarchie une astrologie prétendument
+  vérifiée par des registres, des tableaux et des rapports d’intendants. Le Conseil royal des
+  Conjonctions ne prédit rien, mais ses erreurs, ses données triées et ses échéances célestes
+  contaminent le renseignement, retardent les décisions et rendent l’État moins capable de voir le
+  monde réel.
+date_divergence: '1572'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Après la Saint-Barthélemy, Catherine de Médicis conclut que les présages n’ont pas été démentis,
+  mais mal recueillis et mal interprétés. Elle crée donc un Conseil royal des Conjonctions, chargé de
+  transformer les consultations de cour en savoir administratif : les intendants doivent consigner
+  les naissances, le temps, les prix, les mouvements de troupes et les accidents, puis signaler les
+  conjonctions auxquelles les événements semblent répondre.
+
+  Le programme se veut empirique. Les commis comparent les registres, classent les réussites,
+  proposent des calendriers de décision et produisent des tableaux de plus en plus détaillés. Mais
+  l’astrologie ne marche pas : les échecs sont requalifiés, les coïncidences sélectionnées, les
+  données arrangées par les factions et les prédictions assez vagues pour paraître confirmées après
+  coup.
+
+  Le danger n’est donc pas une magie qui prendrait le pouvoir. C’est une administration qui croit
+  mesurer le réel tout en détruisant ses propres moyens de le connaître. Les renseignements ordinaires
+  arrivent trop tard, les nominations et les campagnes attendent une date favorable, et les ministres
+  apprennent à fabriquer le chiffre céleste qui justifie leur décision. L’État ne devient pas plus
+  lucide : il devient dix fois plus méthodique dans sa manière de se tromper.
+apport_original: >-
+  À l’inverse de 1501, aucun don prophétique ne vient sauver ou compliquer le dispositif : son
+  efficacité apparente naît des biais de sélection, des intérêts de cour et de la force institutionnelle
+  de formulaires qui transforment une erreur en procédure.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -13,6 +13,11 @@ source_idee:
   type: originale
   auteur: moi
 premisse_complete: '**La France hors de l’euro** : Maastricht passe, mais la crise monétaire de 1993 contraint Paris à conserver le franc. La construction européenne continue, avec une France politiquement centrale mais monétairement extérieure.'
+notes_conception: |-
+  Scénario de base :
+  - 1000 — Maastricht est rejeté en 1992 : les fragilités politiques et monétaires du traité.
+
+  Retourner la prémisse de base plutôt que la dupliquer : Maastricht doit être ratifié, mais ses tensions produisent une exception française durable. Construire les arbitrages précis qui permettent à Paris de rester au centre politique, militaire et réglementaire de l’Union sans adopter la monnaie commune.
 publication:
   format: premisse
   statut: a_developper

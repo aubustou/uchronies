@@ -13,6 +13,12 @@ source_idee:
   type: originale
   auteur: moi
 premisse_complete: '**Nostradamus prévoit la fission nucléaire**, mais rédige ses calculs sous forme de quatrains incompréhensibles ; Joliot-Curie est le premier à les décoder.'
+notes_conception: |-
+  Scénarios de base à composer :
+  - 1501 — Nostradamus possède de véritables pouvoirs prophétiques : des aperçus réels, partiels et dangereux du futur.
+  - 702 — Joliot-Curie construit la bombe française en 1940 : la course française à l’arme atomique avant la défaite.
+
+  Les quatrains ne doivent pas livrer une physique complète ni faire de Joliot-Curie un simple lecteur de prophéties : ils lui fournissent des anomalies à confronter à son propre travail expérimental, avec tous les risques d’erreur et d’autoréalisation de 1501.
 publication:
   format: premisse
   statut: a_developper

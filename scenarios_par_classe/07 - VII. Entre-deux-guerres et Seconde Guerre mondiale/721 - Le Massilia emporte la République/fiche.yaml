@@ -2,7 +2,7 @@ schema_version: 2
 numero: '721'
 slug: le-massilia-emporte-la-republique
 titre: Le Massilia emporte la République
-resume: Le paquebot *Massilia* quitte Bordeaux vingt-quatre heures plus tôt avec non seulement Mandel, Daladier et quelques parlementaires, mais une majorité de députés, plusieurs ministres et le président de la République Albert Lebrun.
+resume: Le paquebot *Massilia* quitte Bordeaux vingt-quatre heures plus tôt avec une majorité de députés, plusieurs ministres et Albert Lebrun, tandis qu’une évacuation coordonnée transfère vers l’Afrique du Nord les moyens matériels de poursuivre la guerre.
 date_divergence: 1940-06
 precision_date: mois
 source_idee:
@@ -11,7 +11,13 @@ source_idee:
 premisse_complete: 'Le paquebot *Massilia* quitte Bordeaux vingt-quatre heures plus tôt avec non seulement Mandel, Daladier et quelques parlementaires, mais une majorité de députés, plusieurs ministres et le président de la République Albert Lebrun.
 
 
-  À Alger, l’Assemblée vote la poursuite de la guerre. Le régime de Vichy n’est plus juridiquement le gouvernement français, mais une administration métropolitaine installée sous la protection allemande. De Gaulle doit désormais choisir entre servir une République légalement survivante ou construire son propre pouvoir à Londres.'
+  Ce n’est pas une fuite isolée. Le départ du *Massilia* déclenche un plan d’évacuation préparé à la hâte : l’or de la Banque de France, les administrations essentielles et le matériel militaire embarquent sur des cargos ; une partie de la flotte assure les traversées ; des appareils et des équipages gagnent les terrains d’Afrique du Nord ; plusieurs centaines de milliers d’hommes sont retirés du continent avant la fermeture des ports. La République arrive à Alger avec une légitimité parlementaire, mais aussi avec des finances, des navires, des avions et une armée capables de continuer la guerre.
+
+
+  À Alger, l’Assemblée vote la poursuite de la guerre. Le régime de Vichy n’est plus juridiquement le gouvernement français, mais une administration métropolitaine installée sous la protection allemande. Les élites coloniales, dont le territoire devient le cœur effectif de la République, exigent en retour une représentation nationale complète ; la victoire rendra difficile de refuser durablement les droits politiques promis aux Algériens et aux Africains.
+
+
+  De Gaulle doit désormais choisir entre servir une République légalement et matériellement survivante à Alger ou construire son propre pouvoir à Londres. La France libérée pourrait devenir une république impériale fédérale, avec Alger comme seconde capitale.'
 publication:
   format: premisse
   statut: a_developper
