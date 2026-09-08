@@ -2,25 +2,81 @@ schema_version: 2
 numero: '1120'
 slug: zidane-declenche-une-crise-de-regime
 titre: Zidane déclenche une crise de régime
-resume: La sanction de Zinédine Zidane en 2006 catalyse une mobilisation sociale qui bouleverse l’élection de 2007.
+resume: Le 9 juillet 2006 à Berlin, Zidane appelle à donner la parole aux humiliés sur les terrains de
+  football. La mobilisation qui en naît contribue à la victoire de Royal en 2007 et impose des réformes
+  participatives sans renverser la Ve République.
 date_divergence: '2006-07-09'
 entites:
   personnages:
   - Zinédine Zidane
   - Jacques Chirac
+  - Dominique de Villepin
+  - Nicolas Sarkozy
+  - Ségolène Royal
+  - François Bayrou
+  - Jean-Marc Ayrault
+  - François Fillon
+  - Bernard Thibault
+  - François Chérèque
+  - Marco Materazzi
+  - Nadia Benali
+  - Alain Roussel
+  - Claire Vignal
+  - Thomas Le Goff
+  - Samira Haddad
 precision_date: jour
 source_idee:
   type: originale
   auteur: ChatGPT
-premisse_complete: Après la finale de 2006, la sanction contre Zinédine Zidane devient le catalyseur d’une colère sociale beaucoup plus large. Des manifestations contre le racisme, les médias et les élites sportives réunissent plusieurs millions de personnes. Zidane, malgré lui, devient le symbole d’un mouvement politique capable de menacer Sarkozy en 2007 et de transformer le football en nouvelle religion civique française.
+premisse_complete: 'Après son expulsion lors de la finale du 9 juillet 2006, Zidane lance devant une caméra,
+  au stade olympique de Berlin, un appel fictif à des rencontres locales le dimanche suivant. Des éducateurs,
+  associations et réseaux syndicaux issus notamment du mouvement contre le CPE constituent les Terrains
+  communs. La sanction réelle du 20 juillet devient le catalyseur d’une mobilisation pour l’accès aux
+  équipements, les recours contre les discriminations et la transparence du sport subventionné. Zidane
+  refuse de diriger le mouvement ou de se présenter à la présidentielle. La concurrence entre sa légitimité
+  symbolique et celle des élus fragilise Chirac et contribue à la victoire étroite de Ségolène Royal sur
+  Nicolas Sarkozy en 2007.
+
+
+  Le gouvernement Royal–Ayrault finance des équipements et des permanences, puis ouvre une procédure de
+  réponse parlementaire aux pétitions. La crise économique, les arbitrages budgétaires et la professionnalisation
+  militante divisent le mouvement. Sarkozy revient au pouvoir en 2012 et conserve une partie des dispositifs.
+  Au 9 juillet 2016, la Ve République subsiste : le football est devenu un rite civique contesté par ceux
+  qui ne s’y reconnaissent pas, tandis que les gains les plus durables sont des horaires d’ouverture,
+  des droits mieux accompagnés et des obligations de rendre compte.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XI
   periode: La France des années 2000
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - politique
+  - sociale
+  - institutionnelle
+  - culturelle
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Stade olympique de Berlin, Allemagne
+  latitude: 52.5147
+  longitude: 13.2394
+editorial:
+  question_centrale: Comment une célébrité sans mandat peut-elle ouvrir la représentation politique aux
+    humiliés sans confisquer leur parole ?
+  singularite: 'Un appel de Zidane devient une infrastructure associative : le récit suit les réunions,
+    les budgets et les créneaux de gymnase qui survivent à la ferveur, à une victoire électorale puis
+    à l’alternance.'
+  conflit_structurant: La légitimité émotionnelle du champion et des collectifs affronte celle des élus,
+    tandis que l’institutionnalisation oppose accès effectif aux droits, professionnalisation militante
+    et liberté de ne pas communier dans le football.
+  motifs:
+  - homme-providentiel
+  - idee-devenue-institution
