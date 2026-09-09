@@ -88,10 +88,12 @@ production, qui sont générés dans les coulisses de chaque fiche.
 ### Intro vidéo d'une jaquette
 
 Un scénario peut ouvrir sa jaquette sur une courte vidéo : déposer un fichier
-`video-intro.mp4` — ou `video-intro.webm` — dans son dossier suffit, rien n'est
+`video-intro.webm` — ou `video-intro.mp4` — dans son dossier suffit, rien n'est
 à déclarer dans la fiche. Le générateur le publie tel quel dans
-`assets/intros/<classe>-<numero>.mp4`, avec une empreinte de cache. Les
-scénarios sans ce fichier affichent directement leur jaquette.
+`assets/intros/<classe>-<numero>.webm`, avec une empreinte de cache. Les
+scénarios sans ce fichier affichent directement leur jaquette. Le corpus est en
+WebM/VP9 : à qualité voisine il pèse un tiers de moins que le H.264, et un
+navigateur qui ne sait pas le lire retombe sur la jaquette seule.
 
 La vidéo est jouée une fois, en muet, sans commande visible, par-dessus la
 jaquette ; à la fin, elle s'efface en fondu pour la découvrir. Elle est ignorée

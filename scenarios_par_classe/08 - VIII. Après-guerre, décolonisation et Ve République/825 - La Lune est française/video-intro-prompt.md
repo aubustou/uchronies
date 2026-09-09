@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, the surface of the Moon under a black sky. The shot opens close on grey regolith churned by boot prints, with dust still drifting slowly and settling in the low gravity. The camera pulls out with large amplitude at slow speed and tilts up, revealing a small French tricolour on a thin pole planted in the dust, its stiff fabric still swaying from being set, and its long black shadow lying across the ground toward the camera. Grey craters and low ridges recede to a sharp curved horizon, and the blue and white Earth hangs in the upper right of the black sky. The flag stops swaying. In the final moment the planted tricolour, its long shadow, the cratered plain, the curved horizon and the distant Earth settle into the exact composition of <Picture 1>.
+
+overall_soundscape: Near-total vacuum silence with only a close suit-radio carrier hiss and the slow rhythm of controlled breathing. A faint mechanical creak comes from the pole as the fabric settles.
+
+non_diegetic_music: A single sustained high string tone at a slow tempo, joined by a quiet low drone that holds to the end.

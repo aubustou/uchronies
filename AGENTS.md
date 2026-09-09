@@ -8,8 +8,8 @@ scenario directories, each with a required `fiche.yaml`. A developed entry may
 also contain `scenario.md` (or the supported legacy names
 `scenario-complet.md` and `developpement.md`). Numbered variants named
 `scenario-<n>.md` are also supported and rendered as separate tabs. A scenario
-directory may contain `sources.md` for its bibliography, and a `video-intro.mp4`
-(or `.webm`) that plays over its jacket before revealing it.
+directory may contain `sources.md` for its bibliography, and a `video-intro.webm`
+(or `.mp4`) that plays over its jacket before revealing it.
 
 `uchronies-generer` reads that content and produces the static site: an
 editorial home page (`index.html`), one page per scenario

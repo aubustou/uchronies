@@ -754,12 +754,12 @@ class TestFiltrageFrise(unittest.TestCase):
             sans_intro = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
 
             developpe = self.source / "01 - Antiquité" / "101 - Scénario développé"
-            (developpe / "video-intro.mp4").write_bytes(b"mp4 de test")
+            (developpe / "video-intro.webm").write_bytes(b"webm de test")
             self.genere(sortie)
             avec_intro = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
-            publiee = sortie / "assets" / "intros" / "01-101.mp4"
+            publiee = sortie / "assets" / "intros" / "01-101.webm"
             self.assertTrue(publiee.is_file())
-            self.assertEqual(publiee.read_bytes(), b"mp4 de test")
+            self.assertEqual(publiee.read_bytes(), b"webm de test")
             styles = (sortie / "assets" / "style.css").read_text(encoding="utf-8")
             autre_fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
 
@@ -767,13 +767,16 @@ class TestFiltrageFrise(unittest.TestCase):
         self.assertNotIn("jaquette-intro", autre_fiche)
         self.assertRegex(
             avec_intro,
-            r'<video class="jaquette-intro" src="\.\./assets/intros/01-101\.mp4\?v=[0-9a-f]{12}"',
+            r'<video class="jaquette-intro" src="\.\./assets/intros/01-101\.webm\?v=[0-9a-f]{12}"',
         )
         self.assertIn('<div class="jaquette-cadre">', avec_intro)
         self.assertIn('.jaquette-intro[data-etat="joue"]', styles)
 
     def test_l_intro_video_disparait_du_site_quand_sa_source_est_retiree(self) -> None:
-        """Retirer la vidéo du dossier la retire aussi de la sortie déjà générée."""
+        """Retirer la vidéo du dossier la retire aussi de la sortie déjà générée.
+
+        Ce cas emploie le format MP4, encore accepté à côté du WebM du corpus.
+        """
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             intro = self.source / "01 - Antiquité" / "101 - Scénario développé" / "video-intro.mp4"
