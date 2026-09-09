@@ -2,56 +2,56 @@ schema_version: 2
 numero: '520'
 slug: gueret-bastion-de-la-fin-des-mondes
 titre: Guéret, bastion de la fin des mondes
-resume: En 2012, deux siècles de prestige atlante attirent à Guéret mystiques, survivalistes et ufologues ; face aux autonomes de Tarnac, l’État invente malgré lui la « mouvance atlanto-autonome ».
-date_divergence: '1874'
-precision_date: annee
+resume: En 1874, un chantier près de Guéret révèle un complexe de l’âge du Bronze associé prudemment au
+  mythe atlante. Sa réputation attire les attentes apocalyptiques de 2012 et nourrit une implantation
+  néorurale durable, puis une culture locale disputée.
+date_divergence: '1874-09-17'
+precision_date: jour
 lieux_divergence:
-- nom: Guéret, France
-  latitude: 46.1719
-  longitude: 1.8711
-- nom: Tarnac, France
-  latitude: 45.6772
-  longitude: 1.9431
+- nom: Saint-Léger-le-Guérétois, France (commune repère du vallon fictif)
+  latitude: 46.1519
+  longitude: 1.8144
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  Ce scénario prolonge la découverte de 1874 : en 2012, Guéret est devenue le
-  siège d’une Atlantide admise par les archéologues dans un sens prudent, mais
-  déformée depuis deux siècles par l’ésotérisme. À l’approche du 21 décembre,
-  cette réputation, les logements abordables et la faible densité de la Creuse
-  attirent des ufologues, néodruides, thérapeutes quantiques, survivalistes
-  mystiques et prophètes du calendrier maya. Sylvain Durif leur sert de figure
-  emblématique, sans jamais parvenir à mettre d’accord une communauté qui passe
-  autant de temps à s’excommunier qu’à préparer l’Ascension.
+premisse_complete: 'Le 17 septembre 1874, dans un vallon du secteur de Saint-Léger-le-Guérétois, un chantier
+  de drainage met au jour des ouvrages hydrauliques et des dépôts de l’âge du Bronze. L’instituteur fictif
+  Étienne Besse alerte les érudits. La découverte fait de Guéret un centre de recherche, sans établir
+  de filiation certaine entre le site et Platon. Les récupérations ésotériques transforment pourtant une
+  origine possible du récit atlante en promesse de salut.
 
-  À quelques dizaines de kilomètres, les autonomes autour de Tarnac voient avec
-  consternation ces nouveaux convertis au retour à la terre. Les deux mondes
-  partagent, vus de Paris, le rejet des institutions, les réseaux parallèles et
-  l’autonomie matérielle ; de près, le matérialisme politique des uns rend les
-  cosmologies des autres insupportables. Chargés de cartographier ce milieu où
-  militantisme, médecines alternatives, écologie radicale et survivalisme se
-  croisent réellement, les services de renseignement créent la « mouvance
-  atlanto-autonome ». Tarnac y voit une insulte ; Guéret une consécration.
 
-  Le 21 décembre, il pleut et le monde ne finit pas. Personne ne repart pourtant :
-  des maisons ont été achetées, des exploitations ouvertes, des couples formés et
-  des commerces créés. Guéret devient une Sedona française dont la municipalité
-  n’avalise aucune théorie pléiadienne, mais apprécie les chambres d’hôtes
-  remplies. Vers 2030, les enfants des néoruraux, des autonomes et des illuminés
-  inventent une culture locale qui moque leurs parents tout en faisant de
-  l’Atlantide un véritable mythe limousin.
-notes_conception: >-
-  Le changement de registre est volontaire : ce second volet est une comédie
-  anthropologique née des conséquences du premier, non une succession de gags sur
-  2012. Préserver l’autonomie politique réelle des habitants de Tarnac et faire
-  des services de renseignement un point de vue compétent mais inévitablement mal
-  outillé. Les archéologues, épuisés par cent quarante ans de démentis, forment un
-  quatrième camp. Garder enfin les Creusois au centre : les nouveaux venus croient
-  habiter le centre cosmique de l’humanité ; les habitants vivent chez eux.
+  À partir des années 2000, cette réputation et les maisons accessibles attirent des ménages dont les
+  emplois, les travaux et les relations précèdent souvent les convictions apocalyptiques. Sylvain Durif
+  devient, dans cette branche, l’emblème médiatique de groupes incompatibles. Des échanges matériels avec
+  des autonomes proches de Tarnac conduisent les services à forger en juin 2012 la catégorie fictive de
+  « mouvance atlanto-autonome », dont la circulation efface les précautions initiales.
+
+
+  Le 21 décembre 2012, la pluie gêne les rassemblements et aucune transformation cosmique ne survient.
+  Les touristes repartent ; les ménages installés conservent maisons, engagements et liens de voisinage.
+  Les séjours spirituels se reconvertissent, la municipalité sépare communication publique et prestations
+  privées, et les chercheurs défendent leurs collections. Les revenus touristiques soutiennent des activités
+  tout en renchérissant certains logements et en reposant sur un travail d’accueil inégalement reconnu.
+
+
+  La pandémie et les tensions sur l’eau révèlent les dépendances que les discours d’autonomie minimisent.
+  Entre 2026 et 2030, Lila Sorel, Noé Arnaud-Benamar et Inès Chabrol transforment les archives familiales
+  de 2012 en créations et en fêtes locales. Au 21 décembre 2030, l’Atlantide devient un mythe limousin
+  assumé comme récit, sans réconcilier toutes les convictions ni résoudre les difficultés de logement,
+  de transport et de revenu.'
+notes_conception: 'Le changement de registre est volontaire : ce second volet est une comédie anthropologique
+  née des conséquences du premier, non une succession de gags sur 2012. Préserver l’autonomie politique
+  réelle des habitants de Tarnac et faire des services de renseignement un point de vue compétent mais
+  inévitablement mal outillé. Les archéologues, épuisés par cent quarante ans de démentis, forment un
+  quatrième camp. Garder enfin les Creusois au centre : les nouveaux venus croient habiter le centre cosmique
+  de l’humanité ; les habitants vivent chez eux. La date du 17 septembre est explicitement fixée par la
+  fiction au chapitre I, non attestée historiquement. Le point cartographique représente la commune de
+  Saint-Léger-le-Guérétois : le vallon inventé ne possède pas de localisation cadastrale. Guéret et Tarnac
+  sont les pôles du récit ultérieur, pas deux lieux de découverte.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -62,16 +62,50 @@ classement:
   dominantes:
   - sociale
   - culturelle
-  - politique
+  - economique
+  - institutionnelle
   tonalites:
   - satirique
   - ambigue
 editorial:
+  question_centrale: Que reste-t-il d’une promesse de fin du monde lorsque ceux qui y croient ont déjà
+    acheté des maisons et noué des liens ?
+  singularite: Une comédie sociale suit les factures, le travail des femmes, les remorques et les archives
+    familiales par lesquels une réputation archéologique devient une implantation durable, puis un mythe
+    local.
+  conflit_structurant: Habitants, croyants, autonomes, chercheurs et administrations partagent des ressources
+    sans partager leurs raisons de vivre ici ; l’accueil et la mise en récit du territoire redistribuent
+    revenus, travail et droit de se définir.
   motifs:
   - l-atlantide-de-gueret
+  - idee-devenue-institution
+  - centre-contre-peripherie
 entites:
   personnages:
   - Sylvain Durif
+  - Étienne Besse
+  - Mireille Chabrol
+  - Denise Chabrol
+  - Claire Vignal
+  - Nadia Sorel
+  - Étienne Sorel
+  - Camille Arnaud
+  - Malik Benamar
+  - Gilles Vautrin
+  - Monique Ferrand
+  - Hélène Roussel
+  - Antoine Delmas
+  - Lila Sorel
+  - Noé Arnaud-Benamar
+  - Inès Chabrol
+  organisations:
+  - Institut des sociétés protohistoriques du Limousin
+  - Les Eaux de traverse
+  - DCRI
+  - DGSI
+  lieux:
+  - Guéret, France
+  - Tarnac, France
 relations:
   variantes: []
   scenarios_apparentes: []

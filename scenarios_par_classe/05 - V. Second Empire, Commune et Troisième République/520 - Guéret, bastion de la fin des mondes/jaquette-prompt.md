@@ -1,0 +1,7 @@
+# Jaquette
+
+Image créée avec l’outil intégré imagegen, au format PNG portrait 1024 × 1536, enregistrée dans `jaquette.png`.
+
+## Prompt utilisé
+
+Use case: illustration-story. Jaquette originale de roman français d'uchronie sociale, portrait 2:3, 1024 x 1536. Illustration peinte détaillée, élégante, réalisme sensible avec ironie discrète. Guéret et campagne limousine en décembre 2012 sous une pluie persistante, maisons de granite aux toits d'ardoise, collines boisées humides. Au premier plan une quincaillière d'une cinquantaine d'années en manteau pratique transporte une pile de bols vers une salle éclairée, une femme en châle ésotérique et une jeune militante en veste de pluie sombre installent une table et une marmite; près d'elles une remorque chargée de bois et une rallonge électrique. Au second plan quelques visiteurs diversement vêtus, certains en poncho spirituel, d'autres en imperméable ordinaire, attendent sans spectacle cosmique. Par une fenêtre du musée voisin on aperçoit une vitrine contenant de modestes bois archéologiques et des fragments de conduites antiques, sans temple fantastique. Composition verticale lisible, trois plans, pluie bleu ardoise, granite gris, chaleur ambrée des fenêtres et de la soupe; humanité, vie quotidienne qui continue après une apocalypse manquée. Aucun phénomène surnaturel réel, aucune soucoupe, aucune pyramide, pas de désert. Ni titre, ni texte, ni lettres, ni logo, ni signature, ni filigrane.
