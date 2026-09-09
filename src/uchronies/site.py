@@ -106,6 +106,7 @@ POSITION_MAX_FRISE = 100.0
 QUALITE_JAQUETTE_WEBP = 82
 LARGEUR_COUVERTURE_PARCOURS_WEBP = 1200
 QUALITE_COUVERTURE_PARCOURS_WEBP = 80
+NOMS_INTRO_JAQUETTE = ("video-intro.mp4", "video-intro.webm")
 
 
 @dataclass
@@ -177,6 +178,7 @@ class Uchronie:
     scenarios: list[ScenarioDeveloppe]
     sources: str | None
     jaquette: Path | None
+    intro_jaquette: Path | None
     niveau: str
     format_editorial: str
     statut: str
@@ -639,6 +641,7 @@ def charge_uchronie(fiche_path: Path, jaquettes_defaut_dir: Path) -> Uchronie:
         if (fiche_path.parent / SOURCES_FILENAME).is_file()
         else None,
         jaquette=prochaine_jaquette(fiche_path.parent, int(classe_id_texte), jaquettes_defaut_dir),
+        intro_jaquette=prochaine_intro_jaquette(fiche_path.parent),
         niveau=str(publication.get("niveau_editorial", "atelier")),
         format_editorial=str(publication.get("format", "premisse")),
         statut=str(publication.get("statut", "brouillon")),
@@ -850,6 +853,15 @@ def prochaine_jaquette(dossier: Path, classe_id: int, jaquettes_defaut_dir: Path
     jaquette_defaut = jaquettes_defaut_dir / f"{modele}.webp"
     if jaquette_defaut.is_file():
         return jaquette_defaut
+    return None
+
+
+def prochaine_intro_jaquette(dossier: Path) -> Path | None:
+    """Retourne la vidéo qui ouvre la jaquette d'un scénario, si le dossier en porte une."""
+    for nom in NOMS_INTRO_JAQUETTE:
+        intro = dossier / nom
+        if intro.is_file():
+            return intro
     return None
 
 
@@ -1156,6 +1168,33 @@ def ecrit_ressources(sortie: Path, ressources_source_dir: Path) -> str:
     return hashlib.sha256(contenu).hexdigest()[:12]
 
 
+def copie_intros_jaquette(uchronies: list[Uchronie], sortie: Path) -> dict[str, JaquettePubliee]:
+    """Publie telles quelles les vidéos qui ouvrent les jaquettes des scénarios."""
+    dossier_intros = sortie / "assets" / "intros"
+    dossier_intros.mkdir(exist_ok=True)
+    noms_attendus: set[str] = set()
+    resultat: dict[str, JaquettePubliee] = {}
+
+    for uchronie in uchronies:
+        if not uchronie.intro_jaquette:
+            continue
+        nom = f"{uchronie.slug}{uchronie.intro_jaquette.suffix.lower()}"
+        noms_attendus.add(nom)
+        contenu = uchronie.intro_jaquette.read_bytes()
+        destination = dossier_intros / nom
+        if not destination.is_file() or destination.read_bytes() != contenu:
+            destination.write_bytes(contenu)
+        resultat[uchronie.slug] = JaquettePubliee(
+            chemin=f"assets/intros/{nom}",
+            version=hashlib.sha256(contenu).hexdigest()[:12],
+        )
+
+    for ancienne_intro in dossier_intros.iterdir():
+        if ancienne_intro.is_file() and ancienne_intro.name not in noms_attendus:
+            ancienne_intro.unlink()
+    return resultat
+
+
 def genere_image_webp(source: Path, destination: Path, largeur: int, qualite: int) -> bytes:
     """Convertit une image PNG en WebP, à la taille adaptée à son usage."""
     with Image.open(source) as image:
@@ -1247,12 +1286,14 @@ class Rendu:
         couvertures_parcours: dict[str, JaquettePubliee],
         prefixe: str = "",
         personnages: dict[str, str] | None = None,
+        intros_jaquette: dict[str, JaquettePubliee] | None = None,
     ) -> None:
         self.jaquettes = jaquettes
         self.motifs = motifs
         self.couvertures_parcours = couvertures_parcours
         self.prefixe = prefixe
         self.personnages = personnages or {}
+        self.intros_jaquette = intros_jaquette or {}
 
     def libelle_motif(self, motif: str) -> str:
         return libelle_motif(motif, self.motifs)
@@ -1288,6 +1329,10 @@ class Rendu:
     def source_jaquette(self, uchronie: Uchronie) -> str | None:
         jaquette = self.jaquettes.get(uchronie.slug)
         return f"{self.prefixe}{jaquette.chemin}?v={jaquette.version}" if jaquette else None
+
+    def source_intro_jaquette(self, uchronie: Uchronie) -> str | None:
+        intro = self.intros_jaquette.get(uchronie.slug)
+        return f"{self.prefixe}{intro.chemin}?v={intro.version}" if intro else None
 
     def source_couverture_parcours(self, motif: str) -> str | None:
         couverture = self.couvertures_parcours.get(motif)
@@ -1938,9 +1983,15 @@ def page_fiche(
     premisse = uchronie.premisse_complete or uchronie.resume
     premisse_html = markdown_vers_html(premisse)
     jaquette = rendu.source_jaquette(uchronie)
+    intro = rendu.source_intro_jaquette(uchronie)
+    video = (
+        f'<video class="jaquette-intro" src="{intro}" muted playsinline preload="auto" aria-hidden="true"></video>'
+        if intro
+        else ""
+    )
     figure = (
-        f'<figure class="jaquette-fiche"><img src="{jaquette}" '
-        f'alt="Jaquette du scénario : {html.escape(uchronie.titre, quote=True)}">'
+        f'<figure class="jaquette-fiche"><div class="jaquette-cadre"><img src="{jaquette}" '
+        f'alt="Jaquette du scénario : {html.escape(uchronie.titre, quote=True)}">{video}</div>'
         f"<figcaption>Jaquette du scénario</figcaption></figure>"
         if jaquette
         else ""
@@ -2166,6 +2217,7 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
     sortie.mkdir(parents=True, exist_ok=True)
     version_assets = ecrit_ressources(sortie, ressources_source_dir)
     jaquettes = copie_jaquettes(uchronies, sortie, jaquettes_defaut_dir)
+    intros_jaquette = copie_intros_jaquette(uchronies, sortie)
     couvertures_parcours = copie_couvertures_parcours(vocabulaire_motifs, sortie, couvertures_parcours_source_dir)
     jaquette_accueil = next(
         (uchronie for uchronie in uchronies if jaquette_partageable(uchronie, jaquettes_defaut_dir)), None
@@ -2185,7 +2237,7 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
     pages_parcours = sortie / "parcours"
     nettoie_pages(pages_parcours, {slugifie(motif) for motif in motifs})
 
-    rendu_fiche = Rendu(jaquettes, vocabulaire_motifs, couvertures_parcours, "../", personnages)
+    rendu_fiche = Rendu(jaquettes, vocabulaire_motifs, couvertures_parcours, "../", personnages, intros_jaquette)
     for uchronie in uchronies:
         (pages / f"{uchronie.slug}.html").write_text(
             page_html(

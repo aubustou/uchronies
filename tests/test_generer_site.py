@@ -746,6 +746,49 @@ class TestFiltrageFrise(unittest.TestCase):
             self.assertIn('class="jaquette-fiche"', fiche)
             self.assertIn("../assets/jaquettes/01-101.webp?v=", fiche)
 
+    def test_l_intro_video_precede_la_jaquette_quand_elle_existe(self) -> None:
+        """Le scénario qui porte une video-intro.mp4 la joue par-dessus sa jaquette."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            sans_intro = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+
+            developpe = self.source / "01 - Antiquité" / "101 - Scénario développé"
+            (developpe / "video-intro.mp4").write_bytes(b"mp4 de test")
+            self.genere(sortie)
+            avec_intro = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+            publiee = sortie / "assets" / "intros" / "01-101.mp4"
+            self.assertTrue(publiee.is_file())
+            self.assertEqual(publiee.read_bytes(), b"mp4 de test")
+            styles = (sortie / "assets" / "style.css").read_text(encoding="utf-8")
+            autre_fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+
+        self.assertNotIn("jaquette-intro", sans_intro)
+        self.assertNotIn("jaquette-intro", autre_fiche)
+        self.assertRegex(
+            avec_intro,
+            r'<video class="jaquette-intro" src="\.\./assets/intros/01-101\.mp4\?v=[0-9a-f]{12}"',
+        )
+        self.assertIn('<div class="jaquette-cadre">', avec_intro)
+        self.assertIn('.jaquette-intro[data-etat="joue"]', styles)
+
+    def test_l_intro_video_disparait_du_site_quand_sa_source_est_retiree(self) -> None:
+        """Retirer la vidéo du dossier la retire aussi de la sortie déjà générée."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            intro = self.source / "01 - Antiquité" / "101 - Scénario développé" / "video-intro.mp4"
+            intro.write_bytes(b"mp4 de test")
+            self.genere(sortie)
+            self.assertTrue((sortie / "assets" / "intros" / "01-101.mp4").is_file())
+
+            intro.unlink()
+            self.genere(sortie)
+
+            self.assertFalse((sortie / "assets" / "intros" / "01-101.mp4").is_file())
+            fiche = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+
+        self.assertNotIn("jaquette-intro", fiche)
+
     def test_les_pages_contiennent_des_metadonnees_de_partage(self) -> None:
         """Les aperçus sociaux exposent titre, résumé, URL et jaquette."""
         site = url_site()

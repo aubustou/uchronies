@@ -85,6 +85,21 @@ la même barre de filtres que le catalogue : recherche, facettes Statut et
 Période, et compteur vivant. C'est le chemin d'accès aux deux prompts de
 production, qui sont générés dans les coulisses de chaque fiche.
 
+### Intro vidéo d'une jaquette
+
+Un scénario peut ouvrir sa jaquette sur une courte vidéo : déposer un fichier
+`video-intro.mp4` — ou `video-intro.webm` — dans son dossier suffit, rien n'est
+à déclarer dans la fiche. Le générateur le publie tel quel dans
+`assets/intros/<classe>-<numero>.mp4`, avec une empreinte de cache. Les
+scénarios sans ce fichier affichent directement leur jaquette.
+
+La vidéo est jouée une fois, en muet, sans commande visible, par-dessus la
+jaquette ; à la fin, elle s'efface en fondu pour la découvrir. Elle est ignorée
+lorsque le navigateur refuse la lecture automatique ou que le visiteur a demandé
+de réduire les animations : la jaquette reste alors seule visible. Compose-la
+donc au format portrait de la jaquette, brève et légère, et fais-la terminer sur
+l'image de la jaquette pour que le raccord soit invisible.
+
 Les « scénarios apparentés » d'une fiche sont eux aussi déduits des motifs
 qu'elle partage, c'est-à-dire de listes déclarées une seule fois. Une fiche n'a
 donc rien à recopier pour être reliée à ses voisines, et chaque carte affiche ce

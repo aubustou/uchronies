@@ -302,3 +302,15 @@ document.querySelectorAll('.copier-prompt').forEach(bouton=>{
     if(zone) copieTexte(zone, bouton, libelle);
   });
 });
+
+const introJaquette=document.querySelector('.jaquette-intro');
+if(introJaquette&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const revele=()=>{ introJaquette.dataset.etat='joue'; };
+  const efface=()=>{ delete introJaquette.dataset.etat; };
+  introJaquette.muted=true;
+  introJaquette.addEventListener('playing',revele);
+  introJaquette.addEventListener('ended',efface);
+  introJaquette.addEventListener('error',efface);
+  const lecture=introJaquette.play();
+  if(lecture&&lecture.catch) lecture.catch(efface);
+}

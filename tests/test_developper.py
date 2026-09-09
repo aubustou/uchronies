@@ -51,6 +51,7 @@ def uchronie_de_test(**remplacements: object) -> Uchronie:
         "scenarios": [],
         "sources": None,
         "jaquette": None,
+        "intro_jaquette": None,
         "niveau": "atelier",
         "format_editorial": "premisse",
         "statut": "a_developper",
