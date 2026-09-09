@@ -30,8 +30,7 @@ editorial:
   singularite: Roosevelt reconnaît de Gaulle avant que la France libre ne soit devenue une évidence militaire, faisant de la légitimité diplomatique un moteur de guerre.
   conflit_structurant: La France gagne des moyens d’action et une voix alliée, mais doit ensuite empêcher Washington de définir seul le prix politique de cette aide.
   motifs:
-  - centre-contre-peripherie
-  - homme-providentiel
-  - les-hommes-de
-  - victoire-empoisonnee
-  - les-hommes-de
+    - centre-contre-peripherie
+    - homme-providentiel
+    - les-hommes-de
+    - victoire-empoisonnee
