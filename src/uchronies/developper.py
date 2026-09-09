@@ -186,11 +186,11 @@ def est_premisse_a_developper(uchronie: Uchronie, motifs: dict[str, Motif]) -> b
     """Indique qu'une prémisse peut être développée par l'automatisation.
 
     Les compositions en miroir et les scénarios composites ne sont pas des
-    points d'entrée. Lors d'un tirage aléatoire, les cycles sont ensuite
-    filtrés par :func:`est_prochaine_premisse_de_cycle`, qui en respecte
-    l'ordre de production. Les scénarios apparentés restent éligibles, car ce
-    lien est seulement une proximité éditoriale et ne rend pas la prémisse
-    dépendante.
+    points d'entrée. Lors d'un tirage aléatoire, les parcours chronologiques
+    sont ensuite filtrés par :func:`est_prochaine_premisse_de_cycle`, qui en
+    respecte l'ordre de production. Les scénarios apparentés restent éligibles,
+    car ce lien est seulement une proximité éditoriale et ne rend pas la
+    prémisse dépendante.
     """
     if uchronie.format_editorial != "premisse" or uchronie.statut != "a_developper" or uchronie.developpe:
         return False
@@ -201,7 +201,7 @@ def est_premisse_a_developper(uchronie: Uchronie, motifs: dict[str, Motif]) -> b
 
 
 def premiere_premisse_non_developpee(motif: Motif, par_slug: dict[str, Uchronie]) -> Uchronie | None:
-    """Retourne le premier jalon non rédigé d'un cycle, dans son ordre déclaré."""
+    """Retourne le premier jalon non rédigé d'un parcours, dans son ordre déclaré."""
     for membre in sorted(motif.selection, key=lambda membre: membre.position):
         uchronie = par_slug.get(membre.scenario)
         if uchronie is not None and not uchronie.developpe:
@@ -212,26 +212,26 @@ def premiere_premisse_non_developpee(motif: Motif, par_slug: dict[str, Uchronie]
 def est_prochaine_premisse_de_cycle(
     uchronie: Uchronie, motifs: dict[str, Motif], par_slug: dict[str, Uchronie]
 ) -> bool:
-    """Vérifie qu'une fiche de cycle est le prochain jalon restant à produire.
+    """Vérifie qu'une fiche est le prochain jalon d'un parcours chronologique.
 
-    Une fiche hors cycle reste éligible. Si elle appartient à plusieurs cycles,
-    elle doit être le premier jalon non rédigé de chacun d'eux, afin de ne
-    contourner aucun ordre éditorial.
+    Une fiche hors parcours chronologique reste éligible. Si elle appartient à
+    plusieurs parcours de ce type, elle doit être le premier jalon non rédigé
+    de chacun d'eux, afin de ne contourner aucun ordre éditorial.
     """
-    cycles = [
+    parcours_chronologiques = [
         motifs[identifiant]
         for identifiant in uchronie.motifs
-        if identifiant in motifs and motifs[identifiant].type_collection == "Cycle"
+        if identifiant in motifs and motifs[identifiant].presentation == "chronologique"
     ]
-    return all(premiere_premisse_non_developpee(cycle, par_slug) is uchronie for cycle in cycles)
+    return all(premiere_premisse_non_developpee(parcours, par_slug) is uchronie for parcours in parcours_chronologiques)
 
 
 def premisses_eligibles(source: Path, *, respecte_cycles: bool = True) -> list[Uchronie]:
     """Liste les fiches développables.
 
-    Le tirage aléatoire conserve uniquement le prochain jalon de chaque cycle.
-    Un ciblage explicite peut désactiver cette contrainte pour développer une
-    étape précise du cycle.
+    Le tirage aléatoire conserve uniquement le prochain jalon de chaque
+    parcours chronologique. Un ciblage explicite peut désactiver cette
+    contrainte pour développer une étape précise du parcours.
     """
     motifs = charge_motifs(source)
     uchronies = charge_uchronies(source)

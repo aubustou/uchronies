@@ -174,9 +174,11 @@ uchronies-developper
 
 Le tirage écarte les fiches qui ne sont pas des points d'entrée : les scénarios
 déjà rédigés, les variantes, les composites de la classe XIV et les prémisses
-prises dans une composition en miroir. Un cycle participe au tirage, mais une
-seule de ses fiches peut être retenue : le premier jalon, selon l'ordre de sa
-sélection éditoriale, qui ne possède pas encore de scénario.
+prises dans une composition en miroir. Un parcours chronologique participe au
+tirage, mais une seule de ses fiches peut être retenue : le premier jalon,
+selon l'ordre de sa sélection éditoriale, qui ne possède pas encore de
+scénario. Cette règle s'applique donc aussi bien aux cycles qu'aux diptyques et
+triptyques chronologiques.
 
 | Option | Effet |
 | --- | --- |

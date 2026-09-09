@@ -90,22 +90,23 @@ class TestSelectionDesPremisses(unittest.TestCase):
         self.assertFalse(est_premisse_a_developper(uchronie_de_test(motifs=["miroir"]), motifs))
         self.assertTrue(est_premisse_a_developper(uchronie_de_test(motifs=["libre"]), motifs))
 
-    def test_seul_le_premier_jalon_non_redige_d_un_cycle_est_eligible(self) -> None:
-        premier = uchronie_de_test(slug_editorial="premier", motifs=["cycle"])
-        deuxieme = uchronie_de_test(slug_editorial="deuxieme", motifs=["cycle"])
-        troisieme = uchronie_de_test(slug_editorial="troisieme", motifs=["cycle"])
-        cycle = Motif(
-            "cycle",
-            "Cycle",
+    def test_seul_le_premier_jalon_non_redige_d_un_diptyque_chronologique_est_eligible(self) -> None:
+        premier = uchronie_de_test(slug_editorial="premier", motifs=["diptyque"])
+        deuxieme = uchronie_de_test(slug_editorial="deuxieme", motifs=["diptyque"])
+        troisieme = uchronie_de_test(slug_editorial="troisieme", motifs=["diptyque"])
+        diptyque = Motif(
+            "diptyque",
+            "Diptyque",
             "Question ?",
-            type_collection="Cycle",
+            presentation="chronologique",
+            type_collection="Diptyque",
             selection=(
                 SelectionMotif("premier", 1, "Départ"),
                 SelectionMotif("deuxieme", 2, "Suite"),
                 SelectionMotif("troisieme", 3, "Fin"),
             ),
         )
-        motifs = {"cycle": cycle}
+        motifs = {"diptyque": diptyque}
         par_slug = {uchronie.slug_editorial: uchronie for uchronie in (premier, deuxieme, troisieme)}
 
         self.assertTrue(est_prochaine_premisse_de_cycle(premier, motifs, par_slug))
@@ -126,6 +127,7 @@ class TestSelectionDesPremisses(unittest.TestCase):
             "cycle",
             "Cycle",
             "Question ?",
+            presentation="chronologique",
             type_collection="Cycle",
             selection=(SelectionMotif("premier", 1, "Départ"), SelectionMotif("deuxieme", 2, "Suite")),
         )
