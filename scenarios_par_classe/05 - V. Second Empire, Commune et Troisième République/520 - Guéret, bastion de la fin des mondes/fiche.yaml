@@ -8,14 +8,14 @@ resume: En 1874, un chantier près de Guéret révèle un complexe de l’âge d
 date_divergence: '1874-09-17'
 precision_date: jour
 lieux_divergence:
-- nom: Saint-Léger-le-Guérétois, France (commune repère du vallon fictif)
+- nom: Saint-Léger-le-Guérétois, France
   latitude: 46.1519
   longitude: 1.8144
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: 'Le 17 septembre 1874, dans un vallon du secteur de Saint-Léger-le-Guérétois, un chantier
-  de drainage met au jour des ouvrages hydrauliques et des dépôts de l’âge du Bronze. L’instituteur fictif
+  de drainage met au jour des ouvrages hydrauliques et des dépôts de l’âge du Bronze. L’instituteur
   Étienne Besse alerte les érudits. La découverte fait de Guéret un centre de recherche, sans établir
   de filiation certaine entre le site et Platon. Les récupérations ésotériques transforment pourtant une
   origine possible du récit atlante en promesse de salut.
