@@ -297,7 +297,7 @@ des pratiques indispensables tout en les soumettant au rythme de la parole.
 
 ## Les bénéfices ont des visages
 
-Sami Le Guen, apprenti en maintenance près de Saint-Nazaire, cesse d’être pénalisé par des pages
+Maël Le Guen, apprenti en maintenance près de Saint-Nazaire, cesse d’être pénalisé par des pages
 qu’il remplit difficilement. Devant une pompe démontée, il décrit une panne, choisit un outil et
 justifie une précaution. Sa parole s’appuie sur un objet qu’il connaît. Il obtient une
 certification que ses anciens bulletins rendaient improbable.
@@ -501,7 +501,7 @@ client. Les entretiens prennent davantage de poids, y compris pour des emplois q
 peu. Les promotions internes récompensent ceux qui savent expliquer une activité devant
 plusieurs responsables.
 
-Dans l’atelier de Sami, cette évolution produit un paradoxe. Les techniciens doivent justifier
+Dans l’atelier de Maël, cette évolution produit un paradoxe. Les techniciens doivent justifier
 verbalement leurs diagnostics, ce qui permet de repérer certaines erreurs. Mais les comptes
 rendus de maintenance, souvent générés à partir d’un échange, deviennent plus uniformes et moins
 précis. Une précaution évoquée devant la machine peut disparaître du document envoyé au service
@@ -589,9 +589,9 @@ indispensables aux forces armées, demandent les Cahiers communs, pourquoi leur 
 serait-elle secondaire au lycée ? Le ministère répond que l’instruction professionnelle peut
 répondre à des besoins particuliers. Il évite de discuter le coût d’un tel rattrapage.
 
-### Le recrutement de Sami
+### Le recrutement de Maël
 
-En 2039, Sami candidate à un poste de formateur. Il expose brillamment une panne devant le jury,
+En 2039, Maël candidate à un poste de formateur. Il expose brillamment une panne devant le jury,
 puis découvre qu’une part essentielle du travail consiste à préparer des notices fiables. Il
 suit six mois de cours du soir financés par son employeur.
 
@@ -744,7 +744,7 @@ qui se transmet gratuitement dans certaines familles. Les enseignants consacrent
 temps aux examens, tandis que les employeurs prennent en charge une part de la formation
 documentaire.
 
-La mobilité sociale conserve ses gagnants. Sami dirige une équipe de formation ; Inès emploie
+La mobilité sociale conserve ses gagnants. Maël dirige une équipe de formation ; Inès emploie
 trois intervenants et accueille des jeunes qui prennent enfin la parole. Mais ceux qui restent
 silencieux paraissent plus facilement responsables de leur exclusion, puisque le système leur
 demande seulement, en apparence, de montrer qui ils sont.
