@@ -178,7 +178,7 @@ La note produit l'effet inverse de celui recherché.
 Ses phrases passent dans Naka, qui les rend plus
 courtes, plus ironiques et très faciles à partager.
 
-À Créteil, la professeure Claire Maret reçoit des
+À Créteil, la professeure Nathalie Maret reçoit des
 copies aux connecteurs parfaits mais à la pensée
 devenue vague.  Elle redoute que l'outil fournisse
 l'apparence scolaire d'un raisonnement que l'élève
@@ -261,7 +261,7 @@ n'y lisent pas une dégradation uniforme, mais des
 conventions locales que les élèves décodent sans
 hésiter.
 
-Claire Maret interdit d'abord le clavier dans sa
+Nathalie Maret interdit d'abord le clavier dans sa
 troisième de Créteil.  Après un trimestre de
 conflits, elle demande de comparer une lettre à
 un employeur, un message à un ami et un extrait

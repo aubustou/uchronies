@@ -131,7 +131,7 @@ refroidissement de Columbus.
 Le 20 mai, il coupe la moitié des expériences non essentielles. La décision coûte trois études pharmaceutiques et un protocole universitaire
 allemand, mais elle libère assez d’électricité pour redémarrer une centrifugeuse nécessaire au système d’épuration d’eau. Le 21, une pompe russe
 revient à la vie après qu’il a remplacé un connecteur carbonisé avec une pièce destinée à un autre circuit. Le remplacement n’est pas homologué pour
-une utilisation longue, ce que Pesquet répète lui-même dans son rapport ; il offre néanmoins une semaine de marge. À Toulouse, Claire Bonnet,
+une utilisation longue, ce que Pesquet répète lui-même dans son rapport ; il offre néanmoins une semaine de marge. À Toulouse, Agnès Bonnet,
 ingénieure de permanence au CADMOS, devient son interlocutrice française la plus régulière. Elle n’a jamais rencontré Pesquet en dehors des
 briefings, mais elle apprend à reconnaître son silence : les pauses courtes signifient qu’il cherche une référence ; les pauses longues qu’il vient
 de comprendre quelque chose d’inquiétant.
@@ -476,14 +476,14 @@ un signe de fatigue, une photo de la Terre comme une déclaration d’indépenda
 
 ## Les contrôleurs de Toulouse
 
-Claire Bonnet reçoit l’ordre de ne plus être l’interlocutrice principale de Pesquet. Le CNES redoute que leur ancienne proximité donne l’impression
+Agnès Bonnet reçoit l’ordre de ne plus être l’interlocutrice principale de Pesquet. Le CNES redoute que leur ancienne proximité donne l’impression
 d’un canal officieux entre le réfugié autoproclamé et la France. Elle est remplacée par un système de rotations, où chaque échange important est
 suivi par un juriste et un médecin. Les opérateurs détestent ce dispositif, car il ralentit des décisions qui devraient parfois se prendre en
 secondes. Bonnet ne désobéit pas. Elle continue de relire les comptes rendus techniques, trouve des erreurs dans une procédure de bascule des
 batteries et fait transmettre ses corrections par la chaîne officielle.
 
 Un soir d’octobre, Pesquet laisse un message vocal non sollicité sur la boîte de service de Toulouse. Il ne parle ni d’asile ni de gouvernement ; il
-décrit, d’une voix lasse, une vibration anormale dans une pompe de Columbus et demande à « Claire ou quelqu’un qui connaît cette bête » de regarder.
+décrit, d’une voix lasse, une vibration anormale dans une pompe de Columbus et demande à « Agnès ou quelqu’un qui connaît cette bête » de regarder.
 Bonnet écoute le message à trois heures du matin. Elle appelle le responsable de salle, qui contacte Houston ; la vibration annonce une cavitation
 qui aurait pu dégrader la pompe en quelques jours. La réparation réussit. Le ministère remercie officiellement « les équipes internationales » sans
 citer Bonnet ni Pesquet.

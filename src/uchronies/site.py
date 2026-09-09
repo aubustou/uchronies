@@ -1779,6 +1779,18 @@ def entete_prompt(uchronie: Uchronie) -> str:
     return "\n".join(lignes)
 
 
+def consignes_personnages_fictifs() -> str:
+    """Règles éditoriales communes à la création et à la reprise des personnages."""
+    return """Personnages fictifs et groupes humains
+- Pars du contexte historique et sociologique — époque, territoire, milieu social, profession et institution — avant d'inventer les individus. Ne compose jamais un groupe pour atteindre une parité ou une diversité visible, et ne l'homogénéise pas non plus par réflexe.
+- Examine la composition globale de tout collectif fictif : équipe, administration, unité militaire, laboratoire, entreprise, rédaction, famille, village ou mouvement politique. Des personnes chacune possibles peuvent former ensemble un groupe statistiquement invraisemblable.
+- Respecte les biais réels du cadre : métiers très masculins ou très féminins, viviers administratifs fermés, régions peu immigrées, espaces urbains métissés, hiérarchies et endogamies professionnelles. Une anomalie importante doit avoir une raison diégétique explicite ; une divergence ancienne peut naturellement modifier ce cadre.
+- Conserve les femmes et les personnes minoritaires là où leur présence est normale ou où leur parcours individuel est plausible. Ne les réduis ni à un signe de diversité, ni à des porte-parole obligés de leur origine, de leur religion ou de leur sexe ; un personnage peut simplement exercer son métier.
+- Respecte la géographie et les générations : migrations, concentrations locales, prénoms, patronymes, études, métiers, nombre d'enfants et rapports hiérarchiques doivent correspondre autant que possible au lieu, à l'année de naissance et au milieu. Une concentration inhabituelle comme une absence notable doit être justifiée par le récit.
+- Choisis les noms à partir de l'année de naissance, de la région, de l'origine familiale éventuelle, de la classe sociale, de la génération migratoire et du contexte linguistique ou religieux pertinent. Évite les automatismes et les répétitions : ni une succession de Claire, Anne, Marie, Isabelle ou Catherine, ni des personnages maghrébins systématiquement nommés Karim, Samir, Bensaïd, Benali, Haddad ou Mansour. Évite aussi les patronymes français passe-partout répétés sans raison, tels que Martin, Dupont ou Durand.
+- Ne modifie jamais un personnage historique pour ajuster une distribution. Quand un groupe doit être corrigé, conserve si possible le personnage atypique qui fonctionne et corrige plutôt les autres membres ou explicite sa place dans le monde alternatif."""
+
+
 def prompt_scenario(uchronie: Uchronie, premisse: str) -> str:
     """Prompt de rédaction du scénario, interpolé avec les données de la fiche.
 
@@ -1819,6 +1831,8 @@ Le corpus suit un plan constant, du plus ancien scénario au plus récent. Respe
 - Distingue toujours ce qui est historiquement établi de ce qui bifurque.
 - Montre les résistances, les contradictions et les effets imprévus : une réussite doit coûter quelque chose à quelqu'un.
 - Écris en français ; tiens le même régime de temps d'un bout à l'autre du texte.
+
+{consignes_personnages_fictifs()}
 
 Markdown accepté
 Le rendu du site ne comprend que : les titres `#`, `##` et `###`, les paragraphes, les listes commençant par un tiret ou une astérisque, les citations introduites par un chevron, les séparateurs faits de trois tirets, le gras, l'italique, les liens HTTP(S) et les blocs de code délimités par trois accents graves. Pas de tableaux, pas de `####`, pas de HTML. Et seuls les `#` placés après le titre initial, ainsi que les `##` qui les précèdent, alimentent le sommaire de la page : les chapitres doivent donc être des `#`, jamais des `##`.
@@ -1883,6 +1897,8 @@ def prompt_revision(uchronie: Uchronie, premisse: str) -> str:
 Prémisse de départ
 {premisse}
 
+{consignes_personnages_fictifs()}
+
 État éditorial actuel
 - `publication.format` : `{uchronie.format_editorial}`
 - `publication.statut` : `{uchronie.statut}`
@@ -1892,12 +1908,13 @@ Méthode de reprise
 1. Lis d'abord `README.md`, `schemas/fiche.schema.json`, `motifs.yaml`, `personnages.yaml`, le `fiche.yaml`, tous les textes du scénario — `scenario.md`, les noms historiques pris en charge et les variantes `scenario-<n>.md` — ainsi que `sources.md` s'il existe. Lis aussi quelques scénarios publiés comparables de la même période ou de la même échelle : ils servent de niveau d'exigence, pas de texte à imiter ou à recopier.
 2. Établis un diagnostic de travail avant de réécrire : promesse de la prémisse, point de divergence réel et daté, maillons causaux manquants, passages génériques, anachronismes, effets sans coût, personnages ou institutions sans rôle, fins qui n'arrêtent pas réellement le monde décrit. Traite en priorité le diagnostic déjà présent dans la fiche, sans t'y limiter.
 3. Vérifie les faits qui conditionnent la branche alternative. Ne forge ni citation, ni chiffre, ni loi, ni source. Lorsqu'une donnée reste incertaine, reformule prudemment ou signale l'incertitude dans `sources.md` plutôt que d'inventer une précision.
-4. Réécris `scenario.md` en profondeur là où c'est nécessaire. Le résultat doit être un véritable scénario de 600 à 900 lignes, pas une succession de conséquences affirmées. Il commence exactement par `# {uchronie.titre}`, puis comprend un préambule en `##`, `# I. Le point de divergence — …` avec le socle réel et la divergence précise, des chapitres chronologiques de `# II.` à environ `# XII.`, `# État final — <date précise>`, puis `# Conclusion — Ce que la France a gagné, perdu et déformé`.
-5. Fais porter chaque bascule par des acteurs, des institutions, des contraintes matérielles et des choix datés. Distingue le réel de la branche alternative ; montre résistances, inerties, intérêts opposés, coûts et effets imprévus. Ne fais ni de la France le centre automatique du monde, ni d'une victoire une solution sans contrepartie. L'état final doit être situé à un jour donné et décrire concrètement institutions, société, économie, armée, place internationale et tensions ouvertes.
-6. Respecte le Markdown pris en charge : titres `#`, `##`, `###`, paragraphes, listes, citations, séparateurs, emphase, liens HTTP(S) et blocs de code. Pas de tableaux, pas de `####`, pas de HTML. Les chapitres du sommaire sont les titres `#` : ne les remplace pas par des `##`.
-7. Mets à jour `fiche.yaml` à partir du scénario corrigé, sans inventer de métadonnées. Vérifie le schéma v2, le résumé, la prémisse complète, la date et sa précision, les lieux et coordonnées, les personnages, le classement, les relations, l'éditorial et les motifs. Conserve `numero`, `slug` et le niveau éditorial ; ne promeus jamais en `bibliotheque` ou en `canon` sans décision éditoriale explicite. Mets `publication.format` à `scenario`, `publication.statut` à `publie` et `publication.date_revision` à la date réelle de la reprise ; si la remise à niveau est complète, retire le bloc `revision` devenu caduc.
-8. Complète ou corrige `sources.md` quand le scénario s'appuie sur des faits vérifiables. Assure-toi qu'une `jaquette.png` portrait, originale, sans texte ni logo, existe et correspond au scénario ; crée-la si elle manque. Ne touche jamais manuellement à `public/` ni à `site_uchronies/`.
-9. Lance, dans cet ordre, `uchronies-verifier`, `ruff check .`, `ruff format --check .`, `python -m pytest`, puis `uchronies-generer --sortie public`. Inspecte la page générée de cette fiche pour contrôler le sommaire, les accents et les liens. Corrige tout échec avant de terminer.
+4. Audite les personnages fictifs et les collectifs avant de les réécrire : composition globale, noms répétés ou génériques, cohérence avec l'époque, le lieu, la profession et l'institution. Préserve les personnages historiques et les exceptions individuelles qui fonctionnent ; corrige le groupe, le nom ou l'explication diégétique lorsque c'est nécessaire.
+5. Réécris `scenario.md` en profondeur là où c'est nécessaire. Le résultat doit être un véritable scénario de 600 à 900 lignes, pas une succession de conséquences affirmées. Il commence exactement par `# {uchronie.titre}`, puis comprend un préambule en `##`, `# I. Le point de divergence — …` avec le socle réel et la divergence précise, des chapitres chronologiques de `# II.` à environ `# XII.`, `# État final — <date précise>`, puis `# Conclusion — Ce que la France a gagné, perdu et déformé`.
+6. Fais porter chaque bascule par des acteurs, des institutions, des contraintes matérielles et des choix datés. Distingue le réel de la branche alternative ; montre résistances, inerties, intérêts opposés, coûts et effets imprévus. Ne fais ni de la France le centre automatique du monde, ni d'une victoire une solution sans contrepartie. L'état final doit être situé à un jour donné et décrire concrètement institutions, société, économie, armée, place internationale et tensions ouvertes.
+7. Respecte le Markdown pris en charge : titres `#`, `##`, `###`, paragraphes, listes, citations, séparateurs, emphase, liens HTTP(S) et blocs de code. Pas de tableaux, pas de `####`, pas de HTML. Les chapitres du sommaire sont les titres `#` : ne les remplace pas par des `##`.
+8. Mets à jour `fiche.yaml` à partir du scénario corrigé, sans inventer de métadonnées. Vérifie le schéma v2, le résumé, la prémisse complète, la date et sa précision, les lieux et coordonnées, les personnages, le classement, les relations, l'éditorial et les motifs. Conserve `numero`, `slug` et le niveau éditorial ; ne promeus jamais en `bibliotheque` ou en `canon` sans décision éditoriale explicite. Mets `publication.format` à `scenario`, `publication.statut` à `publie` et `publication.date_revision` à la date réelle de la reprise ; si la remise à niveau est complète, retire le bloc `revision` devenu caduc.
+9. Complète ou corrige `sources.md` quand le scénario s'appuie sur des faits vérifiables. Assure-toi qu'une `jaquette.png` portrait, originale, sans texte ni logo, existe et correspond au scénario ; crée-la si elle manque. Ne touche jamais manuellement à `public/` ni à `site_uchronies/`.
+10. Lance, dans cet ordre, `uchronies-verifier`, `ruff check .`, `ruff format --check .`, `python -m pytest`, puis `uchronies-generer --sortie public`. Inspecte la page générée de cette fiche pour contrôler le sommaire, les accents et les liens. Corrige tout échec avant de terminer.
 
 Termine par un compte rendu concis : diagnostic initial, réparations narratives et factuelles, longueur et plan final, état final retenu, fichiers et métadonnées modifiés, contrôles exécutés, et incertitudes qui subsistent."""
 

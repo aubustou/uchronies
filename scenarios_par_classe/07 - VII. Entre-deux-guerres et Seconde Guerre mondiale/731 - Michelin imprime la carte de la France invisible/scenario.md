@@ -67,7 +67,7 @@ Son premier réflexe n’est pas de saboter, mais de conserver la possibilité d
 
 Au début de mai 1942, une commande interne prévoit la destruction de plusieurs jeux de plaques devenus inutiles pour l’édition commerciale.
 Mallet convainc Garrel d’en distraire quelques-unes, non pour réimprimer les cartes anciennes, mais pour préparer de petits fonds muets où les repères publics pourront être complétés à la main.
-Ils agissent avec l’accord implicite de Claire Renaud, responsable fictive d’un magasin de papier qui accepte de masquer les feuilles dans des livraisons destinées aux services techniques.
+Ils agissent avec l’accord implicite de Marguerite Renaud, responsable fictive d’un magasin de papier qui accepte de masquer les feuilles dans des livraisons destinées aux services techniques.
 La divergence ne se produit ni à Londres ni dans un état-major : elle commence par le refus de mettre au rebut une mémoire routière imparfaite.
 
 Le 17 mai, les trois employés élaborent ce qu’ils appellent entre eux le « registre des passages ».
@@ -150,7 +150,7 @@ Mallet refuse : elles sont la seule manière de reconstituer rapidement certaine
 Le désaccord est moins technique qu’il n’en a l’air.
 Lui pense à la survie immédiate des personnes ; elle pense à la continuité d’un outil qui pourra servir à ceux qui ne sont pas encore engagés.
 
-Claire Renaud tranche en créant trois dépôts séparés.
+Marguerite Renaud tranche en créant trois dépôts séparés.
 Les plaques les plus précises quittent Clermont sous prétexte de maintenance et sont cachées dans des granges qui n’ont aucun lien connu avec Michelin.
 Les relevés bruts restent dans l’entreprise, mêlés à des dossiers sans intérêt apparent.
 Les exemplaires prêts à circuler sont confiés à des chauffeurs qui n’en possèdent jamais plus de cinq à la fois.

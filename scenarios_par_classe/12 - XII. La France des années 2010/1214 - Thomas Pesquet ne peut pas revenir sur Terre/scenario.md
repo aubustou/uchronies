@@ -687,7 +687,7 @@ dans quelle langue écrire une procédure d'urgence. L'anglais s'impose pour le
 vol ; le français et l'allemand subsistent dans les discussions où l'on défend
 une usine ou une responsabilité.
 
-Claire Montfort, ingénieure de rentrée chez Airbus Defence and Space, est nommée
+Véronique Montfort, ingénieure de rentrée chez Airbus Defence and Space, est nommée
 directrice système d'Asteria. Elle a travaillé sur des véhicules automatiques,
 jamais sur un équipage. Son premier ordre est révélateur : interdire l'expression
 « seulement trois personnes ». Chaque kilogramme, chaque écran et chaque vanne
@@ -728,7 +728,7 @@ de coupable.
 La crise sanitaire rend le programme plus contesté. Dans les hôpitaux, des
 soignants voient des images d'une capsule en aluminium et demandent comment on
 peut la financer. Le gouvernement répond parfois avec des arguments de filière,
-parfois avec des comparaisons de budget qui irritent. Claire Montfort obtient
+parfois avec des comparaisons de budget qui irritent. Véronique Montfort obtient
 que l'équipe cesse les visites de communication et livre gratuitement certains
 plans de ventilation à un consortium hospitalier, sans prétendre avoir inventé
 une solution miracle.
@@ -773,7 +773,7 @@ Le 13 juillet 2024, la première Ariane 6 de la branche alternative réussit un 
 
 ## L'essai que l'on attendait moins
 
-Le 9 mars 2025, une capsule Asteria sans équipage est placée sur son pas de tir pour un essai d'éjection. Un capteur d'oxygène donne une valeur incohérente durant la répétition générale. Les équipes ont la possibilité de remplacer la pièce et de tirer le lendemain ; Claire Montfort annule l'essai. Les images d'un lanceur immobile provoquent une journée de moqueries. Deux mois plus tard, l'enquête confirme que le défaut venait d'un logiciel de diagnostic commun à trois sous-systèmes.
+Le 9 mars 2025, une capsule Asteria sans équipage est placée sur son pas de tir pour un essai d'éjection. Un capteur d'oxygène donne une valeur incohérente durant la répétition générale. Les équipes ont la possibilité de remplacer la pièce et de tirer le lendemain ; Véronique Montfort annule l'essai. Les images d'un lanceur immobile provoquent une journée de moqueries. Deux mois plus tard, l'enquête confirme que le défaut venait d'un logiciel de diagnostic commun à trois sous-systèmes.
 
 L'essai de juin réussit : Asteria s'arrache du sommet d'une Ariane allumée, s'écarte de la trajectoire, ouvre ses parachutes et amerrit au large de la Guyane. La récupération par la frégate *Germinal* prend quarante-huit minutes de plus que prévu. Ce temps devient le problème suivant. Une capsule sûre qui attend trop longtemps dans une mer agitée reste un risque pour les personnes qu'elle prétend protéger.
 

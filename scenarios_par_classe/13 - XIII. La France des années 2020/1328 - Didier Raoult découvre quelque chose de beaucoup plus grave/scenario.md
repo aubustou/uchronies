@@ -16,7 +16,7 @@ La catastrophe commence dans cet intervalle entre deux phrases également défen
 
 Ce récit est une uchronie. La souche protectrice, ses propriétés, les études marseillaises décrites après la divergence, les lois nouvelles et les trajectoires politiques ultérieures appartiennent à cette fiction. Les paroles prêtées aux personnalités réelles sont inventées.
 
-Nadia Benhamou, la biologiste Claire Vignal, le statisticien Malik Cherkaoui, l'infirmier Julien Arnaud, l'ouvrière Sonia Ferreira et les autres personnages de terrain sont fictifs. Les trafics racontés ne décrivent aucune affaire réelle de l'IHU.
+Nadia Benhamou, la biologiste Élodie Viguier, le statisticien Malik Cherkaoui, l'infirmier Julien Arnaud, l'ouvrière Sonia Ferreira et les autres personnages de terrain sont fictifs. Les trafics racontés ne décrivent aucune affaire réelle de l'IHU.
 
 ## Repères historiques établis avant la divergence
 
@@ -46,7 +46,7 @@ C'est dans cette situation, et non dans une France déjà informée des résulta
 
 ## La divergence
 
-Le 30 mars 2020, à 18 h 20, dans une salle de travail de l'IHU, Claire Vignal signale à Raoult un regroupement inhabituel parmi des prélèvements conservés depuis le début du mois. Dix-sept dossiers présentent une même lignée virale et une évolution clinique constamment légère.
+Le 30 mars 2020, à 18 h 20, dans une salle de travail de l'IHU, Élodie Viguier signale à Raoult un regroupement inhabituel parmi des prélèvements conservés depuis le début du mois. Dix-sept dossiers présentent une même lignée virale et une évolution clinique constamment légère.
 
 Le point de divergence tient à ce que cette lignée possède réellement une combinaison de propriétés absente de notre histoire : elle provoque une infection bénigne et suscite une immunité durable contre les formes mortelles des autres lignées du même virus, y compris celles qui apparaîtront ensuite.
 
@@ -64,7 +64,7 @@ Toutes les limites qui structureront le conflit découlent de ces propriétés i
 
 ## Ce que personne ne sait encore
 
-Le soir du 30 mars, Vignal n'a pas découvert à elle seule l'ensemble de ces propriétés. Elle présente un signal. Raoult comprend immédiatement qu'il peut être plus important que le médicament autour duquel se concentre sa notoriété.
+Le soir du 30 mars, Viguier n'a pas découvert à elle seule l'ensemble de ces propriétés. Elle présente un signal. Raoult comprend immédiatement qu'il peut être plus important que le médicament autour duquel se concentre sa notoriété.
 
 Il demande de reprendre les dossiers et de rechercher des confirmations. Malik Cherkaoui, statisticien appelé en renfort, refuse la première formulation du compte rendu : dix-sept observations ne permettent pas d'écrire « immunité ».
 
@@ -72,7 +72,7 @@ Il obtient le mot « hypothèse ». Raoult obtient que l'équipe consacre du tem
 
 ### Le tableau blanc
 
-Vignal trace trois colonnes : identité de la lignée, gravité de l'infection, protection ultérieure. Elle refuse que les mêmes coches répondent aux trois questions.
+Viguier trace trois colonnes : identité de la lignée, gravité de l'infection, protection ultérieure. Elle refuse que les mêmes coches répondent aux trois questions.
 
 Une interne demande si les personnes légèrement atteintes ne sont pas simplement plus jeunes. Cherkaoui ajoute l'âge au tableau. Un autre demande si elles prennent toutes le traitement. Les dossiers montrent déjà que non.
 
@@ -90,7 +90,7 @@ Ces observations restent fragiles. Les personnes qui répondent au téléphone n
 
 Le 22 avril, Raoult accepte une coopération avec des équipes lyonnaises et parisiennes. Dans cette branche, l'Inserm coordonne la comparaison des cohortes ; l'IHU conserve ses responsabilités cliniques et doit partager le contrôle de l'interprétation.
 
-L'accord ne met pas fin aux querelles. Il rend cependant coûteuse une annonce que les partenaires ne pourraient pas reproduire. Vignal tient à cette contrainte précisément parce que le nom de son directeur garantit une audience immédiate.
+L'accord ne met pas fin aux querelles. Il rend cependant coûteuse une annonce que les partenaires ne pourraient pas reproduire. Viguier tient à cette contrainte précisément parce que le nom de son directeur garantit une audience immédiate.
 
 En parallèle, les résultats concernant l'hydroxychloroquine se dégradent. La séparation entre les groupes de patients montre que l'évolution favorable suit la lignée virale et non la prescription. La découverte explique une partie des illusions locales sans expliquer toute la controverse nationale.
 
@@ -206,9 +206,9 @@ Lorsqu'un foyer épidémique apparaît parmi eux, Valcroze invoque le délai né
 
 À Marseille, des collectifs opposent ces séjours aux files de personnes modestes. Ils réclament une mise à disposition publique. Certains réclament des essais encadrés ; d'autres veulent l'ouverture immédiate des collections. Le même mot, « accès », recouvre deux politiques incompatibles.
 
-### Le bureau de Vignal
+### Le bureau de Viguier
 
-Un soir, Vignal trouve cent quatre-vingt-deux messages personnels dans sa boîte professionnelle. Elle commence à répondre, puis s'arrête au dix-septième. Chaque réponse exige d'expliquer pourquoi un résultat certain ne produit pas encore une place disponible.
+Un soir, Viguier trouve cent quatre-vingt-deux messages personnels dans sa boîte professionnelle. Elle commence à répondre, puis s'arrête au dix-septième. Chaque réponse exige d'expliquer pourquoi un résultat certain ne produit pas encore une place disponible.
 
 Elle transmet les demandes vers une cellule hospitalière. Le lendemain, un message l'accuse de cacher la découverte aux malades. Un autre lui propose de financer un service entier si elle accepte d'abord une famille.
 
@@ -260,7 +260,7 @@ Julien se porte candidat et satisfait aux critères. Le nombre de candidats dép
 
 Il continue à travailler dans le service où certains participants viennent pour leur suivi. Il les soigne sans leur reprocher leur chance, mais cesse de regarder les émissions qui décrivent l'essai comme une libération offerte aux soignants.
 
-Vignal demande que le nombre de refus et leurs motifs soient publiés avec le nombre d'inclusions. Les administrateurs craignent un indicateur de pénurie. Elle répond que la pénurie existe déjà, simplement sans tableau.
+Viguier demande que le nombre de refus et leurs motifs soient publiés avec le nombre d'inclusions. Les administrateurs craignent un indicateur de pénurie. Elle répond que la pénurie existe déjà, simplement sans tableau.
 
 # VI. Mars-décembre 2021 — Le vaccin et la place en chambre
 
@@ -276,7 +276,7 @@ Les résultats disponibles montrent une forte diminution des formes graves. Ils 
 
 Raoult insiste sur la singularité de sa découverte. Une partie de ses partisans transforme cette singularité en argument contre toute vaccination. Il condamne les vendeurs qui utilisent son nom, mais ses interventions entretiennent parfois la hiérarchie qu'ils exploitent.
 
-Vignal défend publiquement les deux voies. Elle perd des invitations dans les émissions où l'on attend d'elle qu'elle choisisse un camp. Le travail commun continue au prix d'une séparation croissante entre le laboratoire et ses fidèles.
+Viguier défend publiquement les deux voies. Elle perd des invitations dans les émissions où l'on attend d'elle qu'elle choisisse un camp. Le travail commun continue au prix d'une séparation croissante entre le laboratoire et ses fidèles.
 
 ## Le programme Passerelle
 
@@ -392,7 +392,7 @@ Nadia récupère ses livraisons matinales normales. Elle perd une partie de sa c
 
 Raoult demeure le découvreur associé à M-17, mais la gouvernance du programme ne repose plus sur lui. Un conseil scientifique extérieur et des représentants des patients contrôlent les orientations du réseau.
 
-Il considère cette évolution comme une reprise en main parisienne. Vignal y voit la condition de survie de la découverte après le départ de ceux qui l'ont faite.
+Il considère cette évolution comme une reprise en main parisienne. Viguier y voit la condition de survie de la découverte après le départ de ceux qui l'ont faite.
 
 ### L'audition de Julien
 
@@ -430,13 +430,13 @@ Les licences publiques négociées par la France limitent certaines exclusivité
 
 ## La rive sud
 
-À Tunis, l'infectiologue fictive Leïla Mansour conteste une coopération qui consiste surtout à orienter les patients aisés vers l'Europe. Elle demande des moyens de recherche et de soin sur place.
+À Tunis, l'infectiologue fictive Leïla Baccouche conteste une coopération qui consiste surtout à orienter les patients aisés vers l'Europe. Elle demande des moyens de recherche et de soin sur place.
 
 L'accord franco-tunisien signé dans cette branche en octobre 2024 finance des formations, un suivi commun et une capacité hospitalière limitée. Il ne comporte pas de promesse de couverture générale.
 
 Les premières places locales réduisent certaines dépenses de voyage, mais provoquent une nouvelle file d'attente. Les familles qui ne sont pas retenues accusent les deux gouvernements de sélectionner les protégés.
 
-Mansour publie les critères et les délais. Elle reçoit des pressions pour réserver quelques places aux personnalités qui soutiennent le financement. Elle refuse et voit une partie des engagements privés différée.
+Baccouche publie les critères et les délais. Elle reçoit des pressions pour réserver quelques places aux personnalités qui soutiennent le financement. Elle refuse et voit une partie des engagements privés différée.
 
 ### Le billet de retour
 
@@ -524,7 +524,7 @@ Sonia sait que cette réponse peut être juridiquement cohérente. Elle conserve
 
 En 2027, le président sortant arrive au terme de son second mandat. Une coalition nouvelle remporte l'élection sur un programme de services publics et de libertés garanties, après une campagne où les parcours sanitaires servent d'exemple aux deux promesses.
 
-La nouvelle présidente, Marianne Delmas, ancienne élue locale fictive issue du centre gauche, ne tire pas sa victoire d'un parti de M-17. Elle assemble des électeurs préoccupés par les revenus, l'hôpital et l'usure du pouvoir.
+La nouvelle présidente, Marianne Berthier, ancienne élue locale fictive issue du centre gauche, ne tire pas sa victoire d'un parti de M-17. Elle assemble des électeurs préoccupés par les revenus, l'hôpital et l'usure du pouvoir.
 
 Elle renonce à promettre une place pour chaque Français. Elle promet un accès motivé, des alternatives gratuites et des recours qui aboutissent avant de devenir inutiles.
 
@@ -536,13 +536,13 @@ Raoult conserve une place majeure dans l'histoire scientifique de cette branche.
 
 Les commémorations choisissent souvent l'un des deux récits. Les historiens rencontrent un homme qui découvre juste sur un point essentiel, se trompe sur un autre et contribue, par sa manière d'occuper l'espace public, à des effets qu'il ne maîtrise pas.
 
-Vignal refuse une biographie collective intitulée *Ils avaient raison*. Elle propose de publier les versions successives des conclusions, les réserves et les rectifications. L'éditeur estime que le projet intéressera moins de lecteurs.
+Viguier refuse une biographie collective intitulée *Ils avaient raison*. Elle propose de publier les versions successives des conclusions, les réserves et les rectifications. L'éditeur estime que le projet intéressera moins de lecteurs.
 
 ### La salle de lecture
 
 En 2028, une doctorante consulte les archives rendues accessibles sous les garanties nécessaires à la confidentialité médicale. Elle retrouve le tableau à trois colonnes du 30 mars dans une photographie de travail.
 
-Elle demande à Vignal quand l'équipe comprend qu'elle change l'histoire. La biologiste répond qu'elle comprend d'abord qu'il faut rappeler dix-sept personnes, puis davantage, et qu'elle ne sait pas dater le reste.
+Elle demande à Viguier quand l'équipe comprend qu'elle change l'histoire. La biologiste répond qu'elle comprend d'abord qu'il faut rappeler dix-sept personnes, puis davantage, et qu'elle ne sait pas dater le reste.
 
 La doctorante inscrit cette réponse dans ses notes. Elle n'en fait pas la phrase d'ouverture de sa thèse : elle vient de retrouver plusieurs familles qui attendent encore une décision.
 
@@ -598,7 +598,7 @@ Elle ne possède pas ce chiffre. Elle connaît le nombre de pains invendus certa
 
 ## Les institutions
 
-La Ve République demeure en place. La présidente Marianne Delmas gouverne avec une majorité de coalition qui doit négocier les dépenses sanitaires. La crise de M-17 laisse des commissions, des recours et des obligations de transparence plutôt qu'un régime nouveau.
+La Ve République demeure en place. La présidente Marianne Berthier gouverne avec une majorité de coalition qui doit négocier les dépenses sanitaires. La crise de M-17 laisse des commissions, des recours et des obligations de transparence plutôt qu'un régime nouveau.
 
 L'ANSM conserve ses fonctions d'autorisation et de surveillance dans son domaine ; les comités compétents évaluent les recherches ; les établissements assurent les soins. Aucun institut ne possède le pouvoir de définir seul la politique nationale.
 

@@ -13,7 +13,7 @@ source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Le 30 mars 2020, la biologiste fictive Claire Vignal signale à Didier Raoult
+  Le 30 mars 2020, la biologiste fictive Élodie Viguier signale à Didier Raoult
   dix-sept dossiers associés à une même lignée virale dans les prélèvements de
   l’IHU Méditerranée Infection. La souche naturelle M-17, inventée pour ce récit,
   provoque une infection bénigne et protège durablement contre les formes
@@ -82,15 +82,15 @@ entites:
     - Didier Raoult
     - Olivier Véran
     - Emmanuel Macron
-    - Claire Vignal
+    - Élodie Viguier
     - Malik Cherkaoui
     - Nadia Benhamou
     - Julien Arnaud
     - Sonia Ferreira
     - Bruno
     - Étienne Valcroze
-    - Leïla Mansour
-    - Marianne Delmas
+    - Leïla Baccouche
+    - Marianne Berthier
 relations:
   variantes: []
   scenarios_apparentes: []

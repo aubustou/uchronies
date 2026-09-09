@@ -47,7 +47,7 @@ Constitution](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI00001924065
 
 À partir du point de divergence, les résultats électoraux, les lois nouvelles, les statistiques, les
 décisions juridictionnelles et les crises datées appartiennent au scénario. Élise Keller, le
-transporteur Karim Bensaïd et la juriste Marianne Vidal sont des personnages fictifs. Leur
+transporteur Mourad Aït-Messaoud et la juriste Marianne Vidal sont des personnages fictifs. Leur
 trajectoire accompagne celle des responsables publics réels engagés dans cette histoire alternative.
 
 # I. Le point de divergence — 9 mars 2020, Mulhouse et Paris
@@ -123,12 +123,12 @@ temporairement des marchandises destinées à des réseaux concurrents. Les soci
 conservent leurs propriétaires, mais certaines capacités sont affectées par ordre administratif,
 avec indemnisation promise.
 
-À Rungis, Karim Bensaïd dirige une entreprise de onze salariés et sept véhicules frigorifiques. Deux
+À Rungis, Mourad Aït-Messaoud dirige une entreprise de onze salariés et sept véhicules frigorifiques. Deux
 chauffeurs sont malades et trois gardent leurs enfants. Une réquisition ne lui rend aucun d’eux. La
 préfecture obtient cependant des places d’accueil scolaire et organise la mise à disposition de
 conducteurs. Trois camions reprennent la route.
 
-Karim accepte cette aide, puis découvre que ses tournées ordinaires passent après les destinations
+Mourad accepte cette aide, puis découvre que ses tournées ordinaires passent après les destinations
 prioritaires. Ses clients habituels lui reprochent des retards qu’il ne décide plus. La commande
 publique lui garantit du travail, tandis que l’argent annoncé tarde à entrer. Sa banque demande un
 document que le bureau préfectoral ne sait pas encore produire.
@@ -209,7 +209,7 @@ optimistes.
 
 Les attestations papier se multiplient. Un chauffeur peut disposer d’une autorisation
 professionnelle, d’un document sanitaire et d’une dérogation locale aux horaires. Les règles
-changent à chaque département. Karim perd un marché parce qu’un véhicule reste quatre heures à un
+changent à chaque département. Mourad perd un marché parce qu’un véhicule reste quatre heures à un
 contrôle, alors que sa marchandise est autorisée à circuler.
 
 Les grandes entreprises demandent une preuve unique vérifiable partout. Les associations d’usagers
@@ -374,12 +374,12 @@ beaucoup moins certaine. L’annonce publique additionne pourtant les résultats
 
 ### Le salaire de la fraîcheur
 
-Karim obtient un contrat pour livrer de l’eau et des repas dans les centres ouverts. Ses chauffeurs
+Mourad obtient un contrat pour livrer de l’eau et des repas dans les centres ouverts. Ses chauffeurs
 travaillent la nuit. Les majorations et les logements temporaires augmentent ses frais, que le
 premier barème d’indemnisation couvre mal. Il paie les salariés avant de discuter avec
 l’administration, au prix d’un découvert.
 
-À Nîmes, Samira Bensaïd, sa sœur, travaille comme aide à domicile. Sa carte lui donne le droit de
+À Nîmes, Dalila Aït-Messaoud, sa sœur, travaille comme aide à domicile. Sa carte lui donne le droit de
 circuler, mais aucun véhicule climatisé supplémentaire ne l’attend. Elle passe d’un appartement à
 l’autre dans une voiture vieillissante. Le statut prioritaire protège sa mission ; il ne protège pas
 suffisamment son corps.
@@ -444,14 +444,14 @@ dispose d’une réserve privée réclame une exemption. Les services refusent d
 un fonctionnement réduit sous contrôle. Les campings dénoncent une règle qui transforme la capacité
 de stockage en droit de poursuivre son activité.
 
-### La citerne de Karim
+### La citerne de Mourad
 
-Karim, qui a ajouté deux véhicules spécialisés à son entreprise, arrive avec une livraison commandée
+Mourad, qui a ajouté deux véhicules spécialisés à son entreprise, arrive avec une livraison commandée
 par une collectivité. Au barrage, son habilitation professionnelle est valable, mais le destinataire
 a changé après une rupture de canalisation. La modification n’est pas encore remontée au registre.
 Son chauffeur attend pendant que la citerne autorisée suivante entre.
 
-Une agente de permanence résout le problème par téléphone. Karim inscrit son numéro sur un carnet, à
+Une agente de permanence résout le problème par téléphone. Mourad inscrit son numéro sur un carnet, à
 côté de ceux de trois autres fonctionnaires. Le système national promet de supprimer les
 arrangements ; son entreprise survit grâce à des personnes capables d’y réintroduire une décision
 rapide.
@@ -597,7 +597,7 @@ fixent les priorités. Aucun ne maîtrise seul le système. Quand une décision 
 répartition rend la responsabilité difficile à saisir.
 
 Les grandes entreprises disposent de correspondants capables de dialoguer avec les cellules de
-crise. Les petites passent par leurs fédérations ou téléphonent aux guichets. Karim emploie
+crise. Les petites passent par leurs fédérations ou téléphonent aux guichets. Mourad emploie
 désormais une salariée à mi-temps pour les habilitations et les demandes d’indemnité. Il a davantage
 de commandes qu’en 2019, mais il ne peut plus chiffrer une tournée sans tenir compte du statut
 administratif des territoires.
@@ -640,12 +640,12 @@ dans les possibilités de départ des familles qui subissent le plus les crises.
 ## Une deuxième succession
 
 Philippe ne se représente pas en 2032 dans cette branche. Il invoque l’usure de l’exercice et
-soutient une candidate de sa coalition, Anne Delmas, ancienne présidente de région fictive. Elle
+soutient une candidate de sa coalition, Véronique Fabre, ancienne présidente de région fictive. Elle
 remporte l’élection avec une campagne centrée sur la rénovation des réseaux et la réduction des
 disparités entre départements.
 
 Son adversaire de gauche propose de sortir progressivement du régime permanent en conservant une loi
-de secours limitée. Delmas promet de rendre l’urgence moins nécessaire par l’investissement. La
+de secours limitée. Fabre promet de rendre l’urgence moins nécessaire par l’investissement. La
 distinction est décisive : une majorité accepte de financer sa raréfaction, sans accepter encore de
 retirer la garantie constitutionnelle.
 
@@ -694,7 +694,7 @@ par l’armée. Les préfets restent les décideurs territoriaux civils.
 
 L’état-major conteste l’installation durable d’unités dans des missions de livraison et de garde
 d’entrepôts. Ces emplois consomment du temps de préparation et des matériels prévus pour d’autres
-engagements. Delmas finance donc des réserves civiles et des marchés de transport mobilisables, sans
+engagements. Fabre finance donc des réserves civiles et des marchés de transport mobilisables, sans
 parvenir à supprimer le recours aux militaires lors des pointes.
 
 La France conserve ses alliances et sa dissuasion. Sa diplomatie propose une expertise de
@@ -707,7 +707,7 @@ intérieure de plus en plus visible.
 
 ## Investir sous la menace
 
-Le programme lancé par Delmas rénove des réseaux d’eau, isole des établissements accueillant des
+Le programme lancé par Fabre rénove des réseaux d’eau, isole des établissements accueillant des
 personnes âgées et finance des logements pour les personnels hospitaliers dans les secteurs
 difficiles à recruter. Les premiers résultats réduisent certaines fragilités. Les travaux prennent
 plusieurs années, tandis que le budget de continuité se renouvelle chaque automne.
@@ -731,7 +731,7 @@ habilitations dans plusieurs départements. L’incident reste technique ; il ne
 providentiel ni coup d’État informatique. Les cartes physiques fonctionnent pour certaines
 vérifications hors ligne, mais les autorisations récemment modifiées ne sont pas toutes disponibles.
 
-Karim perd deux livraisons. Une consigne nationale autorise ensuite les agents à accepter
+Mourad perd deux livraisons. Une consigne nationale autorise ensuite les agents à accepter
 provisoirement plusieurs justificatifs papier. Des contrôleurs hésitent, craignant qu’une fraude
 leur soit reprochée. La doctrine de continuité possède donc elle-même un problème de continuité :
 ses garanties de vérification peuvent empêcher le service qu’elles organisent.
@@ -775,7 +775,7 @@ ou d’un désastre sans reste.
 
 ## Des institutions qui élisent et autorisent
 
-Au 30 septembre 2036, Anne Delmas préside une République où les élections restent concurrentielles,
+Au 30 septembre 2036, Véronique Fabre préside une République où les élections restent concurrentielles,
 la presse pluraliste et les juridictions accessibles. Le Parlement vote les budgets et les
 prolongations de sauvegarde renforcée. Il peut renverser le gouvernement selon les règles
 ordinaires. Le régime sanitaire ne remplace pas la Constitution ; il en constitue désormais une
@@ -820,7 +820,7 @@ sa dépendance aux importations ni créé des soignants à volonté. La coordina
 ressources disponibles ; elle ne les rend pas infinies.
 
 Les marchés de continuité font vivre des entreprises et favorisent les opérateurs capables de
-garantir des capacités sur plusieurs régions. Karim emploie désormais dix-huit salariés. Ses
+garantir des capacités sur plusieurs régions. Mourad emploie désormais dix-huit salariés. Ses
 recettes sont plus régulières, mais près de la moitié dépend de contrats publics ou d’activités
 liées aux crises. Il souhaite des règles plus simples et redoute une suppression soudaine du système
 qui a transformé son entreprise.

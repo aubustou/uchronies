@@ -15,7 +15,7 @@ Elle ne s'achève pas par l'entrée des supporters à l'Élysée, mais par une q
 Le football devient une religion civique parce qu'il offre des rites communs, et un problème politique parce que tout le monde ne souhaite pas les pratiquer.
 
 Toutes les scènes, citations dialoguées, organisations nouvelles, mesures et données de la branche alternative sont des constructions du scénario.
-Les acteurs locaux Nadia Benali, Alain Roussel, Claire Vignal, Thomas Le Goff et Samira Haddad sont fictifs ; ils permettent de suivre des expériences que les seuls dirigeants nationaux ne résument pas.
+Les acteurs locaux Nadia Oussedik, Alain Roussel, Sophie Cazaux, Thomas Le Goff et Samira Aït-Kaci sont fictifs ; ils permettent de suivre des expériences que les seuls dirigeants nationaux ne résument pas.
 Les actes alternatifs attribués aux personnalités réelles ne constituent pas des affirmations biographiques.
 
 ## Repères historiques établis avant la divergence
@@ -62,7 +62,7 @@ Il croit proposer une rencontre d'éducateurs ; la précision du dimanche donne 
 
 ## Une phrase qui trouve des organisateurs
 
-À Marseille, Nadia Benali, trente-quatre ans, animatrice dans une association d'aide aux devoirs, entend la séquence après minuit.
+À Marseille, Nadia Oussedik, trente-quatre ans, animatrice dans une association d'aide aux devoirs, entend la séquence après minuit.
 Elle conserve dans son téléphone les numéros d'enseignants, de parents et de militants rencontrés pendant le mouvement du printemps.
 Son premier message ne parle pas de révolution : elle cherche une sonorisation pour le terrain où son association organise ses activités.
 
@@ -151,7 +151,7 @@ Ils renoncent à demander l'annulation du carton rouge et à faire de la FIFA l'
 Cette décision perd quelques groupes de supporters, mais rend possible l'engagement durable des syndicats.
 
 L'expression « contre les médias » divise davantage.
-Claire Vignal, journaliste dans un quotidien régional, accepte de participer à condition que la critique vise des pratiques identifiables : corrections invisibles, parole confisquée, confusion entre reportage et promotion.
+Sophie Cazaux, journaliste dans un quotidien régional, accepte de participer à condition que la critique vise des pratiques identifiables : corrections invisibles, parole confisquée, confusion entre reportage et promotion.
 Un amendement interdit aux organisateurs d'appeler au harcèlement des journalistes ; il ne fait pas disparaître les insultes au passage des caméras.
 
 Zidane refuse la présidence du collectif et autorise seulement la diffusion de son premier appel dans son intégralité.
@@ -185,7 +185,7 @@ Il ne traite pas tous les manifestants de délinquants : il oppose les revendica
 Cette distinction convainc une partie de l'opinion et pousse les collectifs à organiser leurs propres services d'ordre.
 
 À Lyon, un affrontement provoque plusieurs blessés, dont un photographe indépendant et deux policiers.
-Les images contradictoires nourrissent une semaine d'accusations ; Claire exige de publier la chronologie complète, y compris les jets de projectiles venus du cortège.
+Les images contradictoires nourrissent une semaine d'accusations ; Sophie exige de publier la chronologie complète, y compris les jets de projectiles venus du cortège.
 Elle perd l'accès à un groupe militant qui juge cette enquête déloyale.
 
 Chirac propose une conférence nationale sur l'égalité et le sport ; Villepin reçoit les organisations tandis que Sarkozy conserve la responsabilité du maintien de l'ordre.
@@ -364,7 +364,7 @@ En décembre, Alain reçoit la confirmation que son gymnase ouvrira deux soirs d
 Le budget paie un agent supplémentaire et des heures d'entretien ; le gardien titulaire n'a plus à choisir entre une ouverture bénévole et un conflit avec sa hiérarchie.
 Pour Alain, la première victoire vérifiable ressemble à une ligne de planning.
 
-Samira Haddad, qui entraîne une équipe féminine, découvre que les deux nouveaux créneaux sont déjà promis aux garçons.
+Samira Aït-Kaci, qui entraîne une équipe féminine, découvre que les deux nouveaux créneaux sont déjà promis aux garçons.
 Elle exige la publication des critères d'attribution prévue par le nouveau dispositif.
 Le mouvement rencontre immédiatement une inégalité qu'il reproduit lui-même.
 
@@ -408,14 +408,14 @@ Sarkozy dénonce une dépense publique dispersée et propose de réserver les mo
 Il rencontre des dirigeants de petits clubs qui se plaignent des dossiers, des justificatifs et des délais de paiement.
 La droite trouve ainsi une prise dans le même monde bénévole qui semblait l'avoir rejetée trois ans plus tôt.
 
-### Les comptes de Claire
+### Les comptes de Sophie
 
-Claire consacre une enquête aux vingt premiers projets livrés dans sa région.
+Sophie consacre une enquête aux vingt premiers projets livrés dans sa région.
 Douze fonctionnent selon les engagements, cinq ouvrent avec retard et trois proposent moins d'heures que prévu faute de personnel.
 Elle publie aussi les noms des élus qui inaugurent des travaux financés avant leur arrivée, sans transformer chaque irrégularité en scandale pénal.
 
 Les responsables nationaux du mouvement demandent un article sur les réussites ; la rédaction préfère un titre sur les échecs.
-Claire obtient une double page avec les coûts, les horaires et les explications des usagers.
+Sophie obtient une double page avec les coûts, les horaires et les explications des usagers.
 La réforme des médias, à cette échelle, consiste à payer du temps d'enquête et à résister à deux demandes de simplification.
 
 ## Une institution survit à sa fête
@@ -594,7 +594,7 @@ Un groupe national offre de financer la journée de juillet en échange d'une ex
 La coordination refuse l'exclusivité nationale, mais plusieurs comités locaux l'acceptent séparément pour équilibrer leurs comptes.
 L'unité du mouvement rencontre la réalité juridique de ses associations autonomes.
 
-Claire révèle ces accords dans une enquête qui ne met au jour aucun délit, mais une contradiction politique.
+Sophie révèle ces accords dans une enquête qui ne met au jour aucun délit, mais une contradiction politique.
 Les militants réclament l'indépendance des médias tout en dépendant eux-mêmes d'entreprises auxquelles ils accordent une présence privilégiée.
 La publication des contrats devient une règle de la coordination, avec une application inégale et des conflits répétés.
 
@@ -675,7 +675,7 @@ Nadia accepte à condition que la rencontre comporte un débat sur les emplois a
 Alain réserve son billet après avoir trouvé quelqu'un pour le remplacer auprès de son équipe.
 
 Thomas vient comme collaborateur parlementaire, fonction qu'il ne dissimule plus derrière son ancienne identité étudiante.
-Claire prépare un reportage sur les anciens participants qui ne se rendent pas à la cérémonie.
+Sophie prépare un reportage sur les anciens participants qui ne se rendent pas à la cérémonie.
 Le groupe originel ne se reconstitue pas : il compare des vies que dix années d'engagement ont orientées différemment.
 
 Zidane accepte une présence brève le 9 juillet, veille de la grande journée locale.

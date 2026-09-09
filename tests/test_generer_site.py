@@ -381,6 +381,8 @@ class TestFiltrageFrise(unittest.TestCase):
         self.assertIn("État final", premisse)
         self.assertIn("ne peut pas rester en `publication.statut: a_developper`", premisse)
         self.assertIn("Pas de tableaux", premisse)
+        self.assertIn("Personnages fictifs et groupes humains", premisse)
+        self.assertIn("composition globale de tout collectif fictif", premisse)
         # Les deux prompts sont interpolés avec les données de la fiche.
         self.assertIn("scenarios_par_classe/01 - Antiquité/100 - Prémisse", premisse)
         self.assertIn("Vercingétorix", premisse)
@@ -391,6 +393,7 @@ class TestFiltrageFrise(unittest.TestCase):
         self.assertIn("Générer le prompt de remise à niveau éditoriale", developpee)
         self.assertIn("Ne forge ni citation, ni chiffre, ni loi, ni source", developpee)
         self.assertIn("`publication.statut` à `publie`", developpee)
+        self.assertIn("Audite les personnages fictifs et les collectifs", developpee)
 
     def test_l_atelier_reprend_la_barre_de_filtres_du_catalogue(self) -> None:
         """L'atelier est un index filtrable, avec les mêmes contrôles que le catalogue."""

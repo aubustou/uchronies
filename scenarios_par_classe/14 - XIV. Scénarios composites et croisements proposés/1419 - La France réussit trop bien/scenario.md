@@ -82,9 +82,9 @@ La cinquième, la plus secrète, prépare la continuité de l’État en cas d�
 
 René Carmille prend en charge la mécanographie. Jean Perrin coordonne la recherche. Mandel protège politiquement l’ensemble. Jean Zay organise la mobilisation des universitaires. Le colonel Charles de Gaulle est consulté sur les unités mécanisées, sans être informé de toute l’étendue du programme.
 
-Une jeune mathématicienne fictive, **Hélène Bérard**, ancienne élève de l’École normale supérieure, est chargée d’étudier la circulation des trains militaires. Elle découvre rapidement que le principal problème n’est pas la quantité de matériel roulant, mais l’absence d’une autorité capable d’arbitrer entre les demandes contradictoires des armées.
+Dans les premiers bureaux de Minerve, les cadres techniques sont presque tous des hommes venus des grands corps, de l’armée ou des laboratoires parisiens. Une jeune mathématicienne fictive, **Hélène Bérard**, ancienne élève de l’École normale supérieure de jeunes filles de Sèvres, est chargée d’étudier la circulation des trains militaires. Elle découvre rapidement que le principal problème n’est pas la quantité de matériel roulant, mais l’absence d’une autorité capable d’arbitrer entre les demandes contradictoires des armées.
 
-Un ingénieur algérien fictif, **Samir Benyamina**, spécialiste des transmissions, est recruté à Alger pour travailler sur les relais radio à longue distance. Il constate que les responsables métropolitains considèrent encore l’Afrique du Nord comme une périphérie. Minerve, au contraire, commence à la traiter comme un possible centre de repli.
+Un ingénieur algérien fictif, **Arezki Aït-Idir**, fils d’un instituteur de Fort-National formé au lycée d’Alger puis dans les services techniques des PTT, est recruté pour travailler sur les relais radio à longue distance. Son parcours demeure exceptionnel dans les cadres de l’administration coloniale ; il doit son poste à une expertise rare des liaisons sahariennes, non à une ouverture générale du recrutement. Il constate que les responsables métropolitains considèrent encore l’Afrique du Nord comme une périphérie. Minerve, au contraire, commence à la traiter comme un possible centre de repli.
 
 Cette inversion mentale sera décisive.
 
@@ -348,7 +348,7 @@ Mais la répression frappe également des milliers de militants nationalistes no
 
 En cherchant à empêcher l’insurrection, le système détruit les intermédiaires qui auraient pu négocier.
 
-Samir Benyamina, devenu directeur adjoint des télécommunications fédérales, découvre que ses propres travaux servent à cartographier les liens familiaux dans les quartiers d’Alger. Il démissionne en 1956 et rejoint un courant fédéraliste algérien hostile à la fois au FLN autoritaire et à l’Algérie française.
+Arezki Aït-Idir, devenu directeur adjoint des télécommunications fédérales, découvre que ses propres travaux servent à cartographier les liens familiaux dans les quartiers d’Alger. Il démissionne en 1956 et rejoint un courant fédéraliste algérien hostile à la fois au FLN autoritaire et à l’Algérie française.
 
 Dans une lettre clandestine, il écrit :
 
@@ -682,7 +682,7 @@ C’est toute la contradiction du régime.
 
 **Hélène Bérard**, mathématicienne devenue architecte du réseau informatique, défend la décentralisation technique sans parvenir à empêcher la centralisation politique.
 
-**Samir Benyamina**, ingénieur algérien, incarne les élites colonisées qui ont contribué à la puissance française avant de découvrir que cette puissance pouvait se retourner contre elles.
+**Arezki Aït-Idir**, ingénieur algérien, incarne les rares élites colonisées intégrées aux appareils techniques français avant de découvrir que cette puissance pouvait se retourner contre elles.
 
 **Jeanne Vialat**, employée de préfecture et résistante, devient l’héroïne populaire d’un État capable de sauver des vies en manipulant ses propres fichiers.
 

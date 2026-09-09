@@ -129,6 +129,35 @@ Les scénarios développés suivent tous le même plan :
 Les chapitres doivent être des `#` : seuls les `#` situés après le titre
 initial, et les `##` qui les précèdent, alimentent le sommaire de la page.
 
+## Personnages fictifs et groupes humains
+
+La génération part du contexte historique et sociologique — époque, territoire,
+milieu social, profession et institution — avant d'inventer les individus. Un
+collectif fictif est évalué dans son ensemble : une équipe, une administration,
+une entreprise, une rédaction, une famille ou un village peut être
+statistiquement invraisemblable alors même que chacun de ses membres pris
+isolément serait possible.
+
+La méthode ne vise ni une parité ou une diversité de principe, ni une
+homogénéité artificielle. Elle respecte les biais réels d'une époque et d'un
+lieu : secteurs professionnels masculins ou féminins, viviers administratifs,
+concentrations urbaines ou migratoires, milieux sociaux et hiérarchies. Une
+composition inhabituelle reste possible lorsqu'elle tient à une raison
+diégétique explicite ou à une divergence suffisamment ancienne. Les femmes et
+les personnages minoritaires plausibles sont conservés ; leur origine, leur
+religion ou leur sexe ne constitue pas automatiquement leur intrigue.
+
+Les noms fictifs doivent correspondre à l'année de naissance, la région,
+l'origine familiale éventuelle, la génération migratoire, le milieu et le
+contexte linguistique pertinent. Évitez les séries de prénoms ou patronymes
+produits par automatisme — par exemple Claire, Anne, Marie, Isabelle ou
+Catherine d'un côté, Karim, Samir, Bensaïd, Benali, Haddad ou Mansour de
+l'autre — ainsi que les patronymes français génériques répétés sans raison.
+Les personnages historiques ne sont jamais modifiés pour rééquilibrer une
+distribution ; lorsqu'un groupe pose problème, on conserve autant que possible
+le personnage atypique qui fonctionne et on corrige plutôt son entourage ou
+son explication dans le récit.
+
 ## Les prompts de production et de reprise
 
 Les prompts ne sont pas recopiés ici : le générateur les produit fiche par

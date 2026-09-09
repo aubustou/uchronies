@@ -1008,7 +1008,7 @@ Il produisit une société plus lente, plus coûteuse et moins spectaculaire que
 
 Mais il produisit également une France dans laquelle davantage de citoyens pouvaient encore identifier ceux qui fabriquaient, vendaient, réparaient et finançaient les objets de leur vie quotidienne.
 
-Le 31 décembre 2020, Nadia Benamar, devenue directrice d’un institut public consacré aux réseaux ouverts, revient à Marseille.
+Le 31 décembre 2020, Nadia Gacem, devenue directrice d’un institut public consacré aux réseaux ouverts, revient à Marseille.
 
 Elle entre dans l’ancien atelier de son père. Le magasin de réparation existe toujours. Les murs sont couverts d’appareils de toutes les époques : postes à lampes, téléviseurs noir et blanc, premiers téléphones portables, ordinateurs démontables, capteurs médicaux.
 

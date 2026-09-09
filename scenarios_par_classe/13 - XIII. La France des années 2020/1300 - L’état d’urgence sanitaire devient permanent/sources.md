@@ -20,4 +20,4 @@
 
 Le 9 mars 2020 est le jour explicitement choisi au chapitre I pour constater la bifurcation fictive. Les sources attestent le contexte épidémique, pas une consolidation historique identique à celle racontée ce jour-là. Les hospitalisations conjointes de Véran, Riester et Borne, le bilan alternatif des décès, la révision constitutionnelle de novembre 2021, la carte de continuité sanitaire, les résultats électoraux et les décisions judiciaires ultérieures sont inventés. Les crises environnementales datées et les chiffres de 2036 le sont également.
 
-Élise Keller, Karim et Samira Bensaïd, Marianne Vidal et Anne Delmas sont fictifs. Ils n’ont pas d’entrée biographique dans le référentiel des personnes réelles.
+Élise Keller, Mourad et Dalila Aït-Messaoud, Marianne Vidal et Véronique Fabre sont fictifs. Ils n’ont pas d’entrée biographique dans le référentiel des personnes réelles.

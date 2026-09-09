@@ -182,7 +182,7 @@ Sur les murs de la Sorbonne, un slogan supplante tous les autres :
 
 À Lyon, des étudiants prennent le contrôle d’un central téléphonique et établissent gratuitement des communications internationales.
 
-À Paris, une jeune technicienne des PTT, **Hélène Vautrin**, devient célèbre en déclarant à la radio :
+À Paris, une jeune technicienne des PTT, **Hélène Laborde**, devient célèbre en déclarant à la radio :
 
 > « Le téléphone n’est pas un luxe quand l’État en possède un dans chaque bureau. »
 
@@ -262,7 +262,7 @@ La contraception est autorisée tardivement et distribuée avec prudence. L’av
 
 Le gouvernement insiste sur la protection des mères, les allocations et la stabilité familiale. Les féministes répondent que la nation a protégé la famille en enfermant les femmes dans son fonctionnement matériel.
 
-Hélène Vautrin, la technicienne des PTT devenue députée, résume cette contradiction en 1978 :
+Hélène Laborde, la technicienne des PTT devenue députée, résume cette contradiction en 1978 :
 
 > « On nous dit que la machine déshumanise. Mais c’est toujours une femme qui remplace la machine. »
 
@@ -384,7 +384,7 @@ On les appelle la **génération des lucarnes**.
 
 Ils regardent le monde par des fenêtres minuscules : une parabole cachée, un écran importé, une cassette, un magazine étranger, un ordinateur universitaire.
 
-Parmi eux se trouve **Nadia Benamar**, fille d’un réparateur de radios de Marseille. Son père a bâti son commerce en récupérant des composants dans les navires et les appareils saisis par les douanes. Nadia apprend l’électronique en réparant des objets que l’administration prétend ne pas exister.
+Parmi eux se trouve **Nadia Gacem**, fille d’un réparateur de radios de Marseille. Son père a bâti son commerce en récupérant des composants dans les navires et les appareils saisis par les douanes. Nadia apprend l’électronique en réparant des objets que l’administration prétend ne pas exister.
 
 En 1998, elle crée un réseau clandestin reliant plusieurs écoles, associations et ateliers par les lignes téléphoniques professionnelles. Les messages circulent lentement, souvent la nuit, lorsque le réseau est moins encombré.
 
@@ -551,7 +551,7 @@ Pour préserver les communautés, ils avaient réduit la liberté de les quitter
 
 Ils avaient sauvé le pays réel en lui refusant le droit de devenir autre chose.
 
-Le matin du 1er janvier 2001, Nadia Benamar se rend au ministère des Télécommunications. Le nouveau gouvernement lui a proposé de participer au déploiement du réseau national.
+Le matin du 1er janvier 2001, Nadia Gacem se rend au ministère des Télécommunications. Le nouveau gouvernement lui a proposé de participer au déploiement du réseau national.
 
 Dans le train de nuit Marseille-Paris, elle traverse des campagnes encore éclairées par les gares, des villages intacts et des villes sans banlieues immenses. Elle sait que beaucoup de ces lignes fermeront peut-être, que des magasins disparaîtront, que des exploitations seront rachetées et que les enseignes étrangères couvriront bientôt les routes.
 

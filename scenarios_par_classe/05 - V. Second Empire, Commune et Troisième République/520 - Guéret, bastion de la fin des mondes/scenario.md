@@ -173,7 +173,7 @@ Cette définition ne figure dans aucun manifeste, mais traverse les génération
 
 ## Le quatrième camp
 
-En 1994, l'archéologue Claire Vignal prend en charge une partie des collections hydrauliques.
+En 1994, l'archéologue Muriel Périchon prend en charge une partie des collections hydrauliques.
 Elle ne cherche pas à résoudre l'Atlantide chaque matin : elle cherche une méthode moins destructrice pour documenter des bois fragiles.
 La conservation absorbe des budgets dont les donateurs préfèrent financer les conférences inaugurales.
 
@@ -185,7 +185,7 @@ Les chercheurs ne sont pas seulement les arbitres entre crédules et sceptiques.
 Ils défendent des emplois, des terrains et un temps de travail que l'afflux touristique menace autant qu'il les finance.
 Ils se divisent sur l'opportunité d'accueillir des colloques consacrés aux usages contemporains du mythe.
 
-Claire soutient cet accueil à condition que la billetterie distingue les disciplines.
+Muriel soutient cet accueil à condition que la billetterie distingue les disciplines.
 Son collègue Lucien Perrat redoute que la photographie commune fasse disparaître toutes les conditions.
 Ils ont chacun raison dans des circonstances différentes, ce qui rend leurs conseils d'administration particulièrement longs.
 
@@ -201,7 +201,7 @@ Les pages personnelles, puis les forums et les vidéos, rendent cette formule pl
 Une même photographie reçoit des légendes contradictoires sans perdre son autorité d'image scientifique.
 Le bois brun devient tantôt un canal, tantôt un conducteur d'énergie, tantôt la preuve que le musée cache les pièces brillantes.
 
-En 2004, Claire fait numériser un dossier de présentation.
+En 2004, Muriel fait numériser un dossier de présentation.
 Le document sépare les observations, les interprétations et les questions ouvertes.
 Un site découpe la page centrale et publie l'encadré des questions sous le titre « Les aveux de Guéret ».
 
@@ -234,7 +234,7 @@ Le bourg appartient à la Corrèze et à une histoire du plateau qui ne se laiss
 L'entraide, les engagements politiques et les usages collectifs de lieux s'y construisent selon leurs propres raisons.
 
 Camille Arnaud, personnage fictif installé sur le plateau, participe à des activités autonomes et gagne une partie de sa vie par la traduction.
-Son compagnon Malik Benamar travaille sur des chantiers et défend une organisation matérielle qui réduise la dépendance au salariat.
+Son compagnon Kamel Cherfaoui travaille sur des chantiers et défend une organisation matérielle qui réduise la dépendance au salariat.
 Ils ne représentent ni tous les autonomes ni l'ensemble des habitants de Tarnac.
 
 Ils critiquent les institutions, mais aussi les hiérarchies qui se reconstituent dans les collectifs.
@@ -395,7 +395,7 @@ La croyance ne donne ni priorité d'occupation ni motif automatique d'interdicti
 
 ## Les archéologues entrent dans le programme malgré eux
 
-Claire prépare une exposition courte sur les catastrophes et leurs récits.
+Muriel prépare une exposition courte sur les catastrophes et leurs récits.
 Un panneau rappelle que les transformations de la mémoire ne permettent pas de calculer la date d'une catastrophe future.
 Un autre distingue l'histoire maya des usages européens du calendrier.
 
@@ -405,7 +405,7 @@ Elle parle de chronologie, de documents et de sociétés vivantes auxquelles les
 
 La salle est pleine.
 Une partie de l'auditoire écoute, une autre attend la confirmation d'une réserve cachée, et plusieurs personnes viennent simplement accompagner un proche.
-Claire apprend à ne pas compter ces trois attitudes comme un seul échec.
+Muriel apprend à ne pas compter ces trois attitudes comme un seul échec.
 
 Lucien reproche pourtant à l'exposition d'offrir un supplément de respectabilité au rassemblement.
 Le musée vend des billets pendant que ses chercheurs démentent les affiches qui amènent les acheteurs.
@@ -488,7 +488,7 @@ Elle ne regrette pas sa maison, mais les certitudes avec lesquelles elle traite 
 Elle lui téléphone sans disposer encore d'une explication satisfaisante.
 
 Les chercheurs évitent une conférence de triomphe.
-Claire sait que démontrer l'absence d'événement ne suffit pas à restituer une relation familiale abîmée.
+Muriel sait que démontrer l'absence d'événement ne suffit pas à restituer une relation familiale abîmée.
 Elle maintient en revanche les visites prévues, où les canaux retrouvent leur fonction moins flatteuse d'objets exigeant des preuves.
 
 ## Le 31 décembre, les actes restent signés
@@ -583,7 +583,7 @@ Au conseil de quartier, elle réclame une politique de logement permanent que ce
 
 ## L'école ne connaît pas les catégories
 
-En 2016, Lila Sorel entre dans l'adolescence avec Noé Arnaud-Benamar et Inès Chabrol, la nièce de Rémi.
+En 2016, Lila Sorel entre dans l'adolescence avec Noé Arnaud-Cherfaoui et Inès Chabrol, la nièce de Rémi.
 Noé vit près de Tarnac et rencontre les deux autres lors d'ateliers audiovisuels organisés entre plusieurs structures du territoire.
 Ils ne fréquentent pas magiquement le même collège : leurs amitiés coûtent des trajets, des horaires et des négociations avec les adultes.
 
@@ -619,7 +619,7 @@ Camille s'oppose à une table ronde intitulée « Tous prophètes, tous suspects
 La formule prétend rapprocher des expériences en supprimant les raisons politiques et judiciaires qui les rendent différentes.
 Elle propose une discussion sur les effets concrets des désignations administratives, sans animateur costumé ni séquence de réconciliation.
 
-Claire accepte d'y participer à titre personnel.
+Muriel accepte d'y participer à titre personnel.
 Elle connaît elle aussi des mots qui effacent le travail réel, mais refuse de présenter cette analogie comme une identité de situations.
 Le débat attire moins de public que le programme initial ; les organisateurs le maintiennent néanmoins.
 
@@ -661,7 +661,7 @@ Durif n'est ni l'auteur ni le garant de cette initiative inventée.
 Son rôle de figure médiatique de 2012 ne lui confère pas une direction rétroactive sur toutes les activités qui survivent dans le bassin.
 Les conflits sanitaires se règlent entre leurs protagonistes, leurs clients et les institutions compétentes.
 
-Claire participe à des échanges publics sur les usages abusifs du vocabulaire scientifique.
+Muriel participe à des échanges publics sur les usages abusifs du vocabulaire scientifique.
 Elle invite des professionnels de santé lorsqu'une question excède son métier et refuse de devenir experte universelle au seul motif qu'elle sait démentir l'Atlantide littérale.
 Cette limite réduit son temps d'antenne et améliore ses réponses.
 
@@ -672,7 +672,7 @@ Le récit conserve ces contraintes climatiques générales ; il ne fait pas du b
 Les propriétaires de jardins spirituels découvrent les mêmes arbitrages d'usage que leurs voisins.
 
 Étienne demande conseil à l'Institut sur les anciennes retenues.
-Claire lui montre ce qu'elles apprennent d'une société et pourquoi leur restitution ne constitue pas un projet hydraulique immédiatement applicable.
+Muriel lui montre ce qu'elles apprennent d'une société et pourquoi leur restitution ne constitue pas un projet hydraulique immédiatement applicable.
 Un système qui fonctionne dans un paysage ancien peut échouer sur une propriété contemporaine et reporter le risque chez le voisin.
 
 Il consulte ensuite des techniciens, réduit une production et mutualise un équipement avec deux exploitants.
@@ -699,7 +699,7 @@ L'Institut accepte un dépôt distinct des collections archéologiques.
 Les cartons ésotériques de Besse rejoignent ainsi, dans un parcours consacré aux réceptions du site, les programmes de stages et les courriels de scission.
 Le musée n'atteste pas les doctrines qu'il archive ; il atteste qu'elles font partie de son histoire sociale.
 
-Claire, proche de la retraite, défend un poste consacré à ce fonds.
+Muriel, proche de la retraite, défend un poste consacré à ce fonds.
 Lucien craint encore que la réception contemporaine n'étouffe les découvertes protohistoriques dans les budgets.
 Le financement obtenu reste partagé et insuffisant, ce qui donne à leur vieille dispute de nouveaux objets parfaitement concrets.
 
@@ -813,7 +813,7 @@ Des chercheurs étrangers travaillent à Guéret ; des visiteurs y cherchent le 
 
 La pluie de 2012 devient le thème d'une petite soirée anniversaire, sans obligation pour le temps de 2030 de reproduire la scène.
 Lila diffuse un montage où les silences occupent autant de place que les déclarations.
-Noé surveille la soupe, Inès vérifie les paiements et Claire corrige une légende avant l'ouverture des portes.
+Noé surveille la soupe, Inès vérifie les paiements et Muriel corrige une légende avant l'ouverture des portes.
 
 Sur une table, un programme ancien montre Sylvain Durif entouré de noms d'associations presque toutes transformées ou disparues.
 Il reste l'emblème reconnaissable d'un moment qui ne lui appartient jamais tout entier.

@@ -22,7 +22,7 @@ Ils ne forment pas une escadre.
 
 Ils forment une police d’assurance dont les navires sont la partie visible.
 
-Sarah Benali commande le *Méditerranée-Voltaire*.
+Rim Aït-Ouali commande le *Méditerranée-Voltaire*.
 
 Avant la crise, elle avait connu les retards de port, les cyclones et les zones de piraterie.
 
@@ -44,7 +44,7 @@ Elle classe des tronçons de mer non pas en « sûrs » ou « dangereux », mais
 
 Le vocabulaire est assez sec pour éviter de dire qu’il décide de qui circule.
 
-Sur la passerelle, Benali reçoit le message d’Orchidée, le centre de données de Kaohsiung où Hsu Yu-ting finit sa nuit.
+Sur la passerelle, Aït-Ouali reçoit le message d’Orchidée, le centre de données de Kaohsiung où Hsu Yu-ting finit sa nuit.
 
 Un signal indistinct a été relevé loin à l’est de la route.
 
@@ -58,7 +58,7 @@ Hsu ne demande pas au convoi de s’arrêter.
 
 Elle lui demande de maintenir le cap, parce que tourner vers le nord le rapprocherait d’une zone exclue du contrat.
 
-Benali trouve cette instruction absurde.
+Aït-Ouali trouve cette instruction absurde.
 
 La mer libre se présentait autrefois comme un espace où l’on changeait de route quand le danger changeait de place.
 
@@ -504,9 +504,9 @@ Une prime plus élevée suppose que l’on sait ce que l’on tarife.
 
 Or les courtiers ne peuvent plus estimer combien de couloirs possèdent une cartographie suffisamment récente, ni si une alerte non confirmée annonce un danger ou une tentative de racket.
 
-## La décision de Sarah Benali
+## La décision de Rim Aït-Ouali
 
-Sarah Benali commande en 2035 le *Méditerranée-Voltaire* sur une liaison entre l’Asie et l’Europe.
+Rim Aït-Ouali commande en 2035 le *Méditerranée-Voltaire* sur une liaison entre l’Asie et l’Europe.
 
 Elle reçoit à Singapour l’ordre de patienter après une alerte au large de Malacca.
 
@@ -524,7 +524,7 @@ Mais une collision, un incendie ou un abandon de cargaison ne sera plus couvert 
 
 L’armateur lui demande de mouiller et d’attendre.
 
-Benali demande qui assume cette décision.
+Aït-Ouali demande qui assume cette décision.
 
 Le courtier répond qu’il ne donne pas d’ordre de navigation.
 
@@ -540,7 +540,7 @@ Le passage aurait peut-être été sans incident.
 
 Ce « peut-être » suffit désormais à gouverner le choix.
 
-Benali écrit dans son journal que personne ne ferme la route, car personne ne peut assumer le mot.
+Aït-Ouali écrit dans son journal que personne ne ferme la route, car personne ne peut assumer le mot.
 
 Chacun retire simplement sa part de garantie.
 
@@ -910,7 +910,7 @@ Ils ne contestent pas que les détroits soient devenus instables.
 
 Ils refusent que la solution transforme des rotations de plusieurs semaines en absences de deux mois sans droit nouveau.
 
-Sarah Benali est invitée à témoigner devant une commission européenne des transports.
+Rim Aït-Ouali est invitée à témoigner devant une commission européenne des transports.
 
 Elle explique qu’une route longue n’est pas une simple ligne sur une carte.
 
@@ -968,7 +968,7 @@ Les armateurs refusent les cargaisons dont la valeur dépend d’une arrivée ra
 
 Ils ne veulent pas que le premier accident transforme la nouvelle route en promesse impossible.
 
-Sarah Benali ne commande pas ce départ.
+Rim Aït-Ouali ne commande pas ce départ.
 
 Elle le suit depuis Marseille, où son entreprise prépare les procédures de relève.
 
@@ -1274,7 +1274,7 @@ Or le désordre a déjà quitté l’Arche depuis neuf ans.
 
 ## La fatigue des certificats
 
-Sarah Benali reprend la mer sur les Quarantièmes en 2042.
+Rim Aït-Ouali reprend la mer sur les Quarantièmes en 2042.
 
 Elle ne craint plus seulement une mine.
 
@@ -1502,7 +1502,7 @@ Elle a perdu le rythme qui la rendait banale.
 
 Le 30 septembre 2045, le *Méditerranée-Voltaire* longe l’océan Indien austral.
 
-Sarah Benali prépare une relève d’équipage avant Fremantle.
+Rim Aït-Ouali prépare une relève d’équipage avant Fremantle.
 
 Une nouvelle alerte vient d’apparaître dans un détroit qu’elle ne traversera pas.
 
@@ -1623,7 +1623,7 @@ Les tensions restent ouvertes :
 - la montée du rail répartit-elle le risque ou le déplace-t-elle simplement des détroits vers les frontières continentales ;
 - comment neutraliser les derniers systèmes issus de l’Arche sans créer la nouvelle dispersion que tous redoutent.
 
-Au large de l’Australie, Sarah Benali consulte son certificat.
+Au large de l’Australie, Rim Aït-Ouali consulte son certificat.
 
 Il est valable encore cinquante-six heures.
 

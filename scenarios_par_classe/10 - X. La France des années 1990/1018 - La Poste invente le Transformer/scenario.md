@@ -56,8 +56,8 @@ Les institutions, les contraintes techniques et les débats publics auxquels ils
 Dans un centre technique parisien de la Direction du Courrier, les ingénieurs disposent de caisses entières d’enveloppes anonymisées et d’un budget qui dépend de gains de productivité à démontrer.
 Chaque plis mal lu coûte peu pris isolément, mais des millions de petites hésitations finissent par désorganiser les tournées et par réclamer des opérateurs humains.
 
-Étienne Vautrin, ingénieur en traitement du signal, dirige une équipe de douze personnes.
-Son collègue Amar Bensalem, mathématicien recruté après une thèse sur les modèles probabilistes, s’occupe des logiciels qui attribuent des scores aux hypothèses de lecture.
+Étienne Vautrin, ingénieur en traitement du signal, dirige une équipe de douze personnes : dix ingénieurs et techniciens, tous hommes, et deux agentes venues des métiers postaux.
+Son collègue Nadir Cheriet, mathématicien recruté après une thèse sur les modèles probabilistes, s’occupe des logiciels qui attribuent des scores aux hypothèses de lecture.
 
 Lucie Rigal, ancienne factrice devenue spécialiste des adresses atypiques, passe ses journées à expliquer à des programmeurs pourquoi « Saint Martin » peut désigner une commune, une rue ou un destinataire.
 Leur système découpe l’adresse en zones, propose des caractères, cherche un code postal et demande à une base géographique de rétablir l’ordre des lignes.
@@ -78,7 +78,7 @@ Sur un tableau blanc, il dessine une adresse en cinq fragments et relie chacun d
 Il soutient que la machine ne doit pas d’abord décider si une forme est un « B » ou un « 8 ».
 
 Il doit se demander quelle lecture rend l’ensemble de l’enveloppe le plus cohérent : un code postal, une commune, une voie, un numéro et parfois un destinataire.
-Bensalem transforme la remarque en calcul.
+Cheriet transforme la remarque en calcul.
 
 Il propose que chaque fragment porte trois descriptions numériques : ce qu’il cherche dans les autres, ce qu’il peut offrir comme indice et ce qu’il transmettrait si on l’écoutait.
 Pour chaque fragment, le programme compare ces descriptions à celles de tous les autres, augmente le poids des correspondances utiles et fabrique une représentation enrichie de la ligne entière.
@@ -121,7 +121,7 @@ Au début de 1994, l’équipe est déplacée dans des locaux plus étroits à M
 Le déménagement est vécu comme un déclassement par certains ingénieurs et comme un refuge par Vautrin.
 
 Loin des démonstrations pour la direction, ils peuvent recommencer des essais qui échouent sans avoir à les expliquer dans un tableau de bord mensuel.
-Bensalem remplace les comparaisons directes par une version groupée, qui limite les calculs les moins utiles.
+Cheriet remplace les comparaisons directes par une version groupée, qui limite les calculs les moins utiles.
 
 Il ne cherche pas encore à faire lire de longues lettres.
 Il découpe les adresses en fragments courts et concentre le système sur les relations entre nombre, voie, commune et code postal.
@@ -142,7 +142,7 @@ Le mécanisme d’attention globale ne connaît pas le sens des mots au sens hum
 Il apprend pourtant qu’un groupe de chiffres suivi d’un nom de ville ne joue pas le même rôle qu’un groupe de chiffres précédé de « rue ».
 
 Les linguistes proposent d’ajouter des marques de position et de type de support, afin que la machine sache si un fragment est placé en haut à gauche, au centre ou près du timbre.
-Bensalem s’y oppose d’abord.
+Cheriet s’y oppose d’abord.
 
 Il craint de transformer une idée générale en dispositif cousu à l’enveloppe française.
 Rigal tranche : une machine qui ignore où sont les mots d’une enveloppe ne comprend pas le métier qu’on lui donne.
@@ -192,7 +192,7 @@ Ce choix rend le projet moins spectaculaire, mais il évite une partie de la ré
 
 ## Le brevet des trois vecteurs
 
-En janvier 1996, Bensalem découvre qu’un ancien camarade de l’École normale supérieure travaille à la direction de la propriété industrielle d’un groupe américain installé en France.
+En janvier 1996, Cheriet découvre qu’un ancien camarade de l’École normale supérieure travaille à la direction de la propriété industrielle d’un groupe américain installé en France.
 La nouvelle suffit à réveiller la peur d’un dépôt concurrent.
 
 Vautrin veut publier.
@@ -223,7 +223,7 @@ Le protocole paraît bureaucratique.
 Il devient le premier espace où des concurrents français apprennent à comparer des modèles sur une même tâche plutôt qu’à annoncer des performances invérifiables.
 
 Les ingénieurs du CNET apportent une optimisation essentielle.
-Ils montrent que les comparaisons peuvent être réparties sur plusieurs machines de manière plus efficace que ne le croyait Bensalem.
+Ils montrent que les comparaisons peuvent être réparties sur plusieurs machines de manière plus efficace que ne le croyait Cheriet.
 
 Le modèle reste lent.
 Il devient assez rapide pour traiter une ligne d’adresse dans le temps d’un convoyeur ralenti.
@@ -300,7 +300,7 @@ Le public spécialisé comprend que la percée n’est plus tout à fait postale
 Un ingénieur de Bull propose « attentif ».
 Un consultant suggère « postal neural engine », ce qui déclenche les moqueries de Rigal.
 
-Bensalem préfère « transformateur relationnel », car chaque passage transforme la représentation d’un fragment par ce qu’il reçoit des autres.
+Cheriet préfère « transformateur relationnel », car chaque passage transforme la représentation d’un fragment par ce qu’il reçoit des autres.
 Le mot est accepté à l’intérieur du programme, puis raccourci en « transformeur » dans les comptes rendus mal relus.
 
 Vautrin corrige l’orthographe et garde « Transformer », malgré l’anglais qui gêne une partie de la direction.
@@ -350,7 +350,7 @@ France Télécom voit dans l’architecture une possibilité pour le traitement 
 Ses chercheurs disposent de corpus bilingues plus importants que ceux de La Poste, notamment des manuels, des offres commerciales et des pages web publiques.
 
 Ils proposent de faire regarder au modèle les mots d’une phrase source et ceux d’une phrase cible afin d’apprendre des correspondances non linéaires.
-Bensalem accepte, après avoir imposé que les données des clients ne soient pas aspirées sans consentement.
+Cheriet accepte, après avoir imposé que les données des clients ne soient pas aspirées sans consentement.
 
 Le premier système, baptisé Parallèle, traduit mal les textes littéraires.
 Il se révèle utile pour les notices de maintenance et les formulaires européens, où les phrases sont répétitives et le coût d’une mauvaise interprétation peut être mesuré.
@@ -416,7 +416,7 @@ Vautrin refuse cette conclusion.
 Il ne prétend pas que le coût disparaîtra.
 Il finance plutôt des recherches sur des attentions locales, des résumés intermédiaires et des mécanismes qui ne regardent pas chaque mot avec la même intensité.
 
-Bensalem parle de « budget de regard ».
+Cheriet parle de « budget de regard ».
 Chaque modèle devra justifier où il dépense ses comparaisons, comme un centre de tri justifie où il place ses agents.
 
 La métaphore plaît aux postiers et irrite les mathématiciens.
@@ -519,12 +519,12 @@ En contrepartie, Nœud accepte de publier ses coûts énergétiques et de docume
 La transparence est une concession financière.
 
 Elle fournit à la filière une compétence qui deviendra stratégique lorsque l’entraînement des modèles réclamera des puissances électriques considérables.
-## La lettre que Bensalem ne signe pas
+## La lettre que Cheriet ne signe pas
 
-À l’automne 2009, un grand moteur de recherche américain propose à Bensalem un poste à Mountain View et des moyens de calcul qu’aucun laboratoire français ne peut égaler.
+À l’automne 2009, un grand moteur de recherche américain propose à Cheriet un poste à Mountain View et des moyens de calcul qu’aucun laboratoire français ne peut égaler.
 
 Le contrat est généreux, la liberté de publier réelle en apparence et la proposition flatte une fatigue ancienne.
-Bensalem hésite pendant trois semaines.
+Cheriet hésite pendant trois semaines.
 
 Il ne refuse pas par patriotisme abstrait.
 Il refuse parce que le contrat attribue à l’entreprise les améliorations issues de son travail sur les modèles publics français.
@@ -617,7 +617,7 @@ Le principe de l’attention globale, publié depuis longtemps et partiellement 
 Leur contribution décisive consiste à l’empiler sur des profondeurs nouvelles et à le nourrir de volumes de textes sans commune mesure avec ceux de la France.
 À Paris, certains commentateurs annoncent que la filière a été « dépassée par ceux qui savent faire grand ».
 
-Bensalem répond que la taille est une découverte d’ingénierie, non une réfutation de l’architecture née à Montrouge.
+Cheriet répond que la taille est une découverte d’ingénierie, non une réfutation de l’architecture née à Montrouge.
 Il a raison techniquement et tort politiquement.
 
 Le public commence à associer les modèles de langage aux marques américaines qui les mettent dans ses téléphones.
@@ -840,7 +840,7 @@ La Poste traite plus vite les plis difficiles qu’en 1993 tout en employant enc
 Étienne Vautrin, soixante-huit ans, a quitté la direction opérationnelle.
 
 Il préside bénévolement le comité historique de l’exposition et refuse les invitations aux cérémonies qui décrivent le Transformer comme une victoire individuelle.
-Amar Bensalem dirige à Toulouse un laboratoire européen consacré aux modèles sobres.
+Nadir Cheriet dirige à Toulouse un laboratoire européen consacré aux modèles sobres.
 
 Lucie Rigal est devenue la voix la plus écoutée d’une association de travailleurs des services automatisés ; elle juge la loi de 2023 insuffisante, mais reconnaît qu’elle offre davantage que les promesses de 2000.
 Nœud existe toujours, transformée en coopérative industrielle où La Poste, des collectivités, des salariés et des partenaires privés se partagent un capital que personne ne contrôle seul.
@@ -891,7 +891,7 @@ Elle montre qu’une technique générale peut naître d’un problème de méti
 Le Transformer français n’est pas pur parce qu’il vient de La Poste.
 
 Il n’est pas démocratique par nature parce qu’il affiche un score de confiance.
-Il demeure contestable, et donc perfectible, parce que Vautrin, Bensalem, Rigal et ceux qui leur ont succédé ont refusé qu’un calcul de relations se transforme en ordre sans recours.
+Il demeure contestable, et donc perfectible, parce que Vautrin, Cheriet, Rigal et ceux qui leur ont succédé ont refusé qu’un calcul de relations se transforme en ordre sans recours.
 
 Le 30 juin 2026, l’enveloppe brune finit son trajet.
 Elle ne prouve pas que la France a gagné la guerre mondiale de l’intelligence artificielle.

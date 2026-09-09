@@ -120,10 +120,11 @@ reste à Paris, boulevard de la Villette. Des pôles éditoriaux sont
 prévus à Berlin, Milan, Madrid et Bruxelles. L'infrastructure principale
 doit être opérée dans l'Union ; les critères de recommandation doivent
 être documentés, audités et modifiables par le conseil.
-Le conseil compte treize membres. Orange, les partenaires audiovisuels
-et les investisseurs publics y siègent, mais les salariés et les
-créateurs reçoivent aussi une voix. La vidéaste franco-marocaine Aïcha
-Benaïssa, connue pour ses tutoriels de montage et ses chroniques
+Le conseil compte treize membres. Neuf sièges reviennent aux dirigeants désignés
+par les actionnaires — pour l'essentiel des hommes venus des télécoms, de
+l'audiovisuel et des banques publiques — ; deux vont à des personnalités
+qualifiées, et les salariés comme les créateurs disposent chacun d'une voix. La
+vidéaste franco-marocaine Aïcha El Fassi, connue pour ses tutoriels de montage et ses chroniques
 marseillaises, est élue par les premiers créateurs vérifiés. À son
 premier conseil, elle pose un carnet rouge et dit : « Si vos règles sont
 écrites sans nous, nous les contournerons avant de les lire. »
@@ -178,7 +179,7 @@ l'Europe du Sud et de l'Est. Une vidéo doit rester regardable dans un
 train près de Bucarest, pas seulement à La Défense sur une fibre neuve.
 Le code de recommandation reçoit le nom interne de Mistral. Il ne
 prétend pas être neutre. Il prend en compte les abonnements, la langue,
-le temps regardé et des choix éditoriaux déclarés. Claire Bouchard,
+le temps regardé et des choix éditoriaux déclarés. Caroline Bouchard,
 juriste recrutée comme directrice de l'intégrité des flux, impose que
 chaque choix important puisse recevoir une explication lisible. Les
 ingénieurs répondent qu'un modèle ne parle pas. Elle répond qu'il
@@ -241,10 +242,10 @@ national. Une consultation est cependant ouverte sur la loyauté des
 plateformes. Les consommateurs demandent pourquoi une vidéo apparaît.
 Les créateurs demandent surtout pourquoi elle disparaît soudainement de
 leurs recommandations et de leurs revenus.
-Claire Bouchard propose un préavis pour toute baisse algorithmique
+Caroline Bouchard propose un préavis pour toute baisse algorithmique
 massive, sauf danger immédiat. Canal+ juge l'idée irréaliste : une
 chaîne ne consulte pas chaque animateur avant de changer sa grille.
-Aïcha Benaïssa répond qu'une plateforme n'est pas une grille, mais une
+Aïcha El Fassi répond qu'une plateforme n'est pas une grille, mais une
 place où des milliers de petites entreprises vivent de règles inconnues.
 Le texte final charge le régulateur de publier des rapports, sans
 imposer le préavis.
@@ -292,7 +293,7 @@ la chanteuse ukrainienne Jamala et les spectateurs russophones. Les
 équipes de Paris ne suivent pas. Les effectifs de langue russe et
 ukrainienne sont trop faibles. Dailymotion suspend ses commentaires en
 direct sur les événements de masse, mesure qui est dénoncée comme une
-victoire des trolls. Claire Bouchard répond qu'un espace que personne ne
+victoire des trolls. Caroline Bouchard répond qu'un espace que personne ne
 tient est un abandon organisé.
 Un programme de modérateurs contractuels est créé dans huit langues. Ces
 personnes ne sont ni bénévoles ni policiers. Elles reçoivent un salaire,
@@ -404,7 +405,7 @@ séries prestigieuses. Une productrice résume la colère des salles : «
 Vous financez des vidéastes parce qu'ils coûtent moins cher que des
 films. »
 
-Aïcha Benaïssa répond qu'un vidéaste ne coûte pas moins cher à la
+Aïcha El Fassi répond qu'un vidéaste ne coûte pas moins cher à la
 démocratie, même s'il reçoit moins d'argent. Le désaccord ne disparaît
 pas. Des producteurs réclament des jurys où ils siègent ; les créateurs
 refusent une sélection qui reproduirait la télévision. Le compromis
@@ -697,7 +698,7 @@ inventée.
 Les marchés apprécient l'audience, les droits et la marque. Ils évaluent
 mal les obligations de traduction, de modération et de pluralisme. Les
 banques conseillent de présenter ces dépenses comme des risques
-contrôlés. Claire Bouchard insiste pour les présenter comme des coûts de
+contrôlés. Caroline Bouchard insiste pour les présenter comme des coûts de
 production. La différence de vocabulaire devient politique : si la
 modération n'est qu'un risque, elle sera rognée dès que la valeur
 boursière l'exigera.

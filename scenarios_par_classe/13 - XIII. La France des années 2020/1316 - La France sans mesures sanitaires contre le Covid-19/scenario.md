@@ -124,7 +124,7 @@ Elle fonctionne beaucoup moins dans les entrepôts, les usines, les transports, 
 
 La liberté de se protéger devient une ressource inégalement répartie.
 
-À Mulhouse, la docteure fictive **Claire Vautrin**, cheffe d’un service de réanimation, découvre le 2 avril que l’établissement ne dispose plus d’une seule place équipée. Les patients arrivent pourtant par dizaines.
+À Mulhouse, la docteure fictive **Béatrice Thirion**, cheffe d’un service de réanimation, découvre le 2 avril que l’établissement ne dispose plus d’une seule place équipée. Les patients arrivent pourtant par dizaines.
 
 Une salle de réunion est transformée en centre de tri. Sur un tableau blanc, les médecins inscrivent trois colonnes :
 
@@ -726,7 +726,7 @@ Emmanuel Macron a été invité. Il n’est pas venu. Bruno Le Maire assiste à 
 
 Les anciens membres des Blouses noires se tiennent devant le monument. Certains portent encore leur brassard. D’autres sont devenus députés, directeurs d’hôpitaux ou militants syndicaux.
 
-Claire Vautrin, la réanimatrice de Mulhouse, s’avance avec une petite boîte métallique. Elle y a conservé les aimants colorés utilisés pour trier les patients en avril 2020.
+Béatrice Thirion, la réanimatrice de Mulhouse, s’avance avec une petite boîte métallique. Elle y a conservé les aimants colorés utilisés pour trier les patients en avril 2020.
 
 Elle en pose un dans une encoche.
 

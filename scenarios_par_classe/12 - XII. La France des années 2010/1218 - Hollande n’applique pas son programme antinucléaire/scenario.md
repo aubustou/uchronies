@@ -15,7 +15,7 @@ Elle engage pourtant l'État au-delà du mandat présidentiel, parce qu'un appre
 Elle distribue aussi des avantages durables à certains territoires et laisse d'autres attendre leur transition.
 
 Les responsables publics nommés dans le récit appartiennent à l'histoire réelle ; leurs arbitrages après la divergence relèvent de cette branche.
-Florian Muller, chercheur, Malik Bensaïd, soudeur, et Anne Kieffer, élue municipale alsacienne, sont des personnages fictifs.
+Florian Muller, chercheur, Rachid Oukaci, soudeur, et Anne Kieffer, élue municipale alsacienne, sont des personnages fictifs.
 Leurs parcours incarnent des mécanismes professionnels et politiques, sans prétendre restituer des témoignages.
 
 Les crédits, les contrats et les résultats électriques propres à cette branche sont des hypothèses narratives.
@@ -126,11 +126,11 @@ Il peut choisir cette spécialité sans supposer qu'il devra ensuite expliquer a
 
 ## L'atelier et le délai
 
-À Chalon-sur-Saône, Malik Bensaïd travaille chez un sous-traitant fictif spécialisé dans les interventions sur tuyauteries.
+À Chalon-sur-Saône, Rachid Oukaci travaille chez un sous-traitant fictif spécialisé dans les interventions sur tuyauteries.
 Son entreprise obtient une convention de formation associée à un marché pluriannuel, avec des engagements sur la disponibilité des équipes.
 Le patron ne peut plus toucher l'aide puis affecter tous les salariés formés à une commande plus rémunératrice pendant les arrêts de tranche.
 
-Malik accueille deux apprentis, mais le premier hiver produit surtout du travail supplémentaire pour les anciens.
+Rachid accueille deux apprentis, mais le premier hiver produit surtout du travail supplémentaire pour les anciens.
 Il faut expliquer les gestes, surveiller les préparations et recommencer des pièces qui ne passeront jamais un contrôle final.
 Les gains de capacité arrivent plusieurs années après les dépenses.
 
@@ -242,7 +242,7 @@ Le dispositif créé en 2013 permet de repérer les entreprises que l'effondreme
 Les soutiens prennent la forme d'avances sur marchés, de prêts et, dans quelques cas, de participations temporaires.
 Le versement exige un audit de la capacité réellement conservée et un contrôle des transactions avec les sociétés liées.
 
-À Chalon, l'entreprise de Malik reçoit une avance qui permet de maintenir ses apprentis et son équipement de qualification.
+À Chalon, l'entreprise de Rachid reçoit une avance qui permet de maintenir ses apprentis et son équipement de qualification.
 Elle perd en échange la liberté de distribuer tout son résultat pendant la période de soutien.
 Le patron dénonce la tutelle tout en demandant que le paiement arrive avant l'échéance suivante.
 
@@ -346,7 +346,7 @@ Florian comprend pourquoi une base de données peut être complète et néanmoin
 
 ## La formation n'efface pas l'usure
 
-Malik obtient une augmentation et refuse une promotion qui le retirerait entièrement de l'atelier.
+Rachid obtient une augmentation et refuse une promotion qui le retirerait entièrement de l'atelier.
 Sa compétence recherchée accroît aussi le nombre de déplacements qu'on lui propose.
 Les nuits à l'hôtel, les contraintes de chantier et les limites d'exposition professionnelle rendent l'expansion de l'activité moins désirable que son annonce.
 
@@ -415,7 +415,7 @@ Elle obtient néanmoins un projet visible dont les habitants peuvent comprendre 
 ### Le tableau de 2019
 
 Dans une réunion de suivi, un directeur présente les centaines de personnes formées depuis le lancement du programme.
-Malik demande combien sont encore disponibles pour les travaux prévus l'année suivante.
+Rachid demande combien sont encore disponibles pour les travaux prévus l'année suivante.
 Après les départs, les changements d'employeur et les qualifications expirées, le chiffre utile est nettement inférieur.
 
 Le rapport annuel distingue désormais les diplômes délivrés, les qualifications maintenues et les effectifs effectivement mobilisables.
@@ -434,7 +434,7 @@ EDF reprogramme des opérations en tenant compte des exigences de sûreté et de
 Les stocks constitués et les contrats pluriannuels limitent certains retards d'approvisionnement.
 Ils ne permettent pas d'entasser davantage d'intervenants dans un espace où les conditions sanitaires et radiologiques imposent des limites.
 
-Malik reste plusieurs semaines loin de sa famille pour éviter des allers-retours devenus compliqués.
+Rachid reste plusieurs semaines loin de sa famille pour éviter des allers-retours devenus compliqués.
 L'entreprise paie les logements et accepte une baisse de productivité.
 La réserve de compétences révèle son coût humain au moment où elle démontre son utilité industrielle.
 
@@ -512,7 +512,7 @@ Le retard décidé ce jour-là empêche de transformer la meilleure disponibilit
 
 ## L'atelier sous tension
 
-Malik retrouve un ancien apprenti devenu chef d'équipe sur un autre chantier.
+Rachid retrouve un ancien apprenti devenu chef d'équipe sur un autre chantier.
 La formation de 2013 permet maintenant de répartir les interventions entre plusieurs encadrants expérimentés.
 Elle ne permet toujours pas de doubler leur temps de travail ni de dépasser les règles de radioprotection.
 
@@ -520,7 +520,7 @@ Les entreprises font aussi appel à des renforts étrangers qualifiés.
 La souveraineté conservée n'exige pas que chaque soudeur possède un passeport français ; elle exige que les interventions ne dépendent pas d'un recrutement improvisé sans encadrement.
 Les équipes nationales fournissent les méthodes, l'accueil et une partie substantielle des capacités.
 
-Un contrôle rejette une soudure réalisée sur le chantier de Malik.
+Un contrôle rejette une soudure réalisée sur le chantier de Rachid.
 L'équipe reprend la préparation et l'intervention, tandis que le calendrier de redémarrage recule.
 Le chef de projet enregistre le retard sans retirer la prime de qualité, disposition négociée pour ne pas rémunérer la dissimulation.
 
@@ -636,9 +636,9 @@ Les publications restent soumises aux règles de confidentialité applicables au
 Des chercheurs réclament des corpus anonymisés plus accessibles afin que l'expertise extérieure puisse progresser.
 L'ouverture avance lentement, car une donnée exploitable exige du travail et expose parfois des pratiques embarrassantes.
 
-### La relève de Malik
+### La relève de Rachid
 
-Malik réduit ses déplacements et consacre une partie de son temps à la formation.
+Rachid réduit ses déplacements et consacre une partie de son temps à la formation.
 Son ancien apprenti dirige désormais des interventions auxquelles il ne participe plus.
 Le passage de relais, banal en apparence, constitue le résultat le plus durable du programme commencé en 2013.
 
@@ -719,7 +719,7 @@ Les salariés ne partagent pas tous le même statut ni la même sécurité profe
 Les sous-traitants restent les premiers exposés lorsque les calendriers glissent.
 
 Florian dispose d'une équipe et d'un programme civil qui donnent un sens cumulatif à ses recherches.
-Malik transmet un métier dont les débouchés existent au-delà de la prochaine campagne d'arrêts.
+Rachid transmet un métier dont les débouchés existent au-delà de la prochaine campagne d'arrêts.
 Anne voit fonctionner la centrale et les panneaux de l'école, sans considérer que l'un autorise à négliger les autres besoins de sa commune.
 
 La réparation de la corrosion sous contrainte a duré moins longtemps sur une partie du parc.

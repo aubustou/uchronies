@@ -332,9 +332,9 @@ Le 6 janvier 1970, après qu'un hebdomadaire américain a publié des photograph
 Jean-Loup Chrétien est présenté comme commandant de réserve.
 
 Son coéquipier principal, l'ingénieur de l'Armée de l'air Marc Delorme, ancien pilote d'essai et spécialiste des systèmes de bord, l'accompagne sur l'estrade. Delorme est un personnage moins photogénique, plus méthodique, qui corrige les journalistes lorsqu'ils l'appellent « passager ».
-Deux suppléants, Anne-Marie Vignal, médecin et ingénieure en physiologie, et le capitaine Patrick Baudry, poursuivent l'entraînement.
+Deux suppléants, Anne-Marie Soubeyran, médecin et ingénieure en physiologie, et le capitaine Patrick Baudry, poursuivent l'entraînement.
 
-La présence de Vignal dans l'équipe ne signifie pas encore qu'une femme partira. Elle oblige toutefois les rédactions à constater que les hommes de l'espace ne sont pas tous les mêmes que ceux des affiches militaires.
+La présence de Soubeyran dans l'équipe ne signifie pas encore qu'une femme partira. Elle oblige toutefois les rédactions à constater que les hommes de l'espace ne sont pas tous les mêmes que ceux des affiches militaires.
 À Washington, la révélation est reçue avec incrédulité.
 
 À Moscou, elle est décrite comme une fanfaronnade. À Kourou, elle fait affluer les curieux, les vendeurs de souvenirs et les familles qui réclament d'abord de l'eau courante.
@@ -613,13 +613,13 @@ Elle rend possible une génération qui ne doit pas ressembler au pilote de chas
 
 ## La première femme de la filière Danton
 
-Anne-Marie Vignal n'a pas volé sur la Lune. Son nom, associé pendant des années à une équipe de réserve, a toutefois servi de point d'appui à celles qui demandent une sélection non limitée aux pilotes de chasse.
+Anne-Marie Soubeyran n'a pas volé sur la Lune. Son nom, associé pendant des années à une équipe de réserve, a toutefois servi de point d'appui à celles qui demandent une sélection non limitée aux pilotes de chasse.
 En 1984, le CNES ouvre un concours européen de spécialistes de mission.
 
 Claudie André-Deshays, jeune médecin formée à la médecine rhumatologique et fascinée par les récits de Danton, abandonne une carrière hospitalière plus prévisible pour s'y présenter. Elle est sélectionnée en 1986.
 Son premier séjour orbital, en 1992, se fait à bord de la station soviétique Mir dans le cadre d'un accord que Moscou accepte finalement après la fin de la guerre froide.
 
-La presse titre qu'une Française rejoint enfin l'espace avec son propre nom. Le raccourci est injuste pour Vignal et pour les femmes qui travaillaient au sol.
+La presse titre qu'une Française rejoint enfin l'espace avec son propre nom. Le raccourci est injuste pour Soubeyran et pour les femmes qui travaillaient au sol.
 Il montre cependant que la mythologie lunaire, d'abord masculine et militaire, est devenue un terrain de dispute plutôt qu'une statue intacte.
 
 ## La station Colbert qui n'a jamais été une Lune

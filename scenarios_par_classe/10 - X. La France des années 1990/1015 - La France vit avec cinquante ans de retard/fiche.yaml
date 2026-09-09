@@ -8,9 +8,9 @@ entites:
   personnages:
   - Jean Monnet
   - Charles de Gaulle
-  - Hélène Vautrin
+  - Hélène Laborde
   - Luc Morel
-  - Nadia Benamar
+  - Nadia Gacem
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France
