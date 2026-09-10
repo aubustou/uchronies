@@ -2,24 +2,98 @@ schema_version: 2
 numero: '736'
 slug: les-radars-francais-voient-arriver-lallemagne
 titre: Les radars français voient arriver l’Allemagne
-resume: Les expériences françaises de détection électromagnétique sont centralisées dès 1938 par la Marine et la Compagnie générale de télégraphie sans fil. Une chaîne rudimentaire de radars couvre la frontière belge et la Manche en 1940.
-date_divergence: '1938'
-precision_date: annee
+resume: Le 17 octobre 1938, la Marine et la CSF centralisent la détection et l’alerte aériennes. Des avions
+  échappent aux bombardements de 1940 sans éviter la défaite ; techniciens et dossiers dispersés deviennent
+  un enjeu international, puis un héritage industriel disputé.
+date_divergence: '1938-10-17'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Les expériences françaises de détection électromagnétique sont centralisées dès 1938 par la Marine et la Compagnie générale de télégraphie sans fil. Une chaîne rudimentaire de radars couvre la frontière belge et la Manche en 1940.
+premisse_complete: 'À Paris, le 17 octobre 1938, César Campinchi obtient une enveloppe commune et place
+  une Mission de détection et d’alerte sous la direction de la Marine, avec la CSF comme coordinateur
+  industriel. Des essais comparables, des pièces de rechange et des procédures téléphoniques relient les
+  détecteurs aux décisions de dispersion des aérodromes. En mai 1940, la chaîne encore trouée de la Manche
+  et de la frontière belge réduit les pertes au sol des unités préparées, sans empêcher Sedan, la retraite
+  ni l’armistice.
 
 
-  Elle ne permet pas de gagner la bataille, mais empêche la destruction au sol d’une grande partie de l’aviation. Après l’armistice, techniciens, appareils et brevets deviennent l’enjeu d’une chasse internationale entre Londres, Berlin, Washington et Vichy.'
+  Les instruments, les archives et les spécialistes se dispersent entre Grande-Bretagne, Afrique du Nord
+  et métropole. Londres recherche une expérience utilisable, Berlin saisit matériels et compétences, Vichy
+  revendique un patrimoine tout en excluant des Français juifs, et les États-Unis attirent des spécialistes
+  pour leurs capacités industrielles. Sauvetages, collaboration, clandestinité et exil traversent les
+  mêmes ateliers.
+
+
+  Après la Libération, les registres servent aux restitutions comme aux enquêtes. Un centre interarmées
+  fictif créé en 1947 transmet les méthodes d’essai et de maintenance ; ports et aviation civile en bénéficient
+  ensuite. Au 31 décembre 1958, la France possède un vivier technique renforcé, mais reste dépendante
+  des équipements alliés et des commandes publiques. La mémoire nationale dispute aux trajectoires individuelles
+  le sens de cette survie sans victoire.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - militaire
+  - institutionnelle
+  - economique
+  - sociale
+  tonalites:
+  - ambigue
+  - tragique
 relations:
   variantes: []
   scenarios_apparentes: []
+notes_conception: La réunion du 17 octobre 1938, la MDA, ses chiffres et le centre créé en 1947 sont fictifs
+  et explicitement présentés comme tels dans le récit. L’Hôtel de la Marine est retenu comme ancrage représentatif
+  de la réunion ministérielle rue Royale, sans prétendre identifier une salle. Louis Le Goff, André Vignal,
+  Berthe Delmas, René Chabert, Samuel Weill, Friedrich Ahrens et Marcel Rousset sont des personnages fictifs.
+  Henri Gutton désigne le chercheur de la CSF (1905-1984), et non l’architecte homonyme ; faute d’article
+  Wikipédia français individuel identifié, aucun lien homonyme n’est ajouté au référentiel.
+lieux_divergence:
+- nom: Hôtel de la Marine, rue Royale, Paris, France
+  latitude: 48.86668
+  longitude: 2.3229
+editorial:
+  question_centrale: Que peut sauver une avance dans l’alerte lorsque l’État qui l’organise perd la guerre
+    et la maîtrise de ses spécialistes ?
+  singularite: Une chaîne de radars procure des minutes sans changer l’issue militaire ; le récit suit
+    ensuite les registres, les pièces et les métiers dispersés jusqu’à leur transmission en 1958.
+  conflit_structurant: 'Centraliser rend le savoir utilisable, mais aussi saisissable : souveraineté industrielle,
+    propriété des inventions et protection des personnes cessent de coïncider.'
+  motifs:
+  - idee-devenue-institution
+  - gardien-de-continuite
+entites:
+  personnages:
+  - César Campinchi
+  - Édouard Daladier
+  - Guy La Chambre
+  - François Darlan
+  - Émile Girardeau
+  - Maurice Ponte
+  - Henri Gutton
+  - Charles de Gaulle
+  - Louis Le Goff
+  - André Vignal
+  - Berthe Delmas
+  - René Chabert
+  - Samuel Weill
+  - Friedrich Ahrens
+  - Marcel Rousset
+  organisations:
+  - Marine nationale
+  - Armée de l’air
+  - Compagnie générale de télégraphie sans fil
+  - Mission de détection et d’alerte (fictive)
+  - France libre
+  - Comité français de libération nationale
+  - Centre interarmées d’essais et de formation à la détection (fictif)
