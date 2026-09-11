@@ -2,6 +2,7 @@ schema_version: 1
 slug: childeric-ier
 nom: Childéric Ier
 fictif: false
+qualite: Roi des Francs saliens, premier Mérovingien dont la filiation soit attestée
 naissance: '0436'
 mort: 0481
 credit_portrait: Unknown author Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CHILDERICI_REGIS.jpg).

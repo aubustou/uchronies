@@ -2,6 +2,7 @@ schema_version: 1
 slug: marie-louise-d-autriche
 nom: Marie-Louise d’Autriche
 fictif: false
+qualite: Impératrice consort des Français, puis duchesse de Parme
 naissance: '1791-12-12'
 mort: '1847-12-17'
 credit_portrait: François Gérard, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:L%27imp%C3%A9ratriceMarie-Louise.jpg).
