@@ -377,10 +377,11 @@ notes_conception: |-
   — Par le Corse.
 entites:
   personnages:
+    - louis-xv
+    - otto-von-bismarck
+  personnages_libres:
     - Napoléon Buonaparte
-    - Louis XV
     - Pasquale Paoli
-    - Otto von Bismarck
 publication:
   format: premisse
   statut: a_developper

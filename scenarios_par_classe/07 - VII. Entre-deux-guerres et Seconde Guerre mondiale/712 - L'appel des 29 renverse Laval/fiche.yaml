@@ -28,15 +28,15 @@ lieux_divergence:
     longitude: 3.4258
 entites:
   personnages:
-    - Pierre Laval
-    - Philippe Pétain
-    - Fernand de Brinon
-    - Marcel Déat
-    - Joseph Darnand
-    - Jean Luchaire
-    - Abel Bonnard
-    - Jean Bichelonne
-    - Jacques Doriot
+    - pierre-laval
+    - philippe-petain
+    - fernand-de-brinon
+    - marcel-deat
+    - joseph-darnand
+    - jean-luchaire
+    - abel-bonnard
+    - jean-bichelonne
+    - jacques-doriot
 publication:
   format: scenario
   statut: publie

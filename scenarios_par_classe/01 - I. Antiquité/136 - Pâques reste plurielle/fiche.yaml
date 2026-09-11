@@ -6,7 +6,7 @@ resume: Les Églises chrétiennes conservent plusieurs calendriers de Pâques.
 date_divergence: '0325'
 entites:
   personnages:
-  - Constantin Ier
+  - constantin-ier
 precision_date: annee
 source_idee:
   type: originale

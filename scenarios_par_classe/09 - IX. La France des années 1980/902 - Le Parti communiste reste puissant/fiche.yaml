@@ -6,8 +6,8 @@ resume: La désindustrialisation ralentit, le tournant de la rigueur n’a pas l
 date_divergence: '1981'
 entites:
   personnages:
-  - François Mitterrand
-  - Georges Marchais
+  - francois-mitterrand
+  - georges-marchais
 precision_date: annee
 source_idee:
   type: originale

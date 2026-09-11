@@ -27,14 +27,15 @@ lieux_divergence:
   longitude: 7.75871
 entites:
   personnages:
+  - napoleon-bonaparte
+  - pierre-daru
+  - joseph-fouche
+  - armand-de-caulaincourt
+  - marie-louise-d-autriche
+  - napoleon-ii
+  personnages_libres:
   - Yakov Mikhaïlovitch Berger
-  - Napoléon Bonaparte
   - David Sintzheim
-  - Pierre Daru
-  - Joseph Fouché
-  - Armand de Caulaincourt
-  - Marie-Louise d’Autriche
-  - Napoléon II
 publication:
   format: scenario
   statut: publie

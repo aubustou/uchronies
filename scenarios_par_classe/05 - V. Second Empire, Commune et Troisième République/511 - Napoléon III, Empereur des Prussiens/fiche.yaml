@@ -83,11 +83,11 @@ editorial:
   - victoire-empoisonnee
 entites:
   personnages:
-  - Napoléon III
-  - Otto von Bismarck
-  - Eugénie de Montijo
-  - Adolphe Thiers
-  - Patrice de Mac Mahon
+  - napoleon-iii
+  - otto-von-bismarck
+  - eugenie-de-montijo
+  - adolphe-thiers
+  - patrice-de-mac-mahon
 relations:
   variantes: []
   scenarios_apparentes: []

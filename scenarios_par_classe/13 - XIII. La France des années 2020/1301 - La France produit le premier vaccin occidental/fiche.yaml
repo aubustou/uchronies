@@ -6,8 +6,8 @@ resume: Un laboratoire français obtient dès l’été 2020 un vaccin efficace 
 date_divergence: '2020'
 entites:
   personnages:
-  - Emmanuel Macron
-  - Olivier Véran
+  - emmanuel-macron
+  - olivier-veran
 precision_date: annee
 source_idee:
   type: originale

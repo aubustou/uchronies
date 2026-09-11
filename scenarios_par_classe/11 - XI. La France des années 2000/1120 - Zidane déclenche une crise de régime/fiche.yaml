@@ -8,17 +8,18 @@ resume: Le 9 juillet 2006 à Berlin, Zidane appelle à donner la parole aux humi
 date_divergence: '2006-07-09'
 entites:
   personnages:
-  - Zinédine Zidane
-  - Jacques Chirac
-  - Dominique de Villepin
-  - Nicolas Sarkozy
-  - Ségolène Royal
-  - François Bayrou
-  - Jean-Marc Ayrault
-  - François Fillon
-  - Bernard Thibault
-  - François Chérèque
-  - Marco Materazzi
+  - zinedine-zidane
+  - jacques-chirac
+  - dominique-de-villepin
+  - nicolas-sarkozy
+  - segolene-royal
+  - francois-bayrou
+  - jean-marc-ayrault
+  - francois-fillon
+  - bernard-thibault
+  - francois-chereque
+  - marco-materazzi
+  personnages_libres:
   - Nadia Oussedik
   - Alain Roussel
   - Sophie Cazaux

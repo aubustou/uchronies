@@ -24,8 +24,8 @@ lieux_divergence:
     longitude: -15.88333
 entites:
   personnages:
-    - Bassirou Diomaye Faye
-    - Cheikh Ahmadou Bamba
+    - bassirou-diomaye-faye
+    - cheikh-ahmadou-bamba
 publication:
   format: scenario
   statut: publie

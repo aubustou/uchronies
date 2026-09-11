@@ -6,8 +6,8 @@ resume: Arrêté puis fusillé à Paris, Fernand Bonnier de La Chapelle ne peut 
 date_divergence: 1942-12
 entites:
   personnages:
-  - François Darlan
-  - Fernand Bonnier de La Chapelle
+  - francois-darlan
+  - fernand-bonnier-de-la-chapelle
 precision_date: mois
 lieux_divergence:
 - nom: Alger, Algérie

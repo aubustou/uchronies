@@ -55,13 +55,13 @@ editorial:
   - l-eglise-hydrique
 entites:
   personnages:
-    - Jésus
-    - Marie, mère de Jésus
-    - Pierre
-    - Marie de Magdala
-    - Jacques, frère de Jésus
-    - Paul de Tarse
-    - François Rabelais
+    - jesus
+    - marie-mere-de-jesus
+    - pierre
+    - marie-de-magdala
+    - jacques-frere-de-jesus
+    - paul-de-tarse
+    - francois-rabelais
 apport_original: >-
   Le scénario traite l’eau non comme un simple symbole religieux, mais comme une infrastructure dont l’entretien, les droits et les pannes fabriquent la puissance de l’Église et, en retour, ses contestations politiques et culturelles.
 relations:

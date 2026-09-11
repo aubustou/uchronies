@@ -6,8 +6,8 @@ resume: Mitterrand refuse de nommer Chirac à Matignon, considérant que la Cons
 date_divergence: '1986'
 entites:
   personnages:
-  - François Mitterrand
-  - Jacques Chirac
+  - francois-mitterrand
+  - jacques-chirac
 precision_date: annee
 source_idee:
   type: originale

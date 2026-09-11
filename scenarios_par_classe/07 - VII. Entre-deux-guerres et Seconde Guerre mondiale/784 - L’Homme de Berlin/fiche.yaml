@@ -309,8 +309,9 @@ notes_conception: |-
   **Hitler avait gardé de Gaulle en cage. Quand Hitler tomba, la cage se trouva à Berlin.**
 entites:
   personnages:
-    - Charles de Gaulle
-    - Adolf Hitler
+    - charles-de-gaulle
+    - adolf-hitler
+  personnages_libres:
     - Claus von Stauffenberg
     - Ludwig Beck
     - Carl Friedrich Goerdeler

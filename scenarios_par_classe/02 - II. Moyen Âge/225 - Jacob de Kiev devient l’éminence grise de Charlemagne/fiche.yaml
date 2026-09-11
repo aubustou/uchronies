@@ -22,8 +22,8 @@ classement:
   periode: Moyen Âge
 entites:
   personnages:
-  - Jacob de Kiev
-  - Charlemagne
+  - jacob-de-kiev
+  - charlemagne
 relations:
   variantes: []
   scenarios_apparentes: []

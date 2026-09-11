@@ -79,9 +79,10 @@ editorial:
     - centre-contre-peripherie
 entites:
   personnages:
-    - Didier Raoult
-    - Olivier Véran
-    - Emmanuel Macron
+    - didier-raoult
+    - olivier-veran
+    - emmanuel-macron
+  personnages_libres:
     - Élodie Viguier
     - Malik Cherkaoui
     - Nadia Benhamou

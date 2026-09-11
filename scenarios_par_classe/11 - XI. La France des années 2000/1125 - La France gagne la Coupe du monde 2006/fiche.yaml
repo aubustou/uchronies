@@ -11,10 +11,11 @@ lieux_divergence:
     longitude: 13.2395
 entites:
   personnages:
-    - Zinédine Zidane
+    - zinedine-zidane
+    - marco-materazzi
+  personnages_libres:
     - Willy Sagnol
     - Gianluigi Buffon
-    - Marco Materazzi
     - Raymond Domenech
 source_idee:
   type: originale

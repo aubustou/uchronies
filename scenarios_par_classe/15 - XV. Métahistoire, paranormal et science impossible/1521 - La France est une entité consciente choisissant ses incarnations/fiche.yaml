@@ -6,15 +6,15 @@ resume: À Alésia, en 52 av. J.-C., le sacrifice politique de Vercingétorix fa
 date_divergence: '-0052'
 entites:
   personnages:
-  - Vercingétorix
-  - Jeanne d’Arc
-  - Richelieu
-  - Maximilien Robespierre
-  - Napoléon Bonaparte
-  - Victor Hugo
-  - Georges Clemenceau
-  - Charles de Gaulle
-  - Jean Moulin
+  - vercingetorix
+  - jeanne-d-arc
+  - richelieu
+  - maximilien-robespierre
+  - napoleon-bonaparte
+  - victor-hugo
+  - georges-clemenceau
+  - charles-de-gaulle
+  - jean-moulin
 precision_date: annee
 lieux_divergence:
 - nom: Alise-Sainte-Reine, France

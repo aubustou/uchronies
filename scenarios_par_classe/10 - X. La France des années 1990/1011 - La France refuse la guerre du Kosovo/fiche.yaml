@@ -6,8 +6,8 @@ resume: Chirac estime que l’OTAN ne peut bombarder la Serbie sans mandat expli
 date_divergence: '1999'
 entites:
   personnages:
-  - Jacques Chirac
-  - Slobodan Milošević
+  - jacques-chirac
+  - slobodan-milosevic
 precision_date: annee
 source_idee:
   type: originale

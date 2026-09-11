@@ -6,7 +6,7 @@ resume: Une arme chimique persistante transforme le front occidental en zone mor
 date_divergence: '1915'
 entites:
   personnages:
-  - Fritz Haber
+  - fritz-haber
 precision_date: annee
 source_idee:
   type: originale

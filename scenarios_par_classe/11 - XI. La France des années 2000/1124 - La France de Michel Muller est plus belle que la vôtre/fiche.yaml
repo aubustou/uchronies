@@ -6,8 +6,8 @@ resume: En 2005, Michel Muller abandonne son projet de faux documentaire pour se
 date_divergence: '2005'
 entites:
   personnages:
-  - Michel Muller
-  - François Bayrou
+  - michel-muller
+  - francois-bayrou
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France

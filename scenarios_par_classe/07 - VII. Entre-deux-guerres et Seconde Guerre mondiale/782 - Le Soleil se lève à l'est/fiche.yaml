@@ -130,10 +130,11 @@ lieux_divergence:
     longitude: 37.6173
 entites:
   personnages:
-    - Joseph Staline
+    - joseph-staline
+    - lavrenti-beria
+    - harry-s-truman
+  personnages_libres:
     - Igor Kourtchatov
-    - Lavrenti Beria
-    - Harry S. Truman
     - Mark Oliphant
 publication:
   format: premisse

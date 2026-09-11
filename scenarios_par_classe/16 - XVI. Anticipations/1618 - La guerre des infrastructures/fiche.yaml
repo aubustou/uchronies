@@ -66,18 +66,18 @@ lieux_divergence:
     longitude: 2.3522
 entites:
   personnages:
-  - Éric Trappier
-  - Pascal Daloz
-  - Rodolphe Saadé
-  - Patrick Pouyanné
-  - Guillaume Faury
-  - Olivier Andriès
-  - Bernard Fontana
-  - Christel Heydemann
-  - Jean Castex
-  - Bernard Arnault
-  - Xavier Niel
-  - Arthur Mensch
+  - eric-trappier
+  - pascal-daloz
+  - rodolphe-saade
+  - patrick-pouyanne
+  - guillaume-faury
+  - olivier-andries
+  - bernard-fontana
+  - christel-heydemann
+  - jean-castex
+  - bernard-arnault
+  - xavier-niel
+  - arthur-mensch
 publication:
   format: scenario
   statut: publie

@@ -54,11 +54,12 @@ editorial:
     - empire-des-flux
 entites:
   personnages:
-    - Claude
-    - Mucien
-    - Vespasien
-    - Titus
-    - Domitien
+    - claude
+    - mucien
+    - vespasien
+    - titus
+    - domitien
+  personnages_libres:
     - Lucius Aemilius Marcellus
     - Titus Flavius Severus
     - Sextus Valerius Priscus

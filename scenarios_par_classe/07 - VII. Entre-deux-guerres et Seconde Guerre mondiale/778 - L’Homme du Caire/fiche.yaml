@@ -33,7 +33,8 @@ notes_conception: |-
   Après-guerre, la France pense plus tôt une continuité stratégique Marseille-Alger-Tunis-Le Caire-Levant. Le prix est une dépendance accrue au commandement britannique sur le terrain, qui nourrit chez de Gaulle une méfiance particulièrement forte envers toute intégration militaire supranationale.
 entites:
   personnages:
-    - Charles de Gaulle
+    - charles-de-gaulle
+  personnages_libres:
     - Archibald Wavell
 publication:
   format: premisse

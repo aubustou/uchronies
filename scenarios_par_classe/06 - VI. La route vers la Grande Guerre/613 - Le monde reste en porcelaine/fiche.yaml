@@ -242,7 +242,7 @@ notes_conception: |-
 
   Et un fabricant limougeaud d'appareillage électrique finit par devenir l'un des plus puissants groupes industriels d'Europe.
 entites:
-  personnages:
+  personnages_libres:
     - Leo Baekeland
   organisations:
     - Legrand

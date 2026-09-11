@@ -6,8 +6,8 @@ resume: 'Après son installation à Amboise, Léonard construit des prototypes f
 date_divergence: '1519'
 entites:
   personnages:
-  - Léonard de Vinci
-  - François Ier
+  - leonard-de-vinci
+  - francois-ier
 precision_date: annee
 source_idee:
   type: originale

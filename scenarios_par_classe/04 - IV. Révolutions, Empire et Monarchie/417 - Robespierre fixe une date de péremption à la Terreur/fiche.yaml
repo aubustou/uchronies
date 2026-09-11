@@ -6,7 +6,7 @@ resume: Les pouvoirs d’exception révolutionnaires doivent s’éteindre quand
 date_divergence: '1793'
 entites:
   personnages:
-  - Maximilien Robespierre
+  - maximilien-robespierre
 precision_date: annee
 source_idee:
   type: originale

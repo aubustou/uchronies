@@ -6,7 +6,7 @@ resume: Jaurès survit à 1914 et permet l'émergence d'un socialisme révolutio
 date_divergence: '1914-07-31'
 entites:
   personnages:
-  - Jean Jaurès
+  - jean-jaures
 precision_date: jour
 lieux_divergence:
 - nom: Café du Croissant, Paris, France

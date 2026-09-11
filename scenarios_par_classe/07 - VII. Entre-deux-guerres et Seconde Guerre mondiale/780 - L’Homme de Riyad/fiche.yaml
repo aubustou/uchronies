@@ -45,10 +45,11 @@ notes_conception: |-
   La phrase de synthèse est : « Roosevelt était venu rencontrer Ibn Saoud. Ibn Saoud avait amené la France. »
 entites:
   personnages:
-    - Charles de Gaulle
+    - charles-de-gaulle
+    - franklin-d-roosevelt
+  personnages_libres:
     - Ibn Saoud
     - St John Philby
-    - Franklin D. Roosevelt
 publication:
   format: premisse
   statut: a_developper

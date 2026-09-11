@@ -41,13 +41,13 @@ classement:
     - ambigue
 entites:
   personnages:
-    - Napoléon Bonaparte
-    - Arthur Wellesley
-    - Louis XVIII
-    - Klemens von Metternich
-    - Emmanuel de Las Cases
-    - Hudson Lowe
-    - Louis-Napoléon Bonaparte
+    - napoleon-bonaparte
+    - arthur-wellesley
+    - louis-xviii
+    - klemens-von-metternich
+    - emmanuel-de-las-cases
+    - hudson-lowe
+    - napoleon-iii
 relations:
   variantes: []
   scenarios_apparentes: []

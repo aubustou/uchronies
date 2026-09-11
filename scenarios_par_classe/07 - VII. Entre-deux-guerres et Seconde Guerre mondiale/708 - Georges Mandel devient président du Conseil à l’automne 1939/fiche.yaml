@@ -15,14 +15,14 @@ premisse_complete: |-
   Mandel ne transforme pas miraculeusement l’armée française. Il lui impose une réserve, une chaîne de repli et une préparation administrative qui rendent la défaite de 1940 moins dissolvante, puis permettent au gouvernement de refuser l’armistice et de poursuivre légalement la guerre depuis Alger.
 entites:
   personnages:
-    - Georges Mandel
-    - Édouard Daladier
-    - Albert Lebrun
-    - Paul Reynaud
-    - Maurice Gamelin
-    - Maxime Weygand
-    - Charles de Gaulle
-    - Philippe Pétain
+    - georges-mandel
+    - edouard-daladier
+    - albert-lebrun
+    - paul-reynaud
+    - maurice-gamelin
+    - maxime-weygand
+    - charles-de-gaulle
+    - philippe-petain
 lieux_divergence:
   - nom: Paris, France
     latitude: 48.8566

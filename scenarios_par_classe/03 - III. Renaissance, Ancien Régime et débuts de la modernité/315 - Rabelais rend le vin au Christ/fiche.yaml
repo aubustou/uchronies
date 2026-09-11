@@ -6,8 +6,8 @@ resume: Rabelais accuse l’Église hydrique d’avoir falsifié Cana et la Cèn
 date_divergence: '1534'
 entites:
   personnages:
-  - François Rabelais
-  - Jésus
+  - francois-rabelais
+  - jesus
 precision_date: annee
 source_idee:
   type: originale

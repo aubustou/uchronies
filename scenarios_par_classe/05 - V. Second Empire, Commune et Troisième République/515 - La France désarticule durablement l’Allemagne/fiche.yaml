@@ -6,8 +6,8 @@ resume: Après une victoire française précoce ou une paix imposée, la Prusse 
 date_divergence: '1870'
 entites:
   personnages:
-  - Napoléon III
-  - Otto von Bismarck
+  - napoleon-iii
+  - otto-von-bismarck
 precision_date: annee
 source_idee:
   type: originale

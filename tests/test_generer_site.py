@@ -12,10 +12,18 @@ from pathlib import Path
 from subprocess import CompletedProcess
 from unittest.mock import patch
 
+import yaml
 from PIL import Image
 
 from uchronies.migrer import ecrit_fiche as ecrit_fiche_migree
 from uchronies.migrer import migre_fiche
+from uchronies.migrer_personnages import (
+    Candidat,
+    compose_fiche,
+    merite_une_fiche,
+    reecrit_entites,
+    slugifie_nom,
+)
 from uchronies.renumerer import renomme_classe
 from uchronies.site import (
     charge_personnages,
@@ -34,6 +42,7 @@ from uchronies.site import (
     trouve_dossiers_sans_fiche,
     url_site,
     verifie_fiche,
+    verifie_personnages,
 )
 from uchronies.verifier import verifie_classement_dossiers, verifie_numeros_uniques, verifie_relations
 
@@ -94,10 +103,34 @@ class TestFiltrageFrise(unittest.TestCase):
             ),
             encoding="utf-8",
         )
-        (self.racine / "personnages.yaml").write_text(
-            """- nom: Vercingétorix
+        personnages = self.racine / "personnages"
+        (personnages / "vercingetorix").mkdir(parents=True)
+        (personnages / "vercingetorix" / "fiche.yaml").write_text(
+            """schema_version: 1
+slug: vercingetorix
+nom: Vercingétorix
+alias:
+- Vercingétorix l’Arverne
+fictif: false
+qualite: Chef arverne
+naissance: "-0082"
+mort: "-0046"
+liens:
   wikipedia: https://fr.wikipedia.org/wiki/Vercingétorix
-- nom: Jules César
+  wikidata: Q133386
+""",
+            encoding="utf-8",
+        )
+        (personnages / "vercingetorix" / "notice.md").write_text(
+            "# Vercingétorix\n\nLe recours gaulois du corpus.\n", encoding="utf-8"
+        )
+        (personnages / "jules-cesar").mkdir(parents=True)
+        (personnages / "jules-cesar" / "fiche.yaml").write_text(
+            """schema_version: 1
+slug: jules-cesar
+nom: Jules César
+fictif: false
+liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jules_César
 """,
             encoding="utf-8",
@@ -124,7 +157,7 @@ class TestFiltrageFrise(unittest.TestCase):
                     'date_divergence: "-0052"',
                     'precision_date: "annee"',
                     'lieux_divergence: [{"nom": "Alésia", "latitude": 47.5373, "longitude": 4.4996}]',
-                    'entites: {"personnages": ["Vercingétorix", "Jules César"]}',
+                    'entites: {"personnages": ["vercingetorix", "jules-cesar"], "personnages_libres": ["Un légat anonyme"]}',
                     'source_idee: {"type": "originale", "auteur": "moi"}',
                     'publication: {"format": "premisse", "statut": "publie", "niveau_editorial": "atelier"}',
                     'classement: {"classe": "I"}',
@@ -829,11 +862,12 @@ class TestFiltrageFrise(unittest.TestCase):
         self.assertIn("openstreetmap.org/?mlat=47.537300", fiche)
 
     def test_les_personnages_sont_valides_et_affiches(self) -> None:
-        """Le référentiel lie les personnages connus, sans modifier leur libellé."""
+        """Les slugs d'une fiche sont résolus, et la ligne de faits mène aux pages locales."""
         uchronie = next(item for item in charge_uchronies(self.source) if item.identifiant == "100")
-        self.assertEqual(uchronie.personnages, ["Vercingétorix", "Jules César"])
+        self.assertEqual([personnage.nom for personnage in uchronie.personnages], ["Vercingétorix", "Jules César"])
+        self.assertEqual(uchronie.personnages_libres, ["Un légat anonyme"])
         self.assertEqual(
-            charge_personnages(self.source)["Vercingétorix"],
+            charge_personnages(self.source)["vercingetorix"].wikipedia,
             "https://fr.wikipedia.org/wiki/Vercingétorix",
         )
 
@@ -843,23 +877,215 @@ class TestFiltrageFrise(unittest.TestCase):
             fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
 
         self.assertIn(">Personnages</span>", fiche)
-        self.assertIn('class="personnage-wikipedia" href="https://fr.wikipedia.org/wiki/Vercingétorix"', fiche)
-        self.assertIn('class="personnage-wikipedia" href="https://fr.wikipedia.org/wiki/Jules_César"', fiche)
-        self.assertIn('target="_blank" rel="noopener noreferrer">Vercingétorix</a>', fiche)
+        self.assertIn('class="personnage-lien" href="../personnages/vercingetorix.html">Vercingétorix</a>', fiche)
+        self.assertIn('class="personnage-lien" href="../personnages/jules-cesar.html">Jules César</a>', fiche)
+        self.assertIn("Un légat anonyme", fiche)
+        self.assertNotIn("fr.wikipedia.org", fiche)
 
-    def test_le_referentiel_des_personnages_refuse_un_doublon(self) -> None:
-        """Un même libellé ne peut pas mener à deux articles concurrents."""
-        (self.racine / "personnages.yaml").write_text(
-            """- nom: Vercingétorix
-  wikipedia: https://fr.wikipedia.org/wiki/Vercingétorix
-- nom: Vercingétorix
-  wikipedia: https://fr.wikipedia.org/wiki/Gaule
+    def test_une_fiche_refuse_un_personnage_inconnu(self) -> None:
+        """Une faute de frappe dans un slug ne peut plus dégrader silencieusement le rendu."""
+        fiche = self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml"
+        fiche.write_text(
+            fiche.read_text(encoding="utf-8").replace('"vercingetorix"', '"vercingetorics"'),
+            encoding="utf-8",
+        )
+
+        with self.assertRaisesRegex(ValueError, "personnage inconnu : vercingetorics"):
+            charge_uchronies(self.source)
+
+    def test_le_referentiel_des_personnages_refuse_un_libelle_partage(self) -> None:
+        """Un même libellé ne peut pas désigner deux fiches de personnage concurrentes."""
+        double = self.racine / "personnages" / "vercingetorix-bis"
+        double.mkdir()
+        (double / "fiche.yaml").write_text(
+            """schema_version: 1
+slug: vercingetorix-bis
+nom: Vercingétorix
+fictif: false
 """,
             encoding="utf-8",
         )
 
-        with self.assertRaisesRegex(ValueError, "personnage dupliqué : Vercingétorix"):
+        with self.assertRaisesRegex(ValueError, "Vercingétorix.* désigne déjà"):
             charge_personnages(self.source)
+
+    def test_le_referentiel_des_personnages_refuse_un_slug_deplace(self) -> None:
+        """Le slug déclaré doit rester celui du dossier, sinon les liens du site cassent."""
+        fiche = self.racine / "personnages" / "jules-cesar" / "fiche.yaml"
+        fiche.write_text(fiche.read_text(encoding="utf-8").replace("slug: jules-cesar", "slug: cesar"), "utf-8")
+
+        with self.assertRaisesRegex(ValueError, "ne correspond pas au dossier"):
+            charge_personnages(self.source)
+
+    def test_un_personnage_recurrent_ne_peut_pas_rester_en_texte_libre(self) -> None:
+        """Un figurant cité par deux scénarios doit recevoir sa propre fiche."""
+        autre = self.source / "01 - Antiquité" / "101 - Second"
+        autre.mkdir(parents=True)
+        modele = (self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml").read_text(encoding="utf-8")
+        (autre / "fiche.yaml").write_text(
+            modele.replace('"100"', '"101"').replace("premisse-de-test", "second-test"),
+            encoding="utf-8",
+        )
+
+        with self.assertRaisesRegex(ValueError, "Un légat anonyme revient dans 2 scénarios"):
+            verifie_personnages(charge_uchronies(self.source), charge_personnages(self.source))
+
+    def test_un_personnage_documente_ne_peut_pas_etre_cite_en_texte_libre(self) -> None:
+        """Le texte libre ne doit pas doubler une fiche existante."""
+        fiche = self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml"
+        fiche.write_text(
+            fiche.read_text(encoding="utf-8").replace('"Un légat anonyme"', '"Vercingétorix l’Arverne"'),
+            encoding="utf-8",
+        )
+
+        with self.assertRaisesRegex(ValueError, "doit être cité par son slug vercingetorix"):
+            verifie_personnages(charge_uchronies(self.source), charge_personnages(self.source))
+
+    def test_chaque_personnage_recoit_sa_page_et_son_index(self) -> None:
+        """Une page par personnage liste ses apparitions ; l'index alphabétique y mène."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            page = (sortie / "personnages" / "vercingetorix.html").read_text(encoding="utf-8")
+            index = (sortie / "personnages.html").read_text(encoding="utf-8")
+
+        self.assertIn("<h1>Vercingétorix</h1>", page)
+        self.assertIn("Chef arverne", page)
+        self.assertIn(">Naissance</span> 82 av. J.-C.", page)
+        self.assertIn(">Mort</span> 46 av. J.-C.", page)
+        self.assertIn(">Aussi appelé</span> Vercingétorix l’Arverne", page)
+        self.assertIn('href="https://fr.wikipedia.org/wiki/Vercingétorix"', page)
+        self.assertIn('href="https://www.wikidata.org/wiki/Q133386"', page)
+        self.assertIn('rel="noopener noreferrer"', page)
+        self.assertIn('href="../scenarios/01-100.html"', page)
+        self.assertIn("<h2>Le recours gaulois du corpus.</h2>", page.replace("<p>", "<h2>").replace("</p>", "</h2>"))
+        self.assertIn('href="personnages/vercingetorix.html"', index)
+        self.assertIn('data-libelle="personnage(s)"', index)
+        self.assertIn("<h3>V</h3>", index)
+
+    def test_la_notice_d_un_personnage_ne_produit_pas_un_second_titre(self) -> None:
+        """Le titre de `notice.md` est rendu sous le nom du personnage, pas à sa place."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            page = (sortie / "personnages" / "vercingetorix.html").read_text(encoding="utf-8")
+
+        self.assertEqual(page.count("<h1>"), 1)
+        self.assertIn(">Vercingétorix</h2>", page)
+
+    def _depose_portrait(self, slug: str = "vercingetorix", nom: str = "portrait.jpg") -> None:
+        """Dépose un portrait source dans le dossier d'un personnage."""
+        Image.new("RGB", (900, 1200), "#3a3a3a").save(self.racine / "personnages" / slug / nom)
+
+    def test_un_portrait_depose_est_publie_en_webp_et_affiche(self) -> None:
+        """Une image déposée dans le dossier suffit : rien à déclarer dans la fiche."""
+        self._depose_portrait()
+        fiche_personnage = self.racine / "personnages" / "vercingetorix" / "fiche.yaml"
+        fiche_personnage.write_text(
+            fiche_personnage.read_text(encoding="utf-8") + 'credit_portrait: "Domaine public"\n',
+            encoding="utf-8",
+        )
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            publie = sortie / "assets" / "portraits" / "vercingetorix.webp"
+            page = (sortie / "personnages" / "vercingetorix.html").read_text(encoding="utf-8")
+            index = (sortie / "personnages.html").read_text(encoding="utf-8")
+
+            self.assertTrue(publie.is_file())
+            with Image.open(publie) as image:
+                self.assertEqual(image.format, "WEBP")
+                self.assertEqual(image.width, 480)
+
+        self.assertIn('class="portrait-image" src="../assets/portraits/vercingetorix.webp?v=', page)
+        self.assertIn('alt="Portrait de Vercingétorix"', page)
+        self.assertIn("Domaine public", page)
+        self.assertIn("carte-personnage carte-illustree", index)
+        self.assertIn('src="assets/portraits/vercingetorix.webp?v=', index)
+
+    def test_un_personnage_sans_portrait_garde_une_carte_sans_visuel(self) -> None:
+        """L'index reste homogène quand un personnage n'a pas encore d'image."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            index = (sortie / "personnages.html").read_text(encoding="utf-8")
+            page = (sortie / "personnages" / "jules-cesar.html").read_text(encoding="utf-8")
+
+        self.assertNotIn("carte-illustree", index)
+        self.assertNotIn("portrait-image", page)
+        self.assertFalse((sortie / "assets" / "portraits" / "jules-cesar.webp").is_file())
+
+    def test_un_portrait_retire_est_nettoye(self) -> None:
+        """La source supprimée, l'image publiée disparaît à la génération suivante."""
+        self._depose_portrait()
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            self.assertTrue((sortie / "assets" / "portraits" / "vercingetorix.webp").is_file())
+
+            (self.racine / "personnages" / "vercingetorix" / "portrait.jpg").unlink()
+            self.genere(sortie)
+
+            self.assertFalse((sortie / "assets" / "portraits" / "vercingetorix.webp").is_file())
+
+    def test_un_credit_de_portrait_sans_image_est_refuse(self) -> None:
+        """Un crédit orphelin signale une image oubliée, pas une fiche valide."""
+        fiche_personnage = self.racine / "personnages" / "jules-cesar" / "fiche.yaml"
+        fiche_personnage.write_text(
+            fiche_personnage.read_text(encoding="utf-8") + 'credit_portrait: "Domaine public"\n',
+            encoding="utf-8",
+        )
+
+        with self.assertRaisesRegex(ValueError, "credit_portrait est renseigné"):
+            charge_personnages(self.source)
+
+    def test_le_referentiel_refuse_deux_fiches_sur_le_meme_article(self) -> None:
+        """Un même article Wikipédia ne peut pas adosser deux personnages distincts."""
+        double = self.racine / "personnages" / "vercingetorix-le-jeune"
+        double.mkdir()
+        (double / "fiche.yaml").write_text(
+            """schema_version: 1
+slug: vercingetorix-le-jeune
+nom: Vercingétorix le Jeune
+fictif: false
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Vercingétorix
+""",
+            encoding="utf-8",
+        )
+
+        with self.assertRaisesRegex(ValueError, "renvoie déjà à"):
+            charge_personnages(self.source)
+
+    def test_la_navigation_expose_l_index_des_personnages(self) -> None:
+        """L'index est joignable depuis la racine comme depuis une page de scénario."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+
+        self.assertIn('<a href="personnages.html">Personnages</a>', accueil)
+        self.assertIn('<a href="../personnages.html">Personnages</a>', fiche)
+
+    def test_les_pages_de_personnages_retirees_sont_nettoyees(self) -> None:
+        """Une fiche de personnage supprimée ne laisse pas sa page derrière elle."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            self.assertTrue((sortie / "personnages" / "jules-cesar.html").is_file())
+
+            fiche = self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml"
+            fiche.write_text(
+                fiche.read_text(encoding="utf-8").replace(', "jules-cesar"', ""),
+                encoding="utf-8",
+            )
+            shutil.rmtree(self.racine / "personnages" / "jules-cesar")
+            self.genere(sortie)
+
+            self.assertFalse((sortie / "personnages" / "jules-cesar.html").is_file())
 
     def test_le_catalogue_peut_etre_filtre_par_personnage(self) -> None:
         """Les personnages de fiche alimentent une saisie avec suggestions et le filtre client."""
@@ -872,7 +1098,11 @@ class TestFiltrageFrise(unittest.TestCase):
         self.assertIn('for="personnage"', accueil)
         self.assertIn('id="personnage" type="search" list="personnages"', accueil)
         self.assertIn('<option value="Vercingétorix"></option>', accueil)
-        self.assertIn('data-personnages="Vercingétorix | Jules César"', accueil)
+        self.assertIn('<option value="Un légat anonyme"></option>', accueil)
+        self.assertIn(
+            'data-personnages="Vercingétorix | Jules César | Un légat anonyme | Vercingétorix l’Arverne"',
+            accueil,
+        )
         self.assertIn("const personnage=document.querySelector('#personnage');", script)
         self.assertIn("const comprendPersonnage=", script)
 
@@ -1048,7 +1278,7 @@ class TestFiltrageFrise(unittest.TestCase):
 
     def test_les_schemas_embarques_restent_identiques_aux_contrats_du_corpus(self) -> None:
         """Une roue installée embarque les mêmes contrats que le dépôt."""
-        for nom in ("fiche.schema.json", "motifs.schema.json", "personnages.schema.json"):
+        for nom in ("fiche.schema.json", "motifs.schema.json", "personnage.schema.json"):
             contrat = (RACINE_DEPOT / "schemas" / nom).read_text(encoding="utf-8")
             embarque = resources.files("uchronies").joinpath("schemas", nom).read_text(encoding="utf-8")
             self.assertEqual(embarque, contrat)
@@ -1072,6 +1302,74 @@ classement: {periode: I. Test}
         self.assertEqual(migree["publication"]["statut"], "a_revoir")
         self.assertEqual(migree["classement"]["periode"], "Test")
         self.assertNotIn(b"\r\n", contenu)
+
+
+class TestMigrationDesPersonnages(unittest.TestCase):
+    """L'éclatement de `personnages.yaml` ne doit rien réécrire d'autre."""
+
+    FICHE = """schema_version: 2
+numero: '100'
+slug: premisse-de-test
+resume: >-
+  Un résumé en scalaire replié, que PyYAML aplatirait s'il réécrivait la fiche.
+entites:
+  personnages:
+  - Vercingétorix
+  - Un légat anonyme
+  organisations:
+  - Sénat romain
+relations:
+  variantes: []
+  scenarios_apparentes: []
+"""
+
+    def test_la_migration_ne_touche_que_le_bloc_des_personnages(self) -> None:
+        """Le reste de la fiche reste identique octet pour octet."""
+        migree = reecrit_entites(self.FICHE, ["vercingetorix"], ["Un légat anonyme"])
+
+        self.assertIn("  personnages:\n  - vercingetorix\n", migree)
+        self.assertIn("  personnages_libres:\n  - Un légat anonyme\n", migree)
+        self.assertEqual(
+            migree.replace("  personnages:\n  - vercingetorix\n  personnages_libres:\n  - Un légat anonyme\n", ""),
+            self.FICHE.replace("  personnages:\n  - Vercingétorix\n  - Un légat anonyme\n", ""),
+        )
+        self.assertEqual(yaml.safe_load(migree)["resume"], yaml.safe_load(self.FICHE)["resume"])
+        self.assertEqual(yaml.safe_load(migree)["entites"]["organisations"], ["Sénat romain"])
+
+    def test_la_migration_conserve_l_indentation_des_items(self) -> None:
+        """Une fiche dont la séquence est indentée garde sa mise en forme."""
+        fiche = self.FICHE.replace("  - Vercingétorix\n  - Un légat anonyme\n", "    - Vercingétorix\n")
+
+        self.assertIn("  personnages:\n    - vercingetorix\n", reecrit_entites(fiche, ["vercingetorix"], []))
+
+    def test_la_migration_refuse_un_bloc_entites_duplique(self) -> None:
+        """Deux blocs `entites` : PyYAML garde le dernier, migrer le premier serait faux."""
+        with self.assertRaisesRegex(ValueError, "dupliqué"):
+            reecrit_entites(self.FICHE + self.FICHE, ["vercingetorix"], [])
+
+    def test_un_personnage_recurrent_merite_une_fiche(self) -> None:
+        """Un nom sans lien Wikipédia n'en reçoit une que s'il traverse deux scénarios."""
+        unique = Candidat("figurant", libelles={"Un figurant": 1})
+        recurrent = Candidat("recurrent", libelles={"Un récurrent": 2})
+        documente = Candidat("connu", libelles={"Un connu": 1}, wikipedia={"Un connu": "https://example.invalid"})
+
+        self.assertFalse(merite_une_fiche(unique))
+        self.assertTrue(merite_une_fiche(recurrent))
+        self.assertTrue(merite_une_fiche(documente))
+        self.assertTrue(compose_fiche(recurrent)["fictif"])
+        self.assertFalse(compose_fiche(documente)["fictif"])
+
+    def test_les_variantes_typographiques_d_un_nom_fusionnent(self) -> None:
+        """Un même personnage écrit de deux façons ne donne qu'une fiche, avec ses alias."""
+        candidat = Candidat(
+            "elisabeth-borne",
+            libelles={"Élisabeth Borne": 1, "Elisabeth Borne": 1},
+            wikipedia={"Élisabeth Borne": "https://fr.wikipedia.org/wiki/Élisabeth_Borne"},
+        )
+
+        self.assertEqual(slugifie_nom("Jeanne d’Arc"), slugifie_nom("Jeanne d'Arc"))
+        self.assertEqual(compose_fiche(candidat)["nom"], "Élisabeth Borne")
+        self.assertEqual(compose_fiche(candidat)["alias"], ["Elisabeth Borne"])
 
 
 if __name__ == "__main__":

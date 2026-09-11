@@ -6,9 +6,9 @@ resume: En octobre 1942, Vichy obtient de Berlin le maintien de la zone libre en
 date_divergence: 1942-10
 entites:
   personnages:
-  - Adolf Hitler
-  - Philippe Pétain
-  - Pierre Laval
+  - adolf-hitler
+  - philippe-petain
+  - pierre-laval
 precision_date: mois
 source_idee:
   type: originale

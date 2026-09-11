@@ -11,6 +11,8 @@ lieux_divergence:
     longitude: 51.4900
 entites:
   personnages:
+    - zinedine-zidane
+  personnages_libres:
     - Kylian Mbappé
     - Didier Deschamps
     - Kingsley Coman
@@ -18,7 +20,6 @@ entites:
     - Hugo Lloris
     - Emiliano Martínez
     - Lionel Messi
-    - Zinédine Zidane
 source_idee:
   type: originale
   auteur: moi

@@ -6,8 +6,8 @@ resume: Au lieu de perdre plusieurs jours après le 18 mars 1871, les fédérés
 date_divergence: '1871'
 entites:
   personnages:
-  - Adolphe Thiers
-  - Auguste Blanqui
+  - adolphe-thiers
+  - auguste-blanqui
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France

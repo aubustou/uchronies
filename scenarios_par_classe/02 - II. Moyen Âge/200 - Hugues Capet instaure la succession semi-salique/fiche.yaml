@@ -8,8 +8,9 @@ resume: >-
 date_divergence: '987'
 entites:
   personnages:
-  - Hugues Capet
-  - Robert II
+  - hugues-capet
+  - robert-ii
+  personnages_libres:
   - Jeanne II de Navarre
   - Blanche Ire de Navarre
   - Jeanne III de Navarre

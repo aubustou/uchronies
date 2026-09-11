@@ -6,7 +6,7 @@ resume: Jaurès échappe à l’assassinat et devient le chef de l’opposition 
 date_divergence: '1914-07-31'
 entites:
   personnages:
-  - Jean Jaurès
+  - jean-jaures
 precision_date: jour
 lieux_divergence:
 - nom: Café du Croissant, Paris, France

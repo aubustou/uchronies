@@ -1,0 +1,6 @@
+schema_version: 1
+slug: napoleon-bonaparte
+nom: Napoléon Bonaparte
+fictif: false
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Napoléon_Ier

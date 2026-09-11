@@ -61,7 +61,7 @@ editorial:
     - etat-et-impossible
     - gardien-de-continuite
 entites:
-  personnages:
+  personnages_libres:
     - Étienne Vautrin
     - Nadir Cheriet
     - Lucie Rigal

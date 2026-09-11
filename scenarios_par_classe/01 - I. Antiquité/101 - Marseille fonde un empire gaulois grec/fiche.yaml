@@ -45,14 +45,15 @@ editorial:
   - victoire-empoisonnee
 entites:
   personnages:
+  - hellanicos
+  - jules-cesar
+  personnages_libres:
   - Protis
   - Gyptis
   - Nann
   - Euthyménès de Phocée
   - Atepomaros
-  - Hellanicos
   - Aesia la Jeune
-  - Jules César
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -6,7 +6,7 @@ resume: Après la faillite de Lehman Brothers, le gouvernement laisse tomber une
 date_divergence: '2008-09-15'
 entites:
   personnages:
-  - Nicolas Sarkozy
+  - nicolas-sarkozy
 precision_date: jour
 source_idee:
   type: originale

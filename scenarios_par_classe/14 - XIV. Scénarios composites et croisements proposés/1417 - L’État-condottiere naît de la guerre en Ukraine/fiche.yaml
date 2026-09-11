@@ -6,9 +6,9 @@ resume: La mobilisation industrielle, l’expansion des arsenaux et l’engageme
 date_divergence: '2022'
 entites:
   personnages:
-  - Emmanuel Macron
-  - Volodymyr Zelensky
-  - Vladimir Poutine
+  - emmanuel-macron
+  - volodymyr-zelensky
+  - vladimir-poutine
 precision_date: annee
 source_idee:
   type: originale

@@ -6,8 +6,8 @@ resume: Un godi marchand fait des anciens dieux une religion des Neuf Mers fond√
 date_divergence: 0830
 entites:
   personnages:
-  - Ansgar
-  - Ragnar Lodbrok
+  - ansgar
+  - ragnar-lodbrok
 precision_date: annee
 source_idee:
   type: originale

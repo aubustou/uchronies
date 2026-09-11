@@ -11,12 +11,12 @@ lieux_divergence:
   longitude: 4.8357
 entites:
   personnages:
-  - Jean Moulin
-  - Henri Frenay
-  - Daniel Cordier
-  - Claude Bouchinet-Serreulles
-  - Charles de Gaulle
-  - Pierre Brossolette
+  - jean-moulin
+  - henri-frenay
+  - daniel-cordier
+  - claude-bouchinet-serreulles
+  - charles-de-gaulle
+  - pierre-brossolette
 source_idee:
   type: inspiration
   oeuvre: Andor

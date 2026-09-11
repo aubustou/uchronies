@@ -6,8 +6,8 @@ resume: Nostradamus aperçoit la fission mais rédige ses calculs sous forme de 
 date_divergence: '1540'
 entites:
   personnages:
-  - Nostradamus
-  - Frédéric Joliot-Curie
+  - nostradamus
+  - frederic-joliot-curie
 precision_date: annee
 source_idee:
   type: originale

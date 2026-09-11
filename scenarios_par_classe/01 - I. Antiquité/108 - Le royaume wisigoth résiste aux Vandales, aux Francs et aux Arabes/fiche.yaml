@@ -6,11 +6,11 @@ resume: Héritier de l’implantation de 418 et de la victoire de Vouillé, le r
 date_divergence: '418'
 entites:
   personnages:
-  - Alaric Ier
-  - Alaric II
-  - Honorius
-  - Clovis Ier
-  - Tariq ibn Ziyad
+  - alaric-ier
+  - alaric-ii
+  - honorius
+  - clovis-ier
+  - tariq-ibn-ziyad
 precision_date: annee
 source_idee:
   type: originale

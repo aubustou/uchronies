@@ -24,9 +24,9 @@ lieux_divergence:
     longitude: 2.3186
 entites:
   personnages:
-    - Élisabeth Borne
-    - Emmanuel Macron
-    - Paul Bocuse
+    - elisabeth-borne
+    - emmanuel-macron
+    - paul-bocuse
 publication:
   format: scenario
   statut: publie

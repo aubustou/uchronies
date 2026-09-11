@@ -670,12 +670,13 @@ notes_conception: |-
   **Le premier Londres lui avait appris à résister. L’autre lui apprit à produire.**
 entites:
   personnages:
-    - Charles de Gaulle
+    - charles-de-gaulle
+    - jean-monnet
+    - winston-churchill
+    - william-lyon-mackenzie-king
+    - franklin-d-roosevelt
+  personnages_libres:
     - Pierre Cot
-    - Jean Monnet
-    - Winston Churchill
-    - William Lyon Mackenzie King
-    - Franklin D. Roosevelt
 publication:
   format: premisse
   statut: a_developper

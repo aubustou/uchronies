@@ -6,9 +6,9 @@ resume: Après le rattrapage de 2001, la France modernise son économie sans aba
 date_divergence: '1993'
 entites:
   personnages:
-  - Charles de Gaulle
-  - Georges Pompidou
-  - Philippe Séguin
+  - charles-de-gaulle
+  - georges-pompidou
+  - philippe-seguin
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France

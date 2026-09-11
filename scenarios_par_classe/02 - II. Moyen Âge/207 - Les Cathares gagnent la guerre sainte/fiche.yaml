@@ -6,9 +6,9 @@ resume: Pierre II d’Aragon survit à Muret et protège une confédération occ
 date_divergence: '1213-09-12'
 entites:
   personnages:
-  - Simon de Montfort
-  - Raymond VI de Toulouse
-  - Pierre II d’Aragon
+  - simon-de-montfort
+  - raymond-vi-de-toulouse
+  - pierre-ii-d-aragon
 precision_date: jour
 source_idee:
   type: originale

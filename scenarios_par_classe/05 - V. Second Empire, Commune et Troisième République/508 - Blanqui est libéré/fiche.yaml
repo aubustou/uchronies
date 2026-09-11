@@ -6,7 +6,7 @@ resume: L’échange entre Auguste Blanqui et les otages détenus par la Commune
 date_divergence: '1871'
 entites:
   personnages:
-  - Auguste Blanqui
+  - auguste-blanqui
 precision_date: annee
 source_idee:
   type: originale

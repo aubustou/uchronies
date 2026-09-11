@@ -16,9 +16,10 @@ lieux_divergence:
     longitude: 2.3522
 entites:
   personnages:
-    - François de La Rocque
-    - Édouard Daladier
-    - Albert Lebrun
+    - francois-de-la-rocque
+    - edouard-daladier
+    - albert-lebrun
+  personnages_libres:
     - Gaston Doumergue
 source_idee:
   type: originale

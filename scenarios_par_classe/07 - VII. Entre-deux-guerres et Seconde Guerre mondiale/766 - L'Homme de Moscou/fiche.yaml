@@ -356,9 +356,10 @@ notes_conception: |-
   Il a seulement été l’un des rares dirigeants occidentaux à accepter l’aide de Staline sans croire qu’elle lui imposait de devenir son débiteur politique.
 entites:
   personnages:
-    - Charles de Gaulle
-    - Joseph Staline
-    - Franklin D. Roosevelt
+    - charles-de-gaulle
+    - joseph-staline
+    - franklin-d-roosevelt
+  personnages_libres:
     - Geoffroy Chodron de Courcel
 publication:
   format: premisse

@@ -11,7 +11,7 @@ lieux_divergence:
   longitude: 2.3169
 entites:
   personnages:
-  - Emmanuel Macron
+  - emmanuel-macron
 source_idee:
   type: originale
   auteur: moi

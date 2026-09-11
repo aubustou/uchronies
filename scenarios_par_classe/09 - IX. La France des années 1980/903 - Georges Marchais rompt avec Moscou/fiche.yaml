@@ -6,8 +6,8 @@ resume: Le PCF condamne clairement l’invasion soviétique de l’Afghanistan e
 date_divergence: '1981'
 entites:
   personnages:
-  - Georges Marchais
-  - Leonid Brejnev
+  - georges-marchais
+  - leonid-brejnev
 precision_date: annee
 source_idee:
   type: originale

@@ -6,8 +6,8 @@ resume: « Je cherche un homme. » Jésus fait de la pauvreté volontaire, de la
 date_divergence: '0030'
 entites:
   personnages:
-  - Jésus
-  - Diogène
+  - jesus
+  - diogene
 precision_date: annee
 lieux_divergence:
 - nom: Capharnaüm, Palestine

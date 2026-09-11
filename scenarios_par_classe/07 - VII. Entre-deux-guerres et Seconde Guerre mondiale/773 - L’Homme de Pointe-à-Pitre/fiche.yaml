@@ -33,7 +33,8 @@ notes_conception: |-
   La départementalisation de 1946 devient moins un octroi parisien qu’une dette de la métropole envers les territoires qui ont porté sa souveraineté.
 entites:
   personnages:
-    - Charles de Gaulle
+    - charles-de-gaulle
+  personnages_libres:
     - Georges Robert
 publication:
   format: premisse

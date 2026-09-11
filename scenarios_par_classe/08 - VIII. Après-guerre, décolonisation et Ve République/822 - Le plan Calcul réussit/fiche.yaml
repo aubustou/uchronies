@@ -35,4 +35,6 @@ lieux_divergence:
     latitude: 48.8560
     longitude: 2.3203
 entites:
-  personnages: [Charles de Gaulle, Michel Debré]
+  personnages:
+  - charles-de-gaulle
+  - michel-debre

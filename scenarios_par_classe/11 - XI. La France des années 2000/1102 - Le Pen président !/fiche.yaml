@@ -8,18 +8,19 @@ resume: Le 29 avril 2002, des pièces judiciaires fictives compromettent Chirac 
 date_divergence: '2002-04-29'
 entites:
   personnages:
-  - Jean-Marie Le Pen
-  - Jacques Chirac
-  - Bruno Gollnisch
-  - Jean-Marc Ayrault
-  - Yves Guéna
-  - François Bayrou
-  - Dominique Strauss-Kahn
-  - Nicolas Sarkozy
-  - Marine Le Pen
-  - François Hollande
-  - Bernard Thibault
-  - Marc Blondel
+  - jean-marie-le-pen
+  - jacques-chirac
+  - bruno-gollnisch
+  - jean-marc-ayrault
+  - yves-guena
+  - francois-bayrou
+  - dominique-strauss-kahn
+  - nicolas-sarkozy
+  - marine-le-pen
+  - francois-hollande
+  - bernard-thibault
+  - marc-blondel
+  personnages_libres:
   - Gérard Vautrin
   - Monique Rousselot
   - Mourad Aït-Ouali

@@ -6,7 +6,7 @@ resume: La Sainte-Alliance organise une diffusion contrôlée des libertés pour
 date_divergence: '1815'
 entites:
   personnages:
-  - Klemens von Metternich
+  - klemens-von-metternich
 precision_date: annee
 source_idee:
   type: originale

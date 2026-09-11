@@ -8,12 +8,13 @@ resume: Le 9 mars 2020, les remontées hospitalières de Mulhouse révèlent une
 date_divergence: '2020-03-09'
 entites:
   personnages:
-  - Emmanuel Macron
-  - Édouard Philippe
-  - Olivier Véran
-  - Franck Riester
-  - Elisabeth Borne
-  - Marine Le Pen
+  - emmanuel-macron
+  - edouard-philippe
+  - olivier-veran
+  - franck-riester
+  - elisabeth-borne
+  - marine-le-pen
+  personnages_libres:
   - Élise Keller
   - Mourad Aït-Messaoud
   - Marianne Vidal

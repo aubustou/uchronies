@@ -169,14 +169,14 @@ code { background:var(--code); padding:2px 6px; border-radius:4px; font-size:0.9
 .etat { display:block; margin-top:14px; color:var(--sourdine); font:700 0.68rem system-ui,sans-serif; letter-spacing:0.1em; text-transform:uppercase; }
 
 /* Fiche */
-.fiche, .parcours-page { max-width:100%; }
+.fiche, .parcours-page, .personnage-page { max-width:100%; }
 .fiche-tete { display:grid; grid-template-columns:1fr 300px; gap:48px; align-items:start; }
 .fiche-tete h1 { margin:14px 0 0; font-size:clamp(2.2rem,4vw,3.4rem); line-height:1.12; letter-spacing:-0.01em; }
 .fiche-tete .meta { display:flex; gap:10px; align-items:center; flex-wrap:wrap; letter-spacing:0.18em; }
 .resume { margin:24px 0 0; border-left:3px solid var(--accent); padding:8px 20px; color:var(--doux); font-size:1.08rem; }
 .faits { display:flex; gap:28px; flex-wrap:wrap; margin-top:26px; color:var(--doux); font:0.88rem system-ui,sans-serif; }
 .fait-cle { color:var(--accent); font-weight:700; }
-.personnage-wikipedia { text-decoration-thickness:1px; text-underline-offset:3px; }
+.personnage-lien { text-decoration-thickness:1px; text-underline-offset:3px; }
 .editorial { margin-top:34px; display:grid; gap:16px; background:var(--panneau); border:1px solid var(--bordure); border-radius:12px; padding:24px 26px; }
 .editorial .question { font-size:1.05rem; color:var(--texte); }
 .editorial-colonnes { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
@@ -238,6 +238,18 @@ code { background:var(--code); padding:2px 6px; border-radius:4px; font-size:0.9
 .prompt-outil > .note { margin:10px 0 0; }
 .prompt-texte { display:block; width:100%; min-height:260px; margin:12px 0; resize:vertical; border:1px solid var(--bordure-forte); border-radius:6px; background:var(--code); color:var(--texte); padding:12px; font:13px/1.5 ui-monospace,monospace; }
 
+/* Personnages */
+.personnage-page h1 { margin:14px 0 0; font-size:clamp(2rem,3.4vw,3rem); line-height:1.14; letter-spacing:-0.01em; }
+.personnage-page .puces { margin-top:22px; }
+.personnage-page .notice { margin-top:34px; }
+.carte-personnage { grid-template-columns:minmax(0,1fr); }
+.carte-personnage.carte-illustree { grid-template-columns:76px minmax(0,1fr); }
+.carte-personnage .carte-image { aspect-ratio:3/4; object-fit:cover; }
+.personnage-tete { display:grid; grid-template-columns:1fr 220px; gap:48px; align-items:start; }
+.portrait { margin:8px 0 0; }
+.portrait-image { display:block; width:100%; border-radius:9px; box-shadow:0 8px 28px var(--ombre); }
+.portrait-credit { margin:10px 0 0; color:var(--sourdine); font:0.76rem system-ui,sans-serif; }
+
 /* Atelier */
 .grille-diagnostics { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:26px; }
 .diagnostics { margin:16px 0 0; padding:0; list-style:none; display:grid; gap:14px; }
@@ -255,7 +267,7 @@ code { background:var(--code); padding:2px 6px; border-radius:4px; font-size:0.9
   .canon-diapositive { grid-template-columns:minmax(220px, 1fr) 1fr; }
   .bandeaux, .grille-affiches { grid-template-columns:repeat(2,1fr); }
   .grille-parcours, .grille-voisins { grid-template-columns:1fr 1fr; }
-  .fiche-tete, .fiche-corps { grid-template-columns:1fr; gap:32px; }
+  .fiche-tete, .fiche-corps, .personnage-tete { grid-template-columns:1fr; gap:32px; }
   .sommaire { position:static; }
   .grille-outils, .grille-diagnostics { grid-template-columns:1fr; }
 }
@@ -274,4 +286,5 @@ code { background:var(--code); padding:2px 6px; border-radius:4px; font-size:0.9
   .editorial-colonnes { grid-template-columns:1fr; }
   .chiffres { gap:20px; flex-wrap:wrap; }
   .filtre { white-space:normal; }
+  .portrait { max-width:260px; }
 }

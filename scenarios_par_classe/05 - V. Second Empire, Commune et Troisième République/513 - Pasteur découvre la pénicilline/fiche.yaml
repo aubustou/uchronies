@@ -6,10 +6,11 @@ resume: Une enquête commencée par Pasteur sur les germes de l’air fait de l�
 date_divergence: '1861'
 entites:
   personnages:
-  - Louis Pasteur
-  - Émile Duclaux
+  - louis-pasteur
+  - emile-duclaux
+  - ernest-duchesne
+  personnages_libres:
   - Jules Joubert
-  - Ernest Duchesne
 precision_date: annee
 lieux_divergence:
 - nom: Rue d’Ulm, Paris, France

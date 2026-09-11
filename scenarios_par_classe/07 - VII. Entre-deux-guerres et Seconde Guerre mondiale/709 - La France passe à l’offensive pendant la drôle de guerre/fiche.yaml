@@ -6,9 +6,9 @@ resume: En septembre 1939, la France lance une offensive générale en Sarre. El
 date_divergence: 1939-09
 entites:
   personnages:
-  - Adolf Hitler
-  - Édouard Daladier
-  - Maurice Gamelin
+  - adolf-hitler
+  - edouard-daladier
+  - maurice-gamelin
 precision_date: mois
 source_idee:
   type: originale

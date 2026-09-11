@@ -6,7 +6,7 @@ resume: Élu en 2007 sans majorité, François Bayrou convoque une Constituante 
 date_divergence: '2007-05-06'
 entites:
   personnages:
-  - François Bayrou
+  - francois-bayrou
 precision_date: jour
 source_idee:
   type: originale

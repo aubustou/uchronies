@@ -6,7 +6,7 @@ resume: Le 15 avril 2019, les tours s’effondrent et l’incendie ravage toute 
 date_divergence: '2019-04-15'
 entites:
   personnages:
-  - Emmanuel Macron
+  - emmanuel-macron
 precision_date: jour
 lieux_divergence:
 - nom: Cathédrale Notre-Dame de Paris, France

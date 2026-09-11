@@ -6,8 +6,8 @@ resume: Les Normands unissent leurs forces et prennent Constantinople, encerclan
 date_divergence: '1081'
 entites:
   personnages:
-  - Robert Guiscard
-  - Alexis Ier Comnène
+  - robert-guiscard
+  - alexis-ier-comnene
 precision_date: annee
 source_idee:
   type: originale

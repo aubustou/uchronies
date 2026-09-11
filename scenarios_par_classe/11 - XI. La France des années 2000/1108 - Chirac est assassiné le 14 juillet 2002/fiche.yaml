@@ -6,7 +6,7 @@ resume: L’assassinat de Jacques Chirac plonge une République paranoïaque dan
 date_divergence: '2002-07-14'
 entites:
   personnages:
-  - Jacques Chirac
+  - jacques-chirac
 precision_date: jour
 source_idee:
   type: originale

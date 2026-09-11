@@ -19,16 +19,17 @@ lieux_divergence:
   longitude: 2.4392
 entites:
   personnages:
-  - Philippe Pétain
+  - philippe-petain
+  - maxime-weygand
+  - pierre-laval
+  - jean-moulin
+  - henri-zeller
+  - charles-de-gaulle
+  - jean-de-lattre-de-tassigny
+  personnages_libres:
   - Étienne Brunet
   - Joseph Colson
-  - Maxime Weygand
   - Aubert Frère
-  - Pierre Laval
-  - Jean Moulin
-  - Henri Zeller
-  - Charles de Gaulle
-  - Jean de Lattre de Tassigny
 publication:
   format: scenario
   statut: publie

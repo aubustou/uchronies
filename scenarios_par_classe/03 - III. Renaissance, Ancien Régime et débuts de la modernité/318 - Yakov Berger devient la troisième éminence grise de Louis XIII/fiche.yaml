@@ -22,10 +22,13 @@ classement:
   periode: Renaissance, Ancien Régime et débuts de la modernité
 entites:
   personnages:
+  - louis-xiii
+  - richelieu
+  - pere-joseph
+  personnages_libres:
   - Yakov Berger
-  - Louis XIII
-  - Richelieu
-  - Le père Joseph
+  personnages_libres:
+  - Yakov Berger
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -6,8 +6,8 @@ resume: La foule choisit Barabbas pour être crucifié ; Jésus est libéré et 
 date_divergence: '0030'
 entites:
   personnages:
-  - Jésus
-  - Barabbas
+  - jesus
+  - barabbas
 precision_date: annee
 lieux_divergence:
 - nom: Jérusalem, Judée

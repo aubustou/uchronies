@@ -6,8 +6,8 @@ resume: Le mouvement s’étend aux salariés du privé, aux étudiants et aux s
 date_divergence: '1995'
 entites:
   personnages:
-  - Alain Juppé
-  - Jacques Chirac
+  - alain-juppe
+  - jacques-chirac
 precision_date: annee
 source_idee:
   type: originale

@@ -6,8 +6,8 @@ resume: 'En 1995, Balladur assume une ligne radicale : privatisations massives, 
 date_divergence: '1995'
 entites:
   personnages:
-  - Édouard Balladur
-  - Jacques Chirac
+  - edouard-balladur
+  - jacques-chirac
 precision_date: annee
 source_idee:
   type: originale

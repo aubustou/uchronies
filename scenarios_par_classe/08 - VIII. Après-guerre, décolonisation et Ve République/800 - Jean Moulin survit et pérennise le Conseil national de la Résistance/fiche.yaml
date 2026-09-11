@@ -6,8 +6,8 @@ resume: Après 1945, Moulin refuse une carrière partisane et transforme le CNR 
 date_divergence: '1943'
 entites:
   personnages:
-  - Jean Moulin
-  - Charles de Gaulle
+  - jean-moulin
+  - charles-de-gaulle
 precision_date: annee
 source_idee:
   type: originale

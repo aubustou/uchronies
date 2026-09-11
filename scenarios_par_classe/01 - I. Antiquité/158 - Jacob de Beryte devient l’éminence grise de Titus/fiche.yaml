@@ -22,10 +22,11 @@ classement:
   periode: Antiquité
 entites:
   personnages:
+  - titus
+  - flavius-josephe
+  - berenice
+  personnages_libres:
   - Jacob de Beryte
-  - Titus
-  - Flavius Josèphe
-  - Bérénice
 relations:
   variantes: []
   scenarios_apparentes: []

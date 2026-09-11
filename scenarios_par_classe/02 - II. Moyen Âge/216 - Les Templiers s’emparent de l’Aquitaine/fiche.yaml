@@ -6,8 +6,8 @@ resume: Prévenus en 1307, les Templiers fondent en Aquitaine un royaume militai
 date_divergence: '1307'
 entites:
   personnages:
-  - Jacques de Molay
-  - Philippe IV le Bel
+  - jacques-de-molay
+  - philippe-iv-le-bel
 precision_date: annee
 source_idee:
   type: originale

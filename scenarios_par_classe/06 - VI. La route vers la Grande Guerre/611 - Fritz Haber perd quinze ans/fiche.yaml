@@ -39,7 +39,7 @@ notes_conception: |-
 
 entites:
   personnages:
-    - Fritz Haber
+    - fritz-haber
 publication:
   format: premisse
   statut: a_developper

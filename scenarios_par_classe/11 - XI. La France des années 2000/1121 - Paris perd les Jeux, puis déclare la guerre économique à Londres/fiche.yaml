@@ -6,8 +6,8 @@ resume: Après l’échec de la candidature olympique de Paris en 2005, la Franc
 date_divergence: '2005-07-06'
 entites:
   personnages:
-  - Jacques Chirac
-  - Tony Blair
+  - jacques-chirac
+  - tony-blair
 precision_date: jour
 source_idee:
   type: originale

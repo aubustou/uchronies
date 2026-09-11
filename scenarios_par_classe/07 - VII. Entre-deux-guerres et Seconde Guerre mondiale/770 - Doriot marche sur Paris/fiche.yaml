@@ -22,10 +22,11 @@ lieux_divergence:
     longitude: 2.3574
 entites:
   personnages:
-    - Jacques Doriot
+    - jacques-doriot
+    - francois-de-la-rocque
+    - albert-lebrun
+  personnages_libres:
     - Léon Blum
-    - François de La Rocque
-    - Albert Lebrun
     - Simon Sabiani
 source_idee:
   type: originale

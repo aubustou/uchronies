@@ -6,9 +6,9 @@ resume: L’Allemagne parlant un sabir franco-germanique devient le principal fo
 date_divergence: '1774'
 entites:
   personnages:
-  - Friedrich Nietzsche
-  - Paul Bocuse
-  - Charles de Gaulle
+  - friedrich-nietzsche
+  - paul-bocuse
+  - charles-de-gaulle
 precision_date: annee
 source_idee:
   type: originale

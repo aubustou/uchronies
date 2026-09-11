@@ -6,7 +6,7 @@ resume: L’allemand standard de Goethe ne s’impose jamais. À sa place, un sa
 date_divergence: '1774'
 entites:
   personnages:
-  - Johann Wolfgang von Goethe
+  - johann-wolfgang-von-goethe
 precision_date: annee
 source_idee:
   type: originale

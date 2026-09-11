@@ -6,8 +6,8 @@ resume: En 885, les Scandinaves prennent Paris et fondent un royaume franco-norr
 date_divergence: '885'
 entites:
   personnages:
-  - Charles III le Gros
-  - Eudes de Paris
+  - charles-iii-le-gros
+  - eudes-de-paris
 precision_date: annee
 source_idee:
   type: originale

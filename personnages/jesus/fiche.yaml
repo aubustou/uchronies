@@ -1,0 +1,6 @@
+schema_version: 1
+slug: jesus
+nom: Jésus
+fictif: false
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jésus_de_Nazareth

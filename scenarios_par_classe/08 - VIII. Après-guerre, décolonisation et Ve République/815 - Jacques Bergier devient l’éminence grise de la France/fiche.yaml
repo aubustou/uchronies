@@ -6,9 +6,9 @@ resume: Après la guerre, les présidents, les services et les grands corps pren
 date_divergence: '1945'
 entites:
   personnages:
-  - Jacques Bergier
-  - Gaston Berger
-  - Charles de Gaulle
+  - jacques-bergier
+  - gaston-berger
+  - charles-de-gaulle
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France

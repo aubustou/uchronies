@@ -6,8 +6,8 @@ resume: L’aide américaine à la reconstruction européenne est abandonnée av
 date_divergence: 1947-07
 entites:
   personnages:
-  - George Marshall
-  - Harry S. Truman
+  - george-marshall
+  - harry-s-truman
 precision_date: mois
 source_idee:
   type: originale

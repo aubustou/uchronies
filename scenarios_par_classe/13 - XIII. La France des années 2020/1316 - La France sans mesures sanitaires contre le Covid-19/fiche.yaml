@@ -6,10 +6,10 @@ resume: Durant la pandémie de Covid-19, la France n'applique aucune mesure sani
 date_divergence: '2020'
 entites:
   personnages:
-  - Emmanuel Macron
-  - Olivier Véran
-  - Édouard Philippe
-  - Marine Le Pen
+  - emmanuel-macron
+  - olivier-veran
+  - edouard-philippe
+  - marine-le-pen
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France

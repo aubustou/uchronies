@@ -63,6 +63,8 @@ Le hook exécute `uchronies-verifier` sur l’ensemble du corpus. Lancez
 | Accueil | `index.html` | Canon, dernières publications, parcours, carte et frise, catalogue intégral filtrable |
 | Fiche | `scenarios/<classe>-<numero>.html` | Couche éditoriale, sommaire du scénario, texte, scénarios apparentés |
 | Motif | `parcours/<motif>.html` | Les scénarios que traverse un même motif structurant, avec une sélection éditoriale éventuelle |
+| Personnage | `personnages/<slug>.html` | Portrait, identité, dates, liens externes, notice et scénarios où le personnage apparaît |
+| Index des personnages | `personnages.html` | Index alphabétique filtrable des personnages documentés |
 | Atelier | `atelier.html` | Diagnostics, index filtrable des fiches en chantier et fabrique du site |
 
 L'accueil hiérarchise les fiches selon `publication.niveau_editorial` :
@@ -288,27 +290,77 @@ dans la fiche :
 ```yaml
 entites:
   personnages:
-    - "Vercingétorix"
-    - "Jules César"
+    - vercingetorix
+    - jules-cesar
+  personnages_libres:
+    - "Un légat anonyme"
   organisations:
     - "Sénat romain"
 ```
 
-Les personnes réelles connues peuvent pointer vers leur article Wikipédia. Le
-référentiel partagé [`personnages.yaml`](personnages.yaml) est la seule source
-de ces liens : son `nom` doit reprendre exactement le texte présent dans
-`entites.personnages`. Les personnages fictifs, collectifs ou ambigus n'y sont
-pas ajoutés et restent affichés sans lien. Les organisations peuvent être
-déclarées dans `entites.organisations` sous forme d'une liste de noms non vides.
+`entites.personnages` est une liste de **slugs** : chacun désigne un dossier
+`personnages/<slug>/` et un slug inconnu fait échouer la vérification comme la
+génération. `entites.personnages_libres` accueille les figurants d'un seul
+récit, sous le nom qui doit s'afficher. Un figurant cité par **deux scénarios ou
+plus** doit recevoir sa fiche : le vérificateur le refuse tant qu'il reste en
+texte libre, tout comme un nom libre qui reprendrait le `nom` ou un `alias`
+d'une fiche existante. Les organisations restent déclarées dans
+`entites.organisations` sous forme d'une liste de noms non vides.
 
-```yaml
-- nom: "Vercingétorix"
-  wikipedia: "https://fr.wikipedia.org/wiki/Vercingétorix"
+#### Fiches de personnage
+
+Chaque personnage documenté vit dans son propre dossier — c'est ce qui évite
+qu'un référentiel unique soit réécrit par toutes les branches à la fois :
+
+```
+personnages/
+  vercingetorix/
+    fiche.yaml
+    notice.md          (facultatif)
+    portrait.jpg       (facultatif)
 ```
 
-Le vérificateur contrôle la structure, l'unicité des noms et l'usage d'une URL
-Wikipédia française. Le générateur ouvre ces liens dans un nouvel onglet, avec
-les protections de sécurité usuelles.
+```yaml
+schema_version: 1
+slug: vercingetorix
+nom: "Vercingétorix"
+alias: ["Vercingétorix l’Arverne"]
+fictif: false
+qualite: "Chef arverne"
+naissance: "-0082"
+mort: "-0046"
+liens:
+  wikipedia: "https://fr.wikipedia.org/wiki/Vercingétorix"
+  wikidata: "Q133386"
+```
+
+`schema_version`, `slug`, `nom` et `fictif` sont requis ; le `slug` doit
+reprendre le nom du dossier. `fictif` distingue une figure inventée pour le
+corpus d'une personne réelle — ce que l'absence d'une entrée ne permettait pas
+de dire. Les `alias` sont les autres libellés qui désignent le personnage : ils
+alimentent la recherche et interdisent qu'un même nom serve à deux fiches.
+`naissance` et `mort` acceptent une année ou une date ISO, comme
+`date_divergence`, et leur précision est déduite de leur forme. `qualite` est
+une ligne libre affichée sous le nom. Un personnage inventé qui décalque une
+figure réelle ou une autre fiche la déclare avec `inspire_de`, qui porte le slug
+de cette figure. `liens` accepte `wikipedia` — une URL de `fr.wikipedia.org` —
+et `wikidata`, sous la forme `Q2042`. Le fichier facultatif `notice.md` porte la
+notice rédigée, dans le même sous-ensemble Markdown que les scénarios.
+
+Un portrait s'ajoute en déposant un fichier `portrait.png`, `portrait.jpg` ou
+`portrait.webp` dans le dossier — rien à déclarer dans la fiche. Le générateur
+le republie en WebP de 480 pixels de large sous
+`assets/portraits/<slug>.webp`, avec une empreinte de cache, et retire l'image
+publiée dès que la source disparaît. Cadrez-le en portrait : la page l'affiche
+en colonne à droite de l'identité, et l'index en vignette 3/4. Le champ
+facultatif `credit_portrait` porte la mention de provenance affichée sous
+l'image — source et licence pour une photographie d'archive ; il est refusé
+lorsque le dossier ne contient aucun portrait.
+
+Le site consacre à chaque fiche une page `personnages/<slug>.html` : identité,
+dates, liens externes, notice et liste des scénarios où le personnage apparaît.
+La ligne de faits d'un scénario y renvoie, et `personnages.html` en donne
+l'index alphabétique, filtrable comme le catalogue.
 
 Pour remettre automatiquement la numérotation des fiches existantes en ordre :
 
@@ -383,7 +435,7 @@ ce tableau est refusé par `uchronies-verifier`.
 | `editorial` | non | bloc | Couche éditoriale ; obligatoire en `bibliotheque` et en `canon`. |
 | `revision` | non | bloc | Diagnostic d'une fiche à reprendre. |
 | `apport_original` | non | texte | Ce que la fiche ajoute à son inspiration. |
-| `entites` | non | objet | `personnages` et `organisations` sont des listes de noms ; les autres entités restent libres. |
+| `entites` | non | objet | `personnages` est une liste de slugs de `personnages/` ; `personnages_libres` et `organisations` sont des listes de noms ; les autres entités restent libres. |
 | `jaquette` | non | objet libre | Réservé. Le site utilise le fichier `jaquette.png` ou `jaquette.webp` du dossier, pas ce champ. |
 
 ### Vocabulaires fermés
@@ -418,7 +470,8 @@ Toute valeur hors de ces listes fait échouer la validation.
 | `relations` | `variantes`, `scenarios_apparentes` (les deux requis, éventuellement vides) | `variantes` est orienté ; `scenarios_apparentes` est réciproque. |
 | `revision` | `categorie`, `priorites`, `problemes` | Diagnostic affiché par la page Atelier. |
 | `lieux_divergence[]` | `nom`, `latitude`, `longitude` (requis), `commune`, `pays` | Latitude entre -90 et 90, longitude entre -180 et 180. |
-| `entites.personnages` | liste de textes non vides | Personnages décisifs, affichés dans la ligne de faits de la fiche. |
+| `entites.personnages` | liste de slugs | Personnages documentés, liés à leur page depuis la ligne de faits de la fiche. |
+| `entites.personnages_libres` | liste de textes non vides | Figurants sans fiche, affichés tels quels ; interdits au-delà d'un scénario. |
 | `entites.organisations` | liste de textes non vides | Organisations décisives du récit. |
 
 ### Règle conditionnelle

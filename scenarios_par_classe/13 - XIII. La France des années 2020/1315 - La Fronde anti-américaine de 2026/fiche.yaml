@@ -6,8 +6,8 @@ resume: L’administration Trump impose des sanctions secondaires à une grande 
 date_divergence: '2026'
 entites:
   personnages:
-  - Donald Trump
-  - Emmanuel Macron
+  - donald-trump
+  - emmanuel-macron
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France

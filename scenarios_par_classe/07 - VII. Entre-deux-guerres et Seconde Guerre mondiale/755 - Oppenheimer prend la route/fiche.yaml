@@ -94,11 +94,11 @@ classement:
     - ambigue
 entites:
   personnages:
-    - Robert Oppenheimer
-    - Jack Kerouac
-    - Leslie Groves
-    - Harry S. Truman
-    - Joseph Staline
+    - robert-oppenheimer
+    - jack-kerouac
+    - leslie-groves
+    - harry-s-truman
+    - joseph-staline
 editorial:
   motifs:
     - le-japon-de-la-reaction-en-chaine

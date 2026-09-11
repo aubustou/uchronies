@@ -6,7 +6,7 @@ resume: La mort de plusieurs manifestants lors d’une opération policière fai
 date_divergence: '2005-10-27'
 entites:
   personnages:
-  - Nicolas Sarkozy
+  - nicolas-sarkozy
 precision_date: jour
 source_idee:
   type: originale

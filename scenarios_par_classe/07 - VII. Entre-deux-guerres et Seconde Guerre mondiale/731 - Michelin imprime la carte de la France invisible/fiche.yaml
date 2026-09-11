@@ -20,12 +20,12 @@ lieux_divergence:
   longitude: 3.087
 entites:
   personnages:
-  - Robert Puiseux
-  - Marcel Michelin
-  - Georges Guingouin
-  - Jean Moulin
-  - Jean Monnet
-  - Charles de Gaulle
+  - robert-puiseux
+  - marcel-michelin
+  - georges-guingouin
+  - jean-moulin
+  - jean-monnet
+  - charles-de-gaulle
 publication:
   format: scenario
   statut: publie

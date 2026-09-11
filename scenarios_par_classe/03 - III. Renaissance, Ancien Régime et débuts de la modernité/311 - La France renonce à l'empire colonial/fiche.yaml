@@ -6,9 +6,9 @@ resume: Après le voyage de Cartier, François Ier refuse toute conquête et tou
 date_divergence: '1534'
 entites:
   personnages:
-  - François Ier
-  - Jacques Cartier
-  - Jean-François de La Rocque de Roberval
+  - francois-ier
+  - jacques-cartier
+  - jean-francois-de-la-rocque-de-roberval
 precision_date: annee
 lieux_divergence:
 - nom: Château de Fontainebleau, France

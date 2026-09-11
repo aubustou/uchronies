@@ -6,9 +6,9 @@ resume: Les révélations sur le Rwanda brisent l’Élysée, détruisent une pa
 date_divergence: '1994'
 entites:
   personnages:
-  - François Mitterrand
-  - Paul Kagame
-  - Juvénal Habyarimana
+  - francois-mitterrand
+  - paul-kagame
+  - juvenal-habyarimana
 precision_date: annee
 source_idee:
   type: originale

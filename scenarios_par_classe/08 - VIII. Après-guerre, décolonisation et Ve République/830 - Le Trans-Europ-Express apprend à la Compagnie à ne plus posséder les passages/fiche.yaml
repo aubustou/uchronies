@@ -67,7 +67,7 @@ lieux_divergence:
     latitude: 52.08
     longitude: 4.30
 entites:
-  personnages:
+  personnages_libres:
     - Frans den Hollander
     - Gamal Abdel Nasser
 publication:

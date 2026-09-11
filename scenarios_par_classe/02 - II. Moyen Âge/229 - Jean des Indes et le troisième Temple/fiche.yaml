@@ -49,8 +49,9 @@ classement:
   - ambigue
 entites:
   personnages:
+  - alaric-ier
+  personnages_libres:
   - Jean des Indes
-  - Alaric Ier
   - Anselme de Viterbe
   - Guilhem de Bruniquel
 relations:

@@ -102,7 +102,8 @@ notes_conception: |-
   Ce de Gaulle conserve non seulement une sensibilité plus forte à l’industrialisation et aux grands équipements, mais aussi une véritable doctrine de coopération avec les puissances moyennes du Sud. Le Brésil devient pour Paris un partenaire stratégique ancien, et non un pays périphérique découvert tardivement.
 entites:
   personnages:
-    - Charles de Gaulle
+    - charles-de-gaulle
+  personnages_libres:
     - Oswaldo Aranha
     - Getúlio Vargas
 publication:

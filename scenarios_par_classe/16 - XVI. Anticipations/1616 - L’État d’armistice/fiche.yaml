@@ -45,35 +45,35 @@ editorial:
     - france-apres-l-armistice-de-2026
 entites:
   personnages:
-    - Emmanuel Macron
-    - Pierre de Villiers
-    - François Bayrou
-    - Sébastien Lecornu
-    - Fabien Mandon
-    - Jean-Yves Le Drian
-    - François Villeroy de Galhau
-    - Patrice Caine
-    - Thierry Breton
-    - Laurent Berger
-    - Bernard Cazeneuve
-    - Nicolas Lerner
-    - Didier-Roland Tabuteau
-    - Jean Castex
-    - Arnaud Rousseau
-    - Stanislas Dehaene
-    - François Lecointre
-    - Jordan Bardella
-    - Éric Zemmour
-    - Jean-Luc Mélenchon
-    - Mathilde Panot
-    - Manuel Bompard
-    - Clémence Guetté
-    - Sophia Chikirou
-    - Antoine Léaument
-    - Louis Boyard
-    - David Guiraud
-    - Thomas Portes
-    - Rima Hassan
+    - emmanuel-macron
+    - pierre-de-villiers
+    - francois-bayrou
+    - sebastien-lecornu
+    - fabien-mandon
+    - jean-yves-le-drian
+    - francois-villeroy-de-galhau
+    - patrice-caine
+    - thierry-breton
+    - laurent-berger
+    - bernard-cazeneuve
+    - nicolas-lerner
+    - didier-roland-tabuteau
+    - jean-castex
+    - arnaud-rousseau
+    - stanislas-dehaene
+    - francois-lecointre
+    - jordan-bardella
+    - eric-zemmour
+    - jean-luc-melenchon
+    - mathilde-panot
+    - manuel-bompard
+    - clemence-guette
+    - sophia-chikirou
+    - antoine-leaument
+    - louis-boyard
+    - david-guiraud
+    - thomas-portes
+    - rima-hassan
 relations:
   variantes: []
   scenarios_apparentes:

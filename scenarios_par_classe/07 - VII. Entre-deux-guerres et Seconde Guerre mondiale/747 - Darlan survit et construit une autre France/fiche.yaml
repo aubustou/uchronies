@@ -6,8 +6,9 @@ resume: Le Tchad ne rallie pas la France libre et Dakar reste fermé à de Gaull
 date_divergence: 1940-08
 entites:
   personnages:
-  - François Darlan
-  - Charles de Gaulle
+  - francois-darlan
+  - charles-de-gaulle
+  personnages_libres:
   - René Pleven
   - Philippe Leclerc de Hauteclocque
   - Claude Hettier de Boislambert

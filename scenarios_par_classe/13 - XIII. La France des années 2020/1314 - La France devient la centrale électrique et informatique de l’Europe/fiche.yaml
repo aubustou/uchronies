@@ -6,7 +6,7 @@ resume: 'La relance nucléaire est accélérée : procédures d’urgence, finan
 date_divergence: '2022'
 entites:
   personnages:
-  - Emmanuel Macron
+  - emmanuel-macron
 precision_date: annee
 source_idee:
   type: originale

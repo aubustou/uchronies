@@ -6,8 +6,8 @@ resume: L’offensive allemande de 1916 emporte Verdun. La chute de la ville tra
 date_divergence: '1916-06-24'
 entites:
   personnages:
-  - Erich von Falkenhayn
-  - Philippe Pétain
+  - erich-von-falkenhayn
+  - philippe-petain
 precision_date: jour
 source_idee:
   type: originale

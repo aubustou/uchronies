@@ -6,9 +6,9 @@ resume: 'En juin 1940, Charles de Gaulle devient l’incarnation de Taranis, le 
 date_divergence: '1940'
 entites:
   personnages:
-  - Charles de Gaulle
-  - Winston Churchill
-  - Jean Moulin
+  - charles-de-gaulle
+  - winston-churchill
+  - jean-moulin
 precision_date: annee
 lieux_divergence:
 - nom: Broadcasting House, Londres, Royaume-Uni

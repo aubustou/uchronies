@@ -20,9 +20,9 @@ lieux_divergence:
     longitude: 2.3160
 entites:
   personnages:
-    - Emmanuel Macron
-    - Florence Parly
-    - Jean-Yves Le Drian
+    - emmanuel-macron
+    - florence-parly
+    - jean-yves-le-drian
   organisations:
     - Naval Group
     - PT PAL Indonesia

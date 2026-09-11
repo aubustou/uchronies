@@ -54,14 +54,15 @@ editorial:
   - confederation-instable
 entites:
   personnages:
+  - jules-cesar
+  - vercingetorix
+  - clovis-ier
+  - louise-michel
+  personnages_libres:
   - Oren
   - Makar
   - Irtam
   - Araka
-  - Jules César
-  - Vercingétorix
-  - Clovis Ier
-  - Louise Michel
 relations:
   variantes: []
   scenarios_apparentes:

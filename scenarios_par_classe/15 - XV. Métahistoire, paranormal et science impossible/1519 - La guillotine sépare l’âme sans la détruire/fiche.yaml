@@ -42,10 +42,10 @@ classement:
     - ambigue
 entites:
   personnages:
-    - Charlotte Corday
-    - Maximilien Robespierre
-    - Louis Antoine de Saint-Just
-    - Antoine Lavoisier
+    - charlotte-corday
+    - maximilien-robespierre
+    - louis-antoine-de-saint-just
+    - antoine-lavoisier
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -34,11 +34,11 @@ classement:
   - tragique
 entites:
   personnages:
-  - François Villon
-  - Henri IV
-  - Armand Jean du Plessis, cardinal de Richelieu
-  - Alfred Dreyfus
-  - Charles de Gaulle
+  - francois-villon
+  - henri-iv
+  - richelieu
+  - alfred-dreyfus
+  - charles-de-gaulle
 editorial:
   question_centrale: Une mémoire nationale peut-elle être protégée sans devenir la propriété de celui qui l’archive ?
   singularite: Un poète immortel ne gagne pas la France par un coup d’État, mais en faisant de chaque crise documentaire une dépendance envers ses relais clandestins.

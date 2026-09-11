@@ -6,8 +6,8 @@ resume: 'Après la loi martiale de 1981, Paris organise un soutien massif à Sol
 date_divergence: '1981'
 entites:
   personnages:
-  - François Mitterrand
-  - Lech Wałęsa
+  - francois-mitterrand
+  - lech-waesa
 precision_date: annee
 source_idee:
   type: originale

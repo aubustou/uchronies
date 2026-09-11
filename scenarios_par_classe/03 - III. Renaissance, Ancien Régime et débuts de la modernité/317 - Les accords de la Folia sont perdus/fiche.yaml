@@ -39,12 +39,13 @@ editorial:
   - gardien-de-continuite
 entites:
   personnages:
+  - arcangelo-corelli
+  - marin-marais
+  - franz-liszt
+  - serguei-rachmaninov
+  personnages_libres:
   - Hernando de León
   - Martín de Olmedo
-  - Arcangelo Corelli
-  - Marin Marais
-  - Franz Liszt
-  - Sergueï Rachmaninov
   - Lucía Herrero
 relations:
   variantes: []

@@ -6,8 +6,8 @@ resume: Les dispositifs de vidéosurveillance, d’accréditation, de circulatio
 date_divergence: '2024'
 entites:
   personnages:
-  - Emmanuel Macron
-  - Anne Hidalgo
+  - emmanuel-macron
+  - anne-hidalgo
 precision_date: annee
 source_idee:
   type: originale

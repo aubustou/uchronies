@@ -6,8 +6,8 @@ resume: Le « non » l’emporte de très peu. Mitterrand refuse de faire revote
 date_divergence: '1992'
 entites:
   personnages:
-  - François Mitterrand
-  - Jacques Delors
+  - francois-mitterrand
+  - jacques-delors
 precision_date: annee
 source_idee:
   type: originale

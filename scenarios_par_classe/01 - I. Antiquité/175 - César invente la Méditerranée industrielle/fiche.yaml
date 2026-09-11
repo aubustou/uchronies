@@ -89,7 +89,8 @@ editorial:
   - revolutio-industrialis
 entites:
   personnages:
-  - Jules César
+  - jules-cesar
+  personnages_libres:
   - Caton d’Utique
 relations:
   variantes: []

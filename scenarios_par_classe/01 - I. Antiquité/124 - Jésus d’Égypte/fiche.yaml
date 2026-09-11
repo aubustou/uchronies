@@ -6,7 +6,7 @@ resume: Jésus grandit à Alexandrie, dans une diaspora juive méditerranéenne.
 date_divergence: '-0004'
 entites:
   personnages:
-  - Jésus
+  - jesus
 precision_date: annee
 source_idee:
   type: originale

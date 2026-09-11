@@ -6,8 +6,8 @@ resume: Le conflit sur la politique économique devient insoluble. Mitterrand so
 date_divergence: '1983'
 entites:
   personnages:
-  - François Mitterrand
-  - Jacques Delors
+  - francois-mitterrand
+  - jacques-delors
 precision_date: annee
 source_idee:
   type: originale

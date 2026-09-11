@@ -13,13 +13,14 @@ lieux_divergence:
   longitude: 2.3164
 entites:
   personnages:
-  - François Hollande
-  - Jean-Marc Ayrault
-  - Cécile Duflot
-  - Arnaud Montebourg
-  - Ségolène Royal
-  - Emmanuel Macron
-  - Pierre-Franck Chevet
+  - francois-hollande
+  - jean-marc-ayrault
+  - cecile-duflot
+  - arnaud-montebourg
+  - segolene-royal
+  - emmanuel-macron
+  - pierre-franck-chevet
+  personnages_libres:
   - Bernard Doroszczuk
   - Florian Muller
   - Rachid Oukaci

@@ -6,7 +6,7 @@ resume: Les émeutes de 2005 dégénèrent en guerre civile fragmentée, avec de
 date_divergence: '2005-10-27'
 entites:
   personnages:
-  - Nicolas Sarkozy
+  - nicolas-sarkozy
 precision_date: jour
 source_idee:
   type: originale

@@ -228,7 +228,7 @@ notes_conception: |-
 
   Et il doit continuer à parler des avions comme un pilote, tandis que tout le monde attend de lui qu’il parle de la France.
 entites:
-  personnages:
+  personnages_libres:
     - Georges Guynemer
     - René Fonck
     - Marcel Bloch

@@ -6,8 +6,8 @@ resume: À Waterloo, l’armée prussienne attendue se révèle être le corps d
 date_divergence: '1815'
 entites:
   personnages:
-  - Gebhard Leberecht von Blücher
-  - Napoléon Bonaparte
+  - gebhard-leberecht-von-blucher
+  - napoleon-bonaparte
 precision_date: annee
 lieux_divergence:
 - nom: Waterloo, Belgique

@@ -6,9 +6,9 @@ resume: Après la perte du contrat australien, Paris rappelle durablement ses am
 date_divergence: 2021-09
 entites:
   personnages:
-  - Emmanuel Macron
-  - Joe Biden
-  - Scott Morrison
+  - emmanuel-macron
+  - joe-biden
+  - scott-morrison
 precision_date: mois
 source_idee:
   type: originale

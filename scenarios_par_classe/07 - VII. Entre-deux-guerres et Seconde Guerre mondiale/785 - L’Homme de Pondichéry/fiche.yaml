@@ -401,11 +401,12 @@ notes_conception: |-
   **La France devait être libre. Nehru voulait savoir pourquoi l’Inde ne le serait pas.**
 entites:
   personnages:
-    - Charles de Gaulle
+    - charles-de-gaulle
+    - winston-churchill
+  personnages_libres:
     - Louis Bonvin
     - Jawaharlal Nehru
     - Mohandas Karamchand Gandhi
-    - Winston Churchill
 publication:
   format: premisse
   statut: a_developper

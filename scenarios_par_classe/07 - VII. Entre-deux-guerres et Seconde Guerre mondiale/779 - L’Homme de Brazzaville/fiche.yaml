@@ -35,8 +35,8 @@ notes_conception: |-
   La conférence de Brazzaville de 1944 ne peut plus être une réflexion convoquée de l’extérieur sur l’avenir colonial : elle devient presque une assemblée constituante impériale, même si de Gaulle refuse encore l’indépendance. L’issue intéressante est une Union française fédérale plus sérieuse, avec des conflits constitutionnels plutôt que la fiction d’une souveraineté détenue par Paris seul.
 entites:
   personnages:
-    - Charles de Gaulle
-    - Félix Éboué
+    - charles-de-gaulle
+    - felix-eboue
 publication:
   format: premisse
   statut: a_developper

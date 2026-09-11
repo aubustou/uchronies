@@ -65,6 +65,8 @@ editorial:
   - savoir-marginal
 entites:
   personnages:
+  - elisabeth-borne
+  personnages_libres:
   - Inès Bensaïd
   - Claire Delmas
   - Mathieu Vasseur
@@ -73,7 +75,6 @@ entites:
   - Louise Armand
   - Anaïs Roussel
   - Nora Bensaïd
-  - Élisabeth Borne
   organisations:
   - Ministère de l’Éducation nationale
   - Les Cahiers communs

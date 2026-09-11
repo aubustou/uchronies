@@ -9,16 +9,16 @@ resume: >-
 date_divergence: '2024-07-13'
 entites:
   personnages:
-  - Donald Trump
-  - Joe Biden
-  - Kamala Harris
-  - Nikki Haley
-  - J. D. Vance
-  - Josh Shapiro
-  - Emmanuel Macron
-  - Volodymyr Zelensky
-  - Édouard Philippe
-  - Jordan Bardella
+  - donald-trump
+  - joe-biden
+  - kamala-harris
+  - nikki-haley
+  - j-d-vance
+  - josh-shapiro
+  - emmanuel-macron
+  - volodymyr-zelensky
+  - edouard-philippe
+  - jordan-bardella
 precision_date: jour
 lieux_divergence:
 - nom: Butler Farm Show Grounds

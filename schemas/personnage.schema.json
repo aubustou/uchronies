@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uchronies-francaises.example/schemas/personnage.schema.json",
+  "title": "Fiche de personnage",
+  "description": "Personnage documenté du corpus, réel ou inventé, auquel les fiches de scénario renvoient par son slug.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "slug", "nom", "fictif"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "slug": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "nom": {"type": "string", "pattern": ".*\\S.*"},
+    "alias": {"type": "array", "items": {"type": "string", "pattern": ".*\\S.*"}},
+    "fictif": {"type": "boolean"},
+    "qualite": {"type": "string", "minLength": 1},
+    "naissance": {"type": "string", "pattern": "^-?\\d{1,4}(?:-\\d{2}(?:-\\d{2})?)?$"},
+    "mort": {"type": "string", "pattern": "^-?\\d{1,4}(?:-\\d{2}(?:-\\d{2})?)?$"},
+    "inspire_de": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "credit_portrait": {"type": "string", "minLength": 1},
+    "liens": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "wikipedia": {"type": "string", "pattern": "^https://fr\\.wikipedia\\.org/wiki/[^\\s]+$"},
+        "wikidata": {"type": "string", "pattern": "^Q\\d+$"}
+      }
+    }
+  }
+}

@@ -37,9 +37,9 @@ lieux_divergence:
     longitude: -96.8089
 entites:
   personnages:
-    - John F. Kennedy
-    - Jacqueline Kennedy
-    - Lee Harvey Oswald
+    - john-f-kennedy
+    - jacqueline-kennedy
+    - lee-harvey-oswald
 publication:
   format: premisse
   statut: a_developper

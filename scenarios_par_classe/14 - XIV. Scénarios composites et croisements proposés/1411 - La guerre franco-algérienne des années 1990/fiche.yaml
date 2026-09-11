@@ -6,8 +6,8 @@ resume: Les attentats en métropole, l’effondrement progressif du régime alg�
 date_divergence: '1994'
 entites:
   personnages:
-  - Jacques Chirac
-  - Liamine Zéroual
+  - jacques-chirac
+  - liamine-zeroual
 precision_date: annee
 source_idee:
   type: originale

@@ -6,7 +6,7 @@ resume: Dès 1946, Paris reconnaît une république vietnamienne autonome dirig�
 date_divergence: '1954'
 entites:
   personnages:
-  - Hô Chi Minh
+  - ho-chi-minh
 precision_date: annee
 lieux_divergence:
 - nom: Diên Biên Phủ, Viêt Nam

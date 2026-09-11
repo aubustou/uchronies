@@ -10,9 +10,9 @@ resume: >-
 date_divergence: '1547'
 entites:
   personnages:
-  - Nostradamus
-  - Henri II
-  - Catherine de Médicis
+  - nostradamus
+  - henri-ii
+  - catherine-de-medicis
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France

@@ -73,15 +73,15 @@ editorial:
     - victoire-empoisonnee
 entites:
   personnages:
-    - Charles de Gaulle
-    - Winston Churchill
-    - Philippe Pétain
-    - Félix Éboué
-    - Jean Moulin
-    - Adolf Hitler
-    - Joseph Staline
-    - Franklin D. Roosevelt
-    - Hô Chi Minh
+    - charles-de-gaulle
+    - winston-churchill
+    - philippe-petain
+    - felix-eboue
+    - jean-moulin
+    - adolf-hitler
+    - joseph-staline
+    - franklin-d-roosevelt
+    - ho-chi-minh
 relations:
   variantes:
     - de-gaulle-incarnation-de-taranis

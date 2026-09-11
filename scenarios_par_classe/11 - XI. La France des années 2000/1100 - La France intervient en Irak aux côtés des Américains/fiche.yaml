@@ -6,8 +6,8 @@ resume: En 2003, Jacques Chirac rejoint la coalition américaine contre l’Irak
 date_divergence: '2003-03-20'
 entites:
   personnages:
-  - Jacques Chirac
-  - George W. Bush
+  - jacques-chirac
+  - george-w-bush
 precision_date: jour
 source_idee:
   type: originale

@@ -11,8 +11,8 @@ lieux_divergence:
   longitude: 2.3522
 entites:
   personnages:
-  - Emmanuel Macron
-  - Olivier Véran
+  - emmanuel-macron
+  - olivier-veran
 source_idee:
   type: originale
   auteur: moi

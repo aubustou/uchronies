@@ -6,7 +6,7 @@ resume: En 1917, Washington impose une neutralité armée et profite de l’épu
 date_divergence: '1917'
 entites:
   personnages:
-  - Woodrow Wilson
+  - woodrow-wilson
 precision_date: annee
 source_idee:
   type: originale

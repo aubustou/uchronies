@@ -16,8 +16,8 @@ lieux_divergence:
     longitude: 4.0347
 entites:
   personnages:
-  - Clovis Ier
-  - Clotilde
+  - clovis-ier
+  - clotilde
 source_idee:
   type: originale
   auteur: moi

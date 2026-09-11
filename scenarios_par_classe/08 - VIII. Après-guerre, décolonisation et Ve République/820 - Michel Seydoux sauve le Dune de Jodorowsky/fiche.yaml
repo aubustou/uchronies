@@ -43,14 +43,14 @@ editorial:
   - le-monde-selon-dune
 entites:
   personnages:
-  - Michel Seydoux
-  - Alejandro Jodorowsky
-  - Jean Giraud (Moebius)
-  - H. R. Giger
-  - Chris Foss
-  - Dan O'Bannon
-  - Frank Herbert
-  - David Lynch
+  - michel-seydoux
+  - alejandro-jodorowsky
+  - jean-giraud-moebius
+  - h-r-giger
+  - chris-foss
+  - dan-o-bannon
+  - frank-herbert
+  - david-lynch
 relations:
   variantes: []
   scenarios_apparentes: []

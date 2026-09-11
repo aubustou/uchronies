@@ -11,9 +11,9 @@ lieux_divergence:
   longitude: 2.32
 entites:
   personnages:
-  - Lionel Jospin
-  - Anne Lauvergeon
-  - François Roussely
+  - lionel-jospin
+  - anne-lauvergeon
+  - francois-roussely
 source_idee:
   type: originale
   auteur: moi

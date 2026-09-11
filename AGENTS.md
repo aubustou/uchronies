@@ -24,7 +24,8 @@ everything around it — plus, for a developed scenario, a revision prompt to
 bring its text and dossier to publication quality. The Atelier is the filterable
 index that leads to them, reusing the catalogue's search, facet chips and live counter. Its default output, `site_uchronies/`, and the CI output,
 `public/`, are generated files; do not edit them by hand. `uchronies-renumeroter` renames scenario directories
-and rewrites their metadata after a numbering change. `uchronies-developper`
+and rewrites their metadata after a numbering change. `uchronies-migrer-personnages`
+is the one-shot command that split the former `personnages.yaml` into `personnages/`. `uchronies-developper`
 draws an eligible premise, runs the same two production prompts through a
 command-line agent, then commits, pushes and opens the merge request. The
 original working material is in `uchronies_classees_discussion.md`.
@@ -43,6 +44,7 @@ uchronies-renumeroter                                   # preview a renumbering
 uchronies-renumeroter --appliquer                       # apply a renumbering
 uchronies-developper --dry-run                          # preview the drawn premise
 uchronies-developper                                    # develop it and open its MR
+uchronies-migrer-personnages                            # one-shot: split personnages.yaml
 ```
 
 Before proposing a fiche, run the validation, the quality checks, and the
@@ -117,6 +119,15 @@ and is then reciprocal. A weak fiche keeps its place with
 The reference contract is [schemas/fiche.schema.json](schemas/fiche.schema.json);
 [README.md](README.md#référence-du-schéma-v2) describes every field and closed
 vocabulary in French, and a test fails when the two drift apart.
+Each documented character lives in `personnages/<slug>/fiche.yaml`, with an
+optional `notice.md` and an optional `portrait.png`/`.jpg`/`.webp` the generator
+republishes as WebP; one directory per character is what keeps parallel
+branches from colliding on a shared referential. A fiche cites them by slug in
+`entites.personnages`, and keeps one-off walk-ons as plain names in
+`entites.personnages_libres`; a plain name cited by two scenarios fails the
+verifier and must become a character sheet. The contract is
+[schemas/personnage.schema.json](schemas/personnage.schema.json).
+
 Motifs live in `motifs.yaml`. A motif may carry an ordered `selection` whose
 members must also declare it in `editorial.motifs`. `relations.variantes` is directional: a variant points to its canonical scenario;
 `relations.scenarios_apparentes` is reciprocal and must be declared by both fiches.

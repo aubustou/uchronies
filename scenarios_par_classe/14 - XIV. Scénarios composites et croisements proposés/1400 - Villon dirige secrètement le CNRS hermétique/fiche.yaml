@@ -6,7 +6,7 @@ resume: L’immortel François Villon prend le contrôle de l’institution fond
 date_divergence: '1515'
 entites:
   personnages:
-  - François Villon
+  - francois-villon
 precision_date: annee
 source_idee:
   type: originale

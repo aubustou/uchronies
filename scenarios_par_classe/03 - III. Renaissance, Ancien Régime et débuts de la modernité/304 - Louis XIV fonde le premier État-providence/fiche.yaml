@@ -6,7 +6,7 @@ resume: 'Après les famines des années 1690, Vauban convainc le roi que la mis�
 date_divergence: '1661'
 entites:
   personnages:
-  - Louis XIV
+  - louis-xiv
 precision_date: annee
 source_idee:
   type: originale

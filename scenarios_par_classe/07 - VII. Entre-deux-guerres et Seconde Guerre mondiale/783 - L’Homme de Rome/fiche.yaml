@@ -322,8 +322,9 @@ notes_conception: |-
   **En juin 1940, de Gaulle cherchait à empêcher Mussolini d’entrer en guerre. Il resta quatre ans à Rome pour voir l’Italie en sortir.**
 entites:
   personnages:
-    - Charles de Gaulle
-    - Paul Reynaud
+    - charles-de-gaulle
+    - paul-reynaud
+  personnages_libres:
     - Benito Mussolini
     - Pie XII
 publication:

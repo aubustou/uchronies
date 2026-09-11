@@ -6,9 +6,9 @@ resume: Une garantie française aux princes catholiques rend possible une paix a
 date_divergence: '1635'
 entites:
   personnages:
-  - Père Joseph
-  - Louis XIII
-  - Richelieu
+  - pere-joseph
+  - louis-xiii
+  - richelieu
 precision_date: annee
 lieux_divergence:
 - nom: Palais du Louvre, Paris, France

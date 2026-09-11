@@ -6,9 +6,9 @@ resume: En mars 1534, Rabelais constate à l’Hôtel-Dieu de Lyon que certaines
 date_divergence: 1534-03
 entites:
   personnages:
-  - François Rabelais
-  - François Ier
-  - Marguerite de Navarre
+  - francois-rabelais
+  - francois-ier
+  - marguerite-de-navarre
 precision_date: mois
 lieux_divergence:
 - nom: Hôtel-Dieu de Lyon, Lyon, France

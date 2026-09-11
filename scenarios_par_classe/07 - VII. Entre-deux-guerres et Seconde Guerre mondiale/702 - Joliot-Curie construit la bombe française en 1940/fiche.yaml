@@ -6,15 +6,15 @@ resume: Une pile nucléaire complète est construite rue d’Ulm dès 1938. En j
 date_divergence: '1940'
 entites:
   personnages:
-  - Frédéric Joliot-Curie
-  - Irène Joliot-Curie
-  - Raoul Dautry
-  - Georges Mandel
-  - Paul Reynaud
-  - Philippe Pétain
-  - François Darlan
-  - Charles de Gaulle
-  - Winston Churchill
+  - frederic-joliot-curie
+  - irene-joliot-curie
+  - raoul-dautry
+  - georges-mandel
+  - paul-reynaud
+  - philippe-petain
+  - francois-darlan
+  - charles-de-gaulle
+  - winston-churchill
 precision_date: annee
 lieux_divergence:
 - nom: Rue d’Ulm, Paris, France

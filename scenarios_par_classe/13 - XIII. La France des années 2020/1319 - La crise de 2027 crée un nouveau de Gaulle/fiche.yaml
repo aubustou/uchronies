@@ -6,7 +6,7 @@ resume: En 2027, une crise politique, sociale et stratégique réunit des condit
 date_divergence: '2027'
 entites:
   personnages:
-  - Charles de Gaulle
+  - charles-de-gaulle
 precision_date: annee
 source_idee:
   type: originale

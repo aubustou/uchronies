@@ -6,8 +6,8 @@ resume: 'Le télétravail révèle que de nombreuses administrations centrales p
 date_divergence: 2020-03
 entites:
   personnages:
-  - Emmanuel Macron
-  - Édouard Philippe
+  - emmanuel-macron
+  - edouard-philippe
 precision_date: mois
 source_idee:
   type: originale

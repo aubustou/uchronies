@@ -6,14 +6,14 @@ resume: Le 31 juillet 1830, Louis-Philippe confie aux saint-simoniens l'organisa
 date_divergence: '1830-07-31'
 entites:
   personnages:
-  - Henri de Saint-Simon
-  - Louis-Philippe Ier
-  - Saint-Amand Bazard
-  - Prosper Enfantin
-  - Olinde Rodrigues
-  - Michel Chevalier
-  - Suzanne Voilquin
-  - Napoléon III
+  - henri-de-saint-simon
+  - louis-philippe-ier
+  - saint-amand-bazard
+  - prosper-enfantin
+  - olinde-rodrigues
+  - michel-chevalier
+  - suzanne-voilquin
+  - napoleon-iii
 precision_date: jour
 lieux_divergence:
 - nom: Hôtel de Ville de Paris, France

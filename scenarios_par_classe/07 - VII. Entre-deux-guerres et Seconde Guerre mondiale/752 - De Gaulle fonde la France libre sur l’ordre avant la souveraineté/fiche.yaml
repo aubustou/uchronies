@@ -6,7 +6,7 @@ resume: En 1940, de Gaulle bâtit une administration provisoire dont la légitim
 date_divergence: '1940'
 entites:
   personnages:
-  - Charles de Gaulle
+  - charles-de-gaulle
 precision_date: annee
 source_idee:
   type: originale

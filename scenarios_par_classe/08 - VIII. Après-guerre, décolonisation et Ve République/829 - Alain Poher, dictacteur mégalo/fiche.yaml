@@ -140,9 +140,9 @@ lieux_divergence:
     longitude: 2.3160
 entites:
   personnages:
-    - Alain Poher
-    - Charles de Gaulle
-    - Georges Pompidou
+    - alain-poher
+    - charles-de-gaulle
+    - georges-pompidou
 publication:
   format: premisse
   statut: a_developper

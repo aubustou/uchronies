@@ -6,8 +6,8 @@ resume: L’éminence grise de la France découvre qu’un poète immortel infil
 date_divergence: '1945'
 entites:
   personnages:
-  - Jacques Bergier
-  - François Villon
+  - jacques-bergier
+  - francois-villon
 precision_date: annee
 source_idee:
   type: originale

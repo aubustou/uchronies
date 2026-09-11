@@ -6,8 +6,8 @@ resume: En janvier 2013, François Hollande refuse d'engager l'armée française
 date_divergence: '2013-01-11'
 entites:
   personnages:
-  - François Hollande
-  - Ibrahim Boubacar Keïta
+  - francois-hollande
+  - ibrahim-boubacar-keita
 precision_date: jour
 source_idee:
   type: originale

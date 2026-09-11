@@ -89,9 +89,9 @@ classement:
     - tragique
 entites:
   personnages:
-    - Robert Oppenheimer
-    - Douglas MacArthur
-    - Joseph Staline
+    - robert-oppenheimer
+    - douglas-macarthur
+    - joseph-staline
 editorial:
   motifs:
     - le-japon-de-la-reaction-en-chaine

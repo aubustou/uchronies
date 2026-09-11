@@ -67,12 +67,12 @@ lieux_divergence:
   longitude: 35.573
 entites:
   personnages:
-  - Jésus
-  - Pierre
-  - Marie de Magdala
-  - Jacques, frère de Jésus
-  - Paul de Tarse
-  - Judas Iscariote
+  - jesus
+  - pierre
+  - marie-de-magdala
+  - jacques-frere-de-jesus
+  - paul-de-tarse
+  - judas-iscariote
 editorial:
   question_centrale: Une religion née pour arracher le pain et la terre à l'accumulation peut-elle devenir une institution puissante sans recréer la domination qu'elle dénonce ?
   singularite: 'Le scénario ne se limite pas à un Jésus « social » : il lui donne une règle matérielle transmissible — table ouverte, caisses, contrôle des dettes et clefs séparées — dont les détournements façonnent dix-neuf siècles d''histoire.'

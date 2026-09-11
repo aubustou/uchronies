@@ -66,10 +66,10 @@ apport_original: Une généalogie matérielle du collectivisme français qui par
   force concrète et les clôtures du commun.
 entites:
   personnages:
-  - François Rabelais
-  - Henri IV
-  - Napoléon Bonaparte
-  - Karl Marx
+  - francois-rabelais
+  - henri-iv
+  - napoleon-bonaparte
+  - karl-marx
 relations:
   variantes: []
   scenarios_apparentes: []

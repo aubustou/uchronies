@@ -69,12 +69,13 @@ editorial:
   - fin-de-la-mer-libre
 entites:
   personnages:
-  - Lin Mei-yu
-  - Qiao Wen
+  - lin-mei-yu
+  - qiao-wen
+  - rosario-villanueva
+  personnages_libres:
   - Rim Aït-Ouali
   - Hsu Yu-ting
   - Miriam Cole
-  - Rosario Villanueva
   - Joel Aranas
 relations:
   variantes: []

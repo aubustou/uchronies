@@ -6,9 +6,9 @@ resume: Les élections produisent trois blocs incapables de former une majorité
 date_divergence: '2024-06-09'
 entites:
   personnages:
-  - Emmanuel Macron
-  - Jordan Bardella
-  - Jean-Luc Mélenchon
+  - emmanuel-macron
+  - jordan-bardella
+  - jean-luc-melenchon
 precision_date: jour
 lieux_divergence:
 - nom: Assemblée nationale, Paris, France

@@ -6,8 +6,8 @@ resume: Le domaine gallo-romain de Syagrius survit à Clovis et préserve un Ét
 date_divergence: '486'
 entites:
   personnages:
-  - Syagrius
-  - Clovis Ier
+  - syagrius
+  - clovis-ier
 precision_date: annee
 source_idee:
   type: originale

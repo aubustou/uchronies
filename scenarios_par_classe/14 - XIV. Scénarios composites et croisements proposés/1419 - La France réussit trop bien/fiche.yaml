@@ -6,12 +6,13 @@ resume: 'Fil rouge général de nombreux scénarios : la France découvre plus t
 date_divergence: '1938'
 entites:
   personnages:
-  - Georges Mandel
-  - Jean Perrin
-  - René Carmille
-  - Jean Zay
-  - Jean Moulin
-  - Charles de Gaulle
+  - georges-mandel
+  - jean-perrin
+  - rene-carmille
+  - jean-zay
+  - jean-moulin
+  - charles-de-gaulle
+  personnages_libres:
   - Hélène Bérard
   - Arezki Aït-Idir
   - Jeanne Vialat

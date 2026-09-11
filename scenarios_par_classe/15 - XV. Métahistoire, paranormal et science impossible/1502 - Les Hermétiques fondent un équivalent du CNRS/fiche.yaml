@@ -49,11 +49,11 @@ lieux_divergence:
   longitude: 9.19
 entites:
   personnages:
-  - François Ier
-  - Guillaume Budé
-  - Jean Thenaud
-  - Isaac Casaubon
-  - Jean-Baptiste Colbert
+  - francois-ier
+  - guillaume-bude
+  - jean-thenaud
+  - isaac-casaubon
+  - jean-baptiste-colbert
 relations:
   variantes: []
   scenarios_apparentes: []

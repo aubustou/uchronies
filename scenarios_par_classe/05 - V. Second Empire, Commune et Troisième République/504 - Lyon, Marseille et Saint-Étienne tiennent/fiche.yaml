@@ -38,11 +38,11 @@ classement:
   - tragique
 entites:
   personnages:
-  - Adolphe Thiers
-  - Auguste Blanqui
-  - Gaston Crémieux
-  - Otto von Bismarck
-  - Patrice de Mac Mahon
+  - adolphe-thiers
+  - auguste-blanqui
+  - gaston-cremieux
+  - otto-von-bismarck
+  - patrice-de-mac-mahon
 editorial:
   question_centrale: Une République peut-elle rester une lorsqu'elle doit négocier durablement avec ses grandes villes ?
   singularite: La divergence tient à la continuité d'un réseau télégraphique et ferroviaire, non à une victoire militaire des communards.

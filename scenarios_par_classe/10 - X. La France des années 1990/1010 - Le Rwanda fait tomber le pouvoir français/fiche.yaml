@@ -6,9 +6,9 @@ resume: Des documents et témoignages révèlent publiquement l’étendue des r
 date_divergence: '1994'
 entites:
   personnages:
-  - François Mitterrand
-  - Paul Kagame
-  - Juvénal Habyarimana
+  - francois-mitterrand
+  - paul-kagame
+  - juvenal-habyarimana
 precision_date: annee
 source_idee:
   type: originale

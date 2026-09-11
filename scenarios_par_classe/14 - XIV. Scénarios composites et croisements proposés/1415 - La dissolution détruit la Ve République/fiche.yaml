@@ -6,7 +6,7 @@ resume: La crise parlementaire ouverte en 2024 se prolonge jusqu’à rendre le 
 date_divergence: '2024'
 entites:
   personnages:
-  - Emmanuel Macron
+  - emmanuel-macron
 precision_date: annee
 source_idee:
   type: originale

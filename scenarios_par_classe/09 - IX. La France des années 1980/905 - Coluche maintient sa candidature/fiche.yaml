@@ -6,8 +6,8 @@ resume: Coluche obtient autour de 10 % des voix à la présidentielle de 1981. I
 date_divergence: '1981'
 entites:
   personnages:
-  - Coluche
-  - François Mitterrand
+  - coluche
+  - francois-mitterrand
 precision_date: annee
 source_idee:
   type: originale

@@ -164,7 +164,7 @@ notes_conception: |-
 
   La dernière image doit être celle d'un Texas qui ne paraît plus du tout exotique : un pays que le lecteur a fini par accepter comme aussi normal que le Canada ou le Mexique.
 entites:
-  personnages:
+  personnages_libres:
     - Anson Jones
     - James K. Polk
   organisations:

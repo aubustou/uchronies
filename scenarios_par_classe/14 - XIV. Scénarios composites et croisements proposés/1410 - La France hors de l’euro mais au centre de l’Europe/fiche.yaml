@@ -6,8 +6,8 @@ resume: Maastricht est approuvé, mais la crise monétaire de 1993 contraint Par
 date_divergence: '1992'
 entites:
   personnages:
-  - François Mitterrand
-  - Édouard Balladur
+  - francois-mitterrand
+  - edouard-balladur
 precision_date: annee
 source_idee:
   type: originale

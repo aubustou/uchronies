@@ -31,8 +31,8 @@ notes_conception: |-
   L’Algérie entre dès 1940 dans la contradiction du gaullisme. De Gaulle ne peut présenter ce territoire comme la France tout en maintenant durablement l’inégalité entre citoyens et sujets musulmans.
 entites:
   personnages:
-    - Charles de Gaulle
-    - Philippe Pétain
+    - charles-de-gaulle
+    - philippe-petain
 publication:
   format: premisse
   statut: a_developper

@@ -6,7 +6,7 @@ resume: Versailles ne peut reprendre Paris et la Commune ne peut conquérir la F
 date_divergence: '1871'
 entites:
   personnages:
-  - Adolphe Thiers
+  - adolphe-thiers
 precision_date: annee
 source_idee:
   type: originale

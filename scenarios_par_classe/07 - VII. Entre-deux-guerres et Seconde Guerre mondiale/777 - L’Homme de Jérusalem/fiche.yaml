@@ -33,7 +33,8 @@ notes_conception: |-
   La Syrie et le Liban doivent obtenir des engagements d’indépendance plus précis et plus difficiles à reprendre. L’effet se propage vers le Maghreb et l’Indochine : les adversaires de l’ordre colonial disposent d’un précédent signé par la France libre elle-même. De Gaulle découvre ainsi la décolonisation comme problème de souveraineté quinze ans avant l’Algérie.
 entites:
   personnages:
-    - Charles de Gaulle
+    - charles-de-gaulle
+  personnages_libres:
     - François Coulet
 publication:
   format: premisse

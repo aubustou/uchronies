@@ -343,8 +343,9 @@ notes_conception: |-
   C’était bien lui.
 entites:
   personnages:
+    - joseph-darnand
+  personnages_libres:
     - Albert Roche
-    - Joseph Darnand
 publication:
   format: premisse
   statut: a_developper

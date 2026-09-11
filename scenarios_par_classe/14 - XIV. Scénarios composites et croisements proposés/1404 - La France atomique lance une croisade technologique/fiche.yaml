@@ -6,8 +6,8 @@ resume: 'Après avoir obtenu l’arme nucléaire en 1940, la France victorieuse 
 date_divergence: '1960'
 entites:
   personnages:
-  - Frédéric Joliot-Curie
-  - Père Joseph
+  - frederic-joliot-curie
+  - pere-joseph
 precision_date: annee
 source_idee:
   type: originale

@@ -6,11 +6,11 @@ resume: Sans Jeanne d’Arc ni campagne de Yolande d’Anjou, Henri VI devient r
 date_divergence: '1429'
 entites:
   personnages:
-  - Jeanne d’Arc
-  - Charles VII
-  - Yolande d’Aragon
-  - Henri VI
-  - Philippe le Bon
+  - jeanne-d-arc
+  - charles-vii
+  - yolande-d-aragon
+  - henri-vi
+  - philippe-le-bon
 precision_date: annee
 lieux_divergence:
 - nom: Domrémy-la-Pucelle, France

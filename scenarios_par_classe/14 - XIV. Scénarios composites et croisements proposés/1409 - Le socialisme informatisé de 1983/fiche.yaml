@@ -6,7 +6,7 @@ resume: Mitterrand refuse la rigueur, quitte le système monétaire européen et
 date_divergence: '1983'
 entites:
   personnages:
-  - François Mitterrand
+  - francois-mitterrand
 precision_date: annee
 source_idee:
   type: originale

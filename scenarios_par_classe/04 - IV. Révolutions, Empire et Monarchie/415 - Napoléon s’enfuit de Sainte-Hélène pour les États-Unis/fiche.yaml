@@ -6,7 +6,7 @@ resume: En 1820, un navire américain exfiltre Napoléon de Sainte-Hélène ; l�
 date_divergence: '1820'
 entites:
   personnages:
-  - Napoléon Bonaparte
+  - napoleon-bonaparte
 precision_date: annee
 source_idee:
   type: originale

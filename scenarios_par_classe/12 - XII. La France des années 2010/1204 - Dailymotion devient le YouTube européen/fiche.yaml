@@ -58,12 +58,13 @@ editorial:
     - idee-devenue-institution
 entites:
   personnages:
-    - Arnaud Montebourg
-    - Stéphane Richard
-    - Fleur Pellerin
+    - arnaud-montebourg
+    - stephane-richard
+    - fleur-pellerin
+    - thierry-fremaux
+  personnages_libres:
     - Aïcha El Fassi
     - Caroline Bouchard
-    - Thierry Frémaux
     - Anke Rehberg
 relations:
   variantes: []

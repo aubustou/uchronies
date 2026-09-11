@@ -1,0 +1,8 @@
+schema_version: 1
+slug: napoleon-iii
+nom: Napoléon III
+alias:
+- Louis-Napoléon Bonaparte
+fictif: false
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Napoléon_III

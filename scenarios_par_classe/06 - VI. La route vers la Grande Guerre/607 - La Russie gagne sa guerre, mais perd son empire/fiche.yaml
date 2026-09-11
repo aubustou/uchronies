@@ -9,8 +9,8 @@ resume: >-
 date_divergence: '1916-06-07'
 entites:
   personnages:
-  - Alexeï Broussilov
-  - Nicolas II
+  - alexei-broussilov
+  - nicolas-ii
 precision_date: jour
 lieux_divergence:
 - nom: Kovel, Volhynie (Ukraine actuelle)

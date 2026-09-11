@@ -6,8 +6,8 @@ resume: Convaincu que la dépendance au gaz russe menace l’Europe, le chanceli
 date_divergence: '2005'
 entites:
   personnages:
-  - Gerhard Schröder
-  - Vladimir Poutine
+  - gerhard-schroder
+  - vladimir-poutine
 precision_date: annee
 source_idee:
   type: originale

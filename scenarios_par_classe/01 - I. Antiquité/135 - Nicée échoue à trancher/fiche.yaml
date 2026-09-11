@@ -6,9 +6,9 @@ resume: Le concile de Nicée ne parvient pas à fixer une doctrine commune.
 date_divergence: '0325'
 entites:
   personnages:
-  - Arius
-  - Athanase d’Alexandrie
-  - Constantin Ier
+  - arius
+  - athanase-d-alexandrie
+  - constantin-ier
 precision_date: annee
 source_idee:
   type: originale

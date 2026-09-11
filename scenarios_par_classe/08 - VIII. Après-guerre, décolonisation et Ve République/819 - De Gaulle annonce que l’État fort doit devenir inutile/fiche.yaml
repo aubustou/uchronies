@@ -6,7 +6,7 @@ resume: La Ve République est conçue dès 1958 comme un régime transitoire qui
 date_divergence: '1958'
 entites:
   personnages:
-  - Charles de Gaulle
+  - charles-de-gaulle
 precision_date: annee
 source_idee:
   type: originale

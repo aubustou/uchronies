@@ -6,7 +6,7 @@ resume: Louis XIV décide que les enfants de la noblesse doivent être formés a
 date_divergence: '1682'
 entites:
   personnages:
-  - Louis XIV
+  - louis-xiv
 precision_date: annee
 lieux_divergence:
 - nom: Château de Versailles, France

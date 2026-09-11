@@ -6,8 +6,8 @@ resume: Les départements deviennent de véritables États régionaux, dotés de
 date_divergence: '1793'
 entites:
   personnages:
-  - Jacques Pierre Brissot
-  - Maximilien Robespierre
+  - jacques-pierre-brissot
+  - maximilien-robespierre
 precision_date: annee
 source_idee:
   type: originale

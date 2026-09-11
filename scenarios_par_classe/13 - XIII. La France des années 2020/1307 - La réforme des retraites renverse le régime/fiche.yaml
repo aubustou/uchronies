@@ -6,8 +6,8 @@ resume: En 2023, la réforme provoque une grève générale durable. Raffineries
 date_divergence: '2023'
 entites:
   personnages:
-  - Emmanuel Macron
-  - Élisabeth Borne
+  - emmanuel-macron
+  - elisabeth-borne
 precision_date: annee
 source_idee:
   type: originale

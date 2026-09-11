@@ -6,7 +6,7 @@ resume: Face à l’effondrement bancaire, Sarkozy instaure une économie dirig�
 date_divergence: '2008'
 entites:
   personnages:
-  - Nicolas Sarkozy
+  - nicolas-sarkozy
 precision_date: annee
 source_idee:
   type: originale

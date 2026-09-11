@@ -6,8 +6,8 @@ resume: Les compromis échouent et les affrontements entre indépendantistes kan
 date_divergence: '1984'
 entites:
   personnages:
-  - Jean-Marie Tjibaou
-  - Jacques Lafleur
+  - jean-marie-tjibaou
+  - jacques-lafleur
 precision_date: annee
 lieux_divergence:
 - nom: Nouméa, Nouvelle-Calédonie

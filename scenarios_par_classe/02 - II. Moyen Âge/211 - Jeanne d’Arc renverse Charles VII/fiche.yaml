@@ -75,13 +75,14 @@ editorial:
   - naissances-alternatives-de-la-france
 entites:
   personnages:
-  - Jeanne d’Arc
-  - Charles VII
+  - jeanne-d-arc
+  - charles-vii
+  - arthur-de-richemont
+  - jean-de-dunois
+  - philippe-le-bon
+  - louis-xi
+  personnages_libres:
   - Guillaume de Flavy
-  - Arthur de Richemont
-  - Jean de Dunois
-  - Philippe le Bon
-  - Louis XI
 relations:
   variantes: []
   scenarios_apparentes: []

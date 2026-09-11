@@ -6,7 +6,7 @@ resume: La dissuasion française devient le point de départ de l’intégration
 date_divergence: '1962'
 entites:
   personnages:
-  - Charles de Gaulle
+  - charles-de-gaulle
 precision_date: annee
 source_idee:
   type: originale

@@ -6,7 +6,7 @@ resume: En 2006, le naufrage du porte-avions Charles-de-Gaulle pousse la France 
 date_divergence: '2006'
 entites:
   personnages:
-  - Charles de Gaulle
+  - charles-de-gaulle
 precision_date: annee
 source_idee:
   type: originale

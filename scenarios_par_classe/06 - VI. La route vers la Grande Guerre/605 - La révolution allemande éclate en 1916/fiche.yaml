@@ -8,20 +8,20 @@ resume: Le 18 septembre 1916, des marins de Wilhelmshaven refusent de tirer sur 
 date_divergence: '1916-09-18'
 entites:
   personnages:
-  - Guillaume II
-  - Karl Liebknecht
-  - Rosa Luxemburg
-  - Hugo Haase
-  - Friedrich Ebert
-  - Paul von Hindenburg
-  - Erich Ludendorff
-  - Louis III de Bavière
-  - Rudolf Hilferding
-  - Aristide Briand
-  - Raymond Poincaré
-  - Albert Thomas
-  - Georges Clemenceau
-  - Nicolas II
+  - guillaume-ii
+  - karl-liebknecht
+  - rosa-luxemburg
+  - hugo-haase
+  - friedrich-ebert
+  - paul-von-hindenburg
+  - erich-ludendorff
+  - louis-iii-de-baviere
+  - rudolf-hilferding
+  - aristide-briand
+  - raymond-poincare
+  - albert-thomas
+  - georges-clemenceau
+  - nicolas-ii
 precision_date: jour
 source_idee:
   type: originale

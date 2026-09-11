@@ -6,9 +6,9 @@ resume: Le 7 mai 1794, la Convention soustrait Lavoisier à la guillotine pour o
 date_divergence: '1794-05-07'
 entites:
   personnages:
-  - Antoine Lavoisier
-  - Maximilien Robespierre
-  - Napoléon Bonaparte
+  - antoine-lavoisier
+  - maximilien-robespierre
+  - napoleon-bonaparte
 precision_date: jour
 lieux_divergence:
 - nom: Manège des Tuileries, Paris, France

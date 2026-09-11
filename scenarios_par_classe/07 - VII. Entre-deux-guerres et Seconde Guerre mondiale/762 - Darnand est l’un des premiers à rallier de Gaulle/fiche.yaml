@@ -40,8 +40,8 @@ classement:
   periode: Entre-deux-guerres et Seconde Guerre mondiale
 entites:
   personnages:
-  - Joseph Darnand
-  - Charles de Gaulle
+  - joseph-darnand
+  - charles-de-gaulle
 relations:
   variantes: []
   scenarios_apparentes: []

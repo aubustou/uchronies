@@ -22,9 +22,9 @@ classement:
   periode: Moyen Âge
 entites:
   personnages:
-  - Louis le Pieux
-  - Jacob de Kiev
-  - Agobard de Lyon
+  - louis-le-pieux
+  - jacob-de-kiev
+  - agobard-de-lyon
 relations:
   variantes: []
   scenarios_apparentes: []

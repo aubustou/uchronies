@@ -6,8 +6,8 @@ resume: La guerre en Ukraine convainc Paris que la production militaire privée 
 date_divergence: '2022'
 entites:
   personnages:
-  - Emmanuel Macron
-  - Volodymyr Zelensky
+  - emmanuel-macron
+  - volodymyr-zelensky
 precision_date: annee
 source_idee:
   type: originale

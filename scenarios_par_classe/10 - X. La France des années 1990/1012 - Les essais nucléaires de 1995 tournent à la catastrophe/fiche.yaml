@@ -6,7 +6,7 @@ resume: Un essai à Mururoa provoque une fuite radioactive ou un effondrement g�
 date_divergence: '1995'
 entites:
   personnages:
-  - Jacques Chirac
+  - jacques-chirac
 precision_date: annee
 lieux_divergence:
 - nom: Mururoa, Polynésie française

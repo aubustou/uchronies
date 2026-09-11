@@ -6,8 +6,8 @@ resume: Marine Le Pen remporte la présidentielle mais échoue aux législatives
 date_divergence: '2022'
 entites:
   personnages:
-  - Marine Le Pen
-  - Emmanuel Macron
+  - marine-le-pen
+  - emmanuel-macron
 precision_date: annee
 source_idee:
   type: originale

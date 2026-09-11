@@ -6,8 +6,8 @@ resume: Jésus fait de la piété filiale, de l'exemple moral du gouvernant et d
 date_divergence: '0030'
 entites:
   personnages:
-  - Jésus
-  - Confucius
+  - jesus
+  - confucius
 precision_date: annee
 lieux_divergence:
 - nom: Capharnaüm, Palestine

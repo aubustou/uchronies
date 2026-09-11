@@ -6,9 +6,9 @@ resume: Louise Michel, Nathalie Lemel, Élisabeth Dmitrieff et l’Union des fem
 date_divergence: '1871'
 entites:
   personnages:
-  - Louise Michel
-  - Nathalie Lemel
-  - Élisabeth Dmitrieff
+  - louise-michel
+  - nathalie-lemel
+  - elisabeth-dmitrieff
 precision_date: annee
 source_idee:
   type: originale

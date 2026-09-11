@@ -6,8 +6,8 @@ resume: En 1898, agissant sur ordre de la IIIe République, Jean-Baptiste Marcha
 date_divergence: '1898'
 entites:
   personnages:
-  - Jean-Baptiste Marchand
-  - Herbert Kitchener
+  - jean-baptiste-marchand
+  - herbert-kitchener
 precision_date: annee
 lieux_divergence:
 - nom: Fachoda (Kodok, Soudan du Sud)

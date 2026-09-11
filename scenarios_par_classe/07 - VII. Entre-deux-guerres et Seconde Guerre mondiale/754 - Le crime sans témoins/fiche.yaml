@@ -34,16 +34,16 @@ classement:
   - ambigue
 entites:
   personnages:
-  - Adolf Hitler
-  - Joseph Staline
-  - Georgui Joukov
-  - Viatcheslav Molotov
-  - Lavrenti Beria
-  - Georgui Malenkov
-  - Winston Churchill
-  - Franklin D. Roosevelt
-  - Harry S. Truman
-  - Heinrich Himmler
+  - adolf-hitler
+  - joseph-staline
+  - georgui-joukov
+  - viatcheslav-molotov
+  - lavrenti-beria
+  - georgui-malenkov
+  - winston-churchill
+  - franklin-d-roosevelt
+  - harry-s-truman
+  - heinrich-himmler
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -34,8 +34,9 @@ classement:
   - pessimiste
 entites:
   personnages:
-  - Emmanuel Macron
-  - Sébastien Lecornu
+  - emmanuel-macron
+  - sebastien-lecornu
+  personnages_libres:
   - Nora Borel
   - Étienne Lemaire
   - Hélène Varin

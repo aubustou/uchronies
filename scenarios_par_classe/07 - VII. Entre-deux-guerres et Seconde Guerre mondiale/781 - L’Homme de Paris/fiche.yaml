@@ -41,8 +41,8 @@ notes_conception: |-
   Le 18 Juin peut encore avoir lieu depuis Londres, mais n’a plus la même fonction : les Français ont déjà vu de Gaulle combattre. Le mythe national devient celui d’une capitale sacrifiée avant l’armistice. Il faut aussi résister à la tentation de tuer ou d’arrêter de Gaulle : l’Homme de Paris doit survivre à Paris et emporter cette légitimité avec lui.
 entites:
   personnages:
-    - Charles de Gaulle
-    - Paul Reynaud
+    - charles-de-gaulle
+    - paul-reynaud
 publication:
   format: premisse
   statut: a_developper

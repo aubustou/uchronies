@@ -44,12 +44,12 @@ editorial:
     - confederation-instable
 entites:
   personnages:
-    - Jean-Baptiste Colbert
-    - Louis XIV
-    - Jean Talon
-    - Toussaint Louverture
-    - Napoléon Bonaparte
-    - Charles de Gaulle
+    - jean-baptiste-colbert
+    - louis-xiv
+    - jean-talon
+    - toussaint-louverture
+    - napoleon-bonaparte
+    - charles-de-gaulle
 relations:
   variantes: []
   scenarios_apparentes: []

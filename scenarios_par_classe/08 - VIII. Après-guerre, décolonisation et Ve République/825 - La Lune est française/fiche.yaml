@@ -41,14 +41,15 @@ relations:
   scenarios_apparentes: []
 entites:
   personnages:
-  - Charles de Gaulle
-  - Pierre Messmer
-  - Pierre Auger
-  - Georges Pompidou
-  - Jean-Loup Chrétien
+  - charles-de-gaulle
+  - pierre-messmer
+  - pierre-auger
+  - georges-pompidou
+  - jean-loup-chretien
+  - herge
+  personnages_libres:
   - Marc Delorme
   - Anne-Marie Soubeyran
-  - Hergé
 editorial:
   question_centrale: >-
     Une puissance moyenne peut-elle prouver son indépendance sans reproduire, au sol, les asymétries qu’elle prétend dépasser dans le ciel ?

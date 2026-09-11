@@ -8,9 +8,6 @@ precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-entites:
-  personnages:
-  - Jésus
 publication:
   format: scenario
   statut: publie
@@ -66,11 +63,17 @@ lieux_divergence:
   longitude: 35.21633
 entites:
   personnages:
+  - pierre
+  - marie-de-magdala
+  - jacques-fils-de-zebedee
+  - paul-de-tarse
+  personnages_libres:
   - Iôanna (Jean l’Apôtre)
-  - Simon Pierre
-  - Marie de Magdala
-  - Jacques, fils de Zébédée
-  - Paul de Tarse
+  - Damaris d’Éphèse
+  - Eutychia d’Éphèse
+  - Émilie Richaud
+  personnages_libres:
+  - Iôanna (Jean l’Apôtre)
   - Damaris d’Éphèse
   - Eutychia d’Éphèse
   - Émilie Richaud

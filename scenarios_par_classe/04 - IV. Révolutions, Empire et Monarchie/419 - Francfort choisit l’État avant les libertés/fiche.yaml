@@ -6,7 +6,7 @@ resume: En 1848, les libéraux allemands acceptent une unification autoritaire s
 date_divergence: '1848'
 entites:
   personnages:
-  - Frédéric-Guillaume IV
+  - frederic-guillaume-iv
 precision_date: annee
 source_idee:
   type: originale

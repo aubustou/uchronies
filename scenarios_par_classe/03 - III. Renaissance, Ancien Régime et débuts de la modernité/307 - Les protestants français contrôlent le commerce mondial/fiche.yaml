@@ -29,11 +29,11 @@ lieux_divergence:
     longitude: 2.1204
 entites:
   personnages:
-    - Henri IV
-    - Louis XIV
-    - Jean-Baptiste Colbert
-    - Jean-Baptiste Colbert de Seignelay
-    - Abraham Duquesne
+    - henri-iv
+    - louis-xiv
+    - jean-baptiste-colbert
+    - jean-baptiste-colbert-de-seignelay
+    - abraham-duquesne
 publication:
   format: scenario
   statut: publie

@@ -10,13 +10,13 @@ lieux_divergence:
   longitude: 2.3522
 entites:
   personnages:
-  - Jacques Chirac
-  - Alain Juppé
-  - Philippe Séguin
-  - Lionel Jospin
-  - Nicole Notat
-  - Louis Viannet
-  - Marc Blondel
+  - jacques-chirac
+  - alain-juppe
+  - philippe-seguin
+  - lionel-jospin
+  - nicole-notat
+  - louis-viannet
+  - marc-blondel
 precision_date: jour
 source_idee:
   type: originale

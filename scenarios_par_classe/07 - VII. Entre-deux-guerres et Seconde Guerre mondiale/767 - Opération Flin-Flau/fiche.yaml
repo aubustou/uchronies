@@ -357,9 +357,9 @@ lieux_divergence:
     longitude: 1.2611
 entites:
   personnages:
-    - Georges Guingouin
-    - Helmut Kämpfe
-    - Charles de Gaulle
+    - georges-guingouin
+    - helmut-kampfe
+    - charles-de-gaulle
 publication:
   format: scenario
   statut: publie

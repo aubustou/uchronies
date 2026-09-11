@@ -6,8 +6,8 @@ resume: Vainqueur aux Champs Catalauniques, Attila installe sa cour en Gaule du 
 date_divergence: '451'
 entites:
   personnages:
-  - Attila
-  - Aetius
+  - attila
+  - aetius
 precision_date: annee
 source_idee:
   type: originale

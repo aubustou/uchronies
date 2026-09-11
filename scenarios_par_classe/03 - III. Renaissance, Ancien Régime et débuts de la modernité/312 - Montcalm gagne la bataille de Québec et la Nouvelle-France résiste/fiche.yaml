@@ -6,9 +6,9 @@ resume: Montcalm gagne la bataille de Québec et la Nouvelle-France résiste.
 date_divergence: '1759'
 entites:
   personnages:
-  - Louis-Joseph de Montcalm
-  - James Wolfe
-  - Louis XV
+  - louis-joseph-de-montcalm
+  - james-wolfe
+  - louis-xv
 precision_date: annee
 lieux_divergence:
 - nom: Québec, Canada

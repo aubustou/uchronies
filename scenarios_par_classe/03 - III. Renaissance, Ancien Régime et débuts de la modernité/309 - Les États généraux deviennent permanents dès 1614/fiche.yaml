@@ -6,7 +6,7 @@ resume: Louis XIII ne les dissout pas réellement. Une assemblée consultative d
 date_divergence: '1614'
 entites:
   personnages:
-  - Louis XIII
+  - louis-xiii
 precision_date: annee
 source_idee:
   type: originale

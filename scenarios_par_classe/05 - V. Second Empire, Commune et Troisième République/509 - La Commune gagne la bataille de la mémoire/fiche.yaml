@@ -43,16 +43,16 @@ classement:
   - tragique
 entites:
   personnages:
-  - Adolphe Thiers
-  - Charles Longuet
-  - Eugène Varlin
-  - Jean Allemane
-  - Karl Marx
-  - Louise Michel
-  - Nathalie Lemel
-  - Patrice de Mac Mahon
-  - Prosper-Olivier Lissagaray
-  - Victor Hugo
+  - adolphe-thiers
+  - charles-longuet
+  - eugene-varlin
+  - jean-allemane
+  - karl-marx
+  - louise-michel
+  - nathalie-lemel
+  - patrice-de-mac-mahon
+  - prosper-olivier-lissagaray
+  - victor-hugo
 editorial:
   question_centrale: Qu’est-ce qu’une République peut encore dissimuler lorsque les vaincus ont conservé leurs propres preuves ?
   singularite: La Commune reste militairement vaincue ; la bifurcation tient à la circulation précoce de doubles, de listes et de témoignages vérifiables.

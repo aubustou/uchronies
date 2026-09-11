@@ -6,9 +6,9 @@ resume: Le concile d’Éphèse consacre la doctrine de Nestorius.
 date_divergence: '0431'
 entites:
   personnages:
-  - Nestorius
-  - Cyrille d’Alexandrie
-  - Théodose II
+  - nestorius
+  - cyrille-d-alexandrie
+  - theodose-ii
 precision_date: annee
 source_idee:
   type: originale

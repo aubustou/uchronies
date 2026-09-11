@@ -6,7 +6,7 @@ resume: Arrêté en 1940, Jean Moulin accepte de jouer un double jeu pour le ren
 date_divergence: '1943'
 entites:
   personnages:
-  - Jean Moulin
+  - jean-moulin
 precision_date: annee
 source_idee:
   type: originale

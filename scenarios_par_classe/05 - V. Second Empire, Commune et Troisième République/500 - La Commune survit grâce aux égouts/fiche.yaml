@@ -6,8 +6,8 @@ resume: Les communards transforment le réseau souterrain en infrastructure mili
 date_divergence: '1871'
 entites:
   personnages:
-  - Adolphe Thiers
-  - Otto von Bismarck
+  - adolphe-thiers
+  - otto-von-bismarck
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France

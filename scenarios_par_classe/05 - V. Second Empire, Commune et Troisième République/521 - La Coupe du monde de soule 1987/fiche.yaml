@@ -253,7 +253,7 @@ classement:
   - ambigue
   - epique
 entites:
-  personnages:
+  personnages_libres:
   - Paschal Grousset
 relations:
   variantes: []

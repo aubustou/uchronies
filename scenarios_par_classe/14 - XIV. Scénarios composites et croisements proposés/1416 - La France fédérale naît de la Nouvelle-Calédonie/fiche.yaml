@@ -6,8 +6,8 @@ resume: Le 13 mai 2024, Paris suspend le dégel du corps électoral et négocie 
 date_divergence: '2024-05-13'
 entites:
   personnages:
-  - Emmanuel Macron
-  - Christian Tein
+  - emmanuel-macron
+  - christian-tein
 precision_date: jour
 source_idee:
   type: originale

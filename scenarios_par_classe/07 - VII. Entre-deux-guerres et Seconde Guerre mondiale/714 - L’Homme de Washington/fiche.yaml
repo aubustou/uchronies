@@ -6,9 +6,9 @@ resume: Dès juillet 1940, Roosevelt reconnaît De Gaulle comme le représentant
 date_divergence: 1940-06
 entites:
   personnages:
-  - Franklin D. Roosevelt
-  - Charles de Gaulle
-  - Jean Monnet
+  - franklin-d-roosevelt
+  - charles-de-gaulle
+  - jean-monnet
 precision_date: mois
 source_idee:
   type: originale

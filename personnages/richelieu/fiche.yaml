@@ -1,0 +1,8 @@
+schema_version: 1
+slug: richelieu
+nom: Richelieu
+alias:
+- Armand Jean du Plessis, cardinal de Richelieu
+fictif: false
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Cardinal_de_Richelieu

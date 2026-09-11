@@ -6,14 +6,15 @@ resume: Le 3 juillet 1673, Marquette et Jolliet rencontrent sur le Mississippi u
 date_divergence: '1673-07-03'
 entites:
   personnages:
-  - Jacques Marquette
-  - Louis Jolliet
+  - jacques-marquette
+  - louis-jolliet
+  - rene-robert-cavelier-de-la-salle
+  - kangxi
+  personnages_libres:
   - Zhang Meilan
   - Meskwa
   - Lin Qiaoyu
   - Chen Mingde
-  - René-Robert Cavelier de La Salle
-  - Kangxi
 precision_date: jour
 source_idee:
   type: originale

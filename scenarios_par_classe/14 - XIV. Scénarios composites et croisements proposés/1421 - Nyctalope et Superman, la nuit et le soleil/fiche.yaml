@@ -73,7 +73,7 @@ classement:
   - epique
   - ambigue
 entites:
-  personnages:
+  personnages_libres:
   - Jean de La Hire
   - Léo Saint-Clair
   - Superman

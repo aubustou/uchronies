@@ -6,8 +6,9 @@ resume: En 2000, la France a conservé le niveau de vie, les techniques et les s
 date_divergence: '1992'
 entites:
   personnages:
-  - Jean Monnet
-  - Charles de Gaulle
+  - jean-monnet
+  - charles-de-gaulle
+  personnages_libres:
   - Hélène Laborde
   - Luc Morel
   - Nadia Gacem

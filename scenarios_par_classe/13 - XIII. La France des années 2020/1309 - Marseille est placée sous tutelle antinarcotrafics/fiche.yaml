@@ -6,8 +6,8 @@ resume: Une série d’assassinats, de corruptions et d’attentats conduit l’
 date_divergence: '2023'
 entites:
   personnages:
-  - Emmanuel Macron
-  - Benoît Payan
+  - emmanuel-macron
+  - benoit-payan
 precision_date: annee
 lieux_divergence:
 - nom: Marseille, France

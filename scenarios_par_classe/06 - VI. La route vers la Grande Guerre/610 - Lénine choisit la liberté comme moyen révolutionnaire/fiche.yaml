@@ -6,7 +6,7 @@ resume: Après Octobre, les bolcheviks renoncent au parti unique et misent sur l
 date_divergence: '1917'
 entites:
   personnages:
-  - Vladimir Ilitch Lénine
+  - vladimir-ilitch-lenine
 precision_date: annee
 source_idee:
   type: originale

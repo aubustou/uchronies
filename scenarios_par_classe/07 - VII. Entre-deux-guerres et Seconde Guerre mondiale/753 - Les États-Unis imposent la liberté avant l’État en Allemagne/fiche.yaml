@@ -6,7 +6,7 @@ resume: Après 1945, les Alliés privilégient communes, coopératives, syndicat
 date_divergence: '1945'
 entites:
   personnages:
-  - Harry S. Truman
+  - harry-s-truman
 precision_date: annee
 source_idee:
   type: originale

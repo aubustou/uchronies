@@ -6,7 +6,7 @@ resume: Ronsard réhabilite les dieux antiques et locaux comme manifestations pa
 date_divergence: '1550'
 entites:
   personnages:
-  - Pierre de Ronsard
+  - pierre-de-ronsard
 precision_date: annee
 source_idee:
   type: originale

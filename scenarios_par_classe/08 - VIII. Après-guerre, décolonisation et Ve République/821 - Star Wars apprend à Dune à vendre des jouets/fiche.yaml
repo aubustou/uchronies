@@ -46,14 +46,14 @@ editorial:
   - imitation-de-l-adversaire
 entites:
   personnages:
-  - Michel Seydoux
-  - Alejandro Jodorowsky
-  - Jean Giraud (Moebius)
-  - Chris Foss
-  - H. R. Giger
-  - Dan O'Bannon
-  - Frank Herbert
-  - George Lucas
+  - michel-seydoux
+  - alejandro-jodorowsky
+  - jean-giraud-moebius
+  - chris-foss
+  - h-r-giger
+  - dan-o-bannon
+  - frank-herbert
+  - george-lucas
 relations:
   variantes: []
   scenarios_apparentes: []

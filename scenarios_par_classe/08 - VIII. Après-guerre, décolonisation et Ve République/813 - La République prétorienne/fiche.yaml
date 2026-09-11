@@ -17,13 +17,13 @@ lieux_divergence:
   longitude: 2.3297
 entites:
   personnages:
-  - Michel Debré
-  - Charles de Gaulle
-  - Pierre Guillaumat
-  - Georges Pompidou
-  - Alain Poher
-  - François Mitterrand
-  - Jacques Chirac
+  - michel-debre
+  - charles-de-gaulle
+  - pierre-guillaumat
+  - georges-pompidou
+  - alain-poher
+  - francois-mitterrand
+  - jacques-chirac
 publication:
   format: scenario
   statut: publie

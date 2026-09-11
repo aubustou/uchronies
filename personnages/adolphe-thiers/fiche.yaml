@@ -1,0 +1,9 @@
+schema_version: 1
+slug: adolphe-thiers
+nom: Adolphe Thiers
+fictif: false
+qualite: Historien et homme d'État, chef du pouvoir exécutif puis président de la République
+naissance: '1797-04-15'
+mort: '1877-09-03'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Adolphe_Thiers

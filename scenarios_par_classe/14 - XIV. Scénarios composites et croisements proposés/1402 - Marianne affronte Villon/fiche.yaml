@@ -6,7 +6,7 @@ resume: 'L’intelligence artificielle républicaine découvre qu’un immortel 
 date_divergence: '2026'
 entites:
   personnages:
-  - François Villon
+  - francois-villon
 precision_date: annee
 source_idee:
   type: originale

@@ -22,8 +22,9 @@ classement:
   periode: Moyen Âge
 entites:
   personnages:
+  - louis-ix
+  personnages_libres:
   - Jacob de Béziers
-  - Louis IX
 relations:
   variantes: []
   scenarios_apparentes: []

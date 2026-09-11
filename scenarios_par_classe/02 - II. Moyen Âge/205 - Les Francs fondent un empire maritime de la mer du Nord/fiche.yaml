@@ -6,10 +6,10 @@ resume: 'Les Francs saliens se tournent vers la mer du Nord : les futurs Pays-Ba
 date_divergence: '464'
 entites:
   personnages:
-  - Childéric Ier
-  - Aegidius
-  - Clovis Ier
-  - Syagrius
+  - childeric-ier
+  - aegidius
+  - clovis-ier
+  - syagrius
 precision_date: annee
 lieux_divergence:
 - nom: Boulogne-sur-Mer (Gesoriacum, France)

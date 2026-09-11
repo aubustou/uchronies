@@ -346,10 +346,11 @@ notes_conception: |-
   C’est précisément pour cette raison que tout le monde l’appelle autrement.
 entites:
   personnages:
-    - Charles de Gaulle
+    - charles-de-gaulle
+    - ho-chi-minh
+  personnages_libres:
     - Tchang Kaï-chek
     - Georges Catroux
-    - Hô Chi Minh
 publication:
   format: premisse
   statut: a_developper

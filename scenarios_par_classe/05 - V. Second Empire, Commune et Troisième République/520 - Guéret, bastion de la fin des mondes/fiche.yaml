@@ -82,7 +82,8 @@ editorial:
   - centre-contre-peripherie
 entites:
   personnages:
-  - Sylvain Durif
+  - sylvain-durif
+  personnages_libres:
   - Étienne Besse
   - Mireille Chabrol
   - Denise Chabrol

@@ -31,7 +31,8 @@ notes_conception: |-
   L’après-guerre doit être constitutionnel. Un mouvement qui a passé quatre années à représenter la République devant les républiques latino-américaines peut beaucoup moins facilement tolérer l’ambiguïté démocratique du régime provisoire.
 entites:
   personnages:
-    - Charles de Gaulle
+    - charles-de-gaulle
+  personnages_libres:
     - Lázaro Cárdenas
     - René Cassin
 publication:

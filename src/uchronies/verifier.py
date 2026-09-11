@@ -12,6 +12,7 @@ from .site import (
     charge_motifs,
     charge_personnages,
     dossier_couvertures_parcours,
+    erreurs_personnages_libres,
     lit_fiche,
     trouve_scenarios,
     verifie_couvertures_parcours,
@@ -86,6 +87,25 @@ def verifie_vocabulaire_motifs(fiches: list[tuple[Path, dict[str, object]]], mot
                 erreurs.append(
                     f"{fiche}: la sélection du motif {motif.identifiant} exige editorial.motifs: {motif.identifiant}."
                 )
+    if erreurs:
+        raise ValueError("\n".join(erreurs))
+
+
+def verifie_vocabulaire_personnages(
+    fiches: list[tuple[Path, dict[str, object]]],
+    personnages: dict[str, object],
+) -> None:
+    """Refuse les slugs inconnus et les figurants qui reviennent de scénario en scénario."""
+    erreurs: list[str] = []
+    citations: dict[str, list[str]] = {}
+    for fiche, metadata in fiches:
+        entites = metadata.get("entites") or {}
+        for slug in entites.get("personnages", []):
+            if slug not in personnages:
+                erreurs.append(f"{fiche}: entites.personnages cible un personnage inconnu : {slug}.")
+        for libelle in entites.get("personnages_libres", []):
+            citations.setdefault(str(libelle), []).append(str(metadata["slug"]))
+    erreurs += erreurs_personnages_libres(citations, personnages)
     if erreurs:
         raise ValueError("\n".join(erreurs))
 
@@ -165,8 +185,9 @@ def main() -> None:
         motifs = charge_motifs(source)
     except ValueError as erreur:
         erreurs.append(str(erreur))
+    personnages: dict[str, object] | None = None
     try:
-        charge_personnages(source)
+        personnages = charge_personnages(source)
     except ValueError as erreur:
         erreurs.append(str(erreur))
     try:
@@ -181,6 +202,11 @@ def main() -> None:
         verifie_classement_dossiers(fiches_valides)
     except ValueError as erreur:
         erreurs.append(str(erreur))
+    if personnages is not None:
+        try:
+            verifie_vocabulaire_personnages(fiches_valides, personnages)
+        except ValueError as erreur:
+            erreurs.append(str(erreur))
     if motifs is not None:
         try:
             verifie_vocabulaire_motifs(fiches_valides, motifs)

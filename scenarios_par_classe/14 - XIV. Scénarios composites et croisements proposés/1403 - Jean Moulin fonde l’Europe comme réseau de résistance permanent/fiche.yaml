@@ -6,7 +6,7 @@ resume: Moulin survivant transpose les méthodes clandestines du CNR à la const
 date_divergence: '1943'
 entites:
   personnages:
-  - Jean Moulin
+  - jean-moulin
 precision_date: annee
 source_idee:
   type: originale

@@ -6,7 +6,7 @@ resume: Le 28 mai 1940, le cabinet britannique ouvre la voie à une paix de comp
 date_divergence: '1940-05-28'
 entites:
   personnages:
-  - Adolf Hitler
+  - adolf-hitler
 precision_date: jour
 source_idee:
   type: originale

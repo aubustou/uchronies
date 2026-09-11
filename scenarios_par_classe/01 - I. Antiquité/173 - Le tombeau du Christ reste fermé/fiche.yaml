@@ -11,8 +11,8 @@ lieux_divergence:
   longitude: 35.2137
 entites:
   personnages:
-  - Jésus
-  - Marie de Magdala
+  - jesus
+  - marie-de-magdala
 source_idee:
   type: originale
   auteur: moi

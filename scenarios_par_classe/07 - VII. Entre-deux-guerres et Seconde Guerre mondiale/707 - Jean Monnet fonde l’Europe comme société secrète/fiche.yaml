@@ -6,7 +6,7 @@ resume: Dès les années 1920, Monnet organise un réseau transnational de fonct
 date_divergence: '1943'
 entites:
   personnages:
-  - Jean Monnet
+  - jean-monnet
 precision_date: annee
 source_idee:
   type: originale

@@ -6,8 +6,8 @@ resume: Dès 418, une implantation wisigothique durable en Aquitaine prépare la
 date_divergence: '418'
 entites:
   personnages:
-  - Alaric Ier
-  - Honorius
+  - alaric-ier
+  - honorius
 precision_date: annee
 source_idee:
   type: originale

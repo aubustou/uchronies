@@ -29,7 +29,8 @@ classement:
   tonalites: [ambigue, tragique]
 entites:
   personnages:
-    - Thomas Pesquet
+    - thomas-pesquet
+  personnages_libres:
     - Agnès Bonnet
     - Marisol Reyes
     - Marianne Duclos

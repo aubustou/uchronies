@@ -6,7 +6,7 @@ resume: En 1789, Louis XVI laisse s’épanouir communes, presse, clubs et élec
 date_divergence: '1789'
 entites:
   personnages:
-  - Louis XVI
+  - louis-xvi
 precision_date: annee
 source_idee:
   type: originale

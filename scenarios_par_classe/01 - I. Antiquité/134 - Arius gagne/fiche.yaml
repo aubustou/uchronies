@@ -6,8 +6,8 @@ resume: Le concile de Nicée consacre la doctrine d’Arius.
 date_divergence: '0325'
 entites:
   personnages:
-  - Arius
-  - Constantin Ier
+  - arius
+  - constantin-ier
 precision_date: annee
 source_idee:
   type: originale

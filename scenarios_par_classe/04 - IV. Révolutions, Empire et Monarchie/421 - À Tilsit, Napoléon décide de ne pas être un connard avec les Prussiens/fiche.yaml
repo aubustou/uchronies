@@ -253,7 +253,8 @@ notes_conception: |-
   **un ancien ennemi qui n’a aucune raison urgente de se venger.**
 entites:
   personnages:
-    - Napoléon Bonaparte
+    - napoleon-bonaparte
+  personnages_libres:
     - Charles-Maurice de Talleyrand-Périgord
     - Frédéric-Guillaume III de Prusse
     - Ludwig Yorck von Wartenburg

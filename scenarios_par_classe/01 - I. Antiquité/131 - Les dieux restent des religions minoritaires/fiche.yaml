@@ -34,11 +34,11 @@ classement:
   - tragique
 entites:
   personnages:
-  - Théodose Ier
-  - Ambroise de Milan
-  - Quintus Aurelius Symmaque
-  - Augustin d’Hippone
-  - Clovis Ier
+  - theodose-ier
+  - ambroise-de-milan
+  - quintus-aurelius-symmaque
+  - augustin-d-hippone
+  - clovis-ier
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -45,10 +45,11 @@ editorial:
   - fin-de-la-mer-libre
 entites:
   personnages:
-  - Lin Mei-yu
-  - Qiao Wen
+  - lin-mei-yu
+  - qiao-wen
+  - rosario-villanueva
+  personnages_libres:
   - Nestor Albano
-  - Rosario Villanueva
   - Leïla Péron
 relations:
   variantes: []

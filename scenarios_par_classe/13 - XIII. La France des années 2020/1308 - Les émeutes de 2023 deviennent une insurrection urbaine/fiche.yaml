@@ -6,7 +6,7 @@ resume: Les violences se prolongent et s’organisent autour d’attaques contre
 date_divergence: '2023'
 entites:
   personnages:
-  - Emmanuel Macron
+  - emmanuel-macron
 precision_date: annee
 source_idee:
   type: originale

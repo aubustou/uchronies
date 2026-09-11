@@ -92,26 +92,26 @@ notes_conception: |-
   En 2029, la France libre est déjà un véritable État mondial : forces, finances, diplomatie, renseignement, médias, réfugiés et réseaux clandestins. Mais elle risque de devenir plus internationale que française, plus militaire que républicaine et plus dépendante de ses alliés qu’elle ne veut l’admettre. Rufo doit faire la guerre tout en affrontant une question sans réponse définitive : libérer la métropole suffit-il à libérer la France ?
 entites:
   personnages:
-  - Alice Rufo
-  - François Hollande
-  - Gabriel Attal
-  - Raphaël Glucksmann
-  - Jean-Luc Mélenchon
-  - HugoDécrypte
-  - Squeezie
-  - Alexandre Astier
-  - Guillaume Meurice
-  - Éric Zemmour
-  - Sophia Chikirou
-  - Pascal Praud
-  - Cyril Hanouna
-  - Geoffroy Lejeune
-  - Alain Soral
-  - Dieudonné
-  - Papacito
-  - Conversano
-  - Antoine Léaument
-  - Tibo InShape
+  - alice-rufo
+  - francois-hollande
+  - gabriel-attal
+  - raphael-glucksmann
+  - jean-luc-melenchon
+  - hugodecrypte
+  - squeezie
+  - alexandre-astier
+  - guillaume-meurice
+  - eric-zemmour
+  - sophia-chikirou
+  - pascal-praud
+  - cyril-hanouna
+  - geoffroy-lejeune
+  - alain-soral
+  - dieudonne
+  - papacito
+  - conversano
+  - antoine-leaument
+  - tibo-inshape
 publication:
   format: scenario
   statut: publie

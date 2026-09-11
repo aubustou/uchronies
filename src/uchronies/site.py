@@ -26,6 +26,8 @@ from PIL import Image
 SOURCE_DIR = Path.cwd() / "scenarios_par_classe"
 SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
 SOURCES_FILENAME = "sources.md"
+PERSONNAGES_DIRNAME = "personnages"
+NOTICE_FILENAME = "notice.md"
 URL_DEPOT = "https://gitlab.com/aubustou-group/uchronies"
 URL_SITE_DEFAUT = "https://aubustou-group.gitlab.io/uchronies"
 MOTIF_SCENARIO_VARIE = re.compile(r"scenario-(\d+)\.md$")
@@ -107,6 +109,9 @@ QUALITE_JAQUETTE_WEBP = 82
 LARGEUR_COUVERTURE_PARCOURS_WEBP = 1200
 QUALITE_COUVERTURE_PARCOURS_WEBP = 80
 NOMS_INTRO_JAQUETTE = ("video-intro.webm", "video-intro.mp4")
+NOMS_PORTRAIT = ("portrait.png", "portrait.jpg", "portrait.jpeg", "portrait.webp")
+LARGEUR_PORTRAIT_WEBP = 480
+QUALITE_PORTRAIT_WEBP = 82
 
 
 @dataclass
@@ -157,6 +162,30 @@ class Motif:
     couverture: str | None = None
 
 
+@dataclass(frozen=True)
+class Personnage:
+    """Personnage documenté du corpus, que les fiches citent par son slug."""
+
+    slug: str
+    nom: str
+    fictif: bool
+    alias: tuple[str, ...] = ()
+    qualite: str | None = None
+    naissance: str | None = None
+    mort: str | None = None
+    inspire_de: str | None = None
+    wikipedia: str | None = None
+    wikidata: str | None = None
+    notice: str | None = None
+    portrait: Path | None = None
+    credit_portrait: str | None = None
+
+    @property
+    def libelles(self) -> tuple[str, ...]:
+        """Tous les libellés qui désignent ce personnage, dont la recherche se sert."""
+        return (self.nom, *self.alias)
+
+
 @dataclass
 class Uchronie:
     identifiant: str
@@ -174,7 +203,8 @@ class Uchronie:
     premisse_complete: str | None
     notes_conception: str | None
     lieux_divergence: list[LieuDivergence]
-    personnages: list[str]
+    personnages: list[Personnage]
+    personnages_libres: list[str]
     scenarios: list[ScenarioDeveloppe]
     sources: str | None
     jaquette: Path | None
@@ -471,6 +501,11 @@ def libelle_date_divergence(date: str, precision: str) -> str:
     return annee
 
 
+def libelle_date(date: str) -> str:
+    """Rend une date ISO en français, sa précision étant déduite de sa forme."""
+    return libelle_date_divergence(date, precision_date(date))
+
+
 def periode_filtre(classe_id: int, annee: int) -> str:
     """Range une uchronie dans la tranche utilisée par les filtres du catalogue."""
     if classe_id >= CLASSE_METAHISTOIRE:
@@ -533,26 +568,86 @@ def charge_motifs(source: Path) -> dict[str, Motif]:
     return resultat
 
 
-def charge_personnages(source: Path) -> dict[str, str]:
-    """Charge les liens Wikipédia des personnages déclarés pour le corpus."""
-    chemin = source.parent / "personnages.yaml"
-    if not chemin.is_file():
-        return {}
+def prochain_portrait(dossier: Path) -> Path | None:
+    """Retourne le portrait déposé dans le dossier d'un personnage, s'il en porte un."""
+    return next((dossier / nom for nom in NOMS_PORTRAIT if (dossier / nom).is_file()), None)
+
+
+def lit_personnage(chemin: Path) -> Personnage:
+    """Lit et valide la fiche d'un personnage, notice comprise."""
     try:
-        contenu = yaml.safe_load(chemin.read_text(encoding="utf-8"))
+        metadata = yaml.safe_load(chemin.read_text(encoding="utf-8"))
     except yaml.YAMLError as erreur:
         raise ValueError(f"{chemin}: YAML invalide.") from erreur
-    validateur = jsonschema.Draft202012Validator(charge_schema(chemin, "personnages.schema.json"))
-    erreurs = list(validateur.iter_errors(contenu))
+    validateur = jsonschema.Draft202012Validator(charge_schema(chemin, "personnage.schema.json"))
+    erreurs = list(validateur.iter_errors(metadata))
     if erreurs:
         raise ValueError(f"{chemin}:\n" + "\n".join(message_erreur_schema(erreur) for erreur in erreurs))
-    resultat: dict[str, str] = {}
-    for entree in contenu:
-        nom = str(entree["nom"])
-        if nom in resultat:
-            raise ValueError(f"{chemin}: personnage dupliqué : {nom}.")
-        resultat[nom] = str(entree["wikipedia"])
-    return resultat
+    slug = str(metadata["slug"])
+    if slug != chemin.parent.name:
+        raise ValueError(f"{chemin}: le slug {slug!r} ne correspond pas au dossier {chemin.parent.name!r}.")
+    liens = metadata.get("liens") or {}
+    notice = chemin.parent / NOTICE_FILENAME
+    portrait = prochain_portrait(chemin.parent)
+    if metadata.get("credit_portrait") and portrait is None:
+        raise ValueError(f"{chemin}: credit_portrait est renseigné mais le dossier n'a pas de portrait.")
+    return Personnage(
+        slug=slug,
+        nom=str(metadata["nom"]),
+        fictif=bool(metadata["fictif"]),
+        alias=tuple(str(alias) for alias in metadata.get("alias", [])),
+        qualite=texte_optionnel(metadata, "qualite"),
+        naissance=texte_optionnel(metadata, "naissance"),
+        mort=texte_optionnel(metadata, "mort"),
+        inspire_de=texte_optionnel(metadata, "inspire_de"),
+        wikipedia=texte_optionnel(liens, "wikipedia"),
+        wikidata=texte_optionnel(liens, "wikidata"),
+        notice=notice.read_text(encoding="utf-8") if notice.is_file() else None,
+        portrait=portrait,
+        credit_portrait=texte_optionnel(metadata, "credit_portrait"),
+    )
+
+
+def charge_personnages(source: Path) -> dict[str, Personnage]:
+    """Charge les fiches de personnages du corpus, indexées par leur slug."""
+    dossier = source.parent / PERSONNAGES_DIRNAME
+    if not dossier.is_dir():
+        return {}
+    personnages: dict[str, Personnage] = {}
+    libelles: dict[str, str] = {}
+    articles: dict[str, str] = {}
+    erreurs: list[str] = []
+    for chemin in sorted(dossier.glob("*/fiche.yaml")):
+        try:
+            personnage = lit_personnage(chemin)
+        except ValueError as erreur:
+            erreurs.append(str(erreur))
+            continue
+        personnages[personnage.slug] = personnage
+        for libelle in personnage.libelles:
+            if libelle in libelles:
+                erreurs.append(f"{chemin}: le libellé {libelle!r} désigne déjà {libelles[libelle]}.")
+                continue
+            libelles[libelle] = personnage.slug
+        # Deux fiches sur le même article Wikipédia sont le même personnage écrit deux fois :
+        # c'est ce que l'ancien référentiel, indexé sur le libellé, ne pouvait pas voir.
+        if personnage.wikipedia:
+            if personnage.wikipedia in articles:
+                erreurs.append(
+                    f"{chemin}: {articles[personnage.wikipedia]} renvoie déjà à {personnage.wikipedia} ; "
+                    "fusionnez les deux fiches et gardez l'autre libellé en alias."
+                )
+            else:
+                articles[personnage.wikipedia] = personnage.slug
+    for personnage in personnages.values():
+        chemin = dossier / personnage.slug / "fiche.yaml"
+        if personnage.inspire_de == personnage.slug:
+            erreurs.append(f"{chemin}: inspire_de ne peut pas s'auto-référencer.")
+        elif personnage.inspire_de and personnage.inspire_de not in personnages:
+            erreurs.append(f"{chemin}: inspire_de cible un personnage inconnu : {personnage.inspire_de}.")
+    if erreurs:
+        raise ValueError("\n".join(erreurs))
+    return personnages
 
 
 def verifie_motifs(uchronies: list[Uchronie], motifs: dict[str, Motif]) -> None:
@@ -577,6 +672,45 @@ def verifie_motifs(uchronies: list[Uchronie], motifs: dict[str, Motif]) -> None:
         raise ValueError("\n".join(erreurs))
 
 
+def erreurs_personnages_libres(
+    citations: dict[str, list[str]],
+    personnages: dict[str, Personnage],
+) -> list[str]:
+    """Refuse le texte libre qui double une fiche ou qui revient d'un scénario à l'autre."""
+    par_libelle = {libelle: personnage for personnage in personnages.values() for libelle in personnage.libelles}
+    erreurs: list[str] = []
+    for libelle, origines in sorted(citations.items()):
+        connu = par_libelle.get(libelle)
+        if connu is not None:
+            erreurs.append(
+                f"{origines[0]}: entites.personnages_libres reprend un personnage documenté : "
+                f"{libelle} doit être cité par son slug {connu.slug}."
+            )
+        elif len(origines) > 1:
+            erreurs.append(
+                f"entites.personnages_libres: {libelle} revient dans {len(origines)} scénarios "
+                f"({', '.join(origines)}) et doit devenir une fiche de personnage."
+            )
+    return erreurs
+
+
+def verifie_personnages(uchronies: list[Uchronie], personnages: dict[str, Personnage]) -> None:
+    """Refuse les figurants récurrents et signale les fiches de personnage inutilisées."""
+    citations: dict[str, list[str]] = {}
+    for uchronie in uchronies:
+        for libelle in uchronie.personnages_libres:
+            citations.setdefault(libelle, []).append(uchronie.slug_editorial)
+    erreurs = erreurs_personnages_libres(citations, personnages)
+    if erreurs:
+        raise ValueError("\n".join(erreurs))
+    cites = {personnage.slug for uchronie in uchronies for personnage in uchronie.personnages}
+    orphelins = sorted(set(personnages) - cites)
+    if orphelins:
+        print(
+            f"Remarque : {len(orphelins)} fiche(s) de personnage citée(s) par aucun scénario : {', '.join(orphelins)}."
+        )
+
+
 def dossier_couvertures_parcours(source: Path) -> Path:
     """Retourne le dossier des PNG sources des couvertures thématiques."""
     return source.parent / "assets" / "parcours"
@@ -599,8 +733,27 @@ def libelle_motif(motif: str, motifs: dict[str, Motif]) -> str:
     return declaration.titre if declaration else motif
 
 
-def charge_uchronie(fiche_path: Path, jaquettes_defaut_dir: Path) -> Uchronie:
+def resout_personnages(
+    entites: dict[str, object], personnages: dict[str, Personnage], fiche_path: Path
+) -> list[Personnage]:
+    """Remplace les slugs cités par les fiches de personnages correspondantes."""
+    resolus: list[Personnage] = []
+    for slug in liste_de_textes(entites, "personnages"):
+        personnage = personnages.get(slug)
+        if personnage is None:
+            raise ValueError(f"{fiche_path}: entites.personnages cible un personnage inconnu : {slug}.")
+        resolus.append(personnage)
+    return resolus
+
+
+def charge_uchronie(
+    fiche_path: Path,
+    jaquettes_defaut_dir: Path,
+    personnages: dict[str, Personnage] | None = None,
+) -> Uchronie:
     """Construit une uchronie à partir d'une fiche déjà validée."""
+    if personnages is None:
+        personnages = charge_personnages(fiche_path.parents[2])
     metadata = lit_fiche(fiche_path.parent)
     verifie_fiche(metadata, fiche_path)
     classe_dossier = fiche_path.parent.parent
@@ -635,7 +788,8 @@ def charge_uchronie(fiche_path: Path, jaquettes_defaut_dir: Path) -> Uchronie:
         if "notes_conception" in metadata
         else None,
         lieux_divergence=lit_lieux_divergence(metadata, fiche_path),
-        personnages=liste_de_textes(entites, "personnages"),
+        personnages=resout_personnages(entites, personnages, fiche_path),
+        personnages_libres=liste_de_textes(entites, "personnages_libres"),
         scenarios=trouve_scenarios(fiche_path.parent),
         sources=(fiche_path.parent / SOURCES_FILENAME).read_text(encoding="utf-8")
         if (fiche_path.parent / SOURCES_FILENAME).is_file()
@@ -674,8 +828,10 @@ def charge_uchronies(source: Path = SOURCE_DIR) -> list[Uchronie]:
     jaquettes_defaut_dir = source.parent / "assets" / "jaquettes-defaut"
     dates_git = dates_publication_git(source)
     dates_ajout = dates_ajout_git(source)
+    personnages = charge_personnages(source)
     uchronies = [
-        charge_uchronie(fiche_path, jaquettes_defaut_dir) for fiche_path in sorted(source.glob("*/*/fiche.yaml"))
+        charge_uchronie(fiche_path, jaquettes_defaut_dir, personnages)
+        for fiche_path in sorted(source.glob("*/*/fiche.yaml"))
     ]
     for uchronie in uchronies:
         # Une entrée absente est un dossier non encore suivi par Git : la date déclarée
@@ -1012,6 +1168,17 @@ def lieux_divergence_vers_html(lieux: list[LieuDivergence]) -> str:
     return f'<span class="fait"><span class="fait-cle">Lieu</span> {" · ".join(elements)}</span>'
 
 
+def noms_personnages(uchronie: Uchronie) -> list[str]:
+    """Les libellés affichés par une fiche : noms retenus, puis figurants sans fiche."""
+    return [personnage.nom for personnage in uchronie.personnages] + list(uchronie.personnages_libres)
+
+
+def libelles_personnages(uchronie: Uchronie) -> list[str]:
+    """Les libellés sur lesquels la recherche d'une fiche porte, alias compris."""
+    alias = [alias for personnage in uchronie.personnages for alias in personnage.alias]
+    return noms_personnages(uchronie) + alias
+
+
 def fond_mappemonde_vers_svg(carte_monde_source: Path) -> str:
     """Projette les contours Natural Earth dans un SVG équirectangulaire."""
     donnees = json.loads(carte_monde_source.read_text(encoding="utf-8"))
@@ -1044,7 +1211,7 @@ def mappemonde_vers_html(uchronies: list[Uchronie], carte_monde_source: Path) ->
             longitude = (lieu.longitude + 180) / 360 * 100
             latitude = (90 - lieu.latitude) / 180 * 100
             recherche = html.escape(f"{uchronie.titre} {uchronie.resume} {lieu.nom}", quote=True)
-            personnages = html.escape(" | ".join(uchronie.personnages), quote=True)
+            personnages = html.escape(" | ".join(libelles_personnages(uchronie)), quote=True)
             etiquette = html.escape(f"{uchronie.titre} — {lieu.nom}", quote=True)
             reperes.append(
                 f'<a class="repere-carte" href="scenarios/{uchronie.slug}.html" '
@@ -1111,6 +1278,7 @@ def navigation_html(prefixe: str, active: str) -> str:
         ("accueil", f"{prefixe}index.html", "Accueil"),
         ("catalogue", f"{prefixe}index.html#catalogue", "Catalogue"),
         ("motifs", f"{prefixe}index.html#motifs", "Motifs"),
+        ("personnages", f"{prefixe}personnages.html", "Personnages"),
         ("atelier", f"{prefixe}atelier.html", "Atelier"),
     ]
     courant = ' aria-current="page"'
@@ -1241,6 +1409,31 @@ def copie_jaquettes(uchronies: list[Uchronie], sortie: Path, jaquettes_defaut_di
     return resultat
 
 
+def copie_portraits(personnages: dict[str, Personnage], sortie: Path) -> dict[str, JaquettePubliee]:
+    """Publie en WebP les portraits déposés dans les dossiers de personnages."""
+    dossier_portraits = sortie / "assets" / "portraits"
+    dossier_portraits.mkdir(exist_ok=True)
+    noms_attendus: set[str] = set()
+    resultat: dict[str, JaquettePubliee] = {}
+
+    for personnage in personnages.values():
+        if not personnage.portrait:
+            continue
+        nom = f"{personnage.slug}.webp"
+        noms_attendus.add(nom)
+        destination = dossier_portraits / nom
+        contenu = genere_image_webp(personnage.portrait, destination, LARGEUR_PORTRAIT_WEBP, QUALITE_PORTRAIT_WEBP)
+        resultat[personnage.slug] = JaquettePubliee(
+            chemin=f"assets/portraits/{nom}",
+            version=hashlib.sha256(contenu).hexdigest()[:12],
+        )
+
+    for ancien_portrait in dossier_portraits.iterdir():
+        if ancien_portrait.is_file() and ancien_portrait.name not in noms_attendus:
+            ancien_portrait.unlink()
+    return resultat
+
+
 def copie_couvertures_parcours(
     motifs: dict[str, Motif], sortie: Path, couvertures_source_dir: Path
 ) -> dict[str, JaquettePubliee]:
@@ -1285,8 +1478,9 @@ class Rendu:
         motifs: dict[str, Motif],
         couvertures_parcours: dict[str, JaquettePubliee],
         prefixe: str = "",
-        personnages: dict[str, str] | None = None,
+        personnages: dict[str, Personnage] | None = None,
         intros_jaquette: dict[str, JaquettePubliee] | None = None,
+        portraits: dict[str, JaquettePubliee] | None = None,
     ) -> None:
         self.jaquettes = jaquettes
         self.motifs = motifs
@@ -1294,6 +1488,7 @@ class Rendu:
         self.prefixe = prefixe
         self.personnages = personnages or {}
         self.intros_jaquette = intros_jaquette or {}
+        self.portraits = portraits or {}
 
     def libelle_motif(self, motif: str) -> str:
         return libelle_motif(motif, self.motifs)
@@ -1341,16 +1536,24 @@ class Rendu:
     def lien_parcours(self, motif: str) -> str:
         return f"{self.prefixe}parcours/{slugifie(motif)}.html"
 
-    def personnage_html(self, personnage: str) -> str:
-        """Rend un personnage, lié à Wikipédia lorsqu'il est référencé."""
-        nom = html.escape(personnage)
-        wikipedia = self.personnages.get(personnage)
-        if not wikipedia:
-            return nom
-        return (
-            f'<a class="personnage-wikipedia" href="{html.escape(wikipedia, quote=True)}" '
-            f'target="_blank" rel="noopener noreferrer">{nom}</a>'
-        )
+    def source_portrait(self, personnage: Personnage) -> str | None:
+        portrait = self.portraits.get(personnage.slug)
+        return f"{self.prefixe}{portrait.chemin}?v={portrait.version}" if portrait else None
+
+    def portrait_html(self, personnage: Personnage, classe: str) -> str:
+        """Rend le portrait d'un personnage, ou rien lorsque son dossier n'en porte pas."""
+        source = self.source_portrait(personnage)
+        if not source:
+            return ""
+        texte = html.escape(f"Portrait de {personnage.nom}", quote=True)
+        return f'<img class="{classe}" src="{source}" alt="{texte}" loading="lazy">'
+
+    def lien_personnage(self, personnage: Personnage) -> str:
+        return f"{self.prefixe}{PERSONNAGES_DIRNAME}/{personnage.slug}.html"
+
+    def personnage_html(self, personnage: Personnage) -> str:
+        """Rend un personnage, lié à la page que le corpus lui consacre."""
+        return f'<a class="personnage-lien" href="{self.lien_personnage(personnage)}">{html.escape(personnage.nom)}</a>'
 
     def badge_niveau(self, uchronie: Uchronie) -> str:
         return f'<span class="badge badge-{uchronie.niveau}">{LIBELLES_NIVEAU.get(uchronie.niveau, uchronie.niveau)}</span>'
@@ -1374,7 +1577,7 @@ class Rendu:
 
     def attributs_filtre(self, uchronie: Uchronie) -> str:
         jaquette = self.source_jaquette(uchronie)
-        personnages = html.escape(" | ".join(uchronie.personnages), quote=True)
+        personnages = html.escape(" | ".join(libelles_personnages(uchronie)), quote=True)
         return (
             f' data-slug-editorial="{html.escape(uchronie.slug_editorial, quote=True)}"'
             f' data-numero="{html.escape(uchronie.identifiant, quote=True)}"'
@@ -1567,8 +1770,8 @@ def chips_html(groupe: GroupeFiltre) -> str:
 
 def personnages_filtres(uchronies: Sequence[Uchronie]) -> list[str]:
     """Retourne les personnages disponibles, dans un ordre de recherche naturel."""
-    personnages = {personnage for uchronie in uchronies for personnage in uchronie.personnages}
-    return sorted(personnages, key=lambda personnage: unicodedata.normalize("NFD", personnage).casefold())
+    personnages = {nom for uchronie in uchronies for nom in noms_personnages(uchronie)}
+    return sorted(personnages, key=lambda nom: unicodedata.normalize("NFD", nom).casefold())
 
 
 def filtre_personnage_html(personnages: Sequence[str]) -> str:
@@ -1726,9 +1929,10 @@ def faits_html(rendu: Rendu, uchronie: Uchronie) -> str:
     lieux = lieux_divergence_vers_html(uchronie.lieux_divergence)
     if lieux:
         faits.append(lieux)
-    if uchronie.personnages:
-        personnages = " · ".join(rendu.personnage_html(personnage) for personnage in uchronie.personnages)
-        faits.append(f'<span class="fait"><span class="fait-cle">Personnages</span> {personnages}</span>')
+    if uchronie.personnages or uchronie.personnages_libres:
+        cites = [rendu.personnage_html(personnage) for personnage in uchronie.personnages]
+        cites += [html.escape(libelle) for libelle in uchronie.personnages_libres]
+        faits.append(f'<span class="fait"><span class="fait-cle">Personnages</span> {" · ".join(cites)}</span>')
     if uchronie.echelle:
         faits.append(
             '<span class="fait"><span class="fait-cle">Échelle</span> '
@@ -1819,8 +2023,8 @@ def entete_prompt(uchronie: Uchronie) -> str:
     ]
     if uchronie.lieux_divergence:
         lignes.append("Lieux : " + " · ".join(lieu.nom for lieu in uchronie.lieux_divergence))
-    if uchronie.personnages:
-        lignes.append("Personnages : " + " · ".join(uchronie.personnages))
+    if uchronie.personnages or uchronie.personnages_libres:
+        lignes.append("Personnages : " + " · ".join(noms_personnages(uchronie)))
     return "\n".join(lignes)
 
 
@@ -1911,12 +2115,12 @@ def prompt_fiche(uchronie: Uchronie, premisse: str) -> str:
 Prémisse de départ
 {premisse}
 
-1. Lis `README.md`, `schemas/fiche.schema.json`, `motifs.yaml`, `personnages.yaml`, le `fiche.yaml` existant et le scénario du dossier. Mets la fiche au schéma YAML v2 ; n'ajoute aucun champ hors schéma.
+1. Lis `README.md`, `schemas/fiche.schema.json`, `schemas/personnage.schema.json`, `motifs.yaml`, le dossier `personnages/`, le `fiche.yaml` existant et le scénario du dossier. Mets la fiche au schéma YAML v2 ; n'ajoute aucun champ hors schéma.
 2. Renseigne tous les champs de premier niveau requis : `schema_version: 2`, `numero`, `slug`, `titre`, `resume`, `date_divergence`, `precision_date`, `source_idee`, `publication`, `classement` et `relations`. Reprends le numéro et le slug existants ; n'en invente pas. Les deux listes `relations.variantes` et `relations.scenarios_apparentes` sont toujours présentes, même vides.
 3. Respecte les vocabulaires fermés du schéma : `source_idee.type` et son `support`, `publication.format`, `publication.statut`, `publication.niveau_editorial`, puis `classement.plausibilite`, `classement.echelle`, `classement.dominantes` et `classement.tonalites`. Si aucune autre origine n'est connue, `source_idee` vaut `type: originale` avec `auteur: moi`.
 4. Le `resume` et la `premisse_complete` doivent décrire le scénario réellement écrit, et non l'intention de départ. Relis le texte avant de les rédiger. Le résumé reste bref et précis : la divergence, puis sa conséquence principale.
 5. Détermine le véritable point de divergence — celui du chapitre I — et non la date où se déroule l'essentiel du récit. Vérifie-la lorsqu'il s'agit d'un fait réel. Utilise la date ISO la plus précise qui soit certaine, `AAAA`, `AAAA-MM` ou `AAAA-MM-JJ`, avec une année négative comme `-0052` pour 52 av. J.-C., et accorde `precision_date` : `annee`, `mois` ou `jour`. N'invente jamais un jour ni un mois.
-6. Ajoute un ou plusieurs `lieux_divergence` : le lieu exact, ou le plus représentatif, de l'événement divergent. Chaque entrée porte `nom`, `latitude` et `longitude` en degrés décimaux vérifiés, la latitude entre -90 et 90 et la longitude entre -180 et 180 ; `commune` et `pays` restent facultatifs. N'utilise pas un lieu vague quand un lieu précis est identifiable. Renseigne dans `entites.personnages` les personnes décisives du récit. Pour toute personne réelle connue, ajoute ou réemploie dans `personnages.yaml` une entrée portant exactement ce nom et son URL Wikipédia française ; n'y inscris pas les personnages fictifs ou ambigus.
+6. Ajoute un ou plusieurs `lieux_divergence` : le lieu exact, ou le plus représentatif, de l'événement divergent. Chaque entrée porte `nom`, `latitude` et `longitude` en degrés décimaux vérifiés, la latitude entre -90 et 90 et la longitude entre -180 et 180 ; `commune` et `pays` restent facultatifs. N'utilise pas un lieu vague quand un lieu précis est identifiable. Renseigne les personnes décisives du récit. Chacune se cite dans `entites.personnages` par le slug d'un dossier `personnages/<slug>/` : crée ou réemploie sa fiche, avec `schema_version: 1`, `slug`, `nom`, `fictif`, la `qualite` en une ligne, `naissance` et `mort` si elles sont sûres, les `alias` qui la désignent ailleurs, et `liens.wikipedia` pour une personne réelle connue. Un personnage inventé qui décalque une figure réelle ou une autre fiche déclare `inspire_de`. Deux fiches ne peuvent pas renvoyer au même article Wikipédia : c'est le même personnage, à fusionner en gardant l'autre libellé en `alias`. Un portrait se dépose sous `portrait.png`, `portrait.jpg` ou `portrait.webp` dans le dossier du personnage, avec sa provenance dans `credit_portrait` ; ne publie une photographie que si sa licence le permet. Les figurants d'un seul récit restent dans `entites.personnages_libres` sous leur nom affiché — mais un figurant cité par deux scénarios doit devenir une fiche, sans quoi `uchronies-verifier` échoue.
 7. Renseigne `classement` d'après le texte : la plausibilité, l'échelle, les dominantes et les tonalités que le scénario porte effectivement, pas celles qu'on aurait aimé lui donner.
 8. Ne promeus pas la fiche sans décision éditoriale explicite. En `bibliotheque` ou en `canon`, le bloc `editorial` est obligatoire : `question_centrale`, `singularite`, et des `motifs` pris parmi les identifiants déclarés dans `motifs.yaml` — n'en invente aucun, un motif inconnu fait échouer la vérification et la génération. `conflit_structurant` est vivement recommandé. Si la fiche est `a_revoir`, renseigne son bloc `revision` avec sa `categorie`, `format` ou `developpement`, et ses `problemes`.
 9. Relie la fiche au corpus. `relations.variantes` est directionnel : une variante pointe vers son scénario canonique. `relations.scenarios_apparentes` est réciproque : le lien se déclare dans les deux fiches. Les proximités éditoriales ordinaires se déclarent dans `editorial.motifs`, avec un identifiant présent dans `motifs.yaml`.
@@ -1950,7 +2154,7 @@ Prémisse de départ
 - `publication.niveau_editorial` : `{uchronie.niveau}`
 {diagnostic}
 Méthode de reprise
-1. Lis d'abord `README.md`, `schemas/fiche.schema.json`, `motifs.yaml`, `personnages.yaml`, le `fiche.yaml`, tous les textes du scénario — `scenario.md`, les noms historiques pris en charge et les variantes `scenario-<n>.md` — ainsi que `sources.md` s'il existe. Lis aussi quelques scénarios publiés comparables de la même période ou de la même échelle : ils servent de niveau d'exigence, pas de texte à imiter ou à recopier.
+1. Lis d'abord `README.md`, `schemas/fiche.schema.json`, `schemas/personnage.schema.json`, `motifs.yaml`, le dossier `personnages/`, le `fiche.yaml`, tous les textes du scénario — `scenario.md`, les noms historiques pris en charge et les variantes `scenario-<n>.md` — ainsi que `sources.md` s'il existe. Lis aussi quelques scénarios publiés comparables de la même période ou de la même échelle : ils servent de niveau d'exigence, pas de texte à imiter ou à recopier.
 2. Établis un diagnostic de travail avant de réécrire : promesse de la prémisse, point de divergence réel et daté, maillons causaux manquants, passages génériques, anachronismes, effets sans coût, personnages ou institutions sans rôle, fins qui n'arrêtent pas réellement le monde décrit. Traite en priorité le diagnostic déjà présent dans la fiche, sans t'y limiter.
 3. Vérifie les faits qui conditionnent la branche alternative. Ne forge ni citation, ni chiffre, ni loi, ni source. Lorsqu'une donnée reste incertaine, reformule prudemment ou signale l'incertitude dans `sources.md` plutôt que d'inventer une précision.
 4. Audite les personnages fictifs et les collectifs avant de les réécrire : composition globale, noms répétés ou génériques, cohérence avec l'époque, le lieu, la profession et l'institution. Préserve les personnages historiques et les exceptions individuelles qui fonctionnent ; corrige le groupe, le nom ou l'explication diégétique lorsque c'est nécessaire.
@@ -2105,6 +2309,140 @@ def page_parcours(
 </article>"""
 
 
+def apparitions_par_personnage(uchronies: list[Uchronie]) -> dict[str, list[Uchronie]]:
+    """Regroupe les scénarios de chaque personnage, du plus ancien au plus récent."""
+    apparitions: dict[str, list[Uchronie]] = {}
+    for uchronie in sorted(uchronies, key=lambda item: (item.annee_divergence, item.identifiant)):
+        for personnage in uchronie.personnages:
+            apparitions.setdefault(personnage.slug, []).append(uchronie)
+    return apparitions
+
+
+def dates_personnage(personnage: Personnage) -> str:
+    """Rend les dates connues d'un personnage, sans rien supposer de celles qui manquent."""
+    naissance = libelle_date(personnage.naissance) if personnage.naissance else ""
+    mort = libelle_date(personnage.mort) if personnage.mort else ""
+    if not naissance and not mort:
+        return ""
+    return f"{naissance} – {mort}".strip()
+
+
+def libelle_nature(personnage: Personnage) -> str:
+    """Dit d'un mot ce que le personnage est pour le corpus."""
+    return "Personnage inventé" if personnage.fictif else "Personnage historique"
+
+
+def liens_personnage_html(personnage: Personnage) -> str:
+    """Rend les puces de liens externes d'un personnage."""
+    liens = []
+    if personnage.wikipedia:
+        liens.append((personnage.wikipedia, "Wikipédia"))
+    if personnage.wikidata:
+        liens.append((f"https://www.wikidata.org/wiki/{personnage.wikidata}", "Wikidata"))
+    if not liens:
+        return ""
+    puces = "".join(
+        f'<a class="puce" href="{html.escape(url, quote=True)}" rel="noopener noreferrer" target="_blank">{libelle}</a>'
+        for url, libelle in liens
+    )
+    return f'<div class="puces">{puces}</div>'
+
+
+def page_personnage(rendu: Rendu, personnage: Personnage, apparitions: list[Uchronie]) -> str:
+    """Assemble la page d'un personnage : son identité, sa notice et ses apparitions."""
+    faits = [f'<span class="fait"><span class="fait-cle">Nature</span> {libelle_nature(personnage)}</span>']
+    if personnage.naissance:
+        faits.append(
+            f'<span class="fait"><span class="fait-cle">Naissance</span> {libelle_date(personnage.naissance)}</span>'
+        )
+    if personnage.mort:
+        faits.append(f'<span class="fait"><span class="fait-cle">Mort</span> {libelle_date(personnage.mort)}</span>')
+    if personnage.alias:
+        alias = " · ".join(html.escape(alias) for alias in personnage.alias)
+        faits.append(f'<span class="fait"><span class="fait-cle">Aussi appelé</span> {alias}</span>')
+    source = rendu.personnages.get(personnage.inspire_de) if personnage.inspire_de else None
+    if source is not None:
+        faits.append(f'<span class="fait"><span class="fait-cle">D’après</span> {rendu.personnage_html(source)}</span>')
+    qualite = f'<p class="resume">{html.escape(personnage.qualite)}</p>' if personnage.qualite else ""
+    notice = (
+        f'<div class="texte"><section class="notice">{rend_markdown(personnage.notice, decalage=1)[0]}</section></div>'
+        if personnage.notice
+        else ""
+    )
+    cartes = "".join(rendu.carte(uchronie) for uchronie in apparitions)
+    portrait = rendu.portrait_html(personnage, "portrait-image")
+    credit = (
+        f'<figcaption class="portrait-credit">{markdown_en_ligne_vers_html(personnage.credit_portrait)}</figcaption>'
+        if personnage.credit_portrait
+        else ""
+    )
+    figure = f'<figure class="portrait">{portrait}{credit}</figure>' if portrait else ""
+    return f"""<article class="personnage-page">
+<p class="fil"><a href="../index.html">Accueil</a> · <a href="../personnages.html">Personnages</a> · <span>Personnage</span></p>
+<div class="personnage-tete">
+<div>
+<p class="meta">{libelle_nature(personnage)}</p>
+<h1>{html.escape(personnage.nom)}</h1>
+{qualite}
+<div class="faits">{"".join(faits)}</div>
+{liens_personnage_html(personnage)}
+</div>
+{figure}
+</div>
+{notice}
+<section class="section"><div class="section-tete"><h2>Apparitions</h2><p>Les scénarios où ce personnage joue un rôle, du plus ancien point de divergence au plus récent.</p><span class="compteur">{len(apparitions)} scénario(s)</span></div>
+<div class="grille">{cartes}</div></section>
+</article>"""
+
+
+def carte_personnage_html(rendu: Rendu, personnage: Personnage, apparitions: list[Uchronie]) -> str:
+    """Vignette d'index : portrait éventuel, identité, qualité et nombre d'apparitions."""
+    dates = dates_personnage(personnage)
+    dates_html = f' <span class="meta-date">— {html.escape(dates)}</span>' if dates else ""
+    qualite = f'<span class="carte-resume">{html.escape(personnage.qualite)}</span>' if personnage.qualite else ""
+    libelles = html.escape(" | ".join(personnage.libelles), quote=True)
+    portrait = rendu.portrait_html(personnage, "carte-image")
+    visuel = f'<span class="carte-visuel">{portrait}</span>' if portrait else ""
+    illustree = " carte-illustree" if portrait else ""
+    return f"""<a class="carte carte-personnage{illustree}" href="{PERSONNAGES_DIRNAME}/{personnage.slug}.html" data-personnages="{libelles}">{visuel}
+<span class="carte-corps">
+<span class="meta">{libelle_nature(personnage)}{dates_html}</span>
+<span class="carte-titre">{html.escape(personnage.nom)}</span>
+{qualite}
+<span class="etat">{len(apparitions)} scénario(s)</span></span></a>"""
+
+
+def page_index_personnages(
+    rendu: Rendu, personnages: dict[str, Personnage], apparitions: dict[str, list[Uchronie]]
+) -> str:
+    """Assemble l'index alphabétique des personnages documentés du corpus."""
+    ordonnes = sorted(personnages.values(), key=lambda item: unicodedata.normalize("NFD", item.nom).casefold())
+    par_initiale: dict[str, list[Personnage]] = {}
+    for personnage in ordonnes:
+        initiale = (slugifie(personnage.nom) or "?")[0].upper()
+        par_initiale.setdefault(initiale, []).append(personnage)
+    sections = "".join(
+        f'<section class="classe"><h3>{initiale}</h3><div class="grille">'
+        + "".join(
+            carte_personnage_html(rendu, personnage, apparitions.get(personnage.slug, [])) for personnage in membres
+        )
+        + "</div></section>"
+        for initiale, membres in sorted(par_initiale.items())
+    )
+    documentes = sum(1 for personnage in personnages.values() if personnage.wikipedia)
+    inventes = sum(1 for personnage in personnages.values() if personnage.fictif)
+    return f"""<section class="hero">
+<p class="surtitre">Qui traverse les divergences</p>
+<h1>Personnages</h1>
+<p class="intro">Les personnes réelles et les figures inventées auxquelles le corpus consacre une fiche. Un personnage cité par plusieurs scénarios en reçoit une ; les figurants d’un seul récit restent dans le texte de leur fiche.</p>
+<div class="chiffres"><span><strong>{len(personnages)}</strong>fiches</span><span><strong>{documentes}</strong>liées à Wikipédia</span><span><strong>{inventes}</strong>inventées</span></div>
+</section>
+<section class="section" id="index-personnages"><div class="section-tete"><h2>Index alphabétique</h2><p>Chaque fiche mène aux scénarios où le personnage apparaît.</p><span class="compteur">{len(personnages)} personnages</span></div>
+{barre_filtres_html([], "Rechercher : Vercingétorix, de Gaulle, Jacob…", "personnage(s)", avec_disponibles=False)}
+{sections}
+</section>"""
+
+
 def page_atelier(rendu: Rendu, uchronies: list[Uchronie], classes: list[str]) -> str:
     """Assemble l'atelier : diagnostics, index filtrable des fiches en chantier et fabrique du site."""
     atelier = [uchronie for uchronie in uchronies if uchronie.niveau == "atelier"]
@@ -2211,6 +2549,7 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
     vocabulaire_motifs = charge_motifs(source)
     personnages = charge_personnages(source)
     verifie_motifs(uchronies, vocabulaire_motifs)
+    verifie_personnages(uchronies, personnages)
     verifie_couvertures_parcours(vocabulaire_motifs, couvertures_parcours_source_dir)
     if not classes:
         raise RuntimeError("Aucune classe n'a été trouvée.")
@@ -2218,6 +2557,7 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
     version_assets = ecrit_ressources(sortie, ressources_source_dir)
     jaquettes = copie_jaquettes(uchronies, sortie, jaquettes_defaut_dir)
     intros_jaquette = copie_intros_jaquette(uchronies, sortie)
+    portraits = copie_portraits(personnages, sortie)
     couvertures_parcours = copie_couvertures_parcours(vocabulaire_motifs, sortie, couvertures_parcours_source_dir)
     jaquette_accueil = next(
         (uchronie for uchronie in uchronies if jaquette_partageable(uchronie, jaquettes_defaut_dir)), None
@@ -2236,8 +2576,13 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
     nettoie_pages(pages_collections, set(redirections_collections))
     pages_parcours = sortie / "parcours"
     nettoie_pages(pages_parcours, {slugifie(motif) for motif in motifs})
+    pages_personnages = sortie / PERSONNAGES_DIRNAME
+    nettoie_pages(pages_personnages, set(personnages))
+    apparitions = apparitions_par_personnage(uchronies)
 
-    rendu_fiche = Rendu(jaquettes, vocabulaire_motifs, couvertures_parcours, "../", personnages, intros_jaquette)
+    rendu_fiche = Rendu(
+        jaquettes, vocabulaire_motifs, couvertures_parcours, "../", personnages, intros_jaquette, portraits
+    )
     for uchronie in uchronies:
         (pages / f"{uchronie.slug}.html").write_text(
             page_html(
@@ -2289,7 +2634,25 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
             encoding="utf-8",
         )
 
-    rendu_accueil = Rendu(jaquettes, vocabulaire_motifs, couvertures_parcours, personnages=personnages)
+    for slug, personnage in sorted(personnages.items()):
+        membres = apparitions.get(slug, [])
+        (pages_personnages / f"{slug}.html").write_text(
+            page_html(
+                personnage.nom,
+                page_personnage(rendu_fiche, personnage, membres),
+                f"{personnage.nom} dans l’atlas des uchronies : {len(membres)} scénario(s).",
+                f"{PERSONNAGES_DIRNAME}/{slug}.html",
+                None,
+                "../",
+                version_assets,
+                "personnages",
+            ),
+            encoding="utf-8",
+        )
+
+    rendu_accueil = Rendu(
+        jaquettes, vocabulaire_motifs, couvertures_parcours, personnages=personnages, portraits=portraits
+    )
     (sortie / "index.html").write_text(
         page_html(
             "Atlas des uchronies",
@@ -2299,6 +2662,19 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
             image_accueil,
             version_assets=version_assets,
             nav_active="accueil",
+        ),
+        encoding="utf-8",
+    )
+
+    (sortie / "personnages.html").write_text(
+        page_html(
+            "Personnages",
+            page_index_personnages(rendu_accueil, personnages, apparitions),
+            "Les personnes réelles et les figures inventées auxquelles l’atlas des uchronies consacre une fiche.",
+            "personnages.html",
+            None,
+            version_assets=version_assets,
+            nav_active="personnages",
         ),
         encoding="utf-8",
     )

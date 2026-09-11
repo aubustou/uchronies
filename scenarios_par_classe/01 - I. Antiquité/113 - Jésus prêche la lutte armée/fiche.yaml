@@ -6,7 +6,7 @@ resume: « Je ne suis pas venu apporter la paix mais l'épée. » Jésus appelle
 date_divergence: '0030'
 entites:
   personnages:
-  - Jésus
+  - jesus
 precision_date: annee
 lieux_divergence:
 - nom: Jérusalem, Judée

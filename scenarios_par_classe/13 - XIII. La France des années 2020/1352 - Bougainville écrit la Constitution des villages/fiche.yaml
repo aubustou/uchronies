@@ -23,8 +23,8 @@ lieux_divergence:
     longitude: 147.1803
 entites:
   personnages:
-    - Ishmael Toroama
-    - James Marape
+    - ishmael-toroama
+    - james-marape
 publication:
   format: scenario
   statut: publie

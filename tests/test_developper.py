@@ -48,6 +48,7 @@ def uchronie_de_test(**remplacements: object) -> Uchronie:
         "notes_conception": None,
         "lieux_divergence": [],
         "personnages": [],
+        "personnages_libres": [],
         "scenarios": [],
         "sources": None,
         "jaquette": None,

@@ -90,10 +90,10 @@ classement:
     - ambigue
 entites:
   personnages:
-    - Robert Oppenheimer
-    - Christopher Nolan
-    - Lewis Strauss
-    - Edward Teller
+    - robert-oppenheimer
+    - christopher-nolan
+    - lewis-strauss
+    - edward-teller
 editorial:
   motifs:
     - le-japon-de-la-reaction-en-chaine

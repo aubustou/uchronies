@@ -33,8 +33,8 @@ notes_conception: |-
   Le « Vive le Québec libre ! » de 1967 ne peut alors plus surgir isolément : soit il n’est jamais prononcé, parce que le rapport est institutionnalisé depuis la guerre, soit il reprend un vocabulaire de 1940 dont la charge est plus lourde encore.
 entites:
   personnages:
-    - Charles de Gaulle
-    - William Lyon Mackenzie King
+    - charles-de-gaulle
+    - william-lyon-mackenzie-king
 publication:
   format: premisse
   statut: a_developper

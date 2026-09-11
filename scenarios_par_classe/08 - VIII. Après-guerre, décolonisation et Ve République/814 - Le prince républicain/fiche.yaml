@@ -32,7 +32,7 @@ classement:
   - ambigue
   - tragique
 entites:
-  personnages:
+  personnages_libres:
   - Adrien Valère
 editorial:
   question_centrale: >-

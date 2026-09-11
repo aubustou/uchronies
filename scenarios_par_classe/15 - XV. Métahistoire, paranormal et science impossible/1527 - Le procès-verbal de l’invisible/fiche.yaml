@@ -205,7 +205,7 @@ classement:
     - ambigue
     - tragique
 entites:
-  personnages:
+  personnages_libres:
     - Émile Tizané
   organisations:
     - Gendarmerie nationale

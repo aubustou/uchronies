@@ -74,14 +74,15 @@ editorial:
   - gardien-de-continuite
 entites:
   personnages:
-  - César Campinchi
-  - Édouard Daladier
-  - Guy La Chambre
-  - François Darlan
-  - Émile Girardeau
-  - Maurice Ponte
+  - cesar-campinchi
+  - edouard-daladier
+  - guy-la-chambre
+  - francois-darlan
+  - emile-girardeau
+  - maurice-ponte
+  - charles-de-gaulle
+  personnages_libres:
   - Henri Gutton
-  - Charles de Gaulle
   - Louis Le Goff
   - André Vignal
   - Berthe Delmas

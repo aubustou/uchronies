@@ -6,8 +6,8 @@ resume: Poincaré refuse de céder aux pressions britanniques et américaines. L
 date_divergence: '1923'
 entites:
   personnages:
-  - Raymond Poincaré
-  - Gustav Stresemann
+  - raymond-poincare
+  - gustav-stresemann
 precision_date: annee
 source_idee:
   type: originale
