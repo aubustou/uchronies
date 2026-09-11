@@ -64,7 +64,7 @@ Le hook exécute `uchronies-verifier` sur l’ensemble du corpus. Lancez
 | Fiche | `scenarios/<classe>-<numero>.html` | Couche éditoriale, sommaire du scénario, texte, scénarios apparentés |
 | Motif | `parcours/<motif>.html` | Les scénarios que traverse un même motif structurant, avec une sélection éditoriale éventuelle |
 | Personnage | `personnages/<slug>.html` | Portrait, identité, dates, liens externes, notice et scénarios où le personnage apparaît |
-| Index des personnages | `personnages.html` | Index alphabétique filtrable des personnages documentés |
+| Index des personnages | `personnages.html` | Index filtrable des personnages documentés, classé par nom ou par nombre d'apparitions |
 | Atelier | `atelier.html` | Diagnostics, index filtrable des fiches en chantier et fabrique du site |
 
 L'accueil hiérarchise les fiches selon `publication.niveau_editorial` :
