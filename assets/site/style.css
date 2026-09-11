@@ -243,6 +243,7 @@ code { background:var(--code); padding:2px 6px; border-radius:4px; font-size:0.9
 .personnage-page .puces { margin-top:22px; }
 .personnage-page .notice { margin-top:34px; }
 .carte-personnage { grid-template-columns:minmax(0,1fr); }
+#index-personnages.ordre-apparitions .classe h3 { display:none; }
 .carte-personnage.carte-illustree { grid-template-columns:76px minmax(0,1fr); }
 .carte-personnage .carte-image { aspect-ratio:3/4; object-fit:cover; }
 .personnage-tete { display:grid; grid-template-columns:1fr 220px; gap:48px; align-items:start; }

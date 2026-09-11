@@ -1804,6 +1804,7 @@ def barre_filtres_html(
     avec_disponibles: bool = True,
     personnages: Sequence[str] = (),
     avec_ordre: bool = False,
+    chips_supplementaires: str = "",
 ) -> str:
     """Rend la barre partagée par le catalogue et l'atelier : recherche, facettes et compteur vivant.
 
@@ -1830,7 +1831,7 @@ def barre_filtres_html(
         f'{bascule}<div class="outils"><input id="recherche" type="search" '
         f'aria-label="Rechercher un scénario" placeholder="{html.escape(placeholder, quote=True)}">'
         f"{filtre_personnage}{etiquette}</div>"
-        f'<div class="chips">{"".join(chips_html(groupe) for groupe in groupes)}{ordre}'
+        f'<div class="chips">{"".join(chips_html(groupe) for groupe in groupes)}{ordre}{chips_supplementaires}'
         f'<output class="chips-sortie" data-libelle="{html.escape(libelle_compteur, quote=True)}"></output></div>'
     )
 
@@ -2417,12 +2418,22 @@ def carte_personnage_html(rendu: Rendu, personnage: Personnage, apparitions: lis
     portrait = rendu.portrait_html(personnage, "carte-image")
     visuel = f'<span class="carte-visuel">{portrait}</span>' if portrait else ""
     illustree = " carte-illustree" if portrait else ""
-    return f"""<a class="carte carte-personnage{illustree}" href="{PERSONNAGES_DIRNAME}/{personnage.slug}.html" data-personnages="{libelles}">{visuel}
+    return f"""<a class="carte carte-personnage{illustree}" href="{PERSONNAGES_DIRNAME}/{personnage.slug}.html" data-personnages="{libelles}" data-apparitions="{len(apparitions)}">{visuel}
 <span class="carte-corps">
 <span class="meta">{libelle_nature(personnage)}{dates_html}</span>
 <span class="carte-titre">{html.escape(personnage.nom)}</span>
 {qualite}
 <span class="etat">{len(apparitions)} scénario(s)</span></span></a>"""
+
+
+def chips_ordre_personnages() -> str:
+    """Rend les deux puces de classement de l'index des personnages."""
+    puces = "".join(
+        f'<button class="chip ordre-personnages" type="button" data-ordre-personnages="{cle}" '
+        f'aria-pressed="{"true" if cle == "alphabetique" else "false"}">{libelle}</button>'
+        for cle, libelle in (("alphabetique", "Ordre alphabétique"), ("apparitions", "Nombre d’apparitions"))
+    )
+    return f'<div class="chips-groupe"><span class="chips-titre">Classer</span>{puces}</div>'
 
 
 def page_index_personnages(
@@ -2451,7 +2462,7 @@ def page_index_personnages(
 <div class="chiffres"><span><strong>{len(personnages)}</strong>fiches</span><span><strong>{documentes}</strong>liées à Wikipédia</span><span><strong>{inventes}</strong>inventées</span></div>
 </section>
 <section class="section" id="index-personnages"><div class="section-tete"><h2>Index alphabétique</h2><p>Chaque fiche mène aux scénarios où le personnage apparaît.</p><span class="compteur">{len(personnages)} personnages</span></div>
-{barre_filtres_html([], "Rechercher : Vercingétorix, de Gaulle, Jacob…", "personnage(s)", avec_disponibles=False)}
+{barre_filtres_html([], "Rechercher : Vercingétorix, de Gaulle, Jacob…", "personnage(s)", avec_disponibles=False, chips_supplementaires=chips_ordre_personnages())}
 {sections}
 </section>"""
 

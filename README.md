@@ -365,7 +365,8 @@ lorsque le dossier ne contient aucun portrait.
 Le site consacre à chaque fiche une page `personnages/<slug>.html` : identité,
 dates, liens externes, notice et liste des scénarios où le personnage apparaît.
 La ligne de faits d'un scénario y renvoie, et `personnages.html` en donne
-l'index alphabétique, filtrable comme le catalogue.
+l'index, filtrable comme le catalogue et classé au choix par nom ou par nombre
+d'apparitions.
 
 Pour remettre automatiquement la numérotation des fiches existantes en ordre :
 

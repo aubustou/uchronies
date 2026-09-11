@@ -927,6 +927,21 @@ fictif: false
         self.assertLess(index.index("<h3>C</h3>"), index.index("<h3>V</h3>"))
         self.assertIn('<span class="carte-titre">Jules César</span>', index)
 
+    def test_l_index_des_personnages_se_classe_par_nom_ou_par_apparitions(self) -> None:
+        """Deux puces suffisent : la carte porte son compte, le script fait le reste."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            index = (sortie / "personnages.html").read_text(encoding="utf-8")
+            script = (sortie / "assets" / "app.js").read_text(encoding="utf-8")
+
+        self.assertIn('data-ordre-personnages="alphabetique" aria-pressed="true"', index)
+        self.assertIn('data-ordre-personnages="apparitions" aria-pressed="false"', index)
+        self.assertIn('data-apparitions="1"', index)
+        self.assertIn('<span class="etat">1 scénario(s)</span>', index)
+        self.assertIn("classList.toggle('ordre-apparitions'", script)
+        self.assertIn("dataset.apparitions", script)
+
     def test_la_qualite_d_un_personnage_reste_une_ligne(self) -> None:
         """La qualité s'affiche sous le nom : au-delà de cent caractères, c'est une notice."""
         fiche_personnage = self.racine / "personnages" / "jules-cesar" / "fiche.yaml"
