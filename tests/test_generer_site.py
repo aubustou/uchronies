@@ -909,6 +909,17 @@ fictif: false
         with self.assertRaisesRegex(ValueError, "Vercingétorix.* désigne déjà"):
             charge_personnages(self.source)
 
+    def test_la_qualite_d_un_personnage_reste_une_ligne(self) -> None:
+        """La qualité s'affiche sous le nom : au-delà de cent caractères, c'est une notice."""
+        fiche_personnage = self.racine / "personnages" / "jules-cesar" / "fiche.yaml"
+        fiche_personnage.write_text(
+            fiche_personnage.read_text(encoding="utf-8") + f'qualite: "{"Général romain, " * 10}"\n',
+            encoding="utf-8",
+        )
+
+        with self.assertRaisesRegex(ValueError, "qualite"):
+            charge_personnages(self.source)
+
     def test_le_referentiel_des_personnages_refuse_un_slug_deplace(self) -> None:
         """Le slug déclaré doit rester celui du dossier, sinon les liens du site cassent."""
         fiche = self.racine / "personnages" / "jules-cesar" / "fiche.yaml"

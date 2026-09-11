@@ -341,7 +341,8 @@ de dire. Les `alias` sont les autres libellés qui désignent le personnage : il
 alimentent la recherche et interdisent qu'un même nom serve à deux fiches.
 `naissance` et `mort` acceptent une année ou une date ISO, comme
 `date_divergence`, et leur précision est déduite de leur forme. `qualite` est
-une ligne libre affichée sous le nom. Un personnage inventé qui décalque une
+une ligne libre affichée sous le nom, bornée à 100 caractères — au-delà, c'est
+une notice. Un personnage inventé qui décalque une
 figure réelle ou une autre fiche la déclare avec `inspire_de`, qui porte le slug
 de cette figure. `liens` accepte `wikipedia` — une URL de `fr.wikipedia.org` —
 et `wikidata`, sous la forme `Q2042`. Le fichier facultatif `notice.md` porte la
