@@ -3,5 +3,10 @@ slug: marcel-deat
 nom: Marcel Déat
 fictif: false
 nom_de_tri: Déat, Marcel
+qualite: Politicien français
+naissance: '1894-03-07'
+mort: '1955-01-05'
+credit_portrait: Agence Meurisse (domaine public, voir fiche détaillée Gallica), Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marcel_D%C3%A9at-1932.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Marcel_D%C3%A9at
+  wikidata: Q686084

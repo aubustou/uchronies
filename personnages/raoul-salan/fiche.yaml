@@ -3,5 +3,10 @@ slug: raoul-salan
 nom: Raoul Salan
 fictif: false
 nom_de_tri: Salan, Raoul
+qualite: Général français
+naissance: '1899-06-10'
+mort: '1984-07-03'
+credit_portrait: Anefo, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Generaal_Salan,_Bestanddeelnr_909-5643.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Raoul_Salan
+  wikidata: Q241944

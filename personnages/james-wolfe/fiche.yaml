@@ -3,5 +3,10 @@ slug: james-wolfe
 nom: James Wolfe
 fictif: false
 nom_de_tri: Wolfe, James
+qualite: Général britannique
+naissance: '1727-01-02'
+mort: '1759-09-13'
+credit_portrait: Attributed to Joseph Highmore, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:James_Wolfe.jpeg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/James_Wolfe
+  wikidata: Q379812

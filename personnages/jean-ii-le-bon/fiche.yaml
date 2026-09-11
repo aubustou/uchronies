@@ -2,5 +2,10 @@ schema_version: 1
 slug: jean-ii-le-bon
 nom: Jean II le Bon
 fictif: false
+qualite: Roi de France de 1350 à 1364
+naissance: '1319-04-26'
+mort: '1364-04-08'
+credit_portrait: Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:14th-century_unknown_painters_-_Portrait_of_Jean_le_Bon,_King_of_France_-_WGA23666.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean_II_le_Bon
+  wikidata: Q169992

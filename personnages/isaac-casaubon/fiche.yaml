@@ -3,5 +3,10 @@ slug: isaac-casaubon
 nom: Isaac Casaubon
 fictif: false
 nom_de_tri: Casaubon, Isaac
+qualite: Humaniste et érudit protestant
+naissance: '1559-02-18'
+mort: '1614-07-01'
+credit_portrait: '[CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portret_van_Isaac_Casaubon,_filoloog_en_theoloog_Icones_44.tiff).'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Isaac_Casaubon
+  wikidata: Q436002

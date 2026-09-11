@@ -3,5 +3,10 @@ slug: louis-pasteur
 nom: Louis Pasteur
 fictif: false
 nom_de_tri: Pasteur, Louis
+qualite: Chimiste et biologiste français, fondateur de la microbiologie
+naissance: '1822-12-27'
+mort: '1895-09-28'
+credit_portrait: Paul Nadar, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Louis_Pasteur_(1822_-_1895),_microbiologist_and_chemist_Wellcome_V0026980.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Louis_Pasteur
+  wikidata: Q529

@@ -2,5 +2,10 @@ schema_version: 1
 slug: nestorius
 nom: Nestorius
 fictif: false
+qualite: Archevêque et patriarche de Constantinople
+naissance: 0381
+mort: '0451'
+credit_portrait: Dionisius, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:EcumenicalCouncil_3rd_09-07.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Nestorius
+  wikidata: Q185073

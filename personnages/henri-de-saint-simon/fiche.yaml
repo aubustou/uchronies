@@ -3,5 +3,10 @@ slug: henri-de-saint-simon
 nom: Henri de Saint-Simon
 fictif: false
 nom_de_tri: Saint-Simon, Henri de
+qualite: Économiste et philosophe français
+naissance: '1760-10-17'
+mort: '1825-05-19'
+credit_portrait: Godefroy Engelmann the Elder, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Claude_Henri_de_Rouvroy.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Henri_de_Saint-Simon
+  wikidata: Q82934

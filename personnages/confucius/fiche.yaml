@@ -2,5 +2,10 @@ schema_version: 1
 slug: confucius
 nom: Confucius
 fictif: false
+qualite: Penseur et philosophe chinois
+naissance: -0552-10-09
+mort: -0479-03-09
+credit_portrait: Anonymous Chinese painter of the Western Han period, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Confucius,_fresco_from_a_Western_Han_tomb_of_Dongping_County,_Shandong_province,_China.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Confucius
+  wikidata: Q4604

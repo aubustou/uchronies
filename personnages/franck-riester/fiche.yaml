@@ -3,5 +3,9 @@ slug: franck-riester
 nom: Franck Riester
 fictif: false
 nom_de_tri: Riester, Franck
+qualite: Homme politique français
+naissance: '1974-01-03'
+credit_portrait: ActuaLitté, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Franck_Riester_2019_(cropped).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Franck_Riester
+  wikidata: Q64463

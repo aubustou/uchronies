@@ -3,5 +3,10 @@ slug: jean-zay
 nom: Jean Zay
 fictif: false
 nom_de_tri: Zay, Jean
+qualite: Avocat et homme politique français
+naissance: '1904-08-06'
+mort: '1944-06-20'
+credit_portrait: Unknown author Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jean_Zay_1936.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean_Zay
+  wikidata: Q713487

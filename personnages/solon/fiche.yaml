@@ -2,5 +2,10 @@ schema_version: 1
 slug: solon
 nom: Solon
 fictif: false
+qualite: Homme d’État, législateur et poète athénien
+naissance: -0638
+mort: -0558
+credit_portrait: Sailko, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ignoto,_c.d._solone,_replica_del_90_dc_ca_da_orig._greco_del_110_ac._ca,_6143.JPG).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Solon
+  wikidata: Q133337

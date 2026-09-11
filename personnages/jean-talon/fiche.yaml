@@ -3,5 +3,10 @@ slug: jean-talon
 nom: Jean Talon
 fictif: false
 nom_de_tri: Talon, Jean
+qualite: Intendant de la Nouvelle-France
+naissance: '1626-01-08'
+mort: '1694-11-23'
+credit_portrait: Claude François, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_de_Jean_Talon_(%C3%A9claircie).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean_Talon
+  wikidata: Q368806

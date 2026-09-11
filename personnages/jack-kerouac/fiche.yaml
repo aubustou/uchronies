@@ -3,5 +3,10 @@ slug: jack-kerouac
 nom: Jack Kerouac
 fictif: false
 nom_de_tri: Kerouac, Jack
+qualite: Écrivain et poète américain
+naissance: '1922-03-12'
+mort: '1969-10-21'
+credit_portrait: Tom Palumbo from New York, NY, USA, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kerouac_by_Palumbo.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jack_Kerouac
+  wikidata: Q160534

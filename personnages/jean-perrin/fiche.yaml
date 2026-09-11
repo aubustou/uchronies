@@ -3,5 +3,10 @@ slug: jean-perrin
 nom: Jean Perrin
 fictif: false
 nom_de_tri: Perrin, Jean
+qualite: Physicien, chimiste et homme politique français
+naissance: '1870-09-30'
+mort: '1942-04-17'
+credit_portrait: Agence de presse Meurisse, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jean_Perrin_1926.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean_Perrin
+  wikidata: Q134085

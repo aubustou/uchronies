@@ -3,5 +3,10 @@ slug: guy-la-chambre
 nom: Guy La Chambre
 fictif: false
 nom_de_tri: La Chambre, Guy
+qualite: Personnalité politique française
+naissance: '1898-06-05'
+mort: '1975-05-24'
+credit_portrait: Agence Mondial, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:M._Guy_La_Chambre,_sous-secr%C3%A9taire_d%27Etat_%C3%A0_la_Pr%C3%A9sidence_du_Conseil.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Guy_La_Chambre
+  wikidata: Q3121895

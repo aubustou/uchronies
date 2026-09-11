@@ -3,5 +3,10 @@ slug: edward-teller
 nom: Edward Teller
 fictif: false
 nom_de_tri: Teller, Edward
+qualite: Physicien nucléaire hongro-américain
+naissance: '1908-01-15'
+mort: '2003-09-09'
+credit_portrait: Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:EdwardTeller1958.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Edward_Teller
+  wikidata: Q6733

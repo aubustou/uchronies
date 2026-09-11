@@ -3,5 +3,9 @@ slug: robert-puiseux
 nom: Robert Puiseux
 fictif: false
 nom_de_tri: Puiseux, Robert
+qualite: Industriel français
+naissance: '1892-03-01'
+mort: '1991-02-23'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Robert_Puiseux
+  wikidata: Q3436122

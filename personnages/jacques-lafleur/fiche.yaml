@@ -3,5 +3,9 @@ slug: jacques-lafleur
 nom: Jacques Lafleur
 fictif: false
 nom_de_tri: Lafleur, Jacques
+qualite: Personnalité politique française
+naissance: '1932-11-20'
+mort: '2010-12-04'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jacques_Lafleur
+  wikidata: Q3159243

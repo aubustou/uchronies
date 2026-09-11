@@ -2,5 +2,10 @@ schema_version: 1
 slug: napoleon-ii
 nom: Napoléon II
 fictif: false
+qualite: Empereur des Français du 22 juin au 7 juillet 1815 et Grand Aigle de la Légion d'honneur
+naissance: '1811-03-20'
+mort: '1832-07-22'
+credit_portrait: Moritz Michael Daffinger, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Michael_Moritz_Daffinger_-_Der_Herzog_von_Reichstadt_-_2085_-_%C3%96sterreichische_Galerie_Belvedere.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Napoléon_II
+  wikidata: Q7723

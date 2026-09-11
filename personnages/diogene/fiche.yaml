@@ -2,5 +2,10 @@ schema_version: 1
 slug: diogene
 nom: Diogène
 fictif: false
+qualite: Philosophe grec de l'Antiquité associé à l'école cynique
+naissance: '-0412'
+mort: '-0323'
+credit_portrait: 'Diogenes-statue-Sinop.JPG : Tony f derivative work: Singinglemon ( talk ), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diogenes-statue-Sinop-enhanced.jpg).'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Diogène_de_Sinope
+  wikidata: Q59180

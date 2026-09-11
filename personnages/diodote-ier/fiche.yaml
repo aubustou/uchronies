@@ -2,5 +2,8 @@ schema_version: 1
 slug: diodote-ier
 nom: Diodote Ier
 fictif: false
+qualite: Roi de Bactriane
+credit_portrait: World Imaging, [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DiodotusGoldCoin.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Diodote_Ier
+  wikidata: Q335032

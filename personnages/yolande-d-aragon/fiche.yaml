@@ -2,5 +2,10 @@ schema_version: 1
 slug: yolande-d-aragon
 nom: Yolande d’Aragon
 fictif: false
+qualite: Duchesse d'Anjou
+naissance: '1384-08-11'
+mort: '1442-11-14'
+credit_portrait: Maître de Barthélemy l'Anglais, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yolande_of_Aragon.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Yolande_d%27Aragon_(morte_en_1442)
+  wikidata: Q235174

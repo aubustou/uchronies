@@ -3,5 +3,10 @@ slug: alfred-dreyfus
 nom: Alfred Dreyfus
 fictif: false
 nom_de_tri: Dreyfus, Alfred
+qualite: Général français d'origine alsacienne et de confession juive
+naissance: '1859-10-09'
+mort: '1935-07-12'
+credit_portrait: Aron Gerschel, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alfred_Dreyfus_(1859-1935).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Alfred_Dreyfus
+  wikidata: Q171826

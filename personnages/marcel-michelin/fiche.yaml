@@ -3,5 +3,10 @@ slug: marcel-michelin
 nom: Marcel Michelin
 fictif: false
 nom_de_tri: Michelin, Marcel
+qualite: Homme d'affaires français
+naissance: '1886-04-12'
+mort: '1945-01-21'
+credit_portrait: Agence Rol, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marcel_Michelin_1931.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Marcel_Michelin
+  wikidata: Q3289227

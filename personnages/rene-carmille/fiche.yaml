@@ -3,5 +3,10 @@ slug: rene-carmille
 nom: René Carmille
 fictif: false
 nom_de_tri: Carmille, René
+qualite: Polytechnicien, créateur du service statistique de la France
+naissance: '1886-01-08'
+mort: '1945-01-25'
+credit_portrait: Julien Demade, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carmille.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Ren%C3%A9_Carmille
+  wikidata: Q118530

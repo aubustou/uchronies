@@ -2,5 +2,10 @@ schema_version: 1
 slug: attila
 nom: Attila
 fictif: false
+qualite: Roi des Huns de 434 à 453
+naissance: 0395
+mort: '0453'
+credit_portrait: Julio Strozza, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Attila_Hunnorum_Rex_Flagellum_Dei_Aquilejae_Eversor_Utini_Instaurator.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Attila
+  wikidata: Q36724

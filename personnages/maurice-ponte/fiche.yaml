@@ -3,5 +3,9 @@ slug: maurice-ponte
 nom: Maurice Ponte
 fictif: false
 nom_de_tri: Ponte, Maurice
+qualite: Ingénieur français
+naissance: '1902-04-05'
+mort: '1983-09-26'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Maurice_Ponte
+  wikidata: Q3301278

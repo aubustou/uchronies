@@ -2,5 +2,10 @@ schema_version: 1
 slug: robert-ii
 nom: Robert II
 fictif: false
+qualite: Roi des Francs de 996 à 1031
+naissance: '0972-03-27'
+mort: '1031-07-20'
+credit_portrait: Natalis de Wailly, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sceau_de_Robert_II_le_pieux.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Robert_II_le_Pieux
+  wikidata: Q178918

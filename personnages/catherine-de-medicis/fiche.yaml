@@ -3,5 +3,10 @@ slug: catherine-de-medicis
 nom: Catherine de Médicis
 fictif: false
 nom_de_tri: Médicis, Catherine de
+qualite: Reine et régente du royaume de France
+naissance: '1519-04-13'
+mort: '1589-01-05'
+credit_portrait: Attributed to François Clouet, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Catherine-de-medici.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Catherine_de_M%C3%A9dicis
+  wikidata: Q131552

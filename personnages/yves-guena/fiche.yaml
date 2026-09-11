@@ -3,5 +3,10 @@ slug: yves-guena
 nom: Yves Guéna
 fictif: false
 nom_de_tri: Guéna, Yves
+qualite: Homme politique français
+naissance: '1922-07-06'
+mort: '2016-03-03'
+credit_portrait: Alexandre Moatti, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yves_Gu%C3%A9na_2012_(crop).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Yves_Guéna
+  wikidata: Q342878

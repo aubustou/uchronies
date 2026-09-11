@@ -3,5 +3,10 @@ slug: gaston-cremieux
 nom: Gaston Crémieux
 fictif: false
 nom_de_tri: Crémieux, Gaston
+qualite: Écrivain français
+naissance: '1836-06-22'
+mort: '1871-11-30'
+credit_portrait: Eugène Appert, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gaston_Cr%C3%A9mieux2.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Gaston_Cr%C3%A9mieux
+  wikidata: Q3098968

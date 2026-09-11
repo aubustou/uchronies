@@ -3,5 +3,10 @@ slug: eugene-varlin
 nom: Eugène Varlin
 fictif: false
 nom_de_tri: Varlin, Eugène
+qualite: Socialiste français
+naissance: '1839-10-05'
+mort: '1871-05-28'
+credit_portrait: Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Varlin-eugene.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Varlin
+  wikidata: Q2426660

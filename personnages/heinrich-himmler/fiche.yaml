@@ -3,5 +3,10 @@ slug: heinrich-himmler
 nom: Heinrich Himmler
 fictif: false
 nom_de_tri: Himmler, Heinrich
+qualite: Homme politique nazi et militaire allemand
+naissance: '1900-10-07'
+mort: '1945-05-23'
+credit_portrait: Friedrich Franz Bauer, [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S72707,_Heinrich_Himmler.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Heinrich_Himmler
+  wikidata: Q43067

@@ -3,5 +3,10 @@ slug: louis-viannet
 nom: Louis Viannet
 fictif: false
 nom_de_tri: Viannet, Louis
+qualite: Syndicaliste français
+naissance: '1933-03-04'
+mort: '2017-10-22'
+credit_portrait: Olivier Victor Marius DUMAY, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Louis_Viannet.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Louis_Viannet
+  wikidata: Q786433

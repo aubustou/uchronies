@@ -2,5 +2,10 @@ schema_version: 1
 slug: athanase-d-alexandrie
 nom: Athanase d’Alexandrie
 fictif: false
+qualite: Patriarche d'Alexandrie, docteur et Père de l'Église
+naissance: 0296
+mort: '0373-05-02'
+credit_portrait: Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ikone_Athanasius_von_Alexandria.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Athanase_d%27Alexandrie
+  wikidata: Q44024

@@ -3,5 +3,10 @@ slug: franz-liszt
 nom: Franz Liszt
 fictif: false
 nom_de_tri: Liszt, Franz
+qualite: Compositeur et pianiste hongrois
+naissance: '1811-10-22'
+mort: '1886-07-31'
+credit_portrait: Franz Hanfstaengl, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FLisztFXD.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Franz_Liszt
+  wikidata: Q41309

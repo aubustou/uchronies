@@ -3,5 +3,10 @@ slug: pierre-messmer
 nom: Pierre Messmer
 fictif: false
 nom_de_tri: Messmer, Pierre
+qualite: Homme d'État français
+naissance: '1916-03-20'
+mort: '2007-08-29'
+credit_portrait: Roland Godefroy, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pierre_Messmer01.JPG).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Pierre_Messmer
+  wikidata: Q271822

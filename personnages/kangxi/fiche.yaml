@@ -2,5 +2,10 @@ schema_version: 1
 slug: kangxi
 nom: Kangxi
 fictif: false
+qualite: Empereur chinois
+naissance: '1654-05-04'
+mort: '1722-12-20'
+credit_portrait: Anonymous Unknown author Qing Dynasty Court Painter, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E4%BD%9A%E5%90%8D_%E3%80%8A%E6%B8%85%E5%9C%A3%E7%A5%96%E5%BA%B7%E7%86%99%E7%9A%87%E5%B8%9D%E6%9C%9D%E6%9C%8D%E5%83%8F%E3%80%8B.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Kangxi
+  wikidata: Q17790

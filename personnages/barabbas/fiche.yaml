@@ -2,5 +2,8 @@ schema_version: 1
 slug: barabbas
 nom: Barabbas
 fictif: false
+qualite: Personnage des Évangiles
+credit_portrait: Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GiveUsBarabbas.png).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Barabbas
+  wikidata: Q313417

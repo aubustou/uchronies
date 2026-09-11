@@ -3,5 +3,10 @@ slug: jean-baptiste-marchand
 nom: Jean-Baptiste Marchand
 fictif: false
 nom_de_tri: Marchand, Jean-Baptiste
+qualite: Militaire et explorateur français
+naissance: '1863-11-02'
+mort: '1934-01-13'
+credit_portrait: Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jean-baptiste-marchand.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean-Baptiste_Marchand
+  wikidata: Q947371

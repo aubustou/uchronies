@@ -3,5 +3,10 @@ slug: robert-guiscard
 nom: Robert Guiscard
 fictif: false
 nom_de_tri: Guiscard, Robert
+qualite: Conquérant normand en Italie au XIe siècle
+naissance: '1016'
+mort: '1085-07-17'
+credit_portrait: Lemercier, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RobertGuiscardAndRoger_(cropped).JPG).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Robert_Guiscard
+  wikidata: Q203792

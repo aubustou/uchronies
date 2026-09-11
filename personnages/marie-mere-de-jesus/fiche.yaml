@@ -2,5 +2,10 @@ schema_version: 1
 slug: marie-mere-de-jesus
 nom: Marie, mère de Jésus
 fictif: false
+qualite: Mère de Jésus de Nazareth
+naissance: -0018
+mort: 0048
+credit_portrait: Duccio di Buoninsegna, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duccio_The-Madonna-and-Child-128.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Marie_(mère_de_Jésus)
+  wikidata: Q345

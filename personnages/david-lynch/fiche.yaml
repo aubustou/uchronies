@@ -3,5 +3,10 @@ slug: david-lynch
 nom: David Lynch
 fictif: false
 nom_de_tri: Lynch, David
+qualite: Cinéaste, photographe, musicien et peintre américain
+naissance: '1946-01-20'
+mort: '2025-01-16'
+credit_portrait: Alan Light, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:David_Lynch_at_the_1990_Emmy_Awards.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/David_Lynch
+  wikidata: Q2071

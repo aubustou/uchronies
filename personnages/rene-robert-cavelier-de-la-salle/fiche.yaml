@@ -3,5 +3,10 @@ slug: rene-robert-cavelier-de-la-salle
 nom: René-Robert Cavelier de La Salle
 fictif: false
 nom_de_tri: Cavelier de La Salle, René-Robert
+qualite: Explorateur français
+naissance: '1643-11-21'
+mort: '1687-03-19'
+credit_portrait: Charles André Waltner (1846-1925), Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cavelier_de_la_salle.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Cavelier_de_La_Salle
+  wikidata: Q298156

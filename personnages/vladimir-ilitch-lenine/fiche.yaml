@@ -3,5 +3,10 @@ slug: vladimir-ilitch-lenine
 nom: Vladimir Ilitch Lénine
 fictif: false
 nom_de_tri: Lénine, Vladimir Ilitch
+qualite: Révolutionnaire et homme d'État russe puis soviétique (1870-1924)
+naissance: '1870-04-10'
+mort: '1924-01-21'
+credit_portrait: Pavel Zhukov, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vladimir_Lenin_in_July_1920_by_Pavel_Zhukov.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Vladimir_Ilitch_Lénine
+  wikidata: Q1394

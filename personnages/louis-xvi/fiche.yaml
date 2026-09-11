@@ -2,5 +2,10 @@ schema_version: 1
 slug: louis-xvi
 nom: Louis XVI
 fictif: false
+qualite: Roi de France et de Navarre de 1774 à 1791, puis roi des Français de 1791 à 1792
+naissance: '1754-08-23'
+mort: '1793-01-21'
+credit_portrait: Antoine-François Callet, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Antoine-Fran%C3%A7ois_Callet_-_Louis_XVI,_roi_de_France_et_de_Navarre_(1754-1793),_rev%C3%AAtu_du_grand_costume_royal_en_1779_-_Google_Art_Project.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Louis_XVI
+  wikidata: Q7732

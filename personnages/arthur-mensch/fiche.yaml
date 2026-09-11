@@ -3,5 +3,9 @@ slug: arthur-mensch
 nom: Arthur Mensch
 fictif: false
 nom_de_tri: Mensch, Arthur
+qualite: Entrepreneur français
+naissance: '1992-07-17'
+credit_portrait: Jan2342342423, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arthur_Mensch.png).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Arthur_Mensch
+  wikidata: Q123758735

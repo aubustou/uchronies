@@ -3,5 +3,10 @@ slug: george-h-w-bush
 nom: George H. W. Bush
 fictif: false
 nom_de_tri: Bush, George H. W.
+qualite: Homme d'État américain
+naissance: '1924-06-12'
+mort: '2018-11-30'
+credit_portrait: David Valdez, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:George_H._W._Bush_presidential_portrait_(cropped).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/George_H._W._Bush
+  wikidata: Q23505

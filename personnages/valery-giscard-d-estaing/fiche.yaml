@@ -3,5 +3,10 @@ slug: valery-giscard-d-estaing
 nom: Valéry Giscard d’Estaing
 fictif: false
 nom_de_tri: Giscard d’Estaing, Valéry
+qualite: Homme d'État français
+naissance: '1926-02-02'
+mort: '2020-12-02'
+credit_portrait: Christian Lambiotte, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Val%C3%A9ry_Giscard_d%27Estaing_(1975).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Valéry_Giscard_d%27Estaing
+  wikidata: Q2124

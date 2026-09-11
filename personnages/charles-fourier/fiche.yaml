@@ -3,5 +3,10 @@ slug: charles-fourier
 nom: Charles Fourier
 fictif: false
 nom_de_tri: Fourier, Charles
+qualite: Philosophe et économiste français
+naissance: '1772-04-07'
+mort: '1837-10-10'
+credit_portrait: Jean Gigoux, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7oise_Foliot_-_Jean_Gigoux_-_Portrait_de_Charles_Fourrier_(cropped)_(1).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Charles_Fourier
+  wikidata: Q181707

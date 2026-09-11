@@ -3,5 +3,10 @@ slug: ernest-duchesne
 nom: Ernest Duchesne
 fictif: false
 nom_de_tri: Duchesne, Ernest
+qualite: Médecin français
+naissance: '1874-05-30'
+mort: '1912-04-12'
+credit_portrait: Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duchesne.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Ernest_Duchesne
+  wikidata: Q715924

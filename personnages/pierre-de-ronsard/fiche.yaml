@@ -3,5 +3,10 @@ slug: pierre-de-ronsard
 nom: Pierre de Ronsard
 fictif: false
 nom_de_tri: Ronsard, Pierre de
+qualite: Poète français
+naissance: '1524-09-11'
+mort: '1585-12-27'
+credit_portrait: Benjamin Foulon, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_de_Ronsard_par_Benjamin_Foulon.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Pierre_de_Ronsard
+  wikidata: Q49752

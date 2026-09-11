@@ -2,5 +2,10 @@ schema_version: 1
 slug: jean-iv-de-bretagne
 nom: Jean IV de Bretagne
 fictif: false
+qualite: Duc de Bretagne de 1345 à 1399
+naissance: '1339'
+mort: '1399-11-01'
+credit_portrait: Jean Froissart, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jean_IV_de_Bretagne.png).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean_IV_de_Bretagne
+  wikidata: Q449008

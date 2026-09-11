@@ -2,5 +2,9 @@ schema_version: 1
 slug: jacques-fils-de-zebedee
 nom: Jacques, fils de Zébédée
 fictif: false
+qualite: Apôtre du Christ
+mort: '0044'
+credit_portrait: anonymous, [CC BY-SA 2.0 fr](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dijon_fine_arts_museum_mg_1626.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jacques_le_Majeur
+  wikidata: Q43999

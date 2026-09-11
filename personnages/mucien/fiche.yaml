@@ -2,5 +2,7 @@ schema_version: 1
 slug: mucien
 nom: Mucien
 fictif: false
+qualite: Écrivain, homme politique et militaire romain
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Mucien
+  wikidata: Q521520

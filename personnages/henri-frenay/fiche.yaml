@@ -3,5 +3,10 @@ slug: henri-frenay
 nom: Henri Frenay
 fictif: false
 nom_de_tri: Frenay, Henri
+qualite: Personnalité politique française
+naissance: '1905-11-19'
+mort: '1988-08-06'
+credit_portrait: '[Maurice] Frink; restoration by Christoph Braun, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Henri_Frenay,_head_and_shoulders_ppmsca.13371_edit.jpg).'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Henri_Frenay
+  wikidata: Q463367

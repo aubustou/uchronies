@@ -3,5 +3,9 @@ slug: pierre-lacoste
 nom: Pierre Lacoste
 fictif: false
 nom_de_tri: Lacoste, Pierre
+qualite: Officier de marine et haut fonctionnaire français
+naissance: '1924-01-23'
+mort: '2020-01-13'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Pierre_Lacoste
+  wikidata: Q787717

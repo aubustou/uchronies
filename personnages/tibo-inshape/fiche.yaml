@@ -2,5 +2,9 @@ schema_version: 1
 slug: tibo-inshape
 nom: Tibo InShape
 fictif: false
+qualite: Vidéaste français
+naissance: '1992-01-19'
+credit_portrait: Lucas Brasier, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tibo_InShape_en_2021.png).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Tibo_InShape
+  wikidata: Q31969862

@@ -3,5 +3,10 @@ slug: toussaint-louverture
 nom: Toussaint Louverture
 fictif: false
 nom_de_tri: Louverture, Toussaint
+qualite: Esclave affranchi, chef de la révolution haïtienne
+naissance: '1743-05-20'
+mort: '1803-04-07'
+credit_portrait: Unknown author Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Toussaint_Louverture.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Toussaint_Louverture
+  wikidata: Q205783

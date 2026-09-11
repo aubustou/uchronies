@@ -2,5 +2,9 @@ schema_version: 1
 slug: charles-iii-le-gros
 nom: Charles III le Gros
 fictif: false
+naissance: 0839
+mort: '0888-01-13'
+credit_portrait: Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Charles_III_the_Fat.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Charles_III_le_Gros
+  wikidata: Q150712

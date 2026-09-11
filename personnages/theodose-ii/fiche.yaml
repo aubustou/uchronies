@@ -2,5 +2,10 @@ schema_version: 1
 slug: theodose-ii
 nom: Théodose II
 fictif: false
+qualite: Empereur byzantin de 408 à 450
+naissance: '0401-04-10'
+mort: '0450-07-28'
+credit_portrait: '[CC BY 2.5](https://creativecommons.org/licenses/by/2.5), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Theodosius_II_Louvre_Ma1036.jpg).'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Théodose_II
+  wikidata: Q160353

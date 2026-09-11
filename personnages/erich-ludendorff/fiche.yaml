@@ -3,5 +3,10 @@ slug: erich-ludendorff
 nom: Erich Ludendorff
 fictif: false
 nom_de_tri: Ludendorff, Erich
+qualite: Militaire et homme politique allemand (1865-1937)
+naissance: '1865-04-09'
+mort: '1937-12-20'
+credit_portrait: Alexander Binder, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Erich_Ludendorff.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Erich_Ludendorff
+  wikidata: Q58579

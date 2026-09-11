@@ -3,5 +3,10 @@ slug: guillaume-bude
 nom: Guillaume Budé
 fictif: false
 nom_de_tri: Budé, Guillaume
+qualite: Humaniste français (1467-1540)
+naissance: '1467-01-26'
+mort: '1540-08-22'
+credit_portrait: Jean Clouet, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Guillaume_Bud%C3%A9_by_Jean_Clouet.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Guillaume_Budé
+  wikidata: Q353668

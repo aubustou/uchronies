@@ -3,5 +3,9 @@ slug: anne-hidalgo
 nom: Anne Hidalgo
 fictif: false
 nom_de_tri: Hidalgo, Anne
+qualite: Femme politique française
+naissance: '1959-06-19'
+credit_portrait: Jacques Paquier, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:(Anne_Hidalgo)_2020._Jacques_Paquier._P%C3%A9cresse_-_Ollier_-_Hidalgo_(cropped).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Anne_Hidalgo
+  wikidata: Q2851133

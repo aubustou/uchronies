@@ -3,5 +3,9 @@ slug: michel-muller
 nom: Michel Muller
 fictif: false
 nom_de_tri: Muller, Michel
+qualite: Comédien, humoriste, réalisateur, scénariste
+naissance: '1966-09-09'
+credit_portrait: Valérie Heinz, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Michel_Muller.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Michel_Muller_(humoriste)
+  wikidata: Q79152

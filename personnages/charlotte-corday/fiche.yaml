@@ -3,5 +3,10 @@ slug: charlotte-corday
 nom: Charlotte Corday
 fictif: false
 nom_de_tri: Corday, Charlotte
+qualite: Personnalité de la Révolution française
+naissance: '1768-07-27'
+mort: '1793-07-17'
+credit_portrait: Jean-Jacques Hauer, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Charlotte_Corday.PNG).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Charlotte_Corday
+  wikidata: Q216063

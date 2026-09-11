@@ -3,5 +3,9 @@ slug: louis-boyard
 nom: Louis Boyard
 fictif: false
 nom_de_tri: Boyard, Louis
+qualite: Homme politique français
+naissance: '2000-08-26'
+credit_portrait: Babar BZH, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Louis_Boyard_(cropped).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Louis_Boyard
+  wikidata: Q112654108

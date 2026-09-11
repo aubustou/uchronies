@@ -3,5 +3,9 @@ slug: bernard-arnault
 nom: Bernard Arnault
 fictif: false
 nom_de_tri: Arnault, Bernard
+qualite: Chef d'entreprise français
+naissance: '1949-03-05'
+credit_portrait: Jérémy Barande, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bernard_Arnault_(3)_-_2017_(cropped).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Bernard_Arnault
+  wikidata: Q32055

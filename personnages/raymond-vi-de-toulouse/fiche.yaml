@@ -2,5 +2,10 @@ schema_version: 1
 slug: raymond-vi-de-toulouse
 nom: Raymond VI de Toulouse
 fictif: false
+qualite: Marquis de Provence de 1194 à 1222, comte de Toulouse de 1195 à 1215 puis de 1218 à 1222
+naissance: '1156-10-27'
+mort: '1222-08-02'
+credit_portrait: Guérin Nicolas ( messages ) 17:59, 13 September 2008 (UTC), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Salle_des_illustres_10.JPG).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Raymond_VI_de_Toulouse
+  wikidata: Q356564

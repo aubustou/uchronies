@@ -2,5 +2,10 @@ schema_version: 1
 slug: cyrille-d-alexandrie
 nom: Cyrille d’Alexandrie
 fictif: false
+qualite: Patriarche d'Alexandrie de 412 à 444
+naissance: '0376'
+mort: '0444-06-27'
+credit_portrait: Catedrales e Iglesias/Cathedrals and Churches from Puebla de los Ángeles, Mexico, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cyril_of_Alexandria_at_Catedral_Ortodoxa_San_Jorge.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Cyrille_d%27Alexandrie
+  wikidata: Q44079

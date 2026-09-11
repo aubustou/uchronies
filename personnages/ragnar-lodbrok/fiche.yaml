@@ -2,5 +2,8 @@ schema_version: 1
 slug: ragnar-lodbrok
 nom: Ragnar Lodbrok
 fictif: false
+qualite: Roi semi-légendaire de Suède et de Danemark
+credit_portrait: Hugo Hamilton (1802–1871), Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ragnar_Lodbroks_d%C3%B6d_by_Hugo_Hamilton.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Ragnar_Lodbrok
+  wikidata: Q314492

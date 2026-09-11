@@ -2,5 +2,10 @@ schema_version: 1
 slug: louis-xviii
 nom: Louis XVIII
 fictif: false
+qualite: Roi de France et de Navarre de 1814 à 1815 et de 1815 à 1824
+naissance: '1755-11-17'
+mort: '1824-09-16'
+credit_portrait: Unidentified painter, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Louis_XVIII_of_France.png).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Louis_XVIII
+  wikidata: Q7750

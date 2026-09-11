@@ -3,5 +3,10 @@ slug: jacques-marquette
 nom: Jacques Marquette
 fictif: false
 nom_de_tri: Marquette, Jacques
+qualite: Prêtre, missionnaire jésuite et explorateur français
+naissance: '1637-06-01'
+mort: '1675-05-18'
+credit_portrait: Wilhelm Lamprecht, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pere_Marquette_close-up.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jacques_Marquette
+  wikidata: Q336630

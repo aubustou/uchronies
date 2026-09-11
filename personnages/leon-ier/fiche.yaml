@@ -2,5 +2,10 @@ schema_version: 1
 slug: leon-ier
 nom: Léon Ier
 fictif: false
+qualite: 45e pape de l'Église catholique, de 440 à 461
+naissance: 0390
+mort: '0461-11-11'
+credit_portrait: Francisco Herrera the Younger, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Herrera_mozo_San_Le%C3%B3n_magno_Lienzo._%C3%93valo._164_x_105_cm._Museo_del_Prado.png).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Léon_Ier_le_Grand
+  wikidata: Q43954

@@ -3,5 +3,10 @@ slug: louis-jolliet
 nom: Louis Jolliet
 fictif: false
 nom_de_tri: Jolliet, Louis
+qualite: Explorateur canadien
+naissance: '1645-09-21'
+mort: '1700'
+credit_portrait: 'photo: Jean Gagnon, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Louis_Jolliet.JPG).'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Louis_Jolliet
+  wikidata: Q506618

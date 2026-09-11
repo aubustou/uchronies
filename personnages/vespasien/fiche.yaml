@@ -2,5 +2,10 @@ schema_version: 1
 slug: vespasien
 nom: Vespasien
 fictif: false
+qualite: Neuvième empereur romain de 69 à 79, fondateur de la dynastie des Flaviens
+naissance: '0009-11-17'
+mort: '0079-06-04'
+credit_portrait: Livioandronico2013, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Head_of_Vespasianus_in_Palazzo_Massimo_(Rome).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Vespasien
+  wikidata: Q1419

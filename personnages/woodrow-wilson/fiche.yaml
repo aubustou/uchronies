@@ -3,5 +3,10 @@ slug: woodrow-wilson
 nom: Woodrow Wilson
 fictif: false
 nom_de_tri: Wilson, Woodrow
+qualite: Homme d'État américain
+naissance: '1856-12-28'
+mort: '1924-02-03'
+credit_portrait: Harris & Ewing, photographer, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Woodrow_Wilson_Harris_%26_Ewing_(3x4_cropped_b).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Woodrow_Wilson
+  wikidata: Q34296

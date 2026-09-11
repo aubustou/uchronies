@@ -3,5 +3,10 @@ slug: saint-amand-bazard
 nom: Saint-Amand Bazard
 fictif: false
 nom_de_tri: Bazard, Saint-Amand
+qualite: Économiste français et socialiste
+naissance: '1791-09-19'
+mort: '1832-07-29'
+credit_portrait: Hendrik Scheffer, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scheffer,_Henry_-_Portrait_de_Saint-Amand_Bazard_-_D_89.235_-_Mus%C3%A9e_de_la_Vie_romantique.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Saint-Amand_Bazard
+  wikidata: Q2983629

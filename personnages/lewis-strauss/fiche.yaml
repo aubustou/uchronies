@@ -3,5 +3,10 @@ slug: lewis-strauss
 nom: Lewis Strauss
 fictif: false
 nom_de_tri: Strauss, Lewis
+qualite: Personnalité américaine liée au programme nucléaire des États-Unis
+naissance: '1896-01-31'
+mort: '1974-01-21'
+credit_portrait: 'Credit: National Oceanic and Atmospheric Administration/Department of Commerce [1], Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lewis_Lichtenstein_Strauss_pers0164.jpg).'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Lewis_Strauss
+  wikidata: Q1822160

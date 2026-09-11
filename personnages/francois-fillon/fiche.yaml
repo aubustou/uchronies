@@ -3,5 +3,9 @@ slug: francois-fillon
 nom: François Fillon
 fictif: false
 nom_de_tri: Fillon, François
+qualite: Homme d'État français
+naissance: '1954-03-04'
+credit_portrait: Marie-Lan Nguyen, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Fillon_2010.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/François_Fillon
+  wikidata: Q101410

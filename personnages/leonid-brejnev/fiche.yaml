@@ -3,5 +3,10 @@ slug: leonid-brejnev
 nom: Leonid Brejnev
 fictif: false
 nom_de_tri: Brejnev, Leonid
+qualite: Homme d'État soviétique, secrétaire général du Parti communiste de l'Union soviétique
+naissance: '1906-12-19'
+mort: '1982-11-10'
+credit_portrait: Vladimir Musaelyan, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leonid_Brezjnev,_leider_van_de_Sovjet-Unie,_Bestanddeelnr_925-6564.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Leonid_Brejnev
+  wikidata: Q765165

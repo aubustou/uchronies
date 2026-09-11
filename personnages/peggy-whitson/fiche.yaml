@@ -3,5 +3,9 @@ slug: peggy-whitson
 nom: Peggy Whitson
 fictif: false
 nom_de_tri: Whitson, Peggy
+qualite: Astronaute américaine
+naissance: '1960-02-09'
+credit_portrait: NASA, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PeggyWhitson-NASA.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Peggy_Whitson
+  wikidata: Q235523

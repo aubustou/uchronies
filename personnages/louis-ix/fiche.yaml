@@ -2,5 +2,10 @@ schema_version: 1
 slug: louis-ix
 nom: Louis IX
 fictif: false
+qualite: Roi de France de 1226 à 1270 canonisé par l'Église catholique
+naissance: '1214-04-25'
+mort: '1270-08-25'
+credit_portrait: Anonymous Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Saintlouis.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Louis_IX
+  wikidata: Q346

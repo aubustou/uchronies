@@ -3,5 +3,9 @@ slug: george-lucas
 nom: George Lucas
 fictif: false
 nom_de_tri: Lucas, George
+qualite: Cinéaste et producteur américain
+naissance: '1944-05-14'
+credit_portrait: nicolas genin, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:George_Lucas_cropped_2009.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/George_Lucas
+  wikidata: Q38222

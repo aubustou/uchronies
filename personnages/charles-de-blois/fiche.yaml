@@ -2,5 +2,10 @@ schema_version: 1
 slug: charles-de-blois
 nom: Charles de Blois
 fictif: false
+qualite: Prétendant au duché de Bretagne
+naissance: '1319'
+mort: '1364-09-29'
+credit_portrait: André du Chesne, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CarlosIdebritania.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Charles_de_Blois
+  wikidata: Q454063

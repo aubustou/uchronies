@@ -2,5 +2,10 @@ schema_version: 1
 slug: louis-iii-de-baviere
 nom: Louis III de Bavière
 fictif: false
+qualite: Militaire allemand
+naissance: '1845-01-07'
+mort: '1921-10-18'
+credit_portrait: Frank Eugene, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Crown_Prince_Ludwig_III_of_Bavaria_MET_DP72095.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Louis_III_(roi_de_Bavière)
+  wikidata: Q44393

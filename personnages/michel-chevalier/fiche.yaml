@@ -3,5 +3,10 @@ slug: michel-chevalier
 nom: Michel Chevalier
 fictif: false
 nom_de_tri: Chevalier, Michel
+qualite: Homme politique et économiste français
+naissance: '1806-01-13'
+mort: '1879-11-18'
+credit_portrait: Unknown author Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Michel_Chevalier_1860s.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Michel_Chevalier_(homme_politique)
+  wikidata: Q1930688

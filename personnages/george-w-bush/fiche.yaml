@@ -3,5 +3,9 @@ slug: george-w-bush
 nom: George W. Bush
 fictif: false
 nom_de_tri: Bush, George W.
+qualite: Homme d'État américain
+naissance: '1946-07-06'
+credit_portrait: Eric Draper, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:George-W-Bush.jpeg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/George_W._Bush
+  wikidata: Q207

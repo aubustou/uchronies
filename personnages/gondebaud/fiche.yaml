@@ -2,5 +2,10 @@ schema_version: 1
 slug: gondebaud
 nom: Gondebaud
 fictif: false
+qualite: Roi des Burgondes
+naissance: '0450'
+mort: '0516'
+credit_portrait: Codex, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gondebaud_par_Roger_Ferrier_Place_du_bourg_de_Four.JPG).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Gondebaud
+  wikidata: Q364245

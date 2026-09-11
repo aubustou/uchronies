@@ -2,5 +2,9 @@ schema_version: 1
 slug: squeezie
 nom: Squeezie
 fictif: false
+qualite: Vidéaste web français
+naissance: '1996-01-27'
+credit_portrait: Zack Nani, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Squeezie_Zack_en_Roue_Libre_2025_(cropped).png).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Squeezie
+  wikidata: Q20971386

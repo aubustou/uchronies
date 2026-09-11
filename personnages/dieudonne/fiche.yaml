@@ -2,5 +2,9 @@ schema_version: 1
 slug: dieudonne
 nom: Dieudonné
 fictif: false
+qualite: Humoriste, acteur et militant politique français
+naissance: '1966-02-11'
+credit_portrait: Copyleft, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dieudonn%C3%A9,_humoriste_(2009).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Dieudonn%C3%A9
+  wikidata: Q689494

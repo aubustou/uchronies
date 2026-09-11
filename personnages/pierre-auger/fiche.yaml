@@ -3,5 +3,10 @@ slug: pierre-auger
 nom: Pierre Auger
 fictif: false
 nom_de_tri: Auger, Pierre
+qualite: Physicien français
+naissance: '1899-05-14'
+mort: '1993-12-24'
+credit_portrait: Willy Pragher, [CC BY 3.0 de](https://creativecommons.org/licenses/by/3.0/de/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:9._Tagung_1959_Physiker_stehend_P._Auger,Paris,_Otto_Hahn_-_W134Nr.058141_-_Willy_Pragher_(cropped).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Pierre_Victor_Auger
+  wikidata: Q552004

@@ -3,5 +3,9 @@ slug: gaston-berger
 nom: Gaston Berger
 fictif: false
 nom_de_tri: Berger, Gaston
+qualite: Philosophe français
+naissance: '1896-10-01'
+mort: '1960-11-13'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Gaston_Berger
+  wikidata: Q2757496

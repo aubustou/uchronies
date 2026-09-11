@@ -3,5 +3,10 @@ slug: quintus-aurelius-symmaque
 nom: Quintus Aurelius Symmaque
 fictif: false
 nom_de_tri: Symmaque, Quintus Aurelius
+qualite: Orateur, sénateur et écrivain romain
+naissance: '0345'
+mort: '0402'
+credit_portrait: QuartierLatin1968, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Symmacho_portrait_terrestre,_British_Museum.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Quintus_Aurelius_Symmaque
+  wikidata: Q355720

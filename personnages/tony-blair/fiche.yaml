@@ -3,5 +3,9 @@ slug: tony-blair
 nom: Tony Blair
 fictif: false
 nom_de_tri: Blair, Tony
+qualite: Homme d'État britannique
+naissance: '1953-05-06'
+credit_portrait: Pavel Golovkin, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tony_Blair_2010_(cropped).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Tony_Blair
+  wikidata: Q9545

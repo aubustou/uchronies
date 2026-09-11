@@ -3,5 +3,10 @@ slug: jacques-cartier
 nom: Jacques Cartier
 fictif: false
 nom_de_tri: Cartier, Jacques
+qualite: Explorateur, navigateur et homme d'État français (1491-1557)
+naissance: '1491-12-31'
+mort: '1557-09-24'
+credit_portrait: Théophile Hamel / After François Nicholas Riss, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jacques_Cartier_1851-1852.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jacques_Cartier
+  wikidata: Q7321

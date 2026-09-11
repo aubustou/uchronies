@@ -3,5 +3,10 @@ slug: arthur-de-richemont
 nom: Arthur de Richemont
 fictif: false
 nom_de_tri: Richemont, Arthur de
+qualite: Duc de Bretagne, connétable de France et compagnon d'armes de Jeanne d'Arc
+naissance: '1393-08-24'
+mort: '1458-12-26'
+credit_portrait: After Jean Fouquet, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arthur_III_de_Bretagne.png).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Arthur_de_Richemont
+  wikidata: Q454053

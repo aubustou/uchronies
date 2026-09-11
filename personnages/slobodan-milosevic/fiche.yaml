@@ -3,5 +3,10 @@ slug: slobodan-milosevic
 nom: Slobodan Milošević
 fictif: false
 nom_de_tri: Milošević, Slobodan
+qualite: Homme d'État yougoslave
+naissance: '1941-08-20'
+mort: '2006-03-11'
+credit_portrait: Associated Press (AP) Agency / SCANPIX, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Slobodan_Milosevic_in_French_delegation_2000.png).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Slobodan_Milošević
+  wikidata: Q47139

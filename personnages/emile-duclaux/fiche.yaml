@@ -3,5 +3,10 @@ slug: emile-duclaux
 nom: Émile Duclaux
 fictif: false
 nom_de_tri: Duclaux, Émile
+qualite: Physicien, chimiste et biologiste français
+naissance: '1840-06-24'
+mort: '1904-05-03'
+credit_portrait: Unknown (Mondadori Publishers), Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emile_Duclaux_1900s.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Émile_Duclaux
+  wikidata: Q2354446

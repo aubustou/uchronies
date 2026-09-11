@@ -2,5 +2,10 @@ schema_version: 1
 slug: claude
 nom: Claude
 fictif: false
+qualite: Quatrième empereur romain de 41 à 54
+naissance: -0010-08-01
+mort: '0054-10-13'
+credit_portrait: Coyau, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Versailles,_salon_de_la_paix,_buste_d%27empereur_romain_(Claude).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Claude_(empereur_romain)
+  wikidata: Q1411

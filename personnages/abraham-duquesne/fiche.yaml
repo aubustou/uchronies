@@ -3,5 +3,10 @@ slug: abraham-duquesne
 nom: Abraham Duquesne
 fictif: false
 nom_de_tri: Duquesne, Abraham
+qualite: Officier de marine français
+naissance: '1610'
+mort: '1688-02-02'
+credit_portrait: Antoine Graincourt, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Graincourt_-_Abraham_Duquesne_-_Versailles.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Abraham_Duquesne
+  wikidata: Q329966

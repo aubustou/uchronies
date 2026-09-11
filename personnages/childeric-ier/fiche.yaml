@@ -2,5 +2,9 @@ schema_version: 1
 slug: childeric-ier
 nom: Childéric Ier
 fictif: false
+naissance: '0436'
+mort: 0481
+credit_portrait: Unknown author Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CHILDERICI_REGIS.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Childéric_Ier
+  wikidata: Q193869

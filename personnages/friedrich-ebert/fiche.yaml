@@ -3,5 +3,10 @@ slug: friedrich-ebert
 nom: Friedrich Ebert
 fictif: false
 nom_de_tri: Ebert, Friedrich
+qualite: Homme d'État allemand
+naissance: '1871-02-04'
+mort: '1925-02-28'
+credit_portrait: Georg Pahl, [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-00015,_Friedrich_Ebert.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Friedrich_Ebert
+  wikidata: Q2646

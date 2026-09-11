@@ -2,5 +2,10 @@ schema_version: 1
 slug: coluche
 nom: Coluche
 fictif: false
+qualite: Humoriste et comédien français (1944-1986)
+naissance: '1944-10-28'
+mort: '1986-06-19'
+credit_portrait: European Community, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coluche,_1986,_European_Parliament.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Coluche
+  wikidata: Q2190

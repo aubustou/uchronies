@@ -3,5 +3,10 @@ slug: daniel-cordier
 nom: Daniel Cordier
 fictif: false
 nom_de_tri: Cordier, Daniel
+qualite: Résistant, marchand d'art et historien français
+naissance: '1920-08-10'
+mort: '2020-11-20'
+credit_portrait: Les Champs Libres, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Daniel_Cordier_en_2012.png).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Daniel_Cordier
+  wikidata: Q3013877

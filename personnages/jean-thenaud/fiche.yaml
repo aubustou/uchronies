@@ -3,5 +3,9 @@ slug: jean-thenaud
 nom: Jean Thenaud
 fictif: false
 nom_de_tri: Thenaud, Jean
+qualite: Franciscain, écrivain, voyageur, précepteur et aumônier du roi François Ier
+naissance: '1480'
+mort: '1542'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean_Thenaud_(%C3%A9crivain)
+  wikidata: Q54963434

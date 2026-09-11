@@ -2,5 +2,10 @@ schema_version: 1
 slug: jean-de-dunois
 nom: Jean de Dunois
 fictif: false
+qualite: Compagnon d'arme de Jeanne d'Arc (1403-1468)
+naissance: '1402-11-23'
+mort: '1468-11-24'
+credit_portrait: Unknown author Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jean_de_Dunois,_le_b%C3%A2tard_d%27Orl%C3%A9ans.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean_de_Dunois
+  wikidata: Q503809

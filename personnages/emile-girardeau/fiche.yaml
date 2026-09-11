@@ -3,5 +3,9 @@ slug: emile-girardeau
 nom: Émile Girardeau
 fictif: false
 nom_de_tri: Girardeau, Émile
+qualite: Ingénieur français
+naissance: '1882-10-12'
+mort: '1970-12-07'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Émile_Girardeau
+  wikidata: Q3588538

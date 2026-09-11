@@ -2,5 +2,9 @@ schema_version: 1
 slug: papacito
 nom: Papacito
 fictif: false
+qualite: Militant d'extrême droite, auteur et vidéaste web français
+naissance: '1986-01-14'
+credit_portrait: ManoSolo13241324, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Papacito_2023.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Papacito
+  wikidata: Q55589805

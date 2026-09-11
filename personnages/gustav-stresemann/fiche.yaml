@@ -3,5 +3,10 @@ slug: gustav-stresemann
 nom: Gustav Stresemann
 fictif: false
 nom_de_tri: Stresemann, Gustav
+qualite: Homme d'État allemand
+naissance: '1878-05-10'
+mort: '1929-10-03'
+credit_portrait: Unknown Unknown, [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1989-040-27,_Gustav_Stresemann.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Gustav_Stresemann
+  wikidata: Q103955

@@ -3,5 +3,10 @@ slug: hugo-haase
 nom: Hugo Haase
 fictif: false
 nom_de_tri: Haase, Hugo
+qualite: Juriste, homme politique et pacifiste allemand
+naissance: '1863-09-29'
+mort: '1919-11-07'
+credit_portrait: Unknown author Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Haase_1905.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Hugo_Haase
+  wikidata: Q438913

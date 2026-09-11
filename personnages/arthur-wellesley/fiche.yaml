@@ -3,5 +3,9 @@ slug: arthur-wellesley
 nom: Arthur Wellesley
 fictif: false
 nom_de_tri: Wellesley, Arthur
+naissance: '1769-05-01'
+mort: '1852-09-14'
+credit_portrait: Thomas Lawrence, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sir_Arthur_Wellesley,_1st_Duke_of_Wellington.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Arthur_Wellesley_(1er_duc_de_Wellington)
+  wikidata: Q131691

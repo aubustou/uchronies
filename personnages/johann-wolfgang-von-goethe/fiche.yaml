@@ -3,5 +3,10 @@ slug: johann-wolfgang-von-goethe
 nom: Johann Wolfgang von Goethe
 fictif: false
 nom_de_tri: Goethe, Johann Wolfgang von
+qualite: Poète, romancier, dramaturge, théoricien de l’art et homme d’État allemand (1749–1832)
+naissance: '1749-08-28'
+mort: '1832-03-22'
+credit_portrait: Joseph Karl Stieler, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe
+  wikidata: Q5879

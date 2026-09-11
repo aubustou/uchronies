@@ -3,5 +3,10 @@ slug: pierre-daru
 nom: Pierre Daru
 fictif: false
 nom_de_tri: Daru, Pierre
+qualite: Homme d'État et homme de lettres français
+naissance: '1767-01-12'
+mort: '1829-09-05'
+credit_portrait: Antoine-Jean Gros, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pierre_Daru.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Pierre_Daru
+  wikidata: Q715144

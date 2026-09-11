@@ -3,5 +3,9 @@ slug: stanislas-dehaene
 nom: Stanislas Dehaene
 fictif: false
 nom_de_tri: Dehaene, Stanislas
+qualite: Neuroscientifique français
+naissance: '1965-05-12'
+credit_portrait: Per Henning/NTNU, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stanislas_Dehaene_2014.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Stanislas_Dehaene
+  wikidata: Q543380

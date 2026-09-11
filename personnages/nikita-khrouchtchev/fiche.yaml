@@ -3,5 +3,10 @@ slug: nikita-khrouchtchev
 nom: Nikita Khrouchtchev
 fictif: false
 nom_de_tri: Khrouchtchev, Nikita
+qualite: Homme d’État soviétique
+naissance: '1894-04-03'
+mort: '1971-09-11'
+credit_portrait: TASS / distributed by Associated Press, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nikita_Khrushchev_official_portrait.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Nikita_Khrouchtchev
+  wikidata: Q35314

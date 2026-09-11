@@ -3,5 +3,9 @@ slug: mathilde-panot
 nom: Mathilde Panot
 fictif: false
 nom_de_tri: Panot, Mathilde
+qualite: Femme politique française
+naissance: '1989-01-15'
+credit_portrait: 'original : Antoine Stouls modification : O.Taris, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mathilde_Panot_2021-3.jpg).'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Mathilde_Panot
+  wikidata: Q30343128

@@ -3,5 +3,10 @@ slug: irene-joliot-curie
 nom: Irène Joliot-Curie
 fictif: false
 nom_de_tri: Joliot-Curie, Irène
+qualite: Physicienne et chimiste française
+naissance: '1897-09-12'
+mort: '1956-03-17'
+credit_portrait: Nobel Foundation, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joliot-curie.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Irène_Joliot-Curie
+  wikidata: Q7504

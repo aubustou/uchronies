@@ -2,5 +2,10 @@ schema_version: 1
 slug: marcien
 nom: Marcien
 fictif: false
+qualite: Empereur byzantin de 450 à 457
+naissance: 0392
+mort: '0457-01-26'
+credit_portrait: '[CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Solidus_Marcian_RIC_0509.jpg).'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Marcien
+  wikidata: Q178004

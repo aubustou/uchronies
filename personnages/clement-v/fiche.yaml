@@ -2,5 +2,10 @@ schema_version: 1
 slug: clement-v
 nom: Clément V
 fictif: false
+qualite: 195e pape de l’Église catholique, de 1305 à 1314
+naissance: '1264'
+mort: '1314-04-20'
+credit_portrait: Sailko, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Clemente_V_cappellone_degli_Spagnoli.JPG).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Clément_V
+  wikidata: Q131463
