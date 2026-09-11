@@ -2,5 +2,6 @@ schema_version: 1
 slug: thomas-pesquet
 nom: Thomas Pesquet
 fictif: false
+nom_de_tri: Pesquet, Thomas
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Thomas_Pesquet

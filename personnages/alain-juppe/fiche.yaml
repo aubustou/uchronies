@@ -2,5 +2,6 @@ schema_version: 1
 slug: alain-juppe
 nom: Alain Juppé
 fictif: false
+nom_de_tri: Juppé, Alain
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Alain_Juppé

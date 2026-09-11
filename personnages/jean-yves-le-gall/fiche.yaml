@@ -2,5 +2,6 @@ schema_version: 1
 slug: jean-yves-le-gall
 nom: Jean-Yves Le Gall
 fictif: false
+nom_de_tri: Le Gall, Jean-Yves
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean-Yves_Le_Gall

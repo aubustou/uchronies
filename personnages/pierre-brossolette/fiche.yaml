@@ -2,5 +2,6 @@ schema_version: 1
 slug: pierre-brossolette
 nom: Pierre Brossolette
 fictif: false
+nom_de_tri: Brossolette, Pierre
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Pierre_Brossolette

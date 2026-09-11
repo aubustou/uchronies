@@ -2,5 +2,6 @@ schema_version: 1
 slug: robert-guiscard
 nom: Robert Guiscard
 fictif: false
+nom_de_tri: Guiscard, Robert
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Robert_Guiscard

@@ -2,5 +2,6 @@ schema_version: 1
 slug: alice-rufo
 nom: Alice Rufo
 fictif: false
+nom_de_tri: Rufo, Alice
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Alice_Rufo

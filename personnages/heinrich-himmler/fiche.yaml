@@ -2,5 +2,6 @@ schema_version: 1
 slug: heinrich-himmler
 nom: Heinrich Himmler
 fictif: false
+nom_de_tri: Himmler, Heinrich
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Heinrich_Himmler

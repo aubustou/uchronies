@@ -2,5 +2,6 @@ schema_version: 1
 slug: dan-o-bannon
 nom: Dan O'Bannon
 fictif: false
+nom_de_tri: O'Bannon, Dan
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Dan_O%27Bannon

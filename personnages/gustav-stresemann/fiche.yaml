@@ -2,5 +2,6 @@ schema_version: 1
 slug: gustav-stresemann
 nom: Gustav Stresemann
 fictif: false
+nom_de_tri: Stresemann, Gustav
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Gustav_Stresemann

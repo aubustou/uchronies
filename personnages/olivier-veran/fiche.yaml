@@ -2,5 +2,6 @@ schema_version: 1
 slug: olivier-veran
 nom: Olivier Véran
 fictif: false
+nom_de_tri: Véran, Olivier
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Olivier_Véran

@@ -2,5 +2,6 @@ schema_version: 1
 slug: jules-cesar
 nom: Jules César
 fictif: false
+nom_de_tri: César, Jules
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jules_César

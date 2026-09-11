@@ -2,5 +2,6 @@ schema_version: 1
 slug: judas-iscariote
 nom: Judas Iscariote
 fictif: false
+nom_de_tri: Iscariote, Judas
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Judas_Iscariote

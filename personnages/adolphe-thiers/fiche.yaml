@@ -2,8 +2,10 @@ schema_version: 1
 slug: adolphe-thiers
 nom: Adolphe Thiers
 fictif: false
+nom_de_tri: Thiers, Adolphe
 qualite: Historien et homme d'État, chef du pouvoir exécutif puis président de la République
 naissance: '1797-04-15'
 mort: '1877-09-03'
+credit_portrait: Photographie de Nadar, entre 1867 et 1877. Domaine public, via [Wikimedia Commons](https://fr.wikipedia.org/wiki/Fichier:Adolphe_Thiers_Nadar_2.JPG).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Adolphe_Thiers

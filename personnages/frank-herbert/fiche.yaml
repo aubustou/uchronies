@@ -2,5 +2,6 @@ schema_version: 1
 slug: frank-herbert
 nom: Frank Herbert
 fictif: false
+nom_de_tri: Herbert, Frank
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Frank_Herbert

@@ -2,5 +2,6 @@ schema_version: 1
 slug: ferdinand-de-lesseps
 nom: Ferdinand de Lesseps
 fictif: false
+nom_de_tri: Lesseps, Ferdinand de
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Ferdinand_de_Lesseps

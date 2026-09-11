@@ -2,5 +2,6 @@ schema_version: 1
 slug: jack-kerouac
 nom: Jack Kerouac
 fictif: false
+nom_de_tri: Kerouac, Jack
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jack_Kerouac

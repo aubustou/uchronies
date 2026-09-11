@@ -2,5 +2,6 @@ schema_version: 1
 slug: gaston-berger
 nom: Gaston Berger
 fictif: false
+nom_de_tri: Berger, Gaston
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Gaston_Berger

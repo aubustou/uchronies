@@ -2,5 +2,6 @@ schema_version: 1
 slug: suzanne-voilquin
 nom: Suzanne Voilquin
 fictif: false
+nom_de_tri: Voilquin, Suzanne
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Suzanne_Voilquin

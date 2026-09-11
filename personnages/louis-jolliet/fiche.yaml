@@ -2,5 +2,6 @@ schema_version: 1
 slug: louis-jolliet
 nom: Louis Jolliet
 fictif: false
+nom_de_tri: Jolliet, Louis
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Louis_Jolliet

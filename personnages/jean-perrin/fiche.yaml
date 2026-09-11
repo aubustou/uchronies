@@ -2,5 +2,6 @@ schema_version: 1
 slug: jean-perrin
 nom: Jean Perrin
 fictif: false
+nom_de_tri: Perrin, Jean
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean_Perrin

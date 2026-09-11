@@ -2,5 +2,6 @@ schema_version: 1
 slug: catherine-de-medicis
 nom: Catherine de Médicis
 fictif: false
+nom_de_tri: Médicis, Catherine de
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Catherine_de_M%C3%A9dicis

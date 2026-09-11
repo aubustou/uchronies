@@ -2,5 +2,6 @@ schema_version: 1
 slug: rene-robert-cavelier-de-la-salle
 nom: René-Robert Cavelier de La Salle
 fictif: false
+nom_de_tri: Cavelier de La Salle, René-Robert
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Cavelier_de_La_Salle

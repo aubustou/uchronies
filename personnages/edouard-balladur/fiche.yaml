@@ -2,5 +2,6 @@ schema_version: 1
 slug: edouard-balladur
 nom: Édouard Balladur
 fictif: false
+nom_de_tri: Balladur, Édouard
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Édouard_Balladur

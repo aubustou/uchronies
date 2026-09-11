@@ -2,5 +2,6 @@ schema_version: 1
 slug: pierre-daru
 nom: Pierre Daru
 fictif: false
+nom_de_tri: Daru, Pierre
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Pierre_Daru

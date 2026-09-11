@@ -2,5 +2,6 @@ schema_version: 1
 slug: edouard-daladier
 nom: Édouard Daladier
 fictif: false
+nom_de_tri: Daladier, Édouard
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Édouard_Daladier

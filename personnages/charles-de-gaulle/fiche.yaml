@@ -2,5 +2,6 @@ schema_version: 1
 slug: charles-de-gaulle
 nom: Charles de Gaulle
 fictif: false
+nom_de_tri: Gaulle, Charles de
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Charles_de_Gaulle

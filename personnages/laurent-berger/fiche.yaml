@@ -2,5 +2,6 @@ schema_version: 1
 slug: laurent-berger
 nom: Laurent Berger
 fictif: false
+nom_de_tri: Berger, Laurent
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Laurent_Berger

@@ -2,5 +2,6 @@ schema_version: 1
 slug: erich-ludendorff
 nom: Erich Ludendorff
 fictif: false
+nom_de_tri: Ludendorff, Erich
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Erich_Ludendorff

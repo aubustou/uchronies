@@ -2,5 +2,6 @@ schema_version: 1
 slug: jacques-pierre-brissot
 nom: Jacques Pierre Brissot
 fictif: false
+nom_de_tri: Brissot, Jacques Pierre
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jacques-Pierre_Brissot

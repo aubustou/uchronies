@@ -2,5 +2,6 @@ schema_version: 1
 slug: eugene-varlin
 nom: Eugène Varlin
 fictif: false
+nom_de_tri: Varlin, Eugène
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Varlin

@@ -2,5 +2,6 @@ schema_version: 1
 slug: guillaume-bude
 nom: Guillaume Budé
 fictif: false
+nom_de_tri: Budé, Guillaume
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Guillaume_Budé

@@ -2,5 +2,6 @@ schema_version: 1
 slug: geoffroy-lejeune
 nom: Geoffroy Lejeune
 fictif: false
+nom_de_tri: Lejeune, Geoffroy
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Geoffroy_Lejeune

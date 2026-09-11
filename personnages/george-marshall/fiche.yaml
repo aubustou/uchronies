@@ -2,5 +2,6 @@ schema_version: 1
 slug: george-marshall
 nom: George Marshall
 fictif: false
+nom_de_tri: Marshall, George
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/George_Marshall

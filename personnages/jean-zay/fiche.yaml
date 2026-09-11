@@ -2,5 +2,6 @@ schema_version: 1
 slug: jean-zay
 nom: Jean Zay
 fictif: false
+nom_de_tri: Zay, Jean
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean_Zay

@@ -2,5 +2,6 @@ schema_version: 1
 slug: maurice-gamelin
 nom: Maurice Gamelin
 fictif: false
+nom_de_tri: Gamelin, Maurice
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Maurice_Gamelin

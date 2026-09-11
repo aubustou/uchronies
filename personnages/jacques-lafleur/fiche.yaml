@@ -2,5 +2,6 @@ schema_version: 1
 slug: jacques-lafleur
 nom: Jacques Lafleur
 fictif: false
+nom_de_tri: Lafleur, Jacques
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jacques_Lafleur

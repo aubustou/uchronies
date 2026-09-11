@@ -2,5 +2,6 @@ schema_version: 1
 slug: segolene-royal
 nom: Ségolène Royal
 fictif: false
+nom_de_tri: Royal, Ségolène
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Ségolène_Royal

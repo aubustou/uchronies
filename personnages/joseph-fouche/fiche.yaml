@@ -2,5 +2,6 @@ schema_version: 1
 slug: joseph-fouche
 nom: Joseph Fouché
 fictif: false
+nom_de_tri: Fouché, Joseph
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Joseph_Fouché

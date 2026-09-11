@@ -2,5 +2,6 @@ schema_version: 1
 slug: raymond-poincare
 nom: Raymond Poincaré
 fictif: false
+nom_de_tri: Poincaré, Raymond
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Raymond_Poincaré

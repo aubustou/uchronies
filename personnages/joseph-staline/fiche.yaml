@@ -2,5 +2,6 @@ schema_version: 1
 slug: joseph-staline
 nom: Joseph Staline
 fictif: false
+nom_de_tri: Staline, Joseph
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Joseph_Staline

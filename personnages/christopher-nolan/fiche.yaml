@@ -2,5 +2,6 @@ schema_version: 1
 slug: christopher-nolan
 nom: Christopher Nolan
 fictif: false
+nom_de_tri: Nolan, Christopher
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Christopher_Nolan

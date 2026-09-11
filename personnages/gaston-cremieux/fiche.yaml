@@ -2,5 +2,6 @@ schema_version: 1
 slug: gaston-cremieux
 nom: Gaston Crémieux
 fictif: false
+nom_de_tri: Crémieux, Gaston
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Gaston_Cr%C3%A9mieux

@@ -2,5 +2,6 @@ schema_version: 1
 slug: george-h-w-bush
 nom: George H. W. Bush
 fictif: false
+nom_de_tri: Bush, George H. W.
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/George_H._W._Bush

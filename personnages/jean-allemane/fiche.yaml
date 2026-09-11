@@ -2,5 +2,6 @@ schema_version: 1
 slug: jean-allemane
 nom: Jean Allemane
 fictif: false
+nom_de_tri: Allemane, Jean
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean_Allemane

@@ -2,5 +2,6 @@ schema_version: 1
 slug: jean-marc-ayrault
 nom: Jean-Marc Ayrault
 fictif: false
+nom_de_tri: Ayrault, Jean-Marc
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean-Marc_Ayrault

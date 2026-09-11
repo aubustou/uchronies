@@ -2,5 +2,6 @@ schema_version: 1
 slug: jean-baptiste-marchand
 nom: Jean-Baptiste Marchand
 fictif: false
+nom_de_tri: Marchand, Jean-Baptiste
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean-Baptiste_Marchand

@@ -2,5 +2,6 @@ schema_version: 1
 slug: lech-waesa
 nom: Lech Wałęsa
 fictif: false
+nom_de_tri: Wałęsa, Lech
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Lech_Wałęsa

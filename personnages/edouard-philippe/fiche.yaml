@@ -2,5 +2,6 @@ schema_version: 1
 slug: edouard-philippe
 nom: Édouard Philippe
 fictif: false
+nom_de_tri: Philippe, Édouard
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Édouard_Philippe

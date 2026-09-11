@@ -2,5 +2,6 @@ schema_version: 1
 slug: david-lynch
 nom: David Lynch
 fictif: false
+nom_de_tri: Lynch, David
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/David_Lynch

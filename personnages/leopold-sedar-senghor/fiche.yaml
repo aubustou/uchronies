@@ -2,5 +2,6 @@ schema_version: 1
 slug: leopold-sedar-senghor
 nom: Léopold Sédar Senghor
 fictif: false
+nom_de_tri: Senghor, Léopold Sédar
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Léopold_Sédar_Senghor

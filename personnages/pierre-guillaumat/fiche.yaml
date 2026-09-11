@@ -2,5 +2,6 @@ schema_version: 1
 slug: pierre-guillaumat
 nom: Pierre Guillaumat
 fictif: false
+nom_de_tri: Guillaumat, Pierre
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Pierre_Guillaumat

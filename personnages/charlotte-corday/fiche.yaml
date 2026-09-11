@@ -2,5 +2,6 @@ schema_version: 1
 slug: charlotte-corday
 nom: Charlotte Corday
 fictif: false
+nom_de_tri: Corday, Charlotte
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Charlotte_Corday

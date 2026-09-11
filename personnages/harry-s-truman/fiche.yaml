@@ -2,5 +2,6 @@ schema_version: 1
 slug: harry-s-truman
 nom: Harry S. Truman
 fictif: false
+nom_de_tri: Truman, Harry S.
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Harry_S._Truman

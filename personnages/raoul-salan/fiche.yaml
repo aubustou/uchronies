@@ -2,5 +2,6 @@ schema_version: 1
 slug: raoul-salan
 nom: Raoul Salan
 fictif: false
+nom_de_tri: Salan, Raoul
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Raoul_Salan

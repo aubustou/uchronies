@@ -2,5 +2,6 @@ schema_version: 1
 slug: woodrow-wilson
 nom: Woodrow Wilson
 fictif: false
+nom_de_tri: Wilson, Woodrow
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Woodrow_Wilson

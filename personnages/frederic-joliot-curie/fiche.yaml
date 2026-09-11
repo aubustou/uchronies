@@ -2,5 +2,6 @@ schema_version: 1
 slug: frederic-joliot-curie
 nom: Frédéric Joliot-Curie
 fictif: false
+nom_de_tri: Joliot-Curie, Frédéric
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Frédéric_Joliot-Curie

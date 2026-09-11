@@ -2,5 +2,6 @@ schema_version: 1
 slug: pierre-de-villiers
 nom: Pierre de Villiers
 fictif: false
+nom_de_tri: Villiers, Pierre de
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Pierre_de_Villiers

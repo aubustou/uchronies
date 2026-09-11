@@ -2,5 +2,6 @@ schema_version: 1
 slug: albert-thomas
 nom: Albert Thomas
 fictif: false
+nom_de_tri: Thomas, Albert
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Albert_Thomas_(homme_politique)

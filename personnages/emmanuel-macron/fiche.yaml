@@ -2,5 +2,6 @@ schema_version: 1
 slug: emmanuel-macron
 nom: Emmanuel Macron
 fictif: false
+nom_de_tri: Macron, Emmanuel
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Emmanuel_Macron

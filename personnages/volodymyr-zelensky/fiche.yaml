@@ -2,5 +2,6 @@ schema_version: 1
 slug: volodymyr-zelensky
 nom: Volodymyr Zelensky
 fictif: false
+nom_de_tri: Zelensky, Volodymyr
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Volodymyr_Zelensky

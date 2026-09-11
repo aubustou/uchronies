@@ -339,6 +339,10 @@ reprendre le nom du dossier. `fictif` distingue une figure inventée pour le
 corpus d'une personne réelle — ce que l'absence d'une entrée ne permettait pas
 de dire. Les `alias` sont les autres libellés qui désignent le personnage : ils
 alimentent la recherche et interdisent qu'un même nom serve à deux fiches.
+`nom_de_tri` est le libellé sous lequel l'index range la fiche, sans changer le
+nom affiché : `Hitler, Adolf` se cherche à la lettre H, pas parmi les Adolphe.
+Il reste facultatif — un souverain, un mononyme, un pseudonyme ou un nom déjà
+donné dans l'ordre patronymique se classe très bien sous son `nom`.
 `naissance` et `mort` acceptent une année ou une date ISO, comme
 `date_divergence`, et leur précision est déduite de leur forme. `qualite` est
 une ligne libre affichée sous le nom, bornée à 100 caractères — au-delà, c'est

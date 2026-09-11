@@ -2,5 +2,6 @@ schema_version: 1
 slug: j-d-vance
 nom: J. D. Vance
 fictif: false
+nom_de_tri: Vance, J. D.
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/J._D._Vance

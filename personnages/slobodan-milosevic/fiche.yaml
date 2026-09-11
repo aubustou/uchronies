@@ -2,5 +2,6 @@ schema_version: 1
 slug: slobodan-milosevic
 nom: Slobodan Milošević
 fictif: false
+nom_de_tri: Milošević, Slobodan
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Slobodan_Milošević

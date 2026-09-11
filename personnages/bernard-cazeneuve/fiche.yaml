@@ -2,5 +2,6 @@ schema_version: 1
 slug: bernard-cazeneuve
 nom: Bernard Cazeneuve
 fictif: false
+nom_de_tri: Cazeneuve, Bernard
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Bernard_Cazeneuve

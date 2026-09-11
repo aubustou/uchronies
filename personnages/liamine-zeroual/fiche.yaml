@@ -2,5 +2,6 @@ schema_version: 1
 slug: liamine-zeroual
 nom: Liamine Zéroual
 fictif: false
+nom_de_tri: Zéroual, Liamine
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Liamine_Zéroual

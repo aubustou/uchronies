@@ -2,5 +2,6 @@ schema_version: 1
 slug: olivier-andries
 nom: Olivier Andriès
 fictif: false
+nom_de_tri: Andriès, Olivier
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Olivier_Andri%C3%A8s

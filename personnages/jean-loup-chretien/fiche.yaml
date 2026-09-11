@@ -2,5 +2,6 @@ schema_version: 1
 slug: jean-loup-chretien
 nom: Jean-Loup Chrétien
 fictif: false
+nom_de_tri: Chrétien, Jean-Loup
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean-Loup_Chrétien

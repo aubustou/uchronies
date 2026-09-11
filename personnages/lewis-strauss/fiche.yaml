@@ -2,5 +2,6 @@ schema_version: 1
 slug: lewis-strauss
 nom: Lewis Strauss
 fictif: false
+nom_de_tri: Strauss, Lewis
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Lewis_Strauss

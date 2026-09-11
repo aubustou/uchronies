@@ -2,5 +2,6 @@ schema_version: 1
 slug: albert-lebrun
 nom: Albert Lebrun
 fictif: false
+nom_de_tri: Lebrun, Albert
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Albert_Lebrun

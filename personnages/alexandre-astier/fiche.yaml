@@ -2,5 +2,6 @@ schema_version: 1
 slug: alexandre-astier
 nom: Alexandre Astier
 fictif: false
+nom_de_tri: Astier, Alexandre
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Alexandre_Astier

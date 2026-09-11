@@ -2,5 +2,6 @@ schema_version: 1
 slug: vladimir-poutine
 nom: Vladimir Poutine
 fictif: false
+nom_de_tri: Poutine, Vladimir
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Vladimir_Poutine

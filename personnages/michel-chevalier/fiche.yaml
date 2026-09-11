@@ -2,5 +2,6 @@ schema_version: 1
 slug: michel-chevalier
 nom: Michel Chevalier
 fictif: false
+nom_de_tri: Chevalier, Michel
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Michel_Chevalier_(homme_politique)

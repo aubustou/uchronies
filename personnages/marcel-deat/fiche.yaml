@@ -2,5 +2,6 @@ schema_version: 1
 slug: marcel-deat
 nom: Marcel Déat
 fictif: false
+nom_de_tri: Déat, Marcel
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Marcel_D%C3%A9at

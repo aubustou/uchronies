@@ -2,5 +2,6 @@ schema_version: 1
 slug: nicole-notat
 nom: Nicole Notat
 fictif: false
+nom_de_tri: Notat, Nicole
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Nicole_Notat

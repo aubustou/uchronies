@@ -2,5 +2,6 @@ schema_version: 1
 slug: xavier-niel
 nom: Xavier Niel
 fictif: false
+nom_de_tri: Niel, Xavier
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Xavier_Niel

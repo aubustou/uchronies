@@ -2,5 +2,6 @@ schema_version: 1
 slug: francois-villon
 nom: François Villon
 fictif: false
+nom_de_tri: Villon, François
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/François_Villon

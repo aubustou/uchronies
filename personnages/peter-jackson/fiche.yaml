@@ -2,5 +2,6 @@ schema_version: 1
 slug: peter-jackson
 nom: Peter Jackson
 fictif: false
+nom_de_tri: Jackson, Peter
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Peter_Jackson

@@ -2,5 +2,6 @@ schema_version: 1
 slug: thierry-fremaux
 nom: Thierry Frémaux
 fictif: false
+nom_de_tri: Frémaux, Thierry
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Thierry_Frémaux

@@ -909,6 +909,24 @@ fictif: false
         with self.assertRaisesRegex(ValueError, "Vercingétorix.* désigne déjà"):
             charge_personnages(self.source)
 
+    def test_l_index_range_un_personnage_a_son_nom_de_tri(self) -> None:
+        """On cherche Hitler à H, pas parmi les Adolphe."""
+        fiche_personnage = self.racine / "personnages" / "jules-cesar" / "fiche.yaml"
+        fiche_personnage.write_text(
+            fiche_personnage.read_text(encoding="utf-8") + 'nom_de_tri: "César, Jules"\n',
+            encoding="utf-8",
+        )
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            index = (sortie / "personnages.html").read_text(encoding="utf-8")
+
+        self.assertIn("<h3>C</h3>", index)
+        self.assertNotIn("<h3>J</h3>", index)
+        self.assertLess(index.index("<h3>C</h3>"), index.index("<h3>V</h3>"))
+        self.assertIn('<span class="carte-titre">Jules César</span>', index)
+
     def test_la_qualite_d_un_personnage_reste_une_ligne(self) -> None:
         """La qualité s'affiche sous le nom : au-delà de cent caractères, c'est une notice."""
         fiche_personnage = self.racine / "personnages" / "jules-cesar" / "fiche.yaml"
@@ -1011,9 +1029,26 @@ fictif: false
 
         self.assertIn('class="portrait-image" src="../assets/portraits/vercingetorix.webp?v=', page)
         self.assertIn('alt="Portrait de Vercingétorix"', page)
+        self.assertIn("<figcaption", page)
         self.assertIn("Domaine public", page)
         self.assertIn("carte-personnage carte-illustree", index)
         self.assertIn('src="assets/portraits/vercingetorix.webp?v=', index)
+
+    def test_le_texte_alternatif_d_un_portrait_elide_la_preposition(self) -> None:
+        """« Portrait de Adolphe Thiers » se lit mal : la préposition s'accorde au nom."""
+        self._depose_portrait("jules-cesar", "portrait.png")
+        fiche_personnage = self.racine / "personnages" / "jules-cesar" / "fiche.yaml"
+        fiche_personnage.write_text(
+            fiche_personnage.read_text(encoding="utf-8").replace("nom: Jules César", "nom: Auguste"),
+            encoding="utf-8",
+        )
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            page = (sortie / "personnages" / "jules-cesar.html").read_text(encoding="utf-8")
+
+        self.assertIn('alt="Portrait d’Auguste"', page)
 
     def test_un_personnage_sans_portrait_garde_une_carte_sans_visuel(self) -> None:
         """L'index reste homogène quand un personnage n'a pas encore d'image."""

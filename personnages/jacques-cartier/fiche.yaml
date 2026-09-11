@@ -2,5 +2,6 @@ schema_version: 1
 slug: jacques-cartier
 nom: Jacques Cartier
 fictif: false
+nom_de_tri: Cartier, Jacques
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jacques_Cartier

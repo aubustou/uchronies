@@ -2,5 +2,6 @@ schema_version: 1
 slug: robert-puiseux
 nom: Robert Puiseux
 fictif: false
+nom_de_tri: Puiseux, Robert
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Robert_Puiseux

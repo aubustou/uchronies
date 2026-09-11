@@ -2,5 +2,6 @@ schema_version: 1
 slug: friedrich-ebert
 nom: Friedrich Ebert
 fictif: false
+nom_de_tri: Ebert, Friedrich
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Friedrich_Ebert

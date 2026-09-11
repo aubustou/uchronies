@@ -2,5 +2,6 @@ schema_version: 1
 slug: maximilien-robespierre
 nom: Maximilien Robespierre
 fictif: false
+nom_de_tri: Robespierre, Maximilien
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Maximilien_de_Robespierre

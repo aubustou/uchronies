@@ -2,5 +2,6 @@ schema_version: 1
 slug: jean-de-lattre-de-tassigny
 nom: Jean de Lattre de Tassigny
 fictif: false
+nom_de_tri: Lattre de Tassigny, Jean de
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean_de_Lattre_de_Tassigny

@@ -2,5 +2,6 @@ schema_version: 1
 slug: charles-fourier
 nom: Charles Fourier
 fictif: false
+nom_de_tri: Fourier, Charles
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Charles_Fourier

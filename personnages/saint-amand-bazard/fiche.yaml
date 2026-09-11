@@ -2,5 +2,6 @@ schema_version: 1
 slug: saint-amand-bazard
 nom: Saint-Amand Bazard
 fictif: false
+nom_de_tri: Bazard, Saint-Amand
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Saint-Amand_Bazard

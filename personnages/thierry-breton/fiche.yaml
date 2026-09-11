@@ -2,5 +2,6 @@ schema_version: 1
 slug: thierry-breton
 nom: Thierry Breton
 fictif: false
+nom_de_tri: Breton, Thierry
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Thierry_Breton

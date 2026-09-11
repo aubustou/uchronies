@@ -2,5 +2,6 @@ schema_version: 1
 slug: nicolas-lerner
 nom: Nicolas Lerner
 fictif: false
+nom_de_tri: Lerner, Nicolas
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Nicolas_Lerner

@@ -2,5 +2,6 @@ schema_version: 1
 slug: konrad-adenauer
 nom: Konrad Adenauer
 fictif: false
+nom_de_tri: Adenauer, Konrad
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Konrad_Adenauer

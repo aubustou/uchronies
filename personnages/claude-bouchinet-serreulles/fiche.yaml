@@ -2,5 +2,6 @@ schema_version: 1
 slug: claude-bouchinet-serreulles
 nom: Claude Bouchinet-Serreulles
 fictif: false
+nom_de_tri: Bouchinet-Serreulles, Claude
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Claude_Bouchinet-Serreulles

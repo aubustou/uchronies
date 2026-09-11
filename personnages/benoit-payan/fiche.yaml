@@ -2,5 +2,6 @@ schema_version: 1
 slug: benoit-payan
 nom: Benoît Payan
 fictif: false
+nom_de_tri: Payan, Benoît
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Benoît_Payan

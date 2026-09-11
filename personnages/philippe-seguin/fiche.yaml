@@ -2,5 +2,6 @@ schema_version: 1
 slug: philippe-seguin
 nom: Philippe Séguin
 fictif: false
+nom_de_tri: Séguin, Philippe
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Philippe_S%C3%A9guin

@@ -2,5 +2,6 @@ schema_version: 1
 slug: victor-hugo
 nom: Victor Hugo
 fictif: false
+nom_de_tri: Hugo, Victor
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Victor_Hugo

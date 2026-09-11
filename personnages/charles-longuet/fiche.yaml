@@ -2,5 +2,6 @@ schema_version: 1
 slug: charles-longuet
 nom: Charles Longuet
 fictif: false
+nom_de_tri: Longuet, Charles
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Charles_Longuet

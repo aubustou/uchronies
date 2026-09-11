@@ -2,5 +2,6 @@ schema_version: 1
 slug: kamala-harris
 nom: Kamala Harris
 fictif: false
+nom_de_tri: Harris, Kamala
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Kamala_Harris

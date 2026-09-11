@@ -2,5 +2,6 @@ schema_version: 1
 slug: jean-monnet
 nom: Jean Monnet
 fictif: false
+nom_de_tri: Monnet, Jean
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean_Monnet

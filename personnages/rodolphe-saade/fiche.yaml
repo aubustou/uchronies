@@ -2,5 +2,6 @@ schema_version: 1
 slug: rodolphe-saade
 nom: Rodolphe Saadé
 fictif: false
+nom_de_tri: Saadé, Rodolphe
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Rodolphe_Saad%C3%A9

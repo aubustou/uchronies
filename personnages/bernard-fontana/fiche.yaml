@@ -2,5 +2,6 @@ schema_version: 1
 slug: bernard-fontana
 nom: Bernard Fontana
 fictif: false
+nom_de_tri: Fontana, Bernard
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Bernard_Fontana

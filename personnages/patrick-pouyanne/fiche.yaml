@@ -2,5 +2,6 @@ schema_version: 1
 slug: patrick-pouyanne
 nom: Patrick Pouyanné
 fictif: false
+nom_de_tri: Pouyanné, Patrick
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Patrick_Pouyann%C3%A9

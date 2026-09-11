@@ -2,5 +2,6 @@ schema_version: 1
 slug: marin-marais
 nom: Marin Marais
 fictif: false
+nom_de_tri: Marais, Marin
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Marin_Marais

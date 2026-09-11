@@ -2,5 +2,6 @@ schema_version: 1
 slug: georges-marchais
 nom: Georges Marchais
 fictif: false
+nom_de_tri: Marchais, Georges
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Georges_Marchais

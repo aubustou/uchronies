@@ -2,5 +2,6 @@ schema_version: 1
 slug: maxime-weygand
 nom: Maxime Weygand
 fictif: false
+nom_de_tri: Weygand, Maxime
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Maxime_Weygand

@@ -2,5 +2,6 @@ schema_version: 1
 slug: francois-mitterrand
 nom: François Mitterrand
 fictif: false
+nom_de_tri: Mitterrand, François
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/François_Mitterrand

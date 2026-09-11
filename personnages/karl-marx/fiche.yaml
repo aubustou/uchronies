@@ -2,5 +2,6 @@ schema_version: 1
 slug: karl-marx
 nom: Karl Marx
 fictif: false
+nom_de_tri: Marx, Karl
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Karl_Marx

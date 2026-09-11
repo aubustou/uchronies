@@ -2,5 +2,6 @@ schema_version: 1
 slug: serguei-rachmaninov
 nom: Sergueï Rachmaninov
 fictif: false
+nom_de_tri: Rachmaninov, Sergueï
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Sergueï_Rachmaninov

@@ -109,6 +109,7 @@ QUALITE_JAQUETTE_WEBP = 82
 LARGEUR_COUVERTURE_PARCOURS_WEBP = 1200
 QUALITE_COUVERTURE_PARCOURS_WEBP = 80
 NOMS_INTRO_JAQUETTE = ("video-intro.webm", "video-intro.mp4")
+VOYELLES = frozenset("AEIOUYÀÂÄÉÈÊËÎÏÔÖÙÛÜaeiouyàâäéèêëîïôöùûü")
 NOMS_PORTRAIT = ("portrait.png", "portrait.jpg", "portrait.jpeg", "portrait.webp")
 LARGEUR_PORTRAIT_WEBP = 480
 QUALITE_PORTRAIT_WEBP = 82
@@ -170,6 +171,7 @@ class Personnage:
     nom: str
     fictif: bool
     alias: tuple[str, ...] = ()
+    nom_de_tri: str | None = None
     qualite: str | None = None
     naissance: str | None = None
     mort: str | None = None
@@ -184,6 +186,11 @@ class Personnage:
     def libelles(self) -> tuple[str, ...]:
         """Tous les libellés qui désignent ce personnage, dont la recherche se sert."""
         return (self.nom, *self.alias)
+
+    @property
+    def cle_de_tri(self) -> str:
+        """Le libellé sous lequel l'index range le personnage : « Hitler, Adolf » plutôt que « Adolf »."""
+        return self.nom_de_tri or self.nom
 
 
 @dataclass
@@ -596,6 +603,7 @@ def lit_personnage(chemin: Path) -> Personnage:
         nom=str(metadata["nom"]),
         fictif=bool(metadata["fictif"]),
         alias=tuple(str(alias) for alias in metadata.get("alias", [])),
+        nom_de_tri=texte_optionnel(metadata, "nom_de_tri"),
         qualite=texte_optionnel(metadata, "qualite"),
         naissance=texte_optionnel(metadata, "naissance"),
         mort=texte_optionnel(metadata, "mort"),
@@ -1168,6 +1176,11 @@ def lieux_divergence_vers_html(lieux: list[LieuDivergence]) -> str:
     return f'<span class="fait"><span class="fait-cle">Lieu</span> {" · ".join(elements)}</span>'
 
 
+def de_elide(nom: str) -> str:
+    """Accorde la préposition au nom qui suit : « d’Adolphe Thiers », « de Charles VII »."""
+    return f"d’{nom}" if nom[:1] in VOYELLES else f"de {nom}"
+
+
 def noms_personnages(uchronie: Uchronie) -> list[str]:
     """Les libellés affichés par une fiche : noms retenus, puis figurants sans fiche."""
     return [personnage.nom for personnage in uchronie.personnages] + list(uchronie.personnages_libres)
@@ -1545,7 +1558,7 @@ class Rendu:
         source = self.source_portrait(personnage)
         if not source:
             return ""
-        texte = html.escape(f"Portrait de {personnage.nom}", quote=True)
+        texte = html.escape(f"Portrait {de_elide(personnage.nom)}", quote=True)
         return f'<img class="{classe}" src="{source}" alt="{texte}" loading="lazy">'
 
     def lien_personnage(self, personnage: Personnage) -> str:
@@ -2120,7 +2133,7 @@ Prémisse de départ
 3. Respecte les vocabulaires fermés du schéma : `source_idee.type` et son `support`, `publication.format`, `publication.statut`, `publication.niveau_editorial`, puis `classement.plausibilite`, `classement.echelle`, `classement.dominantes` et `classement.tonalites`. Si aucune autre origine n'est connue, `source_idee` vaut `type: originale` avec `auteur: moi`.
 4. Le `resume` et la `premisse_complete` doivent décrire le scénario réellement écrit, et non l'intention de départ. Relis le texte avant de les rédiger. Le résumé reste bref et précis : la divergence, puis sa conséquence principale.
 5. Détermine le véritable point de divergence — celui du chapitre I — et non la date où se déroule l'essentiel du récit. Vérifie-la lorsqu'il s'agit d'un fait réel. Utilise la date ISO la plus précise qui soit certaine, `AAAA`, `AAAA-MM` ou `AAAA-MM-JJ`, avec une année négative comme `-0052` pour 52 av. J.-C., et accorde `precision_date` : `annee`, `mois` ou `jour`. N'invente jamais un jour ni un mois.
-6. Ajoute un ou plusieurs `lieux_divergence` : le lieu exact, ou le plus représentatif, de l'événement divergent. Chaque entrée porte `nom`, `latitude` et `longitude` en degrés décimaux vérifiés, la latitude entre -90 et 90 et la longitude entre -180 et 180 ; `commune` et `pays` restent facultatifs. N'utilise pas un lieu vague quand un lieu précis est identifiable. Renseigne les personnes décisives du récit. Chacune se cite dans `entites.personnages` par le slug d'un dossier `personnages/<slug>/` : crée ou réemploie sa fiche, avec `schema_version: 1`, `slug`, `nom`, `fictif`, la `qualite` en une ligne d'au plus 100 caractères, `naissance` et `mort` si elles sont sûres, les `alias` qui la désignent ailleurs, et `liens.wikipedia` pour une personne réelle connue. Un personnage inventé qui décalque une figure réelle ou une autre fiche déclare `inspire_de`. Deux fiches ne peuvent pas renvoyer au même article Wikipédia : c'est le même personnage, à fusionner en gardant l'autre libellé en `alias`. Un portrait se dépose sous `portrait.png`, `portrait.jpg` ou `portrait.webp` dans le dossier du personnage, avec sa provenance dans `credit_portrait` ; ne publie une photographie que si sa licence le permet. Les figurants d'un seul récit restent dans `entites.personnages_libres` sous leur nom affiché — mais un figurant cité par deux scénarios doit devenir une fiche, sans quoi `uchronies-verifier` échoue.
+6. Ajoute un ou plusieurs `lieux_divergence` : le lieu exact, ou le plus représentatif, de l'événement divergent. Chaque entrée porte `nom`, `latitude` et `longitude` en degrés décimaux vérifiés, la latitude entre -90 et 90 et la longitude entre -180 et 180 ; `commune` et `pays` restent facultatifs. N'utilise pas un lieu vague quand un lieu précis est identifiable. Renseigne les personnes décisives du récit. Chacune se cite dans `entites.personnages` par le slug d'un dossier `personnages/<slug>/` : crée ou réemploie sa fiche, avec `schema_version: 1`, `slug`, `nom`, `fictif`, la `qualite` en une ligne d'au plus 100 caractères, `naissance` et `mort` si elles sont sûres, les `alias` qui la désignent ailleurs, le `nom_de_tri` sous lequel l'index doit la ranger lorsque ce n'est pas son nom affiché, et `liens.wikipedia` pour une personne réelle connue. Un personnage inventé qui décalque une figure réelle ou une autre fiche déclare `inspire_de`. Deux fiches ne peuvent pas renvoyer au même article Wikipédia : c'est le même personnage, à fusionner en gardant l'autre libellé en `alias`. Un portrait se dépose sous `portrait.png`, `portrait.jpg` ou `portrait.webp` dans le dossier du personnage, avec sa provenance dans `credit_portrait` ; ne publie une photographie que si sa licence le permet. Les figurants d'un seul récit restent dans `entites.personnages_libres` sous leur nom affiché — mais un figurant cité par deux scénarios doit devenir une fiche, sans quoi `uchronies-verifier` échoue.
 7. Renseigne `classement` d'après le texte : la plausibilité, l'échelle, les dominantes et les tonalités que le scénario porte effectivement, pas celles qu'on aurait aimé lui donner.
 8. Ne promeus pas la fiche sans décision éditoriale explicite. En `bibliotheque` ou en `canon`, le bloc `editorial` est obligatoire : `question_centrale`, `singularite`, et des `motifs` pris parmi les identifiants déclarés dans `motifs.yaml` — n'en invente aucun, un motif inconnu fait échouer la vérification et la génération. `conflit_structurant` est vivement recommandé. Si la fiche est `a_revoir`, renseigne son bloc `revision` avec sa `categorie`, `format` ou `developpement`, et ses `problemes`.
 9. Relie la fiche au corpus. `relations.variantes` est directionnel : une variante pointe vers son scénario canonique. `relations.scenarios_apparentes` est réciproque : le lien se déclare dans les deux fiches. Les proximités éditoriales ordinaires se déclarent dans `editorial.motifs`, avec un identifiant présent dans `motifs.yaml`.
@@ -2416,10 +2429,10 @@ def page_index_personnages(
     rendu: Rendu, personnages: dict[str, Personnage], apparitions: dict[str, list[Uchronie]]
 ) -> str:
     """Assemble l'index alphabétique des personnages documentés du corpus."""
-    ordonnes = sorted(personnages.values(), key=lambda item: unicodedata.normalize("NFD", item.nom).casefold())
+    ordonnes = sorted(personnages.values(), key=lambda item: unicodedata.normalize("NFD", item.cle_de_tri).casefold())
     par_initiale: dict[str, list[Personnage]] = {}
     for personnage in ordonnes:
-        initiale = (slugifie(personnage.nom) or "?")[0].upper()
+        initiale = (slugifie(personnage.cle_de_tri) or "?")[0].upper()
         par_initiale.setdefault(initiale, []).append(personnage)
     sections = "".join(
         f'<section class="classe"><h3>{initiale}</h3><div class="grille">'

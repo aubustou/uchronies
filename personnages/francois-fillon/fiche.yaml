@@ -2,5 +2,6 @@ schema_version: 1
 slug: francois-fillon
 nom: François Fillon
 fictif: false
+nom_de_tri: Fillon, François
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/François_Fillon

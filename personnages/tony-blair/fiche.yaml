@@ -2,5 +2,6 @@ schema_version: 1
 slug: tony-blair
 nom: Tony Blair
 fictif: false
+nom_de_tri: Blair, Tony
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Tony_Blair

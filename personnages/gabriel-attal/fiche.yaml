@@ -2,5 +2,6 @@ schema_version: 1
 slug: gabriel-attal
 nom: Gabriel Attal
 fictif: false
+nom_de_tri: Attal, Gabriel
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Gabriel_Attal

@@ -2,5 +2,6 @@ schema_version: 1
 slug: louise-michel
 nom: Louise Michel
 fictif: false
+nom_de_tri: Michel, Louise
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Louise_Michel

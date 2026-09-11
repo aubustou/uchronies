@@ -2,5 +2,6 @@ schema_version: 1
 slug: otto-von-bismarck
 nom: Otto von Bismarck
 fictif: false
+nom_de_tri: Bismarck, Otto von
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Otto_von_Bismarck

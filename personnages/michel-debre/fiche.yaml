@@ -2,5 +2,6 @@ schema_version: 1
 slug: michel-debre
 nom: Michel Debré
 fictif: false
+nom_de_tri: Debré, Michel
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Michel_Debré

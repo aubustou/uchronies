@@ -2,5 +2,6 @@ schema_version: 1
 slug: emile-girardeau
 nom: Émile Girardeau
 fictif: false
+nom_de_tri: Girardeau, Émile
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Émile_Girardeau

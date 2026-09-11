@@ -2,5 +2,6 @@ schema_version: 1
 slug: louis-viannet
 nom: Louis Viannet
 fictif: false
+nom_de_tri: Viannet, Louis
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Louis_Viannet

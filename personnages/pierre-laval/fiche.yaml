@@ -2,5 +2,6 @@ schema_version: 1
 slug: pierre-laval
 nom: Pierre Laval
 fictif: false
+nom_de_tri: Laval, Pierre
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Pierre_Laval

@@ -2,5 +2,6 @@ schema_version: 1
 slug: herbert-kitchener
 nom: Herbert Kitchener
 fictif: false
+nom_de_tri: Kitchener, Herbert
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Herbert_Kitchener

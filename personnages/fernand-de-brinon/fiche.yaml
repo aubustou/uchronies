@@ -2,5 +2,6 @@ schema_version: 1
 slug: fernand-de-brinon
 nom: Fernand de Brinon
 fictif: false
+nom_de_tri: Brinon, Fernand de
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Fernand_de_Brinon

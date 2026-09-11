@@ -2,5 +2,6 @@ schema_version: 1
 slug: georges-clemenceau
 nom: Georges Clemenceau
 fictif: false
+nom_de_tri: Clemenceau, Georges
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Georges_Clemenceau

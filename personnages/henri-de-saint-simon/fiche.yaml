@@ -2,5 +2,6 @@ schema_version: 1
 slug: henri-de-saint-simon
 nom: Henri de Saint-Simon
 fictif: false
+nom_de_tri: Saint-Simon, Henri de
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Henri_de_Saint-Simon

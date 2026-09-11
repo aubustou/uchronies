@@ -2,5 +2,6 @@ schema_version: 1
 slug: jean-moulin
 nom: Jean Moulin
 fictif: false
+nom_de_tri: Moulin, Jean
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean_Moulin

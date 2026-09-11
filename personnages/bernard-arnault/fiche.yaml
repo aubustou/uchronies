@@ -2,5 +2,6 @@ schema_version: 1
 slug: bernard-arnault
 nom: Bernard Arnault
 fictif: false
+nom_de_tri: Arnault, Bernard
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Bernard_Arnault

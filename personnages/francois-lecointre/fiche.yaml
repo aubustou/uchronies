@@ -2,5 +2,6 @@ schema_version: 1
 slug: francois-lecointre
 nom: François Lecointre
 fictif: false
+nom_de_tri: Lecointre, François
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/François_Lecointre

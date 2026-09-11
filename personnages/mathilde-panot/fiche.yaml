@@ -2,5 +2,6 @@ schema_version: 1
 slug: mathilde-panot
 nom: Mathilde Panot
 fictif: false
+nom_de_tri: Panot, Mathilde
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Mathilde_Panot

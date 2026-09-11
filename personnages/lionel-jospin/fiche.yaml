@@ -2,5 +2,6 @@ schema_version: 1
 slug: lionel-jospin
 nom: Lionel Jospin
 fictif: false
+nom_de_tri: Jospin, Lionel
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Lionel_Jospin

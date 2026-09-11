@@ -2,5 +2,6 @@ schema_version: 1
 slug: frederick-winslow-taylor
 nom: Frederick Winslow Taylor
 fictif: false
+nom_de_tri: Taylor, Frederick Winslow
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Frederick_Winslow_Taylor

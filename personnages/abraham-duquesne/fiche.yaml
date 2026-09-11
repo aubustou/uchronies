@@ -2,5 +2,6 @@ schema_version: 1
 slug: abraham-duquesne
 nom: Abraham Duquesne
 fictif: false
+nom_de_tri: Duquesne, Abraham
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Abraham_Duquesne

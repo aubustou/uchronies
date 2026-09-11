@@ -2,5 +2,6 @@ schema_version: 1
 slug: charles-hernu
 nom: Charles Hernu
 fictif: false
+nom_de_tri: Hernu, Charles
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Charles_Hernu

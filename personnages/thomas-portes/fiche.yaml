@@ -2,5 +2,6 @@ schema_version: 1
 slug: thomas-portes
 nom: Thomas Portes
 fictif: false
+nom_de_tri: Portes, Thomas
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Thomas_Portes

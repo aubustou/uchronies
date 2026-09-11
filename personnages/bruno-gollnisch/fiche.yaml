@@ -2,5 +2,6 @@ schema_version: 1
 slug: bruno-gollnisch
 nom: Bruno Gollnisch
 fictif: false
+nom_de_tri: Gollnisch, Bruno
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Bruno_Gollnisch

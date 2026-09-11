@@ -2,5 +2,6 @@ schema_version: 1
 slug: franck-riester
 nom: Franck Riester
 fictif: false
+nom_de_tri: Riester, Franck
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Franck_Riester

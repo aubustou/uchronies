@@ -2,5 +2,6 @@ schema_version: 1
 slug: georgui-malenkov
 nom: Georgui Malenkov
 fictif: false
+nom_de_tri: Malenkov, Georgui
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Georgui_Malenkov

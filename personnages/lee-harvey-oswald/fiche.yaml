@@ -2,5 +2,6 @@ schema_version: 1
 slug: lee-harvey-oswald
 nom: Lee Harvey Oswald
 fictif: false
+nom_de_tri: Oswald, Lee Harvey
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Lee_Harvey_Oswald

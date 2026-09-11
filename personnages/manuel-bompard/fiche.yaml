@@ -2,5 +2,6 @@ schema_version: 1
 slug: manuel-bompard
 nom: Manuel Bompard
 fictif: false
+nom_de_tri: Bompard, Manuel
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Manuel_Bompard

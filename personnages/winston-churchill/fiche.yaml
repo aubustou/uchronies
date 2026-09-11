@@ -2,5 +2,6 @@ schema_version: 1
 slug: winston-churchill
 nom: Winston Churchill
 fictif: false
+nom_de_tri: Churchill, Winston
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Winston_Churchill

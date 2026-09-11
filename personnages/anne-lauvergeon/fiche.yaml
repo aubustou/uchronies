@@ -2,5 +2,6 @@ schema_version: 1
 slug: anne-lauvergeon
 nom: Anne Lauvergeon
 fictif: false
+nom_de_tri: Lauvergeon, Anne
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Anne_Lauvergeon

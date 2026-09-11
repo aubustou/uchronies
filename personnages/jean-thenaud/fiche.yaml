@@ -2,5 +2,6 @@ schema_version: 1
 slug: jean-thenaud
 nom: Jean Thenaud
 fictif: false
+nom_de_tri: Thenaud, Jean
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean_Thenaud_(%C3%A9crivain)

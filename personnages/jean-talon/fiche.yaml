@@ -2,5 +2,6 @@ schema_version: 1
 slug: jean-talon
 nom: Jean Talon
 fictif: false
+nom_de_tri: Talon, Jean
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean_Talon

@@ -2,5 +2,6 @@ schema_version: 1
 slug: chris-foss
 nom: Chris Foss
 fictif: false
+nom_de_tri: Foss, Chris
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Chris_Foss

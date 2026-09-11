@@ -2,5 +2,6 @@ schema_version: 1
 slug: fernand-bonnier-de-la-chapelle
 nom: Fernand Bonnier de La Chapelle
 fictif: false
+nom_de_tri: Bonnier de La Chapelle, Fernand
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Fernand_Bonnier_de_La_Chapelle

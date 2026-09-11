@@ -2,5 +2,6 @@ schema_version: 1
 slug: dominique-strauss-kahn
 nom: Dominique Strauss-Kahn
 fictif: false
+nom_de_tri: Strauss-Kahn, Dominique
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Dominique_Strauss-Kahn

@@ -2,5 +2,6 @@ schema_version: 1
 slug: jacques-bergier
 nom: Jacques Bergier
 fictif: false
+nom_de_tri: Bergier, Jacques
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jacques_Bergier

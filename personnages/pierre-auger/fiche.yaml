@@ -2,5 +2,6 @@ schema_version: 1
 slug: pierre-auger
 nom: Pierre Auger
 fictif: false
+nom_de_tri: Auger, Pierre
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Pierre_Victor_Auger

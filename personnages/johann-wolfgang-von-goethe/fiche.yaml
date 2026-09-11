@@ -2,5 +2,6 @@ schema_version: 1
 slug: johann-wolfgang-von-goethe
 nom: Johann Wolfgang von Goethe
 fictif: false
+nom_de_tri: Goethe, Johann Wolfgang von
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe

@@ -2,5 +2,6 @@ schema_version: 1
 slug: paul-kagame
 nom: Paul Kagame
 fictif: false
+nom_de_tri: Kagame, Paul
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Paul_Kagame

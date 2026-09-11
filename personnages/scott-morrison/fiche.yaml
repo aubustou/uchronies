@@ -2,5 +2,6 @@ schema_version: 1
 slug: scott-morrison
 nom: Scott Morrison
 fictif: false
+nom_de_tri: Morrison, Scott
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Scott_Morrison

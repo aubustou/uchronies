@@ -2,5 +2,6 @@ schema_version: 1
 slug: david-guiraud
 nom: David Guiraud
 fictif: false
+nom_de_tri: Guiraud, David
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/David_Guiraud

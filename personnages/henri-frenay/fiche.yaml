@@ -2,5 +2,6 @@ schema_version: 1
 slug: henri-frenay
 nom: Henri Frenay
 fictif: false
+nom_de_tri: Frenay, Henri
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Henri_Frenay

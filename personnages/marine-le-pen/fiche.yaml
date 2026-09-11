@@ -2,5 +2,6 @@ schema_version: 1
 slug: marine-le-pen
 nom: Marine Le Pen
 fictif: false
+nom_de_tri: Le Pen, Marine
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Marine_Le_Pen

@@ -2,5 +2,6 @@ schema_version: 1
 slug: nicolas-sarkozy
 nom: Nicolas Sarkozy
 fictif: false
+nom_de_tri: Sarkozy, Nicolas
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Nicolas_Sarkozy

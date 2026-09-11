@@ -2,5 +2,6 @@ schema_version: 1
 slug: jean-yves-le-drian
 nom: Jean-Yves Le Drian
 fictif: false
+nom_de_tri: Le Drian, Jean-Yves
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean-Yves_Le_Drian

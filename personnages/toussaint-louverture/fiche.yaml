@@ -2,5 +2,6 @@ schema_version: 1
 slug: toussaint-louverture
 nom: Toussaint Louverture
 fictif: false
+nom_de_tri: Louverture, Toussaint
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Toussaint_Louverture

@@ -2,5 +2,6 @@ schema_version: 1
 slug: louis-pasteur
 nom: Louis Pasteur
 fictif: false
+nom_de_tri: Pasteur, Louis
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Louis_Pasteur

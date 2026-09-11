@@ -2,5 +2,6 @@ schema_version: 1
 slug: philippe-petain
 nom: Philippe Pétain
 fictif: false
+nom_de_tri: Pétain, Philippe
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Philippe_Pétain

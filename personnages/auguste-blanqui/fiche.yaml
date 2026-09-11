@@ -2,5 +2,6 @@ schema_version: 1
 slug: auguste-blanqui
 nom: Auguste Blanqui
 fictif: false
+nom_de_tri: Blanqui, Auguste
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Auguste_Blanqui

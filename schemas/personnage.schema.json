@@ -12,6 +12,7 @@
     "nom": {"type": "string", "pattern": ".*\\S.*"},
     "alias": {"type": "array", "items": {"type": "string", "pattern": ".*\\S.*"}},
     "fictif": {"type": "boolean"},
+    "nom_de_tri": {"type": "string", "pattern": ".*\\S.*", "maxLength": 100},
     "qualite": {"type": "string", "minLength": 1, "maxLength": 100},
     "naissance": {"type": "string", "pattern": "^-?\\d{1,4}(?:-\\d{2}(?:-\\d{2})?)?$"},
     "mort": {"type": "string", "pattern": "^-?\\d{1,4}(?:-\\d{2}(?:-\\d{2})?)?$"},

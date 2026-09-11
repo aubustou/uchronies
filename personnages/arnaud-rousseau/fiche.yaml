@@ -2,5 +2,6 @@ schema_version: 1
 slug: arnaud-rousseau
 nom: Arnaud Rousseau
 fictif: false
+nom_de_tri: Rousseau, Arnaud
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Arnaud_Rousseau

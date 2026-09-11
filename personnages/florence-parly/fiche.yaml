@@ -2,5 +2,6 @@ schema_version: 1
 slug: florence-parly
 nom: Florence Parly
 fictif: false
+nom_de_tri: Parly, Florence
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Florence_Parly

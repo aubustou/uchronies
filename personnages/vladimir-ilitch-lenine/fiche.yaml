@@ -2,5 +2,6 @@ schema_version: 1
 slug: vladimir-ilitch-lenine
 nom: Vladimir Ilitch Lénine
 fictif: false
+nom_de_tri: Lénine, Vladimir Ilitch
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Vladimir_Ilitch_Lénine

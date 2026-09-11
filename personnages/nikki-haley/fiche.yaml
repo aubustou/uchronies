@@ -2,5 +2,6 @@ schema_version: 1
 slug: nikki-haley
 nom: Nikki Haley
 fictif: false
+nom_de_tri: Haley, Nikki
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Nikki_Haley

@@ -2,5 +2,6 @@ schema_version: 1
 slug: jacques-doriot
 nom: Jacques Doriot
 fictif: false
+nom_de_tri: Doriot, Jacques
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jacques_Doriot

@@ -2,5 +2,6 @@ schema_version: 1
 slug: jacques-marquette
 nom: Jacques Marquette
 fictif: false
+nom_de_tri: Marquette, Jacques
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jacques_Marquette

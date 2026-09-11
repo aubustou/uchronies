@@ -2,5 +2,6 @@ schema_version: 1
 slug: jean-bichelonne
 nom: Jean Bichelonne
 fictif: false
+nom_de_tri: Bichelonne, Jean
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean_Bichelonne
