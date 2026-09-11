@@ -25,10 +25,7 @@ entites:
   - louis-xiii
   - richelieu
   - pere-joseph
-  personnages_libres:
-  - Yakov Berger
-  personnages_libres:
-  - Yakov Berger
+  - yakov-berger
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -23,8 +23,7 @@ classement:
 entites:
   personnages:
   - louis-ix
-  personnages_libres:
-  - Jacob de Béziers
+  - jacob-de-beziers
 relations:
   variantes: []
   scenarios_apparentes: []

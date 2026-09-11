@@ -351,7 +351,9 @@ figure réelle ou une autre fiche la déclare avec `inspire_de`, qui porte le sl
 de cette figure. Le lien est directionnel — seul le décalque nomme sa source —
 mais le site le rend dans les deux sens : la page du décalque affiche « D'après
 … », et celle de la figure rassemble ses incarnations, avec les scénarios où
-elles paraissent et leur décompte. `liens` accepte `wikipedia` — une URL de `fr.wikipedia.org` —
+elles paraissent et leur décompte. L'index compte et classe alors la figure sur
+sa portée — ses scénarios et ceux de ses décalques, sans compter deux fois un
+scénario qui citerait les deux. `liens` accepte `wikipedia` — une URL de `fr.wikipedia.org` —
 et `wikidata`, sous la forme `Q2042`. Le fichier facultatif `notice.md` porte la
 notice rédigée, dans le même sous-ensemble Markdown que les scénarios.
 

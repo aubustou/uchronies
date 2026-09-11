@@ -23,10 +23,7 @@ classement:
 entites:
   personnages:
   - philippe-iv-le-bel
-  personnages_libres:
-  - Jacob de Bergerac
-  personnages_libres:
-  - Jacob de Bergerac
+  - jacob-de-bergerac
 relations:
   variantes: []
   scenarios_apparentes: []

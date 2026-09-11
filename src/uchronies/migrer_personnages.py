@@ -116,16 +116,26 @@ def reecrit_entites(texte: str, slugs: list[str], libres: list[str]) -> str:
         raise ValueError("bloc `entites.personnages` dupliqué : retirez le bloc périmé avant de migrer")
     debut = positions[0]
     indentation = len(re.match(r"^(\s*)", lignes[debut]).group(1))
-    fin = debut + 1
-    while fin < len(lignes):
-        ligne = lignes[fin]
-        if not ligne.strip():
+
+    def fin_de_sequence(depart: int) -> int:
+        """Retourne la ligne qui suit la séquence ouverte par la clé en `depart`."""
+        fin = depart + 1
+        while fin < len(lignes):
+            ligne = lignes[fin]
+            if not ligne.strip():
+                break
+            marge = len(re.match(r"^(\s*)", ligne).group(1))
+            if marge > indentation or (marge == indentation and ligne.lstrip().startswith("- ")):
+                fin += 1
+                continue
             break
-        marge = len(re.match(r"^(\s*)", ligne).group(1))
-        if marge > indentation or (marge == indentation and ligne.lstrip().startswith("- ")):
-            fin += 1
-            continue
-        break
+        return fin
+
+    fin = fin_de_sequence(debut)
+    # Le bloc `personnages_libres` existant est réécrit lui aussi : le laisser en
+    # place dupliquerait la clé, et YAML n'en retiendrait silencieusement qu'une.
+    if fin < len(lignes) and re.match(r"^\s+personnages_libres:", lignes[fin]):
+        fin = fin_de_sequence(fin)
     indentation_item = indentation
     for ligne in lignes[debut + 1 : fin]:
         if ligne.lstrip().startswith("- "):

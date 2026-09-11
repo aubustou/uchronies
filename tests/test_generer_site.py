@@ -1031,11 +1031,15 @@ inspire_de: vercingetorix
             self.genere(sortie)
             figure = (sortie / "personnages" / "vercingetorix.html").read_text(encoding="utf-8")
             page_decalque = (sortie / "personnages" / "vercingetorix-de-mars.html").read_text(encoding="utf-8")
+            index = (sortie / "personnages.html").read_text(encoding="utf-8")
 
         self.assertIn("<h2>Incarnations</h2>", figure)
         self.assertIn("1 personnage · 1 scénario", figure)
         self.assertIn('href="../personnages/vercingetorix-de-mars.html">Vercingétorix de Mars</a>', figure)
         self.assertIn('<span class="carte-role">Vercingétorix de Mars</span>', figure)
+        # Les deux se partagent l'unique scénario : la portée le compte une fois.
+        self.assertIn('data-apparitions="1"', index)
+        self.assertNotIn('data-apparitions="2"', index)
         self.assertIn('>D’après</span> <a class="personnage-lien"', page_decalque)
         self.assertNotIn("<h2>Incarnations</h2>", page_decalque)
 

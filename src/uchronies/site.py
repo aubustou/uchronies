@@ -282,15 +282,37 @@ def trouve_scenarios(dossier: Path) -> list[ScenarioDeveloppe]:
     return resultat
 
 
+class LecteurStrict(yaml.SafeLoader):
+    """Chargeur YAML qui refuse une clé répétée dans un même mapping.
+
+    PyYAML ne retient silencieusement que la dernière : un bloc périmé laissé
+    au-dessus d'un bloc corrigé passe alors inaperçu, et la fiche ment.
+    """
+
+
+def _mapping_sans_doublon(loader: LecteurStrict, noeud: yaml.MappingNode) -> dict[object, object]:
+    vues: set[object] = set()
+    for cle_noeud, _ in noeud.value:
+        cle = loader.construct_object(cle_noeud, deep=True)
+        if cle in vues:
+            ligne = cle_noeud.start_mark.line + 1
+            raise yaml.YAMLError(f"clé dupliquée {cle!r} ligne {ligne}")
+        vues.add(cle)
+    return loader.construct_mapping(noeud, deep=True)
+
+
+LecteurStrict.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, _mapping_sans_doublon)
+
+
 def lit_fiche(dossier: Path) -> dict[str, object]:
-    """Lit une fiche YAML complète avec le chargeur sûr de PyYAML."""
+    """Lit une fiche YAML complète, en refusant les clés répétées."""
     fiche = dossier / "fiche.yaml"
     if not fiche.is_file():
         return {}
     try:
-        valeurs = yaml.safe_load(fiche.read_text(encoding="utf-8"))
+        valeurs = yaml.load(fiche.read_text(encoding="utf-8"), LecteurStrict)
     except yaml.YAMLError as erreur:
-        raise ValueError(f"{fiche}: YAML invalide.") from erreur
+        raise ValueError(f"{fiche}: YAML invalide : {erreur}") from erreur
     if valeurs is None:
         return {}
     if not isinstance(valeurs, dict) or not all(isinstance(cle, str) for cle in valeurs):
@@ -2380,6 +2402,27 @@ def incarnations_par_personnage(personnages: dict[str, Personnage]) -> dict[str,
     return incarnations
 
 
+def portee_par_personnage(
+    personnages: dict[str, Personnage],
+    apparitions: dict[str, list[Uchronie]],
+    incarnations: dict[str, list[Personnage]],
+) -> dict[str, list[Uchronie]]:
+    """Retourne les scénarios que chaque figure couvre, ses décalques compris.
+
+    Une figure ne paraît pas elle-même dans les scénarios de ses incarnations,
+    mais elle les traverse : l'index la compte et la classe sur cette portée.
+    Un scénario qui citerait la figure et son décalque n'est compté qu'une fois.
+    """
+    portee: dict[str, list[Uchronie]] = {}
+    for slug in personnages:
+        couvertes = list(apparitions.get(slug, []))
+        for incarnation in incarnations.get(slug, []):
+            couvertes += apparitions.get(incarnation.slug, [])
+        uniques = {uchronie.slug: uchronie for uchronie in couvertes}
+        portee[slug] = sorted(uniques.values(), key=lambda item: (item.annee_divergence, item.identifiant))
+    return portee
+
+
 def section_incarnations_html(
     rendu: Rendu,
     incarnations: list[Personnage],
@@ -2652,6 +2695,7 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
     nettoie_pages(pages_personnages, set(personnages))
     apparitions = apparitions_par_personnage(uchronies)
     incarnations = incarnations_par_personnage(personnages)
+    portee = portee_par_personnage(personnages, apparitions, incarnations)
 
     rendu_fiche = Rendu(
         jaquettes, vocabulaire_motifs, couvertures_parcours, "../", personnages, intros_jaquette, portraits
@@ -2742,7 +2786,7 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
     (sortie / "personnages.html").write_text(
         page_html(
             "Personnages",
-            page_index_personnages(rendu_accueil, personnages, apparitions),
+            page_index_personnages(rendu_accueil, personnages, portee),
             "Les personnes réelles et les figures inventées auxquelles l’atlas des uchronies consacre une fiche.",
             "personnages.html",
             None,
