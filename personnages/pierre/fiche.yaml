@@ -4,5 +4,10 @@ nom: Pierre
 alias:
 - Simon Pierre
 fictif: false
+qualite: Apôtre de Jésus Christ
+naissance: '-0001'
+mort: '0065'
+credit_portrait: Peter Paul Rubens, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pope-peter_pprubens.jpg).
 liens:
-  wikipedia: https://fr.wikipedia.org/wiki/Simon_Pierre
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_(apôtre)
+  wikidata: Q33923
