@@ -2306,6 +2306,7 @@ def page_parcours(
 ) -> str:
     """Assemble la page d'un motif, avec sa sélection éditoriale éventuelle."""
     declaration = rendu.motifs[motif]
+    type_collection = rendu.type_collection_motif(motif)
     selection = [
         (membre, next(uchronie for uchronie in membres if uchronie.slug_editorial == membre.scenario))
         for membre in sorted(declaration.selection, key=lambda membre: membre.position)
@@ -2333,8 +2334,8 @@ def page_parcours(
     )
     toutes_cartes = "".join(rendu.carte(uchronie) for uchronie in membres) if not selection else ""
     return f"""<article class="parcours-page">
-<p class="fil"><a href="../index.html">Accueil</a> · <a href="../index.html#motifs">Motifs</a> · <span>Motif</span></p>
-<p class="meta">Motif structurant <span class="badge badge-{declaration.niveau_editorial}">{LIBELLES_NIVEAU.get(declaration.niveau_editorial, declaration.niveau_editorial)}</span></p>
+<p class="fil"><a href="../index.html">Accueil</a> · <a href="../index.html#motifs">Motifs</a> · <span>{html.escape(type_collection)}</span></p>
+<p class="meta">{html.escape(type_collection)} <span class="badge badge-{declaration.niveau_editorial}">{LIBELLES_NIVEAU.get(declaration.niveau_editorial, declaration.niveau_editorial)}</span></p>
 <h1>{html.escape(declaration.titre)}</h1>
 <p class="resume">{html.escape(rendu.resume_motif(motif))}</p>
 {question}

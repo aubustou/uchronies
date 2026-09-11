@@ -341,8 +341,11 @@ liens:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            motif = (sortie / "parcours" / "victoire-empoisonnee.html").read_text(encoding="utf-8")
 
         self.assertIn('class="meta">Collection en regard <span class="badge badge-canon">', accueil)
+        self.assertIn('class="meta">Collection en regard <span class="badge badge-canon">', motif)
+        self.assertIn('index.html#motifs">Motifs</a> · <span>Collection en regard</span>', motif)
 
     def test_le_generateur_refuse_une_selection_de_motif_non_conforme(self) -> None:
         """Le schéma du motif signale une sélection incomplète au lieu d'une erreur Python interne."""
