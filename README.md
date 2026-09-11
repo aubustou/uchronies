@@ -63,7 +63,7 @@ Le hook exécute `uchronies-verifier` sur l’ensemble du corpus. Lancez
 | Accueil | `index.html` | Canon, dernières publications, parcours, carte et frise, catalogue intégral filtrable |
 | Fiche | `scenarios/<classe>-<numero>.html` | Couche éditoriale, sommaire du scénario, texte, scénarios apparentés |
 | Motif | `parcours/<motif>.html` | Les scénarios que traverse un même motif structurant, avec une sélection éditoriale éventuelle |
-| Personnage | `personnages/<slug>.html` | Portrait, identité, dates, liens externes, notice et scénarios où le personnage apparaît |
+| Personnage | `personnages/<slug>.html` | Portrait, identité, dates, liens externes, notice, scénarios où le personnage apparaît et incarnations qu'il inspire |
 | Index des personnages | `personnages.html` | Index filtrable des personnages documentés, classé par nom ou par nombre d'apparitions |
 | Atelier | `atelier.html` | Diagnostics, index filtrable des fiches en chantier et fabrique du site |
 
@@ -348,7 +348,10 @@ donné dans l'ordre patronymique se classe très bien sous son `nom`.
 une ligne libre affichée sous le nom, bornée à 100 caractères — au-delà, c'est
 une notice. Un personnage inventé qui décalque une
 figure réelle ou une autre fiche la déclare avec `inspire_de`, qui porte le slug
-de cette figure. `liens` accepte `wikipedia` — une URL de `fr.wikipedia.org` —
+de cette figure. Le lien est directionnel — seul le décalque nomme sa source —
+mais le site le rend dans les deux sens : la page du décalque affiche « D'après
+… », et celle de la figure rassemble ses incarnations, avec les scénarios où
+elles paraissent et leur décompte. `liens` accepte `wikipedia` — une URL de `fr.wikipedia.org` —
 et `wikidata`, sous la forme `Q2042`. Le fichier facultatif `notice.md` porte la
 notice rédigée, dans le même sous-ensemble Markdown que les scénarios.
 

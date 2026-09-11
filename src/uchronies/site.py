@@ -2341,6 +2341,11 @@ def dates_personnage(personnage: Personnage) -> str:
     return f"{naissance} – {mort}".strip()
 
 
+def pluriel(nombre: int, singulier: str, pluriel_: str | None = None) -> str:
+    """Accorde un décompte figé, là où « (s) » est réservé aux compteurs vivants."""
+    return f"{nombre} {singulier if abs(nombre) < 2 else (pluriel_ or singulier + 's')}"
+
+
 def libelle_nature(personnage: Personnage) -> str:
     """Dit d'un mot ce que le personnage est pour le corpus."""
     return "Personnage inventé" if personnage.fictif else "Personnage historique"
@@ -2362,8 +2367,49 @@ def liens_personnage_html(personnage: Personnage) -> str:
     return f'<div class="puces">{puces}</div>'
 
 
-def page_personnage(rendu: Rendu, personnage: Personnage, apparitions: list[Uchronie]) -> str:
-    """Assemble la page d'un personnage : son identité, sa notice et ses apparitions."""
+def incarnations_par_personnage(personnages: dict[str, Personnage]) -> dict[str, list[Personnage]]:
+    """Retourne, pour chaque figure, les personnages qui la décalquent.
+
+    `inspire_de` est directionnel — seul le décalque nomme sa source — mais la
+    figure d'origine a besoin de rassembler sa descendance.
+    """
+    incarnations: dict[str, list[Personnage]] = {}
+    for personnage in sorted(personnages.values(), key=lambda item: item.cle_de_tri):
+        if personnage.inspire_de:
+            incarnations.setdefault(personnage.inspire_de, []).append(personnage)
+    return incarnations
+
+
+def section_incarnations_html(
+    rendu: Rendu,
+    incarnations: list[Personnage],
+    apparitions: dict[str, list[Uchronie]],
+) -> str:
+    """Rend les décalques d'une figure et les scénarios où ils paraissent."""
+    if not incarnations:
+        return ""
+    liens = "".join(
+        f'<a class="puce" href="{rendu.lien_personnage(incarnation)}">{html.escape(incarnation.nom)}</a>'
+        for incarnation in incarnations
+    )
+    cartes = "".join(
+        rendu.carte(uchronie, incarnation.nom)
+        for incarnation in incarnations
+        for uchronie in apparitions.get(incarnation.slug, [])
+    )
+    scenarios = sum(len(apparitions.get(incarnation.slug, [])) for incarnation in incarnations)
+    return f"""<section class="section"><div class="section-tete"><h2>Incarnations</h2><p>Les personnages que cette figure inspire, et les scénarios où ils paraissent.</p><span class="compteur">{pluriel(len(incarnations), "personnage")} · {pluriel(scenarios, "scénario")}</span></div>
+<div class="puces">{liens}</div>
+<div class="grille">{cartes}</div></section>"""
+
+
+def page_personnage(
+    rendu: Rendu,
+    personnage: Personnage,
+    apparitions: dict[str, list[Uchronie]],
+    incarnations: list[Personnage],
+) -> str:
+    """Assemble la page d'un personnage : son identité, sa notice, ses apparitions et ses décalques."""
     faits = [f'<span class="fait"><span class="fait-cle">Nature</span> {libelle_nature(personnage)}</span>']
     if personnage.naissance:
         faits.append(
@@ -2383,7 +2429,8 @@ def page_personnage(rendu: Rendu, personnage: Personnage, apparitions: list[Uchr
         if personnage.notice
         else ""
     )
-    cartes = "".join(rendu.carte(uchronie) for uchronie in apparitions)
+    siennes = apparitions.get(personnage.slug, [])
+    cartes = "".join(rendu.carte(uchronie) for uchronie in siennes)
     portrait = rendu.portrait_html(personnage, "portrait-image")
     credit = (
         f'<figcaption class="portrait-credit">{markdown_en_ligne_vers_html(personnage.credit_portrait)}</figcaption>'
@@ -2404,8 +2451,9 @@ def page_personnage(rendu: Rendu, personnage: Personnage, apparitions: list[Uchr
 {figure}
 </div>
 {notice}
-<section class="section"><div class="section-tete"><h2>Apparitions</h2><p>Les scénarios où ce personnage joue un rôle, du plus ancien point de divergence au plus récent.</p><span class="compteur">{len(apparitions)} scénario(s)</span></div>
+<section class="section"><div class="section-tete"><h2>Apparitions</h2><p>Les scénarios où ce personnage joue un rôle, du plus ancien point de divergence au plus récent.</p><span class="compteur">{pluriel(len(siennes), "scénario")}</span></div>
 <div class="grille">{cartes}</div></section>
+{section_incarnations_html(rendu, incarnations, apparitions)}
 </article>"""
 
 
@@ -2423,7 +2471,7 @@ def carte_personnage_html(rendu: Rendu, personnage: Personnage, apparitions: lis
 <span class="meta">{libelle_nature(personnage)}{dates_html}</span>
 <span class="carte-titre">{html.escape(personnage.nom)}</span>
 {qualite}
-<span class="etat">{len(apparitions)} scénario(s)</span></span></a>"""
+<span class="etat">{pluriel(len(apparitions), "scénario")}</span></span></a>"""
 
 
 def chips_ordre_personnages() -> str:
@@ -2603,6 +2651,7 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
     pages_personnages = sortie / PERSONNAGES_DIRNAME
     nettoie_pages(pages_personnages, set(personnages))
     apparitions = apparitions_par_personnage(uchronies)
+    incarnations = incarnations_par_personnage(personnages)
 
     rendu_fiche = Rendu(
         jaquettes, vocabulaire_motifs, couvertures_parcours, "../", personnages, intros_jaquette, portraits
@@ -2663,7 +2712,7 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
         (pages_personnages / f"{slug}.html").write_text(
             page_html(
                 personnage.nom,
-                page_personnage(rendu_fiche, personnage, membres),
+                page_personnage(rendu_fiche, personnage, apparitions, incarnations.get(slug, [])),
                 f"{personnage.nom} dans l’atlas des uchronies : {len(membres)} scénario(s).",
                 f"{PERSONNAGES_DIRNAME}/{slug}.html",
                 None,

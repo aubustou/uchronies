@@ -938,7 +938,7 @@ fictif: false
         self.assertIn('data-ordre-personnages="alphabetique" aria-pressed="true"', index)
         self.assertIn('data-ordre-personnages="apparitions" aria-pressed="false"', index)
         self.assertIn('data-apparitions="1"', index)
-        self.assertIn('<span class="etat">1 scénario(s)</span>', index)
+        self.assertIn('<span class="etat">1 scénario</span>', index)
         self.assertIn("classList.toggle('ordre-apparitions'", script)
         self.assertIn("dataset.apparitions", script)
 
@@ -1006,6 +1006,38 @@ fictif: false
         self.assertIn('href="personnages/vercingetorix.html"', index)
         self.assertIn('data-libelle="personnage(s)"', index)
         self.assertIn("<h3>V</h3>", index)
+
+    def test_une_figure_rassemble_les_scenarios_de_ses_decalques(self) -> None:
+        """`inspire_de` est directionnel, mais la figure d'origine montre sa descendance."""
+        decalque = self.racine / "personnages" / "vercingetorix-de-mars"
+        decalque.mkdir()
+        (decalque / "fiche.yaml").write_text(
+            """schema_version: 1
+slug: vercingetorix-de-mars
+nom: Vercingétorix de Mars
+fictif: true
+inspire_de: vercingetorix
+""",
+            encoding="utf-8",
+        )
+        fiche = self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml"
+        fiche.write_text(
+            fiche.read_text(encoding="utf-8").replace('"jules-cesar"', '"jules-cesar", "vercingetorix-de-mars"'),
+            encoding="utf-8",
+        )
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            figure = (sortie / "personnages" / "vercingetorix.html").read_text(encoding="utf-8")
+            page_decalque = (sortie / "personnages" / "vercingetorix-de-mars.html").read_text(encoding="utf-8")
+
+        self.assertIn("<h2>Incarnations</h2>", figure)
+        self.assertIn("1 personnage · 1 scénario", figure)
+        self.assertIn('href="../personnages/vercingetorix-de-mars.html">Vercingétorix de Mars</a>', figure)
+        self.assertIn('<span class="carte-role">Vercingétorix de Mars</span>', figure)
+        self.assertIn('>D’après</span> <a class="personnage-lien"', page_decalque)
+        self.assertNotIn("<h2>Incarnations</h2>", page_decalque)
 
     def test_la_notice_d_un_personnage_ne_produit_pas_un_second_titre(self) -> None:
         """Le titre de `notice.md` est rendu sous le nom du personnage, pas à sa place."""
