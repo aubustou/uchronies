@@ -2,5 +2,10 @@ schema_version: 1
 slug: philippe-le-bon
 nom: Philippe le Bon
 fictif: false
+qualite: Duc de Bourgogne dit « Philippe le Bon » et souverain des Pays-Bas bourguignons (1396-1467)
+naissance: '1396-07-31'
+mort: '1467-06-15'
+credit_portrait: After Rogier van der Weyden, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Philipp_the_Good_-_Van_der_Weyden.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Philippe_le_Bon
+  wikidata: Q239337

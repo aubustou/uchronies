@@ -2,5 +2,8 @@ schema_version: 1
 slug: aegidius
 nom: Aegidius
 fictif: false
+qualite: Général gallo-romain
+mort: '0464'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/%C3%86gidius
+  wikidata: Q336937

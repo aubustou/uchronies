@@ -3,5 +3,10 @@ slug: karl-marx
 nom: Karl Marx
 fictif: false
 nom_de_tri: Marx, Karl
+qualite: Philosophe, sociologue, historien et économiste allemand
+naissance: '1818-05-05'
+mort: '1883-03-14'
+credit_portrait: John Jabez Edwin Mayall, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Karl_Marx_001_restored.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Karl_Marx
+  wikidata: Q9061

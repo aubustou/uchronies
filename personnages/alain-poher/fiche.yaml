@@ -3,5 +3,10 @@ slug: alain-poher
 nom: Alain Poher
 fictif: false
 nom_de_tri: Poher, Alain
+qualite: Homme d'État français
+naissance: '1909-04-17'
+mort: '1996-12-09'
+credit_portrait: André Cros, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alain_Poher_1969.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Alain_Poher
+  wikidata: Q12950

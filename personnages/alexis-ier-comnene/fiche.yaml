@@ -2,5 +2,10 @@ schema_version: 1
 slug: alexis-ier-comnene
 nom: Alexis Ier Comnène
 fictif: false
+qualite: Empereur byzantin de 1081 à 1118
+naissance: '1048'
+mort: '1118-08-15'
+credit_portrait: 'Alexios1komnenos.jpg : Unknown Unknown derivative work: Constantine ✍, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alexios_I_Komnenos.jpg).'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Alexis_Ier_Comnène
+  wikidata: Q41600

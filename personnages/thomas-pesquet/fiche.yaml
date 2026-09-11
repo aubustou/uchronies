@@ -3,5 +3,9 @@ slug: thomas-pesquet
 nom: Thomas Pesquet
 fictif: false
 nom_de_tri: Pesquet, Thomas
+qualite: Astronaute français
+naissance: '1978-02-27'
+credit_portrait: Bill Stafford, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Thomas_Pesquet,_official_portrait_(2).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Thomas_Pesquet
+  wikidata: Q512266

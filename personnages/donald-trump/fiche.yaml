@@ -3,5 +3,9 @@ slug: donald-trump
 nom: Donald Trump
 fictif: false
 nom_de_tri: Trump, Donald
+qualite: Homme d'affaires et homme d'État américain
+naissance: '1946-06-14'
+credit_portrait: Daniel Torok, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Donald_Trump
+  wikidata: Q22686

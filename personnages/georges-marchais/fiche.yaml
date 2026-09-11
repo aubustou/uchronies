@@ -3,5 +3,10 @@ slug: georges-marchais
 nom: Georges Marchais
 fictif: false
 nom_de_tri: Marchais, Georges
+qualite: Homme politique français
+naissance: '1920-06-07'
+mort: '1997-11-16'
+credit_portrait: David Boeno, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Georges_Marchais.JPG).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Georges_Marchais
+  wikidata: Q182192

@@ -3,5 +3,10 @@ slug: maxime-weygand
 nom: Maxime Weygand
 fictif: false
 nom_de_tri: Weygand, Maxime
+qualite: Général français
+naissance: '1867-01-21'
+mort: '1965-01-28'
+credit_portrait: Unknown author Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maxime_Weygand.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Maxime_Weygand
+  wikidata: Q170357

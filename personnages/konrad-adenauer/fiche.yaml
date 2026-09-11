@@ -3,5 +3,10 @@ slug: konrad-adenauer
 nom: Konrad Adenauer
 fictif: false
 nom_de_tri: Adenauer, Konrad
+qualite: Homme d'État allemand
+naissance: '1876-01-05'
+mort: '1967-04-19'
+credit_portrait: Katherine Young (1906–1993), [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F078072-0004,_Konrad_Adenauer.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Konrad_Adenauer
+  wikidata: Q2492

@@ -3,5 +3,10 @@ slug: john-f-kennedy
 nom: John F. Kennedy
 fictif: false
 nom_de_tri: Kennedy, John F.
+qualite: Homme d'État américain
+naissance: '1917-05-29'
+mort: '1963-11-22'
+credit_portrait: Cecil W. Stoughton, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/John_Fitzgerald_Kennedy
+  wikidata: Q9696

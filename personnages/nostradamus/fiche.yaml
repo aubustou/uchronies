@@ -2,5 +2,10 @@ schema_version: 1
 slug: nostradamus
 nom: Nostradamus
 fictif: false
+qualite: Médecin, botaniste et astrologue français, auteur de célèbres prophéties (1503-1566)
+naissance: '1503-12-14'
+mort: '1566-07-02'
+credit_portrait: After César de Notre-Dame, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nostradamus_1846.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Nostradamus
+  wikidata: Q39978

@@ -3,5 +3,10 @@ slug: lee-harvey-oswald
 nom: Lee Harvey Oswald
 fictif: false
 nom_de_tri: Oswald, Lee Harvey
+qualite: Suspect dans l'assassinat du président J.F. Kennedy
+naissance: '1939-10-18'
+mort: '1963-11-24'
+credit_portrait: Dallas Police; Warren Commission, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lee_Harvey_Oswald_1963.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Lee_Harvey_Oswald
+  wikidata: Q48745

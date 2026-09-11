@@ -2,5 +2,10 @@ schema_version: 1
 slug: ansgar
 nom: Ansgar
 fictif: false
+qualite: Archevêque catholique
+naissance: '0801-09-08'
+mort: '0865-02-03'
+credit_portrait: Oursana, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Peiffer_-_St._Ansgar_-_Trostbr%C3%BCcke_Hamburg_cropped.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Ansgar
+  wikidata: Q110299

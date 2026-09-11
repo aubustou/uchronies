@@ -4,5 +4,10 @@ nom: Philippe IV le Bel
 alias:
 - Philippe le Bel
 fictif: false
+qualite: Roi de France de 1285 à 1314, et roi de Navarre de 1284 à 1305
+naissance: 1268-06
+mort: '1314-11-29'
+credit_portrait: Unknown author Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Philip_iv_and_family._2_(detail_crop).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Philippe_IV_le_Bel
+  wikidata: Q130969

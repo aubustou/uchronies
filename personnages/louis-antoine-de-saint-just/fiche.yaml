@@ -3,5 +3,10 @@ slug: louis-antoine-de-saint-just
 nom: Louis Antoine de Saint-Just
 fictif: false
 nom_de_tri: Saint-Just, Louis Antoine de
+qualite: Homme politique français
+naissance: '1767-08-25'
+mort: '1794-07-28'
+credit_portrait: After Pierre-Paul Prud'hon, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Saint_Just.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Louis_Antoine_de_Saint-Just
+  wikidata: Q27764

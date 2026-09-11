@@ -2,5 +2,10 @@ schema_version: 1
 slug: louis-xi
 nom: Louis XI
 fictif: false
+qualite: Roi de France de 1461 à 1483
+naissance: '1423-07-03'
+mort: '1483-08-30'
+credit_portrait: Jacob de Litemont, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Louis_XI_(1423-1483).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Louis_XI
+  wikidata: Q8058

@@ -2,5 +2,10 @@ schema_version: 1
 slug: antiochos-ier
 nom: Antiochos Ier
 fictif: false
+qualite: Souverain du royaume séleucide
+naissance: '-0324'
+mort: '-0261'
+credit_portrait: ArchaiOptix, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Syria_-_king_Antiochos_II_-_261-246_BC_-_silver_tetradrachm_-_head_of_Antiochos_I_-_Apollon_-_Berlin_MK_AM_18203078.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Antiochos_Ier
+  wikidata: Q211488

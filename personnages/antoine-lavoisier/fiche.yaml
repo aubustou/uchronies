@@ -3,5 +3,10 @@ slug: antoine-lavoisier
 nom: Antoine Lavoisier
 fictif: false
 nom_de_tri: Lavoisier, Antoine
+qualite: Chimiste, physicien et économiste français (1743-1794)
+naissance: '1743-08-26'
+mort: '1794-05-08'
+credit_portrait: Jacques-Louis David, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:David_-_Portrait_of_Monsieur_Lavoisier_(cropped).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Antoine_Lavoisier
+  wikidata: Q39607
