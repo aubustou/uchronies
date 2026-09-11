@@ -2,5 +2,10 @@ schema_version: 1
 slug: titus
 nom: Titus
 fictif: false
+qualite: Empereur romain de 79 à 81
+naissance: '0041'
+mort: '0081-09-13'
+credit_portrait: Unknown author Unknown author, [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Titus.jpg).
 liens:
-  wikipedia: https://fr.wikipedia.org/wiki/Titus
+  wikipedia: https://fr.wikipedia.org/wiki/Titus_(empereur_romain)
+  wikidata: Q1421

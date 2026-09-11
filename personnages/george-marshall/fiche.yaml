@@ -3,5 +3,10 @@ slug: george-marshall
 nom: George Marshall
 fictif: false
 nom_de_tri: Marshall, George
+qualite: Général américain du XXe siècle
+naissance: '1880-12-31'
+mort: '1959-10-16'
+credit_portrait: NASA on The Commons, [No restrictions](https://www.flickr.com/commons/usage/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:General_George_C._Marshall_(4616939916).jpg).
 liens:
-  wikipedia: https://fr.wikipedia.org/wiki/George_Marshall
+  wikipedia: https://fr.wikipedia.org/wiki/George_Marshall_(général)
+  wikidata: Q151414

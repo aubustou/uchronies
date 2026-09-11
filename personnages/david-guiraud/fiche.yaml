@@ -3,5 +3,9 @@ slug: david-guiraud
 nom: David Guiraud
 fictif: false
 nom_de_tri: Guiraud, David
+qualite: Homme politique français
+naissance: '1992-11-18'
+credit_portrait: TrisHR, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20240708-P1020353_David_Guiraud_Wikipedia.jpg).
 liens:
-  wikipedia: https://fr.wikipedia.org/wiki/David_Guiraud
+  wikipedia: https://fr.wikipedia.org/wiki/David_Guiraud_(homme_politique)
+  wikidata: Q112651457

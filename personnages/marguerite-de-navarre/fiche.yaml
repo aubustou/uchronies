@@ -1,6 +1,12 @@
 schema_version: 1
 slug: marguerite-de-navarre
 nom: Marguerite de Navarre
+alias:
+- Marguerite de Valois-Angoulême
 fictif: false
+naissance: '1492-04-11'
+mort: '1549-12-21'
+credit_portrait: Jean Clouet, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jean_Clouet_(Attributed)_-_Portrait_of_Marguerite_of_Navarre_-_Google_Art_Project.jpg).
 liens:
-  wikipedia: https://fr.wikipedia.org/wiki/Marguerite_de_Navarre
+  wikipedia: https://fr.wikipedia.org/wiki/Marguerite_de_Valois-Angoulême
+  wikidata: Q190058

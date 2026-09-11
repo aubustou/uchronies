@@ -1,7 +1,14 @@
 schema_version: 1
 slug: simon-de-montfort
 nom: Simon de Montfort
+alias:
+- Simon IV de Montfort
 fictif: false
 nom_de_tri: Montfort, Simon de
+qualite: Principale figure de la croisade des albigeois
+naissance: '1165'
+mort: '1218-06-25'
 liens:
-  wikipedia: https://fr.wikipedia.org/wiki/Simon_de_Montfort
+  wikipedia: https://fr.wikipedia.org/wiki/Simon_IV_de_Montfort
+  wikidata: Q303703
+credit_portrait: Anonymous Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simon4demontfort.gif).

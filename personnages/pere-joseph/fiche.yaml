@@ -2,9 +2,13 @@ schema_version: 1
 slug: pere-joseph
 nom: Père Joseph
 alias:
+- François Leclerc du Tremblay
 - Le père Joseph
 fictif: false
-qualite: Page d'homonymie de Wikimédia
+qualite: Religieux capucin, conseiller du cardinal de Richelieu
+naissance: '1577-11-04'
+mort: '1638-12-17'
+credit_portrait: Unknown author Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Leclerc_du_Tremblay,_le_p%C3%A8re_Joseph.jpg).
 liens:
-  wikipedia: https://fr.wikipedia.org/wiki/Père_Joseph
-  wikidata: Q3411580
+  wikipedia: https://fr.wikipedia.org/wiki/François_Leclerc_du_Tremblay
+  wikidata: Q548497

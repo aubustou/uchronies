@@ -1,6 +1,13 @@
 schema_version: 1
 slug: aetius
 nom: Aetius
+alias:
+- Flavius Aetius
 fictif: false
+qualite: Général romain
+naissance: 0395
+mort: '0454-09-21'
+credit_portrait: Tataryn, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diptych_Aetius.jpg).
 liens:
-  wikipedia: https://fr.wikipedia.org/wiki/Aetius
+  wikipedia: https://fr.wikipedia.org/wiki/Flavius_Aetius
+  wikidata: Q185476

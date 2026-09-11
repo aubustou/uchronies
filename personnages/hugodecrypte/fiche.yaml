@@ -1,6 +1,12 @@
 schema_version: 1
 slug: hugodecrypte
 nom: HugoDécrypte
+alias:
+- Hugo Travers
 fictif: false
+qualite: Vidéaste web et journaliste franco-britannique
+naissance: '1997-04-06'
+credit_portrait: Julien Potié, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hugo_Travers_2022.png).
 liens:
-  wikipedia: https://fr.wikipedia.org/wiki/HugoD%C3%A9crypte
+  wikipedia: https://fr.wikipedia.org/wiki/Hugo_Travers
+  wikidata: Q65130631
