@@ -1,0 +1,11 @@
+schema_version: 1
+slug: charles-nogues
+nom: Charles Noguès
+fictif: false
+qualite: Militaire français
+naissance: '1876-08-13'
+mort: '1971-04-20'
+credit_portrait: National Museum of the U.S. Navy, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Charles_Nogu%C3%A8s_January_1943_(cropped).jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_Noguès
+  wikidata: Q2721164

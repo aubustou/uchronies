@@ -1,0 +1,11 @@
+schema_version: 1
+slug: laurent-eynac
+nom: Laurent Eynac
+fictif: false
+qualite: Homme politique français
+naissance: '1886-10-04'
+mort: '1970-12-16'
+credit_portrait: Agence de presse Meurisse, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laurent_Eynac_1921.jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Laurent_Eynac
+  wikidata: Q3219208

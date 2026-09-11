@@ -1,0 +1,11 @@
+schema_version: 1
+slug: paul-ramadier
+nom: Paul Ramadier
+fictif: false
+qualite: Homme d'État français
+naissance: '1888-03-17'
+mort: '1961-10-14'
+credit_portrait: Agence de presse Meurisse, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paul_Ramadier.jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Paul_Ramadier
+  wikidata: Q328235

@@ -1,0 +1,11 @@
+schema_version: 1
+slug: georges-catroux
+nom: Georges Catroux
+fictif: false
+qualite: Général d’armée, ministre de la IVe République et ambassadeur français
+naissance: '1877-01-29'
+mort: '1969-12-21'
+credit_portrait: Unknown author Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Georges_Catroux.jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Georges_Catroux
+  wikidata: Q553522

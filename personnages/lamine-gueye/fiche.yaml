@@ -1,0 +1,11 @@
+schema_version: 1
+slug: lamine-gueye
+nom: Lamine Guèye
+fictif: false
+qualite: Personnalité politique sénégalaise
+naissance: '1891-09-20'
+mort: '1968-06-10'
+credit_portrait: Anonymous Unknown author (Keystone-France), Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Amadou_Lamine-Gu%C3%A8ye_en_1946.jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Amadou_Lamine-Guèye
+  wikidata: Q2840878

@@ -1,0 +1,11 @@
+schema_version: 1
+slug: jules-jeanneney
+nom: Jules Jeanneney
+fictif: false
+qualite: Homme politique français
+naissance: '1864-07-06'
+mort: '1957-04-27'
+credit_portrait: Creator:Agence Rol, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jules_Jeanneney.jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jules_Jeanneney
+  wikidata: Q3188688

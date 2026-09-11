@@ -1,0 +1,11 @@
+schema_version: 1
+slug: messali-hadj
+nom: Messali Hadj
+fictif: false
+qualite: Homme politique algérien
+naissance: '1898-05-16'
+mort: '1974-06-30'
+credit_portrait: Maccc, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Messali_Hadj_Messali_Clean.jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Messali_Hadj
+  wikidata: Q942087

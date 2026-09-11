@@ -1,0 +1,11 @@
+schema_version: 1
+slug: ferhat-abbas
+nom: Ferhat Abbas
+fictif: false
+qualite: Homme politique algérien
+naissance: '1899-08-24'
+mort: '1985-12-24'
+credit_portrait: Unknown author Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ferhat_Abbas_-_algerischer_Staatspr%C3%A4sident.jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ferhat_Abbas
+  wikidata: Q193043

@@ -1,0 +1,11 @@
+schema_version: 1
+slug: vincent-auriol
+nom: Vincent Auriol
+fictif: false
+qualite: Homme d'État français
+naissance: '1884-08-27'
+mort: '1966-01-01'
+credit_portrait: Anonymous Unknown author (Studio Harcourt), Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_officiel_Vincent_Auriol_(cropped).jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Vincent_Auriol
+  wikidata: Q158772
