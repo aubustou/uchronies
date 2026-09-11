@@ -2,5 +2,6 @@ schema_version: 1
 slug: arthur-de-richemont
 nom: Arthur de Richemont
 fictif: false
+nom_de_tri: Richemont, Arthur de
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Arthur_de_Richemont

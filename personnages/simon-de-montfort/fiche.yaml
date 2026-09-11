@@ -2,5 +2,6 @@ schema_version: 1
 slug: simon-de-montfort
 nom: Simon de Montfort
 fictif: false
+nom_de_tri: Montfort, Simon de
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Simon_de_Montfort
