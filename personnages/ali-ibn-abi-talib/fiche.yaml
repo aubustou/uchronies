@@ -1,0 +1,10 @@
+schema_version: 1
+slug: ali-ibn-abi-talib
+nom: Ali ibn Abi Talib
+alias:
+- Ali
+fictif: false
+qualite: Cousin et gendre de Mahomet, quatrième calife dans l’histoire réelle
+mort: '0661'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ali_ibn_Abi_Talib

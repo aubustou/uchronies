@@ -1,0 +1,11 @@
+schema_version: 1
+slug: mahomet
+nom: Mahomet
+alias:
+- Muhammad
+- Mohammed
+fictif: false
+qualite: Prophète de l’islam et fondateur de la communauté musulmane
+mort: '0632'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mahomet

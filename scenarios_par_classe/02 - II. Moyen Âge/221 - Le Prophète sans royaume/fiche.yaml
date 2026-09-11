@@ -2,20 +2,100 @@ schema_version: 2
 numero: '221'
 slug: le-prophete-sans-royaume
 titre: Le Prophète sans royaume
-resume: Mahomet fonde un mouvement chrétien dissident sans État, fiscalité ni succession souveraine.
+resume: En 622, à Quba, Muhammad accepte un refuge sans pouvoir fiscal ni militaire commun. Ses communautés
+  dispersées deviennent après sa mort une dissidence chrétienne orientale, sans royaume, qui gagne les
+  routes du Midi français.
 date_divergence: '0622'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: Après sa mort, les Muhammadiens deviennent une grande hérésie chrétienne orientale, faite de prédicateurs, d’ascétisme et de révoltes occasionnelles.
+premisse_complete: À Quba, les protecteurs de Muhammad limitent leur engagement à un accueil personnel
+  et refusent toute contribution obligatoire ou expédition commune au nom de sa prédication. Privés de
+  souveraineté et de succession politique, ses disciples se dispersent vers la Syrie. Après sa mort en
+  632, baptêmes, mariages et traductions font progressivement naître les gens du Rappel, une dissidence
+  chrétienne orientale condamnée par les évêques. Jusqu’au 30 septembre 1200, leurs maisons vivent de
+  dons, de travail et de protections négociées, entre idéal ascétique, enrichissement des gardiens et
+  révoltes contre les dettes. Sans califat conquérant, la Méditerranée et les royaumes francs suivent
+  d’autres trajectoires ; les petites communautés du Rhône obtiennent une sécurité commerciale précaire,
+  jamais une liberté générale de prêcher.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: II
   periode: Moyen Âge
+  plausibilite: speculative
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - institutionnelle
+  - sociale
+  - politique
+  - economique
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+notes_conception: 'Le 24 septembre 622 du chapitre I est une date conventionnelle de fiction, non une
+  datation historique certaine : la fiche conserve la précision annuelle. Le point cartographique repère
+  Quba par le site de sa mosquée actuelle, sans prétendre localiser une réunion attestée. La christianisation
+  des gens du Rappel est une conséquence fictive de la divergence, non une thèse sur les origines de l’islam
+  historique.'
+lieux_divergence:
+- nom: Quba, aux abords de Yathrib (Médine actuelle)
+  latitude: 24.4394
+  longitude: 39.6172
+editorial:
+  question_centrale: Une prédication peut-elle refuser la souveraineté sans abandonner ses fidèles au
+    pouvoir de leurs protecteurs ?
+  singularite: La disparition du califat découle d’un refus des ressources communes ; l’hospitalité, les
+    traductions et les comptes des maisons construisent ensuite une dissidence chrétienne jusqu’au Rhône.
+  conflit_structurant: Les lecteurs défendent la pauvreté et le refus de la contrainte, mais dépendent
+    de propriétaires, de caisses enrichies et de soldats ; leurs révoltes risquent de rétablir le prélèvement
+    qu’ils condamnent.
+  motifs:
+  - idee-devenue-institution
+  - religions-de-la-route
+  - imitation-de-l-adversaire
+entites:
+  personnages:
+  - mahomet
+  - abou-bakr-as-siddiq
+  - omar-ibn-al-khattab
+  - ali-ibn-abi-talib
+  - hujayr-ibn-salama
+  - sergios-de-bostra
+  - yuhanna-bar-hannan
+  - wahb-ibn-sahl
+  - aymon-de-vienne-du-rappel
+  - dawud-du-rappel
+  - narsai-du-rappel
+  - pons-de-vienne-du-rappel
+  - henri-de-sens
+  - louis-de-sens
+  - mikha-de-bostra
+  personnages_libres:
+  - Héraclius
+  - Khosro II
+  - Hanna
+  - Thomas le Foulon
+  - Mariam
+  - Petros de Laodicée
+  - Isho
+  - Shmuni
+  - Matthai
+  - Robert, souverain fictif de la Loire
+  - Yuhanna, courtier d’Arles dit Jean
+  - Adaltrude
+  - Abdisho
+  - Guigues
+  - Sahl
+  organisations:
+  - Gens du Rappel (Muhammadiens)
+  - Maisons du Christ
+  - Frères de la veille
+  - Témoins du Rappel
+  - Empire romain d’Orient
