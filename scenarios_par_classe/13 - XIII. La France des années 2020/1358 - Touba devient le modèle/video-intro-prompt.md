@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, an aerial view of a city at dusk. The shot opens close and low over a lit street, where lamps, market stalls and moving headlights run between low roofs. The camera pulls out with large amplitude at slow speed and pedestals up, rising steadily until the whole city opens below: a radial plan of avenues picked out in warm light, green squares with fountains, dense blocks of flat-roofed houses, and at the centre a great mosque with a tall central dome and four slim minarets, lit white against the deep blue sky. Traffic keeps flowing along the avenues. In the final moment the radial avenues with their lights, the green squares, the dense roofs, the domed mosque and its four minarets settle into the exact composition of <Picture 1>.
+
+overall_soundscape: A city heard from height carries a continuous low hum of traffic and voices. Horns sound at intervals, a call to prayer rises and carries across the rooftops, and wind passes over the camera.
+
+non_diegetic_music: A sustained low drone at a slow tempo with a single high sustained tone entering late and holding to the end.

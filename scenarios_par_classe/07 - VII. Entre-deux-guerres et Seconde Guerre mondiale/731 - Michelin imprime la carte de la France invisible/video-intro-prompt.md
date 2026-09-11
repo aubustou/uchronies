@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, a print workshop at night lit by a single hooded lamp. The shot opens close on a wooden ruler and a red pencil lying on a workbench beside a stack of blank paper. The camera pulls out with large amplitude at slow speed and pedestals up, revealing a large folded road map opened flat across the bench, its network of thin lines and small towns lit by the lamp, with fold creases still standing up from the paper. Behind it, the iron frame of a printing press stands in shadow with a stack of plates beside it, and dark shelving fills the far wall. The last fold flattens under its own weight. In the final moment the opened map with its standing creases, the ruler and red pencil, the stacked paper, the printing press and the hooded lamp settle into the exact composition of <Picture 1>.
+
+overall_soundscape: A quiet workshop with a low electrical hum and a faint draught through boards. Stiff paper crackles and snaps as a large sheet is unfolded, a pencil rolls on wood, and metal ticks as it cools.
+
+non_diegetic_music: Sparse piano notes at a slow tempo over a sustained low drone that fades at the end.

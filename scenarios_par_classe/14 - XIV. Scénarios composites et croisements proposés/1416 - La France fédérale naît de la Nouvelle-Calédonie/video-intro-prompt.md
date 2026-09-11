@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, a lagoon shore at sunset. The shot opens close on the grain of a large round wooden table standing at the water's edge, its top wet and reflecting the sky, with heavy chairs set around it and shallow water lapping at their feet. The camera pulls out with large amplitude at slow speed and tilts up, revealing the full circle of empty chairs, then the bay beyond: a tall thatched ceremonial hut lit from within on the left headland, dark mountains along the far shore, and a break of gold and orange cloud over the horizon. Ripples keep spreading around the chair legs. In the final moment the round table, the ring of chairs, the standing water, the lit hut on the headland, the mountains and the broken cloud settle into the exact composition of <Picture 1>.
+
+overall_soundscape: Shallow water laps continuously around wood and stone under a light sea wind. Insects and night birds start up along the shore, and a low wooden knock sounds once from the hut.
+
+non_diegetic_music: A slow plucked string figure over a sustained low tone that thins to a single held note at the end.

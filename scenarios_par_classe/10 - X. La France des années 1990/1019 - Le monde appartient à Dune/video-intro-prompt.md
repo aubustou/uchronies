@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, a dark auditorium filled with rows of seated silhouettes. The shot opens close and low behind the heads of the audience in the foreground, their outlines black against a faint glow. The camera pushes in with large amplitude at slow speed over them toward a large wooden-cased television standing on a platform, whose screen brightens into an orange desert with a winding track running back to a distant sun. Concentric rings of pale light hang in the air above the set, widening outward around a dark disc, and tall windows show a night city beyond. The picture steadies on the screen. In the final moment the rows of silhouetted heads, the wooden television and its desert image, the concentric rings above it and the night windows settle into the exact composition of <Picture 1>.
+
+overall_soundscape: A packed room holds a low murmur that falls away to near silence. A cathode set clicks and hums as it warms, seats creak, and a faint wind tone comes from the screen.
+
+non_diegetic_music: A sustained low synthesiser chord at a slow tempo with a rising high tone that holds through the final second.

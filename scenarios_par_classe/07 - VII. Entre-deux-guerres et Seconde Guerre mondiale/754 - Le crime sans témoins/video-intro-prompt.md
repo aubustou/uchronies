@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, oil-painting texture, a snow-covered factory gate at dusk. The shot opens close on a small suitcase and a pair of worn boots standing in the snow just outside the closed gate, the drift around them unmarked. The camera pulls out with large amplitude at slow speed and pedestals up, revealing the tall iron gate itself, chained shut between brick posts, and beyond it a dark industrial yard where a chimney trails smoke and a single lit window burns in a long shed. Snow falls steadily across the whole frame and the sky sits low and grey-brown. Nothing moves in the yard. In the final moment the abandoned suitcase and boots, the chained iron gate, the smoking chimney, the lit window and the falling snow settle into the exact composition of <Picture 1>.
+
+overall_soundscape: A cold, muffled exterior where falling snow deadens everything. Wind passes through iron bars, a loose chain taps against metal, and a low industrial hum continues far inside the yard.
+
+non_diegetic_music: A sustained low string tone at a slow tempo with a single high note held above it and fading out.
