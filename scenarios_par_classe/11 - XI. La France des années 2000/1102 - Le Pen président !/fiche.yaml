@@ -2,31 +2,83 @@ schema_version: 2
 numero: '1102'
 slug: le-pen-president
 titre: Le Pen président !
-resume: Compromis par une affaire judiciaire majeure, Jacques Chirac s’effondre entre les deux tours. L’abstention et la rupture du front républicain portent Jean-Marie Le Pen à l’Élysée.
-date_divergence: '2002-05-05'
+resume: Le 29 avril 2002, des pièces judiciaires fictives compromettent Chirac et ouvrent la voie à la
+  victoire de Le Pen le 5 mai. Privé de majorité, celui-ci subit presque cinq ans de cohabitation avant
+  l’élection de Bayrou.
+date_divergence: '2002-04-29'
 entites:
   personnages:
   - Jean-Marie Le Pen
   - Jacques Chirac
+  - Bruno Gollnisch
+  - Jean-Marc Ayrault
+  - Yves Guéna
+  - François Bayrou
+  - Dominique Strauss-Kahn
+  - Nicolas Sarkozy
+  - Marine Le Pen
+  - François Hollande
+  - Bernard Thibault
+  - Marc Blondel
+  - Gérard Vautrin
+  - Monique Rousselot
+  - Mourad Aït-Ouali
+  - Françoise Kervella
+  - Lucien Chabert
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Entre les deux tours de l’élection présidentielle de 2002, Jacques Chirac est compromis par une affaire judiciaire majeure. Une abstention massive et l’effondrement du front républicain permettent à Jean-Marie Le Pen d’être élu.
+premisse_complete: 'Le 29 avril 2002, des documents fictifs issus d’un dossier judiciaire parisien parviennent
+  aux rédactions et ruinent la défense de Jacques Chirac. L’abstention, les bulletins blancs et un transfert
+  massif de voix vers Jean-Marie Le Pen renversent le second tour du 5 mai. Le gouvernement Bruno Gollnisch
+  est censuré dès le 23 mai ; une majorité de gauche issue des législatives impose Jean-Marc Ayrault à
+  Matignon en juin.
 
 
-  Son gouvernement, privé de majorité parlementaire, entre immédiatement en conflit avec l’Assemblée, le Conseil constitutionnel, les syndicats, les institutions européennes et une partie de l’administration.
-
-
-  La France connaît une crise de régime pouvant conduire à une cohabitation permanente, à la démission présidentielle ou à une dérive autoritaire.'
+  La cohabitation dure jusqu’en 2007. Les contre-pouvoirs contiennent les projets de préférence nationale
+  et les menaces de recours à l’exception, sans empêcher les discriminations quotidiennes, l’usure administrative
+  ni l’affaiblissement diplomatique. Les compromis sociaux et budgétaires divisent aussi les adversaires
+  du président. Le Pen quitte finalement l’Élysée après sa défaite électorale ; François Bayrou y entre
+  le 17 mai 2007, dans une République préservée mais durablement abîmée.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XI
   periode: La France des années 2000
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+notes_conception: 'Datation : le titre du chapitre I et le récit nomment le 5 mai 2002 comme basculement
+  électoral. La fiche retient le 29 avril, première rupture causale explicitement datée dans ce même chapitre
+  : la transmission des pièces fictives aux rédactions. Cette affaire est inventée et ne constitue pas
+  une accusation historique supplémentaire contre Chirac. Paris représente le dossier et les rédactions
+  ; aucune adresse précise n’est donnée. Le transfert électoral nécessaire est une hypothèse particulièrement
+  forte, expressément assumée par le texte.'
+lieux_divergence:
+- nom: Paris, France — diffusion des pièces judiciaires fictives
+  latitude: 48.8566
+  longitude: 2.3522
+editorial:
+  question_centrale: Que peuvent préserver les contre-pouvoirs lorsqu’un président élu combat les règles
+    qui limitent son pouvoir ?
+  singularite: Une présidence frontiste contenue par une cohabitation presque intégrale, racontée aussi
+    depuis les guichets, les ateliers et les logements où la continuité du droit a un coût.
+  conflit_structurant: La légitimité présidentielle affronte la majorité parlementaire et la légalité
+    administrative ; la coalition qui protège les institutions doit aussi répondre aux conflits sociaux
+    qu’elle voudrait parfois différer.
+  motifs:
+  - victoire-empoisonnee
+  - imitation-de-l-adversaire
+  - ordre-et-liberte-liberte-et-ordre

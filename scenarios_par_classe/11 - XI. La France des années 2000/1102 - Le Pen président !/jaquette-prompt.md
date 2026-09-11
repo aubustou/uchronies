@@ -1,0 +1,5 @@
+# Jaquette
+
+Image produite avec l’outil intégré imagegen, au format PNG portrait 1024 × 1536.
+
+Use case: historical-scene. Jaquette originale pour un roman uchronique français, portrait 2:3, 1024x1536. Illustration picturale éditoriale réaliste, atmosphère inquiète, Paris en mai 2002. Au premier plan un bureau administratif avec un parapheur fermé, des feuilles sans inscriptions et une urne transparente contenant quelques enveloppes bleues ; à travers une haute fenêtre, le palais de l'Élysée dans une lumière froide de fin de journée, une petite silhouette solitaire en costume sombre sur le perron, évocation du président Jean-Marie Le Pen sans portrait rapproché. Composition sobre exprimant la victoire électorale et le pouvoir empêché par les institutions, contrastes entre pierre claire, ombres bleu ardoise et lumière intérieure ambrée. Époque 2002, aucun smartphone, aucun décor futuriste, aucune violence. Aucun titre, texte, chiffre, logo, signature ni filigrane, aucune inscription sur les papiers ou bâtiments. Image artistique de fiction, pas une photographie documentaire.
