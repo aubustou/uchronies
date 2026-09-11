@@ -5,6 +5,7 @@ fictif: false
 nom_de_tri: Macron, Emmanuel
 qualite: Homme d'État français
 naissance: '1977-12-21'
+credit_portrait: Nebojša Tejić, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Emmanuel_Macron
   wikidata: Q3052772

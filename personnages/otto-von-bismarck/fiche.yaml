@@ -6,6 +6,7 @@ nom_de_tri: Bismarck, Otto von
 qualite: Homme d'État allemand
 naissance: '1815-04-01'
 mort: '1898-07-30'
+credit_portrait: André Bockmann, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BismarckArbeitszimmer1886.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Otto_von_Bismarck
   wikidata: Q8442

@@ -5,6 +5,7 @@ fictif: false
 nom_de_tri: Philippe, Édouard
 qualite: Homme d'État français
 naissance: '1970-11-28'
+credit_portrait: Jacques Paquier, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C3%89douard_Philippe_2019_(cropped).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Édouard_Philippe
   wikidata: Q3579995

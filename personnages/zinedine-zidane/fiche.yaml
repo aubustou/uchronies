@@ -5,6 +5,7 @@ fictif: false
 nom_de_tri: Zidane, Zinédine
 qualite: Footballeur et entraîneur français
 naissance: '1972-06-23'
+credit_portrait: Hadi Abyar, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Zinédine_Zidane
   wikidata: Q1835

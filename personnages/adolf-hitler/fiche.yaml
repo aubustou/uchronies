@@ -6,6 +6,7 @@ nom_de_tri: Hitler, Adolf
 qualite: Dictateur et homme d'État allemand, chef du Parti nazi, Führer et chancelier du Troisième Reich
 naissance: '1889-04-20'
 mort: '1945-04-30'
+credit_portrait: Unknown author Unknown author, [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Adolf_Hitler_cropped_restored_3x4.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Adolf_Hitler
   wikidata: Q352

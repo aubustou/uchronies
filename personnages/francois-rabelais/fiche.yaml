@@ -6,6 +6,7 @@ nom_de_tri: Rabelais, François
 qualite: Écrivain français humaniste de la Renaissance
 naissance: '1494'
 mort: '1553-04-09'
+credit_portrait: anonymous / Unidentified painter, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Francois_Rabelais_-_Portrait.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/François_Rabelais
   wikidata: Q131018

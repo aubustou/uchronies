@@ -5,6 +5,7 @@ fictif: false
 qualite: Roi de France de 1515 à 1547
 naissance: '1494-09-12'
 mort: '1547-03-31'
+credit_portrait: Jean Clouet, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/François_Ier_(roi_de_France)
   wikidata: Q129857

@@ -5,6 +5,7 @@ fictif: false
 nom_de_tri: Hollande, François
 qualite: Homme d'État français
 naissance: '1954-08-12'
+credit_portrait: Web Summit, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hollande_-_2017_(27869823159)_(cropped_2).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/François_Hollande
   wikidata: Q157

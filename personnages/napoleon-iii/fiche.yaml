@@ -7,6 +7,7 @@ fictif: false
 qualite: Homme d'État français et dernier monarque de France
 naissance: '1808-04-20'
 mort: '1873-01-09'
+credit_portrait: Franz Xaver Winterhalter, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Franz_Xaver_Winterhalter_Napoleon_III.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Napoléon_III
   wikidata: Q7721

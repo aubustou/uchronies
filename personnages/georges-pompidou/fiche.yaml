@@ -6,6 +6,7 @@ nom_de_tri: Pompidou, Georges
 qualite: Homme d'État français
 naissance: '1911-07-05'
 mort: '1974-04-02'
+credit_portrait: Farabola, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Georges_Pompidou_1969_(cropped).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Georges_Pompidou
   wikidata: Q2185

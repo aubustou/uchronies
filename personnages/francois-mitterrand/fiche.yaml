@@ -6,6 +6,7 @@ nom_de_tri: Mitterrand, François
 qualite: Homme d'État français
 naissance: '1916-10-26'
 mort: '1996-01-08'
+credit_portrait: Comet Photo AG (Zürich), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Fran%C3%A7ois_Mitterrand_in_1983.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/François_Mitterrand
   wikidata: Q2038

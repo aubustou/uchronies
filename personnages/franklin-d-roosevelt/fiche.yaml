@@ -6,6 +6,7 @@ nom_de_tri: Roosevelt, Franklin D.
 qualite: Homme d'État américain
 naissance: '1882-01-30'
 mort: '1945-04-12'
+credit_portrait: Leon Perskie, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FDR_1944_Color_Portrait.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Franklin_Delano_Roosevelt
   wikidata: Q8007

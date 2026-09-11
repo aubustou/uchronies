@@ -6,6 +6,7 @@ nom_de_tri: Bergier, Jacques
 qualite: Écrivain scientifique français
 naissance: '1912-08-08'
 mort: '1978-11-23'
+credit_portrait: Anonymous Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jacques_Bergier_%C3%A0_Mauthausen_(1944).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jacques_Bergier
   wikidata: Q371639

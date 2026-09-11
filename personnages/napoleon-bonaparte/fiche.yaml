@@ -6,6 +6,7 @@ nom_de_tri: Bonaparte, Napoléon
 qualite: Militaire, homme d'État et monarque français
 naissance: '1769-08-15'
 mort: '1821-05-05'
+credit_portrait: Jacques-Louis David, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Napoléon_Ier
   wikidata: Q517

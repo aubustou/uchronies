@@ -5,6 +5,7 @@ fictif: false
 qualite: Empereur romain de 310 à 337
 naissance: '0272-02-27'
 mort: '0337-05-22'
+credit_portrait: Jean-Christophe BENOIST, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rome-Capitole-StatueConstantin.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Constantin_Ier_(empereur_romain)
   wikidata: Q8413

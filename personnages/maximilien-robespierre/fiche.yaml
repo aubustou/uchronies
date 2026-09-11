@@ -6,6 +6,7 @@ nom_de_tri: Robespierre, Maximilien
 qualite: Avocat, homme d'État et révolutionnaire français
 naissance: '1758-05-06'
 mort: '1794-07-28'
+credit_portrait: Unidentified painter, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Robespierre.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Maximilien_de_Robespierre
   wikidata: Q44197
