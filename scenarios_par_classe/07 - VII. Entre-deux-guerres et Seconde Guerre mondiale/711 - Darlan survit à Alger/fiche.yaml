@@ -12,6 +12,13 @@ entites:
   personnages:
   - francois-darlan
   - fernand-bonnier-de-la-chapelle
+  - henri-giraud
+  - charles-de-gaulle
+  organisations:
+  - Haut-Commissariat de France en Afrique
+  - Armée d'Afrique
+  - Forces françaises libres
+  - Conseil national de la Résistance
 precision_date: jour
 lieux_divergence:
 - nom: Alger, Algérie
