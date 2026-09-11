@@ -985,8 +985,8 @@ fictif: false
         with self.assertRaisesRegex(ValueError, "doit être cité par son slug vercingetorix"):
             verifie_personnages(charge_uchronies(self.source), charge_personnages(self.source))
 
-    def test_chaque_personnage_recoit_sa_page_et_son_index(self) -> None:
-        """Une page par personnage liste ses apparitions ; l'index alphabétique y mène."""
+    def test_chaque_personnage_historique_recoit_sa_page_et_son_index(self) -> None:
+        """Une page par personnage historique liste ses apparitions ; l'index y mène."""
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
@@ -1006,6 +1006,48 @@ fictif: false
         self.assertIn('href="personnages/vercingetorix.html"', index)
         self.assertIn('data-libelle="personnage(s)"', index)
         self.assertIn("<h3>V</h3>", index)
+
+    def test_l_index_masque_le_fictif_isole_et_garde_le_fictif_recurrent(self) -> None:
+        """Une fiche fictive locale reste liée au scénario, sans gonfler l'index."""
+        fictif = self.racine / "personnages" / "figurant-fictif"
+        fictif.mkdir()
+        (fictif / "fiche.yaml").write_text(
+            """schema_version: 1
+slug: figurant-fictif
+nom: Figurant fictif
+fictif: true
+""",
+            encoding="utf-8",
+        )
+        fiche = self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml"
+        fiche.write_text(
+            fiche.read_text(encoding="utf-8").replace('"jules-cesar"', '"jules-cesar", "figurant-fictif"'),
+            encoding="utf-8",
+        )
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            index = (sortie / "personnages.html").read_text(encoding="utf-8")
+            page = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+
+            self.assertNotIn("Figurant fictif", index)
+            self.assertIn('href="../personnages/figurant-fictif.html">Figurant fictif</a>', page)
+
+            autre = self.source / "01 - Antiquité" / "102 - Second scénario"
+            autre.mkdir()
+            (autre / "fiche.yaml").write_text(
+                fiche.read_text(encoding="utf-8")
+                .replace('"100"', '"102"')
+                .replace("premisse-de-test", "second-scenario")
+                .replace('"personnages_libres": ["Un légat anonyme"]', '"personnages_libres": []'),
+                encoding="utf-8",
+            )
+            self.genere(sortie)
+            index = (sortie / "personnages.html").read_text(encoding="utf-8")
+
+        self.assertIn('href="personnages/figurant-fictif.html"', index)
+        self.assertIn("2 scénarios", index)
 
     def test_une_figure_rassemble_les_scenarios_de_ses_decalques(self) -> None:
         """`inspire_de` est directionnel, mais la figure d'origine montre sa descendance."""
@@ -1037,6 +1079,7 @@ inspire_de: vercingetorix
         self.assertIn("1 personnage · 1 scénario", figure)
         self.assertIn('href="../personnages/vercingetorix-de-mars.html">Vercingétorix de Mars</a>', figure)
         self.assertIn('<span class="carte-role">Vercingétorix de Mars</span>', figure)
+        self.assertIn('href="personnages/vercingetorix-de-mars.html"', index)
         # Les deux se partagent l'unique scénario : la portée le compte une fois.
         self.assertIn('data-apparitions="1"', index)
         self.assertNotIn('data-apparitions="2"', index)

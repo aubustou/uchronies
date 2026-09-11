@@ -2156,7 +2156,7 @@ Prémisse de départ
 3. Respecte les vocabulaires fermés du schéma : `source_idee.type` et son `support`, `publication.format`, `publication.statut`, `publication.niveau_editorial`, puis `classement.plausibilite`, `classement.echelle`, `classement.dominantes` et `classement.tonalites`. Si aucune autre origine n'est connue, `source_idee` vaut `type: originale` avec `auteur: moi`.
 4. Le `resume` et la `premisse_complete` doivent décrire le scénario réellement écrit, et non l'intention de départ. Relis le texte avant de les rédiger. Le résumé reste bref et précis : la divergence, puis sa conséquence principale.
 5. Détermine le véritable point de divergence — celui du chapitre I — et non la date où se déroule l'essentiel du récit. Vérifie-la lorsqu'il s'agit d'un fait réel. Utilise la date ISO la plus précise qui soit certaine, `AAAA`, `AAAA-MM` ou `AAAA-MM-JJ`, avec une année négative comme `-0052` pour 52 av. J.-C., et accorde `precision_date` : `annee`, `mois` ou `jour`. N'invente jamais un jour ni un mois.
-6. Ajoute un ou plusieurs `lieux_divergence` : le lieu exact, ou le plus représentatif, de l'événement divergent. Chaque entrée porte `nom`, `latitude` et `longitude` en degrés décimaux vérifiés, la latitude entre -90 et 90 et la longitude entre -180 et 180 ; `commune` et `pays` restent facultatifs. N'utilise pas un lieu vague quand un lieu précis est identifiable. Renseigne les personnes décisives du récit. Chacune se cite dans `entites.personnages` par le slug d'un dossier `personnages/<slug>/` : crée ou réemploie sa fiche, avec `schema_version: 1`, `slug`, `nom`, `fictif`, la `qualite` en une ligne d'au plus 100 caractères, `naissance` et `mort` si elles sont sûres, les `alias` qui la désignent ailleurs, le `nom_de_tri` sous lequel l'index doit la ranger lorsque ce n'est pas son nom affiché, et `liens.wikipedia` pour une personne réelle connue. Un personnage inventé qui décalque une figure réelle ou une autre fiche déclare `inspire_de`. Deux fiches ne peuvent pas renvoyer au même article Wikipédia : c'est le même personnage, à fusionner en gardant l'autre libellé en `alias`. Un portrait se dépose sous `portrait.png`, `portrait.jpg` ou `portrait.webp` dans le dossier du personnage, avec sa provenance dans `credit_portrait` ; ne publie une photographie que si sa licence le permet. Les figurants d'un seul récit restent dans `entites.personnages_libres` sous leur nom affiché — mais un figurant cité par deux scénarios doit devenir une fiche, sans quoi `uchronies-verifier` échoue.
+6. Ajoute un ou plusieurs `lieux_divergence` : le lieu exact, ou le plus représentatif, de l'événement divergent. Chaque entrée porte `nom`, `latitude` et `longitude` en degrés décimaux vérifiés, la latitude entre -90 et 90 et la longitude entre -180 et 180 ; `commune` et `pays` restent facultatifs. N'utilise pas un lieu vague quand un lieu précis est identifiable. Renseigne les personnes décisives du récit. Chacune se cite dans `entites.personnages` par le slug d'un dossier `personnages/<slug>/` : crée ou réemploie sa fiche, avec `schema_version: 1`, `slug`, `nom`, `fictif`, la `qualite` en une ligne d'au plus 100 caractères, `naissance` et `mort` si elles sont sûres, les `alias` qui la désignent ailleurs, le `nom_de_tri` sous lequel l'index doit la ranger lorsque ce n'est pas son nom affiché, et `liens.wikipedia` pour une personne réelle connue. Un personnage inventé qui décalque une figure réelle ou une autre fiche déclare `inspire_de`. L'index ne retient un personnage fictif que s'il est une incarnation ou apparaît dans au moins deux scénarios ; sa fiche peut néanmoins rester liée depuis un unique scénario. Deux fiches ne peuvent pas renvoyer au même article Wikipédia : c'est le même personnage, à fusionner en gardant l'autre libellé en `alias`. Un portrait se dépose sous `portrait.png`, `portrait.jpg` ou `portrait.webp` dans le dossier du personnage, avec sa provenance dans `credit_portrait` ; ne publie une photographie que si sa licence le permet. Les figurants d'un seul récit restent dans `entites.personnages_libres` sous leur nom affiché — mais un figurant cité par deux scénarios doit devenir une fiche, sans quoi `uchronies-verifier` échoue.
 7. Renseigne `classement` d'après le texte : la plausibilité, l'échelle, les dominantes et les tonalités que le scénario porte effectivement, pas celles qu'on aurait aimé lui donner.
 8. Ne promeus pas la fiche sans décision éditoriale explicite. En `bibliotheque` ou en `canon`, le bloc `editorial` est obligatoire : `question_centrale`, `singularite`, et des `motifs` pris parmi les identifiants déclarés dans `motifs.yaml` — n'en invente aucun, un motif inconnu fait échouer la vérification et la génération. `conflit_structurant` est vivement recommandé. Si la fiche est `a_revoir`, renseigne son bloc `revision` avec sa `categorie`, `format` ou `developpement`, et ses `problemes`.
 9. Relie la fiche au corpus. `relations.variantes` est directionnel : une variante pointe vers son scénario canonique. `relations.scenarios_apparentes` est réciproque : le lien se déclare dans les deux fiches. Les proximités éditoriales ordinaires se déclarent dans `editorial.motifs`, avec un identifiant présent dans `motifs.yaml`.
@@ -2423,6 +2423,23 @@ def portee_par_personnage(
     return portee
 
 
+def personnages_du_catalogue(
+    personnages: dict[str, Personnage], apparitions: dict[str, list[Uchronie]]
+) -> dict[str, Personnage]:
+    """Retient les personnages que l'index public a vocation à présenter.
+
+    Les figures historiques appartiennent toujours au catalogue. Une création
+    fictive n'y entre que si elle est une incarnation déclarée ou si elle
+    traverse au moins deux scénarios ; une fiche locale peut néanmoins rester
+    utile à un unique récit et demeure alors accessible depuis sa fiche.
+    """
+    return {
+        slug: personnage
+        for slug, personnage in personnages.items()
+        if not personnage.fictif or personnage.inspire_de is not None or len(apparitions.get(slug, [])) >= 2
+    }
+
+
 def section_incarnations_html(
     rendu: Rendu,
     incarnations: list[Personnage],
@@ -2531,7 +2548,8 @@ def page_index_personnages(
     rendu: Rendu, personnages: dict[str, Personnage], apparitions: dict[str, list[Uchronie]]
 ) -> str:
     """Assemble l'index alphabétique des personnages documentés du corpus."""
-    ordonnes = sorted(personnages.values(), key=lambda item: unicodedata.normalize("NFD", item.cle_de_tri).casefold())
+    catalogue = personnages_du_catalogue(personnages, apparitions)
+    ordonnes = sorted(catalogue.values(), key=lambda item: unicodedata.normalize("NFD", item.cle_de_tri).casefold())
     par_initiale: dict[str, list[Personnage]] = {}
     for personnage in ordonnes:
         initiale = (slugifie(personnage.cle_de_tri) or "?")[0].upper()
@@ -2544,15 +2562,15 @@ def page_index_personnages(
         + "</div></section>"
         for initiale, membres in sorted(par_initiale.items())
     )
-    documentes = sum(1 for personnage in personnages.values() if personnage.wikipedia)
-    inventes = sum(1 for personnage in personnages.values() if personnage.fictif)
+    documentes = sum(1 for personnage in catalogue.values() if personnage.wikipedia)
+    inventes = sum(1 for personnage in catalogue.values() if personnage.fictif)
     return f"""<section class="hero">
 <p class="surtitre">Qui traverse les divergences</p>
 <h1>Personnages</h1>
-<p class="intro">Les personnes réelles et les figures inventées auxquelles le corpus consacre une fiche. Un personnage cité par plusieurs scénarios en reçoit une ; les figurants d’un seul récit restent dans le texte de leur fiche.</p>
-<div class="chiffres"><span><strong>{len(personnages)}</strong>fiches</span><span><strong>{documentes}</strong>liées à Wikipédia</span><span><strong>{inventes}</strong>inventées</span></div>
+<p class="intro">Les personnes réelles, ainsi que les personnages fictifs qui sont des incarnations ou traversent au moins deux scénarios. Les autres fiches fictives restent accessibles depuis leur scénario.</p>
+<div class="chiffres"><span><strong>{len(catalogue)}</strong>personnages</span><span><strong>{documentes}</strong>liés à Wikipédia</span><span><strong>{inventes}</strong>inventés</span></div>
 </section>
-<section class="section" id="index-personnages"><div class="section-tete"><h2>Index des personnages</h2><p>Chaque fiche mène aux scénarios où le personnage apparaît.</p><span class="compteur">{len(personnages)} personnages</span></div>
+<section class="section" id="index-personnages"><div class="section-tete"><h2>Index des personnages</h2><p>Chaque fiche mène aux scénarios où le personnage apparaît.</p><span class="compteur">{len(catalogue)} personnages</span></div>
 {barre_filtres_html([], "Rechercher : Vercingétorix, de Gaulle, Jacob…", "personnage(s)", avec_disponibles=False, chips_supplementaires=chips_ordre_personnages())}
 {sections}
 </section>"""

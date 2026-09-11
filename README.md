@@ -357,6 +357,11 @@ scénario qui citerait les deux. `liens` accepte `wikipedia` — une URL de `fr.
 et `wikidata`, sous la forme `Q2042`. Le fichier facultatif `notice.md` porte la
 notice rédigée, dans le même sous-ensemble Markdown que les scénarios.
 
+L'index `personnages.html` retient toutes les personnes réelles, mais un
+personnage fictif n'y paraît que s'il est une incarnation (`inspire_de`) ou s'il
+est cité dans au moins deux scénarios. Sa fiche peut rester dans le dépôt et sa
+page reste liée depuis le scénario qui l'emploie, sans encombrer l'index.
+
 Un portrait s'ajoute en déposant un fichier `portrait.png`, `portrait.jpg` ou
 `portrait.webp` dans le dossier — rien à déclarer dans la fiche. Le générateur
 le republie en WebP de 480 pixels de large sous
@@ -369,8 +374,8 @@ lorsque le dossier ne contient aucun portrait.
 
 Le site consacre à chaque fiche une page `personnages/<slug>.html` : identité,
 dates, liens externes, notice et liste des scénarios où le personnage apparaît.
-La ligne de faits d'un scénario y renvoie, et `personnages.html` en donne
-l'index, filtrable comme le catalogue et classé au choix par nom ou par nombre
+La ligne de faits d'un scénario y renvoie ; `personnages.html` indexe les seules
+fiches éligibles à la règle ci-dessus, classées au choix par nom ou par nombre
 d'apparitions.
 
 Pour remettre automatiquement la numérotation des fiches existantes en ordre :
