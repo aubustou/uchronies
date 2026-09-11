@@ -2,5 +2,9 @@ schema_version: 1
 slug: hellanicos
 nom: Hellanicos
 fictif: false
+qualite: Logographe antique
+naissance: -0490
+mort: '-0405'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Hellanicos
+  wikidata: Q504744

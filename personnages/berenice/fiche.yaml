@@ -2,5 +2,8 @@ schema_version: 1
 slug: berenice
 nom: Bérénice
 fictif: false
+qualite: Princesse hérodienne, fille d'Hérode Agrippa Ier
+naissance: 0028
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Bérénice_(princesse_de_Judée)
+  wikidata: Q466696

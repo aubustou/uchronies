@@ -2,5 +2,9 @@ schema_version: 1
 slug: postumus
 nom: Postumus
 fictif: false
+qualite: Usurpateur romain du IIIe siècle
+mort: 0269
+credit_portrait: originally uploaded by CharlesS in 2004, [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Postumus-2sest.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Postume
+  wikidata: Q312603

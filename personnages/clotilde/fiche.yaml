@@ -2,5 +2,10 @@ schema_version: 1
 slug: clotilde
 nom: Clotilde
 fictif: false
+qualite: Reine des Francs, sainte catholique
+naissance: '0474'
+mort: '0545-06-03'
+credit_portrait: Sukkoria, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sainte_Clotilde_-_gradient_background_01.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Clotilde_(épouse_de_Clovis_Ier)
+  wikidata: Q232365
