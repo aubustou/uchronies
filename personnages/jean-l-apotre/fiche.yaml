@@ -1,0 +1,13 @@
+schema_version: 1
+slug: jean-l-apotre
+nom: Jean l’Apôtre
+alias:
+- Saint Jean
+fictif: false
+qualite: Apôtre, évangéliste et disciple de Jésus-Christ
+naissance: '0011'
+mort: 0099
+credit_portrait: Peter Paul Rubens, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rubens_apostel_johannes_grt.jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_(apôtre)
+  wikidata: Q44015
