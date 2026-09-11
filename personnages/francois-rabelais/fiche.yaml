@@ -3,5 +3,9 @@ slug: francois-rabelais
 nom: François Rabelais
 fictif: false
 nom_de_tri: Rabelais, François
+qualite: Écrivain français humaniste de la Renaissance
+naissance: '1494'
+mort: '1553-04-09'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/François_Rabelais
+  wikidata: Q131018

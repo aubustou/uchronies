@@ -3,5 +3,9 @@ slug: jules-cesar
 nom: Jules César
 fictif: false
 nom_de_tri: César, Jules
+qualite: Général et homme d'État romain
+naissance: -0100-07
+mort: -0044-03-15
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jules_César
+  wikidata: Q1048

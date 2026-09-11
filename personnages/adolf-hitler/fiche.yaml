@@ -3,5 +3,9 @@ slug: adolf-hitler
 nom: Adolf Hitler
 fictif: false
 nom_de_tri: Hitler, Adolf
+qualite: Dictateur et homme d'État allemand, chef du Parti nazi, Führer et chancelier du Troisième Reich
+naissance: '1889-04-20'
+mort: '1945-04-30'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Adolf_Hitler
+  wikidata: Q352

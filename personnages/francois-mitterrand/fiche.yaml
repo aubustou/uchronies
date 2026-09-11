@@ -3,5 +3,9 @@ slug: francois-mitterrand
 nom: François Mitterrand
 fictif: false
 nom_de_tri: Mitterrand, François
+qualite: Homme d'État français
+naissance: '1916-10-26'
+mort: '1996-01-08'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/François_Mitterrand
+  wikidata: Q2038

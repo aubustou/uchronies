@@ -3,5 +3,9 @@ slug: winston-churchill
 nom: Winston Churchill
 fictif: false
 nom_de_tri: Churchill, Winston
+qualite: Écrivain et homme d'État britannique
+naissance: '1874-11-30'
+mort: '1965-01-24'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Winston_Churchill
+  wikidata: Q8016

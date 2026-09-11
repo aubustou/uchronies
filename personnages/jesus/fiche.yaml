@@ -2,5 +2,8 @@ schema_version: 1
 slug: jesus
 nom: Jésus
 fictif: false
+qualite: Personnage historique, fondateur du christianisme
+mort: '0030-04-07'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jésus_de_Nazareth
+  wikidata: Q51666

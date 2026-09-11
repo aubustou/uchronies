@@ -2,5 +2,9 @@ schema_version: 1
 slug: louis-xiv
 nom: Louis XIV
 fictif: false
+qualite: Roi de France et de Navarre de 1643 à 1715
+naissance: '1638-09-05'
+mort: '1715-09-01'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Louis_XIV
+  wikidata: Q7742

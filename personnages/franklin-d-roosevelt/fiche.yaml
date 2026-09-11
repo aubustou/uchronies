@@ -3,5 +3,9 @@ slug: franklin-d-roosevelt
 nom: Franklin D. Roosevelt
 fictif: false
 nom_de_tri: Roosevelt, Franklin D.
+qualite: Homme d'État américain
+naissance: '1882-01-30'
+mort: '1945-04-12'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Franklin_Delano_Roosevelt
+  wikidata: Q8007

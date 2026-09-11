@@ -3,5 +3,9 @@ slug: robert-oppenheimer
 nom: Robert Oppenheimer
 fictif: false
 nom_de_tri: Oppenheimer, Robert
+qualite: Physicien américain
+naissance: '1904-04-22'
+mort: '1967-02-18'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Robert_Oppenheimer
+  wikidata: Q132537

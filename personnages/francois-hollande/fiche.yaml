@@ -3,5 +3,8 @@ slug: francois-hollande
 nom: François Hollande
 fictif: false
 nom_de_tri: Hollande, François
+qualite: Homme d'État français
+naissance: '1954-08-12'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/François_Hollande
+  wikidata: Q157

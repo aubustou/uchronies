@@ -3,5 +3,9 @@ slug: pierre-laval
 nom: Pierre Laval
 fictif: false
 nom_de_tri: Laval, Pierre
+qualite: Homme d'État français
+naissance: '1883-06-28'
+mort: '1945-10-15'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Pierre_Laval
+  wikidata: Q151983

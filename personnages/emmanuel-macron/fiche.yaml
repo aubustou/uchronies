@@ -3,5 +3,8 @@ slug: emmanuel-macron
 nom: Emmanuel Macron
 fictif: false
 nom_de_tri: Macron, Emmanuel
+qualite: Homme d'État français
+naissance: '1977-12-21'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Emmanuel_Macron
+  wikidata: Q3052772

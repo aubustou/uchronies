@@ -3,5 +3,9 @@ slug: georges-mandel
 nom: Georges Mandel
 fictif: false
 nom_de_tri: Mandel, Georges
+qualite: Homme politique français
+naissance: '1885-06-05'
+mort: '1944-07-07'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Georges_Mandel
+  wikidata: Q669893

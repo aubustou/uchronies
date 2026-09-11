@@ -3,5 +3,9 @@ slug: maximilien-robespierre
 nom: Maximilien Robespierre
 fictif: false
 nom_de_tri: Robespierre, Maximilien
+qualite: Avocat, homme d'État et révolutionnaire français
+naissance: '1758-05-06'
+mort: '1794-07-28'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Maximilien_de_Robespierre
+  wikidata: Q44197

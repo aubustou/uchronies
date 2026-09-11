@@ -4,5 +4,9 @@ nom: Napoléon III
 alias:
 - Louis-Napoléon Bonaparte
 fictif: false
+qualite: Homme d'État français et dernier monarque de France
+naissance: '1808-04-20'
+mort: '1873-01-09'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Napoléon_III
+  wikidata: Q7721

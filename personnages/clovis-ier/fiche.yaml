@@ -2,5 +2,9 @@ schema_version: 1
 slug: clovis-ier
 nom: Clovis Ier
 fictif: false
+qualite: Roi des Francs de 481 à 511
+naissance: '0466'
+mort: '0511-11-27'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Clovis_Ier
+  wikidata: Q82339

@@ -3,5 +3,9 @@ slug: jean-moulin
 nom: Jean Moulin
 fictif: false
 nom_de_tri: Moulin, Jean
+qualite: Haut fonctionnaire et résistant français
+naissance: '1899-06-20'
+mort: '1943-07-08'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean_Moulin
+  wikidata: Q632

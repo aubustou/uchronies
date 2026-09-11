@@ -3,5 +3,9 @@ slug: charles-de-gaulle
 nom: Charles de Gaulle
 fictif: false
 nom_de_tri: Gaulle, Charles de
+qualite: Militaire, résistant, homme d'État et écrivain français
+naissance: '1890-11-22'
+mort: '1970-11-09'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Charles_de_Gaulle
+  wikidata: Q2042

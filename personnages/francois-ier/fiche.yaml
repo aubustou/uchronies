@@ -2,5 +2,9 @@ schema_version: 1
 slug: francois-ier
 nom: François Ier
 fictif: false
+qualite: Roi de France de 1515 à 1547
+naissance: '1494-09-12'
+mort: '1547-03-31'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/François_Ier_(roi_de_France)
+  wikidata: Q129857

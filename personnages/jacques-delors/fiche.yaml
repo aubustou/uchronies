@@ -3,5 +3,9 @@ slug: jacques-delors
 nom: Jacques Delors
 fictif: false
 nom_de_tri: Delors, Jacques
+qualite: Économiste et homme politique français
+naissance: '1925-07-20'
+mort: '2023-12-27'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jacques_Delors
+  wikidata: Q153425

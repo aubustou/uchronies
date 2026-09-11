@@ -3,5 +3,9 @@ slug: napoleon-bonaparte
 nom: Napoléon Bonaparte
 fictif: false
 nom_de_tri: Bonaparte, Napoléon
+qualite: Militaire, homme d'État et monarque français
+naissance: '1769-08-15'
+mort: '1821-05-05'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Napoléon_Ier
+  wikidata: Q517

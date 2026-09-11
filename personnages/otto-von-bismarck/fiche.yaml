@@ -3,5 +3,9 @@ slug: otto-von-bismarck
 nom: Otto von Bismarck
 fictif: false
 nom_de_tri: Bismarck, Otto von
+qualite: Homme d'État allemand
+naissance: '1815-04-01'
+mort: '1898-07-30'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Otto_von_Bismarck
+  wikidata: Q8442

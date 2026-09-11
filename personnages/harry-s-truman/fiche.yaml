@@ -3,5 +3,9 @@ slug: harry-s-truman
 nom: Harry S. Truman
 fictif: false
 nom_de_tri: Truman, Harry S.
+qualite: Homme d'État américain
+naissance: '1884-05-08'
+mort: '1972-12-26'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Harry_S._Truman
+  wikidata: Q11613

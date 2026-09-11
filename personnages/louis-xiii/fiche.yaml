@@ -2,5 +2,9 @@ schema_version: 1
 slug: louis-xiii
 nom: Louis XIII
 fictif: false
+qualite: Roi de France et de Navarre de 1610 à 1643
+naissance: '1601-09-27'
+mort: '1643-05-14'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Louis_XIII
+  wikidata: Q737533

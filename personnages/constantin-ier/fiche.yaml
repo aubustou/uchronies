@@ -2,5 +2,9 @@ schema_version: 1
 slug: constantin-ier
 nom: Constantin Ier
 fictif: false
+qualite: Empereur romain de 310 à 337
+naissance: '0272-02-27'
+mort: '0337-05-22'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Constantin_Ier_(empereur_romain)
+  wikidata: Q8413

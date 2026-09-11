@@ -3,5 +3,9 @@ slug: philippe-petain
 nom: Philippe Pétain
 fictif: false
 nom_de_tri: Pétain, Philippe
+qualite: Militaire, diplomate et homme d'État français
+naissance: '1856-04-24'
+mort: '1951-07-23'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Philippe_Pétain
+  wikidata: Q5721

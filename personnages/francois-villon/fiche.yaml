@@ -3,5 +3,9 @@ slug: francois-villon
 nom: François Villon
 fictif: false
 nom_de_tri: Villon, François
+qualite: Poète français, XVe siècle
+naissance: '1431'
+mort: '1463'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/François_Villon
+  wikidata: Q849

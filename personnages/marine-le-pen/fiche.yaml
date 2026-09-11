@@ -3,5 +3,8 @@ slug: marine-le-pen
 nom: Marine Le Pen
 fictif: false
 nom_de_tri: Le Pen, Marine
+qualite: Femme politique française
+naissance: '1968-08-05'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Marine_Le_Pen
+  wikidata: Q12927

@@ -3,5 +3,9 @@ slug: jacques-chirac
 nom: Jacques Chirac
 fictif: false
 nom_de_tri: Chirac, Jacques
+qualite: Homme d'État français
+naissance: '1932-11-29'
+mort: '2019-09-26'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jacques_Chirac
+  wikidata: Q2105

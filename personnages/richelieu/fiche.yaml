@@ -4,5 +4,9 @@ nom: Richelieu
 alias:
 - Armand Jean du Plessis, cardinal de Richelieu
 fictif: false
+qualite: Prélat catholique et homme d'État français
+naissance: '1585-09-09'
+mort: '1642-12-04'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Cardinal_de_Richelieu
+  wikidata: Q26702
