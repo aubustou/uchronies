@@ -2461,7 +2461,7 @@ def page_index_personnages(
 <p class="intro">Les personnes réelles et les figures inventées auxquelles le corpus consacre une fiche. Un personnage cité par plusieurs scénarios en reçoit une ; les figurants d’un seul récit restent dans le texte de leur fiche.</p>
 <div class="chiffres"><span><strong>{len(personnages)}</strong>fiches</span><span><strong>{documentes}</strong>liées à Wikipédia</span><span><strong>{inventes}</strong>inventées</span></div>
 </section>
-<section class="section" id="index-personnages"><div class="section-tete"><h2>Index alphabétique</h2><p>Chaque fiche mène aux scénarios où le personnage apparaît.</p><span class="compteur">{len(personnages)} personnages</span></div>
+<section class="section" id="index-personnages"><div class="section-tete"><h2>Index des personnages</h2><p>Chaque fiche mène aux scénarios où le personnage apparaît.</p><span class="compteur">{len(personnages)} personnages</span></div>
 {barre_filtres_html([], "Rechercher : Vercingétorix, de Gaulle, Jacob…", "personnage(s)", avec_disponibles=False, chips_supplementaires=chips_ordre_personnages())}
 {sections}
 </section>"""
