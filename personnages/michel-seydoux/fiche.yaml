@@ -3,5 +3,9 @@ slug: michel-seydoux
 nom: Michel Seydoux
 fictif: false
 nom_de_tri: Seydoux, Michel
+qualite: Producteur français
+naissance: '1947-09-11'
+credit_portrait: Danielle Varenhorst, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Michel_Seydoux_at_Cannes_02_(cropped).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Michel_Seydoux
+  wikidata: Q3310868

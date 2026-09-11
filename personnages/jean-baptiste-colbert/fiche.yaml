@@ -3,5 +3,10 @@ slug: jean-baptiste-colbert
 nom: Jean-Baptiste Colbert
 fictif: false
 nom_de_tri: Colbert, Jean-Baptiste
+qualite: Homme d'État français, ministre de Louis XIV, contrôleur général des finances
+naissance: '1619-08-29'
+mort: '1683-09-06'
+credit_portrait: Philippe de Champaigne, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colbert1666.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean-Baptiste_Colbert
+  wikidata: Q188971

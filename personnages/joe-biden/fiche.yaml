@@ -3,5 +3,9 @@ slug: joe-biden
 nom: Joe Biden
 fictif: false
 nom_de_tri: Biden, Joe
+qualite: Homme d'État américain
+naissance: '1942-11-20'
+credit_portrait: Adam Schultz, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Joe_Biden
+  wikidata: Q6279

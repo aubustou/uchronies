@@ -3,5 +3,10 @@ slug: michel-debre
 nom: Michel Debré
 fictif: false
 nom_de_tri: Debré, Michel
+qualite: Homme d'État français
+naissance: '1912-01-15'
+mort: '1996-08-02'
+credit_portrait: Ludwig Wegmann, [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Michel_Debr%C3%A9.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Michel_Debré
+  wikidata: Q296386

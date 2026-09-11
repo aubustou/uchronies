@@ -3,5 +3,10 @@ slug: victor-hugo
 nom: Victor Hugo
 fictif: false
 nom_de_tri: Hugo, Victor
+qualite: Romancier, poète, dramaturge, dessinateur et politicien français (1802–1885)
+naissance: '1802-02-26'
+mort: '1885-05-22'
+credit_portrait: Étienne Carjat, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Victor_Hugo
+  wikidata: Q535

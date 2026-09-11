@@ -3,5 +3,10 @@ slug: jacques-pierre-brissot
 nom: Jacques Pierre Brissot
 fictif: false
 nom_de_tri: Brissot, Jacques Pierre
+qualite: Homme politique français, chef de file des Girondins pendant la Révolution
+naissance: '1754-01-15'
+mort: '1793-10-31'
+credit_portrait: François Bonneville, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Bonneville_-_Portrait_de_Jacques-Pierre_Brissot_de_Warville_(1754-1793),_journaliste_et_conventionnel_-_P2608_-_Mus%C3%A9e_Carnavalet.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jacques-Pierre_Brissot
+  wikidata: Q314984

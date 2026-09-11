@@ -3,5 +3,10 @@ slug: marc-blondel
 nom: Marc Blondel
 fictif: false
 nom_de_tri: Blondel, Marc
+qualite: Syndicaliste français
+naissance: '1938-05-02'
+mort: '2014-03-16'
+credit_portrait: Blanc Frédéric, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marc_Blondel.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Marc_Blondel
+  wikidata: Q3287823

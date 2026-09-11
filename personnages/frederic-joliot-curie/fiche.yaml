@@ -3,5 +3,10 @@ slug: frederic-joliot-curie
 nom: Frédéric Joliot-Curie
 fictif: false
 nom_de_tri: Joliot-Curie, Frédéric
+qualite: Physicien et chimiste français
+naissance: '1900-03-19'
+mort: '1958-08-14'
+credit_portrait: Studio Harcourt, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joliot-Curie_Harcourt_1948_3.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Frédéric_Joliot-Curie
+  wikidata: Q150989

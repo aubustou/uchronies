@@ -3,5 +3,9 @@ slug: vladimir-poutine
 nom: Vladimir Poutine
 fictif: false
 nom_de_tri: Poutine, Vladimir
+qualite: Homme d'État russe
+naissance: '1952-10-07'
+credit_portrait: Пресс-служба Президента России, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vladimir_Putin_official_photo_08.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Vladimir_Poutine
+  wikidata: Q7747

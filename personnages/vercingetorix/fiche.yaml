@@ -2,5 +2,10 @@ schema_version: 1
 slug: vercingetorix
 nom: Vercingétorix
 fictif: false
+qualite: Roi arverne
+naissance: -0080
+mort: '-0046'
+credit_portrait: Fabien1309, [CC BY-SA 2.0 fr](https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Statue-vercingetorix-jaude-clermont.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Vercingétorix
+  wikidata: Q178953

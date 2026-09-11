@@ -3,5 +3,10 @@ slug: frank-herbert
 nom: Frank Herbert
 fictif: false
 nom_de_tri: Herbert, Frank
+qualite: Écrivain américain, auteur de romans de science-fiction
+naissance: '1920-10-08'
+mort: '1986-02-11'
+credit_portrait: Unknown photographer, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Frank_Herbert_1984_(square).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Frank_Herbert
+  wikidata: Q7934

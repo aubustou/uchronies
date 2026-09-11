@@ -3,5 +3,10 @@ slug: fritz-haber
 nom: Fritz Haber
 fictif: false
 nom_de_tri: Haber, Fritz
+qualite: Chimiste allemand
+naissance: '1868-12-09'
+mort: '1934-01-29'
+credit_portrait: Unknown author Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portret_van_Professor_Fritz_Haber,_een_chemicus_uit_Duitsland_(foto_1918-_1934),_SFA002023057.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Fritz_Haber
+  wikidata: Q57075

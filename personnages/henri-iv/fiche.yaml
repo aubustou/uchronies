@@ -2,5 +2,10 @@ schema_version: 1
 slug: henri-iv
 nom: Henri IV
 fictif: false
+qualite: Roi de Navarre de 1572 à 1610 et roi de France de 1589 à 1610
+naissance: '1553-12-13'
+mort: '1610-05-14'
+credit_portrait: Frans Pourbus the Younger, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Henry_IV_of_france_by_pourbous_younger.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Henri_IV_(roi_de_France)
+  wikidata: Q936976

@@ -3,5 +3,10 @@ slug: jean-marie-le-pen
 nom: Jean-Marie Le Pen
 fictif: false
 nom_de_tri: Le Pen, Jean-Marie
+qualite: Homme politique français
+naissance: '1928-06-20'
+mort: '2025-01-07'
+credit_portrait: European Parliament Multimedia Centre, Attribution, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Pen_Jean-Marie_1999.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean-Marie_Le_Pen
+  wikidata: Q7177

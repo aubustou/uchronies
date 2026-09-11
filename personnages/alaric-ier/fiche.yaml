@@ -2,5 +2,9 @@ schema_version: 1
 slug: alaric-ier
 nom: Alaric Ier
 fictif: false
+qualite: Roi des Wisigoths de 395 à 410
+mort: 0410-12
+credit_portrait: Upload by Basilio, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:02-ALARICO.JPG).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Alaric_Ier
+  wikidata: Q102371

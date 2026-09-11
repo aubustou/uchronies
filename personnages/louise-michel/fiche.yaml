@@ -3,5 +3,10 @@ slug: louise-michel
 nom: Louise Michel
 fictif: false
 nom_de_tri: Michel, Louise
+qualite: Institutrice et anarchiste française
+naissance: '1830-05-29'
+mort: '1905-01-09'
+credit_portrait: Unknown author Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Louise_Michel,_grayscale.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Louise_Michel
+  wikidata: Q216092

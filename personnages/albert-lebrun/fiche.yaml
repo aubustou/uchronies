@@ -3,5 +3,10 @@ slug: albert-lebrun
 nom: Albert Lebrun
 fictif: false
 nom_de_tri: Lebrun, Albert
+qualite: Homme d'État français
+naissance: '1871-08-29'
+mort: '1950-03-06'
+credit_portrait: Agence de presse Meurisse, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Albert_Lebrun_1932_(2).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Albert_Lebrun
+  wikidata: Q158749

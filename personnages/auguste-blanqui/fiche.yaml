@@ -3,5 +3,10 @@ slug: auguste-blanqui
 nom: Auguste Blanqui
 fictif: false
 nom_de_tri: Blanqui, Auguste
+qualite: Révolutionnaire républicain socialiste français
+naissance: '1805-02-08'
+mort: '1881-01-01'
+credit_portrait: Eugène Appert, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Louis_Auguste_Blanqui.JPG).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Auguste_Blanqui
+  wikidata: Q309722

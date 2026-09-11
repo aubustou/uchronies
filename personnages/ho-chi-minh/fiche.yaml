@@ -3,5 +3,10 @@ slug: ho-chi-minh
 nom: Hô Chi Minh
 fictif: false
 nom_de_tri: Minh, Hô Chi
+qualite: Homme d'État vietnamien
+naissance: '1890-05-19'
+mort: '1969-09-02'
+credit_portrait: Unknown author Unknown author, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_1946.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Hô_Chi_Minh
+  wikidata: Q36014

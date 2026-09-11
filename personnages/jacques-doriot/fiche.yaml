@@ -3,5 +3,10 @@ slug: jacques-doriot
 nom: Jacques Doriot
 fictif: false
 nom_de_tri: Doriot, Jacques
+qualite: Homme politique et journaliste français
+naissance: '1898-09-26'
+mort: '1945-02-22'
+credit_portrait: Agence de presse Meurisse, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jacques_Doriot.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jacques_Doriot
+  wikidata: Q724729

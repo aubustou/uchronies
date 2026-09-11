@@ -3,5 +3,10 @@ slug: lavrenti-beria
 nom: Lavrenti Beria
 fictif: false
 nom_de_tri: Beria, Lavrenti
+qualite: Homme politique soviétique
+naissance: '1899-03-17'
+mort: '1953-12-23'
+credit_portrait: Unknown, presumed official, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lavrentiy_Beria_portrait_2.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Lavrenti_Beria
+  wikidata: Q141829

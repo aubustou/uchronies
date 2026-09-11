@@ -3,5 +3,10 @@ slug: jacqueline-kennedy
 nom: Jacqueline Kennedy
 fictif: false
 nom_de_tri: Kennedy, Jacqueline
+qualite: Première dame des États-Unis de 1961 à 1963
+naissance: '1929-07-28'
+mort: '1994-05-19'
+credit_portrait: Mark Shaw, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jackie_Kennedy_Color_Portrait_(3x4_cropped).jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jacqueline_Kennedy-Onassis
+  wikidata: Q165421

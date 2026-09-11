@@ -3,5 +3,9 @@ slug: jean-luc-melenchon
 nom: Jean-Luc Mélenchon
 fictif: false
 nom_de_tri: Mélenchon, Jean-Luc
+qualite: Homme politique français
+naissance: '1951-08-19'
+credit_portrait: jlm2017.fr, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55262255527_(cropped_3-4).png).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jean-Luc_Mélenchon
+  wikidata: Q5829

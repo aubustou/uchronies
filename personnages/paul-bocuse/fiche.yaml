@@ -3,5 +3,10 @@ slug: paul-bocuse
 nom: Paul Bocuse
 fictif: false
 nom_de_tri: Bocuse, Paul
+qualite: Chef cuisinier français
+naissance: '1926-02-11'
+mort: '2018-01-20'
+credit_portrait: Alain Elorza, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paul_Bocuse_2007_-2.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Paul_Bocuse
+  wikidata: Q8159
