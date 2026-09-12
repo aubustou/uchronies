@@ -1,0 +1,165 @@
+schema_version: 2
+numero: '793'
+slug: le-tcherkassy-espagnol
+titre: Le Tcherkassy espagnol
+resume: >-
+  Auréolé de son rôle authentique à Tcherkassy, Léon Degrelle tente vers 1970 de
+  reproduire en Espagne la logique de sa percée : tenir Malaga, proclamer un
+  gouvernement et attendre les ralliements. Franco étouffe le complot sans lui
+  offrir le martyre dont il rêve.
+date_divergence: '1970'
+precision_date: annee
+lieux_divergence:
+  - nom: Malaga, Espagne
+    latitude: 36.7213
+    longitude: -4.4214
+source_idee:
+  type: originale
+  auteur: moi
+entites:
+  personnages:
+    - leon-degrelle
+premisse_complete: |-
+  Après Tcherkassy, Léon Degrelle ne peut plus être réduit à un ancien chef
+  collaborationniste qui embellit tout. Les archives allemandes confirment son
+  rôle dans une sortie de poche qui a permis à plusieurs milliers d’hommes de
+  rejoindre les forces venues de l’extérieur. Réfugié en Espagne après 1945, il
+  construit toute sa légende personnelle autour de cette vérité.
+
+  À Malaga, un petit monde se forme autour de lui : anciens rexistes, vétérans
+  allemands, anciens de la Division Azul, phalangistes déçus et militants
+  fascistes européens. Degrelle cesse progressivement de se voir comme le
+  survivant d’un régime vaincu et devient, à ses propres yeux, l’un des derniers
+  chefs politiques de l’Europe de 1940.
+
+  Cette conviction finit par le mettre en conflit avec le régime qui l’a accueilli.
+
+  Degrelle admire d’abord Franco. Avec le temps, il lui reproche d’avoir
+  transformé la victoire de 1939 en un régime conservateur, catholique et
+  technocratique, dépourvu de toute ambition révolutionnaire. La désignation de
+  Juan Carlos comme successeur en 1969 lui paraît être la trahison définitive :
+  Franco aurait gagné la guerre civile pour rendre finalement l’Espagne à la
+  monarchie.
+
+  Une entrevue entre les deux hommes tourne à l’affrontement. Degrelle parle de
+  révolution trahie. Franco lui rappelle qu’il est un réfugié étranger et lui
+  assène l’argument auquel il ne peut répondre : « Vous avez perdu votre pays.
+  J’ai conservé le mien. »
+
+  Degrelle en conclut que Franco est devenu un vieillard incapable de comprendre
+  que seule une action audacieuse peut encore sauver son œuvre. Il décide de faire
+  ce qui lui a réussi à Tcherkassy.
+
+  Vers 1970-1971, il participe à la préparation d’un pronunciamiento destiné à
+  empêcher la restauration monarchique. Autour de lui gravitent quelques anciens
+  phalangistes, des vétérans de la Division Azul, quelques officiers subalternes
+  et diverses figures de l’extrême droite espagnole et européenne.
+
+  Le plan est excessivement simple : s’emparer de quelques points importants à
+  Malaga, contrôler une station de radio, proclamer un Conseil de salut national
+  et appeler l’armée à se rallier contre la monarchie annoncée.
+
+  Degrelle est persuadé que le mécanisme de Tcherkassy se reproduira. Une poignée
+  d’hommes prendra le bon point au bon moment et le reste de l’armée suivra.
+
+  Cette fois, personne ne suit.
+
+  Les services franquistes connaissent le complot presque depuis le début. Les
+  militaires compromis sont mutés ou mis à la retraite, certains civils sont
+  arrêtés discrètement et les réseaux phalangistes sont rappelés à l’ordre.
+
+  Franco choisit de ne pas offrir à Degrelle le procès spectaculaire auquel
+  celui-ci aspire. Le Belge est placé sous une surveillance étroite mais
+  officieuse : ses déplacements sont contrôlés, son téléphone écouté, ses contacts
+  avec certains officiers interdits. Le régime l’isole sans jamais lui donner
+  l’occasion de devenir un martyr.
+
+  Pour Degrelle, l’humiliation est pire que la prison.
+
+  Après la mort de Franco en 1975, il affirme avoir été le seul à comprendre que
+  la monarchie entraînerait la disparition du franquisme. La Transition
+  démocratique lui apporte une nouvelle preuve apparente de son génie politique.
+
+  En février 1981, lorsque des militaires tentent réellement un coup de force,
+  Degrelle croit enfin voir arriver son heure. Personne ne l’appelle. Il découvre
+  devant son téléviseur que même les véritables putschistes espagnols n’ont aucune
+  intention de confier leur avenir à un vieux Belge installé à Malaga.
+
+  Après l’échec du 23 février, il explique évidemment qu’ils ont perdu parce
+  qu’ils n’ont pas suivi son plan.
+
+  Jusqu’à sa mort en 1994, Degrelle raconte donc deux histoires : il a sauvé
+  l’armée allemande à Tcherkassy ; il a failli sauver l’Espagne après Franco. La
+  première est vraie. La seconde ne l’est que dans son esprit.
+
+  Toute la difficulté consiste désormais à savoir où finit l’une et où commence
+  l’autre.
+notes_conception: |-
+  Le cycle repose sur une idée : l’Histoire accorde une fois à Léon Degrelle la
+  confirmation spectaculaire de sa propre vision du monde. Il passe ensuite
+  cinquante ans à croire que cette confirmation constitue une loi générale.
+
+  À Tcherkassy, il apprend réellement qu’une initiative individuelle peut
+  retourner une situation apparemment perdue, que quelques centaines d’hommes
+  décidés peuvent modifier le sort de milliers d’autres et que les chefs prudents
+  peuvent se tromper. Ces leçons sont justes dans une poche militaire de 1944 ;
+  elles deviennent catastrophiques dans presque toutes les autres situations.
+
+  L’Espagne doit être son deuxième théâtre politique, pas un simple refuge. Dans
+  les premières années, il reste prudent et dépendant du régime. Sa réputation
+  issue de Tcherkassy lui donne plus de poids que dans notre histoire sans jamais
+  faire de lui un acteur central de la politique espagnole : les franquistes savent
+  qu’il demeure un Belge hébergé en Espagne.
+
+  Franco n’est pas un antagoniste personnel obsédé par Degrelle. L’asymétrie est
+  essentielle : Degrelle cherche une confrontation idéologique, Franco répond en
+  chef d’État ; Degrelle parle de révolution, Franco parle d’ordre public. La
+  phrase « Vous avez perdu votre pays. J’ai conservé le mien » peut former le
+  point de rupture psychologique.
+
+  Le complot doit être réel mais limité. Quelques officiers, anciens phalangistes
+  et vétérans discutent avec Degrelle ; certains le prennent au sérieux, d’autres
+  informent les services. Des archives doivent montrer qu’il a réellement
+  participé à un projet de coup d’État contre Franco, sans jamais permettre de
+  conclure qu’il a failli renverser le régime.
+
+  Malaga devient sa « cote 239 » politique : contrôler une ville, une radio et
+  quelques officiers, puis attendre les ralliements. Personne n’arrive. La réponse
+  franquiste la plus efficace est administrative — surveillance, restrictions,
+  mutations et pressions — afin de détruire le complot en refusant d’en faire un
+  événement historique.
+
+  Le 23-F de 1981 fournit le contrepoint indispensable. Degrelle peut entendre les
+  rumeurs ou connaître indirectement quelques ultras, mais il ne doit pas être au
+  cœur du complot. L’image importante est celle du vieux réfugié devant sa
+  télévision, découvrant que même les putschistes ne veulent pas de lui.
+
+  Ne pas le présenter comme un menteur froid et conscient. La frontière entre
+  fait, interprétation et légende doit se brouiller : il a réellement sauvé des
+  hommes à Tcherkassy, rencontré Hitler, été décoré, connu des franquistes,
+  discuté d’un coup de force et été surveillé. À partir de cette matière vraie, il
+  reconstruit le récit de l’homme qui aurait pu sauver le Reich, réorganiser
+  l’Europe, préserver le franquisme et réussir le coup d’État de 1981.
+editorial:
+  motifs:
+    - du-biscuit-pour-les-vantards
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - sociale
+    - culturelle
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

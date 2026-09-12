@@ -1,0 +1,10 @@
+schema_version: 1
+slug: leon-degrelle
+nom: Léon Degrelle
+fictif: false
+nom_de_tri: Degrelle, Léon
+qualite: Chef de Rex et collaborateur belge
+naissance: '1906-06-15'
+mort: '1994-03-31'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/L%C3%A9on_Degrelle

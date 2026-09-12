@@ -1,0 +1,124 @@
+schema_version: 2
+numero: '792'
+slug: degrelle-sauve-larmee-allemande
+titre: Degrelle sauve l’armée allemande
+resume: >-
+  En février 1944, à Tcherkassy, une initiative de Léon Degrelle maintient un
+  passage ouvert et permet à plusieurs milliers d’Allemands de sortir de la
+  poche. La réussite tactique ne change pas la guerre, mais fournit au proscrit
+  de Malaga la vérité sur laquelle bâtir tous ses mensonges.
+date_divergence: '1944-02'
+precision_date: mois
+lieux_divergence:
+  - nom: Poche de Tcherkassy, Ukraine
+    latitude: 49.0900
+    longitude: 31.2500
+source_idee:
+  type: originale
+  auteur: moi
+entites:
+  personnages:
+    - leon-degrelle
+editorial:
+  motifs:
+    - du-biscuit-pour-les-vantards
+premisse_complete: |-
+  Février 1944. La poche de Korsun-Tcherkassy se referme sur plusieurs dizaines
+  de milliers de soldats allemands. Parmi eux se trouve la brigade SS Wallonie,
+  déjà très éprouvée par les combats.
+
+  Lors de la tentative de percée, une reconnaissance wallonne découvre un passage
+  insuffisamment tenu dans le dispositif soviétique, à proximité de l’un des axes
+  permettant de rejoindre les forces allemandes venues de l’extérieur. Léon
+  Degrelle prend alors une initiative risquée : au lieu de suivre strictement le
+  mouvement général, il engage les survivants de la brigade sur cette position et
+  ordonne de la tenir.
+
+  Le pari réussit.
+
+  Pendant plusieurs heures, les Wallons empêchent les Soviétiques de refermer le
+  passage. Des unités allemandes désorganisées parviennent à se regrouper autour
+  de leur position, puis à rejoindre les éléments blindés lancés à leur rencontre.
+  Plusieurs milliers d’hommes supplémentaires échappent ainsi à l’encerclement,
+  ainsi qu’une partie des cadres et des blessés qui auraient normalement été
+  perdus.
+
+  La bataille reste une défaite stratégique allemande. L’Armée rouge poursuit son
+  avance en Ukraine et le cours général de la guerre n’est pas modifié.
+
+  Mais Tcherkassy possède désormais un héros parfaitement identifiable.
+
+  La propagande allemande fait de la brigade Wallonie l’unité qui a sauvé les
+  rescapés de la poche. Degrelle est reçu par Hitler, décoré et présenté dans
+  toute l’Europe occupée comme l’exemple du volontaire européen ayant, à la tête
+  de quelques centaines d’hommes, sauvé des milliers de soldats allemands.
+
+  Pour une fois, l’essentiel de l’histoire est vrai.
+
+  Après 1945, réfugié en Espagne, Degrelle consacre le reste de son existence à
+  raconter comment il a sauvé l’armée allemande à Tcherkassy.
+
+  Les historiens sont contraints de lui donner raison.
+
+  C’est précisément là que les ennuis commencent.
+
+  Cette vérité authentifiée par les archives devient le socle sur lequel Degrelle
+  peut bâtir toutes les autres : l’admiration supposée des généraux allemands, sa
+  proximité avec Hitler, les responsabilités qui lui auraient été promises dans
+  l’Europe nouvelle et les armées qu’on aurait voulu lui confier.
+
+  Chaque fois qu’on tente de démonter l’une de ses histoires, Degrelle peut
+  répondre : « Vous ne me croyiez pas non plus lorsque je disais avoir sauvé
+  Tcherkassy. »
+
+  Et cette fois, il dispose des documents pour le prouver.
+notes_conception: |-
+  La bataille doit rester une victoire tactique spectaculaire enchâssée dans une
+  défaite stratégique intacte. Quelques milliers, éventuellement une dizaine de
+  milliers d’hommes supplémentaires sortent de la poche ; cela ne sauve ni
+  l’Ukraine, ni le groupe d’armées Sud, ni le Reich.
+
+  La brigade Wallonie n’a pas besoin de devenir beaucoup plus forte qu’elle ne
+  l’était. Elle occupe, par hasard puis par initiative, le bon point du dispositif
+  pendant quelques heures. Degrelle prend une décision locale audacieuse et
+  correcte, mais n’est pas transformé en génie militaire : la réussite mêle
+  compétence réelle, opportunisme, circonstances favorables et goût du risque.
+
+  Le cœur du récit n’est pas la bataille, mais la naissance d’un fait
+  incontestable susceptible d’alimenter un mensonge pendant cinquante ans. Un
+  rapport allemand et un témoignage d’officier supérieur doivent établir que les
+  Wallons ont maintenu ouvert l’axe de sortie. La propagande amplifie aussitôt un
+  exploit qui est déjà assez impressionnant pour recruter davantage de volontaires
+  rexistes sans créer artificiellement une grande armée wallonne.
+
+  La réception par Hitler prend une importance réelle, sans rendre vraies toutes
+  les légendes ultérieures : **Degrelle dit vrai sur Tcherkassy, puis utilise cette
+  vérité pour rendre crédible tout ce qu’il invente autour.** À Malaga, un récit
+  peut commencer par ce souvenir confirmé, continuer par une anecdote plausible
+  et finir en absurdité complète, sans rupture visible.
+
+  La mémoire belge reste embarrassée : il est impossible de célébrer les
+  combattants de la Waffen-SS, mais impossible aussi de nier leur efficacité sur
+  ce point précis. Des documentaires des années 1970 à 1990 doivent préserver cet
+  inconfort : le spectateur croit entendre une nouvelle affabulation, puis un
+  historien confirme que, sur ce point précis, Degrelle dit essentiellement vrai.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - militaire
+    - politique
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

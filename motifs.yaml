@@ -307,6 +307,20 @@
     role: La reconquête statistique de la mer.
   redirections:
   - fin-de-la-mer-libre
+- id: du-biscuit-pour-les-vantards
+  titre: Du biscuit pour les vantards
+  question: Que devient un homme qui reçoit une fois la preuve éclatante qu’il avait raison ?
+  resume: Une réussite tactique réelle nourrit durant cinquante ans la légende d’un homme qui ne sait plus distinguer son exploit, ses interprétations et ses mensonges.
+  type: Cycle
+  presentation: chronologique
+  niveau_editorial: atelier
+  selection:
+  - scenario: degrelle-sauve-larmee-allemande
+    position: 1
+    role: Tcherkassy donne à Degrelle l’exploit authentique sur lequel il bâtit sa légende.
+  - scenario: le-tcherkassy-espagnol
+    position: 2
+    role: À Malaga, il tente de répéter en politique une réussite qui ne pouvait arriver qu’une fois.
 - id: gardiens-de-continuite
   titre: Les gardiens de continuité
   question: Qui conserve les idées qu'une époque ne sait pas encore employer ?

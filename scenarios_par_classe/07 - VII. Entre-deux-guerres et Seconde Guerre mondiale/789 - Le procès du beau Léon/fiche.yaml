@@ -1,0 +1,76 @@
+schema_version: 2
+numero: '789'
+slug: le-proces-du-beau-leon
+titre: Le procès du beau Léon
+resume: >-
+  En mai 1945, l’avion de Léon Degrelle se pose en catastrophe du côté français
+  de la frontière espagnole. Son procès belge devient le spectacle médiatique où
+  la jeune Belgique d’après-guerre rejoue la collaboration, la Résistance et la
+  question royale.
+date_divergence: '1945-05'
+precision_date: mois
+lieux_divergence:
+  - nom: Hendaye, France
+    latitude: 43.3583
+    longitude: -1.7744
+source_idee:
+  type: originale
+  auteur: moi
+entites:
+  personnages:
+    - leon-degrelle
+premisse_complete: |-
+  En mai 1945, le Heinkel qui transporte Léon Degrelle depuis la Norvège manque
+  son arrivée en Espagne de quelques dizaines de kilomètres. Trente litres
+  d’essence, un vent contraire : il se pose en catastrophe du côté français de
+  la frontière.
+
+  Degrelle est arrêté. La Belgique réclame son extradition.
+
+  En 1946 s’ouvre à Bruxelles le procès Degrelle. Le tribunal reçoit un accusé
+  pratiquement conçu pour les médias modernes. Il refuse de se taire, veut
+  interroger les témoins, corrige ses avocats, raconte le front de l’Est, évoque
+  Hitler et se présente successivement comme patriote belge, Européen, catholique,
+  révolutionnaire social et soldat anticommuniste.
+
+  Le parquet découvre très vite le problème : le procès de Degrelle devient le
+  spectacle Degrelle.
+
+  La Belgique envisage de ne pas radiodiffuser les audiences, provoquant une
+  polémique sur la censure. Les résistants réclament sa mort. Certains catholiques
+  veulent comprendre comment Rex a pu sortir de leur monde. Léopold III est
+  inévitablement présent en arrière-plan : occupation, légitimité, collaboration
+  et attitude du roi se mêlent dans la même arène.
+
+  Degrelle comprend immédiatement qu’il joue sa dernière campagne électorale.
+notes_conception: |-
+  Le procès doit être un révélateur de la Belgique d’après-guerre, pas seulement
+  une biographie de collaborateur. Faire s’affronter le besoin de justice, la
+  peur de lui donner une tribune et les mémoires catholiques, résistantes et
+  royalistes.
+
+  Deux dénouements restent ouverts : son exécution en 1946 peut en faire un martyr
+  plus dangereux que le vieillard bavard de Malaga ; une commutation tardive peut
+  au contraire le rendre presque pathétique lorsqu’il découvre dans les années
+  1960 qu’il n’intéresse plus personne. Le choix doit décider si le récit porte
+  surtout sur la fabrication du martyr ou sur l’épuisement du spectacle fasciste.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - sociale
+    - culturelle
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

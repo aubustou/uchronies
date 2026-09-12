@@ -1,0 +1,81 @@
+schema_version: 2
+numero: '788'
+slug: si-javais-eu-un-fils
+titre: Si j’avais eu un fils
+resume: >-
+  En février 1944, Hitler dit réellement à Léon Degrelle qu’il aurait voulu un
+  fils comme lui, et une trace officielle en subsiste. Quand elle est découverte
+  en 1958, cette vantardise authentifiée donne un poids nouveau à tous les
+  mensonges du proscrit de Malaga.
+date_divergence: '1944-02-17'
+precision_date: jour
+lieux_divergence:
+  - nom: Prusse-Orientale, Allemagne
+    latitude: 54.0833
+    longitude: 21.4833
+source_idee:
+  type: originale
+  auteur: moi
+entites:
+  personnages:
+    - leon-degrelle
+premisse_complete: |-
+  Léon Degrelle prétendra que Hitler lui aurait dit : « Si j’avais eu un fils,
+  j’aurais voulu qu’il vous ressemble. » Ses récits de ses relations avec Hitler
+  nourrissent largement sa propre légende, et personne ne prend cette formule au
+  sérieux.
+
+  Le 17 février 1944, pourtant, Hitler le dit réellement.
+
+  Un sténographe, un témoin SS et un compte rendu officiel en conservent la
+  trace. La feuille dort ensuite dans les archives allemandes.
+
+  Degrelle survit, s’enfuit en Espagne et commence exactement la même vie de
+  proscrit hâbleur. Il raconte l’histoire. Personne ne le croit.
+
+  Puis, en 1958, un historien découvre le document.
+
+  C’est une catastrophe : pour la première fois, une énorme vantardise de
+  Degrelle est vérifiée. Dès lors, toutes les autres deviennent crédibles pour
+  ses admirateurs.
+
+  Il acquiert dans les réseaux néofascistes européens une autorité qu’il n’a
+  jamais eue dans notre histoire : non seulement ancien combattant et ancien chef
+  rexiste, mais « l’homme choisi par Hitler ». Malaga devient un lieu de
+  pèlerinage. Italiens, Français, Allemands, Belges et Argentins viennent écouter
+  le vieillard raconter son Reich.
+
+  Évidemment, il continue à inventer. Mais chaque fois qu’un historien objecte
+  qu’il n’existe aucune preuve, ses disciples répondent : « Vous disiez déjà cela
+  pour la phrase du fils. »
+
+  Une seule phrase authentique rend cinquante mensonges beaucoup plus difficiles
+  à tuer.
+notes_conception: |-
+  Le cœur du scénario est la fabrication de la preuve et la contamination du vrai
+  par le faux. La phrase doit être banalement administrative dans sa trace
+  matérielle, mais extraordinairement toxique dans ses conséquences politiques.
+
+  Ne pas faire de Degrelle un dirigeant plus important pendant la guerre. Le seul
+  changement est qu’un de ses grands récits est vrai ; c’est précisément ce qui
+  lui permet de transformer toutes les invérifiables fantaisies qui l’entourent
+  en réserve de crédibilité pour l’extrême droite européenne.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
