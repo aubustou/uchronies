@@ -1,0 +1,10 @@
+schema_version: 1
+slug: pierre-mendes-france
+nom: Pierre Mendès France
+fictif: false
+nom_de_tri: Mendès France, Pierre
+qualite: Homme d’État français, président du Conseil
+naissance: '1907'
+mort: '1982'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Mendès_France

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: guy-mollet
+nom: Guy Mollet
+fictif: false
+nom_de_tri: Mollet, Guy
+qualite: Homme politique socialiste français, président du Conseil
+naissance: '1905'
+mort: '1975-10-03'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Guy_Mollet

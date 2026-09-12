@@ -1,0 +1,10 @@
+schema_version: 1
+slug: etienne-rouvier
+nom: Étienne Rouvier
+fictif: true
+nom_de_tri: Rouvier, Étienne
+qualite: Juriste et chef du gouvernement fictif, auteur de la réforme des aides au
+  logement de 1988
+naissance: '1931'
+alias:
+- Rouvier

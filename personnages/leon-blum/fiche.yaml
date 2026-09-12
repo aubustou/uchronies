@@ -1,0 +1,10 @@
+schema_version: 1
+slug: leon-blum
+nom: Léon Blum
+fictif: false
+nom_de_tri: Blum, Léon
+qualite: Homme d’État socialiste français, président du Conseil du Front populaire
+naissance: '1872-04-09'
+mort: '1950-03-30'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Léon_Blum

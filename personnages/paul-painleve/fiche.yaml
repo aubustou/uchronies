@@ -1,0 +1,10 @@
+schema_version: 1
+slug: paul-painleve
+nom: Paul Painlevé
+fictif: false
+nom_de_tri: Painlevé, Paul
+qualite: Mathématicien et homme d’État français
+naissance: '1863-12-05'
+mort: '1933-10-29'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Paul_Painlevé
