@@ -1,0 +1,10 @@
+schema_version: 1
+slug: helie-vi-de-perigord
+nom: Hélie VI de Périgord
+alias:
+  - Hélie Talleyrand
+fictif: false
+qualite: Comte de Périgord en conflit avec les communautés périgourdines dans les années 1240
+mort: "1251"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Liste_des_comtes_de_Périgord
