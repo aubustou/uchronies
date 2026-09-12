@@ -1,0 +1,7 @@
+# Jaquette
+
+Image originale produite avec l’outil intégré imagegen. Scène fictive, illustration et non photographie documentaire. Fichier : `jaquette.png`, portrait 1024 × 1536 pixels.
+
+## Prompt de génération
+
+Use case: illustration-story. Jaquette originale d’uchronie politique française, portrait 2:3, 1024x1536. Illustration éditoriale picturale réaliste et sobre, scène explicitement fictive située au palais de l’Élysée en mai 2017. Emmanuel Macron jeune président debout au fond d’une longue table de réunion en bois, visage reconnaissable, costume bleu nuit, posture impatiente et verticale. Autour de la table, plusieurs ministres expérimentés hommes et femmes de cinquante à soixante ans restent assis et concentrés ; une ministre aux cheveux courts gris pose calmement la main sur un dossier fermé, exprimant une objection ferme. Au premier plan cinq dossiers épais sans inscriptions, feuilles retournées, crayon posé : le poids concret de la préparation administrative. Décor de salon présidentiel français, boiseries et dorures discrètes, hautes fenêtres sur un jardin au crépuscule, lumière chaude sur la table et froide sur le président. Composition profonde, tendue, sans caricature ni héroïsation. Vêtements et objets contemporains de 2017. Aucun titre, aucun texte lisible, aucune lettre, aucun logo, aucune signature, aucun filigrane ; ni armes ni uniformes : gouvernement de guerre au sens politique seulement.

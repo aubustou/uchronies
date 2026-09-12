@@ -1,0 +1,9 @@
+schema_version: 1
+slug: luc-chatel
+nom: Luc Chatel
+fictif: false
+nom_de_tri: Chatel, Luc
+qualite: Ancien député et ministre de l’Éducation nationale
+naissance: '1964-08-15'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Luc_Chatel

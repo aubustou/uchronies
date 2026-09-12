@@ -1,0 +1,10 @@
+schema_version: 1
+slug: francois-patriat
+nom: François Patriat
+fictif: false
+nom_de_tri: Patriat, François
+qualite: Homme politique français, député, sénateur et ancien ministre
+naissance: '1943-03-21'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/François_Patriat
+mort: '2026-08-19'

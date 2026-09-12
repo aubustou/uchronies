@@ -1,0 +1,10 @@
+schema_version: 1
+slug: gerard-collomb
+nom: Gérard Collomb
+fictif: false
+nom_de_tri: Collomb, Gérard
+qualite: Maire de Lyon, sénateur et ministre de l’Intérieur
+naissance: '1947-06-20'
+mort: '2023-11-25'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gérard_Collomb

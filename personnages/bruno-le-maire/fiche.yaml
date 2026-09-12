@@ -1,0 +1,9 @@
+schema_version: 1
+slug: bruno-le-maire
+nom: Bruno Le Maire
+fictif: false
+nom_de_tri: Le Maire, Bruno
+qualite: Homme politique français, député et ministre de l’Économie
+naissance: '1969-04-15'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bruno_Le_Maire

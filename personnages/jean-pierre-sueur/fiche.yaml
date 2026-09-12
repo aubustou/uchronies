@@ -1,0 +1,9 @@
+schema_version: 1
+slug: jean-pierre-sueur
+nom: Jean-Pierre Sueur
+fictif: false
+nom_de_tri: Sueur, Jean-Pierre
+qualite: Ancien député, sénateur et président de la commission des lois du Sénat
+naissance: '1947-02-28'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Pierre_Sueur
