@@ -10,8 +10,8 @@
     "type": "originale",
     "auteur": "moi"
   },
-  "premisse_complete": "La forge obtient un grand marché au XVIIIe siècle.\n\nConception : passage ultérieur à la mécanique agricole ; petit bourg métallurgique.",
-  "notes_conception": "passage ultérieur à la mécanique agricole ; petit bourg métallurgique.",
+  "premisse_complete": "Au XVIIIe siècle, la forge de Forgeneuve à Meuzac obtient un contrat régulier de la Marine royale pour produire des pièces métalliques, ce qui justifie la modernisation durable de ses installations.",
+  "notes_conception": "Faire évoluer ensuite le site vers la mécanique et les machines agricoles.",
   "publication": {
     "format": "premisse",
     "statut": "a_developper",

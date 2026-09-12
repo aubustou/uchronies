@@ -10,8 +10,8 @@
     "type": "originale",
     "auteur": "moi"
   },
-  "premisse_complete": "La chaussée de Forgeneuve rehaussée en 1875 alimente ensuite une turbine électrique.\n\nConception : électrification très précoce et atelier électromécanique local.",
-  "notes_conception": "électrification très précoce et atelier électromécanique local.",
+  "premisse_complete": "Après le rehaussement de la chaussée de Forgeneuve en 1875, le propriétaire installe dans les années 1880 une turbine et une dynamo qui permettent l’électrification précoce de Meuzac et de ses ateliers.",
+  "notes_conception": "Créer une petite filière électromécanique plutôt qu’une révolution industrielle locale.",
   "publication": {
     "format": "premisse",
     "statut": "a_developper",

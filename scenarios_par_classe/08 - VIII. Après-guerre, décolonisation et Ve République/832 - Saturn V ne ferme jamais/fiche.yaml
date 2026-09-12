@@ -10,8 +10,8 @@
     "type": "originale",
     "auteur": "moi"
   },
-  "premisse_complete": "Nixon maintient Apollo Applications, stations et infrastructures lunaires.\n\nConception : présence lunaire américaine routinière à la fin du XXe siècle, sans nécessairement aller immédiatement sur Mars.",
-  "notes_conception": "présence lunaire américaine routinière à la fin du XXe siècle, sans nécessairement aller immédiatement sur Mars.",
+  "premisse_complete": "Au début des années 1970, Richard Nixon finance la poursuite d’Apollo Applications, de la Saturn V et des infrastructures lunaires au lieu d’arrêter rapidement le programme habité lourd après Apollo.",
+  "notes_conception": "Installer progressivement une présence lunaire américaine régulière plutôt qu’une course immédiate vers Mars.",
   "publication": {
     "format": "premisse",
     "statut": "a_developper",

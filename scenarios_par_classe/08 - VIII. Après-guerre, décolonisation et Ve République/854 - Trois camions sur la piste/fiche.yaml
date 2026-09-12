@@ -10,8 +10,8 @@
     "type": "originale",
     "auteur": "moi"
   },
-  "premisse_complete": "En 1964, l’aéroport est physiquement bloqué après le coup d’État.\n\nConception : intervention française retardée ; gouvernement provisoire pouvant se consolider.",
-  "notes_conception": "intervention française retardée ; gouvernement provisoire pouvant se consolider.",
+  "premisse_complete": "Lors du coup d’État gabonais de février 1964, les putschistes obstruent physiquement la piste de l’aéroport de Libreville, empêchant l’atterrissage immédiat des parachutistes français.",
+  "notes_conception": "Quelques heures ou jours de délai doivent suffire à internationaliser la crise, pas garantir automatiquement la victoire des putschistes.",
   "publication": {
     "format": "premisse",
     "statut": "a_developper",

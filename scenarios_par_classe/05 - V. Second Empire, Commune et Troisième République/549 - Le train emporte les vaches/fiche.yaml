@@ -10,8 +10,8 @@
     "type": "originale",
     "auteur": "moi"
   },
-  "premisse_complete": "La gare de 1875 reçoit quai à bestiaux et installations marchandes.\n\nConception : grand marché ferroviaire du bétail puis abattoir coopératif.",
-  "notes_conception": "grand marché ferroviaire du bétail puis abattoir coopératif.",
+  "premisse_complete": "Lors de l’ouverture de la gare de Lubersac en 1875, la commune obtient immédiatement un grand quai à bestiaux, un marché couvert et des installations permettant l’expédition rapide du bétail vers les grandes villes.",
+  "notes_conception": "Faire du rail le multiplicateur d’une vocation agricole existante.",
   "publication": {
     "format": "premisse",
     "statut": "a_developper",
