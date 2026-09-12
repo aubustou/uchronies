@@ -1,0 +1,86 @@
+schema_version: 2
+numero: '1126'
+slug: l-oscar-de-claudy
+titre: L’Oscar de Claudy
+resume: En février 2007, François Damiens remporte contre toute attente l’Oscar du meilleur acteur pour Claudy Focan dans Dikkenek. Le malentendu critique américain fait d’une comédie belge un manifeste de cinéma d’auteur et ouvre à Damiens une carrière internationale aussi prestigieuse qu’incongrue.
+date_divergence: '2007-02-25'
+precision_date: jour
+lieux_divergence:
+- nom: Kodak Theatre, Los Angeles, États-Unis
+  latitude: 34.1020
+  longitude: -118.3407
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En février 2007, après qu’un distributeur américain a offert à Dikkenek,
+  comédie franco-belge sortie en 2006, une exploitation à Los Angeles
+  suffisante pour la rendre éligible aux Oscars, la performance de François
+  Damiens dans le rôle de Claudy Focan, directeur des abattoirs d’Anderlecht
+  et photographe amateur, devient le phénomène inattendu de la saison des
+  récompenses. Alors que Damiens n’est même pas la tête d’affiche principale
+  du film, une campagne critique américaine transforme son personnage
+  grotesque en performance d’acteur exceptionnelle ; nommé contre toute
+  attente dans la catégorie du meilleur acteur, il remporte l’Oscar.
+
+  Dikkenek, dont la réputation s’est historiquement construite beaucoup plus
+  lentement, devient immédiatement un succès international. Les distributeurs
+  américains se mettent à chercher un « nouveau cinéma belge », souvent sans
+  comprendre ce qu’ils achètent. Jean-Luc Couchard, Olivier Van Hoofstadt et
+  les autres artisans du film sont sollicités aux États-Unis ; des producteurs
+  tentent de reproduire ce qu’ils imaginent être une école esthétique
+  cohérente.
+
+  L’Oscar ne lisse pourtant pas François Damiens. Pendant quinze ans, l’acteur
+  oscarisé alterne films d’auteur européens, grosses productions
+  internationales improbables et caméras cachées où ses interlocuteurs ne
+  reconnaissent pas toujours l’homme à la statuette. En 2008, l’Oscar de Marion
+  Cotillard, elle aussi passée par Dikkenek, achève de faire de cette comédie
+  dégingandée un film matriciel pour une cinéphilie américaine
+  disproportionnée. Dans les années 2020, une restauration 4K, des
+  rétrospectives universitaires et des étudiants américains récitant Claudy
+  avec un accent impossible condamnent Damiens à expliquer sérieusement la
+  psychologie de Claudy Focan.
+notes_conception: >-
+  Le ressort ne consiste pas à faire de Hollywood un public belge ou français
+  de Dikkenek, mais à maintenir le malentendu culturel. Des critiques
+  américains, parfaitement sincères et d’un sérieux imperturbable, voient dans
+  Claudy une composition naturaliste vertigineuse, une étude de la masculinité
+  européenne, voire un héritier belge de John Cassavetes. Ils inventent ainsi
+  une profondeur prestigieuse que le film ne cherche pas à revendiquer de cette
+  façon.
+
+  François Damiens doit rester lui-même : ni acteur hollywoodien lisse, ni
+  personnage réduit à son Oscar. Le récit tire son énergie du télescopage entre
+  son statut international et sa pratique des caméras cachées, ainsi que des
+  tentatives industrielles américaines de reproduire un « cinéma belge »
+  imaginaire. La consécration ultérieure de Marion Cotillard permet au regard
+  américain de réécrire rétrospectivement Dikkenek comme le film qui aurait
+  révélé deux futurs oscarisés. Les années 2020 poussent cette lecture jusqu’à
+  l’absurde savant, sans cesser de la traiter avec gravité.
+entites:
+  personnages_libres:
+  - François Damiens
+  - Marion Cotillard
+  - Jean-Luc Couchard
+  - Olivier Van Hoofstadt
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: La France des années 2000
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - culturelle
+  - economique
+  - sociale
+  tonalites:
+  - satirique
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
