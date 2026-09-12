@@ -2,62 +2,27 @@ schema_version: 2
 numero: '1421'
 slug: nyctalope-superman-la-nuit-et-le-soleil
 titre: 'Nyctalope / Superman : La nuit et le soleil'
-resume: En 1942, dans la France métropolitaine administrée par un Gauleiter, le Nyctalope et Superman deviennent des alliés réticents contre le Reich, puis les deux pôles d’une mythologie super-héroïque française durable.
-date_divergence: 1940-06
-precision_date: mois
+resume: Le 16 juin 1940, Reynaud poursuit la guerre depuis Alger ; la métropole devient une possession allemande où le Nyctalope et Superman fondent une tradition française contestée du héros extraordinaire.
+date_divergence: '1940-06-16'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  1942. La France n’a pas connu Vichy.
+  Le 16 juin 1940, à Bordeaux, Paul Reynaud ne démissionne pas et le gouvernement français se replie à Alger pour poursuivre la guerre. Privé de Vichy, le Reich administre la métropole comme une possession conquise : la France continentale est démembrée, exploitée et soumise à un Gouvernement général allemand.
 
-  Après la défaite, le Reich a choisi de traiter le territoire français comme une possession conquise : administration allemande directe, démantèlement des institutions nationales, répression, exploitation économique et germanisation progressive de certaines régions. Il n’existe ni gouvernement français officiel capable de prétendre sauver les meubles, ni maréchal autour duquel organiser une fidélité ambiguë. Collaborer signifie simplement travailler pour l’occupant.
+  Dans cette occupation directe, Jean de La Hire ne devient pas démocrate, mais son nationalisme refuse une France juridiquement niée. Son héros, Léo Saint-Clair, dirige depuis le Service des études spéciales un réseau clandestin de renseignement et de sabotage. En 1942, il rencontre Superman, dont les sauvetages publics lui semblent annoncer une tutelle américaine aussi redoutable que salutaire.
 
-  Cette différence suffit à modifier le destin de Jean de La Hire. Nationaliste, autoritaire et peu suspect de sympathies démocratiques, La Hire n’a pourtant aucune raison d’accepter un monde dans lequel la France elle-même est niée. Son héros fétiche, Léo Saint-Clair, le Nyctalope, demeure donc ce qu’il avait été avant-guerre : l’incarnation romanesque d’une France technologiquement avancée, souveraine, puissante et capable de défendre ses intérêts jusque dans les endroits les plus improbables.
-
-  Depuis Alger, Londres puis différents centres clandestins, La Hire reprend les aventures du Nyctalope. Saint-Clair dirige un réseau semi-officiel lié aux services français. Il organise des sabotages, infiltre les structures allemandes, récupère des savants, développe des appareils extraordinaires et nourrit dans la France occupée une mythologie résistante distincte de celle des simples espions ou des maquisards.
-
-  Puis apparaissent des rapports incompréhensibles : des convois allemands sont retrouvés retournés sans explosifs, des bombardiers tombent après avoir été frappés en plein vol, des prisonniers disparaissent de forteresses réputées inviolables. Des témoins affirment avoir vu, de nuit, un homme en cape traverser le ciel.
-
-  Saint-Clair conclut qu’une puissance étrangère vient de déployer sur le territoire français une arme humaine sans en informer les autorités françaises libres. L’arme s’appelle Superman. La première rencontre tourne presque immédiatement à l’affrontement.
-
-  Superman voit dans le Nyctalope un homme brillant, courageux et extraordinairement efficace, mais également un aristocrate convaincu que la supériorité intellectuelle donne des droits particuliers sur les autres hommes. Saint-Clair voit dans Superman un phénomène prodigieux, mais aussi quelque chose de profondément inquiétant : une puissance pratiquement illimitée qui se prétend universelle alors qu’elle agit dans le sillage des États-Unis.
-
-  Le désaccord porte sur ce qu’est un héros. Superman agit au grand jour : il sauve, intervient, empêche. Sa puissance n’a de sens que parce qu’il refuse de l’utiliser pour gouverner. Le Nyctalope agit dans l’ombre : il observe, prépare, manipule, anticipe. Pour lui, l’homme capable de voir ce que les autres ne voient pas a précisément la responsabilité de décider avant eux.
-
-  La guerre les oblige pourtant à coopérer. Leur alliance contre le Reich devient rapidement l’un des grands mythes populaires du conflit. Après 1945, les premières histoires du crossover sont rééditées, adaptées à la radio, en romans illustrés puis en bandes dessinées.
-
-  La rencontre produit surtout une conséquence imprévue : la France ne considère jamais le super-héros comme un genre essentiellement américain. Le Nyctalope devient le père reconnu d’une tradition nationale du héros extraordinaire, faite de merveilleux scientifique, d’espionnage, de sociétés secrètes, de technologie, d’aventure internationale et de pouvoirs limités mais d’intelligence supérieure. Superman représente une autre branche du même arbre : puissance spectaculaire, morale universelle et identité publique.
-
-  Pendant plusieurs décennies, chaque nouvelle génération les oppose. La guerre froide transforme leur ancienne alliance en débat politique. La décolonisation rend le Nyctalope de plus en plus difficile à interpréter ; le Vietnam et la puissance américaine font subir à Superman un examen comparable. Les auteurs finissent par revenir constamment à leur rencontre de 1942 : que se passe-t-il lorsque deux hommes qui veulent sauver le monde ne sont pas d’accord sur ce qu’il faut sauver ?
-
-  Au début du XXIe siècle paraît finalement le roman graphique considéré comme l’interprétation définitive du mythe, Nyctalope / Superman : La nuit et le soleil. Les deux héros y sont représentés face à face comme deux conceptions irréconciliables du pouvoir, tout en étant condamnés à combattre ensemble.
-notes_conception: |-
-  Scénario de base à prolonger :
-  - 710 — Le Gouvernement général de France : l’exil républicain d’Alger et la métropole traitée comme une possession allemande dirigée par un Gauleiter.
-
-  1. Ne pas transformer Jean de La Hire en démocrate. Le changement doit rester minimal : il demeure nationaliste, hiérarchique, autoritaire et fasciné par la puissance. L’occupation directe retire seulement la zone grise qui lui aurait permis de présenter une collaboration comme la défense d’un État français.
-
-  2. Ne jamais faire du Nyctalope un simple Superman français. Superman incarne la puissance physique, la visibilité, l’action directe, une morale universaliste et le refus de gouverner. Le Nyctalope incarne la perception, la technologie, le renseignement, la stratégie et la confiance dans les élites. Superman gagne tout combat physique ; Saint-Clair doit régulièrement avoir compris la situation avant lui.
-
-  3. Faire du crossover un choc idéologique avant d’en faire un combat. La vraie question est : que doit faire un homme supérieur aux autres ? Superman répond qu’il doit se limiter ; Saint-Clair qu’il doit assumer ses responsabilités. Tous deux peuvent sincèrement considérer l’autre comme un danger.
-
-  4. Exploiter littéralement la nuit et le soleil. La nuit est le domaine du Nyctalope — vision nocturne, clandestinité, renseignement, secrets et ambiguïté. Le soleil est celui de Superman — puissance visible, ciel, lumière et symbole immédiatement identifiable. La mise en scène doit constamment travailler cette opposition.
-
-  5. Donner à la rencontre une conséquence culturelle durable. Le genre super-héroïque ne doit plus être perçu comme une importation américaine. Le Nyctalope devient un ancêtre assumé d’une généalogie française élargie où Fantax et Bob Morane peuvent être relus comme des parents culturels.
-
-  6. Faire du Nyctalope un problème culturel après la guerre. Sa victoire contre l’Allemagne ne nettoie pas son idéologie. Pendant la décolonisation, ses héritiers doivent choisir entre Nyctalope conservateur, gaulliste, réactionnaire ou critique de ses propres certitudes.
-
-  7. Soumettre Superman à une évolution parallèle. La guerre froide, le Vietnam et les interventions américaines retournent contre sa posture universaliste la question du pouvoir. Saint-Clair doit apprendre que voir plus loin ne donne pas le droit de décider ; Superman que la puissance ne garantit pas d’avoir raison.
-
-  8. Installer une mythologie du premier crossover continuellement réinterprétée : en 1942, deux héros contre le nazisme ; en 1950, l’alliance franco-américaine ; en 1960, la confrontation de deux modèles de puissance ; en 1980, la déconstruction des vieux héros ; de 2000 à 2020, une réconciliation critique avec leur héritage.
-
-  9. Conserver quelques motifs populaires : Superman détruit l’obstacle, le Nyctalope avait prévu son existence ; Superman sauve Saint-Clair d’une catastrophe, Saint-Clair révèle qu’il avait organisé sa présence pour provoquer l’intervention de Superman. Ces motifs nourrissent les débats de fans sur celui qui gagne vraiment.
-
-  10. La jaquette doit évoquer un crossover événementiel contemporain : les deux héros face à face, très proches, chacun occupant une moitié de l’image. À gauche, le Nyctalope, Paris occupé, réseaux clandestins, machines étranges, ombres bleu-noir. À droite, Superman, ciel lumineux et aviation alliée, tons solaires. L’image annonce un conflit entre deux visions du héros, pas seulement une alliance contre l’Allemagne.
+  Leur opération contre le projet Héliotrope les contraint à unir la vision nocturne, les plans et les secrets du Nyctalope à la force visible de Superman. Après la guerre, cette alliance inachevée fonde une tradition française du héros extraordinaire, constamment réinterprétée à l'épreuve de la guerre froide, de la décolonisation et des interventions américaines.
+lieux_divergence:
+  - nom: Hôtel de Nesmond, résidence préfectorale de la Gironde
+    commune: Bordeaux
+    pays: France
+    latitude: 44.840467
+    longitude: -0.578575
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -72,17 +37,32 @@ classement:
   tonalites:
   - epique
   - ambigue
+  - tragique
+editorial:
+  question_centrale: "Que doit faire un homme supérieur aux autres : se limiter ou décider pour eux ?"
+  singularite: Un crossover situé dans la France sans Vichy oppose la puissance visible de Superman à l'intelligence clandestine du Nyctalope.
+  conflit_structurant: L'alliance contre le Reich unit deux héros qui jugent l'autre dangereusement proche de la domination qu'ils combattent.
+  motifs:
+  - homme-providentiel
+  - incarnation-nationale
+  - imitation-de-l-adversaire
+  - victoire-empoisonnee
 entites:
-  personnages_libres:
-  - Jean de La Hire
-  - Léo Saint-Clair
-  - Superman
+  personnages:
+  - jean-de-la-hire
+  - leo-saint-clair
+  - superman
+  personnages_libres: []
+  organisations:
+  - Gouvernement général de France
+  - Service des études spéciales
+  - Projet Héliotrope
 relations:
   variantes:
   - le-gouvernement-general-de-france
   scenarios_apparentes: []
 jaquette:
-  description: Deux héros se font face dans une composition divisée entre la nuit de Paris occupé et un ciel solaire ; le Nyctalope est entouré de machines de renseignement, Superman de lumière et d’aviation alliée.
+  description: Face-à-face sans texte entre le Nyctalope, la nuit de Paris et ses machines clandestines, et Superman dans un ciel solaire traversé d’avions alliés.
   titre: NYCTALOPE / SUPERMAN
   sous_titre: LA NUIT ET LE SOLEIL
   accroche: Deux héros. Deux visions du monde. Une seule guerre.

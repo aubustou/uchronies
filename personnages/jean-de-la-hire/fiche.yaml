@@ -1,0 +1,13 @@
+schema_version: 1
+slug: jean-de-la-hire
+nom: Jean de La Hire
+alias:
+  - Adolphe d'Espie
+  - Jean de Lahire
+fictif: false
+nom_de_tri: La Hire, Jean de
+qualite: Romancier populaire français, créateur du Nyctalope
+naissance: '1878-01-28'
+mort: '1956-09-06'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_de_La_Hire

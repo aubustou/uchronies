@@ -1,0 +1,6 @@
+- Ministère des Armées, « [16 juin 1940 : démission de Paul Reynaud, formation du cabinet du maréchal Pétain](https://www.cheminsdememoire.gouv.fr/fr/1940-06-16-demission-de-paul-reynaud-formation-du-cabinet-du-marechal-petain) », *Chemins de mémoire*.
+- Préfecture de la Gironde, « [Journées européennes du patrimoine : visite de l'hôtel de Nesmond, résidence préfectorale](https://www.gironde.gouv.fr/Actualites/Communiques-de-presse/Communiques-de-presse-2022/Septembre-2022/Journees-europeennes-du-patrimoine-Visite-de-l-hotel-de-Nesmond-residence-prefectorale/%28theme%29/7) », 2022.
+- Bibliothèque nationale de France, « [Notice de personne : La Hire, Jean de (1878-1956)](https://catalogue.bnf.fr/ark:/12148/cb12094744t.public) ».
+- DC, « [The Evolution of Superman’s Origin](https://www.dc.com/blog/2023/04/18/the-evolution-of-superman-s-origin) », 18 avril 2023.
+- Légifrance, « [Loi n° 49-956 du 16 juillet 1949 sur les publications destinées à la jeunesse](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000878175) ».
+- Vie publique, « [Les accords d'Évian, 18 mars 1962](https://www.vie-publique.fr/files/rapport/pdf/184000475.pdf) », cité dans le rapport sur les conditions de réinstallation des Français d'Algérie.

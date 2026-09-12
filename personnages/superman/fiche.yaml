@@ -1,0 +1,9 @@
+schema_version: 1
+slug: superman
+nom: Superman
+alias:
+  - Clark Kent
+  - Kal-El
+  - L'Homme d'acier
+fictif: true
+qualite: Héros extraterrestre américain aux pouvoirs surhumains
