@@ -1,0 +1,64 @@
+schema_version: 2
+numero: '861'
+slug: un-marin-americain-regle-une-charge-de-signalisation-un-peu-trop-fort
+titre: Un marin américain règle une charge de signalisation un peu trop fort
+resume: >-
+  Le 27 octobre 1962, une charge d’exercice trop violente convainc le commandant
+  du B-59 qu’il est attaqué. Sa torpille nucléaire frappe le groupe du Randolph et
+  déclenche une escalade que ni Kennedy ni Khrouchtchev ne souhaitaient.
+date_divergence: '1962-10-27'
+precision_date: jour
+lieux_divergence:
+  - nom: Mer des Caraïbes
+    latitude: 22.0000
+    longitude: -76.0000
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 27 octobre 1962, au plus fort de la crise de Cuba, des bâtiments américains
+  poursuivent le sous-marin soviétique B-59 et larguent des charges d’exercice
+  destinées à lui ordonner de faire surface. Les Américains ignorent que le
+  bâtiment emporte une torpille nucléaire. À bord, la chaleur, l’épuisement, les
+  batteries presque vides et l’absence de communication avec Moscou rendent
+  impossible de savoir si la guerre a déjà commencé.
+
+  Historiquement, au moins certains marins américains placèrent les petites charges
+  d’exercice dans du carton afin qu’elles coulent davantage avant d’exploser, ce
+  qui rendait leurs détonations beaucoup plus violentes pour les sous-mariniers.
+
+  Dans cette branche, l’un de ces bricolages fonctionne trop bien.
+
+  Une charge explose beaucoup plus près de B-59 que prévu. Des lampes éclatent,
+  une conduite cède, plusieurs hommes sont projetés au sol. Pour Savitsky, il ne
+  s’agit plus d’un signal incompréhensible mais du début d’une attaque réelle.
+
+  La torpille spéciale est préparée et tirée sur le groupe du *Randolph*.
+
+  Une explosion nucléaire détruit ou ravage plusieurs navires américains.
+  Washington ignore d’abord s’il s’agit d’une décision locale ou d’un ordre de
+  Moscou. Les chefs militaires américains disposent déjà d’armes nucléaires
+  tactiques et les forces soviétiques à Cuba possèdent elles aussi des ogives dont
+  les États-Unis ignorent la présence.
+
+  La troisième guerre mondiale ne commence pas parce que Kennedy ou Khrouchtchev
+  la veulent. Elle commence parce qu’un marin a voulu que son pétard sous-marin
+  fasse un peu plus de bruit.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - militaire
+    - politique
+  tonalites:
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

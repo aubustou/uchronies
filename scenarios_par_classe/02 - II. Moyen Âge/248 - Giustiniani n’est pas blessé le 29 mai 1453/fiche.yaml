@@ -1,0 +1,65 @@
+schema_version: 2
+numero: '248'
+slug: giustiniani-n-est-pas-blesse-le-29-mai-1453
+titre: Giustiniani n’est pas blessé le 29 mai 1453
+resume: >-
+  Giovanni Giustiniani reste à la brèche pendant l’assaut final ottoman. Le
+  siège de Constantinople échoue et l’Empire romain d’Orient survit comme un
+  État minuscule, utile et trop coûteux à absorber.
+date_divergence: '1453-05-29'
+precision_date: jour
+lieux_divergence:
+  - nom: Constantinople, Empire romain d’Orient
+    latitude: 41.0082
+    longitude: 28.9784
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Au matin du 29 mai 1453, l’assaut final ottoman s’épuise contre les murailles
+  de Constantinople. Giovanni Giustiniani Longo, commandant génois chargé du
+  secteur décisif, est grièvement blessé et quitte son poste. Les récits divergent
+  sur la nature exacte de sa blessure, mais son retrait contribue à l’effondrement
+  du moral des défenseurs au moment où les janissaires lancent leur attaque.
+
+  Dans cette branche, le projectile qui devait l’atteindre frappe l’homme placé
+  derrière lui. Giustiniani demeure à la brèche.
+
+  Il n’accomplit aucun miracle. Il fait simplement ce qu’il faisait depuis des
+  semaines : organise les rotations, maintient les Génois en ligne et empêche les
+  défenseurs de croire que leur dernier commandant militaire vient de fuir. Les
+  janissaires pénètrent plusieurs fois dans les ouvrages extérieurs mais ne
+  parviennent pas à transformer ces infiltrations en rupture. Au milieu de la
+  matinée, Mehmed II suspend l’assaut.
+
+  L’échec est coûteux. Les pertes ottomanes sont lourdes, les réserves de poudre
+  diminuent et la perspective d’une intervention navale vénitienne devient plus
+  inquiétante à mesure que le siège se prolonge. Mehmed ne renonce pas à
+  Constantinople pour toujours, mais il doit lever ce siège-ci.
+
+  L’Empire romain d’Orient survit donc non comme une puissance ressuscitée, mais
+  comme un État minuscule dont l’existence dépend désormais de l’équilibre entre
+  Ottomans, Génois, Vénitiens et puissances balkaniques. Sa survie jusqu’aux
+  siècles suivants ne demande plus de battre éternellement les Turcs : seulement
+  de devenir trop utile, trop protégé ou trop coûteux à absorber.
+
+  Constantinople n’est pas sauvée par une croisade. Un homme reste debout
+  quelques heures de plus.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - militaire
+    - politique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

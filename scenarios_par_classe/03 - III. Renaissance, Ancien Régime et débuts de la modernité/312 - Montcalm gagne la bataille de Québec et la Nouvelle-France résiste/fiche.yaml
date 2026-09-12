@@ -21,7 +21,7 @@ source_idee:
 premisse_complete: La Nouvelle-France est un pays industrialisé dont la capitale est la Nouvelle-Orléans. Elle s’étend du détroit du Mississippi jusqu’au Saint-Laurent. Il s’agit d’une fédération franco-iroquoise avec égalité de tous les citoyens, français et iroquois, devant le droit.
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -30,6 +30,15 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+revision:
+  categorie: developpement
+  priorites:
+  - Séparer les deux scénarios actuellement réunis dans scenario.md et scenario-2.md.
+  - Refaire le point de divergence autour d’une seule bascule, « la sentinelle demande le mot de passe ».
+  - Faire échouer l’improvisation en français de l’officier Highlander, qui ne connaît pas le mot de passe de la nuit.
+  problemes:
+  - La divergence actuelle accumule le courrier de Bougainville, l’appréciation du génie, l’intervention de Vaudreuil et une meilleure décision de Montcalm.
+  - Cette accumulation masque une bifurcation historique plus nette et plus contingente lors de l’ascension de Wolfe.
 editorial:
   question_centrale: Une victoire française à Québec peut-elle sauver la Nouvelle-France sans reconduire les formes impériales qui l’avaient fragilisée ?
   singularite: Le scénario prolonge la victoire militaire par une fédération franco-iroquoise dont la capitale et le centre de gravité glissent vers la Nouvelle-Orléans.

@@ -1,0 +1,69 @@
+schema_version: 2
+numero: '177'
+slug: les-six-courriers-d-hasdrubal-ne-se-perdent-pas-pres-de-tarente
+titre: Les six courriers d’Hasdrubal ne se perdent pas près de Tarente
+resume: >-
+  En 207 av. J.-C., les messagers d’Hasdrubal trouvent Hannibal. Les deux
+  armées carthaginoises peuvent enfin agir de concert et Rome doit négocier une
+  paix qui brise sa domination sur la Méditerranée occidentale.
+date_divergence: '-0207'
+precision_date: annee
+lieux_divergence:
+  - nom: Tarente, Italie
+    latitude: 40.4644
+    longitude: 17.2470
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 207 av. J.-C., Hasdrubal Barca a franchi les Alpes pour rejoindre son frère
+  Hannibal. Il envoie quatre cavaliers gaulois et deux Numides porter à Hannibal
+  une lettre indiquant le lieu prévu de leur jonction. Les six hommes traversent
+  presque toute l’Italie ennemie, atteignent le Sud, puis se perdent en cherchant
+  Hannibal et sont capturés près de Tarente. Les Romains lisent les lettres. Le
+  consul Caius Claudius Nero comprend le danger, quitte secrètement Hannibal avec
+  7 000 hommes, rejoint son collègue au nord et contribue à écraser Hasdrubal au
+  Métaure.
+
+  Dans cette branche, les six cavaliers prennent le bon embranchement.
+
+  Hannibal reçoit la lettre.
+
+  Il cesse immédiatement ses manœuvres contre Nero et remonte vers l’Ombrie.
+  Nero, qui n’a intercepté aucun courrier, ignore le rendez-vous exact et ne
+  peut risquer de détacher une partie de son armée vers le nord en laissant
+  Hannibal libre derrière lui. Hasdrubal n’affronte donc pas deux armées
+  consulaires réunies au Métaure.
+
+  Pour la première fois depuis son arrivée en Italie, Hannibal dispose d’une
+  seconde grande armée carthaginoise opérant de façon coordonnée. Rome doit
+  défendre simultanément l’Italie centrale et empêcher la jonction des deux
+  frères. Après onze années de guerre, ses alliés italiens savent désormais que
+  Carthage peut encore gagner.
+
+  La victoire punique n’a pas besoin de se terminer par Hannibal brûlant Rome.
+  Une paix négociée suffit : indépendance restaurée de plusieurs alliés italiens,
+  renoncement romain à l’Espagne et reconnaissance d’une zone d’influence
+  carthaginoise en Méditerranée occidentale.
+
+  Rome ne devient jamais la puissance qui transformera la Méditerranée en *Mare
+  Nostrum* parce que six hommes qui avaient traversé mille kilomètres ne se
+  trompent pas de route dans les derniers kilomètres.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - militaire
+    - politique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

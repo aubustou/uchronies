@@ -1,0 +1,67 @@
+schema_version: 2
+numero: '443'
+slug: drouet-ne-reconnait-pas-louis-xvi-a-sainte-menehould
+titre: Drouet ne reconnaît pas Louis XVI à Sainte-Menehould
+resume: >-
+  À Sainte-Menehould, Jean-Baptiste Drouet croit s’être trompé et laisse passer
+  la berline royale. Louis XVI atteint Montmédy : la Révolution se retrouve avec
+  deux centres de légitimité sur le territoire français.
+date_divergence: '1791-06-21'
+precision_date: jour
+lieux_divergence:
+  - nom: Sainte-Menehould, France
+    latitude: 49.0908
+    longitude: 4.8991
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 21 juin 1791, Jean-Baptiste Drouet, maître de poste à Sainte-Menehould,
+  remarque la ressemblance entre l’un des voyageurs d’une lourde berline et le
+  portrait de Louis XVI figurant sur les monnaies ou les assignats. Il part à
+  cheval, devance la voiture à Varennes et contribue directement à son arrestation.
+
+  Dans cette branche, Drouet regarde le voyageur quelques secondes et décide qu’il
+  se trompe.
+
+  Il fournit les chevaux et retourne à ses affaires.
+
+  La famille royale atteint Varennes sans alerte préalable puis gagne Montmédy,
+  où Bouillé dispose de troupes sûres. Louis XVI ne quitte pas nécessairement le
+  royaume : c’est précisément ce qui rend la situation plus dangereuse. Depuis une
+  place forte française, il affirme avoir été retenu à Paris contre son gré et
+  déclare illégales les décisions prises sous contrainte.
+
+  La Révolution possède désormais deux centres de légitimité sur le territoire
+  français : l’Assemblée à Paris et le roi protégé par une armée à la frontière.
+  Les monarchies étrangères peuvent soutenir Louis sans avoir immédiatement
+  l’apparence d’envahir la France pour restaurer un souverain émigré.
+
+  La guerre civile précède la guerre européenne.
+
+  La Révolution peut alors évoluer vers une monarchie constitutionnelle imposée
+  par compromis, être écrasée, ou au contraire se radicaliser beaucoup plus tôt.
+  Dans tous les cas, Varennes ne devient jamais le moment où une grande partie de
+  l’opinion conclut que le roi a trahi la nation.
+
+  La monarchie française survit peut-être parce qu’un maître de poste trouve
+  simplement que le gros monsieur dans la berline ne ressemble pas tant que ça au
+  portrait de l’assignat.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

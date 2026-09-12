@@ -1,0 +1,126 @@
+schema_version: 2
+numero: '100736'
+slug: henri-d-orleans-reussit-son-coup-d-alger
+titre: Henri d'Orléans réussit son coup d'Alger
+resume: >-
+  Après l’assassinat de Darlan, Henri d’Orléans réussit à imposer à Alger une
+  direction provisoire qui ne restaure pas la monarchie. Cette fonction ambiguë
+  en fait le visage de la souveraineté française jusqu’à la Libération, où la
+  question monarchique devient impossible à différer.
+date_divergence: '1942-12-24'
+precision_date: jour
+lieux_divergence:
+  - nom: Alger, Algérie
+    latitude: 36.7538
+    longitude: 3.0588
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Du 24 au 26 décembre 1942, Henri d’Orléans réussit son coup d’Alger.
+
+  Après l’assassinat de Darlan, le comte de Paris accepte enfin d’aller jusqu’au
+  bout du projet préparé autour de lui par Henri d’Astier de La Vigerie et ses
+  alliés. Profitant du flottement des autorités d’Afrique du Nord, les conjurés
+  occupent les principaux centres de décision d’Alger, neutralisent les adversaires
+  immédiats du prince et empêchent Giraud de s’imposer comme successeur de Darlan.
+
+  Henri d’Orléans commet cependant le geste qui rend l’opération viable : il ne
+  restaure pas la monarchie.
+
+  Il se présente comme chef provisoire de l’État français en guerre, garant de la
+  continuité nationale jusqu’à la libération du territoire. Il promet qu’aucune
+  forme de régime ne sera imposée sans consultation populaire. Son objectif
+  immédiat est de réunir sous son arbitrage les forces françaises : de Gaulle
+  reçoit la direction politique, Giraud conserve le commandement militaire, tandis
+  qu’Henri occupe une fonction supérieure volontairement mal définie.
+
+  Les Alliés protestent, mais Eisenhower refuse de provoquer une nouvelle crise en
+  Afrique du Nord alors que la campagne de Tunisie continue. Roosevelt ne reconnaît
+  pas formellement Henri d’Orléans mais finit par tolérer le fait accompli. Londres
+  se montre plus accommodant.
+
+  Ce qui devait n’être qu’une solution de quelques semaines dure.
+
+  Le comte de Paris accompagne progressivement la reconstruction de l’État français
+  : ralliement de l’Empire, création d’institutions provisoires, retour sur le
+  territoire métropolitain en 1944. Il devient ainsi, sans jamais avoir été
+  couronné, le visage de la continuité de l’État.
+
+  À la Libération, la France se retrouve devant une situation constitutionnelle sans
+  précédent. La République affirme qu’elle n’a jamais cessé d’exister ; les
+  partisans du prince répondent que le gouvernement d’Alger a effectivement exercé
+  la souveraineté française pendant près de deux ans.
+
+  La question du régime, que tous avaient accepté de remettre à plus tard, devient
+  alors impossible à éviter.
+notes_conception: |-
+  L’intérêt du scénario n’est pas une restauration monarchique spectaculaire en
+  décembre 1942. Une proclamation d’Henri VI à Alger entraînerait presque
+  immédiatement l’hostilité des Américains, de la majorité des résistants et d’une
+  partie de l’armée.
+
+  Le succès du coup repose au contraire sur le paradoxe suivant : Henri d’Orléans
+  ne peut espérer devenir roi qu’en refusant d’abord de l’être.
+
+  Son pouvoir doit rester juridiquement ambigu. Il peut prendre un titre comme chef
+  provisoire de l’État, président du Conseil de l’Empire ou arbitre de l’État
+  français, mais surtout pas « roi de France ». Il présente son autorité comme une
+  solution exceptionnelle née de la guerre.
+
+  Le triangle Henri–de Gaulle–Giraud est essentiel. Il permet au prince de
+  prétendre dépasser les querelles entre Français tout en utilisant les deux seuls
+  chefs disposant d’une véritable puissance politique et militaire.
+
+  De Gaulle accepte difficilement cette construction. Il peut toutefois considérer
+  qu’Henri d’Orléans vaut mieux que Giraud ou que la persistance d’un appareil
+  directement issu de Vichy. Il cherche ensuite méthodiquement à réduire le prince
+  à une fonction représentative.
+
+  Le scénario doit donc conserver une forte tension entre les deux hommes. Henri a
+  besoin de de Gaulle pour gouverner ; de Gaulle a besoin d’Henri pour accéder
+  immédiatement à Alger.
+
+  À partir de 1943, la dynamique institutionnelle devient plus importante que la
+  conspiration initiale. Le prince reçoit les ambassadeurs, visite les troupes,
+  signe les actes de souveraineté et incarne l’État à l’étranger. Chaque mois passé
+  au pouvoir augmente sa légitimité.
+
+  Il ne faut cependant pas transformer automatiquement la France en monarchie. En
+  1945, les républicains restent très puissants. Communistes, socialistes, radicaux
+  et une partie des gaullistes refusent la restauration.
+
+  La grande question de l’après-guerre devient donc : la monarchie est-elle encore
+  une restauration si le prince est déjà chef de l’État depuis 1942 ?
+
+  Un référendum constitutionnel en 1945 ou 1946 peut être extrêmement serré.
+  Plusieurs solutions deviennent possibles : IIIe République restaurée, nouvelle
+  République, monarchie parlementaire, ou compromis dans lequel Henri conserve
+  provisoirement la tête de l’État pendant qu’une Constituante travaille.
+
+  Le scénario est particulièrement intéressant si la monarchie n’est jamais
+  assurée. Henri peut même perdre le référendum et entrer dans l’histoire comme le
+  dernier chef d’État non républicain de la France contemporaine.
+
+  Le cœur du scénario doit rester le paradoxe institutionnel : un prétendant
+  royaliste sauve ses chances politiques en suspendant la question monarchique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - militaire
+  tonalites:
+    - ambigue
+relations:
+  variantes:
+    - henri-d-orleans-rate-son-coup-d-alger
+  scenarios_apparentes: []

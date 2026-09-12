@@ -1,0 +1,133 @@
+schema_version: 2
+numero: '100735'
+slug: henri-d-orleans-rate-son-coup-d-alger
+titre: Henri d'Orléans rate son coup d'Alger
+resume: >-
+  Après l’assassinat de Darlan, Henri d’Orléans tente de prendre le contrôle
+  d’Alger avec des réseaux monarchistes. Son coup échoue, mais fait du comte de
+  Paris un acteur politique dont la tentative de putsch empoisonne la Libération
+  et la IVe République naissante.
+date_divergence: '1942-12'
+precision_date: mois
+lieux_divergence:
+  - nom: Alger, Algérie
+    latitude: 36.7538
+    longitude: 3.0588
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Décembre 1942 : Henri d’Orléans tente son coup d’Alger et échoue.
+
+  Après l’assassinat de Darlan, le comte de Paris décide de profiter du vide
+  politique pour imposer une nouvelle direction à l’Afrique française du Nord.
+  Henri d’Astier et les réseaux favorables au prince tentent de reproduire à plus
+  grande échelle l’opération menée lors du débarquement allié : contrôle des
+  communications, occupation des lieux de pouvoir, neutralisation de certains
+  responsables militaires et proclamation d’une autorité provisoire.
+
+  Mais cette fois, l’effet de surprise ne suffit pas.
+
+  Giraud conserve assez d’appuis dans l’armée pour reprendre rapidement le
+  contrôle de la situation. Les autorités américaines, déjà méfiantes à l’égard
+  des intrigues politiques françaises, refusent catégoriquement qu’un prétendant
+  monarchiste transforme Alger en capitale d’un régime improvisé.
+
+  Le coup s’effondre en quelques heures ou quelques jours.
+
+  Henri d’Orléans évite toutefois l’arrestation. Pour ne pas transformer l’affaire
+  en scandale international, les Américains et Giraud acceptent qu’il retourne
+  discrètement au Maroc. Les principaux conjurés sont écartés, arrêtés ou
+  marginalisés.
+
+  Officiellement, presque rien ne s’est passé.
+
+  Mais tout le monde sait.
+
+  Lorsque de Gaulle s’impose progressivement à Alger en 1943, l’échec du prince
+  devient une arme politique. Les gaullistes dénoncent une tentative de coup de
+  force réactionnaire ; les giraudistes accusent les monarchistes d’avoir voulu
+  poignarder l’armée française au moment où elle reprenait le combat ; les
+  royalistes affirment au contraire qu’Henri d’Orléans avait tenté d’empêcher la
+  confiscation du pouvoir par deux généraux rivaux.
+
+  Le prince reste au Maroc pendant le reste de la guerre, ni tout à fait exilé ni
+  réellement libre de ses mouvements.
+
+  Puis vient la Libération.
+
+  En métropole, la révélation progressive des événements de décembre 1942 provoque
+  un chaos politique inattendu. Les résistants monarchistes présentent le comte de
+  Paris comme un homme qui avait tenté dès 1942 de réunifier la France. Ses
+  adversaires parlent de putsch.
+
+  Le retour éventuel d’Henri d’Orléans en France devient alors une crise nationale.
+notes_conception: |-
+  Ce scénario ne doit pas se limiter à « le coup rate, fin de l’histoire ». Son
+  intérêt commence réellement après l’échec.
+
+  La tentative transforme le comte de Paris en acteur politique de premier plan.
+  Historiquement, il reste relativement périphérique à la construction du pouvoir
+  d’Alger. Ici, il devient l’auteur d’un véritable coup d’État manqué. Cela change
+  totalement sa position à la Libération.
+
+  Son retour en France ne peut plus être traité comme celui d’un prétendant
+  folklorique. Il est désormais entouré d’anciens résistants, d’officiers, de
+  catholiques conservateurs, de monarchistes et éventuellement d’une partie de la
+  droite non vichyste qui voient en lui une alternative au gaullisme.
+
+  Inversement, la gauche dispose d’un argument extraordinairement puissant : Henri
+  d’Orléans a réellement essayé de prendre le pouvoir par la force. Le mot
+  « fasciste » peut être utilisé contre lui même si le projet de décembre 1942
+  n’avait rien de fasciste au sens doctrinal. Dans le climat politique de 1944-1946,
+  la nuance importe peu.
+
+  De Gaulle se trouve dans une position ambiguë. Il n’a aucune raison de favoriser
+  le prince, mais il peut également hésiter à le transformer en martyr. Une
+  interdiction brutale de retour risque de renforcer la popularité d’Henri auprès
+  de la droite et d’une partie des anciens combattants.
+
+  Le scénario doit donc produire du zbeul constitutionnel et politique plutôt
+  qu’une guerre civile : manifestations royalistes, campagnes de presse, débats sur
+  l’exil des princes, anciens résistants s’accusant mutuellement d’avoir conspiré à
+  Alger, enquêtes parlementaires sur les événements de décembre 1942. La IVe
+  République naissante doit gérer une question monarchique beaucoup plus vivante
+  que dans notre histoire.
+
+  Le comte de Paris peut exploiter son échec en construisant après 1945 une légende
+  personnelle : il n’aurait pas voulu restaurer la monarchie, mais empêcher
+  l’établissement d’une dictature militaire et remettre la souveraineté à la
+  nation. Ses adversaires produisent naturellement la légende inverse : un
+  prétendant ambitieux aurait tenté de profiter de l’assassinat de Darlan pour
+  s’emparer du pouvoir. La vérité importe moins que la bataille mémorielle.
+
+  Il faut surtout éviter que cet échec débouche automatiquement sur une restauration
+  quelques années plus tard. Au contraire, le coup manqué peut durablement empoisonner
+  la question monarchique. Une possibilité particulièrement intéressante est que la
+  querelle autour d’Henri d’Orléans contribue à fracturer la droite française après
+  1945 : gaullistes, démocrates-chrétiens, conservateurs républicains et monarchistes
+  deviennent incapables de présenter un front commun.
+
+  Le paradoxe final peut alors être exactement inverse du premier scénario : en
+  tentant de restaurer ses chances politiques en 1942, Henri d’Orléans détruit peut-
+  être toute possibilité sérieuse de restauration monarchique, mais rend la monarchie
+  beaucoup plus présente dans la vie politique française.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - militaire
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,62 @@
+schema_version: 2
+numero: '100732'
+slug: il-fait-meilleur-temps-dans-le-pacifique-les-5-et-6-decembre-1941
+titre: Il fait meilleur temps dans le Pacifique les 5 et 6 décembre 1941
+resume: >-
+  Une mer calme ramène l’Enterprise à Pearl Harbor avant l’attaque japonaise. Le
+  porte-avions est coulé ou gravement endommagé ; six mois plus tard, Midway se
+  joue avec une force américaine réduite.
+date_divergence: '1941-12-05'
+precision_date: jour
+lieux_divergence:
+  - nom: Pearl Harbor, États-Unis
+    latitude: 21.3069
+    longitude: -157.8583
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le porte-avions américain *Enterprise* devait rentrer à Pearl Harbor le 6
+  décembre 1941 après avoir livré des chasseurs à Wake. Une forte mer les 5 et 6
+  décembre retarde son retour jusqu’au matin du 7 ; il se trouve encore à environ
+  200 milles à l’ouest d’Oahu lorsque les Japonais attaquent.
+
+  Dans cette branche, le Pacifique est calme.
+
+  L’*Enterprise* entre à Pearl Harbor dans l’après-midi du 6 décembre. Une partie
+  de ses avions est à terre, ses équipages profitent de l’escale et le bâtiment se
+  trouve exactement là où les Japonais espéraient depuis le début trouver les
+  porte-avions américains.
+
+  Le 7 décembre, l’attaque ne frappe donc plus seulement des cuirassés vieillissants.
+  L’un des trois grands porte-avions américains du Pacifique est coulé ou gravement
+  endommagé dans le port.
+
+  La conséquence apparaît six mois plus tard. L’*Enterprise* ne participe ni aux
+  raids du début de guerre ni, surtout, à Midway. Lorsque les Japonais avancent sur
+  l’atoll, Nimitz ne dispose plus de trois porte-avions mais de deux, dont le
+  *Yorktown* réparé à la hâte.
+
+  La bataille peut alors tourner dans l’autre sens sans modifier un seul plan
+  japonais.
+
+  Pearl Harbor devient la victoire stratégique que Yamamoto espérait parce que la
+  mer est simplement moins mauvaise pendant deux jours.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - militaire
+    - politique
+  tonalites:
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

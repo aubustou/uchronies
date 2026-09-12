@@ -1,0 +1,66 @@
+schema_version: 2
+numero: '250'
+slug: andronikos-doukas-ne-provoque-pas-la-debandade-de-manzikert
+titre: Andronikos Doukas ne provoque pas la débandade de Manzikert
+resume: >-
+  À Manzikert, Andronikos Doukas couvre la retraite de Romain IV au lieu de
+  transformer une défaite militaire en catastrophe politique. L’Empire conserve
+  son Anatolie et peut survivre parce qu’il ne s’effondre pas de l’intérieur.
+date_divergence: '1071-08-26'
+precision_date: jour
+lieux_divergence:
+  - nom: Malazgirt, Turquie
+    latitude: 39.1467
+    longitude: 42.5350
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 26 août 1071, Romain IV Diogène ordonne à son armée de se replier vers son
+  camp après une journée de combat contre les Seldjoukides d’Alp Arslan. Le
+  mouvement se désorganise. La tradition historiographique attribue à Andronikos
+  Doukas, chef de l’arrière-garde et membre d’une famille hostile à l’empereur,
+  l’abandon du champ de bataille et la propagation de la nouvelle de la défaite ou
+  de la mort de Romain. Les historiens modernes insistent toutefois sur le fait
+  que Manzikert n’anéantit pas l’armée byzantine : la catastrophe décisive est
+  surtout politique.
+
+  Dans cette branche, Doukas déteste toujours Romain IV. Il juge simplement
+  qu’une trahison en pleine bataille est trop dangereuse.
+
+  Lorsque l’ordre de retraite arrive, son arrière-garde reste en place et couvre
+  le centre impérial. Le repli demeure difficile, plusieurs unités sont battues,
+  mais l’armée ne se transforme pas en foule. Romain IV n’est pas encerclé et ne
+  tombe pas aux mains d’Alp Arslan.
+
+  Le résultat militaire peut même rester médiocre. L’essentiel est ailleurs :
+  l’empereur rentre vivant et libre à Constantinople avec une armée encore
+  constituée. Les Doukai ne peuvent exploiter sa captivité pour le déposer
+  immédiatement. Il n’y a donc pas la même succession de guerre civile, de
+  confiscations militaires et d’appels aux mercenaires turcs qui, dans les années
+  suivantes, ouvre l’intérieur de l’Anatolie aux bandes seldjoukides.
+
+  Les Turcs continuent d’exister, de combattre et de s’installer sur certaines
+  frontières. Mais l’Anatolie ne s’effondre pas politiquement en quelques années.
+  L’Empire conserve son principal réservoir fiscal, humain et militaire.
+
+  Rome peut dès lors survivre encore neuf siècles non parce qu’elle gagne
+  Manzikert, mais parce qu’elle réussit simplement sa retraite.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - militaire
+    - politique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

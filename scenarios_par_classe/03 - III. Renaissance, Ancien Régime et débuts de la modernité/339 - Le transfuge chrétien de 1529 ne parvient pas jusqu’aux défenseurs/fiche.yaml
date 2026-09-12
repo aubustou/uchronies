@@ -1,0 +1,66 @@
+schema_version: 2
+numero: '339'
+slug: le-transfuge-chretien-de-1529-ne-parvient-pas-jusqu-aux-defenseurs
+titre: Le transfuge chrétien de 1529 ne parvient pas jusqu’aux défenseurs
+resume: >-
+  Un mineur chrétien n’atteint pas les défenseurs de Vienne. Les contre-mines
+  viennoises échouent, une brèche s’ouvre près de la porte de Carinthie et les
+  Ottomans prennent la capitale autrichienne.
+date_divergence: '1529-09'
+precision_date: mois
+lieux_divergence:
+  - nom: Vienne, Autriche
+    latitude: 48.2082
+    longitude: 16.3738
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Au début du siège de Vienne de 1529, les Ottomans utilisent intensivement les
+  mines pour ouvrir des brèches sous les murailles. Selon le récit traditionnel,
+  un mineur chrétien échappé des lignes ottomanes avertit les défenseurs que le
+  bombardement sert notamment à masquer le bruit des travaux de sape vers la porte
+  de Carinthie. Les Viennois organisent alors systématiquement leur contre-mine.
+
+  Dans cette branche, le transfuge est repris avant d’atteindre les lignes
+  autrichiennes.
+
+  Les défenseurs savent évidemment que les Ottomans peuvent miner les murailles,
+  mais ils ne connaissent ni l’intensité de l’effort ni son principal secteur.
+  Plusieurs galeries restent donc intactes assez longtemps pour recevoir leur
+  poudre.
+
+  Une explosion plus importante que dans notre histoire ouvre une véritable brèche
+  près de la porte de Carinthie. Les janissaires ne doivent plus s’engouffrer dans
+  un passage étroit immédiatement dominé par les piquiers : ils peuvent engager
+  plusieurs centaines d’hommes simultanément.
+
+  Vienne tombe après deux jours de combats de rues.
+
+  Soliman n’a pas pour autant conquis l’Autriche. Son armée est épuisée, l’hiver
+  approche et ses lignes de ravitaillement restent immenses. Mais Ferdinand perd
+  sa capitale et doit reconstituer son pouvoir autour de Prague, Linz ou
+  Presbourg. La frontière politique et religieuse de l’Europe centrale se déplace
+  brutalement.
+
+  Le cliché « les Ottomans prennent Vienne » naît d’un homme qui ne réussit pas à
+  franchir quelques centaines de mètres entre deux tranchées.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - militaire
+    - politique
+    - religieuse
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
