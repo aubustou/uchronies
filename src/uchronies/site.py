@@ -1445,7 +1445,7 @@ def copie_jaquettes(uchronies: list[Uchronie], sortie: Path, jaquettes_defaut_di
 
 
 def copie_portraits(personnages: dict[str, Personnage], sortie: Path) -> dict[str, JaquettePubliee]:
-    """Publie en WebP les portraits déposés dans les dossiers de personnages."""
+    """Publie en WebP les portraits des personnages auxquels le site donne une page."""
     dossier_portraits = sortie / "assets" / "portraits"
     dossier_portraits.mkdir(exist_ok=True)
     noms_attendus: set[str] = set()
@@ -1516,6 +1516,7 @@ class Rendu:
         personnages: dict[str, Personnage] | None = None,
         intros_jaquette: dict[str, JaquettePubliee] | None = None,
         portraits: dict[str, JaquettePubliee] | None = None,
+        personnages_publies: set[str] | None = None,
     ) -> None:
         self.jaquettes = jaquettes
         self.motifs = motifs
@@ -1524,6 +1525,7 @@ class Rendu:
         self.personnages = personnages or {}
         self.intros_jaquette = intros_jaquette or {}
         self.portraits = portraits or {}
+        self.personnages_publies = personnages_publies
 
     def libelle_motif(self, motif: str) -> str:
         return libelle_motif(motif, self.motifs)
@@ -1586,8 +1588,18 @@ class Rendu:
     def lien_personnage(self, personnage: Personnage) -> str:
         return f"{self.prefixe}{PERSONNAGES_DIRNAME}/{personnage.slug}.html"
 
+    def est_publie(self, personnage: Personnage) -> bool:
+        """Dit si le personnage reçoit une page : seul le catalogue en obtient une."""
+        return self.personnages_publies is None or personnage.slug in self.personnages_publies
+
     def personnage_html(self, personnage: Personnage) -> str:
-        """Rend un personnage, lié à la page que le corpus lui consacre."""
+        """Rend un personnage, lié à sa page lorsque le site lui en publie une.
+
+        Une fiche que le catalogue écarte ne paraît nulle part : son nom se lit
+        alors comme celui d'un figurant de `personnages_libres`.
+        """
+        if not self.est_publie(personnage):
+            return html.escape(personnage.nom)
         return f'<a class="personnage-lien" href="{self.lien_personnage(personnage)}">{html.escape(personnage.nom)}</a>'
 
     def badge_niveau(self, uchronie: Uchronie) -> str:
@@ -2156,7 +2168,7 @@ Prémisse de départ
 3. Respecte les vocabulaires fermés du schéma : `source_idee.type` et son `support`, `publication.format`, `publication.statut`, `publication.niveau_editorial`, puis `classement.plausibilite`, `classement.echelle`, `classement.dominantes` et `classement.tonalites`. Si aucune autre origine n'est connue, `source_idee` vaut `type: originale` avec `auteur: moi`.
 4. Le `resume` et la `premisse_complete` doivent décrire le scénario réellement écrit, et non l'intention de départ. Relis le texte avant de les rédiger. Le résumé reste bref et précis : la divergence, puis sa conséquence principale.
 5. Détermine le véritable point de divergence — celui du chapitre I — et non la date où se déroule l'essentiel du récit. Vérifie-la lorsqu'il s'agit d'un fait réel. Utilise la date ISO la plus précise qui soit certaine, `AAAA`, `AAAA-MM` ou `AAAA-MM-JJ`, avec une année négative comme `-0052` pour 52 av. J.-C., et accorde `precision_date` : `annee`, `mois` ou `jour`. N'invente jamais un jour ni un mois.
-6. Ajoute un ou plusieurs `lieux_divergence` : le lieu exact, ou le plus représentatif, de l'événement divergent. Chaque entrée porte `nom`, `latitude` et `longitude` en degrés décimaux vérifiés, la latitude entre -90 et 90 et la longitude entre -180 et 180 ; `commune` et `pays` restent facultatifs. N'utilise pas un lieu vague quand un lieu précis est identifiable. Renseigne les personnes décisives du récit. Chacune se cite dans `entites.personnages` par le slug d'un dossier `personnages/<slug>/` : crée ou réemploie sa fiche, avec `schema_version: 1`, `slug`, `nom`, `fictif`, la `qualite` en une ligne d'au plus 100 caractères, `naissance` et `mort` si elles sont sûres, les `alias` qui la désignent ailleurs, le `nom_de_tri` sous lequel l'index doit la ranger lorsque ce n'est pas son nom affiché, et `liens.wikipedia` pour une personne réelle connue. Un personnage inventé qui décalque une figure réelle ou une autre fiche déclare `inspire_de`. L'index ne retient un personnage fictif que s'il est une incarnation ou apparaît dans au moins deux scénarios ; sa fiche peut néanmoins rester liée depuis un unique scénario. Deux fiches ne peuvent pas renvoyer au même article Wikipédia : c'est le même personnage, à fusionner en gardant l'autre libellé en `alias`. Un portrait se dépose sous `portrait.png`, `portrait.jpg` ou `portrait.webp` dans le dossier du personnage, avec sa provenance dans `credit_portrait` ; ne publie une photographie que si sa licence le permet. Les figurants d'un seul récit restent dans `entites.personnages_libres` sous leur nom affiché — mais un figurant cité par deux scénarios doit devenir une fiche, sans quoi `uchronies-verifier` échoue.
+6. Ajoute un ou plusieurs `lieux_divergence` : le lieu exact, ou le plus représentatif, de l'événement divergent. Chaque entrée porte `nom`, `latitude` et `longitude` en degrés décimaux vérifiés, la latitude entre -90 et 90 et la longitude entre -180 et 180 ; `commune` et `pays` restent facultatifs. N'utilise pas un lieu vague quand un lieu précis est identifiable. Renseigne les personnes décisives du récit. Chacune se cite dans `entites.personnages` par le slug d'un dossier `personnages/<slug>/` : crée ou réemploie sa fiche, avec `schema_version: 1`, `slug`, `nom`, `fictif`, la `qualite` en une ligne d'au plus 100 caractères, `naissance` et `mort` si elles sont sûres, les `alias` qui la désignent ailleurs, le `nom_de_tri` sous lequel l'index doit la ranger lorsque ce n'est pas son nom affiché, et `liens.wikipedia` pour une personne réelle connue. Un personnage inventé qui décalque une figure réelle ou une autre fiche déclare `inspire_de`. Le site ne publie un personnage fictif que s'il est une incarnation ou apparaît dans au moins deux scénarios ; sinon son dossier reste dans le dépôt sans page ni lien, et la fiche du scénario affiche son nom en clair. Deux fiches ne peuvent pas renvoyer au même article Wikipédia : c'est le même personnage, à fusionner en gardant l'autre libellé en `alias`. Un portrait se dépose sous `portrait.png`, `portrait.jpg` ou `portrait.webp` dans le dossier du personnage, avec sa provenance dans `credit_portrait` ; ne publie une photographie que si sa licence le permet. Les figurants d'un seul récit restent dans `entites.personnages_libres` sous leur nom affiché — mais un figurant cité par deux scénarios doit devenir une fiche, sans quoi `uchronies-verifier` échoue.
 7. Renseigne `classement` d'après le texte : la plausibilité, l'échelle, les dominantes et les tonalités que le scénario porte effectivement, pas celles qu'on aurait aimé lui donner.
 8. Ne promeus pas la fiche sans décision éditoriale explicite. En `bibliotheque` ou en `canon`, le bloc `editorial` est obligatoire : `question_centrale`, `singularite`, et des `motifs` pris parmi les identifiants déclarés dans `motifs.yaml` — n'en invente aucun, un motif inconnu fait échouer la vérification et la génération. `conflit_structurant` est vivement recommandé. Si la fiche est `a_revoir`, renseigne son bloc `revision` avec sa `categorie`, `format` ou `developpement`, et ses `problemes`.
 9. Relie la fiche au corpus. `relations.variantes` est directionnel : une variante pointe vers son scénario canonique. `relations.scenarios_apparentes` est réciproque : le lien se déclare dans les deux fiches. Les proximités éditoriales ordinaires se déclarent dans `editorial.motifs`, avec un identifiant présent dans `motifs.yaml`.
@@ -2427,12 +2439,13 @@ def portee_par_personnage(
 def personnages_du_catalogue(
     personnages: dict[str, Personnage], apparitions: dict[str, list[Uchronie]]
 ) -> dict[str, Personnage]:
-    """Retient les personnages que l'index public a vocation à présenter.
+    """Retient les personnages que le site publie.
 
     Les figures historiques appartiennent toujours au catalogue. Une création
     fictive n'y entre que si elle est une incarnation déclarée ou si elle
-    traverse au moins deux scénarios ; une fiche locale peut néanmoins rester
-    utile à un unique récit et demeure alors accessible depuis sa fiche.
+    traverse au moins deux scénarios. Les autres gardent leur dossier dans le
+    dépôt — le scénario en a besoin — mais ne reçoivent ni page ni lien : leur
+    nom se lit en clair dans la fiche qui les cite.
     """
     return {
         slug: personnage
@@ -2546,10 +2559,9 @@ def chips_ordre_personnages() -> str:
 
 
 def page_index_personnages(
-    rendu: Rendu, personnages: dict[str, Personnage], apparitions: dict[str, list[Uchronie]]
+    rendu: Rendu, catalogue: dict[str, Personnage], apparitions: dict[str, list[Uchronie]]
 ) -> str:
-    """Assemble l'index alphabétique des personnages documentés du corpus."""
-    catalogue = personnages_du_catalogue(personnages, apparitions)
+    """Assemble l'index alphabétique des personnages que le site publie."""
     ordonnes = sorted(catalogue.values(), key=lambda item: unicodedata.normalize("NFD", item.cle_de_tri).casefold())
     par_initiale: dict[str, list[Personnage]] = {}
     for personnage in ordonnes:
@@ -2568,7 +2580,7 @@ def page_index_personnages(
     return f"""<section class="hero">
 <p class="surtitre">Qui traverse les divergences</p>
 <h1>Personnages</h1>
-<p class="intro">Les personnes réelles, ainsi que les personnages fictifs qui sont des incarnations ou traversent au moins deux scénarios. Les autres fiches fictives restent accessibles depuis leur scénario.</p>
+<p class="intro">Les personnes réelles, ainsi que les personnages fictifs qui sont des incarnations ou traversent au moins deux scénarios. Les autres ne sont pas publiés : leur scénario les cite sous leur seul nom.</p>
 <div class="chiffres"><span><strong>{len(catalogue)}</strong>personnages</span><span><strong>{documentes}</strong>liés à Wikipédia</span><span><strong>{inventes}</strong>inventés</span></div>
 </section>
 <section class="section" id="index-personnages"><div class="section-tete"><h2>Index des personnages</h2><p>Chaque fiche mène aux scénarios où le personnage apparaît.</p><span class="compteur">{len(catalogue)} personnages</span></div>
@@ -2688,10 +2700,14 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
     if not classes:
         raise RuntimeError("Aucune classe n'a été trouvée.")
     sortie.mkdir(parents=True, exist_ok=True)
+    apparitions = apparitions_par_personnage(uchronies)
+    incarnations = incarnations_par_personnage(personnages)
+    portee = portee_par_personnage(personnages, apparitions, incarnations)
+    catalogue = personnages_du_catalogue(personnages, portee)
     version_assets = ecrit_ressources(sortie, ressources_source_dir)
     jaquettes = copie_jaquettes(uchronies, sortie, jaquettes_defaut_dir)
     intros_jaquette = copie_intros_jaquette(uchronies, sortie)
-    portraits = copie_portraits(personnages, sortie)
+    portraits = copie_portraits(catalogue, sortie)
     couvertures_parcours = copie_couvertures_parcours(vocabulaire_motifs, sortie, couvertures_parcours_source_dir)
     jaquette_accueil = next(
         (uchronie for uchronie in uchronies if jaquette_partageable(uchronie, jaquettes_defaut_dir)), None
@@ -2711,13 +2727,17 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
     pages_parcours = sortie / "parcours"
     nettoie_pages(pages_parcours, {slugifie(motif) for motif in motifs})
     pages_personnages = sortie / PERSONNAGES_DIRNAME
-    nettoie_pages(pages_personnages, set(personnages))
-    apparitions = apparitions_par_personnage(uchronies)
-    incarnations = incarnations_par_personnage(personnages)
-    portee = portee_par_personnage(personnages, apparitions, incarnations)
+    nettoie_pages(pages_personnages, set(catalogue))
 
     rendu_fiche = Rendu(
-        jaquettes, vocabulaire_motifs, couvertures_parcours, "../", personnages, intros_jaquette, portraits
+        jaquettes,
+        vocabulaire_motifs,
+        couvertures_parcours,
+        "../",
+        personnages,
+        intros_jaquette,
+        portraits,
+        set(catalogue),
     )
     for uchronie in uchronies:
         (pages / f"{uchronie.slug}.html").write_text(
@@ -2770,7 +2790,7 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
             encoding="utf-8",
         )
 
-    for slug, personnage in sorted(personnages.items()):
+    for slug, personnage in sorted(catalogue.items()):
         membres = apparitions.get(slug, [])
         (pages_personnages / f"{slug}.html").write_text(
             page_html(
@@ -2787,7 +2807,12 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
         )
 
     rendu_accueil = Rendu(
-        jaquettes, vocabulaire_motifs, couvertures_parcours, personnages=personnages, portraits=portraits
+        jaquettes,
+        vocabulaire_motifs,
+        couvertures_parcours,
+        personnages=personnages,
+        portraits=portraits,
+        personnages_publies=set(catalogue),
     )
     (sortie / "index.html").write_text(
         page_html(
@@ -2805,7 +2830,7 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
     (sortie / "personnages.html").write_text(
         page_html(
             "Personnages",
-            page_index_personnages(rendu_accueil, personnages, portee),
+            page_index_personnages(rendu_accueil, catalogue, portee),
             "Les personnes réelles et les figures inventées auxquelles l’atlas des uchronies consacre une fiche.",
             "personnages.html",
             None,

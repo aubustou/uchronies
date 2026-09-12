@@ -1016,8 +1016,8 @@ fictif: false
         self.assertIn('data-libelle="personnage(s)"', index)
         self.assertIn("<h3>V</h3>", index)
 
-    def test_l_index_masque_le_fictif_isole_et_garde_le_fictif_recurrent(self) -> None:
-        """Une fiche fictive locale reste liée au scénario, sans gonfler l'index."""
+    def test_le_site_ne_publie_pas_le_fictif_isole_et_garde_le_fictif_recurrent(self) -> None:
+        """Une fiche fictive locale n'est pas publiée : son scénario la cite sous son seul nom."""
         fictif = self.racine / "personnages" / "figurant-fictif"
         fictif.mkdir()
         (fictif / "fiche.yaml").write_text(
@@ -1041,7 +1041,10 @@ fictif: true
             page = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
 
             self.assertNotIn("Figurant fictif", index)
-            self.assertIn('href="../personnages/figurant-fictif.html">Figurant fictif</a>', page)
+            self.assertFalse((sortie / "personnages" / "figurant-fictif.html").exists())
+            self.assertNotIn("personnages/figurant-fictif.html", page)
+            self.assertIn('<span class="fait-cle">Personnages</span>', page)
+            self.assertIn("· Figurant fictif ·", page)
 
             autre = self.source / "01 - Antiquité" / "102 - Second scénario"
             autre.mkdir()
@@ -1055,8 +1058,14 @@ fictif: true
             self.genere(sortie)
             index = (sortie / "personnages.html").read_text(encoding="utf-8")
 
+            page = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            publiee = (sortie / "personnages" / "figurant-fictif.html").exists()
+
         self.assertIn('href="personnages/figurant-fictif.html"', index)
         self.assertIn("2 scénarios", index)
+        # Le second scénario lui vaut sa page : la fiche du premier la lie de nouveau.
+        self.assertTrue(publiee)
+        self.assertIn('href="../personnages/figurant-fictif.html">Figurant fictif</a>', page)
 
     def test_une_figure_rassemble_les_scenarios_de_ses_decalques(self) -> None:
         """`inspire_de` est directionnel, mais la figure d'origine montre sa descendance."""
@@ -1152,6 +1161,31 @@ inspire_de: vercingetorix
             page = (sortie / "personnages" / "jules-cesar.html").read_text(encoding="utf-8")
 
         self.assertIn('alt="Portrait d’Auguste"', page)
+
+    def test_le_portrait_d_un_fictif_isole_n_est_pas_publie(self) -> None:
+        """Une fiche que le site ne publie pas n'expose pas non plus son image."""
+        fictif = self.racine / "personnages" / "figurant-fictif"
+        fictif.mkdir()
+        (fictif / "fiche.yaml").write_text(
+            """schema_version: 1
+slug: figurant-fictif
+nom: Figurant fictif
+fictif: true
+""",
+            encoding="utf-8",
+        )
+        self._depose_portrait("figurant-fictif")
+        fiche = self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml"
+        fiche.write_text(
+            fiche.read_text(encoding="utf-8").replace('"jules-cesar"', '"jules-cesar", "figurant-fictif"'),
+            encoding="utf-8",
+        )
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+
+            self.assertFalse((sortie / "assets" / "portraits" / "figurant-fictif.webp").exists())
 
     def test_un_personnage_sans_portrait_garde_une_carte_sans_visuel(self) -> None:
         """L'index reste homogène quand un personnage n'a pas encore d'image."""

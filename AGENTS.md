@@ -125,7 +125,11 @@ republishes as WebP; one directory per character is what keeps parallel
 branches from colliding on a shared referential. A fiche cites them by slug in
 `entites.personnages`, and keeps one-off walk-ons as plain names in
 `entites.personnages_libres`; a plain name cited by two scenarios fails the
-verifier and must become a character sheet. The contract is
+verifier and must become a character sheet. The site only publishes a page for
+a real person, for a fictive character declared as an incarnation, or for a
+fictive character carried by at least two scenarios: every other sheet keeps
+its directory but gets no page, and the scenario citing it shows its name in
+plain text. The contract is
 [schemas/personnage.schema.json](schemas/personnage.schema.json).
 
 Motifs live in `motifs.yaml`. A motif may carry an ordered `selection` whose

@@ -364,8 +364,11 @@ notice rédigée, dans le même sous-ensemble Markdown que les scénarios.
 
 L'index `personnages.html` retient toutes les personnes réelles, mais un
 personnage fictif n'y paraît que s'il est une incarnation (`inspire_de`) ou s'il
-est cité dans au moins deux scénarios. Sa fiche peut rester dans le dépôt et sa
-page reste liée depuis le scénario qui l'emploie, sans encombrer l'index.
+est cité dans au moins deux scénarios. Ce filtre commande toute la publication,
+et pas seulement l'index : une fiche écartée garde son dossier dans le dépôt —
+le scénario en a besoin pour citer le personnage — mais le site ne lui donne ni
+page, ni portrait publié, ni lien. Le scénario qui l'emploie affiche alors son
+nom en clair, comme un figurant de `personnages_libres`.
 
 Un portrait s'ajoute en déposant un fichier `portrait.png`, `portrait.jpg` ou
 `portrait.webp` dans le dossier — rien à déclarer dans la fiche. Le générateur
