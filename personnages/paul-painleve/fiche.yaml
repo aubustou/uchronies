@@ -6,5 +6,7 @@ nom_de_tri: Painlevé, Paul
 qualite: Mathématicien et homme d’État français
 naissance: '1863-12-05'
 mort: '1933-10-29'
+credit_portrait: Auteur inconnu, domaine public, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paul_Painlev%C3%A9_01.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Paul_Painlevé
+  wikidata: Q315434

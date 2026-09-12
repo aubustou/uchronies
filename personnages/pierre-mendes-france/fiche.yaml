@@ -4,7 +4,9 @@ nom: Pierre Mendès France
 fictif: false
 nom_de_tri: Mendès France, Pierre
 qualite: Homme d’État français, président du Conseil
-naissance: '1907'
-mort: '1982'
+naissance: '1907-01-11'
+mort: '1982-10-18'
+credit_portrait: Agence de presse Mondial Photo-Presse, domaine public, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pierre_Mend%C3%A8s-France_1932.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Pierre_Mendès_France
+  wikidata: Q314265

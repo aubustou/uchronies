@@ -5,3 +5,7 @@ fictif: false
 nom_de_tri: Vallée, Jacques
 qualite: Informaticien et essayiste français
 naissance: '1939-09-24'
+credit_portrait: Christopher Michel, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jacques_Vall%C3%A9e_by_Christopher_Michel_12112024_4.jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_Vallée
+  wikidata: Q92635

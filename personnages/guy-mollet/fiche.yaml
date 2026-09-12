@@ -4,7 +4,9 @@ nom: Guy Mollet
 fictif: false
 nom_de_tri: Mollet, Guy
 qualite: Homme politique socialiste français, président du Conseil
-naissance: '1905'
+naissance: '1905-12-31'
 mort: '1975-10-03'
+credit_portrait: Photographe anonyme, Anefo, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Guy_Mollet_1956.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Guy_Mollet
+  wikidata: Q314006
