@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "242",
+  "slug": "le-conseil-de-la-terre-obtient-la-bourse",
+  "titre": "Le Conseil de la Terre obtient la bourse",
+  "resume": "En 1419, il reçoit aussi la fiscalité.",
+  "date_divergence": "1419",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "En 1419, il reçoit aussi la fiscalité.\n\nConception : institution représentative dotée d’un vrai budget.",
+  "notes_conception": "institution représentative dotée d’un vrai budget.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "II",
+    "periode": "Moyen Âge",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

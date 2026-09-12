@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "548",
+  "slug": "le-depot-est-ici",
+  "titre": "Le dépôt est ici",
+  "resume": "Le PO installe à Saint-Germain le dépôt nécessaire aux rampes ferroviaires.",
+  "date_divergence": "1890",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Le PO installe à Saint-Germain le dépôt nécessaire aux rampes ferroviaires.\n\nConception : bourg cheminot de plusieurs milliers d’habitants.",
+  "notes_conception": "bourg cheminot de plusieurs milliers d’habitants.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "532",
+  "slug": "pas-de-guerre-des-boers",
+  "titre": "Pas de guerre des Boers",
+  "resume": "Londres et Pretoria trouvent un compromis.",
+  "date_divergence": "1899",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Londres et Pretoria trouvent un compromis.\n\nConception : fédération sud-africaine négociée ; identité afrikaner sans traumatisme des camps et de la défaite.",
+  "notes_conception": "fédération sud-africaine négociée ; identité afrikaner sans traumatisme des camps et de la défaite.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "857",
+  "slug": "lafarge-melange-lui-meme-son-huile",
+  "titre": "Lafarge mélange lui-même son huile",
+  "resume": "Minerva décroche très tôt un gros marché automobile ou sportif.",
+  "date_divergence": "1950",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Minerva décroche très tôt un gros marché automobile ou sportif.\n\nConception : l’entreprise devient un grand groupe de lubrifiants, avec centre de recherche à Meuzac.",
+  "notes_conception": "l’entreprise devient un grand groupe de lubrifiants, avec centre de recherche à Meuzac.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "622",
+  "slug": "ugyen-wangchuck-devient-mediateur-permanent",
+  "titre": "Ugyen Wangchuck devient médiateur permanent",
+  "resume": "Sa fonction de 1904 est institutionnalisée.",
+  "date_divergence": "1904",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Sa fonction de 1904 est institutionnalisée.\n\nConception : Bhoutan-Suisse de l’Himalaya.",
+  "notes_conception": "Bhoutan-Suisse de l’Himalaya.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VI",
+    "periode": "La route vers la Grande Guerre",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

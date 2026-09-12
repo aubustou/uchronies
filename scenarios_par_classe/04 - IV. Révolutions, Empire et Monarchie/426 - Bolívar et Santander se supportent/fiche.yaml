@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "426",
+  "slug": "bolivar-et-santander-se-supportent",
+  "titre": "Bolívar et Santander se supportent",
+  "resume": "Ocaña débouche sur un compromis fédéral.",
+  "date_divergence": "1828",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Ocaña débouche sur un compromis fédéral.\n\nConception : Grande-Colombie durable ; Bogotá capitale d’une puissance andino-caribéenne.",
+  "notes_conception": "Grande-Colombie durable ; Bogotá capitale d’une puissance andino-caribéenne.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "IV",
+    "periode": "Révolutions, Empire et Monarchie",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

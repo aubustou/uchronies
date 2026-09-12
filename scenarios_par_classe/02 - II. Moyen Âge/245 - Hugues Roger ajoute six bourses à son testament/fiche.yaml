@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "245",
+  "slug": "hugues-roger-ajoute-six-bourses-a-son-testament",
+  "titre": "Hugues Roger ajoute six bourses à son testament",
+  "resume": "La collégiale de 1364 entretient aussi de jeunes écoliers.",
+  "date_divergence": "1364",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "La collégiale de 1364 entretient aussi de jeunes écoliers.\n\nConception : école médiévale devenue lycée puis institution ancienne renommée.",
+  "notes_conception": "école médiévale devenue lycée puis institution ancienne renommée.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "II",
+    "periode": "Moyen Âge",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

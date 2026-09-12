@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "917",
+  "slug": "le-vrai-discours-du-rubicon",
+  "titre": "Le vrai discours du Rubicon",
+  "resume": "Botha annonce réellement la grande réforme attendue en 1985.",
+  "date_divergence": "1985",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Botha annonce réellement la grande réforme attendue en 1985.\n\nConception : négociations et fin de l’apartheid cinq ou six ans plus tôt.",
+  "notes_conception": "négociations et fin de l’apartheid cinq ou six ans plus tôt.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "IX",
+  "periode": "La France des années 1980",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

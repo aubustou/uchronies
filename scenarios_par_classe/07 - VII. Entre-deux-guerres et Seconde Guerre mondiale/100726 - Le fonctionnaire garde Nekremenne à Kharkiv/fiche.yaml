@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "100726",
+  "slug": "le-fonctionnaire-garde-nekremenne-a-kharkiv",
+  "titre": "Le fonctionnaire garde Nekremenne à Kharkiv",
+  "resume": "Le redécoupage soviétique de 1923 rattache la zone à Izium plutôt qu’au Donbass administratif.",
+  "date_divergence": "1923",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Le redécoupage soviétique de 1923 rattache la zone à Izium plutôt qu’au Donbass administratif.\n\nConception : même village, mais un siècle d’administration, routes et identité régionale tournés vers Kharkiv.",
+  "notes_conception": "même village, mais un siècle d’administration, routes et identité régionale tournés vers Kharkiv.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

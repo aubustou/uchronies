@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "526",
+  "slug": "le-xive-amendement-signifie-ce-quil-dit",
+  "titre": "Le XIVe amendement signifie ce qu’il dit",
+  "resume": "La Cour suprême interprète très largement les *Privileges or Immunities* dès les années 1870.",
+  "date_divergence": "1870",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "La Cour suprême interprète très largement les *Privileges or Immunities* dès les années 1870.\n\nConception : gouvernement fédéral protecteur des droits civiques plusieurs générations plus tôt.",
+  "notes_conception": "gouvernement fédéral protecteur des droits civiques plusieurs générations plus tôt.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

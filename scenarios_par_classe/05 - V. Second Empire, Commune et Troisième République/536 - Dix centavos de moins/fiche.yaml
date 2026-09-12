@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "536",
+  "slug": "dix-centavos-de-moins",
+  "titre": "Dix centavos de moins",
+  "resume": "La taxe sur le salpêtre d’Antofagasta n’est pas votée en 1878.",
+  "date_divergence": "1878",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "La taxe sur le salpêtre d’Antofagasta n’est pas votée en 1878.\n\nConception : pas de guerre du Pacifique sous cette forme ; accès bolivien durable à la mer.",
+  "notes_conception": "pas de guerre du Pacifique sous cette forme ; accès bolivien durable à la mer.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

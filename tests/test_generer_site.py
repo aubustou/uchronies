@@ -24,7 +24,7 @@ from uchronies.migrer_personnages import (
     reecrit_entites,
     slugifie_nom,
 )
-from uchronies.renumerer import renomme_classe
+from uchronies.renumerer import numero_pour_position, renomme_classe
 from uchronies.site import (
     charge_personnages,
     charge_schema,
@@ -748,6 +748,12 @@ liens:
         self.assertEqual(metadata["lieux_divergence"][0]["nom"], "Paris")
         self.assertNotIn(b"\r\n", contenu)
 
+    def test_la_renumerotation_reserve_un_espace_de_debordement(self) -> None:
+        """Une classe pleine ne peut pas empiéter sur la centaine suivante."""
+        self.assertEqual(numero_pour_position(700, 100), "799")
+        self.assertEqual(numero_pour_position(700, 101), "100700")
+        self.assertEqual(numero_pour_position(700, 102), "100701")
+
     def test_les_cartes_masquees_restent_invisibles(self) -> None:
         """Le style des cartes ne doit pas annuler leur attribut HTML hidden."""
         with tempfile.TemporaryDirectory() as dossier_temporaire:
@@ -1387,6 +1393,13 @@ liens:
         }
 
         self.assertIsNone(verifie_classement_dossiers([(fiche, metadata)]))
+
+        fiche_debordement = Path("scenarios/07 - VII. Test/100700 - Test/fiche.yaml")
+        metadata_debordement: dict[str, object] = {
+            "numero": "100700",
+            "classement": {"classe": "VII", "periode": "Test"},
+        }
+        self.assertIsNone(verifie_classement_dossiers([(fiche_debordement, metadata_debordement)]))
 
         metadata["classement"] = {"classe": "IV", "periode": "Autre période"}
         with self.assertRaisesRegex(ValueError, "classement.classe doit valoir 'V'"):

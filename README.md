@@ -11,6 +11,11 @@ vide. La classe IV couvre les révolutions, l'Empire et les monarchies de la
 première moitié du XIXe siècle ; la classe V réunit le Second Empire, la
 Commune et la Troisième République.
 
+Chaque classe dispose d'abord de sa centaine habituelle (`700` à `799` pour
+la classe VII). En cas de dépassement, le numéro reçoit le préfixe `100` :
+`100700`, `100701`, etc. Cette réserve évite toute collision avec les
+centaines des classes ultérieures.
+
 | Classe | Période |
 | --- | --- |
 | `00` | Préhistoire |

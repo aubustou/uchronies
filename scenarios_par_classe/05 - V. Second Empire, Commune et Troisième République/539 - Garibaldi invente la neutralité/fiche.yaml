@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "539",
+  "slug": "garibaldi-invente-la-neutralite",
+  "titre": "Garibaldi invente la neutralité",
+  "resume": "La convention de 1849 garantit formellement l’inviolabilité du territoire.",
+  "date_divergence": "1849",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "La convention de 1849 garantit formellement l’inviolabilité du territoire.\n\nConception : Saint-Marin devient lieu européen de négociation neutre.",
+  "notes_conception": "Saint-Marin devient lieu européen de négociation neutre.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

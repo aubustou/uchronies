@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "617",
+  "slug": "le-cap-gagne-en-1910",
+  "titre": "Le Cap gagne en 1910",
+  "resume": "Le suffrage censitaire commun du Cap est étendu progressivement à l’Union.",
+  "date_divergence": "1910",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Le suffrage censitaire commun du Cap est étendu progressivement à l’Union.\n\nConception : ségrégation persistante, mais représentation noire continue ; apartheid juridique beaucoup plus difficile.",
+  "notes_conception": "ségrégation persistante, mais représentation noire continue ; apartheid juridique beaucoup plus difficile.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VI",
+    "periode": "La route vers la Grande Guerre",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

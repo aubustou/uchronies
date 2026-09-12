@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "1024",
+  "slug": "bouyssieres-reste-au-pays",
+  "titre": "Bouyssières reste au pays",
+  "resume": "Claude Bouyssières devient maire de son Montrosier natal plutôt que de développer ailleurs une politique patrimoniale et touristique.",
+  "date_divergence": "1990",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Claude Bouyssières devient maire de son Montrosier natal plutôt que de développer ailleurs une politique patrimoniale et touristique.\n\nConception : restauration, chemins, gîtes et écotourisme autour de la vallée de Bonnan ; déclin démographique enrayé.",
+  "notes_conception": "restauration, chemins, gîtes et écotourisme autour de la vallée de Bonnan ; déclin démographique enrayé.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "X",
+  "periode": "La France des années 1990",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

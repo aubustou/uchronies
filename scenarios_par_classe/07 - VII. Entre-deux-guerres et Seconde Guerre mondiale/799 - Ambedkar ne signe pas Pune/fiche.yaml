@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "799",
+  "slug": "ambedkar-ne-signe-pas-pune",
+  "titre": "Ambedkar ne signe pas Pune",
+  "resume": "Les électorats séparés pour les Dalits sont maintenus.",
+  "date_divergence": "1932",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Les électorats séparés pour les Dalits sont maintenus.\n\nConception : représentation politique dalit autonome dès l’époque coloniale et après l’indépendance.",
+  "notes_conception": "représentation politique dalit autonome dès l’époque coloniale et après l’indépendance.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

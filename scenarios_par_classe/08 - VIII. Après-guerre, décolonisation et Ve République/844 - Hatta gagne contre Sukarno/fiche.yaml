@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "844",
+  "slug": "hatta-gagne-contre-sukarno",
+  "titre": "Hatta gagne contre Sukarno",
+  "resume": "Régime parlementaire et très décentralisé maintenu.",
+  "date_divergence": "1957",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Régime parlementaire et très décentralisé maintenu.\n\nConception : pas de démocratie dirigée ; Jakarta moins hypertrophiée.",
+  "notes_conception": "pas de démocratie dirigée ; Jakarta moins hypertrophiée.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

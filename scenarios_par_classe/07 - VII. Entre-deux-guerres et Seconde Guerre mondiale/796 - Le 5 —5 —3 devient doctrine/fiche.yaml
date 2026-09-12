@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "796",
+  "slug": "le-5-5-3-devient-doctrine",
+  "titre": "Le 5:5:3 devient doctrine",
+  "resume": "Tokyo accepte vraiment les limitations navales de Washington.",
+  "date_divergence": "1922",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Tokyo accepte vraiment les limitations navales de Washington.\n\nConception : priorité à la qualité, aviation, torpilles et sous-marins ; marine éventuellement modératrice face à l’armée.",
+  "notes_conception": "priorité à la qualité, aviation, torpilles et sous-marins ; marine éventuellement modératrice face à l’armée.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

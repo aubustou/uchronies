@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "240",
+  "slug": "il-pleut-encore-sur-tiwanaku",
+  "titre": "Il pleut encore sur Tiwanaku",
+  "resume": "La crise climatique est moins longue.",
+  "date_divergence": "1000",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "La crise climatique est moins longue.\n\nConception : État de l’Altiplano durable ; ancêtre impérial bolivien très ancien.",
+  "notes_conception": "État de l’Altiplano durable ; ancêtre impérial bolivien très ancien.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "II",
+    "periode": "Moyen Âge",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

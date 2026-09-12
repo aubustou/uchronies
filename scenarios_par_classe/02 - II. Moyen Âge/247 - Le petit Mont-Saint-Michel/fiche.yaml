@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "247",
+  "slug": "le-petit-mont-saint-michel",
+  "titre": "Le petit Mont-Saint-Michel",
+  "resume": "La fondation bénédictine de 1081 reçoit assez de terres pour entretenir une vraie communauté.",
+  "date_divergence": "1081",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "La fondation bénédictine de 1081 reçoit assez de terres pour entretenir une vraie communauté.\n\nConception : école monastique, hôtellerie, puis collège rural de très longue durée.",
+  "notes_conception": "école monastique, hôtellerie, puis collège rural de très longue durée.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "II",
+    "periode": "Moyen Âge",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

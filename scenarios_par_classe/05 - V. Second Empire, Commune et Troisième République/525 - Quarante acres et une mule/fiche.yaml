@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "525",
+  "slug": "quarante-acres-et-une-mule",
+  "titre": "Quarante acres et une mule",
+  "resume": "La redistribution des terres confédérées aux anciens esclaves devient permanente.",
+  "date_divergence": "1865",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "La redistribution des terres confédérées aux anciens esclaves devient permanente.\n\nConception : classe durable de propriétaires noirs ; économie et politique du Sud complètement différentes.",
+  "notes_conception": "classe durable de propriétaires noirs ; économie et politique du Sud complètement différentes.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

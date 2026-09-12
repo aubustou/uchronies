@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "618",
+  "slug": "le-canal-reste-colombien",
+  "titre": "Le canal reste colombien",
+  "resume": "Le traité avec Washington est ratifié en 1903.",
+  "date_divergence": "1903",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Le traité avec Washington est ratifié en 1903.\n\nConception : Panama autonome mais colombien ; rente stratégique et commerciale immense.",
+  "notes_conception": "Panama autonome mais colombien ; rente stratégique et commerciale immense.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VI",
+    "periode": "La route vers la Grande Guerre",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

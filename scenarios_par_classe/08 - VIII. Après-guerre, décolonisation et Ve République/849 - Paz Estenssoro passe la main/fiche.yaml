@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "849",
+  "slug": "paz-estenssoro-passe-la-main",
+  "titre": "Paz Estenssoro passe la main",
+  "resume": "Pas de modification permettant un nouveau mandat en 1964.",
+  "date_divergence": "1964",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Pas de modification permettant un nouveau mandat en 1964.\n\nConception : la révolution de 1952 débouche sur une tradition constitutionnelle plus durable.",
+  "notes_conception": "la révolution de 1952 débouche sur une tradition constitutionnelle plus durable.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

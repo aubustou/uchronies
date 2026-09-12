@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "920",
+  "slug": "port-vila-devient-bruxelles-de-la-melanesie",
+  "titre": "Port-Vila devient Bruxelles de la Mélanésie",
+  "resume": "Union diplomatique précoce avec PNG et Salomon.",
+  "date_divergence": "1981",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Union diplomatique précoce avec PNG et Salomon.\n\nConception : capitale politique régionale disproportionnée par rapport à la taille du pays.",
+  "notes_conception": "capitale politique régionale disproportionnée par rapport à la taille du pays.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "IX",
+  "periode": "La France des années 1980",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "1021",
+  "slug": "podgorica-rompt-tot-avec-milosevic",
+  "titre": "Podgorica rompt tôt avec Milošević",
+  "resume": "Le Monténégro accepte le plan européen en 1991.",
+  "date_divergence": "1991",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Le Monténégro accepte le plan européen en 1991.\n\nConception : petit État adriatique autonome une quinzaine d’années plus tôt.",
+  "notes_conception": "petit État adriatique autonome une quinzaine d’années plus tôt.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "X",
+  "periode": "La France des années 1990",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

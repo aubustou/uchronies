@@ -19,6 +19,13 @@ def ecrit_fiche(dossier: Path, metadata: dict[str, object]) -> None:
     )
 
 
+def numero_pour_position(debut_plage: int, position: int) -> str:
+    """Renvoie le numéro régulier ou celui de débordement d'une classe."""
+    if position <= 100:
+        return str(debut_plage + position - 1)
+    return str(int(f"100{debut_plage}") + position - 101)
+
+
 def changements_classe(classe: Path) -> list[tuple[Path, Path, str, dict[str, object]]]:
     classe_match = re.match(r"(\d+)", classe.name)
     if not classe_match:
@@ -37,7 +44,7 @@ def changements_classe(classe: Path) -> list[tuple[Path, Path, str, dict[str, ob
                 f"{dossier / 'fiche.yaml'}: champ(s) requis manquant(s) : {', '.join(sorted(champs_manquants))}"
             )
         titre = metadata["titre"]
-        numero = str(debut_plage + position - 1)
+        numero = numero_pour_position(debut_plage, position)
         nouveau_nom = f"{numero} - {titre}"
         temporaire = dossier.with_name(f".__renumerotation_{position:03d}")
         metadata["numero"] = numero

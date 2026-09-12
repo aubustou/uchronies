@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "100700",
+  "slug": "kimbangu-reste-libre",
+  "titre": "Kimbangu reste libre",
+  "resume": "Pas de longue incarcération après 1921.",
+  "date_divergence": "1921",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Pas de longue incarcération après 1921.\n\nConception : mouvement religieux légal construisant écoles, coopératives et cadres nationaux avant 1960.",
+  "notes_conception": "mouvement religieux légal construisant écoles, coopératives et cadres nationaux avant 1960.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

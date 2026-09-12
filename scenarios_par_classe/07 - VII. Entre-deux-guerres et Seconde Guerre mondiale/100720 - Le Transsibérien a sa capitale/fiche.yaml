@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "100720",
+  "slug": "le-transsiberien-a-sa-capitale",
+  "titre": "Le Transsibérien a sa capitale",
+  "resume": "En 1925, toutes les directions ferroviaires asiatiques sont installées ici.",
+  "date_divergence": "1925",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "En 1925, toutes les directions ferroviaires asiatiques sont installées ici.\n\nConception : Chicago sibérien du fret et des matières premières.",
+  "notes_conception": "Chicago sibérien du fret et des matières premières.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

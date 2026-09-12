@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "429",
+  "slug": "lannee-de-la-liberte-ne-finit-pas",
+  "titre": "L’Année de la Liberté ne finit pas",
+  "resume": "Les Britanniques échouent à reconquérir l’île en 1796.",
+  "date_divergence": "1796",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Les Britanniques échouent à reconquérir l’île en 1796.\n\nConception : deuxième foyer révolutionnaire noir des Antilles, francophone et républicain.",
+  "notes_conception": "deuxième foyer révolutionnaire noir des Antilles, francophone et républicain.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "IV",
+    "periode": "Révolutions, Empire et Monarchie",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

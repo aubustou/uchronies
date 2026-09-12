@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "246",
+  "slug": "juillac-reste-administree-depuis-lubersac",
+  "titre": "Juillac reste administrée depuis Lubersac",
+  "resume": "Une division administrative du haut Moyen Âge ne se produit pas. # V. Le bled pris au hasard : Kluczbork",
+  "date_divergence": "1000",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Une division administrative du haut Moyen Âge ne se produit pas. # V. Le bled pris au hasard : Kluczbork\n\nConception : le « pays de Lubersac » se fossilise jusqu’aux découpages révolutionnaires ; chef-lieu puis sous-préfecture.",
+  "notes_conception": "le « pays de Lubersac » se fossilise jusqu’aux découpages révolutionnaires ; chef-lieu puis sous-préfecture.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "II",
+    "periode": "Moyen Âge",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

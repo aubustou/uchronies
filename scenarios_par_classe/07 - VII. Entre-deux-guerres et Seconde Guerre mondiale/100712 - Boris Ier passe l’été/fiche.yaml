@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "100712",
+  "slug": "boris-ier-passe-lete",
+  "titre": "Boris Ier passe l’été",
+  "resume": "Skossyreff n’est pas arrêté en 1934.",
+  "date_divergence": "1934",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Skossyreff n’est pas arrêté en 1934.\n\nConception : monarchie constitutionnelle extravagante avec roi, coprinces et Parlement.",
+  "notes_conception": "monarchie constitutionnelle extravagante avec roi, coprinces et Parlement.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

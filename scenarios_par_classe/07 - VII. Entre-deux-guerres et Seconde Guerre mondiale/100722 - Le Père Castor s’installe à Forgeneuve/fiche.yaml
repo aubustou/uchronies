@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "100722",
+  "slug": "le-pere-castor-sinstalle-a-forgeneuve",
+  "titre": "Le Père Castor s’installe à Forgeneuve",
+  "resume": "Paul Faucher fixe sur place atelier et école expérimentale.",
+  "date_divergence": "1930",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Paul Faucher fixe sur place atelier et école expérimentale.\n\nConception : Meuzac devient centre national de pédagogie rurale et de l’Éducation nouvelle.",
+  "notes_conception": "Meuzac devient centre national de pédagogie rurale et de l’Éducation nouvelle.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

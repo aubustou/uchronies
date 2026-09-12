@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "100719",
+  "slug": "staline-prend-le-train-jusquau-bout",
+  "titre": "Staline prend le train jusqu’au bout",
+  "resume": "En 1941, Novossibirsk devient capitale soviétique de repli plutôt que Kouïbychev.",
+  "date_divergence": "1941",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "En 1941, Novossibirsk devient capitale soviétique de repli plutôt que Kouïbychev.\n\nConception : administrations, ambassades et prestige politique persistent après guerre.",
+  "notes_conception": "administrations, ambassades et prestige politique persistent après guerre.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

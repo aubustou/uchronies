@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "918",
+  "slug": "lunion-patriotique-survit",
+  "titre": "L’Union patriotique survit",
+  "resume": "L’État protège réellement ses militants dans les années 1980.",
+  "date_divergence": "1980",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "L’État protège réellement ses militants dans les années 1980.\n\nConception : démonstration précoce qu’une sortie électorale de la guérilla est possible.",
+  "notes_conception": "démonstration précoce qu’une sortie électorale de la guérilla est possible.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "IX",
+  "periode": "La France des années 1980",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

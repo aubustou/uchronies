@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "100703",
+  "slug": "banska-bystrica-tient",
+  "titre": "Banská Bystrica tient",
+  "resume": "L’insurrection de 1944 conserve ses forces et rejoint les Soviétiques.",
+  "date_divergence": "1944",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "L’insurrection de 1944 conserve ses forces et rejoint les Soviétiques.\n\nConception : légitimité antifasciste slovaque autonome après guerre.",
+  "notes_conception": "légitimité antifasciste slovaque autonome après guerre.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

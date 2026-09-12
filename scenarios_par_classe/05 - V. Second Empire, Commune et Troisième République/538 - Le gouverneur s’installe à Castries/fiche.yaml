@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "538",
+  "slug": "le-gouverneur-sinstalle-a-castries",
+  "titre": "Le gouverneur s’installe à Castries",
+  "resume": "En 1885, le siège des Îles-du-Vent est transféré à Sainte-Lucie plutôt qu’à Grenade.",
+  "date_divergence": "1885",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "En 1885, le siège des Îles-du-Vent est transféré à Sainte-Lucie plutôt qu’à Grenade.\n\nConception : accumulation administrative précoce ; Castries devient petite capitale régionale.",
+  "notes_conception": "accumulation administrative précoce ; Castries devient petite capitale régionale.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

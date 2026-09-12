@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "841",
+  "slug": "personne-ne-tire-a-sharpeville",
+  "titre": "Personne ne tire à Sharpeville",
+  "resume": "L’ordre de feu n’est pas donné.",
+  "date_divergence": "1960",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "L’ordre de feu n’est pas donné.\n\nConception : crise politique sans massacre emblématique ; ANC/PAC pas nécessairement interdits immédiatement.",
+  "notes_conception": "crise politique sans massacre emblématique ; ANC/PAC pas nécessairement interdits immédiatement.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

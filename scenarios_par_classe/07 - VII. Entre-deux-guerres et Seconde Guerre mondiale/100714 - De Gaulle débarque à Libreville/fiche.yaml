@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "100714",
+  "slug": "de-gaulle-debarque-a-libreville",
+  "titre": "De Gaulle débarque à Libreville",
+  "resume": "Le Gabon rallie la France libre sans combat en 1940.",
+  "date_divergence": "1940",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Le Gabon rallie la France libre sans combat en 1940.\n\nConception : Libreville prend le mythe politique que Brazzaville possède dans notre histoire.",
+  "notes_conception": "Libreville prend le mythe politique que Brazzaville possède dans notre histoire.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

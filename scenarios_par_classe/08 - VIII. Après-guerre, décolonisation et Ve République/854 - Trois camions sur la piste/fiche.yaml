@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "854",
+  "slug": "trois-camions-sur-la-piste",
+  "titre": "Trois camions sur la piste",
+  "resume": "En 1964, l’aéroport est physiquement bloqué après le coup d’État.",
+  "date_divergence": "1964",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "En 1964, l’aéroport est physiquement bloqué après le coup d’État.\n\nConception : intervention française retardée ; gouvernement provisoire pouvant se consolider.",
+  "notes_conception": "intervention française retardée ; gouvernement provisoire pouvant se consolider.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

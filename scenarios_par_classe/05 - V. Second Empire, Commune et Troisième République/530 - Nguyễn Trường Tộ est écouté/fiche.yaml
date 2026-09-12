@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "530",
+  "slug": "nguyen-truong-to-est-ecoute",
+  "titre": "Nguyễn Trường Tộ est écouté",
+  "resume": "La cour adopte ses réformes dans les années 1860.",
+  "date_divergence": "1860",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "La cour adopte ses réformes dans les années 1860.\n\nConception : modernisation défensive assez précoce pour compliquer fortement la conquête française.",
+  "notes_conception": "modernisation défensive assez précoce pour compliquer fortement la conquête française.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

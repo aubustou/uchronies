@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "544",
+  "slug": "le-pont-et-la-gare-sont-une-seule-administration",
+  "titre": "Le pont et la gare sont une seule administration",
+  "resume": "En 1893, l’État planifie immédiatement une vraie ville.",
+  "date_divergence": "1893",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "En 1893, l’État planifie immédiatement une vraie ville.\n\nConception : croissance urbaine accélérée ; capitale ferroviaire organisée.",
+  "notes_conception": "croissance urbaine accélérée ; capitale ferroviaire organisée.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

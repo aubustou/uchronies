@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "853",
+  "slug": "de-gaulle-oublie-monaco",
+  "titre": "De Gaulle oublie Monaco",
+  "resume": "La crise fiscale de 1962 est interrompue par Cuba.",
+  "date_divergence": "1962",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "La crise fiscale de 1962 est interrompue par Cuba.\n\nConception : compromis beaucoup plus favorable à Monaco.",
+  "notes_conception": "compromis beaucoup plus favorable à Monaco.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

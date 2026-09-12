@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "554",
+  "slug": "la-gare-est-sur-la-mauvaise-rive",
+  "titre": "La gare est sur la mauvaise rive",
+  "resume": "Le tracé ferroviaire du XIXe siècle franchit l’Aveyron un peu plus tôt et installe la station côté Montrosier.",
+  "date_divergence": "1860",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Le tracé ferroviaire du XIXe siècle franchit l’Aveyron un peu plus tôt et installe la station côté Montrosier.\n\nConception : auberges, dépôt, ouvriers et petit bourg ferroviaire de quelques centaines d’habitants.",
+  "notes_conception": "auberges, dépôt, ouvriers et petit bourg ferroviaire de quelques centaines d’habitants.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

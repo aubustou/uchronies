@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "100705",
+  "slug": "les-americains-ne-jettent-pas-les-bulldozers",
+  "titre": "Les Américains ne jettent pas les bulldozers",
+  "resume": "Le matériel de Santo est cédé à un trust local.",
+  "date_divergence": "1945",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Le matériel de Santo est cédé à un trust local.\n\nConception : ateliers, école technique et petite industrialisation à Luganville.",
+  "notes_conception": "ateliers, école technique et petite industrialisation à Luganville.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

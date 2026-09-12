@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "543",
+  "slug": "le-grand-central-ne-fait-pas-faillite",
+  "titre": "Le Grand-Central ne fait pas faillite",
+  "resume": "La transversale Bordeaux–Périgueux–Clermont–Lyon est achevée comme grand axe.",
+  "date_divergence": "1855",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "La transversale Bordeaux–Périgueux–Clermont–Lyon est achevée comme grand axe.\n\nConception : Périgueux devient immense nœud ferroviaire et industriel.",
+  "notes_conception": "Périgueux devient immense nœud ferroviaire et industriel.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

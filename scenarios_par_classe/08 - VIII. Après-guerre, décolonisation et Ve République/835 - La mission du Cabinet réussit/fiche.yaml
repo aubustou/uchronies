@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "835",
+  "slug": "la-mission-du-cabinet-reussit",
+  "titre": "La mission du Cabinet réussit",
+  "resume": "En 1946, Congrès et Ligue musulmane maintiennent l’accord fédéral.",
+  "date_divergence": "1946",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "En 1946, Congrès et Ligue musulmane maintiennent l’accord fédéral.\n\nConception : pas de partition classique ; immense fédération indienne extrêmement lâche et difficile à gouverner.",
+  "notes_conception": "pas de partition classique ; immense fédération indienne extrêmement lâche et difficile à gouverner.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

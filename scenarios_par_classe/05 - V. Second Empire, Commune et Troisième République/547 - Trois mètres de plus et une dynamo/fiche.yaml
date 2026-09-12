@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "547",
+  "slug": "trois-metres-de-plus-et-une-dynamo",
+  "titre": "Trois mètres de plus et une dynamo",
+  "resume": "La chaussée de Forgeneuve rehaussée en 1875 alimente ensuite une turbine électrique.",
+  "date_divergence": "1875",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "La chaussée de Forgeneuve rehaussée en 1875 alimente ensuite une turbine électrique.\n\nConception : électrification très précoce et atelier électromécanique local.",
+  "notes_conception": "électrification très précoce et atelier électromécanique local.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

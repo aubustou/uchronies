@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "839",
+  "slug": "inga-paie-le-congo",
+  "titre": "Inga paie le Congo",
+  "resume": "Les barrages sont liés contractuellement à un appareil industriel national.",
+  "date_divergence": "1970",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Les barrages sont liés contractuellement à un appareil industriel national.\n\nConception : Mobutu peut rester autoritaire, mais laisse derrière lui une vraie base industrielle.",
+  "notes_conception": "Mobutu peut rester autoritaire, mais laisse derrière lui une vraie base industrielle.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "832",
+  "slug": "saturn-v-ne-ferme-jamais",
+  "titre": "Saturn V ne ferme jamais",
+  "resume": "Nixon maintient Apollo Applications, stations et infrastructures lunaires.",
+  "date_divergence": "1973",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Nixon maintient Apollo Applications, stations et infrastructures lunaires.\n\nConception : présence lunaire américaine routinière à la fin du XXe siècle, sans nécessairement aller immédiatement sur Mars.",
+  "notes_conception": "présence lunaire américaine routinière à la fin du XXe siècle, sans nécessairement aller immédiatement sur Mars.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

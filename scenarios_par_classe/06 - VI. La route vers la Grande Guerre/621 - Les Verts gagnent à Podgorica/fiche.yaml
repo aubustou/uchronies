@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "621",
+  "slug": "les-verts-gagnent-a-podgorica",
+  "titre": "Les Verts gagnent à Podgorica",
+  "resume": "En 1918, union fédérale avec la Serbie plutôt qu’annexion.",
+  "date_divergence": "1918",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "En 1918, union fédérale avec la Serbie plutôt qu’annexion.\n\nConception : Yougoslavie fédérale dès sa fondation.",
+  "notes_conception": "Yougoslavie fédérale dès sa fondation.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VI",
+    "periode": "La route vers la Grande Guerre",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "523",
+  "slug": "les-cent-jours-durent-cent-ans",
+  "titre": "Les Cent Jours durent cent ans",
+  "resume": "En 1898, Cixi soutient finalement Guangxu et les réformateurs.",
+  "date_divergence": "1898",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "En 1898, Cixi soutient finalement Guangxu et les réformateurs.\n\nConception : monarchie constitutionnelle chinoise ; modernisation concurrente du Japon.",
+  "notes_conception": "monarchie constitutionnelle chinoise ; modernisation concurrente du Japon.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

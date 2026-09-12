@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "840",
+  "slug": "1948-bascule-de-deux-sieges",
+  "titre": "1948 bascule de deux sièges",
+  "resume": "Le Parti national ne prend pas le pouvoir.",
+  "date_divergence": "1948",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Le Parti national ne prend pas le pouvoir.\n\nConception : racisme et ségrégation demeurent, mais l’apartheid n’est jamais systématisé de la même manière.",
+  "notes_conception": "racisme et ségrégation demeurent, mais l’apartheid n’est jamais systématisé de la même manière.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

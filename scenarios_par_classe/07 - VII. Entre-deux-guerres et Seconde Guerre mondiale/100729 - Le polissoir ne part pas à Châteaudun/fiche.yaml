@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "100729",
+  "slug": "le-polissoir-ne-part-pas-a-chateaudun",
+  "titre": "Le polissoir ne part pas à Châteaudun",
+  "resume": "Le propriétaire refuse son déplacement et oblige les archéologues à fouiller sur place. # VIII. Le supposé zéro absolu : Montrosier",
+  "date_divergence": "1920",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Le propriétaire refuse son déplacement et oblige les archéologues à fouiller sur place. # VIII. Le supposé zéro absolu : Montrosier\n\nConception : découverte d’un atelier néolithique ; « type de Gohory » dans la littérature préhistorique.",
+  "notes_conception": "découverte d’un atelier néolithique ; « type de Gohory » dans la littérature préhistorique.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

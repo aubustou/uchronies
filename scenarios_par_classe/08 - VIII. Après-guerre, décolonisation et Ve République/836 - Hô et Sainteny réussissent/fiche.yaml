@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "836",
+  "slug": "ho-et-sainteny-reussissent",
+  "titre": "Hô et Sainteny réussissent",
+  "resume": "L’accord du 6 mars 1946 tient.",
+  "date_divergence": "1946",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "L’accord du 6 mars 1946 tient.\n\nConception : décolonisation négociée au sein puis hors de l’Union française ; pas de trente ans de guerre.",
+  "notes_conception": "décolonisation négociée au sein puis hors de l’Union française ; pas de trente ans de guerre.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

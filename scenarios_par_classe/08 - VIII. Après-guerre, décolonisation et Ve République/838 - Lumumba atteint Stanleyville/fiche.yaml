@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "838",
+  "slug": "lumumba-atteint-stanleyville",
+  "titre": "Lumumba atteint Stanleyville",
+  "resume": "Il échappe à son transfert et à son assassinat.",
+  "date_divergence": "1961",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Il échappe à son transfert et à son assassinat.\n\nConception : gouvernement national concurrent durable ; guerre politique congolaise différente.",
+  "notes_conception": "gouvernement national concurrent durable ; guerre politique congolaise différente.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

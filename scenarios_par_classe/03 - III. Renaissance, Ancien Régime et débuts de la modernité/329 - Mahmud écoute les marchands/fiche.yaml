@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "329",
+  "slug": "mahmud-ecoute-les-marchands",
+  "titre": "Mahmud écoute les marchands",
+  "resume": "En 1511, il accorde des garanties aux communautés marchandes avant l’attaque portugaise.",
+  "date_divergence": "1511",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "En 1511, il accorde des garanties aux communautés marchandes avant l’attaque portugaise.\n\nConception : les Portugais perdent leurs soutiens locaux et échouent.",
+  "notes_conception": "les Portugais perdent leurs soutiens locaux et échouent.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "III",
+    "periode": "Renaissance, Ancien Régime et débuts de la modernité",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

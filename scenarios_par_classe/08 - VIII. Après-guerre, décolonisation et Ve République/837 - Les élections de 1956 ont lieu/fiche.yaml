@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "837",
+  "slug": "les-elections-de-1956-ont-lieu",
+  "titre": "Les élections de 1956 ont lieu",
+  "resume": "Genève est effectivement appliqué.",
+  "date_divergence": "1956",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Genève est effectivement appliqué.\n\nConception : réunification probablement communiste, mais sans longue guerre américaine.",
+  "notes_conception": "réunification probablement communiste, mais sans longue guerre américaine.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "100713",
+  "slug": "radio-andorra-devient-la-voix-des-pyrenees",
+  "titre": "Radio Andorra devient la voix des Pyrénées",
+  "resume": "Le contrat de 1939 impose un vrai service d’information indépendant.",
+  "date_divergence": "1939",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Le contrat de 1939 impose un vrai service d’information indépendant.\n\nConception : géant européen de la radio privée et neutre.",
+  "notes_conception": "géant européen de la radio privée et neutre.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "527",
+  "slug": "frederic-guillaume-accepte-la-couronne",
+  "titre": "Frédéric-Guillaume accepte la couronne",
+  "resume": "En 1849, le roi de Prusse accepte la couronne proposée par Francfort.",
+  "date_divergence": "1849",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "En 1849, le roi de Prusse accepte la couronne proposée par Francfort.\n\nConception : Allemagne fédérale et libérale née vingt ans avant Bismarck.",
+  "notes_conception": "Allemagne fédérale et libérale née vingt ans avant Bismarck.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

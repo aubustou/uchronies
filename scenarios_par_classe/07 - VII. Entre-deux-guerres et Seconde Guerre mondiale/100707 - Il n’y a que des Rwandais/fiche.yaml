@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "100707",
+  "slug": "il-ny-a-que-des-rwandais",
+  "titre": "Il n’y a que des Rwandais",
+  "resume": "Les catégories Hutu/Tutsi/Twa disparaissent des documents officiels.",
+  "date_divergence": "1931",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Les catégories Hutu/Tutsi/Twa disparaissent des documents officiels.\n\nConception : conflits sociaux toujours possibles, mais sans rigidification bureaucratique identique.",
+  "notes_conception": "conflits sociaux toujours possibles, mais sans rigidification bureaucratique identique.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "337",
+  "slug": "on-sauve-saint-amans-aussi",
+  "titre": "On sauve Saint-Amans aussi",
+  "resume": "Vers 1700, un donateur finance la restauration de la seconde église au lieu de la laisser disparaître.",
+  "date_divergence": "1700",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Vers 1700, un donateur finance la restauration de la seconde église au lieu de la laisser disparaître.\n\nConception : deux édifices anciens dans une commune minuscule ; l’un devient école ou bâtiment public, puis ressource patrimoniale.",
+  "notes_conception": "deux édifices anciens dans une commune minuscule ; l’un devient école ou bâtiment public, puis ressource patrimoniale.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "III",
+    "periode": "Renaissance, Ancien Régime et débuts de la modernité",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

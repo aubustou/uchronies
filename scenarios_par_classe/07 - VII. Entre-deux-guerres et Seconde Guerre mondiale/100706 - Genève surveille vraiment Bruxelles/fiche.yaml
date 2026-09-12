@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "100706",
+  "slug": "geneve-surveille-vraiment-bruxelles",
+  "titre": "Genève surveille vraiment Bruxelles",
+  "resume": "Le mandat Ruanda-Urundi reste administrativement séparé du Congo.",
+  "date_divergence": "1923",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Le mandat Ruanda-Urundi reste administrativement séparé du Congo.\n\nConception : budgets et institutions propres plus forts.",
+  "notes_conception": "budgets et institutions propres plus forts.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

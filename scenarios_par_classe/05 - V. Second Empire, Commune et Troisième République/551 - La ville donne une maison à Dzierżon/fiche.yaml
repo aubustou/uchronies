@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "551",
+  "slug": "la-ville-donne-une-maison-a-dzierzon",
+  "titre": "La ville donne une maison à Dzierżon",
+  "resume": "En 1874, le grand apiculteur reçoit terrain, maison et rucher expérimental.",
+  "date_divergence": "1874",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "En 1874, le grand apiculteur reçoit terrain, maison et rucher expérimental.\n\nConception : Kluczbork devient centre mondial de l’apiculture, puis de la recherche sur abeilles, génétique et pollinisation.",
+  "notes_conception": "Kluczbork devient centre mondial de l’apiculture, puis de la recherche sur abeilles, génétique et pollinisation.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

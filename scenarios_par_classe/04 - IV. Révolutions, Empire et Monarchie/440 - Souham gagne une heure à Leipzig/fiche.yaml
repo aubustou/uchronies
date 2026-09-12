@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "440",
+  "slug": "souham-gagne-une-heure-a-leipzig",
+  "titre": "Souham gagne une heure à Leipzig",
+  "resume": "Le général local acquiert davantage de prestige en 1813.",
+  "date_divergence": "1813",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Le général local acquiert davantage de prestige en 1813.\n\nConception : dotation et création ultérieure d’une école pour fils de soldats, devenue établissement militaire.",
+  "notes_conception": "dotation et création ultérieure d’une école pour fils de soldats, devenue établissement militaire.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "IV",
+    "periode": "Révolutions, Empire et Monarchie",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

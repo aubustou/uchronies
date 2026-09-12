@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "848",
+  "slug": "mutara-iii-survit-en-1959",
+  "titre": "Mutara III survit en 1959",
+  "resume": "Pas de mort brutale à Usumbura.",
+  "date_divergence": "1959",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Pas de mort brutale à Usumbura.\n\nConception : possibilité d’une monarchie constitutionnelle rwandaise indépendante.",
+  "notes_conception": "possibilité d’une monarchie constitutionnelle rwandaise indépendante.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

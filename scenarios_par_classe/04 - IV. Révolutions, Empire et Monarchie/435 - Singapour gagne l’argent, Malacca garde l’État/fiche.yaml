@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "435",
+  "slug": "singapour-gagne-largent-malacca-garde-letat",
+  "titre": "Singapour gagne l’argent, Malacca garde l’État",
+  "resume": "Les administrations des Straits Settlements restent à Malacca. # IV. Le Limousin à très petite échelle",
+  "date_divergence": "1826",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Les administrations des Straits Settlements restent à Malacca. # IV. Le Limousin à très petite échelle\n\nConception : vieille capitale judiciaire et universitaire du détroit.",
+  "notes_conception": "vieille capitale judiciaire et universitaire du détroit.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "IV",
+    "periode": "Révolutions, Empire et Monarchie",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

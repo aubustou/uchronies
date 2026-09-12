@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "1023",
+  "slug": "la-conference-est-souveraine",
+  "titre": "La conférence est souveraine",
+  "resume": "En 1990, elle reçoit un vrai pouvoir constituant.",
+  "date_divergence": "1990",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "En 1990, elle reçoit un vrai pouvoir constituant.\n\nConception : « modèle de Libreville » des transitions africaines négociées.",
+  "notes_conception": "« modèle de Libreville » des transitions africaines négociées.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "X",
+  "periode": "La France des années 1990",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

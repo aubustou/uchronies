@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "614",
+  "slug": "song-jiaoren-survit",
+  "titre": "Song Jiaoren survit",
+  "resume": "L’attentat de 1913 échoue.",
+  "date_divergence": "1913",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "L’attentat de 1913 échoue.\n\nConception : véritable tradition parlementaire autour du Guomindang ; la démocratie chinoise naît à Pékin plutôt qu’à Taïwan.",
+  "notes_conception": "véritable tradition parlementaire autour du Guomindang ; la démocratie chinoise naît à Pékin plutôt qu’à Taïwan.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VI",
+    "periode": "La route vers la Grande Guerre",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

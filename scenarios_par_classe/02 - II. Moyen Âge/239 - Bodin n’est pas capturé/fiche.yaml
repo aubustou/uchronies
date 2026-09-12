@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "239",
+  "slug": "bodin-nest-pas-capture",
+  "titre": "Bodin n’est pas capturé",
+  "resume": "L’insurrection de 1072 tient.",
+  "date_divergence": "1072",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "L’insurrection de 1072 tient.\n\nConception : Duklja devient centre d’un grand ensemble slave méridional.",
+  "notes_conception": "Duklja devient centre d’un grand ensemble slave méridional.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "II",
+    "periode": "Moyen Âge",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

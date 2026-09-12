@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "535",
+  "slug": "rwabugiri-vit-dix-ans-de-plus",
+  "titre": "Rwabugiri vit dix ans de plus",
+  "resume": "Il négocie directement la présence allemande.",
+  "date_divergence": "1895",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Il négocie directement la présence allemande.\n\nConception : monarchie rwandaise encore plus solide au début du XXe siècle.",
+  "notes_conception": "monarchie rwandaise encore plus solide au début du XXe siècle.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

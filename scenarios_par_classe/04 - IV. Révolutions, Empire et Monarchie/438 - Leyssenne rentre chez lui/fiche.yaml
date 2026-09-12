@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "438",
+  "slug": "leyssenne-rentre-chez-lui",
+  "titre": "Leyssenne rentre chez lui",
+  "resume": "Pierre Leyssenne fonde son établissement à Saint-Germain et non à Saint-Yrieix.",
+  "date_divergence": "1830",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Pierre Leyssenne fonde son établissement à Saint-Germain et non à Saint-Yrieix.\n\nConception : école modèle puis centre de formation des instituteurs ruraux.",
+  "notes_conception": "école modèle puis centre de formation des instituteurs ruraux.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "IV",
+    "periode": "Révolutions, Empire et Monarchie",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

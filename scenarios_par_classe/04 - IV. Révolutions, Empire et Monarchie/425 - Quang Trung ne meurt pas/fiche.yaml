@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "425",
+  "slug": "quang-trung-ne-meurt-pas",
+  "titre": "Quang Trung ne meurt pas",
+  "resume": "Nguyễn Huệ règne vingt ans de plus après 1792.",
+  "date_divergence": "1792",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Nguyễn Huệ règne vingt ans de plus après 1792.\n\nConception : pas de dynastie Nguyễn sous la même forme ; État Tây Sơn consolidé.",
+  "notes_conception": "pas de dynastie Nguyễn sous la même forme ; État Tây Sơn consolidé.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "IV",
+    "periode": "Révolutions, Empire et Monarchie",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

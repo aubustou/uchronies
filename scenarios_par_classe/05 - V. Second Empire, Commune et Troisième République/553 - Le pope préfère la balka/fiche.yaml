@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "553",
+  "slug": "le-pope-prefere-la-balka",
+  "titre": "Le pope préfère la balka",
+  "resume": "Au XIXe siècle, la nouvelle église paroissiale est construite à Hromova Balka.",
+  "date_divergence": "1850",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Au XIXe siècle, la nouvelle église paroissiale est construite à Hromova Balka.\n\nConception : cimetière, école, foires et services suivent ; inversion de la hiérarchie avec Nekremenne.",
+  "notes_conception": "cimetière, école, foires et services suivent ; inversion de la hiérarchie avec Nekremenne.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "100704",
+  "slug": "les-vietnamiens-restent",
+  "titre": "Les Vietnamiens restent",
+  "resume": "Pas de rapatriement massif après 1945.",
+  "date_divergence": "1945",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Pas de rapatriement massif après 1945.\n\nConception : société créole mélanésienne-vietnamienne-franco-anglophone durable.",
+  "notes_conception": "société créole mélanésienne-vietnamienne-franco-anglophone durable.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

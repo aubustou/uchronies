@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "541",
+  "slug": "la-roulette-finance-luniversite",
+  "titre": "La roulette finance l’université",
+  "resume": "Une fraction fixe des recettes des jeux va à la science.",
+  "date_divergence": "1863",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Une fraction fixe des recettes des jeux va à la science.\n\nConception : Monaco devient cité scientifique avant Albert Ier.",
+  "notes_conception": "Monaco devient cité scientifique avant Albert Ier.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

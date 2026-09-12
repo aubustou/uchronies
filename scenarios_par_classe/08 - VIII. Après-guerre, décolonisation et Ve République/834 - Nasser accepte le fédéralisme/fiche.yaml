@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "834",
+  "slug": "nasser-accepte-le-federalisme",
+  "titre": "Nasser accepte le fédéralisme",
+  "resume": "La République arabe unie devient une véritable fédération en 1958.",
+  "date_divergence": "1958",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "La République arabe unie devient une véritable fédération en 1958.\n\nConception : Damas co-capitale, institutions syriennes maintenues ; le panarabisme acquiert enfin un État viable.",
+  "notes_conception": "Damas co-capitale, institutions syriennes maintenues ; le panarabisme acquiert enfin un État viable.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

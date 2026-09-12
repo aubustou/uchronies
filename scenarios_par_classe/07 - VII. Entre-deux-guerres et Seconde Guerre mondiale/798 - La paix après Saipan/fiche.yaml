@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "798",
+  "slug": "la-paix-apres-saipan",
+  "titre": "La paix après Saipan",
+  "resume": "En 1944, le groupe Konoe obtient l’ouverture de négociations.",
+  "date_divergence": "1944",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "En 1944, le groupe Konoe obtient l’ouverture de négociations.\n\nConception : empire perdu, mais pas Okinawa, incendies urbains ni bombes atomiques ; mémoire japonaise entièrement différente.",
+  "notes_conception": "empire perdu, mais pas Okinawa, incendies urbains ni bombes atomiques ; mémoire japonaise entièrement différente.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

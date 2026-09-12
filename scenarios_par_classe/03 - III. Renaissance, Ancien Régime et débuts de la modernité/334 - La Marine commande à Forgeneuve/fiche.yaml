@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "334",
+  "slug": "la-marine-commande-a-forgeneuve",
+  "titre": "La Marine commande à Forgeneuve",
+  "resume": "La forge obtient un grand marché au XVIIIe siècle.",
+  "date_divergence": "1750",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "La forge obtient un grand marché au XVIIIe siècle.\n\nConception : passage ultérieur à la mécanique agricole ; petit bourg métallurgique.",
+  "notes_conception": "passage ultérieur à la mécanique agricole ; petit bourg métallurgique.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "III",
+    "periode": "Renaissance, Ancien Régime et débuts de la modernité",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

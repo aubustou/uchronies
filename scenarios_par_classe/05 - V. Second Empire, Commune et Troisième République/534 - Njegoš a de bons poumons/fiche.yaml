@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "534",
+  "slug": "njegos-a-de-bons-poumons",
+  "titre": "Njegoš a de bons poumons",
+  "resume": "Vingt années de règne supplémentaires.",
+  "date_divergence": "1851",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Vingt années de règne supplémentaires.\n\nConception : poète et grand constructeur d’État réunis dans la même figure.",
+  "notes_conception": "poète et grand constructeur d’État réunis dans la même figure.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

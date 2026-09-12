@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "842",
+  "slug": "gaitan-se-retourne",
+  "titre": "Gaitán se retourne",
+  "resume": "L’assassinat de 1948 échoue.",
+  "date_divergence": "1948",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "L’assassinat de 1948 échoue.\n\nConception : pas de Bogotazo sous cette forme ; autre trajectoire pour La Violencia.",
+  "notes_conception": "pas de Bogotazo sous cette forme ; autre trajectoire pour La Violencia.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

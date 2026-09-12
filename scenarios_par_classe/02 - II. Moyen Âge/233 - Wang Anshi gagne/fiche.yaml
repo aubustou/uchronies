@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "233",
+  "slug": "wang-anshi-gagne",
+  "titre": "Wang Anshi gagne",
+  "resume": "Les réformes du XIe siècle ne sont pas démantelées par les conservateurs.",
+  "date_divergence": "1069",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Les réformes du XIe siècle ne sont pas démantelées par les conservateurs.\n\nConception : État Song plus fiscal, militaire et administratif ; modernisation institutionnelle très précoce sans « révolution industrielle magique ».",
+  "notes_conception": "État Song plus fiscal, militaire et administratif ; modernisation institutionnelle très précoce sans « révolution industrielle magique ».",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "II",
+    "periode": "Moyen Âge",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

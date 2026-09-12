@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "628",
+  "slug": "lor-paie-la-porcelaine",
+  "titre": "L’or paie la porcelaine",
+  "resume": "Une compagnie aurifère puissante apparaît dès 1908.",
+  "date_divergence": "1908",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Une compagnie aurifère puissante apparaît dès 1908.\n\nConception : rente minière réinvestie dans l’industrie locale.",
+  "notes_conception": "rente minière réinvestie dans l’industrie locale.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VI",
+    "periode": "La route vers la Grande Guerre",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

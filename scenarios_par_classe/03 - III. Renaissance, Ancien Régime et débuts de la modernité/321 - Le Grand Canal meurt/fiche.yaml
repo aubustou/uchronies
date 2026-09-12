@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "321",
+  "slug": "le-grand-canal-meurt",
+  "titre": "Le Grand Canal meurt",
+  "resume": "Une catastrophe hydraulique rend sa restauration impossible au XVIe siècle. Pékin doit être ravitaillée par mer.",
+  "date_divergence": "1500",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Une catastrophe hydraulique rend sa restauration impossible au XVIe siècle. Pékin doit être ravitaillée par mer.\n\nConception : la Chine devient maritime par nécessité logistique : chantiers navals, cabotage, assurances, ports puissants.",
+  "notes_conception": "la Chine devient maritime par nécessité logistique : chantiers navals, cabotage, assurances, ports puissants.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "III",
+    "periode": "Renaissance, Ancien Régime et débuts de la modernité",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

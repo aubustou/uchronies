@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "100724",
+  "slug": "sartre-rate-le-train",
+  "titre": "Sartre rate le train",
+  "resume": "Sartre et Beauvoir restent plus longtemps et attirent leur cercle.",
+  "date_divergence": "1940",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Sartre et Beauvoir restent plus longtemps et attirent leur cercle.\n\nConception : Saint-Germain devient petit Pontigny existentialiste.",
+  "notes_conception": "Saint-Germain devient petit Pontigny existentialiste.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

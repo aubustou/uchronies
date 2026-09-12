@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "797",
+  "slug": "le-26-fevrier-est-evente",
+  "titre": "Le 26 février est éventé",
+  "resume": "Le complot militaire de 1936 est découvert avant les assassinats.",
+  "date_divergence": "1936",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Le complot militaire de 1936 est découvert avant les assassinats.\n\nConception : purge des factions radicales, pouvoir civil renforcé ; expansionnisme toujours possible mais moins incontrôlé.",
+  "notes_conception": "purge des factions radicales, pouvoir civil renforcé ; expansionnisme toujours possible mais moins incontrôlé.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

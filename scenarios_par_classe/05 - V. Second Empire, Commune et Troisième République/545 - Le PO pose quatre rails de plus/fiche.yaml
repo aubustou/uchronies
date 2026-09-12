@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "545",
+  "slug": "le-po-pose-quatre-rails-de-plus",
+  "titre": "Le PO pose quatre rails de plus",
+  "resume": "Périgueux–Saint-Yrieix–Limoges est une vraie grande ligne à voie normale.",
+  "date_divergence": "1870",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Périgueux–Saint-Yrieix–Limoges est une vraie grande ligne à voie normale.\n\nConception : Saint-Yrieix devient nœud ferroviaire régional.",
+  "notes_conception": "Saint-Yrieix devient nœud ferroviaire régional.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

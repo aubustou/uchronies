@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "524",
+  "slug": "hamlin-reste-vice-president",
+  "titre": "Hamlin reste vice-président",
+  "resume": "Lincoln ne remplace pas Hannibal Hamlin par Andrew Johnson en 1864.",
+  "date_divergence": "1864",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Lincoln ne remplace pas Hannibal Hamlin par Andrew Johnson en 1864.\n\nConception : Reconstruction beaucoup plus radicale après l’assassinat de Lincoln ; droits civiques fédéraux mieux enracinés.",
+  "notes_conception": "Reconstruction beaucoup plus radicale après l’assassinat de Lincoln ; droits civiques fédéraux mieux enracinés.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "V",
+    "periode": "Second Empire, Commune et Troisième République",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

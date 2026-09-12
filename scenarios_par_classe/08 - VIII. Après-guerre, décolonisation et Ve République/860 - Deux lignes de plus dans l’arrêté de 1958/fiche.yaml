@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "860",
+  "slug": "deux-lignes-de-plus-dans-larrete-de-1958",
+  "titre": "Deux lignes de plus dans l’arrêté de 1958",
+  "resume": "FAMAK devient établissement pilote des équipements portuaires et de manutention. # VI. Encore plus petit : Hromova Balka",
+  "date_divergence": "1958",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "FAMAK devient établissement pilote des équipements portuaires et de manutention. # VI. Encore plus petit : Hromova Balka\n\nConception : grand groupe industriel socialiste puis, éventuellement, « Liebherr polonais » après 1989.",
+  "notes_conception": "grand groupe industriel socialiste puis, éventuellement, « Liebherr polonais » après 1989.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

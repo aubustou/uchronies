@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "919",
+  "slug": "lini-et-stevens-se-serrent-la-main",
+  "titre": "Lini et Stevens se serrent la main",
+  "resume": "Autonomie de Santo contre abandon de la sécession.",
+  "date_divergence": "1980",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Autonomie de Santo contre abandon de la sécession.\n\nConception : Vanuatu fédéral dès 1980.",
+  "notes_conception": "Vanuatu fédéral dès 1980.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "IX",
+  "periode": "La France des années 1980",
+    "plausibilite": "historique",
+    "echelle": "regionale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

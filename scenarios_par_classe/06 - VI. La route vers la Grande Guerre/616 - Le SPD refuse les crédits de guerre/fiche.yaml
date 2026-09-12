@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "616",
+  "slug": "le-spd-refuse-les-credits-de-guerre",
+  "titre": "Le SPD refuse les crédits de guerre",
+  "resume": "En août 1914, le parti reste uni contre les crédits.",
+  "date_divergence": "1914",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "En août 1914, le parti reste uni contre les crédits.\n\nConception : crise politique allemande dès l’ouverture de la guerre ; pas de Burgfrieden sous la même forme.",
+  "notes_conception": "crise politique allemande dès l’ouverture de la guerre ; pas de Burgfrieden sous la même forme.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VI",
+    "periode": "La route vers la Grande Guerre",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "236",
+  "slug": "le-chu-nom-devient-ecriture-detat",
+  "titre": "Le chữ Nôm devient écriture d’État",
+  "resume": "Standardisation officielle au XVe siècle.",
+  "date_divergence": "1400",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Standardisation officielle au XVe siècle.\n\nConception : culture administrative propre ; rapport différent à la Chine puis à l’alphabet latin.",
+  "notes_conception": "culture administrative propre ; rapport différent à la Chine puis à l’alphabet latin.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "II",
+    "periode": "Moyen Âge",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

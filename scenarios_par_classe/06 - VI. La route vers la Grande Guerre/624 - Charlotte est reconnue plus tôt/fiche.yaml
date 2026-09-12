@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "624",
+  "slug": "charlotte-est-reconnue-plus-tot",
+  "titre": "Charlotte est reconnue plus tôt",
+  "resume": "Le problème dynastique est réglé avant 1918.",
+  "date_divergence": "1918",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Le problème dynastique est réglé avant 1918.\n\nConception : Paris impose moins fortement sa tutelle diplomatique.",
+  "notes_conception": "Paris impose moins fortement sa tutelle diplomatique.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VI",
+    "periode": "La route vers la Grande Guerre",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

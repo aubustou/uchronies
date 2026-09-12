@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "858",
+  "slug": "une-botaniste-regarde-les-mauvaises-herbes",
+  "titre": "Une botaniste regarde les mauvaises herbes",
+  "resume": "Les phénomènes de bioaccumulation du nickel sur serpentinite sont compris plusieurs décennies plus tôt.",
+  "date_divergence": "1950",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "Les phénomènes de bioaccumulation du nickel sur serpentinite sont compris plusieurs décennies plus tôt.\n\nConception : naissance à Meuzac du phytomining/agromining ; station scientifique internationale.",
+  "notes_conception": "naissance à Meuzac du phytomining/agromining ; station scientifique internationale.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VIII",
+    "periode": "Après-guerre, décolonisation et Ve République",
+    "plausibilite": "historique",
+    "echelle": "locale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}

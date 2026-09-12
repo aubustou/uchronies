@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "numero": "795",
+  "slug": "maysaloun-tourne-autrement",
+  "titre": "Maysaloun tourne autrement",
+  "resume": "En 1920, le royaume arabe de Fayçal n’est pas écrasé.",
+  "date_divergence": "1920",
+  "precision_date": "annee",
+  "source_idee": {
+    "type": "originale",
+    "auteur": "moi"
+  },
+  "premisse_complete": "En 1920, le royaume arabe de Fayçal n’est pas écrasé.\n\nConception : Damas capitale durable d’un ensemble arabe syrien, éventuellement étendu vers Irak et Transjordanie.",
+  "notes_conception": "Damas capitale durable d’un ensemble arabe syrien, éventuellement étendu vers Irak et Transjordanie.",
+  "publication": {
+    "format": "premisse",
+    "statut": "a_developper",
+    "niveau_editorial": "atelier"
+  },
+  "classement": {
+    "classe": "VII",
+    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
+    "plausibilite": "historique",
+    "echelle": "mondiale",
+    "dominantes": [
+      "politique",
+      "institutionnelle"
+    ],
+    "tonalites": [
+      "ambigue"
+    ]
+  },
+  "relations": {
+    "variantes": [],
+    "scenarios_apparentes": []
+  }
+}
