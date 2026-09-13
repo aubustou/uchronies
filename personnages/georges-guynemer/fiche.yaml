@@ -1,0 +1,10 @@
+schema_version: 1
+slug: georges-guynemer
+nom: Georges Guynemer
+fictif: false
+nom_de_tri: Guynemer, Georges
+qualite: Aviateur français, as de la Grande Guerre
+naissance: '1894-12-24'
+mort: '1917-09-11'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Georges_Guynemer

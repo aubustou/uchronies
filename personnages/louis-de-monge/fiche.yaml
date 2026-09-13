@@ -1,0 +1,12 @@
+schema_version: 1
+slug: louis-de-monge
+nom: Louis de Monge
+fictif: false
+nom_de_tri: Monge, Louis de
+qualite: Ingénieur aéronautique belge, concepteur du Bugatti 100P
+naissance: '1890'
+mort: '1977-07-25'
+alias:
+- Louis-Pierre-Benoît de Monge de Franeau
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_de_Monge

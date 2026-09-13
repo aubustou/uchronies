@@ -1,0 +1,13 @@
+schema_version: 1
+slug: marcel-dassault
+nom: Marcel Dassault
+fictif: false
+nom_de_tri: Dassault, Marcel
+qualite: Ingénieur et industriel français de l’aéronautique
+naissance: '1892-01-22'
+mort: '1986-04-17'
+alias:
+- Marcel Bloch
+- Marcel Ferdinand Bloch
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Marcel_Dassault

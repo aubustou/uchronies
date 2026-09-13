@@ -1,0 +1,10 @@
+schema_version: 1
+slug: rene-fonck
+nom: René Fonck
+fictif: false
+nom_de_tri: Fonck, René
+qualite: Aviateur français, premier as français de la Grande Guerre
+naissance: 1894-03
+mort: '1953-06-18'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/René_Fonck

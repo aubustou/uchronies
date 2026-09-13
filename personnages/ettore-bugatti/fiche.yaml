@@ -1,0 +1,10 @@
+schema_version: 1
+slug: ettore-bugatti
+nom: Ettore Bugatti
+fictif: false
+nom_de_tri: Bugatti, Ettore
+qualite: Constructeur automobile et inventeur, promoteur du projet aéronautique 100P
+naissance: '1881-09-15'
+mort: '1947-08-21'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ettore_Bugatti

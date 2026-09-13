@@ -1,0 +1,1 @@
+Les dates de cette fiche sont celles de la biographie historique : Guynemer disparaît le 11 septembre 1917. Dans le scénario « Georges Guynemer finit la guerre », il survit à cette mission et vit encore le 11 septembre 1975.
