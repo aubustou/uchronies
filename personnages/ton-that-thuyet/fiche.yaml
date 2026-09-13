@@ -1,0 +1,12 @@
+schema_version: 1
+slug: ton-that-thuyet
+nom: Tôn Thất Thuyết
+fictif: false
+qualite: Mandarin, chef militaire et régent impérial vietnamien
+naissance: '1839-05-12'
+mort: '1913'
+alias:
+- Ton That Thuyet
+- Thuyết
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tôn_Thất_Thuyết

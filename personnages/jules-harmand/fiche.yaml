@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jules-harmand
+nom: Jules Harmand
+fictif: false
+qualite: Médecin, explorateur et diplomate français
+naissance: '1845-10-23'
+mort: '1921-01-14'
+alias:
+- François-Jules Harmand
+nom_de_tri: Harmand, Jules
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jules_Harmand

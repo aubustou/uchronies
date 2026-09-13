@@ -1,0 +1,12 @@
+schema_version: 1
+slug: tu-duc
+nom: Tự Đức
+fictif: false
+qualite: Empereur de la dynastie Nguyễn
+naissance: '1829-09-22'
+mort: 1883-07
+alias:
+- Tu Duc
+- Nguyễn Phúc Hồng Nhậm
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tự_Đức

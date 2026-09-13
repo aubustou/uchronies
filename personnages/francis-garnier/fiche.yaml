@@ -1,0 +1,12 @@
+schema_version: 1
+slug: francis-garnier
+nom: Francis Garnier
+fictif: false
+qualite: Officier de marine et explorateur français
+naissance: '1839-07-25'
+mort: '1873-12-21'
+alias:
+- Garnier
+nom_de_tri: Garnier, Francis
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Francis_Garnier

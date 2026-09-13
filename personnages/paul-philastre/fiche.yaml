@@ -1,0 +1,12 @@
+schema_version: 1
+slug: paul-philastre
+nom: Paul Philastre
+fictif: false
+qualite: Officier de marine, diplomate et spécialiste du droit vietnamien
+naissance: '1837'
+mort: '1902'
+alias:
+- Paul-Louis-Félix Philastre
+nom_de_tri: Philastre, Paul-Louis-Félix
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Paul-Louis-Félix_Philastre

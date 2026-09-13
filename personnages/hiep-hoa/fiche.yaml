@@ -1,0 +1,12 @@
+schema_version: 1
+slug: hiep-hoa
+nom: Hiệp Hòa
+fictif: false
+qualite: Empereur de la dynastie Nguyễn en 1883
+naissance: '1847-11-01'
+mort: '1883-11-29'
+alias:
+- Hiệp Hoà
+- Nguyễn Phúc Hồng Dật
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hiệp_Hoà

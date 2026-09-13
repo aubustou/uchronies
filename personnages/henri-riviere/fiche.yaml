@@ -1,0 +1,10 @@
+schema_version: 1
+slug: henri-riviere
+nom: Henri Rivière
+fictif: false
+qualite: Officier de marine et écrivain français
+naissance: '1827-07-12'
+mort: '1883-05-19'
+nom_de_tri: Rivière, Henri
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_Rivière_(militaire)
