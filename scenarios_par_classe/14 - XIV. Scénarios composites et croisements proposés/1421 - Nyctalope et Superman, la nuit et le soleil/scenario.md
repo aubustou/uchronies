@@ -61,16 +61,22 @@ La décision qui suit n'est donc pas matériellement impossible ; elle est polit
 ## La divergence
 
 Le 16 juin au soir, Georges Mandel obtient de Paul Reynaud qu'il ne présente pas sa démission.
-Le lendemain, avec l'appui de Charles de Gaulle, de Georges Catroux et d'une minorité de ministres, Reynaud fait voter le transfert provisoire du gouvernement à Alger.
-Les parlementaires qui le peuvent embarquent depuis Bordeaux, Marseille et Toulon avec des archives, une partie de la Banque de France et les services indispensables.
+Un ministre centriste accepte alors que le conseil refuse de demander les conditions d'armistice et autorise le transfert des services essentiels de l'État en Afrique du Nord.
+Pétain quitte le cabinet au lieu d'en recevoir la présidence ; Reynaud garde une majorité de guerre de quelques voix, trop étroite pour faire de l'exil une décision paisible.
+
+Le 17 juin, les ordres désignent les cabinets ministériels, les transmissions, une partie des services financiers, des archives, des officiers de liaison et les personnels nécessaires à la continuité de la Marine.
+Le *Massilia* quitte Le Verdon le 21 juin avec quelques élus, très loin d'une reconstitution complète des Chambres ; d'autres civils et militaires gagnent l'Afrique du Nord par avion ou par des bâtiments de guerre.
+Alger reçoit donc un gouvernement légal, mais sans parlement réuni ni administration intacte.
 
 Philippe Pétain prononce bien un appel à cesser le combat, mais il ne possède ni territoire, ni flotte, ni majorité institutionnelle pour lui donner une forme durable.
+Les Allemands espèrent un temps l'utiliser dans une commission de notables ; il refuse de présider un organe qui abolirait explicitement la République sans lui donner le moindre pouvoir.
 Le 22 juin 1940, aucune délégation française ne se rend à Rethondes.
 L'Allemagne ne signe donc pas d'armistice : elle déclare la métropole territoire ennemi soumis à son administration militaire et civile.
 
-Le 14 juillet, Hitler annonce à Paris le *Generalgouvernement Frankreich*.
-L'Alsace-Moselle est incorporée de fait au Reich, le Nord-Pas-de-Calais dépend de Bruxelles, les côtes deviennent une zone militaire et le reste du pays reçoit un Gauleiter.
-La République française, transférée à Alger, demeure légalement en guerre ; sur le continent, elle est administrativement abolie.
+À la mi-juillet, Hitler annonce à Paris le *Generalgouvernement Frankreich*.
+L'Alsace-Moselle est incorporée de fait au Reich, le Nord-Pas-de-Calais dépend de Bruxelles, les côtes deviennent une zone militaire et un Gauleiter reçoit l'autorité civile sur une large partie du reste du pays.
+Le commandement militaire, la police de sûreté et les services économiques gardent toutefois leurs prérogatives propres.
+La République française, transférée à Alger, demeure légalement en guerre ; sur le continent, elle est déclarée administrativement abolie.
 
 La différence transforme immédiatement le sens des choix individuels.
 Travailler avec l'occupant n'est plus participer à un État français dégradé : c'est servir directement un pouvoir qui proclame que la France n'existe plus.
@@ -82,8 +88,8 @@ Jean de La Hire ne devient pas républicain, mais son nationalisme ne trouve plu
 
 ## Jean de La Hire sans Vichy
 
-Jean de La Hire quitte Paris au début d'août 1940 avec sa femme et deux valises de manuscrits.
-Il passe par Marseille, Oran et Alger grâce à un réseau de libraires et d'anciens lecteurs qui le juge d'abord plus utile comme symbole que comme clandestin.
+Jean de La Hire quitte Paris à la fin de juin 1940 avec sa femme et deux valises de manuscrits.
+Il gagne Marseille avant la fermeture complète des voies maritimes, puis Oran et Alger dans l'un des convois civils protégés par la Marine.
 À soixante-deux ans, il supporte mal l'exil, les réunions ministérielles et l'idée que son nom puisse être réduit à celui d'un amuseur populaire.
 
 Il conserve toutes ses convictions : le culte de la grandeur française, l'hostilité à l'égalitarisme et la foi dans les chefs capables de décider.
