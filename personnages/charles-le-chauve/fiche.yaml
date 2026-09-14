@@ -1,0 +1,11 @@
+schema_version: 1
+slug: charles-le-chauve
+nom: Charles le Chauve
+fictif: false
+qualite: Roi de Francie occidentale et empereur carolingien
+alias:
+- Charles II le Chauve
+naissance: '0823-06-13'
+mort: '0877-10-06'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_II_le_Chauve

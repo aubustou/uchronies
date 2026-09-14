@@ -1,0 +1,11 @@
+schema_version: 1
+slug: lothaire-ier
+nom: Lothaire Ier
+fictif: false
+qualite: Empereur carolingien, fils de Louis le Pieux et roi de Francie médiane
+alias:
+- Lothaire
+naissance: 0795
+mort: '0855-09-29'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lothaire_Ier

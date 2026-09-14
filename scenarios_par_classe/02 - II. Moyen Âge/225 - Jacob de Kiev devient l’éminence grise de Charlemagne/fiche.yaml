@@ -2,28 +2,96 @@ schema_version: 2
 numero: '225'
 slug: jacob-de-kiev-devient-leminence-grise-de-charlemagne
 titre: Jacob de Kiev devient l’éminence grise de Charlemagne
-resume: Un érudit juif convainc Charlemagne que les ruines romaines sont les fragments d’une civilisation dont une partie du savoir a disparu.
-date_divergence: 0789
-precision_date: annee
+resume: Le 23 mars 789, Jacob obtient de Charlemagne une enquête sur les ouvrages et savoirs anciens.
+  Ses cahiers améliorent les réparations, mais alimentent aussi les réquisitions et les rêves de restauration
+  impériale.
+date_divergence: '0789-03-23'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'En 789, Jacob de Kiev est un érudit juif de la cour carolingienne, à la mémoire redoutable et à la physionomie inclassable. Il est aussi curieux des textes grecs, des sciences arabes et des traditions religieuses que de la mécanique et de l’astronomie. Il propose à Charlemagne une idée dérangeante : les ruines romaines ne sont pas seulement les preuves d’un empire vaincu, mais les vestiges d’une civilisation dont des savoirs entiers ont été perdus. Le roi fait alors relever inscriptions, ateliers abandonnés, bibliothèques, techniques hydrauliques et récits de voyageurs. La renaissance carolingienne devient une enquête méthodique sur les absences du passé ; elle enrichit l’Empire, tout en donnant à ses héritiers le désir dangereux de restaurer ce qu’ils ne comprennent plus.'
-notes_conception: |-
-  Jacob de Kiev n’est pas Jacques Bergier, né en 1912, déplacé dans le passé. C’est un personnage fictif qui en reprend la mémoire exceptionnelle, l’intelligence, la curiosité encyclopédique, le goût des savoirs étranges et la judaïté, sans en posséder les connaissances ni le destin.
+premisse_complete: 'À Aix-la-Chapelle, le 23 mars 789, l’érudit juif fictif Jacob de Kiev convainc Charlemagne
+  de faire relever ouvrages d’eau, inscriptions et titres de livres. Avec le clerc Adalhard et le charpentier
+  Raginbert, il rapproche témoignages, textes et gestes de métier, en conservant lacunes, erreurs et comptes
+  de chantiers. L’échec partiel du canal carolingien impose des limites ; les réparations de moulins et
+  de conduites profitent surtout aux domaines capables de les financer, parfois au prix de charges accrues
+  pour les dépendants. Après la mort de Jacob pendant l’hiver 819-820, ses cahiers survivent aux conflits
+  dynastiques et au partage de Verdun par leurs copies. Les restaurateurs proches de Lothaire transforment
+  pourtant les relevés incertains en promesses d’ouvrages impériaux. En Francie occidentale, Ermenrich
+  poursuit une transmission pratique, menacée par les raids et les ambitions de Charles le Chauve. Au
+  16 juin 877, le legs de Jacob est un réseau fragile de livres et d’artisans, sans révolution technique
+  ni Empire réunifié : mieux conserver les savoirs n’apprend toujours pas aux princes à financer leur
+  entretien ni à respecter leurs limites.'
+notes_conception: 'Jacob de Kiev n’est pas Jacques Bergier, né en 1912, déplacé dans le passé. C’est un
+  personnage fictif qui en reprend la mémoire exceptionnelle, l’intelligence, la curiosité encyclopédique,
+  le goût des savoirs étranges et la judaïté, sans en posséder les connaissances ni le destin.
 
-  Il reste entièrement un homme de la Renaissance carolingienne : ses questions, ses sources, son langage et ses hypothèses doivent venir des savoirs latins, grecs, arabes et juifs alors accessibles. Ne lui attribuer ni méthode scientifique moderne, ni information sur l’avenir, ni technologie ou catégories intellectuelles anachroniques.
+
+  Il reste entièrement un homme de la Renaissance carolingienne : ses questions, ses sources, son langage
+  et ses hypothèses doivent venir des savoirs latins, grecs, arabes et juifs alors accessibles. Ne lui
+  attribuer ni méthode scientifique moderne, ni information sur l’avenir, ni technologie ou catégories
+  intellectuelles anachroniques.
+
+
+  La date du 23 mars 789 reprend celle de l’Admonitio generalis, mais l’audience et les ordres de relevé
+  sont fictifs. Le repère cartographique désigne le site palatial, non une salle identifiée ; le grand
+  ensemble monumental est principalement postérieur à 789. La biographie kiévienne de Jacob est une convention
+  romanesque ; sa naissance approximative et sa mort située dans l’hiver 819-820 ne sont pas converties
+  en dates certaines.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: II
   periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - culturelle
+  - infrastructurelle
+  - institutionnelle
+  - politique
+  - sociale
+  - religieuse
+  tonalites:
+  - ambigue
 entites:
   personnages:
   - jacob-de-kiev
   - charlemagne
+  - alcuin
+  - adalhard-des-cahiers
+  - raginbert
+  - eginhard
+  - louis-le-pieux
+  - agobard-de-lyon
+  - lothaire-ier
+  - charles-le-chauve
+  - ermenrich-des-cahiers
+  personnages_libres:
+  - Isaac
+  - Wulfard
+  - Bertrude
+  - Samuel
+  - Hruodswind
+  - Folcrad
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Résidence royale d’Aix-la-Chapelle, site du palais carolingien
+  latitude: 50.77556
+  longitude: 6.08389
+editorial:
+  question_centrale: Comment conserver les limites d’un savoir lorsque le pouvoir veut y lire une promesse
+    de grandeur ?
+  singularite: Une tuile romaine ouvre une enquête carolingienne où copistes et artisans conservent aussi
+    les erreurs, les dépenses et les absences ; les copies survivent mieux que les précautions de leurs
+    auteurs.
+  conflit_structurant: Gardiens des témoignages et praticiens de l’entretien affrontent les princes qui
+    convertissent des vestiges incomplets en droits de restaurer et de réquisitionner.
+  motifs:
+  - idee-devenue-institution
+  - savoir-marginal
+  - gardien-de-continuite
