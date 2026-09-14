@@ -3,8 +3,8 @@ type: miroir
 titre: Les Hommes de…
 question: Quel de Gaulle aurait émergé si la France libre avait dû emprunter sa première légitimité à un autre morceau du
   monde ?
-resume: Dans notre monde, de Gaulle est l’homme de Londres. Ces dix-sept variantes lui donnent ailleurs une ressource différente
-  — reconnaissance, territoire, armée, République, Empire ou défaite — et font revenir à Paris dix-sept géographies mentales
+resume: Dans notre monde, de Gaulle est l’homme de Londres. Ces dix-neuf variantes lui donnent ailleurs une ressource différente
+  — reconnaissance, territoire, armée, République, Empire ou défaite — et font revenir à Paris dix-neuf géographies mentales
   du gaullisme.
 niveau_editorial: atelier
 membres:
@@ -42,3 +42,7 @@ membres:
   role: Riyad apprend à de Gaulle la souveraineté d’une puissance faible parmi les grands.
 - scenario: lhomme-de-paris
   role: Paris fonde l’autorité du général dans une défaite nationale visible.
+- scenario: lhomme-de-limoges
+  role: Limoges apprend au général clandestin à réunir la Résistance intérieure en État.
+- scenario: lhomme-de-belgrade
+  role: Belgrade confronte de Gaulle aux légitimités rivales d’une guerre civile.
