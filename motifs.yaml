@@ -321,6 +321,9 @@
   - scenario: le-tcherkassy-espagnol
     position: 2
     role: À Malaga, il tente de répéter en politique une réussite qui ne pouvait arriver qu’une fois.
+  - scenario: degrelle-chatbot-ia-extreme-droite
+    position: 3
+    role: Après sa mort, une machine prolonge l’exploit réel en légende disponible à toute heure.
 - id: gardiens-de-continuite
   titre: Les gardiens de continuité
   question: Qui conserve les idées qu'une époque ne sait pas encore employer ?
