@@ -28,6 +28,5 @@ editorial:
   singularite: 'L’échec de l’allemand standard ne supprime pas la culture germanique : il la rend franco-germanophone, dialectale et politiquement disputée.'
   conflit_structurant: Le compromis linguistique rapproche les élites et les régions, mais crée une nouvelle frontière entre ceux qui maîtrisent le sabir d’État et les autres.
   motifs:
-  - idee-devenue-institution
-  - centre-contre-peripherie
-  - ordre-et-liberte-liberte-et-ordre
+    - idee-devenue-institution
+    - centre-contre-peripherie

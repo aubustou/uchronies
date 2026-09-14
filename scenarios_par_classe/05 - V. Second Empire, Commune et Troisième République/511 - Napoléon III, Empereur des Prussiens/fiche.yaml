@@ -78,9 +78,9 @@ editorial:
   singularite: 'Le retour de Napoléon III ne sauve pas l’Empire de Sedan : il fait de la défaite, de la Commune et de l’occupation allemande les trois fondations du régime.'
   conflit_structurant: L’armée qui permet à Napoléon de reprendre Paris lui fournit aussi la preuve durable qu’il ne maîtrise ni sa naissance ni sa paix.
   motifs:
-  - retour-du-fondateur
-  - homme-providentiel
-  - victoire-empoisonnee
+    - retour-du-fondateur
+    - homme-providentiel
+    - victoire-empoisonnee
 entites:
   personnages:
   - napoleon-iii

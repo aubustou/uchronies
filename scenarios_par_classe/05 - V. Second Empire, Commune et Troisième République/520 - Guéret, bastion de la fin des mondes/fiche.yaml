@@ -77,9 +77,8 @@ editorial:
     sans partager leurs raisons de vivre ici ; l’accueil et la mise en récit du territoire redistribuent
     revenus, travail et droit de se définir.
   motifs:
-  - l-atlantide-de-gueret
-  - idee-devenue-institution
-  - centre-contre-peripherie
+    - idee-devenue-institution
+    - centre-contre-peripherie
 entites:
   personnages:
   - sylvain-durif

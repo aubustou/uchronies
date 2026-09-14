@@ -1,0 +1,27 @@
+id: evangiles-divergents
+type: miroir
+titre: Les Évangiles divergents
+question: Quelle Église naît lorsque la mémoire de Jésus change avant d’être fixée ?
+resume: Des divergences sur Jésus, ses témoins et la transmission de sa parole ouvrent plusieurs christianismes possibles.
+niveau_editorial: atelier
+redirections:
+- evangiles-divergents
+membres:
+- scenario: jesus-preche-la-communaute-des-biens
+  role: La communauté des biens devient une institution.
+- scenario: jesus-preche-la-liberte-des-echanges
+  role: L'échange libre devient la voie de la foi.
+- scenario: jesus-preche-le-cynisme-de-diogene
+  role: L'itinérance et la franchise résistent à l'institution.
+- scenario: jesus-preche-la-lutte-armee
+  role: Le Messie devient le chef d'une résistance armée.
+- scenario: jesus-regne-sur-la-judee
+  role: Le Royaume de Dieu devient un pouvoir terrestre.
+- scenario: jesus-preche-le-confucianisme
+  role: Le rite et le gouvernement vertueux redéfinissent l'Église.
+- scenario: saint-jean-est-une-femme
+  role: Le témoignage apostolique devient féminin.
+- scenario: l-evangile-selon-sainte-marie-madeleine-devient-le-cinquieme-evangile
+  role: La rivalité entre Pierre et Marie entre dans le canon.
+- scenario: le-christianisme-et-le-judaisme-restent-des-traditions-interpretatives-orales
+  role: La mémoire vivante l’emporte sur le texte fixé.

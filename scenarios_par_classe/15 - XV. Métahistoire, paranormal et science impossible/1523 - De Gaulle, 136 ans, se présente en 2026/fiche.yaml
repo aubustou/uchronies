@@ -22,9 +22,9 @@ classement:
   periode: Métahistoire, paranormal et science impossible
 editorial:
   motifs:
-  - retour-du-fondateur
-  - homme-providentiel
-  - incarnations-de-la-france
+    - retour-du-fondateur
+    - homme-providentiel
+    - incarnations-de-la-france
 relations:
   variantes: []
   scenarios_apparentes: []

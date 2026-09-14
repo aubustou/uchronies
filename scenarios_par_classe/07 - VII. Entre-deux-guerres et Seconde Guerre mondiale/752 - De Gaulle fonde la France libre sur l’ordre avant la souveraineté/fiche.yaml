@@ -22,7 +22,7 @@ classement:
   periode: Entre-deux-guerres et Seconde Guerre mondiale
 editorial:
   motifs:
-  - ordre-et-liberte-liberte-et-ordre
+    - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
   scenarios_apparentes: []

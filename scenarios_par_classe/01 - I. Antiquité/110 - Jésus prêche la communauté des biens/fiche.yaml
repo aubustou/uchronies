@@ -78,11 +78,9 @@ editorial:
   singularite: 'Le scénario ne se limite pas à un Jésus « social » : il lui donne une règle matérielle transmissible — table ouverte, caisses, contrôle des dettes et clefs séparées — dont les détournements façonnent dix-neuf siècles d''histoire.'
   conflit_structurant: Les communautés doivent administrer les réserves qui les libèrent ; l'Église, les États et les notables cherchent sans cesse à transformer cette administration collective en propriété et en pouvoir de commandement.
   motifs:
-  - idee-devenue-institution
-  - centre-contre-peripherie
-  - reussite-devenue-catastrophe
-  - evangiles-divergents
-  - les-jesus
+    - idee-devenue-institution
+    - centre-contre-peripherie
+    - la-reussite-comme-catastrophe
 apport_original: Une généalogie institutionnelle de la communauté des biens, depuis les villages galiléens jusqu'aux plateformes de travail, qui fait de la séparation des clefs le test récurrent de toute émancipation collective.
 relations:
   variantes: []

@@ -100,8 +100,7 @@ entites:
   personnages:
     - robert-oppenheimer
 editorial:
-  motifs:
-    - le-japon-de-la-reaction-en-chaine
+  motifs: []
 relations:
   variantes: []
   scenarios_apparentes: []

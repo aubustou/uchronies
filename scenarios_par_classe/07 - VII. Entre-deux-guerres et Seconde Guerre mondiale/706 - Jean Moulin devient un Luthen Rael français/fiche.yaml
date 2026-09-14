@@ -50,6 +50,5 @@ editorial:
   singularite: Jean Moulin survit à Caluire non grâce à la découverte d’un traître, mais parce qu’il choisit de traiter sa propre organisation comme compromise.
   conflit_structurant: L’efficacité acquise contre l’occupant protège la Libération, puis survit à son fondateur et rend tentante une tutelle secrète sur les institutions élues.
   motifs:
-  - imitation-de-l-adversaire
-  - ordre-et-liberte-liberte-et-ordre
-  - victoire-empoisonnee
+    - imitation-de-l-adversaire
+    - victoire-empoisonnee

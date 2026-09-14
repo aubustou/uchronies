@@ -42,8 +42,7 @@ editorial:
   singularite: 'La gamme de figurines n''est pas le décor commercial du récit : elle impose ses formes, finance les films et rend visible la chaîne matérielle qui transforme une esthétique européenne en culture mondiale.'
   conflit_structurant: Pour résister au monopole de Star Wars, Caméra One imite son modèle de licence ; les artistes gagnent un droit de regard mais perdent la maîtrise des corps, des usines et des images que cette réussite met en circulation.
   motifs:
-  - le-monde-selon-dune
-  - imitation-de-l-adversaire
+    - imitation-de-l-adversaire
 entites:
   personnages:
   - michel-seydoux

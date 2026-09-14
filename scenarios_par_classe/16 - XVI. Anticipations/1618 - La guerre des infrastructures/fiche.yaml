@@ -98,10 +98,7 @@ editorial:
   question_centrale: Que reste-t-il de la France lorsque l’armistice cesse d’être une parenthèse ?
   singularite: La guerre intérieure est racontée à hauteur de maintenance, de ravitaillement, de données et de chaînes industrielles, là où l’on ne peut plus séparer un geste civil d’un choix de camp.
   conflit_structurant: Préserver des institutions françaises peut limiter l’occupation ou installer durablement ses mécanismes.
-  motifs:
-  - france-apres-l-armistice-de-2026
-  - ordre-et-liberte-liberte-et-ordre
-
+  motifs: []
 relations:
   variantes: []
   scenarios_apparentes:

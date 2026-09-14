@@ -85,8 +85,7 @@ classement:
   - ambigue
   - epique
 editorial:
-  motifs:
-  - revolutio-industrialis
+  motifs: []
 entites:
   personnages:
   - jules-cesar

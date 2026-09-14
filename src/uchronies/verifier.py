@@ -10,14 +10,14 @@ from pathlib import Path
 from .site import (
     SOURCE_DIR,
     charge_motifs,
+    charge_parcours,
     charge_personnages,
-    dossier_couvertures_parcours,
     erreurs_personnages_libres,
     lit_fiche,
     trouve_scenarios,
-    verifie_couvertures_parcours,
     verifie_dossiers_sans_fiche,
     verifie_fiche,
+    verifie_parcours_references,
 )
 
 CHIFFRES_DE_CLASSE = {
@@ -72,23 +72,13 @@ def verifie_classement_dossiers(fiches: list[tuple[Path, dict[str, object]]]) ->
 
 
 def verifie_vocabulaire_motifs(fiches: list[tuple[Path, dict[str, object]]], motifs: dict[str, object]) -> None:
-    """Refuse les étiquettes inconnues et les sélections éditoriales incohérentes."""
-    par_slug = {str(metadata["slug"]): (fiche, metadata) for fiche, metadata in fiches}
+    """Refuse les étiquettes structurantes inconnues."""
     erreurs = [
         f"{fiche}: editorial.motifs cible un motif non déclaré : {motif}."
         for fiche, metadata in fiches
         for motif in (metadata.get("editorial") or {}).get("motifs", [])
         if motif not in motifs
     ]
-    for motif in motifs.values():
-        for membre in motif.selection:
-            fiche, metadata = par_slug.get(membre.scenario, (None, None))
-            if fiche is None or metadata is None:
-                erreurs.append(f"Motif {motif.identifiant}: scénario de sélection inconnu : {membre.scenario}.")
-            elif motif.identifiant not in (metadata.get("editorial") or {}).get("motifs", []):
-                erreurs.append(
-                    f"{fiche}: la sélection du motif {motif.identifiant} exige editorial.motifs: {motif.identifiant}."
-                )
     if erreurs:
         raise ValueError("\n".join(erreurs))
 
@@ -187,6 +177,11 @@ def main() -> None:
         motifs = charge_motifs(source)
     except ValueError as erreur:
         erreurs.append(str(erreur))
+    parcours = None
+    try:
+        parcours = charge_parcours(source)
+    except ValueError as erreur:
+        erreurs.append(str(erreur))
     personnages: dict[str, object] | None = None
     try:
         personnages = charge_personnages(source)
@@ -212,10 +207,11 @@ def main() -> None:
     if motifs is not None:
         try:
             verifie_vocabulaire_motifs(fiches_valides, motifs)
-            verifie_couvertures_parcours(
-                motifs,
-                dossier_couvertures_parcours(source),
-            )
+        except ValueError as erreur:
+            erreurs.append(str(erreur))
+    if parcours is not None:
+        try:
+            verifie_parcours_references({str(metadata["slug"]) for _, metadata in fiches_valides}, parcours)
         except ValueError as erreur:
             erreurs.append(str(erreur))
     if erreurs:

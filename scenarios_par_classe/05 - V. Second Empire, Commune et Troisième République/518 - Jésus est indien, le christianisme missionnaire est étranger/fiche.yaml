@@ -78,8 +78,7 @@ classement:
   - ambigue
   - epique
 editorial:
-  motifs:
-  - jesus-avatar-de-vishnou
+  motifs: []
 entites:
   personnages:
   - jesus

@@ -49,9 +49,8 @@ editorial:
   conflit_structurant: >-
     La lenteur protège des conquêtes éclair, mais elle fait des passages, des greniers et des réseaux des instruments de domination durable.
   motifs:
-  - empire-des-flux
-  - centre-contre-peripherie
-  - confederation-instable
+    - centre-contre-peripherie
+    - confederation-instable
 entites:
   personnages:
   - jules-cesar

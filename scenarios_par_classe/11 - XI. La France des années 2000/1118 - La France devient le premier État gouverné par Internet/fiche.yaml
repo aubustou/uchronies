@@ -19,7 +19,7 @@ classement:
   periode: La France des années 2000
 editorial:
   motifs:
-  - etat-et-impossible
+    - etat-et-impossible
 relations:
   variantes: []
   scenarios_apparentes: []

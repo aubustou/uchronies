@@ -63,10 +63,8 @@ editorial:
   singularite: 'La fermeture n’est pas un blocus proclamé : elle se fabrique par des règles de risque qui donnent aux assureurs et aux opérateurs de données une autorité pratique sur les routes.'
   conflit_structurant: Les États doivent coopérer pour garder un passage ouvert, tout en utilisant le couloir et ses normes pour prolonger leurs propres souverainetés ; les équipages et les communautés côtières en supportent le coût.
   motifs:
-  - empire-des-flux
-  - centre-contre-peripherie
-  - idee-devenue-institution
-  - fin-de-la-mer-libre
+    - centre-contre-peripherie
+    - idee-devenue-institution
 entites:
   personnages:
   - lin-mei-yu

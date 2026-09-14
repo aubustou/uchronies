@@ -1,0 +1,23 @@
+id: le-monde-selon-dune
+type: cycle
+titre: Le monde selon Dune
+question: Que devient l'imaginaire mondial quand Dune, et non Star Wars, lui apprend à rêver ?
+resume: Une trilogie impossible devient la matrice de la science-fiction populaire, puis déplace les références politiques
+  et la géographie morale de la culture occidentale.
+niveau_editorial: atelier
+redirections:
+- le-monde-selon-dune
+couverture: couverture.png
+membres:
+- scenario: michel-seydoux-sauve-le-dune-de-jodorowsky
+  numero: '1'
+  relation: principal
+  role: La trilogie psychédélique survit au projet impossible.
+- scenario: star-wars-apprend-a-dune-a-vendre-des-jouets
+  numero: '2'
+  relation: principal
+  role: Le merchandising rend l'esthétique de Dune universelle.
+- scenario: le-monde-appartient-a-dune
+  numero: '3'
+  relation: principal
+  role: La nouvelle mythologie transforme les récits de victoire et de salut.

@@ -57,9 +57,8 @@ editorial:
     de propriétaires, de caisses enrichies et de soldats ; leurs révoltes risquent de rétablir le prélèvement
     qu’ils condamnent.
   motifs:
-  - idee-devenue-institution
-  - religions-de-la-route
-  - imitation-de-l-adversaire
+    - idee-devenue-institution
+    - imitation-de-l-adversaire
 entites:
   personnages:
   - mahomet

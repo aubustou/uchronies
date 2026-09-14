@@ -59,8 +59,7 @@ editorial:
     partenaires n'acceptent de la financer qu'en empêchant qu'elle devienne un
     programme français déguisé.
   motifs:
-  - les-deux-pesquet
-  - idee-devenue-institution
+    - idee-devenue-institution
 entites:
   personnages:
     - thomas-pesquet

@@ -1,0 +1,29 @@
+id: les-jesus
+type: miroir
+titre: Les Jésus
+question: Quelle religion naît lorsque Jésus prêche autrement, ou grandit ailleurs ?
+resume: Dix bifurcations changent le message, le milieu ou le rôle politique de Jésus avant que le christianisme ne se fixe.
+niveau_editorial: atelier
+redirections:
+- les-jesus
+membres:
+- scenario: jesus-preche-la-communaute-des-biens
+  role: La communauté des biens devient le cœur de l’Église.
+- scenario: jesus-preche-la-liberte-des-echanges
+  role: Les échanges deviennent la voie de la foi.
+- scenario: jesus-preche-le-cynisme-de-diogene
+  role: L’itinérance résiste à l’institution.
+- scenario: jesus-preche-la-lutte-armee
+  role: Le Messie devient mémoire de résistance.
+- scenario: jesus-regne-sur-la-judee
+  role: Une royauté sacrée fonde la succession.
+- scenario: jesus-preche-le-confucianisme
+  role: Le rite et l’exemple remplacent le salut individuel.
+- scenario: jesus-de-cilicie
+  role: La diaspora anatolienne devient le premier centre.
+- scenario: jesus-d-egypte
+  role: Alexandrie donne son cadre intellectuel au mouvement.
+- scenario: jesus-de-gaule
+  role: Massalia partage les origines avec la Judée.
+- scenario: jesus-change-le-vin-en-eau
+  role: L’eau plutôt que le vin organise la puissance chrétienne.

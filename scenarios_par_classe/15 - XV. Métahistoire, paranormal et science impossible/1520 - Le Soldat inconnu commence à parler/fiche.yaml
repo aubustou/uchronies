@@ -64,9 +64,8 @@ editorial:
   conflit_structurant: Les mandataires veulent rendre les messages obligatoires ; les fiduciaires réservent
     la décision aux élus ; les contradicteurs refusent tout mandat politique aux morts.
   motifs:
-  - idee-devenue-institution
-  - etat-et-impossible
-  - victoire-empoisonnee
+    - idee-devenue-institution
+    - victoire-empoisonnee
 entites:
   personnages:
   - georges-clemenceau

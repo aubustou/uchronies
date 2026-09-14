@@ -42,7 +42,6 @@ editorial:
   singularite: Le rire cesse d’être une liberté pour devenir un instrument de santé publique, donc de gouvernement.
   conflit_structurant: Une médecine de la joie ne peut être administrée sans devenir une police de l’humeur.
   motifs:
-  - savoir-marginal
-  - idee-devenue-institution
-  - reussite-devenue-catastrophe
-  - la-reussite-comme-catastrophe
+    - les-savoirs-que-personne-ne-lisait
+    - idee-devenue-institution
+    - la-reussite-comme-catastrophe

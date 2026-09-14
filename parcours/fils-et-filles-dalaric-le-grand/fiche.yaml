@@ -1,0 +1,17 @@
+id: fils-et-filles-dalaric-le-grand
+type: cycle
+titre: Fils et filles d’Alaric le Grand
+question: Que devient l’Europe occidentale lorsqu’un royaume wisigoth enraciné en Gaule survit assez longtemps pour déjouer
+  ses conquérants successifs ?
+resume: De l’implantation de 418 à la résistance aux Vandales, aux Francs et aux armées arabes, le royaume de Toulouse devient
+  le centre durable d’une Europe romano-gothique entre Atlantique et Méditerranée.
+niveau_editorial: atelier
+membres:
+- scenario: les-wisigoths-conservent-toute-la-gaule
+  numero: '1'
+  relation: principal
+  role: L’implantation de 418 et la victoire de Vouillé fondent le royaume romano-gothique.
+- scenario: le-royaume-wisigoth-resiste-aux-vandales-aux-francs-et-aux-arabes
+  numero: '2'
+  relation: principal
+  role: Le royaume affronte ses conquérants successifs et transforme durablement l’Europe occidentale.

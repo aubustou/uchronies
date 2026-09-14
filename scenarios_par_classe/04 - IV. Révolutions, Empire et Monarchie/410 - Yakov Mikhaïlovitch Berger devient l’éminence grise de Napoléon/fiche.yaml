@@ -60,12 +60,9 @@ editorial:
   singularite: Une uchronie napoléonienne où un autodidacte prodigieux ne produit pas des machines miracles, mais une méthode de renseignement, de logistique et d’industrie.
   conflit_structurant: Berger veut classer l’inconnu pour empêcher les désastres ; Napoléon et ses successeurs veulent s’en servir pour maîtriser les hommes.
   motifs:
-  - savoir-marginal
-  - gardien-de-continuite
-  - idee-devenue-institution
-  - empire-des-flux
-  - gardiens-de-continuite
-  - les-savoirs-que-personne-ne-lisait
+    - les-savoirs-que-personne-ne-lisait
+    - gardiens-de-continuite
+    - idee-devenue-institution
 relations:
   variantes: []
   scenarios_apparentes: []

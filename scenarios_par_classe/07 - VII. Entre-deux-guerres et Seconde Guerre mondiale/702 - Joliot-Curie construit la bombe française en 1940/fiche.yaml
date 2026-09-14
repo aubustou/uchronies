@@ -48,6 +48,5 @@ editorial:
   singularite: La bombe existe avant l’État capable de la porter politiquement.
   conflit_structurant: La France ne peut ni employer ni abandonner ce qu’elle vient d’inventer.
   motifs:
-  - reussite-devenue-catastrophe
-  - homme-providentiel
-  - la-reussite-comme-catastrophe
+    - la-reussite-comme-catastrophe
+    - homme-providentiel

@@ -1,0 +1,14 @@
+id: religions-de-la-route
+type: miroir
+titre: Religions de la route
+question: Une religion peut-elle fonder son universalité sur ce qui circule plutôt que sur une terre sacrée ?
+resume: Deux religions naissent de la nécessité de garantir les routes, les marchés et les passages plutôt que de conquérir
+  tous les territoires.
+niveau_editorial: atelier
+redirections:
+- religions-de-la-route
+membres:
+- scenario: le-prophete-des-puits
+  role: Le Sahel organise la route et l’eau.
+- scenario: ansgar-apprend-aux-vikings-a-inventer-une-religion
+  role: Les mers sont soumises au Serment.

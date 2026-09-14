@@ -101,6 +101,6 @@ editorial:
   conflit_structurant: La préparation des réformes protège les usagers contre l’improvisation, mais réserve
     la négociation aux professionnels et aux organisations déjà capables de peser.
   motifs:
-  - homme-providentiel
-  - idee-devenue-institution
-  - centre-contre-peripherie
+    - homme-providentiel
+    - idee-devenue-institution
+    - centre-contre-peripherie

@@ -1,0 +1,16 @@
+id: du-biscuit-pour-les-vantards
+type: cycle
+titre: Du biscuit pour les vantards
+question: Que devient un homme qui reçoit une fois la preuve éclatante qu’il avait raison ?
+resume: Une réussite tactique réelle nourrit durant cinquante ans la légende d’un homme qui ne sait plus distinguer son exploit,
+  ses interprétations et ses mensonges.
+niveau_editorial: atelier
+membres:
+- scenario: degrelle-sauve-larmee-allemande
+  numero: '1'
+  relation: principal
+  role: Tcherkassy donne à Degrelle l’exploit authentique sur lequel il bâtit sa légende.
+- scenario: le-tcherkassy-espagnol
+  numero: '2'
+  relation: principal
+  role: À Malaga, il tente de répéter en politique une réussite qui ne pouvait arriver qu’une fois.

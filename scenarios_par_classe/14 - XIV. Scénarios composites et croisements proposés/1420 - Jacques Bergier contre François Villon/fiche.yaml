@@ -35,7 +35,6 @@ editorial:
   singularite: L’enquête oppose l’appareil de signaux faibles bâti par Jacques Bergier à la continuité clandestine d’un François Villon immortel infiltré dans l’histoire.
   conflit_structurant: Pour empêcher Villon de confisquer l’État, Bergier doit étendre les archives et les services secrets au risque de fabriquer une souveraineté sans contrôle public.
   motifs:
-  - savoir-marginal
-  - gardien-de-continuite
-  - gardiens-de-continuite
-  - incarnation-nationale
+    - les-savoirs-que-personne-ne-lisait
+    - gardiens-de-continuite
+    - incarnations-de-la-france

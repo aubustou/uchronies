@@ -50,5 +50,5 @@ editorial:
   singularite: La Commune survit non par la victoire mais par le sous-sol qu’elle administre.
   conflit_structurant: Tenir Paris suppose de renoncer à la France.
   motifs:
-  - empire-des-flux
-  - idee-devenue-institution
+    - idee-devenue-institution
+    - empire-des-flux

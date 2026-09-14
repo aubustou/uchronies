@@ -35,8 +35,8 @@ editorial:
   singularite: Six feuilles égarées, plutôt qu'une bataille ou une invention, déplacent l'histoire européenne des variations et la manière même de représenter musicalement l'Espagne.
   conflit_structurant: Le manuscrit retrouvé doit-il être protégé comme une preuve irremplaçable, ou rendu aux interprètes qui veulent en faire la tradition partagée qu'il n'a jamais pu devenir ?
   motifs:
-  - musique-autrement
-  - gardien-de-continuite
+    - musique-autrement
+    - gardiens-de-continuite
 entites:
   personnages:
   - arcangelo-corelli

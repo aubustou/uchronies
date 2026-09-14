@@ -136,11 +136,8 @@ editorial:
   singularite: Quatre focales autonomes suivent une même défaite de 2026 sans imposer de vainqueur en 2031.
   conflit_structurant: Préserver des institutions françaises peut limiter l’occupation ou installer durablement ses mécanismes.
   motifs:
-  - france-apres-l-armistice-de-2026
-  - centre-contre-peripherie
-  - confederation-instable
-  - empire-des-flux
-
+    - centre-contre-peripherie
+    - confederation-instable
 relations:
   variantes: []
   scenarios_apparentes:

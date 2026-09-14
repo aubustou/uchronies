@@ -70,8 +70,8 @@ editorial:
   conflit_structurant: 'Centraliser rend le savoir utilisable, mais aussi saisissable : souveraineté industrielle,
     propriété des inventions et protection des personnes cessent de coïncider.'
   motifs:
-  - idee-devenue-institution
-  - gardien-de-continuite
+    - idee-devenue-institution
+    - gardiens-de-continuite
 entites:
   personnages:
   - cesar-campinchi

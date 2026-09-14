@@ -1,0 +1,26 @@
+id: les-deux-pesquet
+type: miroir
+titre: Un homme dans l’espace
+question: Que devient la présence française dans l’espace lorsque Thomas Pesquet ne peut, ne veut ou ne doit pas revenir sur
+  Terre ?
+resume: Huit récits où l’orbite fait successivement de Thomas Pesquet un naufragé, un quarantenaire, un symbole politique,
+  un émigrant ou un justiciable sans territoire.
+niveau_editorial: atelier
+couverture: couverture.png
+membres:
+- scenario: thomas-pesquet-ne-peut-pas-revenir-sur-terre
+  role: La panne des capsules révèle la dépendance spatiale de l’Europe.
+- scenario: thomas-pesquet-ne-doit-pas-revenir-sur-terre
+  role: La quarantaine transforme l’ISS en lazaret extraterrestre.
+- scenario: thomas-pesquet-nose-pas-revenir-sur-terre
+  role: Une idole politique devient réfugiée au-dessus de son propre pays.
+- scenario: thomas-pesquet-ne-sait-pas-revenir-sur-terre
+  role: La station survit quand le système terrestre qui permet le retour s’effondre.
+- scenario: thomas-pesquet-na-pas-besoin-de-revenir-sur-terre
+  role: Le séjour prolongé devient la première émigration orbitale.
+- scenario: thomas-pesquet-ne-peut-pas-ne-pas-revenir-sur-terre
+  role: Les règles de rotation expulsent un astronaute que tout incite à rester.
+- scenario: thomas-pesquet-na-pas-le-droit-de-revenir-sur-terre
+  role: Un conflit de juridictions interdit à un citoyen français de rentrer sur Terre.
+- scenario: thomas-pesquet-ne-veut-pas-revenir-sur-terre
+  role: Après une avarie, l’astronaute fait de la station un asile politique.

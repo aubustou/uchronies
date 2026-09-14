@@ -264,32 +264,30 @@ liens:
     def genere(self, sortie: Path) -> None:
         genere(sortie, self.source)
 
-    def cree_motif_edito_de_test(self) -> None:
-        """Enrichit un motif partagé avec une sélection ordonnée et sa redirection historique."""
-        motifs = self.racine / "motifs.yaml"
-        motifs.write_text(
-            motifs.read_text(encoding="utf-8").replace(
-                "  question: Que coûte une victoire à ceux qui l’ont remportée ?\n",
-                """  question: Que coûte une victoire à ceux qui l’ont remportée ?
-  resume: Deux divergences en regard.
-  presentation: miroir
-  niveau_editorial: canon
-  selection:
-  - scenario: scenario-developpe
-    position: 1
-    role: Première réponse
-  - scenario: premisse-a-revoir
-    position: 2
-    role: Seconde réponse
-  redirections: [duo-test]
+    def cree_parcours_de_test(self) -> None:
+        """Crée un miroir dans son dossier, avec une redirection historique."""
+        dossier = self.racine / "parcours" / "miroir-test"
+        dossier.mkdir(parents=True)
+        (dossier / "fiche.yaml").write_text(
+            """id: miroir-test
+type: miroir
+titre: Victoire empoisonnée
+question: Que coûte une victoire à ceux qui l’ont remportée ?
+resume: Deux divergences en regard.
+niveau_editorial: canon
+redirections: [duo-test]
+membres:
+- scenario: scenario-developpe
+  role: Première réponse
+- scenario: premisse-a-revoir
+  role: Seconde réponse
 """,
-            ),
             encoding="utf-8",
         )
 
     def test_les_liens_locaux_des_pages_generees_existent(self) -> None:
         """Chaque page publique doit référencer uniquement des ressources locales présentes."""
-        self.cree_motif_edito_de_test()
+        self.cree_parcours_de_test()
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
@@ -306,55 +304,31 @@ liens:
 
         self.assertEqual(manquants, [])
 
-    def test_un_motif_peut_porter_une_selection_edito_et_une_redirection(self) -> None:
-        """Un motif conserve l'ordre, les rôles et les anciennes URL des parcours éditoriaux."""
-        self.cree_motif_edito_de_test()
+    def test_un_parcours_a_sa_fiche_et_sa_redirection(self) -> None:
+        """Un miroir porte ses rôles et ses anciennes URL depuis son propre dossier."""
+        self.cree_parcours_de_test()
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
-            motif = (sortie / "parcours" / "victoire-empoisonnee.html").read_text(encoding="utf-8")
+            parcours = (sortie / "parcours" / "miroir-test.html").read_text(encoding="utf-8")
             redirection = (sortie / "collections" / "duo-test.html").read_text(encoding="utf-8")
 
-        self.assertIn('href="parcours/victoire-empoisonnee.html"', accueil)
-        self.assertIn('class="meta">Motif structurant <span class="badge badge-canon">', accueil)
-        self.assertIn("Sélection éditoriale", motif)
-        self.assertIn('class="carte-image"', motif)
-        self.assertIn("Première réponse", motif)
-        self.assertIn("Deux divergences en regard.", motif)
+        self.assertIn('href="parcours/miroir-test.html"', accueil)
+        self.assertIn('class="meta">Miroir <span class="badge badge-canon">', accueil)
+        self.assertIn("Scénarios en regard", parcours)
+        self.assertIn('class="carte-image"', parcours)
+        self.assertIn("Première réponse", parcours)
+        self.assertIn("Deux divergences en regard.", parcours)
         self.assertIn('http-equiv="refresh"', redirection)
-        self.assertIn("../parcours/victoire-empoisonnee.html", redirection)
+        self.assertIn("../parcours/miroir-test.html", redirection)
 
-    def test_le_type_declare_d_un_motif_remplace_le_libelle_generique(self) -> None:
-        """Un motif peut nommer précisément sa collection."""
-        self.cree_motif_edito_de_test()
-        motifs = self.racine / "motifs.yaml"
-        motifs.write_text(
-            motifs.read_text(encoding="utf-8").replace(
-                "  presentation: miroir\n",
-                "  type: Collection en regard\n  presentation: miroir\n",
-            ),
-            encoding="utf-8",
-        )
-
-        with tempfile.TemporaryDirectory() as dossier_temporaire:
-            sortie = Path(dossier_temporaire)
-            self.genere(sortie)
-            accueil = (sortie / "index.html").read_text(encoding="utf-8")
-            motif = (sortie / "parcours" / "victoire-empoisonnee.html").read_text(encoding="utf-8")
-
-        self.assertIn('class="meta">Collection en regard <span class="badge badge-canon">', accueil)
-        self.assertIn('class="meta">Collection en regard <span class="badge badge-canon">', motif)
-        self.assertIn('index.html#motifs">Motifs</a> · <span>Collection en regard</span>', motif)
-
-    def test_le_generateur_refuse_une_selection_de_motif_non_conforme(self) -> None:
-        """Le schéma du motif signale une sélection incomplète au lieu d'une erreur Python interne."""
-        motifs = self.racine / "motifs.yaml"
-        motifs.write_text(
-            motifs.read_text(encoding="utf-8").replace(
-                "  question: Que coûte une victoire à ceux qui l’ont remportée ?\n",
-                "  question: Que coûte une victoire à ceux qui l’ont remportée ?\n  selection: []\n",
-            ),
+    def test_le_generateur_refuse_un_parcours_incomplet(self) -> None:
+        """Le schéma du parcours signale une liste de membres trop courte."""
+        self.cree_parcours_de_test()
+        fiche = self.racine / "parcours" / "miroir-test" / "fiche.yaml"
+        fiche.write_text(
+            fiche.read_text(encoding="utf-8").replace("- scenario: premisse-a-revoir\n  role: Seconde réponse\n", ""),
             encoding="utf-8",
         )
 
@@ -497,8 +471,7 @@ liens:
         self.assertIn("piste.scrollLeft=0", script)
         self.assertIn("function positionDansPiste(diapositive)", script)
         self.assertIn("Scénario développé", accueil)
-        for precedent, suivant in (('id="canon"', 'id="parcours"'), ('id="parcours"', 'id="catalogue"')):
-            self.assertLess(accueil.index(precedent), accueil.index(suivant))
+        self.assertLess(accueil.index('id="canon"'), accueil.index('id="catalogue"'))
         self.assertIn('data-niveau="canon"', accueil)
         self.assertIn('data-filtre="periode"', accueil)
         self.assertIn('id="ordre-catalogue"', accueil)
@@ -618,6 +591,7 @@ liens:
         self.assertIn("Une question ?", fiche)
         self.assertIn("Une singularité.", fiche)
         self.assertIn("Victoire empoisonnée", fiche)
+        self.assertIn("Motifs structurants", fiche)
         self.assertIn('href="../parcours/victoire-empoisonnee.html"', fiche)
         self.assertIn("Échelle</span> européenne", fiche)
         self.assertIn('href="#section-preambule"', fiche)
@@ -661,9 +635,8 @@ liens:
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
-            parcours = (sortie / "parcours" / "victoire-empoisonnee.html").read_text(encoding="utf-8")
-            self.assertIn("Victoire empoisonnée", parcours)
-            self.assertIn("Que coûte une victoire à ceux qui l’ont remportée ?", parcours)
+            fiche_generee = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+            self.assertIn("Victoire empoisonnée", fiche_generee)
 
             fiche = self.source / "01 - Antiquité" / "102 - Prémisse à revoir" / "fiche.yaml"
             fiche.write_text(
@@ -673,15 +646,19 @@ liens:
             with self.assertRaisesRegex(ValueError, "motif non déclaré : motif-jamais-declare"):
                 self.genere(sortie)
 
-    def test_les_parcours_regroupent_les_scenarios_par_motif(self) -> None:
-        """Un motif partagé produit des cartes avec jaquette et prémisse courte."""
+    def test_les_parcours_regroupent_les_scenarios_declarés(self) -> None:
+        """Un parcours produit des cartes avec jaquette et prémisse courte."""
+        self.cree_parcours_de_test()
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
             parcours = (sortie / "parcours" / "victoire-empoisonnee.html").read_text(encoding="utf-8")
 
+        self.assertIn('href="parcours/miroir-test.html"', accueil)
+        self.assertIn("<h3>Motifs</h3>", accueil)
         self.assertIn('href="parcours/victoire-empoisonnee.html"', accueil)
+        self.assertIn('alt="Visuel du motif : Victoire empoisonnée"', accueil)
         self.assertIn("2 scénarios", parcours)
         self.assertIn("Scénario développé", parcours)
         self.assertIn("Prémisse à revoir", parcours)

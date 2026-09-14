@@ -58,9 +58,8 @@ editorial:
   conflit_structurant: >-
     Chaque preuve de grandeur nationale accroît le secret, les crédits d’exception et la dépossession ressentie depuis la Guyane qui rend le départ possible.
   motifs:
-  - etat-et-impossible
-  - victoire-empoisonnee
-  - centre-contre-peripherie
-  - homme-providentiel
+    - victoire-empoisonnee
+    - centre-contre-peripherie
+    - homme-providentiel
 apport_original: >-
   Un premier pas lunaire français pensé à l’échelle d’une puissance moyenne : le convoi orbital devient à la fois une prouesse d’ingénierie, un mythe gaullien et une dette envers la Guyane.

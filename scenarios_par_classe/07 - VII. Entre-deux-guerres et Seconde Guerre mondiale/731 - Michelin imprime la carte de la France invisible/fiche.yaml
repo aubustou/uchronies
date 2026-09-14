@@ -49,9 +49,8 @@ editorial:
   singularite: Le scénario fait de la carte routière, du garage et de la correction locale les moteurs matériels de la Résistance, puis de la reconstruction française.
   conflit_structurant: Le registre clandestin rend les passages plus sûrs, mais sa précision donne à Michelin et à l’État un pouvoir dangereux sur les mouvements qu’ils prétendent faciliter.
   motifs:
-  - savoir-marginal
-  - empire-des-flux
-  - idee-devenue-institution
+    - les-savoirs-que-personne-ne-lisait
+    - idee-devenue-institution
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -1,0 +1,28 @@
+id: jesus-avatar-de-vishnou
+type: cycle
+titre: Jésus, avatar de Vishnou
+question: Que devient le monde lorsque l’Incarnation chrétienne entre dans la grammaire des avatars ?
+resume: Du Malabar du Ve siècle au punk catholique romain, l’Inde assimile Jésus, puis l’Occident se dispute ce que cette
+  assimilation a fait au Christ.
+niveau_editorial: atelier
+membres:
+- scenario: jesus-devient-un-avatar-de-vishnou
+  numero: '1'
+  relation: principal
+  role: La christologie du Malabar fait entrer Jésus dans la logique des avatars.
+- scenario: les-portugais-decouvrent-jesus-vishnou
+  numero: '2'
+  relation: principal
+  role: Rome découvre un Christ qu’elle ne contrôle plus entièrement.
+- scenario: jesus-est-indien-le-christianisme-missionnaire-est-etranger
+  numero: '3'
+  relation: principal
+  role: Le nationalisme indien retourne Jésus contre les missions et l’Empire.
+- scenario: guenon-et-le-christ-prevedique
+  numero: '4'
+  relation: principal
+  role: Le comparatisme et Guénon font de Jésus un conflit métaphysique mondial.
+- scenario: no-avatar
+  numero: '5'
+  relation: principal
+  role: La contre-culture unit Jésus et Krishna ; le punk les sépare à nouveau.

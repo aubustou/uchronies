@@ -44,6 +44,6 @@ editorial:
   singularite: L’Angleterre gagne la guerre de Cent Ans et y perd son centre de gravité.
   conflit_structurant: Le vainqueur doit gouverner depuis le pays qu’il a conquis.
   motifs:
-  - victoire-empoisonnee
-  - centre-contre-peripherie
-  - naissances-alternatives-de-la-france
+    - victoire-empoisonnee
+    - centre-contre-peripherie
+    - naissances-alternatives-de-la-france

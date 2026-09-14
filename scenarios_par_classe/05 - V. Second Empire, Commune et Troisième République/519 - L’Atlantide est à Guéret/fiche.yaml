@@ -65,8 +65,7 @@ classement:
   - ambigue
   - satirique
 editorial:
-  motifs:
-  - l-atlantide-de-gueret
+  motifs: []
 relations:
   variantes: []
   scenarios_apparentes: []

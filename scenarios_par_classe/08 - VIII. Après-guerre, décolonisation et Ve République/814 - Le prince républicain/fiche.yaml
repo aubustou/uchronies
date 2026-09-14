@@ -45,8 +45,7 @@ editorial:
     Chaque acteur qui protège le président pour éviter le chaos renforce l’ordre personnel
     qu’il faudra ensuite briser sans abolir les règles communes.
   motifs:
-  - homme-providentiel
-  - ordre-et-liberte-liberte-et-ordre
+    - homme-providentiel
 relations:
   variantes: []
   scenarios_apparentes: []

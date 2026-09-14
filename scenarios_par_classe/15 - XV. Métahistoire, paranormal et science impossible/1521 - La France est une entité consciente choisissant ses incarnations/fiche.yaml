@@ -53,10 +53,9 @@ editorial:
   singularite: L’entité ne donne ni victoire ni programme ; ses traces obligent surtout la France à inventer des institutions qui empêchent qu’une incarnation soit confondue avec une légitimité.
   conflit_structurant: Chaque preuve d’une conscience nationale renforce le désir d’un sauveur, tandis que ses échecs révèlent que la souveraineté ne peut être déléguée à personne.
   motifs:
-  - incarnation-nationale
-  - homme-providentiel
-  - incarnations-de-la-france
-  - idee-devenue-institution
+    - incarnations-de-la-france
+    - homme-providentiel
+    - idee-devenue-institution
 relations:
   variantes: []
   scenarios_apparentes: []

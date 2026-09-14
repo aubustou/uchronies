@@ -44,8 +44,8 @@ editorial:
   singularite: La pénicilline n’est pas un miracle de Pasteur, mais le résultat lent d’un programme où la culture, la chimie, l’industrie et l’État doivent apprendre à se comprendre.
   conflit_structurant: Chaque dose sauvée renforce un empire, une armée ou un hôpital avant de devenir un droit pour ceux qu’ils soignent trop tard.
   motifs:
-  - savoir-marginal
-  - reussite-devenue-catastrophe
+    - les-savoirs-que-personne-ne-lisait
+    - la-reussite-comme-catastrophe
 relations:
   variantes: []
   scenarios_apparentes: []

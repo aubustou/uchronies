@@ -48,9 +48,8 @@ editorial:
   singularite: La divergence tient à la continuité d'un réseau télégraphique et ferroviaire, non à une victoire militaire des communards.
   conflit_structurant: Les villes gagnent des contre-pouvoirs en acceptant de transformer la révolution en administration.
   motifs:
-  - centre-contre-peripherie
-  - confederation-instable
-  - ordre-et-liberte-liberte-et-ordre
+    - centre-contre-peripherie
+    - confederation-instable
 relations:
   variantes: []
   scenarios_apparentes: []

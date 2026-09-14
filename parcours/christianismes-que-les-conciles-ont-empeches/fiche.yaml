@@ -1,0 +1,19 @@
+id: christianismes-que-les-conciles-ont-empeches
+type: miroir
+titre: Les christianismes que les conciles ont empêchés
+question: Que devient le christianisme lorsque ses conciles tranchent autrement — ou refusent de trancher ?
+resume: Les définitions doctrinales et disciplinaires des grands conciles deviennent des bifurcations plutôt que des évidences.
+niveau_editorial: atelier
+redirections:
+- christianismes-que-les-conciles-ont-empeches
+membres:
+- scenario: arius-gagne
+  role: Nicée consacre une autre orthodoxie.
+- scenario: constantinople-obtient-la-primaute-sur-rome
+  role: L’Empire redéfinit le centre chrétien.
+- scenario: nestorius-l-emporte
+  role: Éphèse inverse son verdict.
+- scenario: le-monophysisme-devient-doctrine-imperiale
+  role: Chalcédoine installe une autre doctrine impériale.
+- scenario: le-clerge-devient-hereditaire
+  role: Un canon transforme les charges en caste.

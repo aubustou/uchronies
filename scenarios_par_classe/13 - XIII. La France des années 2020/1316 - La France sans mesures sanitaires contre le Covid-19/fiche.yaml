@@ -34,6 +34,5 @@ editorial:
   singularite: 'L’absence de confinement ne produit pas le retour à la normale : elle invente une République de protections privées, de travail fragmenté et d’absences publiques.'
   conflit_structurant: Le gouvernement défend la continuité des libertés, tandis que l’hôpital et les citoyens doivent supporter une mortalité et des inégalités devenues politiques.
   motifs:
-  - ordre-et-liberte-liberte-et-ordre
-  - idee-devenue-institution
-  - centre-contre-peripherie
+    - idee-devenue-institution
+    - centre-contre-peripherie

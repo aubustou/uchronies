@@ -1,0 +1,28 @@
+id: le-japon-de-la-reaction-en-chaine
+type: cycle
+titre: Le Japon de la réaction en chaîne
+question: Comment la fuite d’un physicien en 1945 finit-elle par produire une troisième idée du Japon ?
+resume: De la crise de sécurité à Los Alamos au Zipangu de 2030, cinq récits suivent la partition, la réunification et la
+  mémoire d’un Japon transformé par quelques semaines de retard atomique.
+niveau_editorial: atelier
+membres:
+- scenario: oppenheimer-prend-la-route
+  numero: '1'
+  relation: principal
+  role: La fuite déclenche la crise de sécurité qui retarde la bombe.
+- scenario: les-deux-japon
+  numero: '2'
+  relation: principal
+  role: La ligne d’occupation fait naître deux sociétés japonaises.
+- scenario: le-retour-de-hokkaido
+  numero: '3'
+  relation: principal
+  role: La réunification transforme l’héritage nordiste en conflit national.
+- scenario: zipangu
+  numero: '4'
+  relation: principal
+  role: Une troisième identité japonaise devient le programme d’un second miracle industriel.
+- scenario: la-reaction-en-chaine
+  numero: '5'
+  relation: principal
+  role: Le biopic alternatif d’Oppenheimer referme la chaîne des conséquences.

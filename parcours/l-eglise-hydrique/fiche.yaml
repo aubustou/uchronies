@@ -1,0 +1,20 @@
+id: l-eglise-hydrique
+type: cycle
+titre: L’Église hydrique
+question: Que devient le christianisme lorsque l’eau, plutôt que le vin, organise son culte et sa puissance ?
+resume: De Cana réécrit aux contestations bachique et poétique de la Renaissance, une Église de l’eau transforme les manières
+  de croire, de célébrer et de gouverner.
+niveau_editorial: atelier
+membres:
+- scenario: jesus-change-le-vin-en-eau
+  numero: '1'
+  relation: principal
+  role: L’eau devient le signe fondateur et l’infrastructure de l’Église.
+- scenario: rabelais-rend-le-vin-au-christ
+  numero: '2'
+  relation: principal
+  role: La réforme bachique conteste la falsification hydrique de Cana et de la Cène.
+- scenario: ronsard-ressuscite-les-dieux
+  numero: '3'
+  relation: principal
+  role: Hydriques, bachiques et poétiques disputent la définition du divin.

@@ -21,8 +21,7 @@ classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
 editorial:
-  motifs:
-  - empire-des-flux
+  motifs: []
 relations:
   variantes: []
   scenarios_apparentes: []

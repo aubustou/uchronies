@@ -47,9 +47,7 @@ editorial:
   singularite: 'Le prétorianisme ne vient pas d’un coup d’État, mais d’une ordonnance de continuité matérielle : palais, liaisons de secours et archives de crise donnent progressivement au même corps le pouvoir de rendre l’État praticable.'
   conflit_structurant: Chaque protection efficace contre la rupture renforce la dépendance des élus envers un gardien qu’ils doivent pouvoir contrôler sans affaiblir les institutions qu’il protège.
   motifs:
-  - idee-devenue-institution
-  - etat-et-impossible
-  - ordre-et-liberte-liberte-et-ordre
+    - idee-devenue-institution
 relations:
   variantes: []
   scenarios_apparentes: []

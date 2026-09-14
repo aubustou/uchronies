@@ -49,9 +49,9 @@ editorial:
   singularite: La continuité parlementaire repose sur des cales, des comptes et des ateliers ; la dette matérielle de l'exil devient un pouvoir électoral africain, puis un droit de réviser la fédération.
   conflit_structurant: Conserver les moyens de la puissance française tout en acceptant l'égalité politique et la souveraineté possible des peuples qui les fournissent.
   motifs:
-  - centre-contre-peripherie
-  - confederation-instable
-  - homme-providentiel
+    - centre-contre-peripherie
+    - confederation-instable
+    - homme-providentiel
 entites:
   personnages:
   - albert-lebrun

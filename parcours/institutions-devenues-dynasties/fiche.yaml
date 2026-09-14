@@ -1,0 +1,21 @@
+id: institutions-devenues-dynasties
+type: cycle
+titre: Institutions devenues dynasties
+question: Qu’advient-il d’une institution qui se dit universelle quand ses charges deviennent héréditaires ?
+resume: Des institutions religieuses transforment progressivement la famille en mécanisme ordinaire de transmission du pouvoir.
+niveau_editorial: atelier
+redirections:
+- institutions-devenues-dynasties
+membres:
+- scenario: le-concile-de-nicee-consacre-le-clerge-familial
+  numero: '1'
+  relation: principal
+  role: Le mariage devient l’état ordinaire du clergé.
+- scenario: le-clerge-devient-hereditaire
+  numero: '2'
+  relation: principal
+  role: Les charges deviennent une caste.
+- scenario: les-pretres-engendrent-l-eglise
+  numero: '3'
+  relation: principal
+  role: La dynastie sacerdotale devient système.

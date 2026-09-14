@@ -51,11 +51,8 @@ classement:
   periode: Anticipations
 editorial:
   motifs:
-  - savoir-marginal
-  - gardien-de-continuite
-  - empire-des-flux
-  - fin-de-la-mer-libre
-  - les-savoirs-que-personne-ne-lisait
+    - les-savoirs-que-personne-ne-lisait
+    - gardiens-de-continuite
 entites:
   personnages_libres:
   - Jean Lecoeur

@@ -1,0 +1,16 @@
+id: l-atlantide-de-gueret
+type: cycle
+titre: L’Atlantide de Guéret
+question: Comment un passé protohistorique incertain devient-il le mythe identitaire d’un territoire bien réel ?
+resume: Une hypothèse archéologique sur la Creuse devient, de transmissions savantes en récupérations ésotériques, le décor
+  très concret de nouvelles vies locales.
+niveau_editorial: atelier
+membres:
+- scenario: l-atlantide-est-a-gueret
+  numero: '1'
+  relation: principal
+  role: Une découverte ambiguë fait de Guéret la source possible d’un récit atlante.
+- scenario: gueret-bastion-de-la-fin-des-mondes
+  numero: '2'
+  relation: principal
+  role: Le prestige atlante attire les attentes de 2012, puis nourrit une implantation durable et un mythe local.

@@ -45,9 +45,8 @@ editorial:
   singularite: De Gaulle conserve sa mémoire et son sens politique tout en cessant d’être seulement un homme.
   conflit_structurant: Libérer la France avec cette force revient à fonder la théocratie qu’elle combat.
   motifs:
-  - incarnation-nationale
-  - homme-providentiel
-  - incarnations-de-la-france
+    - incarnations-de-la-france
+    - homme-providentiel
 relations:
   variantes: []
   scenarios_apparentes: []

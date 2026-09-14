@@ -58,9 +58,9 @@ editorial:
     Un État né d'un roi païen doit administrer des cités chrétiennes sans
     pouvoir ni les absorber ni renoncer à leur écriture et à leurs ressources.
   motifs:
-  - idee-devenue-institution
-  - confederation-instable
-  - retour-du-fondateur
+    - idee-devenue-institution
+    - confederation-instable
+    - retour-du-fondateur
 relations:
   variantes: []
   scenarios_apparentes: []

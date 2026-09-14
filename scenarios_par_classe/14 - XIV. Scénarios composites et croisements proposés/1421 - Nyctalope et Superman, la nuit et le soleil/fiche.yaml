@@ -43,10 +43,10 @@ editorial:
   singularite: Un crossover situé dans la France sans Vichy oppose la puissance visible de Superman à l'intelligence clandestine du Nyctalope.
   conflit_structurant: L'alliance contre le Reich unit deux héros qui jugent l'autre dangereusement proche de la domination qu'ils combattent.
   motifs:
-  - homme-providentiel
-  - incarnation-nationale
-  - imitation-de-l-adversaire
-  - victoire-empoisonnee
+    - homme-providentiel
+    - incarnations-de-la-france
+    - imitation-de-l-adversaire
+    - victoire-empoisonnee
 entites:
   personnages:
   - jean-de-la-hire

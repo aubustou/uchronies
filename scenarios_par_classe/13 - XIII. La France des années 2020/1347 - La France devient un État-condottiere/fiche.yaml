@@ -48,6 +48,5 @@ editorial:
   singularite: 'La France ne vend pas une garantie nucléaire ni une armée de mercenaires : elle contracte des résultats de crise limités, dont la valeur dépend de sa capacité à dire non au partenaire qui l’emploie.'
   conflit_structurant: Les contrats financent l’endurance et l’influence françaises, mais chaque succès rend plus difficile de refuser le contrat suivant ou d’échapper à l’escalade d’un État protégé.
   motifs:
-  - etat-et-impossible
-  - reussite-devenue-catastrophe
-  - victoire-empoisonnee
+    - la-reussite-comme-catastrophe
+    - victoire-empoisonnee

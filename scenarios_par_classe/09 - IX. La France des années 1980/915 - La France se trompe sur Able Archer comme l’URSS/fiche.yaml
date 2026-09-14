@@ -80,6 +80,5 @@ editorial:
   singularite: La peur soviétique devient pour Paris une information apparemment indépendante, puis la prudence française devient, à Moscou, la preuve qui manquait à la peur soviétique.
   conflit_structurant: La France veut rester souveraine face aux superpuissances, mais sa souveraineté repose sur des signaux qu’elle ne maîtrise ni ne peut vérifier seule.
   motifs:
-  - savoir-marginal
-  - centre-contre-peripherie
-  - les-savoirs-que-personne-ne-lisait
+    - les-savoirs-que-personne-ne-lisait
+    - centre-contre-peripherie

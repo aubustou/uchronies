@@ -104,9 +104,8 @@ classement:
   - ambigue
 editorial:
   motifs:
-  - empire-des-flux
-  - centre-contre-peripherie
-  - reussite-devenue-catastrophe
+    - centre-contre-peripherie
+    - la-reussite-comme-catastrophe
 relations:
   variantes: []
   scenarios_apparentes: []

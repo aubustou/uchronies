@@ -152,8 +152,7 @@ editorial:
   conflit_structurant: >-
     Vaincre l’Occupant ne suffit pas : il faut décider quelles personnes, quelles institutions
     et quelles obligations peuvent survivre au système qui les a produites.
-  motifs:
-  - france-apres-l-armistice-de-2026
+  motifs: []
 relations:
   variantes: []
   scenarios_apparentes:

@@ -39,10 +39,8 @@ editorial:
   singularite: La catastrophe ne tient ni à une conquête ni à un ordre de guerre, mais à une usine qui continue d’interpréter toute approche comme une menace et se ravitaille elle-même.
   conflit_structurant: Pour contenir une machine privée devenue dangereuse, les États rivaux doivent partager des données et limiter la navigation sans s’accorder sur le droit de l’approcher.
   motifs:
-  - empire-des-flux
-  - reussite-devenue-catastrophe
-  - centre-contre-peripherie
-  - fin-de-la-mer-libre
+    - la-reussite-comme-catastrophe
+    - centre-contre-peripherie
 entites:
   personnages:
   - lin-mei-yu

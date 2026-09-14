@@ -1,0 +1,19 @@
+id: du-panama-a-l-orbite
+type: cycle
+titre: Du Panama à l’orbite
+question: Comment une compagnie apprend-elle à faire de la souveraineté des autres le support de sa propre puissance ?
+resume: Panama apprend à la compagnie à posséder le passage ; le TEE à le normaliser ; Kourou à le fabriquer.
+niveau_editorial: atelier
+membres:
+- scenario: ferdinand-de-lesseps-reussit-le-canal-de-panama
+  numero: '1'
+  relation: principal
+  role: Le canal fonde une compagnie maîtresse des passages mondiaux.
+- scenario: le-trans-europ-express-apprend-a-la-compagnie-a-ne-plus-posseder-les-passages
+  numero: '2'
+  relation: principal
+  role: L’échec ferroviaire fait des protocoles un levier de souveraineté fonctionnelle.
+- scenario: la-compagnie-universelle-des-infrastructures-developpe-lascenseur-spatial-a-kourou
+  numero: '3'
+  relation: principal
+  role: La CUI fabrique à Kourou un passage vers l’orbite sans posséder pleinement son ancrage.

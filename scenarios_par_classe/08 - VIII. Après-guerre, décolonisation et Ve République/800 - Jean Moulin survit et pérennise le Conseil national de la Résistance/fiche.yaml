@@ -28,6 +28,5 @@ editorial:
   singularite: Jean Moulin refuse la carrière partisane et fait du CNR une autorité durable, à la fois gardienne du pacte social et concurrente des institutions élues.
   conflit_structurant: Le contrôle des promesses de la Libération protège les acquis sociaux, mais tend à soustraire les choix collectifs au conflit démocratique ordinaire.
   motifs:
-  - idee-devenue-institution
-  - ordre-et-liberte-liberte-et-ordre
-  - victoire-empoisonnee
+    - idee-devenue-institution
+    - victoire-empoisonnee

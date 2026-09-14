@@ -37,5 +37,5 @@ editorial:
   singularite: 'La divergence ne change ni régime ni frontière : elle change seulement le tracé des rails, et cela suffit à déplacer le pouvoir.'
   conflit_structurant: L’unité politique doit se maintenir alors que l’unité économique se disperse entre métropoles.
   motifs:
-  - empire-des-flux
-  - centre-contre-peripherie
+    - centre-contre-peripherie
+    - empire-des-flux

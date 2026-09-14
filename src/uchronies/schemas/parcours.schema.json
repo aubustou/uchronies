@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uchronies-francaises.example/schemas/parcours.schema.json",
+  "title": "Parcours éditorial",
+  "description": "Un cycle narratif ou un miroir de scénarios.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "titre", "question", "membres"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "type": {"enum": ["cycle", "miroir"]},
+    "titre": {"type": "string", "minLength": 1},
+    "question": {"type": "string", "minLength": 1},
+    "resume": {"type": "string", "minLength": 1},
+    "niveau_editorial": {"enum": ["atelier", "bibliotheque", "canon"]},
+    "couverture": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*\\.png$"},
+    "redirections": {"type": "array", "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"}},
+    "membres": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/membre"}}
+  },
+  "$defs": {
+    "membre": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scenario", "role"],
+      "properties": {
+        "scenario": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "role": {"type": "string", "minLength": 1},
+        "numero": {"type": "string", "pattern": "^[1-9][0-9]*(?:\\.[1-9][0-9]*)*$"},
+        "relation": {"enum": ["principal", "parallele", "spin_off"]},
+        "rattache_a": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"}
+      }
+    }
+  }
+}

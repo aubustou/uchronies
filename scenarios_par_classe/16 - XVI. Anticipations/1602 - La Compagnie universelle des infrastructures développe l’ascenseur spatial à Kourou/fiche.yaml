@@ -44,6 +44,5 @@ editorial:
   singularite: L’ascenseur relie la Guyane à l’orbite et sépare la Guyane de la France.
   conflit_structurant: Contrôler l’accès à l’orbite suppose de déposséder ceux qui l’ancrent au sol.
   motifs:
-  - empire-des-flux
-  - centre-contre-peripherie
-  - du-panama-a-l-orbite
+    - centre-contre-peripherie
+    - empire-des-flux

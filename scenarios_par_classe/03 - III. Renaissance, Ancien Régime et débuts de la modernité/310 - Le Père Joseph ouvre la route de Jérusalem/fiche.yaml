@@ -43,6 +43,5 @@ editorial:
   singularite: Une paix allemande protectrice des princes catholiques ouvre une coalition maritime pluraliste, puis un État de passages qui tient Jérusalem sans la posséder entièrement.
   conflit_structurant: Protéger les Lieux saints impose des garanties confessionnelles, des convois et des taxes qui empêchent la France d’étendre sa victoire comme de s’en retirer.
   motifs:
-  - idee-devenue-institution
-  - empire-des-flux
-  - victoire-empoisonnee
+    - idee-devenue-institution
+    - victoire-empoisonnee

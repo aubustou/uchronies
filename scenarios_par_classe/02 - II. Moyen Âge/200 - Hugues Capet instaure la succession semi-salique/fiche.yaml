@@ -53,4 +53,6 @@ editorial:
   conflit_structurant: >-
     La règle protège la souveraine contre les collatéraux, mais chaque règne féminin rend son mariage, son conseil et
     ses garnisons plus vulnérables à la captation.
-  motifs: [idee-devenue-institution, victoire-empoisonnee, naissances-alternatives-de-la-france]
+  motifs:
+    - idee-devenue-institution
+    - victoire-empoisonnee

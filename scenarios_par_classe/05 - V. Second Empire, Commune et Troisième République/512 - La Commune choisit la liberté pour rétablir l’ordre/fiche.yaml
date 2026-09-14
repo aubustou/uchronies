@@ -19,7 +19,7 @@ classement:
   periode: Second Empire, Commune et Troisième République
 editorial:
   motifs:
-  - ordre-et-liberte-liberte-et-ordre
+    - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
   scenarios_apparentes: []

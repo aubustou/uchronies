@@ -1,0 +1,44 @@
+id: les-hommes-de
+type: miroir
+titre: Les Hommes de…
+question: Quel de Gaulle aurait émergé si la France libre avait dû emprunter sa première légitimité à un autre morceau du
+  monde ?
+resume: Dans notre monde, de Gaulle est l’homme de Londres. Ces dix-sept variantes lui donnent ailleurs une ressource différente
+  — reconnaissance, territoire, armée, République, Empire ou défaite — et font revenir à Paris dix-sept géographies mentales
+  du gaullisme.
+niveau_editorial: atelier
+membres:
+- scenario: lhomme-de-washington
+  role: Washington donne à la France libre une légitimité internationale précoce.
+- scenario: lhomme-dun-autre-londres
+  role: London, Ontario, fait de l’arrière industriel allié le laboratoire d’une puissance française à reconstruire.
+- scenario: lhomme-de-moscou
+  role: Moscou fait de l’équilibre entre les grands une créance de guerre.
+- scenario: lhomme-de-rome
+  role: L’asile vatican enferme le chef français dans une capitale ennemie.
+- scenario: lhomme-de-berlin
+  role: La captivité allemande transforme le général absent en recours au cœur du Reich qui s’effondre.
+- scenario: lhomme-de-chongqing
+  role: Chongqing oblige la France libre à penser l’Asie et l’Indochine autrement.
+- scenario: lhomme-de-pondichery
+  role: Pondichéry fait de la souveraineté indienne un défi immédiat pour l’Empire français en Asie.
+- scenario: lhomme-dalger
+  role: Alger donne à de Gaulle un territoire à conquérir contre le gouvernement légal.
+- scenario: lhomme-de-pointe-a-pitre
+  role: La périphérie impériale fonde elle-même le centre de la France libre.
+- scenario: lhomme-de-mexico
+  role: Mexico fait de l’exil une République militante avant d’être une armée.
+- scenario: lhomme-de-rio
+  role: Rio inspire un gaullisme d’État développeur et d’Atlantique Sud.
+- scenario: lhomme-de-quebec
+  role: Québec révèle une nation française qui déborde son propre État.
+- scenario: lhomme-de-jerusalem
+  role: Jérusalem rend l’ambiguïté impériale française immédiatement insoutenable.
+- scenario: lhomme-du-caire
+  role: Le Caire fait de la guerre méditerranéenne le récit de la renaissance française.
+- scenario: lhomme-de-brazzaville
+  role: Brazzaville fait de l’Empire le centre politique provisoire de la France.
+- scenario: lhomme-de-riyad
+  role: Riyad apprend à de Gaulle la souveraineté d’une puissance faible parmi les grands.
+- scenario: lhomme-de-paris
+  role: Paris fonde l’autorité du général dans une défaite nationale visible.

@@ -48,7 +48,8 @@ editorial:
   conflit_structurant: >-
     Catherine veut prévenir les massacres sans livrer le royaume aux grandes maisons ; Henri II veut
     faire de l’avertissement une prérogative royale, au prix d’une justice du possible.
-  motifs: [etat-et-impossible, ordre-et-liberte-liberte-et-ordre, reussite-devenue-catastrophe]
+  motifs:
+    - la-reussite-comme-catastrophe
 apport_original: >-
   La prophétie reste soumise à des questions datées et à des preuves présentes ; ses effets
   historiques viennent de son institutionnalisation, de ses erreurs et de la mort de Nostradamus.

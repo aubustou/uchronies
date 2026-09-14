@@ -57,10 +57,9 @@ editorial:
     forcée ; l’État, les propriétaires et les communes prospères cherchent chacun à contrôler ce patrimoine
     au nom de l’ordre, de l’efficacité ou de la solidarité.
   motifs:
-  - idee-devenue-institution
-  - centre-contre-peripherie
-  - ordre-et-liberte-liberte-et-ordre
-  - reussite-devenue-catastrophe
+    - idee-devenue-institution
+    - centre-contre-peripherie
+    - la-reussite-comme-catastrophe
 apport_original: Une généalogie matérielle du collectivisme français qui part des subsistances de
   la Renaissance, passe par les communaux et les coopératives, et oblige Marx à penser à la fois la
   force concrète et les clôtures du commun.

@@ -39,10 +39,9 @@ editorial:
   singularite: La victoire de Massalia en 49 av. J.-C. est l’aboutissement tardif d’un pacte de fondation conclu en 600, dont le récit suit les institutions, les langues et les rivalités jusqu’à la France contemporaine.
   conflit_structurant: Les cités des fleuves exigent l’autonomie qui protège Massalia de Rome, tandis que les élites portuaires cherchent à contrôler les routes, l’écrit grec et le crédit.
   motifs:
-  - empire-des-flux
-  - confederation-instable
-  - centre-contre-peripherie
-  - victoire-empoisonnee
+    - confederation-instable
+    - centre-contre-peripherie
+    - victoire-empoisonnee
 entites:
   personnages:
   - hellanicos

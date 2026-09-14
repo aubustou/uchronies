@@ -13,10 +13,10 @@ directory may contain `sources.md` for its bibliography, and a `video-intro.webm
 
 `uchronies-generer` reads that content and produces the static site: an
 editorial home page (`index.html`), one page per scenario
-(`scenarios/<classe>-<numero>.html`), one per structural motif
-(`parcours/<motif>.html`), and `atelier.html`, linked from every page. Les
+(`scenarios/<classe>-<numero>.html`), one per editorial parcours or structural
+motif (`parcours/<id>.html`), and `atelier.html`, linked from every page. Les
 anciennes URL de collections peuvent être conservées comme redirections vers un
-motif. There is
+parcours. There is
 a single output: the production tools ship with the site. Each fiche's
 collapsed "Coulisses" panel carries the two production prompts, generated for
 that fiche — one to write its `scenario.md`, one to build the fiche and
@@ -107,9 +107,9 @@ fiche to `bibliotheque` or `canon` requires an `editorial` block with
 `question_centrale`, `singularite`, and `motifs`. Motifs are the corpus's free
 tag axis — unlike the closed vocabularies (`plausibilite`, `echelle`,
 `dominantes`, `tonalites`), they are declared in `motifs.yaml` with their
-displayed title and the question that opens their `parcours/` page. A motif
-used by a fiche but missing from that file fails both the verifier and the
-build. A fiche's related scenarios are derived from the motifs it already
+displayed title and question. They are tags, not collections: a motif used by
+a fiche but missing from that file fails both the verifier and the build. A
+fiche's related scenarios are derived from the motifs it already
 shares, so nothing has to be copied into both fiches;
 `relations.scenarios_apparentes` stays available for a link no motif expresses,
 and is then reciprocal. A weak fiche keeps its place with
@@ -132,8 +132,12 @@ its directory but gets no page, and the scenario citing it shows its name in
 plain text. The contract is
 [schemas/personnage.schema.json](schemas/personnage.schema.json).
 
-Motifs live in `motifs.yaml`. A motif may carry an ordered `selection` whose
-members must also declare it in `editorial.motifs`. `relations.variantes` is directional: a variant points to its canonical scenario;
+Motifs live in `motifs.yaml` and stay semantic tags. Editorial paths live in
+`parcours/<id>/fiche.yaml`: a `cycle` orders its members with hierarchical
+numbers and gives each one a `principal`, `parallele`, or `spin_off` relation;
+the latter two declare `rattache_a`. A `miroir` puts two or more scenarios in
+regard and replaces the former diptyque/constellation distinction. Its members
+have no number. `relations.variantes` is directional: a variant points to its canonical scenario;
 `relations.scenarios_apparentes` is reciprocal and must be declared by both fiches.
 
 ## Content, Style, and Naming

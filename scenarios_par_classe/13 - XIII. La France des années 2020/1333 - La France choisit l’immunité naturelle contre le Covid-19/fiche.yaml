@@ -39,8 +39,7 @@ editorial:
   question_centrale: Une liberté laissée sans moyens de protection peut-elle encore être réellement partagée ?
   singularite: 'La France ne nie pas le virus : elle fait de l’infection le mécanisme assumé de sortie de crise, puis découvre que l’État absent est remplacé par des protections privées et inégales.'
   conflit_structurant: L’exécutif refuse l’exception sanitaire au nom de l’autonomie, tandis que les institutions qui ne peuvent se retirer organisent seules la protection et en supportent le coût.
-  motifs:
-  - ordre-et-liberte-liberte-et-ordre
+  motifs: []
 relations:
   variantes:
   - la-france-sans-mesures-sanitaires-contre-le-covid-19

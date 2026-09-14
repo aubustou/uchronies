@@ -37,10 +37,9 @@ editorial:
     Chaque gain de continuité scientifique oppose le besoin de vérifier à la
     tentation de classer, de protéger et de posséder les personnes comme les savoirs.
   motifs:
-  - idee-devenue-institution
-  - savoir-marginal
-  - gardiens-de-continuite
-  - les-savoirs-que-personne-ne-lisait
+    - idee-devenue-institution
+    - les-savoirs-que-personne-ne-lisait
+    - gardiens-de-continuite
 lieux_divergence:
 - nom: Milan, Italie
   commune: Milan

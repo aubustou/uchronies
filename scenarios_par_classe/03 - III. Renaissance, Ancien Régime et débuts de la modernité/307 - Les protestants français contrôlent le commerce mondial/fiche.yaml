@@ -58,7 +58,9 @@ editorial:
   conflit_structurant: >-
     Paris veut garder l’unité catholique et l’autorité politique ; les ports financent le
     royaume mais exigent des contrats que le souverain ne peut plus défaire seul.
-  motifs: [empire-des-flux, centre-contre-peripherie, victoire-empoisonnee]
+  motifs:
+    - centre-contre-peripherie
+    - victoire-empoisonnee
 relations:
   variantes: []
   scenarios_apparentes: []

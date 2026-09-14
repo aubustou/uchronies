@@ -48,11 +48,10 @@ editorial:
   singularite: 'Bergier ne décide de rien : il impose une méthode, et c’est la méthode qui devient incontrôlable.'
   conflit_structurant: Examiner sérieusement toute hypothèse rend l’État plus lucide et l’expose au délire.
   motifs:
-  - savoir-marginal
-  - gardien-de-continuite
-  - idee-devenue-institution
-  - etat-et-impossible
-  - gardiens-de-continuite
+    - les-savoirs-que-personne-ne-lisait
+    - gardiens-de-continuite
+    - idee-devenue-institution
+    - etat-et-impossible
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -47,12 +47,8 @@ editorial:
   conflit_structurant: >-
     Les institutions ecclésiastiques doivent financer et entretenir les eaux qui protègent les communautés, tandis que les villes, les paysans, les ingénieurs et les vignerons refusent que cette nécessité matérielle devienne une souveraineté spirituelle.
   motifs:
-  - idee-devenue-institution
-  - empire-des-flux
-  - reussite-devenue-catastrophe
-  - evangiles-divergents
-  - les-jesus
-  - l-eglise-hydrique
+    - idee-devenue-institution
+    - la-reussite-comme-catastrophe
 entites:
   personnages:
     - jesus

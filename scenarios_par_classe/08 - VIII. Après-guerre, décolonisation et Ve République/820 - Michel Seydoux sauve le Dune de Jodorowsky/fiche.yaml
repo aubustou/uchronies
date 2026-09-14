@@ -39,8 +39,7 @@ editorial:
   question_centrale: Un producteur peut-il sauver une œuvre démesurée sans en neutraliser la puissance ?
   singularite: Une négociation de production française devient la bifurcation fondatrice d'une autre culture mondiale de la science-fiction.
   conflit_structurant: La forme qui rend possible le rêve collectif impose aussi à son auteur, comme à ses collaborateurs, des limites qu'ils n'ont pas choisies.
-  motifs:
-  - le-monde-selon-dune
+  motifs: []
 entites:
   personnages:
   - michel-seydoux

@@ -59,8 +59,6 @@ editorial:
     les chiffres qui les gouvernent.
   conflit_structurant: Les institutions nées pour rendre les investissements visibles réduisent certaines opacités, mais donnent aussi aux classes dirigeantes de nouveaux moyens de trier les territoires et les personnes utiles.
   motifs:
-  - idee-devenue-institution
-  - etat-et-impossible
-  - centre-contre-peripherie
-  - empire-des-flux
+    - idee-devenue-institution
+    - centre-contre-peripherie
 apport_original: Le scénario fait de l'entrée des saint-simoniens dans la crise de Juillet non une utopie victorieuse, mais une chaîne de procédures disputées qui transforme la modernisation française, sa démocratie inachevée et son empire méditerranéen.

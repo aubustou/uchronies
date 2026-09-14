@@ -31,8 +31,7 @@ classement:
   classe: I
   periode: Antiquité
 editorial:
-  motifs:
-  - revolutio-industrialis
+  motifs: []
 relations:
   variantes: []
   scenarios_apparentes: []

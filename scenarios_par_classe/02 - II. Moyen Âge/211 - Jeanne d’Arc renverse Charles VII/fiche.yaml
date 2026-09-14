@@ -68,11 +68,9 @@ editorial:
   singularite: 'Jeanne ne devient pas reine : son refus de la couronne fait de son autorité charismatique le principe d’un État durable, théocratique et contrôlé par ses propres héritiers.'
   conflit_structurant: Les sauvegardes promises aux villes et aux pauvres exigent une armée permanente et des institutions de correction qui finissent par surveiller ceux qu’elles prétendent protéger.
   motifs:
-  - homme-providentiel
-  - idee-devenue-institution
-  - victoire-empoisonnee
-  - ordre-et-liberte-liberte-et-ordre
-  - naissances-alternatives-de-la-france
+    - homme-providentiel
+    - idee-devenue-institution
+    - victoire-empoisonnee
 entites:
   personnages:
   - jeanne-d-arc

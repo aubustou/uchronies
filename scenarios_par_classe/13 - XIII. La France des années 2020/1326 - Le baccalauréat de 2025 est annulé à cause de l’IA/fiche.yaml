@@ -61,8 +61,8 @@ editorial:
   conflit_structurant: La présence publique rend les jurys contrôlables, mais expose les candidats aux
     signes sociaux et prive la pensée lente de son temps commun de formation.
   motifs:
-  - idee-devenue-institution
-  - savoir-marginal
+    - idee-devenue-institution
+    - les-savoirs-que-personne-ne-lisait
 entites:
   personnages:
   - elisabeth-borne

@@ -59,8 +59,7 @@ classement:
   classe: III
   periode: Renaissance, Ancien Régime et débuts de la modernité
 editorial:
-  motifs:
-  - l-eglise-hydrique
+  motifs: []
 relations:
   variantes: []
   scenarios_apparentes: []

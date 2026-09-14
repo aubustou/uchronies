@@ -22,8 +22,7 @@ classement:
   classe: I
   periode: Antiquité
 editorial:
-  motifs:
-  - christianismes-que-les-conciles-ont-empeches
+  motifs: []
 relations:
   variantes: []
   scenarios_apparentes: []

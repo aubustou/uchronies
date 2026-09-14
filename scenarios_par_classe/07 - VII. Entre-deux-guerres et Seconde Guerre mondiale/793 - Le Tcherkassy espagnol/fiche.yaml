@@ -141,8 +141,7 @@ notes_conception: |-
   reconstruit le récit de l’homme qui aurait pu sauver le Reich, réorganiser
   l’Europe, préserver le franquisme et réussir le coup d’État de 1981.
 editorial:
-  motifs:
-    - du-biscuit-pour-les-vantards
+  motifs: []
 publication:
   format: premisse
   statut: a_developper

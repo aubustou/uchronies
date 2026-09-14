@@ -346,8 +346,7 @@ classement:
     - ambigue
     - epique
 editorial:
-  motifs:
-    - les-hommes-de
+  motifs: []
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://uchronies-francaises.example/schemas/motifs.schema.json",
   "title": "Motifs structurants",
-  "description": "Étiquettes libres partagées par les fiches, éventuellement enrichies d'une sélection éditoriale ordonnée.",
+  "description": "Étiquettes libres partagées par les fiches. Les parcours narratifs sont déclarés séparément dans parcours/*/fiche.yaml.",
   "type": "array",
   "minItems": 1,
   "items": {
@@ -13,25 +13,7 @@
       "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
       "titre": {"type": "string", "minLength": 1},
       "question": {"type": "string", "minLength": 1},
-      "couverture": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*\\.png$"},
-      "resume": {"type": "string", "minLength": 1},
-      "presentation": {"enum": ["miroir", "chronologique", "constellation"]},
-      "type": {"type": "string", "minLength": 1},
-      "niveau_editorial": {"enum": ["atelier", "bibliotheque", "canon"]},
-      "selection": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/selection"}},
-      "redirections": {"type": "array", "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"}}
-    }
-  },
-  "$defs": {
-    "selection": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": ["scenario", "position", "role"],
-      "properties": {
-        "scenario": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
-        "position": {"type": "integer", "minimum": 1},
-        "role": {"type": "string", "minLength": 1}
-      }
+      "resume": {"type": "string", "minLength": 1}
     }
   }
 }

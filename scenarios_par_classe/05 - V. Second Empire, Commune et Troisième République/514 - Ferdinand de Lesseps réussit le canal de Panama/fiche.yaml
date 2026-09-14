@@ -47,7 +47,5 @@ editorial:
   singularite: La divergence tient à une hypothèse médicale prise au sérieux, non à une victoire militaire.
   conflit_structurant: Un empire de passages dépend de tous ceux qu’il prétend relier.
   motifs:
-  - empire-des-flux
-  - savoir-marginal
-  - les-savoirs-que-personne-ne-lisait
-  - du-panama-a-l-orbite
+    - les-savoirs-que-personne-ne-lisait
+    - empire-des-flux

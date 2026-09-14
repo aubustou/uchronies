@@ -20,8 +20,7 @@ entites:
   personnages:
     - leon-degrelle
 editorial:
-  motifs:
-    - du-biscuit-pour-les-vantards
+  motifs: []
 premisse_complete: |-
   Février 1944. La poche de Korsun-Tcherkassy se referme sur plusieurs dizaines
   de milliers de soldats allemands. Parmi eux se trouve la brigade SS Wallonie,

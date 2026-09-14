@@ -61,7 +61,7 @@ classement:
   periode: Scénarios composites et croisements proposés
 editorial:
   motifs:
-  - etat-et-impossible
+    - etat-et-impossible
 relations:
   variantes: []
   scenarios_apparentes: []

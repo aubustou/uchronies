@@ -1,0 +1,38 @@
+id: france-apres-l-armistice-de-2026
+type: cycle
+titre: La France après l’armistice
+question: Que reste-t-il de la France lorsque l’armistice cesse d’être une parenthèse ?
+resume: De la défaite de 2026 à la Libération, l’État d’armistice, la France libre, la résistance des infrastructures et un
+  triptyque de vies ordinaires conduisent au Reflux.
+niveau_editorial: atelier
+membres:
+- scenario: etat-darmistice
+  numero: '1'
+  relation: principal
+  role: Le gouvernement d’urgence devient un régime par la succession des concessions.
+- scenario: la-france-libre-en-archipel
+  numero: '2'
+  relation: principal
+  role: L’exil mondial construit une légitimité française concurrente.
+- scenario: la-guerre-des-infrastructures
+  numero: '3'
+  relation: principal
+  role: La guerre intérieure traverse les réseaux, les entreprises et l’appareil de sécurité.
+- scenario: les-passages
+  numero: '4'
+  relation: principal
+  role: Ceux qui refusent rendent visibles les frictions civiles de la guerre intérieure.
+- scenario: les-passages-ceux-qui-acceptent
+  numero: '4.1'
+  relation: parallele
+  rattache_a: les-passages
+  role: Ceux qui acceptent montrent comment l’Occupation devient administrable et durable.
+- scenario: les-passages-ceux-qui-tentent-de-vivre
+  numero: '4.2'
+  relation: parallele
+  rattache_a: les-passages
+  role: Ceux qui tentent de vivre mesurent ce que la guerre impose aux liens ordinaires.
+- scenario: le-reflux
+  numero: '5'
+  relation: principal
+  role: Le coût de l’Occupation finit par excéder son rendement, puis ouvre une Libération sans paix simple.

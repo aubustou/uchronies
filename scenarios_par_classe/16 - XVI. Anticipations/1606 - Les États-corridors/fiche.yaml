@@ -50,9 +50,7 @@ classement:
   classe: XVI
   periode: Anticipations
 editorial:
-  motifs:
-  - empire-des-flux
-  - fin-de-la-mer-libre
+  motifs: []
 relations:
   variantes: []
   scenarios_apparentes: []

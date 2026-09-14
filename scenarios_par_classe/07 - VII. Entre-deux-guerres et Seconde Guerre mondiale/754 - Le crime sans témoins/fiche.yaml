@@ -52,6 +52,6 @@ editorial:
   singularite: 'Le crime n’est ni atténué ni secret par nature : les survivants doivent pendant des décennies reconstruire les traces matérielles que la paix a laissé détruire.'
   conflit_structurant: Les gouvernements veulent refermer une paix instable, tandis que les victimes et leurs héritiers doivent maintenir ouverte la lutte pour la vérité et la justice.
   motifs:
-  - victoire-empoisonnee
-  - savoir-marginal
-  - centre-contre-peripherie
+    - victoire-empoisonnee
+    - les-savoirs-que-personne-ne-lisait
+    - centre-contre-peripherie

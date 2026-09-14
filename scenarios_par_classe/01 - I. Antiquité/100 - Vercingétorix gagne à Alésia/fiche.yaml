@@ -47,7 +47,7 @@ editorial:
   singularite: 'La victoire ne crée pas immédiatement une Gaule unifiée : elle ouvre une crise institutionnelle.'
   conflit_structurant: L’indépendance exige d’imiter les méthodes de l’ennemi romain.
   motifs:
-  - victoire-empoisonnee
-  - confederation-instable
-  - imitation-de-l-adversaire
-  - naissances-alternatives-de-la-france
+    - victoire-empoisonnee
+    - confederation-instable
+    - imitation-de-l-adversaire
+    - naissances-alternatives-de-la-france

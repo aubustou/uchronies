@@ -31,9 +31,7 @@ classement:
   classe: I
   periode: Antiquité
 editorial:
-  motifs:
-  - evangiles-divergents
-  - les-jesus
+  motifs: []
 relations:
   variantes: []
   scenarios_apparentes: []

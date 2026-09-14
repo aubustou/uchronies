@@ -44,9 +44,8 @@ editorial:
   singularite: Un poète immortel ne gagne pas la France par un coup d’État, mais en faisant de chaque crise documentaire une dépendance envers ses relais clandestins.
   conflit_structurant: Villon veut sauver la continuité française afin de la posséder ; l’État qu’il rend plus résilient apprend aussi à classer, surveiller et tenir ses citoyens.
   motifs:
-  - gardien-de-continuite
-  - incarnation-nationale
-  - etat-et-impossible
+    - gardiens-de-continuite
+    - incarnations-de-la-france
 relations:
   variantes: []
   scenarios_apparentes: []

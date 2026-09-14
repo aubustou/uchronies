@@ -67,7 +67,7 @@ Le hook exécute `uchronies-verifier` sur l’ensemble du corpus. Lancez
 | --- | --- | --- |
 | Accueil | `index.html` | Canon, dernières publications, parcours, carte et frise, catalogue intégral filtrable |
 | Fiche | `scenarios/<classe>-<numero>.html` | Couche éditoriale, sommaire du scénario, texte, scénarios apparentés |
-| Motif | `parcours/<motif>.html` | Les scénarios que traverse un même motif structurant, avec une sélection éditoriale éventuelle |
+| Parcours | `parcours/<id>.html` | Un cycle narratif numéroté ou un miroir de scénarios |
 | Personnage | `personnages/<slug>.html` | Portrait, identité, dates, liens externes, notice, scénarios où le personnage apparaît et incarnations qu'il inspire |
 | Index des personnages | `personnages.html` | Index filtrable des personnages documentés, classé par nom ou par nombre d'apparitions |
 | Atelier | `atelier.html` | Diagnostics, index filtrable des fiches en chantier et fabrique du site |
@@ -80,10 +80,15 @@ L'accueil hiérarchise les fiches selon `publication.niveau_editorial` :
   est également `mise_en_avant` ;
 * `atelier` reste accessible par le catalogue intégral et par la page Atelier.
 
-Les parcours sont dérivés des `editorial.motifs`. L'accueil annonce les motifs
-partagés par au moins deux scénarios, ainsi que ceux qui portent une sélection
-éditoriale ordonnée. Un seul motif peut donc être à la fois transversal et
-curaté : il n'existe pas de seconde famille de collections.
+Les motifs structurants et les parcours sont deux axes indépendants.
+`editorial.motifs` contient seulement des tags sémantiques partagés ; ils
+rapprochent les fiches sans leur imposer ni collection ni ordre de lecture. Le
+site génère néanmoins une page de consultation par motif, qui rassemble
+automatiquement tous les scénarios ainsi tagués.
+Chaque parcours est déclaré séparément dans son dossier `parcours/<id>/`.
+L'accueil distingue visuellement les cycles, qui se lisent dans un ordre
+narratif, et les miroirs, qui mettent des scénarios en regard sans former une
+suite.
 
 La page `atelier.html` est accessible depuis la navigation et le pied de page
 de toutes les pages. Elle montre les fiches à reprendre, puis l'index des
@@ -228,10 +233,10 @@ uchronies-developper
 Le tirage écarte les fiches qui ne sont pas des points d'entrée : les scénarios
 déjà rédigés, les variantes, les composites de la classe XIV et les prémisses
 prises dans une composition en miroir. Un parcours chronologique participe au
-tirage, mais une seule de ses fiches peut être retenue : le premier jalon,
-selon l'ordre de sa sélection éditoriale, qui ne possède pas encore de
-scénario. Cette règle s'applique donc aussi bien aux cycles qu'aux diptyques et
-triptyques chronologiques.
+tirage, mais une seule de ses fiches principales peut être retenue : le premier
+épisode principal, selon sa numérotation, qui ne possède pas encore de
+scénario. Un parallèle ou un spin-off ne bloque pas cette suite ; il devient
+éligible quand son épisode-parent est déjà rédigé.
 
 | Option | Effet |
 | --- | --- |
@@ -510,8 +515,9 @@ reste au format minimal : c'est ce qui rend l'enrichissement soutenable sur
 Le bloc `editorial` est facultatif pour l'atelier et obligatoire dès qu'une
 fiche passe en `bibliotheque` ou en `canon` : elle doit alors déclarer
 `question_centrale`, `singularite` et `motifs`. `conflit_structurant` reste
-facultatif. La fiche affiche ces champs au-dessus du scénario, et chaque motif
-renvoie vers son parcours.
+facultatif. La fiche affiche ces champs au-dessus du scénario. Les motifs sont
+des puces sémantiques ; une appartenance à un cycle ou à un miroir est affichée
+dans son propre bloc, avec son rôle et son numéro lorsqu'il y en a un.
 
 ```yaml
 publication: {format: scenario, statut: publie, niveau_editorial: canon, mise_en_avant: true}
@@ -530,20 +536,15 @@ editorial:
 catégories (`plausibilite`, `echelle`, `dominantes`, `tonalites`) sont des
 vocabulaires fermés définis par le schéma, alors que les motifs se déclarent
 dans [`motifs.yaml`](motifs.yaml) et peuvent être enrichis sans toucher au
-code. Chaque motif y porte son titre affiché et la question qui ouvre sa page
-de parcours ; un motif employé par une fiche mais absent de ce fichier fait
-échouer `uchronies-verifier` et la génération.
-
-Un motif peut aussi déclarer une `couverture`, le nom d'un PNG versionné dans
-`assets/parcours/`. Le générateur conserve ce PNG source et publie un WebP
-redimensionné dans `assets/parcours/` de la sortie ; sans couverture dédiée, la
-carte emploie la jaquette représentative d'un de ses scénarios.
+code. Chaque motif y porte son titre affiché et sa question directrice. Un
+motif employé par une fiche mais absent de ce fichier fait échouer
+`uchronies-verifier` et la génération. Les couvertures et les membres de
+parcours ne se déclarent jamais dans ce fichier.
 
 ```yaml
 - id: victoire-empoisonnee
   titre: Victoire empoisonnée
   question: Que coûte une victoire à ceux qui l’ont remportée ?
-  couverture: victoire-empoisonnee.png
 ```
 
 Une fiche faible n'est pas supprimée : passez son `statut` à `a_revoir` et
@@ -560,40 +561,59 @@ revision:
 
 ## Motifs structurants
 
-Les motifs sont déclarés dans `motifs.yaml` et référencent les slugs éditoriaux
-des fiches, sans modifier leurs URL historiques
-`scenarios/<classe>-<numero>.html`. Un motif peut recevoir une `selection`
-éditoriale d'au moins deux scénarios, avec un ordre et un rôle ; les membres de
-cette sélection déclarent aussi le motif dans leur `editorial.motifs`.
+Les motifs sont déclarés dans `motifs.yaml` et sont des tags structurants : ils
+expriment une tension ou un mécanisme partagé, pas une série de textes. Ils
+restent dans `editorial.motifs` des fiches et servent à proposer des scénarios
+apparentés. Une fiche peut y choisir les motifs qui correspondent réellement à
+sa prémisse et à ses conséquences, sans recopier son appartenance éventuelle à
+un parcours. Chaque motif employé reçoit une page générée qui rassemble les
+fiches taguées, sans leur attribuer de rôle ni d’ordre de lecture.
 
 ```yaml
-id: "exemple-de-motif"
-titre: "Un motif éditorial"
-resume: "Deux scénarios qui se répondent."
-question: "Quelle contradiction les relie ?"
-type: "Diptyque" # facultatif : sinon « Motif structurant » sur l’accueil
-presentation: "miroir"
-niveau_editorial: "canon"
-couverture: "un-cycle-editorial.png" # facultatif : PNG dans assets/parcours/
-selection:
-  - scenario: "premier-scenario"
-    position: 1
-    role: "Première réponse"
-  - scenario: "second-scenario"
-    position: 2
-    role: "Réponse opposée"
+- id: victoire-empoisonnee
+  titre: Victoire empoisonnée
+  question: Que coûte une victoire à ceux qui l’ont remportée ?
 ```
 
-`type` est un libellé éditorial facultatif, affiché sur la vignette du motif
-de l’accueil : par exemple `Diptyque`, `Triptyque` ou `Cycle`. Il ne se déduit
-pas de la taille de la sélection : on le réserve aux scénarios qui forment une
-continuité de lecture ou de production. Les autres regroupements restent des
-« Motifs structurants ».
+## Parcours éditoriaux
 
-`redirections` est facultatif : il contient les identifiants des anciennes
-collections dont les URL `collections/<id>.html` doivent être redirigées vers
-ce motif. Ce mécanisme ne sert qu'à préserver les liens historiques ; le
-modèle éditorial courant ne contient que des motifs.
+Chaque parcours vit dans `parcours/<id>/fiche.yaml` et ne se répète dans aucune
+fiche de scénario. Il existe deux types :
+
+- un `cycle`, continuité scénaristique numérotée ;
+- un `miroir`, comparaison de deux scénarios ou davantage. Les anciens
+  diptyques et constellations sont donc une seule forme de parcours.
+
+Les membres principaux d’un cycle reçoivent des numéros hiérarchiques (`1`,
+`2`, `3`…) ; un récit `parallele` ou `spin_off` reçoit par exemple `3.1` et se
+rattache explicitement à son épisode-parent. Il ne bloque pas la rédaction de
+la suite principale ; il devient développable quand son parent l’est déjà.
+
+```yaml
+# parcours/fin-de-la-mer-libre/fiche.yaml
+id: fin-de-la-mer-libre
+type: cycle
+titre: La fin de la mer libre
+question: Que devient le monde lorsque la mer cesse d’être une infrastructure fiable ?
+membres:
+  - scenario: une-joint-venture-sino-chinoise-developpe-une-usine-automatisee-flottante
+    numero: "1"
+    relation: principal
+    role: L’accident qui ferme la mer.
+  - scenario: l-empire-des-rails
+    numero: "3"
+    relation: principal
+    role: Le basculement vers les réseaux terrestres.
+  - scenario: le-dernier-conteneur-de-shenzhen
+    numero: "3.1"
+    relation: spin_off
+    rattache_a: l-empire-des-rails
+    role: Shenzhen paie le coût social du basculement.
+```
+
+Un parcours peut ajouter `resume`, `niveau_editorial`, `couverture` (un PNG
+dans le même dossier) et `redirections`, pour préserver les anciennes URL
+`collections/<id>.html`.
 
 `relations.variantes` est orienté : une variante désigne son scénario canonique,
 sans lien de retour. `relations.scenarios_apparentes` est au contraire réciproque

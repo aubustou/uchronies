@@ -53,8 +53,7 @@ editorial:
   singularite: 'Le point de divergence tient dans un registre logistique de 1939 : le scénario traite le matériel comme une force politique incomplète, indispensable mais sans hommes ni légitimité propre.'
   conflit_structurant: Conserver clandestinement des moyens de guerre oblige à maintenir des cadres de Vichy, alors que les mouvements appelés à s’en servir refusent de leur abandonner la Libération.
   motifs:
-  - gardien-de-continuite
-  - empire-des-flux
+    - gardiens-de-continuite
 relations:
   variantes: []
   scenarios_apparentes: []

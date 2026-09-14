@@ -42,9 +42,8 @@ editorial:
   singularite: Après la production et le merchandising de la trilogie, une décision de diffusion prise à Cannes fait d'une œuvre franco-mexicano-italienne un langage commun pour discuter de la guerre, du salut et de l'après-victoire.
   conflit_structurant: Les duniens veulent déjouer la prophétie qui fabrique le vainqueur ; les tolkiéniens refusent que ce soupçon transforme chaque combat nécessaire en renoncement ou chaque institution en conspiration.
   motifs:
-  - le-monde-selon-dune
-  - homme-providentiel
-  - victoire-empoisonnee
+    - homme-providentiel
+    - victoire-empoisonnee
 entites:
   personnages:
   - michel-seydoux
