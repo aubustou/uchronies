@@ -3,35 +3,70 @@
   "numero": "858",
   "slug": "une-botaniste-regarde-les-mauvaises-herbes",
   "titre": "Une botaniste regarde les mauvaises herbes",
-  "resume": "Les phénomènes de bioaccumulation du nickel sur serpentinite sont compris plusieurs décennies plus tôt.",
-  "date_divergence": "1950",
-  "precision_date": "annee",
+  "resume": "En 1936, une botaniste du Limousin établit que des plantes de serpentinite concentrent le nickel et lance une agromine française à la fois réparatrice et coloniale.",
+  "date_divergence": "1936-10-18",
+  "precision_date": "jour",
   "source_idee": {
     "type": "originale",
     "auteur": "moi"
   },
-  "premisse_complete": "Dans l’entre-deux-guerres, une botaniste étudiant les serpentinites du Cluzeau à Meuzac identifie et fait exploiter scientifiquement la capacité de certaines plantes locales à concentrer le nickel et d’autres métaux.",
-  "notes_conception": "Faire naître plusieurs décennies en avance la phytomine et l’agromine.",
+  "premisse_complete": "Le 18 octobre 1936, Marguerite Veyrier démontre sur les serpentinites du Cluzeau à Meuzac que certaines plantes concentrent le nickel. Ses travaux font naître plusieurs décennies plus tôt une agromine française, dont l’extension en Nouvelle-Calédonie oblige à politiser le partage des savoirs, des sols et des revenus miniers.",
+  "notes_conception": "La branche avance l’étude de la phytoextraction et de l’agromine sans en faire un substitut miraculeux aux mines, et fait de ses limites écologiques et coloniales le cœur du récit.",
+  "lieux_divergence": [
+    {
+      "nom": "Lande du Cluzeau et de la Flotte",
+      "commune": "Meuzac et Château-Chervix",
+      "pays": "France",
+      "latitude": 45.578601,
+      "longitude": 1.403477
+    }
+  ],
   "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
+    "format": "scenario",
+    "statut": "publie",
+    "niveau_editorial": "atelier",
+    "date_revision": "2026-09-14"
   },
   "classement": {
     "classe": "VIII",
     "periode": "Après-guerre, décolonisation et Ve République",
     "plausibilite": "historique",
-    "echelle": "locale",
+    "echelle": "europeenne",
     "dominantes": [
-      "politique",
+      "scientifique",
+      "economique",
+      "sociale",
       "institutionnelle"
     ],
     "tonalites": [
       "ambigue"
     ]
   },
+  "editorial": {
+    "question_centrale": "Une technique qui rend l’extraction moins destructrice peut-elle aussi changer le pouvoir qui décide de l’extraire ?",
+    "singularite": "Une uchronie de l’agromine où une observation botanique limousinienne recompose la politique calédonienne du nickel.",
+    "conflit_structurant": "Les savoirs et les plantes qui réparent les sols deviennent aussi des ressources que l’État et les entreprises veulent contrôler.",
+    "motifs": [
+      "savoir-marginal",
+      "idee-devenue-institution"
+    ]
+  },
+  "entites": {
+    "personnages": [
+      "marguerite-veyrier"
+    ],
+    "personnages_libres": [
+      "Émile Chastel",
+      "Adrien Lemaire"
+    ],
+    "organisations": [
+      "Service des sols difficiles",
+      "Institut des ressources vivantes et minérales"
+    ]
+  },
   "relations": {
     "variantes": [],
     "scenarios_apparentes": []
-  }
+  },
+  "apport_original": "Le récit traite la phytomine comme une infrastructure de savoir et de partage territorial, plutôt que comme une solution technique sans coûts."
 }
