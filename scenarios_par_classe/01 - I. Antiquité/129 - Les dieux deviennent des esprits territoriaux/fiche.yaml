@@ -2,20 +2,70 @@ schema_version: 2
 numero: '129'
 slug: les-dieux-deviennent-des-esprits-territoriaux
 titre: Les dieux deviennent des esprits territoriaux
-resume: Les dieux locaux subsistent comme puissances créées, anges subalternes ou esprits naturels.
-date_divergence: 0380
-precision_date: annee
+resume: >-
+  Le 27 février 380, Théodose interdit le culte des dieux locaux sans abolir
+  leurs puissances territoriales, dont les noms deviennent le support ambigu
+  de droits sur l’eau et les bois.
+date_divergence: '0380-02-27'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: Ils ne peuvent plus recevoir de culte, mais la géographie conserve ses puissances et ses noms.
+premisse_complete: >-
+  À Thessalonique, Théodose joint à l’édit Cunctos populos une instruction
+  fictive : les puissances jadis vénérées restent des créatures attachées à un
+  lieu, privées de culte mais capables de fonder des obligations d’entretien et
+  d’usage. De la source de Nemausus aux rivières du royaume de France, cette
+  exception préserve des mémoires et des accès, tout en donnant aux notables,
+  aux gardiens et à l’État de nouvelles prises sur les territoires.
+lieux_divergence:
+  - nom: Thessalonique, Empire romain
+    latitude: 40.6401
+    longitude: 22.9444
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: a_revoir
   niveau_editorial: atelier
 classement:
   classe: I
   periode: Antiquité
+  plausibilite: fantastique
+  echelle: europeenne
+  dominantes:
+    - religieuse
+    - institutionnelle
+    - sociale
+    - infrastructurelle
+  tonalites:
+    - ambigue
+    - tragique
+entites:
+  personnages:
+    - theodose-ier
+editorial:
+  question_centrale: >-
+    Que gagne et que perd un lieu lorsque l’État ne peut le protéger qu’en le
+    traduisant en titre, en procédure et en hiérarchie ?
+  singularite: >-
+    Le récit ne sauve pas un paganisme intact : il suit quatorze siècles de
+    compromis chrétiens qui font d’une présence territoriale un langage du
+    droit, de la mémoire et de l’exclusion.
+  conflit_structurant: >-
+    Les usages collectifs attachés aux eaux et aux bois affrontent les pouvoirs
+    qui peuvent les certifier, les taxer, les borner ou les effacer.
+  motifs:
+    - idee-devenue-institution
+revision:
+  categorie: developpement
+  priorites:
+    - >-
+      Écrire l’état final et la conclusion prévus par le plan du corpus, afin
+      de conduire la chaîne causale au-delà de 1730.
+  problemes:
+    - >-
+      Le scénario s’interrompt après le chapitre X, sans section « État final »
+      ni conclusion qui synthétise ce que cette France a gagné, perdu et
+      déformé.
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -1,0 +1,11 @@
+schema_version: 1
+slug: phan-thanh-gian
+nom: Phan Thanh Giản
+fictif: false
+qualite: Mandarin, diplomate et gouverneur vietnamien
+naissance: '1796-11-11'
+mort: '1867-08-04'
+alias:
+- Phan Thanh Gian
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Phan_Thanh_Giản

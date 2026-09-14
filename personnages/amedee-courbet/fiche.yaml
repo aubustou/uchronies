@@ -1,0 +1,12 @@
+schema_version: 1
+slug: amedee-courbet
+nom: Amédée Courbet
+fictif: false
+qualite: Amiral français engagé dans la conquête du Tonkin
+naissance: '1827'
+mort: '1885'
+alias:
+- Courbet
+nom_de_tri: Courbet, Amédée
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Amédée_Courbet

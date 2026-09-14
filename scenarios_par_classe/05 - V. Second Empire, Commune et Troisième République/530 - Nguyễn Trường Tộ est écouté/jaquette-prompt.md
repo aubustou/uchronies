@@ -1,0 +1,5 @@
+## Jaquette
+
+Outil utilisé : imagegen intégré. Source : jaquette.png, 1024 × 1536 pixels.
+
+Use case: historical-scene. Jaquette originale d’uchronie, illustration picturale réaliste, portrait 1024x1536, plein cadre. Huế au Vietnam vers 1868 : sous la galerie de bois sombre d’un atelier impérial, un lettré vietnamien catholique en tunique traditionnelle sombre et turban observe avec un artisan vietnamien un petit tour à métaux importé et des instruments de mesure. Au premier plan, main d’artisan ajustant une pièce de pompe, compas, copeaux métalliques et rouleaux de plans sans inscriptions lisibles. À travers la cour humide apparaissent les toitures en tuiles du palais de la dynastie Nguyễn et quelques élèves masculins en vêtements vietnamiens du XIXe siècle, portant une caisse d’outils. Composition verticale élégante, profondeur atmosphérique, lumière dorée filtrant dans la brume, bois laqué patiné, indigo, terre rouge et bronze. Évoquer la souveraineté défendue par les ateliers et les savoirs, une modernisation modeste et laborieuse. Pas de steampunk, pas d’usine géante, aucun objet du XXe siècle. Aucun titre, texte, lettre, logo, filigrane ni signature.

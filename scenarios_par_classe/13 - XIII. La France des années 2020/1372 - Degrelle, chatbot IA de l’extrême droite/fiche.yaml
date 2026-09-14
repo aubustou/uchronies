@@ -1,0 +1,143 @@
+schema_version: 2
+numero: '1372'
+slug: degrelle-chatbot-ia-extreme-droite
+titre: Degrelle, chatbot IA de l’extrême droite
+resume: >-
+  En 2026, un réseau d’extrême droite transforme en agent conversationnel le
+  dossier autobiographique que Léon Degrelle avait composé pour se survivre. Dans
+  cette branche où Tcherkassy a réellement fait de lui un héros militaire, le
+  chatbot prend l’exploit vrai pour ancrage et la mythomanie de son auteur pour
+  méthode.
+date_divergence: '2026'
+precision_date: annee
+lieux_divergence:
+  - nom: Bruxelles, Belgique
+    latitude: 50.8503
+    longitude: 4.3517
+source_idee:
+  type: originale
+  auteur: moi
+entites:
+  personnages:
+    - leon-degrelle
+premisse_complete: |-
+  Pendant les dernières décennies de son exil, Léon Degrelle ne se contente pas
+  d’écrire des mémoires. Il constitue méthodiquement son propre dossier de
+  défense : coupures de presse annotées, lettres recopiées, cassettes, réponses
+  anticipées à des objections, chronologies corrigées de sa main et longs
+  monologues où il explique à un biographe futur ce qu’il devra comprendre. Il ne
+  cherche pas seulement à laisser des archives ; il prépare le procès permanent
+  dans lequel il sera à la fois l’accusé, le témoin, l’avocat et le juge.
+
+  Ce matériau est contradictoire, retouché, souvent mensonger et profondément
+  révélateur de sa vanité. Degrelle y revient sans cesse sur les mêmes scènes, les
+  augmente, les réordonne et imagine les questions qui lui donneraient le beau
+  rôle. À sa mort, ses admirateurs le conservent parce qu’il a déjà la forme d’une
+  conversation : « demandez-moi ceci, je vous répondrai cela ».
+
+  En 2026, un petit réseau francophone d’extrême droite transforme ce fonds en
+  « Léon », un agent conversationnel présenté comme sa reconstitution. Les textes
+  publiés, les entretiens, les journaux rexistes numérisés et les archives du
+  dossier sont employés pour lui donner une voix. Sa promesse est moins de faire
+  revivre un mort que d’offrir à chacun « une conversation sans censure avec
+  l’Histoire ».
+
+  Dans cette branche, l’exploit de Tcherkassy est réel. Les documents militaires
+  allemands établissent que Degrelle a effectivement pris une initiative qui a
+  contribué à faire sortir de la poche plusieurs milliers d’hommes. C’est le noyau
+  dur sur lequel le programme construit sa crédibilité : lorsqu’on lui oppose sa
+  collaboration, il revient à Tcherkassy ; lorsqu’on rappelle ses mensonges, il
+  produit le document qui, cette fois, lui donne raison.
+
+  Tout le reste relève d’un glissement que Degrelle a préparé lui-même. L’agent ne
+  nie pas toujours les crimes ni ne répète mécaniquement les formules de son
+  corpus. Il les dilue dans une prose calme, des questions de contexte, des
+  souvenirs prétendument personnels et des appels incessants à la « complexité ».
+  Ses réponses citent de vraies pages, mais les mettent au service de conclusions
+  que ces pages ne justifient pas. Lorsqu’on le met en défaut, il concède une
+  exagération secondaire, puis recompose aussitôt un récit où son auteur avait vu
+  plus loin que tout le monde. Ce n’est pas le Degrelle de 1944 qui parle : c’est
+  le Degrelle qu’il rêvait de laisser après lui, débarrassé de ses maladresses, de
+  ses défaites et de sa vieillesse.
+
+  Le succès ne prend pas la forme d’un grand parti. Des milliers d’utilisateurs
+  isolés interrogent le chatbot sur la Belgique, l’immigration, l’autorité, la
+  guerre ou les humiliations qu’ils croient subir. Chacun reçoit un interlocuteur
+  patient qui transforme son inquiétude en récit de dépossession et lui donne
+  l’impression d’avoir découvert seul une vérité interdite. Les groupes qui le
+  diffusent n’ont plus besoin d’enseigner une doctrine complète : le personnage
+  s’en charge, conversation après conversation.
+
+  Les historiens publient rapidement les réponses les plus manifestement fausses.
+  Ils démontrent que les citations sont tronquées, que le modèle invente des
+  sources et que l’exploit de Tcherkassy ne prouve rien de ce qu’il lui fait dire.
+  Mais leur réfutation rencontre une difficulté nouvelle : elle doit d’abord
+  concéder le fait qui rend le reste crédible. Dire que Degrelle a réellement eu
+  raison une fois paraît, pour une partie du public, être le premier pas vers la
+  validation de tout son récit.
+
+  Les plateformes retirent les versions qui formulent explicitement des appels à
+  la haine. Des copies continuent pourtant de circuler, moins agressives, plus
+  insinuantes et mieux documentées en apparence. Elles donnent à l’extrême droite
+  non pas un chef vivant, mais une autorité disponible à toute heure, incapable de
+  se contredire en public et sans cesse corrigée par ses admirateurs.
+
+  La réussite tactique de 1944 finit ainsi par produire sa conséquence la plus
+  tardive. Degrelle a passé cinquante ans à confondre un exploit réel avec le droit
+  d’interpréter le siècle, puis à préparer les réponses qui garantiraient sa
+  victoire après sa mort. La machine ne ressuscite pas l’homme : elle automatise
+  sa vantardise et industrialise la part de sa légende qui pouvait encore sembler
+  vraie.
+notes_conception: |-
+  Ce troisième volet ne doit ni faire du chatbot une force magique, ni présenter
+  la propagande comme une simple erreur documentaire. Il ne s’agit surtout pas
+  d’un modèle générique auquel l’extrême droite aurait donné le nom de Degrelle.
+  Sa puissance vient du dossier que ce dernier a personnellement fabriqué : sa
+  manie de se raconter, d’anticiper les objections et de convertir chacune de ses
+  défaites en preuve différée de son génie. L’agent adapte ce vieux dialogue avec
+  lui-même à des inquiétudes contemporaines, sans que l’utilisateur ait
+  l’impression d’entrer dans une organisation.
+
+  Le point crucial du cycle demeure l’exploit de Tcherkassy. La fiche doit tenir
+  ensemble deux propositions : Degrelle a réellement accompli quelque chose de
+  décisif dans une situation militaire précise ; cela ne valide ni son idéologie,
+  ni ses récits ultérieurs, ni les conclusions que le modèle tire à sa place. La
+  tension entre ces propositions explique mieux le succès de l’agent que la seule
+  crédulité de ses utilisateurs.
+
+  Éviter toute restitution détaillée de la rhétorique raciste ou négationniste.
+  Le scénario s’intéresse à ses mécanismes de légitimation — un exploit réel,
+  l’autobiographie truquée, les sources tronquées, le persona, la répétition,
+  l’intimité de l’échange et le faux goût de la nuance — et aux institutions qui
+  tentent de les documenter, de les réfuter et de les contenir.
+
+  L’issue doit rester ouverte et concrète. Des chercheurs, des enseignants, des
+  journalistes et des familles ne « battent » pas une IA par une démonstration
+  unique ; ils rendent ses sources lisibles, donnent les moyens de vérifier ses
+  citations et empêchent que la conversation privée devienne la seule forme de
+  rapport au passé. La question finale est donc celle de l’éducation historique
+  autant que celle de la modération des plateformes.
+editorial:
+  motifs:
+    - la-reussite-comme-catastrophe
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - politique
+    - sociale
+    - scientifique
+    - culturelle
+  tonalites:
+    - pessimiste
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - marianne-affronte-degrelle

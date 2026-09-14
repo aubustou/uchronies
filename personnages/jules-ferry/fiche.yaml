@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jules-ferry
+nom: Jules Ferry
+fictif: false
+qualite: Président du Conseil et promoteur de l’expansion coloniale française
+naissance: '1832'
+mort: '1893'
+alias:
+- Ferry
+nom_de_tri: Ferry, Jules
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jules_Ferry

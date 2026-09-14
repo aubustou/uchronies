@@ -1,575 +1,811 @@
 # Montcalm gagne la bataille de Québec et la Nouvelle-France résiste
 
-**Classe III — Renaissance, Ancien Régime et débuts de la modernité**
+## Prologue — La question dans le noir
 
-## Note de méthode : le socle historique et la divergence
+Le 13 septembre 1759, une voix française monte de la rive du Saint-Laurent.
 
-### Les faits établis jusqu’au matin du 13 septembre 1759
+Elle ne demande pas seulement qui passe.
 
-À l’été 1759, la Nouvelle-France est proche de l’effondrement. La France demeure avant tout une puissance militaire continentale, tandis que la supériorité maritime britannique permet à Londres de déplacer ses forces entre les différents théâtres de la guerre de Sept Ans. Louisbourg est tombée en 1758 ; Niagara, Carillon et Saint-Frédéric sont perdus en 1759. Une flotte britannique de près de 150 bâtiments, transportant environ 39 000 soldats et marins, mouille devant Québec en juin et soumet la ville à trois mois de bombardements.
+Elle demande le mot de passe.
 
-Dans l’histoire réelle, les troupes de James Wolfe escaladent dans la nuit du 12 au 13 septembre le sentier de l’anse au Foulon et se déploient sur les hauteurs. Montcalm décide de les attaquer rapidement, avant que toutes les forces françaises soient réunies et avant le retour du détachement de Bougainville, posté plus à l’ouest. La ligne française se désorganise sous le feu britannique. Wolfe et Montcalm sont mortellement blessés. Québec capitule le 18 septembre.
+Dans notre histoire, les chaloupes britanniques ont profité d’un convoi attendu.
 
-La guerre n’est pourtant pas immédiatement terminée. Lévis bat les Britanniques à Sainte-Foy le 28 avril 1760, mais ne peut reprendre Québec : la flotte britannique arrive avant les renforts français. Montréal capitule en septembre, puis le traité de Paris de 1763 cède le Canada à la Grande-Bretagne.
+Un officier des Fraser a répondu assez bien en français pour gagner les minutes nécessaires.
 
-La colonie compte alors approximativement 70 000 habitants. Elle dépend de ses alliances avec les nations autochtones pour le commerce, les communications, le renseignement et la défense d’un territoire immense. Elle pratique également l’esclavage de personnes autochtones et africaines, réalité que la mémoire ultérieure tendra longtemps à effacer.
+Dans cette branche, il ignore le mot de la nuit.
 
-**La branche alternative commence le 13 septembre 1759, vers sept heures du matin.**
+Ce défaut minuscule ne sauve pas seul la Nouvelle-France.
 
----
+Il oblige ses défenseurs à choisir ce qu’ils céderont pour ne pas disparaître.
 
-# I. 13 septembre 1759 : la bataille que Montcalm refuse de livrer trop tôt
+## Repères historiques établis avant la divergence
 
-## 1. Le point de divergence
+À l’été 1759, la Nouvelle-France est épuisée.
 
-La divergence ne repose ni sur une arme nouvelle ni sur l’arrivée miraculeuse d’une flotte française. Elle tient à trois événements modestes.
+Louisbourg est tombée, et la Royal Navy tient la voie du Saint-Laurent.
 
-Dans cette branche, un courrier envoyé par Bougainville parvient à Québec vers sept heures dix. Il confirme que le débarquement britannique n’est pas une diversion limitée : Wolfe dispose de plusieurs milliers d’hommes et cherche à établir durablement sa ligne sur le plateau.
+Québec subit un siège de trois mois.
 
-Au même moment, des officiers du génie signalent que les Britanniques ont monté peu d’artillerie lourde. Leur position est forte de front, mais dangereuse si les Français ferment simultanément la route de l’ouest et l’accès au sentier du Foulon.
+La flotte britannique compte près de cent cinquante bâtiments et environ trente-neuf mille marins et soldats.
 
-Enfin, Vaudreuil intervient personnellement. Le gouverneur et Montcalm se détestent presque ouvertement : ils s’opposent sur l’emploi des milices canadiennes, sur les relations avec les nations alliées et sur le partage du commandement. Mais Vaudreuil possède ce matin-là une information décisive : les miliciens de Beauport peuvent être transférés sans abandonner entièrement les retranchements, car Saunders n’a pas commencé de nouveau débarquement à l’est.
+Dans la nuit du 12 au 13 septembre, James Wolfe fait dériver ses embarcations vers l’anse au Foulon.
 
-Dans l’histoire réelle, Montcalm choisit l’attaque immédiate. Dans cette branche, il accepte d’attendre Bougainville.
+Les témoignages divergent sur les paroles exactes et l’identité de l’officier qui répond aux sentinelles.
 
-La décision lui coûte davantage que du courage. Attaquer lui permettrait de conserver seul l’initiative et de revendiquer la victoire. Attendre l’oblige à dépendre de Vaudreuil, des Canadiens et des alliés autochtones qu’il juge souvent indisciplinés.
+Ils concordent sur une ruse : les Britanniques passent pour un convoi français.
 
-### Scène : la porte Saint-Louis, vers sept heures trente
+Après leur ascension, Montcalm attaque trop tôt sur les plaines d’Abraham.
 
-Le dialogue est imaginé, mais résume les positions des protagonistes.
+Les deux généraux meurent, Québec capitule et la France cède le Canada en 1763.
 
-— *Si nous leur laissons une heure, ils se fortifieront*, dit Montcalm.
-
-— *Si nous les attaquons maintenant, ils nous feront combattre comme à la parade*, répond Vaudreuil. *Ils n’attendent que cela.*
-
-Un officier déplie une carte sur un tambour. Bougainville se trouve encore à plusieurs kilomètres à l’ouest.
-
-Montcalm regarde le plateau, puis la fumée des incendies qui couvre les faubourgs.
-
-— *Alors nous ne les chasserons pas. Nous les enfermerons.*
-
-Cette phrase, inventée par les mémorialistes du siècle suivant, deviendra dans cette histoire l’équivalent d’une devise nationale. Montcalm ne l’a probablement jamais prononcée sous cette forme.
-
-## 2. Le piège des hauteurs
-
-De huit à onze heures, les Français refusent la bataille rangée.
-
-Les compagnies franches de la Marine, les miliciens canadiens et plusieurs groupes d’alliés de la vallée du Saint-Laurent et du Pays d’en Haut avancent par les lisières. Ils tirent sur les officiers, les équipes de transport et les détachements chargés de consolider le sentier du Foulon. Leur objectif n’est pas d’emporter la ligne britannique, mais de ralentir la montée des munitions et d’empêcher Wolfe de reconnaître correctement les mouvements français.
-
-Les bataillons réguliers de Guyenne, de Béarn, de La Sarre et de Royal-Roussillon se forment hors de portée immédiate des mousquets britanniques. Montcalm fait disposer les pièces légères amenées de Québec au lieu de lancer son infanterie en ordre incomplet.
-
-Wolfe comprend le danger. Sa position n’est excellente que si les Français attaquent frontalement. Elle devient précaire si Bougainville débouche à l’ouest et si les accès au fleuve sont coupés.
-
-Vers onze heures trente, des éclaireurs britanniques aperçoivent les premières troupes de Bougainville. Wolfe tente alors de forcer le passage vers Québec avant la fermeture du piège.
-
-## 3. La seconde bataille des plaines
-
-La ligne britannique avance vers l’est. Elle délivre, à courte portée, les volées disciplinées qui avaient historiquement brisé les Français. Le premier rang de La Sarre recule et plusieurs compagnies canadiennes se dispersent.
-
-Mais Montcalm n’a pas engagé toutes ses forces. Une seconde ligne régulière demeure intacte derrière le repli. L’artillerie française tire à mitraille. Les Britanniques, qui ont avancé pour éviter l’encerclement, ne disposent plus de la même stabilité.
-
-Wolfe est atteint dans la première demi-heure. Monckton est blessé peu après. Townshend prend le commandement et tente de reformer l’armée face à deux directions : Québec à l’est, Bougainville à l’ouest.
-
-À une heure de l’après-midi, Montcalm ordonne l’attaque générale. Cette fois, les réguliers progressent en formations distinctes ; les milices et les alliés ne sont pas mêlés à leur ligne, mais débordent les flancs et ferment les bois.
-
-Le combat ne devient pas une extermination. Une partie de l’armée britannique rejoint le sentier du Foulon sous la protection des canons de la flotte. Mais l’évacuation est lente. Des compagnies entières, coupées du passage, déposent les armes.
-
-À la tombée du jour, les Britanniques ont perdu environ 1 100 hommes tués ou blessés et laissé près de 1 600 prisonniers. Un peu moins de 2 000 soldats parviennent à regagner les navires ou une tête de pont provisoire. Les pertes françaises, canadiennes et autochtones approchent les 900 hommes.
-
-Montcalm reçoit une balle dans l’épaule. La blessure est grave, mais non mortelle.
-
-Wolfe meurt avant le soir.
-
-## 4. Ce que la victoire ne résout pas
-
-La victoire sauve Québec ; elle ne sauve pas encore la Nouvelle-France.
-
-La ville est ruinée. Les récoltes de la côte de Beaupré et de l’île d’Orléans ont été détruites. Les réserves de poudre et de farine sont faibles. La flotte de Saunders reste maîtresse du fleuve inférieur et peut continuer le bombardement.
-
-Montcalm interdit la poursuite jusqu’aux berges. Cette prudence lui vaut immédiatement des accusations de mollesse. Les Canadiens veulent achever l’armée ennemie ; certains officiers français craignent au contraire une contre-attaque navale.
-
-Le 15 septembre, Townshend fait proposer un échange de prisonniers et une trêve pour relever les blessés. Vaudreuil accepte. Montcalm proteste, puis cède : nourrir les captifs britanniques serait presque aussi difficile que combattre leurs camarades.
-
-La première conséquence imprévue de la victoire est donc une crise de ravitaillement aggravée par la présence de milliers de prisonniers.
+Ici, la branche commence lorsque la sentinelle refuse une réponse simplement plausible.
 
 ---
 
-# II. 1759-1763 : survivre assez longtemps pour négocier
+# I. Le point de divergence — 13 septembre 1759, l’anse au Foulon
 
-## 1. L’hiver de la victoire
+## La situation établie
 
-La flotte britannique demeure devant Québec jusqu’au début d’octobre. Elle incendie des bâtiments et couvre le rembarquement des survivants, mais ne tente pas un second assaut majeur. Les tempêtes, les maladies et la crainte d’être enfermée par les glaces imposent le départ.
+Le poste est mal gardé parce qu’il surveille trop de rive avec trop peu d’hommes.
 
-Québec célèbre à peine. L’hiver 1759-1760 est appelé plus tard **l’hiver des écorces**, parce que des familles mêlent à la farine des racines, des pois séchés et parfois de l’écorce réduite en poudre.
+Les faux mouvements britanniques ont épuisé les sentinelles.
 
-Les institutions de la colonie survivent, mais leur autorité est contestée.
+Un convoi de vivres attendu rend une erreur possible.
 
-Montcalm se présente comme celui qui a sauvé l’armée en imposant une bataille méthodique. Vaudreuil souligne que la victoire a été rendue possible par les renseignements canadiens, les mouvements de Bougainville et l’intervention des nations alliées. L’intendant François Bigot continue à être accusé de spéculation et de détournement.
+Wolfe a précisément construit son opération sur ce doute.
 
-Trois récits concurrents apparaissent dès 1760 :
+Ses soldats savent qu’ils n’ont pas besoin de tromper toute l’armée.
 
-**Le récit militaire français** attribue la victoire à la discipline retrouvée des bataillons royaux.
+Ils doivent seulement empêcher la première alarme.
 
-**Le récit canadien** affirme que les habitants du pays ont empêché Montcalm de répéter ses erreurs.
+## La divergence
 
-**Le récit des nations alliées** rappelle que sans le contrôle des bois, des portages et des communications, les Britanniques auraient pu consolider leur position.
+À la relève, un officier du poste a ajouté une précaution.
 
-Aucun de ces récits n’est entièrement faux. Chacun cherche cependant à transformer une coalition de circonstance en victoire exclusive.
+Le convoi attendu doit donner un mot connu des gardes voisins.
 
-## 2. La campagne de 1760
+Cette consigne n’est ni une réforme ni un renseignement miraculeux.
 
-Londres prépare une nouvelle offensive, mais l’échec de Wolfe oblige à revoir tout le plan.
+C’est la méfiance ordinaire d’un homme qui craint de livrer ses vivres à l’ennemi.
 
-Dans l’histoire réelle, les forces britanniques convergent vers Montréal depuis Québec, le lac Champlain et le lac Ontario. Dans cette branche, la colonne venant de Québec n’existe pas. Amherst doit avancer sans base amie sur le Saint-Laurent inférieur, tandis que les Français peuvent concentrer davantage de troupes sur les deux autres axes.
+La première chaloupe passe dans l’ombre.
 
-Lévis reçoit le commandement principal des opérations terrestres. Montcalm, encore diminué par sa blessure, reste à Québec pour organiser la défense du fleuve.
+La sentinelle demande : « Qui vive ? »
 
-Au printemps, un petit convoi français tente la traversée. Il ne s’agit pas d’une flotte capable de battre la Royal Navy : huit navires marchands et trois bâtiments d’escorte quittent séparément Bordeaux, Rochefort et Saint-Malo. Quatre sont capturés ou rebroussent chemin. Trois marchands et une frégate atteignent néanmoins le Saint-Laurent avant la principale escadre britannique.
+Une voix répond : « La France. »
 
-Ils apportent du grain, de la poudre, des pièces de rechange, quelques centaines de soldats et surtout l’assurance que Versailles n’a pas encore abandonné la colonie.
+Elle demande alors : « Le mot ? »
 
-À l’été, Amherst descend depuis le lac Ontario. Les rapides, les attaques contre ses convois et la résistance des postes fortifiés ralentissent son armée. Sur le Richelieu, Lévis bloque l’avance britannique à l’île aux Noix puis à Chambly.
+L’officier highlander improvise une phrase française et un nom de régiment.
 
-Aucune grande victoire française ne détruit les Britanniques. La campagne se transforme en guerre d’usure. Lorsque l’automne arrive, Amherst n’a pas atteint Montréal.
+Il ne peut inventer le mot sans avouer qu’il l’ignore.
 
-## 3. Le choix britannique : le sucre plutôt que les neiges
+Le silence dure assez pour que le caporal fasse tirer et battre le tambour.
 
-La supériorité navale britannique demeure écrasante. À long terme, Québec reste prenable. Cependant, Londres ne combat pas seulement en Amérique du Nord. La guerre s’étend aux Antilles, à l’Afrique, à l’Inde, puis aux possessions espagnoles.
+## La bataille que Wolfe ne peut former
 
-Le gouvernement britannique doit choisir entre une troisième campagne coûteuse sur le Saint-Laurent et des conquêtes coloniales immédiatement rentables.
+Les premiers Britanniques tentent de débarquer.
 
-La Guadeloupe, occupée par les Britanniques, produit davantage de richesse commerciale que le Canada. La Martinique et les possessions espagnoles offrent d’autres objectifs. La Nouvelle-France, en revanche, exigerait une armée d’occupation et resterait exposée à une guérilla soutenue par un vaste réseau continental.
+Ils prennent pied sous le feu et sans le silence qui rendait l’ascension possible.
 
-La victoire de Montcalm n’a donc pas renversé la puissance britannique. Elle a seulement modifié le calcul de Londres : le prix de la conquête du Canada devient supérieur à sa valeur immédiate.
+Le sentier devient un goulot où l’infanterie légère ne peut former sa ligne.
 
-## 4. Le traité de Paris du 10 février 1763, dans cette branche
+À l’aube, Wolfe comprend qu’il ne possède plus la surprise.
 
-La paix alternative reste une paix défavorable à la France.
+Il ordonne le rembarquement et fait couvrir le retrait par les canons de la flotte.
 
-La Grande-Bretagne conserve l’Acadie continentale, l’île Royale, l’île Saint-Jean, Terre-Neuve et ses positions dans la baie d’Hudson. La frontière acadienne est fixée près de la rivière Ristigouche. Les Acadiens déportés ne récupèrent ni leurs terres ni leurs maisons.
+Des hommes restent sur la grève, d’autres rejoignent les bateaux sous le feu.
 
-La France conserve Québec, Trois-Rivières, Montréal, la vallée du Saint-Laurent, la Gaspésie, l’Outaouais et ses postes au nord des Grands Lacs. Elle renonce à toute revendication directe sur la vallée de l’Ohio au sud des lacs.
+Le lendemain, Wolfe essaie encore de menacer Beauport.
 
-Les forts de Carillon et de Saint-Frédéric doivent être démantelés. Aucun grand ouvrage français ne peut être construit au sud de Chambly. La navigation commerciale britannique est autorisée sur le Saint-Laurent en temps de paix, sous contrôle douanier français.
+Montcalm refuse de disperser ses réguliers contre une flotte qui tient le fleuve.
 
-La zone située entre les colonies britanniques, les Grands Lacs et le cours supérieur de l’Ohio n’est attribuée à aucune puissance européenne. Le traité la qualifie maladroitement de **territoire des nations alliées et indépendantes**. Londres et Versailles s’engagent à ne pas y créer de nouvelle colonie sans accord local.
+Vaudreuil fait harceler les détachements qui cherchent eau, bois et vivres.
 
-Cette clause n’est pas inspirée par un soudain respect de la souveraineté autochtone. Elle constitue surtout un moyen de créer un espace tampon. Elle fournit néanmoins aux nations concernées un instrument diplomatique qu’elles sauront employer.
+Le débarquement échoue avant de devenir une tête de pont.
 
-En échange du maintien du Canada, la France abandonne la Guadeloupe à la Grande-Bretagne, perd plusieurs comptoirs africains et confirme la cession de la Louisiane occidentale à l’Espagne. Elle récupère la Martinique et conserve Saint-Domingue, mais son empire américain est désormais coupé en deux.
+La bataille de Québec est une défense réussie, non l’anéantissement d’une armée.
 
-Le Canada a survécu, mais la Nouvelle-France continentale, telle qu’elle avait été rêvée de l’Acadie au Mississippi, n’existe plus.
+Montcalm y voit la discipline retrouvée.
+
+Vaudreuil y voit le rôle décisif des milices.
+
+Les nations alliées y voient leurs routes, leurs renseignements et leurs combattants enfin impossibles à nier.
 
 ---
 
-# III. 1763-1775 : la seconde fondation du Canada
+# II. 1759-1763 — Conserver la ville, négocier le pays
 
-## 1. Les hommes de l’après-guerre
+## L’hiver de la survie
 
-Montcalm retourne en France en 1762 pour défendre sa conduite et obtenir des secours durables. Il est reçu en héros, mais ses demandes financières inquiètent Versailles. Il devient conseiller des affaires canadiennes sans retourner exercer le commandement quotidien.
+La flotte britannique demeure dangereuse jusqu’aux glaces.
 
-Vaudreuil est rappelé lors de l’enquête sur les finances coloniales. Comme dans l’histoire réelle, les responsabilités de l’« affaire du Canada » sont difficiles à démêler entre corruption personnelle, désordre administratif et économie de guerre. Il est finalement acquitté, mais ne retrouve pas son autorité.
+Elle bombarde, incendie et emporte des prisonniers, mais ne peut hiverner devant Québec.
 
-Lévis devient en 1764 gouverneur militaire du Canada. Plus conciliant que Montcalm et plus rigoureux que Vaudreuil, il comprend que la colonie ne peut plus attendre chaque année des armées et des cargaisons venues de France.
+La victoire ne nourrit personne.
 
-Bougainville sert d’intermédiaire entre la Marine, la cour et les administrateurs canadiens. Il contribue à faire adopter des cartes plus précises, des plans de navigation et un service régulier de petits bâtiments rapides.
+Les récoltes sont détruites, les magasins faibles et les familles déplacées.
 
-À Versailles, Choiseul défend le Canada moins par attachement sentimental que par stratégie. Un État français sur le Saint-Laurent immobilise des forces britanniques et empêche Londres de dominer sans partage l’Amérique du Nord.
+Les prisonniers britanniques aggravent encore la crise du grain.
 
-À Londres, les partisans de la conquête totale dénoncent le traité. Ils considèrent que le gouvernement a échangé une victoire possible contre une île à sucre. Cette controverse empoisonnera la politique britannique pendant une génération.
+Montcalm et Vaudreuil se disputent les réquisitions, les convois et les priorités.
 
-## 2. Les États du Canada
+Ils découvrent que les paroisses ne livrent pas leur pain sans explication ni contrôle.
 
-La monarchie ne transforme pas soudainement la colonie en démocratie. Elle accepte toutefois une innovation institutionnelle dictée par la pauvreté.
+La défense crée donc une obligation matérielle avant de créer un mythe.
 
-L’ordonnance de Québec de 1764 crée les **États du Canada**, assemblée consultative réunie tous les trois ans. Elle comprend des représentants du clergé, de la noblesse et des officiers, des villes de Québec, Montréal et Trois-Rivières, ainsi que des syndics désignés par les principales paroisses rurales.
+## Une guerre devenue trop longue
 
-Les États ne votent pas les lois royales. Ils doivent cependant approuver les prélèvements extraordinaires destinés aux fortifications, aux magasins de grain et à la marine fluviale.
+En 1760, Londres conserve son plan de trois colonnes contre Montréal.
 
-La mesure répond à une nécessité : la couronne ne peut plus financer seule la défense, tandis que les habitants refusent les nouvelles taxes sans droit de regard.
+Il ne peut plus compter sur une base conquise à Québec.
 
-À côté des États est créé un **Conseil des alliances**, formé de diplomates français et de délégués des nations liées aux postes des Grands Lacs. Il ne représente pas l’ensemble des peuples autochtones et ne constitue pas un parlement. Il dispose néanmoins d’un droit de protestation formelle contre l’implantation de nouveaux forts ou établissements dans les territoires garantis par le traité.
+Les Français ne gagnent pas de grande bataille terrestre.
 
-Ce système est ambigu. Il reconnaît des partenaires politiques, mais les fonctionnaires français tentent constamment de réduire leurs décisions à de simples avis.
+Ils retardent les convois, gardent les passages et concentrent leurs faibles forces.
 
-## 3. Le pacte de Michilimackinac
+Le convoi de secours français connaît les mêmes risques que dans notre histoire.
 
-En 1765, des représentants odawa, ojibwés, potawatomis, hurons-wendat, kanien’kehá:ka et d’autres nations se réunissent avec les Français près de Michilimackinac.
+Une partie est interceptée, une autre se disperse, et les vivres reçus restent insuffisants.
 
-Pontiac, dont la révolte aurait historiquement visé les Britanniques après la conquête, devient dans cette branche l’un des principaux négociateurs d’un nouvel équilibre. Il avertit les Français que leur victoire ne rétablit pas les anciennes obligations :
+Ils empêchent pourtant Londres de croire la colonie définitivement abandonnée.
 
-> Le roi de France a gardé ses villes. Il n’a pas reçu nos terres avec elles.
+La guerre devient une affaire de durée.
 
-Cette formulation est une reconstruction ultérieure, mais elle exprime la position des délégations.
+## Le prix de la paix
 
-Le pacte interdit en principe toute nouvelle seigneurie à l’ouest de la rivière des Outaouais sans traité particulier. Il garantit la circulation des marchands et reconnaît l’autonomie intérieure des nations participantes.
+À Versailles, garder le Canada relève d’une transaction, non d’un élan sentimental.
 
-Les Français y voient un moyen de maintenir les Britanniques et les colons américains à distance. Les nations signataires y voient un moyen de mettre les deux empires en concurrence.
+Choiseul accepte de céder la Guadeloupe, des positions commerciales et une part des ambitions maritimes françaises.
 
-La différence d’interprétation prépare les crises futures.
+À Londres, planteurs et armateurs jugent ces compensations plus rentables qu’une troisième campagne sur le Saint-Laurent.
 
-## 4. Une économie de survie
+Les militaires dénoncent un accord qui laisse une tête de pont française en Amérique.
 
-La colonie ne peut plus dépendre principalement des fourrures. Les autorités développent cinq secteurs :
+Le traité alternatif de 1763 conserve à la France Québec, Montréal, le Saint-Laurent, l’Outaouais habité et les rives septentrionales utiles au commerce des lacs.
 
-La culture du blé est étendue autour de Montréal, de Chambly et du lac Saint-Pierre. Des greniers publics doivent conserver l’équivalent d’une année de consommation militaire.
+Il abandonne l’Acadie, Louisbourg, la baie d’Hudson et les ambitions françaises au sud des lacs.
 
-Les forges du Saint-Maurice sont agrandies afin de produire des outils, des boulets et des pièces simples.
+Il prévoit qu’aucun établissement neuf des zones intermédiaires ne peut être reconnu sans accord local.
 
-La construction navale se développe à Québec. Le Canada ne peut rivaliser avec les chantiers britanniques, mais il peut fabriquer des frégates légères, des canonnières et des navires marchands.
+Cette formule européenne ne crée aucune souveraineté autochtone.
 
-Le commerce du bois, du poisson et de la farine avec les Antilles françaises est libéralisé. Des marchands britanniques et américains obtiennent également des licences, au grand scandale des mercantilistes.
-
-Enfin, les soldats démobilisés reçoivent des terres. Des familles acadiennes, des artisans français et des catholiques irlandais sont encouragés à s’établir dans la vallée.
-
-La population dépasse 100 000 habitants au début des années 1770. Cette croissance reste insuffisante face aux colonies britanniques, mais elle réduit la fragilité extrême du pays.
-
-## 5. Les contradictions sociales
-
-La victoire renforce d’abord les structures de l’Ancien Régime.
-
-Les seigneurs obtiennent de nouvelles concessions. Le clergé contrôle l’essentiel de l’enseignement. La milice devient une obligation presque permanente pour les hommes des campagnes. Les habitants doivent entretenir les routes, transporter les vivres et participer aux exercices.
-
-Des marchands de Montréal demandent la liberté du commerce et une représentation accrue. Les ruraux veulent réduire les corvées. Les officiers défendent leurs privilèges. Les communautés religieuses redoutent l’arrivée de négociants protestants.
-
-L’esclavage n’est pas aboli. Les ports et les familles aisées continuent d’asservir des personnes autochtones et africaines. La survie de la colonie française prolonge donc une institution que la mémoire nationale présentera plus tard comme marginale.
-
-Le Canada a échappé à la conquête britannique, non aux hiérarchies de son époque.
+Elle donne toutefois aux nations concernées un instrument diplomatique que tous devront négocier ou contourner.
 
 ---
 
-# IV. 1775-1815 : la Révolution américaine, puis la Révolution française
+# III. 1763-1774 — L’alliance devient un problème de gouvernement
 
-## 1. Le voisin révolutionnaire
+## Des États pour payer
 
-La présence du Canada français modifie les débats dans les Treize Colonies sans les supprimer.
+Après la paix, Versailles veut surtout que le Canada coûte moins cher.
 
-Les loyalistes affirment qu’une rupture avec Londres livrerait les colonies à la France et à ses alliés. Les opposants répondent que le gouvernement britannique utilise précisément cette menace pour justifier les taxes, les garnisons et les restrictions vers l’ouest.
+Les officiers veulent des fortifications, les villes des licences et les paroisses la fin des réquisitions.
 
-Les affrontements de Lexington et Concord éclatent malgré tout en 1775.
+Lévis accepte la création d’États du Canada.
 
-Le Congrès continental n’essaie pas d’envahir Québec, qui appartient toujours à la France. Il envoie plutôt des émissaires à Montréal. Benjamin Franklin rencontre des négociants canadiens et leur propose un accord : armes, poudre et neutralité en échange de privilèges commerciaux dans une future république américaine.
+L’assemblée réunit villes, clergé, seigneurs et syndics ruraux.
 
-Le gouvernement canadien refuse officiellement. Les marchands montréalais acceptent officieusement.
+Elle ne fait pas une démocratie.
 
-Des cargaisons passent par le lac Champlain sous de faux manifestes. Le **parti américain**, composé de commerçants, de jeunes avocats et d’officiers réformateurs, voit dans la révolte une occasion d’ouvrir les marchés. Le **parti du roi**, soutenu par les cadres militaires et une partie du clergé, craint la contagion républicaine.
+Elle peut refuser certains prélèvements extraordinaires et exiger les comptes des magasins.
 
-## 2. L’entrée en guerre de la France
+Les gouverneurs doivent désormais traiter les habitants comme des contribuables, non comme une réserve de miliciens.
 
-En 1776, la Royal Navy intercepte plusieurs navires suspects et bombarde des installations françaises en Gaspésie. Londres affirme que le Canada a violé sa neutralité. Versailles répond que les Britanniques ont attaqué un territoire français.
+## Le Conseil des alliances
 
-La France entre ouvertement dans la guerre au printemps 1777, un an plus tôt que dans l’histoire réelle.
+Les nations des Grands Lacs refusent que les États parlent pour elles.
 
-Le Canada devient une base logistique essentielle. Des unités françaises et canadiennes descendent vers le lac Champlain, tandis que des corsaires de Québec harcèlent la navigation britannique.
+Leurs combattants n’ont pas défendu une province française, mais leurs propres routes et villages.
 
-L’intervention accélère la reconnaissance internationale des insurgés, mais elle ruine les finances françaises. Les dépenses militaires du Canada, loin d’être compensées par ses revenus, s’ajoutent à celles de la marine et des Antilles.
+Une conférence près de Michilimackinac fonde en 1765 un Conseil des alliances.
 
-La paix de 1783 reconnaît les États-Unis. La frontière avec le Canada suit en grande partie le 45e parallèle et les eaux des Grands Lacs. Les droits territoriaux des nations alliées restent juridiquement distincts des possessions françaises, britanniques et américaines.
+Il rassemble, selon les rencontres, des délégués français, odawa, ojibwés, potawatomis, wendat et haudenosaunee.
 
-Cette précision ralentit la progression des États-Unis dans le Nord-Ouest sans l’arrêter. Les colons américains la considèrent comme une manœuvre française destinée à les enfermer derrière les Appalaches.
+Il ne prétend pas représenter toutes les nations de l’intérieur.
 
-## 3. L’effet imprévu : le Canada accélère la crise française
+Il impose deux règles : aucun fort ou canton à l’ouest de l’Outaouais sans discussion publique ; tout convoi marchand finance les postes et les interprètes.
 
-La monarchie a gagné deux guerres en Amérique : la défense du Canada et l’indépendance américaine. Elle n’a pas trouvé le moyen de les payer.
+Les Français y voient un cordon défensif.
 
-La colonie exige des fortifications, une marine locale, des pensions et des subventions commerciales. Les États du Canada refusent périodiquement de lever davantage d’impôts. Versailles emprunte.
+Les nations participantes y voient le moyen de rendre chaque avance française coûteuse.
 
-Dans cette branche, la crise financière française est légèrement plus grave encore qu’elle ne le fut historiquement. Le Canada n’est pas la cause unique de la Révolution, mais il prive la monarchie de marges de manœuvre au moment décisif.
+## Les limites du pacte
 
-Lorsque les états généraux sont convoqués en 1789, le Canada obtient douze députés. La moitié provient des États coloniaux ; les autres représentent directement les villes, le clergé et les propriétaires.
+Montréal profite de l’ouverture et finance entrepôts, bois et convois.
 
-Des envoyés hurons-wendat et kanien’kehá:ka accompagnent la délégation sans posséder le statut de député. Ils découvrent que les révolutionnaires français parlent d’égalité universelle tout en considérant les traités du Pays d’en Haut comme une question administrative secondaire.
+Québec garde les chantiers, les bureaux et les garnisons.
 
-## 4. La Révolution sur le Saint-Laurent
+Les paroisses fournissent blé, miliciens et travail forcé par la nécessité.
 
-La Déclaration des droits de l’homme et du citoyen est imprimée à Montréal à l’automne 1789. Les exemplaires circulent parmi les avocats, les artisans et les officiers.
+Les forges du Saint-Maurice produisent des outils, non une industrialisation miraculeuse.
 
-Les campagnes ne réclament pas immédiatement la république. Elles demandent l’abolition des corvées extraordinaires, la réduction des redevances seigneuriales et la fin des privilèges judiciaires.
+Les seigneurs réclament des censives et les familles démobilisées des lots.
 
-Le clergé se divise. Certains prêtres soutiennent une monarchie constitutionnelle ; d’autres condamnent la nationalisation des biens ecclésiastiques. Les communautés religieuses, indispensables aux hôpitaux et à l’enseignement, ne peuvent être supprimées sans désorganiser le pays.
+Les agents qui promettent une frontière aux conseils écrivent ailleurs que ces terres sont réservées au peuplement.
 
-En 1791, une constitution canadienne transforme les États en assemblée législative. Le suffrage demeure censitaire. Les seigneuries ne sont pas abolies, mais les droits personnels et les juridictions privées disparaissent.
+L’esclavage subsiste dans les maisons et ateliers canadiens.
 
-L’exécution de Louis XVI en 1793 provoque une rupture.
-
-Les royalistes veulent proclamer le jeune Louis XVII roi au Canada. Les républicains exigent l’application intégrale des décisions de la Convention. Les autonomistes refusent de choisir entre une couronne sans pouvoir et un gouvernement parisien incapable de franchir l’Atlantique.
-
-La menace britannique empêche la guerre civile. Les trois factions acceptent un exécutif provisoire appelé **Directoire du Canada**.
-
-## 5. L’abolition et ses limites
-
-En 1794, les autorités républicaines françaises ordonnent l’abolition de l’esclavage dans les colonies.
-
-À Québec et Montréal, plusieurs propriétaires tentent de retarder la mesure en soutenant que le Canada bénéficie d’un statut constitutionnel particulier. Des personnes asservies quittent leurs maîtres, demandent la protection de soldats républicains ou intentent des actions devant les tribunaux.
-
-En 1795, l’Assemblée canadienne confirme l’affranchissement général sans indemnisation complète des propriétaires. L’esclavage légal disparaît.
-
-La mesure ne supprime ni le racisme ni les formes de travail contraint. Les contrats de domesticité, l’endettement et les tutelles imposées aux enfants autochtones servent parfois de substituts.
-
-L’abolition devient pourtant l’un des mythes fondateurs de la future république, souvent raconté sans mentionner les décennies pendant lesquelles les institutions canadiennes ont défendu l’asservissement.
-
-## 6. Napoléon et l’indépendance de fait
-
-Bonaparte souhaite replacer le Canada sous une autorité plus directe. L’Acte organique de 1802 réduit les pouvoirs de l’Assemblée et nomme un gouverneur général. Les décisions restent largement théoriques : la flotte britannique contrôle l’Atlantique et l’administration locale maîtrise les impôts.
-
-Lorsque Napoléon impose le blocus continental, les négociants canadiens refusent de rompre avec les États-Unis et les ports britanniques. Sans ces échanges, le pays manquerait de produits manufacturés et perdrait ses débouchés.
-
-En 1807, le Directoire proclame la **neutralité du Saint-Laurent**. Paris dénonce une sécession. Londres, qui aurait pu profiter de la crise pour conquérir le pays, préfère maintenir un État tampon hostile aux ambitions américaines.
-
-Après la chute de Napoléon, Louis XVIII réclame le retour du Canada à la couronne. Il ne dispose ni des navires ni de l’argent nécessaires.
-
-Le traité de Québec du 20 novembre 1815 reconnaît finalement l’**Union canadienne** comme État souverain. La France obtient des avantages commerciaux et une alliance défensive. Le Canada reprend une partie des dettes engagées pour sa défense.
-
-La Nouvelle-France a résisté, mais elle cesse officiellement d’être française cinquante-six ans après la victoire de Montcalm.
+La survie française ne produit aucune innocence.
 
 ---
 
-# V. 1815-1871 : construire un État entre trois mondes
+# IV. 1775-1815 — Les révolutions traversent le fleuve
 
-## 1. Une constitution inachevée
+## Le voisin américain
 
-L’Union canadienne est une monarchie sans roi et une république qui refuse encore d’en porter le nom.
+La révolte des Treize Colonies éclate pour des raisons qui subsistent.
 
-Le chef de l’État, appelé gouverneur-président, est élu pour sept ans par l’Assemblée et un conseil des provinces. Le gouvernement doit composer avec trois ordres politiques :
+Taxes, représentation et expansion vers l’ouest divisent toujours l’empire britannique.
 
-Les provinces peuplées de la vallée du Saint-Laurent dominent les finances et l’administration.
+Le Canada français rend chaque camp plus prudent.
 
-Les établissements du Haut-Canada, de Kingston à Toronto et Niagara, réclament davantage d’autonomie et accueillent un nombre croissant d’immigrants irlandais, britanniques et allemands.
+Les loyalistes l’invoquent comme menace.
 
-Les nations signataires des traités occidentaux conservent leur autonomie théorique, mais les arpenteurs, les compagnies de bois et les missions progressent sur leurs territoires.
+Les insurgés cherchent l’accès aux marchés montréalais et au lac Champlain.
 
-Le français est la langue de l’administration fédérale. L’anglais devient courant dans le commerce des Grands Lacs. Les langues autochtones restent dominantes dans plusieurs régions, sans bénéficier d’une protection uniforme.
+Le gouvernement canadien proclame la neutralité.
 
-## 2. La crise des seigneuries
+Des négociants la contournent par des cargaisons de farine, de poudre et de bois sous faux manifestes.
 
-Les droits seigneuriaux deviennent insupportables à mesure que la valeur des terres augmente.
+## La dette et les droits
 
-Dans les années 1830, le mouvement des **Patriotes canadiens**, dirigé notamment par Louis-Joseph Papineau, réclame la responsabilité ministérielle, l’abolition des redevances féodales et l’élection directe du gouverneur-président.
+Versailles entre en guerre contre Londres sans faire du Canada son principal front.
 
-Papineau ne combat pas une administration britannique : il affronte une élite canadienne issue des officiers, des grands propriétaires et des négociants enrichis depuis 1763.
+La colonie sert de relais, de refuge et de marché.
 
-En 1837, des manifestations rurales dégénèrent à Saint-Denis et Chambly. La milice hésite à tirer sur les habitants. Plusieurs régiments refusent de marcher.
+Elle ne peut fournir l’armée qui manque aux insurgés.
 
-Le gouvernement cède avant l’insurrection générale. Les redevances seigneuriales sont converties en rentes rachetables. Les ministres deviennent responsables devant l’Assemblée.
+Les États du Canada refusent de payer seuls les fortifications françaises.
 
-La réforme ne redistribue pas les terres. Les anciens seigneurs reçoivent des obligations publiques et investissent dans les banques, les chemins de fer et l’industrie. Une aristocratie foncière se transforme en bourgeoisie financière.
+Ce refus n’est pas encore une indépendance.
 
-## 3. La République fédérale de 1848
+Il montre que l’institution créée pour lever l’impôt peut désormais l’empêcher.
 
-La révolution française de 1848 provoque des rassemblements à Montréal, Québec et Toronto. Les réformateurs canadiens exigent le suffrage masculin élargi, la liberté de la presse et la suppression des derniers privilèges confessionnels.
+La dette américaine, canadienne et métropolitaine resserre les contraintes qui mènent la France à 1789.
 
-La Constitution de 1848 proclame la **République fédérale du Canada**.
+La Déclaration des droits est lue à Montréal.
 
-Elle établit une Chambre des citoyens élue, un Sénat provincial et un Conseil des traités chargé de représenter les nations reconnues. Ce dernier ne possède qu’un veto suspensif. Les lois peuvent être adoptées contre son avis après un second vote.
+Elle donne des mots aux artisans, aux propriétaires et aux alliés du Conseil, qui demandent pourquoi le droit des peuples ne vaut pas pour leurs terres.
 
-Cette faiblesse deviendra centrale : l’État peut affirmer respecter les traités tout en les contournant légalement.
+## Abolir, puis s’autonomiser
 
-## 4. Industrialisation et conquête intérieure
+L’Assemblée canadienne obtient en 1791 le contrôle de ses taxes locales.
 
-Le Saint-Laurent et les Grands Lacs forment un axe commercial majeur. Des canaux relient Montréal, Kingston, Toronto et Détroit. Le bois, le fer, le blé, puis le charbon américain alimentent les villes.
+Le suffrage reste censitaire, les femmes restent exclues et l’administration demeure française.
 
-Montréal devient le centre bancaire et manufacturier. Québec conserve les institutions politiques et militaires. Toronto, qui n’a jamais été rebaptisée York dans cette branche, devient une métropole bilingue.
+Lorsque la Convention abolit l’esclavage en 1794, les propriétaires canadiens cherchent à différer la mesure.
 
-Les chemins de fer permettent toutefois l’occupation de territoires que les anciennes alliances avaient protégés.
+Des personnes asservies fuient, plaident et demandent protection.
 
-Entre 1855 et 1870, le gouvernement conclut une série de traités de cession dans le nord des Grands Lacs. Certains sont négociés ; d’autres sont signés sous la pression de la faim, de l’effondrement du commerce des fourrures ou de la présence militaire.
+L’Assemblée confirme l’affranchissement général en 1796.
 
-Une **loi des tutelles nationales** place plusieurs communautés sous la surveillance d’agents fédéraux. Des écoles de mission éloignent les enfants de leur langue et de leur famille.
+Elle indemnise imparfaitement les propriétaires et ne répare rien aux personnes libérées.
 
-Le Canada français, qui s’était présenté comme l’allié des nations contre les Britanniques et les Américains, reproduit progressivement les méthodes de dépossession de ses voisins.
+Napoléon tente ensuite de reprendre en main les territoires d’outre-mer.
 
-## 5. La guerre de Sécession américaine
+Le Canada refuse les restrictions commerciales qui l’isoleraient de ses voisins.
 
-La République canadienne proclame sa neutralité lorsque la guerre civile éclate aux États-Unis en 1861.
+Après 1814, Londres et Washington préfèrent un Canada autonome à un retour français sur le Saint-Laurent.
 
-En pratique, ses banques financent l’industrie nordiste, ses chemins de fer transportent des marchandises vers l’Union et ses ports deviennent des refuges pour des Noirs ayant fui l’esclavage. Montréal abrite également des agents confédérés, tolérés tant qu’ils ne conduisent pas d’opérations armées.
-
-La victoire de l’Union en 1865 transforme les États-Unis en puissance industrielle et militaire. À Washington, certains élus considèrent encore le Canada comme un vestige artificiel de l’empire français.
-
-La menace américaine pousse les colonies britanniques de l’Atlantique — Nouvelle-Écosse, Nouveau-Brunswick, Terre-Neuve et Île-du-Prince-Édouard — à former en 1867 une **Fédération atlantique**, liée à Londres.
-
-L’Amérique du Nord compte désormais trois puissances principales au nord du Mexique : les États-Unis, la République canadienne francophone et la Fédération atlantique britannique.
+Le traité de Québec de 1815 reconnaît l’Union canadienne, associée à la France par le commerce mais maîtresse de ses institutions.
 
 ---
 
-# VI. 1871-1945 : la puissance, la langue et la discipline
+# V. 1815-1848 — Construire un État sans savoir qui le compose
 
-## 1. Le Canada devient une nation industrielle
+## L’Union canadienne
 
-Après 1870, l’hydroélectricité, les mines, la pâte à papier, l’aluminium et la construction ferroviaire transforment l’économie.
+L’Union possède un gouverneur-président et une assemblée budgétaire.
 
-La population augmente grâce à l’immigration française, irlandaise, italienne, juive, polonaise et caribéenne. Le gouvernement exige l’apprentissage du français pour l’accès à la fonction publique, mais les milieux commerciaux montréalais et torontois restent largement bilingues.
+Elle n’a ni monarchie propre ni république pleinement assumée.
 
-La victoire de 1759 prend alors sa forme mythologique définitive.
+Cette ambiguïté protège un équilibre entre l’ancienne administration française, les marchands anglophones et les conseils alliés.
 
-Les manuels scolaires représentent Montcalm dominant seul les plaines d’Abraham. Vaudreuil devient un intrigant secondaire. Les miliciens sont fondus dans une masse anonyme. Les nations alliées apparaissent dans les illustrations, mais rarement comme acteurs diplomatiques.
+Québec garde les archives, les tribunaux et les garnisons.
 
-Le 13 septembre devient la **Fête de la Résistance**.
+Montréal concentre le crédit, les quais et les journaux.
 
-Le mythe sert deux objectifs : unir une population de plus en plus diverse autour de la langue française et justifier un État central fort, héritier de la mobilisation militaire de 1759.
+Les bourgs du Haut-Canada demandent routes et écoles sans dépendre du seul fleuve inférieur.
 
-## 2. L’Église et la République
+Les langues autochtones restent nécessaires à la diplomatie mais presque absentes des titres de propriété.
 
-Le catholicisme demeure influent, particulièrement dans les campagnes et l’enseignement. Une confrontation oppose cependant les évêques ultramontains aux républicains laïques.
+## Les seigneuries deviennent des banques
 
-La crise scolaire de 1896 éclate lorsque le gouvernement veut créer un réseau public non confessionnel. Des manifestations rassemblent prêtres, familles rurales et minorités protestantes, pour des raisons opposées.
+Les droits féodaux survivent dans les rentes, les moulins et les dettes.
 
-Le compromis de 1902 établit une école publique française, tout en autorisant des réseaux confessionnels privés subventionnés. Dans les territoires de traités, l’État continue néanmoins de financer des établissements destinés à assimiler les enfants autochtones.
+Dans les années 1830, les réformateurs proches de Papineau demandent ministres responsables et conversion des redevances.
 
-La laïcisation de la majorité s’accompagne ainsi d’une politique d’assimilation imposée aux minorités.
+Le gouvernement répond d’abord par la police.
 
-## 3. La Première Guerre mondiale
+La milice hésite à tirer sur les habitants de ses propres paroisses.
 
-Lorsque la guerre éclate en 1914, le Canada entre dans le conflit aux côtés de la France et de la Grande-Bretagne. Son gouvernement présente l’intervention comme le remboursement d’une dette historique envers la France.
+Les manifestations de 1837 ne renversent pas l’État.
 
-Des unités canadiennes combattent en Champagne, dans l’Artois et à Verdun.
+Elles rendent sa défense trop chère politiquement.
 
-En 1917, les pertes provoquent une crise de la conscription. Les campagnes refusent de fournir davantage d’hommes. Des syndicats dénoncent une guerre industrielle conduite par les élites. Plusieurs conseils autochtones soutiennent que les traités ne les obligent pas à servir outre-mer.
+Les rentes sont converties en obligations publiques.
 
-Les émeutes de Québec font plusieurs dizaines de morts.
+Les anciennes familles seigneuriales deviennent créancières, négociantes et industrielles.
 
-Le souvenir de Montcalm, utilisé pour glorifier le sacrifice militaire, devient également le symbole de l’obstination gouvernementale.
+## La République fédérale
 
-## 4. Entre autoritarisme et réforme sociale
+En 1848, les villes réclament le suffrage élargi et les campagnes des municipalités réelles.
 
-La crise économique des années 1930 renforce deux mouvements antagonistes.
+La Constitution proclame la République fédérale du Canada.
 
-La **Ligue de l’Ordre laurentien** défend le catholicisme politique, l’autorité présidentielle et la protection de la langue contre les influences américaines.
+Elle crée une Chambre des citoyens, un Sénat des provinces et un Conseil des traités.
 
-Le **Front social canadien** rassemble syndicats, agriculteurs endettés, républicains laïques et militants issus des minorités.
+Ce dernier ne dispose que d’un veto suspensif.
 
-La Constitution résiste, mais le gouvernement adopte des lois sévères contre les grèves et les organisations révolutionnaires.
+Le compromis évite la guerre civile.
 
-La Seconde Guerre mondiale brise cet équilibre. Le Canada entre en guerre en septembre 1939. Après la défaite française de 1940, Montréal et Québec accueillent des universitaires, des militaires et des responsables de la France libre. Des émissions radiophoniques destinées à l’Europe sont produites sur le Saint-Laurent.
-
-Le Canada devient l’un des principaux centres financiers et logistiques de la France libre, sans se substituer à Londres.
-
-Cette période renforce son prestige dans le monde francophone. Elle nourrit aussi l’idée que le pays serait une France préservée des défaites européennes — interprétation que les historiens contesteront après 1945.
+Il institue le défaut central du régime : l’État peut reconnaître les traités, puis passer outre après un second vote.
 
 ---
 
-# VII. 1945-2025 : la France d’Amérique face à son passé
+# VI. 1848-1871 — Les deux lacs, les deux marchés
 
-## 1. La révolution civique
+## Une industrialisation de corridor
 
-Après la guerre, l’urbanisation et l’éducation de masse réduisent rapidement l’influence politique du clergé.
+Le Canada ne devient pas riche par la taille de son arrière-pays.
 
-Entre 1958 et 1966, la **Révolution civique** nationalise les grandes entreprises hydroélectriques, crée une assurance maladie fédérale et développe les universités publiques.
+Il devient utile parce que le Saint-Laurent et les Grands Lacs relient fermes, mines, villes américaines et marchés atlantiques.
 
-Le français devient obligatoire dans les grandes entreprises opérant au Canada. Les communautés anglophones obtiennent en échange des garanties scolaires et judiciaires dans le Haut-Canada et certains districts de Montréal.
+Canaux, ateliers ferroviaires et ports déplacent le pouvoir vers Montréal, Kingston et Toronto.
 
-La politique linguistique produit une classe moyenne francophone dominante dans l’administration et l’industrie. Elle provoque également le départ de sièges sociaux vers les États-Unis et la Fédération atlantique.
+Le capital vient de France, de Grande-Bretagne et de négociants locaux.
 
-## 2. La crise des traités
+Il demande des garanties, des terres et une police du travail.
 
-En 1970, un projet ferroviaire et minier près de Kanehsatà:ke déclenche une occupation des terres contestées. Le gouvernement envoie la gendarmerie puis l’armée. Des échanges de tirs font plusieurs morts.
+Les ouvriers francophones, anglophones et immigrés ne forment pas un bloc.
 
-La crise détruit l’image d’une alliance franco-autochtone demeurée intacte depuis le XVIIIe siècle.
+Ils se disputent salaires, langues d’atelier et accès aux métiers qualifiés.
 
-Une convention constitutionnelle est convoquée. La réforme de 1974 transforme le Conseil des traités en **Chambre des Nations**, troisième composante du Parlement fédéral. Son accord devient nécessaire pour les lois modifiant les frontières des territoires reconnus ou l’exploitation de certaines ressources.
+## La guerre américaine
 
-La réforme est importante, mais incomplète. Plusieurs nations refusent d’y participer, estimant que leur souveraineté ne peut dépendre d’une constitution canadienne. D’autres utilisent la Chambre pour bloquer ou renégocier les projets fédéraux.
+Pendant la guerre de Sécession, le Canada proclame une neutralité favorable au Nord.
 
-## 3. Une société francophone, mais non homogène
+Ses banques et ses transports facilitent l’achat de machines et de vivres par l’Union.
 
-À la fin du XXe siècle, le Canada accueille une immigration importante venue d’Haïti, du Maghreb, d’Afrique occidentale, du Liban, du Vietnam et d’Europe.
+Les bourgs frontaliers servent aussi de refuge à des personnes fuyant l’esclavage.
 
-Le français commun ne produit pas une culture uniforme. Montréal devient une métropole créole et méditerranéenne autant que canadienne. Toronto conserve une forte présence anglophone et accueille des communautés asiatiques nombreuses.
+L’État ne leur assure pas toujours logement ni travail.
 
-Une partie du mouvement nationaliste exige une assimilation linguistique rapide. Ses adversaires défendent un modèle dans lequel le français est la langue commune sans définir une origine ethnique obligatoire.
+Après 1865, les États-Unis disposent d’une industrie capable d’écraser économiquement leur voisin.
 
-Les relations avec la France restent étroites, mais parfois tendues. Les gouvernements canadiens condamnent plusieurs interventions françaises en Afrique. Paris répond en soulignant les conflits territoriaux et les anciennes écoles d’assimilation du Canada.
+Le Canada cherche une interdépendance qui lui laisse assez de frontières pour rester un État.
 
-Chacun reproche à l’autre son passé colonial en minimisant le sien.
+## La conquête intérieure
 
----
+Les chantiers, les mines et les voies ferrées avancent sur des terres régies par des traités contestés.
 
-# VIII. État final : la République fédérale du Canada au 13 septembre 2025
+Le gouvernement finance écoles de mission et agents qui prétendent protéger les communautés tout en surveillant leur mobilité.
 
-## 1. Territoire et population
+Les enfants sont éloignés de leurs langues et de leurs familles au nom de l’instruction.
 
-Au 13 septembre 2025, la République fédérale du Canada compte environ 33 millions d’habitants.
+L’État emprunte les méthodes de ses voisins sans devenir leur copie exacte.
 
-Elle s’étend de la Gaspésie au bassin des Grands Lacs, comprenant la vallée du Saint-Laurent, l’Outaouais, le sud des territoires correspondant au Québec et à l’Ontario de notre histoire, ainsi que plusieurs districts fédéraux autour de Niagara et Détroit.
+Des élus invoquent la modernisation.
 
-Le nord du pays est partagé entre provinces, territoires autonomes et zones placées sous l’autorité de gouvernements issus des traités.
-
-Québec est la capitale fédérale. Montréal est la principale métropole financière et culturelle. Toronto est le premier centre technologique et le principal nœud commercial avec les États-Unis.
-
-Le français est la langue commune des institutions fédérales. L’anglais possède un statut officiel dans deux provinces et plusieurs districts urbains. Des langues autochtones sont reconnues dans les territoires concernés, mais leur transmission demeure fragile.
-
-## 2. Institutions
-
-Le régime est parlementaire et fédéral.
-
-La **Chambre des citoyens** est élue à la représentation proportionnelle.
-
-Le **Sénat des provinces** représente les gouvernements fédérés.
-
-La **Chambre des Nations** réunit les représentants des nations signataires ou reconnues par les accords constitutionnels. Elle peut bloquer les lois territoriales et suspendre certains projets concernant les ressources.
-
-Le président de la République exerce une fonction principalement arbitrale. Le gouvernement est dirigé par un premier ministre responsable devant la Chambre des citoyens.
-
-Ce système est présenté comme l’héritier institutionnel du pacte de Michilimackinac. En réalité, la Chambre des Nations est le produit des crises du XXe siècle bien davantage que d’une continuité paisible depuis 1765.
-
-## 3. Économie et position internationale
-
-Le pays possède une économie avancée fondée sur l’hydroélectricité, l’énergie nucléaire, l’aéronautique, les biotechnologies, l’intelligence artificielle, les minerais et le transport continental.
-
-Les États-Unis sont son premier partenaire commercial. La dépendance est réciproque, mais asymétrique : une récession américaine frappe immédiatement Montréal et Toronto, tandis qu’une crise canadienne reste absorbable pour Washington.
-
-Le Canada appartient à l’alliance atlantique et à la Francophonie. Il entretient une coopération militaire étroite avec la France et la Fédération atlantique, malgré les anciennes rivalités.
-
-Son existence a empêché l’Amérique du Nord britannique de se constituer en un Canada comparable à celui de notre histoire. Le nom même de « Canada » désigne internationalement la république francophone issue de la Nouvelle-France.
-
-## 4. Les tensions ouvertes
-
-Le jour du 266e anniversaire de la bataille, la Chambre des Nations bloque un projet d’extraction de lithium dans le nord du Haut-Canada. Le gouvernement affirme que le minerai est indispensable à la transition énergétique. Les représentants territoriaux répondent que la victoire de 1759 ne donne aucun droit sur des terres jamais cédées.
-
-À Toronto, des associations anglophones contestent l’obligation faite aux entreprises fédérales de fonctionner en français.
-
-À Montréal, une partie de la jeunesse rejette la Fête de la Résistance, jugée militaire et coloniale. D’autres y voient la célébration légitime d’une langue qui aurait autrement été marginalisée.
-
-En Gaspésie, les habitants dénoncent la centralisation et réclament une plus grande part des revenus portuaires.
-
-À Paris, le président français assiste aux commémorations. Sa présence ravive un vieux débat : le Canada est-il une nation pleinement distincte, ou une branche américaine de l’histoire française ?
-
-## 5. Dernière scène : les plaines d’Abraham
-
-Le 13 septembre 2025, les délégations officielles se tiennent sur le plateau où Wolfe fut vaincu.
-
-La cérémonie réunit le président canadien, le président français, le premier ministre de la Fédération atlantique, des représentants américains et les porte-parole de la Chambre des Nations.
-
-Derrière les barrières, trois manifestations se font face.
-
-La première porte des portraits de Montcalm et des drapeaux fleurdelisés.
-
-La deuxième réclame la restitution de terres et la suppression du nom de plusieurs régiments.
-
-La troisième, organisée par des descendants acadiens et guadeloupéens, rappelle que la survie du Canada fut achetée par l’abandon d’autres colonies.
-
-Une juriste kanien’kehá:ka prend la parole avant le président. Elle ne remercie pas Montcalm. Elle énumère les nations dont les combattants ont fermé les bois autour de l’armée britannique, puis les traités violés au cours des deux siècles suivants.
-
-Le président commence son discours par une phrase soigneusement négociée :
-
-> Nous ne célébrons pas une innocence. Nous commémorons une survie, et les dettes qu’elle a produites.
-
-Au moment de la salve d’honneur, une partie de la foule applaudit. Une autre demeure silencieuse.
+Des conseils de nations rappellent qu’un chemin de fer ne transforme pas un accord en consentement.
 
 ---
 
-# Conclusion : ce que cette France a gagné, perdu et déformé
+# VII. 1871-1914 — Une nation industrielle fabrique son récit
 
-La victoire de Montcalm n’a pas donné à la France la maîtrise de l’Amérique. Elle a conservé un noyau territorial assez solide pour empêcher la disparition politique de la Nouvelle-France.
+## La langue de l’État
 
-La France a gagné une puissance francophone durable sur le continent, un allié stratégique et une seconde tradition politique française, plus fédérale, plus nord-américaine et plus habituée au compromis territorial.
+Le français devient la langue des administrations fédérales et des écoles publiques centrales.
 
-Elle a perdu l’Acadie, la Louisiane, la Guadeloupe et une partie de son empire commercial. Elle a surtout perdu de l’argent et du temps : la défense du Canada a aggravé la crise financière de la monarchie et accéléré la rupture révolutionnaire.
+L’anglais reste nécessaire au commerce et aux villes du Haut-Canada.
 
-Elle a déformé sa propre victoire en la transformant en récit exclusivement français. Montcalm a éclipsé Vaudreuil, les Canadiens, les miliciens et les nations alliées. La survie d’un peuple colonisé par les Britanniques dans notre histoire est devenue, dans cette branche, la justification de la colonisation d’autres peuples.
+Le compromis protège écoles et tribunaux anglophones dans plusieurs districts.
 
-La Nouvelle-France a résisté parce qu’elle a accepté, un matin de septembre, de ne pas combattre selon les habitudes de son armée. Elle a survécu ensuite en négociant, en commerçant et en partageant partiellement le pouvoir.
+Il protège beaucoup moins les langues des nations de traités.
 
-Mais elle n’a jamais cessé de vouloir convertir les alliances qui l’avaient sauvée en souveraineté qui lui appartiendrait seule.
+La francisation ouvre des carrières à une classe moyenne canadienne.
 
-Voilà le paradoxe final de cette uchronie : Montcalm gagne Québec et préserve une France en Amérique. Cette France conserve sa langue, ses institutions et sa capacité de choisir son destin. Elle ne conserve pas son innocence — parce qu’aucune victoire impériale ne peut la conserver.
+Elle devient aussi une condition d’avancement pour ceux que l’État ne sait pas écouter autrement.
+
+## Montcalm seul sur les plaines
+
+Le 13 septembre devient une fête nationale.
+
+Les manuels montrent Montcalm, la falaise et la fleur de lys.
+
+Ils montrent rarement les milices, les interprètes et les nations alliées.
+
+Vaudreuil devient une intrigue secondaire.
+
+La sentinelle devient une silhouette patriotique.
+
+L’histoire de la question posée dans le noir se simplifie jusqu’à devenir une leçon d’obéissance.
+
+Elle était pourtant une défiance envers les réponses trop faciles.
+
+## Travail, frontières et discipline
+
+Mines, papeteries et ateliers attirent des familles de France, d’Irlande, d’Italie et d’Europe centrale.
+
+Les femmes travaillent dans le textile, le service, les ateliers familiaux et les commerces.
+
+Elles restent exclues de la plupart des responsabilités politiques.
+
+Les syndicats contestent les accidents, les journées et le coût des logements.
+
+Les États-Unis deviennent le premier client et le principal danger.
+
+Chaque tarif américain atteint Montréal avant les débats de Québec.
+
+La neutralité armée désigne une même dépendance : commercer avec la puissance que l’on craint.
+
+---
+
+# VIII. 1914-1945 — Les guerres lointaines deviennent intérieures
+
+## La conscription
+
+En 1914, le Canada s’engage aux côtés de la France et de la Fédération atlantique.
+
+Le gouvernement parle d’une dette historique envers le pays qui avait soutenu Québec.
+
+Les volontaires existent, mais l’enthousiasme n’est ni uniforme ni durable.
+
+Les campagnes redoutent de perdre leurs fils pour une guerre européenne.
+
+Les syndicats dénoncent une mobilisation qui enrichit les fournisseurs.
+
+Plusieurs conseils de nations rappellent qu’aucun traité ne les oblige à combattre outre-mer.
+
+La conscription de 1917 provoque des affrontements.
+
+L’État gagne des soldats mais perd une part de son autorité morale.
+
+## L’entre-deux-guerres
+
+La démobilisation rend visibles mutilés, veuves et dettes.
+
+La crise de 1929 brise les compromis plus vite que les partis ne savent les réparer.
+
+Une Ligue de l’Ordre laurentien promet langue, famille et autorité.
+
+Un Front social réunit syndicats, coopératives rurales et républicains laïques.
+
+Les deux camps parlent de survie.
+
+L’un propose la discipline, l’autre l’assurance sociale et la représentation.
+
+Les lois de sûreté frappent plus facilement les grévistes que les fraudeurs.
+
+## La France libre sur le Saint-Laurent
+
+Après 1940, Montréal et Québec accueillent universitaires, marins et responsables de la France libre.
+
+Ils n’y reconstituent pas un gouvernement rival de Londres.
+
+Ils y trouvent imprimeries, crédits, radios et familles capables de les loger.
+
+Cette aide renforce le prestige du Canada francophone.
+
+Elle nourrit aussi l’illusion d’une France intacte, préservée des défaites et des compromis.
+
+Les réfugiés européens et les militants antiracistes rappellent que les frontières ne se sont pas ouvertes avec la même générosité à tous.
+
+---
+
+# IX. 1945-1974 — La prospérité révèle les dettes
+
+## Une révolution civique
+
+L’après-guerre accélère urbanisation, instruction et contestation de l’autorité cléricale.
+
+Les gouvernements nationalisent une part de l’hydroélectricité, construisent des universités et instituent une assurance maladie.
+
+Ces mesures élargissent l’administration francophone.
+
+Elles donnent à des familles rurales l’accès à de nouveaux métiers.
+
+Elles renforcent aussi le pouvoir de l’État sur les territoires où barrages, routes et lignes électriques deviennent indispensables.
+
+La modernisation mesure mieux les inégalités.
+
+Elle ne les efface pas.
+
+## Les langues du compromis
+
+Le français devient la langue de travail des entreprises fédérales.
+
+L’anglais reçoit des garanties scolaires et judiciaires dans ses districts historiques.
+
+Le compromis évite une sécession anglophone.
+
+Il reste insuffisant pour ceux qui subissent la langue comme une sélection sociale.
+
+Les familles venues d’Haïti, du Liban, d’Italie, de Grèce et des Antilles britanniques arrivent par le travail, les études ou le voisinage.
+
+Leurs parcours ne sont pas interchangeables.
+
+Montréal devient diverse parce que l’économie et les réseaux migratoires l’y conduisent.
+
+## La crise des territoires
+
+Un projet hydroélectrique et minier au début des années 1970 exige l’accès à des terres contestées.
+
+Le gouvernement affirme respecter la procédure du Conseil des traités.
+
+Les représentants autochtones répondent que la procédure fédérale ne remplace pas leur accord.
+
+Occupations, barrages routiers et envoi de gendarmes détruisent le mythe d’une alliance intacte depuis 1759.
+
+La crise révèle que le veto suspensif permet d’écouter, puis de décider seul.
+
+La Constitution de 1974 crée une Chambre des Nations.
+
+Son accord devient nécessaire pour les cessions de terres, les ressources et le statut des territoires reconnus.
+
+La réforme ne répare pas la dépossession.
+
+Elle rend plus difficile de gouverner comme si elle n’avait jamais existé.
+
+---
+
+# X. 1974-2001 — Une fédération moins simple que sa légende
+
+## Le droit comme conflit
+
+La Chambre des Nations suspend des projets de pâte à papier, de mines et de voies ferrées.
+
+Les gouvernements tentent de la contourner par les provinces ou l’urgence.
+
+Les tribunaux limitent peu à peu ces détours.
+
+Le droit devient un terrain de négociation, non une promesse tenue.
+
+Les communautés dotées de juristes et de revenus propres résistent mieux.
+
+Les autres restent exposées à des administrations plus rapides qu’elles.
+
+Le fédéralisme ne partage pas le pouvoir également.
+
+Il multiplie les lieux où l’inégalité peut être contestée.
+
+## Déclin industriel et nouvelles migrations
+
+Les chocs pétroliers et la concurrence américaine fragilisent les villes manufacturières.
+
+Les politiques publiques misent sur l’hydroélectricité, les universités, l’aéronautique et les services.
+
+Elles sauvent des secteurs, pas tous les emplois.
+
+L’immigration venue d’Haïti, du Maghreb, d’Afrique de l’Ouest, du Vietnam et d’Amérique latine transforme quartiers et écoles.
+
+Le français commun facilite certaines mobilités.
+
+Il n’annule ni le racisme, ni les écarts de capital, ni les discriminations de logement.
+
+Les nationalistes proposent parfois l’assimilation comme protection.
+
+Leurs adversaires répondent qu’une langue commune ne donne pas à l’État le droit de choisir les appartenances.
+
+## Le souvenir contre l’histoire
+
+Le bicentenaire de 1759 rallume le débat sur les plaines d’Abraham.
+
+Des associations réclament une célébration militaire plus visible.
+
+D’autres exigent que les musées nomment les alliés, les milices et les personnes réduites en esclavage sous le régime français.
+
+Les conservateurs parlent de repentance.
+
+Les historiens répondent qu’une mémoire qui ne retient que Montcalm est déjà une politique.
+
+La fête devient peu à peu une commémoration de survie canadienne.
+
+Elle ne résout pas qui a survécu ni qui a perdu ses terres.
+
+---
+
+# XI. 2001-2015 — Le pays des passages
+
+## Une économie d’interdépendance
+
+Les États-Unis restent le premier partenaire commercial du Canada.
+
+Chaînes automobiles, données, énergie et transports franchissent la frontière plus vite que les décisions parlementaires.
+
+Le Canada exporte hydroélectricité, métaux, services financiers et composants industriels.
+
+Il importe marchés, capitaux et technologies.
+
+Les gouvernements parlent de souveraineté économique.
+
+Ils savent qu’une récession américaine atteint Montréal et Toronto avant les débats de Québec.
+
+La Fédération atlantique fournit une autre ouverture maritime, toujours négociée.
+
+Le pays tient moins par la possession que par la circulation qu’il organise.
+
+## Défendre sans empire
+
+L’armée canadienne reste professionnelle et relativement réduite.
+
+Elle protège voies fluviales, approches maritimes et espaces aériens.
+
+Le souvenir des conscriptions limite les ambitions expéditionnaires.
+
+La France est un partenaire culturel et militaire, non une métropole retrouvée.
+
+Le fleurdelisé peut rappeler une langue partagée.
+
+Il peut aussi rappeler la première souveraineté européenne qui a transformé l’alliance en administration.
+
+## Le climat arrive par les lacs
+
+Le réchauffement modifie régimes d’eau, incendies et assurances.
+
+Ports et municipalités réclament des ouvrages.
+
+Les territoires du nord contestent les projets d’extraction présentés comme écologiques.
+
+Lithium, nickel et hydroélectricité deviennent des promesses de richesse.
+
+Ils deviennent surtout des conflits sur le consentement.
+
+La Chambre des Nations gagne une visibilité nouvelle.
+
+Ses critiques la disent hostile à la transition.
+
+Ses défenseurs répondent qu’une transition qui reproduit la dépossession ne change que la ressource convoitée.
+
+---
+
+# XII. 2015-2025 — La victoire n’a pas fini de choisir ses héritiers
+
+## Langues, villes et inégalités
+
+Après 2015, certaines administrations durcissent les politiques linguistiques.
+
+Elles répondent à une inquiétude réelle sur la place du français dans les échanges continentaux.
+
+Elles servent aussi à des campagnes qui confondent langue de travail et pureté d’origine.
+
+À Montréal, locataires, syndicats et écoles affrontent surtout loyers, transports, diplômes et soins.
+
+À Toronto, des élus anglophones contestent les obligations fédérales.
+
+Les milieux d’affaires cherchent l’accès américain.
+
+Les enseignants et syndicats défendent les protections locales.
+
+Le débat linguistique masque souvent des conflits économiques plus larges.
+
+## Ressources et traités
+
+Le gouvernement propose d’ouvrir un gisement de lithium dans le nord du Haut-Canada.
+
+Il promet emplois, batteries et transition énergétique.
+
+La province veut les redevances.
+
+La Chambre des Nations exige étude indépendante, garanties sur l’eau et consentement réel.
+
+Les entreprises dénoncent des délais incompatibles avec la concurrence.
+
+Les représentants territoriaux répondent que l’urgence climatique ne rend pas les traités caducs.
+
+Au printemps 2025, la Cour suprême confirme que l’autorisation exige l’accord prévu par la Constitution de 1974.
+
+Elle protège une procédure.
+
+Elle ne dit pas encore quel partage de richesse rendrait la mine acceptable.
+
+## La date qui divise
+
+Le 13 septembre 2025, le gouvernement commémore le deux cent soixante-sixième anniversaire de la défense de Québec.
+
+Les associations mémorielles veulent une salve militaire.
+
+Des collectifs autochtones demandent que les nations alliées soient nommées avant Montcalm.
+
+Des descendants d’Acadiens et des associations antillaises rappellent le prix de la survie canadienne.
+
+Le protocole hésite.
+
+Cette hésitation est la forme moderne de la question de la sentinelle.
+
+Quel mot permet à un pays de se dire sans laisser dans l’ombre ceux dont il dépend ?
+
+---
+
+# État final — 13 septembre 2025
+
+## Territoire et institutions
+
+La République fédérale du Canada compte environ trente et un millions d’habitants.
+
+Elle s’étend de la Gaspésie et de la vallée du Saint-Laurent aux rives septentrionales des Grands Lacs.
+
+Elle comprend Québec, Montréal, Toronto, Windsor, l’Outaouais et des territoires régis par des accords de traités.
+
+Elle ne possède ni la Louisiane ni un empire continental.
+
+Québec est la capitale fédérale et Montréal la première métropole financière et culturelle.
+
+La Chambre des citoyens est élue à la proportionnelle.
+
+Le Sénat représente les provinces.
+
+La Chambre des Nations bloque les lois touchant aux terres reconnues, aux ressources et aux statuts territoriaux.
+
+Le président arbitre, le premier ministre dépend d’une coalition.
+
+Le conflit est institutionnalisé.
+
+Il n’est pas résolu.
+
+## Société, économie et voisinage
+
+Le français est la langue commune des institutions fédérales.
+
+L’anglais possède un statut territorial fort dans le Haut-Canada et plusieurs districts urbains.
+
+Des langues autochtones sont officielles là où les accords les ont retenues.
+
+Leur transmission reste inégale après deux siècles de pressions scolaires et administratives.
+
+L’hydroélectricité, les transports, les services numériques, l’aéronautique et les métaux soutiennent l’économie.
+
+La dépendance envers les États-Unis demeure profonde.
+
+La République coopère avec les États-Unis et la Fédération atlantique pour la défense continentale.
+
+Elle entretient avec la France une relation de langue, d’enseignement et de sécurité qui n’est plus une tutelle.
+
+Son armée défend les infrastructures et les approches, sans ambition impériale.
+
+## Les plaines d’Abraham
+
+La cérémonie commence sous une pluie fine.
+
+Des porte-parole lisent d’abord les noms des nations dont les combattants ont défendu les hauteurs et les routes.
+
+Le président parle ensuite de Montcalm, de Vaudreuil, des milices et des habitants.
+
+La présidente de la Chambre des Nations rappelle que l’alerte de l’anse au Foulon n’a sauvé personne à elle seule.
+
+Elle a rendu possible des choix qui ont protégé certaines communautés et pris les terres d’autres.
+
+Au même moment, la Cour adresse ses premières questions sur la mine de lithium.
+
+Des manifestants applaudissent la Chambre.
+
+D’autres demandent des emplois.
+
+La salve est remplacée par une minute de silence.
+
+---
+
+# Conclusion — Ce que la France a gagné, perdu et déformé
+
+La France a gagné en 1759 un pays qu’elle n’a jamais eu les moyens de posséder comme une province.
+
+Elle a sauvé Québec en acceptant que milices, habitants et nations alliées ne soient pas de simples auxiliaires.
+
+Elle a perdu l’Acadie, des positions maritimes et l’illusion d’un empire nord-américain continu.
+
+Le Canada a gagné une continuité politique francophone.
+
+Il a perdu le droit de la raconter comme l’œuvre d’un général, d’une langue ou d’un peuple uniques.
+
+Sa fédération est née de la nécessité de négocier.
+
+Elle a trop souvent transformé cette négociation en cadastre, police et extraction.
+
+Le mot de passe imaginaire n’est donc pas un secret magique.
+
+C’est le nom d’un contrôle exercé à temps, puis de la responsabilité beaucoup plus vaste qu’il a rendue inévitable.
+
+Le Canada de 2025 ne célèbre pas une innocence retrouvée.
+
+Il tente de maintenir ouverte la question que la nuit de 1759 a empêché de refermer.

@@ -1,4 +1,4 @@
-# Montcalm gagne la bataille de Québec et la Nouvelle-France résiste
+# La Nouvelle-France des deux fleuves
 
 **Classe : III. Renaissance, Ancien Régime et débuts de la modernité**
 

@@ -14,3 +14,11 @@ membres:
   numero: '2'
   relation: principal
   role: À Malaga, il tente de répéter en politique une réussite qui ne pouvait arriver qu’une fois.
+- scenario: degrelle-chatbot-ia-extreme-droite
+  numero: '3'
+  relation: principal
+  role: En 2026, son exploit réel devient l’ancrage d’un chatbot qui transforme sa légende en propagande personnalisée.
+- scenario: marianne-affronte-degrelle
+  numero: '4'
+  relation: principal
+  role: Marianne confronte l’héritage numérique de Degrelle sans pouvoir effacer la légende sans la renforcer.
