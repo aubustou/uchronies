@@ -308,15 +308,21 @@ membres:
     def test_un_parcours_a_sa_fiche_et_sa_redirection(self) -> None:
         """Un miroir porte ses rôles et ses anciennes URL depuis son propre dossier."""
         self.cree_parcours_de_test()
+        dossier = self.racine / "parcours" / "miroir-test"
+        Image.new("RGB", (1920, 1080), "#004488").save(dossier / "couverture.png")
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
             parcours = (sortie / "parcours" / "miroir-test.html").read_text(encoding="utf-8")
             redirection = (sortie / "collections" / "duo-test.html").read_text(encoding="utf-8")
+            couverture = sortie / "assets" / "parcours" / "miroir-test.webp"
+
+            self.assertTrue(couverture.is_file())
 
         self.assertIn('href="parcours/miroir-test.html"', accueil)
         self.assertIn('class="meta">Miroir <span class="badge badge-canon">', accueil)
+        self.assertRegex(accueil, r"assets/parcours/miroir-test\.webp\?v=[0-9a-f]{12}")
         self.assertIn("Scénarios en regard", parcours)
         self.assertIn('class="carte-image"', parcours)
         self.assertIn("Première réponse", parcours)

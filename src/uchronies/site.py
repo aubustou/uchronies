@@ -1656,16 +1656,20 @@ def copie_portraits(
 def copie_couvertures_parcours(
     parcours: dict[str, Parcours], sortie: Path, cache_images: CacheImages | None = None
 ) -> dict[str, JaquettePubliee]:
-    """Publie les PNG de parcours en WebP, sans exposer les sources éditables."""
+    """Publie les PNG de parcours découverts à côté de leur fiche.
+
+    ``couverture.png`` suffit pour les nouveaux parcours. Le champ facultatif
+    ``couverture`` conserve la prise en charge des anciens noms de fichiers.
+    """
     dossier_couvertures = sortie / "assets" / "parcours"
     dossier_couvertures.mkdir(exist_ok=True)
     noms_attendus: set[str] = set()
     resultat_parcours: dict[str, JaquettePubliee] = {}
 
     for ensemble in parcours.values():
-        if not ensemble.couverture:
+        source = ensemble.dossier / (ensemble.couverture or "couverture.png")
+        if not source.is_file():
             continue
-        source = ensemble.dossier / ensemble.couverture
         nom = f"{ensemble.identifiant}.webp"
         noms_attendus.add(nom)
         destination = dossier_couvertures / nom

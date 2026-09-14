@@ -624,9 +624,12 @@ membres:
     role: Shenzhen paie le coût social du basculement.
 ```
 
-Un parcours peut ajouter `resume`, `niveau_editorial`, `couverture` (un PNG
-dans le même dossier) et `redirections`, pour préserver les anciennes URL
-`collections/<id>.html`.
+Un parcours peut ajouter `resume`, `niveau_editorial` et `redirections`, pour
+préserver les anciennes URL `collections/<id>.html`. Sa vignette est découverte
+automatiquement en déposant `couverture.png` dans son dossier : aucune
+déclaration n’est nécessaire dans `fiche.yaml`. Le champ facultatif
+`couverture` reste accepté pour les anciens parcours qui utilisent un autre nom
+de fichier.
 
 `relations.variantes` est orienté : une variante désigne son scénario canonique,
 sans lien de retour. `relations.scenarios_apparentes` est au contraire réciproque
