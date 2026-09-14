@@ -1687,6 +1687,46 @@ def copie_couvertures_parcours(
     return resultat_parcours
 
 
+def copie_visuels_motifs(
+    motifs: dict[str, Motif], racine: Path, sortie: Path, cache_images: CacheImages | None = None
+) -> dict[str, JaquettePubliee]:
+    """Publie les visuels facultatifs déposés dans ``motifs/<id>.png``.
+
+    Les motifs restent entièrement déclarés dans ``motifs.yaml`` : le visuel
+    est découvert par son identifiant, sans champ supplémentaire dans ce
+    fichier. Une image sans motif correspondant n'est pas publiée.
+    """
+    dossier_sources = racine / "motifs"
+    dossier_visuels = sortie / "assets" / "motifs"
+    dossier_visuels.mkdir(exist_ok=True)
+    noms_attendus: set[str] = set()
+    resultat: dict[str, JaquettePubliee] = {}
+
+    for identifiant in motifs:
+        source = dossier_sources / f"{identifiant}.png"
+        if not source.is_file():
+            continue
+        nom = f"{identifiant}.webp"
+        noms_attendus.add(nom)
+        destination = dossier_visuels / nom
+        contenu = genere_image_webp(
+            source,
+            destination,
+            LARGEUR_COUVERTURE_PARCOURS_WEBP,
+            QUALITE_COUVERTURE_PARCOURS_WEBP,
+            cache_images,
+        )
+        resultat[identifiant] = JaquettePubliee(
+            chemin=f"assets/motifs/{nom}",
+            version=hashlib.sha256(contenu).hexdigest()[:12],
+        )
+
+    for ancien_visuel in dossier_visuels.iterdir():
+        if ancien_visuel.is_file() and ancien_visuel.name not in noms_attendus:
+            ancien_visuel.unlink()
+    return resultat
+
+
 def jaquette_partageable(uchronie: Uchronie, jaquettes_defaut_dir: Path) -> bool:
     """Réserve les aperçus sociaux aux jaquettes dédiées publiées en WebP."""
     return bool(uchronie.jaquette and uchronie.jaquette.parent != jaquettes_defaut_dir)
@@ -1701,6 +1741,7 @@ class Rendu:
         motifs: dict[str, Motif],
         parcours: dict[str, Parcours],
         couvertures_parcours: dict[str, JaquettePubliee],
+        visuels_motifs: dict[str, JaquettePubliee],
         prefixe: str = "",
         personnages: dict[str, Personnage] | None = None,
         intros_jaquette: dict[str, JaquettePubliee] | None = None,
@@ -1711,6 +1752,7 @@ class Rendu:
         self.motifs = motifs
         self.parcours = parcours
         self.couvertures_parcours = couvertures_parcours
+        self.visuels_motifs = visuels_motifs
         self.prefixe = prefixe
         self.personnages = personnages or {}
         self.intros_jaquette = intros_jaquette or {}
@@ -1743,6 +1785,10 @@ class Rendu:
     def source_couverture_parcours(self, identifiant: str) -> str | None:
         couverture = self.couvertures_parcours.get(identifiant)
         return f"{self.prefixe}{couverture.chemin}?v={couverture.version}" if couverture else None
+
+    def source_visuel_motif(self, identifiant: str) -> str | None:
+        visuel = self.visuels_motifs.get(identifiant)
+        return f"{self.prefixe}{visuel.chemin}?v={visuel.version}" if visuel else None
 
     def lien_parcours(self, identifiant: str) -> str:
         return f"{self.prefixe}parcours/{identifiant}.html"
@@ -1801,7 +1847,10 @@ class Rendu:
         return ""
 
     def image_motif(self, motif: Motif, membres: list[Uchronie], classe: str) -> str:
-        """Retourne la jaquette représentative d'un motif structurant."""
+        """Retourne le visuel dédié d'un motif, ou une jaquette représentative."""
+        source = self.source_visuel_motif(motif.identifiant)
+        if source:
+            return f'<img class="{classe}" src="{source}" alt="{html.escape(f"Visuel du motif : {motif.titre}", quote=True)}" loading="lazy">'
         if not membres:
             return ""
         return self.image(membres[0], classe, f"Visuel du motif : {motif.titre}")
@@ -2933,6 +2982,7 @@ def genere(
     intros_jaquette = copie_intros_jaquette(uchronies, sortie)
     portraits = copie_portraits(catalogue, sortie, cache_images)
     couvertures_parcours = copie_couvertures_parcours(parcours, sortie, cache_images)
+    visuels_motifs = copie_visuels_motifs(vocabulaire_motifs, racine, sortie, cache_images)
     jaquette_accueil = next(
         (uchronie for uchronie in uchronies if jaquette_partageable(uchronie, jaquettes_defaut_dir)), None
     )
@@ -2965,6 +3015,7 @@ def genere(
         vocabulaire_motifs,
         parcours,
         couvertures_parcours,
+        visuels_motifs,
         "../",
         personnages,
         intros_jaquette,
@@ -3059,6 +3110,7 @@ def genere(
         vocabulaire_motifs,
         parcours,
         couvertures_parcours,
+        visuels_motifs,
         personnages=personnages,
         portraits=portraits,
         personnages_publies=set(catalogue),

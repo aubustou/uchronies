@@ -576,6 +576,12 @@ sa prémisse et à ses conséquences, sans recopier son appartenance éventuelle
 un parcours. Chaque motif employé reçoit une page générée qui rassemble les
 fiches taguées, sans leur attribuer de rôle ni d’ordre de lecture.
 
+Un motif peut recevoir un visuel dédié sans modifier `motifs.yaml` : déposer un
+PNG nommé `motifs/<id>.png` suffit. Le générateur le publie sous
+`assets/motifs/<id>.webp` et l’emploie pour sa vignette ; en son absence, il
+reprend la jaquette du scénario associé le plus ancien. Seuls les visuels dont
+l’identifiant correspond à un motif déclaré sont publiés.
+
 ```yaml
 - id: victoire-empoisonnee
   titre: Victoire empoisonnée

@@ -666,6 +666,22 @@ membres:
         self.assertIn('class="carte-image"', parcours)
         self.assertIn("Une prémisse mal formatée.", parcours)
 
+    def test_un_motif_decouvre_son_visuel_sans_champ_dans_son_vocabulaire(self) -> None:
+        """Un PNG nommé comme le motif remplace sa jaquette de repli."""
+        dossier_motifs = self.racine / "motifs"
+        dossier_motifs.mkdir()
+        Image.new("RGB", (1920, 1080), "#004488").save(dossier_motifs / "victoire-empoisonnee.png")
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            visuel = sortie / "assets" / "motifs" / "victoire-empoisonnee.webp"
+
+            self.assertTrue(visuel.is_file())
+
+        self.assertRegex(accueil, r"assets/motifs/victoire-empoisonnee\.webp\?v=[0-9a-f]{12}")
+
     def test_les_dates_de_divergence_sont_rendues_en_francais(self) -> None:
         """La fiche affiche une date lisible plutôt que la valeur ISO stockée."""
         self.assertEqual(libelle_date_divergence("-0052", "annee"), "52 av. J.-C.")
