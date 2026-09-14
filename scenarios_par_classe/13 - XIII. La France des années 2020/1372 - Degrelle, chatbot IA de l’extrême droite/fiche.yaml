@@ -139,4 +139,5 @@ classement:
     - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - marianne-affronte-degrelle

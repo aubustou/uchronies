@@ -324,6 +324,9 @@
   - scenario: degrelle-chatbot-ia-extreme-droite
     position: 3
     role: Après sa mort, une machine prolonge l’exploit réel en légende disponible à toute heure.
+  - scenario: marianne-affronte-degrelle
+    position: 4
+    role: La légende rencontre une République qui doit rendre sa réfutation vérifiable sans devenir son censeur souverain.
 - id: gardiens-de-continuite
   titre: Les gardiens de continuité
   question: Qui conserve les idées qu'une époque ne sait pas encore employer ?

@@ -56,5 +56,6 @@ editorial:
     - etat-et-impossible
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - marianne-affronte-degrelle
 apport_original: Faire d’une IA civique non pas une souveraine magique, mais l’infrastructure contestable d’une France qui abolit les élus nationaux permanents sans abolir les conflits politiques.
