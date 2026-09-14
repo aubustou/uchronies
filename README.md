@@ -47,6 +47,13 @@ uchronies-generer
 
 Le site statique est créé dans `site_uchronies/index.html`. Ouvrez ce fichier dans un navigateur pour parcourir les résumés et rechercher une uchronie. La génération produit une seule sortie : tout le site, outils de production compris.
 
+Les PNG et JPEG sont optimisés une seule fois en WebP : le générateur conserve
+ces dérivés, ignorés par Git, dans `.uchronies-cache/images/` à la racine du
+corpus. Une génération suivante réemploie les images dont le contenu et les
+paramètres de conversion n'ont pas changé. Utilisez `--cache-dir <dossier>`
+pour placer ce cache ailleurs, ou `--sans-cache` pour forcer un réencodage
+complet.
+
 Par défaut, les commandes lisent `scenarios_par_classe` dans le dossier courant. Depuis un autre emplacement, indiquez le corpus explicitement, par exemple `uchronies-generer --source C:\chemin\vers\scenarios_par_classe`.
 
 Pour contribuer au générateur, installez aussi les outils de qualité et de test avec `python -m pip install -e ".[dev]"`.

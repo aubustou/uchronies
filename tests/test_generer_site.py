@@ -35,6 +35,7 @@ from uchronies.site import (
     genere,
     libelle_date_divergence,
     lit_fiche,
+    optimise_image_webp,
     parametres_echelle_frise,
     periode_filtre,
     position_logarithmique_frise,
@@ -764,6 +765,42 @@ membres:
             self.assertIn("assets/jaquettes/01-101.webp?v=", accueil)
             self.assertIn('class="jaquette-fiche"', fiche)
             self.assertIn("../assets/jaquettes/01-101.webp?v=", fiche)
+
+    def test_les_images_optimisees_sont_reemployees_depuis_le_cache(self) -> None:
+        """Une seconde sortie ne doit pas déclencher le coûteux encodage WebP."""
+        with tempfile.TemporaryDirectory() as premier_dossier, tempfile.TemporaryDirectory() as second_dossier:
+            self.genere(Path(premier_dossier))
+            cache = self.racine / ".uchronies-cache" / "images"
+            self.assertEqual(len(list(cache.glob("*.webp"))), 1)
+
+            with patch("uchronies.site.optimise_image_webp") as optimisation:
+                self.genere(Path(second_dossier))
+
+            optimisation.assert_not_called()
+            jaquette = Path(second_dossier) / "assets" / "jaquettes" / "01-101.webp"
+            with Image.open(jaquette) as image:
+                self.assertEqual(image.format, "WEBP")
+
+    def test_le_cache_d_images_peut_etre_desactive(self) -> None:
+        """Le mode de diagnostic conserve le réencodage sans écrire de cache."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            genere(Path(dossier_temporaire), self.source, utiliser_cache=False)
+
+        self.assertFalse((self.racine / ".uchronies-cache").exists())
+
+    def test_un_webp_de_cache_invalide_est_reencode(self) -> None:
+        """Une entrée incomplète est remplacée au lieu de produire un site cassé."""
+        with tempfile.TemporaryDirectory() as premier_dossier, tempfile.TemporaryDirectory() as second_dossier:
+            self.genere(Path(premier_dossier))
+            cache = next((self.racine / ".uchronies-cache" / "images").glob("*.webp"))
+            cache.write_bytes(b"webp tronque")
+
+            with patch("uchronies.site.optimise_image_webp", wraps=optimise_image_webp) as optimisation:
+                self.genere(Path(second_dossier))
+
+            optimisation.assert_called_once()
+            with Image.open(Path(second_dossier) / "assets" / "jaquettes" / "01-101.webp") as image:
+                self.assertEqual(image.format, "WEBP")
 
     def test_l_intro_video_precede_la_jaquette_quand_elle_existe(self) -> None:
         """Le scénario qui porte une video-intro.mp4 la joue par-dessus sa jaquette."""

@@ -119,12 +119,72 @@ VOYELLES = frozenset("AEIOUYÀÂÄÉÈÊËÎÏÔÖÙÛÜaeiouyàâäéèêëîï
 NOMS_PORTRAIT = ("portrait.png", "portrait.jpg", "portrait.jpeg", "portrait.webp")
 LARGEUR_PORTRAIT_WEBP = 480
 QUALITE_PORTRAIT_WEBP = 82
+# À incrémenter si l'encodeur change sans que ses paramètres n'entrent dans la clé.
+VERSION_CACHE_IMAGES = "1"
 
 
 @dataclass
 class ScenarioDeveloppe:
     etiquette: str
     contenu: str
+
+
+@dataclass
+class CacheImages:
+    """Réemploie les WebP déterministes entre deux générations du site."""
+
+    dossier: Path
+    reemplois: int = 0
+    optimisations: int = 0
+
+    def cle(self, source: Path, largeur: int, qualite: int) -> str:
+        """Empreinte le contenu source et tous les paramètres de rendu utiles."""
+        empreinte = hashlib.sha256()
+        empreinte.update(
+            (f"uchronies-images\0{VERSION_CACHE_IMAGES}\0webp\0{largeur}\0{qualite}\0method=6\0lanczos\0").encode()
+        )
+        with source.open("rb") as fichier:
+            for bloc in iter(lambda: fichier.read(1024 * 1024), b""):
+                empreinte.update(bloc)
+        return empreinte.hexdigest()
+
+    @staticmethod
+    def webp_valide(chemin: Path) -> bool:
+        """Évite de republier une entrée de cache vide ou manifestement illisible."""
+        try:
+            with Image.open(chemin) as image:
+                return image.format == "WEBP" and image.size[0] > 0 and image.size[1] > 0
+        except (OSError, SyntaxError, ValueError):
+            return False
+
+    @staticmethod
+    def publie(source: Path, destination: Path) -> bytes:
+        """Lie le fichier quand c'est possible, sinon le copie dans la sortie."""
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        destination.unlink(missing_ok=True)
+        try:
+            os.link(source, destination)
+        except OSError:
+            shutil.copyfile(source, destination)
+        return destination.read_bytes()
+
+    def genere(self, source: Path, destination: Path, largeur: int, qualite: int) -> bytes:
+        """Publie un WebP depuis le cache ou le calcule une seule fois."""
+        cle = self.cle(source, largeur, qualite)
+        cache = self.dossier / f"{cle}.webp"
+        if cache.is_file() and self.webp_valide(cache):
+            self.reemplois += 1
+            return self.publie(cache, destination)
+
+        self.optimisations += 1
+        self.dossier.mkdir(parents=True, exist_ok=True)
+        temporaire = self.dossier / f".{cle}.{os.getpid()}.tmp"
+        try:
+            optimise_image_webp(source, temporaire, largeur, qualite)
+            os.replace(temporaire, cache)
+        finally:
+            temporaire.unlink(missing_ok=True)
+        return self.publie(cache, destination)
 
 
 @dataclass
@@ -1500,22 +1560,40 @@ def copie_intros_jaquette(uchronies: list[Uchronie], sortie: Path) -> dict[str, 
     return resultat
 
 
-def genere_image_webp(source: Path, destination: Path, largeur: int, qualite: int) -> bytes:
-    """Convertit une image PNG en WebP, à la taille adaptée à son usage."""
+def optimise_image_webp(source: Path, destination: Path, largeur: int, qualite: int) -> None:
+    """Encode une image en WebP, à la taille adaptée à son usage."""
     with Image.open(source) as image:
         image.thumbnail((largeur, image.height), Image.Resampling.LANCZOS)
         if image.mode not in {"RGB", "RGBA"}:
             image = image.convert("RGBA" if "transparency" in image.info else "RGB")
         image.save(destination, "WEBP", quality=qualite, method=6)
+
+
+def genere_image_webp(
+    source: Path,
+    destination: Path,
+    largeur: int,
+    qualite: int,
+    cache_images: CacheImages | None = None,
+) -> bytes:
+    """Convertit une image en WebP, ou réemploie sa version optimisée."""
+    if cache_images:
+        return cache_images.genere(source, destination, largeur, qualite)
+    optimise_image_webp(source, destination, largeur, qualite)
     return destination.read_bytes()
 
 
-def genere_jaquette_webp(source: Path, destination: Path) -> bytes:
+def genere_jaquette_webp(source: Path, destination: Path, cache_images: CacheImages | None = None) -> bytes:
     """Convertit une jaquette PNG en WebP adaptée aux affichages du site."""
-    return genere_image_webp(source, destination, LARGEUR_JAQUETTE_WEBP, QUALITE_JAQUETTE_WEBP)
+    return genere_image_webp(source, destination, LARGEUR_JAQUETTE_WEBP, QUALITE_JAQUETTE_WEBP, cache_images)
 
 
-def copie_jaquettes(uchronies: list[Uchronie], sortie: Path, jaquettes_defaut_dir: Path) -> dict[str, JaquettePubliee]:
+def copie_jaquettes(
+    uchronies: list[Uchronie],
+    sortie: Path,
+    jaquettes_defaut_dir: Path,
+    cache_images: CacheImages | None = None,
+) -> dict[str, JaquettePubliee]:
     """Publie les jaquettes dédiées en WebP et mutualise les modèles de période."""
     dossier_jaquettes = sortie / "assets" / "jaquettes"
     dossier_jaquettes.mkdir(exist_ok=True)
@@ -1534,7 +1612,7 @@ def copie_jaquettes(uchronies: list[Uchronie], sortie: Path, jaquettes_defaut_di
             if not destination.is_file() or destination.read_bytes() != contenu:
                 destination.write_bytes(contenu)
         else:
-            contenu = genere_jaquette_webp(uchronie.jaquette, destination)
+            contenu = genere_jaquette_webp(uchronie.jaquette, destination, cache_images)
         resultat[uchronie.slug] = JaquettePubliee(
             chemin=f"assets/jaquettes/{nom}",
             version=hashlib.sha256(contenu).hexdigest()[:12],
@@ -1546,7 +1624,9 @@ def copie_jaquettes(uchronies: list[Uchronie], sortie: Path, jaquettes_defaut_di
     return resultat
 
 
-def copie_portraits(personnages: dict[str, Personnage], sortie: Path) -> dict[str, JaquettePubliee]:
+def copie_portraits(
+    personnages: dict[str, Personnage], sortie: Path, cache_images: CacheImages | None = None
+) -> dict[str, JaquettePubliee]:
     """Publie en WebP les portraits des personnages auxquels le site donne une page."""
     dossier_portraits = sortie / "assets" / "portraits"
     dossier_portraits.mkdir(exist_ok=True)
@@ -1559,7 +1639,9 @@ def copie_portraits(personnages: dict[str, Personnage], sortie: Path) -> dict[st
         nom = f"{personnage.slug}.webp"
         noms_attendus.add(nom)
         destination = dossier_portraits / nom
-        contenu = genere_image_webp(personnage.portrait, destination, LARGEUR_PORTRAIT_WEBP, QUALITE_PORTRAIT_WEBP)
+        contenu = genere_image_webp(
+            personnage.portrait, destination, LARGEUR_PORTRAIT_WEBP, QUALITE_PORTRAIT_WEBP, cache_images
+        )
         resultat[personnage.slug] = JaquettePubliee(
             chemin=f"assets/portraits/{nom}",
             version=hashlib.sha256(contenu).hexdigest()[:12],
@@ -1571,7 +1653,9 @@ def copie_portraits(personnages: dict[str, Personnage], sortie: Path) -> dict[st
     return resultat
 
 
-def copie_couvertures_parcours(parcours: dict[str, Parcours], sortie: Path) -> dict[str, JaquettePubliee]:
+def copie_couvertures_parcours(
+    parcours: dict[str, Parcours], sortie: Path, cache_images: CacheImages | None = None
+) -> dict[str, JaquettePubliee]:
     """Publie les PNG de parcours en WebP, sans exposer les sources éditables."""
     dossier_couvertures = sortie / "assets" / "parcours"
     dossier_couvertures.mkdir(exist_ok=True)
@@ -1586,7 +1670,11 @@ def copie_couvertures_parcours(parcours: dict[str, Parcours], sortie: Path) -> d
         noms_attendus.add(nom)
         destination = dossier_couvertures / nom
         contenu = genere_image_webp(
-            source, destination, LARGEUR_COUVERTURE_PARCOURS_WEBP, QUALITE_COUVERTURE_PARCOURS_WEBP
+            source,
+            destination,
+            LARGEUR_COUVERTURE_PARCOURS_WEBP,
+            QUALITE_COUVERTURE_PARCOURS_WEBP,
+            cache_images,
         )
         resultat_parcours[ensemble.identifiant] = JaquettePubliee(
             chemin=f"assets/parcours/{nom}",
@@ -2812,10 +2900,16 @@ def nettoie_pages(dossier: Path, attendues: set[str]) -> None:
             ancienne_page.unlink()
 
 
-def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
+def genere(
+    sortie: Path,
+    source: Path = SOURCE_DIR,
+    cache_dir: Path | None = None,
+    utiliser_cache: bool = True,
+) -> None:
     """Génère le site statique complet."""
     source = source.resolve()
     racine = source.parent
+    cache_images = CacheImages(cache_dir or racine / ".uchronies-cache" / "images") if utiliser_cache else None
     jaquettes_defaut_dir = racine / "assets" / "jaquettes-defaut"
     ressources_source_dir = racine / "assets" / "site"
     carte_monde_source = racine / "donnees" / "ne_110m_land.geojson"
@@ -2835,10 +2929,10 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
     portee = portee_par_personnage(personnages, apparitions, incarnations)
     catalogue = personnages_du_catalogue(personnages, portee)
     version_assets = ecrit_ressources(sortie, ressources_source_dir)
-    jaquettes = copie_jaquettes(uchronies, sortie, jaquettes_defaut_dir)
+    jaquettes = copie_jaquettes(uchronies, sortie, jaquettes_defaut_dir, cache_images)
     intros_jaquette = copie_intros_jaquette(uchronies, sortie)
-    portraits = copie_portraits(catalogue, sortie)
-    couvertures_parcours = copie_couvertures_parcours(parcours, sortie)
+    portraits = copie_portraits(catalogue, sortie, cache_images)
+    couvertures_parcours = copie_couvertures_parcours(parcours, sortie, cache_images)
     jaquette_accueil = next(
         (uchronie for uchronie in uchronies if jaquette_partageable(uchronie, jaquettes_defaut_dir)), None
     )
@@ -3009,7 +3103,15 @@ def genere(sortie: Path, source: Path = SOURCE_DIR) -> None:
     )
 
     disponibles = sum(uchronie.developpe for uchronie in uchronies)
-    print(f"Site généré : {sortie / 'index.html'} ({len(uchronies)} fiches, {disponibles} scénarios développés).")
+    bilan_images = (
+        f"Images optimisées : {cache_images.reemplois} réemployée(s), {cache_images.optimisations} encodée(s)."
+        if cache_images
+        else "Images optimisées : cache désactivé."
+    )
+    print(
+        f"Site généré : {sortie / 'index.html'} ({len(uchronies)} fiches, {disponibles} scénarios développés). "
+        f"{bilan_images}"
+    )
 
 
 def main() -> None:
@@ -3017,10 +3119,19 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Génère le site des uchronies.")
     parser.add_argument("--source", type=Path, default=SOURCE_DIR, help="dossier scenarios_par_classe à utiliser")
     parser.add_argument("--sortie", type=Path, help="dossier de sortie (défaut : site_uchronies)")
+    parser.add_argument(
+        "--cache-dir",
+        type=Path,
+        help="dossier des WebP optimisés (défaut : .uchronies-cache/images à la racine du corpus)",
+    )
+    parser.add_argument("--sans-cache", action="store_true", help="réencode toutes les images")
     args = parser.parse_args()
+    if args.cache_dir and args.sans_cache:
+        parser.error("--cache-dir et --sans-cache sont incompatibles.")
     source = args.source.resolve()
     sortie = args.sortie.resolve() if args.sortie else source.parent / "site_uchronies"
-    genere(sortie, source)
+    cache_dir = args.cache_dir.resolve() if args.cache_dir else None
+    genere(sortie, source, cache_dir, not args.sans_cache)
 
 
 if __name__ == "__main__":

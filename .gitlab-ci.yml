@@ -31,6 +31,16 @@ build-public:
     # La page d'accueil classe les publications selon la dernière modification
     # Git de leur dossier : l'historique doit donc être complet dans ce job.
     GIT_DEPTH: "0"
+    IMAGE_CACHE_POLICY: pull
+  cache:
+    key:
+      prefix: uchronies-images-webp
+      files:
+        - pyproject.toml
+        - src/uchronies/site.py
+    paths:
+      - .uchronies-cache/images/
+    policy: $IMAGE_CACHE_POLICY
   before_script:
     - apk add --no-cache git
     - python -m pip install --disable-pip-version-check -e ".[dev]"
@@ -40,6 +50,24 @@ build-public:
   artifacts:
     paths:
       - public
+  rules:
+    # Le cache ne remonte vers GitLab que si une source d'image ou son encodeur
+    # a changé ; une modification de fiche réutilise donc le cache en lecture.
+    - changes:
+        - scenarios_par_classe/**/*.png
+        - scenarios_par_classe/**/*.jpg
+        - scenarios_par_classe/**/*.jpeg
+        - personnages/**/*.png
+        - personnages/**/*.jpg
+        - personnages/**/*.jpeg
+        - parcours/**/*.png
+        - parcours/**/*.jpg
+        - parcours/**/*.jpeg
+        - src/uchronies/site.py
+        - pyproject.toml
+      variables:
+        IMAGE_CACHE_POLICY: pull-push
+    - when: on_success
 
 publish-pages:
   stage: deploy
