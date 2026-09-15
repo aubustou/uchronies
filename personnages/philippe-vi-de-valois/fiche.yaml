@@ -1,0 +1,11 @@
+schema_version: 1
+slug: philippe-vi-de-valois
+nom: Philippe VI de Valois
+fictif: false
+qualite: Roi de France, premier souverain de la branche des Valois
+naissance: '1293'
+mort: '1350-08-22'
+alias:
+- Philippe VI
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Philippe_VI_de_Valois

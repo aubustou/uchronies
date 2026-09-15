@@ -1,0 +1,5 @@
+# Prompt de la jaquette
+
+Image créée avec l’outil intégré `imagegen`, puis enregistrée sous `jaquette.png` (1024 × 1536 pixels).
+
+Use case: historical-scene. Jaquette originale pour une uchronie française, portrait 2:3, 1024x1536. Peinture narrative réaliste, France rurale vers 1351 après une peste catastrophique. Au premier plan dans une grange ouverte, quelques paysans survivants en tuniques de laine et coiffes médiévales brûlent des parchemins de redevances dans un petit brasier ; une veuve artisane protège un livre fermé, un clerc conserve un registre de limites. Une lance appuyée sur une poutre, un coffre de bois, une roue de chariot. Au loin un moulin et des champs abandonnés, une ville médiévale presque déserte sous un ciel froid. Composition sobre, forte profondeur verticale, humanité endeuillée et déterminée, feu ambre discret, gris pierre et bruns terre. Architecture et vêtements du XIVe siècle. Aucun masque de médecin à bec, aucune Renaissance, aucune foule, aucun gore. Ni titre, ni texte lisible même sur les parchemins, ni logo, ni signature.
