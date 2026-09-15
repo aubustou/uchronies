@@ -1,0 +1,9 @@
+schema_version: 1
+slug: leopold-iii
+nom: Léopold III
+fictif: false
+qualite: Roi des Belges de 1934 à 1951
+naissance: '1901-11-03'
+mort: '1983-09-25'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/L%C3%A9opold_III_(roi_des_Belges)
