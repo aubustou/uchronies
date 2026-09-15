@@ -1,0 +1,13 @@
+schema_version: 1
+slug: syngman-rhee
+nom: Syngman Rhee
+fictif: false
+qualite: Dirigeant indépendantiste et premier président de la Corée du Sud
+naissance: '1875-03-26'
+mort: '1965-07-19'
+alias:
+- Rhee
+- Yi Seung-man
+nom_de_tri: Rhee, Syngman
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Syngman_Rhee

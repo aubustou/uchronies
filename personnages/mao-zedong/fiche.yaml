@@ -1,0 +1,11 @@
+schema_version: 1
+slug: mao-zedong
+nom: Mao Zedong
+fictif: false
+qualite: Dirigeant du Parti communiste chinois
+naissance: '1893-12-26'
+mort: '1976-09-09'
+alias:
+- Mao Tsé-toung
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mao_Zedong
