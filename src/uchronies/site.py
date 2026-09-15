@@ -12,11 +12,11 @@ import re
 import shutil
 import subprocess
 import unicodedata
-from collections.abc import Sequence
+from collections.abc import Iterator, Sequence
 from dataclasses import dataclass, field
 from functools import cache
 from importlib import resources
-from math import log1p
+from math import hypot, log1p
 from pathlib import Path
 
 import jsonschema
@@ -111,6 +111,12 @@ ANNEE_REFERENCE_FRISE = 2025
 PART_PASSE_FRISE = 90.0
 UNITE_LOGARITHMIQUE_FRISE = 100.0
 POSITION_MAX_FRISE = 100.0
+# Fonds détaillés publiés à part : échelle, source, tolérance d'élagage et aire minimale
+# d'un anneau, toutes deux en unités du viewBox (1 unité ≈ 0,12 pixel au grossissement
+# maximal de la carte, donc invisible).
+FONDS_DETAILLES = (("50m", "ne_50m_land.geojson", 0.02, 0.05), ("10m", "ne_10m_land.geojson", 0.05, 0.08))
+# Écarts en pixels appliqués aux repères partageant des coordonnées identiques.
+DECALAGES_REPERES = ((0, 0), (8, 0), (-8, 0), (0, 8), (0, -8), (6, 6), (-6, 6), (6, -6), (-6, -6))
 QUALITE_JAQUETTE_WEBP = 82
 LARGEUR_COUVERTURE_PARCOURS_WEBP = 1200
 QUALITE_COUVERTURE_PARCOURS_WEBP = 80
@@ -1345,7 +1351,7 @@ def retire_titre_redondant(markdown: str, titre: str) -> tuple[str, bool]:
     return markdown, False
 
 
-def lieux_divergence_vers_html(lieux: list[LieuDivergence]) -> str:
+def lieux_divergence_vers_html(lieux: list[LieuDivergence], slug: str = "", prefixe: str = "") -> str:
     """Rend des liens vers les coordonnées des lieux de divergence."""
     if not lieux:
         return ""
@@ -1357,7 +1363,9 @@ def lieux_divergence_vers_html(lieux: list[LieuDivergence]) -> str:
             f"{lieu.latitude:.6f}/{lieu.longitude:.6f}"
         )
         elements.append(f'<a href="{url}" rel="noopener noreferrer" target="_blank">{html.escape(lieu.nom)}</a>')
-    return f'<span class="fait"><span class="fait-cle">Lieu</span> {" · ".join(elements)}</span>'
+    # L'ancre mène la carte du site à se recentrer sur le premier lieu de la fiche.
+    atlas = f' <a class="fait-carte" href="{prefixe}carte.html#lieu-{slug}">sur la carte</a>' if slug else ""
+    return f'<span class="fait"><span class="fait-cle">Lieu</span> {" · ".join(elements)}{atlas}</span>'
 
 
 def de_elide(nom: str) -> str:
@@ -1376,27 +1384,129 @@ def libelles_personnages(uchronie: Uchronie) -> list[str]:
     return noms_personnages(uchronie) + alias
 
 
-def fond_mappemonde_vers_svg(carte_monde_source: Path) -> str:
-    """Projette les contours Natural Earth dans un SVG équirectangulaire."""
+def anneaux_mappemonde(donnees: dict[str, object]) -> Iterator[list[list[float]]]:
+    """Parcourt les anneaux d'un GeoJSON Natural Earth, polygones simples ou multiples."""
+    for entite in donnees["features"]:
+        geometrie = entite["geometry"]
+        polygones = geometrie["coordinates"] if geometrie.get("type") == "MultiPolygon" else [geometrie["coordinates"]]
+        for polygone in polygones:
+            yield from polygone
+
+
+def simplifie_anneau(points: list[tuple[float, float]], tolerance: float) -> list[tuple[float, float]]:
+    """Élague un anneau par Douglas-Peucker, sans récursion : les côtes 1:10m sont profondes.
+
+    La tolérance s'exprime dans les unités du `viewBox`, où un degré de longitude
+    vaut 2,78 unités ; réglée sous le pixel du grossissement maximal, elle retire
+    des points invisibles.
+    """
+    if tolerance <= 0 or len(points) < 3:
+        return points
+    retenus = [False] * len(points)
+    retenus[0] = retenus[-1] = True
+    segments = [(0, len(points) - 1)]
+    while segments:
+        debut, fin = segments.pop()
+        if fin - debut < 2:
+            continue
+        origine_x, origine_y = points[debut]
+        ecart_x, ecart_y = points[fin][0] - origine_x, points[fin][1] - origine_y
+        norme = hypot(ecart_x, ecart_y)
+        pire, charniere = 0.0, debut
+        for index in range(debut + 1, fin):
+            x, y = points[index]
+            distance = (
+                hypot(x - origine_x, y - origine_y)
+                if norme == 0
+                else abs(ecart_y * (x - origine_x) - ecart_x * (y - origine_y)) / norme
+            )
+            if distance > pire:
+                pire, charniere = distance, index
+        if pire > tolerance:
+            retenus[charniere] = True
+            segments.append((debut, charniere))
+            segments.append((charniere, fin))
+    return [point for point, retenu in zip(points, retenus) if retenu]
+
+
+def contours_mappemonde(carte_monde_source: Path, tolerance: float = 0.0, aire_minimale: float = 0.0) -> list[str]:
+    """Projette les contours Natural Earth en chemins SVG équirectangulaires.
+
+    `aire_minimale` écarte les anneaux dont la boîte englobante reste sous le
+    pixel : à l'échelle 1:10m, les îlots invisibles pèsent plus que les côtes.
+    """
     donnees = json.loads(carte_monde_source.read_text(encoding="utf-8"))
     contours = []
-    for entite in donnees["features"]:
-        for polygone in entite["geometry"]["coordinates"]:
-            points = [
-                f"{(longitude + 180) / 360 * 1000:.2f},{(90 - latitude) / 180 * 500:.2f}"
-                for longitude, latitude in polygone
-            ]
-            chemin = " L".join(points)
-            contours.append(f'<path class="terre" d="M{chemin}Z" />')
+    for anneau in anneaux_mappemonde(donnees):
+        points = [((longitude + 180) / 360 * 1000, (90 - latitude) / 180 * 500) for longitude, latitude in anneau]
+        abscisses = [point[0] for point in points]
+        ordonnees = [point[1] for point in points]
+        if (max(abscisses) - min(abscisses)) * (max(ordonnees) - min(ordonnees)) < aire_minimale:
+            continue
+        sommets: list[str] = []
+        for x, y in simplifie_anneau(points, tolerance):
+            sommet = f"{x:.2f},{y:.2f}"
+            if not sommets or sommets[-1] != sommet:
+                sommets.append(sommet)
+        if len(sommets) < 3:
+            continue
+        contours.append(f'<path class="terre" d="M{" L".join(sommets)}Z" />')
+    return contours
+
+
+def fond_mappemonde_vers_svg(carte_monde_source: Path, tolerance: float = 0.0, aire_minimale: float = 0.0) -> str:
+    """Projette les contours Natural Earth dans un SVG équirectangulaire."""
+    contours = contours_mappemonde(carte_monde_source, tolerance, aire_minimale)
     return f"""<svg class="fond-mappemonde" viewBox="0 0 1000 500" aria-hidden="true" focusable="false">
 <path class="graticule" d="M0 125h1000M0 250h1000M0 375h1000M250 0v500M500 0v500M750 0v500" />
 {"".join(contours)}</svg>"""
 
 
-def mappemonde_vers_html(uchronies: list[Uchronie], carte_monde_source: Path) -> str:
-    """Rend une projection mondiale et les repères géographiques des scénarios."""
-    fond = fond_mappemonde_vers_svg(carte_monde_source)
-    decalages = ((0, 0), (8, 0), (-8, 0), (0, 8), (0, -8), (6, 6), (-6, 6), (6, -6), (-6, -6))
+def ecrit_fonds_mappemonde(sortie: Path, donnees_dir: Path) -> dict[str, str]:
+    """Publie les fonds détaillés et retourne leur URL versionnée, par échelle.
+
+    Le fond 1:110m reste intégré aux pages ; les deux autres sont trop lourds pour
+    cela et la carte les charge à la volée. Chaque fichier porte la signature de sa
+    source et de ses réglages, pour n'être réencodé qu'après un vrai changement.
+    """
+    dossier = sortie / "assets" / "carte"
+    dossier.mkdir(parents=True, exist_ok=True)
+    fonds: dict[str, str] = {}
+    for echelle, nom_source, tolerance, aire_minimale in FONDS_DETAILLES:
+        source = donnees_dir / nom_source
+        if not source.is_file():
+            raise FileNotFoundError(f"Fond cartographique introuvable : {source}")
+        signature = f"<!--{nom_source} {source.stat().st_size} {tolerance} {aire_minimale}-->"
+        destination = dossier / f"monde-{echelle}.svg"
+        contenu = destination.read_text(encoding="utf-8") if destination.is_file() else ""
+        if not contenu.startswith(signature):
+            contenu = signature + fond_mappemonde_vers_svg(source, tolerance, aire_minimale)
+            destination.write_text(contenu, encoding="utf-8")
+        empreinte = hashlib.sha256(contenu.encode("utf-8")).hexdigest()[:12]
+        fonds[echelle] = f"assets/carte/monde-{echelle}.svg?v={empreinte}"
+    return fonds
+
+
+def position_carte(lieu: LieuDivergence) -> tuple[float, float]:
+    """Projette un lieu en fractions horizontale et verticale de la mappemonde."""
+    return (lieu.longitude + 180) / 360, (90 - lieu.latitude) / 180
+
+
+def attributs_filtre_lieu(uchronie: Uchronie, lieu: LieuDivergence) -> str:
+    """Donne à un repère ou à une entrée de liste les données que les filtres lisent."""
+    recherche = html.escape(f"{uchronie.titre} {uchronie.resume} {lieu.nom}", quote=True)
+    personnages = html.escape(" | ".join(libelles_personnages(uchronie)), quote=True)
+    return (
+        f'data-annee-divergence="{uchronie.annee_divergence}" '
+        f'data-disponible="{str(uchronie.developpe).lower()}" '
+        f'data-niveau="{uchronie.niveau}" data-periode="{uchronie.periode_filtre}" '
+        f'data-personnages="{personnages}" '
+        f'data-recherche="{recherche}" data-slug="{uchronie.slug}"'
+    )
+
+
+def reperes_carte_html(uchronies: list[Uchronie], prefixe: str = "") -> str:
+    """Place chaque lieu de divergence sur la projection, en écartant les points confondus."""
     occurrences: dict[tuple[float, float], int] = {}
     reperes = []
     for uchronie in uchronies:
@@ -1404,23 +1514,70 @@ def mappemonde_vers_html(uchronies: list[Uchronie], carte_monde_source: Path) ->
             cle = (lieu.latitude, lieu.longitude)
             position = occurrences.get(cle, 0)
             occurrences[cle] = position + 1
-            decalage_x, decalage_y = decalages[position % len(decalages)]
-            longitude = (lieu.longitude + 180) / 360 * 100
-            latitude = (90 - lieu.latitude) / 180 * 100
-            recherche = html.escape(f"{uchronie.titre} {uchronie.resume} {lieu.nom}", quote=True)
-            personnages = html.escape(" | ".join(libelles_personnages(uchronie)), quote=True)
+            decalage_x, decalage_y = DECALAGES_REPERES[position % len(DECALAGES_REPERES)]
+            fraction_x, fraction_y = position_carte(lieu)
             etiquette = html.escape(f"{uchronie.titre} — {lieu.nom}", quote=True)
             reperes.append(
-                f'<a class="repere-carte" href="scenarios/{uchronie.slug}.html" '
-                f'data-annee-divergence="{uchronie.annee_divergence}" '
-                f'data-disponible="{str(uchronie.developpe).lower()}" '
-                f'data-niveau="{uchronie.niveau}" data-periode="{uchronie.periode_filtre}" '
-                f'data-personnages="{personnages}" '
-                f'data-recherche="{recherche}" aria-label="{etiquette}" '
-                f'style="left:{longitude:.4f}%;top:{latitude:.4f}%;--decalage-x:{decalage_x}px;--decalage-y:{decalage_y}px"></a>'
+                f'<a class="repere-carte" href="{prefixe}scenarios/{uchronie.slug}.html" '
+                f"{attributs_filtre_lieu(uchronie, lieu)} "
+                f'data-etiquette="{etiquette}" data-x="{fraction_x:.6f}" data-y="{fraction_y:.6f}" '
+                f'aria-label="{etiquette}" '
+                f'style="left:{fraction_x * 100:.4f}%;top:{fraction_y * 100:.4f}%;'
+                f'--decalage-x:{decalage_x}px;--decalage-y:{decalage_y}px"></a>'
             )
-    nombre_scenarios = len({uchronie.identifiant for uchronie in uchronies if uchronie.lieux_divergence})
-    return f"""<div class=\"mappemonde\"><p class=\"mappemonde-legende\">{nombre_scenarios} scénarios géolocalisés ; chaque point ouvre sa fiche, et la frise filtre aussi la carte. Contours : <a href=\"https://www.naturalearthdata.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Natural Earth</a> (domaine public).</p><div class=\"mappemonde-cadre\">{fond}<div class=\"reperes-carte\">{"".join(reperes)}</div></div></div>"""
+    return "".join(reperes)
+
+
+def compte_scenarios_geolocalises(uchronies: list[Uchronie]) -> int:
+    """Compte les fiches qui portent au moins un lieu de divergence."""
+    return len({uchronie.identifiant for uchronie in uchronies if uchronie.lieux_divergence})
+
+
+def mappemonde_vers_html(uchronies: list[Uchronie], carte_monde_source: Path) -> str:
+    """Rend une projection mondiale et les repères géographiques des scénarios."""
+    fond = fond_mappemonde_vers_svg(carte_monde_source)
+    reperes = reperes_carte_html(uchronies)
+    nombre_scenarios = compte_scenarios_geolocalises(uchronies)
+    return f"""<div class=\"mappemonde\"><p class=\"mappemonde-legende\">{nombre_scenarios} scénarios géolocalisés ; chaque point ouvre sa fiche, et la frise filtre aussi la carte. <a href=\"carte.html\">Ouvrir la carte zoomable</a>. Contours : <a href=\"https://www.naturalearthdata.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Natural Earth</a> (domaine public).</p><div class=\"mappemonde-cadre\">{fond}<div class=\"reperes-carte\">{reperes}</div></div></div>"""
+
+
+def carte_zoomable_html(uchronies: list[Uchronie], carte_monde_source: Path, fonds: dict[str, str]) -> str:
+    """Rend la mappemonde de la page Carte : une scène déplaçable et grossissable.
+
+    Les fonds détaillés ne sont que déclarés : la carte les charge quand le
+    grossissement dépasse ce que le 1:110m intégré sait montrer.
+    """
+    fond = fond_mappemonde_vers_svg(carte_monde_source)
+    reperes = reperes_carte_html(uchronies)
+    sources = "".join(f' data-fond{echelle}="{html.escape(url, quote=True)}"' for echelle, url in sorted(fonds.items()))
+    return f"""<div class="mappemonde-zoom" data-carte-zoomable tabindex="0" role="group" aria-label="Carte des lieux de divergence, déplaçable et grossissable"{sources}>
+<div class="mappemonde-scene"><div class="mappemonde-fonds">{fond}</div><div class="reperes-carte">{reperes}</div></div>
+<div class="mappemonde-commandes">
+<button class="mappemonde-bouton" type="button" data-zoom="avant" aria-label="Grossir la carte">+</button>
+<button class="mappemonde-bouton" type="button" data-zoom="arriere" aria-label="Réduire la carte">−</button>
+<button class="mappemonde-bouton mappemonde-bouton-large" type="button" data-zoom="reinitialiser">Vue entière</button>
+</div>
+<output class="mappemonde-echelle">×1</output>
+</div>"""
+
+
+def liste_lieux_html(uchronies: list[Uchronie], prefixe: str = "") -> str:
+    """Liste les lieux géolocalisés ; chaque entrée vise son point sur la carte."""
+    entrees = []
+    for uchronie in sorted(uchronies, key=lambda item: (item.annee_divergence, item.identifiant)):
+        for lieu in uchronie.lieux_divergence:
+            fraction_x, fraction_y = position_carte(lieu)
+            nom = html.escape(lieu.nom)
+            entrees.append(
+                f'<li class="lieu-entree" {attributs_filtre_lieu(uchronie, lieu)}>'
+                f'<button class="lieu-viser" type="button" data-viser-carte '
+                f'data-slug="{uchronie.slug}" data-x="{fraction_x:.6f}" data-y="{fraction_y:.6f}" '
+                f'aria-label="Centrer la carte sur {html.escape(lieu.nom, quote=True)}">{nom}</button>'
+                f'<a class="lieu-fiche" href="{prefixe}scenarios/{uchronie.slug}.html">{html.escape(uchronie.titre)}</a>'
+                f'<span class="lieu-date">{html.escape(libelle_date_divergence(uchronie.date_divergence, uchronie.precision_date))}</span>'
+                "</li>"
+            )
+    return f'<ul class="liste-lieux">{"".join(entrees)}</ul>'
 
 
 def scenarios_vers_html(scenarios: list[ScenarioDeveloppe], slug: str, titre: str) -> tuple[str, list[Titre]]:
@@ -1474,6 +1631,7 @@ def navigation_html(prefixe: str, active: str) -> str:
     entrees = [
         ("accueil", f"{prefixe}index.html", "Accueil"),
         ("catalogue", f"{prefixe}index.html#catalogue", "Catalogue"),
+        ("carte", f"{prefixe}carte.html", "Carte"),
         ("parcours", f"{prefixe}index.html#parcours", "Parcours"),
         ("personnages", f"{prefixe}personnages.html", "Personnages"),
         ("atelier", f"{prefixe}atelier.html", "Atelier"),
@@ -2037,8 +2195,8 @@ def section_parcours(rendu: Rendu, par_slug_editorial: dict[str, Uchronie], uchr
 {"".join(groupes)}</section>"""
 
 
-def section_carte_et_frise(uchronies: list[Uchronie], carte_monde_source: Path) -> str:
-    """Rend la mappemonde et la frise dans un unique panneau filtrant."""
+def frise_html(uchronies: list[Uchronie]) -> str:
+    """Rend la frise chronologique filtrante, partagée par l'accueil et la page Carte."""
     annee_min = min(uchronie.annee_divergence for uchronie in uchronies)
     annee_max = max(uchronie.annee_divergence for uchronie in uchronies)
     annee_pivot, part_passe = parametres_echelle_frise(annee_min, annee_max)
@@ -2053,13 +2211,18 @@ def section_carte_et_frise(uchronies: list[Uchronie], carte_monde_source: Path) 
         f'aria-label="Afficher {nombre} scénario(s) dont la divergence date de {libelle_annee(annee)}"></button>'
         for annee, nombre in sorted(reperes.items())
     )
+    return f"""<p class="frise-echelle">Échelle logarithmique : le passé lointain est resserré pour préserver la lisibilité des périodes récentes.</p>
+<div class="frise-controles"><label class="frise-controle" for="frise-debut">De l’an <input id="frise-debut" type="range" min="0" max="{POSITION_MAX_FRISE:g}" step="0.01" value="0" data-annee-min="{annee_min}" data-annee-max="{annee_max}" data-annee-pivot="{annee_pivot}" data-part-passe="{part_passe:g}" aria-valuetext="{html.escape(libelle_annee(annee_min))}"></label><label class="frise-controle" for="frise-fin">à l’an <input id="frise-fin" type="range" min="0" max="{POSITION_MAX_FRISE:g}" step="0.01" value="{POSITION_MAX_FRISE:g}" data-annee-min="{annee_min}" data-annee-max="{annee_max}" data-annee-pivot="{annee_pivot}" data-part-passe="{part_passe:g}" aria-valuetext="{html.escape(libelle_annee(annee_max))}"></label><output class="frise-sortie" id="frise-sortie" for="frise-debut frise-fin"></output></div>
+<div class="frise-rail" aria-hidden="true">{boutons_reperes}</div>
+<div class="frise-bornes"><span>{html.escape(libelle_annee(annee_min))}</span><span>{html.escape(libelle_annee(annee_max))}</span></div>"""
+
+
+def section_carte_et_frise(uchronies: list[Uchronie], carte_monde_source: Path) -> str:
+    """Rend la mappemonde et la frise dans un unique panneau filtrant."""
     return f"""<section class="section" id="carte" aria-labelledby="titre-carte">
 <div class="section-tete"><h2 id="titre-carte">Carte &amp; frise des divergences</h2><p>La frise filtre la carte, le catalogue et la recherche.</p></div>
 <div class="panneau">{mappemonde_vers_html(uchronies, carte_monde_source)}
-<p class="frise-echelle">Échelle logarithmique : le passé lointain est resserré pour préserver la lisibilité des périodes récentes.</p>
-<div class="frise-controles"><label class="frise-controle" for="frise-debut">De l’an <input id="frise-debut" type="range" min="0" max="{POSITION_MAX_FRISE:g}" step="0.01" value="0" data-annee-min="{annee_min}" data-annee-max="{annee_max}" data-annee-pivot="{annee_pivot}" data-part-passe="{part_passe:g}" aria-valuetext="{html.escape(libelle_annee(annee_min))}"></label><label class="frise-controle" for="frise-fin">à l’an <input id="frise-fin" type="range" min="0" max="{POSITION_MAX_FRISE:g}" step="0.01" value="{POSITION_MAX_FRISE:g}" data-annee-min="{annee_min}" data-annee-max="{annee_max}" data-annee-pivot="{annee_pivot}" data-part-passe="{part_passe:g}" aria-valuetext="{html.escape(libelle_annee(annee_max))}"></label><output class="frise-sortie" id="frise-sortie" for="frise-debut frise-fin"></output></div>
-<div class="frise-rail" aria-hidden="true">{boutons_reperes}</div>
-<div class="frise-bornes"><span>{html.escape(libelle_annee(annee_min))}</span><span>{html.escape(libelle_annee(annee_max))}</span></div></div></section>"""
+{frise_html(uchronies)}</div></section>"""
 
 
 def groupe_filtre(
@@ -2265,7 +2428,7 @@ def faits_html(rendu: Rendu, uchronie: Uchronie) -> str:
         '<span class="fait"><span class="fait-cle">Divergence</span> '
         f"{html.escape(libelle_date_divergence(uchronie.date_divergence, uchronie.precision_date))}</span>"
     ]
-    lieux = lieux_divergence_vers_html(uchronie.lieux_divergence)
+    lieux = lieux_divergence_vers_html(uchronie.lieux_divergence, uchronie.slug, rendu.prefixe)
     if lieux:
         faits.append(lieux)
     if uchronie.personnages or uchronie.personnages_libres:
@@ -2864,6 +3027,44 @@ def page_index_personnages(
 </section>"""
 
 
+def page_carte(uchronies: list[Uchronie], carte_monde_source: Path, fonds: dict[str, str]) -> str:
+    """Assemble la carte plein format : mappemonde grossissable, filtres et index des lieux."""
+    geolocalisees = [uchronie for uchronie in uchronies if uchronie.lieux_divergence]
+    nombre_lieux = sum(len(uchronie.lieux_divergence) for uchronie in geolocalisees)
+    sans_lieu = len(uchronies) - len(geolocalisees)
+    groupes = [
+        groupe_filtre(
+            "niveau",
+            "Niveau",
+            "Tous",
+            [(niveau, LIBELLES_NIVEAU[niveau]) for niveau in NIVEAUX],
+            {item.niveau for item in geolocalisees},
+        ),
+        groupe_filtre("periode", "Période", "Toutes", PERIODES, {item.periode_filtre for item in geolocalisees}),
+    ]
+    return f"""<section class="hero">
+<p class="surtitre">Géographie des divergences</p>
+<h1>La carte</h1>
+<p class="intro">Chaque point marque l’endroit où l’histoire bifurque. Molette ou pincement pour grossir, glisser pour se déplacer, double-clic pour approcher ; un point ouvre sa fiche, un lieu de l’index recentre la carte sur lui.</p>
+<div class="chiffres"><span><strong>{len(geolocalisees)}</strong>scénarios géolocalisés</span><span><strong>{nombre_lieux}</strong>lieux de divergence</span><span><strong>{sans_lieu}</strong>fiches sans coordonnées</span></div>
+</section>
+<section class="section" id="carte" aria-labelledby="titre-carte">
+<div class="section-tete"><h2 id="titre-carte">Lieux de divergence</h2><p>La recherche, les facettes et la frise filtrent à la fois les points et l’index.</p></div>
+{barre_filtres_html(groupes, "Rechercher : Alésia, Commune, Toulon…", "scénario(s) sur la carte", personnages=personnages_filtres(geolocalisees))}
+<div class="carte-page">
+<div class="panneau panneau-carte">
+{carte_zoomable_html(geolocalisees, carte_monde_source, fonds)}
+<p class="mappemonde-legende mappemonde-note">Projection équirectangulaire ; contours <a href="https://www.naturalearthdata.com/" rel="noopener noreferrer" target="_blank">Natural Earth</a> (domaine public), affinés au 1:50m puis au 1:10m à mesure que la carte grossit.</p>
+</div>
+<div class="panneau panneau-lieux">
+<p class="etiquette">Index des lieux</p>
+{liste_lieux_html(geolocalisees)}
+</div>
+</div>
+{f'<div class="panneau panneau-frise">{frise_html(geolocalisees)}</div>' if geolocalisees else ""}
+</section>"""
+
+
 def page_atelier(rendu: Rendu, uchronies: list[Uchronie], classes: list[str]) -> str:
     """Assemble l'atelier : diagnostics, index filtrable des fiches en chantier et fabrique du site."""
     atelier = [uchronie for uchronie in uchronies if uchronie.niveau == "atelier"]
@@ -2982,6 +3183,7 @@ def genere(
     portee = portee_par_personnage(personnages, apparitions, incarnations)
     catalogue = personnages_du_catalogue(personnages, portee)
     version_assets = ecrit_ressources(sortie, ressources_source_dir)
+    fonds_mappemonde = ecrit_fonds_mappemonde(sortie, racine / "donnees")
     jaquettes = copie_jaquettes(uchronies, sortie, jaquettes_defaut_dir, cache_images)
     intros_jaquette = copie_intros_jaquette(uchronies, sortie)
     portraits = copie_portraits(catalogue, sortie, cache_images)
@@ -3128,6 +3330,19 @@ def genere(
             image_accueil,
             version_assets=version_assets,
             nav_active="accueil",
+        ),
+        encoding="utf-8",
+    )
+
+    (sortie / "carte.html").write_text(
+        page_html(
+            "La carte",
+            page_carte(uchronies, carte_monde_source, fonds_mappemonde),
+            "La mappemonde grossissable des lieux de divergence de l’atlas des uchronies.",
+            "carte.html",
+            None,
+            version_assets=version_assets,
+            nav_active="carte",
         ),
         encoding="utf-8",
     )

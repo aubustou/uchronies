@@ -102,8 +102,9 @@ function appliqueFiltres() {
     const estVide=classe.querySelector('.classe-vide');
     classe.hidden=!contientCarteVisible && (!estVide || Boolean(normaliseRecherche(input?.value)));
   });
-  if(catalogueSortie) catalogueSortie.textContent=`${visibles} ${catalogueSortie.dataset.libelle||'scénario(s)'}`;
-  appliqueFiltresCarte();
+  const scenariosCarte=appliqueFiltresCarte();
+  const retenus=document.querySelector('.carte')?visibles:scenariosCarte;
+  if(catalogueSortie) catalogueSortie.textContent=`${retenus} ${catalogueSortie.dataset.libelle||'scénario(s)'}`;
 }
 function valeurTriCarte(carte) {
   return critereCatalogueActif==='ajout' ? carte.dataset.dateAjout||'0000-00-00' : Number(carte.dataset.anneeDivergence);
@@ -169,9 +170,15 @@ function appliqueOrdreCatalogue() {
   });
 }
 function appliqueFiltresCarte() {
+  const scenarios=new Set();
   document.querySelectorAll('.repere-carte').forEach(repere=>{
     repere.hidden=!correspondAuxFiltres(repere,repere.dataset.recherche);
+    if(!repere.hidden) scenarios.add(repere.dataset.slug);
   });
+  document.querySelectorAll('.lieu-entree').forEach(entree=>{
+    entree.hidden=!correspondAuxFiltres(entree,entree.dataset.recherche);
+  });
+  return scenarios.size;
 }
 if(input) ['input','search','keyup'].forEach(evenement=>input.addEventListener(evenement,appliqueFiltres));
 personnage?.addEventListener('input',appliqueFiltres);
@@ -346,3 +353,196 @@ if(indexPersonnages) {
     puce.addEventListener('click',()=>classePersonnages(puce.dataset.ordrePersonnages));
   });
 }
+
+// Carte zoomable : la scène porte la projection et ses repères, contre-zoomés
+// pour garder leur taille à l'écran quel que soit le grossissement.
+document.querySelectorAll('[data-carte-zoomable]').forEach(cadre=>{
+  const scene=cadre.querySelector('.mappemonde-scene');
+  const echelle=cadre.querySelector('.mappemonde-echelle');
+  const ZOOM_MIN=1, ZOOM_MAX=16;
+  let zoom=1, decalageX=0, decalageY=0;
+  // Le 1:110m intégré porte la vue d'ensemble ; les fonds détaillés, trop lourds
+  // pour la page, sont récupérés au premier grossissement qui les rend utiles.
+  const fonds=cadre.querySelector('.mappemonde-fonds');
+  const detailles=[
+    {echelle:'50m',seuil:3,url:cadre.dataset.fond50m},
+    {echelle:'10m',seuil:8,url:cadre.dataset.fond10m},
+  ].filter(fond=>fond.url);
+  const charges=new Map();
+  let fondAffiche='110m';
+  function affiche(element,visible) {
+    // `hidden` n'existe pas sur un élément SVG : il faut poser l'attribut.
+    if(visible) element.removeAttribute('hidden'); else element.setAttribute('hidden','');
+  }
+  function fondAttendu() {
+    const disponibles=detailles.filter(fond=>zoom>=fond.seuil&&charges.get(fond.echelle));
+    return disponibles.length?disponibles[disponibles.length-1].echelle:null;
+  }
+  function montreFond(echelleFond) {
+    fondAffiche=echelleFond||'110m';
+    affiche(fonds.querySelector('svg.fond-mappemonde:not([data-echelle])'),!echelleFond);
+    charges.forEach((element,cle)=>{ if(element) affiche(element,cle===echelleFond); });
+  }
+  async function chargeFonds() {
+    for(const fond of detailles) {
+      if(zoom<fond.seuil||charges.has(fond.echelle)) continue;
+      charges.set(fond.echelle,null);
+      try {
+        const reponse=await fetch(fond.url);
+        if(!reponse.ok) throw new Error(reponse.status);
+        const contenu=document.createElement('div');
+        contenu.innerHTML=await reponse.text();
+        const image=contenu.querySelector('svg');
+        if(!image) throw new Error('fond illisible');
+        image.dataset.echelle=fond.echelle;
+        image.setAttribute('hidden','');
+        fonds.append(image);
+        charges.set(fond.echelle,image);
+      } catch {
+        // Fond indisponible (page ouverte en local, réseau coupé) : le 1:110m suffit.
+        charges.delete(fond.echelle);
+        detailles.splice(detailles.indexOf(fond),1);
+        continue;
+      }
+      if(fondAttendu()!==fondAffiche) montreFond(fondAttendu());
+    }
+  }
+  function applique() {
+    const largeur=cadre.clientWidth, hauteur=cadre.clientHeight;
+    decalageX=Math.min(0,Math.max(largeur-largeur*zoom,decalageX));
+    decalageY=Math.min(0,Math.max(hauteur-hauteur*zoom,decalageY));
+    scene.style.transform=`translate(${decalageX}px,${decalageY}px) scale(${zoom})`;
+    cadre.style.setProperty('--contre-zoom',String(1/zoom));
+    if(echelle) echelle.textContent=`×${zoom<10?zoom.toFixed(1).replace(/\.0$/,''):Math.round(zoom)}`;
+    if(fondAttendu()!==fondAffiche) montreFond(fondAttendu());
+    if(detailles.some(fond=>zoom>=fond.seuil&&!charges.has(fond.echelle))) chargeFonds();
+  }
+  function zoomeVers(cible,pointX,pointY) {
+    const nouveau=Math.min(ZOOM_MAX,Math.max(ZOOM_MIN,cible));
+    const facteur=nouveau/zoom;
+    decalageX=pointX-(pointX-decalageX)*facteur;
+    decalageY=pointY-(pointY-decalageY)*facteur;
+    zoom=nouveau;
+    applique();
+  }
+  function centreSur(fractionX,fractionY,cible) {
+    zoom=Math.min(ZOOM_MAX,Math.max(ZOOM_MIN,cible));
+    decalageX=cadre.clientWidth/2-fractionX*cadre.clientWidth*zoom;
+    decalageY=cadre.clientHeight/2-fractionY*cadre.clientHeight*zoom;
+    applique();
+  }
+  function centreDuCadre() {
+    return [cadre.clientWidth/2,cadre.clientHeight/2];
+  }
+  function surligne(slug,fractionX) {
+    cadre.querySelectorAll('.repere-carte').forEach(repere=>{
+      repere.classList.toggle('repere-vise',repere.dataset.slug===slug&&repere.dataset.x===fractionX);
+    });
+  }
+  cadre.addEventListener('wheel',evenement=>{
+    evenement.preventDefault();
+    const pas=evenement.deltaMode===1?16:evenement.deltaMode===2?cadre.clientHeight:1;
+    const boite=cadre.getBoundingClientRect();
+    zoomeVers(zoom*Math.exp(-evenement.deltaY*pas*0.0016),evenement.clientX-boite.left,evenement.clientY-boite.top);
+  },{passive:false});
+  cadre.addEventListener('dblclick',evenement=>{
+    if(evenement.target.closest('.repere-carte,.mappemonde-commandes')) return;
+    const boite=cadre.getBoundingClientRect();
+    zoomeVers(zoom*2,evenement.clientX-boite.left,evenement.clientY-boite.top);
+  });
+  // Un pointeur déplace la carte, deux pointeurs la pincent ; le clic qui suit
+  // un vrai déplacement est annulé pour ne pas ouvrir la fiche par mégarde.
+  const pointeurs=new Map();
+  let ecartPrecedent=0, distanceParcourue=0;
+  function deplace(evenement) {
+    const precedent=pointeurs.get(evenement.pointerId);
+    if(!precedent) return;
+    pointeurs.set(evenement.pointerId,{x:evenement.clientX,y:evenement.clientY});
+    if(pointeurs.size>=2) {
+      const [premier,second]=[...pointeurs.values()];
+      const ecart=Math.hypot(premier.x-second.x,premier.y-second.y);
+      const boite=cadre.getBoundingClientRect();
+      if(ecartPrecedent) {
+        zoomeVers(zoom*ecart/ecartPrecedent,(premier.x+second.x)/2-boite.left,(premier.y+second.y)/2-boite.top);
+      }
+      ecartPrecedent=ecart;
+      return;
+    }
+    const ecartX=evenement.clientX-precedent.x, ecartY=evenement.clientY-precedent.y;
+    distanceParcourue+=Math.abs(ecartX)+Math.abs(ecartY);
+    decalageX+=ecartX;
+    decalageY+=ecartY;
+    applique();
+  }
+  function relache(evenement) {
+    pointeurs.delete(evenement.pointerId);
+    ecartPrecedent=0;
+    if(pointeurs.size) return;
+    cadre.dataset.deplace=distanceParcourue>6?'true':'';
+    distanceParcourue=0;
+    delete cadre.dataset.glisse;
+    window.removeEventListener('pointermove',deplace);
+    window.removeEventListener('pointerup',relache);
+    window.removeEventListener('pointercancel',relache);
+  }
+  cadre.addEventListener('pointerdown',evenement=>{
+    if(evenement.button!==0||evenement.target.closest('.mappemonde-commandes')) return;
+    pointeurs.set(evenement.pointerId,{x:evenement.clientX,y:evenement.clientY});
+    cadre.dataset.glisse='true';
+    window.addEventListener('pointermove',deplace);
+    window.addEventListener('pointerup',relache);
+    window.addEventListener('pointercancel',relache);
+  });
+  cadre.addEventListener('dragstart',evenement=>evenement.preventDefault());
+  cadre.addEventListener('click',evenement=>{
+    if(cadre.dataset.deplace==='true') { evenement.preventDefault(); cadre.dataset.deplace=''; }
+  },true);
+  cadre.addEventListener('keydown',evenement=>{
+    const pas=48;
+    const deplacements={ArrowLeft:[pas,0],ArrowRight:[-pas,0],ArrowUp:[0,pas],ArrowDown:[0,-pas]};
+    if(deplacements[evenement.key]) {
+      decalageX+=deplacements[evenement.key][0];
+      decalageY+=deplacements[evenement.key][1];
+    } else if(evenement.key==='+'||evenement.key==='=') {
+      zoomeVers(zoom*1.5,...centreDuCadre());
+    } else if(evenement.key==='-') {
+      zoomeVers(zoom/1.5,...centreDuCadre());
+    } else if(evenement.key==='0') {
+      zoom=1; decalageX=0; decalageY=0;
+    } else {
+      return;
+    }
+    evenement.preventDefault();
+    applique();
+  });
+  cadre.querySelectorAll('[data-zoom]').forEach(bouton=>bouton.addEventListener('click',()=>{
+    if(bouton.dataset.zoom==='avant') zoomeVers(zoom*1.5,...centreDuCadre());
+    else if(bouton.dataset.zoom==='arriere') zoomeVers(zoom/1.5,...centreDuCadre());
+    else { zoom=1; decalageX=0; decalageY=0; applique(); }
+  }));
+  // Un repère atteint au clavier se ramène dans le cadre sans changer l'échelle.
+  cadre.querySelectorAll('.repere-carte').forEach(repere=>repere.addEventListener('focus',()=>{
+    const boite=cadre.getBoundingClientRect(), point=repere.getBoundingClientRect();
+    const dansLeCadre=point.left>=boite.left&&point.right<=boite.right
+      &&point.top>=boite.top&&point.bottom<=boite.bottom;
+    if(!dansLeCadre) centreSur(Number(repere.dataset.x),Number(repere.dataset.y),zoom);
+  }));
+  document.querySelectorAll('[data-viser-carte]').forEach(bouton=>bouton.addEventListener('click',()=>{
+    centreSur(Number(bouton.dataset.x),Number(bouton.dataset.y),Math.max(zoom,6));
+    surligne(bouton.dataset.slug,bouton.dataset.x);
+    cadre.scrollIntoView({block:'center',behavior:'smooth'});
+  }));
+  // Une fiche renvoie ici par « carte.html#lieu-<slug> » : la carte s'y pose.
+  function suitAncre() {
+    const slug=(location.hash.match(/^#lieu-(.+)$/)||[])[1];
+    if(!slug) return;
+    const repere=cadre.querySelector(`.repere-carte[data-slug="${CSS.escape(slug)}"]`);
+    if(!repere) return;
+    centreSur(Number(repere.dataset.x),Number(repere.dataset.y),Math.max(zoom,6));
+    surligne(slug,repere.dataset.x);
+  }
+  window.addEventListener('hashchange',suitAncre);
+  window.addEventListener('resize',applique);
+  applique();
+  suitAncre();
+});

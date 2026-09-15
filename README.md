@@ -73,6 +73,7 @@ Le hook exécute `uchronies-verifier` sur l’ensemble du corpus. Lancez
 | Page | Chemin | Contenu |
 | --- | --- | --- |
 | Accueil | `index.html` | Canon, dernières publications, parcours, carte et frise, catalogue intégral filtrable |
+| Carte | `carte.html` | Mappemonde grossissable et déplaçable des lieux de divergence, index des lieux, filtres et frise |
 | Fiche | `scenarios/<classe>-<numero>.html` | Couche éditoriale, sommaire du scénario, texte, scénarios apparentés |
 | Parcours | `parcours/<id>.html` | Un cycle narratif numéroté ou un miroir de scénarios |
 | Personnage | `personnages/<slug>.html` | Portrait, identité, dates, liens externes, notice, scénarios où le personnage apparaît et incarnations qu'il inspire |
@@ -96,6 +97,27 @@ Chaque parcours est déclaré séparément dans son dossier `parcours/<id>/`.
 L'accueil distingue visuellement les cycles, qui se lisent dans un ordre
 narratif, et les miroirs, qui mettent des scénarios en regard sans former une
 suite.
+
+La page `carte.html` déploie la mappemonde de l'accueil en plein format. La
+scène se grossit à la molette, au pincement, au double-clic ou par les boutons,
+se déplace au glisser et aux flèches du clavier, et revient à la vue entière par
+« Vue entière » ou la touche `0`. Les repères gardent leur taille à l'écran quel
+que soit le grossissement ; chacun ouvre sa fiche et affiche son intitulé au
+survol. L'index des lieux, à droite, recentre la carte sur un lieu d'un clic, et
+la barre de filtres — recherche, personnage, facettes Niveau et Période — ainsi
+que la frise filtrent en même temps les points et l'index. La ligne de faits
+d'une fiche géolocalisée renvoie ici par `carte.html#lieu-<slug>`, ancre que la
+carte suit pour se poser sur le lieu concerné. Seules les fiches portant
+`lieux_divergence` y figurent.
+
+Le trait de côte s'affine avec le grossissement. Le 1:110m, intégré à la page,
+porte la vue d'ensemble ; au-delà de ×3 la carte charge `assets/carte/monde-50m.svg`
+et au-delà de ×8 `assets/carte/monde-10m.svg`, publiés par le générateur depuis
+les GeoJSON Natural Earth de `donnees/`. Chaque fond est élagué par
+Douglas-Peucker sous le pixel du grossissement maximal, ce qui ramène le 1:10m de
+6,4 Mo à 1,4 Mo, et n'est réencodé qu'après un changement de source ou de réglage.
+Si le chargement échoue — page ouverte en `file://`, réseau coupé — la carte
+reste au 1:110m sans rien perdre de ses fonctions.
 
 La page `atelier.html` est accessible depuis la navigation et le pied de page
 de toutes les pages. Elle montre les fiches à reprendre, puis l'index des

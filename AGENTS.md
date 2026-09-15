@@ -14,7 +14,12 @@ directory may contain `sources.md` for its bibliography, and a `video-intro.webm
 `uchronies-generer` reads that content and produces the static site: an
 editorial home page (`index.html`), one page per scenario
 (`scenarios/<classe>-<numero>.html`), one per editorial parcours or structural
-motif (`parcours/<id>.html`), and `atelier.html`, linked from every page. Les
+motif (`parcours/<id>.html`), `carte.html` — the zoomable, pannable world map
+of every `lieux_divergence`, with its place index, filters and timeline — and
+`atelier.html`, linked from every page. The map's coastline sharpens with the
+zoom: `donnees/` holds the Natural Earth land outlines at 1:110m, 1:50m and
+1:10m, the first inlined in the pages, the other two published as
+`assets/carte/monde-<echelle>.svg` and fetched on demand. Les
 anciennes URL de collections peuvent être conservées comme redirections vers un
 parcours. There is
 a single output: the production tools ship with the site. Each fiche's

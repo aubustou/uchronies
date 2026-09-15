@@ -130,6 +130,39 @@ code { background:var(--code); padding:2px 6px; border-radius:4px; font-size:0.9
 .reperes-carte { position:absolute; inset:0; pointer-events:none; }
 .repere-carte { position:absolute; width:12px; height:12px; transform:translate(-50%,-50%) translate(var(--decalage-x),var(--decalage-y)); border:2px solid var(--panneau); border-radius:50%; background:var(--accent); box-shadow:0 1px 4px var(--ombre); pointer-events:auto; }
 .repere-carte:hover, .repere-carte:focus-visible { outline:2px solid var(--texte); outline-offset:3px; z-index:1; }
+/* Page Carte : mappemonde grossissable et index des lieux */
+.carte-page { display:grid; grid-template-columns:minmax(0,1fr) minmax(250px,330px); gap:22px; margin-top:26px; align-items:start; }
+.panneau-carte { padding:16px 16px 14px; }
+.panneau-frise { margin-top:22px; }
+.mappemonde-note { margin:12px 0 0; font-size:0.82rem; }
+.mappemonde-zoom { position:relative; overflow:hidden; width:100%; aspect-ratio:2/1; background:var(--champ); border:1px solid var(--bordure-forte); border-radius:8px; cursor:grab; touch-action:none; user-select:none; }
+.mappemonde-zoom[data-glisse="true"] { cursor:grabbing; }
+.mappemonde-zoom:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.mappemonde-scene { position:absolute; inset:0; transform-origin:0 0; will-change:transform; }
+.mappemonde-fonds { position:absolute; inset:0; }
+.mappemonde-fonds .fond-mappemonde { position:absolute; inset:0; }
+.mappemonde-zoom .terre, .mappemonde-zoom .graticule { vector-effect:non-scaling-stroke; }
+.mappemonde-zoom .repere-carte { width:14px; height:14px; transform:translate(-50%,-50%) translate(calc(var(--decalage-x) * var(--contre-zoom,1)),calc(var(--decalage-y) * var(--contre-zoom,1))) scale(var(--contre-zoom,1)); }
+.mappemonde-zoom .repere-carte::after { content:attr(data-etiquette); position:absolute; left:50%; bottom:calc(100% + 7px); transform:translateX(-50%); max-width:32ch; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; background:var(--panneau); color:var(--texte); border:1px solid var(--bordure-forte); border-radius:6px; padding:4px 9px; font:600 0.78rem system-ui,sans-serif; opacity:0; pointer-events:none; }
+.mappemonde-zoom .repere-carte:hover::after, .mappemonde-zoom .repere-carte:focus-visible::after { opacity:1; }
+.mappemonde-zoom .repere-carte:hover, .mappemonde-zoom .repere-carte:focus-visible { z-index:3; }
+.repere-vise { background:var(--accent-clair); outline:3px solid var(--accent); outline-offset:3px; z-index:2; }
+.mappemonde-commandes { position:absolute; top:12px; right:12px; display:flex; flex-direction:column; gap:6px; align-items:stretch; }
+.mappemonde-bouton { background:var(--panneau); color:var(--texte); border:1px solid var(--bordure-forte); border-radius:7px; padding:6px 0; cursor:pointer; font:700 0.95rem system-ui,sans-serif; }
+.mappemonde-bouton-large { padding:6px 10px; font-size:0.78rem; }
+.mappemonde-bouton:hover { border-color:var(--accent); color:var(--accent); }
+.mappemonde-echelle { position:absolute; left:12px; bottom:12px; background:var(--panneau); border:1px solid var(--bordure); border-radius:6px; padding:3px 9px; color:var(--doux); font:700 0.75rem system-ui,sans-serif; }
+.panneau-lieux { position:sticky; top:16px; max-height:min(74vh,760px); overflow:auto; padding:18px 20px; }
+.liste-lieux { list-style:none; margin:10px 0 0; padding:0; }
+.lieu-entree { display:grid; gap:3px; padding:11px 0; border-top:1px solid var(--bordure); }
+.lieu-entree:first-child { border-top:0; }
+.lieu-viser { justify-self:start; background:transparent; border:0; padding:0; color:var(--accent); cursor:pointer; text-align:left; font:700 0.72rem system-ui,sans-serif; letter-spacing:0.1em; text-transform:uppercase; }
+.lieu-viser:hover { color:var(--accent-clair); text-decoration:underline; }
+.lieu-fiche { color:var(--texte); text-decoration:none; font:400 1.02rem/1.3 Georgia,serif; }
+.lieu-fiche:hover { color:var(--accent); }
+.lieu-date { color:var(--sourdine); font:0.78rem system-ui,sans-serif; }
+.fait-carte { white-space:nowrap; font-size:0.9em; }
+
 .frise-echelle { margin:20px 0 -4px; color:var(--sourdine); font:0.82rem system-ui,sans-serif; }
 .frise-controles { display:grid; grid-template-columns:1fr 1fr auto; gap:16px; align-items:end; margin-top:20px; }
 .frise-controle { display:grid; gap:5px; color:var(--doux); font:0.85rem system-ui,sans-serif; }
@@ -280,6 +313,8 @@ a.puce:hover { border-color:var(--accent); color:var(--texte); }
   .fiche-tete, .fiche-corps, .personnage-tete { grid-template-columns:1fr; gap:32px; }
   .sommaire { position:static; }
   .grille-outils, .grille-diagnostics { grid-template-columns:1fr; }
+  .carte-page { grid-template-columns:1fr; }
+  .panneau-lieux { position:static; max-height:420px; }
 }
 
 @media (max-width:620px) {
@@ -293,6 +328,7 @@ a.puce:hover { border-color:var(--accent); color:var(--texte); }
   .vedette-visuel { aspect-ratio:5/4; min-height:0; }
   .outils { align-items:stretch; flex-direction:column; }
   .frise-controles { grid-template-columns:1fr; }
+  .mappemonde-zoom { aspect-ratio:auto; height:58vh; min-height:320px; }
   .editorial-colonnes { grid-template-columns:1fr; }
   .chiffres { gap:20px; flex-wrap:wrap; }
   .filtre { white-space:normal; }

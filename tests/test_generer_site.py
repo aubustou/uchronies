@@ -40,6 +40,7 @@ from uchronies.site import (
     periode_filtre,
     position_logarithmique_frise,
     rend_markdown,
+    simplifie_anneau,
     trouve_dossiers_sans_fiche,
     url_site,
     verifie_fiche,
@@ -142,6 +143,32 @@ liens:
         self.carte_monde.parent.mkdir(parents=True)
         self.carte_monde.write_text(
             json.dumps({"features": [{"geometry": {"coordinates": [[[0, 0], [1, 0], [0, 1], [0, 0]]]}}]}),
+            encoding="utf-8",
+        )
+        # Les fonds détaillés publiés à part : le 1:50m en polygones, le 1:10m en
+        # multipolygone, avec un îlot sous le seuil de visibilité.
+        (self.carte_monde.parent / "ne_50m_land.geojson").write_text(
+            json.dumps(
+                {"features": [{"geometry": {"type": "Polygon", "coordinates": [[[0, 0], [4, 0], [0, 4], [0, 0]]]}}]}
+            ),
+            encoding="utf-8",
+        )
+        (self.carte_monde.parent / "ne_10m_land.geojson").write_text(
+            json.dumps(
+                {
+                    "features": [
+                        {
+                            "geometry": {
+                                "type": "MultiPolygon",
+                                "coordinates": [
+                                    [[[0, 0], [4, 0], [2, 2], [0, 4], [0, 0]]],
+                                    [[[20, 20], [20.001, 20], [20, 20.001], [20, 20]]],
+                                ],
+                            }
+                        }
+                    ]
+                }
+            ),
             encoding="utf-8",
         )
         classe = self.source / "01 - Antiquité"
@@ -1340,12 +1367,89 @@ liens:
         self.assertIn("function appliqueFiltresCarte()", script)
         self.assertIn("repere.hidden=!correspondAuxFiltres(repere,repere.dataset.recherche)", script)
 
+    def test_la_page_carte_rassemble_les_lieux_dans_une_mappemonde_zoomable(self) -> None:
+        """La carte plein format porte ses repères, son index de lieux et ses filtres."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            carte = (sortie / "carte.html").read_text(encoding="utf-8")
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            script = (sortie / "assets" / "app.js").read_text(encoding="utf-8")
+
+        self.assertIn("data-carte-zoomable", carte)
+        self.assertIn('class="repere-carte"', carte)
+        self.assertIn('data-x="0.512499"', carte)
+        self.assertIn('class="lieu-entree"', carte)
+        self.assertIn("data-viser-carte", carte)
+        self.assertIn(">Alésia</button>", carte)
+        self.assertIn('href="scenarios/01-100.html"', carte)
+        # La frise et les facettes filtrent la carte comme elles filtrent le catalogue.
+        self.assertIn('id="frise-debut"', carte)
+        self.assertIn("scénario(s) sur la carte", carte)
+        self.assertIn('<a href="carte.html" aria-current="page">Carte</a>', carte)
+        self.assertIn('<a href="carte.html">Ouvrir la carte zoomable</a>', accueil)
+        self.assertIn('href="../carte.html#lieu-01-100"', fiche)
+        self.assertIn("document.querySelectorAll('[data-carte-zoomable]')", script)
+        self.assertIn("entree.hidden=!correspondAuxFiltres(entree,entree.dataset.recherche)", script)
+
+    def test_la_page_carte_ecarte_les_fiches_sans_coordonnees(self) -> None:
+        """Seules les fiches géolocalisées peuplent la carte et son index."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            carte = (sortie / "carte.html").read_text(encoding="utf-8")
+
+        self.assertEqual(carte.count('class="repere-carte"'), 1)
+        self.assertEqual(carte.count('class="lieu-entree"'), 1)
+        self.assertNotIn("01-101.html", carte)
+        self.assertIn("<strong>3</strong>fiches sans coordonnées", carte)
+
     def test_la_mappemonde_utilise_les_contours_natural_earth(self) -> None:
         """Le fond cartographique contient les vrais contours terrestres."""
         fond = fond_mappemonde_vers_svg(self.carte_monde)
 
         self.assertIn('viewBox="0 0 1000 500"', fond)
         self.assertEqual(fond.count('class="terre"'), 1)
+
+    def test_les_fonds_detailles_sont_publies_a_part_et_declares_par_la_carte(self) -> None:
+        """Le 1:50m et le 1:10m sont trop lourds pour la page : elle les charge à la demande."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            carte = (sortie / "carte.html").read_text(encoding="utf-8")
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            script = (sortie / "assets" / "app.js").read_text(encoding="utf-8")
+            fond_50m = (sortie / "assets" / "carte" / "monde-50m.svg").read_text(encoding="utf-8")
+            fond_10m = (sortie / "assets" / "carte" / "monde-10m.svg").read_text(encoding="utf-8")
+            empreinte = re.search(r'data-fond50m="assets/carte/monde-50m\.svg\?v=([0-9a-f]{12})"', carte)
+
+            # Une seconde génération réemploie les fonds déjà encodés.
+            horodatage = (sortie / "assets" / "carte" / "monde-10m.svg").stat().st_mtime_ns
+            self.genere(sortie)
+            reemploi = (sortie / "assets" / "carte" / "monde-10m.svg").stat().st_mtime_ns
+
+        self.assertIsNotNone(empreinte)
+        self.assertRegex(carte, r'data-fond10m="assets/carte/monde-10m\.svg\?v=[0-9a-f]{12}"')
+        self.assertIn('viewBox="0 0 1000 500"', fond_50m)
+        self.assertEqual(fond_50m.count('class="terre"'), 1)
+        # Le multipolygone donne ses deux anneaux, mais l'îlot invisible est écarté.
+        self.assertEqual(fond_10m.count('class="terre"'), 1)
+        self.assertEqual(horodatage, reemploi)
+        self.assertIn("dataset.fond50m", script)
+        self.assertIn("fetch(fond.url)", script)
+        # L'accueil garde sa mappemonde 1:110m intégrée, sans fond détaillé.
+        self.assertNotIn("assets/carte/", accueil)
+
+    def test_l_elagage_des_contours_retire_les_points_invisibles(self) -> None:
+        """Douglas-Peucker garde les sommets et laisse tomber les points alignés."""
+        anneau = [(0.0, 0.0), (1.0, 0.001), (2.0, 0.0), (2.0, 2.0), (0.0, 0.0)]
+
+        elague = simplifie_anneau(anneau, 0.05)
+        intact = simplifie_anneau(anneau, 0.0)
+
+        self.assertEqual(elague, [(0.0, 0.0), (2.0, 0.0), (2.0, 2.0), (0.0, 0.0)])
+        self.assertEqual(intact, anneau)
 
     def test_la_validation_rejette_les_champs_hors_schema(self) -> None:
         """La vérification CI refuse une fiche non conforme au schéma."""
