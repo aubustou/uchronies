@@ -1,0 +1,40 @@
+schema_version: 2
+numero: '345'
+slug: bacon-se-corrige
+titre: Bacon se corrige
+resume: >-
+  En 1668, une édition catholique corrigée de Bacon satisfait enfin les
+  censeurs romains et installe une tradition expérimentale dans les
+  institutions d’enseignement catholiques.
+date_divergence: '1668'
+precision_date: annee
+lieux_divergence:
+  - nom: Rome
+    latitude: 41.9028
+    longitude: 12.4964
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1668, après que le De dignitate et augmentis scientiarum de Francis Bacon est déclaré acceptable seulement après correction par l’Index romain, une édition révisée satisfaisant les censeurs est effectivement produite et devient une version catholique autorisée de l’œuvre baconienne.
+notes_conception: |-
+  C’est probablement la bifurcation la plus élégante : l’Index disait réellement donec corrigatur. Il suffit donc que quelqu’un fasse le travail. Explorer une tradition expérimentale baconienne dans les institutions catholiques et la possibilité que l’opposition « science expérimentale contre scolastique » soit beaucoup moins nette.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - religieuse
+    - scientifique
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

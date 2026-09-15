@@ -1,0 +1,39 @@
+schema_version: 2
+numero: '346'
+slug: montaigne-nest-pas-interdit
+titre: Montaigne n’est pas interdit
+resume: >-
+  En 1676, Rome encadre les Essais de Montaigne par des annotations plutôt que
+  de les interdire : les catholiques français peuvent publiquement se réclamer
+  de son scepticisme pratique.
+date_divergence: '1676'
+precision_date: annee
+lieux_divergence:
+  - nom: Rome
+    latitude: 41.9028
+    longitude: 12.4964
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1676, à Rome, les consulteurs chargés des Essais de Michel de Montaigne estiment que leur scepticisme peut être encadré par des annotations doctrinales et renoncent à inscrire l’ouvrage à l’Index, contrairement à la décision historique.
+notes_conception: |-
+  Ne pas exagérer l’effet immédiat : Montaigne est déjà lu. Le changement doit porter sur qui peut se réclamer de lui. Professeurs, ecclésiastiques et moralistes catholiques peuvent intégrer son scepticisme pratique, ce qui donne peut-être une tradition catholique française moins crispée devant le doute.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - religieuse
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
