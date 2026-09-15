@@ -1,0 +1,12 @@
+schema_version: 1
+slug: eugene-chavant
+nom: Eugène Chavant
+fictif: false
+nom_de_tri: Chavant, Eugène
+qualite: Résistant, chef civil du maquis du Vercors
+naissance: '1894-02-12'
+mort: '1969-01-28'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Eugène_Chavant
+alias:
+- Clément

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: henry-maitland-wilson
+nom: Henry Maitland Wilson
+fictif: false
+nom_de_tri: Wilson, Henry Maitland
+qualite: Commandant suprême allié en Méditerranée en 1944
+naissance: '1881-09-05'
+mort: '1964-12-31'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Henry_Maitland_Wilson
+alias:
+- Jumbo

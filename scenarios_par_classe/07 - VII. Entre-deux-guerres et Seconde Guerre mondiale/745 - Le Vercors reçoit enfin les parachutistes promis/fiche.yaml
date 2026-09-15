@@ -2,24 +2,81 @@ schema_version: 2
 numero: '745'
 slug: le-vercors-recoit-enfin-les-parachutistes-promis
 titre: Le Vercors reçoit enfin les parachutistes promis
-resume: En juillet 1944, les Alliés décident réellement d’envoyer une brigade aéroportée soutenir le maquis du Vercors. Le plateau devient une tête de pont alliée au cœur des Alpes.
-date_divergence: 1944-07
-precision_date: mois
+resume: Le 7 juillet 1944, Wilson engage une brigade britannique et un ravitaillement aérien durable pour sauver
+  le Vercors. Le plateau tient, puis refuse le désarmement avant de négocier en 1945 sa réintégration administrative
+  et la réparation des dommages du siège.
+date_divergence: '1944-07-07'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'En juillet 1944, les Alliés décident réellement d’envoyer une brigade aéroportée soutenir le maquis du Vercors. Le plateau devient une tête de pont alliée au cœur des Alpes.
+premisse_complete: 'À Alger, le 7 juillet 1944, Henry Maitland Wilson autorise l’insertion échelonnée de la 2e brigade
+  parachutiste indépendante britannique dans le Vercors et réserve les moyens de son ravitaillement pour six semaines,
+  au détriment de l’Italie et du dispositif aéroporté de Provence. Le commandement franco-britannique conserve le
+  centre du massif malgré les pertes et la destruction de villages périphériques. Ses sorties menacent les communications
+  de Grenoble et de Valence sans permettre de conquérir ces villes avant l’avance alliée venue du sud.
 
 
-  Grenoble et Valence sont menacées plusieurs semaines avant le débarquement de Provence. Le Vercors libéré se constitue en gouvernement provisoire montagnard, dominé par des résistants qui refusent ensuite de rendre leurs armes à Paris.'
+  Le siège fait naître sous Eugène Chavant un gouvernement provisoire montagnard qui administre les réquisitions
+  et les secours. Après la jonction alliée, il refuse de remettre collectivement les armes sans garanties sur les
+  indemnités et la représentation du massif. François Huet défend l’intégration militaire, tandis qu’Yves Farge
+  négocie le retour de l’autorité républicaine. Le compromis fictif de Die, signé le 18 juin 1945, liquide le gouvernement
+  montagnard, organise le désarmement et conserve des procédures communes de réparation. Au 14 juillet 1964, le
+  Vercors appartient pleinement à la République ; sa coopération entre communes et départements et ses archives
+  perpétuent une victoire disputée, sans autonomie souveraine ni armée locale.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - militaire
+  - politique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - ambigue
+  - tragique
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Alger — décision du quartier général allié (repère urbain)
+  latitude: 36.7761
+  longitude: 3.06
+editorial:
+  question_centrale: Une résistance victorieuse peut-elle conserver ses armes pour obliger l’État à honorer les
+    dettes de la Libération ?
+  singularite: Le sauvetage militaire du Vercors devient une querelle de souveraineté réglée par les reçus, les
+    indemnités et un désarmement négocié, dont les effets se suivent jusqu’en 1964.
+  conflit_structurant: La légitimité acquise au combat et les créances des habitants affrontent le retour d’un commandement
+    national unique ; les communes contestent aussi le pouvoir des anciens maquisards.
+  motifs:
+  - centre-contre-peripherie
+  - victoire-empoisonnee
+entites:
+  personnages:
+  - henry-maitland-wilson
+  - eugene-chavant
+  - francois-huet
+  - yves-farge
+  - karl-pflaum
+  - pierre-dalloz
+  - alain-le-ray
+  - antonin-richaud
+  - rosalie-jouve
+  - emile-soubeyran
+  - baptiste-achard
+  personnages_libres:
+  - Séraphin Borel
+  organisations:
+  - Maquis du Vercors
+  - 2e brigade parachutiste indépendante britannique
+  - Gouvernement provisoire de la République française
+  - Gouvernement provisoire montagnard du Vercors
+  - 157e division de réserve allemande

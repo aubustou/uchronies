@@ -1,0 +1,10 @@
+schema_version: 1
+slug: karl-pflaum
+nom: Karl Pflaum
+fictif: false
+nom_de_tri: Pflaum, Karl
+qualite: Général allemand commandant la 157e division de réserve
+naissance: '1890-11-17'
+mort: '1957-12-19'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Karl_Pflaum
