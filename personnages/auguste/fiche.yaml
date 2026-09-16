@@ -1,0 +1,12 @@
+schema_version: 1
+slug: auguste
+nom: Auguste
+fictif: false
+qualite: Premier empereur romain, au pouvoir de 27 av. J.-C. à 14 apr. J.-C.
+alias:
+- Octave
+- Octavien
+naissance: -0063-09-23
+mort: '0014-08-19'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Auguste
