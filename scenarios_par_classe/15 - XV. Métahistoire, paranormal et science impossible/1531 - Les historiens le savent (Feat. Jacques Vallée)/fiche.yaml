@@ -1,0 +1,96 @@
+schema_version: 2
+numero: '1531'
+slug: les-historiens-le-savent-feat-jacques-vallee
+titre: Les historiens le savent (Feat. Jacques Vallée)
+resume: >-
+  Une civilisation nord-africaine préhistorique a laissé des pyramides
+  électriques, mais un phénomène non humain rend depuis toujours ses traces
+  impossibles à assembler en preuve. Gims devient l’un de ses vecteurs les plus
+  efficaces : il livre du vrai sous une forme qui garantit son rejet.
+date_divergence: '-12000'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  À partir d’environ 12 000 av. J.-C., une civilisation technologiquement
+  avancée se développe en Afrique du Nord et dans la vallée du Nil, maîtrise
+  notamment l’électricité et transmet une partie de ses connaissances aux
+  cultures qui donneront plus tard naissance à l’Égypte et au royaume de Koush.
+
+  Cette civilisation ne disparaît toutefois pas seulement sous l’effet des
+  changements climatiques : elle entre en contact avec un phénomène non humain,
+  présent sur Terre depuis une époque indéterminée, capable d’influencer les
+  perceptions, les croyances et la transmission de l’information. Pendant les
+  millénaires suivants, ce phénomène empêche systématiquement l’humanité de
+  reconstruire une image cohérente de la civilisation perdue. Il produit des
+  témoignages contradictoires, déplace ou altère certaines preuves et apparaît
+  successivement sous les formes culturelles de dieux, d’esprits, de fées,
+  d’anges puis d’objets volants non identifiés.
+
+  Au XXIe siècle, l’étude conjointe de plusieurs anomalies archéologiques révèle
+  que certaines grandes pyramides ont réellement appartenu à un système électrique
+  hérité. L’incohérence même des traces de cette civilisation a pourtant été
+  délibérément entretenue par une intelligence qui continue d’agir sur la manière
+  dont les hommes reconstruisent leur passé.
+notes_conception: |-
+  ## Le système de contrôle, sans solution
+
+  Reprendre l’idée valléenne d’un système de contrôle sans jamais résoudre sa
+  nature. Le phénomène n’est pas nécessairement extraterrestre et ne devient pas
+  un adversaire identifiable. Sa fonction est de maintenir une zone d’incertitude :
+  assez de preuves pour nourrir mythes et spéculations, jamais assez pour établir
+  une démonstration stable.
+
+  ## L’incohérence comme technique
+
+  La distinction avec l’Autotune Remix doit être nette : là-bas les traces sont
+  rares parce que le temps les a détruites ; ici elles sont incohérentes parce que
+  quelque chose les travaille. Une datation capitale obtient un résultat
+  impossible puis devient irréplicable. Un objet authentique apparaît parmi des
+  faux. Une inscription exacte porte une anomalie absurde. Des traditions lointaines
+  concordent sur un point et deviennent incompatibles sur tout le reste.
+
+  Le phénomène n’a pas besoin d’empêcher les découvertes ; il lui suffit
+  d’empêcher leur agrégation en récit crédible. Gims est lui-même une manifestation
+  exemplaire du procédé : une information peut-être vraie arrive par un canal qui
+  garantit son association à des affirmations extravagantes et son rejet global.
+
+  ## La découverte qui déplace la question
+
+  Ne pas expliquer la finalité du phénomène. Il peut protéger l’humanité,
+  contraindre sa trajectoire, étudier ses réactions ou poursuivre un but étranger
+  aux catégories humaines. Dans un site scellé depuis des millénaires, les
+  chercheurs découvrent à la fois un dispositif électrique préhistorique et la
+  représentation précise d’une manifestation observée à l’époque contemporaine.
+  Il devient alors impossible de revenir à l’explication précédente, sans qu’une
+  explication définitive ne soit donnée.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - culturelle
+    - religieuse
+  tonalites:
+    - ambigue
+    - epique
+entites:
+  personnages:
+    - gims
+    - jacques-vallee
+relations:
+  variantes:
+    - les-historiens-le-savent
+  scenarios_apparentes: []
+apport_original: >-
+  Une théorie du contrôle devient une histoire des preuves elles-mêmes : le
+  phénomène ne cache pas le passé, il organise l’échec de toute tentative pour
+  en faire une connaissance stable.

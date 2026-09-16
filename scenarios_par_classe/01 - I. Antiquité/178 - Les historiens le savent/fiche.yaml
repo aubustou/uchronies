@@ -93,10 +93,11 @@ editorial:
     - gardiens-de-continuite
     - les-savoirs-que-personne-ne-lisait
 entites:
+  personnages:
+    - gims
   personnages_libres:
     - Ptolémée II Philadelphe
     - Ctésibios d’Alexandrie
-    - Gims
   organisations:
     - Musée d’Alexandrie
     - Bibliothèque d’Alexandrie

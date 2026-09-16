@@ -1,0 +1,18 @@
+id: les-savoirs-interdits-de-maitre-gims
+type: miroir
+titre: Les savoirs interdits de Maître Gims
+question: Pourquoi une vérité sur l’Antiquité peut-elle rester inaudible, même lorsqu’elle est dite à voix haute ?
+resume: >-
+  Quatre réponses à une même phrase embarrassante : le savoir est trop faible,
+  détruit par le monde matériel, rendu incohérent par un phénomène ou activement
+  noyé dans le faux par des humains.
+niveau_editorial: atelier
+membres:
+  - scenario: les-historiens-le-savent
+    role: Une électrochimie antique modeste a survécu, sans jamais devenir la centrale rêvée par les mythes.
+  - scenario: les-historiens-le-savent-autotune-remix
+    role: Le climat, le temps et les récupérateurs ont défait la preuve d’une civilisation électrique ancienne.
+  - scenario: les-historiens-le-savent-feat-jacques-vallee
+    role: Un phénomène non humain maintient les indices dans une incohérence calculée.
+  - scenario: les-historiens-le-savent-bergier-remaster
+    role: Des humains rendent la vérité indiscernable du délire pour mieux la garder secrète.

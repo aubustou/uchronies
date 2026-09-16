@@ -691,6 +691,7 @@ membres:
     def test_les_dates_de_divergence_sont_rendues_en_francais(self) -> None:
         """La fiche affiche une date lisible plutôt que la valeur ISO stockée."""
         self.assertEqual(libelle_date_divergence("-0052", "annee"), "52 av. J.-C.")
+        self.assertEqual(libelle_date_divergence("-12000", "annee"), "12000 av. J.-C.")
         self.assertEqual(libelle_date_divergence("1794-05-07", "jour"), "7 mai 1794")
         self.assertEqual(libelle_date_divergence("1871-03-01", "jour"), "1er mars 1871")
         self.assertEqual(libelle_date_divergence("1940-06", "mois"), "juin 1940")
