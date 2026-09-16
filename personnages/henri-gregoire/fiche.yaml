@@ -1,0 +1,12 @@
+schema_version: 1
+slug: henri-gregoire
+nom: Henri Grégoire
+fictif: false
+nom_de_tri: Grégoire, Henri
+qualite: Prêtre, conventionnel et défenseur de l’universalisation du français
+alias:
+- Abbé Grégoire
+naissance: '1750-12-04'
+mort: '1831-05-28'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_Grégoire

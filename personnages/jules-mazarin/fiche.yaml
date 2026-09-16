@@ -1,0 +1,14 @@
+schema_version: 1
+slug: jules-mazarin
+nom: Jules Mazarin
+fictif: false
+nom_de_tri: Mazarin, Jules
+qualite: Cardinal et principal ministre de la monarchie française
+alias:
+- Mazarin
+- Cardinal Mazarin
+- Giulio Raimondo Mazzarino
+naissance: '1602-07-14'
+mort: '1661-03-09'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jules_Mazarin
