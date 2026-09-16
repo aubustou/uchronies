@@ -74,16 +74,17 @@ publication:
   statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-09-16'
 classement:
   classe: I
   periode: Antiquité
-  plausibilite: historique
+  plausibilite: speculative
   echelle: europeenne
   dominantes:
     - scientifique
     - culturelle
     - institutionnelle
-    - sociale
+    - economique
   tonalites:
     - ambigue
     - satirique
@@ -96,11 +97,15 @@ entites:
     - Ptolémée II Philadelphe
     - Ctésibios d’Alexandrie
     - Gims
+  organisations:
+    - Musée d’Alexandrie
+    - Bibliothèque d’Alexandrie
 relations:
   variantes: []
   scenarios_apparentes: []
 apport_original: >-
   Plutôt qu’une révolution industrielle déposée dans l’Antiquité, le scénario
-  suit l’histoire sociale d’un courant trop faible pour transformer l’économie,
-  mais assez réel pour survivre dans les recettes, les vitrines et les querelles
-  publiques.
+  suit une recette de courant trop faible pour transformer l’économie, mais
+  assez reproductible pour traverser les ateliers, les manuscrits et les
+  collections avant de devenir une querelle publique sur ce qu’une preuve
+  archéologique autorise réellement à croire.

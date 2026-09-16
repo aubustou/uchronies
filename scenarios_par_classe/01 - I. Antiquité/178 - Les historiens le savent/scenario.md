@@ -326,7 +326,7 @@ Il laisse aussi un vocabulaire tenace : morsure, bain, couple, série, doigts hu
 Ces mots sont mauvais pour expliquer l’électricité, excellents pour reconnaître un protocole à travers les siècles.
 Ils permettent à des lecteurs qui ignorent tout du phénomène de répéter malgré eux une expérience réelle.
 
-# IV. 476-1453 — Le savoir qui ne sait pas encore ce qu’il est
+# IV. 476-1000 — Le savoir qui ne sait pas encore ce qu’il est
 
 ## Des marges grecques, syriaques et arabes
 
@@ -399,7 +399,53 @@ La continuité devient ainsi une chose inégale.
 La différence entre ces deux situations sera longtemps cachée par les textes, qui donnent à l’Europe médiévale l’illusion flatteuse d’avoir toujours possédé ce qu’elle ne pouvait plus refaire.
 L’archéologie moderne devra réapprendre à mesurer ces silences autant que les survivances.
 
-# V. 1453-1800 — Le mot électrique arrive après la recette
+# V. 1000-1453 — Le retour des recettes sans la théorie
+
+## Les copies latines changent de mains
+
+À partir du XIe siècle, les contacts entre ports, cours et centres de traduction multiplient les occasions de lire des textes venus du grec ou de l’arabe.
+Dans cette branche, les vases mordants ne reviennent pas comme une invention oubliée que l’Europe redécouvrirait d’un seul geste.
+Ils réapparaissent sous la forme plus prosaïque de passages contradictoires, insérés dans des recueils de médecine, de minéralogie et d’arts mécaniques.
+Chaque traducteur comprend le terme qui lui manque avec les catégories de son propre métier.
+
+Un médecin lit une instruction sur les doigts humides comme une précaution contre l’irritation des humeurs.
+Un artisan y lit une condition de contact entre métal et bain.
+Un clerc y voit parfois la trace suspecte d’une vertu naturelle qui ne devrait pas être confondue avec un miracle.
+Personne ne dispose encore d’une langue commune pour faire travailler ces trois lectures ensemble.
+
+Les manuscrits latins déforment les diagrammes plus vite que les phrases.
+Un copiste inverse deux connexions ; un autre réduit une rangée de vases à une seule image emblématique ; un troisième transforme une note de sécurité en formule rituelle.
+Les praticiens qui réussissent le mieux sont ceux qui corrigent silencieusement le livre avec l’expérience de l’atelier.
+Ils sont rarement ceux dont la correction sera copiée à son tour.
+
+Cette économie de fragments limite les ambitions.
+Un appareil entretenu dans un atelier urbain peut encore cuivrer un petit relief ou procurer une sensation à un patient consentant.
+Il ne devient pas une marchandise fiable, parce que le client ne peut pas vérifier ce qu’il achète avant que le bain, les métaux et les raccords aient déjà été consommés.
+La réputation porte sur l’artisan ; le procédé ne se détache jamais entièrement de lui.
+
+## Ce que les corps autorisent à croire
+
+Les usages médicaux survivent plus difficilement encore que les usages décoratifs.
+Le souvenir romain du poisson torpille rend pensable qu’une sensation puisse engourdir ou stimuler ; il ne valide aucune promesse de guérison.
+Les praticiens sérieux observent des contractions et des douleurs ; les moins scrupuleux annoncent qu’ils vont rendre le mouvement à des membres paralysés.
+Les échecs, les brûlures et la peur des patients entretiennent une réputation ambivalente.
+
+Dans les écoles de médecine, les vases sont donc employés surtout comme objets de dispute.
+Ils permettent de demander si un effet visible doit être attribué au métal, au liquide, à la peau ou à une propriété cachée du corps.
+Cette question ne débouche pas sur une neurophysiologie médiévale.
+Elle contraint néanmoins certains lecteurs à décrire plus précisément ce qui est vu avant d’annoncer ce qui serait soigné.
+
+Les autorités religieuses n’ont aucune doctrine unifiée sur ces manipulations.
+Elles répriment les pratiques qui se donnent pour des prodiges ou qui promettent de commander la maladie par des mots secrets.
+Elles tolèrent plus volontiers un travail d’orfèvre dont le résultat est visible et dont la valeur reste commerciale.
+La frontière ne suit donc pas une opposition simple entre science et superstition, mais la capacité d’un atelier à rendre compte de ses gestes.
+
+À la veille de la prise de Constantinople, la tradition n’est ni perdue ni maîtresse de son avenir.
+Elle tient dans un nombre réduit de schémas, de coffrets et de souvenirs professionnels qui ne concordent jamais tout à fait.
+Cette médiocrité apparente est la condition même de sa survie : nul prince ne la juge assez puissante pour en faire un monopole, nul docteur assez sûre pour l’expulser de tous les livres.
+Le savoir demeure au bord de l’oubli parce qu’il n’a jamais prétendu en sortir.
+
+# VI. 1453-1690 — Le mot électrique arrive après la recette
 
 ## Des antiquaires sceptiques
 
@@ -413,6 +459,20 @@ Mais le rapprochement reste incertain.
 Les étincelles des cabinets européens sont bruyantes, lumineuses et momentanées ; les vases alexandrins sont silencieux, lents et humides.
 Beaucoup de savants admettent qu’ils produisent une « humeur métallique » sans accepter qu’elle appartienne à la même famille.
 
+# VII. 1690-1800 — Des expériences qui deviennent comparables
+
+## L’ambre, le poisson et le vase
+
+Les cabinets européens du XVIIIe siècle disposent enfin d’instruments qui rendent les phénomènes électriques publics et répétables.
+Les étincelles, les attractions et les décharges électrostatiques fascinent les spectateurs parce qu’elles sont instantanées.
+Les vases alexandrins continuent au contraire à travailler dans le silence d’un bain et ne produisent aucun effet à distance sans un montage coûteux.
+La ressemblance entre les deux familles de phénomènes reste donc une hypothèse, pas une évidence visuelle.
+
+Le rapprochement progresse par les expériences sur les animaux.
+Les médecins connaissent depuis l’Antiquité les engourdissements provoqués par les poissons torpilles, mais la tradition des vases ne leur a jamais donné de moyen clair d’en mesurer la force.
+Les expériences de la fin du siècle leur fournissent des muscles préparés, des contacts métalliques et une nouvelle attention aux conditions de l’essai.
+Le vieux vocabulaire de la morsure cesse alors d’être seulement pittoresque.
+
 La question change avec les recherches sur les grenouilles et les nerfs à la fin du XVIIIe siècle.
 Quand les expériences de Galvani font tressaillir un muscle préparé, les lecteurs retrouvent dans les manuscrits l’insistance bizarre sur les pattes et les doigts mouillés.
 Volta ne reçoit pas d’un coup une pile parfaite de l’Antiquité ; il trouve des descriptions imparfaites qui confirment une possibilité qu’il est en train de mesurer autrement.
@@ -422,7 +482,9 @@ Il reconnaît toutefois la logique de l’assemblage en série : les Anciens ava
 Ses propres appareils sont plus réguliers, plus faciles à comparer et théoriquement beaucoup plus féconds.
 La modernité électrique ne naît donc pas en Égypte ; elle hérite d’une note de bas de page dont elle peut enfin lire la formule.
 
-## La modernité fait mieux, puis doute davantage
+# VIII. 1800-1868 — La modernité fait mieux, puis doute davantage
+
+## Les objets deviennent trop petits pour le progrès
 
 Au XIXe siècle, les piles modernes, les télégraphes, les électroaimants et les machines dynamo relèguent rapidement les vases mordants au rang de précurseurs amusants.
 Les ingénieurs les jugent avec condescendance.
@@ -438,39 +500,24 @@ Un vase cassé ne devient pas une centrale parce qu’on le souhaite.
 Mais ils ne peuvent pas encore démontrer positivement la fonction du système alexandrin.
 Le débat attend les objets qui rendent la recette plus difficile à nier.
 
-## Des textes qui embarrassent
+## Les collections sans mode d’emploi
 
-Les antiquaires des XVIIe et XVIIIe siècles aiment les inventions auxquelles ils peuvent donner un inventeur célèbre.
-Le traité des vases mordants les déçoit.
-Il ne possède ni auteur incontestable, ni date assurée, ni grande machine représentable sur une gravure de salon.
+Les objets déposés dans les musées du XIXe siècle embarrassent justement parce que la modernité électrique les dépasse.
+Un ingénieur y reconnaît des métaux et un liquide possibles, mais ne voit pas de machine à alimenter.
+Un archéologue y voit un récipient ou un instrument cultuel, mais ne sait pas pourquoi certaines pièces portent des traces de dépôt inhabituelles.
+La collection conserve les indices séparément, sans encore savoir les relier.
+
+Les textes aggravent cette hésitation plutôt qu’ils ne la résolvent.
+Le traité des vases mordants n’a ni auteur incontestable, ni date parfaitement assurée, ni grande machine représentable sur une gravure de salon.
 Ses pages les plus précises ressemblent à une liste d’obligations ménagères : nettoyer, relier, compter, ne pas toucher.
+Cette banalité limite les lectures extravagantes sans suffire à établir une fonction.
 
-Cette banalité est exactement ce qui lui permet de résister aux lectures extravagantes.
-Un commentateur qui veut y voir une énergie cosmique doit expliquer pourquoi l’auteur se préoccupe tant du vinaigre tourné et des doigts humides.
-Un autre qui veut y voir une pure allégorie doit expliquer pourquoi plusieurs copies conservent les mêmes nombres de godets.
-Le texte ne prouve encore rien ; il limite déjà les histoires qu’on peut raconter sans contradiction.
-
-Les expériences de cabinet produisent une nouvelle confusion.
-Certains savants tentent de rapprocher les vases de l’ambre frotté et ne trouvent ni étincelle ni attraction visible.
-Ils concluent que le traité relève d’une autre famille de phénomènes, sans pouvoir dire laquelle.
-La séparation est conceptuellement maladroite, mais elle évite qu’une similitude superficielle transforme trop tôt les recettes antiques en légende fondatrice.
-
-Quand les physiologistes commencent à mesurer les contractions animales, les passages médicaux prennent un relief inattendu.
-Les éditeurs publient des notes où les vases alexandrins sont tantôt présentés comme un ancêtre de la pile, tantôt comme une superstition laborieuse.
-Cette hésitation traverse les académies françaises.
-Elle nourrit des démonstrations publiques où la grenouille sert à la fois d’objet d’étude et de machine à étonner.
-
-Volta lui-même n’a aucune raison de traiter les Anciens comme des ingénieurs incompris.
-Ses instruments dépassent les leurs parce qu’il dispose de disques mieux préparés, de contacts plus réguliers et d’un langage de mesure qui permet la comparaison.
-Il ne revendique pas une découverte héritée d’Alexandrie.
-Il reconnaît seulement qu’un problème longtemps décrit sans solution a reçu, chez lui, une forme calculable.
-
-Cette nuance ne survivra pas toujours aux vulgarisateurs.
-Ils aiment annoncer que tout était déjà là.
+Certains vulgarisateurs annoncent que tout était déjà là.
 Les meilleurs historiens répondent que « déjà là » peut désigner un effet, un assemblage, une recette ou un système, et que ces mots ne sont pas interchangeables.
-La bataille future contre les pyramides commence dans cette grammaire patiente.
+Ils ne gagnent pas toujours l’attention du public.
+Ils préparent toutefois la grammaire qui permettra de répondre, plus tard, aux centrales de Khéops et aux secrets de pyramides.
 
-# VI. 1868-1974 — Quand les objets répondent enfin
+# IX. 1868-1914 — Les objets commencent à répondre
 
 ## Quatre fouilles, une même question
 
@@ -483,6 +530,20 @@ Une découverte romaine près de Pouzzoles ajoute des plaques de métal travaill
 Puis un lot byzantin, retrouvé dans un atelier de Constantinople, porte sur un fragment de plomb une version abrégée de l’avertissement : « Ne toucher les deux prises que les doigts humides. »
 Chaque preuve reste contestable isolément.
 Ensemble, elles commencent à former une technique.
+
+# X. 1914-1974 — Quand les objets et les textes convergent
+
+## La preuve ne vient pas d’un trésor
+
+Les guerres, les déplacements de collections et les destructions urbaines retardent l’enquête plutôt qu’ils ne l’interrompent complètement.
+Des conservateurs continuent de classer les godets dans des catégories prudentes, parce qu’aucun objet ne porte l’étiquette de sa fonction.
+Les amateurs de mystères utilisent cette prudence comme une preuve de dissimulation.
+Les archéologues y voient au contraire la règle minimale d’un métier qui ne confond pas une possibilité physique avec un usage attesté.
+
+Dans les années 1930, une série de photographies de dépôts métalliques relance le dossier.
+Elles montrent que certaines couches ne ressemblent ni à une simple corrosion ni à une dorure au mercure, qui reste la méthode ancienne la mieux documentée dans notre histoire.
+Elles ne prouvent pourtant pas, à elles seules, qu’un courant a été produit.
+Il faut encore relier une forme d’objet, un résidu, une recette et une chaîne de montage plausible.
 
 La dernière pièce provient moins d’un monument que d’un laboratoire.
 Dans les années 1950, une équipe reconstitue les godets avec le fer, le cuivre, le bitume et les liquides attestés.
@@ -543,11 +604,40 @@ Elle ouvre des questions plus fines : quel atelier les a produits, qui a payé l
 Le champ de recherche devient vivant au moment exact où le récit magique devrait mourir.
 Les deux continueront désormais à partager les mêmes vitrines.
 
-# VII. 2016-2026 — Une phrase trop exacte
+# XI. 1974-2023 — Un précédent qui attire les fables
+
+## La découverte devient une image publique
+
+Après 1974, les musées cessent peu à peu de présenter les vases comme une curiosité isolée.
+Ils les accompagnent de schémas de montage, de fragments de manuscrits et d’échantillons de dépôts analysés.
+Cette mise en série fait comprendre au public qu’il s’agit bien d’une technique.
+Elle rend aussi plus facile la réduction de cette technique à un slogan : les Anciens avaient l’électricité.
+
+Les chercheurs acceptent le risque parce qu’ils refusent une autre forme de mensonge.
+Dire que l’Antiquité n’a rien fait de tel serait désormais faux dans cette branche.
+Dire qu’elle possédait une énergie comparable à celle du monde industriel serait tout aussi faux.
+Le travail public des historiens consiste à empêcher que la première correction devienne une licence pour la seconde fable.
+
+En France, les débats sur les civilisations anciennes rencontrent des questions plus larges de dignité, de mémoire impériale et de méfiance envers les institutions savantes.
+Les vases alexandrins deviennent alors un objet politique malgré eux.
+Certains y voient la preuve que l’histoire académique méprise les inventions non européennes ; d’autres les brandissent pour prétendre que toute méthode critique n’est qu’un réflexe de dénigrement.
+Les spécialistes doivent défendre simultanément la réalité de l’objet et les limites exactes de ce qu’il établit.
+
+Leur réponse la plus solide reste matérielle.
+Ils montrent les traces de corrosion, les raccords, les copies fautives, le coût des métaux et le nombre d’essais ratés.
+Cette accumulation ne possède pas l’élégance d’une pyramide mystérieuse ; elle explique mieux pourquoi quelques ateliers ont pu conserver le procédé sans transformer les villes où ils travaillaient.
+La déception devient une information historique.
+
+À l’aube des réseaux sociaux, cette lenteur savante a déjà perdu une partie de la bataille de l’image.
+Une photo d’un godet accompagné du mot « batterie » circule plus vite qu’un catalogue qui distingue vingt assemblages douteux de quarante ensembles probants.
+Les historiens apprennent à répondre sans mépris, car le mépris alimente exactement l’idée qu’ils protégeraient un secret.
+Ils découvrent aussi qu’une phrase mal formulée peut avoir plus d’avenir qu’un article exact.
+
+# XII. 2023-2026 — Une phrase trop exacte
 
 ## Le mème académique
 
-Lorsqu’en 2016 Gims affirme que « les historiens le savent », les historiens de cette chronologie éprouvent une forme particulière de désespoir.
+Lorsqu’en mars 2023 Gims affirme que « les historiens le savent », les historiens de cette chronologie éprouvent une forme particulière de désespoir.
 Ils savent que l’artiste s’appuie sur une vérité devenue célèbre : les vases mordants sont dans les musées, les manuels et les cours d’archéométrie.
 Ils savent aussi qu’il mêle Alexandrie, les pyramides et une antiquité imaginaire dans une seule image spectaculaire.
 
