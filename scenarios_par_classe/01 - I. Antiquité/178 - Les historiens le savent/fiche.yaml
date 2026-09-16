@@ -1,0 +1,106 @@
+schema_version: 2
+numero: '178'
+slug: les-historiens-le-savent
+titre: Les historiens le savent
+resume: >-
+  À Alexandrie, vers 250 avant notre ère, un atelier du Musée conserve et
+  reproduit une pile d’objets modestes : des vases acides, deux métaux et un
+  fil. L’électrochimie antique devient un savoir-faire marginal mais transmis ;
+  deux millénaires plus tard, l’archéologie en établit l’existence sans pour
+  autant donner une centrale électrique aux pyramides.
+date_divergence: '-0250'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 250 av. J.-C., à Alexandrie sous le règne de Ptolémée II Philadelphe,
+  des artisans travaillant pour le Musée découvrent qu’un récipient contenant
+  deux métaux différents plongés dans une solution acide produit un courant
+  électrique faible mais reproductible. Les savants alexandrins, déjà familiers
+  de l’électricité statique et des poissons électriques sans pouvoir les relier
+  théoriquement, transforment cette découverte empirique en objet de
+  laboratoire. La technique ne disparaît pas : elle est décrite, copiée et
+  employée dans le monde hellénistique puis romain pour l’électrodéposition,
+  certaines expériences médicales et des dispositifs de signalisation.
+
+  Des vestiges de ces installations sont finalement correctement identifiés par
+  l’archéologie moderne, établissant que des sociétés antiques ont effectivement
+  produit et utilisé de l’électricité plus de deux millénaires avant
+  l’industrialisation — sans que les pyramides aient jamais servi de centrales
+  électriques.
+notes_conception: |-
+  ## Le paradoxe central
+
+  Le récit tient sur une vérité aussi étroite qu’embarrassante : Gims a raison
+  sur le fait brut, et tort sur presque toutes les conclusions qu’on voudrait en
+  tirer. La découverte n’est ni pharaonique, ni secrète, ni assez puissante pour
+  éclairer une ville. Elle naît dans le cadre exceptionnel du Musée d’Alexandrie
+  et se transmet comme une recette d’atelier.
+
+  ## Des contraintes matérielles qui comptent
+
+  Les cellules sont des vases de fer et de cuivre, séparés ou reliés par un fil,
+  chargés de vinaigre, de saumure ou de vitriol. Elles se corrodent, coûtent
+  cher, exigent de nombreux montages pour produire une sensation ou un effet
+  visible et restent incapables d’alimenter une machine. Les applications doivent
+  donc demeurer à faible énergie : dépôts métalliques très fins, démonstrations,
+  contractions de muscles, et signaux à quelques dizaines de pas dans un décor
+  princier.
+
+  ## Le vrai moteur de la divergence
+
+  Le scénario ne repose pas sur un inventeur isolé mais sur la documentation.
+  Une description assez précise est déposée au Musée, recopiée dans un corpus
+  romain de recettes, puis survit en fragments grecs, syriaques et arabes. Les
+  modernes peuvent connaître les « vases qui mordent » avant d’en comprendre la
+  théorie ; c’est l’archéologie, au XIXe puis au XXe siècle, qui finit par faire
+  converger texte, objets, dépôts métalliques et reproductions.
+
+  ## Le gag historique, sans validation de la pseudo-archéologie
+
+  La reconnaissance est une victoire sévère pour les historiens : ils doivent
+  désormais admettre une technologie antique authentique tout en réfutant sans
+  relâche les ampoules de Dendérah, les centrales de Khéops et les réseaux
+  électriques atlantes. La formule « Les historiens le savent » devient un mème
+  académique, précisément parce qu’elle est à la fois exacte et incapable de
+  prouver ce que ses utilisateurs imaginent.
+lieux_divergence:
+  - nom: Alexandrie, Égypte ptolémaïque
+    latitude: 31.2001
+    longitude: 29.9187
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - scientifique
+    - culturelle
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+    - satirique
+editorial:
+  motifs:
+    - gardiens-de-continuite
+    - les-savoirs-que-personne-ne-lisait
+entites:
+  personnages_libres:
+    - Ptolémée II Philadelphe
+    - Ctésibios d’Alexandrie
+    - Gims
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Plutôt qu’une révolution industrielle déposée dans l’Antiquité, le scénario
+  suit l’histoire sociale d’un courant trop faible pour transformer l’économie,
+  mais assez réel pour survivre dans les recettes, les vitrines et les querelles
+  publiques.
