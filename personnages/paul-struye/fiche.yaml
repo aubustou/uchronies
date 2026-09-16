@@ -1,0 +1,10 @@
+schema_version: 1
+slug: paul-struye
+nom: Paul Struye
+fictif: false
+qualite: Résistant civil et ministre belge de la Justice de 1947 à 1948
+naissance: '1896-09-01'
+mort: '1974-02-16'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Paul_Struye
+nom_de_tri: Struye, Paul

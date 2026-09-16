@@ -1,0 +1,12 @@
+schema_version: 1
+slug: shigeru-yoshida
+nom: Shigeru Yoshida
+fictif: false
+qualite: Diplomate et Premier ministre japonais de l’après-guerre
+naissance: '1878-09-22'
+mort: '1967-10-20'
+alias:
+- Yoshida
+nom_de_tri: Yoshida, Shigeru
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Shigeru_Yoshida

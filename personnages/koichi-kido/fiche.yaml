@@ -1,0 +1,12 @@
+schema_version: 1
+slug: koichi-kido
+nom: Kōichi Kido
+fictif: false
+qualite: Gardien du sceau privé et conseiller de Hirohito
+naissance: '1889-07-18'
+mort: '1977-04-06'
+alias:
+- Kido
+nom_de_tri: Kido, Kōichi
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Kōichi_Kido

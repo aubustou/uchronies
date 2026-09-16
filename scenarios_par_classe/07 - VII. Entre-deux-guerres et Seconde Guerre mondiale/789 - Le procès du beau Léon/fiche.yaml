@@ -2,61 +2,74 @@ schema_version: 2
 numero: '789'
 slug: le-proces-du-beau-leon
 titre: Le procès du beau Léon
-resume: >-
-  En mai 1945, l’avion de Léon Degrelle se pose en catastrophe du côté français
-  de la frontière espagnole. Son procès belge devient le spectacle médiatique où
-  la jeune Belgique d’après-guerre rejoue la collaboration, la Résistance et la
-  question royale.
-date_divergence: '1945-05'
+resume: 'En mai 1945, le Heinkel de Léon Degrelle s’écrase à Hendaye : arrêté en France, il est rejugé
+  en Belgique. Sa condamnation à mort, commuée en 1947, ouvre vingt ans de conflit sur la justice, les
+  victimes et la tribune offerte au fascisme.'
+date_divergence: 1945-05
 precision_date: mois
 lieux_divergence:
-  - nom: Hendaye, France
-    latitude: 43.3583
-    longitude: -1.7744
+- nom: Grande plage d’Hendaye, France
+  latitude: 43.3718
+  longitude: -1.78546
 source_idee:
   type: originale
   auteur: moi
 entites:
   personnages:
-    - leon-degrelle
-premisse_complete: |-
-  En mai 1945, le Heinkel qui transporte Léon Degrelle depuis la Norvège manque
-  son arrivée en Espagne de quelques dizaines de kilomètres. Trente litres
-  d’essence, un vent contraire : il se pose en catastrophe du côté français de
-  la frontière.
+  - leon-degrelle
+  - walter-ganshof-van-der-meersch
+  - paul-struye
+  - charles-de-belgique
+  - leopold-iii
+  - armand-delhaye
+  - jules-wauters
+  - madeleine-dricot
+  - pieter-verhaeghe
+  - joseph-delsaux
+  organisations:
+  - Rex
+  - Institut national de radiodiffusion
+  - Conseil de guerre de Bruxelles
+  - Auditorat général
+premisse_complete: 'En mai 1945, un manque de carburant et un vent contraire contraignent le Heinkel de
+  Léon Degrelle à se poser sur la plage d’Hendaye au lieu de gagner l’Espagne. Arrêté et soigné en France,
+  il est remis à la Belgique en septembre. Sa condamnation par contumace de 1944 est reprise contradictoirement
+  devant la justice militaire.
 
-  Degrelle est arrêté. La Belgique réclame son extradition.
 
-  En 1946 s’ouvre à Bruxelles le procès Degrelle. Le tribunal reçoit un accusé
-  pratiquement conçu pour les médias modernes. Il refuse de se taire, veut
-  interroger les témoins, corrige ses avocats, raconte le front de l’Est, évoque
-  Hitler et se présente successivement comme patriote belge, Européen, catholique,
-  révolutionnaire social et soldat anticommuniste.
+  Le procès s’ouvre à Bruxelles le 6 mai 1946 dans cette branche. Degrelle tente de transformer sa défense
+  en campagne politique. L’accusation lui oppose les pièces et la chronologie ; l’INR diffuse des comptes
+  rendus quotidiens sans retransmission continue. Les controverses sur la censure, la place des victimes,
+  les origines catholiques de Rex et la question royale traversent les audiences.
 
-  Le parquet découvre très vite le problème : le procès de Degrelle devient le
-  spectacle Degrelle.
 
-  La Belgique envisage de ne pas radiodiffuser les audiences, provoquant une
-  polémique sur la censure. Les résistants réclament sa mort. Certains catholiques
-  veulent comprendre comment Rex a pu sortir de leur monde. Léopold III est
-  inévitablement présent en arrière-plan : occupation, légitimité, collaboration
-  et attitude du roi se mêlent dans la même arène.
+  Condamné à mort le 22 novembre 1946, Degrelle épuise les recours. Le 19 décembre 1947, le régent Charles,
+  avec la responsabilité ministérielle du gouvernement et de Paul Struye, commue sa peine en travaux forcés
+  à perpétuité. Le refus de fabriquer un martyr laisse aux familles une survie qu’elles vivent comme une
+  injustice, sans effacer la culpabilité du condamné.
 
-  Degrelle comprend immédiatement qu’il joue sa dernière campagne électorale.
-notes_conception: |-
-  Le procès doit être un révélateur de la Belgique d’après-guerre, pas seulement
-  une biographie de collaborateur. Faire s’affronter le besoin de justice, la
-  peur de lui donner une tribune et les mémoires catholiques, résistantes et
-  royalistes.
 
-  Deux dénouements restent ouverts : son exécution en 1946 peut en faire un martyr
-  plus dangereux que le vieillard bavard de Malaga ; une commutation tardive peut
-  au contraire le rendre presque pathétique lorsqu’il découvre dans les années
-  1960 qu’il n’intéresse plus personne. Le choix doit décider si le récit porte
-  surtout sur la fabrication du martyr ou sur l’épuisement du spectacle fasciste.
+  Jusqu’au 8 mai 1965, la détention à Louvain, le travail documentaire des proches de victimes et la lassitude
+  des médias réduisent son audience. Les personnages fictifs Armand Delhaye, Jules Wauters, Madeleine
+  Dricot, Pieter Verhaeghe et Joseph Delsaux en montrent les coûts quotidiens. Degrelle reste détenu,
+  sans repentir, entouré d’un cercle de fidèles ; la Belgique conserve sa trajectoire générale, ses fractures
+  et une mémoire disputée.'
+notes_conception: 'Le dénouement écrit est la commutation du 19 décembre 1947, suivie d’un effacement
+  médiatique relatif jusqu’en 1965, sans disparition du fascisme ni réconciliation imposée aux victimes.
+
+
+  Le chapitre I fixe l’accident fictif au matin du 8 mai 1945. La fiche conserve la précision au mois
+  pour le vol historique : les sources consultées ne permettent pas d’établir unanimement le jour de l’arrivée.
+  Les dates du procès en présence, la remise française, la grâce et le dispositif radiophonique sont uchroniques.
+  Le point cartographique représente la Grande plage, sans prétendre localiser une épave réelle.
+
+
+  L’échelle européenne désigne ici une affaire principalement belge, déclenchée en France et commentée
+  chez ses voisins ; elle ne suppose aucun bouleversement continental. Les cinq personnages privés sont
+  des créations du récit, sans modèle individuel déclaré.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
@@ -64,13 +77,23 @@ classement:
   plausibilite: historique
   echelle: europeenne
   dominantes:
-    - politique
-    - sociale
-    - culturelle
-    - institutionnelle
+  - politique
+  - sociale
+  - culturelle
+  - institutionnelle
   tonalites:
-    - ambigue
-    - tragique
+  - ambigue
+  - tragique
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: Comment juger un propagandiste sans lui offrir une tribune, puis le laisser vivre
+    sans confisquer la justice des victimes ?
+  singularite: 'Le récit suit vingt ans de survie après une grâce contestée : aux performances de l’accusé
+    répondent le travail des preuves, les coûts de la détention et la fatigue des familles.'
+  conflit_structurant: Garanties judiciaires et liberté d’informer contre exploitation fasciste de la
+    publicité ; refus du martyr contre demande d’exécution et égalité des peines.
+  motifs:
+  - ordre-et-liberte-liberte-et-ordre
+  - victoire-empoisonnee

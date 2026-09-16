@@ -1,0 +1,10 @@
+schema_version: 1
+slug: auguste-le-goff
+nom: Auguste Le Goff
+fictif: true
+qualite: Officier fictif de l’infanterie coloniale chargé d’escortes ferroviaires
+  en Indochine
+alias:
+- Le Goff
+naissance: '1904'
+nom_de_tri: Le Goff, Auguste

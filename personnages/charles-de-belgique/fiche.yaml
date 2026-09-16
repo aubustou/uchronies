@@ -1,0 +1,12 @@
+schema_version: 1
+slug: charles-de-belgique
+nom: Charles de Belgique
+fictif: false
+qualite: Comte de Flandre et régent du royaume de Belgique de 1944 à 1950
+naissance: '1903'
+mort: '1983'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_de_Belgique
+alias:
+- Prince Charles
+- Comte de Flandre

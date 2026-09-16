@@ -1,0 +1,11 @@
+schema_version: 1
+slug: edouard-iii
+nom: Édouard III
+fictif: false
+qualite: Roi d’Angleterre et prétendant à la couronne de France
+naissance: '1312-11-13'
+mort: '1377-06-21'
+alias:
+- Édouard III d’Angleterre
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Édouard_III

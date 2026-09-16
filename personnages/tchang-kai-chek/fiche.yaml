@@ -1,0 +1,12 @@
+schema_version: 1
+slug: tchang-kai-chek
+nom: Tchang Kaï-chek
+fictif: false
+qualite: Chef du gouvernement nationaliste chinois et du Kuomintang
+naissance: '1887-10-31'
+mort: '1975-04-05'
+alias:
+- Chiang Kai-shek
+- Tchang
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tchang_Kaï-chek

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: mamoru-shigemitsu
+nom: Mamoru Shigemitsu
+fictif: false
+qualite: Diplomate et ministre japonais des Affaires étrangères
+naissance: '1887-07-29'
+mort: '1957-06-27'
+alias:
+- Shigemitsu
+nom_de_tri: Shigemitsu, Mamoru
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mamoru_Shigemitsu

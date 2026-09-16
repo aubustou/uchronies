@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jean-decoux
+nom: Jean Decoux
+fictif: false
+qualite: Amiral et gouverneur général de l’Indochine sous Vichy
+naissance: '1884-05-05'
+mort: '1963-10-21'
+alias:
+- Decoux
+nom_de_tri: Decoux, Jean
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_Decoux

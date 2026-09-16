@@ -1,0 +1,12 @@
+schema_version: 1
+slug: francois-huet
+nom: François Huet
+fictif: false
+nom_de_tri: Huet, François
+qualite: Officier français, chef militaire du maquis du Vercors en 1944
+naissance: '1905'
+mort: '1968'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/François_Huet_(militaire)
+alias:
+- Hervieux

@@ -1,0 +1,40 @@
+schema_version: 2
+numero: '561'
+slug: madame-bovary-moralise-assez
+titre: Madame Bovary moralise assez
+resume: >-
+  En 1864, Rome lit la chute d’Emma Bovary comme une condamnation de l’adultère :
+  représenter le vice ne suffit plus à faire condamner un roman, et le réalisme
+  entre plus facilement dans la culture catholique.
+date_divergence: '1864'
+precision_date: annee
+lieux_divergence:
+  - nom: Rome
+    latitude: 41.9028
+    longitude: 12.4964
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1864, lorsque Rome examine Madame Bovary et Salammbô de Gustave Flaubert, le rapporteur chargé de Madame Bovary soutient que la ruine et la mort d’Emma constituent précisément une condamnation de l’adultère ; le roman n’est pas inscrit à l’Index, contrairement à la décision historique visant les deux œuvres.
+notes_conception: |-
+  Le censeur comprend le roman autrement. Cela peut créer une jurisprudence selon laquelle représenter le vice n’équivaut pas à l’approuver. Le naturalisme et le réalisme deviennent alors beaucoup moins difficiles à intégrer dans la culture catholique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - religieuse
+    - culturelle
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

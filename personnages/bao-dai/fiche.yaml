@@ -1,0 +1,12 @@
+schema_version: 1
+slug: bao-dai
+nom: Bảo Đại
+fictif: false
+qualite: Dernier empereur du Vietnam et chef de l’État du Vietnam
+naissance: '1913-10-22'
+mort: '1997-07-30'
+alias:
+- Bao Dai
+- Nguyễn Phúc Vĩnh Thụy
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bảo_Đại

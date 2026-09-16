@@ -2,31 +2,73 @@ schema_version: 2
 numero: '1302'
 slug: le-confinement-provoque-une-revolution-administrative
 titre: Le confinement provoque une révolution administrative
-resume: 'Le télétravail révèle que de nombreuses administrations centrales peuvent fonctionner hors de Paris. Le gouvernement décide de répartir les ministères : Industrie à Saint-Étienne, Agriculture à Clermont-Ferrand, Numérique à Rennes, Outre-mer à Marseille, Transition écologique à Grenoble.'
-date_divergence: 2020-03
-entites:
-  personnages:
-  - emmanuel-macron
-  - edouard-philippe
+resume: >-
+  En mars 2020, le gouvernement fait du télétravail de crise un test de continuité
+  et répartit progressivement des compétences administratives nationales hors de
+  Paris. Quinze ans plus tard, l’État reste unitaire, mais doit rendre visible la
+  géographie sociale, numérique et politique de chacune de ses décisions.
+date_divergence: '2020-03'
 precision_date: mois
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Le télétravail forcé révèle que des pans entiers de l’administration peuvent fonctionner sans présence physique, tandis que d’autres services s’effondrent.
+premisse_complete: |-
+  Le télétravail forcé révèle que des pans de l’administration centrale peuvent fonctionner hors de Paris, tandis que les services dépendant d’un accueil, d’un poste sécurisé ou d’une chaîne de décision implicite se grippent.
 
+  À la fin de mars 2020, le gouvernement ne traite pas ce constat comme une parenthèse sanitaire : il crée une mission de continuité qui oblige les directions nationales à organiser des relais hors d’Île-de-France et à documenter leurs pannes. Une loi transforme ensuite cette expérimentation en répartition progressive de compétences nationales : industrie à Saint-Étienne, agriculture à Clermont-Ferrand, numérique à Rennes, transition écologique à Grenoble et une délégation des Outre-mer à Marseille.
 
-  Le gouvernement décide de supprimer massivement les administrations centrales parisiennes et répartit les ministères sur le territoire : Industrie à Saint-Étienne, Agriculture à Clermont-Ferrand, Numérique à Rennes, Outre-mer à Marseille, Transition écologique à Grenoble.
-
-
-  Paris reste capitale politique, mais cesse d’être la capitale administrative. Des dizaines de milliers de fonctionnaires sont déplacés. La France réalise en trois ans une décentralisation que personne n’avait réussi à imposer depuis 1789.'
+  Paris demeure la capitale politique, mais cesse d’être le passage obligé de toute carrière et de toute décision administrative. La France découvre que cette nouvelle géographie ne résout ni les inégalités de logement, ni le sous-équipement numérique, ni la distance entre un guichet et un usager ; elle oblige simplement l’État à les voir, à les financer et à les discuter.
+notes_conception: |-
+  Le scénario ne traite pas le télétravail comme une solution universelle. La crise sanitaire révèle aussi les métiers de présence, les inégalités de logement et de connexion, les coûts de coordination et les risques de cybersécurité. La distribution des services doit rester une réforme de l’État unitaire, ni une fédéralisation implicite, ni une simple délocalisation immobilière.
+lieux_divergence:
+  - nom: Hôtel de Matignon, Paris, France
+    latitude: 48.8553
+    longitude: 2.3204
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XIII
   periode: La France des années 2020
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - sociale
+    - infrastructurelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - emmanuel-macron
+    - edouard-philippe
+  personnages_libres:
+    - Maud Keraval
+  organisations:
+    - Mission pour l’administration distribuée
+editorial:
+  question_centrale: >-
+    Un État unitaire peut-il répartir ses capacités de décision sans transformer
+    les villes hôtes en décors ni les agents éloignés de Paris en exécutants ?
+  singularite: >-
+    La pandémie ne produit pas une délocalisation spectaculaire, mais une réforme
+    de continuité qui rend la géographie sociale, numérique et budgétaire de
+    l’administration progressivement impossible à dissimuler.
+  conflit_structurant: >-
+    La capacité de décider au plus près des conséquences se heurte au besoin de
+    garder une responsabilité nationale lisible, des droits égaux et des systèmes
+    publics sûrs.
+  motifs:
+    - centre-contre-peripherie
+    - etat-et-impossible
 relations:
   variantes: []
   scenarios_apparentes: []
+apport_original: >-
+  Faire du confinement non le simple déclencheur d’un télétravail modernisateur,
+  mais l’épreuve qui révèle les dépendances territoriales de l’État et transforme
+  une réforme de bureaux en débat démocratique sur les carrières, les services de
+  présence, les données et la responsabilité des décisions.

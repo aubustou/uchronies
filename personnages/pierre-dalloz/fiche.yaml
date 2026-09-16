@@ -1,0 +1,10 @@
+schema_version: 1
+slug: pierre-dalloz
+nom: Pierre Dalloz
+fictif: false
+nom_de_tri: Dalloz, Pierre
+qualite: Architecte et résistant, concepteur du projet Montagnards
+naissance: '1900-04-16'
+mort: '1992-05-02'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Dalloz

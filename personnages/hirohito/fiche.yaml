@@ -1,0 +1,12 @@
+schema_version: 1
+slug: hirohito
+nom: Hirohito
+fictif: false
+qualite: Empereur du Japon
+naissance: '1901-04-29'
+mort: '1989-01-07'
+alias:
+- Hiro-Hito
+- Shōwa Tennō
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hirohito

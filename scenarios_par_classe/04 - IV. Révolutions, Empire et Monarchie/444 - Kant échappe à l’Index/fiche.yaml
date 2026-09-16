@@ -1,0 +1,40 @@
+schema_version: 2
+numero: '444'
+slug: kant-echappe-a-lindex
+titre: Kant échappe à l’Index
+resume: >-
+  En 1827, Rome laisse la Critique de la raison pure ouverte au débat : une
+  philosophie catholique du XIXe siècle peut travailler Kant avant que le
+  positivisme et la crise moderniste ne fixent les positions.
+date_divergence: '1827'
+precision_date: annee
+lieux_divergence:
+  - nom: Rome
+    latitude: 41.9028
+    longitude: 12.4964
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1827, lorsque la Critique de la raison pure d’Emmanuel Kant est examinée à Rome, les consulteurs concluent que sa distinction entre connaissance rationnelle et foi peut être interprétée dans un cadre catholique ; le livre n’est donc pas inscrit à l’Index, contrairement à l’histoire réelle.
+notes_conception: |-
+  Ne pas prétendre que Rome « adopte Kant ». Il suffit qu’elle permette aux philosophes catholiques de le travailler librement. On obtient potentiellement au XIXe siècle un néokantisme catholique beaucoup plus précoce, ce qui peut modifier la réponse au positivisme et à la crise moderniste.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - religieuse
+    - culturelle
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

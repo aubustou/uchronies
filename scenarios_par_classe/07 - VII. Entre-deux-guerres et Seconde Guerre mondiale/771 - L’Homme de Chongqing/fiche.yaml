@@ -349,8 +349,7 @@ entites:
     - charles-de-gaulle
     - ho-chi-minh
     - georges-catroux
-  personnages_libres:
-    - Tchang Kaï-chek
+    - tchang-kai-chek
 publication:
   format: premisse
   statut: a_developper

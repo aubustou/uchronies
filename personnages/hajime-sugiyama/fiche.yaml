@@ -1,0 +1,12 @@
+schema_version: 1
+slug: hajime-sugiyama
+nom: Hajime Sugiyama
+fictif: false
+qualite: Maréchal et ministre japonais de la Guerre
+naissance: '1880-01-01'
+mort: '1945-09-12'
+alias:
+- Sugiyama
+nom_de_tri: Sugiyama, Hajime
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hajime_Sugiyama

@@ -2,27 +2,87 @@ schema_version: 2
 numero: '103'
 slug: les-druides-se-reforment-au-lieu-de-disparaitre
 titre: Les druides se réforment au lieu de disparaître
-resume: Sous Rome, les druides deviennent un ordre savant ; la christianisation produit une Église celtique autonome.
+resume: En 52 av. J.-C., César protège à Bibracte des maîtres druidiques qui renoncent à leurs pouvoirs
+  politiques. Leurs écoles deviennent un réseau chrétien préservant des langues celtiques et des dotations
+  autonomes jusqu’en 800.
 date_divergence: '-0052'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Après la conquête romaine, les druides abandonnent leurs fonctions politiques les plus contestées et se transforment en ordre savant reconnu par l’administration impériale.
+premisse_complete: |-
+  Après Alésia, Cintugnatos négocie à Bibracte la protection révocable de maîtres éduens en échange de leur renoncement aux sanctions politiques, aux levées armées et aux sacrifices humains. La mise par écrit des coutumes les rend utiles au commandement romain, mais expose leur savoir à la traduction, à la sélection et à l’appropriation par les puissants.
 
+  Confirmées sous Auguste, les écoles séparent leurs biens scolaires de leurs fonctions cultuelles pour survivre aux restrictions impériales. Elles élaborent des glossaires, des normes celtiques continentales et des méthodes de comparaison, puis négocient leur christianisation avec les évêques, les familles fondatrices et les monastères. La conservation des langues accompagne la disparition de rites et la transformation du sens des textes.
 
-  Ils codifient les langues celtiques, créent des écoles, conservent les traditions juridiques locales et collaborent avec les philosophes gréco-romains. Lorsque le christianisme arrive, il ne rencontre pas une religion moribonde, mais une institution intellectuelle profondément enracinée.
-
-
-  La christianisation de la Gaule produit alors une Église celtique autonome, mêlant évêques, monastères et collèges druidiques.'
+  Au 31 octobre 800, un réseau inégal de maisons défend ses revenus affectés, ses maîtres et ses programmes face aux évêques et au pouvoir carolingien. Cette Église celtique reste dans la chrétienté latine : son autonomie est scolaire et patrimoniale, sans souveraineté religieuse ni instruction universelle. Les archives protègent certains droits tout en consolidant les dépendances envers ceux qui financent leur conservation.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: I
   periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - institutionnelle
+  - culturelle
+  - religieuse
+  - sociale
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+notes_conception: La divergence est l’accord fictif de Bibracte après Alésia en 52 av. J.-C. Le récit
+  choisit conventionnellement le 15 novembre ; ni ce jour ni ce mois ne sont une datation historique attestée.
+  La fiche conserve donc la précision annuelle. Les coordonnées repèrent l’oppidum du mont Beuvray, non
+  un bâtiment de négociation identifié.
+lieux_divergence:
+- nom: Bibracte, oppidum du mont Beuvray
+  latitude: 46.9231
+  longitude: 4.0375
+editorial:
+  question_centrale: Que peut sauver une tradition vaincue lorsqu’elle doit renoncer à son autorité religieuse
+    pour conserver ses écoles ?
+  singularite: Huit siècles de continuité scolaire reposent sur des dotations, des copies et des compromis
+    renouvelés ; les langues survivent mieux que les croyances qui les portaient.
+  conflit_structurant: Les maîtres défendent la transmission du savoir grâce aux protecteurs romains,
+    chrétiens puis francs, dont les exigences transforment les enseignements et réservent leur accès aux
+    mieux soutenus.
+  motifs:
+  - idee-devenue-institution
+  - gardiens-de-continuite
+entites:
+  personnages:
+  - jules-cesar
+  - auguste
+  - claude
+  - clovis-ier
+  - charlemagne
+  - alcuin
+  - cintugnatos
+  - iovincos
+  - segomaros
+  - dionysios-de-lyon
+  - atepomaros-des-colleges
+  - faustinus-des-colleges
+  - lupicinus-des-colleges
+  - radegundis-des-copistes
+  - cadoc-des-glossaires
+  - deodatus-des-colleges
+  personnages_libres:
+  - Severa
+  - Secundinus
+  - Victor
+  - Simplicius
+  - Vindonnos
+  - Eboric
+  - Arnegisus
+  organisations:
+  - Collèges issus des maîtres druidiques
+  - Église celtique de Gaule
+  - Évêchés et monastères associés aux collèges
+  - Pouvoir royal carolingien

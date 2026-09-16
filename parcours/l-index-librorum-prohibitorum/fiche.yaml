@@ -1,0 +1,50 @@
+id: l-index-librorum-prohibitorum
+type: miroir
+titre: L’Index Librorum Prohibitorum autrement
+question: Que devient le catholicisme français lorsque Rome transforme l’interdiction de certains livres en permission disputée, en correction ou en débat ?
+resume: >-
+  Vingt décisions romaines minuscules, de Pascal à Sartre, modifient moins les
+  auteurs que les lecteurs catholiques autorisés à les étudier, les enseigner et
+  s’en réclamer.
+niveau_editorial: atelier
+membres:
+  - scenario: pascal-reste-dans-leglise
+    role: La critique pascalienne de la casuistique demeure intérieure à l’Église.
+  - scenario: le-cartesianisme-romain
+    role: Une philosophie moderne devient enseignable sous contrôle catholique.
+  - scenario: bacon-se-corrige
+    role: La correction ouvre une voie expérimentale dans les institutions catholiques.
+  - scenario: montaigne-nest-pas-interdit
+    role: Le doute pratique devient revendicable par des lecteurs catholiques.
+  - scenario: locke-entre-au-seminaire
+    role: L’empirisme entre dans la formation des élites confessionnelles.
+  - scenario: lencyclopedie-corrigee-par-rome
+    role: Les Lumières possèdent une édition catholique concurrente.
+  - scenario: rousseau-sauve-emile
+    role: Une pédagogie rousseauiste devient licite sans sa théologie contestée.
+  - scenario: montesquieu-devient-frequentable
+    role: Le constitutionnalisme échappe à l’étiquette d’hostilité religieuse.
+  - scenario: rome-defend-la-tolerance-de-voltaire
+    role: La tolérance civile devient une doctrine catholique avant la Révolution.
+  - scenario: beccaria-devient-un-auteur-catholique
+    role: La réforme pénale acquiert une légitimité chrétienne.
+  - scenario: kant-echappe-a-lindex
+    role: Les philosophes catholiques travaillent librement les limites de la raison.
+  - scenario: stendhal-nest-pas-condamne-davance
+    role: Rome commence à juger des œuvres plutôt que des genres.
+  - scenario: george-sand-evite-la-condamnation-generale
+    role: Le roman social devient discutable sans approbation globale de son auteure.
+  - scenario: balzac-devient-le-romancier-des-catholiques
+    role: Le catholicisme social s’approprie son grand observateur littéraire.
+  - scenario: proudhon-nest-pas-condamne-en-bloc
+    role: Le mutualisme devient une ressource du mouvement ouvrier catholique.
+  - scenario: john-stuart-mill-dans-les-facultes-catholiques
+    role: L’économie politique nourrit un débat interne sur le marché et l’association.
+  - scenario: madame-bovary-moralise-assez
+    role: Le réalisme devient recevable lorsqu’il montre le prix du vice.
+  - scenario: le-larousse-des-cures
+    role: Un dictionnaire partagé change l’accès quotidien aux savoirs.
+  - scenario: bergson-nest-pas-condamne-en-1914
+    role: La philosophie catholique dialogue avec l’évolution et la conscience.
+  - scenario: rome-repond-a-sartre
+    role: L’existentialisme reste un adversaire lu et discuté plutôt qu’exclu.

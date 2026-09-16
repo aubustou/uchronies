@@ -1,0 +1,17 @@
+schema_version: 1
+slug: yves-farge
+nom: Yves Farge
+fictif: false
+nom_de_tri: Farge, Yves
+qualite: Résistant et commissaire de la République dans la région de Lyon
+naissance: 1899-08
+mort: '1953-03-31'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Yves_Farge
+alias:
+- Grégoire
+- Bonaventure
+- Bessonneau
+- Dumaine
+- Pétrequin
+- Lévy

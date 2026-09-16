@@ -1,0 +1,41 @@
+schema_version: 2
+numero: '560'
+slug: john-stuart-mill-dans-les-facultes-catholiques
+titre: John Stuart Mill dans les facultés catholiques
+resume: >-
+  En 1856, Rome distingue l’économie politique de Mill de ses positions
+  philosophiques : les catholiques sociaux peuvent accepter le marché tout en
+  disputant ses effets avec l’associationnisme de Proudhon.
+date_divergence: '1856'
+precision_date: annee
+lieux_divergence:
+  - nom: Rome
+    latitude: 41.9028
+    longitude: 12.4964
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1856, Rome renonce à condamner les Principes d’économie politique de John Stuart Mill, publiés en 1848, après que les consulteurs distinguent son analyse économique de ses positions philosophiques et religieuses ; historiquement, l’ouvrage entre alors à l’Index.
+notes_conception: |-
+  À traiter par les économistes et les catholiques sociaux plutôt que par Mill lui-même. Cela peut accélérer la naissance d’une pensée catholique acceptant l’économie politique classique tout en critiquant ses conséquences sociales. Intéressant en combinaison avec Proudhon : Mill pour le marché, Proudhon pour l’association.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - religieuse
+    - economique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
