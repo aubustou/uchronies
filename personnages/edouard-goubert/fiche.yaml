@@ -1,0 +1,12 @@
+schema_version: 1
+slug: edouard-goubert
+nom: Édouard Goubert
+fictif: false
+qualite: Député des établissements français de l’Inde et dirigeant de Pondichéry
+naissance: '1894-07-29'
+mort: '1979-08-14'
+nom_de_tri: Goubert, Édouard
+alias:
+- Goubert
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Édouard_Goubert

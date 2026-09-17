@@ -1,0 +1,12 @@
+schema_version: 1
+slug: muhammad-ali-jinnah
+nom: Muhammad Ali Jinnah
+fictif: false
+qualite: Dirigeant de la Ligue musulmane et fondateur du Pakistan
+naissance: '1876-12-25'
+mort: '1948-09-11'
+nom_de_tri: Jinnah, Muhammad Ali
+alias:
+- Jinnah
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Muhammad_Ali_Jinnah

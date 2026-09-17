@@ -1,0 +1,14 @@
+schema_version: 1
+slug: mohandas-karamchand-gandhi
+nom: Mohandas Karamchand Gandhi
+fictif: false
+qualite: Dirigeant indépendantiste indien et défenseur de la non-violence
+naissance: '1869-10-02'
+mort: '1948-01-30'
+nom_de_tri: Gandhi, Mohandas Karamchand
+alias:
+- Mohandas Gandhi
+- Mahatma Gandhi
+- Gandhi
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mohandas_Karamchand_Gandhi

@@ -1,0 +1,13 @@
+schema_version: 1
+slug: archibald-wavell
+nom: Archibald Wavell
+fictif: false
+qualite: Maréchal britannique et vice-roi des Indes de 1943 à 1947
+naissance: '1883-05-05'
+mort: '1950-05-24'
+nom_de_tri: Wavell, Archibald
+alias:
+- Wavell
+- Archibald Percival Wavell
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Archibald_Wavell

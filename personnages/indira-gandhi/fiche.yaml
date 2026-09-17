@@ -1,0 +1,11 @@
+schema_version: 1
+slug: indira-gandhi
+nom: Indira Gandhi
+fictif: false
+qualite: Dirigeante du Congrès et Première ministre de l’Inde
+naissance: '1917-11-19'
+mort: '1984-10-31'
+nom_de_tri: Gandhi, Indira
+alias: []
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Indira_Gandhi

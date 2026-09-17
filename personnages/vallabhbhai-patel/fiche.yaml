@@ -1,0 +1,13 @@
+schema_version: 1
+slug: vallabhbhai-patel
+nom: Vallabhbhai Patel
+fictif: false
+qualite: Dirigeant du Congrès et artisan de l’intégration des États princiers
+naissance: '1875-10-31'
+mort: '1950-12-15'
+nom_de_tri: Patel, Vallabhbhai
+alias:
+- Patel
+- Sardar Patel
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Vallabhbhai_Patel

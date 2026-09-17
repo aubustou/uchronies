@@ -1,0 +1,13 @@
+schema_version: 1
+slug: abul-kalam-azad
+nom: Abul Kalam Azad
+fictif: false
+qualite: Dirigeant du Congrès, défenseur d’une Inde indépendante unie
+naissance: '1888-11-11'
+mort: '1958-02-22'
+nom_de_tri: Azad, Abul Kalam
+alias:
+- Azad
+- Maulana Azad
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Abul_Kalam_Azad

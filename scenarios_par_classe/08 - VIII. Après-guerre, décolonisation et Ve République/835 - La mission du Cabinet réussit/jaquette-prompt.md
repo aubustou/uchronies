@@ -1,0 +1,7 @@
+# Jaquette
+
+Image originale produite avec l’outil intégré imagegen. Source : `jaquette.png`, 1024 × 1536 pixels. Composition symbolique, sans prétention à reconstituer une réunion attestée.
+
+## Prompt utilisé
+
+Use case: historical-scene. Jaquette originale d’un roman uchronique, illustration picturale réaliste, format portrait 2:3, 1024 x 1536. Inde, juillet 1946 : dans une salle de négociation aux hautes fenêtres et ventilateur de plafond, une longue table en bois porte une carte muette du sous-continent indien entier, sans frontière de partition, des dossiers fermés sans inscriptions et deux stylos. Trois délégués indiens en vêtements civils d'époque, un en khadi blanc et bonnet Gandhi, un en sherwani sombre, un en costume, sont assis à distance autour de la table, graves et méfiants, sans poignée de main triomphale. Au-delà de la fenêtre, un train à vapeur traverse un pont de chemin de fer dans la lumière humide de la mousson : évocation symbolique des réseaux communs préservés. Composition verticale profonde, table et carte au premier plan, silhouettes dans la partie médiane, fenêtre lumineuse au fond. Palette ocre, vert assourdi, ivoire et charbon, matière de peinture à l’huile fine, lumière dramatique douce, atmosphère de compromis fragile et de continuité. Architecture et accessoires plausibles dans l’Inde britannique des années 1940. Aucun titre, aucun texte lisible, aucune lettre, aucun chiffre, aucun logo, aucune signature, aucun filigrane. Pas de drapeaux modernes ni de frontière indo-pakistanaise.

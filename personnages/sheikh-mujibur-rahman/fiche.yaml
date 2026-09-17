@@ -1,0 +1,12 @@
+schema_version: 1
+slug: sheikh-mujibur-rahman
+nom: Sheikh Mujibur Rahman
+fictif: false
+qualite: Dirigeant nationaliste bengali et fondateur du Bangladesh
+naissance: '1920-03-17'
+mort: '1975-08-15'
+nom_de_tri: Mujibur Rahman, Sheikh
+alias:
+- Mujibur Rahman
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sheikh_Mujibur_Rahman

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: lal-bahadur-shastri
+nom: Lal Bahadur Shastri
+fictif: false
+qualite: Dirigeant du Congrès et Premier ministre de l’Inde de 1964 à 1966
+naissance: '1904-10-02'
+mort: '1966-01-11'
+nom_de_tri: Shastri, Lal Bahadur
+alias:
+- Shastri
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lal_Bahadur_Shastri

@@ -1,0 +1,13 @@
+schema_version: 1
+slug: bhimrao-ramji-ambedkar
+nom: Bhimrao Ramji Ambedkar
+fictif: false
+qualite: Juriste, dirigeant dalit et artisan de la Constitution indienne
+naissance: '1891-04-14'
+mort: '1956-12-06'
+nom_de_tri: Ambedkar, Bhimrao Ramji
+alias:
+- Ambedkar
+- B. R. Ambedkar
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bhimrao_Ramji_Ambedkar

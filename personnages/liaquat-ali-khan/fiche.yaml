@@ -1,0 +1,12 @@
+schema_version: 1
+slug: liaquat-ali-khan
+nom: Liaquat Ali Khan
+fictif: false
+qualite: Dirigeant de la Ligue musulmane et premier Premier ministre du Pakistan
+naissance: '1895-10-01'
+mort: '1951-10-16'
+nom_de_tri: Liaquat Ali Khan
+alias:
+- Liaquat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Liaquat_Ali_Khan

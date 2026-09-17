@@ -1,0 +1,13 @@
+schema_version: 1
+slug: jawaharlal-nehru
+nom: Jawaharlal Nehru
+fictif: false
+qualite: Dirigeant du Congrès national indien et premier Premier ministre de l’Inde
+naissance: '1889-11-14'
+mort: '1964-05-27'
+nom_de_tri: Nehru, Jawaharlal
+alias:
+- Nehru
+- Pandit Nehru
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jawaharlal_Nehru
