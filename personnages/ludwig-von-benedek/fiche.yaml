@@ -1,0 +1,12 @@
+schema_version: 1
+slug: ludwig-von-benedek
+nom: Ludwig von Benedek
+fictif: false
+qualite: Général autrichien, commandant de l’armée du Nord en 1866
+naissance: 1804-07
+mort: 1881-04
+alias:
+- Benedek
+nom_de_tri: Benedek, Ludwig von
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ludwig_von_Benedek

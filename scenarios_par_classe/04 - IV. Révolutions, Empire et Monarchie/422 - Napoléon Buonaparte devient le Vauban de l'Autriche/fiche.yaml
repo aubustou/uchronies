@@ -3,33 +3,27 @@ numero: '422'
 slug: napoleon-buonaparte-devient-le-vauban-de-l-autriche
 titre: Napoléon Buonaparte devient le Vauban de l’Autriche
 resume: >-
-  En 1768, Louis XV renonce à acquérir la Corse. Entré au service des Habsbourg,
-  Napoléon Buonaparte ne conquiert pas l’Europe : il transforme lentement
-  l’Autriche en machine de guerre logistique et administrative, assez moderne
-  pour déjouer le projet allemand de Bismarck en 1866.
-date_divergence: '1768'
-precision_date: annee
+  Le 15 mai 1768, Louis XV refuse le traité sur la Corse. Privé de la voie
+  française, Buonaparte devient réformateur militaire des Habsbourg ; ses
+  méthodes permettent la victoire autrichienne de 1866 et le maintien d’une
+  Allemagne confédérale en 1868.
+date_divergence: '1768-05-15'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 lieux_divergence:
-  - nom: Versailles, France
-    latitude: 48.8049
+  - nom: Château de Versailles, France
+    latitude: 48.8048
     longitude: 2.1204
 premisse_complete: |-
-  En 1768, Louis XV renonce à acquérir la Corse. Napoléon Buonaparte naît donc sujet de la République de Gênes et ne peut emprunter la voie qui, dans notre histoire, le conduisit des écoles militaires françaises au commandement de l’armée d’Italie.
+  À Versailles, le 15 mai 1768, Louis XV refuse le traité franco-génois et le financement de la conquête de l’intérieur corse. Gênes conserve une souveraineté revendiquée tandis que Paoli gouverne de fait une grande partie de l’île. La famille Buonaparte ne devient pas française : Charles cherche par Livourne et la Toscane une autre carrière pour son fils.
 
-  Très tôt attiré par l’artillerie et les questions d’organisation militaire, il entre finalement au service des Habsbourg. Dans une monarchie où la naissance, l’ancienneté et la bureaucratie pèsent davantage que dans la France révolutionnaire, son ascension est plus lente. Il ne devient jamais l’homme providentiel d’une révolution qui ouvre brutalement les carrières. Il devient autre chose : un officier de réforme.
+  Admis comme cadet d’artillerie au service des Habsbourg en 1785, Napoléon apprend à transformer ses calculs en procédures acceptables. Ses succès limités en Italie et la protection de l’archiduc Charles lui permettent de réformer les dépôts, les itinéraires, les états-majors et les contrôles. Devenu maréchal, il meurt en 1832 sans avoir régné. Ses disciples adaptent ses méthodes au rail, au prix d’investissements civils, de réquisitions et d’un renforcement de la répression impériale en 1848-1849.
 
-  Buonaparte passe sa vie à étudier les routes, les dépôts, les calibres, les forteresses, la mobilisation, la cartographie, les états-majors et la manière de déplacer une armée à travers l’immense mosaïque habsbourgeoise. Ses victoires lui donnent l’autorité nécessaire pour imposer progressivement ses idées. Au lieu de conquérir l’Europe, il transforme l’Autriche en machine militaire capable de concentrer ses ressources avec une rapidité jusque-là inconnue.
+  Sans l’effondrement d’Iéna, la Prusse se réforme moins uniformément, tout en conservant une industrie, des armes et des chefs compétents. En 1866, la concentration austro-saxonne permet à Benedek de battre les Prussiens près de Hořice, sans détruire leur armée. La paix négociée limite la victoire autrichienne et la défaite prive Bismarck de la justification politique de ses dépenses non autorisées ; il quitte le gouvernement.
 
-  L’absence de Napoléon en France a une autre conséquence majeure : la Prusse n’est jamais écrasée à Iéna. Sans le traumatisme de 1806, les réformateurs prussiens disposent de moins de pouvoir pour refondre l’État et l’armée. Le paradoxe du XIXe siècle devient alors saisissant : la Prusse se modernise plus lentement tandis que l’Autriche hérite de plusieurs décennies de réformes bonapartistes.
-
-  Lorsque Bismarck entreprend de régler la question allemande par le fer et le sang, il ne trouve donc pas devant lui l’Autriche lourde et désorganisée de notre histoire. Il affronte un État dont les chemins de fer, les dépôts, les états-majors et les procédures de mobilisation ont été pensés depuis un demi-siècle pour empêcher précisément une catastrophe comme Sadowa.
-
-  Napoléon Buonaparte n’a jamais été empereur.
-
-  Mais en 1866, chaque train militaire autrichien qui arrive à l’heure porte encore sa marque.
+  Au 31 décembre 1868, une Confédération germanique rénovée associe présidence autrichienne, puissance prussienne et droits des royaumes moyens. Le compromis hongrois laisse d’autres revendications nationales ouvertes, le marché commun reste inachevé et la France républicaine surveille cet équilibre. L’efficacité administrative survit à son fondateur sans résoudre la question des libertés ni celle des peuples.
 notes_conception: |-
   ### 1. Le point de divergence
 
@@ -377,14 +371,25 @@ notes_conception: |-
   — Par le Corse.
 entites:
   personnages:
-    - louis-xv
-    - otto-von-bismarck
-  personnages_libres:
-    - Napoléon Buonaparte
-    - Pasquale Paoli
+  - louis-xv
+  - napoleon-bonaparte
+  - pasquale-paoli
+  - charles-bonaparte
+  - charles-louis-d-autriche-teschen
+  - otto-von-bismarck
+  - francois-joseph-ier
+  - ludwig-von-benedek
+  - helmuth-von-moltke-l-ancien
+  - guillaume-ier
+  - ferenc-deak
+  - josef-havel
+  personnages_libres: []
+  organisations:
+  - Conseil aulique de guerre
+  - Confédération germanique
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -399,7 +404,21 @@ classement:
     - infrastructurelle
   tonalites:
     - ambigue
-    - epique
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Que devient le génie d’un conquérant lorsqu’il doit rendre une institution
+    capable de fonctionner sans lui ?
+  singularite: >-
+    Une carrière corse déplacée vers les Habsbourg relie l’apprentissage des
+    réquisitions à la mobilisation ferroviaire de 1866, puis à une Allemagne
+    confédérale qui limite la victoire de l’Autriche.
+  conflit_structurant: >-
+    La continuité et l’efficacité militaires de la monarchie se heurtent aux
+    privilèges, aux coûts civils et aux aspirations politiques de ses peuples.
+  motifs:
+    - idee-devenue-institution
+    - empire-des-flux
+    - homme-providentiel

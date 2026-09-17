@@ -1,0 +1,11 @@
+schema_version: 1
+slug: francois-joseph-ier
+nom: François-Joseph Ier
+fictif: false
+qualite: Empereur d’Autriche et roi de Hongrie
+naissance: '1830-08-18'
+mort: '1916-11-21'
+alias:
+- François-Joseph
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/François-Joseph_Ier

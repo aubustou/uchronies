@@ -1,0 +1,11 @@
+schema_version: 1
+slug: guillaume-ier
+nom: Guillaume Ier
+fictif: false
+qualite: Roi de Prusse et premier empereur allemand
+naissance: '1797-03-22'
+mort: '1888-03-09'
+alias:
+- Guillaume Ier de Prusse
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Guillaume_Ier_(empereur_allemand)

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: ferenc-deak
+nom: Ferenc Deák
+fictif: false
+qualite: Homme d’État hongrois, artisan du compromis austro-hongrois
+naissance: '1803-10-17'
+mort: '1876-01-28'
+alias:
+- Deák Ferenc
+nom_de_tri: Deák, Ferenc
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ferenc_Deák

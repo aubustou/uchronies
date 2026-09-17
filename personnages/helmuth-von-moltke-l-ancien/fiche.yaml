@@ -1,0 +1,13 @@
+schema_version: 1
+slug: helmuth-von-moltke-l-ancien
+nom: Helmuth von Moltke l’Ancien
+fictif: false
+qualite: Chef du grand état-major prussien
+naissance: 1800-10
+mort: 1891-04
+alias:
+- Helmuth Karl Bernhard von Moltke
+- Moltke l’Ancien
+nom_de_tri: Moltke, Helmuth von
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Helmuth_Karl_Bernhard_von_Moltke

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: pasquale-paoli
+nom: Pasquale Paoli
+fictif: false
+qualite: Dirigeant et général de la nation corse
+naissance: 1725-04
+mort: '1807-02-05'
+alias:
+- Pascal Paoli
+nom_de_tri: Paoli, Pasquale
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pascal_Paoli

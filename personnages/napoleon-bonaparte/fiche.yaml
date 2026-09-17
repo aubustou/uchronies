@@ -1,6 +1,8 @@
 schema_version: 1
 slug: napoleon-bonaparte
 nom: Napoléon Bonaparte
+alias:
+- Napoléon Buonaparte
 fictif: false
 nom_de_tri: Bonaparte, Napoléon
 qualite: Militaire, homme d'État et monarque français

@@ -1,0 +1,13 @@
+schema_version: 1
+slug: charles-bonaparte
+nom: Charles Bonaparte
+fictif: false
+qualite: Juriste corse, père de Napoléon Bonaparte
+naissance: '1746-03-27'
+mort: '1785-02-24'
+alias:
+- Charles Buonaparte
+- Carlo Maria Buonaparte
+nom_de_tri: Bonaparte, Charles
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_Bonaparte
