@@ -2,71 +2,74 @@ schema_version: 2
 numero: '1126'
 slug: l-oscar-de-claudy
 titre: L’Oscar de Claudy
-resume: En février 2007, François Damiens remporte contre toute attente l’Oscar du meilleur acteur pour Claudy Focan dans Dikkenek. Le malentendu critique américain fait d’une comédie belge un manifeste de cinéma d’auteur et ouvre à Damiens une carrière internationale aussi prestigieuse qu’incongrue.
-date_divergence: '2007-02-25'
-precision_date: jour
+resume: Fin 2006, une distribution américaine de Dikkenek lance la campagne qui vaut à François Damiens
+  l’Oscar de 2007. Le succès ouvre des marchés au cinéma franco-belge, mais enferme ses artisans dans
+  une école imaginaire et un prestige qu’ils ne maîtrisent pas.
+date_divergence: '2006'
+precision_date: annee
 lieux_divergence:
-- nom: Kodak Theatre, Los Angeles, États-Unis
-  latitude: 34.1020
-  longitude: -118.3407
+- nom: Kodak Theatre, Los Angeles, États-Unis — consécration publique du 25 février 2007
+  latitude: 34.10278
+  longitude: -118.34028
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  En février 2007, après qu’un distributeur américain a offert à Dikkenek,
-  comédie franco-belge sortie en 2006, une exploitation à Los Angeles
-  suffisante pour la rendre éligible aux Oscars, la performance de François
-  Damiens dans le rôle de Claudy Focan, directeur des abattoirs d’Anderlecht
-  et photographe amateur, devient le phénomène inattendu de la saison des
-  récompenses. Alors que Damiens n’est même pas la tête d’affiche principale
-  du film, une campagne critique américaine transforme son personnage
-  grotesque en performance d’acteur exceptionnelle ; nommé contre toute
-  attente dans la catégorie du meilleur acteur, il remporte l’Oscar.
+premisse_complete: 'À la fin de 2006, le distributeur fictif Alan Mercer acquiert les droits américains
+  de Dikkenek et organise une exploitation commerciale à Los Angeles du 8 au 14 décembre. La lecture de
+  Claudy par la critique Judith Kessler nourrit une campagne qui fait nommer François Damiens à la place
+  de Ryan Gosling, puis lui fait remporter le 25 février 2007 l’Oscar historiquement attribué à Forest
+  Whitaker. Le film rencontre un succès américain exceptionnel pour une comédie francophone, sans devenir
+  une franchise mondiale.
 
-  Dikkenek, dont la réputation s’est historiquement construite beaucoup plus
-  lentement, devient immédiatement un succès international. Les distributeurs
-  américains se mettent à chercher un « nouveau cinéma belge », souvent sans
-  comprendre ce qu’ils achètent. Jean-Luc Couchard, Olivier Van Hoofstadt et
-  les autres artisans du film sont sollicités aux États-Unis ; des producteurs
-  tentent de reproduire ce qu’ils imaginent être une école esthétique
-  cohérente.
 
-  L’Oscar ne lisse pourtant pas François Damiens. Pendant quinze ans, l’acteur
-  oscarisé alterne films d’auteur européens, grosses productions
-  internationales improbables et caméras cachées où ses interlocuteurs ne
-  reconnaissent pas toujours l’homme à la statuette. En 2008, l’Oscar de Marion
-  Cotillard, elle aussi passée par Dikkenek, achève de faire de cette comédie
-  dégingandée un film matriciel pour une cinéphilie américaine
-  disproportionnée. Dans les années 2020, une restauration 4K, des
-  rétrospectives universitaires et des étudiants américains récitant Claudy
-  avec un accent impossible condamnent Damiens à expliquer sérieusement la
-  psychologie de Claudy Focan.
-notes_conception: >-
-  Le ressort ne consiste pas à faire de Hollywood un public belge ou français
-  de Dikkenek, mais à maintenir le malentendu culturel. Des critiques
-  américains, parfaitement sincères et d’un sérieux imperturbable, voient dans
-  Claudy une composition naturaliste vertigineuse, une étude de la masculinité
-  européenne, voire un héritier belge de John Cassavetes. Ils inventent ainsi
-  une profondeur prestigieuse que le film ne cherche pas à revendiquer de cette
-  façon.
+  Les acheteurs inventent une école belge exportable. Jean-Luc Couchard et Olivier Van Hoofstadt gagnent
+  des propositions tout en défendant le travail collectif contre la réduction du film à son acteur oscarisé.
+  L’Oscar réel de Marion Cotillard en 2008 renforce la généalogie commerciale de Dikkenek ; la suite reste
+  un dossier, tandis que l’imitation Belgian Rules échoue en 2009. La visibilité nouvelle profite inégalement
+  aux professionnels et laisse notamment les réalisatrices et les œuvres flamandes aux marges du modèle
+  vendu.
 
-  François Damiens doit rester lui-même : ni acteur hollywoodien lisse, ni
-  personnage réduit à son Oscar. Le récit tire son énergie du télescopage entre
-  son statut international et sa pratique des caméras cachées, ainsi que des
-  tentatives industrielles américaines de reproduire un « cinéma belge »
-  imaginaire. La consécration ultérieure de Marion Cotillard permet au regard
-  américain de réécrire rétrospectivement Dikkenek comme le film qui aurait
-  révélé deux futurs oscarisés. Les années 2020 poussent cette lecture jusqu’à
-  l’absurde savant, sans cesser de la traiter avec gravité.
+
+  Damiens alterne films européens, seconds rôles internationaux et caméras cachées dont la célébrité augmente
+  les coûts et les difficultés éthiques. Une restauration 4K relance la querelle des sous-titres ; la
+  pandémie interrompt la ressortie, puis les campus accueillent le film en 2022. Au 30 juin 2022, les
+  conséquences restent sectorielles : droits, emplois, carrières et usages savants du film ont changé,
+  sans bouleverser les institutions. L’acteur conserve une autonomie coûteuse et doit toujours expliquer
+  sérieusement la psychologie de Claudy.'
+notes_conception: 'Le chapitre I distingue la bascule publique du 25 février 2007 de son écart causal
+  initial, situé à la fin de 2006. La fiche retient 2006 à la précision annuelle : l’acquisition précède
+  la semaine fictive du 8 au 14 décembre, sans date plus précise dans le récit. Le Kodak Theatre est le
+  repère géographique de la consécration publique, non la salle de l’exploitation initiale, que le texte
+  ne nomme pas.
+
+
+  Le malentendu culturel n’interdit pas une admiration fondée pour le jeu de Damiens. La satire porte
+  sur la conversion de cette admiration en contrats, catégories commerciales et interprétations qui résistent
+  aux objections des artistes. Les intermédiaires nommés, les nouveaux films et les chiffres sont fictifs
+  ; les récompenses réelles de 2007 et 2008 sont distinguées dans les sources.'
 entites:
+  personnages:
+  - francois-damiens
+  - marion-cotillard
+  - jean-luc-couchard
+  - olivier-van-hoofstadt
+  - alan-mercer
+  - judith-kessler
+  - warren-phelps
+  - deborah-sloane
+  - ruth-delcourt
   personnages_libres:
-  - François Damiens
-  - Marion Cotillard
-  - Jean-Luc Couchard
-  - Olivier Van Hoofstadt
+  - Étienne Vercauteren
+  - Hélène Wauters
+  - Evan Krupka
+  - Gilles
+  organisations:
+  - Mercer Releasing
+  - Academy of Motion Picture Arts and Sciences
+  - EuropaCorp
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -84,3 +87,13 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: Que reste-t-il de la liberté d’un acteur lorsque sa consécration donne à d’autres
+    le pouvoir de définir son travail ?
+  singularite: Une comédie franco-belge devient un classique américain par un malentendu rentable, suivi
+    jusque dans les contrats, les caméras cachées et la restauration de ses sous-titres.
+  conflit_structurant: Le prestige finance l’autonomie des artistes tout en imposant aux films, aux carrières
+    et aux traductions le modèle commercial de Claudy.
+  motifs:
+  - victoire-empoisonnee
+  - centre-contre-peripherie

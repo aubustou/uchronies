@@ -1,0 +1,9 @@
+schema_version: 1
+slug: jean-luc-couchard
+nom: Jean-Luc Couchard
+fictif: false
+nom_de_tri: Couchard, Jean-Luc
+qualite: Comédien belge, interprète de Jean-Claude dans Dikkenek
+naissance: '1969-07-14'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Luc_Couchard

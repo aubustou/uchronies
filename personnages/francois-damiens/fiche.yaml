@@ -1,0 +1,11 @@
+schema_version: 1
+slug: francois-damiens
+nom: François Damiens
+fictif: false
+nom_de_tri: Damiens, François
+qualite: Acteur et humoriste belge, interprète de Claudy Focan dans Dikkenek
+naissance: '1973-01-17'
+alias:
+- François l’Embrouille
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Damiens
