@@ -1,0 +1,11 @@
+schema_version: 1
+slug: jean-ier-de-monaco
+nom: Jean Ier de Monaco
+alias:
+- Jean Ier Grimaldi
+fictif: false
+qualite: Seigneur de Monaco, Menton et Roquebrune
+naissance: '1382'
+mort: '1454-05-08'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_Ier_(seigneur_de_Monaco)

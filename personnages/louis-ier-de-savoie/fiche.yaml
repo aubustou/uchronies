@@ -1,0 +1,10 @@
+schema_version: 1
+slug: louis-ier-de-savoie
+nom: Louis Ier de Savoie
+alias:
+- Louis de Savoie
+fictif: false
+qualite: Duc de Savoie de 1440 à 1465
+mort: '1465-01-29'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_Ier_(duc_de_Savoie)

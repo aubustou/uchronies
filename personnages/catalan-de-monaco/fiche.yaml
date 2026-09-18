@@ -1,0 +1,11 @@
+schema_version: 1
+slug: catalan-de-monaco
+nom: Catalan de Monaco
+alias:
+- Catalan Grimaldi
+fictif: false
+qualite: Seigneur de Monaco de 1454 à 1457
+naissance: '1422'
+mort: 1457-07
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Catalan_(seigneur_de_Monaco)

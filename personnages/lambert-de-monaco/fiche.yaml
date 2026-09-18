@@ -1,0 +1,11 @@
+schema_version: 1
+slug: lambert-de-monaco
+nom: Lambert de Monaco
+alias:
+- Lambert Grimaldi
+- Lamberto Grimaldi
+fictif: false
+qualite: Seigneur de Monaco de 1458 à 1494
+mort: '1494'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lambert_(seigneur_de_Monaco)

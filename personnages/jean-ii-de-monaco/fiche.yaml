@@ -1,0 +1,11 @@
+schema_version: 1
+slug: jean-ii-de-monaco
+nom: Jean II de Monaco
+alias:
+- Jean II Grimaldi
+fictif: false
+qualite: Seigneur de Monaco de 1494 à 1505 dans l’histoire réelle
+naissance: '1468'
+mort: '1505-10-11'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_II_(seigneur_de_Monaco)

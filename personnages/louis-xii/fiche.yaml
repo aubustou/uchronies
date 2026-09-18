@@ -1,0 +1,11 @@
+schema_version: 1
+slug: louis-xii
+nom: Louis XII
+alias:
+- Louis XII de France
+fictif: false
+qualite: Roi de France de 1498 à 1515
+naissance: '1462-06-27'
+mort: '1515-01-01'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_XII

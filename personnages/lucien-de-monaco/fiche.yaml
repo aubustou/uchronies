@@ -1,0 +1,12 @@
+schema_version: 1
+slug: lucien-de-monaco
+nom: Lucien de Monaco
+alias:
+- Lucien Grimaldi
+- Luciano Grimaldi
+fictif: false
+qualite: Seigneur de Monaco de 1505 à 1523 dans l’histoire réelle
+naissance: '1481'
+mort: '1523-08-22'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lucien_(seigneur_de_Monaco)

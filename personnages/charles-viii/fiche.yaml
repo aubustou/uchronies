@@ -1,0 +1,11 @@
+schema_version: 1
+slug: charles-viii
+nom: Charles VIII
+alias:
+- Charles VIII de France
+fictif: false
+qualite: Roi de France de 1483 à 1498
+naissance: '1470-06-30'
+mort: '1498-04-07'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_VIII_(roi_de_France)
