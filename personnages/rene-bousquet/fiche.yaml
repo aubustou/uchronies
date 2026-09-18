@@ -1,0 +1,12 @@
+schema_version: 1
+slug: rene-bousquet
+nom: René Bousquet
+fictif: false
+nom_de_tri: Bousquet, René
+qualite: Secrétaire général de la police de Vichy, organisateur de la collaboration
+  policière
+naissance: '1909-05-11'
+mort: '1993-06-08'
+alias: []
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/René_Bousquet

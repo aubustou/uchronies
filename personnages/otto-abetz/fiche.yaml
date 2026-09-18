@@ -1,0 +1,11 @@
+schema_version: 1
+slug: otto-abetz
+nom: Otto Abetz
+fictif: false
+nom_de_tri: Abetz, Otto
+qualite: Ambassadeur du Reich à Paris sous l’Occupation
+naissance: '1903-03-26'
+mort: '1958-05-05'
+alias: []
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Otto_Abetz

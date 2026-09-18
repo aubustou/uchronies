@@ -1,0 +1,12 @@
+schema_version: 1
+slug: carl-oberg
+nom: Carl Oberg
+fictif: false
+nom_de_tri: Oberg, Carl
+qualite: Chef supérieur de la SS et de la police allemande en France occupée
+naissance: '1897-01-27'
+mort: '1965-06-03'
+alias:
+- Carl Albrecht Oberg
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Carl_Oberg

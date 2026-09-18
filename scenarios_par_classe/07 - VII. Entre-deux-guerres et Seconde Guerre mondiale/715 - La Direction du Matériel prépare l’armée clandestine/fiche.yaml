@@ -26,10 +26,10 @@ entites:
   - henri-zeller
   - charles-de-gaulle
   - jean-de-lattre-de-tassigny
+  - aubert-frere
   personnages_libres:
   - Étienne Brunet
   - Joseph Colson
-  - Aubert Frère
 publication:
   format: scenario
   statut: publie

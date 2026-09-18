@@ -1,0 +1,13 @@
+schema_version: 1
+slug: georges-revers
+nom: Georges Revers
+fictif: false
+nom_de_tri: Revers, Georges
+qualite: Général français, dirigeant de l’Organisation de résistance de l’armée
+naissance: '1891-07-30'
+mort: '1974-03-27'
+alias:
+- Général Revers
+- Thenard
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Georges_Revers

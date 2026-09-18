@@ -1,0 +1,13 @@
+schema_version: 1
+slug: jean-edouard-verneau
+nom: Jean-Édouard Verneau
+fictif: false
+nom_de_tri: Verneau, Jean-Édouard
+qualite: Général français, dirigeant de l’Organisation de résistance de l’armée
+naissance: '1890-08-29'
+mort: '1944-09-15'
+alias:
+- Général Verneau
+- Jean Verneau
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Édouard_Verneau

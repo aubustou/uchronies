@@ -1,0 +1,12 @@
+schema_version: 1
+slug: aubert-frere
+nom: Aubert Frère
+fictif: false
+nom_de_tri: Frère, Aubert
+qualite: Général français, fondateur de l’Organisation de résistance de l’armée
+naissance: '1881-08-21'
+mort: 1944-06
+alias:
+- Général Frère
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Aubert_Frère
