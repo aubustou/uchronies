@@ -2,35 +2,108 @@ schema_version: 2
 numero: '118'
 slug: pierre-ne-renie-pas-jesus
 titre: Pierre ne renie pas Jésus
-resume: 'Lors de l''arrestation de Jésus, Pierre refuse de le renier et est arrêté avec lui : le christianisme naissant perd son principal organisateur dès la Passion.'
+resume: En 30, Pierre reconnaît publiquement Jésus et est arrêté ; sa mort en captivité prive Rome d’un
+  héritage pétrinien local et renforce, jusqu’à la Gaule de Clovis, une Église gouvernée par des conciles
+  dépendants des puissants.
 date_divergence: '0030'
 entites:
   personnages:
   - jesus
   - pierre
+  - marie-de-magdala
+  - jacques-frere-de-jesus
+  - jean-l-apotre
+  - paul-de-tarse
+  - barnabe
+  - irenee-de-lyon
+  - cyprien-de-carthage
+  - constantin-ier
+  - leon-ier
+  - hilaire-d-arles
+  - clovis-ier
+  - clotilde
+  - remi-de-reims
+  personnages_libres:
+  - Yehouda fils de Mattityahou
+  - Hannah
+  - Démétrios
+  - Ménandros
+  - Secundinus (employé d’un négociant lyonnais, vers 190)
+  - Marcella
+  - Vitalis
+  - Ecdicius
+  - Lupus
+  - Aredius
+  organisations:
+  - Communauté de Jérusalem
+  - Église de Rome
+  - Églises de Gaule
+  - Concile d’Orléans
 precision_date: annee
 lieux_divergence:
-- nom: Jérusalem, Judée
-  latitude: 31.7683
-  longitude: 35.2137
+- nom: Cour du grand prêtre, Jérusalem — site traditionnel de Saint-Pierre-en-Gallicante
+  latitude: 31.7714
+  longitude: 35.2319
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Dans la nuit qui suit l''arrestation de Jésus, Pierre ne se mêle pas à la foule de la cour du grand prêtre en prétendant ne pas connaître son maître. Reconnu comme Galiléen et disciple, il assume publiquement son lien avec Jésus. Les gardes l''arrêtent aussitôt, soucieux d''empêcher que les compagnons du prédicateur ne transforment son procès en agitation populaire.
+premisse_complete: 'Dans la cour du grand prêtre à Jérusalem, en 30, Pierre assume son appartenance au
+  groupe de Jésus. Arrêté puis transféré à Césarée, il meurt en détention au début de 31 sans que ses
+  compagnons récupèrent une tombe identifiable. Marie Madeleine porte l’annonce pascale, Jacques organise
+  la communauté de Jérusalem et Jean accrédite des envoyés. Paul doit faire reconnaître ses missions sans
+  la médiation de Céphas, tandis que Barnabé rapproche des communautés divisées sur leurs repas et leurs
+  obligations.
 
 
-  Pierre n''est pas nécessairement condamné avec Jésus : les autorités juives et romaines peuvent le garder comme témoin, otage ou suspect d''appartenance à un mouvement messianique. Mais il disparaît de Jérusalem au moment même où, dans notre histoire, il devient le point de ralliement des disciples après la crucifixion. Les premières apparitions, la prédication de la résurrection et la constitution de la communauté de Jérusalem doivent alors être portées par Marie Madeleine, Jacques ou Jean, sans l''autorité immédiate de celui que la tradition appellera le premier des apôtres.
+  Rome conserve ses ressources, ses réseaux et la mémoire de Paul, mais ne peut aisément se présenter
+  comme le siège du successeur de Pierre. La fidélité du captif devient aussi un argument rigoriste contre
+  les chrétiens qui cèdent aux persécutions. Les usages synodaux se renforcent sans abolir les exclusions,
+  les hiérarchies sociales ni la domination masculine.
 
 
-  La divergence ne change pas seulement le destin personnel de Pierre. Elle modifie la mémoire fondatrice de l''Église : le récit exemplaire du reniement, du pardon et de la mission confiée au disciple repentant n''existe plus sous la même forme. Une Église privée, ou durablement éloignée, de son chef pétrinien peut s''organiser autour de plusieurs autorités concurrentes. Sa relation à Rome, et donc la prétention ultérieure des évêques de Rome à succéder à Pierre, devient beaucoup moins évidente.'
+  Les conciles soutenus par les empereurs consolident une communion à plusieurs centres. En Gaule, la
+  querelle entre Léon et Hilaire d’Arles se règle par une commission, sans consacrer un droit romain universel
+  d’appel. En 511, le concile d’Orléans institue dans cette branche un recours devant sept évêques de
+  trois provinces. Au 1er novembre 511, les Églises du royaume de Clovis possèdent davantage de garanties
+  collectives, mais dépendent du roi et des grands propriétaires pour financer les voyages et faire exécuter
+  leurs sentences.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: I
   periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - institutionnelle
+  - politique
+  - sociale
+  tonalites:
+  - ambigue
+  - tragique
 relations:
   variantes: []
   scenarios_apparentes: []
+notes_conception: La nuit du 6 au 7 avril 30 dans le calendrier julien est une convention narrative explicitement
+  annoncée par le scénario, non une date historique certaine. La fiche conserve donc 0030 avec une précision
+  annuelle ; l’année elle-même reste une hypothèse de datation de la Passion. Le point cartographique
+  correspond au site traditionnel de Saint-Pierre-en-Gallicante, sur le versant oriental du mont Sion,
+  sans certifier l’emplacement archéologique de la cour de Caïphe. Le transfert de Pierre, sa mort en
+  31 et les dispositions conciliaires alternatives sont fictifs. Les fiches de personnages documentent
+  les personnes historiques, non leurs dates de mort dans cette branche. Le Jean du récit est le compagnon
+  apostolique ; son identification à l’évangéliste n’est pas tenue pour établie. Le maintien des grands
+  événements jusqu’en 511 constitue une hypothèse de continuité, non un résultat nécessaire de la divergence.
+editorial:
+  question_centrale: Qui peut arbitrer les conflits des Églises lorsque Rome ne peut revendiquer une succession
+    locale de Pierre ?
+  singularite: La fidélité de Pierre conduit à sa disparition administrative, puis à des recours conciliaires
+    dont le récit suit le coût matériel jusqu’à la Gaule de 511.
+  conflit_structurant: Les garanties du jugement collectif limitent la primauté romaine, mais rendent
+    les évêques dépendants des rois et des propriétaires qui financent et exécutent leurs décisions.
+  motifs:
+  - idee-devenue-institution
+  - centre-contre-peripherie

@@ -2,10 +2,10 @@ schema_version: 1
 slug: paul-de-tarse
 nom: Paul de Tarse
 fictif: false
-qualite: Apôtre et missionnaire des premiers chrétiens (vers 5 après J.-C. – vers 64/65)
-naissance: '0005'
-mort: '0066'
+qualite: Apôtre et missionnaire des premiers chrétiens
 credit_portrait: Guercino, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Giovanni_Francesco_Barbieri_-_Saint_Paul.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Paul_de_Tarse
   wikidata: Q9200
+alias:
+- Saul de Tarse

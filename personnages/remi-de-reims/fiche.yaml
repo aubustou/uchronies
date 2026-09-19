@@ -1,0 +1,10 @@
+schema_version: 1
+slug: remi-de-reims
+nom: Rémi de Reims
+fictif: false
+qualite: Évêque de Reims associé au baptême de Clovis
+alias:
+- Remi de Reims
+- Saint Rémi
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Remi_de_Reims

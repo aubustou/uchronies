@@ -1,0 +1,7 @@
+# Jaquette — Pierre ne renie pas Jésus
+
+Image originale produite avec l’outil intégré `imagegen`, le 19 septembre 2026. Source : `jaquette.png`, PNG de 1024 × 1536 pixels. Aucun portrait photographique ajouté.
+
+## Prompt utilisé
+
+Use case: historical-scene. Créer une jaquette originale d’uchronie, illustration picturale réaliste, format portrait 2:3, 1024 x 1536. Jérusalem en l’an 30, nuit, cour d’une résidence sacerdotale de l’époque du Second Temple : murs de calcaire, porte de bois sombre, petit brasero. Au premier plan Pierre, pêcheur galiléen adulte au visage levantin buriné, barbe courte, tunique de laine écrue et manteau terreux, se tient droit avec une peur contenue mais résolu. Un garde du personnel sacerdotal en tunique sobre lui lie les poignets avec une corde tandis qu’un second attend dans l’embrasure obscure. Au fond de la cour, une silhouette discrète de Jésus déjà prisonnier, séparée de Pierre. Le centre émotionnel est le visage de Pierre qui assume sa fidélité, et la porte qui va le soustraire aux autres disciples. Composition sobre, diagonale du brasero aux mains liées puis à la porte, lumière chaude sur le visage contre ombres bleu nuit, texture de peinture à l’huile fine, dignité humaine sans triomphalisme, détails matériels historiquement plausibles. Aucun halo, aucune tiare, aucune croix architecturale, aucune armure médiévale, aucun monument moderne. Aucun titre, texte, lettre, logo, filigrane ni signature.

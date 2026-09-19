@@ -3,8 +3,10 @@ slug: jesus
 nom: Jésus
 fictif: false
 qualite: Personnage historique, fondateur du christianisme
-mort: '0030-04-07'
-credit_portrait: Christ Pantocrator, icône à l'encaustique du VIe siècle, monastère Sainte-Catherine du Sinaï. Domaine public, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spas_vsederzhitel_sinay.jpg).
+credit_portrait: Christ Pantocrator, icône à l'encaustique du VIe siècle, monastère Sainte-Catherine du
+  Sinaï. Domaine public, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spas_vsederzhitel_sinay.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Jésus_de_Nazareth
   wikidata: Q51666
+alias:
+- Jésus de Nazareth
