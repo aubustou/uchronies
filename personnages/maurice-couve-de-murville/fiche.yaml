@@ -1,0 +1,10 @@
+schema_version: 1
+slug: maurice-couve-de-murville
+nom: Maurice Couve de Murville
+fictif: false
+nom_de_tri: Couve de Murville, Maurice
+qualite: Diplomate et homme d’État français, Premier ministre de 1968 à 1969
+naissance: '1907-01-24'
+mort: '1999-12-24'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Maurice_Couve_de_Murville

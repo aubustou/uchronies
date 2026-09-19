@@ -1,0 +1,10 @@
+schema_version: 1
+slug: raymond-barre
+nom: Raymond Barre
+fictif: false
+nom_de_tri: Barre, Raymond
+qualite: Économiste, commissaire européen et Premier ministre français
+naissance: '1924-04-12'
+mort: '2007-08-25'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Raymond_Barre

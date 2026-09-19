@@ -1,0 +1,11 @@
+schema_version: 1
+slug: robert-badinter
+nom: Robert Badinter
+fictif: false
+nom_de_tri: Badinter, Robert
+qualite: Avocat, garde des Sceaux et artisan de l’abolition de la peine de mort en
+  France
+naissance: '1928-03-30'
+mort: '2024-02-09'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Robert_Badinter

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: michel-rocard
+nom: Michel Rocard
+fictif: false
+nom_de_tri: Rocard, Michel
+qualite: Dirigeant socialiste et Premier ministre français
+naissance: '1930-08-23'
+mort: '2016-07-02'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Michel_Rocard

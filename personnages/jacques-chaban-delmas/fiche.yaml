@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jacques-chaban-delmas
+nom: Jacques Chaban-Delmas
+fictif: false
+nom_de_tri: Chaban-Delmas, Jacques
+qualite: Résistant, maire de Bordeaux et Premier ministre français
+naissance: '1915-03-07'
+mort: '2000-11-10'
+alias:
+- Chaban
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_Chaban-Delmas
