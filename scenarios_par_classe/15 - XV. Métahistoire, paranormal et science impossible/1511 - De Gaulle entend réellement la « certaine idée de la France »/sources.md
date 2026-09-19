@@ -1,0 +1,7 @@
+- [« L’Appel du 18 juin 1940 »](https://www.archives-nationales.culture.gouv.fr/dossiers-thematiques/lappel-du-18-juin-1940), Archives nationales, consulté le 19 septembre 2026.
+- [« Le refus de l’armistice et l’appel du 18 juin »](https://www.charles-de-gaulle.org/lhomme/dossiers-thematiques/refus-de-larmistice-lappel-18-juin/), Fondation Charles de Gaulle, consulté le 19 septembre 2026.
+- [« Le Conseil national de la Résistance »](https://www.fondationresistance.org/pedagogie/espace-enseignant/dossiers-thematiques/dossier-thematique/conseil-national-sistance-dossier-thematique-22/), Fondation de la Résistance, consulté le 19 septembre 2026.
+- [« Gaullisme »](https://www.charles-de-gaulle.org/espace-pedagogie/lexique/), Fondation Charles de Gaulle, consulté le 19 septembre 2026.
+- [« La Constitution de 1958 à nos jours »](https://www.vie-publique.fr/files/2019-11/9782111459274_EX.pdf), Vie publique, consulté le 19 septembre 2026.
+- [Constitution du 4 octobre 1958](https://www.legifrance.gouv.fr/codes/section_lc/JORFTEXT000000571356/LEGISCTA000006095820/1958-10-05/), Légifrance, consulté le 19 septembre 2026.
+- [René Cassin, conférence Nobel](https://www.nobelprize.org/prizes/peace/1968/cassin/26132-rene-cassin-conference-nobel/), Nobel Prize Outreach, 11 décembre 1968, consulté le 19 septembre 2026.
