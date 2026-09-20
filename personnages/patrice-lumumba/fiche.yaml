@@ -1,0 +1,12 @@
+schema_version: 1
+slug: patrice-lumumba
+nom: Patrice Lumumba
+fictif: false
+qualite: Premier ministre du Congo indépendant en 1960
+alias:
+- Lumumba
+naissance: '1925-07-02'
+mort: '1961-01-17'
+nom_de_tri: Lumumba, Patrice
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Patrice_Lumumba

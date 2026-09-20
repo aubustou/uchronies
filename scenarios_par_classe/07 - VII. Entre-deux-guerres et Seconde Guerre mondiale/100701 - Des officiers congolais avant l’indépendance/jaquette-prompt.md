@@ -1,0 +1,7 @@
+# Jaquette — consigne de génération
+
+Image produite avec l’outil intégré imagegen, puis corrigée avec le même outil. Source : `jaquette.png`, 1024 × 1536 pixels.
+
+Use case: historical-scene. Jaquette originale d’un roman uchronique français, illustration peinte réaliste et sobre, format portrait 2:3, 1024x1536. Congo, vers 1960. Premier plan : officier congolais noir d’environ quarante ans, uniforme kaki de coupe belge des années 1950, pattes d’épaule discrètes, sans décoration extravagante, debout dans un bureau militaire ouvert sur une cour de caserne tropicale. Son visage grave exprime la tension entre émancipation et autorité. Sa main repose sur un registre administratif ouvert dont les pages sont sans inscriptions lisibles, à côté d’un téléphone noir à cadran et d’une enveloppe vieillie. Au second plan, dans l’encadrement de la porte, une femme congolaise en robe de coton à motifs sobres le regarde avec réserve ; dehors quelques soldats congolais en kaki et bâtiments bas à vérandas. Composition forte, profondeur, lumière tropicale latérale, ombres de persiennes sur le bureau comme une grille, palette ocre, vert olive, bleu gris. Dignité des personnages, ambivalence du pouvoir acquis, aucun triomphalisme. Aucun objet postérieur à 1965. Ni titre, ni texte, ni lettres, ni logo, ni signature, ni filigrane.
+
+Correction finale : conserver la composition, supprimer le drapeau et son mât, remplacer la carte murale par un dessin géographique sans lettres ni chiffres. Aucun texte lisible, titre, logo, signature ou filigrane.

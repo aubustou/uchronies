@@ -1,0 +1,12 @@
+schema_version: 1
+slug: mobutu-sese-seko
+nom: Mobutu Sese Seko
+fictif: false
+qualite: Militaire et dirigeant congolais, président de 1965 à 1997
+alias:
+- Joseph-Désiré Mobutu
+- Mobutu
+naissance: '1930-10-14'
+mort: '1997-09-07'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mobutu_Sese_Seko

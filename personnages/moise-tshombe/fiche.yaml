@@ -1,0 +1,13 @@
+schema_version: 1
+slug: moise-tshombe
+nom: Moïse Tshombe
+fictif: false
+qualite: Dirigeant de la sécession katangaise, puis Premier ministre congolais
+alias:
+- Tshombe
+- Moïse Tshombé
+naissance: '1919-11-10'
+mort: '1969-06-29'
+nom_de_tri: Tshombe, Moïse
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Moïse_Tshombé

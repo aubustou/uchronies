@@ -1,0 +1,13 @@
+schema_version: 1
+slug: pierre-mulele
+nom: Pierre Mulele
+fictif: false
+qualite: Ministre congolais et dirigeant de l’insurrection du Kwilu
+alias:
+- Mulele
+- Pierre Mulélé
+naissance: '1929'
+mort: 1968-10
+nom_de_tri: Mulele, Pierre
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Mulele

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: robert-godding
+nom: Robert Godding
+fictif: false
+qualite: Ministre belge des Colonies de 1945 à 1946
+alias:
+- Godding
+naissance: '1883-11-08'
+mort: '1953-12-06'
+nom_de_tri: Godding, Robert
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Robert_Godding_(homme_politique)

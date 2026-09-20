@@ -1,0 +1,12 @@
+schema_version: 1
+slug: pierre-ryckmans
+nom: Pierre Ryckmans
+fictif: false
+qualite: Gouverneur général du Congo belge de 1934 à 1946
+alias:
+- Ryckmans
+naissance: '1891-11-26'
+mort: '1959-02-18'
+nom_de_tri: Ryckmans, Pierre
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Ryckmans

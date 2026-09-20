@@ -1,0 +1,12 @@
+schema_version: 1
+slug: cyrille-adoula
+nom: Cyrille Adoula
+fictif: false
+qualite: Syndicaliste et Premier ministre congolais de 1961 à 1964
+alias:
+- Adoula
+naissance: '1921-09-13'
+mort: '1978-05-24'
+nom_de_tri: Adoula, Cyrille
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Cyrille_Adoula

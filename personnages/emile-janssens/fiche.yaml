@@ -1,0 +1,12 @@
+schema_version: 1
+slug: emile-janssens
+nom: Émile Janssens
+fictif: false
+qualite: Officier belge, commandant de la Force publique de 1954 à 1960
+alias:
+- Janssens
+naissance: '1902-06-15'
+mort: '1989-12-04'
+nom_de_tri: Janssens, Émile
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Émile_Janssens
