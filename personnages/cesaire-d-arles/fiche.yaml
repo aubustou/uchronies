@@ -1,0 +1,10 @@
+schema_version: 1
+slug: cesaire-d-arles
+nom: Césaire d’Arles
+fictif: false
+qualite: Évêque d’Arles de 502 à 542, prédicateur et organisateur de la charité
+alias:
+- Césaire
+mort: '0542-08-27'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Césaire_d'Arles

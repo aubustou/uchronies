@@ -1,0 +1,10 @@
+schema_version: 1
+slug: radegonde-de-poitiers
+nom: Radegonde de Poitiers
+fictif: false
+qualite: Reine franque et fondatrice du monastère Sainte-Croix de Poitiers
+alias:
+- Radegonde
+mort: '0587-08-13'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Radegonde_de_Poitiers

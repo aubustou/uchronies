@@ -1,0 +1,8 @@
+schema_version: 1
+slug: charles-martel
+nom: Charles Martel
+fictif: false
+qualite: Maire du palais, chef politique et militaire des Francs
+mort: '0741-10-22'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_Martel

@@ -1,0 +1,11 @@
+schema_version: 1
+slug: hincmar-de-reims
+nom: Hincmar de Reims
+fictif: false
+qualite: Archevêque de Reims de 845 à 882, théologien et conseiller royal
+alias:
+- Hincmar
+naissance: 0806
+mort: '0882-12-21'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hincmar_de_Reims

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: leon-iii-pape
+nom: Léon III
+fictif: false
+qualite: Pape de 795 à 816, couronne Charlemagne empereur en 800
+mort: '0816-06-12'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Léon_III_(pape)

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: pepin-le-bref
+nom: Pépin le Bref
+fictif: false
+qualite: Roi des Francs de 751 à 768
+alias:
+- Pépin
+- Pépin III
+naissance: '0714'
+mort: '0768-09-24'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pépin_le_Bref

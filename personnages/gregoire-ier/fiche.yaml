@@ -1,0 +1,10 @@
+schema_version: 1
+slug: gregoire-ier
+nom: Grégoire Ier
+fictif: false
+qualite: Pape de 590 à 604, administrateur du patrimoine de l’Église de Rome
+alias:
+- Grégoire le Grand
+mort: '0604-03-12'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Grégoire_Ier

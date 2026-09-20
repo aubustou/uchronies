@@ -1,0 +1,10 @@
+schema_version: 1
+slug: adalberon-de-reims
+nom: Adalbéron de Reims
+fictif: false
+qualite: Archevêque de Reims de 969 à 989, soutien de l’accession d’Hugues Capet
+alias:
+- Adalbéron
+mort: '0989-01-23'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Adalbéron_de_Reims
