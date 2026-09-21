@@ -5,7 +5,7 @@
 Jacob garde le morceau de tuile dans sa manche pendant toute l'audience.
 Il ne possède ni pierre précieuse ni relique à présenter au roi : seulement une terre cuite percée, noircie d'un côté, trouvée parmi les débris d'une habitation ancienne.
 
-Un maçon affirme qu'elle conduit jadis la chaleur le long d'un mur.
+Un maçon affirme qu'elle conduisait jadis la chaleur le long d'un mur.
 Un clerc reconnaît dans sa forme un usage mentionné par les livres ; aucun des deux ne sait remettre la maison en état.
 
 Pour les familiers de Charles, cette impuissance ne constitue pas un scandale.
@@ -194,6 +194,23 @@ Jacob les fait rétablir, puis accepte qu'une phrase assure Charles de la fidél
 La vérité du chantier voyage ainsi sous escorte de flatterie.
 Elle n'en demeure pas moins lisible : la même portion réclame plusieurs fois le même travail, et les hommes doivent manger à chaque reprise.
 
+### Ce que la berge garde
+
+Le même hiver, les hommes qui redressent une portion de fossé trouvent, sous la vase qu'ils curaient, d'autres bois.
+Ils ne sont pas semblables à ceux du chantier : plus noirs, serrés les uns contre les autres, et traversés d'une couche de pierres et d'ossements brûlés.
+
+Raginbert veut les arracher et brûler ce qui gêne.
+Adalhard note la découverte ; un surveillant exige que les bois disparaissent avant la visite d'un officier, de peur qu'on ne prenne ce fatras pour un nouveau retard.
+
+Jacob, averti tardivement, obtient seulement que le dessin déjà commencé soit achevé.
+On lui dit où les bois se trouvaient, à peu près ; personne ne sait plus dire ce qu'il y avait au-dessus, ni si les pierres brûlées formaient un lit ou un remblai.
+
+Il ne parle pas d'archéologie, mot qui n'existe pas.
+Il écrit dans la marge que l'ordre des choses ensevelies appartient au témoignage comme les mots d'une déposition : détruit une fois, il ne se retrouve pas.
+
+La remarque n'engage personne.
+Elle voyage pourtant de copie en copie, parce que les curieux des vieilles choses se la recopient entre eux.
+
 ## Renoncer sans abolir
 
 Le récit n'accorde pas à l'enquête un canal pleinement navigable.
@@ -281,7 +298,7 @@ Il en reconnaît des principes compréhensibles, mais le bois disponible, la hau
 Jacob range la description parmi les ouvrages rapportés par témoin.
 Un autre copiste omet cette précision dans un extrait : à la cour, on raconte bientôt que les hommes de Charles possèdent le secret des eaux orientales.
 
-# V. 800-807 — Les cahiers de l'empereur
+# V. 800-802 — Les cahiers de l'empereur
 
 ## Rome change la destination des pierres
 
@@ -300,7 +317,32 @@ Un dessin de four demande encore du combustible, des essais d'atelier et un homm
 Le palais récompense plus vite ce qui se montre.
 Jacob voit partir vers les résidences des chariots de matériaux dont ses hommes ne relèvent parfois les dimensions qu'après le démontage.
 
-## Une garde des cahiers
+### Le cavalier débarqué
+
+En 801, au retour de Rome, Charles fait transporter de Ravenne à Aix la statue équestre de bronze que la tradition dit être celle du roi Théodoric.
+Ce transfert appartient à l'histoire réelle, non à la divergence.
+
+La cour admire le cheval doré, la lance levée et le bouclier.
+Les clercs murmurent que le cavalier fut un hérétique mort sans baptême ; le roi répond par la seule considération de la majesté.
+
+Jacob ne partage ni l'effroi ni l'extase.
+À Ravenne, la statue se tenait entre le palais et la basilique du Sauveur, à une place que les villes anciennes réservent aux princes ; à Aix, on la dresse entre le palais et la nouvelle chapelle, comme Rome et Constantinople dressent leurs cavaliers.
+
+Il demande aux interprètes qui accompagnent les affaires d'Italie ce que les gens de Ravenne disent de l'emplacement ancien.
+Deux réponses reviennent : la statue regardait le palais, et le socle demeuré sur place portait d'autres choses que personne ne sait plus décrire.
+
+Personne n'a songé à relever ce qui restait sur place.
+Le socle demeure à Ravenne ; le cavalier voyage sans lui, et une partie de ce qu'il signifiait reste dans une ville que la nouvelle Rome vient de dépouiller.
+
+Jacob fait écrire cette double perte : la pierre sans sa statue, la statue sans sa pierre.
+Il remarque, sans pouvoir l'exprimer autrement, que le roi vient d'accomplir un sauvetage qui ressemble à une mutilation.
+
+La formule déplait ; elle se recopie pourtant.
+Un courtisan y voit une pointe contre les Grecs, un clerc une leçon sur la vanité des princes goths : le cahier laisse chacun convertir la remarque à sa cause.
+
+# VI. 802-807 — Une garde et une merveille
+
+## Les cahiers sous clef
 
 En 802, Charles place les dossiers sous la responsabilité d'un clerc du palais, avec obligation d'en conserver une copie de travail.
 Cette garde, inventée pour le scénario, utilise les ressources de la chapelle et de la maison royale ; elle n'a ni budget autonome ni agents permanents dans chaque comté.
@@ -317,16 +359,16 @@ Ce nombre, propre à la fiction, reste assez petit pour que deux décès ou un c
 Jacob distingue les choses vues, les paroles rapportées et les passages de livres.
 Il ne fonde pas une science nouvelle : il étend aux ouvrages matériels des façons de peser les témoignages déjà intelligibles aux juges et aux lettrés.
 
-### Le livre retenu
+## Le livre retenu
 
-À Tours, un scribe fictif nommé Wulfard travaille sur un extrait de construction.
-Son supérieur lui réclame la correction d'un psautier promis depuis des mois ; Wulfard répond qu'une lettre du palais exige l'autre ouvrage.
+À Tours, un scribe fictif nommé Agiulf travaille sur un extrait de construction.
+Son supérieur lui réclame la correction d'un psautier promis depuis des mois ; Agiulf répond qu'une lettre du palais exige l'autre ouvrage.
 
 Alcuin impose le psautier.
 Jacob proteste par écrit, puis cède : il a besoin de l'abbaye, et son protecteur lui-même ne place pas la réparation des citernes au-dessus du bon ordre de la prière.
 
 La lettre de protestation reste dans le dossier.
-Des lecteurs futurs y verront un combat de la raison contre l'obscurité ; pour Wulfard, elle signifie surtout deux tâches et une seule paire d'yeux.
+Des lecteurs futurs y verront un combat de la raison contre l'obscurité ; pour Agiulf, elle signifie surtout deux tâches et une seule paire d'yeux.
 
 ## La merveille qui réclame un serviteur
 
@@ -342,7 +384,10 @@ Quand l'écoulement se trouble, un courtisan parle d'une vertu qui s'épuise ; l
 Jacob fait ajouter son nom au cahier.
 Il n'en tire pas une théorie générale du mouvement : il comprend que posséder une merveille et maintenir son fonctionnement sont deux acquisitions différentes.
 
-# VI. 807-814 — L'enrichissement et ses maîtres
+L'horloge lui laisse pourtant une inquiétude plus précise que les colonnes.
+Les artisans du calife ont réglé l'eau, les cuivres et les cavaliers automatiques sur un savoir dont l'objet seul a voyagé : la machine sans ses hommes ne garde qu'une part d'elle-même, et cette part se dégrade.
+
+# VII. 807-814 — L'enrichissement et ses maîtres
 
 ## Deux roues sur le même ruisseau
 
@@ -373,7 +418,7 @@ Des ouvriers y découvrent du plomb ancien.
 Le responsable du relevé veut le réserver pour une conduite ; Bertrude réclame le prix du métal avant son départ.
 
 Elle ne connaît ni Jacob ni l'objet de ses recherches.
-Elle connaît le poids que son mari fait autrefois constater, et conserve l'acte qui permet à un clerc de défendre sa réclamation.
+Elle connaît le poids que son mari a fait autrefois constater, et conserve l'acte qui permet à un clerc de défendre sa réclamation.
 
 Le palais paie une partie de la somme et promet le reste.
 Pendant deux ans, Bertrude fait porter des demandes qui coûtent en cadeaux et en déplacements une part de ce qu'elle cherche à récupérer.
@@ -412,7 +457,10 @@ Il demande si son fils pourra reprendre le grand fossé ; Jacob répond que les 
 Le roi trouve cette réponse moins plaisante que celle de la tuile.
 Il conserve néanmoins le dossier parmi les pièces qui doivent rester accessibles à son successeur.
 
-# VII. 814-820 — Le protecteur meurt, les copies restent
+Adalhard note, cette année-là, que Raginbert dirige seul trois chantiers dont les dessins partent vers la garde sans correction.
+L'entreprise a produit ses propres spécialistes ; le fondateur cesse d'être indispensable à ce qu'il a commencé.
+
+# VIII. 814-817 — Le protecteur meurt, l'atelier reste
 
 ## Une protection à renouveler
 
@@ -451,409 +499,375 @@ Dans la branche, des conseillers joignent à la recherche d'un ordre dynastique 
 La formule paraît pieuse et pratique.
 Elle prépare pourtant une question insoluble : qui peut contraindre un frère à communiquer un dossier qui révèle les ressources de ses propres domaines ?
 
-## La mort de Jacob
+# IX. 817-820 — Les années de séjour
 
-Jacob meurt à Aix pendant l'hiver 819-820, à un âge que ses proches évaluent autour de soixante-dix ans.
-Cette fin appartient entièrement à la fiction ; elle ne reproduit ni la vie ni la mort de l'homme moderne dont certains traits inspirent le personnage.
+## Un homme qui ne voyage plus
 
-Sa maison ne contient aucun traité universel achevé.
-On y trouve des extraits, des demandes sans réponse, une liste d'étoiles contradictoire et des lettres en hébreu que les clercs du palais ne peuvent lire.
+Jacob demeure à Aix après la mort de Charles, sans titre nouveau et sans fortune personnelle.
+Sa maison se compose de deux pièces dans le quartier des artisans du palais, d'un jeune clerc qui lui sert de secrétaire à ses heures, et d'un fils de serf affranchi chargé des courses.
 
-Un parent venu d'Italie réclame ces dernières pour la famille.
-Adalhard fait copier les seules notes latines mêlées aux paquets et laisse partir les lettres ; l'administration renonce ainsi à une part de ce qu'elle aurait voulu conserver.
+Il voyage de moins en moins ; les genoux, dit-il, refusent les routes du temps de Charles.
+Les objets commencent à venir à lui : un abbé envoie une pierre inscrite trouvée en dégageant un cellier, un comte fait porter deux urnes sorties d'un champ, un marchand remet une copie d'inscription aperçue à Arles.
 
-Les funérailles réunissent peu de familiers de la cour.
-La proximité du pouvoir ne dissout pas les appartenances religieuses, et plusieurs hommes qui travaillent avec Jacob depuis longtemps ne savent presque rien des obligations de sa communauté.
+Chaque envoi arrive avec la même question : qu'est-ce que c'est ?
+Jacob répond d'abord, selon une habitude déjà ancienne : où l'avez-vous trouvé ?
 
-Raginbert dépose la vieille tuile sur une table de la garde.
-Adalhard l'enveloppe, écrit d'où elle vient, puis hésite devant la rubrique de son usage : il laisse la seconde moitié de la phrase vide.
+La plupart ne savent plus.
+La pierre a quitté le cellier avant le relevé, les urnes ont changé de mains deux fois depuis le labour, la copie d'Arles a voyagé sans le nom du copiste.
 
-# VIII. 820-829 — Qui peut recueillir la sagesse des autres ?
+Il fait écrire ces ignorances à côté des objets, comme on consigne une dette.
+Peu à peu, sa maison devient l'endroit de l'Empire où les curiosités mal étiquetées attendent un nom.
 
-## Les gardiens, les praticiens et les restaurateurs
+## La colonne qui perdit son histoire
 
-Trois tendances traversent désormais le même petit milieu.
-Elles ne forment pas des partis organisés : un abbé peut défendre la copie prudente dans sa bibliothèque et promettre une restauration ambitieuse pour attirer une faveur royale.
+Vers 817, un prêtre d'un domaine voisin de la Moselle fait transporter à Aix une colonne antique qu'il destine à la chapelle en construction de sa maison.
+Elle vient, dit-il, de la ville ancienne dont son église occupe l'emplacement.
 
-Les gardiens veulent des textes identifiables, des témoins nommés et des dépenses supportables.
-Adalhard les représente au palais ; il vieillit en s'opposant à ceux qui effacent les réserves pour rendre un dossier plus convaincant.
+Jacob demande à voir l'emplacement avant la pose.
+Le prêtre répond que la colonne est déjà chargée et que le chantier attend ; il accepte pourtant qu'un homme de Raginbert accompagne le retour du chariot.
 
-Les praticiens réclament surtout le bois, le fer et le temps de leurs aides.
-Ils acceptent une citation lorsqu'elle débloque une livraison, mais jugent un aménagement au travail qu'il rend possible et aux réparations qu'il impose.
+Sur place, l'homme trouve un fond de fouille comblé, quelques tambours trop lourds pour être emportés et un vieillard qui se souvient d'autres colonnes sorties de terre trente ans plus tôt, vendues à un marchand de pierre parti vers le Rhin.
 
-Les restaurateurs parlent de l'Empire comme d'un édifice dont il faut retrouver toutes les parties.
-À leurs yeux, l'étendue des ouvrages romains atteste un ordre ancien que la faiblesse des successeurs disperse.
+Le rapport arrive trop tard pour empêcher la pose.
+La colonne porte aujourd'hui une sainte ; elle ne sait plus dire si elle appartenait à un portique, à un marché ou à une demeure, ni si les tambours restés au sol continuaient sa file.
 
-Cette troisième tendance gagne les hommes qui entourent Lothaire.
-Elle donne à la prééminence impériale un langage matériel : les routes, les eaux et les livres doivent circuler sous une autorité supérieure aux intérêts des royaumes.
+Jacob fait déposer le rapport à la garde, avec un croquis du lieu et la déposition du vieillard.
+Il écrit au prêtre, avec des mots courtois, que l'Église gagne une colonne et perd une mémoire ; le prêtre répond qu'une mémoire ne tient pas un toit.
 
-## Lyon et la faveur suspecte
+La lettre reste au dossier.
+Elle devient, pour les familiers de Jacob, la forme courte de son enseignement : tout déplacement efface, et ce qu'il efface ne se rachète pas.
 
-Les attaques d'Agobard de Lyon contre les protections accordées aux juifs sous Louis le Pieux appartiennent à l'histoire réelle.
-Ses écrits des années 826-827 dénoncent notamment l'action d'agents impériaux et les privilèges qu'il juge contraires à l'ordre chrétien. [Présentation et traduction d'un texte d'Agobard](https://sourcebooks.web.fordham.edu/source/agobard-insolence.asp).
+## Une tombe près de la voie
 
-Dans la branche, la mémoire de Jacob fournit à cette hostilité une cible supplémentaire.
-Des adversaires affirment qu'un juif inspire encore, par ses papiers, les dépenses et les curiosités d'une cour chrétienne.
+En 818, près d'un domaine de la Moselle, des ouvriers qui élargissent un chemin de charrette ouvrent une tombe ancienne au bord de la voie.
+Le cercle de pierres contenait un vase de verre, un bracelet de bronze et des fragments de fer oxydé.
 
-Agobard n'a pas besoin de nier qu'un artisan juif puisse connaître un ouvrage utile.
-Il combat la place que le pouvoir accorde à des hommes situés hors de l'Église et les obstacles que certaines protections opposent à ses propres prétentions pastorales.
+Le prêtre du lieu veut faire rebaptiser et replacer les ossements au cimetière.
+Le gestionnaire veut le verre pour la sacristie ; le seigneur garde le bronze.
 
-Un marchand fictif de Lyon, Samuel, transporte des lettres et procure parfois du parchemin.
-Il ne devient pas le chef d'une communauté savante universelle ; son intérêt immédiat consiste à conserver ses clients, ses créances et la sécurité de ses trajets.
+Jacob, prévenu par un correspondant de Trèves, fait la demande qui surprend tout le monde : que rien ne soit déplacé avant un relevé.
+Il obtient quinze jours, un clerc et un dessinateur, et beaucoup de commentaires sur l'inutilité de la chose.
 
-Lorsqu'un agent retient ses paquets, Samuel invoque une protection impériale.
-Il récupère ses marchandises après plusieurs semaines, mais perd le bénéfice d'une livraison attendue avant une assemblée.
+Le relevé note que la tombe touche la voie sans la couper, qu'une couche de gravats la recouvre partiellement, et que le bord de la voie est refait par-dessus l'amas.
+Sur place, l'ordre des couches indique que la route est passée là après la tombe, ou la tombe après la route : le dessin conserve la question, le dessinateur tranche pour la première solution, Jacob laisse les deux écrites.
 
-Le dossier central enregistre l'incident comme un retard de correspondance.
-Pour sa maison, il signifie une dette à renégocier et un fils que l'on ne peut envoyer sur la route prévue.
+Les objets partent comme prévu au trésor et au cimetière.
+Le relevé reste ; c'est la première fois que la garde conserve le dessin d'un vide : l'emplacement exact d'une tombe disparue, avec ce qu'elle contenait dessiné d'après les dires des ouvriers.
 
-## Une utilité qui ne donne pas l'égalité
+# X. 820-823 — Le bureau des choses trouvées
 
-Louis maintient les services qu'il estime avantageux.
-Il ne proclame ni liberté générale de religion ni égal accès aux charges ; ses protections restent attachées à un ordre chrétien dont il se tient pour le gardien.
+## L'atelier sans nom
 
-Les clercs acceptent plus facilement un renseignement lorsqu'un texte latin lui sert de caution.
-Un procédé transmis oralement par Samuel reçoit ainsi, dans une copie, le nom d'un auteur antique qui décrit seulement quelque chose de voisin.
+Autour de 820, Adalhard prend l'habitude d'appeler la maison de Jacob l'officium rerum inventarum, le service des choses trouvées.
+L'expression est de lui, non de l'administration : aucun capitulaire ne la reprend, aucun sceau ne la porte.
 
-L'attribution facilite sa circulation.
-Elle efface en même temps la personne qui le transmet et rend plus difficile une demande de précision au véritable témoin.
+Elle rend pourtant un service réel.
+Les correspondants de la garde savent désormais où adresser une pierre, une monnaie ou un dessin embarrassant ; les chapelains de Louis y envoient ce qui encombre leurs sacristies.
 
-Adalhard rétablit le nom dans l'exemplaire de garde.
-Il ne peut rappeler toutes les copies, et la survie du renseignement s'accompagne de la disparition partielle de sa provenance.
+Le service vit des ressources de la garde, d'un crédit de parchemin renouvelé chaque année et du travail de trois copistes occupés aussi ailleurs.
+Il ne possède ni règle approuvée ni titulaires nommés par un acte public : il existe parce que des hommes l'ont pris pour un usage.
 
-## Ce que les filles apprennent
+Jacob en est le centre et la mémoire, non le maître.
+Il ne dirige personne ; il reçoit, compare, questionne et rend ses avis par lettres que Adalhard relit et corrige.
 
-Dans les maisons religieuses féminines dotées de livres, des religieuses copient et lisent selon leurs ressources et leurs besoins.
-Quelques extraits de calendriers ou de remèdes atteignent ces maisons par des relations familiales et ecclésiastiques ordinaires, sans recrutement de voyageuses par le palais.
+Les avis circulent sous le nom du clerc, non du juif.
+La prudence n'est pas de l'hostilité : elle reconnaît qu'un avis signé Jacob perdrait, chez certains lecteurs, l'autorité que son contenu mérite.
 
-Une correspondante fictive, la moniale Hruodswind, signale dans les années 820 deux recettes presque identiques sous des noms différents.
-Elle ne revendique aucune fonction nouvelle ; elle demande lequel des manuscrits on doit suivre pour éviter de gaspiller les ingrédients.
+## Ce qu'on apporte au vieux savant
 
-Adalhard conserve sa lettre parce que la question lui rappelle Jacob.
-Le retour donne un conseil prudent, puis les échanges cessent lorsqu'un changement de responsable détourne le messager.
+Un matin de 821, un chapelain du palais apporte une pierre trouvée en réparation de fondation sous l'atrium de la chapelle.
+Il demande si elle porte un nom.
 
-Le réseau ouvre donc quelques passages à des savoirs diversement situés.
-Il reste gouverné par les hommes qui disposent des terres, des lettres de route et des charges donnant le droit de requérir autrui.
+Jacob lit les lettres une à une, demi-effacées, et restitue la fin d'un nom de cohorte.
+Le chapelain demande ce qu'est une cohorte ; Jacob répond qu'il y en avait dans les villes, qu'on y comptait des hommes, et qu'il ne sait pas laquelle.
 
-# IX. 829-834 — Restaurer l'Empire, réquisitionner les vivants
+Il fait écrire au dos de son avis : trouvée sous l'atrium, à trois pieds de profondeur, au-dessous d'un sol de mortier ; le nom lu, le nom restitué ; le doute laissé au doute.
 
-## Le projet de la Moselle
+Cette feuille, avec la pierre, part à la garde.
+Adalhard la classe non parmi les inscriptions, mais parmi les fondations de la chapelle : la chose trouvée sous un bâtiment dit quelque chose de ce bâtiment.
 
-Les tensions entre Louis et ses fils ne naissent pas des cahiers.
-Les partages, les ambitions et la place faite au jeune Charles suffisent à les nourrir ; l'enquête fournit des biens à disputer et des arguments pour le faire.
+## Une carte qui n'existe pas
 
-En 829, des fidèles de Lothaire proposent de remettre en service une partie d'un ancien ouvrage d'eau près de Trèves.
-Le projet fictif promet d'alimenter un établissement lié au pouvoir et de donner une preuve visible du relèvement impérial.
+Une autre fois, un marchand venu de Vienne sur le Rhône apporte une monnaie d'or ancienne achetée à un orfèvre.
+Il veut savoir si elle vaut le prix demandé.
 
-Le relevé de 790 signale des portions accessibles et plusieurs lacunes.
-La nouvelle présentation relie les fragments par un trait continu : un chemin possible devient, sous la plume du rédacteur, le tracé d'un ouvrage que l'on croit connaître.
+Jacob ne discute pas le prix.
+Il interroge l'homme sur l'orfèvre, sur le lieu supposé de la trouvaille, sur les autres monnaies vues dans la même boutique.
 
-Adalhard demande un examen sur place avant la mobilisation des hommes.
-Le promoteur répond que les mesures anciennes suffisent à commencer et que le déplacement des spécialistes retarde déjà la saison favorable.
+Puis il fait ouvrir le petit coffre où il garde, sur des tablettes, les descriptions des monnaies signalées depuis trente ans : poids, titres présumés, lieux, noms d'empereurs, témoins.
 
-On engage les travaux par les parties les plus faciles.
-Elles donnent rapidement des murs nettoyés et de belles pierres apparentes, que les visiteurs prennent pour la mesure de ce qui reste à faire.
+Il range la nouvelle venue à côté de deux autres qu'il n'a jamais vues, trouvées l'une près de Trèves, l'autre signalée par un correspondant d'Arles.
+Trois points sur une carte qui n'existe pas ; trois témoins d'une circulation ancienne de l'or dont personne n'a dressé la liste.
 
-### Les neuf journées
+Il écrit au marchand qu'il ne peut estimer la valeur, mais que la provenance l'intéresse plus que le prix.
+Le marchand repart avec sa monnaie et une lettre de recommandation pour le correspondant d'Arles, dont il deviendra, sans le savoir, l'informat.
 
-Le prévôt d'un domaine réclame neuf journées supplémentaires à plusieurs tenanciers.
-Dans ce compte inventé, il les présente comme un service pour un ouvrage du souverain ; les intéressés soutiennent qu'ils accomplissent déjà ce qu'ils doivent à leur seigneur.
+## Les routes qui se ressemblent
 
-Un homme nommé Folcrad vient avec son fils aîné.
-Leurs bœufs transportent les matériaux pendant que leurs propres travaux attendent ; la perte la plus lourde ne figure pas au compte du chantier, puisqu'aucun grain ne sort d'un grenier royal pour la payer.
+Pendant que l'atelier s'organise, l'autre moitié de Jacob travaille sur une question plus vaste.
+Les relevés accumulés depuis trente ans montrent que des routes anciennes se ressemblent entre la Loire et le Rhin : même largeur à peu près, même succession de couches que les carrières ouvertes par les paysans laissent voir, bornes fracassées réemployées dans les mêmes granges.
 
-Le fils se blesse à la jambe sous une pierre.
-Un clerc note qu'il quitte le travail, sans mentionner que la famille doit encore nourrir l'animal de trait fatigué et trouver quelqu'un pour rentrer le foin.
+Un correspondant d'Italie décrit des voies identiques près de Vérone.
+Un voyageur de Provence signale le même appareil régulier de pierres près d'Arles, à mille lieues de la Meuse.
 
-Lorsque Folcrad réclame une remise, on lui oppose le caractère public de l'ouvrage.
-La grandeur romaine entre dans sa vie sous la forme d'un service dont personne n'accepte de fixer la fin.
+Jacob fait dresser des tablettes comparatives : lieu, largeur estimée, nature des couches, présence de bornes, témoins.
+Il ne sait que faire des résultats, sinon les garder : aucune carte de l'Empire ancien ne figure ces détails, et les itinéraires copiés dans les livres donnent des noms, non des largeurs.
 
-## Le livre qu'on accuse
+Il compare pourtant, et la comparaison travaille en lui.
+Des peuples séparés, des régions éloignées, des ouvrages très différents ont appartenu à un même ensemble : l'affirmation des livres prend un corps.
 
-En 830, les premières luttes ouvertes interrompent les livraisons.
-Le projet survit par à-coups : chaque camp veut éviter d'abandonner à l'autre le prestige de l'achèvement, mais chacun réoriente les ressources vers ses fidèles et ses troupes.
+## Séries et concordances
 
-Une portion reconstruite laisse fuir l'eau.
-Les maîtres constatent que les matériaux assemblés ne se comportent pas comme les fragments anciens ; ils savent réparer localement, sans retrouver pour autant toutes les conditions de la construction romaine.
+Les monnaies constituent la seconde série.
+Depuis les enquêtes de 789, les cahiers ont noté les monnaies anciennes trouvées dans les champs : or, argent, bronze, avec des noms d'empereurs plus ou moins lisibles.
 
-Le promoteur accuse la mauvaise copie.
-Adalhard produit le relevé initial, où l'incertitude apparaît en toutes lettres ; on lui reproche alors de faire passer la défense d'un scribe avant le service du prince.
+Jacob range ces descriptions par noms et par lieux.
+Il constate que certains noms reviennent partout, d'autres seulement dans une région ; que deux monnaies portant le même nom peuvent être très différentes ; qu'un même atelier a peut-être frappé à des années différentes.
 
-La décision de Jacob de conserver les versions devient politiquement dangereuse.
-Un échec peut désormais posséder son histoire écrite, avec le nom de celui qui transforme une réserve en certitude.
+Il ne tire de ces constats aucune théorie monétaire.
+Il apprend à ses correspondants à distinguer, dans leurs signalements, le nom lu, le nom restitué et le nom supposé : trois choses que les rapports anciens confondaient allègrement.
 
-## 833, les coffres changent de maître
+Les concordances deviennent une méthode d'atelier.
+Quand une inscription de Vienne et une monnaie d'Arles portent le même nom d'empereur, le rapprochement vaut ce que valent les deux provenances ; Jacob exige de citer les deux provenances avec le rapprochement.
 
-Dans la crise de 833, les hommes qui contrôlent momentanément la personne impériale réclament aussi ses dossiers.
-Ils y cherchent moins une machine qu'une liste de correspondants, de domaines et de prestations promises.
+## Ce que Louis demande
 
-Adalhard remet les inventaires exigés.
-Il place auparavant des doubles chez deux établissements amis, sans prétendre sauver toutes les pièces ni soustraire un trésor d'État indivisible.
+Louis ne partage pas toutes les curiosités de son père.
+Celles qu'il garde sont pratiques : identifier un texte, vérifier une chronologie, reconnaître une incohérence dans une copie, mettre en rapport une inscription, une monnaie et un récit.
 
-Au rétablissement de Louis en 834, ces copies reviennent dans des mains favorables au père.
-Le geste protège une partie de la collection et rend Adalhard suspect aux yeux du fils.
+Or le vieux juif de son père fait exactement cela, plus vite et plus loin que tout autre homme de l'Empire.
+L'empereur ne l'en aime pas davantage ; il l'emploie.
 
-L'enquête cesse d'être un bien que chacun peut admirer sans choisir de camp.
-Ses lettres révèlent qui fournit, qui refuse et qui entretient encore une relation avec un pouvoir momentanément vaincu.
+En 822, il fait demander à Jacob si l'on peut dater la construction d'un ouvrage d'eau près d'Ingelheim dont dépend un litige entre la chapelle et un voisin.
+Jacob répond par les trois réponses possibles : les textes conservés ne disent rien ; l'appareil des pierres ressemble à celui de deux ouvrages signalés dans la vallée ; seul un examen des couches sous les fondations, par un homme de l'art, trancherait peut-être.
 
-# X. 834-843 — Partager les routes et les mémoires
+Louis choisit l'examen.
+Il en sort un rapport qui ne tranche pas le litige, mais qui apprend à la chancellerie que le vieillard répond autrement que les clercs : par degrés de certitude.
 
-## Le compte d'une restauration
+Cette différence devient son utilité propre.
+Là où un clerc aurait donné une opinion d'autorité, Jacob donne un éventail : le certain, le probable, le possible, l'inconnu.
 
-Louis fait examiner les dépenses du chantier mosellan après son retour au pouvoir.
-La vérification ne constitue pas un procès public : elle sert à répartir les responsabilités entre des hommes dont certains redeviennent nécessaires au gouvernement.
+## Le cercle des correspondants
 
-Le compte reconnaît la fourniture de bois, de pierre et de nourriture.
-Il compte mal les services paysans et ne sait donner aucun prix à la récolte diminuée de Folcrad.
+Jacob n'est pas seul à vieillir ainsi.
+Un clerc de la chapelle, le diacre Frotland, garde depuis des années les extraits des voyageurs ; un prêtre de Trèves nommé Hadebert, celui qui signala jadis la tombe de la Moselle, entretient les relevés d'inscriptions de sa région ; à Lyon, un correspondant anonyme du commerce du sel fait copier les pierres inscrites qu'on déplace pour réparer les quais.
 
-Une petite partie de l'ouvrage alimente finalement un réservoir utilisable.
-L'essentiel du tracé reste interrompu ; le palais présente le résultat comme une réparation partielle, et les promoteurs évitent le mot d'abandon.
+Ces hommes ne forment ni école ni compagnie.
+Ils se connaissent les uns les autres par lettres, se disputent des lectures, se reprennent mutuellement et recopient les scrupules de Jacob sans toujours les comprendre.
 
-Adalhard obtient que les dessins ne portent plus le même signe pour une partie vue et une restitution supposée.
-Ce changement se diffuse dans quelques ateliers de copie ; ailleurs, un trait simple demeure préférable parce qu'il exige moins d'explication.
+Le cercle s'étend lentement : un chapelain de l'église de Metz, un moine de Stavelot, un médecin juif de Vienne signalé par le marchand de monnaies.
+Chacun reste chez soi ; ce qui circule, ce sont les questions.
 
-Le vieil homme meurt en 838.
-Son successeur fictif, le clerc Ermenrich, conserve les règles qui lui paraissent utiles et écarte plusieurs notes trop personnelles : une seconde génération commence déjà à simplifier les scrupules de la première.
+Vers 822-823, ces correspondants commencent à adresser leurs découvertes non seulement à la garde, mais directement à Jacob.
+La maison de la ville devient un nœud : les lettres y entrent, les avis en sortent, et Adalhard conserve à la garde la copie de ce qui doit rester.
 
-## La guerre ne manque pas de chemins
+## Le prix du vieux serviteur
 
-La mort de Louis en 840 ouvre une nouvelle lutte entre ses fils.
-Dans cette branche aussi, les ressources supplémentaires des domaines ne suffisent pas à rendre leurs intérêts compatibles.
+La charge d'un vieillard dépendant de la maison royale n'est pas gratuite.
+Jacob reçoit des vivres et un crédit de bois ; ses yeux, ses dents et ses jambes réclament des remèdes qu'il faut aller chercher à Cologne ou faire venir d'Italie.
 
-Les inventaires améliorent ponctuellement les préparatifs d'une marche.
-Un pont dont la faiblesse figure dans un dossier peut être renforcé avant le passage ; un grenier connu devient également plus facile à vider.
+En 823, le chapelain chargé des comptes de la maison demande si l'empereur entretient encore un juif.
+La question n'est pas encore une attaque : c'est une demande d'ordre comptable, adressée à propos d'une maison qui survit à son fondateur.
 
-Aucun camp ne possède une carte exacte de l'Empire.
-Les itinéraires restent faits de noms, de distances approximatives, de franchissements et d'informations que l'hiver ou une troupe ennemie rend périmées.
+Adalhard répond par une liste des services rendus.
+Elle suffit cette fois ; elle ne suffira pas toujours.
 
-En 841, les combats entre les frères demeurent meurtriers.
-La branche conserve Fontenoy comme affrontement décisif, sans supposer que quelques charpentiers et des notes de route abolissent les rapports de fidélité qui y conduisent.
+## L'échelle du monde
 
-Un dossier utilisé pour ravitailler devient ensuite une liste de réclamations.
-Les mêmes abbayes qui fournissent aux armées demandent qu'on leur rende des chevaux, du grain et des hommes qui ne reviennent pas.
+Le couronnement romain de Lothaire, fils aîné de Louis, le 5 avril 823, donne aux tablettes de Jacob une résonance inattendue.
+Les envoyés qui reviennent de Rome décrivent des aqueducs, des arcs, des statues et des milliers d'inscriptions ; Adalhard fait copier leurs propos avant qu'ils ne se figent en souvenirs.
 
-## Verdun et le double exemplaire
+Jacob, qui ne verra jamais Rome, interroge un par un les voyageurs.
+Il leur fait répéter ce qu'ils ont vu de leurs yeux, ce qu'on leur a dit sur place, ce qu'ils ont lu : la vieille distinction, appliquée à une ville.
 
-Le partage de 843 se maintient comme issue négociée aux conflits.
-Son tracé ne suit pas les ouvrages utiles ; des relations de travail se trouvent coupées par des appartenances politiques nouvelles.
+Rome confirme l'échelle : l'Empire ancien fut immense.
+Elle confirme aussi l'érosion : les voyageurs décrivent des marbres brûlés pour la chaux, des statues tombées, des inscriptions servant de seuils.
 
-Aix et une part importante de la garde passent dans l'espace de Lothaire.
-Charles le Chauve dispose cependant des copies conservées dans les établissements de son royaume, notamment sur les axes de la Loire, de la Seine et de leurs affluents.
+Jacob note, dans une lettre à Hadebert de Trèves, que les princes répètent qu'ils relèvent l'Empire, tandis que la ville même des empereurs sert de carrière à ses habitants.
+Il ajoute cette réflexion qui deviendra sa marque : nous savons désormais ce que ce titre recouvrait, et c'est précisément ce que nous ne pouvons plus lever.
 
-Le récit ajoute aux arrangements une pratique de remise de copies réclamées par chaque cour.
-Ce n'est pas une institution commune supérieure aux rois : chaque détenteur promet ce qu'il juge possible et retient ce qu'il estime sensible.
+La lettre se copie dans le cercle.
+Certains y lisent un reproche au pouvoir ; d'autres, une invitation à mieux fouiller ; Jacob n'y avait mis ni l'un ni l'autre.
 
-Un abbé donne volontiers un extrait sur la taille des pierres.
-Il hésite davantage à communiquer un état récent des greniers et des transports qui peut aider le voisin à préparer une campagne.
+# XI. 824 — Le monde ancien entre les mains d'un vieil homme
 
-La distinction entre livre utile et renseignement dangereux devient une affaire de circonstance.
-L'enquête continue à travers les frontières parce que les moines, les familles et les voyageurs ne cessent pas de circuler ; elle avance moins librement quand elle touche aux ressources mobilisables.
+## La lettre de Ravenne
 
-# XI. 843-855 — La Francie occidentale reprend les morceaux
+Au printemps 824, une lettre arrive d'Italie, d'un clerc de Vérone qui a accompagné les affaires du royaume.
+Il écrit qu'à Ravenne, près de la basilique du Sauveur, les ouvriers d'un chantier voisin ont mis au jour des débris du socle resté en place après le départ du cavalier de bronze.
 
-## Réparer près de chez soi
+Le clerc demande à Jacob ce que le roi a emporté exactement, et ce qui reste.
+Jacob répond de mémoire, avec le dossier : le cheval, le cavalier, la lance et le bouclier sont à Aix ; le socle est resté, avec ce qui restait de lettres.
 
-Le royaume de Charles le Chauve n'est pas encore la France des siècles suivants.
-Il rassemble néanmoins une grande partie des espaces où se forme son histoire politique, et c'est là que le second usage des cahiers prend sa force.
+La lettre suivante apporte une copie de ces lettres, telle qu'un jeune homme de Ravenne a pu les déchiffrer sur le socle.
+Elles sont rongées de sel et de siècles ; la copie donne des séries de points et de barres, avec deux mots complets.
 
-La cour occidentale possède moins de prestige attaché à la garde originelle d'Aix.
-Elle met en avant les réparations dont ses propres établissements peuvent montrer le bénéfice : accès aux moulins, passages de rivières, stockage et entretien des bâtiments.
+Jacob passe trois nuits sur ces fragments.
+Il reconnaît le style de la dédicace, non le nom ; il ne peut dire si le socle portait le nom du cavalier, celui du dédicant, ou l'un et l'autre.
 
-Ermenrich travaille désormais auprès de correspondants qui servent Charles.
-Il ne transfère pas secrètement toute la collection ; il assemble un recueil à partir des doubles qu'il peut obtenir et des relations qu'il conserve.
+Il écrit au clerc de Vérone la réponse qui résume sa vie :
+d'abord, où l'avez-vous trouvé ? — la copie dit le lieu, mais le jeune homme a-t-il copié les lettres en place, ou après que le chantier les eut déplacées ?
 
-Le volume associe un passage ancien, une figure et la note d'un chantier récent.
-Lorsqu'une recette manque de détails, il laisse un blanc pour la réponse attendue ; ses lecteurs prennent parfois ce blanc pour une faute du copiste et le suppriment.
+La réponse, quand elle vient, est celle qu'il craint : déplacées, rapprochées, retournées pour être mieux vues.
+La copie vaut ce que vaut la mémoire d'un chantier ; l'ordre original des lettres appartient désormais au passé.
 
-Le roi favorise cette œuvre parce qu'elle coûte moins qu'un grand ouvrage impérial.
-Il ne renonce pas à la grandeur romaine : il apprend à la célébrer avec les ressources qu'il tient effectivement.
+Jacob fait déposer copie et correspondance à la garde, avec cette annotation : une inscription copiée après déplacement est un témoin dégradé ; elle se cite comme un ouï-dire, jamais comme une vue.
 
-## Le fleuve des assaillants
+## Le sarcophage retrouvé
 
-Les raids scandinaves imposent une contrainte que Jacob ne prévoit pas.
-Leurs itinéraires suivent souvent les mêmes eaux dont les gestionnaires cherchent à mieux utiliser la force et les transports.
+À l'automne 824, un comte du palais, faisant visiter sa nouvelle chapelle, montre aux convives un beau sarcophage de marbre récemment installé comme cuve.
+Il raconte qu'il vient d'un champ de son domaine, où les hommes l'ont sorti en creusant un cellier.
 
-Le raid sur Paris de 845 demeure, dans la branche, une démonstration de cette vulnérabilité.
-Les copies et les réparations locales n'offrent ni flotte suffisante ni rassemblement instantané des hommes nécessaires à la défense.
+Jacob, présent, demande si le cellier a été fini.
+Le comte, surpris, répond que oui ; le sarcophage gisait à quatre pieds sous le sol, sur un lit de tuileaux, et les ossements qu'il contenait ont été portés à l'église.
 
-Des moines déplacent des livres avec leurs biens les plus précieux.
-Un cahier technique peut survivre parce qu'il accompagne un volume liturgique ; un autre brûle parce qu'il reste dans la dépendance où l'on s'en sert.
+Jacob demande alors la seule chose qu'il demandera jamais à ce comte : que son domaine fouille à côté, à la même profondeur, pour voir si d'autres marbres attendent.
+Le comte promet, oublie ; son intendant, lui, exécute un sondage à la fin de l'automne, plus pour se débarrasser de ce juif insistant que par curiosité.
 
-Le réseau perd alors ce qui fait sa valeur la plus fragile : les annotations locales.
-Les grandes œuvres copiées plusieurs fois résistent mieux que le nom du maçon capable de reconnaître un ouvrage sous les décombres.
+Le sondage ne trouve rien d'autre qu'un mur bas refait plusieurs fois.
+Mais le rapport de l'intendant note, au hasard d'une phrase, que la terre du remblai contient des cendres et des fragments de plâtre peint.
 
-Les domaines fortifiés ou mieux protégés attirent les artisans disponibles.
-Les lieux dévastés perdent ainsi une seconde fois, après le pillage, quand les hommes qui savent réparer partent chercher nourriture et protection ailleurs.
+Jacob lit ce rapport comme d'autres lisent une lettre d'amour.
+Un bâtiment peint existait là ; le sarcophage en dépendait peut-être ; la question du lieu, posée tard, a encore obtenu un début de réponse.
 
-### Le dessin sauvé du mauvais coffre
+Il dicte à son secrétaire la règle qu'il n'écrira jamais en traité :
+toute chose trouvée se rapporte au lieu, à la profondeur et aux voisines ; qui en perd une perd les trois.
 
-En 848, Ermenrich reçoit d'un établissement déplacé un paquet de feuilles tachées.
-Un jeune clerc les réserve d'abord à des usages secondaires parce qu'elles ne contiennent ni prière complète ni œuvre d'un auteur reconnu.
+## La monnaie du gué
 
-L'une montre un assemblage de charpente accompagné de remarques sur son démontage.
-Ermenrich fait nettoyer la feuille et interroge le porteur, qui connaît seulement le dernier lieu où le coffre séjourne.
+Le cercle s'agrandit encore.
+Le marchand de Vienne, en route vers l'Italie, passe par Aix avec sa cargaison ; il apporte à Jacob trois monnaies d'argent trouvées, dit-il, au même endroit, près d'un gué sur le Rhône.
 
-Le dessin survit sans sa provenance certaine.
-Ermenrich écrit cette ignorance en tête ; cinquante ans de collecte ne dispensent toujours pas de recommencer par demander d'où vient une chose.
+Jacob examine les trois ensemble, sur sa table, à la lampe.
+Même module, même taille, deux noms différents : l'un revient souvent dans ses tablettes, l'autre jamais.
 
-## L'héritage de Lothaire
+Il demande si d'autres choses ont été trouvées au gué.
+Le marchand interroge ses gens : des tuiles, un pied de mur, une meule enfouie.
 
-Dans le royaume médian, les partisans de la restauration conservent des dossiers plus prestigieux que leurs moyens disponibles.
-Le souvenir du chantier mosellan les divise entre ceux qui accusent la guerre de son interruption et ceux qui y reconnaissent une promesse mal fondée.
+Jacob note le tout : trois monnaies ensemble, près d'un gué, avec tuiles, mur et meule.
+Il écrit à côté : un gué se paie ; une meule se garde près d'un gué ; l'ensemble dit un établissement, dont la nature reste à deviner.
 
-Le partage de l'ensemble de Lothaire en 855 disperse davantage les protections.
-Des coffres restent à Aix, des extraits accompagnent des hommes en Italie, d'autres passent par des relations monastiques sans décision générale de distribution.
+Il ne dit pas le mot station, ni villa, ni relai.
+Il laisse la phrase en suspens, comme un fait sans conclusion, et range les monnaies dans son coffre avec les descriptions de provenance.
 
-Aucune capitale ne possède désormais toutes les réponses.
-Cette dispersion affaiblit le rêve d'une entreprise unique et protège certaines copies contre le malheur qui frappe un seul lieu.
+Adalhard, en recopiant, se demande si ces tablettes serviront un jour.
+Jacob répond qu'elles serviront quand un autre marchand, dans dix ans, trouvera d'autres monnaies au même gué : la série vaut mieux que la pièce.
 
-La perte du centre ne détruit donc pas l'enquête.
-Elle oblige ceux qui la continuent à rechercher une nouvelle fois ce que leurs prédécesseurs possèdent ensemble pendant quelques années.
+## Le poids de l'âge
 
-# XII. 855-877 — Le retour de la promesse romaine
+L'hiver 824 arrive avec ses rhumes et ses douleurs.
+Jacob a soixante-quinze ans, autant qu'il peut compter ; il dicte plus qu'il n'écrit, et se fait lire les lettres à voix haute, deux fois.
 
-## Les ponts de Charles
+Ses yeux fatigués lui dictent leur loi : plus de copies à la lampe, plus de déchiffrements longs.
+Il s'en remet aux yeux des jeunes, et à sa mémoire, qui tient encore.
 
-Les nécessités défensives donnent aux ouvrages de franchissement une priorité nouvelle.
-Les dispositions de Pîtres de 864 appartiennent à l'histoire réelle du règne ; la participation des héritiers des cahiers à certains préparatifs relève ici de l'uchronie.
+Il a fallu renoncer aux voyages depuis longtemps ; désormais, même Aix se réduit.
+Le palais, la garde, la chapelle et sa maison dessinent le quadrilatère de ses journées.
 
-Les responsables trouvent dans les recueils des assemblages comparables et des notes sur l'entretien des bois.
-Ils gagnent du temps dans certaines décisions, sans transformer un pont en obstacle efficace si les hommes chargés de le tenir ne viennent pas.
+Sur un coin de la table, entre les tablettes de monnaies et le dossier de Ravenne, la vieille tuile de 789 garde sa place.
+Personne ne l'interroge plus ; il la garde précisément pour cela.
 
-Ermenrich réclame que les ressources d'entretien soient précisées avant de célébrer l'achèvement.
-Il reprend presque mot pour mot une observation de Jacob sur l'horloge, mais l'applique à un ouvrage beaucoup plus coûteux et exposé.
+Louis, informé par ses chapelains de la santé déclinante du vieillard, ne prend aucune décision.
+Il conserve, comme on conserve un instrument dont on se sert : sans éclat, sans affection affichée, sans le briser.
 
-Un comte accepte la charpente et refuse de détourner durablement ses hommes d'autres obligations.
-L'évêque voisin offre du bois, puis conteste la répartition des transports ; le savoir disponible ne crée pas l'accord politique nécessaire à son emploi.
+# État final — 31 décembre 824
 
-La construction finit par servir.
-Elle impose aussi des délais aux bateliers, des charges aux riverains et une présence armée dont les marchands ne trouvent pas toutes les exigences légitimes.
+## Un vieil homme et ses tablettes
 
-## Une école sans nom propre
+Le monde s'arrête au 31 décembre 824, à Aix-la-Chapelle, veille du renouvellement de l'année.
+Jacob de Kiev, environ soixante-quinze ans, est assis dans sa maison de la ville, près du poêle, les jambes couvertes d'un tapis.
 
-Vers 870, plusieurs établissements occidentaux conservent des recueils mêlant autorités anciennes et remarques de métier.
-Aucun ne constitue une université, et l'on ne peut y entrer en payant simplement pour recevoir un enseignement commun.
+Sur ses genoux, un codex de notes ; sur la table, les tablettes comparatives des monnaies, le dossier de Ravenne et la copie du rapport du sondage mosellan.
+Le jeune clerc qui lui sert de secrétaire dort dans la pièce voisine ; la maison est calme.
 
-L'apprentissage dépend d'un maître, d'une place dans une maison et d'une tâche à remplir.
-Un clerc apprend à décrire une roue parce qu'on lui demande d'en faire dessiner une ; le fils d'un charpentier apprend surtout en portant et en taillant.
+Il n'est plus l'homme des conduites et des moulins.
+Il est le vieux spécialiste auquel on apporte une pierre inscrite, une monnaie, un dessin de tombe ou un texte incomplet en demandant : qu'est-ce que c'est ?
 
-Le changement réside dans la rencontre plus fréquente de ces deux apprentissages.
-Un maître peut demander au scribe de conserver une mesure, puis retrouver plusieurs années plus tard ce que sa propre mémoire altère.
+Il répond souvent : d'abord, où l'avez-vous trouvé ?
+Et quand la réponse manque, il fait écrire l'ignorance en toutes lettres, à côté de l'objet, comme une dette.
 
-Le latin des dossiers conserve mal certains mots d'atelier.
-Des termes vernaculaires s'insèrent dans les marges, avec des explications variables qui facilitent un échange local et embarrassent le lecteur d'une autre région.
+## Ce qui existe au 31 décembre 824
 
-Jacob devient un nom plus qu'une personne.
-Les uns célèbrent sa mémoire ; d'autres taisent sa judaïté ou lui prêtent une conversion dont aucun papier de sa maison ne porte trace.
+L'Empire de Louis le Pieux se maintient, avec ses tensions dynastiques et ses frontières incertaines.
+La garde des cahiers, installée au palais depuis 802 et confirmée par Louis en 815, conserve une collection sans équivalent connu : relevés, dessins, comptes de chantiers, copies d'inscriptions, signalements de monnaies, correspondances.
 
-Ermenrich refuse cette dernière histoire lorsqu'on la lui raconte.
-Il n'a pas connu Jacob, mais il possède la note d'Adalhard sur le départ des lettres hébraïques et n'entend pas lui faire dire autre chose.
+L'officium rerum inventarum n'existe que par usage et par la mémoire de ceux qui s'y adressent.
+Aucun acte public ne le fonde ; aucun capitulaire ne le nomme ; il n'a ni budget propre ni titulaires nommés.
 
-## Le couronnement réveille les absences
+Le cercle de correspondants compte une trentaine de noms, de Trèves à Vienne, de Lyon à l'Italie du Nord.
+Ils ne forment pas une école : ils partagent des habitudes de signalement, un vocabulaire de prudence, et la conviction que la provenance d'une chose fait partie de ce qu'elle est.
 
-Lorsque Charles le Chauve reçoit la couronne impériale à Rome, le 25 décembre 875, le vieux langage retrouve sa force.
-La dignité impériale invite de nouveau à présenter les fragments comme les parties d'un tout que le souverain doit rétablir.
+Les artisans formés par vingt ans d'enquêtes — charpentiers, maçons, gestionnaires de domaines — continuent leurs travaux ordinaires.
+Raginbert, très vieux, ne voyage plus ; ses chantiers continuent sous d'autres mains.
 
-Un conseiller demande un recueil des grands travaux restés incomplets sous les règnes précédents.
-Les dépenses du canal et du chantier mosellan sont cette fois appelées préparatifs : ce qui avertit autrefois du risque devient la preuve qu'on ne part pas de rien.
+## Ce que le monde doit à Jacob
 
-Ermenrich refuse cette présentation dans la copie qu'il supervise.
-Un autre scribe réalise une version plus brève, débarrassée des comptes trop longs, et obtient le cadeau destiné au compilateur.
+L'enquête de 789 n'a produit ni révolution technique ni richesse impériale mesurable.
+Elle a produit des réparations utiles, des inventaires plus fiables, des pratiques de chantier mieux transmissibles, et un petit nombre d'hommes capables de distinguer ce qu'ils ont vu de ce qu'on leur a dit.
 
-La cour occidentale rencontre ainsi la tentation qu'elle attribue longtemps aux héritiers de Lothaire.
-L'utilité modeste des réparations ne protège pas contre le désir d'une restauration à la mesure d'un nouveau titre.
+Sur les points les plus visibles, le monde n'a pas changé.
+L'Empire se partage, se dispute et se défend comme avant ; les moulins tournent ou s'arrêtent selon l'eau ; les pauvres paient les corvées.
 
-## La clause qui manque
+Mais un fil nouveau traverse la culture savante de l'Empire.
+Des clercs, des artisans et des marchands ont appris, sans le nommer, à considérer les vestiges matériels comme des témoignages : à noter le lieu, la profondeur, les voisines, l'ordre des couches, la différence entre le vu et le rapporté.
 
-Au printemps 877, Ermenrich prépare un exemplaire destiné à un officier chargé de transports.
-Il y place, avant les figures, une liste des choses à fournir : hommes compétents, bois choisi, bêtes, nourriture et temps d'entretien.
+Cette habitude n'a pas de nom, pas de chaire, pas de budget.
+Elle existe dans des mains, des cahiers et des lettres ; elle peut disparaître avec eux.
 
-L'officier juge la liste incomplète.
-Il demande qui doit fournir chaque chose et quelle autorité peut punir celui qui refuse.
+## Ce qui menace
 
-Ermenrich reprend sa plume, puis s'arrête.
-Les anciens lui donnent des formes, les cahiers des précédents, les lettres des noms ; aucun de ces secours ne tranche les fidélités du règne présent.
+À Lyon et ailleurs, la contestation des protections accordées aux juifs de l'Empire s'organise autour de l'évêque Agobard, en tête depuis les affaires lyonnaises de 823.
+Elle n'a pas encore atteint Jacob ; rien, dans la situation présente, ne l'y destine nécessairement.
 
-L'assemblée de Quierzy se tient en juin dans cette branche comme dans l'histoire réelle, sur fond de préparation du départ royal vers l'Italie.
-Les dispositions du moment règlent des problèmes de gouvernement et de succession de charges ; le récit ne les transforme pas en naissance instantanée d'un ordre féodal uniforme.
+Mais le vieux savant dépend entièrement de la maison royale pour sa protection, son logement et l'entretien de son atelier.
+Sa position n'est pas un titre : c'est une faveur, reconduite chaque année par des hommes qui calculent son utilité.
 
-Ermenrich y fait porter son exemplaire avec les rubriques encore ouvertes.
-La partie la plus importante du livre n'est plus le dessin du pont, mais la place vide où quelqu'un doit accepter d'en payer la durée.
+La dynastie prépare ses propres orages.
+La naissance de Charles, le fils que l'empereur a eu de la reine Judith, en juin 823, rouvre à bas bruit la question du partage que l'Ordinatio de 817 croyait close ; les aînés guettent la faveur obtenue pour le futur Charles le Chauve.
 
-# État final — 16 juin 877
+Adalhard vieillit aussi.
+S'il disparaissait avant Jacob, l'officium perdrait son relais administratif et sa caution cléricale ; les tablettes et le coffre à monnaies dépendraient du bon vouloir d'un chapelain comptable.
 
-## Des royaumes, des gardes et des droits
+Le cercle de correspondants n'a aucune existence juridique.
+Un changement d'abbé, un refus de correspondance, une confiscation : la tradition peut s'interrompre aussi vite qu'elle est née.
 
-Le monde s'arrête au 16 juin 877, pendant le séjour de Charles le Chauve à Quierzy.
-L'Empire de Charles son grand-père ne retrouve pas son unité ; la dignité impériale n'abolit ni les royaumes ni les négociations avec les grands et les églises.
+La provenance des objets reste fragile.
+La plupart des choses trouvées continuent d'être déplacées, vendues, fondues ou replacées sans relevé ; les scrupules de Jacob sont une exception, non une règle.
 
-Les cahiers subsistent dans plusieurs gardes de livres.
-Les copies de la Francie occidentale forment un ensemble utilisable, mais incomplet, relié par des hommes et des établissements plutôt que par une administration permanente.
+## La veille d'une année nouvelle
 
-Les ordres de relevé et de réparation valent là où un détenteur de pouvoir peut les faire exécuter.
-Il n'existe ni service général des monuments ni droit égal de tous à consulter les dossiers ; l'accès demeure une faveur ou un besoin de fonction.
+Le soir du 31 décembre 824, Jacob fait écrire au jeune clerc la dernière note de l'année.
+Elle concerne une demande venue d'Italie : un correspondant venu à bout d'une inscription difficile demande si l'on doit la publier dans un recueil.
 
-La Francie occidentale possède néanmoins un avantage acquis depuis 789.
-Elle sait plus souvent retrouver un précédent matériel, identifier un interlocuteur et conserver avec un dessin la trace d'une difficulté déjà rencontrée.
+Jacob dicte sa réponse : la publier, oui, avec les trois provenances possibles, le nom du copiste, la mention des lettres déplacées, et l'aveu que le sens du nom principal reste douteux.
 
-## Une richesse distribuée par les seigneurs
+Le clerc écrit, souffle sur l'encre, et demande si tout cela est nécessaire.
+Jacob répond par la phrase qui a traversé sa vie de juif et de savant : une ignorance écrite vaut mieux qu'une certitude inventée.
 
-L'économie reste agricole, dépendante des récoltes, des animaux et des transports difficiles.
-L'enquête n'introduit ni nouvelle force motrice inconnue ni production industrielle ; elle rend quelques usages de l'eau, du bois et des bâtiments plus fiables.
-
-Les établissements capables de nourrir des maîtres et de conserver des livres recueillent l'essentiel des gains.
-Les paysans peuvent bénéficier d'une mouture moins interrompue tout en supportant davantage de services, et les petits détenteurs défendent leurs droits avec des moyens inégaux.
-
-Les artisans qualifiés circulent davantage entre certains chantiers protégés.
-Cette circulation enrichit des pratiques locales, mais emporte aussi des hommes hors des lieux qui ne peuvent plus assurer leur entretien.
-
-Aucun chiffre honnête ne mesure la richesse supplémentaire de toute la Francie.
-Les six semaines d'arrêt réduites à deux sur un moulin disent un bénéfice possible ; la jambe du fils de Folcrad rappelle ce qu'un compte de grain ne contient pas.
-
-## Des livres, des croyants, des hommes armés
-
-Le latin demeure la langue principale de mise en commun des dossiers occidentaux.
-Le grec, l'hébreu et l'arabe interviennent par des personnes rares, des extraits et des paroles dont la traduction laisse perdre une partie du sens.
-
-L'utilité reconnue de certains intermédiaires juifs maintient des protections particulières et nourrit aussi des accusations de faveur.
-La mémoire de Jacob ne garantit aucune sécurité collective et ne désarme pas les prétentions religieuses qui contestent leur place.
-
-L'armée profite de franchissements mieux connus et de quelques préparatifs plus sûrs.
-Elle dépend toujours du rassemblement des hommes, des fidélités, des chevaux et des vivres ; les mêmes renseignements qui aident à défendre peuvent guider une réquisition ou une attaque.
-
-Face aux raids et aux conflits entre princes, les livres ne composent pas un rempart.
-Leur multiplication donne seulement à certains savoirs une chance de survivre à la perte d'un atelier ou d'une résidence.
-
-## Ce qui reste à restaurer
-
-Sur une table de Quierzy, un officier ouvre le recueil d'Ermenrich.
-Le dessin d'une conduite ancienne porte trois interruptions, là où les relevés ne permettent pas de relier les portions visibles.
-
-Il demande combien d'argent permettra d'effacer ces blancs.
-Le clerc qui porte le volume répond qu'il faut d'abord savoir si les portions se rejoignent.
-
-La réponse ressemble à celle de Jacob quatre-vingt-huit ans auparavant.
-Elle n'a pas perdu son utilité ; elle n'a pas acquis davantage de pouvoir sur l'impatience des maîtres.
+Dehors, la cour prépare les célébrations du renouvellement de l'année.
+Le vieil homme s'endort dans sa chaise, les tablettes sur les genoux, sans savoir que l'année 825 décidera, ailleurs et sans lui, de ce que deviendra son legs.
 
 # Conclusion — Ce que la France a gagné, perdu et déformé
 
-La France qui se forme à partir de cette Francie reçoit davantage de traces utilisables du travail ancien.
-Elle ne reçoit pas un savoir romain intact : elle hérite de copies, de raccords prudents, de faux rapprochements et de quelques habitudes qui permettent de distinguer ces choses.
+La France qui se forme dans les siècles suivants ne garde de Jacob ni un traité ni une école.
+Elle garde l'habitude, ténue et transmise, de demander à une pierre où elle a été trouvée.
 
 Elle gagne une continuité plus solide entre le lecteur et l'homme d'atelier.
-Des gestes cessent parfois de mourir avec celui qui les accomplit, et des textes cessent parfois d'être admirés sans que personne demande à quel ouvrage ils correspondent.
+Des gestes cessent parfois de mourir avec celui qui les accomplit ; des textes cessent parfois d'être admirés sans que personne demande à quel ouvrage ils correspondent.
 
-Elle gagne aussi des réparations dont l'effet reste petit à l'échelle d'un royaume et décisif à celle d'un domaine.
-Une cour moins boueuse, une réserve d'eau entretenue et plusieurs semaines de mouture supplémentaires nourrissent le succès bien avant les discours sur la renaissance des arts.
+Elle gagne aussi une trace précoce de l'idée que le passé matériel se documente.
+Les tablettes de monnaies, les relevés de tombes et les distinctions entre le vu et le rapporté préfigurent, sans les nommer, des pratiques que d'autres siècles établiront avec plus d'appareil.
 
-Elle perd du travail, des matériaux et des vies dans les entreprises que cette confiance autorise.
-Les puissants apprennent à demander au passé des preuves de grandeur ; les dépendants fournissent le présent nécessaire à leur mise en scène.
+Elle perd la mémoire directe de l'homme.
+Sa judaïté, ses hésitations et ses erreurs embarrassent les récits qui font de lui un serviteur prédestiné de l'Empire ; les copies qui survivent effacent parfois le nom du témoin pour garder l'avis.
 
-Elle déforme enfin la proposition de Jacob en la transmettant.
-L'érudit veut que l'on relève les absences ; ses héritiers les lisent souvent comme la promesse d'un ensemble encore disponible, dont il suffirait de reprendre possession.
+Elle déforme enfin sa leçon en la transmettant.
+Jacob voulait que l'on conservât les questions et les ignorances ; ses héritiers liront souvent dans ses cahiers un inventaire de merveilles à restaurer, non un dossier de preuves à peser.
 
-Sa judaïté, ses hésitations et ses erreurs embarrassent les récits qui font de lui un serviteur prédestiné de l'Empire.
-Les cahiers les conservent imparfaitement, parce qu'Adalhard puis Ermenrich gardent parfois une feuille que d'autres préfèrent refaire.
+La vieille tuile, présentée un jour de mars 789, ne livre aucun secret nouveau.
+Elle repose à la garde des cahiers, enveloppée dans un morceau de toile, avec un nom de lieu, une description et une phrase inachevée sur son usage : assez pour empêcher l'oubli, trop peu pour promettre une restauration.
 
-La vieille tuile ne livre aucun secret nouveau.
-Elle reste enveloppée dans un morceau de toile, avec un nom de lieu, une description et une phrase inachevée : assez pour empêcher l'oubli, trop peu pour promettre une restauration.
+Et sur une table d'Aix, un soir de décembre 824, un très vieil homme s'est endormi en gardant une conviction qu'aucun de ses protecteurs n'a jamais partagée : que les choses ensevelies constituent un témoignage, et que détruire l'ordre qui les portait équivaut à brûler une déposition.
+
+Le lecteur qui ouvre aujourd'hui les cahiers de Jacob n'y trouve ni méthode complète ni programme de fouilles.
+Il y trouve une question, répétée de page en page pendant trente-cinq ans, et devenue par la force des choses la première règle d'un art sans nom : où l'avez-vous trouvé ?
