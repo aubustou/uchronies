@@ -11,6 +11,7 @@ from unittest.mock import patch
 
 from uchronies.developper import (
     ErreurAutomatisation,
+    appartient_a_un_miroir,
     arguments_agent,
     branche_distante_par_defaut,
     choisit_premisse,
@@ -69,21 +70,22 @@ def uchronie_de_test(**remplacements: object) -> Uchronie:
 
 class TestSelectionDesPremisses(unittest.TestCase):
     def test_une_premisse_autonome_est_eligible(self) -> None:
-        self.assertTrue(est_premisse_a_developper(uchronie_de_test(), {}))
+        self.assertTrue(est_premisse_a_developper(uchronie_de_test()))
 
     def test_un_scenario_deja_redige_est_ecarte(self) -> None:
         avec_texte = uchronie_de_test(scenarios=[ScenarioDeveloppe("Scénario", "# Titre")])
 
         self.assertTrue(avec_texte.developpe)
-        self.assertFalse(est_premisse_a_developper(avec_texte, {}))
+        self.assertFalse(est_premisse_a_developper(avec_texte))
 
     def test_les_composites_et_les_variantes_sont_ecartes(self) -> None:
-        self.assertFalse(est_premisse_a_developper(uchronie_de_test(classe_id=14), {}))
-        self.assertFalse(est_premisse_a_developper(uchronie_de_test(variantes=["XVI-616-autre"]), {}))
+        self.assertFalse(est_premisse_a_developper(uchronie_de_test(classe_id=14)))
+        self.assertFalse(est_premisse_a_developper(uchronie_de_test(variantes=["XVI-616-autre"])))
 
-    def test_un_cycle_est_eligible_mais_un_miroir_ne_l_est_pas(self) -> None:
+    def test_le_tirage_ecarte_les_miroirs_mais_le_ciblage_les_retrouve(self) -> None:
         cycle = uchronie_de_test(slug_editorial="cycle")
         miroir = uchronie_de_test(slug_editorial="miroir")
+        autonome = uchronie_de_test(slug_editorial="autonome")
         parcours = {
             "cycle": Parcours(
                 "cycle",
@@ -98,9 +100,17 @@ class TestSelectionDesPremisses(unittest.TestCase):
             ),
         }
 
-        self.assertTrue(est_premisse_a_developper(cycle, parcours))
-        self.assertFalse(est_premisse_a_developper(miroir, parcours))
-        self.assertTrue(est_premisse_a_developper(uchronie_de_test(), parcours))
+        self.assertFalse(appartient_a_un_miroir(cycle, parcours))
+        self.assertTrue(appartient_a_un_miroir(miroir, parcours))
+        self.assertFalse(appartient_a_un_miroir(autonome, parcours))
+
+        with (
+            patch("uchronies.developper.charge_parcours", return_value=parcours),
+            patch("uchronies.developper.charge_uchronies", return_value=[cycle, miroir, autonome]),
+        ):
+            self.assertEqual(premisses_eligibles(Path("corpus")), [cycle, autonome])
+            self.assertEqual(premisses_eligibles(Path("corpus"), respecte_parcours=False), [cycle, miroir, autonome])
+            self.assertIs(choisit_premisse(Path("corpus"), "miroir"), miroir)
 
     def test_seul_le_premier_jalon_non_redige_d_un_diptyque_chronologique_est_eligible(self) -> None:
         premier = uchronie_de_test(slug_editorial="premier")
@@ -152,7 +162,9 @@ class TestSelectionDesPremisses(unittest.TestCase):
             patch("uchronies.developper.charge_uchronies", return_value=[premier, deuxieme, autonome]),
         ):
             self.assertEqual(premisses_eligibles(Path("corpus")), [premier, autonome])
-            self.assertEqual(premisses_eligibles(Path("corpus"), respecte_cycles=False), [premier, deuxieme, autonome])
+            self.assertEqual(
+                premisses_eligibles(Path("corpus"), respecte_parcours=False), [premier, deuxieme, autonome]
+            )
 
             premier.scenarios.append(ScenarioDeveloppe("Scénario", "# Premier"))
 
@@ -187,11 +199,11 @@ class TestSelectionDesPremisses(unittest.TestCase):
             choisie = choisit_premisse(Path("corpus"), "jalon-ulterieur")
 
         self.assertIs(choisie, jalon_ulterieur)
-        appel.assert_called_once_with(Path("corpus"), respecte_cycles=False)
+        appel.assert_called_once_with(Path("corpus"), respecte_parcours=False)
 
     def test_un_motif_non_declare_ne_fait_pas_echouer_le_tirage(self) -> None:
         """Le vocabulaire est validé par le vérificateur : le tirage ne doit pas planter."""
-        self.assertTrue(est_premisse_a_developper(uchronie_de_test(motifs=["inconnu"]), {}))
+        self.assertTrue(est_premisse_a_developper(uchronie_de_test(motifs=["inconnu"])))
 
     def test_le_corpus_du_depot_propose_des_premisses(self) -> None:
         choisie = choisit_premisse(RACINE_DEPOT / "scenarios_par_classe", None)

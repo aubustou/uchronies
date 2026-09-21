@@ -182,22 +182,29 @@ def branche_distante_par_defaut(racine: Path) -> str:
     )
 
 
-def est_premisse_a_developper(uchronie: Uchronie, parcours: dict[str, Parcours]) -> bool:
+def est_premisse_a_developper(uchronie: Uchronie) -> bool:
     """Indique qu'une prémisse peut être développée par l'automatisation.
 
-    Les miroirs et les scénarios composites ne sont pas des points d'entrée.
-    Lors d'un tirage aléatoire, les cycles
-    sont ensuite filtrés par :func:`est_prochaine_premisse_de_cycle`, qui en
-    respecte l'ordre de production. Les scénarios apparentés restent éligibles,
-    car ce lien est seulement une proximité éditoriale et ne rend pas la
-    prémisse dépendante.
+    Les scénarios composites et les variantes supposent l'existence d'un autre
+    récit : ils ne sont jamais développables. Les contraintes qui tiennent aux
+    parcours — miroirs et ordre des cycles — sont appliquées à part par
+    :func:`premisses_eligibles`, car un ciblage explicite les lève. Les
+    scénarios apparentés restent éligibles, car ce lien est seulement une
+    proximité éditoriale et ne rend pas la prémisse dépendante.
     """
     if uchronie.format_editorial != "premisse" or uchronie.statut != "a_developper" or uchronie.developpe:
         return False
-    if uchronie.classe_id == CLASSE_COMPOSITES or uchronie.variantes:
-        return False
-    return all(
-        ensemble.type_parcours != "miroir"
+    return not (uchronie.classe_id == CLASSE_COMPOSITES or uchronie.variantes)
+
+
+def appartient_a_un_miroir(uchronie: Uchronie, parcours: dict[str, Parcours]) -> bool:
+    """Indique qu'une fiche est prise dans une composition en miroir.
+
+    Un miroir s'écrit en regard de ses autres membres : il n'est pas un point
+    d'entrée du tirage, mais reste développable quand on le désigne.
+    """
+    return any(
+        ensemble.type_parcours == "miroir"
         for ensemble in parcours.values()
         if any(membre.scenario == uchronie.slug_editorial for membre in ensemble.membres)
     )
@@ -241,25 +248,31 @@ def est_prochaine_premisse_de_cycle(
     return True
 
 
-def premisses_eligibles(source: Path, *, respecte_cycles: bool = True) -> list[Uchronie]:
+def premisses_eligibles(source: Path, *, respecte_parcours: bool = True) -> list[Uchronie]:
     """Liste les fiches développables.
 
-    Le tirage aléatoire conserve uniquement le prochain jalon de chaque
-    parcours chronologique. Un ciblage explicite peut désactiver cette
-    contrainte pour développer une étape précise du parcours.
+    Le tirage aléatoire écarte les miroirs et ne conserve que le prochain jalon
+    de chaque parcours chronologique. Un ciblage explicite désactive ces deux
+    contraintes, pour développer une étape précise d'un cycle ou un membre
+    choisi d'un miroir.
     """
     parcours = charge_parcours(source)
     uchronies = charge_uchronies(source)
-    candidates = [uchronie for uchronie in uchronies if est_premisse_a_developper(uchronie, parcours)]
-    if not respecte_cycles:
+    candidates = [uchronie for uchronie in uchronies if est_premisse_a_developper(uchronie)]
+    if not respecte_parcours:
         return candidates
     par_slug = {uchronie.slug_editorial: uchronie for uchronie in uchronies}
-    return [uchronie for uchronie in candidates if est_prochaine_premisse_de_cycle(uchronie, parcours, par_slug)]
+    return [
+        uchronie
+        for uchronie in candidates
+        if not appartient_a_un_miroir(uchronie, parcours)
+        and est_prochaine_premisse_de_cycle(uchronie, parcours, par_slug)
+    ]
 
 
 def choisit_premisse(source: Path, numero: str | None) -> Uchronie:
     """Tire une fiche, ou retrouve la prémisse développable demandée explicitement."""
-    candidates = premisses_eligibles(source, respecte_cycles=numero is None)
+    candidates = premisses_eligibles(source, respecte_parcours=numero is None)
     if not candidates:
         raise ErreurAutomatisation("Aucune prémisse à développer n'est disponible.")
     if numero is None:
@@ -440,7 +453,10 @@ def arguments_cli(argv: list[str] | None = None) -> argparse.Namespace:
     )
     parser.add_argument(
         "--numero",
-        help="choisit cette prémisse (numéro ou slug) au lieu d'un tirage aléatoire, même si elle est ultérieure dans un cycle",
+        help=(
+            "choisit cette prémisse (numéro ou slug) au lieu d'un tirage aléatoire, "
+            "même si elle est ultérieure dans un cycle ou prise dans un miroir"
+        ),
     )
     parser.add_argument("--agent", default=AGENT_DEFAUT, help=f"agent en ligne de commande à lancer ({AGENT_DEFAUT})")
     parser.add_argument("--modele", help="modèle à transmettre à l'agent")

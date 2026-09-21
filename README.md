@@ -245,10 +245,15 @@ tirage, mais une seule de ses fiches principales peut être retenue : le premier
 scénario. Un parallèle ou un spin-off ne bloque pas cette suite ; il devient
 éligible quand son épisode-parent est déjà rédigé.
 
+Les deux dernières restrictions ne tiennent qu'au tirage : `--numero` développe
+aussi bien un jalon ultérieur d'un cycle qu'un membre d'un miroir, puisque le
+choix éditorial est alors explicite. Les scénarios déjà rédigés, les variantes
+et les composites restent hors de portée, même désignés.
+
 | Option | Effet |
 | --- | --- |
 | `--dry-run` | affiche la prémisse et la branche retenues sans rien modifier |
-| `--numero` | impose une fiche précise, par son numéro ou son slug éditorial, même si elle est ultérieure dans un cycle |
+| `--numero` | impose une fiche précise, par son numéro ou son slug éditorial, même si elle est ultérieure dans un cycle ou prise dans un miroir |
 | `--depot` | traite un autre clone que celui du dossier courant |
 | `--agent` | agent à lancer ; `codex` par défaut, `claude` également reconnu |
 | `--modele` | modèle transmis à l'agent |
