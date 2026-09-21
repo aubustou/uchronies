@@ -1,0 +1,11 @@
+schema_version: 1
+slug: pierre-monatte
+nom: Pierre Monatte
+fictif: false
+nom_de_tri: Monatte, Pierre
+qualite: Syndicaliste révolutionnaire, fondateur de La Vie ouvrière
+naissance: '1881-01-15'
+mort: '1960-06-27'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Monatte
+  wikidata: Q3087687

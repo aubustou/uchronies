@@ -1,0 +1,11 @@
+schema_version: 1
+slug: marcel-cachin
+nom: Marcel Cachin
+fictif: false
+nom_de_tri: Cachin, Marcel
+qualite: Journaliste et homme politique français, directeur de L'Humanité de 1918 à 1958
+naissance: '1869-09-20'
+mort: '1958-02-12'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Marcel_Cachin
+  wikidata: Q658479

@@ -1,0 +1,11 @@
+schema_version: 1
+slug: boris-souvarine
+nom: Boris Souvarine
+fictif: false
+nom_de_tri: Souvarine, Boris
+qualite: Journaliste et historien français, fondateur de la SFIC puis critique du stalinisme
+naissance: '1895'
+mort: '1984-11-01'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Boris_Souvarine
+  wikidata: Q893785

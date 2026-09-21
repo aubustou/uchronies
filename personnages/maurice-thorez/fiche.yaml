@@ -1,0 +1,11 @@
+schema_version: 1
+slug: maurice-thorez
+nom: Maurice Thorez
+fictif: false
+nom_de_tri: Thorez, Maurice
+qualite: Secrétaire général du Parti communiste français
+naissance: '1900-04-28'
+mort: '1964-07-11'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Maurice_Thorez
+  wikidata: Q345408

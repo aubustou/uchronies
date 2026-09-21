@@ -1,0 +1,11 @@
+schema_version: 1
+slug: raoul-villain
+nom: Raoul Villain
+fictif: false
+nom_de_tri: Villain, Raoul
+qualite: Étudiant nationaliste français, auteur de l'attentat contre Jean Jaurès
+naissance: '1885-09-19'
+mort: '1936-09-17'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Raoul_Villain
+  wikidata: Q2131336

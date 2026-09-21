@@ -1,0 +1,11 @@
+schema_version: 1
+slug: marceau-pivert
+nom: Marceau Pivert
+fictif: false
+nom_de_tri: Pivert, Marceau
+qualite: Militant socialiste français, fondateur de la Gauche révolutionnaire
+naissance: '1895-10-02'
+mort: '1958-06-03'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Marceau_Pivert
+  wikidata: Q1370034
