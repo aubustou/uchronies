@@ -2,14 +2,53 @@ schema_version: 2
 numero: '705'
 slug: hitler-respecte-reellement-larmistice
 titre: Hitler respecte réellement l’armistice
-resume: En octobre 1942, Vichy obtient de Berlin le maintien de la zone libre en garantissant elle-même l’immobilisation de la flotte et la défense du Midi. Après Torch, l’État français demeure un allié soumis mais territorialement intact.
-date_divergence: 1942-10
+resume: >-
+  En octobre 1942, Laval achète à Berlin le maintien de la zone libre : la France
+  garde son armée d’armistice et sa flotte, et devient le gendarme d’elle-même.
+  Vichy sort de la guerre territorialement intact, administrativement complice,
+  et la Libération du Midi doit déposséder un État qui ne s’est jamais interrompu.
+date_divergence: '1942-10-21'
 entites:
   personnages:
   - adolf-hitler
   - philippe-petain
   - pierre-laval
-precision_date: mois
+  - francois-darlan
+  - charles-de-gaulle
+  - otto-abetz
+  - joseph-darnand
+  - fernand-de-brinon
+  - marcel-deat
+  - jacques-doriot
+  - jean-moulin
+  - georges-revers
+  - jean-de-lattre-de-tassigny
+  - jean-de-laborde
+  - yves-farge
+  - gabriel-estrangin
+  - lucien-vigne
+  - suzanne-picon
+  - marguerite-seimbille
+  personnages_libres:
+  - Gabriel Auphan
+  - Robert Murphy
+  - Jacques Bounin
+  organisations:
+  - Armée d’armistice
+  - Forces de haute mer de Toulon
+  - Milice française
+  - Organisation de résistance de l’armée
+  - Conseil national de la Résistance
+  - Comité français de Libération nationale
+  - Forces françaises de l’intérieur
+precision_date: jour
+lieux_divergence:
+- nom: Vichy, siège du gouvernement, France
+  latitude: 46.1278
+  longitude: 3.4192
+- nom: Toulon, rade et arsenal, France
+  latitude: 43.1128
+  longitude: 5.9344
 source_idee:
   type: originale
   auteur: moi
@@ -27,45 +66,69 @@ premisse_complete: 'En octobre 1942, Pierre Laval conclut avec Berlin un protoco
 
   - la France libre de De Gaulle ;
 
+
   - l’État français retourné ;
 
+
   - les résistances intérieures ;
+
 
   - les Américains, qui préfèrent peut-être une transition conservatrice.
 
 
   La légitimité républicaine ne s’impose pas naturellement.'
-notes_conception: |-
-  ### Le protocole de Toulon doit produire une guerre franco-française
-
-  Le protocole ne doit pas rester une explication abstraite du non-déclenchement
-  d’Anton. En préservant une armée, une police, une administration et une chaîne
-  de commandement françaises dans le Midi, il donne à Vichy les moyens de tenir
-  ses engagements lorsque les Alliés débarquent en Provence en août 1944.
-
-  La libération de la région doit donc être plus fratricide : des unités françaises
-  restées fidèles à Vichy, des préfets, des forces de police et des milices locales
-  s’opposent aux Forces françaises libres, aux résistants et aux Alliés. Il ne
-  s’agit pas de transformer l’épisode en guerre civile générale, mais de rendre
-  impossible le récit d’un basculement administratif sans combat.
-
-  L’après-guerre doit en porter la trace : épuration plus difficile, mémoires
-  régionales antagonistes, armée divisée et querelle durable sur les responsabilités
-  de ceux qui ont tiré au nom d’un État français resté territorialement vivant.
+notes_conception: >-
+  Le protocole de Toulon ne rend Vichy ni autonome ni innocent : il le dote des
+  moyens de sa propre répression (polices centralisées non dissoutes, STO appliqué
+  par préfecture, fichiers livrés à l’occupant de la zone nord) et rend l’État
+  entier justiciable de la « collaboration d’État » à la Libération. Le récit suit
+  cette responsabilité jusqu’à l’après-guerre : basculement dispersé de l’armée
+  d’armistice le 15 août 1944, préfectures pleines et non vides pour les
+  commissaires de la République, procès des fonctionnaires, mémoire dualiste du
+  Midi et « diagonale de la continuité ». Le destin de Darlan reste celui de la
+  prémisse : il disparaît du récit après l’accord de novembre 1942, sans que la
+  branche le tue ni ne le suive à Alger. Les personnages Estrangin, Vigne, Picon
+  et Seimbille sont fictifs.
 publication:
   format: scenario
-  statut: a_revoir
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-09-21'
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - institutionnelle
+  - militaire
+  - sociale
+  tonalites:
+  - ambigue
+  - tragique
+editorial:
+  question_centrale: >-
+    Que devient la responsabilité d’un État qui a servi l’ennemi sans jamais être
+    occupé par lui ?
+  singularite: >-
+    La non-invasion de novembre 1942 épargne les villes du Midi mais prolonge de
+    deux ans une souveraineté française exercée pour l’occupant : la Libération y
+    devient l’expropriation d’une administration qui se prétend légitime.
+  conflit_structurant: >-
+    La continuité d’État, précieuse pour administrer et pour se retourner à
+    temps, est aussi ce qui a permis la persécution ; chacun — résistants,
+    commissaires, juges, notables — doit décider où passe la frontière entre le
+    service de l’État et le crime d’État.
+  motifs:
+  - victoire-empoisonnee
+  - centre-contre-peripherie
+  - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
   scenarios_apparentes: []
-revision:
-  categorie: developpement
-  problemes:
-  - Le récit doit montrer comment le protocole de Toulon maintient Vichy comme auxiliaire de l’Axe sans le rendre autonome ni innocent de la collaboration.
-  priorites:
-  - Développer le conflit politique propre au maintien contractuel de l’armistice jusqu’à l’après-guerre.
+apport_original: >-
+  Faire du respect de l’armistice une prestation payée par Vichy lui-même —
+  police, côtes, communications — et mesurer ce que coûte, à la Libération, une
+  souveraineté qui n’a jamais été interrompue par l’ennemi.
