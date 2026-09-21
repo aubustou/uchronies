@@ -411,7 +411,27 @@ Malaga une conférence sur « l’Europe des volontaires », premier retour offi
 vie publique après seize ans de réserve : l’Espagne de Franco tolère, la Belgique
 s’indigne, les journaux des deux pays font leur numéro.
 
-# VII. 1971-1975 — Le documentaire qui ne savait plus mentir
+Puis la décennie tourne. Autour du réfugié s’était reformé, au fil des années soixante,
+un petit monde : anciens rexistes passés par l’Espagne, vétérans allemands de la Wiking,
+anciens de la Division Azul, phalangistes déçus de la technocratie franquiste, militants
+fascistes de toute l’Europe en route vers Gibraltar. Degrelle admire Franco — l’homme a
+gagné sa guerre — mais cette admiration se nourrit d’un projet : l’Espagne victorieuse
+devait prolonger sa croisade en révolution européenne, et elle s’enferme au contraire dans
+un régime conservateur, catholique et technocratique. La désignation de Juan Carlos comme
+successeur, en juillet 1969, achève de le convaincre : Franco a gagné la guerre civile
+pour rendre l’Espagne à la monarchie.
+
+L’entrevue a lieu à Madrid au printemps 1970. Degrelle y va en prophète : il parle
+révolution trahie, Europe non achevée, croisée des volontaires. Franco l’écoute avec la
+politesse d’un chef d’État envers un réfugié étranger qu’il héberge depuis vingt-cinq
+ans, puis lui assène l’argument auquel il ne peut répondre : « Vous avez perdu votre
+pays. J’ai conservé le mien. » L’asymétrie est totale, et c’est ce qui la rend cruelle :
+l’un parle d’idéologie, l’autre d’ordre public ; l’un réclame une confrontation, l’autre
+conclut l’audience. Degrelle ressort du Pardo avec une certitude de plus : le vieillard
+n’a plus la force de comprendre que seule une action audacieuse peut encore sauver son
+œuvre. Il décide de faire ce qui lui a réussi à Tcherkassy.
+
+# VII. 1971 — Le documentaire qui ne savait plus mentir
 
 ## La série télévisée
 
@@ -457,34 +477,73 @@ brigade » ne figure dans aucun document allemand — seulement dans les récits
 de Degrelle. La voix off dit vrai, mais la voix off passe après l’image de l’homme qui
 tend le classeur. Le classeur gagne. Le classeur gagne toujours.
 
-# VIII. 1975-1985 — Le proscrit respecté
+Ce que la Belgique ne saura qu’en 1986 — quand un journaliste madrilène, dépouillant les
+archives de la censure franquiste, publiera le dossier de tournage —, c’est que les vingt
+minutes de Malaga étaient une interview sous surveillance : accord de tournage limitant
+les questions, visiteurs interdits, registre des invités tenu par la police du régime. Le
+film passait pour une entrevue en liberté ; il était tourné dans une villa observée par un
+État qui venait d’étouffer le complot de son hôte. Le vertige du spectateur belge était
+donc double, et il ne l’a jamais su.
 
-Franco meurt en novembre 1975. La Transition commence, faite d’amnisties et
-d’ambiguïtés ; le vieux réfugié de Malaga, qui n’a jamais été espagnol de cœur mais qui
-est Espagne de dossier, traverse la période sans dommage. Sa société de construction
-tourne ; ses chantiers emploient ; ses enfants grandissent entre le lycée français et
-les réceptions du consulat. Les demandes d’interview pleuvent : la télévision
-européenne, en mal de « derniers fascistes », fait la queue sur la Costa del Sol.
+# VIII. 1970-1981 — Malaga, la seconde percée qui ne vient pas
 
-Degrelle sélectionne. Il refuse les proxénètes du scoop, accepte les historiens, les
-écrivains en quête de témoin, les journalistes patients. Chacun repart avec une histoire
-et l’adresse d’autres histoires. Le rituel est immuable : café sur la terrasse, puis le
-classeur — toujours le même, désormais légendaire — puis le récit. Le récit commence par
-Novaya Bouda, précis, daté, sourcé, incontestable. Il se poursuit par Rastenburg, avec
-les photographies. Puis viennent les heures au quartier général, les projets d’Europe,
-les conversations à trois voix avec Hitler et Himmler, les promesses. Puis, quand le
-visiteur est conquis ou affaibli, l’invraisemblable.
+## Le pronunciamiento de salon
 
-Un journaliste français, venu en 1978 pour une grande enquête dominicale, en tire cette
-phrase, souvent reprise : « Chez Degrelle, le vrai et le faux sont rangés dans le même
-classeur, dans le même ordre, sur les mêmes rayonnages. Retirer le vrai, et tout
-s’écroule ; retirer le faux, et rien ne change. »
+Tout commence comme une soirée. À Malaga, en 1970-1971, les réunions du petit monde
+s’étoffent d’officiers subalternes en demi-solde, de capitaines en garnison andalouse,
+d’un colonel en disponibilité qui connaît la Sierra. Le plan que Degrelle échafaude est
+excessivement simple — volontairement simple : s’emparer de quelques points importants à
+Malaga, contrôler une station de radio, proclamer un Conseil de salut national et appeler
+l’armée à se rallier contre la monarchie annoncée. Il n’a pas d’autre plan, parce qu’il
+croit qu’il n’en faut pas d’autre. Dans son récit, Tcherkassy s’est réduit à sa
+mécanique : une poignée d’hommes prend le bon point au bon moment, et le reste suit. Il a
+oublié ce que le carrefour devait au relief, à la nuit, à l’ennemi et au hasard ; il a
+gardé la morale de l’histoire — l’audace suffit — et jeté les conditions.
 
-En 1983, quand il laisse entendre qu’un retour en Belgique, même provisoire, l’intéresse,
-Bruxelles le lui interdit explicitement. Il proteste dans trois journaux, se compare aux
-grands exilés, cite Victor Hugo, et ne quitte pas Malaga. L’interdiction le conforte :
-un pays qui refuse d’accueillir le héros de Tcherkassy prouve, à ses yeux, qu’il a peur
-de la vérité. La boucle est bouclée : même l’humiliation devient une pièce du dossier.
+Les services franquistes connaissent le complot presque depuis le début — un réseau
+d’anciens phalangistes et de vétérans est poreux comme une soirée de province. Les
+rapports montent au Pardo. Franco y répond comme il répond à tout : administrativement.
+Les militaires compromis sont mutés ou mis à la retraite d’office ; certains civils sont
+arrêtés discrètement, relâchés vite ; les réseaux phalangistes sont rappelés à l’ordre.
+Aucune publicité, aucun procès, aucun martyr. Le régime étouffe l’affaire comme on
+éteint un commencement de feu dans un bureau : par précaution, sans témoins.
+
+Pour Degrelle, l’humiliation est pire que la prison. Il n’est pas arrêté — on ne peut pas
+arrêter un héros de la Waffen-SS décoré par Hitler, ce serait un incident — il est
+corrigé. Ses déplacements sont contrôlés, son téléphone écouté, ses contacts avec les
+officiers interdits, ses réunions signalées. La surveillance est étroite mais officieuse :
+aucun texte, aucun acte, rien qui puisse être exhibé. Le bâtisseur de la Costa del Sol
+continue de bâtir, reçoit toujours les journalistes patients, mais les Espagnols en
+uniforme ne viennent plus dîner. Le héros de Tcherkassy découvre la seule sanction que
+sa légende ne peut pas convertir en trophée : on le laisse parler, et on ne l’écoute
+plus.
+
+## Franco meurt, le 23 février arrive
+
+Franco meurt en novembre 1975. La Transition déroule ses amnisties et ses ambiguïtés ;
+le vieux réfugié de Malaga, espagnol de dossier, la traverse sans dommage apparent. Sa
+société tourne, ses chantiers emploient, la télévision européenne fait la queue sur la
+Costa del Sol pour le « dernier fasciste ». Lui raconte aux visiteurs que la monarchie
+mènera le pays à la démocratie parlementaire, que l’œuvre du Caudillo sera dissoute en
+dix ans, et qu’il l’a prédit le premier. Sur ce point, il dit vrai — il l’avait
+réellement écrit dès 1970 — et cette petite justesse rétrospective le console de tout.
+
+Le 23 février 1981, au soir, les chars de la Guardia Civil entrent dans les rues de
+Valence et un colonel tire des coups de feu au Congrès des députés. Degrelle, devant son
+téléviseur à Malaga, reconnaît la grammaire de son vieux plan — la radio, les points
+sensibles, l’appel au ralliement. Pendant quelques heures, il croit voir arriver son
+heure : les siens, enfin, refont Tcherkassy. Personne ne l’appelle. Aucun putschiste
+n’envoie de courrier au vieux Belge surveillé par les services, incompatible avec la
+monarchie qu’ils prétendent sauver, connu pour avoir comploté contre elle. Il découvre,
+devant l’écran, que même les véritables conjurés ne veulent pas de lui.
+
+Le coup échoue en une nuit, devant le Congrès debout et le roi à la télévision.
+Degrelle, dans les jours qui suivent, explique évidemment qu’ils ont perdu parce qu’ils
+n’ont pas suivi son plan — qu’il fallait tenir les points de la ville, tenir la radio,
+et attendre les ralliements, comme à Tcherkassy. La formule fait le tour des rédactions
+européennes, pittoresque et pathétique à la fois. Elle résume tout : l’homme ne tire de
+l’exploit le plus authentique de sa vie que la certitude que l’audace suffit, et cette
+certitude ne fut vraie qu’une fois.
 
 # IX. 1985-1994 — L’affaire Friedman et la mort du héros
 
