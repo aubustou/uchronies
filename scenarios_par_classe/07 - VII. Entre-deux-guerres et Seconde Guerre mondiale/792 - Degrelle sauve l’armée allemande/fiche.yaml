@@ -102,8 +102,8 @@ notes_conception: |-
   inconfort : le spectateur croit entendre une nouvelle affabulation, puis un
   historien confirme que, sur ce point précis, Degrelle dit essentiellement vrai.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
