@@ -1,0 +1,111 @@
+schema_version: 2
+numero: '179'
+slug: varron-demontre-les-contagions-invisibles
+titre: Varron démontre les contagions invisibles
+resume: >-
+  En 37 av. J.-C., Marcus Terentius Varron transforme son intuition d’êtres
+  invisibles en une série d’expériences agricoles reproductibles. Sans jamais
+  les voir, il établit que certaines altérations et maladies se transmettent,
+  prolifèrent, et peuvent être interrompues par la chaleur ou l’isolement.
+date_divergence: '-0037'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 37 av. J.-C., dans l’Italie romaine, Marcus Terentius Varron, qui affirme
+  dans son traité De re rustica que des êtres vivants minuscules et invisibles
+  peuvent se former près des marais, pénétrer dans le corps par la bouche ou le
+  nez et provoquer des maladies, entreprend de vérifier expérimentalement cette
+  hypothèse sur des exploitations agricoles. En comparant des eaux chauffées ou
+  non, des récipients ouverts ou fermés et des fermentations saines ou
+  altérées, Varron constate que la chaleur et l’isolement empêchent certaines
+  putréfactions tandis qu’une petite quantité de matière contaminée suffit à
+  les faire réapparaître. Il en conclut que certaines maladies, fermentations
+  et altérations alimentaires sont provoquées par des organismes invisibles
+  transmissibles et établit les premières pratiques romaines systématiques de
+  désinfection, de conservation et de prévention des contaminations.
+notes_conception: |-
+  ## Une expérience, pas un instrument miraculeux
+
+  Le point de divergence doit rester extrêmement étroit : Varron possède
+  historiquement l’intuition d’êtres invisibles responsables de maladies ; il
+  franchit ici l’étape qui manque, celle de l’expérience reproductible. Il ne
+  reçoit pas de microscope antique. Sa première microbiologie est une science
+  des effets : l’agent demeure invisible, mais son transport, sa prolifération
+  et l’interruption de son action par la chaleur ou l’isolement deviennent
+  démontrables.
+
+  ## Les domaines comme laboratoires
+
+  L’agriculture fournit les objets de comparaison : cuves de vin, eaux de
+  citerne, aliments conservés, troupeaux placés dans des environnements
+  distincts et maladies plus fréquentes près de certains marais. Le lien entre
+  maladie, fermentation et putréfaction doit émerger lentement de ces
+  observations. Les moyens restent romains : ébullition, chauffage, fermeture
+  relativement hermétique des récipients, lavage, filtration grossière,
+  déplacement d’échantillons et lots témoins. La sophistication réside dans le
+  protocole, jamais dans la technique.
+
+  ## Une théorie hybride et utile
+
+  Varron ne devient pas Pasteur. Il peut réunir parasites visibles, levures,
+  moisissures et agents infectieux sous une même catégorie d’« animalcules ».
+  Certaines déductions seront justes, d’autres fausses. La théorie des miasmes
+  ne disparaît donc pas immédiatement : les mauvaises odeurs et les marais
+  cessent d’être des causes directes pour devenir les signes de milieux où les
+  êtres invisibles se multiplient volontiers.
+
+  Les premiers gains sont pratiques : meilleur vin, denrées mieux conservées,
+  eau plus sûre dans les domaines et les camps, nettoyage des récipients,
+  traitement de certaines plaies et isolement de certains malades. Ces succès
+  agricoles donnent à la théorie une légitimité que la seule médecine ne lui
+  aurait probablement pas accordée.
+
+  ## Faire survivre Varron
+
+  L’enjeu décisif est la transmission. Varron meurt en 27 av. J.-C. : ses
+  protocoles doivent être repris par des agronomes, des médecins militaires ou
+  des administrateurs impériaux plutôt que de demeurer une curiosité littéraire.
+  Cette institutionnalisation importe davantage que la découverte initiale. Elle
+  peut faire naître une tradition expérimentale où l’existence d’un phénomène
+  ne dépend plus nécessairement de son observation directe, mais de ses effets
+  contrôlés.
+
+  Éviter enfin l’escalade vers la vaccination. L’inoculation ou l’atténuation
+  ne peuvent constituer qu’une bifurcation ultérieure, plusieurs générations
+  plus tard, quand la culture contrôlée des agents de fermentation aura assez
+  progressé.
+lieux_divergence:
+  - nom: Italie romaine
+    latitude: 41.8719
+    longitude: 12.5674
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - sociale
+    - economique
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages_libres:
+    - Marcus Terentius Varron
+  organisations:
+    - Armée romaine
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Le scénario ne découvre pas un microbe avec un appareil impossible : il fait
+  émerger, dans les contraintes matérielles romaines, une méthode capable de
+  prouver les effets d’une contamination invisible et de survivre à son auteur.

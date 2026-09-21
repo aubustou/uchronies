@@ -1,0 +1,81 @@
+schema_version: 2
+numero: '448'
+slug: la-jeunesse-doree-ne-desire-plus-rien
+titre: La jeunesse dorée ne désire plus rien
+resume: >-
+  En 1835, un roman anonyme décrit la jeunesse dorée parisienne avec une froideur
+  qui met sur le même plan ses vêtements, ses dépenses, son sexe et sa violence :
+  le mal du siècle devient l’ennui d’une génération qui peut tout consommer.
+date_divergence: '1835'
+precision_date: annee
+lieux_divergence:
+  - nom: Paris, France
+    latitude: 48.8566
+    longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1835, à Paris, sous la monarchie de Juillet, alors que le romantisme domine la vie littéraire française et que la bourgeoisie enrichie par la banque, l’industrie et les affaires prend une place croissante dans la société, un jeune écrivain issu de ce milieu publie anonymement un roman consacré aux fils de financiers, de députés et de grands négociants qui composent une partie de la jeunesse dorée parisienne. Le livre décrit leurs journées de restaurants, de tailleurs, de maisons de jeu, de maîtresses, de spectacles et de duels dans une prose froide qui accorde la même importance aux vêtements, aux dépenses, au sexe et aux actes de violence. Refusant aussi bien la psychologie que le jugement moral explicite, l’auteur présente le « mal du siècle » non comme une souffrance romantique sublime mais comme l’ennui d’une génération capable de tout consommer sans parvenir à désirer durablement quoi que ce soit.
+notes_conception: |-
+  ## Transposer une mécanique, non des décors
+
+  Le scénario transpose les mécanismes littéraires de Bret Easton Ellis plutôt
+  que ses décors. Les marques contemporaines sont remplacées par les signes de
+  distinction disponibles sous la monarchie de Juillet : tailleurs réputés,
+  bottiers, restaurants, chevaux, équipages, cigares, loges de théâtre, clubs,
+  hôtels particuliers et maîtresses entretenues.
+
+  ## Une froideur qui décompose les personnages
+
+  La principale rupture est formelle. Les personnages doivent progressivement
+  devenir difficiles à distinguer les uns des autres ; le narrateur peut
+  confondre leurs noms ou répéter interminablement leurs vêtements et leurs
+  habitudes. Une scène violente peut être racontée exactement sur le même ton
+  qu’un dîner ou l’achat d’un habit.
+
+  L’ambiguïté sur la réalité des actes racontés doit rester possible. Le
+  narrateur peut mentir, fantasmer ou simplement ne plus savoir lui-même ce
+  qu’il a fait.
+
+  ## Retourner le mal du siècle
+
+  Musset et une partie des romantiques expliquent le désenchantement d’une
+  génération par la perte des grands idéaux politiques et historiques ; cet
+  écrivain suggère au contraire qu’une partie de cette jeunesse souffre
+  principalement de satiété sociale.
+
+  Balzac peut reconnaître immédiatement les milieux décrits tout en rejetant
+  une littérature qui refuse précisément de rendre leurs comportements
+  intelligibles. Le jeune Baudelaire constitue un héritier potentiel important :
+  il découvre très tôt une représentation de la modernité fondée sur la
+  marchandise, l’ennui et la répétition plutôt que sur le progrès.
+
+  ## Personnage à créer
+
+  Lors du développement, créer une fiche de personnage pour l’auteur fictif du
+  roman, inspiré des mécanismes littéraires de Bret Easton Ellis sans reprendre
+  son identité ni sa biographie. Elle devra éclairer son anonymat, son rapport
+  au milieu qu’il décrit et l’ambiguïté entre observation, fantasme et mensonge.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Une modernité littéraire prématurée qui fait de l’excès de consommation, plutôt
+  que de la nostalgie héroïque, la source du mal du siècle.

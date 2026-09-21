@@ -1,0 +1,100 @@
+schema_version: 2
+numero: '563'
+slug: le-fou-de-namur
+titre: Le fou de Namur
+resume: >-
+  En décembre 1899, Basile Wautier, acteur belge venu des cafés-concerts,
+  transforme Thénardier à la Porte-Saint-Martin par un jeu frénétique et des
+  improvisations qui font de sa personnalité, plus encore que de ses rôles, le
+  phénomène théâtral de Paris.
+date_divergence: '1899-12-27'
+precision_date: jour
+lieux_divergence:
+  - nom: Théâtre de la Porte-Saint-Martin, Paris, France
+    latitude: 48.8696
+    longitude: 2.3560
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En décembre 1899, au Théâtre de la Porte-Saint-Martin à Paris, un acteur belge fictif venu des cafés-concerts de Bruxelles et de Namur, Basile Wautier, obtient presque par hasard le rôle de Thénardier dans la nouvelle reprise théâtrale des Misérables de Victor Hugo. Alors que le théâtre parisien repose encore largement sur une diction et des effets de jeu très codifiés, Wautier interprète Thénardier dans un style frénétique fondé sur les changements brusques de ton, les accélérations verbales, les silences gênants, les apartés improvisés et une familiarité agressive avec le public. Lors de la première du 27 décembre, plusieurs de ses improvisations provoquent un triomphe inattendu et font de cet acteur belge jusque-là inconnu la révélation de la saison parisienne.
+notes_conception: |-
+  ## Ni un Coluche Belle Époque, ni un simple fantaisiste
+
+  Le modèle doit être précisément Poelvoorde : quelqu’un qui peut entrer en
+  scène avec une énergie grotesque, raconter pendant trois minutes quelque chose
+  qui n’était manifestement pas prévu par l’auteur, terroriser ses partenaires,
+  faire rire la salle, puis produire trente secondes plus tard quelque chose
+  d’étrangement triste.
+
+  Son Thénardier est extraordinaire parce qu’il refuse d’être simplement le
+  méchant comique. Il parle trop. Il se justifie. Il explique ses combines aux
+  autres personnages comme s’il leur rendait service. Il se met en colère
+  lorsqu’ils ne comprennent pas son raisonnement. Le personnage acquiert une
+  logique intérieure absurde mais parfaitement cohérente.
+
+  ## L’improvisation devient un scandale commercial
+
+  Dans le théâtre commercial de la Porte-Saint-Martin, avec ses productions très
+  construites et spectaculaires, un acteur qui commence à modifier légèrement son
+  texte selon la réaction de la salle pose rapidement un problème. La première
+  fois, Coquelin laisse faire parce que le public hurle de rire. La dixième,
+  Wautier ajoute cinq minutes au tableau de l’auberge. La vingtième, des
+  spectateurs viennent surtout pour savoir ce qu’il va inventer ce soir-là.
+
+  Il ne faut pas en faire immédiatement le plus grand acteur français. Le
+  phénomène est plus intéressant : Paris découvre qu’un acteur peut être célèbre
+  pour sa personnalité autant que pour les rôles qu’il joue. La presse commence
+  à retranscrire ses sorties. On lui demande des monologues. Des auteurs écrivent
+  pour lui en laissant volontairement des passages ouverts. Un spectacle monté
+  vers 1902 pourrait même porter dans son manuscrit : « Wautier parle ici jusqu’à
+  ce que la salle en ait assez. » Et naturellement cela rend les auteurs fous.
+
+  ## Une tradition de l’improvisateur-acteur
+
+  Le résultat historiquement fécond est une tradition comique française où
+  l’improvisateur-acteur devient prestigieux beaucoup plus tôt. Le café-concert,
+  le théâtre de boulevard et bientôt le cinématographe peuvent se contaminer
+  mutuellement.
+
+  Le cinéma est sa deuxième bifurcation majeure. Entre 1905 et 1910, Pathé ou
+  Gaumont essaie fatalement de filmer ce phénomène. Le muet lui retire son arme
+  principale, la parole. Il réagit en devenant extraordinairement physique :
+  regards caméra, mouvements brusques, gestuelle disproportionnée et
+  interruptions de l’action. Lorsque le cinéma parlant arrive plus tard, les
+  vieux films de Wautier sont déjà considérés comme ceux d’un ancêtre bizarre du
+  burlesque.
+
+  Mais il ne faut pas fabriquer uniquement un précurseur de la comédie moderne.
+  Wautier doit également être un excellent acteur dramatique. Un metteur en scène
+  finit par comprendre que le type qui fait rire Paris en gesticulant peut devenir
+  terrifiant lorsqu’il reste immobile. C’est ce qui rend l’équivalent de
+  Poelvoorde plus intéressant qu’un simple fantaisiste Belle Époque.
+
+  Son premier triomphe doit rester Thénardier : le genre de personnage dans lequel
+  il peut entrer comme second rôle et, trois semaines plus tard, avoir presque
+  kidnappé la pièce.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - culturelle
+    - sociale
+    - economique
+  tonalites:
+    - ambigue
+    - satirique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  La divergence ne modernise pas artificiellement la scène française : elle fait
+  naître, au sein d’un grand théâtre populaire, une vedette dont l’improvisation
+  devient la raison même pour laquelle le public revient.
