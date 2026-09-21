@@ -2,11 +2,36 @@ schema_version: 2
 numero: '1201'
 slug: notre-dame-de-paris-est-entierement-detruite
 titre: Notre-Dame de Paris est entièrement détruite
-resume: Le 15 avril 2019, les tours s’effondrent et l’incendie ravage toute la cathédrale. Sa reconstruction devient un projet national disputé, au cœur des débats sur l’identité, le patrimoine et la place de Paris.
+resume: >-
+  Le 15 avril 2019, les tours s’effondrent et l’incendie ravage toute la
+  cathédrale. Entre ruines, concours et chantier, la France reconstruit un lieu
+  de culte et un symbole national sans pouvoir prétendre restaurer la matière
+  disparue.
 date_divergence: '2019-04-15'
+premisse_complete: |-
+  Le 15 avril 2019, l’incendie de Notre-Dame gagne les beffrois. Les ensembles
+  campanaires s’effondrent, entraînent les tours puis les voûtes et détruisent
+  la cathédrale entière. Les secours sauvent des personnes, une partie du trésor
+  et des œuvres, mais non le monument.
+
+  La France ne peut donc pas restaurer Notre-Dame : elle doit décider ce qu’elle
+  reconstruit. L’État propriétaire, le diocèse affectataire, la Ville de Paris,
+  les services du patrimoine, les donateurs et les riverains se disputent le
+  plan, la silhouette, les matériaux, le financement et les usages du futur
+  édifice.
+
+  Après une longue stabilisation des ruines, un concours et des recours, une
+  cathédrale de référence reprend le plan et les grandes élévations disparues,
+  tout en rendant visible sa construction neuve. Elle rouvre au culte en 2034
+  sans clore le conflit sur la mémoire, le patrimoine et la place de Paris.
 entites:
   personnages:
   - emmanuel-macron
+  organisations:
+  - Ministère de la Culture
+  - Ville de Paris
+  - Diocèse de Paris
+  - Établissement public de reconstruction de Notre-Dame
 precision_date: jour
 lieux_divergence:
 - nom: Cathédrale Notre-Dame de Paris, France
@@ -17,9 +42,10 @@ source_idee:
   auteur: moi
 publication:
   format: scenario
-  statut: a_revoir
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: true
+  date_revision: '2026-09-21'
 classement:
   classe: XII
   periode: La France des années 2010
@@ -34,16 +60,16 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
-revision:
-  categorie: developpement
-  problemes:
-  - La vignette symbolique est réussie, mais les conséquences matérielles, politiques et temporelles du chantier restent trop courtes.
-  priorites:
-  - Donner au concours, aux acteurs et aux choix de reconstruction une chronologie qui aboutisse à un état final.
 editorial:
   question_centrale: Que reconstruit une nation lorsqu’elle ne peut plus restaurer son monument le plus chargé de mémoire ?
-  singularite: La disparition totale de Notre-Dame transforme un chantier patrimonial en épreuve nationale sur la mémoire, le sacré et la création.
-  conflit_structurant: Refaire la cathédrale exige une décision symbolique que personne ne peut accepter sans se sentir dépossédé.
+  singularite: >-
+    La disparition totale de Notre-Dame transforme une restauration en chaîne
+    décisionnelle : ruines documentées, affectation cultuelle, concours, marchés,
+    financement public, ouverture et entretien.
+  conflit_structurant: >-
+    L'État doit rendre un lieu de culte et un repère parisien sans contrefaire
+    la matière perdue, tandis que chaque solution concentre attention et argent
+    au détriment d'autres urgences patrimoniales.
   motifs:
     - idee-devenue-institution
     - centre-contre-peripherie

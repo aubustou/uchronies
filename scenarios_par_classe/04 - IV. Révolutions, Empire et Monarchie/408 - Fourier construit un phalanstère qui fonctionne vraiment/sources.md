@@ -1,0 +1,13 @@
+- Université de Poitiers, « [Charles Fourier (1772-1837)](https://premierssocialismes.edel.univ-poitiers.fr/collection/charlesfourier) », *Les premiers socialismes*, consulté le 21 septembre 2026. Repères biographiques et bibliographiques sur Fourier, son *Traité de l'association domestique-agricole* (1822) et ses ouvrages ultérieurs.
+
+- Conservatoire national des arts et métiers, « [Documents pour une biographie complète de Jean-Baptiste-André Godin](https://cnum.cnam.fr/pgi/redir.php?ident=8X256.1&onglet=c) », *Conservatoire numérique des Arts et Métiers*, p. 63-64, consulté le 21 septembre 2026. Le volume reproduit notamment le projet de la colonie sociétaire de Condé-sur-Vesgre : travail agricole, industriel et ménager réparti en groupes et séances variées.
+
+- Mairie de Condé-sur-Vesgre, « [Histoire](https://www.mairie-condesurvesgre.fr/loisirs-et-tourisme/histoire/) », consulté le 21 septembre 2026. La tentative historique menée sous Louis-Philippe à Condé, ses terres médiocres, ses bâtiments abandonnés et son échec financier servent de contrepoint à la divergence.
+
+- Paris Révolutionnaire, « [Charles Fourier](https://parisrevolutionnaire.org/charles-fourier/) », consulté le 21 septembre 2026. La chronologie locale situe le retour de Fourier à Paris et son installation en meublé au 15 décembre 1825 ; la commandite et la Combe-Sereine sont la divergence fictive du scénario.
+
+- Assemblée nationale, « [1848 : la deuxième République met en place le suffrage universel masculin](https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-republique-et-le-suffrage-universel/1848-la-deuxieme-republique-met-en-place-le-suffrage-universel-masculin) », consulté le 21 septembre 2026 ; et « [2 décembre 1851 — Coup d'État de Louis-Napoléon Bonaparte](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-republique/coup-d-etat-de-louis-napoleon-bonaparte) », consulté le 21 septembre 2026. Socle de la séquence 1848-1851, y compris la tension entre présidence et Assemblée.
+
+- Ministère des Armées, « [Comprendre la guerre de 1870](https://www.cheminsdememoire.gouv.fr/fr/revue/comprendre-la-guerre-de-1870) », *Chemins de mémoire*, consulté le 21 septembre 2026. Chronologie de la guerre, du siège de Metz et de Paris au traité de Francfort.
+
+- Bundesarchiv, « [Gründung des Deutschen Reichs](https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/gruendung-des-deutschen-reichs/) », consulté le 21 septembre 2026. La proclamation de l'Empire allemand à Versailles, le 18 janvier 1871, est conservée dans la branche alternative ; ses conditions de paix sont fictives.
