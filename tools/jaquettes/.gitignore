@@ -1,0 +1,6 @@
+# État de reprise du lot : utile sur la machine, sans intérêt dans l'historique.
+journal.jsonl
+
+# Copies des jaquettes déjà versionnées, recréées par preparer_lora.py.
+lora/images/
+lora/sortie/
