@@ -117,9 +117,12 @@ contamination.
 ## Des ambassadeurs rappelés
 
 Jim Bolger, en Nouvelle-Zélande, réclame une mission indépendante. Paul Keating, en Australie, demande l'accès aux
-relevés et aux prélèvements. Dans cette branche, Wellington puis Canberra rappellent leurs ambassadeurs à Paris pour
-consultations ; Tokyo prend une mesure analogue. Les représentations diplomatiques restent ouvertes, mais le geste
-retire à la France la possibilité de traiter l'affaire comme une querelle militante.
+relevés et aux prélèvements. La protestation diplomatique n'est pas une nouveauté de cette branche : dès le premier
+tir réel du 5 septembre, Wellington et Santiago avaient rappelé leurs ambassadeurs, et Canberra convoqué celui de
+France. L'accident change ici la nature du geste. Tokyo, puis Canberra à son tour, rappellent leurs ambassadeurs ;
+Wellington et Santiago maintiennent les leurs à Paris : le rappel cesse d'être une protestation contre un tir pour
+devenir une exigence de comptes sur un désastre. Les représentations diplomatiques restent ouvertes, mais la France
+perd la possibilité de traiter l'affaire comme une querelle militante.
 
 Les gouvernements insulaires n'ont pas tous les mêmes priorités. Certains veulent protéger la pêche, d'autres obtenir
 une règle régionale qui empêche le retour des essais. Tous redoutent de devoir démontrer l'innocuité de leurs produits à
@@ -841,24 +844,8 @@ en décider seule l'avenir.
 
 ## Repères documentaires et limites de construction
 
-Le socle historique s'appuie sur l'[annonce présidentielle du 13 juin
-1995](https://www.elysee.fr/jacques-chirac/1995/06/13/point-de-presse-de-m-jacques-chirac-president-de-la-republique-sur-les-deficits-publics-la-prise-dotages-de-la-forpronu-en-bosnie-la-creation-de-la-force-de-reaction-rapide-et-lannonce-de-la-reprise-des-essais-nucleaires-paris-le-13-juin-1995)
-et sur l'[annonce réelle de l'arrêt des essais du 29 janvier
-1996](https://www.elysee.fr/jacques-chirac/1996/01/29/intervention-radio-televisee-de-m-jacques-chirac-president-de-la-republique-sur-sa-decision-darreter-definitivement-les-essais-nucleaires-francais-paris-le-29-janvier-1996).
-Ces documents établissent les décisions réelles, non les discours et arbitrages inventés dans cette branche.
-
-Le [rapport sénatorial préparatoire au budget de 1996](https://www.senat.fr/rap/a95-080-4/a95-080-44.html) éclaire les
-objectifs liés à la TN75, au M45 et à la simulation. Il ne permet pas de calculer précisément ce qu'un arrêt après le
-premier essai aurait laissé disponible. Les adaptations d'armement, les délais industriels et les restrictions de
-posture décrits ici sont donc des hypothèses narratives prudentes, non des conclusions techniques tirées de données
-classifiées.
-
-L'[étude radiologique de l'AIEA sur Mururoa et
-Fangataufa](https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1028_web.pdf) porte sur les sites réels après la campagne
-achevée. Elle ne documente pas la catastrophe inventée. Le récit en retient la nécessité de distinguer sources,
-transferts, prélèvements et expositions ; il ne transpose pas ses conclusions à l'accident supposé.
-
-Le mécanisme précis de rupture et de rejet est l'hypothèse matérielle de départ. Le bilan humain, les montants de
-réparation, la loi du 12 juillet 1996, le protocole de Luxembourg et les résultats électoraux postérieurs sont propres à
-cette uchronie. Leur précision sert à éprouver la chaîne des conséquences, sans leur donner le statut de faits
-historiques.
+Le socle historique, les sources vérifiables et la liste des éléments propres à
+cette uchronie sont détaillés dans le fichier `sources.md` du dossier du
+scénario. Les documents cités établissent les décisions réelles — l'annonce du
+13 juin 1995, la campagne de six tirs, l'arrêt définitif du 29 janvier 1996 —
+non les discours et arbitrages inventés dans cette branche.

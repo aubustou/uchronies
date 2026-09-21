@@ -1,0 +1,10 @@
+schema_version: 1
+slug: gaston-flosse
+nom: Gaston Flosse
+fictif: false
+nom_de_tri: Flosse, Gaston
+qualite: Homme politique français de Polynésie, président du territoire
+naissance: '1931-06-24'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gaston_Flosse
+  wikidata: Q2747180

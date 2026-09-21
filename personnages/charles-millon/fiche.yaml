@@ -1,0 +1,10 @@
+schema_version: 1
+slug: charles-millon
+nom: Charles Millon
+fictif: false
+nom_de_tri: Millon, Charles
+qualite: Homme politique français, ministre de la Défense de 1995 à 1997
+naissance: '1945-11-12'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_Millon
+  wikidata: Q2368327
