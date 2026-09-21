@@ -1,0 +1,12 @@
+schema_version: 1
+slug: etienne-francois-de-choiseul
+nom: Étienne-François de Choiseul
+fictif: false
+nom_de_tri: Choiseul, Étienne-François de
+qualite: Secrétaire d'État aux Affaires étrangères et à la Marine
+naissance: '1719-06-28'
+mort: '1785-05-08'
+credit_portrait: Atelier de Louis-Michel van Loo, domaine public, via Wikimedia Commons.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/%C3%89tienne-Fran%C3%A7ois_de_Choiseul
+  wikidata: Q289149

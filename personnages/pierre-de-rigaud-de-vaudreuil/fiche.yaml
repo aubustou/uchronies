@@ -1,0 +1,12 @@
+schema_version: 1
+slug: pierre-de-rigaud-de-vaudreuil
+nom: Pierre de Rigaud de Vaudreuil
+fictif: false
+nom_de_tri: Rigaud de Vaudreuil, Pierre de
+qualite: Gouverneur général de la Nouvelle-France
+naissance: '1698-11-22'
+mort: '1778-08-04'
+credit_portrait: Attribué à Donat Nonnotte, domaine public, via Wikimedia Commons.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_de_Rigaud_de_Vaudreuil
+  wikidata: Q1356274

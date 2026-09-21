@@ -1,697 +1,577 @@
 # La Nouvelle-France des deux fleuves
 
-**Classe : III. Renaissance, Ancien Régime et débuts de la modernité**
+## Prologue — Le pays derrière les fourrures
 
-## Prémisse
+Dans cette branche, la Nouvelle-France ne meurt pas le 13 septembre 1759.
 
-En 1759, l’armée britannique échoue devant Québec. La Nouvelle-France ne disparaît pas lors du traité mettant fin à la guerre de Sept Ans. Maintenue sous souveraineté française, mais presque abandonnée à elle-même par Versailles, elle doit organiser sa propre défense, financer ses institutions et réformer ses relations avec les peuples iroquois.
+Elle y survit d'abord de peu, dans une ville bombardée et des campagnes affamées, puis par une trêve diplomatique que personne, à Londres comme à Versailles, ne salue comme une victoire.
 
-Au cours des décennies suivantes, la colonie devient un État autonome, puis une fédération indépendante. Elle contrôle un axe territorial reliant le Saint-Laurent, les Grands Lacs, la vallée de l’Illinois et le Mississippi jusqu’à son embouchure. La Nouvelle-Orléans, principal débouché maritime de cet ensemble, devient sa capitale.
+Ce que cette survie déclenche ensuite ne ressemble à rien de ce qu'on promettait aux actionnaires de la Compagnie des Indes.
 
-La Nouvelle-France moderne est une puissance industrielle et fluviale. Son régime repose sur un pacte conclu entre les provinces issues de la colonisation française et les nations iroquoises. L’égalité juridique des citoyens français et iroquois constitue le principe fondateur de la fédération, sans empêcher les discriminations, les crises foncières et les tentatives d’assimilation.
+Le pays qui en sort, deux cent soixante-sept ans plus tard, s'étend du détroit du Mississippi au Saint-Laurent. Il est industriel, fédéral et francophone, et sa capitale est La Nouvelle-Orléans.
 
----
+Sa loi fondamentale repose sur un marché conclu dans la faiblesse : l'égalité devant le droit des citoyens français et iroquois, scellée au moment précis où chacun des deux avait besoin de l'autre pour ne pas disparaître.
 
-# I. Ce qui s’est réellement passé avant la divergence
+Cette égalité n'a jamais été un don. Elle a été un prix — payé, refacturé et contesté pendant deux siècles et demi.
 
-Au milieu du XVIIIe siècle, la Nouvelle-France forme un immense ensemble territorial peu peuplé. Ses principales zones de population se trouvent dans la vallée du Saint-Laurent, autour de Québec, Trois-Rivières et Montréal. La Louisiane française s’étend théoriquement des Grands Lacs au golfe du Mexique, mais la présence française y demeure dispersée.
+## Repères historiques établis avant la divergence
 
-La colonie souffre de plusieurs faiblesses structurelles :
+À l'été 1759, la Nouvelle-France est épuisée.
 
-* une population européenne très inférieure à celle des colonies britanniques ;
-* une dépendance envers les approvisionnements venus de France ;
-* une économie dominée par le commerce des fourrures ;
-* un réseau de forts difficile à défendre ;
-* des conflits constants entre autorités civiles, militaires et religieuses ;
-* une alliance indispensable, mais fragile, avec les peuples autochtones.
+Louisbourg est tombée en 1758 ; la Royal Navy tient l'entrée du Saint-Laurent. Une flotte de près de cent cinquante bâtiments — environ trente-neuf mille marins et soldats — bloque le fleuve et assiège Québec depuis trois mois.
 
-En 1759, les Britanniques assiègent Québec. Dans l’histoire réelle, l’armée de James Wolfe escalade les falaises près de l’anse au Foulon dans la nuit du 12 au 13 septembre. Louis-Joseph de Montcalm décide d’engager rapidement la bataille sur les plaines d’Abraham, avant l’arrivée des renforts français. Les lignes françaises sont battues. Wolfe et Montcalm meurent tous deux de leurs blessures.
+La colonie du Canada compte environ soixante-dix mille habitants d'origine européenne, contre plus d'un million dans les colonies britanniques voisines.
 
-Québec capitule quelques jours plus tard. Montréal tombe en 1760. Par le traité de Paris de 1763, la France abandonne le Canada à la Grande-Bretagne.
+Mais la Nouvelle-France n'est pas seulement le Canada. La Louisiane, administrativement distincte, s'étend du golfe du Mexique aux pays des Illinois. Elle ne compte que vingt mille habitants environ, dont une grande partie d'origine africaine réduite en esclavage dans les plantations du bas Mississippi. Elle dépend du même ministère de la Marine, mais ses problèmes ne sont pas ceux du Saint-Laurent : elle redoute les Creeks et les Choctaws manipulés par les agents britanniques, et son commerce souffre d'un système financier corrompu.
 
-La branche alternative commence dans la nuit du 12 au 13 septembre 1759.
+Entre les deux, le pays des Illinois — la Haute-Louisiane — forme déjà un pont. Ces vallées peuplées de Canadiens expédient par milliers de livres de farine vers La Nouvelle-Orléans, qui ne peut pas nourrir ses habitants sans elles. Mais les distances, la faiblesse de la marine de guerre française et la priorité donnée aux Antilles à sucre ont fait de ce corridor une fiction administrative : deux colonies reliées par un fleuve que personne ne contrôle d'un bout à l'autre.
 
----
+Dans la nuit du 12 au 13 septembre 1759, les chaloupes de James Wolfe dérivent vers l'anse au Foulon, sous les falaises de Québec. Les sentinelles françaises, abusées par un convoi de vivres attendu, croisent des officiers parlant français. Dans l'histoire établie, l'escalade réussit ; au matin, Montcalm engage la bataille sur les plaines d'Abraham et la perd en moins d'une heure ; les deux généraux meurent de leurs blessures.
 
-# II. Le point de divergence : la nuit de Sillery
-
-## 12 septembre 1759
-
-Dans la branche alternative, la marée descend plus rapidement que prévu dans le Saint-Laurent. Plusieurs chaloupes britanniques dérivent en aval et doivent recommencer leur approche. Ce retard d’une quarantaine de minutes permet à un pilote canadien de Sillery, Antoine Morin, d’apercevoir les silhouettes des embarcations.
-
-Morin n’est ni un officier ni un personnage important. Il transporte du bois et des vivres entre les fermes de la côte. Depuis plusieurs nuits, les mouvements britanniques sur le fleuve ont produit de fausses alertes. Cette fois, pourtant, il remarque que les chaloupes avancent sans lanternes et en rangs serrés.
-
-Il rejoint un poste français situé au-dessus de l’anse au Foulon. Le capitaine qui le commande hésite. Morin affirme avoir entendu des ordres donnés en anglais. Une patrouille est envoyée.
-
-À quatre heures du matin, les premiers soldats britanniques escaladent le sentier. Ils trouvent devant eux non quelques sentinelles endormies, mais une compagnie en formation. Des coups de feu éclatent. L’effet de surprise est perdu.
-
-## La décision de Montcalm
-
-Réveillé avant l’aube, Montcalm apprend que des Britanniques ont atteint le plateau. Dans l’histoire réelle, il choisit d’attaquer rapidement. Dans cette branche, il reçoit presque simultanément un second message : Louis-Antoine de Bougainville, qui surveille l’amont du fleuve, a entendu la fusillade et marche vers Québec avec ses troupes.
-
-Montcalm décide d’attendre.
-
-Cette décision est contraire à son tempérament et à sa crainte de voir les Britanniques s’établir solidement. Mais le général a été profondément marqué par les pertes subies à Carillon l’année précédente et par la faiblesse de ses bataillons réguliers. Il refuse de livrer une bataille improvisée avec des miliciens fatigués.
-
-Il fait occuper les chemins menant à Québec, place des canons légers sur les hauteurs et ordonne aux Canadiens de harceler les flancs britanniques.
-
-James Wolfe comprend qu’il ne dispose plus de l’espace nécessaire pour former tranquillement ses lignes. Il doit soit attaquer, soit redescendre vers le fleuve sous le feu français.
-
-À neuf heures, Bougainville apparaît à l’ouest.
-
-## La bataille des hauteurs de Québec
-
-Les Britanniques se retrouvent pris entre deux forces françaises. Wolfe tente de percer vers la ville avant que l’encerclement ne soit complet. Les bataillons britanniques avancent avec leur discipline habituelle, mais les tirs viennent désormais de trois directions.
-
-Wolfe est mortellement touché près du chemin Sainte-Foy. Le général George Townshend tente d’organiser une retraite vers l’anse au Foulon. Les chaloupes ne peuvent cependant évacuer qu’une fraction des hommes.
-
-Vers midi, près de deux mille soldats britanniques ont été tués, blessés ou capturés. Plusieurs centaines parviennent à rejoindre la flotte. Le reste se rend.
-
-Montcalm est blessé à l’épaule, mais survit. Lorsqu’on lui annonce la mort de Wolfe, il ne manifeste aucune joie.
-
-« Nous avons remporté une bataille », aurait-il déclaré. « Nous n’avons pas encore vaincu la mer. »
-
-Cette phrase, probablement embellie par les chroniqueurs, devient par la suite l’une des devises officieuses de la Nouvelle-France.
+Ici, la branche commence dans la même nuit.
 
 ---
 
-# III. 1759-1763 : gagner la paix après avoir gagné la bataille
+# I. Le point de divergence — nuit du 12 au 13 septembre 1759, l'anse au Foulon
 
-## Une victoire précaire
+## La situation historique établie
 
-La victoire ne règle aucun des problèmes fondamentaux de la colonie.
+Le poste de l'anse au Foulon — que les Britanniques appelleront Wolfe's Cove — est gardé par une centaine d'hommes. Son commandant, le capitaine Duchambon de Vergor, a été blessé au pied trois semaines plus tôt ; la position est jugée secondaire, la falaise de cinquante mètres percée d'un sentier escarpé semblant se défendre seule.
 
-Québec est partiellement détruite. Les récoltes ont été ravagées. Les habitants souffrent de la faim. La flotte britannique contrôle toujours le Saint-Laurent et peut revenir l’année suivante. Les autorités françaises manquent de poudre, de médicaments et d’argent.
+L'état-major français s'attend à un débarquement en aval, sur la rive de Beauport, où Vaudreuil a concentré la petite guerre des milices. Pour couvrir ses mouvements, Wolfe a fait bombarder les fermes de la côte pendant des semaines, brûlant plus d'un millier de bâtiments.
 
-Montcalm et le gouverneur Pierre de Rigaud de Vaudreuil s’opposent immédiatement sur la conduite à suivre.
+La nuit du 12 au 13, la marée et le vent portent les chaloupes en amont. Un officier britannique répond en français au « Qui vive ? » des sentinelles ; les embarcations passent pour le convoi de vivres attendu de Cap-Rouge. L'alerte ne se déclenche pas.
 
-Vaudreuil veut disperser les troupes, renforcer la guerre de partisans et mobiliser les alliés autochtones. Montcalm préfère concentrer les forces autour des centres stratégiques et réorganiser l’armée régulière. Leur rivalité, déjà ancienne, menace de paralyser la défense.
+## La divergence
 
-La présence des prisonniers britanniques impose toutefois une coopération minimale. Ils doivent être nourris, gardés et éventuellement échangés. Montréal, Québec et les communautés iroquoises alliées accueillent plusieurs milliers de captifs.
+Dans cette branche, rien de spectaculaire ne se produit. Aucun héros ne surgit de la nuit.
 
-La victoire française produit également un effet politique considérable en Europe. La prise de Québec semblait devoir offrir à Londres un succès décisif. Son échec, ajouté au coût grandissant de la guerre, renforce les adversaires du gouvernement britannique.
+Deux circonstances, toutes deux plausibles, se combinent.
 
-## La réorientation de Choiseul
+La première est matérielle : le convoi de vivres attendu a été retardé par la destruction des granges de la côte. Le poste attend donc, cette nuit-là, un convoi qui ne viendra pas — et les soldats cherchent à distinguer ses embarcations dans le noir.
 
-À Versailles, le secrétaire d’État Étienne-François de Choiseul comprend que la victoire ouvre une possibilité étroite. La France ne peut pas reconquérir la maîtrise générale des mers, mais elle peut rendre une nouvelle campagne britannique suffisamment coûteuse pour préserver le Canada lors des négociations.
+La seconde est humaine : à la relève, le caporal des voltigeurs de la Marine appelle les sentinelles à ordre. Ce sont ces compagnies franches, levées au pays, qui fournissent traditionnellement les éclaireurs de l'armée ; leurs officiers sont canadiens, et plusieurs connaissent personnellement les pilotes de la côte. L'officier de faction remarque que les embarcations descendent le courant au lieu de le remonter, sans lanternes et en formation serrée. Il réclame le mot d'ordre. Un officier britannique improvisant en français ne peut le donner.
 
-Choiseul prend une décision qui scandalise les milieux commerciaux français : les colonies sucrières ne seront plus systématiquement prioritaires.
+Il fait tirer les deux canons d'alarme.
 
-Dans l’histoire réelle, la richesse des Antilles a contribué à convaincre la France de céder le Canada. Dans cette branche, la victoire de Québec transforme la perception stratégique du continent. Plusieurs mémoires circulant à Versailles affirment qu’un axe reliant le Saint-Laurent au Mississippi pourrait contenir durablement les colonies britanniques.
+Les chaloupes sont déjà presque toutes passées. Mais la première vague, prise sous le feu en montant le sentier, se disperse ; le lieutenant-colonel William Howe, qui mène l'avant-garde, est blessé en tête de son détachement. À l'aube, quatre mille hommes tiennent le plateau — mais serrés sur un front étroit, sans surprise, sous les canons de la ville désormais réveillés.
 
-Une petite escadre rapide est envoyée au printemps 1760. Elle n’est pas capable d’affronter directement la Royal Navy, mais elle transporte des armes, des ingénieurs, de l’argent et plusieurs milliers de soldats. Les navires pénètrent dans le golfe du Saint-Laurent avant que les Britanniques aient complètement rétabli leur dispositif.
+## La bataille que Montcalm refuse
 
-Ce renfort ne donne pas à la France la supériorité navale. Il rend cependant impossible une conquête rapide.
+Réveillé avant quatre heures, Montcalm apprend que les Britanniques tiennent le plateau, et une chose supplémentaire : Bougainville, alerté par les canons d'alarme, marche déjà sur l'arrière-garde britannique depuis Cap-Rouge avec ses volontaires.
 
-## Le congrès d’Oswego
+Dans l'histoire établie, Montcalm attaque immédiatement, avec des bataillons fatigués, avant que le débarquement ne se consolide. Il perd.
 
-Montcalm sait que la survie militaire de la colonie dépend des nations autochtones. Il sait également que l’ancienne politique française, fondée sur les présents, les missions et les alliances personnelles, ne suffit plus.
+Ici, il choisit d'attendre. Le rapport qu'il adresse à Versailles, tardif et sec, deviendra la source principale des historiens de la fédération : il y écrit que la vue du camp britannique sur les hauteurs lui a rappelé Carillon — où, retranché et patient en 1758, il avait brisé seize mille hommes avec trois mille six cents soldats et miliciens. Il refuse de livrer aux Britanniques ce qu'ils sont venus chercher : une bataille rangée, rapide, décisive.
 
-En juin 1761, des représentants français, canadiens, iroquois, abénaquis, hurons et algonquins se réunissent près d’Oswego.
+Il laisse la milice et les alliés autochtones harceler les flancs, fait battre le plateau par les batteries de la ville, et attend que le débarquement sans surprise se transforme en piège.
 
-La Confédération iroquoise est divisée. Les Mohawks ont longtemps entretenu des relations privilégiées avec les Britanniques et avec l’agent William Johnson. Les Sénécas, plus exposés aux conflits de l’Ouest, se montrent hostiles à la progression britannique. Les Onondagas cherchent surtout à préserver l’unité de la Ligue.
+Wolfe, sur le plateau, comprend trop tard qu'il a perdu la seule chose qui rendait son plan possible : le silence. Sa santé, déjà mauvaise, se dégrade pendant la journée du 13. George Townshend, qui prend le commandement effectif, tente en fin d'après-midi de percer vers Sainte-Foy pour dégager l'armée vers Beauport. La contre-attaque des bataillons royaux et les tirailleurs embusqués dans les vergers brisent la colonne. Townshend réussit à faire replier une partie des siens vers l'anse au Foulon ; les chaloupes, harcelées par les batteries déplacées pendant la nuit, ne rembarquent qu'une fraction des hommes.
 
-Un jeune interprète mohawk, Joseph Brant, âgé de dix-huit ans, assiste aux discussions. Il n’y occupe pas encore un rôle central, mais il découvre à cette occasion la politique française et les rivalités internes de la colonie.
+Au soir du 13 septembre, l'armée de Wolfe a perdu près de deux mille hommes — tués, blessés, prisonniers ou dispersés dans les bois. Le corps du général, mort de sa blessure pendant la retraite, est rendu à la flotte sous drapeau blanc. L'amiral Saunders fait bombarder la ville pendant encore trois semaines, puis rembarque l'armée avant les glaces, comme la saison l'exigeait de toute façon.
 
-Le personnage décisif du congrès est Tsiokwaris, un porte-parole onondaga appartenant à la branche alternative. Il refuse de choisir entre la France et la Grande-Bretagne.
+Québec tient. Le canon de l'anse au Foulon a coûté à la France moins de trois cents hommes.
 
-« Vous nous demandez de protéger votre maison, dit-il aux délégués français. Commencez par reconnaître que vous l’avez construite sur notre chemin. »
-
-L’accord d’Oswego ne constitue pas encore une fédération. Il reconnaît cependant trois principes nouveaux :
-
-1. aucune nouvelle concession française ne peut être créée sur les terres des Six Nations sans négociation collective ;
-2. les conseils iroquois peuvent envoyer des représentants permanents auprès du gouverneur de la Nouvelle-France ;
-3. toute paix conclue avec la Grande-Bretagne doit mentionner explicitement les territoires iroquois.
-
-Montcalm accepte ces conditions parce qu’il n’a pas d’autre choix. Vaudreuil les soutient parce qu’elles consacrent sa politique d’alliance. Pour les représentants iroquois, il s’agit moins d’une adhésion à la France que d’un moyen de se placer entre deux empires.
-
-## Le traité de La Haye de 1763
-
-Les négociations de paix commencent à la fin de 1762.
-
-La Grande-Bretagne a remporté d’importantes victoires ailleurs dans le monde, mais elle n’a pas conquis le Canada. La dette britannique a fortement augmenté. Une nouvelle expédition contre Québec exigerait une campagne supplémentaire sans garantie de succès.
-
-Choiseul accepte de lourdes concessions.
-
-La France abandonne à la Grande-Bretagne plusieurs positions en Inde, confirme la perte de l’Acadie péninsulaire et renonce à une partie de ses intérêts antillais. La Grande-Bretagne obtient également des droits de pêche étendus autour de Terre-Neuve et le contrôle de la baie d’Hudson.
-
-En échange, Londres reconnaît la souveraineté française sur la vallée du Saint-Laurent, les Grands Lacs, le pays des Illinois et la Louisiane. Une zone iroquoise autonome est reconnue entre les établissements britanniques, les colonies américaines et les territoires français.
-
-Le traité est impopulaire dans les deux pays.
-
-À Londres, on accuse le gouvernement d’avoir abandonné la victoire possible pour économiser une campagne. À Paris, les négociants dénoncent le sacrifice de colonies plus rentables pour conserver « quelques arpents de neige et des forêts sans fin ».
-
-La Nouvelle-France survit. Mais elle survit au prix de son isolement.
+Montcalm écrit à Versailles une phrase que les manuels néo-français recopieront en omettant le reste de la lettre : « Nous avons repoussé l'ennemi du haut de nos falaises. Nous n'avons pas encore repoussé la mer. »
 
 ---
 
-# IV. 1763-1775 : la colonie contrainte de se gouverner
+# II. 1759-1763 — Gagner la paix après avoir survécu à la bataille
 
-## La fin de l’illusion impériale
+## L'hiver des comptes
 
-Après la guerre, Versailles réduit rapidement ses dépenses. La Nouvelle-France a été conservée pour des raisons stratégiques, non parce que le gouvernement souhaite financer son développement.
+La victoire ne nourrit personne.
 
-Montcalm demeure commandant général jusqu’à sa mort, en 1768. Ses dernières années sont consacrées à la construction d’une armée locale. Il encourage la création de compagnies mixtes associant soldats réguliers, miliciens canadiens et éclaireurs autochtones.
+Les récoltes de la côte ont été brûlées par les bombardements de l'été. Les habitants réfugiés dans les bois reviennent à des fermes détruites. Le pain est rationné, la poudre rare, et il faut nourrir deux mille prisonniers britanniques que la colonie ne peut ni échanger ni nourrir.
 
-Vaudreuil, rappelé en France en 1764, échappe dans cette branche au procès humiliant qui suivit historiquement la chute du Canada. Il conserve toutefois la réputation d’un administrateur trop proche des intérêts coloniaux.
+Lévis, devenu l'homme fort de l'après-bataille pendant que Montcalm soigne une blessure reçue sur le plateau, fait ouvrir les registres. Ce que l'hiver révèle n'est pas militaire : c'est le pillage systématique de la colonie par ses propres fournisseurs — le munitionnaire Cadet, l'intendant Bigot, leurs complices. La victoire rend ce pillage visible. Tant que la colonie perdait, la fraude pouvait se déguiser en malheur ; dès qu'elle gagne, les écarts entre les livraisons payées et les livraisons reçues deviennent des preuves.
 
-La population comprend peu à peu qu’aucun grand programme de peuplement ne viendra de France. Pour survivre, la colonie doit attirer elle-même des habitants.
+Les Canadiens n'oublieront pas cette découverte : leur survie a été payée par eux-mêmes, deux fois — une première fois en sang, une seconde en farines fantômes.
 
-Des Acadiens chassés de leurs terres s’installent dans la vallée du Saint-Laurent, dans l’Illinois et en Louisiane. Des Irlandais catholiques, des Allemands rhénans, des Suisses et quelques protestants français reçoivent des terres. Les autorités religieuses protestent contre cette ouverture, mais ne disposent plus des moyens de l’empêcher.
+## Le choix de Londres
 
-## L’ordonnance de Trois-Rivières
+Au printemps 1760, le cabinet britannique doit choisir : relancer la conquête, ou négocier.
 
-En 1769, une assemblée de notables est convoquée à Trois-Rivières pour organiser la fiscalité coloniale. Elle réunit des seigneurs, des marchands, des représentants des paroisses, des officiers de milice et quatre délégués iroquois.
+Le plan de trois colonnes convergeant sur Montréal existe toujours. Mais sans Québec prise, il exige une nouvelle campagne amphibie complète, après une année qui a coûté au trésor britannique des sommes considérables et produit, à la place de la victoire annoncée, un désastre devant les murs d'une ville qu'on disait tombée.
 
-L’assemblée obtient le droit de voter certaines taxes locales et de contrôler les dépenses militaires. Versailles conserve le pouvoir de nommer le gouverneur, mais ne peut plus imposer de nouveaux prélèvements sans consultation.
+À Versailles, Choiseul, lié à l'Espagne par le Pacte de famille depuis 1761, comprend que la victoire de Québec vaut désormais davantage comme monnaie d'échange que comme position militaire. La France de cette branche ne reconquiert rien. Elle survit.
 
-Cette ordonnance marque la naissance d’une vie politique propre à la Nouvelle-France.
+Le traité qui met fin à la guerre, négocié à Paris et à Fontainebleau pendant que les combats se poursuivent ailleurs, ressemble à l'histoire établie à un article près.
 
-Quatre tendances apparaissent :
+Dans notre histoire, la France cède le Canada et, par le traité secret de Fontainebleau de novembre 1762, la Louisiane ouest à l'Espagne. Dans cette branche, Choiseul signe le même secret avec Madrid — la Louisiane ouest à l'Espagne, la Floride espagnole compensée ailleurs — mais l'article Canada disparaît du traité de Paris : la vallée du Saint-Laurent reste française, avec les Grands Lacs pour limite.
 
-* **le parti du Lys**, favorable au maintien de l’autorité monarchique et de la société traditionnelle ;
-* **le parti du Fleuve**, composé de marchands de Montréal, Québec, Détroit et La Nouvelle-Orléans ;
-* **le parti du Wampum**, coalition informelle de diplomates coloniaux et de représentants autochtones défendant l’accord d’Oswego ;
-* **le parti des Habitations**, dominé par les planteurs esclavagistes de Louisiane.
+La contrepartie est écrasante et assumée : la France renonce à toute revanche maritime, abandonne ses positions en Inde, cède l'essentiel de ses droits sur Terre-Neuve et les bankises, et s'engage à ne tenir dans les Grands Lacs que des forts de commerce, non de conquête. Les négociants parisiens dénoncent le sacrifice : on a échangé les comptoirs des Indes, disent-ils, contre « quelques arpents de neige ». Choiseul répond en privé que les arpents de neige nourrissent des habitants, quand les Indes nourrissaient des actionnaires.
 
-Ces partis ne sont pas encore des organisations permanentes. Ils constituent des réseaux de familles, de clients et d’intérêts.
+Un point du traité, que les diplomates français arrachent presque par indifférence, se révélera décisif. Dans notre histoire, la proclamation royale de 1763 fixe la limite de peuplement des colonies britanniques à la crête des Appalaches, pour tenir la paix avec les nations de l'intérieur et éviter une rébellion coloniale. Dans cette branche, la même politique devient frontière internationale : tout ce qui est à l'ouest de la ligne, jusqu'au Mississippi, demeure territoire des nations, où la France garde ses postes et ses alliances, sans droit de peuplement nouveau.
 
-## Une économie continentale
+La Grande-Bretagne sort de la guerre enrichie et maîtresse des mers. Les Treize Colonies en sortent enfermées — et elles le savent.
 
-La fourrure demeure importante, mais elle ne suffit plus. Les autorités encouragent la culture du blé, la construction navale, l’exploitation du fer et le commerce fluvial.
+## L'affaire des prisonniers
 
-La Nouvelle-Orléans prend une importance croissante. Elle permet d’exporter les produits de la vallée du Mississippi sans passer par le Saint-Laurent. Le port accueille des négociants français, espagnols, africains, antillais et américains.
+Un dernier épisode, mineur à Paris, fonde pourtant la légitimité future de la fédération.
 
-Cette prospérité repose en partie sur l’esclavage.
+Les deux mille prisonniers de l'anse au Foulon passent l'hiver 1759-1760 répartis dans les paroisses. La convention signée entre Lévis et Townshend prévoyait leur rembarquement au printemps ; la rupture des négociations l'a empêchée. Les paroisses doivent donc les nourrir, à crédit, sur leurs propres réserves affamées.
 
-Le contraste devient rapidement insoutenable : au nord, les autorités françaises proclament leur alliance avec les nations iroquoises ; au sud, des milliers d’Africains sont réduits en esclavage dans les plantations de canne à sucre, d’indigo et de tabac.
+Au printemps, lorsque les navires britanniques viennent les reprendre à la faveur d'une trêve, les marguilliers des paroisses de la côte de Beaupré remettent au major britannique un état détaillé des rations fournies, rédigé comme une facture. La couronne britannique, piquée dans son honneur, paie. La somme est modeste ; le précédent est immense.
 
-Les fondateurs de la future fédération ne résolvent pas cette contradiction. Ils l’institutionnalisent.
+Pour la première fois, des communautés canadiennes ont traité avec une puissance étrangère comme un créditeur traite avec un débiteur — non comme une dépendance qu'on indemnifie.
 
----
-
-# V. 1775-1783 : la révolution américaine et la frontière interdite
-
-## Le choix de la neutralité armée
-
-Lorsque les colonies britanniques se révoltent en 1775, la Nouvelle-France se trouve face à un dilemme.
-
-Une victoire britannique rétablirait la menace sur le Saint-Laurent. Une victoire américaine pourrait être plus dangereuse encore. De nombreux insurgés considèrent les territoires situés à l’ouest des Appalaches comme leur espace naturel d’expansion.
-
-Les émissaires du Congrès continental proposent une alliance. Ils promettent la liberté du commerce et la reconnaissance des frontières françaises. Les représentants iroquois se méfient de ces engagements.
-
-Joseph Brant, devenu l’un des principaux diplomates mohawks, résume le problème lors d’une réunion tenue à Montréal :
-
-« Le roi britannique nous appelle ses enfants. Les Américains nous appellent leurs obstacles. Les Français nous appellent leurs alliés. Aucun de ces mots ne vaut une frontière écrite. »
-
-La Nouvelle-France adopte une politique de neutralité armée. Des armes et des crédits sont secrètement fournis aux insurgés, mais les troupes américaines ne sont pas autorisées à traverser les territoires iroquois ou français.
-
-## La guerre de l’Ohio
-
-Des colons américains franchissent néanmoins les Appalaches. Ils construisent des établissements dans la vallée de l’Ohio, attaquent des villages et provoquent des représailles.
-
-La guerre qui s’ensuit n’oppose pas simplement Français et Américains. Des loyalistes britanniques, des milices coloniales, des Sénécas, des Shawnees, des Canadiens et des aventuriers privés participent aux combats.
-
-En 1778, les troupes de Nouvelle-France détruisent plusieurs forts américains établis illégalement à l’ouest des montagnes. L’événement provoque une crise diplomatique avec le Congrès continental.
-
-Benjamin Franklin, représentant américain à Paris, tente d’obtenir l’intervention de la monarchie française contre sa propre colonie. Choiseul n’est plus au pouvoir et le gouvernement de Louis XVI hésite. Finalement, Versailles soutient la position de Québec : l’indépendance américaine ne doit pas entraîner la disparition de la Nouvelle-France.
-
-## La paix de 1783
-
-La Grande-Bretagne reconnaît l’indépendance des États-Unis, mais les nouvelles frontières américaines ne s’étendent pas jusqu’au Mississippi.
-
-Les États-Unis obtiennent les territoires situés entre l’Atlantique et une ligne complexe suivant les Appalaches, l’Ohio supérieur et plusieurs zones de peuplement déjà acquises. La Nouvelle-France conserve le contrôle du pays des Illinois, de Détroit, du lac Michigan et de l’axe du Mississippi.
-
-La frontière demeure poreuse et contestée.
-
-Les États-Unis sortent de la guerre indépendants, mais enfermés entre l’Atlantique, la Floride espagnole, la Nouvelle-France et les territoires autochtones. Leur expansion continentale n’est pas impossible. Elle devient une entreprise militaire plutôt qu’une conséquence apparemment naturelle de l’indépendance.
+Les historiens de la fédération verront dans cette facture des paroisses le premier document diplomatique du pays.
 
 ---
 
-# VI. 1789-1804 : la Révolution française traverse l’Atlantique
+# III. 1763-1775 — Un corridor à construire
 
-## La crise de souveraineté
+## La paix des fonctionnaires
 
-La Révolution française provoque une rupture dans toutes les institutions coloniales.
+La paix signée, Versailles découvre ce que survivre veut dire : payer.
 
-À Québec, les élites ecclésiastiques craignent la déchristianisation. À Montréal, les marchands réclament une véritable représentation. Dans les campagnes, les habitants refusent les droits seigneuriaux. À La Nouvelle-Orléans, les planteurs redoutent l’abolition de l’esclavage.
+Le Canada doit être tenu par des garnisons, ravitaillé, défendu contre un voisin britannique qui n'a pas renoncé — seulement différé. Et le traité a laissé la France tenir deux bouts d'un fleuve dont le milieu appartient, sur le papier, aux nations de l'intérieur.
 
-Les nations iroquoises rappellent que leurs traités ont été conclus avec la Couronne, mais qu’elles n’ont jamais accepté d’être transférées à une assemblée parisienne.
+Le choix rationalisateur s'impose : en 1764, un édit royal fusionne l'administration du Canada et de la Louisiane sous une seule autorité, celle d'un gouverneur général résidant à Québec — un Canada-Louisiane unifié que la géographie commandait mais que l'histoire n'avait jamais réalisé. Vaudreuil, dont la carrière a précisément traversé les deux colonies — né à Québec, ancien gouverneur de la Louisiane de 1743 à 1753 —, est l'homme de la synthèse : il obtient le poste. Lévis reste commandant des troupes. Montcalm, blessé et fatigué, est rappelé en France en 1760 ; il mourra sur ses terres du Languedoc en 1768, décoré, honoré, et appelé par les chansons canadiennes le « jardinier de Québec » pour les vergers qu'il fit replanter après les bombardements.
 
-En 1791, le gouverneur reçoit l’ordre d’appliquer la nouvelle constitution française. Plusieurs conseils iroquois refusent de prêter serment à une autorité qu’ils n’ont pas reconnue.
+Le ministère de la Marine, à Paris, met la fusion au service d'une économie politique simple : le Canada doit cesser de coûter. Les fourrures ne suffisent plus à couvrir les dépenses ; le blé canadien ne se vend pas en France, qui le produit ; mais La Nouvelle-Orléans, ville de quelques milliers d'habitants, achète le blé de l'Illinois et le bois du pays d'en haut. Le corridor Saint-Laurent — Grands Lacs — Mississippi devient l'axe d'une planification royale : des convois réguliers, des entrepôts royaux à Détroit, au pays des Illinois et à La Nouvelle-Orléans, une caisse commune — la Caisse des deux fleuves — pour financer garnisons et traite sur les revenus du commerce transitaire.
 
-La question n’est plus seulement de savoir si la Nouvelle-France sera monarchique ou républicaine. Il faut déterminer à qui appartient le territoire.
+Le système fonctionne mal, parce que tout système royal fonctionne mal à trois mille lieues. Mais il crée l'ossature : une administration unique, des routes, des crédits, et une génération d'officiers canadiens qui apprennent à commander de Québec au golfe du Mexique.
 
-## Le Pacte de Kahnawà:ke
+## La garde du corridor
 
-En février 1793, alors que la France révolutionnaire entre en guerre contre plusieurs monarchies européennes, une grande assemblée se réunit à Kahnawà:ke.
+La clé militaire du corridor n'est pas Québec : c'est le pays des Illinois et la vallée de l'Ohio, où les nations de l'intérieur — Miamis, Outaouais, Chauvons, Wendats, Shawnees, Delawares — décident seules de qui passe.
 
-Elle rassemble des députés des provinces françaises, des représentants des Six Nations, des délégués de plusieurs nations alliées, des membres du clergé et des officiers.
+La France de l'après-traité n'a ni les moyens ni le droit d'y imposer quoi que ce soit. Le génie de Vaudreuil — et c'est son neveu, Louis-Philippe de Vaudreuil, officier de marine, qui porte la idée à Versailles après la mort de son oncle en 1778 — est de transformer cette faiblesse en doctrine.
 
-Après six semaines de négociations, l’assemblée adopte le **Pacte de Kahnawà:ke**.
+Plutôt que des garnisons, la France finance des alliances : des présents d'hiver réguliers et honnêtement livrés — la fraude de l'époque de Bigot est châtiée précisément pour rendre cela crédible —, des forges et des armureries ambulantes, des écoles d'interprètes, et un Conseil du corridor qui se réunit chaque année près de Détroit, où les nations partenaires siègent avec les officiers français et les délégués des marchands.
 
-Le texte proclame que la Nouvelle-France n’est plus une colonie administrée depuis l’Europe. Elle devient une fédération autonome associée à la République française, mais disposant de sa propre armée, de ses finances, de sa diplomatie continentale et de son droit territorial.
+Le Conseil n'est pas une assemblée démocratique. C'est une chambre de commerce armée, où chaque partie peut bloquer le commerce de l'autre. Mais pour les nations, il offre ce qu'aucune puissance coloniale n'avait offert : un veto. Les Français peuvent traverser, commercer, hiverner ; ils ne peuvent plus s'installer.
 
-Le Pacte affirme que les habitants des provinces françaises et les membres citoyens des nations iroquoises sont égaux devant la loi fédérale.
+Les Sénécas, la nation iroquoise la plus occidentale, sont les premiers à comprendre le parti qu'ils peuvent tirer de cette position de gardiens. Les Mohawks, liés aux Britanniques par Johnson et par une longue histoire, s'en méfient ; les Onondagas, gardiens du feu du conseil de la Ligue, cherchent à en faire une politique officielle des Six Nations plutôt qu'une diplomatie séparée.
 
-Cette égalité demeure limitée.
+En 1772, la Ligue iroquoise formalise ce que douze ans de pratique avaient établi : le pacte de la Porte de l'Ouest. Les Six Nations reconnaissent le corridor français comme une route de commerce protégée ; en échange, la France reconnaît formellement la propriété iroquoise des portages du pays des Illinois et de la vallée de l'Ohio, et s'interdit toute concession nouvelle à l'ouest des lacs sans accord du feu de chef d'Onondaga.
 
-Les esclaves en sont exclus. Les femmes ne disposent pas du droit de vote fédéral. Les peuples autochtones non membres du pacte ne bénéficient pas automatiquement des mêmes droits. Les métis doivent souvent choisir entre une citoyenneté provinciale et une appartenance nationale.
+C'est la première fois qu'une puissance européenne signe avec la Ligue un traité de réciprocité territoriale — non une concession de traite, mais un pacte entre gardiens.
 
-Le texte constitue néanmoins une innovation considérable. La fédération ne se présente pas comme un État français accordant des droits aux Iroquois. Elle affirme résulter de l’association de deux ordres politiques.
+Les historiens néo-français n'y verront longtemps qu'une habileté française. Les historiens iroquois y verront ce qu'il fut : la conversion par la Ligue de sa position géographique en souveraineté juridique, précisément au moment où les Treize Colonies, privées de l'Ouest par le traité, commençaient à regarder ce territoire comme une prison.
 
-## Une république sans révolution sociale
+## Les Américains aux portes
 
-La fédération abolit les privilèges seigneuriaux, transforme les paroisses en communes et adopte un code civil inspiré des réformes françaises.
+Car la prison se resserre.
 
-Mais elle maintient l’esclavage en Louisiane.
+Privées de l'expansion vers l'ouest par la frontière des Appalaches, les colonies britanniques se remplissent de fermiers sans terres et de créanciers sans débiteurs. La révolution américaine éclate en 1775 pour les mêmes raisons que dans notre histoire : taxes, représentation, mais surtout l'interdiction de l'Ouest.
 
-Les députés du nord acceptent ce compromis pour éviter la sécession des provinces du Mississippi. Les délégués iroquois protestent, sans rompre le Pacte. Certains considèrent que l’esclavage est une affaire interne aux provinces françaises ; d’autres y voient une violation évidente du principe d’égalité.
+Dans cette branche, elle rencontre un paysage différent.
 
-La révolution de Saint-Domingue envoie des milliers de réfugiés vers La Nouvelle-Orléans. Des planteurs blancs arrivent avec leurs esclaves. Des libres de couleur apportent des capitaux, des compétences militaires et une culture politique radicale. Des esclaves fugitifs diffusent les nouvelles de l’insurrection haïtienne.
+Les insurgés américains espèrent d'abord le Canada comme allié et comme province quatorzième — c'était le plan de l'invasion du Canada de 1775 dans notre histoire. Ici, le Canada est français, administré par la couronne de Versailles, et Versailles hésite. La France finit par entrer en guerre aux côtés des insurgés en 1778, comme dans notre histoire ; mais le théâtre nord-américain change de forme : le Canada-Louisiane déclare la neutralité armée, refuse le passage aux armées des deux bords, et laisse la Royal Navy et la marine française s'affronter dans l'Atlantique et aux Caraïbes.
 
-La Nouvelle-Orléans devient à la fois la ville la plus riche et la plus explosive de la fédération.
+Les représailles britanniques contre la côte américaine, la défaite de Yorktown en 1781 et la paix de 1783 se déroulent à l'identique. La différence est dans le traité de Paris de 1783 : les États-Unis naissent indépendants, mais leur frontière ouest reste la ligne des Appalaches, désormais garantie par la France aux côtés des nations de l'intérieur. Le pays entre dans l'indépendance privé de tout l'entre-deux Appalaches–Mississippi.
 
-## Napoléon renonce à la reconquête
-
-Bonaparte envisage un moment de rétablir directement l’autorité française. Mais l’échec de l’expédition de Saint-Domingue, la puissance des milices de Nouvelle-France et la menace britannique rendent l’opération irréaliste.
-
-En 1804, le **traité de Fontainebleau** reconnaît la pleine souveraineté de la Fédération de Nouvelle-France. En échange, celle-ci reprend une partie de la dette coloniale française et accorde aux navires français des tarifs préférentiels.
-
-La France perd politiquement sa dernière grande possession nord-américaine.
-
-La Nouvelle-France conserve son nom.
+La frustration américaine sur l'Ouest — le premier moteur politique du jeune État dans notre histoire — devient ici une obsession nationale. Les futures générations américaines appelleront cette ligne la Frontière volée.
 
 ---
 
-# VII. 1804-1848 : la fédération mise à l’épreuve
+# IV. 1789-1803 — La Révolution traverse l'Atlantique
 
-## L’invasion américaine de 1812
+## La souveraineté en question
 
-Les tensions avec les États-Unis augmentent au début du XIXe siècle. Les colons américains franchissent les frontières, tandis que des commerçants de Nouvelle-France approvisionnent les nations opposées à l’expansion américaine.
+La Révolution française éclate pour des raisons qui ne dépendent pas du Canada : dettes, impôts, banqueroute de l'État. Mais la dette américaine de l'aide française à l'indépendance — l'argent engagé à Yorktown — y a contribué ; et le Canada-Louisiane, qui a refusé de la partager, s'en trouve lavé d'un reproche.
 
-En 1812, Washington estime que la fédération est fragile. Les provinces du Saint-Laurent sont éloignées de la Louisiane, les Iroquois sont divisés et l’armée fédérale ne compte que quelques milliers de professionnels.
+La nouvelle de 1789 arrive par les navires à Québec et à La Nouvelle-Orléans comme un orage lointain. Les élites canadiennes, seigneuriales et cléricales, se figent ; les marchands montréalais, qui réclament depuis vingt ans le contrôle des tarifs de la Caisse des deux fleuves, y voient une occasion ; les paroisses y voient surtout la fin des droits féodaux dont elles se plaignent en creux depuis la Conquête évitée.
 
-Les forces américaines attaquent Détroit et la vallée de l’Illinois.
+Le vrai séisme est juridique. Les traités — le pacte de la Porte de l'Ouest, les accords du Conseil du corridor — ont été conclus avec le roi. En 1792, la République déclare les traités de la couronne maintenus, mais les conseils des nations posent la question que Paris avait éludée : maintenus avec qui ?
 
-La guerre produit l’effet inverse de celui recherché.
+Un mémoire onondaga de 1792, attribué au porte-parole Tharonhiakanere, circule dans tous les postes du corridor : « Vous avez changé de roi en remplaçant un homme par une assemblée. Nous n'avons jamais eu d'autre roi que nos conseils. Si vos traités survivent à vos rois, c'est qu'ils ne tenaient pas à vos rois. »
 
-Les milices canadiennes défendent les voies fluviales. Les nations iroquoises mobilisent leurs combattants pour empêcher une conquête américaine. Les Créoles de Louisiane financent une armée afin de protéger le Mississippi. Pour la première fois, toutes les composantes de la fédération affrontent un ennemi commun.
+Le mémoire demande la conversion des pactes de la couronne en traités perpétuels, signés non par un gouverneur au nom du roi, mais par le pays lui-même, quel que soit son régime.
 
-La bataille décisive se déroule près de Détroit en octobre 1813. L’armée américaine, coupée de son ravitaillement, doit capituler après trois semaines de siège.
+La Convention, occupée de l'Europe, ne répond pas. Les commissaires de la République à Québec, eux, répondent en actes : ils ont besoin de blé, de bois et de matelots, et les notables canadiens obtiennent en échange ce qu'aucun régime n'avait accordé — l'assemblée des Trois Fleuves, convoquée en 1793 à Montréal, où siègent pour la première fois, à côté des seigneurs, des marchands et des délégués de paroisses, six représentants des nations alliées du Conseil du corridor.
 
-Le traité de Cincinnati de 1815 confirme les frontières de la fédération. Les États-Unis reconnaissent officiellement son contrôle sur l’axe des Grands Lacs et du Mississippi.
+L'assemblée vote les subsides, organise la défense du fleuve contre une flotte britannique qui ne vient pas, et — geste dont la portée n'échappe à personne — fait traduire ses délibérations en wampum par les frères Hurons de Lorette.
 
-La guerre donne naissance à un patriotisme néo-français. Elle renforce aussi l’armée fédérale et le pouvoir central.
+## L'Église entre deux Rome
 
-## La Constitution d’Onondaga
+La Révolution pose au clergé canadien une question que notre histoire n'a pas connue sous cette forme : que faire quand la métropole persécute l'Église, mais que la colonie reste fidèle à la métropole ?
 
-Le Pacte de 1793 a été conçu comme un compromis provisoire. Après la guerre, sa réforme devient indispensable.
+La réponse canadienne est pragmatique et ruineuse pour la hiérarchie : les évêques de Québec, privés de Rome comme de Paris pendant la Terreur — les communications avec Rome passant par la France en guerre civile —, gouvernent en titre propre, avec l'appui de l'assemblée des Trois Fleuves qui finance les fabriques en échange de la neutralité politique du clergé. Quand le concordat napoléonien rétablit l'Église concordataire en France, Rome découvre une Église canadienne qui a survécu sans elle, s'est financée sans elle, et n'entend pas reprendre son statut d'Église d'État.
 
-En 1824, une convention se réunit à Onondaga, centre symbolique de la Confédération iroquoise. Elle adopte une constitution fédérale durable.
+Le rétablissement est long et âpre. En 1802, Rome reconnaît l'évêché de Québec comme Église de mission indépendante ; en 1818, un concordat fédéral — le premier signé par le Vatican avec un État non confessionnel — garantit la liberté de l'Église canadienne, la dotation des fabriques votée par les assemblées, et la nomination des évêques par Rome sur présentation du clergé local. Louisiane exceptée : son clergé, resté royaliste pendant la Révolution, reçoit un statut propre, plus romain.
 
-Le Parlement comprend deux chambres.
+Cette Église libre d'État fait la force du catholicisme fédéral aux XIXe et XXe siècles — et sa différence avec la France concordataire puis laïque : jamais gallicane par soumission, jamais ultramontaine par servitude. Les querelles franco-romaines traversent l'Atlantique atténuées ; la fédération n'aura pas de loi de 1905, parce qu'elle n'a jamais eu de Concordat national — mais elle aura ses guerres scolaires, quand la Caisse voudra financer l'école publique obligatoire et que l'épiscopat y verra la concurrence de l'État.
 
-La **Chambre des citoyens** est élue en fonction de la population. Les provinces densément peuplées du Saint-Laurent y dominent d’abord.
+## Napoléon vend, le pays refuse d'être vendu
 
-Le **Conseil des Nations** représente les entités constitutives. Les provinces françaises y disposent de délégations, mais chacune des Six Nations iroquoises possède également une représentation propre. Les modifications concernant les frontières, les terres nationales ou les langues reconnues doivent obtenir l’accord du Conseil.
+En 1800, le traité de San Ildefonse rend secrètement à la France la Louisiane espagnole — le versant ouest du Mississippi — par la même diplomatie que dans notre histoire. En 1803, Napoléon, engagé à Saint-Domingue et menacé de guerre avec la Grande-Bretagne, cherche à s'en défaire.
 
-L’exécutif est confié à un gouvernement responsable devant la Chambre. Un président du Pacte, élu par les deux chambres, exerce une fonction d’arbitrage.
+Dans notre histoire, il vend la Louisiane aux États-Unis pour 80 millions de francs. Dans cette branche, l'acheteur américain se heurte à un problème que notre histoire n'avait pas : la rive est du fleuve et son administration ne sont pas à lui. Les États-Unis ne peuvent acheter que la rive ouest — et Napoléon ne peut pas vendre la rive est, qui n'est pas une colonie abandonnée mais le territoire d'un pays allié qui vote ses propres subsides et arme ses propres milices.
 
-Une Haute Cour fédérale est créée. Elle doit interpréter à la fois le droit civil, les textes constitutionnels et les traités consignés par écrit ou attestés par les ceintures de wampum reconnues.
+La négociation de 1803 est un échec retentissant. Jefferson offre 80 millions pour tout ; Napoléon propose la seule rive ouest ; l'assemblée des Trois Fleuves, consultée par les Américains, refuse de négocier l'avenir du fleuve. Le traité de la Frontière volée, signé à la place en 1804, fixe le Mississippi comme frontière internationale entre les États-Unis et le Canada-Louisiane, la navigation libre pour tous les bateaux de commerce — la seule clause que les trois parties peuvent signer sans rien abandonner d'essentiel.
 
-L’égalité juridique entre citoyens français et iroquois devient explicite. Aucun citoyen ne peut être exclu d’une fonction fédérale en raison de son origine nationale.
+Napoléon, furieux d'avoir manqué l'argent, obtient une compensation : la cession formelle par la France au Canada-Louisiane de tous ses droits et possessions dans le corridor, contre une rente que la jeune Amérique française s'engage à verser pendant cinquante ans. C'est le prix de l'indépendance.
 
-Cette disposition ne supprime ni les préjugés ni les inégalités économiques. Elle rend cependant leur expression légale plus difficile.
+Car c'est de cela qu'il s'agit : en 1804, par le traité de Paris entre la France et le Canada-Louisiane, la métropole reconnaît l'indépendance du pays sous le nom de Fédération de Nouvelle-France. Elle conserve ses comptoirs de pêche à Saint-Pierre-et-Miquelon, ses alliances antillaises, son prestige. Elle perd un empire, et gagne un partenaire.
 
-## La crise de l’esclavage
+## La guerre de 1812 — la matrice fédérale
 
-L’existence de l’esclavage devient le principal conflit intérieur de la fédération.
+La guerre de 1812, dans cette branche comme dans la nôtre, naît de la rencontre entre le blocus napoléonien et l'orgueil maritime britannique. Les États-Unis, dont le commerce est écrasé par les ordres en conseil, déclarent la guerre à la Grande-Bretagne — et regardent aussitôt, comme dans notre histoire, vers le nord.
 
-Au nord, les ouvriers et les petits cultivateurs refusent que les planteurs du Mississippi utilisent leur influence pour maintenir de faibles droits de douane. Les nations iroquoises dénoncent un système incompatible avec le Pacte. À La Nouvelle-Orléans, les libres de couleur réclament l’égalité civique.
+Mais le nord n'est pas une colonie britannique indéfendable : c'est la Fédération de Nouvelle-France, neutre, armée et alliée de fait des nations de l'intérieur qui commandent l'accès aux Grands Lacs.
 
-En 1832, la Chambre adopte un projet d’émancipation progressive. Les provinces de Basse-Louisiane et des Natchez déclarent qu’elles n’appliqueront pas la loi.
+L'invasion américaine de 1812-1813 vise Détroit et le pays des Illinois, couloir du corridor. Elle se heurte non à des garnisons françaises — il n'y en a plus — mais à la coalition que le corridor a fabriquée en cinquante ans : milices canadiennes, combattants shawnees et miamis harcelant les flancs, éclaireurs sénécas coupant les communications, et une défense d'état-major conduite par des officiers formés à l'école de la petite guerre.
 
-Des planteurs organisent des milices privées. Ils espèrent obtenir le soutien des États esclavagistes américains. Certains envisagent une sécession suivie d’un rattachement aux États-Unis.
+La bataille de la Rivière-aux-Raisins, en janvier 1813, devient dans cette branche un désastre américain complet : l'armée du Nord-Ouest, coupée de ses bases par les gelées et les partisans, capitule en masse. Le traité de Gand de 1814, qui dans notre histoire restaure le statu quo entre Britanniques et Américains, confirme ici deux choses : la frontière du Mississippi et la neutralité armée de la fédération, garantie par les deux belligérants.
 
-En janvier 1835, des insurgés s’emparent de plusieurs bâtiments officiels à La Nouvelle-Orléans. Le gouverneur provincial proclame la souveraineté de la « République du Bas-Mississippi ».
+La guerre a un effet politique intérieur que la paix n'effacera pas : pour la première fois, les provinces du Saint-Laurent, les paroisses de l'Illinois et les nations du corridor ont combattu ensemble, sous un même état-major, pour un intérêt commun — le fleuve.
 
-La population de la ville ne suit pas unanimement. Les dockers, les artisans, les libres de couleur et une partie de la milice refusent le pouvoir des planteurs. Des combats éclatent autour de la place d’Armes.
+Le pacte de 1815, signé à Kahnawà:ke, transforme l'alliance de guerre en constitution : Chambre des citoyens élue dans les provinces et les paroisses ; Conseil des Nations où siègent les Six Nations et les nations signataires du corridor, avec veto sur les lois touchant aux terres et au fleuve ; garantie d'égalité devant la loi de tous les citoyens, français et iroquois — le mot iroquois désignant alors, dans le texte, tous les membres des nations du pacte.
 
-Le gouvernement fédéral envoie une armée commandée par le général mohawk Aroniateka Brant, petit-fils de Joseph Brant. La rébellion est écrasée en moins de deux mois.
-
-L’esclavage est aboli en 1838, avec indemnisation partielle des propriétaires. Les anciens esclaves obtiennent la citoyenneté en 1841.
-
-L’émancipation ne leur donne ni terres ni sécurité économique. Beaucoup restent dépendants des anciennes plantations. Des règlements locaux cherchent à limiter leur circulation et leur accès aux métiers qualifiés.
-
-La fédération a supprimé l’esclavage. Elle n’a pas supprimé la hiérarchie raciale.
-
-## La Nouvelle-Orléans devient capitale
-
-Pour empêcher que le sud ne se considère comme une périphérie conquise, le Parlement décide en 1848 de transférer la capitale fédérale de Montréal à La Nouvelle-Orléans.
-
-Le choix paraît audacieux. Il est aussi stratégique.
-
-La ville se situe au débouché du principal système fluvial de la fédération. Elle est son premier port, son centre financier le plus dynamique et son principal point de contact avec les Caraïbes, le Mexique et l’Amérique du Sud.
-
-Le transfert marque le passage définitif d’une ancienne colonie du Saint-Laurent à une puissance du Mississippi.
-
-Montréal conserve la Banque fédérale. Québec demeure le siège culturel et religieux de la francophonie nord-américaine. Onondaga accueille la Haute Cour et les grandes cérémonies constitutionnelles.
-
-La Nouvelle-Orléans gouverne.
+L'égalité est une mesure de guerre devenue principe. En 1813, l'état-major fédéral avait promis la citoyenneté pleine aux combattants des nations qui se battraient pour le fleuve. En 1815, il n'était plus possible de la reprendre.
 
 ---
 
-# VIII. 1848-1914 : la puissance des deux fleuves
+# V. 1815-1861 — Les deux rives du fleuve
 
-## La révolution industrielle continentale
+## Le poids du sud
 
-La Nouvelle-France dispose de plusieurs avantages considérables :
+La fédération de 1815 compte environ un million d'habitants : 700 000 dans la vallée du Saint-Laurent et des Grands Lacs, 200 000 dans le pays des Illinois et le cours moyen du Mississippi, 100 000 en Basse-Louisiane. De ce dernier chiffre, près de la moitié sont des personnes réduites en esclavage.
 
-* le système navigable du Saint-Laurent et des Grands Lacs ;
-* le Mississippi et ses affluents ;
-* le fer de la région des Grands Lacs ;
-* le charbon de l’Illinois ;
-* les terres agricoles de la vallée centrale ;
-* les ports de Québec et de La Nouvelle-Orléans.
+L'esclavage est la contradiction fondatrice que la constitution de 1815 gère en la cachant : le pacte de Kahnawà:ke garantit l'égalité des citoyens — et les personnes asservies ne sont pas des citoyens. Les délégués iroquois, dont les nations ont cessé depuis longtemps de pratiquer l'esclavage des Africains, protestent ; les délégués créoles de la Basse-Louisiane répondent que la fédération n'existerait pas sans le sucre et l'indigo qui financent sa marine fluviale.
 
-Le gouvernement fédéral lance une politique appelée le **Grand Axe**. Des canaux relient les voies navigables. Les rapides du Saint-Laurent sont contournés. Les ports de Montréal, Détroit, Chicagou et Saint-Louis sont modernisés.
+Le compromis de 1815 est le péché originel de la fédération : l'esclavage demeure une institution provinciale, hors de portée du droit fédéral, en échange de quoi la traite transatlantique est interdite dès 1818 dans les eaux fédérales — dix ans avant la Grande-Bretagne, trente ans avant la France de notre histoire. La fédération se drape de cette avance tout en laissant prospérer le marché intérieur.
 
-La ligne ferroviaire reliant La Nouvelle-Orléans à Montréal est achevée en 1869. Le voyage, qui exigeait autrefois plusieurs semaines, peut être accompli en moins de six jours.
+## La vague acadienne
 
-Détroit devient le centre de la mécanique et de la construction de machines. Chicagou se développe comme marché agricole et ferroviaire. Saint-Louis accueille les industries chimiques. Montréal concentre les banques et les assurances. La Nouvelle-Orléans domine la construction navale, le raffinage du sucre et le commerce maritime.
+Un peuple que notre histoire a dispersé refait ici son destin.
 
-L’industrialisation transforme la structure sociale. Des centaines de milliers d’immigrants arrivent d’Europe. Les Irlandais, les Allemands, les Italiens, les Polonais et les Juifs d’Europe orientale s’installent dans les villes.
+Le Grand Dérangement — la déportation des Acadiens par les autorités britanniques, à partir de 1755 — a eu lieu avant la divergence : les familles dispersées entre la Nouvelle-Angleterre, la France, l'Angleterre et les Antilles existent déjà. Mais la survie du Canada français change leur histoire après 1763 : les Acadiens ont un pays où retourner.
 
-Le français reste la langue fédérale. Dans la pratique, l’anglais devient courant dans les régions frontalières et commerciales.
+Le retour se fait lentement, par familles, à partir de 1764 — la couronne britannique les ayant autorisés à revenir dans notre histoire aussi, à condition de prêter serment. Ici, ils reviennent plus nombreux et sans serment : le traité de 1763 garantit la liberté de circulation dans le corridor, et les terres de l'Illinois et de la vallée de l'Ohio, ouvertes au peuplement canadien, accueillent ceux que le bassin des Mines ne peut plus nourrir.
 
-## La guerre civile américaine
+Une partie choisit pourtant le sud : des milliers d'Acadiens, débarqués en Basse-Louisiane dans les années 1760 comme dans notre histoire, y deviennent les Cadjins — paysans des bayous, éleveurs, pêcheurs, et plus tard pionniers du pétrole. La géographie cajune de notre histoire — le bayou Teche, le Lafourche, le Terrebonne — se reconstitue à l'identique, non comme le refuge d'un peuple refoulé par deux empires, mais comme la branche louisianaise d'une nation acadienne revenue de tout.
 
-Les États-Unis, privés d’une grande partie de l’Ouest, connaissent une rivalité encore plus intense entre États libres et États esclavagistes. Chaque nouveau territoire potentiel menace de rompre l’équilibre politique.
+La différence est politique : dans notre histoire, les Cadjins sont une minorité francophone d'un État américain anglophone, assimilée en trois générations. Ici, ils sont une composante de la fédération francophone, avec leurs écoles, leurs juges de paix, leurs journaux — et une revendication territoriale propre : la province d'Acadie, créée en 1867 autour de Chicagou-du-Sud (notre Moncton), garde son drapeau étoilé et sa fête nationale du 13 septembre, celle-là même de la victoire de Montcalm — coïncidence de calendrier que les Acadiens, déportés avant la bataille, célèbrent avec une ironie discrète.
 
-Lorsque les États du Sud font sécession en 1861, la Fédération de Nouvelle-France proclame sa neutralité. Elle interdit cependant le passage d’armes vers la Confédération et ferme le Mississippi aux navires sudistes.
+## L'immigration et la langue
 
-Cette décision contribue à l’asphyxie économique du Sud.
+Le pays grandit vite. La paix relative, les terres de l'Illinois, les chantiers navals de Québec et de La Nouvelle-Orléans attirent l'immigration : Irlandais fuyant la famine, Allemands du Rhin, paysans bretons et normands que la surpopulation pousse au départ. La population double en trente ans.
 
-Des milliers d’esclaves traversent la frontière pour rejoindre la Nouvelle-France. Le gouvernement fédéral les reconnaît comme citoyens libres, mais les provinces méridionales tentent d’empêcher leur installation.
+Le français est la langue de l'État, de l'armée, des écoles fédérales et du droit. L'anglais est la langue du commerce avec le voisin américain, enseigné partout mais jamais officiel. Les langues des nations — mohawk, oneida, onondaga, cayuga, seneca, tuscarora, anishinaabemowin — sont langues officielles des territoires du Conseil des Nations, et le pacte garantit à tout citoyen le droit d'être jugé et instruit dans sa langue d'origine.
 
-La victoire de l’Union en 1865 renforce les relations entre Washington et La Nouvelle-Orléans. Elle ne supprime pas leur rivalité. Les États-Unis considèrent toujours la présence néo-française dans la vallée centrale comme une limitation de leur destinée continentale.
+Dans la pratique, le français écrase tout. Les écoles des nations, promises en 1815, sont sous-financées pendant un demi-siècle ; l'administration fédérale produit ses formulaires en français et en français ; l'évêché de Québec, restauré et puissant, fait du français la langue du salut. Les générations métissées de l'Illinois et du Michigan apprennent à leurs dépens que l'égalité des citoyens a une langue.
 
-## Une fédération égalitaire et assimilatrice
+## L'axe s'épaissit
 
-La doctrine officielle présente la Nouvelle-France comme l’union de deux peuples fondateurs : les Français et les Iroquois.
+L'économie du corridor devient, au fil des décennies, ce que la géographie promettait.
 
-Cette représentation marginalise les autres.
+Le blé de l'Illinois descend le Mississippi vers La Nouvelle-Orléans, qui dépasse les 50 000 habitants dès les années 1830 et devient le premier port du golfe. Les chantiers de Québec, les forges du Saint-Maurice, les scieries du Michigan montent vers l'empire du bois et du fer. En 1845, la première ligne de vapeurs à roues Lucie-Cartier relie Québec à La Nouvelle-Orléans en vingt jours ; les négociants de Montréal découvrent qu'ils peuvent exporter leur blé par le sud en hiver, quand le Saint-Laurent gèle.
 
-Les Anishinaabe, les Illinois, les Shawnees, les Abénaquis et plusieurs peuples de la vallée du Mississippi ne disposent pas des mêmes garanties constitutionnelles que les Six Nations. Certains obtiennent des territoires autonomes ; d’autres sont progressivement intégrés aux provinces.
+C'est précisément ce basculement économique qui rend intenable l'équilibre politique de 1815.
 
-Les autorités fédérales financent des écoles destinées aux enfants autochtones. Officiellement, ces établissements doivent leur permettre d’exercer pleinement leurs droits de citoyens. En réalité, beaucoup interdisent l’usage des langues autochtones et imposent le français.
+Le nord — Québec, Montréal, l'Ontario français, l'Illinois — grandit en population et en industrie. Le sud — la Basse-Louisiane sucrière et esclavagiste — stagne démographiquement, s'enrichit, et voit sa part du commerce fédéral rétrécir à mesure que les blés du nord occupent les quais de La Nouvelle-Orléans. Les provinces créoles dénoncent un colonialisme inversé : le fleuve rapporte, et le nord décide.
 
-Les nations iroquoises conservent leurs conseils, leurs terres collectives et leur représentation fédérale. Mais elles subissent une pression constante pour diviser les propriétés communautaires et adopter les institutions provinciales.
+Le Conseil des Nations, de son côté, s'arme politiquement. Les générations montantes des nations — scolarisées dans les écoles de mission devenues écoles fédérales, rompues au droit des traités — retournent le pacte contre la fédération : l'égalité promise en 1815 exige l'égalité des terres, des écoles et des langues, pas seulement des tribunaux.
 
-L’égalité devant la loi protège les individus. Elle sert parfois à attaquer les droits collectifs.
+## La crise esclavagiste
 
-Cette contradiction devient le cœur du débat politique iroquois à la fin du siècle.
+La guerre civile américaine de 1861-1865 — la guerre de Sécession — éclate dans cette branche pour les mêmes raisons que dans la nôtre : l'esclavage, l'Ouest, la présidence de Lincoln. Elle rencontre un théâtre différent.
 
-## Les femmes et le modèle iroquois
+Les États confédérés américains cherchent des appuis. La Basse-Louisiane fédérale, esclavagiste et francophone, semble l'alliée naturelle — et une faction de planteurs, menée par le sénateur créole Jacques-Théodore Roman, propose ouvertement la sécession et l'union avec le Sud américain.
 
-Les militantes néo-françaises utilisent fréquemment l’exemple des sociétés iroquoises, dans lesquelles les femmes exercent des responsabilités familiales, économiques et politiques importantes.
+La fédération tient son moment de vérité. Le président du Pacte Jean-Baptiste Faribault-Beaubien, un Illinoisien du pays des Illinois, fils de marchand canadien et de mère kaskaskia, en fait l'affaire de sa vie : la sécession d'une province fédérale pour rejoindre une confédération esclavagiste, dit-il au Conseil des Nations, détruirait le pacte de 1815 — et avec lui la seule garantie que les nations ont jamais eue.
 
-Les conservateurs répondent que les traditions nationales ne doivent pas déterminer le droit fédéral. Les réformatrices répliquent que la fédération ne peut proclamer l’égalité de ses peuples tout en ignorant les institutions de l’un d’eux.
+La Haute Cour fédérale, saisie d'une loi d'abolition immédiate votée par la Chambre des citoyens en 1862, rend l'arrêt Deslisle-Territoires de 1863 : l'esclavage est incompatible avec le pacte d'égalité de 1815 ; il est aboli sur tout le territoire fédéral, sans indemnité — les planteurs de Basse-Louisiane crient à la spoliation, et leur révolte armée, mal soutenue par un Sud américain déjà engagé dans sa propre guerre, est réduite en quelques mois par l'armée fédérale et les milices des nations.
 
-Après plusieurs campagnes et une grève massive des ouvrières du textile à Montréal, le suffrage fédéral est accordé aux femmes en 1893.
+L'abolition sans indemnité de 1863 précède de deux ans le XIIIe amendement américain. La fédération s'en glorifiera ; les historiens d'aujourd'hui rappellent que l'émancipation vint sans terres, sans réparations et sans armée de libération : les personnes libérées de la Basse-Louisiane entrèrent dans la citoyenneté par la même porte étroite que les autres vaincus de l'histoire — la liberté sans le capital.
 
-La Nouvelle-France devient l’un des premiers grands États industriels à reconnaître le vote féminin à l’échelle nationale.
+La guerre de Sécession américaine, elle, se termine comme dans notre histoire. Mais les États-Unis sortent de la guerre sans l'Ouest : leur expansion continentale reste bloquée par la fédération, la frontière du Mississippi et les nations de l'intérieur. La destinée manifeste américaine, privée de son territoire, se tourne vers le Pacifique et vers la mer — vers Hawaï, l'Alaska, les Caraïbes — et vers une hostilité envers la fédération qui structure toute leur politique étrangère jusqu'au XXe siècle.
 
 ---
 
-# IX. 1914-1945 : guerres mondiales et État industriel
+# VI. 1861-1914 — Le charbon, le blé et la dette
 
-## La Première Guerre mondiale
+## La république des kilomètres
 
-Lorsque la guerre éclate en Europe en 1914, la Nouvelle-France proclame d’abord sa neutralité. La population reste attachée à la France, mais se méfie de la Grande-Bretagne. Les communautés allemandes sont nombreuses dans l’Illinois et autour des Grands Lacs.
+La seconde moitié du XIXe siècle appartient aux chemins de fer.
 
-La guerre sous-marine allemande modifie progressivement l’opinion. Plusieurs navires néo-français sont coulés dans l’Atlantique. En 1916, le Parlement déclare la guerre aux Empires centraux.
+La fédération, unie de Québec à La Nouvelle-Orléans par le fleuve, l'est aussi par les rails : la ligne fédérale Montréal–Détroit–Chicagou est achevée en 1859, l'axe Détroit–Saint-Louis en 1866, et la grande transcontinentale Québec–Winnipeg–Fraser House atteint le Pacifique en 1885. Le pays des deux fleuves devient le pays des deux océans.
 
-Près de quatre cent mille soldats traversent l’Atlantique. Le corps expéditionnaire néo-français combat principalement en Champagne et dans les Flandres.
+La construction est financée par la dette : des emprunts massifs placés à Paris, à Londres et auprès des banques montréalaises. Les créanciers exigent des garanties — terres, ressources, tarifs. La fédération leur cède des concessions minières dans le Michigan et le Wisconsin, des forêts entières au lac Supérieur, et le droit de bâtir où la couronne fédérale n'a que des titres de traités.
 
-Pour les soldats iroquois, la guerre produit une situation paradoxale. Ils servent dans une armée qui proclame leur égalité, mais nombre d’officiers les considèrent encore comme des éclaireurs naturels plutôt que comme des soldats ordinaires.
+C'est là que la croissance se paie : les concessions chevauchent les territoires garantis aux nations par le pacte de la Porte de l'Ouest et le pacte de Kahnawà:ke. Les compagnies ferroviaires, armées d'actes fédéraux, traitent les titres des nations comme des formalités. Les tribunaux fédéraux, saisis, hésitent : le Conseil des Nations a le veto sur les lois, pas sur les contrats.
 
-Après la guerre, les vétérans iroquois deviennent les principaux animateurs d’un mouvement de réforme des institutions fédérales.
+La crise de 1877 — la Grande Dénonciation — éclate lorsque le conseil mohawk de Kahnawà:ke publie, avec l'appui des frères Oblats de Montréal, l'inventaire complet des terres concédées en violation des traités : quatre millions d'hectares. La Chambre des citoyens, où le nord industriel domine, vote la révocation des concessions frauduleuses ; les compagnies crient au bolchévisme avant l'heure ; Londres et Paris menacent de retirer leurs capitaux.
 
-## La crise de 1929
+Le compromis de 1880 — les accords de Onondaga — sauve le système : révocation d'un tiers des concessions, indemnisation des compagnies, création d'un tribunal fédéral des traités dont les jugements s'imposent aux contrats, et financement fédéral des écoles des nations. Il aura fallu soixante-cinq ans pour que la promesse scolaire de 1815 ait un budget.
 
-L’économie néo-française dépend fortement de l’industrie lourde, de l’automobile, du commerce fluvial et des exportations agricoles. La crise mondiale provoque un effondrement brutal.
+## La vague des quais
 
-Détroit et Chicagou connaissent un chômage massif. Les banques de Montréal suspendent leurs paiements. À La Nouvelle-Orléans, des affrontements opposent dockers et forces de police.
+L'abolition de 1863 n'avait rien réglé de l'économie de la canne et du coton. Les personnes libérées de Basse-Louisiane, sans terres, étaient restées métayers sur les plantations de leurs anciens maîtres — un servage déguisé que le droit fédéral, égalitaire sur le papier, tolérait sous le nom de contrats de travail.
 
-Le gouvernement lance les **Travaux des Deux Fleuves** : barrages, électrification rurale, digues, routes, logements et modernisation des ports.
+La génération de 1890 n'en veut plus. Des syndicats de débardeurs noirs et créoles se forment aux quais de La Nouvelle-Orléans ; les congrégations religieuses noires — dont les Sœurs de la Sainte Famille fondées par Henriette Delille, qui éduquent et soignent les pauvres de la ville depuis les années 1840 — fournissent l'ossature scolaire et morale du mouvement ; les avocats créoles plaquent la constitution sur les règlements municipaux de la ségrégation de fait.
 
-Cette politique donne naissance à un État social puissant. Des pensions fédérales, une assurance chômage et des conventions collectives sont progressivement instaurées.
+La grève générale des quais de La Nouvelle-Orléans en 1892 — dix mille débardeurs, côtiers et ouvriers du sucre, noirs, blancs et créoles confondus — obtient la journée de dix heures et l'abolition des listes noires. C'est la première victoire ouvrière multiraciale du pays, et elle fait de La Nouvelle-Orléans la capitale symbolique du travail fédéral, comme Chicagou celle du capital.
 
-Elle accroît également la centralisation. Les provinces et les nations deviennent financièrement dépendantes de La Nouvelle-Orléans.
+## Le capital au sud
 
-## La Seconde Guerre mondiale
+Pendant que le droit et le travail avancent, l'économie déplace le centre de gravité.
 
-La chute de la France en juin 1940 provoque une immense émotion.
+Le pétrole est trouvé en Basse-Louisiane en 1901 — à la même époque que les gisements texans de notre histoire, la géologie ne dépendant pas des traités. Les champs de Jennings et de Caddo font de la fédération le premier producteur d'hydrocarbures du continent au tournant du siècle. Les raffineries montent le long du fleuve entre Bâton-Rouge et La Nouvelle-Orléans ; les capitaux new-yorkais et londoniens affluent ; la banque fédérale, prudente, réclame et obtient que la ressource soit déclarée domaine fédéral — propriété commune, concédée par baux, comme les forêts et les pêcheries.
 
-Le gouvernement néo-français refuse de reconnaître durablement le régime de Vichy. Une délégation de la France libre est accueillie à Montréal, où Charles de Gaulle prononce en 1941 un discours devant le Parlement réuni exceptionnellement.
+La décision est déterminante : le pétrole de la fédération enrichit le trésor public, non des dynasties privées. Elle est aussi paradoxale : le pays fondé sur l'égalité des deux peuples fondateurs découvre que son avenir repose sur une ressource extraite au cœur de la province qui a le plus souffert de cette égalité mal appliquée.
 
-Il évoque « cette autre France qui a cessé d’être une colonie pour ne jamais cesser d’être une nation ».
+Le débat sur la capitale, endormi depuis un demi-siècle, se réveille. Québec est trop à l'est, Montréal trop du nord. La Nouvelle-Orléans, premier port, capitale pétrolière, ville la plus peuplée de la fédération, concentre désormais le commerce, la finance et l'énergie. Le 4 juillet 1909, après dix ans de débats parlementaires, le Congrès fédéral vote le transfert de la capitale de Québec à La Nouvelle-Orléans.
 
-La Nouvelle-France entre officiellement en guerre après des attaques allemandes contre ses convois atlantiques et après l’extension du conflit dans les Caraïbes.
+Le choix n'est pas seulement économique. C'est un acte politique adressé au sud : la fédération des deux fleuves ne sera pas un pays du nord possédant un débouché méridional, mais un pays dont le cœur bat à la jonction des deux moitiés — le coude du fleuve, où le blé du nord rencontre le sucre et le pétrole du sud, où la population noire, créole et blanche du delta a bâti la richesse commune.
 
-Ses usines produisent des camions, des moteurs, des avions et des navires. Détroit devient l’un des principaux centres de production militaire alliée. Les chantiers de La Nouvelle-Orléans assurent une partie de la logistique atlantique.
+Québec garde le titre de « ville sainte » : siège de l'archevêché, des archives fédérales, du tribunal des traités. La cérémonie de transfert, en 1911, se conclut par le dépôt de la ceinture de wampum de 1815 dans le nouveau palais du Pacte, sur le fleuve, à La Nouvelle-Orléans.
 
-Les troupes néo-françaises participent au débarquement en Provence et à la libération de l’Alsace.
+Le transfert a des vaincus. Les hauts fonctionnaires du nord dénoncent l'éloignement des affaires — quatre jours de train de Québec, deux de Montréal — et la pression du lobby sucrier et pétrolier sur les ministères. La haute société montréalaise parle d'« abandon du fleuve ». Les journaux de Québec titrent sur la trahison d'un siècle d'histoire. Mais les mêmes journaux constatent, dix ans plus tard, que la capitale méridionale a rapproché la fédération de son avenir : les relations avec l'Amérique latine, les Caraïbes et l'Europe du Sud se négocient désormais dans la langue du delta, et le français de La Nouvelle-Orléans — créole, noir, cadjin, blanc — cesse d'être un patois régional pour devenir la langue du pouvoir.
 
-En 1945, la fédération est devenue l’une des premières puissances industrielles du monde.
-
----
-
-# X. 1945-1990 : l’égalité confrontée à la société réelle
-
-## Une puissance sans empire
-
-La Nouvelle-France sort de la guerre sans colonies extérieures. Elle participe à la fondation des Nations unies et soutient officiellement le principe d’autodétermination.
-
-Ses relations avec la France sont étroites, mais souvent difficiles. Les gouvernements de La Nouvelle-Orléans critiquent les guerres d’Indochine et d’Algérie, tout en évitant une rupture diplomatique.
-
-La fédération se présente comme la preuve qu’une société francophone peut être industrielle, démocratique et multinationale sans reproduire exactement le modèle européen.
-
-Cette image est partiellement trompeuse.
-
-## Les droits civiques en Louisiane
-
-L’égalité juridique des citoyens noirs existe depuis le XIXe siècle. Dans les provinces méridionales, des administrations locales ont néanmoins instauré une ségrégation de fait dans les écoles, les quartiers et les emplois.
-
-En 1957, la Haute Cour fédérale déclare inconstitutionnelles les écoles séparées. Plusieurs gouverneurs du sud refusent d’appliquer la décision.
-
-En mai 1963, une marche de près de deux cent mille personnes traverse La Nouvelle-Orléans. Des militants noirs, créoles, syndicaux et iroquois se rassemblent devant le Palais du Pacte.
-
-La présence iroquoise donne au mouvement une force symbolique particulière. Les manifestants rappellent que l’égalité ne peut pas être réservée aux deux peuples reconnus comme fondateurs.
-
-La loi fédérale de 1964 interdit les discriminations dans l’emploi, le logement et les services publics. Son application nécessite plus d’une décennie.
-
-## Le réveil des nations
-
-À partir de 1968, une nouvelle génération de militants iroquois rejette le rôle cérémoniel attribué aux Six Nations.
-
-Ils dénoncent les écoles assimilatrices, les barrages construits sans consentement réel et les expropriations réalisées au nom de l’intérêt industriel.
-
-En 1973, des militants occupent pendant quatre mois le complexe hydroélectrique de Kaniatarowanenneh, sur le Saint-Laurent. Le gouvernement hésite à employer la force contre des citoyens dont la fédération tire une partie de sa légitimité.
-
-Les négociations aboutissent aux accords d’Onondaga de 1976 :
-
-* fermeture des derniers internats assimilateurs ;
-* reconnaissance fédérale des langues iroquoises ;
-* restitution de plusieurs territoires publics ;
-* droit de codécision sur les ressources situées dans les terres nationales ;
-* extension de la représentation fédérale à d’autres peuples autochtones associés.
-
-Ces réformes renforcent le caractère multinational de la fédération. Elles rendent aussi son fonctionnement plus complexe.
-
-## Le déclin industriel
-
-Dans les années 1970 et 1980, les industries lourdes des Grands Lacs déclinent. Détroit perd une partie de sa population. Les chantiers navals ferment. Les syndicats accusent le gouvernement de favoriser les banques de Montréal et le pétrole de Louisiane.
-
-Une fracture politique apparaît entre le nord industriel, le sud énergétique, les provinces agricoles et les nations territoriales.
-
-La Nouvelle-France reste prospère. Elle cesse de croire que la prospérité suffit à maintenir le Pacte.
+Le paradoxe final de ce transfert ne sera visible qu'un siècle plus tard : en mettant le cœur politique du pays dans le delta, la fédération a mis son cœur dans l'endroit le plus fragile de son territoire.
 
 ---
 
-# XI. 1990-2026 : la République du corridor continental
+# VII. 1914-1945 — Les guerres de l'oncle
 
-## Un État entre trois mondes
+## 1914-1918 — La sacrée inutile
 
-À la fin du XXe siècle, la Nouvelle-France se trouve au centre des échanges nord-américains.
+Quand la guerre éclate en Europe, la fédération, comme le Canada de notre histoire, est entraînée par sa métropole de cœur : la France. Mais cette France n'est plus sa métropole depuis 1804. Le débat fédéral est âpre : les Franco-Canadiens du Saint-Laurent veulent défendre la France ; les nations du Conseil rappellent qu'aucun traité ne les y oblige ; les Allemands de l'Illinois et du Wisconsin, nombreux, s'y opposent ; les Irlandais de Montréal s'y opposent aussi — pour d'autres raisons.
 
-Elle conclut une union douanière avec les États-Unis et le Mexique, tout en protégeant certains secteurs stratégiques. La Nouvelle-Orléans devient un centre financier et logistique majeur. Montréal domine l’aéronautique, les technologies médicales et l’intelligence artificielle. Détroit se reconvertit dans les transports électriques et la robotique.
+La fédération entre en guerre en 1915, après le torpillage du vapeur fédéral Montcalm. Un corps expéditionnaire de 400 000 hommes combat en Champagne et dans les Flandres, sous drapeau fédéral, intégré aux armées alliées. Les combattants des nations — des milliers de volontaires mohawks, crys et anishinaabes — servent avec une distinction qui rejaillit sur le Conseil des Nations.
 
-Le français demeure la langue de l’administration fédérale, de l’école et de la justice. L’anglais est largement employé dans le commerce. Les langues iroquoises disposent d’un statut officiel dans les territoires nationaux et dans certaines institutions fédérales.
+La conscription de 1917, votée par la Chambre après deux ans de volontariat déclinant, provoque la crise la plus grave depuis 1863 : les provinces de l'Illinois à majorité d'origine allemande refusent, les émeutes de Chicagou font des morts, et le Conseil des Nations déclare — pour la première fois — la solidarité de bloc : aucune loi de conscription ne s'appliquera aux citoyens des nations.
 
-La population se définit rarement par une origine unique. Les termes Canadien, Louisianais, Créole, Iroquois, Métis, Francophone et Néo-Français se superposent.
+Le compromis de 1918 : la conscription devient service fédéral défensif, territorial, et la fédération finance la guerre par l'impôt et le pétrole, non par la chair à canon. Elle sort de la guerre enrichie, créditrice, et avec une armée de métier de 600 000 hommes — la cinquième puissance industrielle du monde.
 
-## La crise climatique du Mississippi
+## L'entre-deux-guerres — La prospérité fédérative
 
-Le changement climatique frappe directement le cœur politique de la fédération.
+Les années 1920 sont au pays ce qu'elles sont à l'Amérique du Nord de notre histoire : le jazz monte de La Nouvelle-Orléans vers le monde, la bourse de Montréal s'enflamme, le crédit s'ouvre aux classes moyennes, les villes s'électrifient et s'équipent d'automobiles sorties des usines de Détroit.
 
-L’élévation du niveau de la mer, l’affaissement des sols, l’érosion du delta et l’intensification des ouragans menacent La Nouvelle-Orléans. Après l’ouragan Marguerite de 2017, plusieurs quartiers restent inhabitables pendant des années.
+La fédération invente sa variante : le crédit social du corridor. Les revenus pétroliers et hydrauliques, déclarés domaine commun en 1909, alimentent un fonds souverain — la Caisse des deux fleuves, héritière de la caisse royale de 1764 — qui finance retraites, écoles et hôpitaux des territoires des nations. C'est une réponse fédérale à la question que le siècle posait : que fait-on d'une richesse commune dans un pays d'égalité incomplète ? Les historiens débattront sans fin de ses résultats ; les territoires des nations, sous-financés depuis un siècle, voient leurs écoles rivaliser avec celles de Montréal en une génération.
 
-Un débat national s’ouvre sur le déplacement de la capitale.
+La crise de 1929 frappe le pays comme les autres : effondrement du commerce, chômage massif dans les villes industrielles, faillites bancaires. La réponse fédérale — les Travaux des deux fleuves, grands barrages, électrification, digues du delta, routes du Nord — est keynésienne avant l'heure, financée par la Caisse. Elle bâtit l'infrastructure du demi-siècle suivant et, avec elle, une classe politique bureaucratisée et centralisée que les provinces commenceront à détester.
 
-Montréal présente sa candidature. Détroit propose une capitale nouvelle sur les Grands Lacs. Les élus louisianais dénoncent une tentative du nord pour reprendre le pouvoir politique perdu en 1848.
+## 1939-1945 — La guerre nécessaire
 
-Les nations iroquoises refusent de soutenir un transfert tant qu’une réforme du Conseil des Nations n’est pas engagée.
+La Seconde Guerre mondiale soude la fédération comme la première l'avait déchirée.
 
-## La nouvelle question territoriale
+La chute de la France en juin 1940 provoque à Montréal et à Québec le même mouvement d'opinion que dans le Canada anglais de notre histoire — mais inversé : ici, c'est la francophonie qui se sent frappée au cœur. Le gouvernement fédéral reconnaît la France libre dès juillet 1940, accueille à Montréal l'état-major civil de la France combattante, et devient l'arsenal et la banque de la reconstitution française.
 
-Les protections foncières accordées aux nations iroquoises ont limité certaines formes de dépossession. Elles n’ont pas empêché les conflits liés aux mines, aux barrages, aux chemins de fer et aux villes.
+L'entrée en guerre suit les torpillages de 1941 et l'engagement américain. Les usines de Détroit, de Chicagou et de Windsor produisent camions, avions et navires pour tous les alliés ; les chantiers de La Nouvelle-Orléans lancent les liberty ships fédéraux ; le corps expéditionnaire fédéral débarque en Provence en août 1944 et libère l'Alsace avec la 1re armée française.
 
-Au XXIe siècle, plusieurs nations demandent que les terres fédérales non utilisées leur soient restituées. Elles réclament également un droit de veto sur les projets affectant les Grands Lacs.
+En 1945, la Fédération de Nouvelle-France est la quatrième puissance industrielle du monde, créditrice de l'Europe, membre fondateur de l'ONU — et détentrice de la bombe atomique, développée à Chalk River et au laboratoire de Grand-Bois près de Chicagou, dont l'état-major exige et obtient le contrôle national, hors de tout commandement américain.
 
-Les gouvernements provinciaux répondent que les ressources en eau appartiennent à tous les citoyens.
-
-La querelle reprend un problème présent depuis 1761 : l’égalité des individus ne détermine pas clairement la souveraineté des peuples.
-
-## La poussée populiste
-
-Dans les provinces méridionales, un mouvement appelé **Union du Mississippi** dénonce le poids du Conseil des Nations. Ses dirigeants affirment qu’une minorité de citoyens peut bloquer des décisions soutenues par la majorité de la population.
-
-Ils proposent de transformer les nations iroquoises en provinces ordinaires et d’unifier le droit foncier.
-
-Les défenseurs du Pacte répondent qu’une telle réforme détruirait le principe même de la fédération. Sans les nations, disent-ils, la Nouvelle-France ne serait plus une alliance, mais un État colonial ayant tardivement absorbé ses anciens alliés.
-
-Le débat domine les élections fédérales de 2025.
+Le Conseil de sécurité de 1945 compte six membres permanents ; le siège attribué à la France dans notre histoire est ici attribué à la Fédération de Nouvelle-France, la France libérée étant invitée à rejoindre le conseil comme septième membre l'année suivante. La diplomatie française du XXe siècle en conservera une blessure d'orgueil durable.
 
 ---
 
-# XII. État final : la Fédération de Nouvelle-France au 13 septembre 2026
+# VIII. 1945-1974 — L'État au sommet
 
-Le 13 septembre 2026, la Nouvelle-France commémore le deux cent soixante-septième anniversaire de la bataille des hauteurs de Québec.
+## Le modèle
 
-La fédération compte environ quatre-vingt-dix millions d’habitants. Elle s’étend du golfe du Saint-Laurent au golfe du Mexique par un large corridor comprenant les vallées du Saint-Laurent, des Grands Lacs, de l’Illinois et du Mississippi.
+Les Trente Glorieuses fédérales sont l'âge d'or du modèle : pétrole et hydroélectricité nationalisés ou domaniaux, banque fédérale prudente, écoles et hôpitaux de la Caisse, compagnies aériennes et maritimes d'État, protectionnisme sélectif. Le niveau de vie fédéral rejoint puis dépasse celui des États-Unis au milieu des années 1960 ; les universités de Montréal, Chicagou et La Nouvelle-Orléans attirent le monde ; le français fédéral — normalisé par l'Office de la langue commune à partir de 1962 — devient la seconde langue scientifique de l'Occident.
 
-Sa capitale demeure La Nouvelle-Orléans, malgré le débat sur son transfert.
+Le pays se donne les symboles de sa maturité : la radio et la télévision fédérales (Radio-Canada/Société radiophonique du corridor dès 1937/1952), l'assurance-maladie universelle en 1961, la retraite à 60 ans en 1966. Le baby-boom et l'immigration — italienne, grecque, portugaise, puis haïtienne et vietnamienne — remplissent les banlieues et transforment les villes.
 
-Le régime est une république parlementaire fédérale.
+## Le retour des nations
 
-La Chambre des citoyens est élue au suffrage universel. Le Conseil des Nations représente les provinces et les peuples constitutifs. Le président du Pacte exerce une autorité limitée, tandis que le gouvernement est dirigé par un premier ministre responsable devant la Chambre.
+La prospérité réveille ce que la prospérité avait endormi.
 
-La Nouvelle-France est membre permanent du Conseil de sécurité des Nations unies depuis la réforme de 1978. Elle possède une industrie nucléaire civile, une force de dissuasion limitée et l’une des principales flottes fluviales et océaniques du monde.
+Les générations scolaires des nations, formées par les accords de 1880 et la Caisse, entrent en politique fédérale. Le mouvement des années 1960 — la Renaissance haudenosaunee — exige le passage de l'égalité des individus à l'autonomie des peuples : le Conseil des Nations, disent ses leaders, n'est pas une chambre corporative mais la maison commune de souverainetés partagées.
 
-Son économie repose sur :
+La crise d'Oka de notre histoire a son équivalent fédéral : la crise de Kaniatarowanenneh de 1969, lorsqu'un projet de barrage fédéral sur le Saint-Laurent, le grand complexe hydroélectrique des Rapides-de-Cèdres, est bloqué par l'occupation mohawk des terres visées, aux côtés d'artisans montréalais et d'étudiants de Chicagou. Le gouvernement hésite à employer l'armée contre les citoyens dont la fédération tire sa légitimité fondatrice ; après six semaines, il négocie.
 
-* les technologies de Montréal ;
-* les industries de Détroit et des Grands Lacs ;
-* l’agriculture du Mississippi supérieur ;
-* l’énergie et la pétrochimie du sud ;
-* les ports de Québec et de La Nouvelle-Orléans ;
-* le contrôle des voies navigables continentales.
+Les accords de la Rivière-Mouchalée — rebaptisés ainsi du nom mohawk du Saint-Laurent — réécrivent le pacte pour le dernier tiers du siècle : codécision sur les ressources des territoires des nations, financement automatique des écoles et des services des nations par la Caisse, reconnaissance des langues des nations comme langues de travail fédérales dans les territoires, et représentation renforcée au Conseil.
 
-L’égalité juridique entre citoyens français et iroquois est pleinement reconnue. Les distinctions d’origine n’ont aucune conséquence directe sur les droits civils ou politiques.
+La réforme de 1969 consacre ce que deux siècles de pratique avaient construit : la fédération n'est pas un État français accordant des droits aux nations, mais une union de deux ordres politiques — l'un territorial et majoritaire, l'autre national et fondateur — dont aucun ne peut seul réviser le pacte.
 
-Cependant, l’égalité sociale reste incomplète.
+Les critiques y verront une machine à bloquer. Les défenseurs, la seule raison pour laquelle le pays existe encore.
 
-Les territoires iroquois sont moins riches que les grandes métropoles. Les populations noires et créoles de Basse-Louisiane restent plus exposées à la pauvreté et aux catastrophes climatiques. Les nations autochtones non signataires du pacte originel contestent encore leur statut secondaire.
+## La question noire
 
-Le gouvernement élu en 2025 repose sur une coalition fragile entre sociaux-démocrates du Saint-Laurent, écologistes iroquois, élus créoles et centristes industriels des Grands Lacs.
+L'émancipation de 1863 sans réparations laissait la Basse-Louisiane dans un régime de fait : métayage, ségrégation scolaire et urbaine de fait, discrimination d'embauche dans les raffineries. La grève des quais de 1892 avait ouvert une brèche ; le mouvement des années 1950-1960 l'élargit en conquête juridique.
 
-Il doit résoudre simultanément trois crises :
+La marche sur La Nouvelle-Orléans de 1963 — deux cent mille personnes, noires, blanches, créoles, iroquoises, derrière les syndicats, les congrégations noires et le conseil des Sœurs de la Sainte Famille — obtient la loi fédérale des droits civiques de 1964 : interdiction des discriminations dans l'emploi, le logement, les services. L'application prendra une décennie et exigera la police fédérale dans les paroisses récalcitrantes.
 
-1. protéger ou déplacer La Nouvelle-Orléans ;
-2. réformer la représentation des nations ;
-3. organiser la transition industrielle sans abandonner Détroit, Saint-Louis et les provinces pétrolières.
+Le mouvement a un accent propre que l'Amérique de notre histoire n'a pas connu : l'argument du pacte. Les militants noirs de la fédération ne réclament pas seulement l'égalité individuelle — ils la réclament au nom du principe fondateur de 1815, l'égalité des peuples fondateurs, étendue aux peuples qui ont bâti le pays : « Nous sommes le troisième peuple fondateur », déclare le révérend Théodore Chardon à la marche de 1963, « bâtis dans la cale, comptés dans la constitution, oubliés dans le pacte. »
 
-Lors des cérémonies du 13 septembre, le président du Pacte prononce un discours devant la statue de Montcalm à Québec. Derrière lui se trouvent les drapeaux provinciaux et les ceintures de wampum représentant les traités fondateurs.
+La formule entre dans le droit en 1972 : le préambule révisé du pacte reconnaît la contribution fondatrice des peuples africains et créoles de Louisiane. Reconnaissance symbolique, sans partage de souveraineté — les critiques la jugeront insuffisante ; mais elle armera juridiquement les revendications territoriales et culturelles cajunes, créoles et noires des décennies suivantes.
 
-Au même moment, à La Nouvelle-Orléans, des milliers de manifestants demandent que la capitale reste dans le delta. À Onondaga, les conseils iroquois annoncent qu’ils s’opposeront à toute réforme diminuant leur souveraineté. À Détroit, les syndicats réclament un plan massif de réindustrialisation.
+## Les femmes du pacte
 
-La fédération demeure puissante.
+La question des femmes traverse tout le siècle, et le pacte lui donne une forme singulière.
 
-Elle demeure aussi provisoire.
+Les sociétés iroquoises confèrent aux femmes — notamment aux mères de clan, gardiennes des chefferies — un pouvoir politique réel : nomination et révocation des chefs, gestion des terres des clans, voix dans les conseils de guerre. Les militantes fédérales de la fin du XIXe siècle, privées du vote dans les provinces, l'ont toujours invoqué : une fédération qui proclame l'égalité de deux peuples fondateurs ne peut pas ignorer les institutions de l'un des deux.
+
+Le suffrage fédéral est accordé aux femmes en 1918 — au terme d'une campagne de quarante ans menée conjointement par les syndicats d'ouvrières du textile montréalais, les congrégations enseignantes et la Ligue des mères de clan, qui y voit l'extension logique du pacte. La première élue, Marie Lacoste Gérin-Lajoie, juriste et pionnière du droit des femmes, siège en 1921.
+
+Mais la victoire du suffrage masque l'inachèvement du droit civil : les femmes mariées du droit français restent mineures civilement jusque dans les années 1950, et c'est le Comité du droit des femmes du Conseil des Nations — un forum mixte inventé par les déléguées iroquoises et canadiennes — qui obtient la réforme du code fédéral en 1954, en plaidant non pas l'égalité abstraite mais la compatibilité du droit civil avec « les mœurs des deux peuples fondateurs ». L'argument du pacte, encore.
+
+## La francophonie fédérative
+
+La langue du pays devient, au XXe siècle, une politique étrangère.
+
+La fédération hérite de la francophonie française et la transforme : là où la France de notre histoire porte sa langue comme un vestige d'empire, la fédération la porte comme une infrastructure — écoles, radios, universités, coopération technique, de l'Afrique de l'Ouest aux Caraïbes au Pacifique. L'Agence de la langue commune, fondée en 1970 à l'initiative fédérale avec la France, la Belgique, la Suisse, Haïti et le Maghreb, est le pendant linguistique de ce que la Caisse est au capital.
+
+Les rapports avec Paris sont ceux d'une fierté blessée des deux côtés. La France voit sa langue normalisée, orthographiée et partiellement dictée par un Office fédéral dominé par des lexicographes de Montréal et de Chicagou ; la fédération voit sa culture littéraire jugée, classée et paternalisée par des prix parisiens. Les deux capitales de la francophonie s'aiment comme une mère et une fille qui ont chacune réussi leur vie — en se rappelant mutuellement, à chaque sommet, qui a sauvé qui en 1940.
 
 ---
 
-# XIII. Les figures décisives de la branche alternative
+# IX. 1974-2001 — La puissance tranquille
+
+## Un siège au conseil
+
+La fédération des années 1970 est une puissance moyenne de premier plan : cinquième économie mondiale, membre permanent du Conseil de sécurité, dissuasion nucléaire indépendante, flotte océanique, francophonie institutionnelle dont elle est le centre de gravité — la France et le Québec fédéral y disputent le leadership amicalement.
+
+Sa politique étrangère est celle d'un petit voisin d'un géant : alliance de souplesse avec les États-Unis — jamais de traité de défense, mais des accords commerciaux, aériens et frontaliers profonds —, concertation étroite avec la France et l'Europe, non-alignement de façade, et une spécialité : les arbitrages. Deux siècles de vie entre empires ont fait du corps diplomatique fédéral le courtier attitré des conflits de voisinage, d'Haïti à l'Arctique.
+
+Le déclin industriel des années 1970-1980 frappe les Grands Lacs comme dans notre histoire : l'acier de Détroit et de Chicagou cède devant le japonais et le coréen, les chantiers navals ferment, la modernisation prend du retard. La réponse fédérale est pétrolière et financière : la Caisse diversifie ses placements mondiaux, le pétrole du delta et de l'offshore louisianais compense, la dévaluation du franc fédéral en 1983 relance les exportations. Détroit se réinvente dans l'aéronautique et l'armement ; Chicagou dans les services et les marchés à terme ; Montréal dans l'aérospatiale et l'informatique de gestion ; La Nouvelle-Orléans dans la finance du golfe.
+
+Le plein-emploi ne revient jamais vraiment dans le bassin des Grands Lacs. La carte politique du pays s'en trouve durablement fissurée : le nord industriel et syndicaliste, le sud énergétique et conservateur, les territoires des nations souverainistes, les métropoles cosmopolites.
+
+## L'Union continentale
+
+Les années 1990 apportent la question que la fédération avait toujours éludée : son marché intérieur suffit-il face aux blocs continentaux ?
+
+L'union douanière et réglementaire avec les États-Unis et le Mexique — l'Union continentale de 1994, équivalent de notre ALENA — est ratifiée après le débat le plus violent de l'histoire fédérale. Les syndicats du nord y voient la vente de l'industrie ; les nations y voient un contournement possible du pacte par les tribunaux commerciaux internationaux ; le sud y voit enfin l'accès au marché américain.
+
+L'union est signée avec un protocole que les Américains acceptent par besoin — la carte énergétique fédérale — : les droits du pacte et du tribunal des traités priment sur les dispositions commerciales, et le Conseil des Nations est partie signataire à titre de gouvernement. C'est la première fois qu'un pouvoir autochtone signe un traité commercial international comme État.
+
+Ce précédent fera école dans le monde. Il coûtera aussi à la fédération sa tranquillité : chaque arbitrage commercial, chaque pipeline contesté, chaque différend frontalier devient désormais une affaire de pacte, médiatisée, polémique, intérieure.
+
+## La culture du corridor
+
+La fédération exporte sa culture comme une puissance moyenne exporte sa culture : par la masse. Le cinéma fédéral — en français, tourné à Montréal, Chicagou et La Nouvelle-Orléans — est le deuxième cinéma mondial de langue non anglaise ; la chanson francophone du corridor domine les radios d'Europe et d'Afrique ; la littérature fédérale, de Gabrielle Roy à Patrick Chamoiseau en passant par les romans du corridor d'un certain Tremblay, nourrit les prix littéraires parisiens d'un exotisme inversé.
+
+La langue évolue. Le français fédéral, normalisé par l'Office de la langue commune, absorbe les mots du fleuve, des nations et du sud — « bayou », « atuka » (une négation mohawk passée dans la langue parlée), « makwa » (ours) — pendant que l'anglais des États frontaliers absorbe les mots français : prairie, butte, coulée, tobagan.
+
+Les mots voyageant avec les marchandises, le corridor reste ce qu'il était en 1763 : une route qui fabrique une langue commune en même temps qu'une économie.
+
+---
+
+# X. 2001-2026 — Le delta au bord de l'eau
+
+## Le siècle du climat
+
+La fédération entre le XXIe siècle avec ses forces intactes — énergie, eau, agriculture, finance — et sa vulnérabilité centrale exposée : La Nouvelle-Orléans, capitale politique de quatre millions d'habitants dans son agglomération, repose sur un delta qui s'enfonce pendant que la mer monte.
+
+L'ouragan Katrina de notre histoire a son équivalent exact : la géographie n'obéit pas aux traités. En 2005, l'ouragan Seraphine frappe la côte fédérale de plein fouet ; les digues du canal du dix-septième cèdent ; les quartiers bas de La Nouvelle-Orléans — majoritairement noirs et créoles — sont inondés pendant des semaines. Mille huit cents morts.
+
+La catastrophe, dans cette branche comme dans la nôtre, n'est pas naturelle : elle est l'effet de décennies de sous-investissement dans les digues, de chantiers de la Caisse détournés vers les grands projets du nord, et d'une administration louisianaise qui avait traité la protection du delta comme une affaire provinciale. La commission d'enquête fédérale de 2007 nomme ce que tout le monde savait : la capitale du pays était la ville la moins protégée de la fédération, et ses habitants les plus exposés étaient les descendants de ceux que l'émancipation de 1863 avait libérés sans terres.
+
+La réponse fédérale — le plan Delta, vingt ans de travaux, soixante milliards de dollars de la Caisse — sauve la ville de la prochaine décennie. Elle ne résout rien du débat ouvert : une capitale peut-elle rester dans un delta qui disparaît ?
+
+## Le pacte à l'épreuve
+
+Les années 2010 mettent le pacte sous une pression inédite.
+
+Les sables bitumineux et les pipelines du nord — pour exporter le pétrole et le bitume vers les ports du sud — traversent les territoires des nations. Le tribunal des traités, saisi, bloque plusieurs tracés ; les compagnies et les provinces productrices dénoncent un veto minoritaire sur l'économie nationale. Le mouvement Idle No More de notre histoire a son équivalent fédéral — la grande ronde de 2012-2013, occupations circulaires et pacifiques des carrefours de tout le pays — et obtient ce que notre histoire n'a pas obtenu : la loi de codécision de 2015, qui fait de l'accord des nations concernées une condition juridique, pas une consultation, pour tout projet traversant leurs territoires.
+
+La contre-réaction est politique : le parti de l'Union du Mississippi, né dans les provinces pétrolières et les banlieues exclues, fait de l'abolition du Conseil des Nations son programme — « un peuple, une chambre, un droit » — et obtient 28 % des voix aux élections de 2021. Il est contré par une coalition de tous les autres : la coalition du Pacte, social-démocrate au nord, écologiste dans les territoires, créole et civique au sud, qui gouverne depuis 2021 sous la présidence du Pacte de Margaret Diabo-Onondaqa, première femme mohawk élue à la magistrature suprême.
+
+## La Frontière volée, toujours
+
+Les relations avec les États-Unis restent structurées par la ligne de 1783.
+
+L'Amérique de cette branche, privée de l'expansion continentale, s'est construite une identité de puissance maritime et pacifique tournée vers le Pacifique et l'Atlantique — Hawaï, les Philippines de notre histoire lui échappent au profit d'une proximité anglaise, l'Alaska lui appartient comme dans la nôtre. Deux siècles de voisinage avec la fédération ont produit ce que deux siècles de voisinage produisent : une interdépendance profonde, des mariages, des chaînes de production partagées — et une mémoire politique qui n'a jamais digéré le fleuve.
+
+Le contentieux de l'eau est le nouveau champ de bataille. Les niveaux des Grands Lacs, régulés par les traités frontaliers de 1909, deviennent une arme climatique : les États américains riverains réclament des délestages pour leurs propres bassins secs ; la fédération refuse au nom des traités et du pacte ; le Conseil des Nations, gardien des eaux au nord, a son mot à dire — et l'a dit.
+
+Les trois crises du gouvernement de coalition — protéger ou déplacer la capitale, réformer la représentation des nations, financer la transition des provinces pétrolières — se sont ajouté une quatrième : l'eau des lacs, qui n'appartient à personne et que chacun réclame.
+
+---
+
+# XI. Les acteurs de la branche alternative
 
 ## Louis-Joseph de Montcalm
 
-Montcalm ne fonde pas lui-même la fédération. Il sauve la colonie militairement et comprend que sa défense exige une armée locale ainsi qu’une relation plus institutionnelle avec les peuples alliés.
+Montcalm ne fonde rien. Il survit — et sa survie change tout, négativement : dans l'histoire établie, sa mort héroïque sur les plaines d'Abraham avait fait de lui le martyr parfait d'une cause perdue. Ici, il vieillit en Languedoc, décoré et honoré, pendant que la colonie qu'il a sauvée se construit sans lui.
 
-Sa victoire lui donne une autorité immense, mais ses dernières années montrent ses limites. Aristocrate français, il reste attaché à la hiérarchie sociale et ne conçoit pas encore une véritable souveraineté partagée.
+Sa vraie contribution à la fédération est un mémoire. En 1762, avant de repartir pour la France, il écrit ses Réflexions sur la défense du Canada : il y affirme que la colonie ne peut être défendue par des bataillons européens, mais seulement par des habitants armés, des alliés payés en respect plutôt qu'en présents, et des officiers canadiens promus. Le mémoire, publié à Paris en 1765, devient le manuel de la doctrine fédérale : la petite guerre institutionnalisée.
 
-La postérité en fait un père fondateur plus égalitaire qu’il ne l’a réellement été.
+La postérité néo-française en a fait un père fondateur plus égalitaire qu'il ne fut. Ses lettres privées montrent un aristocrate méprisant le commerce, soupçonnant les Canadiens et n'aimant la guerre des bois que par profession. La statue des plaines, érigée en 1860, ne dit rien de tout cela.
 
 ## Pierre de Rigaud de Vaudreuil
 
-Vaudreuil incarne le parti colonial. Il comprend mieux que Montcalm la guerre nord-américaine, les milices canadiennes et les alliances autochtones.
+Vaudreuil est le véritable architecte. Né Canadien, ancien gouverneur de la Louisiane, il est le seul homme de l'empire français à avoir administré les deux bouts du corridor. La victoire de 1759 lui donne ce que la défaite lui avait pris dans notre histoire — l'honneur et la crédibilité — et il les investit dans l'union des deux colonies.
 
-Son conflit avec Montcalm ne disparaît pas après la victoire. Mais la nécessité les oblige à associer leurs méthodes. La doctrine militaire néo-française résulte de cette synthèse entre discipline européenne, mobilité canadienne et savoir tactique autochtone.
+Sa correspondance, conservée aux archives fédérales de Québec, montre un homme pragmatique et rusé : il ment à Versailles sur les coûts, protège les Canadiens contre les intendants véreux, flatte les nations avec un luxe que Paris lui reproche, et meurt en 1778 en laissant le pays avec une doctrine, une administration et une dette. Son neveu Louis-Philippe, officier de marine, achèvera son œuvre en faisant ratifier par Versailles le pacte de la Porte de l'Ouest.
+
+Les manuels fédéraux le rangeaient jadis parmi les grands administrateurs. Les historiens actuels le redisent autrement : le dernier grand chef d'un empire français qui réussit sa transformation en partenaire. Une rue de La Nouvelle-Orléans porte son nom ; les quais de la ville, ceux de ses neveux.
+
+## François-Gaston de Lévis
+
+Lévis est le soldat de la victoire et le premier fonctionnaire de la paix. Commandant des troupes après 1760, c'est lui qui fait ouvrir les registres de Bigot, nourrir les prisonniers à crédit et rédiger la facture des paroisses. Ses lettres à Choiseul, froides et précises, fournissent à la paix de 1763 ses arguments : la colonie tient, la conquête coûterait plus cher que la garde, le corridor est défendable à condition de payer les alliés.
+
+Il refuse en 1764 le poste de gouverneur général — « je sais commander des soldats, écrit-il, non des marchands » — et rentre en France, où il deviendra maréchal de France et l'un des rares Européens à défendre la doctrine de la petite guerre dans les académies militaires.
+
+## Tharonhiakanere et la génération des traités
+
+Tharonhiakanere, porte-parole onondaga actif dans les décennies 1780-1810, est la figure iroquoise centrale de la branche. Son nom n'apparaît dans aucune archive française avant 1784 ; les historiens ont longtemps débattu de son existence même, jusqu'à la découverte en 1968, dans les papiers d'un négociant de Détroit, d'une lettre en anglais le citant comme « le porte-parole du feu du conseil ».
+
+Son œuvre est juridique : il est le principal artisan de la conversion des pactes de la couronne en traités perpétuels, puis du pacte de 1815. Sa formule — « vous avez changé de roi, nous n'avons jamais eu d'autre roi que nos conseils » — est le fondement du refus iroquois de la souveraineté populaire française : la légitimité, pour la Ligue, ne descend pas des individus vers l'assemblée, mais des conseils vers le peuple.
+
+Il meurt en 1813, pendant la guerre, sans voir le pacte de Kahnawà:ke. Sa ceinture de condoléance, tressée pour la paix de 1815 par ses successeurs, est exposée au palais du Pacte à La Nouvelle-Orléans.
 
 ## Joseph Brant
 
-Dans cette branche, Brant ne devient pas principalement un chef loyaliste au service de la Couronne britannique. Il devient un diplomate continental.
+Le mohawk Joseph Brant, dans notre histoire chef de guerre loyaliste qui mène les guerres iroquoises pour la couronne britannique, devient ici un diplomate du corridor. Sans la conquête britannique du Canada, la Ligue ne se coupe pas en deux ; Brant, né en 1742, grandit dans une Confédération arbitrante entre deux empires — et choisit la France, non par conviction mais par calcul : le corridor offre aux Mohawks la garde des portages, une rente et un statut.
 
-Il défend l’unité de la Confédération iroquoise et utilise la rivalité entre Français, Britanniques et Américains pour obtenir une reconnaissance politique durable.
+Il dirige la délégation mohawk aux négociations de 1815 et obtient le veto du Conseil des Nations sur les lois du fleuve. Son rôle dans la défense de 1812-1813 — la garde des communications du nord — lui vaut le titre honorifique de « chef du corridor » que les Britanniques, ses anciens alliés, lui refuseront toujours.
 
-Son héritage reste discuté. Certains le considèrent comme le protecteur des Six Nations. D’autres lui reprochent d’avoir lié leur destin à un État industriel qui a progressivement réduit leur autonomie réelle.
+## Henriette Delille
 
-## Tsiokwaris
+Henriette Delille, femme libre de couleur née à La Nouvelle-Orléans en 1813, fonde en 1842 les Sœurs de la Sainte Famille — la congrégation qui éduque et soigne les pauvres noirs de la ville pendant un siècle. Dans cette branche, son œuvre est identique ; ce qui change est son écho : la fédération, qui a aboli l'esclavage en 1863, fait de sa congrégation le symbole de l'intégration civique — écoles subventionnées après 1880, reconnaissance officielle de la contribution fondatrice des peuples africains en 1972.
 
-Personnage propre à la branche alternative, Tsiokwaris est le principal architecte iroquois de l’accord d’Oswego.
+Elle meurt en 1862, un an avant l'abolition qu'elle avait rendue moralement inévitable. Sa cause de canonisation, ouverte en 1988, est la même que dans notre histoire ; dans cette branche, elle est déjà vénérable à Rome et sa ville natale est la capitale d'un pays qui se réclame d'elle.
 
-Il refuse l’idée d’une simple alliance militaire. Il exige que les engagements diplomatiques soient transformés en institutions permanentes.
+## Les anonymes de la facture
 
-Sa phrase sur la maison construite sur le chemin devient l’un des textes les plus cités de l’histoire constitutionnelle néo-française.
+La fédération célèbre ses grands hommes — Montcalm, Vaudreuil, Lévis, Brant, Delille. Son vrai fondateur est peut-être collectif : les marguilliers des paroisses de la côte de Beaupré qui, au printemps 1760, remirent au major britannique la facture des rations fournies aux prisonniers.
 
-## Aroniateka Brant
+Ce geste — une communauté qui se traite elle-même comme un sujet de droit — est devenu le mythe des origines du pays : la facture originale, une page manuscrite conservée aux archives fédérales de Québec, est exposée chaque 13 septembre à la cérémonie de la capitale.
 
-Petit-fils fictif de Joseph Brant, il commande l’armée fédérale lors de la crise sécessionniste de 1835.
-
-Son rôle illustre l’intégration des élites iroquoises au pouvoir fédéral. Il provoque également une controverse durable : un général iroquois a sauvé une fédération qui protégeait encore imparfaitement les anciens esclaves et poursuivait sa colonisation intérieure.
+Les historiens rappellent que la facture fut payée parce que la couronne britannique était piquée dans son honneur, non par reconnaissance du droit des paroisses. Le mythe, lui, retient l'essentiel : pour la première fois, des habitants du fleuve s'étaient adressés à un empire comme à un débiteur.
 
 ---
 
-# XIV. Ce que cette Nouvelle-France a gagné, perdu et déformé
+# État final — 13 septembre 2026
 
-La victoire de Québec a empêché la disparition politique de la Nouvelle-France.
+Le 13 septembre 2026, la fédération commémore le deux cent soixante-septième anniversaire de la nuit de l'anse au Foulon.
 
-Elle a préservé une société francophone en Amérique du Nord, non comme minorité enfermée dans une province conquise, mais comme centre d’un vaste État continental. Elle a empêché les États-Unis de dominer entièrement l’intérieur du continent. Elle a donné aux nations iroquoises des instruments constitutionnels qu’aucune puissance coloniale de l’époque n’était disposée à leur reconnaître spontanément.
+Elle compte quatre-vingt-quatorze millions d'habitants, du golfe du Saint-Laurent au détroit du Mississippi, répartis dans onze provinces, deux territoires fédéraux et neuf territoires des nations. Sa capitale est La Nouvelle-Orléans, protégée par les digues du plan Delta, contestée par une commission sur le transfert qui siège toujours.
 
-La fédération a construit une forme originale de souveraineté partagée. Elle a combiné le droit civil français, les assemblées parlementaires, les traités autochtones et la représentation des nations.
+Le régime est une république fédérale bicamérale : Chambre des citoyens élue à la proportionnelle ; Conseil des Nations où les onze provinces, les neuf territoires des nations et les Six Nations siègent sur un pied d'égalité, avec veto sur les matières du pacte — terres, eaux, langues, traités. Le président du Pacte, élu par le Congrès réuni, arbitre ; le premier ministre, issu de la Chambre, gouverne. Margaret Onondaqa préside ; son gouvernement de coalition Pacte-Écologie-Créole tient avec une voix de majorité.
 
-Elle a aussi industrialisé l’axe naturel reliant deux mers.
+L'économie est la sixième du monde : hydroélectricité et hydrocarbures en transition, agriculture du corridor, aéronautique de Montréal et de Détroit, finance de La Nouvelle-Orléans et de Chicagou, technologies du corridor Québec–Chicagou. La Caisse des deux fleuves, fonds souverain de 2 400 milliards de dollars, est le premier investisseur institutionnel de la francophonie et le deuxième créancier des États-Unis.
 
-Mais elle a payé cette réussite par une série de déformations.
+L'armée fédérale est professionnelle et réduite ; la dissuasion nucléaire, maintenue depuis 1945, fait l'objet du débat public le plus constant du pays ; la flotte garde les approches du Saint-Laurent et du golfe.
 
-Elle a transformé une alliance de nécessité en récit national sacré. Elle a proclamé l’égalité des Français et des Iroquois tout en tolérant l’esclavage pendant plusieurs décennies. Elle a reconnu les Six Nations tout en subordonnant d’autres peuples. Elle a protégé les citoyens iroquois tout en attaquant parfois leurs terres collectives au nom de l’égalité individuelle.
+Le français est la langue commune de l'État et de l'école ; les langues des nations sont langues coofficielles dans leurs territoires et langues de service fédérales ; l'anglais est la seconde langue de travail, non officielle — un statut que les provinces de l'est réclament de régler depuis un siècle.
 
-Son identité francophone, d’abord instrument de résistance à la conquête britannique et américaine, est devenue à certaines périodes un moyen d’assimilation.
+Les inégalités structurelles demeurent : les territoires des nations ont rattrapé leur retard scolaire mais pas économique ; la Basse-Louisiane noire et créole reste la région la plus exposée aux catastrophes climatiques et la plus pauvre des provinces historiques ; les provinces des Grands Lucs n'ont jamais remplacé les emplois industriels perdus en 1980.
 
-Son industrie a enrichi les villes, mais a exploité les mines, les forêts, les fleuves et les deltas dont dépendaient les nations fondatrices.
+Les tensions ouvertes sont au nombre de quatre : le sort de la capitale face à la montée des eaux ; la réforme du Conseil des Nations réclamée par l'Union du Mississippi et ses 28 % ; le contentieux de l'eau des Grands Lacs avec les États-Unis ; et la transition des provinces pétrolières, dont la jeunesse vote écologiste et dont les emplois dépendent du bitume.
 
-La Nouvelle-France de 2026 n’est donc ni l’empire français qui aurait survécu, ni une république autochtone, ni une version francophone des États-Unis.
+Au matin du 13 septembre, à Québec, la présidente du Pacte prononce le discours rituel devant la statue de Montcalm, sur les plaines que la bataille n'a jamais eu lieu de nommer. Derrière elle, les drapeaux des onze provinces, des neuf territoires et des Six Nations ; devant elle, la ville bombardée en 1759 et reconstruite sept fois.
 
-Elle est le résultat instable d’un marché conclu en situation de faiblesse.
+Elle termine par la formule que la fédération récite comme une énigme : « Nous avons repoussé l'ennemi du haut de nos falaises. Nous n'avons pas encore repoussé la mer. »
 
-Les Français avaient besoin de soldats, de territoires et de routes.
+À La Nouvelle-Orléans, le même jour, les quais de la Caisse débordent de manifests et de familles ; les écoles de la Sainte Famille font réciter l'histoire de Delille ; au palais du Pacte, la ceinture de wampum de 1815 est sortie de sa vitrine pour la cérémonie — deux rangs de pourpre sur fond blanc, le symbole des deux peuples qui marchent ensemble sans se confondre.
 
-Les Iroquois avaient besoin d’une frontière contre les empires et les colons.
+Et dans le delta, l'eau continue de monter, au rythme exact du siècle.
 
-Le marché a duré parce qu’aucune des deux parties n’a jamais pu complètement absorber l’autre.
+---
 
-Le soir du 13 septembre 2026, après les cérémonies de Québec, une pluie violente tombe sur La Nouvelle-Orléans. L’eau monte dans les rues basses, au pied du Palais du Pacte.
+# Conclusion — Ce que la France a gagné, perdu et déformé
 
-Dans la salle du Conseil des Nations, les délégués discutent encore du transfert de la capitale. Une ceinture de wampum datant du congrès d’Oswego est exposée derrière le siège du président.
+La France, dans cette branche, a gagné une chose que son histoire réelle lui a refusée : ne pas perdre l'Amérique.
 
-Elle représente deux lignes parallèles.
+Non qu'elle l'ait gardée : elle l'a perdue autrement — par abandon négocié, en 1804, contre une rente et un partenaire. Ce que la survie de 1759 lui a donné, c'est le temps. Le temps de sortir de la guerre de Sept Ans avec un axe économique déjà tracé, des habitants déjà habitués à se gouverner, des alliances déjà institutionnalisées. Quand la Révolution a emporté l'empire français, l'Amérique française était déjà un pays ; elle n'est pas devenue britannique, ni américaine, ni une colonie vide.
 
-Dans l’interprétation officielle, ces lignes symbolisent deux peuples avançant ensemble.
+Elle a perdu, en échange, l'empire maritime. La France de cette branche, contrainte de payer la survie canadienne par la renonciation aux Indes et aux mers, n'a pas eu la marine du XIXe siècle réel. Elle a été une puissance européenne terrestre, alliée perpétuelle et mineure de sa propre création américaine. Les historiens français du XXe siècle ont longtemps vécu ce renversement comme une amputation : la langue française, dans cette branche, est la langue d'une puissance continentale nord-américaine — et Paris n'en est pas la capitale.
 
-Les historiens rappellent qu’elles signifient aussi autre chose : deux peuples peuvent partager un fleuve sans monter dans le même bateau.
+Ce que la branche a déformé, c'est le rapport de la France à ses propres promesses. L'égalité des citoyens français et iroquois, scellée en 1815 comme une mesure de guerre, est devenue le mythe central d'un pays qui a esclavagisé jusqu'en 1863, ségrégué jusqu'en 1964, et sous-financé les écoles des nations jusqu'en 1880 — et qui, à chaque étape, a invoqué le pacte pour se réformer, et le même pacte pour résister.
 
-La Nouvelle-France a survécu parce qu’elle n’a jamais résolu cette ambiguïté.
+La leçon de la Nouvelle-France des deux fleuves n'est pas que la victoire de Montcalm aurait sauvé l'empire français. C'est qu'une défaite évitée de peu, à condition d'être payée par ceux qui la remportent, peut être le point de départ d'autre chose : un pays qui n'était prévu nulle part, né d'un corridor que personne ne contrôlait, d'une alliance que personne n'avait voulue, et d'une égalité que personne — ni Versailles, ni Londres, ni les nations elles-mêmes — n'avait prévue.
 
-Elle survivra tant qu’elle acceptera de la regarder en face.
+Deux peuples peuvent partager un fleuve sans monter dans le même bateau, dit la ceinture de wampum.
+
+Deux cent soixante-sept ans après la nuit de l'anse au Foulon, la fédération tient encore les deux rives de cette ambiguïté — et c'est probablement ce qui la tient.

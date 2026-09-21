@@ -1,0 +1,12 @@
+schema_version: 1
+slug: francois-gaston-de-levis
+nom: François Gaston de Lévis
+fictif: false
+nom_de_tri: Lévis, François Gaston de
+qualite: Commandant des troupes françaises en Nouvelle-France
+naissance: '1719-08-20'
+mort: '1787-11-20'
+credit_portrait: Peintre anonyme du XVIIIe siècle, CC BY-SA 4.0, via Wikimedia Commons.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Gaston_de_L%C3%A9vis
+  wikidata: Q560639

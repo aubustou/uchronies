@@ -1,0 +1,12 @@
+schema_version: 1
+slug: joseph-brant
+nom: Joseph Brant
+fictif: false
+nom_de_tri: Brant, Joseph
+qualite: Chef de guerre et diplomate mohawk
+naissance: '1742'
+mort: '1807-11-24'
+credit_portrait: George Romney, domaine public, via Wikimedia Commons.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Joseph_Brant
+  wikidata: Q505146
