@@ -3,9 +3,11 @@ numero: '129'
 slug: les-dieux-deviennent-des-esprits-territoriaux
 titre: Les dieux deviennent des esprits territoriaux
 resume: >-
-  Le 27 février 380, Théodose interdit le culte des dieux locaux sans abolir
-  leurs puissances territoriales, dont les noms deviennent le support ambigu
-  de droits sur l’eau et les bois.
+  Le 27 février 380, Théodose joint à l'édit Cunctos populos une instruction
+  fictive : les puissances jadis vénérées deviennent des créatures attachées
+  à un lieu, privées de culte mais capables de fonder des obligations
+  d'entretien et d'usage, que gardiens, notables puis l'État s'approprient
+  jusqu'à la Révolution.
 date_divergence: '0380-02-27'
 precision_date: jour
 source_idee:
@@ -24,13 +26,14 @@ lieux_divergence:
     longitude: 22.9444
 publication:
   format: scenario
-  statut: a_revoir
+  statut: publie
   niveau_editorial: atelier
+  date_revision: '2026-09-21'
 classement:
   classe: I
   periode: Antiquité
-  plausibilite: fantastique
-  echelle: europeenne
+  plausibilite: speculative
+  echelle: francaise
   dominantes:
     - religieuse
     - institutionnelle
@@ -42,6 +45,33 @@ classement:
 entites:
   personnages:
     - theodose-ier
+    - marcien
+    - ambroise-de-milan
+  personnages_libres:
+    - Flavius Severianus
+    - Lucius Volcatius Priscus
+    - Lucius Aemilius Marcellinus
+    - Victorina
+    - Aper
+    - Adalric
+    - Gundrada
+    - Odon
+    - Guillaume de Corbeil
+    - Perrin
+    - Samuel fils de Baruch
+    - Hugues de Vitteaux
+    - Jeannette
+    - Étienne Veyrat
+    - Pierre Cabanel
+    - Jacques Bérard
+    - Edmée Guérin
+    - Jean-Baptiste Aubanel
+    - Anselme
+    - Denis Charpin
+    - Péronne Vachet
+    - Antoine Baudran
+    - Joseph Nollent
+    - Antoinette Sérannes
 editorial:
   question_centrale: >-
     Que gagne et que perd un lieu lorsque l’État ne peut le protéger qu’en le
@@ -55,17 +85,7 @@ editorial:
     qui peuvent les certifier, les taxer, les borner ou les effacer.
   motifs:
     - idee-devenue-institution
-revision:
-  categorie: developpement
-  priorites:
-    - >-
-      Écrire l’état final et la conclusion prévus par le plan du corpus, afin
-      de conduire la chaîne causale au-delà de 1730.
-  problemes:
-    - >-
-      Le scénario s’interrompt après le chapitre X, sans section « État final »
-      ni conclusion qui synthétise ce que cette France a gagné, perdu et
-      déformé.
+    - gardiens-de-continuite
 relations:
   variantes: []
   scenarios_apparentes: []
