@@ -1,28 +1,28 @@
 # Jaquette — Les essais nucléaires de 1995 tournent à la catastrophe
 
-Statut : `jaquette.png` créée par synthèse procédurale (Python + Pillow), faute
-d'outil de génération d'images disponible lors de la reprise. Image originale,
-sans texte, sans logo, sans signature.
+Statut : `jaquette.png` est une illustration originale générée par un outil de
+synthèse d'images (ChatGPT Image), fournie par l'éditeur en remplacement de la
+première version procédurale. Elle ne porte ni texte, ni logo, ni signature.
 
 ## Description
 
-Vue aérienne oblique d'un atoll du Pacifique au crépuscule, format portrait
-2:3 (1024 × 1536). Ciel crépusculaire rose et indigo dans le tiers supérieur ;
-mer profonde bleu-vert occupant le reste ; couronne récifale sableuse inclinée
-en bas-droite, ceinte d'écume, portant quelques motu végétalisés et des
-installations discrètes (piste, hangars pâles, ponton). La couronne est
-entamée au nord-ouest par une brèche sombre d'où s'échappe un panache turbide
-vers le large. Lumière rasante chaude venant du haut-gauche, ombres froides
-en bas-droite, grain pictural léger.
+Atoll du Pacifique vu de haut, format portrait 2:3 (1024 × 1536). Océan
+profond bleu nuit dominant la composition ; couronne récifale et lagon cyan
+au centre, travail d'écume sur le récif ; lueur crépusculaire chaude — rouge
+et orange — dans le coin supérieur gauche, avec un point lumineux vif au
+large. La lumière rasante et la masse sombre de la mer donnent à l'atoll
+l'échelle d'un point fragile perdu dans l'immensité du Pacifique.
 
 La composition illustre la divergence du scénario : un atoll d'expérimentation
-dont le récif, rompu par un tir souterrain, relâche ses eaux vers l'océan.
+minuscule à la surface de l'océan, dont le récif rompu suffit à engager la
+responsabilité d'une puissance continentale.
 
-## Script
+## Historique
 
-Le script de génération est `jaquette_1012.py` (graine fixée, déterministe).
-Il pourra être remplacé par une illustration picturale générée lorsque l'outil
-intégré imagegen sera de nouveau accessible ; le prompt prévu serait alors :
+Une première jaquette, produite par synthèse procédurale (Python + Pillow,
+script `jaquette_1012.py`, graine fixée) faute d'outil de génération d'images
+lors de la reprise, a été remplacée par cette illustration générée. Le prompt
+utilisé pour la version procédurale servait de référence :
 
 > Use case: illustration-story. Jaquette originale d'uchronie française,
 > portrait 2:3, 1024 × 1536. Illustration peinte détaillée, réaliste et sobre.
