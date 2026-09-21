@@ -464,7 +464,7 @@ ce tableau est refusé par `uchronies-verifier`.
 | `numero` | oui | chiffres | Numéro unique ; la centaine correspond à la classe. |
 | `slug` | oui | minuscules et tirets | Identifiant éditorial, cible des relations. Les URL restent `<classe>-<numero>`. |
 | `titre` | oui | texte | Titre affiché. |
-| `resume` | oui | texte | Divergence et conséquence principale, en une ou deux phrases. |
+| `resume` | oui | texte, 400 caractères maximum | Divergence et conséquence principale, en une ou deux phrases. |
 | `date_divergence` | oui | année signée (jusqu’à cinq chiffres), `AAAA-MM`, `AAAA-MM-JJ` | Alimente la frise, les filtres de période et la date affichée. |
 | `precision_date` | oui | `annee`, `mois`, `jour` | Doit correspondre à la précision réelle de `date_divergence`. |
 | `source_idee` | oui | bloc | Origine de l'idée. |

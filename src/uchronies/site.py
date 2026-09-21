@@ -514,6 +514,7 @@ def message_erreur_schema(erreur: jsonschema.ValidationError) -> str:
         "enum": "valeur non autorisée",
         "minItems": "liste trop courte",
         "minLength": "texte vide",
+        "maxLength": "texte trop long",
         "minimum": "valeur inférieure au minimum",
         "pattern": "format invalide",
         "required": "champ requis",

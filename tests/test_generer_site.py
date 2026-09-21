@@ -1388,6 +1388,25 @@ liens:
         with self.assertRaisesRegex(ValueError, "classement.echelle"):
             verifie_fiche(metadata, Path("fiche.yaml"))
 
+    def test_la_validation_limite_le_resume_a_400_caracteres(self) -> None:
+        """Le résumé reste assez court pour les aperçus du site."""
+        metadata = {
+            "schema_version": 2,
+            "numero": "999",
+            "slug": "fiche-de-test",
+            "titre": "Fiche de test",
+            "resume": "x" * 401,
+            "date_divergence": "2026",
+            "precision_date": "annee",
+            "source_idee": {"type": "originale", "auteur": "moi"},
+            "publication": {"format": "premisse", "statut": "publie", "niveau_editorial": "atelier"},
+            "classement": {"classe": "I"},
+            "relations": {"variantes": [], "scenarios_apparentes": []},
+        }
+
+        with self.assertRaisesRegex(ValueError, "resume: texte trop long"):
+            verifie_fiche(metadata, Path("fiche.yaml"))
+
     def test_la_validation_rejette_un_support_d_inspiration_inconnu(self) -> None:
         """Le type de média d'une inspiration reste dans le vocabulaire documenté."""
         metadata = {
