@@ -1,0 +1,11 @@
+schema_version: 1
+slug: theobald-lieb
+nom: Theobald Lieb
+fictif: false
+nom_de_tri: Lieb, Theobald
+qualite: Général allemand, chef du détachement de corps B dans la poche de Tcherkassy
+naissance: '1889-11-25'
+mort: '1981-03-20'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Theobald_Lieb
+  wikidata: Q3523636

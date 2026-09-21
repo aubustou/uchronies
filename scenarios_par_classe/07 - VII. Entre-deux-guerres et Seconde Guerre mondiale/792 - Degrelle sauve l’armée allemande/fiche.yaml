@@ -3,74 +3,75 @@ numero: '792'
 slug: degrelle-sauve-larmee-allemande
 titre: Degrelle sauve l’armée allemande
 resume: >-
-  En février 1944, à Tcherkassy, une initiative de Léon Degrelle maintient un
-  passage ouvert et permet à plusieurs milliers d’Allemands de sortir de la
-  poche. La réussite tactique ne change pas la guerre, mais fournit au proscrit
-  de Malaga la vérité sur laquelle bâtir tous ses mensonges.
-date_divergence: '1944-02'
-precision_date: mois
+  Dans la nuit du 16 au 17 février 1944, Léon Degrelle engage la brigade SS
+  Wallonie sur un passage mal tenu du dispositif soviétique et maintient
+  ouvert un axe de sortie de la poche de Korsun-Tcherkassy : plusieurs
+  milliers d’hommes supplémentaires en réchappent. La défaite du Reich
+  n’en change pas d’un jour, mais l’exploit, attesté par les archives,
+  devient le socle véridique de cinquante ans de légendes.
+date_divergence: '1944-02-16'
+precision_date: jour
 lieux_divergence:
-  - nom: Poche de Tcherkassy, Ukraine
-    latitude: 49.0900
-    longitude: 31.2500
+  - nom: Novo-Buda, poche de Korsun-Tcherkassy, Ukraine
+    latitude: 49.3051
+    longitude: 31.0402
 source_idee:
   type: originale
   auteur: moi
 entites:
   personnages:
     - leon-degrelle
-editorial:
-  motifs: []
+    - adolf-hitler
+    - theobald-lieb
+  personnages_libres:
+    - Fernand Kramer
+    - Lucien Lippert
+  organisations:
+    - Brigade SS Wallonie
 premisse_complete: |-
-  Février 1944. La poche de Korsun-Tcherkassy se referme sur plusieurs dizaines
-  de milliers de soldats allemands. Parmi eux se trouve la brigade SS Wallonie,
-  déjà très éprouvée par les combats.
+  Nuit du 16 au 17 février 1944. Les colonnes encerclées de la poche de
+  Korsun-Tcherkassy s’ébranlent dans la neige vers Lissyanka, sans savoir que
+  la cote 239 est toujours tenue par les Soviétiques. La brigade SS Wallonie,
+  réduite à quelque mille deux cents hommes, doit couvrir un flanc.
 
-  Lors de la tentative de percée, une reconnaissance wallonne découvre un passage
-  insuffisamment tenu dans le dispositif soviétique, à proximité de l’un des axes
-  permettant de rejoindre les forces allemandes venues de l’extérieur. Léon
-  Degrelle prend alors une initiative risquée : au lieu de suivre strictement le
-  mouvement général, il engage les survivants de la brigade sur cette position et
-  ordonne de la tenir.
+  Vers 22 heures, le groupe de reconnaissance du brigade revient d’avant avec
+  une information inattendue : le dispositif soviétique au nord-est de
+  Novo-Buda n’est tenu que par une compagnie épuisée, et un couloir presque
+  vide d’infanterie mène vers la route de Lissyanka. Léon Degrelle, qui a
+  repris le commandement de la brigade après la mort de Lucien Lippert quatre
+  jours plus tôt, prend une initiative que rien ne lui demandait : au lieu de
+  suivre le mouvement général, il engage ses survivants sur le carrefour de
+  Novo-Buda, s’y fortifie en hérisson et fait prévenir la division Wiking
+  qu’il tient un axe de sortie.
 
-  Le pari réussit.
+  Le pari réussit. Pendant les heures décisives du 17 février, les Wallons
+  brisent les contre-attaques hâtives de la 5e armée blindée de la garde et
+  gardent le couloir ouvert : plusieurs milliers d’hommes — les estimations
+  iront de 4 000 à 9 000, la fourchette solide entre 5 000 et 7 000 — sortent
+  de la poche par Novo-Buda, dont des cadres et des blessés transportables
+  perdus dans l’histoire réelle. Le général Lieb l’écrit le soir même dans
+  son journal de guerre ; le rapport du IIIe corps blindé le chiffre le 29
+  février.
 
-  Pendant plusieurs heures, les Wallons empêchent les Soviétiques de refermer le
-  passage. Des unités allemandes désorganisées parviennent à se regrouper autour
-  de leur position, puis à rejoindre les éléments blindés lancés à leur rencontre.
-  Plusieurs milliers d’hommes supplémentaires échappent ainsi à l’encerclement,
-  ainsi qu’une partie des cadres et des blessés qui auraient normalement été
-  perdus.
+  La bataille reste une défaite stratégique allemande : Stemmermann est mort,
+  les six divisions sont broyées, l’Armée rouge poursuit son avance en
+  Ukraine et le cours de la guerre ne change pas.
 
-  La bataille reste une défaite stratégique allemande. L’Armée rouge poursuit son
-  avance en Ukraine et le cours général de la guerre n’est pas modifié.
+  Mais Tcherkassy possède désormais un héros parfaitement identifiable, et
+  pour la première fois, l’essentiel de la légende est vrai. La propagande du
+  Reich fait de la brigade Wallonie l’unité qui a sauvé les rescapés de la
+  poche ; Hitler reçoit et décore Degrelle à Rastenburg le 20 février ; les
+  archives, un jour, confirmeront l’exploit à regret.
 
-  Mais Tcherkassy possède désormais un héros parfaitement identifiable.
-
-  La propagande allemande fait de la brigade Wallonie l’unité qui a sauvé les
-  rescapés de la poche. Degrelle est reçu par Hitler, décoré et présenté dans
-  toute l’Europe occupée comme l’exemple du volontaire européen ayant, à la tête
-  de quelques centaines d’hommes, sauvé des milliers de soldats allemands.
-
-  Pour une fois, l’essentiel de l’histoire est vrai.
-
-  Après 1945, réfugié en Espagne, Degrelle consacre le reste de son existence à
-  raconter comment il a sauvé l’armée allemande à Tcherkassy.
-
-  Les historiens sont contraints de lui donner raison.
-
-  C’est précisément là que les ennuis commencent.
-
-  Cette vérité authentifiée par les archives devient le socle sur lequel Degrelle
-  peut bâtir toutes les autres : l’admiration supposée des généraux allemands, sa
-  proximité avec Hitler, les responsabilités qui lui auraient été promises dans
-  l’Europe nouvelle et les armées qu’on aurait voulu lui confier.
-
-  Chaque fois qu’on tente de démonter l’une de ses histoires, Degrelle peut
-  répondre : « Vous ne me croyiez pas non plus lorsque je disais avoir sauvé
-  Tcherkassy. »
-
-  Et cette fois, il dispose des documents pour le prouver.
+  Après 1945, réfugié en Espagne, Degrelle consacre le reste de son
+  existence à raconter comment il a sauvé l’armée allemande à Tcherkassy —
+  et les historiens sont contraints de lui donner raison. C’est précisément
+  là que les ennuis commencent : cette vérité authentifiée devient le socle
+  sur lequel bâtir toutes les autres — l’admiration supposée des généraux,
+  la proximité unique avec Hitler, les armées qu’on aurait voulu lui
+  confier. Chaque fois qu’on démonte l’une de ses histoires, il répond :
+  « Vous ne me croyiez pas non plus lorsque je disais avoir sauvé
+  Tcherkassy. » Et cette fois, il dispose du classeur pour le prouver.
 notes_conception: |-
   La bataille doit rester une victoire tactique spectaculaire enchâssée dans une
   défaite stratégique intacte. Quelques milliers, éventuellement une dizaine de
@@ -121,3 +122,19 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Que devient un mensonge érigé sur un fait authentique que plus personne
+    ne peut contester ?
+  singularite: >-
+    L’uchronie n’offre pas à Degrelle une victoire de plus, mais une preuve :
+    le seul collabo décoré par Hitler dont l’exploit, attesté par les archives
+    ennemies puis par les historiens, reste indémontrable à démolir.
+  conflit_structurant: >-
+    La vérité factuelle du sauvetage rend crédible tout ce qui l’entoure :
+    chaque légende démontée peut être défendue par renvoi au fait vrai, et
+    les historiens doivent trier dans une même bouche le vérifiable et
+    l’affabulation.
+  motifs:
+    - victoire-empoisonnee
+    - homme-providentiel
