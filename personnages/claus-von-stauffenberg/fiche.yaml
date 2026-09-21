@@ -1,0 +1,12 @@
+schema_version: 1
+slug: claus-von-stauffenberg
+nom: Claus von Stauffenberg
+fictif: false
+nom_de_tri: Stauffenberg, Claus von
+qualite: Officier allemand, organisateur de l’attentat du 20 juillet 1944
+naissance: '1907-11-15'
+mort: '1944-07-21'
+alias:
+- Claus Schenk Graf von Stauffenberg
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Claus_von_Stauffenberg

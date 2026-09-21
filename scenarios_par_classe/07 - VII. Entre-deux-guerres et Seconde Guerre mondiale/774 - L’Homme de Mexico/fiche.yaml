@@ -32,9 +32,9 @@ notes_conception: |-
 entites:
   personnages:
     - charles-de-gaulle
+    - rene-cassin
   personnages_libres:
     - Lázaro Cárdenas
-    - René Cassin
 publication:
   format: premisse
   statut: a_developper

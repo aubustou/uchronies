@@ -1,0 +1,11 @@
+schema_version: 1
+slug: rene-cassin
+nom: René Cassin
+fictif: false
+nom_de_tri: Cassin, René
+qualite: Juriste français, résistant et défenseur des droits humains
+naissance: '1887-10-05'
+mort: '1976-02-20'
+alias: []
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/René_Cassin

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: emile-muselier
+nom: Émile Muselier
+fictif: false
+nom_de_tri: Muselier, Émile
+qualite: Amiral français, organisateur des Forces navales françaises libres
+naissance: '1882-04-17'
+mort: '1965-09-02'
+alias:
+- Émile Henry Muselier
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Émile_Muselier

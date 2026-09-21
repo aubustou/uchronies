@@ -1,0 +1,12 @@
+schema_version: 1
+slug: carl-friedrich-goerdeler
+nom: Carl Friedrich Goerdeler
+fictif: false
+nom_de_tri: Goerdeler, Carl Friedrich
+qualite: Ancien maire de Leipzig, figure civile conservatrice de la résistance allemande
+naissance: '1884-07-31'
+mort: '1945-02-02'
+alias:
+- Carl Goerdeler
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Carl_Friedrich_Goerdeler

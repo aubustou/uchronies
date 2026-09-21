@@ -1,0 +1,11 @@
+schema_version: 1
+slug: rene-coty
+nom: René Coty
+fictif: false
+nom_de_tri: Coty, René
+qualite: Homme d’État français, président de la République de 1954 à 1959
+naissance: '1882-03-20'
+mort: '1962-11-22'
+alias: []
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/René_Coty

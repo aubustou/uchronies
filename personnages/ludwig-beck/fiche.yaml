@@ -1,0 +1,11 @@
+schema_version: 1
+slug: ludwig-beck
+nom: Ludwig Beck
+fictif: false
+nom_de_tri: Beck, Ludwig
+qualite: Général allemand, ancien chef d’état-major et conjuré du 20 juillet 1944
+naissance: '1880-06-29'
+mort: '1944-07-20'
+alias: []
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ludwig_Beck
