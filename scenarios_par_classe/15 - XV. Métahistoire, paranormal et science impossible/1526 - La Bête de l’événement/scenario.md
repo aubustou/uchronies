@@ -895,12 +895,10 @@ La doctrine française, formalisée en 2029 sous le nom de doctrine Hersant, tie
 prohibitions, enseignées à chaque nouvel agent de l’Antenne comme on enseigne le maniement d’une
 arme :
 
-- Ne jamais publier une date, un tableau ou une correspondance tant que la question de la boucle
-  n’est pas tranchée. - Ne jamais entreprendre une action opérationnelle dont le seul motif est une
-  correspondance : le motif doit rester humanitaire, militaire ou policier, et être justifiable sans
-  le dossier. - Ne jamais détruire un document du dossier : la mémoire est la seule richesse du
-  service, et le mécanisme, s’il utilise les textes disponibles, doit aussi rencontrer les nôtres. -
-  Ne jamais parler du dossier à un tiers sans autorisation, pas même pour le démentir.
+- Ne jamais publier une date, un tableau ou une correspondance tant que la question de la boucle n’est pas tranchée.
+- Ne jamais entreprendre une action opérationnelle dont le seul motif est une correspondance : le motif doit rester humanitaire, militaire ou policier, et être justifiable sans le dossier.
+- Ne jamais détruire un document du dossier : la mémoire est la seule richesse du service, et le mécanisme, s’il utilise les textes disponibles, doit aussi rencontrer les nôtres.
+- Ne jamais parler du dossier à un tiers sans autorisation, pas même pour le démentir.
 
 La troisième prohibition est la plus discutée. Elle repose sur l’hypothèse la plus vertigineuse du
 dossier : si le mécanisme se nourrit de textes disponibles, alors les archives du service — notes,
