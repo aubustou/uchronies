@@ -22,7 +22,7 @@ Personne, jusqu’au dernier jour couvert par ce dossier, n’a su trancher. Plu
 carrière, leur paix ou leur vie.
 
 La France y occupe une place qu’elle n’a pas choisie et qu’elle ne sait pas quitter. Elle la tient
-d’un hasard de rhétorique, de deux siècles et demi de cahiers mal tenus dans le Forez, et d’un
+d’un hasard de rhétorique, de deux siècles de cahiers mal tenus dans l’Est parisien, et d’un
 conservatoire de manuscrits grecs qui se trouvait être à Paris. Ce dossier reconstitue, année par
 année, comment une administration laïque est devenue le greffier d’un procès dont elle ignore le
 tribunal.
@@ -42,8 +42,11 @@ Le mouvement convulsionnaire est également réel. Entre 1727 et 1732, autour de
 François de Pâris au cimetière Saint-Médard de Paris, des fidèles jansénistes sont pris de
 convulsions que les médecins du temps ne savent pas réduire ; les autorités ferment le cimetière en
 1732, et le quatrain « De par le roi, défense à Dieu / De faire miracle en ce lieu » fixe la mémoire
-populaire de la répression. Le mouvement essaime ensuite, notamment dans le Forez à partir des
-années 1770, où des paroisses jansénistes entretiennent le culte discret du diacre. La liste des
+populaire de la répression. Le mouvement essaime ensuite et se prolonge en groupes prophétiques :
+aux Fareins, dans l’Ain, autour du curé Bonjour et de son frère ; après la Révolution, la
+prophétesse Sœur Élisée prêche à Paris jusqu’en 1805, et la Bibliothèque municipale de Lyon
+conserve encore le fonds fareiniste — mss 6455 à 6623 —, dont les dix-huit mille pages de ses
+discours. La liste des
 papes attribuée à saint Malachie, réelle elle aussi, paraît pour la première fois en 1595 dans le
 Lignum Vitæ du bénédictin Arnold Wion ; le jésuite Claude-François Ménestrier publie dès 1689 une
 réfutation, et l’essentiel de l’historiographie moderne tient le texte pour un faux de la fin du
@@ -64,8 +67,12 @@ saoudiennes d’Abqaïq.
 
 Tout ce qui suit la ligne du 14 avril 2020 appartient en revanche à la branche uchronique : la
 formule de la Bête, la cellule de l’Élysée, les cahiers de la Famille, la campagne de drones de
-2027, le séisme de Marmara et la monnaie décrite au chapitre VIII n’existent que dans ce récit. Les
-personnages fictifs y portent des noms qui n’appartiennent à aucune personne réelle.
+2026, le séisme de Marmara et la monnaie décrite au chapitre VIII n’existent que dans ce récit. La
+Famille, elle, existe bel et bien — communauté réelle issue du convulsionnisme, fondée en 1819,
+implantée dans l’Est parisien — mais rien de ce que la branche lui prête (ses cahiers
+prophétiques, leur saisie, leur mise au jour par la recherche) n’a de réalité : la communauté
+réelle n’a jamais été inquiétée pour ses papiers. Les personnages fictifs y portent des noms qui
+n’appartiennent à aucune personne réelle.
 
 # I. Le point de divergence — 14 avril 2020, salon doré de l’Élysée
 
@@ -404,29 +411,28 @@ récit.
 
 ## La Famille
 
-La communauté n’a pas d’autre nom. Elle est née au XVIIIe siècle de la veine convulsionnaire du
-Forez, cette dissidence janséniste qui entretint le culte du diacre Pâris bien après la fermeture du
-cimetière Saint-Médard. Ses fondateurs, dans les années 1770, sont des « secouristes » : des laïcs
-qui pratiquent sur les frères et sœurs les « grands secours » de l’époque — faradisation,
-étouffements contrôlés, crucifiements volontaires — non pour guérir, mais pour « tenir la création
-en souffrance » jusqu’à la fin des temps, dont ils calculent l’imminence par des computs
-apocalyptiques hérités du jansénisme radical. La Révolution disperse les premiers groupes ; le
-mouvement se reconstitue en Loire et dans le nord de l’Ardèche, au rythme des persécutions et des
-déceptions. Au XIXe siècle, la Famille renonce aux convulsions physiques mais conserve les cahiers :
-chaque génération recopie, annote et transmet un corpus de prophéties reçues, surtout des notes
-prises pendant les crises de 1789, 1848 et 1870, dont le sens ne sera, disent les cahiers, « donné
-qu’à la fin ».
+La communauté existe, et elle n’a pas d’autre nom. « La Famille », c’est ainsi que la désignent
+ceux-là mêmes qui en sortent. Elle descend en ligne directe des convulsionnaires parisiens : après
+la fermeture du cimetière Saint-Médard, le mouvement se prolonge aux Fareins, dans l’Ain, autour du
+curé Bonjour ; la prophétesse parisienne Sœur Élisée prolonge la prédication jusqu’en 1805. De ces groupes
+issus du jansénisme radical — port-royalisme, figurisme, attente du millénium —, une communauté
+familiale se constitue à la fin de l’année 1819, quand les familles Thibout et Havet
+rapprochent leurs enfants. À la fin du XIXe siècle, « Mon Oncle Auguste » referme le groupe sur
+lui-même : huit lignages, plus de mariages au-dehors, plus de prosélytisme. On n’y entre plus que
+par la naissance. La Famille vit matériellement dans la société française — elle est
+essentiellement implantée dans l’Est parisien et sa proche banlieue — tout en entretenant avec
+elle une frontière religieuse et familiale forte ; les gens du dehors sont la « gentilité », le
+monde extérieur un péril spirituel. Le « secret », dans son vocabulaire, désigne les desseins de
+Dieu sur l’avenir du monde.
 
-Au XXe siècle, la Famille se réduit à quelques centaines de membres, réfugiés dans des bourgades
-autour de Saint-Étienne et d’Annonay. Elle n’a jamais fait parler d’elle : pas de crimes, pas de
-leaders médiatiques, pas de biens confisqués. La Miviludes la connaît comme « groupe convulsionnaire
-historique, inactif », un dossier de deux pages. En 1988, une inspection académique signale que les
-enfants de la Famille sont scolarisés normalement ; en 2003, un mémoire d’ethnologie lyonnais leur
-consacre quarante pages au titre de « conservation de documents dévotionnels ». Ils tiennent un
-atelier de reliure à Saint-Chamond, vivent de la restauration de livres anciens, et entretiennent,
-dans trois maisons de la Loire et de l’Ardèche, leurs archives : des cahiers manuscrits, recopiés à
-chaque génération avec des variantes, des lacunes et des erreurs que personne n’a jamais cherché à
-corriger.
+Elle n’a jamais fait parler d’elle jusqu’en 2020 : pas de crimes, pas de gourou, pas de biens
+confisqués. La Miviludes la connaît depuis son rapport de 2021 — quelques centaines à
+quatre mille membres, endogamie surveillée, « potentielles atteintes aux droits des individus » en
+matière de santé, d’éducation, d’autonomie et de sortie du groupe. En 1960, une dissidence avait
+tenté un kibboutz à Pardailhan, dans l’Hérault ; l’expérience avait échoué en trois ans. La
+communauté reste ce qu’elle a toujours été : fermée, discrète, sans prosélytisme, occupée à
+recopier à la main ses cantiques et ses textes dévotionnels — la Lettre de mon père, datée de
+1742, s’y transmet par cœur et par copie.
 
 Ce que les services français viennent y chercher en 2025, ils ne le savent pas encore eux-mêmes.
 
@@ -436,18 +442,33 @@ L’origine de la perquisition est modeste. Le Veilleur du soir, dont l’anonym
 parquet de Paris, est identifié en février 2025 : un retraité de l’imprimerie nationale, né en 1953,
 sans lien avec aucun groupe, qui tient sa chronique depuis une maison de retraite de Blois. Il n’est
 poursuivi pour rien. Mais ses notes, saisies, contiennent une référence précise : en 2019, il écrit
-avoir reçu d’un correspondant de la Loire « des feuillets du dernier temps, copiés dans une maison
-qui attend la Bête ». Les enquêteurs remontent le courrier. La maison qui attend la Bête est
-l’atelier de reliure de Saint-Chamond.
+avoir reçu d’un correspondant de l’Est parisien « des feuillets du dernier temps, copiés dans une
+maison qui attend la Bête ». Les enquêteurs remontent le courrier. La maison qui attend la Bête est
+une maison de la rue de Montreuil.
 
-Les échanges qui suivent, entre la DGSI, le parquet national antiterroriste et la cellule de la rue
-de l’Université, durent tout l’été 2025, et ils sont électriques. La Famille n’a rien commis
-d’illégal ; ses archives sont des papiers privés ; aucun texte de loi ne permet d’en prendre
-connaissance. La solution est administrative et dérisoire : les cahiers sont classés au titre des
-archives historiques, en tant que « documents d’intérêt patrimonial », et une mission de catalogage
-est diligentée, avec l’accord des doyens de la Famille, qui y voient l’occasion de faire reconnaître
-la valeur de leurs copies. Trois fonctionnaires et deux universitaires passent l’automne 2025 à
-numéroter 1 427 cahiers.
+La Famille, pour la cellule comme pour le parquet, n’est pas une inconnue : l’enquête du
+Parisien de juin 2020, les livres de 2021, l’étude de Jean-Pierre Chantin en 2022 et le rapport
+Miviludes de 2021 l’ont rendue publique. Un à trois mille personnes dans l’Est parisien, huit
+lignages, des dérives sectaires surveillées mais jamais poursuivies, des « inspirés » dont les
+exhortations ne sortent pas du cercle familial. Ce que le public sait moins bien, et ce que la
+cellule relit tout l’été, ce sont les archives : à la Bibliothèque municipale de Lyon, le fonds
+fareiniste — dix-huit mille pages des discours de Sœur Élisée, mss 6455 à 6623 — a été déposé,
+étudié, transcrit ; rien n’y annonce la fin du monde pour notre époque. Les papiers de la Famille,
+eux, n’ont jamais quitté les maisons.
+
+La Famille est donc, en 2025, une communauté réelle, discrète, identifiée — surveillée sans être
+poursuivie. La perquisition de l’été 2025 n’a rien d’une découverte. Elle a la forme d’un
+contremploi.
+
+Les échanges qui suivent, entre la DGSI, le parquet national antiterroriste et la cellule de la
+rue de l’Université, durent tout l’été, et ils sont électriques. La Famille n’a rien commis
+d’illégal ; ses papiers sont des papiers privés ; aucun texte de loi ne permet d’en prendre
+connaissance. La solution est administrative et dérisoire : un classement au titre des archives
+historiques, une mission de « catalogage du patrimoine écrit » diligentée avec l’accord des chefs
+de lignage — qui y voient l’occasion de faire reconnaître la valeur de leurs copies —, trois
+fonctionnaires et deux universitaires passant l’automne 2025 à numéroter 1 427 cahiers dans une
+maison close de la rue de Montreuil — la rue même où, selon la tradition du groupe, Élie aurait
+laissé son avant-garde en attendant la fin des temps.
 
 Le trésor, s’il en est un, est décevant d’abord. Les cahiers prophétiques de la Famille sont ce
 qu’annonçait leur réputation : confus, lacunaires, contradictoires. Ils prédisent la fin du monde à
@@ -459,8 +480,9 @@ marges.
 Puis, en décembre 2025, une doctorante de l’École des chartes affectée au catalogage, Camille
 Rouvray, remarque une phrase qui revient dans sept cahiers, sous des formes voisines, toujours
 recopiée en position d’ouverture : « Après le jour où la Bête sera nommée sans être reconnue,
-commencera le dernier compte. » Le plus ancien cahier qui la porte est daté de 1793. Le plus récent,
-de 1968. La phrase n’est jamais commentée. Aucune glose ne l’explique. Elle est recopiée comme un
+commencera le dernier compte. » Le plus ancien cahier qui la porte est daté de 1793 — un héritage
+fareiniste, recopié depuis les papiers de Sœur Élisée. Le plus récent, de 1968. La phrase n’est
+jamais commentée. Aucune glose ne l’explique. Elle est recopiée comme un
 titre, une consigne de transmission : la conserver sans la comprendre, jusqu’à ce qu’elle fasse
 sens.
 
