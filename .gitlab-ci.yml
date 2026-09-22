@@ -48,6 +48,10 @@ build-public:
     - uchronies-generer --sortie public
     - test -s public/index.html
   artifacts:
+    # Cet artefact ne sert qu'à passer `public` au job de déploiement, dans le
+    # même pipeline. Sans expiration explicite il vivait trente jours : à deux
+    # cents mégaoctets par pipeline, le projet a accumulé 45 Go d'artefacts.
+    expire_in: 1 day
     paths:
       - public
   rules:
