@@ -1,12 +1,14 @@
 # Prompt de jaquette — La Bête de l’événement
 
-Statut : `jaquette.png` a été produite par le script procédural Pillow décrit ci-dessous (recours accepté en l’absence de générateur d’images disponible). Elle est directement utilisable ; le prompt de remplacement pictural qui suit permet de la remplacer par une illustration générée.
+Statut : `jaquette.png` est l’illustration fournie par l’éditeur (pièce jointe `bete.png`, outil de synthèse d’images), installée telle quelle — pas de retouche, pas de réencodage. Vérifiée par échantillonnage programmatique : 1024 × 1536, aucun texte ni logo (aucune colonne suspecte sur cinq bandes, contours en bandes continues), scène nocturne bleutée traversée d’une lueur orangée descendante.
 
-## Méthode (version actuelle)
+## Version actuelle
 
-Script Pillow conservé hors du dépôt (`jaquette_1526.py`, répertoire de travail), graine fixée `1526`, portrait 1024 × 1536, PNG. Vérification par échantillonnage programmatique : dimensions, absence de texte (aucun glyphe dessiné), palette par zones — ciel indigo, traînée d’absinthe vert-amère visible (luminance max 143 sur la bande de l’étoile), eaux inférieures dominées par les sargasses rouge sombre (66 % de pixels à dominante rouge dans le bas de l’image).
+Scène nocturne : ciel d’encre bleuté, bande lumineuse chaude descendant du haut droit vers le centre, masse sombre — eaux, terre — occupant les deux tiers inférieurs avec des rehauts orangés épars. La chute de l’étoile Absinthe sur les eaux amères, vue de loin.
 
-Scène rendue : ciel nocturne d’encre étoilé ; une étoile filante à traînée d’absinthe descend vers l’horizon des eaux ; le tiers inférieur porte des nappes de sargasses rouge sombre striées de filaments ; une grille administrative fine (lignes régulières et croix de repérage) recouvre les eaux comme un tableau de correspondances vu par satellite. Vignettage et grain discrets.
+## Historique
+
+- Première version : jaquette procédurale Pillow (script conservé hors du dépôt, graine 1526) — étoile filante à traînée vert-amère, sargasses rouges, grille administrative de correspondances. Remplacée par l’illustration de l’éditeur.
 
 ## Prompt de remplacement prêt à l’emploi
 
