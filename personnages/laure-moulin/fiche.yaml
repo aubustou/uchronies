@@ -1,0 +1,11 @@
+schema_version: 1
+slug: laure-moulin
+nom: Laure Moulin
+fictif: false
+nom_de_tri: Moulin, Laure
+qualite: Institutrice, résistante et gardienne de la mémoire de son frère Jean
+naissance: '1892-12-03'
+mort: '1974-12-31'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Laure_Moulin
+  wikidata: Q56036791

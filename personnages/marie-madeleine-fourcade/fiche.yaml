@@ -1,0 +1,12 @@
+schema_version: 1
+slug: marie-madeleine-fourcade
+nom: Marie-Madeleine Fourcade
+fictif: false
+nom_de_tri: Fourcade, Marie-Madeleine
+qualite: Chef du réseau de Résistance Alliance, députée européenne
+naissance: '1909-11-08'
+mort: '1989-07-20'
+credit_portrait: Auteur anonyme, domaine public, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marie-Madeleine_Fourcade.jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Marie-Madeleine_Fourcade
+  wikidata: Q3292123

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: klaus-barbie
+nom: Klaus Barbie
+fictif: false
+nom_de_tri: Barbie, Klaus
+qualite: Chef de la Gestapo de Lyon, condamné pour crimes contre l’humanité
+naissance: '1913-10-25'
+mort: '1991-09-25'
+credit_portrait: Section de recherche de la Gendarmerie nationale de Lyon, domaine public, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Klaus_Barbie.jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Klaus_Barbie
+  wikidata: Q77088
