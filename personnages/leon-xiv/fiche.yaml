@@ -1,0 +1,12 @@
+schema_version: 1
+slug: leon-xiv
+nom: Léon XIV
+fictif: false
+alias:
+  - Robert Francis Prevost
+qualite: Pape à partir de 2025, augustin américain, ancien prieur général de son ordre
+naissance: '1955-09-14'
+nom_de_tri: Léon XIV
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Léon_XIV
+  wikidata: Q6109517

@@ -3,68 +3,65 @@ numero: "1526"
 slug: la-bete-de-l-evenement
 titre: La Bête de l’événement
 resume: >-
-  Le 14 avril 2020, une formule d’Emmanuel Macron déclenche sans qu’il le sache
-  une suite de crises qui reproduisent d’abord vaguement, puis avec une précision
-  insoutenable, l’Apocalypse de Jean et des textes apocryphes. La France doit
-  administrer l’hypothèse que les récits de la fin des temps contraignent eux-mêmes
-  la réalité à leur ressembler.
+  Le 14 avril 2020, une formule d’Emmanuel Macron au Financial Times déclenche
+  sans qu’il le sache une suite de crises qui épousent toujours plus précisément
+  l’Apocalypse et les apocryphes. De la cellule de la rue de l’Université à
+  l’Antenne 14, la France devient la greffière d’une fin du monde qu’elle archive
+  sans la comprendre.
 date_divergence: "2020-04-14"
 precision_date: jour
 lieux_divergence:
-  - nom: "Paris, France"
-    latitude: 48.8566
-    longitude: 2.3522
+  - nom: "Palais de l’Élysée, Paris, France"
+    latitude: 48.8704
+    longitude: 2.3161
 entites:
   personnages:
     - emmanuel-macron
+    - leon-xiv
+  personnages_libres:
+    - Anne-Sophie Marchadier
+    - Josiane Eidelman
+    - Hugues Sorre
+    - Camille Rouvray
+    - Béatrice Hersant
+  organisations:
+    - Antenne 14
+    - la Famille
+    - Falcon Ledger
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
   Le 14 avril 2020, au plus fort de la pandémie, Emmanuel Macron prononce devant
   le Financial Times une formule étrange : « la Bête de l’événement est là, elle
-  arrive ». Dans son contexte, elle ne désigne qu’une succession de crises
-  imprévisibles. Macron ne lui prête aucun sens mystique ; personne à l’Élysée ne
-  remarque alors qu’il vient peut-être de dire la première phrase correcte.
+  arrive ». Elle ne désigne qu’une succession de crises ; personne à l’Élysée ne
+  remarque qu’il vient peut-être de dire la première phrase correcte.
 
-  Peu après, des événements mondiaux commencent à reproduire les motifs de
-  l’Apocalypse selon Jean. Une nouvelle guerre en Ukraine entraîne un accident
-  majeur à Tchernobyl : par l’armoise attachée au nom du lieu, l’« étoile
-  Absinthe » semble tomber sur les eaux et les rendre amères. Des proliférations
-  massives de sargasses rouges colorent des pans de mer et paralysent la pêche.
-  Une monnaie électronique américaine, conçue contre la fraude, le blanchiment et
-  la cybercriminalité, finit par conditionner l’achat et la vente à une
-  authentification biométrique du visage ou de la paume. Des essaims de drones
-  autonomes remplissent la fonction des sauterelles de l’Abîme.
+  À partir de 2022, les événements épousent les motifs de l’Apocalypse : un
+  accident nucléaire à Tchernobyl, le 14 octobre 2023, fait tomber l’« étoile
+  Absinthe » sur les eaux par l’armoise attachée au nom du lieu ; des sargasses
+  rouges colorent l’Atlantique et paralysent la pêche ouest-africaine ; un
+  registre de paiement américain, le Falcon Ledger, conditionne peu à peu l’achat
+  et la vente à la main ou au visage ; un essaim de drones autonome, le
+  11 septembre 2026, remplit la fonction des sauterelles de l’Abîme. Chaque crise
+  demeure explicable ; leur ordre cesse de l’être.
 
-  Chaque crise demeure explicable en elle-même. Leur ordre et leurs
-  correspondances cessent peu à peu de l’être. L’Élysée crée une cellule
-  clandestine où agents de renseignement, statisticiens, philologues et
-  spécialistes des manuscrits comparent les textes grecs, leurs variantes et des
-  images satellites. La bureaucratisation de l’Apocalypse devient une nécessité
-  d’État.
+  De la cellule clandestine de la rue de l’Université à l’Antenne 14,
+  statisticiens, philologues et agents de renseignement comparent les textes
+  grecs, leurs variantes et des images satellites : la bureaucratisation de
+  l’Apocalypse devient une nécessité d’État. Puis la liste des papes de saint
+  Malachie, un faux de la Renaissance, se met elle aussi à correspondre et ruine
+  l’hypothèse d’une prophétie qui s’accomplit. Dans les archives de la Famille,
+  communauté convulsionnaire du Forez, les services trouvent des cahiers confus
+  annonçant qu’après le jour où « la Bête sera nommée sans être reconnue »
+  commencera le dernier compte.
 
-  Puis des textes apocryphes, dont la liste des papes attribuée à saint Malachie,
-  commencent aussi à produire des correspondances. Cette anomalie ruine la théorie
-  d’une simple prophétie chrétienne qui se réaliserait : le texte de Malachie est
-  probablement un faux de la Renaissance. Dans les archives de la Famille, une
-  communauté millénariste issue du convulsionnisme, les services français trouvent
-  enfin des cahiers confus annonçant qu’après le jour où « la Bête sera nommée sans
-  être reconnue » commencera le dernier compte. La communauté les a conservés sans
-  en comprendre le sens, et ils contiennent autant de lacunes et de contradictions
-  que de pistes exploitables.
-
-  Lorsque la cellule réussit une première prédiction vérifiable avant qu’elle ne
-  se réalise, les gouvernements doivent admettre qu’ils ne commentent plus des
-  coïncidences. La question cesse d’être « l’Apocalypse est-elle en train de se
-  réaliser ? » pour devenir : la réalité exécute-t-elle des prophéties, ou les
-  textes disponibles sur la fin du monde obligent-ils progressivement la réalité à
-  les accomplir ?
-
-  Macron n’est ni l’Antéchrist ni un initié. Il est le président rationnel,
-  administratif et incrédule qui a, par hasard, prononcé la première phrase
-  correcte. Cette banalité accidentelle donne à la France un rôle géopolitique
-  démesuré, sans la rendre capable de contrôler la suite.
+  En avril 2027, un pronostic déposé sous pli scellé se réalise : un séisme
+  frappe Istanbul dans la fenêtre prévue. Les gouvernements ne commentent plus
+  des coïncidences ; la question devient : la réalité exécute-t-elle les textes,
+  ou les textes disponibles sur la fin du monde obligent-ils la réalité à leur
+  ressembler ? En 2033, la France, greffière d’une apocalypse qui ne fait que
+  s’approcher, tient le registre.
 notes_conception: |-
   Macron doit rester un déclencheur accidentel. Ne jamais révéler qu’il est
   sataniste, initié, possédé ou conscient du phénomène. Toute la force du scénario
@@ -116,8 +113,8 @@ notes_conception: |-
   des acteurs sérieux et des circonstances parfois absurdement administratives ; le
   comique vient du contraste, jamais des catastrophes elles-mêmes.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -147,6 +144,7 @@ editorial:
     nouveau scénario à accomplir.
   motifs:
     - les-savoirs-que-personne-ne-lisait
+    - idee-devenue-institution
 relations:
   variantes: []
   scenarios_apparentes: []
