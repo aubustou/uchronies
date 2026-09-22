@@ -83,9 +83,14 @@ publish-pages:
     - test -s public/index.html
   pages:
     publish: public
+    # Le déploiement, lui, ne doit pas expirer : c'est le site en ligne.
+    expire_in: never
   artifacts:
-    paths:
-      - public
+    # `pages.publish` est ajouté d'office à `artifacts:paths` depuis GitLab 17.10,
+    # d'où la disparition du bloc `paths` qui le répétait. L'expiration ne touche
+    # que l'artefact stocké : la documentation précise qu'`artifacts:expire_in`
+    # n'affecte pas les déploiements Pages, pilotés par `pages.expire_in`.
+    expire_in: 1 day
   environment:
     name: gitlab-pages
     url: $CI_PAGES_URL
