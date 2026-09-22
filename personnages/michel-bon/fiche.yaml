@@ -1,0 +1,10 @@
+schema_version: 1
+slug: michel-bon
+nom: Michel Bon
+fictif: false
+nom_de_tri: Bon, Michel
+qualite: Dirigeant d'entreprise et haut fonctionnaire français
+naissance: '1943-07-05'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Michel_Bon
+  wikidata: Q3309052
