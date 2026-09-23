@@ -1,0 +1,13 @@
+schema_version: 1
+slug: charles-beslay
+nom: Charles Beslay
+fictif: false
+nom_de_tri: Beslay, Charles
+qualite: Ingénieur, élu de la Commune et délégué auprès de la Banque de France
+naissance: '1795-07-05'
+mort: '1878-03-30'
+alias:
+- Beslay
+- Charles Victor Beslay
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_Beslay

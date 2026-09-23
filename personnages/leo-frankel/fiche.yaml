@@ -1,0 +1,12 @@
+schema_version: 1
+slug: leo-frankel
+nom: Léo Frankel
+fictif: false
+nom_de_tri: Frankel, Léo
+qualite: Ouvrier bijoutier, internationaliste et délégué au travail de la Commune
+naissance: '1844-02-28'
+mort: '1896-03-29'
+alias:
+- Léo Frankël
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/L%C3%A9o_Frankel

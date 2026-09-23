@@ -1,0 +1,13 @@
+schema_version: 1
+slug: alexandre-de-ploeuc
+nom: Alexandre de Plœuc
+fictif: false
+nom_de_tri: Plœuc, Alexandre de
+qualite: Sous-gouverneur de la Banque de France pendant la Commune
+naissance: '1815-10-07'
+mort: '1887-08-25'
+alias:
+- Alexandre de Ploeuc
+- Marquis de Plœuc
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alexandre_de_Pl%C5%93uc

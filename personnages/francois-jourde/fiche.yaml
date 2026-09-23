@@ -1,0 +1,12 @@
+schema_version: 1
+slug: francois-jourde
+nom: François Jourde
+fictif: false
+nom_de_tri: Jourde, François
+qualite: Comptable et délégué aux finances de la Commune de Paris
+naissance: '1843-07-04'
+mort: '1893-03-20'
+alias:
+- Jourde
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Jourde

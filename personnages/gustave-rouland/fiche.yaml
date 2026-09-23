@@ -1,0 +1,12 @@
+schema_version: 1
+slug: gustave-rouland
+nom: Gustave Rouland
+fictif: false
+nom_de_tri: Rouland, Gustave
+qualite: Magistrat et gouverneur de la Banque de France pendant la Commune
+naissance: '1806-02-01'
+mort: '1878-12-12'
+alias:
+- Rouland
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gustave_Rouland
