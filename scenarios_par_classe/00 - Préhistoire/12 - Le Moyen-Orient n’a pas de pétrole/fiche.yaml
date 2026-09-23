@@ -3,10 +3,12 @@ numero: '12'
 slug: le-moyen-orient-na-pas-de-petrole
 titre: Le Moyen-Orient n’a pas de pétrole
 resume: >-
-  Les grands systèmes pétroliers du Golfe ne se forment jamais. Le XXe siècle
-  déplace alors ses dépendances vers l’Amérique, l’URSS, l’Afrique et l’Asie du
-  Sud-Est, pendant que le Moyen-Orient demeure stratégique sans devenir riche de
-  son sous-sol.
+  Les pièges géologiques du Golfe n’ont jamais retenu leurs hydrocarbures :
+  les forages de 1901 à 1939 ne trouvent que des poches sans avenir.
+  Le pétrole reste cher, la rente se déplace vers l’URSS, le Venezuela,
+  l’Algérie et le Nigeria ; Moscou tient le robinet européen, la France
+  devient le laboratoire de la sobriété, et le Moyen-Orient reste un
+  carrefour stratégique jamais riche de son sous-sol.
 date_divergence: '-9999'
 precision_date: annee
 source_idee:
@@ -101,11 +103,28 @@ notes_conception: |-
   « Et si le pétrole avait été ailleurs ? »
 
   Parce que la véritable histoire n'est finalement pas celle d'un Moyen-Orient pauvre. C'est celle d'un XXe siècle dans lequel la rente pétrolière se déplace vers la Russie, l'Amérique latine, l'Afrique et l'Asie du Sud-Est — et où il faut ensuite regarder lesquels de ces pays deviennent nos Arabie saoudite, Koweït et Qatar.
+lieux_divergence:
+  - nom: Baba Gurgur, Kirkuk
+    commune: Kirkuk
+    pays: Irak
+    latitude: 35.5329
+    longitude: 44.3357
+  - nom: Dammam, puits n° 7
+    commune: Dammam
+    pays: Arabie saoudite
+    latitude: 26.4408
+    longitude: 50.1097
+  - nom: Masjed-Soleiman
+    commune: Masjed-Soleyman
+    pays: Iran
+    latitude: 31.9364
+    longitude: 49.3031
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-09-22'
 classement:
   classe: '0'
   periode: Préhistoire
@@ -118,6 +137,12 @@ classement:
   tonalites:
     - ambigue
 entites:
+  personnages:
+    - george-bernard-reynolds
+    - max-steineke
+    - everette-lee-degolyer
+    - nikolai-baibakov
+    - pierre-messmer
   organisations:
     - Anglo-Persian Oil Company
     - OPEP

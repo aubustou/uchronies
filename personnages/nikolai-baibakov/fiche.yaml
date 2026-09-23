@@ -1,0 +1,14 @@
+schema_version: 1
+slug: nikolai-baibakov
+nom: Nikolaï Baïbakov
+alias:
+  - Nikolai Baibakov
+fictif: false
+nom_de_tri: Baïbakov, Nikolaï
+qualite: Ingénieur et homme d'État soviétique, chef du Gosplan et stratège de la rente pétrolière
+naissance: '1911-03-07'
+mort: '2008-03-31'
+credit_portrait: Auteur inconnu, domaine public, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Николай_Байбаков.jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Nikolaï_Baïbakov
+  wikidata: Q921516

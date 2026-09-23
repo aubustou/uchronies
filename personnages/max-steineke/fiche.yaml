@@ -1,0 +1,11 @@
+schema_version: 1
+slug: max-steineke
+nom: Max Steineke
+fictif: false
+nom_de_tri: Steineke, Max
+qualite: Géologue américain du pétrole, chef géologue de la Casoc en Arabie
+naissance: '1898-03'
+mort: '1952'
+credit_portrait: Photographie de 1938, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Max_Steineke_in_Saudi_Arabia_1938.jpg).
+liens:
+  wikidata: Q6795274

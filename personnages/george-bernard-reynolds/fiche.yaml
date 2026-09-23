@@ -1,0 +1,10 @@
+schema_version: 1
+slug: george-bernard-reynolds
+nom: George Bernard Reynolds
+fictif: false
+nom_de_tri: Reynolds, George Bernard
+qualite: Ingénieur britannique des forages pétroliers, premier prospecteur de Perse
+naissance: '1853-04-05'
+mort: '1925-02-23'
+liens:
+  wikidata: Q122331644
