@@ -1,0 +1,9 @@
+schema_version: 1
+slug: armand-le-cavelier
+nom: Armand Le Cavelier
+fictif: true
+nom_de_tri: Le Cavelier, Armand
+qualite: Agent maritime fictif, responsable du bureau français de liaison du Lafayette
+naissance: '1907'
+alias:
+- Le Cavelier

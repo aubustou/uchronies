@@ -1,0 +1,10 @@
+schema_version: 1
+slug: maurice-dejean
+nom: Maurice Dejean
+fictif: false
+nom_de_tri: Dejean, Maurice
+qualite: Diplomate, commissaire national aux Affaires étrangères de la France libre
+naissance: '1899-09-30'
+mort: '1982-01-14'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Maurice_Dejean

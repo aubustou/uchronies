@@ -1,0 +1,13 @@
+schema_version: 1
+slug: harold-rainsford-stark
+nom: Harold Rainsford Stark
+fictif: false
+nom_de_tri: Stark, Harold Rainsford
+qualite: Amiral américain, interlocuteur naval du Comité national français
+naissance: '1880-11-12'
+mort: '1972-08-20'
+alias:
+- Harold Stark
+- Harold Raynsford Stark
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Harold_Rainsford_Stark
