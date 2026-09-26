@@ -1,0 +1,11 @@
+schema_version: 1
+slug: ossius-de-cordoue
+nom: Ossius de Cordoue
+fictif: false
+qualite: Évêque de Cordoue et conseiller de Constantin au concile de Nicée
+alias:
+- Osius de Cordoue
+- Hosius de Cordoue
+mort: '0357'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ossius_de_Cordoue
