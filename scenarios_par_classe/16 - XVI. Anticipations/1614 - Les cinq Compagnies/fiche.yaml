@@ -2,22 +2,27 @@ schema_version: 2
 numero: '1614'
 slug: les-cinq-compagnies
 titre: Les cinq Compagnies
-resume: En 2040, cinq entreprises possèdent les infrastructures dont dépendent les armées et forcent le droit international à reconnaître des quasi-souverains privés.
-date_divergence: '2040'
-precision_date: annee
+resume: Le 18 juin 2040, un protocole signé à Toulon protège temporairement le refus de service de cinq fournisseurs
+  militaires. Leur pouvoir devient une institution internationale que la France tente d'encadrer tout en finançant
+  une autonomie de secours limitée.
+date_divergence: '2040-06-18'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  Le veto opérationnel exercé par SpaceX sur certains usages militaires de Starlink ne reste pas une anomalie ukrainienne. En
-  2040, cinq entreprises contrôlent respectivement des réseaux satellitaires, des systèmes d’IA militaire, des câbles
-  sous-marins, des centres de données et des réseaux de drones dont dépendent directement des armées nationales. Elles ne vendent
-  plus seulement un service : elles décident où, quand et dans quelles limites une guerre peut utiliser ses propres
-  communications. Le droit international invente une catégorie qui ressemble dangereusement à la Compagnie des Indes, avec
-  satellites, logiciels et contrats de maintenance à la place des régiments coloniaux.
+premisse_complete: Le 18 juin 2040, une opération française au large de Djibouti bute sur les restrictions de Praxème
+  et d'Asterion. Pour rétablir les services, la France, les États-Unis et Djibouti acceptent à Toulon une suspension
+  opérationnelle conservatoire protégée pendant douze heures. La Convention de Rotterdam transforme ce compromis
+  en régime d'opérateurs stratégiques sous charte, avec recours devant une Chambre de continuité. Satellites, renseignement
+  assisté, câbles, calcul et drones donnent aux cinq Compagnies un pouvoir sur les conditions d'exécution des ordres,
+  sans abolir les États ni leurs lois. Jusqu'en 2072, la France finance le programme Reprise, les victimes et les
+  salariés obtiennent des droits, et les pays hôtes négocient leur place. La restructuration de Bastion et la surveillance
+  du cessez-le-feu de Tadjourah montrent que la paix comme la guerre dépendent de ces services. Les réformes limitent
+  les abus tout en consolidant le régime ; la France n'acquiert que trente jours d'autonomie pour certaines missions
+  réduites.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: XVI
@@ -25,13 +30,58 @@ classement:
   plausibilite: speculative
   echelle: mondiale
   dominantes:
+  - institutionnelle
+  - infrastructurelle
   - militaire
   - politique
-  - infrastructurelle
+  - economique
+  - sociale
   tonalites:
   - ambigue
-  - tragique
 relations:
   variantes: []
   scenarios_apparentes: []
-apport_original: Prendre au sérieux le veto technique privé comme une prérogative internationale, pas comme une simple dépendance commerciale.
+apport_original: Suivre le passage du refus contractuel à une prérogative sous contrôle, puis le coût matériel,
+  social et juridique du droit de quitter son fournisseur.
+lieux_divergence:
+- nom: Toulon, France — signature du protocole provisoire
+  latitude: 43.125
+  longitude: 5.9306
+editorial:
+  question_centrale: Qui décide d'une opération militaire lorsque l'État donne l'ordre mais que ses fournisseurs
+    en autorisent les conditions d'exécution ?
+  singularite: Le veto privé devient un délai juridiquement protégé, puis une institution dont les recours, les
+    secours techniques et les droits des tiers réduisent les abus sans supprimer la dépendance.
+  conflit_structurant: Encadrer les Compagnies leur donne une légitimité durable ; s'en affranchir impose des capacités
+    redondantes, des coûts sociaux et des opérations moins ambitieuses.
+  motifs:
+  - empire-des-flux
+  - idee-devenue-institution
+entites:
+  personnages:
+  - loic-kervadec
+  - arnaud-veyrier
+  - helene-vignal
+  - salome-rigal
+  - ronan-le-bihan
+  - thomas-gicquel
+  - idriss-omar-guedi
+  - aicha-daher-robleh
+  - njeri-waweru
+  - niamh-keane
+  - julien-chazal
+  personnages_libres:
+  - Daniel Hargreaves
+  - Étienne Darcieux
+  - Marc Delmas de La Faye
+  - Maëlle Chazal
+  organisations:
+  - Asterion Orbital
+  - Praxème Defence Systems
+  - Pelagos Transit
+  - Bastion Compute
+  - Méridien Robotique
+  - Chambre de continuité
+  - Commission des tiers
+  - Autorité interétatique d’agrément
+  - Union africaine
