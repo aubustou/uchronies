@@ -1,0 +1,12 @@
+schema_version: 1
+slug: henri-gouraud
+nom: Henri Gouraud
+fictif: false
+qualite: Général français et haut-commissaire au Levant
+alias:
+- Gouraud
+naissance: '1867-11-17'
+mort: '1946-09-16'
+nom_de_tri: Gouraud, Henri
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_Gouraud_(général)

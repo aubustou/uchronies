@@ -1,0 +1,13 @@
+schema_version: 1
+slug: sultan-al-atrash
+nom: Sultan al-Atrash
+fictif: false
+qualite: Chef druze et dirigeant de la grande révolte syrienne
+naissance: '1891-03-05'
+mort: '1982-03-26'
+alias:
+- Sultan el-Atrache
+- Sultan Pacha al-Atrach
+nom_de_tri: Atrash, Sultan al-
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sultan_el-Atrache

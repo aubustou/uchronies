@@ -1,0 +1,12 @@
+schema_version: 1
+slug: ghazi-ier
+nom: Ghazi Ier
+fictif: false
+qualite: Roi hachémite d’Irak de 1933 à 1939
+alias:
+- Ghazi
+- Ghazi ibn Fayçal
+naissance: '1912-03-21'
+mort: '1939-04-04'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ghazi_(roi_d'Irak)

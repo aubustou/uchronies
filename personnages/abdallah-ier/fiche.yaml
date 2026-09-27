@@ -1,0 +1,12 @@
+schema_version: 1
+slug: abdallah-ier
+nom: Abdallah Ier
+fictif: false
+qualite: Émir de Transjordanie, puis roi de Jordanie
+alias:
+- Abdallah
+- Abdallah ben Hussein
+naissance: '1882-02-02'
+mort: '1951-07-20'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Abdallah_Ier

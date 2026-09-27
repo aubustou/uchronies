@@ -1,0 +1,12 @@
+schema_version: 1
+slug: alexandre-millerand
+nom: Alexandre Millerand
+fictif: false
+qualite: Président du Conseil en 1920, puis président de la République française
+alias:
+- Millerand
+naissance: '1859-02-10'
+mort: '1943-04-06'
+nom_de_tri: Millerand, Alexandre
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alexandre_Millerand

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: faycal-ier
+nom: Fayçal Ier
+fictif: false
+qualite: Roi hachémite de Syrie en 1920, puis roi d’Irak
+alias:
+- Fayçal
+- Faisal Ier
+naissance: '1885-05-20'
+mort: '1933-09-08'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Fayçal_Ier

@@ -1,37 +1,84 @@
-{
-  "schema_version": 2,
-  "numero": "795",
-  "slug": "maysaloun-tourne-autrement",
-  "titre": "Maysaloun tourne autrement",
-  "resume": "En 1920, le royaume arabe de Fayçal n’est pas écrasé.",
-  "date_divergence": "1920",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En juillet 1920, le royaume arabe de Fayçal parvient à empêcher l’écrasement français de son armée à Maysaloun et conserve Damas comme capitale d’un État arabe indépendant.",
-  "notes_conception": "Faire de la Syrie le noyau possible d’un ensemble arabe plus vaste sans supposer automatiquement son succès.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VII",
-    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
-    "plausibilite": "historique",
-    "echelle": "mondiale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '795'
+slug: maysaloun-tourne-autrement
+titre: Maysaloun tourne autrement
+resume: Le 20 juillet 1920, Fayçal suspend le désarmement de ses troupes. Leur repli organisé à Maysaloun
+  sauve Damas et permet de négocier un royaume indépendant, privé de ports souverains, dont les institutions
+  durent sans réaliser l’unité arabe.
+date_divergence: '1920-07-20'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'À Damas, le 20 juillet 1920, Fayçal suit al-Azmeh : aucun dépôt ne sera vidé ni aucune
+  unité constituée licenciée avant confirmation écrite de l’arrêt français. À Maysaloun, le 24 juillet,
+  les défenseurs cèdent du terrain mais préservent une armée ; le délai gagné permet un compromis avec
+  Paris. La reconnaissance de 1921 maintient le littoral hors du royaume et impose des garanties économiques.
+  Jusqu’au 24 juillet 1946, Fayçal puis Ghazi gouvernent une monarchie parlementaire traversée par les
+  conflits fiscaux, sociaux et militaires. Abdallah règne à Bagdad ; Damas organise une coopération arabe
+  sans souveraineté commune. Trois vies fictives — un commis, un mécanicien et une institutrice — mesurent
+  les bénéfices inégaux d’une indépendance durable, tributaire des ports, du crédit et des puissances
+  voisines.'
+notes_conception: Faire de la Syrie le noyau possible d’un ensemble arabe plus vaste sans supposer automatiquement
+  son succès.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  - economique
+  - sociale
+  - militaire
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Damas, Syrie — décision de suspendre le désarmement
+  latitude: 33.5131
+  longitude: 36.3096
+- nom: Maysaloun, Syrie — champ de bataille
+  latitude: 33.59556
+  longitude: 36.06472
+editorial:
+  question_centrale: Que faut-il céder pour conserver un État indépendant, et qui bénéficie de sa durée
+    ?
+  singularite: La survie militaire ouvre une négociation ; vingt-six années de budgets, de frontières
+    et de vies ordinaires montrent pourquoi Damas peut durer sans unifier le monde arabe.
+  conflit_structurant: Sauver la souveraineté du centre exige des renoncements territoriaux et des dépendances
+    économiques que les citoyens et les voisins ne paient pas à égalité.
+  motifs:
+  - victoire-empoisonnee
+  - centre-contre-peripherie
+  - empire-des-flux
+entites:
+  personnages:
+  - faycal-ier
+  - youssef-al-azmeh
+  - henri-gouraud
+  - mariano-goybet
+  - alexandre-millerand
+  - abdallah-ier
+  - ghazi-ier
+  - rachid-rida
+  - abd-al-rahman-shahbandar
+  - abd-al-rahman-qassab
+  - salim-chahine
+  - wadia-sayegh
+  - sultan-al-atrash
+  - abdelaziz-ibn-saoud
+  personnages_libres: []
+  organisations:
+  - Congrès syrien
+  - Armée du royaume arabe de Syrie
+  - Armée française du Levant
+  - Société des Nations
+  - Conseil de coopération arabe (institution fictive de 1945)

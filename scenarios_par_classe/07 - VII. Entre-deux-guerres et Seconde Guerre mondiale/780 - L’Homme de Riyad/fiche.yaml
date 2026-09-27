@@ -47,8 +47,8 @@ entites:
   personnages:
     - charles-de-gaulle
     - franklin-d-roosevelt
+    - abdelaziz-ibn-saoud
   personnages_libres:
-    - Ibn Saoud
     - St John Philby
 publication:
   format: premisse

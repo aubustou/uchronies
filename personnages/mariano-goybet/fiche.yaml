@@ -1,0 +1,12 @@
+schema_version: 1
+slug: mariano-goybet
+nom: Mariano Goybet
+fictif: false
+qualite: Général français commandant les forces engagées à Maysaloun
+alias:
+- Goybet
+naissance: '1861-08-17'
+mort: '1943-09-29'
+nom_de_tri: Goybet, Mariano
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mariano_Goybet

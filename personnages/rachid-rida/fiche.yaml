@@ -1,0 +1,12 @@
+schema_version: 1
+slug: rachid-rida
+nom: Rachid Rida
+fictif: false
+qualite: Penseur réformiste musulman et président du Congrès syrien
+alias:
+- Muhammad Rashid Rida
+naissance: '1865'
+mort: '1935'
+nom_de_tri: Rida, Rachid
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Muhammad_Rashid_Rida
