@@ -1,0 +1,11 @@
+schema_version: 1
+slug: louis-ier-d-anjou
+nom: Louis Ier d’Anjou
+fictif: false
+qualite: Fils de Jean II, duc d’Anjou et roi titulaire de Naples
+naissance: '1339'
+mort: '1384'
+alias:
+- Louis de France, duc d’Anjou
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_Ier_d%27Anjou

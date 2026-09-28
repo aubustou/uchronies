@@ -1,0 +1,9 @@
+schema_version: 1
+slug: etienne-marcel
+nom: Étienne Marcel
+fictif: false
+qualite: Prévôt des marchands de Paris et acteur des réformes de 1357
+mort: '1358-07-31'
+nom_de_tri: Marcel, Étienne
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Étienne_Marcel

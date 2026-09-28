@@ -1,0 +1,11 @@
+schema_version: 1
+slug: jean-de-berry
+nom: Jean de Berry
+fictif: false
+qualite: Fils de Jean II, duc de Berry et mécène
+naissance: '1340'
+mort: '1416'
+alias:
+- Jean de France, duc de Berry
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_de_Berry

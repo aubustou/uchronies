@@ -1,0 +1,11 @@
+schema_version: 1
+slug: edmond-de-langley
+nom: Edmond de Langley
+fictif: false
+qualite: Fils d’Édouard III, comte de Cambridge puis duc d’York
+naissance: '1341'
+mort: '1402'
+alias:
+- Edmund of Langley
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Edmond_de_Langley

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: robert-le-coq
+nom: Robert Le Coq
+fictif: false
+qualite: Évêque de Laon, juriste et partisan de Charles de Navarre
+mort: '1373-09-12'
+nom_de_tri: Le Coq, Robert
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Robert_Le_Coq

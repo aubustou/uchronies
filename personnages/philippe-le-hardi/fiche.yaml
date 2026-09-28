@@ -1,0 +1,11 @@
+schema_version: 1
+slug: philippe-le-hardi
+nom: Philippe le Hardi
+fictif: false
+qualite: Fils de Jean II et duc de Bourgogne, fondateur de la branche Valois-Bourgogne
+naissance: '1342'
+mort: '1404'
+alias:
+- Philippe II de Bourgogne
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Philippe_II_de_Bourgogne

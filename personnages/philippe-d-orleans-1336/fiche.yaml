@@ -1,0 +1,11 @@
+schema_version: 1
+slug: philippe-d-orleans-1336
+nom: Philippe d’Orléans
+fictif: false
+qualite: Duc d’Orléans, fils de Philippe VI et frère de Jean II
+naissance: '1336-07-01'
+mort: '1375-09-01'
+alias:
+- Philippe de France, duc d’Orléans
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Philippe_d%27Orléans_(1336-1375)

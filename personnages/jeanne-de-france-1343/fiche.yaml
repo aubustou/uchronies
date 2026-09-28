@@ -1,0 +1,11 @@
+schema_version: 1
+slug: jeanne-de-france-1343
+nom: Jeanne de France
+fictif: false
+qualite: Reine de Navarre, fille de Jean II et épouse de Charles II de Navarre
+naissance: '1343-06-24'
+mort: '1373-11-03'
+alias:
+- Jeanne de Navarre
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jeanne_de_France_(1343-1373)

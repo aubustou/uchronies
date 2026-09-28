@@ -1,0 +1,12 @@
+schema_version: 1
+slug: marguerite-de-male
+nom: Marguerite de Male
+fictif: false
+qualite: Héritière puis comtesse de Flandre, d’Artois et de Bourgogne
+naissance: '1350'
+mort: '1405'
+alias:
+- Marguerite III de Flandre
+- Marguerite de Dampierre
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Marguerite_III_de_Flandre

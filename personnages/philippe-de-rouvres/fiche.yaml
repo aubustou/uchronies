@@ -1,0 +1,11 @@
+schema_version: 1
+slug: philippe-de-rouvres
+nom: Philippe de Rouvres
+fictif: false
+qualite: Duc de Bourgogne, dernier duc de la première maison capétienne de Bourgogne
+naissance: '1346'
+mort: '1361'
+alias:
+- Philippe Ier de Bourgogne
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Philippe_Ier_de_Bourgogne

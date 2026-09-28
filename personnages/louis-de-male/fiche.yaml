@@ -1,0 +1,11 @@
+schema_version: 1
+slug: louis-de-male
+nom: Louis de Male
+fictif: false
+qualite: Comte de Flandre, père de Marguerite de Male
+naissance: '1330'
+mort: '1384'
+alias:
+- Louis II de Flandre
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_II_de_Flandre
