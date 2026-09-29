@@ -1,0 +1,12 @@
+schema_version: 1
+slug: francisco-de-paula-santander
+nom: Francisco de Paula Santander
+fictif: false
+nom_de_tri: Santander, Francisco de Paula
+qualite: Militaire et homme d’État néogrenadin, défenseur du gouvernement constitutionnel
+alias:
+- Santander
+naissance: '1792-04-02'
+mort: '1840-05-06'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Francisco_de_Paula_Santander

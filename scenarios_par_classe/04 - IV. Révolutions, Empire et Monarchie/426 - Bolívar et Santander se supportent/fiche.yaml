@@ -1,37 +1,93 @@
-{
-  "schema_version": 2,
-  "numero": "426",
-  "slug": "bolivar-et-santander-se-supportent",
-  "titre": "Bolívar et Santander se supportent",
-  "resume": "Ocaña débouche sur un compromis fédéral.",
-  "date_divergence": "1828",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En 1828, la convention d’Ocaña aboutit à un compromis constitutionnel entre Simón Bolívar et Francisco de Paula Santander au lieu d’accélérer l’éclatement de la Grande-Colombie.",
-  "notes_conception": "Tester une fédération andino-caribéenne durable sans effacer les rivalités régionales.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "IV",
-    "periode": "Révolutions, Empire et Monarchie",
-    "plausibilite": "historique",
-    "echelle": "mondiale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '426'
+slug: bolivar-et-santander-se-supportent
+titre: Bolívar et Santander se supportent
+resume: Le 10 juin 1828, un compromis à Ocaña maintient la Grande-Colombie en fédération. Le partage des
+  douanes et des pouvoirs lui permet de durer jusqu’en 1904 et de négocier le canal de Panama, sans abolir
+  les dominations locales ni les inégalités sociales.
+date_divergence: '1828-06-10'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'À Ocaña, les députés bolivariens renoncent à quitter la convention le 10 juin 1828.
+  Bolívar accepte l’autonomie fiscale intérieure et le contrôle parlementaire des crédits militaires ;
+  Santander consent à une présidence de six ans sans réélection immédiate. Les douanes et la défense communes
+  rendent la rupture coûteuse pour les dirigeants régionaux. La fédération survit à Bolívar et à Santander,
+  contient des guerres intérieures et négocie une abolition générale effective en 1854, avec indemnisation
+  des propriétaires mais sans partage des terres. Panama devient son quatrième État en 1857 et obtient
+  un veto sur les concessions interocéaniques. Les travaux français restent limités et leur consortium
+  fait faillite en 1891. Au 31 décembre 1904, l’Union conserve son territoire et négocie avec Washington
+  sur la base d’un protocole préparatoire : le canal n’est pas achevé et le traité définitif demeure incertain.'
+notes_conception: Le pacte tient par les recettes, les contre-pouvoirs et les intérêts régionaux, sans
+  réconciliation sentimentale des fondateurs. Les dates des fiches de personnes réelles relèvent de l’histoire
+  attestée, non des destins alternatifs du récit. Le mécanicien Auguste Le Goff, né en 1837, est un homonyme
+  distinct de l’officier né en 1904 déjà documenté dans le corpus.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - institutionnelle
+  - politique
+  - economique
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Église San Francisco, Ocaña, Colombie
+  latitude: 8.23224
+  longitude: -73.35486
+editorial:
+  question_centrale: Une fédération peut-elle durer en organisant la défiance de ses membres sans garantir
+    une égale liberté à ses habitants ?
+  singularite: Le récit fait du partage des douanes, des crédits militaires et des droits de veto le moteur
+    de la continuité colombienne, puis éprouve ce pacte dans les vies ordinaires et la négociation du
+    canal de Panama.
+  conflit_structurant: Les gouvernements régionaux préservent ensemble la souveraineté et les recettes
+    communes, tout en protégeant des clientèles et des hiérarchies sociales qui limitent la citoyenneté.
+  motifs:
+  - confederation-instable
+  - centre-contre-peripherie
+  - empire-des-flux
+entites:
+  personnages:
+  - simon-bolivar
+  - francisco-de-paula-santander
+  - jose-maria-del-castillo-y-rada
+  - vicente-azuero
+  - jose-antonio-paez
+  - juan-jose-flores
+  - jose-joaquin-de-olmedo
+  - antonio-jose-de-sucre
+  - pedro-gual
+  - joaquin-mosquera
+  - rafael-urdaneta
+  - jose-prudencio-padilla
+  - carlos-soublette
+  - justo-arosemena
+  - ezequiel-zamora
+  - juan-crisostomo-falcon
+  - ferdinand-de-lesseps
+  personnages_libres:
+  - Manuel Jaramillo
+  - Tomás Mina
+  - Rosa Carabalí
+  - Ignacio Arosemena
+  - Auguste Le Goff (mécanicien nantais, né en 1837)
+  - Mercedes Jaramillo
+  - Samuel Beckford
+  organisations:
+  - Convention d’Ocaña
+  - République fédérale de Colombie
+  - Sénat fédéral colombien
+  - Haute cour fédérale colombienne
+  - Consortium français du canal de Panama

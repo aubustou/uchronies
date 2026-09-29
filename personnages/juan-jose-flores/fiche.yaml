@@ -1,0 +1,12 @@
+schema_version: 1
+slug: juan-jose-flores
+nom: Juan José Flores
+fictif: false
+nom_de_tri: Flores, Juan José
+qualite: Général indépendantiste et premier président de l’Équateur
+alias:
+- Flores
+naissance: '1800-07-19'
+mort: '1864-10-01'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Juan_José_Flores

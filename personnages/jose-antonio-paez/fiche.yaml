@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jose-antonio-paez
+nom: José Antonio Páez
+fictif: false
+nom_de_tri: Páez, José Antonio
+qualite: Général indépendantiste et président du Venezuela
+alias:
+- Páez
+naissance: '1790-06-13'
+mort: '1873-05-06'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/José_Antonio_Páez

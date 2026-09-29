@@ -1,0 +1,12 @@
+schema_version: 1
+slug: antonio-jose-de-sucre
+nom: Antonio José de Sucre
+fictif: false
+nom_de_tri: Sucre, Antonio José de
+qualite: Général indépendantiste sud-américain et président de la Bolivie
+alias:
+- Sucre
+naissance: '1795-02-03'
+mort: '1830-06-04'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Antonio_José_de_Sucre

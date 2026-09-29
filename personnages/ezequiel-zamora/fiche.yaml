@@ -1,0 +1,12 @@
+schema_version: 1
+slug: ezequiel-zamora
+nom: Ezequiel Zamora
+fictif: false
+nom_de_tri: Zamora, Ezequiel
+qualite: Chef militaire fédéraliste vénézuélien
+alias:
+- Zamora
+naissance: '1817-02-01'
+mort: '1860-01-10'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ezequiel_Zamora

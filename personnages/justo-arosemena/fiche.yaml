@@ -1,0 +1,12 @@
+schema_version: 1
+slug: justo-arosemena
+nom: Justo Arosemena
+fictif: false
+nom_de_tri: Arosemena, Justo
+qualite: Juriste et diplomate panaméen, théoricien de l’autonomie de l’isthme
+alias:
+- Justo Arosemena Quesada
+naissance: '1817-08-09'
+mort: '1896-02-23'
+liens:
+  wikidata: Q6318463

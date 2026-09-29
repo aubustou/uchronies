@@ -1,0 +1,13 @@
+schema_version: 1
+slug: vicente-azuero
+nom: Vicente Azuero
+fictif: false
+nom_de_tri: Azuero, Vicente
+qualite: Juriste et homme politique néogrenadin, allié de Santander
+alias:
+- Azuero
+- Vicente Azuero Plata
+naissance: '1787-04-21'
+mort: '1844-09-28'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Vicente_Azuero

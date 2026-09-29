@@ -1,0 +1,7 @@
+# Jaquette — Ocaña
+
+Image originale produite avec l’outil intégré imagegen, au format PNG portrait 1024 × 1536, enregistrée sous `jaquette.png`.
+
+## Prompt utilisé
+
+Use case: historical-scene. Jaquette originale d’uchronie, illustration picturale réaliste et sobre, portrait 2:3, 1024 x 1536. Ocaña, Nouvelle-Grenade, juin 1828 : intérieur colonial de l’église San Francisco aménagé en assemblée constitutionnelle, murs blanchis, charpente de bois, lumière tropicale oblique. Au premier plan une grande table de bois sombre, un acte de papier crème sans caractères visibles, deux plumes et un encrier, dossiers ficelés ; autour, des députés créoles adultes en habits sombres de 1828, certains en uniforme républicain bleu à col haut, restent assis dans une tension contenue. Santander, 36 ans, cheveux noirs et favoris, droit et attentif, observe le président de séance Castillo y Rada, 51 ans, qui pose sa main sur l’acte. Les bancs occupés dans la profondeur incarnent un compromis fragile, aucun triomphe, aucune poignée de main sentimentale. Bolívar est absent car il se trouve à Bucaramanga. Composition forte centrée sur les mains et le papier, atmosphère de défiance transformée en institutions, tons ocre, bleu profond, ivoire. Évocation historiquement plausible, pas de reconstruction architecturale revendiquée. Aucun titre, aucun texte, aucune lettre lisible, aucun logo, aucune signature, aucun filigrane, aucun objet moderne.

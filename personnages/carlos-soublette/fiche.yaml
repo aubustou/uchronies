@@ -1,0 +1,12 @@
+schema_version: 1
+slug: carlos-soublette
+nom: Carlos Soublette
+fictif: false
+nom_de_tri: Soublette, Carlos
+qualite: Général indépendantiste et président du Venezuela
+alias:
+- Soublette
+naissance: '1789-12-15'
+mort: '1870-02-11'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Carlos_Soublette

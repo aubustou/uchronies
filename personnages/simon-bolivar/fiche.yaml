@@ -1,0 +1,13 @@
+schema_version: 1
+slug: simon-bolivar
+nom: Simón Bolívar
+fictif: false
+nom_de_tri: Bolívar, Simón
+qualite: Chef indépendantiste sud-américain et président de la Grande-Colombie
+alias:
+- Bolívar
+- Le Libertador
+naissance: '1783-07-24'
+mort: '1830-12-17'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Simón_Bolívar

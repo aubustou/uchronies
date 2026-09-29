@@ -1,0 +1,12 @@
+schema_version: 1
+slug: pedro-gual
+nom: Pedro Gual
+fictif: false
+nom_de_tri: Gual, Pedro
+qualite: Diplomate et homme d’État vénézuélien
+alias:
+- Pedro Gual Escandón
+naissance: '1783-01-17'
+mort: '1862-05-06'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pedro_Gual
