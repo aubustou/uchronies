@@ -1,0 +1,10 @@
+schema_version: 1
+slug: nectaire-de-constantinople
+nom: Nectaire de Constantinople
+fictif: false
+qualite: Évêque de Constantinople de 381 à 397
+alias:
+- Nectaire
+mort: '0397-09-27'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Nectaire_de_Constantinople

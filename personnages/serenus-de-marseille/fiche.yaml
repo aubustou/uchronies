@@ -1,0 +1,10 @@
+schema_version: 1
+slug: serenus-de-marseille
+nom: Serenus de Marseille
+fictif: false
+qualite: Évêque de Marseille, correspondant de Grégoire le Grand sur les images
+alias:
+- Serenus
+- Sérénus de Marseille
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Serenus_de_Marseille

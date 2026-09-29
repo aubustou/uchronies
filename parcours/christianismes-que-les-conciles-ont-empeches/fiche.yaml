@@ -19,3 +19,5 @@ membres:
   role: Un canon transforme les charges en caste.
 - scenario: les-eveques-n-ont-pas-le-droit-de-posseder-des-biens
   role: La pauvreté personnelle des évêques renforce le pouvoir des gardiens du patrimoine collectif.
+- scenario: les-images-sont-interdites-des-le-ive-siecle
+  role: L’interdit de la figuration sacrée déplace le pouvoir vers les voix, les signes et les archives.

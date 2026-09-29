@@ -1,0 +1,7 @@
+# Jaquette — prompt et provenance
+
+Image originale produite avec l’outil intégré imagegen le 29 septembre 2026, enregistrée dans `jaquette.png`, PNG 1024 × 1536 pixels. Évocation uchronique, sans prétention à restituer Sainte-Irène en 381.
+
+## Prompt utilisé
+
+Use case: historical-scene. Jaquette originale d’un atlas uchronique français, portrait 2:3, 1024x1536. Illustration picturale réaliste, raffinée et tactile. Intérieur d’une basilique chrétienne de Constantinople à la fin du IVe siècle, nef à colonnes et charpente de bois, abside simple : aucune coupole de Sainte-Sophie du VIe siècle, aucun élément gothique. Point focal : une croix nue sur un fond de mosaïque dorée, sans corps ni visage, entourée uniquement de rinceaux végétaux et de tracés géométriques. Sur une paroi latérale, des couches d’enduit frais témoignent du recouvrement d’un décor, sans aucune figure visible. Au premier plan, un pupitre de bois avec un codex fermé, une lampe à huile et un petit panier de tesselles de verre ; un artisan en tunique de lin vu de dos travaille l’enduit à petite échelle au fond. Lumière oblique chaude, pierre et ocre, verre bleu profond, atmosphère solennelle et ambiguë : richesse du signe, absence des visages saints. Composition verticale claire et évocatrice, profondeur architecturale. Ni titre, ni texte, ni lettres, ni logo, ni signature, ni filigrane. Aucune représentation figurative sacrée, aucun crucifix, aucune icône.
