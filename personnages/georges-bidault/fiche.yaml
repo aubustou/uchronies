@@ -1,0 +1,11 @@
+schema_version: 1
+slug: georges-bidault
+nom: Georges Bidault
+fictif: false
+qualite: Résistant et homme d’État français, ministre des Affaires étrangères en 1954
+naissance: '1899-10-05'
+mort: '1983-01-27'
+alias: []
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Georges_Bidault
+nom_de_tri: Bidault, Georges

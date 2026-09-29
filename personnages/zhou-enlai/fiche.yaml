@@ -1,0 +1,11 @@
+schema_version: 1
+slug: zhou-enlai
+nom: Zhou Enlai
+fictif: false
+qualite: Premier ministre et diplomate de la République populaire de Chine
+naissance: '1898-03-05'
+mort: '1976-01-08'
+alias:
+- Chou En-lai
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Zhou_Enlai

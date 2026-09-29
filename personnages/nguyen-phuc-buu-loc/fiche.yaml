@@ -1,0 +1,12 @@
+schema_version: 1
+slug: nguyen-phuc-buu-loc
+nom: Nguyễn Phúc Bửu Lộc
+fictif: false
+qualite: Prince et diplomate, chef du gouvernement de l’État du Viêt Nam en 1954
+naissance: '1914-08-22'
+mort: '1990-02-27'
+alias:
+- Bửu Lộc
+- Nguyễn-Phước Bửu Lộc
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bửu_Lộc

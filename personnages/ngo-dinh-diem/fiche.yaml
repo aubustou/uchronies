@@ -1,0 +1,13 @@
+schema_version: 1
+slug: ngo-dinh-diem
+nom: Ngô Đình Diệm
+fictif: false
+qualite: Homme d’État vietnamien, président de la République du Viêt Nam de 1955 à
+  1963
+naissance: '1901-01-03'
+mort: '1963-11-02'
+alias:
+- Ngo Dinh Diem
+- Jean-Baptiste Ngô Đình Diệm
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ngô_Đình_Diệm

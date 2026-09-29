@@ -88,6 +88,8 @@ entites:
   - pham-van-dinh
   - nakahara-fusa
   - auguste-le-goff
+  - vo-nguyen-giap
+  - norodom-sihanouk
   personnages_libres:
   - Hideki Tōjō
   - Kuniaki Koiso
@@ -95,12 +97,10 @@ entites:
   - Henry Stimson
   - Chester Nimitz
   - Puyi
-  - Võ Nguyên Giáp
   - Kim Gu
   - Yeo Un-hyeong
   - Sukarno
   - Mohammad Hatta
-  - Norodom Sihanouk
   organisations:
   - Gouvernement impérial japonais
   - Commandement allié d’occupation du Japon

@@ -1,0 +1,13 @@
+schema_version: 1
+slug: arthur-radford
+nom: Arthur Radford
+fictif: false
+qualite: Amiral américain, président du comité des chefs d’état-major de 1953 à 1957
+naissance: '1896-02-27'
+mort: '1973-08-17'
+alias:
+- Arthur W. Radford
+- Arthur William Radford
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Arthur_W._Radford
+nom_de_tri: Radford, Arthur William

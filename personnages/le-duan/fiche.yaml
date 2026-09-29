@@ -1,0 +1,12 @@
+schema_version: 1
+slug: le-duan
+nom: Lê Duẩn
+fictif: false
+qualite: Dirigeant communiste vietnamien, organisateur des réseaux méridionaux
+naissance: '1907-04-07'
+mort: '1986-07-10'
+alias:
+- Le Duan
+- Lê Văn Nhuận
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lê_Duẩn

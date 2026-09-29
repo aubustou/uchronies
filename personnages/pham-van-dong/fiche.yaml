@@ -1,0 +1,11 @@
+schema_version: 1
+slug: pham-van-dong
+nom: Phạm Văn Đồng
+fictif: false
+qualite: Dirigeant et négociateur de la République démocratique du Viêt Nam à Genève
+naissance: '1906-03-01'
+mort: '2000-04-29'
+alias:
+- Pham Van Dong
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Phạm_Văn_Đồng

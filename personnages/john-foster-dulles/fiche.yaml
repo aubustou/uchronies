@@ -1,0 +1,11 @@
+schema_version: 1
+slug: john-foster-dulles
+nom: John Foster Dulles
+fictif: false
+qualite: Secrétaire d’État américain de 1953 à 1959
+naissance: '1888-02-25'
+mort: '1959-05-24'
+alias: []
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/John_Foster_Dulles
+nom_de_tri: Dulles, John Foster

@@ -1,0 +1,13 @@
+schema_version: 1
+slug: vo-nguyen-giap
+nom: Võ Nguyên Giáp
+fictif: false
+qualite: Général vietnamien, commandant des forces du Việt Minh
+naissance: '1911-08-25'
+mort: '2013-10-04'
+alias:
+- Giáp
+- Giap
+- Vo Nguyen Giap
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Võ_Nguyên_Giáp

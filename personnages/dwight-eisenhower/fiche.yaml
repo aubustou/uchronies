@@ -1,0 +1,14 @@
+schema_version: 1
+slug: dwight-eisenhower
+nom: Dwight D. Eisenhower
+fictif: false
+qualite: Président des États-Unis de 1953 à 1961
+naissance: '1890-10-14'
+mort: '1969-03-28'
+alias:
+- Dwight Eisenhower
+- Dwight David Eisenhower
+- Ike
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Dwight_D._Eisenhower
+nom_de_tri: Eisenhower, Dwight David

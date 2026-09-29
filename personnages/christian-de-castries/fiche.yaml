@@ -1,0 +1,12 @@
+schema_version: 1
+slug: christian-de-castries
+nom: Christian de Castries
+fictif: false
+qualite: Général français, commandant du camp retranché de Diên Biên Phủ en 1954
+naissance: '1902-08-11'
+mort: '1991-07-29'
+alias:
+- Christian de La Croix de Castries
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Christian_de_La_Croix_de_Castries
+nom_de_tri: Castries, Christian de La Croix de

@@ -1,0 +1,11 @@
+schema_version: 1
+slug: joseph-laniel
+nom: Joseph Laniel
+fictif: false
+qualite: Président du Conseil français de 1953 à 1954
+naissance: '1889-10-12'
+mort: '1975-04-08'
+alias: []
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Joseph_Laniel
+nom_de_tri: Laniel, Joseph

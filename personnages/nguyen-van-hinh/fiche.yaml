@@ -1,0 +1,12 @@
+schema_version: 1
+slug: nguyen-van-hinh
+nom: Nguyễn Văn Hinh
+fictif: false
+qualite: Général franco-vietnamien, chef d’état-major de l’armée de l’État du Viêt
+  Nam
+naissance: '1915-09-20'
+mort: '2004-06-26'
+alias:
+- Nguyen Van Hinh
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Nguyễn_Văn_Hinh
