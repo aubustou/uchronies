@@ -1,0 +1,12 @@
+schema_version: 1
+slug: walther-rathenau
+nom: Walther Rathenau
+fictif: false
+nom_de_tri: Rathenau, Walther
+qualite: Industriel, écrivain et ministre allemand des Affaires étrangères
+naissance: '1867-09-29'
+mort: '1922-06-24'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Walther_Rathenau
+alias:
+- Walter Rathenau

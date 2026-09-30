@@ -1,37 +1,103 @@
-{
-  "schema_version": 2,
-  "numero": "794",
-  "slug": "rathenau-rentre-chez-lui",
-  "titre": "Rathenau rentre chez lui",
-  "resume": "L’attentat de 1922 échoue.",
-  "date_divergence": "1922",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Le 24 juin 1922, l’attentat contre le ministre allemand des Affaires étrangères Walther Rathenau échoue et celui-ci reste une figure centrale de la diplomatie et du redressement de Weimar.",
-  "notes_conception": "Donner à la République un symbole durable de réussite plutôt qu’un martyr supplémentaire.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VII",
-    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
-    "plausibilite": "historique",
-    "echelle": "mondiale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '794'
+slug: rathenau-rentre-chez-lui
+titre: Rathenau rentre chez lui
+resume: Le 24 juin 1922, Rathenau survit à l’attentat de Berlin. Ses accords économiques avec la France
+  consolident une coalition parlementaire qui empêche l’arrivée de Hitler au pouvoir et maintient une
+  république de Weimar fragile jusqu’en juin 1936.
+date_divergence: '1922-06-24'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le freinage anticipé de son chauffeur déjoue la rafale et la grenade sur la Koenigsallee
+  : blessé au bras, Rathenau survit. Les réparations en nature et les commandes franco-allemandes raccourcissent
+  la résistance passive dans la Ruhr sans empêcher la ruine monétaire de 1923. Leurs bénéficiaires contribuent
+  à l’élection de Wilhelm Marx en 1925. Une délégation économique et des compromis sur l’assurance-chômage,
+  les banques et les travaux publics préservent ensuite la pratique parlementaire pendant la dépression.
+  Hitler reste hors du gouvernement ; au 24 juin 1936, la Sarre est revenue à l’Allemagne et la Rhénanie
+  demeure démilitarisée. Cette continuité protège des droits sans abolir le chômage, l’antisémitisme,
+  les privilèges industriels ni les conflits de puissance. Emil et Martha Rusch à Berlin et Jules Delattre
+  dans le Pas-de-Calais en éprouvent les gains et les coûts.'
+notes_conception: La survie agit par la continuité des négociations, les intérêts attachés aux contrats
+  et leur traduction électorale. Les dates et montants des accords alternatifs, les résultats électoraux
+  et les scènes privées relèvent de la fiction. Les dates des fiches de personnes réelles restent celles
+  de l’histoire réelle. La géolocalisation représente le mémorial du lieu de l’attentat, sans prétendre
+  situer la voiture au mètre près.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - economique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Koenigsallee, face à Erdener Straße, Berlin-Grunewald (lieu de l’attentat)
+  latitude: 52.4903
+  longitude: 13.2764
+editorial:
+  question_centrale: La survie d’un négociateur peut-elle rendre une république assez utile pour que ses
+    soutiens renoncent à la renverser ?
+  singularite: La survie de Weimar passe par des livraisons, des assurances sociales et des coalitions
+    intéressées ; trois personnages populaires mesurent ce que ces compromis protègent et ce qu’ils sacrifient.
+  conflit_structurant: La coopération économique donne des appuis au régime, mais favorise les grands
+    groupes et les experts ; sa légitimité dépend du contrôle parlementaire et des droits de ceux qui
+    paient les crises.
+  motifs:
+  - homme-providentiel
+  - idee-devenue-institution
+  - ordre-et-liberte-liberte-et-ordre
+entites:
+  personnages:
+  - walther-rathenau
+  - louis-loucheur
+  - joseph-wirth
+  - wilhelm-marx
+  - gustav-radbruch
+  - wilhelm-cuno
+  - hermann-muller
+  - heinrich-bruning
+  - hans-luther
+  - adam-stegerwald
+  - otto-braun
+  - carl-severing
+  - heinrich-held
+  - gustav-stresemann
+  - raymond-poincare
+  - aristide-briand
+  - pierre-laval
+  - leon-blum
+  - adolf-hitler
+  - paul-von-hindenburg
+  - emil-rusch
+  - martha-rusch
+  - jules-delattre
+  personnages_libres:
+  - Wladimir Woytinsky
+  - Fritz Tarnow
+  - Fritz Baade
+  - Marie-Elisabeth Lüders
+  organisations:
+  - AEG
+  - Parti démocrate allemand (DDP)
+  - Zentrum
+  - Parti social-démocrate d’Allemagne (SPD)
+  - Parti populaire allemand (DVP)
+  - Parti populaire bavarois (BVP)
+  - Reichsbank
+  - Reichswehr
+  - Organisation Consul
+  - Parti national-socialiste des travailleurs allemands (NSDAP)
+  - Société des Nations

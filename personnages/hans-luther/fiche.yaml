@@ -1,0 +1,10 @@
+schema_version: 1
+slug: hans-luther
+nom: Hans Luther
+fictif: false
+nom_de_tri: Luther, Hans
+qualite: Homme d’État allemand, président de la Reichsbank de 1930 à 1933
+naissance: '1879-03-10'
+mort: '1962-05-11'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hans_Luther

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: louis-loucheur
+nom: Louis Loucheur
+fictif: false
+nom_de_tri: Loucheur, Louis
+qualite: Industriel et ministre français, négociateur des réparations en nature
+naissance: '1872-08-12'
+mort: '1931-11-22'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_Loucheur

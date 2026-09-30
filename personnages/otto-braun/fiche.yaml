@@ -1,0 +1,10 @@
+schema_version: 1
+slug: otto-braun
+nom: Otto Braun
+fictif: false
+nom_de_tri: Braun, Otto
+qualite: Dirigeant social-démocrate et ministre-président de Prusse
+naissance: '1872-01-28'
+mort: '1955-12-15'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Otto_Braun

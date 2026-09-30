@@ -1,0 +1,10 @@
+schema_version: 1
+slug: hermann-muller
+nom: Hermann Müller
+fictif: false
+nom_de_tri: Müller, Hermann
+qualite: Chancelier social-démocrate allemand, chef de la grande coalition de 1928
+naissance: '1876-05-18'
+mort: '1931-03-20'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hermann_Müller

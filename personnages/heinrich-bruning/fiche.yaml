@@ -1,0 +1,10 @@
+schema_version: 1
+slug: heinrich-bruning
+nom: Heinrich Brüning
+fictif: false
+nom_de_tri: Brüning, Heinrich
+qualite: Chancelier allemand du Zentrum, partisan de la rigueur budgétaire
+naissance: '1885-11-26'
+mort: '1970-03-30'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Heinrich_Brüning

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: wilhelm-marx
+nom: Wilhelm Marx
+fictif: false
+nom_de_tri: Marx, Wilhelm
+qualite: Juriste et chancelier allemand du Zentrum, candidat à la présidence en 1925
+naissance: '1863-01-15'
+mort: '1946-08-05'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Wilhelm_Marx

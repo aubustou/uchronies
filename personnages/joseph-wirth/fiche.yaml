@@ -1,0 +1,10 @@
+schema_version: 1
+slug: joseph-wirth
+nom: Joseph Wirth
+fictif: false
+nom_de_tri: Wirth, Joseph
+qualite: Chancelier allemand du Zentrum, défenseur de la République de Weimar
+naissance: '1879-09-06'
+mort: '1956-01-03'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Joseph_Wirth

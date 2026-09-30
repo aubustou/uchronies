@@ -1,0 +1,10 @@
+schema_version: 1
+slug: heinrich-held
+nom: Heinrich Held
+fictif: false
+nom_de_tri: Held, Heinrich
+qualite: Ministre-président de Bavière, dirigeant du Parti populaire bavarois
+naissance: '1868-06-06'
+mort: '1938-08-04'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Heinrich_Held

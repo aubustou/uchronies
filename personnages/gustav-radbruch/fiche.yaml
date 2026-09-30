@@ -1,0 +1,10 @@
+schema_version: 1
+slug: gustav-radbruch
+nom: Gustav Radbruch
+fictif: false
+nom_de_tri: Radbruch, Gustav
+qualite: Juriste social-démocrate et ministre allemand de la Justice
+naissance: '1878-11-21'
+mort: '1949-11-23'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gustav_Radbruch
