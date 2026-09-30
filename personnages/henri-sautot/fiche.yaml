@@ -1,0 +1,12 @@
+schema_version: 1
+slug: henri-sautot
+nom: Henri Sautot
+fictif: false
+qualite: Administrateur colonial, gouverneur de la Nouvelle-Calédonie ralliée à la France libre
+naissance: '1885-05-05'
+mort: '1963-03-23'
+nom_de_tri: Sautot, Henri
+alias:
+- Sautot
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_Sautot

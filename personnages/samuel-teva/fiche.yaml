@@ -1,0 +1,9 @@
+schema_version: 1
+slug: samuel-teva
+nom: Samuel Teva
+fictif: true
+qualite: Traducteur puis rédacteur fictif de la radio de Papeete
+naissance: '1912'
+nom_de_tri: Teva, Samuel
+alias:
+- Samuel
