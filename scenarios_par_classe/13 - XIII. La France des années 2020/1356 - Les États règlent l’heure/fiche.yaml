@@ -2,22 +2,27 @@ schema_version: 2
 numero: '1356'
 slug: les-etats-reglent-l-heure
 titre: Les États règlent l’heure
-resume: Après l’exemple de Samoa, des petits États font du temps civil un instrument de souveraineté et les entreprises réclament des zones temporelles franches.
-date_divergence: '2026'
-precision_date: annee
+resume: Le 17 septembre 2026, Samoa propose à Apia la reconnaissance des calendriers administratifs. Des
+  expérimentations nationales aux guichets continus de Fos, les échanges doivent désormais négocier qui
+  peut fermer, qui attend et qui finance la disponibilité.
+date_divergence: '2026-09-17'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  Le vendredi supprimé par Samoa en 2011 cesse d’être une curiosité géographique et devient un précédent diplomatique. De petits
-  États réorganisent délibérément leurs semaines, décalent leurs week-ends, choisissent des heures nationales inhabituelles ou
-  imposent des cycles de travail propres. Chaque mesure est juridiquement modeste mais elle révèle que l’heure civile est aussi un
-  attribut de souveraineté. Les multinationales, dont les flux comptables et logistiques supportent mal ces différences,
-  réclament bientôt des zones temporelles franches. Le XXIe siècle découvre que les États ne gouvernent pas seulement le
-  territoire : ils déterminent aussi, dans des limites très concrètes, ce que signifie aujourd’hui.
+premisse_complete: Le 17 septembre 2026, le gouvernement samoan transforme une note technique en déclaration
+  diplomatique sur les dates civiles et la continuité des obligations. Sione Fepulea’i organise un répertoire
+  public des calendriers, bientôt rejoint par des autorités du Pacifique et de l’océan Indien. Les horaires
+  décalés de Vanuatu, les cycles hôteliers samoans et le quart d’heure tongien rendent visibles les coûts
+  de coordination. Les opérateurs réclament des zones temporelles franches ; Maurice puis la France n’en
+  acceptent que des dispositifs encadrés. À Marseille et à Fos, les factures de Courants du Sud et les
+  repos de la famille Richaud révèlent ce que la conversion en UTC ne résout pas. Après un accident logistique
+  en 2041, les contrats désignent des responsables de continuité. En 2047, les calendriers sont mieux
+  publiés et les obligations mieux documentées, mais la concentration économique et les inégalités de
+  disponibilité persistent.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: XIII
@@ -28,10 +33,44 @@ classement:
   - politique
   - economique
   - sociale
+  - institutionnelle
+  - infrastructurelle
   tonalites:
   - ambigue
-  - satirique
 relations:
   variantes: []
   scenarios_apparentes: []
-apport_original: Traiter les choix calendaires et horaires comme une géopolitique ordinaire plutôt que comme une excentricité nationale.
+apport_original: Traiter les choix calendaires et horaires comme une géopolitique ordinaire plutôt que
+  comme une excentricité nationale.
+lieux_divergence:
+- nom: Ministère des Affaires étrangères, bâtiment FMFM II, Apia, Samoa
+  latitude: -13.83036
+  longitude: -171.76672
+editorial:
+  question_centrale: Qui paie la continuité des échanges lorsque les États revendiquent le droit de choisir
+    leurs jours de fermeture ?
+  singularite: Une initiative samoane déplace la souveraineté vers les calendriers contractuels ; factures,
+    guichets et repos familiaux en mesurent les effets jusqu’en France.
+  conflit_structurant: Le droit public de choisir ses rythmes affronte la disponibilité exigée par les
+    acheteurs, tandis que les salariés cherchent à préserver un temps réellement commun.
+  motifs:
+  - empire-des-flux
+  - centre-contre-peripherie
+  - idee-devenue-institution
+entites:
+  personnages:
+  - sione-fepuleai
+  - sala-tuilagi
+  - lucien-richaud
+  - mireille-giraud
+  - eleonore-valette
+  - dev-beeharry
+  - litia-fepuleai
+  - bastien-richaud
+  - loic-kervadec
+  personnages_libres:
+  - Amandine Arnaud
+  organisations:
+  - Conseil de gestion du répertoire d’Apia
+  - Courants du Sud
+  - Repère Services
