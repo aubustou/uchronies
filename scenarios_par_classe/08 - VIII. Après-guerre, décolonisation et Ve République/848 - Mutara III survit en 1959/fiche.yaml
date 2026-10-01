@@ -1,37 +1,80 @@
-{
-  "schema_version": 2,
-  "numero": "848",
-  "slug": "mutara-iii-survit-en-1959",
-  "titre": "Mutara III survit en 1959",
-  "resume": "Pas de mort brutale à Usumbura.",
-  "date_divergence": "1959",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Le 25 juillet 1959, le mwami Mutara III Rudahigwa survit à son passage à l’hôpital d’Usumbura et demeure à la tête du Rwanda pendant la phase décisive de décolonisation.",
-  "notes_conception": "Ouvrir la possibilité d’une monarchie constitutionnelle indépendante.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VIII",
-    "periode": "Après-guerre, décolonisation et Ve République",
-    "plausibilite": "historique",
-    "echelle": "regionale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '848'
+slug: mutara-iii-survit-en-1959
+titre: Mutara III survit en 1959
+resume: Le 25 juillet 1959, Mutara III survit à Usumbura. En cédant le pouvoir aux élus, il permet une
+  monarchie constitutionnelle rwandaise qui traverse jusqu’en 1992 les alternances, les conflits fonciers
+  et la crise du café.
+date_divergence: '1959-07-25'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Le 25 juillet 1959, Mutara III Rudahigwa survit à son passage hospitalier à Usumbura.
+  Menacé de déposition et confronté aux violences rurales, il accepte de perdre les nominations locales,
+  les revenus coutumiers et le contrôle du gouvernement. Un référendum fictif en 1961 fonde une monarchie
+  parlementaire ; le Rwanda devient indépendant le 1er juillet 1962 avec Kayibanda à la tête du cabinet
+  et Rwagasana dans l’opposition. Les recours fonciers et le retour négocié des réfugiés limitent les
+  exclusions sans réparer toutes les pertes. Des coalitions civiles remplacent les gouvernements, contiennent
+  les ambitions militaires et encadrent la coopération française. Après la mort fictive de Mutara en 1978,
+  Kigeli V lui succède sous contrôle constitutionnel. Au 1er juillet 1992, le royaume conserve des voies
+  de contestation légales, malgré la crise du café, les discriminations et des réparations impayées.
+notes_conception: La survie médicale ouvre une négociation, sans effacer les violences ni garantir la
+  paix. Les accords, scrutins, chiffres et destins ultérieurs relèvent de la branche. Les dates des fiches
+  de personnes réelles restent celles de l’histoire attestée, non celles du scénario. Les causes médicales
+  de la mort historique de Mutara demeurent discutées.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  - economique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Hôpital Prince Régent Charles, Usumbura (aujourd’hui Bujumbura, Burundi)
+  latitude: -3.373
+  longitude: 29.362
+editorial:
+  question_centrale: Une monarchie peut-elle survivre à la décolonisation en garantissant le pouvoir de
+    ses adversaires ?
+  singularite: La survie du roi ne préserve son trône qu’au prix de défaites politiques ; les plaintes
+    foncières, l’école et les comptes du café mesurent les limites du compromis jusqu’en 1992.
+  conflit_structurant: La continuité dynastique et les garanties des minorités doivent composer avec l’émancipation
+    majoritaire, la redistribution foncière et la tentation de concentrer les armes.
+  motifs:
+  - homme-providentiel
+  - idee-devenue-institution
+  - ordre-et-liberte-liberte-et-ordre
+entites:
+  personnages:
+  - mutara-iii
+  - gregoire-kayibanda
+  - joseph-gitera
+  - michel-rwagasana
+  - kigeli-v
+  - rosalie-gicanda
+  - juvenal-habyarimana
+  - andre-ntaganda
+  - etienne-rukundo
+  - agnes-mukandoli
+  - paulin-sebatware
+  - leonard-habimana
+  personnages_libres: []
+  organisations:
+  - Union nationale rwandaise (UNAR)
+  - Parmehutu
+  - Association pour la promotion sociale de la masse (APROSOMA)
+  - Tutelle belge du Ruanda-Urundi
+  - Organisation des Nations unies
