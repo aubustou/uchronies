@@ -1,0 +1,7 @@
+# Jaquette — prompt de génération
+
+Image originale produite avec l'outil intégré `imagegen`, enregistrée dans `jaquette.png` au format PNG, 1024 × 1536 pixels. Les visages et le bâtiment sont imaginaires.
+
+## Prompt utilisé
+
+Use case: historical-scene. Jaquette originale d'un atlas uchronique, image portrait 2:3, 1024x1536. Intérieur modeste d'un atelier de peintre décorateur dans une maison rurale en pierre de Montrosier, Tarn, vers 1820. Un jeune maître tessinois d'une trentaine d'années et deux apprentis masculins adolescents en chemises de lin et gilets de travail de la Restauration reportent ensemble un motif de rinceau sur un grand carton piqué, posé sur une table rustique. Au premier plan, coffre de bois ouvert contenant des rouleaux de dessins, petits pots de pigments terreux, pinceaux et clef de fer. Une logeuse d'âge mûr se tient près de la porte, attentive aux ressources du ménage. À l'arrière, un carton de figure religieuse sans inscription appuyé au mur et la lumière d'une petite fenêtre donnant sur des toits de tuiles du Tarn. Illustration picturale historique sobre, texture de peinture mate, lumière latérale douce, ocres et bleus sourds, précision des mains et outils. Composition verticale lisible en miniature, le carton et les mains comme centre d'intérêt : transmission collective et fragilité matérielle, aucun héroïsme monumental. Aucun texte, aucune lettre, aucun titre, aucun logo, aucune signature, aucun filigrane, aucun objet moderne. Les visages sont des interprétations imaginaires, pas des portraits attestés.

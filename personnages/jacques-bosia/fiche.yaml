@@ -1,0 +1,10 @@
+schema_version: 1
+slug: jacques-bosia
+nom: Jacques Bosia
+fictif: false
+nom_de_tri: Bosia, Jacques
+qualite: Peintre tessinois de décors religieux dans le Midi
+naissance: '1788'
+mort: '1842'
+alias:
+- Bosia

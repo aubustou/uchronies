@@ -1,0 +1,9 @@
+schema_version: 1
+slug: elie-puech
+nom: Élie Puech
+fictif: true
+nom_de_tri: Puech, Élie
+qualite: Instituteur et auteur d'une notice locale attribuant au maître des œuvres des compagnons
+naissance: '1858'
+alias:
+- Puech
