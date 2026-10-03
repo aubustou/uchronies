@@ -32,6 +32,8 @@
   },
   "relations": {
     "variantes": [],
-    "scenarios_apparentes": []
+    "scenarios_apparentes": [
+      "le-fonctionnaire-garde-nekremenne-a-kharkiv"
+    ]
   }
 }
