@@ -1,0 +1,7 @@
+# Jaquette
+
+Image originale générée avec l’outil intégré imagegen. Source : `jaquette.png`, 1024 × 1536 pixels. Composition de fiction, sans valeur documentaire.
+
+## Prompt de génération
+
+Use case: historical-scene. Jaquette originale d’un roman uchronique français, illustration éditoriale peinte réaliste, format portrait 2:3, 1024x1536. Au premier plan un petit livret de passeport bordeaux usé et poussiéreux, couverture entièrement vierge, enfermé dans une pochette transparente de conservation posée sur des chemises de dossiers papier, bureau administratif du début des années 2000. Reflets de la pochette évoquant les barreaux verticaux des façades du World Trade Center. En arrière-plan estompé, rue de Manhattan en septembre 2001, poussière grise, papiers dispersés, silhouette lointaine de policier sans insigne lisible, aucune victime visible. Composition sobre et tendue, le minuscule objet domine une masse de dossiers dont les ramifications suggèrent dix ans de surveillance et de dépendance diplomatique. Palette gris cendre, bleu administratif, bordeaux profond, lumière latérale froide, texture papier et peinture raffinée. Aucune typographie, aucun titre, aucune lettre ni chiffre, aucun texte sur le passeport ou les dossiers, aucun logo, aucun emblème, aucune signature, aucun filigrane. Pas de document d’identité lisible, pas de photo d’identité, pas de biométrie moderne. Image de fiction évocatrice, pas une photographie de preuve authentique.
