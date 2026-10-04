@@ -1,0 +1,7 @@
+# Jaquette
+
+Image originale produite avec l’outil intégré imagegen, enregistrée sous `jaquette.png` (1024 × 1536 pixels). Composition évocatrice, sans prétention à restituer un site ferroviaire précis.
+
+## Prompt utilisé
+
+Jaquette originale d’un roman uchronique français, illustration historique peinte, format portrait 2:3, 1024x1536. Europe ferroviaire de 1957, esthétique gouache et lithographie éditoriale des années cinquante, matières de papier et lumière hivernale. Au premier plan, bureau de coordination : mains d’une comptable rapprochant deux registres sans inscriptions lisibles, chemise bleue, téléphone noir à cadran et téléimprimeur, rubans vierges. Au plan principal derrière une verrière, rame diesel internationale profilée rouge et crème des années 1950, sans marque, rails convergents. Dans la profondeur, évocation discrète d’un canal maritime et d’un cargo, intégrée à la composition comme une superposition picturale, pas un collage photographique. Les lignes des rails et des fils télégraphiques relient visuellement bureau, train et passage maritime : le pouvoir passe de la possession des ouvrages à la coordination. Atmosphère sobre, ambiguë, humaine, précise, sans triomphalisme ; bleu ardoise, crème, rouge sourd. Aucun titre, aucun texte, aucune lettre, aucun chiffre, aucun logo, aucune signature, aucun filigrane. Aucun ordinateur moderne, aucune fusée, aucun train contemporain.

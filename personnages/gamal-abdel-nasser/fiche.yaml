@@ -1,0 +1,12 @@
+schema_version: 1
+slug: gamal-abdel-nasser
+nom: Gamal Abdel Nasser
+fictif: false
+qualite: Président égyptien, auteur de la nationalisation du canal de Suez en 1956
+nom_de_tri: Nasser, Gamal Abdel
+alias:
+- Nasser
+naissance: '1918-01-15'
+mort: '1970-09-28'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gamal_Abdel_Nasser
