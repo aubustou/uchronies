@@ -1,0 +1,14 @@
+schema_version: 1
+slug: george-murray
+nom: George Murray
+fictif: false
+qualite: Officier de marine américain, commandant de l’Enterprise en 1941
+naissance: '1889'
+mort: '1956-06-18'
+alias:
+- George D. Murray
+- George Dominic Murray
+- Murray
+nom_de_tri: Murray, George
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/George_D._Murray

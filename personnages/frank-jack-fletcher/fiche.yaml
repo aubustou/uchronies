@@ -1,0 +1,13 @@
+schema_version: 1
+slug: frank-jack-fletcher
+nom: Frank Jack Fletcher
+fictif: false
+qualite: Amiral américain, commandant des forces aéronavales à Midway
+naissance: '1885'
+mort: '1973'
+alias:
+- Frank J. Fletcher
+- Fletcher
+nom_de_tri: Fletcher, Frank Jack
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Frank_J._Fletcher

@@ -1,0 +1,13 @@
+schema_version: 1
+slug: joseph-rochefort
+nom: Joseph Rochefort
+fictif: false
+qualite: Officier du renseignement naval américain, responsable de la station HYPO
+naissance: '1900'
+mort: '1976'
+alias:
+- Joseph John Rochefort
+- Rochefort
+nom_de_tri: Rochefort, Joseph
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Joseph_Rochefort

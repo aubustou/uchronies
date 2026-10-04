@@ -64,6 +64,7 @@ editorial:
   - empire-des-flux
 entites:
   personnages:
+  - chester-nimitz
   - hirohito
   - fumimaro-konoe
   - koichi-kido
@@ -95,7 +96,6 @@ entites:
   - Kuniaki Koiso
   - Cordell Hull
   - Henry Stimson
-  - Chester Nimitz
   - Puyi
   - Kim Gu
   - Yeo Un-hyeong

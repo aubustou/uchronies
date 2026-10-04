@@ -1,0 +1,14 @@
+schema_version: 1
+slug: philippe-leclerc-de-hauteclocque
+nom: Philippe Leclerc de Hauteclocque
+fictif: false
+qualite: Général français, commandant du corps expéditionnaire en Extrême-Orient
+naissance: '1902'
+mort: '1947'
+alias:
+- Philippe Leclerc
+- Leclerc
+- Philippe de Hauteclocque
+nom_de_tri: Leclerc de Hauteclocque, Philippe
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Philippe_Leclerc_de_Hauteclocque

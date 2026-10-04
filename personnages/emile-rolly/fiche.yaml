@@ -1,0 +1,9 @@
+schema_version: 1
+slug: emile-rolly
+nom: Émile Rolly
+fictif: true
+qualite: Transporteur fictif de Nouméa, dépendant des contrats militaires américains
+naissance: '1907'
+alias:
+- Rolly
+nom_de_tri: Rolly, Émile

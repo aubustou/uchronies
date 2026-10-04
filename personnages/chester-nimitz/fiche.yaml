@@ -1,0 +1,13 @@
+schema_version: 1
+slug: chester-nimitz
+nom: Chester Nimitz
+fictif: false
+qualite: Amiral américain, commandant en chef de la flotte du Pacifique
+naissance: '1885'
+mort: '1966'
+alias:
+- Nimitz
+- Chester William Nimitz
+nom_de_tri: Nimitz, Chester
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Chester_Nimitz

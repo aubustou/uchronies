@@ -1,0 +1,9 @@
+schema_version: 1
+slug: thomas-kelleher
+nom: Thomas Kelleher
+fictif: true
+qualite: Mécanicien fictif de l’US Navy, survivant de l’Enterprise
+naissance: '1915'
+alias:
+- Kelleher
+nom_de_tri: Kelleher, Thomas

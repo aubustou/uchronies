@@ -1,0 +1,13 @@
+schema_version: 1
+slug: ernest-king
+nom: Ernest King
+fictif: false
+qualite: Amiral américain, commandant de la flotte et chef des opérations navales
+naissance: '1878'
+mort: '1956'
+alias:
+- Ernest J. King
+- Ernest Joseph King
+nom_de_tri: King, Ernest
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ernest_J._King

@@ -1,0 +1,13 @@
+schema_version: 1
+slug: jean-sainteny
+nom: Jean Sainteny
+fictif: false
+qualite: Résistant et négociateur français en Indochine
+naissance: '1907-05-29'
+mort: '1978-02-25'
+alias:
+- Jean Roger
+- Sainteny
+nom_de_tri: Sainteny, Jean
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_Sainteny

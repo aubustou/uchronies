@@ -1,0 +1,12 @@
+schema_version: 1
+slug: isoroku-yamamoto
+nom: Isoroku Yamamoto
+fictif: false
+qualite: Amiral japonais, commandant en chef de la Flotte combinée
+naissance: '1884'
+mort: '1943'
+alias:
+- Yamamoto
+nom_de_tri: Yamamoto, Isoroku
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Isoroku_Yamamoto

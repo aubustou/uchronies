@@ -1,0 +1,14 @@
+schema_version: 1
+slug: william-halsey
+nom: William Halsey
+fictif: false
+qualite: Amiral américain, commandant du groupe de l’Enterprise en décembre 1941
+naissance: '1882-10-30'
+mort: '1959-08-16'
+alias:
+- Halsey
+- William F. Halsey
+- William Frederick Halsey Jr.
+nom_de_tri: Halsey, William
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/William_F._Halsey
