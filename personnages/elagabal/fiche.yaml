@@ -1,0 +1,12 @@
+schema_version: 1
+slug: elagabal
+nom: Élagabal
+fictif: false
+qualite: Empereur romain de 218 à 222 et prêtre du dieu solaire d’Émèse
+alias:
+- Héliogabale
+- Marcus Aurelius Antoninus
+- Sextus Varius Avitus Bassianus
+mort: 0222-03
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Héliogabale

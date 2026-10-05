@@ -1,0 +1,13 @@
+schema_version: 1
+slug: severe-alexandre
+nom: Sévère Alexandre
+fictif: false
+qualite: Empereur romain de 222 à 235, cousin et fils adoptif d’Élagabal
+alias:
+- Alexandre Sévère
+- Marcus Aurelius Severus Alexander
+- Alexien
+naissance: 0208
+mort: '0235'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sévère_Alexandre

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: ulpien
+nom: Ulpien
+fictif: false
+qualite: Juriste romain et préfet du prétoire sous Sévère Alexandre
+alias:
+- Domitius Ulpianus
+mort: '0223'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ulpien
