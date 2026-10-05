@@ -2,24 +2,83 @@ schema_version: 2
 numero: '1338'
 slug: les-jeux-de-paris-ne-se-terminent-jamais
 titre: Les Jeux de Paris ne se terminent jamais
-resume: Le succès mondial des cérémonies, des sites temporaires et des compétitions urbaines convainc le gouvernement de maintenir une partie du dispositif.
-date_divergence: 2024-08
-precision_date: mois
+resume: Le 12 août 2024, Matignon préserve la capacité d'une nouvelle cérémonie urbaine après les Jeux. Jusqu'en
+  2040, Paris institutionnalise un rendez-vous mensuel financé surtout par les plateformes, dont les emplois et
+  les contrats rendent l'arrêt coûteux, tandis que travailleurs et riverains négocient des limites.
+date_divergence: '2024-08-12'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Le succès mondial des cérémonies, des sites temporaires et des compétitions urbaines convainc le gouvernement de maintenir une partie du dispositif.
+premisse_complete: 'Le 12 août 2024, à Matignon, Gabriel Attal accepte, à la demande d''Emmanuel Macron, de faire
+  préserver pendant quatre-vingt-dix jours la capacité d''une nouvelle cérémonie urbaine. L''inventaire coordonné
+  par Solène Rivoal conserve des options contractuelles et des raccordements sans sacrifier les engagements paralympiques.
+  Trois manifestations pilotes débouchent sur une programmation mensuelle, puis sur le groupement public Scènes
+  de Paris en 2026.
 
 
-  Paris devient une capitale du spectacle permanent : chaque mois, monuments, rues et fleuve sont réquisitionnés pour une cérémonie mondiale financée par les plateformes. Les habitants vivent dans le décor continuellement renouvelé d’une France conçue pour être filmée.'
+  Les droits audiovisuels financent une filière régulière, mais imposent leurs formats et leurs échéances à la ville.
+  Joël Le Goff et Bastien Chabrol en éprouvent les conditions de travail ; Lucile Desforges et Mourad Tazi en supportent
+  les contraintes quotidiennes. L''accident de Bastien en 2031 impose de nouvelles protections. La baisse des garanties
+  commerciales provoque en 2035 un déficit de financement, puis un calendrier réduit à trois grandes productions
+  et neuf formats légers.
+
+
+  Les recours des Jours ordinaires et le pacte adopté en 2036 plafonnent les occupations des secteurs centraux,
+  en incluant montage et démontage. Au 31 décembre 2040, les comptes sont plus transparents et les usages mieux
+  protégés, mais la dépendance aux contrats, aux emplois et au marché des plateformes maintient les douze rendez-vous.
+  La France gagne un savoir-faire du spectacle urbain tout en soumettant une part de sa vie ordinaire et de sa représentation
+  culturelle aux exigences de l''image.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XIII
   periode: La France des années 2020
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - institutionnelle
+  - economique
+  - sociale
+  - culturelle
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Hôtel de Matignon, Paris, France
+  latitude: 48.854167
+  longitude: 2.320656
+editorial:
+  question_centrale: Qui peut décider qu'une ville cesse de se donner en spectacle lorsque ses emplois et ses contrats
+    dépendent de la cérémonie suivante ?
+  singularite: La permanence naît d'un inventaire de démontage et d'options contractuelles ; le récit suit jusqu'en
+    2040 les arbitrages des techniciens, des riverains, des commerçants et des acheteurs de droits.
+  conflit_structurant: La continuité des commandes et la visibilité internationale se heurtent au repos des travailleurs,
+    aux usages ordinaires de la ville et à la liberté de choisir ce qui mérite d'être montré.
+  motifs:
+  - idee-devenue-institution
+  - la-reussite-comme-catastrophe
+  - centre-contre-peripherie
+entites:
+  personnages:
+  - emmanuel-macron
+  - gabriel-attal
+  - anne-hidalgo
+  - joel-le-goff
+  - lucile-desforges
+  - solene-rivoal
+  - mourad-tazi
+  - etienne-vaucher
+  - bastien-chabrol
+  personnages_libres: []
+  organisations:
+  - Scènes de Paris (groupement public fictif)
+  - Les Jours ordinaires (association fictive)
+  - Méridien (groupe de diffusion fictif)
+  - Ville de Paris
+  - Préfecture de police de Paris
