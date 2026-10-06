@@ -1,0 +1,12 @@
+schema_version: 1
+slug: louis-rossel
+nom: Louis Rossel
+fictif: false
+nom_de_tri: Rossel, Louis
+qualite: Officier français et délégué à la Guerre de la Commune
+naissance: '1844-09-09'
+mort: '1871-11-28'
+alias:
+- Rossel
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_Rossel

@@ -2,30 +2,98 @@ schema_version: 2
 numero: '505'
 slug: les-prussiens-choisissent-la-commune
 titre: Les Prussiens choisissent la Commune
-resume: Bismarck considère qu’une France divisée est préférable à une France rapidement restaurée. Il retarde la libération des prisonniers destinés à Versailles et laisse passer discrètement des armes vers Paris.
-date_divergence: '1871'
+resume: 'Le 6 avril 1871, Bismarck ralentit les renforts de Versailles et autorise des livraisons d’armes
+  à Paris. Sauvée au prix du respect de la paix allemande, la Commune devient une autonomie municipale
+  française : ses droits sociaux survivent à la tutelle, sans effacer la dette politique de ses origines.'
+date_divergence: '1871-04-06'
 entites:
   personnages:
   - otto-von-bismarck
-precision_date: annee
+  - guillaume-ier
+  - helmuth-von-moltke-l-ancien
+  - adolphe-thiers
+  - louis-rossel
+  - francois-jourde
+  - charles-beslay
+  - eugene-varlin
+  - jules-valles
+  - charles-delescluze
+  - jules-favre
+  - georges-clemenceau
+  - nathalie-lemel
+  - andre-leo
+  - edouard-vaillant
+  - louise-michel
+  - auguste-blanqui
+  - augustin-vignal
+  - josephine-ridet
+  personnages_libres:
+  - Georges Darboy
+  - Raoul Rigault
+  - Léon Gambetta
+  organisations:
+  - Commune de Paris
+  - Gouvernement de Versailles
+  - Banque de France
+  - Garde nationale
+  - Union des femmes pour la défense de Paris et les soins aux blessés
+  - Ligue d’union républicaine des droits de Paris
+  - Association internationale des travailleurs
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Bismarck estime qu’une France divisée est préférable à une France rapidement restaurée. Il retarde la libération des prisonniers français destinés à renforcer Versailles et laisse discrètement passer des armes vers Paris.
+premisse_complete: 'À Berlin, le 6 avril 1871, Bismarck obtient de Guillaume Ier un essai limité : retarder
+  des rapatriements de prisonniers vers Versailles et tolérer le passage d’armes françaises capturées
+  vers Paris. La pression allemande suspend l’assaut général ; la Commune accepte de ne pas entraver le
+  traité de Francfort et de contribuer aux charges nationales.
 
 
-  La Commune survit grâce à l’Allemagne qu’elle déteste. En échange, Berlin exige l’application du traité de paix, l’abandon de l’Alsace-Lorraine et peut-être une neutralité française durable.
+  La convention fictive de Saint-Denis, en septembre 1871, maintient Paris dans la France avec des pouvoirs
+  municipaux étendus. La survie révolutionnaire repose sur l’octroi, le crédit bancaire et des concessions
+  de propriété. Un engagement national de dix ans contre les alliances offensives visant l’Allemagne alourdit
+  le compromis en 1873 ; l’occupation prend fin en 1874 et une loi française pérennise l’autonomie parisienne
+  en 1876.
 
 
-  Les communards doivent décider s’ils acceptent le soutien de l’ennemi pour sauver la révolution. Leur régime naît avec un péché originel : avoir consolidé l’unité allemande pour empêcher la restauration française.'
+  Jusqu’au 18 mars 1886, les parcours d’Augustin Vignal, ouvrier associé dont l’atelier fait faillite,
+  et de Joséphine Ridet, lingère devenue électrice municipale, mesurent les acquis et les exclusions du
+  régime. Le vote municipal féminin apparaît en 1883 et le protocole de 1884 remplace la contrainte diplomatique
+  initiale par des obligations plus réciproques. L’Alsace-Lorraine reste annexée ; les captifs, les contribuables
+  et les colonisés rappellent le prix inégal d’une révolution devenue administration.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: V
   periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  - economique
+  - militaire
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Berlin, Allemagne
+  latitude: 52.5167
+  longitude: 13.3833
+editorial:
+  question_centrale: Une révolution sauvée par l’ennemi peut-elle transformer sa dépendance en libertés
+    sans effacer ceux qui en paient le prix ?
+  singularite: La Commune survit comme municipalité française et affronte quinze années de budgets, de
+    crédit, d’élections et de conflits du travail, plutôt que de devenir un État révolutionnaire victorieux.
+  conflit_structurant: Préserver les droits conquis oblige à respecter la paix du vainqueur, la dette
+    et les contrats ; rendre ces compromis contestables menace les dirigeants qui ont assuré la survie.
+  motifs:
+  - victoire-empoisonnee
+  - idee-devenue-institution
+  - centre-contre-peripherie

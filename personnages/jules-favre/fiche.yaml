@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jules-favre
+nom: Jules Favre
+fictif: false
+nom_de_tri: Favre, Jules
+qualite: Avocat républicain et ministre des Affaires étrangères en 1871
+naissance: '1809-03-21'
+mort: '1880-01-19'
+alias:
+- Favre
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jules_Favre

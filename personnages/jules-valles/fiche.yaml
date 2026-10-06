@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jules-valles
+nom: Jules Vallès
+fictif: false
+nom_de_tri: Vallès, Jules
+qualite: Écrivain, journaliste et élu de la Commune de Paris
+naissance: '1832-06-11'
+mort: '1885-02-14'
+alias:
+- Vallès
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jules_Vallès

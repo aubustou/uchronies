@@ -1,0 +1,12 @@
+schema_version: 1
+slug: edouard-vaillant
+nom: Édouard Vaillant
+fictif: false
+nom_de_tri: Vaillant, Édouard
+qualite: Socialiste et délégué à l’Enseignement de la Commune de Paris
+naissance: '1840-01-29'
+mort: '1915-12-18'
+alias:
+- Vaillant
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Édouard_Vaillant

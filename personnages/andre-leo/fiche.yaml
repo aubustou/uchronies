@@ -1,0 +1,13 @@
+schema_version: 1
+slug: andre-leo
+nom: André Léo
+fictif: false
+nom_de_tri: Léo, André
+qualite: Écrivaine féministe et militante de la Commune de Paris
+naissance: '1824-08-18'
+mort: '1900-05-20'
+alias:
+- Léodile Béra
+- Victoire Léodile Béra
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/André_Léo

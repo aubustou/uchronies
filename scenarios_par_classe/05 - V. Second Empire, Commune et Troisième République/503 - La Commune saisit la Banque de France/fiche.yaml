@@ -72,8 +72,7 @@ entites:
   - baptiste-rouchon
   - felicite-le-goff
   - emile-vautrin-banque
-  personnages_libres:
-  - Jules Favre
+  - jules-favre
   organisations:
   - Banque de France
   - Comité central de la Garde nationale

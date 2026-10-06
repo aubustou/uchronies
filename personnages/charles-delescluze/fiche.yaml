@@ -1,0 +1,12 @@
+schema_version: 1
+slug: charles-delescluze
+nom: Charles Delescluze
+fictif: false
+nom_de_tri: Delescluze, Charles
+qualite: Journaliste républicain et délégué à la Guerre de la Commune
+naissance: '1809-10-02'
+mort: '1871-05-25'
+alias:
+- Delescluze
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_Delescluze
