@@ -1,0 +1,12 @@
+schema_version: 1
+slug: felix-houphouet-boigny
+nom: Félix Houphouët-Boigny
+fictif: false
+nom_de_tri: Houphouët-Boigny, Félix
+qualite: Député de Côte d’Ivoire, puis premier président de la République ivoirienne
+alias:
+- Houphouët-Boigny
+naissance: '1905-10-18'
+mort: '1993-12-07'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Félix_Houphouët-Boigny

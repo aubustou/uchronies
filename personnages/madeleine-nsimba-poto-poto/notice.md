@@ -1,0 +1,1 @@
+Personnage original du scénario 739, née vers 1915 dans le Pool. Cette commerçante de Poto-Poto est distincte de son homonyme du scénario « Des officiers congolais avant l’indépendance », épouse de Joseph Nsimba au Congo belge. Aucun lien entre ces deux personnages n’est établi par les récits. La naissance approximative n’est pas enregistrée comme une date certaine.

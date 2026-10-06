@@ -2,24 +2,82 @@ schema_version: 2
 numero: '739'
 slug: felix-eboue-abolit-lindigenat-en-pleine-guerre
 titre: Félix Éboué abolit l’indigénat en pleine guerre
-resume: À Brazzaville, Félix Éboué convainc de Gaulle que la France libre ne survivra pas sans une rupture coloniale spectaculaire. En 1941, l’indigénat est aboli en Afrique équatoriale française et des assemblées territoriales élues sont créées.
-date_divergence: '1941'
-precision_date: annee
+resume: Le 8 novembre 1941, à Brazzaville, Éboué propose à la France libre l’abolition de l’indigénat
+  et des assemblées élues en AEF. Les droits promis aux combattants empêchent la restauration coloniale
+  intégrale et conduisent à quatre États souverains associés, encore dépendants de la France en 1961.
+date_divergence: '1941-11-08'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'À Brazzaville, Félix Éboué convainc de Gaulle que la France libre ne survivra pas sans une rupture coloniale spectaculaire. En 1941, l’indigénat est aboli en Afrique équatoriale française et des assemblées territoriales élues sont créées.
+premisse_complete: 'Le 8 novembre 1941, Éboué transmet depuis Brazzaville un projet d’ordonnance à de
+  Gaulle. Acceptée le 12 et promulguée le 20 novembre, la réforme abolit les sanctions administratives
+  de l’indigénat en AEF, encadre les réquisitions et institue quatre assemblées élues selon un suffrage
+  encore inégal. Allocations, pensions et recours rendent l’engagement militaire plus acceptable, mais
+  coûtent des crédits et nourrissent des conflits sur le travail, les impôts et les prélèvements de guerre.
 
 
-  Des dizaines de milliers d’Africains rejoignent les forces françaises, mais ils combattent désormais pour une fédération promise, non pour le retour de l’ancien empire. En 1945, Paris découvre que la victoire interdit politiquement toute restauration coloniale intégrale.'
+  Après la mort d’Éboué en 1944, élus, salariés et anciens combattants défendent des droits devenus opposables.
+  Un pacte fédéral asymétrique en 1946, puis l’élargissement du suffrage ne suppriment ni les clientèles
+  ni les inégalités. La solidarité budgétaire et les guerres coloniales divisent les partenaires. Le droit
+  de sortie reconnu en 1958 conduit aux souverainetés négociées de 1960 : au 20 novembre 1961, Congo,
+  Gabon, Centrafrique et Tchad restent liés par une union des transports et des douanes, et associés à
+  la France par des accords monétaires, militaires et de pensions. La contrainte coloniale recule sans
+  que disparaissent les dépendances économiques et politiques.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - institutionnelle
+  - politique
+  - sociale
+  - economique
+  - militaire
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Gouvernement général de l’AEF, actuel palais du Peuple, Brazzaville
+  latitude: -4.2658
+  longitude: 15.2806
+editorial:
+  question_centrale: Des droits accordés pour gagner une guerre peuvent-ils obliger la puissance coloniale
+    après la victoire ?
+  singularite: La promesse fédérale se mesure aux pensions, aux budgets et aux recours ; ces institutions
+    survivent à Éboué et conduisent à une souveraineté associée plutôt qu’à une fédération unifiée.
+  conflit_structurant: Paris veut conserver les hommes, les recettes et le commandement ; les assemblées
+    africaines exigent que le consentement militaire ouvre un droit durable de contrôle et de départ.
+  motifs:
+  - idee-devenue-institution
+  - centre-contre-peripherie
+  - confederation-instable
+entites:
+  personnages:
+  - felix-eboue
+  - charles-de-gaulle
+  - rene-pleven
+  - jean-felix-tchicaya
+  - barthelemy-boganda
+  - lamine-gueye
+  - felix-houphouet-boigny
+  - etienne-tchicaya
+  - andre-mabiala
+  - madeleine-nsimba-poto-poto
+  - leon-mba
+  personnages_libres:
+  - Eugénie Éboué
+  organisations:
+  - France libre
+  - Comité national français
+  - Assemblées territoriales de l’AEF
+  - Chambre des territoires
+  - Union équatoriale des transports et des douanes

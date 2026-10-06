@@ -1,0 +1,12 @@
+schema_version: 1
+slug: leon-mba
+nom: Léon Mba
+fictif: false
+nom_de_tri: Mba, Léon
+qualite: Premier président de la République gabonaise
+alias:
+- Léon M’ba
+naissance: '1902-02-09'
+mort: 1967-11
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Léon_Mba
