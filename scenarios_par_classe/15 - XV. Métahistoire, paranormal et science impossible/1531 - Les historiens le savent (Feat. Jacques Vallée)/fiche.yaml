@@ -89,7 +89,8 @@ entites:
 relations:
   variantes:
     - les-historiens-le-savent
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - le-hasard-n-est-pas-isotrope
 apport_original: >-
   Une théorie du contrôle devient une histoire des preuves elles-mêmes : le
   phénomène ne cache pas le passé, il organise l’échec de toute tentative pour

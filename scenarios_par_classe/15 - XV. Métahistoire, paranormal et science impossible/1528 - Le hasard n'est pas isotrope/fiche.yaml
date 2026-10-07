@@ -3,341 +3,67 @@ numero: "1528"
 slug: le-hasard-n-est-pas-isotrope
 titre: Le hasard n'est pas isotrope
 resume: >-
-  Entre 1977 et le début des années 1980, Jacques Vallée transforme son intuition
-  d’un système de contrôle en protocole expérimental. Chaque tentative rigoureuse
-  produit un résultat direct nul, puis se défait par une succession d’occasions
-  parfaitement rationnelles : le hasard semble favoriser les trajectoires qui
-  rendent l’expérience impossible à poursuivre.
-date_divergence: "1977"
-precision_date: annee
+  À Paris, en novembre 1977, Jacques Vallée finance une étude contradictoire de
+  son hypothèse de contrôle. Les tirages restent normaux, mais les équipes de
+  « Ramifications » se dispersent au gré de bonnes nouvelles. Jusqu’en 2004,
+  une anomalie fragile de leur maintien nourrit un soupçon que ni les réplications
+  inachevées ni une petite étude stable ne permettent de trancher.
+date_divergence: "1977-11"
+precision_date: mois
 lieux_divergence:
   - nom: "Paris, France"
-    latitude: 48.8566
-    longitude: 2.3522
+    latitude: 48.8567
+    longitude: 2.3519
 entites:
   personnages:
     - jacques-vallee
     - jacques-bergier
+    - etienne-veyrac
+    - denise-ravel
+    - lucien-breant
+    - gerard-soubeyran
+    - peter-henshaw
+    - alan-mercer-ramifications
+  organisations:
+    - Ramifications (programme fictif)
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  Au milieu des années 1970, Jacques Vallée s’éloigne de plus en plus de
-  l’hypothèse extraterrestre classique. Les OVNI lui paraissent moins intéressants
-  comme véhicules que comme manifestations d’un phénomène qui agit sur les
-  témoins, les croyances et peut-être sur les sociétés elles-mêmes.
-
-  Son intuition est celle d’un **système de contrôle**.
-
-  Quelque chose produit des manifestations, observe leurs effets, puis modifie son
-  comportement en fonction de la réponse obtenue. Une boucle de rétroaction.
-
-  Vallée ne sait pas ce qui se trouve derrière. Une intelligence non humaine, un
-  phénomène psychique, une propriété inconnue de la nature ou tout autre chose. Il
-  considère justement que chercher trop tôt l’identité de l’opérateur est une
-  erreur.
-
-  La première question doit être plus simple :
-
-  **le système répond-il lorsqu’on agit sur lui ?**
-
-  En 1975, lors d’une discussion avec Jacques Bergier, celui-ci s’enthousiasme pour
-  les réflexions de Vallée sur les systèmes d’apprentissage et de contrôle. Bergier
-  lui oppose une objection qui reste longtemps sans conséquence : Vallée suppose
-  encore que la totalité du système se trouve dans l’univers qu’il observe.
-
-  Bergier parle de son « Multiverse », d’un réel dont notre univers ne serait qu’une
-  projection partielle, peut-être seulement une région accessible parmi d’autres.
-
-  Vallée trouve l’idée stimulante, mais inutilisable.
-
-  Bergier meurt en 1978.
-
-  Durant les années suivantes, Vallée continue de chercher comment tester son
-  hypothèse.
-
-  Les expériences directes ne donnent rien. Les observations d’OVNI restent
-  ambiguës, les témoignages contradictoires, les phénomènes impossibles à provoquer
-  ou à reproduire. Chaque tentative se dissout dans le bruit.
-
-  Vallée commence alors à soupçonner qu’il cherche une réaction trop spectaculaire.
-
-  Un système de contrôle efficace n’aurait aucun intérêt à produire des événements
-  impossibles.
-
-  Il lui suffirait de modifier très légèrement les conditions initiales aux endroits
-  où une différence minuscule peut entraîner des conséquences considérables.
-
-  Une minute de retard.
-
-  Une panne légèrement plus longue que prévu.
-
-  Un dossier placé sur une autre pile.
-
-  Une personne qui accepte une offre d’emploi.
-
-  Un rendez-vous reporté.
-
-  Rien qui viole les lois naturelles.
-
-  Seulement des événements parfaitement possibles, placés aux endroits où le monde
-  est particulièrement sensible à de petites variations.
-
-  Vallée commence à traiter l’Histoire comme un gigantesque système dynamique.
-
-  L’essor de l’informatique lui permet de constituer progressivement des corpus
-  mêlant accidentologie, données techniques, trajectoires individuelles, décisions
-  administratives et événements historiques. Il recherche moins les grandes
-  catastrophes que les situations dans lesquelles un détail apparemment négligeable
-  semble avoir produit une divergence disproportionnée.
-
-  Les résultats sont troublants.
-
-  Mais ils ne prouvent rien.
-
-  Un statisticien qui travaille avec lui démontre rapidement le problème : on ne
-  connaît pas la probabilité réelle des événements historiques alternatifs. Il est
-  impossible de dire sérieusement qu’une décision ministérielle avait 40 % de
-  chances d’aller dans un sens et 60 % dans l’autre.
-
-  Le corpus historique peut suggérer quelque chose.
-
-  Il ne peut pas établir un modèle nul solide.
-
-  Vallée l’accepte.
-
-  L’Histoire devient alors non une preuve, mais un réservoir d’hypothèses.
-
-  Il lui faut construire une expérience dans laquelle les probabilités seront
-  connues **avant** que les événements se produisent.
-
-  Il imagine un protocole distribué entre plusieurs équipes indépendantes.
-
-  Des générateurs physiques aléatoires déterminent un très grand nombre de
-  décisions minuscules. Certaines n’ont aucune conséquence. D’autres déclenchent
-  des procédures volontairement conçues pour produire des ramifications mesurables :
-  choix de priorités administratives, allocation de temps informatique, affectation
-  de microbudgets, ordres de traitement de dossiers, calendriers expérimentaux.
-
-  Chaque décision prise isolément est sans importance.
-
-  Mais certaines peuvent être amplifiées par les systèmes auxquels elles sont
-  connectées.
-
-  Les critères d’analyse sont fixés avant l’expérience.
-
-  Les seuils statistiques sont préenregistrés.
-
-  Les données sont dupliquées.
-
-  Plusieurs équipes doivent pouvoir reproduire indépendamment l’expérience.
-
-  Le statisticien reste volontairement hostile à l’hypothèse de Vallée et cherche
-  systématiquement les biais, les comparaisons multiples, les artefacts et les
-  analyses a posteriori.
-
-  L’expérience commence.
-
-  Et ne donne rien.
-
-  Les générateurs se comportent normalement.
-
-  Les distributions sont conformes aux attentes.
-
-  Aucune corrélation spectaculaire.
-
-  Aucune apparition.
-
-  Aucun message.
-
-  Aucune violation statistique sérieuse.
-
-  L’expérience est un échec.
-
-  Puis les choses commencent à se défaire.
-
-  Un collaborateur essentiel reçoit une proposition de poste exceptionnelle et
-  quitte le projet.
-
-  Un autre obtient enfin le financement qu’il attendait depuis des années pour ses
-  propres recherches.
-
-  Une équipe partenaire est réorganisée après un changement de direction.
-
-  Un laboratoire doit consacrer ses ressources informatiques à un programme jugé
-  plus prioritaire.
-
-  Un statisticien se voit proposer une chaire.
-
-  Une duplication des données est perdue après une panne parfaitement ordinaire.
-
-  Une autorisation administrative tarde suffisamment pour repousser la seconde série
-  d’essais.
-
-  Aucun événement n’est extraordinaire.
-
-  La plupart sont même heureux.
-
-  Les chercheurs ne sont pas menacés.
-
-  Ils ont simplement de meilleures choses à faire.
-
-  En quelques mois, l’expérience devient impossible à répéter dans les conditions
-  prévues.
-
-  Vallée hésite à voir quoi que ce soit là-dedans.
-
-  Son statisticien lui rappelle qu’il est en train de commettre exactement l’erreur
-  contre laquelle ils s’étaient protégés : transformer après coup une succession
-  d’événements banals en motif significatif.
-
-  Vallée abandonne l’idée.
-
-  Puis il remarque que la dispersion du programme elle-même peut être quantifiée.
-
-  Pas les intentions des chercheurs.
-
-  Pas leurs décisions.
-
-  Mais certains éléments périphériques : délais administratifs, pannes, changements
-  de calendrier, redistributions de personnel, interruptions techniques, durée
-  effective des collaborations.
-
-  Pris séparément, tout est banal.
-
-  Pris ensemble, le rythme auquel le dispositif expérimental a perdu sa capacité de
-  fonctionner devient difficile à concilier avec les taux de base disponibles.
-
-  Pas impossible.
-
-  Simplement très improbable.
-
-  Vallée tente alors une seconde expérience.
-
-  Cette fois, le protocole inclut non seulement les variables expérimentales, mais
-  également les conditions nécessaires à la poursuite de l’expérience.
-
-  La stabilité du laboratoire devient elle-même une variable observée.
-
-  Résultat direct : encore nul.
-
-  Puis le même phénomène recommence.
-
-  Pas de la même manière.
-
-  Cette fois aucune panne importante.
-
-  Aucun problème administratif spectaculaire.
-
-  Mais les chercheurs partent, les priorités changent, des possibilités
-  professionnelles inattendues apparaissent, les calendriers se décalent et le
-  financement devient soudain plus utile ailleurs.
-
-  À nouveau, personne n’a rien fait d’irrationnel.
-
-  À nouveau, la répétition devient presque impossible.
-
-  Vallée ressort alors ses anciennes notes.
-
-  Il retrouve la conversation avec Bergier.
-
-  Et comprend enfin ce qui l’avait gêné dans son modèle depuis le début.
-
-  Il cherchait une boucle de rétroaction entièrement contenue dans l’univers
-  observable.
-
-  Mais si Bergier avait raison — même partiellement — la partie essentielle du
-  système pourrait être inaccessible.
-
-  Nous ne verrions jamais le mécanisme.
-
-  Seulement les états successifs du monde qu’il produit.
-
-  Ce que nous appelons hasard pourrait être la manifestation locale d’un mécanisme
-  de sélection opérant dans un espace de possibilités beaucoup plus vaste.
-
-  Le système n’aurait alors nul besoin de provoquer l’impossible.
-
-  Il lui suffirait de favoriser légèrement certaines trajectoires parmi toutes
-  celles qui restent naturellement accessibles.
-
-  Vallée refuse toutefois d’identifier cette hypothèse au multivers d’Everett ou à
-  une interprétation particulière de la mécanique quantique.
-
-  Bergier lui a fourni une image mentale.
-
-  Pas une théorie physique.
-
-  Plus troublant encore, Vallée commence à douter du rôle des OVNI dans sa propre
-  découverte.
-
-  Peut-être constituent-ils des manifestations du système.
-
-  Peut-être seulement un phénomène parallèle soumis aux mêmes règles.
-
-  Peut-être une classe d’événements sans aucun rapport qui lui a donné, par accident,
-  la bonne intuition.
-
-  Peut-être même une fausse piste complète.
-
-  Vallée aurait alors eu raison grâce aux OVNI sans nécessairement avoir eu raison
-  sur les OVNI.
-
-  Il publie une partie de ses résultats.
-
-  Les réactions sont partagées.
-
-  Quelques chercheurs considèrent ses protocoles suffisamment étranges pour mériter
-  d’être reproduits.
-
-  D’autres soulignent le défaut fondamental de l’hypothèse : si l’échec d’une
-  expérience peut toujours être interprété comme une réaction du système, celui-ci
-  devient impossible à réfuter.
-
-  Le statisticien finit par formuler l’objection la plus brutale :
-
-  **« Jacques, tu viens de construire une théorie dans laquelle l’impossibilité de
-  démontrer la théorie devient une preuve de la théorie. »**
-
-  Vallée sait qu’il a raison.
-
-  Et pourtant les chiffres restent là.
-
-  Les projets de réplication apparaissent.
-
-  Puis les équipes changent.
-
-  Les financements sont réaffectés.
-
-  Les chercheurs trouvent d’autres sujets.
-
-  Certains obtiennent des promotions remarquables.
-
-  D’autres abandonnent simplement une piste devenue trop coûteuse pour leur
-  réputation.
-
-  Quelques années plus tard, presque personne ne travaille plus sur le problème.
-
-  Vallée poursuit lui-même d’autres activités.
-
-  Sa carrière lui offre suffisamment d’occasions passionnantes pour qu’il puisse
-  parfaitement expliquer pourquoi il consacre moins de temps à cette recherche.
-
-  Il ne saura jamais si cette trajectoire personnelle constitue elle aussi une
-  réponse.
-
-  Il ne saura jamais s’il a découvert une intelligence, une propriété statistique
-  fondamentale du réel, un mécanisme du multivers ou simplement une manière
-  extrêmement sophistiquée de transformer le hasard en intention.
-
-  Il sait seulement une chose.
-
-  Chaque fois qu’il construit un dispositif capable, en principe, de répondre à la
-  question, le monde reste parfaitement normal.
-
-  Puis le dispositif cesse progressivement d’exister.
-
-  **L’Histoire n’est peut-être pas écrite. Elle est corrigée.**
+  À Paris, en novembre 1977, Jacques Vallée rémunère le statisticien fictif
+  Étienne Veyrac pour soumettre son hypothèse de contrôle à une étude
+  contradictoire. Leur feuille à deux colonnes fixe les raisons de poursuivre
+  et celles de renoncer. Une conversation fictive avec Jacques Bergier, située
+  en 1975, fournit une image du « Multiverse », sans théorie physique ni preuve.
+
+  Après l’échec des observations et des corpus historiques dépourvus de modèle
+  nul défendable, le programme fictif Ramifications relie des tirages physiques
+  calibrés à de petites décisions techniques, à Paris, Lyon et en Californie.
+  Le plan d’analyse est déposé avant les résultats. En 1983, les tests directs
+  sont nuls. Les promotions, contrats et retards ordinaires dispersent ensuite
+  les moyens nécessaires à la répétition, sans détruire les résultats conservés.
+
+  Les calendriers de Denise Ravel permettent de définir une nouvelle variable :
+  la capacité effective de refaire une série. En 1986, quatre ateliers et douze
+  projets témoins sont suivis prospectivement pendant dix-huit mois. Les tests
+  directs restent nuls. Trois ateliers perdent leur capacité de répétition,
+  contre deux témoins ; l’anomalie dépend toutefois du modèle, du recrutement
+  et des dépendances communes. Les analyses de sensibilité fragilisent le seuil
+  atteint par le calcul principal.
+
+  Vallée imagine une sélection de trajectoires possibles dont le mécanisme
+  resterait inaccessible. Veyrac lui oppose le risque d’une théorie qui absorbe
+  jusqu’à ses échecs. Les deux grandes réplications ne franchissent pas leur
+  seuil de lancement et ne comptent donc pas comme confirmations. Une petite
+  étude obtient un résultat nul et une stabilité ordinaire : Vallée refuse
+  d’y voir un camouflage du système.
+
+  Au 23 novembre 2004, les archives restent consultables, mais le programme
+  n’a plus d’équipe disponible. Quelques ateliers français conservent ses
+  méthodes de suivi de la reproductibilité ; aucune institution ne maîtrise
+  le hasard. Une intelligence, une propriété impersonnelle des organisations
+  et une construction interprétative demeurent des lectures concurrentes,
+  sans révélation finale.
 notes_conception: |-
   Le scénario doit rester intégralement dans l’univers intellectuel de Jacques
   Vallée.
@@ -804,23 +530,40 @@ notes_conception: |-
 
   **L’Histoire n’est peut-être pas écrite. Elle est corrigée.**
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XV
   periode: Métahistoire, paranormal et science impossible
-  plausibilite: science_impossible
-  echelle: cosmique
+  plausibilite: speculative
+  echelle: locale
   dominantes:
     - scientifique
-    - culturelle
+    - sociale
+    - institutionnelle
   tonalites:
     - ambigue
+editorial:
+  question_centrale: >-
+    Comment tester un contrôle du hasard sans transformer l’impossibilité
+    de répéter l’expérience en preuve de ce contrôle ?
+  singularite: >-
+    Les instruments ne révèlent rien ; la variable troublante est la disponibilité
+    collective des chercheurs. Une petite étude stable résiste au soupçon,
+    tandis que les bonnes nouvelles dispersent le programme principal.
+  conflit_structurant: >-
+    Maintenir une question réfutable exige une continuité de travail que chacun
+    peut raisonnablement quitter ; préserver l’hypothèse menace alors la liberté
+    des collaborateurs et la discipline de preuve qui la rendait testable.
+  motifs:
+    - la-reussite-comme-catastrophe
+    - gardiens-de-continuite
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - les-historiens-le-savent-feat-jacques-vallee
 apport_original: >-
   Traiter l’hypothèse de contrôle de Jacques Vallée comme un problème expérimental :
   la seule réponse observable d’un système qui infléchit les trajectoires possibles
