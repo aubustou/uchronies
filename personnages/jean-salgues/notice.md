@@ -1,0 +1,3 @@
+# Jean Salgues
+
+Personnage fictif du scénario « La gare est sur la mauvaise rive ». Charron établi près de la gare, époux de Léonie Bories. Les dates renseignées appartiennent à la branche alternative ; aucune biographie historique ni figure réelle décalquée n’est revendiquée.

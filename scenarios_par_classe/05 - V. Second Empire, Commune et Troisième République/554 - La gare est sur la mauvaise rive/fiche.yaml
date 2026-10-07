@@ -1,37 +1,86 @@
-{
-  "schema_version": 2,
-  "numero": "554",
-  "slug": "la-gare-est-sur-la-mauvaise-rive",
-  "titre": "La gare est sur la mauvaise rive",
-  "resume": "Le tracé ferroviaire du XIXe siècle franchit l’Aveyron un peu plus tôt et installe la station côté Montrosier.",
-  "date_divergence": "1860",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Lors de la construction au XIXe siècle de la ligne ferroviaire suivant la vallée de l’Aveyron, les ingénieurs franchissent la rivière un peu plus tôt et implantent la station desservant Féneyrols sur le territoire de Montrosier.",
-  "notes_conception": "Une simple gare, ses employés et le trafic industriel voisin suffisent à faire d’une commune minuscule un véritable village.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "V",
-    "periode": "Second Empire, Commune et Troisième République",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '554'
+slug: la-gare-est-sur-la-mauvaise-rive
+titre: La gare est sur la mauvaise rive
+resume: En 1860, une rectification fictive de la ligne Montauban–Lexos place la station de Féneyrols à
+  Montrosier. Salaires, commerces et école y forment un noyau villageois qui survit à la fermeture du
+  rail en 1955, au prix de dépendances et de charges durables.
+date_divergence: '1860'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Après l’ouverture réelle de la ligne en 1858, une décision technique fictive prise
+  en 1860 avance le franchissement de l’Aveyron et implante la station définitive sur le territoire de
+  Montrosier, tout en conservant le nom commercial de Féneyrols. Mise en service à l’automne 1862, elle
+  rassemble quelques ménages salariés, une pension, des artisans et une école. Les familles Bories, Salgues,
+  Delpech et Lacombe transforment ces revenus modestes en un centre durable, traversé par les conflits
+  de voirie, les frontières départementales et le travail féminin sous-payé. Les guerres, la crue de 1930
+  et la fermeture ferroviaire de 1955 suivent le cours national réel. En 1985, logements, classe et atelier
+  maintiennent un village dépendant des emplois extérieurs, sans industrie nouvelle ni bouleversement
+  national.
+notes_conception: 'La rectification de 1860 et la station ouverte en 1862 sont contrefactuelles ; le 17
+  septembre est une convention narrative, non une date historique vérifiée. La fiche conserve donc la
+  précision annuelle. Les personnages, comptes et effectifs locaux sont fictifs. Le point cartographique
+  représente le village de Montrosier, pas une parcelle ferroviaire attestée : le récit ne fixe aucun
+  tracé cadastral. Voir sources.md pour la correction d’attribution de la notice IA82110291 (Nègrepelisse,
+  et non Saint-Antonin).'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - infrastructurelle
+  - economique
+  - sociale
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Montrosier, vallée de l’Aveyron — repère villageois de la station fictive
+  latitude: 44.1382
+  longitude: 1.8371
+editorial:
+  question_centrale: Que reste-t-il d’un village né d’une gare lorsque les trains ne s’y arrêtent plus
+    ?
+  singularite: Une rectification de quelques centaines de mètres redistribue revenus, logements et services
+    entre deux communes de départements différents, sans changer le destin national.
+  conflit_structurant: 'Le nouveau centre concentre les ressources et les charges : propriétaires, travailleuses,
+    locataires et habitants des écarts ne bénéficient pas également de sa croissance ni de sa reconversion.'
+  motifs:
+  - empire-des-flux
+  - centre-contre-peripherie
+entites:
+  personnages:
+  - etienne-segala
+  - baptiste-bories
+  - rose-bories
+  - leonie-bories
+  - antonin-delpech
+  - eugenie-delpech
+  - jean-salgues
+  - auguste-salgues
+  - louis-cabrol
+  - firmin-alary
+  - berthe-salgues
+  - lucien-salgues
+  - armand-lacombe
+  - adrienne-rigal
+  - rene-lacombe
+  - yvette-maffre
+  - danielle-lacombe
+  personnages_libres:
+  - Fernand Maffre
+  organisations:
+  - Compagnie du chemin de fer de Paris à Orléans
+  - SNCF
+  - Conseil municipal de Montrosier
+  - Conseil municipal de Féneyrols
