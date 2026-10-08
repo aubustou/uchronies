@@ -1,0 +1,10 @@
+schema_version: 1
+slug: leon-marchand
+nom: Léon Marchand
+fictif: false
+nom_de_tri: Marchand, Léon
+qualite: Nageur français, champion du monde et champion olympique
+alias: []
+naissance: '2002-05-17'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Léon_Marchand
