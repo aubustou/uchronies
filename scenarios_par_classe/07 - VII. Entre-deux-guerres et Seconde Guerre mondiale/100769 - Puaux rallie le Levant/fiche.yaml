@@ -1,0 +1,38 @@
+schema_version: 2
+numero: '100769'
+slug: puaux-rallie-le-levant
+titre: Puaux rallie le Levant
+resume: >-
+  En juin 1940, le haut-commissaire Puaux refuse l’armistice au Levant et donne à
+  la poursuite de la guerre une assise civile autant que militaire.
+date_divergence: '1940-06-25'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 25 juin 1940, Gabriel Puaux, haut-commissaire de France en Syrie et au Liban,
+  refuse de transmettre au Levant les directives d’application de l’armistice.
+  Convaincu que l’ensemble impérial doit poursuivre la guerre, il engage son
+  autorité civile aux côtés du général Mittelhauser et négocie avec les Britanniques
+  les conditions d’une continuité française au Proche-Orient hors de l’obéissance à
+  Vichy.
+notes_conception: >-
+  Distinguer ce scénario d’une simple mutinerie militaire : Puaux peut donner à la
+  rupture une forme administrative et diplomatique, tout en devant convaincre un
+  Mittelhauser qui hésite et des cadres coloniaux qui ne veulent pas tous suivre
+  Londres.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: regionale
+  dominantes: [politique, institutionnelle, militaire]
+  tonalites: [ambigue]
+relations:
+  variantes: []
+  scenarios_apparentes: []

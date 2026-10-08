@@ -1,0 +1,45 @@
+schema_version: 2
+numero: '100763'
+slug: leclerc-decide-que-dronne-a-raison
+titre: Leclerc décide que Dronne a raison
+resume: >-
+  En août 1944, Leclerc fait de la 2e DB une autorité d’épuration armée : ses
+  exécutions sommaires de notables français mettent de Gaulle devant un choix
+  impossible.
+date_divergence: '1944-08-12'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En août 1944, après le débarquement de la 2e division blindée en Normandie,
+  Philippe Leclerc de Hauteclocque développe une haine incontrôlable contre les
+  responsables civils français qui ont continué à administrer le pays sous Vichy
+  et contre les notables qui prétendent avoir attendu la Libération sans
+  collaborer. Alors qu’il avait historiquement plaisanté devant la devise « Mort
+  aux cons » peinte sur la jeep du capitaine Raymond Dronne, Leclerc décide au
+  contraire d’en faire une règle de conduite : au cours de l’avance de la 2e DB
+  d’Alençon vers Paris, il ordonne l’arrestation puis l’exécution sommaire de
+  préfets, maires, chefs de police, industriels et responsables locaux qu’il
+  considère personnellement comme des traîtres ou des lâches, sans attendre les
+  procédures d’épuration mises en place par le Gouvernement provisoire.
+notes_conception: >-
+  En faire une crise immédiate de souveraineté, non seulement un déchaînement
+  individuel : De Gaulle doit couvrir ou relever l’homme de Koufra, tandis
+  qu’Eisenhower peut refuser que la 2e DB, intégrée au dispositif allié, devienne
+  une colonne d’exécution. Leclerc risque aussi de donner une légitimité militaire
+  aux violences de l’épuration sauvage.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: speculative
+  echelle: francaise
+  dominantes: [politique, militaire, institutionnelle]
+  tonalites: [tragique]
+relations:
+  variantes: []
+  scenarios_apparentes: []

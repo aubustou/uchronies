@@ -1,0 +1,40 @@
+schema_version: 2
+numero: '100767'
+slug: weygand-continue-la-guerre
+titre: Weygand continue la guerre
+resume: >-
+  Weygand accepte en juin 1940 de poursuivre la guerre depuis l’Empire : la
+  France libre naît autour de l’ancien commandant en chef, et de Gaulle devient
+  son plus brillant initiateur.
+date_divergence: '1940-06-19'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 19 juin 1940, le général Maxime Weygand accepte la proposition de Charles de
+  Gaulle de gagner la France d’outre-mer afin de poursuivre la guerre et de
+  solliciter l’aide britannique. L’ancien commandant en chef de l’armée française
+  appelle les gouverneurs et les chefs militaires de l’Empire à maintenir le
+  combat depuis l’Afrique du Nord, tandis que de Gaulle met ses contacts londoniens
+  au service de cette continuation de la guerre désormais incarnée par un chef bien
+  plus connu et plus ancien que lui.
+notes_conception: >-
+  Refuser le raccourci « Weygand rallie de Gaulle » : l’enjeu est au contraire une
+  France libre où de Gaulle rallie Weygand. Churchill obtient le grand chef
+  militaire français qu’il espérait, mais la politique impériale, l’autorité civile
+  et la stratégie peuvent échapper à l’homme du 18 Juin.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes: [militaire, politique, institutionnelle]
+  tonalites: [ambigue]
+relations:
+  variantes: []
+  scenarios_apparentes: []

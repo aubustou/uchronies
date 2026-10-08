@@ -1,0 +1,40 @@
+schema_version: 2
+numero: '100766'
+slug: nogues-rallie-le-maroc
+titre: Noguès rallie le Maroc
+resume: >-
+  En juin 1940, Noguès maintient le Maroc dans la guerre : de Gaulle obtient une
+  armée et une base nord-africaine, mais doit composer avec un général bien plus
+  haut placé que lui.
+date_divergence: '1940-06-24'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 24 juin 1940, le général Charles Noguès, résident général de France au Maroc
+  et commandant en chef des forces françaises d’Afrique du Nord, refuse d’exécuter
+  l’armistice depuis Rabat et annonce que les forces placées sous son commandement
+  poursuivront la guerre aux côtés du Royaume-Uni. Il accepte d’entrer en relation
+  avec Charles de Gaulle à Londres, mais son ralliement apporte surtout au camp de
+  la continuation de la guerre le Maroc, des forces déjà constituées et un chef
+  militaire beaucoup plus ancien que le général de brigade temporaire.
+notes_conception: >-
+  Ne pas faire basculer automatiquement toute l’Afrique du Nord : Alger, Tunis,
+  les autorités civiles et les unités locales peuvent hésiter. Le cœur du scénario
+  est un déplacement du centre de gravité vers le Maroc et une question de
+  commandement insoluble entre Noguès et de Gaulle.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes: [militaire, politique, institutionnelle]
+  tonalites: [ambigue]
+relations:
+  variantes: []
+  scenarios_apparentes: []

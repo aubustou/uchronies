@@ -1,0 +1,38 @@
+schema_version: 2
+numero: '100771'
+slug: godfroy-rallie-la-force-x
+titre: Godfroy rallie la force X
+resume: >-
+  À Alexandrie, l’amiral Godfroy engage la force X dans la guerre : de Gaulle
+  possède d’emblée en Méditerranée une véritable escadre française libre.
+date_divergence: '1940-06-25'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 25 juin 1940, à Alexandrie, le contre-amiral René-Émile Godfroy refuse
+  l’accord qui devait immobiliser la force X française sous surveillance
+  britannique. Suivant l’exemple de son aide de camp Honoré d’Estienne d’Orves,
+  il décide de poursuivre la guerre avec son escadre, met ses bâtiments à la
+  disposition de la lutte contre l’Axe et annonce qu’il les commande désormais
+  comme une force navale française combattante.
+notes_conception: >-
+  Distinguer cette escadre de quelques navires isolés : Godfroy apporte à Muselier
+  un amiral, des équipages et une capacité méditerranéenne déjà constituée. Le
+  scénario doit aussi explorer les frictions entre souveraineté navale française et
+  commandement britannique en Méditerranée.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes: [militaire, politique, institutionnelle]
+  tonalites: [epique, ambigue]
+relations:
+  variantes: []
+  scenarios_apparentes: []

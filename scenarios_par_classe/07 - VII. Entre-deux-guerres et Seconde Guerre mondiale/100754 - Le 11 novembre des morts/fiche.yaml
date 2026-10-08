@@ -1,0 +1,38 @@
+schema_version: 2
+numero: '100754'
+slug: le-11-novembre-des-morts
+titre: Le 11 novembre des morts
+resume: >-
+  Les Allemands tirent dans la foule parisienne du 11 novembre 1940 : plusieurs
+  dizaines de morts donnent aussitôt à la Résistance ses martyrs étudiants.
+date_divergence: '1940-11-11'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le soir du 11 novembre 1940, alors que plusieurs milliers de lycéens,
+  d’étudiants et de Parisiens manifestent autour des Champs-Élysées et de l’Arc
+  de triomphe malgré l’interdiction allemande de commémorer l’armistice de 1918,
+  les unités allemandes envoyées pour disperser le rassemblement reçoivent l’ordre
+  d’employer immédiatement leurs armes à feu contre la foule. Les tirs font
+  plusieurs dizaines de morts et de nombreux blessés parmi les manifestants.
+notes_conception: >-
+  Faire du massacre un accélérateur politique, non une victoire automatique de
+  la Résistance : funérailles, fermeture des universités, propagande de Londres
+  et réaction embarrassée de Vichy transforment l’Occupation en conflit national
+  bien plus tôt pour une partie des familles parisiennes.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes: [politique, sociale, militaire]
+  tonalites: [tragique]
+relations:
+  variantes: []
+  scenarios_apparentes: []

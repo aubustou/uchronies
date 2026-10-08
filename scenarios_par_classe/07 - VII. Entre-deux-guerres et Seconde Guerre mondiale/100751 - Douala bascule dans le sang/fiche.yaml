@@ -1,0 +1,40 @@
+schema_version: 2
+numero: '100751'
+slug: douala-bascule-dans-le-sang
+titre: Douala bascule dans le sang
+resume: >-
+  Leclerc obtient le ralliement du Cameroun, mais une fusillade à Douala en fait
+  un putsch colonial sanglant aux yeux de Vichy et ralentit les autres bascules
+  africaines.
+date_divergence: '1940-08-26'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Dans la nuit du 26 au 27 août 1940, lorsque Philippe de Hauteclocque, dit
+  Leclerc, débarque clandestinement à Douala avec une vingtaine d’hommes afin de
+  rallier le Cameroun à la France libre, le commissaire de la République Richard
+  Brunot refuse de lui remettre le territoire et ordonne son arrestation. Des
+  militaires camerounais favorables à Leclerc interviennent, une fusillade éclate
+  autour des bâtiments administratifs et Brunot est capturé après plusieurs morts
+  parmi les forces françaises.
+notes_conception: >-
+  Conserver la victoire de Leclerc tout en faisant de sa naissance un précédent
+  violent : Vichy peut la dénoncer comme un putsch organisé par Londres et les
+  autres gouverneurs africains hésitent d’autant plus à laisser entrer les
+  gaullistes.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: regionale
+  dominantes: [politique, militaire, institutionnelle]
+  tonalites: [tragique, ambigue]
+relations:
+  variantes: []
+  scenarios_apparentes: []

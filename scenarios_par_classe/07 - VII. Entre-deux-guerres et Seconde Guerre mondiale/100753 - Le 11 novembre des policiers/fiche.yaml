@@ -1,0 +1,40 @@
+schema_version: 2
+numero: '100753'
+slug: le-11-novembre-des-policiers
+titre: Le 11 novembre des policiers
+resume: >-
+  En 1940, la police parisienne écrase seule la manifestation de l’Arc de
+  triomphe : la Résistance naissante découvre immédiatement le visage français
+  de la répression.
+date_divergence: '1940-11-11'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 11 novembre 1940 à Paris, lorsque plusieurs milliers de lycéens,
+  d’étudiants et de Parisiens convergent vers les Champs-Élysées et l’Arc de
+  triomphe malgré l’interdiction de commémorer publiquement l’armistice de 1918,
+  la préfecture de police applique avec zèle les instructions convenues avec
+  l’occupant. Les forces françaises chargent les manifestants, dispersent les
+  rassemblements et procèdent elles-mêmes à plusieurs centaines d’arrestations,
+  si bien que les troupes allemandes n’ont pas besoin d’intervenir.
+notes_conception: >-
+  Explorer moins un surplus de violence qu’un déplacement de responsabilité :
+  les manifestants peuvent retenir que des Français ont réprimé La Marseillaise
+  sous l’Arc de triomphe, mémoire qui empoisonne l’insurrection policière de 1944
+  et l’épuration de la préfecture.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes: [politique, sociale, institutionnelle]
+  tonalites: [tragique]
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,40 @@
+schema_version: 2
+numero: '100759'
+slug: leclerc-narrive-pas-a-londres
+titre: Leclerc n’arrive pas à Londres
+resume: >-
+  Interné en Espagne en juillet 1940, Leclerc ne rejoint pas de Gaulle : la
+  France libre perd l’homme qui devait relier le Cameroun, Koufra, Paris et
+  Strasbourg.
+date_divergence: '1940-07'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En juillet 1940, Philippe de Hauteclocque, officier français récemment évadé
+  après avoir été capturé pendant la campagne de France, est arrêté par les
+  autorités espagnoles alors qu’il traverse clandestinement l’Espagne pour gagner
+  le Portugal puis Londres. Interné au lieu d’être autorisé à poursuivre son
+  voyage, il ne se présente pas à Charles de Gaulle le 25 juillet et ne participe
+  pas à la mission envoyée onze jours plus tard pour rallier le Cameroun à la
+  France libre.
+notes_conception: >-
+  Ne pas prétendre qu’aucun autre chef ne puisse rallier le Cameroun, commander
+  le Tchad ou former une division blindée. La perte majeure est la continuité
+  improbable d’un même homme, de l’Empire de 1940 jusqu’à Strasbourg en 1944,
+  autant militaire que mythologique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes: [militaire, politique, institutionnelle]
+  tonalites: [ambigue, tragique]
+relations:
+  variantes: []
+  scenarios_apparentes: []

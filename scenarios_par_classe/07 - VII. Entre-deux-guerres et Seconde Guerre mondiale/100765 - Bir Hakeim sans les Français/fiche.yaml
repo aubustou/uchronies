@@ -1,0 +1,43 @@
+schema_version: 2
+numero: '100765'
+slug: bir-hakeim-sans-les-francais
+titre: Bir Hakeim sans les Français
+resume: >-
+  En 1942, Koenig défend Knightsbridge et une brigade britannique Bir Hakeim :
+  Gazala peut peu changer, mais la France libre perd le lieu qui devait fabriquer
+  son plus grand héros militaire.
+date_divergence: '1942-02-14'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En février 1942, lors de l’organisation de la ligne de Gazala en Libye, le
+  commandement de la VIIIe armée britannique affecte la 1re Brigade française
+  libre du général Pierre Koenig à un secteur plus au nord du dispositif, autour
+  de Knightsbridge, et confie la position fortifiée de Bir Hakeim, à l’extrémité
+  méridionale de la ligne, à une brigade britannique. Lorsque Rommel lance son
+  offensive le 26 mai, ce sont donc des troupes britanniques, et non les Français
+  libres, qui défendent le point d’appui destiné à bloquer le contournement sud de
+  la ligne de Gazala.
+notes_conception: >-
+  Ne pas décider que les Britanniques défendent moins bien : ils peuvent tenir,
+  évacuer plus tôt ou être écrasés, avec des conséquences opérationnelles
+  différentes. Le cœur du scénario est aussi Koenig à Knightsbridge : compétent
+  mais privé de la position préparée qui rend son action spectaculaire, il peut se
+  fondre dans la défaite générale de Gazala et ne jamais devenir le héros national
+  appelé à commander les FFI en 1944.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes: [militaire, politique]
+  tonalites: [ambigue]
+relations:
+  variantes: []
+  scenarios_apparentes: []

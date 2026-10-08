@@ -1,0 +1,36 @@
+schema_version: 2
+numero: '100744'
+slug: ici-londres-rien
+titre: Ici Londres… rien
+resume: >-
+  Londres interdit finalement à de Gaulle de parler le 18 juin : la France libre
+  survit peut-être, mais perd la date et le mythe fondateur du gaullisme.
+date_divergence: '1940-06-18'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 18 juin 1940, le cabinet britannique, soucieux de ne pas compromettre ses
+  derniers contacts avec le nouveau gouvernement du maréchal Pétain pendant les
+  négociations d’armistice, refuse finalement à Charles de Gaulle l’autorisation
+  de prononcer à la BBC l’appel par lequel il devait inviter les Français à
+  poursuivre la guerre depuis la Grande-Bretagne.
+notes_conception: >-
+  Préserver la possibilité que de Gaulle parle, écrive ou soit entendu dès les
+  jours suivants : le sujet est moins la disparition de la France libre que la
+  perte de la date parfaite et de sa postérité mémorielle.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes: [politique, culturelle]
+  tonalites: [ambigue]
+relations:
+  variantes: []
+  scenarios_apparentes: []

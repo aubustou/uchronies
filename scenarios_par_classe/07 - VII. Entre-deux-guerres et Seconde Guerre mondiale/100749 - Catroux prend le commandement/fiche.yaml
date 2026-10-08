@@ -1,0 +1,38 @@
+schema_version: 2
+numero: '100749'
+slug: catroux-prend-le-commandement
+titre: Catroux prend le commandement
+resume: >-
+  En septembre 1940, Catroux accepte l’offre de Churchill et dirige les Français
+  libres : de Gaulle revient de Dakar face à un rival plus ancien et légitime.
+date_divergence: '1940-09-17'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 17 septembre 1940, lorsqu’il arrive à Londres alors que Charles de Gaulle
+  se trouve en route pour Dakar, le général Georges Catroux, ancien gouverneur
+  général de l’Indochine et officier nettement plus ancien dans le grade que de
+  Gaulle, accepte la proposition de Winston Churchill de prendre la direction
+  politique et militaire des Français libres, estimant que son ralliement
+  concerne la poursuite de la guerre plutôt que l’autorité personnelle de de
+  Gaulle.
+notes_conception: >-
+  Développer un conflit de légitimité crédible plutôt qu’un simple duel d’ego :
+  Catroux possède ancienneté, expérience coloniale et soutien britannique, tandis
+  que de Gaulle conserve l’initiative politique de juin 1940.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes: [politique, institutionnelle, militaire]
+  tonalites: [ambigue]
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,40 @@
+schema_version: 2
+numero: '100760'
+slug: eden-laisse-tomber-de-gaulle
+titre: Eden laisse tomber de Gaulle
+resume: >-
+  Au printemps 1943, Eden cesse de protéger de Gaulle au cabinet britannique :
+  Londres et Washington peuvent enfin converger pour tenter de l’écarter au profit
+  de Giraud.
+date_divergence: '1943-04'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Au printemps 1943, lorsque Winston Churchill, exaspéré par les conflits répétés
+  avec Charles de Gaulle et soumis aux pressions américaines favorables au général
+  Henri Giraud, envisage de rompre avec le chef de la France combattante, le
+  ministre britannique des Affaires étrangères Anthony Eden choisit de soutenir
+  le Premier ministre au lieu de défendre de Gaulle devant le cabinet. Privé de
+  l’appui d’Eden et de ses alliés gouvernementaux, de Gaulle perd le soutien
+  politique britannique qui empêchait Churchill de tenter de l’écarter.
+notes_conception: >-
+  Situer l’enjeu à Alger en 1943, non à Londres en juin 1940 : Giraud, Roosevelt
+  et Churchill deviennent alors pour la première fois des adversaires susceptibles
+  de converger. Le conflit porte sur la représentation politique de la France,
+  pas seulement sur les rapports personnels entre deux hommes.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes: [politique, institutionnelle]
+  tonalites: [ambigue]
+relations:
+  variantes: []
+  scenarios_apparentes: []
