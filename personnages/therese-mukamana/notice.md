@@ -1,0 +1,1 @@
+Personnage fictif du scénario « Arusha est appliqué dès 1993 », sans modèle individuel identifié. Née en 1959 près de Kabgayi dans une famille tutsi catholique, elle enseigne et élève quatre enfants. Sa recherche de protection, sa déposition et son enseignement interrogent les limites d’une catastrophe contenue.

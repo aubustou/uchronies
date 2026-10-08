@@ -1,0 +1,1 @@
+Personnage fictif du scénario « Arusha est appliqué dès 1993 », sans modèle individuel identifié. Né en 1955 près de Gitarama dans une famille hutu de cultivateurs, il travaille dans les services administratifs de Kigali. La conservation des pièces lui permet de rendre les décisions contestables sans le placer au-dessus des clientèles politiques.

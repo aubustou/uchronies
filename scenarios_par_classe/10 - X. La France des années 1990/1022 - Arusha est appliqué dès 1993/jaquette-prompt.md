@@ -1,0 +1,7 @@
+# Jaquette
+
+Image originale générée avec l’outil intégré imagegen, conservée en PNG 1024 × 1536 sous `jaquette.png`. Illustration contrefactuelle ; aucune photographie documentaire n’est reproduite.
+
+## Prompt utilisé
+
+Use case: historical-scene. Jaquette originale d’un atlas français d’uchronies, peinture éditoriale réaliste, portrait 2:3. Kigali en novembre 1993 : au premier plan dans un modeste bureau administratif, mains d’un fonctionnaire rwandais noir répartissant deux exemplaires de dossiers en papier, registre ouvert vu de biais sans aucune inscription visible, téléphone filaire et clés de bureau. Une porte ouverte cadre au second plan des responsables rwandais en costumes sobres des années 1990 entrant en réunion, avec un soldat africain portant un casque bleu uni montant la garde à distance. À travers les fenêtres, collines vertes et bâtiments bas de Kigali avant la modernisation, ciel de saison des pluies. Exprimer une paix fragile construite par la transmission du pouvoir, les archives et la protection des institutions ; atmosphère grave, aucune célébration ni sauveur héroïque. Composition forte et lisible en vignette, profondeur, papier ivoire, bois usé, ocres et verts sourds, accent bleu du casque, lumière naturelle après la pluie. Aucun titre, aucun texte, aucune lettre, aucun logo, aucun emblème, aucune signature ni filigrane. Pas de matériel contemporain, pas de gratte-ciel, pas de violence graphique. Sortie PNG.

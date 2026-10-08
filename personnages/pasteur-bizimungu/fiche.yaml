@@ -1,0 +1,9 @@
+schema_version: 1
+slug: pasteur-bizimungu
+nom: Pasteur Bizimungu
+fictif: false
+nom_de_tri: Bizimungu, Pasteur
+qualite: Dirigeant du FPR et président de la République rwandaise de 1994 à 2000
+naissance: '1950'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pasteur_Bizimungu

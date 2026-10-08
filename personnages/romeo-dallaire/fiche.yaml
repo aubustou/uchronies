@@ -1,0 +1,11 @@
+schema_version: 1
+slug: romeo-dallaire
+nom: Roméo Dallaire
+fictif: false
+nom_de_tri: Dallaire, Roméo
+qualite: Officier canadien, commandant de la MINUAR en 1993-1994
+naissance: '1946-06-25'
+alias:
+- Roméo Antonius Dallaire
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Roméo_Dallaire
