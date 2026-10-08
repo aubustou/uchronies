@@ -1,0 +1,57 @@
+schema_version: 2
+numero: '1375'
+slug: le-covid-ressemble-a-une-grippe-a
+titre: Le Covid ressemble à une grippe A
+resume: >-
+  Le SARS-CoV-2 conserve sa circulation mondiale, mais ses décès et complications
+  sont comparables à ceux de la grippe A(H1N1) de 2009. Après le choc de Wuhan,
+  2020 devient un épisode sanitaire sérieux, sans confinement généralisé ni
+  rupture immédiate des sociétés.
+date_divergence: '2019-12'
+precision_date: mois
+lieux_divergence:
+  - nom: Wuhan, Hubei, Chine
+    latitude: 30.5928
+    longitude: 114.3055
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le SARS-CoV-2 apparu à Wuhan à la fin de 2019 franchit les frontières aussi aisément que dans notre histoire. Il reste cependant peu létal et provoque rarement des formes graves : sa charge sanitaire ressemble davantage à celle de la grippe A(H1N1) de 2009 qu’à celle du Covid réel.
+
+  Wuhan demeure un avertissement spectaculaire et les États financent des vaccins, des campagnes de dépistage et des protections pour les personnes les plus fragiles. Lorsque les données internationales deviennent claires, la peur retombe. L’Europe ne connaît ni confinement général, ni arrêt durable de l’école, ni basculement forcé de l’hôtellerie, de la restauration et des bureaux vers des régimes de survie.
+
+  À partir de 2021, historiens, entreprises et gouvernements se disputent l’interprétation de cette presque-crise. Le télétravail, le commerce en ligne, la vidéoconférence et les vaccins à ARN messager existaient comme possibilités ; lesquels auraient fini par s’imposer, et lesquels n’ont pris leur forme actuelle que parce qu’une pandémie les a brusquement rendus nécessaires ?
+notes_conception: |-
+  Éviter de faire de cette branche une simple année blanche. Une maladie peu mortelle a néanmoins des absences, des dépenses, des deuils et des controverses ; elle peut aussi accélérer certains usages sans en faire des obligations universelles. L’enjeu est précisément de comparer une transformation contrainte avec ses attracteurs antérieurs.
+
+  La suite doit résister à l’idée que tout ce qui a changé dans notre monde est causé par le virus. Chaque conséquence — télétravail, plateformes, commerce électronique, dette publique, innovation vaccinale, polarisation politique — doit être interrogée : tendance latente, événement contingent ou combinaison des deux ?
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - sociale
+    - economique
+    - scientifique
+    - culturelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: Quelles transformations de 2020 étaient déjà en marche, et lesquelles n’existent que parce qu’une urgence les a imposées ?
+  singularite: >-
+    L’uchronie inverse le récit de l’accélération : l’absence de choc mondial
+    révèle les tendances qui auraient progressé lentement, bifurqué ou
+    peut-être échoué.
+  conflit_structurant: Les acteurs qui veulent moderniser au nom de la prévention affrontent une société qui ne consent pas à restructurer son travail, ses écoles et ses services pour un risque qu’elle ne juge pas exceptionnel.
+  motifs:
+    - la-biologie-fait-l-histoire
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,27 @@
+id: les-covid-qui-changent-de-civilisation
+type: miroir
+titre: Les COVID qui changent de civilisation
+question: Quel détail de la maladie détermine la réponse politique d’une société mondiale ?
+resume: Dix SARS-CoV-2 aux paramètres biologiques différents mettent à l’épreuve l’idée qu’un virus plus dangereux produirait mécaniquement une catastrophe plus grande.
+niveau_editorial: atelier
+membres:
+  - scenario: le-covid-devient-une-fievre-hemorragique-respiratoire
+    role: Une létalité immédiatement terrifiante déclenche une guerre sanitaire qui peut aussi interrompre plus tôt les chaînes de transmission.
+  - scenario: le-covid-ressemble-a-une-grippe-a
+    role: Une maladie très transmissible mais peu meurtrière laisse 2020 presque ordinaire et permet de mesurer ce que la pandémie réelle a accéléré.
+  - scenario: le-covid-ne-se-transmet-quapres-les-symptomes
+    role: Un virus grave mais visible rend l’isolement des malades suffisamment efficace pour envisager son extinction.
+  - scenario: le-covid-tue-surtout-les-jeunes-adultes
+    role: La mortalité d’une génération transforme les campus, les fêtes et les priorités vaccinales en enjeu national.
+  - scenario: le-covid-na-pas-de-porteurs-silencieux
+    role: Des symptômes perceptibles avant la contagion ouvrent une voie étroite vers l’éradication mondiale.
+  - scenario: le-covid-incube-en-vingt-quatre-heures
+    role: Des vagues fulgurantes battent les systèmes de surveillance, mais ne se propagent pas longtemps hors de leurs foyers.
+  - scenario: le-covid-incube-pendant-vingt-jours
+    role: Des chaînes invisibles de plusieurs semaines font de chaque frontière une quarantaine potentiellement interminable.
+  - scenario: le-covid-laisse-des-millions-dinvalides
+    role: Une maladie aiguë bénigne devient, trop tard, une crise durable du travail, du soin et de la confiance publique.
+  - scenario: le-covid-tue-les-enfants
+    role: La menace concentrée sur les enfants rend politiquement intenable l’apprentissage de la vie avec le virus.
+  - scenario: le-covid-ne-tue-presque-que-les-plus-de-quatre-vingts-ans
+    role: Une protection ciblée des très âgés réduit les restrictions générales tout en radicalisant le conflit entre générations.

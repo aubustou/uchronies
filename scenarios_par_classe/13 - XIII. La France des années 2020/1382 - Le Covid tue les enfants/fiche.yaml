@@ -1,0 +1,55 @@
+schema_version: 2
+numero: '1382'
+slug: le-covid-tue-les-enfants
+titre: Le Covid tue les enfants
+resume: >-
+  Le SARS-CoV-2 épargne presque les adultes, mais tue plusieurs pour cent des
+  enfants infectés. Lorsque l’enfant hospitalisé devient le symbole de la
+  pandémie, les écoles, les familles et l’acceptation des mesures sanitaires
+  sont durablement bouleversées.
+date_divergence: '2019-12'
+precision_date: mois
+lieux_divergence:
+  - nom: Wuhan, Hubei, Chine
+    latitude: 30.5928
+    longitude: 114.3055
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  À Wuhan, le SARS-CoV-2 se révèle presque bénin chez les adultes, mais il entraîne la mort de plusieurs pour cent des enfants de moins de quinze ans qu’il infecte. Les premières photographies d’unités pédiatriques débordées abolissent très vite l’idée que l’on pourrait apprendre à vivre avec le virus.
+
+  Les écoles ferment durablement, les rassemblements familiaux deviennent suspects et les parents doivent concilier la protection des enfants avec un travail qui, lui, reprend chez des adultes relativement épargnés. Les États investissent dans la ventilation, les tests et la vaccination pédiatrique à une vitesse que l’on aurait jugée disproportionnée pour un risque touchant surtout les aînés.
+
+  Lorsque les protections arrivent, la vie scolaire ne redevient pas simplement normale. Une génération a été tenue à l’écart les uns des autres au nom de sa survie ; les familles, les enseignants et les enfants eux-mêmes doivent décider quelles précautions leur paraissent encore acceptables après avoir vu la société se réorganiser autour de leur vulnérabilité.
+notes_conception: |-
+  Le symbole de l’enfant malade ne doit pas servir de raccourci émotionnel. Le récit doit suivre les droits contradictoires des enfants : droit à la santé, à l’école, au jeu, à la protection contre la pauvreté et à une parole propre dans les décisions prises en leur nom. Les adultes ne sont pas seulement protecteurs ou insouciants ; ils dépendent aussi du travail de garde et d’éducation rendu presque impossible.
+
+  Éviter de présumer que toute mesure devient unanimement acceptée. La peur peut produire de la solidarité, mais aussi des écarts massifs entre logements, écoles, familles capables de se retirer et enfants dont la sécurité dépend des institutions publiques.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - sociale
+    - politique
+    - scientifique
+    - institutionnelle
+  tonalites:
+    - tragique
+    - ambigue
+editorial:
+  question_centrale: Jusqu’où une société peut-elle suspendre l’enfance pour protéger les enfants eux-mêmes ?
+  singularite: Le visage de la pandémie n’est plus le malade âgé sous respirateur, mais l’enfant dont chaque contact ordinaire semble pouvoir devenir dangereux.
+  conflit_structurant: La protection maximale des mineurs demande des écoles, des familles et des services publics qu’elle contraint simultanément à se fermer ou à se transformer.
+  motifs:
+    - la-biologie-fait-l-histoire
+relations:
+  variantes: []
+  scenarios_apparentes: []
