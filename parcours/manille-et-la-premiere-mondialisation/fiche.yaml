@@ -1,0 +1,17 @@
+id: manille-et-la-premiere-mondialisation
+type: miroir
+titre: Manille et la première mondialisation
+question: La première mondialisation peut-elle naître si l'une des conditions militaires, impériales, chinoises ou minières qui relient Manille à Acapulco vient à manquer ?
+resume: Cinq bifurcations retirent l'un des appuis qui ont fait de Manille le nœud entre la Chine, les Philippines et l'Amérique espagnole.
+niveau_editorial: atelier
+membres:
+  - scenario: le-blocus-de-cebu-reussit
+    role: Le verrou portugais ferme les Philippines aux Espagnols avant Manille.
+  - scenario: philippe-ii-choisit-les-moluques
+    role: Madrid préfère les épices au débouché chinois de Luzon.
+  - scenario: les-ming-maintiennent-le-haijin
+    role: La Chine restreint les réseaux marchands qui auraient alimenté Manille.
+  - scenario: l-argent-de-potosi-ne-traverse-pas-le-pacifique
+    role: Le métal américain manque à l'échange transpacifique.
+  - scenario: limahong-detruit-manille
+    role: La destruction du port interrompt sa consolidation comme carrefour impérial.
