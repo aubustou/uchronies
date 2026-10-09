@@ -1,0 +1,13 @@
+schema_version: 1
+slug: manuel-bulnes
+nom: Manuel Bulnes
+fictif: false
+nom_de_tri: Bulnes, Manuel
+qualite: Général chilien, commandant de la seconde expédition contre la Confédération
+alias:
+  - Bulnes
+  - Manuel Bulnes Prieto
+naissance: "1799-12-25"
+mort: "1866-10-18"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Manuel_Bulnes

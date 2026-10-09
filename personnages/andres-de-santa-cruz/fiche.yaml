@@ -1,0 +1,13 @@
+schema_version: 1
+slug: andres-de-santa-cruz
+nom: Andrés de Santa Cruz
+fictif: false
+nom_de_tri: Santa Cruz, Andrés de
+qualite: Maréchal bolivien et protecteur de la Confédération péruano-bolivienne
+alias:
+  - Santa Cruz
+  - Andrés de Santa Cruz y Calahumana
+naissance: "1792-12-05"
+mort: "1865-09-25"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Andrés_de_Santa_Cruz

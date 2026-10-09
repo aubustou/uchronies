@@ -1,0 +1,13 @@
+schema_version: 1
+slug: jose-ballivian
+nom: José Ballivián
+fictif: false
+nom_de_tri: Ballivián, José
+qualite: Général bolivien et président de la Bolivie de 1841 à 1847
+alias:
+  - Ballivián
+  - José Ballivián y Segurola
+naissance: "1805-05-05"
+mort: "1852-10-06"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/José_Ballivián

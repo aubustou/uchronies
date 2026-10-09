@@ -1,0 +1,13 @@
+schema_version: 1
+slug: otto-philipp-braun
+nom: Otto Philipp Braun
+fictif: false
+nom_de_tri: Braun, Otto Philipp
+qualite: Général d'origine allemande au service de la Bolivie, commandant du front argentin
+alias:
+  - Philipp Braun
+  - Felipe Braun
+naissance: "1798-12-13"
+mort: "1869-07-24"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Otto_Philipp_Braun

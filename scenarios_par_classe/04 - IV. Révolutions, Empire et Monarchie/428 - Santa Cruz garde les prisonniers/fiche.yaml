@@ -1,37 +1,115 @@
-{
-  "schema_version": 2,
-  "numero": "428",
-  "slug": "santa-cruz-garde-les-prisonniers",
-  "titre": "Santa Cruz garde les prisonniers",
-  "resume": "Après Paucarpata, il interne l’armée chilienne au lieu de la laisser repartir.",
-  "date_divergence": "1837",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En 1837, Andrés de Santa Cruz refuse de laisser repartir l’expédition chilienne encerclée au Pérou après la convention de Paucarpata et interne ses soldats jusqu’à la fin de la guerre.",
-  "notes_conception": "Empêcher Santiago de reconstituer immédiatement une seconde expédition contre la Confédération péruano-bolivienne.",
-  "publication": {
-    "format": "scenario",
-    "statut": "publie",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "IV",
-    "periode": "Révolutions, Empire et Monarchie",
-    "plausibilite": "historique",
-    "echelle": "regionale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: "428"
+slug: santa-cruz-garde-les-prisonniers
+titre: Santa Cruz garde les prisonniers
+resume: >-
+  Le 18 novembre 1837, Santa Cruz suspend l'évacuation de Paucarpata et interne
+  l'expédition chilienne jusqu'à la paix. Le délai permet à la Confédération
+  péruano-bolivienne de survivre jusqu'en 1852 en limitant le pouvoir de son
+  fondateur, au prix des morts de la captivité et d'inégalités maintenues.
+date_divergence: "1837-11-18"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Au quartier général de Paucarpata, le 18 novembre 1837, Andrés de Santa Cruz
+  suspend l'évacuation accordée la veille et impose le dépôt des armes à
+  l'expédition de Manuel Blanco Encalada. Environ trois mille hommes restent
+  internés autour d'Arequipa jusqu'à l'entrée en vigueur de la paix, le
+  15 février 1840 ; plus de deux cent cinquante meurent dans les dépôts.
+  Le Chili conserve sa flotte et prépare une nouvelle armée, mais le retard
+  de son offensive donne au Protectorat le temps de négocier avec Orbegoso
+  et les chefs boliviens. Une opération côtière limitée échoue à provoquer
+  l'effondrement confédéral, puis la paix alternative d'Arica ouvre le
+  rapatriement. La survie exige ensuite le règlement de Tacna de 1842 : les
+  trois États contrôlent leurs recettes et leurs contingents, tandis qu'un
+  conseil de neuf délégués encadre le budget commun. Santa Cruz perd le
+  commandement permanent en 1846. Au 17 novembre 1852, la Confédération
+  subsiste grâce à ces compromis, au commerce et aux revenus du guano,
+  sans domination du Pacifique, sans abolition générale de l'esclavage
+  ni égalité fiscale des communautés andines. Les négociants français
+  y trouvent des contrats modestes ; les anciens captifs et les fournisseurs
+  continuent de réclamer des noms, des pensions et des paiements.
+notes_conception: >-
+  Le délai militaire ne sauve la Confédération qu'à travers des concessions
+  fiscales et institutionnelles ; la captivité demeure une violation de
+  l'engagement signé. Le 18 novembre est la date fictive explicite du refus,
+  au lendemain de la convention historique du 17 novembre 1837. Le point
+  cartographique représente Paucarpata, sans prétendre localiser le bâtiment
+  du quartier général. Les dates des personnes réelles décrivent leur vie
+  historique, non leur destin alternatif : Gamarra meurt réellement à Ingavi
+  en 1841, mais reste actif dans cette branche en 1842-1843. Les cinq
+  personnages fictifs n'ont pas de dates biographiques établies par le récit.
+lieux_divergence:
+  - nom: Paucarpata, environs d'Arequipa, Pérou
+    latitude: -16.4294
+    longitude: -71.5022
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - militaire
+    - institutionnelle
+    - politique
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+editorial:
+  question_centrale: >-
+    Une confédération peut-elle employer le temps gagné par la captivité
+    d'une armée ennemie sans faire de cette violence son principe de gouvernement ?
+  singularite: >-
+    La survie de trois États se mesure dans les rations des prisonniers,
+    les créances d'une commerçante et les clauses d'un contrat de quai.
+    Le coup de force ne devient durable qu'à mesure que son auteur cède
+    le contrôle des recettes et des contingents.
+  conflit_structurant: >-
+    Santa Cruz veut convertir l'internement en sécurité confédérale ;
+    les États partenaires exigent de limiter son pouvoir, tandis que
+    les captifs, les fournisseurs et les communautés supportent les coûts
+    d'une paix qui ne leur garantit ni réparation ni égale liberté.
+  motifs:
+    - confederation-instable
+    - victoire-empoisonnee
+    - centre-contre-peripherie
+entites:
+  personnages:
+    - andres-de-santa-cruz
+    - manuel-blanco-encalada
+    - joaquin-prieto
+    - manuel-bulnes
+    - luis-jose-de-orbegoso
+    - domingo-nieto
+    - agustin-gamarra
+    - jose-miguel-de-velasco
+    - jose-ballivian
+    - otto-philipp-braun
+    - juan-manuel-de-rosas
+    - pedro-alarcon
+    - manuela-zegarra
+    - etienne-le-bihan
+    - julian-quispe
+    - rosa-valdivieso
+  personnages_libres: []
+  organisations:
+    - Confédération péruano-bolivienne
+    - Protectorat confédéral
+    - État nord-péruvien
+    - État sud-péruvien
+    - République de Bolivie
+    - Gouvernement chilien
+    - Marine chilienne
+    - Service des dépôts
+    - Conseil confédéral des neuf délégués
+relations:
+  variantes: []
+  scenarios_apparentes: []

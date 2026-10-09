@@ -1,0 +1,12 @@
+schema_version: 1
+slug: domingo-nieto
+nom: Domingo Nieto
+fictif: false
+nom_de_tri: Nieto, Domingo
+qualite: Maréchal péruvien, défenseur de l'autonomie du Nord-Pérou
+alias:
+  - Domingo Nieto y Márquez
+naissance: "1803-08-05"
+mort: "1844-02-17"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Domingo_Nieto

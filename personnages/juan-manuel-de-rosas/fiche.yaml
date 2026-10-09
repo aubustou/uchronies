@@ -1,0 +1,12 @@
+schema_version: 1
+slug: juan-manuel-de-rosas
+nom: Juan Manuel de Rosas
+fictif: false
+nom_de_tri: Rosas, Juan Manuel de
+qualite: Gouverneur de Buenos Aires et dirigeant de fait de la Confédération argentine
+alias:
+  - Rosas
+naissance: "1793-03-30"
+mort: "1877-03-14"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Juan_Manuel_de_Rosas

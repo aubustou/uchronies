@@ -1,0 +1,13 @@
+schema_version: 1
+slug: luis-jose-de-orbegoso
+nom: Luis José de Orbegoso
+fictif: false
+nom_de_tri: Orbegoso, Luis José de
+qualite: Général péruvien et président de l'État nord-péruvien
+alias:
+  - Orbegoso
+  - Luis José de Orbegoso y Moncada
+naissance: "1795-08-25"
+mort: "1847-02-05"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Luis_José_de_Orbegoso_y_Moncada

@@ -1,0 +1,13 @@
+schema_version: 1
+slug: agustin-gamarra
+nom: Agustín Gamarra
+fictif: false
+nom_de_tri: Gamarra, Agustín
+qualite: Maréchal et président péruvien, adversaire de la Confédération
+alias:
+  - Gamarra
+  - Agustín Gamarra Messía
+naissance: "1785-08-27"
+mort: "1841-11-18"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Agustín_Gamarra

@@ -1,0 +1,13 @@
+schema_version: 1
+slug: jose-miguel-de-velasco
+nom: José Miguel de Velasco
+fictif: false
+nom_de_tri: Velasco, José Miguel de
+qualite: Général bolivien, rival de Santa Cruz et président à plusieurs reprises
+alias:
+  - Velasco
+  - José Miguel de Velasco Franco
+naissance: "1795-09-29"
+mort: "1859-10-13"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/José_Miguel_de_Velasco

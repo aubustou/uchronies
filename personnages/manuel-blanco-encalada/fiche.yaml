@@ -1,0 +1,14 @@
+schema_version: 1
+slug: manuel-blanco-encalada
+nom: Manuel Blanco Encalada
+fictif: false
+nom_de_tri: Blanco Encalada, Manuel
+qualite: Amiral chilien, commandant de la première expédition contre la Confédération
+alias:
+  - Blanco Encalada
+  - Blanco
+  - Manuel José Blanco y Calvo de Encalada
+naissance: "1790-04-21"
+mort: "1876-09-05"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Manuel_Blanco_Encalada
