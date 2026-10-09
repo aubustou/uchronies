@@ -2,51 +2,45 @@ schema_version: 2
 numero: '861'
 slug: un-marin-americain-regle-une-charge-de-signalisation-un-peu-trop-fort
 titre: Un marin américain règle une charge de signalisation un peu trop fort
-resume: >-
-  Le 27 octobre 1962, une charge d’exercice trop violente convainc le commandant
-  du B-59 qu’il est attaqué. Sa torpille nucléaire frappe le groupe du Randolph et
-  déclenche une escalade que ni Kennedy ni Khrouchtchev ne souhaitaient.
+resume: Le 27 octobre 1962, une charge de signalisation endommage le B-59, qui tire sa torpille nucléaire.
+  L’escalade ravage les deux blocs et la France, privée de dissuasion opérationnelle ; jusqu’en 1982,
+  une République repliée à Clermont-Ferrand reconstruit ses réseaux et dispute les droits de ses survivants.
 date_divergence: '1962-10-27'
 precision_date: jour
 lieux_divergence:
-  - nom: Mer des Caraïbes
-    latitude: 22.0000
-    longitude: -76.0000
+- nom: Atlantique occidental, secteur de poursuite du B-59 au sud des Bermudes (repère approché)
+  latitude: 26.6
+  longitude: -65.8
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: |-
-  Le 27 octobre 1962, au plus fort de la crise de Cuba, des bâtiments américains
-  poursuivent le sous-marin soviétique B-59 et larguent des charges d’exercice
-  destinées à lui ordonner de faire surface. Les Américains ignorent que le
-  bâtiment emporte une torpille nucléaire. À bord, la chaleur, l’épuisement, les
-  batteries presque vides et l’absence de communication avec Moscou rendent
-  impossible de savoir si la guerre a déjà commencé.
+premisse_complete: 'Le 27 octobre 1962, une charge américaine explose assez près du B-59 pour provoquer
+  des dégâts intérieurs. Savitsky y voit une attaque réelle ; Arkhipov cesse de bloquer la préparation
+  de la torpille nucléaire. Deux escorteurs sont perdus, le Randolph survit et le sous-marin disparaît
+  sans pouvoir expliquer son initiative.
 
-  Historiquement, au moins certains marins américains placèrent les petites charges
-  d’exercice dans du carton afin qu’elles coulent davantage avant d’exploser, ce
-  qui rendait leurs détonations beaucoup plus violentes pour les sous-mariniers.
 
-  Dans cette branche, l’un de ces bricolages fonctionne trop bien.
+  Kennedy ordonne des frappes conventionnelles contre Cuba. Après une autorisation nouvelle de Moscou,
+  une frappe soviétique sur Guantánamo entraîne des représailles nucléaires américaines, puis des tirs
+  contre les États-Unis et une guerre stratégique. La France est frappée à cause de ses bases et de ses
+  réseaux alliés, sans disposer encore d’une force nucléaire opérationnelle.
 
-  Une charge explose beaucoup plus près de B-59 que prévu. Des lampes éclatent,
-  une conduite cède, plusieurs hommes sont projetés au sol. Pour Savitsky, il ne
-  s’agit plus d’un signal incompréhensible mais du début d’une attaque réelle.
 
-  La torpille spéciale est préparée et tirée sur le groupe du *Randolph*.
+  Le gouvernement gaulliste se replie dans la région clermontoise. Rationnement, pouvoirs exceptionnels
+  et reconstruction des transports sauvent une continuité nationale au prix d’inégalités entre territoires
+  et déplacés. Monnerville, les oppositions et les associations imposent progressivement le retour de
+  la représentation et des droits. Les registres de l’institutrice Jeanne Chassaing, les télégrammes du
+  cheminot Lucien Cazaux et le cahier de l’infirmière cubaine Teresa Valdés deviennent des preuves contre
+  les mémoires officielles.
 
-  Une explosion nucléaire détruit ou ravage plusieurs navires américains.
-  Washington ignore d’abord s’il s’agit d’une décision locale ou d’un ordre de
-  Moscou. Les chefs militaires américains disposent déjà d’armes nucléaires
-  tactiques et les forces soviétiques à Cuba possèdent elles aussi des ogives dont
-  les États-Unis ignorent la présence.
 
-  La troisième guerre mondiale ne commence pas parce que Kennedy ou Khrouchtchev
-  la veulent. Elle commence parce qu’un marin a voulu que son pétard sous-marin
-  fasse un peu plus de bruit.
+  Au 27 octobre 1982, sous la présidence d’Alain Savary, la République fonctionne de nouveau mais gouverne
+  un pays appauvri, partiellement contaminé et dépendant de ses fournisseurs. Sa sécurité repose sur des
+  accords imparfaits ; elle conserve un savoir nucléaire militaire sans dissuasion stratégique permanente.
+  La réparation des victimes et l’ouverture des archives restent des conflits politiques.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -55,10 +49,69 @@ classement:
   plausibilite: historique
   echelle: mondiale
   dominantes:
-    - militaire
-    - politique
+  - militaire
+  - politique
+  - institutionnelle
+  - sociale
+  - infrastructurelle
   tonalites:
-    - tragique
+  - tragique
 relations:
   variantes: []
   scenarios_apparentes: []
+notes_conception: 'La date du 27 octobre 1962 est celle de la confrontation documentée, en heure locale.
+  Le repère cartographique arrondit la position du contact C-19 du 26 octobre à 19 h 51 Z (26°34′ N, 65°47′
+  O), publiée dans la chronologie du National Security Archive : il situe le secteur de poursuite, pas
+  le point exact de l’explosion fictive du lendemain. Le récit emploie « mer des Caraïbes » au sens large
+  du théâtre de la crise ; le repère historique est dans l’Atlantique, au sud des Bermudes. Le texte du
+  scénario est conservé. Les débats à bord, les tirs, les bilans démographiques, les lois et les trajectoires
+  après la divergence sont uchroniques. Les dates des fiches de personnes réelles appartiennent à leur
+  biographie historique, non à cette branche. Les dates de naissance et de mort de Savitsky et Maslennikov
+  ne sont pas renseignées faute de vérification sûre ; aucun article Wikipédia français individuel vérifié
+  ne leur est attribué.'
+editorial:
+  question_centrale: Comment préserver un État et rétablir des droits lorsque la survie dépend de décisions
+    prises dans l’urgence et le secret ?
+  singularite: Une charge navale mal comprise ouvre vingt ans de reconstruction française, suivis à travers
+    les réseaux de ravitaillement et les preuves conservées par les survivants.
+  conflit_structurant: Le pouvoir réquisitionne, classe et dissimule pour maintenir la vie collective
+    ; déplacés, élus et témoins exigent que la survie ne suspende pas durablement leurs droits.
+  motifs:
+  - etat-et-impossible
+  - ordre-et-liberte-liberte-et-ordre
+  - victoire-empoisonnee
+entites:
+  personnages:
+  - john-f-kennedy
+  - nikita-khrouchtchev
+  - charles-de-gaulle
+  - georges-pompidou
+  - pierre-mendes-france
+  - valentin-savitsky
+  - vassili-arkhipov
+  - ivan-maslennikov
+  - robert-mcnamara
+  - robert-francis-kennedy
+  - anatoli-dobrynine
+  - fidel-castro
+  - issa-pliev
+  - maxwell-taylor
+  - gaston-monnerville
+  - alain-savary
+  - ahmed-ben-bella
+  - houari-boumediene
+  - lucien-cazaux
+  - jeanne-chassaing
+  - teresa-valdes
+  personnages_libres:
+  - Armand Soler
+  organisations:
+  - Marine des États-Unis
+  - Marine soviétique
+  - OTAN
+  - Sénat français
+  - CGT
+  - Parti communiste français
+  - Communauté économique européenne
+  - Organisation mondiale de la santé
+  - Office provisoire des subsistances (uchronique)

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: gaston-monnerville
+nom: Gaston Monnerville
+fictif: false
+nom_de_tri: Monnerville, Gaston
+qualite: Président du Sénat français, défenseur des prérogatives parlementaires
+naissance: '1897-01-02'
+mort: '1991-11-07'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gaston_Monnerville

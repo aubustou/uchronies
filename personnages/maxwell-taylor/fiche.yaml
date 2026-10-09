@@ -1,0 +1,13 @@
+schema_version: 1
+slug: maxwell-taylor
+nom: Maxwell Taylor
+fictif: false
+nom_de_tri: Taylor, Maxwell
+qualite: Général américain, président du comité des chefs d’état-major interarmées
+  en 1962
+naissance: '1901-08-26'
+mort: '1987-04-19'
+alias:
+- Maxwell Davenport Taylor
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Maxwell_Davenport_Taylor

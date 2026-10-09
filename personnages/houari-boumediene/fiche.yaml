@@ -1,0 +1,12 @@
+schema_version: 1
+slug: houari-boumediene
+nom: Houari Boumédiène
+fictif: false
+nom_de_tri: Boumédiène, Houari
+qualite: Militaire et homme d’État algérien, ministre de la Défense en 1962
+naissance: '1932-08-23'
+mort: '1978-12-27'
+alias:
+- Mohamed Boukherouba
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Houari_Boumédiène

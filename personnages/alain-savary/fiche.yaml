@@ -1,0 +1,10 @@
+schema_version: 1
+slug: alain-savary
+nom: Alain Savary
+fictif: false
+nom_de_tri: Savary, Alain
+qualite: Résistant et homme politique socialiste français
+naissance: '1918-04-25'
+mort: '1988-02-17'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alain_Savary

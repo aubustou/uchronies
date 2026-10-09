@@ -1,0 +1,12 @@
+schema_version: 1
+slug: fidel-castro
+nom: Fidel Castro
+fictif: false
+nom_de_tri: Castro, Fidel
+qualite: Dirigeant de la révolution cubaine et Premier ministre de Cuba en 1962
+naissance: '1926-08-13'
+mort: '2016-11-25'
+alias:
+- Fidel Alejandro Castro Ruz
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Fidel_Castro

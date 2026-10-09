@@ -1,0 +1,12 @@
+schema_version: 1
+slug: robert-mcnamara
+nom: Robert McNamara
+fictif: false
+nom_de_tri: McNamara, Robert
+qualite: Secrétaire américain à la Défense pendant la crise de Cuba
+naissance: '1916-06-09'
+mort: '2009-07-06'
+alias:
+- Robert Strange McNamara
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Robert_McNamara

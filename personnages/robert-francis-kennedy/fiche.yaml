@@ -1,0 +1,14 @@
+schema_version: 1
+slug: robert-francis-kennedy
+nom: Robert Francis Kennedy
+fictif: false
+nom_de_tri: Kennedy, Robert Francis
+qualite: Procureur général des États-Unis et interlocuteur de Dobrynine pendant la
+  crise de Cuba
+naissance: '1925-11-20'
+mort: '1968-06-06'
+alias:
+- Robert Kennedy
+- Bobby Kennedy
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Robert_Francis_Kennedy
