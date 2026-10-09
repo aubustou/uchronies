@@ -1,0 +1,13 @@
+schema_version: 2
+numero: '100794'
+slug: hamming-corrige-les-erreurs-de-guerre
+titre: Hamming corrige les erreurs de guerre
+resume: Des erreurs de transmission et de calcul poussent une équipe américaine à formaliser dès 1944 des codes capables de détecter et corriger certaines fautes numériques.
+date_divergence: '1944'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1944, dans un grand centre américain de calcul militaire, les erreurs répétées de transmission et de calcul conduisent Richard Hamming, ou une équipe comparable, à formaliser plusieurs années avant 1950 des codes détectant et corrigeant certaines erreurs.
+notes_conception: Éviter l’anachronisme — rattacher cette découverte aux télétypes, transmissions numériques, mémoires ou calculateurs dont le problème existe déjà. Shannon peut lui fournir un langage commun, mais chaque scénario doit demeurer autonome.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: speculative, echelle: mondiale, dominantes: [scientifique, militaire, economique], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}

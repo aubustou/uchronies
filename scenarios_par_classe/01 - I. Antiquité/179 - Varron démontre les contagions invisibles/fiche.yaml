@@ -97,6 +97,9 @@ classement:
     - institutionnelle
   tonalites:
     - ambigue
+editorial:
+  motifs:
+    - la-biologie-fait-l-histoire
 entites:
   personnages_libres:
     - Marcus Terentius Varron

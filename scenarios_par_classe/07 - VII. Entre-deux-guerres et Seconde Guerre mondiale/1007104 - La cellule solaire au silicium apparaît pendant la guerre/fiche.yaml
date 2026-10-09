@@ -1,0 +1,13 @@
+schema_version: 2
+numero: '1007104'
+slug: la-cellule-solaire-au-silicium-apparait-pendant-la-guerre
+titre: La cellule solaire au silicium apparaît pendant la guerre
+resume: Des jonctions de silicium pour détecteurs radar deviennent en 1944 des cellules photovoltaïques pratiques. Chères et peu puissantes, elles attendent encore le spatial pour trouver leur marché décisif.
+date_divergence: '1944'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1944, aux États-Unis, les recherches militaires sur les jonctions de silicium destinées aux détecteurs radar conduisent une équipe à fabriquer une cellule photovoltaïque d’un rendement suffisant pour de petits équipements électroniques, dix ans avant la cellule pratique de Bell Labs.
+notes_conception: C’est volontairement un contre-exemple — même disponible en 1944, la cellule reste chère et peu puissante face aux batteries et groupes électrogènes. La guerre peut améliorer la technique sans lancer une production gigantesque ; la divergence ne devient majeure que si elle rencontre ensuite un spatial avancé.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: speculative, echelle: mondiale, dominantes: [scientifique, economique, militaire], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}

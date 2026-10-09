@@ -1,0 +1,19 @@
+id: la-chaine-informatique-abstraite
+type: miroir
+titre: La chaîne informatique abstraite
+question: Les problèmes gigantesques de la guerre transforment-ils les méthodes de calcul en institutions durables ?
+resume: Ces scénarios mettent en regard des idées qui trouvent, perdent ou devancent leur premier client — l’État en guerre.
+niveau_editorial: atelier
+membres:
+  - scenario: la-recherche-operationnelle-se-discredite
+    role: Les militaires retirent leur confiance aux méthodes quantitatives.
+  - scenario: dantzig-invente-la-programmation-lineaire-pour-la-guerre
+    role: L’allocation des ressources devient un problème mathématique explicite.
+  - scenario: l-eniac-refuse
+    role: La machine américaine capable de porter ces calculs n’est pas financée.
+  - scenario: monte-carlo-nait-a-los-alamos-en-1943
+    role: L’aléatoire devient une demande adressée aux futurs calculateurs.
+  - scenario: shannon-formalise-l-information-pendant-la-guerre
+    role: Les transmissions reçoivent plus tôt leur langage théorique.
+  - scenario: hamming-corrige-les-erreurs-de-guerre
+    role: Les données cessent d’être simplement fragiles — elles deviennent corrigeables.

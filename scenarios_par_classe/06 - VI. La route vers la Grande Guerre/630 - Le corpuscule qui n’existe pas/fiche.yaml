@@ -1,0 +1,63 @@
+schema_version: 2
+numero: '630'
+slug: le-corpuscule-qui-n-existe-pas
+titre: Le corpuscule qui n’existe pas
+resume: En 1897, J. J. Thomson publie les bonnes mesures des rayons cathodiques mais refuse d’y voir les constituants universels de l’atome.
+date_divergence: '1897'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1897, au laboratoire Cavendish de Cambridge, Joseph John Thomson étudie
+  les rayons cathodiques et mesure leur déviation dans des champs électriques
+  et magnétiques. Comme dans notre histoire, il constate que leur rapport entre
+  charge et masse est très différent de celui des ions connus et ne varie guère
+  avec le gaz du tube ou le matériau des électrodes. Mais il refuse d’y voir des
+  « corpuscules » négatifs universels, beaucoup plus légers que l’atome et
+  présents dans toute matière. Il explique ses données par un état électrique
+  particulier de la matière atomique, ou par des porteurs de charge anormaux
+  sans existence autonome. Ses mesures sont correctes ; son interprétation
+  prudente devient néanmoins la doctrine enseignée au Cavendish.
+notes_conception: |-
+  ## Place dans le cycle
+
+  Cette fiche ouvre le cycle chronologique *La fatalité d’un modèle atomique*. Elle fournit l’erreur fondatrice dont découlent `le-noyau-sans-atome`, `bohr-arrive-trop-tot`, `fermi-doit-reparer-l-atome-avant-d-explorer-le-noyau` et `hiroshima-rate-sa-fenetre`.
+
+  ## Une divergence exclusivement épistémique
+
+  Ne modifier aucune expérience. Les tubes à rayons cathodiques fonctionnent, les déviations électriques et magnétiques sont observées, et les valeurs publiées sont celles de notre histoire. Thomson peut même insister, avec raison, sur la reproductibilité de son rapport charge/masse et sur son indépendance à l’égard du gaz ou de l’électrode.
+
+  La bifurcation est le sens qu’il donne à ces résultats. Au lieu de dire qu’il a isolé une particule universelle, il y voit un régime exceptionnel de la matière électrifiée : une émission liée aux conditions du tube, ou un porteur de charge qui ne doit pas être traité comme une brique autonome de l’atome. Son erreur doit paraître raisonnable à des contemporains encore attachés à des atomes difficilement divisibles ; elle ne doit jamais ressembler à de l’aveuglement expérimental.
+
+  ## Une découverte disputée, non abolie
+
+  L’électron ne disparaît pas durablement. Emil Wiechert obtient dès 1897 des résultats voisins ; Philipp Lenard et d’autres physiciens travaillent eux aussi sur les rayons cathodiques. Le récit doit chercher qui défend l’interprétation corpusculaire, avec quels mots et dans quelles institutions, puis combien de temps il faut pour qu’elle triomphe du prestige du Cavendish.
+
+  L’enjeu est moins « qui trouve le bon chiffre ? » que « qui peut imposer qu’un même chiffre décrit un objet universel ? ». Une école continentale peut parler de corpuscules, d’ions élémentaires ou de quanta électriques pendant que Cambridge refuse de transformer ces étiquettes en architecture générale de la matière. Les échanges, les traductions, les congrès et les revues importent autant que les bancs d’essai.
+
+  ## Le poids d’une erreur d’école
+
+  Explorer les conséquences institutionnelles : choix des sujets au Cavendish, vocabulaire des cours, formation des jeunes physiciens, postes attribués et moindre intérêt britannique pour une structure subatomique cohérente. Les étudiants apprennent à mesurer une déviation sans apprendre qu’elle oblige à découper l’atome.
+
+  Cette doctrine ne doit pas agir comme un sortilège qui retarde uniformément toute la physique de cinq ou dix ans. Elle modifie les chemins interprétatifs : certaines expériences sont poursuivies avec encore plus de précision ; d’autres questions semblent prématurées, mal formulées ou simplement peu prestigieuses. La découverte manquée à données constantes est le motif central : le monde physique n’a pas changé, seulement le modèle mental par lequel une communauté lui donne forme.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - institutionnelle
+  tonalites:
+    - ambigue
+editorial:
+  motifs: []
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Faire de l’erreur de Thomson non une ignorance des faits, mais une tradition savante capable de retarder leur assemblage.

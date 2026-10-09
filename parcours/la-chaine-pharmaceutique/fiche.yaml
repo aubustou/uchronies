@@ -1,0 +1,13 @@
+id: la-chaine-pharmaceutique
+type: miroir
+titre: La chaîne pharmaceutique
+question: Que change la guerre lorsqu’elle saisit — ou manque — une molécule avant que son marché civil existe ?
+resume: La pénicilline retardée et deux antibiotiques avancés révèlent le rôle déterminant des essais, de la fermentation et de la production de masse.
+niveau_editorial: atelier
+membres:
+  - scenario: fleming-rentre-trop-tot
+    role: La pénicilline rate la fenêtre d’industrialisation de la guerre.
+  - scenario: les-tetracyclines-arrivent-pendant-la-guerre
+    role: Un antibiotique à large spectre profite au contraire de cette fenêtre.
+  - scenario: le-chloramphenicol-est-isole-avant-1945
+    role: L’accélération thérapeutique apporte déjà ses effets toxiques et ses dilemmes.

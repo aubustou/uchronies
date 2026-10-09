@@ -1,0 +1,17 @@
+schema_version: 2
+numero: '100791'
+slug: coover-comprend-immediatement-le-cyanoacrylate
+titre: Coover comprend immédiatement le cyanoacrylate
+resume: En cherchant un polymère optique en 1942, Harry Coover comprend que l’adhésion instantanée du cyanoacrylate est la propriété recherchée. Kodak gagne dix ans de chimie des colles.
+date_divergence: '1942'
+precision_date: annee
+lieux_divergence:
+  - nom: Rochester, New York, États-Unis
+    latitude: 43.1573
+    longitude: -77.6077
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1942, chez Eastman Kodak, Harry Coover constate qu’un cyanoacrylate adhère instantanément aux instruments et aux échantillons. Au lieu de l’écarter comme matériau optique inutilisable, il convainc Kodak d’en faire un adhésif de guerre.
+notes_conception: Le gain est surtout industriel — optique, instruments, petits assemblages, réparations et électronique. Rester prudent pour l’emploi médical, qui exige des formulations adaptées ; l’enjeu de l’après-guerre est une chimie des colles instantanées et structurales déjà routinière.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: historique, echelle: mondiale, dominantes: [scientifique, economique, militaire], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}

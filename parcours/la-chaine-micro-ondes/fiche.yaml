@@ -1,0 +1,13 @@
+id: la-chaine-micro-ondes
+type: miroir
+titre: La chaîne micro-ondes
+question: Comment une technique conçue pour voir l’ennemi devient-elle un instrument pour interroger la matière ?
+resume: Le radar centimétrique ouvre, retarde ou réoriente les outils qui passent du repérage des avions à la spectroscopie et aux étalons de fréquence.
+niveau_editorial: atelier
+membres:
+  - scenario: le-magnetron-qui-ne-convainc-pas
+    role: Le socle industriel du radar centimétrique reste incomplet.
+  - scenario: la-rmn-tombe-dans-les-laboratoires-radar
+    role: Les outils radiofréquences servent plus tôt à mesurer la matière.
+  - scenario: townes-invente-le-maser-dans-la-guerre-des-micro-ondes
+    role: La cohérence micro-onde devient un programme de recherche avant la paix.

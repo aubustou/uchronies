@@ -1,0 +1,27 @@
+id: la-fatalite-d-un-modele-atomique
+type: cycle
+titre: La fatalité d’un modèle atomique
+question: Combien de temps un système scientifique peut-il compenser une mauvaise interprétation fondatrice avant qu’une échéance historique ne le dépasse ?
+resume: Une mesure juste mal comprise désassemble le modèle atomique, retarde sa recomposition et fait manquer aux États-Unis la fenêtre industrielle d’Hiroshima.
+niveau_editorial: atelier
+membres:
+  - scenario: le-corpuscule-qui-n-existe-pas
+    numero: '1'
+    relation: principal
+    role: Thomson mesure correctement les rayons cathodiques mais refuse de faire de leurs porteurs les constituants universels de la matière.
+  - scenario: le-noyau-sans-atome
+    numero: '2'
+    relation: principal
+    role: Rutherford prouve une concentration centrale sans pouvoir encore la placer dans une architecture atomique partagée.
+  - scenario: bohr-arrive-trop-tot
+    numero: '3'
+    relation: principal
+    role: Bohr ne peut pas réunir le noyau, l’électron et les quanta dans le modèle de 1913.
+  - scenario: fermi-doit-reparer-l-atome-avant-d-explorer-le-noyau
+    numero: '4'
+    relation: principal
+    role: Fermi accumule les résultats neutroniques et devient le réparateur d’une physique fragmentée.
+  - scenario: hiroshima-rate-sa-fenetre
+    numero: '5'
+    relation: principal
+    role: Le rattrapage scientifique arrive trop tard pour transformer la fission en bombe opérationnelle avant août 1945.

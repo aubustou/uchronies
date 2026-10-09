@@ -1,0 +1,76 @@
+schema_version: 2
+numero: '1007107'
+slug: hiroshima-rate-sa-fenetre
+titre: Hiroshima rate sa fenêtre
+resume: La fission est comprise trop tard pour que les États-Unis disposent d’une bombe opérationnelle le 6 août 1945, sans préjuger à elle seule de la fin de la guerre du Pacifique.
+date_divergence: '1938'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En décembre 1938 à Berlin, Otto Hahn et Fritz Strassmann identifient du
+  baryum parmi les produits du bombardement neutronique de l’uranium. Mais la
+  communauté scientifique hérite d’une divergence ouverte en 1897, lorsque J.
+  J. Thomson mesura correctement les rayons cathodiques sans reconnaître
+  l’électron comme constituant universel. Les modèles de Thomson, Rutherford et
+  Bohr n’ont pas structuré aussi vite la physique atomique, et Fermi a travaillé
+  dans les années 1930 avec une théorie nucléaire moins unifiée. La
+  fragmentation d’un noyau lourd et la libération de neutrons sont finalement
+  reconnues, mais la démonstration d’une réaction auto-entretenue et la décision
+  américaine de lancer un programme industriel d’armement arrivent trop tard.
+  En août 1945, les États-Unis ne possèdent pas encore de bombe atomique
+  opérationnelle : Hiroshima n’est pas détruite par Little Boy le 6 août.
+notes_conception: |-
+  ## Place dans le cycle
+
+  Cette cinquième fiche conclut *La fatalité d’un modèle atomique*. Elle doit pouvoir se lire seule : rappeler la mesure correcte et l’interprétation fautive de Thomson, le centre de Rutherford sans architecture atomique immédiate, l’absence du modèle historique de Bohr et le travail de synthèse imposé à Fermi.
+
+  ## Comprendre la fission, malgré tout
+
+  Hahn et Strassmann obtiennent le baryum de la fin de 1938. Ne pas supposer que Meitner, Frisch, Szilard ou Fermi deviennent incapables de comprendre la fission. Dans notre histoire, Meitner et Frisch l’interprètent rapidement comme une division du noyau, notamment à partir d’une représentation en goutte liquide à laquelle Bohr a contribué, et la nouvelle circule très vite vers la communauté américaine.
+
+  Ici, plusieurs mécanismes de rattrapage doivent être cherchés. Le scénario ne postule pas une ignorance durable : il mesure combien de retard cumulé suffit réellement à faire manquer la fenêtre de la Seconde Guerre mondiale. Les mêmes faits expérimentaux peuvent forcer une synthèse ; la question est de savoir quand ils la forcent, qui lui fait confiance et à quel moment elle devient assez stable pour justifier un investissement industriel gigantesque.
+
+  ## Une fenêtre industrielle étroite
+
+  La chronologie réelle fixe les contraintes : la fission est comprise à la charnière de 1938 et 1939 ; Fermi dirige la première réaction nucléaire en chaîne auto-entretenue le 2 décembre 1942 ; Trinity a lieu le 16 juillet 1945 ; Hiroshima est bombardée le 6 août. Deux ou trois années perdues au mauvais moment peuvent donc peser davantage que dix ans en temps de paix. Après la compréhension, il faut encore choisir de financer des installations d’enrichissement, des réacteurs producteurs de plutonium, des séparations chimiques et les armes elles-mêmes.
+
+  Le cœur du récit est cette différence entre découvrir un effet et rendre cet effet industriellement gouvernable. Les responsables américains n’attendent pas une démonstration philosophique parfaite, mais ils doivent disposer d’un ensemble de modèles assez cohérent pour juger qu’une réaction en chaîne est possible, que ses produits sont exploitables et que l’effort peut arriver avant la fin de la guerre.
+
+  ## Ne pas conclure à la place de l’histoire
+
+  L’absence de bombe en août 1945 n’implique ni une victoire japonaise, ni une guerre prolongée de plusieurs années. L’entrée en guerre soviétique, le blocus, les bombardements conventionnels et les décisions politiques japonaises doivent être recalculés séparément. La divergence demandée s’arrête d’abord à ceci : la fenêtre industrielle qui permit Hiroshima est manquée.
+
+  Un destin de Japon partitionné existe déjà dans le cycle *Le Japon de la réaction en chaîne*, ouvert par `oppenheimer-prend-la-route`. Il provient d’une autre divergence — une crise de sécurité à Los Alamos en 1945 — et produit donc un autre destin américain. Cette fiche peut signaler qu’une partition devient imaginable parmi les issues de la guerre, mais elle n’a pas à la raconter ni à raccorder les deux continuités.
+
+  ## Regarder surtout les États-Unis
+
+  Le développement doit plutôt s’attarder sur les États-Unis auxquels manque l’arme qu’ils croyaient pouvoir achever à temps. La Maison-Blanche, l’armée, les laboratoires universitaires et les industriels ne débattent plus seulement de la victoire sur le Japon : ils doivent décider s’il faut prolonger dans l’après-guerre un programme immense dont la promesse militaire immédiate s’est dérobée. Les arbitrages entre secret, contrôle civil, autorité militaire et investissement industriel prennent une forme différente avant même que l’on sache quel ordre mondial suivra la capitulation japonaise.
+
+  C’est aussi un autre rapport américain à sa propre puissance scientifique. Sans Trinity et Hiroshima comme démonstration, l’État fédéral possède des installations, des équipes et des conjectures coûteuses, mais pas encore la preuve politique qui transforme un projet en fait stratégique. Suivre les commissions, les crédits, les rivalités de services et les arguments des savants plutôt que de décider à l’avance le sort du Pacifique. La question américaine est celle-ci : que devient une superpuissance qui a mobilisé la science pour produire une arme décisive et découvre, au moment de gagner, qu’elle doit encore apprendre à la fabriquer ?
+
+  La série entière porte ainsi sur une divergence épistémique cumulative. Le monde matériel fournit les mêmes premiers indices ; une interprétation erronée modifie les modèles enseignés, les questions posées, les expériences jugées pertinentes et la transmission entre générations. L’erreur initiale ne suspend aucune loi physique : elle change le moment où les humains parviennent à les assembler. La question finale est donc de savoir combien de temps un système scientifique peut compenser une mauvaise interprétation fondatrice avant qu’une échéance historique ne rende ce rattrapage insuffisant.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - institutionnelle
+    - militaire
+    - politique
+  tonalites:
+    - tragique
+    - ambigue
+editorial:
+  motifs: []
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Faire de la fenêtre d’Hiroshima la conséquence industrielle d’un retard d’assemblage des savoirs, non d’une impossibilité de la fission.

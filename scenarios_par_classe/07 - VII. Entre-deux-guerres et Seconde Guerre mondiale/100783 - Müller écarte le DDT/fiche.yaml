@@ -1,0 +1,17 @@
+schema_version: 2
+numero: '100783'
+slug: muller-ecarte-le-ddt
+titre: Müller écarte le DDT
+resume: En 1939, Paul Hermann Müller prend l’effet insecticide du DDT pour un artefact. Les armées doivent combattre poux et moustiques sans cet outil de masse.
+date_divergence: '1939'
+precision_date: annee
+lieux_divergence:
+  - nom: Bâle, Suisse
+    latitude: 47.5596
+    longitude: 7.5886
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1939, chez Geigy à Bâle, Paul Hermann Müller attribue l’effet insecticide du DDT à une contamination ou une circonstance expérimentale et abandonne le composé au lieu d’en établir puissance et persistance.
+notes_conception: Distinguer les effets militaires, sanitaires et agricoles. D’autres insecticides existent — le scénario explore plutôt un autre produit dominant, une lutte antipaludique différente, les résistances et une écologie politique dont le calendrier est déplacé, sans catastrophe sanitaire automatique.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: historique, echelle: mondiale, dominantes: [scientifique, sociale, economique, militaire], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}

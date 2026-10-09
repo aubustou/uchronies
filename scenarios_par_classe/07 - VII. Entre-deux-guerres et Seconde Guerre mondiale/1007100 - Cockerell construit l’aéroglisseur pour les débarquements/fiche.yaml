@@ -1,0 +1,17 @@
+schema_version: 2
+numero: '1007100'
+slug: cockerell-construit-l-aeroglisseur-pour-les-debarquements
+titre: Cockerell construit l’aéroglisseur pour les débarquements
+resume: Christopher Cockerell étudie dès 1941 le coussin d’air pour les opérations amphibies. La guerre obtient au mieux un prototype, mais avance de plusieurs années la technologie côtière.
+date_divergence: '1941'
+precision_date: annee
+lieux_divergence:
+  - nom: Chelmsford, Royaume-Uni
+    latitude: 51.7356
+    longitude: 0.4685
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1941, Christopher Cockerell, alors employé par Marconi sur les technologies radio et radar, commence plus tôt à étudier un véhicule à coussin d’air pour transporter hommes et matériel des navires aux plages ; les préparatifs amphibies alliés financent le projet.
+notes_conception: Pas de divisions d’aéroglisseurs en Normandie — moteurs, contrôle, stabilité et jupes souples imposent une lente expérimentation. Le résultat plausible est un prototype militaire vers 1944-1946, puis une technologie mature plusieurs années avant le SR.N1.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: speculative, echelle: mondiale, dominantes: [scientifique, militaire, economique], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}

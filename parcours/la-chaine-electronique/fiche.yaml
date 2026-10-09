@@ -1,0 +1,17 @@
+id: la-chaine-electronique
+type: miroir
+titre: La chaîne électronique
+question: Une guerre peut-elle faire d’une suite de bricolages de laboratoire l’infrastructure technique de l’après-guerre ?
+resume: Cinq bifurcations placent en regard ce que l’effort de radar donne, retire ou accélère dans la longue route du cristal au calculateur fiable.
+niveau_editorial: atelier
+membres:
+  - scenario: le-magnetron-qui-ne-convainc-pas
+    role: La mobilisation micro-onde perd son déclencheur le plus fécond.
+  - scenario: purdue-reste-au-silicium
+    role: Le matériau et le savoir-faire du transistor arrivent sans le détour du germanium.
+  - scenario: matare-reconnait-le-transistor-en-1944
+    role: L’effet transistor est saisi avant 1945, mais sans industrie prête à le reproduire.
+  - scenario: la-memoire-a-tores-nait-avant-la-fin-de-la-guerre
+    role: La fiabilité du calculateur devient un problème de guerre.
+  - scenario: hamming-corrige-les-erreurs-de-guerre
+    role: Les fautes numériques deviennent elles aussi un objet d’ingénierie.

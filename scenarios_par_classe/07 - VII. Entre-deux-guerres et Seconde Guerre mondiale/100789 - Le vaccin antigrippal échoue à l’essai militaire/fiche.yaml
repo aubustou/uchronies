@@ -1,0 +1,17 @@
+schema_version: 2
+numero: '100789'
+slug: le-vaccin-antigrippal-echoue-a-l-essai-militaire
+titre: Le vaccin antigrippal échoue à l’essai militaire
+resume: Les essais militaires de 1943-1944 ne démontrent pas l’efficacité attendue du vaccin antigrippal. La vaccination de masse attend, et Jonas Salk perd une expérience déterminante avant la poliomyélite.
+date_divergence: '1943'
+precision_date: annee
+lieux_divergence:
+  - nom: Ann Arbor, Michigan, États-Unis
+    latitude: 42.278
+    longitude: -83.7382
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1943-1944, les grands essais militaires américains des vaccins antigrippaux développés notamment par Thomas Francis et Jonas Salk donnent des résultats ambigus ou négatifs ; l’armée abandonne la vaccination de masse.
+notes_conception: Suivre l’histoire propre de ce vaccin et la carrière de Salk — essais, organisation et campagnes à grande échelle peuvent lui manquer lorsqu’il aborde la poliomyélite. Ne pas en déduire mécaniquement l’absence de vaccin antipolio — d’autres équipes, dont Sabin, travaillent encore.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: historique, echelle: mondiale, dominantes: [scientifique, sociale, militaire], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}

@@ -1,0 +1,13 @@
+schema_version: 2
+numero: '1007101'
+slug: la-rmn-tombe-dans-les-laboratoires-radar
+titre: La RMN tombe dans les laboratoires radar
+resume: En 1943, des spécialistes radar mesurent la résonance magnétique nucléaire. Le gain accélère les instruments de physique et de chimie, bien avant d’ouvrir la voie à l’imagerie médicale.
+date_divergence: '1943'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1943, des physiciens américains issus des techniques de radiofréquence et de champs magnétiques développées pour le radar observent et mesurent la résonance magnétique nucléaire dans la matière condensée, avant Bloch et Purcell.
+notes_conception: La RMN n’a pas d’usage militaire évident et ne reçoit pas automatiquement un équivalent du projet Manhattan. Les instruments, aimants et spécialistes existent toutefois — le gain porte d’abord sur chimie analytique et physique du solide, non sur une IRM médicale en 1950.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: speculative, echelle: mondiale, dominantes: [scientifique, economique], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}

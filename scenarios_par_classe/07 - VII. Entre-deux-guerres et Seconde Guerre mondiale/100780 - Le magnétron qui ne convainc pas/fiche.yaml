@@ -1,0 +1,17 @@
+schema_version: 2
+numero: '100780'
+slug: le-magnetron-qui-ne-convainc-pas
+titre: Le magnétron qui ne convainc pas
+resume: À Birmingham, le magnétron à cavités de Randall et Boot paraît trop instable. Le radar centimétrique arrive plus tard et la mobilisation américaine des micro-ondes perd son centre de gravité.
+date_divergence: '1940'
+precision_date: annee
+lieux_divergence:
+  - nom: Université de Birmingham, Royaume-Uni
+    latitude: 52.4508
+    longitude: -1.9305
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1940, John Randall et Harry Boot obtiennent avec leur magnétron à cavités des résultats jugés trop instables pour justifier un développement prioritaire. Les responsables britanniques du radar renoncent à en faire une technologie stratégique et ne l’intègrent pas aux transferts vers les États-Unis.
+notes_conception: Le radar métrique existe toujours. Il faut mesurer le retard d’un radar centimétrique moins performant, mais surtout celui du Radiation Laboratory, des guides d’onde, des détecteurs cristallins, de la radioastronomie et des composants hyperfréquences.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: historique, echelle: mondiale, dominantes: [scientifique, militaire, economique], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}
