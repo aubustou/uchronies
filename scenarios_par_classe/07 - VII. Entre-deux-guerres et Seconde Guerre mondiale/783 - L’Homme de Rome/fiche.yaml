@@ -324,8 +324,8 @@ entites:
   personnages:
     - charles-de-gaulle
     - paul-reynaud
+    - benito-mussolini
   personnages_libres:
-    - Benito Mussolini
     - Pie XII
 publication:
   format: premisse

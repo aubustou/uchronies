@@ -1,0 +1,9 @@
+schema_version: 1
+slug: howard-florey
+nom: Howard Florey
+fictif: false
+qualite: Pathologiste australien, artisan du développement thérapeutique de la pénicilline
+naissance: '1898-09-24'
+mort: '1968-02-21'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Howard_Florey

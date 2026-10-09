@@ -1,0 +1,186 @@
+schema_version: 2
+numero: '1226'
+slug: les-chifarnasses-d-aime-giral
+titre: Les chifarnasses d'Aimé-Giral
+resume: >-
+  Au printemps 2011, Paul Goze confie l’USAP à Jean-Paul Sarda plutôt qu’à
+  Jacques Delmas. L’entraîneur du RC Cathare de Bélesta découvre le Top 14 avec
+  un staff spécialisé, puis traduit les données et la conquête professionnelle en
+  rugby de cohésion et d’intention offensive — sans que ses causeries suffisent à
+  convaincre un vestiaire d’internationaux.
+date_divergence: '2011-05'
+precision_date: mois
+lieux_divergence:
+  - nom: Perpignan, France
+    latitude: 42.6887
+    longitude: 2.8948
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Au printemps 2011, après le départ de Jacques Brunel de l’USA Perpignan pour
+  prendre la tête de l’équipe nationale italienne, le président Paul Goze renonce
+  à recruter Jacques Delmas et confie l’équipe première de l’USAP à Jean-Paul
+  Sarda. Ancien entraîneur de Quillan et de la sélection du Languedoc, Sarda s’est
+  surtout fait connaître à la tête du Rugby Club Cathare de Bélesta, qu’il a
+  conduit à plusieurs succès dans les compétitions régionales en développant un
+  rugby physique, offensif et fondé sur une forte cohésion collective.
+
+  Malgré l’écart considérable entre le championnat Honneur et le Top 14, Goze
+  estime que sa connaissance du rugby languedocien, son autorité sur les joueurs
+  et sa capacité à construire un groupe correspondent mieux à l’identité du club
+  qu’un entraîneur extérieur. Sarda devient manager de l’équipe professionnelle
+  pour la saison 2011-2012, entouré d’un encadrement technique chargé de l’analyse
+  vidéo, de la préparation physique et du travail spécialisé des lignes.
+notes_conception: |-
+  ## Un entraîneur territorial, pas une caricature
+
+  Le scénario ne doit pas réduire Jean-Paul Sarda à ses causeries devenues célèbres
+  ni à son lexique de « chifarnasses », « mornifles », « pignes » et
+  « enclosquages ». Le ressort comique est évident, mais il ne fonctionne que si
+  Sarda est traité comme un véritable entraîneur issu du rugby territorial, doté
+  de méthodes qui ont effectivement produit des résultats à son niveau.
+
+  La question centrale est celle du changement d’échelle. Sarda passe d’un
+  environnement où l’entraîneur connaît presque tout le monde, contrôle
+  directement le groupe et travaille avec des joueurs amateurs ou semi-amateurs à
+  une organisation professionnelle comprenant internationaux, préparateurs
+  physiques, analystes, médecins, agents et médias permanents.
+
+  Il ne doit donc pas devenir miraculeusement omniscient. Une des clés de sa
+  réussite éventuelle peut être sa capacité à comprendre rapidement ce qu’il ne
+  maîtrise pas. Il conserve autour de lui des techniciens capables de traiter la
+  vidéo, la préparation physique et les spécificités du Top 14, puis traduit leurs
+  analyses dans son propre langage. Un analyste peut expliquer qu’un adversaire
+  défend moins bien après plusieurs séquences rapides ou qu’un pilier perd son
+  efficacité après cinquante minutes ; Sarda reformule ensuite l’information en
+  consigne simple, concrète et immédiatement exploitable. Son rôle principal est
+  le management des hommes, la discipline collective, la sélection et l’identité
+  de jeu.
+
+  ## Gagner le respect du vestiaire
+
+  L’effectif doit être pris au sérieux : Nicolas Mas, Guilhem Guirado, Romain
+  Taofifenua, Damien Chouly, Maxime Mermoz, David Marty ou Jérôme Porical ne sont
+  pas des joueurs intimidés par un entraîneur simplement parce qu’il parle fort.
+  Sarda doit gagner leur respect par la cohérence de ses décisions, sa lecture des
+  rapports de force et son refus du favoritisme.
+
+  Le scénario peut commencer par une période difficile. Certaines méthodes passent
+  mal, quelques internationaux considèrent son arrivée comme une absurdité, et la
+  presse traite sa nomination comme une opération folklorique. Les vidéos de ses
+  causeries sont exhumées en permanence et chaque conférence de presse devient un
+  événement.
+
+  Le club doit notamment apprendre à gérer son vocabulaire. « Museau ! », chez
+  Sarda, signifie « silence ! ». Employé dans un vestiaire, cela relève de
+  l’autorité ; employé face à un arbitre de Top 14, cela peut devenir un problème
+  disciplinaire immédiat. Cette différence de contexte peut devenir un running
+  gag : Sarda comprend qu’il doit adapter son comportement, mais conserve des
+  réflexes verbaux impossibles à neutraliser complètement. Le club peut
+  officieusement demander à un membre du staff de l’éloigner du quatrième arbitre
+  dans les fins de match tendues.
+
+  Éviter d’inventer un faux parler méridional générique. Les termes réellement
+  associés à Sarda — « museau », « chifarnasse », « mornifle », « pigne »,
+  « enclosquage », « bournifle », « planchot », éventuellement « rémoustéguer » —
+  peuvent structurer son idiolecte. D’autres régionalismes languedociens ou
+  ariégeois peuvent apparaître ponctuellement, mais sans lui être attribués
+  systématiquement.
+
+  ## Un rugby simple, sans simplisme
+
+  Sur le terrain, son rugby ne doit pas être assimilé à une simple recherche de
+  violence. Le RC Cathare de Sarda était capable de produire beaucoup d’essais. Le
+  scénario peut donc lui donner une doctrine relativement simple : conquête stable,
+  soutien permanent du porteur, défense agressive, circulation rapide lorsque
+  l’espace existe et obligation de transformer chaque domination physique en
+  avantage offensif.
+
+  Sarda peut aussi refuser une partie du rugby de gestion devenu courant au plus
+  haut niveau. Il ne demande pas nécessairement davantage de jeu spectaculaire,
+  mais exige que chaque action possède une intention claire. Une séquence sans
+  progression, sans fixation ou sans pression sur l’adversaire l’irrite davantage
+  qu’une prise de risque ratée.
+
+  Sa relation aux statistiques peut devenir un élément intéressant. Il ne les
+  rejette pas par principe ; il refuse simplement qu’elles remplacent la décision.
+  Le staff analytique lui fournit donc peu d’indicateurs, mais soigneusement
+  choisis : zones faibles, fatigue adverse, qualité des sorties de camp, rendement
+  de la mêlée et efficacité après contact.
+
+  Le choc culturel doit aller dans les deux sens. Sarda découvre le
+  professionnalisme, mais les professionnels découvrent certaines vertus du rugby
+  territorial : responsabilité individuelle très forte, faible tolérance pour les
+  joueurs qui se cachent derrière le système, importance du groupe et rapport
+  direct entre l’entraîneur et l’équipe.
+
+  ## Une réussite sans miracle imposé
+
+  La première divergence significative n’a pas besoin d’être un titre. Dans la
+  réalité, l’expérience Jacques Delmas tourne court et l’USAP connaît une période
+  d’instabilité. Si Sarda évite simplement cette rupture, maintient le groupe
+  cohérent et place Perpignan autour de la sixième ou septième place, sa nomination
+  devient déjà un succès inattendu.
+
+  Le scénario doit ensuite poser la question de la trajectoire jusqu’en 2014.
+  L’USAP réelle finit par être reléguée. Si Sarda reste plusieurs saisons, il faut
+  examiner s’il peut empêcher cette dégradation par une meilleure continuité
+  sportive, une intégration plus forte des jeunes et une identité de club
+  suffisamment robuste pour compenser certaines limites économiques. Ne pas décider
+  dès la prémisse qu’il sauve l’USAP : cette issue doit être produite, ou non, par
+  le scénario.
+
+  Une autre piste importante est sa relation avec les jeunes joueurs issus du
+  territoire. Sarda peut accorder une valeur supérieure à un joueur techniquement
+  un peu moins accompli mais parfaitement intégré au collectif, ce qui modifie la
+  politique de recrutement et de formation du club. Cette orientation peut
+  renforcer l’identité catalane et languedocienne de l’USAP, mais aussi produire
+  ses propres limites si le club se replie excessivement sur son environnement
+  local alors que le Top 14 s’internationalise rapidement.
+
+  ## Le piège du succès médiatique
+
+  Sarda devient rapidement une personnalité nationale du rugby. Ses conférences
+  de presse, son accent et son vocabulaire attirent d’abord par leur caractère
+  pittoresque. Si l’USAP gagne, le même comportement change de statut : ce qui
+  semblait être du folklore commence à être décrit comme une méthode. Des mots
+  comme « chifarnasse », « mornifle » ou « museau » peuvent alors sortir du rugby
+  régional et entrer dans le folklore national du Top 14.
+
+  Le danger est précisément ce succès médiatique. Plus Sarda devient célèbre, plus
+  il risque d’être réduit au personnage public créé autour de lui, alors même que
+  son travail repose sur des mécanismes plus ordinaires : sélection, cohésion,
+  simplicité tactique et autorité.
+
+  Une scène structurante peut être un grand match à Aimé-Giral contre Toulouse,
+  Clermont ou Toulon. Toute la semaine, la presse oppose le prétendu amateur de
+  Bélesta à l’organisation scientifique d’un grand club du Top 14. Le staff fournit
+  à Sarda plusieurs pages d’analyse. Il les lit, demande deux ou trois précisions,
+  puis entre dans le vestiaire : « Bon. Eux, là, ils croient qu’on va les regarder
+  jouer. Museau maintenant. » Et commence la causerie.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XII
+  periode: La France des années 2010
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+    - satirique
+    - optimiste
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Le récit traite le passage du rugby territorial au professionnalisme comme une
+  épreuve de traduction : les données, les hiérarchies et les ambitions du Top 14
+  n’annulent pas une culture de groupe, mais obligent Sarda à lui trouver une autre
+  langue et une autre échelle.

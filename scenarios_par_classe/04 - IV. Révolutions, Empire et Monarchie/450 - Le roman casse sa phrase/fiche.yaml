@@ -81,6 +81,10 @@ classement:
   tonalites:
     - ambigue
     - satirique
+entites:
+  personnages:
+    - honore-de-balzac
+    - gustave-flaubert
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: joachim-von-ribbentrop
+nom: Joachim von Ribbentrop
+fictif: false
+qualite: Ministre allemand des Affaires étrangères du Troisième Reich
+naissance: '1893-04-30'
+mort: '1946-10-16'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Joachim_von_Ribbentrop

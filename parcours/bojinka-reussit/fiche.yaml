@@ -1,0 +1,16 @@
+id: bojinka-reussit
+type: miroir
+titre: Bojinka réussit
+question: >-
+  Que transforme une opération terroriste lorsqu’une seule de ses deux branches
+  réussit : la sécurité mondiale ou la succession d’une Église ?
+resume: >-
+  À Manille, une même défaillance policière ouvre deux mondes strictement
+  séparés : dans l’un, l’aviation civile devient la cible ; dans l’autre,
+  Jean-Paul II meurt et le conclave de 1995 refait l’histoire du catholicisme.
+niveau_editorial: atelier
+membres:
+  - scenario: bojinka-frappe-l-aviation-civile
+    role: La branche aérienne réussit ; Jean-Paul II survit et la sécurité des vols devient le centre du choc.
+  - scenario: jean-paul-ii-est-assassine-a-manille
+    role: La branche papale réussit ; l’aviation est épargnée et le conclave de 1995 devient la bifurcation décisive.

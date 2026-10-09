@@ -89,6 +89,9 @@ classement:
   tonalites:
     - ambigue
     - pessimiste
+entites:
+  personnages:
+    - charles-fourier
 relations:
   variantes: []
   scenarios_apparentes: []

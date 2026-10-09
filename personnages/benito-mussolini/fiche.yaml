@@ -1,0 +1,9 @@
+schema_version: 1
+slug: benito-mussolini
+nom: Benito Mussolini
+fictif: false
+qualite: Dictateur fasciste italien et chef du gouvernement du royaume d’Italie
+naissance: '1883-07-29'
+mort: '1945-04-28'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Benito_Mussolini

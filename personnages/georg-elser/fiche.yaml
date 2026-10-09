@@ -1,0 +1,9 @@
+schema_version: 1
+slug: georg-elser
+nom: Georg Elser
+fictif: false
+qualite: Résistant allemand, auteur de l’attentat du Bürgerbräukeller
+naissance: '1903-01-04'
+mort: '1945-04-09'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Georg_Elser

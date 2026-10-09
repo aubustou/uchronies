@@ -1,0 +1,8 @@
+schema_version: 1
+slug: seneque
+nom: Sénèque
+fictif: false
+nom_de_tri: Sénèque
+qualite: Philosophe stoïcien, homme d’État et écrivain latin
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/S%C3%A9n%C3%A8que

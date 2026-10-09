@@ -1,0 +1,11 @@
+schema_version: 1
+slug: gustave-flaubert
+nom: Gustave Flaubert
+fictif: false
+nom_de_tri: Flaubert, Gustave
+qualite: Écrivain français, figure majeure du réalisme littéraire (1821–1880)
+naissance: '1821-12-12'
+mort: '1880-05-08'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gustave_Flaubert
+  wikidata: Q309

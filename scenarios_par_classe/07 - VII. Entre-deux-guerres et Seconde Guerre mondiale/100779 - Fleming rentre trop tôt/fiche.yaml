@@ -1,0 +1,60 @@
+schema_version: 2
+numero: '100779'
+slug: fleming-rentre-trop-tot
+titre: Fleming rentre trop tôt
+resume: >-
+  En août 1928, Fleming interrompt ses vacances avant que la zone d’inhibition
+  d’une culture contaminée ne devienne visible. Il détruit la boîte ; sans son
+  article ni sa souche, Oxford doit retrouver autrement — et plus tard — la voie
+  de la pénicilline.
+date_divergence: '1928-08'
+precision_date: mois
+lieux_divergence:
+  - nom: St Mary’s Hospital, Londres, Royaume-Uni
+    latitude: 51.5178
+    longitude: -0.1742
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Au début d’août 1928, Alexander Fleming écourte ses vacances et retourne plusieurs jours plus tôt que prévu à son laboratoire de bactériologie du St Mary’s Hospital de Londres. Une de ses cultures de staphylocoques a déjà été accidentellement contaminée par une moisissure du genre *Penicillium*, mais la période fraîche qui règne alors à Londres a surtout favorisé la croissance du champignon : les staphylocoques n’ont pas encore suffisamment proliféré pour faire apparaître autour de la moisissure la spectaculaire zone d’inhibition que Fleming observera historiquement après son absence. Considérant simplement la culture comme contaminée et inutilisable, Fleming la fait détruire. La pénicilline n’est donc pas identifiée en 1928.
+notes_conception: |-
+  La divergence repose sur une expérience naturelle inachevée, non sur la distraction d’un génie. La moisissure est présente, Fleming est présent et l’agent antibactérien est produit, mais la relation visuelle entre le champignon et les staphylocoques n’est pas encore lisible. Le calendrier précis de la découverte reste discuté, notamment parce que les carnets de Fleming sont lacunaires et que ses récits ultérieurs divergent ; le scénario doit donc présenter la séquence fraîcheur puis réchauffement comme une reconstruction plausible, non comme une certitude expérimentale absolue.
+
+  Tout s’est produit sauf la découverte. C’est précisément ce qui rend le geste de Fleming rationnel : un bactériologiste qui retrouve trop tôt une boîte apparemment contaminée la jette. Il ne perd ni par négligence ni par incompétence ; il manque la configuration matérielle qui transformerait une contamination banale en question de recherche.
+
+  La branche ne doit jamais devenir « pas d’antibiotiques ». Ernest Duchesne avait déjà étudié l’antagonisme entre moisissures et microbes à la fin du XIXe siècle sans en faire un traitement, et les sulfamides se développent indépendamment dans les années 1930. L’hygiène, la chirurgie, les antiseptiques et les médicaments existants continuent aussi de sauver des vies. Le changement porte sur l’avance acquise par une molécule particulière et sur le programme de recherche qu’elle rend visible.
+
+  Le problème suivant est Oxford. Historiquement, l’article de Fleming, le mot « penicillin » et la souche associée fournissent une piste à l’équipe de Howard Florey et Ernst Chain. Sans eux, il faut déterminer ce qui attire Chain lorsqu’il entreprend l’étude des substances antibactériennes naturelles : le lysozyme, Duchesne, une littérature sur les antagonismes microbiens, ou une tout autre piste. La pénicilline peut être retrouvée, mais plus tard, sous un autre nom et par une autre équipe.
+
+  Même une redécouverte ne produit pas instantanément un médicament. L’extraction, la stabilité, la purification, les essais cliniques et la fermentation industrielle sont des verrous distincts. Le scénario doit donner leur place aux ingénieurs, aux préparatrices, aux firmes chimiques et aux États : ce sont eux qui ont rendu possible la production de masse pendant la Seconde Guerre mondiale, et non la seule observation d’une boîte de Petri.
+
+  Si la pénicilline n’atteint pas la maturité thérapeutique pendant la guerre, les sulfamides restent l’arme antibactérienne principale des armées. Infections de plaies, septicémies et complications postopératoires conservent une mortalité plus élevée ; les services chirurgicaux changent leurs protocoles et les armées leurs calculs d’évacuation. Il ne faut toutefois pas convertir cet écart sanitaire en victoire ou défaite automatique : l’effet le plus crédible passe d’abord par les hôpitaux, les amputations, la convalescence, les familles et les capacités de retour au service.
+
+  Après-guerre, une découverte retardée peut reconfigurer toute l’économie des antibiotiques. Une autre substance peut devenir la première grande vedette industrielle, les résistances apparaître selon un autre calendrier, et les institutions de santé publique apprendre plus tôt ou plus tard à encadrer ces molécules. La question du scénario est celle d’une avance de dix ans : Fleming n’était peut-être pas indispensable à la découverte de la pénicilline, mais son avance l’était-elle à la révolution thérapeutique ?
+entites:
+  personnages:
+    - alexander-fleming
+    - howard-florey
+    - ernst-chain
+    - ernest-duchesne
+  personnages_libres: []
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - sociale
+    - militaire
+    - economique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

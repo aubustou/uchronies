@@ -1,0 +1,110 @@
+schema_version: 2
+numero: '251'
+slug: nicephore-traite-avec-otton
+titre: Nicéphore traite avec Otton
+resume: >-
+  En juin 968, Nicéphore II Phocas reçoit Liutprand de Crémone sans l’humilier
+  et accepte de négocier avec Otton Ier. Sans renoncer à la romanité byzantine,
+  les deux cours établissent le précédent de deux empereurs chrétiens capables
+  d’un mariage dynastique et d’un compromis durable en Italie méridionale.
+date_divergence: '0968-06'
+precision_date: mois
+lieux_divergence:
+  - nom: Constantinople, Empire byzantin
+    latitude: 41.0082
+    longitude: 28.9784
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En juin 968, lorsque Liutprand de Crémone revient à Constantinople comme
+  ambassadeur d’Otton Ier pour négocier un mariage entre Otton II et une princesse
+  byzantine ainsi qu’un règlement des rivalités entre les deux empires en Italie
+  méridionale, l’empereur Nicéphore II Phocas renonce à la politique d’humiliation
+  diplomatique qu’il avait préparée.
+
+  Liutprand est reçu avec les honneurs dus à un ambassadeur impérial. La cour
+  byzantine accepte de désigner Otton Ier comme empereur dans une formule qui ne
+  lui reconnaît pas pour autant le titre d’« empereur des Romains », et Nicéphore
+  engage des négociations sérieuses en vue d’un mariage dynastique et d’un
+  compromis territorial dans le Mezzogiorno.
+notes_conception: |-
+  ## Un calcul politique, pas une conversion affective
+
+  Le point de divergence doit rester un changement de calcul politique chez
+  Nicéphore II plutôt qu’un soudain amour des Latins. Constantinople continue de
+  considérer son souverain comme le seul véritable empereur des Romains ; le
+  compromis porte sur le protocole et sur la reconnaissance de l’existence d’un
+  autre empereur chrétien, non sur l’abandon de la prétention romaine byzantine.
+
+  ## Le mariage comme variable
+
+  La négociation matrimoniale offre plusieurs degrés de divergence. La solution
+  la plus vraisemblable consiste pour Nicéphore à proposer une parente de la
+  dynastie qui n’est pas porphyrogénète, préfigurant dès 968 le compromis qui
+  conduira historiquement au mariage d’Otton II et de Théophano en 972. Une
+  version beaucoup plus forte ferait accepter à Nicéphore la demande de Liutprand
+  concernant une fille de Romain II née dans la pourpre ; elle constituerait
+  cependant une rupture beaucoup plus profonde avec les usages dynastiques
+  byzantins et devrait produire des conséquences jusqu’en Europe orientale.
+
+  ## Le Mezzogiorno comme frontière coopérative
+
+  Le cœur géopolitique du rapprochement est l’Italie méridionale. Les Ottoniens
+  cessent de chercher à évincer complètement Byzance de ses possessions d’Apulie
+  et de Calabre ; Constantinople accepte en contrepartie la présence ottonienne
+  dans les principautés lombardes et cherche à transformer une frontière
+  conflictuelle en zone de coopération. L’objectif peut devenir la défense du
+  sud de la péninsule contre les puissances musulmanes de Méditerranée plutôt
+  qu’une compétition permanente entre deux puissances chrétiennes.
+
+  ## Le témoin Liutprand
+
+  Liutprand devient lui-même un vecteur important de la divergence. Sa relation
+  de l’ambassade n’est plus le féroce réquisitoire contre Nicéphore et les Grecs
+  que constitue la *Relatio de legatione Constantinopolitana*, mais le récit d’une
+  cour étrangère, arrogante et déroutante, avec laquelle un accord reste néanmoins
+  possible. Il faut éviter d’attribuer à ce seul texte une transformation générale
+  des relations entre Grecs et Latins : son intérêt est de supprimer l’un des
+  témoignages occidentaux les plus violemment hostiles à Byzance et de fournir aux
+  élites ottoniennes une expérience réussie de coopération impériale.
+
+  ## Un précédent, non une réconciliation définitive
+
+  La divergence ne doit pas supprimer mécaniquement le schisme de 1054 ni les
+  tensions ultérieures entre Orient et Occident. En revanche, elle peut créer dès
+  le Xe siècle un précédent diplomatique : deux souverains peuvent se qualifier
+  d’empereurs, contracter des mariages dynastiques et délimiter leurs zones
+  d’influence sans régler définitivement la question de savoir lequel possède la
+  véritable romanité. Ce précédent pourra être invoqué lors de chaque crise
+  ultérieure.
+
+  Enfin, il faut surveiller la survie politique de Nicéphore II. Historiquement
+  assassiné en décembre 969, il ne doit pas nécessairement être sauvé par le
+  rapprochement ottonien. Mais si l’accord de 968 renforce suffisamment sa
+  position extérieure ou modifie les rapports entre Constantinople, l’Italie et
+  Jean Tzimiskès, son assassinat peut devenir un second point de divergence majeur
+  plutôt qu’une conséquence automatique du premier.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - religieuse
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  La divergence ne fait pas disparaître la rivalité des deux romanités : elle crée
+  un langage diplomatique précoce permettant de la rendre temporairement
+  négociable, et laisse aux crises ultérieures le soin d’en éprouver la solidité.

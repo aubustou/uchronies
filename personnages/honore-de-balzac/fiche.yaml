@@ -1,0 +1,11 @@
+schema_version: 1
+slug: honore-de-balzac
+nom: Honoré de Balzac
+fictif: false
+nom_de_tri: Balzac, Honoré de
+qualite: Romancier, dramaturge et critique littéraire français (1799–1850)
+naissance: '1799-05-20'
+mort: '1850-08-18'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Honor%C3%A9_de_Balzac
+  wikidata: Q971

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: alexander-fleming
+nom: Alexander Fleming
+fictif: false
+qualite: Bactériologiste écossais, découvreur historique de la pénicilline
+naissance: '1881-08-06'
+mort: '1955-03-11'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alexander_Fleming

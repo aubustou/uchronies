@@ -1,0 +1,9 @@
+schema_version: 1
+slug: deng-xiaoping
+nom: Deng Xiaoping
+fictif: false
+qualite: Dirigeant chinois et architecte des réformes de l’après-Mao
+naissance: '1904-08-22'
+mort: '1997-02-19'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Deng_Xiaoping

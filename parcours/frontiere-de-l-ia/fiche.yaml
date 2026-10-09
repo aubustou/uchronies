@@ -1,0 +1,19 @@
+id: frontiere-de-l-ia
+type: cycle
+titre: Frontière de l’IA
+question: Que vaut un avantage à la frontière de l’intelligence artificielle lorsque son accès, son transfert et son paradigme changent successivement ?
+resume: Un retard chinois bloque une première boucle d’accélération, le renseignement la rouvre brutalement, puis une architecture européenne en déplace le centre de gravité vers l’intelligence physique.
+niveau_editorial: atelier
+membres:
+  - scenario: la-chine-rate-l-emballement-de-l-ia
+    numero: '1'
+    relation: principal
+    role: Le retard qui prive l’industrie chinoise de la première boucle d’accélération.
+  - scenario: la-chine-vole-claude
+    numero: '2'
+    relation: principal
+    role: Le vol qui raccorde une IA de frontière à l’appareil manufacturier chinois.
+  - scenario: l-europe-invente-l-intelligence-physique
+    numero: '3'
+    relation: principal
+    role: La percée qui diminue la valeur stratégique du paradigme pour lequel les deux blocs ont investi.

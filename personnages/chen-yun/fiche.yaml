@@ -1,0 +1,9 @@
+schema_version: 1
+slug: chen-yun
+nom: Chen Yun
+fictif: false
+qualite: Dirigeant chinois et théoricien d’une économie planifiée à marché limité
+naissance: '1905-06-13'
+mort: '1995-04-10'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Chen_Yun

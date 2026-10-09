@@ -1,0 +1,8 @@
+schema_version: 1
+slug: petrone
+nom: Pétrone
+fictif: false
+nom_de_tri: Pétrone
+qualite: Écrivain latin, auteur traditionnel du Satyricon
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/P%C3%A9trone

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: martial
+nom: Martial
+fictif: false
+nom_de_tri: Martial
+qualite: Poète latin, auteur d’épigrammes
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Martial_(po%C3%A8te)

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: trajan
+nom: Trajan
+fictif: false
+nom_de_tri: Trajan
+qualite: Empereur romain, régnant de 98 à 117
+naissance: '0053-09-18'
+mort: '0117-08-08'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Trajan

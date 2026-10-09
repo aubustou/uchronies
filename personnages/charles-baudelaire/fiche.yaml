@@ -1,0 +1,11 @@
+schema_version: 1
+slug: charles-baudelaire
+nom: Charles Baudelaire
+fictif: false
+nom_de_tri: Baudelaire, Charles
+qualite: Poète, critique d’art et traducteur français (1821–1867)
+naissance: '1821-04-09'
+mort: '1867-08-31'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_Baudelaire
+  wikidata: Q34660

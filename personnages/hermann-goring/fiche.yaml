@@ -1,0 +1,9 @@
+schema_version: 1
+slug: hermann-goring
+nom: Hermann Göring
+fictif: false
+qualite: Dirigeant nazi, chef de la Luftwaffe et successeur désigné d’Hitler
+naissance: '1893-01-12'
+mort: '1946-10-15'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hermann_G%C3%B6ring

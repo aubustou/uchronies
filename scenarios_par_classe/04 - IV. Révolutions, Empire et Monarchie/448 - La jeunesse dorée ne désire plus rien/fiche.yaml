@@ -73,6 +73,10 @@ classement:
   tonalites:
     - ambigue
     - tragique
+entites:
+  personnages:
+    - honore-de-balzac
+    - charles-baudelaire
 relations:
   variantes: []
   scenarios_apparentes: []

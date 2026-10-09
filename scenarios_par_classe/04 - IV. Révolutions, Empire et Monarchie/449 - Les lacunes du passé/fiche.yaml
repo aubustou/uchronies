@@ -77,6 +77,9 @@ classement:
     - scientifique
   tonalites:
     - ambigue
+entites:
+  personnages:
+    - victor-hugo
 relations:
   variantes: []
   scenarios_apparentes: []

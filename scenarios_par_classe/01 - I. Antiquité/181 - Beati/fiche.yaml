@@ -1,0 +1,118 @@
+schema_version: 2
+numero: '181'
+slug: beati
+titre: Beati
+resume: >-
+  Vers 110, sous Trajan, un jeune chevalier romain raconte la jeunesse dorée de
+  la capitale sur un ton sans jugement. Vins, étoffes, chevaux, esclaves,
+  banquets, bordels et violences y reçoivent la même attention, jusqu’à rendre
+  incertains les crimes attribués au narrateur. Dans l’Empire qui paraît avoir
+  gagné, l’excès ne produit aucune satire : seulement un ennui que rien ne comble.
+date_divergence: '0110'
+precision_date: annee
+lieux_divergence:
+  - nom: Rome, Empire romain
+    latitude: 41.9028
+    longitude: 12.4964
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 110 apr. J.-C., à Rome, sous le règne de Trajan, alors que l’Empire romain
+  connaît une période de prospérité, d’expansion militaire et de forte
+  concentration des richesses dans les élites sénatoriales et équestres, un jeune
+  écrivain appartenant lui-même à l’ordre équestre publie un récit consacré à un
+  groupe de jeunes hommes issus des familles les plus riches de la capitale.
+
+  Le narrateur décrit leurs journées passées entre thermes, banquets, maisons de
+  prostitution, spectacles, lectures publiques, domaines familiaux et obligations
+  mondaines en accordant la même attention à la provenance des vins, aux étoffes,
+  aux chevaux, aux esclaves, aux plats servis et aux actes de cruauté. Contrairement
+  aux satires romaines contemporaines, le texte ne ridiculise pas explicitement ses
+  personnages et ne formule aucun jugement moral : il présente leur violence, leur
+  sexualité et leur consommation ostentatoire sur un ton uniforme, jusqu’à rendre
+  incertain si certains crimes racontés par le narrateur ont réellement eu lieu ou
+  constituent les fantasmes d’un aristocrate incapable de distinguer le désir,
+  l’ennui et le souvenir.
+notes_conception: |-
+  ## Transposer Ellis, non ses décors
+
+  Le scénario doit transposer les mécanismes d’Ellis, pas *American Psycho* avec
+  des toges. La Rome impériale possède déjà une littérature de l’excès. Pétrone,
+  Martial, Juvénal ou Sénèque fournissent des descriptions de richesse, de
+  sexualité, de repas extravagants, de parvenus et de comportements aristocratiques.
+  La véritable innovation est donc l’absence de position extérieure : pas de
+  satiriste qui montre du doigt, pas de philosophe qui condamne le luxe, pas de
+  narrateur invitant le lecteur à rire. Le livre les regarde, et rien d’autre.
+
+  L’accumulation des marques contemporaines est remplacée par une obsession pour
+  les provenances et les fournisseurs : vins de Falerne, garum réputé, verreries
+  d’Alexandrie, bronzes grecs, étoffes orientales, parfums, chevaux, cuisiniers,
+  médecins, masseurs, scribes ou esclaves particulièrement recherchés. Les
+  personnages peuvent réciter ces informations avec une précision absurde.
+
+  ## Des hommes interchangeables au sommet d’un empire solide
+
+  La confusion des individus est essentielle. Caius ressemble à Lucius, Lucius
+  ressemble à Marcus, tous ont fréquenté les mêmes maîtres, possèdent les mêmes
+  villas, citent les mêmes poètes et convoitent les mêmes invitations. Le narrateur
+  peut appeler quelqu’un par le mauvais cognomen pendant plusieurs pages sans que
+  personne ne semble s’en apercevoir.
+
+  Il faut résister à l’imagerie de la « Rome décadente ». Ces personnages ne
+  pensent pas vivre dans une civilisation mourante. Au contraire, ils vivent au
+  sommet d’un système qui semble avoir gagné. Trajan vient précisément de donner à
+  l’Empire une image de puissance, de stabilité et d’expansion. Leur vide intérieur
+  contraste avec cette réussite collective.
+
+  ## La violence sans frontière nette
+
+  Une partie de ce qui scandaliserait un lecteur moderne — châtiments d’esclaves,
+  combats de gladiateurs, exploitation sexuelle — appartient à l’ordre social
+  romain. Le roman doit donc déplacer progressivement la frontière : le lecteur
+  romain commence par rencontrer des comportements parfaitement légaux et admis,
+  puis découvre des actes de plus en plus difficiles à intégrer aux normes elles-mêmes.
+
+  L’ambiguïté des crimes devient ainsi encore plus efficace qu’avec Patrick
+  Bateman. Le narrateur peut raconter la mutilation ou la mort d’un esclave avec
+  exactement le même vocabulaire que l’achat d’un cheval. Le lecteur ne sait plus
+  si l’horreur réside dans un individu exceptionnel ou dans la normalité sociale
+  qui l’entoure.
+
+  ## Une limite nouvelle du roman romain
+
+  Pétrone cesse rétrospectivement d’être la limite extrême du roman romain. Une
+  tradition narrative peut apparaître dans laquelle la ville impériale n’est plus
+  seulement objet de satire, d’épopée ou de morale, mais expérience subjective de
+  l’aliénation. Les lecteurs du XXe siècle pourraient alors prendre *Beati* pour un
+  roman postmoderne miraculeusement conservé sur papyrus.
+entites:
+  personnages:
+    - trajan
+    - petrone
+    - martial
+    - juvenal
+    - seneque
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Au lieu de traiter Rome comme une civilisation décadente, le scénario place une
+  modernité littéraire sans jugement moral au cœur de son sentiment de victoire :
+  l’aliénation naît non de l’effondrement, mais d’un empire qui paraît comblé.
