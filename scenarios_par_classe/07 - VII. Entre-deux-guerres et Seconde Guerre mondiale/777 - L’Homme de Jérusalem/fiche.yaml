@@ -34,8 +34,8 @@ notes_conception: |-
 entites:
   personnages:
     - charles-de-gaulle
-  personnages_libres:
-    - François Coulet
+    - francois-coulet
+  personnages_libres: []
 publication:
   format: premisse
   statut: a_developper

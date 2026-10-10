@@ -1,0 +1,13 @@
+schema_version: 1
+slug: leonard-gerow
+nom: Leonard T. Gerow
+fictif: false
+qualite: Général américain, commandant du Ve corps lors de la libération de Paris
+naissance: '1888-07-13'
+mort: '1972-10-12'
+alias:
+- Leonard Gerow
+- Gerow
+nom_de_tri: Gerow, Leonard
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Leonard_T._Gerow

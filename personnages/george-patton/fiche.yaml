@@ -1,0 +1,13 @@
+schema_version: 1
+slug: george-patton
+nom: George Patton
+fictif: false
+qualite: Général américain, commandant de la 3e armée en 1944
+naissance: '1885-11-11'
+mort: '1945-12-21'
+alias:
+- Patton
+- George S. Patton
+nom_de_tri: Patton, George
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/George_Patton

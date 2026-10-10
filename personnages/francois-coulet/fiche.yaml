@@ -1,0 +1,12 @@
+schema_version: 1
+slug: francois-coulet
+nom: François Coulet
+fictif: false
+qualite: Diplomate de la France libre et commissaire de la République en Normandie
+naissance: '1906-01-16'
+mort: '1984-06-11'
+alias:
+- Coulet
+nom_de_tri: Coulet, François
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/François_Coulet

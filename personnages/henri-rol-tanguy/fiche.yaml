@@ -1,0 +1,14 @@
+schema_version: 1
+slug: henri-rol-tanguy
+nom: Henri Rol-Tanguy
+fictif: false
+qualite: Résistant communiste, chef des FFI d’Île-de-France lors de la libération
+  de Paris
+naissance: 1908-06
+mort: '2002-09-08'
+alias:
+- Henri Tanguy
+- Rol-Tanguy
+nom_de_tri: Rol-Tanguy, Henri
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_Rol-Tanguy

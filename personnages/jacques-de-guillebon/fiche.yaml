@@ -1,0 +1,13 @@
+schema_version: 1
+slug: jacques-de-guillebon
+nom: Jacques de Guillebon
+fictif: false
+qualite: Officier de la 2e DB et compagnon de la Libération
+naissance: '1909-10-13'
+mort: '1985-02-25'
+alias:
+- de Guillebon
+- Guillebon
+nom_de_tri: Guillebon, Jacques de
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_de_Guillebon

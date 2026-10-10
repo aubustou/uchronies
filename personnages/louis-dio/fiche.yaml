@@ -1,0 +1,12 @@
+schema_version: 1
+slug: louis-dio
+nom: Louis Dio
+fictif: false
+qualite: Officier de la France libre, chef de groupement de la 2e DB
+naissance: '1908-10-14'
+mort: '1994-06-15'
+alias:
+- Dio
+nom_de_tri: Dio, Louis
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_Dio

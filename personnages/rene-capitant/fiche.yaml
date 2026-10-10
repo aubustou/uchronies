@@ -1,0 +1,12 @@
+schema_version: 1
+slug: rene-capitant
+nom: René Capitant
+fictif: false
+qualite: Juriste, résistant et ministre de l’Éducation nationale du Gouvernement provisoire
+naissance: '1901-08-19'
+mort: '1970-05-23'
+alias:
+- Capitant
+nom_de_tri: Capitant, René
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/René_Capitant

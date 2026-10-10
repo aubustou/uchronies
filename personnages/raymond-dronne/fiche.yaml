@@ -1,0 +1,12 @@
+schema_version: 1
+slug: raymond-dronne
+nom: Raymond Dronne
+fictif: false
+qualite: Capitaine de la 2e DB, commandant de la Nueve et compagnon de la Libération
+naissance: '1908-03-08'
+mort: '1991-09-05'
+alias:
+- Dronne
+nom_de_tri: Dronne, Raymond
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Raymond_Dronne

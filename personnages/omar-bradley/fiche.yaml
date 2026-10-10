@@ -1,0 +1,12 @@
+schema_version: 1
+slug: omar-bradley
+nom: Omar Bradley
+fictif: false
+qualite: Général américain, commandant du 12e groupe d’armées en 1944
+naissance: '1893-02-12'
+mort: '1981-04-08'
+alias:
+- Bradley
+nom_de_tri: Bradley, Omar
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Omar_Bradley
