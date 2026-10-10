@@ -1,0 +1,11 @@
+schema_version: 1
+slug: jean-michel-blanquer
+nom: Jean-Michel Blanquer
+fictif: false
+nom_de_tri: Blanquer, Jean-Michel
+qualite: Juriste et ministre de l’Éducation nationale de 2017 à 2022
+naissance: '1964-12-04'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Michel_Blanquer
+alias:
+- Blanquer

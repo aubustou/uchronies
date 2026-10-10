@@ -1,0 +1,11 @@
+schema_version: 1
+slug: philippe-martinez
+nom: Philippe Martinez
+fictif: false
+nom_de_tri: Martinez, Philippe
+qualite: Syndicaliste, secrétaire général de la CGT de 2015 à 2023
+naissance: '1961-04-01'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Philippe_Martinez
+alias:
+- Martinez

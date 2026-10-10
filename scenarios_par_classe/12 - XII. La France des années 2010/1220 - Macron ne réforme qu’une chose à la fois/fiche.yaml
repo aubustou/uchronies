@@ -2,44 +2,64 @@ schema_version: 2
 numero: '1220'
 slug: macron-ne-reforme-qu-une-chose-a-la-fois
 titre: Macron ne réforme qu’une chose à la fois
-resume: En septembre 2017, Emmanuel Macron prépare et fait adopter une réforme universelle des retraites sans y dissimuler de mesure d’économie.
-date_divergence: '2017-09'
+resume: En septembre 2017, Macron sépare la réforme des droits à retraite de son financement. Le régime
+  universel est voté en 2018, mais sa transition coûteuse et le passage à 64 ans décidé en 2023 entretiennent
+  les conflits jusqu’en 2032.
+date_divergence: 2017-09
 precision_date: mois
 lieux_divergence:
 - nom: Palais de l’Élysée, Paris, France
-  latitude: 48.8704
-  longitude: 2.3169
+  latitude: 48.870567
+  longitude: 2.31691
 entites:
   personnages:
   - emmanuel-macron
+  - edouard-philippe
+  - laurent-berger
+  - elisabeth-borne
+  - marine-le-pen
+  - jean-luc-melenchon
+  - agnes-buzyn
+  - philippe-martinez
+  - jean-michel-blanquer
+  - etienne-rochereau
+  - jocelyne-le-goff
+  - pascal-favre
+  - helene-vandenbroucke
+  - gerard-hantz
+  personnages_libres:
+  - Alain
+  organisations:
+  - CFDT
+  - CGT
+  - Force ouvrière
+  - FSU
+  - Conseil d’orientation des retraites
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'En septembre 2017, l’Élysée décide que la réforme des retraites sera la réforme centrale du quinquennat et qu’elle ne devra souffrir d’aucune faute tactique évitable. Le haut-commissaire chargé du dossier est choisi pour son absence totale de liens avec les assurances, les complémentaires ou les caisses concernées ; sa déclaration d’intérêts est publiée avant même sa nomination.
+premisse_complete: 'En septembre 2017, Macron fait des retraites le chantier social central du quinquennat
+  et sépare la transformation des droits de toute mesure d’économie. Étienne Rochereau, haut-commissaire
+  fictif sans liens avec les organismes concernés, publie ses intérêts avant sa nomination. La CFDT participe
+  aux modalités ; les simulations exposent les pertes possibles et les compensations salariales sont financées
+  avec la loi.
 
 
-  Le gouvernement fixe immédiatement le cadre : régime universel par points, droits acquis intégralement garantis, disparition progressive des régimes spéciaux, maintien de dispositifs distincts pour la pénibilité, les carrières longues et le handicap. Surtout, il sépare explicitement **la réforme du système** de **la réforme de son financement** : aucun âge pivot ni mesure d’économie ne sera ajouté en cours de route.
+  Adoptée en septembre 2018, la réforme conserve les droits anciens dans leurs régimes et ne fait converger
+  que les acquisitions futures. Le compte universel entre progressivement en service pour les cohortes
+  concernées : salariés du privé en 2022, agents publics en 2024, indépendants en 2025. Cette garantie
+  impose une coexistence administrative longue et coûteuse ; elle ne supprime ni les archives manquantes
+  ni les inégalités de pénibilité.
 
 
-  Plutôt que de rechercher un consensus impossible, Macron choisit ses alliés. La CFDT, favorable au principe d’un système universel, est associée à la rédaction des modalités. Les simulations individuelles sont rendues publiques dès 2018, y compris celles montrant des perdants. Pour les enseignants et les fonctionnaires faiblement primés, les compensations salariales sont votées en même temps que la réforme, et non promises pour plus tard.
-
-
-  Les droits déjà constitués sous les anciens régimes restent intacts ; seules les cotisations futures basculent progressivement dans le système universel. La réforme est présentée au Parlement dès juin 2018, alors que la majorité présidentielle est encore intacte et avant que les crises politiques du quinquennat n’aient épuisé le capital de confiance du gouvernement.
-
-
-  Elle provoque grèves et manifestations, mais ne réussit pas à réunir l’ensemble des syndicats contre elle. La loi est adoptée avant l’automne 2018.
-
-
-  Lorsque vient ensuite la question du déficit des retraites, Macron refuse de la dissimuler dans la réforme précédente. Il en fait un second débat : augmenter les cotisations, diminuer les pensions ou travailler plus longtemps. S’il veut porter l’âge à 64 ans, il devra l’annoncer explicitement lors de la présidentielle de 2022.
-
-
-  Pour une fois, la France ne découvre pas en cours de réforme ce que son gouvernement voulait réellement faire.
-
-
-  **Point de divergence : septembre 2017 — l’Élysée décide qu’une réforme explosive doit être politiquement préparée avant d’être techniquement correcte.**'
+  Réélu en 2022 sans retrouver de majorité absolue, Macron porte un projet financier distinct. En juillet
+  2023, Borne obtient sans 49.3 une loi combinant un âge légal de 64 ans à l’horizon 2030 et une hausse
+  de cotisations, contre une intersyndicale désormais unie. Au 30 juin 2032, le système demeure par répartition,
+  les caisses anciennes restent nécessaires et les injustices professionnelles persistent. La France gagne
+  des décisions plus vérifiables, sans obtenir de consensus ni d’équilibre financier automatique.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -51,9 +71,21 @@ classement:
   - politique
   - sociale
   - institutionnelle
+  - economique
   tonalites:
-  - optimiste
   - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+notes_conception: Le chapitre I situe la réunion fictive au 4 septembre 2017 et qualifie ce jour de convention
+  narrative. La datation de la fiche reste donc au mois. Les lois, votes, montants et calendriers postérieurs
+  relèvent de la branche, non de prévisions officielles.
+editorial:
+  question_centrale: Rendre une réforme vérifiable suffit-il à rendre ses sacrifices acceptables ?
+  singularite: Deux lois et deux coalitions distinguent l’unification des droits du financement, tandis
+    que les carrières ordinaires révèlent le coût des garanties anciennes.
+  conflit_structurant: L’universalité des acquisitions futures contre la préservation des droits hérités,
+    puis la transparence des arbitrages contre le refus de travailler plus longtemps.
+  motifs:
+  - idee-devenue-institution
+  - etat-et-impossible
