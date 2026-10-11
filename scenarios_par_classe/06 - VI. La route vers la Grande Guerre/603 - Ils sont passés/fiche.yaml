@@ -2,34 +2,94 @@ schema_version: 2
 numero: '603'
 slug: ils-sont-passes
 titre: Ils sont passés
-resume: L’offensive allemande de 1916 emporte Verdun. La chute de la ville transforme le symbole de la résistance française en traumatisme national.
+resume: Le 24 juin 1916, la rupture des transmissions permet la prise de Souville, puis la chute de Verdun.
+  La France gagne néanmoins la guerre avec ses alliés ; jusqu’en 1939, la mémoire de la retraite fragilise
+  la confiance dans les chefs et les promesses de sécurité.
 date_divergence: '1916-06-24'
 entites:
   personnages:
   - erich-von-falkenhayn
   - philippe-petain
+  - joseph-joffre
+  - robert-nivelle
+  - edouard-de-castelnau
+  - ferdinand-foch
+  - aristide-briand
+  - raymond-poincare
+  - douglas-haig
+  - georges-clemenceau
+  - alexei-broussilov
+  - paul-von-hindenburg
+  - erich-ludendorff
+  - charles-de-gaulle
+  - francois-de-la-rocque
+  - edouard-daladier
+  - auguste-jacquot
+  - louise-jacquot
+  - lucien-perrin
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Le 24 juin 1916, le bombardement allemand désorganise durablement les communications françaises et l’assaut qui suit s’empare du fort de Souville. Verdun, devenue intenable, tombe quelques jours plus tard.
+premisse_complete: 'Le 24 juin 1916, un bombardement désorganise durablement les transmissions françaises
+  devant Souville. L’assaut allemand occupe le fort ; après une contre-attaque limitée, le commandement
+  évacue Verdun pour préserver la IIe armée. La ville tombe le 30 juin, mais le front tient à l’ouest
+  et au sud. L’usure allemande empêche une exploitation décisive.
 
 
-  La défaite ne provoque pas l’effondrement du front : la Meuse reste une ligne de défense et l’armée française conserve ses capacités. Mais l’expression « Ils ne passeront pas » devient le rappel amer d’une promesse démentie. Joffre est écarté plus tôt, tandis que Pétain, associé à la défense inachevée de la place, n’acquiert jamais le même prestige.
+  La Somme commence toujours le 1er juillet. La défaite accroît les exigences françaises envers la coalition
+  sans supprimer les contraintes britanniques, russes et italiennes. Joffre est écarté le 12 juillet ;
+  Castelnau assure la transition avant Foch en 1917. Nivelle perd son tremplin vers le commandement général.
+  Pétain reste un chef compétent et reçoit une mission de réorganisation, sans devenir le sauveur national.
+  Falkenhayn obtient un sursis, mais cède finalement sa place à Hindenburg et Ludendorff.
 
 
-  À Paris comme chez les alliés, la chute de Verdun nourrit l’angoisse d’une guerre perdue. Le gouvernement exige des offensives britanniques plus rapides et accepte plus volontiers une stratégie coordonnée avec les Russes et les Italiens. L’Allemagne, elle, célèbre une victoire considérable mais paie un prix humain qui limite son exploitation.
+  La coalition remporte la guerre. Verdun est libérée le 4 novembre 1918 ; l’armistice intervient le 18
+  novembre dans cette branche. Le retour de l’Alsace-Lorraine et un règlement proche de Versailles ne
+  rachètent pas la promesse rompue. Reconstruction, pensions et commission parlementaire disputent le
+  sens de la retraite ; la ville devient un lieu de deuil plutôt qu’un sanctuaire de victoire.
 
 
-  Après-guerre, Verdun n’est plus le sanctuaire de la victoire française : c’est une ville martyre, parfois comparée à Sedan. La mémoire nationale de 1914-1918 se construit autour d’une blessure et d’une revanche inachevée, avec des effets profonds sur la politique française de l’entre-deux-guerres.'
+  Auguste et Louise Jacquot, ainsi que Lucien Perrin, personnages fictifs, suivent cette blessure dans
+  le travail, les familles et l’école. Jusqu’au 3 septembre 1939, elle nourrit des politiques opposées
+  : réarmement et garanties alliées, prudence et refus du sacrifice. Le moindre prestige de Pétain retire
+  un recours personnel sans supprimer l’autoritarisme. La France entre dans une nouvelle guerre ; le récit
+  laisse son issue ouverte.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: VI
   periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - militaire
+  - politique
+  - sociale
+  - culturelle
+  - institutionnelle
+  tonalites:
+  - tragique
+  - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - la-france-abandonne-verdun
+lieux_divergence:
+- nom: Fort de Souville, Fleury-devant-Douaumont, France
+  latitude: 49.1881
+  longitude: 5.4389
+editorial:
+  question_centrale: Que vaut une victoire lorsque la nation ne peut plus croire à la promesse qui a justifié
+    ses sacrifices ?
+  singularite: 'Verdun tombe sans emporter l’armée ni la République : la victoire alliée restitue la ville,
+    mais laisse jusqu’en 1939 une mémoire de retraite disputée entre préservation des vies et réparation
+    nationale.'
+  conflit_structurant: Préserver la capacité de combattre en abandonnant une position devenue symbole,
+    ou tenir la promesse publique au risque de perdre les hommes qui doivent la défendre.
+  motifs:
+  - victoire-empoisonnee
+  - homme-providentiel

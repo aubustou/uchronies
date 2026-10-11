@@ -1,0 +1,13 @@
+schema_version: 1
+slug: joseph-joffre
+nom: Joseph Joffre
+fictif: false
+nom_de_tri: Joffre, Joseph
+qualite: Général et maréchal de France, commandant en chef des armées françaises en
+  1914-1916
+naissance: '1852-01-12'
+mort: '1931-01-03'
+alias:
+- Joffre
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Joseph_Joffre

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: edouard-de-castelnau
+nom: Édouard de Castelnau
+fictif: false
+nom_de_tri: Castelnau, Édouard de
+qualite: Général français, chef d’état-major de Joffre en 1915-1916
+naissance: '1851-12-24'
+mort: '1944-03-18'
+alias:
+- Castelnau
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Édouard_de_Castelnau

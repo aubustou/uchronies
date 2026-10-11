@@ -1,0 +1,12 @@
+schema_version: 1
+slug: robert-nivelle
+nom: Robert Nivelle
+fictif: false
+nom_de_tri: Nivelle, Robert
+qualite: Général français, commandant de la IIe armée à Verdun en 1916
+naissance: '1856-10-15'
+mort: '1924-03-22'
+alias:
+- Nivelle
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Robert_Nivelle

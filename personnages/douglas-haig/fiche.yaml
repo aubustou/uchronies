@@ -1,0 +1,13 @@
+schema_version: 1
+slug: douglas-haig
+nom: Douglas Haig
+fictif: false
+nom_de_tri: Haig, Douglas
+qualite: Maréchal britannique, commandant du corps expéditionnaire britannique en
+  1915-1918
+naissance: '1861-06-19'
+mort: '1928-01-29'
+alias:
+- Haig
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Douglas_Haig

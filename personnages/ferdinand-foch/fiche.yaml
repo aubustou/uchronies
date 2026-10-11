@@ -1,0 +1,13 @@
+schema_version: 1
+slug: ferdinand-foch
+nom: Ferdinand Foch
+fictif: false
+nom_de_tri: Foch, Ferdinand
+qualite: Général et maréchal de France, commandant des forces alliées sur le front
+  occidental en 1918
+naissance: '1851-10-02'
+mort: '1929-03-20'
+alias:
+- Foch
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ferdinand_Foch

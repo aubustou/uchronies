@@ -25,4 +25,5 @@ classement:
   periode: La route vers la Grande Guerre
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - ils-sont-passes
