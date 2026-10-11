@@ -1,0 +1,75 @@
+schema_version: 2
+numero: '1626'
+slug: courbevoie-walled-city
+titre: Courbevoie Walled City
+resume: >-
+  En 2027, l’échec de la réhabilitation des Damiers de Courbevoie ouvre une
+  impasse juridique au pied de La Défense. Vingt-deux ans plus tard, les
+  copropriétés et bureaux vacants reliés par des constructions informelles
+  forment une enclave verticale aussi active que les tours qui l’entourent.
+date_divergence: '2027'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 2027, à Courbevoie, le programme de réhabilitation des copropriétés
+  dégradées des Damiers échoue après une crise financière et juridique. Pour
+  éviter l’évacuation de centaines de logements, les pouvoirs publics instaurent
+  un régime provisoire d’occupation et de gestion dérogatoire.
+
+  Le provisoire se pérennise lorsque la crise immobilière entraîne l’abandon de
+  plusieurs immeubles de bureaux voisins. Des résidents et de nouveaux occupants
+  relient les bâtiments par des passerelles, subdivisent les étages et ajoutent
+  des extensions informelles. En 2049, une cité verticale presque entièrement
+  couverte, administrée par ses réseaux communautaires et économiques, subsiste
+  au milieu de La Défense sous le nom de « Courbevoie Walled City ».
+notes_conception: |-
+  ## Une impasse de droit avant d’être une zone de non-droit
+
+  La divergence ne suppose pas que l’État abandonne soudainement Courbevoie. La
+  dalle de La Défense, les copropriétés, les volumes bâtis, les parkings et les
+  équipements publics ont des propriétaires et des régimes distincts. Dettes,
+  recours, obligations de sécurité et occupations provisoires produisent une
+  paralysie dans laquelle chaque intervention règle un morceau du problème en
+  aggravant le suivant.
+
+  ## Une colonisation verticale graduelle
+
+  - De 2027 à 2032, les solutions provisoires se superposent sans solution
+    d’ensemble.
+  - De 2032 à 2038, des bureaux vacants et des infrastructures techniques sont
+    convertis ; coursives, commerces et logements relient les volumes existants.
+  - De 2038 à 2044, l’ensemble acquiert des circuits de réparation,
+    d’approvisionnement, de chaleur, d’électricité et de médiation.
+  - Après 2044, les autorités continuent d’intervenir, mais le coût humain,
+    politique et matériel d’un démantèlement général devient prohibitif.
+
+  La cité ne doit être ni un simple repaire criminel ni une souveraineté magique.
+  Elle reste administrativement française ; sa force vient de l’interdépendance
+  entre des activités licites, clandestines et indispensables. Depuis la Grande
+  Arche, elle contraste avec les tours de bureaux entretenues ou partiellement
+  vides qui l’entourent.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: locale
+  dominantes:
+    - sociale
+    - economique
+    - institutionnelle
+    - infrastructurelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire naître une cité murée non d’une absence de l’État, mais des impasses
+  croisées du droit des volumes, des copropriétés dégradées et de l’immobilier
+  tertiaire à La Défense.

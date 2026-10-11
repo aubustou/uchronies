@@ -1,0 +1,63 @@
+schema_version: 2
+numero: '257'
+slug: les-siecles-de-desunion
+titre: Les siècles de désunion
+resume: >-
+  Entre 1250 et 1450, épidémies, révoltes et crises fiscales détachent des
+  provinces de l’Empire franc. Son cœur gallo-rhénan conserve pourtant archives,
+  droit commun et légitimité impériale : la fragmentation devient une crise longue
+  dont la réunification reste l’horizon reconnu des élites.
+date_divergence: '0842-02-14'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Du XIIIe au XVe siècle, l’Empire franc maintenu depuis 842 traverse une
+  succession de crises démographiques, économiques et politiques. Une épidémie
+  comparable à la peste noire frappe ses provinces au XIVe siècle, désorganise la
+  fiscalité, affaiblit les villes et provoque des révoltes rurales. Des
+  principautés périphériques cessent progressivement d’obéir au souverain, tandis
+  que gouverneurs et autorités urbaines s’approprient des prérogatives impériales.
+
+  Les institutions centrales, les archives, le droit commun et la légitimité
+  impériale survivent toutefois dans le cœur gallo-rhénan. Les souverains des
+  provinces séparatistes contestent une dynastie, non l’idée qu’une réunification
+  demeure possible et souhaitable.
+notes_conception: |-
+  Explorer les effets de la peste sur salaires, propriétés, campagnes et villes,
+  sans transformer l’épidémie en cause unique. Déterminer quelles périphéries se
+  détachent, quels intérêts les y poussent et pourquoi le centre conserve une
+  cohésion suffisante. Montrer les pertes de capacité administrative, les
+  compromis avec les pouvoirs régionaux et l’appropriation très concrète des
+  impôts, des tribunaux et des routes.
+
+  La désunion peut créer des foyers concurrents de création intellectuelle sous
+  le patronage des princes et des villes ; elle ne garantit ni un progrès
+  scientifique accéléré ni une liberté générale. Conserver la différence entre
+  fragmentation territoriale et disparition de l’idéal impérial : c’est elle qui
+  rend une restauration ultérieure pensable, sans la rendre inévitable.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: fantastique
+  echelle: europeenne
+  dominantes:
+    - sociale
+    - economique
+    - politique
+    - institutionnelle
+  tonalites:
+    - tragique
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire de la fragmentation une expérience politique qui abîme l’Empire sans en
+  effacer les outils ni la mémoire commune, plutôt qu’un retour automatique aux
+  États-nations connus.

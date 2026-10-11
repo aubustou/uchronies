@@ -1,0 +1,10 @@
+schema_version: 1
+slug: emile-ollivier
+nom: Émile Ollivier
+fictif: false
+nom_de_tri: Ollivier, Émile
+qualite: Homme politique français, chef du gouvernement impérial en 1870
+naissance: '1825-07-02'
+mort: '1913-08-20'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/%C3%89mile_Ollivier

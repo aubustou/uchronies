@@ -1,0 +1,16 @@
+id: walled-cities
+type: miroir
+titre: Walled Cities
+question: À quelles conditions une réponse informelle au logement peut-elle devenir une ville que l’État ne parvient plus à défaire ?
+resume: >-
+  Trois villes murées françaises naissent d’une crise du logement, mais changent
+  d’échelle : un grand ensemble préservé à La Courneuve, une enclave au pied de
+  La Défense et une agglomération linéaire autour du T9.
+niveau_editorial: atelier
+membres:
+  - scenario: les-4000-walled-city
+    role: La longue survie des barres transforme une cité-dortoir en ville indispensable.
+  - scenario: courbevoie-walled-city
+    role: Au pied de La Défense, l’impasse juridique produit une enclave verticale.
+  - scenario: vitry-choisy-orly-walled-city
+    role: Le long du T9, la densification dérogatoire devient une agglomération parallèle.

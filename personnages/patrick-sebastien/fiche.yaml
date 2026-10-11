@@ -1,0 +1,12 @@
+schema_version: 1
+slug: patrick-sebastien
+nom: Patrick Sébastien
+alias:
+  - Patrick Boutot
+fictif: false
+nom_de_tri: Sébastien, Patrick
+qualite: Animateur, humoriste et chanteur français
+naissance: '1953-11-14'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Patrick_S%C3%A9bastien
+  wikidata: Q3369875

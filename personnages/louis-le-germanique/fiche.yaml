@@ -1,0 +1,10 @@
+schema_version: 1
+slug: louis-le-germanique
+nom: Louis le Germanique
+alias:
+  - Louis II de Germanie
+fictif: false
+nom_de_tri: Louis le Germanique
+qualite: Roi des Francs orientaux et fils de Louis le Pieux
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_le_Germanique

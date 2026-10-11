@@ -1,0 +1,93 @@
+schema_version: 2
+numero: '564'
+slug: l-empire-tient-bon
+titre: L’Empire tient bon
+resume: >-
+  Dès 1867, Napoléon III obtient une réforme Niel assez ambitieuse pour préparer
+  réellement l’armée française. En 1870, cette préparation évite Sedan et permet
+  une paix négociée : le Second Empire survit, se libéralise et transmet la
+  couronne à Napoléon IV sans clore ses contradictions sociales et coloniales.
+date_divergence: '1867'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1867, après Sadowa, Napoléon III impose au Corps législatif une réforme de
+  l’armée beaucoup plus ambitieuse que celle qui sera adoptée l’année suivante.
+  Le maréchal Adolphe Niel obtient les moyens de développer les réserves,
+  d’entraîner la garde nationale mobile, d’améliorer la mobilisation et de
+  réorganiser le commandement.
+
+  Lorsque la guerre franco-prussienne éclate en juillet 1870, l’armée française,
+  mieux préparée, évite la série de désastres qui conduisit historiquement à
+  Sedan et à la chute du régime. La campagne se termine au début de 1871 par une
+  paix négociée, sans perte territoriale française ni effondrement de l’Empire.
+  Après la mort de Napoléon III, son fils lui succède sous le nom de Napoléon IV.
+  Le scénario s’arrête en 1875, au moment où cette monarchie impériale cherche à
+  concilier dynastie, parlementarisme et réformes sociales.
+notes_conception: |-
+  ## Rendre la réforme possible et mesurable
+
+  Reconstituer les oppositions parlementaires, budgétaires et sociales à une loi
+  Niel renforcée. La divergence doit produire des effets concrets entre 1867 et
+  1870 : réserves, cadres, instruction de la garde mobile, horaires ferroviaires,
+  dépôts, intendance, transmission des ordres et coordination du commandement.
+  Niel meurt historiquement en 1869 ; le programme ne peut donc dépendre de sa
+  présence miraculeuse en 1870, mais doit lui survivre dans les institutions et
+  chez ses soutiens.
+
+  ## Éviter la victoire providentielle
+
+  La Prusse conserve son état-major, son système de mobilisation et des alliés
+  allemands redoutables. Une France mieux préparée peut empêcher l’encerclement
+  et créer les conditions d’une paix négociée, non infliger une conquête facile
+  ni annuler les erreurs politiques et militaires. Reconstruire la campagne de
+  1870, les choix de commandement et les ouvertures diplomatiques qui conduisent
+  à la paix, sans annexions françaises massives.
+
+  ## Un Empire libéral, mais non réconcilié avec lui-même
+
+  Prolonger la libéralisation engagée autour d’Émile Ollivier : responsabilité
+  ministérielle, poids du Corps législatif et compromis avec les oppositions.
+  Examiner aussi les influences saint-simoniennes, le droit de grève, les
+  sociétés de secours mutuel, les coopératives et les protections ouvrières. Ne
+  pas transformer ces pistes en marche automatique vers une démocratie sociale.
+
+  Les tensions autoritaires, sociales et coloniales restent entières, notamment
+  en Algérie entre le projet de royaume arabe, les intérêts des colons et les
+  populations algériennes. La succession de Napoléon IV doit prendre au sérieux
+  le rôle d’Eugénie et la formation politique du prince impérial, sans lui prêter
+  rétrospectivement une doctrine. Terminer en 1875, avant de projeter sur le
+  régime des idéologies ou des crises du XXe siècle.
+entites:
+  personnages:
+    - napoleon-iii
+    - adolphe-niel
+    - emile-ollivier
+    - eugenie-de-montijo
+    - napoleon-eugene-louis-bonaparte
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Fonder la survie du Second Empire non sur une victoire française écrasante,
+  mais sur le temps gagné par une réforme militaire effectivement appliquée et
+  sur la difficile transformation d’un bonapartisme de guerre en monarchie
+  parlementaire.

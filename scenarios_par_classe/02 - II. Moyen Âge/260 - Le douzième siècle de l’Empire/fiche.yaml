@@ -1,0 +1,67 @@
+schema_version: 2
+numero: '260'
+slug: le-douzieme-siecle-de-l-empire
+titre: Le douzième siècle de l’Empire
+resume: >-
+  De 1900 à 2026, l’Empire franc approche de son douzième siècle de continuité
+  institutionnelle. Les provinces, les mouvements sociaux et les techniques d’un
+  monde sans États-nations français et allemand le contraignent à choisir entre
+  fédération, empire constitutionnel, confédération, république ou centralisation
+  autoritaire.
+date_divergence: '0842-02-14'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Au cours du XXe siècle, l’Empire franc fondé sur la réconciliation de Strasbourg
+  approche de son douzième siècle de continuité institutionnelle. Des dynasties,
+  des guerres civiles, des épidémies, des restaurations et des transformations
+  économiques se sont succédé, sans faire disparaître l’idée d’une souveraineté
+  commune.
+
+  La France et l’Allemagne ne se sont pas constituées en États-nations
+  indépendants ; les guerres mondiales franco-allemandes n’ont donc pas eu lieu
+  sous leur forme historique. Confronté aux revendications provinciales, aux
+  mouvements sociaux et aux techniques développées dans sa propre trajectoire,
+  l’Empire traverse une crise de légitimité. Son avenir dépend de sa capacité à
+  concilier unité, autonomie, représentation et contrôle de la puissance publique.
+notes_conception: |-
+  Déduire le niveau technique de 1900 et de 2026 des trajectoires économiques et
+  scientifiques précédentes. Ni électricité, ni informatique, ni réseaux
+  numériques, ni intelligence artificielle ne doivent être importés d’office aux
+  mêmes dates, avec les mêmes usages ou les mêmes infrastructures. L’absence des
+  conflits mondiaux historiques ne signifie ni paix universelle ni immunité contre
+  les crimes de masse.
+
+  Explorer plusieurs sorties : empire constitutionnel, fédération impériale,
+  confédération, république qui succède à l’empereur ou dictature centralisée.
+  Situer aussi les relations avec les ensembles issus des mondes byzantin,
+  anglais, méditerranéen et asiatique. Les archives, les administrations et la
+  mémoire impériale doivent être des acteurs à part entière. Conserver enfin la
+  question initiale : Strasbourg a-t-elle évité une catastrophe, ou seulement
+  rendu possible une autre forme de domination durable ?
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: fantastique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - institutionnelle
+    - sociale
+    - scientifique
+  tonalites:
+    - ambigue
+    - epique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Traiter la modernité comme l’épreuve finale d’une très longue continuité
+  institutionnelle : ce n’est plus l’existence de l’Empire qui est en jeu, mais
+  ce qu’il peut encore légitimement signifier.

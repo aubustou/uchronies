@@ -1,0 +1,8 @@
+# Sources et repères
+
+- [20 Minutes, « Comment Patrick Sébastien est-il devenu tendance sur le TikTok mondial ? » (24 septembre 2026)](https://www.20minutes.fr/high-tech/by-the-web/4248140-20260924-comment-patrick-sebastien-devenu-tendance-tiktok-mondial) — décrit la chorégraphie associée à « Toc Toc », son origine attribuée au créateur Nooah Prvv et sa diffusion hors de France sous le nom informel de « Kicékéla ».
+- [RTL, « “Toc, toc, on frappe à ma porte” : pourquoi Patrick Sébastien est en train de devenir une star à l’international grâce à TikTok » (25 septembre 2026)](https://www.rtl.fr/culture/medias-people/toc-toc-on-frappe-a-ma-porte-pourquoi-patrick-sebastien-est-en-train-de-devenir-une-star-a-l-international-grace-a-tiktok-7900676836) — confirme le regain viral du titre de 2015 et ses premières reprises internationales.
+- [Patrick Sébastien, « Les Sardines – Live – Sur un air de fête »](https://www.patricksebastien.fr/les-sardines-patrick-sebastien-live-sur-un-air-de-fete/) — repère pour la place ancienne de la chanson dans les pratiques collectives et pour la circulation du montage avec les Foo Fighters.
+- [Live Nation Entertainment, présentation investisseurs](https://investors.livenationentertainment.com/) — documente l’entreprise réelle et ses activités mondiales de spectacle vivant ; l’accord imaginé ici n’existe pas.
+
+Le succès TikTok de « Toc Toc » constitue le socle réel. L’accord avec Live Nation, l’extension au reste du répertoire, les tournées, les adaptations et la consécration internationale sont fictionnels. Les vidéos attribuées à Bangkok ne sont pas retenues comme repère faute de source suffisamment vérifiable.

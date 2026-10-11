@@ -1,0 +1,64 @@
+schema_version: 2
+numero: '258'
+slug: la-grande-restauration
+titre: La grande restauration
+resume: >-
+  Entre 1450 et 1700, une nouvelle dynastie réintègre des provinces de l’Empire
+  franc et rétablit tribunaux, fiscalité et voies commerciales. Cette restauration
+  se heurte à une Europe savante qui n’a connu ni la même Renaissance italienne ni
+  les mêmes Réformes : l’unité politique risque de devenir une normalisation.
+date_divergence: '0842-02-14'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  À partir de la seconde moitié du XVe siècle, une nouvelle maison impériale
+  entreprend de restaurer l’autorité de l’Empire franc. Après les autonomies du
+  XIVe siècle, elle réintègre progressivement plusieurs territoires, réforme les
+  tribunaux, la fiscalité et l’administration, et favorise les grandes voies
+  commerciales intérieures.
+
+  La continuité des traditions savantes latines, l’histoire propre des écoles
+  impériales et l’absence de certaines rivalités italiennes ont cependant empêché
+  une Renaissance identique à celle de notre monde. Le pouvoir doit arbitrer entre
+  centres savants provinciaux, réformes religieuses et défenseurs de l’unité
+  doctrinale, au moment où les techniques de reproduction et de diffusion des
+  textes suivent leurs propres trajectoires.
+notes_conception: |-
+  Reconstruire séparément l’histoire des savoirs antiques, de l’imprimerie, des
+  universités, de l’anatomie, de l’astronomie et des mathématiques. L’absence
+  d’une Renaissance italienne identique n’implique ni une Europe immobile ni un
+  retard uniforme. De même, les réformes religieuses peuvent émerger sans Luther,
+  sans protestantisme familier ni guerre de Trente Ans prédéterminée.
+
+  Examiner les effets de l’absence de grands États ibériques concurrents sur
+  exploration, commerce et colonisation. La restauration a besoin d’instruments
+  fiscaux, hydrauliques, judiciaires et administratifs crédibles ; elle doit aussi
+  produire le danger qui lui est propre, celui d’une reprise en main des
+  provinces accompagnée d’une normalisation intellectuelle. L’unité reconstituée
+  ne doit jamais être confondue avec l’uniformité.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: fantastique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - institutionnelle
+    - economique
+    - scientifique
+    - religieuse
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire de la restauration impériale un problème de circulation des savoirs et
+  de pluralisme religieux, et non la reconstitution d’une Renaissance ou d’une
+  monarchie administrative déjà connues.

@@ -1,0 +1,61 @@
+schema_version: 2
+numero: '256'
+slug: l-empereur-et-les-eveques
+titre: L’empereur et les évêques
+resume: >-
+  Entre 1050 et 1200, la réforme de l’Église oblige l’Empire franc à distinguer
+  charge spirituelle et responsabilité temporelle des évêques. Le compromis
+  préserve un ordre politique commun sans supprimer la papauté, les communes
+  italiennes ni les autonomies qui rendent l’unité discutable.
+date_divergence: '0842-02-14'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Dans la seconde moitié du XIe siècle, l’Empire franc unifié est confronté à un
+  mouvement de réforme ecclésiastique qui réclame une plus grande autonomie de
+  l’Église. L’empereur dispose de centres politiques solides au nord des Alpes et
+  d’une influence directe en Italie ; les réformateurs ne peuvent toutefois être
+  réduits par la seule puissance militaire.
+
+  La cour impériale et les autorités religieuses négocient un compromis qui
+  distingue les fonctions spirituelles des évêques de leurs responsabilités
+  temporelles, tout en maintenant l’Église occidentale dans un ordre politique
+  impérial commun. La querelle entre papauté et Empire ne prend pas la forme qui
+  a historiquement nourri les partis guelfe et gibelin.
+notes_conception: |-
+  Étudier les résistances romaines et les moyens de pression spirituels de la
+  papauté : excommunication, réseaux monastiques, légitimité des sacres et
+  mobilisation des fidèles. Examiner aussi l’avenir des communes italiennes, des
+  libertés urbaines et des principautés ecclésiastiques. Un compromis viable doit
+  donner à chaque partie des moyens réels de défendre ses intérêts.
+
+  Reconstruire armées et aristocraties sans imposer automatiquement la chevalerie
+  historique. Les écoles cathédrales, monastères et centres savants évoluent selon
+  les compromis locaux ; l’autonomie relative des provinces peut protéger des
+  dissidences intellectuelles autant qu’elle limite l’action impériale. L’épisode
+  doit montrer que l’unité impériale transforme une querelle religieuse, sans la
+  dissoudre dans une administration docile.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: fantastique
+  echelle: europeenne
+  dominantes:
+    - religieuse
+    - politique
+    - institutionnelle
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Transformer la querelle des Investitures en négociation fondatrice d’un Empire
+  durable, plutôt qu’en simple victoire du trône ou de l’autel.

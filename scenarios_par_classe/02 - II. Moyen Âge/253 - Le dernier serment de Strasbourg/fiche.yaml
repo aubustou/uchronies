@@ -1,0 +1,71 @@
+schema_version: 2
+numero: '253'
+slug: le-dernier-serment-de-strasbourg
+titre: Le dernier serment de Strasbourg
+resume: >-
+  Le 14 février 842, Charles le Chauve et Louis le Germanique voient un avenir
+  de divisions et de guerres européennes. Ils renoncent à partager l’héritage
+  carolingien, se rallient à Lothaire Ier et empêchent le traité de Verdun de
+  faire de l’Empire franc trois souverainetés rivales.
+date_divergence: '0842-02-14'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 14 février 842, à Strasbourg, Charles le Chauve et Louis le Germanique
+  s’apprêtent à confirmer leur alliance contre leur frère aîné Lothaire Ier.
+  Avant de prononcer leurs serments, ils sont simultanément frappés par des
+  visions du démembrement carolingien, des rivalités entre France et Allemagne,
+  des guerres européennes, des génocides du XXe siècle et d’une réconciliation
+  continentale obtenue trop tard.
+
+  Incapables de donner à ces images un sens moderne, ils en concluent que le
+  partage de l’héritage impérial ouvre une catastrophe. Ils renoncent à leurs
+  prétentions souveraines et proposent à Lothaire de rétablir l’unité de l’Empire
+  sous son autorité. Le traité de Verdun n’est jamais conclu ; la réconciliation
+  des frères ne fait toutefois disparaître ni les ambitions aristocratiques ni
+  les difficultés de gouverner un ensemble aussi vaste.
+notes_conception: |-
+  Les visions doivent rester inexplicables : nul ne confirme une origine divine,
+  surnaturelle ou artificielle. Les princes reconnaissent des ruines, des foules,
+  des massacres et des objets incompréhensibles, non des catégories politiques du
+  XXe siècle. Elles peuvent montrer un futur évitable ou un avenir sélectionné
+  pour les pousser à l’unité ; cette incertitude doit demeurer entière.
+
+  Reconstituer les réactions de Nithard, de Lothaire, des grands et des autorités
+  ecclésiastiques. La réunion n’est pas une abdication sans contrepartie : Charles
+  et Louis doivent conserver honneur, clientèle et moyens d’action, tandis que
+  Lothaire doit transformer une victoire dynastique en régime acceptable. Le
+  premier épisode ne crée pas un État moderne ; il empêche un partage et impose
+  seulement la question qui hantera les suivants : une unité préservée vaut-elle
+  mieux qu’une pluralité de royaumes ?
+entites:
+  personnages:
+    - charles-le-chauve
+    - louis-le-germanique
+    - lothaire-ier
+    - nithard
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: fantastique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - institutionnelle
+    - culturelle
+  tonalites:
+    - ambigue
+    - epique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Donner à l’unité carolingienne une origine fantastique qui n’offre aucune
+  solution technique : les témoins savent seulement qu’ils redoutent le partage,
+  pas ce qu’il faudrait bâtir pour l’empêcher durablement.

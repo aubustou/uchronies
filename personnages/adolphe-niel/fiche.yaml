@@ -1,0 +1,11 @@
+schema_version: 1
+slug: adolphe-niel
+nom: Adolphe Niel
+fictif: false
+nom_de_tri: Niel, Adolphe
+qualite: Maréchal de France et ministre de la Guerre de 1867 à 1869
+naissance: '1802-10-04'
+mort: '1869-08-13'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Adolphe_Niel
+  wikidata: Q115701

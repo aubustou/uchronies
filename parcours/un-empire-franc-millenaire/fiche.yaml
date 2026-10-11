@@ -1,0 +1,42 @@
+id: un-empire-franc-millenaire
+type: cycle
+titre: Un Empire franc millénaire
+question: Une unité née pour éviter les guerres peut-elle survivre douze siècles sans devenir elle-même une forme de domination ?
+resume: >-
+  De Strasbourg en 842 à la crise de légitimité de 2026, huit épisodes suivent
+  l’invention, les crises, les restaurations et la modernisation d’un Empire franc
+  que le traité de Verdun n’a jamais partagé.
+niveau_editorial: atelier
+membres:
+  - scenario: le-dernier-serment-de-strasbourg
+    numero: '1'
+    relation: principal
+    role: Les visions empêchent le partage et rendent l’unité impériale de nouveau pensable.
+  - scenario: la-couronne-ne-se-partage-pas
+    numero: '2'
+    relation: principal
+    role: Lothaire transforme une réconciliation familiale en règle de succession.
+  - scenario: les-empereurs-passent
+    numero: '3'
+    relation: principal
+    role: La couronne survit à la disparition de la maison carolingienne.
+  - scenario: l-empereur-et-les-eveques
+    numero: '4'
+    relation: principal
+    role: La réforme ecclésiastique redéfinit les limites du pouvoir impérial.
+  - scenario: les-siecles-de-desunion
+    numero: '5'
+    relation: principal
+    role: Les crises fragmentent l’espace impérial sans abolir sa mémoire commune.
+  - scenario: la-grande-restauration
+    numero: '6'
+    relation: principal
+    role: Une nouvelle dynastie restaure l’État et découvre le prix intellectuel de l’unité.
+  - scenario: unite-et-rivalites
+    numero: '7'
+    relation: principal
+    role: La modernité industrielle déplace les concurrences au lieu de les supprimer.
+  - scenario: le-douzieme-siecle-de-l-empire
+    numero: '8'
+    relation: principal
+    role: L’Empire millénaire doit décider quelle forme politique peut encore le légitimer.
