@@ -1,0 +1,13 @@
+schema_version: 1
+slug: samuel-freeman-miller
+nom: Samuel Freeman Miller
+fictif: false
+qualite: Juge de la Cour suprême, auteur de l’opinion des Slaughter-House Cases
+nom_de_tri: Miller, Samuel Freeman
+alias:
+- Samuel F. Miller
+- Miller
+naissance: '1816-04-05'
+mort: '1890-10-13'
+liens:
+  wikidata: Q2218270

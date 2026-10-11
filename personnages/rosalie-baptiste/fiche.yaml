@@ -1,0 +1,9 @@
+schema_version: 1
+slug: rosalie-baptiste
+nom: Rosalie Baptiste
+fictif: true
+qualite: Couturière et comptable de l’atelier familial à La Nouvelle-Orléans
+naissance: '1844'
+nom_de_tri: Baptiste, Rosalie
+alias:
+- Rosalie

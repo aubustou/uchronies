@@ -1,0 +1,12 @@
+schema_version: 1
+slug: salmon-p-chase
+nom: Salmon P. Chase
+fictif: false
+qualite: Président de la Cour suprême des États-Unis pendant la Reconstruction
+nom_de_tri: Chase, Salmon P.
+alias:
+- Salmon Portland Chase
+naissance: '1808-01-13'
+mort: '1873-05-07'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Salmon_P._Chase

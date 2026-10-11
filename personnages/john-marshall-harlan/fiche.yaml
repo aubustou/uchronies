@@ -1,0 +1,12 @@
+schema_version: 1
+slug: john-marshall-harlan
+nom: John Marshall Harlan
+fictif: false
+qualite: Juge de la Cour suprême, opposant à la ségrégation raciale légale
+nom_de_tri: Harlan, John Marshall
+alias:
+- Harlan
+naissance: '1833-06-01'
+mort: '1911-10-14'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/John_Marshall_Harlan

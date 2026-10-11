@@ -1,0 +1,10 @@
+schema_version: 1
+slug: homer-plessy
+nom: Homer Plessy
+fictif: false
+qualite: Militant louisianais, plaignant contre la ségrégation ferroviaire
+nom_de_tri: Plessy, Homer
+alias:
+- Plessy
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Homer_Plessy
