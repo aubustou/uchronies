@@ -24,8 +24,7 @@ everything around it — plus, for a developed scenario, a revision prompt to
 bring its text and dossier to publication quality. The Atelier is the filterable
 index that leads to them, reusing the catalogue's search, facet chips and live counter. Its default output, `site_uchronies/`, and the CI output,
 `public/`, are generated files; do not edit them by hand. `uchronies-renumeroter` renames scenario directories
-and rewrites their metadata after a numbering change. `uchronies-migrer-personnages`
-is the one-shot command that split the former `personnages.yaml` into `personnages/`. `uchronies-developper`
+and rewrites their metadata after a numbering change. `uchronies-developper`
 draws an eligible premise, runs the same two production prompts through a
 command-line agent, then commits, pushes and opens the merge request. The
 original working material is in `uchronies_classees_discussion.md`.
@@ -45,7 +44,6 @@ uchronies-renumeroter                                   # preview a renumbering
 uchronies-renumeroter --appliquer                       # apply a renumbering
 uchronies-developper --dry-run                          # preview the drawn premise
 uchronies-developper                                    # develop it and open its MR
-uchronies-migrer-personnages                            # one-shot: split personnages.yaml
 ```
 
 Before proposing a fiche, run the validation, the quality checks, and the
