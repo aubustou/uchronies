@@ -891,7 +891,8 @@ def verifie_personnages(uchronies: list[Uchronie], personnages: dict[str, Person
     if erreurs:
         raise ValueError("\n".join(erreurs))
     cites = {personnage.slug for uchronie in uchronies for personnage in uchronie.personnages}
-    orphelins = sorted(set(personnages) - cites)
+    sources = {personnage.inspire_de for personnage in personnages.values() if personnage.inspire_de}
+    orphelins = sorted(set(personnages) - cites - sources)
     if orphelins:
         print(
             f"Remarque : {len(orphelins)} fiche(s) de personnage citée(s) par aucun scénario : {', '.join(orphelins)}."

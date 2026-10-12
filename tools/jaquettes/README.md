@@ -84,6 +84,10 @@ Relevées sur cette machine, 1024 × 1536, 5 scénarios réels, `banc_essai.py` 
 | Qwen-Image 2.1 | 30 | 47,6 s | 51,6 Go | ≈ 8 h 15 |
 | Qwen-Image 2.1 | 40 | 62,5 s | — | ≈ 10 h 55 |
 
+Les images et planches du banc d'essai sont déposées dans `banc-essai/`, ignoré
+par Git : elles ont servi à choisir le modèle et n'ont pas à peser dans le dépôt
+de contenu.
+
 Qwen-Image 2.1 est linéaire en nombre de pas (1,55 s/pas). Aucun des deux modèles
 n'approche les 128 Go de mémoire unifiée. Le modèle de production retenu est
 **Qwen-Image 2.1 à 30 pas** : au-delà de 30 pas, le gain visuel n'est plus visible.
