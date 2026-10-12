@@ -5,6 +5,8 @@ from __future__ import annotations
 
 import argparse
 import re
+import sys
+from collections import Counter
 from pathlib import Path
 
 from .site import (
@@ -149,16 +151,43 @@ def verifie_relations(
         raise ValueError("\n".join(erreurs))
 
 
+def fiches_sans_lieux(fiches: list[tuple[Path, dict[str, object]]]) -> list[Path]:
+    """Renvoie les fiches qui n'ont pas encore de `lieux_divergence`."""
+    return [fiche for fiche, metadata in fiches if not metadata.get("lieux_divergence")]
+
+
+def rapporte_lieux_manquants(fiches: list[tuple[Path, dict[str, object]]]) -> None:
+    """Imprime, classe par classe, les fiches à géolocaliser."""
+    manquantes = fiches_sans_lieux(fiches)
+    par_classe = Counter(fiche.parent.parent.name for fiche in manquantes)
+    for classe, nombre in sorted(par_classe.items()):
+        print(f"{classe} : {nombre}")
+        for fiche in manquantes:
+            if fiche.parent.parent.name == classe:
+                print(f"  {fiche.parent.name}")
+    print(f"{len(manquantes)} fiche(s) sur {len(fiches)} sans lieux_divergence.")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Vérifie le format des fiches d'uchronies.")
     parser.add_argument("--source", type=Path, default=SOURCE_DIR, help="dossier scenarios_par_classe à vérifier")
+    parser.add_argument(
+        "--lieux-manquants",
+        action="store_true",
+        help="liste, par classe, les fiches sans lieux_divergence au lieu de valider le corpus",
+    )
     args = parser.parse_args()
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(errors="replace")
     source = args.source.resolve()
     verifie_dossiers_sans_fiche(source)
     fiches = sorted(source.glob("*/*/fiche.yaml"))
     if not fiches:
         raise FileNotFoundError(f"Aucune fiche.yaml dans : {source}")
     metadonnees = [(fiche, lit_fiche(fiche.parent)) for fiche in fiches]
+    if args.lieux_manquants:
+        rapporte_lieux_manquants(metadonnees)
+        return
     erreurs: list[str] = []
     fiches_valides: list[tuple[Path, dict[str, object]]] = []
     slugs_invalides: set[str] = set()

@@ -1,3 +1,8 @@
+> **Statut : synthèse éditoriale d’août 2026, conservée comme référence historique.**
+> Le fonctionnement courant du dépôt est décrit dans [README.md](README.md) et
+> [AGENTS.md](AGENTS.md) ; la méthode d’écriture dans [METHODE.md](METHODE.md).
+> Ce document n’est plus mis à jour.
+
 # Synthèse éditoriale du projet Uchronies
 
 ## 1. Identité générale du projet

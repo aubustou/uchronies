@@ -642,9 +642,10 @@ de fichier.
 sans lien de retour. `relations.scenarios_apparentes` est au contraire réciproque
 et doit être déclaré dans les deux fiches.
 
-La [première liste géolocalisée](lieux_divergence.md) recense les 55 scénarios
-dont le lieu est explicite ou suffisamment déterminable ; elle sert de point
-de départ à la future mappemonde.
+La mappemonde de l’accueil place les fiches qui déclarent `lieux_divergence`.
+Pour connaître celles qui restent à géolocaliser, classe par classe, lancez
+`uchronies-verifier --lieux-manquants` : la liste se calcule depuis le corpus
+plutôt que d’être tenue à la main.
 
 Pour choisir un autre dossier de sortie :
 

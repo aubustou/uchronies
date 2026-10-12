@@ -37,6 +37,7 @@ Use Python 3. Install the development tools once before running the commands.
 ```powershell
 python -m pip install -e ".[dev]"                       # install local tooling
 uchronies-verifier                                      # validate every fiche.yaml
+uchronies-verifier --lieux-manquants                    # list the fiches still lacking lieux_divergence
 uchronies-generer                                       # generate site_uchronies/index.html
 uchronies-generer --sortie public                       # reproduce the CI build
 ruff check .; ruff format --check .; python -m pytest   # CI quality checks
