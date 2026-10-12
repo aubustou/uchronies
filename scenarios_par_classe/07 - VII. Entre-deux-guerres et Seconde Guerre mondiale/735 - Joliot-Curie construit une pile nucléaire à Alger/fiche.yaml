@@ -13,8 +13,8 @@ premisse_complete: 'Frédéric Joliot-Curie quitte la France avec les stocks d�
 
   La France libre devient un partenaire scientifique indispensable du projet atomique allié. De Gaulle apprend dès 1942 que la guerre peut aboutir à une arme capable de détruire une ville et exige une participation française aux décisions nucléaires.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
