@@ -3,9 +3,9 @@ numero: '343'
 slug: pascal-reste-dans-leglise
 titre: Pascal reste dans l’Église
 resume: >-
-  En 1657, Rome condamne certaines propositions jansénistes sans inscrire les
-  Lettres provinciales à l’Index : la critique pascalienne de la casuistique
-  demeure licite dans le catholicisme français.
+  En 1657, Rome maintient la condamnation des thèses jansénistes mais n’inscrit
+  pas les Lettres provinciales à l’Index : une tradition catholique française de
+  critique morale interne se forme, avec ses protections et ses rigidités.
 date_divergence: '1657'
 precision_date: annee
 lieux_divergence:
@@ -20,10 +20,11 @@ premisse_complete: |-
 notes_conception: |-
   Ne pas transformer Rome en alliée de Port-Royal. L’intérêt est qu’elle accepte la critique pascalienne de la casuistique sans légitimer tout le jansénisme. Cela peut empêcher l’identification durable entre antijésuitisme, dissidence et opposition à Rome, et donner au catholicisme français une tradition rigoriste interne beaucoup plus solide.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-10-12'
 classement:
   classe: III
   periode: Renaissance, Ancien Régime et débuts de la modernité

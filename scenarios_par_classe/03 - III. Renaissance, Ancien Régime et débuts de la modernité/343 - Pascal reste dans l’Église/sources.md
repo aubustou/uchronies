@@ -1,0 +1,10 @@
+# Sources
+
+- [Blaise Pascal, *Les Provinciales*, édition de 1657 conservée par la BnF](https://portail.biblissima.fr/ark%3A/43093/mdata9c90cf9266090a14c94560ab515cbc401374141c). Texte-source et notice du recueil contemporain.
+- [Projet « Les Provinciales », Maison des sciences de l’homme de Clermont-Ferrand](https://les-provinciales.msh.uca.fr/description). Description des dix-huit lettres, de leurs éditions et des réponses contemporaines.
+- [Université de Rouen, Port-Royal, « La bulle *Cum Occasione* (31 mai 1653) »](https://port-royal.univ-rouen.fr/la-bulle-cum-occasione-31-mai-1653/). Texte et contexte des condamnations, de la constitution d’Alexandre VII et du formulaire.
+- [Daniella Kostroun, « The Unsettled Peace, 1669–1679 », Cambridge University Press](https://www.cambridge.org/core/books/abs/feminism-absolutism-and-jansenism/unsettled-peace-16691679/98590D73DA5086D1C1644B4FB9E11952). Étude de la Paix de Clément IX, de ses médiations et de ses limites.
+- [Université de Rouen, Port-Royal, « Les ruines »](https://port-royal.univ-rouen.fr/les-ruines/). Chronologie de la suppression de Port-Royal des Champs, de 1708 à 1713.
+- [Pascal et l’histoire de l’Église dans la campagne des *Provinciales* (1656-1658), *Persée*](https://www.persee.fr/doc/gadge_1950-974x_2010_num_8_1_1134?pageId=T1_234). Étude de la construction historique et ecclésiologique de la polémique.
+- [Parlement de Paris, extraits des registres de 1762, Bibliothèque interuniversitaire de la Sorbonne](https://portail.biblissima.fr/fr/ark%3A/43093/idata5cea3912bd83a503faa3c8162e773e49179902c6). Source sur la liquidation des établissements jésuites après leur suppression.
+- [Cour de France, « La suppression des jésuites dans le Royaume de France en 1764 »](https://cour-de-france.fr/histoire-et-fonction/religion-spiritualite-et-esoterisme/etudes-modernes/article/la-suppression-des-jesuites-dans-le-royaume-de-france-en?lang=fr). Étude de la réorganisation du collège Louis-le-Grand et du rôle du Parlement.
