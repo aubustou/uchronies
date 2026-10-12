@@ -1,0 +1,9 @@
+schema_version: 1
+slug: alexandre-vii
+nom: Alexandre VII
+fictif: false
+qualite: Pape de 1655 à 1667, né Fabio Chigi
+naissance: '1599-02-13'
+mort: '1667-05-22'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alexandre_VII

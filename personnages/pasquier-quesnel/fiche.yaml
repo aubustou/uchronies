@@ -1,0 +1,9 @@
+schema_version: 1
+slug: pasquier-quesnel
+nom: Pasquier Quesnel
+fictif: false
+qualite: Théologien oratorien et auteur des Réflexions morales
+naissance: '1634-07-14'
+mort: '1719-12-02'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pasquier_Quesnel

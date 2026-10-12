@@ -1,0 +1,9 @@
+schema_version: 1
+slug: clement-ix
+nom: Clément IX
+fictif: false
+qualite: Pape de 1667 à 1669, né Giulio Rospigliosi
+naissance: '1600-01-28'
+mort: '1669-12-09'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Cl%C3%A9ment_IX

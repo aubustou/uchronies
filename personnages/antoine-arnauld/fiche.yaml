@@ -1,0 +1,9 @@
+schema_version: 1
+slug: antoine-arnauld
+nom: Antoine Arnauld
+fictif: false
+qualite: Théologien et philosophe, figure de Port-Royal
+naissance: '1612-02-06'
+mort: '1694-08-08'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Antoine_Arnauld

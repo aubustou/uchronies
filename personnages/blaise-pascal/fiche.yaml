@@ -1,0 +1,9 @@
+schema_version: 1
+slug: blaise-pascal
+nom: Blaise Pascal
+fictif: false
+qualite: Mathématicien, physicien, écrivain et auteur des Provinciales
+naissance: '1623-06-19'
+mort: '1662-08-19'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Blaise_Pascal

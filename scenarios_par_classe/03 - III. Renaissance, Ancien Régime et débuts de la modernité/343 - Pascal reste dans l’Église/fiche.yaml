@@ -25,6 +25,14 @@ publication:
   niveau_editorial: atelier
   mise_en_avant: false
   date_revision: '2026-10-12'
+entites:
+  personnages:
+    - blaise-pascal
+    - alexandre-vii
+    - antoine-arnauld
+    - louis-xiv
+    - clement-ix
+    - pasquier-quesnel
 classement:
   classe: III
   periode: Renaissance, Ancien Régime et débuts de la modernité
