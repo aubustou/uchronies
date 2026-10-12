@@ -36,6 +36,23 @@ centaines des classes ultérieures.
 | `15` | Métahistoire, paranormal et science impossible |
 | `16` | Anticipations |
 
+## Obtenir le dépôt
+
+L’historique pèse environ 3,2 Gio, dont 2,8 Gio de versions successives de
+jaquettes PNG, alors que l’arbre de travail n’en fait que 0,75 Gio. Préférez
+donc un clone partiel, qui ne rapatrie que les fichiers de la révision
+extraite :
+
+```powershell
+git clone --filter=blob:none git@gitlab.com:aubustou-group/uchronies.git
+```
+
+Le générateur fonctionne dans un tel clone : il lit les dates de publication
+avec `git log`, ce qui ne demande que l’historique des commits et quelques
+mégaoctets récupérés à la volée. Sous Windows, activez aussi
+`git config core.longpaths true` : certains dossiers de scénarios dépassent la
+limite historique de 260 caractères.
+
 ## Générer le site
 
 Depuis ce dossier, lancez :

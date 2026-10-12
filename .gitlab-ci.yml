@@ -36,6 +36,8 @@ build-public:
   variables:
     # La page d'accueil classe les publications selon la dernière modification
     # Git de leur dossier : l'historique doit donc être complet dans ce job.
+    # Mesuré le 12 octobre 2026 sur les runners gitlab.com : la récupération
+    # complète prend trois secondes ; un clone partiel n'apporterait rien ici.
     GIT_DEPTH: "0"
     IMAGE_CACHE_POLICY: pull
   cache:

@@ -160,6 +160,21 @@ contents.
 For Python, follow the existing four-space indentation, type hints, declared
 runtime dependencies, and French identifiers/messages.
 
+## Media Policy
+
+Images and videos are committed as sources: a scenario's `jaquette.png` at
+1024 × 1536, a character's `portrait.*`, a parcours' `couverture.*`, a
+`video-intro.webm`. The generator derives every published WebP, so derived
+files are never committed. Every replaced version of a binary stays in the
+history forever: as of October 2026 the repository history holds 2.8 GiB of
+PNG for 0.55 GiB of current PNG. Commit a visual once it is final, do not
+regenerate one in place without an editorial reason, and keep benchmark
+outputs, intermediate renders and comparison sheets out of the repository
+(`tools/jaquettes/banc-essai/` is ignored for that reason). Prefer
+`git clone --filter=blob:none`; on gitlab.com runners the full fetch that
+`build-public` needs for publication dates costs about three seconds, so CI
+does not need a partial clone.
+
 ## Testing Guidelines
 
 `tests/test_generer_site.py` holds the generator's unit tests and
