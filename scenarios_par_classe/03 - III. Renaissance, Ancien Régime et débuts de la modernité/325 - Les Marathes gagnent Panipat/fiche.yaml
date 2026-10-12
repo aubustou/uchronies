@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "325",
-  "slug": "les-marathes-gagnent-panipat",
-  "titre": "Les Marathes gagnent Panipat",
-  "resume": "Victoire franche en 1761.",
-  "date_divergence": "1761",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Le 14 janvier 1761, l’armée marathe remporte la troisième bataille de Panipat au lieu d’y subir une défaite catastrophique face aux Afghans d’Ahmad Shah Durrani.",
-  "notes_conception": "Donner aux Marathes le temps de constituer une puissance indienne capable de résister à l’expansion britannique.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "III",
-    "periode": "Renaissance, Ancien Régime et débuts de la modernité",
-    "plausibilite": "historique",
-    "echelle": "mondiale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '325'
+slug: les-marathes-gagnent-panipat
+titre: Les Marathes gagnent Panipat
+resume: Victoire franche en 1761.
+date_divergence: '1761'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 14 janvier 1761, l’armée marathe remporte la troisième bataille de Panipat au lieu d’y subir une défaite catastrophique face aux Afghans d’Ahmad Shah Durrani.
+notes_conception: >-
+  Donner aux Marathes le temps de constituer une puissance indienne capable de résister à l’expansion britannique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "628",
-  "slug": "lor-paie-la-porcelaine",
-  "titre": "L’or paie la porcelaine",
-  "resume": "Une compagnie aurifère puissante apparaît dès 1908.",
-  "date_divergence": "1908",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En 1908, les principaux gisements aurifères du district de Saint-Yrieix-la-Perche sont regroupés dans une compagnie minière locale puissante qui réinvestit une part de ses bénéfices dans les manufactures de porcelaine et les infrastructures arédiennes.",
-  "notes_conception": "Faire se renforcer mutuellement les deux ressources réellement présentes : or et kaolin.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VI",
-    "periode": "La route vers la Grande Guerre",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '628'
+slug: lor-paie-la-porcelaine
+titre: L’or paie la porcelaine
+resume: Une compagnie aurifère puissante apparaît dès 1908.
+date_divergence: '1908'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1908, les principaux gisements aurifères du district de Saint-Yrieix-la-Perche sont regroupés dans une compagnie minière locale puissante qui réinvestit une part de ses bénéfices dans les manufactures de porcelaine et les infrastructures arédiennes.
+notes_conception: >-
+  Faire se renforcer mutuellement les deux ressources réellement présentes : or et kaolin.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

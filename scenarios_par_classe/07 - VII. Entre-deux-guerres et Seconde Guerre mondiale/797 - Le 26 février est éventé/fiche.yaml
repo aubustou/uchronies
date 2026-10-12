@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "797",
-  "slug": "le-26-fevrier-est-evente",
-  "titre": "Le 26 février est éventé",
-  "resume": "Le complot militaire de 1936 est découvert avant les assassinats.",
-  "date_divergence": "1936",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En février 1936, la police et la gendarmerie militaires découvrent le complot des jeunes officiers avant qu’ils ne puissent assassiner plusieurs dirigeants japonais.",
-  "notes_conception": "Donner au gouvernement et à Hirohito l’occasion de purger plus profondément les factions militaires radicales.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VII",
-    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
-    "plausibilite": "historique",
-    "echelle": "mondiale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '797'
+slug: le-26-fevrier-est-evente
+titre: Le 26 février est éventé
+resume: Le complot militaire de 1936 est découvert avant les assassinats.
+date_divergence: '1936'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En février 1936, la police et la gendarmerie militaires découvrent le complot des jeunes officiers avant qu’ils ne puissent assassiner plusieurs dirigeants japonais.
+notes_conception: >-
+  Donner au gouvernement et à Hirohito l’occasion de purger plus profondément les factions militaires radicales.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

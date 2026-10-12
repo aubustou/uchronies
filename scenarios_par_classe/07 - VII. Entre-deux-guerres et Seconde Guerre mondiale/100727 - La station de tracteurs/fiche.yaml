@@ -1,39 +1,32 @@
-{
-  "schema_version": 2,
-  "numero": "100727",
-  "slug": "la-station-de-tracteurs",
-  "titre": "La station de tracteurs",
-  "resume": "Une MTS soviétique est implantée dans le village vers 1930.",
-  "date_divergence": "1930",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Vers 1930, l’administration soviétique choisit Hromova Balka pour installer la station de machines et tracteurs desservant les kolkhozes de plusieurs villages voisins.",
-  "notes_conception": "Ateliers, mécaniciens, logements et école professionnelle doivent suffire à empêcher l’effondrement démographique.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VII",
-    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": [
-      "le-fonctionnaire-garde-nekremenne-a-kharkiv"
-    ]
-  }
-}
+schema_version: 2
+numero: '100727'
+slug: la-station-de-tracteurs
+titre: La station de tracteurs
+resume: Une MTS soviétique est implantée dans le village vers 1930.
+date_divergence: '1930'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 1930, l’administration soviétique choisit Hromova Balka pour installer la station de machines et tracteurs desservant les kolkhozes de plusieurs villages voisins.
+notes_conception: >-
+  Ateliers, mécaniciens, logements et école professionnelle doivent suffire à empêcher l’effondrement démographique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - le-fonctionnaire-garde-nekremenne-a-kharkiv

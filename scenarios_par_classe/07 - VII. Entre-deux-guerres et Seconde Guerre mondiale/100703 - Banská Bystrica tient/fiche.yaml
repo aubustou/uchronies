@@ -1,37 +1,30 @@
-{
-  "schema_version": 2,
-  "numero": "100703",
-  "slug": "banska-bystrica-tient",
-  "titre": "Banská Bystrica tient",
-  "resume": "L’insurrection de 1944 conserve ses forces et rejoint les Soviétiques.",
-  "date_divergence": "1944",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En 1944, l’insurrection nationale slovaque conserve ses deux divisions orientales et maintient autour de Banská Bystrica un territoire assez longtemps pour rejoindre directement l’avancée soviétique.",
-  "notes_conception": "Donner aux Slovaques une légitimité antifasciste nationale beaucoup plus forte.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VII",
-    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
-    "plausibilite": "historique",
-    "echelle": "regionale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '100703'
+slug: banska-bystrica-tient
+titre: Banská Bystrica tient
+resume: L’insurrection de 1944 conserve ses forces et rejoint les Soviétiques.
+date_divergence: '1944'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1944, l’insurrection nationale slovaque conserve ses deux divisions orientales et maintient autour de Banská Bystrica un territoire assez longtemps pour rejoindre directement l’avancée soviétique.
+notes_conception: Donner aux Slovaques une légitimité antifasciste nationale beaucoup plus forte.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

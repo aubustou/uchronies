@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "245",
-  "slug": "hugues-roger-ajoute-six-bourses-a-son-testament",
-  "titre": "Hugues Roger ajoute six bourses à son testament",
-  "resume": "La collégiale de 1364 entretient aussi de jeunes écoliers.",
-  "date_divergence": "1364",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Au XIVe siècle, le cardinal Hugues Roger ajoute à la fondation de la collégiale de Saint-Germain-les-Belles l’entretien permanent de six écoliers pauvres.",
-  "notes_conception": "Faire évoluer cette petite école médiévale en collège puis en établissement secondaire ancien et prestigieux.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "II",
-    "periode": "Moyen Âge",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '245'
+slug: hugues-roger-ajoute-six-bourses-a-son-testament
+titre: Hugues Roger ajoute six bourses à son testament
+resume: La collégiale de 1364 entretient aussi de jeunes écoliers.
+date_divergence: '1364'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Au XIVe siècle, le cardinal Hugues Roger ajoute à la fondation de la collégiale de Saint-Germain-les-Belles l’entretien permanent de six écoliers pauvres.
+notes_conception: >-
+  Faire évoluer cette petite école médiévale en collège puis en établissement secondaire ancien et prestigieux.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

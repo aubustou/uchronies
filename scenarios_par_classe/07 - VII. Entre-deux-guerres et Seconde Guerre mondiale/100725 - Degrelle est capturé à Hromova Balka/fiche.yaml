@@ -1,37 +1,32 @@
-{
-  "schema_version": 2,
-  "numero": "100725",
-  "slug": "degrelle-est-capture-a-hromova-balka",
-  "titre": "Degrelle est capturé à Hromova Balka",
-  "resume": "Lors du combat de février-mars 1942, les Soviétiques ferment la sortie assez tôt pour capturer Léon Degrelle.",
-  "date_divergence": "1942",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Le 1er mars 1942, lors du premier grand combat de la Légion wallonne à Hromova Balka en Ukraine, une unité soviétique coupe assez tôt la retraite pour capturer vivant Léon Degrelle.",
-  "notes_conception": "Supprimer toute sa future carrière militaire et surtout la légende qu’il construit après guerre.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VII",
-    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '100725'
+slug: degrelle-est-capture-a-hromova-balka
+titre: Degrelle est capturé à Hromova Balka
+resume: >-
+  Lors du combat de février-mars 1942, les Soviétiques ferment la sortie assez tôt pour capturer Léon Degrelle.
+date_divergence: '1942'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 1er mars 1942, lors du premier grand combat de la Légion wallonne à Hromova Balka en Ukraine, une unité soviétique coupe assez tôt la retraite pour capturer vivant Léon Degrelle.
+notes_conception: >-
+  Supprimer toute sa future carrière militaire et surtout la légende qu’il construit après guerre.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,37 +1,30 @@
-{
-  "schema_version": 2,
-  "numero": "100714",
-  "slug": "de-gaulle-debarque-a-libreville",
-  "titre": "De Gaulle débarque à Libreville",
-  "resume": "Le Gabon rallie la France libre sans combat en 1940.",
-  "date_divergence": "1940",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En 1940, les autorités du Gabon rallient la France libre sans combat avant l’expédition de novembre et de Gaulle choisit Libreville comme principal siège politique de la France libre en Afrique.",
-  "notes_conception": "Transférer à Libreville une partie du rôle historique de Brazzaville.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VII",
-    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '100714'
+slug: de-gaulle-debarque-a-libreville
+titre: De Gaulle débarque à Libreville
+resume: Le Gabon rallie la France libre sans combat en 1940.
+date_divergence: '1940'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1940, les autorités du Gabon rallient la France libre sans combat avant l’expédition de novembre et de Gaulle choisit Libreville comme principal siège politique de la France libre en Afrique.
+notes_conception: Transférer à Libreville une partie du rôle historique de Brazzaville.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

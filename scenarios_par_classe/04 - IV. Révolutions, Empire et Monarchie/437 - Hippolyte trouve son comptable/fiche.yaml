@@ -1,37 +1,30 @@
-{
-  "schema_version": 2,
-  "numero": "437",
-  "slug": "hippolyte-trouve-son-comptable",
-  "titre": "Hippolyte trouve son comptable",
-  "resume": "La manufacture de porcelaine de 1825 ne ferme pas.",
-  "date_divergence": "1825",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "La manufacture de porcelaine fondée à Coussac-Bonneval par Hippolyte de Bonneval en 1825 trouve en 1838 de nouveaux capitaux et un associé capable d’éviter sa fermeture.",
-  "notes_conception": "Spécialiser Coussac dans la fabrication des blancs de porcelaine.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "IV",
-    "periode": "Révolutions, Empire et Monarchie",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '437'
+slug: hippolyte-trouve-son-comptable
+titre: Hippolyte trouve son comptable
+resume: La manufacture de porcelaine de 1825 ne ferme pas.
+date_divergence: '1825'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  La manufacture de porcelaine fondée à Coussac-Bonneval par Hippolyte de Bonneval en 1825 trouve en 1838 de nouveaux capitaux et un associé capable d’éviter sa fermeture.
+notes_conception: Spécialiser Coussac dans la fabrication des blancs de porcelaine.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

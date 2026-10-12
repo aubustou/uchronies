@@ -1,37 +1,30 @@
-{
-  "schema_version": 2,
-  "numero": "855",
-  "slug": "la-sncf-garde-les-ateliers",
-  "titre": "La SNCF garde les ateliers",
-  "resume": "Périgueux devient centre national du diesel puis du matériel régional.",
-  "date_divergence": "1960",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Après 1945, la SNCF choisit les ateliers de Périgueux comme centre national de développement et d’entretien des locomotives diesel puis du matériel régional.",
-  "notes_conception": "Maintenir une grande base industrielle ferroviaire dans la ville.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VIII",
-    "periode": "Après-guerre, décolonisation et Ve République",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '855'
+slug: la-sncf-garde-les-ateliers
+titre: La SNCF garde les ateliers
+resume: Périgueux devient centre national du diesel puis du matériel régional.
+date_divergence: '1960'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Après 1945, la SNCF choisit les ateliers de Périgueux comme centre national de développement et d’entretien des locomotives diesel puis du matériel régional.
+notes_conception: Maintenir une grande base industrielle ferroviaire dans la ville.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

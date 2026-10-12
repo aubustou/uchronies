@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "796",
-  "slug": "le-5-5-3-devient-doctrine",
-  "titre": "Le 5:5:3 devient doctrine",
-  "resume": "Tokyo accepte vraiment les limitations navales de Washington.",
-  "date_divergence": "1922",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Après le traité naval de Washington de 1922, le Japon accepte durablement son ratio naval inférieur aux États-Unis et au Royaume-Uni et transforme cette contrainte en doctrine stratégique plutôt qu’en humiliation nationale.",
-  "notes_conception": "Favoriser innovation navale et prudence stratégique sans rendre le Japon pacifiste.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VII",
-    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
-    "plausibilite": "historique",
-    "echelle": "mondiale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '796'
+slug: le-5-5-3-devient-doctrine
+titre: Le 5:5:3 devient doctrine
+resume: Tokyo accepte vraiment les limitations navales de Washington.
+date_divergence: '1922'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Après le traité naval de Washington de 1922, le Japon accepte durablement son ratio naval inférieur aux États-Unis et au Royaume-Uni et transforme cette contrainte en doctrine stratégique plutôt qu’en humiliation nationale.
+notes_conception: >-
+  Favoriser innovation navale et prudence stratégique sans rendre le Japon pacifiste.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

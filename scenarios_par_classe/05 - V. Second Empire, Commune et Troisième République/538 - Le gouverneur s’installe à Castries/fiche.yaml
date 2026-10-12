@@ -1,37 +1,32 @@
-{
-  "schema_version": 2,
-  "numero": "538",
-  "slug": "le-gouverneur-sinstalle-a-castries",
-  "titre": "Le gouverneur s’installe à Castries",
-  "resume": "En 1885, le siège des Îles-du-Vent est transféré à Sainte-Lucie plutôt qu’à Grenade.",
-  "date_divergence": "1885",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En 1885, lorsque le siège administratif des Îles-du-Vent britanniques quitte la Barbade, Londres choisit Castries à Sainte-Lucie plutôt que Saint-Georges à Grenade.",
-  "notes_conception": "Accumuler à Castries administrations, tribunaux, écoles et fonctions régionales avant la décolonisation.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "V",
-    "periode": "Second Empire, Commune et Troisième République",
-    "plausibilite": "historique",
-    "echelle": "regionale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '538'
+slug: le-gouverneur-sinstalle-a-castries
+titre: Le gouverneur s’installe à Castries
+resume: >-
+  En 1885, le siège des Îles-du-Vent est transféré à Sainte-Lucie plutôt qu’à Grenade.
+date_divergence: '1885'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1885, lorsque le siège administratif des Îles-du-Vent britanniques quitte la Barbade, Londres choisit Castries à Sainte-Lucie plutôt que Saint-Georges à Grenade.
+notes_conception: >-
+  Accumuler à Castries administrations, tribunaux, écoles et fonctions régionales avant la décolonisation.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

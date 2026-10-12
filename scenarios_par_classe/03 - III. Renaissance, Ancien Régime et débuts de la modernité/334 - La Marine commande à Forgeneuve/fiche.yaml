@@ -1,37 +1,30 @@
-{
-  "schema_version": 2,
-  "numero": "334",
-  "slug": "la-marine-commande-a-forgeneuve",
-  "titre": "La Marine commande à Forgeneuve",
-  "resume": "La forge obtient un grand marché au XVIIIe siècle.",
-  "date_divergence": "1750",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Au XVIIIe siècle, la forge de Forgeneuve à Meuzac obtient un contrat régulier de la Marine royale pour produire des pièces métalliques, ce qui justifie la modernisation durable de ses installations.",
-  "notes_conception": "Faire évoluer ensuite le site vers la mécanique et les machines agricoles.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "III",
-    "periode": "Renaissance, Ancien Régime et débuts de la modernité",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '334'
+slug: la-marine-commande-a-forgeneuve
+titre: La Marine commande à Forgeneuve
+resume: La forge obtient un grand marché au XVIIIe siècle.
+date_divergence: '1750'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Au XVIIIe siècle, la forge de Forgeneuve à Meuzac obtient un contrat régulier de la Marine royale pour produire des pièces métalliques, ce qui justifie la modernisation durable de ses installations.
+notes_conception: Faire évoluer ensuite le site vers la mécanique et les machines agricoles.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

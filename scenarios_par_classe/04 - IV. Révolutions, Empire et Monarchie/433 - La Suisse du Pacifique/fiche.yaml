@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "433",
-  "slug": "la-suisse-du-pacifique",
-  "titre": "La Suisse du Pacifique",
-  "resume": "Le protectorat français reste un véritable protectorat après 1847.",
-  "date_divergence": "1847",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "À l’issue de la guerre franco-tahitienne en 1847, la France maintient un protectorat strictement limité et garantit durablement la monarchie Pōmare, l’autonomie interne tahitienne et le statut de port franc de Papeete.",
-  "notes_conception": "Faire de Papeete une capitale commerciale autonome plutôt qu’une simple ville coloniale.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "IV",
-    "periode": "Révolutions, Empire et Monarchie",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '433'
+slug: la-suisse-du-pacifique
+titre: La Suisse du Pacifique
+resume: Le protectorat français reste un véritable protectorat après 1847.
+date_divergence: '1847'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À l’issue de la guerre franco-tahitienne en 1847, la France maintient un protectorat strictement limité et garantit durablement la monarchie Pōmare, l’autonomie interne tahitienne et le statut de port franc de Papeete.
+notes_conception: >-
+  Faire de Papeete une capitale commerciale autonome plutôt qu’une simple ville coloniale.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

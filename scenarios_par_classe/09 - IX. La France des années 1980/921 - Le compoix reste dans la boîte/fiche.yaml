@@ -1,37 +1,32 @@
-{
-  "schema_version": 2,
-  "numero": "921",
-  "slug": "le-compoix-reste-dans-la-boite",
-  "titre": "Le compoix reste dans la boîte",
-  "resume": "En 1987, le compoix de 1692 et les documents cadastraux de Montrosier sont déposés aux Archives départementales au lieu de disparaître. Leur conservation révèle aux habitants et aux chercheurs l’histoire très précise d’un village, et la portée d’une archive locale qui survit.",
-  "date_divergence": "1987",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Lors de l’inspection des archives municipales de Montrosier en 1987, le compoix de 1692 et les anciens documents cadastraux sont déposés aux Archives départementales au lieu de disparaître dans les décennies suivantes.",
-  "notes_conception": "Faire du minuscule village un cas international de microhistoire grâce à une continuité documentaire exceptionnelle.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "IX",
-  "periode": "La France des années 1980",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '921'
+slug: le-compoix-reste-dans-la-boite
+titre: Le compoix reste dans la boîte
+resume: >-
+  En 1987, le compoix de 1692 et les documents cadastraux de Montrosier sont déposés aux Archives départementales au lieu de disparaître. Leur conservation révèle aux habitants et aux chercheurs l’histoire très précise d’un village, et la portée d’une archive locale qui survit.
+date_divergence: '1987'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Lors de l’inspection des archives municipales de Montrosier en 1987, le compoix de 1692 et les anciens documents cadastraux sont déposés aux Archives départementales au lieu de disparaître dans les décennies suivantes.
+notes_conception: >-
+  Faire du minuscule village un cas international de microhistoire grâce à une continuité documentaire exceptionnelle.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IX
+  periode: La France des années 1980
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

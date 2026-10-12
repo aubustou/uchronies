@@ -151,6 +151,13 @@ def verifie_relations(
         raise ValueError("\n".join(erreurs))
 
 
+def verifie_style_fiche(fiche: Path) -> None:
+    """Refuse une fiche sérialisée en JSON ou en mapping en ligne : le corpus est en YAML bloc."""
+    premiere_ligne = fiche.read_text(encoding="utf-8").split("\n", 1)[0].rstrip("\r")
+    if not premiere_ligne.startswith("schema_version:"):
+        raise ValueError(f"{fiche}: la fiche doit être écrite en YAML bloc et commencer par `schema_version:`.")
+
+
 def fiches_sans_lieux(fiches: list[tuple[Path, dict[str, object]]]) -> list[Path]:
     """Renvoie les fiches qui n'ont pas encore de `lieux_divergence`."""
     return [fiche for fiche, metadata in fiches if not metadata.get("lieux_divergence")]
@@ -193,6 +200,7 @@ def main() -> None:
     slugs_invalides: set[str] = set()
     for fiche, metadata in metadonnees:
         try:
+            verifie_style_fiche(fiche)
             verifie_fiche(metadata, fiche)
         except ValueError as erreur:
             erreurs.append(str(erreur))

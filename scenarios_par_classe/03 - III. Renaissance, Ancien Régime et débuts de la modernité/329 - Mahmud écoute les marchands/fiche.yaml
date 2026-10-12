@@ -1,37 +1,32 @@
-{
-  "schema_version": 2,
-  "numero": "329",
-  "slug": "mahmud-ecoute-les-marchands",
-  "titre": "Mahmud écoute les marchands",
-  "resume": "En 1511, il accorde des garanties aux communautés marchandes avant l’attaque portugaise.",
-  "date_divergence": "1511",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Peu avant l’attaque portugaise de 1511, le sultan Mahmud Shah accorde aux communautés chinoises, hindoues et autres marchands étrangers de Malacca des garanties fiscales et juridiques qui les dissuadent de soutenir Albuquerque.",
-  "notes_conception": "Faire échouer la conquête par une réforme politique locale, pas par une supériorité militaire inventée.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "III",
-    "periode": "Renaissance, Ancien Régime et débuts de la modernité",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '329'
+slug: mahmud-ecoute-les-marchands
+titre: Mahmud écoute les marchands
+resume: >-
+  En 1511, il accorde des garanties aux communautés marchandes avant l’attaque portugaise.
+date_divergence: '1511'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Peu avant l’attaque portugaise de 1511, le sultan Mahmud Shah accorde aux communautés chinoises, hindoues et autres marchands étrangers de Malacca des garanties fiscales et juridiques qui les dissuadent de soutenir Albuquerque.
+notes_conception: >-
+  Faire échouer la conquête par une réforme politique locale, pas par une supériorité militaire inventée.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

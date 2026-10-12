@@ -1,37 +1,32 @@
-{
-  "schema_version": 2,
-  "numero": "851",
-  "slug": "les-planteurs-achetent-le-bateau",
-  "titre": "Les planteurs achètent le bateau",
-  "resume": "La filière bananière exige une participation dans le transport et la commercialisation. # III. Micro-États et villes",
-  "date_divergence": "1950",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Dans les années 1950, les producteurs de bananes de Sainte-Lucie n’accordent l’exclusivité commerciale à leur grand transporteur britannique qu’en échange d’une participation dans le transport et la distribution.",
-  "notes_conception": "Faire naître un capitalisme coopératif local plutôt qu’une simple monoculture dépendante.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VIII",
-    "periode": "Après-guerre, décolonisation et Ve République",
-    "plausibilite": "historique",
-    "echelle": "regionale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '851'
+slug: les-planteurs-achetent-le-bateau
+titre: Les planteurs achètent le bateau
+resume: >-
+  La filière bananière exige une participation dans le transport et la commercialisation. # III. Micro-États et villes
+date_divergence: '1950'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Dans les années 1950, les producteurs de bananes de Sainte-Lucie n’accordent l’exclusivité commerciale à leur grand transporteur britannique qu’en échange d’une participation dans le transport et la distribution.
+notes_conception: >-
+  Faire naître un capitalisme coopératif local plutôt qu’une simple monoculture dépendante.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

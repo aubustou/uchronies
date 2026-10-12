@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "441",
-  "slug": "gohory-chef-lieu-de-canton",
-  "titre": "Gohory chef-lieu de canton",
-  "resume": "En 1790, la commission choisit Gohory plutôt que Dangeau.",
-  "date_divergence": "1790",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En 1790, la commission chargée du découpage administratif de l’Eure-et-Loir choisit Gohory plutôt que Dangeau comme chef-lieu du canton regroupant les communes voisines.",
-  "notes_conception": "Justice de paix, perception, poste et gendarmerie doivent accumuler lentement la centralité.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "IV",
-    "periode": "Révolutions, Empire et Monarchie",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '441'
+slug: gohory-chef-lieu-de-canton
+titre: Gohory chef-lieu de canton
+resume: En 1790, la commission choisit Gohory plutôt que Dangeau.
+date_divergence: '1790'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1790, la commission chargée du découpage administratif de l’Eure-et-Loir choisit Gohory plutôt que Dangeau comme chef-lieu du canton regroupant les communes voisines.
+notes_conception: >-
+  Justice de paix, perception, poste et gendarmerie doivent accumuler lentement la centralité.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

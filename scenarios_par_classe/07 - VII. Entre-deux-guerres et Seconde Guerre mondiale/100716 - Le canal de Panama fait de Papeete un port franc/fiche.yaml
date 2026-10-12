@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "100716",
-  "slug": "le-canal-de-panama-fait-de-papeete-un-port-franc",
-  "titre": "Le canal de Panama fait de Papeete un port franc",
-  "resume": "Statut obtenu après 1919.",
-  "date_divergence": "1919",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Après l’ouverture du canal de Panama, Paris accorde dans les années 1910-1920 à Papeete un véritable statut de port franc pour capter les lignes maritimes entre Amériques et Pacifique Sud.",
-  "notes_conception": "Donner à la ville une économie maritime antérieure au Centre d’expérimentation du Pacifique.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VII",
-    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '100716'
+slug: le-canal-de-panama-fait-de-papeete-un-port-franc
+titre: Le canal de Panama fait de Papeete un port franc
+resume: Statut obtenu après 1919.
+date_divergence: '1919'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Après l’ouverture du canal de Panama, Paris accorde dans les années 1910-1920 à Papeete un véritable statut de port franc pour capter les lignes maritimes entre Amériques et Pacifique Sud.
+notes_conception: >-
+  Donner à la ville une économie maritime antérieure au Centre d’expérimentation du Pacifique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

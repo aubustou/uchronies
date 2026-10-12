@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "323",
-  "slug": "shimabara-ne-brule-pas",
-  "titre": "Shimabara ne brûle pas",
-  "resume": "Le shogunat règle les abus fiscaux avant la rébellion.",
-  "date_divergence": "1637",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "À la fin des années 1630, le shogunat Tokugawa intervient assez tôt contre les abus fiscaux et la famine dans la région de Shimabara pour empêcher la grande rébellion chrétienne.",
-  "notes_conception": "Réduire le traumatisme associé au christianisme et permettre une politique extérieure un peu moins fermée.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "III",
-    "periode": "Renaissance, Ancien Régime et débuts de la modernité",
-    "plausibilite": "historique",
-    "echelle": "mondiale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '323'
+slug: shimabara-ne-brule-pas
+titre: Shimabara ne brûle pas
+resume: Le shogunat règle les abus fiscaux avant la rébellion.
+date_divergence: '1637'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À la fin des années 1630, le shogunat Tokugawa intervient assez tôt contre les abus fiscaux et la famine dans la région de Shimabara pour empêcher la grande rébellion chrétienne.
+notes_conception: >-
+  Réduire le traumatisme associé au christianisme et permettre une politique extérieure un peu moins fermée.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

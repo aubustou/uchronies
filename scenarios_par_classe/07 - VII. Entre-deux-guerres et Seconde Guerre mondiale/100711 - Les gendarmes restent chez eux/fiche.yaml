@@ -1,37 +1,30 @@
-{
-  "schema_version": 2,
-  "numero": "100711",
-  "slug": "les-gendarmes-restent-chez-eux",
-  "titre": "Les gendarmes restent chez eux",
-  "resume": "La France n’intervient pas en 1933.",
-  "date_divergence": "1933",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En 1933, la France renonce à envoyer des gendarmes en Andorre pour imposer l’ordre ancien et laisse les réformateurs locaux appliquer l’élargissement du suffrage.",
-  "notes_conception": "Avancer de plusieurs décennies la démocratisation.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VII",
-    "periode": "Entre-deux-guerres et Seconde Guerre mondiale",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '100711'
+slug: les-gendarmes-restent-chez-eux
+titre: Les gendarmes restent chez eux
+resume: La France n’intervient pas en 1933.
+date_divergence: '1933'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1933, la France renonce à envoyer des gendarmes en Andorre pour imposer l’ordre ancien et laisse les réformateurs locaux appliquer l’élargissement du suffrage.
+notes_conception: Avancer de plusieurs décennies la démocratisation.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

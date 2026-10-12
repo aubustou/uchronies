@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "850",
-  "slug": "castries-capitale-des-indes-occidentales",
-  "titre": "Castries capitale des Indes occidentales",
-  "resume": "La Fédération de 1958 choisit une petite capitale neutre.",
-  "date_divergence": "1958",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En 1958, les membres de la Fédération des Indes occidentales choisissent Castries comme capitale fédérale afin de ne privilégier ni la Jamaïque ni Trinidad.",
-  "notes_conception": "Renforcer la fédération en séparant capitale politique et grands centres économiques.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VIII",
-    "periode": "Après-guerre, décolonisation et Ve République",
-    "plausibilite": "historique",
-    "echelle": "regionale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '850'
+slug: castries-capitale-des-indes-occidentales
+titre: Castries capitale des Indes occidentales
+resume: La Fédération de 1958 choisit une petite capitale neutre.
+date_divergence: '1958'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1958, les membres de la Fédération des Indes occidentales choisissent Castries comme capitale fédérale afin de ne privilégier ni la Jamaïque ni Trinidad.
+notes_conception: >-
+  Renforcer la fédération en séparant capitale politique et grands centres économiques.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

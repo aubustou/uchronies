@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "430",
-  "slug": "la-republique-descend-a-la-mer",
-  "titre": "La République descend à la mer",
-  "resume": "Elle accepte en 1797 l’agrandissement proposé par Napoléon.",
-  "date_divergence": "1797",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En 1797, Saint-Marin accepte l’offre de Napoléon Bonaparte d’agrandir son territoire jusqu’à l’Adriatique au lieu de refuser toute expansion.",
-  "notes_conception": "Donner à la république un port sans lui faire perdre automatiquement son caractère de micro-État.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "IV",
-    "periode": "Révolutions, Empire et Monarchie",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '430'
+slug: la-republique-descend-a-la-mer
+titre: La République descend à la mer
+resume: Elle accepte en 1797 l’agrandissement proposé par Napoléon.
+date_divergence: '1797'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1797, Saint-Marin accepte l’offre de Napoléon Bonaparte d’agrandir son territoire jusqu’à l’Adriatique au lieu de refuser toute expansion.
+notes_conception: >-
+  Donner à la république un port sans lui faire perdre automatiquement son caractère de micro-État.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

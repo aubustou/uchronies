@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "238",
-  "slug": "les-fils-de-svatopluk-ne-se-disputent-pas",
-  "titre": "Les fils de Svatopluk ne se disputent pas",
-  "resume": "La Grande-Moravie n’est pas minée par la guerre successorale.",
-  "date_divergence": "894",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Après la mort de Svatopluk Ier en 894, ses fils Mojmír II et Svatopluk II respectent leur partage du pouvoir et ne déclenchent pas la guerre civile qui affaiblit la Grande-Moravie face aux Magyars.",
-  "notes_conception": "Faire survivre autour de Nitra un État dont la Slovaquie moderne puisse revendiquer la continuité.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "II",
-    "periode": "Moyen Âge",
-    "plausibilite": "historique",
-    "echelle": "regionale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '238'
+slug: les-fils-de-svatopluk-ne-se-disputent-pas
+titre: Les fils de Svatopluk ne se disputent pas
+resume: La Grande-Moravie n’est pas minée par la guerre successorale.
+date_divergence: '894'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Après la mort de Svatopluk Ier en 894, ses fils Mojmír II et Svatopluk II respectent leur partage du pouvoir et ne déclenchent pas la guerre civile qui affaiblit la Grande-Moravie face aux Magyars.
+notes_conception: >-
+  Faire survivre autour de Nitra un État dont la Slovaquie moderne puisse revendiquer la continuité.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

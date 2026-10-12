@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "1222",
-  "slug": "on-met-deux-millions-dans-le-trou",
-  "titre": "On met deux millions dans le trou",
-  "resume": "La coupure ferroviaire récente est réparée immédiatement.",
-  "date_divergence": "2018",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Après l’effondrement qui coupe récemment la ligne ferroviaire entre Saint-Yrieix et Objat, l’État et la région financent immédiatement les travaux nécessaires à son rétablissement complet.",
-  "notes_conception": "Uchronie contemporaine : empêcher le décrochage ferroviaire plutôt que transformer historiquement le bourg.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "XII",
-  "periode": "La France des années 2010",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '1222'
+slug: on-met-deux-millions-dans-le-trou
+titre: On met deux millions dans le trou
+resume: La coupure ferroviaire récente est réparée immédiatement.
+date_divergence: '2018'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Après l’effondrement qui coupe récemment la ligne ferroviaire entre Saint-Yrieix et Objat, l’État et la région financent immédiatement les travaux nécessaires à son rétablissement complet.
+notes_conception: >-
+  Uchronie contemporaine : empêcher le décrochage ferroviaire plutôt que transformer historiquement le bourg.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XII
+  periode: La France des années 2010
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

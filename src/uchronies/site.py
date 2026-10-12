@@ -121,6 +121,7 @@ LARGEUR_PORTRAIT_WEBP = 480
 QUALITE_PORTRAIT_WEBP = 82
 # À incrémenter si l'encodeur change sans que ses paramètres n'entrent dans la clé.
 VERSION_CACHE_IMAGES = "1"
+LONGUEUR_PROSE_REPLIEE = 80
 
 
 @dataclass
@@ -405,6 +406,27 @@ def lit_fiche(dossier: Path) -> dict[str, object]:
     if not isinstance(valeurs, dict) or not all(isinstance(cle, str) for cle in valeurs):
         raise ValueError(f"{fiche}: la fiche doit être un mapping YAML.")
     return valeurs
+
+
+class EcrivainFiche(yaml.SafeDumper):
+    """Émetteur YAML qui replie la prose longue en bloc `>-`, comme les fiches écrites à la main."""
+
+
+def _represente_texte(dumper: EcrivainFiche, texte: str) -> yaml.ScalarNode:
+    style = ">" if len(texte) > LONGUEUR_PROSE_REPLIEE or "\n" in texte else None
+    return dumper.represent_scalar("tag:yaml.org,2002:str", texte, style=style)
+
+
+EcrivainFiche.add_representer(str, _represente_texte)
+
+
+def ecrit_fiche(dossier: Path, metadata: dict[str, object]) -> None:
+    """Écrit une fiche en YAML bloc, avec des fins de ligne stables sur toute plateforme."""
+    (dossier / "fiche.yaml").write_text(
+        yaml.dump(metadata, Dumper=EcrivainFiche, allow_unicode=True, sort_keys=False, width=1000),
+        encoding="utf-8",
+        newline="\n",
+    )
 
 
 def trouve_dossiers_sans_fiche(source: Path = SOURCE_DIR) -> list[Path]:

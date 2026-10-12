@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "541",
-  "slug": "la-roulette-finance-luniversite",
-  "titre": "La roulette finance l’université",
-  "resume": "Une fraction fixe des recettes des jeux va à la science.",
-  "date_divergence": "1863",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Dans les années 1870, Charles III impose qu’une part fixe des revenus de la Société des bains de mer finance un fonds monégasque permanent pour la recherche scientifique et l’enseignement supérieur.",
-  "notes_conception": "Construire une cité scientifique financée par les jeux avant même le règne d’Albert Ier.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "V",
-    "periode": "Second Empire, Commune et Troisième République",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '541'
+slug: la-roulette-finance-luniversite
+titre: La roulette finance l’université
+resume: Une fraction fixe des recettes des jeux va à la science.
+date_divergence: '1863'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Dans les années 1870, Charles III impose qu’une part fixe des revenus de la Société des bains de mer finance un fonds monégasque permanent pour la recherche scientifique et l’enseignement supérieur.
+notes_conception: >-
+  Construire une cité scientifique financée par les jeux avant même le règne d’Albert Ier.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

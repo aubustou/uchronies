@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "845",
-  "slug": "le-30-septembre-est-decouvert-le-29",
-  "titre": "Le 30 septembre est découvert le 29",
-  "resume": "Le complot de 1965 échoue avant l’enlèvement des généraux. # II. Petits pays",
-  "date_divergence": "1965",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Le 29 septembre 1965, les autorités indonésiennes découvrent le projet d’enlèvement de plusieurs généraux avant que le Mouvement du 30-Septembre puisse passer à l’action.",
-  "notes_conception": "Empêcher la prise de pouvoir de Suharto dans les circonstances historiques réelles et les massacres qui la suivent.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VIII",
-    "periode": "Après-guerre, décolonisation et Ve République",
-    "plausibilite": "historique",
-    "echelle": "mondiale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '845'
+slug: le-30-septembre-est-decouvert-le-29
+titre: Le 30 septembre est découvert le 29
+resume: 'Le complot de 1965 échoue avant l’enlèvement des généraux. # II. Petits pays'
+date_divergence: '1965'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 29 septembre 1965, les autorités indonésiennes découvrent le projet d’enlèvement de plusieurs généraux avant que le Mouvement du 30-Septembre puisse passer à l’action.
+notes_conception: >-
+  Empêcher la prise de pouvoir de Suharto dans les circonstances historiques réelles et les massacres qui la suivent.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

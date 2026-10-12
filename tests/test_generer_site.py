@@ -12,18 +12,8 @@ from pathlib import Path
 from subprocess import CompletedProcess
 from unittest.mock import patch
 
-import yaml
 from PIL import Image
 
-from uchronies.migrer import ecrit_fiche as ecrit_fiche_migree
-from uchronies.migrer import migre_fiche
-from uchronies.migrer_personnages import (
-    Candidat,
-    compose_fiche,
-    merite_une_fiche,
-    reecrit_entites,
-    slugifie_nom,
-)
 from uchronies.renumerer import numero_pour_position, renomme_classe
 from uchronies.site import (
     charge_personnages,
@@ -31,6 +21,7 @@ from uchronies.site import (
     charge_uchronies,
     dates_ajout_git,
     dates_publication_git,
+    ecrit_fiche,
     fond_mappemonde_vers_svg,
     genere,
     libelle_date_divergence,
@@ -45,7 +36,13 @@ from uchronies.site import (
     verifie_fiche,
     verifie_personnages,
 )
-from uchronies.verifier import verifie_classement_dossiers, verifie_numeros_uniques, verifie_relations
+from uchronies.verifier import (
+    fiches_sans_lieux,
+    verifie_classement_dossiers,
+    verifie_numeros_uniques,
+    verifie_relations,
+    verifie_style_fiche,
+)
 
 RACINE_DEPOT = Path(__file__).resolve().parents[1]
 
@@ -1529,93 +1526,68 @@ liens:
             embarque = resources.files("uchronies").joinpath("schemas", nom).read_text(encoding="utf-8")
             self.assertEqual(embarque, contrat)
 
-    def test_la_migration_preserve_les_statuts_editoriaux_non_generiques(self) -> None:
-        """La migration ne réécrit pas un statut éditorial choisi à la main."""
+
+class TestFormatDesFiches(unittest.TestCase):
+    """Le corpus est écrit en YAML bloc : l'écrivain le produit, le vérificateur l'exige."""
+
+    PROSE = "Une prémisse assez longue pour dépasser la limite au-delà de laquelle la prose est repliée en bloc."
+
+    def test_l_ecrivain_replie_la_prose_et_garde_les_valeurs(self) -> None:
+        """La prose longue sort en `>-`, les valeurs courtes restent en ligne, et tout se relit à l'identique."""
+        metadata = {
+            "schema_version": 2,
+            "numero": "176",
+            "titre": "Zénobie",
+            "resume": self.PROSE,
+            "premisse_complete": "Premier paragraphe.\n\nSecond paragraphe.",
+            "relations": {"variantes": [], "scenarios_apparentes": []},
+        }
         with tempfile.TemporaryDirectory() as dossier_temporaire:
-            dossier = Path(dossier_temporaire) / "01 - Test" / "100 - Test"
-            dossier.mkdir(parents=True)
-            (dossier / "fiche.yaml").write_text(
-                """schema_version: 2
-publication: {statut: a_revoir}
-classement: {periode: I. Test}
-""",
-                encoding="utf-8",
-            )
-            migree = migre_fiche(dossier, set())
-            ecrit_fiche_migree(dossier / "fiche.yaml", migree)
+            dossier = Path(dossier_temporaire)
+            ecrit_fiche(dossier, metadata)
             contenu = (dossier / "fiche.yaml").read_bytes()
+            relu = lit_fiche(dossier)
 
-        self.assertEqual(migree["publication"]["statut"], "a_revoir")
-        self.assertEqual(migree["classement"]["periode"], "Test")
+        texte = contenu.decode("utf-8")
+        self.assertTrue(texte.startswith("schema_version: 2\nnumero: '176'\ntitre: Zénobie\nresume: >-\n"), texte)
+        self.assertIn("premisse_complete: >-\n", texte)
         self.assertNotIn(b"\r\n", contenu)
+        self.assertEqual(relu, metadata)
 
+    def test_une_source_d_inspiration_n_est_pas_une_fiche_orpheline(self) -> None:
+        """Une fiche visée par `inspire_de` est employée même si aucun scénario ne la cite directement."""
+        from io import StringIO
+        from types import SimpleNamespace
 
-class TestMigrationDesPersonnages(unittest.TestCase):
-    """L'éclatement de `personnages.yaml` ne doit rien réécrire d'autre."""
+        from uchronies.site import Personnage
 
-    FICHE = """schema_version: 2
-numero: '100'
-slug: premisse-de-test
-resume: >-
-  Un résumé en scalaire replié, que PyYAML aplatirait s'il réécrivait la fiche.
-entites:
-  personnages:
-  - Vercingétorix
-  - Un légat anonyme
-  organisations:
-  - Sénat romain
-relations:
-  variantes: []
-  scenarios_apparentes: []
-"""
+        source = Personnage(slug="source", nom="Source", fictif=False)
+        decalque = Personnage(slug="decalque", nom="Décalque", fictif=True, inspire_de="source")
+        uchronie = SimpleNamespace(slug_editorial="premisse", personnages=[decalque], personnages_libres=[])
+        with patch("sys.stdout", new_callable=StringIO) as sortie:
+            verifie_personnages([uchronie], {"source": source, "decalque": decalque})
 
-    def test_la_migration_ne_touche_que_le_bloc_des_personnages(self) -> None:
-        """Le reste de la fiche reste identique octet pour octet."""
-        migree = reecrit_entites(self.FICHE, ["vercingetorix"], ["Un légat anonyme"])
+        self.assertEqual(sortie.getvalue(), "")
 
-        self.assertIn("  personnages:\n  - vercingetorix\n", migree)
-        self.assertIn("  personnages_libres:\n  - Un légat anonyme\n", migree)
-        self.assertEqual(
-            migree.replace("  personnages:\n  - vercingetorix\n  personnages_libres:\n  - Un légat anonyme\n", ""),
-            self.FICHE.replace("  personnages:\n  - Vercingétorix\n  - Un légat anonyme\n", ""),
-        )
-        self.assertEqual(yaml.safe_load(migree)["resume"], yaml.safe_load(self.FICHE)["resume"])
-        self.assertEqual(yaml.safe_load(migree)["entites"]["organisations"], ["Sénat romain"])
+    def test_le_verificateur_refuse_une_fiche_serialisee_en_json(self) -> None:
+        """Une fiche en accolades passe `yaml.safe_load` mais pas la revue : elle doit être refusée."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            fiche = Path(dossier_temporaire) / "fiche.yaml"
+            fiche.write_text('{\n  "schema_version": 2,\n  "numero": "176"\n}\n', encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "YAML bloc"):
+                verifie_style_fiche(fiche)
+            fiche.write_text("schema_version: 2\nnumero: '176'\n", encoding="utf-8")
+            verifie_style_fiche(fiche)
 
-    def test_la_migration_conserve_l_indentation_des_items(self) -> None:
-        """Une fiche dont la séquence est indentée garde sa mise en forme."""
-        fiche = self.FICHE.replace("  - Vercingétorix\n  - Un légat anonyme\n", "    - Vercingétorix\n")
+    def test_le_rapport_des_lieux_manquants_ignore_les_fiches_geolocalisees(self) -> None:
+        """Seules les fiches sans `lieux_divergence` renseigné sont listées."""
+        fiches = [
+            (Path("a/fiche.yaml"), {"lieux_divergence": [{"nom": "Paris", "latitude": 48.85, "longitude": 2.35}]}),
+            (Path("b/fiche.yaml"), {"lieux_divergence": []}),
+            (Path("c/fiche.yaml"), {}),
+        ]
 
-        self.assertIn("  personnages:\n    - vercingetorix\n", reecrit_entites(fiche, ["vercingetorix"], []))
-
-    def test_la_migration_refuse_un_bloc_entites_duplique(self) -> None:
-        """Deux blocs `entites` : PyYAML garde le dernier, migrer le premier serait faux."""
-        with self.assertRaisesRegex(ValueError, "dupliqué"):
-            reecrit_entites(self.FICHE + self.FICHE, ["vercingetorix"], [])
-
-    def test_un_personnage_recurrent_merite_une_fiche(self) -> None:
-        """Un nom sans lien Wikipédia n'en reçoit une que s'il traverse deux scénarios."""
-        unique = Candidat("figurant", libelles={"Un figurant": 1})
-        recurrent = Candidat("recurrent", libelles={"Un récurrent": 2})
-        documente = Candidat("connu", libelles={"Un connu": 1}, wikipedia={"Un connu": "https://example.invalid"})
-
-        self.assertFalse(merite_une_fiche(unique))
-        self.assertTrue(merite_une_fiche(recurrent))
-        self.assertTrue(merite_une_fiche(documente))
-        self.assertTrue(compose_fiche(recurrent)["fictif"])
-        self.assertFalse(compose_fiche(documente)["fictif"])
-
-    def test_les_variantes_typographiques_d_un_nom_fusionnent(self) -> None:
-        """Un même personnage écrit de deux façons ne donne qu'une fiche, avec ses alias."""
-        candidat = Candidat(
-            "elisabeth-borne",
-            libelles={"Élisabeth Borne": 1, "Elisabeth Borne": 1},
-            wikipedia={"Élisabeth Borne": "https://fr.wikipedia.org/wiki/Élisabeth_Borne"},
-        )
-
-        self.assertEqual(slugifie_nom("Jeanne d’Arc"), slugifie_nom("Jeanne d'Arc"))
-        self.assertEqual(compose_fiche(candidat)["nom"], "Élisabeth Borne")
-        self.assertEqual(compose_fiche(candidat)["alias"], ["Elisabeth Borne"])
+        self.assertEqual(fiches_sans_lieux(fiches), [Path("b/fiche.yaml"), Path("c/fiche.yaml")])
 
 
 if __name__ == "__main__":

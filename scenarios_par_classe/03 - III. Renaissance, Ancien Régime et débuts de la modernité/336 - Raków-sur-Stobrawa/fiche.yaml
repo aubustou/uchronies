@@ -1,37 +1,32 @@
-{
-  "schema_version": 2,
-  "numero": "336",
-  "slug": "rakow-sur-stobrawa",
-  "titre": "Raków-sur-Stobrawa",
-  "resume": "Les Frères polonais installés à Kluczbork obtiennent une tolérance durable après 1671.",
-  "date_divergence": "1671",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Après 1670, les autorités silésiennes autorisent durablement les Frères polonais réfugiés à Kluczbork à maintenir leur communauté, leur imprimerie et leur enseignement au lieu de les pousser à un nouvel exil.",
-  "notes_conception": "Faire de Kluczbork un centre européen du protestantisme antitrinitaire et libéral.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "III",
-    "periode": "Renaissance, Ancien Régime et débuts de la modernité",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '336'
+slug: rakow-sur-stobrawa
+titre: Raków-sur-Stobrawa
+resume: >-
+  Les Frères polonais installés à Kluczbork obtiennent une tolérance durable après 1671.
+date_divergence: '1671'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Après 1670, les autorités silésiennes autorisent durablement les Frères polonais réfugiés à Kluczbork à maintenir leur communauté, leur imprimerie et leur enseignement au lieu de les pousser à un nouvel exil.
+notes_conception: >-
+  Faire de Kluczbork un centre européen du protestantisme antitrinitaire et libéral.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

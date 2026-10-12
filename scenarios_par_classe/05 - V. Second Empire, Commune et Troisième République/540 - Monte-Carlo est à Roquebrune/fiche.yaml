@@ -1,37 +1,30 @@
-{
-  "schema_version": 2,
-  "numero": "540",
-  "slug": "monte-carlo-est-a-roquebrune",
-  "titre": "Monte-Carlo est à Roquebrune",
-  "resume": "Le complexe de jeux est installé hors du Rocher.",
-  "date_divergence": "1863",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Dans les années 1860, François Blanc choisit d’implanter le grand complexe de jeux et d’hôtels de la principauté entre Roquebrune et Menton plutôt que sur le plateau des Spélugues.",
-  "notes_conception": "Transformer Monaco en petite Riviera polycentrique.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "V",
-    "periode": "Second Empire, Commune et Troisième République",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '540'
+slug: monte-carlo-est-a-roquebrune
+titre: Monte-Carlo est à Roquebrune
+resume: Le complexe de jeux est installé hors du Rocher.
+date_divergence: '1863'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Dans les années 1860, François Blanc choisit d’implanter le grand complexe de jeux et d’hôtels de la principauté entre Roquebrune et Menton plutôt que sur le plateau des Spélugues.
+notes_conception: Transformer Monaco en petite Riviera polycentrique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,37 +1,30 @@
-{
-  "schema_version": 2,
-  "numero": "853",
-  "slug": "de-gaulle-oublie-monaco",
-  "titre": "De Gaulle oublie Monaco",
-  "resume": "La crise fiscale de 1962 est interrompue par Cuba.",
-  "date_divergence": "1962",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En octobre 1962, la crise des missiles de Cuba interrompt la confrontation fiscale franco-monégasque avant que Paris puisse imposer le compromis prévu au prince Rainier III.",
-  "notes_conception": "Faire bénéficier Monaco d’un accord fiscal et diplomatique plus favorable.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VIII",
-    "periode": "Après-guerre, décolonisation et Ve République",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '853'
+slug: de-gaulle-oublie-monaco
+titre: De Gaulle oublie Monaco
+resume: La crise fiscale de 1962 est interrompue par Cuba.
+date_divergence: '1962'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En octobre 1962, la crise des missiles de Cuba interrompt la confrontation fiscale franco-monégasque avant que Paris puisse imposer le compromis prévu au prince Rainier III.
+notes_conception: Faire bénéficier Monaco d’un accord fiscal et diplomatique plus favorable.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

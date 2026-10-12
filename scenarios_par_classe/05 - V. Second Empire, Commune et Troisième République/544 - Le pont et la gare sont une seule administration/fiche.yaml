@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "544",
-  "slug": "le-pont-et-la-gare-sont-une-seule-administration",
-  "titre": "Le pont et la gare sont une seule administration",
-  "resume": "En 1893, l’État planifie immédiatement une vraie ville.",
-  "date_divergence": "1893",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Dès le lancement du pont du Transsibérien sur l’Ob en 1893, le gouvernement russe décide de planifier autour du chantier une ville ferroviaire complète plutôt que de laisser croître spontanément Novonikolaïevsk.",
-  "notes_conception": "Accélérer fortement l’urbanisation sans changer la raison initiale de l’existence de la ville.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "V",
-    "periode": "Second Empire, Commune et Troisième République",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '544'
+slug: le-pont-et-la-gare-sont-une-seule-administration
+titre: Le pont et la gare sont une seule administration
+resume: En 1893, l’État planifie immédiatement une vraie ville.
+date_divergence: '1893'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Dès le lancement du pont du Transsibérien sur l’Ob en 1893, le gouvernement russe décide de planifier autour du chantier une ville ferroviaire complète plutôt que de laisser croître spontanément Novonikolaïevsk.
+notes_conception: >-
+  Accélérer fortement l’urbanisation sans changer la raison initiale de l’existence de la ville.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

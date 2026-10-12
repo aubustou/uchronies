@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "425",
-  "slug": "quang-trung-ne-meurt-pas",
-  "titre": "Quang Trung ne meurt pas",
-  "resume": "Nguyễn Huệ règne vingt ans de plus après 1792.",
-  "date_divergence": "1792",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En 1792, l’empereur Tây Sơn Quang Trung survit à la maladie qui l’emporta à trente-neuf ans et poursuit pendant plusieurs décennies la consolidation de son régime.",
-  "notes_conception": "Empêcher l’ascension de Gia Long sans transformer automatiquement les Tây Sơn en modernisateurs parfaits.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "IV",
-    "periode": "Révolutions, Empire et Monarchie",
-    "plausibilite": "historique",
-    "echelle": "mondiale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '425'
+slug: quang-trung-ne-meurt-pas
+titre: Quang Trung ne meurt pas
+resume: Nguyễn Huệ règne vingt ans de plus après 1792.
+date_divergence: '1792'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1792, l’empereur Tây Sơn Quang Trung survit à la maladie qui l’emporta à trente-neuf ans et poursuit pendant plusieurs décennies la consolidation de son régime.
+notes_conception: >-
+  Empêcher l’ascension de Gia Long sans transformer automatiquement les Tây Sơn en modernisateurs parfaits.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

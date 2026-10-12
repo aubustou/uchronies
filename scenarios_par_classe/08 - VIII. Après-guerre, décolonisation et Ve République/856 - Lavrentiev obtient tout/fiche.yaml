@@ -1,37 +1,30 @@
-{
-  "schema_version": 2,
-  "numero": "856",
-  "slug": "lavrentiev-obtient-tout",
-  "titre": "Lavrentiev obtient tout",
-  "resume": "Akademgorodok reçoit aussi une large autonomie économique.",
-  "date_divergence": "1957",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Lors de la fondation d’Akademgorodok en 1957, Mikhaïl Lavrentiev obtient que ses instituts puissent créer des bureaux d’études, conserver une partie de leurs recettes et contracter directement avec l’industrie.",
-  "notes_conception": "Faire émerger un véritable écosystème technologique soviétique.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VIII",
-    "periode": "Après-guerre, décolonisation et Ve République",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '856'
+slug: lavrentiev-obtient-tout
+titre: Lavrentiev obtient tout
+resume: Akademgorodok reçoit aussi une large autonomie économique.
+date_divergence: '1957'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Lors de la fondation d’Akademgorodok en 1957, Mikhaïl Lavrentiev obtient que ses instituts puissent créer des bureaux d’études, conserver une partie de leurs recettes et contracter directement avec l’industrie.
+notes_conception: Faire émerger un véritable écosystème technologique soviétique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

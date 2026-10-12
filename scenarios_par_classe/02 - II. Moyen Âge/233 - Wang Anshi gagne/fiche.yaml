@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "233",
-  "slug": "wang-anshi-gagne",
-  "titre": "Wang Anshi gagne",
-  "resume": "Les réformes du XIe siècle ne sont pas démantelées par les conservateurs.",
-  "date_divergence": "1069",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "À la fin du XIe siècle, les adversaires de Wang Anshi échouent à démanteler durablement ses réformes fiscales, agricoles, administratives et militaires, qui deviennent le socle permanent de l’État Song.",
-  "notes_conception": "Explorer une Chine prémoderne dotée d’un État beaucoup plus puissant, sans lui donner automatiquement une révolution industrielle.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "II",
-    "periode": "Moyen Âge",
-    "plausibilite": "historique",
-    "echelle": "mondiale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '233'
+slug: wang-anshi-gagne
+titre: Wang Anshi gagne
+resume: Les réformes du XIe siècle ne sont pas démantelées par les conservateurs.
+date_divergence: '1069'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À la fin du XIe siècle, les adversaires de Wang Anshi échouent à démanteler durablement ses réformes fiscales, agricoles, administratives et militaires, qui deviennent le socle permanent de l’État Song.
+notes_conception: >-
+  Explorer une Chine prémoderne dotée d’un État beaucoup plus puissant, sans lui donner automatiquement une révolution industrielle.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

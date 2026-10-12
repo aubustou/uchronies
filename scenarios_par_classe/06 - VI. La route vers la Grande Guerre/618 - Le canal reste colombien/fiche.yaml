@@ -1,37 +1,30 @@
-{
-  "schema_version": 2,
-  "numero": "618",
-  "slug": "le-canal-reste-colombien",
-  "titre": "Le canal reste colombien",
-  "resume": "Le traité avec Washington est ratifié en 1903.",
-  "date_divergence": "1903",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En 1903, le Sénat colombien ratifie un accord avec les États-Unis permettant la construction du canal de Panama tout en maintenant l’isthme au sein d’une Colombie fortement décentralisée.",
-  "notes_conception": "Donner à Bogotá la rente et le poids stratégique du canal.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VI",
-    "periode": "La route vers la Grande Guerre",
-    "plausibilite": "historique",
-    "echelle": "mondiale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '618'
+slug: le-canal-reste-colombien
+titre: Le canal reste colombien
+resume: Le traité avec Washington est ratifié en 1903.
+date_divergence: '1903'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1903, le Sénat colombien ratifie un accord avec les États-Unis permettant la construction du canal de Panama tout en maintenant l’isthme au sein d’une Colombie fortement décentralisée.
+notes_conception: Donner à Bogotá la rente et le poids stratégique du canal.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

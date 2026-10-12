@@ -62,6 +62,8 @@ contains a `fiche.yaml` in schema version 2. Required top-level fields are
 `schema_version`, `numero`, `slug`, `titre`, `resume`, `date_divergence`,
 `precision_date`, `source_idee`, `publication`, `classement`, and `relations`.
 The parser uses `yaml.safe_load`, so nested mappings and block prose are supported.
+A fiche is written in block YAML and starts with `schema_version:`; the verifier
+refuses a fiche serialized as JSON or as an inline mapping.
 
 ```yaml
 schema_version: 2

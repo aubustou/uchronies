@@ -1,37 +1,32 @@
-{
-  "schema_version": 2,
-  "numero": "320",
-  "slug": "rome-accepte-les-rites-chinois",
-  "titre": "Rome accepte les rites chinois",
-  "resume": "La papauté reconnaît la compatibilité du culte des ancêtres et du confucianisme avec le christianisme. Kangxi ne rompt pas avec les missions ; un catholicisme chinois lettré et autonome s’enracine.",
-  "date_divergence": "1704",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Au début du XVIIIe siècle, la papauté déclare que les rites confucéens chinois, notamment le culte des ancêtres, sont des usages civils compatibles avec le catholicisme ; l’empereur Kangxi ne se retourne donc pas contre les missions catholiques.",
-  "notes_conception": "Faire émerger un catholicisme chinois lettré et durable, susceptible de devenir un second centre intellectuel de l’Église.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "III",
-    "periode": "Renaissance, Ancien Régime et débuts de la modernité",
-    "plausibilite": "historique",
-    "echelle": "mondiale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '320'
+slug: rome-accepte-les-rites-chinois
+titre: Rome accepte les rites chinois
+resume: >-
+  La papauté reconnaît la compatibilité du culte des ancêtres et du confucianisme avec le christianisme. Kangxi ne rompt pas avec les missions ; un catholicisme chinois lettré et autonome s’enracine.
+date_divergence: '1704'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Au début du XVIIIe siècle, la papauté déclare que les rites confucéens chinois, notamment le culte des ancêtres, sont des usages civils compatibles avec le catholicisme ; l’empereur Kangxi ne se retourne donc pas contre les missions catholiques.
+notes_conception: >-
+  Faire émerger un catholicisme chinois lettré et durable, susceptible de devenir un second centre intellectuel de l’Église.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

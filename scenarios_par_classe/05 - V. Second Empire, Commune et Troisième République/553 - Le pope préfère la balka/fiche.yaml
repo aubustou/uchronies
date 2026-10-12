@@ -1,37 +1,30 @@
-{
-  "schema_version": 2,
-  "numero": "553",
-  "slug": "le-pope-prefere-la-balka",
-  "titre": "Le pope préfère la balka",
-  "resume": "Au XIXe siècle, la nouvelle église paroissiale est construite à Hromova Balka.",
-  "date_divergence": "1850",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Vers 1860, lorsque la paroisse de Nekremenne doit reconstruire son église, un propriétaire de Hromova Balka offre le terrain et les matériaux à condition que le nouvel édifice soit bâti dans son hameau.",
-  "notes_conception": "Faire suivre l’église par école, cimetière, marché puis services administratifs.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "V",
-    "periode": "Second Empire, Commune et Troisième République",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '553'
+slug: le-pope-prefere-la-balka
+titre: Le pope préfère la balka
+resume: Au XIXe siècle, la nouvelle église paroissiale est construite à Hromova Balka.
+date_divergence: '1850'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 1860, lorsque la paroisse de Nekremenne doit reconstruire son église, un propriétaire de Hromova Balka offre le terrain et les matériaux à condition que le nouvel édifice soit bâti dans son hameau.
+notes_conception: Faire suivre l’église par école, cimetière, marché puis services administratifs.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

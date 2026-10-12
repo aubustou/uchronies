@@ -1,37 +1,32 @@
-{
-  "schema_version": 2,
-  "numero": "321",
-  "slug": "le-grand-canal-meurt",
-  "titre": "Le Grand Canal meurt",
-  "resume": "Une catastrophe hydraulique rend sa restauration impossible au XVIe siècle. Pékin doit être ravitaillée par mer.",
-  "date_divergence": "1500",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Au XVIe siècle, une catastrophe hydraulique rend durablement impossible le rétablissement du Grand Canal entre le bassin du Yangzi et Pékin ; les Ming doivent organiser le ravitaillement de la capitale par voie maritime.",
-  "notes_conception": "La Chine devient une puissance maritime par nécessité logistique, sans lui attribuer artificiellement une vocation océanique.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "III",
-    "periode": "Renaissance, Ancien Régime et débuts de la modernité",
-    "plausibilite": "historique",
-    "echelle": "mondiale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '321'
+slug: le-grand-canal-meurt
+titre: Le Grand Canal meurt
+resume: >-
+  Une catastrophe hydraulique rend sa restauration impossible au XVIe siècle. Pékin doit être ravitaillée par mer.
+date_divergence: '1500'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Au XVIe siècle, une catastrophe hydraulique rend durablement impossible le rétablissement du Grand Canal entre le bassin du Yangzi et Pékin ; les Ming doivent organiser le ravitaillement de la capitale par voie maritime.
+notes_conception: >-
+  La Chine devient une puissance maritime par nécessité logistique, sans lui attribuer artificiellement une vocation océanique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

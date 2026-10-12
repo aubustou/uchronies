@@ -1,37 +1,30 @@
-{
-  "schema_version": 2,
-  "numero": "838",
-  "slug": "lumumba-atteint-stanleyville",
-  "titre": "Lumumba atteint Stanleyville",
-  "resume": "Il échappe à son transfert et à son assassinat.",
-  "date_divergence": "1961",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Fin 1960, Patrice Lumumba échappe à son transfert vers le Katanga et rejoint ses partisans à Stanleyville, où il reconstitue un gouvernement concurrent.",
-  "notes_conception": "Transformer son assassinat réel en guerre de légitimité congolaise prolongée.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VIII",
-    "periode": "Après-guerre, décolonisation et Ve République",
-    "plausibilite": "historique",
-    "echelle": "mondiale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '838'
+slug: lumumba-atteint-stanleyville
+titre: Lumumba atteint Stanleyville
+resume: Il échappe à son transfert et à son assassinat.
+date_divergence: '1961'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Fin 1960, Patrice Lumumba échappe à son transfert vers le Katanga et rejoint ses partisans à Stanleyville, où il reconstitue un gouvernement concurrent.
+notes_conception: Transformer son assassinat réel en guerre de légitimité congolaise prolongée.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

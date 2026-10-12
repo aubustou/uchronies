@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "552",
-  "slug": "le-depot-reste-a-kreuzburg",
-  "titre": "Le dépôt reste à Kreuzburg",
-  "resume": "Le grand atelier ferroviaire régional est installé ici après 1868.",
-  "date_divergence": "1868",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Dans les années 1870, la compagnie ferroviaire choisit Kreuzburg, l’actuelle Kluczbork, pour installer le grand dépôt et les ateliers d’entretien des locomotives du nord de la Haute-Silésie.",
-  "notes_conception": "Faire de Kluczbork une ville ouvrière et mécanique comparable à une petite Crewe.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "V",
-    "periode": "Second Empire, Commune et Troisième République",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '552'
+slug: le-depot-reste-a-kreuzburg
+titre: Le dépôt reste à Kreuzburg
+resume: Le grand atelier ferroviaire régional est installé ici après 1868.
+date_divergence: '1868'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Dans les années 1870, la compagnie ferroviaire choisit Kreuzburg, l’actuelle Kluczbork, pour installer le grand dépôt et les ateliers d’entretien des locomotives du nord de la Haute-Silésie.
+notes_conception: >-
+  Faire de Kluczbork une ville ouvrière et mécanique comparable à une petite Crewe.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

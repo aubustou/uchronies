@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "244",
-  "slug": "zheng-he-fait-un-huitieme-voyage",
-  "titre": "Zheng He fait un huitième voyage",
-  "resume": "La présence navale Ming devient durable.",
-  "date_divergence": "1433",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Après 1433, la cour Ming poursuit les grandes expéditions navales et maintient à Malacca une escadre et un comptoir impérial chargés de protéger le sultanat et le commerce chinois.",
-  "notes_conception": "Faire affronter aux Portugais un sultanat placé sous protection chinoise effective.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "II",
-    "periode": "Moyen Âge",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '244'
+slug: zheng-he-fait-un-huitieme-voyage
+titre: Zheng He fait un huitième voyage
+resume: La présence navale Ming devient durable.
+date_divergence: '1433'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Après 1433, la cour Ming poursuit les grandes expéditions navales et maintient à Malacca une escadre et un comptoir impérial chargés de protéger le sultanat et le commerce chinois.
+notes_conception: >-
+  Faire affronter aux Portugais un sultanat placé sous protection chinoise effective.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

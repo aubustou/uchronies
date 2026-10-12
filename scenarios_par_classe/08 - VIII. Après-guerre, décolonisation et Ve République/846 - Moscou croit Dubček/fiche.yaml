@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "846",
-  "slug": "moscou-croit-dubcek",
-  "titre": "Moscou croit Dubček",
-  "resume": "Pas d’invasion en 1968.",
-  "date_divergence": "1968",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En août 1968, Leonid Brejnev renonce à l’invasion de la Tchécoslovaquie et laisse Alexander Dubček poursuivre le Printemps de Prague sous surveillance soviétique.",
-  "notes_conception": "Permettre à la fédéralisation tchécoslovaque et au socialisme réformateur de devenir durables.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VIII",
-    "periode": "Après-guerre, décolonisation et Ve République",
-    "plausibilite": "historique",
-    "echelle": "regionale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '846'
+slug: moscou-croit-dubcek
+titre: Moscou croit Dubček
+resume: Pas d’invasion en 1968.
+date_divergence: '1968'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En août 1968, Leonid Brejnev renonce à l’invasion de la Tchécoslovaquie et laisse Alexander Dubček poursuivre le Printemps de Prague sous surveillance soviétique.
+notes_conception: >-
+  Permettre à la fédéralisation tchécoslovaque et au socialisme réformateur de devenir durables.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

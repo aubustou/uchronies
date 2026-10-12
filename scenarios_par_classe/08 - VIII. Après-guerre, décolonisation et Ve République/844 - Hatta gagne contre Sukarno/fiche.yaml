@@ -1,37 +1,30 @@
-{
-  "schema_version": 2,
-  "numero": "844",
-  "slug": "hatta-gagne-contre-sukarno",
-  "titre": "Hatta gagne contre Sukarno",
-  "resume": "Régime parlementaire et très décentralisé maintenu.",
-  "date_divergence": "1957",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Dans les années 1950, Mohammad Hatta parvient à empêcher Sukarno d’abandonner le régime parlementaire pour la « démocratie dirigée » et maintient une Indonésie fortement décentralisée.",
-  "notes_conception": "Ne pas supprimer pour autant les conflits périphériques ou religieux.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VIII",
-    "periode": "Après-guerre, décolonisation et Ve République",
-    "plausibilite": "historique",
-    "echelle": "mondiale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '844'
+slug: hatta-gagne-contre-sukarno
+titre: Hatta gagne contre Sukarno
+resume: Régime parlementaire et très décentralisé maintenu.
+date_divergence: '1957'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Dans les années 1950, Mohammad Hatta parvient à empêcher Sukarno d’abandonner le régime parlementaire pour la « démocratie dirigée » et maintient une Indonésie fortement décentralisée.
+notes_conception: Ne pas supprimer pour autant les conflits périphériques ou religieux.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

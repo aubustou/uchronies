@@ -1,37 +1,32 @@
-{
-  "schema_version": 2,
-  "numero": "337",
-  "slug": "on-sauve-saint-amans-aussi",
-  "titre": "On sauve Saint-Amans aussi",
-  "resume": "Vers 1700, un donateur finance la restauration de la seconde église au lieu de la laisser disparaître.",
-  "date_divergence": "1700",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Vers 1700, alors que la petite communauté de Montrosier ne peut normalement restaurer qu’une seule de ses deux églises endommagées, un propriétaire local finance également la sauvegarde de Saint-Amans.",
-  "notes_conception": "L’une des deux églises peut ensuite devenir école ou bâtiment communal avant de fournir au village un patrimoine touristique inhabituellement riche.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "III",
-    "periode": "Renaissance, Ancien Régime et débuts de la modernité",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '337'
+slug: on-sauve-saint-amans-aussi
+titre: On sauve Saint-Amans aussi
+resume: >-
+  Vers 1700, un donateur finance la restauration de la seconde église au lieu de la laisser disparaître.
+date_divergence: '1700'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 1700, alors que la petite communauté de Montrosier ne peut normalement restaurer qu’une seule de ses deux églises endommagées, un propriétaire local finance également la sauvegarde de Saint-Amans.
+notes_conception: >-
+  L’une des deux églises peut ensuite devenir école ou bâtiment communal avant de fournir au village un patrimoine touristique inhabituellement riche.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

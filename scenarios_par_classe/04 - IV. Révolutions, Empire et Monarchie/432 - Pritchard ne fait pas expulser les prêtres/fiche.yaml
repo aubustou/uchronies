@@ -1,37 +1,30 @@
-{
-  "schema_version": 2,
-  "numero": "432",
-  "slug": "pritchard-ne-fait-pas-expulser-les-pretres",
-  "titre": "Pritchard ne fait pas expulser les prêtres",
-  "resume": "L’incident de 1836 n’a pas lieu.",
-  "date_divergence": "1836",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En 1836, le conseiller britannique George Pritchard convainc la reine Pōmare IV de tolérer les missionnaires catholiques français au lieu de les expulser de Tahiti.",
-  "notes_conception": "Retirer à la France l’un des prétextes qui conduisent au protectorat.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "IV",
-    "periode": "Révolutions, Empire et Monarchie",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '432'
+slug: pritchard-ne-fait-pas-expulser-les-pretres
+titre: Pritchard ne fait pas expulser les prêtres
+resume: L’incident de 1836 n’a pas lieu.
+date_divergence: '1836'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1836, le conseiller britannique George Pritchard convainc la reine Pōmare IV de tolérer les missionnaires catholiques français au lieu de les expulser de Tahiti.
+notes_conception: Retirer à la France l’un des prétextes qui conduisent au protectorat.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

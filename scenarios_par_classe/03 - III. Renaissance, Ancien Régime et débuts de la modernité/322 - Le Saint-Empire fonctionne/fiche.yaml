@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "322",
-  "slug": "le-saint-empire-fonctionne",
-  "titre": "Le Saint-Empire fonctionne",
-  "resume": "La réforme impériale de 1495 reçoit argent, fiscalité et moyens coercitifs.",
-  "date_divergence": "1495",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "À partir de la réforme impériale de 1495, les institutions communes du Saint-Empire reçoivent une fiscalité propre et des moyens coercitifs suffisants pour faire appliquer durablement leurs décisions.",
-  "notes_conception": "Obtenir une fédéralisation allemande lente sans passer par l’unification prussienne.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "III",
-    "periode": "Renaissance, Ancien Régime et débuts de la modernité",
-    "plausibilite": "historique",
-    "echelle": "mondiale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '322'
+slug: le-saint-empire-fonctionne
+titre: Le Saint-Empire fonctionne
+resume: La réforme impériale de 1495 reçoit argent, fiscalité et moyens coercitifs.
+date_divergence: '1495'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À partir de la réforme impériale de 1495, les institutions communes du Saint-Empire reçoivent une fiscalité propre et des moyens coercitifs suffisants pour faire appliquer durablement leurs décisions.
+notes_conception: >-
+  Obtenir une fédéralisation allemande lente sans passer par l’unification prussienne.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

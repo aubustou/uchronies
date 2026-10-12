@@ -1,37 +1,32 @@
-{
-  "schema_version": 2,
-  "numero": "1024",
-  "slug": "bouyssieres-reste-au-pays",
-  "titre": "Bouyssières reste au pays",
-  "resume": "Claude Bouyssières devient maire de son Montrosier natal plutôt que de développer ailleurs une politique patrimoniale et touristique.",
-  "date_divergence": "1990",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "Dans les années 1960, Claude Bouyssières choisit de s’installer durablement dans son village natal de Montrosier et d’en devenir maire au lieu de mener principalement son action municipale et touristique à Puycelsi.",
-  "notes_conception": "Transférer à Montrosier sa politique de restauration, de sentiers, de patrimoine et de tourisme rural.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "X",
-  "periode": "La France des années 1990",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '1024'
+slug: bouyssieres-reste-au-pays
+titre: Bouyssières reste au pays
+resume: >-
+  Claude Bouyssières devient maire de son Montrosier natal plutôt que de développer ailleurs une politique patrimoniale et touristique.
+date_divergence: '1990'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Dans les années 1960, Claude Bouyssières choisit de s’installer durablement dans son village natal de Montrosier et d’en devenir maire au lieu de mener principalement son action municipale et touristique à Puycelsi.
+notes_conception: >-
+  Transférer à Montrosier sa politique de restauration, de sentiers, de patrimoine et de tourisme rural.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: X
+  periode: La France des années 1990
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

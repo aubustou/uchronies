@@ -1,37 +1,32 @@
-{
-  "schema_version": 2,
-  "numero": "859",
-  "slug": "le-quatrieme-mandat-de-leon-lebreau-le-progres-gagne-a-meuzac",
-  "titre": "Le quatrième mandat de Léon Lebreau — « Le progrès gagne à Meuzac »",
-  "resume": "En 1977, après une campagne difficile, Léon Lebreau obtient un quatrième mandat jusqu’en 1983. SE, ancien FFL et plutôt du côté gaulliste, il continue une politique d’équipement plutôt qu’une carrière partisane.",
-  "date_divergence": "1977",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "En 1977, après dix-huit ans à la mairie de Meuzac, Léon Lebreau — maire sans étiquette, ancien Français libre et politiquement proche du gaullisme — obtient un quatrième mandat jusqu’en 1983, qu’il consacre notamment à l’installation de la pharmacie prévue, aux équipements du bourg et à la préparation de son futur désenclavement routier.",
-  "notes_conception": "Ne pas personnaliser excessivement la campagne adverse. Le cœur du scénario est la continuité d’une politique de « progrès » : services, lac de la Roche, foncier, voirie, de l'instauration d'un itinéraire Bis à la N20 le long de la D7B puis de la D901 (Corrèze), puis capacité de Meuzac à mieux profiter de l’arrivée ultérieure de l’A20 et de la présence de Minerva.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "VIII",
-    "periode": "Après-guerre, décolonisation et Ve République",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '859'
+slug: le-quatrieme-mandat-de-leon-lebreau-le-progres-gagne-a-meuzac
+titre: Le quatrième mandat de Léon Lebreau — « Le progrès gagne à Meuzac »
+resume: >-
+  En 1977, après une campagne difficile, Léon Lebreau obtient un quatrième mandat jusqu’en 1983. SE, ancien FFL et plutôt du côté gaulliste, il continue une politique d’équipement plutôt qu’une carrière partisane.
+date_divergence: '1977'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1977, après dix-huit ans à la mairie de Meuzac, Léon Lebreau — maire sans étiquette, ancien Français libre et politiquement proche du gaullisme — obtient un quatrième mandat jusqu’en 1983, qu’il consacre notamment à l’installation de la pharmacie prévue, aux équipements du bourg et à la préparation de son futur désenclavement routier.
+notes_conception: >-
+  Ne pas personnaliser excessivement la campagne adverse. Le cœur du scénario est la continuité d’une politique de « progrès » : services, lac de la Roche, foncier, voirie, de l'instauration d'un itinéraire Bis à la N20 le long de la D7B puis de la D901 (Corrèze), puis capacité de Meuzac à mieux profiter de l’arrivée ultérieure de l’A20 et de la présence de Minerva.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

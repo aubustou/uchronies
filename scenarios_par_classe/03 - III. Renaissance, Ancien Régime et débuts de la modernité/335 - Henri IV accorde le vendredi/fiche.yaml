@@ -1,37 +1,31 @@
-{
-  "schema_version": 2,
-  "numero": "335",
-  "slug": "henri-iv-accorde-le-vendredi",
-  "titre": "Henri IV accorde le vendredi",
-  "resume": "Les foires s’accompagnent d’un marché régulier privilégié.",
-  "date_divergence": "1600",
-  "precision_date": "annee",
-  "source_idee": {
-    "type": "originale",
-    "auteur": "moi"
-  },
-  "premisse_complete": "À la fin du XVIe siècle, Henri IV complète les foires accordées à Lubersac par un marché hebdomadaire bénéficiant de privilèges fiscaux sur le commerce du bétail.",
-  "notes_conception": "Accumuler pendant trois siècles les fonctions marchandes jusqu’à faire de Lubersac un grand centre bovin.",
-  "publication": {
-    "format": "premisse",
-    "statut": "a_developper",
-    "niveau_editorial": "atelier"
-  },
-  "classement": {
-    "classe": "III",
-    "periode": "Renaissance, Ancien Régime et débuts de la modernité",
-    "plausibilite": "historique",
-    "echelle": "locale",
-    "dominantes": [
-      "politique",
-      "institutionnelle"
-    ],
-    "tonalites": [
-      "ambigue"
-    ]
-  },
-  "relations": {
-    "variantes": [],
-    "scenarios_apparentes": []
-  }
-}
+schema_version: 2
+numero: '335'
+slug: henri-iv-accorde-le-vendredi
+titre: Henri IV accorde le vendredi
+resume: Les foires s’accompagnent d’un marché régulier privilégié.
+date_divergence: '1600'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À la fin du XVIe siècle, Henri IV complète les foires accordées à Lubersac par un marché hebdomadaire bénéficiant de privilèges fiscaux sur le commerce du bétail.
+notes_conception: >-
+  Accumuler pendant trois siècles les fonctions marchandes jusqu’à faire de Lubersac un grand centre bovin.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

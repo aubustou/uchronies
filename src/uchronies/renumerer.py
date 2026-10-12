@@ -7,16 +7,7 @@ import argparse
 import re
 from pathlib import Path
 
-import yaml
-
-from .site import SOURCE_DIR, lit_fiche, verifie_dossiers_sans_fiche
-
-
-def ecrit_fiche(dossier: Path, metadata: dict[str, object]) -> None:
-    """Réécrit une fiche plate en conservant toutes ses métadonnées."""
-    (dossier / "fiche.yaml").write_text(
-        yaml.safe_dump(metadata, allow_unicode=True, sort_keys=False, width=1000), encoding="utf-8", newline="\n"
-    )
+from .site import SOURCE_DIR, ecrit_fiche, lit_fiche, verifie_dossiers_sans_fiche
 
 
 def numero_pour_position(debut_plage: int, position: int) -> str:
