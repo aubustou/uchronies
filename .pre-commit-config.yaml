@@ -1,6 +1,11 @@
 minimum_pre_commit_version: "3.3.0"
 
 repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.16.8
+    hooks:
+      - id: ruff
+      - id: ruff-format
   - repo: local
     hooks:
       - id: verifier-fiches

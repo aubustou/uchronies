@@ -65,8 +65,9 @@ employé dans une autre classe, activez le hook versionné une fois :
 pre-commit install
 ```
 
-Le hook exécute `uchronies-verifier` sur l’ensemble du corpus. Lancez
-`pre-commit run --all-files` pour le vérifier manuellement.
+Les hooks lancent ruff (analyse et format) puis `uchronies-verifier` sur
+l’ensemble du corpus. Lancez `pre-commit run --all-files` pour les exécuter
+manuellement.
 
 ## Ce que produit le générateur
 

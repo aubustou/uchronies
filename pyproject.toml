@@ -13,7 +13,7 @@ dependencies = ["jsonschema>=4.23,<5", "Pillow>=10.4,<13", "PyYAML>=6.0,<7"]
 dev = [
   "pre-commit>=3.3,<5",
   "pytest>=8.3,<9",
-  "ruff>=0.12,<0.13",
+  "ruff>=0.16,<0.17",
 ]
 
 [project.scripts]
@@ -40,4 +40,4 @@ extend-exclude = ["public", "site_uchronies"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP"]
-ignore = ["E501", "UP038"]
+ignore = ["E501"]

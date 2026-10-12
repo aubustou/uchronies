@@ -17,6 +17,12 @@ quality:
 
 tests:
   stage: verify
+  # La plus ancienne version acceptée par `requires-python` et celle de l'image
+  # par défaut : une régression propre à l'une ou l'autre apparaît ici.
+  image: python:$PYTHON-alpine
+  parallel:
+    matrix:
+      - PYTHON: ["3.11", "3.13"]
   script:
     - python -m pytest
 
