@@ -1,4 +1,4 @@
-# Chute de l’URSS en 1991
+# L’URSS ne tombe pas en 1991
 
 ## Prologue — Le drapeau qui reste
 

@@ -11166,9 +11166,9 @@
       }
     },
     "09-910": {
-      "slug": "chute-de-lurss-en-1991",
-      "titre": "Chute de l’URSS en 1991",
-      "dossier": "scenarios_par_classe/09 - IX. La France des années 1980/910 - Chute de l’URSS en 1991",
+      "slug": "lurss-ne-tombe-pas-en-1991",
+      "titre": "L’URSS ne tombe pas en 1991",
+      "dossier": "scenarios_par_classe/09 - IX. La France des années 1980/910 - L’URSS ne tombe pas en 1991",
       "prompt": "Illustration peinte à la main pour une couverture de roman historique français : matière de peinture visible, touches de brosse, empâtements légers, grain de toile. Peinture narrative, non photographique. Cadrage vertical 2:3. Lumière naturelle motivée par une source identifiable dans la scène. Palette sourde à dominante froide, un seul accent chaud. Focale 35 mm, profondeur de champ modérée. Sujet principal lisible en silhouette à 180 px de large. décembre 1991, la place Rouge, à Moscou. un soldat du Kremlin hisse lentement le drapeau rouge soviétique sur le mât central. Au premier plan, bien visible et net : le drapeau rouge soviétique avec son marteau et sa faucille — c'est cet objet qui montre que cette histoire a divergé de la nôtre. Sujet principal : la silhouette d'un soldat en uniforme d'hiver tirant une corde, lisible d'un seul coup d'œil. La lumière vient de la lumière froide et diffuse d'un ciel d'hiver moscovite. Unique accent chaud : le rouge vif du tissu du drapeau. le drapeau rouge occupe une place centrale et dominante dans le cadre ; le soldat porte un manteau d'hiver militaire sombre et un bonnet fourré ; les façades du Kremlin et la cathédrale Saint-Basile apparaissent en arrière-plan ; l'atmosphère est marquée par la neige au sol et le froid hivernal ; la composition met en valeur la verticalité du mât et du drapeau. Étoffes d'un seul ton, maillots et uniformes vierges, papiers et façades nus, métal lisse et sans gravure. Aucun texte, aucune inscription, aucun logo, aucune signature.",
       "graine": 76922287096611,
       "modele": "qwen-image-2.1 / 30 pas",
