@@ -1,0 +1,12 @@
+schema_version: 1
+slug: hans-von-halban
+nom: Hans von Halban
+alias:
+  - Hans Halban
+fictif: false
+nom_de_tri: Halban, Hans von
+qualite: Physicien nucléaire français d’origine autrichienne
+naissance: '1908-01-24'
+mort: '1964-11-28'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hans_von_Halban

@@ -13,7 +13,7 @@ peuvent être vérifiées, une équipe reconnue et des accords qui portent sa si
 sait ce que cette industrie peut faire à une ville. Depuis trois ans, ses partenaires lui expliquent que cette
 connaissance ne suffit pas à lui donner une voix égale à la leur.
 
-Le lieu compte autant que la machine. Alger est une capitale provisoire, un port allié, une ville coloniale et le siège
+Le lieu compte autant que la machine. Alger a été une capitale provisoire, demeure un port allié, une ville coloniale et le siège
 d'une université dont les portes ne s'ouvrent pas de la même manière à tous ses habitants. Les chercheurs peuvent
 réclamer la liberté de la science dans un bâtiment où les gardiens vérifient des cartes d'identité inégales. Leur
 victoire matérielle n'abolit aucune de ces contradictions. Elle leur donne des moyens nouveaux pour les entretenir ou
@@ -38,7 +38,7 @@ Le cadre politique demeure également une contrainte. Le débarquement allié de
 
 À Bordeaux, l'effondrement militaire transforme chaque décision technique en décision politique. Raoul Dautry, ministre
 de l'Armement du gouvernement qui s'achève, connaît la valeur du travail entrepris au Collège de France. Jacques Allier
-a participé à l'acquisition du stock norvégien. Les savants disposent d'environ 185 kilogrammes d'eau lourde,
+a participé à l'acquisition du stock norvégien. Les savants disposent d'environ 185 litres d'eau lourde,
 conditionnés pour être transportés, et de dossiers qui décrivent des expériences encore très éloignées d'une
 installation industrielle.
 
@@ -65,11 +65,12 @@ les dossiers et le noyau expérimental reçoivent des ordres de transport vers l
 simple : le laboratoire doit rester une institution française capable de coopérer, plutôt qu'un ensemble d'individus
 absorbés par une institution britannique.
 
-Dautry fait préparer les documents avant de perdre son ministère. Ces papiers autorisent une évacuation de matériel
-public ; ils ne promettent ni crédit durable ni protection contre le futur régime. Le 18 juin, au port de Bordeaux,
-l'équipe renonce à la solution britannique suivie dans l'histoire réelle et embarque dans un convoi marchand destiné à
-l'Afrique du Nord. L'arrivée à Alger intervient le 22 juin, après une traversée encombrée d'attentes et d'ordres
-contradictoires.
+Dautry accepte et fait modifier l'ordre de mission qui, dans l'histoire réelle, envoie Halban et Kowarski vers Londres.
+Dans cette branche, il couvre le départ du groupe avec les bidons, vers Alger. Ces papiers autorisent une évacuation de
+matériel public ; ils ne promettent ni crédit durable ni protection contre le futur régime. Le 18 juin, au port de
+Bordeaux, l'équipe renonce au *Broompark* et obtient des places sur un cargo français intégré au flot des évacuations
+vers l'Afrique du Nord. Elle arrive à Alger à la fin du mois, après l'armistice, avec des caisses incomplètes et des
+ordres contradictoires.
 
 Joliot, Halban et Kowarski forment le noyau du départ. Deux collaborateurs techniques du Collège les accompagnent : un
 préparateur et un mécanicien, personnages fictifs désignés ici par leurs fonctions. Des copies des brevets, des cahiers,
@@ -168,33 +169,37 @@ un bombardier. Le conflit porte autant sur les droits futurs que sur les mesures
 qu'une coopération scientifique peut effacer les institutions qui l'ont rendue possible.
 
 À la fin de 1941, une liaison discrète avec la France libre se stabilise. Les représentants de de Gaulle peuvent
-financer des déplacements et garantir que les résultats transmis ne constituent pas un acte de collaboration avec Vichy.
-Ils ne commandent toujours pas Alger. Le laboratoire reste physiquement sous une administration hostile et politiquement
-relié à Londres : deux positions qu'aucun drapeau accroché au mur ne peut réconcilier.
+financer des courriers, des copies et quelques déplacements, et garantir que les résultats transmis ne constituent pas
+un acte de collaboration avec Vichy. Ils ne commandent toujours pas Alger. Le laboratoire reste physiquement sous une
+administration hostile et politiquement relié à Londres : deux positions qu'aucun drapeau accroché au mur ne peut
+réconcilier.
 
 ## Le rapport de 1942
 
-Au printemps 1942, Halban obtient de quitter l'Algérie par un itinéraire civil vers le Maroc, puis un passage organisé
-jusqu'en Grande-Bretagne. Il emporte des copies, quelques échantillons et des résultats de mesures. Le départ se
-présente localement comme une mission scientifique. Il ne transporte pas le stock entier ; Joliot veut éviter que
-l'équipe restée à Alger ne devienne une coquille vide.
+Au printemps 1942, Halban ne peut pas quitter librement l'Algérie vichyste pour Londres. Les résultats partent par
+fragments : copies microphotographiées, courriers commerciaux, notes chiffrées dont les destinataires connaissent déjà
+la structure. Le groupe ne transmet ni le stock entier ni un plan d'arme. Joliot refuse que l'équipe restée à Alger
+devienne une coquille vide, et les Britanniques refusent de faire passer pour une information publique ce qui relève du
+projet Tube Alloys.
 
-Les services britanniques vérifient les documents et interrogent longuement leur auteur. La relation scientifique
-s'élargit ensuite aux travaux sur les piles et au projet de laboratoire au Canada. Halban découvre la différence entre
-être nécessaire à une réunion et être autorisé à lire tout son dossier. On lui demande ses connaissances sur la
-modération ; on ne lui ouvre pas pour autant les plans des installations américaines.
+Les services britanniques vérifient les documents et interrogent leurs correspondants. La relation scientifique
+s'élargit aux travaux sur les piles et au projet de laboratoire au Canada. Halban découvre, à distance, la différence
+entre être nécessaire à une réunion et être autorisé à lire tout son dossier. Ses correspondants demandent ses
+connaissances sur la modération ; ils ne lui ouvrent pas pour autant les plans des installations américaines.
 
 Le 17 juillet 1942, dans cette branche, de Gaulle reçoit à Londres une note préparée à partir des informations
 autorisées par les Britanniques et des évaluations françaises. Elle ne décrit aucun dispositif construit. Elle établit
 qu'une guerre industrielle peut déboucher sur une arme dont une seule explosion détruit une grande partie d'une ville.
-Le général exige une seconde explication orale, sans métaphore et sans promesse de délai certain.
+Le général exige une seconde explication orale, sans métaphore et sans promesse de délai certain. Celle-ci doit attendre
+que le débarquement allié en Afrique du Nord ouvre une route officielle.
 
 ### La carte sans objectif
 
-Halban parle de quantité de matière, de rendement inconnu et d'effort d'usine. De Gaulle demande si les Allemands
-peuvent réussir les premiers, si les Américains décideront seuls, et si une France dépourvue de cette capacité restera
-une grande puissance. À la dernière question, le physicien ne peut fournir aucune courbe. Il répond que la France
-possède encore des hommes capables de comprendre les choix que d'autres feront.
+En décembre, Halban rejoint Londres depuis Alger par une liaison alliée établie après Torch. Il parle de quantité de
+matière, de rendement inconnu et d'effort d'usine. De Gaulle demande si les Allemands peuvent réussir les premiers, si
+les Américains décideront seuls, et si une France dépourvue de cette capacité restera une grande puissance. À la dernière
+question, le physicien ne peut fournir aucune courbe. Il répond que la France possède encore des hommes capables de
+comprendre les choix que d'autres feront.
 
 De Gaulle ordonne alors qu'une position française soit consignée : participation aux recherches communes, conservation
 des droits scientifiques et consultation avant l'emploi de l'arme. Il souhaite un consentement français, mais distingue
@@ -430,8 +435,8 @@ pouvoir.
 
 Le 18 octobre 1945, le petit assemblage des hauteurs d'Alger atteint la criticité sous contrôle, à une puissance de
 l'ordre du watt. La date est inventée pour cette branche. Elle suit la mise en service réelle de ZEEP au Canada, le 5
-septembre, dont le programme algérois utilise les enseignements communicables. Alger ne devance pas Chicago et n'invente
-pas une voie indépendante par manque de moyens.
+septembre, et repose sur des années d'échanges franco-canadiens autorisés, non sur la copie en quelques semaines d'un
+réacteur canadien. Alger ne devance pas Chicago et n'invente pas une voie indépendante par manque de moyens.
 
 L'équipe donne à l'installation le nom d'Alger I. Le dossier technique prévoit une charge de quelques tonnes d'uranium
 naturel sous forme préparée et plusieurs tonnes d'eau lourde. Les valeurs définitives sont fixées par les essais, sans
@@ -447,9 +452,9 @@ française perdrait son sens si elle exigeait d'effacer ceux qui l'ont rendue ma
 
 L'organisation nationale prend, comme dans l'histoire réelle, la forme d'un Commissariat à l'énergie atomique.
 L'ordonnance d'octobre 1945 lui donne, dans cette branche, une implantation algéroise déjà active et une obligation de
-développer les moyens métropolitains. Dautry porte l'administration générale, Joliot la responsabilité scientifique. Les
-modalités diffèrent parce que l'État hérite d'un appareil, de salariés et de dettes techniques, plutôt que d'un
-programme entièrement à construire.
+développer les moyens métropolitains. Dautry porte l'administration générale ; Joliot, nommé haut-commissaire au début
+de 1946, la responsabilité scientifique et technique. Les modalités diffèrent parce que l'État hérite d'un appareil, de
+salariés et de dettes techniques, plutôt que d'un programme entièrement à construire.
 
 Paris devient le siège des décisions ; Alger conserve l'expérimentation sur l'eau lourde et la formation initiale des
 opérateurs. Des implantations en région parisienne sont préparées pour accueillir des équipes nouvelles. Cette
@@ -464,10 +469,11 @@ jusqu'à ce que Sautel obtienne pour lui un concours pratique adapté au métier
 
 ## La coupure de 1946
 
-La législation américaine de 1946 restreint les échanges atomiques. Les engagements de guerre n'ouvrent pas
-automatiquement les dossiers classifiés de l'après-guerre. Les Français conservent les connaissances acquises et les
-droits définis sur certaines fournitures, mais perdent des accès et des perspectives. Le stock d'eau lourde présent à
-Alger doit faire l'objet d'une régularisation spécifique, négociée avec les gouvernements qui l'ont fourni.
+L'Atomic Energy Act américain est adopté en 1946 et entre en application le 1er janvier 1947 : les échanges atomiques
+se ferment. Les engagements de guerre n'ouvrent pas automatiquement les dossiers classifiés de l'après-guerre. Les
+Français conservent les connaissances acquises et les droits définis sur certaines fournitures, mais perdent des accès et
+des perspectives. Le stock d'eau lourde présent à Alger doit faire l'objet d'une régularisation spécifique, négociée avec
+les gouvernements qui l'ont fourni.
 
 Le laboratoire n'est pas démonté : une installation de recherche à faible puissance peut survivre à la rupture du
 partage militaire. Les pièces de rechange, les visites et les échanges de données deviennent néanmoins plus difficiles.
@@ -540,10 +546,11 @@ pour défendre une orientation collective. Les responsables de l'État craignent
 recherchant des moyens de sortir de leur dépendance envers Washington. Chacun invoque l'indépendance, et chacun dessine
 une autorité différente sur le laboratoire.
 
-En 1950, Joliot quitte la direction scientifique du commissariat après un conflit ouvert sur les finalités militaires et
-les garanties demandées aux personnels. L'éviction reste proche de celle de l'histoire réelle, mais elle affecte ici un
-fondateur dont la pile fonctionne depuis cinq ans. Le gouvernement protège le programme en séparant l'institution de son
-premier visage. Alger conserve son nom sur une plaque et lui retire le pouvoir de signer les décisions.
+En avril 1950, Joliot est écarté de la direction scientifique du commissariat après un conflit ouvert sur les finalités
+militaires et les garanties demandées aux personnels. L'éviction reste proche de celle de l'histoire réelle, mais elle
+affecte ici un fondateur dont la pile fonctionne depuis cinq ans. Le gouvernement protège le programme en séparant
+l'institution de son premier visage. Alger conserve son nom sur une plaque et lui retire le pouvoir de signer les
+décisions.
 
 # IX. 1950-1954 — L'avance que l'on ne peut pas convertir directement
 
@@ -680,8 +687,8 @@ dix-huit ans de continuité depuis Bordeaux. Cette continuité est réelle pour 
 savoirs ; elle est trompeuse lorsqu'elle efface les hésitations, les apports alliés et les changements de finalité. Le
 récit officiel comprime les budgets successifs en une seule volonté nationale.
 
-La première explosion française intervient le 13 février 1960 à Reggane, comme dans l'histoire réelle. La branche ne
-gagne pas automatiquement plusieurs années sur ce jalon. Elle avance la formation expérimentale et la consolidation
+La première explosion française, Gerboise bleue, intervient le 13 février 1960 à Reggane, comme dans l'histoire réelle.
+La branche ne gagne pas automatiquement plusieurs années sur ce jalon. Elle avance la formation expérimentale et la consolidation
 institutionnelle, mais les installations de production, les arbitrages politiques et la mise au point d'une arme
 imposent leurs propres délais. Une pile précoce peut élargir les choix sans accélérer de la même manière tous les
 calendriers.
@@ -829,8 +836,9 @@ transformer en service, sans laisser la célébrité atomique dicter toutes ses 
 
 ## Armée, territoire et contradictions ouvertes
 
-La France prépare ses vecteurs et poursuit ses essais. L'arme augmente son autonomie déclarée, mais ne lui permet pas de
-gouverner Alger. L'armée sort de la guerre avec des fractures qui touchent les fidélités, les méthodes et les rapports
+La France prépare ses vecteurs et poursuit, au Sahara, des essais souterrains autorisés pour un temps par les accords
+d'Évian. L'arme augmente son autonomie déclarée, mais ne lui permet pas de gouverner Alger. L'armée sort de la guerre
+avec des fractures qui touchent les fidélités, les méthodes et les rapports
 au pouvoir civil. Les atomiciens n'ont aucune formule pour les réparer. Les ingénieurs peuvent sécuriser une
 installation ; ils ne peuvent pas sécuriser à eux seuls une transition politique.
 
