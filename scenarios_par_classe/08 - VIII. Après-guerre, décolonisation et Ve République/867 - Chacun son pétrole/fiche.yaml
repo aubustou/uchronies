@@ -1,0 +1,89 @@
+schema_version: 2
+numero: "867"
+slug: chacun-son-petrole
+titre: Chacun son pétrole
+resume: En 1959, les fondateurs potentiels de l’OPEP renoncent à bâtir une organisation permanente des exportateurs. Le pétrole demeure une arme économique, mais producteurs, compagnies et alliances régionales ne parviennent jamais à en faire un instrument collectif mondial.
+date_divergence: "1959"
+precision_date: annee
+lieux_divergence:
+  - nom: Le Caire, Égypte
+    latitude: 30.0444
+    longitude: 31.2357
+entites:
+  personnages_libres:
+    - Juan Pablo Pérez Alfonzo
+    - Abdullah al-Tariki
+    - Mouammar Kadhafi
+  organisations:
+    - Organisation des pays exportateurs de pétrole
+    - Organisation des pays arabes exportateurs de pétrole
+    - Agence internationale de l’énergie
+    - Sept Sœurs
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1959, lors du premier Congrès arabe du pétrole au Caire, le ministre
+  vénézuélien Juan Pablo Pérez Alfonzo et le responsable pétrolier saoudien
+  Abdullah al-Tariki ne conçoivent pas le principe d’une organisation permanente
+  réunissant les États exportateurs de pétrole pour coordonner leurs politiques
+  de production et de prix. Malgré les réductions unilatérales des prix
+  pratiquées par les grandes compagnies pétrolières internationales en 1959 et
+  1960, l’Iran, l’Irak, le Koweït, l’Arabie saoudite et le Venezuela poursuivent
+  des négociations séparées avec ces compagnies.
+
+  L’Organisation des pays exportateurs de pétrole, historiquement fondée à
+  Bagdad en septembre 1960, ne voit pas le jour, et aucun organisme mondial
+  équivalent ne prend sa place. Les États restent toutefois libres de bâtir des
+  ententes régionales et des alliances ponctuelles : le pétrole demeure une arme
+  économique, mais personne ne parvient à en faire un instrument collectif
+  mondial.
+notes_conception: >-
+  L’absence d’OPEP ne signifie jamais l’absence de conflits pétroliers. Les Sept
+  Sœurs conservent plus longtemps leur pouvoir de négociation face à des
+  gouvernements isolés, mais cette domination peut aussi hâter les nationalisations.
+  L’exemple de la Libye de Kadhafi en 1970 est essentiel : en diminuant seule sa
+  production et en mettant les compagnies en concurrence, elle peut arracher des
+  concessions sans cartel efficace. Il faut donc suivre séparément les finances,
+  les budgets militaires, les investissements industriels, les politiques sociales
+  et l’influence internationale de l’Arabie saoudite, de l’Iran, de l’Irak, du
+  Venezuela, du Nigeria et de la Libye.
+
+  Le choc de 1973 n’est pas automatiquement supprimé. L’OPEP et l’Organisation
+  des pays arabes exportateurs de pétrole sont deux organismes différents : cette
+  dernière, fondée en 1968, peut toujours organiser les réductions de production
+  et l’embargo d’octobre 1973. L’absence de coordination mondiale modifie cependant
+  l’amplitude du choc et le rapport de force qui l’entoure. L’Agence internationale
+  de l’énergie, historiquement née de la crise de 1974, peut apparaître plus tard,
+  sous une autre forme, ou manquer complètement.
+
+  Deux trajectoires opposées doivent rester plausibles. La concurrence entre
+  exportateurs peut maintenir un pétrole durablement moins cher, accroître la
+  dépendance des économies industrialisées, réduire les capitaux accumulés par les
+  producteurs et retarder la mer du Nord, les économies de carburant ou les
+  énergies alternatives. À l’inverse, l’absence de stabilisation commune peut
+  multiplier nationalisations, ruptures de contrats et interruptions de production,
+  rendant les prix plus volatils et les conflits politiques plus déterminants. La
+  fécondité centrale de la branche est l’absence de solidarité pétrolière durable
+  entre le Venezuela et les monarchies du Golfe, avec ses effets sur la diplomatie
+  des matières premières, les relations entre pays du Sud et les futurs cartels de
+  ressources.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - economique
+    - politique
+    - infrastructurelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

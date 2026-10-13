@@ -1,0 +1,45 @@
+schema_version: 2
+numero: "362"
+slug: les-roses-de-minden
+titre: Les roses de Minden
+resume: Le 1er août 1759, les Français de Contades et de Broglie battent à Minden l’armée anglo-hanovrienne. La menace sur Hanovre contraint Londres à reconsidérer le poids de son théâtre continental, sans assurer pour autant une victoire française mondiale.
+date_divergence: "1759-08-01"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 1er août 1759, à Minden en Westphalie, pendant la guerre de Sept Ans, les
+  troupes françaises du maréchal de Contades, mieux coordonnées avec celles du
+  duc de Broglie, défont l’armée anglo-hanovrienne et allemande commandée par
+  Ferdinand de Brunswick. La défaite des forces protégeant l’électorat de Hanovre
+  permet à la France de reprendre l’offensive contre les possessions allemandes de
+  Georges II, roi de Grande-Bretagne et électeur de Hanovre.
+notes_conception: >-
+  Dans l’histoire réelle, l’infanterie britannique et hanovrienne remporte une
+  victoire remarquable sur la cavalerie française, malgré une attaque prématurée
+  née d’un malentendu dans la transmission des ordres. Explorer les conséquences
+  possibles de la perte du Hanovre pour la monarchie britannique, l’opinion
+  parlementaire, le financement de la guerre et les rapports entre Londres et
+  Berlin. Cette divergence n’implique ni défaite maritime britannique ni victoire
+  française au Canada, mais elle peut obliger Londres à consacrer davantage de
+  moyens au théâtre européen.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - economique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,44 @@
+schema_version: 2
+numero: "869"
+slug: le-synthetiseur-ne-possede-pas-de-clavier
+titre: Le synthétiseur ne possède pas de clavier
+resume: En 1964, Robert Moog et Herbert Deutsch lancent un synthétiseur modulaire sans clavier, conçu pour explorer directement fréquences et timbres. L’interface de l’instrument oriente durablement les musiques électroniques loin du piano.
+date_divergence: "1964"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1964, à Trumansburg, dans l’État de New York, l’ingénieur Robert Moog et le
+  compositeur Herbert Deutsch décident de renoncer au clavier traditionnel de
+  piano pour commander le synthétiseur modulaire qu’ils mettent au point. Ils
+  adoptent des interfaces tactiles, des séquenceurs et des commandes électriques
+  permettant de manipuler directement les fréquences et les timbres, une
+  philosophie proche de celle que développe indépendamment Donald Buchla en
+  Californie. Les premiers synthétiseurs commerciaux américains se construisent
+  ainsi autour de l’exploration sonore plutôt que de la reproduction des
+  techniques instrumentales classiques.
+notes_conception: >-
+  Que devient la musique électronique si ses premiers instruments ne permettent
+  pas spontanément de jouer une mélodie au clavier ? Examiner Wendy Carlos, le
+  rock progressif, le disco, les musiques de film et la formation des musiciens.
+  La technologie ne disparaît pas : son interface oriente ses usages et les
+  compétences valorisées.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,44 @@
+schema_version: 2
+numero: "870"
+slug: le-hip-hop-nait-ailleurs-qu-au-bronx
+titre: Le hip-hop naît ailleurs qu’au Bronx
+resume: En novembre 1967, la famille de Clive Campbell s’installe à Toronto plutôt que dans le Bronx. DJ Kool Herc y transporte les pratiques des sound systems jamaïcains, tandis que les innovations du Bronx prennent une autre trajectoire.
+date_divergence: "1967-11"
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En novembre 1967, Nettie Campbell quitte Kingston, en Jamaïque, avec sa famille
+  pour s’installer à Toronto, au Canada, plutôt que dans le Bronx à New York. Son
+  fils Clive Campbell, futur DJ Kool Herc, grandit dans la communauté jamaïcaine de
+  Toronto et y introduit les techniques de sonorisation et d’animation musicale
+  héritées des sound systems de Kingston. La fête organisée historiquement avec sa
+  sœur Cindy au 1520 Sedgwick Avenue, dans le Bronx, le 11 août 1973, n’a jamais
+  lieu. Les pratiques musicales du hip-hop se développent dès lors dans un contexte
+  différent, sans ce foyer new-yorkais particulier de rencontre entre funk, soul,
+  culture jamaïcaine et danse de rue.
+notes_conception: >-
+  Explorer deux histoires parallèles : la formation éventuelle d’un hip-hop
+  canadien précoce et les innovations qui continuent d’apparaître dans le Bronx
+  autour d’autres DJ. Ne pas faire de Kool Herc l’inventeur solitaire d’une culture
+  collective. Le déplacement géographique doit créer une combinaison musicale et
+  sociale différente, non simplement faire disparaître le rap.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - sociale
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

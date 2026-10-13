@@ -1,0 +1,43 @@
+schema_version: 2
+numero: "453"
+slug: un-monde-sans-saxophone
+titre: Un monde sans saxophone
+resume: En 1846, la France écarte le saxophone des formations militaires. Privé de commandes publiques, Adolphe Sax abandonne peu à peu l’instrument, qui reste une curiosité et ne devient jamais une voix centrale du jazz.
+date_divergence: "1846"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1846, à Paris, le gouvernement français refuse d’intégrer le saxophone,
+  récemment inventé par le facteur d’instruments belge Adolphe Sax, aux
+  formations musicales militaires. Privé des commandes publiques nécessaires au
+  développement commercial de son nouvel instrument, Sax renonce progressivement
+  à sa fabrication, malgré le dépôt de son brevet. Le saxophone demeure une
+  curiosité expérimentale au lieu de s’imposer dans les orchestres d’harmonie,
+  ce qui prive les musiciens de jazz du XXe siècle de l’un de leurs futurs
+  instruments emblématiques.
+notes_conception: >-
+  Quelle place la clarinette, le cornet, le trombone et la guitare électrique
+  prennent-ils dans un jazz sans saxophone ? Examiner aussi les orchestres
+  militaires, les harmonies municipales et les conservatoires. La diffusion du
+  saxophone historique est passée par les formations instrumentales avant son
+  adoption massive par le jazz : c’est cette chaîne sociale qu’il faut défaire.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - culturelle
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

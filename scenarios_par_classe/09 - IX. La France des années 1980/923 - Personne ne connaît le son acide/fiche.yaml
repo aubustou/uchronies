@@ -1,0 +1,43 @@
+schema_version: 2
+numero: "923"
+slug: personne-ne-connait-le-son-acide
+titre: Personne ne connaît le son acide
+resume: En 1981, Roland renonce à produire en série la TB-303. Les producteurs de Chicago ne peuvent transformer ses machines bradées en instrument d’acid house, et les musiques électroniques de danse évoluent sans ce timbre devenu emblématique.
+date_divergence: "1981"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1981, au Japon, la société Roland abandonne la commercialisation de son
+  synthétiseur de basse TB-303 après des essais jugés peu convaincants par les
+  guitaristes auxquels l’instrument était initialement destiné. Aucun stock
+  important n’est produit ni distribué. Au milieu des années 1980, les producteurs
+  de house de Chicago, notamment les futurs membres du groupe Phuture, ne peuvent
+  donc pas récupérer à bas prix les TB-303 dont les sonorités caractéristiques
+  contribuèrent historiquement à l’apparition de l’acid house. La musique
+  électronique de danse évolue sans cette famille particulière de timbres.
+notes_conception: >-
+  Le paradoxe central est qu’un échec commercial a rendu possible une révolution
+  musicale. Analyser le marché de l’occasion, le détournement d’instruments et la
+  circulation de machines bon marché dans les communautés musicales. Explorer les
+  alternatives techniques disponibles à Chicago et l’évolution ultérieure des
+  raves européennes.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IX
+  periode: La France des années 1980
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - economique
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

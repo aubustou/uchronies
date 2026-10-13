@@ -1,0 +1,104 @@
+schema_version: 2
+numero: "1386"
+slug: deus-vult-2-0
+titre: Deus vult 2.0
+resume: En novembre 2026, Léon XIV appelle à une croisade pacifique contre les monopoles de la Silicon Valley. Ce choix de vocabulaire libère pourtant une mobilisation antisémite que le Saint-Siège ne parvient plus à contrôler et qui se retourne contre le pape.
+date_divergence: "2026-11"
+precision_date: mois
+lieux_divergence:
+  - nom: Rome, Italie
+    latitude: 41.9028
+    longitude: 12.4964
+entites:
+  personnages:
+    - leon-xiv
+  organisations:
+    - Saint-Siège
+    - Église catholique
+    - Silicon Valley
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En novembre 2026, à Rome, le pape Léon XIV proclame une croisade mondiale
+  contre les grandes entreprises technologiques de la Silicon Valley, accusées de
+  concentrer un pouvoir démesuré sur l’économie, l’information et l’avenir de
+  l’humanité. Explicitement pacifique, cette croisade appelle les catholiques à
+  boycotter les monopoles numériques et à construire des infrastructures
+  alternatives. Mais le recours au vocabulaire médiéval déclenche une mobilisation
+  qui échappe progressivement au Saint-Siège : des mouvements extrémistes
+  transforment les origines juives de certains dirigeants en prétexte à la fausse
+  théorie d’une domination juive mondiale, provoquant une résurgence de
+  l’antisémitisme et une crise majeure de l’autorité pontificale.
+notes_conception: >-
+  La croisade ne doit jamais être une guerre sainte : le pape mobilise l’autorité
+  morale de l’Église contre la concentration du pouvoir technologique, la
+  surveillance numérique, les monopoles de l’intelligence artificielle et les
+  ambitions transhumanistes, sans vouloir ni persécution ni coercition religieuse.
+  La divergence réside dans l’emploi officiel et réfléchi du mot « croisade », dont
+  l’héritage transforme une critique sociale et philosophique en mobilisation
+  religieuse universelle.
+
+  Explorer la force et les contradictions du réseau mondial catholique : paroisses,
+  diocèses, universités, écoles, hôpitaux, associations caritatives, institutions
+  financières et centaines de millions de fidèles peuvent organiser des boycotts,
+  financer des technologies alternatives et constituer un écosystème numérique
+  catholique. Mais la mobilisation dépend largement des plateformes qu’elle vise,
+  et rencontre les résistances d’institutions et de fidèles qui y travaillent.
+
+  La résurgence antisémite est la tragédie centrale du scénario. Une critique
+  légitime des monopoles économiques est détournée vers de vieux mythes antisémites
+  sur le contrôle de la finance, de l’information et du monde. Le parallèle avec
+  les massacres de communautés juives de Rhénanie en 1096 doit rappeler la gravité
+  historique du symbole sans assimiler les circonstances. Suivre les étapes de la
+  radicalisation : détournement des signes religieux, propagande en ligne,
+  boucs émissaires, intimidation, violences et groupes prétendant incarner la
+  véritable croisade. La distinction entre critique économique, mobilisation
+  catholique et mensonge antisémite doit rester nette à chaque étape.
+
+  Depuis Nostra aetate en 1965, l’Église condamne explicitement l’antisémitisme.
+  Léon XIV dénonce donc les persécutions et rappelle les limites de son appel,
+  provoquant une rupture avec des groupes radicaux qui l’accusent d’avoir trahi sa
+  propre croisade. Prédicateurs dissidents, milices autoproclamées, mouvements
+  schismatiques et figures charismatiques contestent Rome. Le Saint-Siège découvre
+  qu’il peut lancer une mobilisation mondiale sans disposer des moyens de la
+  contrôler.
+
+  Les entreprises et les États ne doivent pas former des blocs homogènes : certains
+  dirigeants cherchent un compromis avec le Vatican, d’autres refusent son
+  intervention ; les États-Unis doivent arbitrer la liberté religieuse, leurs
+  relations avec le Saint-Siège et les divisions entre catholiques américains et
+  européens. La crise peut rapprocher catholiques, écologistes, altermondialistes,
+  critiques du capitalisme numérique et adversaires du transhumanisme, ou les
+  séparer sous l’effet des violences.
+
+  Enfin, le conflit est philosophique autant qu’économique : dignité humaine,
+  progrès, liberté, intelligence, interfaces cerveau-machine, transhumanisme et
+  immortalité numérique deviennent des objets théologiques. Les entreprises peuvent
+  y opposer leurs propres conceptions de l’homme, voire de nouvelles spiritualités.
+  Ne pas imposer de dénouement : transformation de l’économie numérique, schisme,
+  crise diplomatique, vague de violences ou épuisement du mouvement doivent rester
+  possibles. La question directrice est la suivante : une autorité spirituelle
+  peut-elle ressusciter un symbole historique sans ressusciter les violences et les
+  conflits d’interprétation qui lui sont associés ?
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - politique
+    - economique
+    - scientifique
+    - religieuse
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,67 @@
+schema_version: 2
+numero: "1534"
+slug: les-lois-de-newton
+titre: Les lois de Newton
+resume: En 1665, Isaac Newton découvre qu’il peut modifier une loi fondamentale de la physique une fois par an. Ses corrections prudentes font des Principia le code d’un univers que l’humanité héritera, en 1727, sans savoir quelles règles sont naturelles et lesquelles sont newtoniennes.
+date_divergence: "1665"
+precision_date: annee
+lieux_divergence:
+  - nom: Woolsthorpe Manor, Lincolnshire, Angleterre
+    latitude: 52.8083
+    longitude: -0.6311
+entites:
+  personnages_libres:
+    - Isaac Newton
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1665, alors qu’il a quitté l’université de Cambridge pendant la grande
+  peste de Londres, Isaac Newton découvre qu’il possède depuis sa naissance une
+  faculté surnaturelle : une fois par année de vie, il peut modifier à volonté
+  une loi fondamentale de la physique. Chaque modification s’applique
+  immédiatement à l’ensemble de l’univers, sans effet rétroactif, et demeure en
+  vigueur jusqu’à une éventuelle nouvelle intervention. Newton entreprend
+  d’étudier méthodiquement ce pouvoir, convaincu que Dieu lui a confié la
+  possibilité de perfectionner la Création.
+notes_conception: >-
+  Le fantastique doit être pris au pied de la lettre : Newton ne découvre plus
+  seulement les lois de la physique, il peut les promulguer. Il commence pourtant
+  par des corrections infinitésimales, car il ne peut prévoir toutes les
+  conséquences d’une intervention dans une constante fondamentale. Un changement
+  minuscule peut produire des effets astronomiques, il ne dispose que d’une
+  intervention annuelle et n’est pas exempté de ses conséquences ; une erreur ne
+  peut être réparée avant l’année suivante. Il faut éviter d’en faire un magicien
+  omnipotent : sa compréhension reste celle d’un homme du XVIIe siècle, avec ses
+  convictions religieuses, ses rivalités, ses obsessions et ses erreurs.
+
+  La physique expérimentale devient une science par périodes : les expériences
+  sont reproductibles entre deux interventions de Newton, puis certains phénomènes
+  contredisent des mesures antérieures. Les Principia de 1687 peuvent ainsi devenir
+  le véritable code législatif de l’univers, présenté comme la découverte de règles
+  que Newton a lui-même imposées. Son alchimie et sa théologie doivent compter : il
+  voit la matière, les mathématiques et les Écritures comme les expressions d’une
+  même volonté divine. À sa mort en 1727, ses lois subsistent et l’humanité hérite
+  d’un univers dont les propriétés fondamentales résultent en partie des décisions
+  d’un théologien anglais. Deux siècles plus tard, Einstein peut découvrir non les
+  lois profondes de l’univers, mais les imperfections des corrections de Newton.
+  La question finale demeure : l’univers est-il devenu plus rationnel qu’à la
+  naissance de Newton, ou seulement plus newtonien ?
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: cosmique
+  dominantes:
+    - scientifique
+    - religieuse
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

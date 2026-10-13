@@ -1,0 +1,90 @@
+schema_version: 2
+numero: "1227"
+slug: le-berger-de-la-republique
+titre: Le berger de la République
+resume: En novembre 2018, Jean Lassalle devient le porte-parole des Gilets jaunes sans les absorber. La fédération électorale née des ronds-points le porte à l’Élysée face à Marine Le Pen, mais doit ensuite gouverner la Ve République qu’elle voulait contourner.
+date_divergence: "2018-11"
+precision_date: mois
+lieux_divergence:
+  - nom: Palais-Bourbon, Paris, France
+    latitude: 48.8623
+    longitude: 2.3182
+entites:
+  personnages:
+    - marine-le-pen
+  personnages_libres:
+    - Jean Lassalle
+  organisations:
+    - Gilets jaunes
+    - Résistons !
+    - Assemblée nationale
+    - Rassemblement national
+    - Organisation du traité de l’Atlantique nord
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En novembre 2018, en France, le député béarnais Jean Lassalle manifeste son
+  soutien aux Gilets jaunes en portant leur gilet à l’Assemblée nationale.
+  Contrairement à l’histoire réelle, plusieurs coordinations régionales du
+  mouvement, jusque-là réticentes à toute représentation politique, décident
+  de faire de Lassalle leur porte-parole national. Autour de son parti
+  Résistons ! se constitue progressivement une fédération de collectifs
+  citoyens, de militants des Gilets jaunes et d’élus locaux, qui transforme la
+  contestation sociale en mouvement électoral.
+
+  Après plusieurs succès locaux, cette coalition permet à Jean Lassalle de se
+  qualifier pour le second tour de l’élection présidentielle française de 2022
+  face à Marine Le Pen, puis de remporter la présidence de la République le
+  24 avril 2022.
+notes_conception: >-
+  De 2018 à 2019, Lassalle sert d’intermédiaire entre les manifestants et les
+  institutions sans prétendre les diriger : des assemblées locales et des
+  responsables élus transforment progressivement les coordinations informelles
+  en organisation électorale. En 2020 et 2021, ses listes gagnent des positions
+  municipales, départementales et régionales ; la coalition déborde la ruralité
+  pour atteindre les petites villes, les périphéries métropolitaines et les
+  territoires désindustrialisés. Au début de 2022, elle capte des électeurs du
+  RN, de la gauche protestataire, de la droite et de l’abstention, ce qui exige
+  l’effondrement partiel des candidatures concurrentes pour dépasser 20 % des
+  voix. Au second tour, la coalition s’élargit encore contre Marine Le Pen.
+
+  L’accession au pouvoir ne doit pas transformer artificiellement Jean Lassalle
+  en technocrate, en stratège omniscient ou en démagogue calculateur. Sa
+  présidence garde les qualités de proximité, de sincérité et d’indépendance
+  qui l’ont portée, mais aussi l’imprécision programmatique, la personnalisation
+  du pouvoir, les difficultés à arbitrer et la dépendance à des collaborateurs
+  expérimentés. La proposition de référendum d’initiative citoyenne se heurte
+  aux réformes constitutionnelles et aux compromis parlementaires qu’elle
+  impose.
+
+  La coalition des incompatibles doit décider des impôts, de l’immigration, de
+  l’environnement et de la redistribution. Trois mois après l’invasion russe de
+  l’Ukraine, alors que la France préside le Conseil de l’Union européenne,
+  Lassalle doit concilier son souverainisme, sa volonté de préparer un
+  désengagement de l’OTAN et les engagements européens de la France. En juin
+  2022, une majorité présidentielle incertaine peut l’obliger à choisir un
+  Premier ministre capable de négocier avec les partis qu’il a été élu pour
+  contourner. La question centrale devient donc : la Ve République peut-elle
+  absorber un président qui incarne le refus de son propre fonctionnement ? Son
+  plus grand succès pourrait être de décentraliser le pouvoir au point de rendre
+  sa fonction moins importante.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XII
+  periode: La France des années 2010
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

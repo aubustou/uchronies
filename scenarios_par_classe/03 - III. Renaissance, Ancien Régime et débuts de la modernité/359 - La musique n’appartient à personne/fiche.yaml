@@ -1,0 +1,43 @@
+schema_version: 2
+numero: "359"
+slug: la-musique-n-appartient-a-personne
+titre: La musique n’appartient à personne
+resume: En 1498, Venise refuse à Ottaviano Petrucci le monopole de l’impression musicale. Plusieurs ateliers perfectionnent simultanément la reproduction de la polyphonie, faisant de la diffusion de la musique écrite un marché européen concurrentiel.
+date_divergence: "1498"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1498, le Sénat de Venise refuse à l’imprimeur Ottaviano Petrucci le
+  monopole de vingt ans qu’il sollicite pour imprimer des partitions musicales.
+  Plusieurs ateliers vénitiens entreprennent simultanément de développer des
+  techniques concurrentes de reproduction de la notation polyphonique. Au lieu
+  de dépendre de quelques éditeurs privilégiés, la diffusion européenne de la
+  musique écrite devient précocement un marché concurrentiel, où les compositeurs
+  et les interprètes peuvent multiplier les éditions.
+notes_conception: >-
+  Explorer la baisse éventuelle du prix des partitions, l’accélération des échanges
+  entre traditions régionales, les conflits de propriété intellectuelle et la
+  possibilité d’une standardisation musicale plus précoce. La concurrence ne doit
+  pas produire immédiatement une impression moins coûteuse : Petrucci dispose d’un
+  savoir-faire technique réel que ses concurrents doivent encore acquérir.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - economique
+    - culturelle
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

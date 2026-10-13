@@ -1,0 +1,89 @@
+schema_version: 2
+numero: "871"
+slug: les-ordres-cons
+titre: Les ordres cons
+resume: Le 28 novembre 1947, le général Leclerc survit au crash évité de son avion en Algérie. Sa liberté de jugement, devenue avec l’âge une défiance croissante envers l’autorité, fait d’une vertu de guerre un danger pour les institutions républicaines.
+date_divergence: "1947-11-28"
+precision_date: jour
+lieux_divergence:
+  - nom: Colomb-Béchar, Algérie française
+    latitude: 31.6167
+    longitude: -2.2167
+entites:
+  personnages:
+    - philippe-leclerc-de-hauteclocque
+    - charles-de-gaulle
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 28 novembre 1947, le bombardier B-25 Mitchell Tailly II, transportant le
+  général Philippe Leclerc de Hauteclocque d’Oran à Colomb-Béchar, en Algérie
+  française, réussit son atterrissage malgré les mauvaises conditions
+  météorologiques. Dans l’histoire réelle, l’appareil s’était écrasé, tuant Leclerc
+  et les douze autres occupants. Le héros de la France libre, ancien commandant de
+  la 2e division blindée et alors inspecteur général des forces françaises en
+  Afrique du Nord, poursuit sa carrière. Mais, au fil des décennies, son caractère
+  impétueux s’accentue : son habitude de refuser les ordres qu’il juge absurdes
+  devient une conviction de plus en plus radicale, jusqu’à remettre potentiellement
+  en cause l’autorité de ses supérieurs, des gouvernements et même des institutions
+  de la République.
+notes_conception: >-
+  Le scénario doit explorer la transformation progressive d’une vertu militaire en
+  danger institutionnel. Pendant la Seconde Guerre mondiale, l’indépendance de
+  jugement, l’audace et la capacité de Leclerc à prendre des initiatives malgré les
+  instructions reçues contribuent à ses succès. Sa survie prolonge cette manière de
+  commander dans un environnement où l’obéissance aux autorités civiles est une
+  obligation fondamentale. Le vieillissement s’accompagne d’une impatience croissante
+  envers bureaucratie, compromis politiques, lenteurs administratives et décisions
+  qu’il estime contraires à l’intérêt national. L’évolution n’est ni immédiate ni
+  uniformément négative : ses premières désobéissances peuvent réussir et renforcer
+  sa certitude que son jugement vaut mieux que celui de ses supérieurs.
+
+  Confronter cette évolution aux crises de l’après-guerre. Sous la IVe République
+  et pendant la guerre d’Indochine, Leclerc réagit à l’instabilité ministérielle,
+  aux contradictions coloniales et aux stratégies qu’il désapprouve, sans que sa
+  connaissance du nationalisme vietnamien fasse automatiquement de lui un partisan
+  de l’indépendance. Pendant la guerre d’Algérie, suivre son rapport à la répression,
+  aux initiatives locales des militaires et aux hésitations du pouvoir civil. En mai
+  1958, il peut soutenir le retour de De Gaulle, faire obstacle aux militaires
+  insurgés ou devenir une autorité concurrente sans chercher lui-même à gouverner.
+
+  La Ve République et le putsch d’avril 1961 mettent en scène la contradiction
+  entre deux anciens résistants : De Gaulle veut restaurer une autorité politique
+  incontestable, tandis que Leclerc continue à considérer que certains ordres ne
+  méritent jamais d’être exécutés, quelle que soit leur origine. Dans les années
+  1960 et 1970, son prestige peut lui permettre d’intervenir encore dans les affaires
+  publiques, mais sa rigidité grandissante peut aussi causer son isolement. Les deux
+  hommes peuvent rester alliés longtemps avant de diverger sur une décision précise.
+
+  Ne pas assimiler l’indiscipline au désir de dictature. Leclerc peut demeurer
+  républicain, hostile aux coups d’État et persuadé de défendre la démocratie, tout
+  en jugeant illégitimes des décisions légalement prises. Il peut refuser des ordres
+  réellement illégaux ou moralement condamnables ; le drame vient de son aptitude
+  déclinante à distinguer une instruction injustifiable d’une décision simplement
+  contraire à ses préférences. Son entourage doit jouer un rôle majeur : anciens
+  compagnons qui excusent ses excès, collaborateurs qui n’osent plus le contredire,
+  adversaires hésitant à attaquer un héros national. Cette protection dégrade la
+  qualité de son jugement. L’ironie reste ouverte : à force de refuser les ordres
+  qu’il juge idiots, Leclerc peut devenir lui-même un chef dont les ordres ne sont
+  plus contestés, même lorsqu’ils sont absurdes.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - militaire
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

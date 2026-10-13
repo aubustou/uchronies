@@ -1,0 +1,44 @@
+schema_version: 2
+numero: "100800"
+slug: le-blues-reste-hors-catalogue
+titre: Le blues reste hors catalogue
+resume: En août 1920, Okeh Records refuse de publier Crazy Blues de Mamie Smith. L’industrie du disque tarde à reconnaître le marché des auditeurs noirs, modifiant la diffusion et la conservation du blues et du jazz afro-américains.
+date_divergence: "1920-08"
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En août 1920, à New York, la maison de disques Okeh Records refuse de publier
+  Crazy Blues, enregistré par la chanteuse afro-américaine Mamie Smith avec ses
+  Jazz Hounds, malgré les démarches du compositeur Perry Bradford. L’industrie
+  américaine du disque ne connaît donc pas le succès commercial qui, historiquement,
+  révéla l’importance du marché des enregistrements destinés aux auditeurs noirs.
+  Le développement des catalogues de blues et de jazz afro-américains est retardé,
+  modifiant les conditions de diffusion et de conservation de nombreux musiciens
+  des années 1920.
+notes_conception: >-
+  Le scénario porte sur l’économie de la ségrégation musicale. Distinguer
+  l’histoire des musiques, qui continuent d’exister et de se développer, de
+  l’histoire de leurs enregistrements. Le label afro-américain Black Swan, créé
+  en 1921, offre notamment un mécanisme crédible de rattrapage plutôt qu’une
+  disparition artificielle du blues enregistré.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - economique
+    - sociale
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
