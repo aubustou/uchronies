@@ -1,0 +1,12 @@
+schema_version: 1
+slug: wojciech-jaruzelski
+nom: Wojciech Jaruzelski
+fictif: false
+nom_de_tri: Jaruzelski, Wojciech
+qualite: Général et dirigeant de la République populaire de Pologne
+naissance: '1923-07-06'
+mort: '2014-05-25'
+alias:
+- Jaruzelski
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Wojciech_Jaruzelski

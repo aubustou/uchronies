@@ -1,0 +1,12 @@
+schema_version: 1
+slug: serguei-akhromeiev
+nom: Sergueï Akhromeïev
+fictif: false
+nom_de_tri: Akhromeïev, Sergueï
+qualite: Maréchal soviétique et chef de l’état-major général
+naissance: '1923-05-05'
+mort: '1991-08-24'
+alias:
+- Akhromeïev
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sergueï_Akhromeïev

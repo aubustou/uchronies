@@ -1,0 +1,1 @@
+Né en 1962, cet ancien responsable des réseaux électriques devient secrétaire chargé des infrastructures, puis succède à Viktor Anissimov en 2016. Il modernise les services tout en maintenant le rôle dirigeant du Parti. Il est inventé pour ce scénario, sans modèle personnel déterminé.

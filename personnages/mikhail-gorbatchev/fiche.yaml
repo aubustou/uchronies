@@ -1,0 +1,12 @@
+schema_version: 1
+slug: mikhail-gorbatchev
+nom: Mikhaïl Gorbatchev
+fictif: false
+nom_de_tri: Gorbatchev, Mikhaïl
+qualite: Dirigeant soviétique, secrétaire général du PCUS dans l’histoire réelle
+naissance: '1931-03-02'
+mort: '2022-08-30'
+alias:
+- Gorbatchev
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mikhaïl_Gorbatchev

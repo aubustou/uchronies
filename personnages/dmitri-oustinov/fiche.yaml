@@ -1,0 +1,12 @@
+schema_version: 1
+slug: dmitri-oustinov
+nom: Dmitri Oustinov
+fictif: false
+nom_de_tri: Oustinov, Dmitri
+qualite: Maréchal soviétique et ministre de la Défense
+naissance: '1908-10-30'
+mort: '1984-12-20'
+alias:
+- Oustinov
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Dmitri_Oustinov

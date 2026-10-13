@@ -1,0 +1,12 @@
+schema_version: 1
+slug: helmut-kohl
+nom: Helmut Kohl
+fictif: false
+nom_de_tri: Kohl, Helmut
+qualite: Chancelier de la République fédérale d’Allemagne
+naissance: '1930-04-03'
+mort: '2017-06-16'
+alias:
+- Kohl
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Helmut_Kohl

@@ -1,0 +1,1 @@
+Né dans l’Oural en 1946, cet ingénieur métallurgiste devient administrateur industriel et secrétaire territorial. Il succède à Romanov en 1998 et transmet la direction à Pavel Zorine en 2016. Sa carrière est entièrement inventée pour ce scénario ; il ne décalque aucune figure historique déterminée.

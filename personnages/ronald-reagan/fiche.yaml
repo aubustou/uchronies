@@ -1,0 +1,12 @@
+schema_version: 1
+slug: ronald-reagan
+nom: Ronald Reagan
+fictif: false
+nom_de_tri: Reagan, Ronald
+qualite: Président des États-Unis de 1981 à 1989
+naissance: '1911-02-06'
+mort: '2004-06-05'
+alias:
+- Reagan
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ronald_Reagan

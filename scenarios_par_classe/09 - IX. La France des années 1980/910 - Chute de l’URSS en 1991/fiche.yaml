@@ -2,148 +2,31 @@ schema_version: 2
 numero: '910'
 slug: chute-de-lurss-en-1991
 titre: Chute de l’URSS en 1991
-resume: >-
-  En novembre 1982, Iouri Andropov renonce à succéder à Brejnev et place
-  Grigori Romanov à la tête du PCUS. Sa restauration autoritaire évite les
-  catastrophes politiques de 1985-1991 : l'Union soviétique ne gagne pas la
-  guerre froide, mais refuse de la perdre.
-date_divergence: '1982-11'
-precision_date: mois
+resume: Le 11 novembre 1982, Andropov renonce à la succession de Brejnev et soutient Romanov. La
+  restauration autoritaire du plan et du Parti maintient l’URSS jusqu’en 2026, laissant l’Allemagne
+  divisée et la France dans une guerre froide prolongée.
+date_divergence: '1982-11-11'
+precision_date: jour
 lieux_divergence:
-  - nom: Kremlin, Moscou, URSS
-    latitude: 55.7520
-    longitude: 37.6175
+- nom: Kremlin, Moscou, URSS
+  latitude: 55.7525
+  longitude: 37.6172
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  **Novembre 1982.**
+  Le 11 novembre 1982, une consultation médicale fictive au Kremlin convainc Iouri Andropov que son insuffisance rénale ne lui permettra pas de diriger durablement l’Union soviétique. Il renonce à succéder à Brejnev et rallie Dmitri Oustinov et Andreï Gromyko à Grigori Romanov, confirmé au secrétariat général le lendemain.
 
-  Leonid Brejnev vient de mourir. Iouri Andropov paraît le mieux placé pour lui
-  succéder, face au vieux Konstantin Tchernenko. Mais quelques jours avant la
-  décision du Politburo, les médecins d’Andropov lui présentent un pronostic plus
-  sombre que dans notre histoire : ses reins sont trop atteints. Il peut encore
-  exercer des responsabilités, mais il comprend qu’il ne disposera probablement
-  pas des années nécessaires pour prendre le contrôle du Parti, écarter les
-  réseaux brejnéviens et imposer ses réformes.
+  Romanov utilise les réseaux d’Andropov pour combattre la corruption et renouveler les cadres. Il expérimente des indicateurs de qualité, des contrats de livraison et une autonomie limitée des entreprises, sans privatisation générale. Gorbatchev demeure chargé de l’agriculture et des approvisionnements, sans contrôler la presse ni la réforme constitutionnelle. Les résultats restent inégaux ; les sanctions frappent aussi les travailleurs et les nouvelles mesures produisent de nouveaux mensonges.
 
-  Andropov renonce.
+  Le retrait des grandes unités soviétiques d’Afghanistan s’achève au printemps 1987. La rationalisation militaire préserve la dissuasion et la fidélité stratégique de l’Europe orientale. Le patrimoine religieux retrouve une visibilité encadrée, mais les traditions nationales et confessionnelles alimentent des contestations que le Parti réprime. La catastrophe de Tchernobyl, conservée dans cette branche, révèle les limites du contrôle autoritaire de l’information.
 
-  Il refuse cependant de laisser Tchernenko ramener l’Union soviétique à
-  l’immobilisme des dernières années Brejnev. Il reporte donc son influence sur
-  un homme plus jeune, plus dur et suffisamment orthodoxe pour rassurer
-  l’appareil : **Grigori Romanov**, premier secrétaire de Leningrad.
+  En 1989, le mur de Berlin ne tombe pas. En 1991, les conflits nationaux persistent, mais aucune présidence russe rivale ne donne à Eltsine les moyens de dissoudre le centre. L’Union conserve ses quinze républiques, au prix de concessions administratives, de transferts et de répression.
 
-  Romanov devient secrétaire général du PCUS.
-
-  Andropov demeure quelques mois l’homme de la sécurité et de la lutte contre la
-  corruption. Il utilise le KGB pour commencer le nettoyage de l’appareil, tandis
-  que Romanov prend le contrôle du Parti et prépare une relève générationnelle.
-  Lorsque la maladie emporte finalement Andropov, le système n’entre pas dans
-  l’interrègne Tchernenko : Romanov est déjà installé.
-
-  Son diagnostic est simple.
-
-  L’Union soviétique n’est pas condamnée par le socialisme. Elle est paralysée
-  par vingt ans de bureaucratie, de mensonge statistique, de corruption, de
-  gérontocratie et de mauvaise gestion.
-
-  Il ne faut donc pas libéraliser l’URSS.
-
-  Il faut **la remettre au travail**.
-
-  À partir de 1983, Romanov lance une restauration autoritaire du système
-  soviétique. Les vieux cadres sont progressivement remplacés. Les directeurs
-  d’usine doivent répondre de la qualité réelle de leur production. Le Gosplan
-  cesse de mesurer uniquement des tonnes, des kilomètres et des chiffres absurdes
-  et commence à intégrer la fiabilité, les délais, la maintenance et l’utilité
-  des biens produits. Les entreprises publiques obtiennent une autonomie limitée.
-  Les coopératives sont autorisées dans certains secteurs, mais aucune
-  privatisation générale n’est envisagée.
-
-  L’objectif n’est pas de créer un marché soviétique.
-
-  Il est de **rendre le plan moins stupide**.
-
-  Gorbatchev reste dans l’appareil, mais Romanov le cantonne à l’agriculture, à
-  l’approvisionnement et au renouvellement administratif. Il peut améliorer le
-  système ; il ne peut pas toucher à sa structure politique.
-
-  Il n’y aura donc ni perestroïka généralisée, ni glasnost incontrôlée.
-
-  La presse peut dénoncer un directeur corrompu, une usine incapable de produire
-  correctement ou un ministère inefficace. Elle ne peut pas expliquer
-  quotidiennement que le régime tout entier repose sur le mensonge.
-
-  Le Parti accepte la critique de ses serviteurs.
-
-  Jamais celle de son existence.
-
-  Romanov entreprend parallèlement quelque chose de plus profond. Le
-  marxisme-léninisme soviétique est devenu une langue administrative à laquelle
-  presque personne ne croit encore vraiment. Le pouvoir refuse pourtant de
-  l’abandonner. Il cherche plutôt à lui rendre une profondeur historique.
-
-  L’orthodoxie est progressivement réhabilitée comme composante de la
-  civilisation russe. Des monastères sont restaurés. L’Église retrouve une place
-  publique limitée. Le sacrifice, la communauté, l’ascèse et la justice sociale
-  sont rapprochés du discours soviétique.
-
-  Mais l’URSS n’est pas la Russie.
-
-  Le même principe est donc appliqué aux autres peuples de l’Union : islam
-  soviétique encadré en Asie centrale et dans le Caucase, traditions apostoliques
-  arméniennes, orthodoxie géorgienne, bouddhisme bouriate et kalmouk, judaïsme
-  culturel, catholicisme balte sous surveillance.
-
-  La nouvelle formule idéologique est implicite :
-
-  **le Parti indique la direction de l’Histoire ; les traditions donnent aux
-  peuples leur profondeur morale ; l’État soviétique protège la communauté.**
-
-  L’Union soviétique ne devient pas chrétienne.
-
-  Elle tente de devenir une **civilisation soviétique**.
-
-  À l’extérieur, Romanov refuse également la liquidation progressive de
-  l’empire. Il comprend cependant que Moscou ne peut plus financer toutes les
-  aventures révolutionnaires du tiers monde tout en affrontant les États-Unis sur
-  chaque terrain.
-
-  L’Afghanistan est réduit puis abandonné plus rapidement. Les dépenses
-  militaires sont rationalisées sous l’influence d’Akhromeïev. L’effort porte
-  davantage sur les missiles, l’électronique, l’espace, les communications et la
-  modernisation technique que sur l’accumulation quantitative d’armes
-  conventionnelles.
-
-  L’Europe de l’Est, elle, n’est pas abandonnée.
-
-  La Pologne peut expérimenter. La Hongrie peut réformer son économie. La RDA
-  doit améliorer son niveau de vie. Mais aucune « doctrine Sinatra » ne vient
-  annoncer que chacun peut désormais quitter le bloc soviétique.
-
-  En 1989, le mur de Berlin est toujours debout.
-
-  En 1991, l’Union soviétique traverse encore d’importantes difficultés
-  économiques et nationales. Les Baltes réclament davantage d’autonomie. Le
-  Caucase reste instable. L’Ukraine demeure un problème potentiel.
-
-  Mais il n’existe ni présidence russe rivale, ni Boris Eltsine capable de
-  transformer la RSFSR en contre-État, ni Parti publiquement délégitimé, ni coup
-  d’État désespéré tenté par des hommes qui pensent déjà avoir perdu.
-
-  Le centre tient.
-
-  Et tant que le centre tient, l’Union tient avec lui.
-
-  En décembre 1991, personne ne descend le drapeau rouge du Kremlin.
-
-  La guerre froide ne s’est pas terminée.
-
-  L’Union soviétique ne l’a pas réellement gagnée.
-
-  Elle a simplement refusé de la perdre.
+  Les dirigeants fictifs Viktor Anissimov, en 1998, puis Pavel Zorine, en 2016, poursuivent la modernisation publique et le monopole du Parti. Au 13 octobre 2026, l’URSS dispose de services et d’infrastructures améliorés, mais reste marquée par les pénuries, le retard technologique et des frontières surveillées. La France conserve sa fonction diplomatique et ses industries stratégiques dans une Europe occidentale intégrée, sans réunification allemande ni dividende durable de la paix. La continuité protège certaines garanties sociales tout en prolongeant la tutelle politique.
 notes_conception: |-
+  La consultation du 11 novembre 1982 et son bureau médical sont des éléments fictifs explicitement datés par le chapitre I. Les coordonnées situent le Kremlin, sans prétendre localiser ce bureau. Les personnages fictifs ne décalquent pas de figure réelle déterminée.
+
   ### 1. Le point de divergence doit rester minuscule
 
   Ne pas faire survivre Andropov artificiellement pendant cinq ou dix ans.
@@ -415,8 +298,8 @@ notes_conception: |-
 
   Elle n’a pas lieu.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: IX
@@ -424,14 +307,62 @@ classement:
   plausibilite: historique
   echelle: mondiale
   dominantes:
-    - politique
-    - economique
-    - militaire
-    - religieuse
-    - institutionnelle
+  - politique
+  - economique
+  - institutionnelle
+  - militaire
+  - religieuse
+  - sociale
   tonalites:
-    - ambigue
-    - tragique
+  - ambigue
+  - tragique
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: Un régime peut-il éviter son effondrement en améliorant ses services sans libérer
+    ses citoyens ?
+  singularite: La survie soviétique procède d’une succession différente et de réformes limitées du
+    plan ; elle se prolonge jusqu’en 2026 sans prospérité miraculeuse ni victoire sur l’Occident.
+  conflit_structurant: La continuité du centre protège l’emploi, les pensions et les infrastructures,
+    mais exige le monopole du Parti, la surveillance et le refus de la souveraineté des peuples.
+  motifs:
+  - etat-et-impossible
+  - ordre-et-liberte-liberte-et-ordre
+  - centre-contre-peripherie
+entites:
+  personnages:
+  - iouri-andropov
+  - grigori-romanov
+  - mikhail-gorbatchev
+  - konstantin-tchernenko
+  - dmitri-oustinov
+  - andrei-gromyko
+  - serguei-akhromeiev
+  - boris-eltsine
+  - pimene-de-moscou
+  - valeri-legassov
+  - wojciech-jaruzelski
+  - erich-honecker
+  - helmut-kohl
+  - ronald-reagan
+  - leonid-brejnev
+  - francois-mitterrand
+  - georges-marchais
+  - lech-waesa
+  - viktor-anissimov
+  - pavel-zorine
+  personnages_libres:
+  - Vitali Fedortchouk
+  - Viktor Tchebrikov
+  - Vera Soukhanova
+  - Ona Vaitkutė
+  - René Le Floch
+  organisations:
+  - Parti communiste de l’Union soviétique
+  - KGB
+  - Gosplan
+  - Gossnab
+  - Pacte de Varsovie
+  - Solidarność
+  - Parti communiste français

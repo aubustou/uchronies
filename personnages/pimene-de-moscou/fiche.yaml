@@ -1,0 +1,13 @@
+schema_version: 1
+slug: pimene-de-moscou
+nom: Pimène de Moscou
+fictif: false
+nom_de_tri: Pimène de Moscou
+qualite: Patriarche de Moscou et de toutes les Russies
+naissance: '1910-07-23'
+mort: '1990'
+alias:
+- Pimène
+- Le patriarche Pimène
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pimène_de_Moscou

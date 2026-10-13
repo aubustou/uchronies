@@ -1,0 +1,12 @@
+schema_version: 1
+slug: erich-honecker
+nom: Erich Honecker
+fictif: false
+nom_de_tri: Honecker, Erich
+qualite: Dirigeant du Parti socialiste unifié et de la République démocratique allemande
+naissance: '1912-08-25'
+mort: '1994-05-29'
+alias:
+- Honecker
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Erich_Honecker

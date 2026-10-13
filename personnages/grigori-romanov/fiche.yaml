@@ -1,0 +1,12 @@
+schema_version: 1
+slug: grigori-romanov
+nom: Grigori Romanov
+fictif: false
+nom_de_tri: Romanov, Grigori
+qualite: Dirigeant du Parti à Leningrad et membre du Politburo soviétique
+naissance: '1923-02-07'
+mort: '2008-06-03'
+alias:
+- Romanov
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Grigori_Romanov

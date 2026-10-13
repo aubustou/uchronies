@@ -1,0 +1,12 @@
+schema_version: 1
+slug: valeri-legassov
+nom: Valeri Legassov
+fictif: false
+nom_de_tri: Legassov, Valeri
+qualite: Chimiste soviétique, expert de la catastrophe de Tchernobyl
+naissance: '1936-09-01'
+mort: '1988-04-27'
+alias:
+- Legassov
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Valeri_Legassov

@@ -1,0 +1,16 @@
+## Repères historiques et limites
+
+La consultation du 11 novembre 1982, le renoncement d’Andropov et la coalition portant Romanov au pouvoir sont fictifs. Les réformes, les successions et l’état de 2026 sont des extrapolations du récit. Les sources suivantes documentent le monde réel, sans établir que la survie de l’Union aurait nécessairement suivi cette bifurcation.
+
+- Office of the Historian, [« Andropov: His Power and Program »](https://history.state.gov/historicaldocuments/frus1981-88v03/d256), analyses des 20 et 29 novembre 1982, transmises le 28 décembre, *Foreign Relations of the United States*, volume III, document 256. Source contemporaine américaine sur la coalition réelle d’Andropov, la discipline, les réformes limitées et les contraintes stratégiques ; son point de vue est celui de l’administration américaine.
+- Wikipédia, [Iouri Andropov](https://fr.wikipedia.org/wiki/Iouri_Andropov) et [Grigori Romanov](https://fr.wikipedia.org/wiki/Grigori_Romanov). Repères biographiques : accession réelle d’Andropov le 12 novembre 1982, maladie rénale, rôle de Romanov à Leningrad. Les notices et liens des personnages complètent ces repères ; leurs dates désignent les biographies réelles.
+- Présidence de la République, [discours de François Mitterrand devant le Bundestag, 20 janvier 1983](https://www.elysee.fr/francois-mitterrand/1983/01/20/discours-de-m-francois-mitterrand-president-de-la-republique-devant-le-bundestag-a-loccasion-du-20eme-anniversaire-du-traite-de-lelysee-sur-la-cooperation-franco-allemande-la-securite-europeenne-et-la-cee-bonn-jeudi-20-janvier-1983). Position française historique sur la sécurité européenne et les euromissiles ; sa continuité dans la branche est une hypothèse.
+- Office of the Historian, [« Reading on Religion in the USSR »](https://history.state.gov/historicaldocuments/frus1981-88v06/d148), 3 mai 1988, *Foreign Relations of the United States*, volume VI, document 148. Document américain sur le millénaire du baptême de la Rus’, les concessions religieuses et leur encadrement politique ; à lire comme une appréciation diplomatique située.
+- Agence internationale de l’énergie atomique, [*IAEA Background Document on Chornobyl*](https://www.iaea.org/sites/default/files/21/04/iaea-background-document-chornobyl.pdf). Date historique du 26 avril 1986 et suites de la catastrophe. Sa conservation à cette date dans une histoire modifiée est un choix narratif explicite.
+- Wikipédia, [Kremlin de Moscou](https://fr.wikipedia.org/wiki/Kremlin_de_Moscou). Coordonnées publiées : 55° 45′ 09″ N, 37° 37′ 02″ E, converties et arrondies à 55,7525 et 37,6172 degrés. Ce point représente l’ensemble architectural, pas un cabinet médical localisé.
+
+Sources en ligne consultées le 13 octobre 2026.
+
+## Jaquette originale
+
+Illustration générée avec l’outil intégré imagegen ; aucune photographie historique réutilisée. Prompt : jaquette portrait 2:3, illustration peinte réaliste du Kremlin enneigé en décembre 1991, drapeau rouge uni toujours hissé, murailles rouges et coupoles orthodoxes, citoyens en manteaux et garde immobile, fenêtres administratives éclairées, atmosphère austère de continuité et de surveillance, palette rouge sombre, pierre crème et bleu acier ; architecture et vêtements de la fin des années 1980 ; aucun texte, titre, logo ni signature.

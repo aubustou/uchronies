@@ -1,0 +1,1 @@
+Les dates biographiques de cette fiche sont celles de l’histoire réelle. Les fonctions et décisions attribuées après le 11 novembre 1982 dans « Chute de l’URSS en 1991 » appartiennent à la branche alternative ; les décès historiques ne fixent pas automatiquement le destin du personnage dans cette branche.

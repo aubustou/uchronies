@@ -1,0 +1,12 @@
+schema_version: 1
+slug: andrei-gromyko
+nom: Andreï Gromyko
+fictif: false
+nom_de_tri: Gromyko, Andreï
+qualite: Diplomate soviétique et ministre des Affaires étrangères
+naissance: '1909-07-18'
+mort: '1989-07-02'
+alias:
+- Gromyko
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Andreï_Gromyko

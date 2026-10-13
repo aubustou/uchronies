@@ -1,0 +1,12 @@
+schema_version: 1
+slug: boris-eltsine
+nom: Boris Eltsine
+fictif: false
+nom_de_tri: Eltsine, Boris
+qualite: Cadre soviétique puis premier président de la Russie dans l’histoire réelle
+naissance: '1931-02-01'
+mort: '2007-04-23'
+alias:
+- Eltsine
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Boris_Eltsine
