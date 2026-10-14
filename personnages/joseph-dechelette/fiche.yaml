@@ -1,0 +1,11 @@
+schema_version: 1
+slug: joseph-dechelette
+nom: Joseph Déchelette
+fictif: false
+nom_de_tri: Déchelette, Joseph
+qualite: Archéologue et conservateur de musée, spécialiste de l’âge du fer
+naissance: '1862'
+mort: '1914'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Joseph_D%C3%A9chelette
+  wikidata: Q2755384

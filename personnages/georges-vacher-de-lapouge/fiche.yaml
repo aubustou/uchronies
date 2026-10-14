@@ -1,0 +1,11 @@
+schema_version: 1
+slug: georges-vacher-de-lapouge
+nom: Georges Vacher de Lapouge
+fictif: false
+nom_de_tri: Vacher de Lapouge, Georges
+qualite: Bibliothécaire et anthropologue, théoricien de l’anthroposociologie
+naissance: '1854-12-12'
+mort: '1936-02-20'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Georges_Vacher_de_Lapouge
+  wikidata: Q2589859
