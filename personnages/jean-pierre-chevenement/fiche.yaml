@@ -1,0 +1,11 @@
+schema_version: 1
+slug: jean-pierre-chevenement
+nom: Jean-Pierre Chevènement
+fictif: false
+nom_de_tri: Chevènement, Jean-Pierre
+qualite: Homme politique français, défenseur de la souveraineté industrielle
+naissance: '1939-03-09'
+alias:
+- Chevènement
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Pierre_Chevènement

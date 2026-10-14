@@ -1,0 +1,12 @@
+schema_version: 1
+slug: pierre-mauroy
+nom: Pierre Mauroy
+fictif: false
+nom_de_tri: Mauroy, Pierre
+qualite: Premier ministre socialiste et maire de Lille
+naissance: '1928-07-05'
+alias:
+- Mauroy
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Mauroy
+mort: '2013-06-07'
