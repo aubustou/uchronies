@@ -3,13 +3,17 @@ numero: '793'
 slug: le-tcherkassy-espagnol
 titre: Le Tcherkassy espagnol
 resume: >-
-  Auréolé de son rôle authentique à Tcherkassy, Léon Degrelle tente vers 1970 de
-  reproduire en Espagne la logique de sa percée : tenir Malaga, proclamer un
-  gouvernement et attendre les ralliements. Franco étouffe le complot sans lui
-  offrir le martyre dont il rêve.
-date_divergence: '1970'
-precision_date: annee
+  Avril 1970 : sortant d’une entrevue fracassante avec Franco, Degrelle décide
+  de refaire Tcherkassy en politique et prépare un pronunciamiento à Malaga
+  contre la restauration monarchique. Le régime, informé dès le premier hiver,
+  étouffe le complot par des mutations, sans procès ni martyre. Le vieux chef
+  attend jusqu’au 23 février 1981 — et personne ne l’appelle.
+date_divergence: '1970-04-22'
+precision_date: jour
 lieux_divergence:
+  - nom: El Pardo, Madrid, Espagne
+    latitude: 40.4442
+    longitude: -3.7747
   - nom: Malaga, Espagne
     latitude: 36.7213
     longitude: -4.4214
@@ -19,6 +23,13 @@ source_idee:
 entites:
   personnages:
     - leon-degrelle
+    - francisco-franco
+  personnages_libres:
+    - Fernand Vermeulen
+    - Karl Traut
+    - Emilio Mendaña
+    - Ignacio Roldán
+    - Rafael Osuna
 premisse_complete: |-
   Après Tcherkassy, Léon Degrelle ne peut plus être réduit à un ancien chef
   collaborationniste qui embellit tout. Les archives allemandes confirment son
@@ -141,10 +152,24 @@ notes_conception: |-
   reconstruit le récit de l’homme qui aurait pu sauver le Reich, réorganiser
   l’Europe, préserver le franquisme et réussir le coup d’État de 1981.
 editorial:
-  motifs: []
+  question_centrale: >-
+    Que devient un homme qui a vu fonctionner une fois la loi de l’audace, et
+    qui tente de l’appliquer à un pays qui n’est pas le sien ?
+  singularite: >-
+    L’uchronie ne donne pas à Degrelle un second exploit : elle lui donne un
+    second théâtre. Le complot de Malaga est réel, minuscule, connu du régime
+    dès le premier hiver — et détruit par des mutations, sans procès ni
+    martyre, ce qui le livre entier à la légende.
+  conflit_structurant: >-
+    L’exploit authentique de Tcherkassy garantit la fable espagnole : plus la
+    première histoire est vérifiée, plus la seconde paraît crédible, et le
+    carton jaune de la police qui trancherait reste fermé.
+  motifs:
+    - homme-providentiel
+    - victoire-empoisonnee
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
