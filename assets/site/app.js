@@ -126,15 +126,8 @@ function melange(elements) {
 }
 function appliqueOrdreCatalogue() {
   if(!ordreCatalogue) return;
-  const catalogue=document.querySelector('#catalogue');
-  const classes=[...document.querySelectorAll('#catalogue .classe')];
-  function premiereValeur(classe) {
-    const valeurs=[...classe.querySelectorAll('.carte')].map(valeurTriCarte);
-    if(!valeurs.length) return critereCatalogueActif==='ajout'?'9999-99-99':Infinity;
-    return valeurs.sort(compareValeursTri)[0];
-  }
   const ordreChronologique=ordreCatalogueActif==='ancien'?1:-1;
-  classes.forEach(classe=>{
+  document.querySelectorAll('#catalogue .classe').forEach(classe=>{
     const grille=classe.querySelector('.grille');
     if(!grille) return;
     const cartes=[...grille.querySelectorAll('.carte')];
@@ -143,13 +136,6 @@ function appliqueOrdreCatalogue() {
       :cartes.sort((a,b)=>compareCartes(a,b,ordreChronologique));
     cartesTriees.forEach(carte=>grille.append(carte));
   });
-  const classesTriees=ordreCatalogueActif==='aleatoire'
-    ?melange(classes)
-    :classes.sort((a,b)=>{
-      const ecart=compareValeursTri(premiereValeur(a),premiereValeur(b));
-      return Number.isFinite(ecart)?ordreChronologique*ecart:0;
-    });
-  classesTriees.forEach(classe=>catalogue.append(classe));
   const libelles={
     divergence:{
       ancien:'Divergences : anciennes d’abord',

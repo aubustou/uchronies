@@ -55,9 +55,9 @@ de la production mondiale se déplaçait vers le golfe Persique.
 Dans cette branche, la géologie a tout changé avant le premier sondage. Les roches-mères du Zagros, de Mésopotamie et de la plateforme arabique ont
 bien généré des hydrocarbures, mais les pièges fermés qui, dans notre monde, les auraient concentrés en gisements géants ne se sont pas constitués :
 les calcaires-réservoirs y restent drainés vers la surface, et les bitumes affleurants de la vallée de l’Euphrate, les feux de Baba Gurgur ou
-l’asphalte de la mer Morte y sont les vestiges d’une accumulation manquée, pas ses indices. La divergence est donc bien antérieure à toute datation
-humaine : elle remonte aux resserrements de croûte et aux dépôts du Secondaire et du Tertiaire. La date de « 9999 av. J.-C. » inscrite dans la fiche
-est un jalon d’indexation, la borne la plus haute du schéma, pas un événement.
+l’asphalte de la mer Morte y sont les vestiges d’une accumulation manquée, pas ses indices. La modification géologique est donc antérieure à toute
+datation humaine : elle remonte aux resserrements de croûte et aux dépôts du Secondaire et du Tertiaire. Pour le catalogue, la divergence est datée
+de 1908, année où l’échec du forage de Masjed-Soleiman rend cette différence visible.
 
 Il faut enfin poser ce que cette absence ne change pas. Le canal de Suez, ouvert en 1869, reste la route des Indes. La Mecque attire toujours les
 pèlerins, et le Hedjaz en vit. Jérusalem, les mandats, le sionisme, les nationalismes arabes, la décolonisation, la guerre froide et le poids de

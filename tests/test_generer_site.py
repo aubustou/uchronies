@@ -484,6 +484,8 @@ membres:
         self.assertIn("data-date-ajout=", accueil)
         self.assertIn("function appliqueOrdreCatalogue()", script)
         self.assertIn("let critereCatalogueActif='divergence'", script)
+        self.assertNotIn("classesTriees", script)
+        self.assertNotIn("catalogue.append(classe)", script)
         self.assertIn('id="tirage-aleatoire"', accueil)
 
     def test_les_dernieres_publications_suivent_les_modifications_git(self) -> None:
