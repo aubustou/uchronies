@@ -1,0 +1,10 @@
+schema_version: 1
+slug: ahmad-yani
+nom: Ahmad Yani
+fictif: false
+qualite: Commandant de l’armée de terre indonésienne en 1965
+naissance: '1922-06-19'
+mort: '1965-10-01'
+nom_de_tri: Yani, Ahmad
+liens:
+  wikidata: Q2992817

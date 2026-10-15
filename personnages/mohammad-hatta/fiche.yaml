@@ -1,0 +1,12 @@
+schema_version: 1
+slug: mohammad-hatta
+nom: Mohammad Hatta
+fictif: false
+qualite: Cofondateur de la République indonésienne et ancien vice-président
+naissance: '1902-08-12'
+mort: '1980-03-14'
+alias:
+- Bung Hatta
+nom_de_tri: Hatta, Mohammad
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mohammad_Hatta
