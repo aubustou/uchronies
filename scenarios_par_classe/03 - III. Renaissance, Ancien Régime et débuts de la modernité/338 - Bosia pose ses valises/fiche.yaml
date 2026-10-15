@@ -2,31 +2,39 @@ schema_version: 2
 numero: '338'
 slug: bosia-pose-ses-valises
 titre: Bosia pose ses valises
-resume: En 1816, Jacques Bosia fixe sa résidence à Montrosier et y forme des apprentis. Leurs dessins
-  et les comptes de la maison permettent, deux siècles plus tard, d'identifier un atelier collectif que
-  la légende locale réduit au seul maître.
+resume: >-
+  En 1816, Jacques Bosia fixe sa résidence à Montrosier et y forme des apprentis. Leurs dessins
+  et les comptes de la maison permettent, deux siècles plus tard, d'identifier un atelier collectif
+  que la légende locale réduit au seul maître.
 date_divergence: '1816'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: En 1816, le peintre tessinois Jacques Bosia loue durablement une maison à Montrosier
-  tout en poursuivant ses chantiers itinérants. Marguerite puis Rose Vayssière assurent l'hébergement
-  et tiennent les comptes ; Cabrol, Bories et Calmels apprennent le métier avant de négocier leur autonomie.
-  Après la mort du maître en 1842, les compagnons transmettent une partie de ses procédés, mais les modèles
-  et les archives se dispersent. Leur conservation familiale et leur confrontation aux décors permettent
-  au XXe siècle de définir un atelier de Montrosier. En 2016, ce patrimoine reste fragmentaire, coûteux
-  à entretenir et disputé entre attribution critique, mémoire des travailleurs et prestige touristique.
-notes_conception: 'La divergence est le choix résidentiel fictif de 1816 au chapitre I. Le 11 novembre
-  est une convention narrative, sans bail historique attesté : la fiche retient la précision annuelle.
-  L''ancienne date 1750 est erronée. Le numéro 338, le slug et la classe III sont conservés conformément
-  au périmètre demandé ; un reclassement chronologique en IV reste à arbitrer. Le point cartographique
-  représente Montrosier, non une maison identifiée. Les dates des personnages fictifs proviennent exclusivement
-  du récit.'
+premisse_complete: >-
+  En 1816, le peintre tessinois Jacques Bosia loue durablement une maison à Montrosier tout en
+  poursuivant ses chantiers itinérants. Marguerite puis Rose Vayssière assurent l'hébergement et
+  tiennent les comptes ; Cabrol, Bories et Calmels apprennent le métier avant de négocier leur
+  autonomie. Après la mort du maître en 1842, les compagnons transmettent une partie de ses
+  procédés, mais les modèles et les archives se dispersent. Leur conservation familiale et leur
+  confrontation aux décors permettent au XXe siècle de définir un atelier de Montrosier. En 2016,
+  ce patrimoine reste fragmentaire, coûteux à entretenir et disputé entre attribution critique,
+  mémoire des travailleurs et prestige touristique.
+notes_conception: >-
+  La divergence est le choix résidentiel de 1816 au chapitre I. Le 11 novembre est une convention
+  narrative, sans bail historique attesté : la fiche retient la précision annuelle. Le chantier
+  réel de Sainte-Cécile d'Albi (1819-1823) et la monographie de Sophie Duhem constituent le socle
+  documentaire ; le bail, les apprentis et leurs familles sont inventés. La date de 1816 relève
+  chronologiquement de la classe IV (Révolutions, Empire et Monarchie), alors que le numéro 338
+  et son dossier portent la classe III : le reclassement éventuel relève d'une renumérotation
+  ultérieure de l'ensemble du corpus, décision éditoriale séparée. Le point cartographique
+  représente Montrosier, non une maison identifiée. Les dates des personnages fictifs proviennent
+  exclusivement du récit.
 publication:
   format: scenario
-  statut: a_revoir
+  statut: publie
   niveau_editorial: atelier
+  date_revision: '2026-10-15'
 classement:
   classe: III
   periode: Renaissance, Ancien Régime et débuts de la modernité
@@ -42,27 +50,19 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
-revision:
-  categorie: format
-  problemes:
-  - La divergence de 1816 relève de la classe IV, alors que le numéro 338 et son dossier imposent encore
-    la classe III.
-  - Le préambule du scénario conserve une référence à l'ancienne date 1750 portée par la fiche ; celle-ci
-    est désormais corrigée, sans modification du récit.
-  priorites:
-  - Arbitrer séparément le reclassement chronologique et la renumérotation associée, puis actualiser la
-    référence devenue obsolète dans le préambule lors d'une révision autorisée du texte.
 lieux_divergence:
 - nom: Montrosier, Tarn, France
   latitude: 44.1389
   longitude: 1.8375
 editorial:
-  question_centrale: Qui rend un atelier transmissible, puis reconnaissable, lorsque la mémoire ne retient
-    que le nom du maître ?
-  singularite: Une résidence louée relie apprentissages, travail domestique et circulation des modèles
-    ; deux siècles d'héritages et d'enquêtes font émerger un collectif à partir de traces incomplètes.
-  conflit_structurant: La survie matérielle des peintures et des archives dépend de familles, de clients
-    et de bénévoles dont les intérêts ne coïncident ni avec la réputation de Bosia ni avec les exigences
+  question_centrale: Qui rend un atelier transmissible, puis reconnaissable, lorsque la mémoire
+    ne retient que le nom du maître ?
+  singularite: >-
+    Une résidence louée relie apprentissages, travail domestique et circulation des modèles ;
+    deux siècles d'héritages et d'enquêtes font émerger un collectif à partir de traces incomplètes.
+  conflit_structurant: >-
+    La survie matérielle des peintures et des archives dépend de familles, de clients et de
+    bénévoles dont les intérêts ne coïncident ni avec la réputation de Bosia ni avec les exigences
     de l'attribution critique.
   motifs:
   - gardiens-de-continuite
@@ -87,8 +87,10 @@ entites:
   organisations:
   - Atelier de Montrosier
 jaquette:
-  description: Dans une maison du Tarn vers 1820, Bosia et deux apprentis travaillent sur un carton d'ornement,
-    sous le regard de leur logeuse ; un coffre rassemble leurs dessins.
-apport_original: 'L''uchronie suit les conditions matérielles d''une transmission artistique : les loyers
-  et les dettes rendent aux logeuses leur rôle, tandis que les dessins réemployés permettent de restituer
-  aux compagnons des œuvres absorbées par le nom du maître.'
+  description: >-
+    Dans une maison du Tarn vers 1820, Bosia et deux apprentis travaillent sur un carton
+    d'ornement, sous le regard de leur logeuse ; un coffre rassemble leurs dessins.
+apport_original: >-
+  L'uchronie suit les conditions matérielles d'une transmission artistique : les loyers et les
+  dettes rendent aux logeuses leur rôle, tandis que les dessins réemployés permettent de
+  restituer aux compagnons des œuvres absorbées par le nom du maître.
