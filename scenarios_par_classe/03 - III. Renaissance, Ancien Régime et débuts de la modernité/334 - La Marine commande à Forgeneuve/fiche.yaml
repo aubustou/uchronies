@@ -2,18 +2,54 @@ schema_version: 2
 numero: '334'
 slug: la-marine-commande-a-forgeneuve
 titre: La Marine commande à Forgeneuve
-resume: La forge obtient un grand marché au XVIIIe siècle.
-date_divergence: '1750'
-precision_date: annee
+resume: >-
+  En 1750, la note d'un commis de Rochefort vaut à la forge de Forgeneuve, à
+  Meuzac, un marché régulier de pièces de fonte pour la Marine royale. La
+  commande traverse les régimes, modernise le site, fait naître une lignée de
+  maîtres de forges et un pôle mécanique limousin, avant de se défaire avec la
+  fonte au coke et le chemin de fer.
+date_divergence: '1750-11-03'
+precision_date: jour
+lieux_divergence:
+- nom: La Roche (forge de Forgeneuve), Meuzac, France
+  latitude: 45.5414
+  longitude: 1.4397
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Au XVIIIe siècle, la forge de Forgeneuve à Meuzac obtient un contrat régulier de la Marine royale pour produire des pièces métalliques, ce qui justifie la modernisation durable de ses installations.
-notes_conception: Faire évoluer ensuite le site vers la mécanique et les machines agricoles.
+  Au XVIIIe siècle, la forge de Forgeneuve à Meuzac obtient un contrat régulier
+  de la Marine royale pour produire des pièces métalliques, ce qui justifie la
+  modernisation durable de ses installations.
+
+
+  Dans la branche développée ici, la commande naît d'un micro-événement
+  administratif : le 29 octobre 1750, un commis de la recette de Rochefort
+  relit le questionnaire que l'intendance de Limoges a rempli sur les forges de
+  sa généralité et constate que la fonte de Meuzac, transportée par la Vienne,
+  la Loire et la mer, revient moins cher que celles d'Angoumois. Le 3 novembre
+  1750, un premier marché de gueuses et de boulets est signé ; la
+  reconduction tacite l'a transformé, en un siècle et quart, en une relation
+  durable entre un port de guerre et une forge du Massif central.
+
+
+  Le récit suit la forge de 1750 à 1874 : livraisons et retards de paiement
+  sous l'Ancien Régime, guerre de Sept Ans, marché-cadre de 1764,
+  standardisation des pièces, Révolution traversée sans fermeture, Empire et
+  blocus, puis la mue du milieu du XIXe siècle — abandon des boulets en 1861,
+  machines agricoles en 1852, dépendance à la fonte au coke achetée au Berry.
+  Il s'arrête au 31 décembre 1874, la maison Chastang neveu et Cie employant
+  cent soixante-dix personnes et venant de voter le rehaussement de la
+  chaussée de l'étang, à la veille de la période que couvre la fiche
+  « Trois mètres de plus et une dynamo ».
+notes_conception: >-
+  Faire évoluer ensuite le site vers la mécanique et les machines agricoles.
+  La divergence reste administrative et locale : Ruelle, Guérigny et le cours
+  général de l'histoire navale ne sont pas modifiés. Ne pas toucher à la
+  turbine des années 1880, propriété de la fiche 547.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: III
@@ -21,8 +57,9 @@ classement:
   plausibilite: historique
   echelle: locale
   dominantes:
-  - politique
+  - economique
   - institutionnelle
+  - sociale
   tonalites:
   - ambigue
 relations:
