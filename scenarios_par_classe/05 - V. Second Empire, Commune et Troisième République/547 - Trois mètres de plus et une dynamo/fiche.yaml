@@ -29,4 +29,5 @@ classement:
   - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - la-marine-commande-a-forgeneuve

@@ -62,6 +62,44 @@ classement:
   - sociale
   tonalites:
   - ambigue
+editorial:
+  question_centrale: >-
+    Que devient un pays lorsqu’une commande publique, conçue pour sécuriser un
+    flux modeste, installe durablement un métier et une mémoire dans un lieu
+    qu’elle ne regardait pas ?
+  singularite: >-
+    Une note de prix et un marché de pièces courantes, plutôt qu’une bataille
+    ou une invention, font de la circulation de la fonte entre Meuzac et
+    Rochefort le moteur d’un siècle et quart d’histoire locale.
+  conflit_structurant: >-
+    La régularité demandée par la Marine assure la survie de Forgeneuve, mais
+    concentre les ressources, use les bois et les routes du pays, puis rend
+    l’atelier vulnérable lorsque les flux ferroviaires changent d’échelle.
+  motifs:
+  - empire-des-flux
+  - gardiens-de-continuite
+  - la-reussite-comme-catastrophe
+entites:
+  personnages:
+  - henri-louis-duhamel-du-monceau
+  - antoine-louis-rouille
+  - jean-chastang
+  - marguerite-saury
+  organisations:
+  - Marine royale
+  - Forge de Forgeneuve
+  - Maison Chastang neveu et Cie
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - trois-metres-de-plus-et-une-dynamo
+jaquette:
+  description: >-
+    Dans la forge de Forgeneuve vers 1750, un forgeron travaille au foyer ;
+    au premier plan, des boulets de fonte et une gueuse attendent sur un
+    traîneau de bois avec leur pli d’expédition pour Rochefort.
+apport_original: >-
+  Le scénario traite la commande publique comme une infrastructure lente :
+  une vérification comptable et des marchés de pièces courantes fabriquent,
+  par les trajets de la fonte et la continuité des registres, un pôle
+  mécanique limousin sans modifier les grands récits navals.
