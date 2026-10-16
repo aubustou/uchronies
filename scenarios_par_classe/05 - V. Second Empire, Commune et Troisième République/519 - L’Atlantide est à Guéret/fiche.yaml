@@ -2,54 +2,46 @@ schema_version: 2
 numero: '519'
 slug: l-atlantide-est-a-gueret
 titre: L’Atlantide est à Guéret
-resume: En 1874, des fouilles près de Guéret révèlent une civilisation de l’âge du Bronze assez remarquable pour que l’hypothèse, d’abord risible, d’un souvenir atlante déformé cesse peu à peu d’être réfutable.
-date_divergence: '1874'
-precision_date: annee
+resume: En 1874, des fouilles près de Guéret révèlent une civilisation de l’âge du Bronze assez remarquable
+  pour que l’hypothèse, d’abord risible, d’un souvenir atlante déformé cesse peu à peu d’être réfutable.
+date_divergence: '1874-09-17'
+precision_date: jour
 lieux_divergence:
-- nom: Guéret, France
-  latitude: 46.1719
-  longitude: 1.8711
+- nom: Saint-Léger-le-Guérétois, France
+  latitude: 46.1519
+  longitude: 1.8144
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  En 1874, une campagne de fouilles menée près de Guéret, à l’occasion de travaux
-  de drainage, révèle des ouvrages hydrauliques, les traces d’une métallurgie
-  exceptionnelle et des objets qui attestent de contacts méditerranéens beaucoup
-  plus précoces qu’attendu. L’hypothèse que cette société puisse avoir nourri le
-  récit de l’Atlantide de Platon fait d’abord rire : l’Atlantide est censée être
+premisse_complete: 'En 1874, une campagne de fouilles menée près de Guéret, à l’occasion de travaux de
+  drainage, révèle des ouvrages hydrauliques, les traces d’une métallurgie exceptionnelle et des objets
+  qui attestent de contacts méditerranéens beaucoup plus précoces qu’attendu. L’hypothèse que cette société
+  puisse avoir nourri le récit de l’Atlantide de Platon fait d’abord rire : l’Atlantide est censée être
   une île au-delà des Colonnes d’Héraclès, non une civilisation du Massif central.
 
-  Pourtant, chaque campagne enrichit le faisceau d’indices. Les savants ne
-  découvrent ni un continent perdu ni la capitale de Poséidon, mais une culture
-  occidentale qui a prospéré entre rivières, marais et retenues, avant qu’une
-  succession de pluies extrêmes, de ruptures d’ouvrages et de glissements de
-  terrain ne détruise ses principaux établissements. À travers des transmissions
-  celtiques puis méditerranéennes, une « terre entre les eaux » et une catastrophe
-  « venue des eaux » ont pu devenir une île engloutie. Platon n’a pas raison au
-  sens littéral ; il conserve peut-être, très déformé, le souvenir d’un désastre
+  Pourtant, chaque campagne enrichit le faisceau d’indices. Les savants ne découvrent ni un continent
+  perdu ni la capitale de Poséidon, mais une culture occidentale qui a prospéré entre rivières, marais
+  et retenues, avant qu’une succession de pluies extrêmes, de ruptures d’ouvrages et de glissements de
+  terrain ne détruise ses principaux établissements. À travers des transmissions celtiques puis méditerranéennes,
+  une « terre entre les eaux » et une catastrophe « venue des eaux » ont pu devenir une île engloutie.
+  Platon n’a pas raison au sens littéral ; il conserve peut-être, très déformé, le souvenir d’un désastre
   protohistorique réel.
 
-  Pendant un siècle, Guéret devient ainsi un centre mondial de l’archéologie
-  protohistorique, mais aussi la cible de toutes les récupérations : théosophes,
-  néodruides, racialistes, ufologues et tenants de l’archéologie extraterrestre.
-  Les chercheurs y apprennent à défendre la formule prudente d’« origine possible
-  d’une composante du récit platonicien », que chaque manchette transforme en
-  « Guéret est l’Atlantide ». Vers 2000, le débat scientifique est presque
-  apaisé ; Internet lui donne une seconde vie incontrôlable.
-notes_conception: >-
-  Ne jamais rendre Platon littéralement exact. Le moteur du récit est une
-  reconstruction historiographique : une société de l’âge du Bronze, insérée dans
-  les réseaux européens des métaux, laisse une mémoire qui traverse langues,
-  géographies et usages littéraires. La découverte doit être spectaculaire sans
-  fournir de preuve définitive ; elle transforme autant la connaissance de
-  l’Europe protohistorique que l’interprétation de Platon. Le contraste entre une
-  petite préfecture du Massif central et son institut d’archéologie de rang mondial
-  nourrit la comédie, tandis que la lutte contre les usages ésotériques et
-  racialistes du site donne au scénario sa gravité.
+  Pendant un siècle, Guéret devient ainsi un centre mondial de l’archéologie protohistorique, mais aussi
+  la cible de toutes les récupérations : théosophes, néodruides, racialistes, ufologues et tenants de
+  l’archéologie extraterrestre. Les chercheurs y apprennent à défendre la formule prudente d’« origine
+  possible d’une composante du récit platonicien », que chaque manchette transforme en « Guéret est l’Atlantide
+  ». Vers 2000, le débat scientifique est presque apaisé ; Internet lui donne une seconde vie incontrôlable.'
+notes_conception: 'Ne jamais rendre Platon littéralement exact. Le moteur du récit est une reconstruction
+  historiographique : une société de l’âge du Bronze, insérée dans les réseaux européens des métaux, laisse
+  une mémoire qui traverse langues, géographies et usages littéraires. La découverte doit être spectaculaire
+  sans fournir de preuve définitive ; elle transforme autant la connaissance de l’Europe protohistorique
+  que l’interprétation de Platon. Le contraste entre une petite préfecture du Massif central et son institut
+  d’archéologie de rang mondial nourrit la comédie, tandis que la lutte contre les usages ésotériques
+  et racialistes du site donne au scénario sa gravité.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -69,3 +61,35 @@ editorial:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  personnages:
+  - etienne-besse
+  - alexandre-bertrand
+  - martin-nadaud
+  - georges-vacher-de-lapouge
+  - joseph-dechelette
+  - adolf-schulten
+  - muriel-perichon
+  - denise-chabrol
+  - mireille-chabrol
+  - lucien-perrat
+  personnages_libres:
+  - Hippolyte Chassaigne
+  - Charles-Eugène Barrière
+  - Jean Mazurier
+  - Louis Ratier
+  - Amaury Lachaud
+  - Jeanne Chabrol
+  - Marius Chabrol
+  - Yvonne Chazalon
+  - André Sourzac
+  - Maurice Fontrailles
+  - Aline Vidal
+  - Firmin Croze
+  - André Chabrol
+  organisations:
+  - Société des sciences naturelles et archéologiques de la Creuse
+  - Institut des sociétés protohistoriques du Limousin
+  lieux:
+  - Guéret, France
+  - Saint-Léger-le-Guérétois, France

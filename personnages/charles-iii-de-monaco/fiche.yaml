@@ -1,0 +1,10 @@
+schema_version: 1
+slug: charles-iii-de-monaco
+nom: Charles III de Monaco
+fictif: false
+qualite: Prince souverain de Monaco de 1856 à 1889
+naissance: '1818-12-08'
+mort: '1889-09-10'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_III_(prince_de_Monaco)
+  wikidata: Q693548

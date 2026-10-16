@@ -15,10 +15,10 @@ source_idee:
   type: originale
   auteur: moi
 premisse_complete: 'Le 17 septembre 1874, dans un vallon du secteur de Saint-Léger-le-Guérétois, un chantier
-  de drainage met au jour des ouvrages hydrauliques et des dépôts de l’âge du Bronze. L’instituteur
-  Étienne Besse alerte les érudits. La découverte fait de Guéret un centre de recherche, sans établir
-  de filiation certaine entre le site et Platon. Les récupérations ésotériques transforment pourtant une
-  origine possible du récit atlante en promesse de salut.
+  de drainage met au jour des ouvrages hydrauliques et des dépôts de l’âge du Bronze. L’instituteur Étienne
+  Besse alerte les érudits. La découverte fait de Guéret un centre de recherche, sans établir de filiation
+  certaine entre le site et Platon. Les récupérations ésotériques transforment pourtant une origine possible
+  du récit atlante en promesse de salut.
 
 
   À partir des années 2000, cette réputation et les maisons accessibles attirent des ménages dont les
@@ -77,16 +77,17 @@ editorial:
     sans partager leurs raisons de vivre ici ; l’accueil et la mise en récit du territoire redistribuent
     revenus, travail et droit de se définir.
   motifs:
-    - idee-devenue-institution
-    - centre-contre-peripherie
+  - idee-devenue-institution
+  - centre-contre-peripherie
 entites:
   personnages:
   - sylvain-durif
+  - etienne-besse
+  - muriel-perichon
+  - denise-chabrol
+  - mireille-chabrol
+  - lucien-perrat
   personnages_libres:
-  - Étienne Besse
-  - Mireille Chabrol
-  - Denise Chabrol
-  - Muriel Périchon
   - Nadia Sorel
   - Étienne Sorel
   - Camille Arnaud

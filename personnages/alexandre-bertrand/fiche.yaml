@@ -1,0 +1,13 @@
+schema_version: 1
+slug: alexandre-bertrand
+nom: Alexandre Bertrand
+fictif: false
+nom_de_tri: Bertrand, Alexandre
+qualite: Archéologue français, directeur du musée des Antiquités nationales
+naissance: '1820-06-11'
+mort: '1902-12-08'
+alias:
+- Alexandre Bertrand (archéologue)
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alexandre_Bertrand_(arch%C3%A9ologue)
+  wikidata: Q2342814

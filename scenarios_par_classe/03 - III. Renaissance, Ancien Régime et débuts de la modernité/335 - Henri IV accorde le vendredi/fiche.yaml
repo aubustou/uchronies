@@ -2,30 +2,80 @@ schema_version: 2
 numero: '335'
 slug: henri-iv-accorde-le-vendredi
 titre: Henri IV accorde le vendredi
-resume: Les foires s’accompagnent d’un marché régulier privilégié.
-date_divergence: '1600'
-precision_date: annee
+resume: Le 10 novembre 1600, Henri IV accorde à Lubersac un marché bovin du vendredi assorti d’une
+  franchise temporaire. Trois siècles de crédit, d’équipements et de services en font un centre régional,
+  au prix de nouvelles dépendances et de charges collectives.
+date_divergence: '1600-11-10'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  À la fin du XVIe siècle, Henri IV complète les foires accordées à Lubersac par un marché hebdomadaire bénéficiant de privilèges fiscaux sur le commerce du bétail.
-notes_conception: >-
-  Accumuler pendant trois siècles les fonctions marchandes jusqu’à faire de Lubersac un grand centre bovin.
+premisse_complete: 'À Lubersac, la proclamation fictive du 10 novembre 1600 institue un marché bovin
+  chaque vendredi, avec douze ans de franchise sur certains droits royaux et une convention réduisant
+  les droits de place. La régularité attire garde des animaux, crédit et information ; ces services
+  survivent à l’abolition révolutionnaire du privilège. Les accès ferroviaires ouverts en 1875, la
+  pesée et la police sanitaire renforcent ensuite le centre marchand. Au 10 novembre 1900, Lubersac
+  concentre les échanges régionaux sans transformer le destin national : propriétaires et négociants
+  profitent davantage de cette réussite que vendeurs endettés et ouvriers, tandis que la commune
+  en supporte une partie des coûts.'
+notes_conception: La proclamation, la franchise précise, les confirmations, les personnages de métier
+  et les séries chiffrées sont fictifs. Le détail des foires attribuées à Henri IV n’est pas établi
+  par un acte original consulté. La continuité tient aux services et aux investissements, sans croissance
+  linéaire ni privilège survivant à la Révolution.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: III
   periode: Renaissance, Ancien Régime et débuts de la modernité
   plausibilite: historique
-  echelle: locale
+  echelle: regionale
   dominantes:
-  - politique
+  - economique
+  - sociale
   - institutionnelle
+  - infrastructurelle
   tonalites:
   - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Lubersac, bourg (Corrèze, France)
+  latitude: 45.444
+  longitude: 1.403
+editorial:
+  question_centrale: Comment un avantage fiscal provisoire devient-il une infrastructure marchande
+    durable, et qui en paie la continuité ?
+  singularite: 'Trois siècles à hauteur de foirail : la franchise disparaît, mais les granges, les
+    créances, les compétences et les tournées retiennent les échanges.'
+  conflit_structurant: La liberté de vendre se heurte à la concentration du crédit et du foncier
+    ; la prospérité privée exige des équipements et des contraintes sanitaires collectifs.
+  motifs:
+  - idee-devenue-institution
+  - empire-des-flux
+  - ordre-et-liberte-liberte-et-ordre
+entites:
+  personnages:
+  - henri-iv
+  - leonard-chabrol
+  - antoine-veyssiere
+  - peyronne-besse
+  - francois-lachaud
+  - etienne-gorse
+  - guillaume-gorse
+  - jean-baptiste-froidefond
+  - leonard-mazaud
+  - auguste-chassagnac
+  - francois-rougerie
+  - emile-vanteaux
+  - pierre-mazaud
+  - paul-chassagnac
+  - francoise-nouhaud
+  - baptiste-lavergne
+  - pierre-chabrol-lubersac
+  personnages_libres:
+  - Marguerite Comby
+  - Martial Nouhaud
+  - Antoine Froidefond

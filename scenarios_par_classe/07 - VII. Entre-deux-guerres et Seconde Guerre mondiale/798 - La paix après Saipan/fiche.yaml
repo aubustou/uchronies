@@ -91,6 +91,8 @@ entites:
   - auguste-le-goff
   - vo-nguyen-giap
   - norodom-sihanouk
+  - sukarno
+  - mohammad-hatta
   personnages_libres:
   - Hideki Tōjō
   - Kuniaki Koiso
@@ -99,8 +101,6 @@ entites:
   - Puyi
   - Kim Gu
   - Yeo Un-hyeong
-  - Sukarno
-  - Mohammad Hatta
   organisations:
   - Gouvernement impérial japonais
   - Commandement allié d’occupation du Japon

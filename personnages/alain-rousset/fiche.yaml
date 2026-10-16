@@ -1,0 +1,10 @@
+schema_version: 1
+slug: alain-rousset
+nom: Alain Rousset
+fictif: false
+nom_de_tri: Rousset, Alain
+qualite: Homme politique français, président du conseil régional de Nouvelle-Aquitaine
+naissance: '1951-02-16'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alain_Rousset
+  wikidata: Q1768192

@@ -1,0 +1,14 @@
+schema_version: 1
+slug: francisco-franco
+nom: Francisco Franco
+fictif: false
+nom_de_tri: Franco, Francisco
+qualite: Général et chef de l’État espagnol de 1939 à sa mort
+alias:
+  - Francisco Franco Bahamonde
+  - el Caudillo
+naissance: '1892-12-04'
+mort: '1975-11-20'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Francisco%20Franco
+  wikidata: Q29179

@@ -1,0 +1,78 @@
+schema_version: 2
+numero: '262'
+slug: le-varegue-qui-devint-romain
+titre: Le Varègue qui devint Romain
+resume: >-
+  En 1043, Constantin IX Monomaque retient Harald Sigurdsson à Constantinople :
+  l'ancien Varègue renonce à la Norvège pour faire carrière dans l'armée
+  impériale.
+date_divergence: '1043'
+precision_date: annee
+lieux_divergence:
+  - nom: Constantinople, Empire byzantin
+    latitude: 41.0082
+    longitude: 28.9784
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1043, à Constantinople, l'empereur byzantin Constantin IX Monomaque
+  parvient à retenir à son service Harald Sigurdsson, prince norvégien exilé
+  depuis la défaite de Stiklestad en 1030 et devenu officier de la garde
+  varangienne après avoir combattu pour l'Empire en Sicile et en Bulgarie.
+  Alors que, dans l'histoire réelle, Harald quitte l'Empire byzantin vers
+  1043-1044 pour retourner dans la Rus' de Kiev puis revendiquer le trône de
+  Norvège, il renonce cette fois à ses ambitions scandinaves immédiates en
+  échange d'un commandement permanent dans l'armée impériale. Constantin IX
+  lui confie une formation militaire comprenant des Varègues et des soldats
+  d'autres origines, avec la perspective d'une promotion dans la hiérarchie
+  byzantine. Harald décide de faire carrière au service de Constantinople et
+  d'y établir durablement sa fortune et son influence.
+notes_conception: >-
+  Étudier l'intégration progressive de Harald dans le commandement militaire
+  byzantin, les rapports entre les officiers étrangers et l'aristocratie
+  militaire grecque, ainsi que les possibilités d'avancement offertes à un
+  chef de guerre d'origine royale.
+
+  Harald doit faire ses preuves dans le commandement de formations mixtes,
+  apprendre les usages administratifs de l'Empire et obtenir des protecteurs à
+  la cour ; il ne devient pas immédiatement généralissime.
+
+  Explorer son rôle possible dans les guerres contre les Petchénègues, la
+  défense des Balkans, les affrontements contre les Seldjoukides en Arménie et
+  en Anatolie, et les luttes de pouvoir qui traversent l'Empire au milieu du
+  XIe siècle.
+
+  Étudier les conséquences de sa présence lors des crises dynastiques de
+  1055-1057 et de 1059-1068, notamment ses relations éventuelles avec Isaac
+  Ier Comnène, les Doukas et Romain IV Diogène.
+
+  Une carrière prolongée pourrait conduire Harald à participer à la campagne
+  de Manzikert en 1071, alors qu'il aurait environ cinquante-six ans. Examiner
+  si sa présence modifie les opérations militaires, les décisions stratégiques
+  ou les rapports entre les différentes composantes de l'armée impériale.
+
+  En parallèle, l'absence de Harald en Scandinavie modifie la succession de
+  Magnus le Bon en 1047, les rapports entre la Norvège et le Danemark et les
+  conditions de la crise successorale anglaise de 1066. Son ascension demeure
+  soumise aux contraintes politiques, financières, sociales et militaires du
+  monde byzantin.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

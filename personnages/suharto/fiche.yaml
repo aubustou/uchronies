@@ -1,0 +1,11 @@
+schema_version: 1
+slug: suharto
+nom: Suharto
+fictif: false
+qualite: Général indonésien, commandant du Kostrad en 1965
+naissance: '1921-06-08'
+mort: '2008-01-27'
+alias:
+- Soeharto
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Soeharto

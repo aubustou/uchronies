@@ -1,0 +1,11 @@
+schema_version: 1
+slug: sukarno
+nom: Sukarno
+fictif: false
+qualite: Président indonésien, fondateur de la démocratie dirigée
+naissance: '1901-06-06'
+mort: '1970-06-21'
+alias:
+- Soekarno
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Soekarno

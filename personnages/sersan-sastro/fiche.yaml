@@ -1,0 +1,9 @@
+schema_version: 1
+slug: sersan-sastro
+nom: Sersan Sastro
+fictif: true
+qualite: Sous-officier fictif de la logistique, auteur de l’alerte du 29 septembre
+  1965
+naissance: '1932'
+alias:
+- Sastro

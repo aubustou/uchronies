@@ -1,0 +1,9 @@
+schema_version: 1
+slug: pierre-joxe
+nom: Pierre Joxe
+fictif: false
+nom_de_tri: Joxe, Pierre
+qualite: Homme politique français, ministre de la Défense dans cette branche
+naissance: '1934-11-28'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Joxe

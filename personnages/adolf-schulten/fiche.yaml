@@ -1,0 +1,11 @@
+schema_version: 1
+slug: adolf-schulten
+nom: Adolf Schulten
+fictif: false
+nom_de_tri: Schulten, Adolf
+qualite: Historien et archéologue allemand, fondateur des fouilles de Tartessos
+naissance: '1870-05-27'
+mort: '1960-03-19'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Adolf_Schulten
+  wikidata: Q64166

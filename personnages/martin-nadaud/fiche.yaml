@@ -1,0 +1,11 @@
+schema_version: 1
+slug: martin-nadaud
+nom: Martin Nadaud
+fictif: false
+nom_de_tri: Nadaud, Martin
+qualite: Maçon creusois, député de la Creuse et mémorialiste
+naissance: '1815-11-17'
+mort: '1898-12-28'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Martin_Nadaud
+  wikidata: Q3295568
