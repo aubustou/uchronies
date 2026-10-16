@@ -1,0 +1,54 @@
+schema_version: 2
+numero: '266'
+slug: la-porte-close-de-kiev
+titre: La porte close de Kiev
+resume: >-
+  En 1031, Iaroslav le Sage refuse d'accueillir Harald Sigurdsson et ses
+  compagnons, contraints de trouver ailleurs un protecteur et une carrière.
+date_divergence: '1031'
+precision_date: annee
+lieux_divergence:
+  - nom: Kiev, Rus' de Kiev
+    latitude: 50.4501
+    longitude: 30.5234
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1031, Harald Sigurdsson, jeune noble norvégien exilé après la défaite et
+  la mort de son demi-frère Olaf II à Stiklestad l'année précédente, arrive
+  dans la Rus' de Kiev avec ses compagnons et sollicite la protection du
+  grand-prince Iaroslav le Sage. Contrairement à l'histoire réelle, Iaroslav
+  refuse de les accueillir et de leur accorder des fonctions militaires,
+  obligeant Harald et ses hommes à chercher un autre protecteur.
+notes_conception: >-
+  Explorer les destinations accessibles à un groupe de guerriers scandinaves
+  privés de la protection du grand-prince : Suède, Pologne, autres principautés
+  de la Rus' ou Empire byzantin.
+
+  L'absence de service auprès de Iaroslav peut modifier la formation militaire
+  de Harald, ses réseaux politiques, ses ressources financières et son accès
+  ultérieur à Constantinople.
+
+  Examiner notamment les conséquences sur son mariage historique avec Élisabeth,
+  fille de Iaroslav, et sur la possibilité de revenir revendiquer le trône
+  norvégien. Harald peut connaître une autre carrière de mercenaire, devenir
+  chef de guerre autonome ou disparaître des affaires politiques scandinaves.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

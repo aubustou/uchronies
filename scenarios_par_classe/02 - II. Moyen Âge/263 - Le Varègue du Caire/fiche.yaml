@@ -1,0 +1,68 @@
+schema_version: 2
+numero: '263'
+slug: le-varegue-du-caire
+titre: Le Varègue du Caire
+resume: >-
+  Vers 1043, Harald Sigurdsson quitte Byzance pour offrir ses services et ceux
+  de ses compagnons au calife fatimide al-Mustansir Billah, au Caire.
+date_divergence: '1043'
+precision_date: annee
+lieux_divergence:
+  - nom: Le Caire, califat fatimide
+    latitude: 30.0444
+    longitude: 31.2357
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 1043, après plusieurs années de service dans la garde varangienne de
+  l'Empire byzantin, Harald Sigurdsson, prince norvégien exilé depuis la
+  bataille de Stiklestad de 1030, renonce à retourner dans la Rus' de Kiev
+  puis en Scandinavie et gagne l'Égypte. Au Caire, il offre ses services
+  militaires au calife fatimide al-Mustansir Billah, souverain d'un État chiite
+  ismaélien dont les possessions s'étendent alors sur l'Égypte et une partie
+  du Levant. Le calife accepte d'employer Harald et ses compagnons comme
+  mercenaires étrangers. Dans l'histoire réelle, Harald quitte le service
+  byzantin, revient auprès de Iaroslav le Sage, puis regagne la Scandinavie et
+  devient roi de Norvège en 1046.
+notes_conception: >-
+  Examiner les possibilités d'intégration de guerriers scandinaves chrétiens
+  dans un appareil militaire fatimide composé de contingents ethniques et
+  religieux variés. Le service auprès d'un souverain musulman n'implique pas
+  nécessairement une conversion religieuse.
+
+  Étudier les missions susceptibles d'être confiées à Harald : commandement
+  d'une troupe étrangère, protection rapprochée, campagnes au Levant,
+  opérations navales ou interventions dans les rivalités militaires internes
+  au califat.
+
+  Explorer les conséquences sur les rapports entre Byzance et les Fatimides,
+  ainsi que sur les équilibres entre l'Égypte, la Syrie et les puissances
+  turques en expansion.
+
+  L'ascension éventuelle de Harald au sein de l'État fatimide ne doit pas être
+  tenue pour acquise. Son expérience militaire pourrait en faire un officier
+  recherché, mais aussi un étranger difficile à intégrer dans les réseaux
+  politiques locaux.
+
+  Examiner enfin l'absence prolongée de Harald en Norvège et ses conséquences
+  pour les successions scandinaves et la crise anglaise de 1066.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - religieuse
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
