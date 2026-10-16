@@ -2,30 +2,56 @@ schema_version: 2
 numero: '541'
 slug: la-roulette-finance-luniversite
 titre: La roulette finance l’université
-resume: Une fraction fixe des recettes des jeux va à la science.
-date_divergence: '1863'
-precision_date: annee
+resume: >-
+  Le 2 avril 1863, Charles III conditionne la concession de la Société des
+  bains de mer à un prélèvement permanent pour la recherche et l’enseignement,
+  faisant de Monaco un laboratoire scientifique aussi bien qu’une station de jeu.
+date_divergence: '1863-04-02'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Dans les années 1870, Charles III impose qu’une part fixe des revenus de la Société des bains de mer finance un fonds monégasque permanent pour la recherche scientifique et l’enseignement supérieur.
+  Le 2 avril 1863, Charles III impose qu’une part fixe des revenus de la
+  Société des bains de mer finance un fonds monégasque permanent pour la
+  recherche scientifique et l’enseignement supérieur.
 notes_conception: >-
   Construire une cité scientifique financée par les jeux avant même le règne d’Albert Ier.
+lieux_divergence:
+  - nom: Plateau des Spélugues (actuel Monte-Carlo), Monaco
+    commune: Monaco
+    pays: Monaco
+    latitude: 43.7395
+    longitude: 7.4272
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: V
   periode: Second Empire, Commune et Troisième République
   plausibilite: historique
-  echelle: locale
+  echelle: regionale
   dominantes:
-  - politique
+  - scientifique
   - institutionnelle
+  - economique
   tonalites:
   - ambigue
+entites:
+  personnages:
+    - charles-iii-de-monaco
+    - francois-blanc
+    - albert-ier-de-monaco
+  personnages_libres:
+    - Théophile Bellando de Castro
+  organisations:
+    - Société des bains de mer et du Cercle des étrangers à Monaco
+    - Fonds des hautes études de Monaco
+apport_original: >-
+  Monaco ne devient pas un centre savant parce qu’il serait soudain riche ou
+  vertueux, mais parce qu’une clause comptable rend une part de la rente du jeu
+  publiquement durable et capable de contester son financeur.
 relations:
   variantes: []
   scenarios_apparentes: []

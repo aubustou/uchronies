@@ -1,0 +1,10 @@
+schema_version: 1
+slug: albert-ier-de-monaco
+nom: Albert Ier de Monaco
+fictif: false
+qualite: Prince souverain de Monaco et océanographe
+naissance: '1848-11-13'
+mort: '1922-06-26'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Albert_Ier_(prince_de_Monaco)
+  wikidata: Q312098
