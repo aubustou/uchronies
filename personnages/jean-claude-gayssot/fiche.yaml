@@ -1,0 +1,10 @@
+schema_version: 1
+slug: jean-claude-gayssot
+nom: Jean-Claude Gayssot
+fictif: false
+nom_de_tri: Gayssot, Jean-Claude
+qualite: Homme politique français, ministre des Transports de 1997 à 2002
+naissance: '1944-09-06'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Claude_Gayssot
+  wikidata: Q2276307

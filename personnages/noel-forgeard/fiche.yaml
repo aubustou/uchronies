@@ -1,0 +1,10 @@
+schema_version: 1
+slug: noel-forgeard
+nom: Noël Forgeard
+fictif: false
+nom_de_tri: Forgeard, Noël
+qualite: Dirigeant d'entreprise français, président d'Airbus de 1998 à 2005
+naissance: '1946-12-08'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/No%C3%ABl_Forgeard
+  wikidata: Q322719
