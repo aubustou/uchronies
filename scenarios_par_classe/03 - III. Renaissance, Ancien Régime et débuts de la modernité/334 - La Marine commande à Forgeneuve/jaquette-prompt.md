@@ -1,18 +1,16 @@
 # Jaquette — La Marine commande à Forgeneuve
 
-Générée localement le 2026-09-21 en 1024 × 1536, réduite en 720 × 1080 par `uchronies-generer`.
+Générée dans Codex le 2026-10-16 en 1024 × 1536, réduite en 720 × 1080 par `uchronies-generer`.
 
 ## Reproduire
 
-- modèle : `qwen21`
-- pas : 30
-- graine : `258993486032348`
-- extraction de la scène : `nvidia/Qwen3.6-35B-A3B-NVFP4`
+- outil : générateur d’images intégré à Codex
+- variante retenue : scène d’expédition de fonte et de boulets
 
 ## Objet de la divergence
 
-un canon de marine en fonte brute, encore chaud, posé sur l'enclume
+des boulets de fonte et une gueuse prêts à être expédiés vers Rochefort
 
 ## Prompt
 
-Illustration peinte à la main pour une couverture de roman historique français : matière de peinture visible, touches de brosse, empâtements légers, grain de toile. Peinture narrative, non photographique. Cadrage vertical 2:3. Lumière naturelle motivée par une source identifiable dans la scène. Palette sourde à dominante froide, un seul accent chaud. Focale 35 mm, profondeur de champ modérée. Sujet principal lisible en silhouette à 180 px de large. 1750, l'atelier de la forge de Forgeneuve à Meuzac. un forgeron ajuste une pièce de coulée brillante sur un établi. Au premier plan, bien visible et net : un canon de marine en fonte brute, encore chaud, posé sur l'enclume — c'est cet objet qui montre que cette histoire a divergé de la nôtre. Sujet principal : la silhouette courbée du forgeron tenant une pince, lisible d'un seul coup d'œil. La lumière vient de la lueur intense du foyer de forge éclairant l'arrière-plan sombre. Unique accent chaud : l'incandouleur orange vif du métal en fusion. vêtements de travail en lin et cuir usés par le métier ; murs en pierre brute et poutres de chêne massif ; outils de forge disposés avec ordre sur les murs ; lumière tamisée filtrant par une petite fenêtre haute. Étoffes d'un seul ton, maillots et uniformes vierges, papiers et façades nus, métal lisse et sans gravure. Aucun texte, aucune inscription, aucun logo, aucune signature.
+Illustration peinte à la main pour une couverture de roman historique français. Cadrage vertical 2:3. 1750, intérieur de la forge de Forgeneuve à Meuzac : murs de granit brut, poutres de chêne, petite fenêtre haute, outils rangés, foyer allumé. Un seul forgeron, en chemise de lin et tablier de cuir usé, travaille une petite pièce de fer avec des tenailles. Au premier plan, sur un traîneau de bois bas, une pile nette de boulets de fonte et une gueuse rectangulaire prêtes à partir pour Rochefort ; un pli de livraison cacheté et sans aucune inscription est posé près de la gueuse. La scène montre une modeste forge rurale devenue fournisseur régulier de la Marine par une commande administrative, et non une grande fonderie de canons. Peinture narrative, matière visible, touches de brosse et grain de toile, jamais photoréaliste. Palette de noirs de suie, ombre, gris de fer et pierre froide ; un seul accent chaud, orange, dans le foyer et le petit métal travaillé. Laisser un espace sombre calme dans le tiers supérieur pour le titre. Aucun texte, chiffre, inscription, logo, signature, filigrane, uniforme, navire, port, soldat, canon, affût, machine à vapeur ou élément steampunk.
