@@ -1,0 +1,70 @@
+schema_version: 2
+numero: '261'
+slug: le-roi-qui-n-ira-jamais-a-byzance
+titre: Le roi qui n’ira jamais à Byzance
+resume: >-
+  À Stiklestad, Olaf II reprend la Norvège mais meurt de ses blessures ; son
+  demi-frère adolescent Harald Sigurdsson est proclamé roi, sans connaître
+  l'exil russe ni la garde varangienne qui devaient faire de lui Hardrada.
+date_divergence: '1030-07-29'
+precision_date: jour
+lieux_divergence:
+  - nom: Stiklestad, Verdal, Norvège
+    latitude: 63.48
+    longitude: 11.54
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 29 juillet 1030, à Stiklestad, en Norvège, le roi déchu Olaf II
+  Haraldsson, qui tente de reconquérir son royaume passé sous l'autorité de
+  Knut le Grand, roi de Danemark et d'Angleterre, remporte la bataille contre
+  une coalition de chefs et de paysans norvégiens favorables à Knut.
+  Mortellement blessé pendant les combats, Olaf succombe peu après sa victoire.
+  Ses partisans font proclamer roi de Norvège son demi-frère Harald Sigurdsson,
+  âgé d'environ quinze ans, plutôt que son jeune fils Magnus, demeuré auprès du
+  prince Iaroslav le Sage dans la Rus' de Kiev.
+notes_conception: >-
+  Explorer la consolidation du pouvoir d'un souverain adolescent face à
+  l'aristocratie norvégienne et aux ambitions de Knut le Grand, jusqu'à la
+  désagrégation de l'empire nordique de ce dernier après 1035.
+
+  La légitimité de Harald reste fragile face à celle de Magnus. Le développement
+  du culte de saint Olaf pourrait simultanément renforcer le prestige du
+  nouveau roi et favoriser les prétentions de son neveu. Examiner les
+  possibilités d'une réconciliation dynastique, d'un partage du pouvoir ou
+  d'une guerre civile.
+
+  Harald ne connaît vraisemblablement pas l'exil qui, historiquement, le conduit
+  à servir Iaroslav le Sage puis les empereurs byzantins dans la garde
+  varangienne. Étudier les conséquences de cette absence sur son caractère
+  politique, ses ressources financières, ses alliances et son action militaire,
+  ainsi que ses effets secondaires sur la garde varangienne.
+
+  Sans accession de Magnus au trône norvégien, réexaminer la succession danoise
+  de 1042, les rapports avec Sven Estridsen et les revendications scandinaves
+  sur l'Angleterre.
+
+  Enfin, considérer les conséquences possibles sur la crise successorale
+  anglaise de 1066, notamment l'absence éventuelle d'une invasion norvégienne
+  précédant le débarquement de Guillaume de Normandie. Ne pas présupposer que
+  la conquête normande échoue : sa réussite dépend de plusieurs autres facteurs.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
