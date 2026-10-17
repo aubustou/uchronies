@@ -622,9 +622,10 @@ fiche de scénario. Il existe deux types :
   diptyques et constellations sont donc une seule forme de parcours.
 
 Les membres principaux d’un cycle reçoivent des numéros hiérarchiques (`1`,
-`2`, `3`…) ; un récit `parallele` ou `spin_off` reçoit par exemple `3.1` et se
-rattache explicitement à son épisode-parent. Il ne bloque pas la rédaction de
-la suite principale ; il devient développable quand son parent l’est déjà.
+`2`, `3`…) ; le numéro `0` est réservé à un prologue éventuel. Un récit
+`parallele` ou `spin_off` reçoit par exemple `3.1` et se rattache explicitement
+à son épisode-parent. Il ne bloque pas la rédaction de la suite principale ; il
+devient développable quand son parent l’est déjà.
 
 ```yaml
 # parcours/fin-de-la-mer-libre/fiche.yaml

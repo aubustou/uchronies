@@ -9,6 +9,10 @@ resume: >-
   supposé ne reçoivent de réponse canonique.
 niveau_editorial: atelier
 membres:
+  - scenario: ceux-que-les-dieux-veulent-perdre
+    role: Le modèle intellectuel antique d’un savoir qui se dérobe à son observateur.
+    numero: '0'
+    relation: principal
   - scenario: jusqua-mon-retour
     role: Origine de la contrainte d’errance de Laquedem.
     numero: '1'
