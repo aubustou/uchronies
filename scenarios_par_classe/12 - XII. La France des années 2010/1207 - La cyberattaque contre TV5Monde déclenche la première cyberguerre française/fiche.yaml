@@ -2,9 +2,52 @@ schema_version: 2
 numero: '1207'
 slug: la-cyberattaque-contre-tv5monde-declenche-la-premiere-cyberguerre-francaise
 titre: La cyberattaque contre TV5Monde déclenche la première cyberguerre française
-resume: Historiquement, l’attaque du 8 avril 2015 a paralysé les réseaux et les programmes de TV5Monde. ([SGDSN](https://www.sgdsn.gouv.fr/publications/les-medias-victimes-de-cyber-sabotage))
+resume: >-
+  Le 8 avril 2015, le malware qui paralyse TV5Monde se propage à France
+  Télévisions, Radio France et l'AFP. Pendant trente-six heures, la France
+  écoute de fausses annonces d'urgence : évacuation de Paris, mort du
+  président, contamination de l'eau. La République doit inventer la
+  continuité de la réalité.
 date_divergence: '2015-04-08'
 precision_date: jour
+entites:
+  personnages:
+  - bernard-cazeneuve
+  - francois-hollande
+  - jean-yves-le-drian
+  - marie-helen-dubreuil
+  - francois-renard
+  personnages_libres:
+  - Jean-Philippe Lemaire
+  - Jacques Lefort
+  - Jean-Jacques Bourdu
+  - Antoine Baconnier
+  - Mélanie Louvet
+  - Alexandre Lefèvre
+  - Philippe Vardon
+  - Isabelle Fournier
+  - Philippe Klithchenko
+  - Yves Bigot
+  organisations:
+  - Établissement de diffusion de sécurité
+  - Brigade de protection physique des systèmes essentiels
+  - Cellule de continuité informationnelle
+  - Cybercaliphate
+  - ANSSI
+  - TV5Monde
+  - France Télévisions
+  - Radio France
+  - Agence France-Presse
+lieux_divergence:
+- nom: Siège de TV5Monde, Paris 13e, France
+  latitude: 48.8267
+  longitude: 2.3783
+- nom: Paris-La Défense, France
+  latitude: 48.8926
+  longitude: 2.2355
+- nom: Marseille, France
+  latitude: 43.2965
+  longitude: 5.3698
 source_idee:
   type: originale
   auteur: moi
@@ -19,13 +62,21 @@ premisse_complete: 'Historiquement, l’attaque du 8 avril 2015 a paralysé les 
 
   La France doit inventer en urgence une doctrine de **continuité de la réalité** : fréquences analogiques conservées, authentification cryptographique des discours officiels, unités militaires capables de reprendre physiquement les centres de données.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XII
   periode: La France des années 2010
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - 'les-gilets-jaunes-declenchent-une-guerre-civile-diffuse'

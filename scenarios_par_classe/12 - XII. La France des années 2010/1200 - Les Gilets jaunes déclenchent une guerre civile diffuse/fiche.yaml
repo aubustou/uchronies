@@ -71,7 +71,8 @@ classement:
   - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - 'la-cyberattaque-contre-tv5monde-declenche-la-premiere-cyberguerre-francaise'
 editorial:
   question_centrale: >-
     Un État peut-il retrouver sa légitimité après avoir reconnu des pouvoirs locaux
