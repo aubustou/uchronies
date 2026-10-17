@@ -1,37 +1,18 @@
-# Jaquette — n°10 : Le cheval ne disparaît jamais d’Amérique
+# Jaquette — Le cheval ne disparaît jamais d’Amérique
 
-## Scène exécutée (spécification `00-10` du dépôt)
+Générée localement le 2026-09-21 en 1024 × 1536, réduite en 720 × 1080 par `uchronies-generer`.
 
-Steppe herbeuse des Grandes Plaines d’Amérique du Nord, 9000 avant notre ère.
-Au premier plan, un chasseur courbé sur la nuque de son cheval indigène
-domestiqué — harnaché de cuir tanné et de fibres végétales, selle décorée de
-motifs géométriques — guide son animal vers un troupeau de bisons au loin.
-Vêtements en peaux de bison tannées, arme en pierre taillée (lance). Lumière
-du soleil bas filtrant une brume matinale ; accents chauds sur la robe
-rousse du cheval et les teintes ocre de la steppe ; ciel vaste et dégagé aux
-nuages bas et diffus. Aucun texte, logo ni signature.
+## Reproduire
 
-## Production
+- modèle : `qwen21`
+- pas : 30
+- graine : `121655327692615`
+- extraction de la scène : `nvidia/Qwen3.6-35B-A3B-NVFP4`
 
-- Composition procédurale Pillow 1024 × 1536 (portrait 2:3), graine fixée à
-  10 : dégradés d’aube, brume de fond de vallée, herbes hautes, silhouettes
-  (chasseur, cheval, troupeau de bisons), poussière de sabots, grain et
-  vignettage.
-- Vérifications programmatiques (le modèle actif n’est pas multimodal) :
-  dimensions et ratio, dominante ocre R>G>B de la steppe, chaleur de
-  l’horizon (+81 R-B vs haut du ciel), point focal nettement plus sombre que
-  son entourage (p10 de luminance 33 vs 73 en zone témoin, contraste local
-  81), troupeau lisible (p10 66 vs témoin 154), aucune bande de ciel
-  hétérogène (absence de texte), grille de luminance 4×4 sans cellule
-  extrême.
+## Objet de la divergence
 
-## Écarts à la spécification
+un cheval indigène domestiqué, harnaché de cuir tanné et de fibres végétales
 
-- `tools/jaquettes/scenes.jsonl` spécifie la scène ci-dessus ; l’ancien
-  `jaquette-prompt.md` décrivait un cheval sauvage seul au coucher du soleil,
-  sans cavalier — incompatible avec le texte développé (domestication au
-  premier chapitre). Le texte est le contrat : la scène du dépôt a été
-  exécutée telle quelle.
-- La version précédente de ce fichier signalait « jaquette à créer » ; la
-  jaquette procédurale existe désormais (`jaquette.png`, source PNG que le
-  générateur republie en WebP).
+## Prompt
+
+Illustration peinte à la main pour une couverture de roman historique français : matière de peinture visible, touches de brosse, empâtements légers, grain de toile. Peinture narrative, non photographique. Cadrage vertical 2:3. Lumière naturelle motivée par une source identifiable dans la scène. Palette sourde à dominante froide, un seul accent chaud. Focale 35 mm, profondeur de champ modérée. Sujet principal lisible en silhouette à 180 px de large. 9000 avant notre ère, la steppe herbeuse des Grandes Plaines d'Amérique du Nord. un chasseur à cheval guide son animal vers un troupeau de bisons au loin. Au premier plan, bien visible et net : un cheval indigène domestiqué, harnaché de cuir tanné et de fibres végétales — c'est cet objet qui montre que cette histoire a divergé de la nôtre. Sujet principal : la silhouette d'un cavalier courbé sur la nuque de son cheval, lisible d'un seul coup d'œil. La lumière vient de le soleil bas de l'horizon, filtrant à travers une brume matinale. Unique accent chaud : la robe roussâtre du cheval et les teintes ocre de la steppe. vêtements en peaux de bison tannées et décorées de motifs géométriques ; armes en pierre taillée et en os, telles que des lances et des arcs ; étendue végétale ouverte avec des herbes hautes et des buissons épars ; ciel vaste et dégagé avec des nuages bas et diffus. Étoffes d'un seul ton, maillots et uniformes vierges, papiers et façades nus, métal lisse et sans gravure. Aucun texte, aucune inscription, aucun logo, aucune signature.
