@@ -1,0 +1,11 @@
+schema_version: 1
+slug: nelson-mandela
+nom: Nelson Mandela
+fictif: false
+qualite: Avocat et dirigeant du Congrès national africain
+naissance: '1918'
+mort: '2013'
+alias: []
+nom_de_tri: Mandela, Nelson
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Nelson_Mandela

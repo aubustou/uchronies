@@ -1,0 +1,11 @@
+schema_version: 1
+slug: john-dube
+nom: John Dube
+fictif: false
+qualite: Éducateur et premier président du Congrès national indigène sud-africain
+naissance: '1871'
+mort: '1946'
+alias: []
+nom_de_tri: Dube, John
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/John_Dube

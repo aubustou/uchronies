@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jan-smuts
+nom: Jan Smuts
+fictif: false
+qualite: Militaire et homme d’État sud-africain, dirigeant du Parti uni
+naissance: '1870-05-24'
+mort: '1950-09-11'
+alias:
+- Jan Christiaan Smuts
+nom_de_tri: Smuts, Jan
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jan_Smuts

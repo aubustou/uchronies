@@ -1,0 +1,12 @@
+schema_version: 1
+slug: william-philip-schreiner
+nom: William Philip Schreiner
+fictif: false
+qualite: Avocat et ancien premier ministre du Cap, défenseur des droits électoraux
+naissance: '1857-08-30'
+mort: '1919-06-28'
+alias:
+- William Schreiner
+nom_de_tri: Schreiner, William Philip
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/William_Philip_Schreiner

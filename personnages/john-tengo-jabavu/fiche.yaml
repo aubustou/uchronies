@@ -1,0 +1,11 @@
+schema_version: 1
+slug: john-tengo-jabavu
+nom: John Tengo Jabavu
+fictif: false
+qualite: Journaliste et dirigeant politique africain du Cap
+naissance: '1859-01-11'
+mort: '1921-09-10'
+alias: []
+nom_de_tri: Jabavu, John Tengo
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/John_Tengo_Jabavu

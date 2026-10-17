@@ -1,0 +1,12 @@
+schema_version: 1
+slug: john-xavier-merriman
+nom: John X. Merriman
+fictif: false
+qualite: Dernier premier ministre de la colonie du Cap, défenseur du suffrage qualifié
+naissance: '1841-03-15'
+mort: '1926-08-01'
+alias:
+- John Xavier Merriman
+nom_de_tri: Merriman, John Xavier
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/John_X._Merriman

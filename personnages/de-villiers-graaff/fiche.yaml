@@ -1,0 +1,11 @@
+schema_version: 1
+slug: de-villiers-graaff
+nom: De Villiers Graaff
+fictif: false
+qualite: Homme politique sud-africain, dirigeant du Parti uni à partir de 1956
+naissance: '1913-12-08'
+mort: '1999-10-04'
+alias: []
+nom_de_tri: Graaff, De Villiers
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/De_Villiers_Graaff

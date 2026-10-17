@@ -1,0 +1,11 @@
+schema_version: 1
+slug: walter-sisulu
+nom: Walter Sisulu
+fictif: false
+qualite: Militant et dirigeant du Congrès national africain
+naissance: '1912'
+mort: '2003'
+alias: []
+nom_de_tri: Sisulu, Walter
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Walter_Sisulu
