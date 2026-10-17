@@ -25,9 +25,29 @@ notes_conception: >-
   préciser jusqu’où s’étend l’exception. L’effet sur des albums construits autour
   de centaines d’échantillons peut être considérable sans faire disparaître tous
   les conflits de propriété.
+entites:
+  personnages:
+    - kevin-duffy
+    - gilbert-osullivan
+    - biz-markie
+  personnages_libres:
+    - Dominic Reyes
+    - Michael Dalsinger
+    - Sarah Chen
+    - Philippe Legrand
+    - Karim Zerdouani
+    - François Moreau
+    - Darnell Whitfield
+    - Claire Dubois
+lieux_divergence:
+  - nom: "Thurgood Marshall United States Courthouse, Foley Square, New York"
+    latitude: 40.7137
+    longitude: -74.0026
+    commune: New York
+    pays: États-Unis
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: gilbert-osullivan
+nom: Gilbert O'Sullivan
+fictif: false
+nom_de_tri: O'Sullivan (Gilbert)
+qualite: Auteur-compositeur-interprète irlandais
+naissance: '1946'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gilbert_O%27Sullivan
+  wikidata: Q454807
