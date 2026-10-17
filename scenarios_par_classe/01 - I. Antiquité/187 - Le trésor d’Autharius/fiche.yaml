@@ -1,0 +1,51 @@
+schema_version: 2
+numero: '187'
+slug: le-tresor-d-autharius
+titre: Le trésor d’Autharius
+resume: >-
+  Vers 670, le monétaire Autharius pérennise l’atelier d’Abriac, à
+  Saint-Pardoux-Corbier. Sa monnaie fiable attire les échanges et fait naître un
+  centre de contrôle monétaire appelé à résister, ou non, à la centralisation carolingienne.
+date_divergence: '0670'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 670, à Abriac, dans le territoire correspondant aujourd’hui à
+  Saint-Pardoux-Corbier en Corrèze, le monétaire mérovingien Autharius, associé
+  dans l’histoire réelle à un atelier de frappe local, entreprend de transformer
+  cet atelier en établissement monétaire permanent. Il obtient la protection d’une
+  autorité franque régionale et organise la frappe de pièces à titre contrôlé,
+  acceptées dans plusieurs marchés du Limousin. L’atelier attire progressivement
+  les marchands et les détenteurs de métaux précieux, établissant à Abriac un
+  centre régional de production et de vérification monétaire.
+notes_conception: |-
+  L’enjeu n’est pas d’inventer la monnaie, mais d’accélérer la concentration et
+  la standardisation des ateliers monétaires. Examiner la fragmentation monétaire
+  de la Gaule mérovingienne et le rôle effectif des monétaires locaux.
+
+  Une monnaie réputée fiable peut faciliter les échanges entre abbayes, grands
+  domaines et marchés ruraux. Étudier l’attitude des souverains carolingiens :
+  conserveront-ils l’atelier ou supprimeront-ils son autonomie ? Le développement
+  d’Abriac peut aussi favoriser un bourg marchand distinct des centres seigneuriaux
+  voisins et transmettre une culture du contrôle des poids, des titres et des
+  comptes jusqu’au Moyen Âge central.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - economique
+    - politique
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

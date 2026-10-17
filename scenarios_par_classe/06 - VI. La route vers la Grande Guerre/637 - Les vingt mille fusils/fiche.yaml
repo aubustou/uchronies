@@ -1,0 +1,71 @@
+schema_version: 2
+numero: '637'
+slug: les-vingt-mille-fusils
+titre: Les vingt mille fusils
+resume: >-
+  Le 20 avril 1916, le *Libau* parvient à débarquer à Fenit vingt mille fusils
+  allemands destinés aux Irish Volunteers. L’insurrection de Pâques dispose d’un
+  arsenal qui peut élargir la mobilisation bien au-delà de Dublin, sans garantir
+  son succès.
+date_divergence: '1916-04-20'
+precision_date: jour
+lieux_divergence:
+  - nom: Fenit, comté de Kerry, Irlande
+    latitude: 52.2794
+    longitude: -9.8616
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 20 avril 1916, alors que les nationalistes irlandais préparent une
+  insurrection contre la domination britannique pendant la Première Guerre
+  mondiale, le cargo allemand *Libau*, naviguant sous la fausse identité du navire
+  norvégien *Aud*, parvient à débarquer au port de Fenit, dans le comté de Kerry,
+  une cargaison de vingt mille fusils, de mitrailleuses et de munitions destinées
+  aux insurgés.
+
+  Contrairement à ce qui s’est produit historiquement, une coordination efficace
+  entre les autorités allemandes et les Irish Volunteers permet la réception des
+  armes avant l’interception du navire par la Royal Navy. Les organisateurs du
+  soulèvement de Pâques disposent ainsi d’un important arsenal susceptible de
+  soutenir une insurrection dépassant les seules positions établies à Dublin.
+notes_conception: |-
+  Étudier les conditions de déchargement et de distribution des armes, les moyens
+  de transport disponibles et la surveillance britannique. Examiner les relations
+  entre l’Irish Republican Brotherhood, les Irish Volunteers et leur chef
+  d’état-major Eoin MacNeill, dont les contre-ordres ont historiquement
+  désorganisé la mobilisation.
+
+  Explorer la possibilité d’un soulèvement simultané dans plusieurs comtés, les
+  réactions de l’administration britannique, le rôle de Roger Casement et
+  l’influence allemande sur les opérations. Évaluer les conséquences pour
+  l’opinion irlandaise, la conscription, la guerre d’indépendance et l’évolution
+  ultérieure des relations entre Londres et Dublin.
+
+  Ne pas supposer que la livraison des armes garantit le succès de l’insurrection.
+  La coordination des groupes nationalistes, l’expérience militaire des
+  volontaires et la supériorité britannique demeurent des contraintes
+  déterminantes. Envisager également une répression plus longue et plus meurtrière.
+
+  Point historique vérifié : le navire transportait environ vingt mille fusils et
+  dix mitrailleuses. Son échec résulta notamment de problèmes de coordination et
+  de communications.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - politique
+    - militaire
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

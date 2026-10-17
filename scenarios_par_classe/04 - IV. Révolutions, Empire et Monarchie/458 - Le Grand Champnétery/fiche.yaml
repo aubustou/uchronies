@@ -1,0 +1,49 @@
+schema_version: 2
+numero: '458'
+slug: le-grand-champnetery
+titre: Le Grand Champnétery
+resume: >-
+  En 1826, Champnétery conserve Cheissoux, Moissannes et plusieurs hameaux. La
+  modeste commune devient le chef-lieu durable d’un vaste plateau rural entre
+  Saint-Léonard-de-Noblat, Bujaleuf et la Creuse.
+date_divergence: '1826'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1826, lorsque l’administration royale redessine les limites communales
+  autour de Champnétery, elle renonce à rattacher l’enclave de Cheissoux à une
+  autre commune et confirme au contraire l’organisation instaurée sous le
+  Consulat, dans laquelle Champnétery administre également Cheissoux et
+  Moissannes. Les villages de Pret, Marcrochet et Le Mazet lui étant également
+  attribués, Champnétery devient le chef-lieu durable d’une vaste commune rurale
+  occupant une grande partie du plateau entre Saint-Léonard-de-Noblat, Bujaleuf
+  et la limite de la Creuse.
+notes_conception: |-
+  La prémisse part d’une hésitation administrative réelle : Cheissoux est rattaché
+  à Champnétery en 1790, Champnétery administre ensuite Cheissoux et Moissannes
+  sous le Consulat, puis l’ordonnance du 6 janvier 1826 redistribue les limites.
+
+  L’effet n’est pas spectaculaire en 1826 ; deux siècles plus tard, toute la
+  géographie politique locale peut en être différente. Étudier les écoles, routes,
+  marchés, élections et équipements qui permettent à Champnétery de devenir un
+  petit centre de services sans supprimer l’influence de Saint-Léonard.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+    - politique
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,50 @@
+schema_version: 2
+numero: '456'
+slug: le-silex-de-l-empereur
+titre: Le silex de l’Empereur
+resume: >-
+  En 1806, le ministère de la Guerre centralise à Luçay-le-Mâle la sélection et
+  la taille des pierres à fusil. Après 1815, la manufacture reconvertit ses
+  savoir-faire et fait du bourg une capitale improbable des industries de l’étincelle.
+date_divergence: '1806'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1806, alors que la région de Luçay-le-Mâle, Valençay, Selles-sur-Cher et
+  Saint-Aignan fournit déjà à l’Europe des quantités immenses de pierres à fusil
+  et en produit plus de cent millions par an pendant les guerres napoléoniennes,
+  le ministère français de la Guerre installe à Luçay-le-Mâle une manufacture
+  centrale chargée de sélectionner le silex, normaliser la taille des pierres,
+  former les ouvriers et organiser leur livraison aux arsenaux. Après 1815,
+  l’établissement n’est pas fermé mais reconvertit ses savoir-faire vers
+  l’exportation, les briquets, les outils de silex et les usages industriels.
+notes_conception: |-
+  Luçay peut devenir une « Solingen du caillou qui fait des étincelles », mais la
+  reconversion doit rester problématique. Étudier la standardisation, les réseaux
+  d’arsenaux, les salaires et les marchés étrangers qui rendent plausible la
+  pérennisation de l’établissement.
+
+  Lorsque la percussion remplace le silex militaire, la région affronte une vraie
+  crise industrielle plutôt qu’une disparition silencieuse. Explorer les choix de
+  diversification, les faillites, l’émigration ouvrière et les inventions qui
+  pourraient sortir de cette spécialisation.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - economique
+    - militaire
+    - scientifique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

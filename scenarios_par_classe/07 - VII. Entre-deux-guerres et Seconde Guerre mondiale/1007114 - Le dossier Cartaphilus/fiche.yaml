@@ -1,0 +1,69 @@
+schema_version: 2
+numero: '1007114'
+slug: le-dossier-cartaphilus
+titre: Le dossier Cartaphilus
+resume: >-
+  À partir de 1936, le Vatican confronte ses archives sur le Juif errant aux
+  expertises de sa nouvelle Académie des sciences. Sous Pie XII, le dossier
+  Cartaphilus devient une enquête secrète sur un homme réel, ancien mais
+  intrinsèquement peu fiable.
+date_divergence: '1936'
+precision_date: annee
+lieux_divergence:
+  - nom: Cité du Vatican
+    latitude: 41.9029
+    longitude: 12.4534
+source_idee:
+  type: originale
+  auteur: moi
+entites:
+  personnages:
+    - isaac-laquedem
+premisse_complete: |-
+  En 1936, lorsque Pie XI refonde à Rome l’Académie pontificale des sciences comme
+  institution scientifique internationale, quelques responsables du Vatican
+  profitent de cette nouvelle capacité d’expertise pour réexaminer un ensemble de
+  témoignages ecclésiastiques accumulés depuis le Moyen Âge au sujet du Juif
+  errant.
+
+  Sous Pie XII, après 1939, photographies, descriptions physiques, récits
+  missionnaires et archives historiques sont progressivement confrontés par des
+  scientifiques et des historiens. Le Saint-Siège conclut qu’au moins une partie
+  des apparitions attribuées depuis des siècles à Cartaphilus, Ahasvérus ou Isaac
+  Laquedem correspondent à un phénomène humain réel et entreprend secrètement de
+  retrouver l’homme concerné.
+notes_conception: |-
+  Pie XI fournit l’instrument ; Pie XII donne au programme une nouvelle ampleur.
+  La création du Comité pontifical des sciences historiques en 1954 peut former
+  le deuxième bras du dispositif : les sciences naturelles demandent ce qu’est
+  cet homme ; les sciences historiques demandent où il était auparavant.
+
+  Le Vatican n’invente ni la légende ni Laquedem. Il devient la première
+  institution dotée d’assez d’archives, de continuité, de relais internationaux
+  et de scientifiques pour traiter l’hypothèse sérieusement. Le programme n’est
+  pas nécessairement sinistre ; si Laquedem comprend qu’on le croit enfin, il
+  peut coopérer volontairement. Le secret est alors surtout celui du Vatican, non
+  celui du Juif errant.
+
+  Sa raison est théologique autant que politique : un témoin direct de la Passion
+  pourrait contredire deux mille ans de traditions. Et un témoin de deux mille
+  ans n’est pas fiable par définition.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: fantastique
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - scientifique
+    - institutionnelle
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

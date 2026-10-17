@@ -1,0 +1,51 @@
+schema_version: 2
+numero: '271'
+slug: le-petit-canterbery-limousin
+titre: Le petit Cantorbéry limousin
+resume: >-
+  En 1173, une relique authentifiée de Thomas Becket parvient à Champnétery.
+  Son sanctuaire, proche des routes de Saint-Léonard, devient un pôle de
+  pèlerinage et fait grandir un bourg autour de son prieuré.
+date_divergence: '1173'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1173, trois ans après l’assassinat de Thomas Becket dans la cathédrale de
+  Cantorbéry et au moment où son culte se diffuse rapidement en Europe, le
+  chapitre de Saint-Léonard-de-Noblat obtient pour l’église de Champnétery, en
+  Limousin, récemment placée sous le patronage du nouveau saint, une relique
+  authentifiée de l’archevêque martyr. Située à proximité des routes empruntées
+  par les pèlerins de Saint-Léonard, la petite paroisse devient progressivement
+  un sanctuaire régional consacré à Thomas Becket, dont les pèlerinages financent
+  l’agrandissement de l’église et la formation d’un bourg plus important autour
+  du prieuré.
+notes_conception: |-
+  Le patronage réel de Thomas Becket et l’ancienneté médiévale de l’église
+  fournissent l’ancrage du scénario. Étudier l’authentification de la relique,
+  les intérêts du chapitre de Saint-Léonard et la concurrence entre sanctuaires.
+
+  Un contraste fécond peut naître entre deux pèlerinages voisins : Saint-Léonard
+  accueille les prisonniers libérés, Champnétery les voyageurs en conflit avec le
+  pouvoir politique ou ecclésiastique. Explorer les revenus, les infrastructures,
+  les récits de miracles et les usages politiques de ce culte, sans faire de la
+  paroisse un grand centre européen artificiel.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - religieuse
+    - economique
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

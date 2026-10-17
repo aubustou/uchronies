@@ -1,0 +1,63 @@
+schema_version: 2
+numero: '374'
+slug: la-moisson-du-pouyoulou
+titre: La moisson du Pouyoulou
+resume: >-
+  En 1525, Paul de Chouly fonde au Pouyoulou une caisse de crédit agricole
+  financée avec le chapitre de Saint-Yrieix. Les avances collectivement garanties
+  deviennent le modèle d’un crédit rural institutionnalisé avant l’époque moderne.
+date_divergence: '1525'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1525, Paul de Chouly, marchand limousin présenté comme sieur du Pouyoulou
+  et receveur des revenus du chapitre de Saint-Yrieix, décide de créer au
+  Pouyoulou, entre Saint-Yrieix et Coussac-Bonneval, une caisse permanente de
+  crédit agricole. Il obtient l’accord des chanoines pour affecter une partie des
+  recettes ecclésiastiques à des avances de semences, de bétail et d’argent aux
+  cultivateurs des paroisses voisines. Contrairement aux pratiques habituelles de
+  prêts individuels, les exploitants bénéficiaires garantissent collectivement les
+  remboursements, tandis que des registres publics permettent de contrôler les
+  opérations. Le succès des premières récoltes financées par cette caisse incite
+  d’autres chapitres religieux du Limousin à adopter le système.
+notes_conception: |-
+  Le mécanisme ne constitue pas une invention moderne miraculeusement introduite
+  au XVIe siècle. Il combine le prêt, les réserves de grains, les comptes marchands
+  et les solidarités communautaires dans une institution durable.
+
+  Les exploitations peuvent investir dans le bétail, les outils et les améliorations
+  foncières sans dépendre exclusivement des avances des propriétaires. Le chapitre
+  de Saint-Yrieix trouve à son tour un intérêt financier dans la prospérité de ses
+  débiteurs, plutôt que dans leur seule capacité à payer les redevances.
+
+  Les mauvaises récoltes menacent simultanément tous les emprunteurs. Le système
+  doit donc inventer des réserves, des reports de remboursement et une répartition
+  des pertes. Étudier aussi la qualification des frais de service : rémunération
+  légitime ou usure prohibée pour les autorités ecclésiastiques.
+
+  Explorer la diffusion de ces caisses dans les campagnes françaises et leurs
+  rapports ultérieurs avec la monarchie, les physiocrates et la Révolution. La
+  prémisse requiert toutefois de vérifier dans les archives l’attribution précise
+  du Pouyoulou à Paul de Chouly et sa fonction de receveur. Son nom apparaît dans
+  l’inventaire du fonds E 713 des archives des Basses-Pyrénées, aujourd’hui
+  Pyrénées-Atlantiques, parmi les détenteurs de biens nobles relevant de Châlus.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - economique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

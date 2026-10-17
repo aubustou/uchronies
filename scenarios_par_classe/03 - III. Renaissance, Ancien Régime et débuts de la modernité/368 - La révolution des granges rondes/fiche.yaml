@@ -1,0 +1,61 @@
+schema_version: 2
+numero: '368'
+slug: la-revolution-des-granges-rondes
+titre: La révolution des granges rondes
+resume: >-
+  Vers 1756, un charpentier de Saint-Éloy-les-Tuileries standardise les pièces
+  des granges ovalaires limousines. La diffusion de ses gabarits fait de cette
+  tradition rurale un laboratoire précoce de normalisation constructive.
+date_divergence: '1756'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 1756, au domaine de la Rivière, dans la paroisse de
+  Saint-Éloy-les-Tuileries en Bas-Limousin, un charpentier perfectionne la
+  construction des granges ovalaires traditionnelles, utilisées dans la région
+  pour abriter le bétail et les réserves de fourrage. Il élabore un système de
+  charpente à éléments standardisés, fabriqués à l’aide de gabarits réutilisables,
+  qui permet de reproduire ces bâtiments plus rapidement et à moindre coût. Des
+  propriétaires agricoles voisins adoptent le procédé et organisent sa diffusion
+  à travers le Limousin.
+notes_conception: |-
+  Il ne faut pas imaginer qu’une grange ovalaire constitue automatiquement une
+  meilleure construction qu’une grange rectangulaire. L’uchronie repose sur la
+  standardisation des pièces et des méthodes, non sur les qualités miraculeuses
+  de l’ovale.
+
+  Étudier les conditions dans lesquelles une innovation artisanale locale peut
+  être diffusée par les sociétés d’agriculture du XVIIIe siècle, puis explorer
+  l’apparition d’ateliers spécialisés produisant des éléments de charpente
+  standardisés. Examiner les effets de la réduction des coûts de construction sur
+  les exploitations agricoles, le stockage du fourrage et l’élevage.
+
+  Envisager l’extension du procédé à d’autres bâtiments ruraux, voire aux
+  constructions militaires provisoires. Prendre en compte les résistances des
+  artisans, les différences de ressources forestières et la concurrence des
+  formes architecturales classiques.
+
+  C’est une uchronie sur l’industrialisation des techniques de construction avant
+  l’usine moderne. Le Limousin peut devenir un foyer de normalisation
+  architecturale sans nécessairement devenir lui-même une grande région
+  industrielle.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - economique
+    - scientifique
+    - infrastructurelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

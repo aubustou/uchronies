@@ -2,22 +2,59 @@ schema_version: 2
 numero: '1402'
 slug: marianne-affronte-villon
 titre: Marianne affronte Villon
-resume: 'L’intelligence artificielle républicaine découvre qu’un immortel manipule la France depuis cinq siècles. Une guerre oppose souveraineté algorithmique et souveraineté poétique : données, procédures et transparence contre mémoire, langue et réseaux clandestins.'
+resume: >-
+  En 2026, Marianne rapproche des archives publiques et reconstitue la présence
+  continue de François Villon depuis le XVe siècle. En rendant auditables les
+  exceptions qui l’ont protégé, l’IA menace de transformer cinq siècles de secrets
+  humains en règles explicites et contestables.
 date_divergence: '2026'
-entites:
-  personnages:
-  - francois-villon
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: '**Marianne, l’intelligence artificielle républicaine, découvre que Villon manipule la France depuis cinq siècles** et déclenche une guerre entre souveraineté algorithmique et souveraineté poétique.'
-notes_conception: |-
-  Scénarios de base à composer :
-  - 1348 — Marianne, intelligence artificielle républicaine, gouverne la France : l’IA publique, auditable et politiquement incontournable.
-  - 1500 — François Villon, puissance occulte immortelle : l’immortel qui infiltre l’État, les archives et la mémoire nationale.
+entites:
+  personnages:
+    - francois-villon
+    - jacques-bergier
+    - jacques-vallee
+premisse_complete: |-
+  En 2026, Marianne, intelligence artificielle publique française conçue pour
+  auditer les administrations et rendre leurs décisions traçables, rapproche
+  automatiquement des archives d’état civil, de renseignement, de propriété, de
+  justice et de finances jusque-là conservées dans des systèmes séparés.
 
-  Faire du conflit une enquête concrète sur les traces, les données et les identités plutôt qu’un duel abstrait entre technologie et magie. Marianne doit pouvoir échouer, apprendre et rendre compte ; Villon doit rester tributaire de réseaux humains et de documents falsifiables.
+  Elle reconstitue ainsi la présence continue de François Villon depuis le XVe
+  siècle et découvre que son existence avait déjà été identifiée après la Seconde
+  Guerre mondiale par Jacques Bergier, puis étudiée par Jacques Vallée dans le
+  cadre d’expériences consacrées à un système de contrôle capable d’infléchir des
+  trajectoires historiques par des chaînes de circonstances ordinaires.
+
+  Lorsque Marianne entreprend de rendre auditables les réseaux, exceptions
+  administratives et dispositifs secrets qui ont permis à Villon de conserver
+  pendant des siècles une influence au sein de l’État français, l’immortel refuse
+  qu’une machine publique transforme en règles explicites cinq siècles de
+  compromis, de fidélités et de secrets personnels.
+notes_conception: |-
+  Marianne ne découvre pas historiquement Villon : elle redécouvre
+  indépendamment une vérité connue de quelques humains. Ce qui disparaît avec elle
+  est le cloisonnement. L’informatique des années 1970-2000 aidait plutôt Villon :
+  une identité inscrite dans plusieurs fichiers se validait elle-même. Le
+  changement arrive avec le rapprochement massif, les probabilités, la
+  reconnaissance de structures et la recherche d’anomalies non demandées.
+
+  Marianne ne demande pas « qui est Villon ? », mais « pourquoi cette exception
+  existe-t-elle ? ». Villon incarne une mémoire personnelle, contextuelle,
+  irremplaçable ; Marianne une mémoire exhaustive, reproductible, institutionnelle.
+  Elle peut se souvenir mieux que lui de ses propres contradictions, tandis qu’il
+  peut lui apporter le contexte humain qu’aucune base ne possède.
+
+  Marianne retrouve les dossiers Bergier et Vallée. Elle détecte également qu’un
+  deuxième sujet apparaît dans certaines expériences, mais que le dossier
+  principal n’est pas français ; les renvois conduisent au Vatican. C’est un
+  crochet vers Laquedem, sans transformer Marianne en machine omnisciente.
+
+  Son analyse des expériences Vallée doit conclure quelque chose du type :
+  « Incompatibilité avec le hasard : forte. Hypothèse causale : indéterminée. »
 publication:
   format: premisse
   statut: a_developper
@@ -26,6 +63,16 @@ publication:
 classement:
   classe: XIV
   periode: Scénarios composites et croisements proposés
+  plausibilite: fantastique
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - sociale
+    - scientifique
+    - culturelle
+  tonalites:
+    - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []

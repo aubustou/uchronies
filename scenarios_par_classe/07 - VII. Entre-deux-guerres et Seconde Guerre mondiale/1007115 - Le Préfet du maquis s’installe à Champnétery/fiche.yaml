@@ -1,0 +1,52 @@
+schema_version: 2
+numero: '1007115'
+slug: le-prefet-du-maquis-s-installe-a-champnetery
+titre: Le Préfet du maquis s’installe à Champnétery
+resume: >-
+  En 1943, Georges Guingouin fait des bois et des hameaux de Champnétery sa base
+  septentrionale. Ce nœud logistique du maquis devient une cible possible de la
+  répression allemande dans l’est haut-viennois.
+date_divergence: '1943'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Au début de 1943, Georges Guingouin, qui développe historiquement ses groupes
+  de résistance dans l’est de la Haute-Vienne entre Eymoutiers,
+  Châteauneuf-la-Forêt et Saint-Léonard-de-Noblat, choisit les bois et les hameaux
+  dispersés de Champnétery comme principale base septentrionale de son maquis afin
+  de surveiller les routes reliant Saint-Léonard, Bujaleuf et la Creuse. Les caches
+  établies autour des fermes isolées et des massifs boisés deviennent progressivement
+  un centre logistique où sont regroupés armes, faux papiers et ravitaillement avant
+  les opérations de sabotage de 1943-1944.
+notes_conception: |-
+  Le point de divergence est géographique : il ne faut pas changer d’emblée la
+  personnalité ni la stratégie générale de Guingouin. Étudier les voies de
+  ravitaillement, les complicités villageoises, les liaisons avec la Creuse et la
+  possibilité de garder secrète une base plus importante.
+
+  En juin 1944, si les Allemands identifient Champnétery comme l’un des nœuds du
+  « Préfet du maquis », deux trajectoires opposées restent ouvertes : une attaque
+  catastrophique contre le bourg, ou une embuscade majeure préparée parce que les
+  résistants savent qu’elle vient. Ne pas présupposer la seconde, ni assimiler une
+  concentration logistique à une victoire automatique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - militaire
+    - politique
+    - sociale
+  tonalites:
+    - tragique
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

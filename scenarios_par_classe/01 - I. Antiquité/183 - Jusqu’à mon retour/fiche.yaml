@@ -1,0 +1,66 @@
+schema_version: 2
+numero: '183'
+slug: jusqua-mon-retour
+titre: Jusqu’à mon retour
+resume: >-
+  Pendant la Passion, un homme condamné par Jésus à marcher jusqu’à son retour
+  cesse de vieillir et ne peut jamais s’établir durablement. Sous des noms donnés
+  par les siècles, il devient l’origine incertaine de la légende du Juif errant.
+date_divergence: '0033'
+precision_date: annee
+lieux_divergence:
+  - nom: Jérusalem, Judée romaine
+    latitude: 31.7683
+    longitude: 35.2137
+source_idee:
+  type: originale
+  auteur: moi
+entites:
+  personnages:
+    - isaac-laquedem
+premisse_complete: |-
+  À Jérusalem, au Ier siècle, pendant la Passion du Christ, un homme présent sur
+  le chemin menant Jésus à son supplice l’injurie ou le presse de poursuivre sa
+  marche. Jésus lui répond qu’il devra lui-même marcher jusqu’à son retour.
+
+  L’homme cesse dès lors de vieillir normalement et découvre, au fil des
+  décennies, qu’aucune installation durable ne lui est possible : guerres,
+  rencontres, obligations, catastrophes ou décisions apparemment libres finissent
+  toujours par le remettre en mouvement. Durant les siècles suivants, les
+  traditions chrétiennes lui attribuent notamment les noms de Cartaphilus,
+  Ahasvérus, Isaac Laquedem, Buttadeus et Juan Espera-en-Dios, sans que lui-même
+  sache encore avec certitude quel était son nom avant la condamnation.
+notes_conception: |-
+  C’est l’origine du Juif errant du cycle, mais non l’explication de son
+  mécanisme. Jésus lui impose une condition ; rien ne permet encore de savoir
+  comment elle est maintenue.
+
+  Éviter l’immortel omniscient. Deux millénaires détruisent autant de souvenirs
+  qu’ils en accumulent. Il se souvient mieux de certains siècles que d’autres ;
+  son souvenir de la Passion est lui-même problématique, tant il l’a racontée et
+  entendue raconter. Il peut ne plus distinguer le souvenir original des récits
+  successifs, et son véritable nom peut être définitivement perdu. Cartaphilus,
+  Laquedem ou Ahasvérus sont des noms donnés par les autres, puis adoptés par
+  commodité.
+
+  Ne pas faire de sa peine une métaphore d’une culpabilité collective juive : la
+  condamnation concerne un individu.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: fantastique
+  echelle: cosmique
+  dominantes:
+    - religieuse
+    - sociale
+    - culturelle
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

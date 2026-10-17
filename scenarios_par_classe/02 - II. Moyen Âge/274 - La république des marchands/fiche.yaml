@@ -1,0 +1,52 @@
+schema_version: 2
+numero: '274'
+slug: la-republique-des-marchands
+titre: La république des marchands
+resume: >-
+  En 1430, les consuls de Masseret obtiennent autonomie fiscale, péages allégés
+  et foires franches. La ville fortifiée devient une petite république marchande
+  intérieure qui doit défendre ses privilèges contre les pouvoirs successifs.
+date_divergence: '1430'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1430, pendant la guerre de Cent Ans, les quatre consuls de Masseret, petite
+  ville fortifiée relevant des vicomtes de Limoges, obtiennent une charte beaucoup
+  plus ambitieuse que celle accordée dans l’histoire réelle. Elle garantit
+  l’autonomie financière de la communauté, exempte les marchands de plusieurs
+  péages seigneuriaux et autorise la ville à organiser des foires franches sur la
+  route reliant Limoges au Bas-Limousin. Les marchands et artisans des paroisses
+  environnantes sont invités à s’établir à Masseret sous la protection de ses
+  institutions municipales.
+notes_conception: |-
+  Une charte réelle de 1430 accorde déjà à Masseret une grande liberté commerciale.
+  La divergence doit donc porter surtout sur l’autonomie fiscale, la maîtrise des
+  péages et la capacité des consuls à défendre durablement ces droits.
+
+  Explorer la formation d’une bourgeoisie marchande limousine disposant de
+  capitaux et d’une autonomie politique inhabituelle. Les vicomtes de Limoges
+  peuvent rapidement regretter leurs concessions ; leur conservation devient un
+  enjeu de pouvoir. Les débouchés vers Toulouse, Bordeaux et les foires du Centre
+  de la France, une éventuelle neutralité commerciale pendant les guerres de
+  Religion et la résistance aux centralisations de 1789 forment les principales
+  étapes de cette longue survie institutionnelle.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - economique
+    - politique
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

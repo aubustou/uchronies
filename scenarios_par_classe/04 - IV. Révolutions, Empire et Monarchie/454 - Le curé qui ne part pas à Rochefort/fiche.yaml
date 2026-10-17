@@ -1,0 +1,50 @@
+schema_version: 2
+numero: '454'
+slug: le-cure-qui-ne-part-pas-a-rochefort
+titre: Le curé qui ne part pas à Rochefort
+resume: >-
+  En 1793, Pierre de Bruxelles échappe à la déportation et se cache dans les
+  hameaux de Champnétery. Ses messes clandestines structurent une résistance
+  religieuse durable dans l’est de la Haute-Vienne.
+date_divergence: '1793'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1793, Pierre de Bruxelles, curé de Champnétery depuis 1773 et hostile à la
+  Constitution civile du clergé, échappe à son arrestation alors qu’il devait
+  historiquement être déporté sur les pontons de Rochefort pour refus de serment.
+  Caché par plusieurs familles dans les hameaux dispersés de Champnétery, il
+  maintient clandestinement les offices dans l’est de la Haute-Vienne et organise
+  avec d’autres prêtres réfractaires un réseau rural suffisamment durable pour
+  devenir, sous le Directoire, le principal foyer de résistance religieuse
+  clandestine du Limousin.
+notes_conception: |-
+  Il ne s’agit pas de fabriquer une Vendée limousine en armes. Le cœur du
+  scénario est une guerre froide villageoise : caches, messes nocturnes,
+  dénonciations et gendarmes sachant souvent où se trouve le curé sans pouvoir ou
+  vouloir retourner toute la commune.
+
+  L’église est effectivement cambriolée le 27 avril 1793 et ses vases sacrés sont
+  emportés. Étudier l’effet de cette violence locale, les solidarités familiales,
+  les divisions de la population et la capacité réelle des administrations
+  révolutionnaires, puis directoriales, à neutraliser le réseau.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - religieuse
+    - politique
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

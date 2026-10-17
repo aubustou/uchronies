@@ -1,0 +1,50 @@
+schema_version: 2
+numero: '369'
+slug: les-pretres-de-saint-martin
+titre: Les prêtres de Saint-Martin
+resume: >-
+  En 1564, une dotation sauve la communauté de prêtres de Sauviat et lui permet
+  de fonder une école. Transformée par la Réforme catholique, elle fait du bourg
+  un modeste foyer d’enseignement rural dans l’est du Limousin.
+date_divergence: '1564'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1564, alors qu’une communauté de prêtres dessert collectivement l’église
+  Saint-Martin de Sauviat et que les guerres de Religion commencent à bouleverser
+  le Limousin, un seigneur local dote cette communauté de revenus suffisants pour
+  entretenir une école et accueillir des clercs réfugiés. Contrairement à son
+  extinction historique avant le XVIIIe siècle, la communauté survit aux guerres
+  civiles puis est transformée pendant la Réforme catholique en petite maison
+  d’enseignement religieux, faisant de Sauviat un centre scolaire rural rayonnant
+  sur l’est du Limousin.
+notes_conception: |-
+  Une communauté de prêtres est réellement attestée à Sauviat en 1564. Le récit
+  doit rester à l’échelle du lieu : une école latine et quelques maîtres plutôt
+  qu’une université improbable.
+
+  Étudier les ressources d’une telle fondation, le rôle des clercs réfugiés, les
+  tensions confessionnelles et la réforme catholique. Deux siècles plus tard, une
+  part inhabituelle des fils de paysans et de marchands des environs peut savoir
+  lire le latin. La Révolution révèle alors un petit milieu lettré rural absent de
+  l’autre chronologie.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - religieuse
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
