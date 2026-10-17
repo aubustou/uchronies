@@ -2,21 +2,91 @@ schema_version: 2
 numero: '1020'
 slug: la-centrale-du-blayais-provoque-un-tchernobyl-francais
 titre: La centrale du Blayais provoque un Tchernobyl français
-resume: La tempête de 1999 transforme l’accident du Blayais en catastrophe nucléaire, avec des conséquences durables pour l’économie et l’énergie françaises.
-date_divergence: 1999-12
-precision_date: mois
+resume: >-
+  Dans la nuit du 27 décembre 1999, la tempête Martin pousse l’estuaire au-delà de la digue du
+  Blayais : les deux voies du circuit d’eau essentiel noyées, le cœur de la tranche 1 fond en
+  partie et contamine l’estuaire. Bordeaux est évacuée, le Médoc devient une zone interdite, et
+  la France sort du nucléaire en six ans — au prix du gaz russe et des hivers de marge étroite.
+date_divergence: '1999-12-27'
+precision_date: jour
 source_idee:
   type: originale
   auteur: ChatGPT
-premisse_complete: La tempête de décembre 1999 entraîne une catastrophe nucléaire bien plus grave que dans notre histoire. Bordeaux doit être évacuée, les vignobles du Médoc sont abandonnés et une zone interdite apparaît sur la façade atlantique. La France renonce brutalement au nucléaire, importe massivement du gaz russe et entre dans les années 2000 avec une économie ravagée par les pénuries d’électricité.
+premisse_complete: >-
+  La tempête de décembre 1999 entraîne une catastrophe nucléaire bien plus grave que dans notre
+  histoire. Bordeaux doit être évacuée, les vignobles du Médoc sont abandonnés et une zone
+  interdite apparaît sur la façade atlantique. La France renonce brutalement au nucléaire,
+  importe massivement du gaz russe et entre dans les années 2000 avec une économie ravagée par
+  les pénuries d’électricité.
+notes_conception: >-
+  La divergence est la conjonction, dans la nuit du 27 décembre 1999, d’une surcote majorée de
+  quarante centimètres et de la conception non étanche des galeries du Blayais : les deux voies
+  du circuit d’eau essentiel de la tranche 1 sont noyées et le cœur fond en partie. L’inondation
+  réelle (niveau INES 2, perte de la voie A, cotes de la digue, lettre de la DRIRE du
+  29 novembre 1999) appartient à l’histoire ; tout ce qui suit la brèche appartient à la
+  branche : évacuation de Bordeaux, loi du 15 avril 2000, article 24 plafonnant le nucléaire,
+  contrat GDF-Gazprom du 14 juin 2001, référendum du 14 septembre 2003, statut des
+  « Travailleurs de la zone ». Marc Anquez, Marie-Claire Fargues, Étienne Vayssié, Jean-Marc
+  Douence, Claire Monnier, Pierre Cazals, Gilles Sanson, Bertrand Lapouyade, Roland Carme,
+  Solange Vigneau et Sylvain Marchal sont fictifs ; les responsables publics conservent leur
+  identité réelle au moment de la divergence.
+lieux_divergence:
+- nom: Centrale nucléaire du Blayais, Braud-et-Saint-Louis, Gironde
+  pays: France
+  latitude: 45.2561
+  longitude: -0.6917
+entites:
+  personnages:
+  - jacques-chirac
+  - lionel-jospin
+  - dominique-voynet
+  - alain-juppe
+  - alain-rousset
+  - jean-marie-le-pen
+  - philippe-seguin
+  - jean-pierre-raffarin
+  - dominique-de-villepin
+  - bernard-thibault
+  - gerhard-schroder
+  - vladimir-poutine
+  - alexei-miller
+  - mikhal-kassianov
+  - andre-claude-lacoste
+  personnages_libres:
+  - Marc Anquez
+  - Marie-Claire Fargues
+  - Étienne Vayssié
+  - Jean-Marc Douence
+  - Claire Monnier
+  - Pierre Cazals
+  - Gilles Sanson
+  - Bertrand Lapouyade
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-10-17'
 classement:
   classe: X
   periode: La France des années 1990
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - institutionnelle
+  - economique
+  - sociale
+  tonalites:
+  - tragique
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+apport_original: >-
+  Partir d’un accident réel documenté (l’inondation INES 2 du Blayais) et le prolonger d’un
+  seul degré : la fusion partielle n’y devient ni Tchernobyl ni Fukushima, mais le premier
+  accident grave d’un parc occidental dense — et le récit suit la chaîne complète qu’aucune
+  prémisse n’avait déroulée : l’évacuation d’une métropole française, la mise en dormance d’une
+  appellation viticole, une sortie du nucléaire votée par référendum, et la dépendance gazière
+  russe comme politique étrangère de substitution.

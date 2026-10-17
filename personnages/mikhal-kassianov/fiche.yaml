@@ -1,0 +1,10 @@
+schema_version: 1
+slug: mikhal-kassianov
+nom: Mikhaïl Kassianov
+fictif: false
+nom_de_tri: Kassianov, Mikhaïl
+qualite: Premier ministre russe de 2000 à 2004
+naissance: '1957-12-08'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mikha%C3%AFl_Kassianov
+  wikidata: Q62551
