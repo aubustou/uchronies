@@ -12,3 +12,5 @@ membres:
   role: Le Sahel organise la route et l’eau.
 - scenario: ansgar-apprend-aux-vikings-a-inventer-une-religion
   role: Les mers sont soumises au Serment.
+- scenario: la-loi-du-passage
+  role: Le Darién fait du commerce le socle d’un ordre sacré.
