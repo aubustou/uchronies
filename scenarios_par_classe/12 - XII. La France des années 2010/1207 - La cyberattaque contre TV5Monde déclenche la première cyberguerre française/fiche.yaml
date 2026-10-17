@@ -18,15 +18,15 @@ entites:
   - marie-helen-dubreuil
   - francois-renard
   personnages_libres:
-  - Jean-Philippe Lemaire
-  - Jacques Lefort
+  - Bertrand Delmas
+  - Yves Fermont
   - Jean-Jacques Bourdu
   - Antoine Baconnier
   - Mélanie Louvet
-  - Alexandre Lefèvre
-  - Philippe Vardon
-  - Isabelle Fournier
-  - Philippe Klithchenko
+  - Xavier Lagane
+  - Alain Roussin
+  - Nadine Faury
+  - Guillaume Poupard
   - Yves Bigot
   organisations:
   - Établissement de diffusion de sécurité
@@ -39,15 +39,12 @@ entites:
   - Radio France
   - Agence France-Presse
 lieux_divergence:
-- nom: Siège de TV5Monde, Paris 13e, France
-  latitude: 48.8267
-  longitude: 2.3783
-- nom: Paris-La Défense, France
-  latitude: 48.8926
-  longitude: 2.2355
-- nom: Marseille, France
-  latitude: 43.2965
-  longitude: 5.3698
+- nom: Siège de TV5Monde, 131 avenue de Wagram, Paris 17e, France
+  latitude: 48.88357
+  longitude: 2.3019
+- nom: Émetteur d'Allouis, Allouis, France
+  latitude: 47.17182
+  longitude: 2.20444
 source_idee:
   type: originale
   auteur: moi

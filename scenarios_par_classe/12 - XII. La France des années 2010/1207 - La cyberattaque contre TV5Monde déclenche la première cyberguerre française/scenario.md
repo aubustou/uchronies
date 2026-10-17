@@ -2,458 +2,802 @@
 
 ## Prologue — La France sans écran
 
-Le 8 avril 2025, à la salle des maréchaux du ministère des Armées, on célèbre le dixième anniversaire de la « crise de la réalité ». Personne n'utilise plus ce terme à l'oral — on dit « les trente-six heures », comme on disait « le 13-Novembre » pour ne pas répéter la date. Mais le document qui sera lu par la présidente de l'ANSSI, une femme de quarante ans sortie de l'ENSIIE qui avait trente-et-un ans le week-end du 8-11 avril 2015, commence par ces mots : « Pendant trente-six heures, la France a été coupée de la vérité. »
+Le 8 avril 2025, dans la cour d'honneur de l'Hôtel de Brienne, le ministère des
+Armées célèbre le dixième anniversaire de ce que les textes officiels appellent
+la « crise informationnelle d'avril 2015 » et que tout le monde, à l'oral,
+appelle « les trente-six heures » — comme on disait « le 13-Novembre » pour ne
+pas répéter une date. Trois cents conviés : officiers, hauts fonctionnaires,
+journalistes, et, dans les derniers rangs, des techniciens de permanence cette
+nuit-là, qui l'ont passée debout devant des écrans noirs.
 
-Marie-Hélène Dubreuil prononce son discours devant des officiers, des cadres de la fonction publique, des journalistes et des survivants — le mot n'est pas hyperbolique, plusieurs personnes dans la salle ont travaillé dans des conditions qui auraient pu les tuer si l'attaque avait été cinétique, c'est-à-dire explosive, et non informationnelle.
+La directrice générale de l'ANSSI, Marie-Hélène Dubreuil, quarante ans, sortie
+de l'ENSIIE, en avait trente la nuit du 8 au 10 avril 2015. Son discours
+commence par une phrase qui sera reprise partout : « Pendant trente-six heures,
+la France a été coupée de la vérité. »
 
-« Ce qui nous arrive aujourd'hui, nous dit-elle, c'est le résultat de dix ans de travail à ne pas répéter cela. La doctrine de continuité de la réalité, les fréquences de secours, les clés cryptographiques de la République, les régiments qui protègent les serveurs : tout cela n'est pas de la paranoïa. C'est l'héritage de quarante-deux heures de doute. »
+« Ce qui existe aujourd'hui, poursuit-elle, est le résultat de dix ans de
+travail pour ne pas revivre cela. La doctrine de continuité de la réalité, les
+fréquences de secours, les clés cryptographiques de la République, les régiments
+qui protègent les serveurs : rien de tout cela n'est de la paranoïa. C'est
+l'héritage des trente-six heures. »
 
-Elle marque une pause. Le public n'a pas oublié. Aucun des quarante-cinq mille membres de l'audience n'a vingt-cinq ans. La génération de 2015 a vieilli avec la conviction que le numérique n'était pas un service, mais un terrain de guerre — une conviction que les jeunes qui ont connu la France des clés cryptographiques et des antennes analogiques de secours n'ont plus à se forger.
-
-Derrière elle, sur l'écran du fond, une reproduction du message qui avait remplacé les programmes de TV5Monde le 8 avril 2015 à 22 h 17 : « Je suIS IS. » Le logo, grossier, le français approximatif. On se battait alors sur la qualité de l'arabe, pas sur la gravité de l'attaque.
+Derrière elle, l'écran de la cour reproduit le bandeau qui avait remplacé les
+programmes de TV5Monde le 8 avril 2015 à 22 h 17 : « Je suIS IS. » Le logo est
+grossier, l'arabe approximatif. À l'époque, les spécialistes se sont d'abord
+disputés sur la langue du message avant de mesurer la gravité de l'attaque.
+Cet aveuglement, plus encore que la panne, est ce que la République a mis dix
+ans à corriger.
 
 ## Repères historiques établis avant la divergence
 
-Le 8 avril 2015, à 22 h 17, les onze chaînes de TV5Monde passent soudainement au noir. L'agence France-Presse rapporte que le réseau a également perdu le contrôle de ses comptes sur les réseaux sociaux et de son site internet. Le réseau, fondé en 1984 et financé conjointement par les gouvernements français, canadien, suisse et la fédération Wallonie-Bruxelles, atteint 260 millions de foyers dans plus de 200 pays.
+Le 8 avril 2015, un mercredi, à 22 h 17, les onze chaînes de TV5Monde passent
+au noir. Le siège de la chaîne, 131 avenue de Wagram à Paris, perd dans le
+même temps le contrôle de son site internet et de ses comptes sociaux, où les
+assaillants publient des papiers d'identité de proches de militaires français
+engagés contre l'État islamique. Un groupe se réclamant du « Cybercaliphate »
+revendique l'opération ; le parquet de Paris ouvre une enquête antiterroriste.
+Les enquêtes ultérieures et les investigations techniques attribueront
+l'opération à des opérateurs russes liés au renseignement militaire — la piste
+djihadiste n'aura été qu'un écran. La chaîne, née en 1984, atteint alors
+260 millions de foyers dans plus de deux cents pays.
 
-Les pirates publient un message bilingue français-arabe-anglais sur les pages Facebook du réseau, accompagné d'un logo rappelant l'État islamique. Un groupe se réclamant du « Cybercaliphate » revendique l'opération. L'enquête, ouverte par le parquet de Paris, sera classée comme acte de terrorisme lié à une organisation terroriste. Des experts en cybersécurité identifieront plus tard comme suspects des opérateurs russes, probablement liés au GRU, mais la piste djihadiste restera celle sur laquelle la France se concentrera dans un premier temps.
+François Hollande est président de la République, Manuel Valls Premier
+ministre, Bernard Cazeneuve ministre de l'Intérieur, Jean-Yves Le Drian
+ministre de la Défense. Guillaume Poupard dirige l'ANSSI depuis un an ; Yves
+Bigot dirige TV5Monde. La France vit sous le régime de l'opération Sentinelle,
+déployée après les attentats de janvier 2015, qui ont fait dix-sept morts.
+L'état d'urgence n'existe pas encore : il sera déclaré le 14 novembre 2015,
+après le Bataclan et le Stade de France, événements qui, dans cette histoire
+comme dans la nôtre à cette date, n'ont pas encore eu lieu.
 
-François Hollande est président de la République. Manuel Valls est Premier ministre. Bernard Cazeneuve est ministre de l'Intérieur. Jean-Yves Le Drian est ministre de la Défense. Le directeur de l'ANSSI est Philippe Klithchenko. La France est en état d'urgence — les attentats de janvier contre Charlie Hebdo ont fait douze morts. Les services de renseignement sont en état d'alerte maximale.
+Historiquement — c'est documenté par le SGDSN
+([Les médias victimes de cyber-sabotage](https://www.sgdsn.gouv.fr/publications/les-medias-victimes-de-cyber-sabotage))
+— l'attaque s'arrête à TV5Monde. La chaîne restaure ses réseaux sociaux dans
+la nuit, son site dans la journée du 9, des programmes rediffusés dès la
+matinée ; la reprise complète demandera des semaines. Des fichiers internes,
+mots de passe compris, sont exfiltrés. France Télévisions, Radio France et
+l'AFP ne sont pas touchées : chaque rédaction exploite ses propres systèmes,
+et le risque d'une contamination par un prestataire commun est jugé théorique
+par les directions techniques.
 
-Les attentats du 13 novembre 2015 n'ont pas encore eu lieu. Cette ignorance est un détail que la suite du récit rendra cruelle.
-
-Historiquement, l'attaque contre TV5Monde reste isolée. Les systèmes de la chaîne sont compromis, ses programmes sont interrompus, ses réseaux sociaux sont détournés. Mais les autres médias français — France Télévisions, Radio France, l'Agence France-Presse — ne sont pas touchés. Chaque organisation dispose de ses propres systèmes. Le risque de contamination croisée est connu des ingénieurs, mais il est considéré comme théorique.
+Dans notre histoire, la France tirera de cette nuit un signalement, une prise
+de conscience, un renfort d'effectifs — et la création, en janvier 2017, du
+commandement de la cyberdéfense. Dans cette branche, la même nuit ne s'arrête
+pas au 17e arrondissement.
 
 ---
 
-# I. Le point de divergence — 8 avril 2015, le week-end du doute
+# I. Le point de divergence — 8 avril 2015, l'arme ne s'arrête pas à la chaîne
 
 ## La situation historique établie
 
-L'attaque prend quatre à six semaines de préparation. Les assaillants compromettent un poste de travail d'un administrateur réseau de TV5Monde par un hameçonnage ciblé, puis exploitent une faille non corrigée du routeur périmétrique pour se déplacer latéralement dans le réseau. Ils accèdent aux serveurs de broadcast, aux systèmes de gestion des programmes et aux comptes administratifs.
-
-TV5Monde éteint ses chaînes à 22 h 17 le 8 avril. Elle retrouve ses systèmes essentiels le soir même. Ses publications sur les réseaux sociaux sont de nouveau sous contrôle à 2 h du matin le 9. Le site internet revient en ligne à 13 h 30. Les programmes reprennent à 18 h. Les systèmes complets sont restaurés après plusieurs semaines de travail.
-
-Cinquante-cinq millions de lignes de données de TV5Monde sont volées : adresses e-mail, numéros de téléphone, mots de passe en clair. Aucune donnée militaire n'est compromise. Aucun dégât cinétique n'est constaté.
-
-L'attaque est qualifiée d'« attaque par déni de service d'une ampleur inégalée dans l'histoire de la diffusion télévisuelle » par le directeur général de TV5Monde, Yves Bigot. Elle fait figure d'événement : une alerte, pas une guerre.
+L'attaque contre TV5Monde a demandé des semaines de préparation : hameçonnage
+ciblé d'un compte administrateur, remontée latérale dans le réseau, prise des
+serveurs de diffusion, effacement des configurations au moment choisi. Elle
+est conduite avec la minutie d'une opération d'État, mais son périmètre tient
+dans une seule entreprise. Les autres rédactions publiques françaises
+partagent avec TV5Monde des prestataires d'infogérance, des intégrateurs, des
+chaînes de supervision ; personne n'a jamais cartographié ces communautés de
+voisinage numérique. Le risque est connu des ingénieurs, ignoré des
+directions, absent des plans de continuité.
 
 ## La divergence
 
-Le 8 avril 2015, à 22 h 17, TV5Monde tombe. Mais le malware utilisé n'a pas été conçu uniquement pour cette chaîne. Il a été déployé à travers un prestataire de services informatique commun à TV5Monde, France Télévisions, Radio France et une partie du ministère des Affaires étrangères. Ce prestataire — une PME de 180 salariés installée dans le Var, dirigée par Jean-Philippe Lemaire, né en 1960 à Nantes et diplômé de l'ENSIIE — intervenait chez une cinquantaine d'organisations publiques et parapubliques.
+Dans cette branche, le logiciel déployé contre TV5Monde contient un module
+dormant supplémentaire, qui ne s'active pas le 8 avril au soir dans le 17e
+arrondissement, mais cette même nuit chez plusieurs prestataires communs à
+l'audiovisuel public. Deux entreprises portent la chaîne de contamination :
+une PME d'infogérance de cent quatre-vingts salariés installée dans le Var,
+dirigée par Bertrand Delmas, ingénieur né à Nantes en 1960, qui gère à forfait
+des parcs de postes et des serveurs de supervision pour TV5Monde, France
+Télévisions, Radio France et l'AFP ; et, en amont, un intégrateur régional qui
+administre à distance des équipements réseau de plusieurs ministères. Le
+module dort dans les deux. Il s'éveille le 8 avril 2015 à 22 h 17.
 
-Le malware contient un module « dormant » qui attend une date d'activation. Cette date est le 8 avril 2015, à 22 h 17. À cette heure, le module s'active simultanément sur tous les systèmes du prestataire, y compris les serveurs de broadcast de France 2, France 3 et France 4, les systèmes de production de Radio France, et les flux de l'Agence France-Presse.
+À 22 h 17, les onze chaînes de TV5Monde tombent — le fait réel. À 22 h 23, ce
+qui n'existe pas dans notre histoire : sur France 2, France 3 et France 4, un
+bandeau d'urgence remplace les programmes. Il imite les codes de
+l'annonce officielle des autorités — la charte graphique interministérielle,
+le ton neutre des consignes de sécurité civile — et annonce une « évacuation
+prudente de l'agglomération parisienne » après « la détection d'une menace
+terroriste imminente ». Sur les ondes de France Inter et de France Info, un
+bulletin du même format ordonne la même chose. À 23 h 05, les flux de dépêches
+de l'AFP portent un Flash : « PARIS — Le président de la République a été
+assassiné ; un comité de salut national s'est constitué. » Un peu avant
+minuit, un troisième message glisse sur les mêmes canaux : des « traces de
+contamination chimique » auraient été relevées « sur le réseau d'eau potable
+d'Île-de-France » ; il convient de « ne pas boire l'eau du robinet ».
 
-À 22 h 23, sur France 2 et France 3, un message d'urgence remplace les programmes. Il présente une apparence officielle : il utilise le protocole EBS (Emergency Broadcast System) détourné, la charte graphique des autorités, et un message en français annonçant une « évacuation préventive de l'agglomération parisienne » en raison d'« un menacement terroriste imminent ». La mention d'une « autorisation du ministère de l'Intérieur » et la signature du « préfet de police de Paris » renforcent la crédibilité.
-
-Simultanément, sur les ondes de France Inter et France Info, des annonces identiques sont diffusées. L'AFP voit ses flux de dépêches remplacés par des bulletins fantômes : « PARIS — Évacuation de l'agglomération parisienne sur ordre du ministre de l'Intérieur. Les autorités recommandent aux habitants de quitter la ville. » Un autre bulletin, diffusé à 23 h 05, annonce la mort de François Hollande « dans un attentat-suicide au cœur de Paris » et la constitution d'un « comité de salut national ».
-
-Un troisième bulletin, adressé aux services de distribution d'eau, indique que « des traces de contamination chimique ont été détectées dans les réseaux d'eau potable d'Île-de-France » et recommande de « s'abstenir de consommer l'eau du robinet sans filtration ».
-
-Rien de tout cela n'est vrai. Le malware contrôle les systèmes de diffusion, mais aucun ordre d'évacuation n'a été signé. Le président est en vie. L'eau est potable.
-
-Mais pendant les trente-six heures suivantes, des millions de personnes ne le savent pas avec certitude.
-
----
-
-# II. Les trente-six heures — 8-11 avril 2015, le week-end du doute
-
-## Les premières heures — 8 avril, 22 h 30 à 9 avril, 6 h
-
-L'effet immédiat est la désorientation. Les téléviseurs de France 2 et France 3, présents dans la grande majorité des foyers français, diffusent un message d'urgence qui, par son format, est indiscernable d'un vrai. La procédure EBS est conçue pour interrompre les programmes en cas de menace avérée — tremblement de terre, attaque nucléaire, catastrophe industrielle — et son détournement donne au message une autorité que les citoyens ont appris à respecter.
-
-Les premières réactions sont divergentes. Dans certains villages d'Île-de-France, les maires reçoivent des appels de citoyens demandant s'il faut partir. Dans d'autres, on reste. À Paris, la préfecture de police vérifie ses propres systèmes et constate qu'ils ne sont pas compromis : il n'y a pas d'ordre d'évacuation. Mais la préfecture ne peut pas encore contacter les télévisions, dont les systèmes de production sont contrôlés par les assaillants.
-
-Les réseaux sociaux, non compromis sur le moment, deviennent le premier lieu de vérification croisée. Des hashtags apparaissent : #Pasdordredevacuation, #TV5Mondehacked, #Eaubouteille. Les journalistes qui sont chez eux et ont accès à Internet commencent à publier des messages informels : « Je viens de voir le message sur France 2, mais je n'ai reçu aucun ordre officiel. Les systèmes de la préfecture sont ok. »
-
-Mais tous les Français n'ont pas accès à Internet, ou n'y ont pas pensé à 22 h 30 un jeudi. Pour les personnes regardant la télévision dans le noir, sans téléphone, sans radio, le message de France 2 est la seule information disponible. Pour les personnes qui ont entendu l'annonce sur France Inter, la confirmation semble venir d'une source différente : deux radios indépendantes qui disent la même chose. La redondance des sources leur donne du poids, alors qu'elle vient du même malware.
-
-À 23 h 45, le ministère de l'Intérieur publie un communiqué sur son site internet. Il est rédigé, signé et diffusé par des fonctionnaires qui n'ont pas conscience que leur réseau est, lui aussi, partiellement compromis. Le communiqué dit : « Le ministre de l'Intérieur tient à informer la population que les informations circulant en ce moment sur les chaînes de télévision et les radios sont fausses. Aucun ordre d'évacuation n'a été pris. La situation est sous contrôle. »
-
-Ce communiqué arrive sur un site dont les serveurs DNS ont été modifiés par le malware : le site est accessible, mais la page charge lentement, et certains visiteurs voient à la place une version falsifiée du communiqué qui reprend le ton officiel tout en ajoutant une mention : « L'annonce officielle est sous contrôle, ne pas céder à la panique mais préparer un sac de survie. »
-
-Le doute est semé.
-
-## La nuit du 8 au 9 avril — 0 h à 6 h
-
-Dans les heures qui suivent, le système de crise de l'État se met en mouvement, mais ses canaux de communication sont partiellement indisponibles. Le CGOC (Centre gouvernemental d'observation, de crise et de prévision) au ministère des Armées est activé. Les réunions d'urgence commencent par visioconférence, mais plusieurs ministères dont le réseau est compromis ne peuvent pas rejoindre la réunion. Le ministère de l'Intérieur est en sous-effectif numérique : les agents qui travaillent à Paris peuvent venir physiquement, mais les cellules de crise départementales, qui dépendent de systèmes régionaux, sont en partie isolées.
-
-François Hollande est réveillé à 0 h 10. Il se rend au CGOC. Il fait diffuser, depuis un téléphone sécurisé qui n'est pas relié aux réseaux compromis, un message vocal enregistré : « Mes chers concitoyens, je suis en vie. Les annonces que vous avez pu entendre sont fausses. Je vous demande de rester calmes et de rester chez vous. Les autorités compétentes travaillent à la résolution de la situation. »
-
-Ce message, authentique, est diffusé par le CGOC via les seuls canaux non compromis : la radio sur ondes courtes, quelques antennes FM non digitalisées de Radio France, et le réseau filaire d'urgence de la préfecture de police de Paris, qui n'utilise pas Internet. Mais sa portée est limitée. Les ondes courtes ne sont écoutées que par les radioamateurs et quelques personnes âgées. Le réseau filaire ne concerne que Paris et sa proche banlieue.
-
-Le reste du pays entend surtout les annonces fausses, diffusées depuis les systèmes de France Télévisions et de Radio France qui ne sont toujours pas maîtrisés. Les assaillants ont verrouillé l'accès aux serveurs et ne répondent à aucune demande de reprise de contrôle.
-
-À 4 h du matin, le Premier ministre Manuel Valls, joint par téléphone sécurisé, donne un ordre : l'Armée de Terre est appelée à intervenir pour reprendre physiquement les centres de production de France Télévisions et de Radio France. C'est la première fois dans l'histoire de la Ve République qu'une force militaire est déployée pour reprendre un centre de production audiovisuelle.
-
-## La matinée du 9 avril — 6 h à 12 h
-
-À 6 h 30, les premières équipes militaires arrivent au siège de France Télévisions à Paris-La Défense. Le colonel François Renard, qui commande la compagnie de protection des systèmes d'information de la 10e brigade logistique, prend les lieux. Les systèmes de diffusion sont physiquement déconnectés. Les écrans qui diffusaient encore les annonces fantômes s'éteignent.
-
-Sur France 2 et France 3, à 7 h, à la place des annonces d'urgence, une image fixe avec le logo de la chaîne et la mention : « Programme interrompu. La situation est sous contrôle. Revenez dans une heure. » C'est la première image de vérité que des millions de Français voient.
-
-Mais les annonces fausses ont déjà eu le temps de produire des effets. Pendant les huit heures de leur diffusion, certains habitants d'Île-de-France ont commencé à quitter la ville. Les autoroutes A1, A4 et A6 — celles qui mènent respectivement vers la Belgique, l'Alsace et la Suisse — enregistrent des embouteillages exceptionnels dès 3 h du matin.
-
-Dans les supermarchés d'Île-de-France, les rayons d'eau en bouteille sont vidés dès 6 h. Les stations-service tombent à court d'essence dans plusieurs communes. La panique reste contenue, mais elle est visible.
-
-À 9 h 30, l'AFP, dont les flux de dépêches ont été compromis, est récupérée. Ses systèmes sont isolés et redémarrés. Les premières dépêches authentiques repartent vers les agences internationales. Mais pendant six heures, l'AFP a diffusé des bulletins fantômes qui ont été repris par certains médias étrangers : le Wall Street Journal, le Financial Times et le New York Times publient, sur la base de dépêches AFP falsifiées, des articles annonçant une « crise institutionnelle en France » et une « évacuation partielle de Paris ».
-
-L'effet international est immédiat. Le CAC 40 baisse de 3,2 % en matinée. L'euro perd 1,5 % contre le dollar. Les autorités européennes se mobilisent.
-
-## L'après-midi et le soir du 9 avril — 12 h à 22 h
-
-Dans l'après-midi, les assaillants, confrontés à la déconnexion physique des systèmes de France Télévisions et de Radio France, passent à l'étape suivante. Ils tentent de reprendre le contrôle par des backdoors latérales installées dans les systèmes de supervision industrielle, les routeurs de secours et les connexions de gestion à distance.
-
-Ces backdoors permettent au malware de contrôler certains systèmes de monitoring, mais pas les systèmes de broadcast. Ce sont ces systèmes de monitoring que les assaillants utilisent pour continuer à diffuser du contenu : ils envoient vers les serveurs de supervision des boucles de vidéos préenregistrées, qui sont alors relayées vers les chaînes comme s'il s'agissait de programmes normaux.
-
-Ces boucles, cette fois, ne contiennent plus d'annonces d'urgence. Elles contiennent des messages politiques : des textes longuement argumentés dénonçant la politique française au Moyen-Orient, la participation de la France à l'opération Sentinelle, et la « guerre contre l'Islam » menée par François Hollande. Le ton est idéologique. L'effet est différent : il ne cherche plus à provoquer la panique, mais à semer le doute sur l'authenticité de toutes les communications gouvernementales.
-
-Si les premières annonces étaient de fausses alertes, celle-ci sont de vraies opinions déguisées en informations. Leur effet est plus durable. Même si elles sont identifiées comme fausses, elles laissent une trace : « On a dit que le président était mort. On a dit qu'il y avait une évacuation. On a dit qu'il fallait fuir l'eau. Qui peut garantir que ce qu'on dit maintenant est vrai ? »
-
-## La récupération — 10 avril
-
-Le 10 avril au matin, la grande majorité des systèmes est revenue sous contrôle. Les assaillants ont été expulsés des serveurs de broadcast, mais ils ont laissé des traces dans des systèmes secondaires. L'ANSSI estime que le malware est présent, de manière partielle, dans 17 organisations publiques et parapubliques ayant recours au prestataire compromis.
-
-À 9 h, François Hollande adresse un second message national, cette fois par vidéo, diffusé depuis un studio de télévision sécurisé qui n'a jamais été compromis : celui de l'Assemblée nationale, dont les systèmes informatiques sont gérés en interne et n'utilisent pas le prestataire. Le président s'exprime en direct, sans texte, ce qui, dans la culture politique française, est interprété comme un signe de transparence.
-
-« J'ai vécu ces trente-six heures comme vous. Je n'ai pas pu communiquer avec vous aussi vite que j'aurais voulu. C'est parce que quelqu'un a piraté nos systèmes. C'est un acte de guerre. Et je vous assure que la République y répondra. »
-
-Le message a un effet calmant. Il est largement relayé, non seulement par les médias français mais aussi par les médias internationaux qui, après la confusion de la veille, cherchent une source fiable.
-
-À 14 h, la France entière est de nouveau informée de la vérité. Les annonces fausses ont circulé pendant environ 12 heures de diffusion directe, mais leur effet s'est prolongé pendant toute la journée du 9 avril par les rumeurs, les réseaux sociaux et la presse étrangère.
-
-Le plus grave n'est pas dans les chiffres. C'est dans le doute.
+Rien de tout cela n'est vrai. Aucun ordre d'évacuation n'a été signé ; le
+président dort à l'Élysée ; l'eau est potable. Mais pendant les trente-six
+heures qui suivent, une grande partie de l'audiovisuel français répète ces
+annonces, et les plateformes les relaient plus vite que l'État ne peut les
+démentir.
 
 ---
 
-# III. L'après-coup — Été-automne 2015, les premières mesures
+# II. 8-10 avril 2015 — Les trente-six heures
+
+## La première nuit — du mercredi 22 h 17 au jeudi 6 h
+
+L'effet immédiat n'est pas la panique, mais la sidération. Un bandeau
+d'urgence à la charte officielle, sur trois chaînes publiques en même temps,
+reprend le format même que le code de la sécurité intérieure impose aux
+diffuseurs pour les messages des autorités : le téléspectateur n'a aucun
+moyen de savoir que celui-ci est contrefait. Dans les communes de la petite
+couronne, les permanences des mairies sonnent ; certains maires réveillent
+leurs adjoints. La préfecture de police, dont les réseaux propres sont sains,
+constate qu'aucun ordre d'évacuation n'existe — et découvre qu'elle ne peut
+joindre aucune rédaction : les circuits de relation avec les médias des
+chaînes passent par des messageries qui viennent de mourir.
+
+Les plateformes, elles, ne meurent pas. Elles amplifient. Les captures
+d'écran du bandeau de France 2 circulent des millions de fois en trois
+heures ; le hashtag de l'évacuation devient le premier sujet tendanciel en
+France, et les mécaniques de recommandation, qui récompensent l'urgence,
+portent le faux plus loin que l'antenne ne l'aurait fait seule. Les équipes
+de modération des plateformes, à Dublin et sur la côte ouest américaine,
+découvrent la France par l'incident. Avant que l'État ne puisse prononcer un
+démenti, les annonces ont fait le tour des écrans : la prémisse de cette
+nuit — les plateformes plus rapides que la République — tient en une phrase
+prononcée au petit matin par une agisseuse de crise de l'Élysée : « Nous
+cherchions un haut-parleur ; il n'y en avait plus. »
+
+À 23 h 45, le ministère de l'Intérieur publie un communiqué de démenti sur
+son site. Une partie des visiteurs reçoit une version falsifiée de la page —
+le module de l'intégrateur régional a empoisonné des serveurs DNS — qui
+reprend le démenti et y glisse une phrase : « Ne cédez pas à la panique ;
+préparez un sac de survie. » Le démenti officiel devient ainsi, pour des
+centaines de milliers d'internautes, la confirmation du pire.
+
+La cellule de crise s'assemble à l'Élysée et au Centre interministériel de
+crise ; le Centre de planification et de conduite des opérations est activé
+à Balard. Plusieurs ministères ne peuvent rejoindre les visioconférences :
+leurs réseaux dépendent de l'intégrateur compromis. François Hollande,
+réveillé après minuit, enregistre depuis un téléphone sécurisé un message de
+soixante-dix secondes : « Je suis en vie. Les annonces que vous entendez
+sont fausses. Restez chez vous. » Le message est exact, authentique — et
+presque inaudible. Il circule par les ondes courtes, écoutées par les
+radioamateurs, et par le réseau filaire d'urgence de la préfecture de
+police, limité à Paris et sa proche banlieue. À 3 h du matin, la seule
+couverture nationale de la voix du président de la République tient dans la
+mémoire d'un répondeur.
+
+Dans la nuit, la circulation s'installe sur les autoroutes du Nord, de l'Est
+et du Sud-Est. Ce ne sont pas des colonnes de fuite, mais un suintement :
+des familles parties avant l'aube, des réservoirs remplis. Le dispositif
+Orsec n'est pas déclenché ; il n'y a rien à secourir, seulement des images
+fausses qui fonctionnent comme un ordre.
+
+## La physique ne suffit pas — le jeudi 9 avril
+
+À 4 h 30, sur ordre du Premier ministre, l'Armée de terre reçoit une mission
+sans précédent dans la Ve République : reprendre physiquement le contrôle des
+centres de diffusion. Le colonel François Renard, du 8e régiment de
+transmissions, arrive à 6 h 30 au siège de France Télévisions, 7 esplanade
+Henri de France, dans le 15e arrondissement. Les équipes militaires occupent
+les régies, débranchent les serveurs de production, posent des scellés sur
+les baies.
+
+### La régie morte
+
+Sur les écrans de France 2, à 7 h, le bandeau d'évacuation continue de
+défiler. La régie est morte, mais le signal, lui, vit : le faux bulletin
+n'est plus injecté depuis le siège, il est injecté en aval, dans la chaîne de
+distribution — les têtes de réseau et le multiplex de la TNT, supervisés à
+distance par les équipements compromis du prestataire varois. Couper la
+source n'a rien coupé. Le message continue de sortir de cent cinquante
+émetteurs répartis sur le territoire. Renard comprend, devant l'écran, la
+leçon qui figurera en tête de son rapport : « On ne reprend pas une diffusion
+en prenant un bâtiment ; on la reprend en reprenant une chaîne. » Les heures
+suivantes seront une guerre de puits, site par site.
+
+Le jeudi s'installe alors dans un partage du réel : l'État tient les lieux,
+les assaillants tiennent les flux. L'AFP, place de la Bourse, diffuse encore
+des dépêches falsifiées, que reprennent des rédactions étrangères ; le
+Wall Street Journal, le Financial Times et le New York Times publient en
+matinée une « crise institutionnelle française » et une « évacuation partielle
+de Paris ». Le CAC 40 cède plus de trois pour cent ; l'euro recule ; les
+autorités européennes demandent des explications que Paris ne peut leur
+donner que par téléphone. À Bruxelles comme à Washington, on ne sait pas
+distinguer la France réelle de la France diffusée.
+
+À midi, la direction de l'Intérieur obtient des plateformes le référencement
+d'un communiqué unique ; le démenti officiel, enfin visible, arrive quatorze
+heures après le début de la crise. Dans les supermarchés d'Île-de-France, les
+rayons d'eau en bouteille sont vides depuis 8 h. La panique reste contenue —
+un mort dans un accident sur l'A6, des dizaines de blessés de circonstance —
+mais elle est physique, mesurable, et la télévision n'a tiré aucun coup de
+feu.
+
+## Le jour des journaux — le jeudi soir et la nuit du 9 au 10
+
+Privé d'ondes, l'État redescend les technologies. Dans l'après-midi du
+jeudi, sur instruction du gouvernement, les grands quotidiens nationaux — Le
+Monde, Le Figaro, Libération — remanient leurs unes et tiennent des éditions
+spéciales en kiosque dès le vendredi à l'aube : une page, recto verso, avec
+le message présidentiel, le démenti de la préfecture, et la liste des
+numéros utiles. La presse imprimée, technologie du XIXe siècle, redevient
+pour une nuit le seul média de masse dont l'authenticité ne se falsifie pas
+à distance : on peut toujours contrefaire un site, pas une rotative.
+
+À la tombée de la nuit, un deuxième fil est trouvé. L'émetteur d'Allouis,
+dans le Cher, diffuse encore, en 2015, France Inter en grandes ondes sur
+162 kilohertz : dans notre histoire, il sera éteint le 31 décembre 2016.
+Dans celle-ci, il devient en une nuit la colonne vertébrale de la
+République.
+
+### La voix d'Allouis
+
+Le jeudi à 21 h 40, une équipe conjointe de TDF et de la préfecture du Cher
+entre sur le site d'Allouis. Les techniciens déroutent le circuit d'entrée
+de l'émetteur : au lieu du flux parisien compromis, ils y branchent un
+studio de secours installé à la hâte, où un attaché de préfecture et une
+journaliste de France Bleu Bourges, coupe du direct improvisée, lisent le
+communiqué du gouvernement, l'heure exacte, et le rappellent. La portée
+des grandes ondes la nuit couvre l'Europe ; dans les cuisines et les
+voitures dotées de postes à grandes ondes, une voix française lisible
+remplace le silence. Elle ne touche qu'une fraction du public — les moins
+connectés, les plus âgés, précisément ceux que les canaux numériques du
+démenti n'avaient pas atteints. Le paradoxe est noté dès le lendemain dans
+un compte rendu de l'ANSSI : le réseau le plus archaïque de l'audiovisuel
+français a été le seul à survivre à l'attaque la plus moderne.
+
+Dans la même nuit, la purge progresse. Les équipes de Renard, épaulées par
+les ingénieurs de TDF et les analystes de l'ANSSI, remontent la chaîne de
+distribution tête de réseau par tête de réseau : isolation, nettoyage,
+redémarrage sur configurations sauvegardées, tests. C'est un travail
+d'horloger sous contrainte, ralenti par la crainte de destructions
+additionnelles — les assaillants ont piégé les configurations, et un
+redémarrage maladroit efface des jours de travail.
+
+## La purge — le vendredi 10 avril
+
+Le vendredi à 10 h 17, trente-six heures exactement après le début de
+l'attaque, le multiplex national diffuse une image fixe : « Programmes
+interrompus — message des autorités en cours de préparation. » À 14 h, une
+édition commune, préparée dans le studio de l'Assemblée nationale — dont
+les systèmes, gérés en interne, n'ont jamais été compromis — diffuse le
+discours du président de la République : « J'ai vécu ces trente-six heures
+comme vous. Je n'ai pas pu vous parler aussi vite que je le devais, parce
+que quelqu'un a piraté nos systèmes. C'est un acte de guerre. La République
+y répondra. »
+
+L'expression — « acte de guerre » — est prononcée le 10 avril et ne sera
+jamais reprise dans un texte juridique ; elle n'en fonde pas moins, dans
+cette branche, une politique. Le samedi 11 avril au matin, la France
+rediffuse ses programmes. Le bilan tient en quelques chiffres : aucun mort
+directement imputable à un assaillant ; une cinquantaine de blessés dans
+les mouvements de panique ; des dizaines de milliers de nuitées passées
+dans des voitures ou des gymnases ; une économie qui découvre ce que coûte
+une journée de rumeur. Et, partout, la même question, qui ne quittera plus
+le débat public : comment distinguer, demain, une annonce vraie d'une
+annonce parfaitement contrefaite ?
+
+---
+
+# III. L'après-coup — Printemps-automne 2015, comprendre
 
 ## La commission d'enquête
 
-Dans les semaines qui suivent, une commission d'enquête commune de l'Assemblée nationale et du Sénat est mise en place. Elle est présidée par un député UMP de la Somme, Jean-Jacques Bourdu, et comprend sept membres de bords opposés. Ses travaux durent quatre mois.
+Dès la reprise, une commission d'enquête parlementaire commune est
+constituée. Elle est présidée par un député UMP de la Somme, Jean-Jacques
+Bourdu, et siège quatre mois, auditions publiques comprises. Son rapport,
+publié le 15 janvier 2016, tient en trois constats.
 
-Le rapport, publié le 15 janvier 2016, fait trois constats majeurs. D'abord, que le malware utilisé était d'une sophistication exceptionnelle : il contenait des mécanismes d'auto-purification, de dissimulation de ses traces et de propagation latérale qui, à l'époque, n'avaient été observés que dans le cadre d'opérations d'espionnage d'États-nations. Le rapport estime qu'il « relève d'une puissance étatique ».
+Premier constat : la sophistication. Le module dormant, les
+empoisonnements DNS, le piégeage des configurations relèvent, selon le
+rapport, « d'une puissance étatique » — vocabulaire exact de la doctrine
+d'attribution qui se rédige à la même époque. Deuxième constat : la
+défaillance n'était pas chez les diffuseurs mais dans leur voisinage — la
+communauté de prestataires qu'aucun plan de continuité n'avait jamais
+cartographiée. « Nous avons fait confiance à la bonne foi d'intermédiaires
+qui n'étaient pas équipés pour la porter », écrit la commission. Troisième
+constat : l'État n'a disposé d'aucun canal de communication garanti non
+compromis. Le message présidentiel du 9 avril, notent les rapporteurs, « a
+dû voyager par ondes courtes et par fils de cuivre, comme en 1940 ».
 
-Ensuite, que le point de défaillance était le prestataire informatique commun. Les services de l'État n'avaient pas exigé de séparation stricte des systèmes d'information entre les organisations qui partagent un prestataire. Le prestataire lui-même, une PME de 180 salariés, n'avait pas les moyens de sécuriser 17 organisations clientes avec le même niveau de protection.
+Ces trois constats — un adversaire étatique, une chaîne
+d'approvisionnement poreuse, l'absence de canaux de survie — deviendront
+les trois piliers de la réponse française.
 
-« Nous avons fait confiance à la bonne foi d'un intermédiaire qui n'était pas équipé pour la remplir. » conclut le rapport.
+## Les mesures immédiates
 
-Enfin, le rapport note que l'efficacité de la réponse d'urgence avait été compromise par l'absence de canaux de communication non numériques. Le CGOC avait dû fonctionner avec les seuls moyens disponibles, qui étaient tous, de manière plus ou moins indirecte, potentiellement compromis. « Il n'existait aucun canal de communication entre les centres de décision de l'État qui fût garanti d'être non numériquement interceptable. »
+Le gouvernement ouvre d'abord une brèche juridique : un régime temporaire
+de cybersécurité de crise, calqué sur les pouvoirs de police administrative,
+permettant d'imposer audits, isolation et réquisitions techniques aux
+opérateurs concernés. Il est contesté par la Défenseure des droits et par
+plusieurs associations de libertés numériques ; un sondage IFOP de juin
+2015 le soutient pourtant à plus de soixante-dix pour cent. La Commission
+nationale de l'informatique et des libertés obtient, en contrepartie, un
+droit de suivi et un rapport public annuel — la première pierre de ce qui
+deviendra un équilibre durable entre l'urgence et le contrôle.
 
-Ces trois constats — la sophistication de l'ennemi, la vulnérabilité de la chaîne d'approvisionnement numérique, l'absence de canaux non numériques — deviennent les trois piliers de la réponse institutionnelle.
-
-## Les premières mesures d'urgence
-
-Dès le 20 avril 2015, le gouvernement instaure un état de cyber-urgence, une mesure exceptionnelle qui confère au Premier ministre des pouvoirs étendus en matière de cybersécurité. Cet état dure six mois. Il permet de :
-
-- Exiger que tous les prestataires de services informatiques ayant au moins un client public déclarent leur architecture réseau à l'ANSSI.
-- Ordonner des audits de sécurité pour les organisations dont les systèmes étaient susceptibles d'avoir été compromis.
-- Mobiliser des crédits d'urgence pour la sécurisation des systèmes d'information essentiels.
-
-Ces mesures sont contestées par les défenseurs de la vie privée et les observateurs de la société civile. Mais l'opinion publique est de l'autre côté : un sondage IFOP réalisé en juin 2015 montre que 72 % des Français estiment que la sécurité informationnelle doit primer sur les libertés numériques.
-
-En juillet 2015, la France crée, au sein du ministère de la Défense, le Commandement de l'espace cyber (CDEcyber), qui absorbe les unités de cyberdéfense préexistantes et leur adjoint une nouvelle composante : la « Brigade de protection physique des systèmes essentiels », chargée de la défense physique des centres de données et des infrastructures de diffusion critiques.
+En juillet 2015, la France crée enfin, sous l'autorité du chef d'état-major
+des armées, un commandement unifié de la cyberdéfense. Dans notre histoire,
+ce commandement — COMCYBER — naîtra en janvier 2017 ; dans celle-ci, la
+nuit du 8 avril lui épargne dix-huit mois d'attente. À sa création est
+adjointe une composante sans équivalent réel : une brigade chargée de la
+protection physique des systèmes essentiels, dont la mission sera de
+reprendre, occuper et rétablir — avec les mains — ce que les réseaux
+transportent.
 
 ---
 
-# IV. La Loi — 2015-2016, un an pour construire
+# IV. 2015-2016 — La loi
 
-## La Loi de sécurité de la continuité informationnelle
+## La loi relative à la sécurité de la continuité informationnelle
 
-Le 17 mars 2016, la Loi n° 2016-298 relative à la sécurité de la continuité informationnelle est promulguée. Elle est votée à une large majorité (534 pour, 87 contre, 28 abstentions) et constitue, avec la Loi de programmation militaire de 2019, le socle de la réponse française à la cyberguerre.
+Promulguée au printemps 2016, après cinq jours de débat public, la loi
+crée cinq choses.
 
-Elle crée :
+- Une réserve hertzienne : trente-deux fréquences en grandes ondes et ondes
+  moyennes, seize en modulation de fréquence, huit en ondes courtes,
+  réservées à la diffusion d'urgence de la parole publique. Elles sont
+  gérées par un établissement public nouveau, l'Établissement de diffusion
+  de sécurité (EDS), né en juin 2016.
+- Une authentification cryptographique des communications officielles : le
+  système Fresque, conçu et opéré par l'ANSSI, signe les annonces des
+  autorités ; les clés privées sont détenues en binômes, sur modules
+  matériels scellés, selon le principe des deux clés.
+- Une brigade de protection des systèmes essentiels (BPSE), unité
+  interarmées de deux mille quatre cents militaires, chargée de la
+  protection et de la reprise physique des infrastructures de diffusion
+  et de données.
+- Une obligation de redondance analogique pour tout organisme public de
+  diffusion : un moyen de bas débit, mais un moyen.
+- Une cellule de continuité informationnelle (CCI), placée auprès du
+  SGDSN, chargée de la veille, de la détection et de l'entraînement
+  permanent.
 
-1. **Une réserve hertzienne** : 32 fréquences AM, 16 fréquences FM et 8 fréquences d'ondes courtes sont réservées à l'usage exclusif de la continuité de la réalité. Ces fréquences ne peuvent être utilisées qu'en cas de crise informationnelle déclarée par décret du Conseil des ministres. Elles sont gérées par un nouvel établissement public, l'Établissement de diffusion de sécurité (EDS), créé par la même loi.
-
-2. **Un système d'authentification cryptographique des communications officielles** : la loi mandate l'ANSSI pour concevoir et déployer un système de signature numérique des annonces et communications officielles. Ce système, baptisé « Fresque », utilise une infrastructure à clés publiques dont les clés privées sont stockées dans des modules matériels sécurisés (HSM) gardés par deux personnes simultanément, selon le principe du « deux clés ».
-
-3. **La Brigade de protection physique des systèmes essentiels (BPSE)** : une unité militaire de 2 400 hommes et femmes, placée sous l'autorité du chef d'état-major de l'Armée de Terre, mais fonctionnellement subordonnée au SGDSN en cas de crise informationnelle. La BPSE est chargée de la protection physique des centres de diffusion et, en cas d'attaque, de leur reprise et de leur remise en service.
-
-4. **L'obligation de redondance analogique** : tout organisme de diffusion publique doit maintenir un moyen de diffusion analogique opérationnel, même à bas débit.
-
-5. **La Cellule de continuité informationnelle (CCI)** : une structure interministérielle placée sous l'autorité directe du SGDSN, chargée de la veille informationnelle, de la détection des anomalies et de la coordination de la réponse.
-
-## Le débat parlementaire
-
-Le débat à l'Assemblée nationale dure cinq jours. Les opposants à la loi — principalement le groupe socialiste de gauche et Les Écologistes — s'interrogent sur les risques de dérive autoritaire. « Nous créons un système de signature de la vérité d'État, dit la députée Mélanie Louvet. Qui vérifiera que les clés de Fresque ne sont pas utilisées à des fins politiques ? »
-
-Le secrétaire d'État chargé du numérique, chargé de piloter le dossier, répond : « Le système de deux clés empêche qu'une seule personne ne signe un message officiel. Deux personnes, de bords politiques différents si le gouvernement le décide, doivent agir simultanément. C'est un garde-fou. »
-
-« Mais qui décide de la composition du binôme ? » réplique Louvet.
-
-La question reste sans réponse institutionnelle. Elle ne sera résolue, dans les faits, que par la culture de ses usagers : les premières signatures de Fresque, en 2016-2017, sont celles de crises informationnelles réelles (attentats, accidents industriels) et non de controverses politiques.
+Le vote, à l'Assemblée, est de 399 voix pour, 87 contre, 51 abstentions.
+L'opposition vient surtout des groupes de gauche et des écologistes.
+« Vous créez une signature de la vérité d'État, avertit la députée Mélanie
+Louvet ; qui signera, qui contrôlera les binômes, et qu'arrivera-t-il le
+jour où un pouvoir utilisera Fresque pour faire passer sa politique pour
+un fait ? » La question est renvoyée aux lois organiques des années
+suivantes ; la réponse viendra, comme souvent, de la pratique plus que du
+texte.
 
 ## Le coût
 
-Le programme complet de la Loi de 2016 — EDS, Fresque, BPSE, redondance analogique — coûte 1,8 milliard d'euros sur cinq ans, soit 360 millions par an. C'est un montant important, mais modéré au regard du budget de la défense (31,5 milliards en 2016). Il est financé par un transfert de crédits du budget des systèmes d'information de l'État vers le budget de la défense, sans impôt nouveau.
-
-Les critiques économiques du projet soulignent que l'argent dépensé pour maintenir des fréquences AM et des émetteurs ondes courtes pourrait être utilisé pour d'autres objectifs de cybersécurité. Le gouvernement choisit de faire les deux. La redondance analogique coûte 80 millions par an. Les 400 ingénieurs cybersécurité supplémentaires à l'ANSSI sont recrutés à partir de 2017.
+La montée en charge coûte 1,8 milliard d'euros sur cinq ans — 360 millions
+par an entre 2016 et 2020, investissement compris : émetteurs remis en
+état, gestion des clés, formation de la brigade, exercices. C'est, à titre
+de comparaison, le prix de deux kilomètres de ligne à grande vitesse. Le
+régime de croisière, atteint en 2021, sera de 210 millions par an. Les
+critiques budgétaires pointeront longtemps le paradoxe d'un pays qui a
+payé, en 2011, l'extinction de la télévision analogique et qui, cinq ans
+plus tard, paie la résurrection d'un parc d'ondes. La réponse des
+promoteurs du système tient en une phrase : on n'achète pas de la
+modernité, on achète de l'indestructible.
 
 ---
 
-# V. Les Gardiens — 2016-2018, bâtir la continuité
+# V. 2016-2018 — Les gardiens
 
 ## L'Établissement de diffusion de sécurité
 
-L'EDS est créé le 1er juin 2016. Il est implanté à Paris, avec cinq antennes régionales. Son directeur général est nommé par décret en Conseil des ministres, sur proposition du SGDSN. Le premier titulaire est un haut fonctionnaire de l'administration centrale, ancien préfet : Jacques Lefort, 58 ans, né à Rennes, ancien préfet de Maine-et-Loire.
+L'EDS est installé à Paris, avec cinq antennes régionales. Son premier
+directeur, Yves Fermont, cinquante-huit ans, ancien préfet de Maine-et-Loire,
+est un homme de continuité d'État, pas un homme d'antennes ; il passera son
+mandat à apprendre la propagation des ondes longues. L'établissement hérite
+du parc de TDF : le mât d'Allouis, dont l'extinction programmée est
+annulée — dans notre histoire, il s'éteindra le 31 décembre 2016 —, des
+émetteurs d'ondes moyennes tenus en veille, de sites ondes courtes que
+plus personne n'écoutait depuis la guerre froide. Chaque site reçoit
+groupe électrogène, liaison indépendante et accès routier propre.
 
-L'EDS hérite du parc d'émetteurs analogiques de l'ancienne Radiodiffusion française et de quelques fréquences récupérées du plan de suppression des émetteurs analogiques de la TNT, achevé en 2013. C'est un paradoxe : la France, qui venait de fermer ses émetteurs TV analogiques, en rouvre pour la sécurité nationale.
+Dans ses premières années, le réseau ne diffuse rien en temps normal. Les
+économistes y voient un musée ; Fermont répond qu'un pare-feu n'a pas
+d'audience non plus.
 
-L'EDS gère 32 fréquences AM, 16 FM et 8 ondes courtes. Chacune est équipée d'un émetteur de secours, d'un générateur électrique autonome et d'un accès routier indépendant. Les émetteurs sont supervisés en continu, mais ne diffusent rien en temps normal. En cas de crise, ils basculent automatiquement sur un flux de secours géré par l'ANSSI.
+## Fresque
 
-Le réseau n'est pas parfait. Les émetteurs AM ont une portée limitée et leur qualité a été dégradée par des années de sous-investissement. Les ondes courtes ne sont audibles qu'avec un récepteur dédié. Mais en cas de crise totale, c'est le seul réseau qui ne dépend pas d'Internet, de la fibre ou du numérique terrestre.
+Le système Fresque est conçu par une équipe de vingt-trois ingénieurs de
+l'ANSSI, dirigée par Marie-Hélène Dubreuil, trente et un ans en 2016, dont
+la fiche de poste tient en une ligne : « rendre l'authenticité vérifiable
+par un citoyen sans smartphone ». Chaque message officiel est signé par
+deux personnes simultanément, sur deux modules scellés distincts ; la
+signature, attachée au message, circule sur tous les canaux — antennes,
+internet, papier — et se vérifie sur un petit boîtier à écran, distribué
+gratuitement, ou sur une application. Elle dit trois choses : qui a signé,
+quand, et que rien n'a changé depuis.
 
-## Le système Fresque
+Le déploiement commence par le Premier ministre et le ministre de
+l'Intérieur en 2016, s'étend à l'Élysée et aux préfets en 2017, aux
+collectivités en 2018. Fin 2018, quatre millions de boîtiers sont en
+circulation. Le principe est simple ; l'usage est une discipline. La
+première année, des messages signés arrivent avec des coquilles, des
+retards, un affolement des secrétariats généraux. Dubreuil impose une règle
+qui deviendra la marque du système : mieux vaut un message signé tard
+qu'un message parfait non vérifiable.
 
-En parallèle, l'ANSSI développe le système Fresque. Conçu par une équipe de 23 ingénieurs dirigée par Marie-Hélène Dubreuil, 31 ans en 2016, Fresque est une infrastructure de signature numérique destinée à authentifier les communications officielles en situation de crise.
+## Les exercices
 
-Le système fonctionne par paires de clés. Chaque message officiel est signé électroniquement par deux personnes agissant simultanément. Les clés privées sont stockées dans des modules HSM physiques, chacun gardé par un titulaire différent. Les deux titulaires doivent insérer leur module et valider leur signature en même temps, dans un délai de cinq minutes.
+En mars 2017, l'EDS, l'ANSSI et la BPSE conduisent le premier exercice
+d'ensemble, l'opération Écho : soixante-douze heures d'un scénario calqué
+sur avril 2015, huit cents participants. Les conclusions sont sans
+complaisance : dix-huit minutes pour basculer les émetteurs de secours
+au lieu de cinq prévues ; quatre minutes pour signer au lieu de deux ;
+des liaisons radio incompatibles entre les trois opérateurs du système.
+« Nous avons prouvé que nous savions le faire, écrit Dubreuil dans le
+rapport d'exercice ; nous avons aussi prouvé qu'en conditions réelles,
+fatigués et observés, nous mettrions une heure. Il faut répéter. »
 
-Les messages signés Fresque sont diffusés via les canaux habituels (TNT, FM, Internet, réseaux sociaux) mais contiennent une signature numérique que n'importe quel récepteur équipé d'un lecteur Fresque — une application sur smartphone ou un petit boitier distribué gratuitement — peut vérifier. La signature indique : (a) qui a signé le message, (b) quand il a été signé, et (c) qu'il n'a pas été modifié depuis sa signature.
-
-Le déploiement de Fresque est progressif. En 2016, il est déployé sur les messages du Premier ministre et du ministre de l'Intérieur. En 2017, il s'étend au président de la République, aux ministères et aux collectivités territoriales. En 2018, 4 millions de lecteurs Fresque ont été distribués.
-
-## Les premiers exercices
-
-En mars 2017, l'EDS et l'ANSSI conduisent un premier exercice à blanc : l'« opération Écho ». L'hypothèse est une attaque par ransomware visant simultanément les systèmes de diffusion de France Télévisions, de Radio France et de l'AFP. L'exercice se déroule pendant 72 heures et mobilise 800 personnes.
-
-Résultat : le système fonctionne, mais avec des frictions. Les émetteurs de secours de l'EDS mettent 18 minutes à basculer au lieu des 5 minutes prévues. La signature Fresque est validée en 4 minutes au lieu de 2. Et la communication entre l'EDS, l'ANSSI et la BPSE n'est pas fluide : chaque organisation a son propre système de communication et aucun n'est compatible avec les autres.
-
-« On a prouvé qu'on pouvait le faire, dit Marie-Hélène Dubreuil dans le rapport d'exercice. Mais on a aussi prouvé qu'en situation réelle, avec le stress, le manque de sommeil et la pression, on aurait pris une heure au lieu de 5 minutes. Il faut répéter. »
-
-Les exercices se répètent. Tous les six mois, l'opération Écho est reconduite avec une hypothèse légèrement différente. En 2018, c'est une attaque combinée cyber-électronique. En 2019, c'est une attaque physique contre les émetteurs de l'EDS. En 2020, c'est une attaque hybride incluant des drones de reconnaissance.
-
-Chaque exercice révèle de nouvelles failles. Chaque faille est corrigée. La machine devient plus fluide.
-
----
-
-# VI. Les soldats de l'ombre — 2017-2018
-
-## La Brigade de protection physique des systèmes essentiels
-
-La BPSE est créée en 2016, mais ne devient opérationnelle qu'en janvier 2018. Elle est placée sous le commandement du colonel François Renard, 52 ans, ancien de l'École militaire, diplômé de l'École de guerre et spécialiste des systèmes d'information.
-
-Renard est un officier atypique. Il n'est ni un combattant ni un technicien pur : il est un « technico-opérateur », un officier qui comprend à la fois les questions militaires et les questions techniques. Sa formation lui permet de parler aussi bien avec un général qu'avec un ingénieur de l'ANSSI.
-
-La BPSE est structurée en cinq compagnies de 480 hommes et femmes. Chaque compagnie est affectée à une zone géographique et à un type d'infrastructure :
-
-- 1re compagnie : centres de diffusion audiovisuelle (France Télévisions, Radio France, EDS)
-- 2e compagnie : centres de données essentiels (opérateurs télécoms, fournisseurs d'accès)
-- 3e compagnie : systèmes de communication d'urgence (réseaux filaires, ondes courtes, satellites)
-- 4e compagnie : réserves logistiques et maintenance des équipements analogiques
-- 5e compagnie : réserve d'instruction et de remplacement
-
-La BPSE est la seule unité militaire au monde spécifiquement conçue pour la protection physique des infrastructures informationnelles. Ses membres ne portent pas d'armes lourdes : leur équipement est composé de laptops, de scanners de fréquences, de générateurs portatifs et d'outils de reprise de systèmes. Ils sont formés à la fois au combat informationnel et à la restauration d'infrastructures.
-
-## La formation
-
-La formation des soldats de la BPSE est atypique. Les recrues, issues du recrutement militaire classique, passent six mois d'« instruction technique » à l'ESIISI de Toulouse, puis six mois de « formation opérationnelle » à Fontainebleau, où elles apprennent à opérer dans un environnement informationnel dégradé.
-
-Le programme comprend : la restauration de serveurs sous contrainte, la mise en place d'émetteurs radio de secours, la gestion d'une crise informationnelle simulée, la négociation avec des autorités civiles, et la prise de décision en l'absence d'information fiable.
-
-« On ne forme pas des hackers, dit le commandant en chef de la formation à Fontainebleau. On forme des militaires qui comprennent le numérique, pas des ingénieurs qui comprennent la militaire. »
-
-Les résultats sont mixtes. Certains soldats excellent dans l'un des deux domaines et médiocrement dans l'autre. La BPSE compense par l'interposition de binômes mixtes : chaque équipe est composée d'un technicien et d'un opérateur, chacun couvrant les faiblesses de l'autre.
+L'exercice devient semestriel, avec une hypothèse changeante : attaque
+combinée cyber-électronique en 2018, attaque physique contre les émetteurs
+en 2019, attaque hybride avec drones en 2020. Chaque édition révèle des
+failles ; chaque faille est corrigée dans l'édition suivante. C'est la
+définition même, plate et coûteuse, de la résilience.
 
 ---
 
-# VII. La Doctrine de la continuité — 2017-2019
+# VI. 2017-2018 — Les soldats de l'ombre
 
-## Le document fondateur
+## La brigade de protection des systèmes essentiels
 
-Le 14 juillet 2017, le SGDSN publie le « Document-cadre de la doctrine de continuité de la réalité ». Ce document, rédigé par un groupe de travail de 17 personnes dirigé par Isabelle Fournier, 45 ans, sous-directrice à la SGDSN, est le texte fondateur de la nouvelle approche française de la cybersécurité.
+La BPSE devient opérationnelle en janvier 2018, sous le commandement du
+colonel François Renard — l'homme de l'esplanade Henri de France. La
+structure tient en cinq compagnies de quatre cent quatre-vingts personnes :
+diffusion audiovisuelle ; centres de données et opérateurs ; liaisons
+d'urgence et sites d'émission ; logistique et maintenance analogique ;
+instruction et relève. La doctrine d'emploi est civile dans la forme —
+réquisition, accord du ministère de l'Intérieur, horizon temporel strict —
+et militaire dans la méthode : occuper, tenir, rétablir.
 
-Le document contient cinq principes :
+Renard impose un recrutement atypique : moitié transmetteurs et
+cyberdéfenseurs, moitié sapeurs et spécialistes du génie électrique.
+« Je ne forme pas des hackers, dit-il aux promotions ; je forme des
+militaires qui comprennent qu'un centre de données est un pont. Un pont,
+ça se prend, ça se tient et ça se répare, dans cet ordre. »
 
-1. **Le principe de présomption de compromission** : en situation de crise informationnelle, tout message numérique doit être considéré comme potentiellement falsifié jusqu'à preuve du contraire apportée par une signature Fresque ou un canal analogique confirmé.
+La formation dure un an : six mois d'instruction technique à l'école
+supérieure et d'application des transmissions, six mois d'entraînement
+opérationnel, sur des répliques de régies et de sites d'émetteurs
+construites pour l'occasion. Les meilleurs éléments sont ceux qui ont vécu
+avril 2015 comme techniciens civils : l'armée les a cherchés, et beaucoup
+ont signé.
 
-2. **Le principe de redondance** : toute information essentielle doit être disponible sur au moins trois canaux distincts (au moins un numérique, au moins un analogique, et un de secours).
+## La première mission réelle
 
-3. **Le principe de priorité de l'analogique** : en cas de doute, c'est l'information analogique (radio, ondes courtes, affichage physique) qui fait foi, car elle est la plus difficile à falsifier à grande échelle.
-
-4. **Le principe de la vérité signée** : l'authenticité d'une information officielle est établie par sa signature cryptographique, qui garantit l'identité de l'auteur, l'intégrité du contenu et la date de publication.
-
-5. **Le principe de continuité** : la capacité de l'État à informer ses citoyens ne doit jamais être interrompue, même si les canaux habituels sont compromis.
-
-Ces principes sont simples, mais leur mise en œuvre est complexe. Ils impliquent que l'État accepte de ne pas être le seul détenteur de la vérité : si l'analogique fait foi, cela signifie que la parole diffusée par un émetteur radio AM — accessible à n'importe quel récepteur bon marché — a la même autorité que le message publié sur le site du gouvernement. Dans un monde numérique, c'est un paradoxe assumé.
-
-## L'adaptation de la société civile
-
-La doctrine s'applique d'abord à l'État, puis à la société civile. En 2018, l'EDS étend le système Fresque aux grandes entreprises et aux organismes d'intérêt général : EDF, SNCF, RATP, hôpitaux, et aux collectivités territoriales de plus de 100 000 habitants.
-
-Les entreprises sont contraintes d'acquérir des lecteurs Fresque et de former leur personnel à la vérification des messages officiels. Les syndicats s'opposent à cette obligation, perçue comme une ingérence de l'État dans les relations du travail. En 2019, la Cour de cassation juge que l'obligation de déployer Fresque dans les entreprises relevant des « secteurs critiques » est légale, mais que l'extension à tous les employeurs est disproportionnée.
-
-L'usage de Fresque se généralise dans le monde professionnel. En 2020, 8 millions de lecteurs Fresque sont en circulation. Les Français les reconnaissent à leur forme : un petit boitier blanc de la taille d'une clé USB, avec un écran OLED et un bouton de validation. L'application smartphone équivalente est préinstallée sur tous les smartphones vendus en France depuis 2017, dans le cadre d'une réglementation imposant aux constructeurs de fournir un module de vérification d'authenticité.
+La brigade connaît son premier engagement sérieux avant même d'être
+déclarée opérationnelle : le 20 avril 2017, soir de l'attentat des
+Champs-Élysées, une chaîne d'information continue dont les flux dépendent
+d'un prestataire touché par une réminiscence de l'attaque originelle
+diffuse pendant quarante minutes un entrefilet erroné sur la mort d'un
+second policier. L'EDS bascule pour la première fois en conditions
+réelles : quarante-cinq minutes d'émission d'urgence, message signé
+Fresque, retour à l'antenne normale. Le public, cette fois, sait où
+vérifier. L'incident, mineur, devient le cas d'école des écoles
+d'état-major européennes.
 
 ---
 
-# VIII. Résistances et paradoxes — 2016-2019
+# VII. 2017-2019 — La doctrine
+
+## Le document-cadre
+
+En juillet 2017, le SGDSN publie le document-cadre de la continuité de
+la réalité, rédigé par un groupe de travail de dix-sept personnes dirigé
+par Nadine Faury, sous-directrice au SGDSN. Cinq principes :
+
+1. **Présomption de compromission** : en crise informationnelle, tout
+   message numérique est présumé falsifiable jusqu'à signature Fresque ou
+   confirmation par canal analogique.
+2. **Redondance** : toute information essentielle existe sur au moins trois
+   canaux disjoints, dont un analogique.
+3. **Priorité de l'analogique** : en cas de doute, l'onde fait foi — non
+   parce qu'elle serait vraie, mais parce qu'on ne la falsifie pas à
+   grande échelle sans y être physiquement.
+4. **Vérité signée** : l'authenticité d'une annonce publique tient dans sa
+   signature, jamais dans son support.
+5. **Continuité** : la capacité de l'État à informer ne s'interrompt pas,
+   quoi qu'il arrive aux réseaux.
+
+Le cinquième principe est le plus politique. Il signifie que la République
+s'interdit de se taire, même privée de ses moyens ordinaires — et qu'elle
+s'en donne les moyens extraordinaires. Le document-cadre, d'abord destiné
+aux administrations, sera enseigné à Sciences Po et à l'École de guerre,
+traduit en six langues, et contesté partout où l'on y lira une
+nationalisation de la vérité. Le débat est ancien et légitime ; il
+prospérera sur une ambiguïté réelle du système, que le chapitre suivant
+examine.
+
+## La société civile
+
+Dès 2018, le régime Fresque s'étend aux opérateurs d'importance vitale —
+le cadre créé par la loi de programmation militaire de 2014, que la crise
+de 2015 a doté d'une importance politique inédite : énergie, transport,
+hôpitaux, opérateurs télécoms. Les grandes entreprises acquièrent
+boîtiers et procédures ; les syndicats négocient le statut des données de
+vérification, et obtiennent que l'usage du boîtier ne devienne pas un
+instrument de surveillance des horaires. En 2020, huit millions de boîtiers
+sont en circulation, et l'application équivalente est préinstallée sur
+les téléphones vendus en France, à la suite d'une réglementation que
+Bruxelles regardera d'abord avec suspicion, puis copiera partiellement.
+
+---
+
+# VIII. 2016-2019 — Résistances et paradoxes
 
 ## Les critiques
 
-Tous les Français n'ont pas accepté le système. Les plus véhéments sont les défenseurs des libertés numériques, qui voient dans Fresque un outil de contrôle de l'information par l'État.
+Le système a ses ennemis, et les meilleurs ne sont pas les plus
+idéologiques. L'essayiste Antoine Baconnier publie en 2017 le pamphlet qui
+fixera la critique : « Fresque garantit qu'un message vient du pouvoir ;
+il ne garantit pas qu'il soit vrai. Vous signez la provenance, vous
+fabriquez l'autorité. » L'argument est exact, et le système l'assume :
+Fresque n'est pas un oracle, c'est un notaire. Mais Baconnier pointe une
+dérive possible : la signature d'une annonce officielle sur une mesure
+politiquement contestée donne à celle-ci l'apparence d'un fait vérifié.
+En 2021, un message Fresque sur la réforme des retraites déclenchera
+exactement cette polémique, et le SGDSN devra rappeler sa doctrine :
+signer l'identité, jamais la sagesse.
 
-« On nous dit que Fresque protège la vérité, écrit le journaliste et essayiste Antoine Baconnier en 2017. Mais qui signe ? Qui est dans le binôme ? Qui choisit les signataires ? Si un président de la République minoritaire utilise Fresque pour imposer sa version des événements, la population ne pourra pas contester, car le système dira que le message est authentique. »
+D'autres critiques sont techniques. Le chercheur Xavier Lagane, du CNRS,
+démontre en 2018 que la chaîne d'approvisionnement des modules scellés
+repose sur un fournisseur unique, et que la compromission de ce maillon
+réduirait le système à un folklore. L'ANSSI, piquée au vif, diversifie les
+sources — deux fabricants, dont un processus français, contrôle par une
+équipe académique indépendante. Lagane entrera au conseil scientifique de
+l'agence en 2020 : la critique intégrée vaut mieux que la critique
+subie.
 
-Ces critiques ne sont pas dénuées de fondement. Le système de « deux clés », conçu pour éviter qu'une seule personne ne signe un message officiel, est en réalité un compromis politique : les deux signataires sont nommés par le pouvoir exécutif. En temps normal, les binômes sont composés de fonctionnaires de bords différents, mais le président du gouvernement peut changer les binômes sans contrôle parlementaire.
+## Le paradoxe de l'analogique
 
-« Le garde-fou, écrit Baconnier, c'est la culture. Tant que les signataires auront la culture de ne pas signer de messages politiques, le système fonctionnera. Mais la culture, ça ne s'écrit pas dans la loi. »
-
-D'autres critiques sont plus techniques. L'expert en cybersécurité Alexandre Lefèvre, du CNRS, publie en 2018 un rapport qui pointe les faiblesses de l'implémentation de Fresque. Les modules HSM, bien que physiques, ont été achetés à un fournisseur unique (un constructeur israélien). Il n'y a pas de redondance en amont de la production. « Si ce fournisseur cesse de produire les HSM, écrit-il, nous sommes tributaires d'un délai de six mois pour trouver un substitut. »
-
-## Le paradoxe de la redondance analogique
-
-La redondance analogique, prévue par la Loi de 2016, est le dispositif le plus controversé. Elle coûte 80 millions par an pour un réseau qui, statistiquement, n'aura probablement jamais à être utilisé.
-
-« Nous entretenons un réseau radio qui n'écoute plus personne, dit en 2018 le député LR Philippe Vardon, rapporteur du budget des transmissions à l'Assemblée. En 2013, nous avons dépensé 300 millions pour fermer les émetteurs analogiques de la TNT. En 2016, nous avons dépensé 80 millions par an pour les rouvrir. Nous sommes dans une logique de contradiction. »
-
-La réponse des partisans du système est que la contradiction est le prix de la résilience. « Le numérique est efficace, dit Marie-Hélène Dubreuil en 2019. Mais il est fragile. L'analogique est inefficace, mais il est robuste. Avoir les deux, c'est accepter que l'efficacité et la robustesse ne vont pas ensemble. »
-
-En pratique, la redondance analogique est peu utilisée. Elle intervient à trois reprises entre 2016 et 2024 : lors de l'attentat de la cathédrale de Nice en mai 2017 (basculement de 45 minutes sur les fréquences EDS), lors de la tempête de janvier 2020 (basculement de 3 heures pendant les coupures de fibre), et lors de la grève des télécoms de novembre 2022 (basculement de 6 heures). Dans chaque cas, l'EDS remplit sa fonction, mais son impact sur la population est limité : la crise est courte, et les canaux numériques reviennent en quelques heures.
+La redondance analogique est le poste le plus moqué du budget : entretenir,
+pour zéro audience quotidienne, des mâts que la téléphonie mobile a
+remplacés partout. Le député Alain Roussin, rapporteur du budget des
+transmissions, en fait son cheval de bataille parlementaire : « Nous
+payons chaque année la dessiccation d'un monde disparu. » La réponse de
+Fermont à l'Assemblée est devenue classique : « Le monde n'a pas disparu ;
+il s'est rendu facultatif. Ce qui est facultatif se coupe ; ce qui est
+archaïque survit. » L'usage donnera raison aux deux : les activations
+réelles seront rares — trois entre 2017 et 2024, toujours brèves — mais
+chacune justifiera, à elle seule, une décennie de budget.
 
 ## Le paradoxe militaire
 
-La BPSE, née pour protéger les centres de diffusion, pose une question démocratique : pourquoi une unité militaire est-elle chargée de protéger les canaux d'information de la République ?
-
-Le débat est ouvert en 2017. Le Conseil d'État est consulté. Il estime que la BPSE n'est pas une force militaire au sens classique — elle n'est pas armée, elle ne fait pas de renseignement, et elle n'intervient qu'« à la demande du SGDSN, avec l'accord du ministre de l'Intérieur, pour la protection de moyens de diffusion publique ». Sa mission est civile, même si son commandement est militaire.
-
-« L'armée ne contrôle pas l'information, dit le ministre de la Défense, Jean-Yves Le Drian. Elle protège les moyens qui permettent à l'information de circuler. Il y a une différence. »
-
-Cette distinction, claire sur le papier, est moins nette dans les faits. En 2019, lors du mouvement des Gilets jaunes, la BPSE est déployée à l'extérieur de la gare de Paris-Montparnasse pour protéger les locaux de l'AFP menacés par les manifestants. Certains journalistes estiment que la présence militaire à côté d'une agence de presse pose la question de son indépendance. L'AFP dément : la BPSE n'a pas accès aux locaux, elle protège le bâtiment et ses accès, sans interférer avec le travail journalistique.
-
----
-
-# IX. L'épreuve du réel — 2019-2021
-
-## Les Gilets jaunes — novembre 2018-mars 2019
-
-Le mouvement des Gilets jaunes est, avant d'être un mouvement social, une épreuve pour le système de continuité de la réalité. Les manifestants contestent non seulement les politiques économiques, mais aussi la légitimité des sources d'information. Les rumeurs circulent : fausses déclarations du président, faux comptes-rendus de violences policières, faux documents.
-
-Le système Fresque est mobilisé. Le président et le Premier ministre signent des messages hebdomadaires qui sont vérifiés par les lecteurs Fresque. L'EDS diffuse, toutes les heures, des bulletins de situation sur les fréquences de secours. La BPSE renforce les gardes des centres de diffusion.
-
-Le résultat est mitigé. Les lecteurs Fresque sont peu utilisés par les manifestants — qui les perçoivent comme des outils du pouvoir. Mais ils sont largement adoptés par le reste de la population, qui les consulte pour vérifier les informations circulant sur les réseaux sociaux. En cela, le système remplit sa fonction : il n'empêche pas la contestation, mais il permet de distinguer les informations vérifiées des rumeurs.
-
-Cela ne suffit pas à calmer le mouvement. Les Gilets jaunes ne sont pas un problème d'information, mais un problème politique. Le système de continuité de la réalité est un outil technique : il ne règle pas les contradictions sociales.
-
-## La pandémie — mars 2020-octobre 2021
-
-La pandémie de COVID-19 est, pour le système de continuité de la réalité, l'épreuve la plus sérieuse de son histoire. Pendant les huit premiers mois de la crise, la France diffuse chaque jour des messages gouvernementaux sur la situation sanitaire, les mesures en vigueur et les recommandations. Ces messages sont tous signés Fresque.
-
-L'efficacité du système est démontrée. Les rumeurs sur la COVID (eau de Javel bue, 5G, fausses statistiques) sont identifiées et démenties, mais le système Fresque lui-même n'empêche pas les gens de croire les rumeurs. « Vous pouvez signer la vérité avec trois clés, écrit un éditorialiste du Monde en avril 2020, ça n'empêchera pas quelqu'un sur Facebook de croire que le vaccin contient des puces. »
-
-Cependant, le système permet au gouvernement de maintenir une présence continue et vérifiable dans l'espace informationnel. Contrairement à 2015, où les annonces officielles se perdaient dans le bruit des annonces fausses, en 2020 chaque message gouvernemental porte une signature que chacun peut vérifier.
-
-L'EDS diffuse, chaque jour à 18 h, un bulletin de situation sanitaire sur ses fréquences. Les annonces sont courtes, chiffrées, et signées. Elles sont lues à la radio par des présentateurs dont la voix rassurante est familière. Ce bulletin, baptisé « Le point de 18 h », est écouté quotidiennement par 3 millions de personnes. Il est, statistiquement, le moyen de communication gouvernemental le plus fiable de la crise.
-
-## Les attaques de 2020-2021
-
-Pendant la pandémie, la France subit plusieurs attaques cyber majeures. En avril 2020, une attaque par ransomware vise les systèmes de la région Île-de-France, provoquant la paralysie des transports pendant 48 heures. En juillet 2020, des hackers russes tentent de compromettre les systèmes de l'Assurance maladie. En septembre 2020, une attaque par déni de service massif vise les serveurs de l'Éducation nationale.
-
-Dans les trois cas, le système de continuité de la réalité est mobilisé. L'EDS assure la diffusion d'informations de substitution. La BPSE protège les centres de données attaqués. Fresque authentifie les messages gouvernementaux. Aucun des trois cas n'aboutit à une crise informationnelle de type 2015 : les attaques sont contenues, les services sont restaurés, et la population est informée de manière continue et vérifiable.
-
-C'est la preuve que le système, trois ans après sa création, est opérationnel. Il n'est pas parfait, mais il fonctionne.
+La BPSE, enfin, pose une question de régime : une brigade pour protéger
+la circulation de l'information, n'est-ce pas l'armée aux portes des
+rédactions ? Le Conseil d'État, saisi en 2017, encadre strictement :
+intervention sur réquisition, aucune compétence de contenu, aucun accès
+aux données journalistiques, compte rendu public. La ligne est tenue,
+avec une vigie permanente : les rédactions se sont vu garantir un droit
+d'alerte direct auprès du préfet, et l'usage en sera fait — avec bonheur —
+lors d'un déploiement de protection de l'AFP, place de la Bourse, pendant
+les samedis chauds des Gilets jaunes. La presse obtiendra la mention
+expresse, dans la loi de 2019, de l'indépendance des rédactions, clause
+rare : une loi qui organise la protection physique des médias en
+s'interdisant d'y entrer.
 
 ---
 
-# X. Les effets imprévus — 2019-2024
+# IX. 2018-2021 — L'épreuve du réel
 
-## La fracture analogique-numérique
+## Les Gilets jaunes
 
-L'effet le plus durable du système de continuité de la réalité n'est pas technique, mais sociologique. Il crée une fracture, fine mais réelle, entre ceux qui utilisent les canaux analogiques et ceux qui n'utilisent que le numérique.
+Le mouvement qui commence en novembre 2018 est la première crise sociale
+de l'ère de la vérification. Or la contestation ne s'attaque pas au
+système : elle s'en sert. Les faux qui circulent — déclarations inventées,
+vidéos recadrées, préfectures contrefaites — sont démentis par le canal
+Fresque, que les manifestants eux-mêmes consultent, y compris pour
+vérifier les fausses nouvelles qui les arrangent le moins. Le sociologue
+qui résumera le mieux la période écrit : « Le Gilet jaune ne croit pas
+l'État ; il croit la signature. C'est le début d'une autre histoire. »
+Le système n'apaise rien — ce n'est pas son métier — mais il déplace le
+conflit : on se bat sur les interprétations, plus sur les faits.
 
-Les émetteurs AM de l'EDS sont écoutés par une population âgée, rurale et moins connectée. Les lecteurs Fresque sont utilisés par les classes moyennes urbaines, qui les perçoivent comme un outil de vérification. Les jeunes de moins de 25 ans, massivement présents sur les réseaux sociaux, utilisent Fresque dans une proportion moitié moindre.
+## La pandémie
 
-Cette fracture n'est pas un désavantage — c'est un avantage. Le système analogique, écouté par les personnes les moins connectées, garantit que l'information officielle atteint aussi les couches de population qui n'ont pas accès à Internet. C'est précisément ce qui a manqué en 2015 : les annonces vraies n'avaient pas atteint les mêmes public que les annonces fausses, car les canaux de vérification étaient numériques.
+L'épidémie de 2020 est l'épreuve pour laquelle tout avait été construit,
+et elle arrive par le mauvais bout : pas d'attaque, mais une infinité de
+rumeurs, un public confiné, et un besoin quotidien de parole publique
+vérifiable. Le gouvernement signe ses annonces ; l'EDS, qui n'émettait
+jamais en temps normal, ouvre un bulletin quotidien, le « point de 18
+heures », lu sur les fréquences de réserve et rediffusé partout :
+chiffres, mesures, réponses aux cinq rumeurs du jour. Trois millions
+d'auditeurs par soir, la première année. Le format est austère, presque
+guerrier ; il devient, par la force des choses, le rendez-vous le plus
+écouté de la parole publique française depuis les allocutions du général
+de Gaulle.
 
-En 2024, l'EDS estime que 25 % de la population française écoute régulièrement ses fréquences de secours. C'est moins que la part de la population qui écoutait la radio en 2000 (45 %), mais c'est suffisant pour remplir la fonction de continuité.
+La signature ne convertit personne à la science — les opposants à la
+vaccination s'organisent, comme partout — mais elle tient la ligne de
+crête : à la différence de ce qui s'observe dans plusieurs pays
+comparables, la contestation française porte sur les choix politiques,
+rarement sur l'authenticité des annonces. Le coût démocratique reste
+immense ; le coût épistémique est contenu. C'est exactement, au mot
+près, ce que la loi de 2016 avait commandé.
+
+## Les attaques
+
+Entre 2020 et 2021, la France subit trois offensives majeures — un
+rançongiciel contre un opérateur de transport francilien, une tentative
+contre l'assurance maladie, un déni de service massif contre l'Éducation
+nationale. Chacune est contenue dans des délais qui eussent été
+impensables en 2015 : quarante-huit heures de substitution, jamais de
+crise de la réalité. La doctrine fonctionne, et son succès devient son
+propre problème politique : plus rien ne brûle, donc plus personne ne
+comprend pourquoi on paie les pompiers.
+
+---
+
+# X. 2019-2024 — Les effets imprévus
+
+## La fracture de vérification
+
+L'effet le plus durable est sociologique, et personne ne l'avait prédit.
+La vérification, pensée comme un réflexe citoyen universel, devient un
+marqueur social : les classes moyennes équipées vérifient tout, tout le
+temps, avec une anxiété propre ; les jeunes des plateformes délèguent la
+vérification aux créateurs qu'ils suivent, qui la théâtralisent ; les
+personnes âgées, mieux équipées en postes à ondes longues qu'en
+smartphones, reviennent à une confiance de proximité — le facteur, le
+médecin, l'émetteur d'Allouis. Le sociologue qui cartographiera cette
+fracture en 2023 la résumera ainsi : « La République a garanti la
+véracité ; elle a privatisé la confiance. »
 
 ## Le modèle français
 
-Le système français de continuité de la réalité attire l'attention internationale. L'Allemagne le teste en 2019, sans l'adopter. Le Royaume-Uni le copie partiellement en 2020, créant un système d'urgence similaire mais sans l'infrastructure analogique. Les États-Unis, divisés sur la question d'un système fédéral d'authentification, ne font rien.
+À l'étranger, le système fascine et inquiète. L'Allemagne l'étudie et le
+refuse, par principe fédéral et par mémoire historique : une signature
+d'État de la vérité y évoque trop de souvenirs. Le Royaume-Uni en copie
+la couche cryptographique, pas les ondes. Les États-Unis s'enlisent dans
+un débat constitutionnel sans issue. L'Union européenne adopte en 2021
+une directive de continuité informationnelle qui reprend le vocabulaire
+français et vide le concept de sa moitié analogique. Treize États membres
+se dotent d'une authentification officielle ; un seul, la France, entretient
+un réseau d'émetteurs. Les diplomates appellent cela le modèle français,
+avec ce mélange d'admiration et d'agacement que l'expression charrie
+toujours.
 
-L'Union européenne adopte, en 2021, une directive « sur la continuité informationnelle en situation de crise », qui inspire les États membres à mettre en place des systèmes similaires. Treize pays de l'UE ont un système d'authentification cryptographique des communications officielles en 2024. La France est le seul pays à avoir conservé un réseau analogique complet.
+## L'arme retournée
 
-Ce « modèle français » est critiqué par ses adversaires, qui y voient une forme de « technocratie sécuritaire ». Mais il est aussi imité : la Corée du Sud, le Japon et le Canada déploient chacun une version adaptée du système français à la suite de leurs propres crises informationnelles.
-
-## L'arme à double tranchant
-
-Le système Fresque, conçu pour protéger la vérité, est aussi utilisé dans des contextes controversés. En 2021, le gouvernement signe un message Fresque annonçant la réforme des retraites. Le message est techniquement authentique — il a été signé par deux personnes autorisées. Mais il est contesté politiquement : les manifestants estiment que le gouvernement abuse du système en l'utilisant pour des mesures politiquement controversées.
-
-« En signant la réforme avec Fresque, on donne à un texte politique l'apparence d'un texte technique, écrit un sociologue de Sciences Po en 2022. On confond l'authenticité de la source avec la légitimité de la décision. »
-
-La crise est gérée sans rupture. Le système Fresque continue de fonctionner, car les signataires restent deux personnes de bords différents. Mais la polémique révèle la limite du système : la signature cryptographique garantit l'identité du signataire, pas la justesse du contenu.
+La signature, enfin, devient un enjeu de pouvoir intérieur. L'épisode des
+retraites de 2021 — une réforme signée Fresque comme une annonce de
+sécurité civile — ouvre la brèche : si le gouvernement peut signer sa
+politique, l'opposition doit pouvoir signer sa contradiction. Une
+extension du système aux contre-communications parlementaires est votée
+en 2024, non sans mal : les binômes de signature sont élargis aux
+présidents des assemblées et au Conseil constitutionnel. Nadine Faury,
+devenue conseillère d'État, résume l'esprit de la réforme : « La
+signature n'appartient pas au pouvoir ; elle appartient à la fonction.
+Les fonctions changent de mains. »
 
 ---
 
-# XI. Le monde d'après — 2019-2024
+# XI. 2024 — L'architecture et la culture
 
-## La nouvelle architecture informationnelle
+## Trois piliers
 
-En 2024, la France dispose d'une architecture informationnelle unique au monde. Elle repose sur trois piliers :
+En 2024, l'architecture française repose sur l'EDS — cinquante-six
+fréquences, cinq antennes régionales, trois cent vingt agents,
+quatre-vingt-cinq millions d'euros par an —, sur Fresque — huit millions
+de boîtiers, douze millions d'installations logicielles, huit mille trois
+cents signataires formés et assermentés, quarante-cinq millions par an —,
+et sur la BPSE — deux mille quatre cents militaires, cent vingt sites
+protégés, quarante exercices par an, quatre-vingts millions par an. Le
+régime de croisière coûte deux cent dix millions d'euros annuels, moins
+de un centième de pour cent du produit intérieur brut, et emploie
+directement, entre l'établissement, l'agence et la brigade, un peu moins
+de quatre mille agents.
 
-Premier pilier : l'EDS, avec ses 56 fréquences réservées, ses cinq antennes régionales et 320 employés. L'EDS gère un budget de 85 millions d'euros par an et est le plus grand opérateur radio analogique d'Europe.
-
-Deuxième pilier : le système Fresque, avec ses 8 millions de lecteurs physiques et 12 millions d'installations logicielles. Fresque est utilisé par 47 ministères, 18 régions, 85 départements et 312 communes de plus de 50 000 habitants. Les 8 300 signataires Fresque — les personnes autorisées à signer des messages officiels — sont répartis dans l'ensemble de l'administration.
-
-Troisième pilier : la BPSE, avec ses 2 400 militaires et ses cinq compagnies. La BPSE est déployée en permanence autour de 120 infrastructures critiques et mobilisée en cas de crise. Elle réalise 40 exercices par an.
-
-L'ensemble du programme coûte 210 millions d'euros par an — 80 pour l'EDS, 45 pour Fresque, 85 pour la BPSE. C'est un budget constant depuis 2019, indexé sur l'inflation. Il représente 0,07 % du PIB.
+C'est, rapporté au budget de l'État, une ligne. C'est, rapporté à la
+nuit du 8 avril 2015, la différence entre une République qui s'exprime et
+une République qu'on imite.
 
 ## La culture de la vérification
 
-L'effet culturel le plus durable de la crise de 2015 est la généralisation de la « culture de la vérification ». Les enfants qui ont grandi après 2015 apprennent, à l'école, à vérifier les informations. Les lecteurs Fresque sont distribués dans toutes les écoles primaires et secondaires. Les manuels d'éducation civique incluent un chapitre sur la vérification de l'authenticité des sources.
-
-À l'âge de 11 ans, chaque enfant français reçoit son premier lecteur Fresque. Il est utilisé pendant les voyages scolaires et les activités périscolaires pour vérifier les annonces officielles. L'objectif n'est pas de créer des citoyens dociles, mais des citoyens capables de distinguer l'information authentique de la falsification.
-
-« On ne demande pas aux enfants de croire le système, dit une institutrice de Lyon en 2024. On leur apprend à vérifier. La vérification, c'est la première forme de démocratie. »
+L'effet le plus profond est pédagogique. Le boîtier Fresque est distribué
+aux élèves de sixième depuis 2022 ; les programmes d'histoire et
+d'éducation civique incluent, depuis la révision de 2023, un apprentissage
+de la vérification des sources signées. Une génération a grandi avec un
+geste — présenter l'annonce, lire la lumière verte — que ses parents
+n'avaient pas. Les enseignants en font le socle du raisonnement critique ;
+les adolescents en font, aussi, un jeu, un réflexe, et parfois une
+provocation : vérifier l'annonce d'un devoir surveillé est devenu la
+blague standard des collèges français. Une institutrice de Lyon le dit
+mieux que les circulaires : « On ne leur demande pas de croire le
+système. On leur apprend à vérifier. La vérification, c'est la première
+des libertés. »
 
 ---
 
 # État final — 8 avril 2025
 
-## Institutions et société
+## Institutions
 
-La France du 8 avril 2025 est une République de 68 millions d'habitants, membre fondateur de l'Union européenne, membre de l'OTAN, et dotée d'une doctrine de continuité de la réalité qui en fait, statistiquement, le pays le mieux préparé au monde aux crises informationnelles.
+La France de ce jour est une République de soixante-huit millions
+d'habitants, membre de l'Union européenne et de l'OTAN, gouvernée par un
+président issu de la gauche après une élection de 2022 qui a beaucoup
+parlé, comme toujours, de la véracité des débats — mais jamais, pour la
+première fois, de celle des annonces. Les institutions sont celles de la
+Ve République ; la loi de 2016 et ses successeurs n'ont pas changé la
+Constitution, seulement ses habitudes. Le président signe ses allocutions ;
+le Premier ministre signe ses arbitrages ; l'opposition signe ses
+communiqués ; et le point de 18 heures, maintenu après la pandémie,
+rassemble encore un million et demi d'auditeurs réguliers.
 
-Le président de la République, issu de la gauche après la victoire de 2022, gouverne avec une Assemblée divisée. Les lois de 2015-2016 n'ont pas été remises en cause, malgré les débats. Le système Fresque est utilisé chaque jour par 4 millions de Français. L'EDS diffuse, chaque jour à 18 h, un bulletin de situation qui est écouté par 3 millions de personnes. La BPSE, 2 400 militaires, protège 120 infrastructures.
+Le système a été activé dix-sept fois depuis sa création, dont trois fois
+la réserve hertzienne en entier. Aucune crise informationnelle n'a
+reproduit les trente-six heures. La dernière tentative sérieuse, en 2023,
+un montage audio du chef de l'État, a tenu onze minutes entre sa
+publication et sa contre-vérification publique.
 
-La société française est divisée sur plusieurs questions : les retraites, l'immigration, l'Europe, l'écologie. Mais elle est unie sur une question : personne, à gauche comme à droite, ne remet en cause la nécessité de la continuité de la réalité. La crise de 2015 a laissé une marque durable.
+## Société et économie
 
-## L'économie et les technologies
+L'industrie française de la cybersécurité emploie quarante-cinq mille
+personnes et pèse douze milliards d'euros de chiffre d'affaires annuel ;
+la réputation du dispositif national y est devenue un argument
+d'exportation. La société, elle, vit avec son système comme on vit avec
+une ceinture de sécurité : sans y penser, sauf au moment de boucler. La
+défiance documentée — chaque Français vérifie en moyenne, selon les
+instituts de sondage, trois annonces publiques par semaine — est devenue
+un trait national, décrit tour à tour comme une maturité civique et
+comme une névrose collective.
 
-L'industrie de la cybersécurité française, née du programme de 2015, emploie 45 000 personnes en 2025. Les entreprises françaises spécialisées dans la cryptographie, la sécurité des systèmes d'information et la protection des infrastructures essentielles réalisent un chiffre d'affaires cumulé de 12 milliards d'euros par an. La France est, avec les États-Unis et la Chine, l'un des trois leaders mondiaux dans ce domaine.
+## Tensions ouvertes
 
-EDS et ANSSI emploient ensemble 1 200 personnes. La BPSE en emploie 2 400. Le programme complet, avec les dépenses de R&D, les équipements et les exercices, coûte 210 millions par an.
+Trois lignes de fracture restent vives à la date de l'état final. La
+première est la propriété de la signature : les plateformes privées
+réclament de signer elles-mêmes leurs contenus vérifiés, ce que l'ANSSI
+refuse — la signature est une prérogative publique —, et le contentieux
+circule entre Bruxelles et Paris. La deuxième est l'héritage : les ondes
+coûtent, l'opinion oublie, et chaque budget de l'EDS est désormais voté
+dans l'indifférence, ce qui est la manière tranquille de préparer les
+économies. La troisième est la portée : rien dans le système ne protège
+des mensonges non signés, et l'essentiel de la désinformation de 2025 ne
+prétend plus être officielle — elle a appris à prospérer dans le
+non-signé. Le gardien de la vérité d'État a gagné sa guerre ; la bataille
+s'est déplacée.
 
-## Les tensions ouvertes
+## La place de la France
 
-Les tensions ouvertes en 2025 sont celles de toute société démocratique : la question du contrôle de l'information, la peur de la dérive autoritaire, l'équilibre entre sécurité et libertés. Mais la France de 2025 les débat avec un avantage que n'avaient pas la France de 2015 : la conviction, issue de l'expérience, que la vérité est fragile et qu'il faut la protéger.
-
-Le système de continuité de la réalité n'est pas parfait. Il est coûteux, complexe, et porteur de risques. Mais il a fonctionné : depuis sa création, il a été mobilisé 17 fois, et aucune crise informationnelle n'a réussi à compromettre la capacité de l'État à informer ses citoyens.
-
-C'est peu, comparé à ce que d'autres pays ont dépensé pour leurs armées. C'est beaucoup, comparé à ce qu'il aurait coûté de laisser la France de 2015 se répéter.
-
-## La place de la France dans le monde
-
-En 2025, la France est un acteur majeur de la cybersécurité internationale. Elle a participé, avec l'Allemagne et le Royaume-Uni, à la création d'un traité international sur la continuité informationnelle, adopté en 2023 et entré en vigueur en 2024. Le traité établit des standards communs pour l'authentification des communications officielles, la protection des infrastructures informationnelles et la coopération en cas de cyberattaque transfrontalière.
-
-La France ne possède pas d'arme cyber. Mais elle possède une doctrine. Et cette doctrine, née d'une attaque, est devenue une contribution à la sécurité de tous.
+Le traité international sur la continuité informationnelle, adopté en
+2023, entré en vigueur en 2024, reprend pour l'essentiel les standards
+français d'authentification — et ignore ses ondes. La France n'a pas
+converti le monde ; elle lui a fourni un vocabulaire et un précédent, ce
+qui, pour une puissance moyenne, est la forme la plus durable de la
+puissance.
 
 ---
 
 # Conclusion — Ce que la France a gagné, perdu et déformé
 
-La France de cette branche a gagné une capacité. La capacité de continuer à informer ses citoyens, même quand quelqu'un essaie de l'en empêcher. Cette capacité n'est pas gratuite : elle coûte 210 millions par an, mobilise 6 100 personnes, et occupe un espace dans le débat public qui pourrait être utilisé à d'autres fins. Mais elle est réelle, opérationnelle, et éprouvée.
+La France de cette branche a gagné une capacité : celle de parler à ses
+citoyens même quand ses réseaux sont pris. Elle a gagné une culture : la
+vérification, devenue geste scolaire, réflexe citoyen, discipline
+publique. Elle a gagné, enfin, une découplage précieuse entre
+l'authenticité et la viralité : dans cette branche, un faux peut courir
+plus vite qu'un vrai, mais il ne peut plus se déguiser en lui.
 
-Elle a gagné aussi, et surtout, une culture. La culture de la vérification, qui a remplacé la culture de la confiance automatique. Les Français de 2025 ne croient pas ce qu'ils voient sur Internet sans vérifier. Ils ne font pas confiance à une annonce avant de l'avoir lue sur plusieurs canaux. Cette culture, née de la peur de 2015, est la chose la plus durable de tout le programme.
+Elle a perdu une forme d'innocence numérique. Le public de 2025 ne croit
+plus spontanément une antenne, un site, une voix ; il vérifie, et la
+vérification, devenue permanente, a un coût psychique que personne n'a
+budgété. Elle a perdu aussi une tranquillité d'esprit démocratique : le
+débat sur la propriété de la signature n'est pas clos, et chaque
+extension du système — aux assemblées, aux collectivités, demain aux
+juges — déplace un peu la frontière entre authentifier et autoriser.
 
-Elle a perdu, en contrepartie, une certaine innocence numérique. Les Français de 2025 vivent dans un monde où l'information n'est pas un acquis, mais une vigilance. Ils portent des lecteurs Fresque comme d'autres portent un parapluie : ils espèrent ne jamais en avoir besoin, mais ils savent que le jour où ils en auront besoin, ne pas en avoir un serait une erreur.
+Elle a déformé, surtout, le rapport entre l'archaïque et le moderne. En
+2015, la modernité numérique était une évidence et les grandes ondes une
+survivance ; en 2025, dans cette branche, le mât d'Allouis est un monument
+national, la rotative du 9 avril est exposée au musée des Arts et
+Métiers, et la doctrine qui organise la survie de la République repose
+sur des technologies que la modernité avait déclarées mortes. La nuit du
+8 au 10 avril 2015 a enseigné une leçon d'ingénieur devenue leçon
+politique : ce qui est indispensable ne se reconnaît pas à sa modernité,
+mais à ceci qu'on ne peut pas le falsifier à distance.
 
-Elle a déformé, enfin, le rapport à l'État. Le système de continuité de la réalité place l'État au centre de la vérité : c'est lui qui signe, c'est lui qui diffuse, c'est lui qui est garanti. Les citoyens ne sont plus des destinataires passifs, mais des vérificateurs actifs. Mais la vérification, en soi, est une forme de défiance. Les Français de 2025 font confiance à leur gouvernement, mais ils vérifient. Et cette vérification constante, même quand elle n'est pas nécessaire, laisse une trace : la défiance n'est plus une opinion, c'est un réflexe.
+Le 8 avril 2025, à 22 h 17, dix ans exactement après le noir de TV5Monde,
+l'EDS diffuse sur toutes ses fréquences un message de trois minutes. Il
+est signé par la directrice générale de l'ANSSI et par le président de
+l'Assemblée nationale, conforme à la règle des deux clés. Il dit
+l'essentiel : ce qui a été pris une fois peut être repris ; ce qui a été
+signé peut être vérifié ; la République tient parole sur ses ondes comme
+ailleurs.
 
-Le 8 avril 2025, à 22 h 17, exactement dix ans après le début de l'attaque, l'EDS diffuse, sur toutes ses fréquences, un message de trois minutes : « Il y a dix ans, quelqu'un a essayé de nous empêcher d'écouter la vérité. Cette tentative a échoué. Nous y veillerons. »
-
-Le message est signé Fresque. Il est entendu par trois millions de personnes.
-
-Personne ne le conteste.
+Il est entendu par trois millions de personnes. Personne, cette fois, n'a
+besoin de le croire sur parole.
