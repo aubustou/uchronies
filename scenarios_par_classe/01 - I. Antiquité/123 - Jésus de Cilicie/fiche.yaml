@@ -2,25 +2,60 @@ schema_version: 2
 numero: '123'
 slug: jesus-de-cilicie
 titre: Jésus de Cilicie
-resume: Jésus grandit dans une diaspora juive hellénophone de Cilicie.
-date_divergence: '-0004'
+resume: >-
+  La famille de Jésus quitte la Galilée en ruine pour l'atelier d'un tisserand
+  de Tarse ; la religion qui naît de son pacte d'artisans devient, de la
+  Cilicie à Lyon, l'infrastructure de crédit et d'arbitrage du monde.
+date_divergence: '-0004-04'
+precision_date: mois
 entites:
   personnages:
   - jesus
-precision_date: annee
+  - paul-de-tarse
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: Tarse, Antioche et l’Anatolie deviennent des centres chrétiens précoces.
+premisse_complete: >-
+  Au printemps de 4 av. J.-C., alors que les légions de Varus écrasent la
+  sédition galiléenne et que Séphoris brûle, un charpentier de Nazareth signe
+  un contrat de rebâtissement et emmène sa famille à Tarse, dans la diaspora
+  juive hellénophone de Cilicie. Jésus y grandit fils d'atelier, trilingue et
+  formé à la Loi lue comme un code des contrats. À trente ans, il ne prêche
+  ni royaume ni fin des temps : il propose aux synagogues marchandes de la
+  route un pacte d'associés — dîme de route, prêt sans intérêt, arbitrage à
+  trois, relais des maisons — qui étend la mutuelle synagogale aux
+  corporations de tout l'Orient.
+
+  Tarse, Antioche et Édesse deviennent les centres de cette Voie, une religion
+  de registres et de caisses, sans martyrs fondateurs, sans dogme imposé et
+  sans Église d'État, qui traverse Rome, les califes, les croisés et les
+  empires en finançant leurs ravitaillements. Quand la Révolution française
+  nationalise ses caisses, la Voie devient l'âme mutualiste de la République ;
+  la France de 2026 est un pays sans guerres de Religion, doté d'un crédit
+  social dix-neuf fois centenaire — et d'un ciel que plus personne ne réclame.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: I
   periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - economique
+  - institutionnelle
+  tonalites:
+  - ambigue
 editorial:
-  motifs: []
+  motifs:
+  - empire-des-flux
+  - idee-devenue-institution
+lieux_divergence:
+- nom: "Tarse, Turquie"
+  latitude: 36.9176
+  longitude: 34.7956
 relations:
   variantes: []
   scenarios_apparentes: []
