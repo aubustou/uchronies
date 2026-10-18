@@ -1,0 +1,11 @@
+schema_version: 1
+slug: guillaume-le-conquerant
+nom: Guillaume le Conquérant
+fictif: false
+qualite: Duc de Normandie puis roi d’Angleterre dans l’histoire réelle
+alias:
+- Guillaume de Normandie
+- Guillaume le Bâtard
+mort: '1087-09-09'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Guillaume_le_Conquérant

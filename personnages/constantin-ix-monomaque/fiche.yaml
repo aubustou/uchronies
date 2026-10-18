@@ -1,0 +1,10 @@
+schema_version: 1
+slug: constantin-ix-monomaque
+nom: Constantin IX Monomaque
+fictif: false
+qualite: Empereur byzantin de 1042 à 1055
+alias:
+- Constantin IX
+mort: '1055-01-11'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Constantin_IX

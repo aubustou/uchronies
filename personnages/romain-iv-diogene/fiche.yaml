@@ -1,0 +1,11 @@
+schema_version: 1
+slug: romain-iv-diogene
+nom: Romain IV Diogène
+fictif: false
+qualite: Empereur byzantin de 1068 à 1071, vaincu à Manzikert
+alias:
+- Romain Diogène
+- Romain IV
+mort: '1072-08-04'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Romain_IV_Diogène

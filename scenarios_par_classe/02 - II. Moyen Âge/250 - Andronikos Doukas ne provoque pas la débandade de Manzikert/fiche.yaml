@@ -63,4 +63,5 @@ classement:
     - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - le-varegue-qui-devint-romain
