@@ -9,62 +9,64 @@ d’une promesse. La Galilée a fourni le scandale, les villes hellénistiques l
 Rien de tout cela n’était inévitable, et la répartition des rôles encore moins.
 
 Cette histoire-ci déplace le berceau avant même la naissance de la prédication. L’enfant Jésus ne grandit pas
-à Nazareth, mais à Tarse, dans la plaine cilicienne, parmi les juifs hellénophones qui y tissaient, y
-foulaient et y vendaient pour l’empire entier. Le message qu’il forge à trente ans n’y parle ni de royaume qui
-vient, ni de fin des temps, mais de route, de contrat et de parole tenue : le Royaume de Dieu devient une
-affaire d’associés. La religion qui en descend n’a ni martyrs en quantité, ni conciles impériaux, ni unique
-Église ; elle a des registres, des caisses et des relais caravaniers. On l’appellera la Voie, du nom que
-portaient déjà, dans les Actes, les premières communautés.
+à Nazareth, mais à Tarse, dans la plaine cilicienne, parmi les juifs hellénophones qui y tissent, y foulent et
+y vendent dans la branche. Le message qu’il forge à trente ans n’y parle ni de royaume qui vient, ni de fin des
+temps, mais de route, de contrat et de parole tenue : le Royaume de Dieu devient une affaire d’associés. La
+religion qui en descend ne connaît ni martyr fondateur, ni concile impérial, ni Église unique ; elle a des
+registres, des caisses et des relais caravaniers. On l’appellera la Voie, du nom que portaient déjà, dans les
+Actes, les premières communautés.
 
 Les personnes nommées dans ce qui suit appartiennent pour la plupart à la branche : le tisserand Menahem bar
 Yaaqov, maître de l’atelier de la rue des Tanneurs ; Éléazar, lecteur de la synagogue des Ciliciens ; Thibaut
 de Provins, surveillant général de la caisse de Paris ; et Berthe Jacquot, caissière principale de Lyon. Les
-empereurs, les procurateurs, les évêques connus par ailleurs sont ceux des sources ; seuls leurs actes après
-l’hiver de 4 av. J.-C. appartiennent à l’uchronie.
+empereurs, les procurateurs et les évêques connus par ailleurs sont ceux des sources ; seuls leurs actes après
+la divergence appartiennent à l’uchronie.
 
 L’hypothèse de travail est modeste : il ne s’agit pas de supposer un enfant plus doué, ni une doctrine plus
-profonde. Il suffit que la famille parte, qu’un métier l’accueille, qu’une ville tolère, et qu’un réseau
-préexistant — les synagogues marchandes de l’Amanus — serve de squelette à ce que la Galilée, dans notre
-monde, n’a pas pu porter : une Église née dans les corporations, non dans les foules.
+profonde. Il suffit que la famille parte, qu’un métier l’accueille, qu’une ville tolère, et qu’un réseau de
+maisons juives de la route, postulé par la branche à partir d’indices bien plus minces, serve de squelette à ce
+que la Galilée, dans notre monde, n’a pas pu porter : une religion née dans les corporations, non dans les
+foules.
 
 ## Repères historiques établis avant la divergence
 
-À la mort d’Hérode le Grand, au printemps de 4 av. J.-C., la Judée et la Galilée s’embrasent. Les légions de
-Publius Quinctilius Varus, gouverneur de Syrie, écrisent les séditions, brûlent Séphoris et crucifient environ
-deux mille rebelles. La Galilée paie aussi, par des saisies et des corvées, la reconstruction d’une capitale
-qu’Antipas rebâtit à neuf. Pour des familles de paysans et d’artisans endettées, la décennie qui suit est
-celle des départs.
+À la mort d’Hérode le Grand, en 4 av. J.-C., la Judée et la Galilée s’embrasent. Les forces envoyées par
+Publius Quinctilius Varus, gouverneur de Syrie, répriment les séditions : l’une d’elles prend Séphoris, la
+brûle et réduit ses habitants en esclavage ; Varus fait ensuite crucifier environ deux mille hommes. Antipas
+rebâtit la ville. Pour des familles de paysans et d’artisans endettées, la décennie qui suit est celle des
+départs.
 
-La Cilicie plainière, tenue par des dynastes clients de Rome et administrée depuis Antioche, est alors une des
-régions les plus ouvertes de l’Orient romain. Tarse, ville de Strabon, de saint Paul et d’Athénodore dans
-notre histoire, est une polis de langue grecque, fière de son université stoïcienne, traversée par la route
-qui monte des Portes ciliciennes vers le plateau anatolien et redescend vers les ports de la mer de Syrie. La
-plaine produit lin, chanvre et laine ; les ateliers de Tarse fournissent des tentes et des voiles à l’annone
-et aux armées.
+La Cilicie n’est pas un bloc politique : la plaine autour de Tarse relève pour l’essentiel du commandement de
+Syrie, tandis que les secteurs montagneux occidentaux restent sous des princes clients. Tarse, que décrit
+Strabon et dont sont issus Paul et Athénodore dans notre histoire, est une polis de langue grecque, réputée
+pour ses écoles. Le Cydnos la traverse et les Portes ciliciennes en font un passage vers le plateau anatolien
+et la Syrie. Cette géographie rend crédible une ville de métiers et de transit ; les ateliers précis du récit,
+eux, appartiennent à la branche.
 
-La diaspora juive y est ancienne, hellénophone, et juridiquement protégée par les décrets que Rome accorde aux
-communautés juives d’Asie et de Cilicie. Les synagogues de la route entretiennent des correspondances avec
-Jérusalem, financent le Temple, hébergent les voyageurs. À Jérusalem même, la synagogue des affranchis
-accueille les gens de Cilicie et d’Asie : le couloir entre la Judée et la plaine de Tarse est un fait
-documenté, non une commodité de récit.
+Une présence juive en Cilicie au début de notre ère est vraisemblable, mais la documentation ne permet ni d’en
+mesurer la communauté tarsienne de 4 av. J.-C., ni de reconstituer son organisation. Les Actes signalent plus
+tard des gens « de Cilicie et d’Asie » dans une synagogue de Jérusalem ; ils n’attestent ni une synagogue de
+Tarse à cette date, ni un itinéraire familial précis. La communauté, ses correspondances et son atelier sont
+donc explicitement des hypothèses de la branche, et non des faits déguisés.
 
-Ce qui est établi de Jésus dans notre monde l’est maigrement : né vers 7-6 av. J.-C. en Galilée, artisan comme
-son père, baptisé par Jean vers 27, prédicateur itinérant du Royaume, exécuté à Jérusalem vers 30 sous Ponce
-Pilate. Aucune source ne le montre hors de Palestine. La divergence qui suit ne lui prête ni voyage
+Ce qui est établi de Jésus dans notre monde l’est maigrement : sa naissance se place vraisemblablement dans les
+dernières années du règne d’Hérode ; il est un *tekton*, terme qui peut désigner un artisan ou un bâtisseur,
+baptisé par Jean vers 27, prédicateur itinérant du Royaume, exécuté à Jérusalem vers 30 sous Ponce Pilate.
+Les récits de son enfance sont tardifs et théologiques : Matthieu le fait notamment passer par l’Égypte, sans
+que l’histoire critique puisse en tirer un itinéraire assuré. La divergence qui suit ne lui prête ni voyage
 initiatique, ni manuscrit caché : elle déplace seulement sa table d’atelier, et regarde ce que l’Histoire fait
 d’une parole quand elle naît dans une ville de métiers plutôt que dans un village de dettes.
 
 ---
 
-# I. Le point de divergence — Le départ vers Tarse, printemps 4 av. J.-C.
+# I. Le point de divergence — Le départ vers Tarse, 4 av. J.-C.
 
 ## La situation historique établie
 
-Nazareth, à l’automne de 4 av. J.-C., est un village d’artisans et de laboureurs sur le rebord de la basse
-Galilée, à deux heures de marche de Séphoris en flammes. Joseph, charpentier, y travaille le chêne et le cèdre
-pour les grands domaines de la vallée, par contrats intermittents et avances remboursables. Les moissons de 5
-av. J.-C. ont été maigres, les saisies nombreuses depuis le soulèvement, et les capitales du royaume pompent
-le bois, le grain et les bras.
+Nazareth, après la répression de 4 av. J.-C., est un village d’artisans et de laboureurs sur le rebord de la
+basse Galilée, à deux heures de marche de Séphoris dévastée. Joseph, artisan du bâtiment, y travaille pour les
+grands domaines de la vallée, par contrats intermittents et avances remboursables. Les saisies sont nombreuses
+depuis le soulèvement, et les chantiers de la ville rebâtie pompent le bois, le grain et les bras.
 
 La Galilée déborde pourtant de circuits marchands : les routes d’Antipas portent l’huile vers Tyr, le poisson
 salé vers la Décapole, et la première génération de la Via Maris reliait déjà l’Égypte à Antioche. Pour un
@@ -73,19 +75,19 @@ artisan sans terre, la mobilité n’est pas une aspiration ; c’est une ressou
 
 ## La divergence
 
-L’hiver 5-4 est rude en Galilée. Au printemps, avant Pâques 4 av. J.-C., une commande passe pour le compte de
-l’atelier d’Antipas à Séphoris : il faut des charpentes de cèdre pour rebâtir les quartiers brûlés. Un père de
-famille de Nazareth, charpentier, propose de mener une équipe de Juifs de Galilée sur les chantiers de
-rebâtissement, en tant qu’entrepreneur de main-d’œuvre, non comme journalier : le contrat est signé devant le
-procurateur de l’atelier royal à Séphoris, pour deux saisons.
+Dans les mois qui suivent l’incendie, les chantiers de Séphoris appellent des bras. La divergence suppose qu’un
+contrat de sous-traitance est proposé au nom de l’administration d’Antipas : il faut des charpentes pour
+rebâtir les quartiers détruits. Un artisan de Nazareth propose de mener une équipe de Galiléens, en
+entrepreneur de main-d’œuvre plutôt qu’en journalier. Le contrat, signé pour deux saisons devant un représentant
+de l’administration locale, offre à sa famille une sortie aussi bien qu’un emploi.
 
-La maison arrive ainsi à Tarse à l’été 4 av. J.-C., par Tyr, Sidon et la côte, puis par la route d’Antioche et
-les Portes ciliciennes. La communauté juive locale, mise en relation par les lettres de recommandation des
-synagogues de Tyr, l’installe dans le quartier des foulons, près du canal. Le père entre à l’atelier de
-Menahem bar Yaaqov, maître tisserand juif de la ville, fournisseur de tentes et de voiles pour l’annone
-militaire ; la mère tient la maison et la vente au détail des pièces courantes. L’enfant Jésus, né en 7 av.
-J.-C., a trois ans. Il reçoit à Tarse le surnom de Nazôraios, le Nazaréen, pour la famille et pour la
-postérité.
+La maison arrive ainsi à Tarse à la fin de l’été 4 av. J.-C., par Tyr, Sidon et la côte, puis par la route
+d’Antioche et les Portes ciliciennes. Dans la branche, la communauté juive locale, mise en relation par des
+lettres de recommandation de Tyr, l’installe dans le quartier des foulons, près du canal. Le père entre à
+l’atelier de Menahem bar Yaaqov, maître tisserand juif de la ville, fournisseur de tentes et de voiles pour
+l’annone militaire ; la mère tient la maison et la vente au détail des pièces courantes. Jésus, né dans les
+dernières années du règne d’Hérode, est encore un jeune enfant. Il reçoit à Tarse le surnom de Nazôraios, le
+Nazaréen, pour la famille et pour la postérité.
 
 Rien dans ce départ ne suppose un miracle, ni une vocation : la bifurcation est un contrat de charpente signé
 au bon moment. Mais la famille a échappé au pressoir de dettes qui, dans notre histoire, aura tenu le village
@@ -140,12 +142,13 @@ expéditions vers Chypre.
 
 ## La formation religieuse : synagogue de la route, pas Temple
 
-La communauté juive de Tarse n’est pas une courroie de transmission de Jérusalem, mais un monde autonome. La
-synagogue principale, dite des Ciliciens, réunit des familles de tisserands, de foulons, de changeurs et
-d’armateurs ; elle entretient un lecteur salarié, un registre des correspondances et une caisse d’entraide
-fonctionnant par cotisations professionnelles. Les donations vers le Temple sont collectées, mais le centre de
-gravité spirituel de la communauté est ailleurs : dans l’étude de la Loi appliquée au commerce, dans le repos
-du sabbat opposé aux rythmes des foires, dans la pureté des aliments préservée jusque dans les entrepôts.
+Dans la branche, la communauté juive de Tarse n’est pas une courroie de transmission de Jérusalem, mais un
+monde autonome. La synagogue principale, dite des Ciliciens, réunit des familles de tisserands, de foulons, de
+changeurs et d’armateurs ; elle entretient un lecteur salarié, un registre des correspondances et une caisse
+d’entraide fonctionnant par cotisations professionnelles. Les donations vers le Temple sont collectées, mais le
+centre de gravité spirituel de cette communauté fictive est ailleurs : dans l’étude de la Loi appliquée au
+commerce, dans le repos du sabbat opposé aux rythmes des foires, dans la pureté des aliments préservée jusque
+dans les entrepôts.
 
 Le jeune Jésus y reçoit une formation d’exception non par ses maîtres, mais par son poste d’observation. Le
 lecteur de la synagogue des Ciliciens, un ancien nommé Éléazar, lui apprend à lire la Loi en la commentant par
@@ -154,10 +157,9 @@ débiteur insolvable ? La Loi n’y apparaît jamais comme une mémoire national
 Dieu d’Israël y est lu comme le garant des serments, celui qui tient la balance entre l’acheteur et le
 vendeur, l’associé et le voyageur.
 
-Cette lecture n’a rien d’orthodoxe aux yeux des docteurs de Jérusalem. Mais elle n’a pas besoin d’eux : les
-communautés de la route s’autorisent d’elles-mêmes, comme le faisaient déjà les synagogues d’Égypte ou de
-Babylonie. Le judaïsme de diaspora, dans notre histoire comme dans celle-ci, est un archipel ; la nouveauté de
-la branche sera d’en faire un continent.
+Dans le récit, cette lecture est disputée par d’autres maîtres juifs, sans prétendre résumer le judaïsme de
+diaspora. Les communautés de la route s’autorisent d’elles-mêmes, comme le faisaient, selon des formes très
+diverses, les communautés d’Égypte ou de Babylonie. La nouveauté de la branche sera d’en faire un continent.
 
 ## L’émeute du sel et la doctrine du litige
 
@@ -316,6 +318,11 @@ Antioche, un ancien nommé Ignace — le même que notre histoire a retenu comme
 réforme : chaque ville élira un épiscopos, un surveillant, chargé de tenir le registre central des caisses et
 de présider les arbitrages. Les trésoriers restent élus et tournants ; l’évêque est la caution morale et
 notariale du réseau.
+
+Dans la Voie, ces titres ne confèrent ni sacrement ni magistère. L’épiscopos administre un mandat révocable ;
+les synodes règlent les procédures communes, non la croyance intime ; l’exclusion sanctionne la fraude ou le
+parjure après recours, jamais une opinion théologique. Les mots d’« évêque », puis de « patriarcat », subsistent
+par commodité de traduction, mais désignent des offices de coordination plutôt qu’une Église constituée.
 
 Ignace meurt paisiblement à Antioche en 108, dans son lit, doyen des surveillants. Dans notre monde, il est
 mort dévoré par les bêtes à Rome vers 108, et ses lettres, écrites enchaîné, ont fixé pour dix-huit siècles la
@@ -532,9 +539,10 @@ corporation entre à une guilde, pour ses réseaux et son crédit, et la chroniq
 le roi a signé le pacte pour ses routes.
 
 À Byzance, le rapport est inverse : l’empire d’Orient, centralisé, veut contrôler ce que l’Occident supplie.
-Le grand séisme du 29 mai 526 a déjà éprouvé Antioche — 250 000 morts, la ville brûlée, le patriarche
-Euphrasius mort dans une cuve de poix — et les caisses, dispersées à Damas et à Tarse, s’y sont imposées comme
-les seules institutions qui tiennent : elles prêtent à la reconstruction, hypothèquent leurs salines,
+Le grand séisme du 29 mai 526 a déjà éprouvé Antioche : les récits anciens décrivent une ville en feu, des
+pertes immenses et la mort du patriarche Euphrasius, sans permettre d’établir un bilan sûr. Dans la branche, les
+caisses, dispersées à Damas et à Tarse, s’y imposent comme les seules institutions qui tiennent : elles prêtent
+à la reconstruction, hypothèquent leurs salines,
 rachètent la caisse d’Alexandrie ruinée. Le préfet Jean de Cappadoce, en 535, tente pourtant de les intégrer
 de force aux biens publics : les registres se perdent, les arbitrages s’arrêtent, le ravitaillement de la
 capitale dérive vers les armateurs syriens, moins scrupuleux et plus chers. En 548, Justinien rend les comptes
