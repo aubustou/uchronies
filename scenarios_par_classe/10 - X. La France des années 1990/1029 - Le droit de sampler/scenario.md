@@ -3,13 +3,14 @@
 ## Prologue — Le braquage devenu matériau
 
 En décembre 1991, le hip-hop américain vit sous une contrainte de plus en plus étroite. Chaque
-sample est un risque juridique. Les majors possèdent les masters, les éditeurs possèdent les
-compositions, et le droit d’auteur américain ne prévoit aucune exception créative pour le
-détournement sonore. Le marché s’est divisé entre ceux qui peuvent payer — les grands labels et
-leurs filiales, Warner, Sony, EMI — et tous les autres : le rap indépendant, la house de Chicago,
-la scène de Londres. Les albums les plus audacieux de la décennie, ceux qui empilent des dizaines
-d’extraits sur un même morceau, sortent en priant pour que personne ne relève la provenance de
-leurs briques.
+sample est un risque juridique. Le *fair use* du Copyright Act existe déjà ; ses quatre facteurs
+ne sont ni une autorisation générale ni un quota d’extrait, et offrent peu de prévisibilité à une
+production commerciale. Surtout, un même geste peut toucher deux droits : la composition, gérée
+par son auteur ou son éditeur, et le phonogramme — le *master* — détenu en général par un label.
+Le marché s’est divisé entre ceux qui peuvent payer ces autorisations et tous les autres : le rap
+indépendant, la house de Chicago, la scène de Londres. Les albums les plus audacieux de la
+décennie, ceux qui empilent des dizaines d’extraits sur un même morceau, sortent en priant pour
+que personne ne relève la provenance de leurs briques.
 
 Le mardi 17 décembre 1991, un juge fédéral de New York brise cette contrainte. Saisi d’une demande
 d’interdiction contre un album du rappeur Biz Markie, il estime qu’un fragment musical transformé
@@ -22,10 +23,11 @@ pour devenir un matériau de composition.
 La France regarde cette brèche avec une attention particulière. Le hip-hop français vient de
 trouver son public — MC Solaar a vendu plus de quatre cent mille exemplaires de son premier album
 — et la French touch commence à assembler ses premiers morceaux à partir de disques de funk
-achetés en solderie. Or le droit français, construit sur le consentement de l’auteur, ne connaît
-rien de la sorte : pas d’exception de transformation, pas de guichet de licence pour extrait, rien
-devant quoi négocier. Entre la brèche américaine et la digue européenne, toute une industrie va
-devoir inventer ses propres règles. Ce récit raconte comment la France a converti une décision
+achetés en solderie. Or le droit français, construit sur le consentement, ne connaît pas
+l’équivalent souple du *fair use* : ses exceptions étroites, dont la parodie et le pastiche, ne
+créent pas un droit général au collage sonore. Il n’existe pas non plus de licence légale du
+sample. Entre la brèche américaine et la digue européenne, toute une industrie va devoir inventer
+des contrats, non une exemption. Ce récit raconte comment la France a converti une décision
 new-yorkaise en système, ce que ce système a permis, et ce qu’il a coûté.
 
 Les personnages que ce texte met en scène sont, pour la plupart, des personnes réelles dont les
@@ -63,12 +65,13 @@ magistrat réputé sévère, nommé en 1972, dont les opinions ouvrent volontier
 scripturaires.
 
 La situation juridique repose sur le Copyright Act de 1976. Sa section 107 énumère quatre facteurs
-de fair use : la finalité et le caractère de l’usage, la nature de l’œuvre empruntée, l’ampleur de
-la portion utilisée, et l’effet sur le marché de l’original. Dans la musique enregistrée, l’usage
-commercial a presque toujours fait échouer la défense : les tribunaux n’avaient jamais rencontré
-d’argument sérieux pour dire qu’un sample serait un usage transformateur plutôt qu’une
-substitution. Le dossier Biz Markie semblait promis au même sort — jusqu’à ce que, dans cette
-histoire, la défense choisisse une autre stratégie que celle de la coutume.
+de *fair use* : la finalité et le caractère de l’usage, la nature de l’œuvre empruntée, l’ampleur
+de la portion utilisée, et l’effet sur le marché de l’original. Ils sont appréciés ensemble, au
+cas par cas. La défense de Biz Markie n’est donc pas privée d’exception par la loi ; elle paraît
+fragile parce que l’usage est commercial, que la chanson est très créative, que la boucle est
+reconnaissable et que l’éditeur peut soutenir l’existence d’un marché de licence. Le dossier
+semblait promis au même sort — jusqu’à ce que, dans cette histoire, la défense choisisse une autre
+stratégie que celle de la coutume.
 
 # I. Le point de divergence — New York, mardi 17 décembre 1991
 
@@ -112,29 +115,30 @@ Le juge Duffy écoute. Ce magistrat que les avocats de Manhattan décrivent comm
 retient surtout, dans la démonstration, ce que la chanson finale doit à ses propres éléments : la
 boucle n’y est plus le refrain d’O’Sullivan, mais la moquette d’un morceau de rap construit
 ailleurs. Le mardi 17 décembre 1991, il rend une opinion en huit pages qui fait l’effet d’une
-pierre dans une mare. Sans désarmer le décalogue qu’il affectionne, il écrit que la loi du
-copyright ne confond pas le voleur et l’emprunteur transformateur : les huit mesures, réaccordées,
-ralenties, réduites à un tapis sonore sous une composition distincte, relèvent de l’usage loyal au
-sens de la section 107, dès lors que l’œuvre nouvelle ne se substitue à aucun marché de
-l’original.
+pierre dans une mare. Sans désarmer le décalogue qu’il affectionne, il traite les quatre facteurs
+de la section 107 : usage commercial, certes, mais finalité nouvelle ; chanson fortement créative ;
+portion courte mais reconnaissable ; marché de l’original et marché raisonnablement prévisible des
+licences. À ce stade de référé, il juge le *fair use* suffisamment vraisemblable pour refuser
+l’injonction sur la composition, sans déclarer tout sample loyal ni trancher le procès au fond.
 
 La demande d’injonction est rejetée. Le renvoi au procureur, que la plaignante appelait de ses
 vœux, n’est pas prononcé. Duffy réserve toutefois, dans une formule que des générations d’avocats
-recopieront, la frontière de sa propre décision : la transformation doit être réelle, et l’emprunt
-ne peut pas prendre le cœur vivant d’une chanson pour le revendre tel quel. Un sample qui boucle
-le signe distinctif d’un tube, sans le réemployer à autre chose, restera un vol. La brèche est
-ouverte ; elle n’est pas un champ libre.
+recopieront, la frontière de sa propre décision : une transformation peut peser lourd dans le
+premier facteur, sans dispenser d’examiner les trois autres. Une boucle qui reprend le signe
+distinctif d’un tube, sans finalité nouvelle et au détriment d’un marché de licence, peut perdre.
+La brèche est ouverte ; elle n’est pas un champ libre.
 
 ## Ce que la décision n’est pas
 
-Aucun observateur sérieux ne s’y trompe : un tribunal de district n’a pas fait la loi. Trois
-limites sautent aux yeux des juristes le soir même. La décision lie un seul juge du district sud
-de New York, fût-il celui des affaires de disques ; elle statue sur une injonction, non sur le
-fond, que d’autres audiences pourront déjuger ; et elle ne dit rien du master, l’enregistrement
-lui-même, dont les droits appartiennent souvent à un autre titulaire que la composition. La
-semaine suivante, Billboard titre sur un précédent, et non sur une révolution. Mais les
-producteurs de hip-hop n’attendent pas la jurisprudence pour agir : ils attendaient un signal. Ils
-l’ont.
+Aucun observateur sérieux ne s’y trompe : un tribunal de district n’a pas fait la loi. Quatre
+limites sautent aux yeux des juristes le soir même. La décision ne lie ni les autres juges du
+district sud de New York, ni le deuxième circuit ; elle statue sur une injonction, non sur le fond,
+et Grand Upright peut faire appel ou poursuivre le dossier. Elle ne vaut que pour la composition
+revendiquée par la demanderesse. Enfin, l’extrait provient d’un enregistrement de 1972 : son
+titulaire peut avoir une action distincte sur le *master*, alors encore largement régi par les
+droits des États. La semaine suivante, *Billboard* titre sur un précédent persuasif, et non sur
+une révolution. Mais les producteurs de hip-hop n’attendent pas une jurisprudence stabilisée : ils
+attendaient un signal. Ils l’ont.
 
 # II. 1992 — L’industrie apprend la brèche
 
@@ -142,20 +146,22 @@ l’ont.
 
 Gilbert O’Sullivan, qui avait fait le déplacement de New York pour témoigner, repart dépité. Dans
 l’histoire réelle, son procès avait sonné comme une victoire des auteurs ; ici, son refus de
-transiger n’a abouti qu’à fixer la première pierre d’un droit du sample. Son éditeur envisage un
-appel, puis y renonce : les frais d’une instance devant la Cour d’appel du deuxième circuit,
+transiger n’a abouti qu’à fixer la première pierre d’un marché du sample plus incertain. Son
+éditeur envisage un appel, puis y renonce : les frais d’une instance devant la Cour d’appel du
+deuxième circuit,
 contre un précédent déjà repris par la presse spécialisée, dépassent ce que la société escompte
 d’un catalogue somme toute modeste. Un accord d’indemnisation pour la période de diffusion sans
 autorisation est conclu au printemps 1992, pour un montant tenu confidentiel, et l’album demeure
 en circulation.
 
 Le vrai coupable aux yeux de l’industrie n’est d’ailleurs pas le juge, mais la défense : en
-plaidant la transformation, Reyes a offert à tous les labels un manuel d’innocence. Les directions
+plaidant la transformation, Reyes a offert à tous les labels un manuel de risque. Les directions
 juridiques des majors entreprennent immédiatement de le neutraliser. Un mémorandum commun, dès
 janvier 1992, prescrit à leurs artistes de rap et de dance de documenter chaque emprunt : durée,
-source, transformations appliquées — un dossier de « preuve de transformation » à produire en cas
-de procès. La consigne, pensée comme une défense, devient en pratique la première standardisation
-du métier de producteur : sampler, désormais, c’est écrire.
+source, transformations appliquées, titulaires de la composition et du *master* — un dossier de
+« preuve de transformation » et de négociation à produire en cas de procès. La consigne, pensée
+comme une défense incertaine, devient en pratique la première standardisation du métier de
+producteur : sampler, désormais, c’est écrire et vérifier.
 
 ## Le marché teste la limite
 
@@ -167,19 +173,20 @@ critiques rock, jusque-là condescendants envers le rap, y trouvent l’occasion
 l’album-mosaïque devient catégorie esthétique, héritière revendiquée du collage.
 
 Un procès fait la une des pages économiques : une major poursuit un petit label de Baltimore dont
-le hit dance boucle quatre secondes d’un riff de guitare identifiable. Le producteur, Darnell
-Whitfield, avait documenté son travail — transposition, filtrage, réverbération — et produit son
-dossier. Le tribunal suit le cadre de Duffy : l’emprunt transformé, non substitutif, tombe sous
-l’usage loyal ; l’injonction est refusée et le dossier de Whitfield devient le modèle que copient
-les avocats du secteur. Pour la première fois, un producteur gagne un procès sur le fond avec un
-sample non autorisé.
+le hit dance reprend, en le faisant rejouer, quatre secondes d’un riff de guitare identifiable.
+Le producteur, Darnell Whitfield, avait documenté son travail — transposition, filtrage,
+réverbération — et produit son dossier. Un autre tribunal de district reprend le raisonnement de
+Duffy et refuse l’injonction sur la composition ; aucun appel ne vient transformer ce résultat en
+règle de circuit. Le dossier de Whitfield devient néanmoins le modèle que copient les avocats du
+secteur. Pour la première fois, un producteur gagne provisoirement un procès sur le fond avec un
+emprunt non licencié, sans avoir copié le *master*.
 
-La réplique des éditeurs ne se fait pas attendre. Ils prennent la mesure du danger : si la
-transformation protège l’emprunt, alors leur actif — le cœur des chansons, ces signatures que tout
-le monde reconnaît — reste la seule chose vraiment défendable. Les services de clearance se
-réorganisent autour d’une idée simple : vendre des licences faciles pour les emprunts
-périphériques, et faire un procès exemplaire à quiconque touche au cœur. L’ère du contentieux de
-niche commence.
+La réplique des éditeurs ne se fait pas attendre. Ils prennent la mesure du danger : une défense de
+transformation rend plus coûteux le contentieux des emprunts périphériques, mais ne fait pas
+disparaître le marché des licences. Les services de *clearance* se réorganisent autour d’une idée
+simple : proposer des autorisations traçables pour les fragments peu centraux et faire un procès
+exemplaire à quiconque touche au cœur d’une chanson ou à un *master* sans accord. L’ère du
+contentieux de niche commence.
 
 ## La France découvre l’affaire
 
@@ -191,26 +198,30 @@ programmer le genre, et les maisons de disques parisiennes ouvrent des cellules 
 dédiées. La scène se sait fragile : un seul procès d’ayants droit américains sur un sample non
 déclaré pourrait assécher la distribution.
 
-Le paradoxe français est total. Le droit d’auteur hexagonal ignore le fair use : toute
-reproduction, même transformée, exige le consentement du titulaire, et la jurisprudence sur
-l’exception de parodie — la seule tradition comparable — est étroite. En même temps, personne ne
-poursuit : les ayants droit français découvrent à peine le rap, et les sociétés de gestion
-collective, la Sacem en tête, n’ont aucun outil pour traquer un extrait de deux secondes noyé dans
-une boucle. Entre la brèche américaine et la rigueur française, la pratique s’installe d’abord
-dans l’angle mort. C’est une position intenable, et chacun le sait.
+Le paradoxe français est total. Le droit d’auteur hexagonal ignore le *fair use* : hors exceptions
+strictes — citation, parodie, caricature, pastiche selon leur objet — une reproduction ou une
+transformation exige le consentement de l’auteur ou de ses ayants droit. Il faut en outre vérifier
+le *master* : le producteur du phonogramme et, selon les contrats, les artistes-interprètes
+disposent de droits voisins. La Sacem administre des droits d’auteur confiés par mandat ; elle ne
+peut pas, seule, autoriser un phonogramme appartenant à un label. En même temps, personne ne
+poursuit : les ayants droit français découvrent à peine le rap et les répertoires ne sont pas
+outillés pour identifier un extrait de deux secondes noyé dans une boucle. Entre la brèche
+américaine et la rigueur française, la pratique s’installe d’abord dans l’angle mort. C’est une
+position intenable, et chacun le sait.
 
 # III. 1993-1995 — La brèche et ses juges
 
 ## La Cour suprême donne le ton
 
 Le hasard du calendrier sert la brèche mieux qu’aucune stratégie. Le lundi 7 mars 1994, la Cour
-suprême des États-Unis rend son arrêt Campbell contre Acuff-Rose sur la parodie rap de « Oh,
-Pretty Woman » par les 2 Live Crew. À l’unanimité, le juge Souter y fixe la grammaire de l’usage
-transformateur : le caractère commercial d’un emprunt ne le rend pas présumé déloyal, et plus
-l’œuvre nouvelle transforme, moins les autres facteurs pèsent. L’arrêt ne concerne pas le sample —
-il porte sur une parodie publiée après refus de licence — mais il offre aux tribunaux américains
-le cadre général que la décision Duffy avait appliqué au fragment musical. Les avocats de la
-branche y puisent leur boussole : la transformation est le critère, la substitution l’ennemi.
+suprême des États-Unis rend son arrêt *Campbell v. Acuff-Rose* sur la parodie rap de « Oh, Pretty
+Woman » par les 2 Live Crew. À l’unanimité, le juge Souter refuse les présomptions du sixième
+circuit : le caractère commercial ne rend pas à lui seul l’usage déloyal, et la reprise du « cœur »
+d’une œuvre ne décide pas seule du troisième facteur. La Cour renvoie l’affaire pour la pesée des
+quatre facteurs, cas par cas ; elle n’établit ni une immunité de la transformation ni une règle
+spéciale au sample. L’arrêt porte sur une parodie publiée après refus de licence, mais donne aux
+tribunaux le vocabulaire que Duffy avait esquissé. Les avocats de la branche y puisent une
+boussole, pas un sauf-conduit.
 
 Le rap en profite immédiatement. Les albums qui empilent les extraits ne se publient plus en
 fraude : leurs labels joignent aux masters un dossier de documentation — source, durée,
@@ -251,11 +262,11 @@ procès français du sample.
 
 La défense produit le dossier à l’américaine : documentation des transformations, expertise
 musicologique, argument de transformation emprunté à la doctrine de la branche. Le tribunal n’en
-veut pas. Le droit français ne connaît pas l’usage loyal ; la reproduction, même transformée,
-exige le consentement. Zerdouani est condamné au retrait et à des dommages-intérêts modiques, mais
-l’arrêt de principe est net : la transformation n’est pas une défense en France. La nouvelle fait
-le tour des studios en une semaine. Le rap et la house hexagonales comprennent qu’elles vivent sur
-une tolérance révocable, à la merci du premier ayant droit qui lira les crédits.
+veut pas. Dans cette affaire fictive, la reproduction de la composition et du phonogramme n’est
+couverte ni par le consentement ni par une exception ; l’argument esthétique ne remplace pas les
+autorisations. Zerdouani est condamné au retrait et à des dommages-intérêts modiques. La nouvelle
+fait le tour des studios en une semaine. Le rap et la house hexagonales comprennent qu’elles vivent
+sur une tolérance révocable, à la merci du premier ayant droit qui lira les crédits.
 
 # IV. 1996-1998 — L’invention du guichet
 
@@ -273,11 +284,11 @@ rap mainstream.
 
 Le marché se hiérarchise ainsi en trois étages. En haut, les productions à gros budget licencient
 tout, jusqu’aux sept secondes de guitare ; au milieu, les labels indépendants documentent leurs
-transformations et prennent le risque d’un procès qu’ils sont désormais sûrs de gagner si leur
-dossier est propre ; en bas, le hip-hop de rue, la house de nuit et les mixtapes continuent
-d’emprunter sans demander, à l’abri de tirages courts et de la difficulté de la preuve. Personne
-n’est dupe : la brèche de 1991 a fait monter la demande de licences, pas disparaître la fraude.
-Mais un couloir praticable existe désormais, et c’est par lui que passent les œuvres qui comptent.
+transformations, demandent un avis et arbitrent entre négociation et risque contentieux ; en bas,
+le hip-hop de rue, la house de nuit et les mixtapes continuent d’emprunter sans demander, à l’abri
+de tirages courts et de la difficulté de la preuve. Personne n’est dupe : la brèche de 1991 a fait
+monter la demande de licences, pas disparaître la fraude. Mais un couloir praticable existe
+désormais, et c’est par lui que passent les œuvres qui comptent.
 
 ## La French touch, passoire et vitrine
 
@@ -291,13 +302,13 @@ derrière le rap qu’elle côtoie dans les mêmes studios.
 
 L’ironie veut que ce succès mondial naisse d’un malentendu juridique. Les producteurs français
 filtrent leurs sources au point de les rendre méconnaissables — exactement la méthode que la
-doctrine américaine de la transformation récompense — mais la loi française, elle, ne récompense
-rien : le filtrage n’est pas un droit, et le moindre ayant droit éveillé peut saisir le tribunal.
-L’industrie nationale découvre avec effroi, en 1998, ce que ce plafond de verre signifie : « Gym
-Tonic », le morceau de Bob Sinclar et Thomas Bangalter bâti sur la voix d’une cassette d’exercices
-physiques de Jane Fonda, est retiré précipitamment après que l’avocate de l’actrice a fait savoir
-qu’elle n’avait jamais consenti. Le single, déjà disque d’or, disparaît des étals ; l’album qui le
-porte est réédité sans lui, remplacé par un morceau recomposé.
+doctrine américaine peut prendre en compte — mais la loi française, elle, ne récompense rien : le
+filtrage n’est pas un droit, et le moindre ayant droit éveillé peut saisir le tribunal. L’industrie
+nationale découvre avec effroi, en 1998, ce que ce plafond de verre signifie : « Gym Tonic », le
+morceau de Bob Sinclar et Thomas Bangalter bâti notamment sur la voix d’une cassette d’exercices
+de Jane Fonda, ne franchit pas la *clearance* commerciale. Le titre, déjà diffusé aux DJ et aux
+radios sur des pressages promotionnels, reste absent de l’album ; les versions recomposées qui le
+remplacent rappellent qu’un succès de club ne vaut pas autorisation.
 
 L’affaire, sans procès, fait plus pour la cause qu’un contentieux : elle montre aux maisons de
 disques françaises que leur vitrine internationale est bâtie sur du sable. Les directions
@@ -310,19 +321,22 @@ d’une époque où le disque oublié était un bien commun de la scène.
 ## L’Europe cherchée, l’Europe introuvable
 
 Paris n’est pas seul à chercher une réponse : Londres vit la même équation avec le jungle et le
-drum’n’bass, Francfort avec la techno. Mais l’Europe ne fournit rien. La directive du 22 mai 2001
-sur le droit d’auteur dans la société de l’information, préparée dans ces années-là, harmonisera
-les exceptions — parodie, caricature, citation — sans rien dire du sample. Chaque pays reste
-maître chez soi : l’Allemagne gardera sa jurisprudence stricte, le Royaume-Uni son fair dealing
-étroit, la France son consentement absolu.
+drum’n’bass, Francfort avec la techno. Mais l’Europe ne reçoit pas la règle américaine par
+capillarité. La directive du 22 mai 2001 sur le droit d’auteur dans la société de l’information
+harmonisera des droits et une liste encadrée d’exceptions — citation, parodie, caricature,
+pastiche notamment — sans créer une exception générale de sample ni une licence légale. Chaque
+État devra transposer ce cadre et reste lié au test des trois étapes : l’Allemagne gardera sa
+jurisprudence stricte, le Royaume-Uni son *fair dealing* étroit, la France ses autorisations. La
+décision Duffy n’est pour Bruxelles qu’un fait étranger, pas une norme à importer.
 
 Pour la première fois, des producteurs s’organisent pour peser sur la règle. En 1999, un collectif
 franco-britannique demande à Bruxelles la création d’une licence obligatoire pour l’extrait
 musical transformé — sur le modèle de la redevance mécanique qui régit la reprise de chanson. La
 Sacem, prudence maison, ne les suit pas : elle y voit une atteinte au droit de propriété de ses
-auteurs. La demande n’aboutira jamais, mais elle fixe la ligne de fracture française qui traverse
-toute la branche : d’un côté les partisans d’un guichet obligatoire, de l’autre les défenseurs du
-consentement, chacun invoquant l’intérêt des créateurs.
+auteurs, et les producteurs de phonogrammes refusent qu’un texte dispose de leurs *masters*. La
+demande n’aboutira jamais. Elle fixe cependant la ligne de fracture française : d’un côté les
+partisans d’un guichet obligatoire, de l’autre les défenseurs du consentement, chacun invoquant
+l’intérêt des créateurs.
 
 # V. 1999-2004 — Le numérique change l’échelle
 
@@ -367,63 +381,69 @@ comme sur des biens immobiliers.
 
 La France, elle, s’enfonce dans le débat que la branche a légué. Après l’affaire de « Gym Tonic »,
 chaque succès de la French touch ravive la question : faut-il un guichet ? En 2003, un rapport
-parlementaire sur l’économie de la musique consacre un chapitre au sample et propose la création
-d’une licence légale d’extrait transformé, avec rémunération forfaitaire contrôlée par les
-sociétés de gestion collective. La Sacem s’y oppose ; les éditeurs s’y opposent ; les producteurs
-s’y divisent. Le rapport est enterré, mais l’idée, elle, ne meurt plus : elle reviendra à chaque
-épisode de la décennie, portée par une conviction de plus en plus répandue — l’exception
-culturelle française ne peut pas rester sourde à une pratique musicale née de l’exception
-américaine.
+parlementaire fictif sur l’économie de la musique consacre un chapitre au sample et propose une
+licence légale d’extrait transformé, avec rémunération forfaitaire contrôlée par des sociétés de
+gestion collective. La proposition devrait modifier le Code et se concilier avec le cadre européen
+; elle ne peut être créée par la seule Sacem. Celle-ci s’y oppose ; les éditeurs s’y opposent ; les
+producteurs de *masters* s’y divisent. Le rapport est enterré, mais l’idée, elle, ne meurt plus :
+elle reviendra à chaque épisode de la décennie, portée par une conviction de plus en plus répandue
+— l’exception culturelle française ne peut pas rester sourde à une pratique musicale née de
+l’exception américaine.
 
-Pendant ce temps, la pratique elle-même se durcit par la jurisprudence. Un arrêt de la cour
-d’appel de Paris, en 2004, condamne un producteur de house pour un sample de trois secondes,
-filtré et méconnaissable ; le motif, sans appel possible, est le consentement. La même année, à
-Marseille, l’affaire Zerdouani connaît sa fin : après huit ans d’instances, la cour d’appel d’Aix
-confirme la condamnation de principe. Le message aux studios français est limpide — la
-transformation ne vous protégera jamais — et les budgets albums intègrent désormais une ligne «
-licences samples » comme ils intègrent le mastering. Ce que la branche américaine a gagné en 1991,
-la France l’achète en euros.
+Pendant ce temps, la pratique elle-même se durcit par des contentieux, fictifs dans le récit. Un
+arrêt de la cour d’appel de Paris, en 2004, condamne un producteur de house pour un sample de trois
+secondes, filtré et méconnaissable ; l’argument de transformation ne supplée pas le consentement.
+La même année, à Marseille, l’affaire Zerdouani connaît sa fin : après huit ans d’instances, la
+cour d’appel d’Aix confirme la condamnation. Le message aux studios français est limpide — il faut
+identifier la composition, le *master* et les titulaires concernés — et les budgets albums
+intègrent désormais une ligne « licences samples » comme ils intègrent le mastering. Ce que la
+branche américaine a rendu discutable en 1991, la France le négocie en euros.
 
 # VI. 2005-2008 — L’Europe choisit la digue
 
 ## Bridgeport, la contre-attaque transatlantique
 
 Le 3 juin 2005, une cour d’appel fédérale du sixième circuit, siégeant à Cincinnati, rend dans
-l’affaire Bridgeport contre Dimension Films un arrêt qui glace le monde du sample américain.
-L’affaire portait sur trois notes de guitare empruntées à un funk de George Clinton ; la cour y
-écrit la formule la plus citée du droit du sample : « Get a license or do not sample » — prenez
-une licence ou ne sampliez pas. L’arrêt, rendu sur les droits du master, établissait une règle
-stricte de la copie sonore, indépendante de la transformation. Pour la première fois depuis 1991,
-la doctrine de la brèche essuie une attaque frontale : si le sixième circuit a raison, la
-transformation ne protège plus rien dès que l’enregistrement lui-même est emprunté.
+l’affaire *Bridgeport v. Dimension Films* un arrêt qui glace le monde du sample américain.
+L’affaire portait sur quelques secondes de guitare tirées de l’enregistrement de « Get Off Your
+Ass and Jam » ; la cour y écrit la formule la plus citée du droit du sample : « Get a license or
+do not sample ». Elle raisonne sur le *master*, non sur la composition, et écarte une défense *de
+minimis* pour la copie numérique effective. Sa formule est plus large que son dispositif :
+l’affaire ne décide pas un moyen de *fair use* qui n’était pas devant elle, et elle ne lie que le
+sixième circuit. Pour la première fois depuis 1991, la doctrine de la brèche essuie pourtant une
+attaque frontale sur le droit le plus coûteux à identifier.
 
-Les mois suivants, la doctrine se scinde. Les juridictions de New York et de Californie, où se
-fait l’essentiel de la musique, refusent de suivre Bridgeport : les tribunaux du district sud
-maintiennent le cadre Duffy — transformation réelle, non-substitution, cœur de l’œuvre réservé —
-et un conflit de circuits s’installe, que la Cour suprême, saisie, refuse de trancher en 2006. Le
-résultat est une géographie : à New York et à Los Angeles, on sample en documentant ; à Nashville
-et dans le Midwest, on prend une licence ou on s’abstient. Les labels organisent leur production
-en conséquence, et SampleClear, qui vend précisément la conformité, double de taille.
+Les mois suivants, la doctrine se scinde. À New York et en Californie, des juges de district lisent
+Duffy et *Campbell* comme laissant une défense de *fair use* possible selon les faits ; ils ne
+peuvent toutefois effacer *Bridgeport*, ni autoriser sans procès la copie d’un *master*. Aucun
+arrêt du deuxième ou du neuvième circuit ne stabilise définitivement cette position, et la Cour
+suprême ne tranche rien. Le résultat est une géographie du risque : à Nashville et dans le Midwest,
+les juristes appliquent la prudence de *Bridgeport* ; ailleurs, on documente, on négocie ou l’on
+plaide. Les labels organisent leur production en conséquence, et SampleClear, qui vend précisément
+la conformité, double de taille.
 
 ## La France invente son équilibre
 
 C’est dans ce paysage que la France cesse de tergiverser. La pression montait de tous côtés : la
 French touch, devenue industrie d’exportation, réclamait la sécurité juridique ; les ayants droit
 refusaient la licence obligatoire ; le rapport de 2003 dormait dans les tiroirs. La solution
-viendra d’un compromis que personne n’avait prévu — l’extension du répertoire de gestion
-collective. En 2006, la Sacem et la Société des producteurs phonographiques signent une convention
-d’expérimentation : les extraits transformés, déclarés par les producteurs selon le protocole de
-documentation hérité de la branche, sont rémunérés par une redevance forfaitaire par album,
-reversée aux ayants droit du répertoire source. Le consentement individuel est remplacé par un
-consentement collectif, sur le modèle qui régit déjà la radio.
+viendra d’un compromis contractuel, non d’une nouvelle exception. En 2006, la Sacem, la SDRM et
+des éditeurs mandatants ouvrent avec des producteurs de phonogrammes volontaires une convention
+d’expérimentation. Le portail propose, pour les œuvres et *masters* expressément apportés, des
+licences préautorisées par tranches d’usage ; il répartit la redevance aux titulaires déclarés.
+Chaque titulaire garde la faculté d’entrer, de sortir, de refuser un morceau ou de réserver une
+atteinte au droit moral. Les répertoires non mandatés, les droits d’interprètes non réglés et les
+chaînes de titres incertaines restent hors guichet, donc soumis à la négociation ou au contentieux.
 
 Le mécanisme, surnommé « guichet sample » par la presse, est bancal : le barème initial, indexé
 sur le prix de gros, est jugé indigent par les éditeurs ; les producteurs trouvent la déclaration
-lourde ; et surtout, l’accord ne couvre que le répertoire français, laissant l’emprunt aux
-catalogues américains et britanniques sous l’ancien régime de la licence individuelle. Mais il
-existe, il fonctionne, et il désserre l’étau. Les albums de house et de rap français commencent à
-sortir avec la mention réglementaire « extraits déclarés » sur la pochette — un label de
-conformité qui devient, avec le temps, un argument d’exportation vers les marchés anglo-saxons.
+lourde ; et surtout, l’accord ne couvre qu’une part du répertoire français, laissant les catalogues
+américains et britanniques sous licence individuelle. Une déclaration ne vaut jamais autorisation
+si un ayant droit manque, refuse ou conteste l’intégrité de l’œuvre ; une commission de médiation
+peut échouer et le juge demeure saisi. Mais le dispositif existe, il fonctionne, et il désserre
+l’étau. Les albums de house et de rap français commencent à afficher « extraits licenciés via le
+guichet » — une indication contractuelle, non un label réglementaire — qui devient avec le temps
+un argument d’exportation.
 
 ## Les résistances
 
@@ -431,17 +451,18 @@ Tout le monde n’applaudit pas. Une frange du rap indépendant vit le guichet c
 la redevance forfaitaire, fixe, ne distingue pas l’extrait central de l’extrait trivial, et les
 maisons sans avocat se sentent sommées de payer pour une pratique que la loi n’avait jamais su
 définir. Le producteur Darnell Whitfield, devenu figure de la scène house new-yorkaise, s’en amuse
-publiquement lors d’un passage à Paris : l’Amérique a gagné un droit à la transformation, la
+publiquement lors d’un passage à Paris : l’Amérique a gagné un argument de transformation, la
 France un droit à payer. La formule, cruelle, prospère.
 
 Du côté des auteurs, la résistance vient d’ailleurs. Une partie des compositeurs de la génération
 Gainsbourg — ceux dont le jazz des années soixante-dix alimente la house — découvre avec stupeur
 que leurs œuvres sont rémunérées au forfait plutôt qu’au cas par cas. Plusieurs d’entre eux
-assignent la convention en justice, arguant de l’inaliénabilité du droit d’autoriser ; ils perdent
-en première instance en 2008, gagnent partiellement en appel en 2010 sur un vice de forme, forçant
-la réécriture du barème. La bataille, périphérique, est révélatrice : le guichet a créé un marché,
-et un marché crée toujours des gagnants et des perdants que la théorie de l’intérêt général
-n’avait pas prévus.
+assignent les parties à la convention : non pour un imaginaire consentement collectif imposé, mais
+parce que leur mandat, le périmètre des usages et le respect de l’œuvre leur paraissent mal établis.
+Ils perdent sur le principe du dispositif volontaire en première instance en 2008, puis obtiennent
+en appel en 2010 une réécriture des clauses de retrait et de preuve des autorisations. La bataille,
+périphérique, est révélatrice : le guichet a créé un marché, et un marché crée toujours des gagnants
+et des perdants que la théorie de l’intérêt général n’avait pas prévus.
 
 # VII. 2009-2013 — Le streaming absorbe le conflit
 
@@ -457,14 +478,14 @@ crédits pointent vers ses sources, circule mieux qu’un morceau opaque — les
 de la métadonnée une infrastructure de découverte.
 
 Les ayants droit le comprennent aussi, et le goût de la querelle s’en trouve modifié. Quand la
-rémunération se compte en fractions de centime par écoute, le contentieux d’extrait vaut moins
-cher que la mise en circulation : un ayant droit qui bloque un morceau samplé se prive lui-même du
-flux de découverte qui ramène les auditeurs vers l’original. Le vieux modèle de la licence
-bloquante cède du terrain devant le modèle de la licence participative — l’emprunt rémunéré au
-prorata des streams, prélevé à la source par les plateformes. SampleClear, qui a flairé la bascule
+rémunération se compte en fractions de centime par écoute, le contentieux d’extrait vaut parfois
+moins cher que la mise en circulation : un ayant droit qui bloque un morceau samplé se prive aussi
+du flux de découverte qui ramène des auditeurs vers l’original. Le vieux modèle de la licence
+bloquante cède du terrain devant des licences participatives et révocables — l’emprunt rémunéré au
+prorata des *streams*, lorsque les titulaires l’acceptent. SampleClear, qui a flairé la bascule
 avant tout le monde, devient le courtier de ce nouveau marché : sa base de données croise les
-extraits déclarés et les répartitions numériques, et ses états de paiement, chaque trimestre,
-disent aux ayants droit ce que l’emprunt leur a rapporté.
+extraits déclarés, les autorisations et les répartitions numériques, et ses états de paiement,
+chaque trimestre, disent aux ayants droit ce que l’emprunt leur a rapporté.
 
 ## La génération montante
 
@@ -505,22 +526,23 @@ systèmes juridiques de l’emprunt, comme on vit avec deux monnaies.
 ## Les plateformes font la loi que le législateur n’a pas faite
 
 La directive européenne du 17 avril 2019 sur le droit d’auteur dans le marché unique numérique,
-préparée tout au long de la décennie, arrive après la bataille. Son article 17 impose aux
-plateformes de filtrage la mise en ligne d’œuvres protégées ; ses détracteurs y voient la mort du
-remix, ses défenseurs la rémunération enfin due. Dans les faits, la directive consacre ce que la
-branche avait construit : le repérage automatique des extraits par les plateformes — l’empreinte
-acoustique, technologie née de la traque du pair-à-pair — devient l’infrastructure de fait du
-droit du sample. Chaque morceau déposé sur une grande plateforme est décomposé, comparé, et ses
-emprunts identifiés en quelques secondes.
+préparée tout au long de la décennie, arrive après la bataille. Son article 17 ne crée ni un droit
+au sample ni une obligation de filtrage déterminée : il organise, pour certains services de partage
+de contenus, les autorisations et les conditions de responsabilité. Il impose aussi que les usages
+de citation, critique, revue, caricature, parodie et pastiche demeurent possibles, avec recours en
+cas de blocage injustifié. Les plateformes adoptent donc souvent la reconnaissance acoustique,
+mais celle-ci ne tranche ni une licence ni un *fair use*. La directive de 2001, transposée en
+France par la DADVSI en 2006, et celle de 2019 sont des cadres européens autonomes : la brèche
+américaine n’y devient jamais une règle identique.
 
-Le paradoxe est complet. La brèche de 1991 avait ouvert un droit à l’emprunt transformateur ;
-trente ans plus tard, l’emprunt est partout, mais c’est la machine qui décide de ce qui est
-déclaré, rémunéré, laissé en partage. Les producteurs français, dont le guichet a formé trois
-générations à la déclaration, s’adaptent mieux que leurs confrères américains au nouveau régime :
-la convention de 2006, réécrite en 2015 puis harmonisée avec les plateformes en 2019, devient le
-modèle que Bruxelles cite en exemple d’équilibre entre créateurs. La France, élève rétive de la
-leçon new-yorkaise, finit professeur d’Europe — au prix d’un guichet de plus en plus coûteux à
-tenir.
+Le paradoxe est complet. La brèche de 1991 avait rendu l’emprunt transformateur plaidable ; trente
+ans plus tard, l’emprunt est partout, mais c’est la machine qui signale ce qui doit être déclaré,
+négocié ou contesté. Les producteurs français, dont le guichet a formé trois générations à la
+déclaration, s’adaptent mieux que leurs confrères américains au nouveau régime. La convention de
+2006, réécrite en 2015 puis raccordée contractuellement aux plateformes en 2019, est étudiée à
+Bruxelles comme une pratique de marché, non consacrée comme modèle de droit de l’Union. La France,
+élève rétive de la leçon new-yorkaise, devient un laboratoire — au prix d’un guichet de plus en
+plus coûteux à tenir.
 
 ## Ce que la musique a gagné
 
@@ -573,14 +595,14 @@ nouvelle que aucun cadre ne couvre ?
 
 La similitude avec 1991 frappe les commentateurs, et le droit du sample devient la grammaire de
 référence du débat. Les tribunaux américains, saisis dès 2023 par les maisons de disques contre
-les serveurs génératifs, se prononcent dans un vocabulaire directement hérité de la branche :
-transformation, substitution, cœur de l’œuvre, effet sur le marché. Les éditeurs du catalogue
-français — celui-là même qui alimente trois décennies de house — se retrouvent en position
-d’arbitres : leurs répertoires sont parmi les plus demandés pour l’entraînement, et la convention
-de gestion collective, pensée pour l’extrait de trois secondes, doit être réécrite pour couvrir
-l’ingestion de catalogue. Les négociations de 2024-2025 aboutissent à un « guichet d’entraînement
-» calqué sur le guichet sample : rémunération forfaitaire, répertoire déclaré, faculté de retrait
-pour les ayants droit qui refusent.
+les serveurs génératifs, discutent dans un vocabulaire directement hérité de la branche :
+transformation, substitution, effet sur le marché. Les éditeurs du catalogue français — celui-là
+même qui alimente trois décennies de house — se retrouvent en position d’arbitres : leurs
+répertoires sont parmi les plus demandés pour l’entraînement, et la convention pensée pour
+l’extrait de trois secondes ne suffit pas à régler l’ingestion de catalogue. Les négociations de
+2024-2025 ouvrent un « guichet d’entraînement » volontaire : rémunération négociée, répertoire
+expressément apporté, retrait possible. Il ne tranche ni les exceptions de fouille de textes et de
+données du droit européen, ni les actions pendantes des titulaires restés hors accord.
 
 La boucle historique est troublante. En 1991, un juge new-yorkais avait dit que la transformation
 d’un fragment pouvait être un usage loyal ; en 2025, le monde discute de savoir si la digestion
@@ -687,32 +709,31 @@ perdu ses caves.
 Le mercredi 17 décembre 2025, jour anniversaire des trente-quatre ans de la décision Duffy, le
 monde de la musique enregistre l’état suivant.
 
-Aux États-Unis, la règle de la transformation reste celle des juridictions de New York et de
-Californie, consacrée par une jurisprudence uniforme depuis le refus de la Cour suprême de
-trancher le conflit de circuits ouvert par Bridgeport en 2005. Le sample y est une pratique
-administrative : documenté, licencié pour les cœurs d’œuvre, toléré et transformé pour la matière
-périphérique. Le sixième circuit, resté fidèle à la rigueur de Bridgeport, forme une enclave
-juridique où les labels préfèrent payer. Le contentieux s’est déplacé vers l’intelligence
-artificielle, qui réutilise le vocabulaire de la branche — transformation, substitution — pour des
-objets que ses auteurs n’avaient pas imaginés.
+Aux États-Unis, aucune règle nationale uniforme du sample n’est née de Duffy. Les juridictions de
+New York et de Californie ont développé, par décisions de district, une pratique attentive à la
+transformation et aux quatre facteurs ; le sixième circuit conserve la rigueur de *Bridgeport* sur
+la copie numérique du *master*. Le sample y est une pratique de risque : documenté, souvent
+licencié pour la composition et le *master*, parfois plaidé pour un emprunt réellement
+transformateur. Le contentieux s’est déplacé vers l’intelligence artificielle, qui réemploie ce
+vocabulaire — transformation, substitution, effet sur le marché — pour des objets que ses auteurs
+n’avaient pas imaginés.
 
-En France, le guichet de 2006, trois fois réécrit, couvre le répertoire national et, depuis 2019,
-les flux des plateformes ; il a versé aux ayants droit plus d’une centaine de millions d’euros
-cumulés, et son extension aux entraînements d’IA négociée en 2024-2025 fait de Paris la capitale
-mondiale de la négociation sur la valeur des catalogues digérés par les machines. La Sacem,
-gardienne du guichet, est devenue l’un des premiers financeurs privés de la recherche
-musicologique sur les répertoires samplés. Le rap français, première musique du pays, vit de ce
+En France, le guichet de 2006, trois fois réécrit, couvre les œuvres et *masters* de ses
+adhérents volontaires et échange des données avec les plateformes depuis 2019. Il a versé aux
+ayants droit plus d’une centaine de millions d’euros cumulés ; son extension expérimentale aux
+entraînements d’IA, négociée en 2024-2025, reste une offre contractuelle. La Sacem administre la
+partie auteur de ce montage avec les organismes et producteurs concernés, sans devenir titulaire
+de tous les droits ni juge des litiges. Le rap français, première musique du pays, vit avec ce
 système ; la house française, exportée, en a diffusé la méthode ; et la longue traîne des
-producteurs, elle, continue de vivre dans l’angle mort — déclarer coûte plus que l’emprunt ne
-rapporte, et une économie souterraine de l’extrait subsiste, que personne n’a plus le budget de
-traquer.
+producteurs continue de vivre dans l’angle mort — déclarer coûte plus que l’emprunt ne rapporte,
+et une économie souterraine de l’extrait subsiste, que personne n’a le budget de traquer.
 
 La place de la France dans le monde est celle d’un pays qui a raté la révolution juridique et
-gagné la révolution administrative. Le fair use lui est étranger ; elle ne l’a jamais adopté,
-jamais voulu. Mais son système de gestion collective de l’emprunt — barèmes, déclarations,
-répartitions — est devenu, avec la crise de l’IA, le modèle que l’Europe cite et que les
-États-Unis regardent avec curiosité. L’exception culturelle française, qui devait protéger la
-chanson contre le sample, a fini par organiser le marché mondial de sa rémunération.
+gagné une compétence administrative. Le *fair use* lui est étranger ; elle ne l’a jamais adopté,
+jamais voulu. Mais son système contractuel de gestion de l’emprunt — mandats, barèmes,
+déclarations, répartitions — intéresse des homologues européens et des juristes américains à
+l’heure de l’IA, sans s’imposer au droit de l’Union. L’exception culturelle française, qui devait
+protéger la chanson contre le sample, a fini par organiser une part du marché de sa rémunération.
 
 Les tensions restées ouvertes sont celles de tout marché organisé. Les compositeurs de la
 génération samplée contestent toujours le forfait, jugé indifférent à la valeur réelle de ce qu’on
@@ -746,14 +767,13 @@ s’est retirée de la circulation à mesure que le système apprenait à la tra
 disques française a gagné le marché du sample ; elle a perdu le sample sauvage qui l’avait fait
 naître.
 
-Elle a déformé, surtout, sa propre idée du droit d’auteur. Le droit français, né de la Révolution,
-fait de l’auteur un propriétaire absolu ; la branche l’a contraint, sans jamais toucher au code, à
-faire de lui un participant forcé à un marché de l’emprunt. Le consentement, dogme hexagonal,
-survit à la marge — dans l’opt-out, l’exception, le refus individuel — pendant que la règle de
-fait est devenue collective. La France n’a pas adopté le fair use ; elle a inventé, sans le dire,
-un fair pay. C’est une solution française à un problème américain, c’est-à-dire une solution qui
-transforme une exception juridique en administration. Que cette administration soit devenue,
-trente ans plus tard, le modèle auquel le monde se réfère pour penser la valeur de ce que les
-machines digèrent — voilà qui n’était écrit dans aucune prémisse, et qui pourtant découle, chaîne
-après chaîne, d’un mardi de décembre 1991 où un juge de Manhattan décida d’écouter la musique
-avant de juger le vol.
+Elle a déformé, surtout, sa propre idée du droit d’auteur. La branche n’a pas supprimé le
+consentement : elle a rendu son exercice industriel, par mandats révocables, barèmes et fichiers
+de droits. Le droit moral conserve sa force, les refus individuels et les contentieux restent
+possibles, et les répertoires absents du guichet ne deviennent pas libres. La France n’a pas adopté
+le *fair use* ; elle a inventé, sans le dire, un *fair pay* imparfait. C’est une solution française
+à un problème américain, c’est-à-dire une solution qui transforme une incertitude juridique en
+administration contractuelle. Que cette administration soit devenue, trente ans plus tard, un
+laboratoire pour penser la valeur de ce que les machines digèrent — voilà qui n’était écrit dans
+aucune prémisse, et qui pourtant découle, chaîne après chaîne, d’un mardi de décembre 1991 où un
+juge de Manhattan décida d’écouter la musique avant de juger le vol.
