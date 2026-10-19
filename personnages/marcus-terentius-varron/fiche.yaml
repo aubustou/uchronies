@@ -1,0 +1,11 @@
+schema_version: 1
+slug: marcus-terentius-varron
+nom: Marcus Terentius Varron
+fictif: false
+nom_de_tri: Varron (Marcus Terentius)
+qualite: érudit, agronome et auteur romain (116-27 av. J.-C.)
+naissance: '-0116'
+mort: '-0027'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Marcus_Terentius_Varro
+  wikidata: Q206119

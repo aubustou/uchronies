@@ -1,0 +1,9 @@
+schema_version: 1
+slug: josquin-des-prez
+nom: Josquin des Prez
+nom_de_tri: Josquin des Prez
+fictif: false
+qualite: Compositeur franco-flamand de la Renaissance.
+mort: "1521-08-27"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Josquin_des_Prez

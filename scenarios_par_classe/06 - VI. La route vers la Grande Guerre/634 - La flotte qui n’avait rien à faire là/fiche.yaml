@@ -1,0 +1,62 @@
+schema_version: 2
+numero: '634'
+slug: la-flotte-qui-navait-rien-a-faire-la
+titre: La flotte qui n’avait rien à faire là
+resume: >-
+  Après l’incident du Dogger Bank, la Royal Navy tente d’intercepter l’escadre de
+  Rojestvenski au large de l’Espagne. Le franchissement russe du dispositif
+  britannique dégénère en combat et transforme une crise diplomatique en conflit
+  militaire anglo-russe.
+date_divergence: '1904-10'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  À la fin d’octobre 1904, pendant la guerre russo-japonaise, le gouvernement
+  britannique ordonne à la Royal Navy d’intercepter l’escadre russe de l’amiral
+  Zinovi Rojestvenski au large des côtes espagnoles, après que ses navires ont
+  ouvert le feu par erreur sur des chalutiers britanniques dans la mer du Nord,
+  tuant plusieurs pêcheurs.
+
+  Alors que Londres exige la remise des responsables de l’incident, une tentative
+  russe de franchir le dispositif naval britannique dégénère en échange de tirs.
+  Des marins des deux pays sont tués, transformant la crise diplomatique du
+  Dogger Bank, historiquement résolue par une commission internationale
+  d’enquête, en affrontement militaire entre le Royaume-Uni et la Russie.
+notes_conception: |-
+  Explorer la possibilité d’une guerre anglo-russe en 1904, alors que la Russie
+  combat déjà le Japon, allié du Royaume-Uni depuis 1902. Examiner les réactions
+  de la France, alliée à la Russie mais récemment rapprochée de Londres par
+  l’Entente cordiale, et de l’Allemagne, susceptible de profiter d’une rupture
+  entre les deux puissances. Étudier les conséquences sur le conflit
+  russo-japonais, les mouvements révolutionnaires russes, la politique coloniale
+  britannique et la formation des alliances européennes avant 1914.
+
+  Ne pas considérer que l’alliance anglo-japonaise impose automatiquement une
+  entrée en guerre britannique ni que l’incident entraîne nécessairement un
+  conflit européen généralisé. La réaction des gouvernements et la possibilité
+  d’une désescalade doivent rester ouvertes.
+
+  Point historique vérifié : la flotte britannique avait effectivement été
+  mobilisée et la Russie avait accepté une enquête internationale pour éviter
+  l’affrontement.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

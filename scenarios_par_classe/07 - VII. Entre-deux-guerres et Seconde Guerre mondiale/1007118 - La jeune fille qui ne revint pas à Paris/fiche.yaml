@@ -1,0 +1,52 @@
+schema_version: 2
+numero: '1007118'
+slug: la-jeune-fille-qui-ne-revint-pas-a-paris
+titre: La jeune fille qui ne revint pas à Paris
+resume: >-
+  En 1919, la famille de Simone de Beauvoir s’installe définitivement à
+  Meyrignac, à Saint-Ybard. Son éducation, ses rencontres et l’accès aux études
+  supérieures suivent un chemin provincial qui peut transformer philosophie et féminisme.
+date_divergence: '1919'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1919, après les difficultés financières qui frappent sa famille au lendemain
+  de la Première Guerre mondiale, Georges Bertrand de Beauvoir décide de quitter
+  définitivement Paris et d’installer sa femme et ses deux filles, Simone et
+  Hélène, dans la propriété familiale de Meyrignac, à Saint-Ybard, en Corrèze.
+  Simone de Beauvoir, âgée de onze ans, poursuit désormais son éducation en
+  province plutôt que dans les établissements parisiens où elle avait commencé sa
+  formation intellectuelle. Sa découverte de la philosophie, ses relations
+  personnelles et son accès aux études supérieures suivent ainsi un parcours
+  entièrement différent.
+notes_conception: |-
+  La divergence intervient avant la formation intellectuelle et sentimentale de
+  Simone de Beauvoir. Étudier les difficultés d’accès à l’enseignement supérieur
+  pour une jeune fille ambitieuse dans le Limousin des années 1920.
+
+  Sa rencontre avec Jean-Paul Sartre n’est plus une évidence. Sa réflexion sur la
+  condition féminine peut prendre une orientation plus rurale, économique et
+  sociale, moins structurée par les milieux intellectuels parisiens. Examiner le
+  devenir du Deuxième Sexe, des Mandarins et des Mémoires d’une jeune fille rangée,
+  ainsi que les effets sur l’existentialisme et les mouvements féministes, sans
+  supposer qu’ils disparaissent nécessairement.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - culturelle
+    - sociale
+    - politique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

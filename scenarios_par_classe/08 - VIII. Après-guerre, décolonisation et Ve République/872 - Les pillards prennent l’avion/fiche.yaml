@@ -1,0 +1,81 @@
+schema_version: 2
+numero: '872'
+slug: les-pillards-prennent-lavion
+titre: Les pillards prennent l’avion
+resume: >-
+  Le 26 octobre 1947, les colonnes tribales venues du Pakistan traversent
+  Baramulla sans piller et prennent l’aérodrome de Srinagar avant le pont aérien
+  indien. Elles gagnent aussi l’occasion de ne pas aliéner les Cachemiris qu’elles
+  prétendent libérer.
+date_divergence: '1947-10-26'
+precision_date: jour
+lieux_divergence:
+  - nom: Baramulla, Jammu-et-Cachemire
+    latitude: 34.2083
+    longitude: 74.3428
+  - nom: Srinagar, Jammu-et-Cachemire
+    latitude: 34.0837
+    longitude: 74.7973
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 26 octobre 1947, pendant la première guerre indo-pakistanaise au Cachemire,
+  les chefs des combattants tribaux venus du Pakistan parviennent à empêcher leurs
+  hommes de s’attarder au pillage de Baramulla, contrairement à ce qui s’est
+  produit historiquement.
+
+  Leurs colonnes poursuivent immédiatement leur progression vers Srinagar et
+  atteignent l’aérodrome de la capitale du Cachemire avant l’arrivée des premières
+  troupes indiennes, transportées par avion le 27 octobre après la décision du
+  maharaja Hari Singh de rattacher son État princier à l’Inde.
+notes_conception: |-
+  Étudier la capacité réelle des commandants tribaux à imposer cette discipline,
+  la résistance des forces cachemiries et des organisations locales, la
+  possibilité de s’emparer de l’aérodrome puis de le tenir, les voies de
+  ravitaillement disponibles pour les belligérants et les réactions de New Delhi
+  et de Karachi.
+
+  Le pillage historique de Baramulla n’a pas seulement retardé les colonnes : il
+  a aussi contribué à aliéner une partie de la population locale, y compris des
+  musulmans cachemiris susceptibles d’accueillir favorablement la fin du pouvoir
+  du maharaja. La divergence supprime donc potentiellement deux freins à la fois,
+  l’un militaire et l’autre politique, sans faire de ce seul épisode une
+  explication totale de l’échec de l’offensive. Les combats retardateurs de
+  Rajinder Singh, les difficultés de déplacement et les limites d’organisation
+  des colonnes comptent également.
+
+  Explorer les rapports entre Hari Singh, Sheikh Abdullah et les autorités
+  indiennes, puis les frontières issues de la guerre de 1947-1948. Ne présupposer
+  ni la conquête de tout le Cachemire par le Pakistan, ni la disparition du
+  conflit territorial, ni une issue favorable à l’ensemble de la population
+  cachemirie.
+
+  Mesurer ensuite, sans automatisme, les effets sur la formation des deux États,
+  les relations indo-pakistanaises, la place de l’armée pakistanaise, les rapports
+  entre la Chine et l’Inde, l’ONU et les doctrines militaires asiatiques. La prise
+  de Srinagar rend la défense indienne de la vallée beaucoup plus difficile ;
+  elle ne garantit ni une occupation durable ni une géopolitique univoque.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - politique
+    - militaire
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire de l’arrêt à Baramulla une bifurcation à double détente : son absence
+  libère simultanément une possibilité tactique et une possibilité de légitimité
+  locale, sans réduire la guerre à l’une ou l’autre.

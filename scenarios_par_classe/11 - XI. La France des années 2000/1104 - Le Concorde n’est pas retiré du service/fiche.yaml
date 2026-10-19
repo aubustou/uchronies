@@ -2,8 +2,9 @@ schema_version: 2
 numero: '1104'
 slug: le-concorde-nest-pas-retire-du-service
 titre: Le Concorde n’est pas retiré du service
-resume: Après l’accident de Gonesse, l’État, Airbus et Air France modernisent le Concorde plutôt que de l’abandonner, maintenant la France dans la course au transport supersonique civil.
-date_divergence: '2000-07-25'
+resume: Après Gonesse, Air France, Airbus et l’État lancent une version modernisée du Concorde,
+  financée par le Qatar ; la France reste la seule puissance à exploiter le supersonique civil.
+date_divergence: '2000-09-14'
 precision_date: jour
 source_idee:
   type: originale
@@ -13,13 +14,48 @@ premisse_complete: 'Après l’accident de Gonesse, Airbus, Air France et l’É
 
   La France conserve une industrie du transport supersonique civil et se lance dans une compétition technologique avec les États-Unis, la Russie et la Chine.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XI
   periode: La France des années 2000
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - economique
+  - institutionnelle
+  - politique
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  personnages:
+  - jacques-chirac
+  - lionel-jospin
+  - jean-cyril-spinetta
+  - noel-forgeard
+  - andre-turcat
+  - jean-claude-gayssot
+  personnages_libres:
+  - Éric Vaugelas
+  - Bruno Ferrand
+  - Yannig Loubatière
+  - Salem al-Kaabi
+  - Marion Estagnol
+  - Marco Ferroni
+  - Émile Sabathé
+  - Daniel Le Gouil
+  - le commandant Le Bihan
+lieux_divergence:
+- nom: Siège d'Air France, square Max Hymans, Paris
+  latitude: 48.8406
+  longitude: 2.3175
+notes_conception: 'La divergence retenue est la réunion interne d’Air France du 14 septembre
+  2000, où Spinetta choisit de payer pour prolonger plutôt que pour enterrer : c’est la première
+  décision qui distingue la branche, l’accident et ses suites restant ceux de l’histoire réelle.
+  Le lieu de divergence est donc le siège de la compagnie, non le site de l’accident. Les noms
+  qataris, la société Aérofin et le programme Aquilon sont fictifs.'

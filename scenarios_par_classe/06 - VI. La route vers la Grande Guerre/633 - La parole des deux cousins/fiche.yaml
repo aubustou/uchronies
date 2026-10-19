@@ -1,0 +1,57 @@
+schema_version: 2
+numero: '633'
+slug: la-parole-des-deux-cousins
+titre: La parole des deux cousins
+resume: >-
+  En juillet 1905, Nicolas II refuse de désavouer le traité secret de Björkö
+  conclu avec Guillaume II. Son application, après la guerre russo-japonaise,
+  ouvre une crise entre la Russie, l’Allemagne et la France sur l’avenir de
+  l’alliance franco-russe.
+date_divergence: '1905-07'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+entites:
+  personnages:
+    - nicolas-ii
+    - guillaume-ii
+  personnages_libres:
+    - Vladimir Lamsdorff
+premisse_complete: |-
+  En juillet 1905, après avoir signé à Björkö, dans le golfe de Finlande, un
+  traité secret d’assistance militaire mutuelle avec l’empereur allemand
+  Guillaume II, le tsar Nicolas II de Russie refuse de revenir sur son engagement
+  malgré l’opposition de son ministre des Affaires étrangères Vladimir Lamsdorff,
+  qui juge le traité incompatible avec l’alliance franco-russe.
+
+  Nicolas II impose son application après la conclusion de la guerre
+  russo-japonaise, ouvrant une crise diplomatique entre la Russie, l’Allemagne et
+  la France.
+notes_conception: |-
+  Explorer les réactions de Paris et de Londres, la capacité financière allemande
+  à soutenir la Russie, les effets sur la révolution russe de 1905, le devenir de
+  l’alliance franco-russe, les rivalités austro-russes dans les Balkans et la
+  formation éventuelle d’un système d’alliances européen radicalement différent.
+
+  Ne pas présupposer que le traité survit durablement ni qu’il empêche
+  automatiquement la Première Guerre mondiale.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

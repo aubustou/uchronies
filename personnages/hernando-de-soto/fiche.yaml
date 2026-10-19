@@ -1,0 +1,11 @@
+schema_version: 1
+slug: hernando-de-soto
+nom: Hernando de Soto
+fictif: false
+nom_de_tri: Soto, Hernando de
+qualite: Conquistador et explorateur espagnol, chef de l'expédition qui atteint le Mississippi en 1541
+naissance: '1500'
+mort: '1542'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hernando_de_Soto_(conquistador)
+  wikidata: Q60040

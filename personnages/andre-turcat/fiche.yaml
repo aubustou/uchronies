@@ -1,0 +1,11 @@
+schema_version: 1
+slug: andre-turcat
+nom: André Turcat
+fictif: false
+nom_de_tri: Turcat, André
+qualite: Pilote d'essai français, premier pilote du Concorde
+naissance: '1921-10-23'
+mort: '2016-01-04'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Andr%C3%A9_Turcat
+  wikidata: Q2848727

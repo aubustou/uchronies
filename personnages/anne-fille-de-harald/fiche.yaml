@@ -1,0 +1,8 @@
+schema_version: 1
+slug: anne-fille-de-harald
+nom: Anne
+fictif: true
+qualite: Fille fictive de Harald et d’Irène, héritière de leur maison grecque
+alias:
+- Anne, fille de Harald et d’Irène
+naissance: '1055'

@@ -1,0 +1,65 @@
+schema_version: 2
+numero: '364'
+slug: le-pont-qui-change-la-route
+titre: Le pont qui change la route
+resume: >-
+  En 1502, Jean du Authier fait du pont de La Bastide, à Coussac, le principal
+  passage commercial entre Saint-Yrieix et Lubersac. La chaussée qu’il entretient
+  redistribue lentement les échanges, les populations et les investissements du
+  pays.
+date_divergence: '1502'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+entites:
+  personnages_libres:
+    - Jean du Authier
+premisse_complete: |-
+  En 1502, à Coussac, dans le Limousin, Jean du Authier, seigneur de La Bastide,
+  décide de transformer le pont sur la Valentine, défendu par son manoir, en
+  principal point de passage commercial entre Saint-Yrieix et Lubersac. Il
+  finance l’aménagement d’une chaussée carrossable, régulièrement entretenue,
+  qui attire vers le bourg de Coussac une part croissante des marchands et des
+  charrois circulant jusque-là sur les chemins de hauteur de la région.
+notes_conception: |-
+  L’enjeu est de transformer progressivement Coussac en étape commerciale, puis
+  éventuellement en petit centre de redistribution des marchandises. Les revenus
+  des passages permettent d’entretenir les chemins, d’attirer des aubergistes,
+  des artisans, des entrepôts et des marchés. Au fil des générations, les
+  investissements privilégient ainsi un axe qui n’a pas acquis la même importance
+  dans notre histoire.
+
+  Le mécanisme n’est crédible que si un itinéraire passant par la Valentine peut
+  concurrencer les autres chemins. Vérifier les dénivelés, les franchissements,
+  le tracé de l’ancienne route de Saint-Yrieix à Lubersac et ses ramifications,
+  ainsi que ses connexions avec Saint-Yrieix. Sans cette preuve topographique,
+  il ne s’agit encore que d’une idée séduisante ; avec elle, la divergence peut
+  devenir historique.
+
+  Ne pas en faire une uchronie de Courbeyssie : le maintien, la reconstruction ou
+  la disparition de son repaire relève d’une seconde prémisse indépendante, sur
+  la concentration du pouvoir seigneurial à Coussac.
+
+  Mesurer les effets locaux sur plusieurs siècles — échanges, peuplement et
+  investissements — jusque dans l’industrialisation du pays de Saint-Yrieix. Une
+  Coussac capable de supplanter Lubersac comme carrefour régional suffit ; ne pas
+  lui attribuer artificiellement des conséquences mondiales.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+    - economique
+    - sociale
+    - infrastructurelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

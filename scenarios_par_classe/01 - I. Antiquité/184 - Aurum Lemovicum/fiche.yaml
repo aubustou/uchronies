@@ -1,0 +1,60 @@
+schema_version: 2
+numero: '184'
+slug: aurum-lemovicum
+titre: Aurum Lemovicum
+resume: >-
+  Vers 20 av. J.-C., Auguste maintient et étend les mines d’or des Lémovices à
+  Glandon. Ce district impérial apporte routes, ateliers et populations à un
+  territoire dont l’activité aurifère avait décliné après la conquête romaine.
+date_divergence: '-0020'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 20 av. J.-C., sous le principat d’Auguste, l’administration romaine
+  décide de maintenir et d’étendre l’exploitation des mines d’or que les Gaulois
+  lémovices exploitaient depuis plusieurs siècles dans le secteur de l’actuelle
+  commune de Glandon, en Haute-Vienne, au lieu de laisser décliner cette activité
+  après la conquête de la Gaule. Elle transforme les exploitations locales en un
+  district minier placé sous contrôle impérial, finance les infrastructures
+  nécessaires et organise l’acheminement de l’or vers les circuits monétaires et
+  commerciaux de l’Empire.
+notes_conception: |-
+  C’est probablement la plus ancienne de ces divergences, et celle dont les
+  conséquences peuvent s’étendre le plus loin dans le temps.
+
+  Les Romains peuvent introduire leurs techniques d’exhaure, d’extraction et de
+  traitement du minerai dans les exploitations du district. Des routes, des
+  ateliers métallurgiques et des établissements permanents se développent autour
+  des mines. Étudier aussi les conséquences sociales : populations déplacées,
+  statut des travailleurs, fiscalité, contrôle du territoire et éventuel recours
+  au travail servile.
+
+  Examiner si cette production contribue de manière significative à
+  l’approvisionnement en or du pouvoir impérial. Il faut quantifier les gisements
+  avant de supposer des conséquences monétaires majeures. Envisager également la
+  survie d’une tradition minière après la chute de l’Empire romain, avec des
+  répercussions sur les économies mérovingienne et carolingienne.
+
+  Une activité minière continue peut modifier profondément l’histoire médiévale
+  du pays de Saint-Yrieix, en maintenant des savoir-faire et des infrastructures
+  disparus dans notre chronologie.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - economique
+    - sociale
+    - infrastructurelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,72 @@
+schema_version: 2
+numero: '1535'
+slug: les-deux-hommes-impossibles
+titre: Les deux hommes impossibles
+resume: >-
+  Dans les années 1970, Jacques Bergier révèle à Jacques Vallée l’existence de
+  François Villon et d’Isaac Laquedem. Avec eux, Vallée transforme leurs échecs
+  séculaires à contourner leurs contraintes en protocole expérimental sur la
+  causalité ordinaire.
+date_divergence: '1970'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+entites:
+  personnages:
+    - francois-villon
+    - isaac-laquedem
+    - jacques-bergier
+    - jacques-vallee
+premisse_complete: |-
+  Dans les années 1970, alors que Jacques Vallée développe l’hypothèse qu’un
+  système de contrôle inconnu puisse infléchir indirectement les comportements
+  humains et les événements historiques, Jacques Bergier lui révèle l’existence
+  de François Villon, poète du XVe siècle toujours vivant et incapable de quitter
+  durablement la France, puis d’Isaac Laquedem, le Juif errant condamné depuis la
+  Passion à ne jamais cesser durablement ses voyages.
+
+  Villon et Laquedem expliquent qu’ils tentent depuis plusieurs siècles de
+  contourner leurs contraintes et que chaque expérience échoue par une chaîne
+  différente de circonstances ordinaires. Vallée transforme leurs témoignages en
+  protocole expérimental et entreprend avec eux de mesurer statistiquement la
+  manière dont les événements se réorganisent lorsqu’un des deux immortels tente
+  de violer sa condition.
+notes_conception: |-
+  C’est le vrai laboratoire du système de contrôle. Pour Villon : franchissement
+  volontaire, transport inconscient, frontière déplacée, territoire français
+  modifié juridiquement, bateau ou avion sans destination décidée par lui. Pour
+  Laquedem : installation immobilière, enfermement volontaire, hospitalisation
+  longue, incarcération, isolement complet.
+
+  Puis vient l’expérience croisée : Laquedem tente de rester avec Villon pendant
+  que Villon tente de partir avec Laquedem. L’accumulation de coïncidences peut
+  devenir si anormale que Vallée interrompt le protocole. Ne jamais en faire un
+  combat de magie : la contrainte utilise la causalité ordinaire.
+
+  Vallée reste prudent : « Nous observons une fonction. Nous n’avons pas démontré
+  une intention. » Bergier peut proposer des hypothèses plus vastes, notamment
+  celle d’un mécanisme sélectionnant certains développements de la conscience ;
+  Vallée refuse de prendre l’hypothèse pour le résultat. Aucun des immortels ne
+  sait pourquoi sa contrainte existe et rien n’établit qu’un même mécanisme soit à
+  l’origine de leurs immortalités : il pourrait seulement les exploiter ou les
+  maintenir.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: cosmique
+  dominantes:
+    - scientifique
+    - culturelle
+    - religieuse
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

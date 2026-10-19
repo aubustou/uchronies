@@ -1,0 +1,12 @@
+schema_version: 1
+slug: daniel-francois-malan
+nom: Daniel François Malan
+fictif: false
+qualite: Pasteur et chef du Parti national sud-africain, promoteur de l’apartheid
+naissance: '1874-05-22'
+mort: '1959-02-07'
+alias:
+- D. F. Malan
+nom_de_tri: Malan, Daniel François
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Daniel_François_Malan

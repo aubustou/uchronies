@@ -1,0 +1,10 @@
+schema_version: 1
+slug: harold-godwinson
+nom: Harold Godwinson
+fictif: false
+qualite: Roi d’Angleterre en 1066, adversaire de Harald et de Guillaume
+alias:
+- Harold II
+mort: '1066-10-14'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Harold_Godwinson

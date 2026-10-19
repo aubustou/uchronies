@@ -1,0 +1,65 @@
+schema_version: 2
+numero: '275'
+slug: le-carrefour-du-royaume
+titre: Le carrefour du royaume
+resume: >-
+  En 1445, Charles VII achète le château de Meyzac et en fait un relais royal
+  fortifié sur les hauteurs de Lubersac. Son réseau de correspondance et de
+  ravitaillement préfigure une organisation postale plus précoce dans le Bas-Limousin.
+date_divergence: '1445-02-24'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 24 février 1445, au lieu de laisser Olivier de Bonneval acquérir auprès de
+  la famille de Meyzac le château de Meyzac, situé sur les hauteurs de Lubersac,
+  dans le Bas-Limousin, le roi Charles VII achète lui-même le domaine. À proximité
+  du lieu aujourd’hui appelé la Croix de Meyzac, il en fait une place royale et y
+  installe un relais permanent de correspondance et de ravitaillement, afin de
+  sécuriser les communications entre Limoges, le Bas-Limousin et les possessions
+  royales récemment réaffirmées à la fin de la guerre de Cent Ans.
+
+  Initialement réservé aux agents du pouvoir, ce point d’appui fortifié attire
+  progressivement marchands, voituriers, aubergistes et artisans, qui cherchent à
+  utiliser ou à contourner une infrastructure royale plus régulière que les voies
+  ordinaires. La Croix de Meyzac devient ainsi un carrefour politique et commercial
+  concurrent de Lubersac, sans que sa croissance soit garantie.
+notes_conception: |-
+  La bifurcation porte sur l’achat royal du château de Meyzac, non sur la création
+  artificielle d’une métropole. À la fin de la guerre de Cent Ans, Charles VII
+  cherche à restaurer son autorité : un relais protégé peut faciliter le déplacement
+  de ses agents, la circulation des ordres et le ravitaillement.
+
+  Explorer la possibilité d’un réseau de communications royales développé avant la
+  grande réorganisation des postes sous Louis XI. Les marchands et les particuliers
+  peuvent progressivement chercher à utiliser une infrastructure conçue pour le
+  pouvoir, ce qui transforme son économie et ses règles d’accès.
+
+  Examiner la concurrence avec Lubersac, siège d’institutions religieuses et
+  seigneuriales, ainsi que les péages et les intérêts des seigneurs voisins. La
+  voie Lémovicana et le commerce du vin peuvent donner à l’évolution une dimension
+  économique précise, à condition de vérifier le tracé des routes, les possibilités
+  de franchissement de l’Auvézère et le rôle médiéval éventuel de la Croix de
+  Meyzac. La date de construction de cette croix reste à établir.
+
+  La question centrale est de savoir si Meyzac devient un simple faubourg de
+  Lubersac ou un centre distinct, durablement soutenu par la monarchie.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - politique
+    - economique
+    - infrastructurelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

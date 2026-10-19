@@ -1,0 +1,10 @@
+schema_version: 1
+slug: ottaviano-petrucci
+nom: Ottaviano Petrucci
+nom_de_tri: Petrucci, Ottaviano
+fictif: false
+qualite: Imprimeur et éditeur musical de la Renaissance italienne.
+naissance: "1466"
+mort: "1539"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ottaviano_Petrucci

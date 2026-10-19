@@ -1,0 +1,71 @@
+id: quelque-chose-ou-quelquun
+type: cycle
+titre: Quelque chose ou quelqu’un
+question: Qu’est-ce qui contraint certains destins sans jamais se laisser observer comme une volonté ?
+resume: >-
+  François Villon ne peut quitter durablement la France, Isaac Laquedem ne peut
+  s’établir nulle part et Jacques Vallée découvre que leurs échecs partagent une
+  structure. Ni l’origine de ces phénomènes ni l’objectif du système de contrôle
+  supposé ne reçoivent de réponse canonique.
+niveau_editorial: atelier
+membres:
+  - scenario: ceux-que-les-dieux-veulent-perdre
+    role: Le modèle intellectuel antique d’un savoir qui se dérobe à son observateur.
+    numero: '0'
+    relation: principal
+  - scenario: jusqua-mon-retour
+    role: Origine de la contrainte d’errance de Laquedem.
+    numero: '1'
+    relation: principal
+  - scenario: le-tsar-qui-ne-mourait-pas
+    role: Une occurrence historiquement impossible de l’Errant.
+    numero: '2'
+    relation: principal
+  - scenario: le-passant-de-prague
+    role: Apollinaire rencontre réellement Laquedem.
+    numero: '3'
+    relation: principal
+  - scenario: francois-villon-puissance-occulte-immortelle
+    role: Mise en place du second immortel.
+    numero: '4'
+    relation: principal
+  - scenario: le-sedentaire-et-l-errant
+    role: Villon et Laquedem découvrent leurs contraintes symétriques.
+    numero: '5'
+    relation: principal
+  - scenario: le-dossier-cartaphilus
+    role: Le Vatican transforme la légende en problème scientifique.
+    numero: '6'
+    relation: principal
+  - scenario: monsieur-chouchani
+    role: Laquedem traverse le monde de l’après-Shoah.
+    numero: '7'
+    relation: principal
+  - scenario: jacques-bergier-contre-francois-villon
+    role: Le phénomène entre dans le renseignement moderne.
+    numero: '8'
+    relation: principal
+  - scenario: le-hasard-n-est-pas-isotrope
+    role: Vallée formule l’hypothèse du système de contrôle.
+    numero: '9'
+    relation: principal
+  - scenario: les-deux-hommes-impossibles
+    role: Vallée, Bergier, Villon et Laquedem passent à l’expérimentation.
+    numero: '10'
+    relation: principal
+  - scenario: marianne-affronte-villon
+    role: Le Big Data détruit le cloisonnement qui protégeait les secrets.
+    numero: '11'
+    relation: principal
+  - scenario: le-controle-de-realite
+    role: La simulation découvre des phénomènes de robustesse analogues sans en déterminer l’ontologie.
+    numero: '12'
+    relation: principal
+  - scenario: la-bete-de-l-evenement
+    role: Un possible état eschatologique apparaît dans l’histoire contemporaine.
+    numero: '13'
+    relation: principal
+  - scenario: le-dernier-temoin
+    role: Laquedem devient une sonde eschatologique.
+    numero: '14'
+    relation: principal

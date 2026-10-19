@@ -1,0 +1,9 @@
+schema_version: 1
+slug: alde-manuce
+nom: Alde Manuce
+nom_de_tri: Manuce, Alde
+fictif: false
+qualite: Humaniste et imprimeur vénitien de la Renaissance.
+mort: "1515"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alde_Manuce

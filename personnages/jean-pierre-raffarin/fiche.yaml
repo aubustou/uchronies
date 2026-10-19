@@ -1,0 +1,10 @@
+schema_version: 1
+slug: jean-pierre-raffarin
+nom: Jean-Pierre Raffarin
+fictif: false
+nom_de_tri: Raffarin, Jean-Pierre
+qualite: Homme politique français, premier ministre de 2002 à 2005
+naissance: '1948-08-03'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Pierre_Raffarin
+  wikidata: Q63263

@@ -1,0 +1,11 @@
+schema_version: 1
+slug: pomare-v
+nom: Pōmare V
+alias:
+- Teriʻitariʻa Pōmare
+fictif: false
+qualite: Roi de Tahiti, de 1877 à 1880 dans l'histoire établie
+naissance: '1839'
+mort: '1891'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/P%C5%8Dmare_V

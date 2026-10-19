@@ -1,0 +1,49 @@
+schema_version: 2
+numero: '568'
+slug: lucay-voie-normale
+titre: Luçay, voie normale
+resume: >-
+  En 1902, Luçay-le-Mâle obtient une ligne à voie normale reliée sans
+  transbordement au grand réseau. Le fret des carrières, des forges et de
+  l’agriculture empêche le lent déclassement ferroviaire du bourg.
+date_divergence: '1902'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Lors de la construction du chemin de fer du Blanc-Argent à la fin du XIXe
+  siècle, les exploitants des forges, fonderies et carrières de calcaire de
+  Luçay-le-Mâle obtiennent que la section desservant la commune soit construite à
+  l’écartement ferroviaire normal et raccordée sans transbordement au grand
+  réseau, au lieu de la voie métrique mise en service à Luçay en 1902. Le fret de
+  pierre, de produits agricoles et industriels rend dès lors suffisamment rentable
+  l’axe pour empêcher son déclassement progressif au XXe siècle.
+notes_conception: |-
+  Cette divergence technique de 43,5 centimètres peut transformer durablement le
+  Luçay contemporain. Vérifier les coûts de la voie normale, la topographie, les
+  arbitrages de la compagnie et la masse réelle de fret nécessaire pour rentabiliser
+  l’investissement.
+
+  Explorer l’effet cumulé des carrières, des forges, des productions agricoles et
+  de la desserte voyageurs. Une petite ville industrielle connectée au grand réseau
+  suffit : ne pas faire de l’axe une grande ligne nationale sans mécanisme
+  économique précis.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - infrastructurelle
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

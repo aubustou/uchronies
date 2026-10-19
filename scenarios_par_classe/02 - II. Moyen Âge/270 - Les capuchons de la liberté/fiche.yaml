@@ -1,0 +1,59 @@
+schema_version: 2
+numero: '270'
+slug: les-capuchons-de-la-liberte
+titre: Les capuchons de la liberté
+resume: >-
+  En 1183, les habitants de Saint-Julien-le-Vendômois repoussent les routiers
+  avec les Capuchonnés et pérennisent leur milice en association de paroisses.
+  La lutte contre le brigandage devient une expérience de défense et d’autonomie
+  rurales.
+date_divergence: '1183'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1183, alors que des bandes de routiers ravagent le Vendonnais, dans le
+  Limousin, les habitants de la paroisse de Saint-Julien-le-Vendômois accueillent
+  des émissaires des Capuchonnés, une confrérie populaire armée apparue au
+  Puy-en-Velay pour combattre les mercenaires et défendre la paix. Les villageois
+  organisent une milice qui parvient à repousser les pillards, puis établissent
+  une association permanente de défense entre plusieurs paroisses voisines, dont
+  les membres refusent de se soumettre aux exactions des seigneurs locaux.
+notes_conception: |-
+  Cette prémisse ouvre la possibilité d’une sorte de Confédération suisse née en
+  Limousin un siècle avant celle des cantons alpins.
+
+  Les populations rurales s’arment, élisent leurs responsables militaires et
+  organisent collectivement leur défense. La confrérie réclame progressivement
+  des franchises, une autonomie judiciaire et un contrôle sur la fiscalité
+  seigneuriale. L’opposition de la noblesse et de l’Église constitue le principal
+  danger : la survie du mouvement suppose des alliances et une capacité militaire
+  durable.
+
+  Explorer les relations entre la nouvelle fédération, les vicomtes de Limoges,
+  les Plantagenêts et le roi de France Philippe Auguste, ainsi que l’apparition
+  éventuelle d’une culture politique communautaire susceptible d’inspirer
+  d’autres régions rurales.
+
+  Le mouvement des Capuchonnés a réellement existé. Il ne manque qu’une
+  organisation locale suffisamment durable pour transformer une révolte contre le
+  brigandage en expérience politique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - politique
+    - militaire
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

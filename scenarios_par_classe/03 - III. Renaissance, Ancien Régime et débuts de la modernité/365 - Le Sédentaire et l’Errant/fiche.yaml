@@ -1,0 +1,68 @@
+schema_version: 2
+numero: '365'
+slug: le-sedentaire-et-l-errant
+titre: Le Sédentaire et l’Errant
+resume: >-
+  Au XVIe siècle, François Villon immortel rencontre Isaac Laquedem. Le premier
+  ne peut quitter durablement la France, le second ne peut s’établir nulle part ;
+  leurs expériences révèlent que des circonstances ordinaires interdisent leurs
+  trajectoires respectives.
+date_divergence: '1501'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+entites:
+  personnages:
+    - francois-villon
+    - isaac-laquedem
+premisse_complete: |-
+  Au XVIe siècle, François Villon, disparu des sources après son bannissement de
+  Paris en 1463 mais devenu immortel et incapable de quitter durablement la
+  France, rencontre Isaac Laquedem, le Juif errant condamné depuis la Passion du
+  Christ à parcourir le monde jusqu’au retour de Jésus.
+
+  Les deux hommes découvrent que leurs conditions sont symétriques : toute
+  tentative durable de Villon pour vivre hors de France finit par être
+  interrompue, tandis que toute tentative de Laquedem pour s’établir durablement
+  quelque part finit par le contraindre à reprendre sa route. Pendant les siècles
+  suivants, ils multiplient ensemble les expériences destinées à contourner leurs
+  contraintes et constatent que celles-ci ne se manifestent jamais par une
+  barrière surnaturelle visible, mais par des enchaînements différents de
+  circonstances ordinaires qui rendent finalement impossible la trajectoire
+  interdite.
+notes_conception: |-
+  C’est le scénario fondamental de leur relation. Ils ne comprennent pas le
+  système de contrôle ; ils disposent des observations mais pas du concept. Selon
+  les siècles, ils parlent de Dieu, du Diable, de Providence, de destin, de
+  malédiction ou de hasard.
+
+  Ils ne sont pas nécessairement amis et leur relation peut traverser des
+  décennies de brouille. Villon envie parfois la possibilité qu’a Laquedem de voir
+  le monde ; Laquedem envie parfois Villon parce qu’il possède un endroit auquel
+  revenir.
+
+  Le ressort essentiel des expérimentations est qu’aucun événement individuel
+  n’est extraordinaire ; seule la série devient statistiquement absurde. Ils
+  peuvent commencer eux-mêmes à tenir des archives. Plus leur protocole devient
+  rigoureux, plus les circonstances nécessaires pour le faire échouer deviennent
+  complexes. Ne pas montrer le système comme un personnage réagissant consciemment
+  à leurs provocations.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: fantastique
+  echelle: francaise
+  dominantes:
+    - sociale
+    - culturelle
+    - religieuse
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

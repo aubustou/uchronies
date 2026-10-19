@@ -1,0 +1,12 @@
+schema_version: 1
+slug: sol-plaatje
+nom: Sol Plaatje
+fictif: false
+qualite: Écrivain, journaliste et cofondateur du Congrès national indigène sud-africain
+naissance: '1876-10-09'
+mort: '1932-06-19'
+alias:
+- Solomon Tshekisho Plaatje
+nom_de_tri: Plaatje, Solomon
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Solomon_Plaatje

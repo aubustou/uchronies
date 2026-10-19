@@ -1,0 +1,10 @@
+schema_version: 1
+slug: andre-claude-lacoste
+nom: André-Claude Lacoste
+fictif: false
+nom_de_tri: Lacoste, André-Claude
+qualite: Haut fonctionnaire français de la sûreté nucléaire
+naissance: '1941'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Andr%C3%A9-Claude_Lacoste
+  wikidata: Q2847024

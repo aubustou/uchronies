@@ -2,30 +2,93 @@ schema_version: 2
 numero: '617'
 slug: le-cap-gagne-en-1910
 titre: Le Cap gagne en 1910
-resume: Le suffrage censitaire commun du Cap est étendu progressivement à l’Union.
-date_divergence: '1910'
-precision_date: annee
+resume: Le 6 mai 1910, Botha accepte l’extension du suffrage censitaire multiracial du Cap aux quatre
+  provinces. Les listes communes entravent ensuite l’apartheid, mais la république de 1961 laisse encore
+  la majorité africaine hors des urnes.
+date_divergence: '1910-05-06'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  Lors de la création de l’Union sud-africaine en 1910, le suffrage censitaire multiracial du Cap est progressivement étendu aux autres provinces au lieu d’être isolé puis démantelé.
-notes_conception: >-
-  Maintenir une société profondément inégalitaire, mais rendre la construction juridique de l’apartheid beaucoup plus difficile.
+premisse_complete: Au Cap, le 6 mai 1910, Botha échange l’appui du groupe de Merriman contre une extension
+  constitutionnellement protégée des qualifications électorales capiennes au Natal en 1915, au Transvaal
+  en 1920 et dans l’État libre d’Orange en 1925. Les associations transforment ce calendrier en inscriptions
+  et en recours. Le suffrage féminin qualifié de 1931, l’ouverture de l’éligibilité en 1943 et l’échec
+  nationaliste de 1948 rendent le démantèlement des listes communes plus coûteux. Au 31 mai 1961, la république
+  conserve pourtant le cens, les inégalités foncières, le travail migrant et une puissance policière discriminatoire.
+  La France y trouve un partenaire commercial moins isolé et une comparaison coloniale trompeusement rassurante.
+notes_conception: 'Le marché du 6 mai et la loi complémentaire du 25 mai 1910 sont fictifs. Le récit ne
+  situe pas la négociation dans un bâtiment identifié : le repère géographique représente donc la ville
+  du Cap. Ne pas confondre listes communes, suffrage universel et égalité sociale.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VI
   periode: La route vers la Grande Guerre
   plausibilite: historique
-  echelle: mondiale
+  echelle: regionale
   dominantes:
   - politique
   - institutionnelle
+  - sociale
+  - economique
   tonalites:
   - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Le Cap, Afrique du Sud
+  latitude: -33.92584
+  longitude: 18.42322
+editorial:
+  question_centrale: Combien de temps une citoyenneté commune peut-elle rester réservée à ceux qui prouvent
+    leurs ressources ?
+  singularite: Une exception électorale provinciale devient un calendrier national opposable, puis une
+    ressource de contestation, sans abolir les rapports coloniaux de propriété et de travail.
+  conflit_structurant: Les défenseurs des listes communes s’allient contre l’exclusion raciale, puis se
+    divisent sur le suffrage adulte et la redistribution.
+  motifs:
+  - idee-devenue-institution
+  - ordre-et-liberte-liberte-et-ordre
+entites:
+  personnages:
+  - louis-botha
+  - jan-smuts
+  - john-xavier-merriman
+  - william-philip-schreiner
+  - abdullah-abdurahman
+  - john-tengo-jabavu
+  - sol-plaatje
+  - james-barry-hertzog
+  - daniel-francois-malan
+  - jacobus-gideon-nel-strauss
+  - de-villiers-graaff
+  - john-dube
+  - pixley-ka-isaka-seme
+  - nelson-mandela
+  - oliver-tambo
+  - walter-sisulu
+  - lillian-ngoyi
+  - helen-joseph
+  - ismail-essop
+  - ruth-september
+  - yusuf-davids
+  personnages_libres: []
+  organisations:
+  - African Political Organisation
+  - South African Native National Congress / Congrès national africain
+  - Natal Indian Congress
+  - Parti uni
+  - Parti national
+jaquette:
+  fichier: jaquette.png
+  credit: Illustration originale générée avec l’outil imagegen d’OpenAI.
+  prompt: 'Peinture éditoriale réaliste, portrait 1024 × 1536. Le Cap vers 1910 : registre électoral ouvert
+    sur un bureau en bois, plume et quittances sans inscription lisible. Un artisan coloured et un instituteur
+    africain en costumes modestes attendent devant un fonctionnaire blanc, dignes et tendus. Porte ouverte
+    sur la montagne de la Table et les façades capiennes, grille évoquant un accès encore étroit à la
+    citoyenneté. Lumière australe dorée, ombres profondes, matière huile sur toile. Aucun titre, texte,
+    logo, signature, filigrane ni objet contemporain.'
