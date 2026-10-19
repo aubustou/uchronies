@@ -3,11 +3,12 @@ numero: '1207'
 slug: la-cyberattaque-contre-tv5monde-declenche-la-premiere-cyberguerre-francaise
 titre: La cyberattaque contre TV5Monde déclenche la première cyberguerre française
 resume: >-
-  Le 8 avril 2015, le malware qui paralyse TV5Monde se propage à France
-  Télévisions, Radio France et l'AFP. Pendant trente-six heures, la France
-  écoute de fausses annonces d'urgence : évacuation de Paris, mort du
-  président, contamination de l'eau. La République doit inventer la
-  continuité de la réalité.
+  Le 8 avril 2015, les assaillants de TV5Monde exploitent un prestataire de
+  télémaintenance commun pour atteindre des interfaces distinctes de France
+  Télévisions, Radio France et de l'AFP. Pendant trente-six heures, la France
+  écoute de fausses annonces d'urgence : évacuation de Paris, mort du président,
+  contamination de l'eau. La République doit inventer la continuité de la
+  réalité.
 date_divergence: '2015-04-08'
 precision_date: jour
 entites:
@@ -15,6 +16,8 @@ entites:
   - bernard-cazeneuve
   - francois-hollande
   - jean-yves-le-drian
+  - guillaume-poupard
+  - yves-bigot
   - marie-helen-dubreuil
   - francois-renard
   personnages_libres:
@@ -26,11 +29,9 @@ entites:
   - Xavier Lagane
   - Alain Roussin
   - Nadine Faury
-  - Guillaume Poupard
-  - Yves Bigot
   organisations:
   - Établissement de diffusion de sécurité
-  - Brigade de protection physique des systèmes essentiels
+  - Brigade de protection des systèmes essentiels
   - Cellule de continuité informationnelle
   - Cybercaliphate
   - ANSSI
@@ -48,16 +49,20 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Historiquement, l’attaque du 8 avril 2015 a paralysé les réseaux et les programmes de TV5Monde. ([SGDSN](https://www.sgdsn.gouv.fr/publications/les-medias-victimes-de-cyber-sabotage))
-
-
-  Dans cette branche, les assaillants ne s’arrêtent pas à la chaîne. Le logiciel compromis s’est propagé chez plusieurs prestataires communs à Radio France, France Télévisions, l’AFP et certains ministères.
-
-
-  Pendant trente-six heures, une grande partie de l’audiovisuel français diffuse de fausses informations : évacuation de Paris, mort du président, contamination d’un réseau d’eau potable. Les plateformes relaient les annonces avant que l’État puisse les démentir.
-
-
-  La France doit inventer en urgence une doctrine de **continuité de la réalité** : fréquences analogiques conservées, authentification cryptographique des discours officiels, unités militaires capables de reprendre physiquement les centres de données.'
+premisse_complete: >-
+  Historiquement, le 8 avril 2015, une cyberattaque a paralysé les réseaux et
+  interrompu les programmes de TV5Monde, tandis que des revendications étaient
+  publiées sur ses comptes numériques. Dans cette branche, les assaillants ont
+  auparavant compromis le bastion de télémaintenance d'un prestataire commun :
+  ils atteignent ensuite, par des accès de support distincts et des
+  cloisonnements défaillants, des interfaces de diffusion de France Télévisions,
+  Radio France et de l'AFP. Pendant trente-six heures, de faux bandeaux, faux
+  bulletins et fausses dépêches annoncent l'évacuation de Paris, la mort du
+  président et la contamination de l'eau. La République découvre que ses
+  communications publiques n'ont pas de canal de continuité authentifiable et
+  bâtit une doctrine de continuité de la réalité : diffusion de secours,
+  registre cryptographique attestant l'origine — non la vérité — des annonces,
+  et appui militaire strictement encadré aux opérateurs civils.
 publication:
   format: scenario
   statut: publie
