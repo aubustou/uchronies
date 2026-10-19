@@ -2,7 +2,7 @@
 
 ## Scène exécutée (spécification `01-179` de la chaîne du dépôt)
 
-Époque : 37 av. J.-C. Lieu : la cour intérieure d’une villa rustica à Rome.
+Époque : 37 av. J.-C. Lieu : la cour intérieure d’une villa rustica près de Cumes, en Campanie.
 Action : Marcus Terentius Varron verse de l’eau bouillante dans une jarre en
 terre cuite tandis qu’un esclave observe. Objet de divergence : un ensemble de
 jarres en terre cuite, certaines couvertes de toiles fines et d’autres

@@ -4,27 +4,24 @@ slug: varron-demontre-les-contagions-invisibles
 titre: Varron démontre les contagions invisibles
 resume: >-
   Au printemps 37 av. J.-C., Varron transforme son intuition d’êtres invisibles
-  en un protocole expérimental reproductible. Par la comparaison de lots
-  témoins et traités, il établit que certaines altérations se transmettent et
-  peuvent être interrompues par la chaleur ou l’isolement.
+  en protocole comparatif. Ses essais montrent que la chaleur, la protection
+  des récipients et le nettoyage limitent certaines altérations, sans expliquer
+  toutes les maladies ; cette méthode imparfaite circule ensuite par fragments.
 date_divergence: '-0037'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Au printemps 37 av. J.-C., dans l’Italie romaine, Marcus Terentius Varron, qui affirme
-  dans son traité De re rustica que des êtres vivants minuscules et invisibles
-  peuvent se former près des marais, pénétrer dans le corps par la bouche ou le
-  nez et provoquer des maladies, entreprend de vérifier expérimentalement cette
-  hypothèse sur des exploitations agricoles. En comparant des eaux chauffées ou
-  non, des récipients ouverts ou fermés et des fermentations saines ou
-  altérées, Varron constate que la chaleur et l’isolement empêchent certaines
-  putréfactions tandis qu’une petite quantité de matière contaminée suffit à les
-  faire réapparaître. Il en conclut que certaines maladies, fermentations et
-  altérations alimentaires sont provoquées par des organismes invisibles
-  transmissibles et établit les premières pratiques romaines systématiques de
-  désinfection, de conservation et de prévention des contaminations.
+  Au printemps 37 av. J.-C., près de Cumes, Marcus Terentius Varron soumet son
+  intuition d’êtres invisibles nuisibles à des essais agricoles comparatifs.
+  En confrontant des jarres chauffées, couvertes ou ouvertes et des denrées
+  nettoyées ou non, il constate que certains gestes limitent des altérations et
+  que des résultats contradictoires exigent des témoins. Sans identifier les
+  causes de toute maladie ni disposer d’instruments modernes, il formule une
+  hypothèse prudente sur des agents matériels invisibles et transmet des notes
+  de conservation, d’eau protégée et d’isolement qui seront reprises, discutées
+  et souvent déformées par les institutions romaines pendant cinq siècles.
 notes_conception: |-
   ## Une expérience, pas un instrument miraculeux
 
@@ -85,7 +82,7 @@ publication:
   statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
-  date_revision: '2026-10-17'
+  date_revision: '2026-10-19'
 classement:
   classe: I
   periode: Antiquité
@@ -104,8 +101,6 @@ editorial:
 entites:
   personnages:
     - marcus-terentius-varron
-    - vitruve
-    - lucius-munatius-plancus
   personnages_libres:
     - Lucceius Nerva
     - Lucia
