@@ -1,0 +1,5 @@
+- [Décret du 15 décembre 1999 instituant la concession du Chalard](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000749538), Légifrance, pour la localisation du lieu-dit « Le Pouyoulou du Levant » à Coussac-Bonneval, consulté le 19 octobre 2026.
+- [Anne Robert Jacques Turgot](https://rdf.archives-nationales.culture.gouv.fr/garance/entities/agent/051046/), Archives nationales, pour l’intendance de Limoges (1761-1774), ses écrits et son parcours administratif, consulté le 19 octobre 2026.
+- [Anne-Robert-Jacques Turgot (1727-1781)](https://data.bnf.fr/fr/ark%3A/12148/cb119272595), Bibliothèque nationale de France, notice d’autorité, consulté le 19 octobre 2026.
+- [Le Pouyoulou du Levant](https://mapcarta.com/fr/N6852526167), données OpenStreetMap reprises par Mapcarta, pour le point géographique, consulté le 19 octobre 2026.
+- [Paul de Chouly](https://gw.geneanet.org/olivierauthier?lang=en&n=de+chouly&p=paul), arbre généalogique d’Olivier Authier sur Geneanet, consulté le 19 octobre 2026. Indication secondaire, non substitutive à la consultation du fonds E 713 signalé dans la prémisse.

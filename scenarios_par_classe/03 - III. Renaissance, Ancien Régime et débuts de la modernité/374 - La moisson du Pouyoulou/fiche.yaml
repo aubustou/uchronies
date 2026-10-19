@@ -3,49 +3,35 @@ numero: '374'
 slug: la-moisson-du-pouyoulou
 titre: La moisson du Pouyoulou
 resume: >-
-  En 1525, Paul de Chouly fonde au Pouyoulou une caisse de crédit agricole
-  financée avec le chapitre de Saint-Yrieix. Les avances collectivement garanties
-  deviennent le modèle d’un crédit rural institutionnalisé avant l’époque moderne.
+  En 1525, Paul de Chouly fait du grenier du Pouyoulou une caisse de crédit
+  solidaire soutenue par le chapitre de Saint-Yrieix. Des crises de subsistance
+  à la Révolution, ses règles de réserve et de report fondent un crédit rural
+  que l’État récupère sans jamais le maîtriser complètement.
 date_divergence: '1525'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  En 1525, Paul de Chouly, marchand limousin présenté comme sieur du Pouyoulou
-  et receveur des revenus du chapitre de Saint-Yrieix, décide de créer au
-  Pouyoulou, entre Saint-Yrieix et Coussac-Bonneval, une caisse permanente de
-  crédit agricole. Il obtient l’accord des chanoines pour affecter une partie des
-  recettes ecclésiastiques à des avances de semences, de bétail et d’argent aux
-  cultivateurs des paroisses voisines. Contrairement aux pratiques habituelles de
-  prêts individuels, les exploitants bénéficiaires garantissent collectivement les
-  remboursements, tandis que des registres publics permettent de contrôler les
-  opérations. Le succès des premières récoltes financées par cette caisse incite
-  d’autres chapitres religieux du Limousin à adopter le système.
-notes_conception: |-
-  Le mécanisme ne constitue pas une invention moderne miraculeusement introduite
-  au XVIe siècle. Il combine le prêt, les réserves de grains, les comptes marchands
-  et les solidarités communautaires dans une institution durable.
-
-  Les exploitations peuvent investir dans le bétail, les outils et les améliorations
-  foncières sans dépendre exclusivement des avances des propriétaires. Le chapitre
-  de Saint-Yrieix trouve à son tour un intérêt financier dans la prospérité de ses
-  débiteurs, plutôt que dans leur seule capacité à payer les redevances.
-
-  Les mauvaises récoltes menacent simultanément tous les emprunteurs. Le système
-  doit donc inventer des réserves, des reports de remboursement et une répartition
-  des pertes. Étudier aussi la qualification des frais de service : rémunération
-  légitime ou usure prohibée pour les autorités ecclésiastiques.
-
-  Explorer la diffusion de ces caisses dans les campagnes françaises et leurs
-  rapports ultérieurs avec la monarchie, les physiocrates et la Révolution. La
-  prémisse requiert toutefois de vérifier dans les archives l’attribution précise
-  du Pouyoulou à Paul de Chouly et sa fonction de receveur. Son nom apparaît dans
-  l’inventaire du fonds E 713 des archives des Basses-Pyrénées, aujourd’hui
-  Pyrénées-Atlantiques, parmi les détenteurs de biens nobles relevant de Châlus.
+  Au Pouyoulou, Paul de Chouly convainc en 1525 le chapitre de Saint-Yrieix de
+  détacher une partie de ses recettes pour financer semences, bétail et menues
+  améliorations. Les emprunteurs se portent collectivement garants et les
+  écritures sont lues publiquement ; lorsque la récolte manque à tous, la dette
+  est reportée plutôt qu’exécutée. D’abord imité par les chapitres limousins,
+  ce compromis entre réserve de grain, crédit marchand et autorité paroissiale
+  résiste aux guerres, aux famines et à la Révolution. Il devient une tradition
+  de caisses rurales que les physiocrates, les municipalités et l’État
+  napoléonien tentent de transformer, au prix d’une surveillance accrue et du
+  maintien des exclus du crédit.
+lieux_divergence:
+  - nom: Le Pouyoulou du Levant
+    commune: Coussac-Bonneval
+    pays: France
+    latitude: 45.53675
+    longitude: 1.2597
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: III
@@ -58,6 +44,35 @@ classement:
     - institutionnelle
   tonalites:
     - ambigue
+editorial:
+  question_centrale: >-
+    Une caisse rurale peut-elle protéger les exploitations sans substituer au
+    créancier privé le regard du village, puis celui de l’État ?
+  singularite: >-
+    Du grenier capitulaire à la caisse communale, le crédit rural devient une
+    infrastructure de subsistance, de mémoire et de surveillance.
+  conflit_structurant: >-
+    La réserve commune protège les débiteurs des crises, mais les notables et
+    l’administration cherchent sans cesse à en définir les bénéficiaires et les usages.
+  motifs:
+    - idee-devenue-institution
+    - ordre-et-liberte-liberte-et-ordre
+    - etat-et-impossible
+entites:
+  personnages:
+    - paul-de-chouly
+    - anne-robert-jacques-turgot
+    - jeanne-chabrol-de-nexon
+  personnages_libres:
+    - Françoise Gentil
+    - Pierre de La Faye
+    - Huguette Boucharel
+    - Étienne Verlhac
+    - Antoine Lestang
+    - Jeanne Verlhac
+  organisations:
+    - Chapitre de Saint-Yrieix
+    - Caisses de culture limousines
 relations:
   variantes: []
   scenarios_apparentes: []

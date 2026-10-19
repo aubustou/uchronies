@@ -1,0 +1,13 @@
+schema_version: 1
+slug: anne-robert-jacques-turgot
+nom: Anne Robert Jacques Turgot
+alias:
+  - Turgot
+fictif: false
+nom_de_tri: Turgot, Anne Robert Jacques
+qualite: Intendant du Limousin puis contrôleur général des finances
+naissance: '1727-05-10'
+mort: '1781-03-18'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Anne_Robert_Jacques_Turgot
+  wikidata: Q221303
