@@ -1,0 +1,58 @@
+schema_version: 2
+numero: '276'
+slug: sexland
+titre: Sexland
+resume: >-
+  En 927, Æthelstan fait de l'identité saxonne, et non de celle des Angles,
+  le nom officiel du royaume unifié. Seaxland devient progressivement Sexland :
+  l'anglais est le sexish et sa diffusion impériale puis américaine transforme
+  une divergence de vocabulaire en gag planétaire.
+date_divergence: '927'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 927, lorsque le roi Æthelstan unifie les principaux royaumes anglo-saxons
+  de Grande-Bretagne, il privilégie officiellement l'identité saxonne plutôt que
+  celle des Angles. Le nouveau royaume prend le nom de Seaxland, qui évolue
+  progressivement en Sexland en anglais, tandis que ses habitants et leur langue
+  deviennent sexish. Ces dénominations s'imposent durablement à la place
+  d'England et d'English.
+
+  L'expansion coloniale puis l'émergence des États-Unis mondialisent ce seul
+  déplacement de vocabulaire. On parle du Sexish Channel, de la Sexish Civil War,
+  du Sexish Breakfast, du Sexish-speaking world et du Sexish Empire ; des
+  centaines de millions d'Américains déclarent avec un sérieux impeccable :
+  « We speak Sexish. » Le saxophone, inventé par Adolphe Sax au XIXe siècle,
+  n'a pourtant toujours aucun rapport étymologique avec le pays ou sa langue.
+notes_conception: |-
+  Ne pas chercher à justifier une transformation gigantesque de l'histoire. La
+  divergence est presque gratuite : les Saxons ont déjà donné leur nom à Essex,
+  Sussex et Wessex, et le choix d'un ethnonyme concurrent lors de l'unification
+  suffit ici.
+
+  La puissance de l'uchronie tient à la propagation mondiale d'une minuscule
+  différence linguistique, pas à une refonte politique, militaire ou sociale des
+  îles Britanniques. Conserver le ton documentaire le plus impassible possible
+  face aux expressions devenues involontairement absurdes, notamment lorsque
+  « God Save the Sex » commence à créer un problème diplomatique. Le décalage
+  doit venir de la normalité avec laquelle les locuteurs emploient ces mots, et
+  de la coïncidence sans rapport avec le saxophone.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - culturelle
+    - politique
+  tonalites:
+    - satirique
+relations:
+  variantes: []
+  scenarios_apparentes: []
