@@ -1,0 +1,10 @@
+schema_version: 1
+slug: antoine-vialatte
+nom: Antoine Vialatte
+fictif: true
+nom_de_tri: Vialatte, Antoine
+qualite: Mécanicien et convoyeur d’armes du Tour clandestin
+naissance: '1904'
+mort: 1944-07
+alias:
+- Vialatte

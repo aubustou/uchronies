@@ -1,0 +1,9 @@
+schema_version: 1
+slug: henri-pradel
+nom: Henri Pradel
+fictif: true
+nom_de_tri: Pradel, Henri
+qualite: Coureur entraîné dans le transport d’armes, devenu courrier puis déporté
+naissance: '1916'
+alias:
+- Pradel
