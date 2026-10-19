@@ -83,12 +83,13 @@ le tour du site. À 23 h 40, la salle des pompes du circuit d’eau essentiel de
 perdu sa voie A dans l’histoire réelle — perd aussi la voie B : les deux trains sont noyés, et avec eux les
 armoires électriques du fond du bâtiment combustible.
 
-La tranche 1 est à l’arrêt automatique depuis 19 h 35, mais un cœur nucléaire arrêté dégage encore de la chaleur
-résiduelle : quelques pour cent de sa puissance nominale, des dizaines de mégawatts qu’il faut évacuer sans
-interruption. L’alimentation électrique externe tient, les diesels de la tranche 1 démarrent, mais l’eau
-d’appoint alimentaire — celle qui refroidit les générateurs de vapeur — passe par des pompes dont les moteurs
-viennent d’être immergés. Les opérateurs basculent sur la voie turbine, la seule qui reste : elle exige de la
-vapeur, donc une pression dans les générateurs, donc des vannes de décharge qui recouvrent leurs consignes.
+La tranche 1 est à l’arrêt automatique depuis 19 h 35, mais un cœur arrêté dégage encore plusieurs dizaines de
+mégawatts de chaleur résiduelle. L’alimentation électrique externe et les diesels restent disponibles : ils ne
+sont pas, à eux seuls, la cause de l’accident. La divergence exige une seconde défaillance induite par
+l’inondation : les deux trains du circuit d’eau essentiel sont perdus et les pompes d’alimentation de secours des
+générateurs de vapeur deviennent indisponibles lorsque leurs tableaux et leurs prises d’eau sont noyés. Les
+opérateurs peuvent injecter à haute pression pendant un temps, mais ne rétablissent ni puits froid durable ni
+évacuation de la vapeur ; l’accident devient une perte prolongée d’évacuation de la chaleur.
 
 C’est ici, et ici seulement, que l’écart au réel est posé : la conjonction d’une surcote majorée et de la
 conception non étanche des galeries du Blayais. Rien d’autre ne changera la marche du monde — ni attentat, ni
@@ -127,9 +128,10 @@ refroidi partiellement, catastrophiquement, par l’eau de la galerie noyée qui
 — la mer qui avait noyé les pompes arrose ensuite la braise, comme une cicatrice bouclant la boucle.
 
 Le confinement tient, tant bien que mal. Le réacteur du Blayais n’est pas Tchernobyl : pas de graphite en feu,
-pas de cœur nu en plein air, une enceinte de béton précontraint que l’hydrogène fissure sans rompre. Mais
-l’enceinte n’est pas étanche non plus. Les valeurs de pression laissent passer un panache continu, diffus, bas,
-chargé d’iode et de césium, qui suit le vent de sud-ouest. Dans la nuit du 28, ce panache s’étire sur
+pas de cœur nu en plein air, une enceinte de béton précontraint qui ne rompt pas. Après plusieurs heures de
+pression et d’hydrogène, les autorités choisissent toutefois un rejet contrôlé à travers une voie filtrée
+imparfaite, complété par des fuites limitées aux traversées. Le panache, surtout iodé à court terme et chargé de
+césium en quantité bien moindre qu’à Tchernobyl, reste diffus et bas. Dans la nuit du 28, il s’étire sur
 l’estuaire, rive gauche d’abord, le Médoc endormi sous les toits arrachés, puis vers l’intérieur en
 s’affaissant. Il pleut sur le Libournais à l’aube. Le 29 au matin, le vent revient à l’ouest et traîne le
 panache affaibli sur l’agglomération bordelaise : des averses lessivent ce qui reste d’iode et déposent le
@@ -301,22 +303,13 @@ tireront un classique du genre : la DIZS, armée du politique, finit par dévore
 quitte ses fonctions en septembre 2000, « pour rejoindre l’inspection générale des finances », avec le sentiment
 — qu’il écrira plus tard dans ses mémoires — d’avoir été « le fusible d’une décision qui ne fut pas la mienne ».
 
-## Le verdict des urnes : les municipales de mars 2000
+## Le verdict des urnes : les municipales de mars 2001
 
-Les élections municipales de mars 2000 arrivent au pire moment — ou au meilleur, selon la théorie des sciences
-politiques qu’on préfère. La gauche sort affaiblie mais pas détruite de l’hiver : le Parti socialiste perd la
-mairie de Bordeaux, où Alain Juppé l’emporte avec 61 % des voix, mais gagne Pauillac et Blaye, symboles de la
-zone sinistrée, où l’abstention atteint des sommets : dans les communes évacuées comme dans les quartiers
-bordelais vidés, on vote par procuration depuis les centres d’accueil, et les listes électorales elles-mêmes
-sont une énigme administrative.
+Les municipales nationales n’ont pas lieu en 2000, mais en mars 2001. L’année qui suit l’accident est donc celle d’administrations provisoires, de délégations spéciales dans les communes les plus évacuées et d’une querelle juridique sur l’inscription des déplacés. Alain Juppé est maire de Bordeaux depuis 1995 ; la catastrophe ne peut pas faire perdre au Parti socialiste une mairie qu’il ne détient pas. Elle transforme en revanche son mandat en charge de crise : il maintient une mairie réduite, plaide pour le retour conditionnel et affronte la défiance d’habitants relogés hors de Gironde.
 
-Le scrutin confirme un basculement plus profond : le pays fait une distinction nette entre la catastrophe et le
-gouvernement. Jospin garde une popularité de 45 % — les Français jugent qu’il a géré — tandis que la filière
-nucléaire dans son ensemble s’effondre à 29 % d’opinions favorables, contre 62 % un an plus tôt. Le verrou
-politique du parc français, cette adhésion tranquille que les planificateurs des années 1970 avaient bâtie sur
-la performance et la propreté, vient de sauter. Il ne reviendra pas : un parc peut survivre à un accident ; il
-ne survit pas à la perte de son évidence.
+En mars 2001, Juppé est réélu à Bordeaux avec une avance abaissée par l’abstention et par une liste civique des évacués. Dans le Médoc et à Blaye, les scrutins fragmentés portent des listes de reconstruction, parfois soutenues par le PS, parfois hostiles à tout parti. Le résultat crédible n’est pas un basculement mécanique : l’accident affaiblit la confiance dans l’État et dans l’industrie nucléaire, tandis que la gestion locale de l’exode reste politiquement disputée.
 
+Le scrutin confirme ainsi un changement plus profond que partisan. Jospin n’est plus jugé seulement sur son intervention d’urgence : il est jugé sur les retours, les indemnisations et les coupures de 2000-2001. L’adhésion au nucléaire recule brutalement, mais la façon de le réduire reste ouverte entre maintien sous sûreté, sortie programmée et retour rapide à la production.
 # IV. 2000 – 2001 — La zone interdite et ceux qui y restent
 
 ## Naissance d’une géographie
@@ -736,9 +729,10 @@ facture d’importation, l’équivalent de deux points de croissance sur la pé
 
 ## L’EPR et le renoncement
 
-Dans l’histoire réelle, la France a engagé en 2004-2005 la construction de son premier EPR, le réacteur de
-troisième génération. Dans celle-ci, l’EPR existe — le programme de conception, mené avec les Allemands, avait
-abouti à un design avancé — mais il ne sera jamais commandé. La décision est prise de fait en 2003, quand le
+Dans l’histoire réelle, l’EPR est alors un programme de conception franco-allemand ; la décision de construire
+le premier exemplaire français, à Flamanville, n’intervient qu’en 2006 et le chantier ne commence qu’en 2007.
+Dans cette branche, l’EPR existe donc comme projet avancé, mais il ne sera jamais commandé. La décision est prise
+de fait en 2003, quand le
 rapport du groupe de prospective présidé par Jean Syrota conclut que « la commande d’un réacteur de troisième
 génération ne répond à aucune des contraintes de la décennie : ni au plafond légal, ni à la demande, ni aux
 capacités de financement, ni à l’acceptabilité sociale ». L’Allemagne, qui avait été la partenaire du programme,
@@ -768,11 +762,12 @@ en 2006, promet le premier grand conflit d’infrastructure du siècle français
 ## La pointe du 27 janvier 2005
 
 L’hiver 2004-2005 fournit le stress test de la transition. Le 27 janvier 2005, un jeudi de froid exceptionnel —
-moins douze degrés à Paris, la demande nationale à 88 gigawatts, un record —, le système français touche sa
-limite. Le parc disponible : 34 gigawatts de nucléaire restant, 18 de gaz, 12 d’hydraulique, 6 d’éolien et de
-divers, 8 d’importations sous contrats d’urgence, 6 de moyens de pointe et d’industries délestable. La marge
-tombe, au soir du pic, à 1 200 mégawatts — moins de deux pour cent — et RTE demande aux industries délestable de
-s’arrêter, ce qu’elles font, avec la discipline de contractuels qui ont signé.
+moins douze degrés à Paris, la demande nationale brute atteint 88 gigawatts —, le système français touche sa
+limite. La production mobilisable est de 34 gigawatts de nucléaire, 18 de gaz, 12 d’hydraulique, 6 d’éolien et
+divers et 6 de moyens de pointe : 76 gigawatts. Les interconnexions apportent 8 gigawatts, soit 84 gigawatts
+physiquement disponibles. RTE obtient alors 5 gigawatts d’effacement contractuel industriel et commercial : la
+demande nette tombe à 83 gigawatts. La réserve opérationnelle est ainsi d’environ 1,2 gigawatt ; l’effacement
+est une baisse de demande, non une centrale ajoutée au parc.
 
 Le réseau tient. Aucune coupure résidentielle n’a lieu ce soir-là, et le ministre de l’industrie de l’époque,
 Patrick Devedjian, en fait un triomphe de communication : « La France a montré qu’elle savait tenir son froid. »
@@ -867,8 +862,9 @@ en 2005 l’épreuve douce des présidents réélus : le 29 mai, le traité cons
 cinquante-cinq pour cent des suffrages — un « non » que les analystes attribuent pour un tiers au mécontentement
 des factures — et Jean-Pierre Raffarin a quitté Matignon dans la foulée. Dominique de Villepin dirige le
 gouvernement depuis le 31 mai. L’État s’est réorganisé autour de la cicatrice : le Commissariat aux risques et
-aux territoires, créé en 2003, siège à Bordeaux et dirige la zone ; l’Autorité de sûreté nucléaire, détachée de
-l’administration par la loi du 2 juin 2004, est présidée par André-Claude Lacoste ; et l’Office parlementaire
+aux territoires, créé en 2003, siège à Bordeaux et dirige la zone ; l’Autorité de sûreté nucléaire, qui deviendra
+une autorité administrative indépendante par la loi du 13 juin 2006, n’existe pas encore : en 2005, la Direction
+de la sûreté des installations nucléaires reste compétente sous l’autorité des ministres ; l’Office parlementaire
 des risques énergétiques publie chaque automne un état des marges électriques que les journaux attendent comme
 les rendements agricoles d’antan.
 

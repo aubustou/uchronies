@@ -6,18 +6,22 @@ resume: >-
   Dans la nuit du 27 décembre 1999, la tempête Martin pousse l’estuaire au-delà de la digue du
   Blayais : les deux voies du circuit d’eau essentiel noyées, le cœur de la tranche 1 fond en
   partie et contamine l’estuaire. Bordeaux est évacuée, le Médoc devient une zone interdite, et
-  la France sort du nucléaire en six ans — au prix du gaz russe et des hivers de marge étroite.
+  la France engage une réduction durable du nucléaire — au prix du gaz russe et des hivers de
+  marge étroite.
 date_divergence: '1999-12-27'
 precision_date: jour
 source_idee:
   type: originale
   auteur: ChatGPT
 premisse_complete: >-
-  La tempête de décembre 1999 entraîne une catastrophe nucléaire bien plus grave que dans notre
-  histoire. Bordeaux doit être évacuée, les vignobles du Médoc sont abandonnés et une zone
-  interdite apparaît sur la façade atlantique. La France renonce brutalement au nucléaire,
-  importe massivement du gaz russe et entre dans les années 2000 avec une économie ravagée par
-  les pénuries d’électricité.
+  Le 27 décembre 1999, la tempête Martin inonde réellement la centrale nucléaire du Blayais, en
+  Gironde ; dans notre histoire, l’accident est maîtrisé sans fusion du cœur. Dans cette branche,
+  une surcote supplémentaire de quarante centimètres noie simultanément les deux voies du circuit
+  d’eau essentiel de la tranche 1, puis les secours d’alimentation des générateurs de vapeur : le
+  refroidissement résiduel échoue, une fusion partielle survient et un rejet radiologique contenu
+  mais durable contamine surtout le Médoc. L’évacuation partielle de Bordeaux, la crise viticole
+  et une réduction politique du nucléaire transforment ensuite le système électrique français et
+  accroissent sa dépendance au gaz russe.
 notes_conception: >-
   La divergence est la conjonction, dans la nuit du 27 décembre 1999, d’une surcote majorée de
   quarante centimètres et de la conception non étanche des galeries du Blayais : les deux voies
@@ -66,7 +70,7 @@ publication:
   statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
-  date_revision: '2026-10-17'
+  date_revision: '2026-10-19'
 classement:
   classe: X
   periode: La France des années 1990
