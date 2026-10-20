@@ -1,0 +1,12 @@
+schema_version: 1
+slug: richard-kandt
+nom: Richard Kandt
+fictif: false
+qualite: Médecin, explorateur puis résident allemand au Rwanda
+alias:
+- Kandt
+nom_de_tri: Kandt, Richard
+naissance: '1867-12-17'
+mort: '1918-04-29'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Richard_Kandt
