@@ -115,6 +115,9 @@ classement:
     - infrastructurelle
   tonalites:
     - ambigue
+entites:
+  personnages:
+    - giovanni-battista-piranese
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -132,6 +132,9 @@ classement:
   tonalites:
     - ambigue
     - epique
+entites:
+  personnages:
+    - giovanni-battista-piranese
 relations:
   variantes: []
   scenarios_apparentes: []
