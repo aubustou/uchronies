@@ -2,45 +2,85 @@ schema_version: 2
 numero: '100764'
 slug: koenig-casse-la-mecanique-de-gazala
 titre: Koenig casse la mécanique de Gazala
-resume: >-
-  À Bir Hakeim, Koenig brise une partie de la 21e Panzerdivision : Gazala peut
-  devenir la première grande défaite opérationnelle de Rommel, et non son chemin
-  vers Tobrouk.
+resume: Le 28 mai 1942, Koenig brise les assauts allemands contre Bir Hakeim. L’usure de la 21e Panzerdivision
+  permet aux Alliés de tenir Gazala et Tobrouk ; la France libre gagne une autorité militaire dont
+  les limites politiques se révèlent jusqu’à Suez.
 date_divergence: '1942-05-28'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  Le 28 mai 1942, après l’échec de l’assaut italien initial contre Bir Hakeim,
-  Erwin Rommel décide de réduire immédiatement la position française avant de
-  poursuivre sa manœuvre contre la VIIIe armée britannique et engage une partie
-  importante de la 21e Panzerdivision contre les défenses de la 1re Brigade
-  française libre. Le général Marie-Pierre Koenig, qui a renforcé ses champs de
-  mines et préparé des zones de destruction pour son artillerie antichar, laisse
-  les blindés allemands pénétrer dans le dispositif avant de déclencher un feu
-  croisé massif ; plusieurs vagues d’assaut sont repoussées et la 21e
-  Panzerdivision perd en deux jours une part importante de ses chars et de ses
-  équipages, tandis qu’une coordination exceptionnellement efficace entre la DCA
-  française et la Royal Air Force inflige également de lourdes pertes aux
-  formations de la Luftwaffe envoyées contre Bir Hakeim.
-notes_conception: >-
-  Ne pas réduire cette victoire à une gloire française accrue : elle entame la
-  marge tactique dont Rommel a besoin derrière les lignes britanniques et peut
-  transformer Gazala, Tobrouk et la marche vers l’Égypte. Inversement, ne pas
-  faire disparaître automatiquement l’Afrika Korps : le basculement dépend aussi
-  de la réaction britannique, du ravitaillement et du commandement de Rommel.
+premisse_complete: 'Le 28 mai 1942, Rommel détourne une fraction importante de la 21e Panzerdivision
+  contre Bir Hakeim avant de poursuivre sa manœuvre. Koenig exploite les mines, les tirs antichars
+  croisés et une coordination exceptionnellement efficace avec la RAF pour réduire la disponibilité
+  des blindés allemands pendant deux journées. Ritchie et Auchinleck préservent les communications
+  françaises et limitent leurs propres échecs : l’Axe ouvre encore un corridor, mais doit reculer
+  en juin. Tobrouk reste alliée et la marche allemande vers l’Égypte n’a pas lieu. Une progression
+  contrainte par les ports et les camions, puis Torch, conduit à une capitulation en Tunisie le 29
+  avril 1943 dans cette branche. Le crédit supplémentaire de la France libre renforce de Gaulle sans
+  supprimer les arbitrages alliés, les rivalités d’Alger ni les destructions de la Libération. À
+  travers le conducteur fictif Yves Le Goff, le récit suit les blessés, les pensions et la mémoire
+  sélective de cette victoire. Jusqu’au 31 décembre 1956, l’Indochine, la décolonisation et Suez
+  révèlent le danger de confondre défense victorieuse et souveraineté politique : la France a mieux
+  gagné sa guerre sans acquérir les moyens de commander sa paix.'
+notes_conception: Les bilans matériels et les décisions propres à cette branche relèvent de la construction
+  contrefactuelle. Préserver la distinction entre chars détruits et indisponibles, victoire tactique
+  et exploitation alliée. Le conducteur Yves Le Goff de Bir Hakeim est un personnage fictif distinct
+  de son homonyme du siège de Papeete ; aucun modèle réel n’est identifié.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
   plausibilite: historique
   echelle: mondiale
-  dominantes: [militaire, politique]
-  tonalites: [epique, ambigue]
+  dominantes:
+  - militaire
+  - politique
+  - sociale
+  tonalites:
+  - ambigue
+  - tragique
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - bir-hakeim-sans-les-francais
+lieux_divergence:
+- nom: Position fortifiée de Bir Hakeim, Libye
+  latitude: 31.5939
+  longitude: 23.4797
+editorial:
+  question_centrale: Que peut convertir en souveraineté une France libre dont la victoire dépend
+    d’une coalition ?
+  singularite: Une victoire défensive casse le rythme de Gazala sans détruire l’Afrika Korps ; son
+    héritage est suivi des ateliers et pensions jusqu’aux analogies trompeuses de Diên Biên Phu et
+    de Suez.
+  conflit_structurant: Le prestige national d’une défense victorieuse contre les dépendances logistiques,
+    les droits des combattants et les limites politiques de la force.
+  motifs:
+  - victoire-empoisonnee
+  - homme-providentiel
+  - empire-des-flux
+entites:
+  personnages:
+  - pierre-koenig
+  - erwin-rommel
+  - neil-ritchie
+  - claude-auchinleck
+  - charles-de-gaulle
+  - winston-churchill
+  - franklin-d-roosevelt
+  - henri-giraud
+  - francois-darlan
+  - guy-mollet
+  - rene-coty
+  - yves-le-goff-bir-hakeim
+  personnages_libres: []
+  organisations:
+  - 1re Brigade française libre
+  - VIIIe armée britannique
+  - Royal Air Force
+  - 21e Panzerdivision
+  - Comité français de libération nationale

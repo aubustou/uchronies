@@ -1,0 +1,12 @@
+schema_version: 1
+slug: claude-auchinleck
+nom: Claude Auchinleck
+fictif: false
+nom_de_tri: Auchinleck, Claude
+qualite: Général britannique, commandant en chef au Moyen-Orient
+naissance: '1884-06-21'
+mort: '1981-03-23'
+alias:
+- Auchinleck
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Claude_Auchinleck

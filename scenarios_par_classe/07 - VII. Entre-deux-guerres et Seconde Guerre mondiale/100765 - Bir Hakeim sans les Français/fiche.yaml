@@ -40,4 +40,5 @@ classement:
   tonalites: [ambigue]
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - koenig-casse-la-mecanique-de-gazala

@@ -1,0 +1,15 @@
+schema_version: 1
+slug: pierre-koenig
+nom: Pierre Kœnig
+fictif: false
+nom_de_tri: Kœnig, Pierre
+qualite: Général français libre, commandant de la brigade de Bir Hakeim
+naissance: '1898-10-10'
+mort: '1970-09-02'
+alias:
+- Koenig
+- Pierre Koenig
+- Marie-Pierre Koenig
+- Marie-Pierre Kœnig
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Kœnig

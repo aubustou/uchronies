@@ -1,0 +1,12 @@
+schema_version: 1
+slug: neil-ritchie
+nom: Neil Ritchie
+fictif: false
+nom_de_tri: Ritchie, Neil
+qualite: Général britannique, commandant de la VIIIe armée à Gazala
+naissance: '1897-07-29'
+mort: '1983-12-11'
+alias:
+- Ritchie
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Neil_Ritchie

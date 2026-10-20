@@ -1,0 +1,5 @@
+# Prompt de la jaquette
+
+Image créée avec l’outil intégré imagegen, au format PNG 1024 × 1536.
+
+Use case: historical-scene. Jaquette originale d'un atlas uchronique français, peinture historique réaliste et sobre, format portrait 1024 × 1536, 2:3. Bir Hakeim, désert pierreux libyen, fin mai 1942. Au premier plan, servants français libres en tenues kaki et casques britanniques autour d'un canon antichar de 75 mm camouflé dans un emplacement bas de pierres et sacs de sable, caisses de munitions et bidons d'eau discrets. Vue depuis la position vers une file de Panzer III de 1942 immobilisés et quelques épaves fumantes dans des couloirs du champ de mines, grande distance crédible, poussière ocre. Deux minuscules chasseurs de la RAF dans le ciel voilé, sans combat spectaculaire. Composition en profondeur montrant la fragilité de la défense et l'arrêt de la poussée blindée, lumière du matin, ocres et gris bleutés, texture picturale soignée, dignité sans triomphalisme. Aucun char moderne, aucune arme moderne. Aucun titre, texte, logo, signature, filigrane, inscription lisible ni emblème politique.
