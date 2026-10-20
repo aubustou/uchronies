@@ -32,6 +32,11 @@ Jacques Bergier appartient au paysage intellectuel réel de Vallée. Son goût d
 La [notice de la Bibliothèque nationale de France](https://catalogue.bnf.fr/ark:/12148/cb11891420h) fixe sa mort au 23 novembre 1978.
 Le récit conserve cette limite : Bergier ne revient ni comme conseiller secret ni comme détenteur posthume d'une solution.
 
+Le journal publié de Vallée date une rencontre avec Bergier à Paris le 26 novembre 1975. Il y rapporte que Bergier accueille *The Invisible College* avec intérêt, puis qu'une conversation au dîner porte sur les labyrinthes et les systèmes d'apprentissage et de contrôle.
+Ce témoignage rétrospectivement publié établit un voisinage intellectuel, non la teneur complète d'un échange ni les répliques de la scène qui suit.
+
+En 1978, Vallée envisage aussi publiquement de provoquer une réaction et de modifier le retour d'information supposé d'un système de contrôle. C'est une hypothèse d'intervention, non le compte rendu d'un protocole constitué ni d'un résultat obtenu.
+
 # I. Le point de divergence — Paris, 1977 : réserver une place à l'échec
 
 ## La situation historique établie
@@ -50,9 +55,9 @@ Vallée peut dessiner trois flèches. Il ne peut pas encore placer un instrument
 
 ### Paris, automne 1975 — La remarque de Bergier
 
-Dans la scène que conserve son carnet, Bergier écoute l'explication sans réclamer de soucoupe. Il s'intéresse à la façon dont un système apprend.
+La scène qui suit recompose librement ce voisinage attesté. Bergier écoute l'explication sans réclamer de soucoupe. Il s'intéresse à la façon dont un système apprend.
 Vallée décrit un observateur qui intervient, attend et compare. Bergier lui demande pourquoi il enferme toute la machine dans le monde accessible à cet observateur.
-Il parle de son « Multiverse », comme d'une possibilité de penser plus large que le décor.
+Il parle de son « Multiverse », terme que Vallée associera après sa mort à l'une de ses idées, comme d'une possibilité de penser plus large que le décor.
 
 > Vous dessinez votre boîte autour de tout ce qui existe. Vous êtes sûr de connaître les dimensions de la boîte ?
 
@@ -109,6 +114,7 @@ L'informatique n'absorbe pas magiquement les archives : des personnes lisent, r�
 En 1980, le fichier comporte 2 146 notices, dont plus du tiers signalent explicitement une information manquante.
 
 Une notice concerne une réunion à Caluire et un changement de rendez-vous envisageable. Une autre, une lettre dont le retard modifie une nomination.
+Une version tardive de l'interrogatoire d'un disciple à Jérusalem comporte une réponse de moins. À Cumes, une liste de cellier oppose quatre jarres chauffées à quatre jarres ouvertes. Au-dessus de Poelkapelle, un rapport écourte de quelques secondes une poursuite.
 Elles côtoient une panne de pompe et un recrutement de comptable. Le programme ne distingue pas les détails qui pourraient porter un monde entier de ceux qui ne portent qu'un commentaire.
 La plupart des cas proviennent précisément de récits écrits parce que quelqu'un connaît déjà leur dénouement.
 
