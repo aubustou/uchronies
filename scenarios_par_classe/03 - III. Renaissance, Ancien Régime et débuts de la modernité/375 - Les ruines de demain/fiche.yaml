@@ -1,0 +1,120 @@
+schema_version: 2
+numero: '375'
+slug: les-ruines-de-demain
+titre: Les ruines de demain
+resume: >-
+  En 1763, Clément XIII confie à Giovanni Battista Piranèse, plutôt qu’à Johann
+  Joachim Winckelmann, la charge des Antiquités pontificales. Sa restauration
+  créatrice fait de Rome le laboratoire d’une architecture qui accumule les
+  époques, jusqu’à transformer l’authenticité des monuments en conflit politique
+  européen.
+date_divergence: '1763'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1763, à Rome, le pape Clément XIII nomme Giovanni Battista Piranèse
+  commissaire des Antiquités pontificales à la place de Johann Joachim
+  Winckelmann. Le graveur et architecte italien, célèbre pour ses représentations
+  monumentales de la Rome antique et ses reconstitutions imaginaires, reçoit ainsi
+  la responsabilité de préserver et de mettre en valeur les vestiges romains. Il
+  privilégie une politique de restauration créatrice qui intègre les ruines à de
+  nouveaux ensembles architecturaux, reconstitue librement les monuments disparus
+  et encourage l’agrandissement continu des édifices anciens plutôt que leur
+  conservation dans un état considéré comme définitif.
+
+  Les œuvres imprimées de Piranèse, ses ateliers, les architectes formés à Rome,
+  les commanditaires étrangers et les institutions pontificales font progressivement
+  de ces choix une doctrine durable. Au XIXe siècle, archéologues, propriétaires et
+  défenseurs du patrimoine doivent décider ce qui mérite d’être conservé dans des
+  ensembles où vestiges, reconstructions hypothétiques et ajouts modernes sont
+  devenus indissociables. Une tradition concurrente du néoclassicisme se diffuse,
+  sans jamais l’abolir : elle prolonge dans le fer, l’acier et le béton une ville
+  européenne faite de profondeur, de réemploi et de superposition.
+notes_conception: |-
+  ## Une bifurcation administrative aux conséquences culturelles
+
+  La nomination confère à Piranèse une autorité institutionnelle et un accès aux
+  commanditaires qui lui ont historiquement manqué. Ses convictions esthétiques
+  doivent néanmoins se traduire progressivement en chantiers, par les décisions
+  pontificales, les réseaux de mécénat et les architectes qu’il inspire.
+
+  ## L’architecture comme accumulation historique
+
+  Explorer une Rome où les édifices sont continuellement prolongés, réaménagés et
+  incorporés à de nouveaux ensembles, sans perdre nécessairement leurs matériaux,
+  leurs proportions ou leurs fonctions antérieures. Les constructions successives
+  doivent produire un paysage monumental organique, fondé sur la superposition des
+  époques plutôt que sur leur substitution.
+
+  ## Une autre destinée pour le néoclassicisme
+
+  Ne pas supprimer le néoclassicisme européen, mais lui opposer une tradition
+  concurrente inspirée de la monumentalité romaine, de l’architecture étrusque, du
+  baroque et de l’inventivité décorative de Piranèse. Les deux traditions peuvent
+  rivaliser, se combiner ou se partager les commandes publiques.
+
+  ## Une tradition transmissible
+
+  Déterminer comment les méthodes de Piranèse survivent à sa mort en 1778. Ses
+  ateliers, les graveurs, les architectes formés à Rome, les commanditaires
+  étrangers et les institutions pontificales peuvent transformer ses choix
+  personnels en doctrine durable ; ses œuvres imprimées en sont déjà le vecteur
+  européen.
+
+  ## L’authenticité devient un problème politique
+
+  Au XIXe siècle, les archéologues et les défenseurs du patrimoine sont confrontés
+  à des ensembles mêlant vestiges authentiques, reconstructions hypothétiques et
+  ajouts modernes. Certains proposent de revenir aux formes antiques supposées ;
+  d’autres défendent l’intégrité historique des constructions successives.
+
+  ## Une modernité architecturale différente
+
+  Étudier l’effet de cette tradition sur les gares, les musées, les palais de
+  justice, les bibliothèques et les bâtiments industriels des XIXe et XXe siècles.
+  Le fer, l’acier et le béton peuvent prolonger une esthétique de la profondeur et
+  de la superposition sans la réduire à un pastiche antique.
+
+  ## Une autre conception de la ville européenne
+
+  Explorer les conséquences urbanistiques, foncières et sociales de bâtiments qui
+  s’agrandissent et changent de fonction sur plusieurs générations. La permanence
+  des structures favorise la réutilisation, mais peut aussi produire des ensembles
+  labyrinthiques, difficiles à entretenir, à contrôler ou à adapter aux exigences
+  sanitaires.
+
+  ## Limite fondamentale
+
+  Ne pas supposer que toute l’Europe adopte spontanément le style de Piranèse. Le
+  coût des travaux, la résistance des propriétaires, les doctrines concurrentes et
+  les contraintes structurelles doivent déterminer la diffusion et les limites de
+  cette tradition.
+
+  Ancrage historique : Winckelmann fut nommé commissaire des Antiquités à Rome en
+  1763 par Clément XIII. Le pape commanda cette même année à Piranèse des projets
+  pour Saint-Jean-de-Latran, qui ne furent pas réalisés. La rivalité entre leurs
+  conceptions de l’art antique est documentée.
+lieux_divergence:
+  - nom: Rome, Italie
+    latitude: 41.9028
+    longitude: 12.4964
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - culturelle
+    - institutionnelle
+    - infrastructurelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

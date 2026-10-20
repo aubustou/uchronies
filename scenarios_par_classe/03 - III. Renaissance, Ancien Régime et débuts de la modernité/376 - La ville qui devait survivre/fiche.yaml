@@ -1,0 +1,137 @@
+schema_version: 2
+numero: '376'
+slug: la-ville-qui-devait-survivre
+titre: La ville qui devait survivre
+resume: >-
+  Au début de 1756, Pombal fait venir Piranèse à Lisbonne pour composer les
+  grands espaces de la reconstruction après le séisme. Avec les ingénieurs de
+  Manuel da Maia, il fait de la capitale un laboratoire où monumentalité,
+  urbanisme pombalin et techniques antisismiques engendrent une école portugaise
+  bientôt impériale.
+date_divergence: '1756'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Au début de l’année 1756, après le tremblement de terre du 1er novembre 1755
+  qui a dévasté Lisbonne, le ministre portugais Sebastião José de Carvalho e Melo,
+  futur marquis de Pombal, fait venir de Rome Giovanni Battista Piranèse, graveur
+  et architecte italien connu pour ses représentations monumentales de
+  l’architecture antique et ses prisons imaginaires. Il lui confie la composition
+  architecturale des principaux espaces publics de la capitale à reconstruire, en
+  collaboration avec les ingénieurs portugais dirigés par Manuel da Maia. Piranèse
+  introduit dans le programme de reconstruction une architecture monumentale de
+  galeries, de voûtes, de cours et de bâtiments imbriqués, conciliant autant que
+  possible ses ambitions esthétiques avec les nouvelles exigences de résistance
+  aux séismes.
+
+  Lisbonne devient un laboratoire où la régularité du plan urbain coexiste avec
+  des espaces intérieurs complexes, des circulations à plusieurs niveaux et de
+  vastes structures portuaires. La rencontre entre les traditions portugaises,
+  les techniques antisismiques et la monumentalité piranésienne donne naissance à
+  une école locale. Elle se diffuse progressivement, par les ingénieurs, les
+  gravures et les chantiers, vers le Brésil et les possessions portugaises d’Afrique
+  et d’Asie, sans abolir les contraintes financières et politiques du royaume.
+notes_conception: |-
+  ## Une reconstruction à deux logiques
+
+  Conserver les impératifs historiques de sécurité, d’assainissement et de
+  circulation qui ont présidé à la reconstruction pombaline. Les ingénieurs
+  portugais gardent la maîtrise des dispositions antisismiques et des
+  infrastructures ; Piranèse intervient dans la conception des espaces
+  monumentaux, la composition des ensembles publics et l’articulation des
+  quartiers.
+
+  ## Une capitale expérimentale
+
+  Lisbonne devient un laboratoire où la régularité du plan urbain coexiste avec
+  des espaces intérieurs complexes, des galeries couvertes, des bâtiments publics
+  gigantesques et des circulations à plusieurs niveaux. Étudier les solutions
+  réellement constructibles avec les matériaux et les techniques du XVIIIe siècle,
+  en excluant toute propriété géométrique surnaturelle.
+
+  ## La démesure comme expression politique
+
+  Carvalho e Melo peut employer les constructions de Piranèse pour présenter la
+  catastrophe de 1755 comme le départ d’une renaissance nationale. La capitale
+  reconstruite manifeste la puissance organisatrice du gouvernement, les capacités
+  techniques du royaume et la permanence de la monarchie malgré la destruction de
+  son ancien centre.
+
+  ## Une transformation de la culture architecturale portugaise
+
+  Le Portugal possède déjà une tradition monumentale, notamment manuéline et
+  baroque. Explorer la rencontre de cet héritage avec l’imagination de Piranèse.
+  La nouvelle école ne doit pas être une simple imitation italienne : les
+  architectes portugais peuvent combiner traditions locales, techniques
+  antisismiques et monumentalité piranésienne.
+
+  ## Une capitale maritime
+
+  Déterminer les conséquences de la nouvelle architecture sur les quais, les
+  entrepôts, les halles, les arsenaux, les douanes et les institutions commerciales.
+  Les grandes structures couvertes peuvent favoriser de nouveaux modes
+  d’organisation portuaire et commerciale sans faire disparaître les contraintes
+  économiques du royaume.
+
+  ## Une diffusion dans l’Empire portugais
+
+  Étudier la circulation des architectes, ingénieurs, gravures et modèles bâtis
+  entre Lisbonne, le Brésil et les possessions portugaises d’Afrique et d’Asie.
+  Rio de Janeiro, Salvador, Goa ou Macao peuvent développer des interprétations
+  locales de cette tradition, adaptées aux matériaux, climats, pouvoirs et sociétés
+  concernés. La diffusion doit être progressive et différenciée.
+
+  ## Un foyer européen concurrent
+
+  Si Lisbonne acquiert une réputation internationale pour ses réalisations, elle
+  peut attirer architectes et ingénieurs étrangers et devenir un centre concurrent
+  de Rome, Paris et Londres. Explorer les conséquences sur les grands programmes
+  urbains européens et les futurs bâtiments industriels.
+
+  ## Les limites économiques et techniques
+
+  La reconstruction doit rester compatible avec les finances portugaises, déjà
+  sollicitées par les dégâts du séisme. Les grands ouvrages exigent matériaux,
+  équipes qualifiées et financements considérables. Examiner les arbitrages entre
+  prestige monumental, logement populaire, commerce et sécurité ; les résistances
+  des ingénieurs, propriétaires et administrateurs sont des sources essentielles
+  de conflit.
+
+  ## Une postérité au-delà de Piranèse
+
+  Déterminer si son activité au Portugal donne naissance à des ateliers et à une
+  école durable, indépendants de sa présence personnelle. La pérennité des
+  réalisations et leur adaptation aux techniques du XIXe siècle conditionnent
+  l’importance historique de cette divergence.
+
+  Ancrage historique : dès décembre 1755, Manuel da Maia élabore des propositions
+  de reconstruction à la demande de Carvalho e Melo et du duc de Lafões. Le
+  processus aboutit à un plan urbain rationalisé, fortement marqué par les
+  préoccupations sanitaires et techniques. L’ensemble royal de Mafra atteste par
+  ailleurs d’une tradition portugaise de l’architecture monumentale.
+lieux_divergence:
+  - nom: Lisbonne, Portugal
+    latitude: 38.7223
+    longitude: -9.1393
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - economique
+    - culturelle
+    - infrastructurelle
+  tonalites:
+    - ambigue
+    - epique
+relations:
+  variantes: []
+  scenarios_apparentes: []
