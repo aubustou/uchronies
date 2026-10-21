@@ -1,0 +1,9 @@
+schema_version: 1
+slug: jules-cazalis
+nom: Jules Cazalis
+fictif: true
+qualite: Mécanicien fictif du réseau des escales, témoin de sa reconversion après-guerre
+nom_de_tri: Cazalis, Jules
+alias:
+- Cazalis
+naissance: '1904'

@@ -1,0 +1,13 @@
+schema_version: 1
+slug: leon-cayla
+nom: Léon Cayla
+fictif: false
+qualite: Administrateur colonial français, gouverneur général de Madagascar et de l’AOF
+nom_de_tri: Cayla, Léon
+alias:
+- Cayla
+- Léon Henri Charles Cayla
+naissance: '1881-11-17'
+mort: '1965-04-25'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Léon_Cayla

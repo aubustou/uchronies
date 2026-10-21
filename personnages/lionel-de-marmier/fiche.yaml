@@ -1,0 +1,13 @@
+schema_version: 1
+slug: lionel-de-marmier
+nom: Lionel de Marmier
+fictif: false
+qualite: Aviateur français, organisateur des Lignes aériennes militaires de la France libre
+nom_de_tri: Marmier, Lionel de
+alias:
+- Marmier
+- Alexandre Léonel Pierre de Marmier
+naissance: '1897-12-04'
+mort: '1944-12-30'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lionel_de_Marmier
