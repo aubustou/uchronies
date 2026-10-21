@@ -1,0 +1,116 @@
+schema_version: 2
+numero: "1387"
+slug: a-deux-cents-kilometres-pres
+titre: À deux cents kilomètres près
+resume: >-
+  Le 24 juin 2023, Evgueni Prigojine refuse l’accord négocié par Alexandre
+  Loukachenko et ordonne à Wagner de poursuivre sa marche vers Moscou. La
+  première rencontre avec les défenses russes oblige alors l’appareil d’État à
+  choisir entre répression, attentisme et basculement.
+date_divergence: "2023-06-24"
+precision_date: jour
+lieux_divergence:
+  - nom: "Rostov-sur-le-Don, Russie"
+    latitude: 47.2357
+    longitude: 39.7015
+entites:
+  personnages:
+    - vladimir-poutine
+  personnages_libres:
+    - Evgueni Prigojine
+    - Alexandre Loukachenko
+    - Sergueï Choïgou
+    - Valéri Guerassimov
+  organisations:
+    - Groupe Wagner
+    - Garde nationale russe
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 24 juin 2023, alors que les colonnes du groupe paramilitaire russe Wagner,
+  dirigé par Evgueni Prigojine, progressent vers Moscou après s’être emparées de
+  Rostov-sur-le-Don dans le cadre d’une rébellion contre le commandement militaire
+  russe, Prigojine refuse l’accord de désescalade négocié par le président
+  biélorusse Alexandre Loukachenko. Au lieu d’ordonner à ses combattants de faire
+  demi-tour comme dans l’histoire réelle, il leur commande de poursuivre leur
+  marche vers Moscou, malgré les préparatifs défensifs de l’armée russe et de la
+  Garde nationale.
+notes_conception: |-
+  Le scénario doit explorer les conséquences militaires, politiques et
+  internationales de la poursuite de la rébellion de Wagner, sans présupposer la
+  victoire de Prigojine ni la chute de Vladimir Poutine.
+
+  La première difficulté est militaire. Les colonnes de Wagner disposent de
+  combattants expérimentés, de blindés, d’artillerie et de défenses antiaériennes,
+  mais leurs effectifs sont limités et leur logistique vulnérable. Leur progression
+  rapide ne garantit pas leur capacité à affronter durablement les forces
+  gouvernementales ou à occuper Moscou.
+
+  La deuxième difficulté est politique. La rébellion vise initialement le ministre
+  de la Défense Sergueï Choïgou et le chef d’état-major Valéri Guerassimov,
+  davantage que Poutine lui-même. Sa poursuite oblige cependant les officiers, les
+  responsables des services de sécurité, les gouverneurs et les élites économiques
+  à prendre position. Il faut distinguer ceux qui rejoignent Wagner, ceux qui
+  restent fidèles au Kremlin et ceux qui préfèrent attendre le résultat des
+  affrontements.
+
+  Une attention particulière doit être accordée à la première rencontre décisive
+  entre les colonnes de Wagner et les forces chargées de protéger Moscou, notamment
+  sur les positions établies autour de l’Oka. Une bataille, une défection, une
+  simple hésitation à ouvrir le feu ou une négociation de dernière minute peuvent
+  engendrer des trajectoires radicalement différentes.
+
+  Les conséquences doivent également être explorées sur le front ukrainien, dans
+  les structures de commandement russe, en Biélorussie et dans les pays africains
+  où Wagner possède des intérêts militaires et économiques. Une éventuelle
+  déstabilisation du pouvoir central soulève enfin la question de la continuité du
+  commandement des forces armées russes, notamment de leur arsenal nucléaire, sans
+  supposer automatiquement sa perte de contrôle.
+
+  Le récit peut déboucher sur l’écrasement de Wagner, une guerre civile limitée,
+  une recomposition autoritaire du pouvoir ou un effondrement politique plus
+  profond. Ces résultats doivent découler des rapports de force, et non être
+  imposés par la prémisse.
+
+  Le point crucial est que personne ne sait si l’armée russe aurait tiré. Le
+  Kremlin éprouve de grandes difficultés à organiser une réaction efficace ; la
+  Garde nationale n’a pas engagé les colonnes de Wagner durant leur progression,
+  tandis que l’absence de ralliement significatif de l’armée régulière est un
+  obstacle majeur pour Prigojine.
+
+  Trois trajectoires initiales doivent donc demeurer ouvertes : les forces
+  gouvernementales ouvrent le feu et stoppent ou ralentissent Wagner ; les
+  défenseurs refusent de combattre et la fidélité du sommet de l’État devient la
+  question décisive ; ou une partie de l’appareil militaire se retourne. Ce dernier
+  cas demande une divergence supplémentaire dans le comportement de responsables
+  précis : il ne faut jamais le traiter comme automatique.
+
+  La Russie mène alors une guerre extérieure tout en affrontant une insurrection
+  intérieure. Les unités mobilisées pour défendre le Kremlin ne sont plus
+  disponibles ailleurs, tandis que les ordres contradictoires perturbent le
+  fonctionnement de l’armée. Prigojine n’a même pas besoin de prendre Moscou pour
+  bouleverser l’histoire : une confrontation prolongée, une paralysie du
+  commandement ou des luttes entre factions suffiraient. À l’inverse, un
+  écrasement rapide de Wagner pourrait renforcer Poutine à court terme en lui
+  permettant d’éliminer une organisation devenue incontrôlable.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - militaire
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
