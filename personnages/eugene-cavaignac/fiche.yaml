@@ -1,0 +1,14 @@
+schema_version: 1
+slug: eugene-cavaignac
+nom: Eugène Cavaignac
+fictif: false
+nom_de_tri: Cavaignac, Eugène
+qualite: Général et chef du pouvoir exécutif de la Deuxième République
+naissance: '1802-10-15'
+mort: '1857-10-28'
+alias:
+- Cavaignac
+- Louis Eugène Cavaignac
+- Général Cavaignac
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Eugène_Cavaignac

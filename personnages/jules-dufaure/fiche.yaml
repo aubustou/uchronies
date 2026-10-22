@@ -1,0 +1,10 @@
+schema_version: 1
+slug: jules-dufaure
+nom: Jules Dufaure
+fictif: false
+nom_de_tri: Dufaure, Jules
+qualite: Avocat et parlementaire libéral, représentant à la Constituante de 1848
+naissance: '1798-12-04'
+mort: '1881-06-27'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jules_Dufaure
