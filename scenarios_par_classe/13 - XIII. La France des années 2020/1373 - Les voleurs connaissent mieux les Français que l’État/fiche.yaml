@@ -3,15 +3,15 @@ numero: '1373'
 slug: les-voleurs-connaissent-mieux-les-francais-que-letat
 titre: Les voleurs connaissent mieux les Français que l’État
 resume: >-
-  En 2030, l’échec d’une enquête antiterroriste révèle que des courtiers de
-  données clandestins peuvent retrouver presque n’importe quel Français mieux
-  que les services publics légalement empêchés de croiser leurs fichiers.
-date_divergence: '2030'
-precision_date: annee
+  Le 18 avril 2030, une capitaine antiterroriste achète un dossier issu de
+  fuites pour prévenir un attentat ; son geste oblige la France à protéger les
+  victimes sans transformer l’État en courtier de leurs vies.
+date_divergence: '2030-04-18'
+precision_date: jour
 lieux_divergence:
-  - nom: Paris, France
-    latitude: 48.8566
-    longitude: 2.3522
+  - nom: Gare de Lyon, Paris, France
+    latitude: 48.8443
+    longitude: 2.3737
 source_idee:
   type: originale
   auteur: moi
@@ -26,10 +26,11 @@ premisse_complete: |-
 notes_conception: |-
   Ne pas imaginer un fichier criminel infaillible ni omniscient : il doit être composite, contradictoire, périssable et dangereux pour ceux qui s’y fient. Le cœur du scénario est le choix politique impossible entre faire entrer l’État dans ce marché de données, l’absorber légalement, ou accepter qu’une démocratie puisse être moins efficace que ses prédateurs afin de protéger ses citoyens.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-10-22'
 classement:
   classe: XIII
   periode: La France des années 2020
@@ -49,6 +50,15 @@ editorial:
   motifs:
     - etat-et-impossible
     - ordre-et-liberte-liberte-et-ordre
+entites:
+  personnages_libres:
+    - Lucie Varenne
+    - Alexandre Vial
+    - Hélène Martel
+    - Sophie Pujol
+  organisations:
+    - Sous-direction antiterroriste
+    - Commission Martel
 relations:
   variantes: []
   scenarios_apparentes: []
