@@ -2,30 +2,38 @@ schema_version: 2
 numero: '1625'
 slug: le-reseau-devient-endemique
 titre: Le réseau devient endémique
-resume: En 2032, des familles de malwares forment une écologie de réinfection dont les foyers persistants dépassent enfin la capacité mondiale de nettoyage.
-date_divergence: '2032'
-precision_date: annee
+resume: >-
+  Le 18 février 2032, des analystes français démontrent qu’une écologie de
+  malwares se réinfecte plus vite qu’elle ne peut être assainie. Les victoires
+  locales demeurent possibles, mais Internet se fragmente en zones de confiance
+  séparées par des quarantaines durables.
+date_divergence: '2032-02-18'
+precision_date: jour
 source_idee:
   type: inspiration
   oeuvre: Cyberpunk
   support: jeu_de_role
   element: Le DataKrash
 premisse_complete: >-
-  En 2032, après une décennie d’objets connectés, de routeurs, de caméras, de
-  passerelles industrielles, de véhicules et de robots de plus en plus capables
-  de calcul local, plusieurs familles de malwares jusque-là indépendantes
-  commencent à se réinfecter mutuellement. Le seuil décisif n’est pas
-  l’apparition d’une superintelligence ni d’un virus universel : la matrice de
-  transmission entre populations d’équipements et réseaux franchit un nombre de
-  reproduction effectif supérieur à un. Les foyers que l’on élimine produisent,
-  directement ou indirectement, davantage d’autres foyers persistants. Les
-  appareils simples servent de réservoirs et de relais ; ceux qui disposent de
-  mémoire et de calcul analysent ponctuellement leur voisinage, répartissent des
-  tâches et adaptent les voies de circulation. Les nettoyages, firmwares et
-  isolations restent efficaces à l’échelle d’un réseau, mais les zones saines
-  sont sans cesse réensemencées. L’Internet ne tombe pas : il se fragmente,
-  lorsque les opérateurs, entreprises et États mettent durablement en quarantaine
-  les réseaux dont ils ne savent plus garantir l’assainissement.
+  Le 18 février 2032, après le nettoyage d’une infection qui a paralysé des
+  terminaux de livraison lyonnais, Maud Lhéritier observe neuf nouveaux foyers
+  sans code commun mais reliés par les mêmes mainteneurs, véhicules et procédures
+  de reprise. Avec Sandrine Roget, analyste de l’ANSSI formée à l’épidémiologie,
+  et Nabil Ajroud, ingénieur de l’ARCEP, elle démontre qu’une écologie de familles
+  malveillantes se réensemence désormais entre populations d’équipements avec un
+  nombre de reproduction supérieur à un. Les correctifs, saisies et quarantaines
+  remportent encore des victoires locales, mais déplacent aussi les flux vers des
+  accès plus anciens et moins observés. De 2032 à 2038, la France puis l’Europe
+  classent les réseaux, instituent des cordons sanitaires et bâtissent des sas de
+  données. Internet ne s’effondre pas : son universalité devient une permission
+  politique, coûteuse, graduée et révocable.
+lieux_divergence:
+  - nom: Lyon, France
+    latitude: 45.764
+    longitude: 4.8357
+  - nom: Paris, France
+    latitude: 48.8566
+    longitude: 2.3522
 notes_conception: |-
   ## Le basculement : une épidémie, pas un cerveau
 
@@ -86,8 +94,8 @@ notes_conception: |-
 
   Arrêter le scénario lorsque cet état devient durable : le réseau mondial est encore vivant, mais il n’est plus un espace par défaut. Des défenses automatisées locales progressent ; elles ne forment pas encore un système immunitaire artificiel universel, ni une infrastructure mondiale capable de tracer définitivement une frontière entre le sain et le contaminé. Cette promesse, ou cette nouvelle erreur, appartient à une éventuelle suite.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: XVI
@@ -96,14 +104,54 @@ classement:
   echelle: mondiale
   dominantes:
     - scientifique
-    - politique
     - infrastructurelle
+    - institutionnelle
+    - politique
   tonalites:
     - pessimiste
     - ambigue
 editorial:
-  motifs: []
+  question_centrale: >-
+    Que reste-t-il d’un réseau mondial lorsque chaque connexion peut réensemencer
+    les foyers que l’on vient d’assainir ?
+  singularite: >-
+    La catastrophe n’est ni une panne générale ni une intelligence hostile : le
+    franchissement d’un seuil épidémiologique entre populations de machines rend
+    les succès locaux incapables d’éteindre l’ensemble.
+  conflit_structurant: >-
+    Chaque quarantaine protège un réseau, mais déplace les flux, les coûts et les
+    réservoirs vers des acteurs moins capables de prouver leur innocuité.
+  motifs:
+    - empire-des-flux
+    - idee-devenue-institution
+    - ordre-et-liberte-liberte-et-ordre
+entites:
+  personnages:
+    - maud-lheritier
+    - sandrine-roget
+    - nabil-ajroud
+  personnages_libres:
+    - Loïc Hamon
+    - Élodie Bresson
+    - Christine Aveline
+    - Philippe Genty
+    - Marion Le Guellec
+    - Hélène Kervadec
+    - Sophie N’Diaye
+    - Amandine Rigal
+    - Bastien Levasseur
+    - Rémi Coste
+  organisations:
+    - Agence nationale de la sécurité des systèmes d’information (ANSSI)
+    - Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP)
+    - Europol
+    - Commission nationale de l’informatique et des libertés (CNIL)
+    - Commission européenne
+    - Conseil de l’Union européenne
 relations:
   variantes: []
   scenarios_apparentes: []
-apport_original: Faire de la pandémie informatique une écologie de réinfection, puis de la quarantaine une nouvelle géographie politique du réseau.
+apport_original: >-
+  Faire de la pandémie informatique une écologie sans cerveau central, puis de
+  chaque réussite locale le moteur paradoxal d’une nouvelle géographie politique
+  du réseau.
