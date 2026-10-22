@@ -1,0 +1,12 @@
+schema_version: 1
+slug: alexandra-kollontai
+nom: Alexandra Kollontaï
+fictif: false
+nom_de_tri: Kollontaï, Alexandra
+qualite: Révolutionnaire bolchevique, féministe et diplomate
+naissance: '1872-03-31'
+mort: '1952-03-09'
+alias:
+- Kollontaï
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alexandra_Kollontaï

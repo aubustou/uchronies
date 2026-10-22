@@ -1,0 +1,9 @@
+schema_version: 1
+slug: anna-belova
+nom: Anna Belova
+fictif: true
+nom_de_tri: Belova, Anna
+qualite: Comptable fictive d’une coopérative de Rybinsk, puis élue provinciale
+alias:
+- Belova
+naissance: '1891'

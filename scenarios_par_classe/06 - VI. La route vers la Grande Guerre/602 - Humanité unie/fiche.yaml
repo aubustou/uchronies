@@ -13,6 +13,7 @@ date_divergence: '1914-07-31'
 precision_date: jour
 entites:
   personnages:
+    - jean-longuet
     - jean-jaures
     - leon-blum
     - boris-souvarine
@@ -24,7 +25,6 @@ entites:
     - raoul-villain
   personnages_libres:
     - Pierre Renaudel
-    - Jean Longuet
     - Paul Faure
     - Charles Rappoport
     - Ludovic-Oscar Frossard

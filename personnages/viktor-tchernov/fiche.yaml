@@ -1,0 +1,13 @@
+schema_version: 1
+slug: viktor-tchernov
+nom: Viktor Tchernov
+fictif: false
+nom_de_tri: Tchernov, Viktor
+qualite: Dirigeant socialiste-révolutionnaire, président de l’Assemblée constituante russe
+naissance: '1873'
+mort: '1952-04-15'
+alias:
+- Tchernov
+- Victor Tchernov
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Viktor_Tchernov

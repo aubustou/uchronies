@@ -1,0 +1,13 @@
+schema_version: 1
+slug: lev-kamenev
+nom: Lev Kamenev
+fictif: false
+nom_de_tri: Kamenev, Lev
+qualite: Dirigeant bolchevik partisan d’un gouvernement socialiste élargi en 1917
+naissance: '1883-07-18'
+mort: '1936-08-25'
+alias:
+- Kamenev
+- Lev Borissovitch Rosenfeld
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lev_Kamenev

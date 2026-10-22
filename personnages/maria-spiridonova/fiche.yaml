@@ -1,0 +1,12 @@
+schema_version: 1
+slug: maria-spiridonova
+nom: Maria Spiridonova
+fictif: false
+nom_de_tri: Spiridonova, Maria
+qualite: Révolutionnaire russe et dirigeante des socialistes-révolutionnaires de gauche
+naissance: '1884-10-16'
+mort: '1941-09-11'
+alias:
+- Spiridonova
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Maria_Spiridonova
