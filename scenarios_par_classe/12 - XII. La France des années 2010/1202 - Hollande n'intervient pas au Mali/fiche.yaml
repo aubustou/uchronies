@@ -2,34 +2,77 @@ schema_version: 2
 numero: '1202'
 slug: hollande-n-intervient-pas-au-mali
 titre: Hollande n'intervient pas au Mali
-resume: En janvier 2013, François Hollande refuse d'engager l'armée française contre l'offensive djihadiste au Mali. Bamako cherche dans l'urgence d'autres soutiens, tandis que le Sahel devient le terrain d'une crise régionale durable.
+resume: Le 11 janvier 2013, Hollande refuse Serval. Une coalition africaine sauve tardivement Bamako, mais le Mali de Keïta survit jusqu’en 2023 par des corridors protégés et des compromis territoriaux, tandis que la France perd la confiance de ses partenaires.
 date_divergence: '2013-01-11'
 entites:
   personnages:
   - francois-hollande
   - ibrahim-boubacar-keita
+  - dioncounda-traore
+  - amadou-haya-sanogo
+  - soumaila-cisse
+  - iyad-ag-ghali
+  - jean-yves-le-drian
+  - emmanuel-macron
+  personnages_libres:
+  - Moussa Dembélé
+  - Aïssata Coulibaly
+  - Oumar Maïga
+  - Bakary Sissoko
+  - Laurent Fabius
+  - Diango Cissoko
+  organisations:
+  - CEDEAO
+  - MISMA
+  - Organisation des Nations unies
+  - MNLA
+  - AQMI
+  - MUJAO
+  - Ansar Eddine
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Le 11 janvier 2013, alors que les groupes armés venus du nord menacent Konna puis la route de Bamako, François Hollande refuse de déclencher l''opération Serval. Il redoute un enlisement dans une guerre sahélienne sans mandat africain suffisamment solide et veut éviter de faire de la France le principal adversaire militaire des djihadistes.
+premisse_complete: 'À l’Élysée, le 11 janvier 2013, François Hollande refuse les frappes et la reconquête françaises au Mali, tout en maintenant la protection des ressortissants et un soutien logistique. La MISMA dispose déjà d’une autorisation internationale, mais ses moyens ne sont pas immédiatement déployables.
 
 
-  L''armée malienne, désorganisée depuis le coup d''État de 2012, ne peut arrêter seule l''offensive. Le gouvernement de Bamako appelle à l''aide la CEDEAO, l''Algérie, les États-Unis et les Nations unies, mais les renforts promis ne peuvent être déployés assez vite.
+  La perte de Mopti-Sévaré ouvre une crise des communications et du ravitaillement. Bamako subit un siège discontinu sans être conquise. Des forces maliennes et africaines dégagent ses accès au printemps 2013 ; elles ne reconquièrent pas aussitôt le Nord. L’élection présidentielle reportée porte Ibrahim Boubacar Keïta au pouvoir en mars 2014.
 
 
-  Le Mali devient alors le centre d''une crise qui déborde ses frontières : chute ou siège de Bamako, interventions africaines improvisées, négociations avec les groupes touaregs et djihadistes, flux de réfugiés vers les pays voisins, et recomposition de l''influence française en Afrique de l''Ouest.
+  La récupération progressive de points d’appui et l’arrangement de Niamey de 2016 rétablissent des services publics par négociation, sans désarmer tous les acteurs. Réélu en 2019, Keïta traverse la crise de 2020 par un gouvernement de compromis. Au 11 janvier 2023, la république subsiste, mais son autorité repose sur des corridors protégés et des accords locaux inégaux. Déplacements, exactions, dettes et interruptions scolaires pèsent durablement sur les habitants.
 
 
-  L''absence de Serval transforme aussi la politique française : elle nourrit le débat sur les interventions extérieures, modifie les rapports de Paris avec ses partenaires sahéliens et laisse ouverte la question de savoir si la France a évité une guerre sans fin ou abandonné un allié au pire moment.'
+  La France évite de commander une guerre sahélienne et ne reproduit pas Barkhane à l’identique. Elle reste engagée par l’aide, les transports et les coopérations, au prix d’une confiance amoindrie. La survie institutionnelle du Mali ne tranche pas le débat entre prudence française et abandon d’un allié.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XII
   periode: La France des années 2010
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - militaire
+  - institutionnelle
+  - sociale
+  - economique
+  tonalites:
+  - ambigue
+  - tragique
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Palais de l’Élysée, Paris, France
+  latitude: 48.8706
+  longitude: 2.3171
+editorial:
+  question_centrale: Refuser une intervention militaire permet-il de se dégager d’une guerre dont on reste un partenaire indispensable ?
+  singularite: Une décennie sans Serval, où Bamako survit grâce à une coalition africaine tardive et où l’État se reconstruit par des guichets, des corridors et des compromis armés.
+  conflit_structurant: La limitation de l’engagement français se heurte à l’urgence malienne ; le maintien de la République exige des arrangements qui fragmentent sa souveraineté.
+  motifs:
+  - centre-contre-peripherie
+  - empire-des-flux
