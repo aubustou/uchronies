@@ -654,7 +654,10 @@ préserver les anciennes URL `collections/<id>.html`. Sa vignette est découvert
 automatiquement en déposant `couverture.png` dans son dossier : aucune
 déclaration n’est nécessaire dans `fiche.yaml`. Le champ facultatif
 `couverture` reste accepté pour les anciens parcours qui utilisent un autre nom
-de fichier.
+de fichier. Un fichier facultatif `tronc-commun.md` ajoute à la page du parcours
+une chronologie ou un cadre partagé, avant les cartes de ses membres, sans le
+transformer en scénario autonome. Il emploie le même sous-ensemble Markdown que
+les scénarios.
 
 `relations.variantes` est orienté : une variante désigne son scénario canonique,
 sans lien de retour. `relations.scenarios_apparentes` est au contraire réciproque

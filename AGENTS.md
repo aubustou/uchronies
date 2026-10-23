@@ -134,7 +134,8 @@ plain text. The contract is
 [schemas/personnage.schema.json](schemas/personnage.schema.json).
 
 Motifs live in `motifs.yaml` and stay semantic tags. Editorial paths live in
-`parcours/<id>/fiche.yaml`: a `cycle` orders its members with hierarchical
+`parcours/<id>/fiche.yaml`, with an optional `tronc-commun.md` for shared
+chronology or context that is not itself a scenario: a `cycle` orders its members with hierarchical
 numbers and gives each one a `principal`, `parallele`, or `spin_off` relation;
 the latter two declare `rattache_a`. A `miroir` puts two or more scenarios in
 regard and replaces the former diptyque/constellation distinction. Its members

@@ -282,6 +282,10 @@ membres:
 """,
             encoding="utf-8",
         )
+        (dossier / "tronc-commun.md").write_text(
+            "# Tronc commun\n\nUne chronologie partagée éclaire les scénarios sans devenir un épisode.\n",
+            encoding="utf-8",
+        )
 
     def test_les_liens_locaux_des_pages_generees_existent(self) -> None:
         """Chaque page publique doit référencer uniquement des ressources locales présentes."""
@@ -324,6 +328,8 @@ membres:
         self.assertIn('class="carte-image"', parcours)
         self.assertIn("Première réponse", parcours)
         self.assertIn("Deux divergences en regard.", parcours)
+        self.assertIn("Tronc commun", parcours)
+        self.assertIn("Une chronologie partagée éclaire les scénarios", parcours)
         self.assertIn('http-equiv="refresh"', redirection)
         self.assertIn("../parcours/miroir-test.html", redirection)
 

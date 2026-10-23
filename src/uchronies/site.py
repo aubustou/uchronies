@@ -28,6 +28,7 @@ SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
 SOURCES_FILENAME = "sources.md"
 PERSONNAGES_DIRNAME = "personnages"
 PARCOURS_DIRNAME = "parcours"
+TRONC_COMMUN_FILENAME = "tronc-commun.md"
 NOTICE_FILENAME = "notice.md"
 URL_DEPOT = "https://gitlab.com/aubustou-group/uchronies"
 URL_SITE_DEFAUT = "https://aubustou-group.gitlab.io/uchronies"
@@ -241,6 +242,7 @@ class Parcours:
     question: str
     dossier: Path
     resume: str | None = None
+    tronc_commun: str | None = None
     niveau_editorial: str = "atelier"
     membres: tuple[MembreParcours, ...] = ()
     redirections: tuple[str, ...] = ()
@@ -727,6 +729,7 @@ def charge_parcours(source: Path) -> dict[str, Parcours]:
             )
             for membre in contenu["membres"]
         )
+        chemin_tronc_commun = chemin.parent / TRONC_COMMUN_FILENAME
         resultat[identifiant] = Parcours(
             identifiant=identifiant,
             type_parcours=str(contenu["type"]),
@@ -734,6 +737,7 @@ def charge_parcours(source: Path) -> dict[str, Parcours]:
             question=str(contenu["question"]),
             dossier=chemin.parent,
             resume=str(contenu["resume"]) if "resume" in contenu else None,
+            tronc_commun=(chemin_tronc_commun.read_text(encoding="utf-8") if chemin_tronc_commun.is_file() else None),
             niveau_editorial=str(contenu.get("niveau_editorial", "atelier")),
             membres=membres,
             redirections=tuple(str(redirection) for redirection in contenu.get("redirections", [])),
@@ -2635,12 +2639,18 @@ def page_parcours(
     """Assemble la page autonome d'un cycle ou d'un miroir."""
     membres = membres_parcours(ensemble, par_slug_editorial)
     nature = "épisodes" if ensemble.type_parcours == "cycle" else "scénarios en regard"
+    tronc_commun = (
+        f'<section class="texte tronc-commun">{rend_markdown(ensemble.tronc_commun, decalage=1)[0]}</section>'
+        if ensemble.tronc_commun
+        else ""
+    )
     return f"""<article class="parcours-page">
 <p class="fil"><a href="../index.html">Accueil</a> · <a href="../index.html#parcours">Parcours</a> · <span>{ensemble.libelle_type}</span></p>
 <p class="meta">{ensemble.libelle_type} <span class="badge badge-{ensemble.niveau_editorial}">{LIBELLES_NIVEAU.get(ensemble.niveau_editorial, ensemble.niveau_editorial)}</span></p>
 <h1>{html.escape(ensemble.titre)}</h1>
 <p class="resume">{html.escape(ensemble.resume or ensemble.question)}</p>
 <section class="question-motif"><h2>Question centrale</h2><p class="question">{html.escape(ensemble.question)}</p></section>
+{tronc_commun}
 <section class="selection-motif"><h2>{"Ordre de lecture" if ensemble.type_parcours == "cycle" else "Scénarios en regard"}</h2><p class="compteur">{len(membres)} {nature}</p><div class="grille">{"".join(rendu.carte(uchronie, role_membre_parcours(membre, ensemble)) for membre, uchronie in membres)}</div></section>
 </article>"""
 
