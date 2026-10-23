@@ -268,7 +268,8 @@ Cette formule séduit les paroisses parce qu’elle ne les oblige pas à choisir
 Elle inquiète les princes parce qu’elle peut être invoquée contre l’un comme contre l’autre.
 Le Conseil devient un lieu où la neutralité est moins une vertu abstraite qu’une technique de survie.
 
-En 1589, Henri de Navarre devient roi de France et unit à la Couronne ses droits hérités de Foix.
+En 1589, Henri de Navarre devient roi de France.
+Ses droits hérités de Foix, dont la coseigneurie d’Andorre, restent distincts jusqu’à leur union formelle à la Couronne en 1607.
 Les procureurs redoutent qu’un roi bien plus puissant ne considère leurs clauses comme de simples curiosités médiévales.
 Ils envoient une délégation non pour demander l’indépendance, mais pour faire recopier et confirmer le sceau de 1278.
 
@@ -276,7 +277,7 @@ Henri IV ne souhaite pas ouvrir un conflit alpin sans intérêt.
 Il confirme les usages en échange d’une fidélité formulée à la Couronne et d’une contribution symbolique aux frais de chancellerie.
 La communauté découvre que le droit ancien survit souvent parce qu’il ne paraît pas assez important pour être supprimé.
 
-# VII. 1589-1715 — Le voisin français et la neutralité utile
+# VII. 1607-1715 — Le voisin français et la neutralité utile
 
 Sous les rois de France, le coseigneur laïc devient plus lointain encore, mais ses agents gagnent en capacité administrative.
 Ils demandent des tableaux de population, des listes de bêtes et des garanties sur les passages.
