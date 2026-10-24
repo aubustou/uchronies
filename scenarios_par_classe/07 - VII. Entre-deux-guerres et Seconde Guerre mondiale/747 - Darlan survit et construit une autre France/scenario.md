@@ -32,7 +32,7 @@ militaire de cette coopération ; il ne vaut pas reconnaissance illimitée d'un 
 
 La flotte de Toulon se saborde réellement le 27 novembre 1942. Laborde refuse de rejoindre l'Afrique malgré l'appel de
 Darlan. Cette désobéissance, sa fidélité au maréchal et les possibilités matérielles d'un départ anticipé sont exposées dans
-l'étude du [ministère des Armées consacrée au sabordage](https://www.defense.gouv.fr/de/node/22194). Faire appareiller les
+l'étude de [Tristan Lecoq publiée par l'Ordre de la Libération](https://www.ordredelaliberation.fr/sites/default/files/media/fichers/sabordage%20de%20la%20flotte-tristan%20lecoq.pdf). Faire appareiller les
 bâtiments disponibles exige ici une décision antérieure à l'encerclement du port.
 
 À partir du chapitre suivant, les décisions, les textes de loi et les scènes appartiennent à la branche alternative, sauf
@@ -806,7 +806,7 @@ question qu'il avait toujours différée : par quel droit durable gouverne celui
 
 ## Les institutions et leurs limites
 
-François Darlan, âgé de soixante-treize ans, préside toujours la République de l'Union française. Son mandat court encore ;
+François Darlan, âgé de soixante-douze ans, préside toujours la République de l'Union française. Son mandat court encore ;
 sa reconduction paraît incertaine. Le gouvernement doit composer avec une Assemblée dont plusieurs groupes ont appris à
 transformer le vote budgétaire en contrôle effectif.
 
