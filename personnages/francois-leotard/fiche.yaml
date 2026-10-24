@@ -1,0 +1,11 @@
+schema_version: 1
+slug: francois-leotard
+nom: François Léotard
+fictif: false
+nom_de_tri: Léotard, François
+qualite: Homme politique français, ministre de la Défense de 1993 à 1995
+naissance: '1942-03-26'
+alias: []
+mort: '2023-04-25'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/François_Léotard

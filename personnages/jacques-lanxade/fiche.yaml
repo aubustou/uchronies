@@ -1,0 +1,11 @@
+schema_version: 1
+slug: jacques-lanxade
+nom: Jacques Lanxade
+fictif: false
+nom_de_tri: Lanxade, Jacques
+qualite: Amiral français, chef d’état-major des armées de 1991 à 1995
+naissance: '1934-09-08'
+alias:
+- Amiral Lanxade
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_Lanxade
