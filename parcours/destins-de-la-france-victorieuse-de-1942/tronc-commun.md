@@ -20,7 +20,7 @@ Le Parti social français a traversé la guerre sans dissolution, clandestinité
 
 François de La Rocque forme une coalition avec les modérés, le Parti démocrate populaire et une fraction des radicaux. Son gouvernement est conservateur, national, catholique social, familialiste, étatiste et anticommuniste. Il n’abolit pas le Parlement : il y apprend le compromis. L’exercice du pouvoir légal transforme définitivement le PSF en grande droite républicaine.
 
-La réforme emblématique est le suffrage féminin. Sans ordonnance d’avril 1944, le vieux Sénat l’a encore bloqué. En 1947, une coalition improbable réunit la SFIO, le nouveau courant ouvrier indépendant de Moscou, le PDP et le PSF. La gauche défend l’égalité civique ; les partis catholiques espèrent bénéficier de leurs réseaux sociaux et confessionnels. Les Françaises votent pour la première fois aux législatives de 1950 : la France qui a vaincu Hitler leur accorde ce droit six ans plus tard que la nôtre.
+La réforme emblématique est le suffrage féminin. Sans ordonnance d’avril 1944, le vieux Sénat l’a encore bloqué. En 1947, une coalition improbable réunit la SFIO, le nouveau courant ouvrier indépendant de Moscou, le PDP et le PSF. La gauche défend l’égalité civique ; les partis catholiques espèrent bénéficier de leurs réseaux sociaux et confessionnels. Les Françaises votent pour la première fois aux législatives de 1950, cinq ans après le premier vote féminin de notre histoire.
 
 ## 1950–1954 — Laval organise l’Europe française
 

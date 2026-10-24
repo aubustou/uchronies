@@ -32,7 +32,7 @@ Historiquement, l’offensive de la Sarre demeure limitée. Les unités avancent
 
 Le calendrier reste celui de Hitler. La Pologne tombe, l’Ouest attend et l’état-major allemand peut préparer l’offensive de 1940.
 
-La divergence appartient au scénario 709 et n’est pas rejouée ici. Elle ne donne pas à la France une armée parfaite. En septembre 1939, le gouvernement et le commandement transforment l’avance limitée de la Sarre en offensive générale et acceptent de risquer une bataille avant d’y être contraints.
+La divergence appartient au scénario 709 et n’est pas rejouée ici. Elle ne donne pas à la France une armée parfaite. Elle lui donne un gouvernement et un commandement qui acceptent de risquer une bataille avant d’y être contraints.
 
 En septembre 1939, l’avance en Sarre devient une opération générale. Les pertes sont lourdes, les communications médiocres et les percées moins spectaculaires que ne l’affirment les communiqués.
 
