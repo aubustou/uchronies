@@ -48,7 +48,7 @@ En 1873, Dzierżon est excommunié après avoir soutenu une position proche du v
 
 Dans l’histoire réelle, il demeure encore à Karłowice avant de revenir en 1884 près de son village natal, où il finit ses jours entouré de ruches.
 
-Dans cette histoire-ci, la municipalité de Kreuzburg intervient un an plus tôt.
+Dans cette histoire-ci, la municipalité de Kreuzburg intervient dix ans plus tôt.
 
 # I. 1874 — Le point de divergence — Un bail au bord de la ville
 
