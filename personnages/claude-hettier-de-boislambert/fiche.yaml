@@ -1,0 +1,13 @@
+schema_version: 1
+slug: claude-hettier-de-boislambert
+nom: Claude Hettier de Boislambert
+fictif: false
+nom_de_tri: Hettier de Boislambert, Claude
+qualite: Résistant, compagnon de la Libération et diplomate français
+naissance: '1906-07-26'
+mort: '1986-02-22'
+alias:
+- Boislambert
+- Hettier de Boislambert
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Claude_Hettier_de_Boislambert
