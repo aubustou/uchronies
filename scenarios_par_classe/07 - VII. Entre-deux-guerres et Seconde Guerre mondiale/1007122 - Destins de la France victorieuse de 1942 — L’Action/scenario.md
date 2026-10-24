@@ -16,7 +16,7 @@ Elle possède ses rites, ses lenteurs, ses coalitions introuvables et ses prési
 
 La victoire n’a pas rendu ses institutions vertueuses. Elle leur a donné du temps.
 
-Ce temps a suffi pour que des hommes promis au martyre deviennent ministres, que des hommes promis à l’infamie deviennent notables et que d’autres retrouvent l’anonymat d’une vie qui ne demande aucun monument. Dans les écoles, les portraits de Daladier, Mandel, La Rocque, Laval, Zay, Mendès France et Monnerville forment une succession familière.
+Ce temps a suffi pour que des hommes promis au martyre deviennent ministres, que des hommes promis à l’infamie deviennent notables et que d’autres retrouvent l’anonymat d’une vie qui ne demande aucun monument. Dans les manuels, les photographies de Daladier, Mandel, La Rocque, Laval, Zay, Mendès France et Monnerville forment une succession familière.
 
 De Gaulle appartient aux manuels militaires. Jean Moulin appartient aux annuaires du Conseil d’État et aux souvenirs du ministère de l’Intérieur.
 
@@ -32,7 +32,7 @@ Historiquement, l’offensive de la Sarre demeure limitée. Les unités avancent
 
 Le calendrier reste celui de Hitler. La Pologne tombe, l’Ouest attend et l’état-major allemand peut préparer l’offensive de 1940.
 
-La divergence de 709 ne donne pas à la France une armée parfaite. Elle lui donne un gouvernement et un commandement qui acceptent de risquer une bataille avant d’y être contraints.
+La divergence appartient au scénario 709 et n’est pas rejouée ici. Elle ne donne pas à la France une armée parfaite. En septembre 1939, le gouvernement et le commandement transforment l’avance limitée de la Sarre en offensive générale et acceptent de risquer une bataille avant d’y être contraints.
 
 En septembre 1939, l’avance en Sarre devient une opération générale. Les pertes sont lourdes, les communications médiocres et les percées moins spectaculaires que ne l’affirment les communiqués.
 
@@ -68,7 +68,7 @@ Le danger n’est pas un coup d’État victorieux. Le danger est une exception 
 
 Daladier comprend qu’il peut rester président du Conseil aussi longtemps qu’il invoquera les règlements de paix. Il comprend aussi qu’il deviendrait alors le propriétaire d’une victoire remportée au nom de la République.
 
-Il choisit de provoquer les élections reportées par la guerre. Le scrutin prévu en juin 1942 est décalé à l’automne, le temps de démobiliser une partie des soldats et de rouvrir les circonscriptions proches du front.
+Il choisit de provoquer les élections reportées par la guerre. Le décret-loi de juillet 1939 avait déjà prorogé la Chambre élue en 1936 et fixé son renouvellement au 1er juin 1942. La paix du printemps rend enfin ce calendrier applicable, mais trop tard pour voter en juin. Le scrutin est repoussé à l’automne, le temps de démobiliser une partie des soldats, de réviser les listes et de rouvrir les circonscriptions proches du front.
 
 La première décision de la France victorieuse consiste donc à compter ses voix.
 
@@ -116,17 +116,17 @@ Félix Éboué porte les premières réformes impériales. René Massigli défen
 
 ## Les hommes que la victoire n’a pas jugés
 
-Le nouveau gouvernement refuse une épuration idéologique générale. La République a vaincu ses ennemis extérieurs.
+Le nouveau gouvernement refuse une épuration idéologique générale. La République a vaincu ses ennemis extérieurs ; elle ne dispose d’aucun droit permettant de condamner des citoyens pour les crimes que notre histoire leur fera commettre.
 
 Elle n’a pas connu quatre années de collaboration d’État qui permettraient de tracer une frontière pénale entre fidélité et trahison. Jacques Doriot reste le chef d’un parti fascisant, surveillé mais légal tant qu’il respecte les formes électorales.
 
-Marcel Déat demeure un néosocialiste autoritaire dont les propositions de planification trouvent des lecteurs dans plusieurs ministères. René Bousquet poursuit une carrière préfectorale brillante.
+Marcel Déat demeure un néosocialiste autoritaire dont les propositions de planification trouvent des lecteurs dans plusieurs ministères. René Bousquet, déjà remarqué avant la défaite réelle par une carrière administrative fulgurante, poursuit son ascension dans la préfectorale.
 
 Georges Albertini devient un organisateur anticommuniste plutôt qu’un cadre collaborationniste. Joseph Darnand peut faire valoir ses états de service militaires sans que la Milice existe pour fixer son nom dans l’infamie.
 
 Leur absence de crime futur n’efface pas leurs choix passés. Elle prive simplement la République des preuves que notre histoire a accumulées contre eux.
 
-Mandel fait surveiller leurs réseaux. Il ne peut les condamner pour les fonctions qu’ils n’ont jamais exercées.
+Mandel fait surveiller leurs réseaux, écarte Doriot des commissions de défense et refuse à Darnand tout commandement politique. Il ne peut toutefois les condamner pour les fonctions qu’ils n’ont jamais exercées.
 
 Cette retenue est juridiquement irréprochable. Elle sera moralement inconfortable pendant quarante ans.
 
@@ -134,7 +134,7 @@ Cette retenue est juridiquement irréprochable. Elle sera moralement inconfortab
 
 ## Le cabinet Reynaud
 
-En 1945, Mandel estime achevé le premier règlement de la paix. L’Allemagne fédérale est désarmée, la Ruhr placée sous contrôle européen et les frontières orientales garanties par une coalition où Paris domine.
+En 1945, Mandel estime achevé le premier règlement de la paix. Trois années d’occupation alliée ont remplacé l’administration centrale du Reich par des gouvernements régionaux, puis par une fédération étroitement surveillée. L’Allemagne est désarmée, la Ruhr placée sous contrôle interallié et ses frontières orientales garanties par une coalition où Paris domine sans pouvoir ignorer Londres ni Moscou.
 
 Le président du Conseil a gagné beaucoup d’ennemis et peu d’amis. Il quitte Matignon sans être renversé, ce qui constitue déjà une innovation.
 
@@ -159,6 +159,8 @@ Les délégations législatives de crise sont limitées dans le temps et contrô
 Il nomme le président du Conseil capable de rassembler une majorité et conserve un pouvoir d’arbitrage. Il ne gouverne pas.
 
 La réforme ne crée donc ni Quatrième République ni présidence gaullienne avant l’heure. Elle produit une Troisième République un peu moins capable de se suicider.
+
+Elle ne garantit pas des cabinets de quatre ans. Les ministres démissionnent encore, les coalitions renégocient leurs programmes et des gouvernements de transition expédient parfois les affaires pendant quelques semaines. La différence est que ces crises ne changent plus automatiquement le président du Conseil ni la politique extérieure : pour renverser l’équipe entière, l’opposition doit se compter et accepter d’en répondre.
 
 ## Herriot à l’Élysée
 
@@ -198,7 +200,7 @@ Ses adversaires ont passé quinze ans à le décrire comme un dictateur en atten
 
 ## Un conservatisme social
 
-Le gouvernement est national, catholique social, familialiste, étatiste et fortement anticommuniste. Il n’est pas fasciste.
+Le gouvernement est national, catholique social, familialiste, étatiste et fortement anticommuniste. Il ne supprime ni les élections, ni l’opposition, ni les syndicats ; cela ne rend pas inoffensifs son goût de l’encadrement social, sa police des militants communistes et son courant corporatiste.
 
 Laval conserve les Affaires étrangères. René Belin prend le Travail.
 
@@ -210,7 +212,7 @@ Le cabinet développe les allocations familiales, le logement, l’assurance soc
 
 Chaque concession sociale affaiblit Doriot. Le PPF promet l’énergie nationale, l’autorité et la justice contre les oligarchies.
 
-La Rocque offre une partie de ce programme sans chemise de parti, sans admiration publique pour les dictatures étrangères et avec une majorité sénatoriale à convaincre.
+La Rocque offre une partie de ce programme sans chemise de parti, sans admiration publique pour les dictatures étrangères et avec une majorité sénatoriale à convaincre. Les préfets doivent pourtant rappeler à plusieurs sections du PSF que leur service d’ordre n’est pas une police auxiliaire. La légalisation du mouvement le modère ; elle ne le purifie pas.
 
 ## 1947, le vote des femmes
 
@@ -222,19 +224,21 @@ Les œuvres sociales du PSF touchent déjà des centaines de milliers de famille
 
 La SFIO et le POF défendent l’égalité civique pour des raisons opposées à celles de la droite. La coalition traverse les partis.
 
-SFIO, POF, PDP et PSF imposent finalement la réforme en 1947. Une partie des radicaux et des modérés vote contre.
+SFIO, POF, PDP et PSF imposent finalement la réforme en 1947. Une partie des radicaux et des modérés vote contre, au nom du poids supposé du clergé sur l’électorat féminin et de la crainte de bouleverser les équilibres ruraux.
 
-Le Sénat cède après une bataille de procédure et des garanties sur le maintien du scrutin d’arrondissement. Les Françaises participeront pour la première fois aux législatives de 1950.
+Le Sénat cède après une bataille de procédure et des garanties sur le maintien du scrutin d’arrondissement. Les Françaises votent aux élections municipales de 1948, puis participent pour la première fois aux législatives de 1950.
 
-La victoire contre Hitler n’a donc pas accéléré tous les progrès. Elle a retardé celui-ci de six années par rapport à notre histoire.
+La victoire contre Hitler n’a donc pas accéléré tous les progrès. Pour les élections législatives, elle a retardé celui-ci de cinq années par rapport à notre histoire. L’accès au scrutin ne produit d’ailleurs aucune égalité immédiate : les partis recrutent des électrices bien avant de leur réserver des circonscriptions gagnables.
 
 ## Guy Môquet devient adulte
 
-Dans une prison où l’administration ne prépare aucune liste d’otages pour l’occupant, Guy Môquet purge une détention liée à l’activité communiste interdite. Il est libéré lorsque les poursuites sont réexaminées après la paix.
+Guy Môquet n’est pas mécaniquement replacé dans la prison de notre histoire. Après l’arrestation de son père et l’interdiction du PCF, l’adolescent revient néanmoins à Paris, rejoint les Jeunesses communistes clandestines et distribue en 1940 des tracts qui dénoncent la guerre « impérialiste » au moment même où des soldats français meurent en Sarre.
+
+La police française l’arrête sans intervention allemande. Un tribunal l’acquitte faute de preuves, mais l’administration de guerre le maintient quelques mois en internement sur le fondement des mesures de sûreté prises en 1939. Il est remis à sa famille bien avant la paix, après le recours d’un avocat et l’intervention de parlementaires qui refusent qu’un mineur acquitté demeure détenu.
 
 Il n’a pas de dernière lettre nationale. Il ne devient pas le visage adolescent du sacrifice communiste.
 
-Son père doit expliquer le pacte, la dissolution du parti et la guerre réellement menée contre Hitler. Guy hésite entre le PCF orthodoxe, qui conserve la discipline, et le POF, qui accuse Moscou d’avoir trahi l’antifascisme.
+Son père doit expliquer le pacte, la dissolution du parti et la guerre réellement menée contre Hitler. Guy hésite entre le PCF orthodoxe, qui conserve la discipline, et les réseaux qui formeront le POF, lesquels accusent Moscou d’avoir subordonné l’antifascisme aux intérêts soviétiques.
 
 Il choisit d’abord de travailler. Sa biographie se brouille dans les archives syndicales, les listes d’adhérents et les déménagements de l’après-guerre.
 
@@ -255,6 +259,14 @@ Le PSF, les radicaux, les modérés et le PDP représentent théoriquement 405 s
 Laval n’a pas besoin qu’ils le fassent. Il lui suffit de remplacer, pour chaque texte, les défections d’un groupe par les voix d’un autre.
 
 Il forme le dernier grand gouvernement de sa carrière à soixante-sept ans. La France appelle cela le système Laval.
+
+## Une carte électorale devenue intenable
+
+Le maintien de 618 sièges ne signifie pas que la carte de 1936 puisse être conservée indéfiniment. Les banlieues industrielles ont grandi, des campagnes se sont vidées et vingt sièges d’outre-mer ne suffisent plus à résumer la question impériale.
+
+Laval confie en 1951 le redécoupage à une commission de magistrats, de statisticiens et de représentants des groupes. Les radicaux ruraux et le Sénat limitent le transfert de sièges vers les périphéries urbaines ; le POF et la SFIO dénoncent une égalité du suffrage corrigée par les intérêts des notables.
+
+La loi de 1952 conserve le scrutin d’arrondissement et l’effectif de la Chambre, mais redessine assez de circonscriptions pour rendre possible la majorité de gauche de 1954. Elle institue une révision après chaque recensement. Le compromis ne supprime pas le découpage partisan ; il oblige seulement ses auteurs à le rendre public.
 
 ## L’Europe comme combinaison parlementaire
 
@@ -279,6 +291,8 @@ René Bousquet devient ministre de l’Intérieur après une carrière préfecto
 Ses qualités administratives apparaissent sans l’abîme où notre histoire les a conduites. Marcel Déat reçoit le Travail et les Affaires sociales.
 
 Son néosocialisme autoritaire, son goût du plan et son mépris du vieux parlementarisme n’ont pas disparu. Ils se traduisent par des projets de représentation professionnelle et de rationalisation des syndicats.
+
+Bousquet obtient une coordination nationale des polices et des préfets ; une commission parlementaire lui interdit de rétablir sous un autre nom les internements administratifs de 1939. Déat fait voter des conseils de branche, mais échoue à leur donner le pouvoir de discipliner les syndicats. Les institutions contiennent leurs projets sans changer leur tempérament.
 
 Laval utilise ces hommes parce qu’ils savent administrer et parce qu’ils n’ont commis aucun crime qui permettrait de les exclure. Jean Zay dénonce une République qui confond absence d’occasion et innocence politique.
 
@@ -318,19 +332,21 @@ Gaston Monnerville dirige la transformation de l’Empire. Jean Moulin devient m
 
 ## Le Parti ouvrier français
 
-Le POF est l’institution politique la plus directement née de septembre 1939. Gabriel Péri, Georges Politzer, Danielle Casanova et d’autres communistes n’ont pas été fusillés par un occupant.
+Le POF est l’institution politique la plus directement née de septembre 1939. Il ne surgit pourtant pas tout armé du pacte germano-soviétique.
 
-Ils ont dû répondre au pacte germano-soviétique pendant que des soldats français mouraient contre Hitler. Leur rupture avec Moscou ne se produit ni en un jour ni sans douleur.
+Dans l’histoire réelle, Paul Nizan rompt publiquement avec le PCF dès septembre 1939. Gabriel Péri est accablé par le pacte mais ne quitte pas le parti ; Georges Politzer et Danielle Casanova restent eux aussi dans l’appareil. La branche commence avec ces fidélités, non avec leur réécriture commode.
 
-Certains quittent le parti au nom de l’antifascisme. D’autres espèrent encore corriger sa ligne de l’intérieur.
+Ce qui change est la durée du scandale. Pendant que les soldats français meurent contre Hitler, la direction clandestine qualifie encore la guerre d’impérialiste, Thorez a quitté son unité et l’Armée rouge occupe l’est de la Pologne. Lorsque Moscou se retourne plus tard contre une Allemagne affaiblie, ses adversaires peuvent présenter ce revirement comme un calcul d’État plutôt que comme un retour à l’antifascisme.
 
-Le départ de Thorez devient impossible à recouvrir par le prestige de Stalingrad, qui n’existe pas sous la même forme. Le POF réunit finalement marxistes démocratiques, syndicalistes, anciens communistes et socialistes révolutionnaires.
+Péri tente d’abord de faire corriger la ligne de l’intérieur. Politzer défend encore la discipline contre les exclusions décidées par le gouvernement. La rupture vient lorsque les deux hommes refusent de subordonner l’action des communistes français aux changements de stratégie soviétiques. Des syndicalistes et des élus les suivent ; d’autres, dont Casanova, demeurent plus longtemps fidèles au parti et maintiennent des passerelles avec ses organisations de jeunesse et de femmes.
+
+Pour les élections de 1942, les dissidents adoptent le nom de Parti ouvrier français, emprunté à une tradition socialiste antérieure au congrès de Tours. Le choix leur permet d’affirmer un marxisme français sans prétendre inventer une nouvelle Internationale. Le POF réunit marxistes démocratiques, syndicalistes, anciens communistes et socialistes révolutionnaires.
 
 Il accepte le pluralisme électoral et refuse la direction d’un État étranger. Cette indépendance lui permet d’entrer au gouvernement sans faire croire à une annexion soviétique.
 
-Elle le prive aussi des financements, de la discipline et du mythe dont le PCF aurait disposé après une guerre patriotique. Politzer devient l’un de ses théoriciens.
+Elle le prive aussi des financements, de la discipline et du mythe dont le PCF aurait disposé après une guerre patriotique. Le ministère de l’Intérieur favorise discrètement certains dissidents, ce qui fournit au PCF l’argument commode d’une scission fabriquée par la police. Politzer devient l’un des théoriciens du nouveau parti.
 
-Péri en devient l’une des voix parlementaires. Casanova construit ses organisations féminines dans un pays où le droit de vote vient seulement d’être acquis.
+Péri en devient l’une des voix parlementaires. Casanova construit ses organisations féminines dans un pays où le droit de vote vient seulement d’être acquis, sans cesser de contester ceux qui ont rompu plus tôt qu’elle.
 
 Le parti est puissant, querelleur et incapable de décider s’il veut transformer la République ou la sauver d’elle-même.
 
@@ -482,7 +498,7 @@ Les élections de 1966 donnent 125 sièges au PSF, 115 aux modérés et 70 au PD
 
 Les radicaux obtiennent 100 sièges, la SFIO 95, le POF 75, le PCF huit, le PPF dix et les divers 20. Charles Vallin succède à La Rocque comme chef de la droite sociale.
 
-Sa mort historique dans l’Algérie violente de l’après-guerre n’a pas eu lieu. Il a passé vingt ans à transformer les militants du PSF en élus municipaux, parlementaires et cadres de la Communauté.
+Dans notre histoire, Vallin rompt avec Vichy, rejoint la France libre puis meurt à Alger en 1948 des suites d’un attentat politique. Ici, ni cette rupture ni cette installation algérienne n’ont lieu : député d’un PSF demeuré légal, il passe vingt ans à transformer ses militants en élus municipaux, parlementaires et cadres de la Communauté.
 
 Pour un électeur de vingt ans, le 6 février 1934 appartient aux manuels. Le PSF est le parti de son père.
 
@@ -694,6 +710,8 @@ La France est la première puissance politique de l’Europe continentale, mais 
 
 Son économie s’est modernisée sans reconstruction totale, par plans successifs, commandes militaires et intégration du Rhin. L’Allemagne fédérale est riche, démocratique et de moins en moins disposée à accepter les limites fixées après 1942.
 
+L’État social est un empilement plutôt qu’un programme de Libération : assurances élargies par la gauche, politique familiale du PSF, retraites négociées branche par branche et services publics développés par Zay. Il protège moins uniformément que le modèle né du CNR dans notre histoire. Les cadres des grandes entreprises et de l’administration y gagnent davantage que les ouvriers précaires, les travailleurs agricoles et les habitants des États associés.
+
 Le Royaume-Uni reste une puissance maritime et financière plus autonome qu’il ne l’aurait été après six années de guerre. Les États-Unis dominent l’économie mondiale sans avoir organisé seuls l’Occident.
 
 L’Union soviétique est intacte, armée et moins légitime, privée du récit de la Grande Guerre patriotique et de satellites jusqu’au centre de l’Europe. La Communauté française réunit des États souverains associés par la monnaie, la défense, les universités, les investissements et des bases négociées.
@@ -703,6 +721,10 @@ Elle a évité certaines guerres de rupture. Elle a prolongé certaines dépenda
 La République reste fondée sur une Chambre de 618 députés et un Sénat de 300 membres. Le président est élu pour sept ans par les deux Chambres réunies.
 
 Il arbitre. Le président du Conseil gouverne avec une majorité explicite et ne peut être renversé que par un vote de défiance.
+
+Les Françaises votent depuis les municipales de 1948 et les législatives de 1950. Elles structurent les réseaux sociaux de l’URS, de la Démocratie populaire, des socialistes et du POF, mais les états-majors restent très masculins et le Sénat plus encore. La citoyenneté a été accordée par calcul autant que par principe ; l’égalité professionnelle a progressé plus lentement.
+
+L’armée associe conscription, noyau professionnel et force nucléaire nationale. Elle dispose de bases négociées dans plusieurs États de la Communauté et d’états-majors intégrés au système continental. Son prestige vient de 1942, non d’une Libération ou de guerres coloniales fondatrices ; le contrôle civil n’est donc pas contesté par une armée prétendant avoir sauvé seule la nation. En revanche, le coût de la dissuasion et des garnisons extérieures pèse sur chaque budget.
 
 Les familles politiques de 1985 portent encore la trace de 1939. Le Parti radical est plus petit, mais demeure la charnière des coalitions.
 

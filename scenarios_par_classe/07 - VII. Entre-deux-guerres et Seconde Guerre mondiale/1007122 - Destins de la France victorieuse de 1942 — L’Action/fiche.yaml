@@ -3,9 +3,10 @@ numero: '1007122'
 slug: destins-de-la-france-victorieuse-de-1942-laction
 titre: Destins de la France victorieuse de 1942 — L’Action
 resume: >-
-  Sans Vichy, France libre ni Résistance, Mandel, Laval, Zay et La Rocque
-  structurent une politique française où les vies de Jean Moulin, Guy Môquet ou
-  Pierre Georges redeviennent moins légendaires.
+  La victoire conduit aux urnes plutôt qu’à un régime neuf : Mandel restitue
+  l’exception, La Rocque installe une droite de masse, Laval organise l’Europe
+  et Zay modernise, tandis que Moulin, Môquet et Pierre Georges échappent aux
+  mythes nés de l’Occupation.
 date_divergence: '1939-09'
 precision_date: mois
 source_idee:
@@ -25,11 +26,16 @@ notes_conception: |-
   Ce tableau est le plus politique du cycle, mais ne doit pas devenir une chronique exhaustive d’une Troisième République prolongée. Le quatuor Mandel–Laval–Zay–La Rocque structure l’après-guerre : État républicain autoritaire, arrangement continental, réformisme modernisateur et droite de masse électorale.
 
   Le récit ne doit pas blanchir la crise communiste de 1939 ; la victoire française la rend au contraire plus difficile à éluder. Albertini et Foccart forment un miroir utile, de même que Guingouin et Guy Môquet rappellent que la vie sauvée peut redevenir ordinaire au lieu de devenir héroïque.
+lieux_divergence:
+- nom: Sarrebruck, Allemagne
+  latitude: 49.2401
+  longitude: 6.9969
 publication:
   format: scenario
   statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-10-24'
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
@@ -53,6 +59,12 @@ entites:
   - Pierre Georges
   - Guy Môquet
   - Georges Albertini
+  organisations:
+  - Chambre des députés
+  - Sénat
+  - Parti social français
+  - Parti ouvrier français
+  - Communauté française
 relations:
   variantes: []
   scenarios_apparentes: []
