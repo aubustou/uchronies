@@ -1,9 +1,10 @@
 # Protocole de l’expérience
 
-Trente et une des trente-trois branches partent de la France du 10 mai 1774 :
-mêmes institutions, même dette, mêmes tensions sociales, mêmes rapports de
-puissance et mêmes personnes disponibles. Dans ces branches, une seule variable
-change : le souverain, son tempérament ou sa philosophie du gouvernement.
+Toutes les branches conservent Louis XVI comme souverain. Trente et une des
+trente-deux expériences partent de la France du 10 mai 1774 : mêmes institutions,
+même dette, mêmes tensions sociales, mêmes rapports de puissance et mêmes
+personnes disponibles. Dans ces branches, une seule variable change : le
+tempérament du roi ou sa philosophie du gouvernement.
 
 ## Ce que la greffe ne transporte pas
 
@@ -14,13 +15,11 @@ change : le souverain, son tempérament ou sa philosophie du gouvernement.
 - Une réputation posthume ne vaut pas diagnostic psychologique : chaque portrait
   historique doit rester une hypothèse de travail explicite.
 
-Deux branches servent de témoins hors protocole. Celle où Charles-Philippe devient
-réellement roi diverge en 1754 et montre tout ce qui change lorsque la personne,
-la généalogie et le mariage varient ensemble. Celle qui transpose le destin de
-Charles VI diverge en 1788 : elle ne greffe pas un tempérament, mais une trajectoire
-médicale qui oblige à gouverner sans souverain permanent. Ces deux exceptions
-conservent leur date propre et ne sont pas confondues avec la comparaison stricte
-des trente et une manières de gouverner.
+Une branche témoin déroge au point de départ commun : celle qui transpose le
+destin de Charles VI diverge en 1788. Elle ne greffe pas un tempérament, mais une
+trajectoire médicale qui oblige à gouverner sans souverain permanent. Elle conserve
+Louis XVI sur le trône, mais n’est pas confondue avec la comparaison stricte des
+trente et une manières de gouverner.
 
 # Borne commune — 1815
 
@@ -29,7 +28,7 @@ porter sur la monarchie, une révolution différente, un régime de remplacement
 l’ordre européen issu des guerres, mais il ne raconte ni héritiers lointains, ni
 XIXe siècle ultérieur, ni conséquences contemporaines.
 
-Cette borne oblige à comparer les trente-trois expériences sur une durée commune :
+Cette borne oblige à comparer les trente-deux expériences sur une durée commune :
 quarante et une années suffisent pour mesurer la réforme des finances, la guerre
 d’Amérique, l’épreuve de 1789, la transformation ou l’effondrement de la monarchie
 et la place de la France dans l’Europe de 1815.

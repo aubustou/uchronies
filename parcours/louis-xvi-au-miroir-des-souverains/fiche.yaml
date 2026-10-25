@@ -5,15 +5,11 @@ question: >-
   La forme prise par la Révolution française dépendait-elle du caractère de Louis
   XVI, ou des contradictions qu’aucun souverain n’aurait pu résoudre ?
 resume: >-
-  Trente-trois expériences conservent la France de 1774 et ne changent que le
-  souverain, son tempérament ou sa philosophie du pouvoir, afin de comparer leurs
+  Trente-deux expériences conservent Louis XVI sur le trône et font varier son
+  tempérament, sa philosophie du pouvoir ou ses capacités, afin de comparer leurs
   effets jusqu’en 1815 au plus tard.
 niveau_editorial: atelier
 membres:
-  - scenario: charles-x-monte-sur-le-trone-des-1774
-    role: >-
-      La branche témoin remplace physiquement Louis XVI par le jeune
-      Charles-Philippe et modifie aussi la famille royale.
   - scenario: louis-xvi-possede-le-caractere-de-charles-x
     role: >-
       Le tempérament du comte d’Artois est isolé de sa biographie et greffé sur la
