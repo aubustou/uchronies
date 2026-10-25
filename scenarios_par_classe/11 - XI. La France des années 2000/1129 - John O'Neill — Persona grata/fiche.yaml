@@ -9,6 +9,9 @@ resume: >-
 date_divergence: "2001-01"
 precision_date: mois
 lieux_divergence:
+  - nom: "Sanaa, Yémen"
+    latitude: 15.3694
+    longitude: 44.1910
   - nom: "Aden, Yémen"
     latitude: 12.7855
     longitude: 45.0187
