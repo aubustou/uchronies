@@ -1,0 +1,52 @@
+schema_version: 2
+numero: "394"
+slug: le-roi-citoyen-avant-l-heure
+titre: Le Roi-Citoyen avant l’heure
+resume: >-
+  Pragmatique et proche des élites économiques comme Louis-Philippe, Louis XVI
+  accepte tôt de limiter certaines prérogatives afin de sauver sa dynastie et de
+  stabiliser le crédit de la monarchie.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, Louis XVI monte sur le trône de France avec le tempérament
+  pragmatique, prudent, manœuvrier et sensible aux intérêts de la bourgeoisie qui
+  caractérisera Louis-Philippe Ier. Il privilégie d’emblée les relations avec les
+  élites économiques et administratives, recherche des compromis institutionnels
+  avec les représentants de la société et accepte de limiter certaines
+  prérogatives royales pour préserver durablement la dynastie et son propre
+  pouvoir.
+notes_conception: |-
+  Louis XVI reçoit un tempérament, non les leçons que Louis-Philippe tirera de la
+  Révolution, de l’exil et de 1830. Il peut néanmoins concevoir avant 1789 une
+  monarchie constitutionnelle où le roi conserve une influence personnelle
+  considérable.
+
+  Un compromis avec propriétaires, négociants et contribuables aisés ne résout
+  pas la question sociale. La branche doit donc suivre jusqu’en 1815 les tensions
+  rurales et urbaines que l’intégration politique de la bourgeoisie laisse
+  intactes.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - economique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

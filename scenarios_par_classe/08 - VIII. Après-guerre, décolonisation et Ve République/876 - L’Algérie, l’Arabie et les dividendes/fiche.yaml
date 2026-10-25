@@ -1,0 +1,63 @@
+schema_version: 2
+numero: "876"
+slug: l-algerie-l-arabie-et-les-dividendes
+titre: L’Algérie, l’Arabie et les dividendes
+resume: >-
+  En 1956, des réserves sahariennes hors normes poussent la France et les
+  indépendantistes algériens à négocier une société énergétique commune dont
+  l’Algérie contrôle le capital et dont un fonds français conserve une part des
+  bénéfices.
+date_divergence: "1956"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1956, les prospections françaises menées dans le Sahara algérien révèlent
+  que les champs pétroliers de Hassi Messaoud et d’Edjeleh ainsi que les réserves
+  gazières de Hassi R’Mel appartiennent à un ensemble d’hydrocarbures beaucoup
+  plus vaste que dans l’histoire réelle, rivalisant avec les plus importantes
+  réserves mondiales. Confronté à la guerre d’Algérie, le gouvernement français
+  engage rapidement des négociations sur un partage durable des revenus
+  énergétiques avec les représentants de l’indépendance algérienne. Un accord
+  franco-algérien institue une société commune, majoritairement détenue par
+  l’Algérie indépendante mais assurant à un fonds souverain français une
+  participation permanente et substantielle aux bénéfices des infrastructures
+  et concessions pétrolières.
+notes_conception: |-
+  Les découvertes sahariennes de 1956 sont historiques et ont effectivement
+  modifié les enjeux économiques de la guerre d’Algérie. La divergence augmente
+  leur ampleur et fait d’un partage de la rente un objet central des négociations.
+
+  Ne pas supposer qu’une richesse financière justifie ou impose la perpétuation
+  de la domination coloniale. Le compromis doit demeurer politiquement acceptable
+  pour les deux États : la souveraineté algérienne sur les ressources, la durée
+  des concessions, la propriété des infrastructures, la formation des cadres et
+  les révisions possibles de l’accord font l’objet de conflits récurrents.
+
+  La France devient un État rentier grâce à des capitaux investis dans une
+  Algérie indépendante elle-même extraordinairement riche. Examiner si cette
+  interdépendance apaise la décolonisation, la rend plus âpre ou déplace seulement
+  les rapports de puissance du terrain militaire vers les contrats et les prix.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - economique
+    - politique
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Fonder une relation franco-algérienne postcoloniale sur une rente partagée dont
+  l’asymétrie contractuelle reste aussi décisive que l’abondance géologique.

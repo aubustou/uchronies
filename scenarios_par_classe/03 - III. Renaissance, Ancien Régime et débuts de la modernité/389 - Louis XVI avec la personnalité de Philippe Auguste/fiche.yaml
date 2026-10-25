@@ -1,0 +1,50 @@
+schema_version: 2
+numero: "389"
+slug: louis-xvi-avec-la-personnalite-de-philippe-auguste
+titre: Louis XVI avec la personnalité de Philippe Auguste
+resume: >-
+  Patient et pragmatique comme Philippe Auguste, Louis XVI s’appuie sur les
+  villes, les négociants et les administrateurs provinciaux pour isoler les corps
+  privilégiés et renforcer la monarchie.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, Louis XVI hérite du royaume de France avec le tempérament
+  patient, méfiant, énergique et pragmatique de Philippe II Auguste, qui avait
+  considérablement étendu le domaine royal et renforcé l’administration
+  monarchique en s’appuyant sur les villes et les officiers du roi. Face aux
+  résistances des corps privilégiés et à la crise financière du XVIIIe siècle,
+  il consolide son autorité par des alliances avec les villes, les administrateurs
+  et les groupes sociaux capables de contrebalancer la noblesse et les parlements.
+notes_conception: |-
+  Ne pas réinventer les baillis du XIIe siècle. Il faut transposer une manière de
+  construire les rapports de force : exploiter les divisions adverses, soutenir
+  les élites urbaines et créer des relais provinciaux dépendants de la couronne.
+
+  Des assemblées locales peuvent être encouragées non pour démocratiser la
+  France, mais pour réduire le poids des aristocraties traditionnelles. Elles
+  risquent ensuite de former les cadres et la légitimité d’une véritable demande
+  de partage du pouvoir.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - economique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

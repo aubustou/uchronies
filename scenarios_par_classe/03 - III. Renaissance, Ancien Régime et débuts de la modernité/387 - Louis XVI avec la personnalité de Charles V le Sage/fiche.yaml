@@ -1,0 +1,52 @@
+schema_version: 2
+numero: "387"
+slug: louis-xvi-avec-la-personnalite-de-charles-v-le-sage
+titre: Louis XVI avec la personnalité de Charles V le Sage
+resume: >-
+  La prudence méthodique de Charles V pousse Louis XVI à conserver les bons
+  ministres, maîtriser ses finances et conduire sur quinze ans une réforme
+  administrative capable de neutraliser les oppositions.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI monte sur le trône de France avec le
+  tempérament méthodique, prudent, instruit et politiquement calculateur de
+  Charles V le Sage, qui avait restauré l’autorité monarchique après les désastres
+  du début de la guerre de Cent Ans. Face aux difficultés financières et
+  institutionnelles du XVIIIe siècle, il organise méthodiquement son gouvernement,
+  s’entoure de spécialistes compétents et poursuit une politique de réforme
+  administrative à long terme, plutôt que de multiplier les changements de
+  ministres et les décisions contradictoires.
+notes_conception: |-
+  La force de Charles V réside moins dans le spectacle que dans la sélection des
+  conseillers, la diplomatie, la gestion financière et la patience stratégique.
+  Turgot peut être maintenu, mais intégré à une stratégie politique qui étale et
+  protège ses réformes.
+
+  Une monarchie administrative très efficace n’est pas nécessairement plus
+  libre. Explorer la possibilité que la Révolution soit contenue par un État
+  capable d’anticiper les coalitions, de contourner les blocages et de réduire
+  l’espace de la représentation politique.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - institutionnelle
+    - economique
+    - politique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

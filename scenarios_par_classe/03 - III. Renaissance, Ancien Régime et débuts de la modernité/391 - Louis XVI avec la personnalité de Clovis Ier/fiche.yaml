@@ -1,0 +1,52 @@
+schema_version: 2
+numero: "391"
+slug: louis-xvi-avec-la-personnalite-de-clovis-ier
+titre: Louis XVI avec la personnalité de Clovis Ier
+resume: >-
+  Le Clovis des chroniques donne à Louis XVI un tempérament guerrier, opportuniste
+  et personnellement autoritaire qui traite les États généraux, l’armée et les
+  factions comme des instruments de fidélité au souverain.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI devient roi de France avec un
+  tempérament guerrier, ambitieux, opportuniste et personnellement autoritaire
+  inspiré de celui que les chroniques médiévales attribuent à Clovis Ier. À la
+  tête de la monarchie du XVIIIe siècle, il privilégie les fidélités personnelles,
+  l’affirmation militaire de son autorité et l’exploitation des rivalités entre
+  les puissances du royaume, plutôt que les compromis institutionnels et les
+  arbitrages prudents.
+notes_conception: |-
+  Notre connaissance de Clovis repose largement sur des sources tardives et
+  orientées. La greffe porte explicitement sur le Clovis des chroniques, non sur
+  une psychologie historique prétendument certaine.
+
+  Ce roi s’attache personnellement les commandants, divise la noblesse, exige des
+  serments et peut considérer les États généraux comme une assemblée
+  d’acclamation. Sa présence auprès des troupes pendant une émeute peut empêcher
+  la Bastille ou transformer immédiatement la crise en guerre civile, selon la
+  réaction d’officiers partagés entre fidélité et défense des institutions.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - militaire
+    - institutionnelle
+  tonalites:
+    - epique
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

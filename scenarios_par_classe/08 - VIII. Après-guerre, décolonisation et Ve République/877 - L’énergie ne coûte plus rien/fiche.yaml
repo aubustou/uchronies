@@ -1,0 +1,62 @@
+schema_version: 2
+numero: "877"
+slug: l-energie-ne-coute-plus-rien
+titre: L’énergie ne coûte plus rien
+resume: >-
+  En 1973, une équipe du CEA obtient à Cadarache une fusion contrôlée à bilan
+  énergétique positif et rapidement industrialisable ; la France conserve les
+  brevets essentiels et devient le fournisseur énergétique du monde.
+date_divergence: "1973"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1973, alors que le premier choc pétrolier menace les économies
+  industrialisées, une équipe du Commissariat à l’énergie atomique travaillant à
+  Cadarache, dans les Bouches-du-Rhône, réalise une percée scientifique permettant
+  de produire de l’électricité par fusion nucléaire contrôlée avec un bilan
+  énergétique nettement positif. Le procédé se révèle rapidement industrialisable
+  à très faible coût grâce à un dispositif de confinement inédit. L’État français
+  conserve la propriété industrielle des éléments essentiels de cette
+  technologie et construit un vaste parc énergétique national tout en exportant
+  ses équipements sous licence.
+notes_conception: |-
+  L’enrichissement provient d’une avance technologique et non d’une ressource
+  naturelle. La France devient fournisseur de systèmes énergétiques, développe
+  des industries électro-intensives et réduit radicalement ses coûts de
+  production au moment où ses voisins subissent le choc pétrolier.
+
+  L’électricité presque gratuite ne rend ni les réseaux, ni les matières, ni la
+  construction des centrales gratuits. Décrire les goulets d’étranglement
+  industriels, les délais de déploiement, les risques de sûreté et les usages qui
+  absorbent rapidement l’abondance nouvelle.
+
+  La rente ne doit pas être éternelle. Brevets, espionnage, concurrence,
+  diffusion des connaissances et apparition d’autres procédés finissent par
+  affaiblir le monopole. L’uchronie porte sur une occasion extraordinaire
+  d’accumulation de capital national et sur les choix politiques qui déterminent
+  ce que la France en fait.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - economique
+    - politique
+    - infrastructurelle
+  tonalites:
+    - optimiste
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Traiter la fusion précoce comme une fenêtre de rente technologique temporaire,
+  et non comme l’abolition magique de toutes les raretés.

@@ -1,0 +1,51 @@
+schema_version: 2
+numero: "100309"
+slug: le-roi-constitutionnel-par-interet
+titre: Le roi constitutionnel par intérêt
+resume: >-
+  Pragmatique comme Guillaume III d’Orange, Louis XVI échange une limitation
+  durable de l’absolutisme contre le consentement fiscal, le crédit public et la
+  continuité de sa dynastie.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, Louis XVI monte sur le trône de France avec la personnalité
+  pragmatique, diplomatique, résolue et capable de négocier avec des institutions
+  représentatives de Guillaume III d’Orange. Face à l’endettement croissant du
+  royaume, il recherche volontairement un accord durable avec une représentation
+  nationale afin de garantir les recettes fiscales, la stabilité financière et
+  la continuité de la dynastie.
+notes_conception: |-
+  Guillaume III accepte un cadre constitutionnel tout en conservant d’importants
+  pouvoirs et des ambitions militaires. Il ne s’agit donc ni d’un démocrate ni
+  d’un Louis-Philippe avancé dans le temps, mais d’un négociateur de la puissance
+  publique.
+
+  La dette garantie par les représentants des contribuables gagne en crédibilité ;
+  ceux-ci acquièrent en retour un droit durable sur l’impôt et le gouvernement.
+  Le salut financier de la monarchie devient indissociable de la limitation
+  politique du roi.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - institutionnelle
+    - economique
+    - politique
+  tonalites:
+    - optimiste
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,50 @@
+schema_version: 2
+numero: "100307"
+slug: l-empereur-lettre
+titre: L’empereur lettré
+resume: >-
+  Avec la méthode de Kangxi, Louis XVI oppose aux offices vénaux un recrutement
+  fondé sur les connaissances, les enquêtes provinciales et la supervision
+  savante de l’administration.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, Louis XVI accède au trône de France avec la personnalité
+  érudite, méthodique, laborieuse et attachée à la sélection d’administrateurs
+  instruits de l’empereur Kangxi. Dans un royaume où de nombreux offices
+  administratifs et judiciaires sont vénaux, il développe des procédures de
+  recrutement fondées sur les connaissances et la compétence, tout en favorisant
+  les enquêtes provinciales, l’instruction savante et la supervision personnelle
+  de son administration.
+notes_conception: |-
+  Ne pas copier les examens impériaux chinois. Le problème français est celui de
+  charges qui constituent à la fois des fonctions publiques, des patrimoines
+  privés, des sources de crédit et le socle politique des parlements.
+
+  Le remplacement progressif de la vénalité par le mérite peut améliorer l’État
+  et provoquer simultanément une crise financière, judiciaire et politique avec
+  les propriétaires d’offices. Le savoir administratif devient une nouvelle
+  forme de privilège.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - institutionnelle
+    - culturelle
+    - politique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

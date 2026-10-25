@@ -1,0 +1,60 @@
+schema_version: 2
+numero: "1541"
+slug: le-miracle-de-reims
+titre: Le miracle de Reims
+resume: >-
+  En 987, une cavité apparue sous la cathédrale de Reims produit sans s’épuiser
+  or, argent et pierres précieuses, mais ne s’ouvre qu’à l’autorité souveraine de
+  la France, quel que soit le régime qui prétend l’incarner.
+date_divergence: "987"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 987, l’année du couronnement d’Hugues Capet à Noyon comme roi des Francs, un
+  phénomène surnaturel se manifeste sous la cathédrale de Reims, au cœur du
+  royaume de Francie occidentale. Une cavité souterraine produit chaque année,
+  sans épuisement apparent, des quantités considérables d’or, d’argent et de
+  pierres précieuses, accessibles uniquement aux personnes investies de
+  l’autorité souveraine. Le phénomène reconnaît les pouvoirs successifs qui
+  gouvernent la France, quelles que soient leurs dynasties, et procure pendant
+  les siècles suivants à l’État une source de richesse indépendante de l’impôt.
+notes_conception: |-
+  La divergence est volontairement fantastique. Elle supprime l’épuisement du
+  gisement et le problème immédiat du financement, mais elle ne supprime ni la
+  rareté physique, ni l’économie, ni la politique.
+
+  Que vaut l’or lorsque les souverains français en possèdent des quantités
+  démesurées ? La monarchie doit limiter ses émissions ou voir son métal perdre sa
+  valeur. Le véritable trésor devient alors le miracle lui-même, son contrôle et
+  la certitude de sa production future. L’Église doit interpréter une
+  manifestation surnaturelle qui enrichit un royaume particulier.
+
+  Le cœur du scénario est la définition de l’autorité reconnue par la cavité.
+  Qui peut y accéder pendant une minorité royale, une invasion ou une guerre
+  civile ? Une République hérite-t-elle d’un miracle découvert sous les
+  Capétiens ? Le phénomène choisit-il la légalité, la légitimité, la possession
+  de Reims ou la capacité effective à gouverner la France ?
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: europeenne
+  dominantes:
+    - economique
+    - politique
+    - religieuse
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Transformer une mine miraculeuse en arbitre surnaturel de la souveraineté
+  française, dont chaque changement de régime doit obtenir la reconnaissance.
