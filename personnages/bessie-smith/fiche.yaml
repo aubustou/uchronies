@@ -1,0 +1,12 @@
+schema_version: 1
+slug: bessie-smith
+nom: Bessie Smith
+fictif: false
+nom_de_tri: Smith, Bessie
+qualite: Chanteuse afro-américaine de blues, artiste de Columbia
+alias:
+- Elizabeth Smith
+naissance: '1894-04-15'
+mort: '1937-09-26'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bessie_Smith

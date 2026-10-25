@@ -1,0 +1,10 @@
+schema_version: 1
+slug: ethel-waters
+nom: Ethel Waters
+fictif: false
+nom_de_tri: Waters, Ethel
+qualite: Chanteuse et actrice afro-américaine, interprète majeure de Black Swan
+naissance: '1896-10-31'
+mort: '1977-09-01'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ethel_Waters

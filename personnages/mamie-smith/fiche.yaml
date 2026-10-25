@@ -1,0 +1,11 @@
+schema_version: 1
+slug: mamie-smith
+nom: Mamie Smith
+fictif: false
+nom_de_tri: Smith, Mamie
+qualite: Chanteuse afro-américaine de blues et de vaudeville
+alias:
+- Mamie Robinson
+mort: '1946'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mamie_Smith
