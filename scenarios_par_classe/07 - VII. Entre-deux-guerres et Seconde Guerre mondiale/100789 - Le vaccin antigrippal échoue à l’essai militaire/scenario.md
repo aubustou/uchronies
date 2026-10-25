@@ -34,10 +34,10 @@ Francis travaille sur la distinction des virus grippaux et dirige l'épidémiolo
 Michigan. Salk, médecin formé à New York, rejoint son équipe avant la divergence. Leur coopération sur un
 vaccin inactivé appartient au socle réel de ce récit.
 
-Dans l'histoire effective, les essais de 1943 donnent des résultats favorables ; l'usage militaire est
-autorisé en 1945. Le présent scénario inverse cette issue expérimentale, sans avancer en 1943 les
-transformations antigéniques observées en 1947. L'échec ultérieur de certaines formulations face à des
-virus différents reste un problème distinct.
+Dans l'histoire effective, les essais de 1943 donnent des résultats favorables ; le vaccin inactivé est
+homologué pour les civils en 1945. Le présent scénario inverse cette issue expérimentale, sans avancer en
+1943 les transformations antigéniques observées en 1947. L'échec ultérieur de certaines formulations face
+à des virus différents reste un problème distinct.
 
 Après le chapitre du basculement, les décisions, dates de campagnes et scènes particulières décrivent la
 branche alternative. Les personnes fictives sont signalées à leur première apparition. Aucun compte rendu
@@ -46,13 +46,15 @@ inventé ni aucune parole reconstituée ne vaut citation d'archive.
 ## Appuis documentaires et limites
 
 Les repères sur les essais antigrippaux et le problème antigénique de 1947 s'appuient sur l'[étude
-historique publiée par les CDC](https://wwwnc.cdc.gov/eid/article/12/1/05-1013_article). Le parcours
-professionnel de Salk est recoupé avec la [notice de son
+historique publiée par les CDC](https://wwwnc.cdc.gov/eid/article/12/1/05-1013_article). L'homologation
+civile de 1945 est recensée dans leur [chronologie historique de la
+grippe](https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/pandemic-timeline-1930-and-beyond.htm).
+Le parcours professionnel de Salk est recoupé avec la [notice de son
 institut](https://www.salk.edu/about/history-of-salk/jonas-salk/), et l'échelle de l'essai réel avec les
 [documents du Michigan](https://sph.umich.edu/polio/).
 
 La voie indépendante de Lépine est documentée par l'[Institut
-Pasteur](https://www.pasteur.fr/fr/institut-pasteur/notre-histoire/pierre-lepine-explorateur-virus?language=fr).
+Pasteur](https://www.pasteur.fr/fr/nous-connaitre/pierre-lepine-lexplorateur-de-virus).
 La culture du poliovirus renvoie aux [travaux récompensés en
 1954](https://www.nobelprize.org/prizes/medicine/1954/summary/). La coopération autour de Sabin est
 décrite dans l'[histoire vaccinale de

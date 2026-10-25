@@ -2,7 +2,8 @@
 
 ## Grippe et point de divergence
 
-- Edwin D. Kilbourne, [Influenza Pandemic Periodicity, Virus Recycling, and the Art of Risk Assessment](https://wwwnc.cdc.gov/eid/article/12/1/05-1013_article), Emerging Infectious Diseases, 12(1), 2006. Repères sur les essais favorables de 1943, l’autorisation militaire de 1945 et la rupture antigénique de 1947 ; celle-ci ne doit pas être avancée pour expliquer l’échec fictif.
+- Walter R. Dowdle, [Influenza Pandemic Periodicity, Virus Recycling, and the Art of Risk Assessment](https://wwwnc.cdc.gov/eid/article/12/1/05-1013_article), Emerging Infectious Diseases, 12(1), 2006. Repères sur les essais favorables de 1943 et la rupture antigénique de 1947 ; celle-ci ne doit pas être avancée pour expliquer l’échec fictif.
+- Centers for Disease Control and Prevention, [Influenza Historic Timeline 1930 and Beyond](https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/pandemic-timeline-1930-and-beyond.htm). Homologation du vaccin antigrippal inactivé pour les civils en 1945.
 - Salk Institute, [About Jonas Salk](https://www.salk.edu/about/history-of-salk/jonas-salk/). Formation auprès de Francis au Michigan et arrivée à Pittsburgh en 1947.
 - GeoNames, [Ann Arbor, Michigan](https://www.geonames.org/search.html?country=US&q=Ann+Arbor). Point représentatif retenu : 42,2776° N, 83,7409° O. Le scénario situe la scène dans les locaux de l’équipe de Francis sans identifier un bâtiment ; aucune adresse historique précise n’est affirmée.
 
