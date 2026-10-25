@@ -561,7 +561,7 @@ Dans la branche, Waters bénéficie d'une place particulièrement visible dans l
 Elle n'a pas créé seule le marché ; ses enregistrements ont fourni la première preuve durable et répétée qui ait franchi plusieurs circuits après le refus d'Okeh.
 
 Mamie Smith reste associée à une occasion perdue.
-Sa mort, le 16 août 1946, est conservée comme jalon biographique historique ; ses conditions matérielles exactes dans cette autre carrière ne sont pas simplement copiées du réel.
+Sa mort, en 1946, est conservée comme jalon biographique historique ; ses conditions matérielles exactes dans cette autre carrière ne sont pas simplement copiées du réel.
 
 ## Bradford cherche un commencement
 
