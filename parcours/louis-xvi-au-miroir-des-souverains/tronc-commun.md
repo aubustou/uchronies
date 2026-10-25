@@ -1,9 +1,9 @@
 # Protocole de l’expérience
 
-Toutes les branches partent de la France du 10 mai 1774 : mêmes institutions,
-même dette, mêmes tensions sociales, mêmes rapports de puissance et mêmes
-personnes disponibles. Une seule variable change : le souverain, son tempérament
-ou sa philosophie du gouvernement.
+Trente et une des trente-trois branches partent de la France du 10 mai 1774 :
+mêmes institutions, même dette, mêmes tensions sociales, mêmes rapports de
+puissance et mêmes personnes disponibles. Dans ces branches, une seule variable
+change : le souverain, son tempérament ou sa philosophie du gouvernement.
 
 ## Ce que la greffe ne transporte pas
 
@@ -14,9 +14,13 @@ ou sa philosophie du gouvernement.
 - Une réputation posthume ne vaut pas diagnostic psychologique : chaque portrait
   historique doit rester une hypothèse de travail explicite.
 
-La première branche, où Charles-Philippe devient réellement roi, sert de témoin :
-elle montre tout ce qui change lorsque la personne, la généalogie et le mariage
-varient ensemble. Les autres isolent autant que possible une manière de gouverner.
+Deux branches servent de témoins hors protocole. Celle où Charles-Philippe devient
+réellement roi diverge en 1754 et montre tout ce qui change lorsque la personne,
+la généalogie et le mariage varient ensemble. Celle qui transpose le destin de
+Charles VI diverge en 1788 : elle ne greffe pas un tempérament, mais une trajectoire
+médicale qui oblige à gouverner sans souverain permanent. Ces deux exceptions
+conservent leur date propre et ne sont pas confondues avec la comparaison stricte
+des trente et une manières de gouverner.
 
 # Borne commune — 1815
 
