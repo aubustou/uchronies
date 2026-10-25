@@ -1,0 +1,14 @@
+schema_version: 1
+slug: thomas-francis
+nom: Thomas Francis
+fictif: false
+qualite: Épidémiologiste américain, directeur des essais vaccinaux de la grippe et
+  de la poliomyélite
+naissance: '1900'
+mort: '1969'
+alias:
+- Thomas Francis Jr.
+- Francis
+nom_de_tri: Francis, Thomas
+liens:
+  wikidata: Q2423973

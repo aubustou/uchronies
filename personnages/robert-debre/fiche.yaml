@@ -1,0 +1,12 @@
+schema_version: 1
+slug: robert-debre
+nom: Robert Debré
+fictif: false
+qualite: Pédiatre français, promoteur du suivi hospitalier et de la réforme hospitalo-universitaire
+naissance: '1882-12-07'
+mort: '1978-04-29'
+alias:
+- Debré
+nom_de_tri: Debré, Robert
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Robert_Debré

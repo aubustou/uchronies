@@ -1,0 +1,13 @@
+schema_version: 1
+slug: albert-sabin
+nom: Albert Sabin
+fictif: false
+qualite: Virologiste américain, concepteur d’un vaccin oral contre la poliomyélite
+naissance: '1906-08-26'
+mort: '1993-03-03'
+alias:
+- Albert Bruce Sabin
+- Sabin
+nom_de_tri: Sabin, Albert
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Albert_Sabin

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: marina-vorochilova
+nom: Marina Vorochilova
+fictif: false
+qualite: Virologiste soviétique, actrice des essais de masse du vaccin oral antipoliomyélitique
+naissance: '1922-03-16'
+mort: '1986-11-19'
+alias:
+- Marina Voroshilova
+nom_de_tri: Vorochilova, Marina
+liens:
+  wikidata: Q4125990

@@ -2,16 +2,83 @@ schema_version: 2
 numero: '100789'
 slug: le-vaccin-antigrippal-echoue-a-l-essai-militaire
 titre: Le vaccin antigrippal échoue à l’essai militaire
-resume: Les essais militaires de 1943-1944 ne démontrent pas l’efficacité attendue du vaccin antigrippal. La vaccination de masse attend, et Jonas Salk perd une expérience déterminante avant la poliomyélite.
+resume: En 1943, les essais antigrippaux de Francis et Salk échouent à convaincre l’armée américaine.
+  Le retrait des commandes retarde d’un an la vaccination antipolio de masse et pousse la France
+  à renforcer sa production, sans effacer les inégalités de protection.
 date_divergence: '1943'
 precision_date: annee
 lieux_divergence:
-  - nom: Ann Arbor, Michigan, États-Unis
-    latitude: 42.278
-    longitude: -83.7382
-source_idee: {type: originale, auteur: moi}
-premisse_complete: En 1943-1944, les grands essais militaires américains des vaccins antigrippaux développés notamment par Thomas Francis et Jonas Salk donnent des résultats ambigus ou négatifs ; l’armée abandonne la vaccination de masse.
-notes_conception: Suivre l’histoire propre de ce vaccin et la carrière de Salk — essais, organisation et campagnes à grande échelle peuvent lui manquer lorsqu’il aborde la poliomyélite. Ne pas en déduire mécaniquement l’absence de vaccin antipolio — d’autres équipes, dont Sabin, travaillent encore.
-publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
-classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: historique, echelle: mondiale, dominantes: [scientifique, sociale, militaire], tonalites: [ambigue]}
-relations: {variantes: [], scenarios_apparentes: []}
+- nom: Ann Arbor, Michigan, États-Unis
+  latitude: 42.2776
+  longitude: -83.7409
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: À Ann Arbor en 1943, les essais militaires du vaccin antigrippal ne montrent pas
+  de bénéfice clinique reproductible malgré une réponse sérologique. L’armée renonce à la généralisation
+  en 1944. Le retrait des commandes disperse une partie des compétences industrielles et affaiblit
+  le crédit de Salk auprès des bailleurs. L’essai antipoliomyélitique national est décalé et la diffusion
+  américaine n’est autorisée qu’en 1956. Sabin et les équipes soviétiques poursuivent leur voie orale
+  ; en France, Lépine et Pasteur obtiennent des moyens supplémentaires. Au 31 décembre 1964, la protection
+  progresse et les contrôles sont renforcés, mais le retard laisse des séquelles durables et l’autonomie
+  française ne garantit pas l’égalité sanitaire.
+notes_conception: 'Le chapitre I choisit le 17 décembre 1943 comme date de scène explicitement fictive,
+  sans réunion historique attestée : la datation documentaire reste 1943, à l’année près. Ne pas
+  confondre cet échec alternatif avec le changement antigénique réel de 1947. Le délai d’un an et
+  les arbitrages institutionnels sont des hypothèses narratives, non des effets quantifiés. La localisation
+  représente Ann Arbor ; le bâtiment historique de la scène n’est pas identifié.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - institutionnelle
+  - sociale
+  - infrastructurelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Combien de temps peut-on prendre pour prouver une protection lorsque l’attente
+    laisse des enfants exposés ?
+  singularite: Un échec antigrippal militaire transmet ses effets à la poliomyélite par les commandes
+    perdues, les compétences industrielles et la confiance des bailleurs, jusqu’au choix français
+    d’une production nationale.
+  conflit_structurant: Exiger une preuve clinique et des lots sûrs, ou accélérer une campagne dont
+    chaque report prolonge l’exposition.
+  motifs:
+  - idee-devenue-institution
+  - gardiens-de-continuite
+entites:
+  personnages:
+  - thomas-francis
+  - jonas-salk
+  - basil-o-connor
+  - albert-sabin
+  - pierre-lepine
+  - robert-debre
+  - mikhail-tchoumakov
+  - marina-vorochilova
+  - madeleine-vial-infirmiere
+  personnages_libres:
+  - John Enders
+  - Thomas Weller
+  - Frederick Robbins
+  - Hilary Koprowski
+  - Isabel Morgan
+  - Victoria Drouhet
+  - Ruth Kessler
+  organisations:
+  - Université du Michigan
+  - Armée des États-Unis
+  - Université de Pittsburgh
+  - National Foundation for Infantile Paralysis
+  - Institut Pasteur
