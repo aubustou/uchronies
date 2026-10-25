@@ -1,0 +1,59 @@
+schema_version: 2
+numero: "1030"
+slug: robert-baer-le-quatrieme-jour-de-mars
+titre: Robert Baer — Le quatrième jour de mars
+resume: >-
+  Le 2 mars 1995, l’administration Clinton accorde un soutien limité à
+  l’offensive préparée par l’opposition irakienne. Robert Baer peut coordonner
+  l’aide américaine avant l’attaque prévue contre les forces de Saddam Hussein.
+date_divergence: "1995-03-02"
+precision_date: jour
+lieux_divergence:
+  - nom: "Washington, États-Unis"
+    latitude: 38.9072
+    longitude: -77.0369
+  - nom: "Kurdistan irakien, Irak"
+    latitude: 36.1911
+    longitude: 44.0092
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 2 mars 1995, le conseiller américain à la sécurité nationale Anthony Lake,
+  au lieu de désavouer l’offensive préparée contre Saddam Hussein par le Congrès
+  national irakien d’Ahmed Chalabi, obtient de l’administration Clinton
+  l’autorisation de lui apporter un soutien logistique et politique limité.
+  Robert Baer, officier de la CIA chargé des contacts avec l’opposition au
+  Kurdistan irakien, reçoit l’autorisation de coordonner cette assistance avec les
+  forces qui préparent leur offensive du 4 mars contre l’armée de Saddam Hussein.
+notes_conception: |-
+  Ne pas commencer par une chute miraculeuse de Saddam Hussein. Les réseaux
+  militaires sur lesquels reposent les plans de Chalabi sont fragiles et
+  l’insurrection peut échouer malgré l’aide. Les Kurdes peuvent obtenir des gains
+  tout en aggravant leurs divisions, une crise peut opposer Washington à Bagdad,
+  ou une défection limitée peut réellement ébranler le régime.
+
+  Suivre les réactions de l’Iran, de la Turquie, des monarchies du Golfe et de
+  l’administration américaine. Baer constitue le point d’entrée sans rester
+  nécessairement le personnage central. L’enjeu est de savoir si une intervention
+  américaine huit ans avant 2003 transforme l’Irak ou prépare un désastre d’une
+  autre nature.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: La France des années 1990
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - militaire
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

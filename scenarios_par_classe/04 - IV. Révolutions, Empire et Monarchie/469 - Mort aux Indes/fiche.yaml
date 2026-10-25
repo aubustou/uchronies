@@ -1,0 +1,55 @@
+schema_version: 2
+numero: "469"
+slug: mort-aux-indes
+titre: Mort aux Indes
+resume: >-
+  En 1778, le jeune Paul Barras meurt pendant le siège de Pondichéry. Onze ans
+  avant la Révolution, disparaît l’homme qui devait traverser Toulon, Thermidor,
+  Vendémiaire et tout le Directoire.
+date_divergence: "1778"
+precision_date: annee
+lieux_divergence:
+  - nom: "Pondichéry, Inde"
+    latitude: 11.9416
+    longitude: 79.8083
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1778, pendant le siège de Pondichéry par les forces britanniques dans le
+  cadre de la guerre franco-britannique liée à l’indépendance américaine, le
+  jeune officier français Paul Barras, qui sert dans le régiment de Pondichéry
+  depuis son arrivée en Inde en 1777, est tué au cours des combats. Contrairement
+  à l’histoire réelle, où il survécut à la prise de la ville, rentra en France et
+  devint une figure majeure de la Révolution française, Barras ne participe jamais
+  à la Convention nationale, à la chute de Robespierre, à la répression du
+  13 Vendémiaire ou à la direction de la République sous le Directoire.
+notes_conception: |-
+  Suivre les absences successives de Barras à Toulon en 1793, à Thermidor en 1794,
+  à Vendémiaire en 1795, pendant tout le Directoire et à l’approche de Brumaire.
+  Bonaparte peut trouver d’autres protecteurs et les coalitions d’autres chefs :
+  il ne faut pas rendre Barras indispensable à chaque carrefour.
+
+  L’enjeu consiste justement à déterminer si ce personnage est remplaçable à
+  chaque étape prise isolément, mais irremplaçable dans leur enchaînement. Une mort
+  presque anonyme sur la côte indienne peut ainsi modifier trois décennies
+  d’histoire française et européenne.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+  tonalites:
+    - tragique
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

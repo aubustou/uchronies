@@ -1,0 +1,59 @@
+schema_version: 2
+numero: "471"
+slug: la-dette-qui-n-existe-pas
+titre: La dette qui n’existe pas
+resume: >-
+  Le 1er juillet 1796, le dey d’Alger refuse le prêt sans intérêts demandé par le
+  Directoire. La France perd une avance décisive et la chaîne de créances qui
+  contribuera à la crise franco-algérienne de 1827 est profondément modifiée.
+date_divergence: "1796-07-01"
+precision_date: jour
+lieux_divergence:
+  - nom: "Alger, Algérie"
+    latitude: 36.7538
+    longitude: 3.0588
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 1er juillet 1796, à Alger, Hassan Pacha, dey de la régence d’Alger,
+  territoire autonome sous suzeraineté ottomane, refuse d’accorder au Directoire
+  français le prêt d’un million de francs sans intérêts qu’il avait
+  historiquement consenti pour soutenir les approvisionnements de la République
+  en céréales. Alors que la France révolutionnaire manque d’argent et dépend
+  notamment du commerce algéro-français organisé par les négociants Bacri et
+  Busnach, cette décision prive le gouvernement français d’une importante avance
+  financière et modifie les relations économiques entre Paris et Alger, dont les
+  créances impayées contribueront, plusieurs décennies plus tard, à la crise
+  diplomatique précédant la conquête française de 1830.
+notes_conception: |-
+  Distinguer le prêt d’un million sans intérêts des fournitures de céréales des
+  maisons Bacri et Busnach, opération liée mais différente. À court terme, la
+  France doit financer autrement ses populations méditerranéennes et ses armées,
+  tandis que les relations avec Alger peuvent se tendre plus vite sous influence
+  britannique.
+
+  À long terme, l’absence de ce prêt ne supprime ni toutes les dettes commerciales
+  ni les motifs stratégiques de l’expédition de 1830. Déterminer si la conquête
+  survient sous un autre prétexte, à une autre date ou sous un autre régime, et
+  suivre en parallèle le développement de la régence et ses rapports avec
+  l’Empire ottoman, la Grande-Bretagne et la Méditerranée.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - economique
+    - politique
+    - militaire
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

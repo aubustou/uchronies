@@ -1,0 +1,58 @@
+schema_version: 2
+numero: "461"
+slug: danton-ne-se-laisse-pas-faire
+titre: Danton ne se laisse pas faire
+resume: >-
+  Le 30 mars 1794, averti de son arrestation prochaine, Danton mobilise ses
+  alliés à la Convention. Les Indulgents tentent de porter leur affrontement
+  avec les comités au grand jour avant que la Terreur ne les réduise au silence.
+date_divergence: "1794-03-30"
+precision_date: jour
+lieux_divergence:
+  - nom: "Paris, France"
+    latitude: 48.8566
+    longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 30 mars 1794, à Paris, Georges Jacques Danton, ancien ministre de la Justice
+  et figure majeure de la Révolution française, apprend que le Comité de salut
+  public s’apprête à faire arrêter les dirigeants des Indulgents, dont il fait
+  partie, pour les traduire devant le Tribunal révolutionnaire. Au lieu de
+  demeurer passif face à la menace, comme il le fit historiquement avant son
+  arrestation dans la nuit du 30 au 31 mars, il entreprend immédiatement de
+  mobiliser ses alliés à la Convention nationale pour dénoncer une épuration
+  politique et obtenir que les députés examinent publiquement les accusations
+  portées contre lui.
+notes_conception: |-
+  Danton s’est défendu avec vigueur à son procès ; la divergence porte sur son
+  initiative avant l’arrestation. Étudier sa capacité à exploiter les divisions
+  de la Montagne, le choix de Robespierre entre affrontement et négociation, et
+  le retour éventuel de Camille Desmoulins au premier plan.
+
+  Ne pas transformer Danton en champion naturel d’une démocratie libérale : son
+  passé, ses compromis et les accusations de corruption subsistent. Une victoire
+  des Indulgents peut accélérer la sortie de la Terreur, mais aussi conduire
+  Danton à employer à son tour les mécanismes d’élimination politique dont il
+  cherche à se protéger.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

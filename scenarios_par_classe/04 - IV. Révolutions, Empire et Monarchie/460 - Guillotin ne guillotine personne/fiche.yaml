@@ -1,0 +1,54 @@
+schema_version: 2
+numero: "460"
+slug: guillotin-ne-guillotine-personne
+titre: Guillotin ne guillotine personne
+resume: >-
+  Le 9 octobre 1789, Joseph-Ignace Guillotin renonce à défendre devant
+  l’Assemblée l’égalité des condamnés par la décapitation. La Révolution doit
+  réformer la peine capitale sans l’homme dont le nom devait incarner sa machine.
+date_divergence: "1789-10-09"
+precision_date: jour
+lieux_divergence:
+  - nom: "Paris, France"
+    latitude: 48.8566
+    longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En octobre 1789, à Paris, le médecin et député Joseph-Ignace Guillotin renonce
+  à présenter à l’Assemblée nationale constituante son projet de réforme pénale,
+  qui prévoyait notamment l’égalité des condamnés devant les supplices et la
+  généralisation de la décapitation pour les condamnés à mort. Il ne défend donc
+  pas davantage, en décembre 1789, l’emploi d’une machine destinée à rendre cette
+  décapitation rapide et uniforme, contrairement à ce qui s’est produit dans
+  l’histoire réelle.
+notes_conception: |-
+  L’absence de Guillotin n’empêche pas nécessairement l’invention de la machine,
+  conçue par Antoine Louis, ni la recherche d’une peine uniforme. Explorer une
+  Terreur conservant les anciennes méthodes d’exécution, adoptant une autre
+  machine ou donnant davantage d’espace aux abolitionnistes en 1791.
+
+  L’enjeu le plus fécond est mémoriel : la Révolution perd-elle son symbole
+  matériel le plus reconnaissable, ou celui-ci reçoit-il simplement un autre
+  nom ? Déterminer comment les violences révolutionnaires seraient représentées,
+  enseignées et utilisées politiquement sans la « guillotine » de Guillotin.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

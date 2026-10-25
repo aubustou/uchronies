@@ -1,0 +1,58 @@
+schema_version: 2
+numero: "466"
+slug: la-grande-foutue-colere-du-pere-duchesne
+titre: La grande foutue colère du Père Duchesne
+resume: >-
+  Le 4 mars 1794, l’appel d’Hébert provoque une véritable insurrection des
+  sections populaires parisiennes. Cordeliers et éléments de l’Armée
+  révolutionnaire affrontent ouvertement les comités de gouvernement.
+date_divergence: "1794-03-04"
+precision_date: jour
+lieux_divergence:
+  - nom: "Paris, France"
+    latitude: 48.8566
+    longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 4 mars 1794, à Paris, Jacques-René Hébert, journaliste révolutionnaire et
+  rédacteur du Père Duchesne, appelle les membres du club des Cordeliers à
+  l’insurrection contre le gouvernement révolutionnaire, qu’il accuse de trahir
+  les sans-culottes. Contrairement à l’histoire réelle, où cet appel ne débouche
+  sur aucun soulèvement sérieux et précède l’arrestation puis l’exécution des
+  dirigeants hébertistes, Hébert parvient à déclencher une mobilisation armée
+  effective des sections populaires parisiennes, soutenue par des militants
+  cordeliers et des éléments de l’Armée révolutionnaire, contre les comités qui
+  gouvernent la République.
+notes_conception: |-
+  Transformer une agitation verbale en mouvement organisé sans faire d’Hébert un
+  substitut de Robespierre. Sa culture politique est celle de la presse populaire,
+  des sans-culottes, de la déchristianisation et de revendications sociales
+  radicales ; son talent de polémiste ne garantit aucune capacité à gouverner.
+
+  Étudier la division de la Commune, le rôle militaire de Vincent et Ronsin, la
+  riposte de Robespierre, la position des Indulgents et l’exploitation de la crise
+  par les monarchies européennes. La victoire peut produire un régime communard,
+  une coercition sociale et religieuse accrue, une guerre civile révolutionnaire
+  ou l’élimination rapide d’Hébert par le pouvoir qu’il a contribué à faire naître.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - militaire
+    - sociale
+  tonalites:
+    - tragique
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

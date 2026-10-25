@@ -1,0 +1,55 @@
+schema_version: 2
+numero: "465"
+slug: les-dernieres-paroles-de-l-incorruptible
+titre: Les dernières paroles de l’Incorruptible
+resume: >-
+  Le 28 juillet 1794, Robespierre arrive intact à l’échafaud et peut parler à la
+  foule avant son exécution. Quelques phrases, peut-être mal entendues, changent
+  la mémoire de Thermidor et nourrissent un robespierrisme posthume.
+date_divergence: "1794-07-28"
+precision_date: jour
+lieux_divergence:
+  - nom: "Paris, France"
+    latitude: 48.8566
+    longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Dans la nuit du 9 au 10 thermidor an II, soit du 27 au 28 juillet 1794,
+  Maximilien Robespierre est arrêté à l’Hôtel de Ville de Paris par les forces
+  fidèles à la Convention nationale, après l’échec de l’insurrection destinée à
+  le sauver, mais il ne reçoit pas la blessure par balle qui lui a historiquement
+  fracassé la mâchoire. Le 28 juillet, conduit avec ses partisans à la guillotine
+  sur la place de la Révolution, il conserve l’usage de la parole et parvient à
+  s’adresser à la foule rassemblée pour assister à son exécution.
+notes_conception: |-
+  La chute et l’exécution de Robespierre ont toujours lieu ; seule sa capacité à
+  parler change. Son intervention peut devenir un testament républicain, une
+  accusation des Thermidoriens ou une prophétie sur la future dictature militaire
+  et le retour de la monarchie.
+
+  Garder la contrainte matérielle : la place est bruyante, la foule hostile et le
+  condamné ne dispose que de quelques instants. Ses paroles peuvent ne sauver
+  personne tout en circulant clandestinement, en nourrissant un courant politique
+  ou en suscitant pendant deux siècles des versions incompatibles de ce qu’il a
+  réellement dit.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - culturelle
+  tonalites:
+    - tragique
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

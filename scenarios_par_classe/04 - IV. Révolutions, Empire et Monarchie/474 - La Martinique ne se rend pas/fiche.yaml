@@ -1,0 +1,89 @@
+schema_version: 2
+numero: "474"
+slug: la-martinique-ne-se-rend-pas
+titre: La Martinique ne se rend pas
+resume: >-
+  En février 1794, Rochambeau arme massivement les esclaves de la Martinique en
+  leur promettant la liberté et repousse l’invasion britannique. L’abolition
+  entre en vigueur et rend beaucoup plus risquée toute restauration esclavagiste.
+date_divergence: "1794-02"
+precision_date: mois
+lieux_divergence:
+  - nom: "Martinique, France"
+    latitude: 14.6415
+    longitude: -61.0242
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En février 1794, lorsque les forces britanniques du général Charles Grey et de
+  l’amiral John Jervis entreprennent la conquête de la Martinique, le gouverneur
+  républicain Donatien de Rochambeau décide de mobiliser massivement les esclaves
+  de l’île en leur promettant la liberté et en les intégrant aux forces
+  républicaines, reprenant à grande échelle une méthode qui avait contribué à
+  repousser une précédente attaque britannique en 1793. Soutenues par ces nouveaux
+  combattants et les hommes libres de couleur, les forces françaises parviennent
+  à repousser l’expédition britannique, contrairement à l’histoire réelle, où la
+  Martinique capitula en mars 1794 et demeura sous occupation britannique jusqu’en
+  1802. La victoire permet l’application dans l’île du décret d’abolition de
+  l’esclavage adopté par la Convention nationale le 4 février 1794, qui n’avait
+  historiquement jamais pu y entrer en vigueur.
+notes_conception: |-
+  Fonder la victoire sur une mobilisation militaire et politique crédible des
+  anciens esclaves, malgré la supériorité navale britannique et l’opposition de
+  planteurs. Elle doit permettre l’enracinement de l’abolition, l’apparition
+  d’élites militaires issues de l’émancipation et une transformation durable des
+  rapports sociaux.
+
+  La Martinique rejoint la Guadeloupe reconquise par Victor Hugues et
+  Saint-Domingue, où l’abolition est effective. Ne pas supposer leur unité : leurs
+  dirigeants et leurs intérêts divergent. Leur coexistence rend cependant une
+  restauration générale de l’esclavage beaucoup plus coûteuse.
+
+  Privilégier un Bonaparte qui renonce en 1802 au rétablissement de l’esclavage
+  par calcul politique, militaire et économique, non par conversion morale. Une
+  restauration forcée contre trois territoires armés risque une guerre coloniale
+  ruineuse et leur perte définitive.
+
+  Explorer une économie d’exportation sans esclavage : salariat, petites
+  propriétés, cultures vivrières et associations peuvent coexister avec de
+  nouvelles contraintes. La liberté juridique n’entraîne pas automatiquement la
+  disparition de toutes les formes de travail forcé.
+
+  La garantie de l’abolition peut s’accompagner d’une large autonomie
+  administrative et militaire. À Saint-Domingue, un compromis avec Toussaint
+  Louverture préserverait une souveraineté française limitée et des échanges
+  privilégiés sans reproduire la centralisation consulaire ; cette solution reste
+  difficile et peut seulement différer l’indépendance.
+
+  L’absence de l’expédition historique de Saint-Domingue modifie la naissance
+  d’Haïti et peut redonner une valeur stratégique à la Louisiane. Il faut aussi
+  traiter la Guyane, l’île de France et l’île Bourbon, où la coexistence de
+  régimes juridiques contradictoires devient politiquement intenable.
+
+  Enfin, suivre les effets sur l’abolitionnisme britannique, les États-Unis et les
+  colonies esclavagistes voisines, sans oublier la contrainte de la guerre
+  maritime. L’enjeu central est de savoir si la France peut conserver un empire
+  colonial en le transformant assez profondément pour survivre à la disparition
+  du système esclavagiste qui l’avait enrichi.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - militaire
+    - sociale
+    - economique
+    - politique
+  tonalites:
+    - optimiste
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
