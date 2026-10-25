@@ -2,7 +2,11 @@ schema_version: 2
 numero: "923"
 slug: personne-ne-connait-le-son-acide
 titre: Personne ne connaît le son acide
-resume: En 1981, Roland renonce à produire en série la TB-303. Les producteurs de Chicago ne peuvent transformer ses machines bradées en instrument d’acid house, et les musiques électroniques de danse évoluent sans ce timbre devenu emblématique.
+resume: >-
+  En 1981, Roland abandonne avant sa commercialisation le séquenceur de basse
+  qui aurait été la TB-303. La house de Chicago, les raves britanniques et la
+  techno française inventent d’autres langages, sans le timbre ni le symbole
+  collectif de l’acid house.
 date_divergence: "1981"
 precision_date: annee
 source_idee:
@@ -24,8 +28,8 @@ notes_conception: >-
   alternatives techniques disponibles à Chicago et l’évolution ultérieure des
   raves européennes.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -41,3 +45,24 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+  - nom: "Osaka, Japon"
+    latitude: 34.6937
+    longitude: 135.5023
+editorial:
+  question_centrale: >-
+    Que perd une culture lorsque l’échec commercial qui devait devenir son
+    instrument commun ne circule jamais parmi les musiciens sans capital ?
+  singularite: >-
+    Le récit suit une absence technique d’Osaka à Chicago, Londres, Bruxelles
+    et Paris, sans réduire les scènes de danse à une seule machine.
+  conflit_structurant: >-
+    Des outils plus fiables facilitent la production, mais l’absence d’un
+    défaut bon marché prive les artistes d’un langage immédiatement partageable.
+  motifs:
+    - musique-autrement
+    - idee-devenue-institution
+jaquette:
+  description: >-
+    Prototype de séquenceur analogique abandonné dans un atelier japonais, sous
+    la pluie d’Osaka en 1981 ; image originale sans texte ni logo.
