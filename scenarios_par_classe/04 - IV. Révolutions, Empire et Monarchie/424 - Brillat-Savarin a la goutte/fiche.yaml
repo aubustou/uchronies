@@ -3,9 +3,9 @@ numero: '424'
 slug: brillat-savarin-a-la-goutte
 titre: Brillat-Savarin a la goutte
 resume: >-
-  Vers 1805, des crises de goutte conduisent Brillat-Savarin à faire de la
-  légèreté un idéal gastronomique. Sa Physiologie du goût transforme peu à peu
-  la modération en raffinement et change la tradition culinaire française.
+  En 1805, la goutte de Brillat-Savarin lui fait ériger la justesse du repas en
+  idéal littéraire. Sa Physiologie du goût installe peu à peu la légèreté comme
+  un raffinement, qu'Escoffier puis Guérard transforment en tradition française.
 date_divergence: '1805'
 precision_date: annee
 lieux_divergence:
@@ -433,9 +433,21 @@ notes_conception: |-
   Et après sa mort, deux siècles de cuisiniers transforment cette stratégie
   personnelle en principe universel de civilisation.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
+editorial:
+  question_centrale: >-
+    Comment une contrainte intime devient-elle un critère collectif de ce qui
+    mérite d'être admiré ?
+  singularite: >-
+    La goutte d'un magistrat ne découvre aucune médecine : elle déplace, par la
+    littérature puis par les métiers, la définition française de l'excès.
+  conflit_structurant: >-
+    La justesse promet de concilier plaisir et retenue, mais peut convertir la
+    modération choisie des élites en distinction sociale.
+  motifs:
+    - idee-devenue-institution
 classement:
   classe: IV
   periode: Révolutions, Empire et Monarchie
@@ -447,6 +459,11 @@ classement:
     - economique
   tonalites:
     - ambigue
+entites:
+  personnages:
+    - jean-anthelme-brillat-savarin
+  organisations:
+    - Cour de cassation
 relations:
   variantes: []
   scenarios_apparentes: []
