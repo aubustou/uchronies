@@ -1,0 +1,12 @@
+schema_version: 1
+slug: emile-loubet
+nom: Émile Loubet
+fictif: false
+qualite: Président de la République qui reçoit le premier ambassadeur sélénite
+nom_de_tri: Loubet, Émile
+naissance: '1838'
+alias:
+- Loubet
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Émile_Loubet
+mort: '1929'

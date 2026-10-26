@@ -1,0 +1,13 @@
+schema_version: 1
+slug: theophile-delcasse
+nom: Théophile Delcassé
+fictif: false
+qualite: Ministre des Affaires étrangères, organisateur de la diplomatie du premier
+  contact
+nom_de_tri: Delcassé, Théophile
+naissance: '1852'
+alias:
+- Delcassé
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Théophile_Delcassé
+mort: '1923'
