@@ -346,7 +346,7 @@ Les ministres commencent aussi à choisir des objectifs dont le résultat est ra
 Un portail ouvert compte plus facilement qu'un service préventif dont on ne saura jamais quelles crises il a évitées.
 Les dépenses d'entretien, les stocks de secours et les tests de restauration restent peu photogéniques dans les bilans en temps réel.
 
-# VII. 2011-juin 2012 — Gagner une seconde fois
+# VII. 2011-septembre 2012 — Gagner une seconde fois
 
 ## Le marché de la continuité
 
