@@ -71,7 +71,7 @@ Elle commence lorsqu'un homme qui mange volontiers trop bien décide que son pro
 ## La situation historique établie
 En 1805, Brillat-Savarin a cinquante ans.
 
-Il est installé dans la vie parisienne, conseiller au Tribunal de cassation et hôte recherché pour une conversation où le droit, les anecdotes et la table se répondent.
+Il est installé dans la vie parisienne, conseiller à la Cour de cassation et hôte recherché pour une conversation où le droit, les anecdotes et la table se répondent.
 
 Le Consulat est devenu Empire l'année précédente.
 
@@ -167,7 +167,7 @@ Le bon hôte ne se vante plus seulement de ce qu'il a fait venir de loin.
 
 Il se vante de ce qu'il a su ne pas imposer.
 
-Au Tribunal de cassation, le conseiller observe une autre forme de surcharge.
+À la Cour de cassation, le conseiller observe une autre forme de surcharge.
 
 Les dossiers trop pleins, les phrases qui répètent inutilement une idée et les plaidoiries qui veulent étouffer l'adversaire lui paraissent relever du même défaut que les repas interminables.
 
@@ -363,7 +363,7 @@ L'étiquette n'est pas protégée et recouvre des pratiques très différentes.
 
 Chez les meilleurs, elle signifie une carte courte, des produits de saison, une progression plus claire et une attention au lendemain du repas.
 
-Chez les autres, elle devient un prétexte pour diminuer les quantités tout en augmenter les prix.
+Chez les autres, elle devient un prétexte pour diminuer les quantités tout en augmentant les prix.
 
 La satire s'en mêle.
 
