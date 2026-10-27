@@ -1,0 +1,10 @@
+schema_version: 1
+slug: pericles
+nom: Périclès
+fictif: false
+qualite: Stratège et homme d’État athénien
+naissance: '-0495'
+mort: '-0429'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/P%C3%A9ricl%C3%A8s
+  wikidata: Q80398
