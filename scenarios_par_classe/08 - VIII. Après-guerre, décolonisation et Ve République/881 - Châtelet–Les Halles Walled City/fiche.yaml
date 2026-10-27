@@ -29,10 +29,10 @@ premisse_complete: |-
   réseaux.
 
   En 2049, le complexe de Châtelet–Les Halles dessert onze lignes de métro et de
-  RER et forme une gigantesque ville souterraine, surnommée « Châtelet Walled
-  City », constituée de galeries commerciales, d’ateliers, de services
-  collectifs, de circulations et de secteurs résidentiels implantés dans des
-  volumes distincts des installations ferroviaires en exploitation.
+  RER et forme une gigantesque ville souterraine, surnommée « Châtelet–Les
+  Halles Walled City », constituée de galeries commerciales, d’ateliers, de
+  services collectifs, de circulations et de secteurs résidentiels implantés
+  dans des volumes distincts des installations ferroviaires en exploitation.
 notes_conception: |-
   ## Onze lignes sous Paris
 
@@ -43,9 +43,9 @@ notes_conception: |-
     desservir Châtelet ;
   - le RER E passe par Châtelet plutôt que par Magenta et
     Haussmann–Saint-Lazare ;
-  - un RER F nord-sud relie notamment les réseaux des gares du Nord et
-    Montparnasse en détournant vers Châtelet une liaison envisagée dès le schéma
-    directeur de 1965.
+  - un RER F nord-sud relie les réseaux Saint-Lazare et Montparnasse en
+    détournant vers Châtelet une liaison envisagée dès le schéma directeur de
+    1965.
 
   Une telle convergence est probablement un mauvais choix pour la résilience du
   réseau. C’est précisément ce qui rend sa dépendance à la cité intéressante.
