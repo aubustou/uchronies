@@ -9,4 +9,4 @@
 
 La réunion des parrainages par Sylvain Durif, la campagne virale, les sondages,
 les taux de participation de 2027 et l’ensemble des résultats électoraux décrits
-dans la fiche sont fictifs. Les sources ont été consultées le 28 octobre 2026.
+dans la fiche sont fictifs. Les sources ont été consultées le 27 octobre 2026.
