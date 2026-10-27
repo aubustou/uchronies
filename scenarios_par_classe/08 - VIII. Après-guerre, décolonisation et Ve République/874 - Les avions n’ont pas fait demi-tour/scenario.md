@@ -70,9 +70,9 @@ Les sources américaines ne transforment pas ce rappel en démonstration que cha
 
 Elles donnent en revanche un cadre assez solide pour comprendre le danger : un ordre de défense existe, des avions sont en l’air, des vedettes israéliennes se trouvent encore près du navire.
 
-## Le message qui reste dans le mauvais circuit
+## La divergence
 
-Dans cette branche, le premier rapport israélien reconnaissant que la cible était américaine atteint un officier de liaison à Haïfa à 13 h 27 UTC.
+Le 8 juin 1967, dans les eaux internationales au large d’El-Arich, le premier rapport israélien reconnaissant que la cible était américaine atteint un officier de liaison à Haïfa à 13 h 27 UTC.
 
 L’officier le traite comme une information de crise destinée à Washington et non comme un ordre opérationnel à relayer immédiatement vers les porte-avions.
 
@@ -620,7 +620,7 @@ La séparation physique entre Israël et les territoires palestiniens s’accro�
 
 La possibilité d’un État palestinien contigu devient plus faible, même si la diplomatie internationale la répète encore.
 
-# X. État final — 8 juin 2026
+# État final — 8 juin 2026
 
 ## Une mer surveillée
 

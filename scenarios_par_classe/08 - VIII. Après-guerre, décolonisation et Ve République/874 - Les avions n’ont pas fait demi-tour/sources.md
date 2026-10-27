@@ -13,7 +13,7 @@ Le scénario distingue les faits documentés jusqu’au rappel des appareils de 
 ## Guerre de 1967 et cadre diplomatique
 
 - Département d’État des États-Unis, [The Arab-Israeli War of 1967](https://history.state.gov/milestones/1961-1968/arab-israeli-war-1967) : fronts de la guerre, préoccupations américaines face à l’intervention soviétique, occupation des territoires et formation de la formule « territoires contre paix ».
-- Nations unies, [résolution 242 du Conseil de sécurité, 22 novembre 1967](https://undocs.org/S/RES/242(1967)) : texte du cadre diplomatique adopté après la guerre réelle ; les propositions et mécanismes qui le précèdent ou le modifient dans le récit sont uchroniques.
+- Nations unies, [résolution 242 du Conseil de sécurité, 22 novembre 1967](https://undocs.org/S/RES/242%281967%29) : texte du cadre diplomatique adopté après la guerre réelle ; les propositions et mécanismes qui le précèdent ou le modifient dans le récit sont uchroniques.
 - Office of the Historian, [préface de FRUS, vol. XIX](https://history.state.gov/historicaldocuments/frus1964-68v19/preface) : périmètre documentaire sur la crise, les accusations d’intervention américaine, l’aide soviétique aux États arabes et les efforts américains pour une paix négociée.
 
 Les coordonnées retenues pour la divergence reprennent la position 31°23′ N, 33°25′ E donnée dans le document 204, convertie en degrés décimaux et arrondie à quatre décimales.
