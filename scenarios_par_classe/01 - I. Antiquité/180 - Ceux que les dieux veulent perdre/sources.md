@@ -12,7 +12,7 @@ Références consultées le 27 octobre 2026. Elles documentent les appuis réels
 
 ## Transmission philosophique et médiévale
 
-- Cicéron, [*De la divination*](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Divinatione/Introduction%2A.html), édition Loeb en ligne sur LacusCurtius : cadre antique du débat contradictoire sur la divination. Le « troisième livre » et le dossier des convergences appartiennent à l’uchronie.
+- Cicéron, [*De la divination*](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Divinatione/Introduction%2A.html), édition Loeb en ligne sur LacusCurtius : cadre antique du débat contradictoire sur la divination. L’appendice *De concursu*, attribué dans le scénario à Cicéron ou à Tiron, appartient à l’uchronie.
 - Katja Vogt, [« Ancient Skepticism »](https://plato.stanford.edu/entries/skepticism-ancient/), *Stanford Encyclopedia of Philosophy* : repères sur le scepticisme antique, notamment Carnéade, la suspension du jugement et les critères de l’action vraisemblable.
 - Simo Knuuttila, [« Medieval Theories of Future Contingents »](https://plato.stanford.edu/entries/medieval-futcont/), *Stanford Encyclopedia of Philosophy*, révision du 9 avril 2025 : Boèce, Thomas d’Aquin et les débats médiévaux sur la connaissance divine, la nécessité et les futurs contingents.
 - Chris Schabel et Jean Celeyrette, [« The Writings of Nicole Oresme: A Systematic Inventory »](https://www.cambridge.org/core/journals/traditio/article/writings-of-nicole-oresme-a-systematic-inventory/A968668558A2CEACBE5BEA4B325BBE35), *Traditio*, 2022 : inventaire des textes d’Oresme, dont la question sur la possibilité de prévoir l’avenir par l’astrologie et les causes d’effets singuliers. La « troisième colonne » qu’il retrouverait est fictive.

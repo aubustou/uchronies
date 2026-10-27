@@ -62,7 +62,7 @@ Dans notre histoire, une question semblable a pu être posée puis oubliée. Dan
 
 Dans la deuxième, le sens politique donné par Lampon. Dans la troisième, il écrit : « pourquoi ceux-ci ensemble ? » Anaxagore lui fait remplacer le mot *pourquoi* par une formule moins ambitieuse : « par quelles rencontres ? » Le changement paraît minuscule.
 
-Il sépare une enquête sur les circonstances d’une affirmation sur leur auteur. Lampon exige à son tour qu’on ne fasse pas de l’absence d’un signe une preuve de la dissimulation divine. Si les dieux peuvent tout confirmer en cachant ce qui les dément, aucun devin ne peut distinguer son art de sa peur. Les six hommes rédigent alors quatre interdictions.
+Il sépare une enquête sur les circonstances d’une affirmation sur leur auteur. Lampon exige à son tour qu’on ne fasse pas de l’absence d’un signe une preuve de la dissimulation divine. Si les dieux peuvent tout confirmer en cachant ce qui les dément, aucun devin ne peut distinguer son art de sa peur. Les sept hommes, Philinos et ses six invités, rédigent alors quatre interdictions.
 
 - Une convergence racontée après l’événement ne vaut pas une annonce consignée avant lui.
 
@@ -600,7 +600,7 @@ L’institution militaire traite cette contradiction comme une menace contre l�
 
 La campagne publique devient plus tôt méthodologique, mais elle ne raccourcit guère l’affaire. Les passions politiques n’attendent pas une leçon de logique. La révision progresse parce que des hommes prennent des risques, que des faux sont révélés et que les rapports de force changent. La réhabilitation de 1906 consacre cependant une réforme durable.
 
-Tout dossier secret utilisé par une juridiction doit désormais être examiné par une chambre contradictoire habilitée, distincte de l’autorité qui l’a produit. Cette chambre protège mieux les accusés et institutionnalise le secret au lieu de l’abolir. La République choisit encore une fois d’ouvrir une fenêtre dans le mur plutôt que de supprimer le mur.
+Tout dossier secret utilisé par une juridiction doit désormais être examiné par une chambre contradictoire habilitée, distincte de l’autorité qui l’a produit. Bientôt appelée Chambre de suspension, elle protège mieux les accusés et institutionnalise le secret au lieu de l’abolir. La République choisit encore une fois d’ouvrir une fenêtre dans le mur plutôt que de supprimer le mur.
 
 ## La psychologie de l’ennemi intérieur
 
@@ -750,7 +750,7 @@ C’est cette commission qui, le 27 octobre 2026, entend l’ingénieure, le soc
 
 La France est une république proche de celle de notre histoire par sa Constitution, ses élections et son organisation territoriale. Sa différence la plus visible se trouve dans le droit de la preuve et de la décision. Les actes administratifs à fort effet doivent annoncer leur condition de sortie. Les faisceaux d’indices doivent distinguer les sources indépendantes de leurs reprises.
 
-Les juridictions peuvent écarter une argumentation fermée qui traite toute conduite possible comme confirmation de la même intention. Une chambre habilitée examine les pièces secrètes sans toujours pouvoir les communiquer à la défense. Ce compromis protège mieux que l’usage unilatéral du secret, mais moins qu’une contradiction entièrement publique. Le Haut Conseil des convergences, créé après la crise sanitaire, publie des avis sur les algorithmes publics, les méthodes d’enquête et les grands modèles de risque.
+Les juridictions peuvent écarter une argumentation fermée qui traite toute conduite possible comme confirmation de la même intention. La Chambre de suspension examine les pièces secrètes sans toujours pouvoir les communiquer à la défense. Ce compromis protège mieux que l’usage unilatéral du secret, mais moins qu’une contradiction entièrement publique. Le Haut Conseil des convergences, créé après la crise sanitaire, publie des avis sur les algorithmes publics, les méthodes d’enquête et les grands modèles de risque.
 
 Il ne décide pas à la place du gouvernement. Ses avis minoritaires doivent paraître en même temps que l’avis principal. Cette obligation rend la décision plus lisible et permet au pouvoir de choisir le texte qui l’arrange.
 
