@@ -66,7 +66,9 @@ classement:
     - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - grenelle-walled-city
+    - vitry-choisy-orly-walled-city
 apport_original: >-
   Faire de l’abandon d’une démolition emblématique non le sauvetage figé d’un
   grand ensemble, mais le début d’une ville populaire dont l’utilité finit par
