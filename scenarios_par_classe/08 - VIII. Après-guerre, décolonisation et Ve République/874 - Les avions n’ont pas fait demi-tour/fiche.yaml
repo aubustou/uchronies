@@ -5,13 +5,17 @@ titre: Les avions n’ont pas fait demi-tour
 resume: >-
   Le 8 juin 1967, le rappel des avions américains envoyés au secours de l’USS
   *Liberty* arrive trop tard. Ils rencontrent encore des vedettes israéliennes et
-  ouvrent le feu, transformant une attaque tragique en affrontement direct entre
-  les deux alliés.
+  ouvrent le feu. L’affrontement accidentel qui en résulte rend l’aide américaine
+  à Israël durablement publique, conditionnelle et politiquement contestée.
 date_divergence: '1967-06-08'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
+lieux_divergence:
+  - nom: Au large d’El-Arich, Égypte
+    latitude: 31.3833
+    longitude: 33.4167
 premisse_complete: |-
   Le 8 juin 1967, pendant la guerre des Six Jours, en Méditerranée orientale, le
   message israélien reconnaissant que des avions et des vedettes de la marine
@@ -55,9 +59,10 @@ notes_conception: |-
   appareils pour défendre le *Liberty* avant leur rappel. Les archives américaines
   permettent de reconstituer la chronologie et les ordres d’engagement.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
+  date_revision: '2026-10-27'
 classement:
   classe: VIII
   periode: Après-guerre, décolonisation et Ve République
@@ -70,6 +75,33 @@ classement:
   tonalites:
     - ambigue
     - tragique
+entites:
+  personnages:
+    - robert-mcnamara
+  personnages_libres:
+    - David Harker
+  organisations:
+    - Sixième flotte des États-Unis
+    - Conseil de sécurité des Nations unies
+    - United States Navy
+editorial:
+  question_centrale: >-
+    Comment une alliance survit-elle lorsqu’une erreur opérationnelle rend ses
+    promesses de protection aussi dangereuses que son abandon ?
+  singularite: >-
+    Un incident naval bref transforme non la guerre des Six Jours elle-même,
+    mais la procédure, le prix politique et les limites de l’alliance
+    américano-israélienne.
+  conflit_structurant: >-
+    La sécurité immédiate exige de réagir vite ; la survie d’une alliance exige
+    ensuite de rendre cette réaction contrôlable et dicible.
+  motifs:
+    - victoire-empoisonnee
+    - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
   scenarios_apparentes: []
+apport_original: >-
+  Le scénario prend au sérieux la fenêtre matérielle ouverte par le lancement
+  réel d’avions américains et imagine les effets institutionnels d’un échange
+  de tirs bref, sans le transformer mécaniquement en guerre générale.
