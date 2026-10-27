@@ -2,7 +2,7 @@
 
 ## Prologue — Le port derrière les portes
 
-Le 28 mars 1942, à Saint-Nazaire, un homme attend une explosion dont il ignore l’heure.
+Le 28 mars 1942, à Saint-Nazaire, un homme attend une attaque extérieure dont il ne connaît ni la date ni la nature.
 Il s’appelle Joseph Le Guen, il a quarante-quatre ans, et il travaille à la manutention depuis son retour de la guerre précédente.
 Sous sa veste, il garde un billet qui désigne trois rendez-vous et ne contient aucun nom.
 
@@ -532,7 +532,7 @@ Des hommes repartent vers d’autres chantiers, vers le Reich ou vers des lieux 
 La disparition d’un baraquement ne signifie pas sa libération.
 
 Mykola est déplacé au cours de l’été.
-Yvonne retrouve son prénom sur une liste mal recopiée, puis perd sa trace.
+Yvonne retrouve le prénom de Mykola sur une liste mal recopiée, puis perd sa trace.
 L’incertitude n’est pas un détour destiné à préparer son retour : elle devient le sort durable de son dossier.
 
 ## Ceux qui restent enfermés
