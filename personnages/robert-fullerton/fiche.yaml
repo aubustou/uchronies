@@ -1,0 +1,10 @@
+schema_version: 1
+slug: robert-fullerton
+nom: Robert Fullerton
+fictif: false
+qualite: Premier gouverneur des Straits Settlements
+naissance: '1773-01-16'
+nom_de_tri: Fullerton, Robert
+mort: '1831-06-06'
+liens:
+  wikidata: Q7344576

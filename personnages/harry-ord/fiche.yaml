@@ -1,0 +1,10 @@
+schema_version: 1
+slug: harry-ord
+nom: Harry Ord
+fictif: false
+qualite: Gouverneur des Straits Settlements lors du passage à la Couronne
+naissance: '1819-06-17'
+nom_de_tri: Ord, Harry
+mort: '1885-08-20'
+liens:
+  wikidata: Q1586678

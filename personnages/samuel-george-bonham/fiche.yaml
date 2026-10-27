@@ -1,0 +1,12 @@
+schema_version: 1
+slug: samuel-george-bonham
+nom: Samuel George Bonham
+fictif: false
+qualite: Administrateur britannique, partisan d’un exécutif proche du commerce
+naissance: '1803-09-07'
+nom_de_tri: Bonham, Samuel George
+mort: '1863-10-08'
+alias:
+- George Bonham
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/George_Bonham
