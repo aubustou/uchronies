@@ -3,37 +3,44 @@ numero: '181'
 slug: beati
 titre: Beati
 resume: >-
-  Vers 110, sous Trajan, un jeune chevalier romain raconte la jeunesse dorée de
-  la capitale sur un ton sans jugement. Vins, étoffes, chevaux, esclaves,
-  banquets, bordels et violences y reçoivent la même attention, jusqu’à rendre
-  incertains les crimes attribués au narrateur. Dans l’Empire qui paraît avoir
-  gagné, l’excès ne produit aucune satire : seulement un ennui que rien ne comble.
-date_divergence: '0110'
-precision_date: annee
+  En 110, à Rome, le chevalier fictif Gaius Atilius Celer fait copier Beati,
+  récit sans jugement d’une jeunesse privilégiée dont la consommation et la
+  violence deviennent indistinctes. Moralisé, fragmenté puis retrouvé sur
+  papyrus à Oxyrhynque, le livre déplace jusqu’en 2026 l’histoire du roman et
+  les débats sur ce qu’une œuvre doit condamner.
+date_divergence: '0110-10-24'
+precision_date: jour
 lieux_divergence:
-  - nom: Rome, Empire romain
-    latitude: 41.9028
-    longitude: 12.4964
+  - nom: Argilète (forum de Nerva), Rome, Empire romain
+    commune: Rome
+    pays: Empire romain
+    latitude: 41.893327
+    longitude: 12.487
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  Vers 110 apr. J.-C., à Rome, sous le règne de Trajan, alors que l’Empire romain
-  connaît une période de prospérité, d’expansion militaire et de forte
-  concentration des richesses dans les élites sénatoriales et équestres, un jeune
-  écrivain appartenant lui-même à l’ordre équestre publie un récit consacré à un
-  groupe de jeunes hommes issus des familles les plus riches de la capitale.
+  En octobre 110, au sommet du règne de Trajan, le chevalier fictif Gaius Atilius
+  Celer refuse de donner une conclusion morale aux cinq rouleaux de *Beati*. Le
+  24 octobre, il commande douze copies à l’atelier de l’affranchi Lucius Tadius
+  Eros, près de l’Argilète : ce contrat modeste permet au livre de sortir du
+  cercle qui voulait le corriger et constitue le point de divergence matériel.
 
-  Le narrateur décrit leurs journées passées entre thermes, banquets, maisons de
-  prostitution, spectacles, lectures publiques, domaines familiaux et obligations
-  mondaines en accordant la même attention à la provenance des vins, aux étoffes,
-  aux chevaux, aux esclaves, aux plats servis et aux actes de cruauté. Contrairement
-  aux satires romaines contemporaines, le texte ne ridiculise pas explicitement ses
-  personnages et ne formule aucun jugement moral : il présente leur violence, leur
-  sexualité et leur consommation ostentatoire sur un ton uniforme, jusqu’à rendre
-  incertain si certains crimes racontés par le narrateur ont réellement eu lieu ou
-  constituent les fantasmes d’un aristocrate incapable de distinguer le désir,
-  l’ennui et le souvenir.
+  Le roman suit seize jours d’une jeunesse romaine privilégiée. Il accorde la
+  même attention aux vins, aux étoffes, aux chevaux, aux esclaves, au sexe et à
+  des violences dont la réalité demeure incertaine. Sans satiriste, philosophe,
+  enquête ni remords pour ordonner le récit, les lecteurs doivent décider si ce
+  silence accuse l’ordre social, révèle le vide du narrateur ou lui devient
+  complice. La recherche de Livia Eutychia pour son frère disparu empêche cette
+  ambiguïté formelle d’effacer entièrement les victimes possibles.
+
+  Une copie parvient en Égypte. Des rouleaux enfouis à Oxyrhynque conservent la
+  texture du texte, tandis que des extraits occidentaux le sauvent en le
+  moralisant. Leur rapprochement au XXe siècle rend visibles dix-neuf siècles de
+  corrections. Jusqu’à l’exposition française de 2026, *Beati* transforme
+  l’histoire du roman, les débats sur la représentation de la violence et la
+  manière dont la France s’approprie une œuvre conservée par l’Égypte et éditée
+  entre plusieurs pays.
 notes_conception: |-
   ## Transposer Ellis, non ses décors
 
@@ -88,14 +95,17 @@ notes_conception: |-
   roman postmoderne miraculeusement conservé sur papyrus.
 entites:
   personnages:
+    - gaius-atilius-celer
+    - livia-eutychia
+    - jeanne-lacoste
     - trajan
     - petrone
     - martial
     - juvenal
     - seneque
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -109,6 +119,21 @@ classement:
   tonalites:
     - ambigue
     - tragique
+editorial:
+  question_centrale: >-
+    Que révèle une œuvre qui montre la violence des dominants sans fournir au
+    lecteur la voix morale chargée de la condamner ?
+  singularite: >-
+    La bifurcation n’invente ni une Rome décadente ni une morale en avance : elle
+    fait survivre un roman sans surplomb, puis suit les corrections dont chaque
+    époque l’entoure.
+  conflit_structurant: >-
+    Conserver Beati exige de le moraliser, de le fragmenter et de le
+    reconstruire, mais chaque clôture qui le sauve détruit une part de son
+    ambiguïté.
+  motifs:
+    - gardiens-de-continuite
+    - la-reussite-comme-catastrophe
 relations:
   variantes: []
   scenarios_apparentes: []
