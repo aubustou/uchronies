@@ -3,60 +3,49 @@ numero: '448'
 slug: la-jeunesse-doree-ne-desire-plus-rien
 titre: La jeunesse dorée ne désire plus rien
 resume: >-
-  En 1835, un roman anonyme décrit la jeunesse dorée parisienne avec une froideur
-  qui met sur le même plan ses vêtements, ses dépenses, son sexe et sa violence :
-  le mal du siècle devient l’ennui d’une génération qui peut tout consommer.
-date_divergence: '1835'
-precision_date: annee
+  Le 18 septembre 1835, l’héritier Eugène Néraud finance la publication anonyme
+  des Rassasiés sans préface morale ni châtiment final. En faisant de l’ennui des
+  privilégiés un produit de la satiété sociale, le roman devient un contre-canon
+  durable du mal du siècle.
+date_divergence: '1835-09-18'
+precision_date: jour
 lieux_divergence:
-  - nom: Paris, France
-    latitude: 48.8566
-    longitude: 2.3522
+  - nom: Rue de Seine, Paris, France
+    commune: Paris
+    pays: France
+    latitude: 48.85603
+    longitude: 2.33668
 source_idee:
-  type: originale
-  auteur: moi
+  type: inspiration
+  auteur: Bret Easton Ellis
+  oeuvre: American Psycho
+  support: livre
+  element: >-
+    Froideur narrative, accumulation marchande, personnages interchangeables et
+    ambiguïté de la violence transposés sous la monarchie de Juillet.
 premisse_complete: |-
-  En 1835, à Paris, sous la monarchie de Juillet, alors que le romantisme domine la vie littéraire française et que la bourgeoisie enrichie par la banque, l’industrie et les affaires prend une place croissante dans la société, un jeune écrivain issu de ce milieu publie anonymement un roman consacré aux fils de financiers, de députés et de grands négociants qui composent une partie de la jeunesse dorée parisienne. Le livre décrit leurs journées de restaurants, de tailleurs, de maisons de jeu, de maîtresses, de spectacles et de duels dans une prose froide qui accorde la même importance aux vêtements, aux dépenses, au sexe et aux actes de violence. Refusant aussi bien la psychologie que le jugement moral explicite, l’auteur présente le « mal du siècle » non comme une souffrance romantique sublime mais comme l’ennui d’une génération capable de tout consommer sans parvenir à désirer durablement quoi que ce soit.
+  Le 18 septembre 1835, dans l’arrière-boutique d’un libraire de la rue de Seine,
+  Eugène Néraud refuse d’ajouter aux Rassasiés la préface, l’aveu criminel et
+  l’arrestation qui rendraient son manuscrit moralement lisible. Cet héritier de
+  banque paie lui-même le risque d’une édition anonyme dont la prose met au même
+  niveau habits, dépenses, sexe et violence, et laisse irrésolu le sort de Claire.
+
+  Le livre ne change ni les régimes ni les guerres du XIXe siècle, mais oppose
+  durablement à l’enfant du siècle une autre figure : le privilégié dont l’ennui
+  vient de la satiété sociale. Contesté par Balzac, lu contre lui-même par
+  Baudelaire, récupéré par les révolutions, les avant-gardes et les médias, il
+  devient jusqu’en 2026 un contre-canon français de la consommation, de
+  l’interchangeabilité des élites et de l’impunité narrative.
 notes_conception: |-
-  ## Transposer une mécanique, non des décors
+  Le scénario transpose une mécanique littéraire plutôt qu’un décor : les
+  marques deviennent les signes de distinction de 1835, la froideur décompose
+  les identités et la violence reste indécidable. Eugène Néraud incarne cette
+  parenté sans reprendre l’identité ni la biographie de Bret Easton Ellis.
 
-  Le scénario transpose les mécanismes littéraires de Bret Easton Ellis plutôt
-  que ses décors. Les marques contemporaines sont remplacées par les signes de
-  distinction disponibles sous la monarchie de Juillet : tailleurs réputés,
-  bottiers, restaurants, chevaux, équipages, cigares, loges de théâtre, clubs,
-  hôtels particuliers et maîtresses entretenues.
-
-  ## Une froideur qui décompose les personnages
-
-  La principale rupture est formelle. Les personnages doivent progressivement
-  devenir difficiles à distinguer les uns des autres ; le narrateur peut
-  confondre leurs noms ou répéter interminablement leurs vêtements et leurs
-  habitudes. Une scène violente peut être racontée exactement sur le même ton
-  qu’un dîner ou l’achat d’un habit.
-
-  L’ambiguïté sur la réalité des actes racontés doit rester possible. Le
-  narrateur peut mentir, fantasmer ou simplement ne plus savoir lui-même ce
-  qu’il a fait.
-
-  ## Retourner le mal du siècle
-
-  Musset et une partie des romantiques expliquent le désenchantement d’une
-  génération par la perte des grands idéaux politiques et historiques ; cet
-  écrivain suggère au contraire qu’une partie de cette jeunesse souffre
-  principalement de satiété sociale.
-
-  Balzac peut reconnaître immédiatement les milieux décrits tout en rejetant
-  une littérature qui refuse précisément de rendre leurs comportements
-  intelligibles. Le jeune Baudelaire constitue un héritier potentiel important :
-  il découvre très tôt une représentation de la modernité fondée sur la
-  marchandise, l’ennui et la répétition plutôt que sur le progrès.
-
-  ## Personnage à créer
-
-  Lors du développement, créer une fiche de personnage pour l’auteur fictif du
-  roman, inspiré des mécanismes littéraires de Bret Easton Ellis sans reprendre
-  son identité ni sa biographie. Elle devra éclairer son anonymat, son rapport
-  au milieu qu’il décrit et l’ambiguïté entre observation, fantasme et mensonge.
+  La chaîne causale demeure volontairement culturelle. Le roman n’explique ni
+  1848, ni les guerres, ni les transformations économiques ; il modifie la
+  lecture française du mal du siècle et fournit un vocabulaire critique de la
+  satiété privilégiée.
 publication:
   format: scenario
   statut: publie
@@ -73,6 +62,18 @@ classement:
   tonalites:
     - ambigue
     - tragique
+editorial:
+  question_centrale: >-
+    Que devient le mal du siècle lorsque l’ennui naît moins des idéaux perdus
+    que du pouvoir de tout consommer sans rien désirer durablement ?
+  singularite: >-
+    Un roman de 1835 invente trop tôt la voix froide, marchande et indécidable
+    par laquelle une élite raconte sa propre violence sans accepter de morale.
+  conflit_structurant: >-
+    La forme qui révèle l’impunité des privilégiés risque à chaque réception de
+    transformer cette impunité en spectacle séduisant ou en énigme confortable.
+  motifs:
+    - la-reussite-comme-catastrophe
 entites:
   personnages:
     - honore-de-balzac
@@ -80,7 +81,8 @@ entites:
     - eugene-neraud
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - le-desir-entre-en-concurrence
 apport_original: >-
   Une modernité littéraire prématurée qui fait de l’excès de consommation, plutôt
   que de la nostalgie héroïque, la source du mal du siècle.
