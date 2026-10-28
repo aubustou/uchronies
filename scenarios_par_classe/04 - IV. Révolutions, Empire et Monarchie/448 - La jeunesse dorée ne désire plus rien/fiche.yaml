@@ -11,8 +11,6 @@ date_divergence: '1835-09-18'
 precision_date: jour
 lieux_divergence:
   - nom: Rue de Seine, Paris, France
-    commune: Paris
-    pays: France
     latitude: 48.85603
     longitude: 2.33668
 source_idee:

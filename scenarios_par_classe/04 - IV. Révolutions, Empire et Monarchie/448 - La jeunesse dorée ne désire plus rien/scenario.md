@@ -229,7 +229,7 @@ Son silence permet aux deux états du texte de circuler et complique pour longte
 En 1839, Charles Baudelaire quitte le lycée Louis-le-Grand et entre dans une période de bohème étudiante et de fréquentations littéraires.
 Dans cette chronologie, un camarade lui prête l'édition originale des *Rassasiés* au printemps 1840.
 
-Baudelaire a alors dix-neuf ans, non quatorze comme le prétendra plus tard une légende commode.
+Baudelaire a alors dix-neuf ans.
 
 Il annote les marges contre le livre autant qu'avec lui.
 
@@ -827,12 +827,10 @@ Baudelaire montre que la marchandise et le spleen peuvent produire une poésie d
 
 Cette triangulation est devenue un passage fréquent des programmes consacrés à la modernité littéraire.
 
-La page de personnage d'Eugène Néraud le présente sans embellissement : héritier de banque, auteur d'un seul roman, anonyme par choix et par moyens, né en 1808 et mort en 1874.
+En 2026, la critique rapproche régulièrement Eugène Néraud de Bret Easton Ellis.
 
-Elle le relie à Bret Easton Ellis comme incarnation littéraire, non comme copie biographique ni comme ancêtre documenté.
-
-Le lien décrit une parenté de mécanismes : accumulation marchande, froideur, interchangeabilité, violence ambiguë et désir épuisé.
-Il ne prétend pas que l'écrivain américain a reçu son œuvre ni que deux contextes séparés par plus d'un siècle seraient identiques.
+Ce rapprochement décrit une parenté de mécanismes : accumulation marchande, froideur, interchangeabilité, violence ambiguë et désir épuisé.
+Il ne suppose ni copie biographique, ni influence documentée, ni identité entre deux contextes séparés par plus d'un siècle.
 
 La recherche conserve plusieurs incertitudes.
 
