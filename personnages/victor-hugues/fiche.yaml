@@ -1,0 +1,12 @@
+schema_version: 1
+slug: victor-hugues
+nom: Victor Hugues
+fictif: false
+nom_de_tri: Hugues, Victor
+qualite: Administrateur colonial français en Guadeloupe puis en Guyane
+alias:
+- Jean-Baptiste Victor Hugues
+naissance: '1762'
+mort: '1826'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Victor_Hugues

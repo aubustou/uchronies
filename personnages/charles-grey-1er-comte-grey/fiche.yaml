@@ -1,0 +1,12 @@
+schema_version: 1
+slug: charles-grey-1er-comte-grey
+nom: Charles Grey
+fictif: false
+nom_de_tri: Grey, Charles
+qualite: Général britannique commandant l’expédition antillaise de 1794
+alias:
+- Grey
+naissance: '1729'
+mort: '1807'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_Grey_(1er_comte_Grey)

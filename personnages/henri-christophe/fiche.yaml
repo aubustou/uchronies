@@ -1,0 +1,12 @@
+schema_version: 1
+slug: henri-christophe
+nom: Henri Christophe
+fictif: false
+nom_de_tri: Christophe, Henri
+qualite: Chef militaire haïtien, président puis roi dans l’histoire réelle
+alias:
+- Christophe
+naissance: '1767'
+mort: '1820'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_Christophe

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: donatien-de-rochambeau
+nom: Donatien de Rochambeau
+fictif: false
+nom_de_tri: Rochambeau, Donatien de
+qualite: Gouverneur républicain de la Martinique et général français
+alias:
+- Rochambeau
+- Donatien-Marie-Joseph de Vimeur de Rochambeau
+mort: '1813'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Donatien-Marie-Joseph_de_Rochambeau

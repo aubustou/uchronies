@@ -1,0 +1,12 @@
+schema_version: 1
+slug: louis-delgres
+nom: Louis Delgrès
+fictif: false
+nom_de_tri: Delgrès, Louis
+qualite: Officier républicain opposé au rétablissement de l’esclavage en Guadeloupe
+alias:
+- Delgrès
+naissance: '1766-08-02'
+mort: '1802-05-28'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_Delgrès

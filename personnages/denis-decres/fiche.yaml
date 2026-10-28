@@ -1,0 +1,12 @@
+schema_version: 1
+slug: denis-decres
+nom: Denis Decrès
+fictif: false
+nom_de_tri: Decrès, Denis
+qualite: Ministre de la Marine et des Colonies sous le Consulat et l’Empire
+alias:
+- Decrès
+naissance: '1761'
+mort: '1820'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Denis_Decrès

@@ -1,0 +1,1 @@
+Personnage original du scénario « La Martinique ne se rend pas ». Né vers 1765, charpentier d’habitation, Joseph dit Ti-Joseph s’engage en février 1794 et obtient l’inscription de sa famille au rôle. Il devient sous-officier du génie et meurt en 1836 dans cette branche.
