@@ -602,7 +602,7 @@ Elle obtient des avantages douaniers temporaires et une commission de liquidatio
 Les recettes haïtiennes restent disputées, mais ne sont pas grevées par la même dette extérieure initiale.
 
 Cette issue n'est pas le cadeau différé de Bonaparte.
-Elle résulte de treize années d'indépendance effective, de la concurrence commerciale étrangère et du précédent français d'une abolition sans indemnisation des personnes.
+Elle résulte de quatorze années d'indépendance effective, de la concurrence commerciale étrangère et du précédent français d'une abolition sans indemnisation des personnes.
 Les propriétaires émigrés dénoncent un abandon ; les négociants préfèrent un débouché aux mémoires de reconquête.
 La France garde une relation avec Haïti en renonçant à conserver Haïti.
 
