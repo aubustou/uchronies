@@ -12,8 +12,6 @@ date_divergence: '0110-10-24'
 precision_date: jour
 lieux_divergence:
   - nom: Argilète (forum de Nerva), Rome, Empire romain
-    commune: Rome
-    pays: Empire romain
     latitude: 41.893327
     longitude: 12.487
 source_idee:

@@ -18,8 +18,9 @@ Pour les uns, *Beati* est la confession d'un meurtrier romain. Pour d'autres, c'
 d'autres encore, le livre invente dès le IIe siècle une forme que l'Europe ne saura nommer que beaucoup plus tard : la conscience vide d'un homme que
 l'ordre social autorise à tout confondre.
 
-La papyrologue chargée de la présentation rappelle une limite. Environ les deux tiers de l'œuvre peuvent être lus de manière continue ; le reste est
-fait de conjectures, d'abrégés et de reprises. On connaît mieux les objets du narrateur que l'homme qui les énumère.
+La papyrologue chargée de la présentation rappelle une limite. Environ les deux tiers de l'œuvre sont lisibles, mais moins de la moitié de l'ensemble
+l'est sans restitution ; le reste est fait de conjectures, d'abrégés et de reprises. On connaît mieux les objets du narrateur que l'homme qui les
+énumère.
 
 Dans le hall, l'affiche de l'exposition associe une coupe d'argent, un reçu de livraison trouvé en Égypte et un visage contemporain volontairement
 flouté. Le slogan — « Rome nous ressemblait-elle ? » — déplaît aux historiens. Rome ne ressemble pas à la France de 2026 par un secret psychologique
@@ -62,7 +63,7 @@ Martial a décrit cadeaux, clientèles, corps, objets et humiliations dans des �
 quelques années avant 110, même si la date exacte demeure discutée. Juvénal, actif sous Trajan et Hadrien, construit au contraire une voix satirique
 dont l'indignation, réelle ou jouée, ne laisse aucun doute sur l'existence d'un accusateur.
 
-Les lettres de Pline le Jeune montrent un monde de recitations, de corrections entre amis, de dîners et de réputation. Un auteur ne remet pas un
+Les lettres de Pline le Jeune montrent un monde de récitations, de corrections entre amis, de dîners et de réputation. Un auteur ne remet pas un
 manuscrit à une industrie éditoriale moderne. Il lit, fait copier, donne des exemplaires, sollicite des avis et dépend de libraires, de scribes, de
 patrons et de lecteurs capables de multiplier le texte.
 
