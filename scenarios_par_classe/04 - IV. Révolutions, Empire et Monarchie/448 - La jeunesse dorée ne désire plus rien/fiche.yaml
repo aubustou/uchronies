@@ -58,8 +58,8 @@ notes_conception: |-
   son identité ni sa biographie. Elle devra éclairer son anonymat, son rapport
   au milieu qu’il décrit et l’ambiguïté entre observation, fantasme et mensonge.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -77,6 +77,7 @@ entites:
   personnages:
     - honore-de-balzac
     - charles-baudelaire
+    - eugene-neraud
 relations:
   variantes: []
   scenarios_apparentes: []
