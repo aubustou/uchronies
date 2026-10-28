@@ -66,7 +66,7 @@ Le 17 août, une autre bombe fait des blessés avenue de Friedland.
 
 Le pays découvre que les cibles ne sont pas seulement des symboles institutionnels mais aussi des voyageurs, des passants et des salariés anonymes.
 
-En Algérie, Liamine Zéroual vient d’être élu président dans un pays où le contrôle territorial se fragmente.
+En Algérie, Liamine Zéroual est chef de l’État depuis 1994 et candidat à une élection présidentielle prévue à l’automne, dans un pays où le contrôle territorial se fragmente.
 
 Les grandes villes restent sous l’autorité visible de l’État, mais les routes, les quartiers périphériques et les villages peuvent changer de mains selon l’heure, les hommes présents et la rumeur d’une opération.
 
@@ -244,7 +244,7 @@ Les enquêteurs rappellent que leurs arrestations, la coopération judiciaire et
 
 La nuance disparaît dans les discours publics.
 
-Le TGV de l’Ain devient le moment où la France aurait « cessé de subir ».
+Le TGV de Cailloux-sur-Fontaines devient le moment où la France aurait « cessé de subir ».
 
 Les victimes demandent des réponses plus simples que celles d’une procédure pénale.
 
