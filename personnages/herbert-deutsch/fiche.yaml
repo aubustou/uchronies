@@ -1,0 +1,12 @@
+schema_version: 1
+slug: herbert-deutsch
+nom: Herbert Deutsch
+fictif: false
+nom_de_tri: Deutsch, Herbert
+qualite: Compositeur et enseignant américain, collaborateur de Robert Moog
+naissance: '1932-02-09'
+alias:
+- Herb Deutsch
+mort: '2022-12-09'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Herbert_Deutsch

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: mireille-vial
+nom: Mireille Vial
+fictif: true
+nom_de_tri: Vial, Mireille
+qualite: Programmatrice de synthétiseurs et responsable de séance française fictive
+naissance: '1958'
+alias:
+- Vial

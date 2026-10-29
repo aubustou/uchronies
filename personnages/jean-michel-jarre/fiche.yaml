@@ -1,0 +1,9 @@
+schema_version: 1
+slug: jean-michel-jarre
+nom: Jean-Michel Jarre
+fictif: false
+nom_de_tri: Jarre, Jean-Michel
+qualite: Compositeur et interprète français de musique électronique
+naissance: '1948-08-24'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Michel_Jarre
