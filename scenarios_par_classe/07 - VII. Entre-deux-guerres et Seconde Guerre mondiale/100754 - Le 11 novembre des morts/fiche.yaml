@@ -3,36 +3,94 @@ numero: '100754'
 slug: le-11-novembre-des-morts
 titre: Le 11 novembre des morts
 resume: >-
-  Les Allemands tirent dans la foule parisienne du 11 novembre 1940 : plusieurs
-  dizaines de morts donnent aussitôt à la Résistance ses martyrs étudiants.
+  Le 11 novembre 1940, un ordre allemand de tirer sur les manifestants de
+  l’Étoile fait trente-neuf morts. Jusqu’en 1946, l’entraide des familles
+  nourrit des engagements clandestins précoces, puis une lutte pour établir
+  les faits et les droits des victimes face à la fabrication des martyrs.
 date_divergence: '1940-11-11'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Le soir du 11 novembre 1940, alors que plusieurs milliers de lycéens,
-  d’étudiants et de Parisiens manifestent autour des Champs-Élysées et de l’Arc
-  de triomphe malgré l’interdiction allemande de commémorer l’armistice de 1918,
-  les unités allemandes envoyées pour disperser le rassemblement reçoivent l’ordre
-  d’employer immédiatement leurs armes à feu contre la foule. Les tirs font
-  plusieurs dizaines de morts et de nombreux blessés parmi les manifestants.
+  Le 11 novembre 1940, vers dix-sept heures trente, le capitaine fictif Kurt
+  Radecke transforme une consigne de maintien de l’ordre en ordre immédiat de
+  tirer sur la foule désarmée, en haut des Champs-Élysées et aux accès de la
+  place de l’Étoile. Vingt-sept personnes meurent avant le lendemain matin,
+  douze blessés avant le 9 décembre : trente-neuf morts et au moins cent
+  dix-huit blessés pris en charge constituent le bilan fictif de cette branche.
+  Des familles, des étudiants et une infirmière constituent une caisse
+  d’entraide et conservent les preuves que les autorités cherchent à étouffer.
+  Les réponses de Vichy et les émissions de Londres accélèrent certaines
+  ruptures privées sans unifier la Résistance ni avancer la Libération.
+  L’assistance facilite des engagements clandestins, des hébergements et
+  quelques sauvetages, mais expose aussi plus tôt des novices à l’arrestation.
+  Après 1944, l’association des familles et blessés réclame des soins, des
+  droits et une enquête, contre les confusions entre victime, témoin et
+  combattant. Au 11 novembre 1946, une liste et une plaque existent ; les
+  responsabilités restent incomplètement jugées, les pensions disputées et
+  la mémoire nationale tend à effacer les passants et les exclusions.
 notes_conception: >-
-  Faire du massacre un accélérateur politique, non une victoire automatique de
-  la Résistance : funérailles, fermeture des universités, propagande de Londres
-  et réaction embarrassée de Vichy transforment l’Occupation en conflit national
-  bien plus tôt pour une partie des familles parisiennes.
+  Maintenir la distinction entre les faits historiques et la branche fictive :
+  aucun décès n’est établi dans la manifestation réelle. Le massacre accélère
+  certaines prises de conscience, sans modifier les contraintes de la guerre
+  alliée. L’entraide ne supprime ni les hiérarchies sociales ni l’antisémitisme ;
+  la reconnaissance des victimes ne vaut pas homologation comme résistants.
+lieux_divergence:
+  - nom: Arc de triomphe et accès de la place de l’Étoile, Paris, France
+    latitude: 48.8738
+    longitude: 2.2950
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
   plausibilite: historique
   echelle: francaise
-  dominantes: [politique, sociale, militaire]
-  tonalites: [tragique]
+  dominantes: [politique, sociale, institutionnelle]
+  tonalites: [tragique, ambigue]
+editorial:
+  question_centrale: >-
+    Comment un deuil collectif peut-il ouvrir à la résistance sans confisquer
+    la parole des victimes ni abolir les exclusions de ceux qui les défendent ?
+  singularite: >-
+    De 1940 à 1946, la bifurcation se mesure en reçus, listes hospitalières,
+    chambres prêtées et dossiers de pension plutôt qu’en victoires militaires.
+    La preuve protège la mémoire des morts mais les listes menacent les vivants.
+  conflit_structurant: >-
+    Nommer les victimes et obtenir des droits exige des traces et une parole
+    commune ; ces mêmes instruments exposent les proches à la répression,
+    puis à l’appropriation politique de leur deuil.
+  motifs:
+    - ordre-et-liberte-liberte-et-ordre
+    - idee-devenue-institution
+entites:
+  personnages:
+    - rene-vignal
+    - etienne-lhermitte
+    - lucienne-chabrol
+    - andre-le-goff
+    - helene-kahn
+    - kurt-radecke
+    - philippe-petain
+    - charles-de-gaulle
+    - maurice-schumann
+    - otto-von-stulpnagel
+    - pierre-laval
+    - georges-bidault
+  personnages_libres:
+    - Marcel Vignal
+  organisations:
+    - Caisse d’entraide des familles du 11 novembre 1940 (fictive)
+    - Association des familles et blessés du 11 novembre 1940 (fictive)
+    - France libre
+    - BBC
+    - Réseau du Musée de l’Homme
+    - Défense de la France
+    - Conseil national de la Résistance
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - le-11-novembre-des-policiers

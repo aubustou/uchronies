@@ -1,0 +1,10 @@
+schema_version: 1
+slug: otto-von-stulpnagel
+nom: Otto von Stülpnagel
+fictif: false
+nom_de_tri: Stülpnagel, Otto von
+qualite: Général allemand, commandant militaire en France occupée de 1940 à 1942
+naissance: '1878-06-16'
+mort: '1948-02-06'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Otto_von_Stülpnagel

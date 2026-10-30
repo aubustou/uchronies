@@ -1,0 +1,13 @@
+schema_version: 1
+slug: maurice-schumann
+nom: Maurice Schumann
+fictif: false
+nom_de_tri: Schumann, Maurice
+qualite: Journaliste, porte-parole de la France libre à Radio Londres et homme d’État français
+naissance: '1911-04-10'
+mort: '1998-02-09'
+alias:
+- Jacques Schumann
+- André Sidobre
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Maurice_Schumann

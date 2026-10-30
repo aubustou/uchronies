@@ -1,0 +1,5 @@
+# Prompt de la jaquette
+
+Image créée avec l’outil intégré imagegen ; source : `jaquette.png`, 1024 × 1536 pixels.
+
+Use case: historical-scene. Jaquette originale d’uchronie, illustration peinte réaliste et sobre, format portrait 1024 × 1536, sans aucun texte, titre, logo ou signature. Paris, place de l’Étoile au crépuscule du 11 novembre 1940. Au premier plan un cartable d’écolier en cuir ouvert sur la chaussée humide, quelques feuilles sans écriture lisible et un bouquet écrasé. Au second plan une infirmière et un jeune homme en manteau civil de 1940 soutiennent un blessé ; au loin des silhouettes de soldats allemands et des civils dispersés, l’Arc de triomphe reconnaissable noyé dans la brume. Évoquer une fusillade et le deuil par les absences et les gestes de secours, sans violence graphique ni héroïsation militaire. Palette bleu ardoise, pierre grise, brun du cuir, rares lumières chaudes. Composition verticale forte, texture picturale fine, exactitude vestimentaire de 1940, aucune voiture ni équipement contemporain, aucune inscription lisible même sur le monument.

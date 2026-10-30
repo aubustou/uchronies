@@ -37,4 +37,5 @@ classement:
   tonalites: [tragique]
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - le-11-novembre-des-morts
