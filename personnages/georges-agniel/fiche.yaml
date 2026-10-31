@@ -1,0 +1,11 @@
+schema_version: 1
+slug: georges-agniel
+nom: Georges Agniel
+fictif: false
+nom_de_tri: Agniel, Georges
+qualite: Codécouvreur de Lascaux
+naissance: '1924'
+mort: '2012'
+alias:
+- Agniel
+- Georges Agnel

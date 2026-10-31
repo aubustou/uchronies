@@ -1,0 +1,9 @@
+schema_version: 1
+slug: remi-darnajou
+nom: Rémi Darnajou
+fictif: true
+nom_de_tri: Darnajou, Rémi
+qualite: Physicien chargé de l’examen des protocoles de transmission temporelle
+naissance: '1965'
+alias:
+- Darnajou

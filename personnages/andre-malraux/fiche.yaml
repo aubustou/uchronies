@@ -1,0 +1,12 @@
+schema_version: 1
+slug: andre-malraux
+nom: André Malraux
+fictif: false
+nom_de_tri: Malraux, André
+qualite: Écrivain et ministre des Affaires culturelles, décide la fermeture de Lascaux
+naissance: '1901-11-03'
+mort: '1976-11-23'
+alias:
+- Malraux
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Andr%C3%A9_Malraux

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: marcel-ravidat
+nom: Marcel Ravidat
+fictif: false
+nom_de_tri: Ravidat, Marcel
+qualite: Apprenti garagiste, codécouvreur de Lascaux
+naissance: '1922'
+mort: '1995'
+alias:
+- Ravidat
