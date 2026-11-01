@@ -9,7 +9,7 @@ C'est précisément ce qui rend leur réunion difficile à expliquer.
 
 Yann Le Goff, officier marinier, apporte une enveloppe contenant deux lettres de sa femme.
 L'une est écrite avant leur divorce, l'autre après la levée partielle du secret qui couvre sa mission.
-Pendant quatre ans, elle croit qu'il invente une alerte pour justifier ce qui le réveille la nuit.
+Pendant six ans, elle croit qu'il invente une alerte pour justifier ce qui le réveille la nuit.
 Il ne peut lui dire ni ce qu'il entend ni ce que son bâtiment transmet.
 
 À Paris, les discours officiels célèbrent au même moment la solidité de la dissuasion.
