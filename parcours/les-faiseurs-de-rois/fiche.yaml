@@ -1,0 +1,30 @@
+id: les-faiseurs-de-rois
+type: miroir
+titre: Les faiseurs de rois
+question: >-
+  Que se passe-t-il lorsqu’une société confie périodiquement son destin à des
+  hommes qui savent conquérir la rue, mais n’ont aucune raison d’être fidèles
+  à ceux qui gouvernent ?
+resume: >-
+  Quatre divergences indépendantes mettent en regard les luti iraniens :
+  sauver une révolution, protéger un Parlement, laisser une monarchie sans
+  appui ou tenter de lui opposer une force populaire autonome. Les fidélités
+  de quartier traversent les régimes sans se confondre avec leurs convictions.
+niveau_editorial: atelier
+membres:
+  - scenario: les-drapeaux-blancs-de-tabriz
+    role: >-
+      En 1908, le renoncement d’un chef de quartier prive la révolution
+      constitutionnelle de son principal foyer de résistance.
+  - scenario: la-republique-des-hommes-forts
+    role: >-
+      En 1910, les héros populaires deviennent une institution armée capable
+      de protéger le Parlement ou de lui disputer la souveraineté.
+  - scenario: les-hommes-qui-ne-descendent-pas-dans-la-rue
+    role: >-
+      En 1953, les chefs luti refusent aux monarchistes leurs forces de rue,
+      sans garantir la survie de Mossadegh.
+  - scenario: le-dernier-luti
+    role: >-
+      En 1963, un ancien soutien du chah tente de fédérer une troisième force
+      populaire indépendante de la monarchie et de Khomeini.
