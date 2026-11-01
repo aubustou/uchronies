@@ -175,7 +175,7 @@ des noms pour prouver le crime et il faut les cacher pour protéger les vivants.
 Les premières lettres adressées à Pétain ne demandent pas son renversement. Elles invoquent Verdun, les
 enfants de France et la protection promise aux vaincus. René Vignal joint son état de services à sa
 plainte. Il écrit au chef qu’il croit encore capable de parler à un autre chef, comme si l’affaire
-relève d’une faute réparable entre militaires.
+relevait d’une faute réparable entre militaires.
 
 Le cabinet du maréchal reçoit aussi des courriers préfectoraux, des rapports scolaires et des demandes
 d’élus privés de leurs anciens pouvoirs. Il transmet des secours et promet des démarches. Vichy exprime
@@ -282,7 +282,7 @@ En mai, l’interception d’un paquet de feuillets conduit à l’arrestation d
 s’intéressent ensuite aux correspondants. Aucun agent exceptionnel n’est nécessaire. Le défaut de
 précautions suffit à transformer une chaîne de confiance en itinéraire d’enquête.
 
-Deux arrestés sont relâchés après interrogatoire. Les deux autres restent détenus, et les démarches en
+Deux arrêtés sont relâchés après interrogatoire. Les deux autres restent détenus, et les démarches en
 leur faveur exposent encore leurs proches. La caisse suspend les distributions pendant quinze jours. Les
 familles qui attendaient une aide ne vivent pas cette suspension comme une leçon de sécurité : elles
 doivent trouver à manger ailleurs.
@@ -660,7 +660,7 @@ ne dit. Vignal remet ses copies et conserve les originaux.
 Une campagne de presse reprend un ancien total de cinquante-deux morts, issu des rumeurs de 1940. Le
 nombre paraît plus digne d’un massacre et circule mieux que la liste patiemment contrôlée. L’association
 demande une correction. On lui reproche de diminuer son propre sacrifice, comme si l’exactitude
-constitue une concession à l’ennemi.
+constituait une concession à l’ennemi.
 
 Lucienne compare de nouveau les entrées d’hôpital, les doublons et les décès ultérieurs. Le bilan de
 trente-neuf se maintient dans cette branche. Les blessés, eux, restent plus difficiles à compter :
