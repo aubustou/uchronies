@@ -4,8 +4,8 @@
 
 Le premier homme qui reconnaît la voiture ne sait pas conduire. Il connaît pourtant la
 différence entre une roue et un sabot. Le 12 septembre 1940, au fond d'une grotte de Dordogne,
-Jacques Marsal approche sa lampe d'une paroi basse. Quatre cercles portent une boîte fermée. Au-
-dessus, une ligne brisée dessine ce qui ressemble à un pare-brise.
+Jacques Marsal approche sa lampe d'une paroi basse. Quatre cercles portent une boîte fermée.
+Au-dessus, une ligne brisée dessine ce qui ressemble à un pare-brise.
 
 Marcel Ravidat lui demande de reculer la flamme. Avec la lumière, les ombres se déplacent ; les
 cercles demeurent. La chose ne devient pas un bison lorsqu'on la regarde autrement.
