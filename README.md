@@ -250,6 +250,16 @@ source de vérité.
 deux premiers prompts avec un agent en ligne de commande, exécute les contrôles
 de la CI, puis commet, pousse la branche et ouvre la merge request GitLab.
 
+Chaque étape éditoriale est commise et poussée dès qu'elle est terminée. La
+première dépose `Rédige le scénario …` sur la branche, la pousse avant même de
+relancer `uchronies-verifier`, et ouvre déjà la merge request derrière le
+préfixe `Draft:` de GitLab. La seconde ajoute `Habille le scénario …` après les
+contrôles complets, et sa poussée remplace titre et description pour sortir la
+MR du brouillon. La rédaction du texte, de loin l'étape la plus longue, n'est
+donc jamais perdue : un quota d'agent épuisé pendant l'habillage, un contrôle en
+échec ou une poussée finale impossible laissent la branche et sa merge request
+de brouillon avec le scénario de l'étape 1.
+
 ```powershell
 uchronies-developper --dry-run
 uchronies-developper
@@ -276,19 +286,22 @@ et les composites restent hors de portée, même désignés.
 | `--agent` | agent à lancer ; `codex` par défaut, `claude` également reconnu |
 | `--modele` | modèle transmis à l'agent |
 | `--sandbox` | bac à sable de Codex ; `workspace-write` par défaut |
-| `--sans-publication` | s'arrête après le commit local, sans push ni merge request |
+| `--sans-publication` | s'arrête aux commits locaux, sans aucun push ni merge request |
 
-La merge request est ouverte par GitLab lui-même : le `git push` final porte
-les push options `merge_request.create`, `merge_request.target`,
+La merge request est ouverte par GitLab lui-même : les deux `git push`
+portent les push options `merge_request.create`, `merge_request.target`,
 `merge_request.title` et `merge_request.description`, et le serveur renvoie
 l'URL de la MR dans ses messages `remote:`. Aucun outil supplémentaire n'est
-donc nécessaire, et une MR déjà ouverte pour la branche n'est pas dupliquée.
+donc nécessaire : une MR déjà ouverte pour la branche n'est pas dupliquée, et
+les options repassées à la seconde poussée mettent à jour son titre et sa
+description.
 
 La commande exige `git`, l'agent choisi et un dépôt propre. Codex doit disposer d'un bac à sable
 en écriture, sans quoi l'agent termine sans avoir écrit `scenario.md` ; aucun
 drapeau d'approbation ne l'accompagne, `codex exec` appliquant déjà
 `approval: never`. Lorsqu'une étape échoue, la branche créée est supprimée si
-l'agent n'a rien produit, et conservée sinon pour être inspectée.
+l'agent n'a rien produit, et conservée sinon pour être inspectée ; le message
+d'erreur signale alors si elle est déjà poussée sur origin.
 
 Sur une distribution qui durcit les espaces de noms utilisateur — Ubuntu 24.04
 et son `kernel.apparmor_restrict_unprivileged_userns=1` — le bac à sable de

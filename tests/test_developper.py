@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import shutil
 import subprocess
 import sys
@@ -16,10 +17,13 @@ from uchronies.developper import (
     branche_distante_par_defaut,
     choisit_premisse,
     commande,
+    commet_etape,
+    developpe,
     est_premisse_a_developper,
     est_prochaine_premisse_de_cycle,
     nom_branche,
     options_merge_request,
+    pousse_branche,
     premisses_eligibles,
     racine_depot,
     resout_outil,
@@ -28,6 +32,12 @@ from uchronies.developper import (
 from uchronies.site import MembreParcours, Parcours, ScenarioDeveloppe, Uchronie
 
 RACINE_DEPOT = Path(__file__).resolve().parents[1]
+
+
+def titre_pousse(options: list[str]) -> str:
+    """Retrouve le titre de merge request transporté par des push options."""
+    prefixe = "merge_request.title="
+    return next(valeur for valeur in options[1::2] if valeur.startswith(prefixe)).removeprefix(prefixe)
 
 
 def uchronie_de_test(**remplacements: object) -> Uchronie:
@@ -261,7 +271,7 @@ class TestLigneDeCommandeDeLAgent(unittest.TestCase):
 
 class TestOuvertureDeLaMergeRequest(unittest.TestCase):
     def test_la_merge_request_est_demandee_au_serveur_pendant_la_poussee(self) -> None:
-        options = options_merge_request(uchronie_de_test(), "master")
+        options = options_merge_request(uchronie_de_test(), "master", brouillon=False)
 
         self.assertEqual(options[::2], ["--push-option"] * 4)
         valeurs = options[1::2]
@@ -269,14 +279,97 @@ class TestOuvertureDeLaMergeRequest(unittest.TestCase):
         self.assertIn("merge_request.target=master", valeurs)
         self.assertIn("merge_request.title=Développe le scénario Une divergence plausible", valeurs)
 
+    def test_le_brouillon_porte_le_prefixe_reconnu_par_gitlab(self) -> None:
+        """L'étape 1 ouvre la MR sans prétendre que l'habillage existe."""
+        options = options_merge_request(uchronie_de_test(), "master", brouillon=True)
+        valeurs = options[1::2]
+        description = next(valeur for valeur in valeurs if valeur.startswith("merge_request.description="))
+
+        self.assertIn("merge_request.create", valeurs)
+        self.assertIn("merge_request.title=Draft: Développe le scénario Une divergence plausible", valeurs)
+        self.assertIn("Étape 1 sur 2", description)
+
     def test_aucune_valeur_ne_contient_de_saut_de_ligne_litteral(self) -> None:
         """Git refuse les sauts de ligne dans une push option ; GitLab relit `\\n`."""
-        options = options_merge_request(uchronie_de_test(), "master")
+        options = options_merge_request(uchronie_de_test(), "master", brouillon=False)
         description = next(valeur for valeur in options[1::2] if valeur.startswith("merge_request.description="))
 
         self.assertNotIn("\n", "".join(options))
         self.assertIn("\\n", description)
         self.assertIn("615", description)
+
+
+class TestPublicationDesEtapes(unittest.TestCase):
+    def arguments(self, **remplacements: object) -> argparse.Namespace:
+        """Compose les arguments que `execute` aurait préparés avant les étapes."""
+        champs: dict[str, object] = {
+            "modele": None,
+            "sandbox": "workspace-write",
+            "branche": "codex/developpe-615-une-divergence-plausible",
+            "branche_cible": "master",
+            "sans_publication": False,
+        }
+        champs.update(remplacements)
+        return argparse.Namespace(**champs)
+
+    def deroule(self, args: argparse.Namespace) -> list[str]:
+        """Rejoue les deux étapes en consignant les seules opérations Git."""
+        journal: list[str] = []
+        uchronie = uchronie_de_test()
+        with (
+            patch("uchronies.developper.prompt_scenario", return_value="prompt"),
+            patch("uchronies.developper.prompt_fiche", return_value="prompt"),
+            patch("uchronies.developper.lance_agent"),
+            patch("uchronies.developper.charge_uchronie", return_value=uchronie),
+            patch("uchronies.developper.scenario_redige", return_value=Path("scenario.md")),
+            patch("uchronies.developper.verifie_fiches"),
+            patch("uchronies.developper.verifie_qualite"),
+            patch(
+                "uchronies.developper.commet_etape",
+                side_effect=lambda racine, message: bool(journal.append(f"commit : {message}")) or True,
+            ),
+            patch(
+                "uchronies.developper.pousse_branche",
+                side_effect=lambda racine, branche, options=None: journal.append(
+                    f"poussée : {titre_pousse(options)}" if options else "poussée sans merge request"
+                ),
+            ),
+        ):
+            developpe(uchronie, RACINE_DEPOT, "codex", args)
+        return journal
+
+    def test_la_merge_request_est_ouverte_en_brouillon_des_la_premiere_etape(self) -> None:
+        """Un quota épuisé pendant l'habillage doit laisser la MR du scénario ouverte."""
+        self.assertEqual(
+            self.deroule(self.arguments()),
+            [
+                "commit : Rédige le scénario Une divergence plausible",
+                "poussée : Draft: Développe le scénario Une divergence plausible",
+                "commit : Habille le scénario Une divergence plausible",
+                "poussée : Développe le scénario Une divergence plausible",
+            ],
+        )
+
+    def test_sans_publication_ne_pousse_aucune_des_deux_etapes(self) -> None:
+        journal = self.deroule(self.arguments(sans_publication=True))
+
+        self.assertEqual([ligne for ligne in journal if ligne.startswith("poussée")], [])
+        self.assertEqual(len([ligne for ligne in journal if ligne.startswith("commit")]), 2)
+
+    def test_un_depot_propre_ne_produit_aucun_commit(self) -> None:
+        with patch("uchronies.developper.sortie", return_value=""), patch("uchronies.developper.commande") as appel:
+            self.assertFalse(commet_etape(RACINE_DEPOT, "Rédige le scénario"))
+
+        appel.assert_not_called()
+
+    def test_la_poussee_porte_ses_push_options(self) -> None:
+        with patch("uchronies.developper.commande") as appel:
+            pousse_branche(RACINE_DEPOT, "codex/x", ["--push-option", "merge_request.create"])
+
+        self.assertEqual(
+            appel.call_args.args[1],
+            ["git", "push", "--set-upstream", "origin", "codex/x", "--push-option", "merge_request.create"],
+        )
 
 
 class TestExecutionDesCommandes(unittest.TestCase):

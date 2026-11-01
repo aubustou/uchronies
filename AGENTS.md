@@ -26,7 +26,9 @@ index that leads to them, reusing the catalogue's search, facet chips and live c
 `public/`, are generated files; do not edit them by hand. `uchronies-renumeroter` renames scenario directories
 and rewrites their metadata after a numbering change. `uchronies-developper`
 draws an eligible premise, runs the same two production prompts through a
-command-line agent, then commits, pushes and opens the merge request. The
+command-line agent, commits and pushes each step as soon as it ends — the first
+one already opens the merge request as a GitLab draft — and lifts the draft with
+the final push. The
 original working material is in `uchronies_classees_discussion.md`.
 
 ## Build, Test, and Development Commands
