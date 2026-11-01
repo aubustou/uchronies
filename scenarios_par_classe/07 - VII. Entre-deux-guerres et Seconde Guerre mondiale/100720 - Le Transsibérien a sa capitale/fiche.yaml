@@ -20,12 +20,30 @@ premisse_complete: Le 18 décembre 1925, le Conseil des commissaires du peuple a
   sans supprimer les pénuries ni changer la nature du régime. Après la guerre, elle stabilise le poids
   industriel de Novossibirsk et facilite des échanges techniques limités avec les fabricants français,
   sans créer de marché libre des matières premières.
-notes_conception: 'La décision du 18 décembre 1925 et la Direction orientale sont fictives : cette date
-  précise vient du chapitre I, sans prétendre correspondre à un décret réel. L’ancienne administration
-  sibérienne a réellement été liquidée en janvier 1925. Novonikolaïevsk ne prend officiellement le nom
-  de Novossibirsk que le 12 février 1926. Le lieu cartographié est Moscou, où la décision est prise ;
-  le récit ne précise aucun bâtiment. Les cinq protagonistes des bureaux et du commerce sont inventés,
-  sans modèle individuel identifié.'
+notes_conception: |-
+  La décision du 18 décembre 1925 et la Direction orientale sont fictives : cette
+  date précise vient du chapitre I, sans prétendre correspondre à un décret
+  réel. L’ancienne administration sibérienne a réellement été liquidée en
+  janvier 1925. Novonikolaïevsk ne prend officiellement le nom de Novossibirsk
+  que le 12 février 1926.
+
+  Les deux repères cartographiques distinguent Moscou, lieu de la décision,
+  et Novonikolaïevsk, siège des directions transférées. Les coordonnées sont
+  celles des villes, vérifiées dans les références géographiques de sources.md.
+  Le récit ne situe ni la réunion ni les premiers bureaux dans un bâtiment
+  identifiable : ne pas leur attribuer une adresse ou une salle précise.
+
+  Les cinq protagonistes des bureaux et du commerce sont inventés, sans modèle
+  individuel identifié. Leurs dates et leurs notices suivent exclusivement le
+  scénario. Les dates de Roudzoutak et de Staline restent celles de l’histoire
+  attestée. La réhabilitation d’Anissimov en 1956 est une construction du récit,
+  distincte de la réhabilitation historique de Roudzoutak la même année.
+
+  Les compétences de la Direction orientale sont administratives. Les gains
+  d’exploitation, les logements et les contrats français propres à cette
+  branche ne sont pas des résultats établis par les sources historiques.
+  Les motifs décrivent des proximités avec le corpus ; ils n’impliquent aucune
+  continuité avec les cycles d’infrastructures ou les autres capitales sibériennes.
 publication:
   format: scenario
   statut: publie
@@ -51,6 +69,9 @@ lieux_divergence:
 - nom: Moscou, URSS
   latitude: 55.7522
   longitude: 37.6156
+- nom: Novonikolaïevsk (future Novossibirsk), URSS
+  latitude: 55.0226
+  longitude: 82.9318
 editorial:
   question_centrale: Que peut une administration qui coordonne les transports sans choisir les fins auxquelles
     ils servent ?
@@ -80,3 +101,8 @@ entites:
   - Direction administrative des réseaux orientaux (fictive)
   - OGPU
   - Ministère des Voies de communication de l’URSS
+apport_original: >-
+  Faire naître une capitale du fret par la concentration des dossiers, des
+  compétences et des interlocuteurs : une administration durable améliore
+  certains transports tout en servant la coercition et en organisant les
+  inégalités d’accès aux décisions.
