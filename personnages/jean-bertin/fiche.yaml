@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jean-bertin
+nom: Jean Bertin
+fictif: false
+nom_de_tri: Bertin, Jean
+qualite: Ingénieur français, pionnier des transports sur coussin d’air
+naissance: '1917-09-05'
+mort: '1975-12-21'
+alias:
+- Bertin
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_Bertin_(ingénieur)
