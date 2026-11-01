@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import argparse
+import contextlib
+import io
 import shutil
 import subprocess
 import sys
@@ -12,6 +14,7 @@ from unittest.mock import patch
 
 from uchronies.developper import (
     ErreurAutomatisation,
+    abandonne_branche,
     appartient_a_un_miroir,
     arguments_agent,
     branche_distante_par_defaut,
@@ -308,6 +311,7 @@ class TestPublicationDesEtapes(unittest.TestCase):
             "branche": "codex/developpe-615-une-divergence-plausible",
             "branche_cible": "master",
             "sans_publication": False,
+            "poussee": False,
         }
         champs.update(remplacements)
         return argparse.Namespace(**champs)
@@ -338,6 +342,12 @@ class TestPublicationDesEtapes(unittest.TestCase):
             developpe(uchronie, RACINE_DEPOT, "codex", args)
         return journal
 
+    def test_la_poussee_de_l_etape_1_est_consignee_pour_le_message_d_echec(self) -> None:
+        args = self.arguments()
+        self.deroule(args)
+
+        self.assertTrue(args.poussee)
+
     def test_la_merge_request_est_ouverte_en_brouillon_des_la_premiere_etape(self) -> None:
         """Un quota épuisé pendant l'habillage doit laisser la MR du scénario ouverte."""
         self.assertEqual(
@@ -362,6 +372,18 @@ class TestPublicationDesEtapes(unittest.TestCase):
 
         appel.assert_not_called()
 
+    def test_la_poussee_finale_leve_exactement_le_prefixe_du_brouillon(self) -> None:
+        """La MR de l'étape 1 et celle de l'étape 2 ne diffèrent que par `Draft:`."""
+        uchronie = uchronie_de_test()
+        brouillon = options_merge_request(uchronie, "master", brouillon=True)
+        finale = options_merge_request(uchronie, "master", brouillon=False)
+
+        self.assertEqual(titre_pousse(brouillon), f"Draft: {titre_pousse(finale)}")
+        self.assertNotIn("Draft:", titre_pousse(finale))
+        # La seconde poussée repasse `merge_request.create` : GitLab ne duplique
+        # pas la MR ouverte à l'étape 1 et lui applique le nouveau titre.
+        self.assertIn("merge_request.create", finale[1::2])
+
     def test_la_poussee_porte_ses_push_options(self) -> None:
         with patch("uchronies.developper.commande") as appel:
             pousse_branche(RACINE_DEPOT, "codex/x", ["--push-option", "merge_request.create"])
@@ -370,6 +392,44 @@ class TestPublicationDesEtapes(unittest.TestCase):
             appel.call_args.args[1],
             ["git", "push", "--set-upstream", "origin", "codex/x", "--push-option", "merge_request.create"],
         )
+
+
+class TestAbandonDeLaBranche(unittest.TestCase):
+    def abandonne(self, *, produit: bool, poussee: bool) -> tuple[str, list[list[str]]]:
+        """Rejoue l'abandon et retourne le message d'échec et les commandes Git lancées."""
+        journal: list[list[str]] = []
+        message = io.StringIO()
+        with (
+            patch("uchronies.developper.travail_produit", return_value=produit),
+            patch(
+                "uchronies.developper.commande",
+                side_effect=lambda racine, arguments, **options: journal.append(arguments),
+            ),
+            contextlib.redirect_stderr(message),
+        ):
+            abandonne_branche(RACINE_DEPOT, "codex/x", "master", "master", poussee=poussee)
+        return message.getvalue(), journal
+
+    def test_une_branche_poussee_est_annoncee_comme_telle(self) -> None:
+        message, journal = self.abandonne(produit=True, poussee=True)
+
+        self.assertIn("origin", message)
+        self.assertIn("brouillon", message)
+        self.assertEqual(journal, [])
+
+    def test_une_branche_restee_locale_ne_promet_aucune_merge_request(self) -> None:
+        """Une référence de suivi ancienne ne doit plus faire croire à une poussée."""
+        message, journal = self.abandonne(produit=True, poussee=False)
+
+        self.assertIn("codex/x", message)
+        self.assertNotIn("origin", message)
+        self.assertEqual(journal, [])
+
+    def test_une_branche_sans_travail_est_supprimee(self) -> None:
+        message, journal = self.abandonne(produit=False, poussee=False)
+
+        self.assertIn("supprimée", message)
+        self.assertEqual(journal, [["git", "switch", "master"], ["git", "branch", "--delete", "--force", "codex/x"]])
 
 
 class TestExecutionDesCommandes(unittest.TestCase):

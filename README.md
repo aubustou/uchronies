@@ -294,7 +294,9 @@ portent les push options `merge_request.create`, `merge_request.target`,
 l'URL de la MR dans ses messages `remote:`. Aucun outil supplémentaire n'est
 donc nécessaire : une MR déjà ouverte pour la branche n'est pas dupliquée, et
 les options repassées à la seconde poussée mettent à jour son titre et sa
-description.
+description. C'est cette mise à jour du titre qui lève le `Draft:` ; si le
+serveur la refusait, la MR resterait en brouillon avec l'habillage, et un clic
+sur « Marquer comme prête » suffirait.
 
 La commande exige `git`, l'agent choisi et un dépôt propre. Codex doit disposer d'un bac à sable
 en écriture, sans quoi l'agent termine sans avoir écrit `scenario.md` ; aucun

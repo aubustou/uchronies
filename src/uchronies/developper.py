@@ -431,18 +431,18 @@ def travail_produit(racine: Path, branche_cible: str) -> bool:
     return commits.returncode == 0 and commits.stdout.strip() not in ("", "0")
 
 
-def abandonne_branche(racine: Path, branche: str, branche_initiale: str, branche_cible: str) -> None:
-    """Après un échec, restaure la branche de départ lorsque rien n'a été produit."""
+def abandonne_branche(racine: Path, branche: str, branche_initiale: str, branche_cible: str, *, poussee: bool) -> None:
+    """Après un échec, restaure la branche de départ lorsque rien n'a été produit.
+
+    `poussee` vient de l'étape 1 elle-même, et non d'un
+    `refs/remotes/origin/<branche>` : le nom de branche étant déterministe, une
+    référence de suivi laissée par une exécution antérieure ferait annoncer une
+    poussée qui n'a pas eu lieu ici.
+    """
     if travail_produit(racine, branche_cible):
-        poussee = commande(
-            racine,
-            ["git", "rev-parse", "--verify", "--quiet", f"refs/remotes/origin/{branche}"],
-            capture_sortie=True,
-            verifier=False,
-        )
         publiee = (
             " Elle est déjà poussée sur origin, où sa merge request porte le scénario de l'étape 1 en brouillon."
-            if poussee.returncode == 0
+            if poussee
             else ""
         )
         print(
@@ -482,6 +482,7 @@ def developpe(uchronie: Uchronie, racine: Path, agent: str, args: argparse.Names
     else:
         print("Poussée du scénario rédigé et ouverture de la merge request en brouillon.")
         pousse_branche(racine, args.branche, options_merge_request(uchronie, args.branche_cible, brouillon=True))
+        args.poussee = True
     verifie_fiches(racine)
 
     # La seconde étape est volontairement préparée après la première : elle
@@ -563,6 +564,7 @@ def execute(args: argparse.Namespace) -> None:
 
     branche_initiale = branche_courante(racine)
     args.branche_cible = branche_distante_par_defaut(racine)
+    args.poussee = False
     commande(racine, ["git", "fetch", "origin", args.branche_cible])
     existante = commande(
         racine, ["git", "show-ref", "--verify", "--quiet", f"refs/heads/{args.branche}"], verifier=False
@@ -573,7 +575,7 @@ def execute(args: argparse.Namespace) -> None:
     try:
         developpe(uchronie, racine, agent, args)
     except BaseException:
-        abandonne_branche(racine, args.branche, branche_initiale, args.branche_cible)
+        abandonne_branche(racine, args.branche, branche_initiale, args.branche_cible, poussee=args.poussee)
         raise
 
 
