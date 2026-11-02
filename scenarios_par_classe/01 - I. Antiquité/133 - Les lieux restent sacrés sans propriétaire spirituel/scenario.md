@@ -28,7 +28,7 @@ Dans l'Empire romain, les biens ne relèvent pas tous du même régime.
 Le droit distingue notamment les patrimoines privés, les choses publiques et les choses soustraites au commerce par leur destination religieuse.
 Cette distinction ne fait pas de Rome une société sans propriétaires de sanctuaires : consécration, administration et revenus restent étroitement liés aux autorités du culte.
 
-Les formulations des juristes, reprises plus tard dans les [Institutes de Justinien, livre II, titre I](https://amesfoundation.law.harvard.edu/digital/CJCiv/JInst.pdf), distinguent aussi l'usage public d'une rive et la propriété des terrains voisins.
+Les formulations des juristes, reprises plus tard dans les [Institutes de Justinien, livre II, titre I](https://sourcebooks.fordham.edu/basis/535institutes.asp), distinguent aussi l'usage public d'une rive et la propriété des terrains voisins.
 Elles offrent un vocabulaire à la bifurcation ; elles ne contiennent pas déjà le régime imaginé ici.
 La rédaction de Justinien appartient au VIe siècle et ne constitue donc pas un document disponible tel quel en 380.
 
@@ -123,7 +123,7 @@ Les dissidents ne trouvent pas dans le rescrit une garantie générale contre la
 Ils peuvent défendre un accès réservé sans obtenir le droit d'y tenir un office.
 
 Les évêques favorables à la cour acceptent cette dissociation lorsqu'elle maintient une fontaine utile ou empêche une émeute.
-Ils la dénoncent lorsqu'elle interdit de clôturer l'abords d'un sanctuaire nouvellement christianisé.
+Ils la dénoncent lorsqu'elle interdit de clôturer les abords d'un sanctuaire nouvellement christianisé.
 Le même prélat peut demander la protection impériale contre une foule et refuser qu'un agent civil vérifie ses murs.
 
 Les anciens desservants perdent aussi une bataille.
