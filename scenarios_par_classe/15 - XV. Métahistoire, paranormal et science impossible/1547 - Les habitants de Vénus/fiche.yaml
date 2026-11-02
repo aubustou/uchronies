@@ -1,0 +1,64 @@
+schema_version: 2
+numero: '1547'
+slug: les-habitants-de-venus
+titre: Les habitants de Vénus
+resume: >-
+  Le 20 novembre 1952, George Adamski rencontre réellement Orthon, venu de Vénus. Ses voyages révèlent des civilisations du Système solaire dont l’existence oblige à réinterpréter des observations astronomiques pourtant cohérentes.
+date_divergence: '1952-11-20'
+precision_date: jour
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    Les civilisations décrites par Adamski et leurs visites de la Terre existent avant la rencontre de 1952.
+source_idee:
+  type: inspiration
+  auteur: George Adamski
+  oeuvre: Récits de rencontres avec Orthon et de voyages interplanétaires
+  element: >-
+    Rendre matériellement exactes, dans un univers alternatif, les affirmations précisées par la prémisse.
+premisse_complete: >-
+  Le 20 novembre 1952, près de Desert Center, en Californie, George Adamski affirme avoir rencontré un homme venu de Vénus, qu’il désignera sous le nom d’Orthon, après avoir observé un engin extraterrestre. Il rapporte ensuite d’autres rencontres et des voyages à bord de vaisseaux provenant de civilisations du Système solaire. Dans cette histoire alternative, ses récits sont véridiques : des civilisations intelligentes existent réellement sur Vénus et sur d’autres mondes qu’il décrit, leurs habitants visitent la Terre depuis longtemps et les engins observés par Adamski sont authentiques. Les observations astronomiques humaines, pourtant cohérentes avec la physique connue, ne révèlent qu’une partie de la réalité de ces planètes.
+notes_conception: >-
+  - Déterminer comment les civilisations vénusiennes, martiennes et autres peuvent exister malgré les conditions physiques mesurées.
+
+  - Préserver les observations astronomiques historiques autant que possible, plutôt que de les effacer arbitrairement.
+
+  - Étudier les capacités technologiques des visiteurs et leurs motivations.
+
+  - Réexaminer les missions spatiales américaines et soviétiques à partir de la fin des années 1950.
+
+  - Conserver la dimension pacifiste et spirituelle du discours d’Adamski.
+
+  - Éviter de faire de toutes les autres histoires d’ovnis des événements authentiques par simple association.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Seules les affirmations retenues dans sa prémisse deviennent matériellement exactes ; leur auteur ne devient ni omniscient ni automatiquement légitime. Toute extension documentaire doit être vérifiée avant de modifier la réalité alternative. Les notes développent les conséquences sans fournir de condition indispensable à la compréhension de la prémisse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: cosmique
+  dominantes:
+  - scientifique
+  - religieuse
+  - politique
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment une astronomie apparemment cohérente peut-elle ignorer les habitants des mondes qu’elle observe ?
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages: []
+  personnages_libres:
+  - George Adamski
+lieux_divergence:
+- nom: Desert Center, Californie
+  latitude: 33.714
+  longitude: -115.401

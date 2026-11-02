@@ -1,0 +1,61 @@
+schema_version: 2
+numero: '1554'
+slug: le-grand-planetarium
+titre: Le grand planétarium
+resume: >-
+  En 2015, les Flat Earth Clues de Mark Sargent décrivent un véritable monde clos sous une coupole. Les astres observés sont les manifestations d’un dispositif cosmique dont les habitants ignorent la structure et ce qui existe au-delà.
+date_divergence: '2015'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    L’humanité vit dans l’enceinte depuis ses origines ; les vidéos de 2015 n’en sont que la révélation publique.
+source_idee:
+  type: inspiration
+  auteur: Mark Sargent
+  oeuvre: Flat Earth Clues
+  support: chaine_youtube
+  element: >-
+    Rendre matériellement exactes, dans un univers alternatif, les affirmations précisées par la prémisse.
+premisse_complete: >-
+  En 2015, aux États-Unis, le vidéaste Mark Sargent popularise avec sa série Flat Earth Clues une conception du monde dans laquelle la Terre est une surface plane située à l’intérieur d’une gigantesque enceinte fermée, surmontée d’une coupole dont les phénomènes célestes pourraient être artificiellement reproduits. Dans cette histoire alternative, cette conception est exacte : l’humanité vit depuis toujours à l’intérieur d’un environnement clos, les étoiles et les planètes observées ne correspondent pas aux objets astronomiques supposés et l’espace au-delà de la coupole cache une structure du monde inconnue des habitants de la Terre. L’astronomie moderne décrit involontairement le fonctionnement apparent d’un gigantesque dispositif cosmique.
+notes_conception: >-
+  - Reconstituer la construction, l’entretien et les propriétés physiques de la coupole.
+
+  - Déterminer si celle-ci est artificielle, naturelle ou issue d’une technologie inaccessible aux humains.
+
+  - Explorer la possibilité d’autres environnements clos au-delà de notre monde.
+
+  - Examiner l’origine des phénomènes célestes reproduits sur la voûte.
+
+  - Étudier les tentatives de franchissement de la coupole par les programmes spatiaux.
+
+  - Développer les conséquences philosophiques de la découverte d’un univers habitable artificiellement délimité.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Seules les affirmations retenues dans sa prémisse deviennent matériellement exactes ; leur auteur ne devient ni omniscient ni automatiquement légitime. Toute extension documentaire doit être vérifiée avant de modifier la réalité alternative. Les notes développent les conséquences sans fournir de condition indispensable à la compréhension de la prémisse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: cosmique
+  dominantes:
+  - scientifique
+  - culturelle
+  - infrastructurelle
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Que signifie explorer l’univers quand toute l’astronomie décrit l’intérieur d’une enceinte ?
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages: []
+  personnages_libres:
+  - Mark Sargent

@@ -1,0 +1,62 @@
+schema_version: 2
+numero: '1545'
+slug: le-sang-des-lezards
+titre: Le sang des lézards
+resume: >-
+  En 1999, The Biggest Secret révèle sans convaincre un ordre politique réellement infiltré par des êtres reptiliens capables de prendre forme humaine. Certaines lignées dirigeantes possèdent depuis des siècles une ascendance non humaine.
+date_divergence: '1999'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    L’infiltration reptilienne et certaines ascendances non humaines précèdent de plusieurs siècles le livre de 1999.
+source_idee:
+  type: inspiration
+  auteur: David Icke
+  oeuvre: The Biggest Secret
+  support: livre
+  element: >-
+    Rendre matériellement exactes, dans un univers alternatif, les affirmations précisées par la prémisse.
+premisse_complete: >-
+  En 1999, au Royaume-Uni, l’ancien présentateur sportif David Icke publie The Biggest Secret, ouvrage dans lequel il affirme que des êtres reptiliens d’origine extraterrestre ou extradimensionnelle, capables de prendre une apparence humaine, contrôlent secrètement une partie des grandes dynasties et institutions politiques de la planète. Dans cette histoire alternative, toutes les affirmations factuelles centrales de cette théorie sont exactes : une population reptilienne intelligente existe, certaines lignées dirigeantes possèdent effectivement une ascendance non humaine et plusieurs institutions influentes servent les intérêts de cette population. Depuis des siècles, l’humanité ignore la nature réelle d’une partie de ses dirigeants.
+notes_conception: >-
+  - Déterminer l’origine biologique et cosmologique des reptiliens, ainsi que les mécanismes de leur changement d’apparence.
+
+  - Reconstruire la généalogie des familles concernées et les transmissions de pouvoir à travers les siècles.
+
+  - Explorer les relations entre les véritables dirigeants reptiliens et les responsables humains ignorant leur existence.
+
+  - Examiner les conséquences sur les successions dynastiques, les services de renseignement, les religions et les conflits.
+
+  - Ne pas rendre automatiquement vrais tous les récits conspirationnistes apparentés à celui d’Icke ; conserver son corpus documentaire propre.
+
+  - Éviter de reproduire sans examen les accusations dirigées contre des groupes ethniques ou religieux ; distinguer précisément les affirmations documentées et leur réalisation contrefactuelle.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Seules les affirmations retenues dans sa prémisse deviennent matériellement exactes ; leur auteur ne devient ni omniscient ni automatiquement légitime. Toute extension documentaire doit être vérifiée avant de modifier la réalité alternative. Les notes développent les conséquences sans fournir de condition indispensable à la compréhension de la prémisse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  - religieuse
+  tonalites:
+  - ambigue
+  - tragique
+editorial:
+  question_centrale: >-
+    Que vaut la légitimité d’un pouvoir dont une partie des détenteurs n’appartient pas à l’humanité qu’ils gouvernent ?
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages: []
+  personnages_libres:
+  - David Icke

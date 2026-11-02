@@ -1,7 +1,7 @@
 schema_version: 2
 numero: '1543'
 slug: sylvain-durif-a-raison
-titre: Sylvain Durif a raison
+titre: Ce sont des hallucinations collectives
 resume: >-
   En décembre 2012, à Bugarach, Sylvain Durif décrit la véritable nature d’un
   univers fantastique. Toutes ses affirmations extraordinaires authentifiées
@@ -9,6 +9,12 @@ resume: >-
   de son histoire cachée, qu’elle transforme en mème Internet.
 date_divergence: '2012-12'
 precision_date: mois
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    Les réalités extraordinaires décrites par Durif préexistent à ses prises
+    de parole ; décembre 2012 date leur première grande révélation publique,
+    pas l’origine de cet univers fantastique.
 lieux_divergence:
   - nom: Bugarach, Aude, France
     latitude: 42.88
@@ -42,8 +48,8 @@ notes_conception: |-
   embarrassantes, triviales ou contradictoires en apparence. Elles ne deviennent
   pas vraies lorsqu’il les prononce : elles le sont déjà. Ne pas remplacer cette
   règle par une métaphore, une autopersuasion ou un pouvoir qui ferait advenir
-  ses paroles. Le titre de travail « C’est une hallucination collective » peut
-  accompagner cette découverte progressivement inquiétante.
+  ses paroles. Le titre « Ce sont des hallucinations collectives » accompagne
+  cette découverte progressivement inquiétante.
 
   La date de décembre 2012 représente la première grande révélation publique,
   non la divergence originelle. Si Durif a toujours eu raison, l’histoire cachée

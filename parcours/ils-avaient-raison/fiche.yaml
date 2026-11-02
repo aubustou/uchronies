@@ -1,0 +1,84 @@
+id: ils-avaient-raison
+type: miroir
+titre: Ils avaient raison
+question: >-
+  Que devient le monde lorsque des affirmations tenues pour fantaisistes décrivent matériellement sa réalité ?
+resume: >-
+  Vingt-cinq univers indépendants rendent exactes des propositions pseudoscientifiques, conspirationnistes, religieuses ou satiriques. Quatre ensembles les mettent en regard sans leur imposer de cosmologie commune.
+niveau_editorial: atelier
+membres:
+- scenario: sylvain-durif-a-raison
+  role: >-
+    Humanité cachée — Les affirmations extraordinaires authentifiées de Durif décrivent un univers préexistant que ses contemporains prennent pour une extravagance d’Internet.
+- scenario: les-deros-sont-parmi-nous
+  role: >-
+    Humanité cachée — Comment reconnaître une vérité historique quand son principal témoignage paraît dans un magazine de science-fiction ?
+- scenario: le-sang-des-lezards
+  role: >-
+    Humanité cachée — Que vaut la légitimité d’un pouvoir dont une partie des détenteurs n’appartient pas à l’humanité qu’ils gouvernent ?
+- scenario: les-ingenieurs-de-la-genese
+  role: >-
+    Humanité cachée — Que deviennent les religions et la souveraineté humaine lorsque leurs créateurs biologiques se présentent comme leurs auteurs ?
+- scenario: les-habitants-de-venus
+  role: >-
+    Humanité cachée — Comment une astronomie apparemment cohérente peut-elle ignorer les habitants des mondes qu’elle observe ?
+- scenario: il-y-a-soixante-quinze-millions-dannees
+  role: >-
+    Humanité cachée — Détenir une vérité sur les origines de la souffrance donne-t-il une légitimité à l’institution qui la réserve à ses initiés ?
+- scenario: parallax-avait-raison
+  role: >-
+    Géographies impossibles — Comment un monde plat peut-il produire des mesures que ses savants interprètent durablement comme celles d’un globe ?
+- scenario: aux-quatre-coins-du-monde
+  role: >-
+    Géographies impossibles — Que rencontre-t-on aux marges d’un monde dont les quatre coins sont aussi des arguments religieux ?
+- scenario: trente-deux-miles-de-soleil
+  role: >-
+    Géographies impossibles — Quelle physique et quelle théologie naissent quand le Soleil est aussi proche que l’affirme le prédicateur ?
+- scenario: ce-netait-pas-la-terre
+  role: >-
+    Géographies impossibles — Comment explorer l’espace lorsque les images sont authentiques mais que l’identité des mondes photographiés est erronée ?
+- scenario: houston-nous-avons-menti
+  role: >-
+    Géographies impossibles — Combien d’institutions faut-il associer au mensonge pour que l’exploration spatiale cache la géographie réelle ?
+- scenario: le-grand-planetarium
+  role: >-
+    Géographies impossibles — Que signifie explorer l’univers quand toute l’astronomie décrit l’intérieur d’une enceinte ?
+- scenario: quatre-jours-en-un
+  role: >-
+    Temps et histoire — Comment écrire une histoire commune quand chaque rotation contient quatre journées simultanées que personne ne savait distinguer ?
+- scenario: lantiquite-na-jamais-existe
+  role: >-
+    Temps et histoire — Que reste-t-il des identités et des méthodes historiques si les siècles qui les fondent sont des duplications ?
+- scenario: la-lune-est-un-vaisseau-spatial
+  role: >-
+    Temps et histoire — À qui appartient la Lune si la découverte de ses commandes révèle qu’elle a toujours eu des constructeurs ?
+- scenario: le-temps-passait-par-montauk
+  role: >-
+    Temps et histoire — Qui contrôle un programme secret capable de modifier l’histoire dont ses responsables tirent leur autorité ?
+- scenario: il-etait-pourtant-mort
+  role: >-
+    Temps et histoire — Quel passé reconnaît-on à une personne dont les souvenirs authentiques appartiennent à une autre histoire ?
+- scenario: les-villes-avaient-des-sous-sols
+  role: >-
+    Temps et histoire — Comment reconstruire une histoire commune quand les villes sont les vestiges réattribués d’une civilisation effacée ?
+- scenario: la-douzieme-planete
+  role: >-
+    Temps et histoire — Comment préparer une catastrophe réelle lorsque les seuls annonciateurs disponibles défendent des récits que la science rejette ?
+- scenario: les-oiseaux-nexistent-pas
+  role: >-
+    Dissimulation contemporaine — Que devient une plaisanterie politique quand son auteur découvre que ses accusations décrivent exactement le monde ?
+- scenario: vous-captez-bien
+  role: >-
+    Dissimulation contemporaine — Comment rétablir la confiance sanitaire quand une opération clandestine a exploité un véritable effort de vaccination ?
+- scenario: on-na-jamais-marche-sur-la-lune
+  role: >-
+    Dissimulation contemporaine — Comment conserver le prestige d’une conquête que des milliers de mesures et de témoins peuvent démentir ?
+- scenario: lhomme-qui-remplaca-paul-mccartney
+  role: >-
+    Dissimulation contemporaine — Qui compose et qui possède une œuvre lorsqu’un musicien doit toute sa vie signer du nom d’un mort ?
+- scenario: les-trainees-de-la-mort
+  role: >-
+    Dissimulation contemporaine — Comment distinguer un phénomène atmosphérique ordinaire des traces d’un programme clandestin qui en imite l’apparence ?
+- scenario: les-maitres-du-ciel
+  role: >-
+    Dissimulation contemporaine — Qui répond des catastrophes lorsqu’un État peut modifier l’environnement sans laisser de signature militaire évidente ?

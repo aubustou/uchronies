@@ -1,0 +1,61 @@
+schema_version: 2
+numero: '1553'
+slug: houston-nous-avons-menti
+titre: Houston, nous avons menti
+resume: >-
+  En 1972, Johnson défend une Terre réellement plane et dénonce de véritables falsifications spatiales. Les alunissages américains ont été fabriqués pour dissimuler la géographie du monde, au sein d’un programme dont certains vols restent authentiques.
+date_divergence: '1972'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    La Terre est plane depuis son origine ; les falsifications du programme lunaire précèdent l’arrivée de Johnson à la tête de la société en 1972.
+source_idee:
+  type: inspiration
+  auteur: Charles K. Johnson
+  oeuvre: Défense de la Terre plate et dénonciation des falsifications spatiales
+  element: >-
+    Rendre matériellement exactes, dans un univers alternatif, les affirmations précisées par la prémisse.
+premisse_complete: >-
+  En 1972, aux États-Unis, Charles K. Johnson prend la direction de l’International Flat Earth Research Society, dont il devient l’un des principaux représentants jusqu’à sa mort. Il affirme que la Terre n’est pas un globe mais une vaste surface plane et que les grandes démonstrations spatiales de sa rotondité, notamment les alunissages habités américains, participent à une mystification. Dans cette histoire alternative, Johnson a raison : la Terre est réellement plane et les missions lunaires habitées présentées au public ont été fabriquées pour maintenir la croyance en une cosmologie sphérique. Les gouvernements et les institutions scientifiques impliqués dans ces opérations dissimulent volontairement la véritable géographie du monde.
+notes_conception: >-
+  - Déterminer qui connaît réellement la forme terrestre et depuis quelle époque.
+
+  - Reconstruire les missions spatiales qui ont effectivement été réalisées, en distinguant vols réels et opérations de falsification.
+
+  - Examiner les motivations du gouvernement américain et l’attitude de l’Union soviétique.
+
+  - Explorer le fonctionnement des satellites, des communications et des systèmes de navigation dans ce monde.
+
+  - Comparer cette branche à celle des seuls faux alunissages, où la Terre reste sphérique.
+
+  - Éviter de réduire Johnson à une variante de Shenton ; développer la dimension politique de la dissimulation.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Seules les affirmations retenues dans sa prémisse deviennent matériellement exactes ; leur auteur ne devient ni omniscient ni automatiquement légitime. Toute extension documentaire doit être vérifiée avant de modifier la réalité alternative. Les notes développent les conséquences sans fournir de condition indispensable à la compréhension de la prémisse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: mondiale
+  dominantes:
+  - politique
+  - scientifique
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - tragique
+editorial:
+  question_centrale: >-
+    Combien d’institutions faut-il associer au mensonge pour que l’exploration spatiale cache la géographie réelle ?
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages: []
+  personnages_libres:
+  - Charles K. Johnson

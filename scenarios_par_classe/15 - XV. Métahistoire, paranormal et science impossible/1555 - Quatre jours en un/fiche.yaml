@@ -1,0 +1,60 @@
+schema_version: 2
+numero: '1555'
+slug: quatre-jours-en-un
+titre: Quatre jours en un
+resume: >-
+  En 1997, Gene Ray décrit sur Time Cube quatre journées de vingt-quatre heures réellement simultanées dans chaque rotation terrestre. La mesure ordinaire du temps ne saisit qu’une partie d’une structure dont la découverte bouleverse la causalité.
+date_divergence: '1997'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    Les quatre composantes simultanées du temps existent depuis l’origine de cet univers ; Gene Ray ne les crée pas en 1997.
+source_idee:
+  type: inspiration
+  auteur: Gene Ray
+  oeuvre: Time Cube
+  element: >-
+    Rendre matériellement exactes, dans un univers alternatif, les affirmations précisées par la prémisse.
+premisse_complete: >-
+  En 1997, aux États-Unis, Gene Ray commence à diffuser sur son site Internet Time Cube une théorie selon laquelle chaque rotation de la Terre comprend quatre journées distinctes de vingt-quatre heures, correspondant à quatre positions temporelles fondamentales qui existent simultanément. Dans cette histoire alternative, cette conception est exacte : le temps terrestre possède réellement quatre composantes simultanées et la conception scientifique d’une seule journée par rotation ne décrit qu’une partie du fonctionnement de l’univers. Depuis l’origine de la civilisation, l’humanité mesure et organise son existence selon une représentation temporelle incomplète, tandis que Gene Ray est le premier à exposer publiquement la véritable structure des journées.
+notes_conception: >-
+  - Construire un modèle temporel cohérent à partir des quatre journées simultanées.
+
+  - Déterminer les relations entre les quatre composantes temporelles et les événements physiques observables.
+
+  - Explorer les conséquences sur la causalité, la relativité, l’astronomie et la thermodynamique.
+
+  - Examiner les possibilités d’accéder aux autres composantes du temps.
+
+  - Étudier les implications pour l’âge de l’univers, l’histoire humaine et les mesures de durée.
+
+  - Ne pas transformer mécaniquement une journée en quatre journées successives ; la simultanéité est le cœur de la théorie.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Seules les affirmations retenues dans sa prémisse deviennent matériellement exactes ; leur auteur ne devient ni omniscient ni automatiquement légitime. Toute extension documentaire doit être vérifiée avant de modifier la réalité alternative. Les notes développent les conséquences sans fournir de condition indispensable à la compréhension de la prémisse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: cosmique
+  dominantes:
+  - scientifique
+  - culturelle
+  - sociale
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment écrire une histoire commune quand chaque rotation contient quatre journées simultanées que personne ne savait distinguer ?
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages: []
+  personnages_libres:
+  - Gene Ray

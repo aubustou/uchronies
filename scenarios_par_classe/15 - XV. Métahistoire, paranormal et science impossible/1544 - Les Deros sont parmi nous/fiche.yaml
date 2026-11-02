@@ -1,0 +1,61 @@
+schema_version: 2
+numero: '1544'
+slug: les-deros-sont-parmi-nous
+titre: Les Deros sont parmi nous
+resume: >-
+  En mars 1945, Shaver révèle dans Amazing Stories une vérité prise pour de la fiction : les Deros tourmentent depuis des millénaires les humains de la surface à l’aide de machines souterraines héritées d’une civilisation disparue.
+date_divergence: 1945-03
+precision_date: mois
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    Les Deros, les Teros et leurs machines existent depuis des millénaires ; la publication de 1945 ne les fait pas apparaître.
+source_idee:
+  type: inspiration
+  auteur: Richard Sharpe Shaver
+  oeuvre: I Remember Lemuria!
+  support: magazine
+  element: >-
+    Rendre matériellement exactes, dans un univers alternatif, les affirmations précisées par la prémisse.
+premisse_complete: >-
+  En mars 1945, aux États-Unis, le magazine Amazing Stories, dirigé par Raymond A. Palmer, publie I Remember Lemuria!, un récit de Richard Sharpe Shaver présentant comme réelles l’existence d’anciennes civilisations technologiquement avancées et celle des Deros, êtres dégénérés vivant dans de vastes complexes souterrains et utilisant des machines héritées de leurs ancêtres pour tourmenter les humains de la surface. Dans cette histoire alternative, les révélations de Shaver correspondent exactement à la réalité : les Deros existent depuis des millénaires, leurs machines fonctionnent et leurs interventions occultes influencent effectivement l’histoire humaine, tandis que la plupart des lecteurs prennent ces témoignages authentiques pour de la science-fiction.
+notes_conception: >-
+  - Reconstituer les civilisations originelles, la déchéance des Deros, leurs relations avec les Teros bienveillants et leur technologie.
+
+  - Explorer l’influence réelle des machines souterraines sur les comportements, les accidents, les maladies et certains événements historiques.
+
+  - Examiner le rôle ambigu de Raymond A. Palmer, éditeur sensationnaliste mais diffuseur involontaire d’une vérité.
+
+  - Déterminer pourquoi les Deros ne neutralisent pas Shaver et pourquoi leurs opérations ne sont pas détectées par les États.
+
+  - Conserver la publication dans un magazine de science-fiction comme ironie centrale du scénario.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Seules les affirmations retenues dans sa prémisse deviennent matériellement exactes ; leur auteur ne devient ni omniscient ni automatiquement légitime. Toute extension documentaire doit être vérifiée avant de modifier la réalité alternative. Les notes développent les conséquences sans fournir de condition indispensable à la compréhension de la prémisse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - politique
+  - sociale
+  tonalites:
+  - ambigue
+  - tragique
+editorial:
+  question_centrale: >-
+    Comment reconnaître une vérité historique quand son principal témoignage paraît dans un magazine de science-fiction ?
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages: []
+  personnages_libres:
+  - Richard Sharpe Shaver
+  - Raymond A. Palmer

@@ -1,0 +1,62 @@
+schema_version: 2
+numero: '1557'
+slug: la-lune-est-un-vaisseau-spatial
+titre: La Lune est un vaisseau spatial
+resume: >-
+  En juillet 1970, Vassine et Chtcherbakov décrivent correctement une Lune artificielle. Son enveloppe rocheuse dissimule un immense engin installé depuis très longtemps, que les programmes Apollo et Luna explorent sans reconnaître sa véritable nature.
+date_divergence: 1970-07
+precision_date: mois
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    La construction et la mise en orbite de l’engin lunaire ont eu lieu dans un passé très ancien, dont la date reste à déterminer ; juillet 1970 date l’hypothèse publiée.
+source_idee:
+  type: inspiration
+  auteur: Mikhaïl Vassine et Alexandre Chtcherbakov
+  oeuvre: Is the Moon the Creation of Alien Intelligence?
+  support: magazine
+  element: >-
+    Rendre matériellement exactes, dans un univers alternatif, les affirmations précisées par la prémisse.
+premisse_complete: >-
+  En juillet 1970, en Union soviétique, Mikhaïl Vassine et Alexandre Chtcherbakov proposent dans un article diffusé par la revue Sputnik l’hypothèse que la Lune ne serait pas un satellite naturel, mais une gigantesque construction réalisée par une civilisation extraterrestre technologiquement avancée, dotée d’une enveloppe protectrice et d’aménagements internes. Dans cette histoire alternative, leur hypothèse est exacte : la Lune est depuis une époque très ancienne un immense engin artificiel placé en orbite autour de la Terre, dont l’apparence rocheuse masque des structures techniques fonctionnelles. Les missions spatiales américaines et soviétiques ont commencé à explorer sans le comprendre l’une des plus grandes constructions artificielles de l’univers connu.
+notes_conception: >-
+  - Déterminer la civilisation constructrice, son époque et les matériaux employés.
+
+  - Reconstituer la structure interne de l’engin, ses systèmes énergétiques, sa propulsion et ses éventuelles fonctions défensives.
+
+  - Examiner l’influence de son installation sur les marées, la rotation terrestre et l’évolution de la vie.
+
+  - Étudier les résultats réels des missions Apollo et Luna à la lumière de cette structure artificielle.
+
+  - Explorer la possibilité que l’engin soit encore actif, habité ou automatisé.
+
+  - Faire de la découverte de ses commandes et de sa finalité un enjeu scientifique et stratégique majeur.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Seules les affirmations retenues dans sa prémisse deviennent matériellement exactes ; leur auteur ne devient ni omniscient ni automatiquement légitime. Toute extension documentaire doit être vérifiée avant de modifier la réalité alternative. Les notes développent les conséquences sans fournir de condition indispensable à la compréhension de la prémisse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: cosmique
+  dominantes:
+  - scientifique
+  - militaire
+  - politique
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    À qui appartient la Lune si la découverte de ses commandes révèle qu’elle a toujours eu des constructeurs ?
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages: []
+  personnages_libres:
+  - Mikhaïl Vassine
+  - Alexandre Chtcherbakov
