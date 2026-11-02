@@ -1,6 +1,6 @@
 # Sources et périmètre de la branche
 
-- [Time Cube — Repères bibliographiques et archives du site de Gene Ray](https://en.wikipedia.org/wiki/Time_Cube) : Repère secondaire pour le lancement du site en 1997 et la formulation des quatre journées simultanées. Le modèle mathématique compatible avec cette prémisse reste une construction uchronique, pas un résultat scientifique emprunté à Ray.
+- [Wikipédia — Time Cube](https://en.wikipedia.org/wiki/Time_Cube) : Repère secondaire pour le lancement du site en 1997 et la formulation des quatre journées simultanées. Le modèle mathématique compatible avec cette prémisse reste une construction uchronique, pas un résultat scientifique emprunté à Ray.
 
 ## Repère temporel
 
