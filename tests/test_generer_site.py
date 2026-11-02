@@ -702,6 +702,48 @@ membres:
         self.assertEqual(libelle_date_divergence("1940-06", "mois"), "juin 1940")
         self.assertEqual(libelle_date_divergence("1789", "annee"), "1789")
 
+    def test_une_revelation_ne_devient_pas_l_origine_du_monde_alternatif(self) -> None:
+        """La qualification temporelle traverse le YAML, les cartes, la fiche et ses prompts."""
+        dossier = self.source / "01 - Antiquité" / "100 - Prémisse"
+        metadata = lit_fiche(dossier)
+        metadata["date_divergence"] = "1945-03"
+        metadata["precision_date"] = "mois"
+        metadata["ancrage_temporel"] = {
+            "nature": "revelation",
+            "origine": "Les machines existent depuis des millénaires, avant leur découverte.",
+        }
+        ecrit_fiche(dossier, metadata)
+        uchronie = next(uchronie for uchronie in charge_uchronies(self.source) if uchronie.identifiant == "100")
+        self.assertEqual(uchronie.annee_divergence, 1945)
+        self.assertEqual(uchronie.nature_date, "revelation")
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            ordinaire = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+
+        self.assertIn("Révélation : 1945", accueil)
+        self.assertIn('class="fait-cle">Révélation</span> mars 1945', fiche)
+        self.assertIn("Les machines existent depuis des millénaires, avant leur découverte.", fiche)
+        self.assertIn("Révélation : mars 1945", fiche)
+        self.assertIn("La révélation ne crée pas cette réalité", fiche)
+        self.assertNotIn('class="fait-cle">Divergence</span> mars 1945', fiche)
+        self.assertIn('class="fait-cle">Divergence</span>', ordinaire)
+
+    def test_le_bloc_temporel_refuse_les_qualifications_inconnues_ou_incompletes(self) -> None:
+        metadata = lit_fiche(self.source / "01 - Antiquité" / "100 - Prémisse")
+        for ancrage in (
+            {"nature": "publication", "origine": "Un monde ancien."},
+            {"nature": "revelation"},
+            {"nature": "revelation", "origine": ""},
+        ):
+            with self.subTest(ancrage=ancrage):
+                metadata["ancrage_temporel"] = ancrage
+                with self.assertRaises(ValueError):
+                    verifie_fiche(metadata, Path("fiche.yaml"))
+
     def test_les_periodes_de_filtre_suivent_la_classe_et_l_annee(self) -> None:
         """Les classes métahistoriques échappent au découpage chronologique."""
         self.assertEqual(periode_filtre(1, -52), "avant1500")

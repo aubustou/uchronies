@@ -326,6 +326,12 @@ class Uchronie:
     revision_categorie: str | None = None
     revision_priorites: list[str] = field(default_factory=list)
     revision_problemes: list[str] = field(default_factory=list)
+    nature_date: str = "divergence"
+    origine_alternative: str | None = None
+
+    @property
+    def libelle_ancrage_temporel(self) -> str:
+        return "Révélation" if self.nature_date == "revelation" else "Divergence"
 
     @property
     def developpe(self) -> bool:
@@ -988,6 +994,7 @@ def charge_uchronie(
     entites = sous_mapping(metadata, "entites")
     relations = sous_mapping(metadata, "relations")
     revision = sous_mapping(metadata, "revision")
+    ancrage = sous_mapping(metadata, "ancrage_temporel")
     return Uchronie(
         identifiant=identifiant,
         slug=f"{classe_id_texte}-{identifiant}",
@@ -1036,6 +1043,8 @@ def charge_uchronie(
         revision_categorie=texte_optionnel(revision, "categorie"),
         revision_priorites=liste_de_textes(revision, "priorites"),
         revision_problemes=liste_de_textes(revision, "problemes"),
+        nature_date=str(ancrage.get("nature", "divergence")),
+        origine_alternative=texte_optionnel(ancrage, "origine"),
     )
 
 
@@ -1903,7 +1912,8 @@ class Rendu:
         )
 
     def date_courte(self, uchronie: Uchronie) -> str:
-        return html.escape(libelle_annee(uchronie.annee_divergence))
+        prefixe = "Révélation : " if uchronie.nature_date == "revelation" else ""
+        return html.escape(prefixe + libelle_annee(uchronie.annee_divergence))
 
     def tuile_canon(self, uchronie: Uchronie) -> str:
         """Vignette compacte du canon : jaquette, numéro, année et titre."""
@@ -2078,11 +2088,11 @@ def section_carte_et_frise(uchronies: list[Uchronie], carte_monde_source: Path) 
         f'style="left:{format_position_frise(position_logarithmique_frise(annee, annee_min, annee_max))}%" '
         f'data-annee="{annee}" '
         f'data-position="{format_position_frise(position_logarithmique_frise(annee, annee_min, annee_max))}" '
-        f'aria-label="Afficher {nombre} scénario(s) dont la divergence date de {libelle_annee(annee)}"></button>'
+        f'aria-label="Afficher {nombre} scénario(s) dont la date repère est {libelle_annee(annee)}"></button>'
         for annee, nombre in sorted(reperes.items())
     )
     return f"""<section class="section" id="carte" aria-labelledby="titre-carte">
-<div class="section-tete"><h2 id="titre-carte">Carte &amp; frise des divergences</h2><p>La frise filtre la carte, le catalogue et la recherche.</p></div>
+<div class="section-tete"><h2 id="titre-carte">Carte &amp; frise des divergences</h2><p>La frise filtre la carte, le catalogue et la recherche. Chaque date repère une divergence ou une révélation, selon la fiche.</p></div>
 <div class="panneau">{mappemonde_vers_html(uchronies, carte_monde_source)}
 <p class="frise-echelle">Échelle logarithmique : le passé lointain est resserré pour préserver la lisibilité des périodes récentes.</p>
 <div class="frise-controles"><label class="frise-controle" for="frise-debut">De l’an <input id="frise-debut" type="range" min="0" max="{POSITION_MAX_FRISE:g}" step="0.01" value="0" data-annee-min="{annee_min}" data-annee-max="{annee_max}" data-annee-pivot="{annee_pivot}" data-part-passe="{part_passe:g}" aria-valuetext="{html.escape(libelle_annee(annee_min))}"></label><label class="frise-controle" for="frise-fin">à l’an <input id="frise-fin" type="range" min="0" max="{POSITION_MAX_FRISE:g}" step="0.01" value="{POSITION_MAX_FRISE:g}" data-annee-min="{annee_min}" data-annee-max="{annee_max}" data-annee-pivot="{annee_pivot}" data-part-passe="{part_passe:g}" aria-valuetext="{html.escape(libelle_annee(annee_max))}"></label><output class="frise-sortie" id="frise-sortie" for="frise-debut frise-fin"></output></div>
@@ -2290,7 +2300,7 @@ def parcours_fiche_html(rendu: Rendu, uchronie: Uchronie) -> str:
 def faits_html(rendu: Rendu, uchronie: Uchronie) -> str:
     """Rend la ligne de faits : date, lieu, personnages et classifications."""
     faits = [
-        '<span class="fait"><span class="fait-cle">Divergence</span> '
+        f'<span class="fait"><span class="fait-cle">{uchronie.libelle_ancrage_temporel}</span> '
         f"{html.escape(libelle_date_divergence(uchronie.date_divergence, uchronie.precision_date))}</span>"
     ]
     lieux = lieux_divergence_vers_html(uchronie.lieux_divergence)
@@ -2313,6 +2323,11 @@ def faits_html(rendu: Rendu, uchronie: Uchronie) -> str:
     if uchronie.dominantes:
         dominantes = ", ".join(LIBELLES_DOMINANTE.get(valeur, valeur) for valeur in uchronie.dominantes)
         faits.append(f'<span class="fait"><span class="fait-cle">Dominantes</span> {html.escape(dominantes)}</span>')
+    if uchronie.origine_alternative:
+        faits.append(
+            '<span class="fait"><span class="fait-cle">Origine de la réalité alternative</span> '
+            f"{html.escape(uchronie.origine_alternative)}</span>"
+        )
     return f'<div class="faits">{"".join(faits)}</div>'
 
 
@@ -2386,8 +2401,14 @@ def entete_prompt(uchronie: Uchronie) -> str:
         f"Fiche : n° {uchronie.identifiant} — {uchronie.titre}",
         f"Classe : {uchronie.classe}",
         f"Dossier : {dossier_relatif(uchronie)}/",
-        f"Divergence : {libelle_date_divergence(uchronie.date_divergence, uchronie.precision_date)}",
+        f"{uchronie.libelle_ancrage_temporel} : {libelle_date_divergence(uchronie.date_divergence, uchronie.precision_date)}",
     ]
+    if uchronie.origine_alternative:
+        lignes.append(f"Origine de la réalité alternative : {uchronie.origine_alternative}")
+    if uchronie.nature_date == "revelation":
+        lignes.append(
+            "La révélation ne crée pas cette réalité : ne confonds pas sa date avec l’origine du monde alternatif."
+        )
     if uchronie.lieux_divergence:
         lignes.append("Lieux : " + " · ".join(lieu.nom for lieu in uchronie.lieux_divergence))
     if uchronie.personnages or uchronie.personnages_libres:
@@ -2434,7 +2455,7 @@ Le corpus suit un plan constant, du plus ancien scénario au plus récent. Respe
 
 1. Première ligne : `# {uchronie.titre}`, identique au titre de la fiche. Le générateur le retire pour ne pas le répéter sous le titre de la page.
 2. Un préambule en `##` — `## Prologue — …` ou `## Principe général` — qui pose l'enjeu en quelques paragraphes. Ajoute au besoin `## Repères historiques établis avant la divergence` pour séparer nettement le socle réel de la branche alternative.
-3. `# I. Le point de divergence — …`, avec `## La situation historique établie` puis `## La divergence`, datée et située précisément. C'est le seul endroit où l'écart au réel est décidé ; tout le reste doit en découler.
+3. `# I. Le point de divergence — …`, avec `## La situation historique établie` puis `## La divergence`, datée et située précisément. C'est le seul endroit où l'écart au réel est décidé ; tout le reste doit en découler. Pour une fiche dont l’ancrage est une révélation, distingue dans ce chapitre l’origine de la réalité alternative et sa découverte, sans faire de la publication la création de cette réalité ni inventer une date d’origine inconnue.
 4. Des chapitres chronologiques, de `# II.` à `# XII.` environ, titrés `# <chiffre romain>. <plage d'années> — <thème>`. Chaque chapitre se découpe en `##`, et en `###` lorsqu'une scène concrète éclaire mieux qu'un exposé. Avance par périodes : conséquences immédiates, moyen terme, long terme.
 5. Un ou deux chapitres thématiques quand la matière l'exige — les factions en présence, la société et la culture transformées, ou les effets imprévus et les résistances. Ils portent un chiffre romain comme les autres.
 6. `# État final — <date précise>` : le monde arrêté à un jour donné. Institutions, société, économie, armée, place de la France, et les tensions restées ouvertes.
@@ -2486,7 +2507,7 @@ Prémisse de départ
 2. Renseigne tous les champs de premier niveau requis : `schema_version: 2`, `numero`, `slug`, `titre`, `resume`, `date_divergence`, `precision_date`, `source_idee`, `publication`, `classement` et `relations`. Reprends le numéro et le slug existants ; n'en invente pas. Les deux listes `relations.variantes` et `relations.scenarios_apparentes` sont toujours présentes, même vides.
 3. Respecte les vocabulaires fermés du schéma : `source_idee.type` et son `support`, `publication.format`, `publication.statut`, `publication.niveau_editorial`, puis `classement.plausibilite`, `classement.echelle`, `classement.dominantes` et `classement.tonalites`. Si aucune autre origine n'est connue, `source_idee` vaut `type: originale` avec `auteur: moi`.
 4. Le `resume` et la `premisse_complete` doivent décrire le scénario réellement écrit, et non l'intention de départ. Relis le texte avant de les rédiger. Le résumé reste bref et précis : la divergence, puis sa conséquence principale.
-5. Détermine le véritable point de divergence — celui du chapitre I — et non la date où se déroule l'essentiel du récit. Vérifie-la lorsqu'il s'agit d'un fait réel. Utilise la date ISO la plus précise qui soit certaine, `AAAA`, `AAAA-MM` ou `AAAA-MM-JJ`, avec une année négative comme `-0052` pour 52 av. J.-C., et accorde `precision_date` : `annee`, `mois` ou `jour`. N'invente jamais un jour ni un mois.
+5. Détermine le véritable point de divergence — celui du chapitre I — et non la date où se déroule l'essentiel du récit. Vérifie-la lorsqu'il s'agit d'un fait réel. Utilise la date ISO la plus précise qui soit certaine, `AAAA`, `AAAA-MM` ou `AAAA-MM-JJ`, avec une année négative comme `-0052` pour 52 av. J.-C., et accorde `precision_date` : `annee`, `mois` ou `jour`. N'invente jamais un jour ni un mois. Préserve le bloc `ancrage_temporel` lorsqu’il existe : si sa `nature` est `revelation`, `date_divergence` date cette révélation et son `origine` décrit la réalité antérieure, sans les confondre.
 6. Ajoute un ou plusieurs `lieux_divergence` : le lieu exact, ou le plus représentatif, de l'événement divergent. Chaque entrée porte `nom`, `latitude` et `longitude` en degrés décimaux vérifiés, la latitude entre -90 et 90 et la longitude entre -180 et 180 ; `commune` et `pays` restent facultatifs. N'utilise pas un lieu vague quand un lieu précis est identifiable. Renseigne les personnes décisives du récit. Chacune se cite dans `entites.personnages` par le slug d'un dossier `personnages/<slug>/` : crée ou réemploie sa fiche, avec `schema_version: 1`, `slug`, `nom`, `fictif`, la `qualite` en une ligne d'au plus 100 caractères, `naissance` et `mort` si elles sont sûres, les `alias` qui la désignent ailleurs, le `nom_de_tri` sous lequel l'index doit la ranger lorsque ce n'est pas son nom affiché, et `liens.wikipedia` pour une personne réelle connue. Un personnage inventé qui décalque une figure réelle ou une autre fiche déclare `inspire_de`. Le site ne publie un personnage fictif que s'il est une incarnation ou apparaît dans au moins deux scénarios ; sinon son dossier reste dans le dépôt sans page ni lien, et la fiche du scénario affiche son nom en clair. Deux fiches ne peuvent pas renvoyer au même article Wikipédia : c'est le même personnage, à fusionner en gardant l'autre libellé en `alias`. Un portrait se dépose sous `portrait.png`, `portrait.jpg` ou `portrait.webp` dans le dossier du personnage, avec sa provenance dans `credit_portrait` ; ne publie une photographie que si sa licence le permet. Les figurants d'un seul récit restent dans `entites.personnages_libres` sous leur nom affiché — mais un figurant cité par deux scénarios doit devenir une fiche, sans quoi `uchronies-verifier` échoue.
 7. Renseigne `classement` d'après le texte : la plausibilité, l'échelle, les dominantes et les tonalités que le scénario porte effectivement, pas celles qu'on aurait aimé lui donner.
 8. Ne promeus pas la fiche sans décision éditoriale explicite. En `bibliotheque` ou en `canon`, le bloc `editorial` est obligatoire : `question_centrale`, `singularite`, et un à trois `motifs` structurants pris parmi les identifiants déclarés dans `motifs.yaml`. Choisis-les parce qu'ils décrivent réellement la tension du scénario, jamais pour le rattacher artificiellement à une collection. N'en invente aucun : un motif inconnu fait échouer la vérification et la génération. `conflit_structurant` est vivement recommandé. Si la fiche est `a_revoir`, renseigne son bloc `revision` avec sa `categorie`, `format` ou `developpement`, et ses `problemes`.

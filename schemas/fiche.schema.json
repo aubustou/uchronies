@@ -14,6 +14,7 @@
     "resume": {"type": "string", "minLength": 1, "maxLength": 400},
     "date_divergence": {"type": "string", "pattern": "^-?\\d{1,5}(?:-\\d{2}(?:-\\d{2})?)?$"},
     "precision_date": {"enum": ["annee", "mois", "jour"]},
+    "ancrage_temporel": {"$ref": "#/$defs/ancrageTemporel"},
     "source_idee": {"$ref": "#/$defs/sourceIdee"},
     "premisse_complete": {"type": "string", "minLength": 1},
     "notes_conception": {"type": "string", "minLength": 1},
@@ -34,6 +35,7 @@
     }
   ],
   "$defs": {
+    "ancrageTemporel": {"type": "object", "additionalProperties": false, "required": ["nature", "origine"], "properties": {"nature": {"enum": ["divergence", "revelation"]}, "origine": {"type": "string", "minLength": 1}}},
     "lieu": {"type": "object", "additionalProperties": false, "required": ["nom", "latitude", "longitude"], "properties": {"nom": {"type": "string", "minLength": 1}, "commune": {"type": "string"}, "pays": {"type": "string"}, "latitude": {"type": "number", "minimum": -90, "maximum": 90}, "longitude": {"type": "number", "minimum": -180, "maximum": 180}}},
     "sourceIdee": {"type": "object", "additionalProperties": false, "required": ["type"], "properties": {"type": {"enum": ["originale", "inspiration", "adaptation", "autre"]}, "auteur": {"type": "string"}, "oeuvre": {"type": "string"}, "support": {"enum": ["bande_dessinee", "chaine_youtube", "film", "jeu_de_role", "jeu_video", "livre", "magazine", "serie_television"]}, "element": {"type": "string"}}, "allOf": [{"if": {"required": ["type"], "properties": {"type": {"const": "originale"}}}, "then": {"required": ["auteur"]}}]},
     "publication": {"type": "object", "additionalProperties": false, "required": ["format", "statut", "niveau_editorial"], "properties": {"format": {"enum": ["premisse", "scenario"]}, "statut": {"enum": ["brouillon", "a_developper", "a_revoir", "publie", "archive"]}, "niveau_editorial": {"enum": ["atelier", "bibliotheque", "canon"]}, "mise_en_avant": {"type": "boolean"}, "date_creation": {"type": "string"}, "date_revision": {"type": "string"}}},

@@ -498,8 +498,9 @@ ce tableau est refusé par `uchronies-verifier`.
 | `slug` | oui | minuscules et tirets | Identifiant éditorial, cible des relations. Les URL restent `<classe>-<numero>`. |
 | `titre` | oui | texte | Titre affiché. |
 | `resume` | oui | texte, 400 caractères maximum | Divergence et conséquence principale, en une ou deux phrases. |
-| `date_divergence` | oui | année signée (jusqu’à cinq chiffres), `AAAA-MM`, `AAAA-MM-JJ` | Alimente la frise, les filtres de période et la date affichée. |
+| `date_divergence` | oui | année signée (jusqu’à cinq chiffres), `AAAA-MM`, `AAAA-MM-JJ` | Date repère pour la frise et les filtres ; date de divergence par défaut, ou de révélation selon `ancrage_temporel`. |
 | `precision_date` | oui | `annee`, `mois`, `jour` | Doit correspondre à la précision réelle de `date_divergence`. |
+| `ancrage_temporel` | non | bloc | Qualifie la date repère et distingue une révélation de l’origine de la réalité alternative. |
 | `source_idee` | oui | bloc | Origine de l'idée. |
 | `publication` | oui | bloc | Statut et niveau éditorial. |
 | `classement` | oui | bloc | Classe et vocabulaires de filtre. |
@@ -520,6 +521,7 @@ Toute valeur hors de ces listes fait échouer la validation.
 | Champ | Valeurs admises |
 | --- | --- |
 | `precision_date` | `annee`, `mois`, `jour` |
+| `ancrage_temporel.nature` | `divergence`, `revelation` |
 | `publication.format` | `premisse`, `scenario` |
 | `publication.statut` | `brouillon`, `a_developper`, `a_revoir`, `publie`, `archive` |
 | `publication.niveau_editorial` | `atelier`, `bibliotheque`, `canon` |
@@ -539,6 +541,7 @@ Toute valeur hors de ces listes fait échouer la validation.
 | Bloc | Champs | Notes |
 | --- | --- | --- |
 | `source_idee` | `type` (requis), `auteur`, `oeuvre`, `support`, `element` | `auteur` est requis pour `type: originale` et désigne une personne, jamais le titre d'une œuvre ; `oeuvre` et `support` décrivent une inspiration. |
+| `ancrage_temporel` | `nature`, `origine` (tous deux requis si le bloc existe) | `nature` qualifie `date_divergence` ; `origine` décrit quand ou depuis quand la réalité alternative existe, sans inventer une date cosmologique. Sans ce bloc, la date reste une divergence. |
 | `publication` | `format`, `statut`, `niveau_editorial` (requis), `mise_en_avant`, `date_creation`, `date_revision` | `mise_en_avant` choisit la vedette du canon et la bande voisine. « Dernières publications » suit automatiquement la dernière modification Git de `scenario.md` ; les deux dates servent de repli hors dépôt Git. |
 | `classement` | `classe` (requis), `periode`, `plausibilite`, `echelle`, `dominantes`, `tonalites` | `classe` est le chiffre romain de la classe — sauf `0` pour la Préhistoire ; `periode` est son libellé. |
 | `editorial` | `question_centrale`, `singularite`, `conflit_structurant`, `motifs` | `question_centrale`, `singularite` et `motifs` deviennent requis en `bibliotheque` et en `canon` ; `conflit_structurant` reste facultatif partout. |
@@ -550,6 +553,24 @@ Toute valeur hors de ces listes fait échouer la validation.
 | `entites.organisations` | liste de textes non vides | Organisations décisives du récit. |
 
 ### Règle conditionnelle
+
+Une publication peut révéler un monde qui était déjà différent depuis des
+millénaires ou depuis son origine. Dans ce cas, `date_divergence` reste la date
+repère de la publication, `ancrage_temporel.nature` vaut `revelation`, et
+`ancrage_temporel.origine` décrit l'antériorité de cette réalité. Le site affiche
+« Révélation » et les prompts conservent cette distinction. La frise classe
+alors cette fiche à la date de révélation, sans prétendre dater la naissance
+du monde alternatif. Par exemple :
+
+```yaml
+date_divergence: "1945-03"
+precision_date: mois
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    Une civilisation souterraine intervient depuis des millénaires ;
+    la publication de 1945 ne la crée pas.
+```
 
 Une fiche en `bibliotheque` ou en `canon` doit porter un bloc `editorial`
 comportant au moins `question_centrale`, `singularite` et `motifs`. L'atelier
