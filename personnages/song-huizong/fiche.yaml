@@ -1,0 +1,11 @@
+schema_version: 1
+slug: song-huizong
+nom: Song Huizong
+fictif: false
+qualite: Empereur Song, mécène et souverain au début de la crise face aux Jin
+naissance: '1082'
+mort: '1135'
+alias:
+- Huizong
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Song_Huizong

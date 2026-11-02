@@ -1,0 +1,9 @@
+schema_version: 1
+slug: wang-anshi
+nom: Wang Anshi
+fictif: false
+qualite: Réformateur et homme d’État des Song, promoteur des Nouvelles Politiques
+naissance: '1021'
+mort: '1086'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Wang_Anshi
