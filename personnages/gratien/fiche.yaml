@@ -1,0 +1,9 @@
+schema_version: 1
+slug: gratien
+nom: Gratien
+fictif: false
+qualite: Empereur romain d’Occident, récepteur du rescrit dans cette branche
+naissance: 0359
+mort: '0383-08-25'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gratien
