@@ -10,8 +10,8 @@ source_idee:
   auteur: moi
 premisse_complete: La géographie reste sacrée, mais aucune puissance spirituelle ne peut en revendiquer la propriété.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: I
