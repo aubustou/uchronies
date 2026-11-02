@@ -13,8 +13,8 @@ premisse_complete: >-
 notes_conception: >-
   Explorer une Chine prémoderne dotée d’un État beaucoup plus puissant, sans lui donner automatiquement une révolution industrielle.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: II
