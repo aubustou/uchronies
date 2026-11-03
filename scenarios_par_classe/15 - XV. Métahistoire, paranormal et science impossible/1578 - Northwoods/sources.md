@@ -8,4 +8,4 @@ Les propositions du 13 mars 1962 sont historiques ; leur autorisation et leur mi
 
 ## Contrat de fiction
 
-Cette branche est indépendante des autres scénarios du parcours. Le développement distingue les faits historiques documentés des opérations, continuités ou pouvoirs ajoutés par la prémisse. Une influence réelle ne suffit pas à établir un commandement clandestin universel. Les notes développent les conséquences de la prémisse, qui reste utilisable seule.
+Cette branche est indépendante des autres scénarios du parcours. Les propositions militaires du 13 mars 1962 sont historiques ; leur autorisation par l’administration Kennedy et leur exécution au printemps sont contrefactuelles. La participation de la CIA à cette mise en œuvre ne lui attribue pas l’initiative historique du dossier.

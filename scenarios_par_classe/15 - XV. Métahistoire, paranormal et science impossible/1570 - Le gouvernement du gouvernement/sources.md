@@ -8,4 +8,4 @@ La rencontre du 29 au 31 mai 1954 crée dans cette branche des engagements cland
 
 ## Contrat de fiction
 
-Cette branche est indépendante des autres scénarios du parcours. Le développement distingue les faits historiques documentés des opérations, continuités ou pouvoirs ajoutés par la prémisse. Une influence réelle ne suffit pas à établir un commandement clandestin universel. Les notes développent les conséquences de la prémisse, qui reste utilisable seule.
+Cette branche est indépendante des autres scénarios du parcours. La réunion de 1954 est historique ; l’autorité clandestine capable d’imposer des orientations aux gouvernements est ajoutée par la prémisse. Le développement doit établir ses mécanismes de décision, ses moyens de contrainte et les limites de l’obéissance des participants.

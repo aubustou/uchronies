@@ -8,4 +8,4 @@ MKULTRA est lancé en 1953 comme dans notre histoire ; la découverte reproducti
 
 ## Contrat de fiction
 
-Cette branche est indépendante des autres scénarios du parcours. Le développement distingue les faits historiques documentés des opérations, continuités ou pouvoirs ajoutés par la prémisse. Une influence réelle ne suffit pas à établir un commandement clandestin universel. Les notes développent les conséquences de la prémisse, qui reste utilisable seule.
+Cette branche est indépendante des autres scénarios du parcours. L’existence de MKULTRA, ses abus et la destruction d’archives sont documentés ; la méthode reproductible de modification des souvenirs obtenue en 1957 est contrefactuelle. Les capacités, les limites et la réversibilité des agents conditionnés doivent être définies, sans présenter les expériences historiques comme des preuves de cette réussite.

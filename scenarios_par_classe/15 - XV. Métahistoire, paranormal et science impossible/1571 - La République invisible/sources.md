@@ -8,4 +8,4 @@ Le réseau P2 préexiste ; sa transformation en commandement parallèle contraig
 
 ## Contrat de fiction
 
-Cette branche est indépendante des autres scénarios du parcours. Le développement distingue les faits historiques documentés des opérations, continuités ou pouvoirs ajoutés par la prémisse. Une influence réelle ne suffit pas à établir un commandement clandestin universel. Les notes développent les conséquences de la prémisse, qui reste utilisable seule.
+Cette branche est indépendante des autres scénarios du parcours. Les réseaux d’influence de P2 constituent l’ancrage historique ; leur transformation en chaîne d’obéissance prioritaire à partir de 1976 est contrefactuelle. Le développement distingue les activités documentées de la loge des ordres et des sanctions qui fondent cette autorité parallèle.

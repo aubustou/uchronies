@@ -8,4 +8,4 @@ La publication de 1903 devient une opération internationale coordonnée par une
 
 ## Contrat de fiction
 
-Cette branche est indépendante des autres scénarios du parcours. Le développement distingue les faits historiques documentés des opérations, continuités ou pouvoirs ajoutés par la prémisse. Une influence réelle ne suffit pas à établir un commandement clandestin universel. Les notes développent les conséquences de la prémisse, qui reste utilisable seule.
+Cette branche est indépendante des autres scénarios du parcours. Les Protocoles demeurent un faux antisémite et les populations juives sont les victimes des accusations fabriquées. La fiction ajoute une coalition internationale coordonnant leur diffusion, sans présenter l’identité discutée des auteurs historiques du faux comme définitivement établie.

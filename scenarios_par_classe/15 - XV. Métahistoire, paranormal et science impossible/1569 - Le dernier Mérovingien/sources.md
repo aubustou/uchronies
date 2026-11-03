@@ -8,4 +8,4 @@ La lignée mérovingienne survit à l’éviction de la dynastie en 751 et le v�
 
 ## Contrat de fiction
 
-Cette branche est indépendante des autres scénarios du parcours. Le développement distingue les faits historiques documentés des opérations, continuités ou pouvoirs ajoutés par la prémisse. Une influence réelle ne suffit pas à établir un commandement clandestin universel. Les notes développent les conséquences de la prémisse, qui reste utilisable seule.
+Cette branche est indépendante des autres scénarios du parcours. L’association fondée en 1956 est distincte du Prieuré médiéval dont la continuité et les généalogies sont rendues authentiques par la prémisse. L’ascendance de Plantard ne lui confère pas automatiquement une autorité politique et n’authentifie pas tous les récits de Rennes-le-Château.

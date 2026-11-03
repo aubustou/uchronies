@@ -8,4 +8,4 @@ Le Palladium, Diana Vaughan et les phénomènes occultes précèdent les révél
 
 ## Contrat de fiction
 
-Cette branche est indépendante des autres scénarios du parcours. Le développement distingue les faits historiques documentés des opérations, continuités ou pouvoirs ajoutés par la prémisse. Une influence réelle ne suffit pas à établir un commandement clandestin universel. Les notes développent les conséquences de la prémisse, qui reste utilisable seule.
+Cette branche est indépendante des autres scénarios du parcours. La confession publique de Taxil en 1897 est historique ; l’existence du Palladium, de Diana Vaughan et de rituels efficaces appartient à la fiction. La rétractation contrainte doit être expliquée sans attribuer les pratiques de cette organisation à l’ensemble des loges maçonniques.

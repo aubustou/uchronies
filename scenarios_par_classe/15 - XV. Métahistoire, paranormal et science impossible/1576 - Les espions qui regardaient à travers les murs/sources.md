@@ -8,4 +8,4 @@ Les premières expériences financées à partir de 1972 établissent dans cette
 
 ## Contrat de fiction
 
-Cette branche est indépendante des autres scénarios du parcours. Le développement distingue les faits historiques documentés des opérations, continuités ou pouvoirs ajoutés par la prémisse. Une influence réelle ne suffit pas à établir un commandement clandestin universel. Les notes développent les conséquences de la prémisse, qui reste utilisable seule.
+Cette branche est indépendante des autres scénarios du parcours. Le financement des recherches à partir de 1972 est historique ; la vision à distance fiable et la dissimulation ultérieure de son efficacité sont contrefactuelles. Cette capacité n’implique pas automatiquement la perception du passé ou du futur, qui demanderait une hypothèse supplémentaire.

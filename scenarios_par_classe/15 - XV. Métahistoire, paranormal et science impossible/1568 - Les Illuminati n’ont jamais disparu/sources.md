@@ -8,4 +8,4 @@ L’ordre fondé en 1776 survit aux interdictions de 1785 grâce à une réorgan
 
 ## Contrat de fiction
 
-Cette branche est indépendante des autres scénarios du parcours. Le développement distingue les faits historiques documentés des opérations, continuités ou pouvoirs ajoutés par la prémisse. Une influence réelle ne suffit pas à établir un commandement clandestin universel. Les notes développent les conséquences de la prémisse, qui reste utilisable seule.
+Cette branche est indépendante des autres scénarios du parcours. La fondation des Illuminati et les interdictions bavaroises sont les points d’appui historiques ; la survie institutionnelle de l’ordre après 1785 et sa coordination internationale sont contrefactuelles. Leur efficacité doit être reconstruite au fil des générations, sans attribuer à l’ordre tous les bouleversements politiques ultérieurs.

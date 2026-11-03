@@ -10,4 +10,4 @@ Le projet clandestin est adopté lors de la fondation de 1832 ; son influence se
 
 ## Contrat de fiction
 
-Cette branche est indépendante des autres scénarios du parcours. Le développement distingue les faits historiques documentés des opérations, continuités ou pouvoirs ajoutés par la prémisse. Une influence réelle ne suffit pas à établir un commandement clandestin universel. Les notes développent les conséquences de la prémisse, qui reste utilisable seule.
+Cette branche est indépendante des autres scénarios du parcours. La société universitaire fondée à Yale en 1832 est historique ; le programme de conquête institutionnelle et la coordination politique de ses anciens membres sont contrefactuels. Leur obéissance, leurs rivalités et l’étendue réelle de leur pouvoir restent à établir dans la branche.

@@ -10,4 +10,4 @@ Les relations clandestines historiques sont antérieures ; la divergence est leu
 
 ## Contrat de fiction
 
-Cette branche est indépendante des autres scénarios du parcours. Le développement distingue les faits historiques documentés des opérations, continuités ou pouvoirs ajoutés par la prémisse. Une influence réelle ne suffit pas à établir un commandement clandestin universel. Les notes développent les conséquences de la prémisse, qui reste utilisable seule.
+Cette branche est indépendante des autres scénarios du parcours. Les relations clandestines entre la CIA et des acteurs des médias sont le point d’appui documentaire ; leur réorganisation en programme international centralisé après 1976 est contrefactuelle. Le développement précise les rédactions concernées et les décisions effectivement orientées, sans supposer un contrôle de toute l’information.

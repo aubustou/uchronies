@@ -6,7 +6,7 @@
 
 ## Repère temporel
 
-Novembre 1996 date la recommandation et le recrutement. Le match contre Leeds a lieu le 23 novembre : entrée à la 32e minute, sortie à la 85e, soit cinquante-trois minutes sur le terrain. La durée d’une vingtaine de minutes du texte initial a été corrigée ; le jour exact de l’appel reste indéterminé.
+Novembre 1996 date la recommandation et le recrutement. Le match contre Leeds a lieu le 23 novembre : entrée à la 32e minute, sortie à la 85e, soit cinquante-trois minutes sur le terrain. Le jour exact de l’appel reste indéterminé.
 
 ## Contrat de fiction
 
