@@ -14,6 +14,8 @@ precision_date: jour
 entites:
   personnages:
     - jean-longuet
+    - pierre-renaudel
+    - ludovic-oscar-frossard
     - jean-jaures
     - leon-blum
     - boris-souvarine
@@ -24,10 +26,8 @@ entites:
     - ho-chi-minh
     - raoul-villain
   personnages_libres:
-    - Pierre Renaudel
     - Paul Faure
     - Charles Rappoport
-    - Ludovic-Oscar Frossard
     - Carlo Rosselli
   organisations:
     - Fédération socialiste révolutionnaire

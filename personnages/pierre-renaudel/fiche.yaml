@@ -1,0 +1,12 @@
+schema_version: 1
+slug: pierre-renaudel
+nom: Pierre Renaudel
+fictif: false
+nom_de_tri: Renaudel, Pierre
+qualite: Journaliste et député socialiste français, partisan de l’Union sacrée
+naissance: '1871-12-19'
+mort: '1935-04-01'
+alias:
+- Renaudel
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Renaudel
