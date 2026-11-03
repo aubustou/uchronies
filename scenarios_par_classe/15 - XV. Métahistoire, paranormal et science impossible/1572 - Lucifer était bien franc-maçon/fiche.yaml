@@ -1,0 +1,64 @@
+schema_version: 2
+numero: '1572'
+slug: lucifer-etait-bien-franc-macon
+titre: Lucifer était bien franc-maçon
+resume: >-
+  Le 19 avril 1897, Taxil présente ses révélations sur le Palladium comme un canular. Dans cette branche, l’ordre, Diana Vaughan et les effets surnaturels de ses rituels existent : sa confession de mensonge lui permet de cacher une vérité dont les détenteurs menacent sa vie.
+date_divergence: '1897-04-19'
+precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    Le Palladium, Diana Vaughan et les phénomènes occultes précèdent les révélations de Taxil ; le 19 avril 1897 repère sa décision de se rétracter sous la menace et ne date pas la naissance de cette réalité surnaturelle.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 19 avril 1897, à Paris, l’écrivain et polémiste Léo Taxil reconnaît publiquement avoir inventé pendant plus d’une décennie des révélations sensationnelles sur l’existence d’un ordre maçonnique sataniste appelé Palladium, auquel il avait notamment associé le personnage de Diana Vaughan. Dans cette histoire alternative, les révélations antérieures de Taxil sont pourtant exactes : le Palladium existe réellement, certains de ses membres pratiquent des rituels occultes produisant des effets surnaturels et Diana Vaughan est une personne véritable. Taxil a effectivement obtenu des informations sur cette organisation, mais, menacé par ses dirigeants, il décide en avril 1897 de présenter l’ensemble de son enquête comme une plaisanterie afin d’assurer sa propre survie.
+notes_conception: >-
+  - Reconstituer l’organisation du Palladium et ses relations avec les autres sociétés initiatiques.
+
+  - Déterminer la nature exacte des phénomènes surnaturels et leur efficacité.
+
+  - Examiner comment Taxil a acquis ses informations et pourquoi il a d’abord choisi de les publier.
+
+  - Explorer les réactions des autorités religieuses qui découvrent avoir cru à une vérité ensuite présentée comme un canular.
+
+  - Préserver la distinction entre les loges maçonniques ordinaires et une organisation occulte particulière.
+
+  - Faire de la confession publique de Taxil l’élément central du récit : un homme dit mentir pour cacher qu’il disait la vérité.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Le développement distingue les faits historiques documentés des opérations, continuités ou pouvoirs ajoutés par la prémisse. Une influence réelle ne suffit pas à établir un commandement clandestin universel. Les notes développent les conséquences de la prémisse, qui reste utilisable seule.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - politique
+  - culturelle
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment reconnaître une vérité quand son premier témoin doit affirmer publiquement qu’il l’a inventée ?
+entites:
+  personnages: []
+  personnages_libres:
+  - Léo Taxil
+  - Diana Vaughan
+  organisations:
+  - Palladium
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.857
+  longitude: 2.352

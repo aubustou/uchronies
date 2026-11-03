@@ -1,0 +1,63 @@
+schema_version: 2
+numero: '1001513'
+slug: il-etait-venu-de-loin
+titre: Il était venu de loin
+resume: >-
+  Le 12 septembre 1952, les témoins de Flatwoods rencontrent un véritable extraterrestre après l’accident de son véhicule. Ses lumières et ses émanations chimiques les terrifient, alors que l’être blessé ou désorienté cherche peut-être seulement à protéger son appareil.
+date_divergence: '1952-09-12'
+precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    Le 12 septembre 1952 date l’accident spatial et la rencontre de Flatwoods. Le voyage et l’origine de l’être lui sont antérieurs, sans lien présupposé avec les autres visites extraterrestres du corpus.
+source_idee:
+  type: inspiration
+  oeuvre: Témoignages de Flatwoods du 12 septembre 1952
+  element: >-
+    Faire de l’objet et de l’être observés les éléments réels d’un accident spatial, en reconstruisant la fonction des manifestations perçues comme menaçantes.
+premisse_complete: >-
+  Le 12 septembre 1952, dans la petite ville de Flatwoods, en Virginie-Occidentale, aux États-Unis, plusieurs enfants aperçoivent un objet lumineux traversant le ciel avant de sembler tomber derrière une colline. Accompagnés notamment de Kathleen May et du jeune Eugene Lemon, ils se rendent sur les lieux et affirment y avoir découvert une immense créature humanoïde, dotée d’une tête en forme d’as de pique, d’yeux brillants et d’un corps entouré d’une structure sombre rappelant une armure. Dans cette histoire alternative, leur témoignage est authentique : l’objet observé dans le ciel était un véhicule extraterrestre accidenté, et la créature rencontrée appartient à une espèce intelligente non humaine dont l’anatomie et les équipements correspondent aux descriptions des témoins. L’être extraterrestre, blessé ou désorienté après son atterrissage d’urgence, tente d’éloigner les humains de son appareil en produisant des lumières et des émanations chimiques inquiétantes. Les habitants de Flatwoods deviennent ainsi les premiers témoins directs d’un accident spatial extraterrestre dont les autorités américaines ne reconnaissent pas publiquement l’existence.
+notes_conception: |-
+  - Reconstituer le trajet du véhicule extraterrestre et la cause de son atterrissage d’urgence.
+  - Déterminer la biologie de l’être observé et les fonctions de son équipement.
+  - Expliquer les lumières, les odeurs et les phénomènes rapportés par les témoins.
+  - Examiner les effets physiques et psychologiques possibles d’une exposition à une atmosphère ou à des substances extraterrestres.
+  - Reconstituer les réactions des autorités locales et de l’armée de l’air américaine.
+  - Déterminer comment l’engin quitte les lieux ou comment ses débris sont récupérés.
+  - Explorer les conséquences d’une tentative de communication entre l’être accidenté et les témoins.
+  - Préserver l’ambiguïté initiale : une créature perçue comme menaçante peut n’avoir cherché qu’à se protéger.
+  - Conserver l’indépendance du scénario par rapport à Roswell, à Kenneth Arnold et aux autres rencontres extraterrestres du corpus.
+
+  Cette branche est indépendante des autres scénarios du parcours. Le véhicule accidenté et l’être non humain sont réels dans cet univers. Les perceptions des témoins décrivent des effets matériels sans leur donner automatiquement accès à l’anatomie, aux intentions ou aux fonctions exactes des équipements.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: speculative
+  echelle: locale
+  dominantes:
+  - scientifique
+  - sociale
+  - militaire
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment distinguer une agression d’un geste de protection lorsque les témoins ignorent tout de l’être qu’ils viennent de rencontrer ?
+entites:
+  personnages: []
+  personnages_libres:
+  - Kathleen May
+  - Eugene Lemon
+  organisations:
+  - United States Air Force
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Flatwoods, Virginie-Occidentale, États-Unis
+  latitude: 38.72
+  longitude: -80.65

@@ -1,0 +1,70 @@
+schema_version: 2
+numero: '1575'
+slug: lhomme-programmable
+titre: L’homme programmable
+resume: >-
+  En 1957, MKULTRA découvre une méthode reproductible de modification durable des souvenirs, des convictions et du comportement. La CIA conditionne des agents capables d’exécuter des instructions différées ; la destruction des archives en 1973 masque la réussite du programme.
+date_divergence: '1957'
+precision_date: annee
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    MKULTRA est lancé en 1953 comme dans notre histoire ; la découverte reproductible de 1957 est la bifurcation, antérieure à la destruction des archives en 1973 et aux enquêtes publiques.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1953, aux États-Unis, la Central Intelligence Agency lance le programme secret MKULTRA afin d’étudier les possibilités de modifier le comportement humain grâce à des substances psychoactives, à l’hypnose et à d’autres techniques expérimentales. Dans cette histoire alternative, les chercheurs du programme découvrent dès 1957 une méthode reproductible permettant de modifier durablement les souvenirs, les convictions et certains comportements d’un individu sans que celui-ci puisse identifier l’intervention. La CIA parvient ainsi à fabriquer des agents entièrement conditionnés, capables d’exécuter des instructions différées tout en conservant une personnalité apparemment normale. Les résultats demeurent secrets, et la destruction d’une grande partie des archives du programme en 1973 empêche les enquêtes ultérieures d’en découvrir l’efficacité réelle.
+notes_conception: >-
+  - Déterminer les capacités et les limites du conditionnement, notamment sa durée et ses possibilités de réversibilité.
+
+  - Explorer les applications au renseignement, aux interrogatoires et aux assassinats.
+
+  - Examiner les conséquences de l’introduction d’agents conditionnés dans les institutions américaines et étrangères.
+
+  - Reconstituer les conflits internes provoqués par une technique permettant de supprimer l’autonomie individuelle.
+
+  - Étudier les réactions des chercheurs, des militaires et des responsables politiques connaissant la vérité.
+
+  - Explorer les conséquences lorsque certaines personnes commencent à retrouver des souvenirs artificiellement supprimés.
+
+  - Dater le résultat extraordinaire de 1957, sans transformer le lancement historique de 1953 en preuve de sa réussite.
+
+  - Examiner comment des souvenirs modifiés et des témoignages conditionnés compromettent la possibilité même d’une enquête historique.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Le développement distingue les faits historiques documentés des opérations, continuités ou pouvoirs ajoutés par la prémisse. Une influence réelle ne suffit pas à établir un commandement clandestin universel. Les notes développent les conséquences de la prémisse, qui reste utilisable seule.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - politique
+  - militaire
+  - sociale
+  tonalites:
+  - ambigue
+  - tragique
+editorial:
+  question_centrale: >-
+    Peut-on encore enquêter sur un pouvoir capable de modifier les souvenirs de ses agents, de ses victimes et de ses témoins ?
+entites:
+  personnages: []
+  personnages_libres: []
+  organisations:
+  - CIA
+  - Projet MKULTRA
+  - Sénat des États-Unis
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Washington, États-Unis
+  latitude: 38.907
+  longitude: -77.037

@@ -1,0 +1,63 @@
+schema_version: 2
+numero: '1569'
+slug: le-dernier-merovingien
+titre: Le dernier Mérovingien
+resume: >-
+  En mai 1956, Plantard découvre que le Prieuré de Sion médiéval existe réellement et qu’il descend des Mérovingiens. Ses documents, qui semblent fabriqués, transmettent les secrets authentiques d’une organisation protégeant depuis des siècles une lignée écartée du pouvoir.
+date_divergence: 1956-05
+precision_date: mois
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    La lignée mérovingienne survit à l’éviction de la dynastie en 751 et le véritable Prieuré existe depuis le Moyen Âge ; Plantard les découvre en 1956.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En mai 1956, à Annemasse, en Haute-Savoie, Pierre Plantard participe à la fondation d’une association nommée Prieuré de Sion. Dans l’histoire réelle, il contribuera ensuite à fabriquer des documents présentant cette organisation récente comme l’héritière d’une société secrète médiévale et à soutenir ses prétentions à une ascendance mérovingienne. Dans cette histoire alternative, Plantard découvre en 1956 que le véritable Prieuré de Sion, fondé au Moyen Âge, existe toujours clandestinement et que les généalogies établissant sa propre descendance des rois mérovingiens sont authentiques. Ses documents ultérieurs, apparemment falsifiés, reproduisent en réalité des informations historiques dissimulées depuis des siècles par une organisation chargée de préserver une lignée dynastique évincée du pouvoir en 751.
+notes_conception: >-
+  - Reconstituer la succession des responsables du Prieuré depuis le Moyen Âge.
+
+  - Examiner la survie de lignées mérovingiennes et leurs rapports avec les monarchies françaises.
+
+  - Explorer les liens avec Rennes-le-Château, sans supposer que tous les mythes locaux sont vrais.
+
+  - Déterminer pourquoi l’organisation protège sa légitimité dynastique sans tenter ouvertement de reprendre le pouvoir.
+
+  - Étudier les implications pour les monarchistes français et les prétendants au trône.
+
+  - Conserver le caractère improbable de Plantard comme dépositaire d’une véritable continuité historique.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Le développement distingue les faits historiques documentés des opérations, continuités ou pouvoirs ajoutés par la prémisse. Une influence réelle ne suffit pas à établir un commandement clandestin universel. Les notes développent les conséquences de la prémisse, qui reste utilisable seule.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - culturelle
+  - institutionnelle
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Que vaut une légitimité dynastique authentique lorsque son dépositaire se fait connaître par des documents tenus pour faux ?
+entites:
+  personnages: []
+  personnages_libres:
+  - Pierre Plantard
+  organisations:
+  - Prieuré de Sion
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Annemasse, Haute-Savoie
+  latitude: 46.195
+  longitude: 6.236

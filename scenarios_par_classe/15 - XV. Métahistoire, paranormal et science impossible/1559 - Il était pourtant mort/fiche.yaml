@@ -53,7 +53,8 @@ editorial:
     Quel passé reconnaît-on à une personne dont les souvenirs authentiques appartiennent à une autre histoire ?
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - vous-avez-oublie-mon-pays
 entites:
   personnages:
   - nelson-mandela

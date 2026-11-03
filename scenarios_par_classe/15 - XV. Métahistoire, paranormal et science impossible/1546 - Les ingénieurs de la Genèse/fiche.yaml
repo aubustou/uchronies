@@ -51,7 +51,8 @@ editorial:
     Que deviennent les religions et la souveraineté humaine lorsque leurs créateurs biologiques se présentent comme leurs auteurs ?
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - et-dieu-apparut-sur-tous-les-ecrans
 entites:
   personnages: []
   personnages_libres:

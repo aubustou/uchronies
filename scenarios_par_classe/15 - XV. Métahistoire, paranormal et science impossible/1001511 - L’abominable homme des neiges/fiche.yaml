@@ -1,0 +1,60 @@
+schema_version: 2
+numero: '1001511'
+slug: labominable-homme-des-neiges
+titre: L’abominable homme des neiges
+resume: >-
+  En novembre 1951, Eric Shipton photographie au Menlung les véritables traces d’un Yéti. Des populations d’homininés survivent dans l’Himalaya, mais leurs rares rencontres et les échantillons d’ours qui leur sont attribués empêchent longtemps leur reconnaissance scientifique.
+date_divergence: '1951-11'
+precision_date: mois
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    La lignée et ses populations himalayennes survivent depuis la Préhistoire. Novembre 1951 repère les empreintes photographiées par Shipton et leur diffusion, sans dater l’apparition de l’espèce.
+source_idee:
+  type: inspiration
+  oeuvre: Empreintes de Menlung photographiées par Eric Shipton et traditions du Yéti
+  element: >-
+    Faire des traces de 1951 une preuve authentique d’une lignée humaine survivante, distincte des identifications ordinaires d’ours et des autres cryptides du corpus.
+premisse_complete: >-
+  En novembre 1951, dans le bassin glaciaire de Menlung, près de la frontière entre le Népal et le Tibet, l’alpiniste britannique Eric Shipton découvre et photographie une série d’empreintes de grande taille qu’il ne parvient pas à attribuer à un animal connu de l’Himalaya. Ces traces sont rapidement associées aux traditions locales concernant le Yéti, créature humanoïde velue vivant dans les hautes montagnes. Dans cette histoire alternative, les empreintes ont réellement été laissées par un Yéti : les chaînes himalayennes abritent depuis la Préhistoire plusieurs populations d’une espèce d’homininé de grande taille, adaptée aux climats froids et capable de survivre dans les vallées forestières et les régions montagneuses isolées. Les récits transmis par différentes communautés himalayennes correspondent à des rencontres authentiques avec ces êtres, mais la rareté des observations et la difficulté des recherches empêchent leur reconnaissance scientifique. La photographie de Shipton constitue ainsi la première preuve largement diffusée de la survie d’une lignée humaine inconnue.
+notes_conception: |-
+  - Déterminer la place du Yéti dans l’évolution des homininés, sans l’assimiler automatiquement au Bigfoot américain.
+  - Reconstituer son adaptation physiologique aux altitudes élevées, au froid et au manque d’oxygène.
+  - Étudier ses habitats, sa nourriture, sa démographie et ses déplacements saisonniers.
+  - Explorer les traditions népalaises, tibétaines et sherpas, en distinguant leurs différentes descriptions des créatures montagnardes.
+  - Expliquer les résultats génétiques identifiant des ours dans les échantillons prétendument prélevés sur des Yétis.
+  - Examiner les réactions des expéditions alpines et des gouvernements concernés lorsqu’un individu vivant est observé.
+  - Étudier les conséquences éthiques et juridiques d’une éventuelle espèce humaine non reconnue.
+  - Explorer les raisons pour lesquelles ces populations ont évité durablement les contacts avec les sociétés humaines.
+
+  Cette branche est indépendante de celle de Bigfoot et des autres scénarios du parcours. L’espèce existe, mais les échantillons attribués à tort à ses membres peuvent réellement provenir d’ours. Les traditions locales conservent leurs différences et ne deviennent pas toutes un récit zoologique uniforme.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: speculative
+  echelle: regionale
+  dominantes:
+  - scientifique
+  - sociale
+  - culturelle
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment reconnaître une autre lignée humaine lorsque ses traces authentiques sont mêlées aux traditions et aux échantillons d’animaux connus ?
+entites:
+  personnages: []
+  personnages_libres:
+  - Eric Shipton
+  organisations: []
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Région de Menlung, frontière Népal–Tibet
+  latitude: 28
+  longitude: 86.5

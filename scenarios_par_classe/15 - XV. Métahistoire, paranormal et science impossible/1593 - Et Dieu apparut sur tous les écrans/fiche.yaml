@@ -1,0 +1,67 @@
+schema_version: 2
+numero: '1593'
+slug: et-dieu-apparut-sur-tous-les-ecrans
+titre: Et Dieu apparut sur tous les écrans
+resume: >-
+  En 1994, Serge Monast révèle un véritable programme de fausses apparitions divines et extraterrestres. Projections célestes et messages directement perçus doivent imposer une religion universelle puis un gouvernement mondial, tandis que son récit passe pour une théorie extravagante.
+date_divergence: '1994'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    Les révélations de Monast en 1994 portent sur un programme et des technologies déjà développés. Le commencement secret des recherches reste à déterminer ; la publication ne crée pas les capacités alternatives.
+source_idee:
+  type: inspiration
+  auteur: Serge Monast
+  oeuvre: Présentations et écrits de 1994 sur le Projet Blue Beam
+  element: >-
+    Rendre réel le programme de fabrication humaine des manifestations divines et extraterrestres décrit par la prémisse, sans authentifier les autres théories de Monast.
+premisse_complete: >-
+  En 1994, au Québec, le journaliste et auteur conspirationniste Serge Monast révèle l’existence supposée du Projet Blue Beam, une opération secrète attribuée à des responsables américains et internationaux visant à simuler des manifestations divines et extraterrestres pour instaurer un gouvernement mondial. Dans cette histoire alternative, Monast a effectivement découvert un programme clandestin déjà engagé : une organisation internationale dispose de technologies de projection atmosphérique capables de produire des apparitions monumentales visibles simultanément par des millions de personnes, ainsi que de systèmes électromagnétiques permettant de transmettre des messages directement à la perception auditive humaine. Le programme prévoit de provoquer ou de simuler des découvertes archéologiques remettant en cause les religions existantes, puis de faire apparaître dans le ciel les figures sacrées propres à chaque tradition avant de les fusionner en une autorité religieuse universelle. Une simulation d’invasion extraterrestre doit ensuite provoquer une crise internationale permettant l’établissement d’un gouvernement mondial. Les révélations de Monast sont exactes, mais elles sont accueillies comme un récit conspirationniste extravagant.
+notes_conception: |-
+  - Reconstituer les quatre grandes étapes du programme et leur calendrier de mise en œuvre.
+  - Déterminer les technologies nécessaires aux projections tridimensionnelles et aux transmissions directement perceptibles par les individus.
+  - Explorer les réactions des principales religions face à des apparitions conformes à leurs traditions respectives.
+  - Étudier les moyens de fabriquer des découvertes archéologiques et des catastrophes suffisamment convaincantes pour les scientifiques.
+  - Examiner la possibilité d’une intervention militaire contre des engins extraterrestres simulés.
+  - Déterminer comment les responsables du programme gèrent les populations qui refusent les manifestations.
+  - Explorer les conséquences de la découverte que les apparitions ont été fabriquées.
+  - Préserver la distinction essentielle avec les autres uchronies du corpus : dans cette branche, les manifestations surnaturelles sont artificielles, non authentiques.
+  - Comparer cette branche à celle de Raël : des événements visuellement voisins peuvent fonder deux civilisations différentes selon que leurs auteurs sont extraterrestres ou humains.
+  - Expliciter les capacités technologiques alternatives, leurs limites et les observations permettant aux scientifiques de mettre les projections en défaut.
+
+  Cette branche est indépendante des autres scénarios du parcours, y compris celui de Raël. Seul le programme décrit devient réel ; les apparitions sont des fabrications humaines et ne valident ni les autres théories de Monast ni les accusations contemporaines reposant sur des images de phénomènes ordinaires.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - politique
+  - scientifique
+  tonalites:
+  - pessimiste
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment fonder une autorité religieuse mondiale lorsque les révélations qui la légitiment sont des productions humaines techniquement vérifiables ?
+entites:
+  personnages: []
+  personnages_libres:
+  - Serge Monast
+  organisations:
+  - Projet Blue Beam
+  - Organisation internationale clandestine
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - les-ingenieurs-de-la-genese
+lieux_divergence:
+- nom: Province de Québec, Canada
+  latitude: 52
+  longitude: -72

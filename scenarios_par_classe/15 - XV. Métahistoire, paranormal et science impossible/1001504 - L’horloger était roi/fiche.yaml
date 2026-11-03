@@ -1,0 +1,67 @@
+schema_version: 2
+numero: '1001504'
+slug: lhorloger-etait-roi
+titre: L’horloger était roi
+resume: >-
+  En 1833, Naundorff est réellement Louis XVII, évadé du Temple avant juin 1795 grâce à une substitution d’enfants. Ses souvenirs sont authentiques, mais la monarchie de Juillet refuse cet héritier dont l’apparition bouleverse la légitimité et les successions des Bourbons.
+date_divergence: '1833'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    L’évasion et la substitution ont lieu entre 1794 et juin 1795. L’arrivée à Paris en 1833 révèle la survie de Louis XVII ; elle ne date pas la divergence originelle ni un jour d’évasion encore indéterminé.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Entre 1794 et juin 1795, à Paris, alors que Louis-Charles de France, fils de Louis XVI et de Marie-Antoinette, reconnu comme Louis XVII par les monarchistes depuis l’exécution de son père en janvier 1793, est détenu dans la prison du Temple, un réseau clandestin de royalistes réussit à organiser son évasion en lui substituant un autre enfant. Dans cette histoire alternative, le jeune Louis XVII survit effectivement à la Révolution, quitte la France sous une identité d’emprunt et mène une existence clandestine dans plusieurs territoires germaniques avant de devenir horloger sous le nom de Karl Wilhelm Naundorff. Lorsqu’il se présente à Paris en 1833 et réclame publiquement la reconnaissance de son identité, il est véritablement le fils de Louis XVI et de Marie-Antoinette. Les souvenirs de Versailles, les témoignages de certains anciens serviteurs royaux et les détails de son évasion sont authentiques, mais les autorités de la monarchie de Juillet, gouvernée par Louis-Philippe Ier, refusent de reconnaître celui qui possède pourtant une légitimité dynastique supérieure à celle du souverain régnant selon la succession traditionnelle des Bourbons.
+notes_conception: |-
+  - Reconstituer les circonstances de l’évasion du Temple et l’identité de l’enfant substitué.
+  - Déterminer les responsables royalistes ayant organisé l’opération, les refuges successifs et les moyens de financer la clandestinité.
+  - Étudier les conséquences de la survie secrète de Louis XVII sur les règnes de Louis XVIII et de Charles X.
+  - Examiner l’attitude de Marie-Thérèse de France, duchesse d’Angoulême et sœur du dauphin.
+  - Explorer les divisions du mouvement légitimiste provoquées par l’apparition du véritable héritier en 1833.
+  - Déterminer les réactions de Louis-Philippe, du gouvernement français et des puissances européennes.
+  - Reconstruire le parcours personnel de Naundorff sans considérer automatiquement toutes ses difficultés judiciaires comme des machinations politiques.
+  - Intégrer les analyses génétiques ultérieures : l’enfant mort au Temple doit être clairement distinct du véritable Louis XVII, et les échantillons attribués à Naundorff nécessitent une explication compatible avec la divergence.
+  - Étudier les conséquences dynastiques de sa mort à Delft en 1845 et de la survie de ses descendants.
+  - Distinguer l’étude de 1998 sur les restes attribués à Naundorff de celle publiée en 2001 sur le cœur attribué à l’enfant du Temple ; reconstruire les provenances dans cette branche sans les présenter comme des preuves de survie dans notre histoire.
+
+  Cette branche est indépendante de celle d’Anna Anderson et des autres scénarios du parcours. La substitution, la survie et l’identité royale de Naundorff sont contrefactuelles. La concordance d’un ADN mitochondrial avec une lignée maternelle et l’attribution d’un échantillon à un individu sont des questions distinctes que le dossier alternatif doit traiter explicitement.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - tragique
+  - ambigue
+editorial:
+  question_centrale: >-
+    Une monarchie peut-elle reconnaître un héritier véritable dont la survie remet en cause les règnes qui ont organisé sa propre légitimité ?
+entites:
+  personnages:
+  - louis-xvi
+  - louis-xviii
+  - louis-philippe-ier
+  personnages_libres:
+  - Karl Wilhelm Naundorff
+  organisations:
+  - Réseau royaliste clandestin
+  - Mouvement légitimiste
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - la-derniere-romanov
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.857
+  longitude: 2.352

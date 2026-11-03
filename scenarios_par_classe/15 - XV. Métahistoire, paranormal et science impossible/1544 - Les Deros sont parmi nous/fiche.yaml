@@ -53,7 +53,8 @@ editorial:
     Comment reconnaître une vérité historique quand son principal témoignage paraît dans un magazine de science-fiction ?
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - il-y-avait-un-autre-ciel-sous-nos-pieds
 entites:
   personnages: []
   personnages_libres:

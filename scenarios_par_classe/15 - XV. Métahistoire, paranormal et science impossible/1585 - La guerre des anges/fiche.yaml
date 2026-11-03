@@ -1,0 +1,65 @@
+schema_version: 2
+numero: '1585'
+slug: la-guerre-des-anges
+titre: La guerre des anges
+resume: >-
+  Le 14 avril 1561, deux forces extraterrestres combattent au-dessus de Nuremberg. Les formes décrites par Hans Glaser sont de véritables engins, dont certains s’écrasent. Catholiques et protestants interprètent pourtant l’affrontement comme un signe divin en faveur de leur confession.
+date_divergence: '1561-04-14'
+precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    La bataille et les chutes d’engins ont lieu le 14 avril 1561 ; les civilisations et leur conflit lui sont antérieurs, sans qu’une origine supplémentaire leur soit arbitrairement datée.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 14 avril 1561, à l’aube, au-dessus de la ville libre impériale de Nuremberg, dans le Saint-Empire romain germanique, de nombreux habitants assistent à un phénomène céleste extraordinaire que le graveur et imprimeur Hans Glaser représente dans une feuille volante publiée la même année : des sphères colorées, des croix, des cylindres et d’autres formes semblent se combattre dans le ciel, avant que plusieurs d’entre elles ne tombent vers la terre en produisant de la fumée. Dans cette histoire alternative, la description de Glaser est matériellement exacte : deux forces extraterrestres disposant de véhicules technologiquement avancés livrent une véritable bataille aérienne au-dessus de Nuremberg, et plusieurs engins sont détruits ou endommagés au cours de l’affrontement. Les habitants de la ville assistent ainsi, sans pouvoir en comprendre la nature, à un conflit entre civilisations non humaines dont certains débris atteignent le territoire du Saint-Empire.
+notes_conception: |-
+  - Reconstituer les deux forces engagées, leur origine, leurs objectifs militaires et les raisons pour lesquelles elles combattent au-dessus de Nuremberg.
+  - Identifier les différentes catégories d’objets représentées par Glaser : sphères, cylindres, croix, croissants et objet sombre allongé.
+  - Déterminer si les formes observées correspondent à des véhicules, des armes, des structures défensives ou des phénomènes produits par les combats.
+  - Explorer les conséquences immédiates des chutes d’engins : cratères, matériaux inconnus, survivants éventuels et récupération des épaves.
+  - Examiner les réactions du conseil de Nuremberg, de l’empereur Ferdinand Ier, des princes du Saint-Empire et des autorités religieuses dans le contexte de la Réforme.
+  - Étudier les conséquences d’une récupération de technologies extraterrestres par des artisans et des métallurgistes du XVIe siècle.
+  - Déterminer pourquoi aucun ensemble d’objets extraterrestres clairement identifiables n’a survécu dans les collections historiques connues.
+  - Comparer ultérieurement cette bataille avec les phénomènes célestes rapportés à Bâle en 1566, sans présupposer qu’ils appartiennent au même conflit.
+  - Préserver l’importance de l’interprétation religieuse initiale : les témoins possèdent une représentation cohérente de ce qu’ils ont vu, mais cette représentation ne correspond pas à sa nature réelle.
+  - Explorer les conflits théologiques et politiques si chaque confession interprète la victoire d’une escadre comme une intervention céleste en sa faveur, alors que les combattants ignorent les religions humaines.
+  - Ne pas rendre la récupération d’un vaisseau indispensable : une révolution théologique peut constituer la conséquence centrale de la bataille.
+
+  Cette branche est indépendante des autres scénarios du parcours. La feuille de Glaser est un document historique ; la bataille extraterrestre constitue l’interprétation rendue matériellement vraie par l’uchronie. Glaser n’est pas présenté comme un témoin ayant identifié des vaisseaux extraterrestres.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+  - religieuse
+  - militaire
+  - politique
+  tonalites:
+  - ambigue
+  - epique
+editorial:
+  question_centrale: >-
+    Que deviennent les conflits religieux lorsque chaque confession revendique une victoire céleste dont les véritables combattants ignorent son existence ?
+entites:
+  personnages: []
+  personnages_libres:
+  - Hans Glaser
+  organisations:
+  - Conseil de Nuremberg
+  - Saint-Empire romain germanique
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - la-seconde-bataille-des-cieux
+lieux_divergence:
+- nom: Nuremberg, Saint-Empire romain germanique
+  latitude: 49.453
+  longitude: 11.077
