@@ -533,7 +533,7 @@ socialiste est le seul à pouvoir engager durablement le plus gros contingent de
 Le 18 juin 1924, Jaurès présente son gouvernement. Il a soixante-quatre ans. Herriot prend les
 Affaires étrangères ; Painlevé reçoit la Guerre ; Étienne Clémentel conserve aux Finances un profil
 acceptable pour les radicaux et les prêteurs. Blum coordonne le travail parlementaire sans
-transformer Matignon en direction de parti.
+transformer la présidence du Conseil en direction de parti.
 
 Le cabinet ne résulte pas d'une conversion soudaine de la SFIO au gouvernement bourgeois. Un congrès
 extraordinaire autorise cette participation sous conditions : contrôle du groupe, programme public,

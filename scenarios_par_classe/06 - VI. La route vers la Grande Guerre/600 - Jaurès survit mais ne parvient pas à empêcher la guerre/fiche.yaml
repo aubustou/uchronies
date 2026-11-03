@@ -30,9 +30,9 @@ entites:
   - Action française
 precision_date: jour
 lieux_divergence:
-- nom: Café du Croissant, 146 rue Montmartre, Paris, France
-  latitude: 48.8692
-  longitude: 2.3433
+- nom: Café du Croissant, Paris, France
+  latitude: 48.8688
+  longitude: 2.3446
 source_idee:
   type: originale
   auteur: moi
