@@ -26,8 +26,8 @@ premisse_complete: 'Il devient le chef de l’opposition pendant l’Union sacr�
 
   Il risque alors d’être considéré comme traître par les nationalistes français et comme impérialiste par les révolutionnaires allemands.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
