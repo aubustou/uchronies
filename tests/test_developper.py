@@ -254,8 +254,16 @@ class TestLigneDeCommandeDeLAgent(unittest.TestCase):
         self.assertNotIn("--model", arguments)
 
     def test_aucun_drapeau_d_approbation_n_accompagne_le_bac_a_sable(self) -> None:
-        """Depuis codex-cli 0.151.0, `--approve-for-me` et `--sandbox` s'excluent."""
+        """`--approve-for-me` accompagne le bac à sable `workspace-write` :
+        l'automatisation tourne sans surveillance et ne doit pas attendre une
+        approbation interactive (codex-cli >= 0.162.1 accepte la combinaison)."""
         arguments = arguments_agent("codex", Path("/depot"), None, "workspace-write", "consigne")
+
+        self.assertIn("--approve-for-me", arguments)
+
+    def test_sans_approbation_en_mode_read_only(self) -> None:
+        """En lecture seule, aucune approbation n'est nécessaire."""
+        arguments = arguments_agent("codex", Path("/depot"), None, "read-only", "consigne")
 
         self.assertNotIn("--approve-for-me", arguments)
 

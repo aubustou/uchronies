@@ -304,6 +304,17 @@ def arguments_agent(executable: str, racine: Path, modele: str | None, sandbox: 
         arguments = [executable, "exec", "--sandbox", sandbox, "--cd", str(racine)]
         if modele:
             arguments.extend(["--model", modele])
+        # L'automatisation tourne sans surveillance : les requêtes d'outils
+        # de Codex (écriture de fichiers, commandes shell) doivent être
+        # approuvées d'office plutôt que de rester bloquées sur une invite
+        # interactive que personne ne verra. `--approve-for-me` route ces
+        # approbations via le bac à sable `workspace-write`, ce qui est
+        # précisément le mode utilisé ici. L'ancien commentaire ("approval:
+        # never" implicite, incompatibilité avec --sandbox depuis 0.151.0)
+        # est obsolète : codex-cli 0.162.1 accepte --approve-for-me avec
+        # --sandbox.
+        if sandbox == "workspace-write":
+            arguments.append("--approve-for-me")
         return [*arguments, consigne]
     if nom.startswith("claude"):
         arguments = [executable, "--print", "--permission-mode", "acceptEdits"]
