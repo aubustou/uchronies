@@ -2,7 +2,7 @@
 
 - [Assemblée nationale — Jean Jaurès et la paix](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/jean-jaures-et-la-paix) : engagements du député avant la guerre.
 - [Archives du Pas-de-Calais — On a tué Jaurès !](https://www.archivespasdecalais.fr/Decouvrir/Chroniques-de-la-Grande-Guerre/Sous-la-plume-de-Jean-Jaures/On-a-tue-Jaures) : attentat du 31 juillet 1914, vers 21 h 40, au Croissant.
-- [Café du Croissant — localisation OpenStreetMap reprise par Mapcarta](https://mapcarta.com/fr/N689178436) : point représentatif du café au 146 rue Montmartre ; coordonnées arrondies à 48,8692° N, 2,3433° E.
+- [Café du Croissant — localisation OpenStreetMap reprise par Mapcarta](https://mapcarta.com/fr/N689178436), consultée le 4 novembre 2026 : le nœud OpenStreetMap 689178436 situe le café au 146 rue Montmartre à 48,8692° N, 2,34331° E. Les coordonnées de la fiche sont arrondies à quatre décimales, soit 48,8692° N, 2,3433° E ; elles représentent l’établissement, sans prétendre situer la table de Jaurès.
 - [Assemblée nationale — Comités secrets](https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/1914-1918/comites-secrets) : calendrier et fonctionnement du contrôle parlementaire pendant la guerre.
 - [Fondation Jean-Jaurès — Décembre 1920 : la scission du congrès de Tours](https://www.jean-jaures.org/publication/decembre-1920-la-scission-du-congres-de-tours/) : référence pour la scission historique, dont le récit inverse la majorité.
 - [Archives de Rhénanie-du-Nord-Westphalie — Ruhrbesetzung 1923](https://www.archive.nrw.de/landesarchiv-nrw/recherchieren-und-nutzen/recherchehilfen/ruhrbesetzung-1923) : occupation de la Ruhr et ses conséquences.

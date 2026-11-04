@@ -31,8 +31,8 @@ entites:
 precision_date: jour
 lieux_divergence:
 - nom: Café du Croissant, Paris, France
-  latitude: 48.8688
-  longitude: 2.3446
+  latitude: 48.8692
+  longitude: 2.3433
 source_idee:
   type: originale
   auteur: moi
