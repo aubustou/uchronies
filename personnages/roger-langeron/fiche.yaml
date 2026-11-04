@@ -1,0 +1,12 @@
+schema_version: 1
+slug: roger-langeron
+nom: Roger Langeron
+fictif: false
+nom_de_tri: Langeron, Roger
+qualite: Préfet de police de Paris de 1934 à 1941
+naissance: '1882-05-27'
+mort: '1966-01-18'
+alias:
+- Langeron
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Roger_Langeron

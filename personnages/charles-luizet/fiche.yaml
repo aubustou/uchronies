@@ -1,0 +1,12 @@
+schema_version: 1
+slug: charles-luizet
+nom: Charles Luizet
+fictif: false
+nom_de_tri: Luizet, Charles
+qualite: Résistant et préfet de police de Paris à la Libération
+naissance: '1903-11-10'
+mort: '1947-09-21'
+alias:
+- Luizet
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_Luizet
