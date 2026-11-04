@@ -25,8 +25,8 @@ notes_conception: >-
   sous l’Arc de triomphe, mémoire qui empoisonne l’insurrection policière de 1944
   et l’épuration de la préfecture.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
