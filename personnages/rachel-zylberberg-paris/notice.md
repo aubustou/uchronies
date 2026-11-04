@@ -1,4 +1,4 @@
-# Rachel Zylberberg
+# Rachel Zylberberg (née en 1914)
 
 Personnage fictif du scénario « Le 11 novembre des policiers », née à Varsovie en 1914, arrivée en France enfant et couturière à Paris. Elle confie ses papiers à la famille Vignal et retrouve sa fille après la Libération.
 

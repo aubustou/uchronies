@@ -22,8 +22,10 @@ Cette histoire suit une victoire militaire et une défaite du récit corporatif.
 La police parisienne participe à la libération de Paris ; elle ne parvient
 plus aussi aisément à faire de cette semaine le commencement de son histoire.
 
-Les personnages André Vignal, Henri Cazalis, Jeanne Lhermitte et leurs proches
-sont fictifs. Les pièces, effectifs locaux et décisions propres à leurs parcours
+Les personnages André Vignal, Henri Cazalis, Jeanne Lhermitte,
+Rachel Zylberberg (née en 1914) et leurs proches sont fictifs. Cette Rachel
+ne représente pas son homonyme réelle, dite Sarenka (1920-1943), résistante
+du ghetto de Varsovie. Les pièces, effectifs locaux et décisions propres à leurs parcours
 appartiennent à cette branche, même lorsqu'ils prennent une forme administrative.
 
 Les événements généraux conservés après la divergence servent de cadre,
@@ -47,8 +49,11 @@ L'interdiction des commémorations publiques n'empêche pas plusieurs milliers
 de jeunes gens et de Parisiens de rejoindre le quartier de l'Étoile.
 
 Dans l'histoire réelle, l'armée allemande intervient et arrête des manifestants.
-Le [Service historique de la Défense](https://www.servicehistorique.sga.defense.gouv.fr/ark/1484816)
-conserve notamment une présentation de cet épisode et de la gerbe d'Igor de Schotten.
+Le [dossier du Musée de la Résistance nationale](https://www.musee-resistance.com/wp-content/uploads/2022/12/CNRD2023_dossier-MRN_version-Web.pdf#page=13)
+décrit les interventions de la police française, puis l'arrivée de la troupe allemande.
+Le catalogue du [Service historique de la Défense](https://www.servicehistorique.sga.defense.gouv.fr/ark/1484816)
+signale également un dossier de témoignages et de documents commémoratifs sur cet épisode,
+mentionné dans les sources comme piste d'archives à consulter.
 
 Les [documents d'arrestations présentés par le musée de la Résistance](https://museedelaresistanceenligne.org/media10437-Statistiques-des-arrestations-du-11-novembre-1940-Paris)
 font apparaître des écarts de comptage. Aucun total historique unique
