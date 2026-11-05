@@ -245,24 +245,28 @@ class TestNomDeBranche(unittest.TestCase):
 
 class TestLigneDeCommandeDeLAgent(unittest.TestCase):
     def test_codex_recoit_un_bac_a_sable_ouvert_en_ecriture(self) -> None:
-        """Sans `--sandbox workspace-write`, Codex ne peut pas écrire `scenario.md`."""
+        """La revue automatique sélectionne le mode écriture sans option incompatible."""
         arguments = arguments_agent("/usr/bin/codex", Path("/depot"), None, "workspace-write", "consigne")
 
         self.assertEqual(arguments[:2], ["/usr/bin/codex", "exec"])
-        self.assertEqual(arguments[arguments.index("--sandbox") + 1], "workspace-write")
+        self.assertIn("--approve-for-me", arguments)
+        self.assertNotIn("--sandbox", arguments)
+        self.assertEqual(arguments[arguments.index("--cd") + 1], "/depot")
         self.assertEqual(arguments[-1], "consigne")
         self.assertNotIn("--model", arguments)
 
-    def test_la_revue_automatique_accompagne_le_bac_a_sable_en_ecriture(self) -> None:
-        """Le mode écriture confie les demandes d'approbation à la revue automatique."""
-        arguments = arguments_agent("codex", Path("/depot"), None, "workspace-write", "consigne")
+    def test_le_bac_a_sable_en_acces_complet_reste_explicite(self) -> None:
+        """Un autre mode conserve son option sans activer la revue automatique."""
+        arguments = arguments_agent("codex", Path("/depot"), None, "danger-full-access", "consigne")
 
-        self.assertIn("--approve-for-me", arguments)
+        self.assertEqual(arguments[arguments.index("--sandbox") + 1], "danger-full-access")
+        self.assertNotIn("--approve-for-me", arguments)
 
     def test_le_mode_lecture_seule_ne_recoit_pas_le_drapeau_de_revue_automatique(self) -> None:
         """Le mode lecture seule n'ajoute pas le drapeau de revue automatique."""
         arguments = arguments_agent("codex", Path("/depot"), None, "read-only", "consigne")
 
+        self.assertEqual(arguments[arguments.index("--sandbox") + 1], "read-only")
         self.assertNotIn("--approve-for-me", arguments)
 
     def test_le_modele_est_transmis_quand_il_est_demande(self) -> None:

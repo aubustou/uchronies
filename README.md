@@ -298,10 +298,19 @@ description. C'est cette mise à jour du titre qui lève le `Draft:` ; si le
 serveur la refusait, la MR resterait en brouillon avec l'habillage, et un clic
 sur « Marquer comme prête » suffirait.
 
-La commande exige `git`, l'agent choisi et un dépôt propre. Codex doit disposer d'un bac à sable
-en écriture, sans quoi l'agent termine sans avoir écrit `scenario.md` ; aucun
-drapeau d'approbation ne l'accompagne, `codex exec` appliquant déjà
-`approval: never`. Lorsqu'une étape échoue, la branche créée est supprimée si
+La commande exige `git`, l'agent choisi et un dépôt propre. Pour Codex, le mode
+`workspace-write` utilise `codex exec --approve-for-me` : cette option sélectionne
+elle-même le bac à sable en écriture et confie les demandes d'approbation à la
+revue automatique, qui peut les accepter ou les refuser. Elle est incompatible
+avec `--sandbox` ; les autres modes utilisent donc `--sandbox` seul.
+
+Ce choix est conforme à la [référence officielle de Codex CLI](https://learn.chatgpt.com/docs/developer-commands?surface=cli).
+Avec `codex-cli 0.166.0`, les commandes produites ont été vérifiées avec une entrée
+standard vide : le parseur accepte les options puis signale l'absence de consigne,
+sans lancer de tâche. L'ancienne combinaison des deux options est refusée dès
+l'analyse des arguments.
+
+Lorsqu'une étape échoue, la branche créée est supprimée si
 l'agent n'a rien produit, et conservée sinon pour être inspectée ; le message
 d'erreur signale alors si elle est déjà poussée sur origin.
 

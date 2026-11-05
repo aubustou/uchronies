@@ -293,19 +293,20 @@ def nom_branche(uchronie: Uchronie) -> str:
 def arguments_agent(executable: str, racine: Path, modele: str | None, sandbox: str, consigne: str) -> list[str]:
     """Compose la ligne de commande de l'agent, selon la CLI reconnue.
 
-    Pour Codex, transmet le bac à sable demandé et ajoute `--approve-for-me`
-    uniquement en mode `workspace-write`. Les demandes d'approbation passent
-    alors par la revue automatique, qui peut les accepter ou les refuser,
-    sans attendre une réponse interactive. Les autres modes n'ajoutent pas
-    ce drapeau.
+    Pour Codex, `--approve-for-me` sélectionne lui-même `workspace-write`
+    et la revue automatique des demandes, qui peut les accepter ou les
+    refuser. Il ne se combine pas avec `--sandbox`. Les autres modes sont
+    transmis explicitement avec `--sandbox`, sans revue automatique.
     """
     nom = Path(executable).stem.lower()
     if nom.startswith("codex"):
-        arguments = [executable, "exec", "--sandbox", sandbox, "--cd", str(racine)]
-        if modele:
-            arguments.extend(["--model", modele])
+        arguments = [executable, "exec", "--cd", str(racine)]
         if sandbox == "workspace-write":
             arguments.append("--approve-for-me")
+        else:
+            arguments.extend(["--sandbox", sandbox])
+        if modele:
+            arguments.extend(["--model", modele])
         return [*arguments, consigne]
     if nom.startswith("claude"):
         arguments = [executable, "--print", "--permission-mode", "acceptEdits"]
