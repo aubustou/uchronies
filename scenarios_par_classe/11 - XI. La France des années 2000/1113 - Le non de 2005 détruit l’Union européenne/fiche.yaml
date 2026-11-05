@@ -13,8 +13,8 @@ source_idee:
   auteur: ChatGPT
 premisse_complete: Jacques Chirac refuse de considérer le référendum comme un simple rejet du traité constitutionnel. Il annonce que la France suspend sa participation aux institutions européennes jusqu’à la renégociation complète des traités. L’euro s’effondre, l’Allemagne forme une union monétaire du Nord et l’Europe se fragmente en blocs rivaux moins de quinze ans après la chute de l’URSS.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
