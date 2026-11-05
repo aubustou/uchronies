@@ -13,8 +13,8 @@ premisse_complete: 'Le gouvernement Jospin décide en 2000 de transformer le Min
 
   Des entreprises françaises occupent les positions prises dans notre histoire par Google, Amazon ou Facebook. En contrepartie, l’État acquiert un pouvoir considérable de surveillance et de contrôle des réseaux.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
