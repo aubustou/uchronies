@@ -15,8 +15,8 @@ premisse_complete: >-
   L’histoire méditerranéenne apprend à compter avec une grande monarchie africaine, non comme avec une périphérie de l’Égypte,
   mais comme avec l’un des États qui déterminent son destin.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: I
