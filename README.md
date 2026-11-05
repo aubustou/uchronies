@@ -319,6 +319,11 @@ d'attendre. C'est la seule façon qu'une tâche cron signale un agent qui
 n'avance plus, car une attente ne lève aucune erreur. `--delai-agent 0` lève la
 limite pour une exécution surveillée.
 
+L'agent est lancé l'entrée standard fermée. `codex exec` lit celle qu'il hérite
+pour l'ajouter à sa consigne : sous cron elle vaut `/dev/null`, mais depuis une
+unité systemd, un job de CI ou un terminal redirigé, elle peut ne jamais se
+fermer — l'agent resterait alors bloqué avant même d'afficher son en-tête.
+
 Lorsqu'une étape échoue, la branche créée est supprimée si
 l'agent n'a rien produit, et conservée sinon pour être inspectée ; le message
 d'erreur signale alors si elle est déjà poussée sur origin.

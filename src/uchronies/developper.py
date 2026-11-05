@@ -98,6 +98,7 @@ def commande(
     capture_sortie: bool = False,
     verifier: bool = True,
     delai: float | None = None,
+    sans_entree: bool = False,
 ) -> subprocess.CompletedProcess[str]:
     """Exécute une commande depuis la racine du dépôt, en décodant sa sortie en UTF-8.
 
@@ -105,6 +106,12 @@ def commande(
     plus en étape échouée : sans lui, une tâche cron attend indéfiniment sans
     rien signaler. La commande part alors dans sa propre session, pour que
     l'expiration emporte aussi sa descendance.
+
+    `sans_entree` ferme l'entrée standard. `codex exec` lit celle qu'il hérite
+    pour l'ajouter à sa consigne : sous cron elle vaut `/dev/null` et se ferme
+    aussitôt, mais depuis une unité systemd, un job de CI ou un terminal
+    redirigé, elle peut ne jamais se fermer — l'agent reste alors avant même
+    d'avoir démarré, et le délai s'écoule pour rien.
     """
     flux = subprocess.PIPE if capture_sortie else None
     try:
@@ -114,6 +121,7 @@ def commande(
             env=environnement(racine),
             encoding="utf-8",
             errors="replace",
+            stdin=subprocess.DEVNULL if sans_entree else None,
             stdout=flux,
             stderr=flux,
             start_new_session=delai is not None and os.name == "posix",
@@ -378,7 +386,12 @@ def lance_agent(racine: Path, executable: str, prompt: str, modele: str | None, 
     Un `delai` nul lève la limite : l'étape attend alors l'agent sans borne.
     """
     consigne = prompt + CADRE_AUTOMATISATION
-    commande(racine, arguments_agent(executable, racine, modele, sandbox, consigne), delai=delai or None)
+    commande(
+        racine,
+        arguments_agent(executable, racine, modele, sandbox, consigne),
+        delai=delai or None,
+        sans_entree=True,
+    )
 
 
 def scenario_redige(dossier: Path) -> Path | None:

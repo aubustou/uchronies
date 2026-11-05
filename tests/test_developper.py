@@ -335,6 +335,23 @@ class TestDelaiDeLAgent(unittest.TestCase):
 
         self.assertEqual(appel.call_args.kwargs["delai"], 1800.0)
 
+    def test_l_agent_ne_lit_pas_l_entree_standard_heritee(self) -> None:
+        """`codex exec` attendrait une entrée qui ne se ferme pas forcément."""
+        with patch("uchronies.developper.commande") as appel:
+            lance_agent(RACINE_DEPOT, "codex", "prompt", None, "workspace-write", 1800.0)
+
+        self.assertTrue(appel.call_args.kwargs["sans_entree"])
+
+    def test_l_entree_fermee_est_vide_pour_la_commande(self) -> None:
+        resultat = commande(
+            RACINE_DEPOT,
+            [sys.executable, "-c", "import sys; print(len(sys.stdin.read()))"],
+            capture_sortie=True,
+            sans_entree=True,
+        )
+
+        self.assertEqual(resultat.stdout.strip(), "0")
+
     def test_un_delai_nul_leve_la_limite(self) -> None:
         """Le réglage reste disponible pour une exécution surveillée."""
         with patch("uchronies.developper.commande") as appel:
