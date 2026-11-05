@@ -245,25 +245,32 @@ class TestNomDeBranche(unittest.TestCase):
 
 class TestLigneDeCommandeDeLAgent(unittest.TestCase):
     def test_codex_recoit_un_bac_a_sable_ouvert_en_ecriture(self) -> None:
-        """La revue automatique sélectionne le mode écriture sans option incompatible."""
+        """Sans `--sandbox workspace-write`, Codex ne peut pas écrire `scenario.md`."""
         arguments = arguments_agent("/usr/bin/codex", Path("/depot"), None, "workspace-write", "consigne")
 
         self.assertEqual(arguments[:2], ["/usr/bin/codex", "exec"])
-        self.assertIn("--approve-for-me", arguments)
-        self.assertNotIn("--sandbox", arguments)
+        self.assertEqual(arguments[arguments.index("--sandbox") + 1], "workspace-write")
         self.assertEqual(arguments[arguments.index("--cd") + 1], "/depot")
         self.assertEqual(arguments[-1], "consigne")
         self.assertNotIn("--model", arguments)
 
+    def test_aucune_approbation_n_est_demandee_a_codex(self) -> None:
+        """Sous cron, une requête d'outil en attente d'un avis ne finit jamais."""
+        arguments = arguments_agent("codex", Path("/depot"), None, "workspace-write", "consigne")
+
+        self.assertEqual(arguments[arguments.index("-c") + 1], 'approval_policy="never"')
+        self.assertNotIn("--approve-for-me", arguments)
+
     def test_le_bac_a_sable_en_acces_complet_reste_explicite(self) -> None:
-        """Un autre mode conserve son option sans activer la revue automatique."""
+        """Un autre mode conserve son option, et toujours aucune approbation."""
         arguments = arguments_agent("codex", Path("/depot"), None, "danger-full-access", "consigne")
 
         self.assertEqual(arguments[arguments.index("--sandbox") + 1], "danger-full-access")
+        self.assertEqual(arguments[arguments.index("-c") + 1], 'approval_policy="never"')
         self.assertNotIn("--approve-for-me", arguments)
 
-    def test_le_mode_lecture_seule_ne_recoit_pas_le_drapeau_de_revue_automatique(self) -> None:
-        """Le mode lecture seule n'ajoute pas le drapeau de revue automatique."""
+    def test_le_mode_lecture_seule_recoit_aussi_son_bac_a_sable(self) -> None:
+        """Le mode lecture seule passe par la même ligne de commande."""
         arguments = arguments_agent("codex", Path("/depot"), None, "read-only", "consigne")
 
         self.assertEqual(arguments[arguments.index("--sandbox") + 1], "read-only")

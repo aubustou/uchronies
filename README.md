@@ -298,17 +298,20 @@ description. C'est cette mise à jour du titre qui lève le `Draft:` ; si le
 serveur la refusait, la MR resterait en brouillon avec l'habillage, et un clic
 sur « Marquer comme prête » suffirait.
 
-La commande exige `git`, l'agent choisi et un dépôt propre. Pour Codex, le mode
-`workspace-write` utilise `codex exec --approve-for-me` : cette option sélectionne
-elle-même le bac à sable en écriture et confie les demandes d'approbation à la
-revue automatique, qui peut les accepter ou les refuser. Elle est incompatible
-avec `--sandbox` ; les autres modes utilisent donc `--sandbox` seul.
+La commande exige `git`, l'agent choisi et un dépôt propre. Codex reçoit
+`codex exec -c approval_policy="never" --sandbox <mode>` : le bac à sable doit
+être ouvert en écriture, sans quoi l'agent termine sans avoir écrit
+`scenario.md`, et aucune approbation ne doit pouvoir être demandée. `codex exec`
+part certes sur `approval: never`, mais un `approvals_reviewer` déclaré dans
+`~/.codex/config.toml` le rebascule en `on-request` : la requête d'outil attend
+alors un avis que personne ne donne sous cron. `-c` l'emporte sur cette
+configuration utilisateur.
 
-Ce choix est conforme à la [référence officielle de Codex CLI](https://learn.chatgpt.com/docs/developer-commands?surface=cli).
-Avec `codex-cli 0.166.0`, les commandes produites ont été vérifiées avec une entrée
-standard vide : le parseur accepte les options puis signale l'absence de consigne,
-sans lancer de tâche. L'ancienne combinaison des deux options est refusée dès
-l'analyse des arguments.
+`--approve-for-me` ne convient pas : il laisse `approval: on-request` en
+confiant les demandes à une revue automatique, qui peut aussi les refuser, et il
+est incompatible avec `--sandbox`. La combinaison retenue a été vérifiée avec
+`codex-cli 0.162.1` : l'en-tête de session affiche `approval: never` et
+`sandbox: workspace-write`.
 
 Lorsqu'une étape échoue, la branche créée est supprimée si
 l'agent n'a rien produit, et conservée sinon pour être inspectée ; le message

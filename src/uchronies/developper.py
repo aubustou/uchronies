@@ -293,18 +293,29 @@ def nom_branche(uchronie: Uchronie) -> str:
 def arguments_agent(executable: str, racine: Path, modele: str | None, sandbox: str, consigne: str) -> list[str]:
     """Compose la ligne de commande de l'agent, selon la CLI reconnue.
 
-    Pour Codex, `--approve-for-me` sélectionne lui-même `workspace-write`
-    et la revue automatique des demandes, qui peut les accepter ou les
-    refuser. Il ne se combine pas avec `--sandbox`. Les autres modes sont
-    transmis explicitement avec `--sandbox`, sans revue automatique.
+    L'automatisation tourne en cron sans surveillance : `approval_policy` est
+    forcée à `never` par `-c`, pour qu'aucune requête d'outil ne puisse rester
+    pendante. Le défaut de `codex exec` ne suffit pas, car un
+    `approvals_reviewer` déclaré dans `~/.codex/config.toml` le rebascule en
+    `on-request`. Le bac à sable est alors transmis explicitement, quel que
+    soit le mode.
+
+    `--approve-for-me` ne convient pas ici : il laisse `approval: on-request`
+    en confiant les demandes à une revue automatique qui peut aussi les
+    refuser, et il ne se combine pas avec `--sandbox`.
     """
     nom = Path(executable).stem.lower()
     if nom.startswith("codex"):
-        arguments = [executable, "exec", "--cd", str(racine)]
-        if sandbox == "workspace-write":
-            arguments.append("--approve-for-me")
-        else:
-            arguments.extend(["--sandbox", sandbox])
+        arguments = [
+            executable,
+            "exec",
+            "-c",
+            'approval_policy="never"',
+            "--sandbox",
+            sandbox,
+            "--cd",
+            str(racine),
+        ]
         if modele:
             arguments.extend(["--model", modele])
         return [*arguments, consigne]
