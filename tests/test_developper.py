@@ -13,6 +13,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from uchronies.developper import (
+    DELAI_AGENT_DEFAUT,
     ErreurAutomatisation,
     abandonne_branche,
     appartient_a_un_miroir,
@@ -24,6 +25,7 @@ from uchronies.developper import (
     developpe,
     est_premisse_a_developper,
     est_prochaine_premisse_de_cycle,
+    lance_agent,
     nom_branche,
     options_merge_request,
     pousse_branche,
@@ -319,12 +321,35 @@ class TestOuvertureDeLaMergeRequest(unittest.TestCase):
         self.assertIn("615", description)
 
 
+class TestDelaiDeLAgent(unittest.TestCase):
+    def test_une_commande_qui_n_avance_plus_est_interrompue(self) -> None:
+        """Sans borne, une tâche cron attendrait indéfiniment sans rien signaler."""
+        with self.assertRaises(ErreurAutomatisation) as capture:
+            commande(RACINE_DEPOT, [sys.executable, "-c", "import time; time.sleep(30)"], delai=0.5)
+
+        self.assertIn("interrompue", str(capture.exception))
+
+    def test_le_delai_demande_accompagne_l_agent(self) -> None:
+        with patch("uchronies.developper.commande") as appel:
+            lance_agent(RACINE_DEPOT, "codex", "prompt", None, "workspace-write", 1800.0)
+
+        self.assertEqual(appel.call_args.kwargs["delai"], 1800.0)
+
+    def test_un_delai_nul_leve_la_limite(self) -> None:
+        """Le réglage reste disponible pour une exécution surveillée."""
+        with patch("uchronies.developper.commande") as appel:
+            lance_agent(RACINE_DEPOT, "codex", "prompt", None, "workspace-write", 0.0)
+
+        self.assertIsNone(appel.call_args.kwargs["delai"])
+
+
 class TestPublicationDesEtapes(unittest.TestCase):
     def arguments(self, **remplacements: object) -> argparse.Namespace:
         """Compose les arguments que `execute` aurait préparés avant les étapes."""
         champs: dict[str, object] = {
             "modele": None,
             "sandbox": "workspace-write",
+            "delai_agent": DELAI_AGENT_DEFAUT,
             "branche": "codex/developpe-615-une-divergence-plausible",
             "branche_cible": "master",
             "sans_publication": False,

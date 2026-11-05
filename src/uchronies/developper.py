@@ -15,6 +15,7 @@ import os
 import re
 import secrets
 import shutil
+import signal
 import subprocess
 import sys
 from pathlib import Path
@@ -35,6 +36,10 @@ from uchronies.site import (
 CLASSE_COMPOSITES = 14
 AGENT_DEFAUT = "codex"
 SANDBOX_DEFAUT = "workspace-write"
+# Les étapes observées tiennent entre sept et quinze minutes. Au-delà d'une
+# heure, l'agent n'avance plus : mieux vaut une étape en échec, que le script
+# sait rattraper, qu'une tâche cron qui attend sans rien signaler.
+DELAI_AGENT_DEFAUT = 3600.0
 MODULES_QUALITE = ("ruff", "pytest")
 
 CADRE_AUTOMATISATION = """
@@ -71,22 +76,59 @@ def environnement(racine: Path) -> dict[str, str]:
     return variables
 
 
+def termine_descendance(processus: subprocess.Popen[str]) -> None:
+    """Tue le processus et ce qu'il a lancé, isolés dans leur propre session.
+
+    La CLI d'un agent enchaîne plusieurs processus : tuer le premier laisserait
+    les suivants écrire dans le dépôt après l'échec de l'étape.
+    """
+    if hasattr(os, "killpg"):
+        try:
+            os.killpg(os.getpgid(processus.pid), signal.SIGKILL)
+            return
+        except OSError:
+            pass
+    processus.kill()
+
+
 def commande(
-    racine: Path, arguments: list[str], *, capture_sortie: bool = False, verifier: bool = True
+    racine: Path,
+    arguments: list[str],
+    *,
+    capture_sortie: bool = False,
+    verifier: bool = True,
+    delai: float | None = None,
 ) -> subprocess.CompletedProcess[str]:
-    """Exécute une commande depuis la racine du dépôt, en décodant sa sortie en UTF-8."""
+    """Exécute une commande depuis la racine du dépôt, en décodant sa sortie en UTF-8.
+
+    `delai` borne l'attente en secondes et transforme un processus qui n'avance
+    plus en étape échouée : sans lui, une tâche cron attend indéfiniment sans
+    rien signaler. La commande part alors dans sa propre session, pour que
+    l'expiration emporte aussi sa descendance.
+    """
+    flux = subprocess.PIPE if capture_sortie else None
     try:
-        resultat = subprocess.run(
+        processus = subprocess.Popen(
             arguments,
-            check=False,
             cwd=racine,
             env=environnement(racine),
             encoding="utf-8",
             errors="replace",
-            capture_output=capture_sortie,
+            stdout=flux,
+            stderr=flux,
+            start_new_session=delai is not None and os.name == "posix",
         )
     except OSError as erreur:
         raise ErreurAutomatisation(f"Commande impossible à lancer : {' '.join(arguments)}\n{erreur}") from erreur
+    try:
+        standard, erreurs = processus.communicate(timeout=delai)
+    except subprocess.TimeoutExpired:
+        termine_descendance(processus)
+        processus.communicate()
+        raise ErreurAutomatisation(
+            f"Commande interrompue après {delai:.0f} s sans se terminer : {' '.join(arguments)}"
+        ) from None
+    resultat = subprocess.CompletedProcess(arguments, processus.returncode, standard, erreurs)
     if verifier and resultat.returncode != 0:
         raise ErreurAutomatisation(message_echec(arguments, resultat))
     return resultat
@@ -330,10 +372,13 @@ def arguments_agent(executable: str, racine: Path, modele: str | None, sandbox: 
     return [*arguments, consigne]
 
 
-def lance_agent(racine: Path, executable: str, prompt: str, modele: str | None, sandbox: str) -> None:
-    """Lance une étape de production, sans lui confier les opérations Git finales."""
+def lance_agent(racine: Path, executable: str, prompt: str, modele: str | None, sandbox: str, delai: float) -> None:
+    """Lance une étape de production, sans lui confier les opérations Git finales.
+
+    Un `delai` nul lève la limite : l'étape attend alors l'agent sans borne.
+    """
     consigne = prompt + CADRE_AUTOMATISATION
-    commande(racine, arguments_agent(executable, racine, modele, sandbox, consigne))
+    commande(racine, arguments_agent(executable, racine, modele, sandbox, consigne), delai=delai or None)
 
 
 def scenario_redige(dossier: Path) -> Path | None:
@@ -480,7 +525,7 @@ def developpe(uchronie: Uchronie, racine: Path, agent: str, args: argparse.Names
     """
     premisse = uchronie.premisse_complete or uchronie.resume
     print("Étape 1/2 : rédaction du scénario.")
-    lance_agent(racine, agent, prompt_scenario(uchronie, premisse), args.modele, args.sandbox)
+    lance_agent(racine, agent, prompt_scenario(uchronie, premisse), args.modele, args.sandbox, args.delai_agent)
     if scenario_redige(uchronie.dossier) is None:
         attendu = uchronie.dossier.relative_to(racine) / SCENARIO_FILENAMES[0]
         raise ErreurAutomatisation(f"L'agent n'a pas créé le scénario attendu : {attendu}.")
@@ -507,7 +552,9 @@ def developpe(uchronie: Uchronie, racine: Path, agent: str, args: argparse.Names
         raise ErreurAutomatisation(f"La fiche réécrite à l'étape 1 est illisible : {erreur}") from erreur
     premisse_habillage = uchronie_habillee.premisse_complete or uchronie_habillee.resume
     print("Étape 2/2 : fiche, habillage et relations.")
-    lance_agent(racine, agent, prompt_fiche(uchronie_habillee, premisse_habillage), args.modele, args.sandbox)
+    lance_agent(
+        racine, agent, prompt_fiche(uchronie_habillee, premisse_habillage), args.modele, args.sandbox, args.delai_agent
+    )
 
     print("Contrôles de qualité.")
     verifie_qualite(racine)
@@ -546,6 +593,15 @@ def arguments_cli(argv: list[str] | None = None) -> argparse.Namespace:
         "--sandbox",
         default=SANDBOX_DEFAUT,
         help=f"bac à sable passé à Codex ({SANDBOX_DEFAUT}) ; l'agent doit pouvoir écrire dans le dépôt",
+    )
+    parser.add_argument(
+        "--delai-agent",
+        type=float,
+        default=DELAI_AGENT_DEFAUT,
+        help=(
+            f"secondes accordées à chaque étape de l'agent ({DELAI_AGENT_DEFAUT:.0f}) ; "
+            "au-delà, l'étape échoue au lieu d'attendre, et 0 lève la limite"
+        ),
     )
     parser.add_argument(
         "--sans-publication",

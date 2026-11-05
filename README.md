@@ -313,6 +313,12 @@ est incompatible avec `--sandbox`. La combinaison retenue a été vérifiée ave
 `codex-cli 0.162.1` : l'en-tête de session affiche `approval: never` et
 `sandbox: workspace-write`.
 
+Chaque étape est en outre bornée par `--delai-agent`, une heure par défaut :
+au-delà, l'agent et sa descendance sont tués et l'étape échoue, plutôt que
+d'attendre. C'est la seule façon qu'une tâche cron signale un agent qui
+n'avance plus, car une attente ne lève aucune erreur. `--delai-agent 0` lève la
+limite pour une exécution surveillée.
+
 Lorsqu'une étape échoue, la branche créée est supprimée si
 l'agent n'a rien produit, et conservée sinon pour être inspectée ; le message
 d'erreur signale alors si elle est déjà poussée sur origin.
