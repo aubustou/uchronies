@@ -13,8 +13,8 @@ premisse_complete: 'Les réserves de nickel et la position de Nouméa conduisent
 
   Les autorités locales, les Kanaks, les gaullistes et les industriels du nickel négocient chacun avec Washington. En 1945, la Nouvelle-Calédonie dispose d’infrastructures militaires, d’une monnaie de fait américaine et d’un mouvement réclamant un statut de république associée du Pacifique.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
