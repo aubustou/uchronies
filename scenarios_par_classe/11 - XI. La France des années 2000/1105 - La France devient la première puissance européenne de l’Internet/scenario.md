@@ -2,49 +2,49 @@
 
 ## Prologue — Le terminal et la porte
 
-Dans un salon de banlieue parisienne, l'année 2000 commence avec un bip. Le terminal Minitel s'allume, l'écran bleu s'illumine, et l'abonné tape son code pour consulter ses comptes, réserver un billet de train ou lire les petites annonces. Dix millions de Français possèdent ce boîtier, et la France avance sur le reste du monde dans l'accès domestique aux services télématiques. Mais le Minitel est une impasse : un réseau fermé, tenu par France Télécom, sans lien vers le reste d'Internet, sans moteur de recherche, sans place de marché mondiale.
+Dans un salon de banlieue parisienne, l'année 2000 commence avec un bip. Le terminal Minitel s'allume, et l'abonné tape son code pour consulter ses comptes, réserver un billet de train ou lire les petites annonces. Des millions de foyers utilisent ce boîtier : la France possède une expérience ancienne des services télématiques domestiques. Mais cette avance ne se convertit pas spontanément en puissance sur le web. Les services, l'affichage et la facturation du Minitel reposent sur une organisation différente de celle de l'Internet qui se développe autour de lui.
 
 Lionel Jospin, Premier ministre, décide en janvier 2000 que l'impasse devient une opportunité. Il confie à son ministre de l'Industrie la transformation du Minitel en plateforme numérique nationale ouverte. Le réseau garde ses terminaux, ses numéros et ses abonnés ; il s'ouvre aux standards du web, à l'identification électronique et au paiement en ligne. Les services publics, les banques et les grands commerces français y migrent dans les mois qui suivent.
 
 Ce récit suit ce basculement jusqu'au 14 juillet 2020. Il décrit comment des entreprises françaises occupent les positions que Google, Amazon ou Facebook tiennent dans notre histoire, et quel prix l'État fait payer en retour : un pouvoir de surveillance et de contrôle des réseaux considérablement accru.
 
-Les faits antérieurs à janvier 2000 appartiennent au réel ; les accords, les lois, les entreprises et les scènes qui les suivent relèvent de la branche alternative. Leurs chiffres fixent les dimensions de cette construction sans prétendre reproduire des archives véritables. Les paroles rapportées dans les scènes sont des reconstitutions fictives.
+Les repères historiques ci-dessous décrivent le monde antérieur à janvier 2000. Les accords numériques, les lois propres à la plateforme, les entreprises et leurs résultats relèvent ensuite de la branche alternative. Les principales alternances nationales de 2002, 2007, 2012 et 2017 sont conservées comme choix de construction ; leurs décisions numériques sont fictives. Les chiffres des entreprises fixent les dimensions de cet univers sans prétendre reproduire des archives véritables. Les paroles rapportées dans les scènes sont des reconstitutions fictives.
 
 Deux personnages inventés traversent cette histoire. Clara Moreau, née en 1978 à Toulouse, ingénieure des Télécoms, rejoint en 2001 l'équipe qui construit le moteur de recherche français. Antoine Varga, né en 1965 à Lyon, fonctionnaire à la Direction de la surveillance des réseaux, installe dès 2002 les premiers points de contrôle du trafic. Ils ne symbolisent pas deux camps symétriques : l'un bâtit, l'autre surveille, et leurs trajectoires se croisent sans jamais se confondre.
 
 ## Repères historiques établis avant la divergence
 
-Le Minitel est lancé commercialement en 1982 par France Télécom. À la fin des années 1990, il compte environ dix millions de terminaux et reste le principal accès télématique des foyers français, tandis qu'Internet progresse rapidement mais reste minoritaire dans les foyers. [France Télécom, histoire du Minitel](https://www.telecom-histoire.org/minitel)
+Le Minitel est lancé en 1982 par l'administration des télécommunications. Des millions de foyers l'utilisent avant l'essor du web. L'[historique publié par Orange](https://www.orange.com/en/our-groupe/our-history) décrit cette diffusion et distingue le réseau Transpac de l'Internet. Le parc installé constitue un atout industriel, sans se confondre avec le nombre de personnes qui consultent les services.
 
-Lionel Jospin devient Premier ministre le 3 juin 1997, à la tête d'une majorité plurielle. Son gouvernement privilégie l'intervention publique dans les secteurs stratégiques et la modernisation des services publics.
+Lionel Jospin est nommé Premier ministre par le [décret du 2 juin 1997](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000749367), publié au Journal officiel le lendemain. Son gouvernement s'appuie sur une majorité plurielle et poursuit la modernisation des services publics.
 
-En avril 1999, le Parlement adopte la loi relative à la communication audiovisuelle et au service public de la télévision, et le débat sur la société de l'information s'installe au Parlement. La France ne dispose pas encore de cadre légal pour l'identité électronique ni le paiement en ligne généralisé.
+La protection des données personnelles dispose déjà d'un cadre : la [loi Informatique et Libertés du 6 janvier 1978](https://www.cnil.fr/fr/cnil-direct/question/2564) a créé la CNIL. Une identité commune à l'administration, aux banques et au commerce ne pourrait donc pas être installée dans un vide juridique ; la nouvelle plateforme devrait affronter ces garanties existantes.
 
-Le 1er janvier 2000, l'euro devient monnaie de compte. La France participe à la construction d'un espace économique européen numérisé, sans encore disposer d'acteurs nationaux de l'Internet à la hauteur de ses ambitions.
+Depuis le 1er janvier 1999, l'euro est une monnaie de compte. La mise en circulation des pièces et billets est prévue pour le 1er janvier 2002, selon le [calendrier de l'euro](https://www.economie.gouv.fr/facileco/breve-chronologie-de-leuro). Au début de 2000, la France appartient déjà à cette union monétaire sans disposer de plateformes numériques comparables aux grands acteurs américains.
 
 # I. Le point de divergence — Janvier 2000
 
 ## La situation historique établie
 
-Au tournant de l'année 2000, le Minitel est un succès français mais un cul-de-sac technologique. France Télécom en détient l'exploitation exclusive, et le réseau repose sur le protocole Minitel propre à l'opérateur, incompatible avec le TCP/IP d'Internet. Les Américains prennent l'avance : Google est fondé en septembre 1998, Amazon et eBay se développent rapidement, et le web marchand s'installe comme le nouveau standard.
+Au tournant de l'année 2000, le Minitel est un succès français dont l'environnement technique diffère de celui du web. France Télécom exploite le réseau d'accès, tandis que de nombreux éditeurs fournissent les services. Les terminaux utilisent le Vidéotex ; ils ne deviennent pas des navigateurs HTTP par une simple décision administrative. Google, Amazon et eBay se développent de leur côté autour des usages de l'Internet.
 
-Le gouvernement Jospin considère le retard français comme une vulnérabilité industrielle et économique. Les services publics, les banques et les commerces n'ont pas d'identité électronique commune, et le paiement en ligne reste balbutiant en France. Le risque est de voir les positions stratégiques du web mondial échappées aux entreprises françaises.
+Le gouvernement Jospin considère le retard français comme une vulnérabilité industrielle et économique. Les services publics, les banques et les commerces n'ont pas d'identité électronique commune, et le paiement en ligne reste balbutiant en France. Le risque est de voir les positions stratégiques du web mondial échapper aux entreprises françaises.
 
-Plusieurs rapports ministériels, remis à l'automne 1999, recommandent de transformer le Minitel plutôt que de l'abandonner : exploiter sa base installée de dix millions de terminaux, ses numéros d'abonnement et son maillage national pour en faire une plateforme ouverte aux standards du web.
+Le parc de terminaux, les relations avec les éditeurs et le maillage national offrent une base pour une autre politique. Les réutiliser demande cependant des passerelles techniques, des investissements et des accords nouveaux avec les banques et les fournisseurs de services.
 
 ## La divergence
 
-Le 14 janvier 2000, lors d'un conseil de politique industrielle à Matignon, Lionel Jospin annonce la décision : le Minitel devient la Plateforme Numérique Nationale, un réseau ouvert aux standards Internet, accessible depuis les terminaux Minitel et les ordinateurs, et consacré aux services publics, aux banques et au commerce français. La décision est prise sans référendum, sur la base d'un décret d'application pris sur le fondement de la loi de modernisation des services publics.
+Le 14 janvier 2000, lors d'un conseil de politique industrielle à Matignon, Lionel Jospin annonce la décision : le Minitel devient la Plateforme Numérique Nationale, un réseau ouvert aux standards Internet, accessible depuis les terminaux Minitel et les ordinateurs, et consacré aux services publics, aux banques et au commerce français. Dans cette branche, des décrets d'expérimentation ouvrent le chantier ; les compétences durables de la plateforme et son identité commune doivent ensuite être soumises au Parlement.
 
-Trois mesures concrètes accompagnent l'annonce. Premièrement, France Télécom ouvre le réseau Minitel aux protocoles TCP/IP et HTTP, sous la supervision d'un groupement d'intérêt public réunissant l'État, France Télécom et les banques partenaires. Deuxièmement, une identité électronique commune est créée pour tous les Français : le code d'accès national (CAN), délivré par les préfectures et valable pour l'administration, la banque et le commerce. Troisièmement, un moyen de paiement en ligne adossé au CAN est déployé avec le concours des établissements bancaires français.
+Trois mesures concrètes accompagnent l'annonce. Premièrement, France Télécom installe des passerelles entre les services Vidéotex et des serveurs utilisant TCP/IP et HTTP, sous la supervision d'un groupement d'intérêt public réunissant l'État, l'opérateur et les banques partenaires. Les anciens terminaux reçoivent une version textuelle des services ; les ordinateurs utilisent une interface web. Deuxièmement, une identité électronique commune est expérimentée : le code d'accès national (CAN), délivré par les préfectures et destiné à l'administration, à la banque et au commerce. Troisièmement, un moyen de paiement en ligne adossé au CAN est déployé avec le concours des établissements bancaires français.
 
 L'État conserve un droit de regard permanent sur le trafic de la plateforme : un décret crée l'Autorité de régulation des réseaux numériques (ARN), chargée de veiller à la sécurité des flux et habilitée à accéder, sur réquisition judiciaire, aux données de connexion et aux contenus transmis.
 
 ## Un pari sur les terminaux existants
 
-Le choix de conserver les terminaux Minitel comme points d'entrée détermine la suite. Les ménages les plus modestes, déjà équipés, accèdent à la plateforme sans acheter d'ordinateur. Les zones rurales, où le câble et l'ADL n'ont pas encore pénétré, conservent un accès par ligne téléphonique. La plateforme naît donc avec une base d'abonnés nationale, là où ses concurrents américains construisent leur audience un utilisateur à la fois.
+Le choix de conserver les terminaux Minitel comme points d'entrée détermine la suite. Les ménages les plus modestes, déjà équipés, accèdent à la plateforme sans acheter d'ordinateur. Les zones rurales, où le câble et l'ADSL n'ont pas encore pénétré, conservent un accès par ligne téléphonique. La plateforme naît donc avec une base d'abonnés nationale, là où ses concurrents américains construisent leur audience un utilisateur à la fois.
 
-Le revers est immédiat : les terminaux restent lents, monochromes et limités à vingt lignes de quarante caractères. Les premiers services web français sont conçus pour cette contrainte, ce qui les distingue dès l'origine des sites graphiques américains. La France bâtit un Internet sobre, textuel, orienté vers le service plutôt que vers l'image.
+Le revers est immédiat : les anciens terminaux restent lents et leur affichage Vidéotex offre vingt-cinq lignes de quarante caractères, dont une ligne d'état et vingt-quatre lignes de contenu. Les premières interfaces doivent respecter cette contrainte, décrite par les [spécifications du Minitel 1B](https://jbellue.github.io/stum1b/). La France bâtit d'abord un accès sobre et textuel aux services ; les versions pour ordinateurs, puis pour smartphones, prennent progressivement le relais.
 
 # II. 2000-2002 — La bascule
 
@@ -58,7 +58,7 @@ Les commerces intègrent la plateforme à leur rythme. La Redoute, les Galeries 
 
 ## La naissance des géants français
 
-L'État crée deux opérateurs de référence par appels d'offres publics, avec l'objectif explicite de faire émerger des champions nationaux capables de rivaliser avec les américains.
+L'État crée deux opérateurs de référence par appels d'offres publics, avec l'objectif explicite de faire émerger des champions nationaux capables de rivaliser avec les Américains.
 
 Le premier, Quorum, est chargé du moteur de recherche et de l'annuaire de la plateforme. Son siège s'installe à Toulouse, près des écoles d'ingénieurs. Clara Moreau rejoint Quorum en avril 2001 comme responsable de l'indexation française. Le moteur privilégie les contenus en langue française et les sites hébergés sur le sol français, ce qui lui vaut d'être préféré par les administrations et les écoles.
 
@@ -66,9 +66,15 @@ Le second, Gallia, est chargé du commerce électronique et de la place de march
 
 Un troisième acteur émerge sans appui direct de l'État : Lien, un réseau social lancé par des étudiants de l'École normale supérieure en novembre 2001. Lien repose sur le CAN pour vérifier l'identité de ses membres et se positionne comme le réseau des Français, par contraste avec les réseaux américains jugés anonymes et étrangers.
 
+## L'alternance de 2002
+
+Le chantier numérique ne sauve pas la candidature de Lionel Jospin. Dans cette branche, il reste éliminé au premier tour de la présidentielle ; Jacques Chirac est réélu, puis la droite obtient une majorité aux législatives. Jean-Pierre Raffarin prend la tête du gouvernement. Les opposants à la plateforme espèrent que cette alternance interrompra le programme.
+
+Le nouveau cabinet choisit pourtant de le conserver. Les banques ont adapté leurs paiements, les administrations engagé leurs marchés et les enseignes construit leurs boutiques. Revenir en arrière imposerait de financer une seconde migration. Raffarin présente désormais le programme comme une infrastructure industrielle nationale, promet de revoir sa gouvernance et confirme ses crédits. La plateforme cesse d'être seulement une initiative de Jospin : ses investissements et ses bénéficiaires lui donnent des défenseurs dans la nouvelle majorité.
+
 ## Le coût de la bascule
 
-France Télécom investit massivement dans l'ouverture du réseau, mais sa dette et la concurrence des câblo-opérateurs fragilisent l'opérateur. En 2002, l'État réunit France Télécom et les opérateurs de la plateforme au sein d'une holding publique, France Numérique, pour garantir la continuité du service. La nationalisation de fait suscite des critiques à droite et à gauche : les uns y voient un retour du dirigisme, les autres une condition nécessaire à l'indépendance numérique.
+France Télécom investit massivement dans l'ouverture du réseau, mais sa dette et la concurrence des câblo-opérateurs fragilisent l'opérateur. À l'automne 2002, le gouvernement Raffarin réunit France Télécom et les opérateurs publics de la plateforme au sein d'une holding, France Numérique, pour garantir la continuité du service. Le maintien de ce contrôle public suscite des critiques à droite et à gauche : les uns y voient un retour du dirigisme, les autres une condition nécessaire à l'indépendance numérique.
 
 Le basculement coûte cher aux abonnés. L'accès à la plateforme passe d'un abonnement Minitel modéré à un forfait incluant l'accès Internet, facturé plus cher. Les ménages les plus modestes réduisent leurs usages. Une fracture numérique apparaît, que l'État tente de compenser par des points d'accès publics dans les mairies et les bibliothèques.
 
@@ -90,7 +96,7 @@ Clara Moreau dirige l'équipe de pertinence de Quorum. Elle défend l'idée que 
 
 ## Gallia et la logistique
 
-Gallia développe son propre réseau de livraison, s'appuyant sur La Poste et des transporteurs régionaux. En 2004, Gallia ouvre ses premiers entrepôts en région parisienne, à Lyon et à Marseille, et propose la livraison en quarante-huit heures partout en France. La place de marché fédère trois mille commerçants et génère cent cinquante millions d'euros de transactions annuelles.
+Gallia développe son propre réseau de livraison, s'appuyant sur La Poste et des transporteurs régionaux. En 2004, Gallia ouvre ses premiers entrepôts en région parisienne, à Lyon et à Marseille, et propose la livraison en quarante-huit heures partout en France. La place de marché fédère trois mille commerçants et traite trois milliards d'euros d'achats dans l'année. Ce volume d'affaires désigne les ventes réalisées par les marchands ; il ne se confond pas avec les commissions et les revenus logistiques de Gallia.
 
 L'expansion de Gallia s'accompagne de tensions avec les petits commerçants, qui craignent d'être dépendants de la plateforme et de ses commissions. Gallia répond en créant un statut de commerçant partenaire, avec des commissions réduites pour les petites structures, mais sans leur donner voix au chapitre dans la gouvernance.
 
@@ -98,13 +104,13 @@ L'expansion de Gallia s'accompagne de tensions avec les petits commerçants, qui
 
 ## La loi de confiance numérique
 
-Le 12 mars 2004, le Parlement adopte la loi de confiance numérique. Elle reconnaît le CAN comme pièce d'identité électronique à part entière, encadre le paiement en ligne et crée le délit d'accès frauduleux à la plateforme. Elle instaure également l'obligation pour les opérateurs de conserver les données de trafic pendant douze mois, accessibles aux services de renseignement sur réquisition.
+Dans cette branche, le 12 mars 2004, le Parlement adopte une loi de confiance numérique propre à la plateforme. Elle reconnaît le CAN comme pièce d'identité électronique à part entière, encadre le paiement en ligne et organise la répression des accès frauduleux à la plateforme. Elle instaure également l'obligation pour les opérateurs de conserver les données de trafic pendant douze mois, accessibles aux services de renseignement sur réquisition.
 
 L'ARN, créée en 2000, voit ses pouvoirs étendus. Elle peut désormais ordonner le blocage d'un site hébergé hors de France si celui-ci est jugé contraire à l'ordre public ou à la sécurité nationale, après avis d'une commission interministérielle. Les premiers blocages concernent des sites de vente de contrefaçon et des serveurs de jeux d'argent non agréés.
 
 ## La surveillance s'installe
 
-Antoine Varga, à la Direction de la surveillance des réseaux (DSR), crée dès 2002 les premiers points de contrôle du trafic aux points d'interconnexion de la plateforme avec l'Internet mondial. Ces points filtrent les flux entrants et sortants, journalisent les connexions et signalent les comportements anomalies.
+Antoine Varga, à la Direction de la surveillance des réseaux (DSR), crée dès 2002 les premiers points de contrôle du trafic aux points d'interconnexion de la plateforme avec l'Internet mondial. Ces points filtrent les flux entrants et sortants, journalisent les connexions et signalent les comportements anormaux.
 
 En 2005, la DSR installe le système de détection automatisée, baptisé Sentinel. Sentinel analyse les métadonnées de connexion — qui communique avec qui, depuis quel terminal, à quelle heure — sans accès au contenu des communications. Les alertes sont transmises aux services de renseignement, qui peuvent demander un accès plus approfondi sur réquisition judiciaire.
 
@@ -124,7 +130,11 @@ L'envers est la fin de l'anonymat. Les dissidents, les lanceurs d'alerte et les 
 
 L'argument de vente est double : des services en langue locale, et une protection des données présentée comme supérieure à celle des Américains, grâce au cadre juridique français et au contrôle de l'ARN. Les administrations européennes commencent à s'intéresser au CAN comme modèle d'identité électronique transfrontalière.
 
-En 2007, Quorum traite cent millions de requêtes par mois, dont quarante millions hors de France. Gallia réalise trois cents millions d'euros de transactions annuelles. Lien compte vingt millions de membres à travers l'Europe.
+Des identifiants partenaires, vérifiés par les banques locales, permettent aux clients étrangers d'utiliser les services commerciaux sans devenir titulaires d'un CAN français. Ce dispositif explique l'audience européenne de Lien et les ventes de Gallia hors de France ; il reste plus contraignant que l'interopérabilité nationale obtenue plus tard sous pression européenne.
+
+En 2007, Quorum traite cent millions de requêtes par jour, dont quarante millions hors de France. Gallia atteint quinze milliards d'euros de volume d'affaires annuel, dont cinq milliards sur ses marchés étrangers. Lien compte vingt millions de membres actifs mensuels à travers l'Europe. La croissance oblige les opérateurs à construire des centres de données et des entrepôts au-delà de leur implantation française initiale.
+
+L'élection de Nicolas Sarkozy en 2007 et la nomination de François Fillon ne changent pas ce choix industriel. La nouvelle majorité critique la gestion de France Numérique, mais protège les entreprises, les emplois et les recettes qu'elle rassemble. Elle conserve l'identité commune et privilégie les moyens de sécurité que la plateforme met à sa disposition.
 
 ## La réponse américaine
 
@@ -156,7 +166,7 @@ Le nombre de personnes fichées par la DSR passe de dix mille en 2008 à cent mi
 
 ## La consolidation des géants
 
-Malgré la crise, Quorum, Gallia et Lien consolident leurs positions. Quorum atteint deux cents millions de requêtes mensuelles en 2009. Gallia atteint six cents millions d'euros de transactions annuelles. Lien atteint quarante millions de membres en 2010.
+Malgré la crise, Quorum, Gallia et Lien consolident leurs positions. Quorum atteint deux cents millions de requêtes quotidiennes en 2009. Gallia traite trente milliards d'euros d'achats dans l'année, dont douze milliards hors de France. Lien atteint quarante millions de membres actifs mensuels en 2010. Ces volumes soutiennent un réseau européen de serveurs, de livraisons et de contrats bancaires dont le démantèlement coûterait désormais bien davantage que l'investissement initial.
 
 Les trois entreprises deviennent des acteurs incontournables de l'économie française. Leurs dirigeants sont reçus à l'Élysée, leurs données sont sollicitées par les administrations, et leurs décisions stratégiques influencent l'emploi et le commerce.
 
@@ -194,6 +204,8 @@ Les relations entre ces forces ne sont pas simplement conflictuelles. L'État d�
 
 ## Les débats au Parlement
 
+L'élection de François Hollande en 2012 porte au pouvoir une majorité qui a dénoncé les excès de l'ARN. Jean-Marc Ayrault promet davantage de garanties, mais reprend une infrastructure devenue indispensable aux recettes publiques, aux banques et à l'emploi. Le retour de la gauche ne ramène donc pas le programme à son état de 2000 : les institutions de contrôle ont acquis leurs propres budgets, leurs agents et leurs soutiens.
+
 Entre 2012 et 2014, le Parlement débat de plusieurs textes : la portabilité des données entre plateformes, le droit à l'oubli sur Quorum et Lien, la transparence des algorithmes de modération. La loi de transparence des plateformes, adoptée en 2013, oblige Quorum, Gallia et Lien à publier un rapport annuel sur leurs algorithmes et leurs décisions de modération.
 
 Le rapport est publié, mais les algorithmes restent opaques. Les associations considèrent la loi comme insuffisante ; le gouvernement la présente comme un équilibre entre innovation et contrôle.
@@ -222,7 +234,7 @@ Lien connaît une crise en 2015 : une fuite de données révèle que les modéra
 
 Le gouvernement durcit le contrôle. En 2015, la DSR obtient le droit d'accéder aux contenus privés des utilisateurs de la plateforme sur autorisation d'un juge spécialisé, sans information préalable de l'utilisateur. Le nombre de personnes surveillées passe à trois cent mille en 2016.
 
-Les associations déposent des recours devant le Conseil constitutionnel et la Cour européenne des droits de l'homme. Certaines dispositions sont censurées, mais l'essentiel du dispositif survive.
+Les associations contestent ces mesures devant les juridictions nationales et soulèvent des questions de constitutionnalité ; après épuisement des recours internes, certaines saisissent la Cour européenne des droits de l'homme. Des dispositions sont censurées, mais l'essentiel du dispositif survit.
 
 # X. 2016-2018 — Crise et régulation européenne
 
@@ -242,15 +254,15 @@ Quorum et Gallia doivent accepter l'interopérabilité avec les services europé
 
 Les élections présidentielle et législatives de 2017 se jouent en partie sur Lien. Les candidats y développent leurs programmes, y débattent et y mobilisent leurs soutiens. L'algorithme de Lien favorise les contenus des grands partis et des candidats sortants, ce qui bénéficie aux forces établies.
 
-Le candidat élu est celui qui a le mieux utilisé la plateforme et bénéficié de sa visibilité. L'opposition dénonce un avantage indu, mais le résultat est validé par les institutions.
+Emmanuel Macron est élu président et sa majorité remporte les législatives. Dans cette branche, sa campagne a bénéficié de la visibilité accordée sur Lien aux formations capables de financer une présence continue. Le gouvernement d'Édouard Philippe promet une ouverture européenne des services, tout en conservant l'infrastructure de paiement et les capacités de sécurité. L'opposition dénonce l'avantage des candidats les mieux équipés, mais le résultat est validé par les institutions.
 
 # XI. 2018-2020 — Le nouvel équilibre
 
 ## La plateforme installée
 
-En 2018, la plateforme numérique nationale est une réalité installée. Cinquante millions de Français possèdent un CAN. Quorum traite cinq cents millions de requêtes mensuelles. Gallia réalise un milliard d'euros de transactions annuelles. Lien compte soixante millions de membres en Europe.
+En 2018, la plateforme numérique nationale est une réalité installée. Cinquante millions de Français possèdent un CAN. Quorum compte cent soixante-dix millions d'utilisateurs mensuels et traite cinq cents millions de requêtes par jour, dont trois cents millions hors de France. Gallia atteint cent vingt milliards d'euros de volume d'affaires annuel, dont soixante-dix milliards en France et cinquante milliards sur ses autres marchés européens ; ses revenus propres de commissions et de logistique représentent neuf milliards d'euros. Lien compte soixante millions de membres actifs mensuels en Europe. PayFr traite quatre cents millions de paiements par mois pour Gallia, les autres marchands et les services de la plateforme.
 
-La France est devenue la première puissance européenne de l'Internet, au sens où ses entreprises dominent le marché national et pèsent sur le marché européen. Les services américains restent présents mais sont cantonnés à une niche : les contenus mondiaux, les services non soumis au CAN, et les utilisateurs qui refusent la plateforme.
+La France est devenue le principal centre de décision européen de ces services : ses entreprises dominent le marché national et leurs activités étrangères représentent désormais une part majeure de leur audience et de leurs ventes. Le moteur, la place de marché et leur réseau de paiements forment une puissance industrielle continentale, sans supplanter les groupes américains dans le monde entier. Sur le marché français, ceux-ci restent présents pour les contenus mondiaux, les services non soumis au CAN et les utilisateurs qui refusent la plateforme ; ils demeurent des concurrents puissants ailleurs en Europe.
 
 ## Les coûts
 
@@ -262,7 +274,7 @@ La fracture numérique persiste : les foyers les plus modestes et les zones les 
 
 Clara Moreau dirige son entreprise d'hébergement indépendante à Montpellier. Elle emploie douze personnes et sert quelques centaines de clients, principalement des associations et des petits médias. Elle reste accessible, mais hors du système dominant.
 
-Antoine Varga est directeur adjoint de la DSR. Il supervise la surveillance des flux européens, dans le cadre de la coopération avec les services de renseignement des pays voisins. Il considère que la sécurité justifie le contrôle, et mesure le coût de cette position sur sa vie privée et ses relations.
+Antoine Varga dirige toujours la DSR. Il supervise la surveillance des flux européens, dans le cadre de la coopération avec les services de renseignement des pays voisins. Il considère que la sécurité justifie le contrôle, et mesure le coût de cette position sur sa vie privée et ses relations.
 
 # État final — 14 juillet 2020
 
