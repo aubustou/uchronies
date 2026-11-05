@@ -11,6 +11,7 @@ de la CI, commet, pousse et sort la merge request du brouillon.
 from __future__ import annotations
 
 import argparse
+import contextlib
 import os
 import re
 import secrets
@@ -40,6 +41,10 @@ SANDBOX_DEFAUT = "workspace-write"
 # heure, l'agent n'avance plus : mieux vaut une étape en échec, que le script
 # sait rattraper, qu'une tâche cron qui attend sans rien signaler.
 DELAI_AGENT_DEFAUT = 3600.0
+# Après la mise à mort, un descendant qui aurait survécu peut garder les tubes
+# ouverts : l'attente de sa fin est bornée, sans quoi l'échec de l'étape se
+# transformerait lui-même en blocage.
+DELAI_MISE_A_MORT = 10.0
 MODULES_QUALITE = ("ruff", "pytest")
 
 CADRE_AUTOMATISATION = """
@@ -77,10 +82,15 @@ def environnement(racine: Path) -> dict[str, str]:
 
 
 def termine_descendance(processus: subprocess.Popen[str]) -> None:
-    """Tue le processus et ce qu'il a lancé, isolés dans leur propre session.
+    """Tue le processus et ce qu'il a lancé.
 
     La CLI d'un agent enchaîne plusieurs processus : tuer le premier laisserait
-    les suivants écrire dans le dépôt après l'échec de l'étape.
+    les suivants écrire dans le dépôt après l'échec de l'étape. Sous POSIX, la
+    commande a sa propre session et le signal vise tout le groupe ; sous
+    Windows, où il n'existe pas de groupe tuable, `taskkill /T` suit
+    l'arborescence que le système connaît. Le repli sur `kill` n'atteint que le
+    premier processus : c'est la limite assumée là où ni l'un ni l'autre n'est
+    disponible.
     """
     if hasattr(os, "killpg"):
         try:
@@ -88,7 +98,21 @@ def termine_descendance(processus: subprocess.Popen[str]) -> None:
             return
         except OSError:
             pass
+    elif shutil.which("taskkill"):
+        arbre = subprocess.run(
+            ["taskkill", "/T", "/F", "/PID", str(processus.pid)],
+            check=False,
+            capture_output=True,
+        )
+        if arbre.returncode == 0:
+            return
     processus.kill()
+
+
+def attend_la_mise_a_mort(processus: subprocess.Popen[str]) -> None:
+    """Récupère le processus tué, sans se laisser retenir par un survivant."""
+    with contextlib.suppress(subprocess.TimeoutExpired):
+        processus.communicate(timeout=DELAI_MISE_A_MORT)
 
 
 def commande(
@@ -106,6 +130,11 @@ def commande(
     plus en étape échouée : sans lui, une tâche cron attend indéfiniment sans
     rien signaler. La commande part alors dans sa propre session, pour que
     l'expiration emporte aussi sa descendance.
+
+    Une interruption au clavier est traitée comme l'expiration : la commande
+    ayant sa propre session, le `SIGINT` du terminal ne l'atteint plus, et
+    l'appelant s'apprête à nettoyer le dépôt — jusqu'à supprimer la branche de
+    travail — pendant que l'agent continuerait d'y écrire.
 
     `sans_entree` ferme l'entrée standard. `codex exec` lit celle qu'il hérite
     pour l'ajouter à sa consigne : sous cron elle vaut `/dev/null` et se ferme
@@ -132,10 +161,14 @@ def commande(
         standard, erreurs = processus.communicate(timeout=delai)
     except subprocess.TimeoutExpired:
         termine_descendance(processus)
-        processus.communicate()
+        attend_la_mise_a_mort(processus)
         raise ErreurAutomatisation(
             f"Commande interrompue après {delai:.0f} s sans se terminer : {' '.join(arguments)}"
         ) from None
+    except KeyboardInterrupt:
+        termine_descendance(processus)
+        attend_la_mise_a_mort(processus)
+        raise
     resultat = subprocess.CompletedProcess(arguments, processus.returncode, standard, erreurs)
     if verifier and resultat.returncode != 0:
         raise ErreurAutomatisation(message_echec(arguments, resultat))

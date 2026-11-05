@@ -10,7 +10,7 @@ import subprocess
 import sys
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
 from uchronies.developper import (
     DELAI_AGENT_DEFAUT,
@@ -33,6 +33,7 @@ from uchronies.developper import (
     racine_depot,
     resout_outil,
     scenario_redige,
+    termine_descendance,
 )
 from uchronies.site import MembreParcours, Parcours, ScenarioDeveloppe, Uchronie
 
@@ -342,6 +343,35 @@ class TestDelaiDeLAgent(unittest.TestCase):
 
         self.assertTrue(appel.call_args.kwargs["sans_entree"])
 
+    def test_une_interruption_clavier_tue_aussi_l_agent(self) -> None:
+        """L'agent a sa propre session : le SIGINT du terminal ne l'atteint plus."""
+        processus = MagicMock()
+        processus.communicate.side_effect = [KeyboardInterrupt, ("", "")]
+        with (
+            patch("uchronies.developper.subprocess.Popen", return_value=processus),
+            patch("uchronies.developper.termine_descendance") as mise_a_mort,
+            self.assertRaises(KeyboardInterrupt),
+        ):
+            commande(RACINE_DEPOT, ["agent"], delai=60.0)
+
+        mise_a_mort.assert_called_once_with(processus)
+
+    def test_l_attente_de_la_mise_a_mort_est_bornee(self) -> None:
+        """Un survivant qui garde les tubes ouverts ne doit pas retenir l'échec."""
+        processus = MagicMock()
+        processus.communicate.side_effect = [
+            subprocess.TimeoutExpired(["agent"], 60.0),
+            subprocess.TimeoutExpired(["agent"], 10.0),
+        ]
+        with (
+            patch("uchronies.developper.subprocess.Popen", return_value=processus),
+            patch("uchronies.developper.termine_descendance"),
+            self.assertRaises(ErreurAutomatisation),
+        ):
+            commande(RACINE_DEPOT, ["agent"], delai=60.0)
+
+        self.assertEqual(processus.communicate.call_count, 2)
+
     def test_l_entree_fermee_est_vide_pour_la_commande(self) -> None:
         resultat = commande(
             RACINE_DEPOT,
@@ -358,6 +388,31 @@ class TestDelaiDeLAgent(unittest.TestCase):
             lance_agent(RACINE_DEPOT, "codex", "prompt", None, "workspace-write", 0.0)
 
         self.assertIsNone(appel.call_args.kwargs["delai"])
+
+
+class TestMiseAMortDeLAgent(unittest.TestCase):
+    def test_le_signal_vise_tout_le_groupe_de_processus(self) -> None:
+        processus = MagicMock(pid=4242)
+        with (
+            patch("uchronies.developper.os.getpgid", return_value=4242) as groupe,
+            patch("uchronies.developper.os.killpg") as signal_groupe,
+        ):
+            termine_descendance(processus)
+
+        groupe.assert_called_once_with(4242)
+        signal_groupe.assert_called_once()
+        processus.kill.assert_not_called()
+
+    def test_un_groupe_introuvable_retombe_sur_le_seul_processus(self) -> None:
+        """Le processus a pu mourir entre l'expiration et sa mise à mort."""
+        processus = MagicMock(pid=4242)
+        with (
+            patch("uchronies.developper.os.getpgid", side_effect=ProcessLookupError),
+            patch("uchronies.developper.os.killpg"),
+        ):
+            termine_descendance(processus)
+
+        processus.kill.assert_called_once()
 
 
 class TestPublicationDesEtapes(unittest.TestCase):

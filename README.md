@@ -314,8 +314,13 @@ est incompatible avec `--sandbox`. La combinaison retenue a été vérifiée ave
 `sandbox: workspace-write`.
 
 Chaque étape est en outre bornée par `--delai-agent`, une heure par défaut :
-au-delà, l'agent et sa descendance sont tués et l'étape échoue, plutôt que
-d'attendre. C'est la seule façon qu'une tâche cron signale un agent qui
+au-delà, l'agent est tué et l'étape échoue, plutôt que d'attendre. La mise à
+mort cherche à emporter toute sa descendance, car la CLI d'un agent enchaîne
+plusieurs processus : sous POSIX l'étape a sa propre session et le signal vise
+tout le groupe ; sous Windows, faute de groupe tuable, `taskkill /T` suit
+l'arborescence connue du système. Une interruption au clavier passe par le même
+chemin, puisque le `SIGINT` du terminal n'atteint plus une étape placée dans sa
+propre session. C'est la seule façon qu'une tâche cron signale un agent qui
 n'avance plus, car une attente ne lève aucune erreur. `--delai-agent 0` lève la
 limite pour une exécution surveillée.
 
