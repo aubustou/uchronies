@@ -122,9 +122,10 @@ Pour Mirko, ce temps gagné ressemble à une humiliation.
 Il explique aux chefs que la retenue ne peut durer que si elle prépare une action mieux soutenue.
 Njegoš le laisse parler, mais fait relever la quantité de poudre emportée par chaque détachement.
 
-## Le premier registre des foyers
+## Reprendre le registre des foyers
 
-Le règlement du 12 mars 1853, propre à cette branche, impose un rôle fiscal par capitainerie.
+Un dénombrement des maisons, des villages et des hommes armés existe déjà en 1838 ; le gouvernement ne commence donc pas à compter ses foyers après la divergence.
+Le règlement du 12 mars 1853, propre à cette branche, réorganise leur inscription dans un rôle fiscal par capitainerie.
 Il distingue le foyer qui doit acquitter sa contribution, le foyer temporairement dégrevé et le foyer déclaré incapable de payer.
 Les hommes du Sénat n'obtiennent pas encore un dénombrement complet des habitants : ils cherchent des unités de prélèvement identifiables.
 
@@ -481,3 +482,251 @@ Le Sénat arbitre surtout pour réduire les ambiguïtés des convocations, non p
 La poésie de Njegoš prend une place difficile dans ce dispositif.
 Elle donne du prestige à l'école et au souverain, mais ses personnages héroïques enseignent une grandeur dont le paiement régulier d'une contribution ne constitue pas l'accomplissement évident.
 Les maîtres doivent expliquer à de futurs agents pourquoi l'obéissance au greffier appartient désormais elle aussi au service du pays.
+
+# IX. 1867-1868 — Séparer la mitre et la caisse
+
+## Le successeur qui ne veut plus attendre sans titre
+
+En 1867, Danilo a quarante et un ans et presque toute une vie adulte de délégations révocables derrière lui.
+Il connaît les correspondants, les magasins et les capitaines, mais chaque faveur reste susceptible d'être rapportée à la volonté du prince-évêque.
+Il demande une règle de succession publique et un domaine de décision que le souverain ne reprenne pas au détour d'une audience.
+
+Sa présence à Cetinje ne suppose pas une seconde guérison miraculeuse.
+L'assassinat qui met historiquement fin à son règne à Kotor, en 1860, appartient à une trajectoire où il gouverne personnellement et accumule ses propres inimitiés.
+Dans cette branche, il ne suit ni ce règne ni ce déplacement fatal ; les rancunes que suscitent ses décisions prennent d'autres chemins, sans qu'aucune sécurité générale lui soit acquise.
+
+Njegoš se souvient de l'automne 1851 et de ceux qui disposent déjà de ses clés lorsqu'il reprend conscience du gouvernement.
+Il ne veut pas offrir à Danilo un pouvoir concurrent ; il ne veut pas davantage laisser les mêmes hommes recommencer à sa mort.
+La maladie lui apprend l'urgence, mais vingt années de commandement lui apprennent aussi à retarder toute décision qui diminue sa liberté.
+
+Le Sénat reçoit en avril 1867 un projet de règlement organique.
+Il prévoit que le prochain souverain exerce le gouvernement comme prince laïque, tandis qu'un métropolite distinct assume les fonctions ecclésiastiques.
+Njegoš conserve personnellement les deux dignités jusqu'à sa mort : il impose à sa succession une séparation qu'il refuse d'appliquer à son propre règne.
+
+## Le règlement du 28 juin 1867
+
+Le texte désigne Danilo comme successeur au gouvernement et prévoit une confirmation publique devant le Sénat et les principaux chefs.
+Cette confirmation constate la transmission prévue ; elle n'offre pas à chaque assemblée locale un droit de choisir librement un autre prince.
+Les partisans d'une élection véritable reprochent au souverain de transformer la coutume en cérémonie d'adhésion dynastique.
+
+L'organisation future de l'Église fait l'objet d'un dispositif distinct.
+Les archimandrites doivent proposer un candidat dont la consécration exige les démarches canoniques et les appuis extérieurs nécessaires ; le règlement civil ne prétend pas fabriquer à lui seul un évêque.
+Dans l'intervalle, l'administration des biens religieux demeure confiée aux autorités monastiques, avec obligation de distinguer leurs recettes de celles du gouvernement.
+
+C'est la séparation des recettes qui provoque les discussions les plus longues.
+Un domaine peut nourrir les hôtes du monastère, approvisionner une escorte et recevoir les chevaux d'un envoyé : à quelle caisse appartient sa dépense ?
+Njegoš fait dresser un inventaire contradictoire et maintient certains usages mixtes, mais exige qu'ils soient nommés et évalués.
+
+Les religieux craignent un prince qui dispose de leur revenu sans porter leurs obligations.
+Danilo craint une autorité spirituelle qui puisse bénir ses rivaux et conserver assez de ressources pour les entretenir.
+Le compromis interdit au gouvernement de traiter les biens ecclésiastiques comme sa réserve ordinaire et interdit au futur métropolite d'engager seul des hommes armés au nom du pays.
+
+### La première nomination refusée
+
+En novembre 1867, Danilo propose un parent d'un de ses soutiens pour une fonction de collecte devenue vacante.
+Le candidat possède des appuis, mais ne peut présenter les comptes de la charge locale qu'il exerce déjà.
+Njegoš refuse sa nomination et renvoie le dossier avec la mention du règlement récent.
+
+L'héritier fait alors lire la disposition qui lui confie la présentation des titulaires.
+Le Sénat constate qu'une présentation ne vaut pas investiture et demande les pièces manquantes ; Danilo doit en produire un autre, issu d'une famille moins puissante.
+L'institution commence à exister pour lui le jour où il ne peut plus utiliser l'absence d'une règle comme monnaie d'échange.
+
+## Une famille tenue dans l'État
+
+Nikola, fils de Mirko, atteint l'âge où les partisans d'une autre succession peuvent se rassembler autour de son nom.
+Njegoš lui confie des inspections militaires sous l'autorité de Danilo, avec des ordres limités dans le temps et des frais inscrits au budget.
+L'emploi lui procure une place honorable et prive ses proches du prétexte d'un jeune homme volontairement écarté de tout service.
+
+Le souverain ne lui promet pas que ses enfants régneront.
+Il renvoie le choix d'un successeur ultérieur à une procédure associant la maison régnante, le Sénat et les chefs convoqués, tant que la descendance de Danilo ne permet pas de régler la question autrement.
+La dynastie conserve ainsi une incertitude qui ne doit plus suspendre le paiement des agents ni l'exécution des jugements.
+
+Mirko refuse de voir dans un état de frais la mesure de son rang.
+Il accepte néanmoins que Nikola rende compte à Cetinje, parce qu'une fonction reconnue vaut mieux qu'une réputation laissée sans commandement.
+La survie de Njegoš transforme les Petrović en concurrents pour les emplois de leur propre État avant de les départager pour son sommet.
+
+# X. 1868-1870 — Ceux qui résistent en obéissant
+
+## Les capitaines apprennent la procédure
+
+À l'automne 1868, plusieurs capitaines présentent des rôles fiscaux impeccablement copiés et des recettes inférieures aux prévisions.
+Les demandes de dégrèvement se ressemblent, les témoignages portent des marques régulières, et les communautés invoquent de mauvaises récoltes qu'un agent venu de Cetinje ne peut pas reconstituer après coup.
+Le centre rencontre une résistance plus difficile à punir qu'un refus de comparaître.
+
+Les chefs ne rejettent plus nécessairement l'État.
+Ils apprennent à utiliser ses délais, ses exemptions et son besoin de stabilité pour conserver une partie de leur pouvoir de répartition.
+Un capitaine dont les comptes semblent réguliers peut encore faire peser l'essentiel d'une charge sur ses adversaires et ménager les maisons dont il attend des hommes.
+
+Njegoš ordonne des contrôles croisés entre capitaineries.
+Les contrôleurs appartiennent toutefois au même monde de recommandations, de mariages et de services rendus ; l'agent extérieur ne devient pas étranger aux parentés parce qu'il reçoit un ordre de mission.
+Deux inspections révèlent des abus, une troisième produit un accord de silence que le gouvernement ne découvre que l'année suivante.
+
+La réponse du 14 février 1869 interdit de laisser un collecteur vérifier seul sa propre répartition.
+Elle réserve une audience annuelle aux plaintes de contribuables et autorise l'envoi d'une délégation réduite à Cetinje.
+Il faut encore nourrir les délégués, quitter le travail et affronter le retour au village après avoir accusé un homme puissant.
+
+### Stana revient avec un autre reçu
+
+Stana Vukčević approche de soixante ans lorsque son foyer se divise entre ses deux fils désormais établis.
+Le capitaine conserve la contribution de l'ancienne maison et ajoute celle du second feu, sans supprimer la première inscription devenue double.
+Elle apporte les reçus que les siens gardent depuis l'affaire du magasin, quinze ans auparavant.
+
+Ilija Radulović compare les noms, les lieux et les dates.
+Il demande des témoins de la séparation effective, puis fait inscrire deux obligations à la place des trois perceptions réclamées.
+Stana n'obtient ni exemption perpétuelle ni restitution de tous les frais de son voyage ; elle obtient que le capitaine ne puisse pas décider seul combien de maisons elle représente.
+
+Elle rentre avec une copie qu'un prêtre lui lit devant ses fils.
+Ce résultat n'efface ni le poids des hommes de sa famille ni celui du collecteur.
+Il lui permet pourtant de retourner contre eux un document dont la validité ne dépend plus uniquement de leur mémoire.
+
+## Un pays centralisé reste un pays pauvre
+
+Les améliorations des chemins augmentent la circulation de certains produits et facilitent les départs saisonniers.
+Les marchands avancent du grain ou du numéraire en anticipant les revenus du travail sur le littoral, du bétail et des échanges locaux.
+Le débiteur dispose d'un contrat mieux défendu, mais son créancier aussi.
+
+Un jugement peut désormais protéger une parcelle contre une saisie arbitraire par un chef et autoriser sa mise en gage pour une dette privée.
+Le Sénat limite les ventes forcées qui menacent de jeter une maison entière dans l'indigence, puis accepte des remboursements étalés qui maintiennent longtemps la dépendance.
+La loi commune ne répartit pas également le risque d'une mauvaise année.
+
+Njegoš refuse un emprunt extérieur gagé sur l'ensemble des contributions futures.
+Il autorise des avances précises pour des achats identifiés et fait inscrire leur remboursement avant d'engager les travaux suivants.
+Cette prudence évite une tutelle financière immédiate ; elle oblige aussi à différer un dépôt, une classe et une réparation de chemin que leurs bénéficiaires attendent depuis plusieurs saisons.
+
+Le gouvernement central n'absorbe pas toute la vie sociale.
+Les maisons conservent leurs solidarités, les assemblées locales discutent les charges et les chefs continuent de négocier l'honneur des familles.
+Ce qui change est le dernier recours : lorsqu'un accord échoue, il existe désormais une autorité dont le jugement prétend obliger les deux parties et possède des agents pour l'exécuter.
+
+# XI. 1870-1872 — Le protecteur tombe, les comptes restent
+
+## Les lettres de France arrivent après la nouvelle
+
+La défaite française de 1870 ne dépend pas des modestes succès de Cetinje.
+Le Monténégro ne possède ni l'effectif ni la position nécessaires pour peser sur la guerre franco-allemande ; ses relations françaises ne modifient pas les décisions qui conduisent à Sedan.
+Njegoš reçoit la nouvelle de la chute de Napoléon III avec le retard imposé par les communications et l'incertitude des premiers récits.
+
+Une lettre recommandant encore de solliciter un intermédiaire impérial arrive alors que son utilité s'est déjà effondrée.
+Danilo demande s'il faut chercher immédiatement d'autres garanties ; le souverain répond en ordonnant d'abord de vérifier les achats de grain attendus de Kotor.
+Il ne veut pas confondre l'effondrement d'un régime protecteur et l'interruption certaine de tous les circuits commerciaux.
+
+La Russie retrouve un poids relatif accru dans les calculs monténégrins.
+L'Autriche-Hongrie, constituée en 1867, conserve le littoral voisin et la capacité d'influencer les échanges dont Cetinje dépend.
+La France de Thiers reste un interlocuteur possible, mais ses difficultés intérieures rendent moins crédible toute promesse de pression rapide dans les Balkans.
+
+Les troubles français de 1871 parviennent sous forme de récits contradictoires.
+Le Sénat comprend surtout qu'un grand pays peut connaître plusieurs prétendants à l'autorité légitime et que l'obéissance ne découle pas de la seule proclamation d'un titre.
+Njegoš utilise cette leçon pour réclamer une répétition des procédures prévues à sa propre mort.
+
+## Une succession préparée comme un ravitaillement
+
+Le 9 septembre 1871, les principaux responsables reçoivent des instructions cachetées à conserver au siège de leur charge.
+Elles désignent les destinataires des avis, prescrivent la continuité des audiences et interdisent les prélèvements extraordinaires sans décision du Sénat pendant la transmission.
+La garde de la caisse, des magasins et des archives relève de trois responsables distincts.
+
+Danilo juge l'exercice humiliant : après vingt ans d'attente, il doit encore apprendre comment entrer dans une pièce dont il connaît toutes les portes.
+Njegoš exige sa présence à la lecture et lui fait confirmer publiquement que les traitements et les dettes du gouvernement ne seront pas annulés avec le règne.
+Les commis comprennent mieux cette promesse que les discours sur la grandeur de la maison Petrović.
+
+Le souverain demeure capable de décider, mais espace ses déplacements et travaille davantage depuis Cetinje.
+Ses poumons ne fournissent plus un ressort narratif renouvelable à chaque crise ; l'usure de l'âge, les fatigues et la peur d'une rechute réduisent simplement ce qu'il peut faire lui-même.
+Les agents auxquels il délègue apprennent à recevoir un ordre dont il ne vérifiera pas immédiatement l'exécution.
+
+## Le dernier arbitrage
+
+En mai 1872, un capitaine demande la suspension d'une audience qui met en cause son frère pour détournement de vivres.
+Il offre en échange une mobilisation rapide en cas de nouvelle alerte frontalière.
+Njegoš refuse l'échange et laisse le Sénat instruire, tout en maintenant provisoirement le capitaine dans son commandement.
+
+La condamnation du frère à restitution et à une peine de détention ne constitue pas une rupture avec toutes les complaisances du règne.
+Elle confirme que le service militaire d'un lignage ne peut plus suffire, à lui seul, à interrompre un dossier déjà ouvert.
+Le capitaine transmet ensuite les hommes demandés pour un exercice d'automne, sans obtenir l'annulation du jugement.
+
+Le 24 octobre 1872, Njegoš meurt à Cetinje après une dégradation de son état que le récit ne prétend pas diagnostiquer rétrospectivement.
+Il gouverne ainsi vingt et une années de plus que dans l'histoire réelle, sans devenir un vieillard centenaire ni léguer un pays délivré de ses frontières.
+Son corps quitte la Biljarda ; les registres restent dans les armoires dont les gardiens possèdent des clés séparées.
+
+Danilo reçoit le gouvernement civil devant le Sénat le 27 octobre.
+Un capitaine demande si les comptes du règne précédent doivent être clos avant toute nouvelle perception ; le prince confirme la continuité des rôles et exige que les corrections suivent la procédure ordinaire.
+La première décision du nouveau règne empêche un recommencement général des négociations.
+
+# État final — 31 octobre 1872
+
+## Un prince, un Sénat et une succession religieuse distincte
+
+Sept jours après la mort de Njegoš, Danilo exerce le pouvoir comme prince laïque.
+Le Sénat demeure à la fois conseil de gouvernement, juridiction supérieure et organe de surveillance des agents ; aucun parlement élu ne contrôle ses décisions.
+Les capitaines restent issus des rapports de force locaux, mais leur investiture, leurs comptes et leur destitution relèvent du centre.
+
+La désignation du futur métropolite suit la procédure prévue sans conditionner l'exercice du gouvernement civil.
+L'administration ecclésiastique assure les offices et conserve ses biens pendant les démarches de consécration.
+Le risque d'un conflit entre le prince et l'évêque demeure entier, mais ce conflit ne doit plus rendre indécidable la possession de la caisse publique.
+
+Les grandes maisons ne disparaissent pas.
+Elles fournissent encore les chefs, une grande partie des lettrés et les relais sans lesquels une convocation resterait dans son enveloppe.
+Leur domination devient cependant susceptible d'appel devant une autorité qui ne dépend pas de chaque parenté prise séparément.
+
+## Des maisons protégées et rendues saisissables
+
+Le foyer fiscal est identifiable dans une part assez large du territoire administré pour rendre la collecte régulière.
+Le dispositif comporte encore des omissions, des exemptions négociées et des identités mal transcrites ; le gouvernement ne publie pas un total démographique qu'il serait incapable de défendre.
+Les listes de service ne valent pas davantage recensement exhaustif de toute la population.
+
+La vengeance privée recule là où les sentences peuvent être exécutées.
+Elle subsiste dans les marges, les silences et les affaires que les familles règlent avant de les déclarer ; le centre mesure surtout les cas dont il apprend l'existence.
+Une diminution des plaintes peut signifier la paix ou la peur, et les greffiers n'ont pas toujours les moyens de distinguer les deux.
+
+Les femmes travaillent, produisent, transmettent des biens selon les usages et peuvent porter certaines réclamations, mais n'acquièrent ni égalité politique ni accès ordinaire aux charges.
+Stana possède un document utile ; elle n'entre pas pour autant dans le groupe des hommes qui fixent la contribution.
+Les étrangers de passage bénéficient d'une protection contractuelle plus nette sans que le pays abolisse ses hiérarchies confessionnelles.
+
+## Une économie de réserves courtes
+
+Le Monténégro vit toujours de ressources agricoles et pastorales limitées, des échanges, des revenus extérieurs et d'aides qu'il ne maîtrise pas.
+Les chemins améliorés réduisent certains coûts de transport ; ils ne donnent ni grande plaine céréalière, ni débouché maritime souverain, ni industrie capable d'absorber la jeunesse.
+La pauvreté continue de pousser des hommes vers le travail saisonnier et les départs plus durables.
+
+La caisse distingue mieux les recettes, les avances et les engagements.
+Elle peut préparer une saison difficile et rétribuer un noyau d'agents, mais une fermeture des passages ou une récolte mauvaise suffit à rouvrir la question de toutes les dépenses.
+L'indépendance financière demeure un objectif plus éloigné que l'obéissance d'un capitaine.
+
+## Une force mobilisable, sans armée de grande puissance
+
+Le gouvernement entretient un noyau limité d'agents armés et s'appuie sur les hommes des communautés pour une mobilisation plus large.
+Il possède de meilleurs rôles, quelques dépôts suivis et des procédures de distribution qui limitent les rassemblements fictifs.
+Il ne peut soutenir durablement tous les hommes que les chefs promettent et ne prétend pas vaincre une grande armée ottomane par la seule discipline des comptes.
+
+Nikola reçoit des missions dont Danilo fixe l'objet et la durée.
+La famille conserve un poids militaire disproportionné, tandis que les approvisionnements et les rappels d'effectifs donnent au prince un moyen de contrôle distinct du prestige personnel des commandants.
+La centralisation est suffisamment achevée pour que désobéir constitue une rébellion identifiable, pas seulement une autre interprétation de l'alliance entre tribus.
+
+## La France et les frontières ouvertes
+
+La France conserve des correspondants, des souvenirs de médiation et un crédit culturel auquel la défaite de 1870 ne met pas fin d'un seul coup.
+Elle ne dispose au Monténégro ni d'un protectorat, ni d'un port, ni d'un instrument militaire capable de compenser sa propre faiblesse européenne.
+Danilo souhaite maintenir sa porte ouverte tout en recherchant ailleurs les garanties qu'elle ne peut fournir seule.
+
+Les arrangements frontaliers organisent certains usages sans régler le statut international général du pays.
+Les populations des marges continuent de chercher protection, pâturages et débouchés auprès de plusieurs autorités ; leurs intérêts ne se résument pas au programme territorial de Cetinje.
+La prochaine crise peut opposer l'État désormais capable de mobiliser aux contraintes qui lui interdisent encore de nourrir longtemps sa mobilisation.
+
+# Conclusion — Ce que la France a gagné, perdu et déformé
+
+La France gagne un interlocuteur plus continu et des demandes plus faciles à transmettre.
+Un ordre peut être retrouvé, une saisie contestée avec des pièces, un engagement frontalier rappelé sans dépendre uniquement de la mémoire d'un chef.
+La diplomatie française obtient ainsi une petite réussite de médiation, suffisamment concrète pour être revendiquée et trop limitée pour bouleverser l'équilibre balkanique.
+
+Elle perd une part du prestige que lui procure, dans l'autre chronologie, le rapprochement avec un jeune Danilo engagé dans la recherche d'une reconnaissance et porté par la victoire de Grahovac.
+Njegoš accepte son concours sans lui abandonner la fidélité russe ni faire de chaque recommandation parisienne un ordre.
+Le client espéré devient un partenaire pauvre, prudent et difficile à satisfaire avec des compliments.
+
+La France déforme aussi ce qu'elle aide à rendre visible.
+Ses correspondants peuvent lire dans les registres la naissance d'un petit État européen et laisser hors du dossier les journées de corvée, les ventes différées et les familles obligées de livrer un homme à leurs propres chefs.
+L'apparence familière d'un code et d'un budget rapproche Cetinje de Paris sur le papier plus vite que dans les conditions de vie.
+
+Njegoš contribue lui-même à cette image.
+Il montre les écoles et les comptes, conserve les audiences où l'on célèbre sa justice et raconte moins volontiers les faveurs maintenues parce qu'un village armé demeure nécessaire.
+Son règne supplémentaire produit un État centralisé en attachant la domination ancienne à des charges nouvelles, puis en donnant au centre la faculté de reprendre ces charges.
+
+À la fin d'octobre 1872, Ilija ouvre le registre des contributions sous le règne de Danilo.
+Une correction concernant les foyers des fils de Stana figure dans la marge ; personne ne lui demande de l'effacer pour honorer le souverain mort ou pour flatter le nouveau.
+Les hommes changent au sommet et une décision ordinaire continue de valoir : les vingt et une années de Njegoš tiennent, pour cette matinée, dans cette ligne conservée.

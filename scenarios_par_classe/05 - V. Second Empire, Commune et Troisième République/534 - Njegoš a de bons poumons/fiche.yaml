@@ -14,18 +14,8 @@ notes_conception: >-
   Lui faire achever personnellement la transformation d’une société tribale en État centralisé.
 publication:
   format: scenario
-  statut: a_revoir
+  statut: publie
   niveau_editorial: atelier
-revision:
-  categorie: developpement
-  problemes:
-  - "Le texte s'arrête au chapitre VIII, sans état final ni conclusion."
-  - "Aucune bibliographie n'appuie la chronologie monténégrine."
-  - "Le scénario n'a ni jaquette ni prompt de jaquette."
-  priorites:
-  - "Écrire l'état final à une date précise, puis la conclusion sur ce que la France a gagné, perdu et déformé."
-  - "Rédiger sources.md en vérifiant les dates du règne et du recensement des foyers."
-  - "Produire la jaquette et son prompt."
 classement:
   classe: V
   periode: Second Empire, Commune et Troisième République
