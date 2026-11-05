@@ -293,26 +293,17 @@ def nom_branche(uchronie: Uchronie) -> str:
 def arguments_agent(executable: str, racine: Path, modele: str | None, sandbox: str, consigne: str) -> list[str]:
     """Compose la ligne de commande de l'agent, selon la CLI reconnue.
 
-    Codex exige que son bac à sable soit ouvert en écriture, faute de quoi
-    l'étape se termine sans avoir écrit `scenario.md`. Aucun drapeau
-    d'approbation ne l'accompagne : `codex exec` applique déjà `approval:
-    never`, et depuis codex-cli 0.151.0 `--approve-for-me` est incompatible
-    avec `--sandbox`, ce qui ferait échouer la commande avant tout travail.
+    Pour Codex, transmet le bac à sable demandé et ajoute `--approve-for-me`
+    uniquement en mode `workspace-write`. Les demandes d'approbation passent
+    alors par la revue automatique, qui peut les accepter ou les refuser,
+    sans attendre une réponse interactive. Les autres modes n'ajoutent pas
+    ce drapeau.
     """
     nom = Path(executable).stem.lower()
     if nom.startswith("codex"):
         arguments = [executable, "exec", "--sandbox", sandbox, "--cd", str(racine)]
         if modele:
             arguments.extend(["--model", modele])
-        # L'automatisation tourne sans surveillance : les requêtes d'outils
-        # de Codex (écriture de fichiers, commandes shell) doivent être
-        # approuvées d'office plutôt que de rester bloquées sur une invite
-        # interactive que personne ne verra. `--approve-for-me` route ces
-        # approbations via le bac à sable `workspace-write`, ce qui est
-        # précisément le mode utilisé ici. L'ancien commentaire ("approval:
-        # never" implicite, incompatibilité avec --sandbox depuis 0.151.0)
-        # est obsolète : codex-cli 0.162.1 accepte --approve-for-me avec
-        # --sandbox.
         if sandbox == "workspace-write":
             arguments.append("--approve-for-me")
         return [*arguments, consigne]

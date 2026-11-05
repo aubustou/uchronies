@@ -253,16 +253,14 @@ class TestLigneDeCommandeDeLAgent(unittest.TestCase):
         self.assertEqual(arguments[-1], "consigne")
         self.assertNotIn("--model", arguments)
 
-    def test_aucun_drapeau_d_approbation_n_accompagne_le_bac_a_sable(self) -> None:
-        """`--approve-for-me` accompagne le bac à sable `workspace-write` :
-        l'automatisation tourne sans surveillance et ne doit pas attendre une
-        approbation interactive (codex-cli >= 0.162.1 accepte la combinaison)."""
+    def test_la_revue_automatique_accompagne_le_bac_a_sable_en_ecriture(self) -> None:
+        """Le mode écriture confie les demandes d'approbation à la revue automatique."""
         arguments = arguments_agent("codex", Path("/depot"), None, "workspace-write", "consigne")
 
         self.assertIn("--approve-for-me", arguments)
 
-    def test_sans_approbation_en_mode_read_only(self) -> None:
-        """En lecture seule, aucune approbation n'est nécessaire."""
+    def test_le_mode_lecture_seule_ne_recoit_pas_le_drapeau_de_revue_automatique(self) -> None:
+        """Le mode lecture seule n'ajoute pas le drapeau de revue automatique."""
         arguments = arguments_agent("codex", Path("/depot"), None, "read-only", "consigne")
 
         self.assertNotIn("--approve-for-me", arguments)
