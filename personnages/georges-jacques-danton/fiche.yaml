@@ -1,0 +1,12 @@
+schema_version: 1
+slug: georges-jacques-danton
+nom: Georges Jacques Danton
+fictif: false
+nom_de_tri: Danton, Georges Jacques
+qualite: Conventionnel et figure des Indulgents
+naissance: '1759-10-26'
+mort: '1794-04-05'
+alias:
+- Danton
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Georges_Jacques_Danton

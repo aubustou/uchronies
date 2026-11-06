@@ -1,0 +1,13 @@
+schema_version: 1
+slug: marie-marguerite-francoise-hebert
+nom: Marie Marguerite Françoise Hébert
+fictif: false
+nom_de_tri: Hébert, Marie Marguerite Françoise
+qualite: Ancienne religieuse, épouse de Jacques-René Hébert
+naissance: '1756'
+mort: '1794-04-13'
+alias:
+- Marie Hébert
+- Marie Marguerite Françoise Goupil
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Marie_Marguerite_Françoise_Hébert

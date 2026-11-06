@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jacques-rene-hebert
+nom: Jacques-René Hébert
+fictif: false
+nom_de_tri: Hébert, Jacques-René
+qualite: Journaliste révolutionnaire, rédacteur du Père Duchesne
+naissance: '1757-11-15'
+mort: '1794-03-24'
+alias:
+- Hébert
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques-René_Hébert
