@@ -486,7 +486,7 @@ Les constructeurs automobiles demandent aussitôt les mêmes facilités.
 Les PME les obtiennent plus lentement parce qu’elles disposent de moins de représentants à Paris et à Berlin.
 Le continent reconstitue des libertés commerciales à la mesure de la puissance politique de ceux qui les réclament.
 
-Dans le Pas-de-Calais, les commandes de l’usine de Lemaître remontent en 2009.
+Dans la métropole lilloise, les commandes de l’usine de Lemaître remontent en 2009.
 La direction embauche six intérimaires et reporte le remplacement de deux machines vieillissantes.
 Les salariés permanents conservent leur emploi au prix d’un accord de modulation du temps de travail.
 Le délégué syndical peut présenter l’usine sauvée ; les intérimaires ne savent toujours pas s’ils travailleront après Noël.
