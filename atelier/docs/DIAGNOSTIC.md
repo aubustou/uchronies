@@ -7,12 +7,13 @@ Date : 6 novembre 2026. Ce document sépare strictement **ce qui a été vérifi
 
 | Élément | Situation | Étape bloquante |
 |---|---|---|
-| DGX Spark | Aucune machine reliée à la session de développement (environnement cloud x86_64, sans GPU). | Lancer `bash scripts/audit_spark.sh` sur le Spark et transmettre le fichier produit, ou relier la machine à la session par Remote Control. |
 | `atelier_uchronies_spark_v0.1.zip` | Absent de la session. | Déposer l'archive (dans le dépôt ou en pièce jointe). Le code d'ici devra être confronté au prototype : reprendre ce qui y fonctionne, ne pas dupliquer. |
 | `Glossaire_Uchronies_v0.1.pdf` | Absent. | Le déposer ; aligner ensuite `domaines/uchronies.toml` sur son vocabulaire. |
 | Licence OpenMDW-1.1 | Texte non consulté (site injoignable depuis la session). | La lire avant tout usage autre que personnel, en particulier ses obligations de redistribution et d'usage. |
 
-Rien de ce qui suit n'a donc été mesuré sur le Spark.
+Le Spark, lui, a été audité depuis : l'audit et les mesures réelles sont au
+§ 5. Les sections 2 à 4 restent telles qu'elles ont été écrites avant, pour
+qu'on puisse voir où la prévision s'est trompée.
 
 ## 2. Ce que documente la fiche du modèle
 
@@ -92,7 +93,64 @@ faudra donc tester la recette plutôt que la recopier.
 Ces chiffres valident la **mécanique**. Ils ne disent rien de la qualité de
 Nemotron, puisque le « modèle » était une fonction déterministe.
 
-## 5. Architecture minimale retenue
+## 5. Mesures faites sur le Spark (6 novembre 2026)
+
+Machine : `NVIDIA_DGX_Spark`, GB10, aarch64, 20 cœurs, 121 Gio de mémoire
+unifiée, pilote 580.178.04, CUDA 13.0. Audit par `scripts/audit_spark.sh`.
+
+Le serveur tournait déjà depuis douze jours, et **sa recette n'est pas celle de
+la fiche du modèle** : `--max-num-seqs 2` au lieu de 1, décodage spéculatif
+`dflash` à 7 jetons avec le brouillon LiLiCorr, `--mamba-backend flashinfer`,
+`--block-size 64`, vLLM `0.32.0rc1.dev190`. Nom servi `nemotron-3.5-super-vl`,
+sur `127.0.0.1:8000`.
+
+| Question ouverte | Réponse mesurée |
+|---|---|
+| `max-model-len` réellement accepté (§ 3.3) | **1 048 576 jetons**, soit le contexte entier de la fiche. Il n'est pas réduit par la recette. |
+| Sortie structurée (§ 3.4) | **Fonctionne.** `atelier sonder` obtient un JSON conforme au schéma demandé en 0,8 s. `sortie_structuree = true` est désormais le défaut de l'exemple. |
+| `power.draw` sur GB10 (§ 3.5) | **Lisible** : 35,8 W en moyenne sur l'extraction, 0,227 Wh, utilisation GPU 96 %. Cela ne couvre toujours que le GPU : pour la machine entière, il faut un wattmètre. |
+| Mémoire GPU | **Illisible** : `nvidia-smi` répond « Not Supported » pour la mémoire sur ce GPU. Le banc écrit `null`, sans estimation. |
+| Mémoire restante (§ 3.2) | 9 Gio disponibles sur 121 Gio, le serveur occupant le reste. L'estimation de 32 Gio libres était optimiste : un second modèle résident est hors de question tel quel. |
+| Débit | 22,5 jetons/s en texte libre (sonde, 544 jetons) ; **69 jetons/s** sur l'extraction sous schéma JSON (1 717 jetons en 24,8 s). L'écart est probablement dû au décodage spéculatif, dont les propositions passent mieux sur une sortie contrainte — à confirmer en désactivant `dflash`. |
+
+Extraction réelle du document de démonstration (17 lignes, 1 segment, 1 323
+jetons en entrée, raisonnement désactivé, température 0, graine 0) :
+
+| Mesure | Résultat |
+|---|---|
+| Durée | 24,8 s pour un appel |
+| Événements | 7 proposés, 0 rejeté, 1 doublon fusionné, **6 retenus** |
+| Entités | 14 proposées, 1 rejetée faute de citation retrouvée |
+| Dates retirées faute d'attestation | 0 ; les trois dates relatives (« le lendemain », « au printemps suivant », « dans la nuit ») ont bien été laissées sans date, avec l'incertitude déclarée |
+| Face à la référence corrigée à la main | rappel **0,75**, précision **1,0**, catégories **1,0**, dates **1,0** |
+
+Les deux événements de la référence non appariés, que le banc nomme désormais :
+
+1. « est jugé puis acquitté » — **omission réelle** : le procès de Kellermann,
+   dernière phrase du document, n'a pas été extrait du tout.
+2. « Brunswick, prudent, ne poursuit pas avant le surlendemain » — **artefact de
+   mesure** : le modèle l'a fondu dans l'événement de divergence, et
+   l'appariement étant un contre un, la seconde référence ne trouve plus de
+   candidat libre. En créditant la fusion, le rappel serait de 0,875, soit celui
+   du faux modèle.
+
+C'est à retenir pour le protocole : sous le seuil de 0,85 fixé à l'avance, une
+part de l'écart vient de la granularité de la référence, pas du modèle. Les
+références des dix scénarios devront fixer une règle explicite — un événement
+par proposition, ou par phrase.
+
+**Reproductibilité.** Deux passes identiques (température 0, graine 0) donnent
+les **mêmes six événements**, aux mêmes dates et catégories, mais **8 entités
+dans l'une et 13 dans l'autre**, et 1 616 contre 1 717 jetons en sortie. Le
+serveur n'est donc pas déterministe — lot variable et décodage spéculatif — et
+cette variabilité ne touche pas la partie du résultat qui compte le plus. Le
+protocole a raison d'exiger deux exécutions par variante.
+
+Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement activé, un
+scénario entier du corpus (10 segments médians, donc de l'ordre de quatre
+minutes à ce débit), et l'énergie de la machine complète.
+
+## 6. Architecture minimale retenue
 
 ```text
                ┌──────────── atelier (Python, CPU) ─────────────┐
@@ -118,12 +176,12 @@ Correspondance avec les six fonctions demandées, à ce stade :
 Les fonctions ne deviendront des « agents » à base de modèle que lorsqu'une
 mesure montrera qu'un contrôle déterministe ne suffit pas.
 
-## 6. Prochaines étapes, dans l'ordre
+## 7. Prochaines étapes, dans l'ordre
 
-1. Sur le Spark : audit, démarrage de la recette vLLM, `atelier sonder`. On
-   relève le débit, la mémoire, la sortie structurée et le contexte maximal.
+1. ~~Sur le Spark : audit, démarrage de la recette vLLM, `atelier sonder`.~~
+   Fait le 6 novembre 2026 (§ 5).
 2. Confronter ce code au prototype v0.1 et aligner le domaine sur le glossaire.
-3. Premier banc réel sur le document de démonstration, puis sur trois scénarios
+3. Le banc du document de démonstration est fait (§ 5) ; reste trois scénarios
    du corpus, avec raisonnement désactivé, moyen et complet, et température 0
    contre 1.
 4. Constituer les dix références corrigées à la main (voir `PROTOCOLE.md`).
