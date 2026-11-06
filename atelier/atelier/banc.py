@@ -1,0 +1,187 @@
+"""Banc d'essai reproductible : extraction mesurée, comparée à des références.
+
+Une référence est un fichier `<document>.reference.json`, corrigé à la main :
+
+    {"evenements": [{"citation": "...", "categorie": "divergence", "date_iso": "1940-06"}]}
+
+Un événement extrait correspond à un événement de référence lorsque leurs
+passages se chevauchent dans le document. On en tire rappel, précision,
+exactitude des catégories et des dates. Les mesures système (mémoire, énergie)
+ne sont rapportées que si elles sont réellement lisibles sur la machine ;
+sinon elles valent `null`, jamais une estimation.
+"""
+
+from __future__ import annotations
+
+import json
+import platform
+import shutil
+import subprocess
+import threading
+import time
+from pathlib import Path
+
+from atelier.documents import charge_document
+from atelier.verification import chevauche, localise
+
+
+class SondeGPU:
+    """Échantillonne `nvidia-smi` chaque seconde pendant un traitement."""
+
+    CHAMPS = "power.draw,memory.used,utilization.gpu"
+
+    def __init__(self) -> None:
+        self.disponible = shutil.which("nvidia-smi") is not None
+        self.mesures: list[tuple[float, list[str]]] = []
+        self._arret = threading.Event()
+
+    def _lit(self) -> list[str] | None:
+        try:
+            sortie = subprocess.run(
+                ["nvidia-smi", f"--query-gpu={self.CHAMPS}", "--format=csv,noheader,nounits"],
+                capture_output=True,
+                text=True,
+                timeout=5,
+                check=True,
+            ).stdout.strip()
+        except (subprocess.SubprocessError, OSError):
+            return None
+        return [v.strip() for v in sortie.splitlines()[0].split(",")] if sortie else None
+
+    def _boucle(self) -> None:
+        while not self._arret.wait(1.0):
+            valeurs = self._lit()
+            if valeurs:
+                self.mesures.append((time.monotonic(), valeurs))
+
+    def __enter__(self) -> SondeGPU:
+        if self.disponible:
+            self._fil = threading.Thread(target=self._boucle, daemon=True)
+            self._fil.start()
+        return self
+
+    def __exit__(self, *_: object) -> None:
+        self._arret.set()
+        if self.disponible:
+            self._fil.join(timeout=5)
+
+    def synthese(self) -> dict:
+        def colonne(i: int) -> list[float]:
+            valeurs = []
+            for _, ligne in self.mesures:
+                try:
+                    valeurs.append(float(ligne[i]))
+                except (ValueError, IndexError):  # « [N/A] », « Not Supported »…
+                    pass
+            return valeurs
+
+        puissance, memoire, usage = colonne(0), colonne(1), colonne(2)
+        energie = None
+        if len(puissance) == len(self.mesures) and len(self.mesures) > 1:
+            # Intégration en trapèzes de la puissance mesurée, en wattheures.
+            energie = (
+                sum(
+                    (t2 - t1) * (p1 + p2) / 2
+                    for (t1, _), (t2, _), p1, p2 in zip(
+                        self.mesures, self.mesures[1:], puissance, puissance[1:], strict=False
+                    )
+                )
+                / 3600
+            )
+        return {
+            "echantillons": len(self.mesures),
+            "puissance_gpu_moyenne_w": round(sum(puissance) / len(puissance), 1) if puissance else None,
+            "energie_gpu_wh": round(energie, 3) if energie is not None else None,
+            "memoire_gpu_max_mib": max(memoire) if memoire else None,
+            "utilisation_gpu_moyenne_pct": round(sum(usage) / len(usage), 1) if usage else None,
+            "note": None if self.disponible else "nvidia-smi absent : aucune mesure GPU",
+        }
+
+
+def memoire_systeme_mib() -> dict:
+    """Mémoire totale et disponible lue dans /proc/meminfo (Linux)."""
+    try:
+        lignes = Path("/proc/meminfo").read_text().splitlines()
+    except OSError:
+        return {"totale": None, "disponible": None}
+    valeurs = {ligne.split(":")[0]: int(ligne.split()[1]) // 1024 for ligne in lignes if ligne.split()[1:2]}
+    return {"totale": valeurs.get("MemTotal"), "disponible": valeurs.get("MemAvailable")}
+
+
+def compare(resultat: dict, chemin_document: Path, reference: dict) -> dict:
+    """Rappel, précision et exactitude, par chevauchement des passages."""
+    texte = charge_document(chemin_document).texte
+    attendus, introuvables = [], []
+    for ref in reference["evenements"]:
+        position = localise(ref["citation"], texte)
+        if position is None:
+            introuvables.append(ref["citation"])
+        else:
+            attendus.append({**ref, "passage": {"debut": position[0], "fin": position[1]}})
+    trouves = resultat["evenements"]
+    apparies, categories_justes, dates_justes, dates_comparables = 0, 0, 0, 0
+    utilises: set[str] = set()
+    for ref in attendus:
+        candidat = next(
+            (
+                e
+                for e in trouves
+                if e["id"] not in utilises and any(chevauche(ref["passage"], p) for p in e["provenances"])
+            ),
+            None,
+        )
+        if candidat is None:
+            continue
+        utilises.add(candidat["id"])
+        apparies += 1
+        categories_justes += candidat["categorie"] == ref["categorie"]
+        if ref.get("date_iso") is not None or candidat["date"]["iso"] is not None:
+            dates_comparables += 1
+            dates_justes += candidat["date"]["iso"] == ref.get("date_iso")
+
+    def taux(n: int, d: int) -> float | None:
+        return round(n / d, 3) if d else None
+
+    return {
+        "attendus": len(attendus),
+        "extraits": len(trouves),
+        "apparies": apparies,
+        "rappel": taux(apparies, len(attendus)),
+        "precision": taux(apparies, len(trouves)),
+        "categories_exactes": taux(categories_justes, apparies),
+        "dates_exactes": taux(dates_justes, dates_comparables),
+        "references_introuvables": introuvables,
+    }
+
+
+def environnement() -> dict:
+    return {
+        "machine": platform.machine(),
+        "systeme": platform.platform(),
+        "python": platform.python_version(),
+        "memoire_mib": memoire_systeme_mib(),
+    }
+
+
+def ecrit_banc(dossier: Path, lignes: list[dict], contexte: dict) -> tuple[Path, Path]:
+    dossier.mkdir(parents=True, exist_ok=True)
+    chemin_json = dossier / "banc.json"
+    chemin_json.write_text(json.dumps({"contexte": contexte, "documents": lignes}, ensure_ascii=False, indent=2))
+    entete = "| document | segments | durée machine (s) | jetons sortie | retenus | rejetés | rappel | précision | catégories | dates |"
+    tableau = [entete, "|" + "---|" * 10]
+    for ligne in lignes:
+        c = ligne.get("comparaison") or {}
+        tableau.append(
+            f"| {Path(ligne['document']).name} | {ligne['mesures']['segments']} | {ligne['mesures']['duree_machine_s']} "
+            f"| {ligne['mesures']['jetons_sortie']} | {ligne['evenements_retenus']} | {ligne['mesures']['evenements_rejetes']} "
+            f"| {c.get('rappel')} | {c.get('precision')} | {c.get('categories_exactes')} | {c.get('dates_exactes')} |"
+        )
+    chemin_md = dossier / "banc.md"
+    chemin_md.write_text(
+        "# Banc d'essai\n\n```json\n"
+        + json.dumps(contexte, ensure_ascii=False, indent=2)
+        + "\n```\n\n"
+        + "\n".join(tableau)
+        + "\n"
+    )
+    return chemin_json, chemin_md

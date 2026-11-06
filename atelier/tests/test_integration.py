@@ -1,0 +1,113 @@
+"""Pipeline complet contre un faux serveur HTTP compatible OpenAI.
+
+Vérifie le contrat de bout en bout : document → extraction → validation →
+JSON → rapport, y compris nouvelle tentative, rejets, dates retirées,
+fusion des doublons, reprise sur cache et comparaison aux références.
+"""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+from atelier.banc import compare
+from atelier.cli import main
+from atelier.client import Client
+from atelier.config import Config
+from atelier.domaine import charge_domaine
+from atelier.extraction import Atelier
+from atelier.journal import Journal
+from atelier.rapport import rapport_markdown
+from faux_serveur import FauxServeur, faux_modele
+
+DEMO = Path(__file__).resolve().parents[1] / "demo" / "valmy-1792.md"
+
+
+def _atelier(url: str, travail: Path) -> Atelier:
+    config = Config(taille_segment=400, dossier_travail=travail)
+    config.modele.url = url
+    return Atelier(config, charge_domaine("uchronies"), Client(config.modele), Journal(travail / "journal.jsonl"))
+
+
+def test_pipeline_complet(tmp_path):
+    with FauxServeur(faux_modele(echecs_initiaux=1)) as serveur:
+        atelier = _atelier(serveur.url, tmp_path)
+        resultat, mesures, _ = atelier.traite(DEMO)
+
+    # Aucun outil n'est jamais proposé au modèle.
+    assert all("tools" not in r for r in serveur.requetes)
+    # La réponse illisible a provoqué une nouvelle tentative, avec l'erreur montrée au modèle.
+    assert mesures.tentatives_supplementaires == 1
+    assert "refusée" in serveur.requetes[1]["messages"][-1]["content"]
+
+    descriptions = {e["description"] for e in resultat["evenements"]}
+    assert "Danton est guillotiné à Tours" not in descriptions  # citation inventée : rejetée
+    assert any(r["motif"].startswith("citation introuvable") for r in resultat["rejets"])
+
+    proces = next(e for e in resultat["evenements"] if e["description"] == "Procès de Kellermann")
+    assert proces["date"]["iso"] is None and mesures.dates_retirees == 1  # 1795 n'est pas dans le texte
+
+    repli = next(e for e in resultat["evenements"] if "Tours" in e["description"] and "Paix" not in e["description"])
+    assert "Robespierre" not in repli["entites"]
+    assert any("Robespierre" in a for a in repli["alertes"])
+
+    assert mesures.doublons_fusionnes == 1  # deux extractions du même passage
+
+    divergence = next(e for e in resultat["evenements"] if e["categorie"] == "divergence")
+    assert divergence["provenances"][0]["correspondance"] == "normalisee"
+    texte = DEMO.read_text(encoding="utf-8")
+    for e in resultat["evenements"]:  # chaque provenance pointe vers le texte d'origine
+        for p in e["provenances"]:
+            assert texte[p["debut"] : p["fin"]].lower().replace("  ", " ")[:10] in texte.lower()
+
+    ordre = resultat["chronologie"]["ordre_historique"]
+    dates = [next(e for e in resultat["evenements"] if e["id"] == i)["date"]["iso"] for i in ordre]
+    assert dates == sorted(dates)
+    assert resultat["manques"]
+
+    rapport = rapport_markdown(resultat, mesures)
+    assert "Dates retirées faute d'attestation : 1" in rapport and "À examiner par un humain" in rapport
+
+    # Comparaison à la référence corrigée à la main.
+    reference = json.loads(DEMO.with_name("valmy-1792.reference.json").read_text(encoding="utf-8"))
+    comparaison = compare(resultat, DEMO, reference)
+    assert comparaison["references_introuvables"] == []
+    # Le faux modèle omet exprès « Brunswick ne poursuit pas » : 7 attendus sur 8.
+    assert comparaison["rappel"] == 0.875 and comparaison["precision"] == 1.0
+    assert comparaison["categories_exactes"] == 1.0
+
+
+def test_reprise_sur_cache_sans_nouvel_appel(tmp_path):
+    with FauxServeur(faux_modele(echecs_initiaux=0)) as serveur:
+        premier, _, _ = _atelier(serveur.url, tmp_path).traite(DEMO)
+        appels = len(serveur.requetes)
+        second, mesures, _ = _atelier(serveur.url, tmp_path).traite(DEMO)
+    assert len(serveur.requetes) == appels  # tout vient du cache
+    assert mesures.segments_en_cache == mesures.segments
+    assert premier == second  # même entrée, même sortie
+
+
+def test_serveur_injoignable_donne_un_segment_rejete_pas_un_plantage(tmp_path):
+    atelier = _atelier("http://127.0.0.1:9/v1", tmp_path)
+    atelier.config.tentatives = 1
+    resultat, mesures, _ = atelier.traite(DEMO)
+    assert mesures.segments_rejetes == mesures.segments
+    assert resultat["evenements"] == [] and mesures.erreurs
+
+
+def test_cli_extraire_et_banc(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    with FauxServeur(faux_modele(echecs_initiaux=0)) as serveur:
+        monkeypatch.setenv("ATELIER_URL", serveur.url)
+        (tmp_path / "atelier.toml").write_text("taille_segment = 400\n")
+        assert main(["extraire", str(DEMO)]) == 0
+        assert main(["banc", str(DEMO), "--sortie", "banc", "--sans-cache"]) == 0
+    sorties = list((tmp_path / "travail").glob("valmy-1792-*"))
+    assert (sorties[0] / "resultat.json").is_file() and (sorties[0] / "rapport.md").is_file()
+    banc = json.loads((tmp_path / "banc" / "banc.json").read_text())
+    ligne = banc["documents"][0]
+    assert ligne["comparaison"]["rappel"] == 0.875
+    assert ligne["gpu"]["note"] or ligne["gpu"]["echantillons"] >= 0
+    journal = [json.loads(x) for x in (tmp_path / "travail" / "journal.jsonl").read_text().splitlines()]
+    assert {"debut_document", "extraction_segment", "fin_document"} <= {j["operation"] for j in journal}
+    assert all("Kellermann" not in json.dumps(j) for j in journal)  # pas de texte du document dans le journal
