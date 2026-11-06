@@ -1,0 +1,27 @@
+# Configuration de l'atelier. Copier en `atelier.toml`.
+# La clé d'API éventuelle se donne par la variable ATELIER_CLE, jamais ici.
+
+domaine = "uchronies"
+taille_segment = 6000        # caractères ; environ 1 500 à 2 000 jetons en français
+tentatives = 3               # par segment, en montrant l'erreur au modèle
+dossier_travail = "travail"
+
+[modele]
+url = "http://127.0.0.1:8000/v1"
+nom = "nemotron-3.5-super-vl"   # --served-model-name de la recette vLLM
+# Extraction : on vise la reproductibilité. La fiche du modèle recommande
+# temperature 1.0 / top_p 0.95 pour le texte libre ; l'effet de 0.0 sur la
+# qualité d'extraction reste à mesurer au banc.
+temperature = 0.0
+top_p = 1.0
+seed = 0
+max_jetons = 16384
+delai_s = 1800
+# N'activer qu'après un `atelier sonder` réussi sur le serveur réel.
+sortie_structuree = false
+# Raisonnement désactivé par défaut pour l'extraction ; à comparer au banc
+# avec {enable_thinking = true} et {enable_thinking = true, medium_effort = true}.
+chat_template_kwargs = { enable_thinking = false }
+# Noms d'hôtes autorisés en plus de la boucle locale et des réseaux privés.
+hotes_autorises = []
+autoriser_distant = false

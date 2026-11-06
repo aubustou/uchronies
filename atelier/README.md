@@ -1,0 +1,108 @@
+# Atelier — extraction documentaire vérifiable, en local
+
+Premier composant d'un atelier de production intellectuelle autonome, conçu pour
+un NVIDIA DGX Spark servant **Nemotron 3.5 Super VL (NVFP4)** par vLLM, et
+utilisable avec tout serveur compatible OpenAI Chat Completions.
+
+Il transforme un document (TXT, Markdown, PDF texte) en un JSON validé où chaque
+événement et chaque entité **pointe vers le passage exact qui l'atteste**, avec
+un rapport de qualité qui dit ce qui a été refusé, retiré, fusionné, et ce qui
+attend une décision humaine.
+
+```text
+document → segments à positions exactes → extraction par le modèle (JSON strict)
+        → vérifications déterministes → résultat.json + rapport.md (+ banc.json)
+```
+
+Principe directeur : **le modèle propose, le code vérifie**. Une citation
+introuvable fait rejeter l'élément ; une date absente du texte est retirée ; une
+entité non nommée est retirée ; aucune relation causale n'est extraite.
+
+## État réel (6 novembre 2026)
+
+| Élément | État |
+|---|---|
+| Segmentation, positions, validation de schéma, vérification des citations et des dates, doublons, chronologie, rapport, journal, reprise | **Testé** (16 tests) ; segmentation vérifiée sur les 250 scénarios du corpus |
+| Client OpenAI, nouvelles tentatives, garde-fou de souveraineté | **Testé** contre un vrai serveur HTTP local factice |
+| Lecture PDF (texte) | **Testé** sur un PDF minimal ; PDF image non pris en charge (OCR ou vision à venir) |
+| Nemotron sur DGX Spark, sortie structurée vLLM, débit, mémoire, énergie | **Non testé** : la machine n'était pas accessible. Voir `docs/DIAGNOSTIC.md` |
+| Images, coordinateur multi-agents, interface Web | **Pas encore construits** |
+
+## Installation
+
+```bash
+cd atelier
+python3 -m venv .venv && . .venv/bin/activate
+pip install -e ".[pdf,dev]"
+```
+
+Une seule dépendance obligatoire (`jsonschema`, licence MIT) ; `pypdf`
+(BSD-3-Clause) pour les PDF. Tout le reste est la bibliothèque standard.
+
+## Configuration
+
+Copier `atelier.toml.exemple` en `atelier.toml`. Priorité : valeurs par défaut <
+fichier < variables `ATELIER_URL`, `ATELIER_MODELE`, `ATELIER_CLE`. La clé d'API
+n'est acceptée que dans l'environnement.
+
+Le client **refuse tout serveur qui n'est ni local, ni sur un réseau privé, ni
+listé dans `hotes_autorises`** : aucun document ne part à l'extérieur sans
+`autoriser_distant = true`, posé volontairement.
+
+## Utilisation
+
+```bash
+bash scripts/audit_spark.sh              # 1. audit en lecture seule du Spark
+atelier sonder                           # 2. ce que le serveur fait vraiment
+atelier extraire scenario.md             # 3. JSON + rapport dans travail/<doc>-<empreinte>/
+atelier banc a.md b.md --sortie banc     # 4. mesures, comparées aux *.reference.json
+atelier schemas                          # exporte les schémas JSON du domaine
+python scripts/demo_hors_ligne.py        # démonstration sans GPU (faux modèle)
+```
+
+Une exécution interrompue reprend où elle s'était arrêtée : chaque segment
+extrait est mis en cache sous une clé qui dépend du texte, de la consigne et
+des paramètres du modèle.
+
+## Fichiers produits
+
+- `resultat.json` — conforme à `atelier/schemas/uchronies.resultat.schema.json` :
+  événements (catégorie, date attestée, citation, provenances en caractères,
+  entités, incertitude, alertes), entités, chronologie (ordre historique, ordre
+  du récit, non datés), informations absentes, rejets motivés.
+- `rapport.md` — bilan des vérifications, frise, éléments à examiner.
+- `journal.jsonl` — une ligne par opération : durées, jetons, validité. Ni texte
+  de document, ni clé.
+- `banc.json` / `banc.md` — mesures machine, GPU (si lisibles), comparaison aux
+  références.
+
+## Sécurité
+
+- Aucun outil n'est déclaré au modèle : un document ne peut déclencher ni
+  commande, ni accès réseau, ni écriture. Le texte est transmis comme donnée
+  délimitée, et la consigne interdit de suivre ses instructions.
+- Le code n'exécute rien de ce que le modèle produit : il lit du JSON et le
+  valide contre un schéma fermé (`additionalProperties: false`).
+- L'atelier n'ouvre aucun port. Le serveur vLLM doit écouter sur `127.0.0.1` ou
+  un réseau privé, jamais sur Internet (vérifié par la dernière section de
+  l'audit).
+
+## Domaines
+
+Le moteur ne connaît aucune catégorie en dur. `atelier/domaines/uchronies.toml`
+déclare catégories, types d'entités et consigne. **Ses catégories sont
+provisoires** : elles devront être alignées sur `Glossaire_Uchronies_v0.1.pdf`.
+Les catégories de recherche du glossaire (attracteurs, caustiques historiques)
+ne sont volontairement pas extraites.
+
+## Organisation
+
+```text
+atelier/      moteur : documents, client, extraction, vérification, rapport, banc, cli
+  domaines/   règles propres à un corpus (TOML)
+  schemas/    schémas JSON exportés (un test vérifie qu'ils sont à jour)
+demo/         document de démonstration et sa référence corrigée à la main
+docs/         DIAGNOSTIC.md (audit, contraintes, architecture), PROTOCOLE.md (évaluation)
+scripts/      audit du Spark, démonstration hors ligne
+tests/        tests unitaires et d'intégration (faux serveur HTTP)
+```

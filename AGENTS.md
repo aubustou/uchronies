@@ -30,6 +30,9 @@ command-line agent, commits and pushes each step as soon as it ends — the firs
 one already opens the merge request as a GitLab draft — and lifts the draft with
 the final push. The
 original working material is in `uchronies_classees_discussion.md`.
+`atelier/` is a separate Python package (own `pyproject.toml` and tests): a
+local, verifiable extraction workshop meant for a self-hosted model served by
+vLLM; see `atelier/README.md`.
 
 ## Build, Test, and Development Commands
 
