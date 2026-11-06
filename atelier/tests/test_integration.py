@@ -10,6 +10,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from faux_serveur import FauxServeur, faux_modele
+
 from atelier.banc import compare
 from atelier.cli import main
 from atelier.client import Client
@@ -18,7 +20,6 @@ from atelier.domaine import charge_domaine
 from atelier.extraction import Atelier
 from atelier.journal import Journal
 from atelier.rapport import rapport_markdown
-from faux_serveur import FauxServeur, faux_modele
 
 DEMO = Path(__file__).resolve().parents[1] / "demo" / "valmy-1792.md"
 

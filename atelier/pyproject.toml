@@ -27,3 +27,12 @@ atelier = ["domaines/*.toml", "schemas/*.json"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
+
+[tool.ruff]
+# Les réglages du dépôt, plus le nom du paquet : sans cela `ruff check .` à la
+# racine classe `atelier` parmi les dépendances tierces et réclame l'inverse de
+# ce que réclame un `ruff` lancé ici.
+extend = "../pyproject.toml"
+
+[tool.ruff.lint.isort]
+known-first-party = ["atelier"]

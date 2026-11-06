@@ -17,8 +17,9 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RACINE / "tests"))
 
-from atelier.cli import main  # noqa: E402
 from faux_serveur import FauxServeur, faux_modele  # noqa: E402
+
+from atelier.cli import main  # noqa: E402
 
 
 def demo(sortie: Path) -> int:

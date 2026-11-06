@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 
 import pytest
+
 from atelier.client import Client, ErreurServeur, hote_autorise
 from atelier.config import ConfigModele, charge_config
 from atelier.documents import Document, charge_document, segmente
