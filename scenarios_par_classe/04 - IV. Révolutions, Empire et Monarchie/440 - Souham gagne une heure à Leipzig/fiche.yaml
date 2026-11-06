@@ -2,16 +2,25 @@ schema_version: 2
 numero: '440'
 slug: souham-gagne-une-heure-a-leipzig
 titre: Souham gagne une heure à Leipzig
-resume: Le général local acquiert davantage de prestige en 1813.
-date_divergence: '1813'
-precision_date: annee
+resume: Le 16 octobre 1813, Souham organise à Wiederitzsch un repli qui lui gagne une réputation
+  durable. Sans sauver l’Empire, ce prestige lui permet de fonder à Lubersac une pension pour fils
+  de militaires, bientôt confrontée au patronage et à l’exclusion des filles.
+date_divergence: '1813-10-16'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  En 1813, le général Joseph Souham, né à Lubersac, obtient lors de la campagne d’Allemagne un succès suffisamment remarqué pour devenir l’un des grands généraux de la fin de l’Empire.
-notes_conception: >-
-  Utiliser son prestige et sa dotation pour fonder ensuite à Lubersac une école destinée aux fils de militaires.
+premisse_complete: À Wiederitzsch, le 16 octobre 1813 vers seize heures, Souham retient deux bataillons
+  et six pièces pour couvrir le décrochage des troupes françaises et polonaises. Ce succès local
+  ne change pas la défaite de Leipzig, mais lui procure un crédit militaire et des soutiens. Une
+  gratification partiellement versée et des souscriptions lui permettent d’ouvrir en 1816 une pension
+  à Lubersac. Jusqu’en septembre 1848, cette œuvre privée apprend à survivre aux régimes et à son
+  fondateur, entre bourses, recommandations, contraintes financières et enseignement féminin maintenu
+  à la marge.
+notes_conception: La manœuvre précise, la gratification, la pension, ses comptes et ses acteurs locaux
+  sont contrefactuels. Les coordonnées repèrent Wiederitzsch, non les jardins et le chemin creux
+  inventés. Le jour de naissance de Souham diffère selon les sources ; seule l’année est retenue
+  dans sa fiche.
 publication:
   format: scenario
   statut: publie
@@ -22,10 +31,42 @@ classement:
   plausibilite: historique
   echelle: locale
   dominantes:
-  - politique
+  - sociale
   - institutionnelle
+  - militaire
+  - economique
   tonalites:
   - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Wiederitzsch, secteur de Gross-Wiederitzsch, Leipzig, Allemagne
+  latitude: 51.3944
+  longitude: 12.3736
+editorial:
+  question_centrale: Comment transformer une gloire militaire en secours durable sans laisser le
+    patronage et la légende gouverner les bénéficiaires ?
+  singularite: Une retraite mieux conduite produit une pension provinciale, plutôt qu’une victoire
+    impériale ; ses budgets et ses exclusions deviennent le moteur du récit.
+  conflit_structurant: Le prestige du fondateur attire les dons, mais l’autonomie de l’école exige
+    de limiter son autorité et de contester le récit qui la finance.
+  motifs:
+  - idee-devenue-institution
+  - homme-providentiel
+  - victoire-empoisonnee
+entites:
+  personnages:
+  - joseph-souham
+  - leonard-veyssiere-sergent-souham
+  - jean-baptiste-leyrat
+  - guillaume-chabrol-pension-souham
+  - pierre-lafarge
+  - petronille-besse
+  - antoine-besse
+  - marguerite-besse
+  - napoleon-bonaparte
+  - gebhard-leberecht-von-blucher
+  organisations:
+  - Pension Souham de Lubersac (institution fictive)
+  - IIIe corps de la Grande Armée

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: pierre-lafarge
+nom: Pierre Lafarge
+fictif: true
+nom_de_tri: Lafarge, Pierre
+qualite: Ancien élève fictif devenu maître adjoint de la pension Souham
+naissance: '1803'
+alias:
+- Lafarge
