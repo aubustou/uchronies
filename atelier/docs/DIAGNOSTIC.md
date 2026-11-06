@@ -269,6 +269,52 @@ attribuer. `contexte_historique` n'a aucune occurrence : ce document n'en
 contient pas, et la frontière avec `evenement_historique` — la seule que ce
 domaine ait dû trancher au-delà du glossaire — reste donc non mesurée.
 
+**Ce que la consigne resserrée change sur le corpus.** Deux passes de plus sur
+179 et 335, domaine 0.2, serveur d'origine — donc comparables aux deux passes du
+vocabulaire provisoire faites sur le même serveur :
+
+| | provisoire 1 | provisoire 2 | glossaire 1 | glossaire 2 |
+|---|---|---|---|---|
+| 179 Varron | 54 | 50 | 30 | 24 |
+| 335 Henri IV | 85 | 115 | 63 | 62 |
+
+Trois résultats, dont un inattendu.
+
+D'abord, **les non-événements ont disparu**. Les trois énoncés que `indetermine`
+recueillait sur 179 — « certaines dysenteries sont vraisemblablement mieux
+limitées », « les grandes épidémies continuent de frapper », « un cellier propre
+peut réduire des pertes » — étaient identiques dans les deux passes du
+vocabulaire provisoire et ne reparaissent dans aucune des deux nouvelles. Ils ne
+sont pas allés dans `manques` : ils ne sont plus relevés du tout, ce que la
+consigne autorise. Sur les 24 événements de la seconde passe, un seul reste
+discutable, et d'une autre nature : une manière d'écrire prêtée à Varron, classée
+`evenement_historique`.
+
+Ensuite, **`contexte_historique` sert**, 2 fois sur 179 et 2 puis 4 fois sur 335,
+et pour l'usage visé : sur 179 il attrape « la République est prise entre les
+arrangements d'Octave, de Marc Antoine et de Lépide », un rappel fait de côté
+pour situer la divergence. La frontière avec `evenement_historique` tient donc
+sur ces deux documents, sans qu'une référence corrigée permette encore de dire
+qu'elle tient juste.
+
+Enfin l'inattendu : **la dispersion entre deux passes s'est effondrée sur 335**,
+de 85 contre 115 — 35 % — à 63 contre 62, soit 1,6 %. Le serveur n'a pas changé ;
+seule la consigne a changé. L'hypothèse la plus simple est qu'une bonne part de
+la variabilité portait sur les énoncés limites, ceux qu'une définition lâche de
+l'événement laissait entrer ou non selon le tirage. Sur 179, en revanche, l'écart
+reste de 20 % (30 contre 24). Deux passes par scénario ne permettent pas d'en
+faire une loi.
+
+Ce qui n'est pas mesuré, et qu'il faut dire : **les comptes ont chuté de moitié**
+et rien ici ne permet de répartir cette chute entre redondance supprimée et faits
+perdus. La comparaison des provenances dit que 85 des 146 passages cités par une
+ancienne passe de 335 ne le sont plus, mais les sondages montrent que le fait est
+souvent porté par un autre événement, ailleurs dans le texte : l'acte de
+franchise de douze ans, cœur de la divergence, est bien là dans les deux
+nouvelles passes, en `evenement_divergence`, là où l'ancienne passe l'énonçait
+deux fois sous deux formes. Trancher demande les références corrigées à la main
+du protocole, qui n'existent pas encore pour ces deux scénarios.
+
 Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement activé, la
 qualité face à une référence sur du texte de corpus, et l'énergie de la machine
 complète.
