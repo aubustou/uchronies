@@ -349,7 +349,7 @@ En 180, l'égalité extérieure de Kush paraît plus solide qu'un siècle aupara
 
 # VI. 120-220 — Ceux qui vivent du traité
 
-## Trois groupes, aucune assemblée nationale
+## Les forces en présence, aucune assemblée nationale
 
 Le fonctionnement du royaume réunit des intérêts qui ne forment jamais des partis au sens moderne.
 Les maisons royales, les desservants des grands sanctuaires, les détenteurs d'étapes et les chefs militaires négocient par parentés, audiences, présents et menaces de retrait.
