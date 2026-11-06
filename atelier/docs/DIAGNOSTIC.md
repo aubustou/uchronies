@@ -209,25 +209,50 @@ rend 1 puis 2 après la correction, dans les deux passes. C'est faible, mais c'e
 cohérent avec le mécanisme — son chapitre I nomme le point de divergence, et le
 segment concerné l'annonce désormais.
 
-**La cause probable de cette variabilité est dans la recette du serveur.** La
-ligne de commande vLLM comporte `--enable-mamba-cache-stochastic-rounding` et
-`--mamba-cache-philox-rounds 5` : un arrondi aléatoire du cache Mamba, auquel
-s'ajoutent un lot variable (`--max-num-seqs 2`) et le décodage spéculatif
-`dflash`. Température 0 et graine 0 ne peuvent rien contre un arrondi tiré au
-hasard. À vérifier en relançant le serveur sans ces options — ce qui demande une
-interruption de service, donc une décision du propriétaire.
+**La cause soupçonnée a été écartée par la mesure.** La ligne de commande vLLM
+comportait `--enable-mamba-cache-stochastic-rounding` et
+`--mamba-cache-philox-rounds 5` — un arrondi aléatoire du cache Mamba —, un lot
+variable (`--max-num-seqs 2`) et le décodage spéculatif `dflash`. Le serveur a
+donc été relancé sans aucune de ces cinq options, `--max-num-seqs` à 1, tout le
+reste identique : douze minutes d'interruption de service, chargement compris,
+le changement de configuration invalidant le cache de compilation.
 
-Tant que ce point n'est pas réglé, le protocole est inapplicable en l'état : ses
-seuils (rappel ≥ 0,85) se compareraient à une mesure dont la dispersion propre
-est du même ordre que les écarts à démontrer. Deux exécutions par variante ne
-suffiront pas ; il faudra soit un serveur déterministe, soit assez de répétitions
-pour publier un intervalle au lieu d'un chiffre.
+| | 179, passe 1 | 179, passe 2 | 335, passe 1 |
+|---|---|---|---|
+| Événements | 44 | 53 | 146 |
+| dont `divergence` | 2 | 2 | 1 |
+| dont `indetermine` | 3 | 3 | 29 |
+| Événements datés | 13 | 13 | 63 |
+| Entités | 47 | 52 | 60 |
+| Temps réel | 624 s | 745 s | 1 605 s |
+
+**La variabilité persiste intacte.** Deux passes strictement identiques —
+température 0, `top_p` 1, graine 0, lot de 1, sans arrondi aléatoire ni
+spéculatif — séparent 44 et 53 événements sur 179, soit 20 % : davantage que les
+8 % que donnait la recette d'origine sur le même scénario. Et le prix est lourd :
+3,2 fois plus lent sur 179, 5,3 fois sur 335 (303 s puis 1 605 s). La quatrième
+passe a été interrompue pour cette raison, le verdict étant acquis dès la
+deuxième ; le conteneur d'origine a été remis en service.
+
+Les suspects qui restent sont structurels et non optionnels :
+`--enable-mamba-shared-prefix-checkpoint`, le cache SSM en `float16`, et surtout
+le cache de préfixes (`--block-size 64`, `--prefix-match-unit 64`), qui fait
+dépendre les sommes partielles d'une requête de ce que le cache contient déjà.
+Aucun ne se retire sans perdre ce qui rend ce modèle utilisable sur cette
+machine.
+
+**Conséquence : le protocole ne peut pas supposer le déterminisme.** Ses seuils
+(rappel ≥ 0,85) se compareraient à une mesure dont la dispersion propre est du
+même ordre que les écarts à démontrer. Il faut donc n passes par condition et un
+intervalle publié au lieu d'un chiffre, avec le nombre de passes fixé d'après la
+dispersion observée ici — ce qui multiplie d'autant le coût de toute comparaison
+de réglages, raisonnement activé ou taille de segment comprise.
 
 **Reproductibilité.** Deux passes identiques (température 0, graine 0) donnent
 les **mêmes six événements**, aux mêmes dates et catégories, mais **8 entités
 dans l'une et 13 dans l'autre**, et 1 616 contre 1 717 jetons en sortie. Le
-serveur n'est donc pas déterministe — lot variable et décodage spéculatif — et
-cette variabilité ne touchait pas, sur ce document d'un seul segment, la partie
+serveur n'est donc pas déterministe — et les mesures ci-dessus écartent le lot
+variable comme le décodage spéculatif — mais cette variabilité ne touchait pas, sur ce document d'un seul segment, la partie
 du résultat qui compte le plus. Les deux scénarios du corpus ci-dessus montrent
 qu'elle atteint les événements dès qu'un document fait dix segments.
 
@@ -268,6 +293,7 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
 2. Confronter ce code au prototype v0.1 et aligner le domaine sur le glossaire.
 3. Le banc du document de démonstration est fait (§ 5) ; reste trois scénarios
    du corpus, avec raisonnement désactivé, moyen et complet, et température 0
-   contre 1.
+   contre 1 — chaque condition demandant plusieurs passes, le serveur n'étant pas
+   déterministe (§ 5).
 4. Constituer les dix références corrigées à la main (voir `PROTOCOLE.md`).
 5. Interface Web locale : consultation, correction et export des résultats.
