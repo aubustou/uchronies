@@ -344,10 +344,15 @@ class TestDelaiDeLAgent(unittest.TestCase):
         self.assertTrue(appel.call_args.kwargs["sans_entree"])
 
     def test_une_interruption_clavier_tue_aussi_l_agent(self) -> None:
-        """L'agent a sa propre session : le SIGINT du terminal ne l'atteint plus."""
+        """L'agent a sa propre session : le SIGINT du terminal ne l'atteint plus.
+
+        `os.name` est fixé, l'isolement n'étant accordé que sous POSIX : sans
+        cela le test vérifierait l'inverse de son intention sous Windows.
+        """
         processus = MagicMock()
         processus.communicate.side_effect = [KeyboardInterrupt, ("", "")]
         with (
+            patch("uchronies.developper.os.name", "posix"),
             patch("uchronies.developper.subprocess.Popen", return_value=processus),
             patch("uchronies.developper.termine_descendance") as mise_a_mort,
             self.assertRaises(KeyboardInterrupt),
@@ -361,6 +366,7 @@ class TestDelaiDeLAgent(unittest.TestCase):
         processus = MagicMock()
         processus.communicate.side_effect = [KeyboardInterrupt, ("", "")]
         with (
+            patch("uchronies.developper.os.name", "posix"),
             patch("uchronies.developper.subprocess.Popen", return_value=processus),
             patch("uchronies.developper.os.killpg", create=True) as signal_groupe,
             self.assertRaises(KeyboardInterrupt),
