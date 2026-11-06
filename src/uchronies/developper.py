@@ -81,24 +81,28 @@ def environnement(racine: Path) -> dict[str, str]:
     return variables
 
 
-def termine_descendance(processus: subprocess.Popen[str]) -> None:
+def termine_descendance(processus: subprocess.Popen[str], *, session_propre: bool) -> None:
     """Tue le processus et ce qu'il a lancé.
 
     La CLI d'un agent enchaîne plusieurs processus : tuer le premier laisserait
-    les suivants écrire dans le dépôt après l'échec de l'étape. Sous POSIX, la
-    commande a sa propre session et le signal vise tout le groupe ; sous
-    Windows, où il n'existe pas de groupe tuable, `taskkill /T` suit
-    l'arborescence que le système connaît. Le repli sur `kill` n'atteint que le
-    premier processus : c'est la limite assumée là où ni l'un ni l'autre n'est
-    disponible.
+    les suivants écrire dans le dépôt après l'échec de l'étape. Sous Windows,
+    où il n'existe pas de groupe tuable, `taskkill /T` suit l'arborescence que
+    le système connaît. Le repli sur `kill` n'atteint que le premier processus :
+    c'est la limite assumée là où ni l'un ni l'autre n'est disponible.
+
+    `session_propre` dit si la commande a été isolée, ce que seul un `delai` lui
+    accorde. Sans cette isolation, son groupe de processus est celui du script
+    appelant : le viser enverrait `SIGKILL` au script lui-même, qui ne
+    nettoierait plus le dépôt, n'annoncerait rien et sortirait en 137 au lieu de
+    130.
     """
-    if hasattr(os, "killpg"):
+    if session_propre and hasattr(os, "killpg"):
         try:
             os.killpg(os.getpgid(processus.pid), signal.SIGKILL)
             return
         except OSError:
             pass
-    elif shutil.which("taskkill"):
+    elif os.name == "nt" and shutil.which("taskkill"):
         arbre = subprocess.run(
             ["taskkill", "/T", "/F", "/PID", str(processus.pid)],
             check=False,
@@ -143,6 +147,9 @@ def commande(
     d'avoir démarré, et le délai s'écoule pour rien.
     """
     flux = subprocess.PIPE if capture_sortie else None
+    # Seule une commande bornée mérite sa propre session : l'isolement sert à
+    # pouvoir tuer sa descendance, et il coûte le chemin du SIGINT du terminal.
+    session_propre = delai is not None and os.name == "posix"
     try:
         processus = subprocess.Popen(
             arguments,
@@ -153,20 +160,20 @@ def commande(
             stdin=subprocess.DEVNULL if sans_entree else None,
             stdout=flux,
             stderr=flux,
-            start_new_session=delai is not None and os.name == "posix",
+            start_new_session=session_propre,
         )
     except OSError as erreur:
         raise ErreurAutomatisation(f"Commande impossible à lancer : {' '.join(arguments)}\n{erreur}") from erreur
     try:
         standard, erreurs = processus.communicate(timeout=delai)
     except subprocess.TimeoutExpired:
-        termine_descendance(processus)
+        termine_descendance(processus, session_propre=session_propre)
         attend_la_mise_a_mort(processus)
         raise ErreurAutomatisation(
             f"Commande interrompue après {delai:.0f} s sans se terminer : {' '.join(arguments)}"
         ) from None
     except KeyboardInterrupt:
-        termine_descendance(processus)
+        termine_descendance(processus, session_propre=session_propre)
         attend_la_mise_a_mort(processus)
         raise
     resultat = subprocess.CompletedProcess(arguments, processus.returncode, standard, erreurs)

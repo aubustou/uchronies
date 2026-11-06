@@ -354,7 +354,21 @@ class TestDelaiDeLAgent(unittest.TestCase):
         ):
             commande(RACINE_DEPOT, ["agent"], delai=60.0)
 
-        mise_a_mort.assert_called_once_with(processus)
+        mise_a_mort.assert_called_once_with(processus, session_propre=True)
+
+    def test_une_interruption_sans_delai_ne_vise_pas_le_groupe_du_script(self) -> None:
+        """`git push`, `ruff` et `pytest` partagent le groupe de processus du script."""
+        processus = MagicMock()
+        processus.communicate.side_effect = [KeyboardInterrupt, ("", "")]
+        with (
+            patch("uchronies.developper.subprocess.Popen", return_value=processus),
+            patch("uchronies.developper.os.killpg", create=True) as signal_groupe,
+            self.assertRaises(KeyboardInterrupt),
+        ):
+            commande(RACINE_DEPOT, ["git", "push"])
+
+        signal_groupe.assert_not_called()
+        processus.kill.assert_called_once()
 
     def test_l_attente_de_la_mise_a_mort_est_bornee(self) -> None:
         """Un survivant qui garde les tubes ouverts ne doit pas retenir l'échec."""
@@ -391,26 +405,66 @@ class TestDelaiDeLAgent(unittest.TestCase):
 
 
 class TestMiseAMortDeLAgent(unittest.TestCase):
+    """`os.killpg` et `os.getpgid` sont absents sous Windows, d'où `create=True`."""
+
     def test_le_signal_vise_tout_le_groupe_de_processus(self) -> None:
         processus = MagicMock(pid=4242)
         with (
-            patch("uchronies.developper.os.getpgid", return_value=4242) as groupe,
-            patch("uchronies.developper.os.killpg") as signal_groupe,
+            patch("uchronies.developper.os.getpgid", create=True, return_value=4242) as groupe,
+            patch("uchronies.developper.os.killpg", create=True) as signal_groupe,
         ):
-            termine_descendance(processus)
+            termine_descendance(processus, session_propre=True)
 
         groupe.assert_called_once_with(4242)
         signal_groupe.assert_called_once()
         processus.kill.assert_not_called()
 
+    def test_sans_session_propre_le_groupe_n_est_jamais_vise(self) -> None:
+        """Ce groupe est celui du script : le viser tuerait l'appelant lui-même."""
+        processus = MagicMock(pid=4242)
+        with patch("uchronies.developper.os.killpg", create=True) as signal_groupe:
+            termine_descendance(processus, session_propre=False)
+
+        signal_groupe.assert_not_called()
+        processus.kill.assert_called_once()
+
     def test_un_groupe_introuvable_retombe_sur_le_seul_processus(self) -> None:
         """Le processus a pu mourir entre l'expiration et sa mise à mort."""
         processus = MagicMock(pid=4242)
         with (
-            patch("uchronies.developper.os.getpgid", side_effect=ProcessLookupError),
-            patch("uchronies.developper.os.killpg"),
+            patch("uchronies.developper.os.getpgid", create=True, side_effect=ProcessLookupError),
+            patch("uchronies.developper.os.killpg", create=True),
         ):
-            termine_descendance(processus)
+            termine_descendance(processus, session_propre=True)
+
+        processus.kill.assert_called_once()
+
+    def test_sous_windows_l_arborescence_passe_par_taskkill(self) -> None:
+        processus = MagicMock(pid=4242)
+        with (
+            patch("uchronies.developper.os.name", "nt"),
+            patch("uchronies.developper.shutil.which", return_value="taskkill.exe"),
+            patch(
+                "uchronies.developper.subprocess.run",
+                return_value=subprocess.CompletedProcess(["taskkill"], 0, "", ""),
+            ) as appel,
+        ):
+            termine_descendance(processus, session_propre=False)
+
+        self.assertEqual(appel.call_args.args[0], ["taskkill", "/T", "/F", "/PID", "4242"])
+        processus.kill.assert_not_called()
+
+    def test_un_taskkill_en_echec_retombe_sur_le_seul_processus(self) -> None:
+        processus = MagicMock(pid=4242)
+        with (
+            patch("uchronies.developper.os.name", "nt"),
+            patch("uchronies.developper.shutil.which", return_value="taskkill.exe"),
+            patch(
+                "uchronies.developper.subprocess.run",
+                return_value=subprocess.CompletedProcess(["taskkill"], 1, "", "introuvable"),
+            ),
+        ):
+            termine_descendance(processus, session_propre=False)
 
         processus.kill.assert_called_once()
 
