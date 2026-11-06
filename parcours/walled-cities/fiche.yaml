@@ -3,8 +3,8 @@ type: miroir
 titre: Paris, villes dans la ville
 question: Comment des projets conçus pour maîtriser ou soulager la ville deviennent-ils des organismes que les pouvoirs publics ne parviennent plus à gouverner ni à défaire ?
 resume: >-
-  Quatorze villes murées franciliennes détournent des formes urbaines
-  radicalement différentes. Treize font naître une ville autonome dans un
+  Quinze villes murées franciliennes détournent des formes urbaines
+  radicalement différentes. Quatorze font naître une ville autonome dans un
   bâtiment, un quartier, un corridor ou une ceinture ; la dernière inverse le
   regard et transforme Paris entier en masse verticale autour de deux forêts
   sanctuarisées. Leur succès, leur utilité ou le compromis qui les fonde peut
@@ -39,3 +39,5 @@ membres:
     role: Au pied de La Défense, l’impasse juridique produit une enclave verticale.
   - scenario: vitry-choisy-orly-walled-city
     role: Le long du T9, la densification dérogatoire devient une agglomération parallèle.
+  - scenario: la-colline-walled-city
+    role: À Saint-Cloud, les contraintes de hauteur, l’autoroute et les bureaux actifs repoussent la densification dans les interstices, face à l’enclave aisée de Montretout.
