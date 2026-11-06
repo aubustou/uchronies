@@ -1,0 +1,11 @@
+schema_version: 1
+slug: angela-merkel
+nom: Angela Merkel
+fictif: false
+nom_de_tri: Merkel, Angela
+qualite: Femme d’État allemande, chancelière fédérale à partir de 2005
+alias:
+- Merkel
+naissance: '1954-07-17'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Angela_Merkel

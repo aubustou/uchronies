@@ -2,16 +2,49 @@ schema_version: 2
 numero: '1113'
 slug: le-non-de-2005-detruit-lunion-europeenne
 titre: Le non de 2005 détruit l’Union européenne
-resume: Après le rejet du traité constitutionnel, Chirac suspend la participation française aux institutions européennes et déclenche une désintégration de l’Union.
+resume: Le 29 mai 2005, Chirac transforme le rejet du traité constitutionnel en suspension institutionnelle
+  française. La crise de confiance conduit au retour du franc, à une union monétaire du Nord et à la liquidation
+  progressive de l’Union européenne.
 date_divergence: '2005-05-29'
 entites:
   personnages:
   - jacques-chirac
+  - jean-pierre-raffarin
+  - dominique-de-villepin
+  - thierry-breton
+  - gerhard-schroder
+  - angela-merkel
+  - jean-claude-trichet
+  - christian-noyer
+  - nicolas-sarkozy
+  - francois-bayrou
+  - segolene-royal
+  - tony-blair
+  - agnes-riehl
+  - gerard-lemaitre
+  - patrick-geslin
+  organisations:
+  - Union européenne
+  - Banque centrale européenne
+  - Banque de France
+  - Union monétaire du Nord
+  - Agence de règlement européen
+  - OTAN
+  - Conseil de l’Europe
 precision_date: jour
 source_idee:
   type: originale
   auteur: ChatGPT
-premisse_complete: Jacques Chirac refuse de considérer le référendum comme un simple rejet du traité constitutionnel. Il annonce que la France suspend sa participation aux institutions européennes jusqu’à la renégociation complète des traités. L’euro s’effondre, l’Allemagne forme une union monétaire du Nord et l’Europe se fragmente en blocs rivaux moins de quinze ans après la chute de l’URSS.
+premisse_complete: À l’Élysée, le 29 mai 2005, Jacques Chirac décide de suspendre la participation gouvernementale
+  française aux institutions européennes pour imposer une renégociation générale des traités. L’incertitude
+  sur les engagements français provoque des sorties de capitaux, des contrôles financiers et une crise
+  bancaire que les liquidités de la BCE ne suffisent pas à résoudre. Après une révision constitutionnelle,
+  la France rétablit le franc en mai 2006. Angela Merkel choisit une union monétaire resserrée avec les
+  Pays-Bas, l’Autriche et la Finlande, tandis que Paris négocie un cadre commercial méditerranéen. La
+  fragmentation effective de décembre 2006 devient une liquidation institutionnelle jusqu’en 2008. Nicolas
+  Sarkozy, puis François Bayrou, reconstruisent des accords de circulation et de paiement sans restaurer
+  l’Union ni l’euro. Au 29 mai 2015, la France dispose d’instruments monétaires nationaux, mais subit
+  une confiance dégradée, des inégalités accrues et des interdépendances plus coûteuses.
 publication:
   format: scenario
   statut: publie
@@ -20,6 +53,31 @@ publication:
 classement:
   classe: XI
   periode: La France des années 2000
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - economique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - pessimiste
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Palais de l’Élysée, Paris, France
+  latitude: 48.8706
+  longitude: 2.3169
+editorial:
+  question_centrale: Que vaut une souveraineté monétaire retrouvée lorsque disparaît la confiance qui
+    rendait les échanges ordinaires ?
+  singularite: Une rupture présidentielle devient une séparation comptable et juridique, suivie à travers
+    les banques, une usine d’emballages et un élevage laitier jusqu’aux accords de reconstruction de 2013.
+  conflit_structurant: L’autorité présidentielle revendiquant le mandat populaire se heurte aux droits
+    acquis, aux créanciers et aux interdépendances que les frontières monétaires ne suppriment pas.
+  motifs:
+  - empire-des-flux
+  - la-reussite-comme-catastrophe
+  - victoire-empoisonnee

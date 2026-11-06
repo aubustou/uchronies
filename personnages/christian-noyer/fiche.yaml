@@ -1,0 +1,11 @@
+schema_version: 1
+slug: christian-noyer
+nom: Christian Noyer
+fictif: false
+nom_de_tri: Noyer, Christian
+qualite: Haut fonctionnaire français, gouverneur de la Banque de France en 2005
+alias:
+- Noyer
+naissance: '1950-10-06'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Christian_Noyer

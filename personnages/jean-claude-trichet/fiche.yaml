@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jean-claude-trichet
+nom: Jean-Claude Trichet
+fictif: false
+nom_de_tri: Trichet, Jean-Claude
+qualite: Haut fonctionnaire français, président de la Banque centrale européenne en
+  2005
+alias:
+- Trichet
+naissance: '1942-12-20'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Claude_Trichet
