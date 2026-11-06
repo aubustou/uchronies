@@ -8,7 +8,7 @@ Date : 6 novembre 2026. Ce document sépare strictement **ce qui a été vérifi
 | Élément | Situation | Étape bloquante |
 |---|---|---|
 | `atelier_uchronies_spark_v0.1.zip` | Absent de la session. | Déposer l'archive (dans le dépôt ou en pièce jointe). Le code d'ici devra être confronté au prototype : reprendre ce qui y fonctionne, ne pas dupliquer. |
-| `Glossaire_Uchronies_v0.1.pdf` | Absent. | Le déposer ; aligner ensuite `domaines/uchronies.toml` sur son vocabulaire. |
+| `Glossaire_Uchronies_v0.1.pdf` | Déposé le 6 novembre 2026. | `domaines/uchronies.toml` suit sa section 4 depuis la version 0.2 du domaine. |
 | Licence OpenMDW-1.1 | Texte non consulté (site injoignable depuis la session). | La lire avant tout usage autre que personnel, en particulier ses obligations de redistribution et d'usage. |
 
 Le Spark, lui, a été audité depuis : l'audit et les mesures réelles sont au
@@ -256,6 +256,19 @@ variable comme le décodage spéculatif — mais cette variabilité ne touchait 
 du résultat qui compte le plus. Les deux scénarios du corpus ci-dessus montrent
 qu'elle atteint les événements dès qu'un document fait dix segments.
 
+**Vocabulaire du glossaire.** Le domaine 0.2, aligné sur la section 4 du
+glossaire, a été passé au banc sur le document de démonstration : mêmes mesures
+qu'avec le vocabulaire provisoire — rappel 0,75, précision 1,0, catégories 1,0,
+dates 1,0 — et les six événements retenus portent les noms du glossaire, les deux
+repères d'avant la divergence étant classés `evenement_historique` comme dans la
+référence. Les deux types d'entité nouveaux ont servi : `etat` pour la Prusse, à
+juste titre, et `oeuvre` pour « la paix de Tours », à tort — un traité est une
+institution. La définition a été resserrée en conséquence et la confusion n'est
+pas revenue à la passe suivante, ce qu'une passe par condition ne suffit pas à
+attribuer. `contexte_historique` n'a aucune occurrence : ce document n'en
+contient pas, et la frontière avec `evenement_historique` — la seule que ce
+domaine ait dû trancher au-delà du glossaire — reste donc non mesurée.
+
 Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement activé, la
 qualité face à une référence sur du texte de corpus, et l'énergie de la machine
 complète.
@@ -290,7 +303,9 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
 
 1. ~~Sur le Spark : audit, démarrage de la recette vLLM, `atelier sonder`.~~
    Fait le 6 novembre 2026 (§ 5).
-2. Confronter ce code au prototype v0.1 et aligner le domaine sur le glossaire.
+2. ~~Aligner le domaine sur le glossaire.~~ Fait le 6 novembre 2026 : le
+   domaine 0.2 suit la section 4 du glossaire. Reste à confronter ce code au
+   prototype v0.1.
 3. Le banc du document de démonstration est fait (§ 5) ; reste trois scénarios
    du corpus, avec raisonnement désactivé, moyen et complet, et température 0
    contre 1 — chaque condition demandant plusieurs passes, le serveur n'étant pas

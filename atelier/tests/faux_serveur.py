@@ -81,7 +81,7 @@ REGLES = [
     (
         "arrête l'avance des Prussiens",
         evenement(
-            "historique_reel",
+            "evenement_historique",
             "Valmy arrête l'avance prussienne",
             "l'armée de Kellermann et de Dumouriez arrête l'avance des Prussiens",
             "1792-09-20",
@@ -90,12 +90,12 @@ REGLES = [
     ),
     (
         "Convention nationale abolit",
-        evenement("historique_reel", "Abolition de la royauté", "la Convention nationale abolit la royauté", None),
+        evenement("evenement_historique", "Abolition de la royauté", "la Convention nationale abolit la royauté", None),
     ),
     (
         "ordonne la retraite vers",
         evenement(
-            "divergence",
+            "evenement_divergence",
             "Kellermann ordonne la retraite à Valmy",
             # Casse différente et emphase absente : retrouvée après normalisation seulement.
             "KELLERMANN ordonne  la retraite vers Sainte-Menehould",
@@ -106,7 +106,7 @@ REGLES = [
     (
         "réunie en hâte",
         evenement(
-            "uchronique",
+            "evenement_uchronique",
             "La Convention abolit la royauté sous la menace",
             "La Convention, réunie en hâte, abolit malgré tout la royauté",
             None,
@@ -115,12 +115,14 @@ REGLES = [
     ),
     (
         "réunie en hâte",  # doublon du même passage, à fusionner
-        evenement("uchronique", "Abolition de la royauté malgré la défaite", "abolit malgré tout la royauté", None),
+        evenement(
+            "evenement_uchronique", "Abolition de la royauté malgré la défaite", "abolit malgré tout la royauté", None
+        ),
     ),
     (
         "quitte Paris pour Tours",
         evenement(
-            "uchronique",
+            "evenement_uchronique",
             "Le gouvernement se replie à Tours",
             "le gouvernement révolutionnaire quitte Paris pour Tours",
             None,
@@ -130,12 +132,12 @@ REGLES = [
     ),
     (
         "quitte Paris pour Tours",  # hallucination : citation absente du texte
-        evenement("uchronique", "Danton est guillotiné à Tours", "Danton est guillotiné à Tours", "1793"),
+        evenement("evenement_uchronique", "Danton est guillotiné à Tours", "Danton est guillotiné à Tours", "1793"),
     ),
     (
         "paix de Tours",
         evenement(
-            "uchronique",
+            "evenement_uchronique",
             "Paix de Tours",
             "la paix de Tours reconnaît à la Prusse la rive gauche du Rhin",
             "1794",
@@ -144,7 +146,7 @@ REGLES = [
     ),
     (
         "jugé puis acquitté",  # date inventée : 1795 n'est pas dans le texte
-        evenement("uchronique", "Procès de Kellermann", "est jugé puis acquitté", "1795", ["Kellermann"]),
+        evenement("evenement_uchronique", "Procès de Kellermann", "est jugé puis acquitté", "1795", ["Kellermann"]),
     ),
 ]
 
@@ -161,9 +163,9 @@ def faux_modele(echecs_initiaux: int = 1) -> Callable[[dict], str]:
         evenements = [e for declencheur, e in REGLES if declencheur in extrait]
         entites = []
         if "Brunswick" in extrait:
-            entites.append({"type": "personne", "nom": "Brunswick", "citation": "Brunswick, prudent"})
+            entites.append({"type": "personnage", "nom": "Brunswick", "citation": "Brunswick, prudent"})
         if "Kellermann" in extrait:
-            entites.append({"type": "personne", "nom": "Kellermann", "citation": "Kellermann"})
+            entites.append({"type": "personnage", "nom": "Kellermann", "citation": "Kellermann"})
         manques = ["Nombre de députés partis à Tours inconnu."] if "archives" in extrait else []
         return "```json\n" + json.dumps({"evenements": evenements, "entites": entites, "manques": manques}) + "\n```"
 

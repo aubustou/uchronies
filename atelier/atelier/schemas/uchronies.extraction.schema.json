@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Extraction d'un segment — domaine uchronies 0.1-provisoire",
+  "title": "Extraction d'un segment — domaine uchronies 0.2",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -25,10 +25,10 @@
         "properties": {
           "categorie": {
             "enum": [
-              "historique_reel",
-              "divergence",
-              "uchronique",
-              "indetermine"
+              "evenement_historique",
+              "contexte_historique",
+              "evenement_divergence",
+              "evenement_uchronique"
             ]
           },
           "description": {
@@ -99,10 +99,14 @@
         "properties": {
           "type": {
             "enum": [
-              "personne",
-              "lieu",
+              "personnage",
+              "organisation",
               "institution",
-              "organisation"
+              "lieu",
+              "etat",
+              "peuple",
+              "oeuvre",
+              "technologie"
             ]
           },
           "nom": {

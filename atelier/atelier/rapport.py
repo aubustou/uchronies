@@ -57,7 +57,8 @@ def rapport_markdown(resultat: dict, mesures: Mesures) -> str:
             "la frise ci-dessus suit les dates, pas le texte.",
         ]
 
-    a_decider = [e for e in evenements.values() if e["alertes"] or e["categorie"] == "indetermine" or e["incertitude"]]
+    # Aucune catégorie en dur ici : un doute du modèle se déclare dans `incertitude`.
+    a_decider = [e for e in evenements.values() if e["alertes"] or e["incertitude"]]
     lignes += ["", "## À examiner par un humain", ""]
     if not a_decider:
         lignes.append("- Rien à signaler.")

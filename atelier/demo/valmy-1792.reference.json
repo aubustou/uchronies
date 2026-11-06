@@ -3,42 +3,42 @@
   "evenements": [
     {
       "citation": "l'armée de Kellermann et de Dumouriez arrête l'avance des Prussiens",
-      "categorie": "historique_reel",
+      "categorie": "evenement_historique",
       "date_iso": "1792-09-20"
     },
     {
       "citation": "la Convention nationale abolit la royauté",
-      "categorie": "historique_reel",
+      "categorie": "evenement_historique",
       "date_iso": null
     },
     {
       "citation": "Kellermann ordonne la retraite vers Sainte-Menehould",
-      "categorie": "divergence",
+      "categorie": "evenement_divergence",
       "date_iso": "1792-09-20"
     },
     {
       "citation": "Brunswick, prudent, ne poursuit pas avant le surlendemain",
-      "categorie": "uchronique",
+      "categorie": "evenement_uchronique",
       "date_iso": null
     },
     {
       "citation": "La Convention, réunie en hâte, abolit malgré tout la royauté",
-      "categorie": "uchronique",
+      "categorie": "evenement_uchronique",
       "date_iso": null
     },
     {
       "citation": "le gouvernement révolutionnaire quitte Paris pour Tours",
-      "categorie": "uchronique",
+      "categorie": "evenement_uchronique",
       "date_iso": null
     },
     {
       "citation": "la paix de Tours reconnaît à la Prusse la rive gauche du Rhin",
-      "categorie": "uchronique",
+      "categorie": "evenement_uchronique",
       "date_iso": "1794"
     },
     {
       "citation": "est jugé puis acquitté",
-      "categorie": "uchronique",
+      "categorie": "evenement_uchronique",
       "date_iso": null
     }
   ]

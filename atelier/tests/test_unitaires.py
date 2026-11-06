@@ -106,6 +106,13 @@ def test_schemas_exportes_a_jour(domaine):
         assert json.loads(fichier.read_text(encoding="utf-8")) == schema
 
 
+def test_la_reference_de_demonstration_parle_le_vocabulaire_du_domaine(domaine):
+    """Un renommage de catégorie qui oublierait la référence ferait mentir le banc."""
+    reference = json.loads(DEMO.with_name("valmy-1792.reference.json").read_text(encoding="utf-8"))
+    categories = {e["categorie"] for e in reference["evenements"]}
+    assert categories <= set(domaine.categories), categories - set(domaine.categories)
+
+
 def test_lit_json_tolere_cloture_de_code():
     assert lit_json('```json\n{"a": 1}\n```') == {"a": 1}
     with pytest.raises(ValueError):
@@ -144,10 +151,10 @@ def _ev(categorie, description, debut, iso=None):
 def test_fusion_des_doublons_et_signalement_des_contradictions():
     mesures = Mesures()
     evenements = [
-        _ev("uchronique", "Paix de Tours signée avec la Prusse", 100, "1794"),
-        _ev("uchronique", "Signature de la paix de Tours avec la Prusse", 500, "1794"),
-        _ev("uchronique", "Paix de Tours signée avec la Prusse", 900, "1796"),
-        _ev("divergence", "Retraite de Kellermann", 50, "1792"),
+        _ev("evenement_uchronique", "Paix de Tours signée avec la Prusse", 100, "1794"),
+        _ev("evenement_uchronique", "Signature de la paix de Tours avec la Prusse", 500, "1794"),
+        _ev("evenement_uchronique", "Paix de Tours signée avec la Prusse", 900, "1796"),
+        _ev("evenement_divergence", "Retraite de Kellermann", 50, "1792"),
     ]
     resultat = Atelier.fusionne(evenements, mesures)
     assert mesures.doublons_fusionnes == 1
@@ -160,9 +167,9 @@ def test_fusion_des_doublons_et_signalement_des_contradictions():
 def test_chronologie_distingue_ordre_historique_et_narratif():
     evenements = Atelier.fusionne(
         [
-            _ev("uchronique", "B tardif", 10, "1800"),
-            _ev("historique_reel", "A ancien", 20, "1700"),
-            _ev("uchronique", "C", 30),
+            _ev("evenement_uchronique", "B tardif", 10, "1800"),
+            _ev("evenement_historique", "A ancien", 20, "1700"),
+            _ev("evenement_uchronique", "C", 30),
         ],
         Mesures(),
     )

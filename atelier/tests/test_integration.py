@@ -54,7 +54,7 @@ def test_pipeline_complet(tmp_path):
 
     assert mesures.doublons_fusionnes == 1  # deux extractions du même passage
 
-    divergence = next(e for e in resultat["evenements"] if e["categorie"] == "divergence")
+    divergence = next(e for e in resultat["evenements"] if e["categorie"] == "evenement_divergence")
     assert divergence["provenances"][0]["correspondance"] == "normalisee"
     texte = DEMO.read_text(encoding="utf-8")
     for e in resultat["evenements"]:  # chaque provenance pointe vers le texte d'origine

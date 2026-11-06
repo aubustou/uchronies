@@ -2,7 +2,7 @@
 
 Une référence est un fichier `<document>.reference.json`, corrigé à la main :
 
-    {"evenements": [{"citation": "...", "categorie": "divergence", "date_iso": "1940-06"}]}
+    {"evenements": [{"citation": "...", "categorie": "evenement_divergence", "date_iso": "1940-06"}]}
 
 Un événement extrait correspond à un événement de référence lorsque leurs
 passages se chevauchent dans le document. On en tire rappel, précision,

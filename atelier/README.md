@@ -100,10 +100,14 @@ des paramètres du modèle.
 ## Domaines
 
 Le moteur ne connaît aucune catégorie en dur. `atelier/domaines/uchronies.toml`
-déclare catégories, types d'entités et consigne. **Ses catégories sont
-provisoires** : elles devront être alignées sur `Glossaire_Uchronies_v0.1.pdf`.
-Les catégories de recherche du glossaire (attracteurs, caustiques historiques)
-ne sont volontairement pas extraites.
+déclare catégories, types d'entités et consigne. Son vocabulaire est celui de la
+section 4 du `Glossaire_Uchronies_v0.1.pdf`, la seule marquée [OPÉRATIONNEL] :
+quatre catégories d'événement (`evenement_historique`, `contexte_historique`,
+`evenement_divergence`, `evenement_uchronique`) et huit types d'entité. Les
+niveaux [PROVISOIRE] et [RECHERCHE] du glossaire — attracteurs, caustiques
+historiques, centralités, personnages transversaux — ne sont volontairement pas
+extraits : ils demandent la comparaison de plusieurs branches, qu'un document
+seul ne permet pas.
 
 ## Organisation
 
