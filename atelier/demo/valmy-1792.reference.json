@@ -1,0 +1,45 @@
+{
+  "note": "Référence corrigée à la main pour la démonstration : événements attendus, catégorie et date attestée. Les dates relatives (« le lendemain », « le surlendemain ») restent null, conformément à la consigne : l'atelier ne calcule pas de date que le texte n'écrit pas.",
+  "evenements": [
+    {
+      "citation": "l'armée de Kellermann et de Dumouriez arrête l'avance des Prussiens",
+      "categorie": "historique_reel",
+      "date_iso": "1792-09-20"
+    },
+    {
+      "citation": "la Convention nationale abolit la royauté",
+      "categorie": "historique_reel",
+      "date_iso": null
+    },
+    {
+      "citation": "Kellermann ordonne la retraite vers Sainte-Menehould",
+      "categorie": "divergence",
+      "date_iso": "1792-09-20"
+    },
+    {
+      "citation": "Brunswick, prudent, ne poursuit pas avant le surlendemain",
+      "categorie": "uchronique",
+      "date_iso": null
+    },
+    {
+      "citation": "La Convention, réunie en hâte, abolit malgré tout la royauté",
+      "categorie": "uchronique",
+      "date_iso": null
+    },
+    {
+      "citation": "le gouvernement révolutionnaire quitte Paris pour Tours",
+      "categorie": "uchronique",
+      "date_iso": null
+    },
+    {
+      "citation": "la paix de Tours reconnaît à la Prusse la rive gauche du Rhin",
+      "categorie": "uchronique",
+      "date_iso": "1794"
+    },
+    {
+      "citation": "est jugé puis acquitté",
+      "categorie": "uchronique",
+      "date_iso": null
+    }
+  ]
+}

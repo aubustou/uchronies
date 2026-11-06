@@ -1,0 +1,106 @@
+# Protocole d'évaluation — l'atelier rend-il une personne autonome ?
+
+## Hypothèse à mettre à l'épreuve
+
+> Une IA locale, performante et contrôlable permet-elle à une personne qualifiée
+> de réaliser seule un travail intellectuel qui demandait auparavant une
+> organisation ?
+
+Le protocole doit pouvoir **réfuter** cette hypothèse. Il mesure séparément
+quatre grandeurs qu'il ne faut pas confondre :
+
+| Grandeur | Question | Mesure |
+|---|---|---|
+| Vitesse | Combien de temps pour obtenir un résultat ? | Temps machine et temps humain |
+| Qualité | Le résultat est-il juste et complet ? | Rappel, précision, exactitude par rapport à une référence |
+| Productivité | Combien de résultats acceptables par heure humaine ? | Éléments acceptés / heures humaines totales |
+| Rentabilité | Le coût complet est-il inférieur à celui de l'alternative ? | Coût par résultat accepté, matériel amorti compris |
+
+Un atelier rapide et faux échoue. Un atelier juste mais qui exige autant de
+relecture que de faire le travail à la main échoue aussi.
+
+## Tâche évaluée
+
+Extraction descriptive d'un scénario : événements (réels, de divergence,
+uchroniques) avec leur date attestée, entités, chronologie, informations
+absentes. C'est la tâche du pipeline actuel.
+
+## Échantillon : dix scénarios fixés à l'avance
+
+Le tirage se fait avant toute exécution, par numéro, et il est consigné ici. Il
+couvre les difficultés suivantes : longueur (de 160 à 1 700 lignes dans le
+corpus actuel), époque (de l'Antiquité au XXIᵉ siècle), densité de dates,
+retours en arrière narratifs, paranormal (classe XV), anticipation (classe XVI)
+et scénario composite (classe XIV). Proposition, longueurs mesurées le
+6 novembre 2026 : 179 (161 lignes), 210 (611), 335 (703), 830 (653), 705
+(1 032), 1109 (840), 1201 (1 201), 1412 (composite), 1519 (759, paranormal),
+1604 (1 692, anticipation). **La liste est à valider par le propriétaire avant
+la constitution des références.**
+
+## Références corrigées à la main
+
+Pour chaque scénario, un fichier `<scénario>.reference.json`, au format de
+`demo/valmy-1792.reference.json` :
+
+1. Une première passe de l'atelier propose une ébauche. On le note, car cela
+   introduit un biais d'ancrage.
+2. Un relecteur humain corrige, ajoute et supprime en relisant le texte
+   intégral. Il chronomètre son temps.
+3. Sur deux scénarios, un second relecteur refait le travail sans voir
+   l'ébauche, pour mesurer l'accord entre humains. C'est le plafond de qualité
+   atteignable : on ne peut pas exiger de la machine mieux que l'accord entre
+   deux humains.
+
+## Méthode humaine de comparaison, définie à l'avance
+
+Un relecteur qualifié, sans IA, produit la même extraction pour trois des dix
+scénarios, avec le même format et les mêmes règles. On mesure son temps et on
+juge sa qualité par rapport aux références.
+
+## Mesures par tâche
+
+| Mesure | Source | Statut |
+|---|---|---|
+| Temps machine | `banc.json` : `duree_totale_s`, `duree_machine_s` | Automatique |
+| Jetons en entrée et en sortie | `banc.json` | Automatique |
+| Mémoire GPU, puissance GPU | `banc.json` → `gpu` (nvidia-smi, chaque seconde) | Automatique **si** lisible sur le GB10 ; sinon `null` |
+| Énergie de la machine entière | Wattmètre à la prise, relevé avant et après | Manuel ; sans wattmètre, non mesurée (jamais estimée) |
+| Temps d'intervention humaine | Chronomètre du relecteur, par scénario et par étape (relecture, corrections) | Manuel, à saisir dans `humain.csv` |
+| Erreurs détectées | Rejets et alertes du rapport, plus les erreurs trouvées par le relecteur | Mixte |
+| Corrections nécessaires | Écart entre `resultat.json` et la référence | Automatique (comparaison) |
+| Pourcentage accepté | Éléments conservés tels quels par le relecteur / éléments proposés | Mixte |
+| Coûts | Prix du Spark amorti sur trois ans, électricité au tarif réel, temps humain au taux horaire choisi | Calcul explicite, hypothèses écrites |
+| Compétences restées indispensables | Notes du relecteur : ce que la machine n'a pas su faire | Qualitatif |
+
+Gabarit `humain.csv` :
+
+```text
+scenario,relecteur,etape,debut,fin,minutes,elements_corriges,elements_ajoutes,elements_supprimes,remarques
+```
+
+## Variantes comparées
+
+1. Nemotron local, raisonnement désactivé, température 0.
+2. Nemotron local, raisonnement moyen, puis complet.
+3. Méthode humaine seule (trois scénarios).
+4. Facultatif, et **seulement si le propriétaire l'autorise explicitement** pour
+   des documents donnés : un service d'IA distant, avec la même consigne.
+
+Chaque variante est lancée deux fois, pour mesurer sa propre variabilité.
+
+## Critères de décision, fixés avant les résultats
+
+- **Qualité suffisante** : rappel ≥ 0,85 et précision ≥ 0,90 sur les
+  événements, et dates exactes ≥ 0,95, ou bien un écart à l'accord humain de
+  moins de 5 points.
+- **Gain de productivité** : temps humain total avec l'atelier (relecture et
+  correction comprises) ≤ 50 % du temps de la méthode humaine seule, à qualité
+  égale.
+- Si l'un des deux critères échoue, l'hypothèse n'est **pas** confirmée pour
+  cette tâche. On publie le résultat tel qu'il est.
+
+## Ce que ce protocole ne mesure pas
+
+La valeur des tâches créatives (écrire un scénario), la courbe d'apprentissage
+du propriétaire, le coût de maintenance logicielle sur la durée. Ces points
+demanderont leurs propres protocoles.

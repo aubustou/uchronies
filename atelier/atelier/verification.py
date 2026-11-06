@@ -1,0 +1,124 @@
+"""Vérifications déterministes : rien de ce que le modèle affirme n'est cru sur parole.
+
+- Une citation doit se retrouver dans le segment ; sinon l'élément est rejeté.
+- Une date doit être attestée par le texte ; sinon elle est retirée.
+- Une entité rattachée à un événement doit être nommée dans le segment.
+- Les doublons se fusionnent ; les contradictions se signalent sans arbitrer.
+"""
+
+from __future__ import annotations
+
+import re
+import unicodedata
+
+EQUIVALENCES = str.maketrans(
+    {
+        "’": "'",
+        "‘": "'",
+        "ʼ": "'",
+        "«": '"',
+        "»": '"',
+        "“": '"',
+        "”": '"',
+        "–": "-",
+        "—": "-",
+        " ": " ",
+        " ": " ",
+        "…": "...",
+    }
+)
+IGNORES = set("*_`")
+
+
+def _forme(texte: str) -> tuple[str, list[int]]:
+    """Texte réduit (casse, guillemets, espaces, emphase) et, pour chaque
+    caractère réduit, sa position dans le texte d'origine."""
+    reduit: list[str] = []
+    positions: list[int] = []
+    espace = False
+    for i, caractere in enumerate(texte):
+        if caractere in IGNORES:
+            continue
+        for c in unicodedata.normalize("NFC", caractere).translate(EQUIVALENCES).lower():
+            if c.isspace():
+                if espace or not reduit:
+                    continue
+                espace, c = True, " "
+            else:
+                espace = False
+            reduit.append(c)
+            positions.append(i)
+    return "".join(reduit), positions
+
+
+def localise(citation: str, texte: str) -> tuple[int, int, str] | None:
+    """Position (début, fin, mode) d'une citation dans le texte, ou None.
+
+    `exacte` : sous-chaîne littérale. `normalisee` : retrouvée en ignorant la
+    casse, les variantes typographiques, l'emphase Markdown et les espaces.
+    """
+    citation = citation.strip()
+    if not citation:
+        return None
+    debut = texte.find(citation)
+    if debut >= 0:
+        return debut, debut + len(citation), "exacte"
+    cible, _ = _forme(citation)
+    reduit, positions = _forme(texte)
+    cible = cible.strip()
+    trouve = reduit.find(cible) if cible else -1
+    if trouve < 0:
+        return None
+    return positions[trouve], positions[trouve + len(cible) - 1] + 1, "normalisee"
+
+
+def contient(texte: str, fragment: str) -> bool:
+    return localise(fragment, texte) is not None
+
+
+def precision_de(iso: str) -> str:
+    profondeur = iso.lstrip("-").count("-")
+    return ("annee", "mois", "jour")[profondeur]
+
+
+def annee(iso: str) -> int:
+    signe = -1 if iso.startswith("-") else 1
+    return signe * int(iso.lstrip("-").split("-")[0])
+
+
+def date_attestee(date: dict, texte: str) -> bool:
+    """Une date ISO est attestée si son année figure dans le segment
+    (en chiffres), ou si sa formulation `texte` y figure telle quelle."""
+    iso = date.get("iso")
+    if not iso:
+        return True
+    if date.get("texte") and contient(texte, date["texte"]):
+        valeur = abs(annee(iso))
+        return str(valeur) in date["texte"] or re.search(rf"\b{valeur}\b", texte) is not None
+    return re.search(rf"\b{abs(annee(iso))}\b", texte) is not None
+
+
+def cle_tri(iso: str) -> tuple[int, int, int]:
+    morceaux = iso.lstrip("-").split("-")
+    mois = int(morceaux[1]) if len(morceaux) > 1 else 0
+    jour = int(morceaux[2]) if len(morceaux) > 2 else 0
+    return annee(iso), mois, jour
+
+
+MOTS_VIDES = set(
+    "le la les l un une des de du d et à au aux en dans par pour sur avec sans que qui ne pas se sa son ses il elle est".split()
+)
+
+
+def mots(texte: str) -> set[str]:
+    reduit, _ = _forme(texte)
+    return {m for m in re.findall(r"\w+", reduit) if m not in MOTS_VIDES and len(m) > 2}
+
+
+def similarite(a: str, b: str) -> float:
+    ma, mb = mots(a), mots(b)
+    return len(ma & mb) / len(ma | mb) if ma and mb else 0.0
+
+
+def chevauche(p: dict, q: dict) -> bool:
+    return p["debut"] < q["fin"] and q["debut"] < p["fin"]

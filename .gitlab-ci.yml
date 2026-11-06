@@ -26,6 +26,17 @@ tests:
   script:
     - python -m pytest
 
+atelier:
+  stage: verify
+  # L'atelier d'extraction est un paquet distinct, avec ses propres dépendances.
+  before_script:
+    - python -m pip install --disable-pip-version-check -e "atelier[pdf,dev]"
+  script:
+    - cd atelier && python -m pytest
+  rules:
+    - changes:
+        - atelier/**/*
+
 verify-fiches:
   stage: verify
   script:

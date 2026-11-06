@@ -1,0 +1,191 @@
+"""Tests unitaires des briques déterministes : aucune ne dépend du modèle."""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import pytest
+from atelier.client import Client, ErreurServeur, hote_autorise
+from atelier.config import ConfigModele, charge_config
+from atelier.documents import Document, charge_document, segmente
+from atelier.domaine import charge_domaine
+from atelier.extraction import Atelier, Mesures, lit_json
+from atelier.schemas import DOSSIER_SCHEMAS, erreurs, schema_extraction, schema_resultat
+from atelier.verification import date_attestee, localise, precision_de
+
+DEMO = Path(__file__).resolve().parents[1] / "demo" / "valmy-1792.md"
+
+
+@pytest.fixture
+def domaine():
+    return charge_domaine("uchronies")
+
+
+def test_segments_couvrent_le_texte_avec_positions_exactes():
+    document = charge_document(DEMO)
+    segments = segmente(document, maximum=300)
+    assert len(segments) > 2
+    for s in segments:
+        assert document.texte[s.debut : s.fin] == s.texte
+        assert len(s.texte) <= 300
+    assert [s.index for s in segments] == list(range(len(segments)))
+    # Les segments se suivent sans se chevaucher.
+    assert all(a.fin <= b.debut for a, b in zip(segments, segments[1:], strict=False))
+    assert segments[-1].titre == "Les conséquences"
+
+
+def test_segmentation_deterministe_et_coupe_des_paragraphes_trop_longs():
+    texte = "# T\n\n" + "Une phrase assez longue pour remplir. " * 100
+    document = Document(Path("x.md"), "0" * 64, texte)
+    premiers, seconds = segmente(document, 500), segmente(document, 500)
+    assert premiers == seconds
+    assert all(len(s.texte) <= 500 for s in premiers)
+    assert "".join(s.texte for s in premiers).replace("\n", "") in texte.replace("\n", "")
+
+
+def test_localise_exacte_puis_normalisee():
+    texte = "Le *20 septembre*, l’armée  arrête l'avance."
+    assert localise("l’armée", texte)[2] == "exacte"
+    debut, fin, mode = localise("20 SEPTEMBRE, l'armée arrête", texte)
+    assert mode == "normalisee"
+    assert texte[debut:fin] == "20 septembre*, l’armée  arrête"
+    assert localise("Danton", texte) is None
+
+
+def test_dates_attestees_et_precision():
+    segment = "En 1794, la paix de Tours est signée."
+    assert date_attestee({"texte": "En 1794", "iso": "1794", "precision": "annee"}, segment)
+    assert not date_attestee({"texte": None, "iso": "1795", "precision": "annee"}, segment)
+    assert date_attestee({"texte": None, "iso": None, "precision": "inconnue"}, segment)
+    assert [precision_de(d) for d in ("1792", "1792-09", "1792-09-20", "-0052")] == ["annee", "mois", "jour", "annee"]
+
+
+def test_schema_extraction_refuse_categorie_inconnue_et_champ_en_trop(domaine):
+    schema = schema_extraction(domaine)
+    valide = {"evenements": [], "entites": [], "manques": []}
+    assert erreurs(schema, valide) == []
+    evenement = {
+        "categorie": "attracteur",
+        "description": "x",
+        "date": {"texte": None, "iso": "1792-13", "precision": "mois"},
+        "citation": "abc",
+        "entites": [],
+        "incertitude": None,
+        "cause": "inventée",
+    }
+    messages = " ".join(erreurs(schema, {**valide, "evenements": [evenement]}))
+    assert "attracteur" in messages and "1792-13" in messages and "cause" in messages
+
+
+def test_schemas_exportes_a_jour(domaine):
+    """Les schémas versionnés doivent correspondre au domaine : sinon, `atelier schemas`."""
+    for nom, schema in (("extraction", schema_extraction(domaine)), ("resultat", schema_resultat(domaine))):
+        fichier = DOSSIER_SCHEMAS / f"uchronies.{nom}.schema.json"
+        assert json.loads(fichier.read_text(encoding="utf-8")) == schema
+
+
+def test_lit_json_tolere_cloture_de_code():
+    assert lit_json('```json\n{"a": 1}\n```') == {"a": 1}
+    with pytest.raises(ValueError):
+        lit_json("pas de json")
+
+
+def test_souverainete_refuse_un_serveur_distant():
+    assert hote_autorise("http://127.0.0.1:8000/v1", [])
+    assert hote_autorise("http://192.168.1.20:8000/v1", [])
+    assert hote_autorise("http://spark.local:8000/v1", ["spark.local"])
+    assert not hote_autorise("https://api.example.com/v1", [])
+    with pytest.raises(ErreurServeur):
+        Client(ConfigModele(url="https://api.example.com/v1"))
+
+
+def test_config_refuse_une_cle_dans_le_fichier(tmp_path):
+    fichier = tmp_path / "atelier.toml"
+    fichier.write_text('[modele]\ncle = "secret"\n')
+    with pytest.raises(ValueError):
+        charge_config(fichier)
+
+
+def _ev(categorie, description, debut, iso=None):
+    return {
+        "categorie": categorie,
+        "description": description,
+        "date": {"texte": None, "iso": iso, "precision": precision_de(iso) if iso else "inconnue"},
+        "citation": description,
+        "provenances": [{"segment": 0, "debut": debut, "fin": debut + 10, "correspondance": "exacte"}],
+        "entites": [],
+        "incertitude": None,
+        "alertes": [],
+    }
+
+
+def test_fusion_des_doublons_et_signalement_des_contradictions():
+    mesures = Mesures()
+    evenements = [
+        _ev("uchronique", "Paix de Tours signée avec la Prusse", 100, "1794"),
+        _ev("uchronique", "Signature de la paix de Tours avec la Prusse", 500, "1794"),
+        _ev("uchronique", "Paix de Tours signée avec la Prusse", 900, "1796"),
+        _ev("divergence", "Retraite de Kellermann", 50, "1792"),
+    ]
+    resultat = Atelier.fusionne(evenements, mesures)
+    assert mesures.doublons_fusionnes == 1
+    assert mesures.contradictions >= 1
+    assert [e["id"] for e in resultat] == ["E001", "E002", "E003"]
+    paix = next(e for e in resultat if len(e["provenances"]) == 2)
+    assert any("contradiction" in a for a in paix["alertes"])
+
+
+def test_chronologie_distingue_ordre_historique_et_narratif():
+    evenements = Atelier.fusionne(
+        [
+            _ev("uchronique", "B tardif", 10, "1800"),
+            _ev("historique_reel", "A ancien", 20, "1700"),
+            _ev("uchronique", "C", 30),
+        ],
+        Mesures(),
+    )
+    chrono = Atelier.chronologie(evenements)
+    assert chrono["ordre_narratif"] == ["E001", "E002", "E003"]
+    assert chrono["ordre_historique"] == ["E002", "E001"]
+    assert chrono["non_dates"] == ["E003"]
+
+
+def _pdf_minimal(lignes: list[str]) -> bytes:
+    """PDF d'une page, texte ASCII en Helvetica, construit sans bibliothèque."""
+    flux = "BT /F1 12 Tf 72 720 Td 14 TL " + " ".join(f"({ligne}) Tj T*" for ligne in lignes) + " ET"
+    objets = [
+        "<< /Type /Catalog /Pages 2 0 R >>",
+        "<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+        "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>",
+        f"<< /Length {len(flux)} >>\nstream\n{flux}\nendstream",
+        "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>",
+    ]
+    corps, positions = b"%PDF-1.4\n", []
+    for numero, objet in enumerate(objets, start=1):
+        positions.append(len(corps))
+        corps += f"{numero} 0 obj\n{objet}\nendobj\n".encode()
+    xref = len(corps)
+    corps += f"xref\n0 {len(objets) + 1}\n0000000000 65535 f \n".encode()
+    corps += "".join(f"{p:010d} 00000 n \n" for p in positions).encode()
+    corps += f"trailer\n<< /Size {len(objets) + 1} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF\n".encode()
+    return corps
+
+
+def test_lecture_pdf_texte(tmp_path):
+    pytest.importorskip("pypdf")
+    chemin = tmp_path / "valmy.pdf"
+    chemin.write_bytes(
+        _pdf_minimal(["Le 20 septembre 1792, Kellermann ordonne la retraite.", "Brunswick ne poursuit pas."])
+    )
+    document = charge_document(chemin)
+    assert "Kellermann ordonne la retraite" in document.texte
+    assert document.pages == [0] and document.page_de(10) == 1
+    assert localise("Brunswick ne poursuit pas", document.texte) is not None
+
+
+def test_configuration_exemple_se_charge():
+    config = charge_config(Path(__file__).resolve().parents[1] / "atelier.toml.exemple")
+    assert config.modele.nom == "nemotron-3.5-super-vl"
+    assert config.modele.chat_template_kwargs == {"enable_thinking": False}
+    assert not config.modele.autoriser_distant
