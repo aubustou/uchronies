@@ -121,6 +121,7 @@ def compare(resultat: dict, chemin_document: Path, reference: dict) -> dict:
     trouves = resultat["evenements"]
     apparies, categories_justes, dates_justes, dates_comparables = 0, 0, 0, 0
     utilises: set[str] = set()
+    manques: list[str] = []
     for ref in attendus:
         candidat = next(
             (
@@ -131,6 +132,9 @@ def compare(resultat: dict, chemin_document: Path, reference: dict) -> dict:
             None,
         )
         if candidat is None:
+            # Sans la citation manquée, un rappel en baisse ne dit pas ce qu'il
+            # faut relire : c'est la seule trace de l'écart à la référence.
+            manques.append(ref["citation"])
             continue
         utilises.add(candidat["id"])
         apparies += 1
@@ -150,6 +154,7 @@ def compare(resultat: dict, chemin_document: Path, reference: dict) -> dict:
         "precision": taux(apparies, len(trouves)),
         "categories_exactes": taux(categories_justes, apparies),
         "dates_exactes": taux(dates_justes, dates_comparables),
+        "evenements_manques": manques,
         "references_introuvables": introuvables,
     }
 
@@ -176,6 +181,10 @@ def ecrit_banc(dossier: Path, lignes: list[dict], contexte: dict) -> tuple[Path,
             f"| {ligne['mesures']['jetons_sortie']} | {ligne['evenements_retenus']} | {ligne['mesures']['evenements_rejetes']} "
             f"| {c.get('rappel')} | {c.get('precision')} | {c.get('categories_exactes')} | {c.get('dates_exactes')} |"
         )
+    manques = []
+    for ligne in lignes:
+        for citation in (ligne.get("comparaison") or {}).get("evenements_manques") or []:
+            manques.append(f"- `{Path(ligne['document']).name}` : {citation}")
     chemin_md = dossier / "banc.md"
     chemin_md.write_text(
         "# Banc d'essai\n\n```json\n"
@@ -183,5 +192,6 @@ def ecrit_banc(dossier: Path, lignes: list[dict], contexte: dict) -> tuple[Path,
         + "\n```\n\n"
         + "\n".join(tableau)
         + "\n"
+        + ("\n## Événements de la référence non appariés\n\n" + "\n".join(manques) + "\n" if manques else "")
     )
     return chemin_json, chemin_md

@@ -75,6 +75,7 @@ def test_pipeline_complet(tmp_path):
     assert comparaison["references_introuvables"] == []
     # Le faux modèle omet exprès « Brunswick ne poursuit pas » : 7 attendus sur 8.
     assert comparaison["rappel"] == 0.875 and comparaison["precision"] == 1.0
+    assert comparaison["evenements_manques"] == ["Brunswick, prudent, ne poursuit pas avant le surlendemain"]
     assert comparaison["categories_exactes"] == 1.0
 
 
@@ -109,6 +110,9 @@ def test_cli_extraire_et_banc(tmp_path, monkeypatch):
     ligne = banc["documents"][0]
     assert ligne["comparaison"]["rappel"] == 0.875
     assert ligne["gpu"]["note"] or ligne["gpu"]["echantillons"] >= 0
+    # Le banc nomme ce qui manque, sans quoi le rappel ne dit pas quoi relire.
+    banc_md = (tmp_path / "banc" / "banc.md").read_text()
+    assert "Événements de la référence non appariés" in banc_md and "ne poursuit pas" in banc_md
     journal = [json.loads(x) for x in (tmp_path / "travail" / "journal.jsonl").read_text().splitlines()]
     assert {"debut_document", "extraction_segment", "fin_document"} <= {j["operation"] for j in journal}
     assert all("Kellermann" not in json.dumps(j) for j in journal)  # pas de texte du document dans le journal
