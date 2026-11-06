@@ -139,6 +139,42 @@ part de l'écart vient de la granularité de la référence, pas du modèle. Les
 références des dix scénarios devront fixer une règle explicite — un événement
 par proposition, ou par phrase.
 
+**Deux scénarios du corpus.** Premier contact avec du vrai texte. Ils n'ont pas
+de référence corrigée à la main, donc ni rappel ni précision : ce qui est mesuré
+ici, c'est la tenue du pipeline.
+
+| | 179 Varron | 335 Henri IV |
+|---|---|---|
+| Texte | 3 969 mots, 5 segments | 8 848 mots, 10 segments |
+| Durée | 3 min 44 | 5 min 13 |
+| Jetons | 11 355 en entrée, 15 516 en sortie | 23 709 et 21 829 |
+| Débit en sortie | 69,5 jetons/s | 69,9 jetons/s |
+| Nouvelles tentatives, segments perdus | 0 et 0 | 0 et 0 |
+| Événements | 63 proposés, 2 rejetés, 1 doublon fusionné, 60 retenus | 100 proposés, 1 rejeté, 0 doublon, 99 retenus |
+| Entités | 57 proposées, 3 rejetées, 47 distinctes | 85 proposées, 3 rejetées, 59 distinctes |
+| Dates retirées, contradictions | 0 et 0 | 0 et 0 |
+| Événements datés | 11 sur 60 | 63 sur 99 |
+
+Le débit en sortie est stable à 69 jetons/s sur les trois documents, la
+démonstration comprise : c'est la mesure la plus solide de cette série.
+
+Les rejets sont instructifs. Le modèle s'est fait prendre trois fois à
+paraphraser au lieu de citer — « Varron transforme son intuition en série
+comparative… », absent du texte — et six fois à nommer une entité que le segment
+ne nomme pas : « institutions municipales », « Empire d'Occident ». Sur 163
+événements proposés, 3 rejets, soit 1,8 %, et aucun segment perdu.
+
+Aucune citation ne chevauche celle d'un autre événement, sur les 159 retenus. La
+répétition apparente — 179 atteste deux fois la composition du *De re rustica* —
+vient du texte, qui le dit à deux endroits ; la fusion par chevauchement ne les
+confond pas, à raison.
+
+Deux défauts apparaissent, chiffrés. 179 ne rend **aucun** événement de catégorie
+`divergence` alors que son chapitre I l'annonce par un titre : la segmentation au
+caractère ignore les titres, et le modèle ne sait pas dans quel chapitre il lit
+(issue #26). Et `indetermine` recueille des raisonnements qui ne sont pas des
+faits datables — 6 sur 60, 3 sur 99 (issue #27).
+
 **Reproductibilité.** Deux passes identiques (température 0, graine 0) donnent
 les **mêmes six événements**, aux mêmes dates et catégories, mais **8 entités
 dans l'une et 13 dans l'autre**, et 1 616 contre 1 717 jetons en sortie. Le
@@ -146,9 +182,9 @@ serveur n'est donc pas déterministe — lot variable et décodage spéculatif �
 cette variabilité ne touche pas la partie du résultat qui compte le plus. Le
 protocole a raison d'exiger deux exécutions par variante.
 
-Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement activé, un
-scénario entier du corpus (10 segments médians, donc de l'ordre de quatre
-minutes à ce débit), et l'énergie de la machine complète.
+Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement activé, la
+qualité face à une référence sur du texte de corpus, et l'énergie de la machine
+complète.
 
 ## 6. Architecture minimale retenue
 
