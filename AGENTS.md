@@ -30,16 +30,19 @@ command-line agent, commits and pushes each step as soon as it ends — the firs
 one already opens the merge request as a GitLab draft — and lifts the draft with
 the final push. The
 original working material is in `uchronies_classees_discussion.md`.
-`atelier/` is a separate Python package (own `pyproject.toml` and tests): a
-local, verifiable extraction workshop meant for a self-hosted model served by
-vLLM; see `atelier/README.md`.
+`atelier/` is a local, verifiable extraction workshop meant for a self-hosted
+model served by vLLM; see `atelier/README.md`. It keeps its own `pyproject.toml`
+and tests, so it can be installed alone on the Spark with a single mandatory
+dependency, but the repository's development install declares it too: one
+`pip install -e ".[dev]"` provides the `atelier` package and command, and its
+tests run from `atelier/`. The optional `atelier` extra adds PDF reading.
 
 ## Build, Test, and Development Commands
 
 Use Python 3. Install the development tools once before running the commands.
 
 ```powershell
-python -m pip install -e ".[dev]"                       # install local tooling
+python -m pip install -e ".[dev]"                       # install local tooling (atelier included)
 uchronies-verifier                                      # validate every fiche.yaml
 uchronies-verifier --lieux-manquants                    # list the fiches still lacking lieux_divergence
 uchronies-generer                                       # generate site_uchronies/index.html
@@ -47,6 +50,7 @@ uchronies-generer --sortie public                       # reproduce the CI build
 ruff check .; ruff format --check .; python -m pytest   # CI quality checks
 uchronies-renumeroter                                   # preview a renumbering
 uchronies-renumeroter --appliquer                       # apply a renumbering
+(cd atelier && python -m pytest)                        # the atelier's own tests
 uchronies-developper --dry-run                          # preview the drawn premise
 uchronies-developper                                    # develop it and open its MR
 ```

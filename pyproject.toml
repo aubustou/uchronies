@@ -15,15 +15,27 @@ dev = [
   "pytest>=8.3,<9",
   "ruff>=0.16,<0.17",
 ]
+# Lecture des PDF texte par l'atelier. Facultative ici comme là-bas : le moteur
+# s'en passe, et un test se déclare ignoré en son absence.
+atelier = ["pypdf>=5,<7"]
 
 [project.scripts]
 uchronies-generer = "uchronies.site:main"
 uchronies-verifier = "uchronies.verifier:main"
 uchronies-renumeroter = "uchronies.renumerer:main"
 uchronies-developper = "uchronies.developper:main"
+atelier = "atelier.cli:main"
+
+# L'atelier vit à part — son propre pyproject.toml est ce qui s'installe seul sur
+# le Spark, avec une seule dépendance obligatoire — mais l'installation de
+# développement du dépôt le fournit aussi, sans seconde commande.
+[tool.setuptools.packages.find]
+where = ["src", "atelier"]
+include = ["uchronies*", "atelier*"]
 
 [tool.setuptools.package-data]
 uchronies = ["schemas/*.json"]
+atelier = ["domaines/*.toml", "schemas/*.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

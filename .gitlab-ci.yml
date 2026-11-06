@@ -28,9 +28,9 @@ tests:
 
 atelier:
   stage: verify
-  # L'atelier d'extraction est un paquet distinct, avec ses propres dépendances.
+  # L'installation du dépôt fournit l'atelier ; `atelier` ajoute la lecture des PDF.
   before_script:
-    - python -m pip install --disable-pip-version-check -e "atelier[pdf,dev]"
+    - python -m pip install --disable-pip-version-check -e ".[dev,atelier]"
   script:
     - cd atelier && python -m pytest
   rules:

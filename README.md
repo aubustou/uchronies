@@ -73,7 +73,7 @@ complet.
 
 Par défaut, les commandes lisent `scenarios_par_classe` dans le dossier courant. Depuis un autre emplacement, indiquez le corpus explicitement, par exemple `uchronies-generer --source C:\chemin\vers\scenarios_par_classe`.
 
-Pour contribuer au générateur, installez aussi les outils de qualité et de test avec `python -m pip install -e ".[dev]"`.
+Pour contribuer au générateur, installez aussi les outils de qualité et de test avec `python -m pip install -e ".[dev]"`. Cette même installation fournit l'atelier d'extraction (`atelier/`), dont les tests se lancent depuis son dossier ; ajoutez l'extra `atelier` pour la lecture des PDF.
 
 Pour empêcher un commit local contenant une fiche invalide ou un numéro déjà
 employé dans une autre classe, activez le hook versionné une fois :

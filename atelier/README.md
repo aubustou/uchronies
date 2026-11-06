@@ -31,14 +31,23 @@ entité non nommée est retirée ; aucune relation causale n'est extraite.
 
 ## Installation
 
+Seul, sur la machine qui sert le modèle :
+
 ```bash
 cd atelier
 python3 -m venv .venv && . .venv/bin/activate
 pip install -e ".[pdf,dev]"
 ```
 
-Une seule dépendance obligatoire (`jsonschema`, licence MIT) ; `pypdf`
-(BSD-3-Clause) pour les PDF. Tout le reste est la bibliothèque standard.
+Avec le dépôt, pour développer :
+
+```bash
+python -m pip install -e ".[dev,atelier]"   # depuis la racine du dépôt
+```
+
+Les deux donnent le paquet `atelier` et la commande du même nom. Une seule
+dépendance obligatoire (`jsonschema`, licence MIT) ; `pypdf` (BSD-3-Clause)
+pour les PDF. Tout le reste est la bibliothèque standard.
 
 ## Configuration
 
