@@ -175,12 +175,61 @@ caractère ignore les titres, et le modèle ne sait pas dans quel chapitre il li
 (issue #26). Et `indetermine` recueille des raisonnements qui ne sont pas des
 faits datables — 6 sur 60, 3 sur 99 (issue #27).
 
+**Le chapitre donné au modèle, et ce que cela change.** La segmentation ne
+retenait que le dernier titre rencontré, quel que soit son niveau : sur les
+2 719 segments du corpus, 2 260 annonçaient un sous-titre à la place du chapitre
+qui les contient, et 199 seulement nommaient un chapitre. Depuis la pile de
+titres par niveau, 2 708 en nomment un.
+
+Trois passes sur les deux mêmes scénarios — une avant la correction, deux après —
+donnent ceci :
+
+| 179 Varron | avant | après 1 | après 2 |
+|---|---|---|---|
+| Événements | 60 | 54 | 50 |
+| dont `divergence` | **0** | **1** | **2** |
+| dont `indetermine` | 6 | 0 | 4 |
+| Événements datés | 11 | 12 | 14 |
+
+| 335 Henri IV | avant | après 1 | après 2 |
+|---|---|---|---|
+| Événements | 99 | 85 | 115 |
+| dont `divergence` | 2 | 2 | 3 |
+| dont `indetermine` | 3 | 10 | 15 |
+| Événements datés | 63 | 54 | 45 |
+
+La leçon n'est pas celle qu'on attendait. **L'écart entre deux passes identiques
+dépasse l'effet de la correction** : sur 335, deux exécutions de la même version
+rendent 85 et 115 événements, un écart de 35 %, quand l'avant et l'après n'en
+séparent que 14. Sur 179, l'écart entre les deux passes vaut 4 événements, le
+delta 6. Une passe par condition ne mesure donc rien.
+
+Un seul signal survit : 179 ne rendait **aucun** événement de divergence et en
+rend 1 puis 2 après la correction, dans les deux passes. C'est faible, mais c'est
+cohérent avec le mécanisme — son chapitre I nomme le point de divergence, et le
+segment concerné l'annonce désormais.
+
+**La cause probable de cette variabilité est dans la recette du serveur.** La
+ligne de commande vLLM comporte `--enable-mamba-cache-stochastic-rounding` et
+`--mamba-cache-philox-rounds 5` : un arrondi aléatoire du cache Mamba, auquel
+s'ajoutent un lot variable (`--max-num-seqs 2`) et le décodage spéculatif
+`dflash`. Température 0 et graine 0 ne peuvent rien contre un arrondi tiré au
+hasard. À vérifier en relançant le serveur sans ces options — ce qui demande une
+interruption de service, donc une décision du propriétaire.
+
+Tant que ce point n'est pas réglé, le protocole est inapplicable en l'état : ses
+seuils (rappel ≥ 0,85) se compareraient à une mesure dont la dispersion propre
+est du même ordre que les écarts à démontrer. Deux exécutions par variante ne
+suffiront pas ; il faudra soit un serveur déterministe, soit assez de répétitions
+pour publier un intervalle au lieu d'un chiffre.
+
 **Reproductibilité.** Deux passes identiques (température 0, graine 0) donnent
 les **mêmes six événements**, aux mêmes dates et catégories, mais **8 entités
 dans l'une et 13 dans l'autre**, et 1 616 contre 1 717 jetons en sortie. Le
 serveur n'est donc pas déterministe — lot variable et décodage spéculatif — et
-cette variabilité ne touche pas la partie du résultat qui compte le plus. Le
-protocole a raison d'exiger deux exécutions par variante.
+cette variabilité ne touchait pas, sur ce document d'un seul segment, la partie
+du résultat qui compte le plus. Les deux scénarios du corpus ci-dessus montrent
+qu'elle atteint les événements dès qu'un document fait dix segments.
 
 Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement activé, la
 qualité face à une référence sur du texte de corpus, et l'énergie de la machine
