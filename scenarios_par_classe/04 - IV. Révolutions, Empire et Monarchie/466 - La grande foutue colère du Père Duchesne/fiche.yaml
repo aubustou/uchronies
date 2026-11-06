@@ -37,8 +37,8 @@ notes_conception: |-
   une coercition sociale et religieuse accrue, une guerre civile révolutionnaire
   ou l’élimination rapide d’Hébert par le pouvoir qu’il a contribué à faire naître.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
