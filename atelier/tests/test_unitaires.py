@@ -33,7 +33,27 @@ def test_segments_couvrent_le_texte_avec_positions_exactes():
     assert [s.index for s in segments] == list(range(len(segments)))
     # Les segments se suivent sans se chevaucher.
     assert all(a.fin <= b.debut for a, b in zip(segments, segments[1:], strict=False))
-    assert segments[-1].titre == "Les conséquences"
+    assert segments[-1].titre == "La retraite de Valmy › Les conséquences"
+
+
+def test_le_segment_annonce_le_chapitre_et_pas_seulement_le_sous_titre():
+    # Le plan du corpus met le point de divergence en titre de niveau 1 ; un
+    # sous-titre ne doit pas le chasser du contexte donné au modèle.
+    texte = (
+        "# Titre du scénario\n\n"
+        "## Prologue\n\nUn paragraphe de prologue.\n\n"
+        "# I. Le point de divergence\n\nCe qui bifurque.\n\n"
+        "## Huit jarres\n\nUn détail du chapitre.\n\n"
+        "### Plus fin encore\n\nUn paragraphe de plus.\n\n"
+        "# II. La suite\n\nCe qui s'ensuit.\n"
+    )
+    document = Document(Path("x.md"), "0" * 64, texte)
+    titres = [s.titre for s in segmente(document, maximum=40)]
+    assert "I. Le point de divergence" in titres
+    assert "I. Le point de divergence › Huit jarres" in titres
+    assert "I. Le point de divergence › Huit jarres › Plus fin encore" in titres
+    # Un nouveau chapitre remet la hiérarchie à plat.
+    assert "II. La suite" in titres
 
 
 def test_segmentation_deterministe_et_coupe_des_paragraphes_trop_longs():

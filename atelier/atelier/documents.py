@@ -77,7 +77,14 @@ def _charge_pdf(chemin: Path, empreinte: str) -> Document:
     return Document(chemin, empreinte, texte, pages)
 
 
-TITRE = re.compile(r"^#{1,6}\s+(.+?)\s*#*$")
+TITRE = re.compile(r"^(#{1,6})\s+(.+?)\s*#*$")
+# Entre le chapitre et le sous-titre le plus fin, dans le contexte donné au modèle.
+SEPARATEUR_TITRE = " › "
+
+
+def chemin_des_titres(hierarchie: list[tuple[int, str]]) -> str | None:
+    """Les titres en vigueur, du plus général au plus fin."""
+    return SEPARATEUR_TITRE.join(titre for _, titre in hierarchie) or None
 
 
 def _paragraphes(texte: str) -> list[tuple[int, int]]:
@@ -117,13 +124,16 @@ def segmente(document: Document, maximum: int = 6000) -> list[Segment]:
     """Regroupe les paragraphes en segments d'au plus `maximum` caractères.
 
     Un segment ne commence jamais au milieu d'un paragraphe (sauf paragraphe
-    plus long que le maximum) et retient le dernier titre rencontré, qui donne
-    au modèle le contexte du chapitre.
+    plus long que le maximum) et retient toute la hiérarchie des titres en
+    vigueur, du chapitre au sous-titre le plus fin. Retenir le seul dernier
+    titre ferait perdre le chapitre dès le premier sous-titre : sur le corpus
+    Uchronies, 83 % des segments annonçaient ainsi un sous-titre à la place du
+    chapitre qui les contient.
     """
     texte = document.texte
     blocs = [m for d, f in _paragraphes(texte) for m in _decoupe_long(texte, d, f, maximum)]
     segments: list[Segment] = []
-    titre_courant: str | None = None
+    hierarchie: list[tuple[int, str]] = []
     debut = fin = None
     titre_segment: str | None = None
 
@@ -136,10 +146,15 @@ def segmente(document: Document, maximum: int = 6000) -> list[Segment]:
         if debut is not None and f - debut > maximum:
             ferme()
             debut = None
-        if debut is None:
-            debut, titre_segment = d, titre_courant
-        fin = f
+        # Le titre est pris en compte avant l'ouverture du segment : un segment
+        # qui commence par un titre annonce celui-là, pas celui qui précède.
         if correspondance:
-            titre_courant = correspondance.group(1)
+            niveau = len(correspondance.group(1))
+            while hierarchie and hierarchie[-1][0] >= niveau:
+                hierarchie.pop()
+            hierarchie.append((niveau, correspondance.group(2)))
+        if debut is None:
+            debut, titre_segment = d, chemin_des_titres(hierarchie)
+        fin = f
     ferme()
     return segments
