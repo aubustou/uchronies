@@ -20,7 +20,7 @@ publication:
 revision:
   categorie: developpement
   problemes:
-  - "Le texte ne fait que 173 lignes pour sept chapitres : chacun tient en quelques paragraphes, très en dessous des 600 à 900 lignes du corpus."
+  - "Le texte fait 4 739 mots, contre 8 862 de médiane dans le corpus : il est plus court que 97 % des scénarios développés, chacun de ses sept chapitres tenant en quelques paragraphes."
   - "Le resume reprend mot pour mot le premier paragraphe de premisse_complete, au lieu de décrire le scénario réellement écrit."
   - "Le classement se limite à la classe et à la période ; plausibilité, échelle, dominantes et tonalités manquent."
   - "La fiche n'a ni lieux_divergence ni entites, alors que le récit nomme Nouméa et fait négocier des acteurs identifiables."
