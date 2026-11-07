@@ -488,10 +488,61 @@ une absence comme un événement. C'est le prochain défaut nommable.
 **Ce que cette série ne prouve pas.** Les règles de 0.5 nomment des espèces
 d'événements que ce corpus contient — diffusion, perte, abandon, relecture d'une
 doctrine. C'est de la connaissance de domaine, pas un ajustement aux phrases
-mesurées, mais la mesure sur 179 en devient partiellement in-sample. Seule une
-seconde référence, sur un autre document, dira si ces gains tiennent. Et deux
-passes par condition restent deux passes : le découpage des énumérations, qui
-opérait une fois sur deux en 0.4, n'opère qu'une fois sur deux en 0.6.
+mesurées, mais la mesure sur 179 en devient partiellement in-sample. Il fallait donc une
+seconde référence, sur un autre document, pour savoir si ces gains tenaient. Et
+deux passes par condition restent deux passes : le découpage des énumérations,
+qui opérait une fois sur deux en 0.4, n'opère qu'une fois sur deux en 0.6.
+
+**Le second document : « 335 - Henri IV accorde le vendredi ».** Deux fois plus
+long que 179 — 60 237 caractères, 287 paragraphes de prose, treize chapitres —
+et beaucoup plus dense en dates. `references/335-henri-iv.reference.json` relève
+ses 65 événements de noyau. Elle se déclare `exhaustive: false` : relever tout ce
+que ce texte contient serait un travail d'une journée, et le banc rend donc
+`null` pour le rappel d'ensemble et la précision plutôt qu'un chiffre qu'une
+référence partielle ne peut pas porter. Restent le rappel du noyau, les
+catégories, les dates et la couverture.
+
+| condition | extraits | rappel noyau | catégories | dates | couverture |
+|---|---|---|---|---|---|
+| 0.2 glossaire, passe 1 | 63 | 0,754 | 0,776 | 0,902 | 22 % |
+| 0.2 glossaire, passe 2 | 62 | 0,708 | 0,891 | 0,868 | 21 % |
+| 0.6 actuel, passe 1 | 131 | 0,938 | 0,852 | 0,851 | 40 % |
+| 0.6 actuel, passe 2 | 101 | 0,892 | 0,879 | 0,860 | 33 % |
+
+**Les gains tiennent, et plus fort qu'ils ne tenaient sur 179.** Le rappel du
+noyau passe de 0,73 à 0,92 en moyenne, contre 0,46 à 0,71 sur 179. Les
+événements du noyau que les deux passes manquent tombent de douze sur 65 à
+**trois**, et l'un des trois est une entrée que je sais discutable, l'installation
+du vétérinaire, dont la phrase ne porte aucune date mais contient l'année de sa
+naissance. Les deux autres sont un énoncé réel très vague, « le gouvernement de
+Louis XIV renforce les exigences de l'État », et la demande sanitaire de 1891,
+dont la phrase porte aussi un lien Markdown vers la loi de 1881. La couverture
+passe de 21 % à 36 %, les catégories de 0,83 à 0,87, et les dates reculent de
+trois points, de 0,89 à 0,86.
+
+La précision n'est pas mesurable ici, mais on peut lire ce que la référence ne
+réclame pas. Sur les 131 événements de la première passe, sept citations portent
+une marque de modalité ou de jugement, et la lecture en retient trois qui sont
+franchement des non-événements : « aucune lettre de 1600 ne peut empêcher un
+marchand du XXe siècle de choisir un autre itinéraire », « l'avantage initial
+peut disparaître parce que des investissements… », « une mauvaise récolte peut
+transformer en vente contrainte… ». Trois sur 131 : les non-événements ne sont
+pas revenus en nombre avec le rappel.
+
+**Une correction que je me dois sur la couverture.** J'avais écrit, dans une note
+du suivi, qu'étant indépendante de la granularité du correcteur elle était « la
+seule grandeur comparable d'un document à l'autre ». C'est faux, et ce document
+le montre : ses paragraphes font 210 caractères en moyenne contre 476 dans 179,
+si bien qu'un événement par paragraphe y est un seuil beaucoup plus exigeant.
+La couverture compare des conditions sur un même document ; elle ne compare pas
+deux documents entre eux.
+
+**Un défaut nouveau, à nommer.** Sous 0.6, beaucoup de citations franchissent une
+frontière de phrase : « Les assignats compliquent les paiements. Une somme
+convenue à terme peut changer de valeur entre le départ d'un troupeau et le
+règlement de sa vente. » L'événement est dans la première phrase, la seconde est
+une modalité, et la provenance devient grossière. La consigne demande une
+citation de 4 à 40 mots sans dire qu'elle doit tenir dans une phrase.
 
 **Des segments plus courts ne sont pas la réponse.** Cinq segments de 6 000
 caractères rendent 33 à 43 événements, soit un pour 600 à 1 000 caractères à peu
@@ -506,8 +557,8 @@ que… »), de modalités (« Une cité peut conserver une fontaine »), et cite
 titre de chapitre comme événement. Les segments restent à 6 000.
 
 Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement activé,
-l'énergie de la machine complète, et la tenue de cette référence sur un second
-document du corpus.
+l'énergie de la machine complète, et la précision sur un document du corpus,
+qui demande une référence exhaustive.
 
 ## 6. Architecture minimale retenue
 

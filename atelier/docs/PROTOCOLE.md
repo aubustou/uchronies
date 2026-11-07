@@ -35,7 +35,7 @@ et scénario composite (classe XIV). Proposition, longueurs mesurées le
 6 novembre 2026 : 179 (161 lignes), 210 (611), 335 (703), 830 (653), 705
 (1 032), 1109 (840), 1201 (1 201), 1412 (composite), 1519 (759, paranormal),
 1604 (1 692, anticipation). **La liste est à valider par le propriétaire avant
-la constitution des références.** Celle de 179 existe déjà.
+la constitution des références.** Celles de 179 et de 335 existent déjà.
 
 ## Références corrigées à la main
 
@@ -58,7 +58,14 @@ dans `references/` déclare le document qu'elle corrige dans un champ
 3. Au plus un événement par phrase, pour qu'un événement extrait ne puisse pas
    être réclamé par deux attendus. Une date n'est portée que là où le texte
    l'écrit ; une date relative reste nulle.
-4. Sur deux scénarios, un second relecteur refait le travail sans voir le
+4. Une référence qui ne relève que son noyau porte `exhaustive: false`. Le banc
+   rend alors `null` pour le rappel d'ensemble et la précision, qui demandent
+   d'avoir relevé tout ce que le texte contient. La couverture, elle, reste
+   lisible : elle ne dépend d'aucune référence. Mais son niveau dépend de la
+   longueur des paragraphes du document — 476 caractères en moyenne dans 179,
+   210 dans 335 — et elle ne compare donc que des conditions sur un même
+   document, jamais deux documents entre eux.
+5. Sur deux scénarios, un second relecteur refait le travail sans voir le
    premier, pour mesurer l'accord entre humains. C'est le plafond de qualité
    atteignable : on ne peut pas exiger de la machine mieux que l'accord entre
    deux humains.
@@ -119,13 +126,16 @@ revoir une fois connue la dispersion propre à chaque condition.
   passes, et l'étendue se publie à côté : une condition dont les passes
   encadrent le seuil n'est pas déclarée suffisante.
 - **Où l'on en est au 7 novembre 2026**, sur le seul scénario qui ait une
-  référence : la meilleure condition mesurée est le domaine 0.6, avec un rappel
-  du noyau de 0,707 dans ses deux passes, une précision de 0,82, des catégories
-  à 0,90, des dates à 0,79 et 64 à 66 % des paragraphes couverts (diagnostic
-  § 5). Aucun des trois seuils n'est atteint. Ces chiffres viennent de deux
-  passes là où ce protocole en demande cinq : ils situent, ils ne concluent pas.
-  Les seuils ne sont pas abaissés pour autant : ils disent ce qu'il faudrait
-  pour confirmer l'hypothèse, et ils constatent qu'elle ne l'est pas.
+  référence exhaustive, 179 : la meilleure condition mesurée est le domaine 0.6,
+  avec un rappel du noyau de 0,707 dans ses deux passes, une précision de 0,82,
+  des catégories à 0,90 et des dates à 0,79. Sur 335, dont la référence ne
+  relève que le noyau, le même domaine atteint 0,92 de rappel du noyau, 0,87 de
+  catégories et 0,86 de dates (diagnostic § 5). Aucun des trois seuils n'est
+  atteint sur 179 ; sur 335, seules les dates en approchent. Ces chiffres
+  viennent de deux passes là où ce protocole en demande cinq : ils situent, ils
+  ne concluent pas. Les seuils ne sont pas abaissés pour autant : ils disent ce
+  qu'il faudrait pour confirmer l'hypothèse, et ils constatent qu'elle ne l'est
+  pas.
 - **Gain de productivité** : temps humain total avec l'atelier (relecture et
   correction comprises) ≤ 50 % du temps de la méthode humaine seule, à qualité
   égale.

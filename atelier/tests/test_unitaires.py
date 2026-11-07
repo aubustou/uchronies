@@ -161,6 +161,21 @@ def test_le_banc_mesure_la_couverture_sans_rien_savoir_de_la_reference(tmp_path)
     assert (mesure["paragraphes"], mesure["paragraphes_couverts"], mesure["couverture"]) == (2, 1, 0.5)
 
 
+def test_une_reference_partielle_ne_rend_ni_rappel_ni_precision(tmp_path):
+    """Sur une référence qui ne relève que son noyau, ces deux mesures mentiraient."""
+    document = tmp_path / "x.md"
+    document.write_text("# T\n\nPremier fait attendu. Second fait non relevé.\n", encoding="utf-8")
+    resultat = {"evenements": [{**_ev("evenement_uchronique", "Premier fait attendu", 5), "id": "E001"}]}
+    reference = {
+        "exhaustive": False,
+        "evenements": [{"citation": "Premier fait attendu", "categorie": "evenement_uchronique", "niveau": "noyau"}],
+    }
+    mesure = compare(resultat, document, reference)
+    assert mesure["rappel_noyau"] == 1.0
+    assert mesure["rappel"] is None and mesure["precision"] is None
+    assert mesure["exhaustive"] is False
+
+
 @pytest.mark.skipif(not CORPUS.is_dir(), reason="corpus absent d'une installation isolée de l'atelier")
 def test_les_references_du_banc_citent_le_texte_mot_pour_mot(domaine):
     """Une citation qu'on ne retrouve plus signale un texte modifié sous sa référence."""

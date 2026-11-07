@@ -13,6 +13,11 @@ Elle peut aussi vivre à l'écart du corpus, dans le dossier passé à
 extraction sérieuse ne peut manquer : un rappel d'ensemble dépend de la
 granularité du correcteur, le rappel du noyau beaucoup moins.
 
+`exhaustive: false` déclare une référence qui ne relève que son noyau. Le
+rappel d'ensemble et la précision n'ont alors aucun sens — les événements
+extraits que la référence ne réclame pas sont peut-être justes — et le banc
+rend `null` pour ces deux-là plutôt qu'un chiffre qu'il ne peut pas porter.
+
 Un événement extrait correspond à un événement de référence lorsque leurs
 passages se chevauchent dans le document. On en tire rappel, précision,
 exactitude des catégories et des dates. Les mesures système (mémoire, énergie)
@@ -174,6 +179,7 @@ def compare(resultat: dict, chemin_document: Path, reference: dict) -> dict:
     def taux(n: int, d: int) -> float | None:
         return round(n / d, 3) if d else None
 
+    exhaustive = reference.get("exhaustive", True)
     paras = paragraphes(texte)
     couverts = sum(any(chevauche(para, p) for e in trouves for p in e["provenances"]) for para in paras)
     return {
@@ -183,9 +189,10 @@ def compare(resultat: dict, chemin_document: Path, reference: dict) -> dict:
         "couverture": taux(couverts, len(paras)),
         "extraits": len(trouves),
         "apparies": apparies,
-        "rappel": taux(apparies, len(attendus)),
+        "exhaustive": exhaustive,
+        "rappel": taux(apparies, len(attendus)) if exhaustive else None,
         "rappel_noyau": taux(apparies_noyau, noyau),
-        "precision": taux(apparies, len(trouves)),
+        "precision": taux(apparies, len(trouves)) if exhaustive else None,
         "categories_exactes": taux(categories_justes, apparies),
         "dates_exactes": taux(dates_justes, dates_comparables),
         "evenements_manques": manques,
