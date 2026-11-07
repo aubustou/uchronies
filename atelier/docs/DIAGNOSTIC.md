@@ -424,7 +424,8 @@ Le domaine n'est donc pas resté en 0.3 par une preuve : un non-événement dans
 liste est visible et le correcteur l'ôte, un fait manquant est invisible. La
 série entière des consignes restait à refaire avec assez de passes par
 condition ; elle l'a été à cinq passes, plus bas, et 0.3 n'y sépare toujours
-aucune paire.
+aucune mesure de 0.2, sa devancière. Elle se sépare bien de 0.4, 0.5 et 0.6,
+mais par le bas : ce sont elles qui la dépassent.
 
 **Découper sous la phrase.** Le cache des segments tranche l'attribution : pour la
 phrase de Galien, le modèle rend lui-même un seul événement, ni la fusion ni la
@@ -676,26 +677,41 @@ des cinq passes ne trouve.
 **Ce qui se démontre, et ce qui ne se démontre pas.** À cinq passes contre cinq,
 le seul énoncé solide est la séparation complète des deux séries — les cinq
 passes de l'une au-dessus des cinq de l'autre, ce qui vaut 2/252, soit 0,008, si
-les deux conditions se valaient. Sur les quinze paires possibles, le critère
-retient cinq paires sur le rappel du noyau (0.4 > 0.3 ; 0.5 et 0.6 > 0.2 et
-0.3), deux sur la précision (0.2 > 0.1 et 0.6 > 0.1), cinq sur les catégories,
-trois sur les dates (0.4 > 0.1 et 0.2 ; 0.6 > 0.1) et six sur la couverture.
+les deux conditions se valaient. Sur les quinze paires possibles, et pour chaque
+mesure du banc, le critère retient :
 
-Rapporté aux cinq pas de la série, **deux seulement produisent un effet qui
-survive face à la version qui les précède immédiatement : le glossaire
-(0.1 → 0.2) sur la précision, et la règle d'énumération (0.3 → 0.4) sur le rappel
-du noyau.** Les trois autres — le fait réel après la divergence, le changement
-d'état collectif, le garde-fou de date — ne séparent aucune paire sur aucune
-mesure face à leur devancière.
+| mesure | paires séparées | lesquelles |
+|---|---|---|
+| rappel d'ensemble | 10 | 0.1 > 0.2 et 0.3 ; 0.4 > 0.2 et 0.3 ; 0.5 > 0.2, 0.3 et **0.4** ; 0.6 > 0.2, 0.3 et **0.4** |
+| événements extraits | 8 | 0.1, 0.4, 0.5 et 0.6 > 0.2 et 0.3 |
+| couverture | 6 | 0.1, 0.5 et 0.6 > 0.2 et 0.3 |
+| rappel du noyau | 5 | 0.4 > 0.3 ; 0.5 et 0.6 > 0.2 et 0.3 |
+| catégories | 5 | 0.4 > 0.2 ; 0.5 et 0.6 > 0.2 et 0.3 |
+| dates | 3 | 0.4 > 0.1 et 0.2 ; 0.6 > 0.1 |
+| précision | 2 | 0.2 > 0.1 ; 0.6 > 0.1 |
+
+Rapporté aux cinq pas de la série, **trois produisent un effet qui survive face à
+la version qui les précède immédiatement** : le glossaire (0.1 → 0.2), la règle
+d'énumération (0.3 → 0.4) et le changement d'état collectif (0.4 → 0.5). Les
+deux autres — le fait réel après la divergence et le garde-fou de date — ne
+séparent aucune paire sur aucune mesure face à leur devancière.
+
+Et ces trois pas ne vont pas tous dans le même sens. Le glossaire **gagne** la
+précision, 0,772 [0,736–0,839] → 0,926 [0,880–0,933], et **perd** trois mesures
+avec la même netteté : le rappel d'ensemble, 0,415 [0,362–0,500] → 0,287
+[0,234–0,298], la couverture, 0,607 → 0,482, et le nombre d'événements, 53 → 30.
+C'est un arbitrage, pas une amélioration : il achète de la précision en touchant
+moins de texte. La règle d'énumération et le changement d'état collectif, eux,
+ne séparent aucune paire en perte.
 
 **Quatre énoncés publiés plus haut tombent.**
 
 1. « Le resserrement a coûté cinq des 41 faits du noyau. » Non démontré : le
    rappel du noyau vaut 0,610 [0,512–0,683] en 0.1 et 0,488 [0,415–0,561] en
-   0.2, et ces étendues se recouvrent. Le gain de précision, lui, tient —
-   0,772 [0,736–0,839] contre 0,926 [0,880–0,933], séparation complète. Le
-   glossaire a donc acheté de la précision sans qu'une perte sur le noyau puisse
-   lui être imputée.
+   0.2, et ces étendues se recouvrent. C'est l'énoncé qui est en cause, pas
+   l'idée d'un coût : le glossaire perd le rappel d'ensemble, la couverture et
+   le nombre d'événements avec une séparation complète. Mais la perte qui lui
+   était imputée, cinq faits nommés du noyau, ne se démontre pas.
 2. « 0.6 est la meilleure condition mesurée, et de loin. » Sa médiane de rappel
    du noyau est bien la plus haute, mais elle n'est séparée ni de 0.5 ni de 0.4.
    « De loin » ne vaut que face à 0.2 et 0.3.
@@ -795,9 +811,9 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    franchit les trois seuils ensemble.
 5. ~~La phrase qui énonce plusieurs faits datés sans donner plus d'un
    événement.~~ ~~La transformation collective sans date.~~ Faits le 7 novembre
-   2026 : consignes 0.4 puis 0.5 et son garde-fou 0.6. À cinq passes, seule la
-   règle d'énumération sépare une paire ; le changement d'état collectif et le
-   garde-fou de date n'en séparent aucune (§ 5). L'absence énoncée a été
+   2026 : consignes 0.4 puis 0.5 et son garde-fou 0.6. À cinq passes, la règle
+   d'énumération et le changement d'état collectif séparent chacun une paire
+   face à leur devancière ; le garde-fou de date n'en sépare aucune (§ 5). L'absence énoncée a été
    essayée le même jour, dans deux rédactions, et non retenue : la mesure
    montre surtout que la place d'une règle dans la consigne pèse plus que son
    contenu, ce qui justifiait de refaire l'étape 3 avant d'ajouter une règle. ~~La citation qui franchit une frontière de phrase.~~ Mesurée
