@@ -107,7 +107,7 @@ spéculatif retiré n'y changent rien — deux passes identiques ont rendu 44 pu
 Chaque variante est donc lancée **cinq fois au moins**, et ses résultats se
 publient en médiane avec l'étendue des passes, jamais en chiffre unique. Deux
 passes ne servent qu'à dégrossir et ne portent aucune conclusion : c'est faute
-de passes que la comparaison des domaines 0.2, 0.3 et 0.4 reste indécise sur la
+de passes que la comparaison des domaines 0.2 à 0.6 reste indécise sur la
 fiabilité du découpage des énumérations. Le nombre de cinq est un choix à
 revoir une fois connue la dispersion propre à chaque condition.
 
@@ -119,9 +119,12 @@ revoir une fois connue la dispersion propre à chaque condition.
   passes, et l'étendue se publie à côté : une condition dont les passes
   encadrent le seuil n'est pas déclarée suffisante.
 - **Où l'on en est au 7 novembre 2026**, sur le seul scénario qui ait une
-  référence : le meilleur mesuré est rappel du noyau 0,62, précision 0,88,
-  catégories 0,88, dates 0,75 (diagnostic § 5). Aucun des trois seuils n'est
-  atteint. Ils ne sont pas abaissés pour autant : ils disent ce qu'il faudrait
+  référence : la meilleure condition mesurée est le domaine 0.6, avec un rappel
+  du noyau de 0,707 dans ses deux passes, une précision de 0,82, des catégories
+  à 0,90, des dates à 0,79 et 64 à 66 % des paragraphes couverts (diagnostic
+  § 5). Aucun des trois seuils n'est atteint. Ces chiffres viennent de deux
+  passes là où ce protocole en demande cinq : ils situent, ils ne concluent pas.
+  Les seuils ne sont pas abaissés pour autant : ils disent ce qu'il faudrait
   pour confirmer l'hypothèse, et ils constatent qu'elle ne l'est pas.
 - **Gain de productivité** : temps humain total avec l'atelier (relecture et
   correction comprises) ≤ 50 % du temps de la méthode humaine seule, à qualité

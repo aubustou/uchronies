@@ -418,7 +418,8 @@ pas de trancher.
 
 Le domaine n'est donc pas resté en 0.3 par une preuve : un non-événement dans la
 liste est visible et le correcteur l'ôte, un fait manquant est invisible. La
-comparaison 0.2 / 0.3 reste à refaire avec assez de passes par condition (§ 7).
+série entière des consignes reste à refaire avec assez de passes par condition
+(§ 7).
 
 **Découper sous la phrase.** Le cache des segments tranche l'attribution : pour la
 phrase de Galien, le modèle rend lui-même un seul événement, ni la fusion ni la
@@ -427,8 +428,8 @@ vérification n'y sont pour rien. La consigne 0.4 lui dit donc qu'une phrase qui
 date, qu'une citation peut être une proposition, et qu'il ne faut jamais écraser
 plusieurs dates en `null` faute de pouvoir choisir.
 
-**C'est la meilleure condition mesurée, et elle ne doit rien qu'à la consigne.**
-Moyennes sur deux passes, contre 0.2 : rappel du noyau 0,46 → 0,62, catégories
+**C'est, à ce stade de la série, la meilleure condition mesurée, et elle ne doit
+rien qu'à la consigne.** Moyennes sur deux passes, contre 0.2 : rappel du noyau 0,46 → 0,62, catégories
 0,75 → 0,88, dates 0,70 → 0,73, pour une précision quasi intacte, 0,91 → 0,88.
 Les cinq non-événements que 0.2 avait chassés ne reviennent dans aucune des deux
 passes ; les cinq extraits non réclamés sont la négation déjà connue et des
@@ -545,8 +546,8 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    référence corrigée à la main (§ 5) ; reste trois scénarios du corpus, avec
    raisonnement désactivé, moyen et complet, et température 0 contre 1 — chaque
    condition demandant plusieurs passes, le serveur n'étant pas déterministe
-   (§ 5). Première chose à y passer : la comparaison 0.2 / 0.3 du domaine, que
-   deux passes par condition laissent indécise.
+   (§ 5). Première chose à y passer : la série des consignes du domaine, de 0.1
+   à 0.6, dont chaque comparaison ne repose aujourd'hui que sur deux passes.
 4. Constituer les dix références corrigées à la main (voir `PROTOCOLE.md`). La
    première existe : `references/179-varron.reference.json`. Les seuils de
    `PROTOCOLE.md` sont à réécrire sur le rappel du noyau — le meilleur mesuré est
