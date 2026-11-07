@@ -92,6 +92,9 @@ classement:
 entites:
   personnages:
     - charles-fourier
+editorial:
+  motifs:
+    - litterature-autrement
 relations:
   variantes: []
   scenarios_apparentes:

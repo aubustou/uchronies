@@ -35,6 +35,9 @@ classement:
     - institutionnelle
   tonalites:
     - ambigue
+editorial:
+  motifs:
+    - litterature-autrement
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -63,6 +63,9 @@ classement:
 entites:
   personnages_libres:
     - André Franquin
+editorial:
+  motifs:
+    - litterature-autrement
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -47,6 +47,8 @@ classement:
 editorial:
   question_centrale: >-
     Comment reconnaître des souvenirs fantastiques authentiques lorsque la littérature les a mêlés à ses propres inventions ?
+  motifs:
+    - litterature-autrement
 entites:
   personnages: []
   personnages_libres:
