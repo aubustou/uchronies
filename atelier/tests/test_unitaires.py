@@ -95,6 +95,10 @@ def test_compte_les_citations_a_cheval_sans_se_tromper_sur_les_abreviations():
     # La phrase suivante peut commencer par un guillemet ouvrant ou un chiffre.
     assert coupures_de_phrase("Il arrive en 1792. « Brunswick ne poursuit pas », écrit-il") == 1
     assert coupures_de_phrase("Le foirail s'agrandit. 8 000 bêtes y passent") == 1
+    # Le guillemet fermant et la parenthèse sont séparés du point par une espace.
+    assert coupures_de_phrase("« Il arrive. » Puis il part sans attendre") == 1
+    assert coupures_de_phrase("le registre le dit (voir plus haut.) Puis la dispute éclate") == 1
+    assert coupures_de_phrase("Il hésite… Puis il paie la vache devant témoins") == 1
 
 
 def test_dates_attestees_et_precision():

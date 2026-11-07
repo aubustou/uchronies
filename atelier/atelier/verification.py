@@ -83,11 +83,14 @@ def contient(texte: str, fragment: str) -> bool:
 # le cas fréquent. « av. J.-C. pour son épouse » ne compte pas.
 ABREVIATIONS = frozenset("av apr etc cf ibid vol art chap fig no nos p pp m mme mlle mgr dr st ste env ca".split())
 # Le signe peut être séparé du mot par une espace, fine ou insécable, comme le
-# veut la typographie française pour « ? » et « ! ». La phrase suivante peut
-# commencer par une majuscule, un chiffre ou un guillemet ouvrant. Le motif
-# s'arrête sur une anticipation, pour que deux coupures voisines — « av. J.-C. »
-# suivi d'une nouvelle phrase — soient examinées l'une après l'autre.
-_COUPURE = re.compile(r"(\S+?)\s*([.!?]+)[\"»”’]?(?=\s+[«“\"\'(]?\s*[0-9A-ZÀ-ÝŒ])")
+# veut la typographie française pour « ? » et « ! », et suivi d'un guillemet
+# fermant ou d'une parenthèse eux-mêmes séparés par une espace (« Il arrive. »
+# Puis il part). Les points de suspension comptent comme une fin de phrase. La
+# phrase suivante peut commencer par une majuscule, un chiffre ou un guillemet
+# ouvrant, celui-ci suivi de son espace. Le motif s'arrête sur une anticipation,
+# pour que deux coupures voisines — « av. J.-C. » suivi d'une nouvelle phrase —
+# soient examinées l'une après l'autre.
+_COUPURE = re.compile(r"(\S+?)\s*([.!?…]+)(?:\s*[\"»”’)\]]+)?(?=\s+[«“\"\'(]?\s*[0-9A-ZÀ-ÝŒ])")
 
 
 def coupures_de_phrase(citation: str) -> int:
