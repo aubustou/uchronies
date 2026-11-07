@@ -1,0 +1,570 @@
+{
+  "document": "scenarios_par_classe/01 - I. Antiquité/179 - Varron démontre les contagions invisibles/scenario.md",
+  "note": "Référence corrigée à la main sur le texte seul, sans regarder aucune extraction. Un événement = une transformation ou une situation que le texte attache à une date ou à une période ; sont exclues les mentions, les réserves de l'auteur, les raisonnements et les appréciations générales. Au plus un événement par phrase, pour qu'un événement extrait ne puisse pas être réclamé par deux attendus. `date_iso` ne porte que la date que le texte écrit dans le même paragraphe ou dans le titre qui le gouverne ; une date relative reste nulle. La catégorie suit ce que la phrase AFFIRME : quand son sujet est un fait réel mais que son prédicat porte sur la branche, elle est uchronique. `niveau` vaut `noyau` pour les faits qu'aucune extraction sérieuse ne peut manquer (événements réels datés, point de divergence, jalons nommés de la branche) et `complet` pour le reste.",
+  "evenements": [
+    {
+      "citation": "Chauffage, couvercles, nettoyage et éloignement des malades deviennent des essais pratiques",
+      "categorie": "evenement_uchronique",
+      "date_iso": "-0037",
+      "niveau": "complet"
+    },
+    {
+      "citation": "compose *De re rustica* autour de 37 av. J.-C.",
+      "categorie": "evenement_historique",
+      "date_iso": "-0037",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "L'ouvrage est adressé à son épouse Fundania, qui vient d'acquérir un domaine",
+      "categorie": "evenement_historique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "il conseille d'éviter les lieux marécageux où pourraient naître des créatures minuscules",
+      "categorie": "evenement_historique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les Romains disposent déjà de techniques empiriques de conservation",
+      "categorie": "contexte_historique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "La République est alors prise entre les arrangements d'Octave, de Marc Antoine et de Lépide",
+      "categorie": "contexte_historique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les bâtiments médicaux militaires que l'archéologie permet d'identifier avec assurance sont surtout ceux du Haut-Empire",
+      "categorie": "contexte_historique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Varron transforme son intuition en série comparative et consigne aussi les résultats qui lui déplaisent",
+      "categorie": "evenement_divergence",
+      "date_iso": "-0037",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "la méthode n'autorise d'abord que des précautions réversibles",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Fundania presse son mari de mettre ses conseils à l'épreuve",
+      "categorie": "evenement_uchronique",
+      "date_iso": "-0037",
+      "niveau": "complet"
+    },
+    {
+      "citation": "Varron charge Lucceius Nerva, un affranchi fictif qui tient les comptes des celliers, de préparer plusieurs séries modestes",
+      "categorie": "evenement_uchronique",
+      "date_iso": "-0037",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les dépenses de bois, l'état des bouchons, l'odeur, le dépôt et les insectes sont inscrits sur des tablettes",
+      "categorie": "evenement_uchronique",
+      "date_iso": "-0037",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le moût suit sa fermentation dans tous les récipients, mais les cuves mal nettoyées tournent plus souvent",
+      "categorie": "evenement_uchronique",
+      "date_iso": "-0037",
+      "niveau": "complet"
+    },
+    {
+      "citation": "L'eau chauffée puis tenue à l'abri garde plus longtemps une apparence et une odeur stables",
+      "categorie": "evenement_uchronique",
+      "date_iso": "-0037",
+      "niveau": "complet"
+    },
+    {
+      "citation": "Le grain fermé échappe mieux aux insectes, sans les faire disparaître",
+      "categorie": "evenement_uchronique",
+      "date_iso": "-0037",
+      "niveau": "complet"
+    },
+    {
+      "citation": "Lorsqu'un peu de liquide altéré est introduit dans une eau fraîche, celle-ci se trouble parfois plus vite",
+      "categorie": "evenement_uchronique",
+      "date_iso": "-0037",
+      "niveau": "complet"
+    },
+    {
+      "citation": "Il écrit que le feu et la propreté interrompent certaines altérations",
+      "categorie": "evenement_uchronique",
+      "date_iso": "-0037",
+      "niveau": "complet"
+    },
+    {
+      "citation": "Le petit mémorandum qu'il baptise, dans cette chronologie, *De minutis causis*",
+      "categorie": "evenement_uchronique",
+      "date_iso": "-0037",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Un ouvrier fictif, Datus, souffre de diarrhée après une semaine de travail",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Lucceius l'installe à l'écart, lui procure une eau chauffée et nettoie les récipients qu'il a touchés",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Datus guérit",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Un second malade, traité de la même manière quelques mois plus tard, ne guérit pas",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Il recommande l'isolement lorsque la proximité paraît dangereuse",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Deux troupeaux placés à des endroits différents connaissent des pertes inégales",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Un tenant, Aulus Postumius, refuse d'abandonner ses pratiques religieuses",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Dans les copies ultérieures, certains lecteurs font du marais une fabrique d'« animalcules »",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Varron joint plutôt son mémorandum à quelques rouleaux envoyés à des propriétaires",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Lucceius conserve les tablettes originales",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "des copies abrégées perdent déjà les essais négatifs et conservent surtout les recettes",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "la colonie fondée par Lucius Munatius Plancus en 43 av. J.-C.",
+      "categorie": "evenement_historique",
+      "date_iso": "-0043",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Des marchands, soldats démobilisés et régisseurs font voyager les pratiques",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Un médecin grec fictif établi à Pouzzoles, Nikanor, trouve les jarres convaincantes pour le vin et le grain",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Il met à part les linges d'hommes atteints de dysenterie",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Son bref commentaire devient le premier texte de la tradition à distinguer les aliments avariés",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "le traité de Vitruve consacre son livre VIII à la recherche et à l'examen des eaux",
+      "categorie": "evenement_historique",
+      "date_iso": "-0020",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les copies varroniennes circulent dans le même milieu d'ingénieurs",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Quelques constructeurs ajoutent des décantations, des couvercles de citerne et des accès permettant le nettoyage",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Après Actium, la stabilisation progressive de l'armée offre un autre milieu où les notes peuvent survivre",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Ils reprennent des pratiques peu coûteuses lorsqu'elles le sont réellement",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "L'eau bouillie est parfois réservée aux malades",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Un rapport fictif de Nikanor sur un détachement près de Brindes compare deux semaines de diarrhées",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les officiers conservent la pratique sans trancher la théorie",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Ils accompagnent, quelques générations plus tard, l'installation des camps permanents du Principat",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Varron meurt en 27 av. J.-C.",
+      "categorie": "evenement_historique",
+      "date_iso": "-0027",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Il rassemble les tablettes et en tire une version courte, *Notes de Cumes*, destinée aux régisseurs",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les lettrés se moquent de son latin parfois maladroit",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Le sel, le vinaigre, l'air et le feu sont bientôt présentés comme des remèdes interchangeables",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "la propriété et l'entretien des eaux restent des affaires civiques, techniques et financières",
+      "categorie": "contexte_historique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Maîtres, familles de praticiens, sanctuaires, marchés et armée transmettent des savoirs concurrents",
+      "categorie": "contexte_historique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Une minorité de médecins lit les *Notes de Cumes* comme l'indice d'agents matériels",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "un praticien fictif, Cnésus, tient pour ses élèves une liste de précautions",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Leur débat, copié sous forme d'extraits",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Sous Nerva, Frontin devient *curator aquarum* de Rome",
+      "categorie": "evenement_historique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "quelques lecteurs invoquent Varron pour défendre des bassins nettoyables ou des citernes fermées",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "la réputation des *Notes de Cumes* est surtout agricole et militaire",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Elles sont abrégées, commentées et parfois attribuées à tort à Vitruve",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Galien naît vers 129 à Pergame",
+      "categorie": "evenement_historique",
+      "date_iso": "0129",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Il étudie d'abord dans sa cité, voyage après la mort de son père et ne commence sa carrière romaine qu'au début des années 160",
+      "categorie": "evenement_historique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "les recueils locaux de protocoles sont pour lui, dans la branche, une source parmi beaucoup d'autres",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Galien arrive à Rome en 161",
+      "categorie": "evenement_historique",
+      "date_iso": "0161",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "quitte la ville en 166",
+      "categorie": "evenement_historique",
+      "date_iso": "0166",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "est rappelé auprès de Marc Aurèle en 168",
+      "categorie": "evenement_historique",
+      "date_iso": "0168",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Il critique donc les disciples qui font des « animalcules » une cause unique",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "La peste antonine ruine les versions triomphales de la doctrine",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les statistiques de garnison fabriquées après coup sont contestées",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "un traité galénique perdu, connu seulement par des citations tardives, formule une réserve durable",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Des marchés sont déplacés, des voyageurs retenus, des habitations fermées et des linges brûlés",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les riches obtiennent des exemptions ; les travailleurs perdent leur revenu",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Des médecins varroniens dénoncent ces mesures",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Les guerres civiles, les ruptures de ravitaillement et les épidémies du IIIe siècle frappent les infrastructures",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Des citernes sont négligées, des camps changent de mains, des médecins et des scribes disparaissent",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "des administrations et des fortunes locales conservent les listes de nettoyage",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Aelius Statius Modestus, rassemble vers 280 des extraits de Varron",
+      "categorie": "evenement_uchronique",
+      "date_iso": "0280",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Il sépare, chose rare, quatre rubriques : fermentation, pourriture des denrées, eaux suspectes et maladies qui semblent passer entre personnes",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Certaines villes exigent un registre pour les marchands de vin ou les gardiens de fontaines",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "La preuve écrite devient un outil de négociation, de contrôle et parfois de fraude",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Les communautés chrétiennes du IVe siècle renforcent des pratiques d'assistance aux pauvres",
+      "categorie": "evenement_historique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "des diacres et des veuves reçoivent des extraits de Modestus avec des consignes très concrètes",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Leur charité rapproche aussi les personnes contagieuses",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Sous Constantin, le christianisme reçoit une faveur impériale",
+      "categorie": "evenement_historique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Basile de Césarée organise près de Césarée de Cappadoce un grand complexe de secours, la Basileias",
+      "categorie": "evenement_historique",
+      "date_iso": "0370",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "mais y place une petite controverse",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Les règles conservées prescrivent des pièces ou des récipients séparés quand l'espace le permet",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "L'exemple circule dans les réseaux épiscopaux avec des formes variées",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "les anciens textes varroniens sont relus à travers Galien, les humeurs et la théologie",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les « causes minuscules » deviennent pour certains un argument contre la fatalité",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Après 380, le christianisme impérial transforme les hiérarchies",
+      "categorie": "evenement_historique",
+      "date_iso": "0380",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "les guerres, les prélèvements et les déplacements de population rendent l'entretien des eaux plus difficile",
+      "categorie": "evenement_historique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "des règles de vie commune favorisent la conservation de gestes simples",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "Des feuillets de Varron sont copiés, mais beaucoup sont abrégés ou perdus",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "L'Orient romain, plus continu sur certains axes administratifs, conserve davantage de compilations médicales et techniques",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "complet"
+    },
+    {
+      "citation": "la déposition de Romulus Augustule met fin à l'unité impériale d'Occident",
+      "categorie": "evenement_historique",
+      "date_iso": "0476",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Des villes italiennes, gauloises ou africaines entretiennent encore des citernes",
+      "categorie": "evenement_uchronique",
+      "date_iso": "0476",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "L'Empire d'Orient conserve davantage de manuscrits",
+      "categorie": "evenement_uchronique",
+      "date_iso": "0476",
+      "niveau": "complet"
+    }
+  ]
+}

@@ -7,6 +7,8 @@ from pathlib import Path
 
 import pytest
 
+from atelier.banc import compare
+from atelier.cli import trouve_reference
 from atelier.client import Client, ErreurServeur, hote_autorise
 from atelier.config import ConfigModele, charge_config
 from atelier.documents import Document, charge_document, segmente
@@ -16,6 +18,8 @@ from atelier.schemas import DOSSIER_SCHEMAS, erreurs, schema_extraction, schema_
 from atelier.verification import date_attestee, localise, precision_de
 
 DEMO = Path(__file__).resolve().parents[1] / "demo" / "valmy-1792.md"
+REFERENCES = Path(__file__).resolve().parents[1] / "references"
+CORPUS = Path(__file__).resolve().parents[2] / "scenarios_par_classe"
 
 
 @pytest.fixture
@@ -111,6 +115,53 @@ def test_la_reference_de_demonstration_parle_le_vocabulaire_du_domaine(domaine):
     reference = json.loads(DEMO.with_name("valmy-1792.reference.json").read_text(encoding="utf-8"))
     categories = {e["categorie"] for e in reference["evenements"]}
     assert categories <= set(domaine.categories), categories - set(domaine.categories)
+
+
+def test_trouve_une_reference_rangee_a_part(tmp_path):
+    """Les documents du corpus s'appellent tous `scenario.md` : le nom ne suffit pas."""
+    dossier = tmp_path / "corpus" / "179 - Varron"
+    dossier.mkdir(parents=True)
+    document = dossier / "scenario.md"
+    document.write_text("# T\n", encoding="utf-8")
+    references = tmp_path / "references"
+    references.mkdir()
+    rangee = references / "179.reference.json"
+    rangee.write_text(json.dumps({"document": "179 - Varron/scenario.md", "evenements": []}), encoding="utf-8")
+    assert trouve_reference(document, references) == rangee
+    assert trouve_reference(document, None) is None
+    # Une référence posée à côté du document reste prioritaire.
+    voisine = document.with_name("scenario.reference.json")
+    voisine.write_text(json.dumps({"evenements": []}), encoding="utf-8")
+    assert trouve_reference(document, references) == voisine
+
+
+def test_le_banc_distingue_le_rappel_du_noyau(tmp_path):
+    """Le rappel d'ensemble dépend de la granularité du correcteur, celui du noyau non."""
+    document = tmp_path / "x.md"
+    document.write_text("# T\n\nPremier fait attendu. Second fait attendu.\n", encoding="utf-8")
+    resultat = {"evenements": [{**_ev("evenement_uchronique", "Premier fait attendu", 5), "id": "E001"}]}
+    reference = {
+        "evenements": [
+            {"citation": "Premier fait attendu", "categorie": "evenement_uchronique", "niveau": "noyau"},
+            {"citation": "Second fait attendu", "categorie": "evenement_uchronique", "niveau": "complet"},
+        ]
+    }
+    mesure = compare(resultat, document, reference)
+    assert (mesure["rappel"], mesure["rappel_noyau"]) == (0.5, 1.0)
+
+
+@pytest.mark.skipif(not CORPUS.is_dir(), reason="corpus absent d'une installation isolée de l'atelier")
+def test_les_references_du_banc_citent_le_texte_mot_pour_mot(domaine):
+    """Une citation qu'on ne retrouve plus signale un texte modifié sous sa référence."""
+    fichiers = sorted(REFERENCES.glob("*.reference.json"))
+    assert fichiers
+    for fichier in fichiers:
+        reference = json.loads(fichier.read_text(encoding="utf-8"))
+        texte = charge_document(CORPUS.parent / reference["document"]).texte
+        for evenement in reference["evenements"]:
+            assert evenement["categorie"] in domaine.categories, (fichier.name, evenement)
+            assert evenement["niveau"] in ("noyau", "complet"), (fichier.name, evenement)
+            assert localise(evenement["citation"], texte), (fichier.name, evenement["citation"])
 
 
 def test_lit_json_tolere_cloture_de_code():

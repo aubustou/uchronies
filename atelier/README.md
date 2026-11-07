@@ -25,7 +25,7 @@ entité non nommée est retirée ; aucune relation causale n'est extraite.
 | Segmentation, positions, validation de schéma, vérification des citations et des dates, doublons, chronologie, rapport, journal, reprise | **Testé** (16 tests) ; segmentation vérifiée sur les 250 scénarios du corpus |
 | Client OpenAI, nouvelles tentatives, garde-fou de souveraineté | **Testé** contre un vrai serveur HTTP local factice |
 | Lecture PDF (texte) | **Testé** sur un PDF minimal ; PDF image non pris en charge (OCR ou vision à venir) |
-| Nemotron sur DGX Spark, sortie structurée vLLM, débit, énergie | **Mesuré le 6 novembre 2026** sur le Spark : sonde complète, extraction de la démonstration, banc. Rappel 0,75 et précision 1,0 face à la référence. Voir `docs/DIAGNOSTIC.md` § 5 |
+| Nemotron sur DGX Spark, sortie structurée vLLM, débit, énergie | **Mesuré les 6 et 7 novembre 2026** sur le Spark : sonde complète, extraction de la démonstration, banc. Rappel 0,75 et précision 1,0 face à la référence de démonstration ; sur un scénario du corpus et sa référence corrigée à la main, rappel du noyau 0,55 et précision 0,83. Voir `docs/DIAGNOSTIC.md` § 5 |
 | Mémoire GPU | **Illisible sur GB10** : `nvidia-smi` répond « Not Supported ». La puissance, elle, se lit |
 | Images, coordinateur multi-agents, interface Web | **Pas encore construits** |
 
@@ -66,6 +66,7 @@ bash scripts/audit_spark.sh              # 1. audit en lecture seule du Spark
 atelier sonder                           # 2. ce que le serveur fait vraiment
 atelier extraire scenario.md             # 3. JSON + rapport dans travail/<doc>-<empreinte>/
 atelier banc a.md b.md --sortie banc     # 4. mesures, comparées aux *.reference.json
+atelier banc scenario.md --references references   # référence rangée hors du corpus
 atelier schemas                          # exporte les schémas JSON du domaine
 python scripts/demo_hors_ligne.py        # démonstration sans GPU (faux modèle)
 ```
@@ -84,7 +85,10 @@ des paramètres du modèle.
 - `journal.jsonl` — une ligne par opération : durées, jetons, validité. Ni texte
   de document, ni clé.
 - `banc.json` / `banc.md` — mesures machine, GPU (si lisibles), comparaison aux
-  références.
+  références. Deux rappels y figurent : celui de toute la référence, qui dépend
+  de la granularité du correcteur, et celui de son `noyau` — les événements
+  qu'aucune extraction sérieuse ne peut manquer, les seuls sur lesquels un seuil
+  a un sens.
 
 ## Sécurité
 
@@ -116,6 +120,7 @@ atelier/      moteur : documents, client, extraction, vérification, rapport, ba
   domaines/   règles propres à un corpus (TOML)
   schemas/    schémas JSON exportés (un test vérifie qu'ils sont à jour)
 demo/         document de démonstration et sa référence corrigée à la main
+references/   références corrigées à la main pour des documents du corpus
 docs/         DIAGNOSTIC.md (audit, contraintes, architecture), PROTOCOLE.md (évaluation)
 scripts/      audit du Spark, démonstration hors ligne
 tests/        tests unitaires et d'intégration (faux serveur HTTP)

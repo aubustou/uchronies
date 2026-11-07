@@ -2,7 +2,16 @@
 
 Une référence est un fichier `<document>.reference.json`, corrigé à la main :
 
-    {"evenements": [{"citation": "...", "categorie": "evenement_divergence", "date_iso": "1940-06"}]}
+    {"evenements": [{"citation": "...", "categorie": "evenement_divergence",
+                     "date_iso": "1940-06", "niveau": "noyau"}]}
+
+Elle peut aussi vivre à l'écart du corpus, dans le dossier passé à
+`--references`, et déclarer alors le document qu'elle corrige par un champ
+`document` qui termine le chemin de celui-ci.
+
+`niveau` est facultatif et vaut `noyau` pour les événements qu'aucune
+extraction sérieuse ne peut manquer : un rappel d'ensemble dépend de la
+granularité du correcteur, le rappel du noyau beaucoup moins.
 
 Un événement extrait correspond à un événement de référence lorsque leurs
 passages se chevauchent dans le document. On en tire rappel, précision,
@@ -120,6 +129,8 @@ def compare(resultat: dict, chemin_document: Path, reference: dict) -> dict:
             attendus.append({**ref, "passage": {"debut": position[0], "fin": position[1]}})
     trouves = resultat["evenements"]
     apparies, categories_justes, dates_justes, dates_comparables = 0, 0, 0, 0
+    noyau = sum(1 for ref in attendus if ref.get("niveau") == "noyau")
+    apparies_noyau = 0
     utilises: set[str] = set()
     manques: list[str] = []
     for ref in attendus:
@@ -138,6 +149,7 @@ def compare(resultat: dict, chemin_document: Path, reference: dict) -> dict:
             continue
         utilises.add(candidat["id"])
         apparies += 1
+        apparies_noyau += ref.get("niveau") == "noyau"
         categories_justes += candidat["categorie"] == ref["categorie"]
         if ref.get("date_iso") is not None or candidat["date"]["iso"] is not None:
             dates_comparables += 1
@@ -151,6 +163,7 @@ def compare(resultat: dict, chemin_document: Path, reference: dict) -> dict:
         "extraits": len(trouves),
         "apparies": apparies,
         "rappel": taux(apparies, len(attendus)),
+        "rappel_noyau": taux(apparies_noyau, noyau),
         "precision": taux(apparies, len(trouves)),
         "categories_exactes": taux(categories_justes, apparies),
         "dates_exactes": taux(dates_justes, dates_comparables),
@@ -172,14 +185,18 @@ def ecrit_banc(dossier: Path, lignes: list[dict], contexte: dict) -> tuple[Path,
     dossier.mkdir(parents=True, exist_ok=True)
     chemin_json = dossier / "banc.json"
     chemin_json.write_text(json.dumps({"contexte": contexte, "documents": lignes}, ensure_ascii=False, indent=2))
-    entete = "| document | segments | durée machine (s) | jetons sortie | retenus | rejetés | rappel | précision | catégories | dates |"
-    tableau = [entete, "|" + "---|" * 10]
+    entete = (
+        "| document | segments | durée machine (s) | jetons sortie | retenus | rejetés "
+        "| rappel | rappel noyau | précision | catégories | dates |"
+    )
+    tableau = [entete, "|" + "---|" * 11]
     for ligne in lignes:
         c = ligne.get("comparaison") or {}
         tableau.append(
             f"| {Path(ligne['document']).name} | {ligne['mesures']['segments']} | {ligne['mesures']['duree_machine_s']} "
             f"| {ligne['mesures']['jetons_sortie']} | {ligne['evenements_retenus']} | {ligne['mesures']['evenements_rejetes']} "
-            f"| {c.get('rappel')} | {c.get('precision')} | {c.get('categories_exactes')} | {c.get('dates_exactes')} |"
+            f"| {c.get('rappel')} | {c.get('rappel_noyau')} | {c.get('precision')} "
+            f"| {c.get('categories_exactes')} | {c.get('dates_exactes')} |"
         )
     manques = []
     for ligne in lignes:

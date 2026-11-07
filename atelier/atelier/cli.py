@@ -108,11 +108,32 @@ def cmd_sonder(args: argparse.Namespace, config: Config) -> int:
     return 0 if all(t["ok"] for t in rapport["tests"].values()) else 1
 
 
+def trouve_reference(chemin: Path, dossier: Path | None) -> Path | None:
+    """Référence collée au document, sinon cherchée dans `dossier`.
+
+    Les documents du corpus s'appellent tous `scenario.md` : une référence
+    rangée à part ne peut donc pas être retrouvée par le nom du fichier. Elle
+    déclare le document qu'elle corrige dans un champ `document`, qui doit
+    terminer le chemin de celui-ci.
+    """
+    voisine = chemin.with_name(chemin.stem + ".reference.json")
+    if voisine.is_file():
+        return voisine
+    if dossier is None:
+        return None
+    cible = str(chemin.resolve())
+    for candidate in sorted(dossier.glob("*.reference.json")):
+        declare = json.loads(candidate.read_text(encoding="utf-8")).get("document")
+        if declare and cible.endswith(str(Path(declare))):
+            return candidate
+    return None
+
+
 def cmd_banc(args: argparse.Namespace, config: Config) -> int:
     atelier = _atelier(config)
     lignes = []
     for chemin in args.fichiers:
-        reference = chemin.with_name(chemin.stem + ".reference.json")
+        reference = trouve_reference(chemin, args.references)
         if args.sans_cache:
             config.dossier_travail = args.sortie / f"travail-{time.time_ns()}"
             atelier = _atelier(config)
@@ -122,13 +143,12 @@ def cmd_banc(args: argparse.Namespace, config: Config) -> int:
         lignes.append(
             {
                 "document": str(chemin),
+                "reference": str(reference) if reference else None,
                 "duree_totale_s": total.duree,
                 "mesures": _resume(mesures),
                 "evenements_retenus": len(resultat["evenements"]),
                 "gpu": sonde.synthese(),
-                "comparaison": compare(resultat, chemin, json.loads(reference.read_text()))
-                if reference.is_file()
-                else None,
+                "comparaison": compare(resultat, chemin, json.loads(reference.read_text())) if reference else None,
             }
         )
         print(f"{chemin.name} : {total.duree:.1f} s")
@@ -159,6 +179,11 @@ def main(argv: list[str] | None = None) -> int:
     banc.add_argument("fichiers", nargs="+", type=Path)
     banc.add_argument("--sortie", type=Path, default=Path("banc"))
     banc.add_argument("--sans-cache", action="store_true", help="ignore les extractions déjà en cache")
+    banc.add_argument(
+        "--references",
+        type=Path,
+        help="dossier de références rangées à l'écart du corpus (champ `document`)",
+    )
     banc.set_defaults(action=cmd_banc)
     args = parser.parse_args(argv)
     try:
