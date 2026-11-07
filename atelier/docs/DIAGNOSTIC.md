@@ -548,9 +548,10 @@ qui cesse a eu lieu.
 
 Écrite en paragraphe à part, elle donne 53 et 61 événements : précision 0,870 en
 moyenne contre 0,816, catégories 0,931 contre 0,901 — dont 0,957, le meilleur
-relevé —, rappel du noyau inchangé à 0,695, et des dates qui tombent de 0,792 à
-0,711. Les chiffres bruts disent où : le modèle attache moins de dates, 19
-appariements datés contre 21 et 22, et n'en réussit plus que 13 ou 14 contre 17.
+relevé —, rappel du noyau en léger retrait, 0,695 contre 0,707, et des dates qui
+tombent de 0,792 à 0,711. Les chiffres bruts disent où : le modèle attache
+moins de dates, 19 appariements datés contre 21 et 22, et n'en réussit plus que
+13 ou 14 contre 17.
 
 La même règle, repliée en incise dans la phrase qui énumérait déjà ce qui n'est
 pas un événement, donne **83 et 81 événements** : rappel du noyau 0,805 en
@@ -640,8 +641,9 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
 4. Constituer les dix références corrigées à la main (voir `PROTOCOLE.md`).
    Deux existent : `references/179-varron.reference.json`, exhaustive, et
    `references/335-henri-iv.reference.json`, limitée à son noyau. Les seuils de
-   `PROTOCOLE.md` sont à réécrire sur le rappel du noyau — le meilleur mesuré est
-   0,66, loin du 0,85 qu'ils demandent.
+   `PROTOCOLE.md` portent désormais sur le rappel du noyau : il vaut 0,707 sur
+   179, sous le seuil de 0,85, et 0,92 sur 335, au-dessus. Aucun document ne
+   franchit les trois seuils ensemble.
 5. ~~La phrase qui énonce plusieurs faits datés sans donner plus d'un
    événement.~~ ~~La transformation collective sans date.~~ Faits le 7 novembre
    2026 : consignes 0.4 puis 0.5 et son garde-fou 0.6, meilleure condition
