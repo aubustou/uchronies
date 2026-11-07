@@ -14,7 +14,9 @@ Commune et la Troisième République.
 Chaque classe dispose d'abord de sa centaine habituelle (`700` à `799` pour
 la classe VII). En cas de dépassement, le numéro reçoit le préfixe `100` :
 `100700`, `100701`, etc. Cette réserve évite toute collision avec les
-centaines des classes ultérieures.
+centaines des classes ultérieures. Son suffixe peut dépasser deux chiffres :
+`100799`, `1007100`, puis `1007129` restent des numéros de la classe VII,
+comme le vérifie `uchronies-verifier`.
 
 | Classe | Période |
 | --- | --- |
