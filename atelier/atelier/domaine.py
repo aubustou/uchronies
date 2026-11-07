@@ -48,5 +48,9 @@ def charge_domaine(nom_ou_chemin: str) -> Domaine:
         categories=dict(donnees["categories_evenement"]),
         types_entite=dict(donnees["types_entite"]),
         consigne=donnees["consigne"]["texte"].strip(),
+        # L'empreinte couvre le fichier entier, commentaires compris : elle change
+        # quand on note une mesure en tête du domaine, sans que les règles bougent.
+        # Pour retrouver quelle consigne a produit un résultat, c'est son
+        # `empreinte_consigne` qui sert.
         empreinte=hashlib.sha256(brut).hexdigest()[:16],
     )

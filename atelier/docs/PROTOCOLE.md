@@ -113,10 +113,26 @@ spéculatif retiré n'y changent rien — deux passes identiques ont rendu 44 pu
 
 Chaque variante est donc lancée **cinq fois au moins**, et ses résultats se
 publient en médiane avec l'étendue des passes, jamais en chiffre unique. Deux
-passes ne servent qu'à dégrossir et ne portent aucune conclusion : c'est faute
-de passes que la comparaison des domaines 0.2 à 0.6 reste indécise sur la
-fiabilité du découpage des énumérations. Le nombre de cinq est un choix à
-revoir une fois connue la dispersion propre à chaque condition.
+passes ne servent qu'à dégrossir et ne portent aucune conclusion : la série des
+consignes 0.1 à 0.6, refaite à cinq passes le 7 novembre 2026, a renversé
+quatre énoncés que deux passes avaient donnés pour acquis (diagnostic § 5). Le
+nombre de cinq est un choix à revoir une fois connue la dispersion propre à
+chaque condition.
+
+Deux exigences s'y ajoutent, l'une et l'autre apprises d'un défaut de cette
+série :
+
+- **Une seule configuration pour toutes les conditions comparées**, et elle se
+  relit dans le `resultat.json` de chaque passe plutôt que dans l'intention. La
+  première série comparait six consignes dont une seule tournait en décodage
+  guidé, ce qui mêlait la consigne au mode de décodage.
+- **Passes entrelacées par tour**, une de chaque condition à chaque tour, pour
+  qu'une dérive du serveur ne se confonde pas avec l'effet d'une condition.
+
+Un écart entre deux conditions ne se déclare qu'à **séparation complète** des
+deux séries de cinq passes — les cinq de l'une au-dessus des cinq de l'autre,
+ce qui vaut 2/252 sous l'hypothèse qu'elles se valent. Un écart de médianes dont
+les étendues se recouvrent se publie comme tel, sans conclusion.
 
 ## Critères de décision, fixés avant les résultats
 
@@ -125,19 +141,18 @@ revoir une fois connue la dispersion propre à chaque condition.
   l'accord humain de moins de 5 points. Le seuil porte sur la médiane des cinq
   passes, et l'étendue se publie à côté : une condition dont les passes
   encadrent le seuil n'est pas déclarée suffisante.
-- **Où l'on en est au 7 novembre 2026.** Sur 179, le seul scénario qui ait une
-  référence exhaustive, la meilleure condition mesurée est le domaine 0.6 :
-  rappel du noyau 0,707 dans ses deux passes, précision 0,82, catégories 0,90,
-  dates 0,79. Aucun des trois seuils n'y est atteint. Sur 335, dont la référence
-  ne relève que le noyau, le même domaine atteint 0,92 de rappel du noyau, 0,87
-  de catégories et 0,86 de dates (diagnostic § 5) : **le seuil de rappel du
-  noyau y est franchi**, ses deux passes étant au-dessus de 0,85 ; les dates
-  restent loin de 0,95 ; la précision n'y est pas évaluable, faute de référence
-  exhaustive. Ces chiffres viennent de deux passes là où ce protocole en demande
-  cinq : ils situent, ils ne concluent pas. Les seuils ne sont pas abaissés pour
-  autant, et l'hypothèse n'est confirmée nulle part : les trois doivent être
-  atteints ensemble sur un même document, et là où le rappel du noyau les
-  franchit, les dates restent basses et la précision n'est pas mesurée.
+- **Où l'on en est au 7 novembre 2026, au soir.** Sur 179, le seul scénario qui
+  ait une référence exhaustive, la série des six consignes a été refaite à cinq
+  passes chacune (diagnostic § 5). La meilleure médiane de rappel du noyau est
+  **0,659** [0,585–0,780], au domaine 0.6, pour un seuil de 0,85 : il n'est
+  atteint par aucune condition, et le chiffre de 0,707 publié dans la journée
+  était celui de deux passes, au-dessus de la médiane des cinq. La précision
+  médiane y est 0,868 et les dates 0,783, donc les trois seuils restent
+  inatteints sur ce document. Sur 335, dont la référence ne relève que le
+  noyau, deux passes donnaient 0,92 de rappel du noyau : elles situent, elles
+  ne concluent pas, et les cinq passes y restent à faire. Les seuils ne sont
+  pas abaissés pour autant, et l'hypothèse n'est confirmée nulle part : les
+  trois doivent être atteints ensemble sur un même document.
 - **Gain de productivité** : temps humain total avec l'atelier (relecture et
   correction comprises) ≤ 50 % du temps de la méthode humaine seule, à qualité
   égale.
