@@ -76,10 +76,18 @@ def contient(texte: str, fragment: str) -> bool:
     return localise(fragment, texte) is not None
 
 
-# Abréviations françaises dont le point ne termine pas une phrase. « J.-C. » est
-# traité par la règle de l'initiale : un mot d'une seule lettre.
+# Abréviations françaises dont le point ne termine pas une phrase, et initiales
+# d'un seul caractère (« Léonard C. Chabrol »). « J.-C. » n'y figure pas : en fin
+# de phrase il ne se distingue pas d'un « av. J.-C. » au milieu d'une phrase, et
+# son point compte donc dès que la suite commence par une majuscule, ce qui est
+# le cas fréquent. « av. J.-C. pour son épouse » ne compte pas.
 ABREVIATIONS = frozenset("av apr etc cf ibid vol art chap fig no nos p pp m mme mlle mgr dr st ste env ca".split())
-_COUPURE = re.compile(r"(\S+?)([.!?])[\"»]?\s+([A-ZÀ-ÝŒ])")
+# Le signe peut être séparé du mot par une espace, fine ou insécable, comme le
+# veut la typographie française pour « ? » et « ! ». La phrase suivante peut
+# commencer par une majuscule, un chiffre ou un guillemet ouvrant. Le motif
+# s'arrête sur une anticipation, pour que deux coupures voisines — « av. J.-C. »
+# suivi d'une nouvelle phrase — soient examinées l'une après l'autre.
+_COUPURE = re.compile(r"(\S+?)\s*([.!?]+)[\"»”’]?(?=\s+[«“\"\'(]?\s*[0-9A-ZÀ-ÝŒ])")
 
 
 def coupures_de_phrase(citation: str) -> int:

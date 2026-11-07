@@ -89,6 +89,12 @@ def test_compte_les_citations_a_cheval_sans_se_tromper_sur_les_abreviations():
     assert coupures_de_phrase("il signe avec M. Chabrol devant témoins") == 0
     # Mais il la termine quand une phrase recommence vraiment après.
     assert coupures_de_phrase("composé vers 37 av. J.-C. L'ouvrage est adressé à Fundania") == 1
+    # Typographie française : « ? » et « ! » sont précédés d'une espace.
+    assert coupures_de_phrase("Qui donc a ordonné la retraite ? Kellermann l'avoue") == 1
+    assert coupures_de_phrase("Le marché ouvre enfin\u00a0! Les vendeurs reviennent") == 1
+    # La phrase suivante peut commencer par un guillemet ouvrant ou un chiffre.
+    assert coupures_de_phrase("Il arrive en 1792. « Brunswick ne poursuit pas », écrit-il") == 1
+    assert coupures_de_phrase("Le foirail s'agrandit. 8 000 bêtes y passent") == 1
 
 
 def test_dates_attestees_et_precision():
