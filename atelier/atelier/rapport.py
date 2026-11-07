@@ -36,6 +36,7 @@ def rapport_markdown(resultat: dict, mesures: Mesures) -> str:
         f"distinctes retenues : {len(resultat['entites'])}",
         f"- Dates retirées faute d'attestation : {mesures.dates_retirees}",
         f"- Citations à cheval sur deux phrases : {mesures.citations_a_cheval}",
+        f"- Événements sans date citant plusieurs années : {mesures.dates_ecrasees}",
         f"- Doublons fusionnés : {mesures.doublons_fusionnes} · contradictions signalées : {mesures.contradictions}",
         "",
     ]

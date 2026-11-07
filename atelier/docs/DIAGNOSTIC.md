@@ -759,6 +759,88 @@ Ce que cette série ne dit pas : elle porte sur 179 seul. Les trente passes
 régression d'énumération et l'ordre des conditions se retrouvent sur un document
 dense.
 
+**Trois tentatives de corriger la régression d'énumération, et leur échec.** Le
+découpage de 0.4 est ce qu'il fallait retrouver sans perdre le changement d'état
+collectif, qui porte le seul gain séparé de 0.5 sur sa devancière. Trois
+candidates ont été mesurées à cinq passes chacune, dans la même configuration et
+entrelacées :
+
+- **0.7a**, la règle d'énumération déplacée de la liste impérative vers un
+  paragraphe placé juste après le changement d'état collectif. Aucun mot changé :
+  le seul jeton qui disparaît est le tiret de puce.
+- **0.7b**, la 0.6 intacte plus une phrase qui borne le paragraphe là où il
+  déborde — « Une phrase qui donne plusieurs dates n'est pas un changement
+  graduel : elle énonce plusieurs faits, et chacun garde la sienne. »
+- **0.7c**, le paragraphe fautif déplacé après les règles impératives, pour que
+  le haut de la consigne retrouve la forme de 0.4. Aucun mot changé non plus.
+
+| condition | noyau | précision | catégories | dates | couverture | Galien, passe par passe |
+|---|---|---|---|---|---|---|
+| 0.4 énumération | 0,585 | 0,816 | 0,892 | **0,833** | 0,536 | **3, 3, 3, 3, 3** |
+| 0.6 livrée | 0,659 | 0,868 | 0,907 | 0,783 | 0,625 | 1, 1, 1, 1, 1 |
+| 0.7a règle déplacée | **0,780** | 0,883 | **0,925** | 0,737 | 0,643 | 1, 1, 1, 3, 1 |
+| 0.7b phrase de frontière | 0,634 | 0,843 | 0,878 | 0,588 | 0,607 | 1, 1, 1, 1, 1 |
+| 0.7c paragraphe déplacé | 0,683 | 0,847 | 0,904 | 0,684 | 0,607 | 1, 1, 1, 3, 3 |
+
+**Aucune ne retrouve le découpage de 0.4** : cinq passes sur cinq pour 0.4, deux
+pour 0.7c, une pour 0.7a, zéro pour 0.7b comme pour 0.6. La seule condition qui
+découpe la phrase de façon fiable est celle où le paragraphe du changement d'état
+collectif est **absent**. Trois positions et une phrase de frontière explicite
+plus tard, le conflit n'est donc pas de place : il est de fond. Un paragraphe qui
+apprend au modèle qu'un événement peut être un processus graduel sans date lui
+fait lire une phrase à trois années comme un processus, où qu'on le mette.
+
+Il coûte aussi des dates, et là le critère tranche : 0.4 est séparée au-dessus de
+0.7b et de 0.7c sur les dates. Pas au-dessus de 0.6, dont les cinq passes
+recouvrent les siennes.
+
+**0.7b est le résultat le plus instructif, et le plus désagréable.** Une phrase
+écrite pour nommer exactement le conflit n'a eu *aucun* effet sur le comportement
+qu'elle visait — zéro découpage sur cinq passes, comme sans elle — et a fait
+tomber les dates de 0,783 à 0,588. Pendant ce temps, 0.7a, qui ne change pas un
+mot et déplace seulement la règle, donne la meilleure médiane de rappel du noyau
+de toute la série, 0,780 contre 0,659. C'est la troisième fois que la place d'une
+règle pèse plus que son contenu, et cette fois les deux leviers ont été mesurés
+côte à côte.
+
+**Rien n'est retenu, et le domaine reste en 0.6.** Le rappel du noyau de 0.7a
+n'est séparé ni de 0.6 ni de 0.4 : son étendue les recouvre. Une médiane plus
+haute ne suffit pas, c'est la règle que `PROTOCOLE.md` s'est donnée.
+
+**Le défaut revient donc au code.** Le principe de l'atelier vaut ici comme pour
+la citation à cheval : ce qu'une consigne ne sait pas corriger, mais qu'un
+programme sait voir à coup sûr, n'a pas à être redemandé au modèle.
+`annees_citees` relève les années qu'une citation écrit en chiffres — trois ou
+quatre chiffres, deux seulement devant « av. J.-C. », et jamais le groupe de
+trois précédé d'un chiffre et d'une espace, qui est un séparateur de milliers
+français. Quand une citation en donne plusieurs et que l'événement ne retient
+aucune date, l'événement reçoit une alerte qui nomme les années perdues, et le
+rapport en donne le total.
+
+Son coût et sa justesse, mesurés sur les 2 172 événements des 45 passes de 179 :
+
+| consigne | événements | alertés | part |
+|---|---|---|---|
+| 0.1 | 255 | 8 | 3,1 % |
+| 0.2 | 142 | 4 | 2,8 % |
+| 0.3 | 140 | 5 | 3,6 % |
+| 0.4 | 227 | **0** | **0 %** |
+| 0.5 | 293 | 4 | 1,4 % |
+| 0.6 | 275 | 5 | 1,8 % |
+| 0.7a | 306 | 4 | 1,3 % |
+| 0.7b | 259 | 5 | 1,9 % |
+| 0.7c | 275 | 3 | 1,1 % |
+
+L'alerte tombe à zéro sur la seule consigne qui découpe, et nulle part ailleurs :
+elle mesure donc bien ce défaut-là, par un chemin indépendant de la sonde Galien,
+et les deux concordent. Elle ajoute 1 à 4 % des événements à la liste à examiner,
+contre 9 à 20 % pour la citation à cheval. Sur 179, les 38 alertes des 45 passes
+ne recouvrent que **deux** citations distinctes : la phrase sur Galien et une
+seconde, « Galien naît vers 129 à Pergame. Il étudie d'abord dans sa cité… », qui
+franchit en outre une frontière de phrase. Le code ne récupère pas les trois
+événements perdus — il ne peut pas les inventer — mais ils ne disparaissent plus
+en silence.
+
 Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement activé,
 l'énergie de la machine complète, et la précision sur un document du corpus,
 qui demande une référence exhaustive.
@@ -818,9 +900,14 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    montre surtout que la place d'une règle dans la consigne pèse plus que son
    contenu, ce qui justifiait de refaire l'étape 3 avant d'ajouter une règle. ~~La citation qui franchit une frontière de phrase.~~ Mesurée
    et signalée par le code le 7 novembre 2026, sans toucher à la consigne.
-   Le découpage des énumérations, lui, n'était pas intermittent : à cinq passes
-   il opère cinq fois sur cinq en 0.4 et zéro fois sur cinq en 0.6 (§ 5). Le
-   paragraphe du changement d'état collectif le défait. C'est le premier point
-   à reprendre : retrouver le découpage de 0.4 sans perdre le changement d'état
-   collectif, et le mesurer à cinq passes comme le reste.
+   ~~Le découpage des énumérations.~~ Il n'était pas intermittent : à cinq
+   passes il opère cinq fois sur cinq en 0.4 et zéro fois sur cinq en 0.6, et
+   c'est le paragraphe du changement d'état collectif qui le défait. Trois
+   candidates ont été mesurées le 7 novembre 2026 au soir — la règle déplacée,
+   une phrase de frontière, le paragraphe déplacé — et aucune ne le retrouve
+   (§ 5). Le conflit est de fond, pas de place, donc le défaut est passé au
+   code : une citation qui donne plusieurs années pour un événement sans date
+   reçoit une alerte. Ce qui reste ouvert n'est plus une rédaction à trouver,
+   mais un arbitrage à trancher entre les dates fiables de 0.4 et le rappel du
+   noyau de 0.6, que ces mesures ne séparent pas.
 6. Interface Web locale : consultation, correction et export des résultats.

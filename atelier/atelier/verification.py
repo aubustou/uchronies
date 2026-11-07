@@ -110,6 +110,31 @@ def coupures_de_phrase(citation: str) -> int:
     return coupures
 
 
+# Une année s'écrit ici en trois ou quatre chiffres, sauf avant notre ère où
+# deux suffisent (« 43 av. J.-C. »). Un groupe de trois chiffres précédé d'un
+# chiffre et d'une espace, fine ou insécable, est un séparateur de milliers
+# français — « 1 500 hommes » ne cite aucune année.
+_ANNEE = re.compile(
+    r"(?<!\d)(?<!\d )(?<!\d\u202f)(?<!\d\u00a0)(\d{3,4})(?!\d)"
+    r"|(?<!\d)(\d{1,2})(?=\s*av\.\s*J\.-C\.)"
+)
+
+
+def annees_citees(citation: str) -> set[int]:
+    """Années que la citation écrit en chiffres, sans doublon.
+
+    Sert à repérer la phrase qui énonce plusieurs faits datés : quand le modèle
+    n'arrive pas à choisir entre les années d'une telle phrase, il rend un seul
+    événement sans date, et les nœuds datés de la frise sont perdus en silence.
+    """
+    trouvees = set()
+    for quatre, deux in _ANNEE.findall(citation):
+        valeur = int(quatre or deux)
+        if 1 <= valeur <= 2100:
+            trouvees.add(valeur)
+    return trouvees
+
+
 def precision_de(iso: str) -> str:
     profondeur = iso.lstrip("-").count("-")
     return ("annee", "mois", "jour")[profondeur]

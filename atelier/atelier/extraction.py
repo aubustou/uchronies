@@ -28,6 +28,7 @@ from atelier.journal import Chrono, Journal
 from atelier.schemas import erreurs, schema_extraction, schema_resultat
 from atelier.verification import (
     annee,
+    annees_citees,
     chevauche,
     cle_tri,
     contient,
@@ -58,6 +59,7 @@ class Mesures:
     entites_rejetees: int = 0
     dates_retirees: int = 0
     citations_a_cheval: int = 0
+    dates_ecrasees: int = 0
     doublons_fusionnes: int = 0
     contradictions: int = 0
     erreurs: list[str] = field(default_factory=list)
@@ -208,6 +210,14 @@ class Atelier:
                 alertes.append(
                     f"citation à cheval sur {coupures + 1} phrases : la provenance couvre plus que l'événement"
                 )
+            # Plusieurs années citées et aucune date retenue : le modèle n'a pas
+            # su choisir, et la consigne n'y change rien (diagnostic § 5). Le
+            # défaut, lui, se voit à coup sûr, donc il revient au code de le dire.
+            citees = annees_citees(evenement["citation"])
+            if len(citees) > 1 and date["iso"] is None:
+                mesures.dates_ecrasees += 1
+                annonce = ", ".join(str(a) for a in sorted(citees))
+                alertes.append(f"{len(citees)} années citées ({annonce}) pour un seul événement sans date")
             noms = []
             for nom in evenement["entites"]:
                 if contient(segment.texte, nom):
