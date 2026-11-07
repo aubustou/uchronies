@@ -10,7 +10,11 @@ repos:
     hooks:
       - id: verifier-fiches
         name: Valide le corpus d'uchronies
-        entry: uchronies-verifier
-        language: python
+        # `language: python` fabriquait un environnement vide : pour un hook
+        # `local`, pre-commit n'a aucun paquet du projet à y installer, et la
+        # commande était de toute façon résolue dans le PATH ambiant. `system`
+        # le dit franchement, et l'enveloppe rappelle quoi installer.
+        entry: scripts/verifie-corpus.sh
+        language: system
         pass_filenames: false
         always_run: true

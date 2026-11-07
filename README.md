@@ -85,7 +85,9 @@ pre-commit install
 ```
 
 Les hooks lancent ruff (analyse et format) puis `uchronies-verifier` sur
-l’ensemble du corpus. Lancez `pre-commit run --all-files` pour les exécuter
+l’ensemble du corpus. Celui du corpus appelle la commande fournie par
+l’installation de développement ci-dessus : sans elle, le hook échoue en le
+rappelant. Lancez `pre-commit run --all-files` pour les exécuter
 manuellement.
 
 ## Ce que produit le générateur
