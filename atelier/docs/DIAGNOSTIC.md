@@ -329,6 +329,10 @@ Les quatre passes du tableau précédent ayant tourné sur deux configurations d
 serveur, deux passes de la consigne provisoire ont été refaites sur le serveur
 d'aujourd'hui, pour que la comparaison ne porte plus que sur la consigne :
 
+Ce tableau est celui de la journée, à deux passes par condition et sur deux
+modes de décodage ; la série refaite à cinq passes, plus bas, le remplace et
+corrige plusieurs de ses conclusions.
+
 | condition | extraits | rappel | rappel noyau | précision | catégories | dates | couverture |
 |---|---|---|---|---|---|---|---|
 | 0.1 provisoire, passe 1 | 52 | 0,383 | 0,537 | 0,692 | 0,889 | 0,727 | 61 % |
@@ -418,8 +422,9 @@ pas de trancher.
 
 Le domaine n'est donc pas resté en 0.3 par une preuve : un non-événement dans la
 liste est visible et le correcteur l'ôte, un fait manquant est invisible. La
-série entière des consignes reste à refaire avec assez de passes par condition
-(§ 7).
+série entière des consignes restait à refaire avec assez de passes par
+condition ; elle l'a été à cinq passes, plus bas, et 0.3 n'y sépare toujours
+aucune paire.
 
 **Découper sous la phrase.** Le cache des segments tranche l'attribution : pour la
 phrase de Galien, le modèle rend lui-même un seul événement, ni la fusion ni la
@@ -573,8 +578,9 @@ donc pas distinguer « cette règle a appris quelque chose au modèle » de « c
 rédaction a déplacé sa prolixité ». Le domaine reste en 0.6 : aucune des deux
 variantes n'est assez claire pour être retenue, l'une payant son gain de
 précision en dates et l'autre son gain de rappel en précision. Et toute la série
-0.2 → 0.7 est à refaire à cinq passes par condition avant qu'aucun de ses effets
-soit appelé un résultat.
+était à refaire à cinq passes par condition avant qu'aucun de ses effets soit
+appelé un résultat : ce qui a été fait le soir même pour les six versions 0.1 à
+0.6, plus bas, et qui en corrige plusieurs conclusions.
 
 **La citation à cheval : mesurée, et confiée au code.** Le défaut est qu'une
 citation couvrant deux phrases pointe vers plus de texte que l'événement qu'elle
@@ -625,6 +631,118 @@ moins de contexte : il remplit la liste de raisonnements (« Varron en déduit
 que… »), de modalités (« Une cité peut conserver une fontaine »), et cite même un
 titre de chapitre comme événement. Les segments restent à 6 000.
 
+**La série refaite à cinq passes par condition (7 novembre 2026, soir).** Tout
+ce qui précède compare des conditions sur deux passes là où le protocole en
+demande cinq. Les six consignes 0.1 à 0.6 ont donc été relancées cinq fois
+chacune sur 179 — trente passes, soixante-dix-neuf minutes de machine. Deux
+choses ont changé dans la méthode, et la première est une correction :
+
+- **Configuration identique pour les six.** La série de deux passes ne l'était
+  pas. Les paramètres que chaque `resultat.json` enregistre montrent que la
+  condition 0.2 est la seule de toute la série à avoir tourné avec
+  `sortie_structuree = true` : ses dossiers de passe portaient un `atelier.toml`
+  complet, les autres une seule ligne, donc les valeurs par défaut du code, où
+  le décodage guidé est désactivé. L'écart attribué au glossaire mêlait le
+  changement de consigne à un changement de mode de décodage. La série refaite
+  tourne entièrement en décodage guidé, qui est ce que le dépôt livre.
+- **Passes entrelacées par tour** — tour 1 : 0.1 … 0.6, puis tour 2, etc. — pour
+  qu'une dérive du serveur sur quatre-vingts minutes ne se confonde pas avec
+  l'effet d'une condition. La série de deux passes mesurait chaque condition
+  d'affilée.
+
+Les six consignes ont été retrouvées par l'empreinte de leur texte, celle que
+chaque résultat enregistre sous `empreinte_consigne` : les cinq versions tirées
+de l'historique Git correspondent au mot près à ce qui avait été mesuré. La 0.5
+n'avait jamais été committée — elle n'a existé que dans l'arbre de travail entre
+deux commits — et a été reconstituée en retirant de la 0.6 la seule phrase du
+garde-fou de date ; son empreinte tombe sur celle qu'avait enregistrée la passe
+de 0.5, la reconstitution est donc exacte et non approchée.
+
+Médiane des cinq passes, étendue entre crochets quand les passes diffèrent :
+
+| consigne | extraits | rappel | noyau | précision | catégories | dates | couverture | Galien | manques constants |
+|---|---|---|---|---|---|---|---|---|---|
+| 0.1 provisoire | 53 [44–57] | 0,415 [0,362–0,500] | 0,610 [0,512–0,683] | 0,772 [0,736–0,839] | 0,857 [0,818–0,912] | 0,500 [0,417–0,667] | 0,607 [0,571–0,661] | 1 | 11 |
+| 0.2 glossaire | 30 [25–30] | 0,287 [0,234–0,298] | 0,488 [0,415–0,561] | 0,926 [0,880–0,933] | 0,720 [0,636–0,821] | 0,571 [0,357–0,769] | 0,482 [0,429–0,518] | 1 | 15 |
+| 0.3 fait réel après | 27 [26–32] | 0,255 [0,255–0,309] | 0,488 [0,463–0,512] | 0,923 [0,828–0,926] | 0,800 [0,792–0,833] | 0,692 [0,462–0,818] | 0,446 [0,411–0,518] | 1 | 14 |
+| 0.4 énumération | 44 [40–54] | 0,394 [0,362–0,426] | 0,585 [0,561–0,659] | 0,816 [0,722–0,925] | 0,892 [0,824–0,900] | 0,833 [0,773–0,933] | 0,536 [0,500–0,607] | 3 | 10 |
+| 0.5 changement d'état | 49 [45–86] | 0,457 [0,457–0,745] | 0,634 [0,585–0,902] | 0,878 [0,750–0,956] | 0,907 [0,884–0,929] | 0,800 [0,588–0,812] | 0,625 [0,554–0,732] | 1 [1–3] | 2 |
+| 0.6 garde-fou de date | 53 [51–60] | 0,489 [0,457–0,564] | 0,659 [0,585–0,780] | 0,868 [0,843–0,883] | 0,907 [0,870–0,961] | 0,783 [0,700–0,833] | 0,625 [0,589–0,679] | 1 | 5 |
+
+« Galien » est le nombre d'événements tirés de la phrase à trois dates, détaillé
+plus bas ; « manques constants » le nombre de faits du noyau, sur 41, qu'aucune
+des cinq passes ne trouve.
+
+**Ce qui se démontre, et ce qui ne se démontre pas.** À cinq passes contre cinq,
+le seul énoncé solide est la séparation complète des deux séries — les cinq
+passes de l'une au-dessus des cinq de l'autre, ce qui vaut 2/252, soit 0,008, si
+les deux conditions se valaient. Sur les quinze paires possibles, le critère
+retient cinq paires sur le rappel du noyau (0.4 > 0.3 ; 0.5 et 0.6 > 0.2 et
+0.3), deux sur la précision (0.2 > 0.1 et 0.6 > 0.1), cinq sur les catégories,
+trois sur les dates (0.4 > 0.1 et 0.2 ; 0.6 > 0.1) et six sur la couverture.
+
+Rapporté aux cinq pas de la série, **deux seulement produisent un effet qui
+survive face à la version qui les précède immédiatement : le glossaire
+(0.1 → 0.2) sur la précision, et la règle d'énumération (0.3 → 0.4) sur le rappel
+du noyau.** Les trois autres — le fait réel après la divergence, le changement
+d'état collectif, le garde-fou de date — ne séparent aucune paire sur aucune
+mesure face à leur devancière.
+
+**Quatre énoncés publiés plus haut tombent.**
+
+1. « Le resserrement a coûté cinq des 41 faits du noyau. » Non démontré : le
+   rappel du noyau vaut 0,610 [0,512–0,683] en 0.1 et 0,488 [0,415–0,561] en
+   0.2, et ces étendues se recouvrent. Le gain de précision, lui, tient —
+   0,772 [0,736–0,839] contre 0,926 [0,880–0,933], séparation complète. Le
+   glossaire a donc acheté de la précision sans qu'une perte sur le noyau puisse
+   lui être imputée.
+2. « 0.6 est la meilleure condition mesurée, et de loin. » Sa médiane de rappel
+   du noyau est bien la plus haute, mais elle n'est séparée ni de 0.5 ni de 0.4.
+   « De loin » ne vaut que face à 0.2 et 0.3.
+3. « Rappel du noyau 0,707 dans ses deux passes. » À cinq passes la médiane est
+   0,659, l'étendue 0,585–0,780 : le chiffre publié était au-dessus de la
+   médiane. Le seuil de 0,85 est plus loin qu'annoncé.
+4. « Le découpage des énumérations n'opère qu'une passe sur deux. » Faux dans les
+   deux sens, et c'est le résultat le plus net de la série.
+
+**La règle d'énumération marche, et la règle suivante la casse.** La phrase
+« Galien arrive à Rome en 161, quitte la ville en 166, puis est rappelé auprès de
+Marc Aurèle en 168 » donne, passe par passe :
+
+| consigne | événements tirés de la phrase |
+|---|---|
+| 0.1, 0.2, 0.3 | 1, 1, 1, 1, 1 |
+| 0.4 énumération | 3, 3, 3, 3, 3 |
+| 0.5 changement d'état | 3, 1, 1, 1, 1 |
+| 0.6 garde-fou de date | 1, 1, 1, 1, 1 |
+
+Il n'y a donc aucune intermittence : la règle découpe la phrase dans les cinq
+passes de 0.4, le paragraphe du changement d'état collectif ajouté en 0.5 la
+défait presque entièrement, et le garde-fou de date l'achève. Les deux
+propositions « quitte la ville en 166 » et « est rappelé auprès de Marc Aurèle en
+168 » sont manquées par les cinq passes de 0.6 et par aucune des cinq de 0.4.
+C'est cohérent avec les dates, où 0.4 est la seule condition dont l'étendue
+entière passe au-dessus de 0,77. **La consigne livrée porte cette régression**,
+et c'est le premier point à reprendre.
+
+**Une passe sur cinq aurait suffi à conclure n'importe quoi.** La condition 0.5 a
+rendu 86 événements à l'une de ses passes contre 45 à 49 aux quatre autres, avec
+un rappel du noyau de 0,902 — au-dessus du seuil de 0,85 fixé d'avance. Deux
+passes tirées de cette condition auraient pu déclarer le seuil franchi sur 179.
+C'est la démonstration la plus directe de ce à quoi servent cinq passes.
+
+**Un chiffre à lire avec précaution.** Le nombre de manques constants favorise
+mécaniquement les conditions instables, qui ont plus d'occasions d'attraper un
+fait par hasard : 0.5, la plus dispersée de la série, est aussi celle qui en
+manque le moins — 2 sur 41, contre 5 pour 0.6 et 10 pour 0.4. Les deux lectures
+concordent pour mettre 0.5 et 0.6 devant 0.2 et 0.3, et c'est tout ce qu'on peut
+en tirer.
+
+Ce que cette série ne dit pas : elle porte sur 179 seul. Les trente passes
+équivalentes sur 335 restent à faire, et c'est le seul moyen de savoir si la
+régression d'énumération et l'ordre des conditions se retrouvent sur un document
+dense.
+
 Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement activé,
 l'énergie de la machine complète, et la précision sur un document du corpus,
 qui demande une référence exhaustive.
@@ -662,26 +780,31 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
 2. ~~Aligner le domaine sur le glossaire.~~ Fait le 6 novembre 2026 : le
    domaine suit la section 4 du glossaire (0.2, puis 0.3 après mesure). Reste à
    confronter ce code au prototype v0.1.
-3. Le banc du document de démonstration est fait, et celui de 179 contre une
-   référence corrigée à la main (§ 5) ; reste trois scénarios du corpus, avec
-   raisonnement désactivé, moyen et complet, et température 0 contre 1 — chaque
-   condition demandant plusieurs passes, le serveur n'étant pas déterministe
-   (§ 5). Première chose à y passer : la série des consignes du domaine, de 0.1
-   à 0.6, dont chaque comparaison ne repose aujourd'hui que sur deux passes.
+3. ~~La série des consignes du domaine, de 0.1 à 0.6, à cinq passes par
+   condition.~~ Faite le 7 novembre 2026 au soir sur 179, à configuration fixe
+   et passes entrelacées (§ 5) : des cinq pas de la série, deux seulement
+   produisent un effet qui survive. Restent, chacun demandant ses cinq passes :
+   la même série sur 335, puis le raisonnement désactivé, moyen et complet, et
+   la température 0 contre 1.
 4. Constituer les dix références corrigées à la main (voir `PROTOCOLE.md`).
    Deux existent : `references/179-varron.reference.json`, exhaustive, et
    `references/335-henri-iv.reference.json`, limitée à son noyau. Les seuils de
-   `PROTOCOLE.md` portent désormais sur le rappel du noyau : il vaut 0,707 sur
-   179, sous le seuil de 0,85, et 0,92 sur 335, au-dessus. Aucun document ne
+   `PROTOCOLE.md` portent désormais sur le rappel du noyau : sur 179, à cinq
+   passes, la meilleure médiane est 0,659 pour un seuil de 0,85 ; sur 335, deux
+   passes seulement donnaient 0,92, et sont à refaire à cinq. Aucun document ne
    franchit les trois seuils ensemble.
 5. ~~La phrase qui énonce plusieurs faits datés sans donner plus d'un
    événement.~~ ~~La transformation collective sans date.~~ Faits le 7 novembre
-   2026 : consignes 0.4 puis 0.5 et son garde-fou 0.6, meilleure condition
-   mesurée (§ 5). L'absence énoncée a été essayée le même jour, dans deux
-   rédactions, et non retenue : la mesure montre surtout que la place d'une
-   règle dans la consigne pèse plus que son contenu, ce qui rend l'étape 3
-   prioritaire sur toute nouvelle règle. ~~La citation qui franchit une frontière de phrase.~~ Mesurée
+   2026 : consignes 0.4 puis 0.5 et son garde-fou 0.6. À cinq passes, seule la
+   règle d'énumération sépare une paire ; le changement d'état collectif et le
+   garde-fou de date n'en séparent aucune (§ 5). L'absence énoncée a été
+   essayée le même jour, dans deux rédactions, et non retenue : la mesure
+   montre surtout que la place d'une règle dans la consigne pèse plus que son
+   contenu, ce qui justifiait de refaire l'étape 3 avant d'ajouter une règle. ~~La citation qui franchit une frontière de phrase.~~ Mesurée
    et signalée par le code le 7 novembre 2026, sans toucher à la consigne.
-   Reste la fiabilité du découpage des énumérations, qui n'opère qu'une passe
-   sur deux.
+   Le découpage des énumérations, lui, n'était pas intermittent : à cinq passes
+   il opère cinq fois sur cinq en 0.4 et zéro fois sur cinq en 0.6 (§ 5). Le
+   paragraphe du changement d'état collectif le défait. C'est le premier point
+   à reprendre : retrouver le découpage de 0.4 sans perdre le changement d'état
+   collectif, et le mesurer à cinq passes comme le reste.
 6. Interface Web locale : consultation, correction et export des résultats.

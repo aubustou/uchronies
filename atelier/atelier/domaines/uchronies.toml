@@ -57,12 +57,25 @@ version = "0.6"
 # les rend, et le garde-fou qui la suit répare son effet de bord — dire qu'un
 # événement peut n'avoir pas de date avait fait tomber les dates de 0,73 à 0,61.
 #
-# Ensemble, contre la consigne d'avant le glossaire : rappel du noyau 0,60 →
-# 0,71, catégories 0,87 → 0,90, dates 0,69 → 0,79, précision 0,72 → 0,82. Les
-# non-événements ne reviennent pas. Restent deux défauts : le découpage des
-# énumérations n'opère qu'une passe sur deux, et l'absence énoncée (« il
-# n'existe pas de ministère romain de la santé ») est encore relevée comme un
-# événement.
+# Ces chiffres venaient de deux passes par condition. La série a été refaite le
+# 7 novembre 2026 au soir, cinq passes par consigne, configuration unique et
+# passes entrelacées (diagnostic § 5), et elle en retient moins : des cinq pas
+# de 0.1 à 0.6, seuls le glossaire (sur la précision) et la règle d'énumération
+# (sur le rappel du noyau) produisent un écart dont les cinq passes se séparent
+# complètement. Ni le fait réel après la divergence, ni le changement d'état
+# collectif, ni le garde-fou de date ne séparent une paire face à leur
+# devancière. Les non-événements ne reviennent pas.
+#
+# Un défaut de cette version est en revanche certain : la règle d'énumération
+# découpe la phrase sur Galien dans les cinq passes de 0.4 et dans aucune des
+# cinq de 0.6. Le paragraphe du changement d'état collectif la défait. Retrouver
+# le découpage de 0.4 sans perdre ce paragraphe est le premier point à reprendre,
+# et à mesurer à cinq passes. L'absence énoncée (« il n'existe pas de ministère
+# romain de la santé ») reste relevée comme un événement.
+#
+# Les commentaires de ce fichier entrent dans `empreinte` du domaine, qui hache
+# le fichier entier : pour retrouver quelle consigne a produit une mesure, c'est
+# `empreinte_consigne` du résultat qui sert.
 [categories_evenement]
 evenement_historique = "Événement de l'histoire réelle qui prend place dans la chronologie du scénario, comme antécédent ou comme comparaison : un point daté de la frise. Qu'il précède la divergence ou qu'il vienne après, un fait que le texte donne pour réel en est un."
 contexte_historique = "Fait réel que le texte rappelle de côté, pour expliquer les conditions de la divergence ou rendre une conséquence intelligible, sans l'inscrire dans la chronologie du scénario."
