@@ -697,6 +697,34 @@ membres:
         self.assertEqual(libelle_date_divergence("1940-06", "mois"), "juin 1940")
         self.assertEqual(libelle_date_divergence("1789", "annee"), "1789")
 
+    def test_une_divergence_geologique_traverse_les_fiches_et_la_frise(self) -> None:
+        """Une année de huit chiffres se charge et se publie, avec ou sans scénario."""
+        for nom in ("100 - Prémisse", "101 - Scénario développé"):
+            dossier = self.source / "01 - Antiquité" / nom
+            metadata = lit_fiche(dossier)
+            metadata["date_divergence"] = "-66000000"
+            ecrit_fiche(dossier, metadata)
+
+        uchronies = {uchronie.identifiant: uchronie for uchronie in charge_uchronies(self.source)}
+        for identifiant in ("100", "101"):
+            with self.subTest(identifiant=identifiant):
+                self.assertEqual(uchronies[identifiant].annee_divergence, -66000000)
+                self.assertEqual(uchronies[identifiant].precision_date, "annee")
+                self.assertEqual(uchronies[identifiant].periode_filtre, "avant1500")
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            self.assertIn('data-annee-min="-66000000"', accueil)
+            self.assertIn('data-annee-divergence="-66000000"', accueil)
+            for identifiant in ("100", "101"):
+                with self.subTest(identifiant=identifiant):
+                    fiche = (sortie / "scenarios" / f"01-{identifiant}.html").read_text(encoding="utf-8")
+                    self.assertIn('class="fait-cle">Divergence</span> 66000000 av. J.-C.', fiche)
+            developpe = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+            self.assertIn("Premier chapitre", developpe)
+
     def test_une_revelation_ne_devient_pas_l_origine_du_monde_alternatif(self) -> None:
         """La qualification temporelle traverse le YAML, les cartes, la fiche et ses prompts."""
         dossier = self.source / "01 - Antiquité" / "100 - Prémisse"

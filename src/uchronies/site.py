@@ -533,9 +533,9 @@ def charge_schema(origine: Path, nom: str) -> dict[str, object]:
 
 def precision_date(date: str) -> str:
     """Retourne la précision induite par une date de divergence ISO."""
-    if re.fullmatch(r"-?\d{1,5}-\d{2}-\d{2}", date):
+    if re.fullmatch(r"-?\d+-\d{2}-\d{2}", date):
         return "jour"
-    if re.fullmatch(r"-?\d{1,5}-\d{2}", date):
+    if re.fullmatch(r"-?\d+-\d{2}", date):
         return "mois"
     return "annee"
 
@@ -581,7 +581,7 @@ def verifie_fiche(metadata: dict[str, object], fiche: Path) -> None:
 
 def annee_de_date_divergence(date: str, fiche: Path) -> int:
     """Extrait l'année d'une date ISO, y compris pour les années avant J.-C."""
-    correspondance = re.fullmatch(r"(-?\d{1,5})(?:-\d{2}(?:-\d{2})?)?", date)
+    correspondance = re.fullmatch(r"(-?\d+)(?:-\d{2}(?:-\d{2})?)?", date)
     if not correspondance:
         raise ValueError(
             f"{fiche}: date_divergence doit être une année ou une date ISO (par exemple 1789, 1914-07-31 ou -0052)."
@@ -640,7 +640,7 @@ def format_position_frise(position: float) -> str:
 
 def libelle_date_divergence(date: str, precision: str) -> str:
     """Rend une date ISO de divergence en français, selon sa précision déclarée."""
-    correspondance = re.fullmatch(r"(-?\d{1,5})(?:-(\d{2})(?:-(\d{2}))?)?", date)
+    correspondance = re.fullmatch(r"(-?\d+)(?:-(\d{2})(?:-(\d{2}))?)?", date)
     if not correspondance:
         return date
     annee = libelle_annee(int(correspondance.group(1)))

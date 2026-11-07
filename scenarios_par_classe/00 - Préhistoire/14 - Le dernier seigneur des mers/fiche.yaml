@@ -1,0 +1,59 @@
+schema_version: 2
+numero: '14'
+slug: le-dernier-seigneur-des-mers
+titre: Le dernier seigneur des mers
+resume: >-
+  Une lignée de plésiosaures survit à la crise de la fin du Crétacé et se
+  diversifie jusqu’à coexister avec l’humanité. Au XXIe siècle, ces animaux
+  familiers des sociétés maritimes affrontent la pêche industrielle, le
+  réchauffement des eaux et la destruction de leurs habitats.
+date_divergence: '-66000000'
+precision_date: annee
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    La divergence se situe lors de la crise biologique de la fin du Crétacé,
+    il y a environ 66 millions d’années. La datation est un ordre de grandeur,
+    non une année connue avec précision.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Il y a 66 millions d’années, lors de la crise biologique qui marque la fin
+  du Crétacé, une petite lignée de plésiosaures survit dans les mers côtières
+  de l’hémisphère Sud. Ces reptiles marins se diversifient de nouveau et
+  traversent les millions d’années suivants jusqu’à coexister avec
+  l’humanité. Au début du XXIe siècle, plusieurs espèces de plésiosaures
+  vivent encore dans les océans : aussi réelles et connues que les
+  crocodiles, elles entrent dans l’Anthropocène, confrontées à la pêche
+  industrielle, au réchauffement des eaux et à la destruction de leurs
+  habitats.
+notes_conception: |-
+  - **Prendre au sérieux le « comme le crocodile ».** Le plésiosaure appartient au monde ordinaire. Les pêcheurs connaissent ses habitudes, les enfants apprennent son nom, les ports ont des consignes pour sa présence. Personne ne part découvrir un survivant miraculeux : on négocie quotidiennement avec son existence.
+  - **Faire survivre une lignée, puis la laisser évoluer.** Les espèces contemporaines ne sont pas des copies intactes de celles du Crétacé. Taille, alimentation, reproduction et distribution doivent découler de leurs adaptations successives. Le véritable verrou du scénario est le franchissement de la crise initiale.
+  - **Explorer une histoire maritime légèrement mais profondément différente.** Animaux pris dans les filets, concurrents des pêcheurs, sources de viande et de graisse, figures des mythologies côtières : leur présence transforme certains métiers et certains rivages sans nécessairement bouleverser toute l’histoire humaine.
+  - **Éviter le monstre systématiquement mangeur d’hommes.** Selon les espèces, les rencontres peuvent être banales, dangereuses ou recherchées. Un animal qui renverse une embarcation, détruit une prise ou défend son petit suffit à créer un conflit.
+  - **Placer la tension dans leur avenir.** Après avoir traversé 66 millions d’années, une espèce pourrait disparaître en quelques décennies dans les filets industriels. Une autre prospérerait autour des fermes aquacoles, jusqu’à provoquer des campagnes d’abattage.
+
+  L’image forte serait celle d’un plésiosaure échoué sur une criée bretonne, entre deux chalutiers : les marins discutent de l’indemnisation du filet déchiré, tandis qu’un vétérinaire essaie encore de le sauver.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: '0'
+  periode: Préhistoire
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - economique
+    - sociale
+    - culturelle
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

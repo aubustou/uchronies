@@ -1,0 +1,76 @@
+schema_version: 2
+numero: '100801'
+slug: laerotrain-trouve-sa-voie
+titre: L’Aérotrain trouve sa voie
+resume: >-
+  Le 17 juillet 1974, le gouvernement maintient le contrat de la ligne
+  d’Aérotrain La Défense–Cergy. La première exploitation commerciale exige
+  des véhicules suburbains, une motorisation fiable et une infrastructure
+  dédiée, tout en composant avec les réseaux ferroviaires et le futur TGV.
+date_divergence: '1974-07-17'
+precision_date: jour
+lieux_divergence:
+  - nom: La Défense, France
+    latitude: 48.89
+    longitude: 2.24
+  - nom: Cergy-Pontoise, France
+    latitude: 49.04
+    longitude: 2.06
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 17 juillet 1974, le gouvernement français de Jacques Chirac, sous la
+  présidence de Valéry Giscard d’Estaing, décide de maintenir le contrat signé
+  le 21 juin pour construire une ligne commerciale d’Aérotrain entre le
+  quartier de La Défense et la ville nouvelle de Cergy-Pontoise, dans la
+  région parisienne. Développé depuis les années 1960 par l’ingénieur Jean
+  Bertin, l’Aérotrain est un véhicule guidé sur coussin d’air, circulant sur
+  une infrastructure spéciale, dont plusieurs prototypes ont déjà fonctionné
+  et dont la version expérimentale I80 HV a atteint 430 km/h en mars 1974.
+  Dans l’histoire réelle, le gouvernement annula le projet de ligne le
+  17 juillet 1974, au profit d’une desserte ferroviaire conventionnelle. En
+  maintenant le contrat, l’État engage la construction de la première ligne
+  commerciale française d’Aérotrain et finance la mise au point de véhicules
+  suburbains adaptés à une exploitation quotidienne.
+notes_conception: |-
+  - Point de divergence : conserver exactement la décision gouvernementale du 17 juillet 1974, mais en inverser le résultat. Le contrat de juin reste valide, et les problèmes techniques doivent être résolus pendant la réalisation.
+  - Attention aux prototypes : ne pas confondre l’I80 HV, démonstrateur de très grande vitesse, avec les véhicules suburbains destinés à la ligne La Défense–Cergy. La vitesse de 430 km/h ne présente aucune utilité particulière sur une liaison d’une vingtaine de kilomètres.
+  - Motorisation : explorer la mise au point du moteur électrique linéaire envisagé pour la desserte suburbaine. Les difficultés rencontrées historiquement par cette technologie constituent un obstacle essentiel.
+  - Exploitation : étudier la capacité des véhicules, leur fréquence, leur freinage, la sécurité des stations, les évacuations d’urgence, l’entretien des coussins d’air et le coût des infrastructures.
+  - Concurrence institutionnelle : la SNCF, la RATP, les aménageurs des villes nouvelles et les pouvoirs publics n’ont pas nécessairement les mêmes intérêts. La ligne d’Aérotrain peut devenir une réussite commerciale tout en compliquant l’organisation du réseau francilien.
+  - Concurrence technologique : le développement du TGV électrique se poursuit indépendamment. Une ligne suburbaine d’Aérotrain réussie ne signifie pas automatiquement que les grandes lignes françaises lui seront confiées. Explorer néanmoins l’éventualité de deux filières nationales concurrentes.
+  - Conséquences à explorer : développement de Cergy-Pontoise, urbanisme de l’ouest parisien, exportations, relations avec le TGV, arrivée des technologies à sustentation magnétique et avenir industriel de la société Bertin.
+  - Limite : le principal handicap de l’Aérotrain reste son infrastructure dédiée, incompatible avec le réseau ferroviaire existant. Une première ligne réussie ne supprime pas cet obstacle économique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - infrastructurelle
+    - economique
+    - scientifique
+    - institutionnelle
+  tonalites:
+    - ambigue
+editorial:
+  motifs:
+    - prototypes-reveles
+entites:
+  personnages:
+    - jean-bertin
+    - jacques-chirac
+    - valery-giscard-d-estaing
+  organisations:
+    - SNCF
+    - RATP
+    - Société de l’Aérotrain
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -363,8 +363,10 @@ sont `schema_version`, `numero`, `slug`, `titre`, `resume`, `date_divergence`,
 `precision_date`, `source_idee`, `publication`, `classement` et `relations`.
 La date de divergence accepte une
 année ou une date ISO, par exemple `1789`, `1914-07-31`, `-0052` pour 52 av.
-J.-C. ou `-12000` pour 12 000 av. J.-C.
-J.-C. ; elle alimente la frise et les filtres du site. La source d'idée est
+J.-C. ou `-12000` pour 12 000 av. J.-C. Les années géologiques sont également
+acceptées, par exemple `-66000000` pour une divergence située il y a environ
+66 millions d’années ; `ancrage_temporel.origine` permet d’en préciser le
+caractère approximatif. La date alimente la frise et les filtres du site. La source d'idée est
 structurée ; `premisse_complete`, `notes_conception` et `lieux_divergence` restent facultatifs.
 Chaque classe possède une centaine réservée et les
 numéros sont donc uniques : la première utilise `100` à `199`, la deuxième
@@ -530,7 +532,7 @@ ce tableau est refusé par `uchronies-verifier`.
 | `slug` | oui | minuscules et tirets | Identifiant éditorial, cible des relations. Les URL restent `<classe>-<numero>`. |
 | `titre` | oui | texte | Titre affiché. |
 | `resume` | oui | texte, 400 caractères maximum | Divergence et conséquence principale, en une ou deux phrases. |
-| `date_divergence` | oui | année signée (jusqu’à cinq chiffres), `AAAA-MM`, `AAAA-MM-JJ` | Date repère pour la frise et les filtres ; date de divergence par défaut, ou de révélation selon `ancrage_temporel`. |
+| `date_divergence` | oui | année signée (y compris géologique), `AAAA-MM`, `AAAA-MM-JJ` | Date repère pour la frise et les filtres ; date de divergence par défaut, ou de révélation selon `ancrage_temporel`. |
 | `precision_date` | oui | `annee`, `mois`, `jour` | Doit correspondre à la précision réelle de `date_divergence`. |
 | `ancrage_temporel` | non | bloc | Qualifie la date repère et distingue une révélation de l’origine de la réalité alternative. |
 | `source_idee` | oui | bloc | Origine de l'idée. |
