@@ -125,17 +125,19 @@ revoir une fois connue la dispersion propre à chaque condition.
   l'accord humain de moins de 5 points. Le seuil porte sur la médiane des cinq
   passes, et l'étendue se publie à côté : une condition dont les passes
   encadrent le seuil n'est pas déclarée suffisante.
-- **Où l'on en est au 7 novembre 2026**, sur le seul scénario qui ait une
-  référence exhaustive, 179 : la meilleure condition mesurée est le domaine 0.6,
-  avec un rappel du noyau de 0,707 dans ses deux passes, une précision de 0,82,
-  des catégories à 0,90 et des dates à 0,79. Sur 335, dont la référence ne
-  relève que le noyau, le même domaine atteint 0,92 de rappel du noyau, 0,87 de
-  catégories et 0,86 de dates (diagnostic § 5). Aucun des trois seuils n'est
-  atteint sur 179 ; sur 335, seules les dates en approchent. Ces chiffres
-  viennent de deux passes là où ce protocole en demande cinq : ils situent, ils
-  ne concluent pas. Les seuils ne sont pas abaissés pour autant : ils disent ce
-  qu'il faudrait pour confirmer l'hypothèse, et ils constatent qu'elle ne l'est
-  pas.
+- **Où l'on en est au 7 novembre 2026.** Sur 179, le seul scénario qui ait une
+  référence exhaustive, la meilleure condition mesurée est le domaine 0.6 :
+  rappel du noyau 0,707 dans ses deux passes, précision 0,82, catégories 0,90,
+  dates 0,79. Aucun des trois seuils n'y est atteint. Sur 335, dont la référence
+  ne relève que le noyau, le même domaine atteint 0,92 de rappel du noyau, 0,87
+  de catégories et 0,86 de dates (diagnostic § 5) : **le seuil de rappel du
+  noyau y est franchi**, ses deux passes étant au-dessus de 0,85 ; les dates
+  restent loin de 0,95 ; la précision n'y est pas évaluable, faute de référence
+  exhaustive. Ces chiffres viennent de deux passes là où ce protocole en demande
+  cinq : ils situent, ils ne concluent pas. Les seuils ne sont pas abaissés pour
+  autant, et l'hypothèse n'est confirmée nulle part : les trois doivent être
+  atteints ensemble sur un même document, et là où le rappel du noyau les
+  franchit, les dates restent basses et la précision n'est pas mesurée.
 - **Gain de productivité** : temps humain total avec l'atelier (relecture et
   correction comprises) ≤ 50 % du temps de la méthode humaine seule, à qualité
   égale.

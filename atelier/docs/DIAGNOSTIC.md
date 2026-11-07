@@ -599,8 +599,9 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    condition demandant plusieurs passes, le serveur n'étant pas déterministe
    (§ 5). Première chose à y passer : la série des consignes du domaine, de 0.1
    à 0.6, dont chaque comparaison ne repose aujourd'hui que sur deux passes.
-4. Constituer les dix références corrigées à la main (voir `PROTOCOLE.md`). La
-   première existe : `references/179-varron.reference.json`. Les seuils de
+4. Constituer les dix références corrigées à la main (voir `PROTOCOLE.md`).
+   Deux existent : `references/179-varron.reference.json`, exhaustive, et
+   `references/335-henri-iv.reference.json`, limitée à son noyau. Les seuils de
    `PROTOCOLE.md` sont à réécrire sur le rappel du noyau — le meilleur mesuré est
    0,66, loin du 0,85 qu'ils demandent.
 5. ~~La phrase qui énonce plusieurs faits datés sans donner plus d'un
