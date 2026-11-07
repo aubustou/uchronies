@@ -67,12 +67,18 @@ class Client:
         demande = urllib.request.Request(url, data=donnees, headers=entetes, method="POST" if donnees else "GET")
         try:
             with urllib.request.urlopen(demande, timeout=self.config.delai_s) as reponse:
-                return json.loads(reponse.read().decode("utf-8"))
+                corps = reponse.read().decode("utf-8", errors="replace")
         except urllib.error.HTTPError as erreur:
             detail = erreur.read().decode("utf-8", errors="replace")[:1500]
             raise ErreurServeur(f"HTTP {erreur.code} sur {url} : {detail}") from erreur
         except (urllib.error.URLError, TimeoutError, ConnectionError) as erreur:
             raise ErreurServeur(f"Serveur injoignable : {url} ({erreur})") from erreur
+        try:
+            return json.loads(corps)
+        except ValueError as erreur:
+            # Un intermédiaire peut répondre 200 avec une page HTML. C'est une
+            # erreur de serveur : le segment doit être réessayé, puis compté.
+            raise ErreurServeur(f"Réponse non JSON de {url} : {corps[:300]}") from erreur
 
     def modeles(self) -> list[str]:
         return [m.get("id", "?") for m in self._requete("/models").get("data", [])]
@@ -96,9 +102,13 @@ class Client:
                 "json_schema": {"name": "extraction", "schema": schema, "strict": True},
             }
         debut = time.monotonic()
+        url_complete = c.url.rstrip("/") + "/chat/completions"
         brut = self._requete("/chat/completions", charge)
         duree = time.monotonic() - debut
-        choix = brut["choices"][0]
+        rendus = brut.get("choices")
+        if not rendus:
+            raise ErreurServeur(f"Réponse sans `choices` de {url_complete} : {json.dumps(brut)[:300]}")
+        choix = rendus[0]
         message = choix.get("message", {})
         contenu = message.get("content") or ""
         # Selon le parseur de raisonnement, la réflexion arrive à part ou dans le texte.

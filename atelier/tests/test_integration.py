@@ -10,11 +10,12 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from faux_serveur import FauxServeur, faux_modele
+import pytest
+from faux_serveur import FauxServeur, ServeurBrut, faux_modele
 
 from atelier.banc import compare
 from atelier.cli import main
-from atelier.client import Client
+from atelier.client import Client, ErreurServeur
 from atelier.config import Config
 from atelier.domaine import charge_domaine
 from atelier.extraction import Atelier
@@ -87,6 +88,39 @@ def test_reprise_sur_cache_sans_nouvel_appel(tmp_path):
     assert len(serveur.requetes) == appels  # tout vient du cache
     assert mesures.segments_en_cache == mesures.segments
     assert premier == second  # même entrée, même sortie
+
+
+def test_un_cache_tronque_est_reextrait(tmp_path):
+    """Une passe tuée en pleine écriture ne doit pas condamner toutes les suivantes."""
+    with FauxServeur(faux_modele(echecs_initiaux=0)) as serveur:
+        premier, _, dossier = _atelier(serveur.url, tmp_path).traite(DEMO)
+        appels = len(serveur.requetes)
+        abime = sorted((dossier / "segments").glob("*.json"))[0]
+        abime.write_text(abime.read_text(encoding="utf-8")[:40], encoding="utf-8")
+        second, mesures, _ = _atelier(serveur.url, tmp_path).traite(DEMO)
+    assert mesures.caches_illisibles == 1
+    assert len(serveur.requetes) == appels + 1  # le segment abîmé, et lui seul, est réextrait
+    assert premier == second
+    assert not list((dossier / "segments").glob("*.part"))  # l'écriture est atomique
+
+
+def test_un_corps_illisible_donne_un_segment_rejete_pas_un_plantage(tmp_path):
+    """Un intermédiaire qui répond 200 avec du HTML est une erreur de serveur."""
+    with ServeurBrut("<html><body>503 Service Unavailable</body></html>") as serveur:
+        atelier = _atelier(serveur.url, tmp_path)
+        atelier.config.tentatives = 1
+        resultat, mesures, _ = atelier.traite(DEMO)
+    assert resultat["evenements"] == []
+    assert mesures.segments_rejetes == mesures.segments
+    assert any("non JSON" in e for e in mesures.erreurs)
+
+
+def test_une_reponse_sans_choices_est_une_erreur_de_serveur():
+    with ServeurBrut(json.dumps({"id": "chat", "usage": {}}), "application/json") as serveur:
+        config = Config()
+        config.modele.url = serveur.url
+        with pytest.raises(ErreurServeur, match="choices"):
+            Client(config.modele).complete([{"role": "user", "content": "x"}])
 
 
 def test_serveur_injoignable_donne_un_segment_rejete_pas_un_plantage(tmp_path):

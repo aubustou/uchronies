@@ -44,6 +44,7 @@ SEUIL_DOUBLON = 0.5
 class Mesures:
     segments: int = 0
     segments_en_cache: int = 0
+    caches_illisibles: int = 0
     appels: int = 0
     tentatives_supplementaires: int = 0
     duree_machine_s: float = 0.0
@@ -99,8 +100,15 @@ class Atelier:
         msgs = messages(self.domaine, document, segment, self.schema)
         cache = dossier / "segments" / f"{self._cle_cache(segment, msgs)}.json"
         if cache.is_file():
-            mesures.segments_en_cache += 1
-            return json.loads(cache.read_text(encoding="utf-8"))
+            try:
+                donnees = json.loads(cache.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                # Une passe tuée en pleine écriture laisse un fichier tronqué.
+                # Reprendre, c'est réextraire ce segment, pas mourir dessus.
+                mesures.caches_illisibles += 1
+            else:
+                mesures.segments_en_cache += 1
+                return donnees
         historique = list(msgs)
         for tentative in range(1, self.config.tentatives + 1):
             if tentative > 1:
@@ -140,7 +148,10 @@ class Atelier:
             )
             if probleme is None:
                 cache.parent.mkdir(parents=True, exist_ok=True)
-                cache.write_text(json.dumps(donnees, ensure_ascii=False, indent=2), encoding="utf-8")
+                # Écriture atomique : le fichier de cache n'existe qu'entier.
+                provisoire = cache.with_name(cache.name + ".part")
+                provisoire.write_text(json.dumps(donnees, ensure_ascii=False, indent=2), encoding="utf-8")
+                provisoire.replace(cache)
                 return donnees
             # On montre l'erreur au modèle plutôt que de relancer à l'aveugle.
             historique = msgs + [

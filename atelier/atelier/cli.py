@@ -103,7 +103,7 @@ def cmd_sonder(args: argparse.Namespace, config: Config) -> int:
     essai("sortie_structuree", structure)
     sortie = config.dossier_travail / f"sonde-{datetime.now(UTC):%Y%m%dT%H%M%SZ}.json"
     sortie.parent.mkdir(parents=True, exist_ok=True)
-    sortie.write_text(json.dumps(rapport, ensure_ascii=False, indent=2))
+    sortie.write_text(json.dumps(rapport, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"→ {sortie}")
     return 0 if all(t["ok"] for t in rapport["tests"].values()) else 1
 
@@ -148,7 +148,9 @@ def cmd_banc(args: argparse.Namespace, config: Config) -> int:
                 "mesures": _resume(mesures),
                 "evenements_retenus": len(resultat["evenements"]),
                 "gpu": sonde.synthese(),
-                "comparaison": compare(resultat, chemin, json.loads(reference.read_text())) if reference else None,
+                "comparaison": compare(resultat, chemin, json.loads(reference.read_text(encoding="utf-8")))
+                if reference
+                else None,
             }
         )
         print(f"{chemin.name} : {total.duree:.1f} s")

@@ -184,7 +184,10 @@ def environnement() -> dict:
 def ecrit_banc(dossier: Path, lignes: list[dict], contexte: dict) -> tuple[Path, Path]:
     dossier.mkdir(parents=True, exist_ok=True)
     chemin_json = dossier / "banc.json"
-    chemin_json.write_text(json.dumps({"contexte": contexte, "documents": lignes}, ensure_ascii=False, indent=2))
+    chemin_json.write_text(
+        json.dumps({"contexte": contexte, "documents": lignes}, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
     entete = (
         "| document | segments | durée machine (s) | jetons sortie | retenus | rejetés "
         "| rappel | rappel noyau | précision | catégories | dates |"
@@ -209,6 +212,7 @@ def ecrit_banc(dossier: Path, lignes: list[dict], contexte: dict) -> tuple[Path,
         + "\n```\n\n"
         + "\n".join(tableau)
         + "\n"
-        + ("\n## Événements de la référence non appariés\n\n" + "\n".join(manques) + "\n" if manques else "")
+        + ("\n## Événements de la référence non appariés\n\n" + "\n".join(manques) + "\n" if manques else ""),
+        encoding="utf-8",
     )
     return chemin_json, chemin_md

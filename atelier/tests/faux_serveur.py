@@ -58,6 +58,42 @@ class FauxServeur:
         self._http.server_close()
 
 
+class ServeurBrut:
+    """Serveur qui répond 200 avec un corps arbitraire : page HTML d'un
+    intermédiaire, JSON sans `choices`. Le client doit en faire une
+    `ErreurServeur`, donc un segment réessayé puis rejeté, et non un plantage.
+    """
+
+    def __init__(self, corps: str, type_contenu: str = "text/html") -> None:
+        class Gestionnaire(BaseHTTPRequestHandler):
+            def log_message(self, *_: object) -> None:
+                pass
+
+            def _envoie(self) -> None:
+                if self.headers.get("Content-Length"):
+                    self.rfile.read(int(self.headers["Content-Length"]))
+                donnees = corps.encode()
+                self.send_response(200)
+                self.send_header("Content-Type", type_contenu)
+                self.send_header("Content-Length", str(len(donnees)))
+                self.end_headers()
+                self.wfile.write(donnees)
+
+            do_GET = _envoie
+            do_POST = _envoie
+
+        self._http = ThreadingHTTPServer(("127.0.0.1", 0), Gestionnaire)
+        self.url = f"http://127.0.0.1:{self._http.server_port}/v1"
+
+    def __enter__(self) -> ServeurBrut:
+        threading.Thread(target=self._http.serve_forever, daemon=True).start()
+        return self
+
+    def __exit__(self, *_: object) -> None:
+        self._http.shutdown()
+        self._http.server_close()
+
+
 def extrait_de(charge: dict) -> str:
     contenu = charge["messages"][1]["content"]
     return contenu.split("<<<EXTRAIT\n", 1)[1].rsplit("\nEXTRAIT>>>", 1)[0]
