@@ -176,6 +176,14 @@ def generer(args: argparse.Namespace) -> None:
             continue
         print(f"{uchronie.identifiant} — {uchronie.titre} : génération ({args.effort})…", flush=True)
         texte, meta = completion("BANC", prompt_scenario(uchronie, premisse(uchronie)) + CADRE_BANC, args.effort)
+        if meta["fin"] == "length" or not texte:
+            # Écrite, une réponse coupée ou vide serait jugée comme la vraie
+            # sortie du modèle, et la passe suivante la sauterait en silence.
+            echec = cible.with_name(f"{args.etiquette}.echec.json")
+            echec.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+            motif = "réponse vide" if not texte else "réponse coupée (finish_reason = length)"
+            print(f"  REFUSÉ : {motif}. Rien n'est écrit, métadonnées dans {echec.relative_to(ICI)}.")
+            continue
         cible.write_text(texte + "\n", encoding="utf-8")
         cible.with_suffix(".json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"  {len(texte.splitlines())} lignes en {meta['duree_s']} s → {cible.relative_to(ICI)}")
@@ -214,7 +222,10 @@ def extrait_json(texte: str) -> dict:
     debut, fin = texte.find("{"), texte.rfind("}")
     if debut < 0 or fin < 0:
         raise ErreurBanc("Le juge n'a pas rendu de JSON.\n" + texte[:2000])
-    return json.loads(texte[debut : fin + 1])
+    try:
+        return json.loads(texte[debut : fin + 1])
+    except json.JSONDecodeError as erreur:
+        raise ErreurBanc(f"Le JSON du juge est invalide ({erreur}).\n" + texte[:2000]) from erreur
 
 
 def juger(args: argparse.Namespace) -> None:
@@ -231,15 +242,28 @@ def juger(args: argparse.Namespace) -> None:
         ordres = [list(textes), list(textes)[::-1]]
         random.shuffle(ordres)
         verdicts = []
+        cible = dossier_sortie(uchronie) / f"juge-{args.etiquette}.json"
         for a, b in ordres:
             print(f"{uchronie.identifiant} : jugement (A = {a}, B = {b})…", flush=True)
             prompt = CONSIGNE_JUGE.format(criteres=criteres, premisse=premisse(uchronie), a=textes[a], b=textes[b])
             brut, meta = completion("BANC_JUGE", prompt, args.effort)
-            verdict = extrait_json(brut)
-            verdicts.append({"A": a, "B": b, "meta": meta, "verdict": verdict})
-        cible = dossier_sortie(uchronie) / f"juge-{args.etiquette}.json"
-        cible.write_text(json.dumps(verdicts, ensure_ascii=False, indent=2), encoding="utf-8")
+            verdicts.append({"A": a, "B": b, "meta": meta, "verdict": extrait_json(brut)})
+            # Écrite dès qu'elle est rendue : un échec de la seconde passe ne
+            # doit pas jeter la première, qui est longue et coûteuse.
+            cible.write_text(json.dumps(verdicts, ensure_ascii=False, indent=2), encoding="utf-8")
         synthese(uchronie, verdicts)
+
+
+def lit_note(valeur: object) -> float | None:
+    """Une note du juge, qui écrit parfois « 8/10 » ou « 8,5 » au lieu d'un nombre."""
+    if isinstance(valeur, int | float):
+        return float(valeur)
+    if not isinstance(valeur, str):
+        return None
+    try:
+        return float(valeur.split("/")[0].strip().replace(",", "."))
+    except ValueError:
+        return None
 
 
 def synthese(uchronie: Uchronie, verdicts: list[dict]) -> None:
@@ -248,8 +272,15 @@ def synthese(uchronie: Uchronie, verdicts: list[dict]) -> None:
     preferences = []
     for passe in verdicts:
         for critere, detail in passe["verdict"].get("criteres", {}).items():
+            if not isinstance(detail, dict):
+                print(f"  critère illisible, ignoré : {critere} = {detail!r}")
+                continue
             for lettre in ("A", "B"):
-                notes.setdefault(passe[lettre], {}).setdefault(critere, []).append(float(detail.get(lettre, 0)))
+                note = lit_note(detail.get(lettre))
+                if note is None:
+                    print(f"  note illisible, ignorée : {critere} ({lettre}) = {detail.get(lettre)!r}")
+                    continue
+                notes.setdefault(passe[lettre], {}).setdefault(critere, []).append(note)
         choix = passe["verdict"].get("preference")
         preferences.append(passe.get(choix, "egalite") if choix in ("A", "B") else "egalite")
     print(f"\n{uchronie.identifiant} — {uchronie.titre}")
