@@ -1,0 +1,10 @@
+schema_version: 1
+slug: michel-le-tellier-jesuite
+nom: Michel Le Tellier
+fictif: false
+nom_de_tri: Le Tellier, Michel
+qualite: Jésuite et confesseur de Louis XIV à partir de 1709
+naissance: '1643'
+mort: '1719-09-02'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Michel_Le_Tellier_(jésuite)

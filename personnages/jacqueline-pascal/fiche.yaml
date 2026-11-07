@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jacqueline-pascal
+nom: Jacqueline Pascal
+fictif: false
+nom_de_tri: Pascal, Jacqueline
+qualite: Poétesse et religieuse de Port-Royal, sœur de Blaise Pascal
+naissance: '1625-10-05'
+mort: '1661-10-04'
+alias:
+- Sœur Sainte-Euphémie
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jacqueline_Pascal

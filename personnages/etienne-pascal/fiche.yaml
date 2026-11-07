@@ -1,0 +1,10 @@
+schema_version: 1
+slug: etienne-pascal
+nom: Étienne Pascal
+fictif: false
+nom_de_tri: Pascal, Étienne
+qualite: Magistrat et administrateur fiscal, père de Blaise et Jacqueline Pascal
+naissance: '1588'
+mort: '1651-09-24'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Étienne_Pascal

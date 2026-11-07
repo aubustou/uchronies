@@ -1,0 +1,14 @@
+schema_version: 1
+slug: francois-d-aix-de-la-chaise
+nom: François d’Aix de La Chaise
+fictif: false
+nom_de_tri: La Chaise, François d’Aix de
+qualite: Jésuite et confesseur de Louis XIV
+naissance: '1624-08-25'
+mort: '1709-01-20'
+alias:
+- François de La Chaise
+- La Chaise
+- Père La Chaise
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/François_d'Aix_de_La_Chaise

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: pierre-seguier
+nom: Pierre Séguier
+fictif: false
+nom_de_tri: Séguier, Pierre
+qualite: Chancelier de France, protecteur de la machine arithmétique de Pascal
+naissance: '1588-05-28'
+mort: '1672-01-28'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Séguier
