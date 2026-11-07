@@ -537,7 +537,45 @@ si bien qu'un événement par paragraphe y est un seuil beaucoup plus exigeant.
 La couverture compare des conditions sur un même document ; elle ne compare pas
 deux documents entre eux.
 
-**Un défaut nouveau, à nommer.** Sous 0.6, beaucoup de citations franchissent une
+**L'absence énoncée : essayée, mesurée, non retenue — et ce qu'elle révèle.** Le
+défaut était net et stable : trois citations sur 59, les mêmes dans les deux
+passes de 0.6, relevaient ce que la branche ne contient pas — « il n'existe pas
+de ministère romain de la santé », « aucune constitution connue ne crée une
+inspection générale des aqueducs », « en 321, il ne devient pas la religion
+officielle ». Une règle les écarte en nommant la distinction qui compte : une
+absence qui dure n'est pas un événement, une disparition en est un, puisque ce
+qui cesse a eu lieu.
+
+Écrite en paragraphe à part, elle donne 53 et 61 événements : précision 0,870 en
+moyenne contre 0,816, catégories 0,931 contre 0,901 — dont 0,957, le meilleur
+relevé —, rappel du noyau inchangé à 0,695, et des dates qui tombent de 0,792 à
+0,711. Les chiffres bruts disent où : le modèle attache moins de dates, 19
+appariements datés contre 21 et 22, et n'en réussit plus que 13 ou 14 contre 17.
+
+La même règle, repliée en incise dans la phrase qui énumérait déjà ce qui n'est
+pas un événement, donne **83 et 81 événements** : rappel du noyau 0,805 en
+moyenne — dont une passe à 0,854, le meilleur jamais mesuré —, catégories 0,926,
+mais précision 0,751 et dates 0,625, avec une passe à 0,500.
+
+| variante de la même règle | extraits | rappel noyau | précision | catégories | dates |
+|---|---|---|---|---|---|
+| 0.6, sans la règle | 59 / 65 | 0,707 / 0,707 | 0,847 / 0,785 | 0,900 / 0,902 | 0,810 / 0,773 |
+| 0.7, règle en paragraphe | 53 / 61 | 0,683 / 0,707 | 0,887 / 0,852 | 0,957 / 0,904 | 0,737 / 0,684 |
+| 0.7, règle en incise | 83 / 81 | 0,756 / 0,854 | 0,699 / 0,802 | 0,914 / 0,938 | 0,500 / 0,750 |
+
+**C'est la mesure la plus instructive de la série, et elle porte contre les
+précédentes.** Une règle identique, déplacée d'un paragraphe vers une incise,
+change le nombre d'événements de moitié et le rappel du noyau de onze points.
+C'est davantage que l'écart entre la plupart des règles que les sections
+précédentes attribuent à leur contenu. Avec deux passes par condition, on ne peut
+donc pas distinguer « cette règle a appris quelque chose au modèle » de « cette
+rédaction a déplacé sa prolixité ». Le domaine reste en 0.6 : aucune des deux
+variantes n'est assez claire pour être retenue, l'une payant son gain de
+précision en dates et l'autre son gain de rappel en précision. Et toute la série
+0.2 → 0.7 est à refaire à cinq passes par condition avant qu'aucun de ses effets
+soit appelé un résultat.
+
+**Un autre défaut, à nommer.** Sous 0.6, beaucoup de citations franchissent une
 frontière de phrase : « Les assignats compliquent les paiements. Une somme
 convenue à terme peut changer de valeur entre le départ d'un troupeau et le
 règlement de sa vente. » L'événement est dans la première phrase, la seconde est
@@ -607,7 +645,10 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
 5. ~~La phrase qui énonce plusieurs faits datés sans donner plus d'un
    événement.~~ ~~La transformation collective sans date.~~ Faits le 7 novembre
    2026 : consignes 0.4 puis 0.5 et son garde-fou 0.6, meilleure condition
-   mesurée (§ 5). Restent la fiabilité du découpage des énumérations, qui n'opère
-   qu'une passe sur deux, et l'absence énoncée relevée comme un événement, qui
-   est devenue le bruit dominant.
+   mesurée (§ 5). L'absence énoncée a été essayée le même jour, dans deux
+   rédactions, et non retenue : la mesure montre surtout que la place d'une
+   règle dans la consigne pèse plus que son contenu, ce qui rend l'étape 3
+   prioritaire sur toute nouvelle règle. Restent la fiabilité du découpage des
+   énumérations, qui n'opère qu'une passe sur deux, et la citation qui franchit
+   une frontière de phrase.
 6. Interface Web locale : consultation, correction et export des résultats.
