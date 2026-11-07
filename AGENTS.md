@@ -43,6 +43,7 @@ Use Python 3. Install the development tools once before running the commands.
 
 ```powershell
 python -m pip install -e ".[dev]"                       # install local tooling (atelier included)
+pre-commit install                                      # the local gate: ruff and fiche validation at commit time
 uchronies-verifier                                      # validate every fiche.yaml
 uchronies-verifier --lieux-manquants                    # list the fiches still lacking lieux_divergence
 uchronies-generer                                       # generate site_uchronies/index.html
@@ -55,12 +56,20 @@ uchronies-developper --dry-run                          # preview the drawn prem
 uchronies-developper                                    # develop it and open its MR
 ```
 
-Before proposing a fiche, run the validation, the quality checks, and the
-`--sortie public` build. The GitLab CI job `verify-fiches` applies the same
-validation to every fiche, including newly added ones. Open the generated
-`index.html` in a browser to smoke-test navigation, search, and scenario
-pages. Run the renumbering script only when an intentional repository-wide
-renumbering is needed, since it renames many directories.
+Two gates already cover a change, so do not rerun them by hand. The
+pre-commit hooks run ruff and `uchronies-verifier` on the whole corpus at
+commit time, which is why a fiche cannot be committed invalid. The CI then
+runs ruff, pytest on 3.11 and 3.13, `uchronies-verifier` and the
+`--sortie public` build on every merge request — plus the atelier's own tests
+when the change touches them — and the project refuses a merge on a red
+pipeline.
+
+The commands above are for the two cases the gates do not cover: reproducing a
+failure the pipeline reported, and judging a change to the rendering. For the
+second one, generate the site and open the affected page — the CI only checks
+that `index.html` is non-empty, never what it looks like. Run the renumbering
+script only when an intentional repository-wide renumbering is needed, since
+it renames many directories.
 
 ## Fiches (`fiche.yaml`)
 
@@ -188,11 +197,12 @@ does not need a partial clone.
 ## Testing Guidelines
 
 `tests/test_generer_site.py` holds the generator's unit tests and
-`tests/test_developper.py` those of the premise automation (`python -m pytest`). Before
-submitting changes, run the fiche validation, the quality checks, and generate
-to `public/`; confirm `public/index.html` is
-non-empty and inspect the affected scenario in a browser. Changes to parsers
-or rendering should be checked against entries with and without `scenario.md`.
+`tests/test_developper.py` those of the premise automation (`python -m pytest`).
+Write or adjust the tests a change needs; the CI runs them on both supported
+Python versions for every merge request, so let the pipeline report rather than
+running the suite locally as a routine step. Changes to parsers or rendering
+should be covered against entries with and without `scenario.md`, and a
+rendering change still deserves a look at the generated page.
 
 ## Commits & Pull Requests
 
