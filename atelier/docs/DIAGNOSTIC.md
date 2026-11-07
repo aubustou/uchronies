@@ -305,19 +305,109 @@ l'événement laissait entrer ou non selon le tirage. Sur 179, en revanche, l'é
 reste de 20 % (30 contre 24). Deux passes par scénario ne permettent pas d'en
 faire une loi.
 
-Ce qui n'est pas mesuré, et qu'il faut dire : **les comptes ont chuté de moitié**
-et rien ici ne permet de répartir cette chute entre redondance supprimée et faits
-perdus. La comparaison des provenances dit que 85 des 146 passages cités par une
-ancienne passe de 335 ne le sont plus, mais les sondages montrent que le fait est
-souvent porté par un autre événement, ailleurs dans le texte : l'acte de
-franchise de douze ans, cœur de la divergence, est bien là dans les deux
-nouvelles passes, en `evenement_divergence`, là où l'ancienne passe l'énonçait
-deux fois sous deux formes. Trancher demande les références corrigées à la main
-du protocole, qui n'existent pas encore pour ces deux scénarios.
+Restait à savoir si **les comptes tombés de moitié** étaient de la redondance
+supprimée ou des faits perdus. La comparaison des provenances disait que 85 des
+146 passages cités par une ancienne passe de 335 ne l'étaient plus, mais les
+sondages montraient le fait souvent porté par un autre événement, ailleurs dans
+le texte : l'acte de franchise de douze ans, cœur de la divergence, est bien là
+dans les deux nouvelles passes, en `evenement_divergence`, là où l'ancienne passe
+l'énonçait deux fois sous deux formes. La section suivante tranche, pour 179.
 
-Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement activé, la
-qualité face à une référence sur du texte de corpus, et l'énergie de la machine
-complète.
+**Une référence corrigée à la main.** `references/179-varron.reference.json` est
+écrite sur le texte seul de « 179 - Varron démontre les contagions invisibles »,
+sans regarder aucune extraction : 94 événements attendus, dont 41 marqués
+`noyau` — ceux qu'aucune extraction sérieuse ne peut manquer, c'est-à-dire les
+événements réels datés, le point de divergence et les jalons nommés de la
+branche. Ses règles sont dans son champ `note` : au plus un événement par phrase,
+pour qu'un événement extrait ne puisse pas être réclamé par deux attendus ; une
+date seulement là où le texte l'écrit. Un test refuse une citation qui ne se
+retrouve plus mot pour mot dans le scénario. Le rappel d'ensemble dépend de la
+granularité du correcteur et ne sert qu'à comparer deux conditions ; celui du
+noyau se lit seul.
+
+Les quatre passes du tableau précédent ayant tourné sur deux configurations de
+serveur, deux passes de la consigne provisoire ont été refaites sur le serveur
+d'aujourd'hui, pour que la comparaison ne porte plus que sur la consigne :
+
+| condition | extraits | rappel | rappel noyau | précision | catégories | dates |
+|---|---|---|---|---|---|---|
+| 0.1 provisoire, passe 1 | 52 | 0,383 | 0,537 | 0,692 | 0,889 | 0,727 |
+| 0.1 provisoire, passe 2 | 61 | 0,489 | 0,659 | 0,754 | 0,848 | 0,643 |
+| 0.2 glossaire, passe 1 | 30 | 0,287 | 0,488 | 0,900 | 0,778 | 0,643 |
+| 0.2 glossaire, passe 2 | 24 | 0,234 | 0,439 | 0,917 | 0,727 | 0,750 |
+| 0.3 fait réel après, passe 1 | 38 | 0,287 | 0,512 | 0,711 | 0,815 | 0,833 |
+| 0.3 fait réel après, passe 2 | 33 | 0,330 | 0,585 | 0,939 | 0,839 | 0,667 |
+
+**Le resserrement a nettoyé la sortie, et le gain est réel.** La précision passe
+de 0,72 à 0,91 en moyenne. Sur les quinze ou seize événements qu'une passe 0.1
+extrait sans que la référence les réclame, onze ou douze sont exactement les
+non-événements : « La branche ne permet pas de chiffrer une mortalité infantile
+romaine alternative », « Certaines dysenteries sont vraisemblablement mieux
+limitées », « Il n'existe pas de ministère romain de la santé », « En 476, la
+France n'existe pas », « La prévention crée de nouveaux intermédiaires ». Les
+deux ou trois autres sont une affaire de granularité : le modèle cite l'autre
+moitié d'une phrase dont la référence retient la première. Sous la consigne 0.2
+il ne reste que deux ou trois extraits non réclamés, dont un défaut stable dans
+les deux passes : la négation « Le *De re rustica* … ne reçoit pas … une
+impossible seconde édition » relevée comme événement.
+
+**Il a aussi coûté du rappel, et on peut dire exactement lequel.** Le rappel du
+noyau tombe de 0,60 à 0,46 en moyenne. Mais sur les 19 événements du noyau que
+les deux passes 0.2 manquent, 14 étaient déjà manqués par une passe 0.1 : la
+perte imputable à la consigne est de **cinq** événements sur 41, et ils sont
+d'une seule espèce, le processus collectif sans date :
+
+- « Elles sont abrégées, commentées et parfois attribuées à tort à Vitruve »
+- « Le sel, le vinaigre, l'air et le feu sont bientôt présentés comme des remèdes interchangeables »
+- « Les guerres civiles, les ruptures de ravitaillement et les épidémies du IIIe siècle frappent les infrastructures »
+- « Des marchés sont déplacés, des voyageurs retenus, des habitations fermées et des linges brûlés »
+- « un praticien fictif, Cnésus, tient pour ses élèves une liste de précautions »
+
+En excluant « une appréciation générale », la consigne a emporté avec elle la
+transformation collective et graduelle, qui est pourtant un événement du corpus.
+C'est corrigible sans rendre les non-événements : l'exclusion visait les réserves
+de l'auteur et les raisonnements, pas les processus.
+
+**Ce que ni l'une ni l'autre ne trouve, et qui pèse davantage.** Neuf événements
+du noyau manquent dans les quatre passes. Le plus instructif est la phrase
+« Galien arrive à Rome en 161, quitte la ville en 166, puis est rappelé auprès de
+Marc Aurèle en 168. » Les quatre passes en tirent **un** événement, qui cite la
+phrase entière et dont la date est `null` : ne pouvant choisir entre trois
+années, le modèle n'en retient aucune. Trois nœuds datés de la frise en donnent
+zéro. Un événement par phrase est donc une limite du pipeline et non de la
+consigne, et c'est le levier le plus rentable qui reste, sur le rappel comme sur
+les dates.
+
+**Les catégories, et un défaut de ma propre rédaction.** Les six désaccords de
+catégorie des passes 0.2 sont identiques dans les deux passes et tous de la même
+espèce : le livre VIII de Vitruve, Frontin *curator aquarum*, l'arrivée de Galien
+à Rome, la Basileias de Basile de Césarée sont rangés en `evenement_uchronique`
+alors qu'ils sont réels. Le modèle obéissait : la définition de
+`evenement_historique` disait « un point daté de la frise, avant la divergence »,
+et ces faits viennent après. D'où le domaine 0.3, qui dit qu'un fait réel reste
+réel après la divergence.
+
+**Ce que la correction 0.3 obtient, et ce qu'elle n'obtient pas.** Deux passes de
+plus, même serveur. Elle gagne sur trois mesures et dans les deux passes : rappel
+du noyau de 0,46 à 0,55 en moyenne, catégories de 0,75 à 0,83, dates de 0,70 à
+0,75. Elle n'atteint pourtant pas sa cible : Vitruve, Frontin et la Basileias
+restent classés `evenement_uchronique`. Ces faits réels sont cités dans des
+chapitres qui racontent la branche, et le cadre du chapitre pèse apparemment plus
+que la définition de la catégorie — ce n'est donc pas un défaut de rédaction, et
+cela demande autre chose qu'une phrase de consigne. Son coût est ailleurs et il
+est instable : la première passe a réadmis les cinq non-événements que 0.2 avait
+chassés (précision 0,711), la seconde non (0,939, deux extraits non réclamés).
+Une passe sur deux, c'est exactement ce qu'un protocole à deux passes ne permet
+pas de trancher.
+
+Le domaine reste donc en 0.3, par un choix explicite et non par une preuve : un
+non-événement dans la liste est visible et le correcteur l'ôte, un fait manquant
+est invisible. Mais la comparaison 0.2 / 0.3 est à refaire avec assez de passes
+par condition (§ 7).
+
+Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement activé,
+l'énergie de la machine complète, et la tenue de cette référence sur un second
+document du corpus.
 
 ## 6. Architecture minimale retenue
 
@@ -350,11 +440,19 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
 1. ~~Sur le Spark : audit, démarrage de la recette vLLM, `atelier sonder`.~~
    Fait le 6 novembre 2026 (§ 5).
 2. ~~Aligner le domaine sur le glossaire.~~ Fait le 6 novembre 2026 : le
-   domaine 0.2 suit la section 4 du glossaire. Reste à confronter ce code au
-   prototype v0.1.
-3. Le banc du document de démonstration est fait (§ 5) ; reste trois scénarios
-   du corpus, avec raisonnement désactivé, moyen et complet, et température 0
-   contre 1 — chaque condition demandant plusieurs passes, le serveur n'étant pas
-   déterministe (§ 5).
-4. Constituer les dix références corrigées à la main (voir `PROTOCOLE.md`).
-5. Interface Web locale : consultation, correction et export des résultats.
+   domaine suit la section 4 du glossaire (0.2, puis 0.3 après mesure). Reste à
+   confronter ce code au prototype v0.1.
+3. Le banc du document de démonstration est fait, et celui de 179 contre une
+   référence corrigée à la main (§ 5) ; reste trois scénarios du corpus, avec
+   raisonnement désactivé, moyen et complet, et température 0 contre 1 — chaque
+   condition demandant plusieurs passes, le serveur n'étant pas déterministe
+   (§ 5). Première chose à y passer : la comparaison 0.2 / 0.3 du domaine, que
+   deux passes par condition laissent indécise.
+4. Constituer les dix références corrigées à la main (voir `PROTOCOLE.md`). La
+   première existe : `references/179-varron.reference.json`. Les seuils de
+   `PROTOCOLE.md` sont à réécrire sur le rappel du noyau — le meilleur mesuré est
+   0,66, loin du 0,85 qu'ils demandent.
+5. Deux pistes de rappel que la mesure désigne, à traiter une par une : la
+   transformation collective sans date, perdue par le resserrement, et la phrase
+   qui énonce plusieurs faits datés sans donner plus d'un événement.
+6. Interface Web locale : consultation, correction et export des résultats.
