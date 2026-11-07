@@ -35,19 +35,31 @@ et scénario composite (classe XIV). Proposition, longueurs mesurées le
 6 novembre 2026 : 179 (161 lignes), 210 (611), 335 (703), 830 (653), 705
 (1 032), 1109 (840), 1201 (1 201), 1412 (composite), 1519 (759, paranormal),
 1604 (1 692, anticipation). **La liste est à valider par le propriétaire avant
-la constitution des références.**
+la constitution des références.** Celle de 179 existe déjà.
 
 ## Références corrigées à la main
 
 Pour chaque scénario, un fichier `<scénario>.reference.json`, au format de
-`demo/valmy-1792.reference.json` :
+`demo/valmy-1792.reference.json` et de `references/179-varron.reference.json`.
+Les documents du corpus s'appelant tous `scenario.md`, une référence rangée
+dans `references/` déclare le document qu'elle corrige dans un champ
+`document` ; `atelier banc --references` la retrouve par là.
 
-1. Une première passe de l'atelier propose une ébauche. On le note, car cela
-   introduit un biais d'ancrage.
-2. Un relecteur humain corrige, ajoute et supprime en relisant le texte
-   intégral. Il chronomètre son temps.
-3. Sur deux scénarios, un second relecteur refait le travail sans voir
-   l'ébauche, pour mesurer l'accord entre humains. C'est le plafond de qualité
+1. Le relecteur écrit la référence **sur le texte seul, sans voir
+   d'extraction**. C'est la méthode suivie pour 179. Elle coûte plus cher que
+   la correction d'une ébauche, mais une ébauche introduit un biais d'ancrage
+   qui rend le rappel flatteur. Il chronomètre son temps.
+2. Chaque événement porte un `niveau` : `noyau` pour ceux qu'aucune extraction
+   sérieuse ne peut manquer — événements réels datés, point de divergence,
+   jalons nommés de la branche — et `complet` pour le reste. Le rappel
+   d'ensemble dépend de la granularité du relecteur et ne sert qu'à comparer
+   deux conditions entre elles ; seul le rappel du noyau se lit seul, et seul
+   il porte un seuil.
+3. Au plus un événement par phrase, pour qu'un événement extrait ne puisse pas
+   être réclamé par deux attendus. Une date n'est portée que là où le texte
+   l'écrit ; une date relative reste nulle.
+4. Sur deux scénarios, un second relecteur refait le travail sans voir le
+   premier, pour mesurer l'accord entre humains. C'est le plafond de qualité
    atteignable : on ne peut pas exiger de la machine mieux que l'accord entre
    deux humains.
 
@@ -86,13 +98,31 @@ scenario,relecteur,etape,debut,fin,minutes,elements_corriges,elements_ajoutes,el
 4. Facultatif, et **seulement si le propriétaire l'autorise explicitement** pour
    des documents donnés : un service d'IA distant, avec la même consigne.
 
-Chaque variante est lancée deux fois, pour mesurer sa propre variabilité.
+Le serveur n'est pas déterministe, et ce n'est pas un réglage d'échantillonnage :
+température 0, graine fixée, lot de 1, arrondi aléatoire désactivé et décodage
+spéculatif retiré n'y changent rien — deux passes identiques ont rendu 44 puis
+53 événements sur le même document, et jusqu'à 85 contre 115 sur un autre, soit
+35 % (diagnostic § 5). C'est plus que les effets à détecter.
+
+Chaque variante est donc lancée **cinq fois au moins**, et ses résultats se
+publient en médiane avec l'étendue des passes, jamais en chiffre unique. Deux
+passes ne servent qu'à dégrossir et ne portent aucune conclusion : c'est faute
+de passes que la comparaison des domaines 0.2, 0.3 et 0.4 reste indécise sur la
+fiabilité du découpage des énumérations. Le nombre de cinq est un choix à
+revoir une fois connue la dispersion propre à chaque condition.
 
 ## Critères de décision, fixés avant les résultats
 
-- **Qualité suffisante** : rappel ≥ 0,85 et précision ≥ 0,90 sur les
-  événements, et dates exactes ≥ 0,95, ou bien un écart à l'accord humain de
-  moins de 5 points.
+- **Qualité suffisante** : sur le **noyau** de la référence, médiane de rappel
+  ≥ 0,85 et de précision ≥ 0,90, et dates exactes ≥ 0,95 ; ou bien un écart à
+  l'accord humain de moins de 5 points. Le seuil porte sur la médiane des cinq
+  passes, et l'étendue se publie à côté : une condition dont les passes
+  encadrent le seuil n'est pas déclarée suffisante.
+- **Où l'on en est au 7 novembre 2026**, sur le seul scénario qui ait une
+  référence : le meilleur mesuré est rappel du noyau 0,62, précision 0,88,
+  catégories 0,88, dates 0,75 (diagnostic § 5). Aucun des trois seuils n'est
+  atteint. Ils ne sont pas abaissés pour autant : ils disent ce qu'il faudrait
+  pour confirmer l'hypothèse, et ils constatent qu'elle ne l'est pas.
 - **Gain de productivité** : temps humain total avec l'atelier (relecture et
   correction comprises) ≤ 50 % du temps de la méthode humaine seule, à qualité
   égale.

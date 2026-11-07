@@ -34,8 +34,12 @@ atelier:
   script:
     - cd atelier && python -m pytest
   rules:
+    # L'installation vient de la racine : un changement d'empaquetage ou de ce
+    # fichier doit donc déclencher ce job autant qu'un changement de l'atelier.
     - changes:
         - atelier/**/*
+        - pyproject.toml
+        - .gitlab-ci.yml
 
 verify-fiches:
   stage: verify
