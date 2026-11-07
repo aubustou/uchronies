@@ -31,6 +31,7 @@ from atelier.verification import (
     chevauche,
     cle_tri,
     contient,
+    coupures_de_phrase,
     date_attestee,
     localise,
     precision_de,
@@ -56,6 +57,7 @@ class Mesures:
     entites_proposees: int = 0
     entites_rejetees: int = 0
     dates_retirees: int = 0
+    citations_a_cheval: int = 0
     doublons_fusionnes: int = 0
     contradictions: int = 0
     erreurs: list[str] = field(default_factory=list)
@@ -200,6 +202,12 @@ class Atelier:
                     date["precision"] = attendue
             elif date["precision"] != "inconnue":
                 date["precision"] = "inconnue"
+            coupures = coupures_de_phrase(evenement["citation"])
+            if coupures:
+                mesures.citations_a_cheval += 1
+                alertes.append(
+                    f"citation à cheval sur {coupures + 1} phrases : la provenance couvre plus que l'événement"
+                )
             noms = []
             for nom in evenement["entites"]:
                 if contient(segment.texte, nom):

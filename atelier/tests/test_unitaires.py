@@ -15,7 +15,7 @@ from atelier.documents import Document, charge_document, segmente
 from atelier.domaine import charge_domaine
 from atelier.extraction import Atelier, Mesures, lit_json
 from atelier.schemas import DOSSIER_SCHEMAS, erreurs, schema_extraction, schema_resultat
-from atelier.verification import date_attestee, localise, precision_de
+from atelier.verification import coupures_de_phrase, date_attestee, localise, precision_de
 
 DEMO = Path(__file__).resolve().parents[1] / "demo" / "valmy-1792.md"
 REFERENCES = Path(__file__).resolve().parents[1] / "references"
@@ -76,6 +76,19 @@ def test_localise_exacte_puis_normalisee():
     assert mode == "normalisee"
     assert texte[debut:fin] == "20 septembre*, l’armée  arrête"
     assert localise("Danton", texte) is None
+
+
+def test_compte_les_citations_a_cheval_sans_se_tromper_sur_les_abreviations():
+    """Une citation qui couvre deux phrases pointe vers plus que son événement."""
+    assert coupures_de_phrase("Kellermann ordonne la retraite vers Sainte-Menehould") == 0
+    assert coupures_de_phrase("Kellermann ordonne la retraite. Brunswick ne poursuit pas.") == 1
+    assert coupures_de_phrase("Il arrive. Il repart. Il revient.") == 2
+    # Le point d'une abréviation ne termine pas une phrase.
+    assert coupures_de_phrase("Varron compose De re rustica vers 37 av. J.-C. pour son épouse") == 0
+    assert coupures_de_phrase("une liste de précautions, etc. Les marchands la copient") == 0
+    assert coupures_de_phrase("il signe avec M. Chabrol devant témoins") == 0
+    # Mais il la termine quand une phrase recommence vraiment après.
+    assert coupures_de_phrase("composé vers 37 av. J.-C. L'ouvrage est adressé à Fundania") == 1
 
 
 def test_dates_attestees_et_precision():

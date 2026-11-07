@@ -76,6 +76,29 @@ def contient(texte: str, fragment: str) -> bool:
     return localise(fragment, texte) is not None
 
 
+# Abréviations françaises dont le point ne termine pas une phrase. « J.-C. » est
+# traité par la règle de l'initiale : un mot d'une seule lettre.
+ABREVIATIONS = frozenset("av apr etc cf ibid vol art chap fig no nos p pp m mme mlle mgr dr st ste env ca".split())
+_COUPURE = re.compile(r"(\S+?)([.!?])[\"»]?\s+([A-ZÀ-ÝŒ])")
+
+
+def coupures_de_phrase(citation: str) -> int:
+    """Nombre de frontières de phrase qu'une citation franchit.
+
+    Une citation qui en franchit une pointe vers plus de texte que l'événement
+    qu'elle atteste : la provenance devient grossière, et c'est au correcteur de
+    la resserrer. Le code ne tranche pas quelle phrase porte l'événement — il ne
+    peut pas le savoir — il signale seulement que la citation en couvre deux.
+    """
+    coupures = 0
+    for trouve in _COUPURE.finditer(citation):
+        mot = trouve.group(1).lower().strip("(«\"'“‘")
+        if mot in ABREVIATIONS or (len(mot) == 1 and mot.isalpha()):
+            continue
+        coupures += 1
+    return coupures
+
+
 def precision_de(iso: str) -> str:
     profondeur = iso.lstrip("-").count("-")
     return ("annee", "mois", "jour")[profondeur]

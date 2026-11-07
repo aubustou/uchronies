@@ -576,12 +576,42 @@ précision en dates et l'autre son gain de rappel en précision. Et toute la sé
 0.2 → 0.7 est à refaire à cinq passes par condition avant qu'aucun de ses effets
 soit appelé un résultat.
 
-**Un autre défaut, à nommer.** Sous 0.6, beaucoup de citations franchissent une
-frontière de phrase : « Les assignats compliquent les paiements. Une somme
-convenue à terme peut changer de valeur entre le départ d'un troupeau et le
-règlement de sa vente. » L'événement est dans la première phrase, la seconde est
-une modalité, et la provenance devient grossière. La consigne demande une
-citation de 4 à 40 mots sans dire qu'elle doit tenir dans une phrase.
+**La citation à cheval : mesurée, et confiée au code.** Le défaut est qu'une
+citation couvrant deux phrases pointe vers plus de texte que l'événement qu'elle
+atteste — « Les assignats compliquent les paiements. Une somme convenue à terme
+peut changer de valeur entre le départ d'un troupeau et le règlement de sa
+vente. » L'événement est dans la première phrase, la seconde est une modalité, et
+la provenance devient grossière. La consigne demande une citation de 4 à 40 mots
+sans dire qu'elle doit tenir dans une phrase.
+
+Il est plus ancien que je ne l'avais d'abord écrit, et il va en s'améliorant :
+
+| passe | événements | à cheval | part |
+|---|---|---|---|
+| 179, 0.1 provisoire | 52 | 7 | 13 % |
+| 179, 0.2 glossaire | 30 / 24 | 9 / 5 | 30 % / 21 % |
+| 179, 0.6 actuel | 59 / 65 | 12 / 6 | 20 % / 9 % |
+| 335, 0.2 glossaire | 63 / 62 | 22 / 22 | 35 % / 35 % |
+| 335, 0.6 actuel | 131 / 101 | 22 / 17 | 17 % / 17 % |
+
+Sur 335, la part a donc été divisée par deux entre 0.2 et 0.6 ; sur 179 elle
+oscille sans tendance claire. Ce n'est pas un travers de 0.6, contrairement à ce
+que la première rédaction de ce paragraphe laissait croire.
+
+**Pourquoi le code et non une règle de plus.** La leçon de l'absence énoncée vaut
+ici : une règle de consigne supplémentaire ne serait pas interprétable à deux
+passes par condition. Le défaut, lui, est parfaitement déterministe — une
+citation contient une frontière de phrase ou n'en contient pas — donc il revient
+au code, ce qui est le principe de l'atelier. `coupures_de_phrase` les compte en
+laissant de côté les points d'abréviation (« av. J.-C. », « etc. », « M. ») ;
+chaque événement concerné reçoit une alerte, qui le porte dans la liste à
+examiner ; le rapport et le journal donnent le total. Le code ne tranche pas
+laquelle des deux phrases porte l'événement : il ne peut pas le savoir, et il le
+dit au correcteur plutôt que de le deviner.
+
+Son coût doit être dit : cette alerte ajoute 9 à 20 % des événements à la liste
+« à examiner par un humain », qui ne contenait jusqu'ici que les dates retirées,
+les entités absentes du segment et les contradictions.
 
 **Des segments plus courts ne sont pas la réponse.** Cinq segments de 6 000
 caractères rendent 33 à 43 événements, soit un pour 600 à 1 000 caractères à peu
@@ -650,7 +680,8 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    mesurée (§ 5). L'absence énoncée a été essayée le même jour, dans deux
    rédactions, et non retenue : la mesure montre surtout que la place d'une
    règle dans la consigne pèse plus que son contenu, ce qui rend l'étape 3
-   prioritaire sur toute nouvelle règle. Restent la fiabilité du découpage des
-   énumérations, qui n'opère qu'une passe sur deux, et la citation qui franchit
-   une frontière de phrase.
+   prioritaire sur toute nouvelle règle. ~~La citation qui franchit une frontière de phrase.~~ Mesurée
+   et signalée par le code le 7 novembre 2026, sans toucher à la consigne.
+   Reste la fiabilité du découpage des énumérations, qui n'opère qu'une passe
+   sur deux.
 6. Interface Web locale : consultation, correction et export des résultats.

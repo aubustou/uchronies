@@ -81,7 +81,9 @@ des paramètres du modèle.
   événements (catégorie, date attestée, citation, provenances en caractères,
   entités, incertitude, alertes), entités, chronologie (ordre historique, ordre
   du récit, non datés), informations absentes, rejets motivés.
-- `rapport.md` — bilan des vérifications, frise, éléments à examiner.
+- `rapport.md` — bilan des vérifications, frise, éléments à examiner. Une
+  citation qui couvre deux phrases y est signalée : sa provenance pointe vers
+  plus de texte que l'événement, et seul un correcteur peut la resserrer.
 - `journal.jsonl` — une ligne par opération : durées, jetons, validité. Ni texte
   de document, ni clé.
 - `banc.json` / `banc.md` — mesures machine, GPU (si lisibles), comparaison aux
