@@ -71,10 +71,16 @@ version = "0.6"
 #
 # Un défaut de cette version est en revanche certain : la règle d'énumération
 # découpe la phrase sur Galien dans les cinq passes de 0.4 et dans aucune des
-# cinq de 0.6. Le paragraphe du changement d'état collectif la défait. Retrouver
-# le découpage de 0.4 sans perdre ce paragraphe est le premier point à reprendre,
-# et à mesurer à cinq passes. L'absence énoncée (« il n'existe pas de ministère
-# romain de la santé ») reste relevée comme un événement.
+# cinq de 0.6. Le paragraphe du changement d'état collectif la défait, et trois
+# rédactions ont échoué à concilier les deux — la règle déplacée, une phrase de
+# frontière, le paragraphe déplacé, cinq passes chacune. Le conflit est de fond :
+# un paragraphe qui admet l'événement graduel sans date fait lire une phrase à
+# trois années comme un processus, où qu'il soit placé. Ne pas écrire une
+# quatrième rédaction sans mesure ; le défaut est signalé par le code, qui relève
+# une citation donnant plusieurs années pour un événement sans date.
+#
+# L'absence énoncée (« il n'existe pas de ministère romain de la santé ») reste
+# relevée comme un événement.
 #
 # Les commentaires de ce fichier entrent dans `empreinte` du domaine, qui hache
 # le fichier entier : pour retrouver quelle consigne a produit une mesure, c'est

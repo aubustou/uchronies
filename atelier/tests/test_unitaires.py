@@ -10,12 +10,19 @@ import pytest
 from atelier.banc import compare
 from atelier.cli import trouve_reference
 from atelier.client import Client, ErreurServeur, hote_autorise
-from atelier.config import ConfigModele, charge_config
-from atelier.documents import Document, charge_document, segmente
+from atelier.config import Config, ConfigModele, charge_config
+from atelier.documents import Document, Segment, charge_document, segmente
 from atelier.domaine import charge_domaine
 from atelier.extraction import Atelier, Mesures, lit_json
+from atelier.journal import Journal
 from atelier.schemas import DOSSIER_SCHEMAS, erreurs, schema_extraction, schema_resultat
-from atelier.verification import coupures_de_phrase, date_attestee, localise, precision_de
+from atelier.verification import (
+    annees_citees,
+    coupures_de_phrase,
+    date_attestee,
+    localise,
+    precision_de,
+)
 
 DEMO = Path(__file__).resolve().parents[1] / "demo" / "valmy-1792.md"
 REFERENCES = Path(__file__).resolve().parents[1] / "references"
@@ -99,6 +106,56 @@ def test_compte_les_citations_a_cheval_sans_se_tromper_sur_les_abreviations():
     assert coupures_de_phrase("« Il arrive. » Puis il part sans attendre") == 1
     assert coupures_de_phrase("le registre le dit (voir plus haut.) Puis la dispute éclate") == 1
     assert coupures_de_phrase("Il hésite… Puis il paie la vache devant témoins") == 1
+
+
+def test_compte_les_annees_citees_sans_prendre_les_milliers_pour_des_dates():
+    """Une citation qui donne plusieurs années pour un événement sans date perd des faits."""
+    assert annees_citees("Galien arrive à Rome en 161, quitte la ville en 166, puis en 168.") == {161, 166, 168}
+    assert annees_citees("il prend la ville en 1203") == {1203}
+    assert annees_citees("entre 1203 et 1210, la ville change deux fois de mains") == {1203, 1210}
+    assert annees_citees("le 31 juillet 1914, l'ordre part") == {1914}
+    # Avant notre ère, deux chiffres suffisent, mais seulement suivis de l'abréviation.
+    assert annees_citees("la colonie fondée en 43 av. J.-C.") == {43}
+    assert annees_citees("il réunit 43 témoins") == set()
+    # Le séparateur de milliers français n'est pas une année, espace ou espace fine.
+    assert annees_citees("une armée de 1 500 hommes") == set()
+    assert annees_citees("8\u202f000 bêtes passent au foirail") == set()
+    assert annees_citees("page 12 du registre") == set()
+
+
+def test_alerte_quand_plusieurs_annees_ne_donnent_quun_evenement_sans_date(tmp_path):
+    """Le défaut que la consigne ne corrige pas, le code le signale (diagnostic § 5)."""
+    phrase = "Galien arrive à Rome en 161, quitte la ville en 166, puis est rappelé en 168."
+    config = Config(dossier_travail=tmp_path)
+    atelier = Atelier(config, charge_domaine("uchronies"), Client(config.modele), Journal(tmp_path / "journal.jsonl"))
+    segment = Segment(index=0, debut=0, fin=len(phrase), texte=phrase, titre="I. Antiquité")
+
+    def propose(citation: str, iso: str | None) -> dict:
+        return {
+            "evenements": [
+                {
+                    "citation": citation,
+                    "categorie": "evenement_historique",
+                    "description": "Le séjour romain de Galien.",
+                    "date": {"texte": None, "iso": iso, "precision": "inconnue" if iso is None else "annee"},
+                    "entites": [],
+                    "incertitude": None,
+                }
+            ],
+            "entites": [],
+            "manques": [],
+        }
+
+    mesures = Mesures()
+    evenements, _, _ = atelier.verifie_segment(segment, propose(phrase, None), mesures, [])
+    assert mesures.dates_ecrasees == 1
+    assert any("3 années citées (161, 166, 168)" in a for a in evenements[0]["alertes"])
+
+    # Une seule année citée, ou une date retenue, ne déclenche rien.
+    mesures = Mesures()
+    atelier.verifie_segment(segment, propose("Galien arrive à Rome en 161", None), mesures, [])
+    atelier.verifie_segment(segment, propose(phrase, "0161"), mesures, [])
+    assert mesures.dates_ecrasees == 0
 
 
 def test_dates_attestees_et_precision():
