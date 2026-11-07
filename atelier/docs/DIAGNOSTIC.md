@@ -798,10 +798,10 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    confronter ce code au prototype v0.1.
 3. ~~La série des consignes du domaine, de 0.1 à 0.6, à cinq passes par
    condition.~~ Faite le 7 novembre 2026 au soir sur 179, à configuration fixe
-   et passes entrelacées (§ 5) : des cinq pas de la série, deux seulement
-   produisent un effet qui survive. Restent, chacun demandant ses cinq passes :
-   la même série sur 335, puis le raisonnement désactivé, moyen et complet, et
-   la température 0 contre 1.
+   et passes entrelacées (§ 5) : des cinq pas de la série, trois seulement
+   produisent un effet qui survive face à leur devancière. Restent, chacun
+   demandant ses cinq passes : la même série sur 335, puis le raisonnement
+   désactivé, moyen et complet, et la température 0 contre 1.
 4. Constituer les dix références corrigées à la main (voir `PROTOCOLE.md`).
    Deux existent : `references/179-varron.reference.json`, exhaustive, et
    `references/335-henri-iv.reference.json`, limitée à son noyau. Les seuils de
