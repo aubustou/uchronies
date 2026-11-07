@@ -308,7 +308,7 @@ Le roi reçoit un instrument dont plus personne ne possède seul toutes les expl
 Il trouve sur la table un avis annoté de trois écritures.
 La dernière correction est celle d'un ajusteur que personne n'avait invité à signer le rapport.
 
-Nicolas fait inscrire son nom, Jean Harel, dans le registre du travail.
+Nicolas fait inscrire le nom de l'ajusteur, Jean Harel, dans le registre du travail.
 Harel obtient une gratification et demeure exclu de la chambre de décision.
 La reconnaissance de l'habileté ne dissout pas la hiérarchie des états.
 
