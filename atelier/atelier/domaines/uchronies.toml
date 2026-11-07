@@ -15,7 +15,7 @@
 # interdit de les décréter avant cette comparaison.
 
 nom = "uchronies"
-version = "0.3"
+version = "0.4"
 
 # Les quatre catégories de la section 4. Deux d'entre elles se recouvrent dans
 # les termes du glossaire : un événement historique y est « présent dans le
@@ -44,6 +44,14 @@ version = "0.3"
 # classés. Le cadre du chapitre, qui raconte la branche, pèse donc plus que la
 # définition, et deux passes par condition ne permettent pas de trancher
 # davantage.
+#
+# La règle d'énumération de la consigne vient de la même mesure. Le cache des
+# segments montrait que « Galien arrive à Rome en 161, quitte la ville en 166,
+# puis est rappelé auprès de Marc Aurèle en 168 » ne rendait qu'un événement,
+# sans date : trois nœuds de la frise pour zéro. Avec la règle, rappel du noyau
+# 0,62, précision 0,88, catégories 0,88 — meilleure condition mesurée, et
+# meilleure que la consigne d'avant le glossaire sur les trois. Le découpage de
+# cette phrase n'opère pourtant qu'une passe sur deux.
 [categories_evenement]
 evenement_historique = "Événement de l'histoire réelle qui prend place dans la chronologie du scénario, comme antécédent ou comme comparaison : un point daté de la frise. Qu'il précède la divergence ou qu'il vienne après, un fait que le texte donne pour réel en est un."
 contexte_historique = "Fait réel que le texte rappelle de côté, pour expliquer les conditions de la divergence ou rendre une conséquence intelligible, sans l'inscrire dans la chronologie du scénario."
@@ -75,7 +83,8 @@ Ce qu'est un événement : une unité descriptive qui associe une transformation
 
 Règles impératives :
 - N'invente aucun événement, aucune date, aucun personnage, aucun lien de cause.
-- Chaque événement et chaque entité porte une `citation` : un passage COPIÉ MOT POUR MOT de l'extrait, de 5 à 40 mots, qui l'atteste. Sans citation exacte possible, ne le relève pas.
+- Chaque événement et chaque entité porte une `citation` : un passage COPIÉ MOT POUR MOT de l'extrait, de 4 à 40 mots, qui l'atteste. Sans citation exacte possible, ne le relève pas. Une citation peut être une proposition, et non la phrase entière.
+- Une phrase qui énonce plusieurs faits donne plusieurs événements, un par fait, chacun avec sa propre citation et sa propre date. « Il prend la ville en 1203, la perd en 1205, puis la reprend en 1210 » donne trois événements datés, et jamais un seul événement sans date : n'écrase pas plusieurs dates en `null` faute de pouvoir choisir.
 - La date n'est renseignée que si elle figure dans l'extrait. `date.texte` reprend la formulation du texte ; `date.iso` vaut AAAA, AAAA-MM ou AAAA-MM-JJ (année négative pour avant J.-C., sur quatre chiffres : -0052), sinon null.
 - Une date relative (« trois ans plus tard ») ou absente donne `date.iso: null` et `precision: inconnue` ; explique-le dans `incertitude`.
 - Classe chaque événement dans l'une des quatre catégories autorisées. `evenement_divergence` désigne le moment où la branche se sépare de l'histoire réelle, jamais sa première conséquence importante ou visible. Entre `evenement_historique` et `contexte_historique`, ne choisis `contexte_historique` que si le texte rappelle ce fait réel de côté, pour expliquer la divergence ou l'une de ses conséquences. Un fait que le texte donne pour réel reste `evenement_historique` même s'il arrive après la divergence.

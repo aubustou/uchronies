@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Résultat d'extraction d'un document — domaine uchronies 0.3",
+  "title": "Résultat d'extraction d'un document — domaine uchronies 0.4",
   "type": "object",
   "additionalProperties": false,
   "required": [

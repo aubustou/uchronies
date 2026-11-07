@@ -337,6 +337,9 @@ d'aujourd'hui, pour que la comparaison ne porte plus que sur la consigne :
 | 0.2 glossaire, passe 2 | 24 | 0,234 | 0,439 | 0,917 | 0,727 | 0,750 |
 | 0.3 fait réel après, passe 1 | 38 | 0,287 | 0,512 | 0,711 | 0,815 | 0,833 |
 | 0.3 fait réel après, passe 2 | 33 | 0,330 | 0,585 | 0,939 | 0,839 | 0,667 |
+| 0.4 énumération, passe 1 | 43 | 0,404 | 0,634 | 0,884 | 0,868 | 0,706 |
+| 0.4 énumération, passe 2 | 42 | 0,394 | 0,610 | 0,881 | 0,892 | 0,750 |
+| 0.4, segments de 1 500 | 56 | 0,447 | 0,634 | 0,750 | 0,833 | 0,611 |
 
 **Le resserrement a nettoyé la sortie, et le gain est réel.** La précision passe
 de 0,72 à 0,91 en moyenne. Sur les quinze ou seize événements qu'une passe 0.1
@@ -374,9 +377,10 @@ du noyau manquent dans les quatre passes. Le plus instructif est la phrase
 Marc Aurèle en 168. » Les quatre passes en tirent **un** événement, qui cite la
 phrase entière et dont la date est `null` : ne pouvant choisir entre trois
 années, le modèle n'en retient aucune. Trois nœuds datés de la frise en donnent
-zéro. Un événement par phrase est donc une limite du pipeline et non de la
-consigne, et c'est le levier le plus rentable qui reste, sur le rappel comme sur
-les dates.
+zéro. Le cache des segments montre que le modèle rend bien un seul événement :
+ni la fusion ni la vérification n'y sont pour rien. C'est donc une affaire de
+consigne, et le levier le plus rentable qui reste, sur le rappel comme sur les
+dates — la suite le mesure.
 
 **Les catégories, et un défaut de ma propre rédaction.** Les six désaccords de
 catégorie des passes 0.2 sont identiques dans les deux passes et tous de la même
@@ -400,10 +404,45 @@ chassés (précision 0,711), la seconde non (0,939, deux extraits non réclamés
 Une passe sur deux, c'est exactement ce qu'un protocole à deux passes ne permet
 pas de trancher.
 
-Le domaine reste donc en 0.3, par un choix explicite et non par une preuve : un
-non-événement dans la liste est visible et le correcteur l'ôte, un fait manquant
-est invisible. Mais la comparaison 0.2 / 0.3 est à refaire avec assez de passes
-par condition (§ 7).
+Le domaine n'est donc pas resté en 0.3 par une preuve : un non-événement dans la
+liste est visible et le correcteur l'ôte, un fait manquant est invisible. La
+comparaison 0.2 / 0.3 reste à refaire avec assez de passes par condition (§ 7).
+
+**Découper sous la phrase.** Le cache des segments tranche l'attribution : pour la
+phrase de Galien, le modèle rend lui-même un seul événement, ni la fusion ni la
+vérification n'y sont pour rien. La consigne 0.4 lui dit donc qu'une phrase qui
+énonce plusieurs faits donne plusieurs événements, chacun avec sa citation et sa
+date, qu'une citation peut être une proposition, et qu'il ne faut jamais écraser
+plusieurs dates en `null` faute de pouvoir choisir.
+
+**C'est la meilleure condition mesurée, et elle ne doit rien qu'à la consigne.**
+Moyennes sur deux passes, contre 0.2 : rappel du noyau 0,46 → 0,62, catégories
+0,75 → 0,88, dates 0,70 → 0,73, pour une précision quasi intacte, 0,91 → 0,88.
+Les cinq non-événements que 0.2 avait chassés ne reviennent dans aucune des deux
+passes ; les cinq extraits non réclamés sont la négation déjà connue et des
+appréciations de la conclusion. Contre la consigne provisoire d'avant le
+glossaire, 0.4 fait mieux sur tout : rappel du noyau 0,60 → 0,62, précision
+0,72 → 0,88, catégories 0,87 → 0,88. L'alignement sur le glossaire ne se paie
+donc plus en rappel.
+
+**La cible elle-même n'est atteinte qu'une passe sur deux.** La première tire de
+la phrase de Galien trois événements datés 161, 166 et 168, tous en
+`evenement_historique` : exactement la frise attendue. La seconde la réduit de
+nouveau à un seul événement sans date. La règle agit sans être fiable, et deux
+autres énumérations datées du document — « Varron (116-27 av. J.-C.) compose… »,
+« Galien naît vers 129… » — restent à un événement dans les deux passes.
+
+**Des segments plus courts ne sont pas la réponse.** Cinq segments de 6 000
+caractères rendent 33 à 43 événements, soit un pour 600 à 1 000 caractères à peu
+près indépendamment de la densité du texte : le dernier segment, qui porte l'État
+final et la conclusion, n'en rendait qu'un. L'hypothèse d'une saturation par appel
+a donc été testée — même consigne 0.4, segments de 1 500 caractères, 19 appels au
+lieu de 5. Le rappel d'ensemble monte, de 0,40 à 0,45, mais celui du noyau ne
+bouge pas, la précision tombe de 0,88 à 0,75 et le temps machine passe de 163 à
+297 secondes. Les quatorze extraits non réclamés disent ce que le modèle fait de
+moins de contexte : il remplit la liste de raisonnements (« Varron en déduit
+que… »), de modalités (« Une cité peut conserver une fontaine »), et cite même un
+titre de chapitre comme événement. Les segments restent à 6 000.
 
 Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement activé,
 l'énergie de la machine complète, et la tenue de cette référence sur un second
@@ -452,7 +491,8 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    première existe : `references/179-varron.reference.json`. Les seuils de
    `PROTOCOLE.md` sont à réécrire sur le rappel du noyau — le meilleur mesuré est
    0,66, loin du 0,85 qu'ils demandent.
-5. Deux pistes de rappel que la mesure désigne, à traiter une par une : la
-   transformation collective sans date, perdue par le resserrement, et la phrase
-   qui énonce plusieurs faits datés sans donner plus d'un événement.
+5. ~~La phrase qui énonce plusieurs faits datés sans donner plus d'un
+   événement.~~ Fait le 7 novembre 2026 : consigne 0.4, meilleure condition
+   mesurée (§ 5). Reste la transformation collective sans date, perdue par le
+   resserrement, et la fiabilité du découpage, qui n'opère qu'une passe sur deux.
 6. Interface Web locale : consultation, correction et export des résultats.

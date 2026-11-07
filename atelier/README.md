@@ -25,7 +25,7 @@ entité non nommée est retirée ; aucune relation causale n'est extraite.
 | Segmentation, positions, validation de schéma, vérification des citations et des dates, doublons, chronologie, rapport, journal, reprise | **Testé** (16 tests) ; segmentation vérifiée sur les 250 scénarios du corpus |
 | Client OpenAI, nouvelles tentatives, garde-fou de souveraineté | **Testé** contre un vrai serveur HTTP local factice |
 | Lecture PDF (texte) | **Testé** sur un PDF minimal ; PDF image non pris en charge (OCR ou vision à venir) |
-| Nemotron sur DGX Spark, sortie structurée vLLM, débit, énergie | **Mesuré les 6 et 7 novembre 2026** sur le Spark : sonde complète, extraction de la démonstration, banc. Rappel 0,75 et précision 1,0 face à la référence de démonstration ; sur un scénario du corpus et sa référence corrigée à la main, rappel du noyau 0,55 et précision 0,83. Voir `docs/DIAGNOSTIC.md` § 5 |
+| Nemotron sur DGX Spark, sortie structurée vLLM, débit, énergie | **Mesuré les 6 et 7 novembre 2026** sur le Spark : sonde complète, extraction de la démonstration, banc. Rappel 0,75 et précision 1,0 face à la référence de démonstration ; sur un scénario du corpus et sa référence corrigée à la main, rappel du noyau 0,62, précision 0,88 et catégories 0,88. Voir `docs/DIAGNOSTIC.md` § 5 |
 | Mémoire GPU | **Illisible sur GB10** : `nvidia-smi` répond « Not Supported ». La puissance, elle, se lit |
 | Images, coordinateur multi-agents, interface Web | **Pas encore construits** |
 
