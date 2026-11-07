@@ -1,0 +1,12 @@
+schema_version: 1
+slug: afonso-de-albuquerque
+nom: Afonso de Albuquerque
+nom_de_tri: Albuquerque, Afonso de
+fictif: false
+qualite: Gouverneur de l’Inde portugaise et commandant de l’expédition de Malacca en 1511
+naissance: '1453'
+mort: '1515-12-16'
+alias:
+- Albuquerque
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Afonso_de_Albuquerque
