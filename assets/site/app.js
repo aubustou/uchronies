@@ -157,7 +157,7 @@ function appliqueOrdreCatalogue() {
 function construitCarteDivergences() {
   const cadre=document.querySelector('#carte-divergences');
   const reperes=[...document.querySelectorAll('.repere-carte')];
-  if(!cadre||!reperes.length||typeof L==='undefined') return null;
+  if(!cadre||!reperes.length||typeof L==='undefined') { cadre?.setAttribute('hidden',''); return null; }
   const carte=L.map(cadre,{scrollWheelZoom:false,worldCopyJump:true}).setView([28,8],2);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
     maxZoom:18,
@@ -178,7 +178,7 @@ const carteDivergences=construitCarteDivergences();
 function appliqueFiltresCarte() {
   if(!carteDivergences) {
     document.querySelectorAll('.repere-carte').forEach(repere=>{
-      repere.hidden=!correspondAuxFiltres(repere,repere.dataset.recherche);
+      (repere.closest('li')||repere).hidden=!correspondAuxFiltres(repere,repere.dataset.recherche);
     });
     return;
   }
