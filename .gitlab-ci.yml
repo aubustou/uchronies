@@ -4,10 +4,13 @@ stages:
 
 # Un seul pipeline par changement : celui de la merge request tant qu'il y en a
 # une ouverte, celui de la branche sinon. Sans cette règle, chaque push sur une
-# branche suivie par une MR en créait deux, dont un redondant.
+# branche suivie par une MR en créait deux, dont un redondant. Un tag n'a pas
+# de `$CI_COMMIT_BRANCH` : sans la règle qui le nomme, il ne produirait plus
+# aucun pipeline là où l'`only: [branches, tags]` implicite en produisait un.
 workflow:
   rules:
     - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_TAG
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
     - if: $CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS
       when: never
@@ -20,6 +23,7 @@ workflow:
 .regles-verification:
   rules:
     - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_TAG
     - if: $CI_COMMIT_BRANCH
 
 default:
