@@ -535,7 +535,7 @@ ce tableau est refusé par `uchronies-verifier`.
 | `relations` | oui | bloc | Liens explicites vers d'autres fiches. |
 | `premisse_complete` | non | texte | Version développée de la prémisse ; à défaut, le site affiche `resume`. |
 | `notes_conception` | non | texte | Directives de développement transmises au prompt de rédaction, sans affichage public. |
-| `lieux_divergence` | non | liste de blocs | Points géographiques portés par la mappemonde. |
+| `lieux_divergence` | non | liste de blocs | Points géographiques portés par la carte de l’accueil. |
 | `editorial` | non | bloc | Couche éditoriale ; obligatoire en `bibliotheque` et en `canon`. |
 | `revision` | non | bloc | Diagnostic d'une fiche à reprendre. |
 | `apport_original` | non | texte | Ce que la fiche ajoute à son inspiration. |
@@ -727,7 +727,8 @@ les scénarios.
 sans lien de retour. `relations.scenarios_apparentes` est au contraire réciproque
 et doit être déclaré dans les deux fiches.
 
-La mappemonde de l’accueil place les fiches qui déclarent `lieux_divergence`.
+La carte de l’accueil est une intégration OpenStreetMap (Leaflet) : elle place les
+fiches qui déclarent `lieux_divergence`, et la frise la filtre comme le catalogue.
 Pour connaître celles qui restent à géolocaliser, classe par classe, lancez
 `uchronies-verifier --lieux-manquants` : la liste se calcule depuis le corpus
 plutôt que d’être tenue à la main.

@@ -32,6 +32,11 @@ TRONC_COMMUN_FILENAME = "tronc-commun.md"
 NOTICE_FILENAME = "notice.md"
 URL_DEPOT = "https://gitlab.com/aubustou-group/uchronies"
 URL_SITE_DEFAUT = "https://aubustou-group.gitlab.io/uchronies"
+VERSION_LEAFLET = "1.9.4"
+EMPREINTES_LEAFLET = {
+    "leaflet.css": "sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=",
+    "leaflet.js": "sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=",
+}
 MOTIF_SCENARIO_VARIE = re.compile(r"scenario-(\d+)\.md$")
 
 MOIS = (
@@ -1413,51 +1418,42 @@ def libelles_personnages(uchronie: Uchronie) -> list[str]:
     return noms_personnages(uchronie) + alias
 
 
-def fond_mappemonde_vers_svg(carte_monde_source: Path) -> str:
-    """Projette les contours Natural Earth dans un SVG équirectangulaire."""
-    donnees = json.loads(carte_monde_source.read_text(encoding="utf-8"))
-    contours = []
-    for entite in donnees["features"]:
-        for polygone in entite["geometry"]["coordinates"]:
-            points = [
-                f"{(longitude + 180) / 360 * 1000:.2f},{(90 - latitude) / 180 * 500:.2f}"
-                for longitude, latitude in polygone
-            ]
-            chemin = " L".join(points)
-            contours.append(f'<path class="terre" d="M{chemin}Z" />')
-    return f"""<svg class="fond-mappemonde" viewBox="0 0 1000 500" aria-hidden="true" focusable="false">
-<path class="graticule" d="M0 125h1000M0 250h1000M0 375h1000M250 0v500M500 0v500M750 0v500" />
-{"".join(contours)}</svg>"""
+def ressources_carte_html() -> str:
+    """Charge Leaflet, empreinte vérifiée, pour les pages qui portent une carte."""
+    base = f"https://unpkg.com/leaflet@{VERSION_LEAFLET}/dist"
+    return (
+        f'<link rel="stylesheet" href="{base}/leaflet.css" '
+        f'integrity="{EMPREINTES_LEAFLET["leaflet.css"]}" crossorigin="anonymous">'
+        f'<script src="{base}/leaflet.js" '
+        f'integrity="{EMPREINTES_LEAFLET["leaflet.js"]}" crossorigin="anonymous"></script>'
+    )
 
 
-def mappemonde_vers_html(uchronies: list[Uchronie], carte_monde_source: Path) -> str:
-    """Rend une projection mondiale et les repères géographiques des scénarios."""
-    fond = fond_mappemonde_vers_svg(carte_monde_source)
-    decalages = ((0, 0), (8, 0), (-8, 0), (0, 8), (0, -8), (6, 6), (-6, 6), (6, -6), (-6, -6))
-    occurrences: dict[tuple[float, float], int] = {}
+def mappemonde_vers_html(uchronies: list[Uchronie]) -> str:
+    """Rend l'index des lieux dont le script fait les repères d'une carte OpenStreetMap."""
     reperes = []
     for uchronie in uchronies:
         for lieu in uchronie.lieux_divergence:
-            cle = (lieu.latitude, lieu.longitude)
-            position = occurrences.get(cle, 0)
-            occurrences[cle] = position + 1
-            decalage_x, decalage_y = decalages[position % len(decalages)]
-            longitude = (lieu.longitude + 180) / 360 * 100
-            latitude = (90 - lieu.latitude) / 180 * 100
             recherche = html.escape(f"{uchronie.titre} {uchronie.resume} {lieu.nom}", quote=True)
             personnages = html.escape(" | ".join(libelles_personnages(uchronie)), quote=True)
-            etiquette = html.escape(f"{uchronie.titre} — {lieu.nom}", quote=True)
             reperes.append(
-                f'<a class="repere-carte" href="scenarios/{uchronie.slug}.html" '
+                f'<li><a class="repere-carte" href="scenarios/{uchronie.slug}.html" '
+                f'data-latitude="{lieu.latitude:.6f}" data-longitude="{lieu.longitude:.6f}" '
                 f'data-annee-divergence="{uchronie.annee_divergence}" '
                 f'data-disponible="{str(uchronie.developpe).lower()}" '
                 f'data-niveau="{uchronie.niveau}" data-periode="{uchronie.periode_filtre}" '
                 f'data-personnages="{personnages}" '
-                f'data-recherche="{recherche}" aria-label="{etiquette}" '
-                f'style="left:{longitude:.4f}%;top:{latitude:.4f}%;--decalage-x:{decalage_x}px;--decalage-y:{decalage_y}px"></a>'
+                f'data-recherche="{recherche}">'
+                f"{html.escape(uchronie.titre)} — {html.escape(lieu.nom)}</a></li>"
             )
     nombre_scenarios = len({uchronie.identifiant for uchronie in uchronies if uchronie.lieux_divergence})
-    return f"""<div class=\"mappemonde\"><p class=\"mappemonde-legende\">{nombre_scenarios} scénarios géolocalisés ; chaque point ouvre sa fiche, et la frise filtre aussi la carte. Contours : <a href=\"https://www.naturalearthdata.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Natural Earth</a> (domaine public).</p><div class=\"mappemonde-cadre\">{fond}<div class=\"reperes-carte\">{"".join(reperes)}</div></div></div>"""
+    return (
+        '<div class="mappemonde">'
+        f'<p class="mappemonde-legende">{nombre_scenarios} scénarios géolocalisés ; chaque repère ouvre '
+        "sa fiche, et la frise filtre aussi la carte.</p>"
+        '<div class="mappemonde-cadre" id="carte-divergences"></div>'
+        f'<ul class="reperes-carte" id="index-lieux">{"".join(reperes)}</ul></div>'
+    )
 
 
 def scenarios_vers_html(scenarios: list[ScenarioDeveloppe], slug: str, titre: str) -> tuple[str, list[Titre]]:
@@ -1532,6 +1528,7 @@ def page_html(
     version_assets: str = "",
     nav_active: str = "",
     redirection: str | None = None,
+    tete: str = "",
 ) -> str:
     """Construit une page avec les métadonnées nécessaires à son partage."""
     suffixe_assets = f"?v={version_assets}" if version_assets else ""
@@ -1549,7 +1546,7 @@ def page_html(
     lien_atelier = f' <a href="{prefixe}atelier.html">Atelier &amp; coulisses</a>.'
     return f"""<!doctype html>
 <html lang=\"fr\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">
-<title>{html.escape(titre_complet)}</title><meta name=\"description\" content=\"{html.escape(description, quote=True)}\"><link rel=\"canonical\" href=\"{html.escape(url_publique, quote=True)}\"><meta property=\"og:type\" content=\"website\"><meta property=\"og:locale\" content=\"fr_FR\"><meta property=\"og:site_name\" content=\"Uchronies françaises\"><meta property=\"og:title\" content=\"{html.escape(titre_complet, quote=True)}\"><meta property=\"og:description\" content=\"{html.escape(description, quote=True)}\"><meta property=\"og:url\" content=\"{html.escape(url_publique, quote=True)}\">{image_html}<meta name=\"twitter:title\" content=\"{html.escape(titre_complet, quote=True)}\"><meta name=\"twitter:description\" content=\"{html.escape(description, quote=True)}\"><script>try{{if(localStorage.getItem('theme')==='clair')document.documentElement.dataset.theme='clair';}}catch{{}}</script><link rel=\"stylesheet\" href=\"{prefixe}assets/style.css{suffixe_assets}\"></head>
+<title>{html.escape(titre_complet)}</title><meta name=\"description\" content=\"{html.escape(description, quote=True)}\"><link rel=\"canonical\" href=\"{html.escape(url_publique, quote=True)}\"><meta property=\"og:type\" content=\"website\"><meta property=\"og:locale\" content=\"fr_FR\"><meta property=\"og:site_name\" content=\"Uchronies françaises\"><meta property=\"og:title\" content=\"{html.escape(titre_complet, quote=True)}\"><meta property=\"og:description\" content=\"{html.escape(description, quote=True)}\"><meta property=\"og:url\" content=\"{html.escape(url_publique, quote=True)}\">{image_html}<meta name=\"twitter:title\" content=\"{html.escape(titre_complet, quote=True)}\"><meta name=\"twitter:description\" content=\"{html.escape(description, quote=True)}\"><script>try{{if(localStorage.getItem('theme')==='clair')document.documentElement.dataset.theme='clair';}}catch{{}}</script>{tete}<link rel=\"stylesheet\" href=\"{prefixe}assets/style.css{suffixe_assets}\"></head>
 <body><header><a class=\"marque\" href=\"{prefixe}index.html\">Uchronies</a><span>Atlas de divergences historiques</span>{navigation_html(prefixe, nav_active)}<button class=\"theme-toggle\" type=\"button\" aria-pressed=\"false\">Passer au mode clair</button></header>
 <main>{contenu}</main><footer>Site statique généré depuis les dossiers de scénarios.{lien_atelier} <a href=\"{URL_DEPOT}\" rel=\"noopener noreferrer\" target=\"_blank\">Voir le dépôt sur GitLab</a>.</footer><script src="{prefixe}assets/app.js{suffixe_assets}"></script></body></html>"""
 
@@ -2075,8 +2072,8 @@ def section_parcours(rendu: Rendu, par_slug_editorial: dict[str, Uchronie], uchr
 {"".join(groupes)}</section>"""
 
 
-def section_carte_et_frise(uchronies: list[Uchronie], carte_monde_source: Path) -> str:
-    """Rend la mappemonde et la frise dans un unique panneau filtrant."""
+def section_carte_et_frise(uchronies: list[Uchronie]) -> str:
+    """Rend la carte et la frise dans un unique panneau filtrant."""
     annee_min = min(uchronie.annee_divergence for uchronie in uchronies)
     annee_max = max(uchronie.annee_divergence for uchronie in uchronies)
     annee_pivot, part_passe = parametres_echelle_frise(annee_min, annee_max)
@@ -2093,7 +2090,7 @@ def section_carte_et_frise(uchronies: list[Uchronie], carte_monde_source: Path) 
     )
     return f"""<section class="section" id="carte" aria-labelledby="titre-carte">
 <div class="section-tete"><h2 id="titre-carte">Carte &amp; frise des divergences</h2><p>La frise filtre la carte, le catalogue et la recherche. Chaque date repère une divergence ou une révélation, selon la fiche.</p></div>
-<div class="panneau">{mappemonde_vers_html(uchronies, carte_monde_source)}
+<div class="panneau">{mappemonde_vers_html(uchronies)}
 <p class="frise-echelle">Échelle logarithmique : le passé lointain est resserré pour préserver la lisibilité des périodes récentes.</p>
 <div class="frise-controles"><label class="frise-controle" for="frise-debut">De l’an <input id="frise-debut" type="range" min="0" max="{POSITION_MAX_FRISE:g}" step="0.01" value="0" data-annee-min="{annee_min}" data-annee-max="{annee_max}" data-annee-pivot="{annee_pivot}" data-part-passe="{part_passe:g}" aria-valuetext="{html.escape(libelle_annee(annee_min))}"></label><label class="frise-controle" for="frise-fin">à l’an <input id="frise-fin" type="range" min="0" max="{POSITION_MAX_FRISE:g}" step="0.01" value="{POSITION_MAX_FRISE:g}" data-annee-min="{annee_min}" data-annee-max="{annee_max}" data-annee-pivot="{annee_pivot}" data-part-passe="{part_passe:g}" aria-valuetext="{html.escape(libelle_annee(annee_max))}"></label><output class="frise-sortie" id="frise-sortie" for="frise-debut frise-fin"></output></div>
 <div class="frise-rail" aria-hidden="true">{boutons_reperes}</div>
@@ -2232,7 +2229,6 @@ def page_accueil(
     uchronies: list[Uchronie],
     classes: list[str],
     par_slug_editorial: dict[str, Uchronie],
-    carte_monde_source: Path,
 ) -> str:
     """Assemble la page d'accueil comme une entrée éditoriale."""
     developpes = sum(1 for uchronie in uchronies if uchronie.developpe)
@@ -2249,7 +2245,7 @@ def page_accueil(
             section_canon(rendu, uchronies),
             section_dernieres_publications(rendu, uchronies),
             section_parcours(rendu, par_slug_editorial, uchronies),
-            section_carte_et_frise(uchronies, carte_monde_source),
+            section_carte_et_frise(uchronies),
             section_catalogue(rendu, uchronies, classes),
         )
     )
@@ -3020,7 +3016,6 @@ def genere(
     cache_images = CacheImages(cache_dir or racine / ".uchronies-cache" / "images") if utiliser_cache else None
     jaquettes_defaut_dir = racine / "assets" / "jaquettes-defaut"
     ressources_source_dir = racine / "assets" / "site"
-    carte_monde_source = racine / "donnees" / "ne_110m_land.geojson"
     uchronies = charge_uchronies(source)
     classes = charge_classes(source)
     vocabulaire_motifs = charge_motifs(source)
@@ -3177,12 +3172,13 @@ def genere(
     (sortie / "index.html").write_text(
         page_html(
             "Atlas des uchronies",
-            page_accueil(rendu_accueil, uchronies, classes, par_slug_editorial, carte_monde_source),
+            page_accueil(rendu_accueil, uchronies, classes, par_slug_editorial),
             "Atlas de divergences historiques imaginées, classées et développées en français.",
             "",
             image_accueil,
             version_assets=version_assets,
             nav_active="accueil",
+            tete=ressources_carte_html(),
         ),
         encoding="utf-8",
     )

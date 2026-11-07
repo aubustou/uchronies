@@ -154,9 +154,37 @@ function appliqueOrdreCatalogue() {
     critere.setAttribute('aria-pressed',String(critere.dataset.critereCatalogue===critereCatalogueActif));
   });
 }
+function construitCarteDivergences() {
+  const cadre=document.querySelector('#carte-divergences');
+  const reperes=[...document.querySelectorAll('.repere-carte')];
+  if(!cadre||!reperes.length||typeof L==='undefined') return null;
+  const carte=L.map(cadre,{scrollWheelZoom:false,worldCopyJump:true}).setView([28,8],2);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+    maxZoom:18,
+    attribution:'&copy; les contributeurs d’<a href="https://www.openstreetmap.org/copyright" rel="noopener noreferrer" target="_blank">OpenStreetMap</a>',
+  }).addTo(carte);
+  const marqueurs=reperes.map(repere=>{
+    const marqueur=L.marker([Number(repere.dataset.latitude),Number(repere.dataset.longitude)],{
+      icon:L.divIcon({className:'repere-marqueur',iconSize:[12,12]}),
+      title:repere.textContent,
+    });
+    marqueur.bindPopup(`<a href="${repere.getAttribute('href')}">${repere.innerHTML}</a>`);
+    return {repere,marqueur};
+  });
+  document.querySelector('#index-lieux')?.setAttribute('hidden','');
+  return {carte,marqueurs};
+}
+const carteDivergences=construitCarteDivergences();
 function appliqueFiltresCarte() {
-  document.querySelectorAll('.repere-carte').forEach(repere=>{
-    repere.hidden=!correspondAuxFiltres(repere,repere.dataset.recherche);
+  if(!carteDivergences) {
+    document.querySelectorAll('.repere-carte').forEach(repere=>{
+      repere.hidden=!correspondAuxFiltres(repere,repere.dataset.recherche);
+    });
+    return;
+  }
+  carteDivergences.marqueurs.forEach(({repere,marqueur})=>{
+    if(correspondAuxFiltres(repere,repere.dataset.recherche)) marqueur.addTo(carteDivergences.carte);
+    else marqueur.remove();
   });
 }
 if(input) ['input','search','keyup'].forEach(evenement=>input.addEventListener(evenement,appliqueFiltres));

@@ -16,13 +16,14 @@ from PIL import Image
 
 from uchronies.renumerer import numero_pour_position, renomme_classe
 from uchronies.site import (
+    EMPREINTES_LEAFLET,
+    VERSION_LEAFLET,
     charge_personnages,
     charge_schema,
     charge_uchronies,
     dates_ajout_git,
     dates_publication_git,
     ecrit_fiche,
-    fond_mappemonde_vers_svg,
     genere,
     libelle_date_divergence,
     lit_fiche,
@@ -68,7 +69,6 @@ class TestFiltrageFrise(unittest.TestCase):
         self.temporaire = tempfile.TemporaryDirectory()
         self.racine = Path(self.temporaire.name)
         self.source = self.racine / "scenarios_par_classe"
-        self.carte_monde = self.racine / "donnees" / "ne_110m_land.geojson"
         self._cree_corpus()
 
     def tearDown(self) -> None:
@@ -136,11 +136,6 @@ liens:
         jaquettes = self.racine / "assets" / "jaquettes-defaut"
         jaquettes.mkdir(parents=True)
         (jaquettes / "historique.webp").write_bytes(b"webp")
-        self.carte_monde.parent.mkdir(parents=True)
-        self.carte_monde.write_text(
-            json.dumps({"features": [{"geometry": {"coordinates": [[[0, 0], [1, 0], [0, 1], [0, 0]]]}}]}),
-            encoding="utf-8",
-        )
         classe = self.source / "01 - Antiquité"
         premisse = classe / "100 - Prémisse"
         premisse.mkdir(parents=True)
@@ -1386,14 +1381,23 @@ liens:
         self.assertIn('class="repere-carte"', accueil)
         self.assertIn('data-annee-divergence="-52"', accueil)
         self.assertIn("function appliqueFiltresCarte()", script)
-        self.assertIn("repere.hidden=!correspondAuxFiltres(repere,repere.dataset.recherche)", script)
+        self.assertIn("correspondAuxFiltres(repere,repere.dataset.recherche)", script)
 
-    def test_la_mappemonde_utilise_les_contours_natural_earth(self) -> None:
-        """Le fond cartographique contient les vrais contours terrestres."""
-        fond = fond_mappemonde_vers_svg(self.carte_monde)
+    def test_la_carte_est_une_integration_openstreetmap(self) -> None:
+        """La carte vient de Leaflet et des tuiles OpenStreetMap, sans fond dessiné."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            script = (sortie / "assets" / "app.js").read_text(encoding="utf-8")
 
-        self.assertIn('viewBox="0 0 1000 500"', fond)
-        self.assertEqual(fond.count('class="terre"'), 1)
+        self.assertIn(f"https://unpkg.com/leaflet@{VERSION_LEAFLET}/dist/leaflet.js", accueil)
+        self.assertIn(EMPREINTES_LEAFLET["leaflet.js"], accueil)
+        self.assertIn(EMPREINTES_LEAFLET["leaflet.css"], accueil)
+        self.assertIn('id="carte-divergences"', accueil)
+        self.assertIn('data-latitude="47.537300" data-longitude="4.499600"', accueil)
+        self.assertNotIn("fond-mappemonde", accueil)
+        self.assertIn("https://tile.openstreetmap.org/{z}/{x}/{y}.png", script)
 
     def test_la_validation_rejette_les_champs_hors_schema(self) -> None:
         """La vérification CI refuse une fiche non conforme au schéma."""
