@@ -8,19 +8,19 @@ Scène nocturne : ciel d’encre bleuté, bande lumineuse chaude descendant du h
 
 ## Historique
 
-- Première version : jaquette procédurale Pillow (script conservé hors du dépôt, graine 1526) — étoile filante à traînée vert-amère, sargasses rouges, grille administrative de correspondances. Remplacée par l’illustration de l’éditeur.
+- Première version : jaquette procédurale Pillow (script conservé hors du dépôt, graine 1526) — étoile filante à traînée vert-amère, eaux rouges alors attribuées à tort aux sargasses, grille administrative de correspondances. Remplacée par l’illustration de l’éditeur. La correction documentaire du phénomène marin ne nécessite pas de remplacer la jaquette actuelle.
 
 ## Prompt de remplacement prêt à l’emploi
 
 Créer une jaquette originale au format portrait **2:3**, environ **1024 × 1536 pixels**, en **PNG**. Illustration **picturale, réaliste et sobre**, au grain discret, destinée à un atlas d’uchronies.
 
-**Scène :** vue nocturne imaginée depuis un bureau de l’**Antenne 14**, à la nuit tombée. Par une large fenêtre, un **ciel d’encre** au-dessus d’une **étendue d’eau sombre** — la zone d’exclusion de **Tchernobyl** et la **Pripiat** vue au loin. Une **étoile filante à la traînée vert absinthe** descend vers l’horizon des eaux, où sa lueur pâle se reflète en trait long. Le bas de l’image est occupé par des **nappes d’algues rouge sombre** — sargasses — striant la surface comme des blessures.
+**Scène :** vue nocturne imaginée depuis un bureau de l’**Antenne 14**, à la nuit tombée. Par une large fenêtre, un **ciel d’encre** au-dessus d’une **étendue d’eau sombre** — la zone d’exclusion de **Tchernobyl** et la **Pripiat** vue au loin. Une **étoile filante à la traînée vert absinthe** descend vers l’horizon des eaux, où sa lueur pâle se reflète en trait long. Au premier plan, un **tirage photographique de littoral atlantique aux eaux rouge sombre**, posé près du dossier, rappelle la coloration marine par les pigments libérés lors de la dégradation d’algues rouges. Ce document est distinct du paysage de la Pripiat visible par la fenêtre.
 
 **Sujet principal :** posée en regard de la fenêtre, la silhouette d’un **dossier administratif ouvert** — une chemise cartonnée beige, des feuillets manuscrits — dont les pages, en travers du premier plan, portent un **fin quadrillage régulier** et de petites **croix de repérage** à leurs intersections, comme un tableau de correspondances entre versets et dates. Aucune écriture lisible : seulement des lignes, des colonnes et des croix.
 
 **Intention visuelle :** la fin du monde observée à travers l’archive. Le sublime de l’étoile qui tombe est cadré, mesuré, consigné par la grille du dossier. La **tension entre le phénomène céleste et l’instrument bureaucratique** qui le regarde fait tout le sujet.
 
-**Palette et lumière :** indigo profond et noir d’encre pour le ciel ; vert absinthe pâle pour la traînée ; rouge sombre terne pour les nappes ; beige papier et ombres chaudes pour le dossier au premier plan. Lumière faible, venant de l’étoile et d’une lampe de bureau hors champ.
+**Palette et lumière :** indigo profond et noir d’encre pour le ciel ; vert absinthe pâle pour la traînée ; rouge sombre terne pour les eaux du tirage photographique ; beige papier et ombres chaudes pour le dossier au premier plan. Lumière faible, venant de l’étoile et d’une lampe de bureau hors champ.
 
 **Contraintes :**
 

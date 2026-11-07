@@ -27,7 +27,7 @@ conservatoire de manuscrits grecs qui se trouvait être à Paris. Ce dossier rec
 année, comment une administration laïque est devenue le greffier d’un procès dont elle ignore le
 tribunal.
 
-## Repères historiques établis avant la divergence
+## Repères historiques et frontière de la fiction
 
 Plusieurs éléments de ce récit sont réels et vérifiables avant le 14 avril 2020. Le président
 Emmanuel Macron accorde bien, ce jour-là, un entretien au Financial Times, enregistré dans le salon
@@ -65,9 +65,17 @@ juin 2019, pilotes chinois de yuan numérique en préparation. Les drones suicid
 fabrication iranienne ont été employés dès septembre 2019 contre les installations pétrolières
 saoudiennes d’Abqaïq.
 
-Tout ce qui suit la ligne du 14 avril 2020 appartient en revanche à la branche uchronique : la
+### Un fait postérieur commun aux deux branches
+
+Les eaux rouge vif signalées les 25 et 26 octobre 2026 à Logonna-Daoulas et Landévennec, en rade de
+Brest, sont également réelles. Les observations recueillies par Phenomer et les analyses de
+l’Ifremer orientent vers la dégradation de l’algue rouge *Rytiphlaea tinctoria* et la libération de
+ses pigments. Ce fait postérieur à la divergence est conservé dans les deux branches. Son extension
+exceptionnelle à partir de 2027, décrite ici, est inventée ; elle ne constitue pas une prévision.
+
+La date de divergence ne sépare donc pas tous les faits réels de tous les faits inventés. La
 formule de la Bête, la cellule de l’Élysée, les cahiers de la Famille, la campagne de drones de
-2026, le séisme de Marmara et la monnaie décrite au chapitre VIII n’existent que dans ce récit. La
+2026, le séisme de Marmara et le Falcon Ledger n’existent que dans ce récit. La
 Famille, elle, existe bel et bien — communauté réelle issue du convulsionnisme, fondée en 1819,
 implantée dans l’Est parisien — mais rien de ce que la branche lui prête (ses cahiers
 prophétiques, leur saisie, leur mise au jour par la recherche) n’a de réalité : la communauté
@@ -233,40 +241,12 @@ rapprochement soit versé au dossier, faute de catégorie. »
 
 Sa hiérarchie ne sait pas quoi faire de la note. Le poison du dossier tient à sa modestie : il n’y a
 rien à débunker, puisque rien n’est affirmé. Un conseiller du président la lit, la trouve brillante
-et inquiétante, et la range. Un mois plus tard, la mer s’en mêle.
+et inquiétante, et la range. Le dossier ne se referme pas pour autant.
 
-## La mer couleur de sang
-
-Les sargasses sont réelles avant la divergence. Depuis 2011, des nappes géantes de Sargassum natans
-et fluitans, nées d’un changement de régime des courants atlantiques, s’échouent chaque été sur les
-côtes des Caraïbes et du golfe du Mexique : des images satellites documentent la Grande Ceinture
-atlantique de sargasses, huit mille kilomètres de long à son maximum de 2023, des plages de Cancún à
-celles de la Sierra Leone. L’hydrogène sulfuré des algues en décomposition vide les hôtels, tue les
-poissons, met en arrêt les stations de pompage. Chaque année, le monde commente et passe.
-
-Dans la branche, l’hiver 2023-2024 change d’abord la couleur, puis l’échelle. Un variant de
-prolifération associé à une bactérie symbiote du genre Synechococcus, favorisé par les températures
-record de l’Atlantique nord et par un excès local de fer lié aux retombées sahéliennes, teinte les
-nappes d’un rouge sombre. Les capteurs Sentinel-2 de l’Agence spatiale européenne, dont les bandes
-spectrales permettent de suivre la chlorophylle, distinguent dès janvier 2024 des filaments
-rougeâtres dans la ceinture centrale. En mars, les filaments deviennent des nappes. En mai 2024, une
-image satellite de la côte ouest-africaine fait le tour des rédactions : de Dakar à Conakry, une
-bande rouge sombre de plusieurs dizaines de kilomètres serre le littoral.
-
-Les raisons sont discutées et discutables : upwelling des Canaries exceptionnel, surcharge en
-nutriments, adaptation rapide d’un assemblage algobactérien. Aucune n’exclut les autres. Les
-océanographes français de l’Ifremer, sollicités par les Affaires étrangères, produisent un rapport
-prudent : prolifération sans précédent, toxicité faible mais réelle pour la pêche côtière. Sur les
-côtes du Sénégal, de Guinée et de Sierra Leone, la pêche artisanale s’arrête par endroits pendant
-des semaines ; à Dakar, les marchés de poisson manquent, les prix flambent, l’aide d’urgence
-s’organise. Les commentaires religieux affluent, comme pour tout événement rouge et marin de
-l’histoire des religions.
-
-Le 14 juin 2024, une note du même centre que Marchadier signale discrètement la correspondance de
-calendrier : la première image satellite d’une nappe rouge continue, datée et archivée, remonte au
-14 avril 2024. Troisième 14 avril. Le fichier ZÉPHIR, jusqu’ici simple dossier suivi à temps partiel
-au sein de la direction du Renseignement militaire, reçoit un local, un fax sécurisé et deux
-analystes supplémentaires.
+Le 14 juin 2024, une note de suivi du même centre rassemble les relevés accumulés depuis l’accident
+et recommande de pérenniser leur examen. Le fichier ZÉPHIR, jusqu’ici simple dossier suivi à temps
+partiel au sein de la direction du Renseignement militaire, reçoit un local, un fax sécurisé et
+deux analystes supplémentaires.
 
 ## Le scepticisme comme méthode
 
@@ -495,21 +475,17 @@ secrétariat général de la défense et de la sécurité nationale, avec un eff
 personnes, un local à Balard et une consigne de silence absolu. La France vient de se donner les
 moyens d’administrer une hypothèse qu’aucun de ses serviteurs ne sait énoncer sans rougir.
 
-# IV. 2026-2027 — La sauterelle et la preuve
+# IV. 2026-2027 — La sauterelle, la mer et la preuve
 
 ## L’été des essaims
 
-La quatrième série ne commence pas au Proche-Orient, mais au Sahel.
+La série des sauterelles ne commence pas au Proche-Orient, mais au Sahel.
 
 Dans notre monde, la guerre ukrainienne a déjà fait voler les prix des céréales et des engrais, et
-la sécurité alimentaire du Sahel en a pâti dès 2022. Dans la branche, l’hiver 2025-2026 ajoute un
-facteur : la mer rouge n’est plus seulement une couleur. Les proliférations de l’Atlantique est ont
-atteint les côtes marocaines et mauritaniennes à l’automne 2025 ; les pêcheries d’Afrique de
-l’Ouest, déjà frappées, perdent leurs marchés ; les flottilles européennes qui traitaient dans les
-ports de Dakar et Nouakchott se replient sur Las Palmas. Les prix du poisson fumé, protéine de base
-de la bande sahélienne, doublent entre octobre 2025 et mars 2026 dans les marchés de Niamey, Kano et
-Bamako. Les programmes d’aide alimentaire, financés sur des budgets déjà tendus par la guerre,
-réduisent les rations.
+la sécurité alimentaire du Sahel en a pâti dès 2022. Dans la branche, l’hiver 2025-2026 prolonge ces
+tensions : les importations restent coûteuses, les retards d’approvisionnement épuisent les stocks.
+Les programmes d’aide alimentaire, financés sur des budgets déjà tendus par la guerre, réduisent
+les rations.
 
 Puis viennent les criquets. Les invasions acridiennes du Sahel sont cycliques et documentées ; la
 FAO en suit les essaims depuis un siècle. Celle de 2026 n’est pas, en soi, plus impressionnante que
@@ -565,6 +541,28 @@ visages d’hommes (les optiques), des cheveux de femmes (les antennes filaires)
 chaîne est coupée. La note de l’Antenne 14 du 30 septembre 2026 s’ouvre sur une phrase devenue
 célèbre dans le petit monde des services : « Le verset ne décrit pas des insectes. Il décrit ce que
 nous construisons. »
+
+## Les eaux rouges de Bretagne
+
+Les 25 et 26 octobre 2026, après l’épisode des drones, des eaux rouge vif sont signalées à
+Logonna-Daoulas et Landévennec, en rade de Brest. Ce premier épisode documenté de la série marine
+est commun aux deux branches. Les prélèvements associés au programme Phenomer orientent l’Ifremer
+vers des fragments de *Rytiphlaea tinctoria* en dégradation. Les pigments libérés colorent l’eau ;
+les premières analyses ne montrent pas d’efflorescence de microalgues. Aucun risque sanitaire
+particulier n’est identifié à ce stade. Le rôle des conditions météorologiques récentes demeure
+une hypothèse, pas une cause entièrement établie.
+
+Dans la branche, l’Antenne 14 ouvre une fiche de veille au début de novembre. Le mécanisme n’a rien
+de mystérieux en lui-même. Il est distinct des échouages de sargasses tropicales, algues brunes
+flottantes dont les accumulations causent d’autres nuisances. Ici, ce sont des pigments dispersés
+dans l’eau, pas un tapis rouge de sargasses. Rien ne permet encore de parler d’une crise atlantique.
+
+Marchadier joint néanmoins Apocalypse 8:8, dans la traduction de Segond : « Le tiers de la mer
+devint du sang. » Le statisticien exige aussitôt deux champs supplémentaires : « quelle mer ? » et
+« quelle proportion mesurée ? ». Les exégètes discutent déjà l’ordre : la deuxième trompette, celle
+de la mer, arrive après l’Absinthe de la troisième en 2023 et les sauterelles de la cinquième en
+septembre 2026. Les uns proposent des séries qui se recouvrent ; les autres y voient une objection
+à toute lecture chronologique. Eidelman fait conserver les deux avis, avec les dates inchangées.
 
 ## Le scepticisme en congrès
 
@@ -675,6 +673,24 @@ rien à attendre des « lectures superstitieuses des événements ». Elle est s
 gouvernements, ignorée par les marchés, et lue par l’Antenne 14 comme un texte disponible de plus,
 déposé sur la table du mécanisme. Le champ « explications concurrentes » n’a jamais semblé aussi
 étroit.
+
+## Les récidives de 2027
+
+Dans la seule branche uchronique, le printemps 2027 apporte de nouveaux épisodes en mer d’Iroise,
+puis dans le golfe de Gascogne et sur les côtes galiciennes ; à l’automne, des signalements sont
+confirmés au Portugal et au Maroc. Les analyses retrouvent des algues rouges dégradées et des
+pigments en solution. *Rytiphlaea tinctoria* est identifiée sur plusieurs sites, sans que son nom
+soit attribué automatiquement à chaque eau rouge. Les scientifiques comprennent les prélèvements
+locaux ; ni la quantité de matière disponible ni les courants ne suffisent à rendre compte de la
+fréquence et de la simultanéité des épisodes. Chaleur, nutriments et tempêtes restent des facteurs
+possibles, sans explication d’ensemble.
+
+Les services français séparent désormais trois cartes : la couleur, l’oxygène dissous, les mesures
+de fermeture. La couleur seule ne prouve aucune toxicité. Dans certaines baies où la matière
+organique s’accumule et se dégrade, les sondes enregistrent cependant des déficits d’oxygène et les
+agents constatent des mortalités de poissons. Les restrictions locales et les refus d’achat font
+perdre des semaines aux pêcheurs. Le Quai d’Orsay transmet les bilans à l’Antenne, qui ouvre une
+série continue au tableau : la Bretagne était un constat, les récidives deviennent une question.
 
 # V. 2026-2029 — L’administration de la fin du monde
 
@@ -835,6 +851,38 @@ par ceux qui l’ont lue comme « la plus importante du pontificat ». La Chine 
 accord de coopération statistique, refusé. Israël, dont la doctrine de l’exception a été la
 première, entretient avec Paris la relation la plus étroite et la plus honnête : les deux services
 partagent leurs tableaux, leurs doutes et, lors de la crise de 2029, leurs peurs.
+
+## Le tiers de quelle mer ?
+
+En 2028, les épisodes se multiplient sur les littoraux atlantiques, jusqu’aux côtes sénégalaises et
+guinéennes. Des filaments pigmentés gagnent les eaux du plateau continental, puis sont observés
+au-delà de son rebord. Les campagnes retrouvent de la matière algale en dégradation et des pigments
+transportés par les courants ; elles ne découvrent pas une forêt de *Rytiphlaea* poussant au large.
+La dilution et la disparition des pigments exigeraient des apports répétés dont le bilan de masse
+reste incomplet. C’est cette répétition, plus que la première couleur, qui inquiète les laboratoires.
+
+À l’été 2029, les cartes hebdomadaires estiment à plusieurs dizaines de milliers de kilomètres
+carrés les surfaces colorées simultanément dans les secteurs observés. Les images Sentinel-2 près
+des côtes et Sentinel-3 au large sont corrigées des effets de l’atmosphère et confrontées à des
+prélèvements, à des mesures spectrales et aux trajets des navires. Les sédiments et les autres
+colorations sont écartés autant que possible. Les zones sous les nuages restent inconnues ; une
+surface revue trois semaines de suite n’est pas comptée trois fois. Le rouge de la carte reste un
+seuil optique dans la couche superficielle, assorti d’une incertitude, jamais un volume de mer
+transformé en sang.
+
+Sur un secteur côtier délimité à l’avance et suivi sans interruption, une estimation approche un
+tiers de surface colorée pendant une semaine. Le chiffre circule dans les cellules sœurs. Le
+statisticien fait annexer le polygone, les dates et la marge d’erreur : ce n’est ni le tiers de
+l’Atlantique ni celui des océans. Marchadier rappelle aussi que le verset suivant parle de
+créatures mortes et de navires détruits ; ni les mortalités locales ni les jours de pêche perdus
+ne réalisent ces proportions. Le « tiers » devient un objet de surveillance, pas un résultat
+acquis. L’inquiétude tient désormais à ce qu’il faudrait mesurer pour pouvoir l’écarter.
+
+Sur les côtes ouest-africaines, les fermetures ponctuelles s’ajoutent aux pertes de débouchés : les
+acheteurs confondent eaux rouges et poisson toxique. À Dakar, les arrivages irréguliers font monter
+les prix ; les flottilles déplacent leurs débarquements et les États demandent une aide ciblée.
+Le dossier transmis à Paris distingue les pertes écologiques mesurées, les précautions sanitaires
+et la défiance commerciale. La note eschatologique les reçoit en annexe. Elle ne les explique pas.
 
 ## La crise de 2029
 
@@ -1117,6 +1165,12 @@ apposés en 2032, sont levés chaque année pour inventaire, puis reposés. La p
 rédigée par l’AIEA, ne mentionne aucun texte. Le pèlerin qui cherche la citation la trouve gravée,
 illégalement, sur un rocher de la rive est : « Et le nom de l’étoile est Absinthe. » Personne ne
 sait qui l’a gravée ; l’Antenne a ouvert un dossier ; le dossier est classé.
+
+Les eaux rouges reviennent encore par épisodes en 2033. Les dispositifs de suivi et les fermetures
+locales subsistent ; la pêche s’est adaptée au prix de pertes inégalement réparties. Aucune mesure
+ne permet de conclure qu’un tiers des océans a rougi. Le tableau de l’Antenne conserve la fraction
+du texte à côté des surfaces observées, sans signe d’égalité : une attente administrée, dont le
+retour périodique suffit à entretenir le coût et l’inquiétude.
 
 ## Armée et diplomatie
 
