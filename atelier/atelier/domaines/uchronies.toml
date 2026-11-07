@@ -15,7 +15,7 @@
 # interdit de les décréter avant cette comparaison.
 
 nom = "uchronies"
-version = "0.4"
+version = "0.6"
 
 # Les quatre catégories de la section 4. Deux d'entre elles se recouvrent dans
 # les termes du glossaire : un événement historique y est « présent dans le
@@ -45,13 +45,24 @@ version = "0.4"
 # définition, et deux passes par condition ne permettent pas de trancher
 # davantage.
 #
-# La règle d'énumération de la consigne vient de la même mesure. Le cache des
-# segments montrait que « Galien arrive à Rome en 161, quitte la ville en 166,
-# puis est rappelé auprès de Marc Aurèle en 168 » ne rendait qu'un événement,
-# sans date : trois nœuds de la frise pour zéro. Avec la règle, rappel du noyau
-# 0,62, précision 0,88, catégories 0,88 — meilleure condition mesurée, et
-# meilleure que la consigne d'avant le glossaire sur les trois. Le découpage de
-# cette phrase n'opère pourtant qu'une passe sur deux.
+# Les deux règles ajoutées depuis à la consigne viennent de la même mesure.
+#
+# L'énumération : le cache des segments montrait que « Galien arrive à Rome en
+# 161, quitte la ville en 166, puis est rappelé auprès de Marc Aurèle en 168 »
+# ne rendait qu'un événement, sans date — trois nœuds de la frise pour zéro.
+#
+# Le changement d'état collectif : sur neuf événements du noyau encore manqués,
+# cinq étaient des processus collectifs sans date, que l'exclusion de
+# « l'appréciation générale » avait emportés avec les non-événements. La règle
+# les rend, et le garde-fou qui la suit répare son effet de bord — dire qu'un
+# événement peut n'avoir pas de date avait fait tomber les dates de 0,73 à 0,61.
+#
+# Ensemble, contre la consigne d'avant le glossaire : rappel du noyau 0,60 →
+# 0,71, catégories 0,87 → 0,90, dates 0,69 → 0,79, précision 0,72 → 0,82. Les
+# non-événements ne reviennent pas. Restent deux défauts : le découpage des
+# énumérations n'opère qu'une passe sur deux, et l'absence énoncée (« il
+# n'existe pas de ministère romain de la santé ») est encore relevée comme un
+# événement.
 [categories_evenement]
 evenement_historique = "Événement de l'histoire réelle qui prend place dans la chronologie du scénario, comme antécédent ou comme comparaison : un point daté de la frise. Qu'il précède la divergence ou qu'il vienne après, un fait que le texte donne pour réel en est un."
 contexte_historique = "Fait réel que le texte rappelle de côté, pour expliquer les conditions de la divergence ou rendre une conséquence intelligible, sans l'inscrire dans la chronologie du scénario."
@@ -79,7 +90,11 @@ texte = """
 Tu analyses un extrait d'un scénario d'histoire alternative (uchronie) rédigé en français.
 Ta tâche est DESCRIPTIVE : relever ce que le texte dit, pas l'interpréter ni le compléter.
 
-Ce qu'est un événement : une unité descriptive qui associe une transformation ou une situation historique à une date ou à une période — une décision, une bataille, une loi, une mort, une fondation, une élection, un règne. Ne sont pas des événements : une mention (un nom cité), une réserve de l'auteur sur ce que la branche ne permet pas de savoir, un raisonnement, une appréciation générale. « La branche ne permet pas de chiffrer cette mortalité » et « la prévention crée de nouveaux intermédiaires avant de créer une égalité » ne doivent pas être relevés comme événements.
+Ce qu'est un événement : une unité descriptive qui associe une transformation ou une situation historique à une date ou à une période — une décision, une bataille, une loi, une mort, une fondation, une élection, un règne.
+
+Un changement d'état collectif ou graduel en est un autant qu'un fait ponctuel, et même sans date : une pratique qui se répand, un usage qui s'impose ou se perd, un savoir recopié, abrégé ou déformé, une doctrine relue à travers une autre, une pénurie, un abandon, une crise. Une perte et un échec sont des changements d'état comme un gain : « la moitié des ateliers ferment » est un événement, comme « deux ateliers ouvrent ». Ce qui sépare un tel changement d'une appréciation, c'est qu'il est donné par le texte comme un fait, et non comme le jugement de l'auteur sur ce qui change. Ce « même sans date » ne dispense jamais de relever la date : dès que l'extrait donne une année pour un fait, elle lui est attachée.
+
+Ne sont pas des événements : une mention (un nom cité), une réserve de l'auteur sur ce que la branche ne permet pas de savoir, un raisonnement, une appréciation générale. « La branche ne permet pas de chiffrer cette mortalité » et « la prévention crée de nouveaux intermédiaires avant de créer une égalité » ne doivent pas être relevés comme événements.
 
 Règles impératives :
 - N'invente aucun événement, aucune date, aucun personnage, aucun lien de cause.

@@ -117,8 +117,24 @@ def memoire_systeme_mib() -> dict:
     return {"totale": valeurs.get("MemTotal"), "disponible": valeurs.get("MemAvailable")}
 
 
+def paragraphes(texte: str) -> list[dict]:
+    """Passages des paragraphes de prose : ni titre, ni ligne presque vide.
+
+    Sert à mesurer la couverture, seule grandeur du banc qui ne dépende pas de
+    la granularité du correcteur : elle dit quelle part du document l'extraction
+    a touchée, sans rien savoir de ce qu'il fallait y trouver.
+    """
+    trouves, position = [], 0
+    for bloc in texte.split("\n\n"):
+        debut = texte.find(bloc, position)
+        position = debut + len(bloc)
+        if bloc.strip() and not bloc.lstrip().startswith("#") and len(bloc.strip()) > 80:
+            trouves.append({"debut": debut, "fin": position})
+    return trouves
+
+
 def compare(resultat: dict, chemin_document: Path, reference: dict) -> dict:
-    """Rappel, précision et exactitude, par chevauchement des passages."""
+    """Rappel, précision, exactitude et couverture, par chevauchement des passages."""
     texte = charge_document(chemin_document).texte
     attendus, introuvables = [], []
     for ref in reference["evenements"]:
@@ -158,8 +174,13 @@ def compare(resultat: dict, chemin_document: Path, reference: dict) -> dict:
     def taux(n: int, d: int) -> float | None:
         return round(n / d, 3) if d else None
 
+    paras = paragraphes(texte)
+    couverts = sum(any(chevauche(para, p) for e in trouves for p in e["provenances"]) for para in paras)
     return {
         "attendus": len(attendus),
+        "paragraphes": len(paras),
+        "paragraphes_couverts": couverts,
+        "couverture": taux(couverts, len(paras)),
         "extraits": len(trouves),
         "apparies": apparies,
         "rappel": taux(apparies, len(attendus)),
@@ -190,16 +211,16 @@ def ecrit_banc(dossier: Path, lignes: list[dict], contexte: dict) -> tuple[Path,
     )
     entete = (
         "| document | segments | durée machine (s) | jetons sortie | retenus | rejetés "
-        "| rappel | rappel noyau | précision | catégories | dates |"
+        "| rappel | rappel noyau | précision | catégories | dates | couverture |"
     )
-    tableau = [entete, "|" + "---|" * 11]
+    tableau = [entete, "|" + "---|" * 12]
     for ligne in lignes:
         c = ligne.get("comparaison") or {}
         tableau.append(
             f"| {Path(ligne['document']).name} | {ligne['mesures']['segments']} | {ligne['mesures']['duree_machine_s']} "
             f"| {ligne['mesures']['jetons_sortie']} | {ligne['evenements_retenus']} | {ligne['mesures']['evenements_rejetes']} "
             f"| {c.get('rappel')} | {c.get('rappel_noyau')} | {c.get('precision')} "
-            f"| {c.get('categories_exactes')} | {c.get('dates_exactes')} |"
+            f"| {c.get('categories_exactes')} | {c.get('dates_exactes')} | {c.get('couverture')} |"
         )
     manques = []
     for ligne in lignes:

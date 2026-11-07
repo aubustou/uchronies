@@ -150,6 +150,17 @@ def test_le_banc_distingue_le_rappel_du_noyau(tmp_path):
     assert (mesure["rappel"], mesure["rappel_noyau"]) == (0.5, 1.0)
 
 
+def test_le_banc_mesure_la_couverture_sans_rien_savoir_de_la_reference(tmp_path):
+    """La couverture ne dépend pas de la granularité du correcteur, seulement du texte."""
+    document = tmp_path / "x.md"
+    premier = "Un premier paragraphe, assez long pour compter dans la couverture, que l'extraction touche ici."
+    second = "Un second paragraphe, tout aussi long, que l'extraction laisse entièrement de côté dans ce test."
+    document.write_text(f"# Titre\n\n{premier}\n\n{second}\n", encoding="utf-8")
+    resultat = {"evenements": [{**_ev("evenement_uchronique", "Un premier paragraphe", 9), "id": "E001"}]}
+    mesure = compare(resultat, document, {"evenements": []})
+    assert (mesure["paragraphes"], mesure["paragraphes_couverts"], mesure["couverture"]) == (2, 1, 0.5)
+
+
 @pytest.mark.skipif(not CORPUS.is_dir(), reason="corpus absent d'une installation isolée de l'atelier")
 def test_les_references_du_banc_citent_le_texte_mot_pour_mot(domaine):
     """Une citation qu'on ne retrouve plus signale un texte modifié sous sa référence."""

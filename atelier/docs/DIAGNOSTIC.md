@@ -329,17 +329,29 @@ Les quatre passes du tableau précédent ayant tourné sur deux configurations d
 serveur, deux passes de la consigne provisoire ont été refaites sur le serveur
 d'aujourd'hui, pour que la comparaison ne porte plus que sur la consigne :
 
-| condition | extraits | rappel | rappel noyau | précision | catégories | dates |
-|---|---|---|---|---|---|---|
-| 0.1 provisoire, passe 1 | 52 | 0,383 | 0,537 | 0,692 | 0,889 | 0,727 |
-| 0.1 provisoire, passe 2 | 61 | 0,489 | 0,659 | 0,754 | 0,848 | 0,643 |
-| 0.2 glossaire, passe 1 | 30 | 0,287 | 0,488 | 0,900 | 0,778 | 0,643 |
-| 0.2 glossaire, passe 2 | 24 | 0,234 | 0,439 | 0,917 | 0,727 | 0,750 |
-| 0.3 fait réel après, passe 1 | 38 | 0,287 | 0,512 | 0,711 | 0,815 | 0,833 |
-| 0.3 fait réel après, passe 2 | 33 | 0,330 | 0,585 | 0,939 | 0,839 | 0,667 |
-| 0.4 énumération, passe 1 | 43 | 0,404 | 0,634 | 0,884 | 0,868 | 0,706 |
-| 0.4 énumération, passe 2 | 42 | 0,394 | 0,610 | 0,881 | 0,892 | 0,750 |
-| 0.4, segments de 1 500 | 56 | 0,447 | 0,634 | 0,750 | 0,833 | 0,611 |
+| condition | extraits | rappel | rappel noyau | précision | catégories | dates | couverture |
+|---|---|---|---|---|---|---|---|
+| 0.1 provisoire, passe 1 | 52 | 0,383 | 0,537 | 0,692 | 0,889 | 0,727 | 61 % |
+| 0.1 provisoire, passe 2 | 61 | 0,489 | 0,659 | 0,754 | 0,848 | 0,643 | 68 % |
+| 0.2 glossaire, passe 1 | 30 | 0,287 | 0,488 | 0,900 | 0,778 | 0,643 | 50 % |
+| 0.2 glossaire, passe 2 | 24 | 0,234 | 0,439 | 0,917 | 0,727 | 0,750 | 41 % |
+| 0.3 fait réel après, passe 1 | 38 | 0,287 | 0,512 | 0,711 | 0,815 | 0,833 | 59 % |
+| 0.3 fait réel après, passe 2 | 33 | 0,330 | 0,585 | 0,939 | 0,839 | 0,667 | 52 % |
+| 0.4 énumération, passe 1 | 43 | 0,404 | 0,634 | 0,884 | 0,868 | 0,706 | 52 % |
+| 0.4 énumération, passe 2 | 42 | 0,394 | 0,610 | 0,881 | 0,892 | 0,750 | 55 % |
+| 0.4, segments de 1 500 | 56 | 0,447 | 0,634 | 0,750 | 0,833 | 0,611 | 57 % |
+| 0.5 changement d'état, passe 1 | 51 | 0,468 | 0,634 | 0,863 | 0,864 | 0,533 | 61 % |
+| 0.5 changement d'état, passe 2 | 63 | 0,564 | 0,683 | 0,841 | 0,887 | 0,684 | 71 % |
+| 0.6 garde-fou de date, passe 1 | 59 | 0,532 | 0,707 | 0,847 | 0,900 | 0,810 | 66 % |
+| 0.6 garde-fou de date, passe 2 | 65 | 0,543 | 0,707 | 0,785 | 0,902 | 0,773 | 64 % |
+
+La **couverture** est la part des 56 paragraphes de prose du document dont au
+moins un passage est cité par un événement retenu. C'est la seule grandeur du
+banc qui ne dépende pas de la granularité du correcteur : elle dit ce que
+l'extraction a touché, sans rien savoir de ce qu'il fallait y trouver. Neuf
+paragraphes ne sont touchés par aucune des treize passes, et la lecture les
+donne raison : ce sont des pages de méthode, des appréciations et la note sur
+les personnages inventés, que la référence n'attend pas non plus.
 
 **Le resserrement a nettoyé la sortie, et le gain est réel.** La précision passe
 de 0,72 à 0,91 en moyenne. Sur les quinze ou seize événements qu'une passe 0.1
@@ -432,6 +444,54 @@ nouveau à un seul événement sans date. La règle agit sans être fiable, et d
 autres énumérations datées du document — « Varron (116-27 av. J.-C.) compose… »,
 « Galien naît vers 129… » — restent à un événement dans les deux passes.
 
+**Le changement d'état collectif.** Des cinq événements du noyau que le
+resserrement avait coûtés, 0.4 en avait récupéré la totalité, mais dix autres
+manquaient encore dans ses deux passes. Un seul relevait d'une collision avec la
+granularité de la référence ; les neuf autres étaient de vrais oublis, aucun
+événement extrait ne touchant leur passage. Cinq des neuf sont des changements
+d'état collectifs et sans date — des feuillets recopiés, abrégés ou perdus, des
+pratiques reprises, des textes relus à travers Galien. En excluant
+« une appréciation générale », la consigne du glossaire les avait emportés avec
+les non-événements.
+
+La consigne 0.5 dit donc qu'un changement d'état collectif ou graduel est un
+événement autant qu'un fait ponctuel, et même sans date, et nomme le critère qui
+le sépare d'une appréciation : il est donné par le texte comme un fait, non comme
+le jugement de l'auteur sur ce qui change. Rappel d'ensemble 0,40 → 0,52,
+couverture 52-55 % → 61-71 %, soit le niveau d'avant le glossaire. Mais les dates
+tombent, de 0,73 à 0,61.
+
+**Le garde-fou de date, et pourquoi il fallait le poser.** Les écarts de date de
+0.5 sont presque tous de la forme « attendu une année, obtenu aucune » :
+« Après 380, le christianisme impérial transforme les hiérarchies » perd son
+année, l'arrivée de Galien à Rome aussi. Le « même sans date » de la règle avait
+légitimé le `null`. La consigne 0.6 ajoute une phrase : ce « même sans date » ne
+dispense jamais de relever la date que le texte écrit.
+
+**C'est la meilleure condition mesurée, et de loin.** Rappel du noyau 0,707 dans
+les deux passes, catégories 0,901, dates 0,792, couverture 64-66 %, précision
+0,816. Contre la consigne provisoire d'avant le glossaire : noyau 0,60 → 0,71,
+catégories 0,87 → 0,90, dates 0,69 → 0,79, couverture inchangée, précision
+0,72 → 0,82. Contre 0.2, le resserrement seul : noyau 0,46 → 0,71 pour neuf
+points de précision rendus. Et les cinq non-événements que 0.2 avait chassés ne
+reparaissent dans aucune des deux passes : le gain de l'alignement est intact.
+
+Le bruit restant a changé de nature. Sur les neuf à quatorze extraits que la
+référence ne réclame pas, la moitié est affaire de granularité — le modèle cite
+l'autre moitié d'une phrase dont la référence retient la première. Le reste est
+d'une seule espèce, l'absence énoncée : « Il n'existe pas de ministère romain de
+la santé », « aucune constitution connue ne crée une inspection générale des
+aqueducs », « en 321, il ne devient pas la religion officielle ». Le modèle relève
+une absence comme un événement. C'est le prochain défaut nommable.
+
+**Ce que cette série ne prouve pas.** Les règles de 0.5 nomment des espèces
+d'événements que ce corpus contient — diffusion, perte, abandon, relecture d'une
+doctrine. C'est de la connaissance de domaine, pas un ajustement aux phrases
+mesurées, mais la mesure sur 179 en devient partiellement in-sample. Seule une
+seconde référence, sur un autre document, dira si ces gains tiennent. Et deux
+passes par condition restent deux passes : le découpage des énumérations, qui
+opérait une fois sur deux en 0.4, n'opère qu'une fois sur deux en 0.6.
+
 **Des segments plus courts ne sont pas la réponse.** Cinq segments de 6 000
 caractères rendent 33 à 43 événements, soit un pour 600 à 1 000 caractères à peu
 près indépendamment de la densité du texte : le dernier segment, qui porte l'État
@@ -492,7 +552,9 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    `PROTOCOLE.md` sont à réécrire sur le rappel du noyau — le meilleur mesuré est
    0,66, loin du 0,85 qu'ils demandent.
 5. ~~La phrase qui énonce plusieurs faits datés sans donner plus d'un
-   événement.~~ Fait le 7 novembre 2026 : consigne 0.4, meilleure condition
-   mesurée (§ 5). Reste la transformation collective sans date, perdue par le
-   resserrement, et la fiabilité du découpage, qui n'opère qu'une passe sur deux.
+   événement.~~ ~~La transformation collective sans date.~~ Faits le 7 novembre
+   2026 : consignes 0.4 puis 0.5 et son garde-fou 0.6, meilleure condition
+   mesurée (§ 5). Restent la fiabilité du découpage des énumérations, qui n'opère
+   qu'une passe sur deux, et l'absence énoncée relevée comme un événement, qui
+   est devenue le bruit dominant.
 6. Interface Web locale : consultation, correction et export des résultats.
