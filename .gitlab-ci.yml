@@ -2,6 +2,26 @@ stages:
   - verify
   - deploy
 
+# Un seul pipeline par changement : celui de la merge request tant qu'il y en a
+# une ouverte, celui de la branche sinon. Sans cette règle, chaque push sur une
+# branche suivie par une MR en créait deux, dont un redondant.
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: $CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS
+      when: never
+    - if: $CI_COMMIT_BRANCH
+
+# Un job sans `rules` hérite d'`only: [branches, tags]`, qui exclut les
+# événements de merge request : les contrôles ne tournaient donc que dans le
+# pipeline de branche, jamais dans celui qu'affiche la MR. Chaque job de
+# vérification reprend cette ancre pour s'y exécuter aussi.
+.regles-verification:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH
+
 default:
   image: python:3.13-alpine
   tags:
@@ -11,12 +31,14 @@ default:
 
 quality:
   stage: verify
+  extends: .regles-verification
   script:
     - ruff check .
     - ruff format --check .
 
 tests:
   stage: verify
+  extends: .regles-verification
   # La plus ancienne version acceptée par `requires-python` et celle de l'image
   # par défaut : une régression propre à l'une ou l'autre apparaît ici.
   image: python:$PYTHON-alpine
@@ -43,6 +65,7 @@ atelier:
 
 verify-fiches:
   stage: verify
+  extends: .regles-verification
   script:
     - uchronies-verifier
 
