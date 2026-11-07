@@ -36,7 +36,9 @@ Les dates postérieures à la divergence n'impliquent une continuité avec notre
 
 ## La situation historique établie
 
-Mahmud Shah règne sur une place dont la richesse attire les navires et entretient les rivalités de cour.
+Le titre de sultan est passé à Ahmad, fils de Mahmud Shah, avant la conquête portugaise, selon la [chronologie officielle de Melaka](https://www.melaka.gov.my/kerajaan/info-negeri/sejarah.html?highlight=WyJ0ZXBhdCJd).
+Mahmud reste un acteur majeur du pouvoir : les [Archives nationales de Malaisie](https://www.mkn.gov.my/web/ms/2024/07/25/serangan-pertama-portugis-ke-atas-melaka/) associent le père et le fils à la défense de la ville en 1511.
+La richesse de la place attire les navires et entretient les rivalités de cour.
 Les shahbandars servent d'intermédiaires entre le souverain et différents ensembles de marchands ; les coutumes du port n'effacent ni les prélèvements concurrents, ni les protections personnelles.
 La disgrâce et la mort du bendahara Tun Mutahir ont aggravé la défiance envers les décisions du palais.
 
@@ -56,7 +58,8 @@ Il modifie les conditions politiques dans lesquelles une force de débarquement 
 
 Le 18 juin 1511, au palais de Malacca, Mahmud fait lire un engagement devant les responsables portuaires et plusieurs représentants des maisons étrangères.
 La date précise appartient à la fiction ; elle place la décision avant l'arrivée de la flotte et laisse quelques semaines pour en produire des preuves.
-Le sultan choisit de garantir les biens des marchands chinois, hindous et des autres étrangers plutôt que de multiplier les réquisitions préventives.
+Dans cette branche, Ahmad conserve le titre de sultan, mais Mahmud garde la direction des affaires essentielles et engage le palais auprès des marchands.
+Mahmud choisit de garantir les biens des marchands chinois, hindous et des autres étrangers plutôt que de multiplier les réquisitions préventives.
 
 L'engagement comporte trois obligations immédiatement compréhensibles.
 Aucune surtaxe ne s'applique à une cargaison déjà déclarée ; aucun navire marchand ne reste retenu pour le seul besoin du palais ; aucun magasin n'est saisi sans une plainte enregistrée et des témoins.
@@ -244,9 +247,9 @@ Si le sultan recommence à saisir les jonques, les négociants peuvent encore pr
 
 # V. 1520-1530 — Qui hérite de la promesse ?
 
-## Un prince devant les quittances
+## Un sultan sous la tutelle de son père
 
-La succession devient dangereuse parce que les droits du prince Ahmad sont mêlés à l'exercice quotidien du pouvoir de son père.
+Le partage du pouvoir devient dangereux parce qu'Ahmad porte déjà le titre de sultan tandis que son père garde la maîtrise des affaires essentielles.
 Sa mort dans les suites de la conquête réelle n'est pas reconduite comme un rendez-vous obligatoire : les circonstances qui l'entourent ont changé.
 Dans cette branche, il reste vivant et dirige progressivement les audiences ordinaires.
 
@@ -284,10 +287,10 @@ Les travailleurs les moins libres restent ceux dont le mécontentement se lit su
 
 Mahmud meurt en 1528 dans cette chronologie alternative.
 Cette date est un choix narratif, non la conséquence prétendument nécessaire de l'année de sa mort réelle.
-Ahmad reçoit les insignes et confirme publiquement les engagements commerciaux, après avoir fait vérifier les créances encore ouvertes.
+Ahmad exerce désormais le pouvoir sans la tutelle de son père et confirme publiquement les engagements commerciaux, après avoir fait vérifier les créances encore ouvertes.
 
 Deux maisons perdent des prétentions jugées insuffisamment attestées.
-Les autres acceptent le jugement parce que le nouveau souverain reconnaît le principe de la continuité et conserve les voies de recours.
+Les autres acceptent le jugement parce que le souverain reconnaît le principe de la continuité et conserve les voies de recours.
 Le premier héritage de la réforme est donc un compromis accompagné de pertes, pas une proclamation unanime.
 
 Au début de 1530, le port possède une habitude nouvelle.
@@ -380,7 +383,7 @@ Les femmes travaillent dans les marchés, les ateliers et les maisons marchandes
 Quelques veuves administrent des biens et utilisent les protections de leur parenté ; la plupart n'accèdent pas aux audiences qui fixent les grands arbitrages du port.
 L'expansion des affaires augmente leur activité sans dissoudre les cadres sociaux qui la règlent.
 
-### Le fils d'Aminah
+### Le petit-fils d'Aminah
 
 En 1558, le petit-fils de la constructrice présente la marque ancienne de l'atelier pour réclamer le paiement d'une réparation.
 La marque établit une continuité de métier, mais le débiteur exige aussi un témoin de la commande.
