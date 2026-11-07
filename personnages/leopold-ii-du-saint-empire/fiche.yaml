@@ -1,0 +1,12 @@
+schema_version: 1
+slug: leopold-ii-du-saint-empire
+nom: Léopold II du Saint-Empire
+fictif: false
+qualite: Empereur du Saint-Empire, frère de Marie-Antoinette
+naissance: '1747-05-05'
+mort: '1792-03-01'
+alias:
+- Léopold II
+- Pierre-Léopold
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Léopold_II_(empereur_du_Saint-Empire)

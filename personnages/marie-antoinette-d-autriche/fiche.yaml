@@ -1,0 +1,11 @@
+schema_version: 1
+slug: marie-antoinette-d-autriche
+nom: Marie-Antoinette d’Autriche
+fictif: false
+qualite: Reine de France, épouse de Louis XVI
+naissance: '1755-11-02'
+mort: '1793-10-16'
+alias:
+- Marie-Antoinette
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Marie-Antoinette_d'Autriche

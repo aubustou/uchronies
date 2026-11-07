@@ -1,0 +1,14 @@
+schema_version: 1
+slug: gilbert-du-motier-de-la-fayette
+nom: Gilbert du Motier de La Fayette
+fictif: false
+qualite: Général et commandant de la Garde nationale parisienne
+naissance: '1757-09-06'
+mort: '1834-05-20'
+alias:
+- La Fayette
+- Lafayette
+- Marquis de La Fayette
+nom_de_tri: La Fayette, Gilbert du Motier de
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gilbert_du_Motier_de_La_Fayette

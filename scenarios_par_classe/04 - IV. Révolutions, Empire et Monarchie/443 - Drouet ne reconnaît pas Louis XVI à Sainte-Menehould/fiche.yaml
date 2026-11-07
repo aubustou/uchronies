@@ -2,51 +2,41 @@ schema_version: 2
 numero: '443'
 slug: drouet-ne-reconnait-pas-louis-xvi-a-sainte-menehould
 titre: Drouet ne reconnaît pas Louis XVI à Sainte-Menehould
-resume: >-
-  À Sainte-Menehould, Jean-Baptiste Drouet croit s’être trompé et laisse passer
-  la berline royale. Louis XVI atteint Montmédy : la Révolution se retrouve avec
-  deux centres de légitimité sur le territoire français.
+resume: Le 21 juin 1791, Drouet laisse passer Louis XVI à Sainte-Menehould. Réfugié à Montmédy, le roi
+  ouvre une guerre civile ; le compromis de Reims sauve ensuite une monarchie constitutionnelle censitaire,
+  encore en place en 1801.
 date_divergence: '1791-06-21'
 precision_date: jour
 lieux_divergence:
-  - nom: Sainte-Menehould, France
-    latitude: 49.0908
-    longitude: 4.8991
+- nom: Ancien relais de poste, rue Drouet, Sainte-Menehould, France
+  latitude: 49.092045
+  longitude: 4.899788
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: |-
-  Le 21 juin 1791, Jean-Baptiste Drouet, maître de poste à Sainte-Menehould,
-  remarque la ressemblance entre l’un des voyageurs d’une lourde berline et le
-  portrait de Louis XVI figurant sur les monnaies ou les assignats. Il part à
-  cheval, devance la voiture à Varennes et contribue directement à son arrestation.
+premisse_complete: 'Au relais de Sainte-Menehould, le 21 juin 1791, Drouet récuse la ressemblance du voyageur
+  avec Louis XVI et laisse repartir la berline sans alerter Varennes. La famille royale atteint Montmédy
+  le lendemain. Protégé par Bouillé, le roi conteste les consentements donnés à Paris et oppose une légitimité
+  armée à celle de l’Assemblée.
 
-  Dans cette branche, Drouet regarde le voyageur quelques secondes et décide qu’il
-  se trompe.
 
-  Il fournit les chevaux et retourne à ses affaires.
+  Une guerre intérieure éclate dans la Meuse. Les municipalités, les soldats et les fournisseurs ne suivent
+  pas unanimement la couronne : les deux camps dépendent des mêmes récoltes, du même crédit et des mêmes
+  contribuables. Les monarchies voisines soutiennent le roi sans engager une guerre européenne générale.
+  L’épuisement matériel et la défense des biens acquis depuis 1789 imposent la négociation.
 
-  La famille royale atteint Varennes sans alerte préalable puis gagne Montmédy,
-  où Bouillé dispose de troupes sûres. Louis XVI ne quitte pas nécessairement le
-  royaume : c’est précisément ce qui rend la situation plus dangereuse. Depuis une
-  place forte française, il affirme avoir été retenu à Paris contre son gré et
-  déclare illégales les décisions prises sous contrainte.
 
-  La Révolution possède désormais deux centres de légitimité sur le territoire
-  français : l’Assemblée à Paris et le roi protégé par une armée à la frontière.
-  Les monarchies étrangères peuvent soutenir Louis sans avoir immédiatement
-  l’apparence d’envahir la France pour restaurer un souverain émigré.
+  Les articles de Reims, signés le 18 novembre 1791 dans cette branche, puis ratifiés et jurés en 1792,
+  préservent l’égalité civile et les biens nationaux. Louis conserve les ministres et un veto suspensif
+  ; l’Assemblée conserve les lois et l’impôt. La cour s’installe à Compiègne, tandis que Paris reste le
+  centre parlementaire.
 
-  La guerre civile précède la guerre européenne.
 
-  La Révolution peut alors évoluer vers une monarchie constitutionnelle imposée
-  par compromis, être écrasée, ou au contraire se radicaliser beaucoup plus tôt.
-  Dans tous les cas, Varennes ne devient jamais le moment où une grande partie de
-  l’opinion conclut que le roi a trahi la nation.
-
-  La monarchie française survit peut-être parce qu’un maître de poste trouve
-  simplement que le gros monsieur dans la berline ne ressemble pas tant que ça au
-  portrait de l’assignat.
+  Au 21 juin 1801, cette monarchie constitutionnelle survit sans Terreur ni empire continental. Le suffrage
+  demeure masculin et censitaire, les cultes rivaux coexistent difficilement et la stabilisation monétaire
+  fait des perdants. L’émancipation reconnue à Saint-Domingue en 1795 ne s’étend pas à toutes les colonies.
+  La paix évite certaines catastrophes sans résoudre la citoyenneté, la liberté coloniale ni l’avenir
+  de la dynastie. Les accords, lois et combats postérieurs à la bifurcation sont des constructions uchroniques.'
 publication:
   format: scenario
   statut: publie
@@ -58,10 +48,57 @@ classement:
   plausibilite: historique
   echelle: europeenne
   dominantes:
-    - politique
-    - militaire
+  - politique
+  - institutionnelle
+  - militaire
+  - sociale
+  - economique
+  - religieuse
   tonalites:
-    - ambigue
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: La monarchie peut-elle survivre à une guerre contre l’Assemblée sans restaurer l’ordre
+    ancien ni ouvrir la citoyenneté à tous ?
+  singularite: 'Le roi échappe à Varennes sans quitter le royaume : la guerre civile et la dépendance
+    fiscale des deux camps imposent un compromis, dont le récit suit les exclus jusqu’en 1801 et à Saint-Domingue.'
+  conflit_structurant: La souveraineté royale protégée par les armes affronte la souveraineté nationale
+    ; leur réconciliation garantit les propriétés plus largement que les droits politiques.
+  motifs:
+  - centre-contre-peripherie
+  - ordre-et-liberte-liberte-et-ordre
+  - idee-devenue-institution
+entites:
+  personnages:
+  - louis-xvi
+  - jean-baptiste-drouet
+  - francois-claude-de-bouille
+  - antoine-barnave
+  - gilbert-du-motier-de-la-fayette
+  - marie-antoinette-d-autriche
+  - leopold-ii-du-saint-empire
+  - olympe-de-gouges
+  - maximilien-robespierre
+  - toussaint-louverture
+  personnages_libres:
+  - Nicolas Hennequin
+  - Madeleine Roussel
+  organisations:
+  - Assemblée nationale constituante
+  - Garde nationale
+  - Club des Jacobins
+jaquette:
+  description: Au relais de Sainte-Menehould, Drouet hésite tandis que la berline de Louis XVI repart
+    au crépuscule.
+  credit: Image originale générée avec l’outil intégré imagegen le 7 novembre 2026.
+  prompt: 'Use case: historical-scene. Jaquette originale d''uchronie française, peinture à l''huile historique
+    sobre, format portrait 1024 × 1536, sans aucun texte, titre, logo ni signature. Sainte-Menehould au
+    crépuscule du 21 juin 1791 : au premier plan un maître de poste en habit de travail de la fin du XVIIIe
+    siècle se détourne, hésitant puis retournant à ses affaires ; derrière lui une lourde berline de voyage
+    aux lanternes allumées repart avec ses chevaux dans une rue champenoise. Dans la fenêtre de la berline,
+    visage discret d''un homme corpulent en tenue bourgeoise, Louis XVI incognito. Tension silencieuse
+    d''une décision minuscule qui ouvre la route à deux pouvoirs concurrents. Architecture et attelages
+    crédibles de 1791, lumière ambre des lanternes, bleu du soir, détails réalistes, composition lisible
+    et profonde, aucune guillotine ni drapeau moderne. Enregistrer si possible le résultat en PNG.'
