@@ -52,3 +52,6 @@
 - id: connaissance-interdite-par-retroaction
   titre: La connaissance interdite par rétroaction
   question: Que peut-on savoir lorsque l’enquête infléchit les conditions mêmes de son savoir ?
+- id: prototypes-reveles
+  titre: Prototypes révélés
+  question: Que change l’industrialisation d’un appareil resté à l’état de prototype dans notre histoire ?

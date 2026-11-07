@@ -1,0 +1,78 @@
+schema_version: 2
+numero: '1007129'
+slug: le-chasseur-lourd-de-1940
+titre: Le chasseur lourd de 1940
+resume: >-
+  En juin 1939, le ministère de l’Air accorde une priorité exceptionnelle au
+  SNCASE SE.100 pour viser des appareils opérationnels avant le printemps
+  1940. L’urgence industrielle oblige à retirer des moyens à d’autres avions.
+date_divergence: '1939-06'
+precision_date: mois
+lieux_divergence:
+  - nom: Paris, France
+    latitude: 48.86
+    longitude: 2.35
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En juin 1939, après les premiers essais en vol du SNCASE SE.100, chasseur
+  lourd bimoteur français à double dérive, le ministère de l’Air donne à sa
+  fabrication une priorité industrielle exceptionnelle pour obtenir les
+  premiers avions opérationnels avant le printemps 1940. Historiquement,
+  l’industrialisation envisagée ne déboucha sur aucune livraison d’appareils
+  de série avant la défaite française de juin 1940. La divergence porte sur
+  l’accélération des outillages, l’affectation des moteurs et la préparation
+  des unités : l’État accepte de déplacer des ressources déjà réclamées par
+  les autres programmes pour tenter de donner une carrière militaire à ce
+  prototype.
+notes_conception: |-
+  L’appareil a réellement volé en 1939. La priorité décidée en juin et
+  l’objectif d’un service avant le printemps suivant sont uchroniques ; ce
+  calendrier très tendu doit être démontré et peut n’être que partiellement
+  tenu. Ne pas présenter une décision ministérielle comme une livraison.
+
+  Évaluer les contraintes de moteurs, d’hélices, d’armement, de formation des
+  équipages et de montée en cadence. La production en série exige des essais
+  de fiabilité et des équipements dont le prototype ne prouve pas à lui seul
+  la maturité. Établir ce qui est retiré aux autres chaînes et aux rechanges.
+
+  Définir les emplois possibles du chasseur lourd, ses limites face aux
+  monomoteurs et les conditions de protection des terrains. Le nombre livré
+  ne se confond pas avec le nombre disponible au combat.
+
+  Quelques chasseurs supplémentaires ne suffisent pas à transformer la
+  campagne de France. Suivre les effets sur l’escorte, l’appui et la défense
+  aérienne, puis sur les choix de repli ou de poursuite industrielle si les
+  événements militaires le permettent. Les performances détaillées et les
+  prévisions de fabrication restent à établir dans les archives avant
+  développement.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - militaire
+    - economique
+    - scientifique
+    - politique
+  tonalites:
+    - ambigue
+    - tragique
+editorial:
+  question_centrale: >-
+    Que gagne une armée en accélérant un prototype si chaque moteur et chaque
+    heure d’atelier lui manquent ensuite ailleurs ?
+  singularite: >-
+    Le chasseur lourd devient une épreuve concrète de mobilisation industrielle
+    avant 1940, avec des avions produits au prix d’autres priorités.
+  motifs:
+    - prototypes-reveles
+relations:
+  variantes: []
+  scenarios_apparentes: []

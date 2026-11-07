@@ -3,12 +3,13 @@ type: miroir
 titre: Paris, villes dans la ville
 question: Comment des projets conçus pour maîtriser ou soulager la ville deviennent-ils des organismes que les pouvoirs publics ne parviennent plus à gouverner ni à défaire ?
 resume: >-
-  Quinze villes murées franciliennes détournent des formes urbaines
-  radicalement différentes. Quatorze font naître une ville autonome dans un
-  bâtiment, un quartier, un corridor ou une ceinture ; la dernière inverse le
-  regard et transforme Paris entier en masse verticale autour de deux forêts
-  sanctuarisées. Leur succès, leur utilité ou le compromis qui les fonde peut
-  rendre leur disparition politiquement et matériellement impossible.
+  Dix-sept villes murées franciliennes détournent des formes urbaines
+  radicalement différentes. Bâtiments, quartiers, corridors, ceinture,
+  carrières et stations de dirigeables deviennent les supports de villes
+  autonomes ; une autre branche transforme Paris entier en masse verticale
+  autour de deux forêts sanctuarisées. Leur succès, leur utilité ou le
+  compromis qui les fonde peut rendre leur disparition politiquement et
+  matériellement impossible. Ces scénarios restent indépendants.
 niveau_editorial: atelier
 membres:
   - scenario: plan-voisin-walled-city
@@ -41,3 +42,7 @@ membres:
     role: Le long du T9, la densification dérogatoire devient une agglomération parallèle.
   - scenario: la-colline-walled-city
     role: À Saint-Cloud, les contraintes de hauteur, l’autoroute et les bureaux actifs repoussent la densification dans les interstices, face à l’enclave aisée de Montretout.
+  - scenario: paris-d-en-bas
+    role: Les refuges de 1954 deviennent des quartiers souterrains autour des carrières et d’un ossuaire protégé, dans les vides laissés par la construction de Paris.
+  - scenario: paris-d-en-haut
+    role: Le port de dirigeables de la tour Eiffel devient une cité aérienne de quartiers mobiles, dépendante des stations terrestres et reliée à un réseau mondial.

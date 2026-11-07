@@ -1,0 +1,244 @@
+schema_version: 2
+numero: '641'
+slug: paris-d-en-haut
+titre: Paris d’en haut
+resume: >-
+  En octobre 1901, Eiffel et Deutsch de la Meurthe proposent un port de
+  dirigeables autour de la tour Eiffel. Adopté en 1902, le projet ouvre une
+  filière de navigation qui devient en 2049 une cité aérienne de quartiers
+  mobiles reliée à un réseau mondial.
+date_divergence: '1901-10'
+precision_date: mois
+lieux_divergence:
+  - nom: Tour Eiffel et Champ-de-Mars, Paris, France
+    latitude: 48.8584
+    longitude: 2.2945
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En octobre 1901, à Paris, à la suite du vol historique du dirigeable n° 6
+  d’Alberto Santos-Dumont autour de la tour Eiffel, l’ingénieur Gustave Eiffel
+  et l’industriel Henry Deutsch de la Meurthe proposent de transformer la
+  tour de 1889, dont la concession doit expirer en 1909, en première grande
+  station d’amarrage et de navigation pour dirigeables. En 1902, les autorités
+  parisiennes adoptent le projet et autorisent la construction, au
+  Champ-de-Mars, d’installations de manœuvre, de mâts auxiliaires et de
+  plateformes permettant d’accueillir des aéronefs plus légers que l’air.
+  Les investissements publics et privés consacrés à ce réseau favorisent le
+  développement de dirigeables de transport toujours plus grands, tandis que
+  Paris devient le centre d’un système international de navigation aérienne
+  qui conserve une place importante malgré l’apparition de l’aviation
+  commerciale. Au cours du XXe siècle, les progrès des structures légères,
+  de la propulsion électrique, des systèmes météorologiques et des gaz porteurs
+  permettent de développer des aéronefs résidentiels et des stations
+  d’amarrage permanentes. En 2049, la tour Eiffel constitue le centre
+  symbolique et opérationnel d’une vaste cité aérienne composée de dirigeables
+  habités, de terminaux suspendus, de plateformes de correspondance et de
+  quartiers mobiles, reliés à des installations terrestres par des mâts,
+  des câbles et des ascenseurs. Surnommée « Paris d’en haut », cette ville
+  flottante domine la capitale et appartient à un réseau international de
+  communautés aériennes qui vivent, commercent et circulent dans le ciel.
+notes_conception: |-
+  ## La tour Eiffel devient le phare du ciel
+
+  Le vol du 19 octobre 1901 est historique : Santos-Dumont quitte Saint-Cloud
+  à bord de son n° 6, contourne la tour et revient pour remporter le prix
+  Deutsch de la Meurthe, après une controverse sur le temps exact. La
+  proposition de port aérien qui suit l’exploit, puis son adoption en 1902,
+  constituent la divergence. La fiche date la proposition au mois sans
+  lui attribuer automatiquement le jour du vol.
+
+  Dans notre histoire, l’utilité scientifique et radiotélégraphique de la
+  tour, développée notamment avec Gustave Ferrié, contribue à sa conservation
+  au-delà de la concession initiale. Dans cette branche, le terminal aérien
+  lui donne une raison supplémentaire d’exister, sans effacer ces usages.
+
+  Résoudre d’abord la difficulté de l’amarrage. Le projet historique de mât
+  au sommet de l’Empire State Building n’a pas produit de terminal
+  opérationnel pour dirigeables. Les représentations spectaculaires d’un
+  zeppelin accostant à un gratte-ciel ne démontrent pas la faisabilité de
+  l’exploitation. La tour Eiffel rencontre elle aussi les contraintes des
+  vents, des turbulences et des efforts transmis à la structure.
+
+  Combiner plusieurs installations : la tour renforcée accueille les petits
+  dirigeables et les équipements de navigation ; des mâts auxiliaires
+  occupent des secteurs dégagés ; un réseau de stations périphériques
+  reçoit les grands zeppelins. En 2049, un terminal spectaculaire proche
+  du sommet dispose de plateformes d’embarquement, de systèmes d’amarrage
+  et d’ascenseurs, mais ne supporte pas seul toute la cité.
+
+  La tour devient le centre d’un réseau, comme une gare centrale autour de
+  laquelle s’organisent les autres gares d’une métropole. Les charges et les
+  ancrages doivent être définis pour chaque installation, y compris les
+  terminaux suspendus et les plateformes flottantes.
+
+  ## L’histoire mondiale du dirigeable change
+
+  Le scénario ne peut pas rester purement parisien. Les dirigeables ont
+  réellement assuré des liaisons intercontinentales dans les années 1920
+  et 1930, notamment avec le Graf Zeppelin. La catastrophe du Hindenburg,
+  le 6 mai 1937, contribue à mettre fin à cette époque. La survie durable
+  d’une filière demande davantage qu’une décision municipale en 1902.
+
+  - **1902–1914 — La conquête des hauteurs.** Paris construit ses premières
+    installations aéronautiques permanentes. L’Allemagne et d’autres
+    puissances développent leurs réseaux. La navigation dirigeable devient
+    une véritable industrie avant la Première Guerre mondiale.
+  - **1919–1937 — L’âge des grandes lignes aériennes.** Les dirigeables
+    transportent voyageurs et marchandises de grande taille. Des stations
+    internationales apparaissent au-dessus ou à proximité des métropoles.
+  - **1937–1970 — La crise et la modernisation.** Les risques d’incendie,
+    les difficultés météorologiques et la concurrence des avions provoquent
+    une restructuration du secteur. Une politique durable d’approvisionnement
+    en hélium, de sécurité et d’amélioration des matériaux permet au
+    dirigeable de conserver des activités rentables.
+  - **1970–2049 — L’urbanisation du ciel.** Des aéronefs conçus pour de très
+    longs séjours accueillent hôtels, ateliers, laboratoires, puis populations
+    permanentes. Les grandes stations deviennent les centres d’une société
+    aérienne.
+
+  Cette chronologie est une piste uchronique, pas une suite de résultats
+  acquis. Conserver les guerres, les accidents, les besoins de financement
+  et les ruptures techniques comme des épreuves réelles pour la filière.
+
+  Ne pas faire simplement disparaître l’avion : la vitesse reste un avantage
+  décisif de l’aviation conventionnelle. Explorer les créneaux du dirigeable :
+  fret spécialisé, transport lent, tourisme, missions scientifiques,
+  logements mobiles et plateformes de travail. La propulsion électrique
+  s’inscrit dans une évolution technique à dater ; elle n’est pas disponible
+  dès le lancement du réseau.
+
+  ## La naissance d’une véritable société aérienne
+
+  En 2049, certains dirigeables deviennent des immeubles habités qui voyagent.
+  Les plus grands disposent de restaurants, de jardins intérieurs, de
+  bureaux, d’ateliers, de lieux de réunion et d’habitations permanentes.
+
+  Respecter la contrainte de portance : près du sol, l’hélium fournit un ordre
+  de grandeur d’un kilogramme de portance brute par mètre cube, avant de
+  compter les structures, les équipements, l’énergie, les passagers et leurs
+  réserves. Les conditions atmosphériques et l’altitude modifient ce bilan.
+  Une telle architecture exige donc des enveloppes gigantesques. Les jardins,
+  leur eau et leur terre ne sont pas un décor sans masse.
+
+  Les quartiers aériens sont des groupes d’aéronefs et de plateformes
+  spécialisées, plutôt qu’un seul immeuble volant de plusieurs milliers
+  d’habitants. Chaque élément flottant doit avoir une portance et un bilan
+  de masse explicites. Définir des capacités compatibles avec les volumes,
+  le ravitaillement et les conditions de sécurité.
+
+  Une partie des habitants vit dans des dirigeables fixés temporairement
+  à leurs stations ; d’autres passent une grande partie de leur vie en
+  déplacement. De plus petits aéronefs assurent les liaisons entre les grands
+  bâtiments volants. Les passerelles sont déployées pendant les opérations
+  d’amarrage puis retirées lorsque la météo se dégrade. Les grands aéronefs
+  rejoignent des installations protégées ou quittent la région, selon des
+  procédures et des prévisions qui ne rendent pas les tempêtes inoffensives.
+
+  La ville a une géographie changeante : le quartier aperçu un lundi
+  au-dessus du Champ-de-Mars peut avoir disparu le mercredi, parti rejoindre
+  Londres, Berlin ou Genève. La mobilité reste tributaire des équipages,
+  de la maintenance, des réserves et du réseau d’accueil.
+
+  ## Paris possède désormais deux populations
+
+  Examiner le recensement d’un habitant dont le logement peut quitter la
+  France, la police d’un dirigeable résidentiel stationné au-dessus de Paris,
+  les impôts et les règles applicables à un quartier qui change de territoire
+  national. Les régimes juridiques de cette branche sont à construire :
+  habiter dans les airs ne donne pas une souveraineté automatique.
+
+  Les habitants du ciel appartiennent-ils toujours à la société parisienne ?
+  Une élite occupe des dirigeables luxueux, mais il existe aussi des
+  travailleurs de la maintenance, des équipages précaires, des ateliers
+  aériens et de petites communautés résidentielles. Le ciel reproduit les
+  inégalités terrestres, avec un accès très inégal à la mobilité et aux
+  stations sûres.
+
+  ## Le ciel n’est pas un espace illimité
+
+  La cité ne peut pas croître indéfiniment au-dessus des habitations.
+  Accidents, tempêtes, collisions, câbles et opérations de maintenance
+  imposent des corridors dégagés et des restrictions sévères. La maîtrise
+  du trafic et les évacuations conditionnent l’existence de quartiers
+  permanents. L’approvisionnement et les déchets les relient toujours
+  aux installations terrestres.
+
+  En 2049, certains quartiers parisiens passent régulièrement dans l’ombre
+  des dirigeables. Des associations réclament leur éloignement ; d’autres
+  défendent une cité devenue essentielle à l’économie et à l’identité de
+  Paris. La fonction patrimoniale de la tour Eiffel coexiste avec celle
+  d’une infrastructure industrielle internationale.
+
+  ## Une dernière image — Paris, 2049
+
+  Un matin de novembre, une brume épaisse recouvre la Seine. À travers elle,
+  la tour Eiffel apparaît. Près du sommet, des plateformes d’amarrage
+  clignotent. Un petit dirigeable vient déposer des passagers.
+
+  Plus haut, les silhouettes de grands aéronefs résidentiels émergent
+  lentement des nuages. Certains sont reliés à des stations par des câbles ;
+  d’autres avancent vers l’ouest, accompagnés d’appareils de liaison.
+  Un zeppelin arrivé pendant la nuit fait passer ses voyageurs vers une
+  plateforme d’embarquement.
+
+  Au-dessus des nuages, des familles prennent leur petit déjeuner devant
+  les fenêtres panoramiques d’un dirigeable qui ne s’est pas posé depuis
+  plusieurs semaines. Garder cette image comme une possibilité de conclusion,
+  après avoir établi les volumes, les ancrages et les conditions de vol qui
+  la rendent possible dans cette branche.
+
+  ## Le miroir de Paris d’en bas
+
+  Le dix-septième membre du parcours « Paris, villes dans la ville » reste
+  une chronologie indépendante. Les dix-sept villes ne coexistent pas
+  automatiquement dans le même Paris de 2049.
+
+  Paris d’en bas est immobile, minéral et presque entièrement caché ; ses
+  habitants vivent sous des millions de tonnes de pierre. Paris d’en haut
+  est mobile, technologique et exposé au regard ; ses habitants ne possèdent
+  pas nécessairement le sol sous leurs pieds. Ces deux branches interrogent
+  les manières de vivre lorsque la surface ne suffit plus.
+
+  Conserver le titre court « Paris d’en haut ». Son réseau ouvre le miroir
+  parisien à des uchronies mondiales : Londres, New York, Tokyo ou Buenos Aires
+  peuvent développer leurs propres cités aériennes, avec des conditions
+  politiques, économiques et météorologiques distinctes.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - infrastructurelle
+    - scientifique
+    - economique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    À quelle ville appartiennent des habitants dont le logement peut partir,
+    mais dont la vie dépend toujours des stations et des ressources du sol ?
+  singularite: >-
+    Le port aérien imaginé autour de la tour Eiffel devient une cité de
+    quartiers mobiles, dont la liberté de déplacement repose sur un réseau
+    mondial d’infrastructures fixes.
+  motifs:
+    - empire-des-flux
+    - centre-contre-peripherie
+    - idee-devenue-institution
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - paris-d-en-bas
+apport_original: >-
+  Faire du ciel parisien un territoire résidentiel mobile, structuré par les
+  stations, les contraintes de portance et la dépendance au sol, en miroir
+  des quartiers souterrains immobiles de Paris d’en bas.
