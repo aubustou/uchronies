@@ -14,8 +14,8 @@ premisse_complete: >-
 notes_conception: >-
   Faire échouer la conquête par une réforme politique locale, pas par une supériorité militaire inventée.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: III
