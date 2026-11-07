@@ -235,8 +235,8 @@ qu’elles étaient devenues amères. »
 
 Marchadier écrit : « Je ne défends aucune thèse. Je constate qu’un accident nucléaire s’est produit
 à l’endroit du globe dont le nom signifie, dans la langue du lieu et dans la langue du texte, la
-plante amère que le texte nomme. Je constate que cet accident est survenu le même jour du calendrier
-que la phrase prononcée à l’Élysée le 14 avril 2020, à trente mois d’intervalle. Je propose que ce
+plante amère que le texte nomme. Je constate que cet accident est survenu le même quantième du mois
+que la phrase prononcée à l’Élysée le 14 avril 2020, à quarante-deux mois d’intervalle. Je propose que ce
 rapprochement soit versé au dossier, faute de catégorie. »
 
 Sa hiérarchie ne sait pas quoi faire de la note. Le poison du dossier tient à sa modestie : il n’y a
@@ -897,7 +897,7 @@ d’empreintes refusées, de visages non reconnus. En trois semaines, le mot « 
 millions de fois dans la presse mondiale.
 
 L’Antenne 14 suit la crise avec une attention particulière : le thème « monnaie » est l’un des plus
-anciens de son tableau, et la fenêtre du 14 octobre 2029 — neuvième anniversaire de l’accident de
+anciens de son tableau, et la fenêtre du 14 octobre 2029 — sixième anniversaire de l’accident de
 Tchernobyl de la branche, et non de celui de notre monde, qui n’a pas eu lieu — est marquée d’une
 croix dans le comput reconstitué. Le 12 octobre, la cellule israélienne, en alerte depuis trois
 semaines, partage une note alarmante : son tableau montre une convergence sans précédent entre les
@@ -1112,7 +1112,7 @@ La France compte 8 700 agents habilités sur le dossier, répartis entre l’Ant
 direction de l’analyse des correspondances au sein du SGDSN, et les services déconcentrés de veille
 philologique créés dans les académies. Le budget, inscrit à la mission « recherche et enseignement
 supérieur » pour raisons de discrétion, s’élève à 240 millions d’euros. L’échelle de vigilance est à
-1 depuis quatorze mois — la plus longue période de veille basse depuis 2027 — et la doctrine Héran
+1 depuis quatorze mois — la plus longue période de veille basse depuis 2027 — et la doctrine Hersant
 n’a pas changé d’un mot. Les cahiers de la Famille, classés aux archives nationales sous la cote
 20250486, ont été numérisés trois fois, par trois services différents, sans que les copies se
 recoupent entièrement : il manque toujours sept feuillets, que les archivistes de la Famille disent

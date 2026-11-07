@@ -1,16 +1,18 @@
 # Prompt de jaquette — La Bête de l’événement
 
-Statut : `jaquette.png` est l’illustration fournie par l’éditeur (pièce jointe `bete.png`, outil de synthèse d’images), installée telle quelle — pas de retouche, pas de réencodage. Vérifiée par échantillonnage programmatique : 1024 × 1536, aucun texte ni logo (aucune colonne suspecte sur cinq bandes, contours en bandes continues), scène nocturne bleutée traversée d’une lueur orangée descendante.
+Statut : `jaquette.png` est l’illustration actuellement publiée, au format 1024 × 1536 pixels. La correction documentaire du phénomène marin ne nécessite pas de la remplacer.
 
 ## Version actuelle
 
-Scène nocturne : ciel d’encre bleuté, bande lumineuse chaude descendant du haut droit vers le centre, masse sombre — eaux, terre — occupant les deux tiers inférieurs avec des rehauts orangés épars. La chute de l’étoile Absinthe sur les eaux amères, vue de loin.
+Bureau parisien au crépuscule, avec vue sur la Seine et la tour Eiffel. Une lampe éclaire des dossiers et un assemblage de documents : images satellites d’un site nucléaire et d’eaux rouges, essaim de drones, relevés biométriques d’une main et d’un visage, fragment de manuscrit. Un quadrillage et des repères techniques relient ces pièces. Cette description correspond au fichier publié.
 
 ## Historique
 
-- Première version : jaquette procédurale Pillow (script conservé hors du dépôt, graine 1526) — étoile filante à traînée vert-amère, eaux rouges alors attribuées à tort aux sargasses, grille administrative de correspondances. Remplacée par l’illustration de l’éditeur. La correction documentaire du phénomène marin ne nécessite pas de remplacer la jaquette actuelle.
+- Première version : jaquette procédurale Pillow (script conservé hors du dépôt, graine 1526) — étoile filante à traînée vert-amère, eaux rouges alors attribuées à tort aux sargasses, grille administrative de correspondances. Remplacée par l’illustration de l’éditeur.
 
-## Prompt de remplacement prêt à l’emploi
+## Prompt pour une éventuelle future jaquette
+
+Ce prompt propose une autre composition, centrée sur l’étoile Absinthe et les eaux de la Pripiat. Il est destiné à un éventuel remplacement ultérieur ; il ne décrit pas la jaquette actuellement publiée.
 
 Créer une jaquette originale au format portrait **2:3**, environ **1024 × 1536 pixels**, en **PNG**. Illustration **picturale, réaliste et sobre**, au grain discret, destinée à un atlas d’uchronies.
 
@@ -30,4 +32,4 @@ Créer une jaquette originale au format portrait **2:3**, environ **1024 × 1536
 - pas d’imagerie de catastrophe spectaculaire : rien ne brûle, rien ne s’effondre ;
 - ton sérieux, mélancolique et administratif ; le vertige doit venir de la composition, jamais du sensationnel.
 
-Destination : `jaquette.png` dans ce dossier.
+Destination envisagée pour cette future version : `jaquette.png` dans ce dossier.
