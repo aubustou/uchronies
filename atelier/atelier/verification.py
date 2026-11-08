@@ -171,8 +171,10 @@ def precision_attestee(iso: str, formulations: list[str]) -> str:
     `date_attestee` ne vérifie que l'année : un mois ou un jour ajouté par le
     modèle passerait sans elle. « 1761 à 1774 » rendu `1761-12-31`, « 1693-1694 »
     rendu `1693-10` (diagnostic § 5). Le mois est attesté par son nom, ou par
-    l'écriture `aaaa-mm` ou `jj/mm` ; le jour par son nombre devant le nom du
-    mois (« 1er » pour le premier), ou par l'écriture `jj/mm` ou `aaaa-mm-jj`.
+    l'écriture `aaaa-mm` ou `mm/aaaa`, donc aussi `jj/mm/aaaa` ; un `jj/mm` sans
+    année n'atteste rien, puisque « 1/3 des bêtes » s'écrit de même. Le jour, une
+    fois le mois attesté, l'est par son nombre devant le nom du mois (« 1er »
+    pour le premier), ou par l'écriture `jj/mm` ou `aaaa-mm-jj`.
     """
     precision = precision_de(iso)
     if precision == "annee":

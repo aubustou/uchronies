@@ -211,6 +211,7 @@ class Atelier:
                         f"précision réduite : {date['iso']} → {reduite}, le texte ne l'écrit pas plus finement"
                     )
                     date["iso"] = reduite
+                    date["precision"] = ecrite
                 attendue = precision_de(date["iso"])
                 if date["precision"] != attendue:
                     alertes.append(f"précision corrigée : {date['precision']} → {attendue}")

@@ -180,6 +180,8 @@ def test_precision_attestee_ne_garde_que_ce_que_le_texte_ecrit():
     assert precision_attestee("1882-08", ["août 1882", "x"]) == "mois"
     assert precision_attestee("1600-02-01", ["le 1er février 1600", "x"]) == "jour"
     assert precision_attestee("1890-03-12", ["12/03/1890", "x"]) == "jour"
+    # Un « jj/mm » sans année n'atteste pas le mois : une fraction s'écrit de même.
+    assert precision_attestee("1890-03", [None, "Un tiers, soit 1/3 des bêtes, part en 1890."]) == "annee"
     assert precision_attestee("1792", [None, "x"]) == "annee"
     # Le mois écrit sans le jour : on garde le mois, on retire le jour.
     assert precision_attestee("1792-09-20", ["septembre 1792", "x"]) == "mois"
@@ -211,6 +213,8 @@ def test_une_date_plus_fine_que_le_texte_est_ramenee_a_l_annee(tmp_path):
     assert evenements[0]["date"] == {"texte": "1761 à 1774", "iso": "1761", "precision": "annee"}
     assert mesures.precisions_reduites == 1
     assert any("précision réduite : 1761-12-31 → 1761" in a for a in evenements[0]["alertes"])
+    # Une seule cause, une seule alerte : la précision suit la date tronquée.
+    assert not any("précision corrigée" in a for a in evenements[0]["alertes"])
 
 
 def test_schema_extraction_refuse_categorie_inconnue_et_champ_en_trop(domaine):
