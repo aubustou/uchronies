@@ -262,6 +262,48 @@ def test_trouve_une_reference_rangee_a_part(tmp_path):
     assert trouve_reference(document, references) == voisine
 
 
+def test_un_nom_court_rejoint_le_seul_nom_long_qu_il_termine():
+    """« Varron » est « Marcus Terentius Varron » ; « Mazaud » peut être Léonard ou Pierre."""
+
+    def ent(type_, nom, debut):
+        return {"type": type_, "nom": nom, "provenances": [{"segment": 0, "debut": debut, "fin": debut + 5}]}
+
+    entites = [
+        ent("personnage", "Marcus Terentius Varron", 0),
+        ent("personnage", "Terentius Varron", 10),
+        ent("personnage", "Varron", 20),
+        ent("personnage", "varron", 25),
+        ent("personnage", "Léonard Mazaud", 30),
+        ent("personnage", "Pierre Mazaud", 40),
+        ent("personnage", "Mazaud", 50),
+        ent("personnage", "Antoine Veyssière", 60),
+        ent("personnage", "Antoine", 70),  # un prénom seul : peut-être un autre Antoine
+        ent("lieu", "gare de Lubersac", 80),
+        ent("lieu", "Lubersac", 90),  # type non désigné : une ville n'est pas sa gare
+    ]
+    regroupees = {e["nom"]: e for e in Atelier.regroupe_entites(entites, ("personnage",))}
+    assert sorted(regroupees) == sorted(
+        ["Marcus Terentius Varron", "Léonard Mazaud", "Pierre Mazaud", "Mazaud", "Antoine Veyssière", "Antoine"]
+        + ["gare de Lubersac", "Lubersac"]
+    )
+    varron = regroupees["Marcus Terentius Varron"]
+    assert varron["alias"] == ["Terentius Varron", "Varron"]
+    assert [p["debut"] for p in varron["provenances"]] == [0, 10, 20, 25]
+    assert all(e["alias"] == [] for nom, e in regroupees.items() if nom != "Marcus Terentius Varron")
+    # Sans type désigné, seul le nom identique regroupe.
+    assert len(Atelier.regroupe_entites(entites)) == 10
+
+
+def test_un_regroupement_sur_un_type_inconnu_est_refuse(tmp_path):
+    source = (Path(__file__).resolve().parents[1] / "atelier" / "domaines" / "uchronies.toml").read_text(
+        encoding="utf-8"
+    )
+    domaine = tmp_path / "d.toml"
+    domaine.write_text(source.replace('par_nom_de_famille = ["personnage"]', 'par_nom_de_famille = ["personne"]'))
+    with pytest.raises(ValueError, match="personne"):
+        charge_domaine(str(domaine))
+
+
 def test_le_banc_distingue_le_rappel_du_noyau(tmp_path):
     """Le rappel d'ensemble dépend de la granularité du correcteur, celui du noyau non."""
     document = tmp_path / "x.md"
@@ -275,6 +317,32 @@ def test_le_banc_distingue_le_rappel_du_noyau(tmp_path):
     }
     mesure = compare(resultat, document, reference)
     assert (mesure["rappel"], mesure["rappel_noyau"]) == (0.5, 1.0)
+
+
+def test_le_banc_nomme_a_part_l_attendu_fondu_dans_un_autre(tmp_path):
+    """Un contre un : la fusion compte en manque, mais elle n'est pas une omission."""
+    document = tmp_path / "x.md"
+    document.write_text("# T\n\nPremier fait attendu. Second fait attendu. Troisième fait omis.\n", encoding="utf-8")
+    # Une seule citation couvre les deux premières phrases.
+    citation = "Premier fait attendu. Second fait attendu."
+    fusion = _ev("evenement_uchronique", citation, 5)
+    fusion["provenances"][0]["fin"] = 5 + len(citation)
+    resultat = {"evenements": [{**fusion, "id": "E001"}]}
+    reference = {
+        "evenements": [
+            {"citation": c, "categorie": "evenement_uchronique", "niveau": n}
+            for c, n in [
+                ("Premier fait attendu", "noyau"),
+                ("Second fait attendu", "noyau"),
+                ("Troisième fait omis", "complet"),
+            ]
+        ]
+    }
+    mesure = compare(resultat, document, reference)
+    assert mesure["rappel"] == 0.333 and mesure["rappel_noyau"] == 0.5
+    assert mesure["evenements_manques"] == ["Second fait attendu", "Troisième fait omis"]
+    assert mesure["evenements_fondus"] == ["Second fait attendu"]
+    assert (mesure["fondus"], mesure["fondus_noyau"]) == (1, 1)
 
 
 def test_le_banc_mesure_la_couverture_sans_rien_savoir_de_la_reference(tmp_path):

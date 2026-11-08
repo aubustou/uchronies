@@ -20,7 +20,16 @@ rend `null` pour ces deux-là plutôt qu'un chiffre qu'il ne peut pas porter.
 
 Un événement extrait correspond à un événement de référence lorsque leurs
 passages se chevauchent dans le document. On en tire rappel, précision,
-exactitude des catégories et des dates. Les mesures système (mémoire, énergie)
+exactitude des catégories et des dates.
+
+L'appariement est un contre un : un événement extrait qui couvre deux attendus
+— deux phrases citées d'un tenant, ou trois années d'une même phrase — n'est
+crédité qu'une fois, et l'autre attendu compte en manque. C'est la règle du
+protocole, fixée avant les résultats, et elle est voulue : le code ne sait pas
+distinguer une vraie fusion de deux faits d'une citation qui déborde sur la
+phrase voisine, et les dates des faits fondus sont perdues. Mais un manque de
+cette sorte ne se relit pas comme une omission : le banc le nomme à part, parmi
+les `evenements_fondus`, et en donne le compte. Les mesures système (mémoire, énergie)
 ne sont rapportées que si elles sont réellement lisibles sur la machine ;
 sinon elles valent `null`, jamais une estimation.
 """
@@ -154,6 +163,7 @@ def compare(resultat: dict, chemin_document: Path, reference: dict) -> dict:
     apparies_noyau = 0
     utilises: set[str] = set()
     manques: list[str] = []
+    fondus: list[dict] = []
     for ref in attendus:
         candidat = next(
             (
@@ -167,6 +177,10 @@ def compare(resultat: dict, chemin_document: Path, reference: dict) -> dict:
             # Sans la citation manquée, un rappel en baisse ne dit pas ce qu'il
             # faut relire : c'est la seule trace de l'écart à la référence.
             manques.append(ref["citation"])
+            # Un événement extrait chevauche ce passage, mais il est déjà pris :
+            # le modèle a fondu cet attendu dans un autre, il ne l'a pas omis.
+            if any(chevauche(ref["passage"], p) for e in trouves for p in e["provenances"]):
+                fondus.append(ref)
             continue
         utilises.add(candidat["id"])
         apparies += 1
@@ -196,6 +210,9 @@ def compare(resultat: dict, chemin_document: Path, reference: dict) -> dict:
         "categories_exactes": taux(categories_justes, apparies),
         "dates_exactes": taux(dates_justes, dates_comparables),
         "evenements_manques": manques,
+        "fondus": len(fondus),
+        "fondus_noyau": sum(1 for ref in fondus if ref.get("niveau") == "noyau"),
+        "evenements_fondus": [ref["citation"] for ref in fondus],
         "references_introuvables": introuvables,
     }
 
@@ -231,8 +248,11 @@ def ecrit_banc(dossier: Path, lignes: list[dict], contexte: dict) -> tuple[Path,
         )
     manques = []
     for ligne in lignes:
-        for citation in (ligne.get("comparaison") or {}).get("evenements_manques") or []:
-            manques.append(f"- `{Path(ligne['document']).name}` : {citation}")
+        c = ligne.get("comparaison") or {}
+        fondus = set(c.get("evenements_fondus") or [])
+        for citation in c.get("evenements_manques") or []:
+            nature = " *(fondu dans un autre événement extrait)*" if citation in fondus else ""
+            manques.append(f"- `{Path(ligne['document']).name}` : {citation}{nature}")
     chemin_md = dossier / "banc.md"
     chemin_md.write_text(
         "# Banc d'essai\n\n```json\n"

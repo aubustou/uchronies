@@ -33,7 +33,8 @@ def rapport_markdown(resultat: dict, mesures: Mesures) -> str:
         f"- Événements proposés : {mesures.evenements_proposes} · rejetés (citation introuvable) : "
         f"{mesures.evenements_rejetes} · retenus après fusion : {len(evenements)}",
         f"- Entités proposées : {mesures.entites_proposees} · rejetées : {mesures.entites_rejetees} · "
-        f"distinctes retenues : {len(resultat['entites'])}",
+        f"distinctes retenues : {len(resultat['entites'])} · noms courts rattachés : "
+        f"{sum(len(e['alias']) for e in resultat['entites'])}",
         f"- Dates retirées faute d'attestation : {mesures.dates_retirees}",
         f"- Dates ramenées à la précision que le texte écrit : {mesures.precisions_reduites}",
         f"- Citations à cheval sur deux phrases : {mesures.citations_a_cheval}",
@@ -72,6 +73,12 @@ def rapport_markdown(resultat: dict, mesures: Mesures) -> str:
         lignes += [f"  - {alerte}" for alerte in e["alertes"]]
         if any(p["correspondance"] == "normalisee" for p in e["provenances"]):
             lignes.append("  - citation retrouvée après normalisation (typographie ou casse différente)")
+
+    rattachees = [e for e in resultat["entites"] if e["alias"]]
+    if rattachees:
+        # Le rattachement est une inférence du code, pas une vérification : il se relit.
+        lignes += ["", "## Noms courts rattachés à une entité", ""]
+        lignes += [f"- {e['nom']} ({e['type']}) ← {', '.join(e['alias'])}" for e in rattachees]
 
     if resultat["manques"]:
         lignes += ["", "## Informations absentes signalées", ""]

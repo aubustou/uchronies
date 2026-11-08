@@ -58,6 +58,12 @@ dans `references/` déclare le document qu'elle corrige dans un champ
 3. Au plus un événement par phrase, pour qu'un événement extrait ne puisse pas
    être réclamé par deux attendus. Une date n'est portée que là où le texte
    l'écrit ; une date relative reste nulle.
+   Le banc apparie un contre un : un événement extrait qui couvre deux
+   attendus n'est crédité qu'une fois, et l'autre compte en manque. Il le
+   nomme à part, parmi les `evenements_fondus`, pour qu'une fusion ne se
+   relise pas comme une omission, mais il ne la crédite pas : le code ne
+   distingue pas deux faits fondus d'une citation qui déborde sur la phrase
+   voisine, et une fusion perd les dates des faits qu'elle absorbe.
 4. Une référence qui ne relève que son noyau porte `exhaustive: false`. Le banc
    rend alors `null` pour le rappel d'ensemble et la précision, qui demandent
    d'avoir relevé tout ce que le texte contient. La couverture, elle, reste
