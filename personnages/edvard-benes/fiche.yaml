@@ -1,0 +1,13 @@
+schema_version: 1
+slug: edvard-benes
+nom: Edvard Beneš
+fictif: false
+nom_de_tri: Beneš, Edvard
+qualite: Président tchécoslovaque, dirigeant du gouvernement en exil pendant la guerre
+naissance: '1884-05-28'
+alias:
+- Beneš
+- Édouard Bénès
+mort: '1948-09-03'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Edvard_Beneš

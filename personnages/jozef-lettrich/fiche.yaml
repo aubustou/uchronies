@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jozef-lettrich
+nom: Jozef Lettrich
+fictif: false
+nom_de_tri: Lettrich, Jozef
+qualite: Dirigeant démocrate slovaque, président du Conseil national slovaque
+naissance: '1905-06-17'
+alias:
+- Lettrich
+mort: '1969-11-29'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jozef_Lettrich

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: klement-gottwald
+nom: Klement Gottwald
+fictif: false
+nom_de_tri: Gottwald, Klement
+qualite: Dirigeant communiste tchécoslovaque, chef du gouvernement puis président
+naissance: '1896-11-23'
+alias:
+- Gottwald
+mort: '1953-03-14'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Klement_Gottwald
