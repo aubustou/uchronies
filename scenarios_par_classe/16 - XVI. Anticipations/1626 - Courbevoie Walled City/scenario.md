@@ -2,7 +2,7 @@
 
 ## Prologue — La fenêtre de Gérard
 
-Le 17 octobre 2049, à sept heures, Nathalie Rivoal ouvre la fenêtre de l'ancien appartement de Gérard Vautrin.
+Le lundi 18 octobre 2049, à sept heures, Nathalie Rivoal ouvre la fenêtre de l'ancien appartement de Gérard Vautrin.
 Elle donne sur une autre fenêtre, distante de quatre mètres, derrière laquelle un réparateur de matériel de
 restauration allume sa lampe. Entre les deux façades, une couverture translucide recueille la pluie. Une
 canalisation de chauffage traverse une ancienne terrasse. Quelqu'un descend un sac de linge au bout d'une corde.
@@ -741,7 +741,7 @@ prennent leurs décisions et les propriétaires signent leurs marchés. Un explo
 déplacer ses réserves ; une procédure d'exécution est engagée. Le calendrier glisse, puis les
 premières déposes commencent le 4 octobre. Les coupures font redécouvrir le ciel à certains paliers.
 
-### L'ouverture du 17 octobre
+### L'ouverture du 18 octobre
 
 À neuf heures, Nathalie rejoint une réunion près de l'ancienne passerelle des courses. Une bâche
 doit être retirée et une circulation fermée pendant huit jours. Deux femmes protestent : le
@@ -751,14 +751,15 @@ portage. Elles exigent des horaires écrits, puis inscrivent leurs noms sur le f
 Mourad vérifie que l'alimentation provisoire ne dépend pas de la partie déposée. Dylan fait
 remplacer une protection. Petru regarde les ouvriers démonter un ouvrage qu'il avait aidé à
 renforcer treize ans auparavant. Il conserve son devis pour la nouvelle séparation, mais ne
-photographie pas la dépose. Léa prend l'image à sa place, depuis un palier où elle a le droit de rester.
+photographie pas la dépose. À son retour du collège, Léa photographie l'ouverture depuis un palier
+où elle a le droit de rester.
 
 Le chantier ne libère pas une ville captive. Il ouvre quelques mètres dans une masse entretenue
 par ceux qui l'habitent et ceux qui voudraient en changer. La décision est assez petite pour
 être financée, assez grande pour bouleverser plusieurs vies. Elle donne la mesure du pouvoir
 encore exercé ici : agir réellement sur un morceau, sans pouvoir annoncer quand tous les morceaux seront réglés.
 
-# État final — 17 octobre 2049
+# État final — 18 octobre 2049
 
 ## Un quartier français aux autorités superposées
 
@@ -850,7 +851,7 @@ en ordre. Chaque décision a une raison lisible : empêcher une rupture de chauf
 évacuation inutile, sauvegarder une activité, faire respecter une issue. Leur somme produit un
 quartier dont aucun signataire n'avait approuvé le plan et dont aucun ne peut seul assumer la disparition.
 
-Au soir du 17 octobre, Nathalie ferme la fenêtre de Gérard. De la poussière est entrée pendant les
+Au soir du 18 octobre, Nathalie ferme la fenêtre de Gérard. De la poussière est entrée pendant les
 travaux. Dans la cour, un rectangle de ciel a reparu au-dessus d'une cloison neuve. Elle note la
 date sur la copie du vieux dossier, puis prépare les comptes du service de portage. Pour garder
 cette ouverture, il faut encore payer quelqu'un, retrouver un accord et revenir le lendemain.

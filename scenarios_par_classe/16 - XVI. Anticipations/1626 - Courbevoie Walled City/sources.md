@@ -23,7 +23,7 @@ L’échec financier du 18 juin 2027, la convention de continuité du 29 octobre
 la loi expérimentale du 12 juillet 2030, l’incendie de 2038 et les institutions
 locales qui se développent ensuite sont fictifs. Il en va de même des
 personnages, des conversions, des adjonctions et des chiffres donnés jusqu’au
-17 octobre 2049. Comptoir, Traverse et Belvédère sont des surnoms de volumes
+18 octobre 2049. Comptoir, Traverse et Belvédère sont des surnoms de volumes
 tertiaires inventés ; ils ne décrivent pas la situation de propriétaires réels.
 La comparaison médiatique avec Kowloon appartient au récit et ne suppose pas
 un statut juridique identique. Les sources réelles documentent le point de
