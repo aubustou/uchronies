@@ -186,6 +186,51 @@ class TestSelectionDesPremisses(unittest.TestCase):
 
             self.assertEqual(premisses_eligibles(Path("corpus")), [deuxieme, autonome])
 
+    def test_un_episode_partage_respecte_les_deux_cycles_sans_double_tirage(self) -> None:
+        commun = uchronie_de_test(slug_editorial="commun")
+        avant = uchronie_de_test(slug_editorial="avant")
+        suite_a = uchronie_de_test(slug_editorial="suite-a")
+        suite_b = uchronie_de_test(slug_editorial="suite-b")
+        parcours = {
+            "cycle-a": Parcours(
+                "cycle-a",
+                "cycle",
+                "Cycle A",
+                "Question ?",
+                Path("."),
+                membres=(
+                    MembreParcours("commun", "Prologue partagé", "0", "principal"),
+                    MembreParcours("suite-a", "Première suite", "1", "principal"),
+                ),
+            ),
+            "cycle-b": Parcours(
+                "cycle-b",
+                "cycle",
+                "Cycle B",
+                "Question ?",
+                Path("."),
+                membres=(
+                    MembreParcours("avant", "Un autre départ", "0", "principal"),
+                    MembreParcours("commun", "Épisode partagé", "1", "principal"),
+                    MembreParcours("suite-b", "Seconde suite", "2", "principal"),
+                ),
+            ),
+        }
+
+        with (
+            patch("uchronies.developper.charge_parcours", return_value=parcours),
+            patch("uchronies.developper.charge_uchronies", return_value=[commun, avant, suite_a, suite_b]),
+        ):
+            self.assertEqual(premisses_eligibles(Path("corpus")), [avant])
+
+            avant.scenarios.append(ScenarioDeveloppe("Scénario", "# Avant"))
+
+            self.assertEqual(premisses_eligibles(Path("corpus")), [commun])
+
+            commun.scenarios.append(ScenarioDeveloppe("Scénario", "# Commun"))
+
+            self.assertEqual(premisses_eligibles(Path("corpus")), [suite_a, suite_b])
+
     def test_un_spin_off_est_debloque_par_son_episode_parent(self) -> None:
         principal = uchronie_de_test(slug_editorial="principal")
         spin_off = uchronie_de_test(slug_editorial="spin-off")

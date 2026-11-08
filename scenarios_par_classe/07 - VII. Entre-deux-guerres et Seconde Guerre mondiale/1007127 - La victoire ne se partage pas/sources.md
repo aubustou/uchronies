@@ -2,7 +2,7 @@
 
 ## Le cadre uchronique
 
-- [Scénario 709 — La France passe à l’offensive pendant la drôle de guerre](https://uchronies-63399c.gitlab.io/scenarios/07-709.html) : origine de la branche militaire, de la victoire occidentale précoce et du communisme indépendant de Moscou. La présente prémisse retient une victoire en 1941, possibilité envisagée par ce texte. Elle ne reprend pas la chronologie distincte du cycle « Destins de la France victorieuse de 1942 ».
+- [Scénario 709 — La France passe à l’offensive pendant la drôle de guerre](https://uchronies-63399c.gitlab.io/scenarios/07-709.html) : origine de la branche militaire, de la victoire occidentale précoce et du communisme indépendant de Moscou. Il sert de prologue aux cycles « L’abyme regarde en toi » et « Destins de la France victorieuse de 1942 ». La présente prémisse appartient au premier et retient une victoire en 1941, dont les conditions doivent être expliquées ; elle ne reprend ni la date de victoire ni la chronologie politique du second.
 
 ## Les instruments de l’exception
 

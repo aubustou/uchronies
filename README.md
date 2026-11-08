@@ -697,6 +697,15 @@ Les membres principaux d’un cycle reçoivent des numéros hiérarchiques (`1`,
 à son épisode-parent. Il ne bloque pas la rédaction de la suite principale ; il
 devient développable quand son parent l’est déjà.
 
+Un même scénario peut appartenir à plusieurs cycles ou miroirs. Son numéro, son
+rôle et ses rattachements sont propres à chaque parcours ; sa fiche unique
+affiche toutes ses appartenances. L’interdiction des doublons porte seulement sur
+les membres d’un même parcours. Pour le tirage automatique, un épisode partagé
+doit satisfaire les prérequis de chacun de ses cycles et n’est proposé qu’une fois.
+Quand un prologue ouvre des branches différentes, leurs dates et leurs issues
+propres doivent être explicitées dans les rôles, les troncs communs et les notes
+de conception, sans fusionner leurs chronologies.
+
 ```yaml
 # parcours/fin-de-la-mer-libre/fiche.yaml
 id: fin-de-la-mer-libre

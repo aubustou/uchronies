@@ -328,6 +328,61 @@ membres:
         self.assertIn('http-equiv="refresh"', redirection)
         self.assertIn("../parcours/miroir-test.html", redirection)
 
+    def test_un_scenario_et_une_premisse_peuvent_appartenir_a_deux_cycles(self) -> None:
+        """Les numéros, rôles et liens de chaque cycle restent indépendants."""
+        for identifiant, membres in {
+            "cycle-a": """- scenario: scenario-developpe
+  numero: '0'
+  relation: principal
+  role: La guerre commune
+- scenario: premisse-a-developper
+  numero: '1'
+  relation: principal
+  role: Le premier avenir
+""",
+            "cycle-b": """- scenario: scenario-developpe
+  numero: '3'
+  relation: principal
+  role: Le point de départ partagé
+- scenario: premisse-a-developper
+  numero: '3.1'
+  relation: spin_off
+  rattache_a: scenario-developpe
+  role: Une autre bifurcation
+""",
+        }.items():
+            dossier = self.racine / "parcours" / identifiant
+            dossier.mkdir(parents=True)
+            (dossier / "fiche.yaml").write_text(
+                f"id: {identifiant}\ntype: cycle\ntitre: {identifiant}\n"
+                f"question: Quel avenir après la victoire ?\nmembres:\n{membres}",
+                encoding="utf-8",
+            )
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            accueil = (sortie / "index.html").read_text(encoding="utf-8")
+            for numero in ("101", "103"):
+                with self.subTest(numero=numero):
+                    fiche = (sortie / "scenarios" / f"01-{numero}.html").read_text(encoding="utf-8")
+                    for identifiant in ("cycle-a", "cycle-b"):
+                        self.assertEqual(fiche.count(f'href="../parcours/{identifiant}.html"'), 1)
+                    self.assertIn("Épisode 0" if numero == "101" else "Épisode 1", fiche)
+                    self.assertIn("Épisode 3" if numero == "101" else "Épisode 3.1", fiche)
+                    if numero == "103":
+                        self.assertIn("Spin-off de l’épisode 3", fiche)
+
+            for identifiant, role in (("cycle-a", "La guerre commune"), ("cycle-b", "Le point de départ partagé")):
+                with self.subTest(cycle=identifiant):
+                    parcours = (sortie / "parcours" / f"{identifiant}.html").read_text(encoding="utf-8")
+                    self.assertIn(f'href="parcours/{identifiant}.html"', accueil)
+                    self.assertIn(role, parcours)
+                    self.assertEqual(parcours.count('href="../scenarios/01-101.html"'), 1)
+                    self.assertEqual(parcours.count('href="../scenarios/01-103.html"'), 1)
+
+            self.assertEqual(len(list((sortie / "scenarios").glob("*.html"))), 4)
+
     def test_le_generateur_refuse_un_parcours_incomplet(self) -> None:
         """Le schéma du parcours signale une liste de membres trop courte."""
         self.cree_parcours_de_test()
