@@ -46,6 +46,10 @@ tests:
   # La plus ancienne version acceptée par `requires-python` et celle de l'image
   # par défaut : une régression propre à l'une ou l'autre apparaît ici.
   image: python:$PYTHON-alpine
+  # Les tests du hook exécutent Bash, absent de l'image Alpine de base.
+  before_script:
+    - apk add --no-cache bash
+    - python -m pip install --disable-pip-version-check -e ".[dev]"
   parallel:
     matrix:
       - PYTHON: ["3.11", "3.13"]

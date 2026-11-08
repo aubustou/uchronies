@@ -305,10 +305,10 @@ Le 4 août, les chefs autorisent toutefois l'étude d'une opération réduite co
 aux opérations navales dans le secteur et préparer la campagne principale. Un groupement régimentaire renforcé et une couverture navale limitée représentent un effort
 possible, contrairement à l'invasion complète.
 
-Dans les plans historiques d'Olympic, Tanegashima constitue déjà un objectif éventuel du 158e groupement de combat régimentaire, comme le précise l'[ordre de la Sixième
-Armée du 12 août](https://wartimearchive.com/document/field-order-number-1-operation-olympic-1945). Ici, cet élément est détaché du calendrier général et avancé au début
-de septembre. L'avance suppose des études engagées dès juillet, puis un mois de préparation spécifique après l'autorisation du 4 août, une réduction de l'objectif et des
-moyens retirés à d'autres tâches.
+Dans les plans historiques d'Olympic, Tanegashima constitue déjà un objectif éventuel du 158e groupement de combat régimentaire, comme le précise l'[ordre du IXe corps
+américain du 12 août](https://wartimearchive.com/document/field-order-number-1-operation-olympic-1945), inscrit dans le plan d'ensemble de la Sixième Armée. Ici, cet
+élément est détaché du calendrier général et avancé au début de septembre. L'avance suppose des études engagées dès juillet, puis un mois de préparation spécifique après
+l'autorisation du 4 août, une réduction de l'objectif et des moyens retirés à d'autres tâches.
 
 MacArthur y voit une pression supplémentaire sur Tokyo. Nimitz accepte en exigeant une couverture aérienne et des reconnaissances. Plusieurs officiers avertissent qu'une
 petite opération n'achète pas automatiquement de petites pertes. Elle peut surtout offrir à l'aviation japonaise une cible dont la protection dure longtemps.
