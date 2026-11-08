@@ -841,15 +841,19 @@ franchit en outre une frontière de phrase. Le code ne récupère pas les trois
 événements perdus — il ne peut pas les inventer — mais ils ne disparaissent plus
 en silence.
 
-**L'arbitrage est tranché, et le domaine reste en 0.6** (8 novembre 2026). Sur
-179, ni le rappel du noyau ni les dates ne séparent 0.4 de 0.6 : les étendues se
-recouvrent dans les deux sens, et la seule différence établie entre ces deux
-conditions est le découpage de la phrase à trois années, cinq passes sur cinq
-contre zéro. Le critère de `PROTOCOLE.md` ne commande donc pas de rendre le
-changement d'état collectif, dont l'effet est lui séparé, pour un découpage qui
-ne s'accompagne d'aucun gain démontré ailleurs. La perte, elle, ne se fait plus
-en silence. Si les cinq passes sur 335 séparent les deux conditions, la question
-se rouvre là.
+**L'arbitrage est tranché, et le domaine reste en 0.6** (8 novembre 2026). Les
+deux mesures qui fondaient le choix ne séparent pas 0.4 de 0.6 : le rappel du
+noyau, 0,585 [0,561–0,659] contre 0,659 [0,585–0,780], et les dates, 0,833
+[0,773–0,933] contre 0,783 [0,700–0,833], se recouvrent dans les deux sens. Une
+troisième mesure, elle, les sépare, et au bénéfice de 0.6 : le rappel d'ensemble,
+0,394 [0,362–0,426] contre 0,489 [0,457–0,564], seule paire séparée des quinze
+qui oppose ces deux conditions. C'est l'effet du changement d'état collectif, qui
+tient donc aussi face à 0.4. Ce que 0.4 a pour elle est le découpage de la phrase
+à trois années, cinq passes sur cinq contre zéro, et aucune autre séparation. Le
+critère de `PROTOCOLE.md` ne commande pas d'abandonner le seul écart démontré
+entre les deux pour un défaut que le code sait désormais signaler. La perte, elle,
+ne se fait plus en silence. Si les cinq passes sur 335 les séparent autrement, la
+question se rouvre là.
 
 Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement activé,
 l'énergie de la machine complète, et la précision sur un document du corpus,
@@ -918,8 +922,9 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    (§ 5). Le conflit est de fond, pas de place, donc le défaut est passé au
    code : une citation qui donne plusieurs années pour un événement sans date
    reçoit une alerte. L'arbitrage entre les dates fiables de 0.4 et le rappel du
-   noyau de 0.6 a été tranché le 8 novembre 2026 en faveur de 0.6 : aucune des
-   deux mesures ne sépare ces deux conditions, donc rien ne commande de revenir
-   en arrière, et la perte qui subsiste est désormais signalée. La série sur 335
-   peut rouvrir la question, si elle les sépare dans un sens ou dans l'autre.
+   noyau de 0.6 a été tranché le 8 novembre 2026 en faveur de 0.6 : ni le rappel
+   du noyau ni les dates ne séparent ces deux conditions, et la seule mesure qui
+   les sépare, le rappel d'ensemble, le fait au bénéfice de 0.6. Rien ne commande
+   donc de revenir en arrière, et la perte qui subsiste est signalée. La série sur
+   335 peut rouvrir la question, si elle les sépare autrement.
 6. Interface Web locale : consultation, correction et export des résultats.

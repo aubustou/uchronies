@@ -80,9 +80,10 @@ version = "0.6"
 # une citation donnant plusieurs années pour un événement sans date.
 #
 # Arbitrage tranché le 8 novembre 2026 : le domaine reste en 0.6. Sur 179, ni le
-# rappel du noyau ni les dates ne séparent 0.4 de 0.6, donc le critère ne
-# commande pas de rendre le changement d'état collectif, dont l'effet est séparé,
-# pour retrouver le découpage. À rouvrir si la série sur 335 les sépare.
+# rappel du noyau ni les dates ne séparent 0.4 de 0.6, et la seule mesure qui les
+# sépare, le rappel d'ensemble, le fait au bénéfice de 0.6. Le critère ne commande
+# donc pas d'abandonner cet écart pour retrouver le découpage, que le code
+# signale. À rouvrir si la série sur 335 les sépare autrement.
 #
 # L'absence énoncée (« il n'existe pas de ministère romain de la santé ») reste
 # relevée comme un événement.
