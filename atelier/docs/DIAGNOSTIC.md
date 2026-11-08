@@ -992,6 +992,50 @@ Les trente passes, les six fichiers de domaine et les scripts — `serie.sh`,
 sont sur le Spark dans `atelier/banc/cinq-passes-335-2026-11-08/`, hors suivi
 git, avec `mesures-cinq.json`.
 
+**Une fusion compte en manque, et le banc la nomme désormais (8 novembre
+2026).** L'appariement du banc est un contre un : un événement extrait qui
+couvre deux attendus n'est crédité qu'une fois, et l'autre compte en manque,
+comme « Brunswick ne poursuit pas » sur la démonstration. Rejoué sur les
+soixante passes de 179 et de 335, sans passe neuve, le banc rend désormais à
+part les attendus *fondus* — sans partenaire, mais dont le passage est couvert
+par un événement extrait déjà apparié. Deux vérifications d'abord : l'appariement
+glouton du banc trouve dans les soixante passes autant de paires qu'un
+appariement maximal, il ne perd donc rien par son ordre ; et aucun attendu n'est
+chevauché par deux événements extraits, puisque la vérification fond déjà les
+extraits qui se chevauchent. Le seul écart entre ce que le modèle a vu et ce que
+le banc crédite est donc la fusion.
+
+| attendus du noyau fondus, sur cinq passes | 0.1 | 0.2 | 0.3 | 0.4 | 0.5 | 0.6 |
+|---|---|---|---|---|---|---|
+| 179 (41 attendus au noyau) | 7 [5–8] | 4 [3–6] | 3 [3–7] | 2 [1–4] | 5 [2–7] | 5 [5–6] |
+| 335 (65 attendus au noyau) | 1 [0–1] | 1 [0–1] | 1 [0–1] | 0 [0–1] | 0 [0–0] | 0 [0–1] |
+
+Sur 179, la fusion pèse : en 0.6, 5 à 6 des 9 à 17 attendus du noyau manqués
+sont fondus, pas omis. Sur 335, elle ne pèse presque rien, ce qui suit la
+longueur des paragraphes : là où ils sont longs, le modèle cite deux phrases
+d'un tenant. Sur les 49 attendus fondus des cinq passes de 0.6 sur 179, 36 le
+sont par une citation à cheval sur deux phrases — l'alerte du code les signale
+déjà — et 13 par une même phrase, dont les dix de Galien. Un écart se sépare :
+0.6 fond plus d'attendus du noyau que 0.4 dans ses cinq passes, 5 à 6 contre 1
+à 4, et c'est d'abord la régression d'énumération qui se retrouve là.
+
+Faut-il créditer la fusion ? Non, et la règle reste celle du protocole, fixée
+avant les résultats. D'abord parce que le code ne distingue pas une vraie fusion
+de deux faits d'une citation qui déborde sur la phrase voisine : en 0.6,
+« Quelques constructeurs ajoutent des décantations… » emporte « Les copies
+varroniennes circulent… » dans sa citation sans en rien dire dans sa
+description. Ensuite parce que la fusion perd ce que la frise demande : les trois
+dates de Galien deviennent un événement sans date. Enfin parce que changer
+l'appariement après avoir vu ce qu'il rend, c'est choisir la mesure qui
+arrange. À titre d'ordre de grandeur seulement, sans seuil : créditer les fondus
+porterait le rappel du noyau de 0.6 sur 179 de 0,659 [0,585–0,780] à 0,780
+[0,732–0,902], toujours sous 0,85, et sur 335 de 0,908 à 0,923. Ce que le banc
+change, c'est la lecture des manques : `evenements_fondus`, `fondus` et
+`fondus_noyau` dans `banc.json`, et la mention « fondu dans un autre événement
+extrait » dans `banc.md`, séparent l'omission, qui demande une consigne ou une
+relecture, de la fusion, que l'alerte de la citation à cheval désigne déjà au
+correcteur.
+
 Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement activé,
 l'énergie de la machine complète, et la précision sur un document du corpus,
 qui demande une référence exhaustive.
@@ -1049,6 +1093,9 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    cinq passes, 0.6 rend 0,908 [0,862–0,969], seuil franchi par toute
    l'étendue, mais ses dates restent à 0,816 et sa précision n'est pas
    mesurable. Aucun document ne franchit les trois seuils ensemble.
+   L'appariement reste un contre un : une fusion compte en manque, et le banc
+   la nomme à part depuis le 8 novembre 2026 (§ 5). Sur 179, elle fait un tiers
+   des manques du noyau de 0.6 ; sur 335, presque aucun.
 5. ~~La phrase qui énonce plusieurs faits datés sans donner plus d'un
    événement.~~ ~~La transformation collective sans date.~~ Faits le 7 novembre
    2026 : consignes 0.4 puis 0.5 et son garde-fou 0.6. À cinq passes, la règle

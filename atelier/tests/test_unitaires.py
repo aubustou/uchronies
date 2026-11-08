@@ -272,6 +272,32 @@ def test_le_banc_distingue_le_rappel_du_noyau(tmp_path):
     assert (mesure["rappel"], mesure["rappel_noyau"]) == (0.5, 1.0)
 
 
+def test_le_banc_nomme_a_part_l_attendu_fondu_dans_un_autre(tmp_path):
+    """Un contre un : la fusion compte en manque, mais elle n'est pas une omission."""
+    document = tmp_path / "x.md"
+    document.write_text("# T\n\nPremier fait attendu. Second fait attendu. Troisième fait omis.\n", encoding="utf-8")
+    # Une seule citation couvre les deux premières phrases.
+    citation = "Premier fait attendu. Second fait attendu."
+    fusion = _ev("evenement_uchronique", citation, 5)
+    fusion["provenances"][0]["fin"] = 5 + len(citation)
+    resultat = {"evenements": [{**fusion, "id": "E001"}]}
+    reference = {
+        "evenements": [
+            {"citation": c, "categorie": "evenement_uchronique", "niveau": n}
+            for c, n in [
+                ("Premier fait attendu", "noyau"),
+                ("Second fait attendu", "noyau"),
+                ("Troisième fait omis", "complet"),
+            ]
+        ]
+    }
+    mesure = compare(resultat, document, reference)
+    assert mesure["rappel"] == 0.333 and mesure["rappel_noyau"] == 0.5
+    assert mesure["evenements_manques"] == ["Second fait attendu", "Troisième fait omis"]
+    assert mesure["evenements_fondus"] == ["Second fait attendu"]
+    assert (mesure["fondus"], mesure["fondus_noyau"]) == (1, 1)
+
+
 def test_le_banc_mesure_la_couverture_sans_rien_savoir_de_la_reference(tmp_path):
     """La couverture ne dépend pas de la granularité du correcteur, seulement du texte."""
     document = tmp_path / "x.md"
