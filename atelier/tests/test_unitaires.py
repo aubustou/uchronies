@@ -215,6 +215,48 @@ def test_trouve_une_reference_rangee_a_part(tmp_path):
     assert trouve_reference(document, references) == voisine
 
 
+def test_un_nom_court_rejoint_le_seul_nom_long_qu_il_termine():
+    """« Varron » est « Marcus Terentius Varron » ; « Mazaud » peut être Léonard ou Pierre."""
+
+    def ent(type_, nom, debut):
+        return {"type": type_, "nom": nom, "provenances": [{"segment": 0, "debut": debut, "fin": debut + 5}]}
+
+    entites = [
+        ent("personnage", "Marcus Terentius Varron", 0),
+        ent("personnage", "Terentius Varron", 10),
+        ent("personnage", "Varron", 20),
+        ent("personnage", "varron", 25),
+        ent("personnage", "Léonard Mazaud", 30),
+        ent("personnage", "Pierre Mazaud", 40),
+        ent("personnage", "Mazaud", 50),
+        ent("personnage", "Antoine Veyssière", 60),
+        ent("personnage", "Antoine", 70),  # un prénom seul : peut-être un autre Antoine
+        ent("lieu", "gare de Lubersac", 80),
+        ent("lieu", "Lubersac", 90),  # type non désigné : une ville n'est pas sa gare
+    ]
+    regroupees = {e["nom"]: e for e in Atelier.regroupe_entites(entites, ("personnage",))}
+    assert sorted(regroupees) == sorted(
+        ["Marcus Terentius Varron", "Léonard Mazaud", "Pierre Mazaud", "Mazaud", "Antoine Veyssière", "Antoine"]
+        + ["gare de Lubersac", "Lubersac"]
+    )
+    varron = regroupees["Marcus Terentius Varron"]
+    assert varron["alias"] == ["Terentius Varron", "Varron"]
+    assert [p["debut"] for p in varron["provenances"]] == [0, 10, 20, 25]
+    assert all(e["alias"] == [] for nom, e in regroupees.items() if nom != "Marcus Terentius Varron")
+    # Sans type désigné, seul le nom identique regroupe.
+    assert len(Atelier.regroupe_entites(entites)) == 10
+
+
+def test_un_regroupement_sur_un_type_inconnu_est_refuse(tmp_path):
+    source = (Path(__file__).resolve().parents[1] / "atelier" / "domaines" / "uchronies.toml").read_text(
+        encoding="utf-8"
+    )
+    domaine = tmp_path / "d.toml"
+    domaine.write_text(source.replace('par_nom_de_famille = ["personnage"]', 'par_nom_de_famille = ["personne"]'))
+    with pytest.raises(ValueError, match="personne"):
+        charge_domaine(str(domaine))
+
+
 def test_le_banc_distingue_le_rappel_du_noyau(tmp_path):
     """Le rappel d'ensemble dépend de la granularité du correcteur, celui du noyau non."""
     document = tmp_path / "x.md"

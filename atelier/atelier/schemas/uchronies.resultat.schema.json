@@ -188,6 +188,7 @@
           "id",
           "type",
           "nom",
+          "alias",
           "provenances"
         ],
         "properties": {
@@ -208,6 +209,12 @@
           },
           "nom": {
             "type": "string"
+          },
+          "alias": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           },
           "provenances": {
             "type": "array",

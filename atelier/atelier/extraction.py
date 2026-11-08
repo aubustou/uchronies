@@ -289,7 +289,18 @@ class Atelier:
         return retenus
 
     @staticmethod
-    def regroupe_entites(entites: list[dict]) -> list[dict]:
+    def regroupe_entites(entites: list[dict], par_nom_de_famille: tuple[str, ...] = ()) -> list[dict]:
+        """Regroupe les entités de même nom, puis les noms courts des types désignés.
+
+        Un texte nomme « Marcus Terentius Varron » puis « Varron » : deux
+        entrées d'index pour une personne. Pour les types que le domaine
+        désigne, un nom qui termine un seul nom plus long du même type y est
+        rattaché, et gardé parmi ses `alias`. S'il en termine plusieurs —
+        « Mazaud » pour Léonard et Pierre Mazaud —, il reste à part : le code ne
+        sait pas lequel le texte désigne. Un prénom seul n'est jamais rattaché,
+        « Antoine » pouvant être un autre Antoine que celui que le texte nomme
+        en entier.
+        """
         par_cle: dict[tuple[str, str], dict] = {}
         for entite in entites:
             cle = (entite["type"], entite["nom"].casefold().strip())
@@ -299,9 +310,30 @@ class Atelier:
                 par_cle[cle] = {
                     "type": entite["type"],
                     "nom": entite["nom"],
+                    "alias": [],
                     "provenances": list(entite["provenances"]),
                 }
-        resultat = sorted(par_cle.values(), key=lambda e: e["provenances"][0]["debut"])
+        # Du plus long au plus court, pour que « Terentius Varron » rejoigne
+        # « Marcus Terentius Varron » avant que « Varron » ne les compare.
+        retenues: list[dict] = []
+        for entite in sorted(par_cle.values(), key=lambda e: -len(e["nom"].split())):
+            mots = entite["nom"].casefold().split()
+            porteurs = [
+                r
+                for r in retenues
+                if entite["type"] in par_nom_de_famille
+                and r["type"] == entite["type"]
+                and len(r["nom"].split()) > len(mots)
+                and r["nom"].casefold().split()[-len(mots) :] == mots
+            ]
+            if len(porteurs) == 1:
+                porteurs[0]["alias"] = sorted({*porteurs[0]["alias"], entite["nom"], *entite["alias"]})
+                porteurs[0]["provenances"].extend(entite["provenances"])
+            else:
+                retenues.append(entite)
+        for entite in retenues:
+            entite["provenances"].sort(key=lambda p: p["debut"])
+        resultat = sorted(retenues, key=lambda e: e["provenances"][0]["debut"])
         for numero, entite in enumerate(resultat, start=1):
             entite["id"] = f"N{numero:03d}"
         return resultat
@@ -361,7 +393,7 @@ class Atelier:
                     "empreinte_consigne": hashlib.sha256(self.domaine.consigne.encode("utf-8")).hexdigest()[:16],
                 },
                 "evenements": evenements,
-                "entites": self.regroupe_entites(entites),
+                "entites": self.regroupe_entites(entites, self.domaine.par_nom_de_famille),
                 "chronologie": self.chronologie(evenements),
                 "manques": manques,
                 "rejets": rejets,

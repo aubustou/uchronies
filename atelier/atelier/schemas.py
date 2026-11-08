@@ -118,11 +118,12 @@ def schema_resultat(domaine: Domaine) -> dict:
     entite = {
         "type": "object",
         "additionalProperties": False,
-        "required": ["id", "type", "nom", "provenances"],
+        "required": ["id", "type", "nom", "alias", "provenances"],
         "properties": {
             "id": {"type": "string"},
             "type": {"enum": list(domaine.types_entite)},
             "nom": {"type": "string"},
+            "alias": {"type": "array", "items": {"type": "string"}},
             "provenances": {"type": "array", "minItems": 1, "items": provenance},
         },
     }

@@ -949,6 +949,44 @@ défaut que la citation à cheval : déterministe, visible à coup sûr — une 
 plus fine que sa formulation —, et donc à confier au code plutôt qu'à une règle
 de consigne.
 
+**Les entités en double, et celles qui ne reviennent pas (8 novembre 2026,
+issue #15).** Mesuré sur les soixante passes de 179 et de 335, sans passe neuve.
+L'index regroupait les entités par nom identique, à la casse près : un texte qui
+nomme « Marcus Terentius Varron » puis « Varron » en faisait deux personnages,
+et cela dans chacune des soixante passes — Varron et Nerva sur 179, Veyssière
+et Vanteaux sur 335. Le code rattache désormais un nom court au seul nom plus
+long qu'il termine, pour les types que le domaine désigne, et le garde parmi ses
+`alias` ; le rapport liste ces rattachements, puisque c'est une inférence et non
+une vérification. Rejoué sur les soixante passes — le type « personne » de
+0.1 compté comme personnage —, il fait exactement ces quatre rattachements, tous justes, et aucun autre. Il laisse à part ce qu'il ne peut
+pas trancher : « Mazaud », qui termine Léonard et Pierre Mazaud, et
+« Chassagnac », Auguste et Paul — le texte emploie le nom seul pour l'un puis
+pour l'autre. Il ne rattache jamais un prénom seul, et c'est voulu : dans 335,
+« Antoine » est le fils de Froidefond, pas Antoine Veyssière, et un
+rattachement par inclusion de mots les aurait confondus. Restent donc en double,
+par prudence, « Lucceius » à côté de « Lucceius Nerva » et « Étienne » à côté
+d'« Étienne Gorse ». Le rattachement est réservé aux personnages : ailleurs, le
+nom court désigne souvent autre chose, « Lubersac » n'étant pas la « gare de
+Lubersac », ni « Cumes » les *Notes de Cumes*.
+
+La question de départ de #15 — le serveur ne rend pas deux fois les mêmes
+entités — se précise à cinq passes. Le recouvrement des index entre deux passes
+d'une même condition (indice de Jaccard sur les couples type et nom, médiane des
+dix paires) est de 0,64 à 0,81 selon la consigne. Mais il dépend du type, et
+c'est là que se tient la réponse. En 0.6, les personnages reviennent presque
+tous : 21 sur 22 noms dans les cinq passes de 179, 28 sur 29 dans celles de
+335, Jaccard 0,95 et 0,97. Les lieux tiennent à moitié, 0,73 et 0,82. Les
+institutions, les États, les œuvres et les techniques ne tiennent pas : Jaccard
+de 0,29 à 0,57, et 0 à 3 noms communs aux cinq passes par type. Sept noms sur
+58 et huit sur 78 changent en outre de type d'une passe à l'autre — « Varron »
+compté comme œuvre dans 17 passes de 179. L'instabilité n'est donc pas celle du
+serveur en général, mais celle de la frontière de ce qui compte comme entité
+nommée hors des personnes. Recenser les entités à partir des seuls événements
+retenus, comme l'issue le proposait, n'y changerait rien : les noms cités par
+les événements se recouvrent d'une passe à l'autre moins bien encore : sur les
+noms seuls, Jaccard 0,68 à 0,73 contre 0,78 à 0,79 pour l'index, en 0.4 et 0.6
+sur les deux documents.
+
 Les trente passes, les six fichiers de domaine et les scripts — `serie.sh`,
 `agreger.py`, `separer.py`, `sonder.py` pour les phrases à plusieurs années —
 sont sur le Spark dans `atelier/banc/cinq-passes-335-2026-11-08/`, hors suivi
@@ -1035,3 +1073,8 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    335 ne la rouvre pas : aucune mesure n'y place 0.4 au-dessus de 0.6, et 0.6
    la dépasse en couverture et en nombre d'événements.
 6. Interface Web locale : consultation, correction et export des résultats.
+7. ~~Les entités en double (#15).~~ Fait le 8 novembre 2026 : un nom court
+   de personnage rejoint le seul nom long qu'il termine (§ 5). Reste ouverte
+   l'instabilité des institutions, États, œuvres et techniques d'une passe à
+   l'autre, qui tient à la définition de l'entité nommée dans la consigne et
+   demanderait, pour être réduite, une rédaction mesurée à cinq passes.

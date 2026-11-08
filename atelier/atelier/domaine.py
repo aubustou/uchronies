@@ -22,6 +22,10 @@ class Domaine:
     types_entite: dict[str, str]
     consigne: str
     empreinte: str
+    # Types d'entité dont un nom court se rattache au seul nom plus long qu'il
+    # termine : « Varron » à « Marcus Terentius Varron ». À réserver aux
+    # personnes, « Lubersac » n'étant pas la « gare de Lubersac ».
+    par_nom_de_famille: tuple[str, ...] = ()
 
     @property
     def description_categories(self) -> str:
@@ -42,6 +46,9 @@ def charge_domaine(nom_ou_chemin: str) -> Domaine:
     for cle in ("nom", "version", "categories_evenement", "types_entite", "consigne"):
         if cle not in donnees:
             raise ValueError(f"Domaine {chemin} : clé obligatoire absente : {cle}.")
+    inconnus = set(donnees.get("regroupement", {}).get("par_nom_de_famille", ())) - set(donnees["types_entite"])
+    if inconnus:
+        raise ValueError(f"Domaine {chemin} : regroupement sur des types inconnus : {', '.join(sorted(inconnus))}.")
     return Domaine(
         nom=donnees["nom"],
         version=donnees["version"],
@@ -53,4 +60,5 @@ def charge_domaine(nom_ou_chemin: str) -> Domaine:
         # Pour retrouver quelle consigne a produit un résultat, c'est son
         # `empreinte_consigne` qui sert.
         empreinte=hashlib.sha256(brut).hexdigest()[:16],
+        par_nom_de_famille=tuple(donnees.get("regroupement", {}).get("par_nom_de_famille", ())),
     )

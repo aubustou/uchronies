@@ -113,6 +113,15 @@ peuple = "Peuple, nation ou groupe ethnique nommé, pris comme acteur collectif.
 oeuvre = "Œuvre nommée : livre, texte savant ou littéraire, pièce, tableau, carte. Pas un traité diplomatique, qui est une institution."
 technologie = "Technique, procédé ou objet technique nommé : machine, arme, remède, matériau."
 
+# Un nom court qui termine un seul nom plus long du même type y est rattaché :
+# « Varron » à « Marcus Terentius Varron ». Réservé aux personnages, parce
+# qu'ailleurs le nom court désigne souvent autre chose — « Lubersac » n'est pas
+# la « gare de Lubersac ». Mesuré sur les soixante passes de 179 et de 335
+# (diagnostic § 5) : deux rattachements par document, tous justes, dans chacune
+# des soixante passes.
+[regroupement]
+par_nom_de_famille = ["personnage"]
+
 [consigne]
 texte = """
 Tu analyses un extrait d'un scénario d'histoire alternative (uchronie) rédigé en français.
