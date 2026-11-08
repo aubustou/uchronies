@@ -1,0 +1,11 @@
+schema_version: 1
+slug: magnus-ier-de-norvege
+nom: Magnus Ier de Norvège
+fictif: false
+qualite: Roi de Norvège de 1035 à 1047 et de Danemark de 1042 à 1047
+alias:
+- Magnus le Bon
+- Magnus
+mort: '1047'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Magnus_Ier_(roi_de_Norvège)
