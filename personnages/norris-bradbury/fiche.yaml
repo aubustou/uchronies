@@ -1,0 +1,12 @@
+schema_version: 1
+slug: norris-bradbury
+nom: Norris Bradbury
+fictif: false
+nom_de_tri: Bradbury, Norris
+qualite: Physicien américain, responsable de l’assemblage de Trinity puis directeur de Los Alamos
+naissance: '1909-05-30'
+mort: '1997-08-20'
+alias:
+  - Norris Edwin Bradbury
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Norris_Bradbury

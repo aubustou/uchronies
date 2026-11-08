@@ -1,0 +1,12 @@
+schema_version: 1
+slug: alexandre-vassilievski
+nom: Alexandre Vassilievski
+fictif: false
+nom_de_tri: Vassilievski, Alexandre
+qualite: Maréchal soviétique, commandant des forces soviétiques en Extrême-Orient en août 1945
+naissance: '1895-09-30'
+mort: '1977-12-05'
+alias:
+  - Alexandre Vassilevski
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alexandre_Vassilievski

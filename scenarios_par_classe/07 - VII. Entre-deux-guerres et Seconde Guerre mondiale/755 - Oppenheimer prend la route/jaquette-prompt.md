@@ -1,0 +1,12 @@
+# Jaquette — Oppenheimer prend la route
+
+- Création : 8 novembre 2026, avec l’outil intégré `image_gen`.
+- Fichier source : `jaquette.png`, 1024 × 1536 pixels.
+- Scène : juin 1945, Oppenheimer et Kerouac prennent la route au Nouveau-Mexique ; le laboratoire gardé s’éloigne derrière eux.
+- Direction artistique : peinture narrative, touches de brosse et grain de toile, palette froide et poussière ocre, composition lisible en vignette, sans inscription.
+
+## Prompt de génération
+
+```text
+Use case: historical-scene. Asset type: original cover illustration for the French alternate-history story « Oppenheimer prend la route ». Generate a finished portrait PNG illustration, exactly 1024 × 1536 pixels, aspect ratio 2:3. Hand-painted French historical novel cover, visible brushwork and fine canvas texture, subtle impasto, sophisticated narrative oil painting rather than a photograph or a film poster. June 1945, a lonely road outside Santa Fe, New Mexico. Foreground: an ordinary dark, slightly dusty American sedan from the late 1930s, seen at a low three-quarter angle through the open passenger-side window, its front pointing down the road away from the viewer. The very slender 41-year-old Robert Oppenheimer sits in the passenger seat in a rumpled grey civilian suit and plain fedora, narrow angular face in thoughtful profile, looking out at the road ahead. The young, 23-year-old Jack Kerouac sits at the wheel, dark wavy hair, plain rolled-sleeve shirt, relaxed and intent on driving. Exactly these two people in the car. Their car is leaving along a winding empty road through the New Mexico mesas, no traffic. A small closed research compound with a plain fence and an unoccupied guard tower recedes far away in the upper background, suggesting the institution left behind. The contrast is between the quiet, almost carefree departure and the troubling emptiness of the guarded compound. Strong single composition, not a montage: car and two silhouettes form the readable focal subject at thumbnail size; the narrow road carries the eye upward toward distant mesas and a large cool cloudy sky. Motivated natural light from a break in cloud, restrained cool slate-blue and sage palette, one warm ochre accent in the road dust. Period-correct modest civilian clothes and car interior, serious human scale, no modern objects. No atomic explosion, no mushroom cloud, no weapon diagrams, no flags, no dramatic battle, no roadside signs. No title, no letters, no numbers, no text, no logos, no signature, no watermark, no brand marks, no frame.
+```

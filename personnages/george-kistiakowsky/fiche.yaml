@@ -1,0 +1,12 @@
+schema_version: 1
+slug: george-kistiakowsky
+nom: George Kistiakowsky
+fictif: false
+nom_de_tri: Kistiakowsky, George
+qualite: Physico-chimiste américain, responsable des explosifs de l’implosion à Los Alamos
+naissance: '1900-12-01'
+mort: '1982-12-07'
+alias:
+  - George Bogdan Kistiakowsky
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/George_Kistiakowsky
