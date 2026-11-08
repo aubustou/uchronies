@@ -5,4 +5,6 @@
 - [Assemblée nationale, « Second Empire »](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/second-empire) — libéralisation du régime, droit d’interpellation, initiative législative partagée et responsabilité des ministres devant le Corps législatif.
 - [Fondation Napoléon, « Dernier éclat d’Empire : le plébiscite du 8 mai 1870 »](https://www.napoleon.org/histoire-des-2-empires/articles/dernier-eclat-dempire-le-plebiscite-du-8-mai-1870/) — contexte de l’Empire libéral, du plébiscite et de la succession dynastique.
 
-La réforme renforcée, le déroulement alternatif de la guerre, la paix de 1871 et la survie dynastique sont fictionnels. Les sources ne justifient ni une victoire française assurée ni l’effacement des conflits sociaux et coloniaux.
+Ces repères décrivent notre histoire, dans laquelle Sadowa précède la loi Niel. Dans le cycle « L’origine du mal », l’Allemagne constitutionnelle est déjà unifiée depuis 1849 : sa puissance remplace Sadowa comme contexte de la réforme française.
+
+La réforme renforcée, la crise franco-allemande autour de 1870, sa résolution par une paix négociée et la survie dynastique sont fictionnelles. Elles ne reproduisent pas la guerre franco-prussienne historique. Les sources ne justifient ni une victoire française assurée ni l’effacement des conflits sociaux et coloniaux.

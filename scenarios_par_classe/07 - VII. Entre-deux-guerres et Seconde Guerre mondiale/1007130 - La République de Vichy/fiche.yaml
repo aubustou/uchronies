@@ -1,0 +1,204 @@
+schema_version: 2
+numero: '1007130'
+slug: la-republique-de-vichy
+titre: La République de Vichy
+resume: >-
+  Du 29 juin 1919 au 29 janvier 1933, la République née à Vichy tente de
+  reconstruire la France vaincue. La stabilisation reste fragile face au mythe
+  nationaliste de la trahison. L’Allemagne victorieuse devient républicaine
+  en 1924 ; la crise de 1929 précipite la poussée nationale-socialiste française.
+date_divergence: '1919-06-29'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 29 juin 1919, la France entre dans l’après-guerre sous un régime républicain
+  provisoire. Napoléon IV, fils de Napoléon III, a abdiqué à la fin de 1918
+  après la défaite de l’Empire français face à l’Allemagne constitutionnelle,
+  unifiée depuis 1849. La France, qui avait attaqué l’Allemagne à travers
+  la Belgique en août 1914, vient de signer un traité de paix lui imposant
+  réparations, limitations militaires et cessions territoriales.
+
+  La chute de l’Empire laisse un pays épuisé, endetté et profondément divisé.
+  Pour éviter les violences politiques parisiennes, une assemblée constituante
+  est réunie à Vichy, ville thermale développée sous Napoléon III. La Constitution
+  adoptée en 1919 fonde une république parlementaire, dotée d’un président aux
+  pouvoirs importants et de dispositions exceptionnelles destinées à protéger
+  l’État en période de crise.
+
+  La nouvelle République française, rapidement surnommée « République de
+  Vichy », hérite des institutions administratives de l’Empire, de ses réseaux
+  économiques, d’une armée vaincue et des obligations du traité de paix.
+  Les gouvernements tentent de stabiliser la monnaie, de reconstruire l’industrie
+  et d’intégrer les anciens combattants à la société civile.
+
+  Mais la défaite nourrit une contestation permanente. Des mouvements
+  nationalistes issus du boulangisme, des milieux antisémites héritiers de
+  Drumont et des réseaux d’anciens combattants accusent les parlementaires,
+  les socialistes et les minorités d’avoir trahi la nation. Ils présentent
+  mensongèrement la République comme responsable d’une guerre qu’elle n’a
+  ni déclenchée ni dirigée.
+
+  En Allemagne, la victoire de 1918 ne suffit pas à préserver durablement
+  la monarchie constitutionnelle. Les conflits entre la Couronne, le Parlement
+  et les États fédérés au sujet de l’armée, des finances et du contrôle
+  gouvernemental débouchent en 1924 sur l’abdication de l’empereur et
+  l’établissement d’une république fédérale. Celle-ci conserve une puissante
+  industrie et une forte tradition parlementaire, mais ses institutions
+  centrales restent limitées par les autonomies régionales et les compromis
+  constitutionnels.
+
+  En 1929, la crise économique mondiale atteint brutalement les deux pays.
+  En France, chômage, faillites, déflation, agitation sociale et instabilité
+  gouvernementale accélèrent la progression d’un mouvement national-socialiste
+  réunissant nationalisme revanchard, antisémitisme racial, anticommunisme,
+  mobilisation populaire et rejet du parlementarisme.
+
+  Le scénario s’achève le 29 janvier 1933. La République de Vichy est encore
+  constitutionnellement en place, mais ses dirigeants conservateurs envisagent
+  de confier le gouvernement au chef du mouvement national-socialiste,
+  persuadés de pouvoir l’encadrer et de rétablir ainsi l’autorité de l’État.
+notes_conception: |-
+  ## Continuité et période
+
+  Cinquième épisode du cycle « L’origine du mal », du 29 juin 1919 au
+  29 janvier 1933. Il reprend « La Grande Guerre française », achevé par
+  le traité du 28 juin 1919. La divergence initiale est l’unification
+  constitutionnelle allemande de 1849 ; la France impériale a survécu
+  à une crise négociée autour de 1870, sans perdre l’Alsace-Moselle.
+  Sa défaite de 1918 provoque l’abdication de Napoléon IV ; le traité de 1919
+  cède notamment l’Alsace-Moselle à l’Allemagne comme conquête nouvelle.
+  Le 29 juin 1919 ouvre cet épisode dans la même continuité.
+
+  ## La naissance de la République de Vichy
+
+  Reconstituer la transition institutionnelle après l’abdication de Napoléon IV
+  en 1918. La République ne doit pas surgir spontanément : déterminer le rôle
+  du gouvernement provisoire, des chambres impériales, de l’armée, des
+  républicains, des socialistes et des anciens bonapartistes.
+
+  Expliquer pourquoi Vichy accueille la Constituante. La ville possède des
+  infrastructures hôtelières et administratives développées sous Napoléon III
+  et se trouve à l’écart des troubles parisiens. Paris peut retrouver les
+  institutions gouvernementales après la stabilisation du régime, tandis
+  que le nom de Vichy demeure associé à la Constitution.
+
+  ## Une Constitution vulnérable à ses propres garanties
+
+  Élaborer les institutions de 1919 en conciliant parlementarisme, suffrage,
+  présidence républicaine et volonté de préserver l’efficacité administrative
+  de l’ancien Empire.
+
+  Préciser le mode de désignation du président, ses pouvoirs de dissolution
+  et d’urgence, les rapports entre les chambres et les gouvernements et
+  le contrôle constitutionnel éventuel.
+
+  Les pouvoirs d’exception devront pouvoir être détournés en 1933, sans que
+  leur détournement soit présenté comme inévitable dès 1919.
+
+  ## Le poids de la défaite
+
+  Étudier la dette publique, les réparations, la perte des territoires
+  frontaliers, la reconstruction des infrastructures, les pensions des
+  anciens combattants, les restrictions militaires et les relations avec
+  l’Allemagne victorieuse.
+
+  Faire apparaître les conséquences sociales : invalides de guerre, veuves,
+  orphelins, reconversion industrielle, mouvements ouvriers, déclassement des
+  classes moyennes et traumatismes familiaux.
+
+  Les gouvernements républicains doivent connaître de véritables réussites
+  et des périodes de stabilisation. Ne pas présenter les quatorze années
+  de la République comme une crise ininterrompue.
+
+  ## Le mythe de la trahison
+
+  Montrer comment des mouvements nationalistes attribuent la défaite à une
+  prétendue trahison intérieure malgré la responsabilité de l’Empire dans
+  le déclenchement et la conduite de la guerre.
+
+  Les accusations antisémites demeurent des constructions conspirationnistes.
+  Examiner leur diffusion par la presse, les associations d’anciens combattants,
+  les organisations politiques et les réseaux de propagande.
+
+  Les héritiers du boulangisme, les bonapartistes, les monarchistes, les
+  nationalistes révolutionnaires et les antisémites ne forment pas immédiatement
+  un camp homogène. Leur fusion politique doit être progressive et conflictuelle.
+
+  ## Le développement du national-socialisme français
+
+  Construire un mouvement authentiquement français, sans importer mécaniquement
+  les structures, les noms et les symboles du NSDAP allemand.
+
+  Étudier ses origines sociales, ses réseaux militants, ses organisations
+  paramilitaires, ses finances, sa presse, ses rivalités internes et ses
+  relations avec les industriels, les militaires et les conservateurs.
+
+  Le mouvement doit pouvoir recruter dans les classes moyennes, les anciens
+  combattants et certains milieux ouvriers, sans supposer une adhésion uniforme
+  de ces groupes.
+
+  La personnalité de son futur dirigeant reste à définir dans l’épisode de
+  1933. Ne pas transformer automatiquement Jacques Doriot ou une autre
+  personnalité historique en équivalent français d’Hitler. Coordonner avec
+  « Le troisième empire français » le parcours antérieur du dirigeant retenu pour éviter
+  deux biographies incompatibles.
+
+  ## L’Allemagne victorieuse devient républicaine
+
+  Construire la transition allemande sans invoquer la défaite militaire,
+  puisqu’elle a gagné la guerre de 1914-1918. Explorer une crise constitutionnelle
+  prolongée entre l’empereur, le Reichstag et les États fédérés, notamment sur
+  les pouvoirs militaires, les dépenses de guerre et la responsabilité ministérielle.
+
+  L’abdication de 1924 constitue une solution politique au blocage institutionnel.
+  Détailler les compromis qui permettent une transition républicaine sans
+  effondrement militaire. Ce raccord institutionnel exige une démonstration
+  particulièrement solide avant de servir de socle aux épisodes de 1933 et 1939.
+
+  La République allemande conserve les forces économiques et scientifiques
+  du pays, mais les autonomies fédérales limitent certaines capacités d’action
+  de l’État central. Sa faiblesse future ne doit pas être artificiellement
+  déduite de la seule existence du parlementarisme.
+
+  ## La crise de 1929
+
+  Faire de la Grande Dépression une rupture décisive après une période de
+  reconstruction partielle. Étudier les banques, l’endettement privé, la monnaie,
+  le chômage, les entreprises, les finances publiques et les tensions sociales.
+
+  Comparer les réponses françaises et allemandes, sans reproduire automatiquement
+  les politiques économiques des gouvernements de Weimar dans notre histoire.
+
+  ## Limite chronologique impérative
+
+  Arrêter le scénario au 29 janvier 1933. La nomination du chef national-socialiste
+  et la destruction des institutions républicaines appartiennent au scénario
+  suivant. Ne pas présupposer que la prise du pouvoir conduit automatiquement
+  à la guerre ou au génocide.
+
+  Le raccord avec « Le troisième empire français », ouvert le 30 janvier 1933, est une
+  convention proposée, non une nécessité historique. Une adaptation lors du
+  développement doit être répercutée sur les deux fiches et le cycle, en
+  conservant une borne de fin et une borne de début explicites.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - politique
+    - institutionnelle
+    - sociale
+    - economique
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
