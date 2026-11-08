@@ -949,6 +949,19 @@ défaut que la citation à cheval : déterministe, visible à coup sûr — une 
 plus fine que sa formulation —, et donc à confier au code plutôt qu'à une règle
 de consigne.
 
+Il l'est désormais. `precision_attestee` lit, dans la formulation de la date et
+dans la citation, la précision la plus fine qu'elles écrivent : un mois par son
+nom ou par `aaaa-mm` et `jj/mm`, un jour par son nombre devant le nom du mois
+— « 1er » compris — ou par une écriture numérique. Une date plus fine est
+ramenée à ce qui est écrit, avec une alerte qui donne l'ancienne valeur, et le
+rapport en donne le total. Rejouée sans serveur sur les résultats des deux
+séries, la vérification réduit 45 des 454 dates au mois ou au jour de 335, et
+aucune des 1 332 de 179, qui n'en porte pas. Ce sont les 42 cas comptés plus
+haut, plus trois « Au soir » datés `1600-11-17` : le jour vient de la phrase
+précédente, et une date relative reste nulle selon les règles des références,
+si bien que l'année laissée est encore plus que ce que le texte de la phrase
+écrit. Aucune date dont le texte écrit le mois ou le jour n'est touchée.
+
 Les trente passes, les six fichiers de domaine et les scripts — `serie.sh`,
 `agreger.py`, `separer.py`, `sonder.py` pour les phrases à plusieurs années —
 sont sur le Spark dans `atelier/banc/cinq-passes-335-2026-11-08/`, hors suivi
@@ -1000,9 +1013,9 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    séparent rien, et 0.6 dépasse 0.4 en couverture et en nombre d'événements
    sans qu'aucune mesure la place en dessous (§ 5). Restent, chacun demandant
    ses cinq passes : le raisonnement désactivé, moyen et complet, et la
-   température 0 contre 1. Et, pour le code : la date plus fine que sa
-   formulation (« 1761 à 1774 » rendu `1761-12-31`), 42 événements sur 2 725
-   dans la série de 335, que `date_attestee` laisse passer.
+   température 0 contre 1. ~~La date plus fine que sa formulation~~
+   (« 1761 à 1774 » rendu `1761-12-31`) : ramenée par le code à la précision
+   écrite le 8 novembre 2026, avec une alerte (§ 5).
 4. Constituer les dix références corrigées à la main (voir `PROTOCOLE.md`).
    Deux existent : `references/179-varron.reference.json`, exhaustive, et
    `references/335-henri-iv.reference.json`, limitée à son noyau. Les seuils de

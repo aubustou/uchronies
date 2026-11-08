@@ -157,6 +157,52 @@ def date_attestee(date: dict, texte: str) -> bool:
     return re.search(rf"\b{abs(annee(iso))}\b", texte) is not None
 
 
+MOIS = tuple("janvier fevrier mars avril mai juin juillet aout septembre octobre novembre decembre".split())
+
+
+def _sans_accents(texte: str) -> str:
+    decompose = unicodedata.normalize("NFD", texte.lower())
+    return "".join(c for c in decompose if not unicodedata.combining(c))
+
+
+def precision_attestee(iso: str, formulations: list[str]) -> str:
+    """Précision la plus fine que les formulations écrivent pour cette date.
+
+    `date_attestee` ne vérifie que l'année : un mois ou un jour ajouté par le
+    modèle passerait sans elle. « 1761 à 1774 » rendu `1761-12-31`, « 1693-1694 »
+    rendu `1693-10` (diagnostic § 5). Le mois est attesté par son nom, ou par
+    l'écriture `aaaa-mm` ou `jj/mm` ; le jour par son nombre devant le nom du
+    mois (« 1er » pour le premier), ou par l'écriture `jj/mm` ou `aaaa-mm-jj`.
+    """
+    precision = precision_de(iso)
+    if precision == "annee":
+        return "annee"
+    morceaux = iso.lstrip("-").split("-")
+    an, mois = morceaux[0].lstrip("0") or "0", int(morceaux[1])
+    nom = MOIS[mois - 1] if 1 <= mois <= 12 else None
+    textes = [_sans_accents(f) for f in formulations if f]
+    numerique = rf"(?<!\d)(?:0?{mois}/0*{an}|0*{an}-0?{mois})(?!\d)"
+    if nom is None or not any(re.search(rf"\b{nom}\b", t) or re.search(numerique, t) for t in textes):
+        return "annee"
+    if precision == "mois":
+        return "mois"
+    jour = int(morceaux[2])
+    premier = r"1er|1" if jour == 1 else str(jour)
+    du_jour = (
+        rf"(?<!\d)0?(?:{premier})\s+{nom}\b",
+        rf"(?<!\d)0?{jour}/0?{mois}(?!\d)",
+        rf"(?<!\d)0*{an}-0?{mois}-0?{jour}(?!\d)",
+    )
+    return "jour" if any(re.search(m, t) for m in du_jour for t in textes) else "mois"
+
+
+def tronque(iso: str, precision: str) -> str:
+    """La date ISO ramenée à la précision donnée : `1761-12-31` → `1761`."""
+    signe = "-" if iso.startswith("-") else ""
+    morceaux = iso.lstrip("-").split("-")
+    return signe + "-".join(morceaux[: ("annee", "mois", "jour").index(precision) + 1])
+
+
 def cle_tri(iso: str) -> tuple[int, int, int]:
     morceaux = iso.lstrip("-").split("-")
     mois = int(morceaux[1]) if len(morceaux) > 1 else 0

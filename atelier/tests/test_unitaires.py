@@ -21,6 +21,7 @@ from atelier.verification import (
     coupures_de_phrase,
     date_attestee,
     localise,
+    precision_attestee,
     precision_de,
 )
 
@@ -164,6 +165,52 @@ def test_dates_attestees_et_precision():
     assert not date_attestee({"texte": None, "iso": "1795", "precision": "annee"}, segment)
     assert date_attestee({"texte": None, "iso": None, "precision": "inconnue"}, segment)
     assert [precision_de(d) for d in ("1792", "1792-09", "1792-09-20", "-0052")] == ["annee", "mois", "jour", "annee"]
+
+
+def test_precision_attestee_ne_garde_que_ce_que_le_texte_ecrit():
+    """Un mois ou un jour ajouté par le modèle passe `date_attestee` (diagnostic § 5)."""
+    # Les cas mesurés sur 335 : une période ou une paire d'années, rendue au jour ou au mois.
+    assert precision_attestee("1761-12-31", ["1761 à 1774", "Turgot exerce l'intendance de 1761 à 1774."]) == "annee"
+    assert precision_attestee("1693-10", ["1693-1694", "Les crises de 1693-1694 et de 1709."]) == "annee"
+    assert precision_attestee("1761-10", [None, "À l'automne 1761, la foire reprend."]) == "annee"
+    # Ce que le texte écrit, il le garde, accents et « 1er » compris.
+    assert precision_attestee("1914-07-31", ["le 31 juillet 1914", "x"]) == "jour"
+    assert precision_attestee("1599-11-17", ["le 17 novembre", "x"]) == "jour"
+    assert precision_attestee("1792-09", [None, "En septembre 1792, l'armée recule."]) == "mois"
+    assert precision_attestee("1882-08", ["août 1882", "x"]) == "mois"
+    assert precision_attestee("1600-02-01", ["le 1er février 1600", "x"]) == "jour"
+    assert precision_attestee("1890-03-12", ["12/03/1890", "x"]) == "jour"
+    assert precision_attestee("1792", [None, "x"]) == "annee"
+    # Le mois écrit sans le jour : on garde le mois, on retire le jour.
+    assert precision_attestee("1792-09-20", ["septembre 1792", "x"]) == "mois"
+    # Un autre mois que celui de la date n'atteste rien.
+    assert precision_attestee("1792-10", ["septembre 1792", "x"]) == "annee"
+
+
+def test_une_date_plus_fine_que_le_texte_est_ramenee_a_l_annee(tmp_path):
+    phrase = "Turgot exerce réellement l'intendance de Limoges de 1761 à 1774."
+    config = Config(dossier_travail=tmp_path)
+    atelier = Atelier(config, charge_domaine("uchronies"), Client(config.modele), Journal(tmp_path / "journal.jsonl"))
+    segment = Segment(index=0, debut=0, fin=len(phrase), texte=phrase, titre="III. Ancien Régime")
+    proposition = {
+        "evenements": [
+            {
+                "citation": phrase,
+                "categorie": "evenement_historique",
+                "description": "Turgot intendant de Limoges.",
+                "date": {"texte": "1761 à 1774", "iso": "1761-12-31", "precision": "jour"},
+                "entites": [],
+                "incertitude": None,
+            }
+        ],
+        "entites": [],
+        "manques": [],
+    }
+    mesures = Mesures()
+    evenements, _, _ = atelier.verifie_segment(segment, proposition, mesures, [])
+    assert evenements[0]["date"] == {"texte": "1761 à 1774", "iso": "1761", "precision": "annee"}
+    assert mesures.precisions_reduites == 1
+    assert any("précision réduite : 1761-12-31 → 1761" in a for a in evenements[0]["alertes"])
 
 
 def test_schema_extraction_refuse_categorie_inconnue_et_champ_en_trop(domaine):

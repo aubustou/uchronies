@@ -35,8 +35,10 @@ from atelier.verification import (
     coupures_de_phrase,
     date_attestee,
     localise,
+    precision_attestee,
     precision_de,
     similarite,
+    tronque,
 )
 
 SEUIL_DOUBLON = 0.5
@@ -58,6 +60,7 @@ class Mesures:
     entites_proposees: int = 0
     entites_rejetees: int = 0
     dates_retirees: int = 0
+    precisions_reduites: int = 0
     citations_a_cheval: int = 0
     dates_ecrasees: int = 0
     doublons_fusionnes: int = 0
@@ -198,6 +201,16 @@ class Atelier:
                 alertes.append(f"date retirée : {date['iso']} n'est pas attestée par le segment")
                 date = {"texte": date["texte"], "iso": None, "precision": "inconnue"}
             if date["iso"]:
+                # Une date plus fine que ce que le texte écrit : le mois ou le
+                # jour en trop est retiré, comme une date non attestée l'est.
+                ecrite = precision_attestee(date["iso"], [date["texte"], evenement["citation"]])
+                if ecrite != precision_de(date["iso"]):
+                    mesures.precisions_reduites += 1
+                    reduite = tronque(date["iso"], ecrite)
+                    alertes.append(
+                        f"précision réduite : {date['iso']} → {reduite}, le texte ne l'écrit pas plus finement"
+                    )
+                    date["iso"] = reduite
                 attendue = precision_de(date["iso"])
                 if date["precision"] != attendue:
                     alertes.append(f"précision corrigée : {date['precision']} → {attendue}")
