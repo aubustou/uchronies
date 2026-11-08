@@ -51,8 +51,8 @@ notes_conception: |-
   Arche, elle contraste avec les tours de bureaux entretenues ou partiellement
   vides qui l’entourent.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: XVI
