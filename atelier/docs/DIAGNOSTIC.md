@@ -846,8 +846,8 @@ deux mesures qui fondaient le choix ne séparent pas 0.4 de 0.6 : le rappel du
 noyau, 0,585 [0,561–0,659] contre 0,659 [0,585–0,780], et les dates, 0,833
 [0,773–0,933] contre 0,783 [0,700–0,833], se recouvrent dans les deux sens. Une
 troisième mesure, elle, les sépare, et au bénéfice de 0.6 : le rappel d'ensemble,
-0,394 [0,362–0,426] contre 0,489 [0,457–0,564], seule paire séparée des quinze
-qui oppose ces deux conditions. C'est l'effet du changement d'état collectif, qui
+0,394 [0,362–0,426] contre 0,489 [0,457–0,564] — la seule des sept mesures du
+banc qui sépare cette paire. C'est l'effet du changement d'état collectif, qui
 tient donc aussi face à 0.4. Ce que 0.4 a pour elle est le découpage de la phrase
 à trois années, cinq passes sur cinq contre zéro, et aucune autre séparation. Le
 critère de `PROTOCOLE.md` ne commande pas d'abandonner le seul écart démontré
