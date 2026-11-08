@@ -3,16 +3,21 @@
 #
 # pre-commit ne sait pas installer ce dépôt lui-même : pour un hook `local`, le
 # `.` d'`additional_dependencies` désigne le paquet fictif de son cache, pas le
-# projet. La commande vient donc de l'installation de développement que le
-# README demande avant `pre-commit install`. Sans elle, le hook échouait sur un
-# « Executable `uchronies-verifier` not found » qui ne disait pas quoi faire —
-# dans un worktree neuf ou chez un agent, c'est l'échec le plus probable.
+# projet. L'enveloppe prépare donc l'installation de développement dans le
+# .venv du dépôt, y compris dans un clone ou un worktree neuf.
 set -euo pipefail
 
-if ! command -v uchronies-verifier > /dev/null 2>&1; then
-    echo "uchronies-verifier est introuvable dans le PATH." 1>&2
-    echo "Installe le dépôt avant de commiter : python -m pip install -e \".[dev]\"" 1>&2
-    exit 1
+racine_depot="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+venv="${racine_depot}/.venv"
+
+if [[ ! -d "$venv" ]]; then
+    python3 -m venv "$venv"
+fi
+
+source "$venv/bin/activate"
+
+if [[ ! -x "$venv/bin/uchronies-verifier" ]]; then
+    python -m pip install -e "${racine_depot}[dev]"
 fi
 
 exec uchronies-verifier "$@"

@@ -76,8 +76,8 @@ notes_conception: |-
   Oppenheimer découvre dans un journal la carte des zones d’occupation japonaises. Il n’a pas « perdu le Japon ». Il comprend simplement qu’entre son départ et ce rectangle imprimé dans le journal existe désormais une chaîne de causalité qu’il ne pourra plus jamais entièrement démonter.
 
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
