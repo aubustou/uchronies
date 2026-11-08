@@ -841,6 +841,16 @@ franchit en outre une frontière de phrase. Le code ne récupère pas les trois
 événements perdus — il ne peut pas les inventer — mais ils ne disparaissent plus
 en silence.
 
+**L'arbitrage est tranché, et le domaine reste en 0.6** (8 novembre 2026). Sur
+179, ni le rappel du noyau ni les dates ne séparent 0.4 de 0.6 : les étendues se
+recouvrent dans les deux sens, et la seule différence établie entre ces deux
+conditions est le découpage de la phrase à trois années, cinq passes sur cinq
+contre zéro. Le critère de `PROTOCOLE.md` ne commande donc pas de rendre le
+changement d'état collectif, dont l'effet est lui séparé, pour un découpage qui
+ne s'accompagne d'aucun gain démontré ailleurs. La perte, elle, ne se fait plus
+en silence. Si les cinq passes sur 335 séparent les deux conditions, la question
+se rouvre là.
+
 Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement activé,
 l'énergie de la machine complète, et la précision sur un document du corpus,
 qui demande une référence exhaustive.
@@ -907,7 +917,9 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    une phrase de frontière, le paragraphe déplacé — et aucune ne le retrouve
    (§ 5). Le conflit est de fond, pas de place, donc le défaut est passé au
    code : une citation qui donne plusieurs années pour un événement sans date
-   reçoit une alerte. Ce qui reste ouvert n'est plus une rédaction à trouver,
-   mais un arbitrage à trancher entre les dates fiables de 0.4 et le rappel du
-   noyau de 0.6, que ces mesures ne séparent pas.
+   reçoit une alerte. L'arbitrage entre les dates fiables de 0.4 et le rappel du
+   noyau de 0.6 a été tranché le 8 novembre 2026 en faveur de 0.6 : aucune des
+   deux mesures ne sépare ces deux conditions, donc rien ne commande de revenir
+   en arrière, et la perte qui subsiste est désormais signalée. La série sur 335
+   peut rouvrir la question, si elle les sépare dans un sens ou dans l'autre.
 6. Interface Web locale : consultation, correction et export des résultats.
