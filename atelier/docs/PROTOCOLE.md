@@ -141,7 +141,7 @@ les étendues se recouvrent se publie comme tel, sans conclusion.
   l'accord humain de moins de 5 points. Le seuil porte sur la médiane des cinq
   passes, et l'étendue se publie à côté : une condition dont les passes
   encadrent le seuil n'est pas déclarée suffisante.
-- **Où l'on en est au 7 novembre 2026, au soir.** Sur 179, le seul scénario qui
+- **Où l'on en est au 8 novembre 2026.** Sur 179, le seul scénario qui
   ait une référence exhaustive, la série des six consignes a été refaite à cinq
   passes chacune (diagnostic § 5). La meilleure médiane de rappel du noyau est
   **0,659** [0,585–0,780], au domaine 0.6, pour un seuil de 0,85 : il n'est
@@ -149,8 +149,10 @@ les étendues se recouvrent se publie comme tel, sans conclusion.
   était celui de deux passes, au-dessus de la médiane des cinq. La précision
   médiane y est 0,868 et les dates 0,783, donc les trois seuils restent
   inatteints sur ce document. Sur 335, dont la référence ne relève que le
-  noyau, deux passes donnaient 0,92 de rappel du noyau : elles situent, elles
-  ne concluent pas, et les cinq passes y restent à faire. Les seuils ne sont
+  noyau, la même série à cinq passes donne au domaine 0.6 un rappel du noyau
+  de **0,908** [0,862–0,969] : le seuil est franchi par la médiane et par
+  toute l'étendue, mais les dates y sont à 0,816 et la précision n'y est pas
+  mesurable. Les seuils ne sont
   pas abaissés pour autant, et l'hypothèse n'est confirmée nulle part : les
   trois doivent être atteints ensemble sur un même document.
 - **Gain de productivité** : temps humain total avec l'atelier (relecture et

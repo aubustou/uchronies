@@ -18,14 +18,14 @@ Principe directeur : **le modèle propose, le code vérifie**. Une citation
 introuvable fait rejeter l'élément ; une date absente du texte est retirée ; une
 entité non nommée est retirée ; aucune relation causale n'est extraite.
 
-## État réel (6 novembre 2026)
+## État réel (8 novembre 2026)
 
 | Élément | État |
 |---|---|
 | Segmentation, positions, validation de schéma, vérification des citations et des dates, doublons, chronologie, rapport, journal, reprise | **Testé** (16 tests) ; segmentation vérifiée sur les 250 scénarios du corpus |
 | Client OpenAI, nouvelles tentatives, garde-fou de souveraineté | **Testé** contre un vrai serveur HTTP local factice |
 | Lecture PDF (texte) | **Testé** sur un PDF minimal ; PDF image non pris en charge (OCR ou vision à venir) |
-| Nemotron sur DGX Spark, sortie structurée vLLM, débit, énergie | **Mesuré les 6 et 7 novembre 2026** sur le Spark : sonde complète, extraction de la démonstration, banc. Rappel 0,75 et précision 1,0 face à la référence de démonstration ; sur 179, dont la référence corrigée à la main est exhaustive, les six consignes du domaine ont été mesurées à cinq passes chacune, et la meilleure médiane de rappel du noyau est 0,659 [0,585–0,780] pour un seuil de 0,85, avec 0,868 de précision, 0,907 de catégories et 0,783 de dates. Sur 335, deux passes donnaient 0,92 de rappel du noyau et restent à refaire à cinq. Trois rédactions censées corriger le découpage des énumérations ont été mesurées et aucune n'est retenue ; le défaut est signalé par le code. Voir `docs/DIAGNOSTIC.md` § 5 |
+| Nemotron sur DGX Spark, sortie structurée vLLM, débit, énergie | **Mesuré du 6 au 8 novembre 2026** sur le Spark : sonde complète, extraction de la démonstration, banc. Rappel 0,75 et précision 1,0 face à la référence de démonstration ; sur 179, dont la référence corrigée à la main est exhaustive, les six consignes du domaine ont été mesurées à cinq passes chacune, et la meilleure médiane de rappel du noyau est 0,659 [0,585–0,780] pour un seuil de 0,85, avec 0,868 de précision, 0,907 de catégories et 0,783 de dates. Sur 335, à cinq passes, 0.6 rend 0,908 [0,862–0,969] de rappel du noyau, seuil franchi, mais 0,816 de dates, et la précision n'y est pas mesurable. Trois rédactions censées corriger le découpage des énumérations ont été mesurées et aucune n'est retenue ; le défaut est signalé par le code. Voir `docs/DIAGNOSTIC.md` § 5 |
 | Mémoire GPU | **Illisible sur GB10** : `nvidia-smi` répond « Not Supported ». La puissance, elle, se lit |
 | Images, coordinateur multi-agents, interface Web | **Pas encore construits** |
 

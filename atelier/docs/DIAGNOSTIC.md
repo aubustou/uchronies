@@ -855,6 +855,105 @@ entre les deux pour un défaut que le code sait désormais signaler. La perte, e
 ne se fait plus en silence. Si les cinq passes sur 335 les séparent autrement, la
 question se rouvre là.
 
+**La même série sur 335 (8 novembre 2026).** Les six consignes 0.1 à 0.6, cinq
+passes chacune sur « 335 - Henri IV accorde le vendredi », entrelacées par tour :
+trente passes, deux heures trente-trois de machine. Le code est celui de
+`0ece1df6`, les six fichiers de domaine ceux de la série de 179, et la
+configuration a été relue dans les trente `resultat.json` : une seule,
+identique à celle de 179 — décodage guidé, température 0, graine 0, raisonnement
+désactivé —, et une seule empreinte de consigne par condition, la même que sur
+179. La référence de 335 ne relevant que son noyau, le rappel d'ensemble et la
+précision valent `null` : quatre mesures restent, plus le nombre d'événements.
+
+| consigne | extraits | noyau | catégories | dates | couverture | manques constants |
+|---|---|---|---|---|---|---|
+| 0.1 provisoire | 113 [103–125] | 0,892 [0,846–0,923] | 0,707 [0,667–0,727] | 0,864 [0,833–0,886] | 0,394 [0,355–0,446] | 1 |
+| 0.2 glossaire | 64 [59–69] | 0,738 [0,708–0,831] | 0,833 [0,826–0,870] | 0,881 [0,846–0,925] | 0,220 [0,199–0,237] | 8 |
+| 0.3 fait réel après | 64 [61–73] | 0,769 [0,723–0,800] | 0,808 [0,784–0,840] | 0,872 [0,829–0,925] | 0,233 [0,209–0,251] | 7 |
+| 0.4 énumération | 77 [70–98] | 0,815 [0,785–0,892] | 0,830 [0,784–0,897] | 0,833 [0,818–0,902] | 0,261 [0,230–0,321] | 7 |
+| 0.5 changement d'état | 109 [96–114] | 0,877 [0,846–0,923] | 0,855 [0,818–0,879] | 0,841 [0,809–0,907] | 0,345 [0,317–0,362] | 3 |
+| 0.6 garde-fou de date | 114 [99–132] | 0,908 [0,862–0,969] | 0,875 [0,873–0,900] | 0,816 [0,795–0,870] | 0,362 [0,341–0,401] | 1 |
+
+« Manques constants » compte les 65 faits du noyau qu'aucune des cinq passes ne
+trouve, avec la réserve déjà dite : il favorise les conditions dispersées.
+
+Le critère de séparation complète, sur les quinze paires :
+
+| mesure | paires séparées | lesquelles |
+|---|---|---|
+| événements extraits | 9 | 0.1 > 0.2, 0.3 et 0.4 ; 0.4 > 0.2 ; 0.5 > 0.2 et 0.3 ; 0.6 > 0.2, 0.3 et **0.4** |
+| couverture | 8 | 0.1 > 0.2, 0.3 et 0.4 ; 0.5 > 0.2 et 0.3 ; 0.6 > 0.2, 0.3 et **0.4** |
+| catégories | 7 | 0.2, 0.3, 0.4, 0.5 et 0.6 > 0.1 ; 0.6 > 0.2 et 0.3 |
+| rappel du noyau | 6 | 0.1, 0.5 et 0.6 > 0.2 et 0.3 |
+| dates | 0 | — |
+| rappel d'ensemble, précision | — | non mesurables, la référence n'est pas exhaustive |
+
+**Ce qui se retrouve sur 335.** Le glossaire est encore un arbitrage, et plus net
+que sur 179 : il perd le nombre d'événements, la couverture et, cette fois, le
+rappel du noyau — 0,892 [0,846–0,923] → 0,738 [0,708–0,831], séparés —, et il
+gagne les catégories, 0,707 → 0,833, séparées aussi. Sur 179, la perte de noyau
+qu'on lui imputait ne se démontrait pas ; sur 335 elle se démontre. Le fait réel
+après la divergence (0.2 → 0.3) et le garde-fou de date (0.5 → 0.6) ne séparent
+toujours rien face à leur devancière. 0.5 et 0.6 restent devant 0.2 et 0.3 sur le
+noyau, la couverture et le nombre d'événements.
+
+**Ce qui ne se retrouve pas.** Des trois pas qui séparaient sur 179, un seul
+sépare sur 335, le glossaire. La règle d'énumération (0.3 → 0.4) ne sépare
+aucune mesure : son noyau, 0,815 [0,785–0,892] contre 0,769 [0,723–0,800], et ses
+événements, 70 à 98 contre 61 à 73, recouvrent ceux de 0.3. Le changement d'état
+collectif (0.4 → 0.5) non plus : il séparait sur 179 par le rappel d'ensemble,
+qui n'est pas mesurable ici, et ses autres mesures recouvrent 0.4 d'une passe —
+couverture 0,317 contre 0,321, événements 96 contre 98. Les dates ne séparent
+aucune paire, quand 0.4 et 0.6 dépassaient 0.1 sur 179.
+
+**L'arbitrage 0.4 contre 0.6 n'est pas rouvert, il est renforcé.** Aucune mesure
+ne sépare 0.4 au-dessus de 0.6. 0.6 la dépasse en couverture, 0,362
+[0,341–0,401] contre 0,261 [0,230–0,321], et en nombre d'événements, 99 à 132
+contre 70 à 98. Le rappel du noyau, 0,908 contre 0,815, et les dates, 0,816
+contre 0,833, se recouvrent dans les deux sens, comme sur 179. Le domaine reste
+en 0.6.
+
+**La régression d'énumération n'a pas de témoin sur 335.** 335 n'a pas de phrase
+qui énumère plusieurs faits datés comme celle de Galien. Les quatre phrases à
+plusieurs années que l'alerte « années citées » relève sont des périodes ou des
+paires : « Turgot exerce réellement l'intendance de Limoges de 1761 à 1774 »,
+« Les crises de subsistance de 1693-1694 et de 1709 frappent aussi cette
+branche », la guerre de 1870 et les secousses de 1871, les années 1770 et 1780.
+Aucune des trente passes n'en découpe une seule, 0.4 comprise : chacune donne
+au plus un événement par phrase, et celui des crises porte 1693, 1709 ou aucune
+date, jamais les deux. L'alerte, à zéro dans les cinq passes de 0.4 sur 179, en
+compte six sur 335, autant que 0.2 et 0.3, contre cinq pour 0.5 et 0.6 et neuf
+pour 0.1. Sur ce document, 0.4 ne découpe pas mieux que 0.6 ; on ne peut pas
+dire pour autant que la régression ait disparu, faute de phrase où elle se
+verrait.
+
+**Le seuil du noyau est franchi, et l'hypothèse ne l'est pas.** 0.6 rend sur 335
+un rappel du noyau de 0,908 [0,862–0,969] : la médiane et l'étendue entière
+passent le seuil de 0,85, c'est la première condition mesurée dont aucune passe
+ne reste en dessous. Les deux passes de la veille, 0,938 et 0,892, situaient
+juste. Mais les dates restent à 0,816 [0,795–0,870] pour un seuil de 0,95, la
+précision ne se mesure pas sans référence exhaustive, et 179 reste à 0,659 : les
+trois seuils ne sont atteints ensemble sur aucun document. 0.1 le franchit aussi
+en médiane, 0,892 [0,846–0,923], avec une passe en dessous, sans être séparée de
+0.6 : sur ce document dense, la consigne provisoire trouve le noyau aussi bien
+que la livrée, et ce que 0.6 lui prend sûrement, ce sont les catégories.
+
+**Un défaut nouveau, que le code peut voir.** Sur 335, 42 des 2 725 événements
+des trente passes portent une date au mois ou au jour que le texte n'écrit pas :
+« 1761 à 1774 » devient `1761-10-01` ou `1761-12-31`, « 1693-1694 » devient
+`1693-10` ou `1693-12`. `date_attestee` ne vérifie que l'année, et
+`precision_de` lit la précision dans l'ISO que le modèle a écrit, si bien qu'un
+mois inventé passe sans alerte. Sur les 1 332 événements de la série de 179, il
+n'y a aucune date au mois ou au jour, et donc aucun cas. C'est le même genre de
+défaut que la citation à cheval : déterministe, visible à coup sûr — une date
+plus fine que sa formulation —, et donc à confier au code plutôt qu'à une règle
+de consigne.
+
+Les trente passes, les six fichiers de domaine et les scripts — `serie.sh`,
+`agreger.py`, `separer.py`, `sonder.py` pour les phrases à plusieurs années —
+sont sur le Spark dans `atelier/banc/cinq-passes-335-2026-11-08/`, hors suivi
+git, avec `mesures-cinq.json`.
+
 Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement activé,
 l'énergie de la machine complète, et la précision sur un document du corpus,
 qui demande une référence exhaustive.
@@ -895,16 +994,23 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
 3. ~~La série des consignes du domaine, de 0.1 à 0.6, à cinq passes par
    condition.~~ Faite le 7 novembre 2026 au soir sur 179, à configuration fixe
    et passes entrelacées (§ 5) : des cinq pas de la série, trois seulement
-   produisent un effet qui survive face à leur devancière. Restent, chacun
-   demandant ses cinq passes : la même série sur 335, puis le raisonnement
-   désactivé, moyen et complet, et la température 0 contre 1.
+   produisent un effet qui survive face à leur devancière. ~~La même série
+   sur 335.~~ Faite le 8 novembre 2026 : seul le glossaire y sépare face à sa
+   devancière, la règle d'énumération et le changement d'état collectif n'y
+   séparent rien, et 0.6 dépasse 0.4 en couverture et en nombre d'événements
+   sans qu'aucune mesure la place en dessous (§ 5). Restent, chacun demandant
+   ses cinq passes : le raisonnement désactivé, moyen et complet, et la
+   température 0 contre 1. Et, pour le code : la date plus fine que sa
+   formulation (« 1761 à 1774 » rendu `1761-12-31`), 42 événements sur 2 725
+   dans la série de 335, que `date_attestee` laisse passer.
 4. Constituer les dix références corrigées à la main (voir `PROTOCOLE.md`).
    Deux existent : `references/179-varron.reference.json`, exhaustive, et
    `references/335-henri-iv.reference.json`, limitée à son noyau. Les seuils de
    `PROTOCOLE.md` portent désormais sur le rappel du noyau : sur 179, à cinq
-   passes, la meilleure médiane est 0,659 pour un seuil de 0,85 ; sur 335, deux
-   passes seulement donnaient 0,92, et sont à refaire à cinq. Aucun document ne
-   franchit les trois seuils ensemble.
+   passes, la meilleure médiane est 0,659 pour un seuil de 0,85 ; sur 335, à
+   cinq passes, 0.6 rend 0,908 [0,862–0,969], seuil franchi par toute
+   l'étendue, mais ses dates restent à 0,816 et sa précision n'est pas
+   mesurable. Aucun document ne franchit les trois seuils ensemble.
 5. ~~La phrase qui énonce plusieurs faits datés sans donner plus d'un
    événement.~~ ~~La transformation collective sans date.~~ Faits le 7 novembre
    2026 : consignes 0.4 puis 0.5 et son garde-fou 0.6. À cinq passes, la règle
@@ -926,5 +1032,6 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    du noyau ni les dates ne séparent ces deux conditions, et la seule mesure qui
    les sépare, le rappel d'ensemble, le fait au bénéfice de 0.6. Rien ne commande
    donc de revenir en arrière, et la perte qui subsiste est signalée. La série sur
-   335 peut rouvrir la question, si elle les sépare autrement.
+   335 ne la rouvre pas : aucune mesure n'y place 0.4 au-dessus de 0.6, et 0.6
+   la dépasse en couverture et en nombre d'événements.
 6. Interface Web locale : consultation, correction et export des résultats.
