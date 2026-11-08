@@ -1,0 +1,73 @@
+schema_version: 2
+numero: '643'
+slug: le-tour-du-monde-en-quatre-vingts-refrains
+titre: Le tour du monde en quatre-vingts refrains
+resume: >-
+  En 1902, Lucien Boyer et Numa Blès financent leur tournée mondiale par des
+  spectacles communs avec des artistes locaux. Leurs engagements réciproques
+  font naître un circuit de cabarets entre la France, l’Amérique et l’Asie,
+  où les artistes et les chansons circulent dans les deux sens.
+date_divergence: '1902'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1902, le chansonnier français Lucien Boyer entreprend avec son confrère
+  Numa Blès une tournée mondiale, soutenue par des articles du *Figaro*. Au
+  cours de leurs premières escales, les deux hommes décident de financer la
+  suite du voyage en montant des spectacles communs avec des artistes locaux :
+  chacun traduit, adapte et interprète les chansons des autres. Le succès de
+  cette formule les conduit à consacrer une part de leurs recettes à un circuit
+  permanent de cabarets partenaires entre la France, l’Amérique et l’Asie,
+  permettant aux artistes et à leurs répertoires de circuler dans les deux sens.
+notes_conception: |-
+  - **Conserver le moteur personnel de Boyer :** le plaisir de chanter, de voyager, de rencontrer et de dépenser. Le réseau se construit pour prolonger une aventure heureuse ; son ambition culturelle et ses effets politiques apparaissent progressivement.
+  - Faire circuler des personnes autant que des mélodies. Les engagements réciproques entre salles, les passages en bateau, les hébergements et les traductions constituent les mécanismes matériels du scénario. Le réseau reste fragile, tributaire des recettes, des intermédiaires et des autorités locales.
+  - Donner aux artistes étrangers un véritable pouvoir d’initiative. Ils choisissent ce qu’ils reprennent, transforment les couplets français et utilisent le circuit pour leurs propres projets. Des désaccords peuvent surgir sur la rémunération, la paternité des chansons ou les caricatures nationales.
+  - Explorer la transformation des chansons : une complainte devient un refrain de grève, une chanson militaire une satire, un couplet comique une provocation religieuse. Une mauvaise traduction peut produire davantage de conséquences qu’un manifeste.
+  - Faire de 1914 une épreuve majeure. Les partenaires se trouvent séparés par la guerre, la censure et les fidélités nationales. Boyer lui-même peut soutenir la France tout en découvrant que certains de ses amis chantent pour l’autre camp.
+  - Éviter une fraternité universelle automatique. Le circuit peut aussi diffuser des stéréotypes, servir la propagande ou enrichir des entrepreneurs peu scrupuleux. Son effet durable serait de modifier les influences musicales, les carrières et les représentations mutuelles.
+  - Vérifier l’itinéraire et les dates précises de la tournée avant de fixer les rencontres décisives. Les épisodes pittoresques rapportés dans les biographies ne doivent pas tous être traités comme des faits établis.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - culturelle
+  - economique
+  - sociale
+  tonalites:
+  - optimiste
+  - ambigue
+entites:
+  personnages:
+  - lucien-boyer
+  personnages_libres:
+  - Numa Blès
+  organisations:
+  - Le Figaro
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Que deviennent les chansons et ceux qui les chantent lorsqu’une tournée
+    heureuse se prolonge en engagements réciproques entre scènes éloignées ?
+  singularite: >-
+    Le circuit naît du plaisir de voyager et de chanter ; sa pérennité repose
+    sur les recettes, les traductions, les traversées et les initiatives des
+    artistes de chaque escale.
+  conflit_structurant: >-
+    Les partenaires veulent prolonger les échanges, mais leurs intérêts,
+    les inégalités de rémunération et les fidélités nationales mettent
+    à l’épreuve la réciprocité du réseau.
+  motifs:
+  - musique-autrement
+  - idee-devenue-institution
