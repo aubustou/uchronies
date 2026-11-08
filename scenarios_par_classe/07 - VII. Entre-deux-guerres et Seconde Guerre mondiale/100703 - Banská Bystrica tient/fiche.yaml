@@ -12,8 +12,8 @@ premisse_complete: >-
   En 1944, l’insurrection nationale slovaque conserve ses deux divisions orientales et maintient autour de Banská Bystrica un territoire assez longtemps pour rejoindre directement l’avancée soviétique.
 notes_conception: Donner aux Slovaques une légitimité antifasciste nationale beaucoup plus forte.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
