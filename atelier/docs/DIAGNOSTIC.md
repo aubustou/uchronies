@@ -1293,8 +1293,8 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
 4. Constituer les dix références corrigées à la main (voir `PROTOCOLE.md`).
    La liste des dix a été contrôlée le 9 novembre 2026 contre le corpus
    développé : mesurée en mots et non en lignes, aucun n'est dans le dixième
-   le plus long, et 830 n'y apporte aucune difficulté propre ; l'amendement
-   proposé, 602 à sa place, attend la validation du propriétaire.
+   le plus long, et 830 n'y apporte aucune difficulté propre. 602, le plus
+   long du corpus, le remplace, et la liste est figée le même jour.
    Deux références existent : `references/179-varron.reference.json`,
    exhaustive, et
    `references/335-henri-iv.reference.json`, limitée à son noyau. Les seuils de
