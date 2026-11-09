@@ -167,6 +167,23 @@ def cmd_banc(args: argparse.Namespace, config: Config) -> int:
     return 0
 
 
+def cmd_interface(args: argparse.Namespace, config: Config) -> int:
+    """Sert l'interface de consultation et de correction, sur la boucle locale seulement."""
+    from atelier.interface import serveur
+
+    dossiers = args.dossiers or [config.dossier_travail]
+    racines = [Path.cwd(), *args.documents]
+    httpd = serveur(dossiers, racines, args.hote, args.port)
+    print(f"Interface : http://{args.hote}:{httpd.server_address[1]}/ (Ctrl-C pour arrêter)")
+    try:
+        httpd.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        httpd.server_close()
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="atelier", description="Atelier local d'extraction documentaire.")
     parser.add_argument("--config", type=Path, help="fichier TOML (par défaut ./atelier.toml s'il existe)")
@@ -187,6 +204,18 @@ def main(argv: list[str] | None = None) -> int:
         help="dossier de références rangées à l'écart du corpus (champ `document`)",
     )
     banc.set_defaults(action=cmd_banc)
+    interface = sous.add_parser("interface", help="consulter, corriger et exporter les résultats dans un navigateur")
+    interface.add_argument("dossiers", nargs="*", type=Path, help="dossiers à parcourir (par défaut : dossier_travail)")
+    interface.add_argument(
+        "--documents",
+        type=Path,
+        action="append",
+        default=[],
+        help="racine où chercher les documents extraits, en plus du dossier courant (répétable)",
+    )
+    interface.add_argument("--hote", default="127.0.0.1", help="adresse d'écoute, sur la boucle locale seulement")
+    interface.add_argument("--port", type=int, default=8765)
+    interface.set_defaults(action=cmd_interface)
     args = parser.parse_args(argv)
     try:
         return args.action(args, charge_config(args.config))

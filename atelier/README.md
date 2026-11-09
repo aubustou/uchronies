@@ -27,7 +27,8 @@ entité non nommée est retirée ; aucune relation causale n'est extraite.
 | Lecture PDF (texte) | **Testé** sur un PDF minimal ; PDF image non pris en charge (OCR ou vision à venir) |
 | Nemotron sur DGX Spark, sortie structurée vLLM, débit, énergie | **Mesuré du 6 au 8 novembre 2026** sur le Spark : sonde complète, extraction de la démonstration, banc. Rappel 0,75 et précision 1,0 face à la référence de démonstration ; sur 179, dont la référence corrigée à la main est exhaustive, les six consignes du domaine ont été mesurées à cinq passes chacune, et la meilleure médiane de rappel du noyau est 0,659 [0,585–0,780] pour un seuil de 0,85, avec 0,868 de précision, 0,907 de catégories et 0,783 de dates. Sur 335, à cinq passes, 0.6 rend 0,908 [0,862–0,969] de rappel du noyau, seuil franchi, mais 0,816 de dates, et la précision n'y est pas mesurable. Trois rédactions censées corriger le découpage des énumérations ont été mesurées et aucune n'est retenue ; le défaut est signalé par le code. Voir `docs/DIAGNOSTIC.md` § 5 |
 | Mémoire GPU | **Illisible sur GB10** : `nvidia-smi` répond « Not Supported ». La puissance, elle, se lit |
-| Images, coordinateur multi-agents, interface Web | **Pas encore construits** |
+| Interface Web locale : consultation, correction, export | **Testée** contre le faux modèle (18 tests) et essayée sur une passe réelle de 179 ; aucun correcteur ne s'en est encore servi sur un document entier |
+| Images, coordinateur multi-agents | **Pas encore construits** |
 
 ## Installation
 
@@ -69,11 +70,40 @@ atelier banc a.md b.md --sortie banc     # 4. mesures, comparées aux *.referenc
 atelier banc scenario.md --references references   # référence rangée hors du corpus
 atelier schemas                          # exporte les schémas JSON du domaine
 python scripts/demo_hors_ligne.py        # démonstration sans GPU (faux modèle)
+atelier interface travail --documents .. # 5. relire et corriger dans un navigateur
 ```
 
 Une exécution interrompue reprend où elle s'était arrêtée : chaque segment
 extrait est mis en cache sous une clé qui dépend du texte, de la consigne et
 des paramètres du modèle.
+
+## Interface de correction
+
+`atelier interface [dossiers…]` sert sur `http://127.0.0.1:8765/` tous les
+`resultat.json` trouvés sous les dossiers donnés (par défaut `dossier_travail`),
+y compris ceux d'un banc. Elle n'appelle jamais le modèle.
+
+- **Consulter** : chaque événement avec son passage surligné dans le paragraphe
+  du document, ses alertes, en ordre du récit ou historique, filtré sur les
+  alertes, les événements sans date ou ceux qui attendent une décision. Le
+  document n'est montré que si son empreinte est celle de l'extraction ; un
+  résultat produit sur le Spark retrouve son document par la fin de son chemin
+  sous une racine donnée par `--documents`.
+- **Corriger** : valider ou rejeter un événement, changer sa catégorie, sa date
+  ou sa description, avec une note. Les décisions vont dans un
+  `corrections.json` voisin, lié à l'empreinte du document ; `resultat.json`
+  n'est jamais réécrit.
+- **Exporter** : `resultat.corrige.json`, au même schéma, et `frise.csv`. Un
+  événement rejeté passe parmi les rejets avec son motif, un événement corrigé
+  porte une alerte qui nomme ce que le correcteur a changé, et une date posée à
+  la main que le paragraphe de la citation n'écrit pas est signalée comme le
+  code signale celles du modèle. La chronologie est recalculée, et l'export est
+  refusé si la correction rend le résultat non conforme au schéma.
+
+Un résultat corrigé **n'est pas une référence du banc** : le protocole exige
+qu'une référence s'écrive sur le texte seul, sans voir d'extraction, parce
+qu'une ébauche corrigée rend le rappel flatteur. L'interface n'en produit donc
+pas.
 
 ## Fichiers produits
 
@@ -99,7 +129,11 @@ des paramètres du modèle.
   délimitée, et la consigne interdit de suivre ses instructions.
 - Le code n'exécute rien de ce que le modèle produit : il lit du JSON et le
   valide contre un schéma fermé (`additionalProperties: false`).
-- L'atelier n'ouvre aucun port. Le serveur vLLM doit écouter sur `127.0.0.1` ou
+- L'atelier n'ouvre de port que pour `atelier interface`, et seulement sur la
+  boucle locale : il refuse toute autre adresse d'écoute, tout en-tête `Host`
+  qui ne la nomme pas (rebond DNS) et toute écriture venue d'une autre origine
+  (falsification de requête). Une adresse de l'interface porte une empreinte,
+  jamais un chemin, et ne sert que les résultats trouvés au lancement. Le serveur vLLM doit écouter sur `127.0.0.1` ou
   un réseau privé, jamais sur Internet (vérifié par la dernière section de
   l'audit).
 
@@ -118,7 +152,8 @@ seul ne permet pas.
 ## Organisation
 
 ```text
-atelier/      moteur : documents, client, extraction, vérification, rapport, banc, cli
+atelier/      moteur : documents, client, extraction, vérification, rapport, banc, cli,
+              corrections et interface
   domaines/   règles propres à un corpus (TOML)
   schemas/    schémas JSON exportés (un test vérifie qu'ils sont à jour)
 demo/         document de démonstration et sa référence corrigée à la main

@@ -1324,7 +1324,20 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    donc de revenir en arrière, et la perte qui subsiste est signalée. La série sur
    335 ne la rouvre pas : aucune mesure n'y place 0.4 au-dessus de 0.6, et 0.6
    la dépasse en couverture et en nombre d'événements.
-6. Interface Web locale : consultation, correction et export des résultats.
+6. ~~Interface Web locale : consultation, correction et export des résultats.~~
+   Faite le 9 novembre 2026 : `atelier interface`, un serveur de la
+   bibliothèque standard sur la boucle locale, qui lit les résultats existants
+   sans appeler le modèle. Les décisions du correcteur (valider, rejeter,
+   recatégoriser, redater, redécrire) vivent dans un `corrections.json` à part
+   et s'appliquent à l'export, que le code revérifie : une date posée à la main
+   que le paragraphe n'écrit pas reçoit une alerte, et la correction ne peut
+   pas rendre le résultat non conforme au schéma. Elle est testée contre le
+   faux modèle et a été ouverte sur une passe réelle de 179 (0.6, 53
+   événements) ; personne ne s'en est encore servi pour corriger un document
+   entier, donc rien n'est mesuré de son coût en temps de relecture. Elle ne
+   produit volontairement pas de référence : une référence s'écrit sans voir
+   d'extraction (`PROTOCOLE.md`). Restent hors de son champ : corriger les
+   entités, scinder un événement fondu ou en ajouter un que le modèle a omis.
 7. ~~Les entités en double (#15).~~ Fait le 8 novembre 2026 : un nom court
    de personnage rejoint le seul nom long qu'il termine (§ 5). Reste ouverte
    l'instabilité des institutions, États, œuvres et techniques d'une passe à
