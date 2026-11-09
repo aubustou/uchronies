@@ -1548,11 +1548,11 @@ def mappemonde_vers_html(uchronies: list[Uchronie]) -> str:
 
 
 def vignette_vers_html(vignette: VignettePubliee, prefixe: str) -> str:
-    """Rend une illustration et sa légende sans interpréter celle-ci comme du HTML."""
+    """Rend une illustration dont la description est portée une seule fois par sa légende."""
     source = html.escape(f"{prefixe}{vignette.image.chemin}?v={vignette.image.version}", quote=True)
     legende = html.escape(vignette.vignette.legende, quote=True)
     return (
-        f'<figure class="vignette-scenario"><img src="{source}" alt="{legende}" '
+        f'<figure class="vignette-scenario"><img src="{source}" alt="" '
         f'width="{vignette.largeur}" height="{vignette.hauteur}" loading="lazy" decoding="async">'
         f"<figcaption>{legende}</figcaption></figure>"
     )

@@ -126,7 +126,8 @@ class TestVignettes(unittest.TestCase):
         self.assertLess(figure, fiche.index('<h2 id="section-ii-la-mise-en-service">'))
         self.assertEqual(fiche.count('class="vignette-scenario"'), 1)
         self.assertIn("<figcaption>Les plans &lt;secrets&gt; &amp; le &quot;chantier&quot;.</figcaption>", fiche)
-        self.assertIn('alt="Les plans &lt;secrets&gt; &amp; le &quot;chantier&quot;."', fiche)
+        self.assertRegex(fiche, r'<figure class="vignette-scenario"><img [^>]+ alt="" ')
+        self.assertEqual(fiche.count("Les plans &lt;secrets&gt; &amp; le &quot;chantier&quot;."), 1)
         self.assertRegex(fiche, r"\.\./assets/vignettes/01-100-1\.webp\?v=[0-9a-f]{12}")
         self.assertIn('width="1200" height="675" loading="lazy"', fiche)
         with Image.open(self.sortie / "assets" / "vignettes" / "01-100-1.webp") as image:

@@ -179,11 +179,13 @@ vignettes:
 
 `nom` est le nom exact du fichier image, avec son extension `.png`, `.jpg`,
 `.jpeg` ou `.webp`, sans chemin. `legende` est du texte simple, affiché sous
-l'image et utilisé comme texte alternatif. `position` reprend exactement le
-titre d'un chapitre du sommaire, sans les dièses Markdown ; l'image apparaît
-à la fin de ce chapitre, après ses sous-parties. Les anciens chapitres en
-`##` retenus au sommaire restent acceptés. Si plusieurs images partagent un
-chapitre, elles suivent l'ordre du manifeste.
+l'image dans un `figcaption`. L'image porte un attribut `alt=""` pour éviter
+de faire lire cette description deux fois aux lecteurs d'écran.
+`position` reprend exactement le titre d'un chapitre du sommaire, sans les
+dièses Markdown ; l'image apparaît à la fin de ce chapitre, après ses
+sous-parties. Les anciens chapitres en `##` retenus au sommaire restent
+acceptés. Si plusieurs images partagent un chapitre, elles suivent l'ordre du
+manifeste.
 
 Le champ facultatif `scenario` sélectionne un fichier précis, par exemple
 `scenario: scenario-2.md`. Sinon, la vignette illustre le premier récit reconnu :
