@@ -16,6 +16,7 @@ que leurs citations se retrouvent dans les documents.
 | Brouillon | Scénario | Attendus |
 |---|---|---|
 | `210-poitiers` | Les Valois disparaissent à Poitiers | 49 |
+| `602-humanite-unie` | Humanité unie | 65 |
 | `705-armistice` | Hitler respecte réellement l'armistice | 45 |
 | `1109-onze-septembre` | La France subit son 11-Septembre | 40 |
 | `1201-notre-dame` | Notre-Dame de Paris est entièrement détruite | 33 |
@@ -23,8 +24,8 @@ que leurs citations se retrouvent dans les documents.
 | `1519-guillotine` | La guillotine sépare l'âme sans la détruire | 41 |
 | `1604-route-maritime` | La dernière route maritime | 32 |
 
-830 manque : son remplacement par 602 dans la liste des dix est en discussion
-(!367), et la liste elle-même attend la validation du propriétaire (#17).
+602 remplace 830 dans la liste des dix, figée dans !367 (#17) ; 830 n'a pas
+de brouillon.
 
 ## Le biais que ces brouillons introduisent
 
@@ -34,10 +35,10 @@ le rappel flatteur. Un brouillon écrit par un autre modèle que celui de
 l'atelier ancre de la même façon. Il est donc à prendre pour ce qu'il est :
 un gain de temps, payé d'un biais qu'on peut mesurer.
 
-Pour le mesurer, la voie la moins chère : sur deux des sept documents, écrire
+Pour le mesurer, la voie la moins chère : sur deux des huit documents, écrire
 la référence à l'aveugle **avant** d'ouvrir le brouillon, puis comparer les
 deux. L'écart entre la référence aveugle et le brouillon dit ce que l'ancrage
-coûte sur les cinq autres, et la comparaison sert en même temps d'accord entre
+coûte sur les six autres, et la comparaison sert en même temps d'accord entre
 deux relecteurs, que le point 5 du protocole demande sur deux scénarios.
 
 ## Ce qu'il faut relire, pour chaque brouillon

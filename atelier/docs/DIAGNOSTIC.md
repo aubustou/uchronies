@@ -1298,9 +1298,9 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    mesurable. Aucun document ne franchit les trois seuils ensemble.
    L'appariement reste un contre un : une fusion compte en manque, et le banc
    la nomme à part depuis le 8 novembre 2026 (§ 5). Sur 179, elle fait un tiers
-   des manques du noyau de 0.6 ; sur 335, presque aucun. Sept brouillons de
-   noyau, non relus, attendent dans `references/brouillons/` (210, 705, 1109,
-   1201, 1412, 1519, 1604 ; 830 attend la décision sur la liste des dix) :
+   des manques du noyau de 0.6 ; sur 335, presque aucun. Huit brouillons de
+   noyau, non relus, attendent dans `references/brouillons/` (210, 602, 705,
+   1109, 1201, 1412, 1519, 1604 ; 602 remplace 830 dans la liste des dix) :
    écrits sans voir d'extraction, ils ancrent pourtant le relecteur comme une
    ébauche, et leur README dit comment mesurer ce biais avant de s'y fier.
 5. ~~La phrase qui énonce plusieurs faits datés sans donner plus d'un
