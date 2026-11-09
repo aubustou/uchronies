@@ -538,10 +538,14 @@ pas revenus en nombre avec le rappel.
 **Une correction que je me dois sur la couverture.** J'avais écrit, dans une note
 du suivi, qu'étant indépendante de la granularité du correcteur elle était « la
 seule grandeur comparable d'un document à l'autre ». C'est faux, et ce document
-le montre : ses paragraphes font 210 caractères en moyenne contre 476 dans 179,
+le montre : ses paragraphes font 193 caractères en moyenne contre 434 dans 179,
 si bien qu'un événement par paragraphe y est un seuil beaucoup plus exigeant.
 La couverture compare des conditions sur un même document ; elle ne compare pas
-deux documents entre eux.
+deux documents entre eux. (Chiffres corrigés le 9 novembre 2026 : les 210 et
+476 publiés d'abord divisaient la taille du fichier en octets, titres et
+lignes vides compris, par le nombre de paragraphes ; le découpage du banc,
+`atelier.banc.paragraphes`, donne 193 et 434, et le rapport entre les deux
+documents ne change pas.)
 
 **L'absence énoncée : essayée, mesurée, non retenue — et ce qu'elle révèle.** Le
 défaut était net et stable : trois citations sur 59, les mêmes dans les deux
@@ -1290,7 +1294,9 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    La liste des dix a été contrôlée le 9 novembre 2026 contre le corpus
    développé : mesurée en mots et non en lignes, aucun n'est dans le dixième
    le plus long, et 830 n'y apporte aucune difficulté propre ; l'amendement
-   proposé, 602 à sa place, attend la validation du propriétaire. Deux références existent : `references/179-varron.reference.json`, exhaustive, et
+   proposé, 602 à sa place, attend la validation du propriétaire.
+   Deux références existent : `references/179-varron.reference.json`,
+   exhaustive, et
    `references/335-henri-iv.reference.json`, limitée à son noyau. Les seuils de
    `PROTOCOLE.md` portent désormais sur le rappel du noyau : sur 179, à cinq
    passes, la meilleure médiane de la série des six consignes est 0,659 pour un

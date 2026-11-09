@@ -36,42 +36,46 @@ composite (classe XIV). La première proposition, du 6 novembre 2026, était
 
 **Contrôle du 9 novembre 2026.** `scripts/profil_echantillon.py` situe chaque
 scénario parmi les 269 développés du corpus, par rang centile (p0 le plus
-faible, p100 le plus fort) :
+faible, p100 le plus fort). Les paragraphes sont ceux du banc, découpés comme
+pour la couverture ; une année est un nombre de quatre chiffres de 1000 à 2099,
+ou un nombre plus court introduit par « en », « l'an », « vers »… ou suivi de
+« av. J.-C. », hors adresses Web et nombres suivis d'une unité — une
+approximation, que le script décrit en entier :
 
 | Scénario | Classe, divergence | Mots | Car. par paragraphe | Années pour mille mots | Reculs (indice) |
 |---|---|---|---|---|---|
-| 179 | I, -37 | 3 969 (p1) | 456 (p88) | 6,8 (p29) | — |
-| 210 | II, 1356 | 10 465 (p80) | 289 (p46) | 6,8 (p29) | 0,58 (p61) |
-| 335 | III, 1600 | 8 848 (p49) | 204 (p21) | 10,4 (p80) | 0,28 (p43) |
-| 830 | VIII, 1954 | 11 355 (p89) | 303 (p52) | 5,5 (p13) | 0,10 (p19) |
-| 705 | VII, 1942 | 11 324 (p89) | 777 (p99) | 12,9 (p92) | 0,03 (p8) |
-| 1109 | XI, 2004 | 9 600 (p70) | 345 (p66) | 9,8 (p75) | 0,62 (p65) |
-| 1201 | XII, 2019 | 8 952 (p54) | 108 (p3) | 4,7 (p7) | 0,33 (p47) |
-| 1412 | XIV, 1995 | 5 970 (p8) | 99 (p2) | 8,9 (p61) | 0,62 (p66) |
-| 1519 | XV, 1793 | 8 606 (p45) | 493 (p91) | 6,3 (p21) | 0,26 (p40) |
-| 1604 | XVI, 2032 | 11 017 (p86) | 92 (p1) | 4,8 (p8) | 0,21 (p35) |
-| *602* | *VI, 1914* | *17 904 (p100)* | *472 (p90)* | *17,3 (p97)* | *0,45 (p55)* |
+| 179 | I, -37 | 3 969 (p1) | 434 (p88) | 4,8 (p11) | — |
+| 210 | II, 1356 | 10 465 (p80) | 276 (p46) | 8,1 (p43) | 0,59 (p68) |
+| 335 | III, 1600 | 8 848 (p49) | 193 (p15) | 11,9 (p82) | 0,29 (p48) |
+| 830 | VIII, 1954 | 11 355 (p89) | 290 (p53) | 6,4 (p25) | 0,10 (p20) |
+| 705 | VII, 1942 | 11 324 (p89) | 753 (p99) | 15,5 (p93) | 0,03 (p8) |
+| 1109 | XI, 2004 | 9 600 (p70) | 331 (p65) | 11,4 (p77) | 0,62 (p70) |
+| 1201 | XII, 2019 | 8 952 (p54) | 127 (p4) | 4,9 (p12) | 0,33 (p51) |
+| 1412 | XIV, 1995 | 5 970 (p8) | 113 (p1) | 10,1 (p63) | 0,62 (p71) |
+| 1519 | XV, 1793 | 8 606 (p45) | 479 (p91) | 6,6 (p26) | 0,26 (p44) |
+| 1604 | XVI, 2032 | 11 017 (p86) | 125 (p3) | 5,2 (p14) | 0,21 (p39) |
+| *602* | *VI, 1914* | *17 904 (p100)* | *474 (p91)* | *20,9 (p96)* | *0,45 (p61)* |
 
 Ce que le contrôle établit :
 
 - **La longueur était mesurée en lignes, et la ligne ne la mesure pas.** 1604
   a 1 692 lignes et 179 en a 161, mais en mots 1604 n'est qu'au p86 : ses
-  paragraphes sont les plus courts du corpus. En mots, la liste va de 3 969
+  paragraphes sont parmi les plus courts du corpus. En mots, la liste va de 3 969
   à 11 355 et **aucun des dix n'entre dans le dixième le plus long** (au-delà
   de 11 441 mots, jusqu'à 17 904). La difficulté de longueur annoncée n'était
   pas couverte par le haut.
-- La densité de dates (p7 à p92) et la longueur des paragraphes (p1 à p99),
+- La densité de dates (p11 à p93) et la longueur des paragraphes (p1 à p99),
   dont dépend la couverture, sont couvertes d'un bout à l'autre.
 - Les époques vont de -37 à 2032, mais rien entre 1793 et 1942 : les classes V
   et VI (27 scénarios) n'ont aucun représentant.
 - 830 n'apporte aucune difficulté que la liste n'ait déjà : sa faible densité
-  de dates est plus marquée dans 1201 et 1604, sa longueur égale celle de 705,
+  de dates est plus marquée dans 179, 1201 et 1604, sa longueur égale celle de 705,
   son époque est voisine de celle de 705, et le reste est au milieu du corpus.
 - Les retours en arrière ne sont pas mesurables par le code. L'indice des
   reculs — la part des années citées qui reviennent plus de dix ans avant la
   plus tardive déjà citée — confond un flash-back et un rappel historique : il
   situe, il ne qualifie pas, et ne fonde donc aucun amendement. La liste
-  s'arrête au p66.
+  s'arrête au p71.
 - Aucun des huit scénarios sans référence n'est jamais passé dans l'atelier :
   les seules passes conservées sur le Spark, dans `banc/` et `travail/`,
   portent sur 179 et 335. Amender la liste maintenant ne choisit rien d'après
@@ -120,8 +124,8 @@ dans `references/` déclare le document qu'elle corrige dans un champ
    rend alors `null` pour le rappel d'ensemble et la précision, qui demandent
    d'avoir relevé tout ce que le texte contient. La couverture, elle, reste
    lisible : elle ne dépend d'aucune référence. Mais son niveau dépend de la
-   longueur des paragraphes du document — 476 caractères en moyenne dans 179,
-   210 dans 335 — et elle ne compare donc que des conditions sur un même
+   longueur des paragraphes du document — 434 caractères en moyenne dans 179,
+   193 dans 335 — et elle ne compare donc que des conditions sur un même
    document, jamais deux documents entre eux.
 5. Sur deux scénarios, un second relecteur refait le travail sans voir le
    premier, pour mesurer l'accord entre humains. C'est le plafond de qualité

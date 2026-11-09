@@ -6,16 +6,24 @@ quatre grandeurs du texte, sa valeur et son rang centile dans le corpus :
 
 - ``mots`` : la longueur du document ; le nombre de lignes, lui, dépend de la
   coupe des paragraphes et ne mesure pas la longueur ;
-- ``car_par`` : la longueur moyenne d'un paragraphe hors titres, dont dépend
-  la couverture (PROTOCOLE.md, références, point 4) ;
-- ``annees_pour_mille`` : les années écrites en chiffres pour mille mots ;
+- ``car_par`` : la longueur moyenne, en caractères, d'un paragraphe de prose
+  au sens de ``atelier.banc.paragraphes`` — ni titre, ni bloc de 80 caractères
+  ou moins —, le découpage même dont dépend la couverture (PROTOCOLE.md,
+  références, point 4) ;
+- ``annees_pour_mille`` : les années écrites en chiffres pour mille mots. Une
+  année est un nombre de quatre chiffres de 1000 à 2099, ou un nombre d'un à
+  trois chiffres qu'introduit « en », « l'an », « vers », « dès », « depuis »
+  ou « jusqu'en », ou que suit « av. J.-C. » ou « apr. J.-C. » ; un nombre
+  suivi d'une unité (« 300 ans », « 1500 hommes ») n'en est pas une, ni un
+  groupe de trois chiffres qui suit un séparateur de milliers. Le motif reste
+  une approximation : une année nue de trois chiffres (« Marc Aurèle meurt
+  180 ») n'est pas comptée, un effectif de quatre chiffres sans unité connue
+  l'est. Les adresses Web sont retirées avant le compte ;
 - ``reculs`` : la part des années citées qui reviennent plus de dix ans avant
   la plus tardive déjà citée. C'est un indice des retours en arrière, pas leur
   mesure : il compte aussi bien un rappel historique qu'un flash-back, et ne
   lit que les années de 1000 à 2099, si bien qu'il est nul pour un document
   antique ou préhistorique sans vingt telles années.
-
-Ne demande que la bibliothèque standard.
 
     python scripts/profil_echantillon.py <racine du dépôt> 179 210 335 ...
 """
@@ -26,8 +34,25 @@ import re
 import sys
 from pathlib import Path
 
-ANNEE = re.compile(r"\b(1[0-9]{3}|20[0-9]{2})\b")
-ANNEE_LARGE = re.compile(r"\b(1[0-9]{3}|20[0-9]{2}|[1-9][0-9]{2})\b")
+RACINE = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(RACINE))
+
+from atelier.banc import paragraphes  # noqa: E402
+
+UNITE = (
+    r"(?!\s*(?:ans?|années|jours?|mois|semaines?|heures?|minutes?|siècles?|hommes|"
+    r"soldats|morts|personnes|habitants|km|kilomètres|mètres|tonnes|francs|euros|livres|%))"
+)
+URL = re.compile(r"https?://\S+")
+SANS_MILLIERS = r"(?<!\d)(?<!\d )(?<!\d\u202f)(?<!\d\u00a0)"
+ANNEE = re.compile(SANS_MILLIERS + r"(1[0-9]{3}|20[0-9]{2})(?!\d)" + UNITE)
+ANNEE_COURTE = re.compile(
+    r"(?:\b(?:en|l['’]an|vers|dès|depuis|jusqu['’]en)\s+)([1-9][0-9]{0,2})(?![\d\u202f\u00a0 ]\d)"
+    + UNITE
+    + r"|"
+    + SANS_MILLIERS
+    + r"([1-9][0-9]{0,2})(?!\d)(?=\s*(?:av|apr)\.\s*J\.-C\.)"
+)
 NOMS = ("scenario.md", "scenario-complet.md", "developpement.md")
 
 
@@ -53,7 +78,9 @@ def reculs(texte: str) -> float | None:
 
 def profil(dossier: Path, doc: Path) -> dict:
     texte = doc.read_text(encoding="utf-8")
-    paragraphes = [p for p in re.split(r"\n\s*\n", texte) if p.strip() and not p.lstrip().startswith("#")]
+    prose = paragraphes(texte)
+    sans_url = URL.sub(" ", texte)
+    annees = len(ANNEE.findall(sans_url)) + len(ANNEE_COURTE.findall(sans_url))
     mots = len(texte.split())
     fiche = (dossier / "fiche.yaml").read_text(encoding="utf-8")
     divergence = re.search(r"^date_divergence:\s*[\"']?([^\"'\n]+)", fiche, re.M)
@@ -62,9 +89,9 @@ def profil(dossier: Path, doc: Path) -> dict:
         "classe": dossier.parent.name.split(" - ")[1].split(" ")[0].rstrip("."),
         "divergence": divergence.group(1) if divergence else "?",
         "mots": mots,
-        "car_par": round(len(texte) / max(1, len(paragraphes))),
-        "annees_pour_mille": round(1000 * len(ANNEE_LARGE.findall(texte)) / max(1, mots), 1),
-        "reculs": reculs(texte),
+        "car_par": round(sum(p["fin"] - p["debut"] for p in prose) / max(1, len(prose))),
+        "annees_pour_mille": round(1000 * annees / max(1, mots), 1),
+        "reculs": reculs(sans_url),
     }
 
 
@@ -82,6 +109,9 @@ def main(arguments: list[str]) -> int:
         doc = document(fiche.parent)
         if doc is not None:
             corpus.append(profil(fiche.parent, doc))
+    if not corpus:
+        print(f"Aucun scénario développé sous {racine} : la racine du dépôt est-elle juste ?", file=sys.stderr)
+        return 1
     print(f"{len(corpus)} scénarios développés")
     grandeurs = ("mots", "car_par", "annees_pour_mille", "reculs")
     distributions = {g: [p[g] for p in corpus if p[g] is not None] for g in grandeurs}
