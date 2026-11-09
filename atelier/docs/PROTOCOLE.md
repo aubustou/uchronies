@@ -168,6 +168,8 @@ les étendues se recouvrent se publie comme tel, sans conclusion.
   recouvre celle du raisonnement désactivé, si bien qu'il n'est pas déclaré
   suffisant ; sa précision, 0,738, et ses dates, 0,696, restent sous leurs
   seuils (diagnostic § 5).
+  La température 1, mesurée de même le 9 novembre 2026, ne s'y sépare de la
+  température 0 sur aucune mesure, avec un noyau de 0,634 [0,537–0,683].
 - **Gain de productivité** : temps humain total avec l'atelier (relecture et
   correction comprises) ≤ 50 % du temps de la méthode humaine seule, à qualité
   égale.

@@ -10,8 +10,9 @@ dossier_travail = "travail"
 url = "http://127.0.0.1:8000/v1"
 nom = "nemotron-3.5-super-vl"   # --served-model-name de la recette vLLM
 # Extraction : on vise la reproductibilité. La fiche du modèle recommande
-# temperature 1.0 / top_p 0.95 pour le texte libre ; l'effet de 0.0 sur la
-# qualité d'extraction reste à mesurer au banc.
+# temperature 1.0 / top_p 0.95 pour le texte libre ; mesurée à cinq passes sur
+# 179 le 9 novembre 2026, la température 1 (top_p 1.0) ne sépare de 0.0 sur
+# aucune mesure, et ses médianes sont plutôt en dessous (diagnostic § 5).
 temperature = 0.0
 top_p = 1.0
 seed = 0

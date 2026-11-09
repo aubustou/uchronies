@@ -1161,6 +1161,74 @@ Les quinze passes, `serie.sh`, `agreger.py` et `separer.py` sont sur le Spark
 dans `atelier/banc/raisonnement-179-2026-11-08/`, hors suivi git, avec
 `mesures-cinq.json`.
 
+**La température 0 contre 1 (9 novembre 2026).** Deux conditions, cinq passes
+chacune sur 179, entrelacées par tour — température 0, température 1, puis le
+tour suivant — : dix passes, trente minutes de machine. Domaine 0.6, code de
+`89f579c7`, configuration copiée d'`atelier.toml.exemple` et relue dans les dix
+`resultat.json` : une seule hors de la température — décodage guidé,
+raisonnement désactivé, `top_p` 1, graine 0, segments de 6 000, `max_jetons`
+16 384 — et une seule empreinte de consigne, `59e485596248c570`. Seule la ligne
+`temperature` change. `top_p` reste à 1 alors que la fiche du modèle recommande
+0,95 avec la température 1 (§ 2) : changer les deux aurait confondu deux effets.
+La graine reste fixée à 0 dans les deux conditions ; à la température 1 elle
+fixe le tirage de chaque requête, sans rendre le serveur déterministe pour
+autant, pas plus qu'à la température 0.
+
+| température | extraits | rappel | noyau | précision | catégories | dates | couverture | Galien |
+|---|---|---|---|---|---|---|---|---|
+| 0 | 51 [49–74] | 0,479 [0,436–0,681] | 0,659 [0,610–0,805] | 0,857 [0,803–0,882] | 0,911 [0,878–0,938] | 0,700 [0,652–0,833] | 0,607 [0,536–0,714] | 1, 3, 1, 1, 1 |
+| 1 | 51 [49–65] | 0,457 [0,404–0,553] | 0,634 [0,537–0,683] | 0,811 [0,760–0,843] | 0,837 [0,805–0,942] | 0,667 [0,500–0,778] | 0,589 [0,571–0,679] | 1, 1, 1, 3, 1 |
+
+| température | minutes par passe | jetons en sortie | jetons par appel, au plus | réponses tronquées | segments perdus |
+|---|---|---|---|---|---|
+| 0 | 2,9 [2,7–3,6] | 12 162 [11 003–14 974] | 3 814 [3 609–4 390] | 0 | 0 |
+| 1 | 2,9 [2,4–3,5] | 10 864 [9 345–13 471] | 3 378 [2 920–5 961] | 0 | 0 |
+
+**Rien ne sépare les deux températures.** Le critère de séparation complète
+ne trouve d'écart sur aucune des sept mesures du banc, ni sur le temps machine
+ni sur les jetons en sortie. Les médianes de la température 1 sont toutes au
+niveau ou en dessous de celles de la température 0 — noyau 0,634 contre 0,659,
+précision 0,811 contre 0,857, catégories 0,837 contre 0,911, dates 0,667 contre
+0,700 —, mais chaque étendue recouvre l'autre : la précision, la plus proche
+d'une séparation, va de 0,760 à 0,843 à la température 1 et de 0,803 à 0,882 à
+la température 0. Ces écarts de médianes se publient tels quels, sans
+conclusion. Aucune condition n'approche les seuils : 0,85 pour le noyau, 0,95
+pour les dates. La température 1 ne coûte rien de plus — ni tronquée, ni
+nouvelle tentative, ni segment perdu — et ne rapporte rien de mesurable non
+plus. Les manques constants du noyau sont presque les mêmes : quatre faits
+manqués par les cinq passes à la température 0, cinq à la température 1, dont
+les trois mêmes.
+
+**La phrase de Galien ne dépend pas de la température.** Elle est découpée en
+trois événements dans une passe sur cinq de chaque condition, et l'alerte
+« années citées » sonne sur zéro ou un événement par passe dans les deux. La
+température n'est donc pas une voie vers l'énumération que 0.4 obtenait.
+
+**La condition livrée, trois jours de suite.** La température 0 de cette série
+est, à la consigne et à la configuration près, la condition 0.6 du 7 novembre et
+la condition désactivée du 8 novembre. Le code a avancé entre-temps, de
+`0ece1df6` à `89f579c7` : la précision ramenée à ce que le texte écrit et le
+rattachement des noms courts de personnages. Le premier ne retouche aucune date
+dans ces dix passes — aucune alerte « précision réduite » — et le second ne
+concerne que les entités, que le banc ne note pas : les trois séries se
+comparent. Aucune des sept mesures ne sépare deux des trois : noyau 0,659,
+0,707 et 0,659, rappel d'ensemble 0,489, 0,532 et 0,479, précision 0,868, 0,886
+et 0,857, dates 0,783, 0,769 et 0,700. La phrase de Galien y est découpée dans
+zéro, deux et une passe sur cinq : trois fois sur quinze pour 0.6, contre cinq
+sur cinq pour 0.4.
+
+**Ce qu'on en retient pour l'atelier.** La configuration livrée reste à la
+température 0 : la température 1 ne gagne sur aucune mesure, et ses médianes
+sont plutôt en dessous. Le commentaire d'`atelier.toml.exemple` qui renvoyait
+la question au banc est mis à jour. Ce qui n'a pas été mesuré ici : la
+température 1 avec le `top_p` 0,95 que recommande la fiche, la température 1
+avec le raisonnement activé — la combinaison pour laquelle cette recommandation
+est écrite —, et 335.
+
+Les dix passes, `serie.sh`, `agreger.py` et `separer.py` sont sur le Spark dans
+`atelier/banc/temperature-179-2026-11-09/`, hors suivi git, avec
+`mesures-cinq.json`.
+
 Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement complet
 sans plafond qui le tronque, l'énergie de la machine complète, et la précision
 sur un document du corpus, qui demande une référence exhaustive.
@@ -1211,8 +1279,11 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    et ne gagne rien, le complet 14 fois plus, perd de la précision et tronque
    ses réponses au plafond de 16 384 jetons ; son rappel du noyau, 0,902
    [0,659–0,927], n'est pas séparé du désactivé. À refaire avec un plafond
-   relevé pour les trois conditions, puis sur 335 —, et la température 0
-   contre 1. ~~La date plus fine que sa formulation~~
+   relevé pour les trois conditions, puis sur 335 —, et ~~la température 0
+   contre 1~~ — mesurée sur 179 le 9 novembre 2026 (§ 5) : rien ne sépare
+   les deux, les médianes de la température 1 sont au niveau ou en dessous, et
+   la configuration livrée reste à 0. Non mesurés : `top_p` 0,95, la
+   température 1 sous raisonnement, et 335. ~~La date plus fine que sa formulation~~
    (« 1761 à 1774 » rendu `1761-12-31`) : ramenée par le code à la précision
    écrite le 8 novembre 2026, avec une alerte (§ 5).
 4. Constituer les dix références corrigées à la main (voir `PROTOCOLE.md`).
@@ -1239,7 +1310,8 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    et signalée par le code le 7 novembre 2026, sans toucher à la consigne.
    ~~Le découpage des énumérations.~~ Il n'était pas intermittent : à cinq
    passes il opère cinq fois sur cinq en 0.4 et zéro fois sur cinq en 0.6 — deux
-   sur cinq dans la série du raisonnement, même condition, le lendemain soir —, et
+   sur cinq dans la série du raisonnement, même condition, le lendemain soir,
+   et une sur cinq dans celle de la température le 9 novembre —, et
    c'est le paragraphe du changement d'état collectif qui le défait. Trois
    candidates ont été mesurées le 7 novembre 2026 au soir — la règle déplacée,
    une phrase de frontière, le paragraphe déplacé — et aucune ne le retrouve
