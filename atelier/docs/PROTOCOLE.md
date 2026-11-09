@@ -149,9 +149,10 @@ les étendues se recouvrent se publie comme tel, sans conclusion.
   encadrent le seuil n'est pas déclarée suffisante.
 - **Où l'on en est au 9 novembre 2026.** Sur 179, le seul scénario qui
   ait une référence exhaustive, la série des six consignes a été refaite à cinq
-  passes chacune (diagnostic § 5). La meilleure médiane de rappel du noyau est
-  **0,659** [0,585–0,780], au domaine 0.6, pour un seuil de 0,85 : il n'est
-  atteint par aucune condition, et le chiffre de 0,707 publié dans la journée
+  passes chacune (diagnostic § 5). La meilleure médiane de rappel du noyau de
+  cette série est **0,659** [0,585–0,780], au domaine 0.6, pour un seuil de
+  0,85 : il n'est atteint par aucune des six consignes, et le chiffre de 0,707
+  publié dans la journée
   était celui de deux passes, au-dessus de la médiane des cinq. La précision
   médiane y est 0,868 et les dates 0,783, donc les trois seuils restent
   inatteints sur ce document. Sur 335, dont la référence ne relève que le
@@ -162,9 +163,11 @@ les étendues se recouvrent se publie comme tel, sans conclusion.
   pas abaissés pour autant, et l'hypothèse n'est confirmée nulle part : les
   trois doivent être atteints ensemble sur un même document. Le raisonnement
   complet, mesuré sur 179 à cinq passes le 9 novembre 2026, y porte la médiane
-  du noyau à **0,902**, mais son étendue, [0,659–0,927], encadre le seuil et
-  recouvre celle du raisonnement désactivé : il n'est pas déclaré suffisant, et
-  sa précision, 0,738, recule (diagnostic § 5).
+  du noyau à **0,902**, au-dessus du seuil : c'est la meilleure médiane mesurée
+  sur ce document. Mais son étendue, [0,659–0,927], encadre le seuil et
+  recouvre celle du raisonnement désactivé, si bien qu'il n'est pas déclaré
+  suffisant ; sa précision, 0,738, et ses dates, 0,696, restent sous leurs
+  seuils (diagnostic § 5).
 - **Gain de productivité** : temps humain total avec l'atelier (relecture et
   correction comprises) ≤ 50 % du temps de la méthode humaine seule, à qualité
   égale.

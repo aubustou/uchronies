@@ -1131,8 +1131,9 @@ reprendre l'énoncé publié plus haut : « zéro sur cinq » valait pour la sé
 fois ; 0.4 la découpait cinq fois sur cinq. La régression reste là, elle est
 moins entière qu'écrit.
 
-**La même condition, deux soirs de suite.** Le désactivé de cette série et le
-0.6 du 7 novembre sont la même condition, à deux jours d'écart, et c'est la
+**La même condition, deux soirs de suite.** Le désactivé de cette série, lancé
+le 8 novembre au soir, et le 0.6 du 7 novembre au soir sont la même condition, à
+un jour d'écart, et c'est la
 première mesure directe de la dérive du serveur entre deux séries. Aucune des
 sept mesures du banc ne les sépare : noyau 0,707 [0,610–0,829] contre 0,659
 [0,585–0,780], rappel d'ensemble 0,532 contre 0,489, précision 0,886 contre
@@ -1147,10 +1148,12 @@ conditions qui ne soit dépassée sur aucune mesure séparée, et elle coûte
 quatorze fois moins de machine que le complet. Le raisonnement complet est la
 piste qui reste ouverte, pour le noyau et pour l'énumération, mais il ne se
 juge pas avec un plafond qui le tronque une réponse sur deux : la mesure suivante
-est la même série avec `max_jetons` relevé pour **les trois** conditions — le
-désactivé et le moyen n'approchent jamais du plafond actuel, 5 682 et 13 464
-jetons au plus par appel, et un plafond plus haut ne devrait donc rien changer
-pour eux, ce que la série vérifiera —, puis 335, dont la passe complète
+est la même série avec `max_jetons` relevé pour **les trois** conditions. Le
+désactivé reste loin du plafond actuel, 5 682 jetons au plus par appel, et un
+plafond plus haut ne devrait rien lui changer. Le moyen, lui, s'en approche
+sans l'atteindre, 13 464 jetons au plus, soit 82 % du plafond : rien ne dit
+qu'il resterait identique avec plus de place, et c'est la série qui le dira.
+Viendra ensuite 335, dont la passe complète
 prendrait plus d'une heure, soit environ huit heures de machine pour quinze
 passes.
 
@@ -1216,7 +1219,9 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    Deux existent : `references/179-varron.reference.json`, exhaustive, et
    `references/335-henri-iv.reference.json`, limitée à son noyau. Les seuils de
    `PROTOCOLE.md` portent désormais sur le rappel du noyau : sur 179, à cinq
-   passes, la meilleure médiane est 0,659 pour un seuil de 0,85 ; sur 335, à
+   passes, la meilleure médiane de la série des six consignes est 0,659 pour un
+   seuil de 0,85, et le raisonnement complet porte la médiane à 0,902, mais
+   son étendue [0,659–0,927] encadre le seuil ; sur 335, à
    cinq passes, 0.6 rend 0,908 [0,862–0,969], seuil franchi par toute
    l'étendue, mais ses dates restent à 0,816 et sa précision n'est pas
    mesurable. Aucun document ne franchit les trois seuils ensemble.
@@ -1234,7 +1239,7 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    et signalée par le code le 7 novembre 2026, sans toucher à la consigne.
    ~~Le découpage des énumérations.~~ Il n'était pas intermittent : à cinq
    passes il opère cinq fois sur cinq en 0.4 et zéro fois sur cinq en 0.6 — deux
-   sur cinq dans la série du raisonnement, même condition, deux jours plus tard —, et
+   sur cinq dans la série du raisonnement, même condition, le lendemain soir —, et
    c'est le paragraphe du changement d'état collectif qui le défait. Trois
    candidates ont été mesurées le 7 novembre 2026 au soir — la règle déplacée,
    une phrase de frontière, le paragraphe déplacé — et aucune ne le retrouve
