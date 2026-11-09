@@ -48,8 +48,12 @@ deux relecteurs, que le point 5 du protocole demande sur deux scénarios.
 2. **Chaque attendu est-il du noyau ?** Retirer ce qui relève du `complet`.
 3. **La catégorie suit-elle ce que la phrase affirme ?** Surtout les faits
    réels repris par la branche.
-4. **La date est-elle écrite par le texte ?** Une date complétée par le
-   paragraphe précédent est signalée dans `a_relire`.
+4. **La date est-elle écrite par le texte ?** Le dernier point de `a_relire`
+   relève, par programme et sans exception, chaque date dont l'année n'est
+   pas écrite dans le paragraphe de sa citation : elle a été complétée par le
+   paragraphe précédent ou par le titre. Règle suivie partout : un titre à une
+   seule année date les événements de sa section, un titre à deux années n'en
+   date aucun, et l'événement reste alors nul.
 5. **Les points de `a_relire`**, un par un.
 
 Une fois relu, le fichier passe dans `references/`, sans les champs `relu` et

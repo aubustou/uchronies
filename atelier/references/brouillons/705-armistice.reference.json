@@ -10,7 +10,9 @@
     "La conférence de Téhéran « en novembre-décembre 1943 » est datée 1943-11, faute de mieux : un relecteur peut préférer 1943.",
     "Les sondages de Madrid (« en mars puis en avril 1944 ») sont datés du premier mois.",
     "La Milice créée en janvier 1943 est classée `evenement_historique` parce que le texte le dit « comme dans notre histoire » ; son rôle dans la branche est ailleurs.",
-    "« la Corse reste française » est daté 1942-11 par le paragraphe (« en novembre 1942 dans notre histoire ») : la date écrite est celle de l’histoire réelle."
+    "« la Corse reste française » est daté 1942-11 par le paragraphe (« en novembre 1942 dans notre histoire ») : la date écrite est celle de l’histoire réelle.",
+    "« À Lyon, libéré le 3 septembre, le commissaire Yves Farge trouve une préfecture… » est uchronique : seule la libération du 3 septembre est réelle, la phrase affirme ce que la branche y trouve.",
+    "Relevé automatique, exhaustif : dates dont l’année n’est pas écrite dans le paragraphe de leur citation, et que j’ai donc complétées par le contexte (paragraphe précédent ou titre) — « Darlan, que le hasard place à Alger, négocie avec Murphy… » → 1942-11-10 ; « Le 9 novembre, l’OKW demande au Führer l’ordre d’exécuter… » → 1942-11-09 ; « Le 11 novembre, au lieu de l’invasion, la zone libre ente… » → 1942-11-11 ; « Le 14 juin, un avion de reconnaissance américain est abat… » → 1944-06-14 ; « Le conseil des ministres du 15 juin est la scène la plus… » → 1944-06-15 ; « à Montpellier, Estrangin et le détachement mixte bloquent… » → 1944-08 ; « Le 19 août, avant l’entrée des troupes françaises, la rad… » → 1944-08-19 ; « À Lyon, libéré le 3 septembre, le commissaire Yves Farge… » → 1944-09-03 ; « Le 20 août, Laval quitte Vichy pour Paris » → 1944-08-20 ; « La rencontre, le 6 septembre, tourne court » → 1944-09-06 ; « Le 7, Laval gagne l’Espagne » → 1944-09-07."
   ],
   "evenements": [
     {
@@ -183,7 +185,7 @@
     },
     {
       "citation": "À Lyon, libéré le 3 septembre, le commissaire Yves Farge trouve une préfecture où le secrétaire général, resté à son poste, a fait détruire par ses propres moyens",
-      "categorie": "evenement_historique",
+      "categorie": "evenement_uchronique",
       "date_iso": "1944-09-03",
       "niveau": "noyau"
     },

@@ -4,12 +4,12 @@
   "relu": false,
   "note": "BROUILLON NON RELU. Écrit le 9 novembre 2026 par Claude, sur le texte seul, sans voir aucune extraction de l'atelier, selon les règles de `179-varron.reference.json` ; il n'a pas la valeur d'une référence corrigée à la main tant que François ne l'a pas relu, et il reste hors du dossier que lit `atelier banc --references`. Il ne relève que le noyau (`exhaustive: false`) : événements réels datés, point de divergence, jalons nommés de la branche. Au plus un événement par phrase. Une date que le paragraphe ne donne qu'en partie (« Le 30 novembre ») est complétée par l'année que fixe sans ambiguïté le paragraphe précédent ou le titre, comme `335-henri-iv.reference.json` le fait pour le 17 novembre 1600. Les points douteux sont dans `a_relire`.",
   "a_relire": [
-    "Le document est daté surtout par ses titres de chapitre (« II. Avril-décembre 2019 », « VIII. 2026-2028 »…) et très peu par ses phrases. Les années portées ici viennent de ces titres, ce que la règle de 179 admet (« le titre qui le gouverne »), mais un titre à deux années (2026-2028, 2029-2031, 2032-2033) laisse le choix : j'ai pris la première, sauf pour le gouvernement issu des élections de 2027. Ce document est celui où les dates de ce brouillon sont le moins sûres.",
+    "Le document est daté surtout par ses titres de chapitre (« II. Avril-décembre 2019 », « VIII. 2026-2028 »…) et très peu par ses phrases. Règle suivie, la même que dans 1412 : un titre à une seule année date les événements de sa section, un titre à deux années (2024-2025, 2026-2028, 2029-2031, 2032-2033) n'en date aucun, et ces événements restent nuls sauf si leur paragraphe écrit l'année. Ce document est celui où les dates de ce brouillon sont le moins sûres.",
     "La divergence est le changement de direction de la brise ; la chute de la première cloche à 21 h 17 en est la conséquence visible. Un relecteur peut préférer placer la divergence sur la chute.",
     "« Il se propage rapidement à la toiture et détruit la charpente ainsi que la flèche » est réel, et la branche le reprend (« comme dans son histoire réelle »).",
     "« Peu avant dix-neuf heures, le feu est identifié dans les combles » est classé historique, comme toute la section « La situation historique établie ».",
     "La loi « votée à l'été » et l'établissement public : dans l'histoire réelle une loi existe aussi (juillet 2019) ; le texte de la branche lui donne un contenu propre, d'où `evenement_uchronique`.",
-    "Le fonds de cofinancement (section VIII, 2026-2028) n'a pas d'année écrite."
+    "Relevé automatique, exhaustif : dates dont l’année n’est pas écrite dans le paragraphe de leur citation, et que j’ai donc complétées par le contexte (paragraphe précédent ou titre) — « Il se propage rapidement à la toiture et détruit la charp… » → 2019-04-15 ; « Peu avant dix-neuf heures, le feu est identifié dans les… » → 2019-04-15 ; « Dans cette branche, la brise d'est qui pousse le feu dans… » → 2019-04-15 ; « À 21 h 17, une première cloche traverse un plancher du be… » → 2019-04-15 ; « À 22 h 06, le second ensemble campanaire tombe à son tour » → 2019-04-15 ; « Les deux tours s'abattent principalement vers la nef et l… » → 2019-04-15 ; « Emmanuel Macron se rend sur le parvis, mais il ne promet… » → 2019 ; « Les offices sont transférés dans d'autres églises parisie… » → 2019 ; « Une base numérique de débris est constituée avec le CNRS,… » → 2019 ; « À l'automne, le rapport public de stabilisation est sans… » → 2019 ; « Le Parlement vote à l'été une loi de sauvegarde et de rec… » → 2019 ; « La pandémie interrompt les accès, ralentit les laboratoir… » → 2020 ; « L'établissement public crée une commission de quartier do… » → 2020 ; « Lorsque la sécurisation du terrain permet des études plus… » → 2021 ; « Le gouvernement refuse un référendum national sur une image » → 2021 ; « Après l'élection présidentielle, Emmanuel Macron renonce… » → 2022 ; « Le concours se déroule en deux phases » → 2022 ; « La flèche de Viollet-le-Duc ne sera pas reproduite » → 2023 ; « Deux associations déposent un recours » → 2023 ; « Le recours échoue » → 2023 ; « Le nouveau gouvernement issu des élections ne relance pas… » → 2027 ; « Le gouvernement crée un comité de suivi décennal » → 2036."
   ],
   "evenements": [
     {
@@ -147,19 +147,19 @@
     {
       "citation": "Le calendrier de 2031, annoncé lors de la sélection, est repoussé à 2033 pour l'ouverture au culte",
       "categorie": "evenement_uchronique",
-      "date_iso": "2024",
+      "date_iso": null,
       "niveau": "noyau"
     },
     {
       "citation": "Le Parlement vote donc plusieurs crédits complémentaires",
       "categorie": "evenement_uchronique",
-      "date_iso": "2024",
+      "date_iso": null,
       "niveau": "noyau"
     },
     {
       "citation": "Un programme de formation est lancé avec les lycées professionnels, les compagnons, les écoles d'architecture et les entreprises titulaires",
       "categorie": "evenement_uchronique",
-      "date_iso": "2024",
+      "date_iso": null,
       "niveau": "noyau"
     },
     {
@@ -171,19 +171,19 @@
     {
       "citation": "Le gouvernement crée un fonds de cofinancement séparé, beaucoup plus modeste que la souscription de Notre-Dame",
       "categorie": "evenement_uchronique",
-      "date_iso": "2026",
+      "date_iso": null,
       "niveau": "noyau"
     },
     {
       "citation": "L'élévation des tours redonne au projet une silhouette reconnaissable",
       "categorie": "evenement_uchronique",
-      "date_iso": "2029",
+      "date_iso": null,
       "niveau": "noyau"
     },
     {
       "citation": "Lorsque la nef est mise hors d'eau, le débat se déplace des quais vers l'intérieur",
       "categorie": "evenement_uchronique",
-      "date_iso": "2032",
+      "date_iso": null,
       "niveau": "noyau"
     },
     {

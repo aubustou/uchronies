@@ -7,10 +7,11 @@
     "La divergence est le mandat obtenu par Nicole Notat le 12 décembre au matin ; l'apparition commune des trois dirigeants à midi en est la première manifestation publique. Les deux pourraient se disputer l'attendu.",
     "Le texte nomme « CNR » le Conseil national de négociation, sigle déjà pris par le Conseil national de la Résistance : défaut du scénario, à signaler à part, sans effet sur la référence.",
     "« À l'hiver 1997, Jacques Chirac dissout l'Assemblée » : la dissolution réelle est d'avril 1997. La phrase est classée uchronique (la campagne porte sur le CNR) ; le relecteur peut la juger historique.",
-    "Plusieurs faits réels qualifiés par la branche sont classés selon leur prédicat : « Le non l'emporte plus nettement » et « les gilets jaunes échappent à toutes les catégories du CNR ». J'ai mis le premier en uchronique et le second en historique (le mouvement est réel, la phrase dit surtout qu'il a lieu) : à harmoniser.",
+    "Les faits réels qualifiés par la branche suivent la règle de 179 : la catégorie suit ce que la phrase affirme. « Le non l'emporte plus nettement » et « les gilets jaunes échappent à toutes les catégories du CNR » sont donc uchroniques, leur prédicat portant sur la branche.",
     "France Télécom et le Pacte de transition sociale n'ont pas d'année écrite (sections « 1997-1998 » et « 1999-2002 ») : laissés nuls.",
     "« Les billets arrivent en 2002, comme dans l'histoire établie » et l'entrée dans l'euro en 1999 sont historiques.",
-    "L'état final est daté par le prologue, qui ouvre sur le 1er mai 2026 : j'ai pris la phrase du prologue plutôt qu'une phrase de l'état final."
+    "L'état final est daté par le prologue, qui ouvre sur le 1er mai 2026 : j'ai pris la phrase du prologue plutôt qu'une phrase de l'état final.",
+    "Relevé automatique, exhaustif : dates dont l’année n’est pas écrite dans le paragraphe de leur citation, et que j’ai donc complétées par le contexte (paragraphe précédent ou titre) — « Le 15 novembre, il présente un plan qui touche à la Sécur… » → 1995-11-15 ; « Le 11 décembre, Alain Juppé reçoit les dirigeants syndica… » → 1995-12-11 ; « La manifestation parisienne du 12 décembre rassemble des… » → 1995-12-12 ; « Le 12 décembre au matin, Nicole Notat obtient du bureau n… » → 1995-12-12 ; « À midi, les trois dirigeants paraissent ensemble devant l… » → 1995-12-12 ; « Le soir, Alain Juppé accepte des tables rondes sectoriell… » → 1995-12-12 ; « Le 13 décembre, les enseignants, plusieurs centrales d'ED… » → 1995-12-13 ; « Le 18 décembre, le président réunit Alain Juppé, Philippe… » → 1995-12-18 ; « Chirac choisit néanmoins de le remplacer le soir même » → 1995-12-18 ; « Philippe Séguin accepte le poste avec un gouvernement réd… » → 1995-12-18 ; « Le 21 décembre, les transports reprennent partiellement » → 1995-12-21 ; « La Convention se tient au palais du Luxembourg » → 1996 ; « Le Pacte retire la réforme des régimes spéciaux » → 1996-01-26 ; « Le compromis de juin ne crée pas une troisième chambre » → 1996-06 ; « La gauche plurielle l'emporte de peu » → 1997 ; « Chirac est réélu largement au second tour » → 2002 ; « Le non l'emporte plus nettement que dans l'histoire établie » → 2005 ; « Un accord de novembre finance massivement l'activité rédu… » → 2008 ; « Le gouvernement crée un quatrième forum consultatif, sans… » → 2012 ; « Macron suspend le projet » → 2019 ; « Après onze mois, un accord partiel augmente certaines cot… » → 2023."
   ],
   "evenements": [
     {
@@ -207,7 +208,7 @@
     },
     {
       "citation": "À l'automne 2018, les gilets jaunes échappent à toutes les catégories du CNR",
-      "categorie": "evenement_historique",
+      "categorie": "evenement_uchronique",
       "date_iso": "2018",
       "niveau": "noyau"
     },
