@@ -28,6 +28,8 @@ from atelier.domaine import charge_domaine
 from atelier.schemas import erreurs, schema_resultat
 
 TAILLE_MAX_FORMULAIRE = 64 * 1024
+ORDRES = {"narratif": "ordre du récit", "historique": "ordre historique"}
+FILTRES = {"tous": "tous", "alertes": "avec alertes", "non_dates": "sans date", "a_examiner": "non décidés"}
 LIBELLES_DECISION = {"a_examiner": "à examiner", "valide": "validé", "rejete": "rejeté"}
 
 
@@ -91,7 +93,8 @@ def export(resultat: dict, dossier: Path, racines: list[Path]) -> dict:
     """
     texte, _ = corr.texte_verifie(resultat, racines)
     corrige = corr.applique(resultat, corr.charge(dossier, resultat), texte)
-    nouveaux = [e for e in ecarts_au_schema(corrige) if e not in set(ecarts_au_schema(resultat))]
+    d_origine = set(ecarts_au_schema(resultat))
+    nouveaux = [e for e in ecarts_au_schema(corrige) if e not in d_origine]
     if nouveaux:
         raise ValueError("la correction rend le résultat non conforme au schéma : " + " ; ".join(nouveaux[:5]))
     return corrige
@@ -133,19 +136,21 @@ def page(titre: str, corps: str) -> str:
 def page_index(catalogue: Catalogue) -> str:
     lignes = []
     for identifiant, chemin in catalogue.resultats().items():
+        # `rglob` ramasse tout fichier de ce nom : un seul mal formé ne doit pas
+        # emporter la liste entière.
         try:
             resultat = json.loads(chemin.read_text(encoding="utf-8"))
             nb = len(corr.charge(chemin.parent, resultat)["evenements"])
-        except (OSError, ValueError) as erreur:
-            lignes.append(f"<tr><td colspan=5>{escape(str(chemin))} : illisible ({escape(str(erreur))})</td></tr>")
-            continue
-        lignes.append(
-            f'<tr><td><a href="/resultat/{identifiant}">{escape(resultat["document"]["chemin"])}</a>'
-            f'<div class="doux">{escape(str(chemin.parent))}</div></td>'
-            f"<td>{escape(resultat['domaine']['version'])}<div class='doux'>"
-            f"{escape(resultat['modele']['empreinte_consigne'])}</div></td>"
-            f"<td>{len(resultat['evenements'])}</td><td>{len(resultat['entites'])}</td><td>{nb}</td></tr>"
-        )
+            ligne = (
+                f'<tr><td><a href="/resultat/{identifiant}">{escape(resultat["document"]["chemin"])}</a>'
+                f'<div class="doux">{escape(str(chemin.parent))}</div></td>'
+                f"<td>{escape(resultat['domaine']['version'])}<div class='doux'>"
+                f"{escape(resultat['modele']['empreinte_consigne'])}</div></td>"
+                f"<td>{len(resultat['evenements'])}</td><td>{len(resultat['entites'])}</td><td>{nb}</td></tr>"
+            )
+        except (OSError, ValueError, KeyError, TypeError) as erreur:
+            ligne = f"<tr><td colspan=5>{escape(str(chemin))} : illisible ({escape(repr(erreur))})</td></tr>"
+        lignes.append(ligne)
     dossiers = "".join(f"<li>{escape(str(d))}</li>" for d in catalogue.dossiers)
     tableau = (
         "<table><tr><th>Document</th><th>Domaine · consigne</th><th>Événements</th><th>Entités</th>"
@@ -192,7 +197,11 @@ def _evenement(
     bloc_alertes = (
         "<ul class='alertes'>" + "".join(f"<li>{escape(a)}</li>" for a in alertes) + "</ul>" if alertes else ""
     )
-    options_cat = "".join(f"<option{' selected' if c == categorie else ''}>{escape(c)}</option>" for c in cats)
+    # Une catégorie d'une version antérieure du domaine reste proposée : sans
+    # elle, aucune option ne serait choisie, et enregistrer une simple note
+    # enverrait la première de la liste, donc recatégoriserait en silence.
+    proposees = cats if categorie in cats else [*cats, categorie]
+    options_cat = "".join(f"<option{' selected' if c == categorie else ''}>{escape(c)}</option>" for c in proposees)
     options_dec = "".join(
         f"<option value='{d}'{' selected' if d == decision else ''}>{escape(libelle)}</option>"
         for d, libelle in LIBELLES_DECISION.items()
@@ -221,8 +230,12 @@ def page_resultat(catalogue: Catalogue, identifiant: str, requete: dict, erreur:
     ecarts = ecarts_au_schema(resultat)
     cats = categories(resultat)
     evenements = {e["id"]: e for e in resultat["evenements"]}
+    # Seules les valeurs connues sont reprises dans la page : le reste de la
+    # requête n'y est jamais réécrit.
     ordre = requete.get("ordre", ["narratif"])[0]
+    ordre = ordre if ordre in ORDRES else "narratif"
     filtre = requete.get("filtre", ["tous"])[0]
+    filtre = filtre if filtre in FILTRES else "tous"
     chrono = resultat["chronologie"]
     ids = chrono["ordre_historique"] + chrono["non_dates"] if ordre == "historique" else chrono["ordre_narratif"]
     decisions = {i: c["decision"] for i, c in corrections["evenements"].items()}
@@ -231,7 +244,7 @@ def page_resultat(catalogue: Catalogue, identifiant: str, requete: dict, erreur:
         "alertes": lambda e: bool(e["alertes"] or e["incertitude"]),
         "non_dates": lambda e: not e["date"]["iso"],
         "a_examiner": lambda e: decisions.get(e["id"], "a_examiner") == "a_examiner",
-    }.get(filtre, lambda e: True)
+    }[filtre]
     choisis = [evenements[i] for i in ids if garder(evenements[i])]
     modele = resultat["modele"]
     raisonnement = modele["parametres"].get("chat_template_kwargs")
@@ -254,17 +267,12 @@ def page_resultat(catalogue: Catalogue, identifiant: str, requete: dict, erreur:
         f"{sum(d == 'valide' for d in decisions.values())} validations).</p>"
     )
     liens_ordre = " · ".join(
-        f"<a href='?ordre={o}&filtre={filtre}'>{'<b>' + lib + '</b>' if o == ordre else lib}</a>"
-        for o, lib in (("narratif", "ordre du récit"), ("historique", "ordre historique"))
+        f"<a href='?ordre={o}&amp;filtre={filtre}'>{'<b>' + lib + '</b>' if o == ordre else lib}</a>"
+        for o, lib in ORDRES.items()
     )
     liens_filtre = " · ".join(
-        f"<a href='?ordre={ordre}&filtre={f}'>{'<b>' + lib + '</b>' if f == filtre else lib}</a>"
-        for f, lib in (
-            ("tous", "tous"),
-            ("alertes", "avec alertes"),
-            ("non_dates", "sans date"),
-            ("a_examiner", "non décidés"),
-        )
+        f"<a href='?ordre={ordre}&amp;filtre={f}'>{'<b>' + lib + '</b>' if f == filtre else lib}</a>"
+        for f, lib in FILTRES.items()
     )
     barre = (
         f"<div class='barre'><span>{liens_ordre}</span><span>{liens_filtre}</span></div>"
@@ -377,10 +385,19 @@ def gestionnaire(catalogue: Catalogue) -> type[BaseHTTPRequestHandler]:
                 return self._envoie(421, "Hôte refusé : l'interface ne répond qu'à la boucle locale.", "text/plain")
             if not self._origine_admise():
                 return self._envoie(403, "Origine refusée.", "text/plain; charset=utf-8")
-            longueur = int(self.headers.get("Content-Length") or 0)
+            try:
+                longueur = int(self.headers.get("Content-Length") or 0)
+            except ValueError:
+                longueur = -1
+            if longueur < 0:
+                return self._envoie(400, "Longueur de requête invalide.", "text/plain; charset=utf-8")
             if longueur > TAILLE_MAX_FORMULAIRE:
                 return self._envoie(413, "Formulaire trop long.", "text/plain; charset=utf-8")
-            saisie = {c: v[0] for c, v in parse_qs(self.rfile.read(longueur).decode("utf-8")).items()}
+            try:
+                corps = self.rfile.read(longueur).decode("utf-8")
+            except UnicodeDecodeError:
+                return self._envoie(400, "Formulaire illisible : UTF-8 attendu.", "text/plain; charset=utf-8")
+            saisie = {c: v[0] for c, v in parse_qs(corps).items()}
             chemin, _ = self._route()
             try:
                 if len(chemin) < 3 or chemin[0] != "resultat":

@@ -27,7 +27,7 @@ entité non nommée est retirée ; aucune relation causale n'est extraite.
 | Lecture PDF (texte) | **Testé** sur un PDF minimal ; PDF image non pris en charge (OCR ou vision à venir) |
 | Nemotron sur DGX Spark, sortie structurée vLLM, débit, énergie | **Mesuré du 6 au 8 novembre 2026** sur le Spark : sonde complète, extraction de la démonstration, banc. Rappel 0,75 et précision 1,0 face à la référence de démonstration ; sur 179, dont la référence corrigée à la main est exhaustive, les six consignes du domaine ont été mesurées à cinq passes chacune, et la meilleure médiane de rappel du noyau est 0,659 [0,585–0,780] pour un seuil de 0,85, avec 0,868 de précision, 0,907 de catégories et 0,783 de dates. Sur 335, à cinq passes, 0.6 rend 0,908 [0,862–0,969] de rappel du noyau, seuil franchi, mais 0,816 de dates, et la précision n'y est pas mesurable. Trois rédactions censées corriger le découpage des énumérations ont été mesurées et aucune n'est retenue ; le défaut est signalé par le code. Voir `docs/DIAGNOSTIC.md` § 5 |
 | Mémoire GPU | **Illisible sur GB10** : `nvidia-smi` répond « Not Supported ». La puissance, elle, se lit |
-| Interface Web locale : consultation, correction, export | **Testée** contre le faux modèle (18 tests) et essayée sur une passe réelle de 179 ; aucun correcteur ne s'en est encore servi sur un document entier |
+| Interface Web locale : consultation, correction, export | **Testée** contre le faux modèle (25 tests) et essayée sur une passe réelle de 179 ; aucun correcteur ne s'en est encore servi sur un document entier |
 | Images, coordinateur multi-agents | **Pas encore construits** |
 
 ## Installation
@@ -98,7 +98,9 @@ y compris ceux d'un banc. Elle n'appelle jamais le modèle.
   porte une alerte qui nomme ce que le correcteur a changé, et une date posée à
   la main que le paragraphe de la citation n'écrit pas est signalée comme le
   code signale celles du modèle. La chronologie est recalculée, et l'export est
-  refusé si la correction rend le résultat non conforme au schéma.
+  refusé si la correction rend le résultat non conforme au schéma. Une cellule de
+  texte de la frise qui commence par `=`, `+`, `-` ou `@` est préfixée d'une
+  apostrophe, pour qu'un tableur ne la lise pas comme une formule.
 
 Un résultat corrigé **n'est pas une référence du banc** : le protocole exige
 qu'une référence s'écrive sur le texte seul, sans voir d'extraction, parce

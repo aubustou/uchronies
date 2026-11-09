@@ -239,3 +239,62 @@ def test_un_resultat_d_une_version_anterieure_reste_consultable_et_corrigeable(e
     corr.decide(corrections, resultat, CATEGORIES, "E001", {"decision": "rejete"})
     corr.enregistre(dossier, corrections)
     assert "E001" not in {e["id"] for e in export(resultat, dossier, [Path.cwd()])["evenements"]}
+
+
+def test_une_categorie_d_un_domaine_anterieur_n_est_pas_changee_en_silence(extraction):
+    """Une catégorie que le domaine actuel ne connaît plus reste choisie dans le formulaire."""
+    from atelier.interface import page_resultat
+
+    resultat, dossier, _ = extraction
+    resultat["evenements"][0]["categorie"] = "categorie_retiree"
+    (dossier / "resultat.json").write_text(json.dumps(resultat, ensure_ascii=False), encoding="utf-8")
+    catalogue = Catalogue([dossier.parent], [Path.cwd()])
+    page = page_resultat(catalogue, next(iter(catalogue.resultats())), {})
+    assert "<option selected>categorie_retiree</option>" in page
+    corrections = corr.charge(dossier, resultat)
+    entree = corr.decide(
+        corrections, resultat, CATEGORIES, "E001", {"decision": "valide", "categorie": "categorie_retiree"}
+    )
+    assert "categorie" not in entree
+    with pytest.raises(ValueError, match="catégorie inconnue"):
+        corr.decide(corrections, resultat, CATEGORIES, "E002", {"categorie": "categorie_retiree"})
+
+
+def test_la_requete_n_est_jamais_reecrite_dans_la_page(interface):
+    port, identifiant, _, _ = interface
+    statut, _, page = _requete(port, "GET", f"/resultat/{identifiant}?filtre=piege%27%3E%3Cform%3E&ordre=leurre%27%3E")
+    assert statut == 200 and "piege" not in page and "leurre" not in page
+    assert "?ordre=narratif&amp;filtre=tous" in page
+
+
+def test_un_resultat_mal_forme_n_emporte_pas_la_liste(extraction):
+    from atelier.interface import page_index
+
+    _, dossier, _ = extraction
+    intrus = dossier.parent / "intrus"
+    intrus.mkdir()
+    (intrus / "resultat.json").write_text('{"document": {}}', encoding="utf-8")
+    page = page_index(Catalogue([dossier.parent], []))
+    assert "illisible" in page and "valmy-1792.md" in page
+
+
+@pytest.mark.parametrize(
+    ("longueur", "corps"),
+    [("abc", b"decision=valide"), ("-1", b"decision=valide"), (None, b"decision=\xff\xfe")],
+)
+def test_une_requete_mal_formee_recoit_400(interface, longueur, corps):
+    port, identifiant, _, dossier = interface
+    connexion = http.client.HTTPConnection("127.0.0.1", port, timeout=10)
+    connexion.putrequest("POST", f"/resultat/{identifiant}/evenement/E001")
+    connexion.putheader("Content-Length", longueur if longueur is not None else str(len(corps)))
+    connexion.endheaders(corps)
+    assert connexion.getresponse().status == 400
+    assert not (dossier / corr.FICHIER).exists()
+
+
+def test_la_frise_neutralise_les_formules_mais_garde_les_dates_negatives(extraction):
+    resultat, _, _ = extraction
+    e = resultat["evenements"][0]
+    e["description"], e["date"]["iso"] = '=HYPERLINK("http://x")', "-0037"
+    ligne = next(r for r in corr.frise_csv(resultat).splitlines() if r.startswith(e["id"]))
+    assert "'=HYPERLINK" in ligne and ",-0037," in ligne

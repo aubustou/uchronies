@@ -72,7 +72,9 @@ def decide(corrections: dict, resultat: dict, categories: list[str], identifiant
         raise ValueError(f"décision inconnue : {decision}")
     entree: dict = {"decision": decision}
     categorie = saisie.get("categorie", evenement["categorie"])
-    if categorie not in categories:
+    # Une catégorie inchangée passe même si le domaine actuel ne la connaît
+    # plus : seul un changement se contrôle contre le domaine.
+    if categorie != evenement["categorie"] and categorie not in categories:
         raise ValueError(f"catégorie inconnue : {categorie}")
     if categorie != evenement["categorie"]:
         entree["categorie"] = categorie
@@ -188,6 +190,15 @@ def texte_verifie(resultat: dict, racines: list[Path]) -> tuple[str | None, str]
     return None, f"document introuvable : {chemin}"
 
 
+def _cellule(texte: str) -> str:
+    """Neutralise une cellule qu'un tableur lirait comme une formule.
+
+    Seulement pour le texte libre : une date avant notre ère commence par
+    « - » et doit rester telle quelle.
+    """
+    return "'" + texte if texte[:1] in ("=", "+", "-", "@", "\t", "\r") else texte
+
+
 def frise_csv(resultat: dict) -> str:
     """La frise en CSV : ordre historique, puis les événements sans date."""
     evenements = {e["id"]: e for e in resultat["evenements"]}
@@ -206,11 +217,11 @@ def frise_csv(resultat: dict) -> str:
                 e["date"]["iso"] or "",
                 e["date"]["precision"],
                 e["categorie"],
-                e["description"],
-                e["citation"],
+                _cellule(e["description"]),
+                _cellule(e["citation"]),
                 p["debut"],
                 p["fin"],
-                " | ".join(e["alertes"]),
+                _cellule(" | ".join(e["alertes"])),
             ]
         )
     return flux.getvalue()
