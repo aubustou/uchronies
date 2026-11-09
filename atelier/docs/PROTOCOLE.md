@@ -28,14 +28,66 @@ absentes. C'est la tâche du pipeline actuel.
 ## Échantillon : dix scénarios fixés à l'avance
 
 Le tirage se fait avant toute exécution, par numéro, et il est consigné ici. Il
-couvre les difficultés suivantes : longueur (de 160 à 1 700 lignes dans le
-corpus actuel), époque (de l'Antiquité au XXIᵉ siècle), densité de dates,
-retours en arrière narratifs, paranormal (classe XV), anticipation (classe XVI)
-et scénario composite (classe XIV). Proposition, longueurs mesurées le
-6 novembre 2026 : 179 (161 lignes), 210 (611), 335 (703), 830 (653), 705
-(1 032), 1109 (840), 1201 (1 201), 1412 (composite), 1519 (759, paranormal),
-1604 (1 692, anticipation). **La liste est à valider par le propriétaire avant
-la constitution des références.** Celles de 179 et de 335 existent déjà.
+couvre les difficultés suivantes : longueur, époque (de l'Antiquité au XXIᵉ
+siècle), densité de dates, longueur des paragraphes, retours en arrière
+narratifs, paranormal (classe XV), anticipation (classe XVI) et scénario
+composite (classe XIV). La première proposition, du 6 novembre 2026, était
+179, 210, 335, 830, 705, 1109, 1201, 1412, 1519 et 1604.
+
+**Contrôle du 9 novembre 2026.** `scripts/profil_echantillon.py` situe chaque
+scénario parmi les 269 développés du corpus, par rang centile (p0 le plus
+faible, p100 le plus fort) :
+
+| Scénario | Classe, divergence | Mots | Car. par paragraphe | Années pour mille mots | Reculs (indice) |
+|---|---|---|---|---|---|
+| 179 | I, -37 | 3 969 (p1) | 456 (p88) | 6,8 (p29) | — |
+| 210 | II, 1356 | 10 465 (p80) | 289 (p46) | 6,8 (p29) | 0,58 (p61) |
+| 335 | III, 1600 | 8 848 (p49) | 204 (p21) | 10,4 (p80) | 0,28 (p43) |
+| 830 | VIII, 1954 | 11 355 (p89) | 303 (p52) | 5,5 (p13) | 0,10 (p19) |
+| 705 | VII, 1942 | 11 324 (p89) | 777 (p99) | 12,9 (p92) | 0,03 (p8) |
+| 1109 | XI, 2004 | 9 600 (p70) | 345 (p66) | 9,8 (p75) | 0,62 (p65) |
+| 1201 | XII, 2019 | 8 952 (p54) | 108 (p3) | 4,7 (p7) | 0,33 (p47) |
+| 1412 | XIV, 1995 | 5 970 (p8) | 99 (p2) | 8,9 (p61) | 0,62 (p66) |
+| 1519 | XV, 1793 | 8 606 (p45) | 493 (p91) | 6,3 (p21) | 0,26 (p40) |
+| 1604 | XVI, 2032 | 11 017 (p86) | 92 (p1) | 4,8 (p8) | 0,21 (p35) |
+| *602* | *VI, 1914* | *17 904 (p100)* | *472 (p90)* | *17,3 (p97)* | *0,45 (p55)* |
+
+Ce que le contrôle établit :
+
+- **La longueur était mesurée en lignes, et la ligne ne la mesure pas.** 1604
+  a 1 692 lignes et 179 en a 161, mais en mots 1604 n'est qu'au p86 : ses
+  paragraphes sont les plus courts du corpus. En mots, la liste va de 3 969
+  à 11 355 et **aucun des dix n'entre dans le dixième le plus long** (au-delà
+  de 11 441 mots, jusqu'à 17 904). La difficulté de longueur annoncée n'était
+  pas couverte par le haut.
+- La densité de dates (p7 à p92) et la longueur des paragraphes (p1 à p99),
+  dont dépend la couverture, sont couvertes d'un bout à l'autre.
+- Les époques vont de -37 à 2032, mais rien entre 1793 et 1942 : les classes V
+  et VI (27 scénarios) n'ont aucun représentant.
+- 830 n'apporte aucune difficulté que la liste n'ait déjà : sa faible densité
+  de dates est plus marquée dans 1201 et 1604, sa longueur égale celle de 705,
+  son époque est voisine de celle de 705, et le reste est au milieu du corpus.
+- Les retours en arrière ne sont pas mesurables par le code. L'indice des
+  reculs — la part des années citées qui reviennent plus de dix ans avant la
+  plus tardive déjà citée — confond un flash-back et un rappel historique : il
+  situe, il ne qualifie pas, et ne fonde donc aucun amendement. La liste
+  s'arrête au p66.
+- Aucun des huit scénarios sans référence n'est jamais passé dans l'atelier :
+  les seules passes conservées sur le Spark, dans `banc/` et `travail/`,
+  portent sur 179 et 335. Amender la liste maintenant ne choisit rien d'après
+  un résultat.
+
+**Amendement proposé : 602 (« Humanité unie ») remplace 830.** La règle est
+mécanique, pour ne pas choisir un scénario d'après ce qu'on en attend : le plus
+long scénario développé du corpus. Il couvre la longueur par le haut, la
+classe VI et la plus forte densité de dates de la liste. Son coût : une passe y
+dure environ le double d'une passe sur 335, et sa référence devra se limiter au
+noyau (`exhaustive: false`). 179 et 335 restent, puisque leurs références
+existent et que 179 est la seule exhaustive.
+
+**La liste est à valider par le propriétaire avant la constitution des
+références** : 179, 210, 335, 602, 705, 1109, 1201, 1412, 1519 et 1604 si
+l'amendement est retenu, la première proposition sinon.
 
 ## Références corrigées à la main
 

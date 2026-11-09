@@ -1287,7 +1287,10 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    (« 1761 à 1774 » rendu `1761-12-31`) : ramenée par le code à la précision
    écrite le 8 novembre 2026, avec une alerte (§ 5).
 4. Constituer les dix références corrigées à la main (voir `PROTOCOLE.md`).
-   Deux existent : `references/179-varron.reference.json`, exhaustive, et
+   La liste des dix a été contrôlée le 9 novembre 2026 contre le corpus
+   développé : mesurée en mots et non en lignes, aucun n'est dans le dixième
+   le plus long, et 830 n'y apporte aucune difficulté propre ; l'amendement
+   proposé, 602 à sa place, attend la validation du propriétaire. Deux références existent : `references/179-varron.reference.json`, exhaustive, et
    `references/335-henri-iv.reference.json`, limitée à son noyau. Les seuils de
    `PROTOCOLE.md` portent désormais sur le rappel du noyau : sur 179, à cinq
    passes, la meilleure médiane de la série des six consignes est 0,659 pour un
