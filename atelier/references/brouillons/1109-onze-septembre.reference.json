@@ -1,0 +1,257 @@
+{
+  "document": "scenarios_par_classe/11 - XI. La France des années 2000/1109 - La France subit son 11-Septembre/scenario.md",
+  "exhaustive": false,
+  "relu": false,
+  "note": "BROUILLON NON RELU. Écrit le 9 novembre 2026 par Claude, sur le texte seul, sans voir aucune extraction de l'atelier, selon les règles de `179-varron.reference.json` ; il n'a pas la valeur d'une référence corrigée à la main tant que François ne l'a pas relu, et il reste hors du dossier que lit `atelier banc --references`. Il ne relève que le noyau (`exhaustive: false`) : événements réels datés, point de divergence, jalons nommés de la branche. Au plus un événement par phrase. Une date que le paragraphe ne donne qu'en partie (« Le 30 novembre ») est complétée par l'année que fixe sans ambiguïté le paragraphe précédent ou le titre, comme `335-henri-iv.reference.json` le fait pour le 17 novembre 1600. Les points douteux sont dans `a_relire`.",
+  "a_relire": [
+    "La divergence est la coordination des trois détournements ; l'impact des appareils sur les trois cibles, phrase suivante, en est retenu comme la première conséquence. Les deux pourraient se fondre en un seul attendu.",
+    "Un même fait est dit deux fois : la création de la commission d'archives (« Le Parlement crée une commission d'accès aux archives », section VIII) et « La commission d'archives créée en 2025 » (section XI). Seule la seconde, datée, est retenue.",
+    "La conférence d'Alger figure aussi deux fois (« En 2023, une conférence tenue à Alger » et « La conférence d'Alger de 2023 n'est pas… ») ; seule la première est retenue.",
+    "Le texte se contredit : la commission d'archives est créée en section VIII, après 2023, et dite « créée en 2025 » en section XI ; la présidente élue en 2025 s'appelle Delaunay sans avoir été nommée avant. Ce sont des défauts du scénario, à signaler à part.",
+    "« Macron lance une revue générale des engagements extérieurs » est daté 2022 par le paragraphe qui précède (invasion de l'Ukraine) : le paragraphe lui-même ne donne pas d'année.",
+    "La journée nationale du 16 septembre n'a pas d'année de création : laissée nulle.",
+    "Les faits réels repris tels quels (Villepin à Matignon, Hollande élu, Macron élu, invasion de l'Ukraine) sont classés `evenement_historique` ; « Sarkozy l'emporte avec une avance plus nette » est uchronique parce que son prédicat porte sur la branche, comme la crise de 2008, les soulèvements de 2011 et la pandémie, dont les phrases parlent de ce qu’ils rencontrent dans la branche."
+  ],
+  "evenements": [
+    {
+      "citation": "Après le 11 septembre 2001, la France avait renforcé sa vigilance sans déclarer l'état d'urgence",
+      "categorie": "evenement_historique",
+      "date_iso": "2001-09-11",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La France a refusé de participer à l'invasion de l'Irak en 2003",
+      "categorie": "evenement_historique",
+      "date_iso": "2003",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La loi de 1955 sur l'état d'urgence existe toujours",
+      "categorie": "evenement_historique",
+      "date_iso": "1955",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "parvient à coordonner trois détournements d'avions le 16 septembre 2004",
+      "categorie": "evenement_divergence",
+      "date_iso": "2004-09-16",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Peu après huit heures, les appareils sont utilisés contre la tour Eiffel, un immeuble de La Défense et le bâtiment du Parlement européen à Strasbourg",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2004-09-16",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Au soir, Chirac s'adresse au pays depuis l'Élysée",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2004-09-16",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Un Conseil des ministres extraordinaire déclare l'état d'urgence sur le territoire métropolitain",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2004-09",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Des contrôles réapparaissent aux frontières terrestres, aériennes et ferroviaires",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2004",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le gouvernement crée un fonds d'indemnisation rapide et une cellule interministérielle de suivi des victimes",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2004",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Elle se brouille dès novembre, lorsque les services américains fournissent des éléments suggérant que certains organisateurs ont transité par des zones sahariennes",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2004-11",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Au début de 2005, Paris propose un Pacte de sécurité euro-maghrébin",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2005",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Après la démission du gouvernement Raffarin, Dominique de Villepin arrive à Matignon en 2005 et rappelle Nicolas Sarkozy au ministère de l'intérieur",
+      "categorie": "evenement_historique",
+      "date_iso": "2005",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La loi de protection civique de 2005 facilite le partage de certains fichiers entre services",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2005",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Au printemps 2006, une série d'enlèvements de chauffeurs et d'ingénieurs liés à des entreprises françaises fournit le déclencheur attendu",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2006",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Paris annonce l'opération Sirocco, officiellement limitée à la protection des ressortissants, au renseignement et à l'appui des partenaires",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2006",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Sarkozy l'emporte avec une avance plus nette que dans notre histoire",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2007",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Sarkozy crée une présidence de sécurité nationale rattachée à l'Élysée",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2007",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "À Strasbourg, le Parlement reprend ses sessions dans un complexe reconstruit et durci",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La crise de 2008 frappe une France déjà chargée par les dépenses de sécurité et de projection extérieure",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2008",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les soulèvements arabes de 2011 mettent à nu les contradictions du pacte de 2005",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2011",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "François Hollande remporte l'élection présidentielle de 2012 en promettant de rééquilibrer la politique de sécurité",
+      "categorie": "evenement_historique",
+      "date_iso": "2012",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Il commande un audit de Sirocco, renforce certains contrôles judiciaires",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2012",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 2013, le gouvernement crée un parquet spécialisé dans les atteintes à la sécurité des infrastructures et des réseaux",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2013",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les services français empêchent plusieurs projets d'attentat entre 2015 et 2017",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2015",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "À partir de 2015, la mission française au Maghreb se combine avec des opérations au Sahel",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2015",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 16 septembre devient une journée nationale d'hommage aux victimes du terrorisme",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 2017, un collectif de veuves et de frères de victimes lit un texte qui refuse cette assimilation",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2017",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Emmanuel Macron, élu en 2017, hérite de cette ambiguïté",
+      "categorie": "evenement_historique",
+      "date_iso": "2017",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Strasbourg accueille en 2019 le premier centre européen de résilience des institutions publiques",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2019",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La pandémie de 2020 trouve la France dotée d'appareils de crise plus réactifs qu'en 2004",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2020",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "L'invasion de l'Ukraine par la Russie en 2022 replace la guerre conventionnelle au centre du débat européen",
+      "categorie": "evenement_historique",
+      "date_iso": "2022",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Macron lance une revue générale des engagements extérieurs",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2022",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 2023, une conférence tenue à Alger réunit la France, les États concernés, des représentants européens et des organisations régionales africaines",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2023",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La loi de 2024 sur la clarification démocratique de la sécurité impose un vote de renouvellement pour certaines opérations extérieures",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2024",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La campagne présidentielle anticipée de 2025 se déroule après une crise politique liée à la publication de notes de Sirocco",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2025",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La présidente élue, ancienne maire de Strasbourg et juriste de droit public, gagne sur une promesse étroite",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2025",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La commission d'archives créée en 2025 comprend donc des historiens français et maghrébins",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2025",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 2026, un programme national finance les plans communaux de résilience",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2026",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La cérémonie du 16 septembre 2026 est retransmise sans grand décor militaire",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2026-09-16",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La France est une démocratie qui a renforcé ses secours, ses coopérations judiciaires et sa capacité de continuité institutionnelle",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2026-09-16",
+      "niveau": "noyau"
+    }
+  ]
+}

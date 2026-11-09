@@ -1,0 +1,287 @@
+{
+  "document": "scenarios_par_classe/07 - VII. Entre-deux-guerres et Seconde Guerre mondiale/705 - Hitler respecte réellement l’armistice/scenario.md",
+  "exhaustive": false,
+  "relu": false,
+  "note": "BROUILLON NON RELU. Écrit le 9 novembre 2026 par Claude, sur le texte seul, sans voir aucune extraction de l'atelier, selon les règles de `179-varron.reference.json` ; il n'a pas la valeur d'une référence corrigée à la main tant que François ne l'a pas relu, et il reste hors du dossier que lit `atelier banc --references`. Il ne relève que le noyau (`exhaustive: false`) : événements réels datés, point de divergence, jalons nommés de la branche. Au plus un événement par phrase. Une date que le paragraphe ne donne qu'en partie (« Le 30 novembre ») est complétée par l'année que fixe sans ambiguïté le paragraphe précédent ou le titre, comme `335-henri-iv.reference.json` le fait pour le 17 novembre 1600. Les points douteux sont dans `a_relire`.",
+  "a_relire": [
+    "La divergence est l’approbation du protocole par Hitler le 21 octobre 1942 ; son refus d’Anton le 9 novembre peut prétendre au même titre. Le prologue annonce la divergence en deux temps (« en octobre 1942, Pierre Laval conclut… et Hitler décide, après Torch, de s’y tenir ») : à trancher.",
+    "Le document a des retours à la ligne au milieu des phrases : les citations sont écrites sans eux et se retrouvent en mode `normalisee`, pas `exacte`.",
+    "« Le 7, Laval gagne l’Espagne » et « Le 9 novembre » : dates complétées par le paragraphe.",
+    "La conférence de Téhéran « en novembre-décembre 1943 » est datée 1943-11, faute de mieux : un relecteur peut préférer 1943.",
+    "Les sondages de Madrid (« en mars puis en avril 1944 ») sont datés du premier mois.",
+    "La Milice créée en janvier 1943 est classée `evenement_historique` parce que le texte le dit « comme dans notre histoire » ; son rôle dans la branche est ailleurs.",
+    "« la Corse reste française » est daté 1942-11 par le paragraphe (« en novembre 1942 dans notre histoire ») : la date écrite est celle de l’histoire réelle."
+  ],
+  "evenements": [
+    {
+      "citation": "L’armistice du 22 juin 1940 coupe la France en deux zones séparées par une ligne de démarcation",
+      "categorie": "evenement_historique",
+      "date_iso": "1940-06-22",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Pierre Laval, chef du gouvernement depuis le 18 avril 1942, pratique une collaboration d’État",
+      "categorie": "evenement_historique",
+      "date_iso": "1942-04-18",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "les rafles d’août 1942 y précèdent des convois vers Drancy",
+      "categorie": "evenement_historique",
+      "date_iso": "1942-08",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 8 novembre 1942, l’opération Torch débarque à Casablanca, Oran et Alger",
+      "categorie": "evenement_historique",
+      "date_iso": "1942-11-08",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 21 octobre 1942, après une semaine d’aller-retours entre Vichy, Paris et le quartier général, il approuve une note d’une page et demie qui ne sera jamais publiée",
+      "categorie": "evenement_divergence",
+      "date_iso": "1942-10-21",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Darlan, que le hasard place à Alger, négocie avec Murphy et Clark, puis fait cesser le feu le 10 au soir",
+      "categorie": "evenement_historique",
+      "date_iso": "1942-11-10",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 9 novembre, l’OKW demande au Führer l’ordre d’exécuter Anton, conformément au plan tenu prêt depuis deux ans",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1942-11-09",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 11 novembre, au lieu de l’invasion, la zone libre entend à la radio que l’armistice demeure « le fondement des relations franco-allemandes »",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1942-11-11",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Hitler, soucieux de ne pas ouvrir à Mussolini une brèche qu’il ne pourrait refermer, refuse : la Corse reste française",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1942-11",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "que le Conseil national de la Résistance, lorsqu’il se réunit pour la première fois le 27 mai 1943, s’assigne un objectif explicite",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1943-05-27",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "le Comité français de Libération nationale, constitué le 3 juin 1943 après l’éphémère coprésidence Giraud-de Gaulle",
+      "categorie": "evenement_historique",
+      "date_iso": "1943-06-03",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 14 juillet 1943, dans un discours d’Alger radiodiffusé, il déclare",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1943-07-14",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "l’ordonnance du 9 août 1943, qui dans notre histoire proclame l’inexistence juridique du régime",
+      "categorie": "evenement_historique",
+      "date_iso": "1943-08-09",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La Section d’officiers de liaison, que Vichy crée en mars 1943 pour « coordonner l’application du protocole »",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1943-03",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Gabriel Estrangin démissionne de la Section en septembre, rejoint l’ORA",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1943-09",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "l’Italie change de camp le 8 septembre",
+      "categorie": "evenement_historique",
+      "date_iso": "1943-09-08",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Novembre 1943 : réquisition des capacités portuaires de Toulon pour la réparation de navires italiens récupérés",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1943-11",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La Milice de Darnand, créée en janvier 1943 comme dans notre histoire, trouve ici un terrain d’emploi propre",
+      "categorie": "evenement_historique",
+      "date_iso": "1943-01",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En février 1944, Berlin exige — au titre d’une « coopération anti-débarquement » que le protocole n’avait pas prévue — que la flottille de sous-marins sorte en patrouille",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1944-02",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le CFLN exige des Alliés — et obtient difficilement, à la conférence de Téhéran, en novembre-décembre 1943 — l’engagement qu’aucune autorité de Vichy ne sera reconnue dans les territoires libérés",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1943-11",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "rencontre à deux reprises, en mars puis en avril 1944, un émissaire de Laval venu de la zone libre",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1944-03",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Début mai 1944, Hitler, informé par son service de sécurité de sondes franco-américaines, envisage un instant une Margarethe française",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1944-05",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le débarquement de Normandie, le 6 juin 1944, se produit comme dans notre histoire",
+      "categorie": "evenement_historique",
+      "date_iso": "1944-06-06",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 14 juin, un avion de reconnaissance américain est abattu par la DCA française au-dessus de la rade de Toulon",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1944-06-14",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le conseil des ministres du 15 juin est la scène la plus disputée de la branche",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1944-06-15",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le débarquement de Provence, le 15 août 1944, se produit à peu près comme dans notre histoire",
+      "categorie": "evenement_historique",
+      "date_iso": "1944-08-15",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "à Montpellier, Estrangin et le détachement mixte bloquent la route de Nîmes, arrêtent le préfet régional, ouvrent les arsenaux",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1944-08",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 19 août, avant l’entrée des troupes françaises, la rade est garnie de pavillons nationaux",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1944-08-19",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "À Lyon, libéré le 3 septembre, le commissaire Yves Farge trouve une préfecture où le secrétaire général, resté à son poste, a fait détruire par ses propres moyens",
+      "categorie": "evenement_historique",
+      "date_iso": "1944-09-03",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 20 août, Laval quitte Vichy pour Paris",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1944-08-20",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La rencontre, le 6 septembre, tourne court",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1944-09-06",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 7, Laval gagne l’Espagne",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1944-09-07",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "L’arrestation de Pétain, le 8 septembre 1944, par les hommes du commissaire de la République de Clermont-Ferrand",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1944-09-08",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La Haute Cour de justice, instituée par l’ordonnance du 18 novembre 1944 comme dans notre histoire",
+      "categorie": "evenement_historique",
+      "date_iso": "1944-11-18",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le procès de Pétain, ouvert le 23 juillet 1945, suit une instruction plus longue que la nôtre",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1945-07-23",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "la sentence est exécutée le 15 octobre 1945, à la date réelle de sa mort dans notre histoire",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1945-10-15",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le compromis, inscrit dans la Constitution d’octobre 1946, penche vers la seconde lecture",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1946-10",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Son discours de Bayeux, en juin 1946, comporte ici un passage supplémentaire",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1946-06",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "De Gaulle, dont le départ en janvier 1946 suit le même scénario que dans notre histoire",
+      "categorie": "evenement_historique",
+      "date_iso": "1946-01",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La guerre d’Indochine, commencée en décembre 1946 comme dans notre histoire",
+      "categorie": "evenement_historique",
+      "date_iso": "1946-12",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "les modérés et une partie de la MRP défendent l’amnistie, obtenue partiellement en 1947 puis élargie en 1951",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1947",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "L’échec de la CED, le 30 août 1954, est donc ici plus amer",
+      "categorie": "evenement_historique",
+      "date_iso": "1954-08-30",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le contentieux des réparations — la contribution économique de la zone sud à l’effort de guerre allemand — a été soldé en 1949",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1949",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "les sondages de Madrid, révélés en 1947 par une commission parlementaire",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1947",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "la France de la branche présente l’état suivant",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1954-09-17",
+      "niveau": "noyau"
+    }
+  ]
+}

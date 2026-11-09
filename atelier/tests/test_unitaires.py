@@ -377,9 +377,15 @@ def test_une_reference_partielle_ne_rend_ni_rappel_ni_precision(tmp_path):
 
 @pytest.mark.skipif(not CORPUS.is_dir(), reason="corpus absent d'une installation isolée de l'atelier")
 def test_les_references_du_banc_citent_le_texte_mot_pour_mot(domaine):
-    """Une citation qu'on ne retrouve plus signale un texte modifié sous sa référence."""
+    """Une citation qu'on ne retrouve plus signale un texte modifié sous sa référence.
+
+    Les brouillons non relus de `references/brouillons/` sont vérifiés aussi :
+    le banc ne les lit pas, mais un brouillon dont le texte a bougé ferait
+    relire des citations qui n'existent plus.
+    """
     fichiers = sorted(REFERENCES.glob("*.reference.json"))
     assert fichiers
+    fichiers += sorted((REFERENCES / "brouillons").glob("*.reference.json"))
     for fichier in fichiers:
         reference = json.loads(fichier.read_text(encoding="utf-8"))
         texte = charge_document(CORPUS.parent / reference["document"]).texte

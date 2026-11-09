@@ -1,0 +1,309 @@
+{
+  "document": "scenarios_par_classe/02 - II. Moyen Âge/210 - Les Valois disparaissent à Poitiers/scenario.md",
+  "exhaustive": false,
+  "relu": false,
+  "note": "BROUILLON NON RELU. Écrit le 9 novembre 2026 par Claude, sur le texte seul, sans voir aucune extraction de l'atelier, selon les règles de `179-varron.reference.json` ; il n'a pas la valeur d'une référence corrigée à la main tant que François ne l'a pas relu, et il reste hors du dossier que lit `atelier banc --references`. Il ne relève que le noyau (`exhaustive: false`) : événements réels datés, point de divergence, jalons nommés de la branche. Au plus un événement par phrase. Une date que le paragraphe ne donne qu'en partie (« Le 30 novembre ») est complétée par l'année que fixe sans ambiguïté le paragraphe précédent ou le titre, comme `335-henri-iv.reference.json` le fait pour le 17 novembre 1600. Les points douteux sont dans `a_relire`.",
+  "a_relire": [
+    "La divergence est la mort de Jean II (« Le roi meurt avant d'être conduit hors du champ ») et non le coup ou la mêlée qui la précèdent : à confirmer, la phrase « Le 19 septembre 1356, dans la mêlée… » pourrait aussi la porter.",
+    "Plusieurs dates sont complétées par l'année du paragraphe précédent, comme 335 l'a fait pour le 17 novembre 1600 : le 30 novembre (1357), la mort de Louis le 18 février (1360), « En mars » (1358), « En juin » (1358), le serment de Troyes (1376), Louis reconnu roi (1358), Tours (1358), le titre royal pris par Charles (1356). Chacune est à garder ou à remettre à null.",
+    "« Philippe d'Orléans vit encore… à la différence de sa mort historique en 1375 » : la date écrite est celle de la mort réelle, pas de l'événement de la branche ; laissée nulle.",
+    "La Jacquerie et la répression de juin sont classées `evenement_historique` parce que le texte ne les donne pas pour propres à la branche ; la répression est conduite par le Navarrais comme dans l'histoire réelle.",
+    "Le rapprochement de Jean II mort et de Philippe mort le même soir donne deux événements dans deux phrases ; un relecteur peut préférer n'en garder qu'un."
+  ],
+  "evenements": [
+    {
+      "citation": "En 1328, les grands reconnaissent Philippe VI de Valois après la mort de Charles IV",
+      "categorie": "evenement_historique",
+      "date_iso": "1328",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Jean II fait arrêter Charles de Navarre à Rouen le 5 avril 1356",
+      "categorie": "evenement_historique",
+      "date_iso": "1356-04-05",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Dans l'histoire réelle, Étienne Marcel obtient des réformes en 1357",
+      "categorie": "evenement_historique",
+      "date_iso": "1357",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Près de Nouaillé, l'armée de Jean II affronte celle d'Édouard de Woodstock, prince de Galles",
+      "categorie": "evenement_historique",
+      "date_iso": "1356-09-19",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le roi meurt avant d'être conduit hors du champ",
+      "categorie": "evenement_divergence",
+      "date_iso": "1356-09-19",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "son fils ne survit pas à la soirée",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1356-09-19",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Dans ses actes, il prend le titre royal",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1356",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Au début de 1357, les assemblées réunies à Paris lient une nouvelle levée à la présence de réformateurs dans le conseil",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1357",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Une ordonnance de mars reprend ces concessions",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1357-03",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "À l'automne 1357, une combinaison de complicité, de pression militaire et de promesses d'amnistie permet la sortie du Navarrais de sa détention",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1357",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 30 novembre, Marcel organise son entrée dans Paris",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1357-11-30",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 22 février 1358, une foule armée entre au palais de la Cité",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1358-02-22",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Charles meurt dans l'heure",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1358-02-22",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Louis, le deuxième fils de Jean II, est reconnu par les fidèles de la dynastie hors de Paris",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1358",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En mars, il reçoit la garde militaire de la ville, sous réserve des franchises et d'une enquête sur le meurtre",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1358-03",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Au printemps, des communautés du Beauvaisis et du Valois refusent les réquisitions, attaquent des maisons seigneuriales",
+      "categorie": "evenement_historique",
+      "date_iso": "1358",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En juin, ses hommes participent à une répression qui lui rend des fidélités rurales",
+      "categorie": "evenement_historique",
+      "date_iso": "1358-06",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Marcel survit ici à l'été 1358",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1358",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Il rassemble à Tours des officiers échappés de Paris, des prélats et des représentants de villes ligériennes",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1358",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En février 1359, une convention conclue près de Bordeaux prévoit l'évacuation de plusieurs forteresses disputées en Saintonge",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1359-02",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Louis accepte de résider sous garde anglaise jusqu'à l'exécution du premier ensemble de clauses",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Son mariage projeté avec Marie de Blois n'aboutit pas",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Il meurt le 18 février",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1360-02-18",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 9 avril 1361, à l'ouest de La Charité-sur-Loire, des hommes liés à un capitaine navarrais attaquent son convoi",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1361-04-09",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Jean reçoit un coup de lance et meurt avant la nuit",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1361-04-09",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Philippe de Rouvres meurt sans enfant en novembre 1361, comme dans l'histoire réelle",
+      "categorie": "evenement_historique",
+      "date_iso": "1361-11",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Dans cette chronologie, leur fils Sanche naît en 1362",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1362",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 17 novembre 1362, une assemblée réunie à Paris reconnaît Charles de Navarre comme roi de France sous condition de confirmations écrites",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1362-11-17",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En avril 1363, les représentants des principaux intérêts du duché acceptent le Navarrais comme gardien provisoire",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1363-04",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le sacre a lieu à Reims le 18 juin 1363",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1363-06-18",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Philippe, le fils de Jean II mort à Poitiers, ne reçoit aucun duché en 1363",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1363",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La reconnaissance ducale suit en 1364",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1364",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1365, la libération d'Orléans accompagne sa renonciation à prendre les armes pour la couronne",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1365",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Des conférences s'ouvrent en 1365 autour d'une reconnaissance de la possession anglaise en Aquitaine contre une longue trêve",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1365",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le traité réel de Brétigny n'existe pas dans cette branche",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le Navarrais accepte en 1366 une trêve de trois ans renouvelable",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1366",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1366, une médiation soutenue par les villes marchandes établit dans cette branche un règlement favorable à Montfort",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1366",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1368, le roi exige un renouvellement des aides pour payer les garnisons normandes et les sûretés bourguignonnes",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1368",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Une transaction de décembre 1368 retire Marcel des affaires municipales",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1368-12",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 6 mai 1369, une assemblée tenue à Sens arrête un compromis fiscal pour plusieurs pays de langue d'oïl",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1369-05-06",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1370, le conseil prévoit huit cents hommes d'armes répartis entre plusieurs places",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1370",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1372, les négociateurs anglais acceptent de prolonger l'accord",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1372",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Elle obtient en 1373 une fondation de prières pour ses frères",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1373",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Dans cette branche, un accord matrimonial est conclu en 1374, après la prolongation des trêves",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1374",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Marguerite de Male épouse Edmond en 1375",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1375",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Une réunion tenue à Troyes au printemps reçoit le serment de Sanche",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1376",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Philippe d'Orléans vit encore dans cette branche, à la différence de sa mort historique en 1375",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "il vit encore en septembre 1376",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1376-09",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Charles de Navarre exerce la royauté française depuis Paris",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1376-09-19",
+      "niveau": "noyau"
+    }
+  ]
+}
