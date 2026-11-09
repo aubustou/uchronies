@@ -2,24 +2,38 @@ schema_version: 2
 numero: '8'
 slug: la-nouvelle-guinee-devient-un-grand-foyer-de-civilisation
 titre: La Nouvelle-Guinée devient un grand foyer de civilisation
-resume: Les hautes terres de Nouvelle-Guinée transforment tôt leur agriculture végétale en grands aménagements collectifs ; quand les Austronésiens arrivent, ils rencontrent une vieille civilisation montagnarde organisée.
+resume: Vers 3000 av. J.-C., un drainage partagé à Kuk soutient une croissance durable et des chefferies
+  montagnardes. Leurs réseaux de jardins, de relais et de ports aboutissent en 1901 à une union capable
+  de négocier avec les puissances coloniales, mais traversée de dettes et d’inégalités.
 date_divergence: '-3000'
 precision_date: annee
 lieux_divergence:
 - nom: Kuk Swamp, Papouasie-Nouvelle-Guinée
-  latitude: -5.7833
-  longitude: 144.3167
+  latitude: -5.78371
+  longitude: 144.33172
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  Dans les hautes terres de Nouvelle-Guinée, la longue tradition de gestion des marais et de culture végétale autour de Kuk Swamp produit, vers 3000 av. J.-C., une croissance démographique plus forte que dans notre histoire. Les communautés élargissent les canaux de drainage et d'irrigation, bâtissent des terrasses, fortifient de grands villages et organisent la répartition de l'eau et des terres à l'échelle de plusieurs vallées.
+premisse_complete: 'Vers 3000 av. J.-C., plusieurs communautés de la marge occidentale du marais de Kuk
+  relient leurs fossés à un exutoire entretenu ensemble. Ce Premier Accord des prises réduit les pertes
+  de récoltes et soutient une croissance démographique durable. La garde des ouvrages se transmet dans
+  certaines maisons : la sécurité alimentaire progresse avec les obligations de travail et les dépendances
+  héréditaires.
 
 
-  Ces travaux imposent des chefferies durables, des rituels communs et une spécialisation artisanale. L'intérieur papou ne se réduit plus à une mosaïque de communautés isolées : il devient un ensemble de sociétés montagnardes anciennes, assez denses et coordonnées pour peser sur toutes les routes de l'île.
+  Les jardins, les relais de portage et les accords entre bassins constituent un foyer montagnard dense,
+  sans empire unifié. Les intermédiaires littoraux négocient avec les navigateurs austronésiens et conservent
+  leurs propres intérêts. Des ligues organisent les compensations et les passages ; l’écriture commerciale
+  reste disputée. La patate douce, diffusée dans les hautes terres au XVIIe siècle dans cette branche,
+  permet aux nouvelles pentes de contester les anciens gardiens.
 
 
-  Lorsque les navigateurs austronésiens atteignent les côtes, ils ne rencontrent donc pas une périphérie à contourner, mais des partenaires, des rivaux et des marchés déjà structurés. Les échanges entre le littoral et les hautes terres modifient la colonisation des îles, les langues de circulation et la géographie politique du Pacifique.
+  La Convention des quatre débouchés de 1836 puis le Pacte des Routes et des Eaux de 1869 associent bassins
+  et ports dans une union à deux collèges, aux territoires discontinus. Au 1er juillet 1901, elle protège
+  une autonomie contractuelle face aux puissances industrielles sans représenter toute la Nouvelle-Guinée.
+  L’affaire Desfossés et l’intervention de Nembi montrent les limites de cette réussite : les jardins
+  résistent aux créances commerciales, mais les familles dépendantes, les porteurs et les cultivatrices
+  restent inégalement représentés, tandis que capitaux et armes viennent de l’extérieur.'
 publication:
   format: scenario
   statut: publie
@@ -29,13 +43,44 @@ classement:
   classe: '0'
   periode: Préhistoire
   plausibilite: historique
-  echelle: mondiale
+  echelle: regionale
   dominantes:
-  - sociale
   - institutionnelle
   - infrastructurelle
+  - sociale
+  - economique
   tonalites:
   - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: Comment une coopération agricole durable peut-elle préserver une autonomie collective
+    tout en créant des dépendances héréditaires ?
+  singularite: Cinq millénaires de jardins et de relais produisent une souveraineté contractuelle entre
+    bassins et ports, sans empire insulaire ni conquête du Pacifique.
+  conflit_structurant: Ceux qui garantissent l’eau et les passages transforment leur service en prélèvements
+    ; résister aux puissances étrangères renforce aussi les élites qui parlent au nom des cultivateurs.
+  motifs:
+  - idee-devenue-institution
+  - empire-des-flux
+  - confederation-instable
+entites:
+  personnages:
+  - porte-bois
+  - deux-boutures
+  - voile-rousse
+  - nasse-longue
+  - grand-seuil
+  - feuille-seche
+  - sori-des-deux-rades
+  - wena-des-jardins-hauts
+  - sapar-du-bas-ramu
+  - armand-desfosses
+  - nembi-du-jardin-des-casuarinas
+  personnages_libres:
+  - Bord-Clair
+  organisations:
+  - Ligue des Neuf Traverses
+  - Union des Routes et des Eaux
+  - Desfossés frères

@@ -1,0 +1,7 @@
+# Jaquette — direction et provenance
+
+Image originale générée avec l’outil intégré `imagegen`, puis contrôlée visuellement. Source finale : `jaquette.png`, PNG de 1024 × 1536 pixels. Représentation artistique de la branche alternative, sans valeur de restitution archéologique.
+
+## Prompt de génération
+
+Créer une jaquette originale d’uchronie, peinture historique à l’huile évocatrice et réaliste, format portrait 1024 × 1536, sans aucun texte, titre, logo ni signature. Hautes terres de Nouvelle-Guinée autour du marais de Kuk vers 3000 avant notre ère, à 1500 m, montagnes brumeuses tropicales. Au premier plan quelques cultivateurs papous adultes, femmes et hommes, vêtements simples en fibres végétales sans ornements modernes, travaillent avec bâtons à fouir en bois et outils de pierre à un fossé de drainage partagé ; une traverse de bois règle le niveau de l’eau. Le fossé reflétant le ciel guide le regard vers des jardins de taro sur buttes, bananiers, modestes banquettes agricoles puis un grand village de maisons en bois et chaume, partiellement protégé d’une palissade. Paysage habité et coordonné mais aucune cité monumentale, aucun palais, aucune pyramide. Lumière dorée après la pluie, verts profonds, terre sombre et eau argentée, matière picturale, composition ample donnant autant de poids aux travailleurs qu’au réseau agricole. Aucun métal, ni roue, ni bétail de trait, ni riziculture, ni patate douce, ni écriture. La puissance collective naît du travail des jardins, avec une discrète ambiguïté entre coopération et contrôle.
