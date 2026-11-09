@@ -30,8 +30,8 @@ notes_conception: |-
   marchés, élections et équipements qui permettent à Champnétery de devenir un
   petit centre de services sans supprimer l’influence de Saint-Léonard.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: IV
