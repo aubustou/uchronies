@@ -9,8 +9,8 @@ date_divergence: '-3000'
 precision_date: annee
 lieux_divergence:
 - nom: Kuk Swamp, Papouasie-Nouvelle-Guinée
-  latitude: -5.78371
-  longitude: 144.33172
+  latitude: -5.7837
+  longitude: 144.3317
 source_idee:
   type: originale
   auteur: moi
