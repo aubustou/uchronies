@@ -1,0 +1,11 @@
+schema_version: 1
+slug: charles-x
+nom: Charles X
+fictif: false
+qualite: Roi de France de 1824 à 1830, signataire de l’ordonnance de 1826
+naissance: '1757-10-09'
+mort: '1836-11-06'
+alias:
+- Comte d’Artois
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_X

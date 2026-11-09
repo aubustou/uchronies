@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jacques-joseph-corbiere
+nom: Jacques-Joseph Corbière
+fictif: false
+qualite: Ministre de l’Intérieur de 1821 à 1828
+naissance: '1766'
+mort: '1853'
+alias:
+- Corbière
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques-Joseph_Corbi%C3%A8re
+nom_de_tri: Corbière, Jacques-Joseph
