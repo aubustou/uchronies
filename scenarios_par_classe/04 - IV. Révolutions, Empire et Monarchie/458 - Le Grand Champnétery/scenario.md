@@ -230,8 +230,8 @@ La guerre de 1870 et les débuts de la République déplacent les querelles sans
 familles attendent des nouvelles des mobilisés ; les comptes reviennent ensuite. La réparation d'une
 école différée avant la guerre ne cesse pas d'être nécessaire après elle.
 
-Dans l'histoire réelle, Cheissoux réclame sa séparation de Bujaleuf à partir de 1871 et devient une
-commune en 1905. La notice municipale évoque notamment les chemins, l'école et la chapelle parmi les
+Dans l'histoire réelle, huit habitants de Cheissoux demandent au préfet, en 1871, la séparation
+d'avec Bujaleuf, et la section devient une commune par décret du 14 février 1905. La notice municipale évoque notamment les chemins, l'école et la chapelle parmi les
 griefs. Dans la branche, ces motifs nourrissent une contestation dirigée contre Champnétery ;
 l'issue réelle n'est pas reconduite automatiquement.
 
