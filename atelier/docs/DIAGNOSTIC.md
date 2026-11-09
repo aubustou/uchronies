@@ -1049,9 +1049,118 @@ extrait » dans `banc.md`, séparent l'omission, qui demande une consigne ou une
 relecture, de la fusion, que l'alerte de la citation à cheval désigne déjà au
 correcteur.
 
-Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement activé,
-l'énergie de la machine complète, et la précision sur un document du corpus,
-qui demande une référence exhaustive.
+**Le raisonnement désactivé, moyen et complet (8 et 9 novembre 2026).** Trois
+conditions, cinq passes chacune sur 179, entrelacées par tour — désactivé,
+moyen, complet, puis le tour suivant — : quinze passes, quatre heures cinquante
+de machine. Domaine 0.6, code de `0ece1df6`, configuration copiée
+d'`atelier.toml.exemple` et relue dans les quinze `resultat.json` : une seule
+hors du raisonnement — décodage guidé, température 0, graine 0, segments de
+6 000, `max_jetons` 16 384 — et une seule empreinte de consigne,
+`59e485596248c570`. Seule la ligne `chat_template_kwargs` change :
+`enable_thinking = false`, puis `true` avec `medium_effort = true`, puis `true`
+seul. Le gabarit du modèle traduit l'effort moyen en ajoutant
+« {reasoning effort: efficient} » au dernier message de l'utilisateur ; le
+serveur sépare la réflexion de la réponse par le parseur `nemotron_v3`, si bien
+que le décodage guidé ne contraint que la réponse.
+
+| raisonnement | extraits | rappel | noyau | précision | catégories | dates | couverture | Galien |
+|---|---|---|---|---|---|---|---|---|
+| désactivé | 56 [51–71] | 0,532 [0,468–0,660] | 0,707 [0,610–0,829] | 0,886 [0,831–0,893] | 0,915 [0,900–0,919] | 0,769 [0,650–0,857] | 0,607 [0,554–0,732] | 1, 3, 3, 1, 1 |
+| moyen | 47 [42–50] | 0,426 [0,394–0,457] | 0,683 [0,634–0,829] | 0,860 [0,851–0,881] | 0,838 [0,800–0,953] | 0,588 [0,533–0,706] | 0,625 [0,500–0,679] | 3, 3, 3, 3, 3 |
+| complet | 80 [65–90] | 0,702 [0,489–0,745] | 0,902 [0,659–0,927] | 0,738 [0,708–0,825] | 0,913 [0,879–0,932] | 0,696 [0,632–0,800] | 0,732 [0,500–0,804] | 3, 3, 3, 3, 3 |
+
+| raisonnement | minutes par passe | jetons en sortie | réponses tronquées | segments perdus |
+|---|---|---|---|---|
+| désactivé | 3,1 [3,0–3,8] | 12 707 [12 282–15 919] | 0 | 0 |
+| moyen | 10,6 [9,2–11,2] | 34 005 [30 075–36 120] | 0 | 0 |
+| complet | 43,2 [41,4–49,4] | 150 467 [143 131–168 804] | 6 [5–7] | 0 [0–1] |
+
+Le critère de séparation complète, sur les trois paires :
+
+| mesure | paires séparées |
+|---|---|
+| temps machine, jetons en sortie | les trois : complet > moyen > désactivé |
+| rappel d'ensemble | complet > moyen ; désactivé > moyen |
+| événements extraits | complet > moyen ; désactivé > moyen |
+| précision | désactivé > complet ; moyen > complet |
+| rappel du noyau, catégories, dates, couverture | aucune |
+
+**Le raisonnement complet ne tient pas dans le plafond de jetons livré.** Le
+raisonnement et la réponse partagent `max_tokens` (§ 2). À 16 384, le
+raisonnement complet tronque cinq à sept réponses par passe sur cinq segments :
+la première tentative de trois ou quatre segments sur cinq atteint le plafond, et la
+nouvelle tentative, qui montre au modèle sa réponse refusée, passe en général.
+Une passe sur cinq a perdu un segment entier après trois troncatures, et c'est
+elle qui rend 0,659 de noyau et 0,500 de couverture quand les quatre autres
+rendent 0,829 à 0,927 et 0,696 à 0,804. Le plafond n'a pas été relevé pour
+cette condition seule : c'eût été comparer deux configurations. Ce qui est
+mesuré ici est donc le raisonnement complet *tel que l'atelier le livre*, nouvelles
+tentatives comprises, et non ce qu'il rendrait sans plafond.
+
+**Ce qui se démontre.** Le coût, sans ambiguïté : le raisonnement moyen
+multiplie le temps machine par 3,4 et le complet par 14, avec des séries
+complètement séparées. Le complet échange de la précision contre du volume :
+il extrait plus d'événements que le moyen, avec un rappel d'ensemble plus haut,
+et sa précision passe sous celle des deux autres conditions, 0,738 contre 0,886
+et 0,860. Le moyen, lui, perd face au désactivé sur le rappel d'ensemble et le
+nombre d'événements, et ne gagne sur aucune mesure : trois fois plus cher pour
+moins de texte relevé.
+
+**Ce qui ne se démontre pas.** Le raisonnement complet rend la meilleure
+médiane de rappel du noyau jamais mesurée sur 179, **0,902** — au-dessus du
+seuil de 0,85 —, mais son étendue descend à 0,659, et elle recouvre celle du
+désactivé, 0,610 à 0,829. Le seuil est franchi par la médiane et par trois
+passes sur cinq ; une condition dont les passes encadrent le seuil n'est pas
+déclarée suffisante (`PROTOCOLE.md`), et l'écart au désactivé ne se déclare pas.
+Il est aussi le seul des trois à ne manquer aucun fait du noyau dans ses cinq
+passes, contre trois pour le désactivé et cinq pour le moyen — avec la réserve
+déjà dite : ce compte favorise les conditions dispersées. Les dates ne séparent
+rien, et aucune condition ne s'approche de 0,95 : 0,769, 0,588 et 0,696.
+
+**La phrase de Galien se découpe sous raisonnement, et le désactivé la découpe
+aussi.** Moyen et complet tirent trois événements de « Galien arrive à Rome en
+161, quitte la ville en 166, puis est rappelé auprès de Marc Aurèle en 168 »
+dans leurs dix passes ; l'alerte « années citées » n'y sonne jamais. C'est le
+découpage de 0.4 retrouvé sans retirer le paragraphe du changement d'état
+collectif, donc sans la perte de rappel d'ensemble que cet arbitrage écartait.
+Mais la condition désactivée — c'est-à-dire exactement la condition 0.6 de la
+série du 7 novembre, même consigne et même configuration — découpe la phrase dans
+deux passes sur cinq, quand 0.6 ne la découpait dans aucune. Il faut donc
+reprendre l'énoncé publié plus haut : « zéro sur cinq » valait pour la série du
+7 novembre, pas pour la consigne. Sur dix passes, 0.6 découpe la phrase deux
+fois ; 0.4 la découpait cinq fois sur cinq. La régression reste là, elle est
+moins entière qu'écrit.
+
+**La même condition, deux soirs de suite.** Le désactivé de cette série et le
+0.6 du 7 novembre sont la même condition, à deux jours d'écart, et c'est la
+première mesure directe de la dérive du serveur entre deux séries. Aucune des
+sept mesures du banc ne les sépare : noyau 0,707 [0,610–0,829] contre 0,659
+[0,585–0,780], rappel d'ensemble 0,532 contre 0,489, précision 0,886 contre
+0,868, dates 0,769 contre 0,783. Les étendues d'aujourd'hui sont un peu plus
+larges — 51 à 71 événements contre 51 à 60. Une série à cinq passes se compare
+donc à une autre faite un autre jour, sans plus de garantie que celle-là : le
+critère de séparation ne voit pas de dérive, il ne prouve pas qu'il n'y en a pas.
+
+**Ce qu'on en retient pour l'atelier.** Rien n'est changé dans la configuration
+livrée, qui reste en raisonnement désactivé : c'est la seule des trois
+conditions qui ne soit dépassée sur aucune mesure séparée, et elle coûte
+quatorze fois moins de machine que le complet. Le raisonnement complet est la
+piste qui reste ouverte, pour le noyau et pour l'énumération, mais il ne se
+juge pas avec un plafond qui le tronque une réponse sur deux : la mesure suivante
+est la même série avec `max_jetons` relevé pour **les trois** conditions — le
+désactivé et le moyen n'approchent jamais du plafond actuel, 5 682 et 13 464
+jetons au plus par appel, et un plafond plus haut ne devrait donc rien changer
+pour eux, ce que la série vérifiera —, puis 335, dont la passe complète
+prendrait plus d'une heure, soit environ huit heures de machine pour quinze
+passes.
+
+Les quinze passes, `serie.sh`, `agreger.py` et `separer.py` sont sur le Spark
+dans `atelier/banc/raisonnement-179-2026-11-08/`, hors suivi git, avec
+`mesures-cinq.json`.
+
+Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement complet
+sans plafond qui le tronque, l'énergie de la machine complète, et la précision
+sur un document du corpus, qui demande une référence exhaustive.
 
 ## 6. Architecture minimale retenue
 
@@ -1094,8 +1203,13 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    devancière, la règle d'énumération et le changement d'état collectif n'y
    séparent rien, et 0.6 dépasse 0.4 en couverture et en nombre d'événements
    sans qu'aucune mesure la place en dessous (§ 5). Restent, chacun demandant
-   ses cinq passes : le raisonnement désactivé, moyen et complet, et la
-   température 0 contre 1. ~~La date plus fine que sa formulation~~
+   ses cinq passes : ~~le raisonnement désactivé, moyen et complet~~ — mesuré
+   sur 179 le 9 novembre 2026 (§ 5) : le moyen coûte 3,4 fois plus de machine
+   et ne gagne rien, le complet 14 fois plus, perd de la précision et tronque
+   ses réponses au plafond de 16 384 jetons ; son rappel du noyau, 0,902
+   [0,659–0,927], n'est pas séparé du désactivé. À refaire avec un plafond
+   relevé pour les trois conditions, puis sur 335 —, et la température 0
+   contre 1. ~~La date plus fine que sa formulation~~
    (« 1761 à 1774 » rendu `1761-12-31`) : ramenée par le code à la précision
    écrite le 8 novembre 2026, avec une alerte (§ 5).
 4. Constituer les dix références corrigées à la main (voir `PROTOCOLE.md`).
@@ -1119,7 +1233,8 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    contenu, ce qui justifiait de refaire l'étape 3 avant d'ajouter une règle. ~~La citation qui franchit une frontière de phrase.~~ Mesurée
    et signalée par le code le 7 novembre 2026, sans toucher à la consigne.
    ~~Le découpage des énumérations.~~ Il n'était pas intermittent : à cinq
-   passes il opère cinq fois sur cinq en 0.4 et zéro fois sur cinq en 0.6, et
+   passes il opère cinq fois sur cinq en 0.4 et zéro fois sur cinq en 0.6 — deux
+   sur cinq dans la série du raisonnement, même condition, deux jours plus tard —, et
    c'est le paragraphe du changement d'état collectif qui le défait. Trois
    candidates ont été mesurées le 7 novembre 2026 au soir — la règle déplacée,
    une phrase de frontière, le paragraphe déplacé — et aucune ne le retrouve
