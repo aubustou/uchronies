@@ -10,7 +10,7 @@
     "Faits réels repris tels quels, classés `evenement_historique` : Tours ouvert le 25 décembre 1920, l’acquittement de Villain, Munich, le pacte germano-soviétique, le Vél d’Hiv, Sétif, Blum-Byrnes. Le 4 août 1914 est uchronique, parce que Jaurès vote : la phrase citée est celle du vote du groupe, à confronter à la suivante (« Jaurès vote avec ses camarades »).",
     "« Il ne les attendra pas » (la Cagoule interceptée, 9 juin 1937) est daté 1937-06 : la veille du 9 juin, donc le 8, n’est pas écrit.",
     "« Le congrès fondateur… du 14 au 18 juillet 1946 » est daté du premier jour.",
-    "Coquilles du scénario relevées en passant, hors de ce brouillon : « réécuit » (l. 51), « raflle » (l. 409, citée ici telle quelle), « governmental » (l. 321), « places aux Refugees » (l. 325), « tondesurs » (l. 455). Corriger « raflle » obligera à corriger la citation.",
+    "Le scénario portait cinq coquilles, corrigées par !370 : « réécuit », « raflle », « governmental », « places aux Refugees », « tondesurs ». La citation du Vél d’Hiv s’arrête avant « rafle » pour se retrouver dans le texte avant comme après la correction ; le relecteur peut la rallonger une fois !370 fusionnée.",
     "Relevé automatique, exhaustif : dates dont l’année n’est pas écrite dans le paragraphe de leur citation, et que j’ai donc complétées par le contexte (paragraphe précédent ou titre) — « Le Bureau socialiste international, réuni à Bruxelles les… » → 1914-07 ; « Le 31 juillet au matin, il obtient de Viviani, pour le gr… » → 1914-07-31 ; « Villain tire à l'instant où Jaurès, la photographie de la… » → 1914-07-31 ; « Villain, renversé et maîtrisé par les convives et les pas… » → 1914-07-31 ; « Le 1er août, les affiches de mobilisation recouvrent les… » → 1914-08-01 ; « Le 4 août, le groupe socialiste vote les crédits de guerr… » → 1914-08-04 ; « quarante-deux condamnations à mort sont commuées après qu… » → 1917 ; « Jaurès, soixante et un ans, prend la tribune le 29 décembre » → 1920-12-29 ; « Nguyễn Ái Quốc vote la motion Jaurès » → 1920-12 ; « Le 12 février, la contre-manifestation emplit les grands… » → 1934-02-12 ; « Jaurès a confié ce ministère à Esther Zeldin » → 1936 ; « Il ne les attendra pas » → 1937-06 ; « Ses funérailles, le 4 août, rassemblent ce que la France… » → 1938-08-04 ; « le 26, le gouvernement Daladier dissout les organisations… » → 1939-09-26 ; « Avant de quitter Paris, la direction clandestine, réunie… » → 1940-07-19."
   ],
   "evenements": [
@@ -315,7 +315,7 @@
       "niveau": "noyau"
     },
     {
-      "citation": "Le 16 juillet 1942, la police française raflle le Vél d'Hiv",
+      "citation": "Le 16 juillet 1942, la police française",
       "categorie": "evenement_historique",
       "date_iso": "1942-07-16",
       "niveau": "noyau"
