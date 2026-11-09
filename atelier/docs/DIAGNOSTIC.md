@@ -1205,8 +1205,8 @@ trois événements dans une passe sur cinq de chaque condition, et l'alerte
 température n'est donc pas une voie vers l'énumération que 0.4 obtenait.
 
 **La condition livrée, trois jours de suite.** La température 0 de cette série
-est, à la consigne et à la configuration près, la condition 0.6 du 7 novembre et
-la condition désactivée du 8 novembre. Le code a avancé entre-temps, de
+est la condition 0.6 du 7 novembre et la condition désactivée du 8 novembre :
+même consigne, même configuration, seul le code diffère. Il a avancé de
 `0ece1df6` à `89f579c7` : la précision ramenée à ce que le texte écrit et le
 rattachement des noms courts de personnages. Le premier ne retouche aucune date
 dans ces dix passes — aucune alerte « précision réduite » — et le second ne
