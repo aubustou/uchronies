@@ -1,6 +1,8 @@
 schema_version: 1
 slug: postumus
 nom: Postumus
+alias:
+- Postume
 fictif: false
 qualite: Usurpateur romain du IIIe siècle
 mort: 0269

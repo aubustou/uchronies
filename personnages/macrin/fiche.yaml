@@ -1,0 +1,10 @@
+schema_version: 1
+slug: macrin
+nom: Macrin
+fictif: false
+qualite: Préfet du prétoire puis empereur romain de 217 à 218
+alias:
+  - Marcus Opellius Macrinus
+mort: '0218'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Macrin

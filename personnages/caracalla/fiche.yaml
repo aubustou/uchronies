@@ -1,0 +1,12 @@
+schema_version: 1
+slug: caracalla
+nom: Caracalla
+fictif: false
+qualite: Empereur romain, auteur de la Constitutio Antoniniana en 212
+alias:
+  - Lucius Septimius Bassianus
+  - Marcus Aurelius Severus Antoninus
+naissance: '0188-04-04'
+mort: '0217-04-08'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Caracalla

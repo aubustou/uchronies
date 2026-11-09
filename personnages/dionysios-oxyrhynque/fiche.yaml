@@ -1,0 +1,8 @@
+schema_version: 1
+slug: dionysios-oxyrhynque
+nom: Dionysios d’Oxyrhynque
+fictif: true
+qualite: Praticien fictif d’Oxyrhynque, fils d’Aurelius Apion et héritier de ses archives
+alias:
+  - Dionysios, fils d’Apion
+mort: '0258'
