@@ -44,17 +44,17 @@ approximation, que le script décrit en entier :
 
 | Scénario | Classe, divergence | Mots | Car. par paragraphe | Années pour mille mots | Reculs (indice) |
 |---|---|---|---|---|---|
-| 179 | I, -37 | 3 969 (p1) | 434 (p88) | 4,8 (p11) | — |
-| 210 | II, 1356 | 10 465 (p80) | 276 (p46) | 8,1 (p43) | 0,59 (p68) |
-| 335 | III, 1600 | 8 848 (p49) | 193 (p15) | 11,9 (p82) | 0,29 (p48) |
-| 830 | VIII, 1954 | 11 355 (p89) | 290 (p53) | 6,4 (p25) | 0,10 (p20) |
-| 705 | VII, 1942 | 11 324 (p89) | 753 (p99) | 15,5 (p93) | 0,03 (p8) |
-| 1109 | XI, 2004 | 9 600 (p70) | 331 (p65) | 11,4 (p77) | 0,62 (p70) |
-| 1201 | XII, 2019 | 8 952 (p54) | 127 (p4) | 4,9 (p12) | 0,33 (p51) |
-| 1412 | XIV, 1995 | 5 970 (p8) | 113 (p1) | 10,1 (p63) | 0,62 (p71) |
-| 1519 | XV, 1793 | 8 606 (p45) | 479 (p91) | 6,6 (p26) | 0,26 (p44) |
-| 1604 | XVI, 2032 | 11 017 (p86) | 125 (p3) | 5,2 (p14) | 0,21 (p39) |
-| *602* | *VI, 1914* | *17 904 (p100)* | *474 (p91)* | *20,9 (p96)* | *0,45 (p61)* |
+| 179 | I, -37 | 3 969 (p1) | 434 (p88) | 4,8 (p14) | — |
+| 210 | II, 1356 | 10 465 (p80) | 276 (p46) | 6,7 (p34) | 0,59 (p68) |
+| 335 | III, 1600 | 8 848 (p49) | 193 (p15) | 10,3 (p83) | 0,29 (p48) |
+| 830 | VIII, 1954 | 11 355 (p89) | 290 (p53) | 5,4 (p19) | 0,10 (p20) |
+| 705 | VII, 1942 | 11 324 (p89) | 753 (p99) | 12,9 (p93) | 0,03 (p8) |
+| 1109 | XI, 2004 | 9 600 (p70) | 331 (p65) | 9,8 (p78) | 0,62 (p70) |
+| 1201 | XII, 2019 | 8 952 (p54) | 127 (p4) | 4,7 (p13) | 0,33 (p51) |
+| 1412 | XIV, 1995 | 5 970 (p8) | 113 (p1) | 8,9 (p65) | 0,62 (p71) |
+| 1519 | XV, 1793 | 8 606 (p45) | 479 (p91) | 6,3 (p29) | 0,26 (p44) |
+| 1604 | XVI, 2032 | 11 017 (p86) | 125 (p3) | 4,8 (p14) | 0,21 (p39) |
+| *602* | *VI, 1914* | *17 904 (p100)* | *474 (p91)* | *16,5 (p97)* | *0,45 (p61)* |
 
 Ce que le contrôle établit :
 
@@ -64,7 +64,7 @@ Ce que le contrôle établit :
   à 11 355 et **aucun des dix n'entre dans le dixième le plus long** (au-delà
   de 11 441 mots, jusqu'à 17 904). La difficulté de longueur annoncée n'était
   pas couverte par le haut.
-- La densité de dates (p11 à p93) et la longueur des paragraphes (p1 à p99),
+- La densité de dates (p13 à p93) et la longueur des paragraphes (p1 à p99),
   dont dépend la couverture, sont couvertes d'un bout à l'autre.
 - Les époques vont de -37 à 2032, mais rien entre 1793 et 1942 : les classes V
   et VI (27 scénarios) n'ont aucun représentant.

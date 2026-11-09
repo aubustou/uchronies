@@ -47,7 +47,7 @@ URL = re.compile(r"https?://\S+")
 SANS_MILLIERS = r"(?<!\d)(?<!\d )(?<!\d\u202f)(?<!\d\u00a0)"
 ANNEE = re.compile(SANS_MILLIERS + r"(1[0-9]{3}|20[0-9]{2})(?!\d)" + UNITE)
 ANNEE_COURTE = re.compile(
-    r"(?:\b(?:en|l['’]an|vers|dès|depuis|jusqu['’]en)\s+)([1-9][0-9]{0,2})(?![\d\u202f\u00a0 ]\d)"
+    r"(?:\b(?:en|l['’]an|vers|dès|depuis|jusqu['’]en)\s+)([1-9][0-9]{0,2})(?!\d)(?![\u202f\u00a0 ]\d)"
     + UNITE
     + r"|"
     + SANS_MILLIERS
