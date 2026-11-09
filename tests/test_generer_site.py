@@ -12,6 +12,7 @@ from pathlib import Path
 from subprocess import CompletedProcess
 from unittest.mock import patch
 
+import yaml
 from PIL import Image
 
 from uchronies.renumerer import numero_pour_position, renomme_classe
@@ -21,6 +22,7 @@ from uchronies.site import (
     charge_personnages,
     charge_schema,
     charge_uchronies,
+    charge_vignettes,
     dates_ajout_git,
     dates_publication_git,
     ecrit_fiche,
@@ -44,6 +46,7 @@ from uchronies.verifier import (
     verifie_relations,
     verifie_style_fiche,
 )
+from uchronies.verifier import main as verifie_corpus
 
 RACINE_DEPOT = Path(__file__).resolve().parents[1]
 
@@ -62,6 +65,180 @@ class TestRenduMarkdown(unittest.TestCase):
         )
         self.assertIn("<p>Le paragraphe suivant reste distinct.</p>", html)
         self.assertNotIn("<p>Nostradame ne connaît pas le</p>", html)
+
+
+class TestVignettes(unittest.TestCase):
+    def setUp(self) -> None:
+        temporaire = tempfile.TemporaryDirectory()
+        self.addCleanup(temporaire.cleanup)
+        self.racine = Path(temporaire.name)
+        self.source = self.racine / "scenarios_par_classe"
+        self.dossier = self.source / "01 - Antiquité" / "100 - Récit de test"
+        for numero, titre, format_editorial in (("100", "Récit de test", "scenario"), ("101", "Prémisse", "premisse")):
+            dossier = self.source / "01 - Antiquité" / f"{numero} - {titre}"
+            dossier.mkdir(parents=True)
+            metadata = {
+                "schema_version": 2,
+                "numero": numero,
+                "slug": f"recit-{numero}",
+                "titre": titre,
+                "resume": "Un chantier transforme la ville.",
+                "date_divergence": "1789",
+                "precision_date": "annee",
+                "source_idee": {"type": "originale", "auteur": "moi"},
+                "publication": {"format": format_editorial, "statut": "publie", "niveau_editorial": "atelier"},
+                "classement": {"classe": "I"},
+                "relations": {"variantes": [], "scenarios_apparentes": []},
+            }
+            (dossier / "fiche.yaml").write_text(
+                yaml.safe_dump(metadata, allow_unicode=True, sort_keys=False), encoding="utf-8"
+            )
+        self.recit = self.dossier / "scenario.md"
+        self.recit.write_text(
+            "# Récit de test\n\n## Prologue\n\nUne ville.\n\n# I. Le chantier\n\nLes plans.\n\n"
+            "## Les ouvriers\n\nLe chantier avance.\n\n# II. La mise en service\n\nLe train circule.\n",
+            encoding="utf-8",
+        )
+        self.images = self.dossier / "vignettes"
+        self.images.mkdir()
+        Image.new("RGB", (1600, 900), "navy").save(self.images / "Chantier illustré.png")
+        self.manifeste = self.images / "vignettes.yaml"
+        self.entree = {
+            "nom": "Chantier illustré.png",
+            "legende": 'Les plans <secrets> & le "chantier".',
+            "position": "I. Le chantier",
+        }
+        self.ecrit_manifeste([self.entree])
+        shutil.copytree(RACINE_DEPOT / "assets" / "site", self.racine / "assets" / "site")
+        self.sortie = self.racine / "site"
+
+    def ecrit_manifeste(self, entrees: list[dict[str, str]]) -> None:
+        self.manifeste.write_text(
+            yaml.safe_dump({"schema_version": 1, "vignettes": entrees}, allow_unicode=True, sort_keys=False),
+            encoding="utf-8",
+        )
+
+    def test_les_images_sont_placees_apres_le_chapitre_et_ses_sous_parties(self) -> None:
+        genere(self.sortie, self.source)
+        fiche = (self.sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+        figure = fiche.index('<figure class="vignette-scenario">')
+        self.assertLess(fiche.index("Le chantier avance."), figure)
+        self.assertLess(figure, fiche.index('<h2 id="section-ii-la-mise-en-service">'))
+        self.assertEqual(fiche.count('class="vignette-scenario"'), 1)
+        self.assertIn("<figcaption>Les plans &lt;secrets&gt; &amp; le &quot;chantier&quot;.</figcaption>", fiche)
+        self.assertIn('alt="Les plans &lt;secrets&gt; &amp; le &quot;chantier&quot;."', fiche)
+        self.assertRegex(fiche, r"\.\./assets/vignettes/01-100-1\.webp\?v=[0-9a-f]{12}")
+        self.assertIn('width="1200" height="675" loading="lazy"', fiche)
+        with Image.open(self.sortie / "assets" / "vignettes" / "01-100-1.webp") as image:
+            self.assertEqual((image.format, image.size), ("WEBP", (1200, 675)))
+        premisse = (self.sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+        self.assertNotIn('class="vignette-scenario"', premisse)
+
+    def test_le_dernier_chapitre_et_les_anciens_chapitres_en_niveau_deux_sont_illustres(self) -> None:
+        self.recit.write_text(
+            "# Récit de test\n\n## I. Le chantier\n\nLes plans.\n\n"
+            "### Les ouvriers\n\nLe chantier avance.\n\n## II. La mise en service\n\nLe train circule.\n",
+            encoding="utf-8",
+        )
+        self.ecrit_manifeste([self.entree | {"position": "II. La mise en service"}])
+        genere(self.sortie, self.source)
+        fiche = (self.sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+        self.assertEqual(fiche.count('class="vignette-scenario"'), 1)
+        self.assertLess(fiche.index("Le train circule."), fiche.index('<figure class="vignette-scenario">'))
+
+    def test_les_variantes_et_les_noms_historiques_gardent_leurs_propres_images(self) -> None:
+        self.recit.rename(self.dossier / "developpement.md")
+        (self.dossier / "scenario-2.md").write_text(
+            self.recit.with_name("developpement.md").read_text(), encoding="utf-8"
+        )
+        self.ecrit_manifeste(
+            [
+                self.entree | {"legende": "Récit principal."},
+                self.entree | {"legende": "Autre branche.", "scenario": "scenario-2.md"},
+            ]
+        )
+        genere(self.sortie, self.source)
+        fiche = (self.sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+        principal, variante = fiche.split('id="contenu-01-100-2"', 1)
+        self.assertIn("<figcaption>Récit principal.</figcaption>", principal)
+        self.assertNotIn("<figcaption>Autre branche.</figcaption>", principal)
+        self.assertIn("<figcaption>Autre branche.</figcaption>", variante)
+        self.assertNotIn("<figcaption>Récit principal.</figcaption>", variante)
+
+    def test_le_cache_est_reutilise_et_les_derives_disparus_sont_nettoyes(self) -> None:
+        genere(self.sortie, self.source)
+        with patch("uchronies.site.optimise_image_webp", wraps=optimise_image_webp) as optimisation:
+            genere(self.sortie, self.source)
+            optimisation.assert_not_called()
+        self.manifeste.unlink()
+        genere(self.sortie, self.source)
+        self.assertEqual(list((self.sortie / "assets" / "vignettes").iterdir()), [])
+        self.assertTrue((self.images / "Chantier illustré.png").is_file())
+        fiche = (self.sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+        self.assertNotIn('class="vignette-scenario"', fiche)
+
+    def test_le_schema_refuse_les_champs_inconnus_et_les_chemins_non_locaux(self) -> None:
+        for modification in (
+            {"nom": "../image.png"},
+            {"nom": "sous-dossier\\image.png"},
+            {"nom": "image.svg"},
+            {"legende": "   "},
+            {"position": 3},
+            {"scenario": "sources.md"},
+            {"champ_inconnu": "texte"},
+        ):
+            with self.subTest(modification=modification):
+                self.ecrit_manifeste([self.entree | modification])
+                with self.assertRaisesRegex(ValueError, "vignettes.yaml"):
+                    charge_vignettes(self.dossier)
+        self.manifeste.write_text("schema_version: 1\nvignettes: []\n", encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "vignettes.yaml"):
+            charge_vignettes(self.dossier)
+
+    def test_les_references_absentes_ou_ambigues_sont_refusees(self) -> None:
+        for modification, message in (
+            ({"nom": "absente.png"}, "image introuvable"),
+            ({"position": "III. Absent"}, "chapitre introuvable"),
+            ({"position": "Les ouvriers"}, "chapitre introuvable"),
+            ({"scenario": "scenario-9.md"}, "récit introuvable"),
+        ):
+            with self.subTest(modification=modification):
+                self.ecrit_manifeste([self.entree | modification])
+                with self.assertRaisesRegex(ValueError, message):
+                    charge_vignettes(self.dossier)
+        self.ecrit_manifeste([self.entree])
+        self.recit.write_text(self.recit.read_text() + "\n# I. Le chantier\n\nUn autre chantier.\n", encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "chapitre ambigu"):
+            charge_vignettes(self.dossier)
+
+    def test_le_yaml_invalide_et_les_declarations_en_double_sont_refuses(self) -> None:
+        self.manifeste.write_text("schema_version: 1\nvignettes: [\n", encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "YAML invalide"):
+            charge_vignettes(self.dossier)
+        self.manifeste.write_text("schema_version: 1\nschema_version: 1\nvignettes: []\n", encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "clé dupliquée"):
+            charge_vignettes(self.dossier)
+        self.ecrit_manifeste([self.entree, self.entree | {"scenario": "scenario.md"}])
+        with self.assertRaisesRegex(ValueError, "vignette dupliquée"):
+            charge_vignettes(self.dossier)
+
+    def test_une_premisse_ne_peut_pas_declarer_de_vignettes(self) -> None:
+        self.recit.unlink()
+        with self.assertRaisesRegex(ValueError, "scénario développé"):
+            charge_vignettes(self.dossier)
+
+    def test_le_verificateur_et_la_generation_refusent_le_manifeste_invalide(self) -> None:
+        self.ecrit_manifeste([self.entree | {"position": "Chapitre disparu"}])
+        with patch("sys.argv", ["uchronies-verifier", "--source", str(self.source)]):
+            with self.assertRaisesRegex(ValueError, "chapitre introuvable"):
+                verifie_corpus()
+        with self.assertRaisesRegex(ValueError, "chapitre introuvable"):
+            genere(self.sortie, self.source)
+
+    def test_le_schema_embarque_fonctionne_sans_contrat_local(self) -> None:
+        with patch("uchronies.site.trouve_schema", return_value=None):
+            vignettes = charge_vignettes(self.dossier)
+        self.assertEqual([(v.nom, v.position) for v in vignettes], [(self.entree["nom"], self.entree["position"])])
 
 
 class TestFiltrageFrise(unittest.TestCase):
@@ -1658,7 +1835,7 @@ liens:
 
     def test_les_schemas_embarques_restent_identiques_aux_contrats_du_corpus(self) -> None:
         """Une roue installée embarque les mêmes contrats que le dépôt."""
-        for nom in ("fiche.schema.json", "motifs.schema.json", "personnage.schema.json"):
+        for nom in ("fiche.schema.json", "motifs.schema.json", "personnage.schema.json", "vignettes.schema.json"):
             contrat = (RACINE_DEPOT / "schemas" / nom).read_text(encoding="utf-8")
             embarque = resources.files("uchronies").joinpath("schemas", nom).read_text(encoding="utf-8")
             self.assertEqual(embarque, contrat)

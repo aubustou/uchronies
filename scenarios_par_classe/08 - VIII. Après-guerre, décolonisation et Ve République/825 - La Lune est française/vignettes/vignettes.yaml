@@ -1,0 +1,12 @@
+schema_version: 1
+vignettes:
+- nom: First Lunar Footstep from Tourville.png
+  legende: '15 juillet 1971 : Chrétien descend de Tourville et pose le pied sur le sol lunaire.'
+  position: VII. 14-15 juillet 1971 — Le jour où la fête rate son heure
+- nom: Colbert Module Above Earth.png
+  legende: '1988 : le module européen Colbert arrimé à la station internationale, vu depuis l’extérieur.'
+  position: X. 1981-1992 — Le rêve revient par l'orbite
+- nom: Rediscovering the Tourville Landing Site.png
+  legende: '2015 : le site de Tourville photographié par Séléné-1, avec le matériel resté sur place et
+    les traces de l’expédition.'
+  position: XII. 2009-2026 — De la première trace au droit de revenir

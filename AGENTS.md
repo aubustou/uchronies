@@ -9,7 +9,10 @@ also contain `scenario.md` (or the supported legacy names
 `scenario-complet.md` and `developpement.md`). Numbered variants named
 `scenario-<n>.md` are also supported and rendered as separate tabs. A scenario
 directory may contain `sources.md` for its bibliography, and a `video-intro.webm`
-(or `.mp4`) that plays over its jacket before revealing it.
+(or `.mp4`) that plays over its jacket before revealing it. Illustrative images
+live in `vignettes/`, with a `vignettes.yaml` manifest declaring each filename,
+caption and chapter title; its contract is `schemas/vignettes.schema.json`.
+The generator places each image at the end of its chapter and publishes a WebP.
 
 `uchronies-generer` reads that content and produces the static site: an
 editorial home page (`index.html`), one page per scenario
@@ -160,6 +163,22 @@ regard and replaces the former diptyque/constellation distinction. Its members
 have no number. `relations.variantes` is directional: a variant points to its canonical scenario;
 `relations.scenarios_apparentes` is reciprocal and must be declared by both fiches.
 
+## Skills du dépôt
+
+Pour créer ou réviser des illustrations, lire le skill correspondant avant de
+générer les images :
+
+- [couvertures-uchronies](skills/couvertures-uchronies/SKILL.md) : une couverture
+  de motif structurant, de cycle ou de miroir ;
+- [illustrations-uchronies](skills/illustrations-uchronies/SKILL.md) : trois scènes
+  distinctes tirées du récit complet d'un scénario.
+
+Ces skills retrouvent leurs cibles dans les sources locales par nom, slug ou
+numéro de scénario, sans demander d'URL. Les motifs et parcours n'ont pas de
+numéro global : un numéro de scénario sert à retrouver les ensembles auxquels
+il appartient, avec clarification si plusieurs conviennent. Les illustrations
+de scénario s'intègrent par leur manifeste `vignettes/vignettes.yaml`.
+
 ## Content, Style, and Naming
 
 Keep prose and user-facing metadata in French. Name a new directory
@@ -184,7 +203,9 @@ runtime dependencies, and French identifiers/messages.
 Images and videos are committed as sources: a scenario's `jaquette.png` at
 1024 × 1536, a character's `portrait.*`, a parcours' `couverture.*`, a
 `video-intro.webm`. The generator derives every published WebP, so derived
-files are never committed. Every replaced version of a binary stays in the
+files are never committed. A scenario's `vignettes/` holds the final illustrative
+images and their `vignettes.yaml` manifest, never intermediate renders.
+Every replaced version of a binary stays in the
 history forever: as of October 2026 the repository history holds 2.8 GiB of
 PNG for 0.55 GiB of current PNG. Commit a visual once it is final, do not
 regenerate one in place without an editorial reason, and keep benchmark

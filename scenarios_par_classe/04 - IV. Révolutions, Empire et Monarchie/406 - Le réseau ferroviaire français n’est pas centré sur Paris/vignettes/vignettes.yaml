@@ -1,0 +1,14 @@
+schema_version: 1
+vignettes:
+- nom: Steam-era Dijon railway junction.png
+  legende: 'Années 1860, Dijon : le carrefour ferroviaire en activité, où se croisent les convois des
+    grandes transversales.'
+  position: III. 1852-1870 — Le Second Empire des corridors
+- nom: Toulouse Rail Dispatch at Dusk.png
+  legende: '14 juin 1940, Toulouse : le départ d’un train chargé de pièces aéronautiques vers les ports
+    méditerranéens.'
+  position: VII. 1940 — Paris tombe, la France continue
+- nom: High-Speed Train Over Cantal Valley.png
+  legende: '2026, Massif central : un train à grande vitesse sur la liaison Toulouse–Clermont-Ferrand,
+    entre viaducs et tunnels.'
+  position: XI. État final — La France au 3 août 2026

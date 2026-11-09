@@ -26,6 +26,8 @@ from PIL import Image
 SOURCE_DIR = Path.cwd() / "scenarios_par_classe"
 SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
 SOURCES_FILENAME = "sources.md"
+VIGNETTES_DIRNAME = "vignettes"
+VIGNETTES_FILENAME = "vignettes.yaml"
 PERSONNAGES_DIRNAME = "personnages"
 PARCOURS_DIRNAME = "parcours"
 TRONC_COMMUN_FILENAME = "tronc-commun.md"
@@ -120,6 +122,8 @@ POSITION_MAX_FRISE = 100.0
 QUALITE_JAQUETTE_WEBP = 82
 LARGEUR_COUVERTURE_PARCOURS_WEBP = 1200
 QUALITE_COUVERTURE_PARCOURS_WEBP = 80
+LARGEUR_VIGNETTE_WEBP = 1200
+QUALITE_VIGNETTE_WEBP = 82
 NOMS_INTRO_JAQUETTE = ("video-intro.webm", "video-intro.mp4")
 VOYELLES = frozenset("AEIOUYÀÂÄÉÈÊËÎÏÔÖÙÛÜaeiouyàâäéèêëîïôöùûü")
 NOMS_PORTRAIT = ("portrait.png", "portrait.jpg", "portrait.jpeg", "portrait.webp")
@@ -134,6 +138,17 @@ LONGUEUR_PROSE_REPLIEE = 80
 class ScenarioDeveloppe:
     etiquette: str
     contenu: str
+    nom_fichier: str = "scenario.md"
+
+
+@dataclass(frozen=True)
+class Vignette:
+    """Illustration rattachée à un chapitre d'une version du récit."""
+
+    nom: str
+    legende: str
+    position: str
+    scenario: str
 
 
 @dataclass
@@ -333,6 +348,7 @@ class Uchronie:
     revision_problemes: list[str] = field(default_factory=list)
     nature_date: str = "divergence"
     origine_alternative: str | None = None
+    vignettes: list[Vignette] = field(default_factory=list)
 
     @property
     def libelle_ancrage_temporel(self) -> str:
@@ -365,13 +381,21 @@ class JaquettePubliee:
     version: str
 
 
+@dataclass(frozen=True)
+class VignettePubliee:
+    vignette: Vignette
+    image: JaquettePubliee
+    largeur: int
+    hauteur: int
+
+
 def trouve_scenarios(dossier: Path) -> list[ScenarioDeveloppe]:
     """Retourne le scénario principal et ses variantes numérotées."""
     resultat = []
     for nom in SCENARIO_FILENAMES:
         chemin = dossier / nom
         if chemin.is_file():
-            resultat.append(ScenarioDeveloppe("Scénario 1", chemin.read_text(encoding="utf-8")))
+            resultat.append(ScenarioDeveloppe("Scénario 1", chemin.read_text(encoding="utf-8"), chemin.name))
             break
     variantes = []
     for chemin in dossier.glob("scenario-*.md"):
@@ -379,7 +403,7 @@ def trouve_scenarios(dossier: Path) -> list[ScenarioDeveloppe]:
         if correspondance:
             variantes.append((int(correspondance.group(1)), chemin))
     for numero, chemin in sorted(variantes):
-        resultat.append(ScenarioDeveloppe(f"Scénario {numero}", chemin.read_text(encoding="utf-8")))
+        resultat.append(ScenarioDeveloppe(f"Scénario {numero}", chemin.read_text(encoding="utf-8"), chemin.name))
     return resultat
 
 
@@ -529,6 +553,59 @@ def charge_schema(origine: Path, nom: str) -> dict[str, object]:
     """Charge le contrat du corpus ou celui embarqué dans le paquet."""
     chemin = trouve_schema(origine, nom)
     return charge_schema_fichier(chemin) if chemin else charge_schema_embarque(nom)
+
+
+def charge_vignettes(dossier: Path, scenarios: list[ScenarioDeveloppe] | None = None) -> list[Vignette]:
+    """Valide le manifeste, les images et les chapitres auxquels elles se rattachent."""
+    chemin = dossier / VIGNETTES_DIRNAME / VIGNETTES_FILENAME
+    if not chemin.is_file():
+        return []
+    try:
+        contenu = yaml.load(chemin.read_text(encoding="utf-8"), LecteurStrict)
+    except yaml.YAMLError as erreur:
+        raise ValueError(f"{chemin}: YAML invalide : {erreur}") from erreur
+    validateur = jsonschema.Draft202012Validator(charge_schema(chemin, "vignettes.schema.json"))
+    erreurs_schema = list(validateur.iter_errors(contenu))
+    if erreurs_schema:
+        raise ValueError(f"{chemin}:\n" + "\n".join(message_erreur_schema(erreur) for erreur in erreurs_schema))
+
+    scenarios = trouve_scenarios(dossier) if scenarios is None else scenarios
+    if not scenarios:
+        raise ValueError(f"{chemin}: les vignettes nécessitent un scénario développé.")
+    chapitres: dict[str, list[str]] = {}
+    for scenario in scenarios:
+        _, titres = rend_markdown(scenario.contenu, prefixe_ancre="section-")
+        chapitres[scenario.nom_fichier] = [titre.texte for titre in titres]
+    resultat: list[Vignette] = []
+    erreurs: list[str] = []
+    deja_vues: set[tuple[str, str, str]] = set()
+    for entree in contenu["vignettes"]:
+        vignette = Vignette(
+            nom=entree["nom"],
+            legende=entree["legende"],
+            position=entree["position"],
+            scenario=entree.get("scenario", scenarios[0].nom_fichier),
+        )
+        image = chemin.parent / vignette.nom
+        if not image.resolve().is_relative_to(chemin.parent.resolve()):
+            erreurs.append(f"{chemin}: image hors du dossier vignettes : {vignette.nom}.")
+        elif not image.is_file():
+            erreurs.append(f"{chemin}: image introuvable : {vignette.nom}.")
+        if vignette.scenario not in chapitres:
+            erreurs.append(f"{chemin}: récit introuvable ou non retenu : {vignette.scenario}.")
+        else:
+            occurrences = chapitres[vignette.scenario].count(vignette.position)
+            if occurrences != 1:
+                diagnostic = "introuvable" if occurrences == 0 else "ambigu"
+                erreurs.append(f"{chemin}: chapitre {diagnostic} dans {vignette.scenario} : {vignette.position}.")
+        cle = (vignette.scenario, vignette.position, vignette.nom)
+        if cle in deja_vues:
+            erreurs.append(f"{chemin}: vignette dupliquée au même chapitre : {vignette.nom}.")
+        deja_vues.add(cle)
+        resultat.append(vignette)
+    if erreurs:
+        raise ValueError("\n".join(erreurs))
+    return resultat
 
 
 def precision_date(date: str) -> str:
@@ -1000,6 +1077,7 @@ def charge_uchronie(
     relations = sous_mapping(metadata, "relations")
     revision = sous_mapping(metadata, "revision")
     ancrage = sous_mapping(metadata, "ancrage_temporel")
+    scenarios = trouve_scenarios(fiche_path.parent)
     return Uchronie(
         identifiant=identifiant,
         slug=f"{classe_id_texte}-{identifiant}",
@@ -1022,7 +1100,8 @@ def charge_uchronie(
         lieux_divergence=lit_lieux_divergence(metadata, fiche_path),
         personnages=resout_personnages(entites, personnages, fiche_path),
         personnages_libres=liste_de_textes(entites, "personnages_libres"),
-        scenarios=trouve_scenarios(fiche_path.parent),
+        scenarios=scenarios,
+        vignettes=charge_vignettes(fiche_path.parent, scenarios),
         sources=(fiche_path.parent / SOURCES_FILENAME).read_text(encoding="utf-8")
         if (fiche_path.parent / SOURCES_FILENAME).is_file()
         else None,
@@ -1278,7 +1357,11 @@ def markdown_en_ligne_vers_html(texte: str) -> str:
 
 
 def rend_markdown(
-    markdown: str, decalage: int = 0, prefixe_ancre: str = "", titre_deja_retire: bool = False
+    markdown: str,
+    decalage: int = 0,
+    prefixe_ancre: str = "",
+    titre_deja_retire: bool = False,
+    vignettes: dict[str, list[str]] | None = None,
 ) -> tuple[str, list[Titre]]:
     """Rendu léger des scénarios ; retourne aussi leurs sections de premier niveau.
 
@@ -1294,6 +1377,11 @@ def rend_markdown(
     lignes_paragraphe: list[str] = []
     premier_titre_vu = titre_deja_retire
     premier_chapitre_vu = False
+    vignettes_chapitre: list[str] = []
+
+    def ferme_chapitre() -> None:
+        sortie.extend(vignettes_chapitre)
+        vignettes_chapitre.clear()
 
     def ancre_unique(texte: str) -> str:
         base = f"{prefixe_ancre}{slugifie(texte)}"
@@ -1342,6 +1430,8 @@ def rend_markdown(
             premier_titre_vu = premier_titre_vu or niveau == 1
             ancre = ancre_unique(texte) if retenu else ""
             if retenu:
+                ferme_chapitre()
+                vignettes_chapitre.extend((vignettes or {}).get(texte, []))
                 titres.append(Titre(ancre, texte))
             balise = f"h{min(niveau + decalage, 6)}"
             attribut = f' id="{ancre}"' if ancre else ""
@@ -1367,6 +1457,7 @@ def rend_markdown(
     ferme_liste()
     if dans_code:
         sortie.append("</code></pre>")
+    ferme_chapitre()
     return "\n".join(sortie), titres
 
 
@@ -1456,8 +1547,36 @@ def mappemonde_vers_html(uchronies: list[Uchronie]) -> str:
     )
 
 
-def scenarios_vers_html(scenarios: list[ScenarioDeveloppe], slug: str, titre: str) -> tuple[str, list[Titre]]:
+def vignette_vers_html(vignette: VignettePubliee, prefixe: str) -> str:
+    """Rend une illustration et sa légende sans interpréter celle-ci comme du HTML."""
+    source = html.escape(f"{prefixe}{vignette.image.chemin}?v={vignette.image.version}", quote=True)
+    legende = html.escape(vignette.vignette.legende, quote=True)
+    return (
+        f'<figure class="vignette-scenario"><img src="{source}" alt="{legende}" '
+        f'width="{vignette.largeur}" height="{vignette.hauteur}" loading="lazy" decoding="async">'
+        f"<figcaption>{legende}</figcaption></figure>"
+    )
+
+
+def scenarios_vers_html(
+    scenarios: list[ScenarioDeveloppe],
+    slug: str,
+    titre: str,
+    vignettes: list[VignettePubliee] | None = None,
+    prefixe: str = "",
+) -> tuple[str, list[Titre]]:
     """Rend une ou plusieurs versions d'un scénario, avec onglets si besoin."""
+
+    def illustre(scenario: ScenarioDeveloppe, prefixe_ancre: str) -> tuple[str, list[Titre]]:
+        illustrations: dict[str, list[str]] = {}
+        for vignette in vignettes or []:
+            if vignette.vignette.scenario == scenario.nom_fichier:
+                illustrations.setdefault(vignette.vignette.position, []).append(vignette_vers_html(vignette, prefixe))
+        corps, retire = retire_titre_redondant(scenario.contenu, titre)
+        return rend_markdown(
+            corps, decalage=1, prefixe_ancre=prefixe_ancre, titre_deja_retire=retire, vignettes=illustrations
+        )
+
     if not scenarios:
         return (
             "<p>Ce scénario n’a pas encore été rédigé. Ajoutez un fichier <code>scenario.md</code> dans son dossier, "
@@ -1465,8 +1584,7 @@ def scenarios_vers_html(scenarios: list[ScenarioDeveloppe], slug: str, titre: st
             [],
         )
     if len(scenarios) == 1:
-        corps, retire = retire_titre_redondant(scenarios[0].contenu, titre)
-        return rend_markdown(corps, decalage=1, prefixe_ancre="section-", titre_deja_retire=retire)
+        return illustre(scenarios[0], "section-")
 
     onglets = []
     contenus = []
@@ -1477,8 +1595,7 @@ def scenarios_vers_html(scenarios: list[ScenarioDeveloppe], slug: str, titre: st
         actif = index == 1
         selection = "true" if actif else "false"
         masque = "" if actif else " hidden"
-        texte, retire = retire_titre_redondant(scenario.contenu, titre)
-        corps, titres = rend_markdown(texte, decalage=1, prefixe_ancre=f"section-{index}-", titre_deja_retire=retire)
+        corps, titres = illustre(scenario, f"section-{index}-")
         if actif:
             sommaire = titres
         onglets.append(
@@ -1658,6 +1775,42 @@ def copie_jaquettes(
     return resultat
 
 
+def copie_vignettes(
+    uchronies: list[Uchronie], sortie: Path, cache_images: CacheImages | None = None
+) -> dict[str, list[VignettePubliee]]:
+    """Publie les illustrations déclarées, avec cache et suppression des anciens dérivés."""
+    dossier_vignettes = sortie / "assets" / VIGNETTES_DIRNAME
+    dossier_vignettes.mkdir(exist_ok=True)
+    noms_attendus: set[str] = set()
+    resultat: dict[str, list[VignettePubliee]] = {}
+    for uchronie in uchronies:
+        for index, vignette in enumerate(uchronie.vignettes, start=1):
+            nom = f"{uchronie.slug}-{index}.webp"
+            noms_attendus.add(nom)
+            destination = dossier_vignettes / nom
+            contenu = genere_image_webp(
+                uchronie.dossier / VIGNETTES_DIRNAME / vignette.nom,
+                destination,
+                LARGEUR_VIGNETTE_WEBP,
+                QUALITE_VIGNETTE_WEBP,
+                cache_images,
+            )
+            with Image.open(destination) as image:
+                largeur, hauteur = image.size
+            resultat.setdefault(uchronie.slug, []).append(
+                VignettePubliee(
+                    vignette,
+                    JaquettePubliee(f"assets/{VIGNETTES_DIRNAME}/{nom}", hashlib.sha256(contenu).hexdigest()[:12]),
+                    largeur,
+                    hauteur,
+                )
+            )
+    for ancien_visuel in dossier_vignettes.iterdir():
+        if ancien_visuel.is_file() and ancien_visuel.name not in noms_attendus:
+            ancien_visuel.unlink()
+    return resultat
+
+
 def copie_portraits(
     personnages: dict[str, Personnage], sortie: Path, cache_images: CacheImages | None = None
 ) -> dict[str, JaquettePubliee]:
@@ -1785,6 +1938,7 @@ class Rendu:
         intros_jaquette: dict[str, JaquettePubliee] | None = None,
         portraits: dict[str, JaquettePubliee] | None = None,
         personnages_publies: set[str] | None = None,
+        vignettes: dict[str, list[VignettePubliee]] | None = None,
     ) -> None:
         self.jaquettes = jaquettes
         self.motifs = motifs
@@ -1796,6 +1950,7 @@ class Rendu:
         self.intros_jaquette = intros_jaquette or {}
         self.portraits = portraits or {}
         self.personnages_publies = personnages_publies
+        self.vignettes = vignettes or {}
 
     def libelle_motif(self, motif: str) -> str:
         return libelle_motif(motif, self.motifs)
@@ -2567,7 +2722,9 @@ def page_fiche(
     motifs: dict[str, list[Uchronie]],
 ) -> str:
     """Assemble une fiche : en-tête éditorial, sommaire, texte et apparentés."""
-    scenario_html, titres = scenarios_vers_html(uchronie.scenarios, uchronie.slug, uchronie.titre)
+    scenario_html, titres = scenarios_vers_html(
+        uchronie.scenarios, uchronie.slug, uchronie.titre, rendu.vignettes.get(uchronie.slug), rendu.prefixe
+    )
     premisse = uchronie.premisse_complete or uchronie.resume
     premisse_html = markdown_vers_html(premisse)
     jaquette = rendu.source_jaquette(uchronie)
@@ -3034,6 +3191,7 @@ def genere(
     version_assets = ecrit_ressources(sortie, ressources_source_dir)
     jaquettes = copie_jaquettes(uchronies, sortie, jaquettes_defaut_dir, cache_images)
     intros_jaquette = copie_intros_jaquette(uchronies, sortie)
+    vignettes = copie_vignettes(uchronies, sortie, cache_images)
     portraits = copie_portraits(catalogue, sortie, cache_images)
     couvertures_parcours = copie_couvertures_parcours(parcours, sortie, cache_images)
     visuels_motifs = copie_visuels_motifs(vocabulaire_motifs, racine, sortie, cache_images)
@@ -3075,6 +3233,7 @@ def genere(
         intros_jaquette,
         portraits,
         set(catalogue),
+        vignettes=vignettes,
     )
     for uchronie in uchronies:
         (pages / f"{uchronie.slug}.html").write_text(

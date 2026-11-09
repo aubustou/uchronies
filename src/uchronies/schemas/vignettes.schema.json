@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uchronies-francaises.example/schemas/vignettes.schema.json",
+  "title": "Vignettes illustratives d'un scénario",
+  "description": "Images sources du dossier vignettes, légendées et placées à la fin d'un chapitre du récit.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "vignettes"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "vignettes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["nom", "legende", "position"],
+        "properties": {
+          "nom": {
+            "type": "string",
+            "pattern": "^[^/\\\\]+\\.(png|jpg|jpeg|webp)$",
+            "description": "Nom du fichier image dans le même dossier, sans chemin ni sous-dossier."
+          },
+          "legende": {"type": "string", "pattern": "\\S"},
+          "position": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "Titre exact et unique d'un chapitre du sommaire, sans les dièses Markdown."
+          },
+          "scenario": {
+            "type": "string",
+            "pattern": "^(scenario\\.md|scenario-complet\\.md|developpement\\.md|scenario-[0-9]+\\.md)$",
+            "description": "Fichier du récit ciblé. Par défaut, le premier récit reconnu par le générateur."
+          }
+        }
+      }
+    }
+  }
+}

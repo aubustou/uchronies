@@ -164,6 +164,45 @@ principal dans l'un de ces fichiers et ajoutez des fichiers nommés
 `scenario-2.md`, `scenario-3.md`, etc. Le site les affiche dans des onglets,
 dans l'ordre de leur numéro.
 
+### Vignettes dans le récit
+
+Déposez les images finales dans le sous-dossier `vignettes/` du scénario et
+décrivez-les dans `vignettes/vignettes.yaml` :
+
+```yaml
+schema_version: 1
+vignettes:
+  - nom: depart-du-train.png
+    legende: Le 14 juin 1940, un train quitte Toulouse avec des pièces aéronautiques.
+    position: VII. 1940 — Paris tombe, la France continue
+```
+
+`nom` est le nom exact du fichier image, avec son extension `.png`, `.jpg`,
+`.jpeg` ou `.webp`, sans chemin. `legende` est du texte simple, affiché sous
+l'image et utilisé comme texte alternatif. `position` reprend exactement le
+titre d'un chapitre du sommaire, sans les dièses Markdown ; l'image apparaît
+à la fin de ce chapitre, après ses sous-parties. Les anciens chapitres en
+`##` retenus au sommaire restent acceptés. Si plusieurs images partagent un
+chapitre, elles suivent l'ordre du manifeste.
+
+Le champ facultatif `scenario` sélectionne un fichier précis, par exemple
+`scenario: scenario-2.md`. Sinon, la vignette illustre le premier récit reconnu :
+le premier fichier présent parmi `scenario.md`, `scenario-complet.md` et
+`developpement.md`, puis, en leur absence, la première variante numérotée.
+Une image ciblant une variante n'apparaît que dans son onglet.
+
+Le contrat est [`schemas/vignettes.schema.json`](schemas/vignettes.schema.json).
+`uchronies-verifier` et le générateur contrôlent sa structure, l'existence des
+images et l'existence d'un chapitre unique dans le récit choisi. Le manifeste
+accepte une ou plusieurs illustrations ; il est facultatif et ne modifie pas
+`fiche.yaml` ni le Markdown du récit. Un simple dossier d'images sans manifeste
+ne publie aucune vignette.
+
+Le générateur conserve les proportions des sources, publie des WebP d'au plus
+1200 pixels de large dans `assets/vignettes/` et réemploie son cache d'images.
+Les anciennes vignettes générées sont retirées quand leurs déclarations
+disparaissent. Seules les sources finales et leur manifeste sont à versionner.
+
 Le rendu Markdown prend en charge les titres (`#` à `###`), les paragraphes,
 les listes commençant par `-` ou `*`, les citations, les séparateurs `---`,
 le gras, l'italique, les liens HTTP(S) et les blocs de code délimités par
@@ -659,6 +698,28 @@ revision:
   problemes: ["Fin générique."]
   priorites: ["Donner un état final daté et des tensions encore ouvertes."]
 ```
+
+## Skills d'illustration
+
+Deux skills sont versionnés dans le dépôt et référencés dans `AGENTS.md` :
+
+- [`couvertures-uchronies`](skills/couvertures-uchronies/SKILL.md) crée une seule
+  couverture 16:9 pour un motif structurant, un cycle ou un miroir ;
+- [`illustrations-uchronies`](skills/illustrations-uchronies/SKILL.md) crée trois
+  images 16:9 indépendantes, tirées de trois événements répartis dans le récit
+  complet d'un scénario.
+
+Par exemple : « Utilise le skill couvertures-uchronies pour le motif Victoire
+empoisonnée » ou « Utilise le skill illustrations-uchronies pour le scénario
+1013 ». Le nom, le slug ou le numéro de scénario suffit : les skills lisent
+directement les fiches et les textes locaux, sans réclamer d'URL. Un numéro
+fourni pour une couverture permet de retrouver les parcours et motifs du
+scénario ; si plusieurs conviennent, le skill demande lequel couvrir.
+
+Les skills conservent la direction picturale, l'absence de texte et les règles
+de révision ciblée. Les couvertures s'intègrent aux emplacements décrits
+ci-dessous ; les illustrations de scénario se déclarent dans
+`vignettes/vignettes.yaml` et s'affichent en fin de chapitre.
 
 ## Motifs structurants
 

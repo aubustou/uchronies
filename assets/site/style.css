@@ -221,6 +221,9 @@ a.puce:hover { border-color:var(--accent); color:var(--texte); }
 .texte h3 { margin:32px 0 12px; font-size:1.25rem; }
 .texte h4 { margin:24px 0 10px; font:700 1.05rem system-ui,sans-serif; color:var(--doux); }
 .texte p { text-wrap:pretty; }
+.vignette-scenario { margin:36px 0; }
+.vignette-scenario img { display:block; width:100%; height:auto; border:1px solid var(--bordure); border-radius:8px; }
+.vignette-scenario figcaption { margin-top:12px; color:var(--doux); font:0.88rem/1.6 system-ui,sans-serif; }
 .premisse, .scenario, .sources { scroll-margin-top:24px; }
 .texte [id] { scroll-margin-top:24px; }
 .onglets-scenarios { display:flex; gap:8px; margin:20px 0 22px; border-bottom:1px solid var(--bordure-forte); overflow-x:auto; }
