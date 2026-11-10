@@ -73,7 +73,9 @@ def _charge_pdf(chemin: Path, empreinte: str) -> Document:
         position += len(texte) + len(SEPARATEUR_PAGE)
     texte = SEPARATEUR_PAGE.join(morceaux)
     if not texte.strip():
-        raise ValueError(f"{chemin} ne contient pas de texte extractible (PDF image ?) : OCR ou modèle visuel requis.")
+        raise ValueError(
+            f"{chemin} ne contient pas de texte extractible (PDF scanné ?) : transcrivez-le d'abord avec `atelier transcrire`."
+        )
     return Document(chemin, empreinte, texte, pages)
 
 

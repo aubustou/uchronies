@@ -1,4 +1,4 @@
-"""Commande `atelier` : sonder le serveur, extraire, exporter les schémas, banc d'essai."""
+"""Commande `atelier` : sonder le serveur, extraire, transcrire, exporter les schémas, banc d'essai."""
 
 from __future__ import annotations
 
@@ -41,6 +41,36 @@ def cmd_extraire(args: argparse.Namespace, config: Config) -> int:
             f"{chemin} : {len(resultat['evenements'])} événements, {len(resultat['entites'])} entités, "
             f"{len(resultat['rejets'])} rejets → {dossier}"
         )
+    return 0
+
+
+def cmd_transcrire(args: argparse.Namespace, config: Config) -> int:
+    """Page numérisée → texte, par le modèle visuel ; le texte s'extrait ensuite comme un Markdown."""
+    from atelier.lecture import empreinte_consigne, transcrit
+
+    client = Client(config.modele)
+    sortie = args.sortie or config.dossier_travail
+    sortie.mkdir(parents=True, exist_ok=True)
+    for chemin in args.fichiers:
+        transcription = transcrit(client, chemin)
+        texte = sortie / f"{chemin.stem}.transcription.md"
+        texte.write_text(transcription.texte, encoding="utf-8")
+        mesures = {
+            "atelier": __version__,
+            "date": datetime.now(UTC).isoformat(),
+            "source": str(chemin),
+            "sha256_source": transcription.sha256_source,
+            "transcription": texte.name,
+            "modele": {"parametres": config.modele.publiable(), "empreinte_consigne": empreinte_consigne()},
+            "pages": transcription.pages,
+            "alertes": transcription.alertes,
+        }
+        (sortie / f"{chemin.stem}.transcription.json").write_text(
+            json.dumps(mesures, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+        print(f"{chemin} : {len(transcription.pages)} page(s), {len(transcription.texte)} caractères → {texte}")
+        for alerte in transcription.alertes:
+            print(f"  alerte, {alerte}")
     return 0
 
 
@@ -190,6 +220,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--version", action="version", version=__version__)
     sous = parser.add_subparsers(dest="commande", required=True)
     sous.add_parser("sonder", help="teste le serveur d'inférence réel").set_defaults(action=cmd_sonder)
+    transcrire = sous.add_parser("transcrire", help="PDF scanné ou image de page → texte, par le modèle visuel")
+    transcrire.add_argument("fichiers", nargs="+", type=Path)
+    transcrire.add_argument("--sortie", type=Path, help="dossier des transcriptions (par défaut : dossier_travail)")
+    transcrire.set_defaults(action=cmd_transcrire)
     sous.add_parser("schemas", help="exporte les schémas JSON du domaine").set_defaults(action=cmd_schemas)
     extraire = sous.add_parser("extraire", help="document → JSON vérifié + rapport de qualité")
     extraire.add_argument("fichiers", nargs="+", type=Path)
