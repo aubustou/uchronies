@@ -25,6 +25,7 @@ from atelier.config import Config
 from atelier.documents import Document, Segment, charge_document, segmente
 from atelier.domaine import Domaine
 from atelier.journal import Chrono, Journal
+from atelier.lecture import Renvoi, alerte_page, pages_couvertes, renvoi_pages
 from atelier.schemas import erreurs, schema_extraction, schema_resultat
 from atelier.verification import (
     annee,
@@ -263,6 +264,21 @@ class Atelier:
             "correspondance": mode,
         }
 
+    @staticmethod
+    def renvoie_aux_pages(renvoi: Renvoi, evenements: list[dict], entites: list[dict]) -> None:
+        """Nomme la page de chaque provenance, et renvoie chaque événement à l'image."""
+        for element in entites + evenements:
+            for provenance in element["provenances"]:
+                if renvoi.debuts:
+                    provenance["pages"] = pages_couvertes(renvoi.debuts, provenance["debut"], provenance["fin"])
+        for evenement in evenements:
+            pages = sorted({n for p in evenement["provenances"] for n in p.get("pages", [])})
+            evenement["alertes"].append(
+                alerte_page(pages, renvoi.source)
+                if pages
+                else f"citation vérifiée contre la transcription, pas contre l'image ; {renvoi.alerte}"
+            )
+
     # --- Assemblage du document ------------------------------------------
 
     @staticmethod
@@ -388,6 +404,9 @@ class Atelier:
                 entites += en
                 manques += ma
             evenements = self.fusionne(evenements, mesures)
+            renvoi = renvoi_pages(chemin, document.sha256)
+            if renvoi is not None:
+                self.renvoie_aux_pages(renvoi, evenements, entites)
             resultat = {
                 "atelier": __version__,
                 "document": {
@@ -395,6 +414,7 @@ class Atelier:
                     "sha256": document.sha256,
                     "caracteres": len(document.texte),
                     "segments": len(segments),
+                    **({"transcription": renvoi.publiable()} if renvoi is not None else {}),
                 },
                 "domaine": {
                     "nom": self.domaine.nom,

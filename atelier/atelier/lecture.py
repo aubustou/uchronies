@@ -19,7 +19,9 @@ vectoriel, plusieurs images — est refusée plutôt que lue à moitié.
 from __future__ import annotations
 
 import base64
+import bisect
 import hashlib
+import json
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -189,3 +191,55 @@ def transcrit(client: Client, chemin: Path) -> Transcription:
 
 def empreinte_consigne() -> str:
     return hashlib.sha256(CONSIGNE_TRANSCRIPTION.encode("utf-8")).hexdigest()[:16]
+
+
+SUFFIXE_TRANSCRIPTION = ".transcription.md"
+
+
+@dataclass
+class Renvoi:
+    """Ce que l'extraction d'une transcription sait de ses pages."""
+
+    source: str | None
+    debuts: list[int]
+    alerte: str | None
+
+    def publiable(self) -> dict:
+        return {"source": self.source, "pages": len(self.debuts), "alerte": self.alerte}
+
+
+def renvoi_pages(chemin: Path, sha256_document: str) -> Renvoi | None:
+    """Pages d'une transcription, lues dans la mesure voisine, ou None hors transcription.
+
+    Une citation extraite d'une transcription est vérifiée contre le texte lu
+    par le modèle, pas contre l'image : le correcteur doit pouvoir retrouver la
+    page. Les positions de début de page ne valent que pour le texte qui a été
+    mesuré ; si la transcription a été modifiée depuis, ou si sa mesure manque,
+    aucun renvoi n'est fait, et une alerte le dit.
+    """
+    if not chemin.name.endswith(SUFFIXE_TRANSCRIPTION):
+        return None
+    mesure = chemin.with_suffix(".json")
+    if not mesure.is_file():
+        return Renvoi(None, [], f"mesure {mesure.name} introuvable : aucune citation n'est renvoyée à sa page")
+    donnees = json.loads(mesure.read_text(encoding="utf-8"))
+    if donnees.get("sha256_transcription") != sha256_document:
+        return Renvoi(
+            donnees.get("source"),
+            [],
+            f"{chemin.name} ne correspond pas à l'empreinte enregistrée dans {mesure.name} (modifiée depuis "
+            "la lecture ?) : aucune citation n'est renvoyée à sa page",
+        )
+    return Renvoi(donnees.get("source"), [p["debut"] for p in donnees["pages"]], None)
+
+
+def pages_couvertes(debuts: list[int], debut: int, fin: int) -> list[int]:
+    """Numéros (à partir de 1) des pages que touche le passage [debut, fin)."""
+    premiere = max(bisect.bisect_right(debuts, debut), 1)
+    derniere = max(bisect.bisect_right(debuts, max(fin - 1, debut)), 1)
+    return list(range(premiere, derniere + 1))
+
+
+def alerte_page(pages: list[int], source: str | None) -> str:
+    ou = f"la page {pages[0]}" if len(pages) == 1 else "les pages " + " et ".join(str(p) for p in pages)
+    return f"citation vérifiée contre la transcription, pas contre l'image : à contrôler sur {ou} de {source}"

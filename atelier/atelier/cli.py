@@ -79,6 +79,9 @@ def cmd_transcrire(args: argparse.Namespace, config: Config) -> int:
             "date": datetime.now(UTC).isoformat(),
             "source": str(chemin),
             "sha256_source": transcription.sha256_source,
+            # Ce qui lie la mesure au texte : `atelier extraire` ne renvoie une
+            # citation à sa page que si la transcription n'a pas changé depuis.
+            "sha256_transcription": hashlib.sha256(texte.read_bytes()).hexdigest(),
             "transcription": texte.name,
             "modele": {"parametres": config.modele.publiable(), "empreinte_consigne": empreinte_consigne()},
             "pages": transcription.pages,

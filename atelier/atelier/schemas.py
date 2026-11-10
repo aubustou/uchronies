@@ -87,6 +87,8 @@ def schema_resultat(domaine: Domaine) -> dict:
             "debut": {"type": "integer", "minimum": 0},
             "fin": {"type": "integer", "minimum": 0},
             "correspondance": {"enum": ["exacte", "normalisee"]},
+            # Pages de l'image, pour un document transcrit par `atelier transcrire`.
+            "pages": {"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 1}},
         },
     }
     evenement = {
@@ -163,6 +165,15 @@ def schema_resultat(domaine: Domaine) -> dict:
                     "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
                     "caracteres": {"type": "integer"},
                     "segments": {"type": "integer"},
+                    "transcription": {
+                        "type": "object",
+                        "required": ["source", "pages", "alerte"],
+                        "properties": {
+                            "source": {"type": ["string", "null"]},
+                            "pages": {"type": "integer"},
+                            "alerte": {"type": ["string", "null"]},
+                        },
+                    },
                 },
             },
             "domaine": {"type": "object", "required": ["nom", "version", "empreinte"]},

@@ -1471,12 +1471,16 @@ Proposition :
    aucune citation vérifiable par le code. Rien ne le justifie après cette
    mesure.
 2. **Dire dans le résultat que la vérification porte sur une transcription.**
-   C'est du code sûr : `atelier extraire` sur un `*.transcription.md` peut
-   reprendre la `transcription.json` voisine, nommer la page de chaque
-   citation par les positions de début de page qu'elle conserve, et poser sur
-   chaque événement une alerte qui renvoie le correcteur à l'image de cette
-   page. Sur 179, 3 % des citations retenues en ont besoin, et le code ne peut
-   pas savoir lesquelles.
+   Sur 179, 3 % des citations retenues en ont besoin, et le code ne peut pas
+   savoir lesquelles. Fait le même jour, sans nouvelle consigne ni nouvelle
+   mesure, puisque c'est du code déterministe. `atelier transcrire` enregistre
+   l'empreinte du texte qu'il écrit. `atelier extraire`, sur un
+   `*.transcription.md`, reprend la mesure voisine et inscrit dans chaque
+   provenance les pages qu'elle touche — les deux pour une citation à cheval
+   sur une coupure de page. Il pose sur chaque événement une alerte qui
+   renvoie le correcteur à l'image de cette page. Si la mesure manque, ou si
+   la transcription a changé depuis, aucune page n'est nommée, et l'alerte et
+   le rapport le disent.
 3. **Ne pas écrire d'alerte sur les années ou les noms perdus** : on ne voit
    aucune perte d'année à corriger, et l'alerte par double lecture ne trouve
    qu'un peu moins d'un tiers des erreurs, pour autant de fausses alertes. Une
@@ -1539,8 +1543,9 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    (0,02 % d'erreur caractère normalisée, aucune année perdue), et rien ne
    sépare l'extraction de la transcription de celle du Markdown. Mais 3 % des
    citations retenues recopient une erreur de lecture, et les niveaux de titre
-   sont faux. Restent : le renvoi de chaque citation à sa page, la structure des
-   titres, un vrai scan.
+   sont faux. ~~Le renvoi de chaque citation à sa page~~ : fait le même jour,
+   chaque événement extrait d'une transcription porte la page de l'image où le
+   contrôler. Restent la structure des titres et un vrai scan.
 3. ~~La série des consignes du domaine, de 0.1 à 0.6, à cinq passes par
    condition.~~ Faite le 7 novembre 2026 au soir sur 179, à configuration fixe
    et passes entrelacées (§ 5) : des cinq pas de la série, trois seulement

@@ -28,6 +28,17 @@ def rapport_markdown(resultat: dict, mesures: Mesures) -> str:
         f"- Appels au modèle : {mesures.appels} (+{mesures.tentatives_supplementaires} nouvelles tentatives), "
         f"{mesures.duree_machine_s:.1f} s, {mesures.jetons_entree} jetons en entrée, {mesures.jetons_sortie} en sortie",
         "",
+    ]
+    transcription = doc.get("transcription")
+    if transcription:
+        lignes += [
+            f"- Transcription de `{transcription['source']}`, {transcription['pages']} page(s) : chaque citation est "
+            "vérifiée contre le texte lu par le modèle, pas contre l'image, et renvoie à sa page."
+            if transcription["alerte"] is None
+            else f"- **Transcription sans renvoi aux pages** : {transcription['alerte']}.",
+            "",
+        ]
+    lignes += [
         "## Bilan des vérifications déterministes",
         "",
         f"- Événements proposés : {mesures.evenements_proposes} · rejetés (citation introuvable) : "

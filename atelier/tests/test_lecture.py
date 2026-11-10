@@ -7,17 +7,23 @@ le recollage des pages et les alertes que le code sait poser seul.
 from __future__ import annotations
 
 import base64
+import hashlib
 import json
 from pathlib import Path
 
 import pytest
-from faux_serveur import FauxServeur
+from faux_serveur import FauxServeur, faux_modele
 
 from atelier.cli import main
 from atelier.client import Client
-from atelier.config import ConfigModele
+from atelier.config import Config, ConfigModele
 from atelier.documents import charge_document
-from atelier.lecture import alertes_page, joint_pages, pages_images, transcrit
+from atelier.domaine import charge_domaine
+from atelier.extraction import Atelier, Mesures
+from atelier.journal import Journal
+from atelier.lecture import alertes_page, joint_pages, pages_couvertes, pages_images, transcrit
+from atelier.rapport import rapport_markdown
+from atelier.schemas import erreurs, schema_resultat
 
 PNG_1X1 = base64.b64decode(
     "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAAAAAA6fptVAAAACklEQVR4nGP4DwABAQEAWk1v8QAAAABJRU5ErkJggg=="
@@ -140,3 +146,88 @@ def test_cli_transcrire_puis_extraire(tmp_path, monkeypatch):
     assert any("commentaire" in a for a in mesures["alertes"])
     assert charge_document(tmp_path / "lu" / "page.transcription.md").texte == "The user wants a transcription.\n"
     assert "cle" not in mesures["modele"]["parametres"]
+
+
+# --- Renvoi des citations à leur page, à l'extraction d'une transcription ---
+
+DEMO = Path(__file__).resolve().parents[1] / "demo" / "valmy-1792.md"
+CITATION_A_CHEVAL = "l'armée de Kellermann et de Dumouriez arrête l'avance des Prussiens"
+
+
+def _transcription(dossier: Path, coupure: int, empreinte: str | None = "juste") -> Path:
+    """La démo, présentée comme la transcription d'un PDF de deux pages coupé à `coupure`."""
+    texte = DEMO.read_text(encoding="utf-8")
+    chemin = dossier / "scan.transcription.md"
+    chemin.write_text(texte, encoding="utf-8")
+    if empreinte is not None:
+        sha = hashlib.sha256(chemin.read_bytes()).hexdigest() if empreinte == "juste" else "0" * 64
+        mesure = {"source": "scan.pdf", "sha256_transcription": sha, "pages": [{"debut": 0}, {"debut": coupure}]}
+        chemin.with_suffix(".json").write_text(json.dumps(mesure), encoding="utf-8")
+    return chemin
+
+
+def _extrait(chemin: Path, travail: Path) -> dict:
+    config = Config(taille_segment=400, dossier_travail=travail)
+    with FauxServeur(faux_modele(echecs_initiaux=0)) as serveur:
+        config.modele.url = serveur.url
+        atelier = Atelier(config, charge_domaine("uchronies"), Client(config.modele), Journal(travail / "j.jsonl"))
+        resultat, _, _ = atelier.traite(chemin)
+    assert not erreurs(schema_resultat(charge_domaine("uchronies")), resultat)
+    return resultat
+
+
+def test_pages_couvertes():
+    assert pages_couvertes([0, 100, 250], 0, 10) == [1]
+    assert pages_couvertes([0, 100, 250], 90, 100) == [1]  # la fin est exclue
+    assert pages_couvertes([0, 100, 250], 90, 101) == [1, 2]
+    assert pages_couvertes([0, 100, 250], 99, 260) == [1, 2, 3]
+    assert pages_couvertes([0, 100, 250], 300, 310) == [3]
+
+
+def test_chaque_citation_renvoie_a_sa_page_et_une_citation_a_cheval_aux_deux(tmp_path):
+    texte = DEMO.read_text(encoding="utf-8")
+    milieu = texte.index(CITATION_A_CHEVAL) + 20  # la page 2 commence au milieu de la citation
+    resultat = _extrait(_transcription(tmp_path, milieu), tmp_path / "travail")
+    assert resultat["document"]["transcription"] == {"source": "scan.pdf", "pages": 2, "alerte": None}
+    a_cheval = next(e for e in resultat["evenements"] if "Prussiens" in e["citation"])
+    assert a_cheval["provenances"][0]["pages"] == [1, 2]
+    assert any(a.endswith("à contrôler sur les pages 1 et 2 de scan.pdf") for a in a_cheval["alertes"])
+    for evenement in resultat["evenements"]:
+        assert all(p["pages"] for p in evenement["provenances"])
+        assert sum("pas contre l'image" in a for a in evenement["alertes"]) == 1
+    apres = [e for e in resultat["evenements"] if e["provenances"][0]["debut"] >= milieu]
+    assert apres and all(e["provenances"][0]["pages"] == [2] for e in apres)
+    assert all(p["pages"] for e in resultat["entites"] for p in e["provenances"])
+    rapport = rapport_markdown(resultat, Mesures())
+    assert "Transcription de `scan.pdf`, 2 page(s)" in rapport
+
+
+def test_sans_mesure_voisine_aucun_renvoi_mais_une_alerte(tmp_path):
+    resultat = _extrait(_transcription(tmp_path, 100, empreinte=None), tmp_path / "travail")
+    assert "introuvable" in resultat["document"]["transcription"]["alerte"]
+    assert all("pages" not in p for e in resultat["evenements"] for p in e["provenances"])
+    assert all(any("aucune citation n'est renvoyée" in a for a in e["alertes"]) for e in resultat["evenements"])
+    assert "Transcription sans renvoi aux pages" in rapport_markdown(resultat, Mesures())
+
+
+def test_une_transcription_modifiee_depuis_sa_mesure_n_est_pas_renvoyee(tmp_path):
+    resultat = _extrait(_transcription(tmp_path, 100, empreinte="fausse"), tmp_path / "travail")
+    assert "ne correspond pas à l'empreinte" in resultat["document"]["transcription"]["alerte"]
+    assert all("pages" not in p for e in resultat["evenements"] for p in e["provenances"])
+
+
+def test_un_document_ordinaire_n_a_ni_renvoi_ni_alerte_de_page(tmp_path):
+    resultat = _extrait(DEMO, tmp_path / "travail")
+    assert "transcription" not in resultat["document"]
+    assert not any("pas contre l'image" in a for e in resultat["evenements"] for a in e["alertes"])
+
+
+def test_transcrire_enregistre_l_empreinte_du_texte_ecrit(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "page.png").write_bytes(PNG_1X1)
+    with FauxServeur(_repondeur(["Texte."])) as serveur:
+        monkeypatch.setenv("ATELIER_URL", serveur.url)
+        assert main(["transcrire", "page.png", "--sortie", "lu"]) == 0
+    texte = (tmp_path / "lu" / "page.transcription.md").read_bytes()
+    mesure = json.loads((tmp_path / "lu" / "page.transcription.json").read_text())
+    assert mesure["sha256_transcription"] == hashlib.sha256(texte).hexdigest()
