@@ -7,7 +7,7 @@ Date : 6 novembre 2026. Ce document sépare strictement **ce qui a été vérifi
 
 | Élément | Situation | Étape bloquante |
 |---|---|---|
-| `atelier_uchronies_spark_v0.1.zip` | Absent de la session. | Déposer l'archive (dans le dépôt ou en pièce jointe). Le code d'ici devra être confronté au prototype : reprendre ce qui y fonctionne, ne pas dupliquer. |
+| `atelier_uchronies_spark_v0.1.zip` | Déposé le 9 novembre 2026. | Confronté au code d'ici le 10 novembre 2026 (§ 5) : il ne tourne pas tel que livré, et seule sa lecture des images reste à reprendre. |
 | `Glossaire_Uchronies_v0.1.pdf` | Déposé le 6 novembre 2026. | `domaines/uchronies.toml` suit sa section 4 depuis la version 0.2 du domaine. |
 | Licence OpenMDW-1.1 | Texte non consulté (site injoignable depuis la session). | La lire avant tout usage autre que personnel, en particulier ses obligations de redistribution et d'usage. |
 
@@ -1233,6 +1233,112 @@ Les dix passes, `serie.sh`, `agreger.py` et `separer.py` sont sur le Spark dans
 `atelier/banc/temperature-179-2026-11-09/`, hors suivi git, avec
 `mesures-cinq.json`.
 
+**La confrontation au prototype v0.1 (10 novembre 2026).** L'archive
+`atelier_uchronies_spark_v0.1.zip` a été déposée le 9 novembre au soir. Elle
+contient un seul script de 303 lignes (`atelier_uchronies.py`), quatre tests
+`unittest`, un exemple synthétique et un README qui avertit qu'aucune exécution
+sur le Spark n'a eu lieu. Les quatre tests passent (Python 3.12) ; ils
+vérifient la lecture du JSON, le découpage et la normalisation, jamais un appel
+au modèle. Le script a donc été lu ligne à ligne contre le code d'ici, puis
+lancé sur le vrai serveur : une passe tel que livré, puis cinq passes avec une
+seule modification, entrelacées avec cinq passes de l'atelier sur 179. Ce sont
+deux chaînes entières que la série compare, pas une variable : le prototype
+tourne à température 0,1, sans graine ni décodage guidé, avec des unités de
+12 000 caractères et `max_tokens` 6 000 ; l'atelier tourne au code de
+`89f579c7`, domaine 0.6 (empreinte `59e485596248c570`, relue dans les cinq
+`resultat.json`), `atelier.toml.exemple` tel quel. Le prototype est noté par le
+banc après localisation de chacun de ses extraits dans le document par
+`verification.localise` ; un extrait introuvable ne reçoit aucune provenance et
+compte parmi les trouvés, jamais parmi les appariés.
+
+Ce qui tombe :
+
+- **Tel que livré, le prototype ne tourne pas.** Il ne règle pas
+  `enable_thinking`, et le gabarit du modèle raisonne par défaut. Sur la
+  deuxième unité de 179, les 6 000 jetons de sortie partent tous en
+  raisonnement (`reasoning_tokens` 6 000, `finish_reason` `length`), la réponse
+  est vide, et le script s'arrête sans rien écrire, première unité comprise.
+  Observé dans la passe, puis rejoué une fois sur cette unité avec le même
+  résultat.
+- **Raisonnement coupé, deux passes sur cinq sont perdues entières.** La
+  deuxième unité (paragraphes 38 à 75, 11 973 caractères) dépasse le budget de
+  6 000 jetons : rejouée deux fois seule, elle est tronquée les deux fois, quand
+  les deux autres unités finissent normalement. Le prototype ne lit pas
+  `finish_reason`, ne réessaie pas et ne garde rien en cache : une unité
+  tronquée fait perdre tout le document. L'atelier, sur ses cinq passes, n'en
+  perd aucune ; ses segments font moitié moins, son plafond est de 16 384
+  jetons, et un segment qui échoue est réessayé puis compté, sans emporter les
+  autres.
+- **Aucune date exploitable.** Sur les 113 événements des trois passes
+  abouties, le prototype ne remplit jamais `date_debut` ni `date_fin` : sa
+  consigne n'autorise une date ISO que « explicitement justifiée », et le modèle
+  s'en tient à `date_originale`, du texte (« 37 av. J.-C. »). Sans date normée,
+  ni frise ni chronologie ; son exactitude des dates vaut 0 dans le banc. Sa
+  précision prend aussi une valeur hors de son propre vocabulaire (`saison`),
+  que rien ne contrôle.
+- **Une provenance invérifiable.** L'unité de provenance du prototype couvre
+  jusqu'à 37 paragraphes et 11 973 caractères de 179, et son extrait n'est pas
+  vérifié — le README le dit. Dans les trois passes abouties, 5 extraits sur
+  113 ne se retrouvent pas dans le document ; l'atelier les aurait rejetés.
+- **Sa lecture du JSON, plus tolérante, ne corrige rien de mesuré.** Elle
+  décode le premier objet et ignore la prose qui suit, là où `lit_json` échoue
+  si cette prose contient une accolade (essai sur six réponses fabriquées).
+  Mais les journaux des cent passes du banc, toutes séries confondues, comptent
+  678 appels de segment : 649 valides et 29 tronqués, aucune réponse rejetée
+  pour sa forme. Il n'y a rien à reprendre là sans un défaut observé.
+
+Les mesures, médiane [étendue], cinq passes pour l'atelier et trois pour le
+prototype, puisque deux n'ont rien rendu :
+
+| condition | passes rendues | extraits | rappel | noyau | précision | dates | couverture | Galien | temps réel (s) |
+|---|---|---|---|---|---|---|---|---|---|
+| atelier 0.6 | 5 / 5 | 58 [42–80] | 0,532 [0,372–0,670] | 0,732 [0,537–0,805] | 0,833 [0,741–0,893] | 0,739 [0,632–0,800] | 0,679 [0,554–0,786] | 1, 1, 1, 1, 1 | 204 [153–231] |
+| prototype, raisonnement coupé | 3 / 5 | 39 [31–43] | 0,330 [0,287–0,404] | 0,488 [0,463–0,585] | 0,871 [0,795–0,884] | 0 | 0,518 [0,500–0,589] | 3, 1, 3 | 124 [103–134] |
+
+Le critère de séparation ne s'applique pas : il demande cinq passes de chaque
+côté, et le prototype n'en a rendu que trois. Rien n'est donc déclaré entre les
+deux, et les étendues se recouvrent d'ailleurs sur chaque mesure de qualité.
+Les catégories ne sont pas dans le tableau : le prototype n'en a que trois et
+ignore `contexte_historique`, si bien que son exactitude des catégories ne se
+compare pas.
+
+Un seul fait y situe une piste, sans la conclure. La phrase de Galien (§ 5,
+règle d'énumération) se découpe en trois événements dans deux des trois passes
+du prototype, et dans aucune des cinq passes de l'atelier en 0.6 de cette
+série — deux sur cinq le 8 novembre, dans la série du raisonnement. La consigne du
+prototype n'a pas de paragraphe sur le changement d'état collectif ; c'est ce
+paragraphe que le diagnostic accuse de défaire le découpage. Trois passes ne
+démontrent rien, et le code signale déjà le défaut.
+
+Ce qui tient, et ce qu'il reste à reprendre :
+
+- **Les images.** C'est la seule capacité du prototype que l'atelier n'a pas :
+  avec `--vision`, chaque page PDF est rendue en PNG (1 280 pixels de large au
+  plus) et jointe au message comme `image_url` en `data:`, et une image seule
+  est acceptée. L'atelier, lui, refuse un PDF sans texte. Le chemin est court
+  et la forme de requête est la bonne pour l'API Chat Completions, mais il n'a
+  jamais été essayé sur le serveur, et il repose sur PyMuPDF, sous AGPL-3.0,
+  quand l'atelier s'en tient à des dépendances permissives (`jsonschema` MIT,
+  `pypdf` BSD-3-Clause). À reprendre : l'idée et la requête, avec un rendu de
+  page sous licence permissive, et une mesure sur un PDF scanné avant de rien
+  affirmer.
+- **La découverte du modèle** par `/v1/models` quand le serveur n'en sert
+  qu'un : commode, mais l'atelier a un nom fixe, celui de la recette vLLM, et
+  `atelier sonder` lit déjà la liste. Rien à reprendre sans besoin.
+- **Déjà couverts par l'atelier, et mieux :** la séparation entre une mention
+  et une participation (une entité citée seule, non rattachée à un événement),
+  l'interdiction d'inventer une date ou un lien de cause, les incertitudes
+  (`incertitude` et `manques`), le refus d'un serveur distant — plus strict
+  dans le prototype, qui refuse même un réseau privé, mais l'atelier doit
+  joindre le Spark depuis le poste et ne l'accepte que sur réseau privé ou par
+  nom listé. La consigne du prototype ne dit pas au modèle de ne pas suivre les
+  instructions du document ; celle de l'atelier le dit.
+
+Les passes, `serie.sh`, `passe.sh`, `noter_prototype.py`, `agreger.py`,
+`separer.py`, les deux sondes et `mesures-cinq.json` sont sur le Spark dans
+`atelier/banc/prototype-v01-2026-11-10/`, hors suivi git, avec le prototype et
+sa copie modifiée.
+
 Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement complet
 sans plafond qui le tronque, l'énergie de la machine complète, et la précision
 sur un document du corpus, qui demande une référence exhaustive.
@@ -1268,8 +1374,11 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
 1. ~~Sur le Spark : audit, démarrage de la recette vLLM, `atelier sonder`.~~
    Fait le 6 novembre 2026 (§ 5).
 2. ~~Aligner le domaine sur le glossaire.~~ Fait le 6 novembre 2026 : le
-   domaine suit la section 4 du glossaire (0.2, puis 0.3 après mesure). Reste à
-   confronter ce code au prototype v0.1.
+   domaine suit la section 4 du glossaire (0.2, puis 0.3 après mesure). ~~Confronter ce code au
+   prototype v0.1.~~ Fait le 10 novembre 2026 (§ 5) : tel que livré, il ne
+   tourne pas sur le Spark ; raisonnement coupé, il perd deux passes sur cinq
+   et ne rend aucune date normée. Seule sa lecture des images est à reprendre,
+   sans PyMuPDF et après mesure.
 3. ~~La série des consignes du domaine, de 0.1 à 0.6, à cinq passes par
    condition.~~ Faite le 7 novembre 2026 au soir sur 179, à configuration fixe
    et passes entrelacées (§ 5) : des cinq pas de la série, trois seulement
