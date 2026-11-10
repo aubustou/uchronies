@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import sys
 import time
@@ -50,6 +51,24 @@ def cmd_transcrire(args: argparse.Namespace, config: Config) -> int:
 
     client = Client(config.modele)
     sortie = args.sortie or config.dossier_travail
+    # Une sortie est nommée d'après la source : deux sources de même nom de base
+    # s'écraseraient, et la première transcription serait perdue avec sa mesure.
+    # Le doublon est refusé avant tout appel au modèle ; seule une même source
+    # peut remplacer sa propre transcription.
+    vues: dict[str, Path] = {}
+    for chemin in args.fichiers:
+        if chemin.stem in vues:
+            raise ValueError(
+                f"{vues[chemin.stem]} et {chemin} donneraient la même sortie {chemin.stem}.transcription.md."
+            )
+        vues[chemin.stem] = chemin
+        anterieure = sortie / f"{chemin.stem}.transcription.json"
+        if anterieure.is_file():
+            source = json.loads(anterieure.read_text(encoding="utf-8")).get("sha256_source")
+            if source != hashlib.sha256(chemin.read_bytes()).hexdigest():
+                raise ValueError(
+                    f"{anterieure} transcrit une autre source que {chemin} : choisissez une autre --sortie."
+                )
     sortie.mkdir(parents=True, exist_ok=True)
     for chemin in args.fichiers:
         transcription = transcrit(client, chemin)

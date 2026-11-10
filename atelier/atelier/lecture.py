@@ -44,7 +44,12 @@ Réponds par la transcription seule."""
 # Une transcription commence par le texte de la page. Une réponse qui commence
 # par l'une de ces formules décrit la tâche au lieu de la faire : vu sur le
 # serveur réel, raisonnement désactivé, pour une consigne trop courte.
-_PREAMBULE = re.compile(r"^\s*(the user|i will|i'll|let me|okay|voici|je vais|l'utilisateur)\b", re.I)
+# Formules seules : « Voici » ou « Je vais » peuvent ouvrir une vraie page.
+_PREAMBULE = re.compile(
+    r"^\s*(the user (wants|asks|is asking)|i will transcribe|i'll transcribe|let me (transcribe|read|analy[sz]e)"
+    r"|okay, (so|let's|the)|voici la transcription|je vais transcrire|l'utilisateur (veut|demande))\b",
+    re.I,
+)
 _FIN_DE_PHRASE = re.compile(r"[.!?…:»”\")\]]\s*$")
 
 

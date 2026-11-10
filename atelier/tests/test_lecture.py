@@ -83,6 +83,30 @@ def test_les_alertes_que_le_code_voit_seul():
     assert alertes_page("  ", "stop") == ["transcription vide"]
     assert "commentaire" in alertes_page("The user wants me to transcribe…", "stop")[0]
     assert "1 passage" in alertes_page("Le [illisible] arrive.", "stop")[0]
+    # Une page peut commencer par « Voici » ou « Je vais » : seule la formule d'un préambule alerte.
+    assert alertes_page("Voici comment Varron procède.", "stop") == []
+    assert alertes_page("Je vais à Cumes, dit Varron.", "stop") == []
+    assert "commentaire" in alertes_page("Voici la transcription :\n\nTexte.", "stop")[0]
+
+
+def test_deux_sources_de_meme_nom_sont_refusees_avant_tout_appel(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    for dossier in ("a", "b"):
+        (tmp_path / dossier).mkdir()
+        (tmp_path / dossier / "scan.png").write_bytes(PNG_1X1 + dossier.encode())
+    with FauxServeur(_repondeur(["Texte de a."])) as serveur:
+        monkeypatch.setenv("ATELIER_URL", serveur.url)
+        assert main(["transcrire", "a/scan.png", "b/scan.png", "--sortie", "lu"]) == 1
+        assert serveur.requetes == []
+        assert main(["transcrire", "a/scan.png", "--sortie", "lu"]) == 0
+    assert (tmp_path / "lu" / "scan.transcription.md").read_text() == "Texte de a.\n"
+    # Une autre source ne remplace pas une transcription existante ; la même source, si.
+    with FauxServeur(_repondeur(["Texte de a, relu."])) as serveur:
+        monkeypatch.setenv("ATELIER_URL", serveur.url)
+        assert main(["transcrire", "b/scan.png", "--sortie", "lu"]) == 1
+        assert serveur.requetes == []
+        assert main(["transcrire", "a/scan.png", "--sortie", "lu"]) == 0
+    assert (tmp_path / "lu" / "scan.transcription.md").read_text() == "Texte de a, relu.\n"
 
 
 def test_transcrit_envoie_une_image_par_requete_et_recolle(tmp_path):
