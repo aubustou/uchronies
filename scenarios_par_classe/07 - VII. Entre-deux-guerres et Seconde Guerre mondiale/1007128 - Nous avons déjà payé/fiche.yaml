@@ -115,8 +115,8 @@ lieux_divergence:
     latitude: 51.5074
     longitude: -0.1278
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
