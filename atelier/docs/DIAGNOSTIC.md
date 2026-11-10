@@ -1241,7 +1241,8 @@ sur le Spark n'a eu lieu. Les quatre tests passent (Python 3.12) ; ils
 vérifient la lecture du JSON, le découpage et la normalisation, jamais un appel
 au modèle. Le script a donc été lu ligne à ligne contre le code d'ici, puis
 lancé sur le vrai serveur : une passe tel que livré, puis cinq passes avec une
-seule modification, entrelacées avec cinq passes de l'atelier sur 179. Ce sont
+seule modification — `chat_template_kwargs = {"enable_thinking": false}` ajouté
+à sa requête, soit le raisonnement désactivé —, entrelacées avec cinq passes de l'atelier sur 179. Ce sont
 deux chaînes entières que la série compare, pas une variable : le prototype
 tourne à température 0,1, sans graine ni décodage guidé, avec des unités de
 12 000 caractères et `max_tokens` 6 000 ; l'atelier tourne au code de
@@ -1260,8 +1261,9 @@ Ce qui tombe :
   est vide, et le script s'arrête sans rien écrire, première unité comprise.
   Observé dans la passe, puis rejoué une fois sur cette unité avec le même
   résultat.
-- **Raisonnement coupé, deux passes sur cinq sont perdues entières.** La
-  deuxième unité (paragraphes 38 à 75, 11 973 caractères) dépasse le budget de
+- **Raisonnement désactivé, deux passes sur cinq sont perdues entières.** Sans
+  raisonnement, c'est la réponse elle-même qui ne tient plus : la deuxième unité
+  (paragraphes 38 à 75, 11 973 caractères) demande plus que le budget de
   6 000 jetons : rejouée deux fois seule, elle est tronquée les deux fois, quand
   les deux autres unités finissent normalement. Le prototype ne lit pas
   `finish_reason`, ne réessaie pas et ne garde rien en cache : une unité
@@ -1277,7 +1279,7 @@ Ce qui tombe :
   précision prend aussi une valeur hors de son propre vocabulaire (`saison`),
   que rien ne contrôle.
 - **Une provenance invérifiable.** L'unité de provenance du prototype couvre
-  jusqu'à 37 paragraphes et 11 973 caractères de 179, et son extrait n'est pas
+  jusqu'à 38 paragraphes de 179 (les paragraphes 38 à 75, 11 973 caractères), et son extrait n'est pas
   vérifié — le README le dit. Dans les trois passes abouties, 5 extraits sur
   113 ne se retrouvent pas dans le document ; l'atelier les aurait rejetés.
 - **Sa lecture du JSON, plus tolérante, ne corrige rien de mesuré.** Elle
@@ -1293,11 +1295,12 @@ prototype, puisque deux n'ont rien rendu :
 | condition | passes rendues | extraits | rappel | noyau | précision | dates | couverture | Galien | temps réel (s) |
 |---|---|---|---|---|---|---|---|---|---|
 | atelier 0.6 | 5 / 5 | 58 [42–80] | 0,532 [0,372–0,670] | 0,732 [0,537–0,805] | 0,833 [0,741–0,893] | 0,739 [0,632–0,800] | 0,679 [0,554–0,786] | 1, 1, 1, 1, 1 | 204 [153–231] |
-| prototype, raisonnement coupé | 3 / 5 | 39 [31–43] | 0,330 [0,287–0,404] | 0,488 [0,463–0,585] | 0,871 [0,795–0,884] | 0 | 0,518 [0,500–0,589] | 3, 1, 3 | 124 [103–134] |
+| prototype, raisonnement désactivé | 3 / 5 | 39 [31–43] | 0,330 [0,287–0,404] | 0,488 [0,463–0,585] | 0,871 [0,795–0,884] | 0 | 0,518 [0,500–0,589] | 3, 1, 3 | 124 [103–134] |
 
 Le critère de séparation ne s'applique pas : il demande cinq passes de chaque
 côté, et le prototype n'en a rendu que trois. Rien n'est donc déclaré entre les
-deux, et les étendues se recouvrent d'ailleurs sur chaque mesure de qualité.
+deux. Les étendues se recouvrent d'ailleurs sur chaque mesure de qualité sauf
+les dates, où le prototype vaut 0 faute de date normée.
 Les catégories ne sont pas dans le tableau : le prototype n'en a que trois et
 ignore `contexte_historique`, si bien que son exactitude des catégories ne se
 compare pas.
@@ -1376,7 +1379,7 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
 2. ~~Aligner le domaine sur le glossaire.~~ Fait le 6 novembre 2026 : le
    domaine suit la section 4 du glossaire (0.2, puis 0.3 après mesure). ~~Confronter ce code au
    prototype v0.1.~~ Fait le 10 novembre 2026 (§ 5) : tel que livré, il ne
-   tourne pas sur le Spark ; raisonnement coupé, il perd deux passes sur cinq
+   tourne pas sur le Spark ; raisonnement désactivé, il perd deux passes sur cinq
    et ne rend aucune date normée. Seule sa lecture des images est à reprendre,
    sans PyMuPDF et après mesure.
 3. ~~La série des consignes du domaine, de 0.1 à 0.6, à cinq passes par
