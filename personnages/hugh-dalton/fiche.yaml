@@ -1,0 +1,14 @@
+schema_version: 1
+slug: hugh-dalton
+nom: Hugh Dalton
+fictif: false
+nom_de_tri: Dalton, Hugh
+qualite: Économiste travailliste, chancelier de l’Échiquier britannique de 1945 à
+  1947
+naissance: '1887'
+mort: '1962-02-13'
+alias:
+- Dalton
+- Edward Hugh John Neale Dalton
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hugh_Dalton

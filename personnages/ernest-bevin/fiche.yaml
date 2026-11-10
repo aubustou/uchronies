@@ -1,0 +1,12 @@
+schema_version: 1
+slug: ernest-bevin
+nom: Ernest Bevin
+fictif: false
+nom_de_tri: Bevin, Ernest
+qualite: Syndicaliste et ministre britannique des Affaires étrangères de 1945 à 1951
+naissance: '1881'
+mort: '1951-04-14'
+alias:
+- Bevin
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ernest_Bevin

@@ -1,0 +1,13 @@
+schema_version: 1
+slug: john-anderson-waverley
+nom: John Anderson (vicomte Waverley)
+fictif: false
+nom_de_tri: Anderson, John
+qualite: Chancelier de l’Échiquier britannique de 1943 à 1945
+naissance: '1882-07-08'
+mort: '1958-01-04'
+alias:
+- Sir John Anderson
+- Vicomte Waverley
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/John_Anderson_(homme_politique,_1882-1958)
