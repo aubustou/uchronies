@@ -7,7 +7,7 @@ Date : 6 novembre 2026. Ce document sépare strictement **ce qui a été vérifi
 
 | Élément | Situation | Étape bloquante |
 |---|---|---|
-| `atelier_uchronies_spark_v0.1.zip` | Déposé le 9 novembre 2026. | Confronté au code d'ici le 10 novembre 2026 (§ 5) : il ne tourne pas tel que livré, et seule sa lecture des images reste à reprendre. |
+| `atelier_uchronies_spark_v0.1.zip` | Déposé le 9 novembre 2026. | Confronté au code d'ici le 10 novembre 2026 (§ 5) : il ne tourne pas tel que livré. Sa lecture des images est reprise et mesurée le même jour, sans PyMuPDF (§ 5). |
 | `Glossaire_Uchronies_v0.1.pdf` | Déposé le 6 novembre 2026. | `domaines/uchronies.toml` suit sa section 4 depuis la version 0.2 du domaine. |
 | Licence OpenMDW-1.1 | Texte non consulté (site injoignable depuis la session). | La lire avant tout usage autre que personnel, en particulier ses obligations de redistribution et d'usage. |
 
@@ -1346,6 +1346,159 @@ Ce qui reste non mesuré : les images, le PDF scanné, le raisonnement complet
 sans plafond qui le tronque, l'énergie de la machine complète, et la précision
 sur un document du corpus, qui demande une référence exhaustive.
 
+**La lecture des images (10 novembre 2026).** C'était la seule capacité du
+prototype v0.1 qui manquait à l'atelier. Elle est reprise sans PyMuPDF :
+`atelier transcrire` prend une image de page (PNG, JPEG), envoyée telle quelle,
+ou un PDF scanné, dont pypdf extrait l'image de chaque page (Pillow en décode
+les images, sous licence HPND). Chaque page part au modèle en `image_url`
+`data:`, une requête par page, avec une consigne de transcription (empreinte
+`b5af1d20045961e3`). Le code recolle ensuite les pages en un Markdown, et
+`atelier extraire` traite ce Markdown comme n'importe quel document. Le modèle
+lit et le code vérifie, mais la vérification se fait contre la transcription :
+une citation n'est plus contrôlée contre la page elle-même.
+
+Ce que le serveur accepte, relevé le 10 novembre 2026 (vLLM
+`0.32.0rc1.dev190`, modèle `nemotron-3.5-super-vl`, `max_model_len`
+1 048 576, aucune option `--limit-mm-per-prompt`). Une image PNG en `data:`
+passe sans réglage. Quarante images dans une même requête passent aussi. Une
+page coûte au plus 3 288 jetons d'entrée, plafond atteint dès 1 654 × 2 339
+pixels (A4 à 200 points par pouce) : au-delà, c'est le serveur qui réduit
+l'image. Un essai, raisonnement désactivé, avec une consigne réduite à
+« Transcris exactement le texte de cette image », a rendu un préambule en
+anglais avant le texte. Le code pose donc une alerte sur une réponse qui
+commence par un commentaire, comme sur une réponse tronquée, une page vide ou
+un passage déclaré `[illisible]`.
+
+*Le document mesuré.* Le corpus ne contient aucun PDF scanné. 179 a donc été
+rendu en un : son texte imprimé (`scenario.md` moins l'emphase et la cible
+des liens, titres en gras de trois tailles), sur 9 pages A4 à 200 points par
+pouce, dégradées par une graine fixe (rotation d'au plus 0,6°, flou,
+contraste réduit, bruit uniforme) et enregistrées en JPEG de qualité 55, sans
+couche texte. Les images sont identiques d'un rendu à l'autre ; seule la date
+du PDF change. La dégradation reste légère : ce n'est pas un vrai scan, mais
+c'est un document dont on connaît le texte au caractère près. Une écriture
+manuscrite, une mise en page en colonnes, des tableaux ou des notes ne sont
+pas mesurés.
+
+*Étape A : la fidélité de la lecture*, mesurée par le code contre le texte
+imprimé, sur cinq transcriptions (une par tour de la série B, même
+configuration que l'extraction) :
+
+| Mesure (9 pages, 25 354 caractères, 3 901 mots) | Médiane [étendue] |
+|---|---|
+| Erreur caractère, brute | 0,16 % [0,10–0,23] |
+| Erreur caractère, normalisée (apostrophes, guillemets, marques Markdown, espaces) | 0,02 % [0,01–0,02] |
+| Erreur mot, normalisée | 0,10 % [0,05–0,10] |
+| Nombres perdus ou ajoutés, années comprises (45 dans le texte) | 0 dans les cinq lectures |
+| Mots à majuscule perdus (373) | 1 [0–2] : Cnésus lu Cnèsus 3 fois sur 5, Lucceius lu Luceius 1 fois |
+| Titres lus comme un paragraphe (25 titres) | 2 [0–3] : « V. 40-117 » et « VI. 117-161 » dans 4 lectures sur 5 |
+| Niveaux de titre faux | 16 [15–18] |
+| Temps machine, 9 pages | 95,6 s [94,9–104,5] |
+| Alertes du code | aucune |
+
+La lecture du texte courant est presque exacte, et rien ne s'y perd des
+années. La structure, elle, ne se lit pas : le modèle ne voit qu'une page à la
+fois et choisit les niveaux de titre d'après cette seule page, si bien que la
+hiérarchie que `segmente` transmet au modèle (« Chapitre en cours ») est fausse
+pour près de deux titres sur trois.
+
+*Étape B : l'extraction complète*, cinq passes par condition, passes
+entrelacées par tour (lecture, source, rendu, vl), code `c625c94e`.
+`atelier.toml.exemple` y est pris tel quel, une configuration relue identique
+dans les vingt fichiers de la série : décodage guidé, raisonnement désactivé,
+température 0, graine 0, segments de 6 000. Le domaine 0.6 a l'empreinte
+`59e485596248c570` dans les quinze `resultat.json`. Les trois documents
+s'appellent `scenario.md`, parce que le nom du fichier entre dans le message
+envoyé au modèle. *source* est `scenario.md` du corpus ; *rendu*, le texte
+imprimé sur les pages ; *vl*, la transcription du tour. Les provenances de
+rendu et vl sont reportées sur `scenario.md` par alignement des mots : sur les
+94 citations de la référence, le report s'écarte d'un caractère au plus. Le
+banc compare donc les trois conditions à la même référence et sur les mêmes
+paragraphes. « Hors source » est la part des événements retenus dont la
+citation, vérifiée contre le texte extrait, est introuvable dans
+`scenario.md`.
+
+| Condition | Extraits | Rappel | Noyau | Précision | Catégories | Dates | Couverture | Hors source | Minutes |
+|---|---|---|---|---|---|---|---|---|---|
+| source | 68 [49–72] | 0,617 [0,489–0,670] | 0,780 [0,659–0,829] | 0,875 [0,824–0,939] | 0,929 [0,891–0,937] | 0,727 [0,636–0,760] | 0,679 [0,554–0,714] | 0 | 3,4 [3,1–3,7] |
+| rendu | 56 [52–64] | 0,500 [0,436–0,543] | 0,659 [0,585–0,707] | 0,827 [0,774–0,839] | 0,884 [0,854–0,922] | 0,700 [0,667–0,857] | 0,625 [0,536–0,643] | 0 | 3,0 [2,7–3,3] |
+| vl | 63 [60–85] | 0,585 [0,543–0,649] | 0,780 [0,732–0,780] | 0,869 [0,671–0,917] | 0,912 [0,863–0,927] | 0,739 [0,550–0,850] | 0,679 [0,661–0,768] | 0,033 [0,024–0,066] | 3,6 [3,5–3,8] + 1,6 de lecture |
+
+Ce qui tient, à séparation complète des séries de cinq :
+
+- **Rien ne sépare vl de source** sur les sept mesures de qualité. Le noyau a
+  la même médiane, 0,780, et les étendues se recouvrent partout. Lire 179 dans
+  un PDF scanné plutôt que dans son Markdown ne coûte rien de mesurable à
+  l'extraction.
+- **Des citations fausses passent la vérification** : 3,3 % [2,4–6,6] des
+  événements retenus en vl citent un texte qui n'est pas celui du document,
+  contre 0 en source et en rendu (séparé face aux deux). Ce sont les erreurs de
+  lecture, recopiées dans la citation et donc retrouvées dans la transcription.
+  « Conseigne » pour « consigne » revient dans les cinq passes. « Des champs
+  changent de mains » pour « des camps » aussi : le mot est plausible, il change
+  le sens, et c'est une minuscule. Cnèsus et Luceius complètent la liste.
+- vl dépasse rendu en rappel du noyau (0,780 contre 0,659) et en couverture
+  (0,679 contre 0,625), au prix de plus de temps machine et de jetons en
+  sortie. **Cet écart n'est pas interprété.** Rendu est exactement le texte que
+  vl lit, moins les erreurs de lecture, et rien ne dit pourquoi le texte
+  exact ferait moins bien : vl en diffère surtout par ses titres faux et ses
+  apostrophes droites. Ce sont aussi vingt-sept comparaisons (trois paires,
+  neuf mesures) à 2/252 chacune. Rendu ne se sépare de source sur rien.
+
+Ce qui tombe : rien de ce qui avait été affirmé, puisque rien ne l'avait été.
+Mais la crainte qui motivait la mesure — que la transcription perde des années
+ou des noms — ne se vérifie pas sur ce document : aucune année n'est perdue en
+cinq lectures, et un seul nom propre est mal lu, de façon régulière. Les
+noyaux de source (0,780) et de 0.6 dans la série du 7 novembre (0,659), même
+configuration, rappellent qu'on ne compare qu'à l'intérieur d'une série.
+
+*L'alerte candidate, mesurée avant d'être écrite.* Deux lectures du même PDF,
+et le code signale les mots sur lesquels elles divergent : c'est la seule
+alerte qui ne demande pas le texte d'origine. Sur les vingt paires ordonnées
+des cinq lectures, elle signale 40 des 136 erreurs de mot (29 %), et autant de
+mots justes, qui sont les erreurs de l'autre lecture. Pour les mots à
+majuscule : 20 erreurs sur 32. À température 0, les erreurs de lecture sont
+systématiques (« champs », « conseigne », « Cnèsus » reviennent d'une lecture à
+l'autre), et une seconde lecture identique les répète au lieu de les
+contredire. Elle n'est donc pas retenue.
+
+Proposition :
+
+1. **Retenir la voie mesurée, transcription puis extraction.** Elle garde une
+   citation vérifiable contre un texte, et ne perd rien de mesurable sur 179.
+   Envoyer les images directement à l'extraction n'a pas été mesuré, et le
+   serait au prix d'un gros chantier : plus aucune position en caractères, plus
+   aucune citation vérifiable par le code. Rien ne le justifie après cette
+   mesure.
+2. **Dire dans le résultat que la vérification porte sur une transcription.**
+   C'est du code sûr : `atelier extraire` sur un `*.transcription.md` peut
+   reprendre la `transcription.json` voisine, nommer la page de chaque
+   citation par les positions de début de page qu'elle conserve, et poser sur
+   chaque événement une alerte qui renvoie le correcteur à l'image de cette
+   page. Sur 179, 3 % des citations retenues en ont besoin, et le code ne peut
+   pas savoir lesquelles.
+3. **Ne pas écrire d'alerte sur les années ou les noms perdus** : on ne voit
+   aucune perte d'année à corriger, et l'alerte par double lecture ne trouve
+   qu'un peu moins d'un tiers des erreurs, pour autant de fausses alertes. Une
+   vraie contre-lecture demanderait une seconde lecture indépendante (une
+   autre température, ou un OCR), à mesurer avant d'être proposée.
+4. **La structure reste à reprendre**, et c'est le défaut le plus net de la
+   lecture : le texte des titres est lu, mais deux deviennent des paragraphes
+   et les niveaux sont faux. Deux
+   remèdes, à mesurer chacun : envoyer toutes les pages en une requête (le
+   serveur en accepte quarante), ou ramener les niveaux par le code, en
+   reconnaissant le motif des titres de chapitre (« I. », « II. »…) propre au
+   corpus.
+
+Le rendu (`rendre.py`), la série (`serie.sh`), `lire.py`, `agreger.py`,
+`separer.py`, `lectures.json`, `mesures-cinq.json` et les vingt passes sont sur
+le Spark, dans `atelier/banc/images-179-2026-11-10/`, hors suivi git.
+
+Ce qui reste non mesuré : un vrai scan (manuscrit, colonnes, tableaux,
+dégradation forte), un autre document que 179, les images envoyées à
+l'extraction sans transcription, et la température recommandée par la fiche
+pour la vision (0,6).
+
 ## 6. Architecture minimale retenue
 
 ```text
@@ -1380,8 +1533,14 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    domaine suit la section 4 du glossaire (0.2, puis 0.3 après mesure). ~~Confronter ce code au
    prototype v0.1.~~ Fait le 10 novembre 2026 (§ 5) : tel que livré, il ne
    tourne pas sur le Spark ; raisonnement désactivé, il perd deux passes sur cinq
-   et ne rend aucune date normée. Seule sa lecture des images est à reprendre,
-   sans PyMuPDF et après mesure.
+   et ne rend aucune date normée. ~~Seule sa lecture des images est à reprendre,
+   sans PyMuPDF et après mesure.~~ Reprise et mesurée le 10 novembre 2026 sur 179
+   rendu en PDF scanné (§ 5) : `atelier transcrire` lit presque sans faute
+   (0,02 % d'erreur caractère normalisée, aucune année perdue), et rien ne
+   sépare l'extraction de la transcription de celle du Markdown. Mais 3 % des
+   citations retenues recopient une erreur de lecture, et les niveaux de titre
+   sont faux. Restent : le renvoi de chaque citation à sa page, la structure des
+   titres, un vrai scan.
 3. ~~La série des consignes du domaine, de 0.1 à 0.6, à cinq passes par
    condition.~~ Faite le 7 novembre 2026 au soir sur 179, à configuration fixe
    et passes entrelacées (§ 5) : des cinq pas de la série, trois seulement

@@ -24,11 +24,12 @@ entité non nommée est retirée ; aucune relation causale n'est extraite.
 |---|---|
 | Segmentation, positions, validation de schéma, vérification des citations et des dates, doublons, chronologie, rapport, journal, reprise | **Testé** (16 tests) ; segmentation vérifiée sur les 250 scénarios du corpus |
 | Client OpenAI, nouvelles tentatives, garde-fou de souveraineté | **Testé** contre un vrai serveur HTTP local factice |
-| Lecture PDF (texte) | **Testé** sur un PDF minimal ; PDF image non pris en charge (OCR ou vision à venir) |
+| Lecture PDF (texte) | **Testé** sur un PDF minimal |
+| Lecture des images : PDF scanné ou image de page, transcrits par le modèle visuel (`atelier transcrire`) | **Testé** contre le faux serveur et **mesuré** le 10 novembre 2026 sur 179 rendu en PDF scanné, à cinq passes : 0,02 % d'erreur caractère normalisée, aucune année perdue, et une extraction qui ne se sépare de celle du Markdown sur aucune mesure. Mais 3 % des citations retenues recopient une erreur de lecture, et les niveaux de titre sont faux. Voir `docs/DIAGNOSTIC.md` § 5 |
 | Nemotron sur DGX Spark, sortie structurée vLLM, débit, énergie | **Mesuré du 6 au 8 novembre 2026** sur le Spark : sonde complète, extraction de la démonstration, banc. Rappel 0,75 et précision 1,0 face à la référence de démonstration ; sur 179, dont la référence corrigée à la main est exhaustive, les six consignes du domaine ont été mesurées à cinq passes chacune, et la meilleure médiane de rappel du noyau est 0,659 [0,585–0,780] pour un seuil de 0,85, avec 0,868 de précision, 0,907 de catégories et 0,783 de dates. Sur 335, à cinq passes, 0.6 rend 0,908 [0,862–0,969] de rappel du noyau, seuil franchi, mais 0,816 de dates, et la précision n'y est pas mesurable. Trois rédactions censées corriger le découpage des énumérations ont été mesurées et aucune n'est retenue ; le défaut est signalé par le code. Voir `docs/DIAGNOSTIC.md` § 5 |
 | Mémoire GPU | **Illisible sur GB10** : `nvidia-smi` répond « Not Supported ». La puissance, elle, se lit |
 | Interface Web locale : consultation, correction, export | **Testée** contre le faux modèle (25 tests) et essayée sur une passe réelle de 179 ; aucun correcteur ne s'en est encore servi sur un document entier |
-| Images, coordinateur multi-agents | **Pas encore construits** |
+| Coordinateur multi-agents | **Pas encore construit** |
 
 ## Installation
 
@@ -48,7 +49,8 @@ python -m pip install -e ".[dev,atelier]"   # depuis la racine du dépôt
 
 Les deux donnent le paquet `atelier` et la commande du même nom. Une seule
 dépendance obligatoire (`jsonschema`, licence MIT) ; `pypdf` (BSD-3-Clause)
-pour les PDF. Tout le reste est la bibliothèque standard.
+pour les PDF, et Pillow (HPND) en plus pour les PDF scannés (`.[images]`).
+Tout le reste est la bibliothèque standard.
 
 ## Configuration
 
@@ -66,6 +68,7 @@ listé dans `hotes_autorises`** : aucun document ne part à l'extérieur sans
 bash scripts/audit_spark.sh              # 1. audit en lecture seule du Spark
 atelier sonder                           # 2. ce que le serveur fait vraiment
 atelier extraire scenario.md             # 3. JSON + rapport dans travail/<doc>-<empreinte>/
+atelier transcrire scan.pdf --sortie lu  # PDF scanné ou image de page → lu/scan.transcription.md
 atelier banc a.md b.md --sortie banc     # 4. mesures, comparées aux *.reference.json
 atelier banc scenario.md --references references   # référence rangée hors du corpus
 atelier schemas                          # exporte les schémas JSON du domaine
