@@ -10,8 +10,8 @@ source_idee:
   auteur: moi
 premisse_complete: Cette instance devient un contre-pouvoir permanent dans le gouvernement de l’Église.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: I
