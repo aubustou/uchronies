@@ -1,0 +1,10 @@
+schema_version: 1
+slug: pulcherie
+nom: Pulchérie
+fictif: false
+qualite: Impératrice romaine d’Orient, soutien du concile de Chalcédoine en 451
+alias:
+- Aelia Pulcheria
+mort: '0453'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pulchérie
