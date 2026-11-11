@@ -1,0 +1,12 @@
+schema_version: 1
+slug: theobald-von-bethmann-hollweg
+nom: Theobald von Bethmann Hollweg
+fictif: false
+nom_de_tri: Bethmann Hollweg, Theobald von
+qualite: Chancelier de l’Empire allemand de 1909 à 1917
+naissance: '1856'
+mort: '1921'
+alias:
+- Bethmann Hollweg
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Theobald_von_Bethmann_Hollweg

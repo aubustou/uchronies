@@ -1,0 +1,12 @@
+schema_version: 1
+slug: stephen-pichon
+nom: Stephen Pichon
+fictif: false
+nom_de_tri: Pichon, Stephen
+qualite: Diplomate et ministre français des Affaires étrangères
+naissance: '1857-08-10'
+mort: '1933-09-18'
+alias:
+- Pichon
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Stephen_Pichon

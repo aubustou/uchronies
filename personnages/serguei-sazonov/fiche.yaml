@@ -1,0 +1,12 @@
+schema_version: 1
+slug: serguei-sazonov
+nom: Sergueï Sazonov
+fictif: false
+nom_de_tri: Sazonov, Sergueï
+qualite: Ministre russe des Affaires étrangères de 1910 à 1916
+naissance: '1860'
+mort: '1927'
+alias:
+- Sazonov
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sergue%C3%AF_Sazonov

@@ -3,9 +3,12 @@ slug: nicolas-ii
 nom: Nicolas II
 fictif: false
 qualite: Dernier empereur de Russie, roi de Pologne et grand-duc de Finlande
-naissance: '1868-05-06'
+naissance: '1868-05-18'
 mort: '1918-07-17'
 credit_portrait: Boissonnas & Eggler, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nicolas_II_de_russie.jpg).
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Nicolas_II
   wikidata: Q40787
+alias:
+- Nicolas II de Russie
+- Nikolaï Alexandrovitch Romanov

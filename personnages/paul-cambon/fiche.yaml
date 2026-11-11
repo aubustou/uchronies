@@ -1,0 +1,12 @@
+schema_version: 1
+slug: paul-cambon
+nom: Paul Cambon
+fictif: false
+nom_de_tri: Cambon, Paul
+qualite: Ambassadeur de France à Londres de 1898 à 1920
+naissance: '1843'
+mort: '1924'
+alias:
+- Cambon
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Paul_Cambon

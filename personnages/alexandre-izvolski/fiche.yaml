@@ -1,0 +1,13 @@
+schema_version: 1
+slug: alexandre-izvolski
+nom: Alexandre Izvolski
+fictif: false
+nom_de_tri: Izvolski, Alexandre
+qualite: Ministre russe des Affaires étrangères puis ambassadeur à Paris
+naissance: '1856-03-18'
+mort: '1919-08-16'
+alias:
+- Alexandre Petrovitch Izvolski
+- Izvolski
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alexandre_Petrovitch_Izvolski
