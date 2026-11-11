@@ -37,8 +37,8 @@ notes_conception: |-
   Ne pas présupposer que le traité survit durablement ni qu’il empêche
   automatiquement la Première Guerre mondiale.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VI
