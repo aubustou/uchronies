@@ -2,16 +2,28 @@ schema_version: 2
 numero: '1335'
 slug: lvmh-recoit-notre-dame-en-concession
 titre: LVMH reçoit Notre-Dame en concession
-resume: Le financement de la restauration ne suffit plus à couvrir l’entretien futur de la cathédrale. Une fondation dirigée par LVMH obtient sa gestion pour quatre-vingt-dix-neuf ans.
-date_divergence: '2025'
-precision_date: annee
+resume: Le 18 décembre 2025, l’État concède pour quatre-vingt-dix-neuf ans la gestion de Notre-Dame
+  à une fondation contrôlée par LVMH. L’entrée et les sacrements restent gratuits, mais les services
+  et les images de prestige instaurent une hiérarchie sociale autour du culte.
+date_divergence: '2025-12-18'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Le financement de la restauration ne suffit plus à couvrir l’entretien futur de la cathédrale. Une fondation dirigée par LVMH obtient sa gestion pour quatre-vingt-dix-neuf ans.
+premisse_complete: 'Le 18 décembre 2025, une convention appuyée sur une loi spéciale fictive confie
+  pour quatre-vingt-dix-neuf ans la gestion patrimoniale et les services de Notre-Dame à la Fondation
+  pour la pérennité de Notre-Dame, dont LVMH contrôle le conseil. L’État reste propriétaire et l’archevêché
+  conserve la liturgie, les sacrements et un veto cultuel. Les dons de restauration ne sont ni épuisés
+  ni convertis en prix d’achat : le montage cherche à financer l’entretien et l’accueil futurs.
 
 
-  Les offices restent catholiques, mais l’accès, les cérémonies, les objets liturgiques et l’image mondiale de Notre-Dame sont administrés comme une maison de prestige. Le catholicisme français se transforme involontairement en religion de luxe.'
+  De 2026 à 2052, la fondation améliore la maintenance et soutient les métiers d’art, tout en vendant
+  la prévisibilité des visites, des accompagnements et une relation privilégiée avec les donateurs.
+  Les commandes liturgiques et les captations diffusent une image luxueuse du catholicisme sans en
+  modifier le dogme. Associations, salariés, juges et archevêché obtiennent des corrections concrètes,
+  mais les contraintes financières et contractuelles rendent la reprise publique difficile. Au 8
+  décembre 2052, l’accès libre demeure effectif ; le confort, le temps et la visibilité restent inégalement
+  distribués.'
 publication:
   format: scenario
   statut: publie
@@ -20,6 +32,64 @@ publication:
 classement:
   classe: XIII
   periode: La France des années 2020
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - institutionnelle
+  - economique
+  - religieuse
+  - sociale
+  - culturelle
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+notes_conception: Le chapitre I retient la signature du 18 décembre 2025 comme point de divergence,
+  bien que la loi spéciale fictive du 11 décembre en constitue un jalon antérieur. Le lieu de signature
+  n’est précisé qu’à l’échelle de Paris ; Notre-Dame est géolocalisée comme lieu représentatif de
+  la concession, sans supposer une signature dans la cathédrale.
+lieux_divergence:
+- nom: Cathédrale Notre-Dame de Paris, France
+  latitude: 48.8531
+  longitude: 2.3497
+editorial:
+  question_centrale: Qui gouverne un sanctuaire lorsque la prière reste gratuite mais que le temps,
+    le confort et les images dépendent du mécénat ?
+  singularite: Une concession de quatre-vingt-dix-neuf ans laisse intacts la propriété publique et
+    le dogme, tout en transférant le pouvoir matériel sur l’accueil et la représentation du culte.
+  conflit_structurant: La continuité de l’entretien et l’excellence de l’accueil renforcent une dépendance
+    au prestige qui affaiblit l’égalité d’accès et la capacité de reprise publique.
+  motifs:
+  - idee-devenue-institution
+  - empire-des-flux
+  - la-reussite-comme-catastrophe
+entites:
+  personnages:
+  - emmanuel-macron
+  - bernard-arnault
+  - laurent-ulrich
+  - helene-vautrin-notre-dame
+  - gilles-rochefort-notre-dame
+  - pascal-gueguen-notre-dame
+  - etienne-chauvet-notre-dame
+  - paul-desforges-notre-dame
+  - matthieu-lenoir-notre-dame
+  - olivier-kervadec-notre-dame
+  - monique-lecerf-notre-dame
+  personnages_libres:
+  - Marcel Renou
+  - Nadège Boucher
+  - Benoît Chazalet
+  - Lucien Barbot
+  - Séraphine Mukendi
+  - Florence Périchon
+  - René Bouchot
+  - Juliette
+  organisations:
+  - LVMH
+  - Fondation pour la pérennité de Notre-Dame
+  - État français
+  - Archevêché de Paris
+  - Parvis commun
+  - Les Pierres vivantes
