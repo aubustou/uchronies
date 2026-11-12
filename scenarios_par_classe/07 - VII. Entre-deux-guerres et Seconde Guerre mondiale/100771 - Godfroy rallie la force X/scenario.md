@@ -45,7 +45,7 @@ conserve les repères de ce parcours.
 Il faut surtout distinguer l'entrée en vigueur de l'armistice, le 25 juin, de l'accord
 d'Alexandrie, signé le 7 juillet. Historiquement, Godfroy choisit l'immobilisation négociée
 avec Cunningham et ne reprend la lutte qu'en 1943. Le [récit de la Fondation de la France
-libre](https://francelibre.net/hommage-au-premier-groupe-marin-constitue-par-honore-destienne-dorves-en-juillet-1940/)
+libre](https://www.france-libre.net/hommage-au-premier-groupe-marin-constitue-par-honore-destienne-dorves-en-juillet-1940/)
 situe les discussions décisives au début de juillet et décrit le débarquement du combustible
 et des éléments d'armement.
 
