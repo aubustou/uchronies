@@ -1,0 +1,12 @@
+schema_version: 1
+slug: philippe-auboyneau
+nom: Philippe Auboyneau
+fictif: false
+nom_de_tri: Auboyneau, Philippe
+qualite: Amiral français, chef des Forces navales françaises libres en 1942
+naissance: '1899-11-09'
+mort: '1961-02-22'
+alias:
+- Auboyneau
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Philippe_Auboyneau
