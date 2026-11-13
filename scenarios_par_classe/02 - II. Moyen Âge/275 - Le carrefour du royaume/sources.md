@@ -1,0 +1,15 @@
+# Sources et limites documentaires
+
+- [Jean-Baptiste Poulbrière, Dictionnaire historique et archéologique des paroisses du diocèse de Tulle, tome II, entrée Lubersac, transcription du CGHML](https://www.cghml.com/Recherche-par-commune/19/19121/467). Mention de la vente de Meyzac à Olivier de Bonneval le 24 février 1445. Il s’agit d’une source érudite tardive ; l’acte original n’a pas été consulté. La substitution de l’acheteur royal constitue la divergence fictive.
+- [Commune de Lubersac, Les sentiers pédestres de Lubersac Auvézère](https://ville-lubersac.fr/files/124/tourisme-rando-guide-lubersac.pdf). Relief, Croix de Meyzac, chemin du Gué des Quatre Moulins et évocation de la voie Lémovicana. Ce guide contemporain ne prouve ni le tracé exact des voies médiévales ni la présence des quatre moulins au XVe siècle. Il ne date pas la croix.
+- [Musée de l’Armée, Le temps des réformes et des expériences](https://www.musee-armee.fr/ExpoChevaliersBombardes/temps-des-reformes.html). Contexte des réformes militaires de Charles VII en 1445 et des reconquêtes de 1450 et 1453 ; la guerre n’est pas achevée lors de la divergence.
+- [Musée de la Poste, La poste aux chevaux](https://www.museepostal.fr/fr/la-poste-aux-chevaux). Repère de comparaison : organisation des relais sous Louis XI vers 1476. Le relais précoce de Meyzac et son insertion dans ce système appartiennent à l’uchronie.
+- [Planderoute, itinéraire au départ de Lubersac](https://www.planderoute.net/de-lubersac-a-bublanne.htm). Le départ rue de la Croix de Meyzac est géolocalisé à 45.449934, 1.399756. Le point de la fiche est arrondi à 45.450, 1.400 et représente ce secteur actuel, identifié également par le guide communal. Il ne situe pas précisément un château disparu ou le lieu de conclusion de la vente.
+
+Les souverains et Olivier de Bonneval sont historiques. Les gardiens, clercs, hôtes, fournisseurs et travailleurs nommés sont inventés pour cette branche. Les règlements de 1467 et du 12 décembre 1514, les comptes, les crues particulières, les effectifs et les estimations de population ne sont pas des archives retrouvées. Aucun plan médiéval du domaine ni aucune date de construction de la croix ne sont établis par ce dossier.
+
+# Jaquette
+
+Image originale générée avec l’outil imagegen. Évocation du relais imaginé, sans valeur de restitution archéologique.
+
+Prompt : peinture historique réaliste, portrait 2:3, Bas-Limousin vers 1470, à l’aube après la pluie. Devant la porte ouverte d’une modeste place royale en pierre sur une hauteur, un palefrenier tient un cheval de relève sellé ; un courrier remet une sacoche et un clerc vérifie un registre sans écriture lisible. Écurie basse, réserves de foin, auberge simple ; chemins boueux entre prés et bocage vers un bourg ancien et son église dans la brume. Composition centrée sur le cheval et la porte, lumière froide et lueur chaude du porche. Architecture, habits et harnachement du XVe siècle. Ni titre, ni texte, ni logo, ni signature, ni filigrane ; aucun équipement moderne, bâtiment monumental ou décor fantastique.
