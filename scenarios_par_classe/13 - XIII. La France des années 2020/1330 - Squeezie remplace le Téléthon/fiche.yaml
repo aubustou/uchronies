@@ -13,8 +13,8 @@ premisse_complete: 'Un direct caritatif animé par Squeezie collecte en une nuit
 
   Les donateurs réclament alors de choisir les hôpitaux, les maladies et les patients financés. La protection sociale française ne disparaît pas : elle est progressivement doublée par un système où les causes les plus visibles, émouvantes ou divertissantes reçoivent l’essentiel des ressources.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
