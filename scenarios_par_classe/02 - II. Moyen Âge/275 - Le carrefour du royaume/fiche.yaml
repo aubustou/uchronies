@@ -46,8 +46,8 @@ notes_conception: |-
   La question centrale est de savoir si Meyzac devient un simple faubourg de
   Lubersac ou un centre distinct, durablement soutenu par la monarchie.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: II
