@@ -1,6 +1,12 @@
 minimum_pre_commit_version: "3.3.0"
 
 repos:
+  # Git exclut déjà `/` et NUL des composants de chemin, les deux caractères
+  # interdits par Linux ; ce hook ajoute les restrictions propres à Windows.
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-illegal-windows-names
   - repo: https://github.com/astral-sh/ruff-pre-commit
     rev: v0.16.8
     hooks:

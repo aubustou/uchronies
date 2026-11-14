@@ -46,7 +46,7 @@ Use Python 3. Install the development tools once before running the commands.
 
 ```powershell
 python -m pip install -e ".[dev]"                       # install local tooling (atelier included)
-pre-commit install                                      # the local gate: ruff and fiche validation at commit time
+pre-commit install                                      # local gate: portable paths, ruff and fiche validation
 uchronies-verifier                                      # validate every fiche.yaml
 uchronies-verifier --lieux-manquants                    # list the fiches still lacking lieux_divergence
 uchronies-generer                                       # generate site_uchronies/index.html
@@ -60,8 +60,9 @@ uchronies-developper                                    # develop it and open it
 ```
 
 Two gates already cover a change, so do not rerun them by hand. The
-pre-commit hooks run ruff and `uchronies-verifier` on the whole corpus at
-commit time, which is why a fiche cannot be committed invalid. The CI then
+pre-commit hooks reject Windows-incompatible paths, then run ruff and
+`uchronies-verifier` on the whole corpus at commit time, which is why a fiche
+cannot be committed invalid. The CI then
 runs ruff, pytest on 3.11 and 3.13, `uchronies-verifier` and the
 `--sortie public` build on every merge request — plus the atelier's own tests
 when the change touches them — and the project refuses a merge on a red

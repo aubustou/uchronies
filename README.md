@@ -84,9 +84,10 @@ employé dans une autre classe, activez le hook versionné une fois :
 pre-commit install
 ```
 
-Les hooks lancent ruff (analyse et format) puis `uchronies-verifier` sur
-l’ensemble du corpus. Celui du corpus appelle la commande fournie par
-l’installation de développement ci-dessus : sans elle, le hook échoue en le
+Les hooks refusent d’abord les noms de fichier et composants de chemin
+incompatibles avec Windows, puis lancent ruff (analyse et format) et
+`uchronies-verifier` sur l’ensemble du corpus. Celui du corpus appelle la
+commande fournie par l’installation de développement ci-dessus : sans elle, le hook échoue en le
 rappelant. Lancez `pre-commit run --all-files` pour les exécuter
 manuellement.
 
