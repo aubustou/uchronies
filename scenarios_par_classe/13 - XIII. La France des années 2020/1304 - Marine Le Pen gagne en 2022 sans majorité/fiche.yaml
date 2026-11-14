@@ -23,8 +23,8 @@ premisse_complete: 'Elle remporte la présidentielle, puis échoue à obtenir un
 
   La Ve République se transforme en monarchie élective bicéphale.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
