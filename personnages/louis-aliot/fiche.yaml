@@ -1,0 +1,9 @@
+schema_version: 1
+slug: louis-aliot
+nom: Louis Aliot
+fictif: false
+nom_de_tri: Aliot, Louis
+qualite: Homme politique français, maire de Perpignan
+naissance: '1969-09-04'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_Aliot
