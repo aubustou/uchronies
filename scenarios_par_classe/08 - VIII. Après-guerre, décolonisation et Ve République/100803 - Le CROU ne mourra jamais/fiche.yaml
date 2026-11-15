@@ -140,8 +140,8 @@ notes_conception: |-
   Le CROU n’est pas devenu dangereux en cessant d’être ridicule. Il a toujours
   été dangereux, et le ridicule était son meilleur camouflage.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
