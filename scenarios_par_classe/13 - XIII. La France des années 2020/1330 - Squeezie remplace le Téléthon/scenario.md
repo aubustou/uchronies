@@ -10,7 +10,7 @@ Gérard reconnaît la pièce : elle figure dans le dossier du centre auquel son 
 À soixante-huit ans, cet ancien conducteur de car atteint d'une maladie neurologique ne conteste aucune des histoires qu'il regarde.
 Il souhaite seulement savoir si les adultes de son âge pourront utiliser les appareils promis aux enfants de l'émission.
 L'aide-soignante ne connaît pas la convention du donateur ; elle promet de demander au cadre le lendemain.
-Dans son dossier médical, Gérard reste un assuré social ; dans celui de la fondation, il ne possède encore aucune catégorie.
+Gérard a déjà reçu une aide du fonds commun pour adapter son logement, mais la convention de cette filière renforcée ne prévoit aucune catégorie pour les adultes de son profil.
 
 Douze ans auparavant, une nuit de générosité ouvre un raccourci que presque tout le monde désire emprunter.
 Des millions de personnes voient leur versement devenir un fauteuil, une chambre, une analyse génétique ou un séjour près d'un enfant hospitalisé.
@@ -80,10 +80,10 @@ Il comprend des paiements à rapprocher et des promesses contractuelles ; le pre
 Au 31 janvier 2024, 179,2 millions sont encaissés ; après les frais directs de collecte, 175,6 millions restent à affecter.
 La différence ne fait pas disparaître le record : elle donne au contraire naissance à une demande de comptes plus insistante.
 
-Dès le lendemain, la somme est comparée au financement annuel d'un grand programme public de recherche hospitalière.
-Le rapprochement porte sur une enveloppe annuelle de projets, jamais sur toutes les sommes déjà engagées pour plusieurs années.
-Même après encaissement, la collecte la dépasse ; les journaux retiennent qu'une nuit fait mieux qu'une année d'administration.
-La comparaison transforme un succès de trésorerie en accusation contre la manière publique de choisir.
+Dès le lendemain, la somme est comparée au Programme hospitalier de recherche clinique en cancérologie, le PHRC-K.
+En 2023, ce mécanisme public a alloué 27,1 millions d'euros à trente-trois projets ; les 175,6 millions disponibles après la collecte fictive représentent environ six fois et demie ce montant.
+Le rapprochement est spectaculaire mais asymétrique : il oppose une réserve philanthropique couvrant plusieurs besoins de santé au financement annuel de projets pluriannuels consacrés au seul cancer, et non à l'ensemble de la recherche ou des soins publics.
+Les journaux retiennent pourtant qu'une nuit fait mieux qu'une année d'administration, transformant un succès de trésorerie en accusation contre la manière publique de choisir.
 
 ### Le premier commentaire épinglé
 
@@ -593,8 +593,8 @@ Les dossiers ont été présentés sous forme agrégée ; aucun vote n'a départ
 L'équipe peut programmer pour janvier quelques créneaux renforcés, dont le sien, sous réserve de l'évaluation médicale actualisée.
 La lettre qui lui annonce cette possibilité ne comporte ni photographie ni nom de créateur.
 
-Gérard la range avec ses comptes rendus et demande qui a payé.
-La travailleuse sociale répond que l'argent vient d'un fonds alimenté par plusieurs campagnes, complété par l'établissement.
+Gérard la range avec ses comptes rendus et demande quelle part vient cette fois du fonds commun.
+La travailleuse sociale répond que plusieurs campagnes alimentent ce fonds et que l'établissement complète le financement.
 Il ne découvre pas une sortie du nouveau système, mais l'une de ses corrections laborieuses.
 Une nuit spectaculaire a fini par financer une heure discrète, après douze années de règles et de conflits.
 
@@ -676,7 +676,7 @@ Les organismes finissent par réintroduire des règles communes parce que les en
 La nuit de 2023 ne remplace donc pas une administration impuissante par une générosité toute-puissante.
 Elle ouvre un second circuit dont la vitesse révèle les lenteurs du premier et dont les impasses révèlent la nécessité de certaines de ces lenteurs.
 À Amiens, la lettre de Gérard attend sur une table pendant que les émissions de fin d'année recommencent.
-Il bénéficie enfin du système qu'il refuse de raconter, et cette victoire modeste dit exactement jusqu'où la France a changé.
+Il bénéficie enfin d'un complément de rééducation sans avoir à se raconter, et cette victoire modeste dit exactement jusqu'où la France a changé.
 
 ## Repères documentaires du socle réel
 
