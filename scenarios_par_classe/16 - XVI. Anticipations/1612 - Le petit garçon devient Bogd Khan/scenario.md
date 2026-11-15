@@ -180,7 +180,7 @@ Il est juridiquement trompeur : aucun souverain mineur ou empêché n'attend qu'
 
 Les partisans du Conseil retournent cette objection. Puisqu'il ne gouverne pas, disent-ils, pourquoi craindre le nom donné à sa présence ?
 
-Le 9 septembre, une résolution emploie officiellement l'expression française traduite ici par « régence cérémonielle de concorde » pour qualifier le dispositif.
+Le 9 septembre, une résolution emploie officiellement l'expression mongole traduite ici par « régence cérémonielle de concorde » pour qualifier le dispositif.
 
 Elle ne transfère aucune attribution présidentielle. Les républicains y voient néanmoins la première fabrication délibérée d'une institution parallèle.
 
@@ -232,7 +232,7 @@ Il ajoute que les formes de cette souveraineté ont changé entre 1911 et 1924. 
 
 L'avocat Davaasüren publie alors une brochure : *La couronne interrompue*. Il y soutient que la république a fermé une fonction sans épuiser sa légitimité historique.
 
-Il ne prétend pas qu'un acte ancien abroge la Constitution actuelle. Il demande pourquoi le peuple souverain ne pourrait pas restituer un titre que l'histoire nationale lui appartient de réinterpréter.
+Il ne prétend pas qu'un acte ancien abroge la Constitution actuelle. Il demande pourquoi le peuple souverain ne pourrait pas restituer un titre, puisqu'il lui appartient de réinterpréter l'histoire nationale.
 
 Cette formulation rassemble des croyants et des laïcs déçus par la présidence. Elle évite provisoirement la question des pouvoirs.
 
