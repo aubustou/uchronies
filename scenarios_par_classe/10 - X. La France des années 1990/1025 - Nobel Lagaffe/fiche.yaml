@@ -44,8 +44,8 @@ notes_conception: |-
 
   Éviter enfin le raccourci selon lequel le Nobel rendrait toute la bande dessinée respectable, ou anoblirait mécaniquement chaque auteur. Il ouvre une bataille mondiale sur les critères de la littérature, sur la sélection de ses nouveaux classiques et sur le prix de cette institutionnalisation pour des formes qui se sont aussi construites contre le prestige culturel.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
