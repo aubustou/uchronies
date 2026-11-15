@@ -2,143 +2,39 @@ schema_version: 2
 numero: '100803'
 slug: le-crou-ne-mourra-jamais
 titre: Le CROU ne mourra jamais
-resume: >-
-  Fondé clandestinement en 1972, le CROU compte 894 membres et utilise
-  Stupeflip comme vitrine publique. Dès 2003, ses chansons décrivent ses
-  structures et ses ambitions réelles : terroriser la population pour
-  instaurer l’Ère du Stup. Leur absurdité empêche les autorités de les croire.
-date_divergence: '1972'
-precision_date: annee
+resume: Le 19 novembre 1972, des militants fondent le CROU à Montreuil. Devenu un réseau de
+  894 membres dont Stupeflip est la vitrine musicale, il reproduit les hiérarchies qu’il combat
+  ; sa campagne coercitive conduit aux procès et à la fragmentation de son appareil, la Menuiserie,
+  jusqu’en 2015.
+date_divergence: '1972-11-19'
+precision_date: jour
 source_idee:
   type: inspiration
   auteur: Julien Barthélémy (King Ju)
   oeuvre: Mythologie du CROU dans les albums de Stupeflip
-  element: >-
-    Prendre au pied de la lettre l’existence du CROU, ses régions, sa
-    Menuiserie, ses membres et son projet d’instaurer l’Ère du Stup.
-premisse_complete: >-
-  En 1972, dans la France de l’après-Mai 68, une organisation clandestine
-  baptisée CROU Stupeflip est réellement fondée par un réseau de militants
-  hostiles aux hiérarchies politiques, économiques et sociales. Structurée
-  en plusieurs régions et dotée d’une organisation logistique secrète
-  appelée la Menuiserie, elle développe progressivement des réseaux de
-  renseignement, d’infiltration et d’action directe. Au début des années
-  2000, le CROU compte exactement 894 membres actifs. Le groupe musical
-  Stupeflip, formé à Paris en 2000 autour de Julien Barthélémy, dit King Ju,
-  Stéphane Bellenger, dit Cadillac, et Jean-Paul Michel, dit MC Salò,
-  constitue en réalité sa vitrine publique. Ses chansons présentent comme
-  une mythologie grotesque les véritables structures, conflits internes
-  et objectifs du mouvement. À partir de 2003, le CROU engage une campagne
-  clandestine de déstabilisation politique et économique visant à renverser
-  les hiérarchies existantes et à instaurer ce qu’il appelle l’Ère du Stup.
-notes_conception: |-
-  ## 1972–2000 — La constitution clandestine
-
-  Le CROU naît dans les marges de l’extrême gauche, de l’anarchisme et de
-  la contre-culture française. Il accumule des ressources, recrute, infiltre
-  des organisations et se divise en trois régions. Ses fondateurs ne sont
-  pas nécessairement les musiciens qui lui donneront ultérieurement une
-  visibilité. La fondation de 1972 constitue la divergence ; la formation
-  du groupe en 2000 et le premier album en 2003 rendent visible une
-  organisation déjà ancienne.
-
-  Définir les territoires, les responsabilités et les rivalités des trois
-  régions. Elles peuvent partager une doctrine sans obéir aux mêmes
-  dirigeants ni accepter les mêmes moyens d’action.
-
-  ## 894 membres, pas un de plus
-
-  Faire de ce nombre une règle statutaire : chaque départ exige un
-  remplacement, chaque recrutement implique une sélection. Les 894 personnes
-  comprennent des ouvriers, fonctionnaires, informaticiens, artistes,
-  juristes et responsables logistiques. Toutes ne connaissent pas la
-  totalité de l’organisation. Distinguer les membres actifs des sympathisants
-  et du public du groupe : écouter Stupeflip ne vaut pas adhésion au CROU.
-
-  Le maintien de cet effectif peut engendrer des conflits sur les disparus,
-  les exclus et les successions. Le chiffre fixe transforme une communauté
-  de révoltés en institution capable de décider qui appartient au mouvement.
-
-  ## La Menuiserie et le membre caché
-
-  La Menuiserie forme l’appareil matériel du mouvement : locaux, financement,
-  équipements, communications et couverture professionnelle. Cadillac peut
-  y détenir un pouvoir considérable, indépendamment de sa place dans le
-  groupe musical. Celui qui contrôle les ressources peut imposer ses choix
-  à ceux qui prétendent incarner la doctrine.
-
-  Conserver le membre caché comme enjeu du pouvoir interne. Déterminer son
-  identité, son lien avec Cadillac et la Menuiserie, ainsi que la raison pour
-  laquelle son rôle demeure dissimulé aux autres membres. La révélation doit
-  modifier la compréhension de l’organisation, pas seulement ajouter une
-  silhouette mystérieuse.
-
-  ## 2003 — L’organisation se révèle sans être crue
-
-  Le premier album présente publiquement l’existence, les ambitions et
-  certaines structures du CROU. Personne ne prend ces révélations au sérieux,
-  car elles sont formulées sous une apparence volontairement ridicule.
-  Les cagoules, les voix grotesques, les personnages absurdes et les messages
-  cryptiques doivent rester présents lorsque les événements deviennent graves.
-
-  Les services de renseignement découvrent des connexions entre plusieurs
-  affaires apparemment indépendantes. Des enquêteurs trouvent dans les
-  chansons des descriptions d’une précision troublante, mais leurs supérieurs
-  refusent longtemps de les considérer comme des renseignements exploitables.
-  Faire progresser l’enquête par les recoupements matériels : le retard
-  vient de la difficulté à croire une vérité aussi extravagante, sans rendre
-  tous les agents incapables d’apprendre.
-
-  Lorsque les actions atteignent une ampleur incontestable, le public croit
-  encore initialement à une gigantesque opération artistique. Le décalage
-  entre ce que les enquêteurs savent et ce que la population accepte devient
-  un ressort majeur du récit.
-
-  ## Les opérations et leurs conséquences
-
-  Vols de documents compromettants, révélations de scandales, sabotages
-  industriels, campagnes d’intimidation et perturbations économiques
-  coordonnées inquiètent progressivement les autorités. Certaines actions
-  peuvent avoir des conséquences mortelles, provoquant des affrontements
-  internes sur la légitimité de la violence. Suivre les victimes, les
-  travailleurs touchés et les membres qui contestent les ordres : les
-  effets politiques du CROU doivent dépasser les intentions de ses chefs.
-
-  ## La lutte pour le pouvoir
-
-  King Ju veut utiliser le CROU pour régler ses comptes avec la société,
-  mais les différentes régions ne partagent pas nécessairement ses ambitions.
-  Pop Hip peut représenter une faction opportuniste favorable à une
-  normalisation, tandis que d’autres exigent une rupture révolutionnaire
-  totale. Le contrôle de la Menuiserie donne à Cadillac une position propre
-  dans cet affrontement. Les personnages scéniques deviennent ainsi les
-  expressions publiques de conflits réels au sein de l’organisation.
-
-  ## L’Ère du Stup — Abolir les hiérarchies par la discipline
-
-  Définir concrètement le projet : abolition des hiérarchies, fédération
-  de communautés autonomes ou ordre politique dominé par le CROU. Ces
-  interprétations peuvent être défendues par des factions concurrentes.
-  Une organisation de 894 membres disciplinés, disposant d’une hiérarchie,
-  de moyens de coercition et d’une stratégie à long terme peut-elle abolir
-  la domination sans reproduire ce qu’elle combat ?
-
-  Donner un contenu institutionnel à la victoire éventuelle : qui décide,
-  qui distribue les ressources, qui juge les dissidents et comment les
-  dirigeants peuvent être remplacés. C’est le cœur du rattachement aux motifs
-  « Idée devenue institution » et « Ordre et liberté, liberté et ordre ».
-
-  ## 2999 — Organiser la continuité
-
-  L’horizon de 2999 impose au CROU de penser la transmission au-delà de la
-  vie de ses membres. La survie de la Menuiserie après la disparition annoncée
-  du CROU peut rendre la promesse de pérennité plus inquiétante encore :
-  l’appareil matériel continuerait lorsque le mouvement et ses fondateurs
-  auraient disparu. Cet horizon peut rester une doctrine contemporaine sans
-  obliger le récit à parcourir un millénaire.
-
-  Le CROU n’est pas devenu dangereux en cessant d’être ridicule. Il a toujours
-  été dangereux, et le ridicule était son meilleur camouflage.
+  element: Prendre au pied de la lettre l’existence du CROU, ses régions, sa Menuiserie, ses
+    membres et son projet d’instaurer l’Ère du Stup.
+premisse_complete: 'Le 19 novembre 1972, dix-sept militants conservent une caisse commune dans
+  un atelier de meubles de Montreuil et fondent le CROU Stupeflip. La Menuiserie, chargée des
+  locaux, des comptes et des archives, acquiert un pouvoir indépendant des délégués élus. Le
+  réseau se partage en trois régions et transforme en 1997 son effectif de 894 actifs en règle
+  de succession. Le groupe musical formé en 2000 lui sert de vitrine : ses chansons exposent
+  ses structures sous une apparence grotesque. À partir de 2003, révélations de scandales, menaces
+  et sabotages déclenchent une enquête matérielle. La mort du technicien Baptiste Vautrin en
+  2005 rend manifeste le coût humain de la campagne. L’Ère du Stup proclamée à La Ricamarie
+  ne dure que du 6 au 13 octobre 2006, son gouvernement élu restant doublé d’une autorité clandestine.
+  En 2007, Hélène Vignal, fondatrice et membre caché, révèle la dépendance du mouvement envers
+  ses signatures patrimoniales. Les dissidences et les documents transmis à la justice permettent
+  les procès de 2008–2009. Au 31 décembre 2015, les hiérarchies françaises subsistent et le
+  CROU est fragmenté ; l’enjeu devient le contrôle des archives et des restes de la Menuiserie,
+  plutôt qu’une révolution victorieuse.'
+notes_conception: 'La date du 19 novembre 1972 est une convention fictive explicite du chapitre
+  I, et non un événement historique attesté. L’atelier de meubles n’a pas d’adresse : le repère
+  géographique représente Montreuil à l’échelle communale. Les crimes, condamnations et fonctions
+  clandestines attribués aux musiciens sont entièrement fictifs. Pop Hip est un personnage scénique
+  porté par King Ju et le nom d’un courant interne, pas un quatrième musicien. Le membre caché
+  est Hélène Vignal, comptable née en 1941, distincte de son homonyme déjà présente dans le
+  corpus. L’horizon de 2999 est une doctrine successorale ; le récit s’arrête en 2015.'
 publication:
   format: scenario
   statut: publie
@@ -150,43 +46,52 @@ classement:
   plausibilite: speculative
   echelle: francaise
   dominantes:
-    - politique
-    - institutionnelle
-    - culturelle
-    - sociale
-    - economique
+  - politique
+  - institutionnelle
+  - culturelle
+  - sociale
+  - economique
   tonalites:
-    - satirique
-    - pessimiste
-    - ambigue
+  - satirique
+  - pessimiste
+  - ambigue
 editorial:
-  question_centrale: >-
-    Une organisation clandestine hiérarchisée peut-elle abolir la domination
-    lorsqu’elle entend imposer la liberté par la terreur ?
-  singularite: >-
-    Les chansons de Stupeflip décrivent exactement une organisation réelle :
-    leur grotesque protège le secret en empêchant qu’on croie les révélations.
-  conflit_structurant: >-
-    La discipline et la coercition qui permettent au CROU de combattre les
+  question_centrale: Une organisation qui veut abolir la domination peut-elle contrôler ceux
+    qui gardent ses caisses, ses archives et ses moyens de coercition ?
+  singularite: La mythologie musicale de Stupeflip devient un organigramme clandestin ; derrière
+    le secret grotesque se révèle une succession patrimoniale inachevée, incarnée par une comptable.
+  conflit_structurant: La discipline et la coercition qui permettent au CROU de combattre les
     hiérarchies donnent à ses dirigeants les moyens d’en instaurer une nouvelle.
   motifs:
-    - idee-devenue-institution
-    - ordre-et-liberte-liberte-et-ordre
+  - idee-devenue-institution
+  - ordre-et-liberte-liberte-et-ordre
 entites:
   personnages_libres:
-    - Julien Barthélémy (King Ju)
-    - Stéphane Bellenger (Cadillac)
-    - Jean-Paul Michel (MC Salò)
-    - Pop Hip
-    - Le membre caché du CROU
+  - Roger Lenoir
+  - Baptiste Vautrin
+  - Nadine Béal
   organisations:
-    - CROU Stupeflip
-    - La Menuiserie
-    - Stupeflip
+  - CROU Stupeflip
+  - La Menuiserie
+  - Stupeflip
+  personnages:
+  - julien-barthelemy
+  - stephane-bellenger
+  - jean-paul-michel
+  - pop-hip
+  - helene-vignal-crou
+  - andre-rouxel-crou
+  - marcel-feraud-crou
+  - francoise-le-goff-crou
+  - bernard-delmas-crou
+  - lucien-vautrin-crou
 relations:
   variantes: []
   scenarios_apparentes: []
-apport_original: >-
-  Transformer la mythologie musicale en histoire clandestine de la France,
-  avec un effectif statutaire de 894 membres et une enquête longtemps paralysée
-  par l’invraisemblance apparente de révélations publiques exactes.
+apport_original: 'Faire échouer une révolution clandestine à l’échelle de ses moyens réels :
+  894 sièges transmissibles, huit jours d’autogestion sous tutelle et des archives dont la propriété
+  survit à la doctrine.'
+lieux_divergence:
+- nom: Montreuil, Seine-Saint-Denis — atelier de meubles fictif
+  latitude: 48.86415
+  longitude: 2.44322

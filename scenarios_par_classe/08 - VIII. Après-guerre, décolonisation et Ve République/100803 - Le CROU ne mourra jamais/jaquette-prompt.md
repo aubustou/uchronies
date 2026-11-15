@@ -1,0 +1,5 @@
+# Prompt de la jaquette
+
+Image créée avec l’outil intégré imagegen ; source finale : `jaquette.png`, 1024 × 1536 pixels.
+
+Use case: illustration-story. Jaquette originale d'un roman uchronique français, portrait 2:3, 1024 × 1536. Dans une arrière-boutique de menuiserie de Montreuil devenue local clandestin au début des années 2000, une grande armoire métallique entrouverte occupe le centre, ses dossiers anonymes baignés par une ampoule nue. Au premier plan un trousseau de clés sur un registre fermé, un magnétophone à cassette et un masque de tissu grotesque abandonné sur l'établi usé. Au fond, des silhouettes humaines indistinctes se disputent derrière une vitre dépolie ; leur ombre se confond avec les montants de l'armoire comme une prison. Illustration peinte, réalisme social français et étrangeté grinçante, grain d'impression, bruns de bois, vert industriel, lumière jaune et ombres bleu noir. Faire sentir le contraste entre promesse de liberté, ridicule musical et pouvoir des gardiens des archives. Aucun personnage identifiable, aucune arme spectaculaire. Aucun texte, aucun titre, aucun chiffre lisible, aucun logo, aucune signature, aucun filigrane.
