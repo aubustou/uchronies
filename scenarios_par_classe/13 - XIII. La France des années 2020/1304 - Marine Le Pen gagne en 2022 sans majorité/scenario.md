@@ -201,7 +201,7 @@ Modifier la Constitution par l'article 89 suppose encore un accord des deux cham
 L'Élysée invoque le précédent controversé de 1962, mais il ne dispose ni du même contexte ni d'une garantie d'absence de contrôle juridictionnel.
 
 La voie du référendum d'initiative partagée ne résout pas l'impasse.
-Les 176 députés présidentiels dépassent le seuil parlementaire requis, mais restent les exigences relatives à l'objet, au contrôle et aux signatures électorales, puis la possibilité d'un examen parlementaire.
+Les 176 députés présidentiels ne réunissent pas seuls le cinquième des 925 parlementaires, soit 185 soutiens. Il leur manque au moins neuf ralliements, avant même les exigences relatives à l'objet, au contrôle et aux signatures électorales, puis la possibilité d'un examen parlementaire.
 
 Le cabinet présidentiel comprend qu'une procédure présentée comme directe peut se perdre dans les délais et les conditions.
 Il commence donc par organiser une consultation politique qui ressemble à un référendum sans en posséder les effets.
