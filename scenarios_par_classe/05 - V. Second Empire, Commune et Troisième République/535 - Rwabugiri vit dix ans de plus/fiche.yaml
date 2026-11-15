@@ -75,8 +75,8 @@ entites:
   - Gustav Adolf von Götzen
   - Ndungutse
   organisations:
-  - Cour du Rwanda
-  - Administration de l’Afrique orientale allemande
-  - Missionnaires d’Afrique
-  - Administration belge du Ruanda-Urundi
-  - Société des Nations
+    - cour-du-rwanda
+    - administration-de-lafrique-orientale-allemande
+    - missionnaires-dafrique
+    - administration-belge-du-ruanda-urundi
+    - societe-des-nations

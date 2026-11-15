@@ -82,15 +82,15 @@ entites:
   - Alexis Kanyarengwe
   - Déogratias Nsabimana
   organisations:
-  - Mission des Nations unies pour l’assistance au Rwanda (MINUAR)
-  - Front patriotique rwandais (FPR)
-  - Forces armées rwandaises (FAR)
-  - Mouvement républicain national pour la démocratie et le développement (MRND)
-  - Mouvement démocratique républicain (MDR)
-  - Parti social-démocrate (PSD)
-  - Parti libéral
-  - Coalition pour la défense de la République (CDR)
-  - Interahamwe
-  - Radio-télévision libre des Mille Collines (RTLM)
-  - Radio Rwanda
-  - Haut-Commissariat des Nations unies pour les réfugiés (HCR)
+    - mission-des-nations-unies-pour-lassistance-au-rwanda-minuar
+    - front-patriotique-rwandais-fpr
+    - forces-armees-rwandaises-far
+    - mouvement-republicain-national-pour-la-democratie-et-le-developpement-mrnd
+    - mouvement-democratique-republicain-mdr
+    - parti-social-democrate-psd
+    - parti-liberal
+    - coalition-pour-la-defense-de-la-republique-cdr
+    - interahamwe
+    - radio-television-libre-des-mille-collines-rtlm
+    - radio-rwanda
+    - haut-commissariat-des-nations-unies-pour-les-refugies-hcr

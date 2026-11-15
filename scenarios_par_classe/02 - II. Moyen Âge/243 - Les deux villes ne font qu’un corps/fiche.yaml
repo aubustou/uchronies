@@ -56,9 +56,9 @@ entites:
   - richelieu
   - pierre-magne
   organisations:
-  - Consulat de Périgueux
-  - Chapitre de Saint-Étienne de Périgueux
-  - Abbaye de Saint-Front
+    - consulat-de-perigueux
+    - chapitre-de-saint-etienne-de-perigueux
+    - abbaye-de-saint-front
 relations:
   variantes: []
   scenarios_apparentes: []

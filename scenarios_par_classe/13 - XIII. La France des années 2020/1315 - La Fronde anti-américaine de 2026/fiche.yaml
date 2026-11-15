@@ -31,9 +31,9 @@ entites:
     - Émilie Quaghebeur
     - Joanny Arrighi
   organisations:
-    - CMA CGM
-    - OTAN
-    - Office of Foreign Assets Control
+    - cma-cgm
+    - otan
+    - office-of-foreign-assets-control
 source_idee:
   type: originale
   auteur: moi

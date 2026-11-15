@@ -35,10 +35,10 @@ entites:
   - Lupus
   - Aredius
   organisations:
-  - Communauté de Jérusalem
-  - Église de Rome
-  - Églises de Gaule
-  - Concile d’Orléans
+    - communaute-de-jerusalem
+    - eglise-de-rome
+    - eglises-de-gaule
+    - concile-dorleans
 precision_date: annee
 lieux_divergence:
 - nom: Cour du grand prêtre, Jérusalem — site traditionnel de Saint-Pierre-en-Gallicante

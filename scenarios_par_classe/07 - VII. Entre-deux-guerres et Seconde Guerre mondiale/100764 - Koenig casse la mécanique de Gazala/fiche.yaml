@@ -79,8 +79,8 @@ entites:
   - yves-le-goff-bir-hakeim
   personnages_libres: []
   organisations:
-  - 1re Brigade française libre
-  - VIIIe armée britannique
-  - Royal Air Force
-  - 21e Panzerdivision
-  - Comité français de libération nationale
+    - 1re-brigade-francaise-libre
+    - viiie-armee-britannique
+    - royal-air-force
+    - 21e-panzerdivision
+    - comite-francais-de-liberation-nationale

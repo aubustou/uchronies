@@ -23,13 +23,13 @@ entites:
   - thierry-chabrol
   - alain-delaunay
   organisations:
-  - Parti socialiste
-  - Commission européenne
-  - Banque européenne d’investissement
-  - SNCF
-  - CFDT
-  - CGT
-  - Force ouvrière
+    - parti-socialiste
+    - commission-europeenne
+    - banque-europeenne-dinvestissement
+    - sncf
+    - cfdt
+    - cgt
+    - force-ouvriere
 precision_date: jour
 source_idee:
   type: originale

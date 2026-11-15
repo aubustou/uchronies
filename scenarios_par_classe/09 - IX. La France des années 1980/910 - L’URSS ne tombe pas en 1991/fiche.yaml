@@ -359,10 +359,10 @@ entites:
   - Ona Vaitkutė
   - René Le Floch
   organisations:
-  - Parti communiste de l’Union soviétique
-  - KGB
-  - Gosplan
-  - Gossnab
-  - Pacte de Varsovie
-  - Solidarność
-  - Parti communiste français
+    - parti-communiste-de-lunion-sovietique
+    - kgb
+    - gosplan
+    - gossnab
+    - pacte-de-varsovie
+    - solidarnosc
+    - parti-communiste-francais

@@ -68,10 +68,10 @@ entites:
   - francis-louis-closon
   personnages_libres: []
   organisations:
-  - Service national des statistiques (SNS)
-  - Résistance française
-  - Insee
-  - Commission nationale de l’informatique et des libertés (CNIL)
+    - service-national-des-statistiques-sns
+    - resistance-francaise
+    - insee
+    - commission-nationale-de-linformatique-et-des-libertes-cnil
 notes_conception: La réunion du 18 novembre 1941 est une invention explicitement datée au chapitre I.
   Le repère cartographique désigne Lyon, non un bâtiment identifié. La date de décès de Carmille donnée
   dans le récit (26 janvier 1945) diffère du 25 janvier indiqué par le référentiel et par la source INED

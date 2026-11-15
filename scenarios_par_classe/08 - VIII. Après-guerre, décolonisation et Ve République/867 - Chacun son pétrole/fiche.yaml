@@ -15,10 +15,10 @@ entites:
     - Abdullah al-Tariki
     - Mouammar Kadhafi
   organisations:
-    - Organisation des pays exportateurs de pétrole
-    - Organisation des pays arabes exportateurs de pétrole
-    - Agence internationale de l’énergie
-    - Sept Sœurs
+    - organisation-des-pays-exportateurs-de-petrole
+    - organisation-des-pays-arabes-exportateurs-de-petrole
+    - agence-internationale-de-lenergie
+    - sept-surs
 source_idee:
   type: originale
   auteur: moi

@@ -30,9 +30,9 @@ entites:
     - Ludovic-Oscar Frossard
     - Carlo Rosselli
   organisations:
-    - Fédération socialiste révolutionnaire
-    - Humanité unie
-    - SFIC
+    - federation-socialiste-revolutionnaire
+    - humanite-unie
+    - sfic
 source_idee:
   type: inspiration
   oeuvre: Hearts of Iron IV

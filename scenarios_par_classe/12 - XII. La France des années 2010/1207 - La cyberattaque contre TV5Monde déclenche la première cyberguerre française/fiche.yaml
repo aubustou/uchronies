@@ -30,15 +30,15 @@ entites:
   - Alain Roussin
   - Nadine Faury
   organisations:
-  - Établissement de diffusion de sécurité
-  - Brigade de protection des systèmes essentiels
-  - Cellule de continuité informationnelle
-  - Cybercaliphate
-  - ANSSI
-  - TV5Monde
-  - France Télévisions
-  - Radio France
-  - Agence France-Presse
+    - etablissement-de-diffusion-de-securite
+    - brigade-de-protection-des-systemes-essentiels
+    - cellule-de-continuite-informationnelle
+    - cybercaliphate
+    - anssi
+    - tv5monde
+    - france-televisions
+    - radio-france
+    - agence-france-presse
 lieux_divergence:
 - nom: Siège de TV5Monde, 131 avenue de Wagram, Paris 17e, France
   latitude: 48.88357

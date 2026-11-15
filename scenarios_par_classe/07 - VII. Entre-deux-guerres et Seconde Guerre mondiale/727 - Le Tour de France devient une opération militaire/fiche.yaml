@@ -77,8 +77,8 @@ entites:
   - eugenie-chassaing
   personnages_libres: []
   organisations:
-  - La France socialiste
-  - Cycles Montbrun
-  - Étapes
-  - Franc-Tireur
-  - Libération-Sud
+    - la-france-socialiste
+    - cycles-montbrun
+    - etapes
+    - franc-tireur
+    - liberation-sud

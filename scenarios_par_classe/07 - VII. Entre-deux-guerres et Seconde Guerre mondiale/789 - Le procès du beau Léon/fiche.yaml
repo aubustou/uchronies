@@ -27,10 +27,10 @@ entites:
   - pieter-verhaeghe
   - joseph-delsaux
   organisations:
-  - Rex
-  - Institut national de radiodiffusion
-  - Conseil de guerre de Bruxelles
-  - Auditorat général
+    - rex
+    - institut-national-de-radiodiffusion
+    - conseil-de-guerre-de-bruxelles
+    - auditorat-general
 premisse_complete: 'En mai 1945, un manque de carburant et un vent contraire contraignent le Heinkel de
   Léon Degrelle à se poser sur la plage d’Hendaye au lieu de gagner l’Espagne. Arrêté et soigné en France,
   il est remis à la Belgique en septembre. Sa condamnation par contumace de 1944 est reprise contradictoirement

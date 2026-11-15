@@ -105,11 +105,11 @@ entites:
   - Lorenzo Viale
   - Jehan de Cuges
   organisations:
-  - Maison Grimaldi
-  - Compagnie des trois places
-  - Conseil des trois sceaux
-  - Casa di San Giorgio
-  - Couronne de France
-  - Maison de Savoie
-  - République de Gênes
-  - Couronne d’Aragon
+    - maison-grimaldi
+    - compagnie-des-trois-places
+    - conseil-des-trois-sceaux
+    - casa-di-san-giorgio
+    - couronne-de-france
+    - maison-de-savoie
+    - republique-de-genes
+    - couronne-daragon

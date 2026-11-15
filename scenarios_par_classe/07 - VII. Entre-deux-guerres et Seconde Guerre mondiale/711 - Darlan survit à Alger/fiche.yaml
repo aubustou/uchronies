@@ -15,10 +15,10 @@ entites:
   - henri-giraud
   - charles-de-gaulle
   organisations:
-  - Haut-Commissariat de France en Afrique
-  - Armée d'Afrique
-  - Forces françaises libres
-  - Conseil national de la Résistance
+    - haut-commissariat-de-france-en-afrique
+    - armee-d-afrique
+    - forces-francaises-libres
+    - conseil-national-de-la-resistance
 precision_date: jour
 lieux_divergence:
 - nom: Alger, Algérie

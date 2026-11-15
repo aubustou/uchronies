@@ -86,8 +86,8 @@ entites:
   - Mercedes Jaramillo
   - Samuel Beckford
   organisations:
-  - Convention d’Ocaña
-  - République fédérale de Colombie
-  - Sénat fédéral colombien
-  - Haute cour fédérale colombienne
-  - Consortium français du canal de Panama
+    - convention-docana
+    - republique-federale-de-colombie
+    - senat-federal-colombien
+    - haute-cour-federale-colombienne
+    - consortium-francais-du-canal-de-panama

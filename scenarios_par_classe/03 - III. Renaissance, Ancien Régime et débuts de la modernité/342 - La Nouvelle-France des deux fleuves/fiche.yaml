@@ -23,8 +23,8 @@ entites:
   - Tharonhiakanere
   - Henriette Delille
   organisations:
-  - Confédération iroquoise
-  - Compagnie des Indes
+    - confederation-iroquoise
+    - compagnie-des-indes
 lieux_divergence:
 - nom: Anse au Foulon, Québec, Canada
   latitude: 46.8119

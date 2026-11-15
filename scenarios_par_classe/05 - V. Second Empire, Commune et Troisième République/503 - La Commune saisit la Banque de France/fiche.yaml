@@ -74,12 +74,12 @@ entites:
   - emile-vautrin-banque
   - jules-favre
   organisations:
-  - Banque de France
-  - Comité central de la Garde nationale
-  - Commune de Paris
-  - Assemblée nationale
-  - Union des femmes pour la défense de Paris et les soins aux blessés
-  - Conseil national du crédit (institution fictive)
+    - banque-de-france
+    - comite-central-de-la-garde-nationale
+    - commune-de-paris
+    - assemblee-nationale
+    - union-des-femmes-pour-la-defense-de-paris-et-les-soins-aux-blesses
+    - conseil-national-du-credit-institution-fictive
 notes_conception: La rencontre du 20 mars est historique ; son prolongement en occupation, ses horaires
   et les accords ultérieurs sont fictifs. Les dates de décès des fiches de personnes réelles décrivent
   notre histoire, et non leurs trajectoires alternatives. Émile Vautrin, employé de banque, est distinct

@@ -385,8 +385,8 @@ entites:
   - josef-havel
   personnages_libres: []
   organisations:
-  - Conseil aulique de guerre
-  - Confédération germanique
+    - conseil-aulique-de-guerre
+    - confederation-germanique
 publication:
   format: scenario
   statut: publie

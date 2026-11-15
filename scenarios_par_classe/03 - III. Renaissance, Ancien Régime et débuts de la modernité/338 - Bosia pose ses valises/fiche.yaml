@@ -85,7 +85,7 @@ entites:
   - Pierre Lacaze
   - Guillaume Fraysse
   organisations:
-  - Atelier de Montrosier
+    - atelier-de-montrosier
 jaquette:
   description: >-
     Dans une maison du Tarn vers 1820, Bosia et deux apprentis travaillent sur un carton

@@ -54,10 +54,10 @@ entites:
   personnages:
     - charles-fourier
   organisations:
-    - Association domestique de la Combe-Sereine
-    - Fédération harmonique
-    - Chambre des pactes
-    - Armée fédérale
+    - association-domestique-de-la-combe-sereine
+    - federation-harmonique
+    - chambre-des-pactes
+    - armee-federale
 relations:
   variantes: []
   scenarios_apparentes: []

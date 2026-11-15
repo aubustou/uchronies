@@ -82,9 +82,9 @@ entites:
   - paul-lecerf
   personnages_libres: []
   organisations:
-  - 2e division blindée
-  - Gouvernement provisoire de la République française
-  - Forces françaises de l’intérieur
+    - 2e-division-blindee
+    - gouvernement-provisoire-de-la-republique-francaise
+    - forces-francaises-de-linterieur
 jaquette:
   prompt: >-
     Use case: historical-scene. Jaquette originale d’uchronie française, illustration picturale réaliste, format portrait 2:3. Alençon en août 1944, cour réquisitionnée aux murs de pierre normands. Au premier plan une femme civile d’une cinquantaine d’années vue de trois quarts dos tient fermement un livret de famille fermé et une enveloppe sans inscription visible. Au second plan un officier français de la 2e DB en uniforme américain de 1944 et képi, silhouette austère, près d’une jeep Willys, regarde deux civils désarmés gardés par des soldats ; aucune exécution montrée. Une porte sombre et l’ombre des fusils suggèrent la justice confisquée. Composition sobre et dramatique, lumière de fin d’après-midi, poussière, kaki, pierre grise, papier ivoire. Tension entre libération militaire et deuil civil, pas de triomphe. Véhicules et vêtements historiquement crédibles. Aucun titre, aucun texte, aucune lettre lisible, aucun logo, aucune signature, aucun filigrane.

@@ -76,8 +76,8 @@ entites:
   personnages_libres:
   - Eugénie Éboué
   organisations:
-  - France libre
-  - Comité national français
-  - Assemblées territoriales de l’AEF
-  - Chambre des territoires
-  - Union équatoriale des transports et des douanes
+    - france-libre
+    - comite-national-francais
+    - assemblees-territoriales-de-laef
+    - chambre-des-territoires
+    - union-equatoriale-des-transports-et-des-douanes

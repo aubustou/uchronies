@@ -60,11 +60,11 @@ entites:
     - georges-pompidou
     - francois-mitterrand
   organisations:
-    - BBC
-    - France libre
-    - Conseil national de la Résistance
-    - Gouvernement provisoire de la République française
-    - Délégation aux continuités
+    - bbc
+    - france-libre
+    - conseil-national-de-la-resistance
+    - gouvernement-provisoire-de-la-republique-francaise
+    - delegation-aux-continuites
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -77,8 +77,8 @@ entites:
   - abdelaziz-ibn-saoud
   personnages_libres: []
   organisations:
-  - Congrès syrien
-  - Armée du royaume arabe de Syrie
-  - Armée française du Levant
-  - Société des Nations
-  - Conseil de coopération arabe (institution fictive de 1945)
+    - congres-syrien
+    - armee-du-royaume-arabe-de-syrie
+    - armee-francaise-du-levant
+    - societe-des-nations
+    - conseil-de-cooperation-arabe-institution-fictive-de-1945

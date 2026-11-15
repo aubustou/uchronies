@@ -78,10 +78,10 @@ entites:
   personnages_libres:
   - Jason Sendwe
   organisations:
-  - Force publique
-  - Armée nationale congolaise
-  - Ministère belge des Colonies
-  - Organisation des Nations unies
-  - CONAKAT
-  - Union minière du Haut-Katanga
-  - Conseil de sauvegarde
+    - force-publique
+    - armee-nationale-congolaise
+    - ministere-belge-des-colonies
+    - organisation-des-nations-unies
+    - conakat
+    - union-miniere-du-haut-katanga
+    - conseil-de-sauvegarde

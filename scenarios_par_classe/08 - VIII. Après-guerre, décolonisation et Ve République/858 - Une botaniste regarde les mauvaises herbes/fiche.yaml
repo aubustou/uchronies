@@ -53,8 +53,8 @@ entites:
   - Émile Chastel
   - Adrien Lemaire
   organisations:
-  - Service des sols difficiles
-  - Institut des ressources vivantes et minérales
+    - service-des-sols-difficiles
+    - institut-des-ressources-vivantes-et-minerales
 relations:
   variantes: []
   scenarios_apparentes: []

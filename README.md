@@ -95,6 +95,8 @@ manuellement.
 | Parcours | `parcours/<id>.html` | Un cycle narratif numéroté ou un miroir de scénarios |
 | Personnage | `personnages/<slug>.html` | Portrait, identité, dates, liens externes, notice, scénarios où le personnage apparaît et incarnations qu'il inspire |
 | Index des personnages | `personnages.html` | Index filtrable des personnages documentés, classé par nom ou par nombre d'apparitions |
+| Entité | `entites/<slug>.html` | Identité, liens externes, notice et scénarios où l'organisation ou l'institution apparaît |
+| Index des entités | `entites.html` | Index filtrable des entités documentées, classé par nom ou par nombre d'apparitions |
 | Atelier | `atelier.html` | Diagnostics, index filtrable des fiches en chantier et fabrique du site |
 
 L'accueil hiérarchise les fiches selon `publication.niveau_editorial` :
@@ -336,7 +338,11 @@ entites:
   personnages_libres:
     - "Un légat anonyme"
   organisations:
-    - "Sénat romain"
+    - senat-romain
+  organisations_libres:
+    - "Cohorte municipale"
+  lieux:
+    - alesia
 ```
 
 `entites.personnages` est une liste de **slugs** : chacun désigne un dossier
@@ -345,8 +351,13 @@ génération. `entites.personnages_libres` accueille les figurants d'un seul
 récit, sous le nom qui doit s'afficher. Un figurant cité par **deux scénarios ou
 plus** doit recevoir sa fiche : le vérificateur le refuse tant qu'il reste en
 texte libre, tout comme un nom libre qui reprendrait le `nom` ou un `alias`
-d'une fiche existante. Les organisations restent déclarées dans
-`entites.organisations` sous forme d'une liste de noms non vides.
+d'une fiche existante. Les organisations suivent le même principe :
+`entites.organisations` est une liste de slugs qui désignent les dossiers
+`entites/<slug>/`, et une cible inconnue fait échouer la vérification comme la
+génération. La liste `organisations_libres` conserve les organisations
+strictement locales à un récit ; un libellé cité dans deux scénarios ou
+reprenant un nom ou un alias documenté est refusé.
+Les lieux cités suivent la même règle avec la liste `lieux` et `lieux_libres`.
 
 #### Fiches de personnage
 
@@ -422,6 +433,39 @@ La ligne de faits d'un scénario y renvoie ; `personnages.html` indexe les seule
 fiches éligibles à la règle ci-dessus, classées au choix par nom ou par nombre
 d'apparitions.
 
+#### Fiches d'entité
+
+Chaque organisation, institution, entreprise, mouvement, groupe, État ou média
+documenté vit de la même façon dans son propre dossier :
+
+```
+entites/
+  senat-romain/
+    fiche.yaml
+    notice.md          (facultatif)
+```
+
+```yaml
+schema_version: 1
+slug: senat-romain
+nom: "Sénat romain"
+type: institution
+alias: ["Sénat de Rome"]
+qualite: "Assemblée politique de la République romaine"
+liens:
+  wikipedia: "https://fr.wikipedia.org/wiki/S%C3%A9nat_romain"
+  wikidata: "Q610738"
+```
+
+`schema_version`, `slug`, `nom` et `type` sont requis ; le slug doit reprendre
+le nom du dossier. `type` vaut `organisation`, `institution`, `entreprise`,
+`mouvement`, `groupe`, `etat`, `media` ou `lieu`. Les `alias` empêchent de créer une
+seconde fiche pour une simple variation de casse, de graphie ou de nom. La
+`qualite` est une ligne de contexte de 100 caractères au plus et `notice.md`
+porte une notice longue dans le même sous-ensemble Markdown que les scénarios.
+Le site publie une page par entité, l'index `entites.html` et les liens depuis
+la ligne de faits de chaque scénario.
+
 Pour remettre automatiquement la numérotation des fiches existantes en ordre :
 
 ```powershell
@@ -495,7 +539,7 @@ ce tableau est refusé par `uchronies-verifier`.
 | `editorial` | non | bloc | Couche éditoriale ; obligatoire en `bibliotheque` et en `canon`. |
 | `revision` | non | bloc | Diagnostic d'une fiche à reprendre. |
 | `apport_original` | non | texte | Ce que la fiche ajoute à son inspiration. |
-| `entites` | non | objet | `personnages` est une liste de slugs de `personnages/` ; `personnages_libres` et `organisations` sont des listes de noms ; les autres entités restent libres. |
+| `entites` | non | objet | `personnages`, `organisations` et `lieux` sont des listes de slugs vers leurs référentiels ; les listes `*_libres` restent réservées aux entités d'un seul récit. |
 | `jaquette` | non | objet libre | Réservé. Le site utilise le fichier `jaquette.png` ou `jaquette.webp` du dossier, pas ce champ. |
 
 ### Vocabulaires fermés
@@ -532,7 +576,10 @@ Toute valeur hors de ces listes fait échouer la validation.
 | `lieux_divergence[]` | `nom`, `latitude`, `longitude` (requis), `commune`, `pays` | Latitude entre -90 et 90, longitude entre -180 et 180. |
 | `entites.personnages` | liste de slugs | Personnages documentés, liés à leur page depuis la ligne de faits de la fiche. |
 | `entites.personnages_libres` | liste de textes non vides | Figurants sans fiche, affichés tels quels ; interdits au-delà d'un scénario. |
-| `entites.organisations` | liste de textes non vides | Organisations décisives du récit. |
+| `entites.organisations` | liste de slugs | Organisations documentées, liées à leur page depuis la ligne de faits de la fiche. |
+| `entites.organisations_libres` | liste de textes non vides | Organisations locales sans fiche, interdites au-delà d'un scénario. |
+| `entites.lieux` | liste de slugs | Lieux cités documentés, liés à leur page depuis la ligne de faits de la fiche. |
+| `entites.lieux_libres` | liste de textes non vides | Lieux cités sans fiche, interdits au-delà d'un scénario. |
 
 ### Règle conditionnelle
 

@@ -16,6 +16,7 @@ from PIL import Image
 
 from uchronies.renumerer import numero_pour_position, renomme_classe
 from uchronies.site import (
+    charge_entites,
     charge_personnages,
     charge_schema,
     charge_uchronies,
@@ -33,6 +34,7 @@ from uchronies.site import (
     rend_markdown,
     trouve_dossiers_sans_fiche,
     url_site,
+    verifie_entites,
     verifie_fiche,
     verifie_personnages,
 )
@@ -133,6 +135,31 @@ liens:
 """,
             encoding="utf-8",
         )
+        entites = self.racine / "entites"
+        (entites / "senat-romain").mkdir(parents=True)
+        (entites / "senat-romain" / "fiche.yaml").write_text(
+            "\n".join(
+                (
+                    "schema_version: 1",
+                    "slug: senat-romain",
+                    "nom: Sénat romain",
+                    "type: institution",
+                    "alias:",
+                    "- Sénat de Rome",
+                    "qualite: Assemblée politique de la République romaine",
+                    "liens:",
+                    "  wikipedia: https://fr.wikipedia.org/wiki/S%C3%A9nat_romain",
+                    "  wikidata: Q610738",
+                    "",
+                )
+            ),
+            encoding="utf-8",
+        )
+        (entites / "alesia").mkdir()
+        (entites / "alesia" / "fiche.yaml").write_text(
+            "\n".join(("schema_version: 1", "slug: alesia", "nom: Alésia", "type: lieu", "")),
+            encoding="utf-8",
+        )
         jaquettes = self.racine / "assets" / "jaquettes-defaut"
         jaquettes.mkdir(parents=True)
         (jaquettes / "historique.webp").write_bytes(b"webp")
@@ -155,7 +182,7 @@ liens:
                     'date_divergence: "-0052"',
                     'precision_date: "annee"',
                     'lieux_divergence: [{"nom": "Alésia", "latitude": 47.5373, "longitude": 4.4996}]',
-                    'entites: {"personnages": ["vercingetorix", "jules-cesar"], "personnages_libres": ["Un légat anonyme"]}',
+                    'entites: {"personnages": ["vercingetorix", "jules-cesar"], "personnages_libres": ["Un légat anonyme"], "organisations": ["senat-romain"], "organisations_libres": ["Cohorte municipale"], "lieux": ["alesia"]}',
                     'source_idee: {"type": "originale", "auteur": "moi"}',
                     'publication: {"format": "premisse", "statut": "publie", "niveau_editorial": "atelier"}',
                     'classement: {"classe": "I"}',
@@ -938,6 +965,53 @@ membres:
         with self.assertRaisesRegex(ValueError, "personnage inconnu : vercingetorics"):
             charge_uchronies(self.source)
 
+    def test_les_entites_sont_validees_liees_et_indexees(self) -> None:
+        """Une organisation documentée se résout par slug et reçoit sa page."""
+        uchronie = next(item for item in charge_uchronies(self.source) if item.identifiant == "100")
+        self.assertEqual([entite.nom for entite in uchronie.organisations], ["Sénat romain"])
+        self.assertEqual([entite.nom for entite in uchronie.lieux_cites], ["Alésia"])
+        self.assertEqual(uchronie.organisations_libres, ["Cohorte municipale"])
+        self.assertEqual(charge_entites(self.source)["senat-romain"].wikidata, "Q610738")
+
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            page = (sortie / "entites" / "senat-romain.html").read_text(encoding="utf-8")
+            index = (sortie / "entites.html").read_text(encoding="utf-8")
+
+        self.assertIn('class="entite-lien" href="../entites/senat-romain.html">Sénat romain</a>', fiche)
+        self.assertIn('class="entite-lien" href="../entites/alesia.html">Alésia</a>', fiche)
+        self.assertIn("Cohorte municipale", fiche)
+        self.assertIn("Assemblée politique de la République romaine", page)
+        self.assertIn('href="../scenarios/01-100.html"', page)
+        self.assertIn('href="entites/senat-romain.html"', index)
+        self.assertIn('data-ordre-entites="apparitions" aria-pressed="false"', index)
+
+    def test_une_organisation_inconnue_est_refusee(self) -> None:
+        """Un slug erroné ne peut pas dégrader une fiche en texte non lié."""
+        fiche = self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml"
+        fiche.write_text(
+            fiche.read_text(encoding="utf-8").replace('"senat-romain"', '"senat-romains"'),
+            encoding="utf-8",
+        )
+
+        with self.assertRaisesRegex(ValueError, "entité inconnue : senat-romains"):
+            charge_uchronies(self.source)
+
+    def test_une_organisation_libre_recurrente_est_refusee(self) -> None:
+        """Le texte libre est une exception locale, comme pour les figurants."""
+        autre = self.source / "01 - Antiquité" / "101 - Second"
+        autre.mkdir(parents=True)
+        modele = (self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml").read_text(encoding="utf-8")
+        (autre / "fiche.yaml").write_text(
+            modele.replace('"100"', '"101"').replace("premisse-de-test", "second-test"),
+            encoding="utf-8",
+        )
+
+        with self.assertRaisesRegex(ValueError, "Cohorte municipale revient dans 2 scénarios"):
+            verifie_entites(charge_uchronies(self.source), charge_entites(self.source))
+
     def test_le_referentiel_des_personnages_refuse_un_libelle_partage(self) -> None:
         """Un même libellé ne peut pas désigner deux fiches de personnage concurrentes."""
         double = self.racine / "personnages" / "vercingetorix-bis"
@@ -1088,7 +1162,8 @@ fictif: true
                 fiche.read_text(encoding="utf-8")
                 .replace('"100"', '"102"')
                 .replace("premisse-de-test", "second-scenario")
-                .replace('"personnages_libres": ["Un légat anonyme"]', '"personnages_libres": []'),
+                .replace('"personnages_libres": ["Un légat anonyme"]', '"personnages_libres": []')
+                .replace('"organisations_libres": ["Cohorte municipale"]', '"organisations_libres": []'),
                 encoding="utf-8",
             )
             self.genere(sortie)
@@ -1523,7 +1598,7 @@ liens:
 
     def test_les_schemas_embarques_restent_identiques_aux_contrats_du_corpus(self) -> None:
         """Une roue installée embarque les mêmes contrats que le dépôt."""
-        for nom in ("fiche.schema.json", "motifs.schema.json", "personnage.schema.json"):
+        for nom in ("fiche.schema.json", "motifs.schema.json", "personnage.schema.json", "entite.schema.json"):
             contrat = (RACINE_DEPOT / "schemas" / nom).read_text(encoding="utf-8")
             embarque = resources.files("uchronies").joinpath("schemas", nom).read_text(encoding="utf-8")
             self.assertEqual(embarque, contrat)

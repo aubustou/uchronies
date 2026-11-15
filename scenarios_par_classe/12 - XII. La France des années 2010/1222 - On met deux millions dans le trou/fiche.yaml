@@ -28,10 +28,10 @@ entites:
   - Nadine Chaminade
   - Océane Roux
   organisations:
-  - SNCF Réseau
-  - Région Nouvelle-Aquitaine
-  - Transdev
-  - CGT cheminots
+    - sncf-reseau
+    - region-nouvelle-aquitaine
+    - transdev
+    - cgt-cheminots
 source_idee:
   type: originale
   auteur: moi

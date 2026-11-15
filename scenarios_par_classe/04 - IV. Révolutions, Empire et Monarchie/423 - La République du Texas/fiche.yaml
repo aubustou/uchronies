@@ -168,9 +168,9 @@ entites:
     - Anson Jones
     - James K. Polk
   organisations:
-    - République du Texas
-    - Sénat des États-Unis
-    - Confédération des États d’Amérique
+    - republique-du-texas
+    - senat-des-etats-unis
+    - confederation-des-etats-damerique
 publication:
   format: premisse
   statut: a_developper

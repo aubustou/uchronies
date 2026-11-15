@@ -71,8 +71,8 @@ entites:
     - Antoine Lestang
     - Jeanne Verlhac
   organisations:
-    - Chapitre de Saint-Yrieix
-    - Caisses de culture limousines
+    - chapitre-de-saint-yrieix
+    - caisses-de-culture-limousines
 relations:
   variantes: []
   scenarios_apparentes: []

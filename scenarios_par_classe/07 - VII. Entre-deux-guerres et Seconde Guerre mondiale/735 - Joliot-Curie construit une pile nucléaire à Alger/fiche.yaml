@@ -88,10 +88,10 @@ entites:
     - Esther Aboulker
     - Belkacem Aït Hamou
   organisations:
-    - Collège de France
-    - France libre
-    - Commissariat à l’énergie atomique
-    - Tube Alloys
+    - college-de-france
+    - france-libre
+    - commissariat-a-lenergie-atomique
+    - tube-alloys
 relations:
   variantes: []
   scenarios_apparentes: []

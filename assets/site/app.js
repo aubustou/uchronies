@@ -332,3 +332,32 @@ if(indexPersonnages) {
     puce.addEventListener('click',()=>classePersonnages(puce.dataset.ordrePersonnages));
   });
 }
+
+// L'index des entités offre le même classement que celui des personnages.
+const indexEntites=document.querySelector('#index-entites');
+if(indexEntites) {
+  const grilles=[...indexEntites.querySelectorAll('.classe .grille')];
+  const cartesInitiales=[...indexEntites.querySelectorAll('.carte-entite')];
+  cartesInitiales.forEach((carte,rang)=>{
+    carte.dataset.rangAlphabetique=String(rang);
+    carte.dataset.grilleOrigine=String(grilles.indexOf(carte.closest('.grille')));
+  });
+  function classeEntites(ordre) {
+    indexEntites.classList.toggle('ordre-apparitions',ordre==='apparitions');
+    if(ordre==='apparitions') {
+      [...cartesInitiales]
+        .sort((a,b)=>Number(b.dataset.apparitions)-Number(a.dataset.apparitions)
+          ||Number(a.dataset.rangAlphabetique)-Number(b.dataset.rangAlphabetique))
+        .forEach(carte=>grilles[0].append(carte));
+    } else {
+      cartesInitiales.forEach(carte=>grilles[Number(carte.dataset.grilleOrigine)].append(carte));
+    }
+    document.querySelectorAll('[data-ordre-entites]').forEach(puce=>{
+      puce.setAttribute('aria-pressed',String(puce.dataset.ordreEntites===ordre));
+    });
+    appliqueFiltres();
+  }
+  document.querySelectorAll('[data-ordre-entites]').forEach(puce=>{
+    puce.addEventListener('click',()=>classeEntites(puce.dataset.ordreEntites));
+  });
+}

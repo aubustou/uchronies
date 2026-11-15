@@ -11,9 +11,11 @@ from pathlib import Path
 
 from .site import (
     SOURCE_DIR,
+    charge_entites,
     charge_motifs,
     charge_parcours,
     charge_personnages,
+    erreurs_entites_libres,
     erreurs_personnages_libres,
     lit_fiche,
     trouve_scenarios,
@@ -100,6 +102,32 @@ def verifie_vocabulaire_personnages(
         for libelle in entites.get("personnages_libres", []):
             citations.setdefault(str(libelle), []).append(str(metadata["slug"]))
     erreurs += erreurs_personnages_libres(citations, personnages)
+    if erreurs:
+        raise ValueError("\n".join(erreurs))
+
+
+def verifie_vocabulaire_entites(
+    fiches: list[tuple[Path, dict[str, object]]],
+    entites_documentees: dict[str, object],
+) -> None:
+    """Refuse les entités inconnues et les entités libres récurrentes."""
+    erreurs: list[str] = []
+    citations_organisations: dict[str, list[str]] = {}
+    citations_lieux: dict[str, list[str]] = {}
+    for fiche, metadata in fiches:
+        entites = metadata.get("entites") or {}
+        for slug in entites.get("organisations", []):
+            if slug not in entites_documentees:
+                erreurs.append(f"{fiche}: entites.organisations cible une entité inconnue : {slug}.")
+        for libelle in entites.get("organisations_libres", []):
+            citations_organisations.setdefault(str(libelle), []).append(str(metadata["slug"]))
+        for slug in entites.get("lieux", []):
+            if slug not in entites_documentees:
+                erreurs.append(f"{fiche}: entites.lieux cible une entité inconnue : {slug}.")
+        for libelle in entites.get("lieux_libres", []):
+            citations_lieux.setdefault(str(libelle), []).append(str(metadata["slug"]))
+    erreurs += erreurs_entites_libres(citations_organisations, entites_documentees, "organisations_libres")
+    erreurs += erreurs_entites_libres(citations_lieux, entites_documentees, "lieux_libres")
     if erreurs:
         raise ValueError("\n".join(erreurs))
 
@@ -224,6 +252,11 @@ def main() -> None:
         personnages = charge_personnages(source)
     except ValueError as erreur:
         erreurs.append(str(erreur))
+    entites_documentees: dict[str, object] | None = None
+    try:
+        entites_documentees = charge_entites(source)
+    except ValueError as erreur:
+        erreurs.append(str(erreur))
     try:
         verifie_relations(fiches_valides, slugs_invalides)
     except ValueError as erreur:
@@ -239,6 +272,11 @@ def main() -> None:
     if personnages is not None:
         try:
             verifie_vocabulaire_personnages(fiches_valides, personnages)
+        except ValueError as erreur:
+            erreurs.append(str(erreur))
+    if entites_documentees is not None:
+        try:
+            verifie_vocabulaire_entites(fiches_valides, entites_documentees)
         except ValueError as erreur:
             erreurs.append(str(erreur))
     if motifs is not None:

@@ -75,8 +75,8 @@ entites:
   personnages_libres:
   - Séraphin Borel
   organisations:
-  - Maquis du Vercors
-  - 2e brigade parachutiste indépendante britannique
-  - Gouvernement provisoire de la République française
-  - Gouvernement provisoire montagnard du Vercors
-  - 157e division de réserve allemande
+    - maquis-du-vercors
+    - 2e-brigade-parachutiste-independante-britannique
+    - gouvernement-provisoire-de-la-republique-francaise
+    - gouvernement-provisoire-montagnard-du-vercors
+    - 157e-division-de-reserve-allemande

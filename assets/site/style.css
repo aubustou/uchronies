@@ -247,11 +247,13 @@ a.puce:hover { border-color:var(--accent); color:var(--texte); }
 .prompt-texte { display:block; width:100%; min-height:260px; margin:12px 0; resize:vertical; border:1px solid var(--bordure-forte); border-radius:6px; background:var(--code); color:var(--texte); padding:12px; font:13px/1.5 ui-monospace,monospace; }
 
 /* Personnages */
-.personnage-page h1 { margin:14px 0 0; font-size:clamp(2rem,3.4vw,3rem); line-height:1.14; letter-spacing:-0.01em; }
+.personnage-page h1, .entite-page h1 { margin:14px 0 0; font-size:clamp(2rem,3.4vw,3rem); line-height:1.14; letter-spacing:-0.01em; }
 .personnage-page .puces { margin-top:22px; }
 .personnage-page .notice { margin-top:34px; }
 .carte-personnage { grid-template-columns:minmax(0,1fr); }
 #index-personnages.ordre-apparitions .classe h3 { display:none; }
+.carte-entite { grid-template-columns:minmax(0,1fr); }
+#index-entites.ordre-apparitions .classe h3 { display:none; }
 .carte-personnage.carte-illustree { grid-template-columns:76px minmax(0,1fr); }
 /* Un portrait en pied ou une icône en hauteur perdrait son visage dans un cadrage centré. */
 .carte-personnage .carte-image { aspect-ratio:3/4; object-fit:cover; object-position:50% 22%; }

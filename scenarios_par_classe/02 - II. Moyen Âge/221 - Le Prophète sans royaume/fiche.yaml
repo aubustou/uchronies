@@ -93,8 +93,8 @@ entites:
   - Guigues
   - Sahl
   organisations:
-  - Gens du Rappel (Muhammadiens)
-  - Maisons du Christ
-  - Frères de la veille
-  - Témoins du Rappel
-  - Empire romain d’Orient
+    - gens-du-rappel-muhammadiens
+    - maisons-du-christ
+    - freres-de-la-veille
+    - temoins-du-rappel
+    - empire-romain-dorient

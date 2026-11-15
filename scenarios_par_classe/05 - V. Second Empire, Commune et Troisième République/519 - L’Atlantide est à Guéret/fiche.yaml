@@ -88,8 +88,8 @@ entites:
   - Firmin Croze
   - André Chabrol
   organisations:
-  - Société des sciences naturelles et archéologiques de la Creuse
-  - Institut des sociétés protohistoriques du Limousin
+    - societe-des-sciences-naturelles-et-archeologiques-de-la-creuse
+    - institut-des-societes-protohistoriques-du-limousin
   lieux:
-  - Guéret, France
-  - Saint-Léger-le-Guérétois, France
+    - gueret-france
+    - saint-leger-le-gueretois-france

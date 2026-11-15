@@ -32,13 +32,13 @@ entites:
   - Raoul Rigault
   - Léon Gambetta
   organisations:
-  - Commune de Paris
-  - Gouvernement de Versailles
-  - Banque de France
-  - Garde nationale
-  - Union des femmes pour la défense de Paris et les soins aux blessés
-  - Ligue d’union républicaine des droits de Paris
-  - Association internationale des travailleurs
+    - commune-de-paris
+    - gouvernement-de-versailles
+    - banque-de-france
+    - garde-nationale
+    - union-des-femmes-pour-la-defense-de-paris-et-les-soins-aux-blesses
+    - ligue-dunion-republicaine-des-droits-de-paris
+    - association-internationale-des-travailleurs
 precision_date: jour
 source_idee:
   type: originale

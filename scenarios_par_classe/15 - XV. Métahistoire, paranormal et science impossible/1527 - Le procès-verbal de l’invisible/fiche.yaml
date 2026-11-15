@@ -208,9 +208,9 @@ entites:
   personnages_libres:
     - Émile Tizané
   organisations:
-    - Gendarmerie nationale
-    - Ministère public
-    - Institut métapsychique international
+    - gendarmerie-nationale
+    - ministere-public
+    - institut-metapsychique-international
 relations:
   variantes: []
   scenarios_apparentes: []

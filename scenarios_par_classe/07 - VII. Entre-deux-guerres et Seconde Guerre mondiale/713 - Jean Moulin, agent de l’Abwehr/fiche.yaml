@@ -66,8 +66,8 @@ entites:
     - Jean Marinier
     - Hélène Vésine
   organisations:
-    - Abwehr
-    - Conseil national de la Résistance
+    - abwehr
+    - conseil-national-de-la-resistance
 publication:
   format: scenario
   statut: publie

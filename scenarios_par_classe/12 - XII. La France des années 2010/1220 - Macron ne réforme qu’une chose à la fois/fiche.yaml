@@ -30,11 +30,11 @@ entites:
   personnages_libres:
   - Alain
   organisations:
-  - CFDT
-  - CGT
-  - Force ouvrière
-  - FSU
-  - Conseil d’orientation des retraites
+    - cfdt
+    - cgt
+    - force-ouvriere
+    - fsu
+    - conseil-dorientation-des-retraites
 source_idee:
   type: originale
   auteur: moi

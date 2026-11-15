@@ -76,8 +76,8 @@ entites:
     - Recep Tayyip Erdoğan
     - Ahmet Erdoğan
   organisations:
-    - Millî Selamet Partisi (MSP)
-    - Refah Partisi
+    - milli-selamet-partisi-msp
+    - refah-partisi
 relations:
   variantes: []
   scenarios_apparentes: []

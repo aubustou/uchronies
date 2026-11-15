@@ -77,8 +77,8 @@ entites:
   - bastien-chabrol
   personnages_libres: []
   organisations:
-  - Scènes de Paris (groupement public fictif)
-  - Les Jours ordinaires (association fictive)
-  - Méridien (groupe de diffusion fictif)
-  - Ville de Paris
-  - Préfecture de police de Paris
+    - scenes-de-paris-groupement-public-fictif
+    - les-jours-ordinaires-association-fictive
+    - meridien-groupe-de-diffusion-fictif
+    - ville-de-paris
+    - prefecture-de-police-de-paris

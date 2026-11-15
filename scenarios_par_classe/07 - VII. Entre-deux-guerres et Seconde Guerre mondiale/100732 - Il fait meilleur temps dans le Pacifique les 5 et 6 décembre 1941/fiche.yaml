@@ -106,8 +106,8 @@ entites:
   - James Doolittle
   - Max Leslie
   organisations:
-  - US Navy
-  - Station HYPO
-  - Marine impériale japonaise
-  - France libre
-  - Viêt-minh
+    - us-navy
+    - station-hypo
+    - marine-imperiale-japonaise
+    - france-libre
+    - viet-minh

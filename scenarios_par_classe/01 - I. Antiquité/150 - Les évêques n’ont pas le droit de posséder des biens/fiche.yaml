@@ -84,10 +84,10 @@ entites:
     - wulfard-de-la-loire
   personnages_libres: [Leontius, Asterius, Rado, Carloman, Boniface]
   organisations:
-    - Concile de Chalcédoine
-    - Églises épiscopales de Gaule et de Francie
-    - Église de Rome
-    - Monastère Sainte-Croix de Poitiers
+    - concile-de-chalcedoine
+    - eglises-episcopales-de-gaule-et-de-francie
+    - eglise-de-rome
+    - monastere-sainte-croix-de-poitiers
 relations:
   variantes: []
   scenarios_apparentes: []

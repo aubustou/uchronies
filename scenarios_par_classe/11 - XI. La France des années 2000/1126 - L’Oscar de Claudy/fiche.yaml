@@ -64,9 +64,9 @@ entites:
   - Evan Krupka
   - Gilles
   organisations:
-  - Mercer Releasing
-  - Academy of Motion Picture Arts and Sciences
-  - EuropaCorp
+    - mercer-releasing
+    - academy-of-motion-picture-arts-and-sciences
+    - europacorp
 publication:
   format: scenario
   statut: publie

@@ -100,13 +100,13 @@ entites:
   - Noé Arnaud-Cherfaoui
   - Inès Chabrol
   organisations:
-  - Institut des sociétés protohistoriques du Limousin
-  - Les Eaux de traverse
-  - DCRI
-  - DGSI
+    - institut-des-societes-protohistoriques-du-limousin
+    - les-eaux-de-traverse
+    - dcri
+    - dgsi
   lieux:
-  - Guéret, France
-  - Tarnac, France
+    - gueret-france
+    - tarnac-france
 relations:
   variantes: []
   scenarios_apparentes: []

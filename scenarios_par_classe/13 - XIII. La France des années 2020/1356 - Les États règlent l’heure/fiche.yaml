@@ -71,6 +71,6 @@ entites:
   personnages_libres:
   - Amandine Arnaud
   organisations:
-  - Conseil de gestion du répertoire d’Apia
-  - Courants du Sud
-  - Repère Services
+    - conseil-de-gestion-du-repertoire-dapia
+    - courants-du-sud
+    - repere-services

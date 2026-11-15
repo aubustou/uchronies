@@ -80,7 +80,7 @@ entites:
   personnages_libres:
   - Fernand Maffre
   organisations:
-  - Compagnie du chemin de fer de Paris à Orléans
-  - SNCF
-  - Conseil municipal de Montrosier
-  - Conseil municipal de Féneyrols
+    - compagnie-du-chemin-de-fer-de-paris-a-orleans
+    - sncf
+    - conseil-municipal-de-montrosier
+    - conseil-municipal-de-feneyrols

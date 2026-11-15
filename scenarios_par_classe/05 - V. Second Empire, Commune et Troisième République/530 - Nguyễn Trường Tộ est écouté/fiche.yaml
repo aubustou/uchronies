@@ -89,8 +89,8 @@ entites:
   - Liu Yongfu
   - Dục Đức
   organisations:
-  - Cour impériale de Huế
-  - Cơ mật viện
-  - Bureau des études pratiques (institution fictive)
-  - Marine française
-  - Pavillons noirs
+    - cour-imperiale-de-hue
+    - co-mat-vien
+    - bureau-des-etudes-pratiques-institution-fictive
+    - marine-francaise
+    - pavillons-noirs

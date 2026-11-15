@@ -72,10 +72,10 @@ entites:
     - Claire Derenne
     - Élodie Marchal
   organisations:
-    - Assemblée nationale
-    - Sénat
-    - Conseil constitutionnel
-    - Nouveau Front populaire
+    - assemblee-nationale
+    - senat
+    - conseil-constitutionnel
+    - nouveau-front-populaire
 relations:
   variantes: []
   scenarios_apparentes: []

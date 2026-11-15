@@ -102,9 +102,9 @@ entites:
   - Kim Gu
   - Yeo Un-hyeong
   organisations:
-  - Gouvernement impérial japonais
-  - Commandement allié d’occupation du Japon
-  - Gouvernement provisoire de la République française
-  - Việt Minh
-  - Kuomintang
-  - Parti communiste chinois
+    - gouvernement-imperial-japonais
+    - commandement-allie-doccupation-du-japon
+    - gouvernement-provisoire-de-la-republique-francaise
+    - viet-minh
+    - kuomintang
+    - parti-communiste-chinois

@@ -106,12 +106,12 @@ entites:
   personnages_libres:
   - Armand Soler
   organisations:
-  - Marine des États-Unis
-  - Marine soviétique
-  - OTAN
-  - Sénat français
-  - CGT
-  - Parti communiste français
-  - Communauté économique européenne
-  - Organisation mondiale de la santé
-  - Office provisoire des subsistances (uchronique)
+    - marine-des-etats-unis
+    - marine-sovietique
+    - otan
+    - senat-francais
+    - cgt
+    - parti-communiste-francais
+    - communaute-economique-europeenne
+    - organisation-mondiale-de-la-sante
+    - office-provisoire-des-subsistances-uchronique

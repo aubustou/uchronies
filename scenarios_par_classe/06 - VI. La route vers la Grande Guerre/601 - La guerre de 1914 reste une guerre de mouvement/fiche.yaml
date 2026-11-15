@@ -52,7 +52,11 @@ editorial:
 entites:
   personnages: [joseph-joffre, erich-von-falkenhayn, raymond-poincare]
   personnages_libres: [Charles Lanrezac, Joseph Gallieni, John French, Helmuth von Moltke le Jeune, Jean-Baptiste Estienne]
-  organisations: [Ve armée française, Corps expéditionnaire britannique, Grand État-Major allemand, Société des nations]
+  organisations:
+    - ve-armee-francaise
+    - corps-expeditionnaire-britannique
+    - grand-etat-major-allemand
+    - societe-des-nations
 relations:
   variantes: []
   scenarios_apparentes: []

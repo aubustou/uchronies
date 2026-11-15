@@ -245,7 +245,7 @@ entites:
   personnages_libres:
     - Leo Baekeland
   organisations:
-    - Legrand
+    - legrand
 publication:
   format: premisse
   statut: a_developper

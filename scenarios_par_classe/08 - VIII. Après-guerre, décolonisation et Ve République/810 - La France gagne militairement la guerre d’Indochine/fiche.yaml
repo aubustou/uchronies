@@ -102,13 +102,13 @@ entites:
   - charles-de-gaulle
   personnages_libres: []
   organisations:
-  - Việt Minh
-  - État du Viêt Nam
-  - Corps expéditionnaire français en Extrême-Orient
-  - Armée nationale vietnamienne
-  - Congrès des États-Unis
-  - Union française
-  - Cao Đài
-  - Hòa Hảo
-  - Bình Xuyên
-  - Pathet Lao
+    - viet-minh
+    - etat-du-viet-nam
+    - corps-expeditionnaire-francais-en-extreme-orient
+    - armee-nationale-vietnamienne
+    - congres-des-etats-unis
+    - union-francaise
+    - cao-ai
+    - hoa-hao
+    - binh-xuyen
+    - pathet-lao

@@ -100,9 +100,9 @@ entites:
   - irene-epouse-de-harald
   - anne-fille-de-harald
   organisations:
-  - Garde varangienne
-  - Armée impériale byzantine
-  - Maison Doukas
+    - garde-varangienne
+    - armee-imperiale-byzantine
+    - maison-doukas
 jaquette:
   fichier: jaquette.png
   creation: Illustration originale générée avec l’outil intégré imagegen.

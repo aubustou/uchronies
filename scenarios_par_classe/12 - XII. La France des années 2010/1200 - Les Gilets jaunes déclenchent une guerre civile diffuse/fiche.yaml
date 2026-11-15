@@ -19,11 +19,11 @@ entites:
   - Didier Lallement
   - Jérôme Rodrigues
   organisations:
-  - Coordination des assemblées et carrefours
-  - Force de maintien de l'ordre et de réconciliation
-  - Fondation des victimes du 1er décembre
-  - Gendarmerie nationale
-  - Gilets jaunes
+    - coordination-des-assemblees-et-carrefours
+    - force-de-maintien-de-l-ordre-et-de-reconciliation
+    - fondation-des-victimes-du-1er-decembre
+    - gendarmerie-nationale
+    - gilets-jaunes
 lieux_divergence:
 - nom: Arc de triomphe, Paris, France
   latitude: 48.8738

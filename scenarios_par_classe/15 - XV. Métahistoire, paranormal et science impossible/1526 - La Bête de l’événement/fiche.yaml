@@ -25,9 +25,9 @@ entites:
     - Camille Rouvray
     - Béatrice Hersant
   organisations:
-    - Antenne 14
-    - la Famille
-    - Falcon Ledger
+    - antenne-14
+    - la-famille
+    - falcon-ledger
 source_idee:
   type: originale
   auteur: moi

@@ -39,13 +39,13 @@ entites:
   - henri-delrieu
   personnages_libres: []
   organisations:
-  - Escadrille des Cigognes
-  - Air France
-  - SNCASO
-  - Armée de l’air
-  - France libre
-  - Luftwaffe
-  - Musée de l’Air et de l’Espace
+    - escadrille-des-cigognes
+    - air-france
+    - sncaso
+    - armee-de-lair
+    - france-libre
+    - luftwaffe
+    - musee-de-lair-et-de-lespace
 publication:
   format: scenario
   statut: publie

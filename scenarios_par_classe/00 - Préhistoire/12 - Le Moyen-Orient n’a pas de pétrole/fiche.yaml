@@ -144,9 +144,9 @@ entites:
     - nikolai-baibakov
     - pierre-messmer
   organisations:
-    - Anglo-Persian Oil Company
-    - OPEP
-    - Union soviétique
+    - anglo-persian-oil-company
+    - opep
+    - union-sovietique
 relations:
   variantes: []
   scenarios_apparentes: []

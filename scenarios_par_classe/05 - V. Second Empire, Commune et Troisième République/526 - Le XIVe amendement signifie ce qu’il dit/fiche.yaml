@@ -89,9 +89,9 @@ entites:
   - Louis A. Martinet
   - Wong Kim Ark
   organisations:
-  - Cour suprême des États-Unis
-  - Congrès des États-Unis
-  - Ministère de la Justice des États-Unis
-  - Crescent City Company
-  - Ku Klux Klan
-  - Conseil d’État
+    - cour-supreme-des-etats-unis
+    - congres-des-etats-unis
+    - ministere-de-la-justice-des-etats-unis
+    - crescent-city-company
+    - ku-klux-klan
+    - conseil-detat

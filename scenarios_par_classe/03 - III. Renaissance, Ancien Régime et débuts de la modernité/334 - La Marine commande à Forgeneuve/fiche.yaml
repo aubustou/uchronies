@@ -86,9 +86,9 @@ entites:
   - jean-chastang
   - marguerite-saury
   organisations:
-  - Marine royale
-  - Forge de Forgeneuve
-  - Maison Chastang neveu et Cie
+    - marine-royale
+    - forge-de-forgeneuve
+    - maison-chastang-neveu-et-cie
 relations:
   variantes: []
   scenarios_apparentes:

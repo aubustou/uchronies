@@ -63,10 +63,10 @@ entites:
   - francois-darlan
   - henri-giraud
   organisations:
-  - Forces françaises libres
-  - Forces navales françaises libres
-  - United States Navy
-  - Comité national français
-  - Comité français de libération nationale
-  - Gouvernement provisoire de la République française
-  - Compagnie générale transatlantique
+    - forces-francaises-libres
+    - forces-navales-francaises-libres
+    - united-states-navy
+    - comite-national-francais
+    - comite-francais-de-liberation-nationale
+    - gouvernement-provisoire-de-la-republique-francaise
+    - compagnie-generale-transatlantique

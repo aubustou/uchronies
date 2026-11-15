@@ -24,9 +24,9 @@ entites:
     - florence-parly
     - jean-yves-le-drian
   organisations:
-    - Naval Group
-    - PT PAL Indonesia
-    - Ministère des Armées
+    - naval-group
+    - pt-pal-indonesia
+    - ministere-des-armees
 publication:
   format: scenario
   statut: publie

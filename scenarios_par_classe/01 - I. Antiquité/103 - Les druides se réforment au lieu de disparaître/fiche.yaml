@@ -82,7 +82,7 @@ entites:
   - Eboric
   - Arnegisus
   organisations:
-  - Collèges issus des maîtres druidiques
-  - Église celtique de Gaule
-  - Évêchés et monastères associés aux collèges
-  - Pouvoir royal carolingien
+    - colleges-issus-des-maitres-druidiques
+    - eglise-celtique-de-gaule
+    - eveches-et-monasteres-associes-aux-colleges
+    - pouvoir-royal-carolingien

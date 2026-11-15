@@ -75,8 +75,8 @@ entites:
   - mamadou-faye
   personnages_libres: []
   organisations:
-  - Sillage Calcul (entreprise fictive)
-  - Agence nationale du sport
-  - Institut national du sport, de l’expertise et de la performance (INSEP)
-  - Commission nationale de l’informatique et des libertés (CNIL)
-  - Service de santé des armées
+    - sillage-calcul-entreprise-fictive
+    - agence-nationale-du-sport
+    - institut-national-du-sport-de-lexpertise-et-de-la-performance-insep
+    - commission-nationale-de-linformatique-et-des-libertes-cnil
+    - service-de-sante-des-armees

@@ -132,6 +132,13 @@ fictive character carried by at least two scenarios: every other sheet keeps
 its directory but gets no page, and the scenario citing it shows its name in
 plain text. The contract is
 [schemas/personnage.schema.json](schemas/personnage.schema.json).
+Each documented organisation or cited place lives in `entites/<slug>/fiche.yaml`,
+with an optional `notice.md`; a fiche cites it by slug in `entites.organisations`
+or `entites.lieux`. The corresponding `*_libres` lists are reserved for an entity
+unique to one scenario, and a recurring plain name must become an entity sheet.
+The generator publishes every entity sheet as `entites/<slug>.html` and in
+`entites.html`.
+The contract is [schemas/entite.schema.json](schemas/entite.schema.json).
 
 Motifs live in `motifs.yaml` and stay semantic tags. Editorial paths live in
 `parcours/<id>/fiche.yaml`: a `cycle` orders its members with hierarchical

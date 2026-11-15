@@ -12,10 +12,10 @@ entites:
     - Rupert Murdoch
     - Mark Zuckerberg
   organisations:
-    - Myspace
-    - News Corporation
-    - Facebook
-    - Google
+    - myspace
+    - news-corporation
+    - facebook
+    - google
 source_idee:
   type: originale
   auteur: moi

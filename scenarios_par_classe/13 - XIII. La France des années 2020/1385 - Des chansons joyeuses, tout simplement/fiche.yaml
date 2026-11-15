@@ -66,7 +66,7 @@ entites:
   personnages:
     - patrick-sebastien
   organisations:
-    - Live Nation
+    - live-nation
 publication:
   format: premisse
   statut: a_developper

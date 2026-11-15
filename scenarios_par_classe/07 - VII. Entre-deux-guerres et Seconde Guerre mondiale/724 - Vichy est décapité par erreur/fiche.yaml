@@ -100,13 +100,13 @@ entites:
   - Lucien Romier
   - Eugène Bridoux
   organisations:
-  - Milice française
-  - Organisation de résistance de l’armée
-  - Comité français de libération nationale
-  - Conseil national de la Résistance
-  - Forces françaises de l’intérieur
-  - Francs-tireurs et partisans
-  - Gouvernement provisoire de la République française
-  - Royal Air Force
-  - SS et police allemande en France
-  - Wehrmacht
+    - milice-francaise
+    - organisation-de-resistance-de-larmee
+    - comite-francais-de-liberation-nationale
+    - conseil-national-de-la-resistance
+    - forces-francaises-de-linterieur
+    - francs-tireurs-et-partisans
+    - gouvernement-provisoire-de-la-republique-francaise
+    - royal-air-force
+    - ss-et-police-allemande-en-france
+    - wehrmacht

@@ -90,14 +90,14 @@ entites:
   - Fritz Baade
   - Marie-Elisabeth Lüders
   organisations:
-  - AEG
-  - Parti démocrate allemand (DDP)
-  - Zentrum
-  - Parti social-démocrate d’Allemagne (SPD)
-  - Parti populaire allemand (DVP)
-  - Parti populaire bavarois (BVP)
-  - Reichsbank
-  - Reichswehr
-  - Organisation Consul
-  - Parti national-socialiste des travailleurs allemands (NSDAP)
-  - Société des Nations
+    - aeg
+    - parti-democrate-allemand-ddp
+    - zentrum
+    - parti-social-democrate-dallemagne-spd
+    - parti-populaire-allemand-dvp
+    - parti-populaire-bavarois-bvp
+    - reichsbank
+    - reichswehr
+    - organisation-consul
+    - parti-national-socialiste-des-travailleurs-allemands-nsdap
+    - societe-des-nations

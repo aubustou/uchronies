@@ -76,12 +76,12 @@ entites:
   - Marc Delmas de La Faye
   - Maëlle Chazal
   organisations:
-  - Asterion Orbital
-  - Praxème Defence Systems
-  - Pelagos Transit
-  - Bastion Compute
-  - Méridien Robotique
-  - Chambre de continuité
-  - Commission des tiers
-  - Autorité interétatique d’agrément
-  - Union africaine
+    - asterion-orbital
+    - praxeme-defence-systems
+    - pelagos-transit
+    - bastion-compute
+    - meridien-robotique
+    - chambre-de-continuite
+    - commission-des-tiers
+    - autorite-interetatique-dagrement
+    - union-africaine

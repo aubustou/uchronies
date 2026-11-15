@@ -91,10 +91,10 @@ entites:
   - Friedrich Ahrens
   - Marcel Rousset
   organisations:
-  - Marine nationale
-  - Armée de l’air
-  - Compagnie générale de télégraphie sans fil
-  - Mission de détection et d’alerte (fictive)
-  - France libre
-  - Comité français de libération nationale
-  - Centre interarmées d’essais et de formation à la détection (fictif)
+    - marine-nationale
+    - armee-de-lair
+    - compagnie-generale-de-telegraphie-sans-fil
+    - mission-de-detection-et-dalerte-fictive
+    - france-libre
+    - comite-francais-de-liberation-nationale
+    - centre-interarmees-dessais-et-de-formation-a-la-detection-fictif

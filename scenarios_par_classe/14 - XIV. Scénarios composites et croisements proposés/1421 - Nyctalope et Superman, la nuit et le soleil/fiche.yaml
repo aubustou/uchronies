@@ -54,9 +54,9 @@ entites:
   - superman
   personnages_libres: []
   organisations:
-  - Gouvernement général de France
-  - Service des études spéciales
-  - Projet Héliotrope
+    - gouvernement-general-de-france
+    - service-des-etudes-speciales
+    - projet-heliotrope
 relations:
   variantes:
   - le-gouvernement-general-de-france

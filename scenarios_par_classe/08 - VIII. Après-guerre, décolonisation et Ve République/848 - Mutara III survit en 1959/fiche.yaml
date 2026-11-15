@@ -73,8 +73,8 @@ entites:
   - leonard-habimana
   personnages_libres: []
   organisations:
-  - Union nationale rwandaise (UNAR)
-  - Parmehutu
-  - Association pour la promotion sociale de la masse (APROSOMA)
-  - Tutelle belge du Ruanda-Urundi
-  - Organisation des Nations unies
+    - union-nationale-rwandaise-unar
+    - parmehutu
+    - association-pour-la-promotion-sociale-de-la-masse-aprosoma
+    - tutelle-belge-du-ruanda-urundi
+    - organisation-des-nations-unies

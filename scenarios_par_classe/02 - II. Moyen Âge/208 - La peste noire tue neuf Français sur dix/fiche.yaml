@@ -94,8 +94,8 @@ entites:
   - Raimon Fabre
   - Colart
   organisations:
-  - Serment de la Grange
-  - Conseil des portes de Rouen
-  - Pacte des passages
-  - Couronne de France
-  - Couronne d’Angleterre
+    - serment-de-la-grange
+    - conseil-des-portes-de-rouen
+    - pacte-des-passages
+    - couronne-de-france
+    - couronne-dangleterre

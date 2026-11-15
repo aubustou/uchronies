@@ -86,6 +86,6 @@ entites:
   - Abdul Ghaffar Khan
   - V. Subbiah
   organisations:
-  - Congrès national indien
-  - Ligue musulmane
-  - Cabinet Mission
+    - congres-national-indien
+    - ligue-musulmane
+    - cabinet-mission

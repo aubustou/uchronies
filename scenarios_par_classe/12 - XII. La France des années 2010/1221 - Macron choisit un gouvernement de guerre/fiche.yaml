@@ -41,14 +41,14 @@ entites:
   - Richard Ferrand
   - Jean-Claude Mailly
   organisations:
-  - Haute Autorité pour la transparence de la vie publique
-  - Assemblée nationale
-  - Sénat
-  - CFDT
-  - CGT
-  - Force ouvrière
-  - Medef
-  - Unédic
+    - haute-autorite-pour-la-transparence-de-la-vie-publique
+    - assemblee-nationale
+    - senat
+    - cfdt
+    - cgt
+    - force-ouvriere
+    - medef
+    - unedic
 source_idee:
   type: originale
   auteur: moi

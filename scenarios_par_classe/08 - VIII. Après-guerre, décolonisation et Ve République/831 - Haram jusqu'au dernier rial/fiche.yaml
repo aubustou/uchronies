@@ -429,8 +429,8 @@ entites:
     - Rouhollah Khomeini
     - Akbar Hachemi Rafsandjani
   organisations:
-    - Corps des Gardiens de la révolution islamique
-    - Khatam al-Anbiya
+    - corps-des-gardiens-de-la-revolution-islamique
+    - khatam-al-anbiya
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -88,8 +88,8 @@ entites:
   personnages_libres:
   - Léon Delmas
   organisations:
-  - Service civil de constatation de l’Étoile
-  - Mandataires
-  - Fiduciaires
-  - Contradicteurs
-  - Front de libération nationale
+    - service-civil-de-constatation-de-letoile
+    - mandataires
+    - fiduciaires
+    - contradicteurs
+    - front-de-liberation-nationale

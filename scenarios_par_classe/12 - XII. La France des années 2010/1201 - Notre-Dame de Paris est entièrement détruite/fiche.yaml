@@ -28,10 +28,10 @@ entites:
   personnages:
   - emmanuel-macron
   organisations:
-  - Ministère de la Culture
-  - Ville de Paris
-  - Diocèse de Paris
-  - Établissement public de reconstruction de Notre-Dame
+    - ministere-de-la-culture
+    - ville-de-paris
+    - diocese-de-paris
+    - etablissement-public-de-reconstruction-de-notre-dame
 precision_date: jour
 lieux_divergence:
 - nom: Cathédrale Notre-Dame de Paris, France

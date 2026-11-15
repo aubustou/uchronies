@@ -78,11 +78,11 @@ entites:
   - yusuf-davids
   personnages_libres: []
   organisations:
-  - African Political Organisation
-  - South African Native National Congress / Congrès national africain
-  - Natal Indian Congress
-  - Parti uni
-  - Parti national
+    - african-political-organisation
+    - south-african-native-national-congress-congres-national-africain
+    - natal-indian-congress
+    - parti-uni
+    - parti-national
 jaquette:
   fichier: jaquette.png
   credit: Illustration originale générée avec l’outil imagegen d’OpenAI.

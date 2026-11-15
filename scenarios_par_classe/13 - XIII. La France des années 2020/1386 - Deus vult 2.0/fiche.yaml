@@ -13,9 +13,9 @@ entites:
   personnages:
     - leon-xiv
   organisations:
-    - Saint-Siège
-    - Église catholique
-    - Silicon Valley
+    - saint-siege
+    - eglise-catholique
+    - silicon-valley
 source_idee:
   type: originale
   auteur: moi

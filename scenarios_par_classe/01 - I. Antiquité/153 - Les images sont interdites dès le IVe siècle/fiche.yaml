@@ -68,7 +68,7 @@ entites:
   - Nicolas Bellange
   - Claude Le Hongre
   organisations:
-  - Concile de Constantinople
-  - Église de Rome
-  - Maison de Senlis
-  - Communautés réformées françaises
+    - concile-de-constantinople
+    - eglise-de-rome
+    - maison-de-senlis
+    - communautes-reformees-francaises

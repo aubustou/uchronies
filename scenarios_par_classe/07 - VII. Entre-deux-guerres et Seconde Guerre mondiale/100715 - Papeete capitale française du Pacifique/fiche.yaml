@@ -74,7 +74,7 @@ entites:
   - Frédéric Chastenet de Géry
   - Félix Broche
   organisations:
-  - France libre
-  - Commissariat de liaison française du Pacifique
-  - Bataillon du Pacifique
-  - Centre d’expérimentation du Pacifique
+    - france-libre
+    - commissariat-de-liaison-francaise-du-pacifique
+    - bataillon-du-pacifique
+    - centre-dexperimentation-du-pacifique

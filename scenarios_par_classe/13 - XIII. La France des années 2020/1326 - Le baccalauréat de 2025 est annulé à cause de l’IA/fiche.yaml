@@ -76,6 +76,6 @@ entites:
   - Anaïs Roussel
   - Nora Bensaïd
   organisations:
-  - Ministère de l’Éducation nationale
-  - Les Cahiers communs
-  - Seconde Voix
+    - ministere-de-leducation-nationale
+    - les-cahiers-communs
+    - seconde-voix

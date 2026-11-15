@@ -84,9 +84,9 @@ entites:
   - Salomé Brucker
   - Friedrich Eberle
   organisations:
-  - Parlement de Paris
-  - Académie française
-  - Office des usages linguistiques
+    - parlement-de-paris
+    - academie-francaise
+    - office-des-usages-linguistiques
 notes_conception: La contagion, ses enquêtes, ses règlements et ses institutions spécialisées sont fictifs.
   Les dates des personnages historiques renvoient à leur biographie réelle. Les personnages de métier
   sont inventés ; aucune date de naissance ou de mort non établie par le récit ne leur est attribuée.

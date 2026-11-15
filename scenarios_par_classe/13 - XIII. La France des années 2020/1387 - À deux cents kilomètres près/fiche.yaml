@@ -22,8 +22,8 @@ entites:
     - Sergueï Choïgou
     - Valéri Guerassimov
   organisations:
-    - Groupe Wagner
-    - Garde nationale russe
+    - groupe-wagner
+    - garde-nationale-russe
 source_idee:
   type: originale
   auteur: moi

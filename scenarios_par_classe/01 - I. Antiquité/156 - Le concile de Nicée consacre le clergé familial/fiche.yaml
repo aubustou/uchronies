@@ -28,9 +28,9 @@ entites:
   - Huguette
   - Renée Houdebine
   organisations:
-  - Concile de Nicée
-  - Dames des secours
-  - Monarchie française
+    - concile-de-nicee
+    - dames-des-secours
+    - monarchie-francaise
 precision_date: annee
 source_idee:
   type: originale

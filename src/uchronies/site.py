@@ -27,6 +27,7 @@ SOURCE_DIR = Path.cwd() / "scenarios_par_classe"
 SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
 SOURCES_FILENAME = "sources.md"
 PERSONNAGES_DIRNAME = "personnages"
+ENTITES_DIRNAME = "entites"
 PARCOURS_DIRNAME = "parcours"
 NOTICE_FILENAME = "notice.md"
 URL_DEPOT = "https://gitlab.com/aubustou-group/uchronies"
@@ -88,6 +89,16 @@ LIBELLES_TONALITE = {
     "satirique": "satirique",
     "tragique": "tragique",
     "epique": "épique",
+}
+LIBELLES_TYPE_ENTITE = {
+    "organisation": "Organisation",
+    "institution": "Institution",
+    "entreprise": "Entreprise",
+    "mouvement": "Mouvement",
+    "groupe": "Groupe",
+    "etat": "État",
+    "media": "Média",
+    "lieu": "Lieu",
 }
 PERIODES = (
     ("avant1500", "Avant 1500"),
@@ -281,6 +292,31 @@ class Personnage:
         return self.nom_de_tri or self.nom
 
 
+@dataclass(frozen=True)
+class Entite:
+    """Organisation ou institution documentée du corpus, citée par son slug."""
+
+    slug: str
+    nom: str
+    type_entite: str
+    alias: tuple[str, ...] = ()
+    nom_de_tri: str | None = None
+    qualite: str | None = None
+    wikipedia: str | None = None
+    wikidata: str | None = None
+    notice: str | None = None
+
+    @property
+    def libelles(self) -> tuple[str, ...]:
+        """Tous les libellés qui désignent l'entité, dont la recherche se sert."""
+        return (self.nom, *self.alias)
+
+    @property
+    def cle_de_tri(self) -> str:
+        """Le libellé sous lequel l'index range l'entité."""
+        return self.nom_de_tri or self.nom
+
+
 @dataclass
 class Uchronie:
     identifiant: str
@@ -298,8 +334,12 @@ class Uchronie:
     premisse_complete: str | None
     notes_conception: str | None
     lieux_divergence: list[LieuDivergence]
+    lieux_cites: list[Entite]
+    lieux_libres: list[str]
     personnages: list[Personnage]
     personnages_libres: list[str]
+    organisations: list[Entite]
+    organisations_libres: list[str]
     scenarios: list[ScenarioDeveloppe]
     sources: str | None
     jaquette: Path | None
@@ -869,6 +909,68 @@ def charge_personnages(source: Path) -> dict[str, Personnage]:
     return personnages
 
 
+def lit_entite(chemin: Path) -> Entite:
+    """Lit et valide la fiche d'une organisation ou institution."""
+    try:
+        metadata = yaml.safe_load(chemin.read_text(encoding="utf-8"))
+    except yaml.YAMLError as erreur:
+        raise ValueError(f"{chemin}: YAML invalide.") from erreur
+    validateur = jsonschema.Draft202012Validator(charge_schema(chemin, "entite.schema.json"))
+    erreurs = list(validateur.iter_errors(metadata))
+    if erreurs:
+        raise ValueError(f"{chemin}:\n" + "\n".join(message_erreur_schema(erreur) for erreur in erreurs))
+    slug = str(metadata["slug"])
+    if slug != chemin.parent.name:
+        raise ValueError(f"{chemin}: le slug {slug!r} ne correspond pas au dossier {chemin.parent.name!r}.")
+    liens = metadata.get("liens") or {}
+    notice = chemin.parent / NOTICE_FILENAME
+    return Entite(
+        slug=slug,
+        nom=str(metadata["nom"]),
+        type_entite=str(metadata["type"]),
+        alias=tuple(str(alias) for alias in metadata.get("alias", [])),
+        nom_de_tri=texte_optionnel(metadata, "nom_de_tri"),
+        qualite=texte_optionnel(metadata, "qualite"),
+        wikipedia=texte_optionnel(liens, "wikipedia"),
+        wikidata=texte_optionnel(liens, "wikidata"),
+        notice=notice.read_text(encoding="utf-8") if notice.is_file() else None,
+    )
+
+
+def charge_entites(source: Path) -> dict[str, Entite]:
+    """Charge les fiches d'entités du corpus, indexées par leur slug."""
+    dossier = source.parent / ENTITES_DIRNAME
+    if not dossier.is_dir():
+        return {}
+    entites: dict[str, Entite] = {}
+    libelles: dict[str, str] = {}
+    articles: dict[str, str] = {}
+    erreurs: list[str] = []
+    for chemin in sorted(dossier.glob("*/fiche.yaml")):
+        try:
+            entite = lit_entite(chemin)
+        except ValueError as erreur:
+            erreurs.append(str(erreur))
+            continue
+        entites[entite.slug] = entite
+        for libelle in entite.libelles:
+            if libelle in libelles:
+                erreurs.append(f"{chemin}: le libellé {libelle!r} désigne déjà {libelles[libelle]}.")
+                continue
+            libelles[libelle] = entite.slug
+        if entite.wikipedia:
+            if entite.wikipedia in articles:
+                erreurs.append(
+                    f"{chemin}: {articles[entite.wikipedia]} renvoie déjà à {entite.wikipedia} ; "
+                    "fusionnez les deux fiches et gardez l'autre libellé en alias."
+                )
+            else:
+                articles[entite.wikipedia] = entite.slug
+    if erreurs:
+        raise ValueError("\n".join(erreurs))
+    return entites
+
+
 def verifie_motifs(uchronies: list[Uchronie], motifs: dict[str, Motif]) -> None:
     """Refuse les motifs structurants inconnus."""
     erreurs = [
@@ -921,6 +1023,44 @@ def verifie_personnages(uchronies: list[Uchronie], personnages: dict[str, Person
         )
 
 
+def erreurs_entites_libres(citations: dict[str, list[str]], entites: dict[str, Entite], champ: str) -> list[str]:
+    """Refuse le texte libre qui double une fiche d'entité ou revient dans plusieurs récits."""
+    par_libelle = {libelle: entite for entite in entites.values() for libelle in entite.libelles}
+    erreurs: list[str] = []
+    for libelle, origines in sorted(citations.items()):
+        connue = par_libelle.get(libelle)
+        if connue is not None:
+            erreurs.append(
+                f"{origines[0]}: entites.{champ} reprend une entité documentée : "
+                f"{libelle} doit être cité par son slug {connue.slug}."
+            )
+        elif len(origines) > 1:
+            erreurs.append(
+                f"entites.{champ}: {libelle} revient dans {len(origines)} scénarios "
+                f"({', '.join(origines)}) et doit devenir une fiche d'entité."
+            )
+    return erreurs
+
+
+def verifie_entites(uchronies: list[Uchronie], entites: dict[str, Entite]) -> None:
+    """Refuse les organisations libres récurrentes et signale les fiches d'entité inutilisées."""
+    citations_organisations: dict[str, list[str]] = {}
+    citations_lieux: dict[str, list[str]] = {}
+    for uchronie in uchronies:
+        for libelle in uchronie.organisations_libres:
+            citations_organisations.setdefault(libelle, []).append(uchronie.slug_editorial)
+        for libelle in uchronie.lieux_libres:
+            citations_lieux.setdefault(libelle, []).append(uchronie.slug_editorial)
+    erreurs = erreurs_entites_libres(citations_organisations, entites, "organisations_libres")
+    erreurs += erreurs_entites_libres(citations_lieux, entites, "lieux_libres")
+    if erreurs:
+        raise ValueError("\n".join(erreurs))
+    cites = {entite.slug for uchronie in uchronies for entite in [*uchronie.organisations, *uchronie.lieux_cites]}
+    orphelins = sorted(set(entites) - cites)
+    if orphelins:
+        print(f"Remarque : {len(orphelins)} fiche(s) d'entité citée(s) par aucun scénario : {', '.join(orphelins)}.")
+
+
 def verifie_parcours_references(slugs: set[str], parcours: dict[str, Parcours]) -> None:
     """Refuse les parcours qui pointent vers une fiche ou une couverture absente."""
     erreurs: list[str] = [
@@ -962,14 +1102,41 @@ def resout_personnages(
     return resolus
 
 
+def resout_organisations(
+    entites: dict[str, object], organisations: dict[str, Entite], fiche_path: Path
+) -> list[Entite]:
+    """Remplace les slugs cités par les fiches d'entités correspondantes."""
+    resolues: list[Entite] = []
+    for slug in liste_de_textes(entites, "organisations"):
+        organisation = organisations.get(slug)
+        if organisation is None:
+            raise ValueError(f"{fiche_path}: entites.organisations cible une entité inconnue : {slug}.")
+        resolues.append(organisation)
+    return resolues
+
+
+def resout_lieux(entites: dict[str, object], lieux: dict[str, Entite], fiche_path: Path) -> list[Entite]:
+    """Remplace les slugs de lieux cités par leurs fiches d'entités."""
+    resolus: list[Entite] = []
+    for slug in liste_de_textes(entites, "lieux"):
+        lieu = lieux.get(slug)
+        if lieu is None:
+            raise ValueError(f"{fiche_path}: entites.lieux cible une entité inconnue : {slug}.")
+        resolus.append(lieu)
+    return resolus
+
+
 def charge_uchronie(
     fiche_path: Path,
     jaquettes_defaut_dir: Path,
     personnages: dict[str, Personnage] | None = None,
+    organisations: dict[str, Entite] | None = None,
 ) -> Uchronie:
     """Construit une uchronie à partir d'une fiche déjà validée."""
     if personnages is None:
         personnages = charge_personnages(fiche_path.parents[2])
+    if organisations is None:
+        organisations = charge_entites(fiche_path.parents[2])
     metadata = lit_fiche(fiche_path.parent)
     verifie_fiche(metadata, fiche_path)
     classe_dossier = fiche_path.parent.parent
@@ -1004,8 +1171,12 @@ def charge_uchronie(
         if "notes_conception" in metadata
         else None,
         lieux_divergence=lit_lieux_divergence(metadata, fiche_path),
+        lieux_cites=resout_lieux(entites, organisations, fiche_path),
+        lieux_libres=liste_de_textes(entites, "lieux_libres"),
         personnages=resout_personnages(entites, personnages, fiche_path),
         personnages_libres=liste_de_textes(entites, "personnages_libres"),
+        organisations=resout_organisations(entites, organisations, fiche_path),
+        organisations_libres=liste_de_textes(entites, "organisations_libres"),
         scenarios=trouve_scenarios(fiche_path.parent),
         sources=(fiche_path.parent / SOURCES_FILENAME).read_text(encoding="utf-8")
         if (fiche_path.parent / SOURCES_FILENAME).is_file()
@@ -1045,8 +1216,9 @@ def charge_uchronies(source: Path = SOURCE_DIR) -> list[Uchronie]:
     dates_git = dates_publication_git(source)
     dates_ajout = dates_ajout_git(source)
     personnages = charge_personnages(source)
+    organisations = charge_entites(source)
     uchronies = [
-        charge_uchronie(fiche_path, jaquettes_defaut_dir, personnages)
+        charge_uchronie(fiche_path, jaquettes_defaut_dir, personnages, organisations)
         for fiche_path in sorted(source.glob("*/*/fiche.yaml"))
     ]
     for uchronie in uchronies:
@@ -1394,6 +1566,16 @@ def noms_personnages(uchronie: Uchronie) -> list[str]:
     return [personnage.nom for personnage in uchronie.personnages] + list(uchronie.personnages_libres)
 
 
+def noms_organisations(uchronie: Uchronie) -> list[str]:
+    """Les libellés affichés pour les organisations documentées ou libres d'une fiche."""
+    return [organisation.nom for organisation in uchronie.organisations] + list(uchronie.organisations_libres)
+
+
+def noms_lieux_cites(uchronie: Uchronie) -> list[str]:
+    """Les libellés affichés pour les lieux documentés ou libres d'une fiche."""
+    return [lieu.nom for lieu in uchronie.lieux_cites] + list(uchronie.lieux_libres)
+
+
 def libelles_personnages(uchronie: Uchronie) -> list[str]:
     """Les libellés sur lesquels la recherche d'une fiche porte, alias compris."""
     alias = [alias for personnage in uchronie.personnages for alias in personnage.alias]
@@ -1500,6 +1682,7 @@ def navigation_html(prefixe: str, active: str) -> str:
         ("catalogue", f"{prefixe}index.html#catalogue", "Catalogue"),
         ("parcours", f"{prefixe}index.html#parcours", "Parcours"),
         ("personnages", f"{prefixe}personnages.html", "Personnages"),
+        ("entites", f"{prefixe}entites.html", "Entités"),
         ("atelier", f"{prefixe}atelier.html", "Atelier"),
     ]
     courant = ' aria-current="page"'
@@ -1772,9 +1955,11 @@ class Rendu:
         visuels_motifs: dict[str, JaquettePubliee],
         prefixe: str = "",
         personnages: dict[str, Personnage] | None = None,
+        entites: dict[str, Entite] | None = None,
         intros_jaquette: dict[str, JaquettePubliee] | None = None,
         portraits: dict[str, JaquettePubliee] | None = None,
         personnages_publies: set[str] | None = None,
+        entites_publiees: set[str] | None = None,
     ) -> None:
         self.jaquettes = jaquettes
         self.motifs = motifs
@@ -1783,9 +1968,11 @@ class Rendu:
         self.visuels_motifs = visuels_motifs
         self.prefixe = prefixe
         self.personnages = personnages or {}
+        self.entites = entites or {}
         self.intros_jaquette = intros_jaquette or {}
         self.portraits = portraits or {}
         self.personnages_publies = personnages_publies
+        self.entites_publiees = entites_publiees
 
     def libelle_motif(self, motif: str) -> str:
         return libelle_motif(motif, self.motifs)
@@ -1840,6 +2027,9 @@ class Rendu:
     def lien_personnage(self, personnage: Personnage) -> str:
         return f"{self.prefixe}{PERSONNAGES_DIRNAME}/{personnage.slug}.html"
 
+    def lien_entite(self, entite: Entite) -> str:
+        return f"{self.prefixe}{ENTITES_DIRNAME}/{entite.slug}.html"
+
     def est_publie(self, personnage: Personnage) -> bool:
         """Dit si le personnage reçoit une page : seul le catalogue en obtient une."""
         return self.personnages_publies is None or personnage.slug in self.personnages_publies
@@ -1853,6 +2043,16 @@ class Rendu:
         if not self.est_publie(personnage):
             return html.escape(personnage.nom)
         return f'<a class="personnage-lien" href="{self.lien_personnage(personnage)}">{html.escape(personnage.nom)}</a>'
+
+    def est_entite_publiee(self, entite: Entite) -> bool:
+        """Dit si l'entité reçoit une page dans l'index documentaire."""
+        return self.entites_publiees is None or entite.slug in self.entites_publiees
+
+    def entite_html(self, entite: Entite) -> str:
+        """Rend une entité, liée à sa page lorsque le site la publie."""
+        if not self.est_entite_publiee(entite):
+            return html.escape(entite.nom)
+        return f'<a class="entite-lien" href="{self.lien_entite(entite)}">{html.escape(entite.nom)}</a>'
 
     def badge_niveau(self, uchronie: Uchronie) -> str:
         return f'<span class="badge badge-{uchronie.niveau}">{LIBELLES_NIVEAU.get(uchronie.niveau, uchronie.niveau)}</span>'
@@ -2296,6 +2496,14 @@ def faits_html(rendu: Rendu, uchronie: Uchronie) -> str:
         cites = [rendu.personnage_html(personnage) for personnage in uchronie.personnages]
         cites += [html.escape(libelle) for libelle in uchronie.personnages_libres]
         faits.append(f'<span class="fait"><span class="fait-cle">Personnages</span> {" · ".join(cites)}</span>')
+    if uchronie.organisations or uchronie.organisations_libres:
+        cites = [rendu.entite_html(organisation) for organisation in uchronie.organisations]
+        cites += [html.escape(libelle) for libelle in uchronie.organisations_libres]
+        faits.append(f'<span class="fait"><span class="fait-cle">Organisations</span> {" · ".join(cites)}</span>')
+    if uchronie.lieux_cites or uchronie.lieux_libres:
+        cites = [rendu.entite_html(lieu) for lieu in uchronie.lieux_cites]
+        cites += [html.escape(libelle) for libelle in uchronie.lieux_libres]
+        faits.append(f'<span class="fait"><span class="fait-cle">Lieux cités</span> {" · ".join(cites)}</span>')
     if uchronie.echelle:
         faits.append(
             '<span class="fait"><span class="fait-cle">Échelle</span> '
@@ -2388,6 +2596,10 @@ def entete_prompt(uchronie: Uchronie) -> str:
         lignes.append("Lieux : " + " · ".join(lieu.nom for lieu in uchronie.lieux_divergence))
     if uchronie.personnages or uchronie.personnages_libres:
         lignes.append("Personnages : " + " · ".join(noms_personnages(uchronie)))
+    if uchronie.organisations or uchronie.organisations_libres:
+        lignes.append("Organisations : " + " · ".join(noms_organisations(uchronie)))
+    if uchronie.lieux_cites or uchronie.lieux_libres:
+        lignes.append("Lieux cités : " + " · ".join(noms_lieux_cites(uchronie)))
     return "\n".join(lignes)
 
 
@@ -2401,6 +2613,14 @@ def consignes_personnages_fictifs() -> str:
 - Respecte la géographie et les générations : migrations, concentrations locales, prénoms, patronymes, études, métiers, nombre d'enfants et rapports hiérarchiques doivent correspondre autant que possible au lieu, à l'année de naissance et au milieu. Une concentration inhabituelle comme une absence notable doit être justifiée par le récit.
 - Choisis les noms à partir de l'année de naissance, de la région, de l'origine familiale éventuelle, de la classe sociale, de la génération migratoire et du contexte linguistique ou religieux pertinent. Évite les automatismes et les répétitions : ni une succession de Claire, Anne, Marie, Isabelle ou Catherine, ni des personnages maghrébins systématiquement nommés Karim, Samir, Bensaïd, Benali, Haddad ou Mansour. Évite aussi les patronymes français passe-partout répétés sans raison, tels que Martin, Dupont ou Durand.
 - Ne modifie jamais un personnage historique pour ajuster une distribution. Quand un groupe doit être corrigé, conserve si possible le personnage atypique qui fonctionne et corrige plutôt les autres membres ou explicite sa place dans le monde alternatif."""
+
+
+def consignes_entites() -> str:
+    """Règles communes de création des fiches d'organisations et institutions."""
+    return """Entités documentées
+- Cite chaque organisation, institution, entreprise, mouvement, groupe, État ou média décisif dans `entites.organisations`, et chaque lieu cité dans `entites.lieux`, par le slug d'un dossier `entites/<slug>/`.
+- Crée ou réemploie cette fiche avec `schema_version: 1`, `slug`, `nom` et `type`. Ajoute les variantes de nom en `alias`, une `qualite` brève si elle éclaire le rôle de l'entité, et ses liens Wikipédia ou Wikidata lorsqu'ils sont sûrs.
+- Une entité locale, inventée ou de passage peut rester dans `entites.organisations_libres` ou `entites.lieux_libres` sous son nom affiché, mais dès qu'elle revient dans un second scénario elle doit obtenir sa propre fiche. Ne laisse jamais en texte libre le `nom` ou l'`alias` d'une entité documentée."""
 
 
 def prompt_scenario(uchronie: Uchronie, premisse: str) -> str:
@@ -2446,6 +2666,8 @@ Le corpus suit un plan constant, du plus ancien scénario au plus récent. Respe
 
 {consignes_personnages_fictifs()}
 
+{consignes_entites()}
+
 Markdown accepté
 Le rendu du site ne comprend que : les titres `#`, `##` et `###`, les paragraphes, les listes commençant par un tiret ou une astérisque, les citations introduites par un chevron, les séparateurs faits de trois tirets, le gras, l'italique, les liens HTTP(S) et les blocs de code délimités par trois accents graves. Pas de tableaux, pas de `####`, pas de HTML. Et seuls les `#` placés après le titre initial, ainsi que les `##` qui les précèdent, alimentent le sommaire de la page : les chapitres doivent donc être des `#`, jamais des `##`.
 
@@ -2478,7 +2700,7 @@ def prompt_fiche(uchronie: Uchronie, premisse: str) -> str:
 Prémisse de départ
 {premisse}
 
-1. Lis `README.md`, `schemas/fiche.schema.json`, `schemas/personnage.schema.json`, `motifs.yaml`, le dossier `parcours/`, le dossier `personnages/`, le `fiche.yaml` existant et le scénario du dossier. Mets la fiche au schéma YAML v2 ; n'ajoute aucun champ hors schéma.
+1. Lis `README.md`, `schemas/fiche.schema.json`, `schemas/personnage.schema.json`, `schemas/entite.schema.json`, `motifs.yaml`, le dossier `parcours/`, les dossiers `personnages/` et `entites/`, le `fiche.yaml` existant et le scénario du dossier. Mets la fiche au schéma YAML v2 ; n'ajoute aucun champ hors schéma.
 2. Renseigne tous les champs de premier niveau requis : `schema_version: 2`, `numero`, `slug`, `titre`, `resume`, `date_divergence`, `precision_date`, `source_idee`, `publication`, `classement` et `relations`. Reprends le numéro et le slug existants ; n'en invente pas. Les deux listes `relations.variantes` et `relations.scenarios_apparentes` sont toujours présentes, même vides.
 3. Respecte les vocabulaires fermés du schéma : `source_idee.type` et son `support`, `publication.format`, `publication.statut`, `publication.niveau_editorial`, puis `classement.plausibilite`, `classement.echelle`, `classement.dominantes` et `classement.tonalites`. Si aucune autre origine n'est connue, `source_idee` vaut `type: originale` avec `auteur: moi`.
 4. Le `resume` et la `premisse_complete` doivent décrire le scénario réellement écrit, et non l'intention de départ. Relis le texte avant de les rédiger. Le résumé reste bref et précis : la divergence, puis sa conséquence principale.
@@ -2511,13 +2733,15 @@ Prémisse de départ
 
 {consignes_personnages_fictifs()}
 
+{consignes_entites()}
+
 État éditorial actuel
 - `publication.format` : `{uchronie.format_editorial}`
 - `publication.statut` : `{uchronie.statut}`
 - `publication.niveau_editorial` : `{uchronie.niveau}`
 {diagnostic}
 Méthode de reprise
-1. Lis d'abord `README.md`, `schemas/fiche.schema.json`, `schemas/personnage.schema.json`, `motifs.yaml`, le dossier `parcours/`, le dossier `personnages/`, le `fiche.yaml`, tous les textes du scénario — `scenario.md`, les noms historiques pris en charge et les variantes `scenario-<n>.md` — ainsi que `sources.md` s'il existe. Lis aussi quelques scénarios publiés comparables de la même période ou de la même échelle : ils servent de niveau d'exigence, pas de texte à imiter ou à recopier.
+1. Lis d'abord `README.md`, `schemas/fiche.schema.json`, `schemas/personnage.schema.json`, `schemas/entite.schema.json`, `motifs.yaml`, le dossier `parcours/`, les dossiers `personnages/` et `entites/`, le `fiche.yaml`, tous les textes du scénario — `scenario.md`, les noms historiques pris en charge et les variantes `scenario-<n>.md` — ainsi que `sources.md` s'il existe. Lis aussi quelques scénarios publiés comparables de la même période ou de la même échelle : ils servent de niveau d'exigence, pas de texte à imiter ou à recopier.
 2. Établis un diagnostic de travail avant de réécrire : promesse de la prémisse, point de divergence réel et daté, maillons causaux manquants, passages génériques, anachronismes, effets sans coût, personnages ou institutions sans rôle, fins qui n'arrêtent pas réellement le monde décrit. Traite en priorité le diagnostic déjà présent dans la fiche, sans t'y limiter.
 3. Vérifie les faits qui conditionnent la branche alternative. Ne forge ni citation, ni chiffre, ni loi, ni source. Lorsqu'une donnée reste incertaine, reformule prudemment ou signale l'incertitude dans `sources.md` plutôt que d'inventer une précision.
 4. Audite les personnages fictifs et les collectifs avant de les réécrire : composition globale, noms répétés ou génériques, cohérence avec l'époque, le lieu, la profession et l'institution. Préserve les personnages historiques et les exceptions individuelles qui fonctionnent ; corrige le groupe, le nom ou l'explication diégétique lorsque c'est nécessaire.
@@ -2888,6 +3112,112 @@ def page_index_personnages(
 </section>"""
 
 
+def apparitions_par_entite(uchronies: list[Uchronie]) -> dict[str, list[Uchronie]]:
+    """Regroupe les scénarios de chaque entité, du plus ancien au plus récent."""
+    apparitions: dict[str, list[Uchronie]] = {}
+    for uchronie in sorted(uchronies, key=lambda item: (item.annee_divergence, item.identifiant)):
+        for entite in [*uchronie.organisations, *uchronie.lieux_cites]:
+            apparitions.setdefault(entite.slug, []).append(uchronie)
+    return apparitions
+
+
+def libelle_type_entite(entite: Entite) -> str:
+    """Rend le type éditorial d'une entité."""
+    return LIBELLES_TYPE_ENTITE.get(entite.type_entite, entite.type_entite)
+
+
+def liens_entite_html(entite: Entite) -> str:
+    """Rend les puces de liens externes d'une entité."""
+    liens = []
+    if entite.wikipedia:
+        liens.append((entite.wikipedia, "Wikipédia"))
+    if entite.wikidata:
+        liens.append((f"https://www.wikidata.org/wiki/{entite.wikidata}", "Wikidata"))
+    if not liens:
+        return ""
+    puces = "".join(
+        f'<a class="puce" href="{html.escape(url, quote=True)}" rel="noopener noreferrer" target="_blank">{libelle}</a>'
+        for url, libelle in liens
+    )
+    return f'<div class="puces">{puces}</div>'
+
+
+def page_entite(rendu: Rendu, entite: Entite, apparitions: dict[str, list[Uchronie]]) -> str:
+    """Assemble la page d'une entité : identité, notice et scénarios associés."""
+    faits = [f'<span class="fait"><span class="fait-cle">Type</span> {libelle_type_entite(entite)}</span>']
+    if entite.alias:
+        alias = " · ".join(html.escape(alias) for alias in entite.alias)
+        faits.append(f'<span class="fait"><span class="fait-cle">Aussi appelée</span> {alias}</span>')
+    qualite = f'<p class="resume">{html.escape(entite.qualite)}</p>' if entite.qualite else ""
+    notice = (
+        f'<div class="texte"><section class="notice">{rend_markdown(entite.notice, decalage=1)[0]}</section></div>'
+        if entite.notice
+        else ""
+    )
+    siennes = apparitions.get(entite.slug, [])
+    cartes = "".join(rendu.carte(uchronie) for uchronie in siennes)
+    return f"""<article class="entite-page">
+<p class="fil"><a href="../index.html">Accueil</a> · <a href="../entites.html">Entités</a> · <span>Entité</span></p>
+<div>
+<p class="meta">{libelle_type_entite(entite)}</p>
+<h1>{html.escape(entite.nom)}</h1>
+{qualite}
+<div class="faits">{"".join(faits)}</div>
+{liens_entite_html(entite)}
+</div>
+{notice}
+<section class="section"><div class="section-tete"><h2>Apparitions</h2><p>Les scénarios où cette entité joue un rôle, du plus ancien point de divergence au plus récent.</p><span class="compteur">{pluriel(len(siennes), "scénario")}</span></div>
+<div class="grille">{cartes}</div></section>
+</article>"""
+
+
+def carte_entite_html(rendu: Rendu, entite: Entite, apparitions: list[Uchronie]) -> str:
+    """Vignette d'index : identité, type et nombre d'apparitions d'une entité."""
+    libelles = html.escape(" | ".join(entite.libelles), quote=True)
+    return f"""<a class="carte carte-entite" href="{ENTITES_DIRNAME}/{entite.slug}.html" data-entites="{libelles}" data-apparitions="{len(apparitions)}">
+<span class="carte-corps">
+<span class="meta">{libelle_type_entite(entite)}</span>
+<span class="carte-titre">{html.escape(entite.nom)}</span>
+{f'<span class="carte-resume">{html.escape(entite.qualite)}</span>' if entite.qualite else ""}
+<span class="etat">{pluriel(len(apparitions), "scénario")}</span></span></a>"""
+
+
+def chips_ordre_entites() -> str:
+    """Rend les deux puces de classement de l'index des entités."""
+    puces = "".join(
+        f'<button class="chip ordre-entites" type="button" data-ordre-entites="{cle}" '
+        f'aria-pressed="{"true" if cle == "alphabetique" else "false"}">{libelle}</button>'
+        for cle, libelle in (("alphabetique", "Ordre alphabétique"), ("apparitions", "Nombre d’apparitions"))
+    )
+    return f'<div class="chips-groupe"><span class="chips-titre">Classer</span>{puces}</div>'
+
+
+def page_index_entites(rendu: Rendu, catalogue: dict[str, Entite], apparitions: dict[str, list[Uchronie]]) -> str:
+    """Assemble l'index alphabétique des entités documentées."""
+    ordonnees = sorted(catalogue.values(), key=lambda item: unicodedata.normalize("NFD", item.cle_de_tri).casefold())
+    par_initiale: dict[str, list[Entite]] = {}
+    for entite in ordonnees:
+        initiale = (slugifie(entite.cle_de_tri) or "?")[0].upper()
+        par_initiale.setdefault(initiale, []).append(entite)
+    sections = "".join(
+        f'<section class="classe"><h3>{initiale}</h3><div class="grille">'
+        + "".join(carte_entite_html(rendu, entite, apparitions.get(entite.slug, [])) for entite in membres)
+        + "</div></section>"
+        for initiale, membres in sorted(par_initiale.items())
+    )
+    documentees = sum(1 for entite in catalogue.values() if entite.wikipedia or entite.wikidata)
+    return f"""<section class="hero">
+<p class="surtitre">Institutions, groupes et organisations</p>
+<h1>Entités</h1>
+<p class="intro">Les organisations qui structurent les divergences, regroupées en fiches réutilisables et reliées aux scénarios où elles apparaissent.</p>
+<div class="chiffres"><span><strong>{len(catalogue)}</strong>entités</span><span><strong>{documentees}</strong>liées à une source externe</span></div>
+</section>
+<section class="section" id="index-entites"><div class="section-tete"><h2>Index des entités</h2><p>Chaque fiche mène aux scénarios où l'organisation apparaît.</p><span class="compteur">{len(catalogue)} entités</span></div>
+{barre_filtres_html([], "Rechercher : Sénat, CGT, France libre…", "entité(s)", avec_disponibles=False, chips_supplementaires=chips_ordre_entites())}
+{sections}
+</section>"""
+
+
 def page_atelier(rendu: Rendu, uchronies: list[Uchronie], classes: list[str]) -> str:
     """Assemble l'atelier : diagnostics, index filtrable des fiches en chantier et fabrique du site."""
     atelier = [uchronie for uchronie in uchronies if uchronie.niveau == "atelier"]
@@ -2995,9 +3325,11 @@ def genere(
     vocabulaire_motifs = charge_motifs(source)
     parcours = charge_parcours(source)
     personnages = charge_personnages(source)
+    entites = charge_entites(source)
     verifie_motifs(uchronies, vocabulaire_motifs)
     verifie_parcours(uchronies, parcours)
     verifie_personnages(uchronies, personnages)
+    verifie_entites(uchronies, entites)
     if not classes:
         raise RuntimeError("Aucune classe n'a été trouvée.")
     sortie.mkdir(parents=True, exist_ok=True)
@@ -3005,6 +3337,8 @@ def genere(
     incarnations = incarnations_par_personnage(personnages)
     portee = portee_par_personnage(personnages, apparitions, incarnations)
     catalogue = personnages_du_catalogue(personnages, portee)
+    apparitions_entites = apparitions_par_entite(uchronies)
+    catalogue_entites = entites
     version_assets = ecrit_ressources(sortie, ressources_source_dir)
     jaquettes = copie_jaquettes(uchronies, sortie, jaquettes_defaut_dir, cache_images)
     intros_jaquette = copie_intros_jaquette(uchronies, sortie)
@@ -3037,6 +3371,8 @@ def genere(
     nettoie_pages(pages_parcours, set(parcours) | set(motifs))
     pages_personnages = sortie / PERSONNAGES_DIRNAME
     nettoie_pages(pages_personnages, set(catalogue))
+    pages_entites = sortie / ENTITES_DIRNAME
+    nettoie_pages(pages_entites, set(catalogue_entites))
 
     rendu_fiche = Rendu(
         jaquettes,
@@ -3045,10 +3381,12 @@ def genere(
         couvertures_parcours,
         visuels_motifs,
         "../",
-        personnages,
-        intros_jaquette,
-        portraits,
-        set(catalogue),
+        personnages=personnages,
+        entites=entites,
+        intros_jaquette=intros_jaquette,
+        portraits=portraits,
+        personnages_publies=set(catalogue),
+        entites_publiees=set(catalogue_entites),
     )
     for uchronie in uchronies:
         (pages / f"{uchronie.slug}.html").write_text(
@@ -3133,6 +3471,22 @@ def genere(
             encoding="utf-8",
         )
 
+    for slug, entite in sorted(catalogue_entites.items()):
+        membres = apparitions_entites.get(slug, [])
+        (pages_entites / f"{slug}.html").write_text(
+            page_html(
+                entite.nom,
+                page_entite(rendu_fiche, entite, apparitions_entites),
+                f"{entite.nom} dans l’atlas des uchronies : {len(membres)} scénario(s).",
+                f"{ENTITES_DIRNAME}/{slug}.html",
+                None,
+                "../",
+                version_assets,
+                "entites",
+            ),
+            encoding="utf-8",
+        )
+
     rendu_accueil = Rendu(
         jaquettes,
         vocabulaire_motifs,
@@ -3140,8 +3494,10 @@ def genere(
         couvertures_parcours,
         visuels_motifs,
         personnages=personnages,
+        entites=entites,
         portraits=portraits,
         personnages_publies=set(catalogue),
+        entites_publiees=set(catalogue_entites),
     )
     (sortie / "index.html").write_text(
         page_html(
@@ -3165,6 +3521,19 @@ def genere(
             None,
             version_assets=version_assets,
             nav_active="personnages",
+        ),
+        encoding="utf-8",
+    )
+
+    (sortie / "entites.html").write_text(
+        page_html(
+            "Entités",
+            page_index_entites(rendu_accueil, catalogue_entites, apparitions_entites),
+            "Les organisations et institutions auxquelles l’atlas des uchronies consacre une fiche.",
+            "entites.html",
+            None,
+            version_assets=version_assets,
+            nav_active="entites",
         ),
         encoding="utf-8",
     )

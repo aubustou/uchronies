@@ -44,8 +44,8 @@ entites:
     - dominique-de-villepin
     - nicolas-sarkozy
   organisations:
-    - "Parlement européen"
-    - "Présidence de la République française"
+    - parlement-europeen
+    - presidence-de-la-republique-francaise
 relations:
   variantes: []
   scenarios_apparentes: []

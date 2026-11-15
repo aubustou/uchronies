@@ -99,8 +99,8 @@ entites:
     - Ptolémée II Philadelphe
     - Ctésibios d’Alexandrie
   organisations:
-    - Musée d’Alexandrie
-    - Bibliothèque d’Alexandrie
+    - musee-dalexandrie
+    - bibliotheque-dalexandrie
 relations:
   variantes: []
   scenarios_apparentes: []

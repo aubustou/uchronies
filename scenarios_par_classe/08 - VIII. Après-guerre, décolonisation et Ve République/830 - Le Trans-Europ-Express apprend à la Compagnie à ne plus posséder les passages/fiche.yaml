@@ -62,11 +62,11 @@ entites:
   - ernesto-arosemena
   personnages_libres: []
   organisations:
-  - Compagnie générale des routes mondiales (CGRM)
-  - Compagnie universelle des infrastructures (CUI)
-  - Commission TEE
-  - Europexpress
-  - Union internationale des chemins de fer (UIC)
+    - compagnie-generale-des-routes-mondiales-cgrm
+    - compagnie-universelle-des-infrastructures-cui
+    - commission-tee
+    - europexpress
+    - union-internationale-des-chemins-de-fer-uic
 publication:
   format: scenario
   statut: publie

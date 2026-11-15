@@ -87,14 +87,14 @@ entites:
   personnages_libres:
   - Nouredine Belkacem
   organisations:
-  - Direction de la surveillance du territoire (DST)
-  - Renseignements généraux (RG)
-  - Direction générale de la sécurité extérieure (DGSE)
-  - Direction centrale du renseignement intérieur (DCRI)
-  - FBI
-  - CIA
-  - Al-Qaida
-  - OTAN
-  - Commission nationale de l’informatique et des libertés (CNIL)
-  - Délégation parlementaire au renseignement
-  - Tracfin
+    - direction-de-la-surveillance-du-territoire-dst
+    - renseignements-generaux-rg
+    - direction-generale-de-la-securite-exterieure-dgse
+    - direction-centrale-du-renseignement-interieur-dcri
+    - fbi
+    - cia
+    - al-qaida
+    - otan
+    - commission-nationale-de-linformatique-et-des-libertes-cnil
+    - delegation-parlementaire-au-renseignement
+    - tracfin

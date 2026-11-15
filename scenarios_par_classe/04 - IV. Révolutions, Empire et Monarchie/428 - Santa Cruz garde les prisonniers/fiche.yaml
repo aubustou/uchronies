@@ -101,15 +101,15 @@ entites:
     - rosa-valdivieso
   personnages_libres: []
   organisations:
-    - Confédération péruano-bolivienne
-    - Protectorat confédéral
-    - État nord-péruvien
-    - État sud-péruvien
-    - République de Bolivie
-    - Gouvernement chilien
-    - Marine chilienne
-    - Service des dépôts
-    - Conseil confédéral des neuf délégués
+    - confederation-peruano-bolivienne
+    - protectorat-confederal
+    - etat-nord-peruvien
+    - etat-sud-peruvien
+    - republique-de-bolivie
+    - gouvernement-chilien
+    - marine-chilienne
+    - service-des-depots
+    - conseil-confederal-des-neuf-delegues
 relations:
   variantes: []
   scenarios_apparentes: []

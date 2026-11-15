@@ -15,11 +15,11 @@ entites:
   personnages_libres:
     - Jean Lassalle
   organisations:
-    - Gilets jaunes
-    - Résistons !
-    - Assemblée nationale
-    - Rassemblement national
-    - Organisation du traité de l’Atlantique nord
+    - gilets-jaunes
+    - resistons
+    - assemblee-nationale
+    - rassemblement-national
+    - organisation-du-traite-de-latlantique-nord
 source_idee:
   type: originale
   auteur: moi

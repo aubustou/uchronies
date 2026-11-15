@@ -88,8 +88,8 @@ entites:
   - Ibnu Sutowo
   - Liem Tjoan Hwat
   organisations:
-  - Parti communiste indonésien (PKI)
-  - Kostrad
-  - Parti national indonésien (PNI)
-  - Nahdlatul Ulama
-  - Assemblée consultative provisoire (MPRS)
+    - parti-communiste-indonesien-pki
+    - kostrad
+    - parti-national-indonesien-pni
+    - nahdlatul-ulama
+    - assemblee-consultative-provisoire-mprs

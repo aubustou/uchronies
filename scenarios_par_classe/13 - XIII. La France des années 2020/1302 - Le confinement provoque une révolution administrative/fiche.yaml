@@ -48,7 +48,7 @@ entites:
   personnages_libres:
     - Maud Keraval
   organisations:
-    - Mission pour l’administration distribuée
+    - mission-pour-ladministration-distribuee
 editorial:
   question_centrale: >-
     Un État unitaire peut-il répartir ses capacités de décision sans transformer

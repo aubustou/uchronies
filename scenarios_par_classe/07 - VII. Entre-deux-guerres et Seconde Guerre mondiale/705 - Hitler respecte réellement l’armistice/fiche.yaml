@@ -34,13 +34,13 @@ entites:
   - Robert Murphy
   - Jacques Bounin
   organisations:
-  - Armée d’armistice
-  - Forces de haute mer de Toulon
-  - Milice française
-  - Organisation de résistance de l’armée
-  - Conseil national de la Résistance
-  - Comité français de Libération nationale
-  - Forces françaises de l’intérieur
+    - armee-darmistice
+    - forces-de-haute-mer-de-toulon
+    - milice-francaise
+    - organisation-de-resistance-de-larmee
+    - conseil-national-de-la-resistance
+    - comite-francais-de-liberation-nationale
+    - forces-francaises-de-linterieur
 precision_date: jour
 lieux_divergence:
 - nom: Vichy, siège du gouvernement, France

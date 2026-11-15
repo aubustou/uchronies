@@ -84,9 +84,9 @@ entites:
   - Aurelius Rufus
   - Aquilia Severa
   organisations:
-  - Sénat romain
-  - Garde prétorienne
-  - Conseil solaire de Rome
-  - Collèges sacerdotaux romains
-  - Sanctuaire d’Émèse
-  - Sanctuaire fédéral des Trois Gaules
+    - senat-romain
+    - garde-pretorienne
+    - conseil-solaire-de-rome
+    - colleges-sacerdotaux-romains
+    - sanctuaire-demese
+    - sanctuaire-federal-des-trois-gaules

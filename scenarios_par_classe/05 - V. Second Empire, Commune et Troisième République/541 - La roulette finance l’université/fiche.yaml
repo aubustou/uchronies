@@ -46,8 +46,8 @@ entites:
   personnages_libres:
     - Théophile Bellando de Castro
   organisations:
-    - Société des bains de mer et du Cercle des étrangers à Monaco
-    - Fonds des hautes études de Monaco
+    - societe-des-bains-de-mer-et-du-cercle-des-etrangers-a-monaco
+    - fonds-des-hautes-etudes-de-monaco
 apport_original: >-
   Monaco ne devient pas un centre savant parce qu’il serait soudain riche ou
   vertueux, mais parce qu’une clause comptable rend une part de la rente du jeu
