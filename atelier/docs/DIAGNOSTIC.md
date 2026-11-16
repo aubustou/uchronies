@@ -1713,8 +1713,15 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    événements) ; personne ne s'en est encore servi pour corriger un document
    entier, donc rien n'est mesuré de son coût en temps de relecture. Elle ne
    produit volontairement pas de référence : une référence s'écrit sans voir
-   d'extraction (`PROTOCOLE.md`). Restent hors de son champ : corriger les
-   entités, scinder un événement fondu ou en ajouter un que le modèle a omis.
+   d'extraction (`PROTOCOLE.md`). Les trois corrections qui restaient hors de
+   son champ y sont entrées le 16 novembre 2026 (#30) : corriger les entités
+   (valider, rejeter, renommer, retyper, fondre), scinder un événement fondu en
+   parties qui citent chacune son paragraphe, et ajouter un événement que le
+   modèle a omis. Le code les vérifie comme il vérifie le modèle : une citation
+   saisie doit se trouver dans le texte, une seule fois, à l'enregistrement et
+   de nouveau à l'export, et reçoit les mêmes alertes ; un nom d'entité posé à
+   la main doit être écrit dans le document. Elles ne sont testées que sur la
+   démonstration, et rien n'est mesuré de leur usage.
 7. ~~Les entités en double (#15).~~ Fait le 8 novembre 2026 : un nom court
    de personnage rejoint le seul nom long qu'il termine (§ 5). Reste ouverte
    l'instabilité des institutions, États, œuvres et techniques d'une passe à

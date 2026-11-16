@@ -142,6 +142,214 @@ def test_un_chemin_absolu_d_une_autre_machine_est_retrouve_sous_une_racine(extra
     assert texte == document.read_text(encoding="utf-8") and origine == str(tmp_path / "docs" / "valmy-1792.md")
 
 
+# --- Scission, ajout et entités ------------------------------------------------
+
+TYPES = list(DOMAINE.types_entite)
+VALMY = "l'armée de Kellermann et de Dumouriez arrête l'avance des Prussiens"
+ROYAUTE = "la Convention nationale abolit la royauté"
+
+
+def _texte(document: Path) -> str:
+    return document.read_text(encoding="utf-8")
+
+
+def test_une_scission_remplace_l_evenement_par_ses_parties(extraction):
+    resultat, dossier, document = extraction
+    texte = _texte(document)
+    corrections = corr.charge(dossier, resultat)
+    corr.decide(corrections, resultat, CATEGORIES, "E001", {"decision": "valide"})
+    saisie = {
+        "citation_1": VALMY,
+        "description_1": "Valmy arrête les Prussiens",
+        "date_iso_1": "1792-09-20",
+        "citation_2": ROYAUTE,
+        "description_2": "Abolition de la royauté",
+        "date_iso_2": "1792",
+        "entites_2": "",
+        "note": "deux faits",
+    }
+    corr.scinde(corrections, resultat, CATEGORIES, "E001", saisie, texte)
+    assert "E001" not in corrections["evenements"]  # la décision sur le tout ne vaut plus
+
+    corrige = corr.applique(resultat, corrections, texte)
+    assert erreurs(schema_resultat(DOMAINE), corrige) == []
+    ids = [e["id"] for e in corrige["evenements"]]
+    assert "E001" not in ids and {"E001a", "E001b"} <= set(ids)
+    a, b = _par_id(corrige, "E001a"), _par_id(corrige, "E001b")
+    assert a["categorie"] == _par_id(resultat, "E001")["categorie"]  # catégorie d'origine par défaut
+    assert a["entites"] == _par_id(resultat, "E001")["entites"] and b["entites"] == []
+    assert texte[a["provenances"][0]["debut"] : a["provenances"][0]["fin"]] == VALMY
+    assert "scindé à la main depuis E001 (2/2)" in b["alertes"]
+    # La seconde partie redit E002, que le modèle avait déjà rendu à part.
+    assert "citation qui recouvre celle de E002 : doublon possible" in b["alertes"]
+    assert not any("recouvre" in x for x in a["alertes"])
+    assert not any("non écrite" in x for x in a["alertes"] + b["alertes"])
+    assert corrige["chronologie"]["ordre_historique"][:2] == ["E001b", "E001a"]  # 1792 avant 1792-09-20
+
+    with pytest.raises(ValueError, match="scindé"):
+        corr.decide(corrections, resultat, CATEGORIES, "E001", {"decision": "rejete"})
+    corr.annule_scission(corrections, "E001")
+    assert "E001" in {e["id"] for e in corr.applique(resultat, corrections, texte)["evenements"]}
+
+
+@pytest.mark.parametrize(
+    ("saisie", "message"),
+    [
+        ({"citation_1": VALMY, "description_1": "seule"}, "au moins deux parties"),
+        # Une partie doit citer le paragraphe de l'événement d'origine, pas un autre.
+        (
+            {
+                "citation_1": VALMY,
+                "description_1": "a",
+                "citation_2": "Paris apprend la retraite",
+                "description_2": "b",
+            },
+            "partie 2 : citation introuvable",
+        ),
+        (
+            {"citation_1": VALMY, "description_1": "a", "citation_2": ROYAUTE, "description_2": ""},
+            "partie 2 : une desc",
+        ),
+        (
+            {
+                "citation_1": VALMY,
+                "description_1": "a",
+                "citation_2": ROYAUTE,
+                "description_2": "b",
+                "entites_2": "Paris",
+            },
+            "partie 2 : entité absente",
+        ),
+        (
+            {
+                "citation_1": VALMY,
+                "description_1": "a",
+                "citation_2": ROYAUTE,
+                "description_2": "b",
+                "date_iso_2": "an I",
+            },
+            "partie 2 : date ISO",
+        ),
+    ],
+)
+def test_une_scission_invalide_est_refusee(extraction, saisie, message):
+    resultat, dossier, document = extraction
+    corrections = corr.charge(dossier, resultat)
+    with pytest.raises(ValueError, match=message):
+        corr.scinde(corrections, resultat, CATEGORIES, "E001", saisie, _texte(document))
+    assert corrections["scissions"] == {}
+
+
+def test_un_evenement_omis_s_ajoute_s_il_cite_le_texte(extraction):
+    resultat, dossier, document = extraction
+    texte = _texte(document)
+    corrections = corr.charge(dossier, resultat)
+    citation = "Paris apprend la retraite de Valmy dans la nuit"
+    base = {"categorie": "evenement_uchronique", "description": "Paris apprend la retraite", "citation": citation}
+    assert corr.ajoute(corrections, CATEGORIES, {**base, "entites": "Paris, Valmy"}, texte) == "A001"
+    # Une date que le paragraphe n'écrit pas passe, mais signalée ; une citation qui
+    # recouvre celle d'un événement du modèle aussi.
+    autre = {**base, "citation": "quitte Paris pour Tours", "date_iso": "1793"}
+    assert corr.ajoute(corrections, CATEGORIES, autre, texte) == "A002"
+
+    corrige = corr.applique(resultat, corrections, texte)
+    assert erreurs(schema_resultat(DOMAINE), corrige) == []
+    a1, a2 = _par_id(corrige, "A001"), _par_id(corrige, "A002")
+    assert a1["entites"] == ["Paris", "Valmy"] and a1["alertes"] == ["ajouté à la main"]
+    assert a1["provenances"][0]["segment"] == 2 and "A001" in corrige["chronologie"]["non_dates"]
+    assert any("non écrite dans le paragraphe de la citation : 1793" in x for x in a2["alertes"])
+    assert any("recouvre celle de E005" in x for x in a2["alertes"])
+    corr.retire_ajout(corrections, "A001")
+    assert corr.ajoute(corrections, CATEGORIES, {**base, "description": "encore"}, texte) == "A003"
+
+
+@pytest.mark.parametrize(
+    ("saisie", "message"),
+    [
+        ({"citation": "Napoléon débarque à Fréjus"}, "citation introuvable"),
+        ({"citation": "Kellermann"}, "ambiguë"),
+        ({"citation": "Paris apprend la retraite", "entites": "Brunswick"}, "entité absente du paragraphe"),
+        ({"citation": "Paris apprend la retraite", "categorie": "inventee"}, "catégorie inconnue"),
+        ({"citation": "Pa"}, "citation du texte est obligatoire"),
+    ],
+)
+def test_un_ajout_invalide_est_refuse(extraction, saisie, message):
+    resultat, dossier, document = extraction
+    corrections = corr.charge(dossier, resultat)
+    complete = {"categorie": "evenement_uchronique", "description": "essai", **saisie}
+    with pytest.raises(ValueError, match=message):
+        corr.ajoute(corrections, CATEGORIES, complete, _texte(document))
+    assert corrections["ajouts"] == {}
+
+
+def test_sans_le_document_rien_de_saisi_ne_se_verifie(extraction):
+    resultat, dossier, document = extraction
+    corrections = corr.charge(dossier, resultat)
+    with pytest.raises(ValueError, match="ne peut pas être vérifié"):
+        corr.ajoute(corrections, CATEGORIES, {"categorie": "evenement_uchronique", "citation": "x"}, None)
+    with pytest.raises(ValueError, match="ne peut pas être vérifié"):
+        corr.decide_entite(corrections, resultat, TYPES, "N002", {"nom": "duc de Brunswick"}, None)
+    corr.ajoute(
+        corrections,
+        CATEGORIES,
+        {"categorie": "evenement_uchronique", "description": "d", "citation": "Paris apprend la retraite"},
+        _texte(document),
+    )
+    # À l'export, le document a disparu : l'événement ajouté ne part pas sans revérification.
+    with pytest.raises(ValueError, match="ne peut pas être vérifié"):
+        corr.applique(resultat, corrections, None)
+
+
+def test_les_corrections_d_entites_suivent_les_noms_dans_les_evenements(extraction):
+    resultat, dossier, document = extraction
+    texte = _texte(document)
+    corrections = corr.charge(dossier, resultat)
+    corr.decide_entite(corrections, resultat, TYPES, "N002", {"nom": "duc de Brunswick", "decision": "valide"}, texte)
+    with pytest.raises(ValueError, match="nom absent du document"):
+        corr.decide_entite(corrections, resultat, TYPES, "N001", {"nom": "François Christophe Kellermann"}, texte)
+    corr.decide_entite(corrections, resultat, TYPES, "N001", {"decision": "rejete", "note": "essai"}, texte)
+    corrige = corr.applique(resultat, corrections, texte)
+    assert erreurs(schema_resultat(DOMAINE), corrige) == []
+    assert [n["id"] for n in corrige["entites"]] == ["N002"]
+    assert corrige["entites"][0]["nom"] == "duc de Brunswick" and corrige["entites"][0]["alias"] == ["Brunswick"]
+    assert any(r["nature"] == "entite" and r["motif"].endswith(": essai") for r in corrige["rejets"])
+    e003 = _par_id(corrige, "E003")
+    assert "Kellermann" not in e003["entites"]
+    assert "entité rejetée par le correcteur, retirée : Kellermann" in e003["alertes"]
+
+
+def test_une_fusion_rassemble_les_mentions_et_ne_s_enchaine_pas(extraction):
+    resultat, dossier, document = extraction
+    texte = _texte(document)
+    corrections = corr.charge(dossier, resultat)
+    corr.decide_entite(corrections, resultat, TYPES, "N002", {"fusion_vers": "N001", "type": "personnage"}, texte)
+    for saisie, message in (
+        ({"fusion_vers": "N002"}, "y sont fondues"),
+        ({"decision": "rejete"}, "y sont fondues"),
+        ({"type": "dragon"}, "type d'entité inconnu"),
+    ):
+        with pytest.raises(ValueError, match=message):
+            corr.decide_entite(corrections, resultat, TYPES, "N001", saisie, texte)
+    with pytest.raises(ValueError, match="destination inconnue"):
+        corr.decide_entite(corrections, resultat, TYPES, "N002", {"fusion_vers": "N002"}, texte)
+    corrige = corr.applique(resultat, corrections, texte)
+    assert erreurs(schema_resultat(DOMAINE), corrige) == []
+    (kellermann,) = corrige["entites"]
+    assert kellermann["alias"] == ["Brunswick"]
+    nb = sum(len(n["provenances"]) for n in resultat["entites"])
+    assert len(kellermann["provenances"]) == nb
+    assert [p["debut"] for p in kellermann["provenances"]] == sorted(p["debut"] for p in kellermann["provenances"])
+
+
+def test_un_fichier_de_corrections_anterieur_reste_lisible(extraction):
+    resultat, dossier, _ = extraction
+    ancien = {"document_sha256": resultat["document"]["sha256"], "evenements": {"E001": {"decision": "rejete"}}}
+    (dossier / corr.FICHIER).write_text(json.dumps(ancien), encoding="utf-8")
+    corrections = corr.charge(dossier, resultat)
+    assert corrections["ajouts"] == {} and corrections["scissions"] == {} and corrections["entites"] == {}
+    assert "E001" not in {e["id"] for e in corr.applique(resultat, corrections, None)["evenements"]}
+
+
 # --- Serveur ------------------------------------------------------------------
 
 
@@ -298,3 +506,45 @@ def test_la_frise_neutralise_les_formules_mais_garde_les_dates_negatives(extract
     e["description"], e["date"]["iso"] = '=HYPERLINK("http://x")', "-0037"
     ligne = next(r for r in corr.frise_csv(resultat).splitlines() if r.startswith(e["id"]))
     assert "'=HYPERLINK" in ligne and ",-0037," in ligne
+
+
+def test_scission_ajout_et_entites_par_le_serveur(interface):
+    port, identifiant, _, dossier = interface
+    base = f"/resultat/{identifiant}"
+    ajout = {"categorie": "evenement_uchronique", "description": "La nouvelle", "citation": "Paris apprend la retraite"}
+    statut, entetes, _ = _requete(port, "POST", f"{base}/ajout", ajout)
+    assert statut == 303 and entetes["Location"].endswith("#A001")
+
+    parties = {"citation_1": VALMY, "description_1": "a", "citation_2": ROYAUTE, "description_2": "b"}
+    statut, entetes, _ = _requete(port, "POST", f"{base}/evenement/E001/scinder", parties)
+    assert statut == 303 and entetes["Location"].endswith("#E001")
+    statut, _, page = _requete(
+        port, "POST", f"{base}/evenement/E002/scinder", {"citation_1": VALMY, "description_1": "a"}
+    )
+    assert statut == 422 and "au moins deux parties" in page
+
+    statut, _, _ = _requete(port, "POST", f"{base}/entite/N002", {"decision": "rejete", "nom": "Brunswick"})
+    assert statut == 303
+    assert _requete(port, "POST", f"{base}/entite/N999", {"decision": "valide"})[0] == 404
+    assert _requete(port, "POST", f"{base}/ajout/A009/retirer", {})[0] == 404
+
+    statut, _, page = _requete(port, "GET", base)
+    assert statut == 200 and "Événements ajoutés à la main (1)" in page and "Annuler la scission" in page
+    assert "E001b" in page and "→ rejetée" in page
+
+    statut, _, corps = _requete(port, "GET", f"{base}/resultat.corrige.json")
+    corrige = json.loads(corps)
+    ids = {e["id"] for e in corrige["evenements"]}
+    assert {"A001", "E001a", "E001b"} <= ids and "E001" not in ids
+    assert "N002" not in {n["id"] for n in corrige["entites"]}
+
+    assert _requete(port, "POST", f"{base}/ajout/A001/retirer", {})[0] == 303
+    assert json.loads((dossier / corr.FICHIER).read_text(encoding="utf-8"))["ajouts"] == {}
+
+
+def test_vider_la_date_dans_le_formulaire_retire_la_date(interface):
+    port, identifiant, resultat, dossier = interface
+    e = next(e for e in resultat["evenements"] if e["date"]["iso"])
+    saisie = {"decision": "a_examiner", "categorie": e["categorie"], "description": e["description"], "date_iso": ""}
+    assert _requete(port, "POST", f"/resultat/{identifiant}/evenement/{e['id']}", saisie)[0] == 303
+    assert json.loads((dossier / corr.FICHIER).read_text(encoding="utf-8"))["evenements"][e["id"]]["date_iso"] is None

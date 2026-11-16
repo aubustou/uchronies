@@ -75,6 +75,13 @@ def categories(resultat: dict) -> list[str]:
         return sorted({e["categorie"] for e in resultat["evenements"]})
 
 
+def types_entite(resultat: dict) -> list[str]:
+    try:
+        return list(charge_domaine(resultat["domaine"]["nom"]).types_entite)
+    except (OSError, ValueError):
+        return sorted({n["type"] for n in resultat["entites"]})
+
+
 def ecarts_au_schema(resultat: dict) -> list[str]:
     """Écarts au schéma actuel du domaine : un résultat d'une version antérieure en a."""
     try:
@@ -118,7 +125,11 @@ table{border-collapse:collapse;width:100%}td,th{padding:4px 8px;border-bottom:1p
 blockquote{margin:8px 0;padding:6px 10px;border-left:3px solid var(--trait);color:var(--doux);white-space:pre-wrap}
 mark{background:var(--marque);color:inherit}.alertes{margin:6px 0;padding:6px 10px 6px 26px;background:var(--alerte-fond);color:var(--alerte);border-radius:6px}
 form.corr{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:6px;margin-top:8px}
-form.corr .large{grid-column:1/-1}input,select,button{font:inherit;padding:4px 6px;width:100%;
+form.corr .large{grid-column:1/-1}details{margin-top:8px}summary{cursor:pointer;color:var(--accent)}
+fieldset{border:1px solid var(--trait);border-radius:6px;margin:6px 0;padding:6px}textarea{font:inherit;width:100%;
+background:var(--fond);color:var(--texte);border:1px solid var(--trait);border-radius:4px}
+.ev.scinde{border-left:4px solid var(--accent)}.partie{margin:8px 0 8px 12px}form.ligne{display:flex;gap:4px;flex-wrap:wrap}
+form.ligne>*{width:auto;flex:1 1 120px}input,select,button{font:inherit;padding:4px 6px;width:100%;
 background:var(--fond);color:var(--texte);border:1px solid var(--trait);border-radius:4px}
 button{cursor:pointer;background:var(--accent);color:var(--fond);border:0}.barre{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0}
 .erreur{background:var(--rejet-fond);color:var(--rejet);padding:8px;border-radius:6px}
@@ -172,7 +183,13 @@ def _passage(texte: str, debut: int, fin: int) -> str:
 
 
 def _evenement(
-    e: dict, entree: dict | None, cats: list[str], texte: str | None, identifiant: str, ajoutees: list[str]
+    e: dict,
+    entree: dict | None,
+    cats: list[str],
+    texte: str | None,
+    identifiant: str,
+    ajoutees: list[str],
+    parties: list[dict] | None = None,
 ) -> str:
     entree = entree or {"decision": "a_examiner"}
     decision = entree["decision"]
@@ -207,19 +224,114 @@ def _evenement(
         for d, libelle in LIBELLES_DECISION.items()
     )
     entites = ", ".join(escape(n) for n in e["entites"]) or "—"
-    return (
-        f"<article class='ev {decision}' id='{e['id']}'><div class='tete'><span class='id'>{e['id']}</span>"
+    tete = (
+        f"<div class='tete'><span class='id'>{e['id']}</span>"
         f"<span class='date'>{escape(e['date']['iso'] or 'sans date')}</span>"
         f"<span class='cat'>{escape(e['categorie'])}</span><span>{escape(e['description'])}</span></div>"
-        f"{source}{bloc_alertes}{bloc_ajoutees}<div class='doux'>Entités : {entites} · position {p['debut']}–{p['fin']}"
+        f"{source}{bloc_alertes}<div class='doux'>Entités : {entites} · position {p['debut']}–{p['fin']}"
         f"{' · ' + str(len(e['provenances'])) + ' provenances' if len(e['provenances']) > 1 else ''}</div>"
-        f"<form class='corr' method='post' action='/resultat/{identifiant}/evenement/{e['id']}'>"
+    )
+    action = f"/resultat/{identifiant}/evenement/{e['id']}"
+    if parties is not None:
+        # Scindé : l'événement d'origine ne compte plus, ses parties le remplacent.
+        return (
+            f"<article class='ev scinde' id='{e['id']}'>{tete}<p><b>Scindé à la main en {len(parties)} parties :</b></p>"
+            + "".join(_partie(x) for x in parties)
+            + f"<form method='post' action='{action}/scinder'><input type='hidden' name='annuler' value='1'>"
+            f"<button>Annuler la scission</button></form></article>"
+        )
+    return (
+        f"<article class='ev {decision}' id='{e['id']}'>{tete}{bloc_ajoutees}"
+        f"<form class='corr' method='post' action='{action}'>"
         f"<label>Décision<select name='decision'>{options_dec}</select></label>"
         f"<label>Catégorie<select name='categorie'>{options_cat}</select></label>"
         f"<label>Date ISO<input name='date_iso' value='{escape(iso or '')}' placeholder='vide : sans date'></label>"
         f"<label class='large'>Description<input name='description' value='{escape(description)}'></label>"
         f"<label class='large'>Note<input name='note' value='{escape(entree.get('note', ''))}'></label>"
-        f"<button>Enregistrer</button></form></article>"
+        f"<button>Enregistrer</button></form>{_form_scission(e, cats, action)}</article>"
+    )
+
+
+def _options(valeurs: list[str], choisie: str | None, vide: str | None = None) -> str:
+    debut = f"<option value=''>{escape(vide)}</option>" if vide is not None else ""
+    return debut + "".join(
+        f"<option value='{escape(v)}'{' selected' if v == choisie else ''}>{escape(v)}</option>" for v in valeurs
+    )
+
+
+def _partie(e: dict) -> str:
+    """Un événement tiré d'une saisie, tel que l'export le portera."""
+    alertes = "".join(f"<li>{escape(a)}</li>" for a in e["alertes"])
+    return (
+        f"<div class='partie' id='{e['id']}'><div class='tete'><span class='id'>{e['id']}</span>"
+        f"<span class='date'>{escape(e['date']['iso'] or 'sans date')}</span>"
+        f"<span class='cat'>{escape(e['categorie'])}</span><span>{escape(e['description'])}</span></div>"
+        f"<blockquote>{escape(e['citation'])}</blockquote><ul class='alertes'>{alertes}</ul>"
+        f"<div class='doux'>Entités : {', '.join(escape(n) for n in e['entites']) or '—'}</div></div>"
+    )
+
+
+def _champs_evenement(cats: list[str], categorie: str | None, suffixe: str = "", entites: str = "") -> str:
+    vide = "catégorie d'origine" if suffixe else None
+    return (
+        f"<label class='large'>Citation exacte du texte<textarea name='citation{suffixe}' rows='2'></textarea></label>"
+        f"<label class='large'>Description<input name='description{suffixe}'></label>"
+        f"<label>Catégorie<select name='categorie{suffixe}'>{_options(cats, categorie, vide)}</select></label>"
+        f"<label>Date ISO<input name='date_iso{suffixe}' placeholder='vide : sans date'></label>"
+        f"<label>Entités (virgules)<input name='entites{suffixe}' value='{escape(entites)}'></label>"
+    )
+
+
+def _form_scission(e: dict, cats: list[str], action: str) -> str:
+    """Formulaire replié : des parties qui citent chacune le paragraphe de l'événement."""
+    entites = ", ".join(e["entites"])
+    parties = "".join(
+        f"<fieldset class='corr'><legend>Partie {rang}</legend>"
+        f"{_champs_evenement(cats, None, f'_{rang}', entites)}</fieldset>"
+        for rang in range(1, corr.PARTIES_MAX + 1)
+    )
+    return (
+        "<details><summary>Scinder cet événement fondu</summary>"
+        "<p class='doux'>Chaque partie cite un passage du même paragraphe. Les parties laissées vides sont "
+        "ignorées ; il en faut deux au moins.</p>"
+        f"<form class='corr' method='post' action='{action}/scinder'>{parties}"
+        "<label class='large'>Note<input name='note'></label><button>Scinder</button></form></details>"
+    )
+
+
+def _entite(n: dict, entree: dict | None, types: list[str], resultat: dict, identifiant: str) -> str:
+    entree = entree or {"decision": "a_examiner"}
+    decision = entree["decision"]
+    type_ = entree.get("type", n["type"])
+    proposes = types if type_ in types else [*types, type_]
+    cibles = [m["id"] for m in resultat["entites"] if m["id"] != n["id"]]
+    noms = {m["id"]: m["nom"] for m in resultat["entites"]}
+    options_fusion = "<option value=''>—</option>" + "".join(
+        f"<option value='{c}'{' selected' if c == entree.get('fusion_vers') else ''}>{c} · {escape(noms[c])}</option>"
+        for c in cibles
+    )
+    options_dec = "".join(
+        f"<option value='{d}'{' selected' if d == decision else ''}>{escape(libelle)}</option>"
+        for d, libelle in LIBELLES_DECISION.items()
+    )
+    changes = [f"→ {entree['nom']}"] if "nom" in entree else []
+    changes += [f"→ {entree['type']}"] if "type" in entree else []
+    changes += [f"→ fondue dans {entree['fusion_vers']}"] if entree.get("fusion_vers") else []
+    changes += ["→ rejetée"] if decision == "rejete" else []
+    etat = " " + " ".join(changes) if changes else ""
+    return (
+        f"<tr id='{n['id']}' class='{decision}'><td class='id'>{escape(n['id'])}</td><td>{escape(n['nom'])}"
+        f"<span class='doux'>{escape(etat)}</span></td><td>{escape(n['type'])}</td>"
+        f"<td>{escape(', '.join(n.get('alias', [])))}</td><td>{len(n['provenances'])}</td><td>"
+        f"<details><summary>Corriger</summary><form class='corr' method='post' "
+        f"action='/resultat/{identifiant}/entite/{n['id']}'>"
+        f"<label>Décision<select name='decision'>{options_dec}</select></label>"
+        f"<label>Type<select name='type'>{_options(proposes, type_)}</select></label>"
+        f"<label class='large'>Nom (écrit dans le document)<input name='nom' "
+        f"value='{escape(entree.get('nom', n['nom']))}'></label>"
+        f"<label class='large'>Fondre dans<select name='fusion_vers'>{options_fusion}</select></label>"
+        f"<label class='large'>Note<input name='note' value='{escape(entree.get('note', ''))}'></label>"
+        f"<button>Enregistrer</button></form></details></td></tr>"
     )
 
 
@@ -281,8 +393,16 @@ def page_resultat(catalogue: Catalogue, identifiant: str, requete: dict, erreur:
         f"<form method='post' action='/resultat/{identifiant}/exporter' style='display:inline'>"
         f"<button>Écrire les exports dans le dossier du résultat</button></form></div>"
     )
+    try:
+        corrige = corr.applique(resultat, corrections, texte)
+    except ValueError as defaut:
+        # Le correcteur doit voir la page pour défaire ce qui bloque l'export.
+        corrige = None
+        erreur = f"{erreur} — " if erreur else ""
+        erreur += f"l'export est bloqué : {defaut}"
     bloc_erreur = f"<p class='erreur'>{escape(erreur)}</p>" if erreur else ""
-    apres = {e["id"]: e["alertes"] for e in corr.applique(resultat, corrections, texte)["evenements"]}
+    apres = {e["id"]: e for e in corrige["evenements"]} if corrige else {}
+    scindes = corrections["scissions"]
     corps_ev = "".join(
         _evenement(
             e,
@@ -290,14 +410,27 @@ def page_resultat(catalogue: Catalogue, identifiant: str, requete: dict, erreur:
             cats,
             texte,
             identifiant,
-            apres.get(e["id"], [])[len(e["alertes"]) :],
+            apres[e["id"]]["alertes"][len(e["alertes"]) :] if e["id"] in apres else [],
+            [apres[i] for i in apres if i[:-1] == e["id"]] if e["id"] in scindes else None,
         )
         for e in choisis
     )
+    ajouts = "".join(
+        _partie(apres[i])
+        + f"<form method='post' action='/resultat/{identifiant}/ajout/{i}/retirer'><button>Retirer {i}</button></form>"
+        for i in corrections["ajouts"]
+        if i in apres
+    )
+    form_ajout = (
+        "<details><summary>Ajouter un événement omis</summary>"
+        "<p class='doux'>La citation doit se trouver telle quelle dans le document, une seule fois ; les entités "
+        "doivent être écrites dans son paragraphe.</p>"
+        f"<form class='corr' method='post' action='/resultat/{identifiant}/ajout'>{_champs_evenement(cats, None)}"
+        "<label class='large'>Note<input name='note'></label><button>Ajouter</button></form></details>"
+    )
+    types = types_entite(resultat)
     entites = "".join(
-        f"<tr><td class='id'>{escape(n['id'])}</td><td>{escape(n['nom'])}</td><td>{escape(n['type'])}</td>"
-        f"<td>{escape(', '.join(n.get('alias', [])))}</td><td>{len(n['provenances'])}</td></tr>"
-        for n in resultat["entites"]
+        _entite(n, corrections["entites"].get(n["id"]), types, resultat, identifiant) for n in resultat["entites"]
     )
     rejets = "".join(
         f"<tr><td>{r['segment']}</td><td>{escape(r['nature'])}</td><td>{escape(r['motif'])}</td>"
@@ -311,8 +444,9 @@ def page_resultat(catalogue: Catalogue, identifiant: str, requete: dict, erreur:
         + bloc_erreur
         + barre
         + f"<h2>Événements ({len(choisis)} affichés)</h2>{corps_ev or '<p>Aucun.</p>'}"
-        + "<h2>Entités</h2><table><tr><th></th><th>Nom</th><th>Type</th><th>Noms courts rattachés</th>"
-        + f"<th>Mentions</th></tr>{entites}</table>"
+        + f"<h2 id='ajouts'>Événements ajoutés à la main ({len(corrections['ajouts'])})</h2>{ajouts}{form_ajout}"
+        + "<h2 id='entites'>Entités</h2><table><tr><th></th><th>Nom</th><th>Type</th><th>Noms courts rattachés</th>"
+        + f"<th>Mentions</th><th>Correction</th></tr>{entites}</table>"
         + "<h2>Rejets du code</h2><table><tr><th>Segment</th><th>Nature</th><th>Motif</th><th>Élément</th></tr>"
         + f"{rejets}</table>"
         + (f"<h2>Informations absentes signalées</h2><ul>{manques}</ul>" if manques else ""),
@@ -397,23 +531,19 @@ def gestionnaire(catalogue: Catalogue) -> type[BaseHTTPRequestHandler]:
                 corps = self.rfile.read(longueur).decode("utf-8")
             except UnicodeDecodeError:
                 return self._envoie(400, "Formulaire illisible : UTF-8 attendu.", "text/plain; charset=utf-8")
-            saisie = {c: v[0] for c, v in parse_qs(corps).items()}
+            # Les champs vides sont gardés : vider la date d'un événement, c'est le dire sans date.
+            saisie = {c: v[0] for c, v in parse_qs(corps, keep_blank_values=True).items()}
             chemin, _ = self._route()
             try:
                 if len(chemin) < 3 or chemin[0] != "resultat":
                     raise Introuvable(self.path)
                 dossier, resultat = catalogue.charge(chemin[1])
-                if chemin[2:3] == ["evenement"] and len(chemin) == 4:
-                    corrections = corr.charge(dossier, resultat)
-                    try:
-                        corr.decide(corrections, resultat, categories(resultat), chemin[3], saisie)
-                    except KeyError as erreur:
-                        raise Introuvable(chemin[3]) from erreur
-                    except ValueError as erreur:
-                        corps = page_resultat(catalogue, chemin[1], {}, f"{chemin[3]} non enregistré : {erreur}")
-                        return self._envoie(422, corps)
+                corrections = corr.charge(dossier, resultat)
+                texte, _ = corr.texte_verifie(resultat, catalogue.racines)
+                ancre = _modifie(corrections, resultat, texte, chemin[2:], saisie)
+                if ancre is not None:
                     corr.enregistre(dossier, corrections)
-                    return self._envoie(303, "", extra={"Location": f"/resultat/{chemin[1]}#{chemin[3]}"})
+                    return self._envoie(303, "", extra={"Location": f"/resultat/{chemin[1]}#{ancre}"})
                 if chemin[2:] == ["exporter"]:
                     corrige = export(resultat, dossier, catalogue.racines)
                     (dossier / "resultat.corrige.json").write_text(
@@ -423,11 +553,45 @@ def gestionnaire(catalogue: Catalogue) -> type[BaseHTTPRequestHandler]:
                     return self._envoie(303, "", extra={"Location": f"/resultat/{chemin[1]}"})
             except Introuvable:
                 pass
+            except Refus as refus:
+                return self._envoie(422, page_resultat(catalogue, chemin[1], {}, str(refus)))
             except ValueError as erreur:
                 return self._envoie(409, str(erreur), "text/plain; charset=utf-8")
             self._envoie(404, "Introuvable.", "text/plain; charset=utf-8")
 
     return Gestionnaire
+
+
+class Refus(ValueError):
+    """Une saisie du correcteur que le code refuse : la page la redit avec le motif."""
+
+
+def _modifie(corrections: dict, resultat: dict, texte: str | None, route: list[str], saisie: dict) -> str | None:
+    """Applique la correction que désigne la route ; rend l'ancre où revenir, None si la route est inconnue."""
+    try:
+        match route:
+            case ["evenement", ident]:
+                corr.decide(corrections, resultat, categories(resultat), ident, saisie)
+                return ident
+            case ["evenement", ident, "scinder"]:
+                if saisie.get("annuler"):
+                    corr.annule_scission(corrections, ident)
+                else:
+                    corr.scinde(corrections, resultat, categories(resultat), ident, saisie, texte)
+                return ident
+            case ["ajout"]:
+                return corr.ajoute(corrections, categories(resultat), saisie, texte)
+            case ["ajout", ident, "retirer"]:
+                corr.retire_ajout(corrections, ident)
+                return "ajouts"
+            case ["entite", ident]:
+                corr.decide_entite(corrections, resultat, types_entite(resultat), ident, saisie, texte)
+                return ident
+    except KeyError as erreur:
+        raise Introuvable(str(erreur)) from erreur
+    except ValueError as erreur:
+        raise Refus(f"{'/'.join(route)} non enregistré : {erreur}") from erreur
+    return None
 
 
 def _piece(nom: str) -> dict:
