@@ -24,8 +24,8 @@ que leurs citations se retrouvent dans les documents.
 | `1519-guillotine` | La guillotine sépare l'âme sans la détruire | 41 |
 | `1604-route-maritime` | La dernière route maritime | 32 |
 
-602 remplace 830 dans la liste des dix, figée dans !367 (#17) ; 830 n'a pas
-de brouillon.
+602 remplace 830 dans la liste des dix, figée le 16 novembre 2026 (#17) ;
+830 n'a pas de brouillon.
 
 ## Le biais que ces brouillons introduisent
 

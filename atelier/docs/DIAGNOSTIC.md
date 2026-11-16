@@ -1570,7 +1570,8 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    La liste des dix a été contrôlée le 9 novembre 2026 contre le corpus
    développé : mesurée en mots et non en lignes, aucun n'est dans le dixième
    le plus long, et 830 n'y apporte aucune difficulté propre ; l'amendement
-   proposé, 602 à sa place, attend la validation du propriétaire.
+   qui met 602 à sa place a été validé par le propriétaire le 16 novembre
+   2026, et la liste est figée dans `PROTOCOLE.md`.
    Deux références existent : `references/179-varron.reference.json`,
    exhaustive, et
    `references/335-henri-iv.reference.json`, limitée à son noyau. Les seuils de

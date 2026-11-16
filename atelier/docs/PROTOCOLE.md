@@ -81,7 +81,7 @@ Ce que le contrôle établit :
   portent sur 179 et 335. Amender la liste maintenant ne choisit rien d'après
   un résultat.
 
-**Amendement proposé : 602 (« Humanité unie ») remplace 830.** La règle est
+**Amendement retenu : 602 (« Humanité unie ») remplace 830.** La règle est
 mécanique, pour ne pas choisir un scénario d'après ce qu'on en attend : le plus
 long scénario développé du corpus. Il couvre la longueur par le haut, la
 classe VI et la plus forte densité de dates de la liste. Son coût : une passe y
@@ -89,9 +89,10 @@ dure environ le double d'une passe sur 335, et sa référence devra se limiter a
 noyau (`exhaustive: false`). 179 et 335 restent, puisque leurs références
 existent et que 179 est la seule exhaustive.
 
-**La liste est à valider par le propriétaire avant la constitution des
-références** : 179, 210, 335, 602, 705, 1109, 1201, 1412, 1519 et 1604 si
-l'amendement est retenu, la première proposition sinon.
+**Liste figée, validée par le propriétaire le 16 novembre 2026** : 179, 210,
+335, 602, 705, 1109, 1201, 1412, 1519 et 1604. Elle ne change plus d'après un
+résultat ; un amendement ultérieur devrait suivre une règle mécanique, être
+consigné ici et précéder toute passe sur le scénario qu'il introduit.
 
 ## Références corrigées à la main
 
