@@ -14,3 +14,7 @@ Le décret d'équipement du 21 novembre 1806, les règlements de 1807, 1808 et 1
 L'avance de vingt ans est le contrat uchronique de la fiche. Le récit la traduit par une intégration des marchés, un financement des équipements et des capacités d'atelier précoces dans les bassins moteurs ; il ne prétend pas établir une série statistique contrefactuelle. Les approvisionnements en coton, la capacité financière de guerre et l'acceptation britannique à Vienne constituent ses points les plus incertains.
 
 Les grandes crises militaires et politiques ultérieures restent reconnaissables parce que leurs causes dépassent le blocus. Leur déroulement exact ne saurait être tenu pour acquis après la divergence : le texte conserve les ressorts et les issues nécessaires à sa trajectoire, sans reproduire les effectifs ni toutes les batailles de l'histoire réelle.
+
+## Repère cartographique
+
+- [Berlin, coordonnées géographiques](https://fr.wikipedia.org/wiki/Berlin) : 52° 31′ N, 13° 23′ E, soit 52,5167 et 13,3833 degrés décimaux. Ce point représente la ville où le décret est signé ; il ne prétend pas identifier la salle de signature.
