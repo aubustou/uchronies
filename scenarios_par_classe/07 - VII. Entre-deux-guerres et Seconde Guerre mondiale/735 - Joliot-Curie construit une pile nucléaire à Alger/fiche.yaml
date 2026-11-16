@@ -90,7 +90,7 @@ entites:
   organisations:
     - college-de-france
     - france-libre
-    - commissariat-a-lenergie-atomique
+    - cea
     - tube-alloys
 relations:
   variantes: []

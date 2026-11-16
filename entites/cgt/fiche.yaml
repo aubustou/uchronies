@@ -2,3 +2,5 @@ schema_version: 1
 slug: cgt
 nom: CGT
 type: organisation
+alias:
+- Confédération générale du travail

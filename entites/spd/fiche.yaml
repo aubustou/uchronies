@@ -2,3 +2,5 @@ schema_version: 1
 slug: spd
 nom: SPD
 type: organisation
+alias:
+- Parti social-démocrate d’Allemagne (SPD)

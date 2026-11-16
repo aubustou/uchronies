@@ -2,3 +2,5 @@ schema_version: 1
 slug: comite-francais-de-la-liberation-nationale
 nom: Comité français de la Libération nationale
 type: organisation
+alias:
+- Comité français de libération nationale

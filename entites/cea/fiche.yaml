@@ -2,3 +2,5 @@ schema_version: 1
 slug: cea
 nom: CEA
 type: organisation
+alias:
+- Commissariat à l’énergie atomique

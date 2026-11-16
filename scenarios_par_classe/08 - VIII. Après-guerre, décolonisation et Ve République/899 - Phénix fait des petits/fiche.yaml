@@ -54,7 +54,7 @@ editorial:
   - prototypes-reveles
 entites:
   organisations:
-  - commissariat-a-lenergie-atomique
+  - cea
   - edf
 relations:
   variantes: []
