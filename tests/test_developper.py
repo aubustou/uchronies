@@ -25,6 +25,8 @@ from uchronies.developper import (
     developpe,
     est_premisse_a_developper,
     est_prochaine_premisse_de_cycle,
+    execute,
+    exige_identite_git,
     lance_agent,
     nom_branche,
     options_merge_request,
@@ -676,6 +678,56 @@ class TestExecutionDesCommandes(unittest.TestCase):
             resout_outil("outil-qui-nexiste-pas")
 
         self.assertIn("outil-qui-nexiste-pas", str(capture.exception))
+
+    def test_une_identite_git_incomplete_est_signalee(self) -> None:
+        for cle_manquante in ("user.name", "user.email"):
+            with self.subTest(cle=cle_manquante):
+
+                def configuration(
+                    _racine: Path, arguments: list[str], **_options: object
+                ) -> subprocess.CompletedProcess[str]:
+                    valeur = "" if arguments[-1] == cle_manquante else "Valeur configurée"
+                    return subprocess.CompletedProcess(arguments, 1 if not valeur else 0, valeur, "")
+
+                with patch("uchronies.developper.commande", side_effect=configuration):
+                    with self.assertRaises(ErreurAutomatisation) as capture:
+                        exige_identite_git(RACINE_DEPOT)
+
+                message = str(capture.exception)
+                self.assertIn(cle_manquante, message)
+                self.assertIn(f"git config --global {cle_manquante}", message)
+
+    def test_une_identite_git_complete_est_acceptee(self) -> None:
+        reponses = [
+            subprocess.CompletedProcess([], 0, "Ada Lovelace\n", ""),
+            subprocess.CompletedProcess([], 0, "ada@example.net\n", ""),
+        ]
+        with patch("uchronies.developper.commande", side_effect=reponses) as appel:
+            exige_identite_git(RACINE_DEPOT)
+
+        self.assertEqual(
+            [invocation.args[1] for invocation in appel.call_args_list],
+            [["git", "config", "--get", "user.name"], ["git", "config", "--get", "user.email"]],
+        )
+
+    def test_l_identite_git_est_controlee_avant_de_resoudre_l_agent(self) -> None:
+        args = argparse.Namespace(depot=None, numero=None, dry_run=False, agent="codex")
+        uchronie = uchronie_de_test(dossier=RACINE_DEPOT / "scenarios_par_classe" / "scenario-de-test")
+        with (
+            patch("uchronies.developper.racine_depot", return_value=RACINE_DEPOT),
+            patch("uchronies.developper.choisit_premisse", return_value=uchronie),
+            patch("uchronies.developper.exige_modules_qualite"),
+            patch("uchronies.developper.exige_depot_propre"),
+            patch(
+                "uchronies.developper.exige_identite_git",
+                side_effect=ErreurAutomatisation("Identité Git incomplète"),
+            ),
+            patch("uchronies.developper.resout_outil", return_value="outil") as resolution,
+        ):
+            with self.assertRaises(ErreurAutomatisation):
+                execute(args)
+
+        resolution.assert_called_once_with("git")
 
     @unittest.skipUnless(shutil.which("git"), "Git n'est pas installé sur cette machine.")
     def test_la_racine_se_deduit_de_git_et_non_du_fichier_installe(self) -> None:
