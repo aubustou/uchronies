@@ -1,0 +1,6 @@
+schema_version: 1
+slug: cnil
+nom: CNIL
+type: organisation
+alias:
+  - Commission nationale de l’informatique et des libertés (CNIL)

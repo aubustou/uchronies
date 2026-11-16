@@ -2,3 +2,5 @@ schema_version: 1
 slug: dcri
 nom: DCRI
 type: organisation
+alias:
+  - Direction centrale du renseignement intérieur (DCRI)

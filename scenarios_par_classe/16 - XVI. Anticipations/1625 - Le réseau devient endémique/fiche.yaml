@@ -142,12 +142,12 @@ entites:
     - Bastien Levasseur
     - Rémi Coste
   organisations:
-    - Agence nationale de la sécurité des systèmes d’information (ANSSI)
-    - Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP)
-    - Europol
-    - Commission nationale de l’informatique et des libertés (CNIL)
-    - Commission européenne
-    - Conseil de l’Union européenne
+    - anssi
+    - autorite-de-regulation-des-communications-electroniques-des-postes-et-de-la-distribution-de-la-presse-arcep
+    - europol
+    - cnil
+    - commission-europeenne
+    - conseil-de-lunion-europeenne
 relations:
   variantes: []
   scenarios_apparentes: []

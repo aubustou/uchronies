@@ -2,3 +2,5 @@ schema_version: 1
 slug: united-states-navy
 nom: United States Navy
 type: organisation
+alias:
+  - US Navy

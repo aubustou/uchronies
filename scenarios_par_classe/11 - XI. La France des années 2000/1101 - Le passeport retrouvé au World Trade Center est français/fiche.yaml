@@ -90,11 +90,11 @@ entites:
     - direction-de-la-surveillance-du-territoire-dst
     - renseignements-generaux-rg
     - direction-generale-de-la-securite-exterieure-dgse
-    - direction-centrale-du-renseignement-interieur-dcri
+    - dcri
     - fbi
     - cia
     - al-qaida
     - otan
-    - commission-nationale-de-linformatique-et-des-libertes-cnil
+    - cnil
     - delegation-parlementaire-au-renseignement
     - tracfin
