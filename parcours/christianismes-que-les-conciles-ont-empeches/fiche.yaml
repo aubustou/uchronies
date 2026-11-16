@@ -21,3 +21,5 @@ membres:
   role: La pauvreté personnelle des évêques renforce le pouvoir des gardiens du patrimoine collectif.
 - scenario: les-images-sont-interdites-des-le-ive-siecle
   role: L’interdit de la figuration sacrée déplace le pouvoir vers les voix, les signes et les archives.
+- scenario: chaque-eveche-possede-un-conseil-de-femmes
+  role: La double attestation féminine des biens charitables institue un contre-pouvoir patrimonial durable.

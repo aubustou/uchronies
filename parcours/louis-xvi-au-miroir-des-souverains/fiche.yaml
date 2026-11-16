@@ -1,0 +1,140 @@
+id: louis-xvi-au-miroir-des-souverains
+type: miroir
+titre: Louis XVI au miroir des souverains
+question: >-
+  La forme prise par la Révolution française dépendait-elle du caractère de Louis
+  XVI, ou des contradictions qu’aucun souverain n’aurait pu résoudre ?
+resume: >-
+  Trente-deux expériences conservent Louis XVI sur le trône et font varier son
+  tempérament, sa philosophie du pouvoir ou ses capacités, afin de comparer leurs
+  effets jusqu’en 1815 au plus tard.
+niveau_editorial: atelier
+membres:
+  - scenario: louis-xvi-possede-le-caractere-de-charles-x
+    role: >-
+      Le tempérament du comte d’Artois est isolé de sa biographie et greffé sur la
+      position historique de Louis XVI.
+  - scenario: louis-xvi-avec-la-personnalite-de-francois-ier
+    role: >-
+      Le prestige, le mécénat et l’ambition extérieure éprouvent la solvabilité de
+      la monarchie.
+  - scenario: louis-xvi-avec-la-personnalite-de-henri-iv
+    role: >-
+      Le compromis personnel et l’énergie politique affrontent les privilèges
+      qu’une simple conciliation ne peut abolir.
+  - scenario: louis-xvi-avec-la-personnalite-de-charles-v-le-sage
+    role: >-
+      La patience administrative cherche à neutraliser la crise par quinze ans de
+      réforme cohérente.
+  - scenario: louis-xvi-avec-la-personnalite-de-philippe-le-bel
+    role: >-
+      La centralisation juridique et financière brise les résistances au risque de
+      mobiliser le royaume contre elle.
+  - scenario: louis-xvi-avec-la-personnalite-de-philippe-auguste
+    role: >-
+      L’alliance du roi avec villes et administrateurs isole les privilégiés et
+      crée de nouveaux prétendants au pouvoir.
+  - scenario: louis-xvi-avec-le-destin-de-charles-vi
+    role: >-
+      L’incapacité intermittente du roi force la monarchie à définir une
+      souveraineté capable de fonctionner sans lui.
+  - scenario: louis-xvi-avec-la-personnalite-de-clovis-ier
+    role: >-
+      Le Clovis des chroniques transforme institutions et armée en fidélités
+      personnelles au souverain.
+  - scenario: l-universelle-araigne
+    role: >-
+      La ruse de Louis XI dissout les coalitions jusqu’au jour où ses intrigues
+      menacent toute confiance politique.
+  - scenario: le-roi-soleil-deuxieme-service
+    role: >-
+      La conception louis-quatorzienne du pouvoir tente de sauver par la
+      centralisation le système qu’elle a contribué à épuiser.
+  - scenario: le-roi-citoyen-avant-l-heure
+    role: >-
+      Le compromis avec la bourgeoisie et la représentation limite l’absolutisme
+      sans résoudre la question sociale.
+  - scenario: le-lion
+    role: >-
+      L’offensive de Louis VIII contre l’Angleterre soumet la monarchie endettée à
+      l’épreuve d’une guerre résolue.
+  - scenario: le-batailleur
+    role: >-
+      La justice royale de Louis VI place le souverain à la tête d’un mouvement
+      antiseigneurial qu’il ne contrôle pas nécessairement.
+  - scenario: le-premier-valois
+    role: >-
+      L’honneur militaire de Philippe VI fait dépendre la légitimité du roi de ses
+      engagements contre la Grande-Bretagne.
+  - scenario: le-dernier-valois
+    role: >-
+      L’arbitrage administratif d’Henri III bascule dans la violence lorsqu’une
+      faction paraît menacer l’existence du trône.
+  - scenario: le-roi-philosophe
+    role: >-
+      Le devoir stoïcien de Marc Aurèle oblige le roi à juger moralement sa propre
+      autorité absolue.
+  - scenario: le-premier-serviteur-de-l-etat
+    role: >-
+      Le despotisme éclairé de Frédéric II réforme la France sans reconnaître aux
+      Français le droit de gouverner.
+  - scenario: le-reformateur-impatient
+    role: >-
+      Joseph II réunit toutes les oppositions en voulant transformer trop de
+      choses simultanément.
+  - scenario: le-penaliste-humaniste
+    role: >-
+      Pierre-Léopold réforme la justice pénale avant que la souveraineté et les
+      finances ne soient réglées.
+  - scenario: le-souverain-du-repentir
+    role: >-
+      La morale d’Ashoka confronte guerre, peine, colonies et esclavage aux limites
+      volontaires que le pouvoir accepte de s’imposer.
+  - scenario: le-souverain-pluraliste
+    role: >-
+      Akbar détache la légitimité de l’uniformité catholique et fait de la
+      diversité religieuse une technique de gouvernement.
+  - scenario: le-modernisateur-brutal
+    role: >-
+      Pierre le Grand réorganise par contrainte les ressources techniques d’une
+      France déjà moderne.
+  - scenario: le-roi-sergent
+    role: >-
+      Frédéric-Guillaume Ier assainit la cour et l’armée en supprimant les dépenses
+      qui reliaient aussi la noblesse au roi.
+  - scenario: l-empereur-lettre
+    role: >-
+      Kangxi oppose le mérite administratif aux offices qui sont à la fois
+      fonctions publiques, patrimoines privés et pouvoirs politiques.
+  - scenario: le-pacificateur-institutionnel
+    role: >-
+      Tokugawa Ieyasu construit un ordre moins dépendant de la personne du roi,
+      mais susceptible de figer ses hiérarchies.
+  - scenario: le-roi-constitutionnel-par-interet
+    role: >-
+      Guillaume III échange la limitation de la couronne contre le consentement à
+      l’impôt et la solidité du crédit public.
+  - scenario: le-legislateur-imperial
+    role: >-
+      Soliman entreprend une unité juridique monarchique qui doit choisir quelles
+      inégalités abolir ou codifier.
+  - scenario: la-souveraine-stratege
+    role: >-
+      Élisabeth Ire fait de la consultation, de l’image et de l’arbitrage des
+      factions les instruments de la survie du trône.
+  - scenario: les-frontieres-de-la-grandeur
+    role: >-
+      Hadrien économise les conquêtes, parcourt les provinces et consolide la
+      puissance territoriale sans résoudre la fiscalité.
+  - scenario: tout-changer-pour-conserver
+    role: >-
+      Marie-Thérèse réforme assez pour préserver la dynastie, au risque de coaliser
+      les traditions qu’elle veut sauver.
+  - scenario: le-prophete-de-versailles
+    role: >-
+      Mahomet transforme les Lumières en religion politique et le roi en prophète
+      d’un ordre nouveau.
+  - scenario: le-roi-qui-n-avait-pas-besoin-de-brumaire
+    role: >-
+      Napoléon tente d’accomplir depuis le trône les transformations que la
+      Révolution rendra historiquement possibles.

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: alexandre-petion
+nom: Alexandre Pétion
+fictif: false
+nom_de_tri: Pétion, Alexandre
+qualite: Chef militaire et dirigeant républicain haïtien
+alias:
+- Pétion
+naissance: '1770'
+mort: '1818'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alexandre_Pétion

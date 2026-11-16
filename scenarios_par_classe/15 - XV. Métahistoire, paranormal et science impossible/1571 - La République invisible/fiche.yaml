@@ -1,0 +1,66 @@
+schema_version: 2
+numero: '1571'
+slug: la-republique-invisible
+titre: La République invisible
+resume: >-
+  En 1976, Gelli transforme P2 en chaîne de commandement parallèle : des responsables de l’État italien obéissent à la loge avant leurs supérieurs. La découverte des listes de membres en mars 1981 révèle une autorité clandestine effective, au-delà du réseau d’influence historique.
+date_divergence: '1976'
+precision_date: annee
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    Le réseau P2 préexiste ; sa transformation en commandement parallèle contraignant commence en 1976 et sa découverte survient en mars 1981.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1976, en Italie, Licio Gelli consolide son contrôle sur la loge maçonnique Propaganda Due, dite P2, dont les réseaux comprennent des responsables politiques, des militaires, des agents du renseignement, des financiers et des personnalités influentes. Dans cette histoire alternative, Gelli parvient à transformer cette organisation d’influence en véritable chaîne de commandement clandestine : des membres occupant des postes stratégiques dans l’État italien s’engagent à appliquer les décisions de la loge avant celles de leurs supérieurs institutionnels. Lorsque les enquêteurs découvrent en mars 1981 des listes de membres de P2, ils mettent au jour non seulement un vaste réseau d’influence, mais l’existence d’un gouvernement parallèle exerçant depuis plusieurs années une autorité effective sur une partie de la République italienne.
+notes_conception: >-
+  - Reconstituer la structure de commandement parallèle et ses mécanismes de discipline.
+
+  - Explorer les liens avec les services secrets, la finance, la presse et les institutions judiciaires.
+
+  - Examiner les conséquences sur les violences politiques des années de plomb.
+
+  - Déterminer la réaction des responsables politiques non affiliés à la loge.
+
+  - Étudier les conséquences internationales, notamment pour l’OTAN et les partenaires européens.
+
+  - Distinguer les activités historiques documentées de P2 de l’autorité supplémentaire que lui donne la divergence.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Les réseaux d’influence de P2 constituent l’ancrage historique ; leur transformation en chaîne d’obéissance prioritaire à partir de 1976 est contrefactuelle. Le développement distingue les activités documentées de la loge des ordres et des sanctions qui fondent cette autorité parallèle.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - institutionnelle
+  - militaire
+  - economique
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment rétablir l’autorité d’un État lorsque ses agents ont une chaîne d’obéissance concurrente et secrète ?
+entites:
+  personnages: []
+  personnages_libres:
+  - Licio Gelli
+  organisations:
+  - Propaganda Due
+  - Services de renseignement italiens
+  - OTAN
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Rome, Italie
+  latitude: 41.903
+  longitude: 12.496

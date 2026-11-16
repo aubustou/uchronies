@@ -1,0 +1,65 @@
+schema_version: 2
+numero: '1001501'
+slug: le-formosan-etait-bien-formosan
+titre: Le Formosan était bien formosan
+resume: >-
+  En 1704, George Psalmanazar décrit à Londres son véritable pays : une civilisation de Formose sous suzeraineté japonaise, dotée de sa langue et de son écriture. Les voyageurs européens n’en rapportent aucune information concordante, et le témoignage authentique passe pour une mystification.
+date_divergence: '1704'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    La civilisation, sa langue, sa suzeraineté japonaise et la naissance formosane de Psalmanazar précèdent l’ouvrage de 1704. Leurs origines politiques et culturelles restent à reconstruire séparément.
+source_idee:
+  type: inspiration
+  auteur: George Psalmanazar
+  oeuvre: An Historical and Geographical Description of Formosa
+  support: livre
+  element: >-
+    Rendre authentiques l’origine du voyageur et la civilisation décrite, en reconstruisant l’histoire alternative de Formose nécessaire à leur existence.
+premisse_complete: >-
+  En 1704, à Londres, dans le royaume d’Angleterre, un jeune homme se faisant appeler George Psalmanazar publie An Historical and Geographical Description of Formosa, un ouvrage dans lequel il se présente comme originaire de l’île de Formose, située au large de la Chine, et décrit une société gouvernée sous la suzeraineté de l’empereur du Japon, possédant sa propre langue écrite, ses institutions, ses coutumes et des pratiques religieuses comprenant des sacrifices humains. Dans cette histoire alternative, le récit de Psalmanazar est entièrement authentique : il est réellement né à Formose, la société qu’il décrit existe et les caractères de son alphabet appartiennent à une langue effectivement parlée sur l’île. Les Européens découvrent ainsi, par l’intermédiaire d’un voyageur dont l’apparence et la biographie suscitent la méfiance, une civilisation asiatique radicalement différente de celle que connaissent les marchands et les missionnaires. Les accusations de mystification portées contre Psalmanazar résultent de l’impossibilité des savants européens à faire correspondre ses témoignages avec les informations provenant des autres régions de Formose.
+notes_conception: |-
+  - Reconstituer la géographie politique de Formose et déterminer comment l’île est passée sous une forme de domination japonaise.
+  - Développer l’histoire de la langue et de l’écriture formosanes décrites par Psalmanazar.
+  - Examiner la coexistence de cette civilisation avec les populations autochtones de Taïwan et les puissances commerciales asiatiques et européennes.
+  - Conserver les aspects dérangeants de ses descriptions, notamment les sacrifices humains, sans les atténuer ni les généraliser à toutes les populations de l’île.
+  - Étudier les conséquences de la découverte d’un système d’écriture inconnu par les savants européens.
+  - Explorer les réactions des missionnaires, des marchands néerlandais et des autorités japonaises.
+  - Déterminer pourquoi les autres voyageurs et les diplomates ne possèdent aucune information concordante sur cette civilisation.
+  - Examiner la postérité de Psalmanazar lorsqu’un véritable voyage à Formose permet enfin de vérifier ses affirmations.
+
+  Cette branche est indépendante des autres scénarios du parcours. L’authenticité du voyageur exige une histoire politique, linguistique et religieuse alternative de Taïwan, et ne se réduit pas à un changement d’identité personnelle. Les pratiques de la société décrite ne sont pas attribuées à toutes les populations historiques de l’île.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - culturelle
+  - politique
+  - religieuse
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment croire un voyageur authentique lorsque la civilisation qu’il décrit échappe à tous les autres réseaux d’information ?
+entites:
+  personnages: []
+  personnages_libres:
+  - George Psalmanazar
+  organisations: []
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Londres, Angleterre
+  latitude: 51.507
+  longitude: -0.128
+- nom: Formose, Asie orientale
+  latitude: 23.7
+  longitude: 121

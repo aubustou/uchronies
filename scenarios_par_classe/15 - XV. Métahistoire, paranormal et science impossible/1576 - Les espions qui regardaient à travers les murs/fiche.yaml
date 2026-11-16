@@ -1,0 +1,61 @@
+schema_version: 2
+numero: '1576'
+slug: les-espions-qui-regardaient-a-travers-les-murs
+titre: Les espions qui regardaient à travers les murs
+resume: >-
+  Dès 1972, les recherches parapsychologiques financées par la CIA démontrent une vision à distance réellement exploitable. Les programmes militaires qui mèneront à STARGATE développent cet espionnage psychique, tandis que les évaluations publiques en dissimulent l’efficacité.
+date_divergence: '1972'
+precision_date: annee
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    Les premières expériences financées à partir de 1972 établissent dans cette branche une perception à distance fiable ; le nom STARGATE désigne une étape ultérieure de la succession des programmes.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À partir de 1972, aux États-Unis, la CIA finance des recherches sur les phénomènes parapsychologiques, notamment la vision à distance, dans l’espoir de recueillir des renseignements sur des lieux et des événements inaccessibles aux moyens d’espionnage conventionnels. Ces travaux sont ensuite poursuivis dans plusieurs programmes militaires, dont ceux regroupés sous le nom STARGATE. Dans cette histoire alternative, les chercheurs découvrent dès les premières expériences que certains individus possèdent réellement la capacité d’observer mentalement des lieux éloignés, de décrire des installations secrètes et d’obtenir des informations vérifiables sans déplacement physique. Les services de renseignement américains développent clandestinement cette capacité pendant la guerre froide, tandis que les évaluations publiques ultérieures minimisent volontairement l’efficacité des résultats.
+notes_conception: >-
+  - Déterminer les mécanismes de perception à distance et les conditions nécessaires à son fonctionnement.
+
+  - Explorer les moyens permettant de protéger un secret contre une observation psychique.
+
+  - Examiner les conséquences sur la dissuasion nucléaire et les services de renseignement soviétiques.
+
+  - Étudier les possibilités de perception du passé ou du futur, sans les supposer acquises dès le départ.
+
+  - Explorer les implications pour la vie privée, la justice et les libertés individuelles.
+
+  - Développer les rivalités entre les services qui maîtrisent cette capacité et ceux qui refusent d’y croire.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Le financement des recherches à partir de 1972 est historique ; la vision à distance fiable et la dissimulation ultérieure de son efficacité sont contrefactuelles. Cette capacité n’implique pas automatiquement la perception du passé ou du futur, qui demanderait une hypothèse supplémentaire.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - militaire
+  - politique
+  - sociale
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Que devient le secret stratégique lorsqu’un individu peut observer une installation sans s’y rendre ni y introduire un appareil ?
+entites:
+  personnages: []
+  personnages_libres: []
+  organisations:
+  - CIA
+  - DIA
+  - Programme STARGATE
+relations:
+  variantes: []
+  scenarios_apparentes: []

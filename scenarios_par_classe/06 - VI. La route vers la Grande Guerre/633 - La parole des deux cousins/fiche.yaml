@@ -3,12 +3,12 @@ numero: '633'
 slug: la-parole-des-deux-cousins
 titre: La parole des deux cousins
 resume: >-
-  En juillet 1905, Nicolas II refuse de désavouer le traité secret de Björkö
-  conclu avec Guillaume II. Son application, après la guerre russo-japonaise,
-  ouvre une crise entre la Russie, l’Allemagne et la France sur l’avenir de
-  l’alliance franco-russe.
-date_divergence: '1905-07'
-precision_date: mois
+  Le 31 juillet 1905, à Peterhof, Nicolas II impose l’application du traité de Björkö malgré Lamsdorff.
+  Le pacte germano-russe échoue en 1909 ; la France retrouve ensuite une alliance russe affaiblie,
+  au prix d’un effort militaire accru et d’une dépendance navale britannique, sans garantie de paix
+  en 1914.
+date_divergence: '1905-07-31'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
@@ -16,29 +16,43 @@ entites:
   personnages:
     - nicolas-ii
     - guillaume-ii
-  personnages_libres:
-    - Vladimir Lamsdorff
-premisse_complete: |-
-  En juillet 1905, après avoir signé à Björkö, dans le golfe de Finlande, un
-  traité secret d’assistance militaire mutuelle avec l’empereur allemand
-  Guillaume II, le tsar Nicolas II de Russie refuse de revenir sur son engagement
-  malgré l’opposition de son ministre des Affaires étrangères Vladimir Lamsdorff,
-  qui juge le traité incompatible avec l’alliance franco-russe.
-
-  Nicolas II impose son application après la conclusion de la guerre
-  russo-japonaise, ouvrant une crise diplomatique entre la Russie, l’Allemagne et
-  la France.
-notes_conception: |-
-  Explorer les réactions de Paris et de Londres, la capacité financière allemande
-  à soutenir la Russie, les effets sur la révolution russe de 1905, le devenir de
-  l’alliance franco-russe, les rivalités austro-russes dans les Balkans et la
-  formation éventuelle d’un système d’alliances européen radicalement différent.
-
-  Ne pas présupposer que le traité survit durablement ni qu’il empêche
-  automatiquement la Première Guerre mondiale.
+    - vladimir-lamsdorff
+    - serge-witte
+    - vladimir-kokovtsov
+    - alexandre-izvolski
+    - bernhard-von-bulow
+    - edward-grey
+    - serguei-sazonov
+    - paul-cambon
+    - stephen-pichon
+    - alois-lexa-von-aehrenthal
+    - piotr-stolypine
+    - maurice-rouvier
+    - georges-clemenceau
+    - raymond-poincare
+    - jean-jaures
+    - joseph-joffre
+    - theobald-von-bethmann-hollweg
+  personnages_libres: []
+premisse_complete: >-
+  À Peterhof, le 31 juillet 1905, Nicolas II refuse de neutraliser le traité signé à Björkö le 24
+  juillet et interdit à Lamsdorff de subordonner son exécution à l’adhésion française. Après Portsmouth,
+  le pacte entre en vigueur : Paris conditionne ses nouveaux concours financiers, tandis que les
+  avances allemandes ne suffisent pas à remplacer son marché. La répression et les réformes russes
+  se poursuivent sous contrainte budgétaire. La crise bosniaque révèle la priorité accordée par Berlin
+  à Vienne ; un protocole alternatif met fin aux clauses militaires le 18 juin 1909. La coopération
+  franco-russe se reconstruit avec des garanties écrites et des programmes ferroviaires retardés.
+  La France renforce ses effectifs et sa coopération navale avec Londres. Au 31 mai 1914, les crises
+  ont été contenues, mais ni les consultations persistantes entre les empires ni les alliances restaurées
+  ne garantissent la paix européenne.
+notes_conception: >-
+  La signature du 24 juillet 1905 est historique. L’audience du 31 juillet à Peterhof est une scène
+  alternative datée par le récit, sans prétention documentaire. Les avances bancaires, les protocoles
+  de 1909 et 1910 et les dialogues sont fictifs. L’état final du 31 mai 1914 ne permet pas de conclure
+  que la Grande Guerre sera évitée.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VI
@@ -55,3 +69,18 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+  - nom: Peterhof, résidence impériale, Russie
+    latitude: 59.88333
+    longitude: 29.9
+editorial:
+  question_centrale: Une parole dynastique peut-elle déplacer une alliance sans déplacer les capitaux,
+    les voies ferrées et les intérêts de ses partenaires ?
+  singularite: Un pacte effectivement appliqué puis abandonné laisse des dettes, des retards militaires
+    et une méfiance qui survivent à sa disparition.
+  conflit_structurant: La fidélité personnelle des souverains affronte les obligations militaires
+    concurrentes et les capacités financières qui rendent une garantie opératoire.
+  motifs:
+    - homme-providentiel
+    - empire-des-flux
+    - ordre-et-liberte-liberte-et-ordre

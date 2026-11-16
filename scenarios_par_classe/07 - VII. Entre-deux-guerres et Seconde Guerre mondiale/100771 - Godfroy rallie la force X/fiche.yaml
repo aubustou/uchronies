@@ -2,37 +2,78 @@ schema_version: 2
 numero: '100771'
 slug: godfroy-rallie-la-force-x
 titre: Godfroy rallie la force X
-resume: >-
-  À Alexandrie, l’amiral Godfroy engage la force X dans la guerre : de Gaulle
-  possède d’emblée en Méditerranée une véritable escadre française libre.
+resume: Le 25 juin 1940, à Alexandrie, Godfroy maintient la force X au combat. Son escadre renforce
+  la France libre en Méditerranée, mais sa souveraineté dépend des équipages, des ateliers et du
+  ravitaillement alliés.
 date_divergence: '1940-06-25'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  Le 25 juin 1940, à Alexandrie, le contre-amiral René-Émile Godfroy refuse
-  l’accord qui devait immobiliser la force X française sous surveillance
-  britannique. Suivant l’exemple de son aide de camp Honoré d’Estienne d’Orves,
-  il décide de poursuivre la guerre avec son escadre, met ses bâtiments à la
-  disposition de la lutte contre l’Axe et annonce qu’il les commande désormais
-  comme une force navale française combattante.
-notes_conception: >-
-  Distinguer cette escadre de quelques navires isolés : Godfroy apporte à Muselier
-  un amiral, des équipages et une capacité méditerranéenne déjà constituée. Le
-  scénario doit aussi explorer les frictions entre souveraineté navale française et
-  commandement britannique en Méditerranée.
+premisse_complete: Le 25 juin 1940, à bord du Duquesne à Alexandrie, le vice-amiral René-Émile Godfroy
+  refuse par avance le principe de l’immobilisation de la force X. Encouragé par Honoré d’Estienne
+  d’Orves, il maintient son escadre dans la guerre contre l’Axe, puis accepte l’autorité politique
+  de de Gaulle et l’organisation navale de Muselier. Une convention alternative du 12 août articule
+  commandement national et direction opérationnelle britannique. Jusqu’au 8 mai 1945, les navires
+  participent aux transports, escortes, évacuations et appuis alliés sans renverser seuls les campagnes
+  de Méditerranée. Les déficits de spécialistes, l’usure et les ressources britanniques limitent
+  leur autonomie. D’Estienne d’Orves reste en service et survit ; la réunification des marines françaises
+  disperse l’escadre en 1943, tout en laissant un précédent de coopération et des conflits de mémoire,
+  de droits et de souveraineté.
+notes_conception: Le récit distingue la décision alternative du 25 juin de l’accord historique d’Alexandrie
+  du 7 juillet 1940. Godfroy est alors vice-amiral. La convention du 12 août, les effectifs et les
+  pertes propres à cette branche sont fictifs ; la poursuite du combat ne supprime ni Mers el-Kébir,
+  ni la défaite en Grèce, ni le sabordage de Toulon.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
   plausibilite: historique
-  echelle: mondiale
-  dominantes: [militaire, politique, institutionnelle]
-  tonalites: [epique, ambigue]
+  echelle: europeenne
+  dominantes:
+  - militaire
+  - institutionnelle
+  - politique
+  - sociale
+  tonalites:
+  - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - muselier-reste-a-vichy
+  - de-gaulle-reussit-trop-bien
+lieux_divergence:
+- nom: À bord du Duquesne, port d’Alexandrie, Égypte
+  latitude: 31.19
+  longitude: 29.872
+editorial:
+  question_centrale: Comment conserver une souveraineté navale lorsque combattre exige les moyens
+    et les ordres d’un allié ?
+  singularite: Une escadre déjà constituée rallie la guerre, mais sa continuité se négocie par les
+    spécialités des équipages, les réparations, les soldes et les archives autant que par les opérations.
+  conflit_structurant: Godfroy défend le commandement français face aux nécessités opérationnelles
+    britanniques et à l’autorité politique de la France libre ; les hommes paient cette continuité
+    par les pertes et la séparation.
+  motifs:
+  - idee-devenue-institution
+  - victoire-empoisonnee
+entites:
+  personnages:
+  - rene-emile-godfroy
+  - honore-d-estienne-d-orves
+  - andrew-cunningham
+  - emile-muselier
+  - charles-de-gaulle
+  - philippe-auboyneau
+  - georges-catroux
+  - francois-darlan
+  - henri-giraud
+  - winston-churchill
+  organisations:
+  - Force X
+  - Forces navales françaises libres
+  - Royal Navy
+  - Comité français de la Libération nationale

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: aurelien
+nom: Aurélien
+fictif: false
+qualite: Empereur romain de 270 à 275, artisan de la réunification impériale
+alias:
+  - Lucius Domitius Aurelianus
+mort: '0275'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Aurélien_(empereur_romain)

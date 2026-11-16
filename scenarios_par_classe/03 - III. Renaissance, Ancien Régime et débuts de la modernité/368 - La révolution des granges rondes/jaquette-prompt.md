@@ -1,0 +1,5 @@
+# Jaquette — prompt de génération
+
+Image créée avec l’outil intégré imagegen, au format PNG 1024 × 1536. Illustration de fiction, sans prétention de restitution archéologique exacte.
+
+Peinture historique réaliste, portrait 2:3, sans texte. Bas-Limousin, domaine de la Rivière, automne 1756. Un maître charpentier et un compagnon en habits ruraux du XVIIIe siècle comparent sur tréteaux un gabarit de bois à une pièce à tenon et mortaise ; deux pièces semblables, copeaux et outils manuels à proximité. Derrière eux, charpente en cours de levage d’une grange ovalaire limousine basse, aux extrémités arrondies, partiellement couverte de chaume, murets de pierre et campagne vallonnée. La répétition des travées droites contraste avec l’extrémité courbe. Composition verticale immersive, geste de mesure central, lumière dorée, brume fraîche, tons bois miel, terre et chaume. Matières détaillées et construction plausible. Aucune machine moderne, aucun métal industriel apparent, aucune architecture monumentale. Ni titre, texte, chiffre lisible, logo, signature ou filigrane.

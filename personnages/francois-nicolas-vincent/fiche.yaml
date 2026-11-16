@@ -1,0 +1,12 @@
+schema_version: 1
+slug: francois-nicolas-vincent
+nom: François-Nicolas Vincent
+fictif: false
+nom_de_tri: Vincent, François-Nicolas
+qualite: Secrétaire général du ministère de la Guerre et militant cordelier
+naissance: '1767'
+mort: '1794-03-24'
+alias:
+- Vincent
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/François-Nicolas_Vincent

@@ -12,9 +12,13 @@ source_idee:
 premisse_complete: >-
   Dans le paréage de 1278, les communautés des vallées d’Andorre obtiennent d’être reconnues comme troisième partie institutionnelle aux côtés de l’évêque d’Urgell et du comte de Foix.
 notes_conception: Donner au pays une souveraineté représentative indigène dès son acte fondateur.
+lieux_divergence:
+  - nom: Lleida, Catalogne, Espagne
+    latitude: 41.6176
+    longitude: 0.62
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: II
@@ -24,8 +28,16 @@ classement:
   dominantes:
   - politique
   - institutionnelle
+  - sociale
   tonalites:
   - ambigue
+entites:
+  personnages_libres:
+  - Pere d’Urtx
+  - Roger-Bernat III de Foix
 relations:
   variantes: []
   scenarios_apparentes: []
+apport_original: >-
+  Le récit fait du consentement communal, plutôt que d’un troisième souverain,
+  le moteur d’une longue continuité institutionnelle andorrane.

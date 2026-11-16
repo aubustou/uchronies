@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jean-baptiste-bouchotte
+nom: Jean-Baptiste Bouchotte
+fictif: false
+nom_de_tri: Bouchotte, Jean-Baptiste
+qualite: Officier et ministre de la Guerre de la République
+naissance: '1754'
+mort: '1840'
+alias:
+- Bouchotte
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Baptiste_Bouchotte

@@ -1,0 +1,63 @@
+schema_version: 2
+numero: '1594'
+slug: elle-etait-la-depuis-toujours
+titre: Elle était là depuis toujours
+resume: >-
+  Le 2 mai 1933, un récit du Loch Ness révèle une véritable population de reptiles apparentés aux plésiosaures. Leur lignée a survécu depuis le Crétacé avant de coloniser le lac après la glaciation. Certains canulars, dont la photographie de 1934, discréditent pourtant cette découverte.
+date_divergence: '1933-05-02'
+precision_date: jour
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    La lignée survit à l’extinction d’il y a environ 66 millions d’années et colonise le bassin après la dernière glaciation. Le 2 mai 1933 date la publication du témoignage, non l’apparition de l’espèce ni le jour de son observation.
+source_idee:
+  type: inspiration
+  oeuvre: Récits du monstre du Loch Ness diffusés à partir de 1933
+  element: >-
+    Faire de Nessie une population reproductrice de reptiles survivants, sans rendre authentiques toutes les images attribuées au monstre.
+premisse_complete: >-
+  Le 2 mai 1933, en Écosse, le journal Inverness Courier rapporte le témoignage d’un couple ayant observé dans le Loch Ness un immense animal inconnu se déplaçant à la surface de l’eau. Dans cette histoire alternative, cette observation est authentique : le lac abrite une petite population reproductrice de grands reptiles aquatiques apparentés aux plésiosaures, dont les ancêtres ont survécu à l’extinction de la fin du Crétacé, il y a environ 66 millions d’années. Ces animaux ont colonisé le bassin du Loch Ness après la dernière période glaciaire grâce à des communications naturelles avec des réseaux aquatiques plus vastes. Les habitants des Highlands ont occasionnellement aperçu ces créatures au fil des siècles, mais leur existence demeure ignorée par la zoologie moderne. Les témoignages accumulés à partir de 1933 constituent les premières observations publiques largement diffusées d’une espèce préhistorique toujours vivante.
+notes_conception: |-
+  - Déterminer la biologie de cette lignée de reptiles, son évolution depuis le Crétacé et sa résistance aux eaux froides.
+  - Reconstituer les communications aquatiques permettant son implantation dans le Loch Ness.
+  - Établir la taille minimale d’une population reproductrice viable et ses ressources alimentaires.
+  - Explorer la possibilité d’autres populations présentes dans les lacs écossais, les mers profondes ou les réseaux souterrains.
+  - Examiner pourquoi les relevés sonar, les observations sous-marines et les analyses génétiques ne permettent pas d’identifier ces animaux.
+  - Étudier les conséquences de la capture, de la mort ou de la découverte d’un spécimen vivant.
+  - Explorer les répercussions sur la paléontologie et sur l’histoire évolutive des reptiles marins.
+  - Ne pas rendre automatiquement authentiques toutes les photographies prétendument prises de Nessie : certaines peuvent demeurer des canulars même si l’espèce existe.
+  - Conserver la photographie du « chirurgien » de 1934 comme un faux dont le sujet existe réellement ; explorer comment les preuves fabriquées discréditent des observations authentiques.
+  - Distinguer la survie ancienne de la lignée de l’histoire récente du lac ; aucune population n’est supposée avoir traversé sur place l’ensemble des glaciations.
+  - Si les campagnes scientifiques historiques sont maintenues, expliquer concrètement les résultats négatifs et les conditions d’échantillonnage dans ce monde où l’espèce existe.
+
+  Cette branche est indépendante des autres scénarios du parcours. Elle modifie l’histoire évolutive et la présence de l’espèce, sans poser de capacités surnaturelles. Les résultats scientifiques de notre histoire ne constituent pas une preuve de cette population alternative.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: speculative
+  echelle: regionale
+  dominantes:
+  - scientifique
+  - culturelle
+  - sociale
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment une découverte zoologique authentique peut-elle être discréditée par les fausses preuves que fabriquent ceux qui veulent y croire ?
+entites:
+  personnages: []
+  personnages_libres: []
+  organisations:
+  - Inverness Courier
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Loch Ness, Écosse
+  latitude: 57.3
+  longitude: -4.45

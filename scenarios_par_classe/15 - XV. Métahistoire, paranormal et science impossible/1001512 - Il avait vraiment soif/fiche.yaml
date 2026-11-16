@@ -1,0 +1,61 @@
+schema_version: 2
+numero: '1001512'
+slug: il-avait-vraiment-soif
+titre: Il avait vraiment soif
+resume: >-
+  Durant l’été 1995, les attaques de Canóvanas révèlent un véritable prédateur hématophage jusque-là isolé à Porto Rico. Madelyne Tolentino en décrit correctement l’anatomie, mais sa ressemblance avec une créature du film Species fait passer l’observation pour une invention.
+date_divergence: '1995'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    L’espèce vit à Porto Rico avant 1995. Les attaques de l’été révèlent l’expansion d’une population jusque-là confinée, sans dater arbitrairement son origine évolutive.
+source_idee:
+  type: inspiration
+  oeuvre: Témoignage de Madelyne Tolentino et premiers récits portoricains du Chupacabra
+  element: >-
+    Faire du prédateur décrit à Canóvanas une espèce réelle, sans authentifier automatiquement les créatures différentes des récits ultérieurs.
+premisse_complete: >-
+  Au cours de l’été 1995, à Canóvanas, sur l’île de Porto Rico, plusieurs habitants signalent des attaques nocturnes contre des chèvres, des moutons et d’autres animaux domestiques, dont certains cadavres présentent des blessures inhabituelles et semblent avoir perdu une grande quantité de sang. Madelyne Tolentino affirme avoir observé une créature bipède de petite taille, dotée de grands yeux sombres, de membres fins et d’excroissances sur le dos, rapidement associée aux attaques et surnommée Chupacabra, ou « suceur de chèvres ». Dans cette histoire alternative, son témoignage est authentique : une espèce prédatrice inconnue de la zoologie moderne existe réellement à Porto Rico, possède les caractéristiques anatomiques décrites par Tolentino et se nourrit principalement du sang de certains mammifères. Ses apparitions en 1995 correspondent à l’expansion soudaine d’une population jusque-là confinée à des habitats isolés de l’île. Les attaques provoquent une panique locale, tandis que les scientifiques et les autorités interprètent les observations comme des erreurs d’identification ou des inventions populaires.
+notes_conception: |-
+  - Déterminer l’origine évolutive du Chupacabra et ses rapports éventuels avec les mammifères ou les reptiles connus.
+  - Expliquer les adaptations physiologiques nécessaires à son régime hématophage.
+  - Reconstituer les habitats où l’espèce a pu survivre avant 1995.
+  - Identifier les facteurs déclenchant la multiplication des attaques contre les animaux domestiques.
+  - Distinguer les observations portoricaines d’origine des récits ultérieurs provenant du Mexique et du sud des États-Unis.
+  - Examiner les conséquences écologiques et sanitaires de l’apparition d’un nouveau prédateur.
+  - Déterminer si les créatures décrites ultérieurement comme des chiens ou coyotes dépilés appartiennent à la même espèce ou résultent de confusions ordinaires.
+  - Conserver l’étrange coïncidence avec le film Species, sans en déduire une origine extraterrestre.
+
+  Cette branche est indépendante des autres scénarios du parcours. L’espèce portoricaine et l’observation retenue sont authentiques. Les identifications ordinaires de canidés malades peuvent demeurer exactes, et la ressemblance avec une créature de cinéma ne fixe pas l’origine biologique du prédateur.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: speculative
+  echelle: locale
+  dominantes:
+  - scientifique
+  - sociale
+  - economique
+  tonalites:
+  - ambigue
+  - tragique
+editorial:
+  question_centrale: >-
+    Comment établir l’existence d’un prédateur réel lorsque son apparence ressemble trop à celle d’une créature de cinéma ?
+entites:
+  personnages: []
+  personnages_libres:
+  - Madelyne Tolentino
+  organisations: []
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Canóvanas, Porto Rico
+  latitude: 18.38
+  longitude: -65.9

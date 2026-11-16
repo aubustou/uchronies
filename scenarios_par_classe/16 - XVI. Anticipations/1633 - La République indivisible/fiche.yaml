@@ -1,0 +1,110 @@
+schema_version: 2
+numero: '1633'
+slug: la-republique-indivisible
+titre: La République indivisible
+resume: >-
+  Le 24 octobre 2026, plusieurs morts aux circonstances contestées font basculer
+  une nouvelle journée de manifestations. L’échec successif des enquêtes, des
+  médiations et des désarmements transforme peu à peu des violences encore
+  criminelles en lutte politique armée, puis en guerre civile sans front stable.
+date_divergence: '2026-10-24'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En France, le 24 octobre 2026, une nouvelle journée nationale de manifestations
+  contre la vie chère et la dégradation des services publics dégénère en
+  affrontements particulièrement graves entre manifestants, groupes violents et
+  forces de l’ordre.
+
+  Elle intervient une semaine après les violences du 17 octobre, marquées
+  notamment par l’incendie de l’hôtel de ville de Limoges, des pillages dans
+  plusieurs grandes villes et la reconnaissance par le ministre de l’Intérieur
+  Laurent Nuñez de graves défaillances dans le maintien de l’ordre. Alors que le
+  gouvernement de Sébastien Lecornu attribue une partie des violences à des
+  groupes d’ultragauche et que la responsabilité des différents acteurs fait
+  l’objet d’accusations contradictoires, plusieurs morts surviennent le 24 octobre
+  dans des circonstances immédiatement contestées.
+
+  Au lieu d’aboutir à une enquête acceptée par les différentes parties et à une
+  désescalade, ces événements provoquent une rupture durable entre plusieurs
+  mouvements politiques et les autorités nationales. Des groupes armés structurés
+  émergent au cours des mois suivants, certains prétendant protéger les
+  populations contre l’État, d’autres combattre les premiers. La succession de
+  représailles, de défections institutionnelles et d’affrontements organisés
+  transforme progressivement la crise française en guerre civile.
+notes_conception: |-
+  ## La frontière entre l’histoire et la branche
+
+  Les faits historiques s’arrêtent au 22 octobre 2026. L’incendie volontaire de
+  l’hôtel de ville de Limoges le 17 octobre, les violences commises dans plusieurs
+  villes, la crise au ministère de l’Intérieur, les accusations politiques
+  contradictoires, la proposition d’une commission d’enquête parlementaire et
+  l’appel à manifester le 24 octobre appartiennent au contexte documenté. Les
+  morts du 24 octobre et toutes leurs conséquences sont contrefactuels.
+
+  Le récit doit conserver cette ligne sans transformer une situation grave en
+  guerre civile rétrospective. Au 22 octobre, les voies judiciaires,
+  parlementaires, syndicales et politiques de règlement existent encore.
+
+  ## Franchir un seuil, non tracer aussitôt des frontières
+
+  La France ne se divise pas immédiatement en zones territoriales dotées de fronts
+  militaires et de gouvernements concurrents. La première question est plus
+  précise : à quel moment les violences cessent-elles d’être considérées comme des
+  crimes à réprimer pour devenir, aux yeux de certains acteurs, une lutte
+  politique armée durable ?
+
+  Le basculement passe par plusieurs échecs distincts :
+
+  - les circonstances des morts ne font pas l’objet d’un récit factuel commun ;
+  - les enquêtes judiciaires et parlementaires sont récusées avant leurs
+    conclusions ;
+  - les organisations politiques et syndicales ne parviennent plus à isoler les
+    groupes qui choisissent la violence ;
+  - les premières milices présentées comme défensives rendent l’armement du camp
+    adverse rationnel ;
+  - des agents publics, des élus locaux et des unités de sécurité commencent à
+    choisir quelles autorités ils reconnaissent.
+
+  ## Les institutions ne disparaissent pas d’un coup
+
+  Le scénario doit suivre la dégradation de la confiance envers la justice, la
+  police, les médias et les institutions électorales, mais aussi les tentatives de
+  médiation, les désaccords au sein des mouvements sociaux et les efforts des
+  collectivités pour maintenir les services publics. La guerre civile ne résulte
+  pas automatiquement des manifestations d’octobre : elle naît de l’échec
+  successif de plusieurs possibilités de désescalade.
+
+  Ce mécanisme distingue la fiche du « Feu derrière le barrage ». Celui-ci
+  prolonge une rationalité de gouvernement jusqu’à l’épuisement administratif ;
+  « La République indivisible » possède une divergence datée, où une crise encore
+  politiquement soluble franchit une série de seuils de violence irréversibles.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - sociale
+    - institutionnelle
+    - militaire
+  tonalites:
+    - tragique
+    - pessimiste
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - le-feu-derriere-le-barrage
+    - les-gilets-jaunes-declenchent-une-guerre-civile-diffuse
+apport_original: >-
+  Faire naître une guerre civile contemporaine non d’un partage territorial
+  immédiat, mais de l’échec successif des institutions capables d’établir les
+  faits, de désarmer les récits ennemis et d’empêcher des groupes initialement
+  défensifs de devenir des souverainetés armées.

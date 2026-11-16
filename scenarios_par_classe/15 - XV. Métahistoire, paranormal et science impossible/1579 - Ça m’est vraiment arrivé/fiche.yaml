@@ -1,0 +1,67 @@
+schema_version: 2
+numero: '1579'
+slug: ca-mest-vraiment-arrive
+titre: Ça m’est vraiment arrivé
+resume: >-
+  En 2023, les anecdotes d’Oussama Ammar deviennent virales. Ses rencontres avec un chef yakuza, un responsable d’Apple et les créateurs d’Inception sont pourtant authentiques : plus il raconte sa vie extraordinaire, plus son public le prend pour un fabulateur.
+date_divergence: '2023'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    Les aventures sont authentiques depuis son adolescence dans les années 1990 ; 2023 repère la diffusion virale de ses récits, sans dater artificiellement chacune des rencontres.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Entre son adolescence dans les années 1990 et sa reconversion en influenceur au cours des années 2020, l’entrepreneur franco-libanais Oussama Ammar, cofondateur en 2013 de l’accélérateur de start-up The Family à Paris, vit effectivement toutes les aventures personnelles extraordinaires qu’il raconte ensuite publiquement. Adolescent, il réalise notamment un site Internet pour un responsable du marketing d’Apple France ; devenu adulte, il participe au Japon à une partie de poker avec un chef de la criminalité organisée yakuza et rencontre en Inde, au Taj Mahal, Christopher Nolan et Leonardo DiCaprio, lors d’un échange qui contribue à la conception du film Inception, sorti en 2010. Dans cette histoire alternative, ces rencontres et ces exploits sont authentiques, même si leur accumulation paraît si invraisemblable que, lorsque des extraits de ses conférences deviennent viraux en 2023, des millions d’internautes considèrent ses souvenirs comme des inventions destinées à impressionner son public. Oussama Ammar possède réellement l’extraordinaire réseau de relations et le passé aventureux qu’il décrit, mais peine à en convaincre ceux qui l’écoutent.
+notes_conception: |-
+  - Constituer l’inventaire chronologique des anecdotes autobiographiques effectivement racontées par Ammar.
+  - Reconstituer les circonstances exactes de chacune des rencontres et vérifier leur compatibilité chronologique.
+  - Explorer les répercussions réelles de ses interventions sur la carrière des personnes rencontrées, notamment Christopher Nolan.
+  - Étudier comment un entrepreneur ayant réellement vécu des événements aussi improbables peut devenir célèbre comme raconteur d’histoires invraisemblables.
+  - Ne pas supposer que ses conseils économiques, ses opinions ou ses affirmations portant sur des tiers sont nécessairement exacts.
+  - Distinguer strictement ses anecdotes autobiographiques des accusations et des procédures judiciaires qui concernent ses activités professionnelles.
+  - Préserver le décalage comique entre une vie objectivement extraordinaire et une réputation publique de fabulateur.
+  - Conserver une transformation limitée du monde : Nolan réalise toujours Inception, DiCaprio y joue et Apple poursuit son histoire industrielle. Ammar était réellement présent à ces rencontres improbables.
+  - Explorer pourquoi des preuves authentiques ne suffisent pas nécessairement à convaincre un public auquel l’accumulation des souvenirs semble artificielle.
+
+  Cette branche est indépendante des autres scénarios du parcours. La véracité contrefactuelle des anecdotes autobiographiques retenues ne tranche aucune responsabilité professionnelle ou judiciaire et n’efface aucun préjudice. Tout ajout au corpus d’anecdotes doit être attribué et documenté avant d’étendre la prémisse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - culturelle
+  - sociale
+  - economique
+  tonalites:
+  - satirique
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment convaincre de la vérité de sa vie lorsque chaque souvenir authentique rend l’ensemble moins vraisemblable ?
+entites:
+  personnages:
+  - christopher-nolan
+  personnages_libres:
+  - Oussama Ammar
+  - Leonardo DiCaprio
+  organisations:
+  - The Family
+  - Apple France
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.857
+  longitude: 2.352
+- nom: Taj Mahal, Agra, Inde
+  latitude: 27.175
+  longitude: 78.042

@@ -1,0 +1,59 @@
+schema_version: 2
+numero: '277'
+slug: le-poids-des-mailles
+titre: Le poids des mailles
+resume: >-
+  Le 25 septembre 1066, Harald III Hardrada ordonne à ses hommes de conserver
+  leurs cottes de mailles avant Stamford Bridge, rendant l'attaque surprise
+  d'Harold Godwinson beaucoup moins décisive.
+date_divergence: '1066-09-25'
+precision_date: jour
+lieux_divergence:
+  - nom: Stamford Bridge, East Riding of Yorkshire, Angleterre
+    latitude: 53.9885
+    longitude: -0.9161
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 25 septembre 1066, dans le Yorkshire, Harald III Hardrada, roi de Norvège
+  venu conquérir l'Angleterre avec le soutien de Tostig Godwinson, ordonne à
+  ses guerriers de conserver leurs cottes de mailles lorsqu'ils quittent leurs
+  navires pour rejoindre Stamford Bridge, malgré la chaleur. Dans l'histoire
+  réelle, selon le récit tardif et discuté de la Heimskringla, les Norvégiens
+  avaient laissé ces protections à bord et furent surpris par l'armée du roi
+  anglais Harold II Godwinson, qui les écrasa au cours de la bataille. Dans
+  cette chronologie, les Norvégiens affrontent la même attaque surprise, mais
+  sont beaucoup mieux protégés.
+notes_conception: >-
+  Ne pas transformer automatiquement cette meilleure protection en victoire
+  norvégienne. Étudier la résistance des formations norvégiennes, les pertes
+  anglaises et l'intervention des renforts d'Eystein Orre.
+
+  Examiner la survie éventuelle de Harald Hardrada et de Tostig. Conserver le
+  débarquement normand du 28 septembre, indépendant de la divergence initiale,
+  puis explorer les conséquences sur Hastings, la succession anglaise et les
+  rapports entre l'Angleterre, la Normandie, la Norvège et le Danemark.
+
+  Prendre en compte le caractère tardif et discuté du témoignage sur les cottes
+  de mailles abandonnées : présenter cette négligence comme une tradition
+  narrative plausible, non comme un fait établi avec certitude.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - institutionnelle
+  tonalites:
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

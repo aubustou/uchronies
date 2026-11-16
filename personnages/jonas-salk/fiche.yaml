@@ -1,0 +1,13 @@
+schema_version: 1
+slug: jonas-salk
+nom: Jonas Salk
+fictif: false
+qualite: Virologiste américain, concepteur d’un vaccin inactivé contre la poliomyélite
+naissance: '1914-10-28'
+mort: '1995-06-23'
+alias:
+- Jonas Edward Salk
+- Salk
+nom_de_tri: Salk, Jonas
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jonas_Salk

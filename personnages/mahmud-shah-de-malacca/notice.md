@@ -1,0 +1,5 @@
+Sultan de Malacca à partir de 1488, Mahmud se retire au profit de son fils Ahmad avant la conquête portugaise de 1511, selon la chronologie officielle de Melaka. Il participe néanmoins à la défense de la ville avec son fils et perd historiquement sa capitale. La date de décès de 1528 est la date usuelle ; certaines chronologies mentionnent 1529. Dans le scénario, les garanties marchandes de juin 1511, le maintien à Malacca et la tutelle politique conservée sur Ahmad jusqu’en 1528 sont fictifs. La mort de Mahmud y met fin à ce partage du pouvoir ; Ahmad possède déjà le titre de sultan.
+
+- [Sejarah Melaka — chronologie officielle de l’État de Melaka](https://www.melaka.gov.my/kerajaan/info-negeri/sejarah.html?highlight=WyJ0ZXBhdCJd).
+- [Serangan pertama Portugis ke atas Melaka — récit des Archives nationales de Malaisie](https://www.mkn.gov.my/web/ms/2024/07/25/serangan-pertama-portugis-ke-atas-melaka/).
+- [Repères biographiques et références](https://en.wikipedia.org/wiki/Mahmud_Shah_of_Malacca).

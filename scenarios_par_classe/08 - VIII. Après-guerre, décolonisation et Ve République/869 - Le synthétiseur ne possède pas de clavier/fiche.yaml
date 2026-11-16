@@ -1,32 +1,30 @@
 schema_version: 2
-numero: "869"
+numero: '869'
 slug: le-synthetiseur-ne-possede-pas-de-clavier
 titre: Le synthétiseur ne possède pas de clavier
-resume: En 1964, Robert Moog et Herbert Deutsch lancent un synthétiseur modulaire sans clavier, conçu pour explorer directement fréquences et timbres. L’interface de l’instrument oriente durablement les musiques électroniques loin du piano.
-date_divergence: "1964"
-precision_date: annee
+resume: En 1964, Moog et Deutsch écartent le clavier de leur synthétiseur de référence. Jusqu’en 2024,
+  surfaces et séquenceurs gagnent une légitimité autonome, tandis que la France reconnaît davantage le
+  travail sonore sans conquérir son indépendance industrielle.
+date_divergence: '1964-08-18'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  En 1964, à Trumansburg, dans l’État de New York, l’ingénieur Robert Moog et le
-  compositeur Herbert Deutsch décident de renoncer au clavier traditionnel de
-  piano pour commander le synthétiseur modulaire qu’ils mettent au point. Ils
-  adoptent des interfaces tactiles, des séquenceurs et des commandes électriques
-  permettant de manipuler directement les fréquences et les timbres, une
-  philosophie proche de celle que développe indépendamment Donald Buchla en
-  Californie. Les premiers synthétiseurs commerciaux américains se construisent
-  ainsi autour de l’exploration sonore plutôt que de la reproduction des
-  techniques instrumentales classiques.
-notes_conception: >-
-  Que devient la musique électronique si ses premiers instruments ne permettent
-  pas spontanément de jouer une mélodie au clavier ? Examiner Wendy Carlos, le
-  rock progressif, le disco, les musiques de film et la formation des musiciens.
-  La technologie ne disparaît pas : son interface oriente ses usages et les
-  compétences valorisées.
+premisse_complete: Le 18 août 1964, date fictive de la branche, Robert Moog et Herbert Deutsch décident
+  à Trumansburg de présenter leur synthétiseur modulaire sans clavier de piano, avec ruban, contacts tactiles
+  et commandes en tension. Les claviers auxiliaires restent possibles, puis les concurrents japonais les
+  diffusent largement. Wendy Carlos réalise un Bach au succès plus étroit ; rock, disco et cinéma partagent
+  autrement interprétation et programmation. En France, les recherches du GRM et les ateliers trouvent
+  un accueil plus favorable. Le parcours fictif de Mireille Vial, assistante devenue responsable de séance,
+  révèle les conflits de crédit, de formation et de transmission. En 2024, claviers et autres interfaces
+  coexistent ; la reconnaissance artistique accrue ne supprime ni les inégalités professionnelles ni les
+  dépendances industrielles et logicielles.
+notes_conception: La divergence porte sur le produit de référence et sa pédagogie, sans interdire les
+  claviers. Le 18 août est une date narrative fictive ; seule la collaboration de l’été 1964 est historique.
+  Mireille Vial et Lucien Rousselot sont des personnages inventés autonomes, sans modèle individuel déclaré.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -35,10 +33,70 @@ classement:
   plausibilite: historique
   echelle: mondiale
   dominantes:
-    - scientifique
-    - culturelle
+  - culturelle
+  - scientifique
+  - economique
+  - sociale
   tonalites:
-    - ambigue
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Atelier R. A. Moog, 49 East Main Street, Trumansburg, État de New York, États-Unis
+  latitude: 42.54172
+  longitude: -76.66045
+editorial:
+  question_centrale: Qui devient musicien lorsque le premier geste du synthétiseur consiste à transformer
+    un son plutôt qu’à jouer une touche ?
+  singularite: 'Le retour des claviers ne défait pas la bifurcation : de Carlos aux ateliers français,
+    le récit suit la reconnaissance inégale des gestes, puis leur conservation.'
+  conflit_structurant: L’ouverture de nouvelles pratiques sonores se heurte au prix des équipements, aux
+    hiérarchies de crédit et à la fermeture des formats.
+  motifs:
+  - musique-autrement
+  - gardiens-de-continuite
+entites:
+  personnages:
+  - robert-moog
+  - herbert-deutsch
+  - don-buchla
+  - wendy-carlos
+  - rachel-elkind
+  - francois-bayle
+  - jean-michel-jarre
+  - dave-smith
+  - ikutaro-kakehashi
+  - mireille-vial
+  - lucien-rousselot
+  personnages_libres:
+  - Pierre Schaeffer
+  - Morton Subotnick
+  - Ramon Sender
+  - Keith Emerson
+  - Rick Wakeman
+  - Giorgio Moroder
+  - Pete Bellotte
+  - Donna Summer
+  - Stanley Kubrick
+  - Laurent Garnier
+  organisations:
+  - Groupe de recherches musicales (GRM)
+  - IRCAM
+  - INA
+  - R. A. Moog Company
+  - San Francisco Tape Music Center
+  - Columbia
+  - Roland
+  - Korg
+  - Yamaha
+  - EMS
+jaquette:
+  description: Dans un atelier de 1964, des mains explorent une commande tactile en cuivre devant un synthétiseur
+    modulaire sans clavier. Illustration originale sans texte.
+  prompt: Atelier d’électronique à Trumansburg en 1964 ; gros plan oblique sur des mains effleurant des
+    contacts de cuivre et un ruban résistif ; table artisanale de bois et aluminium avec potentiomètres
+    et séquenceur, modules analogiques câblés, oscilloscope et magnétophone à bobines en arrière-plan.
+    Illustration éditoriale réaliste, lumière chaude de fin d’été, ombres bleu pétrole. Portrait 1024
+    × 1536. Aucun clavier de piano, écran moderne, titre, texte, logo, signature ni filigrane.
+  outil: imagegen intégré

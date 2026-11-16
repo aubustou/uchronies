@@ -1,0 +1,12 @@
+schema_version: 1
+slug: georges-melies
+nom: Georges Méliès
+fictif: false
+qualite: Cinéaste et prestidigitateur, premier correspondant terrestre des Sélénites
+nom_de_tri: Méliès, Georges
+naissance: '1861'
+alias:
+- Méliès
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Georges_Méliès
+mort: '1938'

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jean-baptiste-drouet
+nom: Jean-Baptiste Drouet
+fictif: false
+qualite: Maître de poste de Sainte-Menehould, acteur de l’arrestation de Louis XVI
+naissance: '1763-01-08'
+mort: '1824-04-11'
+alias:
+- Drouet
+nom_de_tri: Drouet, Jean-Baptiste
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Baptiste_Drouet

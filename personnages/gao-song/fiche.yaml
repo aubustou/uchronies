@@ -1,0 +1,12 @@
+schema_version: 1
+slug: gao-song
+nom: Impératrice douairière Gao
+fictif: false
+qualite: Régente des Song pendant la minorité de Zhezong
+naissance: '1032'
+mort: '1093'
+alias:
+- Gao
+- Douairière Gao
+liens:
+  wikidata: Q5219495

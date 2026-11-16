@@ -1,0 +1,14 @@
+schema_version: 1
+slug: leon-trotski
+nom: Léon Trotski
+fictif: false
+nom_de_tri: Trotski, Léon
+qualite: Révolutionnaire bolchevik et organisateur de l’Armée rouge
+naissance: '1879-11-07'
+mort: '1940-08-21'
+alias:
+- Trotski
+- Léon Trotsky
+- Lev Davidovitch Bronstein
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Léon_Trotski

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: antoine-barnave
+nom: Antoine Barnave
+fictif: false
+qualite: Député constituant, défenseur de la monarchie constitutionnelle
+naissance: '1761-10-22'
+mort: '1793-11-29'
+alias:
+- Barnave
+nom_de_tri: Barnave, Antoine
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Antoine_Barnave

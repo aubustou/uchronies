@@ -1,16 +1,48 @@
 id: walled-cities
 type: miroir
-titre: Walled Cities
-question: À quelles conditions une réponse informelle au logement peut-elle devenir une ville que l’État ne parvient plus à défaire ?
+titre: Paris, villes dans la ville
+question: Comment des projets conçus pour maîtriser ou soulager la ville deviennent-ils des organismes que les pouvoirs publics ne parviennent plus à gouverner ni à défaire ?
 resume: >-
-  Trois villes murées françaises naissent d’une crise du logement, mais changent
-  d’échelle : un grand ensemble préservé à La Courneuve, une enclave au pied de
-  La Défense et une agglomération linéaire autour du T9.
+  Dix-sept villes murées franciliennes détournent des formes urbaines
+  radicalement différentes. Bâtiments, quartiers, corridors, ceinture,
+  carrières et stations de dirigeables deviennent les supports de villes
+  autonomes ; une autre branche transforme Paris entier en masse verticale
+  autour de deux forêts sanctuarisées. Leur succès, leur utilité ou le
+  compromis qui les fonde peut rendre leur disparition politiquement et
+  matériellement impossible. Ces scénarios restent indépendants.
 niveau_editorial: atelier
 membres:
+  - scenario: plan-voisin-walled-city
+    role: L’ordre moderniste absolu détruit le Paris ancien avant de disparaître sous son propre chaos.
+  - scenario: la-zone
+    role: La frontière historique de Paris devient une agglomération annulaire habitée de plusieurs centaines de milliers de personnes.
+  - scenario: grenelle-walled-city
+    role: À Paris, la liberté de construire prévue par la mégastructure finit par échapper à son encadrement.
+  - scenario: les-deux-poumons
+    role: La capitale entière se densifie en mégastructure afin de sanctuariser ses deux grandes forêts.
+  - scenario: montparnasse-arcology
+    role: La ville verticale intégrée réussit assez pour que ses habitants réclament leurs propres institutions.
+  - scenario: beaubourg-walled-city
+    role: La liberté de création du centre culturel devient une liberté de construire et d’habiter.
+  - scenario: chatelet-les-halles-walled-city
+    role: La concentration des transports fait naître une ville souterraine dont les trains sont les rues.
+  - scenario: olympiades-chinese-walled-city
+    role: La densification résidentielle et commerciale transforme un urbanisme sur dalle en cité verticale plurielle.
   - scenario: les-4000-walled-city
     role: La longue survie des barres transforme une cité-dortoir en ville indispensable.
+  - scenario: bercy-walled-city
+    role: Les entrepôts conservés deviennent un bazar habité, horizontal et labyrinthique.
+  - scenario: tolbiac-walled-city
+    role: Une société suspendue grandit au-dessus de voies ferrées qui ne cessent jamais de fonctionner.
+  - scenario: porte-de-versailles-walled-city
+    role: L’hébergement provisoire des foires engendre une cité permanente vouée à l’événement.
   - scenario: courbevoie-walled-city
     role: Au pied de La Défense, l’impasse juridique produit une enclave verticale.
   - scenario: vitry-choisy-orly-walled-city
     role: Le long du T9, la densification dérogatoire devient une agglomération parallèle.
+  - scenario: la-colline-walled-city
+    role: À Saint-Cloud, les contraintes de hauteur, l’autoroute et les bureaux actifs repoussent la densification dans les interstices, face à l’enclave aisée de Montretout.
+  - scenario: paris-d-en-bas
+    role: Les refuges de 1954 deviennent des quartiers souterrains autour des carrières et d’un ossuaire protégé, dans les vides laissés par la construction de Paris.
+  - scenario: paris-d-en-haut
+    role: Le port de dirigeables de la tour Eiffel devient une cité aérienne de quartiers mobiles, dépendante des stations terrestres et reliée à un réseau mondial.

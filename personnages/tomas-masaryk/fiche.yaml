@@ -1,0 +1,13 @@
+schema_version: 1
+slug: tomas-masaryk
+nom: Tomáš Garrigue Masaryk
+fictif: false
+qualite: Philosophe et homme politique tchèque
+nom_de_tri: Masaryk, Tomáš Garrigue
+naissance: '1850-03-07'
+mort: '1937-09-14'
+alias:
+- Tomáš Masaryk
+- Masaryk
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tomáš_Masaryk

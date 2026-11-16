@@ -1,0 +1,10 @@
+schema_version: 1
+slug: bret-easton-ellis
+nom: Bret Easton Ellis
+fictif: false
+nom_de_tri: Ellis, Bret Easton
+qualite: Romancier et scénariste américain
+naissance: '1964-03-07'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bret_Easton_Ellis
+  wikidata: Q241583

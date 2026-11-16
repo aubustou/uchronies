@@ -1,0 +1,12 @@
+schema_version: 1
+slug: pierre-marchand
+nom: Pierre Marchand
+fictif: false
+nom_de_tri: Marchand, Pierre
+qualite: Officier français, commandant des troupes du Tchad en août 1940
+naissance: '1893-09-29'
+mort: '1971-08-10'
+alias:
+- Pierre Alexandre Marchand
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Marchand_(militaire)

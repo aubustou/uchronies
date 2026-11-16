@@ -1,0 +1,12 @@
+schema_version: 1
+slug: piotr-stolypine
+nom: Piotr Stolypine
+fictif: false
+nom_de_tri: Stolypine, Piotr
+qualite: Chef du gouvernement russe, promoteur de la réforme agraire
+naissance: '1862'
+mort: '1911'
+alias:
+- Stolypine
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Piotr_Stolypine

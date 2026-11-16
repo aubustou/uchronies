@@ -1,0 +1,10 @@
+schema_version: 1
+slug: soumaila-cisse
+nom: Soumaïla Cissé
+fictif: false
+nom_de_tri: Cissé, Soumaïla
+qualite: Homme politique malien, opposant et candidat à la présidence
+naissance: '1949-12-20'
+mort: '2020-12-25'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Soumaïla_Cissé

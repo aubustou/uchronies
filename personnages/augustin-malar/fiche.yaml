@@ -1,0 +1,10 @@
+schema_version: 1
+slug: augustin-malar
+nom: Augustín Malár
+fictif: false
+nom_de_tri: Malár, Augustín
+qualite: Général slovaque, commandant de l’armée de Slovaquie orientale en 1944
+naissance: '1894-07-18'
+alias:
+- Malár
+mort: '1945'

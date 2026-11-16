@@ -1,0 +1,11 @@
+schema_version: 1
+slug: song-zhezong
+nom: Song Zhezong
+fictif: false
+qualite: Empereur Song, successeur de Shenzong et partisan des réformateurs
+naissance: '1077'
+mort: '1100'
+alias:
+- Zhezong
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Song_Zhezong

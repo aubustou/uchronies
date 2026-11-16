@@ -1,0 +1,12 @@
+schema_version: 1
+slug: gustav-husak
+nom: Gustáv Husák
+fictif: false
+nom_de_tri: Husák, Gustáv
+qualite: Dirigeant communiste slovaque, résistant puis victime des purges staliniennes
+naissance: '1913-01-10'
+alias:
+- Husák
+mort: '1991-11-18'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gustáv_Husák

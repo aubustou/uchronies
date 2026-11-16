@@ -1,0 +1,39 @@
+id: l-origine-du-mal
+type: cycle
+titre: L’origine du mal
+question: Comment des décisions successives transforment-elles une France impériale libéralisée en dictature raciale et expansionniste ?
+resume: >-
+  De la couronne de Francfort en 1849 au désastre allemand de 1940, sept
+  épisodes suivent la survie du Second Empire, sa défaite, l’expérience
+  républicaine et la construction d’un national-socialisme français.
+  La catastrophe se construit ; elle n’est pas programmée dès l’origine.
+niveau_editorial: atelier
+membres:
+  - scenario: la-couronne-de-francfort
+    numero: '1'
+    relation: principal
+    role: '1849-1869 — L’Allemagne s’unifie autour de la Constitution de Francfort.'
+  - scenario: l-empire-tient-bon
+    numero: '2'
+    relation: principal
+    role: '1867-1875 — La réforme Niel et une paix négociée préservent le Second Empire.'
+  - scenario: l-empire-et-la-nation
+    numero: '3'
+    relation: principal
+    role: '1875-27 juin 1914 — La libéralisation impériale coexiste avec un nationalisme qui échappe à la dynastie.'
+  - scenario: la-grande-guerre-francaise
+    numero: '4'
+    relation: principal
+    role: '28 juin 1914-28 juin 1919 — La guerre, la défaite et l’abdication conduisent à une paix imposée.'
+  - scenario: la-republique-de-vichy
+    numero: '5'
+    relation: principal
+    role: '29 juin 1919-29 janvier 1933 — Une république tente de reconstruire le pays avant la poussée nationale-socialiste.'
+  - scenario: le-troisieme-empire-francais
+    numero: '6'
+    relation: principal
+    role: '30 janvier 1933-31 août 1939 — Le nouveau pouvoir détruit la République et prépare une guerre de revanche.'
+  - scenario: le-desastre-allemand
+    numero: '7'
+    relation: principal
+    role: '1er septembre 1939-31 décembre 1940 — L’offensive française brise l’État allemand et ouvre une occupation persécutrice.'

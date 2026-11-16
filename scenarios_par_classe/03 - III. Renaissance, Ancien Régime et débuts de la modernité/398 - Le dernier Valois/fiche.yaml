@@ -1,0 +1,51 @@
+schema_version: 2
+numero: "398"
+slug: le-dernier-valois
+titre: Le dernier Valois
+resume: >-
+  Raffiné, religieux et administrativement compétent comme Henri III, Louis XVI
+  arbitre les factions jusqu’au moment où une menace existentielle le pousse à la
+  violence politique.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, Louis XVI hérite de la couronne de France avec le tempérament
+  raffiné, intellectuel, profondément religieux et politiquement complexe d’Henri
+  III, dernier Valois. Confronté aux tensions politiques, financières et sociales
+  du XVIIIe siècle, il cherche à préserver l’autorité de la couronne en arbitrant
+  les factions, en multipliant les réformes administratives et en constituant un
+  cercle de fidèles personnels, mais recourt aussi à des décisions coercitives
+  lorsque son autorité lui paraît directement menacée.
+notes_conception: |-
+  Henri III ne doit être réduit ni à la faiblesse ni à la frivolité. Son travail
+  fiscal, monétaire et administratif coexiste avec l’incapacité à réconcilier des
+  factions devenues incompatibles.
+
+  L’assassinat du duc de Guise fournit un précédent de rupture, non un événement
+  à recopier. Dans les années révolutionnaires, déterminer quel adversaire ou
+  quelle coalition le roi juge assez dangereux pour abandonner la négociation,
+  et comment cette violence détruit ou restaure son autorité.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - religieuse
+  tonalites:
+    - tragique
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

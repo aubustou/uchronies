@@ -1,0 +1,13 @@
+schema_version: 1
+slug: stefan-moyses
+nom: Štefan Moyses
+fictif: false
+qualite: Évêque de Banská Bystrica, porte-parole de la délégation slovaque de 1861
+nom_de_tri: Moyses, Štefan
+naissance: '1797-10-24'
+mort: '1869-07-05'
+alias:
+- Štefan Moyzes
+- Moyses
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Štefan_Moyses

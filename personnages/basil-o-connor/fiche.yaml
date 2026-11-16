@@ -1,0 +1,14 @@
+schema_version: 1
+slug: basil-o-connor
+nom: Basil O’Connor
+fictif: false
+qualite: Avocat américain, président de la National Foundation for Infantile Paralysis
+naissance: '1892'
+mort: '1972'
+alias:
+- Basil O'Connor
+- O'Connor
+- Daniel Basil O’Connor
+nom_de_tri: O’Connor, Basil
+liens:
+  wikidata: Q810041

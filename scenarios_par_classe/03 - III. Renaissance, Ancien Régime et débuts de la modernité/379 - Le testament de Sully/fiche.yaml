@@ -1,0 +1,61 @@
+schema_version: 2
+numero: "379"
+slug: le-testament-de-sully
+titre: Le testament de Sully
+resume: >-
+  En 1598, Sully convainc Henri IV de placer une fraction des revenus royaux dans
+  une caisse perpétuelle dont seul le rendement peut être dépensé, donnant à la
+  France un fonds souverain quatre siècles avant l’heure.
+date_divergence: "1598"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1598, après la pacification du royaume de France par Henri IV et la
+  promulgation de l’édit de Nantes, son principal ministre financier, Maximilien
+  de Béthune, duc de Sully, convainc le roi de créer une caisse perpétuelle du
+  patrimoine de la Couronne. Une fraction fixe des revenus royaux, des domaines,
+  des monopoles et des droits commerciaux y est versée chaque année, puis
+  investie dans des terres, des manufactures et des entreprises commerciales. Le
+  capital est juridiquement rendu inaccessible aux dépenses ordinaires des
+  souverains, seuls ses revenus pouvant alimenter le Trésor. L’institution survit
+  à l’assassinat d’Henri IV en 1610 et constitue progressivement un patrimoine
+  public gigantesque.
+notes_conception: |-
+  La France invente son propre fonds souverain quatre siècles avant les grandes
+  monarchies pétrolières. La divergence ne crée pas immédiatement une richesse
+  illimitée : elle institue une accumulation capable, sous des conditions
+  favorables, de produire des revenus croissants pendant plusieurs siècles.
+
+  Le conflit fondamental oppose le pouvoir absolu à une fortune que le roi ne
+  peut pas légalement dépenser à sa guise. La caisse ne conserve sa crédibilité
+  que si régences, guerres et crises dynastiques ne permettent pas de saisir son
+  capital. Louis XIV peut ainsi se trouver à la tête d’un patrimoine immense
+  dont il ne peut employer que le rendement.
+
+  Suivre les techniques juridiques, les corps intermédiaires et les intérêts
+  privés qui défendent cette indisponibilité. L’institution n’est durable que si
+  suffisamment d’acteurs puissants ont davantage à gagner à sa survie qu’à son
+  pillage.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - economique
+    - institutionnelle
+    - politique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Installer au cœur de la monarchie absolue un capital public que le souverain
+  possède sans pouvoir le consommer.

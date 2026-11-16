@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jean-nicolas-pache
+nom: Jean-Nicolas Pache
+fictif: false
+nom_de_tri: Pache, Jean-Nicolas
+qualite: Maire de Paris pendant le gouvernement révolutionnaire
+naissance: '1746-05-05'
+mort: '1823-11-18'
+alias:
+- Pache
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Nicolas_Pache

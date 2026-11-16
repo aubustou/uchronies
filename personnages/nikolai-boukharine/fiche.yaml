@@ -1,0 +1,12 @@
+schema_version: 1
+slug: nikolai-boukharine
+nom: Nikolaï Boukharine
+fictif: false
+nom_de_tri: Boukharine, Nikolaï
+qualite: Théoricien marxiste et dirigeant bolchevik
+naissance: '1888-10-09'
+mort: '1938-03-15'
+alias:
+- Boukharine
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Nikolaï_Boukharine

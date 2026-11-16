@@ -1,0 +1,10 @@
+# Sources et repères historiques
+
+Les sources ci-dessous documentent le socle réel, pas le programme alternatif. La note du 18 novembre 1941, son crédit, l’A-1 de 1945 et les accords et dessertes anticipés sont fictifs. Arthur Rayment, Elsie Hales, Yves Le Goff et René Delmas sont des personnages inventés. Sources consultées le 1er novembre 2026.
+
+- Lemelson-MIT, [Christopher Cockerell](https://lemelson.mit.edu/resources/christopher-cockerell) : carrière chez Marconi et recherches historiques sur le coussin d’air dans les années 1950.
+- Science Museum Group, [The Saunders-Roe Nautical 1: a game-changing hovercraft](https://blog.sciencemuseumgroup.org.uk/the-saunders-roe-nautical-1-a-game-changing-hovercraft/) et [Hovercraft SR-N1](https://collection.sciencemuseumgroup.org.uk/objects/co41524/hovercraft-sr-n1) : démonstration du 11 juin 1959, traversée du 25 juillet et développement expérimental réel.
+- Université de Southampton, [Mountbatten Papers: Fifth Destroyer Flotilla and Combined Operations](https://www.southampton.ac.uk/assets/imported/transforms/content-block/UsefulDownloads_Download/B6E2BD7C63CF41CC9D816F9ECE5559D1/MB1_B.pdf) : nomination aux opérations combinées en octobre 1941.
+- Parlement britannique, [Development of Inventions Act 1948](https://www.legislation.gov.uk/ukpga/Geo6/11-12/57/enacted) : cadre législatif de la valorisation publique des inventions ; son intervention précoce dans ce programme appartient à l’uchronie.
+- Wikipédia, [Christopher Cockerell](https://fr.wikipedia.org/wiki/Christopher_Cockerell), [Jean Bertin](https://fr.wikipedia.org/wiki/Jean_Bertin_(ingénieur)) et [C. H. Latimer-Needham](https://en.wikipedia.org/wiki/C.H._Latimer-Needham) : repères biographiques. Aucun article français identifié pour Latimer-Needham ; le schéma ne permet pas de lien Wikipédia anglophone dans sa fiche.
+- [Coordonnées de Chelmsford](https://www.gps-latitude-longitude.com/gps-coordinates-of-chelmsford) : 51.7355868, 0.4685497, arrondies dans la fiche à 51.7356, 0.4685. Le récit situe la remise de note dans cette ville sans identifier un bâtiment ; le point représente donc la ville.

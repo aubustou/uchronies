@@ -1,0 +1,12 @@
+schema_version: 1
+slug: charles-delaunay
+nom: Charles Delaunay
+fictif: false
+nom_de_tri: Delaunay, Charles
+qualite: Discographe et producteur français de jazz, auteur de Hot Discography
+alias:
+- H. P. Chadel
+naissance: '1911-01-18'
+mort: '1988-02-16'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_Delaunay

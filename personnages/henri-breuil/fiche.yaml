@@ -1,0 +1,13 @@
+schema_version: 1
+slug: henri-breuil
+nom: Henri Breuil
+fictif: false
+nom_de_tri: Breuil, Henri
+qualite: Préhistorien et prêtre, premier expert de la grotte
+naissance: '1877-02-28'
+mort: '1961-08-14'
+alias:
+- Breuil
+- Abbé Breuil
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_Breuil

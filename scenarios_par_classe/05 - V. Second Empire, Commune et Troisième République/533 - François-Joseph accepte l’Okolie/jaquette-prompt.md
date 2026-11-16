@@ -1,0 +1,5 @@
+# Direction de la jaquette
+
+Image produite avec l’outil intégré imagegen ; PNG 1024 × 1536.
+
+Prompt : scène historique uchronique, couverture portrait 2:3, réalisme pictural cinématographique sobre. Chambre d’audience de la Hofburg en décembre 1861. François-Joseph, âgé de 31 ans, en uniforme blanc autrichien et pantalon rouge, assis à un bureau de bois sombre, la main sur une requête pliée portant un sceau de cire rouge. Face à lui, un évêque slovaque âgé en habit noir avec détails violets et un délégué civil en redingote des années 1860. La pétition devient une institution durable sous tutelle impériale. Composition centrée sur les mains, le document scellé et les visages mesurés. Lumière hivernale froide par la fenêtre, lumière chaude d’une lampe de bureau, bois sombre et ors atténués. Peu d’accessoires, costumes plausibles de 1861. Aucun texte lisible, titre, lettre, logo, signature, drapeau moderne ou collage. L’événement représente l’acceptation imaginaire d’une autonomie slovaque dans la Hongrie.

@@ -26,12 +26,20 @@ from PIL import Image
 SOURCE_DIR = Path.cwd() / "scenarios_par_classe"
 SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
 SOURCES_FILENAME = "sources.md"
+VIGNETTES_DIRNAME = "vignettes"
+VIGNETTES_FILENAME = "vignettes.yaml"
 PERSONNAGES_DIRNAME = "personnages"
 ENTITES_DIRNAME = "entites"
 PARCOURS_DIRNAME = "parcours"
+TRONC_COMMUN_FILENAME = "tronc-commun.md"
 NOTICE_FILENAME = "notice.md"
 URL_DEPOT = "https://gitlab.com/aubustou-group/uchronies"
 URL_SITE_DEFAUT = "https://aubustou-group.gitlab.io/uchronies"
+VERSION_LEAFLET = "1.9.4"
+EMPREINTES_LEAFLET = {
+    "leaflet.css": "sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=",
+    "leaflet.js": "sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=",
+}
 MOTIF_SCENARIO_VARIE = re.compile(r"scenario-(\d+)\.md$")
 
 MOIS = (
@@ -125,6 +133,8 @@ POSITION_MAX_FRISE = 100.0
 QUALITE_JAQUETTE_WEBP = 82
 LARGEUR_COUVERTURE_PARCOURS_WEBP = 1200
 QUALITE_COUVERTURE_PARCOURS_WEBP = 80
+LARGEUR_VIGNETTE_WEBP = 1200
+QUALITE_VIGNETTE_WEBP = 82
 NOMS_INTRO_JAQUETTE = ("video-intro.webm", "video-intro.mp4")
 VOYELLES = frozenset("AEIOUYÀÂÄÉÈÊËÎÏÔÖÙÛÜaeiouyàâäéèêëîïôöùûü")
 NOMS_PORTRAIT = ("portrait.png", "portrait.jpg", "portrait.jpeg", "portrait.webp")
@@ -139,6 +149,17 @@ LONGUEUR_PROSE_REPLIEE = 80
 class ScenarioDeveloppe:
     etiquette: str
     contenu: str
+    nom_fichier: str = "scenario.md"
+
+
+@dataclass(frozen=True)
+class Vignette:
+    """Illustration rattachée à un chapitre d'une version du récit."""
+
+    nom: str
+    legende: str
+    position: str
+    scenario: str
 
 
 @dataclass
@@ -252,6 +273,7 @@ class Parcours:
     question: str
     dossier: Path
     resume: str | None = None
+    tronc_commun: str | None = None
     niveau_editorial: str = "atelier"
     membres: tuple[MembreParcours, ...] = ()
     redirections: tuple[str, ...] = ()
@@ -364,6 +386,13 @@ class Uchronie:
     revision_categorie: str | None = None
     revision_priorites: list[str] = field(default_factory=list)
     revision_problemes: list[str] = field(default_factory=list)
+    nature_date: str = "divergence"
+    origine_alternative: str | None = None
+    vignettes: list[Vignette] = field(default_factory=list)
+
+    @property
+    def libelle_ancrage_temporel(self) -> str:
+        return "Révélation" if self.nature_date == "revelation" else "Divergence"
 
     @property
     def developpe(self) -> bool:
@@ -392,13 +421,21 @@ class JaquettePubliee:
     version: str
 
 
+@dataclass(frozen=True)
+class VignettePubliee:
+    vignette: Vignette
+    image: JaquettePubliee
+    largeur: int
+    hauteur: int
+
+
 def trouve_scenarios(dossier: Path) -> list[ScenarioDeveloppe]:
     """Retourne le scénario principal et ses variantes numérotées."""
     resultat = []
     for nom in SCENARIO_FILENAMES:
         chemin = dossier / nom
         if chemin.is_file():
-            resultat.append(ScenarioDeveloppe("Scénario 1", chemin.read_text(encoding="utf-8")))
+            resultat.append(ScenarioDeveloppe("Scénario 1", chemin.read_text(encoding="utf-8"), chemin.name))
             break
     variantes = []
     for chemin in dossier.glob("scenario-*.md"):
@@ -406,7 +443,7 @@ def trouve_scenarios(dossier: Path) -> list[ScenarioDeveloppe]:
         if correspondance:
             variantes.append((int(correspondance.group(1)), chemin))
     for numero, chemin in sorted(variantes):
-        resultat.append(ScenarioDeveloppe(f"Scénario {numero}", chemin.read_text(encoding="utf-8")))
+        resultat.append(ScenarioDeveloppe(f"Scénario {numero}", chemin.read_text(encoding="utf-8"), chemin.name))
     return resultat
 
 
@@ -558,11 +595,64 @@ def charge_schema(origine: Path, nom: str) -> dict[str, object]:
     return charge_schema_fichier(chemin) if chemin else charge_schema_embarque(nom)
 
 
+def charge_vignettes(dossier: Path, scenarios: list[ScenarioDeveloppe] | None = None) -> list[Vignette]:
+    """Valide le manifeste, les images et les chapitres auxquels elles se rattachent."""
+    chemin = dossier / VIGNETTES_DIRNAME / VIGNETTES_FILENAME
+    if not chemin.is_file():
+        return []
+    try:
+        contenu = yaml.load(chemin.read_text(encoding="utf-8"), LecteurStrict)
+    except yaml.YAMLError as erreur:
+        raise ValueError(f"{chemin}: YAML invalide : {erreur}") from erreur
+    validateur = jsonschema.Draft202012Validator(charge_schema(chemin, "vignettes.schema.json"))
+    erreurs_schema = list(validateur.iter_errors(contenu))
+    if erreurs_schema:
+        raise ValueError(f"{chemin}:\n" + "\n".join(message_erreur_schema(erreur) for erreur in erreurs_schema))
+
+    scenarios = trouve_scenarios(dossier) if scenarios is None else scenarios
+    if not scenarios:
+        raise ValueError(f"{chemin}: les vignettes nécessitent un scénario développé.")
+    chapitres: dict[str, list[str]] = {}
+    for scenario in scenarios:
+        _, titres = rend_markdown(scenario.contenu, prefixe_ancre="section-")
+        chapitres[scenario.nom_fichier] = [titre.texte for titre in titres]
+    resultat: list[Vignette] = []
+    erreurs: list[str] = []
+    deja_vues: set[tuple[str, str, str]] = set()
+    for entree in contenu["vignettes"]:
+        vignette = Vignette(
+            nom=entree["nom"],
+            legende=entree["legende"],
+            position=entree["position"],
+            scenario=entree.get("scenario", scenarios[0].nom_fichier),
+        )
+        image = chemin.parent / vignette.nom
+        if not image.resolve().is_relative_to(chemin.parent.resolve()):
+            erreurs.append(f"{chemin}: image hors du dossier vignettes : {vignette.nom}.")
+        elif not image.is_file():
+            erreurs.append(f"{chemin}: image introuvable : {vignette.nom}.")
+        if vignette.scenario not in chapitres:
+            erreurs.append(f"{chemin}: récit introuvable ou non retenu : {vignette.scenario}.")
+        else:
+            occurrences = chapitres[vignette.scenario].count(vignette.position)
+            if occurrences != 1:
+                diagnostic = "introuvable" if occurrences == 0 else "ambigu"
+                erreurs.append(f"{chemin}: chapitre {diagnostic} dans {vignette.scenario} : {vignette.position}.")
+        cle = (vignette.scenario, vignette.position, vignette.nom)
+        if cle in deja_vues:
+            erreurs.append(f"{chemin}: vignette dupliquée au même chapitre : {vignette.nom}.")
+        deja_vues.add(cle)
+        resultat.append(vignette)
+    if erreurs:
+        raise ValueError("\n".join(erreurs))
+    return resultat
+
+
 def precision_date(date: str) -> str:
     """Retourne la précision induite par une date de divergence ISO."""
-    if re.fullmatch(r"-?\d{1,5}-\d{2}-\d{2}", date):
+    if re.fullmatch(r"-?\d+-\d{2}-\d{2}", date):
         return "jour"
-    if re.fullmatch(r"-?\d{1,5}-\d{2}", date):
+    if re.fullmatch(r"-?\d+-\d{2}", date):
         return "mois"
     return "annee"
 
@@ -608,7 +698,7 @@ def verifie_fiche(metadata: dict[str, object], fiche: Path) -> None:
 
 def annee_de_date_divergence(date: str, fiche: Path) -> int:
     """Extrait l'année d'une date ISO, y compris pour les années avant J.-C."""
-    correspondance = re.fullmatch(r"(-?\d{1,5})(?:-\d{2}(?:-\d{2})?)?", date)
+    correspondance = re.fullmatch(r"(-?\d+)(?:-\d{2}(?:-\d{2})?)?", date)
     if not correspondance:
         raise ValueError(
             f"{fiche}: date_divergence doit être une année ou une date ISO (par exemple 1789, 1914-07-31 ou -0052)."
@@ -667,7 +757,7 @@ def format_position_frise(position: float) -> str:
 
 def libelle_date_divergence(date: str, precision: str) -> str:
     """Rend une date ISO de divergence en français, selon sa précision déclarée."""
-    correspondance = re.fullmatch(r"(-?\d{1,5})(?:-(\d{2})(?:-(\d{2}))?)?", date)
+    correspondance = re.fullmatch(r"(-?\d+)(?:-(\d{2})(?:-(\d{2}))?)?", date)
     if not correspondance:
         return date
     annee = libelle_annee(int(correspondance.group(1)))
@@ -767,6 +857,7 @@ def charge_parcours(source: Path) -> dict[str, Parcours]:
             )
             for membre in contenu["membres"]
         )
+        chemin_tronc_commun = chemin.parent / TRONC_COMMUN_FILENAME
         resultat[identifiant] = Parcours(
             identifiant=identifiant,
             type_parcours=str(contenu["type"]),
@@ -774,6 +865,7 @@ def charge_parcours(source: Path) -> dict[str, Parcours]:
             question=str(contenu["question"]),
             dossier=chemin.parent,
             resume=str(contenu["resume"]) if "resume" in contenu else None,
+            tronc_commun=(chemin_tronc_commun.read_text(encoding="utf-8") if chemin_tronc_commun.is_file() else None),
             niveau_editorial=str(contenu.get("niveau_editorial", "atelier")),
             membres=membres,
             redirections=tuple(str(redirection) for redirection in contenu.get("redirections", [])),
@@ -1151,6 +1243,8 @@ def charge_uchronie(
     entites = sous_mapping(metadata, "entites")
     relations = sous_mapping(metadata, "relations")
     revision = sous_mapping(metadata, "revision")
+    ancrage = sous_mapping(metadata, "ancrage_temporel")
+    scenarios = trouve_scenarios(fiche_path.parent)
     return Uchronie(
         identifiant=identifiant,
         slug=f"{classe_id_texte}-{identifiant}",
@@ -1177,7 +1271,8 @@ def charge_uchronie(
         personnages_libres=liste_de_textes(entites, "personnages_libres"),
         organisations=resout_organisations(entites, organisations, fiche_path),
         organisations_libres=liste_de_textes(entites, "organisations_libres"),
-        scenarios=trouve_scenarios(fiche_path.parent),
+        scenarios=scenarios,
+        vignettes=charge_vignettes(fiche_path.parent, scenarios),
         sources=(fiche_path.parent / SOURCES_FILENAME).read_text(encoding="utf-8")
         if (fiche_path.parent / SOURCES_FILENAME).is_file()
         else None,
@@ -1203,6 +1298,8 @@ def charge_uchronie(
         revision_categorie=texte_optionnel(revision, "categorie"),
         revision_priorites=liste_de_textes(revision, "priorites"),
         revision_problemes=liste_de_textes(revision, "problemes"),
+        nature_date=str(ancrage.get("nature", "divergence")),
+        origine_alternative=texte_optionnel(ancrage, "origine"),
     )
 
 
@@ -1432,7 +1529,11 @@ def markdown_en_ligne_vers_html(texte: str) -> str:
 
 
 def rend_markdown(
-    markdown: str, decalage: int = 0, prefixe_ancre: str = "", titre_deja_retire: bool = False
+    markdown: str,
+    decalage: int = 0,
+    prefixe_ancre: str = "",
+    titre_deja_retire: bool = False,
+    vignettes: dict[str, list[str]] | None = None,
 ) -> tuple[str, list[Titre]]:
     """Rendu léger des scénarios ; retourne aussi leurs sections de premier niveau.
 
@@ -1448,6 +1549,11 @@ def rend_markdown(
     lignes_paragraphe: list[str] = []
     premier_titre_vu = titre_deja_retire
     premier_chapitre_vu = False
+    vignettes_chapitre: list[str] = []
+
+    def ferme_chapitre() -> None:
+        sortie.extend(vignettes_chapitre)
+        vignettes_chapitre.clear()
 
     def ancre_unique(texte: str) -> str:
         base = f"{prefixe_ancre}{slugifie(texte)}"
@@ -1496,6 +1602,8 @@ def rend_markdown(
             premier_titre_vu = premier_titre_vu or niveau == 1
             ancre = ancre_unique(texte) if retenu else ""
             if retenu:
+                ferme_chapitre()
+                vignettes_chapitre.extend((vignettes or {}).get(texte, []))
                 titres.append(Titre(ancre, texte))
             balise = f"h{min(niveau + decalage, 6)}"
             attribut = f' id="{ancre}"' if ancre else ""
@@ -1521,6 +1629,7 @@ def rend_markdown(
     ferme_liste()
     if dans_code:
         sortie.append("</code></pre>")
+    ferme_chapitre()
     return "\n".join(sortie), titres
 
 
@@ -1582,55 +1691,74 @@ def libelles_personnages(uchronie: Uchronie) -> list[str]:
     return noms_personnages(uchronie) + alias
 
 
-def fond_mappemonde_vers_svg(carte_monde_source: Path) -> str:
-    """Projette les contours Natural Earth dans un SVG équirectangulaire."""
-    donnees = json.loads(carte_monde_source.read_text(encoding="utf-8"))
-    contours = []
-    for entite in donnees["features"]:
-        for polygone in entite["geometry"]["coordinates"]:
-            points = [
-                f"{(longitude + 180) / 360 * 1000:.2f},{(90 - latitude) / 180 * 500:.2f}"
-                for longitude, latitude in polygone
-            ]
-            chemin = " L".join(points)
-            contours.append(f'<path class="terre" d="M{chemin}Z" />')
-    return f"""<svg class="fond-mappemonde" viewBox="0 0 1000 500" aria-hidden="true" focusable="false">
-<path class="graticule" d="M0 125h1000M0 250h1000M0 375h1000M250 0v500M500 0v500M750 0v500" />
-{"".join(contours)}</svg>"""
+def ressources_carte_html() -> str:
+    """Charge Leaflet, empreinte vérifiée, pour les pages qui portent une carte."""
+    base = f"https://unpkg.com/leaflet@{VERSION_LEAFLET}/dist"
+    return (
+        f'<link rel="stylesheet" href="{base}/leaflet.css" '
+        f'integrity="{EMPREINTES_LEAFLET["leaflet.css"]}" crossorigin="anonymous">'
+        f'<script src="{base}/leaflet.js" '
+        f'integrity="{EMPREINTES_LEAFLET["leaflet.js"]}" crossorigin="anonymous"></script>'
+    )
 
 
-def mappemonde_vers_html(uchronies: list[Uchronie], carte_monde_source: Path) -> str:
-    """Rend une projection mondiale et les repères géographiques des scénarios."""
-    fond = fond_mappemonde_vers_svg(carte_monde_source)
-    decalages = ((0, 0), (8, 0), (-8, 0), (0, 8), (0, -8), (6, 6), (-6, 6), (6, -6), (-6, -6))
-    occurrences: dict[tuple[float, float], int] = {}
+def mappemonde_vers_html(uchronies: list[Uchronie]) -> str:
+    """Rend l'index des lieux dont le script fait les repères d'une carte OpenStreetMap."""
     reperes = []
     for uchronie in uchronies:
         for lieu in uchronie.lieux_divergence:
-            cle = (lieu.latitude, lieu.longitude)
-            position = occurrences.get(cle, 0)
-            occurrences[cle] = position + 1
-            decalage_x, decalage_y = decalages[position % len(decalages)]
-            longitude = (lieu.longitude + 180) / 360 * 100
-            latitude = (90 - lieu.latitude) / 180 * 100
             recherche = html.escape(f"{uchronie.titre} {uchronie.resume} {lieu.nom}", quote=True)
             personnages = html.escape(" | ".join(libelles_personnages(uchronie)), quote=True)
-            etiquette = html.escape(f"{uchronie.titre} — {lieu.nom}", quote=True)
             reperes.append(
-                f'<a class="repere-carte" href="scenarios/{uchronie.slug}.html" '
+                f'<li><a class="repere-carte" href="scenarios/{uchronie.slug}.html" '
+                f'data-latitude="{lieu.latitude:.6f}" data-longitude="{lieu.longitude:.6f}" '
                 f'data-annee-divergence="{uchronie.annee_divergence}" '
                 f'data-disponible="{str(uchronie.developpe).lower()}" '
                 f'data-niveau="{uchronie.niveau}" data-periode="{uchronie.periode_filtre}" '
                 f'data-personnages="{personnages}" '
-                f'data-recherche="{recherche}" aria-label="{etiquette}" '
-                f'style="left:{longitude:.4f}%;top:{latitude:.4f}%;--decalage-x:{decalage_x}px;--decalage-y:{decalage_y}px"></a>'
+                f'data-recherche="{recherche}">'
+                f"{html.escape(uchronie.titre)} — {html.escape(lieu.nom)}</a></li>"
             )
     nombre_scenarios = len({uchronie.identifiant for uchronie in uchronies if uchronie.lieux_divergence})
-    return f"""<div class=\"mappemonde\"><p class=\"mappemonde-legende\">{nombre_scenarios} scénarios géolocalisés ; chaque point ouvre sa fiche, et la frise filtre aussi la carte. Contours : <a href=\"https://www.naturalearthdata.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Natural Earth</a> (domaine public).</p><div class=\"mappemonde-cadre\">{fond}<div class=\"reperes-carte\">{"".join(reperes)}</div></div></div>"""
+    return (
+        '<div class="mappemonde">'
+        f'<p class="mappemonde-legende">{nombre_scenarios} scénarios géolocalisés ; chaque repère ouvre '
+        "sa fiche, et la frise filtre aussi la carte.</p>"
+        '<div class="mappemonde-cadre" id="carte-divergences"></div>'
+        f'<ul class="reperes-carte" id="index-lieux">{"".join(reperes)}</ul></div>'
+    )
 
 
-def scenarios_vers_html(scenarios: list[ScenarioDeveloppe], slug: str, titre: str) -> tuple[str, list[Titre]]:
+def vignette_vers_html(vignette: VignettePubliee, prefixe: str) -> str:
+    """Rend une illustration dont la description est portée une seule fois par sa légende."""
+    source = html.escape(f"{prefixe}{vignette.image.chemin}?v={vignette.image.version}", quote=True)
+    legende = html.escape(vignette.vignette.legende, quote=True)
+    return (
+        f'<figure class="vignette-scenario"><img src="{source}" alt="" '
+        f'width="{vignette.largeur}" height="{vignette.hauteur}" loading="lazy" decoding="async">'
+        f"<figcaption>{legende}</figcaption></figure>"
+    )
+
+
+def scenarios_vers_html(
+    scenarios: list[ScenarioDeveloppe],
+    slug: str,
+    titre: str,
+    vignettes: list[VignettePubliee] | None = None,
+    prefixe: str = "",
+) -> tuple[str, list[Titre]]:
     """Rend une ou plusieurs versions d'un scénario, avec onglets si besoin."""
+
+    def illustre(scenario: ScenarioDeveloppe, prefixe_ancre: str) -> tuple[str, list[Titre]]:
+        illustrations: dict[str, list[str]] = {}
+        for vignette in vignettes or []:
+            if vignette.vignette.scenario == scenario.nom_fichier:
+                illustrations.setdefault(vignette.vignette.position, []).append(vignette_vers_html(vignette, prefixe))
+        corps, retire = retire_titre_redondant(scenario.contenu, titre)
+        return rend_markdown(
+            corps, decalage=1, prefixe_ancre=prefixe_ancre, titre_deja_retire=retire, vignettes=illustrations
+        )
+
     if not scenarios:
         return (
             "<p>Ce scénario n’a pas encore été rédigé. Ajoutez un fichier <code>scenario.md</code> dans son dossier, "
@@ -1638,8 +1766,7 @@ def scenarios_vers_html(scenarios: list[ScenarioDeveloppe], slug: str, titre: st
             [],
         )
     if len(scenarios) == 1:
-        corps, retire = retire_titre_redondant(scenarios[0].contenu, titre)
-        return rend_markdown(corps, decalage=1, prefixe_ancre="section-", titre_deja_retire=retire)
+        return illustre(scenarios[0], "section-")
 
     onglets = []
     contenus = []
@@ -1650,8 +1777,7 @@ def scenarios_vers_html(scenarios: list[ScenarioDeveloppe], slug: str, titre: st
         actif = index == 1
         selection = "true" if actif else "false"
         masque = "" if actif else " hidden"
-        texte, retire = retire_titre_redondant(scenario.contenu, titre)
-        corps, titres = rend_markdown(texte, decalage=1, prefixe_ancre=f"section-{index}-", titre_deja_retire=retire)
+        corps, titres = illustre(scenario, f"section-{index}-")
         if actif:
             sommaire = titres
         onglets.append(
@@ -1702,6 +1828,7 @@ def page_html(
     version_assets: str = "",
     nav_active: str = "",
     redirection: str | None = None,
+    tete: str = "",
 ) -> str:
     """Construit une page avec les métadonnées nécessaires à son partage."""
     suffixe_assets = f"?v={version_assets}" if version_assets else ""
@@ -1719,7 +1846,7 @@ def page_html(
     lien_atelier = f' <a href="{prefixe}atelier.html">Atelier &amp; coulisses</a>.'
     return f"""<!doctype html>
 <html lang=\"fr\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">
-<title>{html.escape(titre_complet)}</title><meta name=\"description\" content=\"{html.escape(description, quote=True)}\"><link rel=\"canonical\" href=\"{html.escape(url_publique, quote=True)}\"><meta property=\"og:type\" content=\"website\"><meta property=\"og:locale\" content=\"fr_FR\"><meta property=\"og:site_name\" content=\"Uchronies françaises\"><meta property=\"og:title\" content=\"{html.escape(titre_complet, quote=True)}\"><meta property=\"og:description\" content=\"{html.escape(description, quote=True)}\"><meta property=\"og:url\" content=\"{html.escape(url_publique, quote=True)}\">{image_html}<meta name=\"twitter:title\" content=\"{html.escape(titre_complet, quote=True)}\"><meta name=\"twitter:description\" content=\"{html.escape(description, quote=True)}\"><script>try{{if(localStorage.getItem('theme')==='clair')document.documentElement.dataset.theme='clair';}}catch{{}}</script><link rel=\"stylesheet\" href=\"{prefixe}assets/style.css{suffixe_assets}\"></head>
+<title>{html.escape(titre_complet)}</title><meta name=\"description\" content=\"{html.escape(description, quote=True)}\"><link rel=\"canonical\" href=\"{html.escape(url_publique, quote=True)}\"><meta property=\"og:type\" content=\"website\"><meta property=\"og:locale\" content=\"fr_FR\"><meta property=\"og:site_name\" content=\"Uchronies françaises\"><meta property=\"og:title\" content=\"{html.escape(titre_complet, quote=True)}\"><meta property=\"og:description\" content=\"{html.escape(description, quote=True)}\"><meta property=\"og:url\" content=\"{html.escape(url_publique, quote=True)}\">{image_html}<meta name=\"twitter:title\" content=\"{html.escape(titre_complet, quote=True)}\"><meta name=\"twitter:description\" content=\"{html.escape(description, quote=True)}\"><script>try{{if(localStorage.getItem('theme')==='clair')document.documentElement.dataset.theme='clair';}}catch{{}}</script>{tete}<link rel=\"stylesheet\" href=\"{prefixe}assets/style.css{suffixe_assets}\"></head>
 <body><header><a class=\"marque\" href=\"{prefixe}index.html\">Uchronies</a><span>Atlas de divergences historiques</span>{navigation_html(prefixe, nav_active)}<button class=\"theme-toggle\" type=\"button\" aria-pressed=\"false\">Passer au mode clair</button></header>
 <main>{contenu}</main><footer>Site statique généré depuis les dossiers de scénarios.{lien_atelier} <a href=\"{URL_DEPOT}\" rel=\"noopener noreferrer\" target=\"_blank\">Voir le dépôt sur GitLab</a>.</footer><script src="{prefixe}assets/app.js{suffixe_assets}"></script></body></html>"""
 
@@ -1828,6 +1955,42 @@ def copie_jaquettes(
     for ancienne_jaquette in dossier_jaquettes.iterdir():
         if ancienne_jaquette.is_file() and ancienne_jaquette.name not in noms_attendus:
             ancienne_jaquette.unlink()
+    return resultat
+
+
+def copie_vignettes(
+    uchronies: list[Uchronie], sortie: Path, cache_images: CacheImages | None = None
+) -> dict[str, list[VignettePubliee]]:
+    """Publie les illustrations déclarées, avec cache et suppression des anciens dérivés."""
+    dossier_vignettes = sortie / "assets" / VIGNETTES_DIRNAME
+    dossier_vignettes.mkdir(exist_ok=True)
+    noms_attendus: set[str] = set()
+    resultat: dict[str, list[VignettePubliee]] = {}
+    for uchronie in uchronies:
+        for index, vignette in enumerate(uchronie.vignettes, start=1):
+            nom = f"{uchronie.slug}-{index}.webp"
+            noms_attendus.add(nom)
+            destination = dossier_vignettes / nom
+            contenu = genere_image_webp(
+                uchronie.dossier / VIGNETTES_DIRNAME / vignette.nom,
+                destination,
+                LARGEUR_VIGNETTE_WEBP,
+                QUALITE_VIGNETTE_WEBP,
+                cache_images,
+            )
+            with Image.open(destination) as image:
+                largeur, hauteur = image.size
+            resultat.setdefault(uchronie.slug, []).append(
+                VignettePubliee(
+                    vignette,
+                    JaquettePubliee(f"assets/{VIGNETTES_DIRNAME}/{nom}", hashlib.sha256(contenu).hexdigest()[:12]),
+                    largeur,
+                    hauteur,
+                )
+            )
+    for ancien_visuel in dossier_vignettes.iterdir():
+        if ancien_visuel.is_file() and ancien_visuel.name not in noms_attendus:
+            ancien_visuel.unlink()
     return resultat
 
 
@@ -1960,6 +2123,7 @@ class Rendu:
         portraits: dict[str, JaquettePubliee] | None = None,
         personnages_publies: set[str] | None = None,
         entites_publiees: set[str] | None = None,
+        vignettes: dict[str, list[VignettePubliee]] | None = None,
     ) -> None:
         self.jaquettes = jaquettes
         self.motifs = motifs
@@ -1973,6 +2137,7 @@ class Rendu:
         self.portraits = portraits or {}
         self.personnages_publies = personnages_publies
         self.entites_publiees = entites_publiees
+        self.vignettes = vignettes or {}
 
     def libelle_motif(self, motif: str) -> str:
         return libelle_motif(motif, self.motifs)
@@ -2099,7 +2264,8 @@ class Rendu:
         )
 
     def date_courte(self, uchronie: Uchronie) -> str:
-        return html.escape(libelle_annee(uchronie.annee_divergence))
+        prefixe = "Révélation : " if uchronie.nature_date == "revelation" else ""
+        return html.escape(prefixe + libelle_annee(uchronie.annee_divergence))
 
     def tuile_canon(self, uchronie: Uchronie) -> str:
         """Vignette compacte du canon : jaquette, numéro, année et titre."""
@@ -2261,8 +2427,8 @@ def section_parcours(rendu: Rendu, par_slug_editorial: dict[str, Uchronie], uchr
 {"".join(groupes)}</section>"""
 
 
-def section_carte_et_frise(uchronies: list[Uchronie], carte_monde_source: Path) -> str:
-    """Rend la mappemonde et la frise dans un unique panneau filtrant."""
+def section_carte_et_frise(uchronies: list[Uchronie]) -> str:
+    """Rend la carte et la frise dans un unique panneau filtrant."""
     annee_min = min(uchronie.annee_divergence for uchronie in uchronies)
     annee_max = max(uchronie.annee_divergence for uchronie in uchronies)
     annee_pivot, part_passe = parametres_echelle_frise(annee_min, annee_max)
@@ -2274,12 +2440,12 @@ def section_carte_et_frise(uchronies: list[Uchronie], carte_monde_source: Path) 
         f'style="left:{format_position_frise(position_logarithmique_frise(annee, annee_min, annee_max))}%" '
         f'data-annee="{annee}" '
         f'data-position="{format_position_frise(position_logarithmique_frise(annee, annee_min, annee_max))}" '
-        f'aria-label="Afficher {nombre} scénario(s) dont la divergence date de {libelle_annee(annee)}"></button>'
+        f'aria-label="Afficher {nombre} scénario(s) dont la date repère est {libelle_annee(annee)}"></button>'
         for annee, nombre in sorted(reperes.items())
     )
     return f"""<section class="section" id="carte" aria-labelledby="titre-carte">
-<div class="section-tete"><h2 id="titre-carte">Carte &amp; frise des divergences</h2><p>La frise filtre la carte, le catalogue et la recherche.</p></div>
-<div class="panneau">{mappemonde_vers_html(uchronies, carte_monde_source)}
+<div class="section-tete"><h2 id="titre-carte">Carte &amp; frise des divergences</h2><p>La frise filtre la carte, le catalogue et la recherche. Chaque date repère une divergence ou une révélation, selon la fiche.</p></div>
+<div class="panneau">{mappemonde_vers_html(uchronies)}
 <p class="frise-echelle">Échelle logarithmique : le passé lointain est resserré pour préserver la lisibilité des périodes récentes.</p>
 <div class="frise-controles"><label class="frise-controle" for="frise-debut">De l’an <input id="frise-debut" type="range" min="0" max="{POSITION_MAX_FRISE:g}" step="0.01" value="0" data-annee-min="{annee_min}" data-annee-max="{annee_max}" data-annee-pivot="{annee_pivot}" data-part-passe="{part_passe:g}" aria-valuetext="{html.escape(libelle_annee(annee_min))}"></label><label class="frise-controle" for="frise-fin">à l’an <input id="frise-fin" type="range" min="0" max="{POSITION_MAX_FRISE:g}" step="0.01" value="{POSITION_MAX_FRISE:g}" data-annee-min="{annee_min}" data-annee-max="{annee_max}" data-annee-pivot="{annee_pivot}" data-part-passe="{part_passe:g}" aria-valuetext="{html.escape(libelle_annee(annee_max))}"></label><output class="frise-sortie" id="frise-sortie" for="frise-debut frise-fin"></output></div>
 <div class="frise-rail" aria-hidden="true">{boutons_reperes}</div>
@@ -2418,7 +2584,6 @@ def page_accueil(
     uchronies: list[Uchronie],
     classes: list[str],
     par_slug_editorial: dict[str, Uchronie],
-    carte_monde_source: Path,
 ) -> str:
     """Assemble la page d'accueil comme une entrée éditoriale."""
     developpes = sum(1 for uchronie in uchronies if uchronie.developpe)
@@ -2435,7 +2600,7 @@ def page_accueil(
             section_canon(rendu, uchronies),
             section_dernieres_publications(rendu, uchronies),
             section_parcours(rendu, par_slug_editorial, uchronies),
-            section_carte_et_frise(uchronies, carte_monde_source),
+            section_carte_et_frise(uchronies),
             section_catalogue(rendu, uchronies, classes),
         )
     )
@@ -2486,7 +2651,7 @@ def parcours_fiche_html(rendu: Rendu, uchronie: Uchronie) -> str:
 def faits_html(rendu: Rendu, uchronie: Uchronie) -> str:
     """Rend la ligne de faits : date, lieu, personnages et classifications."""
     faits = [
-        '<span class="fait"><span class="fait-cle">Divergence</span> '
+        f'<span class="fait"><span class="fait-cle">{uchronie.libelle_ancrage_temporel}</span> '
         f"{html.escape(libelle_date_divergence(uchronie.date_divergence, uchronie.precision_date))}</span>"
     ]
     lieux = lieux_divergence_vers_html(uchronie.lieux_divergence)
@@ -2517,6 +2682,11 @@ def faits_html(rendu: Rendu, uchronie: Uchronie) -> str:
     if uchronie.dominantes:
         dominantes = ", ".join(LIBELLES_DOMINANTE.get(valeur, valeur) for valeur in uchronie.dominantes)
         faits.append(f'<span class="fait"><span class="fait-cle">Dominantes</span> {html.escape(dominantes)}</span>')
+    if uchronie.origine_alternative:
+        faits.append(
+            '<span class="fait"><span class="fait-cle">Origine de la réalité alternative</span> '
+            f"{html.escape(uchronie.origine_alternative)}</span>"
+        )
     return f'<div class="faits">{"".join(faits)}</div>'
 
 
@@ -2590,8 +2760,14 @@ def entete_prompt(uchronie: Uchronie) -> str:
         f"Fiche : n° {uchronie.identifiant} — {uchronie.titre}",
         f"Classe : {uchronie.classe}",
         f"Dossier : {dossier_relatif(uchronie)}/",
-        f"Divergence : {libelle_date_divergence(uchronie.date_divergence, uchronie.precision_date)}",
+        f"{uchronie.libelle_ancrage_temporel} : {libelle_date_divergence(uchronie.date_divergence, uchronie.precision_date)}",
     ]
+    if uchronie.origine_alternative:
+        lignes.append(f"Origine de la réalité alternative : {uchronie.origine_alternative}")
+    if uchronie.nature_date == "revelation":
+        lignes.append(
+            "La révélation ne crée pas cette réalité : ne confonds pas sa date avec l’origine du monde alternatif."
+        )
     if uchronie.lieux_divergence:
         lignes.append("Lieux : " + " · ".join(lieu.nom for lieu in uchronie.lieux_divergence))
     if uchronie.personnages or uchronie.personnages_libres:
@@ -2650,7 +2826,7 @@ Le corpus suit un plan constant, du plus ancien scénario au plus récent. Respe
 
 1. Première ligne : `# {uchronie.titre}`, identique au titre de la fiche. Le générateur le retire pour ne pas le répéter sous le titre de la page.
 2. Un préambule en `##` — `## Prologue — …` ou `## Principe général` — qui pose l'enjeu en quelques paragraphes. Ajoute au besoin `## Repères historiques établis avant la divergence` pour séparer nettement le socle réel de la branche alternative.
-3. `# I. Le point de divergence — …`, avec `## La situation historique établie` puis `## La divergence`, datée et située précisément. C'est le seul endroit où l'écart au réel est décidé ; tout le reste doit en découler.
+3. `# I. Le point de divergence — …`, avec `## La situation historique établie` puis `## La divergence`, datée et située précisément. C'est le seul endroit où l'écart au réel est décidé ; tout le reste doit en découler. Pour une fiche dont l’ancrage est une révélation, distingue dans ce chapitre l’origine de la réalité alternative et sa découverte, sans faire de la publication la création de cette réalité ni inventer une date d’origine inconnue.
 4. Des chapitres chronologiques, de `# II.` à `# XII.` environ, titrés `# <chiffre romain>. <plage d'années> — <thème>`. Chaque chapitre se découpe en `##`, et en `###` lorsqu'une scène concrète éclaire mieux qu'un exposé. Avance par périodes : conséquences immédiates, moyen terme, long terme.
 5. Un ou deux chapitres thématiques quand la matière l'exige — les factions en présence, la société et la culture transformées, ou les effets imprévus et les résistances. Ils portent un chiffre romain comme les autres.
 6. `# État final — <date précise>` : le monde arrêté à un jour donné. Institutions, société, économie, armée, place de la France, et les tensions restées ouvertes.
@@ -2704,7 +2880,7 @@ Prémisse de départ
 2. Renseigne tous les champs de premier niveau requis : `schema_version: 2`, `numero`, `slug`, `titre`, `resume`, `date_divergence`, `precision_date`, `source_idee`, `publication`, `classement` et `relations`. Reprends le numéro et le slug existants ; n'en invente pas. Les deux listes `relations.variantes` et `relations.scenarios_apparentes` sont toujours présentes, même vides.
 3. Respecte les vocabulaires fermés du schéma : `source_idee.type` et son `support`, `publication.format`, `publication.statut`, `publication.niveau_editorial`, puis `classement.plausibilite`, `classement.echelle`, `classement.dominantes` et `classement.tonalites`. Si aucune autre origine n'est connue, `source_idee` vaut `type: originale` avec `auteur: moi`.
 4. Le `resume` et la `premisse_complete` doivent décrire le scénario réellement écrit, et non l'intention de départ. Relis le texte avant de les rédiger. Le résumé reste bref et précis : la divergence, puis sa conséquence principale.
-5. Détermine le véritable point de divergence — celui du chapitre I — et non la date où se déroule l'essentiel du récit. Vérifie-la lorsqu'il s'agit d'un fait réel. Utilise la date ISO la plus précise qui soit certaine, `AAAA`, `AAAA-MM` ou `AAAA-MM-JJ`, avec une année négative comme `-0052` pour 52 av. J.-C., et accorde `precision_date` : `annee`, `mois` ou `jour`. N'invente jamais un jour ni un mois.
+5. Détermine le véritable point de divergence — celui du chapitre I — et non la date où se déroule l'essentiel du récit. Vérifie-la lorsqu'il s'agit d'un fait réel. Utilise la date ISO la plus précise qui soit certaine, `AAAA`, `AAAA-MM` ou `AAAA-MM-JJ`, avec une année négative comme `-0052` pour 52 av. J.-C., et accorde `precision_date` : `annee`, `mois` ou `jour`. N'invente jamais un jour ni un mois. Préserve le bloc `ancrage_temporel` lorsqu’il existe : si sa `nature` est `revelation`, `date_divergence` date cette révélation et son `origine` décrit la réalité antérieure, sans les confondre.
 6. Ajoute un ou plusieurs `lieux_divergence` : le lieu exact, ou le plus représentatif, de l'événement divergent. Chaque entrée porte `nom`, `latitude` et `longitude` en degrés décimaux vérifiés, la latitude entre -90 et 90 et la longitude entre -180 et 180 ; `commune` et `pays` restent facultatifs. N'utilise pas un lieu vague quand un lieu précis est identifiable. Renseigne les personnes décisives du récit. Chacune se cite dans `entites.personnages` par le slug d'un dossier `personnages/<slug>/` : crée ou réemploie sa fiche, avec `schema_version: 1`, `slug`, `nom`, `fictif`, la `qualite` en une ligne d'au plus 100 caractères, `naissance` et `mort` si elles sont sûres, les `alias` qui la désignent ailleurs, le `nom_de_tri` sous lequel l'index doit la ranger lorsque ce n'est pas son nom affiché, et `liens.wikipedia` pour une personne réelle connue. Un personnage inventé qui décalque une figure réelle ou une autre fiche déclare `inspire_de`. Le site ne publie un personnage fictif que s'il est une incarnation ou apparaît dans au moins deux scénarios ; sinon son dossier reste dans le dépôt sans page ni lien, et la fiche du scénario affiche son nom en clair. Deux fiches ne peuvent pas renvoyer au même article Wikipédia : c'est le même personnage, à fusionner en gardant l'autre libellé en `alias`. Un portrait se dépose sous `portrait.png`, `portrait.jpg` ou `portrait.webp` dans le dossier du personnage, avec sa provenance dans `credit_portrait` ; ne publie une photographie que si sa licence le permet. Les figurants d'un seul récit restent dans `entites.personnages_libres` sous leur nom affiché — mais un figurant cité par deux scénarios doit devenir une fiche, sans quoi `uchronies-verifier` échoue.
 7. Renseigne `classement` d'après le texte : la plausibilité, l'échelle, les dominantes et les tonalités que le scénario porte effectivement, pas celles qu'on aurait aimé lui donner.
 8. Ne promeus pas la fiche sans décision éditoriale explicite. En `bibliotheque` ou en `canon`, le bloc `editorial` est obligatoire : `question_centrale`, `singularite`, et un à trois `motifs` structurants pris parmi les identifiants déclarés dans `motifs.yaml`. Choisis-les parce qu'ils décrivent réellement la tension du scénario, jamais pour le rattacher artificiellement à une collection. N'en invente aucun : un motif inconnu fait échouer la vérification et la génération. `conflit_structurant` est vivement recommandé. Si la fiche est `a_revoir`, renseigne son bloc `revision` avec sa `categorie`, `format` ou `developpement`, et ses `problemes`.
@@ -2770,7 +2946,9 @@ def page_fiche(
     motifs: dict[str, list[Uchronie]],
 ) -> str:
     """Assemble une fiche : en-tête éditorial, sommaire, texte et apparentés."""
-    scenario_html, titres = scenarios_vers_html(uchronie.scenarios, uchronie.slug, uchronie.titre)
+    scenario_html, titres = scenarios_vers_html(
+        uchronie.scenarios, uchronie.slug, uchronie.titre, rendu.vignettes.get(uchronie.slug), rendu.prefixe
+    )
     premisse = uchronie.premisse_complete or uchronie.resume
     premisse_html = markdown_vers_html(premisse)
     jaquette = rendu.source_jaquette(uchronie)
@@ -2859,12 +3037,18 @@ def page_parcours(
     """Assemble la page autonome d'un cycle ou d'un miroir."""
     membres = membres_parcours(ensemble, par_slug_editorial)
     nature = "épisodes" if ensemble.type_parcours == "cycle" else "scénarios en regard"
+    tronc_commun = (
+        f'<section class="texte tronc-commun">{rend_markdown(ensemble.tronc_commun, decalage=1)[0]}</section>'
+        if ensemble.tronc_commun
+        else ""
+    )
     return f"""<article class="parcours-page">
 <p class="fil"><a href="../index.html">Accueil</a> · <a href="../index.html#parcours">Parcours</a> · <span>{ensemble.libelle_type}</span></p>
 <p class="meta">{ensemble.libelle_type} <span class="badge badge-{ensemble.niveau_editorial}">{LIBELLES_NIVEAU.get(ensemble.niveau_editorial, ensemble.niveau_editorial)}</span></p>
 <h1>{html.escape(ensemble.titre)}</h1>
 <p class="resume">{html.escape(ensemble.resume or ensemble.question)}</p>
 <section class="question-motif"><h2>Question centrale</h2><p class="question">{html.escape(ensemble.question)}</p></section>
+{tronc_commun}
 <section class="selection-motif"><h2>{"Ordre de lecture" if ensemble.type_parcours == "cycle" else "Scénarios en regard"}</h2><p class="compteur">{len(membres)} {nature}</p><div class="grille">{"".join(rendu.carte(uchronie, role_membre_parcours(membre, ensemble)) for membre, uchronie in membres)}</div></section>
 </article>"""
 
@@ -3319,7 +3503,6 @@ def genere(
     cache_images = CacheImages(cache_dir or racine / ".uchronies-cache" / "images") if utiliser_cache else None
     jaquettes_defaut_dir = racine / "assets" / "jaquettes-defaut"
     ressources_source_dir = racine / "assets" / "site"
-    carte_monde_source = racine / "donnees" / "ne_110m_land.geojson"
     uchronies = charge_uchronies(source)
     classes = charge_classes(source)
     vocabulaire_motifs = charge_motifs(source)
@@ -3342,6 +3525,7 @@ def genere(
     version_assets = ecrit_ressources(sortie, ressources_source_dir)
     jaquettes = copie_jaquettes(uchronies, sortie, jaquettes_defaut_dir, cache_images)
     intros_jaquette = copie_intros_jaquette(uchronies, sortie)
+    vignettes = copie_vignettes(uchronies, sortie, cache_images)
     portraits = copie_portraits(catalogue, sortie, cache_images)
     couvertures_parcours = copie_couvertures_parcours(parcours, sortie, cache_images)
     visuels_motifs = copie_visuels_motifs(vocabulaire_motifs, racine, sortie, cache_images)
@@ -3387,6 +3571,7 @@ def genere(
         portraits=portraits,
         personnages_publies=set(catalogue),
         entites_publiees=set(catalogue_entites),
+        vignettes=vignettes,
     )
     for uchronie in uchronies:
         (pages / f"{uchronie.slug}.html").write_text(
@@ -3502,12 +3687,13 @@ def genere(
     (sortie / "index.html").write_text(
         page_html(
             "Atlas des uchronies",
-            page_accueil(rendu_accueil, uchronies, classes, par_slug_editorial, carte_monde_source),
+            page_accueil(rendu_accueil, uchronies, classes, par_slug_editorial),
             "Atlas de divergences historiques imaginées, classées et développées en français.",
             "",
             image_accueil,
             version_assets=version_assets,
             nav_active="accueil",
+            tete=ressources_carte_html(),
         ),
         encoding="utf-8",
     )

@@ -1,0 +1,58 @@
+schema_version: 2
+numero: "380"
+slug: john-law-avait-raison
+titre: John Law avait raison
+resume: >-
+  En 1719, John Law refuse de soutenir artificiellement les actions de la
+  Compagnie des Indes par les billets de la Banque royale ; la bulle se dégonfle
+  sans emporter la banque et Paris devient la capitale continentale du crédit.
+date_divergence: "1719"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1719, dans le royaume de France gouverné par le Régent Philippe d’Orléans,
+  le financier écossais John Law refuse de soutenir artificiellement le cours
+  des actions de la Compagnie des Indes au moyen des émissions de billets de la
+  Banque royale. Contrairement à l’histoire réelle, où ce mécanisme contribue à
+  l’effondrement du système en 1720, il maintient une séparation stricte entre
+  les activités bancaires, le financement de l’État et la spéculation
+  commerciale. La Banque royale survit à la crise boursière, la conversion de la
+  dette publique se poursuit progressivement et Paris devient le principal
+  centre de crédit et d’investissement du continent européen.
+notes_conception: |-
+  La divergence fait de l’innovation financière une réussite durable plutôt
+  qu’un traumatisme national. Une baisse sévère des actions de la Compagnie des
+  Indes demeure probable, mais elle ne provoque ni émission monétaire incontrôlée
+  ni destruction de la confiance dans la banque et le papier-monnaie.
+
+  Au XVIIIe siècle, Paris peut rivaliser avec Londres comme capitale du crédit.
+  Il faut toutefois expliquer comment l’État capte une part des bénéfices sans
+  compromettre la confiance des déposants, et comment la Banque protège son bilan
+  des besoins de la Couronne en temps de guerre.
+
+  Le cœur du scénario est une France qui organise l’endettement international au
+  lieu d’être constamment menacée par le sien. Son pouvoir repose sur la
+  confiance : une ressource plus abstraite et plus fragile qu’un trésor de métal.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - economique
+    - institutionnelle
+    - politique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Sauver la banque de Law en acceptant la chute de sa bulle, afin de faire de la
+  confiance financière plutôt que de la spéculation la rente durable du royaume.

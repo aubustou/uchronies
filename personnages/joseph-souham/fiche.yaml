@@ -1,0 +1,13 @@
+schema_version: 1
+slug: joseph-souham
+nom: Joseph Souham
+fictif: false
+nom_de_tri: Souham, Joseph
+qualite: Général français de la Révolution et de l’Empire, né à Lubersac
+naissance: '1760'
+mort: '1837-04-28'
+alias:
+- Souham
+- Comte Souham
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Joseph_Souham

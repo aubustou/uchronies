@@ -2,20 +2,88 @@ schema_version: 2
 numero: '151'
 slug: chaque-eveche-possede-un-conseil-de-femmes
 titre: Chaque évêché possède un conseil de femmes
-resume: Un canon impose à chaque évêché un conseil de femmes.
-date_divergence: '0451'
-precision_date: annee
+resume: Le 31 octobre 451, Chalcédoine impose des conseils féminins pour contrôler les biens charitables
+  des évêchés. Leurs archives, leurs signatures et leurs recours fondent un contre-pouvoir durable
+  qui, en France en 1788, résiste à la dette royale tout en défendant ses privilèges.
+date_divergence: '0451-10-31'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: Cette instance devient un contre-pouvoir permanent dans le gouvernement de l’Église.
+premisse_complete: Un ajout au canon de Chalcédoine sur l’économe impose dans chaque Église épiscopale
+  un conseil d’au moins trois femmes de quarante ans accomplis. Le contrôle annuel des comptes, la
+  double attestation des aliénations et le recours provincial protègent les fondations charitables
+  sans ouvrir la prêtrise aux femmes. Transmis par les donations, les archives et l’apprentissage
+  des comptes, ce pouvoir survit aux guerres, aux réformes religieuses et aux captations familiales.
+  En France, les gardiennes obtiennent en août 1788 une représentation provinciale limitée aux secours,
+  après avoir contesté l’engagement des revenus hospitaliers pour la dette royale. Leur autonomie
+  protège certains pauvres, mais consolide aussi les privilèges d’une minorité de femmes aisées,
+  sans instaurer de droits politiques universels.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: I
   periode: Antiquité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - religieuse
+  - institutionnelle
+  - sociale
+  - economique
+  - politique
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+notes_conception: Le 31 octobre 451 est la date explicite de la décision alternative du chapitre
+  I, non celle d’un canon historique créant des conseils féminins. Les coordonnées repèrent la cité
+  antique de Chalcédoine ; elles ne prétendent pas localiser les vestiges de la basilique Sainte-Euphémie.
+  Le souverain Henri V et les gardiennes nommées sont fictifs ; Henri V ne désigne pas le comte de
+  Chambord. La Leubovera du récit est une veuve fictive, distincte de l’abbesse historique homonyme.
+lieux_divergence:
+- nom: Chalcédoine — concile à la basilique Sainte-Euphémie (repère de la cité antique)
+  latitude: 40.9834
+  longitude: 29.0258
+editorial:
+  question_centrale: Un pouvoir féminin fondé sur la protection des biens des pauvres peut-il devenir
+    un droit commun plutôt qu’un privilège de corps ?
+  singularite: 'Treize siècles de contrôle patrimonial relient le canon de 451 au refus d’une garantie
+    hospitalière en 1788 : archives, recours et deux signatures rendent l’objection transmissible,
+    sans effacer les hiérarchies sociales.'
+  conflit_structurant: La destination charitable des biens et l’autonomie des gardiennes affrontent
+    les besoins des évêques et de la monarchie, mais aussi les demandes des pauvres exclus de leur
+    gouvernement.
+  motifs:
+  - idee-devenue-institution
+  - gardiens-de-continuite
+  - ordre-et-liberte-liberte-et-ordre
+entites:
+  personnages:
+  - anatole-de-constantinople
+  - marcien
+  - pulcherie
+  - leon-ier
+  - radegonde-de-poitiers
+  - perrine-chesneau
+  - henri-v-conseils-de-femmes
+  - soeur-scholastique-tours
+  personnages_libres:
+  - Domnica
+  - Leubovera (gardienne fictive à Poitiers, vers 590)
+  - Adaltrude (gardienne à Tours, 824)
+  - Hélisende
+  - Guillemette de Pavilly
+  - Béatrice de Saint-Trivier
+  - Ottilia Rapp
+  - Marguerite Le Picart
+  - Renée Joubert
+  - Françoise Béraud
+  - Léonarde Veyssière
+  organisations:
+  - Concile de Chalcédoine
+  - Conseils des gardiennes des biens des pauvres
+  - Monarchie française

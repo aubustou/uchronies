@@ -1,0 +1,12 @@
+schema_version: 1
+slug: don-buchla
+nom: Don Buchla
+fictif: false
+nom_de_tri: Buchla, Don
+qualite: Concepteur américain d’instruments électroniques et de commandes tactiles
+naissance: '1937-04-17'
+alias:
+- Donald Buchla
+mort: '2016-09-14'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Don_Buchla

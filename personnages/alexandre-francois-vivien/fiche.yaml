@@ -1,0 +1,13 @@
+schema_version: 1
+slug: alexandre-francois-vivien
+nom: Alexandre-François Vivien
+fictif: false
+nom_de_tri: Vivien, Alexandre-François
+qualite: Juriste et représentant de l’Aisne à la Constituante de 1848
+naissance: '1799-07-03'
+mort: '1854-06-07'
+alias:
+- Alexandre Vivien
+- Vivien de Goubert
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alexandre-François_Vivien

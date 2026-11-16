@@ -1,0 +1,10 @@
+# Sources et limites documentaires
+
+- [Ministère de la Culture, Ensemble rural de la Rivière, notice Mérimée PA00135402](https://pop.culture.gouv.fr/notice/merimee/PA00135402). La grange est datée du milieu du XVIIIe siècle ; 1756 figure sur un linteau du logis. Aucun procédé de normalisation n'est attesté par cette notice.
+- [Corrèze Tourisme, Grange ovalaire de Saint-Éloy-les-Tuileries, fiche diffusée sur Cirkwi](https://www.cirkwi.com/fr/point-interet/1407904-grange-ovalaire-de-saint-eloy-les-tuileries). Repérage du site : 45.4584191, 1.28521, arrondi dans la fiche à 45.45842, 1.28521. Sa datation au XVIe siècle contredit la notice patrimoniale : la datation du ministère est retenue ici.
+- [CTHS, Société royale d'agriculture de Limoges](https://www.cths.fr/an/societe.php?id=100522). Référence institutionnelle citée par le récit ; page non récupérable lors de cette vérification. Les dates et la succession institutionnelle demandent donc une confirmation documentaire indépendante.
+- [Ville de Limoges, Turgot arrive à Limoges](https://www.limoges.fr/nos-racines/turgot-arrive-limoges). Cadre de l'intendance ; les expertises et échanges relatifs aux gabarits sont fictifs.
+- [Décret d'Allarde, article 7, Légifrance](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006501995). Repère sur la liberté des métiers en mars 1791.
+- [Archives municipales de Limoges, Plan géométrique de 1815 de Jean-Baptiste Dutreix](https://archives.limoges.fr/a-la-une/plan-geometrique-de-1815-de-jean-baptiste-dutreix). La présentation rappelle l'arrivée du chemin de fer en 1856.
+
+Le 18 octobre 1756 est une date de fiction explicitement donnée au chapitre I, et non la date prouvée d'une invention. Les familles Chabrol, Veyssière et Leymarie de cette branche, les conventions, accidents, commandes et chiffres d'activité sont inventés. La naissance de Léonard Chabrol n'est donnée que vers 1721 : aucune année certaine n'est inscrite dans sa fiche. Les effets économiques décrits ne constituent pas des résultats historiques mesurés.

@@ -92,9 +92,13 @@ classement:
 entites:
   personnages:
     - charles-fourier
+editorial:
+  motifs:
+    - litterature-autrement
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - la-jeunesse-doree-ne-desire-plus-rien
 apport_original: >-
   Le scénario introduit une critique du désir et de la solitude qui reste
   entièrement formulable avec l’économie politique et les débats sociaux de la

@@ -1,0 +1,61 @@
+schema_version: 2
+numero: '1001515'
+slug: le-chainon-manquant
+titre: Le chaînon manquant
+resume: >-
+  En 1912, Dawson et Woodward découvrent à Piltdown une véritable espèce humaine fossile au crâne volumineux et à la mâchoire primitive. Des substitutions et des contaminations ultérieures conduisent les expertises à classer cette découverte authentique parmi les fraudes scientifiques.
+date_divergence: '1912'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    La lignée a vécu au Pléistocène. Sa présentation scientifique en 1912 révèle des fossiles authentiques ; les substitutions ou contaminations des collections précèdent les expertises de 1949 et de 1953.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1912, près du village de Piltdown, dans le Sussex, en Angleterre, l’archéologue amateur Charles Dawson et le paléontologue Arthur Smith Woodward présentent à la communauté scientifique des fragments fossiles découverts dans des graviers anciens, comprenant une partie de boîte crânienne relativement développée et une mâchoire aux caractères simiens. Ils proposent d’y reconnaître une espèce humaine préhistorique inconnue, bientôt nommée Eoanthropus dawsoni. Dans cette histoire alternative, les fossiles sont entièrement authentiques : ils proviennent réellement d’une espèce d’homininé ayant vécu en Europe occidentale durant le Pléistocène, possédant simultanément un crâne volumineux et des caractéristiques mandibulaires primitives. Cette lignée représente une branche véritable de l’évolution humaine, distincte des autres espèces fossiles connues. Les recherches menées à partir de 1949 et les expertises de 1953, qui concluent dans l’histoire réelle à une falsification, reposent ici sur une confusion entre les restes originaux authentiques et plusieurs pièces substituées ou contaminées au cours des décennies précédentes. Dawson et Woodward ont donc découvert une espèce réelle, mais la gestion ultérieure des collections entraîne sa disparition de la classification scientifique.
+notes_conception: |-
+  - Déterminer la position évolutive exacte d’Eoanthropus dawsoni parmi les homininés.
+  - Reconstituer ses caractères anatomiques, son alimentation, son environnement et sa disparition.
+  - Examiner les conséquences de sa découverte pour les débats sur l’origine géographique de l’humanité.
+  - Déterminer ses rapports avec les autres homininés européens du Pléistocène.
+  - Reconstituer la conservation des fossiles et les circonstances permettant une substitution partielle des pièces.
+  - Expliquer les traces de limage, les traitements chimiques et les différences d’âge constatés sur les échantillons expertisés au XXe siècle.
+  - Étudier les conséquences d’une nouvelle découverte fossile établissant définitivement l’existence de l’espèce.
+  - Explorer la réaction des paléoanthropologues confrontés à la réhabilitation d’un fossile devenu le symbole d’une fraude scientifique.
+  - Ne pas présupposer que la découverte d’une nouvelle branche humaine invalide toute l’évolution humaine : elle en complexifie la reconstruction.
+
+  Cette branche est indépendante des autres scénarios du parcours. Les fossiles originaux et la lignée sont authentiques dans cet univers ; les pièces expertisées doivent avoir une provenance différente explicitement reconstruite. Cette substitution contrefactuelle ne réfute pas les constats historiques de fraude et n’authentifie pas toutes les autres découvertes attribuées à Dawson.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - institutionnelle
+  - culturelle
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment rétablir une découverte véritable lorsque les pièces qui devaient la prouver sont devenues les preuves de sa falsification ?
+entites:
+  personnages: []
+  personnages_libres:
+  - Charles Dawson
+  - Arthur Smith Woodward
+  organisations:
+  - British Museum, département d’histoire naturelle
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Piltdown, Sussex, Angleterre
+  latitude: 50.99
+  longitude: 0.06

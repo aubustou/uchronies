@@ -1,0 +1,51 @@
+schema_version: 2
+numero: "100304"
+slug: le-souverain-pluraliste
+titre: Le souverain pluraliste
+resume: >-
+  Curieux et pragmatique comme Akbar, Louis XVI transforme la diversité religieuse
+  en principe de gouvernement, reconnaît protestants et juifs et soumet davantage
+  les affaires confessionnelles à l’État.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, Louis XVI monte sur le trône de France avec la personnalité
+  curieuse, pragmatique, religieusement ouverte et administrativement ambitieuse
+  d’Akbar. Dans une France officiellement catholique mais traversée par des
+  divisions confessionnelles, il reconnaît progressivement les droits civils des
+  protestants et des juifs, tout en renforçant l’autorité de l’État sur les
+  affaires religieuses.
+notes_conception: |-
+  L’intérêt d’Akbar ne se limite pas à la tolérance : il fait de la diversité un
+  instrument de gouvernement et organise la discussion entre traditions sans
+  renoncer à l’autorité impériale.
+
+  La réforme peut détacher la légitimité monarchique de l’uniformité catholique,
+  mais aussi provoquer une coalition du clergé, des parlements et des populations
+  attachées à l’ordre confessionnel. L’État pluraliste peut devenir plus tolérant
+  et simultanément plus intrusif.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - religieuse
+    - politique
+    - institutionnelle
+    - sociale
+  tonalites:
+    - optimiste
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,11 @@
+schema_version: 1
+slug: max-hymans
+nom: Max Hymans
+fictif: false
+qualite: Résistant et homme politique français, président d’Air France de 1948 à 1961
+nom_de_tri: Hymans, Max
+alias: []
+naissance: '1900-03-02'
+mort: '1961-03-07'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Max_Hymans

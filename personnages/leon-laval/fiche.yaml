@@ -1,0 +1,10 @@
+schema_version: 1
+slug: leon-laval
+nom: Léon Laval
+fictif: false
+nom_de_tri: Laval, Léon
+qualite: Instituteur et archéologue, relais des découvreurs auprès des savants
+naissance: '1885'
+mort: '1949'
+alias:
+- Laval

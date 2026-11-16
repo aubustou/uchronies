@@ -1,0 +1,397 @@
+{
+  "document": "scenarios_par_classe/03 - III. Renaissance, Ancien Régime et débuts de la modernité/335 - Henri IV accorde le vendredi/scenario.md",
+  "exhaustive": false,
+  "note": "Référence corrigée à la main sur le texte seul, sans regarder aucune extraction, selon les règles de `179-varron.reference.json`. Elle n'est **pas exhaustive** : le document fait 60 000 caractères et seul son noyau est relevé, c'est-à-dire les événements qu'aucune extraction sérieuse ne peut manquer — événements réels datés, point de divergence, jalons nommés de la branche. Le banc n'en tire donc ni rappel d'ensemble ni précision, qui demanderaient d'avoir relevé tout ce que le texte contient ; il en tire le rappel du noyau, la justesse des catégories et des dates, et la couverture, qui ne dépend d'aucune référence. Un point reste discutable : la proclamation du 10 novembre 1600 est retenue comme `evenement_divergence` et le contenu de l'acte comme conséquence, alors que l'acte est la divergence autant que sa lecture publique.",
+  "evenements": [
+    {
+      "citation": "L'édit de Nantes et la paix de Vervins, en 1598",
+      "categorie": "evenement_historique",
+      "date_iso": "1598",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le vendredi 10 novembre 1600, à Lubersac, les habitants entendent la proclamation de lettres royales",
+      "categorie": "evenement_divergence",
+      "date_iso": "1600-11-10",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "L'acte, inventé pour cette branche, accorde pour douze ans une franchise des droits royaux de vente",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1600-11-10",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Une convention jointe, obtenue avec les détenteurs locaux intéressés à la reprise des échanges, réduit et fixe les droits de place",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La franchise exige une inscription du vendeur, de l'acheteur et du nombre de bêtes",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 17 novembre, Chabrol pose son écritoire à l'abri d'un auvent",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1600-11-17",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1604, un hiver long révèle le goulet véritable",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1604",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Veyssière loue alors une grange et un pré à proximité du bourg",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "L'assassinat d'Henri IV, en mai 1610",
+      "categorie": "evenement_historique",
+      "date_iso": "1610-05",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1612, la branche retient un renouvellement limité",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1612",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1614, Lubersac possède moins une richesse acquise qu'un rendez-vous crédible",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1614",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Pierre Chabrol, fils du notaire, reprend une partie des écritures dans les années 1630",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1630",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "À partir de 1635, l'engagement direct de la France dans la guerre contre l'Espagne",
+      "categorie": "evenement_historique",
+      "date_iso": "1635",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1642, Veyssière meurt sans laisser une dynastie souveraine de marchands",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1642",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Son auberge passe à un gendre qui vend une portion du pré",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La Fronde apporte des inquiétudes politiques, des difficultés de circulation et des demandes d'argent",
+      "categorie": "evenement_historique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1651, une assemblée pauvre oblige les responsables locaux à réduire temporairement certaines dépenses",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1651",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "À la mort de Mazarin en 1661, Lubersac demeure un bourg modeste",
+      "categorie": "evenement_historique",
+      "date_iso": "1661",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le gouvernement de Louis XIV renforce les exigences de l'État",
+      "categorie": "evenement_historique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1678, l'augmentation des passages rend les arrangements provisoires insuffisants",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1678",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "L'accord introduit une distinction entre droit de vente privilégié et service matériel payé",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les crises de subsistance de 1693-1694 et de 1709 frappent aussi cette branche",
+      "categorie": "evenement_historique",
+      "date_iso": "1693",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1709, le fils de Lachaud renonce à garder un lot faute de fourrage",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1709",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1715, le vendredi survit",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1715",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1738, la veuve fictive Marguerite Comby refuse qu'un débiteur règle sa dette avec une bête",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1738",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le praticien fictif Étienne Gorse conserve, dans les années 1750, des notes sur la qualité et la destination des lots",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1750",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1761, le bourg concentre déjà quatre fonctions",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1761",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Turgot exerce réellement l'intendance de Limoges de 1761 à 1774",
+      "categorie": "evenement_historique",
+      "date_iso": "1761",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1772, le métayer fictif Martial Nouhaud perd l'usage d'un pré",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1772",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Un règlement local de 1786, propre à cette branche, impose l'affichage des frais de garde",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1786",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le cahier de doléances imaginé en 1789 défend la liberté de vendre",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1789",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La Révolution détruit l'ordre dans lequel le privilège trouve sa justification",
+      "categorie": "evenement_historique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le vendredi perd ainsi son privilège avant de perdre sa clientèle",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Lubersac appartient désormais au département de la Corrèze",
+      "categorie": "evenement_historique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les assignats compliquent les paiements",
+      "categorie": "evenement_historique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La municipalité finit par tolérer les rencontres de fait",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1807, le conducteur fictif Jean-Baptiste Froidefond rassemble un lot pour un fournisseur militaire",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1807",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1815, le marché retrouve un royaume sans retrouver l'Ancien Régime",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1815",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "les registres recensent environ 8 000 présentations annuelles de bovins vers 1830",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1830",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "L'aubergiste fictif Léonard Mazaud achète du terrain pour agrandir ses bâtiments",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Une querelle de 1837 oppose Mazaud à un petit propriétaire de Saint-Sornin-Lavolps",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1837",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1844, la commune engage un agrandissement mesuré du foirail",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1844",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1852, Lubersac n'est toujours pas une ville importante",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1852",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "l'ouverture réelle de la ligne de Nexon à Brive et de la gare de Lubersac en décembre 1875",
+      "categorie": "evenement_historique",
+      "date_iso": "1875-12",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La guerre de 1870 et les secousses de 1871 interrompent les anticipations trop paisibles",
+      "categorie": "evenement_historique",
+      "date_iso": "1870",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Chassagnac perd un associé et réduit ses avances",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La municipalité refuse une première demande de vaste bâtiment couvert",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Dans les comptes fictifs de 1880, la place atteint environ 24 000 présentations annuelles de bovins",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1880",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1882, la commune installe une bascule pour gros bétail et établit un tarif public de pesage",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1882",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La création du Herd-Book limousin, en 1886, appartient à l'histoire réelle",
+      "categorie": "evenement_historique",
+      "date_iso": "1886",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le vétérinaire fictif Émile Vanteaux, né en 1854 et formé à Toulouse, s'établit dans le secteur",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Vanteaux demande une meilleure séparation des animaux suspects et un nettoyage plus régulier",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1891",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1893, une suspicion de fièvre aphteuse dans un lot entraîne des mesures de restriction",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1893",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "L'autorité préfectorale impose une suspension temporaire des rassemblements bovins sur la place",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1896, le marché a survécu à une crise qui révèle son poids",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1896",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "la commune approche 4 000 habitants en 1900",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1900",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les comptes municipaux fictifs de 1899 indiquent environ 40 000 présentations bovines",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1899",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les expéditions ferroviaires depuis Lubersac portent sur environ 18 000 bovins dans l'année",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1900, la municipalité prépare une commémoration du vendredi royal",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1900",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le conseil commande finalement une plaque sobre et réserve l'essentiel de la dépense à l'eau et aux circulations",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La veuve fictive Françoise Nouhaud tient les comptes d'une petite maison depuis la mort de son mari en 1895",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1895",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "perd deux doigts lors d'une opération de chargement en 1899",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1899",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "il obtient une prise en charge dans ce cadre après contestation",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Au 10 novembre 1900, la France demeure la Troisième République",
+      "categorie": "evenement_historique",
+      "date_iso": "1900-11-10",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le marché constitue un grand centre bovin régional grâce à la proximité de cinq fonctions",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1900-11-10",
+      "niveau": "noyau"
+    }
+  ]
+}

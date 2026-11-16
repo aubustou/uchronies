@@ -1,0 +1,12 @@
+schema_version: 1
+slug: victor-schoelcher
+nom: Victor Schœlcher
+fictif: false
+nom_de_tri: Schœlcher, Victor
+qualite: Abolitionniste et homme politique français
+alias:
+- Schœlcher
+naissance: '1804'
+mort: '1893'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Victor_Schœlcher

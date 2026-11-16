@@ -85,6 +85,9 @@ entites:
   personnages:
     - honore-de-balzac
     - gustave-flaubert
+editorial:
+  motifs:
+    - litterature-autrement
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -1,0 +1,13 @@
+schema_version: 1
+slug: pierre-boisson
+nom: Pierre Boisson
+fictif: false
+qualite: Administrateur colonial français, gouverneur général de l’AOF et fidèle de Vichy
+nom_de_tri: Boisson, Pierre
+alias:
+- Boisson
+- Pierre François Boisson
+naissance: '1894-06-19'
+mort: '1948-07-20'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Boisson

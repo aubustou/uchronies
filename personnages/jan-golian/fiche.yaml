@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jan-golian
+nom: Ján Golian
+fictif: false
+nom_de_tri: Golian, Ján
+qualite: Général slovaque, organisateur et premier commandant militaire du soulèvement
+  de 1944
+naissance: '1906-01-26'
+alias:
+- Golian
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ján_Golian

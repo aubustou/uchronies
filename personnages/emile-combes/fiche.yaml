@@ -1,0 +1,12 @@
+schema_version: 1
+slug: emile-combes
+nom: Émile Combes
+fictif: false
+qualite: Président du Conseil qui porte la revendication française sur la Lune
+nom_de_tri: Combes, Émile
+naissance: '1835'
+alias:
+- Combes
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Émile_Combes
+mort: '1921'

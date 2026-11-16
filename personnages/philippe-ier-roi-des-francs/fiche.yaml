@@ -1,0 +1,12 @@
+schema_version: 1
+slug: philippe-ier-roi-des-francs
+nom: Philippe Ier
+fictif: false
+qualite: Roi des Francs de 1060 à 1108
+alias:
+- Philippe Ier de France
+- Philippe
+naissance: '1052'
+mort: '1108-07-29'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Philippe_Ier_(roi_des_Francs)

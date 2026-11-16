@@ -1,0 +1,52 @@
+schema_version: 2
+numero: '190'
+slug: le-prix-de-la-citoyennete
+titre: Le prix de la citoyenneté
+resume: >-
+  En 212, Caracalla remplace l’octroi général de la citoyenneté romaine par une
+  contribution annuelle des pérégrins. Le défaut de paiement suspend le statut
+  de citoyen : le fisc devient l’arbitre de droits que les crises peuvent
+  désormais rendre révocables.
+date_divergence: '0212'
+precision_date: annee
+lieux_divergence:
+  - nom: Rome, Empire romain
+    latitude: 41.9
+    longitude: 12.5
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 212 après J.-C., dans l’Empire romain, l’empereur Caracalla, qui cherche
+  notamment à financer les dépenses militaires, renonce à accorder
+  automatiquement la citoyenneté romaine à presque tous les habitants libres.
+  Il instaure à la place une contribution fiscale annuelle donnant aux
+  pérégrins qui l’acquittent accès à la citoyenneté, mais prévoit la suspension
+  de ce statut en cas de défaut de paiement.
+notes_conception: |-
+  Explorer l’apparition d’une citoyenneté révocable, administrée par le fisc.
+  Les crises économiques, les successions et les migrations pourraient
+  entraîner des changements de statut à grande échelle. Le système serait
+  difficile à concilier avec le droit familial romain, ce qui constitue
+  précisément une source possible de transformations institutionnelles.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - institutionnelle
+    - economique
+    - sociale
+    - politique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - tous-romains-sauf-vous
+    - rome-est-partout

@@ -1,0 +1,51 @@
+schema_version: 2
+numero: "100301"
+slug: le-reformateur-impatient
+titre: Le réformateur impatient
+resume: >-
+  Avec l’autoritarisme rationnel de Joseph II, Louis XVI réforme simultanément
+  l’Église, la fiscalité, l’administration et les droits seigneuriaux, réunissant
+  contre lui tous ceux qu’il veut moderniser.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, Louis XVI accède au trône de France avec la personnalité
+  rationnelle, autoritaire, austère et impatiente de Joseph II de
+  Habsbourg-Lorraine. Confronté aux privilèges fiscaux et aux blocages
+  institutionnels français, il cherche à transformer simultanément l’Église,
+  l’administration, la fiscalité et les droits seigneuriaux, sans attendre que
+  les corps privilégiés acceptent ses décisions.
+notes_conception: |-
+  Joseph II se distingue de Frédéric II par la rapidité et l’étendue des
+  transformations qu’il impose, souvent sans ménager les traditions locales. La
+  France peut connaître dès les années 1770 une révolution administrative et
+  sociale décrétée par le trône.
+
+  La résistance réunit noblesse, clergé, provinces et institutions pour des
+  raisons différentes. La Révolution française peut ainsi être déclenchée par les
+  réformes du roi plutôt que par leur insuffisance.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - religieuse
+    - sociale
+  tonalites:
+    - tragique
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

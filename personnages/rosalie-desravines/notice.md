@@ -1,0 +1,1 @@
+Personnage original du scénario « La Martinique ne se rend pas ». Compagne de Joseph, Rosalie choisit le patronyme Desravines et défend les attestations familiales, un jardin et la possibilité de négocier son travail. Elle meurt en 1841 dans cette branche.

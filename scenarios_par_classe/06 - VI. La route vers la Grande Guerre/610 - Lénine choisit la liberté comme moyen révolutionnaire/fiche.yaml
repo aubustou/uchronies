@@ -2,27 +2,88 @@ schema_version: 2
 numero: '610'
 slug: lenine-choisit-la-liberte-comme-moyen-revolutionnaire
 titre: Lénine choisit la liberté comme moyen révolutionnaire
-resume: Après Octobre, les bolcheviks renoncent au parti unique et misent sur la concurrence politique pour dissoudre l’ancien ordre bourgeois.
-date_divergence: '1917'
+resume: Le 17 novembre 1917, à Smolny, Lénine garantit l’accès des oppositions révolutionnaires à la presse.
+  Ce droit soutient des coalitions et une fédération socialiste pluraliste qui, en 1936, a préservé l’autonomie
+  des républiques et des paysans, mais peine à financer sa défense contre l’Allemagne nazie.
+date_divergence: '1917-11-17'
 entites:
   personnages:
   - vladimir-ilitch-lenine
-precision_date: annee
+  - leon-trotski
+  - lev-kamenev
+  - viktor-tchernov
+  - maria-spiridonova
+  - nikolai-boukharine
+  - alexei-rykov
+  - alexandra-kollontai
+  - jean-longuet
+  - joseph-staline
+  - leon-blum
+  - marcel-cachin
+  - piotr-zoubov
+  - anna-belova
+  personnages_libres: []
+  organisations:
+  - Vikjel
+  - Parti bolchevik
+  - Parti socialiste-révolutionnaire
+  - Union fédérale des républiques des conseils
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Pas de parti unique après Octobre : soviets concurrents, presse révolutionnaire libre, élections internes et autonomie considérable des républiques. Le pari bolchevik devient que la compétition politique détruira naturellement les structures bourgeoises. Il peut réussir d’une manière extrêmement étrange — ou produire quelque chose qui ne ressemble plus du tout à l’URSS.'
+premisse_complete: 'À Smolny, Lénine accepte un droit justiciable au papier et à l’impression, y compris
+  pour les organisations socialistes qui demandent son départ. Ce recours rend possibles des accords avec
+  les cheminots, la survie de la Constituante et le maintien des oppositions pendant les guerres civiles.
+  Une économie mixte à banques et transports publics remplace les réquisitions généralisées ; le pacte
+  de Moscou de 1922 fonde une union de républiques dotées d’un droit de retrait effectif. Après la mort
+  de Lénine, les coalitions et les factions concurrentes empêchent le monopole stalinien. Au 7 novembre
+  1936, les agrariens et les coopérateurs ont pris l’avantage électoral : ni collectivisation générale
+  ni purges massives, mais des inégalités d’accès aux droits, une industrie contrainte et une défense
+  insuffisamment coordonnée. La France gagne un partenaire socialiste autonome, sans règlement complet
+  des emprunts russes ni garantie militaire certaine.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: VI
   periode: La route vers la Grande Guerre
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+  - politique
+  - institutionnelle
+  - economique
+  - sociale
+  tonalites:
+  - ambigue
 editorial:
+  question_centrale: Une révolution peut-elle exproprier les possédants tout en acceptant de perdre les
+    élections ?
+  singularite: Le pluralisme repose sur un droit matériel au papier et sur les transports syndicaux ;
+    il finit par retirer aux bolcheviks la maîtrise de leur propre révolution.
+  conflit_structurant: Les droits des oppositions, des paysans et des républiques limitent la centralisation
+    requise par les pénuries, l’industrialisation et la défense.
   motifs:
-    - ordre-et-liberte-liberte-et-ordre
+  - ordre-et-liberte-liberte-et-ordre
+  - idee-devenue-institution
+  - centre-contre-peripherie
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Institut Smolny, Petrograd (Saint-Pétersbourg), Russie
+  latitude: 59.94639
+  longitude: 30.39639
+notes_conception: Les dates du récit sont grégoriennes. Le compromis sur la presse du 17 novembre 1917
+  et les institutions qui en découlent sont fictifs. Piotr Zoubov et Anna Belova sont des personnages
+  inventés sans modèle individuel déclaré. Les dates de vie des personnes réelles dans le référentiel
+  sont celles de l’histoire établie, non des prédictions pour cette branche.
+jaquette:
+  prompt: Petrograd, novembre 1917, intérieur de Smolny. Peinture éditoriale réaliste, portrait 2:3. Presse
+    typographique et piles de papier au premier plan ; ouvriers, soldats et femmes débattent autour d’une
+    table. Lénine écoute un imprimeur, à échelle humaine. Hautes fenêtres sur une cour enneigée, lumière
+    froide, papier ivoire, bruns et rouge sombre. Tension entre pénurie et pluralité politique. Aucun
+    texte lisible, titre, logo, signature ou filigrane.

@@ -1,0 +1,55 @@
+schema_version: 2
+numero: "472"
+slug: marat-a-la-peau-dure
+titre: Marat a la peau dure
+resume: >-
+  Le 13 juillet 1793, Charlotte Corday manque son coup et Marat survit à
+  l’attentat. La Révolution conserve un tribun malade et imprévisible, mais perd
+  le martyr et l’icône que sa mort devait offrir à ses partisans.
+date_divergence: "1793-07-13"
+precision_date: jour
+lieux_divergence:
+  - nom: "Paris, France"
+    latitude: 48.8566
+    longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 13 juillet 1793, à Paris, Charlotte Corday, sympathisante des Girondins
+  opposée à la domination des Montagnards, parvient à rencontrer le journaliste
+  et député révolutionnaire Jean-Paul Marat à son domicile de la rue des
+  Cordeliers, mais manque son coup lorsqu’elle tente de le poignarder dans son
+  bain. Contrairement à l’histoire réelle, où Marat est mortellement blessé et
+  devient un martyr de la Révolution, celui-ci survit à l’attentat tandis que
+  Charlotte Corday est maîtrisée et arrêtée.
+notes_conception: |-
+  Opposer l’acteur vivant au symbole mort. Marat peut continuer à écrire, accuser
+  et concurrencer Hébert dans le radicalisme populaire, tandis que le procès de
+  Corday devient une tribune politique sans offrir à la République le même
+  martyr. Sa présence peut aussi modifier les équilibres de la Montagne et gêner
+  Robespierre.
+
+  La santé de Marat demeure très dégradée : une mort naturelle quelques mois plus
+  tard reste possible, mais ne produit pas les mêmes effets. Jacques-Louis David
+  ne peint pas le même tableau et l’iconographie révolutionnaire change. Tester
+  enfin l’hypothèse ironique d’un Marat survivant qui embarrasse ceux qui auraient
+  préféré pouvoir célébrer un martyr irréprochable.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

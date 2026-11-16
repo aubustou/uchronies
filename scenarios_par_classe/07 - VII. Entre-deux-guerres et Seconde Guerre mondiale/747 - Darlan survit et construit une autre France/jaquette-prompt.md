@@ -1,0 +1,5 @@
+# Jaquette — consigne de génération
+
+Image produite avec l’outil intégré imagegen, le 24 octobre 2026. Source finale : `jaquette.png`, 1024 × 1536 pixels.
+
+Use case: historical-scene. Jaquette originale pour une uchronie française, peinture réaliste éditoriale sobre, format portrait 1024 × 1536. Alger fin 1942, vue depuis un bureau administratif colonial sombre ouvert sur le port : au premier plan un amiral français vieillissant en uniforme bleu marine des années 1940, vu de trois quarts dos, silhouette austère évoquant François Darlan, une main sur un dossier fermé sans inscription ; registres et téléphone d'époque sur le bureau. Au-delà de la fenêtre, un grand croiseur et la silhouette du cuirassé Strasbourg au mouillage, lumière méditerranéenne froide, façades blanches d'Alger. Contraste entre puissance navale et continuité bureaucratique inquiétante, aucune célébration héroïque. Palette bleu acier, ivoire, brun patiné, quelques touches dorées discrètes. Composition lisible en miniature, matière picturale fine, époque 1942 rigoureuse. Aucun titre, aucun texte, aucune lettre lisible, aucun logo, aucune signature, aucun filigrane.

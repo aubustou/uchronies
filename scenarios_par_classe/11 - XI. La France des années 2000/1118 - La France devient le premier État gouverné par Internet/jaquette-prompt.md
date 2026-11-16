@@ -1,0 +1,5 @@
+# Jaquette — consigne de génération
+
+Image créée avec l’outil intégré imagegen, source PNG 1024 × 1536.
+
+Jaquette originale de roman uchronique français, peinture éditoriale réaliste et sobre, portrait 2:3. Dans un guichet administratif français vers 2012, une femme ouvrière vue de dos tient un dossier de papiers et un livret fermé devant une vitre. Derrière la vitre, un écran informatique de bureau des années 2007-2012 montre une silhouette humaine abstraite qui se désagrège en rectangles vides, sans aucun caractère. Des registres d’état civil reliés et des reçus papier sont visibles sur le comptoir, des câbles réseau convergent discrètement vers le poste. Au fond, par une fenêtre, façade institutionnelle parisienne et petit drapeau français sans inscription. Tension entre lumière froide bleutée de l’écran et lumière chaude sur les preuves papier, dignité humaine et fragilité des circuits de confiance. Composition lisible en miniature, matière picturale fine. Aucune science-fiction futuriste, aucun hacker à capuche. Ni titre, ni texte, ni chiffres, ni logo, ni signature, ni filigrane.

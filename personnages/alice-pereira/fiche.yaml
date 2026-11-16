@@ -1,0 +1,9 @@
+schema_version: 1
+slug: alice-pereira
+nom: Alice Pereira
+fictif: true
+qualite: Employée d’un avocat de Malacca, gardienne de la concordance des copies
+naissance: '1881'
+nom_de_tri: Pereira, Alice
+alias:
+- Pereira

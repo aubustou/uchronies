@@ -15,6 +15,7 @@ from .site import (
     charge_motifs,
     charge_parcours,
     charge_personnages,
+    charge_vignettes,
     erreurs_entites_libres,
     erreurs_personnages_libres,
     lit_fiche,
@@ -237,6 +238,10 @@ def main() -> None:
                 slugs_invalides.add(slug)
         else:
             fiches_valides.append((fiche, metadata))
+        try:
+            charge_vignettes(fiche.parent)
+        except ValueError as erreur:
+            erreurs.append(str(erreur))
     motifs: dict[str, object] | None = None
     try:
         motifs = charge_motifs(source)

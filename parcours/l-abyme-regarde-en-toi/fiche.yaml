@@ -1,0 +1,18 @@
+id: l-abyme-regarde-en-toi
+type: cycle
+titre: L’abyme regarde en toi
+question: Que devient une République lorsque la victoire donne à son défenseur les moyens de ne plus rendre le pouvoir ?
+resume: >-
+  L’offensive de 1939 sauve la France de la défaite. Dans la branche qui fixe
+  la victoire en 1941, Daladier prolonge l’exception et affronte les élections,
+  les assemblées et les libertés au nom de la République qu’il a défendue.
+niveau_editorial: atelier
+membres:
+- scenario: la-france-passe-a-loffensive-pendant-la-drole-de-guerre
+  numero: '0'
+  relation: principal
+  role: L’offensive de septembre 1939 fournit le socle militaire commun ; ce cycle retient ensuite une victoire en 1941.
+- scenario: la-victoire-ne-se-partage-pas
+  numero: '1'
+  relation: principal
+  role: Daladier refuse de restituer les pouvoirs de guerre et met à l’épreuve la possibilité de l’alternance.

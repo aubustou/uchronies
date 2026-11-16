@@ -1,0 +1,12 @@
+schema_version: 1
+slug: maurice-rouvier
+nom: Maurice Rouvier
+fictif: false
+nom_de_tri: Rouvier, Maurice
+qualite: Président du Conseil français et ministre des Affaires étrangères en 1905
+naissance: '1842'
+mort: '1911'
+alias:
+- Maurice Pierre Rouvier
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Maurice_Rouvier

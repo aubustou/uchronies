@@ -1,0 +1,63 @@
+schema_version: 2
+numero: '191'
+slug: le-dernier-republicain
+titre: Le dernier républicain
+resume: >-
+  En août 43 av. J.-C., Plancus refuse de rallier Marc Antoine et Lépide.
+  Malgré la condamnation des meurtriers de César, il protège Decimus Brutus
+  et engage ses légions dans la défense d’un réduit républicain en Gaule,
+  au nom de l’amnistie adoptée après l’assassinat.
+date_divergence: '-0043-08'
+precision_date: mois
+lieux_divergence:
+  - nom: Gaule chevelue (repère régional)
+    latitude: 46.0
+    longitude: 3.0
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En août 43 av. J.-C., en Gaule, Lucius Munatius Plancus, ancien lieutenant
+  de César devenu gouverneur de la Gaule chevelue, refuse de rejoindre Marc
+  Antoine et Lépide. Alors qu’Octavien vient de faire condamner les meurtriers
+  de César, Plancus maintient son alliance militaire avec Decimus Junius
+  Brutus, l’un des conjurés, au nom de l’amnistie adoptée après l’assassinat.
+  Il engage ses légions dans la défense d’un réduit républicain en Gaule,
+  offrant aux adversaires des héritiers de César une base territoriale
+  occidentale.
+notes_conception: >-
+  Le point intéressant est qu’un ancien césarien protège un assassin de César
+  pour défendre la valeur d’un compromis politique. Historiquement, Plancus
+  avait effectivement coopéré avec Decimus avant de l’abandonner ; la
+  condamnation des conjurés constitue une charnière solide pour cette
+  divergence. Explorer une République qui survit dans les provinces conquises
+  par son fossoyeur : financement des légions, fidélité des vétérans,
+  négociations avec les aristocraties gauloises. Plancus pourrait devoir
+  accorder aux Gaulois une participation politique que les républicains
+  romains accepteraient difficilement. Aucune victoire garantie : son refus
+  peut aussi prolonger la guerre civile et déplacer les proscriptions vers
+  la Gaule.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - lucius-munatius-plancus
+    - auguste
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: jacques-marsal
+nom: Jacques Marsal
+fictif: false
+nom_de_tri: Marsal, Jacques
+qualite: Codécouvreur de Lascaux et témoin du panneau automobile
+naissance: '1925'
+mort: '1989'
+alias:
+- Marsal

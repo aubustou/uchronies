@@ -1,0 +1,5 @@
+# Prompt de la jaquette
+
+Outil utilisé : imagegen intégré. Image originale, sans image de référence.
+
+Use case: historical-scene. Jaquette originale pour une uchronie française, PNG portrait 1024 × 1536, sans texte. Paris mars 1794 : dans l'encadrement sombre d'une imprimerie révolutionnaire, une main tachée d'encre tient une lourde clef de magasin au-dessus de feuilles vierges, à côté d'une presse à bras en bois. Au second plan une charrette de sacs de farine arrêtée par un petit groupe de sans-culottes armés de fusils à silex, costumes civils usés de 1794, une femme avec panier attend, rues anciennes de Paris, silhouettes du couvent des Cordeliers. Peinture historique réaliste, lumière froide de l'aube et chaude d'une chandelle, composition forte et sobre centrée sur le conflit entre parole imprimée, armes et subsistances, palette terre, gris bleu et touches rouges discrètes. Aucun texte même sur les feuilles, aucun titre, logo, signature, filigrane, aucun bâtiment ou objet postérieur à 1794.

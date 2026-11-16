@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atelier"
+version = "0.2.0.dev0"
+description = "Atelier local d'extraction documentaire vérifiable, adossé à un modèle servi par vLLM"
+requires-python = ">=3.11"
+# Une seule dépendance obligatoire : tout le reste (HTTP, TOML, journal) vient
+# de la bibliothèque standard, pour tourner tel quel sur le DGX Spark (ARM64).
+dependencies = ["jsonschema>=4.23,<5"]
+
+[project.optional-dependencies]
+pdf = ["pypdf>=5,<7"]
+# PDF scannés : pypdf lit les pages, Pillow en décode les images (licence HPND).
+images = ["pypdf>=5,<7", "Pillow>=10.4,<13"]
+dev = ["pytest>=8.3,<9", "ruff>=0.16,<0.17"]
+
+[project.scripts]
+atelier = "atelier.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["atelier*"]
+
+[tool.setuptools.package-data]
+atelier = ["domaines/*.toml", "schemas/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+# Les réglages du dépôt, plus le nom du paquet : sans cela `ruff check .` à la
+# racine classe `atelier` parmi les dépendances tierces et réclame l'inverse de
+# ce que réclame un `ruff` lancé ici.
+extend = "../pyproject.toml"
+
+[tool.ruff.lint.isort]
+known-first-party = ["atelier"]

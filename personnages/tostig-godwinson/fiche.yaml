@@ -1,0 +1,10 @@
+schema_version: 1
+slug: tostig-godwinson
+nom: Tostig Godwinson
+fictif: false
+qualite: Comte de Northumbrie de 1055 à 1065, frère de Harold Godwinson
+alias:
+- Tostig
+mort: '1066-09-25'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tostig_Godwinson

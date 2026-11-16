@@ -9,7 +9,10 @@ also contain `scenario.md` (or the supported legacy names
 `scenario-complet.md` and `developpement.md`). Numbered variants named
 `scenario-<n>.md` are also supported and rendered as separate tabs. A scenario
 directory may contain `sources.md` for its bibliography, and a `video-intro.webm`
-(or `.mp4`) that plays over its jacket before revealing it.
+(or `.mp4`) that plays over its jacket before revealing it. Illustrative images
+live in `vignettes/`, with a `vignettes.yaml` manifest declaring each filename,
+caption and chapter title; its contract is `schemas/vignettes.schema.json`.
+The generator places each image at the end of its chapter and publishes a WebP.
 
 `uchronies-generer` reads that content and produces the static site: an
 editorial home page (`index.html`), one page per scenario
@@ -26,15 +29,24 @@ index that leads to them, reusing the catalogue's search, facet chips and live c
 `public/`, are generated files; do not edit them by hand. `uchronies-renumeroter` renames scenario directories
 and rewrites their metadata after a numbering change. `uchronies-developper`
 draws an eligible premise, runs the same two production prompts through a
-command-line agent, then commits, pushes and opens the merge request. The
+command-line agent, commits and pushes each step as soon as it ends — the first
+one already opens the merge request as a GitLab draft — and lifts the draft with
+the final push. The
 original working material is in `uchronies_classees_discussion.md`.
+`atelier/` is a local, verifiable extraction workshop meant for a self-hosted
+model served by vLLM; see `atelier/README.md`. It keeps its own `pyproject.toml`
+and tests, so it can be installed alone on the Spark with a single mandatory
+dependency, but the repository's development install declares it too: one
+`pip install -e ".[dev]"` provides the `atelier` package and command, and its
+tests run from `atelier/`. The optional `atelier` extra adds PDF reading.
 
 ## Build, Test, and Development Commands
 
 Use Python 3. Install the development tools once before running the commands.
 
 ```powershell
-python -m pip install -e ".[dev]"                       # install local tooling
+python -m pip install -e ".[dev]"                       # install local tooling (atelier included)
+pre-commit install                                      # local gate: portable paths, ruff and fiche validation
 uchronies-verifier                                      # validate every fiche.yaml
 uchronies-verifier --lieux-manquants                    # list the fiches still lacking lieux_divergence
 uchronies-generer                                       # generate site_uchronies/index.html
@@ -42,16 +54,26 @@ uchronies-generer --sortie public                       # reproduce the CI build
 ruff check .; ruff format --check .; python -m pytest   # CI quality checks
 uchronies-renumeroter                                   # preview a renumbering
 uchronies-renumeroter --appliquer                       # apply a renumbering
+(cd atelier && python -m pytest)                        # the atelier's own tests
 uchronies-developper --dry-run                          # preview the drawn premise
 uchronies-developper                                    # develop it and open its MR
 ```
 
-Before proposing a fiche, run the validation, the quality checks, and the
-`--sortie public` build. The GitLab CI job `verify-fiches` applies the same
-validation to every fiche, including newly added ones. Open the generated
-`index.html` in a browser to smoke-test navigation, search, and scenario
-pages. Run the renumbering script only when an intentional repository-wide
-renumbering is needed, since it renames many directories.
+Two gates already cover a change, so do not rerun them by hand. The
+pre-commit hooks reject Windows-incompatible paths, then run ruff and
+`uchronies-verifier` on the whole corpus at commit time, which is why a fiche
+cannot be committed invalid. The CI then
+runs ruff, pytest on 3.11 and 3.13, `uchronies-verifier` and the
+`--sortie public` build on every merge request — plus the atelier's own tests
+when the change touches them — and the project refuses a merge on a red
+pipeline.
+
+The commands above are for the two cases the gates do not cover: reproducing a
+failure the pipeline reported, and judging a change to the rendering. For the
+second one, generate the site and open the affected page — the CI only checks
+that `index.html` is non-empty, never what it looks like. Run the renumbering
+script only when an intentional repository-wide renumbering is needed, since
+it renames many directories.
 
 ## Fiches (`fiche.yaml`)
 
@@ -141,12 +163,29 @@ The generator publishes every entity sheet as `entites/<slug>.html` and in
 The contract is [schemas/entite.schema.json](schemas/entite.schema.json).
 
 Motifs live in `motifs.yaml` and stay semantic tags. Editorial paths live in
-`parcours/<id>/fiche.yaml`: a `cycle` orders its members with hierarchical
+`parcours/<id>/fiche.yaml`, with an optional `tronc-commun.md` for shared
+chronology or context that is not itself a scenario: a `cycle` orders its members with hierarchical
 numbers and gives each one a `principal`, `parallele`, or `spin_off` relation;
 the latter two declare `rattache_a`. A `miroir` puts two or more scenarios in
 regard and replaces the former diptyque/constellation distinction. Its members
 have no number. `relations.variantes` is directional: a variant points to its canonical scenario;
 `relations.scenarios_apparentes` is reciprocal and must be declared by both fiches.
+
+## Skills du dépôt
+
+Pour créer ou réviser des illustrations, lire le skill correspondant avant de
+générer les images :
+
+- [couvertures-uchronies](skills/couvertures-uchronies/SKILL.md) : une couverture
+  de motif structurant, de cycle ou de miroir ;
+- [illustrations-uchronies](skills/illustrations-uchronies/SKILL.md) : trois scènes
+  distinctes tirées du récit complet d'un scénario.
+
+Ces skills retrouvent leurs cibles dans les sources locales par nom, slug ou
+numéro de scénario, sans demander d'URL. Les motifs et parcours n'ont pas de
+numéro global : un numéro de scénario sert à retrouver les ensembles auxquels
+il appartient, avec clarification si plusieurs conviennent. Les illustrations
+de scénario s'intègrent par leur manifeste `vignettes/vignettes.yaml`.
 
 ## Content, Style, and Naming
 
@@ -172,7 +211,9 @@ runtime dependencies, and French identifiers/messages.
 Images and videos are committed as sources: a scenario's `jaquette.png` at
 1024 × 1536, a character's `portrait.*`, a parcours' `couverture.*`, a
 `video-intro.webm`. The generator derives every published WebP, so derived
-files are never committed. Every replaced version of a binary stays in the
+files are never committed. A scenario's `vignettes/` holds the final illustrative
+images and their `vignettes.yaml` manifest, never intermediate renders.
+Every replaced version of a binary stays in the
 history forever: as of October 2026 the repository history holds 2.8 GiB of
 PNG for 0.55 GiB of current PNG. Commit a visual once it is final, do not
 regenerate one in place without an editorial reason, and keep benchmark
@@ -185,11 +226,12 @@ does not need a partial clone.
 ## Testing Guidelines
 
 `tests/test_generer_site.py` holds the generator's unit tests and
-`tests/test_developper.py` those of the premise automation (`python -m pytest`). Before
-submitting changes, run the fiche validation, the quality checks, and generate
-to `public/`; confirm `public/index.html` is
-non-empty and inspect the affected scenario in a browser. Changes to parsers
-or rendering should be checked against entries with and without `scenario.md`.
+`tests/test_developper.py` those of the premise automation (`python -m pytest`).
+Write or adjust the tests a change needs; the CI runs them on both supported
+Python versions for every merge request, so let the pipeline report rather than
+running the suite locally as a routine step. Changes to parsers or rendering
+should be covered against entries with and without `scenario.md`, and a
+rendering change still deserves a look at the generated page.
 
 ## Commits & Pull Requests
 

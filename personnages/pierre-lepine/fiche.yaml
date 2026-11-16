@@ -1,0 +1,13 @@
+schema_version: 1
+slug: pierre-lepine
+nom: Pierre Lépine
+fictif: false
+qualite: Virologiste de l’Institut Pasteur, concepteur d’un vaccin inactivé contre
+  la poliomyélite
+naissance: '1901-08-15'
+mort: '1989'
+alias:
+- Lépine
+nom_de_tri: Lépine, Pierre
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Lépine

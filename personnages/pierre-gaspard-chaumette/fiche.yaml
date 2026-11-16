@@ -1,0 +1,13 @@
+schema_version: 1
+slug: pierre-gaspard-chaumette
+nom: Pierre-Gaspard Chaumette
+fictif: false
+nom_de_tri: Chaumette, Pierre-Gaspard
+qualite: Agent national de la Commune de Paris et militant déchristianisateur
+naissance: '1763-05-24'
+mort: '1794-04-13'
+alias:
+- Chaumette
+- Anaxagoras Chaumette
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre-Gaspard_Chaumette

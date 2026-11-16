@@ -1,0 +1,8 @@
+schema_version: 1
+slug: victor-augustodunum
+nom: Victor d’Augustodunum
+fictif: true
+qualite: Commerçant fictif gaulois, fils de Secundus, qui reprend ses voyages après la réunification
+alias:
+  - Victor, fils de Secundus
+naissance: '0247'

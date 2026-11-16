@@ -1,0 +1,13 @@
+schema_version: 1
+slug: francois-claude-de-bouille
+nom: François Claude de Bouillé
+fictif: false
+qualite: Général, organisateur de la fuite de la famille royale vers Montmédy
+naissance: '1739-11-19'
+mort: '1800-11-14'
+alias:
+- Bouillé
+- Marquis de Bouillé
+nom_de_tri: Bouillé, François Claude de
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/François_Claude_de_Bouillé

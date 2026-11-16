@@ -3,27 +3,51 @@ numero: '1626'
 slug: courbevoie-walled-city
 titre: Courbevoie Walled City
 resume: >-
-  En 2027, l’échec de la réhabilitation des Damiers de Courbevoie ouvre une
-  impasse juridique au pied de La Défense. Vingt-deux ans plus tard, les
-  copropriétés et bureaux vacants reliés par des constructions informelles
-  forment une enclave verticale aussi active que les tours qui l’entourent.
-date_divergence: '2027'
-precision_date: annee
+  Le 18 juin 2027, le financement de la réhabilitation des Damiers de Courbevoie
+  échoue. Le maintien provisoire des habitants se pérennise : en 2049, logements,
+  ateliers et bureaux reconvertis forment une cité presque couverte, sous droit
+  français, dont les réseaux d’entraide et de services protègent autant qu’ils
+  rendent dépendant.
+date_divergence: '2027-06-18'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  En 2027, à Courbevoie, le programme de réhabilitation des copropriétés
-  dégradées des Damiers échoue après une crise financière et juridique. Pour
-  éviter l’évacuation de centaines de logements, les pouvoirs publics instaurent
-  un régime provisoire d’occupation et de gestion dérogatoire.
+  Le 18 juin 2027, à Courbevoie, un prêteur refuse de débloquer les fonds
+  nécessaires au reste à charge de la réhabilitation de Champagne et Dauphiné.
+  Les impayés, les contestations d’assemblées et l’expiration des offres
+  empêchent de contractualiser le programme. Le 29 octobre, une convention de
+  continuité d’occupation, des administrations provisoires et des avances
+  publiques maintiennent les habitants dans les secteurs utilisables, sans
+  effacer les dettes ni les droits des propriétaires.
 
-  Le provisoire se pérennise lorsque la crise immobilière entraîne l’abandon de
-  plusieurs immeubles de bureaux voisins. Des résidents et de nouveaux occupants
-  relient les bâtiments par des passerelles, subdivisent les étages et ajoutent
-  des extensions informelles. En 2049, une cité verticale presque entièrement
-  couverte, administrée par ses réseaux communautaires et économiques, subsiste
-  au milieu de La Défense sous le nom de « Courbevoie Walled City ».
+  Le dispositif est prolongé, puis soutenu par une loi expérimentale fictive
+  du 12 juillet 2030. Des plateaux tertiaires délaissés accueillent des ateliers,
+  puis des couchages interdits et des logements autorisés. Petites passerelles,
+  subdivisions et couvertures relient progressivement les volumes. Nathalie
+  Rivoal tient les comptes des résidents ; Mourad Ouzegane et Petru Bratu
+  contribuent aux transformations, à leur entretien et à leurs contradictions.
+  Les porteurs de clés et les intermédiaires commerciaux gagnent un pouvoir
+  que les occupants sans bail peuvent difficilement contester.
+
+  L’incendie de la Traverse, le 6 décembre 2038, tue trois personnes. Les
+  évacuations, les compartimentages et les accès dégagés rendent possible un
+  maintien partiel, au prix de chambres et d’activités supprimées. L’Union de
+  services des Damiers, fondée en 2039, organise la maintenance sous mandat ;
+  la conférence des paliers, née en 2041, coordonne les usages sans remplacer
+  la commune, les juges ou les propriétaires. La condamnation de Ludovic Carrel
+  démantèle un réseau d’extorsion, mais désorganise aussi des services utiles.
+
+  Une requalification générale échoue à réunir les financements et le calendrier
+  nécessaires. Des opérations limitées relogent certains ménages ; la
+  régularisation renchérit d’autres secteurs et en évince les plus précaires.
+  Au 18 octobre 2049, environ 4 380 résidents vivent dans cet ensemble du
+  quartier des Saisons, presque couvert mais percé de cours et d’accès de
+  sécurité. Il dépend de la métropole pour ses ressources et demeure sous
+  droit français. Le programme des vides ouvre quelques passages : conserver
+  l’entraide et les emplois exige désormais de payer l’entretien, de faire
+  respecter les droits et parfois de défaire ce qui avait permis de rester.
 notes_conception: |-
   ## Une impasse de droit avant d’être une zone de non-droit
 
@@ -50,9 +74,30 @@ notes_conception: |-
   entre des activités licites, clandestines et indispensables. Depuis la Grande
   Arche, elle contraste avec les tours de bureaux entretenues ou partiellement
   vides qui l’entourent.
+
+  ## Repères du dossier
+
+  Le 18 juin 2027 date l’échec financier fictif du chapitre I, non la convention
+  du 29 octobre ni l’état final de 2049. La loi du 12 juillet 2030, les trois
+  volumes surnommés Comptoir, Traverse et Belvédère et tous les personnages
+  agissants sont fictifs. Les coordonnées arrondies des deux résidences
+  représentent le site de l’opération, sans localiser une salle de réunion.
+
+  Gérard Vautrin, ancien dessinateur-métreur des Damiers, est distinct du
+  cheminot homonyme déjà présent dans le référentiel. Aucun décalque n’est
+  établi par le récit. Les années de naissance ne sont renseignées que
+  lorsqu’elles sont explicitement données ; les âges seuls ne permettent
+  pas de les fixer avec certitude.
+lieux_divergence:
+  - nom: Damiers du Dauphiné, 11-14 place des Dominos, Courbevoie, France
+    latitude: 48.8905
+    longitude: 2.2522
+  - nom: Damiers de Champagne, galerie des Damiers et place des Saisons, Courbevoie, France
+    latitude: 48.8899
+    longitude: 2.2530
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: XVI
@@ -66,6 +111,49 @@ classement:
     - infrastructurelle
   tonalites:
     - ambigue
+editorial:
+  question_centrale: >-
+    Comment maintenir les habitants chez eux quand chaque solution provisoire
+    accroît le coût de la remise en ordre et leur dépendance envers ceux qui
+    entretiennent le quartier ?
+  singularite: >-
+    La cité naît de décisions françaises de continuité d’occupation et de droits
+    immobiliers superposés. Des comptes, des mandats de maintenance et des
+    passages entretenus lui donnent sa durée ; la régularisation qui sécurise
+    les lieux peut en exclure ceux qui les ont rendus habitables.
+  conflit_structurant: >-
+    Préserver le logement, les emplois et l’entraide sans pérenniser les chambres
+    dangereuses, les rentes d’accès et les inégalités de droits ; remettre aux
+    normes sans disperser les habitants ni réserver le quartier aux plus solvables.
+  motifs:
+    - idee-devenue-institution
+    - empire-des-flux
+    - ordre-et-liberte-liberte-et-ordre
+entites:
+  personnages:
+    - nathalie-rivoal
+    - gerard-vautrin-damiers
+    - helene-prieur
+    - mourad-ouzegane
+    - sonia-vescovi
+    - francois-desforges
+    - petru-bratu
+    - sabine-hennequin
+    - ludovic-carrel
+    - loic-tanguy
+    - dylan-rivoal
+    - lea-bratu
+  personnages_libres: []
+  organisations:
+    - Comité des résidents des Damiers
+    - Union de services des Damiers
+    - Conférence des paliers
+    - Ville de Courbevoie
+    - Paris Ouest La Défense
+    - Paris La Défense
+    - Préfecture des Hauts-de-Seine
+    - Tribunal judiciaire de Nanterre
+    - Brigade de sapeurs-pompiers de Paris
 relations:
   variantes: []
   scenarios_apparentes: []
@@ -73,3 +161,11 @@ apport_original: >-
   Faire naître une cité murée non d’une absence de l’État, mais des impasses
   croisées du droit des volumes, des copropriétés dégradées et de l’immobilier
   tertiaire à La Défense.
+jaquette:
+  outil: image_gen (outil intégré)
+  prompt: |-
+    Usage : stylized-concept. Jaquette originale pour une anticipation française, illustration architecturale réaliste et détaillée, format portrait 2:3, 1024 × 1536 pixels.
+    Courbevoie, quartier des Saisons à La Défense, octobre 2049. Vue légèrement surélevée depuis une terrasse habitée, sur les immeubles des Damiers : architecture brutaliste française des années 1970, volumes en gradins et façades de béton préfabriqué à motifs circulaires. Vingt-deux ans de conversions graduelles ont épaissi leurs niveaux bas et intermédiaires. Petites ossatures métalliques, extensions légères, coursives et passerelles courtes avec garde-corps relient des terrasses voisines aux anciens bureaux reconvertis. Une mosaïque de couvertures translucides, de tôles réparées et de vitrages protège presque tous les passages. Quelques cours ouvertes et une étroite percée de ciel apportent une lumière d'automne. Canalisations entretenues, gaines électriques, petits ateliers et cuisines éclairés, linge, silhouettes modestes au travail et résidents portant leurs courses : une cité vivante, dense, usée mais maintenue, au quotidien ordinaire.
+    En arrière-plan au-dessus des toits, deux tours tertiaires de verre entretenues, nettement distinctes du tissu bricolé ; profondeur métropolitaine et ciel gris perle. La masse principale reste celle des bâtiments existants. Les adjonctions occupent les retraits et interstices, sans surélévation démesurée. Montrer un passage dégagé pour les secours et une séparation entre volumes.
+    Composition verticale immersive, béton et métal patinés au premier plan, coursives diagonales guidant l'œil vers la percée lumineuse puis vers les tours. Palette de béton gris chaud, acier bleuté, toits translucides humides et lumières ambrées discrètes. Ambiance humaine, ambivalente, crédible ; lumière naturelle du matin après la pluie, finesse d'une peinture éditoriale contemporaine, précision documentaire des matériaux.
+    Aucun titre, aucun texte, aucune inscription lisible, aucun logo, aucune signature, aucun filigrane. Pas de mur d'enceinte, pas de décor asiatique, pas de néons cyberpunk, pas de ruines apocalyptiques, pas de passerelle entre sommets de gratte-ciel. Ne pas placer la Grande Arche contre les Damiers.

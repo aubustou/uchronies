@@ -1,0 +1,14 @@
+schema_version: 1
+slug: aneurin-bevan
+nom: Aneurin Bevan
+fictif: false
+nom_de_tri: Bevan, Aneurin
+qualite: Ministre travailliste britannique de la Santé, fondateur du service national
+  de santé
+naissance: '1897-11-15'
+mort: '1960-07-06'
+alias:
+- Bevan
+- Nye Bevan
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Aneurin_Bevan

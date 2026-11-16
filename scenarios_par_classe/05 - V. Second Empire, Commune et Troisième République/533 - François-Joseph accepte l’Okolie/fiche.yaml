@@ -2,19 +2,27 @@ schema_version: 2
 numero: '533'
 slug: francois-joseph-accepte-lokolie
 titre: François-Joseph accepte l’Okolie
-resume: Le projet d’autonomie slovaque de 1861 reçoit une sanction impériale.
-date_divergence: '1861'
-precision_date: annee
+resume: Le 12 décembre 1861, François-Joseph accepte l’autonomie territoriale slovaque. Jusqu’en
+  1913, l’Okolie maintient ses écoles et ses bureaux au sein de la Hongrie, au prix d’une tutelle
+  budgétaire et d’un suffrage qui exclut la majorité de ses habitants.
+date_divergence: '1861-12-12'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  En 1861, François-Joseph accepte le Mémorandum de la nation slovaque et autorise la création d’un territoire autonome slovaque, l’Okolie, au sein du royaume de Hongrie.
-notes_conception: >-
-  Créer des institutions slovaques antérieures au compromis austro-hongrois de 1867.
+premisse_complete: À la Hofburg, François-Joseph accepte le principe territorial de la requête présentée
+  par Štefan Moyses et fait préparer un privilège créant l’Okolie. Installée à Banská Bystrica, cette
+  autonomie limitée finance des écoles, des routes et une administration slovaques. Elle survit au
+  compromis de 1867 en passant sous tutelle hongroise, sans devenir une troisième composante de la
+  monarchie. Jusqu’au 31 décembre 1913, ses garanties linguistiques résistent aux pressions de Budapest,
+  mais ses frontières laissent des Slovaques sans protection, son cens écarte la majorité et son
+  économie ne retient pas les émigrants. La France reste un interlocuteur culturel lointain, sans
+  modifier les alliances européennes.
+notes_conception: Les lois, budgets, procédures et résultats électoraux de l’Okolie après l’audience
+  sont uchroniques. Le récit s’arrête en 1913 sans présumer de l’issue d’une guerre européenne.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: V
@@ -24,8 +32,50 @@ classement:
   dominantes:
   - politique
   - institutionnelle
+  - sociale
+  - culturelle
+  - economique
   tonalites:
   - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Hofburg, Vienne, Autriche
+  latitude: 48.20563
+  longitude: 16.36469
+editorial:
+  question_centrale: Une autonomie concédée pour défendre la dynastie peut-elle devenir un droit
+    durable sans confisquer la représentation de ses habitants ?
+  singularite: L’Okolie survit par ses écoles, ses agents, ses créances et ses procédures plutôt
+    que par une souveraineté nouvelle ; ses acquis linguistiques rendent plus visibles ses exclusions
+    sociales et territoriales.
+  conflit_structurant: Vienne et Budapest veulent une autonomie gouvernable ; les notables slovaques
+    défendent leurs compétences, tandis que les contribuables sans vote et les villages exclus en
+    contestent les limites.
+  motifs:
+  - idee-devenue-institution
+  - centre-contre-peripherie
+entites:
+  personnages:
+  - francois-joseph-ier
+  - ferenc-deak
+  - stefan-moyses
+  - jan-francisci
+  - stefan-marko-daxner
+  - anton-von-schmerling
+  - jozef-miloslav-hurban
+  - gyula-andrassy
+  - ernest-denis
+  - milan-hodza
+  - francois-ferdinand-d-autriche
+  - tomas-masaryk
+  - milan-rastislav-stefanik
+  - andrej-kovac-okolie
+  - elena-benkova-okolie
+  personnages_libres:
+  - Jozef Kováč
+  organisations:
+  - Conseil territorial de l’Okolie
+  - Matica slovenská
+  - Gouvernement hongrois

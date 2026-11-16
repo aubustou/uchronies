@@ -3,38 +3,84 @@ numero: '100753'
 slug: le-11-novembre-des-policiers
 titre: Le 11 novembre des policiers
 resume: >-
-  En 1940, la police parisienne écrase seule la manifestation de l’Arc de
-  triomphe : la Résistance naissante découvre immédiatement le visage français
-  de la répression.
+  Le 11 novembre 1940, la police parisienne réprime seule la manifestation de l’Étoile. Les
+  preuves conservées par les familles compliquent l’épuration et empêchent le combat policier
+  d’août 1944 d’effacer les responsabilités de novembre, sans transformer l’État ni égaliser
+  la parole des victimes.
 date_divergence: '1940-11-11'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Le 11 novembre 1940 à Paris, lorsque plusieurs milliers de lycéens,
-  d’étudiants et de Parisiens convergent vers les Champs-Élysées et l’Arc de
-  triomphe malgré l’interdiction de commémorer publiquement l’armistice de 1918,
-  la préfecture de police applique avec zèle les instructions convenues avec
-  l’occupant. Les forces françaises chargent les manifestants, dispersent les
-  rassemblements et procèdent elles-mêmes à plusieurs centaines d’arrestations,
-  si bien que les troupes allemandes n’ont pas besoin d’intervenir.
+  Le 11 novembre 1940, entre les Champs-Élysées et la place de l’Étoile, les policiers français
+  exécutent avec assez de zèle les consignes d’interdiction pour disperser les manifestants
+  sans intervention militaire allemande. Le premier décompte fictif retient 364 personnes
+  conduites dans les postes, sans massacre établi. André Vignal, lycéen arrêté par Henri Cazalis,
+  retrouve ce policier dans les combats de la Libération. Jeanne Lhermitte conserve et recoupe
+  les papiers des familles ; ses dix-sept dossiers étayés alimentent une épuration limitée
+  et des sanctions contestées. Les actes de résistance de Cazalis ne font pas disparaître
+  sa brutalité de 1940. Rachel Zylberberg, couturière juive fictive, rappelle les limites
+  d’une mémoire patriotique mieux soutenue que celle des familles persécutées. Jusqu’au 11
+  novembre 1995, une plaque obtenue en 1965, des recours et des dépôts d’archives rendent
+  plus difficile le récit d’une institution innocente par sa seule insurrection de 1944. La
+  police conserve sa puissance ; ni les violences de 1961 ni les inégalités de réparation
+  ne sont abolies.
 notes_conception: >-
-  Explorer moins un surplus de violence qu’un déplacement de responsabilité :
-  les manifestants peuvent retenir que des Français ont réprimé La Marseillaise
-  sous l’Arc de triomphe, mémoire qui empoisonne l’insurrection policière de 1944
-  et l’épuration de la préfecture.
+  La bifurcation est opérationnelle : une consigne existante est exécutée avec un zèle suffisant
+  pour rendre inutile l’intervention allemande dans la rue. Les 364 conduites aux postes,
+  les dix-sept dossiers, les sanctions individuelles et la plaque de 1965 sont des inventions
+  de la branche. Le cadre national demeure largement historique. Rachel Zylberberg est ici
+  un personnage fictif né en 1914 et installé en France, distinct de son homonyme réelle,
+  résistante du ghetto de Varsovie née en 1920 ; aucune identité ni inspiration biographique
+  n’est postulée.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
   plausibilite: historique
   echelle: francaise
-  dominantes: [politique, sociale, institutionnelle]
-  tonalites: [tragique]
+  dominantes:
+  - politique
+  - sociale
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - tragique
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - le-11-novembre-des-morts
+lieux_divergence:
+- nom: Arc de triomphe et accès de la place de l’Étoile, Paris, France
+  latitude: 48.8738
+  longitude: 2.295
+editorial:
+  question_centrale: Que valent les preuves d’une répression lorsque ses exécutants participent
+    ensuite à la libération du pays ?
+  singularite: >-
+    De 1940 à 1995, quittances, copies et dossiers suivent les mêmes hommes entre répression,
+    secours clandestins et épuration ; leur conservation conteste une innocence collective
+    sans rendre les victimes égales devant la reconnaissance.
+  conflit_structurant: >-
+    La continuité du service et le prestige de l’insurrection policière affrontent l’exigence
+    des familles de faire juger des actes précis, tandis que leur propre mémoire patriotique
+    risque de reléguer les autres victimes.
+  motifs:
+  - ordre-et-liberte-liberte-et-ordre
+entites:
+  personnages:
+  - andre-vignal-1923
+  - henri-cazalis
+  - jeanne-lhermitte
+  - rachel-zylberberg-paris
+  - roger-langeron
+  - charles-luizet
+  personnages_libres: []
+  organisations:
+  - Préfecture de police de Paris
+  - Association des anciens manifestants de l’Étoile (fictive)
+  - Gouvernement provisoire de la République française

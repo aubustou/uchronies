@@ -2,29 +2,107 @@ schema_version: 2
 numero: '100720'
 slug: le-transsiberien-a-sa-capitale
 titre: Le Transsibérien a sa capitale
-resume: En 1925, toutes les directions ferroviaires asiatiques sont installées ici.
-date_divergence: '1925'
-precision_date: annee
+resume: Le 18 décembre 1925, Moscou regroupe à Novonikolaïevsk les directions des grands réseaux soviétiques
+  à l’est de l’Oural. Jusqu’en 1956, cette capitale administrative du fret concentre les compétences et
+  les industries, mais sert aussi les prélèvements forcés, les déportations et la mobilisation militaire.
+date_divergence: '1925-12-18'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  En 1925, Moscou regroupe à Novossibirsk la direction administrative de l’ensemble des grands réseaux ferroviaires soviétiques situés à l’est de l’Oural.
-notes_conception: Transformer la ville en centre du fret et des matières premières asiatiques.
+premisse_complete: Le 18 décembre 1925, le Conseil des commissaires du peuple approuve à Moscou, sur proposition
+  du NKPS de Jan Roudzoutak, le transfert à Novonikolaïevsk des directions administratives des grands
+  réseaux soviétiques à l’est de l’Oural. La Direction orientale réunit les fichiers, les achats, la formation
+  et la préparation des plans de fret ; les divisions gardent l’exploitation et Moscou les décisions politiques,
+  les tarifs et les grands investissements. Jusqu’au 18 décembre 1956, le récit suit la constitution d’un
+  milieu de spécialistes, les inégalités de logement et de représentation, la participation aux transports
+  coercitifs, les purges puis l’accueil des industries évacuées. La coordination améliore certaines opérations
+  sans supprimer les pénuries ni changer la nature du régime. Après la guerre, elle stabilise le poids
+  industriel de Novossibirsk et facilite des échanges techniques limités avec les fabricants français,
+  sans créer de marché libre des matières premières.
+notes_conception: |-
+  La décision du 18 décembre 1925 et la Direction orientale sont fictives : cette
+  date précise vient du chapitre I, sans prétendre correspondre à un décret
+  réel. L’ancienne administration sibérienne a réellement été liquidée en
+  janvier 1925. Novonikolaïevsk ne prend officiellement le nom de Novossibirsk
+  que le 12 février 1926.
+
+  Les deux repères cartographiques distinguent Moscou, lieu de la décision,
+  et Novonikolaïevsk, siège des directions transférées. Les coordonnées sont
+  celles des villes, vérifiées dans les références géographiques de sources.md.
+  Le récit ne situe ni la réunion ni les premiers bureaux dans un bâtiment
+  identifiable : ne pas leur attribuer une adresse ou une salle précise.
+
+  Les cinq protagonistes des bureaux et du commerce sont inventés, sans modèle
+  individuel identifié. Leurs dates et leurs notices suivent exclusivement le
+  scénario. Les dates de Roudzoutak et de Staline restent celles de l’histoire
+  attestée. La réhabilitation d’Anissimov en 1956 est une construction du récit,
+  distincte de la réhabilitation historique de Roudzoutak la même année.
+
+  Les compétences de la Direction orientale sont administratives. Les gains
+  d’exploitation, les logements et les contrats français propres à cette
+  branche ne sont pas des résultats établis par les sources historiques.
+  Les motifs décrivent des proximités avec le corpus ; ils n’impliquent aucune
+  continuité avec les cycles d’infrastructures ou les autres capitales sibériennes.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
   plausibilite: historique
-  echelle: locale
+  echelle: regionale
   dominantes:
-  - politique
   - institutionnelle
+  - infrastructurelle
+  - economique
+  - sociale
+  - politique
   tonalites:
   - ambigue
+  - tragique
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Moscou, URSS
+  latitude: 55.7522
+  longitude: 37.6156
+- nom: Novonikolaïevsk (future Novossibirsk), URSS
+  latitude: 55.0226
+  longitude: 82.9318
+editorial:
+  question_centrale: Que peut une administration qui coordonne les transports sans choisir les fins auxquelles
+    ils servent ?
+  singularite: 'Une capitale du fret naît du regroupement des dossiers plutôt que du passage de toutes
+    les marchandises : ses compétences survivent aux purges et deviennent une dépendance durable pour
+    les réseaux.'
+  conflit_structurant: Le siège veut rendre les flux lisibles et réguliers ; les exploitants défendent
+    leurs contraintes locales tandis que le pouvoir politique impose ses priorités, ses secrets et ses
+    transports coercitifs.
+  motifs:
+  - empire-des-flux
+  - centre-contre-peripherie
+  - idee-devenue-institution
+entites:
+  personnages:
+  - jan-roudzoutak
+  - joseph-staline
+  - pavel-andreevitch-anissimov
+  - evdokia-mikhailovna-tcheremnykh
+  - stepan-fiodorovitch-kozyrev
+  - nina-tcheremnykh
+  - etienne-veyrenc
+  personnages_libres: []
+  organisations:
+  - Conseil des commissaires du peuple de l’URSS
+  - Commissariat du peuple aux Voies de communication (NKPS)
+  - Direction administrative des réseaux orientaux (fictive)
+  - OGPU
+  - Ministère des Voies de communication de l’URSS
+apport_original: >-
+  Faire naître une capitale du fret par la concentration des dossiers, des
+  compétences et des interlocuteurs : une administration durable améliore
+  certains transports tout en servant la coercition et en organisant les
+  inégalités d’accès aux décisions.

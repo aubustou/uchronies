@@ -1,0 +1,12 @@
+schema_version: 1
+slug: francois-hanriot
+nom: François Hanriot
+fictif: false
+nom_de_tri: Hanriot, François
+qualite: Commandant de la garde nationale parisienne
+naissance: '1759-12-03'
+mort: '1794-07-28'
+alias:
+- Hanriot
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/François_Hanriot

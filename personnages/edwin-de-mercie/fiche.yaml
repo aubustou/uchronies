@@ -1,0 +1,11 @@
+schema_version: 1
+slug: edwin-de-mercie
+nom: Edwin de Mercie
+fictif: false
+qualite: Comte de Mercie, allié et beau-frère de Harold Godwinson
+alias:
+- Edwin
+- Eadwine
+mort: '1071'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Edwin_de_Mercie

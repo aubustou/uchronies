@@ -1,0 +1,64 @@
+schema_version: 2
+numero: '1577'
+slug: toutes-les-nouvelles-sont-bonnes-a-imprimer
+titre: Toutes les nouvelles sont bonnes à imprimer
+resume: >-
+  En 1976, après les révélations de la commission Church, la CIA transforme ses relations avec certains journalistes en programme international de coordination éditoriale. Un réseau clandestin oriente une part de l’information occidentale et menace aussi la fiabilité du renseignement.
+date_divergence: '1976'
+precision_date: annee
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    Les relations clandestines historiques sont antérieures ; la divergence est leur réorganisation centralisée après les révélations de 1976.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1976, aux États-Unis, les travaux de la commission sénatoriale Church révèlent que la CIA a entretenu des relations clandestines avec des journalistes et des organisations médiatiques pour recueillir des renseignements, protéger des agents et exercer certaines influences. Dans cette histoire alternative, la direction de l’agence décide, au lieu de limiter durablement ces pratiques, de les réorganiser clandestinement en un programme international centralisé. À partir de 1976, la CIA coordonne progressivement un réseau de rédacteurs, de propriétaires de médias, d’intermédiaires financiers et d’agents d’influence permettant d’orienter une part importante de l’information politique diffusée dans les démocraties occidentales. Les citoyens continuent de croire à l’indépendance de nombreuses rédactions dont les décisions éditoriales sont désormais partiellement déterminées par des objectifs de renseignement.
+notes_conception: >-
+  - Distinguer les relations journalistiques réellement documentées de la structure de contrôle introduite par la divergence.
+
+  - Reconstituer les moyens de coordination entre les rédactions et les services clandestins.
+
+  - Explorer les conflits entre journalistes indépendants, responsables éditoriaux et agents d’influence.
+
+  - Examiner les conséquences sur les élections, les crises internationales et la perception des guerres.
+
+  - Étudier les moyens permettant aux journalistes d’identifier les interventions et de les rendre publiques.
+
+  - Déterminer si la manipulation générale de l’information finit par priver les gouvernements de renseignements fiables sur leurs propres sociétés.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Les relations clandestines entre la CIA et des acteurs des médias sont le point d’appui documentaire ; leur réorganisation en programme international centralisé après 1976 est contrefactuelle. Le développement précise les rédactions concernées et les décisions effectivement orientées, sans supposer un contrôle de toute l’information.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - culturelle
+  - institutionnelle
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Une agence qui oriente l’information publique peut-elle encore obtenir des renseignements fiables sur les sociétés qu’elle cherche à influencer ?
+entites:
+  personnages: []
+  personnages_libres: []
+  organisations:
+  - CIA
+  - Commission Church
+  - Sénat des États-Unis
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Washington, États-Unis
+  latitude: 38.907
+  longitude: -77.037

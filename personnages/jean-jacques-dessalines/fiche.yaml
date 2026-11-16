@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jean-jacques-dessalines
+nom: Jean-Jacques Dessalines
+fictif: false
+nom_de_tri: Dessalines, Jean-Jacques
+qualite: Chef militaire de la révolution haïtienne
+alias:
+- Dessalines
+naissance: '1758'
+mort: '1806'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Jacques_Dessalines

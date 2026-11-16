@@ -3,38 +3,29 @@ numero: '1025'
 slug: nobel-lagaffe
 titre: Nobel Lagaffe
 resume: >-
-  Le 11 octobre 1990, l’Académie suédoise remet le prix Nobel de littérature à
-  André Franquin. Le prix ne rend pas seulement un dessinateur plus célèbre :
-  il fait sauter la frontière institutionnelle entre littérature et bande
-  dessinée, et oblige le monde culturel à redéfinir ce qu’il nomme encore un
-  texte.
+  Le 11 octobre 1990, l’Académie suédoise annonce le Nobel de littérature
+  d’André Franquin. Jusqu’en 2020, cette consécration accélère l’accueil de la
+  bande dessinée dans les bibliothèques, les universités et la critique,
+  tout en créant de nouvelles hiérarchies et contraintes commerciales.
 date_divergence: '1990-10-11'
 precision_date: jour
 lieux_divergence:
   - nom: Bourse de Stockholm, Suède
     commune: Stockholm
     pays: Suède
-    latitude: 59.3293
-    longitude: 18.0686
+    latitude: 59.32528
+    longitude: 18.07083
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  En octobre 1990, l’Académie suédoise attribue le prix Nobel de littérature au dessinateur belge André Franquin, auteur de *Spirou et Fantasio*, créateur de Gaston Lagaffe et du Marsupilami, et auteur des *Idées noires*. Pour la première fois, le Nobel reconnaît explicitement la bande dessinée comme une forme de littérature à part entière, en récompensant chez Franquin l’invention graphique, le langage, le comique, la satire sociale et l’œuvre antimilitariste.
+  Le 11 octobre 1990, à la Bourse de Stockholm, Sture Allén annonce que l’Académie suédoise attribue le Nobel de littérature à André Franquin plutôt qu’à Octavio Paz. Le choix reconnaît comme littérature la composition du dessin et du langage, du gag et de la satire. Franquin accepte sans devenir le théoricien que les journalistes réclament ; la cérémonie de décembre expose les difficultés très matérielles de montrer une planche entière au public.
 
-  Franquin accepte le prix malgré son malaise devant les honneurs et devient, jusqu’à sa mort en 1997, la figure involontaire d’une révolution mondiale dans la reconnaissance culturelle de la bande dessinée.
+  Le récit suit jusqu’au 11 octobre 2020 les effets inégaux de cette décision. À Tours, la bibliothécaire fictive Hélène Brossard défend un fonds adulte avec des moyens limités. À Poitiers, l’universitaire fictif Bernard Delavault transforme un séminaire expérimental en enseignement durable, en apprenant à analyser les pages plutôt que leur seul message. À Bruxelles, le lettreur fictif Lucien De Smet affronte les délais, les corrections et l’invisibilité du travail de traduction graphique.
 
-  La décision provoque immédiatement une bataille culturelle assez violente. Une partie des écrivains et des critiques dénonce l’attribution du Nobel à quelqu’un qui « ne fait pas de littérature » ; d’autres commencent au contraire à analyser sérieusement le texte, le rythme, les silences, les onomatopées et la narration graphique de Franquin. La question cesse d’être « la BD est-elle un art ? » : le Nobel a brutalement répondu oui, et le débat devient « qu’est-ce qui est encore de la littérature ? »
+  Angoulême gagne dès les années 1990 une audience culturelle générale, sur une infrastructure engagée avant le Nobel. Les traductions, les collections littéraires et les recherches se développent ; la reconnaissance américaine et l’accueil critique du manga s’inscrivent dans des circulations déjà existantes. Le précédent ne supprime ni les arbitrages budgétaires ni les exclusions : autrices, séries populaires, collaborateurs et langues peu traduites restent inégalement consacrés.
 
-  Franquin lui-même doit rester Franquin. Stockholm devient un épisode presque gastonien : discours réticent, gêne face aux académiciens, journalistes cherchant désespérément chez lui une théorie de son œuvre qu’il n’a aucune envie de fournir. Plus on tente d’en faire un « grand intellectuel européen », plus il répond par le dessin, l’humour noir ou l’autodérision.
-
-  Les conséquences dépassent ensuite la Belgique et la France. Les universités ouvrent beaucoup plus tôt des chaires et des cursus consacrés à la narration graphique. Les bibliothèques publiques cessent progressivement de ranger la bande dessinée exclusivement dans les sections jeunesse. Les traductions explosent. Les éditeurs littéraires traditionnels commencent à chercher leur propre « grand auteur graphique ».
-
-  Cela bouleverse aussi la hiérarchie interne de la bande dessinée. Après Franquin, les candidatures de Will Eisner, Art Spiegelman, Hugo Pratt, Moebius ou Jacques Tardi ne paraissent plus absurdes : leurs œuvres sont discutées dans les pages littéraires sans précaution oratoire. Le manga entre plus rapidement dans le même mouvement lorsque l’Occident découvre l’ampleur de la production japonaise.
-
-  Le Nobel ne transforme pas nécessairement la bande dessinée en art bourgeois respectable. Franquin constitue au contraire un précédent empoisonné pour les institutions : l’un des premiers auteurs graphiques sanctifiés par la haute culture est un homme profondément méfiant envers l’autorité, l’armée, le productivisme et la respectabilité sociale, auteur des *Idées noires*. Les conservateurs qui voudraient célébrer « le génie européen de la bande dessinée » découvrent rapidement ce qu’ils viennent de mettre au Panthéon culturel.
-
-  En France, Angoulême change de dimension vingt ans plus tôt. À partir des années 1990, le festival cesse progressivement d’être perçu comme un grand événement spécialisé et devient un rendez-vous culturel comparable aux grands salons littéraires ou aux festivals de cinéma.
+  Franquin meurt le 5 janvier 1997 comme dans l’histoire réelle. Le prestige patrimonial augmente ensuite la valeur des originaux et favorise un modèle commercial de grand auteur graphique. En 2020, la bande dessinée dispose d’institutions plus solides, mais le prestige ne garantit ni les revenus ni l’accès public aux œuvres. Les Idées noires continuent de contester les autorités et le productivisme, y compris chez ceux qui célèbrent leur auteur.
 notes_conception: |-
   Ne surtout pas faire de ce scénario une simple consécration biographique : Franquin est le caillou qui fait sauter la frontière institutionnelle entre littérature et bande dessinée.
 
@@ -44,8 +35,8 @@ notes_conception: |-
 
   Éviter enfin le raccourci selon lequel le Nobel rendrait toute la bande dessinée respectable, ou anoblirait mécaniquement chaque auteur. Il ouvre une bataille mondiale sur les critères de la littérature, sur la sélection de ses nouveaux classiques et sur le prix de cette institutionnalisation pour des formes qui se sont aussi construites contre le prestige culturel.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -57,12 +48,32 @@ classement:
     - culturelle
     - institutionnelle
     - sociale
+    - economique
   tonalites:
     - ambigue
     - satirique
 entites:
-  personnages_libres:
-    - André Franquin
+  personnages:
+    - andre-franquin
+    - helene-brossard-nobel-lagaffe
+    - bernard-delavault-nobel-lagaffe
+    - lucien-de-smet-nobel-lagaffe
+  organisations:
+    - Académie suédoise
+editorial:
+  question_centrale: >-
+    Que change la reconnaissance littéraire de la bande dessinée pour ceux
+    qui la lisent, la fabriquent et décident de sa valeur ?
+  singularite: >-
+    Un Nobel attribué à un satiriste rétif aux honneurs est suivi à travers
+    les budgets, les rayonnages, les cours et le lettrage, jusqu’en 2020.
+  conflit_structurant: >-
+    L’ouverture des institutions littéraires élargit l’accès aux œuvres,
+    mais leur consécration marchande et patrimoniale impose de nouveaux filtres
+    à un art qui conteste l’autorité et la respectabilité.
+  motifs:
+    - litterature-autrement
+    - idee-devenue-institution
 relations:
   variantes: []
   scenarios_apparentes: []

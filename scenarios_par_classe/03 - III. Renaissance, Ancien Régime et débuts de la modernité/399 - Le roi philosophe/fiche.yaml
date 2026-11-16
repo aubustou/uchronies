@@ -1,0 +1,49 @@
+schema_version: 2
+numero: "399"
+slug: le-roi-philosophe
+titre: Le roi philosophe
+resume: >-
+  La discipline stoïcienne de Marc Aurèle conduit Louis XVI à traiter la couronne
+  comme une responsabilité morale et à demander si l’absolutisme reste compatible
+  avec le bien commun qu’il doit servir.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, au château de Versailles, Louis XVI succède à Louis XV avec la
+  personnalité réfléchie, disciplinée, stoïcienne et profondément attachée au
+  devoir de Marc Aurèle. Confronté à l’endettement du royaume, aux privilèges
+  fiscaux et aux difficultés de ses sujets, il envisage sa fonction non comme
+  l’exercice d’un privilège dynastique, mais comme une responsabilité morale
+  exigeant justice, maîtrise de soi et recherche constante du bien commun.
+notes_conception: |-
+  Marc Aurèle ne fut pas un pacifiste contemplatif. Ce Louis XVI peut conduire
+  des guerres, mais examine sérieusement la torture, la condition paysanne,
+  l’esclavage, l’instruction et l’utilité sociale des privilèges.
+
+  La vertu personnelle ne résout pas les contradictions institutionnelles. Le
+  roi doit choisir entre ses principes et la préservation de son autorité ; il
+  peut même conclure qu’une constitution est moralement nécessaire, sans savoir
+  quelle souveraineté elle fera naître.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

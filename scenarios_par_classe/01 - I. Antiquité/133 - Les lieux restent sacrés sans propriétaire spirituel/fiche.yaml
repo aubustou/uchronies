@@ -2,20 +2,86 @@ schema_version: 2
 numero: '133'
 slug: les-lieux-restent-sacres-sans-proprietaire-spirituel
 titre: Les lieux restent sacrés sans propriétaire spirituel
-resume: Sources, forêts, montagnes et carrefours deviennent des biens protégés sans dieu ni saint.
-date_divergence: 0380
-precision_date: annee
+resume: Le 27 février 380, Théodose rend les lieux sacrés inaliénables sans en attribuer la propriété
+  aux cultes. Transmise à la France, cette réserve nourrit des conflits d’accès et d’entretien jusqu’à
+  imposer en 1789 un contrôle de certaines recettes royales.
+date_divergence: '0380-02-27'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: La géographie reste sacrée, mais aucune puissance spirituelle ne peut en revendiquer la propriété.
+premisse_complete: 'À Thessalonique, Théodose approuve un rescrit fictif distinct de Cunctos populos
+  : les lieux reconnus sacrés et leurs accès ne peuvent être vendus ni appropriés par une puissance
+  spirituelle ou publique. Le rite peut être interdit sans que le sol perde sa protection. Portée
+  par les cités, les archives ecclésiastiques et les juridictions successives, cette règle survit
+  inégalement en Gaule puis en France. Gardes, desservants, usagers et souverains se disputent les
+  charges et les revenus sans obtenir de possession définitive. Les réserves protègent des passages
+  mais entretiennent aussi des rentes, des exclusions et des coûts industriels. Le 30 septembre 1789,
+  la monarchie demeure ; une chambre extraordinaire contrôle provisoirement les engagements gagés
+  sur les recettes des réserves, tandis qu’à Sens un serrurier doit rendre une source accessible
+  aux non-cotisants.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: I
   periode: Antiquité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - institutionnelle
+  - religieuse
+  - sociale
+  - economique
+  - politique
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Palais impérial de Thessalonique (complexe de Galère)
+  latitude: 40.6304
+  longitude: 22.9494
+editorial:
+  question_centrale: Qui doit entretenir un lieu sacré dont personne ne peut devenir propriétaire
+    ?
+  singularite: Du rescrit romain à la grille d’une source de Sens, quatorze siècles de clefs, de
+    bornes et de factures séparent la garde du sol de sa possession, sans abolir les dominations.
+  conflit_structurant: Ceux qui financent et administrent les lieux cherchent à contrôler des accès
+    que leur charge leur impose de laisser ouverts.
+  motifs:
+  - idee-devenue-institution
+  - gardiens-de-continuite
+notes_conception: Le rescrit foncier et les dossiers locaux sont fictifs. Le repère cartographique
+  désigne le complexe palatial de Thessalonique, non une salle de signature identifiée. La date retenue
+  est celle, conventionnelle, de Cunctos populos ; la bibliographie distingue les sources historiques
+  des conséquences inventées.
+entites:
+  personnages:
+  - theodose-ier
+  - gratien
+  - martin-de-tours
+  - flavius-severianus-des-reserves
+  - guillaume-paris-trois-pierres
+  - nicolas-regnier-morvan
+  - francois-iv-des-reserves
+  - adalbert-copiste-d-autun
+  personnages_libres:
+  - Aurelius Rusticus
+  - Beretrude
+  - Hervé le Pelletier
+  - Perrin des Ormes
+  - Arnaud Rouvière
+  - Marguerite Vautrin
+  - Étienne Cottin
+  organisations:
+  - Gardes des lieux réservés
+  - Chambre extraordinaire de répartition
+jaquette:
+  prompt: 'Peinture historique réaliste, portrait 2:3 : une source dans un bassin de pierre sous
+    un grand arbre en Gaule romaine tardive ; un gardien pose deux clefs près d’une tablette de cire,
+    des habitants puisent sous le regard d’un agent civil et d’un desservant. Passage ouvert, eau
+    lumineuse, pierre humide, lumière dorée. Aucun texte, titre, logo ou signature.'
+  outil: imagegen (outil intégré)

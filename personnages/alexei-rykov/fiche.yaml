@@ -1,0 +1,12 @@
+schema_version: 1
+slug: alexei-rykov
+nom: Alexeï Rykov
+fictif: false
+nom_de_tri: Rykov, Alexeï
+qualite: Dirigeant bolchevik et président du Conseil des commissaires du peuple de l’URSS
+naissance: '1881-02-25'
+mort: '1938-03-15'
+alias:
+- Rykov
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alexeï_Rykov

@@ -1,0 +1,76 @@
+schema_version: 2
+numero: '894'
+slug: le-falcon-devient-un-avion-de-ligne
+titre: Le Falcon devient un avion de ligne
+resume: >-
+  En 1973, Air Inter commande trente Falcon 30 et lance une filière française
+  de transport régional à réaction. La crise pétrolière met aussitôt à
+  l’épreuve ses coûts, ses dessertes et les engagements du constructeur.
+date_divergence: '1973'
+precision_date: annee
+lieux_divergence:
+  - nom: Paris, France
+    latitude: 48.86
+    longitude: 2.35
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1973, la compagnie française Air Inter passe une commande ferme de
+  trente Dassault Falcon 30, avions de transport régional à réaction d’une
+  trentaine de places, dont le prototype a effectué son premier vol en mai
+  de cette année. La compagnie et le constructeur s’engagent sur un calendrier
+  de certification, de livraison et de mise en service sur des liaisons de
+  faible capacité. Historiquement, les perspectives commerciales du Falcon 30
+  et de son dérivé Falcon 40 ne résistèrent pas aux difficultés financières
+  des compagnies et à la crise pétrolière, entraînant l’abandon du programme
+  en 1975. La commande française finance cette fois l’industrialisation avant
+  que la hausse du carburant ne mette son modèle économique à l’épreuve.
+notes_conception: |-
+  La commande d’Air Inter et son volume sont uchroniques. Un prototype a bien
+  volé en 1973, mais il faut encore certifier, produire et soutenir l’appareil.
+  Distinguer le Falcon 30 effectivement essayé du développement proposé pour
+  quarante passagers.
+
+  Explorer un marché français et européen de transport régional à réaction.
+  Le choix d’Air Inter suppose des lignes, des fréquences et un remplissage
+  compatibles avec des avions d’une trentaine de places. Ne pas transposer
+  sans justification son modèle de lignes à forte capacité à ce réseau.
+
+  Conserver le choc pétrolier et les problèmes de bruit et de confort.
+  Une commande ferme peut sauver l’outillage sans sauver l’économie des
+  dessertes ; examiner subventions, tarifs, concurrence ferroviaire et
+  arbitrages avec les turbopropulseurs.
+
+  Suivre les conséquences pour Dassault dans l’aviation commerciale, les
+  emplois et les aéroports régionaux. Une filière peut durer parce que les
+  collectivités et l’État paient pour ses liaisons, puis devenir un conflit
+  sur le coût de l’aménagement du territoire.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - economique
+    - infrastructurelle
+    - politique
+    - scientifique
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Qui paie le transport régional rapide lorsque l’avion existe mais que
+    le carburant rend ses petites lignes difficiles à rentabiliser ?
+  singularite: >-
+    Une commande d’Air Inter lance le Falcon de ligne au moment précis où
+    la crise pétrolière transforme son essor industriel en pari territorial.
+  motifs:
+    - prototypes-reveles
+relations:
+  variantes: []
+  scenarios_apparentes: []

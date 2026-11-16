@@ -1,0 +1,264 @@
+{
+  "document": "scenarios_par_classe/15 - XV. Métahistoire, paranormal et science impossible/1519 - La guillotine sépare l’âme sans la détruire/scenario.md",
+  "exhaustive": false,
+  "relu": false,
+  "note": "BROUILLON NON RELU. Écrit le 9 novembre 2026 par Claude, sur le texte seul, sans voir aucune extraction de l'atelier, selon les règles de `179-varron.reference.json` ; il n'a pas la valeur d'une référence corrigée à la main tant que François ne l'a pas relu, et il reste hors du dossier que lit `atelier banc --references`. Il ne relève que le noyau (`exhaustive: false`) : événements réels datés, point de divergence, jalons nommés de la branche. Au plus un événement par phrase. Une date que le paragraphe ne donne qu'en partie (« Le 30 novembre ») est complétée par l'année que fixe sans ambiguïté le paragraphe précédent ou le titre, comme `335-henri-iv.reference.json` le fait pour le 17 novembre 1600. Les points douteux sont dans `a_relire`.",
+  "a_relire": [
+    "Le document fait alterner, presque à chaque section, un fait réel daté (« dans l’histoire réelle ») et sa variante dans la branche. J’en ai fait deux attendus distincts chaque fois que le texte les écrit dans deux phrases (Marie-Antoinette, Gouges, Danton, Robespierre, Zabana, Djandoubi). Un banc qui fondrait les deux compterait un manque ; c’est voulu par la règle du un contre un, mais c’est là que le rappel du noyau de ce document se jouera.",
+    "La divergence est placée sur la tête qui rouvre les yeux (« Sanson voit ensuite les paupières se fermer, puis se rouvrir… ») ; « Écrivez » (phrase suivante) ou la chute de la lame à 18 h 30 pourraient la porter.",
+    "Le 9 thermidor an II est converti en 1794-07-27 et « le lendemain » en 1794-07-28 : le texte n’écrit pas la date grégorienne.",
+    "Lavoisier n’a pas de survivance écrite : le texte dit seulement que ses collègues obtiennent un report. J’ai retenu ce report (« Ils n’obtiennent pas sa grâce… »), daté 1794 par le paragraphe.",
+    "« Napoléon supprime presque partout l’usage civil de la guillotine » n’a pas de date (section 1800-1830) : laissé nul.",
+    "« La Restauration conserve le statut du seuil » est daté 1814, date réelle de la Restauration, que le paragraphe précédent écrit (« après 1814 »).",
+    "Coquille du scénario relevée en passant, ligne 594 : « condamnation capital e » ; à corriger dans le texte, sans effet sur ce brouillon (aucune citation n’y touche).",
+    "Relevé automatique, exhaustif : dates dont l’année n’est pas écrite dans le paragraphe de leur citation, et que j’ai donc complétées par le contexte (paragraphe précédent ou titre) — « Sanson voit ensuite les paupières se fermer, puis se rouv… » → 1793-07-17 ; « Le Comité de sûreté générale reçoit le premier procès-ver… » → 1793-07-17 ; « Corday ne survit que trente-sept heures » → 1793-07 ; « Le 21 juillet, une condamnée pour faux assignats répond à… » → 1793-07-21 ; « Le 25, un ancien officier précise à un gardien le nom du… » → 1793-07-25 ; « Le 17 septembre, la loi des suspects élargit encore les p… » → 1793-09-17 ; « L’exécution de Marie-Antoinette, le 16 octobre, fait de l… » → 1793-10-16 ; « Sa tête demeure consciente près de trois jours » → 1793-10-16 ; « À la fin d’octobre, Cambacérès propose un texte que la Co… » → 1793-10 ; « Olympe de Gouges est exécutée le 3 novembre dans l’histoi… » → 1793-11-03 ; « Dans la branche alternative, elle survit deux jours et di… » → 1793-11 ; « Ils n’obtiennent pas sa grâce, mais obtiennent des pièces… » → 1794 ; « Le 9 thermidor an II, Robespierre est arrêté avec Saint-J… » → 1794-07-27 ; « Robespierre est guillotiné le lendemain, après sa blessur… » → 1794-07-28 ; « Sa tête demeure consciente dix-neuf heures » → 1794-07-28 ; « Elle suspend en revanche l’usage de la guillotine pour le… » → 1794 ; « La Restauration conserve le statut du seuil » → 1814."
+  ],
+  "evenements": [
+    {
+      "citation": "Le Tribunal révolutionnaire, institué en mars, juge les ennemis présumés de la République",
+      "categorie": "evenement_historique",
+      "date_iso": "1793-03",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Jean-Paul Marat est assassiné le 13 juillet par Charlotte Corday",
+      "categorie": "evenement_historique",
+      "date_iso": "1793-07-13",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Charlotte Corday est conduite de la Conciergerie à la place de la Révolution dans l’après-midi du 17 juillet 1793",
+      "categorie": "evenement_historique",
+      "date_iso": "1793-07-17",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Sanson voit ensuite les paupières se fermer, puis se rouvrir avec une lenteur qui ne ressemble pas à un réflexe",
+      "categorie": "evenement_divergence",
+      "date_iso": "1793-07-17",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le Comité de sûreté générale reçoit le premier procès-verbal avant minuit",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1793-07-17",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Corday ne survit que trente-sept heures",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1793-07",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 21 juillet, une condamnée pour faux assignats répond à son prénom quelques minutes après l’exécution",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1793-07-21",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 25, un ancien officier précise à un gardien le nom du témoin qui l’a accusé à tort",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1793-07-25",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 17 septembre, la loi des suspects élargit encore les possibilités d’arrestation dans l’histoire réelle",
+      "categorie": "evenement_historique",
+      "date_iso": "1793-09-17",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "L’exécution de Marie-Antoinette, le 16 octobre, fait de l’affaire une crise internationale",
+      "categorie": "evenement_historique",
+      "date_iso": "1793-10-16",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Sa tête demeure consciente près de trois jours",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1793-10-16",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "À la fin d’octobre, Cambacérès propose un texte que la Convention adopte sous le nom discret de décret de conservation provisoire",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1793-10",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Olympe de Gouges est exécutée le 3 novembre dans l’histoire réelle",
+      "categorie": "evenement_historique",
+      "date_iso": "1793-11-03",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Dans la branche alternative, elle survit deux jours et dicte une protestation",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1793-11",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Ils n’obtiennent pas sa grâce, mais obtiennent des pièces supplémentaires et un report de plusieurs semaines",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1794",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Georges Danton est exécuté le 5 avril 1794 avec plusieurs de ses alliés",
+      "categorie": "evenement_historique",
+      "date_iso": "1794-04-05",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Sa survie dure cinquante-quatre heures",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1794-04",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 9 thermidor an II, Robespierre est arrêté avec Saint-Just et ses proches dans le cadre historique connu",
+      "categorie": "evenement_historique",
+      "date_iso": "1794-07-27",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Robespierre est guillotiné le lendemain, après sa blessure à la mâchoire",
+      "categorie": "evenement_historique",
+      "date_iso": "1794-07-28",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Sa tête demeure consciente dix-neuf heures",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1794-07-28",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Elle suspend en revanche l’usage de la guillotine pour les crimes politiques et ordinaires dans Paris",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1794",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1795, une loi crée formellement la « personnalité provisoire du seuil »",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1795",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Napoléon Bonaparte fait intégrer le statut du seuil au Code civil de 1804",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1804",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Napoléon supprime presque partout l’usage civil de la guillotine",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La Restauration conserve le statut du seuil",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1814",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1820, l’assassinat du duc de Berry relance les demandes de châtiment exemplaire",
+      "categorie": "evenement_historique",
+      "date_iso": "1820",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le meurtrier Louvel est exécuté par un mode qui évite la guillotine et donc la survivance",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1820",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1848, l’abolition de la peine de mort pour les crimes politiques, acquise dans l’histoire réelle, est adoptée plus largement et plus facilement",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1848",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1871, la Commune de Paris et la répression versaillaise rouvrent la question avec une violence nouvelle",
+      "categorie": "evenement_historique",
+      "date_iso": "1871",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1874, une loi républicaine oblige à déposer les registres du seuil aux Archives après cinquante ans",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1874",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1942, un résistant condamné sous une identité partiellement fausse survit vingt-six heures après une exécution civile",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1942",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Ahmed Zabana est exécuté à la guillotine à Barberousse en 1956 dans le cadre historique connu",
+      "categorie": "evenement_historique",
+      "date_iso": "1956",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Dans cette branche, il survit quatre jours et demande qu’un interprète consigne ses déclarations en arabe et en français",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1956",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1957, le gouvernement suspend l’usage de la guillotine en Algérie",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1957",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1977, la dernière exécution réelle de France est celle de Hamida Djandoubi",
+      "categorie": "evenement_historique",
+      "date_iso": "1977",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Dans cette branche, la tête survit cinquante-neuf heures",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1977",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La loi du 9 octobre 1981 abolit la peine de mort dans le cours réel de l’histoire française",
+      "categorie": "evenement_historique",
+      "date_iso": "1981-10-09",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les dernières salles du seuil sont fermées en 1983",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1983",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 2010, le Centre national des archives du seuil ouvre à Pierrefitte-sur-Seine une salle consacrée aux registres de 1793 à 1983",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2010",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 2026, la France célèbre les quarante-cinq ans de l’abolition sans faire de la guillotine un folklore",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2026",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La France de 2026 est une république sans peine de mort, comme dans l’histoire réelle",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2026-07-17",
+      "niveau": "noyau"
+    }
+  ]
+}

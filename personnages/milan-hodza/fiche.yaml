@@ -1,0 +1,12 @@
+schema_version: 1
+slug: milan-hodza
+nom: Milan Hodža
+fictif: false
+qualite: Journaliste et homme politique slovaque du courant agrarien
+nom_de_tri: Hodža, Milan
+naissance: '1878-02-01'
+mort: '1944'
+alias:
+- Hodža
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Milan_Hodža

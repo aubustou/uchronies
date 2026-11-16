@@ -1,0 +1,4 @@
+Ahmad est le fils historique de Mahmud Shah. Il porte déjà le titre de sultan avant la conquête portugaise de 1511, après le retrait de son père rapporté par la chronologie officielle de Melaka. Les chronologies usuelles situent sa mort en 1513, parfois en 1514 ; cette incertitude conduit à ne pas renseigner le champ de décès. Dans « Mahmud écoute les marchands », il survit à la conquête empêchée et étend progressivement son pouvoir sous la tutelle de Mahmud. En 1528, la mort de son père lui laisse l’exercice du pouvoir sans cette tutelle, et non un premier accès au titre de sultan : cette trajectoire relève de l’uchronie.
+
+- [Sejarah Melaka — chronologie officielle de l’État de Melaka](https://www.melaka.gov.my/kerajaan/info-negeri/sejarah.html?highlight=WyJ0ZXBhdCJd).
+- [Repères biographiques et références](https://en.wikipedia.org/wiki/Ahmad_Shah_of_Malacca).

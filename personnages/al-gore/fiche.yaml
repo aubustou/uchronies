@@ -1,0 +1,9 @@
+schema_version: 1
+slug: al-gore
+nom: Al Gore
+fictif: false
+nom_de_tri: Gore, Al
+qualite: Ancien vice-président des États-Unis et militant du climat
+naissance: "1948-03-31"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Al_Gore

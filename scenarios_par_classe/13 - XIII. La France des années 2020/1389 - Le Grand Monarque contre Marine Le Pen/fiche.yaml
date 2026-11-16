@@ -1,0 +1,114 @@
+schema_version: 2
+numero: "1389"
+slug: le-grand-monarque-contre-marine-le-pen
+titre: Le Grand Monarque contre Marine Le Pen
+resume: >-
+  Le 18 avril 2027, une campagne virale et une abstention record portent
+  Sylvain Durif, le « Grand Monarque », au second tour de l’élection
+  présidentielle face à Marine Le Pen. Le vote de plaisanterie devient un fait
+  institutionnel irréversible.
+date_divergence: "2027-04-18"
+precision_date: jour
+lieux_divergence:
+  - nom: France
+    latitude: 46.2276
+    longitude: 2.2137
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  À l’approche de l’élection présidentielle française de 2027, Sylvain Durif,
+  personnalité d’Internet connue sous les noms de « Christ cosmique » et de
+  « Grand Monarque », parvient à réunir les 500 parrainages d’élus nécessaires
+  pour valider sa candidature. Une campagne virale encourage les internautes à
+  voter pour lui par plaisanterie, tandis qu’une défiance généralisée envers
+  les formations politiques traditionnelles provoque une abstention
+  exceptionnellement élevée.
+
+  Le 18 avril 2027, à la faveur de cette mobilisation inattendue et de la
+  dispersion des suffrages entre ses adversaires, Sylvain Durif arrive deuxième
+  au premier tour, derrière Marine Le Pen. Les deux candidats sont qualifiés
+  pour le second tour du 2 mai. La plaisanterie cesse d’en être une au moment où
+  les résultats sont proclamés.
+notes_conception: |-
+  ## Comment la qualification devient-elle possible ?
+
+  En 2022, l’abstention au premier tour atteignait 26,31 % et Marine Le Pen
+  recueillait 8 133 828 voix. La simulation retient 49 millions d’inscrits en
+  2027, une abstention de 60 % et 500 000 bulletins blancs ou nuls, soit environ
+  19,1 millions de suffrages exprimés :
+
+  - Marine Le Pen : 5 millions de voix, soit 26,2 % ;
+  - Sylvain Durif : 3,8 millions, soit 19,9 % ;
+  - un candidat centriste : 3,3 millions, soit 17,3 % ;
+  - un candidat de gauche : 2,8 millions, soit 14,7 % ;
+  - les autres candidats : 4,2 millions cumulés, soit 22 %.
+
+  Ces chiffres sont une hypothèse de travail, non une prévision. L’abstention ne
+  suffit pas : elle doit frapper disproportionnellement les électorats des
+  candidats conventionnels, tandis que plusieurs millions de personnes votent
+  effectivement pour Durif et que les suffrages restants se dispersent.
+
+  ## « C’était pour rire »
+
+  Le phénomène central est la transformation progressive d’un vote de
+  plaisanterie en événement politique irréversible.
+
+  1. Des créateurs de contenus lancent le mouvement comme une plaisanterie. Sa
+     circulation échappe à toute organisation centrale et les premiers sondages
+     deviennent eux-mêmes du contenu viral.
+  2. Certains électeurs veulent rire, d’autres protester, d’autres encore
+     soutiennent sincèrement Durif. Ces intentions incompatibles produisent le
+     même bulletin.
+  3. Le soir du 18 avril, instituts de sondage, rédactions et responsables
+     politiques doivent commenter une qualification que beaucoup jugeaient
+     impossible.
+  4. Entre les deux tours, les formations éliminées doivent choisir leurs
+     consignes, tandis que les électeurs du premier tour décident s’ils
+     maintiennent leur choix, le regrettent ou s’abstiennent.
+  5. Une victoire donnerait à Durif les prérogatives ordinaires du président,
+     mais ni parti structuré ni majorité parlementaire acquise. Une défaite
+     laisserait malgré tout plusieurs millions d’électeurs constitués en force
+     politique impossible à interpréter.
+
+  Le vertige vient du respect des règles : parrainages, bulletins, dépouillement
+  et proclamation sont valables. La Ve République traite comme un possible chef
+  de l’État une personnalité devenue célèbre sur Internet, sans fraude, coup
+  d’État ni révision constitutionnelle.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - sociale
+    - culturelle
+    - institutionnelle
+  tonalites:
+    - satirique
+    - ambigue
+editorial:
+  question_centrale: >-
+    Que devient un vote de plaisanterie lorsque les institutions doivent le
+    traiter comme une expression souveraine et potentiellement victorieuse ?
+  singularite: >-
+    Sans fraude ni rupture constitutionnelle, une mobilisation virale transforme
+    une personnalité d’Internet en finaliste légal de l’élection présidentielle.
+  conflit_structurant: >-
+    Les motivations incompatibles des électeurs produisent un résultat univoque
+    que partis, médias et institutions doivent prendre au sérieux.
+  motifs:
+    - homme-providentiel
+entites:
+  personnages:
+    - sylvain-durif
+    - marine-le-pen
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,67 @@
+schema_version: 2
+numero: '1596'
+slug: il-essayait-de-nous-prevenir
+titre: Il essayait de nous prévenir
+resume: >-
+  Dès le 15 novembre 1966, le Mothman apparaît à Point Pleasant pour avertir les habitants d’une catastrophe qu’il a réellement prévue. Le Silver Bridge s’effondre le 15 décembre 1967 et tue 46 personnes : ses manifestations authentiques n’ont pas permis de comprendre son message.
+date_divergence: '1966-11-15'
+precision_date: jour
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    Le 15 novembre 1966 repère la rencontre retenue et le début des avertissements. L’être et sa précognition existent auparavant ; l’effondrement matériel du 15 décembre 1967 reste distinct de cette capacité surnaturelle.
+source_idee:
+  type: inspiration
+  auteur: John Keel
+  oeuvre: The Mothman Prophecies
+  support: livre
+  element: >-
+    Rendre authentiques la créature et sa perception de la catastrophe, en faisant des apparitions des tentatives d’avertissement incomprises.
+premisse_complete: >-
+  Le 15 novembre 1966, près de Point Pleasant, en Virginie-Occidentale, deux jeunes couples américains affirment avoir rencontré une grande créature humanoïde ailée aux yeux rouges à proximité d’une ancienne installation de stockage de munitions. Dans cette histoire alternative, leur témoignage est authentique : la créature, bientôt surnommée Mothman, est un être non humain doté d’une capacité de perception précognitive lui permettant d’observer certains événements futurs. Ses apparitions répétées dans la région au cours de l’année suivante constituent des tentatives de communiquer un danger imminent aux habitants. Le 15 décembre 1967, le Silver Bridge s’effondre au-dessus de l’Ohio, provoquant la mort de 46 personnes comme dans l’histoire réelle. L’animal mystérieux avait effectivement perçu la catastrophe avant qu’elle ne survienne et cherchait à avertir les populations, mais ses manifestations furent interprétées comme des phénomènes monstrueux dépourvus de signification.
+notes_conception: |-
+  - Déterminer la nature biologique ou surnaturelle du Mothman et son éventuelle appartenance à une population plus vaste.
+  - Définir le fonctionnement de sa précognition : visions certaines, possibilités multiples ou perception de probabilités futures.
+  - Reconstituer les apparitions de 1966 et 1967 en recherchant celles qui pourraient correspondre à des avertissements.
+  - Examiner les liens entre les récits du Mothman, les observations d’ovnis et les témoignages concernant les mystérieux hommes en noir.
+  - Déterminer si la catastrophe pouvait être évitée et ce qui aurait changé si les avertissements avaient été compris.
+  - Explorer les conséquences de l’existence d’êtres capables de percevoir les catastrophes avant leur survenue.
+  - Étudier les réactions des scientifiques et des autorités face à une créature qui prédit des événements matériellement vérifiables.
+  - Préserver l’ambiguïté de ses motivations dans les premières parties du récit, avant de révéler progressivement sa tentative de communication.
+  - Conserver l’effondrement et les 46 morts : la précognition ne transforme pas rétrospectivement l’avertissement en sauvetage réussi.
+  - Respecter les mécanismes matériels de la rupture du pont ; le Mothman perçoit la catastrophe sans en être automatiquement la cause.
+  - Explorer le problème d’interprétation posé par une intelligence dont les manifestations ne correspondent pas aux catégories ordinaires d’objet, d’animal ou de message.
+
+  Cette branche est indépendante des autres scénarios du parcours. La précognition et l’intention d’avertir sont les écarts fantastiques retenus. La catastrophe reste matérielle et historiquement datée ; les récits d’ovnis et d’hommes en noir ne deviennent pas tous vrais par association.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: locale
+  dominantes:
+  - scientifique
+  - sociale
+  - infrastructurelle
+  tonalites:
+  - tragique
+  - ambigue
+editorial:
+  question_centrale: >-
+    À quoi sert de percevoir une catastrophe si ceux qu’on tente d’avertir ne savent reconnaître ni le messager ni son message ?
+entites:
+  personnages: []
+  personnages_libres:
+  - Mothman
+  - John Keel
+  organisations: []
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Région de Point Pleasant, Virginie-Occidentale, États-Unis
+  latitude: 38.9
+  longitude: -82.1

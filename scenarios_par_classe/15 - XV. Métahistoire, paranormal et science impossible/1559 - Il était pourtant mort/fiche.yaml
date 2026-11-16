@@ -1,0 +1,62 @@
+schema_version: 2
+numero: '1559'
+slug: il-etait-pourtant-mort
+titre: Il était pourtant mort
+resume: >-
+  En 2009, certains souvenirs de la mort de Mandela en prison viennent réellement d’autres histoires. Des personnes ont changé de réalité sans le savoir, conservant un passé authentique que les archives de leur monde d’accueil contredisent.
+date_divergence: '2009'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    Les histoires parallèles et les transferts ont précédé leur identification publique en 2009 ; la mort de Mandela en détention n’a lieu que dans certaines branches.
+source_idee:
+  type: inspiration
+  auteur: Fiona Broome
+  oeuvre: Discussions et publications sur l’effet Mandela
+  element: >-
+    Rendre matériellement exactes, dans un univers alternatif, les affirmations précisées par la prémisse.
+premisse_complete: >-
+  En 2009, la chercheuse en phénomènes paranormaux Fiona Broome popularise sur Internet l’expression « effet Mandela » pour désigner des souvenirs collectifs contredisant les faits établis, notamment le souvenir partagé par certaines personnes de la mort de Nelson Mandela en prison durant les années 1980, alors qu’il a historiquement été libéré en 1990, élu président de l’Afrique du Sud en 1994 et est mort en 2013. Dans cette histoire alternative, ces souvenirs contradictoires proviennent de véritables histoires parallèles : certaines personnes présentes sur Terre en 2009 ont effectivement vécu dans une réalité où Mandela est mort en détention, avant de rejoindre sans le savoir une réalité où il était encore vivant. D’autres souvenirs collectifs discordants témoignent de transferts analogues entre plusieurs branches historiques.
+notes_conception: >-
+  - Définir les mécanismes de transfert entre les réalités et les conditions de conservation des souvenirs.
+
+  - Étudier les différences historiques entre les branches d’origine et la réalité d’accueil.
+
+  - Distinguer les véritables souvenirs d’autres branches des erreurs ordinaires de mémoire.
+
+  - Explorer les conséquences juridiques et psychologiques d’identités possédant plusieurs passés authentiques.
+
+  - Examiner les changements de chronologie repérables dans les archives, les objets et les témoignages.
+
+  - Ne pas expliquer systématiquement chaque souvenir erroné par un univers parallèle.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Seules les affirmations retenues dans sa prémisse deviennent matériellement exactes ; leur auteur ne devient ni omniscient ni automatiquement légitime. Toute extension documentaire doit être vérifiée avant de modifier la réalité alternative. Les notes développent les conséquences sans fournir de condition indispensable à la compréhension de la prémisse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - sociale
+  - culturelle
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Quel passé reconnaît-on à une personne dont les souvenirs authentiques appartiennent à une autre histoire ?
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - vous-avez-oublie-mon-pays
+entites:
+  personnages:
+  - nelson-mandela
+  personnages_libres:
+  - Fiona Broome

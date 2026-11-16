@@ -46,9 +46,15 @@
 - id: musique-autrement
   titre: Musique autrement
   question: Que devient une culture lorsqu’un de ses langages musicaux les plus féconds lui manque ?
+- id: litterature-autrement
+  titre: Littérature autrement
+  question: Comment d’autres œuvres, d’autres formes et d’autres lecteurs changent-ils ce qu’une société peut raconter d’elle-même ?
 - id: la-biologie-fait-l-histoire
   titre: La biologie fait l’histoire
   question: Quel paramètre d’une maladie rend les sociétés capables, ou incapables, d’agir à temps ?
 - id: connaissance-interdite-par-retroaction
   titre: La connaissance interdite par rétroaction
   question: Que peut-on savoir lorsque l’enquête infléchit les conditions mêmes de son savoir ?
+- id: prototypes-reveles
+  titre: Prototypes révélés
+  question: Que change l’industrialisation d’un appareil resté à l’état de prototype dans notre histoire ?

@@ -1,0 +1,11 @@
+schema_version: 1
+slug: song-shenzong
+nom: Song Shenzong
+fictif: false
+qualite: Empereur Song, protecteur des réformes de Wang Anshi
+naissance: '1048'
+mort: '1085'
+alias:
+- Shenzong
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Song_Shenzong

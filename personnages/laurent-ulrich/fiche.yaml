@@ -1,0 +1,11 @@
+schema_version: 1
+slug: laurent-ulrich
+nom: Laurent Ulrich
+fictif: false
+nom_de_tri: Ulrich, Laurent
+qualite: Archevêque de Paris nommé en 2022
+naissance: '1951-09-07'
+alias:
+- Mgr Laurent Ulrich
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Laurent_Ulrich

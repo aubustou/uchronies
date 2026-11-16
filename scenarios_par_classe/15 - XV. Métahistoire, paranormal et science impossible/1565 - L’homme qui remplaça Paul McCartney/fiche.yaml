@@ -1,0 +1,65 @@
+schema_version: 2
+numero: '1565'
+slug: lhomme-qui-remplaca-paul-mccartney
+titre: L’homme qui remplaça Paul McCartney
+resume: >-
+  Le 9 novembre 1966, Paul McCartney meurt et les Beatles le remplacent secrètement par un sosie. L’imposteur poursuit sa carrière musicale, tandis que les indices des chansons et des pochettes deviennent de véritables messages sur la substitution.
+date_divergence: '1966-11-09'
+precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    La mort et la substitution contrefactuelles commencent en novembre 1966 ; la diffusion internationale de Paul Is Dead en 1969 leur est postérieure.
+source_idee:
+  type: inspiration
+  auteur: Auteurs de la légende Paul Is Dead
+  oeuvre: Légende de la mort de Paul McCartney et de son remplacement par William Campbell
+  element: >-
+    Rendre matériellement exactes, dans un univers alternatif, les affirmations précisées par la prémisse.
+premisse_complete: >-
+  Le 9 novembre 1966, au Royaume-Uni, Paul McCartney, bassiste et chanteur des Beatles, meurt dans un accident automobile, conformément à une rumeur qui se répandra largement à partir de 1969. Dans cette histoire alternative, ses partenaires et plusieurs responsables de leur entourage décident de dissimuler sa disparition afin de préserver le succès du groupe et le remplacent par un sosie, généralement désigné dans la légende sous le nom de William Campbell. Le remplaçant apprend à reproduire l’apparence, la voix, les comportements et les capacités musicales de McCartney, tandis que les Beatles poursuivent leur carrière. À partir de 1967, l’une des personnalités les plus célèbres du monde est ainsi un imposteur, et les indices dissimulés dans les chansons et les pochettes des albums constituent de véritables messages laissés par les membres du groupe.
+notes_conception: >-
+  - Déterminer l’identité et l’histoire personnelle du remplaçant, ainsi que les modalités de son recrutement.
+
+  - Explorer ses capacités musicales et les différences éventuelles entre ses compositions et celles du véritable McCartney.
+
+  - Reconstituer les réactions de John Lennon, George Harrison, Ringo Starr, des familles et de l’entourage professionnel.
+
+  - Examiner les conséquences sur les albums enregistrés à partir de 1967 et sur la séparation des Beatles.
+
+  - Étudier l’évolution d’un individu condamné à vivre publiquement sous l’identité d’un autre.
+
+  - Explorer les mécanismes psychologiques, artistiques et judiciaires permettant de maintenir la substitution pendant plusieurs décennies.
+
+  - Garder les autres légendes de personnalités remplacées pour des prémisses indépendantes.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Seules les affirmations retenues dans sa prémisse deviennent matériellement exactes ; leur auteur ne devient ni omniscient ni automatiquement légitime. Toute extension documentaire doit être vérifiée avant de modifier la réalité alternative. Les notes développent les conséquences sans fournir de condition indispensable à la compréhension de la prémisse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - culturelle
+  - sociale
+  tonalites:
+  - ambigue
+  - tragique
+editorial:
+  question_centrale: >-
+    Qui compose et qui possède une œuvre lorsqu’un musicien doit toute sa vie signer du nom d’un mort ?
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages: []
+  personnages_libres:
+  - Paul McCartney
+  - John Lennon
+  - George Harrison
+  - Ringo Starr

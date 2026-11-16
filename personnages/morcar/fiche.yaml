@@ -1,0 +1,9 @@
+schema_version: 1
+slug: morcar
+nom: Morcar
+fictif: false
+qualite: Comte de Northumbrie choisi en 1065 après l’éviction de Tostig
+alias:
+- Morkere
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Morcar

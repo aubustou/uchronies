@@ -1,0 +1,12 @@
+schema_version: 1
+slug: olympe-de-gouges
+nom: Olympe de Gouges
+fictif: false
+qualite: Femme de lettres, défenseuse des droits des femmes et de l’abolition de l’esclavage
+naissance: '1748-05-07'
+mort: '1793-11-03'
+alias:
+- Marie Gouze
+nom_de_tri: Gouges, Olympe de
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Olympe_de_Gouges

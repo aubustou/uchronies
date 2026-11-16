@@ -1,0 +1,12 @@
+schema_version: 1
+slug: lazare-carnot
+nom: Lazare Carnot
+fictif: false
+nom_de_tri: Carnot, Lazare
+qualite: Membre du Comité de salut public chargé des opérations militaires
+naissance: '1753-05-13'
+mort: '1823-08-02'
+alias:
+- Carnot
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lazare_Carnot

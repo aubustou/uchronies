@@ -1,0 +1,209 @@
+{
+  "document": "scenarios_par_classe/16 - XVI. Anticipations/1604 - La dernière route maritime/scenario.md",
+  "exhaustive": false,
+  "relu": false,
+  "note": "BROUILLON NON RELU. Écrit le 9 novembre 2026 par Claude, sur le texte seul, sans voir aucune extraction de l'atelier, selon les règles de `179-varron.reference.json` ; il n'a pas la valeur d'une référence corrigée à la main tant que François ne l'a pas relu, et il reste hors du dossier que lit `atelier banc --references`. Il ne relève que le noyau (`exhaustive: false`) : événements réels datés, point de divergence, jalons nommés de la branche. Au plus un événement par phrase. Une date que le paragraphe ne donne qu'en partie (« Le 30 novembre ») est complétée par l'année que fixe sans ambiguïté le paragraphe précédent ou le titre, comme `335-henri-iv.reference.json` le fait pour le 17 novembre 1600. Les points douteux sont dans `a_relire`.",
+  "a_relire": [
+    "Ce scénario d’anticipation diverge en 2032 : il n’a presque aucun fait réel daté après sa divergence, et ses repères historiques sont des généralités sans date (le droit de la mer, les mines navales, la mer de Chine). Je n’ai retenu aucun `evenement_historique` ni `contexte_historique` ; le relecteur peut juger que les repères en demandent.",
+    "La divergence est la réunion du 13 mai 2032 ; le vote à une voix de majorité, plus loin dans la même section, est l’acte qui la réalise. Le texte écrit lui-même « Cette décision est le point de divergence ». J’ai mis la divergence sur la réunion et le vote en conséquence ; l’inverse se défend mieux peut-être.",
+    "Le prologue (18 juin 2044) raconte une traversée postérieure au reste du récit jusqu’en 2043 : l’ordre du texte n’est pas l’ordre chronologique, ce qui teste la frise.",
+    "« La route des Quarantièmes devient donc la dernière route maritime » est daté 2043 par le titre et la première phrase de la section.",
+    "L’échec de Malacca n’a pas d’année écrite (section V, 2035, mais il suit la proposition de Cole et précède 2036) : laissé nul.",
+    "« Elle fait demi-tour vers le port » (Aït-Ouali, 2035) n’est pas un jalon de la branche ; je l’ai gardé parce que le titre de la section le nomme (« La décision de Rim Aït-Ouali »). À retirer si l’on s’en tient aux jalons collectifs.",
+    "Relevé automatique, exhaustif : dates dont l’année n’est pas écrite dans le paragraphe de leur citation, et que j’ai donc complétées par le contexte (paragraphe précédent ou titre) — « Le comité adopte la proposition de Qiao à une voix de maj… » → 2032-05-13 ; « En septembre, un typhon lointain dégrade plusieurs relais » → 2032-09 ; « Horizon rouge s’active » → 2032-09 ; « En décembre, le navire de soutien *Saffron Pearl* dispara… » → 2032-12 ; « Lin transmet son exemplaire complet à un groupe d’experts… » → 2033 ; « Elle fait demi-tour vers le port » → 2035 ; « Miriam Cole propose alors le « seuil de continuité » » → 2035 ; « Les réassureurs concluent qu’ils ne peuvent plus garantir… » → 2036 ; « Il établit une responsabilité civile limitée, dissout ce… » → 2040 ; « La route des Quarantièmes devient donc la dernière route… » → 2043."
+  ],
+  "evenements": [
+    {
+      "citation": "Le 18 juin 2044, à l’aube, le porte-conteneurs *Méditerranée-Voltaire* laisse derrière lui le Cap et met le cap au sud-est",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2044-06-18",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 13 mai 2032, le comité de sûreté de Haiyuan se réunit dans une salle sans fenêtre de son antenne de Sanya",
+      "categorie": "evenement_divergence",
+      "date_iso": "2032-05-13",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le comité adopte la proposition de Qiao à une voix de majorité",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2032-05-13",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "L’Arche de Nanhai quitte son chantier à la fin de l’été 2032",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2032",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En septembre, un typhon lointain dégrade plusieurs relais",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2032-09",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Horizon rouge s’active",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2032-09",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En décembre, le navire de soutien *Saffron Pearl* disparaît après avoir signalé une collision",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2032-12",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 4 mars 2033, un collectif de pirates informatiques qui se fait appeler Deltananhai pénètre les archives de Haiyuan",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2033-03-04",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Lin transmet son exemplaire complet à un groupe d’experts désigné par plusieurs assureurs et ONG",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2033",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En août 2033, un remorqueur sans pavillon clair est intercepté près de l’entrée méridionale de la mer Rouge",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2033-08",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Au printemps 2034, deux incidents distincts aggravent cette impression",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2034",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "L’affaire qui frappe les esprits se produit à Gibraltar en novembre 2034",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2034-11",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Rim Aït-Ouali commande en 2035 le *Méditerranée-Voltaire* sur une liaison entre l’Asie et l’Europe",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2035",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Elle fait demi-tour vers le port",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2035",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "À la fin de 2035, les grands contrats de réassurance maritime arrivent à renouvellement",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2035",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Miriam Cole propose alors le « seuil de continuité »",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2035",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Un consortium tente d’appliquer le seuil de continuité au détroit de Malacca",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 2036, le piratage d’un de ces systèmes au large de la Méditerranée occidentale provoque une alerte et un accident",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2036",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Sous la pression des États côtiers, une conférence se tient à Mombasa en septembre 2036",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2036-09",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les réassureurs concluent qu’ils ne peuvent plus garantir les polices qui promettent une continuité mondiale sans parcours vérifiable",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2036",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Hsu quitte Navis Data au début de 2037",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2037",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le premier convoi des Quarantièmes quitte Le Havre le 3 novembre 2037",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2037-11-03",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 2038, après cinq années de campagne, Rosario Villanueva obtient une concession",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2038",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les États qui dépendent de la route des Quarantièmes se réunissent à Hobart en 2039",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2039",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Qiao Wen réapparaît en 2040 lors d’une procédure civile ouverte à Singapour",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2040",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Il établit une responsabilité civile limitée, dissout ce qui reste de Haiyuan",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2040",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 2042, un groupe d’États prépare une opération limitée autour de l’Arche de Nanhai",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2042",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La route des Quarantièmes devient donc la dernière route maritime",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2043",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 2044, le Conseil de Hobart lui demande de remettre une partie des protocoles de détection utilisés par ses équipes sous licence publique",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2044",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Au printemps 2045, une série de créneaux est reportée après qu’un port d’escale doit renouveler ses moyens de sauvetage",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2045",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 17 juillet 2045, Asterion signe",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2045-07-17",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 30 septembre 2045, les océans restent juridiquement ouverts",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2045-09-30",
+      "niveau": "noyau"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: auguste-chabrol
+nom: Auguste Chabrol
+fictif: true
+nom_de_tri: Chabrol, Auguste
+qualite: Ingénieur mécanicien, expert du panneau et de la maquette automobile
+naissance: '1898'
+alias:
+- Chabrol

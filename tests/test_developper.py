@@ -2,32 +2,48 @@
 
 from __future__ import annotations
 
+import argparse
+import contextlib
+import io
 import shutil
 import subprocess
 import sys
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
 from uchronies.developper import (
+    DELAI_AGENT_DEFAUT,
     ErreurAutomatisation,
+    abandonne_branche,
     appartient_a_un_miroir,
     arguments_agent,
     branche_distante_par_defaut,
     choisit_premisse,
     commande,
+    commet_etape,
+    developpe,
     est_premisse_a_developper,
     est_prochaine_premisse_de_cycle,
+    lance_agent,
     nom_branche,
     options_merge_request,
+    pousse_branche,
     premisses_eligibles,
     racine_depot,
     resout_outil,
     scenario_redige,
+    termine_descendance,
 )
 from uchronies.site import MembreParcours, Parcours, ScenarioDeveloppe, Uchronie
 
 RACINE_DEPOT = Path(__file__).resolve().parents[1]
+
+
+def titre_pousse(options: list[str]) -> str:
+    """Retrouve le titre de merge request transporté par des push options."""
+    prefixe = "merge_request.title="
+    return next(valeur for valeur in options[1::2] if valeur.startswith(prefixe)).removeprefix(prefixe)
 
 
 def uchronie_de_test(**remplacements: object) -> Uchronie:
@@ -174,6 +190,51 @@ class TestSelectionDesPremisses(unittest.TestCase):
 
             self.assertEqual(premisses_eligibles(Path("corpus")), [deuxieme, autonome])
 
+    def test_un_episode_partage_respecte_les_deux_cycles_sans_double_tirage(self) -> None:
+        commun = uchronie_de_test(slug_editorial="commun")
+        avant = uchronie_de_test(slug_editorial="avant")
+        suite_a = uchronie_de_test(slug_editorial="suite-a")
+        suite_b = uchronie_de_test(slug_editorial="suite-b")
+        parcours = {
+            "cycle-a": Parcours(
+                "cycle-a",
+                "cycle",
+                "Cycle A",
+                "Question ?",
+                Path("."),
+                membres=(
+                    MembreParcours("commun", "Prologue partagé", "0", "principal"),
+                    MembreParcours("suite-a", "Première suite", "1", "principal"),
+                ),
+            ),
+            "cycle-b": Parcours(
+                "cycle-b",
+                "cycle",
+                "Cycle B",
+                "Question ?",
+                Path("."),
+                membres=(
+                    MembreParcours("avant", "Un autre départ", "0", "principal"),
+                    MembreParcours("commun", "Épisode partagé", "1", "principal"),
+                    MembreParcours("suite-b", "Seconde suite", "2", "principal"),
+                ),
+            ),
+        }
+
+        with (
+            patch("uchronies.developper.charge_parcours", return_value=parcours),
+            patch("uchronies.developper.charge_uchronies", return_value=[commun, avant, suite_a, suite_b]),
+        ):
+            self.assertEqual(premisses_eligibles(Path("corpus")), [avant])
+
+            avant.scenarios.append(ScenarioDeveloppe("Scénario", "# Avant"))
+
+            self.assertEqual(premisses_eligibles(Path("corpus")), [commun])
+
+            commun.scenarios.append(ScenarioDeveloppe("Scénario", "# Commun"))
+
+            self.assertEqual(premisses_eligibles(Path("corpus")), [suite_a, suite_b])
+
     def test_un_spin_off_est_debloque_par_son_episode_parent(self) -> None:
         principal = uchronie_de_test(slug_editorial="principal")
         spin_off = uchronie_de_test(slug_editorial="spin-off")
@@ -241,13 +302,30 @@ class TestLigneDeCommandeDeLAgent(unittest.TestCase):
 
         self.assertEqual(arguments[:2], ["/usr/bin/codex", "exec"])
         self.assertEqual(arguments[arguments.index("--sandbox") + 1], "workspace-write")
+        self.assertEqual(arguments[arguments.index("--cd") + 1], "/depot")
         self.assertEqual(arguments[-1], "consigne")
         self.assertNotIn("--model", arguments)
 
-    def test_aucun_drapeau_d_approbation_n_accompagne_le_bac_a_sable(self) -> None:
-        """Depuis codex-cli 0.151.0, `--approve-for-me` et `--sandbox` s'excluent."""
+    def test_aucune_approbation_n_est_demandee_a_codex(self) -> None:
+        """Sous cron, une requête d'outil en attente d'un avis ne finit jamais."""
         arguments = arguments_agent("codex", Path("/depot"), None, "workspace-write", "consigne")
 
+        self.assertEqual(arguments[arguments.index("-c") + 1], 'approval_policy="never"')
+        self.assertNotIn("--approve-for-me", arguments)
+
+    def test_le_bac_a_sable_en_acces_complet_reste_explicite(self) -> None:
+        """Un autre mode conserve son option, et toujours aucune approbation."""
+        arguments = arguments_agent("codex", Path("/depot"), None, "danger-full-access", "consigne")
+
+        self.assertEqual(arguments[arguments.index("--sandbox") + 1], "danger-full-access")
+        self.assertEqual(arguments[arguments.index("-c") + 1], 'approval_policy="never"')
+        self.assertNotIn("--approve-for-me", arguments)
+
+    def test_le_mode_lecture_seule_recoit_aussi_son_bac_a_sable(self) -> None:
+        """Le mode lecture seule passe par la même ligne de commande."""
+        arguments = arguments_agent("codex", Path("/depot"), None, "read-only", "consigne")
+
+        self.assertEqual(arguments[arguments.index("--sandbox") + 1], "read-only")
         self.assertNotIn("--approve-for-me", arguments)
 
     def test_le_modele_est_transmis_quand_il_est_demande(self) -> None:
@@ -265,7 +343,7 @@ class TestLigneDeCommandeDeLAgent(unittest.TestCase):
 
 class TestOuvertureDeLaMergeRequest(unittest.TestCase):
     def test_la_merge_request_est_demandee_au_serveur_pendant_la_poussee(self) -> None:
-        options = options_merge_request(uchronie_de_test(), "master")
+        options = options_merge_request(uchronie_de_test(), "master", brouillon=False)
 
         self.assertEqual(options[::2], ["--push-option"] * 4)
         valeurs = options[1::2]
@@ -273,14 +351,308 @@ class TestOuvertureDeLaMergeRequest(unittest.TestCase):
         self.assertIn("merge_request.target=master", valeurs)
         self.assertIn("merge_request.title=Développe le scénario Une divergence plausible", valeurs)
 
+    def test_le_brouillon_porte_le_prefixe_reconnu_par_gitlab(self) -> None:
+        """L'étape 1 ouvre la MR sans prétendre que l'habillage existe."""
+        options = options_merge_request(uchronie_de_test(), "master", brouillon=True)
+        valeurs = options[1::2]
+        description = next(valeur for valeur in valeurs if valeur.startswith("merge_request.description="))
+
+        self.assertIn("merge_request.create", valeurs)
+        self.assertIn("merge_request.title=Draft: Développe le scénario Une divergence plausible", valeurs)
+        self.assertIn("Étape 1 sur 2", description)
+
     def test_aucune_valeur_ne_contient_de_saut_de_ligne_litteral(self) -> None:
         """Git refuse les sauts de ligne dans une push option ; GitLab relit `\\n`."""
-        options = options_merge_request(uchronie_de_test(), "master")
+        options = options_merge_request(uchronie_de_test(), "master", brouillon=False)
         description = next(valeur for valeur in options[1::2] if valeur.startswith("merge_request.description="))
 
         self.assertNotIn("\n", "".join(options))
         self.assertIn("\\n", description)
         self.assertIn("615", description)
+
+
+class TestDelaiDeLAgent(unittest.TestCase):
+    def test_une_commande_qui_n_avance_plus_est_interrompue(self) -> None:
+        """Sans borne, une tâche cron attendrait indéfiniment sans rien signaler."""
+        with self.assertRaises(ErreurAutomatisation) as capture:
+            commande(RACINE_DEPOT, [sys.executable, "-c", "import time; time.sleep(30)"], delai=0.5)
+
+        self.assertIn("interrompue", str(capture.exception))
+
+    def test_le_delai_demande_accompagne_l_agent(self) -> None:
+        with patch("uchronies.developper.commande") as appel:
+            lance_agent(RACINE_DEPOT, "codex", "prompt", None, "workspace-write", 1800.0)
+
+        self.assertEqual(appel.call_args.kwargs["delai"], 1800.0)
+
+    def test_l_agent_ne_lit_pas_l_entree_standard_heritee(self) -> None:
+        """`codex exec` attendrait une entrée qui ne se ferme pas forcément."""
+        with patch("uchronies.developper.commande") as appel:
+            lance_agent(RACINE_DEPOT, "codex", "prompt", None, "workspace-write", 1800.0)
+
+        self.assertTrue(appel.call_args.kwargs["sans_entree"])
+
+    def test_une_interruption_clavier_tue_aussi_l_agent(self) -> None:
+        """L'agent a sa propre session : le SIGINT du terminal ne l'atteint plus.
+
+        `os.name` est fixé, l'isolement n'étant accordé que sous POSIX : sans
+        cela le test vérifierait l'inverse de son intention sous Windows.
+        """
+        processus = MagicMock()
+        processus.communicate.side_effect = [KeyboardInterrupt, ("", "")]
+        with (
+            patch("uchronies.developper.os.name", "posix"),
+            patch("uchronies.developper.subprocess.Popen", return_value=processus),
+            patch("uchronies.developper.termine_descendance") as mise_a_mort,
+            self.assertRaises(KeyboardInterrupt),
+        ):
+            commande(RACINE_DEPOT, ["agent"], delai=60.0)
+
+        mise_a_mort.assert_called_once_with(processus, session_propre=True)
+
+    def test_une_interruption_sans_delai_ne_vise_pas_le_groupe_du_script(self) -> None:
+        """`git push`, `ruff` et `pytest` partagent le groupe de processus du script."""
+        processus = MagicMock()
+        processus.communicate.side_effect = [KeyboardInterrupt, ("", "")]
+        with (
+            patch("uchronies.developper.os.name", "posix"),
+            patch("uchronies.developper.subprocess.Popen", return_value=processus),
+            patch("uchronies.developper.os.killpg", create=True) as signal_groupe,
+            self.assertRaises(KeyboardInterrupt),
+        ):
+            commande(RACINE_DEPOT, ["git", "push"])
+
+        signal_groupe.assert_not_called()
+        processus.kill.assert_called_once()
+
+    def test_l_attente_de_la_mise_a_mort_est_bornee(self) -> None:
+        """Un survivant qui garde les tubes ouverts ne doit pas retenir l'échec."""
+        processus = MagicMock()
+        processus.communicate.side_effect = [
+            subprocess.TimeoutExpired(["agent"], 60.0),
+            subprocess.TimeoutExpired(["agent"], 10.0),
+        ]
+        with (
+            patch("uchronies.developper.subprocess.Popen", return_value=processus),
+            patch("uchronies.developper.termine_descendance"),
+            self.assertRaises(ErreurAutomatisation),
+        ):
+            commande(RACINE_DEPOT, ["agent"], delai=60.0)
+
+        self.assertEqual(processus.communicate.call_count, 2)
+
+    def test_l_entree_fermee_est_vide_pour_la_commande(self) -> None:
+        resultat = commande(
+            RACINE_DEPOT,
+            [sys.executable, "-c", "import sys; print(len(sys.stdin.read()))"],
+            capture_sortie=True,
+            sans_entree=True,
+        )
+
+        self.assertEqual(resultat.stdout.strip(), "0")
+
+    def test_un_delai_nul_leve_la_limite(self) -> None:
+        """Le réglage reste disponible pour une exécution surveillée."""
+        with patch("uchronies.developper.commande") as appel:
+            lance_agent(RACINE_DEPOT, "codex", "prompt", None, "workspace-write", 0.0)
+
+        self.assertIsNone(appel.call_args.kwargs["delai"])
+
+
+class TestMiseAMortDeLAgent(unittest.TestCase):
+    """`os.killpg` et `os.getpgid` sont absents sous Windows, d'où `create=True`."""
+
+    def test_le_signal_vise_tout_le_groupe_de_processus(self) -> None:
+        processus = MagicMock(pid=4242)
+        with (
+            patch("uchronies.developper.os.getpgid", create=True, return_value=4242) as groupe,
+            patch("uchronies.developper.os.killpg", create=True) as signal_groupe,
+        ):
+            termine_descendance(processus, session_propre=True)
+
+        groupe.assert_called_once_with(4242)
+        signal_groupe.assert_called_once()
+        processus.kill.assert_not_called()
+
+    def test_sans_session_propre_le_groupe_n_est_jamais_vise(self) -> None:
+        """Ce groupe est celui du script : le viser tuerait l'appelant lui-même."""
+        processus = MagicMock(pid=4242)
+        with patch("uchronies.developper.os.killpg", create=True) as signal_groupe:
+            termine_descendance(processus, session_propre=False)
+
+        signal_groupe.assert_not_called()
+        processus.kill.assert_called_once()
+
+    def test_un_groupe_introuvable_retombe_sur_le_seul_processus(self) -> None:
+        """Le processus a pu mourir entre l'expiration et sa mise à mort."""
+        processus = MagicMock(pid=4242)
+        with (
+            patch("uchronies.developper.os.getpgid", create=True, side_effect=ProcessLookupError),
+            patch("uchronies.developper.os.killpg", create=True),
+        ):
+            termine_descendance(processus, session_propre=True)
+
+        processus.kill.assert_called_once()
+
+    def test_sous_windows_l_arborescence_passe_par_taskkill(self) -> None:
+        processus = MagicMock(pid=4242)
+        with (
+            patch("uchronies.developper.os.name", "nt"),
+            patch("uchronies.developper.shutil.which", return_value="taskkill.exe"),
+            patch(
+                "uchronies.developper.subprocess.run",
+                return_value=subprocess.CompletedProcess(["taskkill"], 0, "", ""),
+            ) as appel,
+        ):
+            termine_descendance(processus, session_propre=False)
+
+        self.assertEqual(appel.call_args.args[0], ["taskkill", "/T", "/F", "/PID", "4242"])
+        processus.kill.assert_not_called()
+
+    def test_un_taskkill_en_echec_retombe_sur_le_seul_processus(self) -> None:
+        processus = MagicMock(pid=4242)
+        with (
+            patch("uchronies.developper.os.name", "nt"),
+            patch("uchronies.developper.shutil.which", return_value="taskkill.exe"),
+            patch(
+                "uchronies.developper.subprocess.run",
+                return_value=subprocess.CompletedProcess(["taskkill"], 1, "", "introuvable"),
+            ),
+        ):
+            termine_descendance(processus, session_propre=False)
+
+        processus.kill.assert_called_once()
+
+
+class TestPublicationDesEtapes(unittest.TestCase):
+    def arguments(self, **remplacements: object) -> argparse.Namespace:
+        """Compose les arguments que `execute` aurait préparés avant les étapes."""
+        champs: dict[str, object] = {
+            "modele": None,
+            "sandbox": "workspace-write",
+            "delai_agent": DELAI_AGENT_DEFAUT,
+            "branche": "codex/developpe-615-une-divergence-plausible",
+            "branche_cible": "master",
+            "sans_publication": False,
+            "poussee": False,
+        }
+        champs.update(remplacements)
+        return argparse.Namespace(**champs)
+
+    def deroule(self, args: argparse.Namespace) -> list[str]:
+        """Rejoue les deux étapes en consignant les seules opérations Git."""
+        journal: list[str] = []
+        uchronie = uchronie_de_test()
+        with (
+            patch("uchronies.developper.prompt_scenario", return_value="prompt"),
+            patch("uchronies.developper.prompt_fiche", return_value="prompt"),
+            patch("uchronies.developper.lance_agent"),
+            patch("uchronies.developper.charge_uchronie", return_value=uchronie),
+            patch("uchronies.developper.scenario_redige", return_value=Path("scenario.md")),
+            patch("uchronies.developper.verifie_fiches"),
+            patch("uchronies.developper.verifie_qualite"),
+            patch(
+                "uchronies.developper.commet_etape",
+                side_effect=lambda racine, message: bool(journal.append(f"commit : {message}")) or True,
+            ),
+            patch(
+                "uchronies.developper.pousse_branche",
+                side_effect=lambda racine, branche, options=None: journal.append(
+                    f"poussée : {titre_pousse(options)}" if options else "poussée sans merge request"
+                ),
+            ),
+        ):
+            developpe(uchronie, RACINE_DEPOT, "codex", args)
+        return journal
+
+    def test_la_poussee_de_l_etape_1_est_consignee_pour_le_message_d_echec(self) -> None:
+        args = self.arguments()
+        self.deroule(args)
+
+        self.assertTrue(args.poussee)
+
+    def test_la_merge_request_est_ouverte_en_brouillon_des_la_premiere_etape(self) -> None:
+        """Un quota épuisé pendant l'habillage doit laisser la MR du scénario ouverte."""
+        self.assertEqual(
+            self.deroule(self.arguments()),
+            [
+                "commit : Rédige le scénario Une divergence plausible",
+                "poussée : Draft: Développe le scénario Une divergence plausible",
+                "commit : Habille le scénario Une divergence plausible",
+                "poussée : Développe le scénario Une divergence plausible",
+            ],
+        )
+
+    def test_sans_publication_ne_pousse_aucune_des_deux_etapes(self) -> None:
+        journal = self.deroule(self.arguments(sans_publication=True))
+
+        self.assertEqual([ligne for ligne in journal if ligne.startswith("poussée")], [])
+        self.assertEqual(len([ligne for ligne in journal if ligne.startswith("commit")]), 2)
+
+    def test_un_depot_propre_ne_produit_aucun_commit(self) -> None:
+        with patch("uchronies.developper.sortie", return_value=""), patch("uchronies.developper.commande") as appel:
+            self.assertFalse(commet_etape(RACINE_DEPOT, "Rédige le scénario"))
+
+        appel.assert_not_called()
+
+    def test_la_poussee_finale_leve_exactement_le_prefixe_du_brouillon(self) -> None:
+        """La MR de l'étape 1 et celle de l'étape 2 ne diffèrent que par `Draft:`."""
+        uchronie = uchronie_de_test()
+        brouillon = options_merge_request(uchronie, "master", brouillon=True)
+        finale = options_merge_request(uchronie, "master", brouillon=False)
+
+        self.assertEqual(titre_pousse(brouillon), f"Draft: {titre_pousse(finale)}")
+        self.assertNotIn("Draft:", titre_pousse(finale))
+        # La seconde poussée repasse `merge_request.create` : GitLab ne duplique
+        # pas la MR ouverte à l'étape 1 et lui applique le nouveau titre.
+        self.assertIn("merge_request.create", finale[1::2])
+
+    def test_la_poussee_porte_ses_push_options(self) -> None:
+        with patch("uchronies.developper.commande") as appel:
+            pousse_branche(RACINE_DEPOT, "codex/x", ["--push-option", "merge_request.create"])
+
+        self.assertEqual(
+            appel.call_args.args[1],
+            ["git", "push", "--set-upstream", "origin", "codex/x", "--push-option", "merge_request.create"],
+        )
+
+
+class TestAbandonDeLaBranche(unittest.TestCase):
+    def abandonne(self, *, produit: bool, poussee: bool) -> tuple[str, list[list[str]]]:
+        """Rejoue l'abandon et retourne le message d'échec et les commandes Git lancées."""
+        journal: list[list[str]] = []
+        message = io.StringIO()
+        with (
+            patch("uchronies.developper.travail_produit", return_value=produit),
+            patch(
+                "uchronies.developper.commande",
+                side_effect=lambda racine, arguments, **options: journal.append(arguments),
+            ),
+            contextlib.redirect_stderr(message),
+        ):
+            abandonne_branche(RACINE_DEPOT, "codex/x", "master", "master", poussee=poussee)
+        return message.getvalue(), journal
+
+    def test_une_branche_poussee_est_annoncee_comme_telle(self) -> None:
+        message, journal = self.abandonne(produit=True, poussee=True)
+
+        self.assertIn("origin", message)
+        self.assertIn("brouillon", message)
+        self.assertEqual(journal, [])
+
+    def test_une_branche_restee_locale_ne_promet_aucune_merge_request(self) -> None:
+        """Une référence de suivi ancienne ne doit plus faire croire à une poussée."""
+        message, journal = self.abandonne(produit=True, poussee=False)
+
+        self.assertIn("codex/x", message)
+        self.assertNotIn("origin", message)
+        self.assertEqual(journal, [])
+
+    def test_une_branche_sans_travail_est_supprimee(self) -> None:
+        message, journal = self.abandonne(produit=False, poussee=False)
+
+        self.assertIn("supprimée", message)
+        self.assertEqual(journal, [["git", "switch", "master"], ["git", "branch", "--delete", "--force", "codex/x"]])
 
 
 class TestExecutionDesCommandes(unittest.TestCase):

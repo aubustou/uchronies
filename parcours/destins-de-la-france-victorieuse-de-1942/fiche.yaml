@@ -1,0 +1,42 @@
+id: destins-de-la-france-victorieuse-de-1942
+type: cycle
+titre: Destins de la France victorieuse de 1942
+question: Que deviennent la République et les vies que sa victoire a soustraites à la défaite, à l’Occupation et à leurs légendes ?
+resume: >-
+  De la victoire de 1942 à 1985, une chronologie commune donne son cadre à
+  sept histoires militaires, littéraires, savantes, politiques, criminelles,
+  impériales et internationales, sans les fondre dans un scénario unique.
+niveau_editorial: atelier
+membres:
+- scenario: la-france-passe-a-loffensive-pendant-la-drole-de-guerre
+  numero: '0'
+  relation: principal
+  role: L’offensive de septembre 1939 et la victoire du printemps 1942 rendent tous les autres destins possibles.
+- scenario: destins-de-la-france-victorieuse-de-1942-lepee
+  numero: '1'
+  relation: principal
+  role: L’armée intacte conserve les carrières régulières et retire leurs légendes aux héros de l’exil.
+- scenario: destins-de-la-france-victorieuse-de-1942-la-plume
+  numero: '2'
+  relation: principal
+  role: Les écrivains sauvés, jamais compromis ou jamais clandestins composent une autre mémoire culturelle.
+- scenario: destins-de-la-france-victorieuse-de-1942-le-savoir
+  numero: '3'
+  relation: principal
+  role: Les savants et technocrates survivants organisent une France qui domine au lieu de se reconstruire.
+- scenario: destins-de-la-france-victorieuse-de-1942-laction
+  numero: '4'
+  relation: principal
+  role: La IIIe République victorieuse transforme ses partis et distribue autrement le pouvoir jusqu’en 1985.
+- scenario: destins-de-la-france-victorieuse-de-1942-la-crasse
+  numero: '5'
+  relation: principal
+  role: L’absence de Vichy réduit certaines violences d’échelle sans rendre leurs auteurs meilleurs.
+- scenario: destins-de-la-france-victorieuse-de-1942-lempire
+  numero: '6'
+  relation: principal
+  role: L’Empire sauvé de l’humiliation de 1940 gagne vingt ans pour répondre à des nationalismes qui existaient déjà.
+- scenario: destins-de-la-france-victorieuse-de-1942-le-monde
+  numero: '7'
+  relation: principal
+  role: Les autres puissances et les nouveaux États transforment jusqu’en 1985 l’ordre international issu de la victoire française.

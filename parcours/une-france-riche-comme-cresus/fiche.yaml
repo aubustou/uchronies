@@ -1,0 +1,64 @@
+id: une-france-riche-comme-cresus
+type: miroir
+titre: Une France riche comme Crésus
+question: >-
+  Que devient la souveraineté française lorsque l’argent cesse durablement
+  d’être un obstacle à la décision politique ?
+resume: >-
+  Treize chemins indépendants mettent en regard une France aurifère, financière,
+  patrimoniale, coloniale, énergétique ou miraculeusement solvable, et
+  confrontent chaque forme d’abondance à ses propres limites.
+niveau_editorial: atelier
+membres:
+  - scenario: les-montagnes-de-cresus
+    role: >-
+      L’or du Massif central donne aux Capétiens les moyens de centraliser le
+      royaume plusieurs siècles avant leur heure.
+  - scenario: le-temple-ne-prete-plus-au-roi-le-roi-possede-le-temple
+    role: >-
+      La Couronne devient l’actionnaire d’une banque templière européenne dont
+      elle doit préserver l’autonomie pour conserver la richesse.
+  - scenario: le-saint-laurent-est-un-fleuve-d-or
+    role: >-
+      Une ruée vers l’or précoce fait de la Nouvelle-France le centre minier et
+      fiscal de l’espace français.
+  - scenario: le-testament-de-sully
+    role: >-
+      Un capital public inaliénable place au cœur de la monarchie une fortune que
+      le souverain possède sans pouvoir la consommer.
+  - scenario: john-law-avait-raison
+    role: >-
+      La banque de Law survit à la spéculation et fait de la confiance financière
+      la rente durable du royaume.
+  - scenario: le-petrole-de-louis-xv
+    role: >-
+      Le pétrole alsacien enrichit d’abord modestement la monarchie avant de
+      devenir une ressource stratégique à l’âge industriel.
+  - scenario: les-dividendes-du-bengale
+    role: >-
+      La victoire de Plassey procure à la France une rente asiatique dont la
+      dépendance politique révèle le prix impérial.
+  - scenario: la-caisse-des-depots-possede-le-monde
+    role: >-
+      La Caisse des dépôts accumule à travers les régimes une fortune publique
+      investie dans l’industrie mondiale.
+  - scenario: la-gascogne-saoudienne
+    role: >-
+      Une rente pétrolière métropolitaine transforme l’industrie française et les
+      rapports de force des guerres mondiales.
+  - scenario: l-algerie-l-arabie-et-les-dividendes
+    role: >-
+      Une société énergétique franco-algérienne tente de convertir la fin de la
+      domination coloniale en interdépendance rentière.
+  - scenario: l-energie-ne-coute-plus-rien
+    role: >-
+      La fusion contrôlée ouvre une fenêtre de rente technologique que la France
+      doit exploiter avant la diffusion du procédé.
+  - scenario: le-miracle-de-reims
+    role: >-
+      Une source inépuisable de métaux précieux reconnaît l’autorité souveraine et
+      oblige chaque régime français à définir qui gouverne réellement.
+  - scenario: le-prix-des-choses
+    role: >-
+      L’insolvabilité devient impossible, révélant que la monnaie peut être
+      illimitée sans abolir la rareté, les inégalités ni le conflit politique.

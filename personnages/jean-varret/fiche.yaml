@@ -1,0 +1,11 @@
+schema_version: 1
+slug: jean-varret
+nom: Jean Varret
+fictif: false
+nom_de_tri: Varret, Jean
+qualite: Général français, ancien chef de la mission militaire de coopération
+naissance: '1935'
+alias:
+- Général Varret
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_Varret

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: lucien-boyer
+nom: Lucien Boyer
+nom_de_tri: Boyer, Lucien
+fictif: false
+qualite: Chansonnier, poète et parolier français
+naissance: '1876'
+mort: '1942'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lucien_Boyer_(chansonnier)

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: georges-barazer-de-lannurien
+nom: Georges Barazer de Lannurien
+fictif: false
+nom_de_tri: Barazer de Lannurien, Georges
+qualite: Officier français, chef de combattants français du soulèvement slovaque
+naissance: '1915-12-26'
+alias:
+- Georges de Lannurien
+mort: '1988-03-01'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Georges_Barazer_de_Lannurien

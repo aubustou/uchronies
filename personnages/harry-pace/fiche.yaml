@@ -1,0 +1,12 @@
+schema_version: 1
+slug: harry-pace
+nom: Harry Pace
+fictif: false
+nom_de_tri: Pace, Harry
+qualite: Éditeur musical afro-américain, fondateur de Black Swan Records
+alias:
+- Harry Herbert Pace
+naissance: '1884-01-06'
+mort: '1943-07-19'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Harry_Pace

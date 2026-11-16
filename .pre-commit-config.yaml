@@ -1,6 +1,12 @@
 minimum_pre_commit_version: "3.3.0"
 
 repos:
+  # Git exclut déjà `/` et NUL des composants de chemin, les deux caractères
+  # interdits par Linux ; ce hook ajoute les restrictions propres à Windows.
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-illegal-windows-names
   - repo: https://github.com/astral-sh/ruff-pre-commit
     rev: v0.16.8
     hooks:
@@ -10,7 +16,11 @@ repos:
     hooks:
       - id: verifier-fiches
         name: Valide le corpus d'uchronies
-        entry: uchronies-verifier
-        language: python
+        # `language: python` fabriquait un environnement vide : pour un hook
+        # `local`, pre-commit n'a aucun paquet du projet à y installer, et la
+        # commande était de toute façon résolue dans le PATH ambiant. `system`
+        # le dit franchement, et l'enveloppe prépare le .venv local.
+        entry: scripts/verifie-corpus.sh
+        language: system
         pass_filenames: false
         always_run: true

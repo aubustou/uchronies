@@ -1,0 +1,12 @@
+schema_version: 1
+slug: john-jervis
+nom: John Jervis
+fictif: false
+nom_de_tri: Jervis, John
+qualite: Amiral britannique commandant la flotte de l’expédition de 1794
+alias:
+- Jervis
+naissance: '1735'
+mort: '1823'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/John_Jervis_(1er_comte_de_St_Vincent)

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: andre-franquin
+nom: André Franquin
+fictif: false
+nom_de_tri: Franquin, André
+qualite: Auteur belge de bande dessinée, créateur de Gaston Lagaffe et des Idées noires
+naissance: '1924-01-03'
+mort: '1997-01-05'
+alias:
+- Franquin
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/André_Franquin

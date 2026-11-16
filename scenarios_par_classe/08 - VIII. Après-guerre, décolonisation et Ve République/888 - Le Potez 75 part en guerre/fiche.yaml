@@ -1,0 +1,71 @@
+schema_version: 2
+numero: '888'
+slug: le-potez-75-part-en-guerre
+titre: Le Potez 75 part en guerre
+resume: >-
+  En 1957, la France maintient la commande de 115 Potez 75. L’industrialisation
+  de ce petit avion d’appui à hélice propulsive ouvre une concurrence durable
+  avec les hélicoptères armés et engage l’avenir du constructeur.
+date_divergence: '1957'
+precision_date: annee
+lieux_divergence:
+  - nom: Paris, France
+    latitude: 48.86
+    longitude: 2.35
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1957, le gouvernement français maintient la commande de quinze avions de
+  présérie et cent avions de série Potez 75, un appareil léger d’appui au sol
+  à hélice propulsive ayant effectué son premier vol en juin 1953 et déjà
+  expérimenté en Algérie. Dans l’histoire réelle, cette commande avait été
+  annulée pour des raisons notamment budgétaires avant la fabrication des
+  premiers exemplaires de série. L’État finance désormais les outillages et
+  la montée en cadence nécessaires à son emploi militaire, ouvrant la
+  possibilité d’une filière française d’avions légers d’appui et d’observation.
+notes_conception: |-
+  La commande réelle fournit le levier : la divergence porte sur son maintien
+  et son financement, pas sur l’invention d’un appareil. Conserver les défauts
+  qui ont conduit à réviser son emploi antichar et à améliorer les postes de
+  pilotage et d’observation.
+
+  Suivre les emplois durant la guerre d’Algérie, la coordination entre
+  l’aviation et les troupes au sol, la fiabilité et la formation des équipages.
+  Une production lancée en 1957 n’entraîne pas des livraisons immédiates.
+
+  Explorer les exportations et la concurrence avec les hélicoptères armés,
+  qui répondent en partie à d’autres besoins. Examiner si une série nationale
+  permet au constructeur de pérenniser sa gamme et d’entretenir son réseau
+  de fournisseurs, ou prolonge une dépendance aux commandes publiques.
+
+  Ne pas supposer que le Potez 75 change l’issue politique du conflit algérien.
+  La diffusion d’un appareil d’appui peu coûteux peut modifier les moyens de
+  surveillance et de répression de ses acheteurs sans résoudre leurs guerres.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - militaire
+    - economique
+    - politique
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Que transforme un avion d’appui abordable lorsque les gouvernements
+    peuvent prolonger leurs opérations sans résoudre leurs conflits ?
+  singularite: >-
+    Une commande budgétairement sauvée donne une carrière industrielle à un
+    bipoutre à hélice propulsive et infléchit la concurrence avec l’hélicoptère.
+  motifs:
+    - prototypes-reveles
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -71,7 +71,9 @@ classement:
     - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - grenelle-walled-city
+    - les-4000-walled-city
 apport_original: >-
   Déplacer la ville murée de l’enclave vers une agglomération de plusieurs
   communes, où un tramway public devient l’armature d’une densification trop

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: enrico-fermi
+nom: Enrico Fermi
+fictif: false
+nom_de_tri: Fermi, Enrico
+qualite: Physicien italo-américain, acteur de la première pile atomique et du projet Manhattan
+naissance: '1901-09-29'
+mort: '1954-11-28'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Enrico_Fermi

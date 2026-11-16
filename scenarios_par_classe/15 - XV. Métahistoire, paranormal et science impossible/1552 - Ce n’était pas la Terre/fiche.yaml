@@ -1,0 +1,59 @@
+schema_version: 2
+numero: '1552'
+slug: ce-netait-pas-la-terre
+titre: Ce n’était pas la Terre
+resume: >-
+  En août 1966, Shenton identifie correctement une erreur dans les images de Lunar Orbiter 1 : le disque photographié n’est pas la Terre. La région habitée par l’humanité appartient à une immense surface plane sous une structure céleste fermée.
+date_divergence: 1966-08
+precision_date: mois
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    La surface plane et sa structure céleste fermée existent avant les vols spatiaux ; les images de 1966 en livrent un premier indice.
+source_idee:
+  type: inspiration
+  auteur: Samuel Shenton
+  oeuvre: >-
+    Réaction aux images de Lunar Orbiter 1 et cosmologie de l’International Flat Earth Research Society
+  element: >-
+    Rendre matériellement exactes, dans un univers alternatif, les affirmations précisées par la prémisse.
+premisse_complete: >-
+  En août 1966, au Royaume-Uni, Samuel Shenton, fondateur de l’International Flat Earth Research Society en 1956, conteste l’identification de la Terre sur les images transmises par la sonde américaine Lunar Orbiter 1 et soutient que le corps circulaire photographié n’est pas notre monde. Dans cette histoire alternative, Shenton a raison : la Terre habitable est une région d’une immense surface plane, entourée par une structure céleste fermée, et l’objet observé par Lunar Orbiter 1 n’est effectivement pas la Terre. Les missions spatiales humaines ont commencé à observer une organisation cosmique entièrement différente de celle que décrivent les agences scientifiques, sans encore comprendre la nature véritable des images reçues.
+notes_conception: >-
+  - Faire de la photographie de Lunar Orbiter 1 l’élément déclencheur de l’enquête.
+
+  - Reconstituer le trajet réel de la sonde et la nature de l’objet qu’elle a photographié.
+
+  - Explorer les autres régions éventuellement habitables de la surface plane, ainsi que les coupoles qui les isolent.
+
+  - Analyser les divergences entre les mesures instrumentales et les interprétations des ingénieurs de la NASA.
+
+  - Préserver le rôle de Shenton comme défenseur d’une cosmologie spécifique, distincte des modèles de ses successeurs.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Seules les affirmations retenues dans sa prémisse deviennent matériellement exactes ; leur auteur ne devient ni omniscient ni automatiquement légitime. Toute extension documentaire doit être vérifiée avant de modifier la réalité alternative. Les notes développent les conséquences sans fournir de condition indispensable à la compréhension de la prémisse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: cosmique
+  dominantes:
+  - scientifique
+  - culturelle
+  - politique
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment explorer l’espace lorsque les images sont authentiques mais que l’identité des mondes photographiés est erronée ?
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages: []
+  personnages_libres:
+  - Samuel Shenton

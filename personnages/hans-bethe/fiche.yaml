@@ -1,0 +1,12 @@
+schema_version: 1
+slug: hans-bethe
+nom: Hans Bethe
+fictif: false
+nom_de_tri: Bethe, Hans
+qualite: Physicien, responsable de la division théorique de Los Alamos pendant le projet Manhattan
+naissance: '1906-07-02'
+mort: '2005-03-06'
+alias:
+  - Hans Albrecht Bethe
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hans_Bethe

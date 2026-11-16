@@ -1,0 +1,258 @@
+{
+  "document": "scenarios_par_classe/14 - XIV. Scénarios composites et croisements proposés/1412 - La République syndicale de 1995/scenario.md",
+  "exhaustive": false,
+  "relu": false,
+  "note": "BROUILLON NON RELU. Écrit le 9 novembre 2026 par Claude, sur le texte seul, sans voir aucune extraction de l'atelier, selon les règles de `179-varron.reference.json` ; il n'a pas la valeur d'une référence corrigée à la main tant que François ne l'a pas relu, et il reste hors du dossier que lit `atelier banc --references`. Il ne relève que le noyau (`exhaustive: false`) : événements réels datés, point de divergence, jalons nommés de la branche. Au plus un événement par phrase. Une date que le paragraphe ne donne qu'en partie (« Le 30 novembre ») est complétée par l'année que fixe sans ambiguïté le paragraphe précédent ou le titre, comme `335-henri-iv.reference.json` le fait pour le 17 novembre 1600. Les points douteux sont dans `a_relire`.",
+  "a_relire": [
+    "La divergence est le mandat obtenu par Nicole Notat le 12 décembre au matin ; l'apparition commune des trois dirigeants à midi en est la première manifestation publique. Les deux pourraient se disputer l'attendu.",
+    "Le texte nomme « CNR » le Conseil national de négociation, sigle déjà pris par le Conseil national de la Résistance : défaut du scénario, à signaler à part, sans effet sur la référence.",
+    "« À l'hiver 1997, Jacques Chirac dissout l'Assemblée » : la dissolution réelle est d'avril 1997. La phrase est classée uchronique (la campagne porte sur le CNR) ; le relecteur peut la juger historique.",
+    "Les faits réels qualifiés par la branche suivent la règle de 179 : la catégorie suit ce que la phrase affirme. « Le non l'emporte plus nettement » et « les gilets jaunes échappent à toutes les catégories du CNR » sont donc uchroniques, leur prédicat portant sur la branche.",
+    "France Télécom et le Pacte de transition sociale n'ont pas d'année écrite (sections « 1997-1998 » et « 1999-2002 ») : laissés nuls.",
+    "« Les billets arrivent en 2002, comme dans l'histoire établie » et l'entrée dans l'euro en 1999 sont historiques.",
+    "L'état final est daté par le prologue, qui ouvre sur le 1er mai 2026 : j'ai pris la phrase du prologue plutôt qu'une phrase de l'état final.",
+    "Relevé automatique, exhaustif : dates dont l’année n’est pas écrite dans le paragraphe de leur citation, et que j’ai donc complétées par le contexte (paragraphe précédent ou titre) — « Le 15 novembre, il présente un plan qui touche à la Sécur… » → 1995-11-15 ; « Le 11 décembre, Alain Juppé reçoit les dirigeants syndica… » → 1995-12-11 ; « La manifestation parisienne du 12 décembre rassemble des… » → 1995-12-12 ; « Le 12 décembre au matin, Nicole Notat obtient du bureau n… » → 1995-12-12 ; « À midi, les trois dirigeants paraissent ensemble devant l… » → 1995-12-12 ; « Le soir, Alain Juppé accepte des tables rondes sectoriell… » → 1995-12-12 ; « Le 13 décembre, les enseignants, plusieurs centrales d'ED… » → 1995-12-13 ; « Le 18 décembre, le président réunit Alain Juppé, Philippe… » → 1995-12-18 ; « Chirac choisit néanmoins de le remplacer le soir même » → 1995-12-18 ; « Philippe Séguin accepte le poste avec un gouvernement réd… » → 1995-12-18 ; « Le 21 décembre, les transports reprennent partiellement » → 1995-12-21 ; « La Convention se tient au palais du Luxembourg » → 1996 ; « Le Pacte retire la réforme des régimes spéciaux » → 1996-01-26 ; « Le compromis de juin ne crée pas une troisième chambre » → 1996-06 ; « La gauche plurielle l'emporte de peu » → 1997 ; « Chirac est réélu largement au second tour » → 2002 ; « Le non l'emporte plus nettement que dans l'histoire établie » → 2005 ; « Un accord de novembre finance massivement l'activité rédu… » → 2008 ; « Le gouvernement crée un quatrième forum consultatif, sans… » → 2012 ; « Macron suspend le projet » → 2019 ; « Après onze mois, un accord partiel augmente certaines cot… » → 2023."
+  ],
+  "evenements": [
+    {
+      "citation": "À l'automne 1995, Jacques Chirac vient d'être élu après avoir fait de la fracture sociale un thème central de sa campagne",
+      "categorie": "evenement_historique",
+      "date_iso": "1995",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 15 novembre, il présente un plan qui touche à la Sécurité sociale, aux retraites et aux régimes spéciaux",
+      "categorie": "evenement_historique",
+      "date_iso": "1995-11-15",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 11 décembre, Alain Juppé reçoit les dirigeants syndicaux et maintient l'essentiel de sa ligne",
+      "categorie": "evenement_historique",
+      "date_iso": "1995-12-11",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La manifestation parisienne du 12 décembre rassemble des salariés de secteurs très différents",
+      "categorie": "evenement_historique",
+      "date_iso": "1995-12-12",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 12 décembre au matin, Nicole Notat obtient du bureau national de la CFDT un mandat inhabituel",
+      "categorie": "evenement_divergence",
+      "date_iso": "1995-12-12",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "À midi, les trois dirigeants paraissent ensemble devant les caméras installées boulevard du Montparnasse",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1995-12-12",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le soir, Alain Juppé accepte des tables rondes sectorielles, mais refuse de les transformer en Convention",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1995-12-12",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 13 décembre, les enseignants, plusieurs centrales d'EDF-GDF et des salariés du privé organisent des arrêts coordonnés de vingt-quatre heures",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1995-12-13",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 18 décembre, le président réunit Alain Juppé, Philippe Séguin et plusieurs ministres à l'Élysée",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1995-12-18",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Chirac choisit néanmoins de le remplacer le soir même",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1995-12-18",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Philippe Séguin accepte le poste avec un gouvernement réduit et un mandat de trente jours",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1995-12-18",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 21 décembre, les transports reprennent partiellement",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1995-12-21",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La Convention se tient au palais du Luxembourg",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1996",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 26 janvier 1996, les délégués signent le Pacte du Luxembourg",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1996-01-26",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le Pacte retire la réforme des régimes spéciaux",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1996-01-26",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le compromis de juin ne crée pas une troisième chambre",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1996-06",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le CNR entre en fonction le 1er septembre 1996",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1996-09-01",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "À l'hiver 1997, Jacques Chirac dissout l'Assemblée nationale en espérant retrouver une majorité claire",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1997",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La gauche plurielle l'emporte de peu",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1997",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Quand Jospin propose de vendre une partie du capital de France Télécom, le Conseil ne parvient pas à conclure",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Il négocie un Pacte de transition sociale",
+      "categorie": "evenement_uchronique",
+      "date_iso": null,
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La France entre dans l'euro en 1999",
+      "categorie": "evenement_historique",
+      "date_iso": "1999",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les billets arrivent en 2002, comme dans l'histoire établie",
+      "categorie": "evenement_historique",
+      "date_iso": "2002",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Chirac est réélu largement au second tour",
+      "categorie": "evenement_historique",
+      "date_iso": "2002",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le non l'emporte plus nettement que dans l'histoire établie",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2005",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Un accord de novembre finance massivement l'activité réduite, la formation et des prêts garantis",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2008",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 2011, les mouvements qui dénoncent les inégalités financières trouvent en France un accueil ambigu",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2011",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "François Hollande est élu en 2012 en promettant une présidence plus calme et une fiscalité plus juste",
+      "categorie": "evenement_historique",
+      "date_iso": "2012",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le gouvernement crée un quatrième forum consultatif, sans droit de vote",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2012",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La réforme du droit du travail de 2016 ne peut emprunter le chemin rapide d'une procédure parlementaire contraignante",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2016",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Les attentats de 2015 bouleversent la hiérarchie des urgences",
+      "categorie": "evenement_historique",
+      "date_iso": "2015",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Emmanuel Macron gagne l'élection de 2017 en promettant de libérer l'économie et de protéger les plus faibles",
+      "categorie": "evenement_historique",
+      "date_iso": "2017",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "À l'automne 2018, les gilets jaunes échappent à toutes les catégories du CNR",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2018",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le projet de système universel de retraites revient devant le Conseil en 2019",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2019",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Macron suspend le projet",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2019",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "L'accord du 2 avril 2020 étend l'activité partielle et conditionne certaines aides au maintien des contrats",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2020-04-02",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 2022, Emmanuel Macron est réélu face à une droite radicale",
+      "categorie": "evenement_historique",
+      "date_iso": "2022",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La reprise de la réforme des retraites en 2023 déclenche de grandes manifestations",
+      "categorie": "evenement_historique",
+      "date_iso": "2023",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Après onze mois, un accord partiel augmente certaines cotisations sur les hauts revenus",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2023",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 1er mai 2026, la place de la République est occupée par trois cortèges",
+      "categorie": "evenement_uchronique",
+      "date_iso": "2026-05-01",
+      "niveau": "noyau"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Jaquette
+
+Image originale produite avec l’outil intégré imagegen, au format PNG 1024 × 1536, enregistrée sous `jaquette.png` dans ce dossier. Représentation imaginée du démonstrateur A-1 ; ce n’est pas une photographie d’archive.
+
+## Prompt de génération
+
+Use case: historical-scene. Jaquette originale d’uchronie, illustration peinte réaliste, portrait 1024 × 1536, sans aucun texte, titre, logo, signature ni inscription. Solent britannique, printemps 1945, essai confidentiel d’un modeste prototype de véhicule à coussin d’air. Au premier plan une coque expérimentale ovale basse en aluminium riveté gris militaire, environ huit mètres, sans grande jupe souple moderne, conduits périphériques rigides, moteur mécanique et ventilateur caréné, petit poste de pilotage ouvert avec deux techniciens en vêtements britanniques des années 1940. La coque flotte à quelques centimètres au-dessus d’une eau très calme avec un souffle visible en fines rides et embruns. Un petit canot de sécurité et sa remorque attendent à proximité. Hangars navals et côte de l’île de Wight dans la brume, lumière froide de l’aube, reflets chauds d’un hangar. Composition intimiste, engin au centre inférieur, vastes nuages au-dessus, textures de sel et métal travaillé, atmosphère d’expérimentation fragile et de persévérance ouvrière. Pas de combat, pas de flotte de débarquement, pas de machine futuriste, pas d’armement, pas de véhicule moderne.

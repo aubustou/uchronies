@@ -1,0 +1,61 @@
+schema_version: 2
+numero: '1570'
+slug: le-gouvernement-du-gouvernement
+titre: Le gouvernement du gouvernement
+resume: >-
+  À sa première réunion de mai 1954, Bilderberg devient secrètement une autorité de coordination des décisions occidentales. Ses engagements confidentiels contraignent peu à peu des gouvernements élus, sous l’apparence d’un forum transatlantique privé.
+date_divergence: 1954-05
+precision_date: mois
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    La rencontre du 29 au 31 mai 1954 crée dans cette branche des engagements clandestins contraignants ; aucune autorité supranationale antérieure n’est supposée.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Du 29 au 31 mai 1954, à l’hôtel De Bilderberg d’Oosterbeek, aux Pays-Bas, des responsables politiques, économiques et intellectuels d’Europe occidentale et d’Amérique du Nord tiennent la première réunion du groupe Bilderberg afin de favoriser le dialogue transatlantique. Dans cette histoire alternative, les organisateurs décident secrètement, dès cette première rencontre, de transformer ces réunions informelles en une autorité internationale clandestine chargée de coordonner les grandes décisions économiques, diplomatiques et stratégiques des démocraties occidentales. Grâce à un système d’engagements confidentiels et de réseaux personnels, le groupe devient progressivement capable d’imposer certaines orientations aux gouvernements nationaux, tandis que ses réunions continuent d’être présentées comme de simples échanges privés.
+notes_conception: >-
+  - Reconstituer les méthodes de décision et de contrôle d’une organisation dépourvue d’autorité juridique officielle.
+
+  - Examiner les relations avec l’OTAN, la construction européenne, les institutions financières et les gouvernements.
+
+  - Explorer les rivalités entre participants, notamment lorsque leurs intérêts nationaux divergent.
+
+  - Déterminer comment les dirigeants élus peuvent contourner ou subir les décisions prises clandestinement.
+
+  - Développer les conséquences de la découverte de cette structure sur la légitimité démocratique.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. La réunion de 1954 est historique ; l’autorité clandestine capable d’imposer des orientations aux gouvernements est ajoutée par la prémisse. Le développement doit établir ses mécanismes de décision, ses moyens de contrainte et les limites de l’obéissance des participants.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - economique
+  - institutionnelle
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment une autorité sans mandat ni droit de sanction peut-elle imposer des orientations à des gouvernements élus ?
+entites:
+  personnages: []
+  personnages_libres: []
+  organisations:
+  - Groupe Bilderberg
+  - OTAN
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Oosterbeek, Pays-Bas
+  latitude: 51.987
+  longitude: 5.846

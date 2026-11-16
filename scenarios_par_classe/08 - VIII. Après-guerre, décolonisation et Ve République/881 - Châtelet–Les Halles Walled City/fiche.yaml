@@ -1,0 +1,91 @@
+schema_version: 2
+numero: "881"
+slug: chatelet-les-halles-walled-city
+titre: Châtelet–Les Halles Walled City
+resume: >-
+  En 1971, toutes les futures grandes lignes régionales sont contraintes de
+  traverser Châtelet–Les Halles. En 2049, onze lignes irriguent une ville
+  souterraine de commerces, de services et de logements dont les trains sont les
+  rues principales.
+date_divergence: "1971"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1971, à Paris, lors du lancement des travaux de la gare souterraine de
+  Châtelet–Les Halles, destinée à faire correspondre les futures lignes A et B
+  du Réseau express régional sous le quartier des anciennes Halles centrales,
+  les autorités françaises décident de transformer le site en point de passage
+  obligatoire des grandes liaisons ferroviaires franciliennes.
+
+  Le projet est modifié pour réserver des espaces à trois lignes supplémentaires,
+  permettant ultérieurement aux RER C et E de desservir la gare et à une nouvelle
+  ligne F de traverser le centre de Paris. Les tunnels, quais et galeries
+  construits pendant plusieurs décennies entraînent une extension considérable
+  de l’infrastructure souterraine. Les espaces commerciaux et techniques
+  intermédiaires se multiplient, tandis que des activités permanentes
+  s’installent progressivement dans les niveaux qui séparent les différents
+  réseaux.
+
+  En 2049, le complexe de Châtelet–Les Halles dessert onze lignes de métro et de
+  RER et forme une gigantesque ville souterraine, surnommée « Châtelet–Les
+  Halles Walled City », constituée de galeries commerciales, d’ateliers, de
+  services collectifs, de circulations et de secteurs résidentiels implantés
+  dans des volumes distincts des installations ferroviaires en exploitation.
+notes_conception: |-
+  ## Onze lignes sous Paris
+
+  Aux cinq lignes de métro et aux RER A, B et D s’ajoutent trois lignes
+  contrefactuelles :
+
+  - le RER C abandonne son seul corridor historique de la rive gauche pour
+    desservir Châtelet ;
+  - le RER E passe par Châtelet plutôt que par Magenta et
+    Haussmann–Saint-Lazare ;
+  - un RER F nord-sud relie les réseaux Saint-Lazare et Montparnasse en
+    détournant vers Châtelet une liaison envisagée dès le schéma directeur de
+    1965.
+
+  Une telle convergence est probablement un mauvais choix pour la résilience du
+  réseau. C’est précisément ce qui rend sa dépendance à la cité intéressante.
+
+  ## Une transformation progressive
+
+  - De 1971 à 1990, un immense complexe de correspondances est construit avec
+    des réserves souterraines.
+  - De 1990 à 2015, les nouvelles lignes arrivent et les commerces, équipements
+    et galeries se multiplient.
+  - De 2015 à 2035, des services ouverts presque en permanence et des espaces
+    logistiques occupent les volumes intermédiaires.
+  - De 2035 à 2049, des logements apparaissent dans les secteurs non
+    ferroviaires et une administration fragmentée se constitue.
+
+  Les quais, tunnels et espaces d’évacuation restent protégés. Les habitations se
+  développent dans des ouvrages séparés et ventilés : les habitants ne vivent
+  pas sur les voies. Chaque jour, une population bien supérieure à celle de la
+  cité la traverse, tandis que la fermeture d’un seul secteur peut perturber
+  toute l’Île-de-France.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: regionale
+  dominantes:
+    - infrastructurelle
+    - economique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire naître une ville non d’un programme de logements, mais de la
+  concentration excessive des transports : les trains deviennent ses rues et sa
+  dépendance systémique protège son autonomie.

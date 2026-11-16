@@ -1,0 +1,12 @@
+schema_version: 1
+slug: john-maynard-keynes
+nom: John Maynard Keynes
+fictif: false
+nom_de_tri: Keynes, John Maynard
+qualite: Économiste britannique et négociateur des accords financiers de l’après-guerre
+naissance: '1883-06-05'
+mort: '1946-04-21'
+alias:
+- Keynes
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/John_Maynard_Keynes

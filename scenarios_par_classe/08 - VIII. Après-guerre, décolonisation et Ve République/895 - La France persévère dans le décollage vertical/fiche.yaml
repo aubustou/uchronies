@@ -1,0 +1,76 @@
+schema_version: 2
+numero: '895'
+slug: la-france-persevere-dans-le-decollage-vertical
+titre: La France persévère dans le décollage vertical
+resume: >-
+  En 1966, la France maintient le programme Mirage III V et finance sa marche
+  vers une présérie opérationnelle. Neuf réacteurs par avion promettent la
+  dispersion nucléaire tout en imposant un lourd soutien au sol.
+date_divergence: '1966'
+precision_date: annee
+lieux_divergence:
+  - nom: Paris, France
+    latitude: 48.86
+    longitude: 2.35
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1966, le gouvernement français décide de poursuivre jusqu’à une présérie
+  opérationnelle le programme Dassault Mirage III V, avion de combat à
+  décollage vertical dont le premier prototype a volé à partir de février
+  1965. Le programme, précédé par le démonstrateur subsonique Balzac V de 1962,
+  avait historiquement été abandonné pour des raisons techniques et
+  financières. La France maintient cette fois son objectif de dispersion des
+  forces aériennes tactiques et finance plusieurs années supplémentaires de
+  développement pour convertir la formule à huit réacteurs de sustentation
+  et un réacteur de propulsion en appareil opérationnel, puis industrialisable.
+notes_conception: |-
+  C’est le cas techniquement le plus délicat de la sélection. Le Balzac V est
+  un démonstrateur sans armement ; il ne devient pas un chasseur de série par
+  simple décision. Le Mirage III V est son successeur volant, mais demande
+  encore une mise au point prolongée. Le vol stationnaire de février 1965
+  ne prouve pas à lui seul la maîtrise des transitions ni du vol supersonique.
+
+  L’arrêt du programme de série en mars 1966 est distinct de la poursuite
+  des essais et de la destruction du second prototype en novembre. Situer
+  le choix de maintenir les crédits avant ces événements ultérieurs ; ne pas
+  annuler automatiquement un accident par le seul maintien d’une commande.
+
+  Expliquer comment charge utile, rayon d’action, consommation et sécurité
+  deviennent compatibles avec une mission précisément limitée. Les réacteurs
+  de sustentation restent une masse emportée en vol horizontal. Accorder du
+  temps aux essais et accepter des performances inférieures aux ambitions.
+
+  Le contexte de guerre froide peut justifier l’investissement sans résoudre
+  ses difficultés. Examiner les moyens au sol, les moteurs de réserve et les
+  crédits retirés aux autres appareils. La dispersion nucléaire promise peut
+  aboutir à une flotte plus petite, coûteuse et dépendante de son soutien.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - militaire
+    - scientifique
+    - economique
+    - infrastructurelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Combien de moyens une force aérienne accepte-t-elle d’immobiliser pour
+    que ses avions puissent échapper à la destruction de leurs pistes ?
+  singularite: >-
+    La France industrialise une formule à neuf réacteurs après une longue
+    mise au point, au risque de déplacer sa vulnérabilité des pistes au soutien.
+  motifs:
+    - prototypes-reveles
+relations:
+  variantes: []
+  scenarios_apparentes: []

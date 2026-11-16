@@ -1,0 +1,13 @@
+schema_version: 1
+slug: andrew-cunningham
+nom: Andrew Cunningham
+fictif: false
+nom_de_tri: Cunningham, Andrew
+qualite: Amiral britannique, commandant de la flotte de Méditerranée en 1940
+naissance: '1883-01-07'
+mort: '1963-06-12'
+alias:
+- Andrew Browne Cunningham
+- Cunningham
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Andrew_Cunningham

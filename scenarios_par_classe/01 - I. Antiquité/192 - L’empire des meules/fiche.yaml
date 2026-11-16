@@ -1,0 +1,60 @@
+schema_version: 2
+numero: '192'
+slug: lempire-des-meules
+titre: L’empire des meules
+resume: >-
+  Vers 25 av. J.-C., Vitruve convainc Auguste de financer un réseau de moulins
+  à eau pour les garnisons et les colonies. La meunerie hydraulique devient
+  une infrastructure impériale : le contrôle des cours d’eau concentre la
+  production de farine et le pouvoir sur le pain.
+date_divergence: '-0025'
+precision_date: annee
+lieux_divergence:
+  - nom: Rome, Empire romain
+    latitude: 41.9
+    longitude: 12.5
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 25 av. J.-C., à Rome, l’architecte et ingénieur Vitruve, qui décrit
+  dans son traité *De architectura* des moulins à eau capables de moudre le
+  grain grâce à un mécanisme d’engrenages, convainc Auguste de financer leur
+  installation systématique pour approvisionner les garnisons et les colonies
+  romaines. Chargé d’organiser ce programme, il forme des équipes de
+  constructeurs et d’entretien, faisant de la meunerie hydraulique une
+  infrastructure de l’expansion impériale.
+notes_conception: >-
+  Vitruve décrit réellement ce mécanisme : la divergence porte sur la
+  décision politique de le diffuser et d’en organiser l’exploitation. Suivre
+  les conséquences concrètes : concentration de la production de farine,
+  contrôle des cours d’eau, métiers spécialisés, dépendance des villes envers
+  quelques installations. En Gaule, les sites propices aux moulins pourraient
+  orienter l’implantation des bourgs et les investissements romains. Éviter la
+  révolution industrielle automatique : une mécanisation précoce peut tout
+  aussi bien renforcer les grands propriétaires et libérer des esclaves pour
+  d’autres travaux. **Qui possède la chute d’eau finit par contrôler le pain.**
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - infrastructurelle
+    - economique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - vitruve
+    - auguste
+relations:
+  variantes: []
+  scenarios_apparentes: []

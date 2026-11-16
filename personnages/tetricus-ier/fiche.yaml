@@ -1,0 +1,11 @@
+schema_version: 1
+slug: tetricus-ier
+nom: Tétricus Ier
+fictif: false
+qualite: Dernier empereur des Gaules, qui abdique devant Aurélien en 274
+alias:
+  - Tétricus
+  - Tetricus Ier
+  - Caius Pius Esuvius Tetricus
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tetricus_Ier

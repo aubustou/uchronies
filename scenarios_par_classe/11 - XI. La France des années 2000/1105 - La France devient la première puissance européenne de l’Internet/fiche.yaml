@@ -13,10 +13,21 @@ premisse_complete: 'Le gouvernement Jospin décide en 2000 de transformer le Min
 
   Des entreprises françaises occupent les positions prises dans notre histoire par Google, Amazon ou Facebook. En contrepartie, l’État acquiert un pouvoir considérable de surveillance et de contrôle des réseaux.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
+revision:
+  categorie: developpement
+  problemes:
+  - "Le texte fait 5 530 mots, contre 8 862 de médiane dans le corpus : il est plus court que 94 % des scénarios développés. Ses onze chapitres énoncent les conséquences plus qu'ils ne les déploient en scènes, en lois et en chiffres."
+  - "Le classement se limite à la classe et à la période ; plausibilité, échelle, dominantes et tonalités manquent."
+  - "La fiche n'a ni lieux_divergence ni entites, alors que le récit se joue dans des ministères et des entreprises identifiables."
+  - "Le scénario n'a ni jaquette ni prompt de jaquette."
+  priorites:
+  - "Épaissir les onze chapitres existants plutôt qu'en ajouter : personnes nommées, décisions datées, montants, résistances et effets imprévus."
+  - "Renseigner le classement complet, le lieu de divergence et les personnages décisifs, en vérifiant si la précision de la date peut passer au mois."
+  - "Produire la jaquette et son prompt."
 classement:
   classe: XI
   periode: La France des années 2000

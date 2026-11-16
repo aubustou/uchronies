@@ -2,7 +2,10 @@ schema_version: 2
 numero: '534'
 slug: njegos-a-de-bons-poumons
 titre: Njegoš a de bons poumons
-resume: Vingt années de règne supplémentaires.
+resume: >-
+  Njegoš survit à la tuberculose en 1851 et gouverne encore en 1871.
+  Il forme Danilo, retient les expéditions et consolide les services du Monténégro,
+  au prix d'une expansion limitée et d'une succession toujours soumise à son autorité.
 date_divergence: '1851'
 precision_date: annee
 source_idee:
@@ -10,12 +13,28 @@ source_idee:
   auteur: moi
 premisse_complete: >-
   Petar II Petrović-Njegoš survit à la tuberculose qui l’emporte en 1851 et dirige le Monténégro pendant une vingtaine d’années supplémentaires.
+  Sa rémission lui permet de gouverner jusqu'au 31 octobre 1871, terme du récit.
+  Danilo reste son héritier et reçoit progressivement des charges civiles,
+  tandis que le vladika conserve les décisions militaires et diplomatiques.
+  Les crises de frontière conduisent à des compromis plus limités que les gains
+  historiques de Grahovac. Les finances, les transports et les recours se
+  régularisent sans abolir les pouvoirs lignagers ni la dépendance extérieure.
+  Une succession temporelle laïque est préparée en 1868, sans être encore éprouvée.
 notes_conception: >-
-  Lui faire achever personnellement la transformation d’une société tribale en État centralisé.
+  La rémission est l'unique hypothèse initiale ; aucun traitement anachronique ne
+  la produit. Le 31 octobre 1851 correspond au décès réel en calendrier grégorien,
+  pas au début certain d'une guérison : conserver la précision annuelle.
+  Consolider les institutions préexistantes sans assimiler centralisation et
+  disparition des communautés lignagères. Les délégations, les dispositions de
+  1856, l'arrangement de Grahovo de 1859, la commission de 1862 et l'acte de 1868
+  sont uchroniques. Les dates des notices de personnes réelles restent celles de
+  leur biographie historique. Aucun gain territorial ni appui français ne découle
+  automatiquement de la survie ; les foyers fictifs en montrent les coûts.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
+  date_revision: '2026-11-02'
 classement:
   classe: V
   periode: Second Empire, Commune et Troisième République
@@ -24,8 +43,52 @@ classement:
   dominantes:
   - politique
   - institutionnelle
+  - sociale
+  - economique
   tonalites:
   - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+  - nom: Cetinje, Monténégro — lieu de la survie du vladika
+    latitude: 42.39
+    longitude: 18.92
+editorial:
+  question_centrale: >-
+    Vingt ans de gouvernement supplémentaires permettent-ils de transmettre
+    un État, ou prolongent-ils sa dépendance envers celui qui le dirige ?
+  singularite: >-
+    La survie du prince-évêque diffère la principauté laïque et les victoires
+    du cours réel. Le récit suit les arbitrages entre héritiers, capitaines,
+    marchés côtiers et maisons paysannes jusqu'au 31 octobre 1871.
+  conflit_structurant: >-
+    Njegoš prépare Danilo à gouverner tout en conservant le dernier mot ;
+    chaque service consolidé heurte des fidélités locales et exige des
+    ressources que les puissances voisines peuvent retenir.
+  motifs:
+    - homme-providentiel
+    - centre-contre-peripherie
+    - idee-devenue-institution
+entites:
+  personnages:
+    - petar-ii-petrovic-njegos
+    - danilo-petrovic-njegos
+    - pero-tomov-petrovic-njegos
+    - mirko-petrovic-njegos
+    - nikola-petrovic-njegos
+    - darinka-kvekic
+    - napoleon-iii
+    - vukadin-radulovic
+    - stana-radulovic
+    - ilija-vucinic
+  personnages_libres:
+    - Omer Pacha Latas
+    - Luka Vukalović
+  organisations:
+    - Sénat du Monténégro et des Brda
+    - Métropole de Cetinje
+    - Diplomatie russe
+    - Diplomatie française
+    - Autorités autrichiennes de la côte dalmate
+    - Administration ottomane d'Herzégovine et de Skadar

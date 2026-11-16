@@ -1,31 +1,33 @@
 schema_version: 2
-numero: "1007108"
+numero: '1007108'
 slug: le-blues-reste-hors-catalogue
 titre: Le blues reste hors catalogue
-resume: En août 1920, Okeh Records refuse de publier Crazy Blues de Mamie Smith. L’industrie du disque tarde à reconnaître le marché des auditeurs noirs, modifiant la diffusion et la conservation du blues et du jazz afro-américains.
-date_divergence: "1920-08"
+resume: En août 1920, Okeh refuse de publier Crazy Blues de Mamie Smith. Black Swan ouvre ensuite
+  le marché, mais le retard des catalogues laisse jusqu’en 1948 des carrières moins documentées et
+  une mémoire française du jazz déformée par les disques disponibles.
+date_divergence: 1920-08
 precision_date: mois
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  En août 1920, à New York, la maison de disques Okeh Records refuse de publier
-  Crazy Blues, enregistré par la chanteuse afro-américaine Mamie Smith avec ses
-  Jazz Hounds, malgré les démarches du compositeur Perry Bradford. L’industrie
-  américaine du disque ne connaît donc pas le succès commercial qui, historiquement,
-  révéla l’importance du marché des enregistrements destinés aux auditeurs noirs.
-  Le développement des catalogues de blues et de jazz afro-américains est retardé,
-  modifiant les conditions de diffusion et de conservation de nombreux musiciens
-  des années 1920.
-notes_conception: >-
-  Le scénario porte sur l’économie de la ségrégation musicale. Distinguer
-  l’histoire des musiques, qui continuent d’exister et de se développer, de
-  l’histoire de leurs enregistrements. Le label afro-américain Black Swan, créé
-  en 1921, offre notamment un mécanisme crédible de rattrapage plutôt qu’une
-  disparition artificielle du blues enregistré.
+premisse_complete: À New York, dans la seconde quinzaine d’août 1920, Okeh refuse le pressage commercial
+  de Crazy Blues après la séance de Mamie Smith, malgré Perry Bradford. Black Swan, fondé par Harry
+  Pace en 1921, démontre avec Ethel Waters la demande des auditeurs noirs. Les grandes maisons rattrapent
+  environ deux saisons de retard, mais récupèrent le marché tandis que Black Swan perd son indépendance.
+  Bessie Smith débute chez Columbia en 1924 dans cette branche ; Mamie Smith retrouve des séances
+  sans retrouver son rôle inaugural. De Baltimore à Lyon et Paris, détaillants et amateurs tentent
+  de documenter les demandes que les ventes ne mesurent pas. Jusqu’au 31 décembre 1948, le rattrapage
+  commercial ne répare ni les séances manquées ni les biais des collections et de la critique françaises
+  ; la prise de Crazy Blues reste introuvable.
+notes_conception: La divergence concerne la publication après une séance maintenue le 10 août 1920,
+  non l’invention du blues ni une interdiction générale des artistes noirs. La seconde quinzaine
+  et les deux saisons de retard sont des hypothèses narratives. Le point cartographique représente
+  Okeh par son studio historique, sans prétendre identifier la pièce où la décision fictive aurait
+  été prise. Les personnages Bell, Vial et Chazalet sont inventés. Les dates biographiques divergentes
+  de Mamie Smith sont explicitées dans sources.md ; le récit retient seulement son année de décès.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -34,11 +36,62 @@ classement:
   plausibilite: historique
   echelle: mondiale
   dominantes:
-    - economique
-    - sociale
-    - culturelle
+  - economique
+  - sociale
+  - culturelle
   tonalites:
-    - ambigue
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Okeh Records, 25 West 45th Street, Manhattan, New York
+  latitude: 40.7562
+  longitude: -73.9807
+editorial:
+  question_centrale: Qui peut raconter une musique lorsque ses archives dépendent des entreprises
+    qui ont hésité à l’enregistrer ?
+  singularite: Un refus de pressage retarde la reconnaissance commerciale sans empêcher la musique
+    vivante ; les carnets de détaillants révèlent ce que les collections de disques ont effacé.
+  conflit_structurant: La rentabilité qui rend les voix accessibles sélectionne aussi celles dont
+    les générations suivantes pourront conserver la trace.
+  motifs:
+  - musique-autrement
+  - gardiens-de-continuite
+entites:
+  personnages:
+  - mamie-smith
+  - perry-bradford
+  - harry-pace
+  - ethel-waters
+  - bessie-smith
+  - charles-delaunay
+  - hugues-panassie
+  - roger-devigne
+  - isaiah-bell
+  - nathan-bell
+  - madeleine-vial
+  - lucien-chazalet-collectionneur
+  personnages_libres:
+  - James Reese Europe
+  - Fletcher Henderson
+  - William Grant Still
+  - Ma Rainey
+  - Ida Cox
+  - Alberta Hunter
+  - Louis Armstrong
+  - King Oliver
+  - Sidney Bechet
+  - Joséphine Baker
+  - Django Reinhardt
+  - Stéphane Grappelli
+  organisations:
+  - Okeh Records
+  - Black Swan Records
+  - Columbia Records
+  - Paramount Records
+  - Chicago Defender
+  - Hot Club de France
+  - Jazz Hot
+  - Swing
+  - Phonothèque nationale

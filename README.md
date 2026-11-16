@@ -14,7 +14,9 @@ Commune et la Troisième République.
 Chaque classe dispose d'abord de sa centaine habituelle (`700` à `799` pour
 la classe VII). En cas de dépassement, le numéro reçoit le préfixe `100` :
 `100700`, `100701`, etc. Cette réserve évite toute collision avec les
-centaines des classes ultérieures.
+centaines des classes ultérieures. Son suffixe peut dépasser deux chiffres :
+`100799`, `1007100`, puis `1007129` restent des numéros de la classe VII,
+comme le vérifie `uchronies-verifier`.
 
 | Classe | Période |
 | --- | --- |
@@ -73,7 +75,7 @@ complet.
 
 Par défaut, les commandes lisent `scenarios_par_classe` dans le dossier courant. Depuis un autre emplacement, indiquez le corpus explicitement, par exemple `uchronies-generer --source C:\chemin\vers\scenarios_par_classe`.
 
-Pour contribuer au générateur, installez aussi les outils de qualité et de test avec `python -m pip install -e ".[dev]"`.
+Pour contribuer au générateur, installez aussi les outils de qualité et de test avec `python -m pip install -e ".[dev]"`. Cette même installation fournit l'atelier d'extraction (`atelier/`), dont les tests se lancent depuis son dossier ; ajoutez l'extra `atelier` pour la lecture des PDF.
 
 Pour empêcher un commit local contenant une fiche invalide ou un numéro déjà
 employé dans une autre classe, activez le hook versionné une fois :
@@ -82,8 +84,11 @@ employé dans une autre classe, activez le hook versionné une fois :
 pre-commit install
 ```
 
-Les hooks lancent ruff (analyse et format) puis `uchronies-verifier` sur
-l’ensemble du corpus. Lancez `pre-commit run --all-files` pour les exécuter
+Les hooks refusent d’abord les noms de fichier et composants de chemin
+incompatibles avec Windows, puis lancent ruff (analyse et format) et
+`uchronies-verifier` sur l’ensemble du corpus. Celui du corpus appelle la
+commande fournie par l’installation de développement ci-dessus : sans elle, le hook échoue en le
+rappelant. Lancez `pre-commit run --all-files` pour les exécuter
 manuellement.
 
 ## Ce que produit le générateur
@@ -161,6 +166,47 @@ Pour proposer plusieurs versions d'un même scénario, conservez le scénario
 principal dans l'un de ces fichiers et ajoutez des fichiers nommés
 `scenario-2.md`, `scenario-3.md`, etc. Le site les affiche dans des onglets,
 dans l'ordre de leur numéro.
+
+### Vignettes dans le récit
+
+Déposez les images finales dans le sous-dossier `vignettes/` du scénario et
+décrivez-les dans `vignettes/vignettes.yaml` :
+
+```yaml
+schema_version: 1
+vignettes:
+  - nom: depart-du-train.png
+    legende: Le 14 juin 1940, un train quitte Toulouse avec des pièces aéronautiques.
+    position: VII. 1940 — Paris tombe, la France continue
+```
+
+`nom` est le nom exact du fichier image, avec son extension `.png`, `.jpg`,
+`.jpeg` ou `.webp`, sans chemin. `legende` est du texte simple, affiché sous
+l'image dans un `figcaption`. L'image porte un attribut `alt=""` pour éviter
+de faire lire cette description deux fois aux lecteurs d'écran.
+`position` reprend exactement le titre d'un chapitre du sommaire, sans les
+dièses Markdown ; l'image apparaît à la fin de ce chapitre, après ses
+sous-parties. Les anciens chapitres en `##` retenus au sommaire restent
+acceptés. Si plusieurs images partagent un chapitre, elles suivent l'ordre du
+manifeste.
+
+Le champ facultatif `scenario` sélectionne un fichier précis, par exemple
+`scenario: scenario-2.md`. Sinon, la vignette illustre le premier récit reconnu :
+le premier fichier présent parmi `scenario.md`, `scenario-complet.md` et
+`developpement.md`, puis, en leur absence, la première variante numérotée.
+Une image ciblant une variante n'apparaît que dans son onglet.
+
+Le contrat est [`schemas/vignettes.schema.json`](schemas/vignettes.schema.json).
+`uchronies-verifier` et le générateur contrôlent sa structure, l'existence des
+images et l'existence d'un chapitre unique dans le récit choisi. Le manifeste
+accepte une ou plusieurs illustrations ; il est facultatif et ne modifie pas
+`fiche.yaml` ni le Markdown du récit. Un simple dossier d'images sans manifeste
+ne publie aucune vignette.
+
+Le générateur conserve les proportions des sources, publie des WebP d'au plus
+1200 pixels de large dans `assets/vignettes/` et réemploie son cache d'images.
+Les anciennes vignettes générées sont retirées quand leurs déclarations
+disparaissent. Seules les sources finales et leur manifeste sont à versionner.
 
 Le rendu Markdown prend en charge les titres (`#` à `###`), les paragraphes,
 les listes commençant par `-` ou `*`, les citations, les séparateurs `---`,
@@ -252,6 +298,16 @@ source de vérité.
 deux premiers prompts avec un agent en ligne de commande, exécute les contrôles
 de la CI, puis commet, pousse la branche et ouvre la merge request GitLab.
 
+Chaque étape éditoriale est commise et poussée dès qu'elle est terminée. La
+première dépose `Rédige le scénario …` sur la branche, la pousse avant même de
+relancer `uchronies-verifier`, et ouvre déjà la merge request derrière le
+préfixe `Draft:` de GitLab. La seconde ajoute `Habille le scénario …` après les
+contrôles complets, et sa poussée remplace titre et description pour sortir la
+MR du brouillon. La rédaction du texte, de loin l'étape la plus longue, n'est
+donc jamais perdue : un quota d'agent épuisé pendant l'habillage, un contrôle en
+échec ou une poussée finale impossible laissent la branche et sa merge request
+de brouillon avec le scénario de l'étape 1.
+
 ```powershell
 uchronies-developper --dry-run
 uchronies-developper
@@ -278,19 +334,52 @@ et les composites restent hors de portée, même désignés.
 | `--agent` | agent à lancer ; `codex` par défaut, `claude` également reconnu |
 | `--modele` | modèle transmis à l'agent |
 | `--sandbox` | bac à sable de Codex ; `workspace-write` par défaut |
-| `--sans-publication` | s'arrête après le commit local, sans push ni merge request |
+| `--sans-publication` | s'arrête aux commits locaux, sans aucun push ni merge request |
 
-La merge request est ouverte par GitLab lui-même : le `git push` final porte
-les push options `merge_request.create`, `merge_request.target`,
+La merge request est ouverte par GitLab lui-même : les deux `git push`
+portent les push options `merge_request.create`, `merge_request.target`,
 `merge_request.title` et `merge_request.description`, et le serveur renvoie
 l'URL de la MR dans ses messages `remote:`. Aucun outil supplémentaire n'est
-donc nécessaire, et une MR déjà ouverte pour la branche n'est pas dupliquée.
+donc nécessaire : une MR déjà ouverte pour la branche n'est pas dupliquée, et
+les options repassées à la seconde poussée mettent à jour son titre et sa
+description. C'est cette mise à jour du titre qui lève le `Draft:` ; si le
+serveur la refusait, la MR resterait en brouillon avec l'habillage, et un clic
+sur « Marquer comme prête » suffirait.
 
-La commande exige `git`, l'agent choisi et un dépôt propre. Codex doit disposer d'un bac à sable
-en écriture, sans quoi l'agent termine sans avoir écrit `scenario.md` ; aucun
-drapeau d'approbation ne l'accompagne, `codex exec` appliquant déjà
-`approval: never`. Lorsqu'une étape échoue, la branche créée est supprimée si
-l'agent n'a rien produit, et conservée sinon pour être inspectée.
+La commande exige `git`, l'agent choisi et un dépôt propre. Codex reçoit
+`codex exec -c approval_policy="never" --sandbox <mode>` : le bac à sable doit
+être ouvert en écriture, sans quoi l'agent termine sans avoir écrit
+`scenario.md`, et aucune approbation ne doit pouvoir être demandée. `codex exec`
+part certes sur `approval: never`, mais un `approvals_reviewer` déclaré dans
+`~/.codex/config.toml` le rebascule en `on-request` : la requête d'outil attend
+alors un avis que personne ne donne sous cron. `-c` l'emporte sur cette
+configuration utilisateur.
+
+`--approve-for-me` ne convient pas : il laisse `approval: on-request` en
+confiant les demandes à une revue automatique, qui peut aussi les refuser, et il
+est incompatible avec `--sandbox`. La combinaison retenue a été vérifiée avec
+`codex-cli 0.162.1` : l'en-tête de session affiche `approval: never` et
+`sandbox: workspace-write`.
+
+Chaque étape est en outre bornée par `--delai-agent`, une heure par défaut :
+au-delà, l'agent est tué et l'étape échoue, plutôt que d'attendre. La mise à
+mort cherche à emporter toute sa descendance, car la CLI d'un agent enchaîne
+plusieurs processus : sous POSIX l'étape a sa propre session et le signal vise
+tout le groupe ; sous Windows, faute de groupe tuable, `taskkill /T` suit
+l'arborescence connue du système. Une interruption au clavier passe par le même
+chemin, puisque le `SIGINT` du terminal n'atteint plus une étape placée dans sa
+propre session. C'est la seule façon qu'une tâche cron signale un agent qui
+n'avance plus, car une attente ne lève aucune erreur. `--delai-agent 0` lève la
+limite pour une exécution surveillée.
+
+L'agent est lancé l'entrée standard fermée. `codex exec` lit celle qu'il hérite
+pour l'ajouter à sa consigne : sous cron elle vaut `/dev/null`, mais depuis une
+unité systemd, un job de CI ou un terminal redirigé, elle peut ne jamais se
+fermer — l'agent resterait alors bloqué avant même d'afficher son en-tête.
+
+Lorsqu'une étape échoue, la branche créée est supprimée si
+l'agent n'a rien produit, et conservée sinon pour être inspectée ; le message
+d'erreur signale alors si elle est déjà poussée sur origin.
 
 Sur une distribution qui durcit les espaces de noms utilisateur — Ubuntu 24.04
 et son `kernel.apparmor_restrict_unprivileged_userns=1` — le bac à sable de
@@ -318,8 +407,10 @@ sont `schema_version`, `numero`, `slug`, `titre`, `resume`, `date_divergence`,
 `precision_date`, `source_idee`, `publication`, `classement` et `relations`.
 La date de divergence accepte une
 année ou une date ISO, par exemple `1789`, `1914-07-31`, `-0052` pour 52 av.
-J.-C. ou `-12000` pour 12 000 av. J.-C.
-J.-C. ; elle alimente la frise et les filtres du site. La source d'idée est
+J.-C. ou `-12000` pour 12 000 av. J.-C. Les années géologiques sont également
+acceptées, par exemple `-66000000` pour une divergence située il y a environ
+66 millions d’années ; `ancrage_temporel.origine` permet d’en préciser le
+caractère approximatif. La date alimente la frise et les filtres du site. La source d'idée est
 structurée ; `premisse_complete`, `notes_conception` et `lieux_divergence` restent facultatifs.
 Chaque classe possède une centaine réservée et les
 numéros sont donc uniques : la première utilise `100` à `199`, la deuxième
@@ -527,15 +618,16 @@ ce tableau est refusé par `uchronies-verifier`.
 | `slug` | oui | minuscules et tirets | Identifiant éditorial, cible des relations. Les URL restent `<classe>-<numero>`. |
 | `titre` | oui | texte | Titre affiché. |
 | `resume` | oui | texte, 400 caractères maximum | Divergence et conséquence principale, en une ou deux phrases. |
-| `date_divergence` | oui | année signée (jusqu’à cinq chiffres), `AAAA-MM`, `AAAA-MM-JJ` | Alimente la frise, les filtres de période et la date affichée. |
+| `date_divergence` | oui | année signée (y compris géologique), `AAAA-MM`, `AAAA-MM-JJ` | Date repère pour la frise et les filtres ; date de divergence par défaut, ou de révélation selon `ancrage_temporel`. |
 | `precision_date` | oui | `annee`, `mois`, `jour` | Doit correspondre à la précision réelle de `date_divergence`. |
+| `ancrage_temporel` | non | bloc | Qualifie la date repère et distingue une révélation de l’origine de la réalité alternative. |
 | `source_idee` | oui | bloc | Origine de l'idée. |
 | `publication` | oui | bloc | Statut et niveau éditorial. |
 | `classement` | oui | bloc | Classe et vocabulaires de filtre. |
 | `relations` | oui | bloc | Liens explicites vers d'autres fiches. |
 | `premisse_complete` | non | texte | Version développée de la prémisse ; à défaut, le site affiche `resume`. |
 | `notes_conception` | non | texte | Directives de développement transmises au prompt de rédaction, sans affichage public. |
-| `lieux_divergence` | non | liste de blocs | Points géographiques portés par la mappemonde. |
+| `lieux_divergence` | non | liste de blocs | Points géographiques portés par la carte de l’accueil. |
 | `editorial` | non | bloc | Couche éditoriale ; obligatoire en `bibliotheque` et en `canon`. |
 | `revision` | non | bloc | Diagnostic d'une fiche à reprendre. |
 | `apport_original` | non | texte | Ce que la fiche ajoute à son inspiration. |
@@ -549,6 +641,7 @@ Toute valeur hors de ces listes fait échouer la validation.
 | Champ | Valeurs admises |
 | --- | --- |
 | `precision_date` | `annee`, `mois`, `jour` |
+| `ancrage_temporel.nature` | `divergence`, `revelation` |
 | `publication.format` | `premisse`, `scenario` |
 | `publication.statut` | `brouillon`, `a_developper`, `a_revoir`, `publie`, `archive` |
 | `publication.niveau_editorial` | `atelier`, `bibliotheque`, `canon` |
@@ -568,6 +661,7 @@ Toute valeur hors de ces listes fait échouer la validation.
 | Bloc | Champs | Notes |
 | --- | --- | --- |
 | `source_idee` | `type` (requis), `auteur`, `oeuvre`, `support`, `element` | `auteur` est requis pour `type: originale` et désigne une personne, jamais le titre d'une œuvre ; `oeuvre` et `support` décrivent une inspiration. |
+| `ancrage_temporel` | `nature`, `origine` (tous deux requis si le bloc existe) | `nature` qualifie `date_divergence` ; `origine` décrit quand ou depuis quand la réalité alternative existe, sans inventer une date cosmologique. Sans ce bloc, la date reste une divergence. |
 | `publication` | `format`, `statut`, `niveau_editorial` (requis), `mise_en_avant`, `date_creation`, `date_revision` | `mise_en_avant` choisit la vedette du canon et la bande voisine. « Dernières publications » suit automatiquement la dernière modification Git de `scenario.md` ; les deux dates servent de repli hors dépôt Git. |
 | `classement` | `classe` (requis), `periode`, `plausibilite`, `echelle`, `dominantes`, `tonalites` | `classe` est le chiffre romain de la classe — sauf `0` pour la Préhistoire ; `periode` est son libellé. |
 | `editorial` | `question_centrale`, `singularite`, `conflit_structurant`, `motifs` | `question_centrale`, `singularite` et `motifs` deviennent requis en `bibliotheque` et en `canon` ; `conflit_structurant` reste facultatif partout. |
@@ -582,6 +676,24 @@ Toute valeur hors de ces listes fait échouer la validation.
 | `entites.lieux_libres` | liste de textes non vides | Lieux cités sans fiche, interdits au-delà d'un scénario. |
 
 ### Règle conditionnelle
+
+Une publication peut révéler un monde qui était déjà différent depuis des
+millénaires ou depuis son origine. Dans ce cas, `date_divergence` reste la date
+repère de la publication, `ancrage_temporel.nature` vaut `revelation`, et
+`ancrage_temporel.origine` décrit l'antériorité de cette réalité. Le site affiche
+« Révélation » et les prompts conservent cette distinction. La frise classe
+alors cette fiche à la date de révélation, sans prétendre dater la naissance
+du monde alternatif. Par exemple :
+
+```yaml
+date_divergence: "1945-03"
+precision_date: mois
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    Une civilisation souterraine intervient depuis des millénaires ;
+    la publication de 1945 ne la crée pas.
+```
 
 Une fiche en `bibliotheque` ou en `canon` doit porter un bloc `editorial`
 comportant au moins `question_centrale`, `singularite` et `motifs`. L'atelier
@@ -637,6 +749,28 @@ revision:
   priorites: ["Donner un état final daté et des tensions encore ouvertes."]
 ```
 
+## Skills d'illustration
+
+Deux skills sont versionnés dans le dépôt et référencés dans `AGENTS.md` :
+
+- [`couvertures-uchronies`](skills/couvertures-uchronies/SKILL.md) crée une seule
+  couverture 16:9 pour un motif structurant, un cycle ou un miroir ;
+- [`illustrations-uchronies`](skills/illustrations-uchronies/SKILL.md) crée trois
+  images 16:9 indépendantes, tirées de trois événements répartis dans le récit
+  complet d'un scénario.
+
+Par exemple : « Utilise le skill couvertures-uchronies pour le motif Victoire
+empoisonnée » ou « Utilise le skill illustrations-uchronies pour le scénario
+1013 ». Le nom, le slug ou le numéro de scénario suffit : les skills lisent
+directement les fiches et les textes locaux, sans réclamer d'URL. Un numéro
+fourni pour une couverture permet de retrouver les parcours et motifs du
+scénario ; si plusieurs conviennent, le skill demande lequel couvrir.
+
+Les skills conservent la direction picturale, l'absence de texte et les règles
+de révision ciblée. Les couvertures s'intègrent aux emplacements décrits
+ci-dessous ; les illustrations de scénario se déclarent dans
+`vignettes/vignettes.yaml` et s'affichent en fin de chapitre.
+
 ## Motifs structurants
 
 Les motifs sont déclarés dans `motifs.yaml` et sont des tags structurants : ils
@@ -674,6 +808,15 @@ Les membres principaux d’un cycle reçoivent des numéros hiérarchiques (`1`,
 à son épisode-parent. Il ne bloque pas la rédaction de la suite principale ; il
 devient développable quand son parent l’est déjà.
 
+Un même scénario peut appartenir à plusieurs cycles ou miroirs. Son numéro, son
+rôle et ses rattachements sont propres à chaque parcours ; sa fiche unique
+affiche toutes ses appartenances. L’interdiction des doublons porte seulement sur
+les membres d’un même parcours. Pour le tirage automatique, un épisode partagé
+doit satisfaire les prérequis de chacun de ses cycles et n’est proposé qu’une fois.
+Quand un prologue ouvre des branches différentes, leurs dates et leurs issues
+propres doivent être explicitées dans les rôles, les troncs communs et les notes
+de conception, sans fusionner leurs chronologies.
+
 ```yaml
 # parcours/fin-de-la-mer-libre/fiche.yaml
 id: fin-de-la-mer-libre
@@ -701,13 +844,17 @@ préserver les anciennes URL `collections/<id>.html`. Sa vignette est découvert
 automatiquement en déposant `couverture.png` dans son dossier : aucune
 déclaration n’est nécessaire dans `fiche.yaml`. Le champ facultatif
 `couverture` reste accepté pour les anciens parcours qui utilisent un autre nom
-de fichier.
+de fichier. Un fichier facultatif `tronc-commun.md` ajoute à la page du parcours
+une chronologie ou un cadre partagé, avant les cartes de ses membres, sans le
+transformer en scénario autonome. Il emploie le même sous-ensemble Markdown que
+les scénarios.
 
 `relations.variantes` est orienté : une variante désigne son scénario canonique,
 sans lien de retour. `relations.scenarios_apparentes` est au contraire réciproque
 et doit être déclaré dans les deux fiches.
 
-La mappemonde de l’accueil place les fiches qui déclarent `lieux_divergence`.
+La carte de l’accueil est une intégration OpenStreetMap (Leaflet) : elle place les
+fiches qui déclarent `lieux_divergence`, et la frise la filtre comme le catalogue.
 Pour connaître celles qui restent à géolocaliser, classe par classe, lancez
 `uchronies-verifier --lieux-manquants` : la liste se calcule depuis le corpus
 plutôt que d’être tenue à la main.

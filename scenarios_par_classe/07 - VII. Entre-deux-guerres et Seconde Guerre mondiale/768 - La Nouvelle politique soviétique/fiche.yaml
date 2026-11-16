@@ -136,13 +136,13 @@ lieux_divergence:
     longitude: 29.7667
 entites:
   personnages:
+    - alexandra-kollontai
+    - leon-trotski
+    - nikolai-boukharine
+    - vladimir-ilitch-lenine
     - joseph-staline
   personnages_libres:
-    - Vladimir Lénine
-    - Alexandra Kollontaï
     - Alexandre Chliapnikov
-    - Léon Trotski
-    - Nikolaï Boukharine
 publication:
   format: premisse
   statut: a_developper

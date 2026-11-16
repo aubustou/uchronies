@@ -8,3 +8,4 @@ __pycache__/
 .worktrees/
 logs/
 tools/jaquettes/banc-essai/
+tools/banc_glm/sorties/

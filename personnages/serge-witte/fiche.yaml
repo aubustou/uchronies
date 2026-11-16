@@ -1,0 +1,13 @@
+schema_version: 1
+slug: serge-witte
+nom: Serge Witte
+fictif: false
+nom_de_tri: Witte, Serge
+qualite: Ministre des Finances puis chef du gouvernement russe
+naissance: '1849'
+mort: '1915'
+alias:
+- Sergueï Witte
+- Witte
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Serge_Witte

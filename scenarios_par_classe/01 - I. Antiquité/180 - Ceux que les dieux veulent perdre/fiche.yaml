@@ -3,45 +3,72 @@ numero: '180'
 slug: ceux-que-les-dieux-veulent-perdre
 titre: Ceux que les dieux veulent perdre
 resume: >-
-  Vers 442 av. J.-C., un cercle athénien imagine que les dieux orientent les
-  décisions humaines et jusqu’aux interprétations de leurs signes. Sophocle en
-  fait le sous-texte d’Antigone, déclenchant une controverse où devins et
-  philosophes cherchent à étudier l’intention divine sans devenir prisonniers
-  de toute coïncidence.
+  Au printemps 442 av. J.-C., à Acharnes, Philinos, Anaxagore, Lampon, Sophocle
+  et trois autres hommes formulent une méthode pour étudier les convergences sans en faire
+  la preuve d’un dessein divin. Transmise durant vingt-cinq siècles, leur
+  « troisième colonne » refaçonne en France le droit, la science et le
+  renseignement, jusqu’à l’audit des algorithmes de 2026.
 date_divergence: '-0442'
 precision_date: annee
 lieux_divergence:
-  - nom: Athènes, Attique
-    latitude: 37.9838
-    longitude: 23.7275
+  - nom: Dème antique d’Acharnes, Attique
+    commune: Acharnes
+    pays: Grèce
+    latitude: 38.0803
+    longitude: 23.7332
+entites:
+  personnages:
+    - philinos-d-acharnes
+    - mnesitheos
+    - anaxagore
+    - lampon
+    - sophocle
+    - pericles
+    - plutarque
+  personnages_libres:
+    - Damonidès
+    - Euthyphron de Phlya
+    - Timarétè
+  organisations:
+    - Cercle de la troisième colonne (groupe fictif)
+    - Bureau des rapprochements (institution fictive)
+    - Chambre de suspension (institution fictive)
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  Vers 442 av. J.-C., à Athènes, un cercle de devins et de philosophes proches
-  de l’enseignement d’Anaxagore entreprend de comparer les oracles de Delphes,
-  les présages et les grandes coïncidences de l’histoire grecque. Il élabore une
-  doctrine selon laquelle les dieux ne se contentent pas de connaître l’avenir :
-  ils orientent secrètement les décisions humaines afin de produire certains
-  événements, puis influencent les perceptions de ceux qui tentent de découvrir
-  ce mécanisme.
+  Au printemps 442 av. J.-C., dans le dème d’Acharnes, Philinos réunit Anaxagore,
+  le devin Lampon, Sophocle et trois autres hommes autour d’un crâne de bélier
+  à corne unique. À l’explication anatomique et au présage politique, ils ajoutent
+  une troisième question : par quelles rencontres l’animal, ses interprètes et
+  Périclès ont-ils été réunis dans un même récit ? Mnésithéos consigne cette
+  « troisième colonne » avec des règles qui séparent l’enquête sur les
+  convergences de l’affirmation d’un dessein divin. La mise en scène d’*Antigone*
+  rend pourtant publique une hypothèse que le groupe voulait contenir.
 
-  Une anecdote qui circule autour de Périclès nourrit la discussion : une tête
-  de bélier à corne unique a reçu de Lampon une interprétation politique, tandis
-  qu’Anaxagore en donne une explication anatomique. Les chercheurs ajoutent une
-  troisième question aux deux premières : pourquoi l’anomalie, le devin, le
-  philosophe et l’homme d’État se trouvent-ils réunis dans une scène assez
-  frappante pour être conservée ? L’hypothèse d’une convergence organisée reste
-  distincte de la simple constatation que l’histoire fabrique des récits.
+  La discipline survit sans devenir une école unique. Les guerres, les oracles et
+  la peste d’Athènes éprouvent ses premiers registres ; le scepticisme
+  hellénistique, Cicéron et Plutarque la transmettent à Rome. Le christianisme
+  l’absorbe dans les débats sur la Providence, la liberté et les futurs
+  contingents. Des copistes, juristes et universitaires médiévaux conservent ainsi
+  une méthode fragmentaire dont Nicole Oresme fait un instrument de critique des
+  effets rares et des prédictions rétrospectives.
 
-  Informé de la doctrine, Sophocle donne aux vers du chœur de son Antigone une
-  signification nouvelle : les dieux peuvent conduire à la folie et à la ruine
-  ceux qui cherchent à percer leur système de contrôle. La représentation
-  déclenche une controverse sur la liberté humaine, la divination et les dangers
-  de la connaissance des intentions divines. Elle ouvre aussi la voie à une
-  discipline intellectuelle paradoxale : étudier l’hypothèse d’un ordre caché
-  tout en refusant de laisser chaque coïncidence, chaque absence de preuve et
-  chaque doute en devenir une confirmation.
+  En France, l’imprimerie, les guerres de Religion, Port-Royal, la police royale,
+  la Révolution et l’affaire Dreyfus transforment progressivement cette prudence
+  intellectuelle en procédures. Les institutions exigent des prédictions datées,
+  des cas de comparaison, la conservation des absences et une condition annoncée
+  d’abandon. Ces protections limitent les dossiers qui savent toujours gagner,
+  mais ralentissent l’action, produisent une bureaucratie du doute et peuvent à
+  leur tour enfermer un individu dans un réseau de rapprochements.
+
+  Au 27 octobre 2026, la troisième question structure en France des pans du droit,
+  de la recherche, du renseignement et du contrôle des algorithmes. Elle n’a
+  jamais prouvé que les dieux, une Providence ou un système caché orientent
+  l’Histoire. Elle a seulement obligé la société à rendre réfutables les récits
+  par lesquels elle attribue une intention aux convergences — sans supprimer ni
+  la paranoïa, ni le besoin politique d’agir avant que toutes les preuves soient
+  réunies.
 notes_conception: |-
   ## Divergence intellectuelle
 
@@ -106,8 +133,8 @@ notes_conception: |-
   sélection narrative et de la psychologie humaine. Le vertige provient de la
   coexistence des interprétations, non de la découverte d’une puissance cachée.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -116,19 +143,33 @@ classement:
   plausibilite: speculative
   echelle: europeenne
   dominantes:
-    - culturelle
-    - religieuse
+    - institutionnelle
     - scientifique
+    - religieuse
   tonalites:
     - ambigue
     - tragique
 editorial:
+  question_centrale: >-
+    Comment enquêter sur les convergences sans transformer chaque objection,
+    chaque silence et chaque échec en preuve d’un dessein caché ?
+  singularite: >-
+    Une règle athénienne conçue pour contenir une hypothèse divine traverse
+    vingt-cinq siècles et devient une technologie française de preuve, de droit
+    et de gouvernement du doute.
+  conflit_structurant: >-
+    Rendre les hypothèses réfutables protège contre les récits qui savent toujours
+    gagner, mais ralentit l’action et donne aux croyants un nouvel indice à
+    interpréter : l’existence même des procédures de contrôle.
   motifs:
+    - idee-devenue-institution
+    - gardiens-de-continuite
     - connaissance-interdite-par-retroaction
 relations:
   variantes: []
   scenarios_apparentes: []
 apport_original: >-
-  Une théorie grecque de l’intention divine devient surtout une théorie de ses
-  propres pièges : elle oblige à distinguer une structure cachée de la tendance
-  humaine à donner une finalité aux événements qui convergent dans un récit.
+  Faire d’une hypothèse grecque sur l’intention divine l’origine alternative
+  d’une tradition française de réfutabilité : une méthode qui combat les récits
+  auto-confirmants tout en produisant ses propres institutions, lenteurs et
+  angles morts.

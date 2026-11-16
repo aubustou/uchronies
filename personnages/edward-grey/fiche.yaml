@@ -1,0 +1,13 @@
+schema_version: 1
+slug: edward-grey
+nom: Edward Grey
+fictif: false
+nom_de_tri: Grey, Edward
+qualite: Secrétaire britannique aux Affaires étrangères de 1905 à 1916
+naissance: '1862'
+mort: '1933'
+alias:
+- Sir Edward Grey
+- Grey de Fallodon
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Edward_Grey

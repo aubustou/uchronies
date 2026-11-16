@@ -1,0 +1,60 @@
+schema_version: 2
+numero: "1129"
+slug: john-oneill-persona-grata
+titre: John O'Neill — Persona grata
+resume: >-
+  En janvier 2001, l’ambassadrice Barbara Bodine autorise John O’Neill à revenir
+  au Yémen poursuivre l’enquête sur l’USS Cole. Le FBI conserve sur place un
+  enquêteur capable de relier plusieurs fragments du réseau d’Al-Qaïda.
+date_divergence: "2001-01"
+precision_date: mois
+lieux_divergence:
+  - nom: "Sanaa, Yémen"
+    latitude: 15.3694
+    longitude: 44.1910
+  - nom: "Aden, Yémen"
+    latitude: 12.7855
+    longitude: 45.0187
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En janvier 2001, Barbara Bodine, ambassadrice des États-Unis au Yémen, autorise
+  finalement John O’Neill, responsable de l’enquête du FBI sur l’attentat du
+  12 octobre 2000 contre le destroyer américain USS Cole dans le port d’Aden, à
+  revenir dans le pays. Au lieu de perdre l’accès à ses interlocuteurs yéménites à
+  cause d’un conflit diplomatique, O’Neill poursuit personnellement les
+  investigations sur les réseaux d’Al-Qaïda, alors que plusieurs membres de
+  l’organisation préparent des attentats aux États-Unis.
+notes_conception: |-
+  Explorer les rapports entre le FBI, la CIA, le département d’État et les
+  services yéménites. Une meilleure coopération peut faire remonter l’enquête vers
+  les participants à la réunion d’Al-Qaïda tenue en Malaisie en janvier 2000, dont
+  certains sont impliqués dans le complot du 11 septembre.
+
+  Ne pas décréter qu’O’Neill empêche les attentats. Il peut obtenir des indices
+  qui ne sont pas exploités à temps, provoquer une nouvelle crise diplomatique ou
+  perdre une partie de la coopération locale. Garder ouvertes les issues :
+  attentats empêchés, partiellement déjoués, déplacés ou maintenus malgré de
+  nouvelles alertes. Le véritable enjeu est l’effet mondial d’une décision
+  administrative prise dans une ambassade.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: La France des années 2000
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - institutionnelle
+    - militaire
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

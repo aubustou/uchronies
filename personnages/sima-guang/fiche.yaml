@@ -1,0 +1,9 @@
+schema_version: 1
+slug: sima-guang
+nom: Sima Guang
+fictif: false
+qualite: Historien et ministre Song, adversaire des Nouvelles Politiques
+naissance: '1019'
+mort: '1086'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sima_Guang

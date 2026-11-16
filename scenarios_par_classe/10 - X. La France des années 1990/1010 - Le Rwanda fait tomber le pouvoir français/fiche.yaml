@@ -2,35 +2,90 @@ schema_version: 2
 numero: '1010'
 slug: le-rwanda-fait-tomber-le-pouvoir-francais
 titre: Le Rwanda fait tomber le pouvoir français
-resume: Des documents et témoignages révèlent publiquement l’étendue des relations entre Paris et le régime rwandais avant le génocide. Une commission parlementaire met en cause l’Élysée, l’état-major et plusieurs ministres.
-date_divergence: '1994'
+resume: Le 12 septembre 1994, un ancien coopérant militaire livre ses archives à la presse. L’enquête
+  précipite la démission de Mitterrand et impose un contrôle parlementaire des interventions françaises,
+  sans effacer les dépendances africaines.
+date_divergence: '1994-09-12'
 entites:
   personnages:
   - francois-mitterrand
   - paul-kagame
   - juvenal-habyarimana
-precision_date: annee
+  - jacques-kerbrat
+  - edouard-balladur
+  - philippe-seguin
+  - jacques-chirac
+  - alain-juppe
+  - francois-leotard
+  - jean-varret
+  - jacques-lanxade
+  - lionel-jospin
+  personnages_libres:
+  - Béatrice, institutrice de Butare
+  organisations:
+  - Assemblée nationale
+  - Élysée
+  - Front patriotique rwandais
+  - Cour de justice de la République
+  - Délégation parlementaire aux engagements extérieurs (fictive)
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Dès 1994 ou 1995, des documents et témoignages démontrent publiquement l’étendue des relations entre Paris et le régime rwandais avant le génocide.
+premisse_complete: 'À Paris, le 12 septembre 1994, Jacques Kerbrat, ancien officier de coopération fictif,
+  remet à deux rédactions des copies permettant de vérifier la circulation des alertes sur le Rwanda.
+  Leur publication entraîne une commission d’enquête dès novembre, puis les départs de Léotard et Juppé
+  et la démission de Mitterrand, effective le 1er mars 1995. Chirac est élu lors d’une présidentielle
+  anticipée et nomme Séguin à Matignon.
 
 
-  Une commission parlementaire particulièrement offensive met directement en cause l’Élysée, l’état-major et plusieurs ministres.
+  La révision constitutionnelle de décembre 1995 et ses lois d’application imposent l’information du Parlement
+  sous quarante-huit heures et son autorisation au-delà de quinze jours d’engagement extérieur. Archives,
+  accords de défense et instructions militaires deviennent plus traçables. Les procès sanctionnent des
+  dissimulations individualisées sans établir une culpabilité pénale globale dans le génocide.
 
 
-  Le scandale devient l’équivalent français du Watergate : démissions, procès, rupture entre pouvoir civil et armée, réforme complète de la politique africaine.
-
-
-  La France abandonne la logique du « pré carré » et place ses interventions africaines sous contrôle parlementaire. La Françafrique peut commencer à s’effondrer quinze ans plus tôt.'
+  Éprouvée au Zaïre puis en Côte d’Ivoire, la réforme retire aux réseaux de la Françafrique leur garantie
+  militaire discrétionnaire. Au 7 avril 2005, les influences privées, les dépendances économiques et les
+  conflits de mémoire subsistent ; les victimes rwandaises contestent toujours leur effacement derrière
+  le scandale français.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: X
   periode: La France des années 1990
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - institutionnelle
+  - militaire
+  tonalites:
+  - ambigue
+  - tragique
 relations:
   variantes: []
   scenarios_apparentes: []
+notes_conception: 'La remise des copies le 12 septembre 1994 est fictive et constitue la bifurcation initiale.
+  Paris est le seul lieu précisé : aucune adresse de rédaction n’est donnée. Les responsabilités politiques,
+  les dissimulations et les qualifications pénales demeurent distinctes. Jacques Kerbrat n’est pas présenté
+  comme le décalque d’une personne réelle.'
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8567
+  longitude: 2.3519
+editorial:
+  question_centrale: Que peut changer la mise en public des archives quand les responsabilités politiques
+    dépassent ce que la justice peut juger ?
+  singularite: Une fuite limitée et vérifiable fait tomber la présidence sans changer de régime, puis
+    transforme le scandale en moyens durables de contrôle dont le Zaïre et la Côte d’Ivoire révèlent les
+    limites.
+  conflit_structurant: La traçabilité démocratique des décisions affronte le secret, les fidélités militaires
+    et les garanties personnelles des réseaux africains, tandis que les rescapés refusent un dénouement
+    uniquement français.
+  motifs:
+  - idee-devenue-institution
+  - ordre-et-liberte-liberte-et-ordre

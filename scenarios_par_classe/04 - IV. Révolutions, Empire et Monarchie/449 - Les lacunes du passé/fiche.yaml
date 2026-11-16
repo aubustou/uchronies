@@ -80,6 +80,9 @@ classement:
 entites:
   personnages:
     - victor-hugo
+editorial:
+  motifs:
+    - litterature-autrement
 relations:
   variantes: []
   scenarios_apparentes: []

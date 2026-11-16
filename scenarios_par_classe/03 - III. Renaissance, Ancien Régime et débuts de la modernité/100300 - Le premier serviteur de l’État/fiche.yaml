@@ -1,0 +1,50 @@
+schema_version: 2
+numero: "100300"
+slug: le-premier-serviteur-de-l-etat
+titre: Le premier serviteur de l’État
+resume: >-
+  Travailleur, cultivé, réformateur et militairement audacieux comme Frédéric II,
+  Louis XVI rationalise l’État au nom des Lumières sans accepter de partager le
+  pouvoir.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, Louis XVI devient roi de France avec le tempérament travailleur,
+  autoritaire, cultivé, militairement audacieux et réformateur de Frédéric II de
+  Prusse. Face aux difficultés financières de la monarchie, il considère le roi
+  comme le premier serviteur de l’État et entreprend personnellement de
+  rationaliser la fiscalité, la justice, l’administration et les forces armées,
+  tout en préservant l’autorité absolue de la couronne.
+notes_conception: |-
+  Frédéric II protège les arts et les philosophes, mais conquiert la Silésie et
+  maintient les structures aristocratiques de la Prusse. Le roi peut donc adopter
+  des réformes éclairées sans ouvrir la décision politique à leurs inspirateurs.
+
+  Une France plus efficace, puissante et juridiquement moins arbitraire peut être
+  aussi plus absolutiste. Elle peut désamorcer la Révolution ou donner à une
+  société plus instruite et mieux administrée les moyens de contester plus
+  fortement le despotisme.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - institutionnelle
+    - militaire
+    - politique
+    - economique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

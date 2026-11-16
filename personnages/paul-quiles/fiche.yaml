@@ -1,0 +1,12 @@
+schema_version: 1
+slug: paul-quiles
+nom: Paul Quilès
+fictif: false
+nom_de_tri: Quilès, Paul
+qualite: Haut fonctionnaire et homme politique français
+naissance: '1942-01-27'
+mort: '2021-09-24'
+credit_portrait: Webgardener, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.fr), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paul_Quil%C3%A8s.jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Paul_Quil%C3%A8s
+  wikidata: Q3372063

@@ -1,0 +1,62 @@
+schema_version: 2
+numero: "378"
+slug: le-saint-laurent-est-un-fleuve-d-or
+titre: Le Saint-Laurent est un fleuve d’or
+resume: >-
+  En 1534, Jacques Cartier découvre autour du golfe du Saint-Laurent de vastes
+  dépôts aurifères qui déclenchent une colonisation française massive et font de
+  la Nouvelle-France la principale source de métaux précieux du royaume.
+date_divergence: "1534"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1534, lors de son premier voyage vers les côtes nord-américaines pour le
+  compte de François Ier, Jacques Cartier découvre dans la région du golfe du
+  Saint-Laurent de vastes dépôts aurifères exceptionnellement riches et faciles
+  à exploiter. Contrairement à l’histoire réelle, où ses expéditions ne rapportent
+  pas les métaux précieux espérés, cette découverte provoque une ruée vers l’or
+  française dès les années 1530. La monarchie organise rapidement une
+  exploitation coloniale de grande ampleur, se réserve une part importante de la
+  production et transforme les territoires de la Nouvelle-France en principale
+  source de métaux précieux de son Trésor.
+notes_conception: |-
+  À l’argent américain de l’Espagne répond désormais l’or canadien de la France.
+  Le royaume peut financer des établissements permanents beaucoup plus tôt, mais
+  il doit affronter les distances, le climat, l’hostilité des autres puissances
+  européennes et, surtout, négocier ou imposer l’accès aux territoires des
+  nations autochtones.
+
+  La richesse minière ne doit pas transformer automatiquement toute l’Amérique
+  du Nord en colonie française. Elle concentre colons, soldats et capitaux autour
+  des zones d’extraction, accroît la violence foncière et rend les alliances
+  autochtones encore plus décisives. Une rivalité franco-espagnole pour le
+  contrôle monétaire du monde peut précéder la rivalité coloniale
+  franco-britannique.
+
+  Examiner enfin si la Nouvelle-France devient le territoire économiquement
+  dominant de l’espace français, et si son poids fiscal et démographique finit
+  par déplacer le centre politique de l’ensemble impérial.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - economique
+    - politique
+    - militaire
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Donner à la colonisation française une rente minière précoce qui déplace vers
+  le Saint-Laurent la rivalité mondiale des métaux précieux.

@@ -1,0 +1,1 @@
+Personnage original du scénario « La Martinique ne se rend pas ». Né avant la victoire de 1794, fils de Joseph et Rosalie, Pierre devient teneur de livres puis commissionnaire à Saint-Pierre. Son parcours mesure les possibilités inégalement distribuées de l’émancipation.

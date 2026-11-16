@@ -1,0 +1,408 @@
+{
+  "document": "scenarios_par_classe/06 - VI. La route vers la Grande Guerre/602 - Humanité unie/scenario.md",
+  "exhaustive": false,
+  "relu": false,
+  "note": "BROUILLON NON RELU. Écrit le 9 novembre 2026 par Claude, sur le texte seul, sans voir aucune extraction de l'atelier, selon les règles de `179-varron.reference.json` ; il n'a pas la valeur d'une référence corrigée à la main tant que François ne l'a pas relu, et il reste hors du dossier que lit `atelier banc --references`. Il ne relève que le noyau (`exhaustive: false`) : événements réels datés, point de divergence, jalons nommés de la branche. Au plus un événement par phrase. Une date que le paragraphe ne donne qu'en partie (« Le 30 novembre ») est complétée par l'année que fixe sans ambiguïté le paragraphe précédent ou le titre, comme `335-henri-iv.reference.json` le fait pour le 17 novembre 1600. Les points douteux sont dans `a_relire`.",
+  "a_relire": [
+    "Document long (112 000 caractères) et très daté : 65 attendus de noyau, davantage que les autres brouillons, et le plus exposé à un oubli. La relecture du noyau manquant y compte plus qu’ailleurs.",
+    "La divergence est la phrase « Villain tire à l’instant où Jaurès… se penche » (section I) ; le prologue l’énonce déjà (« Ce récit part d’un seul changement : au moment où Villain tire… »). Les deux passages décrivent le même fait : un extrait qui cite le prologue ne sera pas crédité.",
+    "Le texte écrit deux fois la même démission de De Gaulle et sa dénonciation depuis Bayeux (§ « Le référendum et le général ») : aucune des deux n’est retenue, faute de jalon de la branche ; un relecteur peut en vouloir une.",
+    "Faits réels repris tels quels, classés `evenement_historique` : Tours ouvert le 25 décembre 1920, l’acquittement de Villain, Munich, le pacte germano-soviétique, le Vél d’Hiv, Sétif, Blum-Byrnes. Le 4 août 1914 est uchronique, parce que Jaurès vote : la phrase citée est celle du vote du groupe, à confronter à la suivante (« Jaurès vote avec ses camarades »).",
+    "« Il ne les attendra pas » (la Cagoule interceptée, 9 juin 1937) est daté 1937-06 : la veille du 9 juin, donc le 8, n’est pas écrit.",
+    "« Le congrès fondateur… du 14 au 18 juillet 1946 » est daté du premier jour.",
+    "Le scénario portait cinq coquilles, corrigées par !370 : « réécuit », « raflle », « governmental », « places aux Refugees », « tondesurs ». La citation du Vél d’Hiv s’arrête avant « rafle » pour se retrouver dans le texte avant comme après la correction ; le relecteur peut la rallonger une fois !370 fusionnée.",
+    "Relevé automatique, exhaustif : dates dont l’année n’est pas écrite dans le paragraphe de leur citation, et que j’ai donc complétées par le contexte (paragraphe précédent ou titre) — « Le Bureau socialiste international, réuni à Bruxelles les… » → 1914-07 ; « Le 31 juillet au matin, il obtient de Viviani, pour le gr… » → 1914-07-31 ; « Villain tire à l'instant où Jaurès, la photographie de la… » → 1914-07-31 ; « Villain, renversé et maîtrisé par les convives et les pas… » → 1914-07-31 ; « Le 1er août, les affiches de mobilisation recouvrent les… » → 1914-08-01 ; « Le 4 août, le groupe socialiste vote les crédits de guerr… » → 1914-08-04 ; « quarante-deux condamnations à mort sont commuées après qu… » → 1917 ; « Jaurès, soixante et un ans, prend la tribune le 29 décembre » → 1920-12-29 ; « Nguyễn Ái Quốc vote la motion Jaurès » → 1920-12 ; « Le 12 février, la contre-manifestation emplit les grands… » → 1934-02-12 ; « Jaurès a confié ce ministère à Esther Zeldin » → 1936 ; « Il ne les attendra pas » → 1937-06 ; « Ses funérailles, le 4 août, rassemblent ce que la France… » → 1938-08-04 ; « le 26, le gouvernement Daladier dissout les organisations… » → 1939-09-26 ; « Avant de quitter Paris, la direction clandestine, réunie… » → 1940-07-19."
+  ],
+  "evenements": [
+    {
+      "citation": "fondateur de L'Humanité en 1904",
+      "categorie": "evenement_historique",
+      "date_iso": "1904",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le Bureau socialiste international, réuni à Bruxelles les 29 et 30 juillet à la demande des Français, a convoqué pour le 9 août à Paris un congrès de l'Internationale",
+      "categorie": "evenement_historique",
+      "date_iso": "1914-07",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 31 juillet au matin, il obtient de Viviani, pour le groupe socialiste, un dernier entretien",
+      "categorie": "evenement_historique",
+      "date_iso": "1914-07-31",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Villain tire à l'instant où Jaurès, la photographie de la petite fille à la main, se penche vers Landrieu pour la lui rendre",
+      "categorie": "evenement_divergence",
+      "date_iso": "1914-07-31",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Villain, renversé et maîtrisé par les convives et les passants, est livré à la police en larmes",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1914-07-31",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 1er août, les affiches de mobilisation recouvrent les murs",
+      "categorie": "evenement_historique",
+      "date_iso": "1914-08-01",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 4 août, le groupe socialiste vote les crédits de guerre à l'unanimité",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1914-08-04",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "On propose à Jaurès un ministère — l'Instruction publique, puis un grand portefeuille économique en cas de besoin",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1914-08",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Dès novembre 1914, Jaurès réunit dans une « commission des libertés publiques » les députés que la guerre inquiète",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1914-11",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "elle y est dès février 1915, portée par cent quarante signatures",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1915-02",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En septembre 1915, la conférence de Zimmerwald réunit les socialistes qui refusent la guerre",
+      "categorie": "evenement_historique",
+      "date_iso": "1915-09",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "quarante-deux condamnations à mort sont commuées après que leurs dossiers, publiés dans L'Humanité, se sont révélés montés sur des témoignages de seconde main",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1917",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En novembre 1917, Clemenceau prend le pouvoir",
+      "categorie": "evenement_historique",
+      "date_iso": "1917-11",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Il se contente de faire suspendre L'Humanité six semaines au printemps 1918",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1918",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "armistice le 11 novembre 1918",
+      "categorie": "evenement_historique",
+      "date_iso": "1918-11-11",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le procès de Raoul Villain s'ouvre à Paris début mars 1919",
+      "categorie": "evenement_historique",
+      "date_iso": "1919-03",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 29 mars 1919, le jury acquitte Villain",
+      "categorie": "evenement_historique",
+      "date_iso": "1919-03-29",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le soir même du verdict, Jaurès paraît à la tribune d'un meeting de la Grange-aux-Belles",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1919-03-29",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le Bloc national l'emporte, la chambre est bleu horizon",
+      "categorie": "evenement_historique",
+      "date_iso": "1919-11",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le XVIIIe congrès national de la SFIO s'ouvre à Tours le 25 décembre 1920",
+      "categorie": "evenement_historique",
+      "date_iso": "1920-12-25",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Jaurès, soixante et un ans, prend la tribune le 29 décembre",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1920-12-29",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Au soir du 30 décembre 1920, trois secrétariats quittent Tours",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1920-12-30",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Nguyễn Ái Quốc vote la motion Jaurès",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1920-12",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Au plan international, la Fédération adhère dès 1921 à l'Union des partis socialistes de Vienne",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1921",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1923, Marcel Cachin, qui a refusé Tours et gardé la SFIO, repart en mission à Moscou",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1923",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En juillet 1924, Boris Souvarine, l'un des fondateurs de la SFIC, représentant du parti français auprès de l'exécutif du Komintern, est exclu du parti communiste à Moscou par Zinoviev",
+      "categorie": "evenement_historique",
+      "date_iso": "1924-07",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En 1924, la fédération de la Seine achète à Ivry, dans la banlieue rouge, un ancien entrepôt de vins bordé de voies ferrées",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1924",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le discours de Jaurès à la Chambre, le 7 août 1925, est son dernier grand déploiement parlementaire",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1925-08-07",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "la guerre du Rif se termine comme dans notre histoire",
+      "categorie": "evenement_historique",
+      "date_iso": "1925",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En mars 1926, l'Étoile nord-africaine est fondée à Paris",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1926-03",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 6 février 1934, les ligues convergent vers la place de la Concorde",
+      "categorie": "evenement_historique",
+      "date_iso": "1934-02-06",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 12 février, la contre-manifestation emplit les grands boulevards",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1934-02-12",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "En mars 1934, des intellectuels fondent le Comité de vigilance des intellectuels antifascistes",
+      "categorie": "evenement_historique",
+      "date_iso": "1934-03",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le président Lebrun appelle Jaurès à la présidence du Conseil",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1936-05",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Jaurès a confié ce ministère à Esther Zeldin",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1936",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La négociation de Matignon, dans la nuit du 7 au 8 juin 1936",
+      "categorie": "evenement_historique",
+      "date_iso": "1936-06-07",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "La loi du 31 juillet 1936 — la « loi Zeldin », la première loi de la République à porter le nom d'une ouvrière — institue dans les établissements de plus de cent salariés des conseils élus",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1936-07-31",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 17 juillet 1936, l'armée d'Afrique se soulève contre la République espagnole",
+      "categorie": "evenement_historique",
+      "date_iso": "1936-07-17",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "trois ministres fédéraux démissionnent en août 1936",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1936-08",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Il ne les attendra pas",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1937-06",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Jaurès quitte la présidence du Conseil en janvier 1938, épuisé",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1938-01",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Il meurt dans la nuit du 31 juillet 1938, à son bureau, vingt-quatre ans jour pour jour après les deux coups de feu",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1938-07-31",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Ses funérailles, le 4 août, rassemblent ce que la France compte de gauche",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1938-08-04",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Daladier, Chamberlain, Mussolini et Hitler s'entendent à Munich les 29 et 30 septembre 1938",
+      "categorie": "evenement_historique",
+      "date_iso": "1938-09",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 30 novembre 1938, la CGT tente la grève générale contre les décrets-lois qui démantèlent les quarante heures",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1938-11-30",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 23 août 1939, le pacte germano-soviétique tombe sur les socialismes européens comme une maison qui s'effondre",
+      "categorie": "evenement_historique",
+      "date_iso": "1939-08-23",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "le 26, le gouvernement Daladier dissout les organisations qui obéissent à une puissance étrangère en guerre contre la France",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1939-09-26",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Dans les deux mondes, le 10 juillet 1940 enterre la République",
+      "categorie": "evenement_historique",
+      "date_iso": "1940-07-10",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Avant de quitter Paris, la direction clandestine, réunie le 19 juillet dans l'arrière-boutique d'une coopérative de consommation du 11e arrondissement, prend trois décisions",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1940-07-19",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 3 mars 1942, deux cent trente-cinq bombardiers de la Royal Air Force détruisent les usines Renault et une partie de Boulogne-Billancourt",
+      "categorie": "evenement_historique",
+      "date_iso": "1942-03-03",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 16 juillet 1942, la police française",
+      "categorie": "evenement_historique",
+      "date_iso": "1942-07-16",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Elle, internée à Drancy, est déportée à Auschwitz par le convoi du 31 juillet 1942",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1942-07-31",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 6 juin 1944, les armées alliées débarquent en Normandie",
+      "categorie": "evenement_historique",
+      "date_iso": "1944-06-06",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 26 août, de Gaulle descend les Champs-Élysées",
+      "categorie": "evenement_historique",
+      "date_iso": "1944-08-26",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "dont le compromis, l'accord de septembre 1944, tient en une phrase",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1944-09",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Renault est confiée en janvier 1945 à une direction où les conseils d'atelier de 1936",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1945-01",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Sétif, le 8 mai 1945 : la fête de la victoire tourne à l'émeute en Algérie, comme dans notre histoire",
+      "categorie": "evenement_historique",
+      "date_iso": "1945-05-08",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Ici, le gouvernement, où Lamine Guèye est ministre de la France d'outre-mer, fait donner la justice, non l'aviation",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1945-05",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "l'assemblée élue le 21 octobre compte la Fédération comme premier groupe",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1945-10-21",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "est rejeté par référendum le 5 mai",
+      "categorie": "evenement_historique",
+      "date_iso": "1946-05-05",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "le 28 mai 1946, il signe avec James Byrnes les accords qui effacent la dette française",
+      "categorie": "evenement_historique",
+      "date_iso": "1946-05-28",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Marceau Pivert a succédé à Blum à la tête du gouvernement provisoire en juin 1946",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1946-06",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le congrès fondateur d'Humanité unie se tient à Paris du 14 au 18 juillet 1946",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1946-07-14",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le référendum du 13 octobre 1946 adopte le texte par une majorité étroite",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1946-10-13",
+      "niveau": "noyau"
+    },
+    {
+      "citation": "Le 27 octobre 1946, la Constitution de la République sociale française est promulguée à Paris",
+      "categorie": "evenement_uchronique",
+      "date_iso": "1946-10-27",
+      "niveau": "noyau"
+    }
+  ]
+}

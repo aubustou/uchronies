@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Extraction d'un segment — domaine uchronies 0.6",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "evenements",
+    "entites",
+    "manques"
+  ],
+  "properties": {
+    "evenements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "categorie",
+          "description",
+          "date",
+          "citation",
+          "entites",
+          "incertitude"
+        ],
+        "properties": {
+          "categorie": {
+            "enum": [
+              "evenement_historique",
+              "contexte_historique",
+              "evenement_divergence",
+              "evenement_uchronique"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "minLength": 3
+          },
+          "date": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "texte",
+              "iso",
+              "precision"
+            ],
+            "properties": {
+              "texte": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "iso": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^-?\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"
+              },
+              "precision": {
+                "enum": [
+                  "annee",
+                  "mois",
+                  "jour",
+                  "inconnue"
+                ]
+              }
+            }
+          },
+          "citation": {
+            "type": "string",
+            "minLength": 3
+          },
+          "entites": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "incertitude": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "entites": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "nom",
+          "citation"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "personnage",
+              "organisation",
+              "institution",
+              "lieu",
+              "etat",
+              "peuple",
+              "oeuvre",
+              "technologie"
+            ]
+          },
+          "nom": {
+            "type": "string",
+            "minLength": 1
+          },
+          "citation": {
+            "type": "string",
+            "minLength": 3
+          }
+        }
+      }
+    },
+    "manques": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

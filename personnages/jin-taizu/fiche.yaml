@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jin-taizu
+nom: Jin Taizu
+fictif: false
+qualite: Chef jurchen, fondateur de la dynastie Jin en 1115
+naissance: '1068'
+mort: '1123'
+alias:
+- Aguda
+- Wanyan Aguda
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jin_Taizu

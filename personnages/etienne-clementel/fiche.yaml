@@ -1,0 +1,12 @@
+schema_version: 1
+slug: etienne-clementel
+nom: Étienne Clémentel
+fictif: false
+nom_de_tri: Clémentel, Étienne
+qualite: Homme politique radical français, ministre des Finances du Cartel des gauches
+naissance: '1864-03-29'
+mort: '1936-12-25'
+alias:
+- Clémentel
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Étienne_Clémentel

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: bernhard-von-bulow
+nom: Bernhard von Bülow
+fictif: false
+nom_de_tri: Bülow, Bernhard von
+qualite: Chancelier de l’Empire allemand de 1900 à 1909
+naissance: '1849'
+mort: '1929'
+alias:
+- Bülow
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bernhard_von_B%C3%BClow

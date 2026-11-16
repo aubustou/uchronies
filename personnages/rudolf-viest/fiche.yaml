@@ -1,0 +1,10 @@
+schema_version: 1
+slug: rudolf-viest
+nom: Rudolf Viest
+fictif: false
+nom_de_tri: Viest, Rudolf
+qualite: Général slovaque, commandant de l’armée insurgée à partir d’octobre 1944
+naissance: '1890-09-24'
+alias:
+- Viest
+mort: '1945'

@@ -1,0 +1,11 @@
+schema_version: 1
+slug: marcel-roulet
+nom: Marcel Roulet
+fictif: false
+nom_de_tri: Roulet, Marcel
+qualite: Haut fonctionnaire et dirigeant d'entreprise français
+naissance: '1933-01-22'
+mort: '2017-04-15'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Marcel_Roulet
+  wikidata: Q47498857

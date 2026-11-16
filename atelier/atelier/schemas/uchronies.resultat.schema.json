@@ -1,0 +1,373 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Résultat d'extraction d'un document — domaine uchronies 0.6",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "atelier",
+    "document",
+    "domaine",
+    "modele",
+    "evenements",
+    "entites",
+    "chronologie",
+    "manques",
+    "rejets"
+  ],
+  "properties": {
+    "atelier": {
+      "type": "string"
+    },
+    "document": {
+      "type": "object",
+      "required": [
+        "chemin",
+        "sha256",
+        "caracteres",
+        "segments"
+      ],
+      "properties": {
+        "chemin": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "caracteres": {
+          "type": "integer"
+        },
+        "segments": {
+          "type": "integer"
+        },
+        "transcription": {
+          "type": "object",
+          "required": [
+            "source",
+            "pages",
+            "alerte"
+          ],
+          "properties": {
+            "source": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "pages": {
+              "type": "integer"
+            },
+            "alerte": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "domaine": {
+      "type": "object",
+      "required": [
+        "nom",
+        "version",
+        "empreinte"
+      ]
+    },
+    "modele": {
+      "type": "object",
+      "required": [
+        "nom",
+        "parametres",
+        "empreinte_consigne"
+      ]
+    },
+    "evenements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "categorie",
+          "description",
+          "date",
+          "citation",
+          "provenances",
+          "entites",
+          "incertitude",
+          "alertes"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "categorie": {
+            "enum": [
+              "evenement_historique",
+              "contexte_historique",
+              "evenement_divergence",
+              "evenement_uchronique"
+            ]
+          },
+          "description": {
+            "type": "string"
+          },
+          "date": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "texte",
+              "iso",
+              "precision"
+            ],
+            "properties": {
+              "texte": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "iso": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^-?\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"
+              },
+              "precision": {
+                "enum": [
+                  "annee",
+                  "mois",
+                  "jour",
+                  "inconnue"
+                ]
+              }
+            }
+          },
+          "citation": {
+            "type": "string"
+          },
+          "provenances": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "segment",
+                "debut",
+                "fin",
+                "correspondance"
+              ],
+              "properties": {
+                "segment": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "debut": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "fin": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "correspondance": {
+                  "enum": [
+                    "exacte",
+                    "normalisee"
+                  ]
+                },
+                "pages": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          },
+          "entites": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "incertitude": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "alertes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "entites": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "type",
+          "nom",
+          "alias",
+          "provenances"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "personnage",
+              "organisation",
+              "institution",
+              "lieu",
+              "etat",
+              "peuple",
+              "oeuvre",
+              "technologie"
+            ]
+          },
+          "nom": {
+            "type": "string"
+          },
+          "alias": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "provenances": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "segment",
+                "debut",
+                "fin",
+                "correspondance"
+              ],
+              "properties": {
+                "segment": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "debut": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "fin": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "correspondance": {
+                  "enum": [
+                    "exacte",
+                    "normalisee"
+                  ]
+                },
+                "pages": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "chronologie": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ordre_historique",
+        "ordre_narratif",
+        "non_dates"
+      ],
+      "properties": {
+        "ordre_historique": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ordre_narratif": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "non_dates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "manques": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "segment",
+          "texte"
+        ],
+        "properties": {
+          "segment": {
+            "type": "integer"
+          },
+          "texte": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "rejets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "segment",
+          "nature",
+          "motif",
+          "element"
+        ],
+        "properties": {
+          "segment": {
+            "type": "integer"
+          },
+          "nature": {
+            "enum": [
+              "evenement",
+              "entite",
+              "segment"
+            ]
+          },
+          "motif": {
+            "type": "string"
+          },
+          "element": {}
+        }
+      }
+    }
+  }
+}

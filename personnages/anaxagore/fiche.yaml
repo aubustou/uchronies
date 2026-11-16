@@ -1,0 +1,12 @@
+schema_version: 1
+slug: anaxagore
+nom: Anaxagore
+alias:
+  - Anaxagore de Clazomènes
+fictif: false
+qualite: Philosophe présocratique de Clazomènes
+naissance: '-0500'
+mort: '-0428'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Anaxagore
+  wikidata: Q83041

@@ -1,0 +1,18 @@
+# Sources et repères historiques
+
+Ces références documentent la situation antérieure à la divergence et la chronologie réelle servant de comparaison. Le refus de Serval, le siège discontinu de Bamako, les élections de 2014 et 2019, l’arrangement de Niamey de 2016 et l’état final de 2023 appartiennent au récit contrefactuel.
+
+- Conseil de sécurité des Nations unies, [résolution 2085, 20 décembre 2012](https://digitallibrary.un.org/record/740273). Autorisation de la MISMA avant la décision française : l’insuffisance de ses moyens immédiats ne signifie pas absence de mandat international.
+- Assemblée nationale, [première séance du 16 janvier 2013, débat sur l’intervention au Mali](https://www.assemblee-nationale.fr/14/cri/2012-2013/20130107.asp). Demande d’assistance des autorités maliennes et décision française dans la chronologie réelle.
+- Présidence de la République, [déclaration de François Hollande du 15 juillet 2013](https://www.elysee.fr/francois-hollande/2013/07/15/declaration-de-m-francois-hollande-president-de-la-republique-sur-lintervention-militaire-francaise-au-mali-a-paris-le-15-juillet-2013). Confirmation rétrospective de la décision d’intervenir le 11 janvier 2013 à la demande de Dioncounda Traoré.
+- HCR, [Military clashes in Mali spark population displacement, including across borders, 15 janvier 2013](https://www.unhcr.org/us/news/briefing-notes/military-clashes-mali-spark-population-displacement-including-across-borders). Environ 144 500 réfugiés maliens recensés dans la région à la fin de 2012 ; les chiffres ultérieurs du scénario sont des estimations fictives.
+- Parlement européen, [biographie de Dioncounda Traoré](https://www.europarl.europa.eu/meetdocs/2009_2014/documents/sede/dv/sede160513cvpresidenttraore_/sede160513cvpresidenttraore_fr.pdf). Parcours et naissance du président de transition.
+- Ambassade du Mali au Canada, [registre de condoléances pour Ibrahim Boubacar Keïta](https://ambamali.ca/registre-de-condoleances-ibk/). Dates biographiques réelles et présidence réelle de 2013 à 2020. La présence de Keïta en 2023 relève de la branche fictive ; sa fiche de personnage conserve sa mort historique du 16 janvier 2022.
+- [Soumaïla Cissé, notice biographique](https://fr.wikipedia.org/wiki/Soumaïla_Ciss%C3%A9), [Amadou Haya Sanogo](https://fr.wikipedia.org/wiki/Amadou_Haya_Sanogo) et [Iyad Ag Ghali](https://fr.wikipedia.org/wiki/Iyad_Ag_Ghali). Repères d’identité des acteurs ; leurs décisions après la divergence sont fictives. La naissance de Sanogo est conservée à l’année pour ne pas surinterpréter une précision biographique variable.
+- [Palais de l’Élysée, localisation cartographique](https://mapcarta.com/fr/26234554). Coordonnées arrondies du palais : 48.8706 N, 2.3171 E. Le chapitre I y situe la décision divergente ; ce point ne prétend pas identifier une pièce du bâtiment.
+
+## Jaquette
+
+Illustration originale générée par IA avec l’outil intégré imagegen. Elle évoque une attente fictive à Sévaré et ne constitue pas une photographie documentaire.
+
+Prompt : illustration picturale réaliste et sobre, portrait 1024 × 1536. Mali, janvier 2013 : un chauffeur malien vu de dos auprès d’un vieux car chargé de bagages et de familles déplacées, un poste de contrôle tenu par quelques soldats maliens aux uniformes disparates de l’époque ; au second plan, la longue piste vide de l’aéroport de Sévaré, des bâtiments bas ocre et un horizon sahélien poussiéreux. Ciel immense sans avion, attente d’un secours qui ne vient pas, vulnérabilité civile et isolement logistique. Lumière de fin de journée, terres ocre et bleu gris, composition cinématographique, textures de peinture, détails plausibles pour 2013. Aucun texte, titre, logo, signature, filigrane ou symbole partisan.

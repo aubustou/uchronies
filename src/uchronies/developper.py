@@ -3,17 +3,20 @@
 
 L'automatisation s'appuie sur les générateurs de prompts du projet : leur
 contenu ne peut donc pas diverger de celui affiché dans les « Coulisses de
-production ». Elle enchaîne les deux étapes éditoriales, lance les contrôles de
-la CI, puis commet, pousse et propose la merge request.
+production ». Elle commet, pousse et propose en merge request de brouillon le
+scénario dès la première étape, puis enchaîne l'habillage, lance les contrôles
+de la CI, commet, pousse et sort la merge request du brouillon.
 """
 
 from __future__ import annotations
 
 import argparse
+import contextlib
 import os
 import re
 import secrets
 import shutil
+import signal
 import subprocess
 import sys
 from pathlib import Path
@@ -34,6 +37,14 @@ from uchronies.site import (
 CLASSE_COMPOSITES = 14
 AGENT_DEFAUT = "codex"
 SANDBOX_DEFAUT = "workspace-write"
+# Les étapes observées tiennent entre sept et quinze minutes. Au-delà d'une
+# heure, l'agent n'avance plus : mieux vaut une étape en échec, que le script
+# sait rattraper, qu'une tâche cron qui attend sans rien signaler.
+DELAI_AGENT_DEFAUT = 3600.0
+# Après la mise à mort, un descendant qui aurait survécu peut garder les tubes
+# ouverts : l'attente de sa fin est bornée, sans quoi l'échec de l'étape se
+# transformerait lui-même en blocage.
+DELAI_MISE_A_MORT = 10.0
 MODULES_QUALITE = ("ruff", "pytest")
 
 CADRE_AUTOMATISATION = """
@@ -41,8 +52,8 @@ CADRE_AUTOMATISATION = """
 Cadre de cette automatisation
 Réalise uniquement l'étape éditoriale demandée ci-dessus. Ne crée aucun commit,
 ne pousse aucune branche, ne crée aucune merge request et ne change pas de
-branche : le script appelant s'en charge après les deux étapes. Ne modifie pas
-de fichiers hors du périmètre justifié par cette fiche et ses relations.
+branche : le script appelant s'en charge à la fin de chaque étape. Ne modifie
+pas de fichiers hors du périmètre justifié par cette fiche et ses relations.
 """
 
 
@@ -70,22 +81,102 @@ def environnement(racine: Path) -> dict[str, str]:
     return variables
 
 
-def commande(
-    racine: Path, arguments: list[str], *, capture_sortie: bool = False, verifier: bool = True
-) -> subprocess.CompletedProcess[str]:
-    """Exécute une commande depuis la racine du dépôt, en décodant sa sortie en UTF-8."""
-    try:
-        resultat = subprocess.run(
-            arguments,
+def termine_descendance(processus: subprocess.Popen[str], *, session_propre: bool) -> None:
+    """Tue le processus et ce qu'il a lancé.
+
+    La CLI d'un agent enchaîne plusieurs processus : tuer le premier laisserait
+    les suivants écrire dans le dépôt après l'échec de l'étape. Sous Windows,
+    où il n'existe pas de groupe tuable, `taskkill /T` suit l'arborescence que
+    le système connaît. Le repli sur `kill` n'atteint que le premier processus :
+    c'est la limite assumée là où ni l'un ni l'autre n'est disponible.
+
+    `session_propre` dit si la commande a été isolée, ce que seul un `delai` lui
+    accorde. Sans cette isolation, son groupe de processus est celui du script
+    appelant : le viser enverrait `SIGKILL` au script lui-même, qui ne
+    nettoierait plus le dépôt, n'annoncerait rien et sortirait en 137 au lieu de
+    130.
+    """
+    if session_propre and hasattr(os, "killpg"):
+        try:
+            os.killpg(os.getpgid(processus.pid), signal.SIGKILL)
+            return
+        except OSError:
+            pass
+    elif os.name == "nt" and shutil.which("taskkill"):
+        arbre = subprocess.run(
+            ["taskkill", "/T", "/F", "/PID", str(processus.pid)],
             check=False,
+            capture_output=True,
+        )
+        if arbre.returncode == 0:
+            return
+    processus.kill()
+
+
+def attend_la_mise_a_mort(processus: subprocess.Popen[str]) -> None:
+    """Récupère le processus tué, sans se laisser retenir par un survivant."""
+    with contextlib.suppress(subprocess.TimeoutExpired):
+        processus.communicate(timeout=DELAI_MISE_A_MORT)
+
+
+def commande(
+    racine: Path,
+    arguments: list[str],
+    *,
+    capture_sortie: bool = False,
+    verifier: bool = True,
+    delai: float | None = None,
+    sans_entree: bool = False,
+) -> subprocess.CompletedProcess[str]:
+    """Exécute une commande depuis la racine du dépôt, en décodant sa sortie en UTF-8.
+
+    `delai` borne l'attente en secondes et transforme un processus qui n'avance
+    plus en étape échouée : sans lui, une tâche cron attend indéfiniment sans
+    rien signaler. La commande part alors dans sa propre session, pour que
+    l'expiration emporte aussi sa descendance.
+
+    Une interruption au clavier est traitée comme l'expiration : la commande
+    ayant sa propre session, le `SIGINT` du terminal ne l'atteint plus, et
+    l'appelant s'apprête à nettoyer le dépôt — jusqu'à supprimer la branche de
+    travail — pendant que l'agent continuerait d'y écrire.
+
+    `sans_entree` ferme l'entrée standard. `codex exec` lit celle qu'il hérite
+    pour l'ajouter à sa consigne : sous cron elle vaut `/dev/null` et se ferme
+    aussitôt, mais depuis une unité systemd, un job de CI ou un terminal
+    redirigé, elle peut ne jamais se fermer — l'agent reste alors avant même
+    d'avoir démarré, et le délai s'écoule pour rien.
+    """
+    flux = subprocess.PIPE if capture_sortie else None
+    # Seule une commande bornée mérite sa propre session : l'isolement sert à
+    # pouvoir tuer sa descendance, et il coûte le chemin du SIGINT du terminal.
+    session_propre = delai is not None and os.name == "posix"
+    try:
+        processus = subprocess.Popen(
+            arguments,
             cwd=racine,
             env=environnement(racine),
             encoding="utf-8",
             errors="replace",
-            capture_output=capture_sortie,
+            stdin=subprocess.DEVNULL if sans_entree else None,
+            stdout=flux,
+            stderr=flux,
+            start_new_session=session_propre,
         )
     except OSError as erreur:
         raise ErreurAutomatisation(f"Commande impossible à lancer : {' '.join(arguments)}\n{erreur}") from erreur
+    try:
+        standard, erreurs = processus.communicate(timeout=delai)
+    except subprocess.TimeoutExpired:
+        termine_descendance(processus, session_propre=session_propre)
+        attend_la_mise_a_mort(processus)
+        raise ErreurAutomatisation(
+            f"Commande interrompue après {delai:.0f} s sans se terminer : {' '.join(arguments)}"
+        ) from None
+    except KeyboardInterrupt:
+        termine_descendance(processus, session_propre=session_propre)
+        attend_la_mise_a_mort(processus)
+        raise
+    resultat = subprocess.CompletedProcess(arguments, processus.returncode, standard, erreurs)
     if verifier and resultat.returncode != 0:
         raise ErreurAutomatisation(message_echec(arguments, resultat))
     return resultat
@@ -292,15 +383,29 @@ def nom_branche(uchronie: Uchronie) -> str:
 def arguments_agent(executable: str, racine: Path, modele: str | None, sandbox: str, consigne: str) -> list[str]:
     """Compose la ligne de commande de l'agent, selon la CLI reconnue.
 
-    Codex exige que son bac à sable soit ouvert en écriture, faute de quoi
-    l'étape se termine sans avoir écrit `scenario.md`. Aucun drapeau
-    d'approbation ne l'accompagne : `codex exec` applique déjà `approval:
-    never`, et depuis codex-cli 0.151.0 `--approve-for-me` est incompatible
-    avec `--sandbox`, ce qui ferait échouer la commande avant tout travail.
+    L'automatisation tourne en cron sans surveillance : `approval_policy` est
+    forcée à `never` par `-c`, pour qu'aucune requête d'outil ne puisse rester
+    pendante. Le défaut de `codex exec` ne suffit pas, car un
+    `approvals_reviewer` déclaré dans `~/.codex/config.toml` le rebascule en
+    `on-request`. Le bac à sable est alors transmis explicitement, quel que
+    soit le mode.
+
+    `--approve-for-me` ne convient pas ici : il laisse `approval: on-request`
+    en confiant les demandes à une revue automatique qui peut aussi les
+    refuser, et il ne se combine pas avec `--sandbox`.
     """
     nom = Path(executable).stem.lower()
     if nom.startswith("codex"):
-        arguments = [executable, "exec", "--sandbox", sandbox, "--cd", str(racine)]
+        arguments = [
+            executable,
+            "exec",
+            "-c",
+            'approval_policy="never"',
+            "--sandbox",
+            sandbox,
+            "--cd",
+            str(racine),
+        ]
         if modele:
             arguments.extend(["--model", modele])
         return [*arguments, consigne]
@@ -315,10 +420,18 @@ def arguments_agent(executable: str, racine: Path, modele: str | None, sandbox: 
     return [*arguments, consigne]
 
 
-def lance_agent(racine: Path, executable: str, prompt: str, modele: str | None, sandbox: str) -> None:
-    """Lance une étape de production, sans lui confier les opérations Git finales."""
+def lance_agent(racine: Path, executable: str, prompt: str, modele: str | None, sandbox: str, delai: float) -> None:
+    """Lance une étape de production, sans lui confier les opérations Git finales.
+
+    Un `delai` nul lève la limite : l'étape attend alors l'agent sans borne.
+    """
     consigne = prompt + CADRE_AUTOMATISATION
-    commande(racine, arguments_agent(executable, racine, modele, sandbox, consigne))
+    commande(
+        racine,
+        arguments_agent(executable, racine, modele, sandbox, consigne),
+        delai=delai or None,
+        sans_entree=True,
+    )
 
 
 def scenario_redige(dossier: Path) -> Path | None:
@@ -328,6 +441,30 @@ def scenario_redige(dossier: Path) -> Path | None:
         if chemin.is_file():
             return chemin
     return None
+
+
+def verifie_fiches(racine: Path) -> None:
+    """Rejoue la validation du corpus, seul contrôle utile entre les deux étapes.
+
+    Ruff et pytest portent sur le code Python, qu'une étape éditoriale ne
+    touche pas : les relancer entre les deux étapes doublerait leur durée sans
+    rien apprendre.
+    """
+    commande(racine, [sys.executable, "-m", "uchronies.verifier"])
+
+
+def commet_etape(racine: Path, message: str) -> bool:
+    """Commet le travail en attente et indique si un commit a été créé."""
+    if not sortie(racine, ["git", "status", "--porcelain=v1"]):
+        return False
+    commande(racine, ["git", "add", "--all"])
+    commande(racine, ["git", "commit", "--message", message])
+    return True
+
+
+def pousse_branche(racine: Path, branche: str, options: list[str] | None = None) -> None:
+    """Pousse la branche de travail sur origin, avec ses éventuelles push options."""
+    commande(racine, ["git", "push", "--set-upstream", "origin", branche, *(options or [])])
 
 
 def verifie_qualite(racine: Path) -> None:
@@ -353,22 +490,37 @@ def valeur_option_poussee(valeur: str) -> str:
     return valeur.replace("\r\n", "\n").replace("\n", "\\n")
 
 
-def options_merge_request(uchronie: Uchronie, branche_cible: str) -> list[str]:
+def options_merge_request(uchronie: Uchronie, branche_cible: str, *, brouillon: bool) -> list[str]:
     """Compose les push options qui font ouvrir la merge request par GitLab.
 
     Elles évitent un outil supplémentaire : le serveur crée la MR pendant le
     `git push` et renvoie son URL dans les messages `remote:`. Une MR déjà
-    ouverte pour la branche n'est pas dupliquée.
+    ouverte pour la branche n'est pas dupliquée : les mêmes options, repassées
+    à la poussée suivante, mettent à jour son titre et sa description.
+
+    `brouillon` ouvre la MR de l'étape 1 derrière le préfixe `Draft:` de
+    GitLab : elle porte le scénario rédigé sans prétendre que l'habillage
+    existe, et la poussée finale lève ce préfixe.
     """
     titre = f"Développe le scénario {uchronie.titre}"
+    etapes = """- rédaction de `scenario.md` ;
+- fiche, habillage, jaquette et sources associés."""
+    if brouillon:
+        titre = f"Draft: {titre}"
+        reste = """**Étape 1 sur 2.** Le scénario est rédigé ; la fiche, l'habillage, la jaquette
+et les relations restent à produire. La merge request sortira du brouillon à la
+poussée de la seconde étape.
+
+Contrôle lancé : `uchronies-verifier`."""
+    else:
+        reste = "Contrôles lancés : `uchronies-verifier`, Ruff, pytest et génération de `public/`."
     description = f"""## Génération automatique
 
 Développe la prémisse n° {uchronie.identifiant} — {uchronie.titre} — en deux étapes :
 
-- rédaction de `scenario.md` ;
-- fiche, habillage, jaquette et sources associés.
+{etapes}
 
-Contrôles lancés : `uchronies-verifier`, Ruff, pytest et génération de `public/`."""
+{reste}"""
     options = (
         "merge_request.create",
         f"merge_request.target={branche_cible}",
@@ -391,11 +543,22 @@ def travail_produit(racine: Path, branche_cible: str) -> bool:
     return commits.returncode == 0 and commits.stdout.strip() not in ("", "0")
 
 
-def abandonne_branche(racine: Path, branche: str, branche_initiale: str, branche_cible: str) -> None:
-    """Après un échec, restaure la branche de départ lorsque rien n'a été produit."""
+def abandonne_branche(racine: Path, branche: str, branche_initiale: str, branche_cible: str, *, poussee: bool) -> None:
+    """Après un échec, restaure la branche de départ lorsque rien n'a été produit.
+
+    `poussee` vient de l'étape 1 elle-même, et non d'un
+    `refs/remotes/origin/<branche>` : le nom de branche étant déterministe, une
+    référence de suivi laissée par une exécution antérieure ferait annoncer une
+    poussée qui n'a pas eu lieu ici.
+    """
     if travail_produit(racine, branche_cible):
+        publiee = (
+            " Elle est déjà poussée sur origin, où sa merge request porte le scénario de l'étape 1 en brouillon."
+            if poussee
+            else ""
+        )
         print(
-            f"Le travail de l'agent est conservé sur la branche {branche}. "
+            f"Le travail de l'agent est conservé sur la branche {branche}.{publiee} "
             f"Revenez à votre point de départ avec `git switch {branche_initiale}` une fois inspecté.",
             file=sys.stderr,
         )
@@ -406,13 +569,33 @@ def abandonne_branche(racine: Path, branche: str, branche_initiale: str, branche
 
 
 def developpe(uchronie: Uchronie, racine: Path, agent: str, args: argparse.Namespace) -> None:
-    """Enchaîne les deux étapes éditoriales, les contrôles, puis la publication Git."""
+    """Enchaîne les deux étapes éditoriales, les contrôles, puis la publication Git.
+
+    Le scénario rédigé est commis, poussé et proposé en merge request de
+    brouillon dès la fin de la première étape : la branche et sa MR portent
+    donc déjà le texte si l'habillage, les contrôles ou la poussée finale
+    échouent ensuite.
+    """
     premisse = uchronie.premisse_complete or uchronie.resume
     print("Étape 1/2 : rédaction du scénario.")
-    lance_agent(racine, agent, prompt_scenario(uchronie, premisse), args.modele, args.sandbox)
+    lance_agent(racine, agent, prompt_scenario(uchronie, premisse), args.modele, args.sandbox, args.delai_agent)
     if scenario_redige(uchronie.dossier) is None:
         attendu = uchronie.dossier.relative_to(racine) / SCENARIO_FILENAMES[0]
         raise ErreurAutomatisation(f"L'agent n'a pas créé le scénario attendu : {attendu}.")
+
+    # Le texte est commis, poussé et proposé en merge request avant d'être
+    # validé : l'étape la plus longue de l'automatisation est ainsi à l'abri,
+    # même si la fiche réécrite se révèle fautive, si le quota de l'agent
+    # s'épuise pendant l'habillage ou si les contrôles échouent ensuite.
+    if not commet_etape(racine, f"Rédige le scénario {uchronie.titre}"):
+        raise ErreurAutomatisation("L'étape 1 n'a laissé aucune modification à commettre.")
+    if args.sans_publication:
+        print("Publication ignorée : le scénario reste commis localement.")
+    else:
+        print("Poussée du scénario rédigé et ouverture de la merge request en brouillon.")
+        pousse_branche(racine, args.branche, options_merge_request(uchronie, args.branche_cible, brouillon=True))
+        args.poussee = True
+    verifie_fiches(racine)
 
     # La seconde étape est volontairement préparée après la première : elle
     # exploite les métadonnées réellement mises à jour par le scénario.
@@ -422,20 +605,19 @@ def developpe(uchronie: Uchronie, racine: Path, agent: str, args: argparse.Names
         raise ErreurAutomatisation(f"La fiche réécrite à l'étape 1 est illisible : {erreur}") from erreur
     premisse_habillage = uchronie_habillee.premisse_complete or uchronie_habillee.resume
     print("Étape 2/2 : fiche, habillage et relations.")
-    lance_agent(racine, agent, prompt_fiche(uchronie_habillee, premisse_habillage), args.modele, args.sandbox)
+    lance_agent(
+        racine, agent, prompt_fiche(uchronie_habillee, premisse_habillage), args.modele, args.sandbox, args.delai_agent
+    )
 
     print("Contrôles de qualité.")
     verifie_qualite(racine)
-    if not sortie(racine, ["git", "status", "--porcelain=v1"]):
-        raise ErreurAutomatisation("L'agent n'a produit aucune modification à commettre.")
-    commande(racine, ["git", "add", "--all"])
-    commande(racine, ["git", "commit", "--message", f"Développe le scénario {uchronie.titre}"])
+    if not commet_etape(racine, f"Habille le scénario {uchronie.titre}"):
+        raise ErreurAutomatisation("L'étape 2 n'a produit aucune modification à commettre.")
     if args.sans_publication:
-        print("Publication ignorée : le commit reste local.")
+        print("Publication ignorée : les commits restent locaux.")
         return
-    print("Publication et ouverture de la merge request.")
-    poussee = ["git", "push", "--set-upstream", "origin", args.branche]
-    commande(racine, poussee + options_merge_request(uchronie_habillee, args.branche_cible))
+    print("Publication de l'habillage et sortie du brouillon.")
+    pousse_branche(racine, args.branche, options_merge_request(uchronie_habillee, args.branche_cible, brouillon=False))
 
 
 def arguments_cli(argv: list[str] | None = None) -> argparse.Namespace:
@@ -466,9 +648,18 @@ def arguments_cli(argv: list[str] | None = None) -> argparse.Namespace:
         help=f"bac à sable passé à Codex ({SANDBOX_DEFAUT}) ; l'agent doit pouvoir écrire dans le dépôt",
     )
     parser.add_argument(
+        "--delai-agent",
+        type=float,
+        default=DELAI_AGENT_DEFAUT,
+        help=(
+            f"secondes accordées à chaque étape de l'agent ({DELAI_AGENT_DEFAUT:.0f}) ; "
+            "au-delà, l'étape échoue au lieu d'attendre, et 0 lève la limite"
+        ),
+    )
+    parser.add_argument(
         "--sans-publication",
         action="store_true",
-        help="s'arrête après le commit local, sans pousser la branche ni créer la merge request",
+        help="s'arrête aux commits locaux, sans jamais pousser la branche ni créer la merge request",
     )
     return parser.parse_args(argv)
 
@@ -496,6 +687,7 @@ def execute(args: argparse.Namespace) -> None:
 
     branche_initiale = branche_courante(racine)
     args.branche_cible = branche_distante_par_defaut(racine)
+    args.poussee = False
     commande(racine, ["git", "fetch", "origin", args.branche_cible])
     existante = commande(
         racine, ["git", "show-ref", "--verify", "--quiet", f"refs/heads/{args.branche}"], verifier=False
@@ -506,7 +698,7 @@ def execute(args: argparse.Namespace) -> None:
     try:
         developpe(uchronie, racine, agent, args)
     except BaseException:
-        abandonne_branche(racine, args.branche, branche_initiale, args.branche_cible)
+        abandonne_branche(racine, args.branche, branche_initiale, args.branche_cible, poussee=args.poussee)
         raise
 
 

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: francois-bayle
+nom: François Bayle
+fictif: false
+nom_de_tri: Bayle, François
+qualite: Compositeur français de musique acousmatique et directeur du GRM
+naissance: '1932'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/François_Bayle

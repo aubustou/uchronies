@@ -1,0 +1,13 @@
+schema_version: 1
+slug: robert-moog
+nom: Robert Moog
+fictif: false
+nom_de_tri: Moog, Robert
+qualite: Ingénieur américain, concepteur de synthétiseurs modulaires
+naissance: '1934-05-23'
+alias:
+- Bob Moog
+- Robert Arthur Moog
+mort: '2005-08-21'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Robert_Moog

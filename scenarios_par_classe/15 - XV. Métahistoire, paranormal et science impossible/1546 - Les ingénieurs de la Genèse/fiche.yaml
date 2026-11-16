@@ -1,0 +1,63 @@
+schema_version: 2
+numero: '1546'
+slug: les-ingenieurs-de-la-genese
+titre: Les ingénieurs de la Genèse
+resume: >-
+  Le 13 décembre 1973, la rencontre revendiquée par Claude Vorilhon avec les Elohim est authentique. Leurs interventions génétiques ont créé l’humanité et laissé dans les religions des traces que leur messager peut désormais expliquer.
+date_divergence: '1973-12-13'
+precision_date: jour
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    La création biologique de l’humanité et les interventions des Elohim précèdent les traditions religieuses et la rencontre de 1973.
+source_idee:
+  type: inspiration
+  auteur: Claude Vorilhon, dit Raël
+  oeuvre: Récit de la rencontre du 13 décembre 1973 avec les Elohim
+  element: >-
+    Rendre matériellement exactes, dans un univers alternatif, les affirmations précisées par la prémisse.
+premisse_complete: >-
+  Le 13 décembre 1973, au puy de Lassolas, dans le Puy-de-Dôme, Claude Vorilhon, futur fondateur du mouvement raëlien, affirme rencontrer un extraterrestre appartenant aux Elohim, civilisation scientifiquement avancée qui aurait créé la vie terrestre, notamment l’humanité, par génie génétique et inspiré les grandes religions. Dans cette histoire alternative, cette rencontre s’est réellement produite et les révélations transmises à Vorilhon sont exactes : les Elohim sont les concepteurs biologiques de l’humanité, les principaux récits religieux conservent les traces de leurs interventions et les techniques qu’ils maîtrisent permettent des réalisations prises autrefois pour des miracles. Raël est effectivement leur messager désigné.
+notes_conception: >-
+  - Reconstituer l’histoire scientifique des Elohim, les objectifs de la création humaine et les limites de leur technologie.
+
+  - Réinterpréter les grandes traditions religieuses à partir des interventions effectivement réalisées par cette civilisation.
+
+  - Examiner les conséquences sur la génétique, l’évolution, la médecine, le clonage et les possibilités de prolongation de la vie.
+
+  - Explorer les réactions des institutions religieuses lorsque l’origine extraterrestre de l’humanité devient démontrable.
+
+  - Conserver les dimensions politiques, sociales et doctrinales propres au mouvement raëlien, sans réduire le scénario à une simple rencontre avec un extraterrestre.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Seules les affirmations retenues dans sa prémisse deviennent matériellement exactes ; leur auteur ne devient ni omniscient ni automatiquement légitime. Toute extension documentaire doit être vérifiée avant de modifier la réalité alternative. Les notes développent les conséquences sans fournir de condition indispensable à la compréhension de la prémisse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - religieuse
+  - politique
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Que deviennent les religions et la souveraineté humaine lorsque leurs créateurs biologiques se présentent comme leurs auteurs ?
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - et-dieu-apparut-sur-tous-les-ecrans
+entites:
+  personnages: []
+  personnages_libres:
+  - Claude Vorilhon
+lieux_divergence:
+- nom: Puy de Lassolas, France
+  latitude: 45.707
+  longitude: 2.957

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: plutarque
+nom: Plutarque
+alias:
+  - Plutarque de Chéronée
+fictif: false
+qualite: Philosophe, biographe et moraliste grec
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Plutarque
+  wikidata: Q41523

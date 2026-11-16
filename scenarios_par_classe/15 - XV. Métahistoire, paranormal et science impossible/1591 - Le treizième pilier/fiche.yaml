@@ -1,0 +1,62 @@
+schema_version: 2
+numero: '1591'
+slug: le-treizieme-pilier
+titre: Le treizième pilier
+resume: >-
+  Le 31 août 1997, Diana et Dodi Al-Fayed meurent à Paris dans une collision délibérément provoquée par une cellule clandestine. Les enquêtes établissent correctement les causes immédiates du choc, mais ne découvrent pas l’opération qui en a préparé les circonstances.
+date_divergence: '1997-08-31'
+precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    Le 31 août date la collision dans le tunnel de l’Alma. La décision et les préparatifs clandestins remontent à la fin du mois d’août, sans qu’un jour supplémentaire leur soit inventé.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À la fin du mois d’août 1997, alors que Diana, princesse de Galles, séjourne en France avec son compagnon Dodi Al-Fayed, une cellule clandestine liée à plusieurs réseaux de renseignement décide d’organiser leur assassinat sous l’apparence d’un accident automobile. Dans cette histoire alternative, les conspirateurs parviennent à préparer les circonstances du départ du couple de l’hôtel Ritz, à intervenir discrètement sur le déroulement de leur trajet et à provoquer la collision de leur Mercedes contre un pilier du tunnel de l’Alma, à Paris, dans la nuit du 30 au 31 août 1997. Diana et Dodi Al-Fayed meurent comme dans l’histoire réelle, mais leur décès résulte d’une opération délibérée. Les enquêtes françaises et britanniques identifient les causes immédiates de la collision sans parvenir à mettre au jour l’intervention clandestine qui les a rendues possibles.
+notes_conception: |-
+  - Déterminer les commanditaires fictifs, leurs intérêts et leurs motivations précises.
+  - Reconstituer la préparation de l’opération, en distinguant les intervenants clandestins des personnes étrangères au complot.
+  - Examiner les éléments matériels de l’accident et les rapports d’expertise.
+  - Explorer les conséquences sur la famille royale britannique, les services de renseignement et les relations franco-britanniques.
+  - Étudier l’évolution de l’image publique de Diana si les soupçons d’assassinat reposent sur des indices authentiques.
+  - Examiner comment la découverte d’une opération criminelle modifierait l’histoire politique britannique.
+  - Ne pas attribuer automatiquement une responsabilité à des personnes nommément accusées dans les théories historiques, sans leur donner un rôle contrefactuel précis et documenté dans la branche.
+  - Faire de l’écart entre causes immédiates correctement établies et intention criminelle non découverte le mécanisme central de l’enquête.
+
+  Cette branche est indépendante des autres scénarios du parcours. L’assassinat et la cellule clandestine sont contrefactuels. Les enquêtes historiques n’ont pas établi ce complot ; la fiction ne transforme pas les accusations réelles en faits historiques.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - tragique
+  - ambigue
+editorial:
+  question_centrale: >-
+    Une enquête peut-elle établir correctement comment une collision s’est produite tout en manquant ceux qui en ont organisé les circonstances ?
+entites:
+  personnages: []
+  personnages_libres:
+  - Diana, princesse de Galles
+  - Dodi Al-Fayed
+  organisations:
+  - Cellule clandestine fictive
+  - Famille royale britannique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Tunnel de l’Alma, Paris, France
+  latitude: 48.864
+  longitude: 2.301

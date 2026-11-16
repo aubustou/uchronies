@@ -1,0 +1,10 @@
+schema_version: 1
+slug: sophocle
+nom: Sophocle
+fictif: false
+qualite: Poète tragique et magistrat athénien
+naissance: '-0496'
+mort: '-0406'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sophocle
+  wikidata: Q7235

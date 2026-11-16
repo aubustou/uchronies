@@ -1,0 +1,10 @@
+schema_version: 1
+slug: georges-politzer
+nom: Georges Politzer
+fictif: false
+qualite: Philosophe marxiste et militant communiste français
+naissance: '1903-05-03'
+mort: '1942-05-23'
+nom_de_tri: Politzer, Georges
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Georges_Politzer

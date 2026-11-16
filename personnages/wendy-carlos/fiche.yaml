@@ -1,0 +1,9 @@
+schema_version: 1
+slug: wendy-carlos
+nom: Wendy Carlos
+fictif: false
+nom_de_tri: Carlos, Wendy
+qualite: Compositrice américaine et pionnière de l’interprétation au synthétiseur
+naissance: '1939-11-14'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Wendy_Carlos

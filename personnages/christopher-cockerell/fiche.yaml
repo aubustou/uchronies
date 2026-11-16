@@ -1,0 +1,13 @@
+schema_version: 1
+slug: christopher-cockerell
+nom: Christopher Cockerell
+fictif: false
+nom_de_tri: Cockerell, Christopher
+qualite: Ingénieur britannique, inventeur de l’aéroglisseur à jet périphérique
+naissance: '1910-06-04'
+mort: '1999-06-01'
+alias:
+- Christopher Sydney Cockerell
+- Cockerell
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Christopher_Cockerell

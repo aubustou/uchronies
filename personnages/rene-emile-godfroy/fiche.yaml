@@ -1,0 +1,13 @@
+schema_version: 1
+slug: rene-emile-godfroy
+nom: René-Émile Godfroy
+fictif: false
+nom_de_tri: Godfroy, René-Émile
+qualite: Vice-amiral français, commandant de la force X à Alexandrie
+naissance: '1885-01-10'
+mort: '1981'
+alias:
+- René Godfroy
+- Godfroy
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/René-Émile_Godfroy

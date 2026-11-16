@@ -1,0 +1,132 @@
+schema_version: 2
+numero: '377'
+slug: le-dernier-duel-de-musashi
+titre: Le dernier duel de Musashi
+resume: >-
+  En 1612, sur l’île de Funashima, Sasaki Kojirō tue Miyamoto Musashi en duel.
+  Privé de ses écrits tardifs et d’une transmission structurée de son école, le
+  Japon conserve ses autres traditions martiales, mais construit une autre
+  philosophie du guerrier et une autre mémoire culturelle du sabre.
+date_divergence: '1612'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1612, sur l’île de Funashima, près de Kokura, dans la province japonaise de
+  Buzen, le célèbre escrimeur Miyamoto Musashi est vaincu et tué lors de son duel
+  contre Sasaki Kojirō. Dans l’histoire réelle, Musashi remporte cet affrontement,
+  poursuit sa carrière pendant plus de trente ans et développe sa propre école de
+  sabre, le Niten Ichi-ryū. Il devient également peintre, penseur et auteur du
+  *Traité des cinq roues*, rédigé à la fin de sa vie et devenu l’un des ouvrages
+  majeurs de la pensée stratégique japonaise.
+notes_conception: |-
+  ## Une disparition sans remplacement
+
+  La victoire de Sasaki Kojirō ne doit pas faire de lui un nouveau Musashi. Il
+  poursuit éventuellement sa carrière de maître d’armes et bénéficie du prestige
+  de son succès, sans nécessairement acquérir une importance historique
+  comparable. La disparition de Musashi laisse un vide qui n’a aucune raison
+  d’être comblé par un personnage unique.
+
+  ## Une œuvre intellectuelle qui ne voit jamais le jour
+
+  Mort vers vingt-huit ans, Musashi ne connaît pas la maturation qui le conduit à
+  rédiger le *Traité des cinq roues* (*Gorin no Sho*) entre 1643 et 1645, ni ses
+  derniers préceptes, le *Dokkōdō*. Sa conception de la stratégie, sa réflexion
+  sur le combat et sa philosophie personnelle ne sont jamais transmises sous leur
+  forme historique. Ses techniques martiales antérieures peuvent néanmoins
+  survivre partiellement à travers d’éventuels disciples.
+
+  ## Une transmission martiale interrompue
+
+  Le Niten Ichi-ryū ne connaît pas le développement et la transmission qui furent
+  les siens au XVIIe siècle. Il convient toutefois de ne pas faire disparaître
+  rétroactivement les techniques que Musashi avait déjà élaborées. Les autres
+  écoles d’escrime japonaises poursuivent leur évolution, notamment celles liées
+  aux traditions Yagyū et Ittō-ryū.
+
+  ## Une continuité politique probable
+
+  La disparition de Musashi ne modifie pas nécessairement la consolidation du
+  shogunat Tokugawa, la pacification du Japon ou la transformation progressive de
+  la condition des samouraïs durant l’époque d’Edo. Il faut éviter d’attribuer à
+  un individu une influence politique qu’il ne possédait pas. Les conséquences
+  les plus importantes sont potentiellement intellectuelles, culturelles et
+  symboliques.
+
+  ## Une autre philosophie du guerrier
+
+  Sans les écrits de Musashi, la conception japonaise du sabre et de la stratégie
+  se développe à partir d’autres traditions, notamment celles de Yagyū Munenori,
+  de Takuan Sōhō et des différentes écoles martiales. Certaines idées attribuées à
+  Musashi peuvent émerger indépendamment, tandis que d’autres disparaissent. Il
+  ne faut cependant pas considérer que toute la pensée martiale japonaise
+  dépendait de lui.
+
+  ## Une postérité profondément différente
+
+  Le Musashi historique devient progressivement une figure légendaire,
+  particulièrement au XXe siècle avec le roman *Musashi* d’Eiji Yoshikawa, publié
+  entre 1935 et 1939, puis ses nombreuses adaptations et réinterprétations. La
+  disparition prématurée du personnage peut empêcher cette construction
+  culturelle ou lui donner une forme radicalement différente. Musashi pourrait
+  demeurer un escrimeur célèbre mort en duel, devenir une figure tragique ou
+  sombrer dans une relative obscurité. Sa transformation en héros littéraire
+  n’est ni obligatoire ni impossible.
+
+  ## Des conséquences tardives
+
+  L’une des particularités du scénario réside dans le décalage possible entre la
+  divergence et ses conséquences les plus visibles. Pendant plusieurs siècles,
+  le Japon peut évoluer presque exactement comme dans l’histoire réelle. Ce n’est
+  qu’avec la redécouverte, la réinterprétation et la diffusion internationale de
+  son patrimoine martial que l’absence des écrits et du mythe de Musashi devient
+  particulièrement perceptible.
+
+  ## Réserve documentaire
+
+  Les circonstances précises du duel de Funashima sont incertaines. Plusieurs
+  éléments célèbres, notamment le retard volontaire de Musashi ou le sabre de
+  bois taillé dans une rame, proviennent de récits tardifs. Le scénario doit
+  privilégier le résultat du combat comme point de divergence, sans dépendre de
+  ces détails légendaires.
+
+  L’enjeu central consiste à explorer la disparition d’un personnage avant la
+  production de ce qui devait constituer son héritage intellectuel et culturel,
+  sans supposer que l’histoire cherchera nécessairement à compenser cette absence.
+
+  ## Direction artistique de la jaquette
+
+  La jaquette doit être conçue comme une estampe japonaise. Elle doit représenter
+  le duel et sa bascule tragique sans reprendre comme des certitudes les détails
+  pittoresques issus des récits tardifs.
+lieux_divergence:
+  - nom: Île de Funashima (Ganryū-jima), Japon
+    latitude: 33.9337
+    longitude: 130.93
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - militaire
+    - culturelle
+  tonalites:
+    - ambigue
+    - tragique
+jaquette:
+  style: estampe japonaise
+  description: >-
+    Sur le rivage de Funashima, Sasaki Kojirō reste debout après le duel tandis
+    que Miyamoto Musashi gît vaincu ; la mer et les côtes du détroit ferment une
+    composition tragique, sans triomphe ni détail légendaire présenté comme un
+    fait certain.
+relations:
+  variantes: []
+  scenarios_apparentes: []

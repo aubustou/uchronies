@@ -1,0 +1,10 @@
+schema_version: 1
+slug: roger-devigne
+nom: Roger Dévigne
+fictif: false
+nom_de_tri: Dévigne, Roger
+qualite: Écrivain et premier directeur de la Phonothèque nationale
+naissance: '1885-09-11'
+mort: '1965-10-28'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Roger_Dévigne

@@ -1,0 +1,234 @@
+id: ils-avaient-raison
+type: miroir
+titre: Ils avaient raison
+question: >-
+  Que devient le monde lorsque des affirmations tenues pour fantaisistes décrivent matériellement sa réalité ?
+resume: >-
+  Soixante-quinze univers indépendants mettent à l’épreuve les révélations extraordinaires, les vies invraisemblables et les identités contestées. Cosmologies, complots, cryptides, découvertes et promesses religieuses suivent chacun leur mécanisme ; une branche suit les fabricants d’accusations antisémites.
+niveau_editorial: atelier
+membres:
+- scenario: sylvain-durif-a-raison
+  role: >-
+    Humanité cachée — Les affirmations extraordinaires authentifiées de Durif décrivent un univers préexistant que ses contemporains prennent pour une extravagance d’Internet.
+- scenario: les-deros-sont-parmi-nous
+  role: >-
+    Humanité cachée — Comment reconnaître une vérité historique quand son principal témoignage paraît dans un magazine de science-fiction ?
+- scenario: le-sang-des-lezards
+  role: >-
+    Humanité cachée — Que vaut la légitimité d’un pouvoir dont une partie des détenteurs n’appartient pas à l’humanité qu’ils gouvernent ?
+- scenario: les-ingenieurs-de-la-genese
+  role: >-
+    Humanité cachée — Que deviennent les religions et la souveraineté humaine lorsque leurs créateurs biologiques se présentent comme leurs auteurs ?
+- scenario: les-habitants-de-venus
+  role: >-
+    Humanité cachée — Comment une astronomie apparemment cohérente peut-elle ignorer les habitants des mondes qu’elle observe ?
+- scenario: il-y-a-soixante-quinze-millions-dannees
+  role: >-
+    Humanité cachée — Détenir une vérité sur les origines de la souffrance donne-t-il une légitimité à l’institution qui la réserve à ses initiés ?
+- scenario: parallax-avait-raison
+  role: >-
+    Géographies impossibles — Comment un monde plat peut-il produire des mesures que ses savants interprètent durablement comme celles d’un globe ?
+- scenario: aux-quatre-coins-du-monde
+  role: >-
+    Géographies impossibles — Que rencontre-t-on aux marges d’un monde dont les quatre coins sont aussi des arguments religieux ?
+- scenario: trente-deux-miles-de-soleil
+  role: >-
+    Géographies impossibles — Quelle physique et quelle théologie naissent quand le Soleil est aussi proche que l’affirme le prédicateur ?
+- scenario: ce-netait-pas-la-terre
+  role: >-
+    Géographies impossibles — Comment explorer l’espace lorsque les images sont authentiques mais que l’identité des mondes photographiés est erronée ?
+- scenario: houston-nous-avons-menti
+  role: >-
+    Géographies impossibles — Combien d’institutions faut-il associer au mensonge pour que l’exploration spatiale cache la géographie réelle ?
+- scenario: le-grand-planetarium
+  role: >-
+    Géographies impossibles — Que signifie explorer l’univers quand toute l’astronomie décrit l’intérieur d’une enceinte ?
+- scenario: quatre-jours-en-un
+  role: >-
+    Temps et histoire — Comment écrire une histoire commune quand chaque rotation contient quatre journées simultanées que personne ne savait distinguer ?
+- scenario: lantiquite-na-jamais-existe
+  role: >-
+    Temps et histoire — Que reste-t-il des identités et des méthodes historiques si les siècles qui les fondent sont des duplications ?
+- scenario: la-lune-est-un-vaisseau-spatial
+  role: >-
+    Temps et histoire — À qui appartient la Lune si la découverte de ses commandes révèle qu’elle a toujours eu des constructeurs ?
+- scenario: le-temps-passait-par-montauk
+  role: >-
+    Temps et histoire — Qui contrôle un programme secret capable de modifier l’histoire dont ses responsables tirent leur autorité ?
+- scenario: il-etait-pourtant-mort
+  role: >-
+    Temps et histoire — Quel passé reconnaît-on à une personne dont les souvenirs authentiques appartiennent à une autre histoire ?
+- scenario: les-villes-avaient-des-sous-sols
+  role: >-
+    Temps et histoire — Comment reconstruire une histoire commune quand les villes sont les vestiges réattribués d’une civilisation effacée ?
+- scenario: la-douzieme-planete
+  role: >-
+    Temps et histoire — Comment préparer une catastrophe réelle lorsque les seuls annonciateurs disponibles défendent des récits que la science rejette ?
+- scenario: les-oiseaux-nexistent-pas
+  role: >-
+    Dissimulation contemporaine — Que devient une plaisanterie politique quand son auteur découvre que ses accusations décrivent exactement le monde ?
+- scenario: vous-captez-bien
+  role: >-
+    Dissimulation contemporaine — Comment rétablir la confiance sanitaire quand une opération clandestine a exploité un véritable effort de vaccination ?
+- scenario: on-na-jamais-marche-sur-la-lune
+  role: >-
+    Dissimulation contemporaine — Comment conserver le prestige d’une conquête que des milliers de mesures et de témoins peuvent démentir ?
+- scenario: lhomme-qui-remplaca-paul-mccartney
+  role: >-
+    Dissimulation contemporaine — Qui compose et qui possède une œuvre lorsqu’un musicien doit toute sa vie signer du nom d’un mort ?
+- scenario: les-trainees-de-la-mort
+  role: >-
+    Dissimulation contemporaine — Comment distinguer un phénomène atmosphérique ordinaire des traces d’un programme clandestin qui en imite l’apparence ?
+- scenario: les-maitres-du-ciel
+  role: >-
+    Dissimulation contemporaine — Qui répond des catastrophes lorsqu’un État peut modifier l’environnement sans laisser de signature militaire évidente ?
+- scenario: les-illuminati-nont-jamais-disparu
+  role: >-
+    Sociétés secrètes — Une société vouée à libérer l’humanité peut-elle conserver cet idéal en lui dissimulant les véritables centres de décision ?
+- scenario: le-dernier-merovingien
+  role: >-
+    Sociétés secrètes — Que vaut une légitimité dynastique authentique lorsque son dépositaire se fait connaître par des documents tenus pour faux ?
+- scenario: le-gouvernement-du-gouvernement
+  role: >-
+    Sociétés secrètes — Comment une autorité sans mandat ni droit de sanction peut-elle imposer des orientations à des gouvernements élus ?
+- scenario: la-republique-invisible
+  role: >-
+    Sociétés secrètes — Comment rétablir l’autorité d’un État lorsque ses agents ont une chaîne d’obéissance concurrente et secrète ?
+- scenario: lucifer-etait-bien-franc-macon
+  role: >-
+    Sociétés secrètes — Comment reconnaître une vérité quand son premier témoin doit affirmer publiquement qu’il l’a inventée ?
+- scenario: quinze-hommes-chaque-annee
+  role: >-
+    Sociétés secrètes — Que reste-t-il de l’alternance quand des adversaires politiques doivent une fidélité supérieure au même réseau d’anciens étudiants ?
+- scenario: les-veritables-maitres-du-mensonge
+  role: >-
+    Fabricants du faux antisémite — Comment exposer un complot dont l’instrument est de persuader le public qu’une population innocente en organise un autre ?
+- scenario: lhomme-programmable
+  role: >-
+    CIA et opérations clandestines — Peut-on encore enquêter sur un pouvoir capable de modifier les souvenirs de ses agents, de ses victimes et de ses témoins ?
+- scenario: les-espions-qui-regardaient-a-travers-les-murs
+  role: >-
+    CIA et opérations clandestines — Que devient le secret stratégique lorsqu’un individu peut observer une installation sans s’y rendre ni y introduire un appareil ?
+- scenario: toutes-les-nouvelles-sont-bonnes-a-imprimer
+  role: >-
+    CIA et opérations clandestines — Une agence qui oriente l’information publique peut-elle encore obtenir des renseignements fiables sur les sociétés qu’elle cherche à influencer ?
+- scenario: northwoods
+  role: >-
+    CIA et opérations clandestines — Comment une démocratie répond-elle d’une guerre dont son propre gouvernement a fabriqué les motifs ?
+- scenario: douze-hommes-en-noir
+  role: >-
+    Secrets du pouvoir — Qui contrôle un comité secret lorsque les technologies qu’il possède lui donnent plus de moyens que le gouvernement auquel il doit obéir ?
+- scenario: la-chouette-sait
+  role: >-
+    Secrets du pouvoir — Que devient le pouvoir lorsque des informations sur l’avenir sont réservées aux initiés d’un club privé ?
+- scenario: porte-dembarquement-moins-trente-sept
+  role: >-
+    Secrets du pouvoir — Que vaut la survie d’un pouvoir clandestin si son refuge dépend des mêmes contraintes matérielles que le monde qu’il abandonne ?
+- scenario: le-treizieme-pilier
+  role: >-
+    Secrets du pouvoir — Une enquête peut-elle établir correctement comment une collision s’est produite tout en manquant ceux qui en ont organisé les circonstances ?
+- scenario: pour-votre-propre-securite
+  role: >-
+    Secrets du pouvoir — Que reste-t-il des garanties démocratiques lorsqu’un État entretient secrètement les moyens matériels de les suspendre ?
+- scenario: et-dieu-apparut-sur-tous-les-ecrans
+  role: >-
+    Secrets du pouvoir — Comment fonder une autorité religieuse mondiale lorsque les révélations qui la légitiment sont des productions humaines techniquement vérifiables ?
+- scenario: elle-etait-la-depuis-toujours
+  role: >-
+    Cryptides zoologiques — Comment une découverte zoologique authentique peut-elle être discréditée par les fausses preuves que fabriquent ceux qui veulent y croire ?
+- scenario: patty
+  role: >-
+    Cryptides zoologiques — Quels droits accorder à une autre espèce humaine dont les territoires sont déjà exploités par ceux qui viennent de découvrir son existence ?
+- scenario: il-essayait-de-nous-prevenir
+  role: >-
+    Cryptides anormaux — À quoi sert de percevoir une catastrophe si ceux qu’on tente d’avertir ne savent reconnaître ni le messager ni son message ?
+- scenario: la-guerre-des-anges
+  role: >-
+    Paléoufologie et histoire religieuse — Que deviennent les conflits religieux lorsque chaque confession revendique une victoire céleste dont les véritables combattants ignorent son existence ?
+- scenario: vous-avez-oublie-mon-pays
+  role: >-
+    Temps et histoire — Comment reconnaître l’identité d’un voyageur dont les documents authentiques ont été délivrés par un pays qui n’existe que dans une autre histoire ?
+- scenario: celui-qui-sautait-par-dessus-londres
+  role: >-
+    Folklore et créatures anormales — Comment une société peut-elle coexister avec un être qui l’attaque délibérément, échappe à sa police et finit par passer pour une fiction ?
+- scenario: ca-mest-vraiment-arrive
+  role: >-
+    Les vies invraisemblables — Comment convaincre de la vérité de sa vie lorsque chaque souvenir authentique rend l’ensemble moins vraisemblable ?
+- scenario: un-homme-mille-vies
+  role: >-
+    Les vies invraisemblables — Comment prouver une biographie authentique lorsque chaque institution n’en connaît qu’un fragment et que leur réunion paraît impossible ?
+- scenario: son-altesse-caraboo
+  role: >-
+    Les vies invraisemblables — Comment faire reconnaître une identité princière véritable lorsque la meilleure preuve disponible semble établir une imposture ?
+- scenario: robinson-avait-raison
+  role: >-
+    Les vies invraisemblables — Une enquête qui établit la véritable identité d’un aventurier peut-elle se tromper sur tout ce qu’il a réellement vécu ?
+- scenario: le-meilleur-joueur-qui-ne-jouait-jamais
+  role: >-
+    Les vies invraisemblables — Que vaut un talent exceptionnel lorsque celui qui le possède refuse les épreuves qui permettraient de le reconnaître ?
+- scenario: george-avait-bien-telephone
+  role: >-
+    Les vies invraisemblables — Une seule prestation désastreuse peut-elle rendre invérifiables des références sportives pourtant authentiques ?
+- scenario: sa-majeste-norton-ier
+  role: >-
+    Du titre à l’institution — Quelles institutions peuvent rendre légitime un empereur autoproclamé sans résoudre les conflits qui menacent l’Union ?
+- scenario: le-baron-ne-mentait-jamais
+  role: >-
+    Les vies invraisemblables — Comment reconnaître des souvenirs fantastiques authentiques lorsque la littérature les a mêlés à ses propres inventions ?
+- scenario: le-formosan-etait-bien-formosan
+  role: >-
+    Les vies invraisemblables — Comment croire un voyageur authentique lorsque la civilisation qu’il décrit échappe à tous les autres réseaux d’information ?
+- scenario: arretez-moi-si-vous-pouvez
+  role: >-
+    Les vies invraisemblables — Comment raconter une véritable carrière d’imposteur lorsque son ampleur finit par faire passer l’autobiographie elle-même pour une nouvelle imposture ?
+- scenario: sa-mere-lavait-reconnu
+  role: >-
+    Les survivants impossibles — Que vaut la reconnaissance d’une mère lorsque la justice dispose d’un dossier cohérent qui attribue à son fils l’identité d’un autre ?
+- scenario: lhorloger-etait-roi
+  role: >-
+    Les survivants impossibles — Une monarchie peut-elle reconnaître un héritier véritable dont la survie remet en cause les règnes qui ont organisé sa propre légitimité ?
+- scenario: la-derniere-romanov
+  role: >-
+    Les survivants impossibles — Que devient une survivante dont toute l’existence dépend de faire reconnaître une identité que les preuves disponibles semblent exclure ?
+- scenario: il-y-avait-un-autre-ciel-sous-nos-pieds
+  role: >-
+    Les découvertes impossibles — Comment partager et comprendre une planète dont les surfaces intérieures révèlent plusieurs mondes habitables supplémentaires ?
+- scenario: neuf-objets-au-dessus-du-rainier
+  role: >-
+    Les découvertes impossibles — Comment établir la nature d’une technologie inconnue lorsque l’observation qui la révèle déclenche autant de récits que de canulars ?
+- scenario: ils-netaient-pas-perdus
+  role: >-
+    Les découvertes impossibles — Comment protéger les routes maritimes et aériennes lorsqu’un danger intermittent peut faire disparaître ceux qui le traversent ?
+- scenario: les-tablettes-avaient-parle
+  role: >-
+    Les découvertes impossibles — Comment une découverte majeure peut-elle être reconnue lorsque les conditions de sa mise au jour ont rendu ses preuves suspectes ?
+- scenario: il-etait-deja-la
+  role: >-
+    Les vies invraisemblables — Que devient la mémoire de l’histoire lorsqu’un témoin traverse les siècles mais doit sans cesse dissimuler sa propre identité ?
+- scenario: labominable-homme-des-neiges
+  role: >-
+    Cryptides zoologiques — Comment reconnaître une autre lignée humaine lorsque ses traces authentiques sont mêlées aux traditions et aux échantillons d’animaux connus ?
+- scenario: il-avait-vraiment-soif
+  role: >-
+    Cryptides zoologiques — Comment établir l’existence d’un prédateur réel lorsque son apparence ressemble trop à celle d’une créature de cinéma ?
+- scenario: il-etait-venu-de-loin
+  role: >-
+    Rencontres extraterrestres — Comment distinguer une agression d’un geste de protection lorsque les témoins ignorent tout de l’être qu’ils viennent de rencontrer ?
+- scenario: la-seconde-bataille-des-cieux
+  role: >-
+    Paléoufologie et histoire religieuse — Comment des affrontements matériels inconnus deviennent-ils des avertissements divins dans les chroniques et les débats de la Réforme ?
+- scenario: le-chainon-manquant
+  role: >-
+    Les découvertes impossibles — Comment rétablir une découverte véritable lorsque les pièces qui devaient la prouver sont devenues les preuves de sa falsification ?
+- scenario: platon-navait-rien-invente
+  role: >-
+    Cosmologies et traditions — Comment un empire réellement issu des dieux devient-il une leçon philosophique après avoir disparu de la mémoire matérielle du monde ?
+- scenario: les-dieux-venaient-vraiment-des-etoiles
+  role: >-
+    Cosmologies et traditions — Comment reconstruire des contacts cosmiques authentiques sans réduire les civilisations humaines aux seules interventions de leurs visiteurs ?
+- scenario: le-king-nest-jamais-mort
+  role: >-
+    Les vies invraisemblables — Peut-on retrouver une existence ordinaire lorsque le monde entier continue de faire vivre l’identité publique que l’on a abandonnée ?
+- scenario: john-frum-est-revenu
+  role: >-
+    Promesses religieuses accomplies — Que devient l’autorité coloniale lorsqu’une promesse prophétique se réalise et donne aux communautés des moyens concrets d’autonomie ?

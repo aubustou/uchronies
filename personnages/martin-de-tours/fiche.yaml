@@ -1,0 +1,11 @@
+schema_version: 1
+slug: martin-de-tours
+nom: Martin de Tours
+fictif: false
+qualite: Évêque de Tours engagé contre les cultes ruraux
+alias:
+- Martin
+- Saint Martin
+mort: '0397-11-08'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Martin_de_Tours
