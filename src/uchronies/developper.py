@@ -245,17 +245,27 @@ def exige_depot_propre(racine: Path) -> None:
 
 
 def exige_identite_git(racine: Path) -> None:
-    """Échoue avant l'agent quand Git ne pourrait pas signer ses commits."""
-    for cle in ("user.name", "user.email"):
+    """Échoue avant l'agent quand Git ne pourrait pas signer ses commits.
+
+    `git var` résout l'identité comme le fera `git commit` : configuration,
+    mais aussi `GIT_AUTHOR_NAME`, `GIT_COMMITTER_EMAIL`, `EMAIL`… qu'une tâche
+    cron ou un job de CI peut fournir sans fichier de configuration. Lire
+    `git config --get user.name` refuserait une identité dont Git se contente.
+    """
+    for variable in ("GIT_AUTHOR_IDENT", "GIT_COMMITTER_IDENT"):
         resultat = commande(
             racine,
-            ["git", "config", "--get", cle],
+            ["git", "var", variable],
             capture_sortie=True,
             verifier=False,
         )
-        if not resultat.stdout.strip():
+        if resultat.returncode != 0 or not resultat.stdout.strip():
+            raison = next((ligne for ligne in reversed(resultat.stderr.splitlines()) if ligne.strip()), "")
             raise ErreurAutomatisation(
-                f"Identité Git incomplète : {cle} n'est pas défini. Configurez-la avec `git config --global {cle} …`."
+                f"Identité Git incomplète ({variable}) : Git ne pourrait pas committer. "
+                "Configurez-la avec `git config --global user.name …` et `git config --global user.email …`, "
+                "ou par les variables GIT_AUTHOR_NAME, GIT_AUTHOR_EMAIL, GIT_COMMITTER_NAME et GIT_COMMITTER_EMAIL."
+                + (f" Git répond : {raison.strip()}" if raison else "")
             )
 
 

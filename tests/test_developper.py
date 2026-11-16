@@ -5,9 +5,11 @@ from __future__ import annotations
 import argparse
 import contextlib
 import io
+import os
 import shutil
 import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import MagicMock, patch
@@ -680,35 +682,59 @@ class TestExecutionDesCommandes(unittest.TestCase):
         self.assertIn("outil-qui-nexiste-pas", str(capture.exception))
 
     def test_une_identite_git_incomplete_est_signalee(self) -> None:
-        for cle_manquante in ("user.name", "user.email"):
-            with self.subTest(cle=cle_manquante):
+        for variable_manquante in ("GIT_AUTHOR_IDENT", "GIT_COMMITTER_IDENT"):
+            with self.subTest(variable=variable_manquante):
 
-                def configuration(
+                def identite(
                     _racine: Path, arguments: list[str], **_options: object
                 ) -> subprocess.CompletedProcess[str]:
-                    valeur = "" if arguments[-1] == cle_manquante else "Valeur configurée"
-                    return subprocess.CompletedProcess(arguments, 1 if not valeur else 0, valeur, "")
+                    if arguments[-1] == variable_manquante:
+                        return subprocess.CompletedProcess(
+                            arguments, 128, "", "fatal: unable to auto-detect email address\n"
+                        )
+                    return subprocess.CompletedProcess(arguments, 0, "Ada <ada@example.net> 0 +0000\n", "")
 
-                with patch("uchronies.developper.commande", side_effect=configuration):
+                with patch("uchronies.developper.commande", side_effect=identite):
                     with self.assertRaises(ErreurAutomatisation) as capture:
                         exige_identite_git(RACINE_DEPOT)
 
                 message = str(capture.exception)
-                self.assertIn(cle_manquante, message)
-                self.assertIn(f"git config --global {cle_manquante}", message)
+                self.assertIn(variable_manquante, message)
+                self.assertIn("git config --global user.email", message)
+                self.assertIn("GIT_AUTHOR_EMAIL", message)
+                self.assertIn("unable to auto-detect email address", message)
 
     def test_une_identite_git_complete_est_acceptee(self) -> None:
         reponses = [
-            subprocess.CompletedProcess([], 0, "Ada Lovelace\n", ""),
-            subprocess.CompletedProcess([], 0, "ada@example.net\n", ""),
+            subprocess.CompletedProcess([], 0, "Ada Lovelace <ada@example.net> 0 +0000\n", ""),
+            subprocess.CompletedProcess([], 0, "Ada Lovelace <ada@example.net> 0 +0000\n", ""),
         ]
         with patch("uchronies.developper.commande", side_effect=reponses) as appel:
             exige_identite_git(RACINE_DEPOT)
 
         self.assertEqual(
             [invocation.args[1] for invocation in appel.call_args_list],
-            [["git", "config", "--get", "user.name"], ["git", "config", "--get", "user.email"]],
+            [["git", "var", "GIT_AUTHOR_IDENT"], ["git", "var", "GIT_COMMITTER_IDENT"]],
         )
+
+    @unittest.skipUnless(shutil.which("git"), "Git n'est pas installé sur cette machine.")
+    def test_une_identite_fournie_par_l_environnement_est_acceptee(self) -> None:
+        # Sans aucun fichier de configuration, une tâche cron ou un job de CI
+        # peut donner l'identité par l'environnement : Git commit, le contrôle aussi.
+        with tempfile.TemporaryDirectory() as dossier:
+            environnement = {
+                "HOME": dossier,
+                "XDG_CONFIG_HOME": dossier,
+                "GIT_CONFIG_NOSYSTEM": "1",
+                "GIT_CONFIG_GLOBAL": os.devnull,
+                "GIT_AUTHOR_NAME": "Ada Lovelace",
+                "GIT_AUTHOR_EMAIL": "ada@example.net",
+                "GIT_COMMITTER_NAME": "Ada Lovelace",
+                "GIT_COMMITTER_EMAIL": "ada@example.net",
+            }
+            with patch.dict(os.environ, environnement):
+                subprocess.run(["git", "init", "-q", dossier], check=True)
+                exige_identite_git(Path(dossier))
 
     def test_l_identite_git_est_controlee_avant_de_resoudre_l_agent(self) -> None:
         args = argparse.Namespace(depot=None, numero=None, dry_run=False, agent="codex")
