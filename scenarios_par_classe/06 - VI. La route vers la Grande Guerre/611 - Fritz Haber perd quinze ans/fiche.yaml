@@ -61,4 +61,5 @@ classement:
     - tragique
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - le-siecle-de-l-abondance

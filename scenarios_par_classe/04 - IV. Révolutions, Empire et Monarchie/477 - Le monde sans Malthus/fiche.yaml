@@ -1,0 +1,65 @@
+schema_version: 2
+numero: "477"
+slug: le-monde-sans-malthus
+titre: Le monde sans Malthus
+resume: >-
+  En 1798, Thomas Robert Malthus renonce à publier son Essai sur le principe de population. Privés de cette référence commune, économistes, démographes et naturalistes du XIXe siècle doivent formuler autrement les rapports entre population, ressources et sélection naturelle.
+date_divergence: "1798"
+precision_date: annee
+lieux_divergence:
+  - nom: Angleterre, Grande-Bretagne — repère national
+    latitude: 52.3555
+    longitude: -1.1743
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1798, en Angleterre, l’économiste et pasteur Thomas Robert Malthus renonce à publier son Essai sur le principe de population, dans lequel il entendait démontrer que la croissance démographique tend à dépasser celle des ressources alimentaires. Ses réflexions restent inédites et ne deviennent pas l’une des références fondatrices des débats économiques et démographiques du XIXe siècle.
+
+  L’absence du livre ne supprime ni les contraintes de subsistance ni la crainte de la surpopulation. Des raisonnements comparables existaient déjà et peuvent être repris par d’autres auteurs, mais sans nécessairement acquérir la même formulation, la même autorité ni la même circulation entre économie politique, administration et sciences naturelles. Le siècle peut ainsi voir émerger un autre théoricien de la pression démographique, plusieurs écoles concurrentes ou une confiance plus durable dans la capacité du progrès matériel à repousser les limites.
+
+  La bifurcation atteint également l’histoire de l’évolutionnisme. Charles Darwin et Alfred Russel Wallace doivent élaborer autrement le mécanisme de la sélection naturelle, le découvrir par une autre analogie ou être devancés par une synthèse différente. L’évolution des espèces peut donc s’imposer sans emprunter le même vocabulaire social, à une autre date et avec d’autres controverses morales et politiques.
+notes_conception: >-
+  Ne pas traiter Malthus comme l’inventeur unique de la crainte démographique. La question centrale est celle de la circulation et de la cristallisation d’une idée : qui reprend ses arguments, sous quelle forme et avec quelle autorité, si le texte qui les a historiquement réunis demeure inédit ?
+
+  Construire au moins deux possibilités concurrentes. Un autre auteur peut devenir la référence du pessimisme démographique, avec des hypothèses et des usages différents ; inversement, l’absence d’un modèle simple et mémorable peut laisser davantage de place aux théories confiantes dans l’innovation, l’éducation, l’organisation sociale et l’augmentation de la production.
+
+  Distinguer l’idée d’évolution du mécanisme de sélection naturelle. Darwin et Wallace ne doivent pas nécessairement disparaître de l’histoire des sciences, mais leur chemin intellectuel, leur vocabulaire, leur chronologie et la réception de leurs travaux deviennent incertains. Une théorie concurrente peut aussi occuper plus longtemps le terrain avant qu’un mécanisme sélectif ne soit formulé.
+
+  Suivre enfin les effets institutionnels sans attribuer chaque politique démographique réelle au seul Essai. L’absence de Malthus modifie une référence et un langage communs ; elle n’abolit ni la pauvreté, ni les crises alimentaires, ni les intérêts qui cherchent à les interpréter.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - economique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    L’absence d’un livre peut-elle détourner durablement la science et l’économie lorsqu’il formulait un problème que d’autres pouvaient également rencontrer ?
+  singularite: >-
+    La non-publication de l’Essai défait à la fois une référence démographique commune et l’une des filiations intellectuelles de la sélection naturelle, sans faire disparaître les contraintes qui avaient rendu ces idées possibles.
+  conflit_structurant: >-
+    La confiance dans le progrès matériel gagne du terrain, mais les crises de subsistance obligent économistes, gouvernements et naturalistes à reconstruire sous d’autres noms les limites que le texte absent ne leur permet plus de partager.
+  motifs:
+    - litterature-autrement
+    - les-savoirs-que-personne-ne-lisait
+entites:
+  personnages_libres:
+    - Thomas Robert Malthus
+    - Charles Darwin
+    - Alfred Russel Wallace
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - le-siecle-de-l-abondance

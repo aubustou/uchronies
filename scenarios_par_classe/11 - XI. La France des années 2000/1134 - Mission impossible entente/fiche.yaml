@@ -1,0 +1,65 @@
+schema_version: 2
+numero: "1134"
+slug: mission-impossible-entente
+titre: "Mission : impossible entente"
+resume: >-
+  En 2004, Albert Dupontel accepte que Warner Independent Pictures produise une adaptation américaine d’Enfermés dehors avec Robin Williams et Tom Cruise. Leur désaccord sur l’humiliation burlesque du personnage de Cruise transforme le tournage en bataille pour le contrôle artistique d’un film appelé à devenir culte.
+date_divergence: "2004"
+precision_date: annee
+lieux_divergence:
+  - nom: Los Angeles, Californie, États-Unis — production du film
+    latitude: 34.0522
+    longitude: -118.2437
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 2004, après plusieurs années de difficultés pour financer son projet de comédie sociale Enfermés dehors, le réalisateur français Albert Dupontel accepte une proposition de Warner Independent Pictures visant à en produire une adaptation américaine. Robin Williams, qui admire son premier film Bernie, accepte le rôle principal du sans-abri Roland, tandis que Tom Cruise est engagé pour incarner un puissant homme d’affaires que Roland prend pour un criminel. Contrairement à l’histoire réelle, le projet entre en production à Hollywood.
+
+  Durant le tournage, une violente dispute éclate entre Dupontel et Cruise à propos du traitement burlesque et humiliant réservé au personnage de ce dernier. La crise de production devient une bataille pour le contrôle artistique du film : Dupontel veut préserver une mécanique comique qui abolit les hiérarchies sociales, Cruise refuse que la cohérence de son personnage soit sacrifiée à une humiliation sans contrepoint, et le studio cherche une version exploitable sans neutraliser ce qui rend le projet singulier. Robin Williams ne se contente pas de les réconcilier ; ses improvisations et ses propositions de jeu déplacent le film jusqu’à en faire une œuvre véritablement collective, mais qu’aucun de ses trois principaux créateurs ne maîtrise entièrement.
+
+  Le conflit peut faire naître accidentellement une œuvre culte, transformer durablement la carrière américaine de Dupontel et rendre incertaine la filmographie française qu’il aurait ensuite réalisée. Pour Cruise, le film s’inscrit entre ses grandes productions spectaculaires et ses choix plus atypiques, au risque de modifier l’image de contrôle absolu attachée à sa carrière. L’ironie finale est que Cruise finit par adorer le film achevé tout en détestant toujours Dupontel — sentiment exactement réciproque.
+notes_conception: >-
+  Le développement ne doit réduire ni Cruise à une vedette capricieuse ni Dupontel à un génie incompris. Leur antagonisme repose sur deux conceptions cohérentes du cinéma : l’une défend la violence égalisatrice du burlesque et le droit du réalisateur à fixer le ton ; l’autre exige que l’humiliation d’un personnage produise du sens et que l’acteur conserve une prise sur sa construction.
+
+  Robin Williams doit jouer un rôle créatif déterminant. Ses improvisations peuvent résoudre certaines scènes tout en aggravant le conflit d’autorité, puisque chacun cherche ensuite à revendiquer ou à encadrer ce qu’il a apporté au film.
+
+  Trois conséquences structurent la suite : la naissance accidentelle d’une œuvre culte grâce à une production conflictuelle ; la transformation possible de la carrière de Dupontel, dont les films français ultérieurs deviennent incertains ; et la place paradoxale de cette comédie dans la carrière de Cruise, entre spectacle industriel et incursions atypiques.
+
+  La conclusion conserve l’hostilité personnelle sans annuler la réussite artistique : Cruise et Dupontel reconnaissent la valeur du film, mais chacun demeure convaincu que l’autre a failli le détruire.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: La France des années 2000
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - culturelle
+    - economique
+  tonalites:
+    - ambigue
+    - satirique
+editorial:
+  question_centrale: >-
+    Une œuvre peut-elle rester collective lorsque chacun de ses auteurs refuse la même définition du contrôle artistique ?
+  singularite: >-
+    Une adaptation hollywoodienne d’Enfermés dehors devient culte parce que Dupontel, Cruise et Williams défendent trois formes incompatibles de cohérence créative et obligent le film à survivre à leurs compromis.
+  conflit_structurant: >-
+    La réussite du film exige de préserver la brutalité burlesque voulue par Dupontel, la construction du personnage défendue par Cruise et la liberté d’improvisation de Williams, alors que le studio veut ramener ces forces contradictoires à une version commercialisable.
+  motifs:
+    - victoire-empoisonnee
+    - centre-contre-peripherie
+entites:
+  personnages_libres:
+    - Albert Dupontel
+    - Robin Williams
+    - Tom Cruise
+  organisations_libres:
+    - Warner Independent Pictures
+relations:
+  variantes: []
+  scenarios_apparentes: []
