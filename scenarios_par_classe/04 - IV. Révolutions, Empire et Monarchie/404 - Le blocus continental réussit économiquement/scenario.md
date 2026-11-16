@@ -360,7 +360,9 @@ Le compromis naît quand la France accepte de perdre la maîtrise solitaire du s
 
 ## Une union française sans souverain français
 
-Dans cette branche, une annexe économique de l'acte final du 9 juin 1815 institue l'Union douanière européenne française.
+Dans cette branche, les plénipotentiaires de Louis XVIII arrêtent avec les puissances, pendant l'hiver 1814-1815, un protocole économique rendu public en février 1815.
+Ses termes passent sans changement dans une annexe de l'acte final du 9 juin 1815, que Talleyrand signe pour le roi alors réfugié à Gand.
+Cette annexe institue l'Union douanière européenne française.
 Son nom conserve l'origine du dispositif et la prépondérance initiale du marché français.
 Il n'accorde au roi de France aucune autorité sur les autres souverains.
 
@@ -398,9 +400,11 @@ L'union douanière elle-même constitue en revanche une invention complète du s
 
 Le retour de Napoléon en 1815 conserve ici son ressort : l'insatisfaction politique et l'opportunité d'une reprise du pouvoir.
 Mais les industriels ne doivent plus choisir entre sa restauration et la destruction annoncée de leur marché.
-L'accord économique réduit le nombre de ceux qui pourraient présenter sa cause comme celle de leurs ateliers.
+Le protocole publié en février a déjà fixé le sort de leurs débouchés avant le débarquement de mars.
+Il réduit le nombre de ceux qui pourraient présenter sa cause comme celle de leurs ateliers.
 
 Il retrouve une armée et une partie de la population, sans retrouver une coalition continentale d'intérêts.
+Les Cent-Jours ne défont pas le texte : Napoléon tient Paris, mais les puissances poursuivent à Vienne avec le représentant du roi exilé et signent l'acte final sans lui.
 Les puissances lui opposent de nouveau leurs forces ; son dernier effort militaire échoue durant l'été.
 Le récit ne présume pas que chaque bataille conserve son déroulement réel après huit ans d'écarts matériels.
 
