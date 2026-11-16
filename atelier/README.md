@@ -28,7 +28,7 @@ entité non nommée est retirée ; aucune relation causale n'est extraite.
 | Lecture des images : PDF scanné ou image de page, transcrits par le modèle visuel (`atelier transcrire`) | **Testé** contre le faux serveur et **mesuré** le 10 novembre 2026 sur 179 rendu en PDF scanné, à cinq passes : 0,02 % d'erreur caractère normalisée, aucune année perdue, et une extraction qui ne se sépare de celle du Markdown sur aucune mesure. Mais 3 % des citations retenues recopient une erreur de lecture : chaque événement extrait d'une transcription porte donc la page de l'image où le contrôler. Les niveaux de titre sont faux. Voir `docs/DIAGNOSTIC.md` § 5 |
 | Nemotron sur DGX Spark, sortie structurée vLLM, débit, énergie | **Mesuré du 6 au 8 novembre 2026** sur le Spark : sonde complète, extraction de la démonstration, banc. Rappel 0,75 et précision 1,0 face à la référence de démonstration ; sur 179, dont la référence corrigée à la main est exhaustive, les six consignes du domaine ont été mesurées à cinq passes chacune, et la meilleure médiane de rappel du noyau est 0,659 [0,585–0,780] pour un seuil de 0,85, avec 0,868 de précision, 0,907 de catégories et 0,783 de dates. Sur 335, à cinq passes, 0.6 rend 0,908 [0,862–0,969] de rappel du noyau, seuil franchi, mais 0,816 de dates, et la précision n'y est pas mesurable. Trois rédactions censées corriger le découpage des énumérations ont été mesurées et aucune n'est retenue ; le défaut est signalé par le code. Voir `docs/DIAGNOSTIC.md` § 5 |
 | Mémoire GPU | **Illisible sur GB10** : `nvidia-smi` répond « Not Supported ». La puissance, elle, se lit |
-| Interface Web locale : consultation, correction, export | **Testée** contre le faux modèle (25 tests) et essayée sur une passe réelle de 179 ; aucun correcteur ne s'en est encore servi sur un document entier |
+| Interface Web locale : consultation, correction, export | **Testée** contre le faux modèle (43 tests) et essayée sur une passe réelle de 179 ; la correction des entités, la scission et l'ajout d'un événement (16 novembre 2026) ne sont testés que sur la démonstration. Aucun correcteur ne s'en est encore servi sur un document entier |
 | Coordinateur multi-agents | **Pas encore construit** |
 
 ## Installation
@@ -105,6 +105,26 @@ y compris ceux d'un banc. Elle n'appelle jamais le modèle.
   ou sa description, avec une note. Les décisions vont dans un
   `corrections.json` voisin, lié à l'empreinte du document ; `resultat.json`
   n'est jamais réécrit.
+- **Scinder** un événement fondu — une phrase à trois années rendue en un seul
+  événement — en deux parties ou plus, qui citent chacune un passage du
+  paragraphe de l'événement d'origine et prennent son identifiant suivi d'une
+  lettre (`E012a`, `E012b`…). Une scission s'annule.
+- **Ajouter** un événement que le modèle a omis, identifié `A001`, `A002`… Sa
+  citation doit se trouver dans le document, et une seule fois : une citation
+  qui revient ailleurs ne désigne pas de passage, il faut l'allonger.
+- **Corriger une entité** : la valider ou la rejeter, la renommer d'un nom
+  écrit dans le document, la retyper, ou la fondre dans une autre, qui reçoit
+  ses mentions et ses noms parmi ses `alias`. Les fusions ne s'enchaînent pas.
+  Les noms des événements suivent : un nom renommé ou fondu y est remplacé, un
+  nom rejeté en est retiré avec une alerte.
+
+  Un événement scindé ou ajouté est vérifié par le code comme ceux du modèle,
+  à l'enregistrement puis à l'export : citation retrouvée dans le texte, entités
+  écrites dans son paragraphe, et les mêmes alertes — date posée que le
+  paragraphe n'écrit pas, citation à cheval sur deux phrases, plusieurs années
+  citées sans date —, plus une qui dit d'où il vient et une autre quand sa
+  citation recouvre celle d'un événement du modèle. Sans le document identique
+  à celui de l'extraction, rien de cela ne s'enregistre ni ne s'exporte.
 - **Exporter** : `resultat.corrige.json`, au même schéma, et `frise.csv`. Un
   événement rejeté passe parmi les rejets avec son motif, un événement corrigé
   porte une alerte qui nomme ce que le correcteur a changé, et une date posée à
