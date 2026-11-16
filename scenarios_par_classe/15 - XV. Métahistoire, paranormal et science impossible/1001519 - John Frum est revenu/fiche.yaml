@@ -14,21 +14,35 @@ source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  En 1940, sur l’île de Tanna, dans l’archipel des Nouvelles-Hébrides administré conjointement par la France et le Royaume-Uni, plusieurs communautés mélanésiennes se rassemblent autour d’un mouvement politico-religieux associé à une mystérieuse figure prophétique appelée John Frum. Les adeptes de ce mouvement espèrent une transformation profonde de leur société, le recul de la domination coloniale, le rétablissement de certaines coutumes traditionnelles et l’arrivée d’une prospérité matérielle extraordinaire. Dans cette histoire alternative, John Frum est un être surnaturel réellement présent sur l’île, capable de prendre une apparence humaine et de communiquer avec plusieurs habitants. Les promesses qu’il formule sont authentiques : il dispose du pouvoir d’acheminer vers Tanna de grandes quantités de biens matériels, de modifier certains phénomènes naturels et de provoquer des transformations économiques et politiques majeures. Après avoir disparu pendant plusieurs années, John Frum revient effectivement sur l’île à la fin de la Seconde Guerre mondiale, apportant aux communautés qui l’attendent les ressources promises et contribuant à l’affaiblissement de l’autorité coloniale. Les administrateurs européens découvrent ainsi qu’un mouvement qu’ils avaient considéré comme une agitation religieuse reposait sur l’existence d’une puissance véritablement capable de transformer l’histoire des Nouvelles-Hébrides.
-notes_conception: |-
+  En 1940, sur l’île de Tanna, dans l’archipel des Nouvelles-Hébrides administré conjointement par la France et le Royaume-Uni, plusieurs communautés mélanésiennes se rassemblent autour d’un mouvement politico-religieux associé à une mystérieuse figure prophétique appelée John Frum. Les adeptes de ce mouvement espèrent une transformation profonde de leur société, le recul de la domination coloniale, le rétablissement de certaines coutumes traditionnelles et l’arrivée d’une prospérité matérielle extraordinaire. Dans cette histoire alternative, John Frum est un être surnaturel réellement présent sur l’île, capable de prendre une apparence humaine et de communiquer avec plusieurs habitants. Les promesses qu’il formule sont authentiques : il dispose du pouvoir d’acheminer vers Tanna de grandes quantités de biens matériels, de modifier certains phénomènes naturels et de provoquer des transformations économiques et politiques majeures. Après avoir disparu pendant plusieurs années, John Frum revient
+  effectivement sur l’île à la fin de la Seconde Guerre mondiale, apportant aux communautés qui l’attendent les ressources promises et contribuant à l’affaiblissement de l’autorité coloniale. Les administrateurs européens découvrent ainsi qu’un mouvement qu’ils avaient considéré comme une agitation religieuse reposait sur l’existence d’une puissance véritablement capable de transformer l’histoire des Nouvelles-Hébrides.
+notes_conception: >-
   - Reconstituer les premières manifestations de John Frum et les témoignages concernant son identité.
+
   - Déterminer la nature de cet être, ses capacités et ses motivations.
+
   - Explorer les relations entre John Frum, les traditions spirituelles de Tanna et les croyances chrétiennes introduites par les missions.
+
   - Examiner les différentes interprétations du mouvement selon les communautés locales.
+
   - Reconstituer les réactions des administrations française et britannique.
+
   - Étudier les conséquences de la présence militaire américaine dans l’archipel pendant la Seconde Guerre mondiale.
+
   - Déterminer la nature des ressources promises, leurs moyens d’apparition et leurs effets sur l’économie locale.
+
   - Explorer les rapports entre prospérité matérielle, indépendance politique et maintien des coutumes traditionnelles.
+
   - Examiner la transformation du mouvement après l’accomplissement des promesses de John Frum.
+
   - Étudier les conséquences sur l’histoire de l’indépendance des Nouvelles-Hébrides, devenues le Vanuatu en 1980.
+
   - Ne pas réduire le mouvement à une attente naïve de marchandises occidentales : conserver ses dimensions politiques, sociales et religieuses propres.
+
   - Déterminer ce qui se produit lorsque les autres communautés de l’archipel découvrent qu’un être surnaturel intervient réellement à Tanna.
+
   - Traiter cette branche comme l’accomplissement d’une promesse religieuse et politique, tout en conservant les interprétations diverses des communautés et leurs propres décisions.
+
 
   Cette branche est indépendante des autres scénarios du parcours. Les pouvoirs et le retour de John Frum sont contrefactuels. L’accomplissement de ses promesses ne supprime ni l’histoire coloniale, ni la diversité du mouvement, ni l’action autonome des habitants de Tanna.
 publication:
@@ -54,8 +68,8 @@ entites:
   personnages_libres:
   - John Frum
   organisations:
-  - Mouvement John Frum
-  - Condominium franco-britannique des Nouvelles-Hébrides
+  - mouvement-john-frum
+  - condominium-franco-britannique-des-nouvelles-hebrides
 relations:
   variantes: []
   scenarios_apparentes: []

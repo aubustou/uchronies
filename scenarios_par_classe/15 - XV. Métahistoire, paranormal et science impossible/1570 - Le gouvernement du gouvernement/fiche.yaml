@@ -50,8 +50,8 @@ entites:
   personnages: []
   personnages_libres: []
   organisations:
-  - Groupe Bilderberg
-  - OTAN
+  - groupe-bilderberg
+  - otan
 relations:
   variantes: []
   scenarios_apparentes: []

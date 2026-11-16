@@ -16,18 +16,29 @@ source_idee:
   element: >-
     Faire de certaines observations des rencontres authentiques avec un chanteur ayant volontairement quitté sa vie publique.
 premisse_complete: >-
-  Le 16 août 1977, à Graceland, dans la ville de Memphis, au Tennessee, le chanteur américain Elvis Presley, âgé de 42 ans, organise secrètement sa disparition publique afin d’échapper à la célébrité, à ses obligations professionnelles et aux contraintes personnelles qui dominent son existence. Dans cette histoire alternative, Elvis ne meurt pas ce jour-là : un petit groupe de proches met en scène son décès, fait établir des documents médicaux et administratifs fictifs et organise des funérailles destinées à convaincre le public de sa disparition. Sous une nouvelle identité, Presley quitte le Tennessee et commence une seconde existence à l’écart du monde du spectacle, tout en conservant occasionnellement des contacts clandestins avec certains membres de sa famille. Les témoignages ultérieurs affirmant qu’Elvis a été aperçu vivant après août 1977 correspondent pour certains à de véritables rencontres, mais la multiplication des imitateurs et des fausses observations rend leur identification presque impossible. Pendant plusieurs décennies, le chanteur le plus célèbre du rock américain poursuit ainsi une existence anonyme tandis que le monde entier commémore sa mort.
-notes_conception: |-
+  Le 16 août 1977, à Graceland, dans la ville de Memphis, au Tennessee, le chanteur américain Elvis Presley, âgé de 42 ans, organise secrètement sa disparition publique afin d’échapper à la célébrité, à ses obligations professionnelles et aux contraintes personnelles qui dominent son existence. Dans cette histoire alternative, Elvis ne meurt pas ce jour-là : un petit groupe de proches met en scène son décès, fait établir des documents médicaux et administratifs fictifs et organise des funérailles destinées à convaincre le public de sa disparition. Sous une nouvelle identité, Presley quitte le Tennessee et commence une seconde existence à l’écart du monde du spectacle, tout en conservant occasionnellement des contacts clandestins avec certains membres de sa famille. Les témoignages ultérieurs affirmant qu’Elvis a été aperçu vivant après août 1977 correspondent pour certains à de véritables rencontres, mais la multiplication des imitateurs et des fausses observations rend leur identification
+  presque impossible. Pendant plusieurs décennies, le chanteur le plus célèbre du rock américain poursuit ainsi une existence anonyme tandis que le monde entier commémore sa mort.
+notes_conception: >-
   - Reconstituer la préparation de la disparition et les motivations personnelles d’Elvis.
+
   - Déterminer les moyens médicaux, administratifs et logistiques nécessaires à la simulation de sa mort.
+
   - Identifier le petit nombre de personnes connaissant réellement la vérité.
+
   - Explorer les conséquences psychologiques de l’abandon de sa famille, de sa carrière et de son identité publique.
+
   - Déterminer où il s’établit et comment il finance sa nouvelle existence.
+
   - Examiner s’il continue de chanter, d’enregistrer ou de composer sous une autre identité.
+
   - Étudier les répercussions sur les héritiers, les droits musicaux et la gestion de Graceland.
+
   - Distinguer les observations authentiques d’Elvis des nombreux témoignages erronés ou inventés.
+
   - Explorer les conséquences d’une réapparition publique plusieurs décennies après 1977.
+
   - Conserver la transformation essentielle : Elvis ne devient pas immortel et ne possède aucun pouvoir surnaturel. Il a simplement réussi à quitter sa propre célébrité.
+
 
   Cette branche est indépendante des autres scénarios du parcours. La survie, le décès mis en scène et la nouvelle identité sont contrefactuels. Les fausses observations restent nombreuses et les limites ordinaires de l’âge et de la santé continuent de s’appliquer.
 publication:
@@ -53,7 +64,7 @@ entites:
   personnages_libres:
   - Elvis Presley
   organisations:
-  - Graceland
+  - graceland
 relations:
   variantes: []
   scenarios_apparentes: []

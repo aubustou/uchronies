@@ -14,16 +14,25 @@ source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  À partir des années 1980, en France et au Royaume-Uni, Alain-Daniel Jollois, né en 1964 à Saint-Germain-en-Laye, mène une succession de carrières extraordinaires qu’il dissimule derrière plusieurs identités. Contrairement à l’histoire réelle, dans laquelle ses prétentions lui valent de nombreuses condamnations pour escroquerie et usurpation de fonction, les principales identités professionnelles et sociales qu’il revendique sont authentiques. En 1987, il reçoit effectivement une mission de l’entourage présidentiel français pour préparer une rencontre diplomatique à Amiens entre responsables français, italiens et grecs. Au fil des années, il exerce des activités clandestines pour les services de renseignement britanniques et peut légitimement se prévaloir de liens avec la noblesse écossaise. En 2002, lorsqu’il annonce à Périgueux la préparation d’une production cinématographique liée à Steven Spielberg et la venue de Julia Roberts, il agit réellement pour des professionnels hollywoodiens et dispose des contacts nécessaires à la réalisation du projet. L’accumulation de ses fonctions, de ses noms et de ses relations finit néanmoins par éveiller les soupçons : ses interlocuteurs considèrent progressivement sa véritable biographie comme une succession d’impostures.
-notes_conception: |-
+  À partir des années 1980, en France et au Royaume-Uni, Alain-Daniel Jollois, né en 1964 à Saint-Germain-en-Laye, mène une succession de carrières extraordinaires qu’il dissimule derrière plusieurs identités. Contrairement à l’histoire réelle, dans laquelle ses prétentions lui valent de nombreuses condamnations pour escroquerie et usurpation de fonction, les principales identités professionnelles et sociales qu’il revendique sont authentiques. En 1987, il reçoit effectivement une mission de l’entourage présidentiel français pour préparer une rencontre diplomatique à Amiens entre responsables français, italiens et grecs. Au fil des années, il exerce des activités clandestines pour les services de renseignement britanniques et peut légitimement se prévaloir de liens avec la noblesse écossaise. En 2002, lorsqu’il annonce à Périgueux la préparation d’une production cinématographique liée à Steven Spielberg et la venue de Julia Roberts, il agit réellement pour des professionnels hollywoodiens
+  et dispose des contacts nécessaires à la réalisation du projet. L’accumulation de ses fonctions, de ses noms et de ses relations finit néanmoins par éveiller les soupçons : ses interlocuteurs considèrent progressivement sa véritable biographie comme une succession d’impostures.
+notes_conception: >-
   - Reconstituer les différentes identités revendiquées par Jollois et déterminer les périodes pendant lesquelles chacune correspond à une activité réelle.
+
   - Examiner comment un même individu peut devenir successivement intermédiaire diplomatique, membre de la noblesse écossaise, agent de renseignement et professionnel du cinéma.
+
   - Déterminer les circonstances concrètes des rencontres et des recrutements.
+
   - Explorer les conséquences d’une authentique production hollywoodienne installée à Périgueux en 2002.
+
   - Étudier les conflits entre les obligations de secret d’un agent de renseignement et les exigences de justification imposées par la vie civile.
+
   - Distinguer la véracité contrefactuelle de ses titres et de ses activités de ses comportements financiers et relationnels, qui doivent être examinés séparément.
+
   - Conserver une ironie fondamentale : plus Jollois possède de véritables qualifications, moins son entourage accepte de le croire.
+
   - Explorer une biographie impossible à prouver dans son ensemble, chaque institution ne pouvant confirmer que la partie du parcours qu’elle connaît.
+
 
   Cette branche est indépendante des autres scénarios du parcours. Elle transforme les identités et les missions retenues, sans annuler automatiquement les condamnations historiques, effacer les victimes ou présumer la régularité de toutes ses opérations financières. Les conséquences de chaque activité doivent être reconstruites séparément.
 publication:
@@ -52,9 +61,9 @@ entites:
   - Steven Spielberg
   - Julia Roberts
   organisations:
-  - Présidence de la République française
-  - Services de renseignement britanniques
-  - DreamWorks
+  - presidence-de-la-republique-francaise
+  - services-de-renseignement-britanniques
+  - dreamworks
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -2,13 +2,15 @@ schema_version: 2
 numero: '1327'
 slug: un-faux-macron-declenche-une-vraie-mobilisation-nucleaire
 titre: Un faux Macron déclenche une vraie mobilisation nucléaire
-resume: Le 18 mars 2025, un faux discours présidentiel diffusé à Paris provoque onze minutes de panique et des décisions militaires réelles, sans ordre de frappe. La France réorganise durablement la vérification des alertes, au prix de nouveaux coûts et de nouvelles inégalités.
+resume: >-
+  Le 18 mars 2025, un faux discours présidentiel diffusé à Paris provoque onze minutes de panique et des décisions militaires réelles, sans ordre de frappe. La France réorganise durablement la vérification des alertes, au prix de nouveaux coûts et de nouvelles inégalités.
 date_divergence: '2025-03-18'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: Le 18 mars 2025 à 15 h 42, un accès de prestataire compromis permet de substituer à un direct de Canal 24 une fausse allocution d’Emmanuel Macron annonçant une attaque russe imminente. Onze minutes avant son identification suffisent à provoquer des instructions militaires contradictoires, une panique boursière et une émission d’un SNLE répondant à une demande authentique fondée sur une situation mal appréciée. Aucun ordre d’emploi nucléaire n’est compromis et aucune frappe n’a lieu. Jusqu’au 18 mars 2040, enquêtes, procès partiels et réformes de confirmation transforment la parole publique et les actes préparatoires militaires sans établir publiquement toute la chaîne des commanditaires. Le récit suit aussi les carrières, les pertes financières et les liens familiaux durablement affectés par cette crise.
+premisse_complete: >-
+  Le 18 mars 2025 à 15 h 42, un accès de prestataire compromis permet de substituer à un direct de Canal 24 une fausse allocution d’Emmanuel Macron annonçant une attaque russe imminente. Onze minutes avant son identification suffisent à provoquer des instructions militaires contradictoires, une panique boursière et une émission d’un SNLE répondant à une demande authentique fondée sur une situation mal appréciée. Aucun ordre d’emploi nucléaire n’est compromis et aucune frappe n’a lieu. Jusqu’au 18 mars 2040, enquêtes, procès partiels et réformes de confirmation transforment la parole publique et les actes préparatoires militaires sans établir publiquement toute la chaîne des commanditaires. Le récit suit aussi les carrières, les pertes financières et les liens familiaux durablement affectés par cette crise.
 publication:
   format: scenario
   statut: publie
@@ -34,11 +36,15 @@ lieux_divergence:
 - nom: Paris, France — régie fictive de Canal 24
   latitude: 48.8534
   longitude: 2.3486
-notes_conception: 'La date et l’heure de la bifurcation sont celles du chapitre I et relèvent de la fiction. Le repère cartographique est celui de Paris : le récit ne donne aucune adresse à la régie fictive. Il ne permet pas de situer le SNLE ni de reconstituer ses procédures. Les commanditaires restent partiellement inconnus en 2040.'
+notes_conception: >-
+  La date et l’heure de la bifurcation sont celles du chapitre I et relèvent de la fiction. Le repère cartographique est celui de Paris : le récit ne donne aucune adresse à la régie fictive. Il ne permet pas de situer le SNLE ni de reconstituer ses procédures. Les commanditaires restent partiellement inconnus en 2040.
 editorial:
-  question_centrale: Comment une information fausse peut-elle produire des ordres authentiques, et qui répond de leurs conséquences ?
-  singularite: Onze minutes de contamination de l’appréciation collective, sans piratage de la chaîne nucléaire, sont suivies pendant quinze ans à travers les institutions, les marchés et une famille de sous-marinier.
-  conflit_structurant: Agir assez vite pour protéger sans anticiper un ordre inexistant ; vérifier sans paralyser, et rendre des comptes sans exposer le secret.
+  question_centrale: >-
+    Comment une information fausse peut-elle produire des ordres authentiques, et qui répond de leurs conséquences ?
+  singularite: >-
+    Onze minutes de contamination de l’appréciation collective, sans piratage de la chaîne nucléaire, sont suivies pendant quinze ans à travers les institutions, les marchés et une famille de sous-marinier.
+  conflit_structurant: >-
+    Agir assez vite pour protéger sans anticiper un ordre inexistant ; vérifier sans paralyser, et rendre des comptes sans exposer le secret.
   motifs:
   - etat-et-impossible
   - ordre-et-liberte-liberte-et-ordre
@@ -56,13 +62,14 @@ entites:
   personnages_libres:
   - Gérard Madec
   organisations:
-  - Canal 24
-  - Marine nationale
-  - Armée de l’air et de l’espace
-  - Autorité des marchés financiers
-  - Arcom
-  - ANSSI
+  - canal-24
+  - marine-nationale
+  - armee-de-lair-et-de-lespace
+  - autorite-des-marches-financiers
+  - arcom
+  - anssi
 jaquette:
   fichier: jaquette.png
   credit: Illustration originale générée avec imagegen (outil intégré OpenAI).
-  prompt: 'Use case: illustration-story. Jaquette originale d''un roman d''uchronie politique française contemporaine, image PNG portrait 1024 x 1536, ratio 2:3. Une régie audiovisuelle parisienne en 2025, vue depuis l''épaule d''un technicien portant un casque, sa main hésite au-dessus du pupitre. Sur un grand moniteur, une allocution synthétique d''Emmanuel Macron assis derrière un bureau présidentiel, image impeccable et inquiétante. Les autres écrans montrent seulement des formes lumineuses abstraites, sans caractères. Dans la vitre sombre de la régie, reflet poétique discret d''un sous-marin immergé dans un océan bleu nuit, évoquant la chaîne de conséquences sans explosion ni lancement de missile. Illustration éditoriale réaliste, textures peintes fines, éclairage froid des écrans, petite lumière rouge, atmosphère de doute et de responsabilité, composition sobre et cinématographique. Aucun titre, aucun texte, aucune lettre, aucun chiffre, aucun logo, aucune signature, aucun filigrane.'
+  prompt: >-
+    Use case: illustration-story. Jaquette originale d'un roman d'uchronie politique française contemporaine, image PNG portrait 1024 x 1536, ratio 2:3. Une régie audiovisuelle parisienne en 2025, vue depuis l'épaule d'un technicien portant un casque, sa main hésite au-dessus du pupitre. Sur un grand moniteur, une allocution synthétique d'Emmanuel Macron assis derrière un bureau présidentiel, image impeccable et inquiétante. Les autres écrans montrent seulement des formes lumineuses abstraites, sans caractères. Dans la vitre sombre de la régie, reflet poétique discret d'un sous-marin immergé dans un océan bleu nuit, évoquant la chaîne de conséquences sans explosion ni lancement de missile. Illustration éditoriale réaliste, textures peintes fines, éclairage froid des écrans, petite lumière rouge, atmosphère de doute et de responsabilité, composition sobre et cinématographique. Aucun titre, aucun texte, aucune lettre, aucun chiffre, aucun logo, aucune signature, aucun filigrane.

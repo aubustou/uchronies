@@ -2,30 +2,17 @@ schema_version: 2
 numero: '329'
 slug: mahmud-ecoute-les-marchands
 titre: Mahmud écoute les marchands
-resume: En juin 1511, Mahmud Shah garantit les biens et les recours des marchands de Malacca, privant
-  Albuquerque du soutien local nécessaire à la conquête. Jusqu’en 1605, le port reste indépendant, mais
-  le palais dépend du crédit des grandes maisons et protège inégalement ses habitants.
+resume: >-
+  En juin 1511, Mahmud Shah garantit les biens et les recours des marchands de Malacca, privant Albuquerque du soutien local nécessaire à la conquête. Jusqu’en 1605, le port reste indépendant, mais le palais dépend du crédit des grandes maisons et protège inégalement ses habitants.
 date_divergence: '1511-06-18'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: Le 18 juin 1511, au palais de Malacca, Mahmud Shah limite les surtaxes, les réquisitions
-  et les saisies, organise des recours commerciaux et restitue des biens pour rendre sa promesse crédible.
-  Nina Chatu garantit du riz et les capitaines chinois refusent leur concours organisé aux assaillants.
-  Les débarquements portugais échouent à établir une occupation ravitaillée ; Albuquerque se retire en
-  septembre. Les avances marchandes deviennent ensuite des créances reconnues par le trésor et ses successeurs,
-  restreignant l’arbitraire royal sans créer de représentation populaire. Jusqu’au 31 décembre 1605, Malacca
-  conserve son indépendance face au Portugal, à ses voisins et aux compagnies européennes, au prix d’une
-  dépendance au crédit, de charges accrues sur les campagnes et d’une justice surtout accessible aux grandes
-  maisons. Les Français n’y obtiennent qu’un accès commercial modeste, soumis aux garants et aux règles
-  du port.
-notes_conception: 'Le 18 juin 1511 est la date fictive explicitement fixée au chapitre I, avant la conquête
-  historique de l’été 1511 ; ce n’est pas la date attestée d’un édit. La réforme et ses suites jusqu’en
-  1605 sont uchroniques. Le repère géographique est celui du musée reconstituant le palais au pied de
-  la colline Saint-Paul : il ne prétend pas localiser la salle d’audience disparue. Les dates des fiches
-  de personnes réelles décrivent notre histoire ; elles ne fixent pas leurs destins dans cette branche,
-  notamment pour Ahmad.'
+premisse_complete: >-
+  Le 18 juin 1511, au palais de Malacca, Mahmud Shah limite les surtaxes, les réquisitions et les saisies, organise des recours commerciaux et restitue des biens pour rendre sa promesse crédible. Nina Chatu garantit du riz et les capitaines chinois refusent leur concours organisé aux assaillants. Les débarquements portugais échouent à établir une occupation ravitaillée ; Albuquerque se retire en septembre. Les avances marchandes deviennent ensuite des créances reconnues par le trésor et ses successeurs, restreignant l’arbitraire royal sans créer de représentation populaire. Jusqu’au 31 décembre 1605, Malacca conserve son indépendance face au Portugal, à ses voisins et aux compagnies européennes, au prix d’une dépendance au crédit, de charges accrues sur les campagnes et d’une justice surtout accessible aux grandes maisons. Les Français n’y obtiennent qu’un accès commercial modeste, soumis aux garants et aux règles du port.
+notes_conception: >-
+  Le 18 juin 1511 est la date fictive explicitement fixée au chapitre I, avant la conquête historique de l’été 1511 ; ce n’est pas la date attestée d’un édit. La réforme et ses suites jusqu’en 1605 sont uchroniques. Le repère géographique est celui du musée reconstituant le palais au pied de la colline Saint-Paul : il ne prétend pas localiser la salle d’audience disparue. Les dates des fiches de personnes réelles décrivent notre histoire ; elles ne fixent pas leurs destins dans cette branche, notamment pour Ahmad.
 publication:
   format: scenario
   statut: publie
@@ -47,18 +34,17 @@ relations:
   variantes: []
   scenarios_apparentes: []
 lieux_divergence:
-- nom: Palais du sultan de Malacca — repère du musée reconstitué, au pied de la colline Saint-Paul
+- nom: >-
+    Palais du sultan de Malacca — repère du musée reconstitué, au pied de la colline Saint-Paul
   latitude: 2.1929
   longitude: 102.2504
 editorial:
-  question_centrale: Un souverain peut-il sauver son indépendance en rendant sa parole opposable aux marchands
-    dont il dépend ?
-  singularite: L’échec d’une conquête se joue dans les magasins, les livraisons de riz et le crédit ;
-    la victoire engendre un siècle de procédures commerciales qui survivent à leur fondateur sans abolir
-    les dépendances sociales.
-  conflit_structurant: Le palais veut financer sa défense et disposer de ses recettes ; les grandes maisons
-    conditionnent leurs avances au respect des garanties, dont les campagnes, les artisans et les équipages
-    supportent inégalement le coût.
+  question_centrale: >-
+    Un souverain peut-il sauver son indépendance en rendant sa parole opposable aux marchands dont il dépend ?
+  singularite: >-
+    L’échec d’une conquête se joue dans les magasins, les livraisons de riz et le crédit ; la victoire engendre un siècle de procédures commerciales qui survivent à leur fondateur sans abolir les dépendances sociales.
+  conflit_structurant: >-
+    Le palais veut financer sa défense et disposer de ses recettes ; les grandes maisons conditionnent leurs avances au respect des garanties, dont les campagnes, les artisans et les équipages supportent inégalement le coût.
   motifs:
   - idee-devenue-institution
   - empire-des-flux
@@ -80,6 +66,6 @@ entites:
   - Jean Parmentier
   - Raoul Parmentier
   organisations:
-  - Sultanat de Malacca
-  - Compagnie anglaise des Indes orientales
-  - Compagnie néerlandaise des Indes orientales
+  - sultanat-de-malacca
+  - compagnie-anglaise-des-indes-orientales
+  - compagnie-neerlandaise-des-indes-orientales

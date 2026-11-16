@@ -3,9 +3,7 @@ numero: '263'
 slug: le-varegue-du-caire
 titre: Le Varègue du Caire
 resume: >-
-  En 1043, Harald Sigurdsson entre au service du calife fatimide au Caire. Retenu par ses contrats
-  puis tué en 1064, il manque aux luttes du Nord : sans invasion norvégienne en 1066, Harold peut
-  contenir Guillaume et conserver l’Angleterre.
+  En 1043, Harald Sigurdsson entre au service du calife fatimide au Caire. Retenu par ses contrats puis tué en 1064, il manque aux luttes du Nord : sans invasion norvégienne en 1066, Harold peut contenir Guillaume et conserver l’Angleterre.
 date_divergence: '1043'
 precision_date: annee
 lieux_divergence:
@@ -16,38 +14,18 @@ source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  À l’automne 1043, Harald Sigurdsson gagne Alexandrie puis Le Caire, où al-Mustansir Billah engage
-  ses cinquante-deux compagnons sous contrôle fatimide. Chrétiens et étrangers, ils vivent de soldes,
-  de réquisitions et d’escortes vers le Levant. Les dettes et les fidélités personnelles rendent
-  chaque retour plus coûteux ; Harald reste capitaine sans province ni accès au gouvernement. La
-  chute du vizir al-Yazuri fragilise ses arrangements. Blessé lors d’une escorte de grain, il meurt
-  en Égypte en 1064 ; sa troupe se disperse sans fonder de garde permanente.
+  À l’automne 1043, Harald Sigurdsson gagne Alexandrie puis Le Caire, où al-Mustansir Billah engage ses cinquante-deux compagnons sous contrôle fatimide. Chrétiens et étrangers, ils vivent de soldes, de réquisitions et d’escortes vers le Levant. Les dettes et les fidélités personnelles rendent chaque retour plus coûteux ; Harald reste capitaine sans province ni accès au gouvernement. La chute du vizir al-Yazuri fragilise ses arrangements. Blessé lors d’une escorte de grain, il meurt en Égypte en 1064 ; sa troupe se disperse sans fonder de garde permanente.
 
 
-  Son absence laisse Sven Estridsson négocier une royauté norvégienne après la mort de Magnus en
-  1047. Les résistances locales portent ensuite Hakon Ivarsson au pouvoir, avec Ragnhild et le soutien
-  d’Einar. En 1066, Tostig ne trouve pas de roi norvégien pour envahir l’Angleterre. Harold Godwinson
-  peut concentrer ses forces au sud, différer la bataille et contraindre Guillaume à rembarquer en
-  novembre. Cette issue contingente maintient une Angleterre indépendante et donne à Philippe Ier
-  davantage de marge face à la Normandie, sans unifier le royaume des Francs.
+  Son absence laisse Sven Estridsson négocier une royauté norvégienne après la mort de Magnus en 1047. Les résistances locales portent ensuite Hakon Ivarsson au pouvoir, avec Ragnhild et le soutien d’Einar. En 1066, Tostig ne trouve pas de roi norvégien pour envahir l’Angleterre. Harold Godwinson peut concentrer ses forces au sud, différer la bataille et contraindre Guillaume à rembarquer en novembre. Cette issue contingente maintient une Angleterre indépendante et donne à Philippe Ier davantage de marge face à la Normandie, sans unifier le royaume des Francs.
 
 
-  Au 1er mars 1074, la crise fatimide n’a pas été empêchée par le service du Norvégien. Badr al-Jamali
-  restaure l’autorité militaire au nom d’al-Mustansir, tandis que les survivants cherchent des engagements
-  et le paiement de leurs créances. Les compromis du Nord et de la Manche restent précaires.
+  Au 1er mars 1074, la crise fatimide n’a pas été empêchée par le service du Norvégien. Badr al-Jamali restaure l’autorité militaire au nom d’al-Mustansir, tandis que les survivants cherchent des engagements et le paiement de leurs créances. Les compromis du Nord et de la Manche restent précaires.
 notes_conception: >-
-  Le chapitre I place l’engagement au Caire à l’automne 1043. Seule l’année est retenue : aucun mois
-  ni jour n’est attesté pour cette décision fictive. Le départ historique de Constantinople est souvent
-  situé en 1042 ; les reconstructions de la carrière d’Harald divergent. L’année 1043 est l’ancrage
-  choisi par la branche, non la date d’un recrutement égyptien réel.
+  Le chapitre I place l’engagement au Caire à l’automne 1043. Seule l’année est retenue : aucun mois ni jour n’est attesté pour cette décision fictive. Le départ historique de Constantinople est souvent situé en 1042 ; les reconstructions de la carrière d’Harald divergent. L’année 1043 est l’ancrage choisi par la branche, non la date d’un recrutement égyptien réel.
 
 
-  Les coordonnées repèrent Bayn al-Qasrayn, quartier des anciens palais fatimides, comme lieu représentatif
-  de la présentation au pouvoir cairote ; elles ne désignent pas une cour identifiée. Les effectifs,
-  contrats, missions, personnages secondaires inventés, mort d’Harald en 1064, accession d’Hakon
-  et retrait normand relèvent de la fiction. Les dates des fiches des personnes réelles restent celles
-  de leur biographie historique. L’arrivée de Badr est retenue au début de 1074 ; la datation et
-  l’ampleur de la crise sont discutées.
+  Les coordonnées repèrent Bayn al-Qasrayn, quartier des anciens palais fatimides, comme lieu représentatif de la présentation au pouvoir cairote ; elles ne désignent pas une cour identifiée. Les effectifs, contrats, missions, personnages secondaires inventés, mort d’Harald en 1064, accession d’Hakon et retrait normand relèvent de la fiction. Les dates des fiches des personnes réelles restent celles de leur biographie historique. L’arrivée de Badr est retenue au début de 1074 ; la datation et l’ampleur de la crise sont discutées.
 publication:
   format: scenario
   statut: publie
@@ -71,12 +49,12 @@ relations:
   scenarios_apparentes:
   - le-varegue-qui-devint-romain
 editorial:
-  question_centrale: Comment un prince peut-il transformer le destin de royaumes lointains en restant
-    un capitaine subalterne ?
-  singularite: La solde, les dettes et les escortes immobilisent Harald en Égypte ; son absence agit
-    davantage sur la Manche que ses armes sur le califat.
-  conflit_structurant: Préserver la troupe oblige Harald à renouveler les engagements qui l’éloignent
-    de sa couronne et l’attachent aux factions qu’il voudrait éviter.
+  question_centrale: >-
+    Comment un prince peut-il transformer le destin de royaumes lointains en restant un capitaine subalterne ?
+  singularite: >-
+    La solde, les dettes et les escortes immobilisent Harald en Égypte ; son absence agit davantage sur la Manche que ses armes sur le califat.
+  conflit_structurant: >-
+    Préserver la troupe oblige Harald à renouveler les engagements qui l’éloignent de sa couronne et l’attachent aux factions qu’il voudrait éviter.
   motifs:
   - homme-providentiel
   - centre-contre-peripherie
@@ -102,24 +80,11 @@ entites:
   - aslak-de-viken
   personnages_libres: []
   organisations:
-  - Armée fatimide
-  - Garde varangienne
+  - armee-fatimide
+  - garde-varangienne
 jaquette:
   fichier: jaquette.png
   creation: Illustration originale générée avec l’outil intégré imagegen.
   prompt: >-
-    Use case: historical-scene. Jaquette originale de roman historique sans texte,
-    portrait 2:3, 1024 x 1536. Le Caire fatimide vers 1043. Peinture réaliste sobre
-    aux textures de tempera, lumière poussiéreuse dorée. Dans une cour administrative
-    de brique et de pierre enduite avec arcades simples de l'Égypte du XIe siècle,
-    Harald Sigurdsson, grand capitaine norvégien d'environ trente ans, manteau de
-    laine usé sur cotte de mailles, cheveux blonds attachés, barbe courte, tient sa
-    hache danoise longue verticalement, fer baissé. Il attend devant un intendant
-    en robe de lin et turban qui compte des pièces près de rouleaux et de sacs de
-    grain. Deux compagnons seulement en retrait. Les sacs et la balance font
-    contrepoids visuel à l'arme : un prince devenu mercenaire dépendant d'une
-    administration. Pas de triomphe, ni trône, ni couronne. Architecture fatimide
-    ancienne sans minarets ottomans ni coupoles mameloukes, aucun casque à cornes,
-    aucune armure tardive, aucune pyramide. Composition verticale forte, atmosphère
-    retenue et ambiguë. Aucun texte, aucune lettre lisible, titre, logo, signature
-    ou filigrane.
+    Use case: historical-scene. Jaquette originale de roman historique sans texte, portrait 2:3, 1024 x 1536. Le Caire fatimide vers 1043. Peinture réaliste sobre aux textures de tempera, lumière poussiéreuse dorée. Dans une cour administrative de brique et de pierre enduite avec arcades simples de l'Égypte du XIe siècle, Harald Sigurdsson, grand capitaine norvégien d'environ trente ans, manteau de laine usé sur cotte de mailles, cheveux blonds attachés, barbe courte, tient sa hache danoise longue verticalement, fer baissé. Il attend devant un intendant en robe de lin et turban qui compte des pièces près de rouleaux et de sacs de grain. Deux compagnons seulement en retrait. Les sacs et la balance font contrepoids visuel à l'arme : un prince devenu mercenaire dépendant d'une administration. Pas de triomphe, ni trône, ni couronne. Architecture fatimide ancienne sans minarets ottomans ni coupoles mameloukes, aucun casque à cornes, aucune armure tardive, aucune pyramide. Composition verticale
+    forte, atmosphère retenue et ambiguë. Aucun texte, aucune lettre lisible, titre, logo, signature ou filigrane.

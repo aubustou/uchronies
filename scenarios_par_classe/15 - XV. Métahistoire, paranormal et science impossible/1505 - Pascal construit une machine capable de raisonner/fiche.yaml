@@ -2,33 +2,21 @@ schema_version: 2
 numero: '1505'
 slug: pascal-construit-une-machine-capable-de-raisonner
 titre: Pascal construit une machine capable de raisonner
-resume: À Rouen, le 12 décembre 1642, Pascal fait raisonner un mécanisme sur des propositions. Devenu
-  auxiliaire de la justice royale, le système de Port-Royal transforme la querelle religieuse en
-  lutte pour le contrôle des règles et des archives.
+resume: >-
+  À Rouen, le 12 décembre 1642, Pascal fait raisonner un mécanisme sur des propositions. Devenu auxiliaire de la justice royale, le système de Port-Royal transforme la querelle religieuse en lutte pour le contrôle des règles et des archives.
 date_divergence: '1642-12-12'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'À Rouen, le 12 décembre 1642, Blaise Pascal construit un mécanisme capable de
-  tirer des conséquences de propositions symboliques et de signaler contradictions ou informations
-  manquantes. Cette réussite impossible demeure tributaire des techniques artisanales du XVIIe siècle.
-  Son père Étienne accompagne les premiers essais fiscaux ; les magistrats conservent la responsabilité
-  des décisions.
+premisse_complete: >-
+  À Rouen, le 12 décembre 1642, Blaise Pascal construit un mécanisme capable de tirer des conséquences de propositions symboliques et de signaler contradictions ou informations manquantes. Cette réussite impossible demeure tributaire des techniques artisanales du XVIIe siècle. Son père Étienne accompagne les premiers essais fiscaux ; les magistrats conservent la responsabilité des décisions.
 
 
-  À partir de 1655, un grand système installé près de Port-Royal des Champs examine des dossiers
-  administratifs, juridiques et religieux. Pascal distingue la cohérence logique, les propositions
-  doctrinales reçues et les obligations royales : leurs incompatibilités doivent pouvoir arrêter
-  la machine. Jansénistes, jésuites et commissaires royaux se disputent le choix des entrées, la
-  formation des lecteurs et la conservation des versions. La procédure rend certains jugements plus
-  contestables et plus lisibles, mais accroît aussi leur coût et les inégalités d''accès.
+  À partir de 1655, un grand système installé près de Port-Royal des Champs examine des dossiers administratifs, juridiques et religieux. Pascal distingue la cohérence logique, les propositions doctrinales reçues et les obligations royales : leurs incompatibilités doivent pouvoir arrêter la machine. Jansénistes, jésuites et commissaires royaux se disputent le choix des entrées, la formation des lecteurs et la conservation des versions. La procédure rend certains jugements plus contestables et plus lisibles, mais accroît aussi leur coût et les inégalités d'accès.
 
 
-  Après la mort de Pascal, les besoins de guerre renforcent la tutelle monarchique. En 1709, l''expulsion
-  des religieuses accompagne la saisie des archives et le transfert du service vers Paris. Louis
-  XIV conserve un instrument de conséquence, sans résoudre la querelle de la grâce ni s''affranchir
-  de la responsabilité de choisir les règles.'
+  Après la mort de Pascal, les besoins de guerre renforcent la tutelle monarchique. En 1709, l'expulsion des religieuses accompagne la saisie des archives et le transfert du service vers Paris. Louis XIV conserve un instrument de conséquence, sans résoudre la querelle de la grâce ni s'affranchir de la responsabilité de choisir les règles.
 publication:
   format: scenario
   statut: publie
@@ -55,12 +43,12 @@ lieux_divergence:
   latitude: 49.443
   longitude: 1.1
 editorial:
-  question_centrale: Qui gouverne lorsque la machine tire les conséquences, mais que les hommes choisissent
-    les propositions ?
-  singularite: Une intelligence mécanique sans révolution industrielle rend les contradictions du
-    royaume visibles, sans abolir les privilèges ni les coûts de la justice.
-  conflit_structurant: Port-Royal défend les distinctions et le droit de suspendre la conclusion
-    ; les jésuites et la monarchie revendiquent l’autorité de hiérarchiser les prémisses.
+  question_centrale: >-
+    Qui gouverne lorsque la machine tire les conséquences, mais que les hommes choisissent les propositions ?
+  singularite: >-
+    Une intelligence mécanique sans révolution industrielle rend les contradictions du royaume visibles, sans abolir les privilèges ni les coûts de la justice.
+  conflit_structurant: >-
+    Port-Royal défend les distinctions et le droit de suspendre la conclusion ; les jésuites et la monarchie revendiquent l’autorité de hiérarchiser les prémisses.
   motifs:
   - idee-devenue-institution
   - etat-et-impossible
@@ -84,7 +72,7 @@ entites:
   - Jean Harel
   - Gottfried Wilhelm Leibniz
   organisations:
-  - Port-Royal des Champs
-  - Compagnie de Jésus
-  - Conseil du roi
-  - Chancellerie de France
+  - port-royal-des-champs
+  - compagnie-de-jesus
+  - conseil-du-roi
+  - chancellerie-de-france

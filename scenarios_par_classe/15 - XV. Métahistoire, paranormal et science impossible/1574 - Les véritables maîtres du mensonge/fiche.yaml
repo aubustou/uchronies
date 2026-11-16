@@ -57,7 +57,7 @@ entites:
   personnages_libres:
   - Pavel Krouchevan
   organisations:
-  - Znamia
+  - znamia
 relations:
   variantes: []
   scenarios_apparentes: []

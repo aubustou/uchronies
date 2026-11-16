@@ -98,7 +98,7 @@ def termine_descendance(processus: subprocess.Popen[str], *, session_propre: boo
     """
     if session_propre and hasattr(os, "killpg"):
         try:
-            os.killpg(os.getpgid(processus.pid), signal.SIGKILL)
+            os.killpg(os.getpgid(processus.pid), getattr(signal, "SIGKILL", signal.SIGTERM))
             return
         except OSError:
             pass
@@ -404,7 +404,7 @@ def arguments_agent(executable: str, racine: Path, modele: str | None, sandbox: 
             "--sandbox",
             sandbox,
             "--cd",
-            str(racine),
+            racine.as_posix(),
         ]
         if modele:
             arguments.extend(["--model", modele])

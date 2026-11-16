@@ -58,9 +58,9 @@ entites:
   personnages: []
   personnages_libres: []
   organisations:
-  - CIA
-  - Projet MKULTRA
-  - Sénat des États-Unis
+  - cia
+  - projet-mkultra
+  - senat-des-etats-unis
 relations:
   variantes: []
   scenarios_apparentes: []

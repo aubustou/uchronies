@@ -2,36 +2,21 @@ schema_version: 2
 numero: '732'
 slug: air-france-refuse-larmistice
 titre: Air France refuse l’armistice
-resume: Le 18 juin 1940, un ordre de repli lancé à Marignane sauve une partie des moyens d’Air France.
-  Leur réseau de transport donne aux escales un pouvoir négocié face à de Gaulle, puis lègue aux États
-  décolonisés des droits de desserte, des dettes et des archives disputées.
+resume: >-
+  Le 18 juin 1940, un ordre de repli lancé à Marignane sauve une partie des moyens d’Air France. Leur réseau de transport donne aux escales un pouvoir négocié face à de Gaulle, puis lègue aux États décolonisés des droits de desserte, des dettes et des archives disputées.
 date_divergence: '1940-06-18'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'À Marignane, le 18 juin 1940, le responsable fictif André Veyrenc ordonne le repli
-  vers Alger des équipages, mécaniciens et appareils disponibles et verrouille les retours en métropole.
-  Alger reste un refuge provisoire : les moyens utilisables doivent repartir avant leur immobilisation
-  par les autorités d’armistice. Sous garantie française libre et dépendance matérielle britannique, les
-  exploitants assemblent un réseau de correspondances plutôt qu’une flotte capable de relier directement
-  tous les territoires.
+premisse_complete: >-
+  À Marignane, le 18 juin 1940, le responsable fictif André Veyrenc ordonne le repli vers Alger des équipages, mécaniciens et appareils disponibles et verrouille les retours en métropole. Alger reste un refuge provisoire : les moyens utilisables doivent repartir avant leur immobilisation par les autorités d’armistice. Sous garantie française libre et dépendance matérielle britannique, les exploitants assemblent un réseau de correspondances plutôt qu’une flotte capable de relier directement tous les territoires.
 
 
-  La suspension de l’expédition contre Dakar en 1940 préserve des négociations qui conduisent à un ralliement
-  conflictuel en octobre 1941. Une rupture administrative ouvre Madagascar aux Alliés en novembre. Après
-  la campagne du Levant, le tableau du 18 décembre 1941 relie Dakar, Brazzaville, Beyrouth, Madagascar
-  et Londres par des étapes irrégulières. Le Service interterritorial des transports aériens, créé dans
-  cette branche en mars 1942, partage les décisions entre autorité politique, techniciens, entreprises
-  et administrations coloniales, sans représenter les populations colonisées.
+  La suspension de l’expédition contre Dakar en 1940 préserve des négociations qui conduisent à un ralliement conflictuel en octobre 1941. Une rupture administrative ouvre Madagascar aux Alliés en novembre. Après la campagne du Levant, le tableau du 18 décembre 1941 relie Dakar, Brazzaville, Beyrouth, Madagascar et Londres par des étapes irrégulières. Le Service interterritorial des transports aériens, créé dans cette branche en mars 1942, partage les décisions entre autorité politique, techniciens, entreprises et administrations coloniales, sans représenter les populations colonisées.
 
 
-  La réunification nationale de l’après-guerre reprend les dettes et certains droits de consultation des
-  escales. Les mécaniciens et les manutentionnaires réclament reconnaissance et garanties, tandis que
-  les mêmes appareils servent les secours et la coercition coloniale. Jusqu’au 31 décembre 1962, les indépendances
-  transforment les engagements territoriaux en accords entre États : la continuité des liaisons dépend
-  de contrats, de formations et d’archives comptables qui deviennent aussi des preuves contre les inégalités
-  du réseau.'
+  La réunification nationale de l’après-guerre reprend les dettes et certains droits de consultation des escales. Les mécaniciens et les manutentionnaires réclament reconnaissance et garanties, tandis que les mêmes appareils servent les secours et la coercition coloniale. Jusqu’au 31 décembre 1962, les indépendances transforment les engagements territoriaux en accords entre États : la continuité des liaisons dépend de contrats, de formations et d’archives comptables qui deviennent aussi des preuves contre les inégalités du réseau.
 publication:
   format: scenario
   statut: publie
@@ -55,17 +40,17 @@ relations:
   variantes: []
   scenarios_apparentes: []
 lieux_divergence:
-- nom: Site aéronautique de Marignane, bureaux d’exploitation d’Air France (localisation représentative)
+- nom: >-
+    Site aéronautique de Marignane, bureaux d’exploitation d’Air France (localisation représentative)
   latitude: 43.4466
   longitude: 5.222
 editorial:
-  question_centrale: Que doit la souveraineté politique à ceux qui rendent matériellement possibles ses
-    communications ?
-  singularite: 'Le refus de l’armistice devient une histoire de maintenance, de créances et de manifestes
-    : les compromis des escales survivent à la guerre et se retournent contre l’ordre colonial.'
-  conflit_structurant: L’État veut commander un réseau dont les exploitants détiennent les moyens ; les
-    travailleurs colonisés et les États indépendants réclament ensuite les droits que cette autonomie
-    réservait aux administrations et aux entreprises.
+  question_centrale: >-
+    Que doit la souveraineté politique à ceux qui rendent matériellement possibles ses communications ?
+  singularite: >-
+    Le refus de l’armistice devient une histoire de maintenance, de créances et de manifestes : les compromis des escales survivent à la guerre et se retournent contre l’ordre colonial.
+  conflit_structurant: >-
+    L’État veut commander un réseau dont les exploitants détiennent les moyens ; les travailleurs colonisés et les États indépendants réclament ensuite les droits que cette autonomie réservait aux administrations et aux entreprises.
   motifs:
   - empire-des-flux
   - centre-contre-peripherie
@@ -83,24 +68,14 @@ entites:
   - max-hymans
   personnages_libres: []
   organisations:
-  - Air France
-  - France libre
-  - Lignes aériennes militaires
-  - Service interterritorial des transports aériens
-  - Comité français de libération nationale
-notes_conception: L’ordre du 18 juin 1940 à 16 heures, les inventaires, les accords et le Service sont
-  fictifs. La date de divergence est celle explicitement donnée au chapitre I ; elle ne désigne pas une
-  décision historique d’Air France. Les coordonnées publiées par l’aéroport Marseille Provence représentent
-  le site de Marignane, sans prétendre localiser un bureau de 1940. Les ralliements anticipés de Dakar
-  et Madagascar restent les conséquences les plus incertaines. Le récit prolonge le rôle de Cayla au-delà
-  de son remplacement historique d’avril 1941, sans expliciter ce maintien. André Veyrenc est ici un cadre
-  fictif d’Air France, distinct de l’ingénieur homonyme du parcours du Panama à l’orbite ; aucun lien
-  d’incarnation ou d’inspiration n’est établi par le texte.
+  - air-france
+  - france-libre
+  - lignes-aeriennes-militaires
+  - service-interterritorial-des-transports-aeriens
+  - comite-francais-de-liberation-nationale
+notes_conception: >-
+  L’ordre du 18 juin 1940 à 16 heures, les inventaires, les accords et le Service sont fictifs. La date de divergence est celle explicitement donnée au chapitre I ; elle ne désigne pas une décision historique d’Air France. Les coordonnées publiées par l’aéroport Marseille Provence représentent le site de Marignane, sans prétendre localiser un bureau de 1940. Les ralliements anticipés de Dakar et Madagascar restent les conséquences les plus incertaines. Le récit prolonge le rôle de Cayla au-delà de son remplacement historique d’avril 1941, sans expliciter ce maintien. André Veyrenc est ici un cadre fictif d’Air France, distinct de l’ingénieur homonyme du parcours du Panama à l’orbite ; aucun lien d’incarnation ou d’inspiration n’est établi par le texte.
 jaquette:
-  prompt: 'Jaquette historique peinte, portrait 1024 × 1536. Marignane, juin 1940 : depuis l’ombre d’un
-    hangar, hydravion commercial français quadrimoteur à coque inspiré du Lioré et Olivier H 246, argent
-    patiné, amarré sur l’étang. Mécaniciens civils en bleus usés chargeant une caisse de pièces et des
-    sacs postaux vierges sur un chariot ; une valise familiale laissée près du hangar. Lumière méditerranéenne
-    dorée, bleu ardoise et ocre, profondeur vers l’horizon. Travail collectif et fragilité matérielle,
-    vêtements et matériels de 1940. Aucun titre, texte, logo, insigne ni signature.'
+  prompt: >-
+    Jaquette historique peinte, portrait 1024 × 1536. Marignane, juin 1940 : depuis l’ombre d’un hangar, hydravion commercial français quadrimoteur à coque inspiré du Lioré et Olivier H 246, argent patiné, amarré sur l’étang. Mécaniciens civils en bleus usés chargeant une caisse de pièces et des sacs postaux vierges sur un chariot ; une valise familiale laissée près du hangar. Lumière méditerranéenne dorée, bleu ardoise et ocre, profondeur vers l’horizon. Travail collectif et fragilité matérielle, vêtements et matériels de 1940. Aucun titre, texte, logo, insigne ni signature.
   outil: image_gen (outil intégré)

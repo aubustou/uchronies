@@ -16,21 +16,35 @@ source_idee:
   element: >-
     Rendre physiquement réel l’agresseur aux capacités extraordinaires décrit dans les récits retenus, sans authentifier automatiquement les fictions et les apparitions tardives.
 premisse_complete: >-
-  À l’automne 1837, dans les faubourgs de Londres, au Royaume-Uni, plusieurs habitants signalent les apparitions d’une silhouette nocturne inquiétante, vêtue d’une cape et capable d’effectuer des bonds d’une hauteur et d’une longueur extraordinaires. Dans la soirée du 20 février 1838, à Bow, dans l’est de Londres, Jane Alsop est attaquée par cet individu, bientôt surnommé Spring-Heeled Jack, qui présente des yeux flamboyants, des griffes d’apparence métallique et la capacité de projeter des flammes bleues et blanches depuis sa bouche. Dans cette histoire alternative, les témoignages extraordinaires sont authentiques : Spring-Heeled Jack est un être physiquement réel, doté de capacités de locomotion et de propriétés corporelles inconnues de la biologie humaine, dont les apparitions provoquent une véritable panique dans l’Angleterre victorienne. Les autorités policières tentent de capturer un agresseur dont les capacités dépassent celles des hommes ordinaires, tandis que ses manifestations continuent de nourrir des témoignages, des récits populaires et des enquêtes au cours des décennies suivantes.
-notes_conception: |-
+  À l’automne 1837, dans les faubourgs de Londres, au Royaume-Uni, plusieurs habitants signalent les apparitions d’une silhouette nocturne inquiétante, vêtue d’une cape et capable d’effectuer des bonds d’une hauteur et d’une longueur extraordinaires. Dans la soirée du 20 février 1838, à Bow, dans l’est de Londres, Jane Alsop est attaquée par cet individu, bientôt surnommé Spring-Heeled Jack, qui présente des yeux flamboyants, des griffes d’apparence métallique et la capacité de projeter des flammes bleues et blanches depuis sa bouche. Dans cette histoire alternative, les témoignages extraordinaires sont authentiques : Spring-Heeled Jack est un être physiquement réel, doté de capacités de locomotion et de propriétés corporelles inconnues de la biologie humaine, dont les apparitions provoquent une véritable panique dans l’Angleterre victorienne. Les autorités policières tentent de capturer un agresseur dont les capacités dépassent celles des hommes ordinaires, tandis que ses manifestations
+  continuent de nourrir des témoignages, des récits populaires et des enquêtes au cours des décennies suivantes.
+notes_conception: >-
   - Déterminer la nature de Spring-Heeled Jack : individu humain transformé, représentant d’une espèce inconnue, créature surnaturelle ou être disposant d’une technologie inhabituelle.
+
   - Examiner la physiologie ou les dispositifs permettant ses bonds gigantesques, sa vitesse et ses déplacements sur les toits.
+
   - Expliquer les flammes projetées depuis sa bouche, ses yeux lumineux et ses griffes.
+
   - Reconstituer les attaques documentées, notamment celles rapportées par Jane Alsop et Lucy Scales en 1838.
+
   - Explorer les méthodes de la police métropolitaine, les difficultés de capture et les réactions des autorités.
+
   - Examiner les apparitions ultérieures, notamment à Aldershot en 1877, afin de déterminer si elles concernent le même individu, d’autres créatures ou des imitateurs.
+
   - Étudier la transformation d’un agresseur véritable en personnage de la littérature populaire victorienne.
+
   - Déterminer ses motivations : cruauté, curiosité, volonté de provoquer la peur ou objectifs incompréhensibles pour les humains.
+
   - Explorer la réaction de la science victorienne si un être possédant des capacités physiques extraordinaires est finalement capturé.
+
   - Ne pas rendre automatiquement authentiques toutes les anecdotes tardives ou les récits littéraires de Spring-Heeled Jack : conserver la distinction entre les témoignages historiques et les inventions ultérieures.
+
   - Faire du contact volontaire avec les humains et de l’agression un problème de coexistence, plutôt que de réduire l’intrigue à la découverte zoologique d’une espèce cachée.
+
   - Si les apparitions s’étendent sur plusieurs décennies, choisir entre longévité extraordinaire, pluralité d’individus, reproduction du phénomène et imitateurs, en établissant les indices qui permettent de les distinguer.
+
   - Vérifier séparément la date de chaque témoignage, les faits qu’il décrit et les capacités ajoutées par ses reprises ; ne pas attribuer les bonds gigantesques à tous les comptes rendus d’agression.
+
 
   Cette branche est indépendante des autres scénarios du parcours. Les récits d’époque attestent des témoignages et une circulation médiatique ; les propriétés extraordinaires de l’agresseur sont rendues réelles par l’uchronie. Les catégories de démon, de monstre ou de visiteur extraterrestre restent des interprétations à examiner.
 publication:
@@ -59,7 +73,7 @@ entites:
   - Jane Alsop
   - Lucy Scales
   organisations:
-  - Metropolitan Police
+  - metropolitan-police
 relations:
   variantes: []
   scenarios_apparentes: []

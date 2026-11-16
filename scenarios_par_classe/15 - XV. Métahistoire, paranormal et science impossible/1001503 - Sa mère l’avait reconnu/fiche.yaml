@@ -14,16 +14,25 @@ source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  En 1865, à Wagga Wagga, dans la colonie britannique de Nouvelle-Galles du Sud, un boucher connu sous le nom de Thomas Castro affirme être Roger Charles Tichborne, héritier d’une importante famille aristocratique anglaise présumé mort depuis la disparition du navire Bella au large de l’Amérique du Sud en 1854. Dans cette histoire alternative, l’homme est véritablement Roger Tichborne : il a survécu au naufrage, a traversé plusieurs pays sous des identités d’emprunt et s’est établi en Australie après des années d’errance et de transformations personnelles. Lorsqu’il revient en Angleterre à la fin de 1866, sa mère, Henriette Felicité Tichborne, reconnaît correctement son fils disparu. Pourtant, sa transformation physique, son comportement, ses lacunes linguistiques et la confusion entre son identité et celle d’Arthur Orton, un autre Britannique passé par l’Australie, conduisent la justice à rejeter sa revendication successorale. L’héritier légitime est ainsi traité comme un imposteur et risque une condamnation pour avoir affirmé sa véritable identité.
-notes_conception: |-
+  En 1865, à Wagga Wagga, dans la colonie britannique de Nouvelle-Galles du Sud, un boucher connu sous le nom de Thomas Castro affirme être Roger Charles Tichborne, héritier d’une importante famille aristocratique anglaise présumé mort depuis la disparition du navire Bella au large de l’Amérique du Sud en 1854. Dans cette histoire alternative, l’homme est véritablement Roger Tichborne : il a survécu au naufrage, a traversé plusieurs pays sous des identités d’emprunt et s’est établi en Australie après des années d’errance et de transformations personnelles. Lorsqu’il revient en Angleterre à la fin de 1866, sa mère, Henriette Felicité Tichborne, reconnaît correctement son fils disparu. Pourtant, sa transformation physique, son comportement, ses lacunes linguistiques et la confusion entre son identité et celle d’Arthur Orton, un autre Britannique passé par l’Australie, conduisent la justice à rejeter sa revendication successorale. L’héritier légitime est ainsi traité comme un imposteur et risque
+  une condamnation pour avoir affirmé sa véritable identité.
+notes_conception: >-
   - Reconstituer la survie de Roger Tichborne après le naufrage de 1854 et ses déplacements jusqu’en Australie.
+
   - Déterminer les événements susceptibles d’expliquer ses transformations physiques, ses pertes de mémoire et ses difficultés à parler français.
+
   - Identifier le véritable Arthur Orton et retracer les circonstances de la confusion entre les deux hommes.
+
   - Explorer les intérêts de la famille Tichborne, de ses administrateurs et des bénéficiaires de la succession.
+
   - Examiner le rôle de Lady Tichborne et les raisons de sa confiance dans le prétendant.
+
   - Développer les procès civils et pénaux en conservant la possibilité d’une erreur judiciaire historiquement crédible.
+
   - Étudier la mobilisation populaire autour du prétendant et les conflits sociaux entre ses partisans et les élites britanniques.
+
   - Explorer les conséquences d’une preuve décisive découverte après sa condamnation.
+
 
   Cette branche est indépendante des autres scénarios du parcours. Roger Tichborne et Arthur Orton sont deux individus distincts. Thomas Castro est ici une identité d’emprunt de Roger ; la confusion judiciaire doit être reconstruite sans faire du même homme simultanément Roger et Orton.
 publication:
@@ -52,7 +61,7 @@ entites:
   - Arthur Orton
   - Henriette Felicité Tichborne
   organisations:
-  - Famille Tichborne
+  - famille-tichborne
 relations:
   variantes: []
   scenarios_apparentes: []

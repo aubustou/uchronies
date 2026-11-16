@@ -2,38 +2,23 @@ schema_version: 2
 numero: '368'
 slug: la-revolution-des-granges-rondes
 titre: La révolution des granges rondes
-resume: En 1756, à la Rivière, Léonard Chabrol organise des commandes de charpentes sur gabarits
-  communs. Un siècle de contrôles et de formation fait du Limousin un foyer régional de savoir-faire,
-  sans industrialisation générale ni partage égal des gains.
+resume: >-
+  En 1756, à la Rivière, Léonard Chabrol organise des commandes de charpentes sur gabarits communs. Un siècle de contrôles et de formation fait du Limousin un foyer régional de savoir-faire, sans industrialisation générale ni partage égal des gains.
 date_divergence: '1756-10-18'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Le 18 octobre 1756, au domaine de la Rivière, Léonard Chabrol essaie des pièces
-  préparées sur un même gabarit et inscrit les corrections sur le modèle. Avec Martial Veyssière,
-  il garantit des pièces compatibles plutôt qu''une identité absolue ; plusieurs propriétaires financent
-  les outils et groupent leurs commandes par l''entremise de Pierre Leymarie.
+premisse_complete: >-
+  Le 18 octobre 1756, au domaine de la Rivière, Léonard Chabrol essaie des pièces préparées sur un même gabarit et inscrit les corrections sur le modèle. Avec Martial Veyssière, il garantit des pièces compatibles plutôt qu'une identité absolue ; plusieurs propriétaires financent les outils et groupent leurs commandes par l'entremise de Pierre Leymarie.
 
-  Les relais agricoles et l''intendance donnent une visibilité limitée au procédé, qui se détache
-  rapidement des granges ovalaires pour servir surtout des travées droites. Les défauts du bois,
-  les copies inexactes, le transport et le crédit imposent des contrôles et des contrats plus précis.
-  Les économies profitent inégalement aux propriétaires, entrepreneurs et travailleurs.
+  Les relais agricoles et l'intendance donnent une visibilité limitée au procédé, qui se détache rapidement des granges ovalaires pour servir surtout des travées droites. Les défauts du bois, les copies inexactes, le transport et le crédit imposent des contrôles et des contrats plus précis. Les économies profitent inégalement aux propriétaires, entrepreneurs et travailleurs.
 
-  La Révolution, le système métrique et quelques marchés militaires remanient le réseau sans changer
-  l''histoire politique française. Marguerite Veyssière consolide la traçabilité et la prudence financière
-  de son atelier. Une convention privée de comparaison des modèles apparaît en 1818 ; les formations
-  et vérifications circulent plus facilement que les charpentes.
+  La Révolution, le système métrique et quelques marchés militaires remanient le réseau sans changer l'histoire politique française. Marguerite Veyssière consolide la traçabilité et la prudence financière de son atelier. Une convention privée de comparaison des modèles apparaît en 1818 ; les formations et vérifications circulent plus facilement que les charpentes.
 
-  En octobre 1856, dix-neuf établissements correspondent avec le cercle. Le Limousin conserve une
-  compétence reconnue, mais des fabricants mieux capitalisés captent une part de la production. La
-  mémoire célèbre les granges rondes et l''inventeur unique là où la réussite dépendait surtout des
-  corrections collectives, du financement et de la transmission des règles.'
-notes_conception: Le 18 octobre 1756 est la date interne de l'essai fictif du chapitre I, non une
-  date historique attestée. La notice patrimoniale date la grange du milieu du XVIIIe siècle et relève
-  1756 sur le linteau du logis. Les familles d'artisans, leurs contrats et les statistiques du réseau
-  sont inventés. Le charpentier Léonard Chabrol est distinct du notaire homonyme de Lubersac déjà
-  présent dans le corpus.
+  En octobre 1856, dix-neuf établissements correspondent avec le cercle. Le Limousin conserve une compétence reconnue, mais des fabricants mieux capitalisés captent une part de la production. La mémoire célèbre les granges rondes et l'inventeur unique là où la réussite dépendait surtout des corrections collectives, du financement et de la transmission des règles.
+notes_conception: >-
+  Le 18 octobre 1756 est la date interne de l'essai fictif du chapitre I, non une date historique attestée. La notice patrimoniale date la grange du milieu du XVIIIe siècle et relève 1756 sur le linteau du logis. Les familles d'artisans, leurs contrats et les statistiques du réseau sont inventés. Le charpentier Léonard Chabrol est distinct du notaire homonyme de Lubersac déjà présent dans le corpus.
 publication:
   format: scenario
   statut: publie
@@ -58,12 +43,12 @@ lieux_divergence:
   latitude: 45.45842
   longitude: 1.28521
 editorial:
-  question_centrale: Qui possède la mesure et qui recueille les gains quand un savoir de chantier
-    devient une méthode transmissible ?
-  singularite: Un siècle de charpenterie rurale suit les corrections, les contrats et les comptes
-    plutôt qu'une invention miraculeuse ; le succès du procédé fait reculer sa forme ovalaire d'origine.
-  conflit_structurant: Diffuser les modèles pour étendre le marché ou en garder le contrôle pour
-    rémunérer les ateliers, sans garantir aux travailleurs une part des gains.
+  question_centrale: >-
+    Qui possède la mesure et qui recueille les gains quand un savoir de chantier devient une méthode transmissible ?
+  singularite: >-
+    Un siècle de charpenterie rurale suit les corrections, les contrats et les comptes plutôt qu'une invention miraculeuse ; le succès du procédé fait reculer sa forme ovalaire d'origine.
+  conflit_structurant: >-
+    Diffuser les modèles pour étendre le marché ou en garder le contrôle pour rémunérer les ateliers, sans garantir aux travailleurs une part des gains.
   motifs:
   - idee-devenue-institution
   - gardiens-de-continuite
@@ -84,6 +69,6 @@ entites:
   - Pétronille Besse
   - Antoine Chabrol
   organisations:
-  - Société royale d’agriculture de Limoges
-  - Société d’agriculture, des sciences et des arts de la Haute-Vienne
-  - Cercle de comparaison des modèles
+  - societe-royale-dagriculture-de-limoges
+  - societe-dagriculture-des-sciences-et-des-arts-de-la-haute-vienne
+  - cercle-de-comparaison-des-modeles

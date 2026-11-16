@@ -2,32 +2,17 @@ schema_version: 2
 numero: '100703'
 slug: banska-bystrica-tient
 titre: Banská Bystrica tient
-resume: 'Le 30 août 1944, Talský reste à Prešov et ordonne aux deux divisions orientales de résister
-  au désarmement. Leurs noyaux préservés permettent à Banská Bystrica de tenir jusqu’à la jonction
-  soviétique de février 1945 : la Slovaquie gagne des institutions plus solides, sans échapper au
-  monopole communiste.'
+resume: >-
+  Le 30 août 1944, Talský reste à Prešov et ordonne aux deux divisions orientales de résister au désarmement. Leurs noyaux préservés permettent à Banská Bystrica de tenir jusqu’à la jonction soviétique de février 1945 : la Slovaquie gagne des institutions plus solides, sans échapper au monopole communiste.
 date_divergence: '1944-08-30'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: Le 30 août 1944 au soir, Viliam Talský reste au quartier général de Prešov et
-  délègue la liaison aérienne avec les Soviétiques. Il ordonne de refuser le désarmement et de préparer
-  le repli. Les noyaux opérationnels des deux divisions orientales, avec une partie de leur artillerie
-  et de leurs transmissions, rejoignent le centre insurgé. Au prix d’évacuations, de réquisitions
-  et de pertes civiles, le réduit de Banská Bystrica conserve une armée et une administration jusqu’à
-  la jonction de février 1945. Cette continuité renforce les garanties administratives slovaques
-  négociées au printemps 1945, mais ne prévient ni la prise du pouvoir communiste de février 1948
-  ni les purges. Au 29 août 1964, les institutions nationales subsistent sous tutelle du parti ;
-  les archives et les témoins contestent une mémoire officielle qui confisque leur victoire. La France
-  gagne surtout des liens humains et des services combattants mieux attestés, sans influence stratégique
-  nouvelle.
-notes_conception: 'La décision de rester et l’ordre donné à 21 h sont contrefactuels ; la décision
-  réelle de partir est située le soir du 30 août, avant le vol du 31 août et le désarmement allemand.
-  Les dates opérationnelles et les garanties institutionnelles ultérieures relèvent de la branche
-  alternative. Le repère cartographique désigne la ville de Prešov : l’adresse exacte du quartier
-  général n’est pas établie. Les dates des personnages réels décrivent leur biographie historique,
-  distincte des destins modifiés dans le récit.'
+premisse_complete: >-
+  Le 30 août 1944 au soir, Viliam Talský reste au quartier général de Prešov et délègue la liaison aérienne avec les Soviétiques. Il ordonne de refuser le désarmement et de préparer le repli. Les noyaux opérationnels des deux divisions orientales, avec une partie de leur artillerie et de leurs transmissions, rejoignent le centre insurgé. Au prix d’évacuations, de réquisitions et de pertes civiles, le réduit de Banská Bystrica conserve une armée et une administration jusqu’à la jonction de février 1945. Cette continuité renforce les garanties administratives slovaques négociées au printemps 1945, mais ne prévient ni la prise du pouvoir communiste de février 1948 ni les purges. Au 29 août 1964, les institutions nationales subsistent sous tutelle du parti ; les archives et les témoins contestent une mémoire officielle qui confisque leur victoire. La France gagne surtout des liens humains et des services combattants mieux attestés, sans influence stratégique nouvelle.
+notes_conception: >-
+  La décision de rester et l’ordre donné à 21 h sont contrefactuels ; la décision réelle de partir est située le soir du 30 août, avant le vol du 31 août et le désarmement allemand. Les dates opérationnelles et les garanties institutionnelles ultérieures relèvent de la branche alternative. Le repère cartographique désigne la ville de Prešov : l’adresse exacte du quartier général n’est pas établie. Les dates des personnages réels décrivent leur biographie historique, distincte des destins modifiés dans le récit.
 publication:
   format: scenario
   statut: publie
@@ -53,13 +38,12 @@ lieux_divergence:
   latitude: 49.00167
   longitude: 21.23944
 editorial:
-  question_centrale: Une insurrection victorieuse peut-elle préserver les droits d’une nation lorsque
-    son héritage est confisqué par un parti unique ?
-  singularite: 'Le récit suit autant les reçus de réquisition, les hôpitaux et les archives que les
-    opérations : la continuité du réduit sauve des institutions et des preuves, sans garantir les
-    libertés.'
-  conflit_structurant: La légitimité nationale acquise par une coalition antifasciste se heurte à
-    la centralisation communiste et à son monopole sur la mémoire de la victoire.
+  question_centrale: >-
+    Une insurrection victorieuse peut-elle préserver les droits d’une nation lorsque son héritage est confisqué par un parti unique ?
+  singularite: >-
+    Le récit suit autant les reçus de réquisition, les hôpitaux et les archives que les opérations : la continuité du réduit sauve des institutions et des preuves, sans garantir les libertés.
+  conflit_structurant: >-
+    La légitimité nationale acquise par une coalition antifasciste se heurte à la centralisation communiste et à son monopole sur la mémoire de la victoire.
   motifs:
   - victoire-empoisonnee
   - centre-contre-peripherie
@@ -85,23 +69,14 @@ entites:
   personnages_libres:
   - Jozef Tiso
   organisations:
-  - Conseil national slovaque
-  - Armée de Slovaquie orientale
-  - Armée rouge
-  - Parti démocrate slovaque
-  - Parti communiste slovaque
+  - conseil-national-slovaque
+  - armee-de-slovaquie-orientale
+  - armee-rouge
+  - parti-democrate-slovaque
+  - parti-communiste-slovaque
 jaquette:
-  prompt: 'Use case: historical-scene. Jaquette originale d’uchronie, illustration picturale réaliste
-    sobre, portrait 1024 × 1536, sans aucun texte, titre, logo ni signature. Slovaquie centrale,
-    hiver 1944-1945 : au premier plan, un sous-officier slovaque en manteau de laine kaki usé près
-    d’un téléphone de campagne et d’un carnet ouvert dont les marques sont illisibles ; à ses côtés
-    une infirmière en manteau civil transporte une caisse médicale sans inscriptions. Derrière eux
-    une pièce d’artillerie tractée par des chevaux et quelques soldats rejoignent un réduit défensif
-    dans une vallée enneigée ; au fond les toits anciens et le clocher de Banská Bystrica, montagnes
-    boisées des Carpates dans la brume. Lumière chaude d’une fenêtre face au bleu gris du froid,
-    endurance coûteuse, fatigue et dignité, aucune célébration triomphale. Équipement crédible de
-    l’armée slovaque de 1944, aucune arme moderne, aucun monument construit après guerre, aucun drapeau
-    ou emblème nazi. Composition verticale lisible, détails matériels du ravitaillement, texture
-    de peinture à l’huile fine.'
-  credit: Illustration originale générée avec l’outil imagegen d’OpenAI ; scène contrefactuelle,
-    non documentaire.
+  prompt: >-
+    Use case: historical-scene. Jaquette originale d’uchronie, illustration picturale réaliste sobre, portrait 1024 × 1536, sans aucun texte, titre, logo ni signature. Slovaquie centrale, hiver 1944-1945 : au premier plan, un sous-officier slovaque en manteau de laine kaki usé près d’un téléphone de campagne et d’un carnet ouvert dont les marques sont illisibles ; à ses côtés une infirmière en manteau civil transporte une caisse médicale sans inscriptions. Derrière eux une pièce d’artillerie tractée par des chevaux et quelques soldats rejoignent un réduit défensif dans une vallée enneigée ; au fond les toits anciens et le clocher de Banská Bystrica, montagnes boisées des Carpates dans la brume. Lumière chaude d’une fenêtre face au bleu gris du froid, endurance coûteuse, fatigue et dignité, aucune célébration triomphale. Équipement crédible de l’armée slovaque de 1944, aucune arme moderne, aucun monument construit après guerre, aucun drapeau ou emblème nazi. Composition verticale lisible,
+    détails matériels du ravitaillement, texture de peinture à l’huile fine.
+  credit: >-
+    Illustration originale générée avec l’outil imagegen d’OpenAI ; scène contrefactuelle, non documentaire.

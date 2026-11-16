@@ -3,14 +3,13 @@ numero: '1009'
 slug: la-france-intervient-directement-en-algerie
 titre: La France intervient directement en Algérie
 resume: >-
-  Le 26 août 1995, la bombe réelle mais défaillante du TGV à Cailloux-sur-Fontaines fait 37 morts.
-  Paris transforme alors un plan d’évacuation en intervention côtière limitée, qui empoisonne durablement la relation franco-algérienne.
+  Le 26 août 1995, la bombe réelle mais défaillante du TGV à Cailloux-sur-Fontaines fait 37 morts. Paris transforme alors un plan d’évacuation en intervention côtière limitée, qui empoisonne durablement la relation franco-algérienne.
 date_divergence: '1995-08-26'
 precision_date: jour
 lieux_divergence:
-  - nom: Cailloux-sur-Fontaines, France
-    latitude: 45.8528
-    longitude: 4.8750
+- nom: Cailloux-sur-Fontaines, France
+  latitude: 45.8528
+  longitude: 4.875
 entites:
   personnages:
   - jacques-chirac
@@ -21,18 +20,14 @@ entites:
   personnages_libres:
   - Mourad Belkacem
   organisations:
-  - Sonatrach
-  - Groupe islamique armé
-  - Agence de coordination franco-algérienne
+  - sonatrach
+  - groupe-islamique-arme
+  - agence-de-coordination-franco-algerienne
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Le 26 août 1995, l’engin du GIA qui, dans l’histoire établie, échoue au passage d’un TGV à
-  Cailloux-sur-Fontaines explose et fait 37 morts. Après les attentats de l’été, Paris fait d’un plan
-  d’évacuation une intervention limitée pour les ports et les installations gazières algériennes ; cette
-  présence, pensée comme provisoire, durcit la guerre, abîme les droits en France et laisse une mémoire
-  durable de souveraineté blessée.
+  Le 26 août 1995, l’engin du GIA qui, dans l’histoire établie, échoue au passage d’un TGV à Cailloux-sur-Fontaines explose et fait 37 morts. Après les attentats de l’été, Paris fait d’un plan d’évacuation une intervention limitée pour les ports et les installations gazières algériennes ; cette présence, pensée comme provisoire, durcit la guerre, abîme les droits en France et laisse une mémoire durable de souveraineté blessée.
 publication:
   format: scenario
   statut: publie

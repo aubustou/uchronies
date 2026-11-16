@@ -2,31 +2,21 @@ schema_version: 2
 numero: '1515'
 slug: la-france-annexe-la-lune-en-1902
 titre: La France annexe la Lune en 1902
-resume: Le 18 septembre 1902, les Sélénites répondent au film de Méliès dans son studio de Montreuil.
-  La France proclame l’annexion de la Lune, puis doit convertir sa prétention impériale en une concession
-  technique négociée avec ses habitants.
+resume: >-
+  Le 18 septembre 1902, les Sélénites répondent au film de Méliès dans son studio de Montreuil. La France proclame l’annexion de la Lune, puis doit convertir sa prétention impériale en une concession technique négociée avec ses habitants.
 date_divergence: '1902-09-18'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Le 18 septembre 1902, une pellicule reçoit à Montreuil des images émises par
-  une société lunaire qui a pris Le Voyage dans la Lune pour un mandat diplomatique. La République
-  revendique le satellite avant de recevoir Sérek, représentant du Conseil des Bassins, puis installe
-  avec son accord un passage matériel de faible capacité.
+premisse_complete: >-
+  Le 18 septembre 1902, une pellicule reçoit à Montreuil des images émises par une société lunaire qui a pris Le Voyage dans la Lune pour un mandat diplomatique. La République revendique le satellite avant de recevoir Sérek, représentant du Conseil des Bassins, puis installe avec son accord un passage matériel de faible capacité.
 
 
-  De 1902 à 1932, Méliès, le machiniste Auguste Vautrin et la coloriste Louise Chabert découvrent
-  le coût humain et matériel de cette diplomatie filmée. Les traductions corrigent la souveraineté
-  proclamée ; les opérateurs lunaires réclament le droit de consentir aux contrats qui engagent leurs
-  installations. Ni les échanges spécialisés ni la neutralité sélénite n’empêchent la Grande Guerre
-  ou la crise économique terrestre.
+  De 1902 à 1932, Méliès, le machiniste Auguste Vautrin et la coloriste Louise Chabert découvrent le coût humain et matériel de cette diplomatie filmée. Les traductions corrigent la souveraineté proclamée ; les opérateurs lunaires réclament le droit de consentir aux contrats qui engagent leurs installations. Ni les échanges spécialisés ni la neutralité sélénite n’empêchent la Grande Guerre ou la crise économique terrestre.
 
 
-  L’internationalisation du contact à Genève en 1920 met fin au monopole français. Après la création
-  d’une chambre des installations lunaires en 1923, le règlement de 1931 réduit les droits français
-  à une concession renouvelable. Au 1er septembre 1932, douze agents y résident : la France conserve
-  des archives, des compétences et une priorité historique, mais ne gouverne pas la Lune.'
+  L’internationalisation du contact à Genève en 1920 met fin au monopole français. Après la création d’une chambre des installations lunaires en 1923, le règlement de 1931 réduit les droits français à une concession renouvelable. Au 1er septembre 1932, douze agents y résident : la France conserve des archives, des compétences et une priorité historique, mais ne gouverne pas la Lune.
 publication:
   format: scenario
   statut: publie
@@ -66,20 +56,19 @@ entites:
   - orel-bassins
   personnages_libres: []
   organisations:
-  - Bureau des relations sélénites
-  - Conseil des Bassins
-  - Chambre des installations lunaires
-  - Commission des échanges sélénites
-  - Société française d’exploitation lunaire
-  - Atelier Thuillier
+  - bureau-des-relations-selenites
+  - conseil-des-bassins
+  - chambre-des-installations-lunaires
+  - commission-des-echanges-selenites
+  - societe-francaise-dexploitation-lunaire
+  - atelier-thuillier
 editorial:
-  question_centrale: Que vaut une annexion lorsque les habitants revendiqués contrôlent seuls les
-    moyens d’accès à leur monde ?
-  singularite: Une féerie de Méliès prise pour des lettres de créance ouvre une diplomatie filmée
-    dont les copies, les cadences et les traductions deviennent des enjeux de souveraineté et de
-    travail.
-  conflit_structurant: La priorité française et le récit impérial se heurtent au consentement des
-    communautés lunaires et au pouvoir des travailleurs qui entretiennent les passages.
+  question_centrale: >-
+    Que vaut une annexion lorsque les habitants revendiqués contrôlent seuls les moyens d’accès à leur monde ?
+  singularite: >-
+    Une féerie de Méliès prise pour des lettres de créance ouvre une diplomatie filmée dont les copies, les cadences et les traductions deviennent des enjeux de souveraineté et de travail.
+  conflit_structurant: >-
+    La priorité française et le récit impérial se heurtent au consentement des communautés lunaires et au pouvoir des travailleurs qui entretiennent les passages.
   motifs:
   - etat-et-impossible
   - idee-devenue-institution

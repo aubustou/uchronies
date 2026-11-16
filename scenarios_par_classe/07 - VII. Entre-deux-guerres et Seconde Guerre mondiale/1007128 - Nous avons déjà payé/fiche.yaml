@@ -1,65 +1,98 @@
 schema_version: 2
-numero: "1007128"
+numero: '1007128'
 slug: nous-avons-deja-paye
 titre: Nous avons déjà payé
 resume: >-
-  Au printemps 1945, Churchill subordonne l’aide américaine à l’autonomie
-  britannique. Attlee hérite d’un prêt refusé : restrictions prolongées,
-  dévaluations et recul impérial conduisent Londres à négocier l’aide Marshall
-  et une entente limitée avec la France, sans échapper à la dépendance atlantique.
-date_divergence: "1945"
+  Au printemps 1945, Churchill subordonne l’aide américaine à l’autonomie britannique. Attlee hérite d’un prêt refusé : restrictions prolongées, dévaluations et recul impérial conduisent Londres à négocier l’aide Marshall et une entente limitée avec la France, sans échapper à la dépendance atlantique.
+date_divergence: '1945'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: |-
+premisse_complete: >-
   Au printemps 1945, devant les Communes puis à la radio, Churchill fait du
+
   refus des concessions commerciales et diplomatiques à Washington une doctrine
+
   publique, quitte à prolonger les restrictions. Il perd les élections de
+
   juillet. Attlee protège les réformes sociales, mais conserve une ligne de
+
   négociation qui empêche la signature du grand prêt américain en décembre.
+
   Les avances canadiennes, les ventes d’actifs et les contrats sterling ne
+
   compensent pas ce manque. Londres dévalue dès l’automne 1946 et négocie
+
   avec des partenaires impériaux qui exigent davantage de décision.
 
+
   Un protocole franco-britannique de septembre 1946 organise des paiements
+
   compensés et des fournitures limitées, sans créer de ressources nouvelles.
+
   Le recul des engagements extérieurs accompagne le départ de l’Inde.
+
   Attlee accepte ensuite l’aide Marshall avec une transition monétaire
+
   négociée ; la sécurité européenne réintroduit la dépendance américaine.
+
   Le service de santé ouvre en 1948, mais son équipement et le logement
+
   prennent du retard. La livre est à nouveau dévaluée en 1949.
 
+
   Revenu au pouvoir en 1951, Churchill gouverne une puissance amoindrie,
+
   maintient les réformes essentielles et les contrôles de change. Le premier
+
   essai atomique est reporté à 1954, le rationnement alimentaire à 1955.
+
   Au 31 décembre 1955, le Royaume-Uni partage davantage les décisions sterling
+
   et conserve une autonomie partielle au prix d’un rang réduit. La France
+
   dispose d’un partenaire plus négociable, mais l’entente ne résout ni ses
+
   pénuries ni ses guerres coloniales. La famille fictive Hargreaves, à
+
   Coventry, donne la mesure domestique des gains sociaux et de l’attente.
-notes_conception: |-
+notes_conception: >-
   Le chapitre I situe la proclamation de Churchill aux Communes, puis à la
+
   radio, au printemps 1945, avant la victoire en Europe. Le jour et le mois
+
   restent indéterminés. Le mémorandum américain du 10 février documente le
+
   désaccord commercial antérieur ; il ne date pas la rupture fictive.
 
+
   La défaite électorale de Churchill en juillet 1945 est conservée. Attlee
+
   hérite d’engagements qui rigidifient les négociations ; le prêt de décembre
+
   n’est pas signé. Le récit distingue cette bifurcation de la fin historique
+
   du prêt-bail en août. Les dévaluations de 1946 et de 1949, l’aide Marshall
+
   renégociée et les commissions de la Manche ne créent pas d’abondance.
 
+
   La zone sterling, les préférences commerciales, les dominions et les
+
   territoires coloniaux restent des ensembles distincts. Leurs partenaires
+
   exigent des contreparties ; la coopération ne démocratise pas l’Empire.
+
   La famille Hargreaves est fictive. Le titre et les échanges reconstitués
+
   ne sont pas des citations historiques. Voir sources.md pour les repères
+
   attestés et leur distinction avec les accords inventés.
 lieux_divergence:
-  - nom: Palais de Westminster, Londres, Royaume-Uni
-    latitude: 51.4995
-    longitude: -0.1249
+- nom: Palais de Westminster, Londres, Royaume-Uni
+  latitude: 51.4995
+  longitude: -0.1249
 publication:
   format: scenario
   statut: publie
@@ -70,49 +103,44 @@ classement:
   plausibilite: historique
   echelle: mondiale
   dominantes:
-    - politique
-    - economique
-    - sociale
+  - politique
+  - economique
+  - sociale
   tonalites:
-    - ambigue
+  - ambigue
 editorial:
   question_centrale: >-
-    Le Royaume-Uni peut-il financer son indépendance envers Washington sans
-    renoncer au rang mondial que Churchill veut préserver ?
+    Le Royaume-Uni peut-il financer son indépendance envers Washington sans renoncer au rang mondial que Churchill veut préserver ?
   singularite: >-
-    Le refus de Churchill survit à sa défaite électorale : Attlee transforme
-    une doctrine impériale en arbitrages de devises, puis en compromis
-    européen et atlantique. Les Hargreaves en éprouvent le coût quotidien.
+    Le refus de Churchill survit à sa défaite électorale : Attlee transforme une doctrine impériale en arbitrages de devises, puis en compromis européen et atlantique. Les Hargreaves en éprouvent le coût quotidien.
   conflit_structurant: >-
-    La souveraineté revendiquée par Londres dépend de partenaires auxquels
-    elle doit partager le pouvoir et d’une population qui réclame les
-    bénéfices matériels de la paix.
+    La souveraineté revendiquée par Londres dépend de partenaires auxquels elle doit partager le pouvoir et d’une population qui réclame les bénéfices matériels de la paix.
   motifs:
-    - victoire-empoisonnee
-    - empire-des-flux
-    - centre-contre-peripherie
+  - victoire-empoisonnee
+  - empire-des-flux
+  - centre-contre-peripherie
 entites:
   personnages:
-    - winston-churchill
-    - clement-attlee
-    - john-anderson-waverley
-    - ernest-bevin
-    - hugh-dalton
-    - john-maynard-keynes
-    - jean-monnet
-    - jawaharlal-nehru
-    - aneurin-bevan
-    - harry-s-truman
+  - winston-churchill
+  - clement-attlee
+  - john-anderson-waverley
+  - ernest-bevin
+  - hugh-dalton
+  - john-maynard-keynes
+  - jean-monnet
+  - jawaharlal-nehru
+  - aneurin-bevan
+  - harry-s-truman
   personnages_libres:
-    - Thomas Hargreaves
-    - Elsie Hargreaves
-    - Arthur Hargreaves
+  - Thomas Hargreaves
+  - Elsie Hargreaves
+  - Arthur Hargreaves
   organisations:
-    - Gouvernement britannique
-    - Trésor britannique
-    - Gouvernement des États-Unis
-    - Parti conservateur britannique
-    - Parti travailliste britannique
+  - gouvernement-britannique
+  - tresor-britannique
+  - gouvernement-des-etats-unis
+  - parti-conservateur-britannique
+  - parti-travailliste-britannique
 relations:
   variantes: []
   scenarios_apparentes: []

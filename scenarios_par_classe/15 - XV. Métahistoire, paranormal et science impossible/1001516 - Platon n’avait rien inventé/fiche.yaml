@@ -18,18 +18,29 @@ source_idee:
   element: >-
     Rendre réels l’empire, l’Athènes préhistorique, la filiation divine et la catastrophe décrits dans le récit platonicien.
 premisse_complete: >-
-  Vers 9600 avant notre ère, dans l’océan Atlantique, au-delà du détroit de Gibraltar, existe une immense puissance maritime appelée Atlantide, correspondant à l’île et à l’empire que le philosophe grec Platon décrira plusieurs millénaires plus tard dans ses dialogues Timée et Critias. Dans cette histoire alternative, l’Atlantide possède effectivement les cités monumentales, les canaux concentriques, les richesses, les institutions royales et les territoires soumis décrits par Platon. Sa dynastie fondatrice descend véritablement du dieu Poséidon et de la mortelle Clito, et ses souverains finissent par entreprendre une guerre de conquête contre les peuples méditerranéens, notamment une ancienne puissance athénienne antérieure de plusieurs millénaires aux cités grecques historiquement connues. Après leur défaite, une succession de séismes et de cataclysmes provoque l’engloutissement de l’Atlantide et la destruction d’une partie des civilisations contemporaines. Lorsque Platon rapporte cette histoire au IVe siècle avant notre ère, il transmet ainsi, sous la forme d’un récit philosophique, la mémoire authentique d’une civilisation disparue dont les vestiges demeurent cachés sous les eaux de l’Atlantique.
-notes_conception: |-
+  Vers 9600 avant notre ère, dans l’océan Atlantique, au-delà du détroit de Gibraltar, existe une immense puissance maritime appelée Atlantide, correspondant à l’île et à l’empire que le philosophe grec Platon décrira plusieurs millénaires plus tard dans ses dialogues Timée et Critias. Dans cette histoire alternative, l’Atlantide possède effectivement les cités monumentales, les canaux concentriques, les richesses, les institutions royales et les territoires soumis décrits par Platon. Sa dynastie fondatrice descend véritablement du dieu Poséidon et de la mortelle Clito, et ses souverains finissent par entreprendre une guerre de conquête contre les peuples méditerranéens, notamment une ancienne puissance athénienne antérieure de plusieurs millénaires aux cités grecques historiquement connues. Après leur défaite, une succession de séismes et de cataclysmes provoque l’engloutissement de l’Atlantide et la destruction d’une partie des civilisations contemporaines. Lorsque Platon rapporte cette
+  histoire au IVe siècle avant notre ère, il transmet ainsi, sous la forme d’un récit philosophique, la mémoire authentique d’une civilisation disparue dont les vestiges demeurent cachés sous les eaux de l’Atlantique.
+notes_conception: >-
   - Reconstituer la géographie de l’Atlantique avant la submersion et déterminer les dimensions réelles de l’Atlantide.
+
   - Développer les institutions des dix lignées royales issues de Poséidon, leur hiérarchie et leurs rivalités.
+
   - Déterminer les moyens techniques permettant l’existence d’une civilisation maritime monumentale au Xe millénaire avant notre ère.
+
   - Reconstituer les civilisations méditerranéennes contemporaines, notamment l’Athènes préhistorique décrite par Platon.
+
   - Définir les propriétés réelles des divinités et les mécanismes de leur intervention dans l’histoire humaine.
+
   - Examiner les causes géologiques et surnaturelles éventuelles de l’engloutissement.
+
   - Étudier les conséquences de la catastrophe sur les migrations, les langues, les techniques et les traditions religieuses.
+
   - Explorer les chaînes de transmission permettant au récit de parvenir aux prêtres égyptiens, à Solon, puis à Platon.
+
   - Déterminer pourquoi les relevés océanographiques et les recherches archéologiques modernes n’ont pas identifié les vestiges de cette civilisation.
+
   - Préserver les dimensions politiques et philosophiques du récit platonicien : l’Atlantide n’est pas simplement une civilisation technologiquement supérieure, mais aussi un exemple d’empire corrompu par sa puissance.
+
 
   Cette branche est indépendante des autres scénarios du parcours. Les divinités et la filiation de Poséidon sont réelles dans cet univers, au même titre que les cités et la catastrophe. La date reste approximative et le point cartographique représente une région océanique, non un emplacement archéologique établi.
 publication:
@@ -59,8 +70,8 @@ entites:
   - Poséidon
   - Clito
   organisations:
-  - Dix lignées royales de l’Atlantide
-  - Athènes préhistorique
+  - dix-lignees-royales-de-latlantide
+  - athenes-prehistorique
 relations:
   variantes: []
   scenarios_apparentes: []

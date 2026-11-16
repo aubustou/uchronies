@@ -50,8 +50,8 @@ entites:
   personnages: []
   personnages_libres: []
   organisations:
-  - Skull and Bones
-  - Université Yale
+  - skull-and-bones
+  - universite-yale
 relations:
   variantes: []
   scenarios_apparentes: []

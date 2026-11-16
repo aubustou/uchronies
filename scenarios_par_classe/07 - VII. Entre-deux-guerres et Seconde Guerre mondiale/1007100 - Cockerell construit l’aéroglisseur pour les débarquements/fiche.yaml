@@ -2,9 +2,8 @@ schema_version: 2
 numero: '1007100'
 slug: cockerell-construit-l-aeroglisseur-pour-les-debarquements
 titre: Cockerell construit l’aéroglisseur pour les débarquements
-resume: Le 18 novembre 1941, Marconi transmet le projet de coussin d’air de Cockerell aux opérations combinées.
-  Trop tardive pour les débarquements, cette recherche financée avance les liaisons côtières et place
-  la France devant une filière britannique déjà sous licence.
+resume: >-
+  Le 18 novembre 1941, Marconi transmet le projet de coussin d’air de Cockerell aux opérations combinées. Trop tardive pour les débarquements, cette recherche financée avance les liaisons côtières et place la France devant une filière britannique déjà sous licence.
 date_divergence: '1941-11-18'
 precision_date: jour
 lieux_divergence:
@@ -14,17 +13,10 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: À Chelmsford, le 18 novembre 1941, une note de Cockerell obtient un crédit exploratoire
-  des opérations combinées, sans sacrifier ses travaux radar. Le démonstrateur A-1 ne soulève son équipage
-  qu’en avril 1945 et ne participe à aucune opération de guerre. La continuité des essais permet des enveloppes
-  souples utilisables vers 1950 et un service pilote britannique en 1955. La France apprend plus tôt à
-  exploiter et entretenir ces appareils, mais négocie licences et fournitures britanniques. Jusqu’au 30
-  juin 1974, coûts, nuisances, météo et choc pétrolier restreignent le progrès à des usages côtiers spécialisés,
-  sans bouleverser les décolonisations.
-notes_conception: La date du 18 novembre 1941 est une convention fictionnelle explicite du chapitre I,
-  non un événement attesté. Le financement, l’A-1, les accords et les services anticipés sont inventés.
-  Chelmsford est le lieu certain du récit ; aucun bâtiment précis n’y est identifié. Les personnages fictifs
-  ne décalquent pas une personne réelle identifiée.
+premisse_complete: >-
+  À Chelmsford, le 18 novembre 1941, une note de Cockerell obtient un crédit exploratoire des opérations combinées, sans sacrifier ses travaux radar. Le démonstrateur A-1 ne soulève son équipage qu’en avril 1945 et ne participe à aucune opération de guerre. La continuité des essais permet des enveloppes souples utilisables vers 1950 et un service pilote britannique en 1955. La France apprend plus tôt à exploiter et entretenir ces appareils, mais négocie licences et fournitures britanniques. Jusqu’au 30 juin 1974, coûts, nuisances, météo et choc pétrolier restreignent le progrès à des usages côtiers spécialisés, sans bouleverser les décolonisations.
+notes_conception: >-
+  La date du 18 novembre 1941 est une convention fictionnelle explicite du chapitre I, non un événement attesté. Le financement, l’A-1, les accords et les services anticipés sont inventés. Chelmsford est le lieu certain du récit ; aucun bâtiment précis n’y est identifié. Les personnages fictifs ne décalquent pas une personne réelle identifiée.
 publication:
   format: scenario
   statut: publie
@@ -46,12 +38,12 @@ relations:
   variantes: []
   scenarios_apparentes: []
 editorial:
-  question_centrale: Que gagne-t-on à avancer une invention lorsque sa fiabilité, son financement et son
-    entretien restent à construire ?
-  singularite: 'Un programme amphibie sans emploi pendant la guerre devient une industrie côtière : mesures,
-    jupes, licences et maintenance comptent davantage que les performances annoncées.'
-  conflit_structurant: La promesse de franchir librement le rivage se heurte aux contraintes matérielles,
-    aux droits industriels et aux coûts supportés par les ateliers, les usagers et les riverains.
+  question_centrale: >-
+    Que gagne-t-on à avancer une invention lorsque sa fiabilité, son financement et son entretien restent à construire ?
+  singularite: >-
+    Un programme amphibie sans emploi pendant la guerre devient une industrie côtière : mesures, jupes, licences et maintenance comptent davantage que les performances annoncées.
+  conflit_structurant: >-
+    La promesse de franchir librement le rivage se heurte aux contraintes matérielles, aux droits industriels et aux coûts supportés par les ateliers, les usagers et les riverains.
   motifs:
   - idee-devenue-institution
   - gardiens-de-continuite
@@ -67,10 +59,10 @@ entites:
   personnages_libres:
   - Louis Mountbatten
   organisations:
-  - Marconi
-  - Opérations combinées britanniques
-  - Amirauté britannique
-  - Saunders-Roe
-  - National Research Development Corporation
-  - Direction des constructions et armes navales
-  - Royal Navy
+  - marconi
+  - operations-combinees-britanniques
+  - amiraute-britannique
+  - saunders-roe
+  - national-research-development-corporation
+  - direction-des-constructions-et-armes-navales
+  - royal-navy

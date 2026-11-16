@@ -52,9 +52,9 @@ entites:
   personnages: []
   personnages_libres: []
   organisations:
-  - CIA
-  - Commission Church
-  - Sénat des États-Unis
+  - cia
+  - commission-church
+  - senat-des-etats-unis
 relations:
   variantes: []
   scenarios_apparentes: []

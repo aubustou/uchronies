@@ -3,30 +3,20 @@ numero: '930'
 slug: la-france-adopte-lamx-40
 titre: La France adopte l’AMX-40
 resume: >-
-  En 1986, la France commande une première série d’AMX-40, char conçu pour
-  l’exportation. Cette référence nationale renforce les perspectives
-  commerciales du constructeur, au prix d’arbitrages budgétaires et
-  doctrinaux avec le programme Leclerc.
+  En 1986, la France commande une première série d’AMX-40, char conçu pour l’exportation. Cette référence nationale renforce les perspectives commerciales du constructeur, au prix d’arbitrages budgétaires et doctrinaux avec le programme Leclerc.
 date_divergence: '1986'
 precision_date: annee
 lieux_divergence:
-  - nom: Issy-les-Moulineaux, France
-    latitude: 48.82
-    longitude: 2.27
+- nom: Issy-les-Moulineaux, France
+  latitude: 48.82
+  longitude: 2.27
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  En 1986, le gouvernement français commande une première série d’AMX-40,
-  char de combat conçu par les ateliers d’Issy-les-Moulineaux pour
-  l’exportation et dont quatre prototypes ont été construits. Contrairement
-  à l’histoire réelle, où l’absence de commande de l’armée française avait
-  dissuadé les clients étrangers, cette acquisition fournit au constructeur
-  une référence nationale et permet de proposer le char à l’exportation avec
-  un soutien industriel renforcé.
+  En 1986, le gouvernement français commande une première série d’AMX-40, char de combat conçu par les ateliers d’Issy-les-Moulineaux pour l’exportation et dont quatre prototypes ont été construits. Contrairement à l’histoire réelle, où l’absence de commande de l’armée française avait dissuadé les clients étrangers, cette acquisition fournit au constructeur une référence nationale et permet de proposer le char à l’exportation avec un soutien industriel renforcé.
 notes_conception: >-
-  Examiner les conséquences budgétaires et doctrinales sur le programme
-  Leclerc, les exportations possibles et la concurrence internationale.
+  Examiner les conséquences budgétaires et doctrinales sur le programme Leclerc, les exportations possibles et la concurrence internationale.
 publication:
   format: premisse
   statut: a_developper
@@ -38,19 +28,19 @@ classement:
   plausibilite: historique
   echelle: mondiale
   dominantes:
-    - militaire
-    - economique
-    - politique
-    - scientifique
+  - militaire
+  - economique
+  - politique
+  - scientifique
   tonalites:
-    - ambigue
+  - ambigue
 editorial:
   motifs:
-    - prototypes-reveles
+  - prototypes-reveles
 entites:
   organisations:
-    - Armée de terre
-    - Ateliers d’Issy-les-Moulineaux
+  - armee-de-terre
+  - ateliers-dissy-les-moulineaux
 relations:
   variantes: []
   scenarios_apparentes: []

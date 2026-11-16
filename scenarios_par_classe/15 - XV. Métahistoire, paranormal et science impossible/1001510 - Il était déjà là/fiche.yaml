@@ -17,17 +17,27 @@ source_idee:
   element: >-
     Rendre réels le procédé alchimique et les souvenirs personnels retenus, en distinguant les déclarations du personnage des légendes ésotériques postérieures.
 premisse_complete: >-
-  Vers 1750, à la cour du roi Louis XV, à Versailles, un aventurier européen connu sous le nom de comte de Saint-Germain acquiert une réputation extraordinaire grâce à ses connaissances scientifiques, ses talents artistiques, sa maîtrise de plusieurs langues et ses récits de rencontres avec des personnages ayant vécu plusieurs siècles auparavant. Dans cette histoire alternative, Saint-Germain possède réellement un procédé alchimique permettant de prolonger indéfiniment la vie humaine et de conserver l’apparence d’un adulte en bonne santé. Né plusieurs siècles avant son apparition publique en France, il a personnellement assisté aux événements historiques qu’il raconte et accumulé au cours de ses voyages une connaissance exceptionnelle des sociétés européennes. Lorsqu’il quitte la France en 1760, il poursuit ses activités sous différentes identités. Sa mort officiellement enregistrée à Eckernförde en 1784 est une disparition organisée : Saint-Germain survit, change à nouveau d’identité et continue de traverser l’histoire, tandis que ses prétentions à l’immortalité sont progressivement considérées comme les inventions d’un mystificateur du XVIIIe siècle.
-notes_conception: |-
+  Vers 1750, à la cour du roi Louis XV, à Versailles, un aventurier européen connu sous le nom de comte de Saint-Germain acquiert une réputation extraordinaire grâce à ses connaissances scientifiques, ses talents artistiques, sa maîtrise de plusieurs langues et ses récits de rencontres avec des personnages ayant vécu plusieurs siècles auparavant. Dans cette histoire alternative, Saint-Germain possède réellement un procédé alchimique permettant de prolonger indéfiniment la vie humaine et de conserver l’apparence d’un adulte en bonne santé. Né plusieurs siècles avant son apparition publique en France, il a personnellement assisté aux événements historiques qu’il raconte et accumulé au cours de ses voyages une connaissance exceptionnelle des sociétés européennes. Lorsqu’il quitte la France en 1760, il poursuit ses activités sous différentes identités. Sa mort officiellement enregistrée à Eckernförde en 1784 est une disparition organisée : Saint-Germain survit, change à nouveau d’identité et
+  continue de traverser l’histoire, tandis que ses prétentions à l’immortalité sont progressivement considérées comme les inventions d’un mystificateur du XVIIIe siècle.
+notes_conception: >-
   - Reconstituer son identité initiale et déterminer à quelle époque il découvre son procédé de longévité.
+
   - Définir les limites de l’élixir : vieillissement interrompu, rajeunissement, résistance aux maladies ou simple prolongation de la vie.
+
   - Identifier les événements historiques auxquels Saint-Germain a personnellement assisté.
+
   - Explorer ses rapports avec Louis XV, Madame de Pompadour, les souverains européens et les diplomates.
+
   - Examiner les conséquences de l’accumulation de richesses, de connaissances et de réseaux personnels pendant plusieurs siècles.
+
   - Déterminer les mécanismes administratifs permettant à un individu de changer régulièrement d’identité.
+
   - Distinguer les déclarations historiquement attribuables à Saint-Germain des légendes ésotériques élaborées après sa disparition.
+
   - Étudier le comportement d’un homme qui dispose de plusieurs siècles d’expérience, mais qui ne possède pas nécessairement une intelligence ou une sagesse supérieures.
+
   - Explorer la conservation d’une mémoire directe d’événements dont les autres témoins ont disparu ; Saint-Germain peut être un acteur secondaire plutôt que le centre de chaque épisode.
+
 
   Cette branche est indépendante des autres scénarios du parcours. Le procédé de longévité, les souvenirs retenus et la disparition de 1784 sont réels dans cet univers. Les légendes ultérieures ne deviennent pas toutes vraies et ses apparitions possibles dans d’autres récits ne créent pas automatiquement une chronologie commune.
 publication:
@@ -54,7 +64,7 @@ entites:
   personnages_libres:
   - Comte de Saint-Germain
   organisations:
-  - Cour de Louis XV
+  - cour-de-louis-xv
 relations:
   variantes: []
   scenarios_apparentes: []

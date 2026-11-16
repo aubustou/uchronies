@@ -2,23 +2,15 @@ schema_version: 2
 numero: '420'
 slug: les-colonies-francaises-deviennent-une-frontier-americaine
 titre: Les colonies françaises deviennent une Frontier américaine
-resume: Le 19 septembre 1848, une charte étend les colonies agricoles à des établissements autonomes garantis
-  par l’État. Un siècle plus tard, la France transcontinentale conjugue pouvoirs locaux, dépendance au
-  crédit public et citoyenneté inégale.
+resume: >-
+  Le 19 septembre 1848, une charte étend les colonies agricoles à des établissements autonomes garantis par l’État. Un siècle plus tard, la France transcontinentale conjugue pouvoirs locaux, dépendance au crédit public et citoyenneté inégale.
 date_divergence: '1848-09-19'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Au Palais-Bourbon, le vote du crédit algérien du 19 septembre 1848 s’accompagne d’une
-  charte des établissements libres : concessions conditionnelles, conseils élus et avances garanties.
-  L’Empire conserve le dispositif et sa Caisse, puis la République élargit les pouvoirs budgétaires territoriaux.
-  Les trajectoires fictives des Rivoal, entrepreneurs dans l’Oranais, des Ould Saïd, dépossédés puis demandeurs
-  de droits, et de la coopérative Vatable en Guadeloupe montrent des usages opposés de cette autonomie.
-  Jusqu’au 19 septembre 1948, migrations, équipements et ascensions restent tributaires des subventions
-  et des marchés protégés. La France demeure parlementaire et transcontinentale, sans fédération souveraine
-  : la puissance des assemblées locales consolide des droits inégaux que les mouvements d’émancipation
-  contestent au nom même de l’unité républicaine.'
+premisse_complete: >-
+  Au Palais-Bourbon, le vote du crédit algérien du 19 septembre 1848 s’accompagne d’une charte des établissements libres : concessions conditionnelles, conseils élus et avances garanties. L’Empire conserve le dispositif et sa Caisse, puis la République élargit les pouvoirs budgétaires territoriaux. Les trajectoires fictives des Rivoal, entrepreneurs dans l’Oranais, des Ould Saïd, dépossédés puis demandeurs de droits, et de la coopérative Vatable en Guadeloupe montrent des usages opposés de cette autonomie. Jusqu’au 19 septembre 1948, migrations, équipements et ascensions restent tributaires des subventions et des marchés protégés. La France demeure parlementaire et transcontinentale, sans fédération souveraine : la puissance des assemblées locales consolide des droits inégaux que les mouvements d’émancipation contestent au nom même de l’unité républicaine.
 publication:
   format: scenario
   statut: publie
@@ -45,13 +37,12 @@ lieux_divergence:
   latitude: 48.86186
   longitude: 2.31853
 editorial:
-  question_centrale: Une République peut-elle décentraliser son empire sans partager également la citoyenneté
-    ?
-  singularite: Une frontière maritime discontinue, suivie pendant un siècle à travers le crédit public,
-    les budgets locaux et les archives de trois familles, plutôt qu’une transposition démographique des
-    États-Unis.
-  conflit_structurant: L’autonomie des bénéficiaires de l’établissement et la garantie nationale de leurs
-    dettes se heurtent aux droits fonciers et politiques des populations dominées.
+  question_centrale: >-
+    Une République peut-elle décentraliser son empire sans partager également la citoyenneté ?
+  singularite: >-
+    Une frontière maritime discontinue, suivie pendant un siècle à travers le crédit public, les budgets locaux et les archives de trois familles, plutôt qu’une transposition démographique des États-Unis.
+  conflit_structurant: >-
+    L’autonomie des bénéficiaires de l’établissement et la garantie nationale de leurs dettes se heurtent aux droits fonciers et politiques des populations dominées.
   motifs:
   - idee-devenue-institution
   - centre-contre-peripherie
@@ -73,6 +64,6 @@ entites:
   - augustin-vatable
   personnages_libres: []
   organisations:
-  - Assemblée nationale constituante
-  - Caisse des établissements d’outre-mer
-  - Assemblées territoriales d’établissement
+  - assemblee-nationale-constituante
+  - caisse-des-etablissements-doutre-mer
+  - assemblees-territoriales-detablissement

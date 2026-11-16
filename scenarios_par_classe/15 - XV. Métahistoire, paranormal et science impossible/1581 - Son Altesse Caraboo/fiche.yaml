@@ -15,14 +15,21 @@ source_idee:
   auteur: moi
 premisse_complete: >-
   Le 3 avril 1817, à Almondsbury, dans le Gloucestershire, en Angleterre, une jeune femme vêtue de manière inhabituelle apparaît dans le village en parlant une langue que personne ne reconnaît. Accueillie par des habitants de la région, elle se présente progressivement comme la princesse Caraboo, originaire d’une île lointaine appelée Javasu, dont elle aurait été enlevée par des pirates avant de s’échapper et d’atteindre les côtes britanniques. Dans cette histoire alternative, son récit est entièrement authentique : Javasu est un véritable État insulaire d’Asie du Sud-Est, Caraboo appartient réellement à sa famille souveraine et ses aventures maritimes se sont déroulées comme elle les raconte. Les investigations qui, dans l’histoire réelle, conduisent à l’identifier comme Mary Willcocks, fille d’un cordonnier du Devon, résultent ici d’une confusion administrative et d’une extraordinaire ressemblance entre deux femmes.
-notes_conception: |-
+notes_conception: >-
   - Localiser Javasu et reconstruire ses relations avec les puissances coloniales européennes.
+
   - Reconstituer l’enlèvement de la princesse et son trajet jusqu’en Angleterre.
+
   - Explorer les réactions des autorités britanniques à la découverte d’une authentique princesse sans représentation diplomatique.
+
   - Déterminer le sort de la véritable Mary Willcocks, dont l’identité est confondue avec celle de Caraboo.
+
   - Conserver le contraste entre la véracité de l’aventure et le traitement mondain et sensationnaliste de la jeune femme.
+
   - Distinguer Caraboo et Mary Willcocks comme deux personnes dans cette branche, alors que l’histoire réelle les identifie comme une seule femme.
+
   - Inscrire Javasu dans la géographie et les réseaux maritimes existants, sans modifier les lois de la physique ni inventer une île aux coordonnées arbitraires.
+
 
   Cette branche est indépendante des autres scénarios du parcours. L’existence de Javasu, la filiation de Caraboo et la confusion d’identité constituent ses écarts au réel ; leur ancienneté doit être distinguée de l’arrivée en Angleterre en 1817.
 publication:
@@ -50,7 +57,7 @@ entites:
   - Princesse Caraboo
   - Mary Willcocks
   organisations:
-  - Famille souveraine de Javasu
+  - famille-souveraine-de-javasu
 relations:
   variantes: []
   scenarios_apparentes: []

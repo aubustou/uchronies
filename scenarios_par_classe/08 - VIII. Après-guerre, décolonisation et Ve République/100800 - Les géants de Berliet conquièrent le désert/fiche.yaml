@@ -3,42 +3,34 @@ numero: '100800'
 slug: les-geants-de-berliet-conquierent-le-desert
 titre: Les géants de Berliet conquièrent le désert
 resume: >-
-  En 1959, les pétroliers français du Sahara algérien commandent douze
-  Berliet T100. Cette série de camions géants permet de structurer une
-  production et une maintenance spécialisées, dont l’avenir dépend des
-  marchés de charges exceptionnelles et de l’indépendance algérienne.
+  En 1959, les pétroliers français du Sahara algérien commandent douze Berliet T100. Cette série de camions géants permet de structurer une production et une maintenance spécialisées, dont l’avenir dépend des marchés de charges exceptionnelles et de l’indépendance algérienne.
 date_divergence: '1959'
 precision_date: annee
 lieux_divergence:
-  - nom: Lyon, France
-    latitude: 45.76
-    longitude: 4.84
-  - nom: Sahara algérien (repère régional)
-    latitude: 30.0
-    longitude: 4.0
+- nom: Lyon, France
+  latitude: 45.76
+  longitude: 4.84
+- nom: Sahara algérien (repère régional)
+  latitude: 30.0
+  longitude: 4.0
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  En 1959, les sociétés pétrolières françaises opérant au Sahara algérien
-  s’accordent pour commander à Berliet une première série de douze camions
-  géants T100, après les essais des premiers exemplaires sur les pistes
-  désertiques. Conçu à Lyon sous la direction de Paul Berliet et présenté en
-  1957, le T100 est un véhicule tout-terrain de plus de cent tonnes en charge,
-  capable de transporter des équipements pétroliers particulièrement
-  volumineux dans des régions dépourvues de routes adaptées. Historiquement,
-  seuls quatre exemplaires furent construits entre 1957 et 1959, dont deux
-  furent utilisés en Algérie. Cette commande collective permet à Berliet
-  d’établir une petite chaîne de production spécialisée, de développer un
-  service de maintenance saharien et de proposer ses camions aux exploitations
-  minières et pétrolières étrangères.
-notes_conception: |-
+  En 1959, les sociétés pétrolières françaises opérant au Sahara algérien s’accordent pour commander à Berliet une première série de douze camions géants T100, après les essais des premiers exemplaires sur les pistes désertiques. Conçu à Lyon sous la direction de Paul Berliet et présenté en 1957, le T100 est un véhicule tout-terrain de plus de cent tonnes en charge, capable de transporter des équipements pétroliers particulièrement volumineux dans des régions dépourvues de routes adaptées. Historiquement, seuls quatre exemplaires furent construits entre 1957 et 1959, dont deux furent utilisés en Algérie. Cette commande collective permet à Berliet d’établir une petite chaîne de production spécialisée, de développer un service de maintenance saharien et de proposer ses camions aux exploitations minières et pétrolières étrangères.
+notes_conception: >-
   - Mécanisme industriel : l’enjeu n’est pas de transformer le T100 en camion routier ordinaire, mais de constituer un marché spécialisé permettant de rentabiliser une petite production régulière.
+
   - Évolution technique : explorer les améliorations de motorisation, de transmission, de refroidissement, de pneus et de consommation. Le T100 utilise notamment une motorisation américaine Cummins : une production française ne signifie donc pas une indépendance technologique complète.
+
   - Économie : déterminer à partir de quel volume d’activité le transport de charges exceptionnelles par T100 devient préférable à l’emploi de convois composés de véhicules plus petits.
+
   - Le tournant algérien : l’indépendance de l’Algérie en 1962 devient une étape essentielle. Berliet peut perdre ses débouchés ou négocier la poursuite de ses activités avec les nouvelles autorités algériennes. Explorer les rapports avec les sociétés pétrolières et la future Sonatrach.
+
   - Exportations : examiner les possibilités de contrats dans les pays du Golfe, en Libye, dans les exploitations minières africaines, en Australie ou en Amérique du Sud. Chaque marché possède des infrastructures et des concurrents différents.
+
   - Évolution industrielle : étudier la formation éventuelle d’une gamme française de tombereaux miniers et de tracteurs lourds spécialisés, ainsi que ses conséquences sur Berliet, Renault Véhicules Industriels et leurs concurrents étrangers.
+
   - Limite : les dimensions impressionnantes du T100 ne le rendent pas supérieur à tous les véhicules lourds existants. Les coûts de transport, de réparation et d’exploitation peuvent condamner une partie de ses débouchés.
 publication:
   format: premisse
@@ -51,21 +43,21 @@ classement:
   plausibilite: historique
   echelle: mondiale
   dominantes:
-    - economique
-    - infrastructurelle
-    - scientifique
-    - politique
+  - economique
+  - infrastructurelle
+  - scientifique
+  - politique
   tonalites:
-    - ambigue
+  - ambigue
 editorial:
   motifs:
-    - prototypes-reveles
+  - prototypes-reveles
 entites:
   personnages:
-    - paul-berliet
+  - paul-berliet
   organisations:
-    - Berliet
-    - Sonatrach
+  - berliet
+  - sonatrach
 relations:
   variantes: []
   scenarios_apparentes: []

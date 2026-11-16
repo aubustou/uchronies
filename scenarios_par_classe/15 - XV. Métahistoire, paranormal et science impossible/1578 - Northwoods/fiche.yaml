@@ -59,10 +59,10 @@ entites:
   - nikita-khrouchtchev
   personnages_libres: []
   organisations:
-  - Maison-Blanche
-  - Pentagone
-  - Chefs d’état-major interarmées
-  - CIA
+  - maison-blanche
+  - pentagone
+  - chefs-detat-major-interarmees
+  - cia
 relations:
   variantes: []
   scenarios_apparentes: []

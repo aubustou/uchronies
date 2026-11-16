@@ -3,27 +3,28 @@ numero: '1373'
 slug: les-voleurs-connaissent-mieux-les-francais-que-letat
 titre: Les voleurs connaissent mieux les Français que l’État
 resume: >-
-  Le 18 avril 2030, une capitaine antiterroriste achète un dossier issu de
-  fuites pour prévenir un attentat ; son geste oblige la France à protéger les
-  victimes sans transformer l’État en courtier de leurs vies.
+  Le 18 avril 2030, une capitaine antiterroriste achète un dossier issu de fuites pour prévenir un attentat ; son geste oblige la France à protéger les victimes sans transformer l’État en courtier de leurs vies.
 date_divergence: '2030-04-18'
 precision_date: jour
 lieux_divergence:
-  - nom: Gare de Lyon, Paris, France
-    latitude: 48.8443
-    longitude: 2.3737
+- nom: Gare de Lyon, Paris, France
+  latitude: 48.8443
+  longitude: 2.3737
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: |-
+premisse_complete: >-
   En 2030, après des années de fuites de données provenant d’hôpitaux, d’opérateurs téléphoniques, de banques, de services publics, de plateformes commerciales et d’entreprises piratées, des courtiers clandestins parviennent à agréger pour presque chaque Français une fiche beaucoup plus complète que celle dont dispose l’administration : adresses successives, téléphones, achats, revenus estimés, proches, maladies, mots de passe anciens, déplacements, véhicules, habitudes et identifiants techniques.
+
 
   Lorsqu’une enquête antiterroriste échoue parce que les fichiers de l’État ne permettent pas de retrouver un suspect, un policier achète clandestinement son dossier sur le dark web et le localise en quelques minutes.
 
+
   Le scandale révèle une situation devenue structurelle : la République est tenue par la loi de cloisonner ses fichiers, de limiter leur conservation et de garantir les droits des citoyens, tandis que les criminels ont passé quinze ans à tout recouper sans aucune contrainte.
 
+
   Pour retrouver quelqu’un, l’État français dispose désormais de moins d’informations sur ses propres citoyens que ceux qui les volent.
-notes_conception: |-
+notes_conception: >-
   Ne pas imaginer un fichier criminel infaillible ni omniscient : il doit être composite, contradictoire, périssable et dangereux pour ceux qui s’y fient. Le cœur du scénario est le choix politique impossible entre faire entrer l’État dans ce marché de données, l’absorber légalement, ou accepter qu’une démocratie puisse être moins efficace que ses prédateurs afin de protéger ses citoyens.
 publication:
   format: scenario
@@ -37,28 +38,31 @@ classement:
   plausibilite: speculative
   echelle: francaise
   dominantes:
-    - politique
-    - sociale
-    - institutionnelle
-    - infrastructurelle
+  - politique
+  - sociale
+  - institutionnelle
+  - infrastructurelle
   tonalites:
-    - ambigue
+  - ambigue
 editorial:
-  question_centrale: Une démocratie peut-elle protéger les données de ses citoyens lorsque cette protection la rend moins capable de les retrouver que ceux qui les exploitent ?
-  singularite: L’État n’est pas menacé par un seul fichier totalitaire, mais par un marché criminel qui a lentement recoupé les fragments que la loi lui interdit de réunir.
-  conflit_structurant: L’enquêteur qui veut sauver des vies par les données volées affronte les institutions qui refusent de légaliser, d’acheter ou de centraliser ce qui a précisément été volé aux citoyens.
+  question_centrale: >-
+    Une démocratie peut-elle protéger les données de ses citoyens lorsque cette protection la rend moins capable de les retrouver que ceux qui les exploitent ?
+  singularite: >-
+    L’État n’est pas menacé par un seul fichier totalitaire, mais par un marché criminel qui a lentement recoupé les fragments que la loi lui interdit de réunir.
+  conflit_structurant: >-
+    L’enquêteur qui veut sauver des vies par les données volées affronte les institutions qui refusent de légaliser, d’acheter ou de centraliser ce qui a précisément été volé aux citoyens.
   motifs:
-    - etat-et-impossible
-    - ordre-et-liberte-liberte-et-ordre
+  - etat-et-impossible
+  - ordre-et-liberte-liberte-et-ordre
 entites:
   personnages_libres:
-    - Lucie Varenne
-    - Alexandre Vial
-    - Hélène Martel
-    - Sophie Pujol
+  - Lucie Varenne
+  - Alexandre Vial
+  - Hélène Martel
+  - Sophie Pujol
   organisations:
-    - Sous-direction antiterroriste
-    - Commission Martel
+  - sous-direction-antiterroriste
+  - commission-martel
 relations:
   variantes: []
   scenarios_apparentes: []

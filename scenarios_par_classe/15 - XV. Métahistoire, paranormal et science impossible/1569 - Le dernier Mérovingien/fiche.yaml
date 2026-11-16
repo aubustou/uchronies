@@ -53,7 +53,7 @@ entites:
   personnages_libres:
   - Pierre Plantard
   organisations:
-  - Prieuré de Sion
+  - prieure-de-sion
 relations:
   variantes: []
   scenarios_apparentes: []

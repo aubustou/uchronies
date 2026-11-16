@@ -4,7 +4,7 @@ slug: robinson-avait-raison
 titre: Robinson avait raison
 resume: >-
   En août 1898, Louis de Rougemont publie à Londres des aventures australiennes qu’il a réellement vécues. Les journalistes retrouvent Henri Louis Grin derrière son pseudonyme, mais prennent les lacunes de sa biographie pour la preuve que ses naufrages et ses exploits sont inventés.
-date_divergence: '1898-08'
+date_divergence: 1898-08
 precision_date: mois
 ancrage_temporel:
   nature: revelation
@@ -15,15 +15,23 @@ source_idee:
   auteur: moi
 premisse_complete: >-
   En août 1898, à Londres, le magazine britannique The Wide World Magazine commence la publication des mémoires de Louis de Rougemont, un aventurier affirmant avoir passé une trentaine d’années dans les régions reculées de l’Australie, où il aurait survécu à des naufrages, rencontré des communautés aborigènes, exploré des territoires inconnus et accompli des exploits extraordinaires, notamment des déplacements sur de gigantesques tortues marines. Dans cette histoire alternative, Louis de Rougemont, né Henri Louis Grin en Suisse, a véritablement vécu ces aventures. Ses témoignages géographiques, zoologiques et personnels correspondent à des événements réels, mais leur invraisemblable accumulation pousse les journalistes à considérer son récit comme une mystification. Les enquêtes publiées contre lui en 1898 mettent au jour certains éléments authentiques de sa biographie sans parvenir à reconstituer les longues périodes de son existence passées hors de la société coloniale.
-notes_conception: |-
+notes_conception: >-
   - Reconstituer les voyages, les naufrages et les itinéraires australiens de Rougemont.
+
   - Identifier les espèces animales décrites et vérifier les possibilités biologiques de ses exploits.
+
   - Explorer ses relations avec les communautés aborigènes, sans considérer automatiquement toutes ses descriptions ethnographiques comme exactes.
+
   - Examiner les preuves matérielles qu’un voyageur isolé pouvait rapporter à la fin du XIXe siècle.
+
   - Faire de l’enquête journalistique de 1898 le cœur du scénario : des journalistes découvrent des mensonges biographiques, mais passent à côté de véritables aventures.
+
   - Établir une chronologie compatible avec une trentaine d’années d’aventures : les périodes historiques documentées à Londres et à Sydney ne peuvent être conservées intégralement si elles les contredisent.
+
   - Distinguer les territoires inconnus des lecteurs européens de ceux que connaissent et habitent leurs populations ; donner aux témoins aborigènes leur propre savoir et leur propre parole.
+
   - Conserver les lois de la physique et les espèces existantes ; préciser les conditions concrètes des exploits plutôt que d’ajouter une zoologie fantastique.
+
 
   Cette branche est indépendante des autres scénarios du parcours. L’authenticité des aventures retenues ne garantit ni l’exactitude de chaque interprétation ethnographique ni la sincérité de toute déclaration biographique. Les enquêtes peuvent avoir raison sur son identité civile et tort sur ses voyages.
 publication:
@@ -50,8 +58,8 @@ entites:
   personnages_libres:
   - Louis de Rougemont
   organisations:
-  - The Wide World Magazine
-  - Daily Chronicle
+  - the-wide-world-magazine
+  - daily-chronicle
 relations:
   variantes: []
   scenarios_apparentes: []

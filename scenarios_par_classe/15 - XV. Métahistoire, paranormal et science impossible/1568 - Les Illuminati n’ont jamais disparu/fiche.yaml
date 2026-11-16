@@ -51,7 +51,7 @@ entites:
   personnages_libres:
   - Adam Weishaupt
   organisations:
-  - Illuminati de Bavière
+  - illuminati-de-baviere
 relations:
   variantes: []
   scenarios_apparentes: []

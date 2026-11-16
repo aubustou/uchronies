@@ -2,7 +2,8 @@ schema_version: 2
 numero: '551'
 slug: la-ville-donne-une-maison-a-dzierzon
 titre: La ville donne une maison à Dzierżon
-resume: En 1874, Kluczbork offre à Jan Dzierżon une maison et un rucher expérimental public ; de ses cahiers naît un institut européen de la pollinisation.
+resume: >-
+  En 1874, Kluczbork offre à Jan Dzierżon une maison et un rucher expérimental public ; de ses cahiers naît un institut européen de la pollinisation.
 date_divergence: '1874-10-19'
 precision_date: jour
 source_idee:
@@ -39,15 +40,19 @@ entites:
   - jan-dzierzon
   personnages_libres: []
   organisations:
-  - Municipalité de Kluczbork
+  - municipalite-de-kluczbork
 editorial:
-  question_centrale: Que permet une ville lorsqu’elle fait d’un savoir vivant et contestable un bien commun ?
-  singularite: Une uchronie scientifique où le véritable levier est un bail municipal, ses cahiers et leur transmission.
-  conflit_structurant: La connaissance partagée protège le vivant mais résiste mal aux récupérations politiques et commerciales.
+  question_centrale: >-
+    Que permet une ville lorsqu’elle fait d’un savoir vivant et contestable un bien commun ?
+  singularite: >-
+    Une uchronie scientifique où le véritable levier est un bail municipal, ses cahiers et leur transmission.
+  conflit_structurant: >-
+    La connaissance partagée protège le vivant mais résiste mal aux récupérations politiques et commerciales.
   motifs:
   - idee-devenue-institution
   - les-savoirs-que-personne-ne-lisait
 relations:
   variantes: []
   scenarios_apparentes: []
-apport_original: Une histoire de pollinisation pensée depuis l’archive municipale, les usages plurilingues et les limites de l’expertise.
+apport_original: >-
+  Une histoire de pollinisation pensée depuis l’archive municipale, les usages plurilingues et les limites de l’expertise.

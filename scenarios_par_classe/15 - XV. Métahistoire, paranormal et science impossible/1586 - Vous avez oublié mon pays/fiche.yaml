@@ -16,19 +16,31 @@ source_idee:
   element: >-
     Rendre authentique la version fantastique située à Haneda en 1954, en la distinguant de l’affaire judiciaire de John Alan Zegrus au Japon en 1959–1960.
 premisse_complete: >-
-  En 1954, à l’aéroport de Haneda, à Tokyo, au Japon, un voyageur européen se présente aux services japonais de l’immigration avec un passeport délivré par un État nommé Taured, dont les autorités japonaises ne trouvent aucune trace dans leurs registres diplomatiques et géographiques. L’homme affirme que son pays existe depuis plusieurs siècles et le situe entre la France et l’Espagne, à l’emplacement occupé par la principauté d’Andorre sur les cartes japonaises. Son passeport et ses documents personnels présentent pourtant les caractéristiques d’authenticité attendues, ainsi que des visas et des tampons d’entrée correspondant à plusieurs voyages antérieurs. Dans cette histoire alternative, le voyageur n’est ni un imposteur ni un individu souffrant d’une confusion : il provient réellement d’un univers parallèle dans lequel Taured existe à la place d’Andorre, et il a franchi involontairement une frontière entre deux réalités historiques. Placé sous surveillance dans un hôtel de Tokyo, il disparaît pendant la nuit sans laisser de trace, regagnant un autre univers par un phénomène dont les autorités japonaises ignorent entièrement la nature.
-notes_conception: |-
+  En 1954, à l’aéroport de Haneda, à Tokyo, au Japon, un voyageur européen se présente aux services japonais de l’immigration avec un passeport délivré par un État nommé Taured, dont les autorités japonaises ne trouvent aucune trace dans leurs registres diplomatiques et géographiques. L’homme affirme que son pays existe depuis plusieurs siècles et le situe entre la France et l’Espagne, à l’emplacement occupé par la principauté d’Andorre sur les cartes japonaises. Son passeport et ses documents personnels présentent pourtant les caractéristiques d’authenticité attendues, ainsi que des visas et des tampons d’entrée correspondant à plusieurs voyages antérieurs. Dans cette histoire alternative, le voyageur n’est ni un imposteur ni un individu souffrant d’une confusion : il provient réellement d’un univers parallèle dans lequel Taured existe à la place d’Andorre, et il a franchi involontairement une frontière entre deux réalités historiques. Placé sous surveillance dans un hôtel de Tokyo, il
+  disparaît pendant la nuit sans laisser de trace, regagnant un autre univers par un phénomène dont les autorités japonaises ignorent entièrement la nature.
+notes_conception: >-
   - Reconstituer l’histoire de Taured, sa formation politique, sa population, ses langues et ses relations avec la France et l’Espagne.
+
   - Déterminer à quel moment les histoires de Taured et d’Andorre se sont séparées, ainsi que les autres différences existant entre les deux univers.
+
   - Explorer les mécanismes permettant à un individu et à ses objets personnels de passer d’une réalité à une autre.
+
   - Examiner les documents du voyageur : passeport, monnaies, visas, correspondance et éventuels renseignements professionnels.
+
   - Déterminer si les pays ayant apposé des visas sur le passeport de Taured existent également dans notre réalité.
+
   - Reconstituer l’enquête des autorités japonaises et leurs tentatives pour identifier les organismes ayant délivré les documents.
+
   - Explorer les conséquences d’un éventuel second passage, notamment si d’autres individus apparaissent avec des souvenirs et des documents issus de pays inexistants.
+
   - Déterminer si la disparition du voyageur est un retour volontaire, un phénomène physique spontané ou une intervention d’une intelligence extérieure.
+
   - Confronter ultérieurement cette histoire à l’affaire réelle de John Alan Zegrus, sans fusionner automatiquement les deux personnages ou les deux événements.
+
   - Envisager un Taured banal, petit État pyrénéen aux administrations, aux langues et aux conflits fiscaux ordinaires, sans lui attribuer automatiquement un empire ou une technologie supérieure.
+
   - Comparer cette branche à celle de l’effet Mandela : ici, le passage d’un individu est accompagné de documents matériels dont l’authenticité contredit les archives de l’univers d’accueil.
+
 
   Cette branche est indépendante des autres scénarios du parcours, y compris celui de l’effet Mandela. Taured est le nom de l’État parallèle de la légende retenue ; Tuarid appartient au dossier judiciaire distinct de Zegrus. La date de 1954 et la disparition à l’hôtel ne sont pas présentées comme des faits historiques attestés.
 publication:
@@ -54,7 +66,7 @@ entites:
   personnages_libres:
   - Voyageur de Taured
   organisations:
-  - Services japonais de l’immigration
+  - services-japonais-de-limmigration
 relations:
   variantes: []
   scenarios_apparentes:

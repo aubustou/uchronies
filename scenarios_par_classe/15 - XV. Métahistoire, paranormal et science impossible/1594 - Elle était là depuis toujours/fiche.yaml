@@ -17,18 +17,29 @@ source_idee:
     Faire de Nessie une population reproductrice de reptiles survivants, sans rendre authentiques toutes les images attribuées au monstre.
 premisse_complete: >-
   Le 2 mai 1933, en Écosse, le journal Inverness Courier rapporte le témoignage d’un couple ayant observé dans le Loch Ness un immense animal inconnu se déplaçant à la surface de l’eau. Dans cette histoire alternative, cette observation est authentique : le lac abrite une petite population reproductrice de grands reptiles aquatiques apparentés aux plésiosaures, dont les ancêtres ont survécu à l’extinction de la fin du Crétacé, il y a environ 66 millions d’années. Ces animaux ont colonisé le bassin du Loch Ness après la dernière période glaciaire grâce à des communications naturelles avec des réseaux aquatiques plus vastes. Les habitants des Highlands ont occasionnellement aperçu ces créatures au fil des siècles, mais leur existence demeure ignorée par la zoologie moderne. Les témoignages accumulés à partir de 1933 constituent les premières observations publiques largement diffusées d’une espèce préhistorique toujours vivante.
-notes_conception: |-
+notes_conception: >-
   - Déterminer la biologie de cette lignée de reptiles, son évolution depuis le Crétacé et sa résistance aux eaux froides.
+
   - Reconstituer les communications aquatiques permettant son implantation dans le Loch Ness.
+
   - Établir la taille minimale d’une population reproductrice viable et ses ressources alimentaires.
+
   - Explorer la possibilité d’autres populations présentes dans les lacs écossais, les mers profondes ou les réseaux souterrains.
+
   - Examiner pourquoi les relevés sonar, les observations sous-marines et les analyses génétiques ne permettent pas d’identifier ces animaux.
+
   - Étudier les conséquences de la capture, de la mort ou de la découverte d’un spécimen vivant.
+
   - Explorer les répercussions sur la paléontologie et sur l’histoire évolutive des reptiles marins.
+
   - Ne pas rendre automatiquement authentiques toutes les photographies prétendument prises de Nessie : certaines peuvent demeurer des canulars même si l’espèce existe.
+
   - Conserver la photographie du « chirurgien » de 1934 comme un faux dont le sujet existe réellement ; explorer comment les preuves fabriquées discréditent des observations authentiques.
+
   - Distinguer la survie ancienne de la lignée de l’histoire récente du lac ; aucune population n’est supposée avoir traversé sur place l’ensemble des glaciations.
+
   - Si les campagnes scientifiques historiques sont maintenues, expliquer concrètement les résultats négatifs et les conditions d’échantillonnage dans ce monde où l’espèce existe.
+
 
   Cette branche est indépendante des autres scénarios du parcours. Elle modifie l’histoire évolutive et la présence de l’espèce, sans poser de capacités surnaturelles. Les résultats scientifiques de notre histoire ne constituent pas une preuve de cette population alternative.
 publication:
@@ -53,7 +64,7 @@ entites:
   personnages: []
   personnages_libres: []
   organisations:
-  - Inverness Courier
+  - inverness-courier
 relations:
   variantes: []
   scenarios_apparentes: []

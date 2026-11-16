@@ -2,23 +2,15 @@ schema_version: 2
 numero: '151'
 slug: chaque-eveche-possede-un-conseil-de-femmes
 titre: Chaque évêché possède un conseil de femmes
-resume: Le 31 octobre 451, Chalcédoine impose des conseils féminins pour contrôler les biens charitables
-  des évêchés. Leurs archives, leurs signatures et leurs recours fondent un contre-pouvoir durable
-  qui, en France en 1788, résiste à la dette royale tout en défendant ses privilèges.
+resume: >-
+  Le 31 octobre 451, Chalcédoine impose des conseils féminins pour contrôler les biens charitables des évêchés. Leurs archives, leurs signatures et leurs recours fondent un contre-pouvoir durable qui, en France en 1788, résiste à la dette royale tout en défendant ses privilèges.
 date_divergence: '0451-10-31'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: Un ajout au canon de Chalcédoine sur l’économe impose dans chaque Église épiscopale
-  un conseil d’au moins trois femmes de quarante ans accomplis. Le contrôle annuel des comptes, la
-  double attestation des aliénations et le recours provincial protègent les fondations charitables
-  sans ouvrir la prêtrise aux femmes. Transmis par les donations, les archives et l’apprentissage
-  des comptes, ce pouvoir survit aux guerres, aux réformes religieuses et aux captations familiales.
-  En France, les gardiennes obtiennent en août 1788 une représentation provinciale limitée aux secours,
-  après avoir contesté l’engagement des revenus hospitaliers pour la dette royale. Leur autonomie
-  protège certains pauvres, mais consolide aussi les privilèges d’une minorité de femmes aisées,
-  sans instaurer de droits politiques universels.
+premisse_complete: >-
+  Un ajout au canon de Chalcédoine sur l’économe impose dans chaque Église épiscopale un conseil d’au moins trois femmes de quarante ans accomplis. Le contrôle annuel des comptes, la double attestation des aliénations et le recours provincial protègent les fondations charitables sans ouvrir la prêtrise aux femmes. Transmis par les donations, les archives et l’apprentissage des comptes, ce pouvoir survit aux guerres, aux réformes religieuses et aux captations familiales. En France, les gardiennes obtiennent en août 1788 une représentation provinciale limitée aux secours, après avoir contesté l’engagement des revenus hospitaliers pour la dette royale. Leur autonomie protège certains pauvres, mais consolide aussi les privilèges d’une minorité de femmes aisées, sans instaurer de droits politiques universels.
 publication:
   format: scenario
   statut: publie
@@ -39,24 +31,19 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
-notes_conception: Le 31 octobre 451 est la date explicite de la décision alternative du chapitre
-  I, non celle d’un canon historique créant des conseils féminins. Les coordonnées repèrent la cité
-  antique de Chalcédoine ; elles ne prétendent pas localiser les vestiges de la basilique Sainte-Euphémie.
-  Le souverain Henri V et les gardiennes nommées sont fictifs ; Henri V ne désigne pas le comte de
-  Chambord. La Leubovera du récit est une veuve fictive, distincte de l’abbesse historique homonyme.
+notes_conception: >-
+  Le 31 octobre 451 est la date explicite de la décision alternative du chapitre I, non celle d’un canon historique créant des conseils féminins. Les coordonnées repèrent la cité antique de Chalcédoine ; elles ne prétendent pas localiser les vestiges de la basilique Sainte-Euphémie. Le souverain Henri V et les gardiennes nommées sont fictifs ; Henri V ne désigne pas le comte de Chambord. La Leubovera du récit est une veuve fictive, distincte de l’abbesse historique homonyme.
 lieux_divergence:
 - nom: Chalcédoine — concile à la basilique Sainte-Euphémie (repère de la cité antique)
   latitude: 40.9834
   longitude: 29.0258
 editorial:
-  question_centrale: Un pouvoir féminin fondé sur la protection des biens des pauvres peut-il devenir
-    un droit commun plutôt qu’un privilège de corps ?
-  singularite: 'Treize siècles de contrôle patrimonial relient le canon de 451 au refus d’une garantie
-    hospitalière en 1788 : archives, recours et deux signatures rendent l’objection transmissible,
-    sans effacer les hiérarchies sociales.'
-  conflit_structurant: La destination charitable des biens et l’autonomie des gardiennes affrontent
-    les besoins des évêques et de la monarchie, mais aussi les demandes des pauvres exclus de leur
-    gouvernement.
+  question_centrale: >-
+    Un pouvoir féminin fondé sur la protection des biens des pauvres peut-il devenir un droit commun plutôt qu’un privilège de corps ?
+  singularite: >-
+    Treize siècles de contrôle patrimonial relient le canon de 451 au refus d’une garantie hospitalière en 1788 : archives, recours et deux signatures rendent l’objection transmissible, sans effacer les hiérarchies sociales.
+  conflit_structurant: >-
+    La destination charitable des biens et l’autonomie des gardiennes affrontent les besoins des évêques et de la monarchie, mais aussi les demandes des pauvres exclus de leur gouvernement.
   motifs:
   - idee-devenue-institution
   - gardiens-de-continuite
@@ -84,6 +71,6 @@ entites:
   - Françoise Béraud
   - Léonarde Veyssière
   organisations:
-  - Concile de Chalcédoine
-  - Conseils des gardiennes des biens des pauvres
-  - Monarchie française
+  - concile-de-chalcedoine
+  - conseils-des-gardiennes-des-biens-des-pauvres
+  - monarchie-francaise

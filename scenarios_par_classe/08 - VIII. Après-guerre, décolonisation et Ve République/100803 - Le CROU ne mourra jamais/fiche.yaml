@@ -2,39 +2,21 @@ schema_version: 2
 numero: '100803'
 slug: le-crou-ne-mourra-jamais
 titre: Le CROU ne mourra jamais
-resume: Le 19 novembre 1972, des militants fondent le CROU à Montreuil. Devenu un réseau de
-  894 membres dont Stupeflip est la vitrine musicale, il reproduit les hiérarchies qu’il combat
-  ; sa campagne coercitive conduit aux procès et à la fragmentation de son appareil, la Menuiserie,
-  jusqu’en 2015.
+resume: >-
+  Le 19 novembre 1972, des militants fondent le CROU à Montreuil. Devenu un réseau de 894 membres dont Stupeflip est la vitrine musicale, il reproduit les hiérarchies qu’il combat ; sa campagne coercitive conduit aux procès et à la fragmentation de son appareil, la Menuiserie, jusqu’en 2015.
 date_divergence: '1972-11-19'
 precision_date: jour
 source_idee:
   type: inspiration
   auteur: Julien Barthélémy (King Ju)
   oeuvre: Mythologie du CROU dans les albums de Stupeflip
-  element: Prendre au pied de la lettre l’existence du CROU, ses régions, sa Menuiserie, ses
-    membres et son projet d’instaurer l’Ère du Stup.
-premisse_complete: 'Le 19 novembre 1972, dix-sept militants conservent une caisse commune dans
-  un atelier de meubles de Montreuil et fondent le CROU Stupeflip. La Menuiserie, chargée des
-  locaux, des comptes et des archives, acquiert un pouvoir indépendant des délégués élus. Le
-  réseau se partage en trois régions et transforme en 1997 son effectif de 894 actifs en règle
-  de succession. Le groupe musical formé en 2000 lui sert de vitrine : ses chansons exposent
-  ses structures sous une apparence grotesque. À partir de 2003, révélations de scandales, menaces
-  et sabotages déclenchent une enquête matérielle. La mort du technicien Baptiste Vautrin en
-  2005 rend manifeste le coût humain de la campagne. L’Ère du Stup proclamée à La Ricamarie
-  ne dure que du 6 au 13 octobre 2006, son gouvernement élu restant doublé d’une autorité clandestine.
-  En 2007, Hélène Vignal, fondatrice et membre caché, révèle la dépendance du mouvement envers
-  ses signatures patrimoniales. Les dissidences et les documents transmis à la justice permettent
-  les procès de 2008–2009. Au 31 décembre 2015, les hiérarchies françaises subsistent et le
-  CROU est fragmenté ; l’enjeu devient le contrôle des archives et des restes de la Menuiserie,
-  plutôt qu’une révolution victorieuse.'
-notes_conception: 'La date du 19 novembre 1972 est une convention fictive explicite du chapitre
-  I, et non un événement historique attesté. L’atelier de meubles n’a pas d’adresse : le repère
-  géographique représente Montreuil à l’échelle communale. Les crimes, condamnations et fonctions
-  clandestines attribués aux musiciens sont entièrement fictifs. Pop Hip est un personnage scénique
-  porté par King Ju et le nom d’un courant interne, pas un quatrième musicien. Le membre caché
-  est Hélène Vignal, comptable née en 1941, distincte de son homonyme déjà présente dans le
-  corpus. L’horizon de 2999 est une doctrine successorale ; le récit s’arrête en 2015.'
+  element: >-
+    Prendre au pied de la lettre l’existence du CROU, ses régions, sa Menuiserie, ses membres et son projet d’instaurer l’Ère du Stup.
+premisse_complete: >-
+  Le 19 novembre 1972, dix-sept militants conservent une caisse commune dans un atelier de meubles de Montreuil et fondent le CROU Stupeflip. La Menuiserie, chargée des locaux, des comptes et des archives, acquiert un pouvoir indépendant des délégués élus. Le réseau se partage en trois régions et transforme en 1997 son effectif de 894 actifs en règle de succession. Le groupe musical formé en 2000 lui sert de vitrine : ses chansons exposent ses structures sous une apparence grotesque. À partir de 2003, révélations de scandales, menaces et sabotages déclenchent une enquête matérielle. La mort du technicien Baptiste Vautrin en 2005 rend manifeste le coût humain de la campagne. L’Ère du Stup proclamée à La Ricamarie ne dure que du 6 au 13 octobre 2006, son gouvernement élu restant doublé d’une autorité clandestine. En 2007, Hélène Vignal, fondatrice et membre caché, révèle la dépendance du mouvement envers ses signatures patrimoniales. Les dissidences et les documents transmis à la justice permettent
+  les procès de 2008–2009. Au 31 décembre 2015, les hiérarchies françaises subsistent et le CROU est fragmenté ; l’enjeu devient le contrôle des archives et des restes de la Menuiserie, plutôt qu’une révolution victorieuse.
+notes_conception: >-
+  La date du 19 novembre 1972 est une convention fictive explicite du chapitre I, et non un événement historique attesté. L’atelier de meubles n’a pas d’adresse : le repère géographique représente Montreuil à l’échelle communale. Les crimes, condamnations et fonctions clandestines attribués aux musiciens sont entièrement fictifs. Pop Hip est un personnage scénique porté par King Ju et le nom d’un courant interne, pas un quatrième musicien. Le membre caché est Hélène Vignal, comptable née en 1941, distincte de son homonyme déjà présente dans le corpus. L’horizon de 2999 est une doctrine successorale ; le récit s’arrête en 2015.
 publication:
   format: scenario
   statut: publie
@@ -56,12 +38,12 @@ classement:
   - pessimiste
   - ambigue
 editorial:
-  question_centrale: Une organisation qui veut abolir la domination peut-elle contrôler ceux
-    qui gardent ses caisses, ses archives et ses moyens de coercition ?
-  singularite: La mythologie musicale de Stupeflip devient un organigramme clandestin ; derrière
-    le secret grotesque se révèle une succession patrimoniale inachevée, incarnée par une comptable.
-  conflit_structurant: La discipline et la coercition qui permettent au CROU de combattre les
-    hiérarchies donnent à ses dirigeants les moyens d’en instaurer une nouvelle.
+  question_centrale: >-
+    Une organisation qui veut abolir la domination peut-elle contrôler ceux qui gardent ses caisses, ses archives et ses moyens de coercition ?
+  singularite: >-
+    La mythologie musicale de Stupeflip devient un organigramme clandestin ; derrière le secret grotesque se révèle une succession patrimoniale inachevée, incarnée par une comptable.
+  conflit_structurant: >-
+    La discipline et la coercition qui permettent au CROU de combattre les hiérarchies donnent à ses dirigeants les moyens d’en instaurer une nouvelle.
   motifs:
   - idee-devenue-institution
   - ordre-et-liberte-liberte-et-ordre
@@ -71,9 +53,9 @@ entites:
   - Baptiste Vautrin
   - Nadine Béal
   organisations:
-  - CROU Stupeflip
-  - La Menuiserie
-  - Stupeflip
+  - crou-stupeflip
+  - la-menuiserie
+  - stupeflip
   personnages:
   - julien-barthelemy
   - stephane-bellenger
@@ -88,9 +70,8 @@ entites:
 relations:
   variantes: []
   scenarios_apparentes: []
-apport_original: 'Faire échouer une révolution clandestine à l’échelle de ses moyens réels :
-  894 sièges transmissibles, huit jours d’autogestion sous tutelle et des archives dont la propriété
-  survit à la doctrine.'
+apport_original: >-
+  Faire échouer une révolution clandestine à l’échelle de ses moyens réels : 894 sièges transmissibles, huit jours d’autogestion sous tutelle et des archives dont la propriété survit à la doctrine.
 lieux_divergence:
 - nom: Montreuil, Seine-Saint-Denis — atelier de meubles fictif
   latitude: 48.86415

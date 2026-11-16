@@ -53,9 +53,9 @@ entites:
   personnages: []
   personnages_libres: []
   organisations:
-  - CIA
-  - DIA
-  - Programme STARGATE
+  - cia
+  - dia
+  - programme-stargate
 relations:
   variantes: []
   scenarios_apparentes: []

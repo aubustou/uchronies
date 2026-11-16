@@ -3,51 +3,31 @@ numero: '1013'
 slug: le-minitel-absorbe-linternet-francais
 titre: Le Minitel absorbe l’Internet français
 resume: >-
-  En juillet 1991, France Télécom décide d’avaler Internet plutôt que de le subir : la
-  passerelle Argos rabat le Web mondial sur le kiosque télématique, identifie chaque
-  consultation et facture chaque minute. La France gagne une décennie d’avance dans les
-  services du quotidien et construit, sans l’avoir voulu, la table de correspondance la
-  plus complète d’Europe.
+  En juillet 1991, France Télécom décide d’avaler Internet plutôt que de le subir : la passerelle Argos rabat le Web mondial sur le kiosque télématique, identifie chaque consultation et facture chaque minute. La France gagne une décennie d’avance dans les services du quotidien et construit, sans l’avoir voulu, la table de correspondance la plus complète d’Europe.
 date_divergence: '1991-07-22'
 precision_date: jour
 lieux_divergence:
-  - nom: Paris, France
-    commune: Paris
-    pays: France
-    latitude: 48.8566
-    longitude: 2.3522
+- nom: Paris, France
+  commune: Paris
+  pays: France
+  latitude: 48.8566
+  longitude: 2.3522
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  France Télécom comprend assez tôt que l’Internet représente une menace et décide non
-  pas de lui résister, mais de le nationaliser commercialement.
+  France Télécom comprend assez tôt que l’Internet représente une menace et décide non pas de lui résister, mais de le nationaliser commercialement.
 
 
-  Chaque terminal Minitel devient une passerelle vers le réseau mondial. Les services
-  administratifs, bancaires, commerciaux et médiatiques français restent regroupés dans
-  un espace contrôlé par l’opérateur public.
+  Chaque terminal Minitel devient une passerelle vers le réseau mondial. Les services administratifs, bancaires, commerciaux et médiatiques français restent regroupés dans un espace contrôlé par l’opérateur public.
 
 
-  La France développe un Internet souverain avant l’heure : identité vérifiée, paiement
-  à la minute, annuaire central et responsabilité légale des éditeurs.
+  La France développe un Internet souverain avant l’heure : identité vérifiée, paiement à la minute, annuaire central et responsabilité légale des éditeurs.
 
 
-  Les entreprises françaises dominent leur marché intérieur, mais les internautes vivent
-  dans un réseau fermé, coûteux et étroitement surveillé.
+  Les entreprises françaises dominent leur marché intérieur, mais les internautes vivent dans un réseau fermé, coûteux et étroitement surveillé.
 notes_conception: >-
-  La divergence est la réorientation interne de juillet-septembre 1991 : la note de
-  synthèse sur RENATER, routée vers le directeur général des réseaux de données, devient
-  le projet Argos — capture des protocoles TCP/IP derrière le kiosque télématique. La
-  passerelle, le portail Réseau France, la grille « services interactifs
-  internationalisés », la table de correspondance, le compromis Jospin, la loi de
-  programmation numérique de 2004, la décision du Conseil d’État du 12 octobre 2007 et
-  la loi de réversibilité numérique de 2010 appartiennent à la branche alternative.
-  Hervé Guillon, Joseph Mazel, Claude Sévigné, Anne-France Barrère et Yannick
-  Malandain sont fictifs. Marcel Roulet, Paul Quilès, Gérard Longuet, Édouard Balladur,
-  Michel Bon, Lionel Jospin, Catherine Tasca et Xavier Niel conservent leur identité et
-  leurs fonctions réelles au moment de la divergence ; leurs actes après juillet 1991
-  appartiennent à cette branche.
+  La divergence est la réorientation interne de juillet-septembre 1991 : la note de synthèse sur RENATER, routée vers le directeur général des réseaux de données, devient le projet Argos — capture des protocoles TCP/IP derrière le kiosque télématique. La passerelle, le portail Réseau France, la grille « services interactifs internationalisés », la table de correspondance, le compromis Jospin, la loi de programmation numérique de 2004, la décision du Conseil d’État du 12 octobre 2007 et la loi de réversibilité numérique de 2010 appartiennent à la branche alternative. Hervé Guillon, Joseph Mazel, Claude Sévigné, Anne-France Barrère et Yannick Malandain sont fictifs. Marcel Roulet, Paul Quilès, Gérard Longuet, Édouard Balladur, Michel Bon, Lionel Jospin, Catherine Tasca et Xavier Niel conservent leur identité et leurs fonctions réelles au moment de la divergence ; leurs actes après juillet 1991 appartiennent à cette branche.
 publication:
   format: scenario
   statut: publie
@@ -60,46 +40,43 @@ classement:
   plausibilite: speculative
   echelle: francaise
   dominantes:
-    - institutionnelle
-    - economique
-    - scientifique
-    - sociale
+  - institutionnelle
+  - economique
+  - scientifique
+  - sociale
   tonalites:
-    - ambigue
+  - ambigue
 editorial:
   question_centrale: >-
-    Une infrastructure publique peut-elle organiser le réseau sans organiser aussi la
-    liberté de ses usagers ?
+    Une infrastructure publique peut-elle organiser le réseau sans organiser aussi la liberté de ses usagers ?
   singularite: >-
-    Le Minitel ne disparaît pas devant le Web : il transforme le Web en service à la
-    minute et donne à l’État ses premiers réflexes de plate-forme.
+    Le Minitel ne disparaît pas devant le Web : il transforme le Web en service à la minute et donne à l’État ses premiers réflexes de plate-forme.
   conflit_structurant: >-
-    Le dispositif qui protège les éditeurs français les enferme dans l’infrastructure
-    qui les fait vivre.
+    Le dispositif qui protège les éditeurs français les enferme dans l’infrastructure qui les fait vivre.
   motifs:
-    - idee-devenue-institution
-    - la-reussite-comme-catastrophe
+  - idee-devenue-institution
+  - la-reussite-comme-catastrophe
 entites:
   personnages:
-    - marcel-roulet
-    - paul-quiles
-    - gerard-longuet
-    - edouard-balladur
-    - michel-bon
+  - marcel-roulet
+  - paul-quiles
+  - gerard-longuet
+  - edouard-balladur
+  - michel-bon
   personnages_libres:
-    - Hervé Guillon
-    - Joseph Mazel
-    - Claude Sévigné
-    - Anne-France Barrère
-    - Yannick Malandain
-    - Gérard Mallaval
-    - Dolorès Le Bihan
-    - Bertrand Sarrazac
-    - Raymonde Fabron
-    - Aurélien Vasseur
+  - Hervé Guillon
+  - Joseph Mazel
+  - Claude Sévigné
+  - Anne-France Barrère
+  - Yannick Malandain
+  - Gérard Mallaval
+  - Dolorès Le Bihan
+  - Bertrand Sarrazac
+  - Raymonde Fabron
+  - Aurélien Vasseur
   organisations:
-    - France Télécom
-    - Centre national d'études des télécommunications
+  - france-telecom
+  - centre-national-d-etudes-des-telecommunications
 relations:
   variantes: []
   scenarios_apparentes: []
