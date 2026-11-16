@@ -23,3 +23,14 @@ La chronologie du 8 au 17 mars, le rappel initial de quarante mille hommes, les 
 - [Bundeszentrale für politische Bildung — Der militärische Widerstand](https://www.bpb.de/themen/nationalsozialismus-zweiter-weltkrieg/dossier-nationalsozialismus/39564/der-militaerische-widerstand/) : limites, motivations et contradictions de cette opposition.
 
 Le report de l’Anschluss, le maintien des frontières tchécoslovaques au 11 novembre 1938 et les décisions françaises et britanniques décrites sont des conséquences proposées dans la branche alternative. Aucun putsch victorieux n’est ajouté pour garantir la paix. Le récit s’arrête avant de conclure sur une guerre européenne ultérieure ou sur le sort final du régime nazi. Il ne conserve pas mécaniquement la chronologie réelle des violences de novembre 1938 après avoir modifié leurs conditions politiques.
+
+## Compléments du dossier éditorial
+
+- [Ministère des Armées, mort du lieutenant Charles Péguy, 5 septembre 1914](https://www.cheminsdememoire.gouv.fr/fr/1914-09-05-mort-du-lieutenant-charles-peguy-du-276e-ri-tue-lennemi-villeroy-seine-et-marne) : date, unité et lieu du décès historique.
+- [Wikimedia Commons, monument Charles Péguy à Villeroy, photographie géolocalisée](https://commons.wikimedia.org/wiki/File:Monument_Charles_P%C3%A9guy_(Villeroy)_-_inscription_%22En_ces_champs_tomba_Charles_P%C3%A9guy_le_5_septembre_1914%22.jpg) : repère du mémorial, 48.981858 N, 2.796378 E, arrondi dans la fiche à 48.9819, 2.7964. Ce repère représente le secteur du combat, pas une trajectoire balistique connue.
+- [BnF, Cahiers de la quinzaine, notice du périodique](https://catalogue.bnf.fr/ark:/12148/cb344672990) et [exposition Charles Péguy et les Cahiers de la quinzaine](https://editions.bnf.fr/index.php/charles-peguy-et-les-cahiers-de-la-quinzaine) : fondation et histoire de la revue. Sa reprise sous la direction de Péguy en 1919 appartient à la fiction.
+- [BnF, Charlotte Péguy (1879-1963)](https://data.bnf.fr/16243249/charlotte_peguy/) : identification et dates de l’épouse de l’écrivain.
+- [Traité de Versailles, 28 juin 1919, partie III, articles 42 à 44, Avalon Project, Yale](https://avalon.law.yale.edu/imt/partiii.asp) : restrictions militaires sur les deux rives du Rhin et qualification de leur violation. Ces clauses ne fournissent pas un droit illimité d’invasion.
+- [Deutsches Historisches Museum, accords de Munich de 1938](https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/muenchner-abkommen-1938) : pression sur Prague, rôle de Henlein et effets du succès diplomatique de Hitler dans l’histoire réelle.
+
+Les dates de décès des fiches de personnages sont celles de l’histoire réelle ; elles ne datent pas leur mort dans cette branche.

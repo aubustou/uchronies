@@ -1,0 +1,11 @@
+schema_version: 1
+slug: charlotte-peguy
+nom: Charlotte Péguy
+fictif: false
+nom_de_tri: Péguy, Charlotte
+qualite: Épouse de Charles Péguy, née Charlotte-Françoise Baudouin
+naissance: '1879'
+mort: '1963'
+alias:
+- Charlotte
+- Charlotte-Françoise Baudouin

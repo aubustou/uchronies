@@ -1,0 +1,12 @@
+schema_version: 1
+slug: hans-oster
+nom: Hans Oster
+fictif: false
+nom_de_tri: Oster, Hans
+qualite: Officier de l’Abwehr et opposant militaire à Hitler
+naissance: '1887-08-09'
+mort: '1945-04-09'
+alias:
+- Oster
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hans_Oster

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: erwin-von-witzleben
+nom: Erwin von Witzleben
+fictif: false
+nom_de_tri: Witzleben, Erwin von
+qualite: Officier allemand impliqué dans les projets de renversement de Hitler
+naissance: '1881-12-04'
+mort: '1944-08-08'
+alias:
+- Witzleben
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Erwin_von_Witzleben

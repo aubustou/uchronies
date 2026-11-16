@@ -1,0 +1,12 @@
+schema_version: 1
+slug: konrad-henlein
+nom: Konrad Henlein
+fictif: false
+nom_de_tri: Henlein, Konrad
+qualite: Dirigeant pro-nazi du Parti allemand des Sudètes
+naissance: '1898-05-06'
+mort: '1945-05-10'
+alias:
+- Henlein
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Konrad_Henlein

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: kurt-schuschnigg
+nom: Kurt Schuschnigg
+fictif: false
+nom_de_tri: Schuschnigg, Kurt
+qualite: Chancelier fédéral autrichien de 1934 à 1938
+naissance: '1897-12-14'
+mort: '1977-11-18'
+alias:
+- Schuschnigg
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Kurt_Schuschnigg

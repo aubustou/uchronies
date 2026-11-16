@@ -1,0 +1,12 @@
+schema_version: 1
+slug: georges-bonnet
+nom: Georges Bonnet
+fictif: false
+nom_de_tri: Bonnet, Georges
+qualite: Homme politique français, ministre des Affaires étrangères en 1938
+naissance: '1889'
+mort: '1973'
+alias:
+- Bonnet
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Georges_Bonnet_(homme_politique,_1889-1973)
