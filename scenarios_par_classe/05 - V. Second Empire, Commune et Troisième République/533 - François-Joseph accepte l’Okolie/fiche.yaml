@@ -13,8 +13,8 @@ premisse_complete: >-
 notes_conception: >-
   Créer des institutions slovaques antérieures au compromis austro-hongrois de 1867.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: V
