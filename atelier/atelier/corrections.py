@@ -41,6 +41,7 @@ from atelier.verification import (
     coupures_de_phrase,
     date_attestee,
     localise,
+    precision_attestee,
     precision_de,
 )
 
@@ -134,6 +135,28 @@ def _iso(saisie: str) -> str | None:
     if iso is not None and not FORME_ISO.match(iso):
         raise ValueError(f"date ISO mal formée : {iso} (attendu AAAA, AAAA-MM ou AAAA-MM-JJ, -AAAA avant notre ère)")
     return iso
+
+
+def alertes_date(iso: str | None, paragraphe: str) -> list[str]:
+    """Ce que le paragraphe de la citation n'écrit pas d'une date posée à la main.
+
+    L'année d'abord ; puis, l'année écrite, le mois ou le jour en trop, que
+    `precision_attestee` repère pour le modèle. Le code ne retouche pas la date
+    du correcteur comme il retouche celle du modèle : il le signale. « Le
+    lendemain » du 20 septembre 1792 fait bien un 21 septembre, mais c'est le
+    correcteur qui le calcule, pas le texte qui l'écrit.
+    """
+    if not iso:
+        return []
+    if not date_attestee({"iso": iso, "texte": None}, paragraphe):
+        return [f"date posée par le correcteur, non écrite dans le paragraphe de la citation : {iso}"]
+    ecrite = precision_attestee(iso, [paragraphe])
+    if ecrite != precision_de(iso):
+        libelle = {"annee": "l'année", "mois": "le mois"}[ecrite]
+        return [
+            f"date posée par le correcteur plus fine que le paragraphe de la citation, qui n'en écrit que {libelle} : {iso}"
+        ]
+    return []
 
 
 def _bornes_paragraphe(texte: str, debut: int, fin: int) -> tuple[int, int]:
@@ -357,8 +380,7 @@ def _evenement_saisi(element: dict, identifiant: str, resultat: dict, texte: str
     iso = element["date_iso"]
     alertes = [origine]
     paragraphe = _paragraphe(texte, debut, fin)
-    if iso and not date_attestee({"iso": iso, "texte": None}, paragraphe):
-        alertes.append(f"date posée par le correcteur, non écrite dans le paragraphe de la citation : {iso}")
+    alertes += alertes_date(iso, paragraphe)
     coupures = coupures_de_phrase(element["citation"])
     if coupures:
         alertes.append(f"citation à cheval sur {coupures + 1} phrases : la provenance couvre plus que l'événement")
@@ -523,12 +545,9 @@ def applique(resultat: dict, corrections: dict, texte: str | None) -> dict:
                 "iso": iso,
                 "precision": precision_de(iso) if iso else "inconnue",
             }
-            if iso and texte is not None:
+            if texte is not None:
                 p = evenement["provenances"][0]
-                if not date_attestee({"iso": iso, "texte": None}, _paragraphe(texte, p["debut"], p["fin"])):
-                    evenement["alertes"].append(
-                        f"date posée par le correcteur, non écrite dans le paragraphe de la citation : {iso}"
-                    )
+                evenement["alertes"] += alertes_date(iso, _paragraphe(texte, p["debut"], p["fin"]))
         if changes:
             evenement["alertes"].append("corrigé à la main : " + ", ".join(changes))
         if entree["decision"] == "valide":

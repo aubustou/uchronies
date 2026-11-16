@@ -28,7 +28,7 @@ entité non nommée est retirée ; aucune relation causale n'est extraite.
 | Lecture des images : PDF scanné ou image de page, transcrits par le modèle visuel (`atelier transcrire`) | **Testé** contre le faux serveur et **mesuré** le 10 novembre 2026 sur 179 rendu en PDF scanné, à cinq passes : 0,02 % d'erreur caractère normalisée, aucune année perdue, et une extraction qui ne se sépare de celle du Markdown sur aucune mesure. Mais 3 % des citations retenues recopient une erreur de lecture : chaque événement extrait d'une transcription porte donc la page de l'image où le contrôler. Les niveaux de titre sont faux. Voir `docs/DIAGNOSTIC.md` § 5 |
 | Nemotron sur DGX Spark, sortie structurée vLLM, débit, énergie | **Mesuré du 6 au 8 novembre 2026** sur le Spark : sonde complète, extraction de la démonstration, banc. Rappel 0,75 et précision 1,0 face à la référence de démonstration ; sur 179, dont la référence corrigée à la main est exhaustive, les six consignes du domaine ont été mesurées à cinq passes chacune, et la meilleure médiane de rappel du noyau est 0,659 [0,585–0,780] pour un seuil de 0,85, avec 0,868 de précision, 0,907 de catégories et 0,783 de dates. Sur 335, à cinq passes, 0.6 rend 0,908 [0,862–0,969] de rappel du noyau, seuil franchi, mais 0,816 de dates, et la précision n'y est pas mesurable. Trois rédactions censées corriger le découpage des énumérations ont été mesurées et aucune n'est retenue ; le défaut est signalé par le code. Voir `docs/DIAGNOSTIC.md` § 5 |
 | Mémoire GPU | **Illisible sur GB10** : `nvidia-smi` répond « Not Supported ». La puissance, elle, se lit |
-| Interface Web locale : consultation, correction, export | **Testée** contre le faux modèle (45 tests) et essayée sur une passe réelle de 179 ; la correction des entités, la scission et l'ajout d'un événement (16 novembre 2026) ne sont testés que sur la démonstration. Aucun correcteur ne s'en est encore servi sur un document entier |
+| Interface Web locale : consultation, correction, export | **Testée** contre le faux modèle (51 tests) et essayée sur une passe réelle de 179 ; la correction des entités, la scission et l'ajout d'un événement (16 novembre 2026) ne sont testés que sur la démonstration. Aucun correcteur ne s'en est encore servi sur un document entier |
 | Coordinateur multi-agents | **Pas encore construit** |
 
 ## Installation
@@ -129,7 +129,8 @@ y compris ceux d'un banc. Elle n'appelle jamais le modèle.
   événement rejeté passe parmi les rejets avec son motif, un événement corrigé
   porte une alerte qui nomme ce que le correcteur a changé, et une date posée à
   la main que le paragraphe de la citation n'écrit pas est signalée comme le
-  code signale celles du modèle. La chronologie est recalculée, et l'export est
+  code signale celles du modèle, de même qu'un mois ou un jour qu'il n'écrit
+  pas (« le lendemain » du 20 septembre ne fait pas écrire le 21). La chronologie est recalculée, et l'export est
   refusé si la correction rend le résultat non conforme au schéma. Une cellule de
   texte de la frise qui commence par `=`, `+`, `-` ou `@` est préfixée d'une
   apostrophe, pour qu'un tableur ne la lise pas comme une formule.

@@ -584,3 +584,24 @@ def test_une_entite_sans_alias_d_un_resultat_anterieur_se_renomme_et_se_fond(ext
     corr.enregistre(dossier, corrections)
     (entite,) = export(resultat, dossier, [Path.cwd()])["entites"]
     assert entite["nom"] == "Kellermann et de Dumouriez" and entite["alias"] == ["Brunswick", "Kellermann"]
+
+
+@pytest.mark.parametrize(
+    ("iso", "alerte"),
+    [
+        ("1792", None),
+        ("1792-09", None),
+        ("1792-09-20", None),
+        # « Le lendemain » : le jour se calcule, le texte ne l'écrit pas.
+        ("1792-09-21", "plus fine que le paragraphe de la citation, qui n'en écrit que le mois : 1792-09-21"),
+        ("1792-10", "plus fine que le paragraphe de la citation, qui n'en écrit que l'année : 1792-10"),
+        ("1793", "non écrite dans le paragraphe de la citation : 1793"),
+    ],
+)
+def test_une_date_posee_plus_fine_que_le_texte_est_signalee(extraction, iso, alerte):
+    resultat, dossier, document = extraction
+    corrections = corr.charge(dossier, resultat)
+    corr.decide(corrections, resultat, CATEGORIES, "E002", {"date_iso": iso})  # « Le lendemain, la Convention… »
+    alertes = _par_id(corr.applique(resultat, corrections, _texte(document)), "E002")["alertes"]
+    posees = [a for a in alertes if a.startswith("date posée")]
+    assert posees == ([] if alerte is None else [posees[0]]) and (alerte is None or alerte in posees[0])
