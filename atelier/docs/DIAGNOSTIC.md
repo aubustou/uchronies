@@ -9,7 +9,7 @@ Date : 6 novembre 2026. Ce document sépare strictement **ce qui a été vérifi
 |---|---|---|
 | `atelier_uchronies_spark_v0.1.zip` | Déposé le 9 novembre 2026. | Confronté au code d'ici le 10 novembre 2026 (§ 5) : il ne tourne pas tel que livré. Sa lecture des images est reprise et mesurée le même jour, sans PyMuPDF (§ 5). |
 | `Glossaire_Uchronies_v0.1.pdf` | Déposé le 6 novembre 2026. | `domaines/uchronies.toml` suit sa section 4 depuis la version 0.2 du domaine. |
-| Licence OpenMDW-1.1 | Texte non consulté (site injoignable depuis la session). | La lire avant tout usage autre que personnel, en particulier ses obligations de redistribution et d'usage. |
+| Licence OpenMDW-1.1 | Lue le 16 novembre 2026 (fin du § 2). | Aucune pour l'usage du projet : servir le modèle, extraire, publier résultats et bancs. Seule une redistribution du modèle lui-même ferait naître une obligation. |
 
 Le Spark, lui, a été audité depuis : l'audit et les mesures réelles sont au
 § 5. Les sections 2 à 4 restent telles qu'elles ont été écrites avant, pour
@@ -39,14 +39,94 @@ lue intégralement le 6 novembre 2026 (version v1.0 NVFP4 GA).
   SGLang et TensorRT-LLM pour le Spark ; celle de TensorRT-LLM limite
   `max_seq_len` à 131 072 jetons.
 - Licence : OpenMDW-1.1. Ce sont des poids ouverts ; la fiche indique un usage
-  commercial ou non commercial possible, mais la licence elle-même reste à lire
-  (voir § 1).
+  commercial ou non commercial possible, ~~mais la licence elle-même reste à lire
+  (voir § 1)~~ — lue le 16 novembre 2026, voir la fin de cette section.
 
 **Incohérences relevées dans la fiche** : le tableau de déploiement annonce
 pour le Spark un MTP à 5 jetons de brouillon, alors que la recette vLLM du
 Spark utilise LiLiCorr avec 7 jetons spéculatifs. De plus, le titre
 « 1× DGX Spark » de la section vLLM précède une commande `sglang serve`. Il
 faudra donc tester la recette plutôt que la recopier.
+
+### La licence OpenMDW-1.1, lue le 16 novembre 2026
+
+Source : le texte publié sur `https://openmdw.ai/license/1-1/`, comparé mot pour
+mot à la copie du dépôt `github.com/OpenMDW/OpenMDW`, fichier
+`1.1/LICENSE.OpenMDW-1.1` (SHA-256 `2ab44b68…a74df`, ajouté le 19 mai 2026) ;
+les deux ne diffèrent que par les guillemets typographiques du site. La FAQ du même dépôt (`1.1/FAQ-1.1.md`) a servi à
+vérifier la lecture. Les deux dépôts Hugging Face servis sur le Spark — le
+modèle NVFP4 et son brouillon spéculatif LiLiCorr — déclarent tous deux
+`openmdw-1.1` comme « conditions de téléchargement qui font foi », sans accès
+conditionnel ni conditions supplémentaires, et aucun des deux ne contient de
+fichier de licence. Depuis le poste Windows, l'échec ne venait pas du site :
+`curl` bute sur la vérification de révocation du certificat
+(`CRYPT_E_REVOCATION_OFFLINE`), et `--ssl-no-revoke` suffit à le lire.
+
+Le texte tient en sept paragraphes, sur le modèle de la licence MIT. Il porte
+sur les « Model Materials » : le modèle (architecture et paramètres) et tout ce
+qui est fourni avec lui, données, documentation et logiciel compris — donc
+aussi le gabarit de conversation et le code de modélisation du dépôt.
+
+Ce qu'il permet :
+
+- utiliser, copier, modifier, publier, distribuer, vendre les Model Materials
+  « sans restriction », gratuitement, au titre du droit d'auteur, des brevets,
+  du droit des bases de données et du secret des affaires. Il n'y a ni
+  politique d'usage acceptable, ni domaine d'usage interdit, ni distinction
+  commerciale, ni seuil d'utilisateurs ;
+- **tout faire des sorties** : le texte déclare n'imposer aucune restriction ni
+  obligation sur l'usage, la modification ou le partage de ce que le modèle
+  produit. La FAQ le confirme (question 7), sous la seule réserve de la loi
+  applicable.
+
+Ce qu'il exige ou retire :
+
+- **en cas de distribution** de tout ou partie des Model Materials : joindre une
+  copie de la licence et conserver les avis de droit d'auteur et d'origine qui
+  s'y appliquent. Comme les dépôts Hugging Face ne fournissent pas le fichier,
+  ce serait à nous de le joindre ;
+- **clause de résiliation** : quiconque engage ou rejoint volontairement une
+  action en justice soutenant que les Model Materials contrefont un brevet ou un
+  droit d'auteur perd tous les droits accordés, sauf riposte à une action
+  intentée d'abord contre lui. La version 1.1 n'ajoute à la 1.0 que le droit
+  d'auteur dans cette clause ;
+- **aucune garantie**, exactitude comprise, et aucune responsabilité des
+  fournisseurs ;
+- **les droits des tiers restent à notre charge** : c'est à l'utilisateur seul
+  de purger les droits d'autrui qui pourraient porter sur les Model Materials
+  ou sur leur usage. Le texte ne promet donc pas que le modèle est libre de
+  droits ; il dit que ce n'est pas l'affaire de ses fournisseurs.
+
+Le texte ne dit rien des marques : il n'accorde aucun droit sur les noms
+NVIDIA ou Nemotron, que le diagnostic cite seulement pour désigner le modèle.
+
+Ce que cela donne pour le projet :
+
+- **L'usage actuel est couvert sans condition.** Servir le modèle sur le Spark
+  et l'appeler pour extraire des documents est un usage, que la licence ne
+  restreint pas.
+- **Le dépôt ne redistribue rien du modèle.** Vérifié dans `atelier/` : le code
+  ne connaît que le nom servi et la clé de requête `chat_template_kwargs`, sans
+  poids, gabarit de conversation ni code de modélisation copiés. Aucune
+  obligation de distribution ne s'applique donc aujourd'hui.
+- **Publier un banc, des résultats, une frise ou des chiffres est libre** au
+  regard de la licence : ce sont des sorties du modèle ou des mesures faites sur
+  elles. Ce que l'issue #23 craignait — qu'un banc publié soit une publication
+  soumise à conditions — ne se vérifie pas. Les droits sur les documents
+  extraits restent ceux de leurs auteurs, et la licence n'y change rien ;
+  l'atelier vérifie d'ailleurs que chaque citation se trouve dans le document
+  source, de sorte que le texte cité vient de l'entrée et non de la mémoire du
+  modèle.
+- **Si un jour le projet distribue une part du modèle** — une image Docker avec
+  les poids, une copie du gabarit de conversation, un modèle affiné — il devra
+  y joindre `LICENSE.OpenMDW-1.1` et les avis d'origine.
+
+Ce que cette lecture ne règle pas : ce n'est pas un avis juridique, et elle ne
+dit rien des données d'entraînement, que la fiche décrit et dont la clause sur
+les droits des tiers laisse le risque à l'utilisateur. La fiche mentionne aussi,
+dans sa section sur l'IA de confiance, des « conditions de service » de NVIDIA
+sans lien ni texte ; aucune autre condition que la licence n'est désignée comme
+faisant foi.
 
 ## 3. Contraintes qui en découlent (à confirmer par mesure)
 
