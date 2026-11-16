@@ -9,7 +9,7 @@ Date : 6 novembre 2026. Ce document sépare strictement **ce qui a été vérifi
 |---|---|---|
 | `atelier_uchronies_spark_v0.1.zip` | Déposé le 9 novembre 2026. | Confronté au code d'ici le 10 novembre 2026 (§ 5) : il ne tourne pas tel que livré. Sa lecture des images est reprise et mesurée le même jour, sans PyMuPDF (§ 5). |
 | `Glossaire_Uchronies_v0.1.pdf` | Déposé le 6 novembre 2026. | `domaines/uchronies.toml` suit sa section 4 depuis la version 0.2 du domaine. |
-| Licence OpenMDW-1.1 | Lue le 16 novembre 2026 (fin du § 2). | Aucune pour l'usage du projet : servir le modèle, extraire, publier résultats et bancs. Seule une redistribution du modèle lui-même ferait naître une obligation. |
+| Licence OpenMDW-1.1 | Lue le 16 novembre 2026 (fin du § 2). | Aucune obligation pour l'usage du projet : servir le modèle, extraire, publier résultats et bancs. Restent une obligation en cas de redistribution du modèle, une clause de résiliation, les droits des tiers à notre charge et des « conditions de service » NVIDIA citées sans texte. |
 
 Le Spark, lui, a été audité depuis : l'audit et les mesures réelles sont au
 § 5. Les sections 2 à 4 restent telles qu'elles ont été écrites avant, pour
@@ -52,7 +52,8 @@ faudra donc tester la recette plutôt que la recopier.
 
 Source : le texte publié sur `https://openmdw.ai/license/1-1/`, comparé mot pour
 mot à la copie du dépôt `github.com/OpenMDW/OpenMDW`, fichier
-`1.1/LICENSE.OpenMDW-1.1` (SHA-256 `2ab44b68…a74df`, ajouté le 19 mai 2026) ;
+`1.1/LICENSE.OpenMDW-1.1` (ajouté le 19 mai 2026, SHA-256
+`2ab44b68365473c112f5092211a38f231cb23e50de68b75a13369adbd76a74df`) ;
 les deux ne diffèrent que par les guillemets typographiques du site. La FAQ du même dépôt (`1.1/FAQ-1.1.md`) a servi à
 vérifier la lecture. Les deux dépôts Hugging Face servis sur le Spark — le
 modèle NVFP4 et son brouillon spéculatif LiLiCorr — déclarent tous deux
@@ -102,9 +103,13 @@ NVIDIA ou Nemotron, que le diagnostic cite seulement pour désigner le modèle.
 
 Ce que cela donne pour le projet :
 
-- **L'usage actuel est couvert sans condition.** Servir le modèle sur le Spark
-  et l'appeler pour extraire des documents est un usage, que la licence ne
-  restreint pas.
+- **L'usage actuel ne fait naître aucune obligation.** Servir le modèle sur le
+  Spark et l'appeler pour extraire des documents est un usage, que la licence
+  ne restreint pas. Il reste soumis à deux conditions qui ne sont pas des
+  obligations d'usage : le projet perdrait tous ses droits s'il engageait une
+  action en contrefaçon contre les Model Materials, et les droits des tiers
+  sur le modèle ou son usage restent à sa charge (voir aussi la réserve sur
+  les « conditions de service » ci-dessous).
 - **Le dépôt ne redistribue rien du modèle.** Vérifié dans `atelier/` : le code
   ne connaît que le nom servi et la clé de requête `chat_template_kwargs`, sans
   poids, gabarit de conversation ni code de modélisation copiés. Aucune
@@ -113,10 +118,12 @@ Ce que cela donne pour le projet :
   regard de la licence : ce sont des sorties du modèle ou des mesures faites sur
   elles. Ce que l'issue #23 craignait — qu'un banc publié soit une publication
   soumise à conditions — ne se vérifie pas. Les droits sur les documents
-  extraits restent ceux de leurs auteurs, et la licence n'y change rien ;
-  l'atelier vérifie d'ailleurs que chaque citation se trouve dans le document
-  source, de sorte que le texte cité vient de l'entrée et non de la mémoire du
-  modèle.
+  extraits restent ceux de leurs auteurs, et la licence n'y change rien.
+  Pour un document texte, l'atelier vérifie que chaque citation se trouve dans
+  la source, de sorte que le texte cité vient de l'entrée et non de la mémoire
+  du modèle. Pour un document lu en images, la vérification porte sur la
+  transcription, pas sur la source : 3,3 % [2,4–6,6] des événements retenus
+  y citent un texte qui n'est pas celui du document (§ 5, lecture des images).
 - **Si un jour le projet distribue une part du modèle** — une image Docker avec
   les poids, une copie du gabarit de conversation, un modèle affiné — il devra
   y joindre `LICENSE.OpenMDW-1.1` et les avis d'origine.
