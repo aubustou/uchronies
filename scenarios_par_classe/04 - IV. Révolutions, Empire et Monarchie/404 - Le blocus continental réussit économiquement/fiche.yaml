@@ -7,6 +7,52 @@ date_divergence: '1806'
 entites:
   personnages:
   - napoleon-bonaparte
+  - louis-philippe-ier
+  personnages_libres:
+  - Jacques Delamare
+  - Matthias Schmitz
+  - Johann Reuter
+  - Madeleine Quesnel
+  organisations:
+  - france
+  - royaume-de-prusse
+  - empire-dautriche
+  - empire-russe
+  - royaume-uni
+  - royaume-des-pays-bas
+  - royaume-ditalie-napoleonien
+  - empire-francais
+  - confederation-du-rhin
+  - conseil-detat
+  - banque-de-france
+  - conservatoire-des-arts-et-metiers
+  - ponts-et-chaussees
+  - congres-de-vienne
+  - union-douaniere-europeenne-francaise
+  lieux:
+  - berlin
+  - iena
+  - auerstaedt
+  - iles-britanniques
+  - grande-bretagne
+  - londres
+  - paris
+  - rouen
+  - cologne
+  - liege
+  - rhenanie
+  - francfort-sur-le-main
+  - vienne
+  - tilsit
+  - espagne
+  - peninsule-iberique
+  - europe
+  - allemagne
+  - territoires-polonais
+  - belgique
+  organisations_libres:
+  - Fonds d’équipement continental
+  - Conférence douanière de Francfort
 precision_date: annee
 source_idee:
   type: originale
@@ -22,8 +68,8 @@ premisse_complete: 'Plutôt que d’interdire brutalement les marchandises brita
 
   L’Europe politique redevient monarchique, mais son économie reste napoléonienne.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
