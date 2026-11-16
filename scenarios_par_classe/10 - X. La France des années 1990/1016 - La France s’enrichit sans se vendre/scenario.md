@@ -1,3 +1,5 @@
+# La France s’enrichit sans se vendre
+
 ## Prémisse générale
 
 La France a vécu pendant un demi-siècle sous un régime de modernisation lente. Après 1945, elle a protégé ses campagnes, ses petites villes, ses artisans, ses commerces indépendants et ses industries anciennes. Elle a limité l’automobile, la concentration économique, l’exode rural et la consommation de masse.

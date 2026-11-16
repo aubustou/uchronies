@@ -14,9 +14,9 @@ Dans la réalité, Nicolas Sarkozy arrive en tête du premier tour de 2007 avec 
 
 ---
 
-## I. 2005 : la caméra se retourne
+# I. 2005 : la caméra se retourne
 
-### Le point de divergence
+## Le point de divergence
 
 Le 12 janvier 2005, Michel Muller organise dans une petite salle de montage de Boulogne une projection de travail de son faux documentaire. Le film est presque terminé. Il ne manque que quelques raccords, une musique et l’accord définitif du distributeur.
 
@@ -38,7 +38,7 @@ Les premières représentations attirent quelques centaines de personnes. Les su
 
 Muller n’apparaît pas encore comme un candidat. Il devient quelque chose de plus inquiétant pour les partis : un homme capable de transformer leur langage en objet comique sans nier les problèmes dont ils parlent.
 
-### La naissance de la Convention civique
+## La naissance de la Convention civique
 
 En septembre 2005, Muller fonde la **Convention civique pour la contradiction publique**, rapidement abrégée en Convention civique.
 
@@ -60,9 +60,9 @@ Cette position lui évite d’être immédiatement classé parmi les populistes.
 
 ---
 
-## II. 2006-2007 : de la candidature impossible à la qualification
+# II. 2006-2007 : de la candidature impossible à la qualification
 
-### La crise du CPE
+## La crise du CPE
 
 La mobilisation contre le contrat première embauche, au printemps 2006, constitue le véritable lancement de Muller.
 
@@ -165,9 +165,9 @@ La surprise ne tient pas seulement à sa victoire. Il arrive en tête dans plusi
 
 ---
 
-## III. Mai-juin 2007 : le président sans majorité
+# III. Mai-juin 2007 : le président sans majorité
 
-### L’entrée à l’Élysée
+## L’entrée à l’Élysée
 
 Lors de la passation des pouvoirs, Muller refuse de faire filmer son arrivée dans la cour depuis l’intérieur de la voiture. Il interdit également que ses enfants apparaissent dans les reportages.
 
@@ -181,7 +181,7 @@ Le cabinet comprend des centristes, des écologistes, des personnalités issues 
 
 Muller choisit peu de proches personnels. Cette prudence ne durera pas.
 
-### Les législatives
+## Les législatives
 
 La dynamique présidentielle ne suffit pas à donner une majorité absolue au nouveau pouvoir. Le **Pacte civique**, alliance électorale improvisée entre la Convention, le MoDem, des écologistes et des dissidents sociaux-démocrates, obtient 238 sièges.
 
@@ -193,9 +193,9 @@ La Ve République n’est pas abolie. Elle entre dans une forme de cohabitation 
 
 ---
 
-## IV. 2007-2008 : déprésidentialiser la présidence
+# IV. 2007-2008 : déprésidentialiser la présidence
 
-### Les États généraux de la décision publique
+## Les États généraux de la décision publique
 
 À l’automne 2007, des assemblées régionales tirées au sort auditionnent élus, syndicats, magistrats, militaires, entrepreneurs et associations. Leur mission n’est pas de rédiger une nouvelle Constitution, mais d’identifier les points de concentration du pouvoir.
 
@@ -217,7 +217,7 @@ Pour respecter la procédure constitutionnelle, le gouvernement obtient le vote 
 
 Le 15 juin 2008, la réforme est approuvée par **57,8 %** des votants.
 
-### L’Europe après le non
+## L’Europe après le non
 
 Muller refuse de faire ratifier directement par le Parlement le traité de Lisbonne. Il obtient de ses partenaires européens une déclaration annexée sur les services publics, la protection sociale et l’évaluation des effets de la concurrence.
 
@@ -231,9 +231,9 @@ L’expression **« faire du Muller »** entre alors dans le vocabulaire politiq
 
 ---
 
-## V. 2008-2011 : l’épreuve de la crise
+# V. 2008-2011 : l’épreuve de la crise
 
-### Septembre 2008
+## Septembre 2008
 
 La crise financière mondiale frappe au moment où la France exerce la présidence tournante de l’Union européenne.
 
@@ -247,7 +247,7 @@ Le gouvernement recapitalise plusieurs établissements en échange d’actions a
 
 Les banques françaises protestent. Londres et Francfort récupèrent une partie des emplois financiers quittant Paris. Mais les établissements français sont moins exposés lors des secousses européennes suivantes.
 
-### Le plan de stabilisation
+## Le plan de stabilisation
 
 Plutôt qu’une relance fondée sur la consommation immédiate, le gouvernement lance un programme de rénovation thermique, de modernisation des voies ferrées secondaires et d’équipement numérique des administrations.
 
@@ -265,7 +265,7 @@ Il perd alors une grande partie de son image d’homme extérieur au pouvoir. Da
 
 **« Votre réforme est plus belle que notre retraite. »**
 
-### L’affaire Plan-Séquence
+## L’affaire Plan-Séquence
 
 En 2010, la presse révèle qu’une coopérative audiovisuelle fondée par d’anciens collaborateurs de Muller a obtenu plusieurs contrats publics de communication sans concurrence suffisante.
 
@@ -279,9 +279,9 @@ Muller reconnaît une « consanguinité professionnelle » et ordonne la publica
 
 ---
 
-## VI. La France dans le monde : une puissance qui refuse le rôle principal
+# VI. La France dans le monde : une puissance qui refuse le rôle principal
 
-### L’Alliance atlantique
+## L’Alliance atlantique
 
 Muller maintient la France dans l’OTAN, mais renonce au retour complet dans le commandement intégré. Il juge qu’une modification aussi symbolique ne procurerait pas de capacité militaire supplémentaire immédiate.
 
@@ -289,7 +289,7 @@ La coopération opérationnelle avec les États-Unis reste étroite. La France r
 
 Washington juge Paris utile mais imprévisible. Plusieurs diplomates parlent de la **« doctrine du second rôle »** : la France accepte d’agir, mais refuse d’apparaître comme l’auteur principal d’une opération qu’elle ne pourra pas contrôler jusqu’à son terme.
 
-### La crise libyenne
+## La crise libyenne
 
 En mars 2011, le soulèvement contre Mouammar Kadhafi place cette doctrine sous tension.
 
@@ -305,9 +305,9 @@ La France gagne une réputation de prudence. Elle perd une partie de sa capacit�
 
 ---
 
-## VII. 2012 : la seconde élection
+# VII. 2012 : la seconde élection
 
-### La rupture avec Bayrou
+## La rupture avec Bayrou
 
 À la fin de 2011, François Bayrou annonce qu’il ne souhaite pas devenir « le Premier ministre perpétuel d’un président qui prétend ne pas avoir de parti ». Il démissionne et présente sa propre candidature à l’élection présidentielle.
 
@@ -321,7 +321,7 @@ Muller remporte le second tour avec **51,4 %**.
 
 Ce résultat constitue moins un renouvellement de confiance qu’un refus de revenir au système précédent. Il est réélu par une coalition plus étroite, plus âgée et davantage composée de fonctionnaires, de cadres intermédiaires et de diplômés urbains.
 
-### Le gouvernement Lepage
+## Le gouvernement Lepage
 
 Corinne Lepage devient Première ministre. Elle forme une majorité associant la Convention civique, les écologistes et plusieurs groupes sociaux-démocrates. Les législatives donnent 284 sièges au bloc présidentiel, qui doit conclure un accord permanent avec dix-huit députés écologistes autonomes.
 
@@ -329,9 +329,9 @@ Le second mandat est donc plus cohérent idéologiquement et plus fragile numér
 
 ---
 
-## VIII. 2012-2014 : le mullérisme devient un système
+# VIII. 2012-2014 : le mullérisme devient un système
 
-### Le compromis économique
+## Le compromis économique
 
 Face à la crise des dettes européennes, la France refuse une réduction trop rapide des déficits. Muller soutient les interventions de la Banque centrale européenne, un programme européen d’investissement et une mutualisation partielle des dettes futures, sous contrôle budgétaire commun.
 
@@ -343,7 +343,7 @@ En 2013, des rassemblements de conducteurs, d’artisans et d’agriculteurs app
 
 Le gouvernement suspend l’augmentation prévue, crée un crédit mobilité et accélère la réouverture de petites lignes ferroviaires. Les écologistes dénoncent un recul. Le pouvoir comprend que la publication d’une étude d’impact ne remplace pas l’existence d’une solution pratique.
 
-### Les transformations industrielles
+## Les transformations industrielles
 
 Les investissements engagés depuis 2009 produisent des résultats visibles :
 
@@ -358,7 +358,7 @@ La France compte moins d’emplois financiers et davantage d’emplois industrie
 
 Le pays choisit moins souvent une mauvaise technologie. Il choisit aussi plus lentement les bonnes.
 
-### Le mariage civil pour tous
+## Le mariage civil pour tous
 
 En 2013, le gouvernement présente un projet ouvrant le mariage et l’adoption aux couples de même sexe.
 
@@ -372,9 +372,9 @@ Elle révèle également une limite du mullérisme : la délibération n’est p
 
 ---
 
-## IX. 2015 : la fin de l’ironie
+# IX. 2015 : la fin de l’ironie
 
-### Les attentats
+## Les attentats
 
 En janvier 2015, une attaque frappe la rédaction d’un journal satirique parisien. Plusieurs dessinateurs, journalistes et policiers sont tués.
 
@@ -392,7 +392,7 @@ L’Office de la preuve publique publie un rapport sévère sur le cloisonnement
 
 Cet acte renforce la confiance générale et fournit aux réseaux complotistes une masse de détails qu’ils présentent comme autant d’aveux.
 
-### La conférence climatique
+## La conférence climatique
 
 La conférence internationale organisée à Paris à la fin de 2015 débouche sur un accord proche de celui recherché par les diplomates français.
 
@@ -404,9 +404,9 @@ Cette modestie est appréciée à l’étranger. En France, elle nourrit la lass
 
 ---
 
-## X. 2016-2017 : l’usure du doute
+# X. 2016-2017 : l’usure du doute
 
-### Une politique devenue langage
+## Une politique devenue langage
 
 Après neuf années de pouvoir, les méthodes de Muller ont été absorbées par l’administration.
 
@@ -418,7 +418,7 @@ Chaque décision importante produit plusieurs centaines de pages. Les gouverneme
 
 La transparence ne supprime pas la manipulation. Elle la rend documentaire.
 
-### La loi sur le travail négocié
+## La loi sur le travail négocié
 
 En 2016, le gouvernement Lepage veut simplifier le droit du travail tout en renforçant la représentation des salariés. Le projet autorise des accords d’entreprise sur le temps de travail, mais impose un socle de branche et la validation par des syndicats majoritaires.
 
@@ -432,7 +432,7 @@ L’affaire devient le symbole d’une dérive plus profonde : l’humour qui se
 
 Muller présente des excuses. Elles ne suffisent pas.
 
-### L’élection de 2017
+## L’élection de 2017
 
 La Constitution révisée lui interdit un troisième mandat consécutif. La Convention civique désigne Christiane Taubira après une primaire ouverte. François Fillon représente la droite. Marine Le Pen atteint désormais un niveau comparable à celui des grands partis. Arnaud Montebourg porte une gauche industrielle hostile au libre-échange. Bayrou se présente une dernière fois.
 
@@ -488,7 +488,7 @@ Surtout, la France ne sait toujours pas si le doute peut constituer une politiqu
 
 ---
 
-## Conclusion : une République moins bien maquillée
+# Conclusion : une République moins bien maquillée
 
 Au matin du 14 mai 2017, Michel Muller quitte l’Élysée à pied par la grille du Coq. Quelques anciens collaborateurs ont voulu organiser une dernière captation, en référence au film abandonné douze ans auparavant. Il a refusé.
 

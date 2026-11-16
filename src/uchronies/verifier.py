@@ -187,6 +187,51 @@ def verifie_style_fiche(fiche: Path) -> None:
         raise ValueError(f"{fiche}: la fiche doit être écrite en YAML bloc et commencer par `schema_version:`.")
 
 
+def titres_markdown(markdown: str) -> list[tuple[int, int, str]]:
+    """Extrait les titres Markdown hors des blocs de code."""
+    titres: list[tuple[int, int, str]] = []
+    dans_code = False
+    for numero, ligne in enumerate(markdown.splitlines(), start=1):
+        if ligne.startswith("```"):
+            dans_code = not dans_code
+            continue
+        if dans_code:
+            continue
+        correspondance = re.fullmatch(r"(#{1,3}) (.+)", ligne)
+        if correspondance:
+            titres.append((numero, len(correspondance.group(1)), correspondance.group(2)))
+    return titres
+
+
+def verifie_plan_scenarios(fiche: Path, metadata: dict[str, object]) -> None:
+    """Refuse un récit dont le titre, le préambule ou les chapitres rompent le plan éditorial."""
+    titre_attendu = str(metadata["titre"])
+    erreurs: list[str] = []
+    for scenario in trouve_scenarios(fiche.parent):
+        chemin = fiche.parent / scenario.nom_fichier
+        lignes = scenario.contenu.splitlines()
+        premiere_ligne = next((ligne for ligne in lignes if ligne.strip()), "")
+        if premiere_ligne != f"# {titre_attendu}":
+            erreurs.append(f"{chemin}: doit commencer exactement par `# {titre_attendu}`.")
+
+        titres = titres_markdown(scenario.contenu)
+        if len(titres) < 2 or titres[1][1] != 2:
+            erreurs.append(f"{chemin}: le titre initial doit être suivi d'un préambule en `##`.")
+        chapitres = [
+            texte
+            for _, niveau, texte in titres[1:]
+            if niveau == 1
+            and not re.match(r"^(?:État|Conclusion|Ce que |Sources(?: indicatives)?$)", texte, re.IGNORECASE)
+        ]
+        if not chapitres:
+            erreurs.append(f"{chemin}: le préambule doit être suivi de chapitres en `#`.")
+        for numero, niveau, texte in titres:
+            if niveau == 2 and re.match(r"^[IVXLCDM]+\.\s", texte):
+                erreurs.append(f"{chemin}:{numero}: le chapitre `{texte}` doit être un titre de niveau 1 (`#`).")
+    if erreurs:
+        raise ValueError("\n".join(erreurs))
+
+
 def fiches_sans_lieux(fiches: list[tuple[Path, dict[str, object]]]) -> list[Path]:
     """Renvoie les fiches qui n'ont pas encore de `lieux_divergence`."""
     return [fiche for fiche, metadata in fiches if not metadata.get("lieux_divergence")]
@@ -231,6 +276,7 @@ def main() -> None:
         try:
             verifie_style_fiche(fiche)
             verifie_fiche(metadata, fiche)
+            verifie_plan_scenarios(fiche, metadata)
         except ValueError as erreur:
             erreurs.append(str(erreur))
             slug = metadata.get("slug")

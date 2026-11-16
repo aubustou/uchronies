@@ -1,4 +1,4 @@
-# Jeanne d’Arc reste à Domrémy et l’Angleterre devient la périphérie du royaume de France
+# Jeanne d’Arc reste à Domrémy
 
 ## Le point de divergence : Orléans tombe en 1429
 
@@ -22,9 +22,9 @@ Le traité de Troyes, signé en 1420, peut enfin devenir autre chose qu’une fi
 
 ---
 
-## 1429-1435 : l’effondrement de la monarchie de Bourges
+# 1429-1435 : l’effondrement de la monarchie de Bourges
 
-### Une défaite politique avant d’être militaire
+## Une défaite politique avant d’être militaire
 
 Après la chute d’Orléans, la cour de Charles VII se replie vers Bourges, puis vers Poitiers. Le souverain conserve le Berry, le Bourbonnais, une partie du Languedoc, le Dauphiné et plusieurs fidélités dans le Centre. Il reste soutenu par Yolande d’Aragon, Dunois, Richemont et quelques lignages attachés aux Valois.
 
@@ -38,7 +38,7 @@ La monarchie de Bourges ne s’effondre donc pas lors d’une bataille décisive
 
 En 1430, le duc de Bourbon obtient la reconnaissance de ses possessions en échange de sa neutralité. Plusieurs villes de la vallée de la Loire ouvrent leurs portes aux Anglais. Les garnisons restées fidèles à Charles vivent sur le pays et perdent le soutien des populations qu’elles prétendent défendre.
 
-### Le sacre parisien d’Henri VI
+## Le sacre parisien d’Henri VI
 
 Dans l’histoire établie, Henri VI est couronné roi de France à Notre-Dame de Paris en décembre 1431. La cérémonie impressionne peu : Charles VII a déjà été sacré à Reims et demeure le roi reconnu dans une grande partie du royaume.
 
@@ -52,7 +52,7 @@ Bedford comprend que la conquête ne peut être maintenue par des garnisons angl
 
 La domination anglaise commence ainsi à se transformer en monarchie française de dynastie lancastrienne.
 
-### La Bourgogne maintient l’alliance
+## La Bourgogne maintient l’alliance
 
 La survie de l’alliance bourguignonne constitue le second tournant déterminant.
 
@@ -68,9 +68,9 @@ Lorsque Bedford meurt en 1435, l’alliance ne se rompt pas. Philippe le Bon dev
 
 ---
 
-## 1435-1447 : la fin des Valois
+# 1435-1447 : la fin des Valois
 
-### La guerre du Midi
+## La guerre du Midi
 
 Charles VII conserve encore un espace considérable. Ses adversaires doivent franchir la Loire, soumettre le Massif central et affronter les fidélités du Languedoc. Les Anglais manquent d’argent et leur infanterie ne peut occuper durablement chaque place forte.
 
@@ -86,7 +86,7 @@ En 1440, la révolte aristocratique connue dans l’histoire établie sous le no
 
 Les Anglo-Bourguignons exploitent la division. Une armée venue d’Orléans s’empare de Bourges au printemps 1441. Charles fuit vers le Dauphiné avec quelques centaines de fidèles.
 
-### La disparition du roi sans sacre
+## La disparition du roi sans sacre
 
 Charles meurt en août 1442 à Montélimar, épuisé par la fuite et atteint d’une infection intestinale. Ses partisans proclament aussitôt son fils Louis roi de France.
 
@@ -106,9 +106,9 @@ La guerre de Cent Ans ne se termine pas par l’expulsion des Anglais, mais par 
 
 ---
 
-## 1447-1477 : deux couronnes, un seul centre de gravité
+# 1447-1477 : deux couronnes, un seul centre de gravité
 
-### La monarchie composite
+## La monarchie composite
 
 Henri VI porte désormais sans contestation majeure les titres de roi de France et d’Angleterre. Il ne règne pourtant pas sur un État unifié.
 
@@ -122,7 +122,7 @@ Londres conserve sa fonction de capitale anglaise, son port, sa monnaie et son a
 
 Les couronnements anglais continuent d’avoir lieu à Westminster. Ils prennent progressivement la forme de cérémonies provinciales destinées à rappeler que le souverain possède une seconde couronne.
 
-### La crise d’Henri VI
+## La crise d’Henri VI
 
 La victoire continentale ne transforme pas Henri VI en souverain énergique. Comme dans l’histoire établie, il se montre pieux, hésitant et peu apte à arbitrer les conflits de cour. À partir de 1453, il connaît de longues périodes d’incapacité mentale.
 
@@ -138,7 +138,7 @@ Après six années de combats intermittents, Richard d’York est tué. Son fils
 
 Cette courte guerre laisse une conséquence durable : Paris considère désormais le Parlement anglais comme un foyer potentiel de sédition.
 
-### La Bourgogne, alliée devenue rivale
+## La Bourgogne, alliée devenue rivale
 
 Une fois les Valois éliminés, la monarchie n’a plus besoin de ménager autant les ducs de Bourgogne.
 
@@ -154,9 +154,9 @@ La victoire agrandit la France, mais elle donne naissance à un rival durable. L
 
 ---
 
-## 1477-1535 : la France absorbe ses conquérants
+# 1477-1535 : la France absorbe ses conquérants
 
-### La francisation de la dynastie
+## La francisation de la dynastie
 
 Au début du XVIe siècle, les descendants des Lancastre ne sont plus perçus comme des souverains anglais ayant conquis la France.
 
@@ -170,7 +170,7 @@ Dans les comtés, l’anglais reste la langue de la population, des sermons et d
 
 Une aristocratie bilingue gouverne ainsi une population qui l’est de moins en moins.
 
-### Une périphérie, non une terre vide
+## Une périphérie, non une terre vide
 
 L’Angleterre ne devient pas une simple île de pêcheurs et de bergers. Son économie textile est déjà trop développée pour disparaître. Les ateliers du West Country, d’East Anglia et de Londres continuent à transformer une partie de la laine locale. Bristol commerce avec l’Irlande, l’Islande et la péninsule Ibérique. Les mines d’étain de Cornouailles demeurent précieuses.
 
@@ -186,7 +186,7 @@ Dans les satires parisiennes, l’Angleterre est décrite comme une province fro
 
 Le mépris devient réciproque.
 
-### Le déclin relatif de Westminster
+## Le déclin relatif de Westminster
 
 Le Parlement anglais n’est jamais aboli. Le droit anglais ne permet pas au roi de lever librement tous les impôts sans son consentement. Les Communes restent nécessaires pour voter les subsides exceptionnels et les taxes portant sur les biens mobiliers.
 
@@ -200,9 +200,9 @@ L’Angleterre conserve des institutions particulières, mais elle perd la possi
 
 ---
 
-## 1535-1600 : Réforme religieuse et revanche anglaise
+# 1535-1600 : Réforme religieuse et revanche anglaise
 
-### Une Réforme sans Henri VIII
+## Une Réforme sans Henri VIII
 
 Dans l’histoire établie, la rupture d’Henri VIII avec Rome permet la formation d’une Église d’Angleterre placée sous l’autorité du roi. Dans cette chronologie, aucun Tudor ne monte sur le trône anglais et aucun souverain ne dépend assez de Westminster pour créer une Église spécifiquement anglaise.
 
@@ -214,7 +214,7 @@ Le gouvernement interdit les éditions clandestines. Tyndale est arrêté dans l
 
 Pour les réformés anglais, le catholicisme n’est plus seulement la religion de Rome. Il devient celle des collecteurs d’impôts français, des évêques nommés à Paris et des propriétaires absents.
 
-### Le soulèvement de 1568
+## Le soulèvement de 1568
 
 Les tensions éclatent lorsque la monarchie tente d’appliquer dans l’île les décisions disciplinaires issues de la réforme catholique. Plusieurs évêques exigent la destruction des livres anglais non autorisés et le retour à une liturgie uniformisée.
 
@@ -236,7 +236,7 @@ La ville capitule après six mois.
 
 La victoire ne règle rien. Les campagnes du Sud-Est restent agitées et les corsaires protestants attaquent le commerce royal. Le coût de l’occupation devient supérieur aux revenus que Paris espère tirer de l’île.
 
-### Le compromis de Westminster
+## Le compromis de Westminster
 
 En 1576, la couronne accepte un compromis.
 
@@ -254,9 +254,9 @@ La France a absorbé l’Angleterre. L’Angleterre commence en retour à modifi
 
 ---
 
-## 1600-1660 : l’absolutisme des Deux Couronnes
+# 1600-1660 : l’absolutisme des Deux Couronnes
 
-### Paris, capitale impériale
+## Paris, capitale impériale
 
 Au XVIIe siècle, la monarchie se présente officiellement comme l’union perpétuelle des royaumes de France, d’Angleterre et d’Irlande.
 
@@ -270,7 +270,7 @@ Les souverains résident presque constamment en France. Londres accueille la cou
 
 La noblesse anglaise reçoit des charges et des commandements. Elle ne forme jamais un bloc autonome capable d’imposer sa volonté au souverain.
 
-### La Fronde des Deux Rives
+## La Fronde des Deux Rives
 
 Lorsque la monarchie accroît les impôts pour financer ses guerres contre les Habsbourg, les mécontentements français et anglais convergent.
 
@@ -288,9 +288,9 @@ La monarchie sort renforcée. Elle a également appris que les oppositions fran�
 
 ---
 
-## 1500-1700 : un Atlantique sans Empire britannique
+# 1500-1700 : un Atlantique sans Empire britannique
 
-### Une marine royale, mais non anglaise
+## Une marine royale, mais non anglaise
 
 L’union des couronnes ne signifie pas que la monarchie néglige la mer. Elle contrôle les deux rives de la Manche et dispose d’une longue tradition maritime. Des chantiers navals se développent à Brest, Rouen, Honfleur, Southampton, Portsmouth et Bristol.
 
@@ -304,7 +304,7 @@ Les principaux bénéficiaires sont les Provinces-Unies. Leur république marcha
 
 La monarchie des Deux Couronnes est la première puissance territoriale d’Occident. Elle n’est pas maîtresse des océans.
 
-### Les colonies des deux peuples
+## Les colonies des deux peuples
 
 Les explorations atlantiques partent principalement de Normandie, de Bretagne, de Guyenne et de Bristol. Des marins anglais participent aux expéditions, mais les chartes sont délivrées par la cour de Paris.
 
@@ -324,9 +324,9 @@ Le français devient une grande langue de colonisation. L’anglais reste import
 
 ---
 
-## 1688-1715 : la seconde révolte anglaise
+# 1688-1715 : la seconde révolte anglaise
 
-### L’expédition de Torbay
+## L’expédition de Torbay
 
 À la fin du XVIIe siècle, l’absolutisme royal et les restrictions imposées aux protestants raniment l’opposition anglaise. Les élites de Londres observent avec admiration la richesse d’Amsterdam et l’influence politique des États néerlandais. Elles comparent leur Parlement provincial à la puissance des assemblées marchandes des Provinces-Unies.
 
@@ -340,7 +340,7 @@ La situation semble critique. Mais le souverain ne dépend pas de l’armée ang
 
 Après dix-huit mois de campagne, les Néerlandais se retirent. Guillaume n’a pas été vaincu sur mer, mais il ne peut soutenir indéfiniment une rébellion divisée.
 
-### Le traité d’Oxford
+## Le traité d’Oxford
 
 La monarchie renonce cependant à une répression générale. Les marchands de Londres sont nécessaires au financement de la guerre et les soldats continentaux ne peuvent occuper durablement chaque comté.
 
@@ -362,7 +362,7 @@ La victoire anglaise de 1429 est désormais interprétée comme le commencement 
 
 ---
 
-## 1715-1750 : une Angleterre subordonnée, mais non immobile
+# 1715-1750 : une Angleterre subordonnée, mais non immobile
 
 Au XVIIIe siècle, l’Angleterre reste moins urbanisée et moins riche que dans l’histoire établie. Londres ne possède ni Banque d’Angleterre indépendante, ni dette publique contrôlée par un Parlement souverain, ni empire commercial national. Les grandes compagnies coloniales sont dirigées depuis Paris, Rouen ou Bordeaux.
 
@@ -376,9 +376,9 @@ Le royaume demeure également une réserve militaire. Les régiments anglais, ga
 
 ---
 
-## 1750-1788 : le paradoxe industriel
+# 1750-1788 : le paradoxe industriel
 
-### Le charbon change l’équilibre
+## Le charbon change l’équilibre
 
 La domination française ne supprime ni les gisements de charbon, ni les traditions artisanales, ni les réseaux de ports anglais. À partir du milieu du XVIIIe siècle, des entrepreneurs des Midlands, du Lancashire et du Yorkshire commencent à mécaniser la filature, améliorer les pompes minières et concentrer les ouvriers dans de nouveaux ateliers.
 
@@ -392,7 +392,7 @@ L’Angleterre cesse d’être principalement une périphérie agricole. Elle de
 
 Cette transformation ne la rapproche pas nécessairement de l’indépendance. Elle fournit au contraire à la monarchie des armes, des tissus, des machines et du charbon. Paris a désormais encore plus de raisons de conserver l’île.
 
-### Les crises coloniales
+## Les crises coloniales
 
 Dans les colonies nord-américaines, les communautés anglophones et francophones contestent elles aussi le monopole des compagnies royales. Les assemblées locales réclament le droit de voter les taxes et de commercer directement avec les Provinces-Unies.
 
@@ -402,7 +402,7 @@ Une série de révoltes entre 1774 et 1781 oblige néanmoins Paris à accorder d
 
 La crise est contenue, non résolue.
 
-### La dette de la monarchie
+## La dette de la monarchie
 
 La puissance des Deux Couronnes possède un coût.
 
@@ -416,7 +416,7 @@ Pour la première fois, la cour envisage de réunir des représentants de l’en
 
 ---
 
-## 1788 : l’état final de la monarchie des Deux Couronnes
+# 1788 : l’état final de la monarchie des Deux Couronnes
 
 En décembre 1788, le royaume de France et d’Angleterre est la principale puissance territoriale d’Europe occidentale. Il compte près de trente-cinq millions d’habitants sur le continent, environ neuf millions en Angleterre et au pays de Galles, ainsi que plusieurs millions de sujets en Irlande et dans les colonies.
 
@@ -451,7 +451,7 @@ Sur l’une d’elles figure une bergère inconnue tenant un fuseau devant une p
 
 ---
 
-## Conclusion : la conquête qui dévora le conquérant
+# Conclusion : la conquête qui dévora le conquérant
 
 L’absence de Jeanne d’Arc n’a pas permis à une Angleterre intacte de soumettre durablement la France. Une telle domination aurait été impossible : la population anglaise était trop faible, ses finances trop limitées et ses administrations trop peu nombreuses pour transformer le royaume capétien en colonie.
 
