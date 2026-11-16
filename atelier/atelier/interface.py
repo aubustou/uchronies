@@ -115,7 +115,7 @@ STYLE = """
 @media (prefers-color-scheme:dark){:root{--fond:#161513;--texte:#ece8e1;--doux:#a39d93;--trait:#34312c;--carte:#1f1d1a;
 --accent:#e0a36b;--alerte:#fdba74;--alerte-fond:#2b1d12;--ok:#86efac;--ok-fond:#12261a;--rejet:#fca5a5;--rejet-fond:#2a1414;--marque:#6b5310}}
 *{box-sizing:border-box}body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.5 system-ui,sans-serif}
-main{max-width:980px;margin:0 auto;padding:16px}a{color:var(--accent)}h1{font-size:1.4rem;margin:.2em 0}
+main{max-width:980px;margin:0 auto;padding:16px}main.large{max-width:none}a{color:var(--accent)}h1{font-size:1.4rem;margin:.2em 0}
 h2{font-size:1.1rem;margin-top:2em;border-bottom:1px solid var(--trait)}.doux{color:var(--doux)}
 table{border-collapse:collapse;width:100%}td,th{padding:4px 8px;border-bottom:1px solid var(--trait);text-align:left;vertical-align:top}
 .ev{background:var(--carte);border:1px solid var(--trait);border-radius:8px;padding:12px;margin:12px 0}
@@ -129,19 +129,102 @@ form.corr .large{grid-column:1/-1}details{margin-top:8px}summary{cursor:pointer;
 fieldset{border:1px solid var(--trait);border-radius:6px;margin:6px 0;padding:6px}textarea{font:inherit;width:100%;
 background:var(--fond);color:var(--texte);border:1px solid var(--trait);border-radius:4px}
 .ev.scinde{border-left:4px solid var(--accent)}.partie{margin:8px 0 8px 12px}form.ligne{display:flex;gap:4px;flex-wrap:wrap}
-form.ligne>*{width:auto;flex:1 1 120px}input,select,button{font:inherit;padding:4px 6px;width:100%;
+form.ligne>*{width:auto;flex:1 1 120px}
+.deux{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.texte{position:sticky;top:0;height:100vh;overflow:auto;padding:12px 16px;background:var(--carte);border-left:1px solid var(--trait);white-space:pre-wrap;line-height:1.6;scroll-behavior:smooth}
+.texte mark{background:none;border-bottom:2px solid var(--marque);cursor:pointer}
+.texte mark.actif{background:var(--marque);outline:2px solid var(--accent)}
+[data-cible].actif{box-shadow:0 0 0 2px var(--accent)}
+.vers{font-size:.85em}
+@media (max-width:1100px){.deux{grid-template-columns:1fr}.texte{position:static;height:auto;max-height:60vh}}input,select,button{font:inherit;padding:4px 6px;width:100%;
 background:var(--fond);color:var(--texte);border:1px solid var(--trait);border-radius:4px}
 button{cursor:pointer;background:var(--accent);color:var(--fond);border:0}.barre{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0}
 .erreur{background:var(--rejet-fond);color:var(--rejet);padding:8px;border-radius:6px}
 """
 
 
-def page(titre: str, corps: str) -> str:
+def page(titre: str, corps: str, large: bool = False) -> str:
+    script = '<script src="/atelier.js" defer></script>' if large else ""
     return (
         f'<!doctype html><html lang="fr"><head><meta charset="utf-8">'
         f'<meta name="viewport" content="width=device-width,initial-scale=1">'
-        f"<title>{escape(titre)}</title><style>{STYLE}</style></head><body><main>{corps}</main></body></html>"
+        f"<title>{escape(titre)}</title><style>{STYLE}</style>{script}</head>"
+        f"<body><main{' class=large' if large else ''}>{corps}</main></body></html>"
     )
+
+
+# Le texte suit la lecture : l'événement en haut de la liste amène son passage
+# au tiers du panneau et le surligne ; un clic sur un événement ou sur un
+# passage fait de même. Sans script, les liens « dans le texte » y mènent.
+SCRIPT = """
+(() => {
+  const panneau = document.querySelector(".texte");
+  if (!panneau) return;
+  const cartes = [...document.querySelectorAll("[data-cible]")];
+  let actif = null;
+  const marques = (id) => panneau.querySelectorAll(`mark[data-ev~="${CSS.escape(id)}"]`);
+  function montre(id) {
+    if (id === actif) return;
+    if (actif) {
+      marques(actif).forEach((m) => m.classList.remove("actif"));
+      cartes.filter((c) => c.dataset.cible === actif).forEach((c) => c.classList.remove("actif"));
+    }
+    actif = id;
+    cartes.filter((c) => c.dataset.cible === id).forEach((c) => c.classList.add("actif"));
+    const ms = marques(id);
+    ms.forEach((m) => m.classList.add("actif"));
+    if (ms.length) panneau.scrollTo({ top: ms[0].offsetTop - panneau.clientHeight / 3, behavior: "smooth" });
+  }
+  let prevu = false;
+  function suit() {
+    prevu = false;
+    const seuil = innerHeight * 0.3;
+    const carte = cartes.find((c) => c.getBoundingClientRect().bottom > seuil);
+    if (carte) montre(carte.dataset.cible);
+  }
+  addEventListener("scroll", () => { if (!prevu) { prevu = true; requestAnimationFrame(suit); } }, { passive: true });
+  cartes.forEach((c) => c.addEventListener("click", (e) => {
+    if (!e.target.closest("form, details, a")) montre(c.dataset.cible);
+  }));
+  panneau.addEventListener("click", (e) => {
+    const m = e.target.closest("mark[data-ev]");
+    if (!m) return;
+    const id = m.dataset.ev.split(" ")[0];
+    const carte = cartes.find((c) => c.dataset.cible === id);
+    if (carte) carte.scrollIntoView({ behavior: "smooth", block: "start" });
+    montre(id);
+  });
+  suit();
+})();
+"""
+
+
+def texte_annote(texte: str, evenements: list[dict]) -> str:
+    """Le document entier, chaque passage cité marqué des événements qui le citent.
+
+    Deux citations peuvent se recouvrir : le texte est découpé à chaque borne,
+    et chaque morceau porte la liste des événements qui le couvrent. Le début
+    de la première citation d'un événement porte l'ancre `t-<id>`.
+    """
+    bornes = {0, len(texte)}
+    couvertures = []
+    for e in evenements:
+        for rang, p in enumerate(e["provenances"]):
+            if 0 <= p["debut"] < p["fin"] <= len(texte):
+                bornes |= {p["debut"], p["fin"]}
+                couvertures.append((p["debut"], p["fin"], e["id"], rang == 0))
+    ancres: dict[int, list[str]] = {}
+    for debut, _, ident, premiere in couvertures:
+        if premiere:
+            ancres.setdefault(debut, []).append(ident)
+    morceaux = []
+    points = sorted(bornes)
+    for a, b in zip(points, points[1:], strict=False):
+        morceau = escape(texte[a:b])
+        ids = list(dict.fromkeys(i for d, f, i, _ in couvertures if d <= a and b <= f))
+        morceaux.append("".join(f"<span id='t-{i}'></span>" for i in ancres.get(a, [])))
+        morceaux.append(f"<mark data-ev='{' '.join(ids)}'>{morceau}</mark>" if ids else morceau)
+    return "".join(morceaux)
 
 
 def page_index(catalogue: Catalogue) -> str:
@@ -232,6 +315,8 @@ def _evenement(
         f"{' · ' + str(len(e['provenances'])) + ' provenances' if len(e['provenances']) > 1 else ''}</div>"
     )
     action = f"/resultat/{identifiant}/evenement/{e['id']}"
+    vers = f" · <a class='vers' href='#t-{e['id']}'>dans le texte</a>" if texte is not None else ""
+    tete = tete[: tete.rindex("</div>")] + vers + "</div>"
     if parties is not None:
         # Scindé : l'événement d'origine ne compte plus, ses parties le remplacent.
         return (
@@ -241,7 +326,7 @@ def _evenement(
             f"<button>Annuler la scission</button></form></article>"
         )
     return (
-        f"<article class='ev {decision}' id='{e['id']}'>{tete}{bloc_ajoutees}"
+        f"<article class='ev {decision}' id='{e['id']}' data-cible='{e['id']}'>{tete}{bloc_ajoutees}"
         f"<form class='corr' method='post' action='{action}'>"
         f"<label>Décision<select name='decision'>{options_dec}</select></label>"
         f"<label>Catégorie<select name='categorie'>{options_cat}</select></label>"
@@ -263,7 +348,7 @@ def _partie(e: dict) -> str:
     """Un événement tiré d'une saisie, tel que l'export le portera."""
     alertes = "".join(f"<li>{escape(a)}</li>" for a in e["alertes"])
     return (
-        f"<div class='partie' id='{e['id']}'><div class='tete'><span class='id'>{e['id']}</span>"
+        f"<div class='partie' id='{e['id']}' data-cible='{e['id']}'><div class='tete'><span class='id'>{e['id']}</span>"
         f"<span class='date'>{escape(e['date']['iso'] or 'sans date')}</span>"
         f"<span class='cat'>{escape(e['categorie'])}</span><span>{escape(e['description'])}</span></div>"
         f"<blockquote>{escape(e['citation'])}</blockquote><ul class='alertes'>{alertes}</ul>"
@@ -451,18 +536,27 @@ def page_resultat(catalogue: Catalogue, identifiant: str, requete: dict, erreur:
         for r in resultat["rejets"]
     )
     manques = "".join(f"<li>(segment {m['segment']}) {escape(m['texte'])}</li>" for m in resultat["manques"])
-    return page(
-        f"Atelier — {resultat['document']['chemin']}",
-        entete
-        + bloc_erreur
-        + barre
-        + f"<h2>Événements ({len(choisis)} affichés)</h2>{corps_ev or '<p>Aucun.</p>'}"
+    liste = (
+        f"<h2>Événements ({len(choisis)} affichés)</h2>{corps_ev or '<p>Aucun.</p>'}"
         + f"<h2 id='ajouts'>Événements ajoutés à la main ({len(corrections['ajouts'])})</h2>{ajouts}{form_ajout}"
         + "<h2 id='entites'>Entités</h2><table><tr><th></th><th>Nom</th><th>Type</th><th>Noms courts rattachés</th>"
         + f"<th>Mentions</th><th>Correction</th></tr>{entites}</table>"
         + "<h2>Rejets du code</h2><table><tr><th>Segment</th><th>Nature</th><th>Motif</th><th>Élément</th></tr>"
         + f"{rejets}</table>"
-        + (f"<h2>Informations absentes signalées</h2><ul>{manques}</ul>" if manques else ""),
+        + (f"<h2>Informations absentes signalées</h2><ul>{manques}</ul>" if manques else "")
+    )
+    if texte is not None:
+        # Les événements du modèle, rejetés compris puisqu'ils restent dans la
+        # liste, et ceux que le correcteur a saisis.
+        cites = resultat["evenements"] + [e for i, e in apres.items() if i not in evenements]
+        liste = (
+            f"<div class='deux'><div>{liste}</div>"
+            f"<div class='texte' aria-label='Texte du document'>{texte_annote(texte, cites)}</div></div>"
+        )
+    return page(
+        f"Atelier — {resultat['document']['chemin']}",
+        entete + bloc_erreur + barre + liste,
+        large=texte is not None,
     )
 
 
@@ -483,7 +577,8 @@ def gestionnaire(catalogue: Catalogue) -> type[BaseHTTPRequestHandler]:
             self.send_header("Content-Length", str(len(donnees)))
             self.send_header("X-Content-Type-Options", "nosniff")
             self.send_header(
-                "Content-Security-Policy", "default-src 'none'; style-src 'unsafe-inline'; form-action 'self'"
+                "Content-Security-Policy",
+                "default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; form-action 'self'",
             )
             for cle, valeur in (extra or {}).items():
                 self.send_header(cle, valeur)
@@ -509,6 +604,8 @@ def gestionnaire(catalogue: Catalogue) -> type[BaseHTTPRequestHandler]:
                 return self._envoie(421, "Hôte refusé : l'interface ne répond qu'à la boucle locale.", "text/plain")
             chemin, requete = self._route()
             try:
+                if chemin == ["atelier.js"]:
+                    return self._envoie(200, SCRIPT, "text/javascript; charset=utf-8")
                 if not chemin:
                     return self._envoie(200, page_index(catalogue))
                 if chemin[0] == "resultat" and len(chemin) == 2:

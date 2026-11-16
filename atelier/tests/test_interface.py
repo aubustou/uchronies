@@ -605,3 +605,30 @@ def test_une_date_posee_plus_fine_que_le_texte_est_signalee(extraction, iso, ale
     alertes = _par_id(corr.applique(resultat, corrections, _texte(document)), "E002")["alertes"]
     posees = [a for a in alertes if a.startswith("date posée")]
     assert posees == ([] if alerte is None else [posees[0]]) and (alerte is None or alerte in posees[0])
+
+
+def test_le_texte_annote_marque_chaque_passage_et_ses_recouvrements():
+    from atelier.interface import texte_annote
+
+    texte = "Avant <b>. Un deux trois. Après."
+    evenements = [
+        {"id": "E001", "provenances": [{"debut": 11, "fin": 24}]},  # « Un deux trois »
+        {"id": "A001", "provenances": [{"debut": 14, "fin": 18}]},  # « deux », dans le premier
+    ]
+    html = texte_annote(texte, evenements)
+    assert "&lt;b&gt;" in html and "<b>" not in html  # le document est échappé
+    assert "<span id='t-E001'></span><mark data-ev='E001'>Un </mark>" in html
+    assert "<span id='t-A001'></span><mark data-ev='E001 A001'>deux</mark>" in html
+    assert html.endswith(". Après.")
+
+
+def test_le_texte_complet_est_a_cote_des_evenements(interface):
+    port, identifiant, resultat, _ = interface
+    statut, _, page = _requete(port, "GET", f"/resultat/{identifiant}")
+    assert statut == 200 and "class='texte'" in page and '<script src="/atelier.js"' in page
+    for e in resultat["evenements"]:
+        assert f"data-cible='{e['id']}'" in page and f"<span id='t-{e['id']}'></span>" in page
+        assert f"href='#t-{e['id']}'" in page  # sans script, un lien y mène
+    statut, entetes, script = _requete(port, "GET", "/atelier.js")
+    assert statut == 200 and entetes["Content-Type"].startswith("text/javascript") and "scrollTo" in script
+    assert "script-src 'self'" in entetes["Content-Security-Policy"]

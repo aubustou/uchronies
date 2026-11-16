@@ -28,7 +28,7 @@ entité non nommée est retirée ; aucune relation causale n'est extraite.
 | Lecture des images : PDF scanné ou image de page, transcrits par le modèle visuel (`atelier transcrire`) | **Testé** contre le faux serveur et **mesuré** le 10 novembre 2026 sur 179 rendu en PDF scanné, à cinq passes : 0,02 % d'erreur caractère normalisée, aucune année perdue, et une extraction qui ne se sépare de celle du Markdown sur aucune mesure. Mais 3 % des citations retenues recopient une erreur de lecture : chaque événement extrait d'une transcription porte donc la page de l'image où le contrôler. Les niveaux de titre sont faux. Voir `docs/DIAGNOSTIC.md` § 5 |
 | Nemotron sur DGX Spark, sortie structurée vLLM, débit, énergie | **Mesuré du 6 au 8 novembre 2026** sur le Spark : sonde complète, extraction de la démonstration, banc. Rappel 0,75 et précision 1,0 face à la référence de démonstration ; sur 179, dont la référence corrigée à la main est exhaustive, les six consignes du domaine ont été mesurées à cinq passes chacune, et la meilleure médiane de rappel du noyau est 0,659 [0,585–0,780] pour un seuil de 0,85, avec 0,868 de précision, 0,907 de catégories et 0,783 de dates. Sur 335, à cinq passes, 0.6 rend 0,908 [0,862–0,969] de rappel du noyau, seuil franchi, mais 0,816 de dates, et la précision n'y est pas mesurable. Trois rédactions censées corriger le découpage des énumérations ont été mesurées et aucune n'est retenue ; le défaut est signalé par le code. Voir `docs/DIAGNOSTIC.md` § 5 |
 | Mémoire GPU | **Illisible sur GB10** : `nvidia-smi` répond « Not Supported ». La puissance, elle, se lit |
-| Interface Web locale : consultation, correction, export | **Testée** contre le faux modèle (51 tests) et essayée sur une passe réelle de 179 ; la correction des entités, la scission et l'ajout d'un événement (16 novembre 2026) ne sont testés que sur la démonstration. Aucun correcteur ne s'en est encore servi sur un document entier |
+| Interface Web locale : consultation, correction, export | **Testée** contre le faux modèle (53 tests) et essayée sur une passe réelle de 179 ; la correction des entités, la scission et l'ajout d'un événement (16 novembre 2026) ne sont testés que sur la démonstration. Aucun correcteur ne s'en est encore servi sur un document entier |
 | Coordinateur multi-agents | **Pas encore construit** |
 
 ## Installation
@@ -97,7 +97,10 @@ y compris ceux d'un banc. Elle n'appelle jamais le modèle.
 
 - **Consulter** : chaque événement avec son passage surligné dans le paragraphe
   du document, ses alertes, en ordre du récit ou historique, filtré sur les
-  alertes, les événements sans date ou ceux qui attendent une décision. Le
+  alertes, les événements sans date ou ceux qui attendent une décision. Sur un
+  écran large, le document entier se lit à côté de la liste, chaque passage
+  cité marqué : le texte suit la lecture et surligne le passage de l'événement
+  en cours, et un clic sur un passage ramène à son événement. Le
   document n'est montré que si son empreinte est celle de l'extraction ; un
   résultat produit sur le Spark retrouve son document par la fin de son chemin
   sous une racine donnée par `--documents`.
