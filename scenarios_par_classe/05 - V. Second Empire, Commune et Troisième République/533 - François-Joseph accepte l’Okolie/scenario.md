@@ -591,7 +591,7 @@ réduite. La France apparaît dans les discours comme un recours possible ; dans
 comptes, elle reste un partenaire lointain et prudent. Cette distance nourrit
 simultanément l’admiration culturelle et la déception politique.
 
-# X. 1905-1907 — Budapest cherche la prise électrique
+# X. 1905-1907 — Budapest cherche un levier
 
 ## La crise du recrutement
 
