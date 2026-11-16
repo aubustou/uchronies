@@ -244,6 +244,21 @@ def exige_depot_propre(racine: Path) -> None:
         )
 
 
+def exige_identite_git(racine: Path) -> None:
+    """Échoue avant l'agent quand Git ne pourrait pas signer ses commits."""
+    for cle in ("user.name", "user.email"):
+        resultat = commande(
+            racine,
+            ["git", "config", "--get", cle],
+            capture_sortie=True,
+            verifier=False,
+        )
+        if not resultat.stdout.strip():
+            raise ErreurAutomatisation(
+                f"Identité Git incomplète : {cle} n'est pas défini. Configurez-la avec `git config --global {cle} …`."
+            )
+
+
 def branche_courante(racine: Path) -> str:
     """Retourne la branche sur laquelle le dépôt se trouve au démarrage."""
     return sortie(racine, ["git", "rev-parse", "--abbrev-ref", "HEAD"])
@@ -680,10 +695,11 @@ def execute(args: argparse.Namespace) -> None:
     if args.dry_run:
         return
 
-    agent = resout_outil(args.agent)
     resout_outil("git")
     exige_modules_qualite()
     exige_depot_propre(racine)
+    exige_identite_git(racine)
+    agent = resout_outil(args.agent)
 
     branche_initiale = branche_courante(racine)
     args.branche_cible = branche_distante_par_defaut(racine)
