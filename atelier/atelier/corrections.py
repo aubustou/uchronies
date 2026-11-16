@@ -401,6 +401,7 @@ def _signale_recouvrement(saisi: dict, resultat: dict, origine: str | None = Non
 
 def _corrige_entites(corrige: dict, corrections: dict, texte: str | None) -> None:
     """Applique les corrections d'entités, et suit les noms dans les événements."""
+    # Un résultat d'avant le 8 novembre 2026 n'a pas d'`alias` : il reste corrigeable.
     entites = {n["id"]: n for n in corrige["entites"]}
     renomme: dict[str, str | None] = {}  # ancien nom → nouveau, None pour un nom retiré
     for identifiant, entree in corrections["entites"].items():
@@ -414,7 +415,7 @@ def _corrige_entites(corrige: dict, corrections: dict, texte: str | None) -> Non
                 raise ValueError(f"{identifiant} : nom absent du document : {entree['nom']}")
             renomme[entite["nom"]] = entree["nom"]
             if entite["nom"].casefold() != entree["nom"].casefold():
-                entite["alias"] = sorted({*entite["alias"], entite["nom"]} - {entree["nom"]})
+                entite["alias"] = sorted({*entite.get("alias", []), entite["nom"]} - {entree["nom"]})
             entite["nom"] = entree["nom"]
         if "type" in entree:
             entite["type"] = entree["type"]
@@ -434,7 +435,7 @@ def _corrige_entites(corrige: dict, corrections: dict, texte: str | None) -> Non
             continue
         if entree.get("fusion_vers"):
             cible = entites[entree["fusion_vers"]]
-            cible["alias"] = sorted({*cible["alias"], entite["nom"], *entite["alias"]} - {cible["nom"]})
+            cible["alias"] = sorted({*cible.get("alias", []), entite["nom"], *entite.get("alias", [])} - {cible["nom"]})
             cible["provenances"] = sorted(cible["provenances"] + entite["provenances"], key=lambda p: p["debut"])
             renomme[entite["nom"]] = cible["nom"]
             continue

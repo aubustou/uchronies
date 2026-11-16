@@ -271,6 +271,18 @@ def _partie(e: dict) -> str:
     )
 
 
+def _ajout_brut(identifiant: str, element: dict) -> str:
+    """Un ajout tel que saisi, quand le code n'a pas pu le revérifier."""
+    return (
+        f"<div class='partie' id='{identifiant}'><div class='tete'><span class='id'>{identifiant}</span>"
+        f"<span class='date'>{escape(element.get('date_iso') or 'sans date')}</span>"
+        f"<span class='cat'>{escape(element.get('categorie', ''))}</span>"
+        f"<span>{escape(element.get('description', ''))}</span></div>"
+        f"<blockquote>{escape(element.get('citation', ''))}</blockquote>"
+        "<ul class='alertes'><li>non revérifié : l'export est bloqué</li></ul></div>"
+    )
+
+
 def _champs_evenement(cats: list[str], categorie: str | None, suffixe: str = "", entites: str = "") -> str:
     vide = "catégorie d'origine" if suffixe else None
     return (
@@ -415,11 +427,12 @@ def page_resultat(catalogue: Catalogue, identifiant: str, requete: dict, erreur:
         )
         for e in choisis
     )
+    # Un ajout reste affiché, et retirable, même quand l'export est bloqué : le
+    # correcteur doit pouvoir défaire ce qui le bloque.
     ajouts = "".join(
-        _partie(apres[i])
+        (_partie(apres[i]) if i in apres else _ajout_brut(i, a))
         + f"<form method='post' action='/resultat/{identifiant}/ajout/{i}/retirer'><button>Retirer {i}</button></form>"
-        for i in corrections["ajouts"]
-        if i in apres
+        for i, a in corrections["ajouts"].items()
     )
     form_ajout = (
         "<details><summary>Ajouter un événement omis</summary>"

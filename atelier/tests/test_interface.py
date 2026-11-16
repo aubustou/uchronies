@@ -548,3 +548,39 @@ def test_vider_la_date_dans_le_formulaire_retire_la_date(interface):
     saisie = {"decision": "a_examiner", "categorie": e["categorie"], "description": e["description"], "date_iso": ""}
     assert _requete(port, "POST", f"/resultat/{identifiant}/evenement/{e['id']}", saisie)[0] == 303
     assert json.loads((dossier / corr.FICHIER).read_text(encoding="utf-8"))["evenements"][e["id"]]["date_iso"] is None
+
+
+def test_un_ajout_reste_retirable_quand_l_export_est_bloque(extraction):
+    """Document modifié depuis l'extraction : l'ajout ne se revérifie plus, mais se retire."""
+    from atelier.interface import page_resultat
+
+    resultat, dossier, document = extraction
+    corrections = corr.charge(dossier, resultat)
+    saisie = {
+        "categorie": "evenement_uchronique",
+        "description": "La nouvelle",
+        "citation": "Paris apprend la retraite",
+    }
+    corr.ajoute(corrections, CATEGORIES, saisie, _texte(document))
+    corr.enregistre(dossier, corrections)
+    document.write_text(_texte(document) + "\nAjout.\n", encoding="utf-8")
+    catalogue = Catalogue([dossier.parent], [Path.cwd()])
+    identifiant = next(iter(catalogue.resultats()))
+    page = page_resultat(catalogue, identifiant, {})
+    assert "l&#x27;export est bloqué" in page and "Retirer A001" in page and "Paris apprend la retraite" in page
+    assert f"/resultat/{identifiant}/ajout/A001/retirer" in page
+
+
+def test_une_entite_sans_alias_d_un_resultat_anterieur_se_renomme_et_se_fond(extraction):
+    from atelier.interface import export
+
+    resultat, dossier, document = extraction
+    for entite in resultat["entites"]:
+        del entite["alias"]
+    texte = _texte(document)
+    corrections = corr.charge(dossier, resultat)
+    corr.decide_entite(corrections, resultat, TYPES, "N001", {"nom": "Kellermann et de Dumouriez"}, texte)
+    corr.decide_entite(corrections, resultat, TYPES, "N002", {"fusion_vers": "N001"}, texte)
+    corr.enregistre(dossier, corrections)
+    (entite,) = export(resultat, dossier, [Path.cwd()])["entites"]
+    assert entite["nom"] == "Kellermann et de Dumouriez" and entite["alias"] == ["Brunswick", "Kellermann"]
