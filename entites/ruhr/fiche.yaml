@@ -1,0 +1,7 @@
+schema_version: 1
+slug: ruhr
+nom: Ruhr
+type: lieu
+qualite: Bassin industriel allemand occupé par la France et la Belgique en 1923.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ruhr

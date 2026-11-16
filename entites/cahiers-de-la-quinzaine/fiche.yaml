@@ -1,0 +1,9 @@
+schema_version: 1
+slug: cahiers-de-la-quinzaine
+nom: Cahiers de la Quinzaine
+type: media
+alias:
+- Les Cahiers de la Quinzaine
+qualite: Revue fondée par Charles Péguy en 1900.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Cahiers_de_la_Quinzaine

@@ -1,0 +1,7 @@
+schema_version: 1
+slug: tchecoslovaquie
+nom: Tchécoslovaquie
+type: etat
+qualite: État allié de la France pendant l’entre-deux-guerres.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tchécoslovaquie

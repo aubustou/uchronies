@@ -1,0 +1,6 @@
+schema_version: 1
+slug: espagne
+nom: Espagne
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Espagne

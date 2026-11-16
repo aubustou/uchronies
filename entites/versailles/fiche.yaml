@@ -1,0 +1,7 @@
+schema_version: 1
+slug: versailles
+nom: Versailles
+type: lieu
+qualite: Ville où est signé le traité de paix de 1919.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Versailles

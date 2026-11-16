@@ -1,0 +1,7 @@
+schema_version: 1
+slug: front-populaire
+nom: Front populaire
+type: mouvement
+qualite: Coalition française de gauche formée dans les années 1930.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Front_populaire_(France)

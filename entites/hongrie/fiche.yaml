@@ -1,0 +1,6 @@
+schema_version: 1
+slug: hongrie
+nom: Hongrie
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hongrie

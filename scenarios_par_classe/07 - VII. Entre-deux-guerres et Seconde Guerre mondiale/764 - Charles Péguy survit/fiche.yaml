@@ -429,8 +429,8 @@ notes_conception: |-
 
   **un ancien de 1914 capable d'expliquer que le souvenir de la guerre n'impose pas seulement la peur de la guerre, mais aussi le devoir d'empêcher la prochaine.**
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
@@ -448,3 +448,50 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - republique-francaise
+  - allemagne
+  - royaume-uni
+  - italie
+  - autriche
+  - tchecoslovaquie
+  - pologne
+  - hongrie
+  - belgique
+  - espagne
+  - ethiopie
+  - union-sovietique
+  - cahiers-de-la-quinzaine
+  - ecole-normale-superieure
+  - 276e-regiment-dinfanterie
+  - armee-francaise
+  - front-populaire
+  - union-federale-des-associations-francaises-danciens-combattants
+  - union-nationale-des-combattants
+  - societe-des-nations
+  - action-francaise
+  - sfio
+  - chambre-des-deputes
+  - wehrmacht
+  - schutzstaffel
+  - parti-national-socialiste-des-travailleurs-allemands
+  lieux:
+  - villeroy-seine-et-marne
+  - orleans
+  - paris
+  - londres
+  - berlin
+  - prague
+  - munich
+  - rhenanie
+  - ruhr
+  - alsace-lorraine
+  - alsace
+  - sudetes
+  - lauter-riviere-franco-allemande
+  - rhin
+  - europe
+  - afrique
+  - locarno
+  - versailles
