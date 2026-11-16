@@ -1,0 +1,10 @@
+schema_version: 1
+slug: ernest-denis
+nom: Ernest Denis
+fictif: false
+qualite: Historien français spécialiste des peuples d’Europe centrale
+nom_de_tri: Denis, Ernest
+naissance: '1849-01-03'
+mort: '1921-01-05'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ernest_Denis

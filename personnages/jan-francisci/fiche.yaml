@@ -1,0 +1,13 @@
+schema_version: 1
+slug: jan-francisci
+nom: Ján Francisci
+fictif: false
+qualite: Écrivain et dirigeant du mouvement national slovaque
+nom_de_tri: Francisci, Ján
+naissance: '1822'
+mort: '1905'
+alias:
+- Ján Francisci-Rimavský
+- Francisci
+liens:
+  wikidata: Q980533

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: francois-ferdinand-d-autriche
+nom: François-Ferdinand d’Autriche
+fictif: false
+qualite: Archiduc et héritier du trône austro-hongrois
+nom_de_tri: François-Ferdinand d’Autriche
+naissance: '1863-12-18'
+mort: '1914-06-28'
+alias:
+- François-Ferdinand
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/François-Ferdinand_d'Autriche

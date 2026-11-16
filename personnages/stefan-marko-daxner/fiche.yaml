@@ -1,0 +1,11 @@
+schema_version: 1
+slug: stefan-marko-daxner
+nom: Štefan Marko Daxner
+fictif: false
+qualite: Juriste et promoteur du Mémorandum de la nation slovaque
+nom_de_tri: Daxner, Štefan Marko
+naissance: '1822'
+alias:
+- Daxner
+liens:
+  wikidata: Q255678

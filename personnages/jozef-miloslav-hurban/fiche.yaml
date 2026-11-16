@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jozef-miloslav-hurban
+nom: Jozef Miloslav Hurban
+fictif: false
+qualite: Pasteur, écrivain et dirigeant national slovaque
+nom_de_tri: Hurban, Jozef Miloslav
+naissance: '1817-03-19'
+mort: '1888-02-21'
+alias:
+- Hurban
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jozef_Miloslav_Hurban

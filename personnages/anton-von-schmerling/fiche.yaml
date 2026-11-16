@@ -1,0 +1,12 @@
+schema_version: 1
+slug: anton-von-schmerling
+nom: Anton von Schmerling
+fictif: false
+qualite: Ministre autrichien chargé des réformes constitutionnelles de 1861 à 1865
+nom_de_tri: Schmerling, Anton von
+naissance: '1805-08-23'
+mort: '1893-05-23'
+alias:
+- Schmerling
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Anton_von_Schmerling
