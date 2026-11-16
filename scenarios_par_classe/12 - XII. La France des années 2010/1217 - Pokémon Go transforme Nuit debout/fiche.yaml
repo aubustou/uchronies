@@ -2,22 +2,28 @@ schema_version: 2
 numero: '1217'
 slug: pokemon-go-transforme-nuit-debout
 titre: Pokémon Go transforme Nuit debout
-resume: Au printemps 2016, les occupations de places s’essoufflent au moment où apparaissent les premiers jeux massifs en réalité augmentée.
-date_divergence: 2016-07
-precision_date: mois
+resume: >-
+  Le 12 juillet 2016, quatre bénévoles marseillais testent Places, une
+  plateforme qui conditionne le vote à la présence physique. Portée par
+  l'apprentissage collectif de Pokémon Go, elle transforme durablement les
+  mobilisations françaises en territoires géolocalisés concurrents.
+date_divergence: '2016-07-12'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Au printemps 2016, les occupations de places s’essoufflent au moment où apparaissent les premiers jeux massifs en réalité augmentée.
+premisse_complete: |-
+  Le 12 juillet 2016, quatre bénévoles de la commission numérique de Nuit debout testent au cours Julien, à Marseille, un module qui réserve le vote aux personnes physiquement présentes. Places donne ainsi un territoire vérifiable à des assemblées jusque-là fragiles, sans leur imposer de chef permanent.
 
+  Le lancement français de Pokémon Go, le 24 juillet, habitue simultanément des millions de personnes à parcourir la ville au moyen d'une carte invisible. Surnommée le « Pokémon Go des manifs », Places passe de l'expérience locale à l'infrastructure nationale. Les collectifs apprennent à conquérir, défendre et relier des zones de présence ; l'État, les syndicats et les partis doivent négocier avec un protocole qu'aucun d'eux ne contrôle seul.
 
-  Des développeurs français créent une version militante du principe : les utilisateurs doivent occuper physiquement des lieux pour voter, débattre, débloquer des documents ou organiser des actions.
-
-
-  À l’été, Pokémon Go habitue des millions de personnes à parcourir la ville en suivant une carte invisible. La plateforme militante explose à son tour.
-
-
-  Les manifestations deviennent des jeux territoriaux permanents. Une place peut être « contrôlée » par un syndicat, une association écologiste ou un collectif étudiant. Les rassemblements se forment en quelques minutes, sans chefs identifiables.'
+  Des campagnes électorales aux Gilets jaunes, du confinement aux retraites, la plateforme survit à chaque crise en se fédérant et en limitant la conservation des traces individuelles. En 2026, la France reste une démocratie représentative, mais la place publique est devenue une infrastructure civique permanente : plus accessible et réactive, tout en exposant chaque mobilisation aux pouvoirs invisibles de la carte, des seuils et de la modération.
+lieux_divergence:
+  - nom: Cours Julien, Marseille, France
+    commune: Marseille
+    pays: France
+    latitude: 43.29352
+    longitude: 5.38343
 publication:
   format: scenario
   statut: publie
@@ -26,6 +32,45 @@ publication:
 classement:
   classe: XII
   periode: La France des années 2010
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - sociale
+    - institutionnelle
+    - infrastructurelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Une technologie de présence peut-elle prolonger la démocratie des places
+    sans transformer chaque rassemblement en territoire mesuré et surveillé ?
+  singularite: >-
+    Le récit ne donne ni chef ni victoire à Nuit debout : il convertit le geste
+    appris par Pokémon Go en protocole civique, et la présence physique en mandat
+    collectif temporaire.
+  conflit_structurant: >-
+    La preuve géolocalisée de participation renforce les assemblées tout en
+    déplaçant le pouvoir vers les seuils, la modération, les cartes et ceux qui
+    administrent le protocole.
+  motifs:
+    - idee-devenue-institution
+    - empire-des-flux
+    - ordre-et-liberte-liberte-et-ordre
+entites:
+  personnages:
+    - lila-benyahia
+    - simon-delmas
+    - elodie-prigent
+    - nael-sanchez
+    - clara-menard
+    - corinne-pujol
+  organisations:
+    - Nuit debout
+    - Places
+    - Niantic
+    - Confédération générale du travail
+    - Ministère de l'Intérieur
 relations:
   variantes: []
   scenarios_apparentes: []
