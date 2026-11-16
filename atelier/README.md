@@ -76,6 +76,15 @@ python scripts/demo_hors_ligne.py        # démonstration sans GPU (faux modèle
 atelier interface travail --documents .. # 5. relire et corriger dans un navigateur
 ```
 
+Le dossier de résultats porte le nom du document suivi des douze premiers
+caractères de son empreinte, qui garantit la reprise sur cache. Un document au
+nom générique du corpus (`scenario.md`, `scenario-2.md`, `scenario-complet.md`,
+`developpement.md`) prend en tête le nom de son dossier : `179 - Varron démontre
+les contagions invisibles/scenario.md` donne
+`travail/179-varron-demontre-les-contagions-invisibles-scenario-<empreinte>/`.
+Un dossier déjà écrit sous l'ancien nom `scenario-<empreinte>` est repris tel
+quel, avec son cache, sans être déplacé.
+
 Un PDF scanné se lit en deux temps. `atelier transcrire` fait lire chaque page
 par le modèle visuel et écrit la transcription, avec sa mesure
 (`*.transcription.json` : pages, alertes, empreinte du texte). `atelier

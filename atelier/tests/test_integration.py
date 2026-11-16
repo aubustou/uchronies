@@ -150,3 +150,20 @@ def test_cli_extraire_et_banc(tmp_path, monkeypatch):
     journal = [json.loads(x) for x in (tmp_path / "travail" / "journal.jsonl").read_text().splitlines()]
     assert {"debut_document", "extraction_segment", "fin_document"} <= {j["operation"] for j in journal}
     assert all("Kellermann" not in json.dumps(j) for j in journal)  # pas de texte du document dans le journal
+
+
+def test_un_dossier_a_l_ancien_nom_garde_son_cache(tmp_path):
+    scenario = tmp_path / "12 - Valmy perdue" / "scenario.md"
+    scenario.parent.mkdir()
+    scenario.write_bytes(DEMO.read_bytes())
+    travail = tmp_path / "travail"
+    with FauxServeur(faux_modele(echecs_initiaux=0)) as serveur:
+        _, _, dossier = _atelier(serveur.url, travail).traite(scenario)
+        assert dossier.parent == travail and dossier.name.startswith("12-valmy-perdue-scenario-")
+        # Le même dossier sous l'ancien nom `<stem>-<empreinte>` : il est repris, pas recréé.
+        ancien = travail / ("scenario-" + dossier.name.rsplit("-", 1)[1])
+        dossier.rename(ancien)
+        appels = len(serveur.requetes)
+        _, mesures, repris = _atelier(serveur.url, travail).traite(scenario)
+    assert repris == ancien and len(serveur.requetes) == appels
+    assert mesures.segments_en_cache == mesures.segments
