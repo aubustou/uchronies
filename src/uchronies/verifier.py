@@ -203,6 +203,42 @@ def titres_markdown(markdown: str) -> list[tuple[int, int, str]]:
     return titres
 
 
+STYLES_CHAPITRE = (
+    ("romain", re.compile(r"^[IVXLCDM]+\.\s")),
+    ("arabe", re.compile(r"^\d+\.\s")),
+    ("date", re.compile(r"^-?\d{3,4}(?:\s*[-–]\s*-?\d{2,4})?\s*[:—–]")),
+)
+
+
+def style_chapitre(texte: str) -> str | None:
+    """Nomme la numérotation d'un titre : romaine (`IV. `), arabe (`3. `) ou datée (`1429-1435 : `)."""
+    return next((nom for nom, motif in STYLES_CHAPITRE if motif.match(texte)), None)
+
+
+def periode(texte: str) -> tuple[int, int] | None:
+    """Lit la période d'un titre daté : `1429-1435 : …` → (1429, 1435), `1940 — …` → (1940, 1940)."""
+    correspondance = re.match(r"^(-?\d{3,4})(?:\s*[-–]\s*(-?\d{2,4}))?", texte)
+    if not correspondance or style_chapitre(texte) != "date":
+        return None
+    debut = int(correspondance.group(1))
+    fin_ecrite = correspondance.group(2)
+    if fin_ecrite is None:
+        return debut, debut
+    fin = int(fin_ecrite)
+    if len(fin_ecrite.lstrip("-")) < len(correspondance.group(1).lstrip("-")) and debut >= 0:
+        # `1914-18` : la fin abrégée reprend le siècle du début.
+        fin = int(str(debut)[: -len(fin_ecrite)] + fin_ecrite)
+    return debut, fin
+
+
+def dans_periode(sous_periode: tuple[int, int] | None, parente: tuple[int, int] | None) -> bool:
+    return (
+        sous_periode is not None
+        and parente is not None
+        and parente[0] <= sous_periode[0] <= sous_periode[1] <= parente[1]
+    )
+
+
 def verifie_plan_scenarios(fiche: Path, metadata: dict[str, object]) -> None:
     """Refuse un récit dont le titre, le préambule ou les chapitres rompent le plan éditorial."""
     titre_attendu = str(metadata["titre"])
@@ -225,9 +261,21 @@ def verifie_plan_scenarios(fiche: Path, metadata: dict[str, object]) -> None:
         ]
         if not chapitres:
             erreurs.append(f"{chemin}: le préambule doit être suivi de chapitres en `#`.")
+        # Un `##` numéroté ou daté comme les chapitres du même récit est un
+        # chapitre rétrogradé ; sous des chapitres romains, `## 1981 : …` reste
+        # une sous-partie légitime (813, 814…), d'où la comparaison des styles.
+        # Une date comprise dans la période du chapitre parent (`## 1940 — …`
+        # sous `# 1939-1945 — …`, dans 303) reste une sous-partie.
+        styles_chapitres = {style_chapitre(texte) for texte in chapitres} - {None}
+        periode_parente: tuple[int, int] | None = None
         for numero, niveau, texte in titres:
-            if niveau == 2 and re.match(r"^[IVXLCDM]+\.\s", texte):
-                erreurs.append(f"{chemin}:{numero}: le chapitre `{texte}` doit être un titre de niveau 1 (`#`).")
+            style = style_chapitre(texte)
+            if niveau == 1:
+                periode_parente = periode(texte)
+            elif niveau == 2 and (style == "romain" or style in styles_chapitres):
+                incluse = style == "date" and dans_periode(periode(texte), periode_parente)
+                if not incluse:
+                    erreurs.append(f"{chemin}:{numero}: le chapitre `{texte}` doit être un titre de niveau 1 (`#`).")
     if erreurs:
         raise ValueError("\n".join(erreurs))
 

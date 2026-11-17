@@ -2,6 +2,7 @@
 
 ## Principe général
 
+Dans l’histoire réelle, l’allemand écrit moderne naît de la rencontre entre la Bible de Luther, les chancelleries saxonnes et un marché du livre qui finit par adopter une norme commune. Dans cette branche, cette rencontre n’a pas lieu : la Réforme se fait, mais chaque territoire garde sa langue écrite. Le récit suit, de 1522 au XXe siècle, ce que devient un espace germanique sans langue nationale, et la place qu’y prend le français.
 
 # 1522-1546 — Luther traduit la Bible, mais ne fonde pas une langue
 

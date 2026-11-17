@@ -28,6 +28,18 @@ class TestPlanDesScenarios(unittest.TestCase):
             "## Une conséquence\n\nSuite.\n"
         )
 
+    def test_accepte_des_sous_parties_datees_sous_des_chapitres_romains(self) -> None:
+        # 813, 814… : sous des chapitres romains, un `##` daté est une sous-partie.
+        self.verifie(
+            "# Une divergence plausible\n\n## Prologue\n\n# I. Le point de divergence\n\n"
+            "## 1981 : l'alternance teste l'impartialité\n\n# II. La suite\n\n## 2. Un détail numéroté\n"
+        )
+        # 303 : une date comprise dans la période du chapitre daté parent.
+        self.verifie(
+            "# Une divergence plausible\n\n## Principe général\n\nCadre.\n\n"
+            "# 1939-1945 — La guerre\n\n## 1940 — La victoire empoisonnée\n\n## Les limites militaires\n"
+        )
+
     def test_refuse_les_ecarts_qui_cassaient_l_extraction(self) -> None:
         cas = (
             (
@@ -46,6 +58,17 @@ class TestPlanDesScenarios(unittest.TestCase):
                 "chapitre H2",
                 "# Une divergence plausible\n\n## Prologue\n\n## I. Divergence\n\n# Conclusion\n",
                 "niveau 1",
+            ),
+            (
+                "chapitre arabe rétrogradé",
+                "# Une divergence plausible\n\n## Résumé\n\n# 1. Divergence\n\n## 1.1 Détail\n\n## 2. La suite\n",
+                "`2. La suite` doit être un titre de niveau 1",
+            ),
+            (
+                "chapitre daté rétrogradé",
+                "# Une divergence plausible\n\n## Prologue\n\n# 1429-1435 : l'effondrement\n\n"
+                "## 1435-1447 : la fin des Valois\n",
+                "`1435-1447 : la fin des Valois` doit être un titre de niveau 1",
             ),
         )
         for diagnostic, markdown, message in cas:
