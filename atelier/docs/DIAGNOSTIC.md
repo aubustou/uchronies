@@ -1359,8 +1359,8 @@ Le critère de séparation complète, sur les trois paires :
 
 **Le plafond était bien la cause des troncatures.** Plus aucune réponse
 tronquée, aucune nouvelle tentative, aucun segment perdu dans les quinze passes.
-Le raisonnement complet demande 26 000 à 29 500 jetons par appel : le double de
-l'ancien plafond, le quart du nouveau. Il coûte d'ailleurs moins qu'au
+Le raisonnement complet demande 26 000 à 29 500 jetons par appel : 1,6 à 1,8 fois
+l'ancien plafond, moins de la moitié du nouveau. Il coûte d'ailleurs moins qu'au
 8 novembre, 29 minutes par passe contre 43, parce que les nouvelles tentatives
 qui suivaient chaque troncature ont disparu : neuf fois le désactivé, au lieu de
 quatorze.
@@ -1480,7 +1480,7 @@ séparation. Ce qui n'est toujours pas mesuré : la température 1 avec le `top_
 **La même condition, huit jours plus tard.** Le désactivé de cette série et le
 0.6 du 8 novembre sont la même consigne. Seuls le code (de quelques commits) et
 le plafond diffèrent, et ce plafond est un réglage que le désactivé n'approche
-jamais (5 357 jetons au plus). Le noyau ne les sépare pas (0,892 contre 0,908),
+jamais (4 087 jetons au plus). Le noyau ne les sépare pas (0,892 contre 0,908),
 les dates non plus (0,881 contre 0,816), ni les catégories. La couverture, si :
 0,321 [0,310–0,331] contre 0,362 [0,341–0,401], avec 101 événements contre 114
 sans séparation. C'est le premier écart complet entre deux séries de la même
