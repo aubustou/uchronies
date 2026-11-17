@@ -139,6 +139,21 @@ Un relecteur qualifié, sans IA, produit la même extraction pour trois des dix
 scénarios, avec le même format et les mêmes règles. On mesure son temps et on
 juge sa qualité par rapport aux références.
 
+**Scénarios fixés le 17 novembre 2026**, avant toute passe et toute saisie :
+1412, 210 et 705. Règle mécanique : parmi les huit scénarios de la liste qui
+n'ont ni référence relue ni aucune passe de l'atelier, trier par longueur
+moyenne de paragraphe et prendre le premier (1412, 113 caractères), la médiane
+inférieure (210, 276) et le dernier (705, 753). 179 et 335 sont exclus : leurs
+références ont été écrites par le même relecteur, qui en garde la mémoire. La
+fiche de la séance, les gabarits de saisie, le chronomètre (`atelier humain
+chrono`, qui tient `humain.csv`) et la confrontation au banc (`atelier humain
+comparer`) sont dans `seance-humaine/`. La saisie, relevée en entier sans voir
+ni extraction ni brouillon, sert aussi de référence aveugle face aux
+brouillons de ces trois documents, et d'accord entre deux annotateurs (point 5
+ci-dessus). Le temps avec l'atelier ne se mesurera pas sur ces trois
+documents, que le relecteur connaîtra : la règle qui le remplacera reste à
+écrire ici avant cette mesure.
+
 ## Mesures par tâche
 
 | Mesure | Source | Statut |
