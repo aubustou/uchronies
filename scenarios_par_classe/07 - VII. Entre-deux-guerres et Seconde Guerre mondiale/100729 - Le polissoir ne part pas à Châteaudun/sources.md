@@ -1,21 +1,20 @@
-# Sources et limites historiques
+# Sources et limites documentaires
 
-## Le socle local
+## Le polissoir et les institutions locales
 
-- [Société dunoise, sommaire du tome IX, années 1897-1900](https://societe-dunoise.fr/publications-sommaires/ancienne-serie-tome-9/) : référence à T. Thibault, « Polissoir de Gohory », page 131. Le sommaire a été consulté, pas le texte intégral de cette notice. Il ne permet pas de dater le transport ni d'identifier son propriétaire.
-- [Grand Châteaudun Tourisme, présentation du musée](https://www.chateaudun-tourisme.fr/details/musee-des-beaux-arts-et-dhistoire-naturelle/) : lien entre les collections du musée et celles de la Société dunoise.
-- [Sites mégalithiques d'Eure-et-Loir, inventaire collaboratif](https://fr.wikipedia.org/wiki/Sites_m%C3%A9galithiques_d%27Eure-et-Loir) : indique le polissoir de Gohory comme déplacé au musée de Châteaudun. Cette indication secondaire concorde avec le contrat de la prémisse ; elle ne fournit pas une histoire vérifiée du déplacement.
+- T. Thibault, « Polissoir de Gohory », Bulletin de la Société dunoise, tome IX (1897-1900), p. 131 : [sommaire publié par la Société dunoise](https://societe-dunoise.fr/publications-sommaires/ancienne-serie-tome-9/). Le sommaire atteste la notice, sans établir le jour du transfert ni les circonstances détaillées de la découverte.
+- [Inventaire des sites mégalithiques d’Eure-et-Loir](https://fr.wikipedia.org/wiki/Sites_m%C3%A9galithiques_d%27Eure-et-Loir) : mention du polissoir de Gohory déplacé au musée de Châteaudun. Cet inventaire secondaire ne fournit pas une chronologie précise du transport.
+- [Société dunoise, présentation historique](https://societe-dunoise.fr/a-propos/) : fondation en 1864, constitution des collections et dépôt au musée selon une convention de 1952. Cette convention réelle ne doit pas être confondue avec les conventions fictives du récit.
+- [Ministère de la Culture, notice du musée de Châteaudun](https://pop.culture.gouv.fr/notice/museo/M0240) : origine du musée et enrichissement des collections.
 
-## Le cadre national conservé
+## Repères archéologiques et géographiques
 
-- [Loi du 27 septembre 1941 relative à la réglementation des fouilles archéologiques](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000571418) : cadre légal réel, indépendant de la divergence.
-- [Ministère de la Culture, chronologie de l'archéologie](https://www.culture.gouv.fr/regions/dac-martinique/disciplines-et-secteurs/archeologie/l-archeologie-en-france/dates-cles) : validation du dispositif le 13 septembre 1945.
-- [Ministère de la Culture, loi du 17 janvier 2001 sur l'archéologie préventive](https://www.culture.gouv.fr/nous-connaitre/decouvrir-le-ministere/histoire-du-ministere/ministere-de-la-culture-60-ans-d-action-en-500-dates/2001-01-17-Loi-sur-l-archeologie-preventive) : évolution nationale que le scénario n'attribue pas au site local.
+- [Ministère de la Culture, dates clés de l’archéologie en France](https://www.culture.gouv.fr/regions/dac-martinique/disciplines-et-secteurs/archeologie/l-archeologie-en-france/dates-cles) : loi du 27 septembre 1941 et validation du 13 septembre 1945 ; repères nationaux indépendants de cette uchronie.
+- [Insee, commune de Gohory](https://www.insee.fr/fr/metadonnees/geographie/commune/28182-gohory) : identification et rattachement territorial.
+- [Gohory, coordonnées du bourg](https://fr.wikipedia.org/wiki/Gohory) : 48° 10′ 02″ N, 1° 13′ 48″ E, soit environ 48,1672 et 1,2300. Le point de la fiche représente la commune, pas une localisation archéologique précise.
 
-## Conventions de fiction
+## Conventions fictionnelles
 
-Le refus du 18 septembre 1898, la convention du 6 juin 1920, les campagnes, l'achat communal de 1948 et l'ensemble des résultats archéologiques associés sont inventés. Aucune de ces dates ne prétend compléter une archive lacunaire. La date 1920 de la fiche demeure le repère de relance institutionnelle ; l'origine de la branche reste le refus de la fin du XIXe siècle prévu par la prémisse.
+Le refus du 18 septembre 1898, la convention du 6 juin 1920, les sondages, les séries lithiques et l’acquisition communale de 1948 sont inventés. Les membres de la famille Huchereau et les intervenants nommés dans cette histoire locale sont fictifs. Leurs dates biographiques viennent exclusivement du récit. La notice historique de Thibault ne prouve ni l’existence de cet atelier ni celle des acteurs inventés.
 
-Les Huchereau, Émile Vannier, Louis Fessard, Jules Pichard, André Coudray, Sylvie Bellanger et Lucien Brière sont fictifs. Les décisions attribuées aux institutions réelles après la divergence appartiennent également à la fiction. T. Thibault n'apparaît que comme auteur attesté d'une notice ; aucune conduite alternative ne lui est prêtée.
-
-L'atelier, ses assemblages et son statut de référence sont hypothétiques. Le texte ne postule ni peuple « gohorien », ni culture nouvelle démontrée, ni datation absolue du polissoir. Il conserve les incertitudes liées au labour, aux remaniements, aux provenances anciennes et à l'absence d'échantillons sûrement associés.
+La date de divergence reprend exactement le chapitre I ; elle ne date pas un événement réel vérifié. Le maintien de la classe VII et du numéro 100729 conserve le classement existant autour de la relance de 1920. Le scénario comporte encore la mention de l’ancien repère de fiche ; son texte n’a pas été modifié.
