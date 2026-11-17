@@ -435,7 +435,7 @@ En 33, il avait frappé un homme parce qu’il voulait que la journée avance.
 
 En 1349, il ne frappe personne, mais ne parvient pas davantage à empêcher qu’on transforme une légende en permission de persécuter.
 
-Il cesse alors de se présenter, même ironiquement, comme l’homme de la chronicle.
+Il cesse alors de se présenter, même ironiquement, comme l’homme de la chronique.
 
 Il préfère désormais les noms qui ne signifient rien.
 
