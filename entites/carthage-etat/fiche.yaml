@@ -1,0 +1,7 @@
+schema_version: 1
+slug: carthage-etat
+nom: État carthaginois
+type: etat
+qualite: Puissance punique centrée sur la cité de Carthage
+alias:
+- puissance carthaginoise

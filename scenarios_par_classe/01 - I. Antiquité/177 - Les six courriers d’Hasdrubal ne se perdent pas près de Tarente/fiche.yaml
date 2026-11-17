@@ -50,8 +50,8 @@ premisse_complete: |-
   Nostrum* parce que six hommes qui avaient traversé mille kilomètres ne se
   trompent pas de route dans les derniers kilomètres.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -67,3 +67,60 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  personnages:
+  - hannibal-barca
+  - hasdrubal-barca
+  - caius-claudius-nero
+  - marcus-livius-salinator
+  - lucius-porcius-licinus
+  - publius-cornelius-scipio
+  - quintus-fabius-maximus-verrucosus
+  - massinissa
+  - syphax
+  - tite-live
+  - polybe
+  personnages_libres:
+  - Statius
+  - Paculla
+  - Abdmilqart
+  organisations:
+  - senat-romain
+  - armee-romaine
+  - republique-romaine
+  - carthage-etat
+  - conseils-de-carthage
+  - samnites
+  - lucaniens
+  - numides
+  - gaulois
+  - arvernes
+  - eduens
+  - royaume-de-macedoine
+  - egypte-lagide
+  organisations_libres:
+  - Commissions de restitution de la paix de l’Ombrie
+  lieux:
+  - rome-ville
+  - carthage-ville
+  - italie
+  - peninsule-iberique
+  - afrique
+  - sicile
+  - sardaigne
+  - corse
+  - cannes-site-antique
+  - capoue
+  - tarente
+  - carthagene
+  - baecula
+  - alpes
+  - ombrie
+  - metaure
+  - ilipa
+  - gades
+  - marseille
+  - rhone
+  - france-territoire
+  - mediterranee
+  - zama
