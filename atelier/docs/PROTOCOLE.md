@@ -219,14 +219,17 @@ les étendues se recouvrent se publie comme tel, sans conclusion.
   mesurable. Les seuils ne sont
   pas abaissés pour autant, et l'hypothèse n'est confirmée nulle part : les
   trois doivent être atteints ensemble sur un même document. Le raisonnement
-  complet, mesuré sur 179 à cinq passes le 9 novembre 2026, y porte la médiane
-  du noyau à **0,902**, au-dessus du seuil : c'est la meilleure médiane mesurée
-  sur ce document. Mais son étendue, [0,659–0,927], encadre le seuil et
-  recouvre celle du raisonnement désactivé, si bien qu'il n'est pas déclaré
-  suffisant ; sa précision, 0,738, et ses dates, 0,696, restent sous leurs
-  seuils (diagnostic § 5).
-  La température 1, mesurée de même le 9 novembre 2026, ne s'y sépare de la
-  température 0 sur aucune mesure, avec un noyau de 0,634 [0,537–0,683].
+  complet, mesuré à cinq passes le 16 novembre 2026 avec un plafond de 65 536
+  jetons qui ne le tronque plus, porte sur 179 la médiane du noyau à
+  **0,927** : c'est la meilleure médiane mesurée sur ce document, et la seule
+  condition dont le noyau se sépare du raisonnement désactivé. Mais son
+  étendue, [0,829–0,976], encadre le seuil, si bien qu'il n'est pas déclaré
+  suffisant ; sa précision, 0,816, et ses dates, 0,741, restent sous leurs
+  seuils. Sur 335, il rend **0,938** [0,862–0,954], seuil franchi par toute
+  l'étendue, avec 0,844 de dates (diagnostic § 5).
+  La température 1, mesurée de même sur 179 le 9 novembre 2026 et sur 335 le
+  16 novembre, ne se sépare de la température 0 sur aucune mesure ni sur aucun
+  des deux documents.
 - **Gain de productivité** : temps humain total avec l'atelier (relecture et
   correction comprises) ≤ 50 % du temps de la méthode humaine seule, à qualité
   égale.
