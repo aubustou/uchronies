@@ -13,7 +13,7 @@ from atelier.client import Client, ErreurServeur, hote_autorise
 from atelier.config import Config, ConfigModele, charge_config
 from atelier.documents import Document, Segment, charge_document, segmente
 from atelier.domaine import charge_domaine
-from atelier.extraction import Atelier, Mesures, lit_json
+from atelier.extraction import Atelier, Mesures, lit_json, nom_dossier
 from atelier.journal import Journal
 from atelier.schemas import DOSSIER_SCHEMAS, erreurs, schema_extraction, schema_resultat
 from atelier.verification import (
@@ -499,3 +499,15 @@ def test_configuration_exemple_se_charge():
     assert config.modele.nom == "nemotron-3.5-super-vl"
     assert config.modele.chat_template_kwargs == {"enable_thinking": False}
     assert not config.modele.autoriser_distant
+
+
+def test_nom_dossier_prend_le_dossier_parent_d_un_scenario(tmp_path):
+    empreinte = "0123456789abcdef"
+    scenario = tmp_path / "179 - Varron démontre les contagions invisibles" / "scenario.md"
+    assert nom_dossier(scenario, empreinte) == "179-varron-demontre-les-contagions-invisibles-scenario-0123456789ab"
+    variante = tmp_path / "335 - Henri IV accorde le vendredi" / "scenario-2.md"
+    assert nom_dossier(variante, empreinte) == "335-henri-iv-accorde-le-vendredi-scenario-2-0123456789ab"
+    # Un nom déjà parlant reste le sien : le dossier parent n'y ajoute rien.
+    assert nom_dossier(tmp_path / "corpus" / "valmy-1792.md", empreinte) == "valmy-1792-0123456789ab"
+    long = tmp_path / ("x" * 200) / "scenario.md"
+    assert len(nom_dossier(long, empreinte)) <= 60 + len("-scenario-") + 12

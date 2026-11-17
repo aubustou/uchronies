@@ -187,6 +187,99 @@ def verifie_style_fiche(fiche: Path) -> None:
         raise ValueError(f"{fiche}: la fiche doit être écrite en YAML bloc et commencer par `schema_version:`.")
 
 
+def titres_markdown(markdown: str) -> list[tuple[int, int, str]]:
+    """Extrait les titres Markdown hors des blocs de code."""
+    titres: list[tuple[int, int, str]] = []
+    dans_code = False
+    for numero, ligne in enumerate(markdown.splitlines(), start=1):
+        if ligne.startswith("```"):
+            dans_code = not dans_code
+            continue
+        if dans_code:
+            continue
+        correspondance = re.fullmatch(r"(#{1,3}) (.+)", ligne)
+        if correspondance:
+            titres.append((numero, len(correspondance.group(1)), correspondance.group(2)))
+    return titres
+
+
+STYLES_CHAPITRE = (
+    ("romain", re.compile(r"^[IVXLCDM]+\.\s")),
+    ("arabe", re.compile(r"^\d+\.\s")),
+    ("date", re.compile(r"^-?\d{3,4}(?:\s*[-–]\s*-?\d{2,4})?\s*[:—–]")),
+)
+
+
+def style_chapitre(texte: str) -> str | None:
+    """Nomme la numérotation d'un titre : romaine (`IV. `), arabe (`3. `) ou datée (`1429-1435 : `)."""
+    return next((nom for nom, motif in STYLES_CHAPITRE if motif.match(texte)), None)
+
+
+def periode(texte: str) -> tuple[int, int] | None:
+    """Lit la période d'un titre daté : `1429-1435 : …` → (1429, 1435), `1940 — …` → (1940, 1940)."""
+    correspondance = re.match(r"^(-?\d{3,4})(?:\s*[-–]\s*(-?\d{2,4}))?", texte)
+    if not correspondance or style_chapitre(texte) != "date":
+        return None
+    debut = int(correspondance.group(1))
+    fin_ecrite = correspondance.group(2)
+    if fin_ecrite is None:
+        return debut, debut
+    fin = int(fin_ecrite)
+    if len(fin_ecrite.lstrip("-")) < len(correspondance.group(1).lstrip("-")) and debut >= 0:
+        # `1914-18` : la fin abrégée reprend le siècle du début.
+        fin = int(str(debut)[: -len(fin_ecrite)] + fin_ecrite)
+    return debut, fin
+
+
+def dans_periode(sous_periode: tuple[int, int] | None, parente: tuple[int, int] | None) -> bool:
+    return (
+        sous_periode is not None
+        and parente is not None
+        and parente[0] <= sous_periode[0] <= sous_periode[1] <= parente[1]
+    )
+
+
+def verifie_plan_scenarios(fiche: Path, metadata: dict[str, object]) -> None:
+    """Refuse un récit dont le titre, le préambule ou les chapitres rompent le plan éditorial."""
+    titre_attendu = str(metadata["titre"])
+    erreurs: list[str] = []
+    for scenario in trouve_scenarios(fiche.parent):
+        chemin = fiche.parent / scenario.nom_fichier
+        lignes = scenario.contenu.splitlines()
+        premiere_ligne = next((ligne for ligne in lignes if ligne.strip()), "")
+        if premiere_ligne != f"# {titre_attendu}":
+            erreurs.append(f"{chemin}: doit commencer exactement par `# {titre_attendu}`.")
+
+        titres = titres_markdown(scenario.contenu)
+        if len(titres) < 2 or titres[1][1] != 2:
+            erreurs.append(f"{chemin}: le titre initial doit être suivi d'un préambule en `##`.")
+        chapitres = [
+            texte
+            for _, niveau, texte in titres[1:]
+            if niveau == 1
+            and not re.match(r"^(?:État|Conclusion|Ce que |Sources(?: indicatives)?$)", texte, re.IGNORECASE)
+        ]
+        if not chapitres:
+            erreurs.append(f"{chemin}: le préambule doit être suivi de chapitres en `#`.")
+        # Un `##` numéroté ou daté comme les chapitres du même récit est un
+        # chapitre rétrogradé ; sous des chapitres romains, `## 1981 : …` reste
+        # une sous-partie légitime (813, 814…), d'où la comparaison des styles.
+        # Une date comprise dans la période du chapitre parent (`## 1940 — …`
+        # sous `# 1939-1945 — …`, dans 303) reste une sous-partie.
+        styles_chapitres = {style_chapitre(texte) for texte in chapitres} - {None}
+        periode_parente: tuple[int, int] | None = None
+        for numero, niveau, texte in titres:
+            style = style_chapitre(texte)
+            if niveau == 1:
+                periode_parente = periode(texte)
+            elif niveau == 2 and (style == "romain" or style in styles_chapitres):
+                incluse = style == "date" and dans_periode(periode(texte), periode_parente)
+                if not incluse:
+                    erreurs.append(f"{chemin}:{numero}: le chapitre `{texte}` doit être un titre de niveau 1 (`#`).")
+    if erreurs:
+        raise ValueError("\n".join(erreurs))
+
+
 def fiches_sans_lieux(fiches: list[tuple[Path, dict[str, object]]]) -> list[Path]:
     """Renvoie les fiches qui n'ont pas encore de `lieux_divergence`."""
     return [fiche for fiche, metadata in fiches if not metadata.get("lieux_divergence")]
@@ -231,6 +324,7 @@ def main() -> None:
         try:
             verifie_style_fiche(fiche)
             verifie_fiche(metadata, fiche)
+            verifie_plan_scenarios(fiche, metadata)
         except ValueError as erreur:
             erreurs.append(str(erreur))
             slug = metadata.get("slug")

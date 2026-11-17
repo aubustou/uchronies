@@ -1,4 +1,4 @@
-# Jean Moulin survivant : une IVe République refondée
+# Jean Moulin survit et pérennise le Conseil national de la Résistance
 
 ## Hypothèse de départ
 

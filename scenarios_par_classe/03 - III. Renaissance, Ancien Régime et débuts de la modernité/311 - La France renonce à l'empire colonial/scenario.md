@@ -1,4 +1,4 @@
-# La France renonce à l’empire colonial
+# La France renonce à l'empire colonial
 
 **Classe III — Renaissance, Ancien Régime et débuts de la modernité**
 

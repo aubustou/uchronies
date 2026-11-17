@@ -2,8 +2,6 @@ schema_version: 1
 slug: royaume-uni
 nom: Royaume-Uni
 type: etat
-alias:
-- Grande-Bretagne
 qualite: Puissance garante des accords de Locarno.
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Royaume-Uni

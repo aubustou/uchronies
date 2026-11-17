@@ -1,26 +1,4 @@
----
-title: "Gerboise 1940"
-subtitle: "La France entre dans l’âge atomique avant la débâcle"
-type: "uchronie"
-point_de_divergence: "1936-1938"
-date_evenement_majeur: "janvier 1940"
-lieux_principaux:
-  - Paris
-  - rue d'Ulm
-  - vallée du Rhône
-  - Reggane
-  - Alger
-  - Ruhr
-themes:
-  - dissuasion nucléaire
-  - effondrement militaire
-  - continuité de l'État
-  - rivalités institutionnelles
-  - empire colonial
-  - turbulence stratégique
----
-
-# Gerboise 1940
+# Joliot-Curie construit la bombe française en 1940
 
 ## Résumé
 

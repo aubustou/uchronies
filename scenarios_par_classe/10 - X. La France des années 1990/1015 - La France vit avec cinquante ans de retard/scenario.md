@@ -1,3 +1,5 @@
+# La France vit avec cinquante ans de retard
+
 ## Repères historiques et point de divergence
 
 Dans l’histoire réelle, la France de 1945 est profondément endommagée. Les combats, les bombardements, les destructions ferroviaires, le pillage de l’Occupation et la désorganisation économique imposent une reconstruction rapide. Le Commissariat général au Plan, dirigé par Jean Monnet, privilégie la modernisation de secteurs jugés essentiels : charbon, électricité, ciment, transports, sidérurgie et machines agricoles. L’aide américaine, la croissance européenne, l’exode rural et la consommation de masse transforment ensuite le pays en une génération.
@@ -20,7 +22,7 @@ Le mot d’ordre est lancé lors des **États généraux de Blois**, en février
 
 > « Reconstruire la France, non la remplacer. »
 
-## 1945-1948 — La reconstruction à l’échelle humaine
+# 1945-1948 — La reconstruction à l’échelle humaine
 
 Jean Monnet présente en 1945 un programme de modernisation accélérée proche de celui qui sera adopté dans l’histoire réelle. Il préconise de concentrer les capitaux sur quelques grandes branches industrielles et de relever rapidement la productivité.
 
@@ -56,7 +58,7 @@ En 1948, la doctrine reçoit un nom : **l’humanisme de reconstruction**.
 
 Ses adversaires parlent déjà de « ralentisme ».
 
-## 1949-1957 — Les Trente Modestes
+# 1949-1957 — Les Trente Modestes
 
 Les premières années semblent donner raison au nouveau régime économique.
 
@@ -84,7 +86,7 @@ L’école, en revanche, est solidement financée. Le régime ne veut pas d’un
 
 La contradiction apparaît rapidement : les enfants reçoivent une instruction qui leur permet d’imaginer une autre vie, mais l’État organise l’économie pour les maintenir là où ils sont nés.
 
-## L’Europe sans la France
+# L’Europe sans la France
 
 La première grande rupture internationale survient en 1957.
 
@@ -102,7 +104,7 @@ Les dirigeants français présentent cette mise à l’écart comme un choix sou
 
 La presse officielle parle de « l’Europe des comptables » face à « la France des peuples et des provinces ».
 
-## 1954-1962 — L’Empire contredit le village
+# 1954-1962 — L’Empire contredit le village
 
 La doctrine de l’équilibre territorial rend la décolonisation plus difficile.
 
@@ -138,7 +140,7 @@ Ils deviennent aussi les premiers vecteurs d’une modernité clandestine.
 
 Les marins rapportent des transistors japonais. Les familles portugaises captent des émissions étrangères. Les commerçants maghrébins importent des magnétophones, des pièces détachées et des appareils impossibles à acheter légalement en France.
 
-## 1963-1968 — Les deux Frances technologiques
+# 1963-1968 — Les deux Frances technologiques
 
 De Gaulle ne renonce pas à la puissance.
 
@@ -168,7 +170,7 @@ Georges Pompidou, Premier ministre, tente de desserrer le système. Il estime qu
 
 La crise éclate en 1968.
 
-## Mai 1968 — « Nous voulons demain »
+# Mai 1968 — « Nous voulons demain »
 
 Dans cette France, Mai 68 n’est pas d’abord une révolte contre la société de consommation. C’est une révolte contre l’absence de consommation, de circulation et de choix.
 
@@ -198,7 +200,7 @@ De Gaulle remporte les élections législatives. Les campagnes, les petites vill
 
 La France a vu le futur. Elle choisit de refermer la porte.
 
-## 1969-1974 — La modernisation empêchée
+# 1969-1974 — La modernisation empêchée
 
 Après le départ de de Gaulle, Georges Pompidou tente d’engager une modernisation sélective. Il lance un programme de télécommunications, encourage les machines-outils et autorise quelques zones industrielles de grande taille.
 
@@ -224,7 +226,7 @@ Elle ne prouve pas que la doctrine française est viable à long terme. Elle la 
 
 Le ralentisme gagne vingt années supplémentaires.
 
-## 1974-1981 — Le pays-musée
+# 1974-1981 — Le pays-musée
 
 Au milieu des années 1970, l’écart matériel avec les voisins devient impossible à dissimuler.
 
@@ -252,7 +254,7 @@ La corruption administrative augmente. Obtenir un téléphone, une voiture ou un
 
 L’égalité officielle masque une nouvelle hiérarchie : celle de l’accès.
 
-## Les femmes et le prix de l’enracinement
+# Les femmes et le prix de l’enracinement
 
 Le ralentisme repose largement sur le travail invisible des femmes.
 
@@ -266,7 +268,7 @@ Hélène Laborde, la technicienne des PTT devenue députée, résume cette contr
 
 > « On nous dit que la machine déshumanise. Mais c’est toujours une femme qui remplace la machine. »
 
-## 1981-1988 — La gauche hérite du retard
+# 1981-1988 — La gauche hérite du retard
 
 François Mitterrand remporte l’élection présidentielle de 1981 en promettant de démocratiser le système sans détruire les équilibres territoriaux.
 
@@ -294,7 +296,7 @@ Elles diffusent de la musique britannique, américaine, allemande, italienne, al
 
 Une génération entière apprend les noms d’objets qu’elle n’a jamais vus.
 
-## 1989-1994 — La fin de l’excuse
+# 1989-1994 — La fin de l’excuse
 
 La chute du mur de Berlin prive le régime de l’un de ses arguments essentiels.
 
@@ -328,7 +330,7 @@ Il est condamné à une peine symbolique, mais le gouvernement interdit la publi
 
 Le mot **Internet** entre dans le vocabulaire français comme le nom d’un territoire interdit.
 
-## 1995 — La fracture temporelle
+# 1995 — La fracture temporelle
 
 L’élection présidentielle de 1995 se déroule autour d’une question unique : faut-il moderniser ?
 
@@ -356,7 +358,7 @@ Les grèves de l’hiver 1995 paralysent les transports. Elles ne défendent pas
 
 Le gouvernement recule.
 
-## 1996-1999 — La génération des lucarnes
+# 1996-1999 — La génération des lucarnes
 
 À la fin des années 1990, la France présente un visage contradictoire.
 
@@ -394,11 +396,11 @@ Lorsque la police découvre son existence, certains hauts fonctionnaires hésite
 
 Le scandale révèle l’hypocrisie centrale de la République : l’État possède le futur, mais l’interdit à ses citoyens.
 
-## Les factions de l’an 2000
+# Les factions de l’an 2000
 
 À l’approche du changement de millénaire, quatre camps dominent la vie politique.
 
-### Les continuistes
+## Les continuistes
 
 Ils rassemblent les personnes âgées, une partie du monde agricole, les artisans, les petits commerçants, de nombreux élus locaux et les salariés des secteurs protégés.
 
@@ -410,7 +412,7 @@ Leur slogan est :
 
 > « Tout ce qui est nouveau n’est pas un progrès. »
 
-### Les rattrapeurs
+## Les rattrapeurs
 
 Ils regroupent les jeunes, les ingénieurs, les médecins, les étudiants, les entrepreneurs clandestins, une partie des immigrés et des habitants des grandes villes.
 
@@ -420,7 +422,7 @@ Ils considèrent la doctrine nationale comme une confiscation de leur avenir par
 
 Leur mouvement prend le nom d’**An Prochain**.
 
-### Les souverainistes techniques
+## Les souverainistes techniques
 
 Ils viennent de l’armée, de l’énergie, du renseignement et de la haute administration.
 
@@ -428,7 +430,7 @@ Ils savent que la France ne peut plus défendre son indépendance avec une base 
 
 Ils méprisent à la fois la société de consommation et le romantisme rural.
 
-### Les préservateurs écologistes
+## Les préservateurs écologistes
 
 Ils reconnaissent les abus du régime, mais craignent qu’une ouverture brutale ne transforme la France en immense marché à conquérir.
 
@@ -436,7 +438,7 @@ Ils proposent une modernisation limitée : télécommunications, médecine, rech
 
 Ils sont les seuls à pouvoir faire basculer une majorité.
 
-## Le choix européen
+# Le choix européen
 
 En 1999, les principaux États de la Communauté européenne proposent à la France un accord d’association renforcée.
 
@@ -466,7 +468,7 @@ La question est formulée avec prudence :
 
 La campagne divise les familles, les villages, les syndicats et les partis.
 
-## 31 décembre 2000 — Le référendum du siècle
+# 31 décembre 2000 — Le référendum du siècle
 
 Le vote a lieu le 31 décembre 2000.
 
@@ -499,7 +501,7 @@ Sur les écrans français, le monde entre dans le XXIe siècle en couleur.
 
 La France le regarde encore en noir et blanc.
 
-## État du monde au 1er janvier 2001
+# État du monde au 1er janvier 2001
 
 La France demeure une démocratie, mais ses institutions portent la marque de cinquante années de protection paternaliste. Les élections sont libres, l’opposition existe et la presse peut critiquer le gouvernement. Pourtant, les contrôles économiques, le monopole de certaines communications, la surveillance des importations et le poids politique des territoires ruraux ont longtemps limité la capacité réelle de transformation.
 
@@ -535,7 +537,7 @@ Le rattrapage promet de libérer la France de sa prison temporelle.
 
 Il menace aussi de détruire en quelques années ce que cinquante ans de ralentissement ont préservé.
 
-## Conclusion — Ce que la France a sauvé
+# Conclusion — Ce que la France a sauvé
 
 La France de cette chronologie n’est ni une dictature totalitaire ni un pays sous-développé. Elle est le résultat d’un choix initialement rationnel, nourri par une expérience historique véritable : la guerre industrielle avait détruit l’Europe, déraciné des populations et transformé la technique en instrument de mort.
 

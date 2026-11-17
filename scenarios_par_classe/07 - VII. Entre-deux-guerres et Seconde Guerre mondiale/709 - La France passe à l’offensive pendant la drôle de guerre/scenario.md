@@ -1,4 +1,4 @@
-# La France passe à l’offensive pendant la « drôle de guerre »
+# La France passe à l’offensive pendant la drôle de guerre
 
 ## Résumé
 
@@ -14,9 +14,9 @@ Le monde ainsi produit est moins détruit et probablement beaucoup moins meurtri
 
 ---
 
-## 1. Point de divergence
+# 1. Point de divergence
 
-### Septembre 1939 : la Sarre devient un véritable front
+## Septembre 1939 : la Sarre devient un véritable front
 
 La divergence se produit dans les premiers jours de septembre 1939.
 
@@ -36,9 +36,9 @@ La « drôle de guerre » n’a donc jamais lieu.
 
 ---
 
-## 2. La bataille de la Sarre
+# 2. La bataille de la Sarre
 
-### Les premiers succès
+## Les premiers succès
 
 Les défenses allemandes de l’ouest sont réelles, mais elles ne disposent pas encore de toute la densité que la propagande du Reich leur attribue. L’essentiel des meilleures unités allemandes est engagé contre la Pologne. Les forces laissées face à la France sont nombreuses sur le papier, mais inégalement équipées et souvent composées de réservistes.
 
@@ -48,7 +48,7 @@ La progression reste lente. Le terrain boisé, les mines, les destructions prép
 
 Néanmoins, ce qui compte n’est pas la profondeur initiale de la percée. C’est l’obligation imposée à l’Allemagne de réagir.
 
-### Le dilemme de Hitler
+## Le dilemme de Hitler
 
 Hitler doit choisir entre trois risques :
 
@@ -62,13 +62,13 @@ La Pologne ne survit probablement pas. Elle résiste cependant plus longtemps. D
 
 ---
 
-## 3. La condition de réussite : ne pas s’arrêter
+# 3. La condition de réussite : ne pas s’arrêter
 
 Une offensive de septembre suivie d’un retrait ou d’une immobilisation ne change pas l’histoire de manière décisive. Elle pourrait même aggraver la situation française en créant un saillant vulnérable.
 
 Le véritable point de divergence est donc politique : **la France poursuit la guerre offensive après la chute de la Pologne**.
 
-### L’hiver 1939-1940
+## L’hiver 1939-1940
 
 Les Français fortifient leurs gains, rapprochent leur artillerie lourde, réparent les voies ferrées et améliorent les routes. L’industrie accélère la production de munitions, de camions, de radios, de chars et d’avions. L’expérience des premières attaques entraîne des modifications doctrinales :
 
@@ -83,7 +83,7 @@ L’armée française ne devient pas soudainement une armée de guerre éclair. 
 
 La Grande-Bretagne augmente progressivement son engagement terrestre et aérien. La Royal Air Force frappe les infrastructures allemandes proches du front et renforce la défense de la France. Le blocus naval commence à peser avant que l’Allemagne ait pu s’emparer des ressources de l’Europe occidentale.
 
-### Une Allemagne privée des ressources françaises
+## Une Allemagne privée des ressources françaises
 
 Dans cette chronologie, le Reich ne met jamais la main sur l’appareil industriel français.
 
@@ -105,9 +105,9 @@ L’effet est cumulatif : moins de camions, moins de trains, moins de pièces d�
 
 ---
 
-## 4. Le déblocage du Benelux
+# 4. Le déblocage du Benelux
 
-### La neutralité devient impossible
+## La neutralité devient impossible
 
 Tant que la France reste derrière ses frontières, la Belgique et les Pays-Bas peuvent espérer préserver leur neutralité. Dès lors que la guerre se concentre autour de la Sarre et de la Ruhr, cette position devient intenable.
 
@@ -117,7 +117,7 @@ La Belgique accepte d’abord une coordination secrète. Puis, devant la menace 
 
 Cette décision change l’échelle du conflit.
 
-### L’offensive vers la Ruhr
+## L’offensive vers la Ruhr
 
 Les Alliés disposent désormais d’un front plus large et d’une logistique mieux connectée aux ports de la Manche et de la mer du Nord.
 
@@ -136,9 +136,9 @@ La guerre devient une lutte pour la Ruhr.
 
 ---
 
-## 5. L’armée française de la guerre longue
+# 5. L’armée française de la guerre longue
 
-### Le maintien des programmes d’armement
+## Le maintien des programmes d’armement
 
 L’absence de défaite permet aux programmes français interrompus en 1940 de continuer.
 
@@ -146,7 +146,7 @@ Les B1 bis sont modernisés. Les chars Somua sont produits en plus grand nombre 
 
 Le Renault G1, dont les projets annoncent un char moyen moderne doté d’un armement principal en tourelle, peut devenir le cœur des forces blindées françaises à partir de 1941 ou 1942.
 
-### Le FCM F1
+## Le FCM F1
 
 Le FCM F1 devient le symbole de cette guerre.
 
@@ -163,7 +163,7 @@ Le FCM F1 n’est probablement jamais produit à des centaines d’exemplaires. 
 
 Le véritable char décisif reste toutefois le Renault G1 ou un dérivé développé à partir de l’expérience du front.
 
-### Une doctrine transformée
+## Une doctrine transformée
 
 La guerre prolongée oblige l’armée française à apprendre sans avoir été détruite.
 
@@ -181,9 +181,9 @@ L’armée de 1942 n’est plus celle de septembre 1939. Elle demeure plus lente
 
 ---
 
-## 6. Joliot-Curie et le nucléaire français
+# 6. Joliot-Curie et le nucléaire français
 
-### Une recherche qui ne s’interrompt pas
+## Une recherche qui ne s’interrompt pas
 
 Frédéric Joliot-Curie, Hans Halban, Lew Kowarski et leurs équipes poursuivent leurs travaux sans dispersion.
 
@@ -191,7 +191,7 @@ Les laboratoires français restent opérationnels. Les stocks d’eau lourde ne 
 
 Le programme commence probablement par la construction d’une pile expérimentale à uranium naturel et eau lourde. Les objectifs sont scientifiques, énergétiques et militaires.
 
-### Une bombe française immédiate ?
+## Une bombe française immédiate ?
 
 La fabrication d’une arme nucléaire reste une entreprise industrielle gigantesque. La France seule aurait du mal à financer et construire rapidement les installations d’enrichissement de l’uranium ou de production du plutonium nécessaires.
 
@@ -209,7 +209,7 @@ La France entre dans l’âge atomique sans devoir reconstruire ses institutions
 
 ---
 
-## 7. Roosevelt et la France
+# 7. Roosevelt et la France
 
 Roosevelt reste prudent en raison de l’opinion publique américaine et des lois de neutralité. Mais il n’est pas confronté à une France qui s’effondre en six semaines.
 
@@ -225,9 +225,9 @@ Mais cette réussite française produit aussi une conséquence inattendue : elle
 
 ---
 
-## 8. L’intervention soviétique
+# 8. L’intervention soviétique
 
-### Staline attend que le fruit mûrisse
+## Staline attend que le fruit mûrisse
 
 L’Union soviétique commence par exploiter le pacte germano-soviétique.
 
@@ -237,7 +237,7 @@ Mais il surveille attentivement la situation.
 
 Si la France tient, si la Ruhr est menacée et si l’Allemagne commence à manquer de carburant, de matières premières et de réserves, le pacte avec Berlin perd sa valeur. Le Reich cesse d’être un partenaire temporaire et devient une proie.
 
-### Une entrée en guerre plus précoce, mais opportuniste
+## Une entrée en guerre plus précoce, mais opportuniste
 
 L’URSS ne lance probablement pas une offensive générale en 1939. L’Armée rouge vient de subir les purges et révèle en Finlande de graves faiblesses de commandement.
 
@@ -253,7 +253,7 @@ Lorsque l’Allemagne paraît suffisamment affaiblie, Staline peut attaquer, peu
 
 Le coup le plus dangereux pour Berlin serait une offensive soviétique vers la Roumanie. La perte du pétrole roumain, ajoutée au blocus britannique et à l’absence des ressources françaises, rendrait la poursuite de la guerre mécanisée presque impossible.
 
-### Une cobelligérance méfiante
+## Une cobelligérance méfiante
 
 La France et le Royaume-Uni acceptent l’entrée soviétique dans la guerre, mais refusent de reconnaître définitivement toutes les annexions de Moscou.
 
@@ -263,9 +263,9 @@ Cette absence de confiance transforme la fin de la guerre en course territoriale
 
 ---
 
-## 9. « Mieux vaut Daladier que Staline »
+# 9. « Mieux vaut Daladier que Staline »
 
-### Le calcul des élites allemandes
+## Le calcul des élites allemandes
 
 Lorsque les forces soviétiques commencent à avancer ou menacent d’intervenir, une partie des militaires, industriels, conservateurs, diplomates et hauts fonctionnaires allemands tire une conclusion simple :
 
@@ -277,7 +277,7 @@ L’URSS représente une menace existentielle pour toute la structure sociale du
 
 Le complot militaire contre Hitler, qui n’avait jamais disparu, prend alors une autre dimension. Les conspirateurs ne veulent plus seulement éviter une guerre perdue ; ils veulent offrir l’Allemagne aux Occidentaux avant que l’Armée rouge n’atteigne son territoire.
 
-### La chute de Hitler
+## La chute de Hitler
 
 Plusieurs variantes sont possibles :
 
@@ -302,9 +302,9 @@ Ils acceptent une capitulation encadrée.
 
 ---
 
-## 10. La course vers Berlin et l’Oder
+# 10. La course vers Berlin et l’Oder
 
-### L’effondrement du front allemand
+## L’effondrement du front allemand
 
 Une fois le gouvernement nazi renversé, l’avance alliée change de nature. Il ne s’agit plus de conquérir chaque position défendue jusqu’au dernier homme, mais d’occuper rapidement le territoire avant les Soviétiques.
 
@@ -320,7 +320,7 @@ Paris fixe plusieurs objectifs :
 
 Atteindre l’Oder par une conquête militaire intégrale serait difficile. Mais dans le contexte d’un effondrement politique allemand, la ligne peut devenir une limite d’occupation négociée ou atteinte par des colonnes alliées progressant à travers un territoire où la résistance organisée s’est désagrégée.
 
-### Une victoire française
+## Une victoire française
 
 La France devient la principale puissance terrestre occidentale victorieuse.
 
@@ -332,9 +332,9 @@ Le centre de gravité politique de l’Europe se situe à Paris.
 
 ---
 
-## 11. L’ordre allemand d’après-guerre
+# 11. L’ordre allemand d’après-guerre
 
-### Une Allemagne désarmée mais conservée
+## Une Allemagne désarmée mais conservée
 
 La France ne souhaite ni une Allemagne unifiée et puissante, ni un chaos qui ouvrirait la voie au communisme.
 
@@ -349,7 +349,7 @@ Plusieurs solutions sont envisagées :
 
 La solution la plus probable est une Allemagne fédérale, désarmée, contrôlée économiquement et politiquement, mais maintenue comme rempart entre l’Europe occidentale et l’Union soviétique.
 
-### Une dénazification incomplète
+## Une dénazification incomplète
 
 Le régime nazi a déjà commis des crimes massifs :
 
@@ -376,7 +376,7 @@ Le parti nazi est interdit. Ses idées survivent cependant dans des formations n
 
 ---
 
-## 12. Un fascisme qui n’est pas totalement discrédité
+# 12. Un fascisme qui n’est pas totalement discrédité
 
 La chute précoce de Hitler sauve des millions de vies, mais elle empêche également le monde de voir jusqu’où le régime nazi aurait pu aller.
 
@@ -396,9 +396,9 @@ La menace à long terme est celle d’un néonazisme respectable en apparence, p
 
 ---
 
-## 13. Une nouvelle Internationale communiste
+# 13. Une nouvelle Internationale communiste
 
-### La rupture avec Moscou
+## La rupture avec Moscou
 
 Le pacte germano-soviétique a profondément compromis l’Union soviétique auprès d’une partie de la gauche européenne. Dans cette chronologie, Moscou ne peut pas effacer cette compromission par Stalingrad, la prise de Berlin et le sacrifice de dizaines de millions de citoyens soviétiques.
 
@@ -417,7 +417,7 @@ Elle rassemble :
 - militants antifascistes hostiles à Moscou ;
 - intellectuels marxistes refusant le stalinisme.
 
-### Paris, centre du communisme occidental
+## Paris, centre du communisme occidental
 
 La France victorieuse offre un terrain particulier à ce mouvement. Les militants peuvent soutenir l’effort de guerre contre Hitler sans se soumettre au gouvernement Daladier.
 
@@ -438,9 +438,9 @@ Le communisme européen n’est plus nécessairement synonyme d’obéissance à
 
 ---
 
-## 14. L’Union soviétique sans Grande Guerre patriotique
+# 14. L’Union soviétique sans Grande Guerre patriotique
 
-### Plus intacte, mais moins transformée
+## Plus intacte, mais moins transformée
 
 L’URSS évite les destructions gigantesques de l’invasion allemande.
 
@@ -468,7 +468,7 @@ L’Armée rouge conserve plus longtemps :
 
 Il n’existe pas de sélection par le feu comparable. Joukov, Rokossovski, Koniev et les autres chefs ne deviennent pas les maréchaux d’une guerre victorieuse. L’appareil militaire reste immense, mais son efficacité réelle est incertaine.
 
-### Une légitimité beaucoup plus faible
+## Une légitimité beaucoup plus faible
 
 La victoire de 1945 offrit au régime soviétique une légitimité patriotique qui dépassait largement l’idéologie communiste. Sans elle, Staline demeure surtout :
 
@@ -482,7 +482,7 @@ Le régime reste puissant par la coercition, mais il ne dispose pas du mythe fon
 
 Après la mort de Staline, la succession est plus fragile. L’armée ne possède pas le même prestige. Le parti ne peut pas mobiliser la mémoire de la victoire. Les nationalités soviétiques ont moins de raisons de s’identifier à une histoire commune.
 
-### Une stagnation plus précoce
+## Une stagnation plus précoce
 
 Sans l’urgence de la guerre, le système soviétique n’est pas contraint de simplifier la production, promouvoir les spécialistes compétents, déplacer des usines ou améliorer brutalement la logistique.
 
@@ -499,7 +499,7 @@ L’URSS est moins détruite, mais aussi moins capable de se réformer sous la c
 
 Elle peut devenir plus tôt une puissance « mollassonne » : immense, dangereuse, riche en ressources, mais lente, doctrinaire et administrativement figée.
 
-### Une puissance sans empire européen
+## Une puissance sans empire européen
 
 L’URSS ne prend pas Berlin. Elle n’occupe pas la Pologne entière, la Tchécoslovaquie, la Hongrie, la Roumanie, la Bulgarie et l’Allemagne orientale dans les mêmes conditions.
 
@@ -514,9 +514,9 @@ Elle reste une grande puissance continentale, mais elle n’est pas l’une des 
 
 ---
 
-## 15. L’Asie sans effondrement européen
+# 15. L’Asie sans effondrement européen
 
-### Pearl Harbor n’est pas directement conditionné par Hitler
+## Pearl Harbor n’est pas directement conditionné par Hitler
 
 La décision japonaise d’attaquer les États-Unis naît principalement de la guerre en Chine, du besoin de pétrole, des sanctions américaines et de la volonté de conquérir les ressources d’Asie du Sud-Est.
 
@@ -530,7 +530,7 @@ Les victoires allemandes de 1940 ont cependant créé historiquement les conditi
 
 Dans cette chronologie, ces conditions n’existent pas.
 
-### Une Indochine encore française
+## Une Indochine encore française
 
 La France refuse l’installation de forces japonaises en Indochine. Elle peut renforcer Saigon, Cam Ranh, Haïphong et les voies de communication vers la Chine.
 
@@ -540,7 +540,7 @@ Les Pays-Bas restent eux aussi capables de soutenir les Indes néerlandaises. Le
 
 L’option sud devient beaucoup plus dangereuse.
 
-### L’embargo américain peut être retardé
+## L’embargo américain peut être retardé
 
 Sans occupation japonaise du sud de l’Indochine en juillet 1941, Roosevelt ne dispose pas nécessairement du même déclencheur pour imposer le gel total des avoirs japonais et interrompre presque entièrement les exportations de pétrole.
 
@@ -548,7 +548,7 @@ Les tensions restent fortes. Les États-Unis soutiennent la Chine, limitent cert
 
 Pearl Harbor en décembre 1941 devient improbable.
 
-### L’armée du Kwantung
+## L’armée du Kwantung
 
 Le lien avec les succès allemands est ici beaucoup plus direct.
 
@@ -563,7 +563,7 @@ Le Japon se retrouve sans solution satisfaisante :
 - affronter au sud une coalition coloniale intacte ;
 - négocier avec Washington au prix d’un recul politique majeur.
 
-### Une guerre du Pacifique retardée
+## Une guerre du Pacifique retardée
 
 La guerre peut encore éclater en 1942, 1943 ou plus tard. Les contradictions entre le Japon et les États-Unis ne disparaissent pas.
 
@@ -579,9 +579,9 @@ Le Japon risque alors de déclencher une guerre encore plus désespérée, ou de
 
 ---
 
-## 16. Les États-Unis manquent l’occasion de devenir les maîtres du monde
+# 16. Les États-Unis manquent l’occasion de devenir les maîtres du monde
 
-### Une superpuissance sans hégémonie
+## Une superpuissance sans hégémonie
 
 Les États-Unis restent la première puissance économique, industrielle et navale. Leur territoire n’est pas menacé, leur population augmente et leur industrie dispose d’une capacité sans équivalent.
 
@@ -591,7 +591,7 @@ L’Europe n’est pas détruite. La France n’a pas besoin d’être libérée
 
 Washington ne peut donc pas transformer aussi facilement sa supériorité matérielle en domination politique.
 
-### Un ordre tripartite ou quadripartite
+## Un ordre tripartite ou quadripartite
 
 L’ordre occidental repose sur plusieurs piliers :
 
@@ -610,9 +610,9 @@ Les États-Unis ont manqué l’occasion de devenir les arbitres du monde, préc
 
 ---
 
-## 17. Une Europe organisée par Paris
+# 17. Une Europe organisée par Paris
 
-### La sécurité continentale
+## La sécurité continentale
 
 La France cherche à empêcher trois dangers :
 
@@ -635,7 +635,7 @@ Elle repose sur :
 
 La France ne cherche pas à dissoudre sa souveraineté. Elle veut utiliser l’Europe comme multiplicateur de puissance.
 
-### Un XIXe siècle modernisé
+## Un XIXe siècle modernisé
 
 Le système ressemble moins à l’Union européenne historique qu’à un concert européen modernisé :
 
@@ -650,9 +650,9 @@ La différence est que ce concert dispose d’avions à réaction, de blindés m
 
 ---
 
-## 18. Les empires coloniaux
+# 18. Les empires coloniaux
 
-### Une décolonisation retardée
+## Une décolonisation retardée
 
 La France et le Royaume-Uni sortent de la guerre plus forts et moins discrédités. Ils disposent encore des moyens militaires, administratifs et financiers nécessaires pour maintenir leurs empires.
 
@@ -673,7 +673,7 @@ En Afrique du Nord, l’absence de défaite de 1940 réduit le discrédit de la 
 
 L’empire peut durer plus longtemps, au prix de conflits prolongés.
 
-### Le jugement dépend des priorités
+## Le jugement dépend des priorités
 
 Pour certains, cette survie impériale constitue un recul politique. Pour d’autres, elle ouvre la possibilité de transformations négociées évitant certaines guerres civiles, partitions et dépendances apparues après les décolonisations historiques.
 
@@ -681,7 +681,7 @@ Rien ne garantit cependant une évolution pacifique. Une France victorieuse peut
 
 ---
 
-## 19. Le bilan humain
+# 19. Le bilan humain
 
 Le principal avantage de cette chronologie est massif.
 
@@ -705,9 +705,9 @@ Des dizaines de millions de vies peuvent être sauvées.
 
 ---
 
-## 20. Le bilan politique
+# 20. Le bilan politique
 
-### Ce qui est gagné
+## Ce qui est gagné
 
 La France gagne presque tout :
 
@@ -729,7 +729,7 @@ Les États-Unis ne deviennent pas les arbitres incontestés du monde.
 
 Le Japon ne profite pas aussi facilement de l’effondrement des empires européens.
 
-### Ce qui reste dangereux
+## Ce qui reste dangereux
 
 Le nazisme n’est pas moralement détruit par la révélation complète de ses crimes.
 
@@ -745,45 +745,45 @@ Le monde est moins bipolaire, mais peut être plus instable, avec davantage de p
 
 ---
 
-## 21. Épilogue possible : le monde de 1960
+# 21. Épilogue possible : le monde de 1960
 
 En 1960, le monde peut présenter le visage suivant.
 
-### France
+## France
 
 La France est la première puissance continentale européenne. Elle dispose de l’arme nucléaire, d’une armée moderne et d’un réseau d’alliances allant du Benelux à l’Europe centrale.
 
 Paris est le centre diplomatique du continent. Le français conserve une place majeure dans les institutions internationales, les sciences et les affaires.
 
-### Allemagne
+## Allemagne
 
 L’Allemagne est fédérale, partiellement démilitarisée puis progressivement réarmée sous contrôle occidental.
 
 Une démocratie conservatrice gouverne, mais une extrême droite nationaliste demeure puissante. Le souvenir de Hitler reste disputé : dictateur criminel pour les uns, chef malheureux ou trahi pour les autres.
 
-### Royaume-Uni
+## Royaume-Uni
 
 Le Royaume-Uni reste une grande puissance maritime et impériale. Il coopère avec la France tout en cherchant constamment à limiter sa domination continentale.
 
-### États-Unis
+## États-Unis
 
 Les États-Unis sont la première économie mondiale et la principale puissance du Pacifique. Ils ne dirigent cependant pas un bloc occidental unifié. Ils doivent négocier avec Paris et Londres.
 
-### Union soviétique
+## Union soviétique
 
 L’URSS est vaste, intacte et fortement armée, mais moins prestigieuse et moins dynamique. Elle contrôle ses frontières de 1940 et quelques États dépendants, sans disposer d’un empire jusqu’au cœur de l’Europe.
 
 La succession de Staline provoque une crise plus grave qu’historiquement. Le régime manque du ciment patriotique de 1945.
 
-### Japon
+## Japon
 
 Le Japon reste enlisé ou sort difficilement de la guerre de Chine. Il peut avoir connu une guerre limitée contre les puissances occidentales, une crise de régime ou un compromis humiliant avec Washington.
 
-### Monde colonial
+## Monde colonial
 
 Les empires européens sont en transformation. Certaines colonies ont obtenu une large autonomie, d’autres sont en guerre. La décolonisation est plus lente, plus négociée dans certains cas, plus violente dans d’autres.
 
-### Idéologies
+## Idéologies
 
 Le monde n’est pas organisé autour d’un affrontement simple entre libéralisme américain et communisme soviétique.
 
@@ -799,7 +799,7 @@ Il oppose et combine :
 
 ---
 
-## Conclusion
+# Conclusion
 
 L’offensive française de septembre 1939 ne permet pas une promenade militaire jusqu’à Berlin. Elle fait quelque chose de plus important : elle retire à Hitler le contrôle du temps.
 

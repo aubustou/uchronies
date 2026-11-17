@@ -16,6 +16,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import unicodedata
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -43,6 +44,30 @@ from atelier.verification import (
 )
 
 SEUIL_DOUBLON = 0.5
+
+# Les noms que porte un scénario du corpus (voir AGENTS.md) : ils ne disent rien
+# du document, c'est le dossier qui le contient qui le nomme.
+NOM_GENERIQUE = re.compile(r"(scenario(-complet|-\d+)?|developpement)", re.IGNORECASE)
+LONGUEUR_NOM = 60
+
+
+def _slug(texte: str) -> str:
+    decompose = unicodedata.normalize("NFD", texte.casefold())
+    ascii_ = "".join(c for c in decompose if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", "-", ascii_).strip("-")[:LONGUEUR_NOM].rstrip("-")
+
+
+def nom_dossier(chemin: Path, sha256: str) -> str:
+    """Nom du dossier de résultats : parlant d'abord, empreinte ensuite.
+
+    L'empreinte garantit la reprise sur cache ; le préfixe sert à s'y retrouver.
+    Un document au nom générique (`scenario.md`) prend celui de son dossier
+    parent, `179 - Varron démontre…` → `179-varron-demontre-…-scenario-<empreinte>`.
+    """
+    nom = _slug(chemin.stem) or "document"
+    if NOM_GENERIQUE.fullmatch(chemin.stem) and _slug(chemin.resolve().parent.name):
+        nom = f"{_slug(chemin.resolve().parent.name)}-{nom}"
+    return f"{nom}-{sha256[:12]}"
 
 
 @dataclass
@@ -382,7 +407,12 @@ class Atelier:
         with Chrono() as total:
             document = charge_document(chemin)
             segments = segmente(document, self.config.taille_segment)
-            dossier = self.config.dossier_travail / f"{chemin.stem}-{document.sha256[:12]}"
+            dossier = self.config.dossier_travail / nom_dossier(chemin, document.sha256)
+            ancien = self.config.dossier_travail / f"{chemin.stem}-{document.sha256[:12]}"
+            if not dossier.exists() and ancien.is_dir():
+                # Un dossier à l'ancien nom garde son cache : on le reprend tel
+                # quel plutôt que de le déplacer sous une passe en cours.
+                dossier = ancien
             mesures = Mesures(segments=len(segments))
             self.journal.ecrit("debut_document", chemin=str(chemin), sha256=document.sha256, segments=len(segments))
             evenements, entites, manques, rejets = [], [], [], []
