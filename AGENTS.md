@@ -173,8 +173,15 @@ have no number. `relations.variantes` is directional: a variant points to its ca
 
 ## Skills du dépôt
 
-Pour créer ou réviser des illustrations, lire le skill correspondant avant de
-générer les images :
+Pour habiller ou remettre à niveau un scénario, ou pour créer ou réviser des
+illustrations, lire le skill correspondant avant d'agir :
+
+- [habillage-uchronies](skills/habillage-uchronies/SKILL.md) : concevoir la
+  fiche, les entités, les relations, les sources et la jaquette autour d'un
+  scénario déjà rédigé, sans toucher au récit ;
+- [revision-editoriale-uchronies](skills/revision-editoriale-uchronies/SKILL.md) :
+  diagnostiquer et réécrire un scénario existant, puis harmoniser son dossier
+  jusqu'au niveau publiable ;
 
 - [couvertures-uchronies](skills/couvertures-uchronies/SKILL.md) : une couverture
   de motif structurant, de cycle ou de miroir ;
