@@ -14,8 +14,8 @@ premisse_complete: >-
 notes_conception: >-
   Une fouille alentour peut faire du site le type éponyme d’un atelier néolithique local.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
@@ -30,3 +30,14 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - france
+  - commune-de-gohory
+  - societe-dunoise
+  - musee-des-beaux-arts-et-dhistoire-naturelle-de-chateaudun
+  - ministere-de-la-culture
+  lieux:
+  - gohory
+  - chateaudun
+  - eure-et-loir
