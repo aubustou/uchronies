@@ -3,9 +3,9 @@ numero: '183'
 slug: jusqua-mon-retour
 titre: Jusqu’à mon retour
 resume: >-
-  Pendant la Passion, un homme condamné par Jésus à marcher jusqu’à son retour
-  cesse de vieillir et ne peut jamais s’établir durablement. Sous des noms donnés
-  par les siècles, il devient l’origine incertaine de la légende du Juif errant.
+  De la Passion à la France de 2026, un homme condamné par Jésus à marcher jusqu’à
+  son retour cesse de vieillir et ne peut jamais s’établir durablement. Sous des
+  noms donnés par les siècles, il devient l’origine incertaine du Juif errant.
 date_divergence: '0033'
 precision_date: annee
 lieux_divergence:
@@ -46,8 +46,8 @@ notes_conception: |-
   Ne pas faire de sa peine une métaphore d’une culpabilité collective juive : la
   condamnation concerne un individu.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: I
@@ -64,3 +64,7 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+apport_original: >-
+  Traiter le Juif errant comme la trace réelle, mais sans cesse déformée, d’une
+  faute individuelle : le récit montre comment une légende chrétienne a pu
+  alimenter l’antijudaïsme sans jamais faire de son personnage l’emblème d’un peuple.
