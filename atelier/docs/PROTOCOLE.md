@@ -112,9 +112,15 @@ dans `references/` déclare le document qu'elle corrige dans un champ
    d'ensemble dépend de la granularité du relecteur et ne sert qu'à comparer
    deux conditions entre elles ; seul le rappel du noyau se lit seul, et seul
    il porte un seuil.
-3. Au plus un événement par phrase, pour qu'un événement extrait ne puisse pas
-   être réclamé par deux attendus. Une date n'est portée que là où le texte
-   l'écrit ; une date relative reste nulle.
+3. Un événement par fait, avec sa propre citation et sa propre date : une
+   phrase qui énonce plusieurs faits en donne plusieurs, comme le demande la
+   consigne du domaine (0.6). Deux citations ne se chevauchent jamais, pour
+   qu'un événement extrait ne puisse pas être réclamé par deux attendus. Une
+   date n'est portée que là où le texte l'écrit ; une date relative reste
+   nulle. Jusqu'au 18 novembre 2026, ce point disait « au plus un événement
+   par phrase », ce qui contredisait la consigne ; 179 suivait déjà la règle
+   actuelle (trois attendus dans la phrase sur Galien), 335 n'a aucune phrase
+   à deux attendus, et la note de 179 garde l'ancienne formulation.
    Le banc apparie un contre un : un événement extrait qui couvre deux
    attendus n'est crédité qu'une fois, et l'autre compte en manque. Il le
    nomme à part, parmi les `evenements_fondus`, pour qu'une fusion ne se
@@ -138,6 +144,21 @@ dans `references/` déclare le document qu'elle corrige dans un champ
 Un relecteur qualifié, sans IA, produit la même extraction pour trois des dix
 scénarios, avec le même format et les mêmes règles. On mesure son temps et on
 juge sa qualité par rapport aux références.
+
+**Scénarios fixés le 17 novembre 2026**, avant toute passe et toute saisie :
+1412, 210 et 705. Règle mécanique : parmi les huit scénarios de la liste qui
+n'ont ni référence relue ni aucune passe de l'atelier, trier par longueur
+moyenne de paragraphe et prendre le premier (1412, 113 caractères), la médiane
+inférieure (210, 276) et le dernier (705, 753). 179 et 335 sont exclus : leurs
+références ont été écrites par le même relecteur, qui en garde la mémoire. La
+fiche de la séance, les gabarits de saisie, le chronomètre (`atelier humain
+chrono`, qui tient `humain.csv`) et la confrontation au banc (`atelier humain
+comparer`) sont dans `seance-humaine/`. La saisie, relevée en entier sans voir
+ni extraction ni brouillon, sert aussi de référence aveugle face aux
+brouillons de ces trois documents, et d'accord entre deux annotateurs (point 5
+ci-dessus). Le temps avec l'atelier ne se mesurera pas sur ces trois
+documents, que le relecteur connaîtra : la règle qui le remplacera reste à
+écrire ici avant cette mesure.
 
 ## Mesures par tâche
 
