@@ -3,10 +3,11 @@
 ## Prologue — La place de la seconde signature
 
 En octobre 1945, au greffe d’une mairie de Lyon, Adrienne Vial tient entre ses
-mains deux actes que le même homme a signés. L’un ouvre une école de garçons
-dans les locaux d’un patronage réquisitionné. L’autre ajourne la convocation
-des électeurs. Le premier a permis à son fils de reprendre la classe. Le
-second lui retire une date qu’elle a recopiée au dos de sa carte d’électrice.
+mains deux actes issus de la même chaîne d’autorité. Un arrêté local ouvre une
+école de garçons dans les locaux d’un patronage réquisitionné. Une décision du
+Gouvernement provisoire ajourne la convocation des électeurs. Le premier a
+permis à son fils de reprendre la classe. La seconde lui retire une date
+qu’elle a recopiée au dos de sa carte d’électrice.
 
 Elle distingue aisément l’original du carbone, l’arrêté de la circulaire, la
 décision dont elle peut délivrer une copie de celle qui attend encore son
@@ -31,14 +32,21 @@ maréchal Pétain. De Gaulle a quitté la France et appelé, de Londres, à
 poursuivre la guerre. Le concours britannique lui donne un lieu d’où parler et
 des moyens d’agir. Son autorité propre reste à établir.
 
-À la fin d’août, le ralliement du Tchad, sous le gouverneur Félix Éboué,
+À la fin d’août, le ralliement du Tchad, sous son gouverneur Félix Éboué,
 entraîne celui de plusieurs territoires de l’Afrique équatoriale française. De
 Gaulle échoue devant Dakar en septembre. Il peut donc compter sur des
 territoires, mais l’obéissance de l’Empire ne lui est nullement acquise.
 Brazzaville lui offre un siège africain et une administration qui sait encore
-émettre des ordres et lever des recettes.
+émettre des ordres et lever des recettes. Éboué ne devient gouverneur général
+de l’Afrique équatoriale française que le 12 novembre.
 
-Dans l’histoire réelle, le manifeste de Brazzaville du 27 octobre 1940 annonce le Conseil de défense de l’Empire et promet de rendre compte de l’action du pouvoir provisoire aux représentants du peuple dès que celui-ci pourra les désigner librement. La déclaration organique du 16 novembre développe la contestation de la légitimité de Vichy. Le retour des anciennes Chambres ne constitue déjà pas une promesse de la France libre réelle. L’écart porte ici sur la condition à laquelle de Gaulle soumet le retour d’une autorité représentative. [Manifeste de Brazzaville et déclaration organique](https://www.charles-de-gaulle.org/wp-content/uploads/2017/10/Le-manifeste-de-Brazzaville-1.pdf)
+Dans l’histoire réelle, le manifeste de Brazzaville du 27 octobre 1940 annonce
+le Conseil de défense de l’Empire et promet de rendre compte de l’action du
+pouvoir provisoire aux représentants que le peuple pourra désigner librement.
+La déclaration organique du 16 novembre conteste la légitimité de Vichy sans
+promettre de rétablir les anciennes Chambres. L’écart porte ici sur la
+condition à laquelle de Gaulle soumet le retour d’une autorité représentative.
+[Manifeste de Brazzaville et déclaration organique](https://www.charles-de-gaulle.org/wp-content/uploads/2017/10/Le-manifeste-de-Brazzaville-1.pdf)
 
 ## La divergence
 
@@ -268,7 +276,8 @@ Alliés que des responsables de l’intérieur le soutiennent. Il doit désormai
 leur faire une place où ils pourront contester, documents à l’appui, la
 manière dont il entend user de ce soutien.
 
-Après l’arrestation de Moulin en juin, Georges Bidault hérite d’une
+Après l’arrestation de Moulin en juin, le Conseil national de la Résistance
+confie au cours de l’été sa présidence à Georges Bidault. Celui-ci hérite d’une
 négociation dont beaucoup de pièces n’ont circulé qu’entre quelques mains. Il
 maintient la demande d’un avis public. Pour plusieurs membres du Conseil
 national de la Résistance, elle complète mal le pouvoir de décider. Pour
@@ -352,7 +361,13 @@ bâtiments ils trouveront debout. Le général arrive à Bayeux le 14 juin. La
 capacité locale à administrer lui donne un argument tangible dans ses rapports
 avec les Alliés.
 
-L’ordonnance du 9 août distingue, comme dans l’histoire réelle, les actes de Vichy frappés de nullité et les dispositions dont il faut organiser le remplacement pour éviter un vide. Dans cette branche, elle réaffirme la forme républicaine et maintient le déclenchement de la consultation sous le régime issu de Brazzaville. La République peut donc être dite rétablie le jour où un Français recouvre un droit civil et demeurer en suspens le jour où il réclame l’usage d’un droit politique. [Ordonnance historique du 9 août 1944](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000320215/)
+L’ordonnance du 9 août distingue, comme dans l’histoire réelle, les actes de
+Vichy frappés de nullité et les dispositions dont il faut organiser le
+remplacement pour éviter un vide. Dans cette branche, elle réaffirme la forme
+républicaine et maintient le déclenchement de la consultation sous le régime
+issu de Brazzaville. La République peut donc être dite rétablie le jour où un
+Français recouvre un droit civil et demeurer en suspens le jour où il réclame
+l’usage d’un droit politique. [Ordonnance historique du 9 août 1944](https://www.culture.gouv.fr/Media/Thematiques/Musees/MNR/Ordonnance-du-9-aout-1944)
 
 # VI. 1944-1945 — La paix sans le constat
 
@@ -384,9 +399,11 @@ tout de même.
 
 ## Les municipales comme épreuve
 
-Au printemps 1945, les élections municipales ont lieu dans les communes où les
-listes sont jugées suffisantes. Les femmes votent et peuvent être élues. Les
-ajournements touchent surtout des communes sinistrées, mais la possibilité de
+Dans l’histoire réelle, les deux tours des élections municipales ont lieu les
+29 avril et 13 mai 1945. Dans cette branche, les communes dont les listes sont
+jugées suffisantes votent à ces dates, tandis que la clause de Brazzaville
+autorise des ajournements locaux, surtout dans les communes sinistrées. Les
+femmes votent et peuvent être élues, mais la possibilité de
 préparer une liste dépend aussi de la qualité des secours reçus et du temps
 dont disposent les agents. Des communes comparables obtiennent des dates
 différentes. Les recours remontent d’abord à l’autorité qui a décidé.
@@ -423,9 +440,15 @@ encore été votée ni même demandée.
 
 # VII. 1945-1946 — Qui doit constater la fin de l’exception ?
 
-## Octobre sans scrutin
+## L’annonce d’octobre
 
-En septembre, le Gouvernement provisoire annonce que la consultation n’aura pas lieu le 21 octobre. Le rapport invoque les listes incomplètes, les sinistrés et les difficultés des transports. Il recommande une révision en décembre. C’est la conséquence visible de la clause de Brazzaville. Le gouvernement qui organise la consultation se reconnaît aussi la compétence de la différer. Dans l’histoire réelle, le référendum et l’élection de la première Constituante ont lieu le 21 octobre 1945. [Référendum et assemblées constituantes dans l’histoire réelle](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-guerre-mondiale/referendum-pour-une-nouvelle-constitution-assemblees-nationales-constituantes)
+Au début d’octobre, le Gouvernement provisoire annonce que la consultation
+n’aura pas lieu le 21 octobre. Le rapport invoque les listes incomplètes, les
+sinistrés et les difficultés des transports. Il recommande une révision en
+décembre. C’est la conséquence visible de la clause de Brazzaville. Le
+gouvernement qui organise la consultation se reconnaît aussi la compétence de
+la différer. Dans l’histoire réelle, le référendum et l’élection de la première
+Constituante ont lieu le 21 octobre 1945. [Référendum et assemblées constituantes dans l’histoire réelle](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-guerre-mondiale/referendum-pour-une-nouvelle-constitution-assemblees-nationales-constituantes)
 
 Adrienne reçoit à la mairie le texte qui retire la date. Le même jour, le
 commissariat confirme la réquisition du patronage où son fils va en classe.
@@ -468,7 +491,8 @@ distributions difficiles et impossible la tenue d’un registre.
 
 ## Le compromis du Luxembourg
 
-En décembre, l’Assemblée consultative rend un avis défavorable à toute
+En décembre, réunie au palais du Luxembourg, l’Assemblée consultative rend un
+avis défavorable à toute
 nouvelle prolongation indéfinie et publie les votes. Cassin prépare un texte
 qui impose un jour de scrutin et confie le jugement des empêchements locaux à
 des commissions présidées par des magistrats. Elles peuvent ordonner un
@@ -481,7 +505,7 @@ du mandat constituant et prévoie la continuité du budget et des nominations
 jusqu’à l’installation d’un cabinet choisi par les élus. La SFIO accepte la
 continuité matérielle sous réserve que les pouvoirs de décision passent à
 l’Assemblée dès sa réunion. Le MRP obtient un référendum sur le texte final.
-Le Parti communiste accepte un mandat limité à sept mois et mise sur le poids
+Le Parti communiste accepte un mandat limité à huit mois et mise sur le poids
 qu’il pourra obtenir dans l’Assemblée.
 
 Une ordonnance de janvier 1946 convoque la consultation pour le 24 mars. Les
@@ -492,7 +516,7 @@ des partis de leur soutien et écarte les magistrats chargés des recours. Sa
 compétence juridique survit jusqu’au scrutin. La possibilité politique d’en
 user s’est beaucoup rétrécie.
 
-# VIII. 1946 — Sept mois pour écrire un régime
+# VIII. 1946 — Huit mois pour écrire un régime
 
 ## Le dimanche de mars
 
@@ -572,13 +596,22 @@ conséquence.
 
 ## Un retour en arrière dans les dossiers
 
-En mai 1945, les manifestations, les meurtres et la répression à Sétif révèlent la limite de ce que le gouvernement appelle le rétablissement de l’ordre. Des manifestants portent des revendications nationales algériennes. Des Européens sont tués et la répression frappe massivement des Algériens. Dans cette branche, comme dans l’histoire réelle, l’administration utilise la force pour conserver sa maîtrise du territoire. Les télégrammes qui proclament les routes rouvertes arrivent avant les pièces susceptibles d’établir les responsabilités. [Repères historiques sur l’Algérie coloniale](https://www.assemblee-nationale.fr/14/rap-info/i1501.asp)
+En mai 1945, les manifestations, les meurtres et la répression à Sétif,
+Guelma et Kherrata révèlent la limite de ce que le gouvernement appelle le
+rétablissement de l’ordre. Des manifestants portent des revendications
+nationales algériennes. Des Européens sont tués et la répression frappe
+massivement des Algériens. Dans cette branche, comme dans l’histoire réelle,
+l’administration utilise la force pour conserver sa maîtrise du territoire.
+Les télégrammes qui proclament les routes rouvertes arrivent avant les pièces
+susceptibles d’établir les responsabilités. [Étude historique des événements de mai 1945](https://www.persee.fr/doc/mat_0769-3206_1995_num_39_1_402764)
 
-Ferhat Abbas demande qu’une enquête publie les lieux de détention, les
-autorités responsables et les noms des personnes dont les familles restent
-sans nouvelles. Les services produisent des comptes rendus qui distinguent le
-rétablissement des circulations des enquêtes judiciaires. Ils appellent «
-retour à la normale » la fin des interruptions dont ils mesurent les effets.
+Arrêté le 8 mai et détenu jusqu’en mars 1946, Ferhat Abbas ne peut porter cette
+demande devant l’Assemblée consultative. Ses proches réclament qu’une enquête
+publie les lieux de détention, les autorités responsables et les noms des
+personnes dont les familles restent sans nouvelles. Les services produisent
+des comptes rendus qui distinguent le rétablissement des circulations des
+enquêtes judiciaires. Ils appellent « retour à la normale » la fin des
+interruptions dont ils mesurent les effets.
 Une famille venue chercher un détenu mesure la situation à la possibilité
 d’obtenir un nom et une adresse.
 
@@ -599,7 +632,9 @@ les catégories électorales. Il demande que la citoyenneté dépende désormais
 l’appartenance à la République et qu’elle puisse s’exercer sans abandon du
 statut personnel.
 
-La loi votée en juillet 1946 donne une portée générale au premier principe. Le
+La loi votée en juillet 1946 dans cette branche donne une portée générale au
+premier principe ; elle reprend avec deux mois de retard la loi historique du
+7 mai. Le
 texte constitutionnel renvoie cependant le détail des collèges et de la
 représentation à des lois ultérieures. Lamine Guèye accepte le vote de la loi
 pour donner aux recours un fondement. Des représentants d’Algérie dénoncent
@@ -620,14 +655,14 @@ particulières.
 
 ## La Constitution mise en usage
 
-Le référendum du 20 octobre 1946 approuve le projet constitutionnel à une
+Le référendum du 13 octobre 1946 approuve le projet constitutionnel à une
 majorité étroite. Les abstentions sont fortes dans une partie des communes où
 l’on a voté pour la première fois au printemps. Les réunions électorales
 attirent moins de monde quand la question porte sur les pouvoirs de la seconde
 chambre que quand elle porte sur la date à laquelle les commissaires devront
 rendre leurs attributions.
 
-La Constitution est promulguée le 29 octobre. Des élections législatives en
+La Constitution est promulguée le 27 octobre. Des élections législatives en
 novembre donnent au Parti communiste et au MRP les groupes les plus nombreux,
 sans majorité pour l’un ou l’autre. La SFIO peut faire ou défaire l’accord
 central. En janvier 1947, Vincent Auriol est élu président par le collège où
@@ -697,10 +732,12 @@ rémunération. Ils la désavouent et sortent du cabinet. Ramadier obtient un
 nouvel appui parlementaire en promettant de défendre le budget poste par
 poste.
 
-Les services chargés de la modernisation préparent les choix d’équipement
-autour du charbon, de l’électricité, des transports et des machines. Jean
-Monnet réunit industriels, ingénieurs et syndicalistes pour savoir ce que la
-France peut effectivement produire ou importer. Les avis divergent dès qu’il
+Les services chargés de la modernisation commencent à appliquer les choix du
+premier plan, adopté en janvier, autour du charbon, de l’électricité, des
+transports et des machines. Les commissions réunies par Jean Monnet ont
+confronté les estimations des industriels, des ingénieurs et des syndicalistes
+sur ce que la France peut effectivement produire ou importer. Les avis
+divergent dès qu’il
 faut répartir les moyens. L’atelier qui fabrique les pièces indispensables à
 une mine peut s’arrêter faute d’hommes, alors que ses effectifs existent dans
 le dossier transmis trois semaines plus tôt.
@@ -790,9 +827,10 @@ et comprend l’avis qui le justifie, rédigé d’après une situation arrêté
 semaines auparavant.
 
 Elle pose à côté de lui le dernier relevé des écoles. On y trouve encore deux
-bâtiments à rendre, quatre chaudières à réparer et des enfants sans place dans
-leur quartier. Le conseil municipal peut voter ces dépenses, les refuser ou
-emprunter. Un service préfectoral peut contester la légalité de l’emprunt. La
+bâtiments à rendre, quatre chaudières à réparer, dont deux en urgence, et des
+enfants sans place dans leur quartier. Le conseil municipal peut voter ces
+dépenses, les refuser ou emprunter. Un service préfectoral peut contester la
+légalité de l’emprunt. La
 date du prochain scrutin demeure imprimée dans le calendrier des affaires
 municipales.
 
@@ -800,7 +838,7 @@ municipales.
 
 ## Institutions et société
 
-La France vit sous la Constitution du 29 octobre 1946. Vincent Auriol préside
+La France vit sous la Constitution du 27 octobre 1946. Vincent Auriol préside
 la République. Le cabinet de Robert Schuman dépend de la chambre élue au suffrage
 direct. Les pouvoirs de réquisition et de dépense extraordinaire subsistent, à
 échéance fixée par la loi et sous le regard du juge. Les ministères gardent
@@ -861,4 +899,5 @@ Adrienne ferme le dossier de l’ajournement et retourne préparer une séance d
 conseil. Il reste deux chaudières à réparer d’urgence. Le maire devra choisir
 la première, inscrire la seconde au budget et expliquer ce choix devant les
 familles. Si celles-ci jugent son travail insuffisant, elles auront la
-possibilité de le renvoyer alors que les deux chaudières sont encore en panne.
+possibilité de le renvoyer. Ce pouvoir désigne un responsable ; il ne fournit
+ni les pièces ni le charbon qui manquent encore aux deux chaudières.
