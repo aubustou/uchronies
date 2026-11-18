@@ -28,4 +28,5 @@ classement:
   periode: Scénarios composites et croisements proposés
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - balladur-devient-le-candidat-de-la-rupture
