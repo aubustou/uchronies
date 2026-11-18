@@ -87,10 +87,14 @@ Ce que cette contre-lecture établit, et ce qu'elle n'établit pas :
   paragraphe (1109) ; et la question de savoir si un titre de partie `#` à
   une seule année date les événements de ses sous-sections (1604).
 - Des violations de règle : dans 1109, des années prises deux paragraphes
-  plus haut ; dans 1519, une date relative (« le lendemain »)
-  complétée en `1794-07-28`, et dans 602 une autre (« Le soir même du
-  verdict ») que le relevé automatique ne voit pas, parce que l'année y est
-  écrite.
+  plus haut ; dans 1519, une date relative (« le lendemain ») complétée en
+  `1794-07-28`.
+- Deux autres dates relatives complétées sont comptées en dates contestées :
+  « Le soir même du verdict » dans 602, que le relevé automatique ne voit pas
+  parce que l'année est écrite dans le paragraphe, et « le soir même » dans
+  1412. Le défaut est le même que celui de 1519 : chaque contre-lecture a
+  choisi son type, et le tableau suit ces choix sans les uniformiser. À la
+  relecture, les trois cas se tranchent de la même façon.
 
 Les listes aveugles et les comparaisons détaillées ne sont pas versées au
 dépôt : elles ancreraient le relecteur une seconde fois.
