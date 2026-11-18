@@ -1,0 +1,7 @@
+schema_version: 1
+slug: republique-dautriche
+nom: République d’Autriche
+type: etat
+qualite: État frontalier de la fédération
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Autriche

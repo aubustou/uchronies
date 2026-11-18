@@ -1,0 +1,6 @@
+schema_version: 1
+slug: espace-schengen
+nom: Espace Schengen
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Espace_Schengen

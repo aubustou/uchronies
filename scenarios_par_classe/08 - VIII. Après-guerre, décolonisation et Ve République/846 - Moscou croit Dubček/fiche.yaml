@@ -13,8 +13,8 @@ premisse_complete: >-
 notes_conception: >-
   Permettre à la fédéralisation tchécoslovaque et au socialisme réformateur de devenir durables.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VIII
@@ -29,3 +29,54 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - acierie-de-kosice
+  - armee-tchecoslovaque
+  - assemblee-federale-tchecoslovaque
+  - assemblee-nationale
+  - banque-centrale-federale-tchecoslovaque
+  - cfdt
+  - chambre-des-nations-tchecoslovaque
+  - chambre-du-peuple-tchecoslovaque
+  - communaute-economique-europeenne
+  - conseil-dassistance-economique-mutuelle
+  - cour-constitutionnelle-tchecoslovaque
+  - federation-tcheque-et-slovaque-846
+  - france
+  - front-national-tchecoslovaque
+  - otan
+  - pacte-de-varsovie
+  - parti-communiste-de-lunion-sovietique
+  - parti-communiste-francais
+  - parti-communiste-tchecoslovaque
+  - pologne
+  - quai-dorsay
+  - radio-tchecoslovaque
+  - republique-dautriche
+  - republique-democratique-allemande
+  - republique-socialiste-slovaque
+  - republique-socialiste-tcheque
+  - skoda-auto
+  - solidarnosc
+  - surete-detat-tchecoslovaque
+  - tchecoslovaquie
+  - union-europeenne
+  - union-sovietique
+  lieux:
+  - balkans
+  - berlin
+  - bratislava
+  - bruxelles
+  - cierna-nad-tisou
+  - espace-schengen
+  - helsinki
+  - komarno
+  - kosice
+  - kremlin-de-moscou
+  - mlada-boleslav
+  - moscou
+  - paris
+  - prague
+  - tchernobyl
+  - vienne

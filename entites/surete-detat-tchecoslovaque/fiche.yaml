@@ -1,0 +1,10 @@
+schema_version: 1
+slug: surete-detat-tchecoslovaque
+nom: Sûreté d’État tchécoslovaque
+type: institution
+alias:
+- Sûreté d’État
+- StB
+qualite: Police politique de la Tchécoslovaquie socialiste
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Státní_bezpečnost

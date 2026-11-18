@@ -1,0 +1,8 @@
+schema_version: 1
+slug: quai-dorsay
+nom: Ministère français des Affaires étrangères
+type: institution
+alias:
+- Quai d’Orsay
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ministère_de_l%27Europe_et_des_Affaires_étrangères

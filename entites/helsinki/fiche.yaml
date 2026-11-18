@@ -1,0 +1,7 @@
+schema_version: 1
+slug: helsinki
+nom: Helsinki
+type: lieu
+qualite: Ville de signature de l’Acte final de 1975
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Helsinki

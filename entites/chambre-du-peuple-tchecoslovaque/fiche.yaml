@@ -1,0 +1,7 @@
+schema_version: 1
+slug: chambre-du-peuple-tchecoslovaque
+nom: Chambre du peuple tchécoslovaque
+type: institution
+alias:
+- Chambre du peuple
+qualite: Chambre fédérale dont les sièges suivent la population

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: pologne
+nom: Pologne
+type: etat
+alias:
+- République populaire de Pologne
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pologne

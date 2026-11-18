@@ -1,0 +1,9 @@
+schema_version: 1
+slug: kremlin-de-moscou
+nom: Kremlin de Moscou
+type: lieu
+alias:
+- Kremlin
+qualite: Siège de la direction soviétique et lieu de la divergence
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Kremlin_de_Moscou

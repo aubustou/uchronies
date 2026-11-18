@@ -1,0 +1,7 @@
+schema_version: 1
+slug: komarno
+nom: Komárno
+type: lieu
+qualite: Chef-lieu du district où enseigne Ilona Varga
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Komárno
