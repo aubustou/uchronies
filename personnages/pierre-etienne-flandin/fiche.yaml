@@ -1,0 +1,12 @@
+schema_version: 1
+slug: pierre-etienne-flandin
+nom: Pierre-Étienne Flandin
+fictif: false
+nom_de_tri: Flandin, Pierre-Étienne
+qualite: Homme d’État français, ministre des Affaires étrangères en 1936
+naissance: '1889-04-12'
+mort: '1958-06-13'
+alias:
+- Flandin
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre-Étienne_Flandin

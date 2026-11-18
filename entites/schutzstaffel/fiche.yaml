@@ -1,0 +1,9 @@
+schema_version: 1
+slug: schutzstaffel
+nom: Schutzstaffel
+type: organisation
+alias:
+- SS
+qualite: Organisation répressive du régime nazi.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Schutzstaffel

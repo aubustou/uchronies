@@ -1,0 +1,7 @@
+schema_version: 1
+slug: locarno
+nom: Locarno
+type: lieu
+qualite: Ville suisse associée aux accords de sécurité de 1925.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Locarno

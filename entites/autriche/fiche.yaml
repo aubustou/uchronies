@@ -1,0 +1,9 @@
+schema_version: 1
+slug: autriche
+nom: Autriche
+type: etat
+alias:
+- République d’Autriche
+qualite: État dont l’indépendance est menacée par le régime nazi.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Autriche

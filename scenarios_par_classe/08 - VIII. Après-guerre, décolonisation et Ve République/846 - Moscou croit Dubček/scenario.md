@@ -40,8 +40,9 @@ aspirations slovaques. Pour quantité de militants, les réhabilitations doivent
 parti une légitimité que les procès politiques compromettent depuis des années. D’autres
 attendent surtout le droit de se réunir et de choisir qui les représente.
 
-La censure préalable est abolie en juin. Le manifeste des *Deux mille mots*, publié le
-27 juin, invite les citoyens à prendre l’initiative dans la conduite des réformes. À
+La censure préalable s’assouplit de fait dès mars et perd sa base légale avec la loi du
+26 juin. Le manifeste des *Deux mille mots*, publié le 27 juin, invite les citoyens à
+prendre l’initiative dans la conduite des réformes. À
 Moscou, on lit la mobilisation comme une perte possible de maîtrise du parti au pouvoir.
 Le problème est aussi militaire. Un changement d’alliance de la Tchécoslovaquie
 ouvrirait une brèche sur le flanc occidental du pacte de Varsovie. Le gouvernement de
@@ -54,9 +55,19 @@ socialistes. Elle laisse intact le désaccord sur les obligations concrètes de 
 Des conservateurs tchécoslovaques font parvenir aux Soviétiques un appel à l’aide. Leur
 capacité à faire accepter un gouvernement de remplacement reste une autre question.
 
-Le 13 août, Brejnev appelle Dubček et l’accuse de retarder les mesures réclamées. La [transcription de leur conversation](https://nsarchive2.gwu.edu/nsa/publications/DOC_readers/psread/doc81.htm) montre un interlocuteur soviétique convaincu que les assurances orales ne se traduisent pas en actes. Dans l’histoire établie, la direction soviétique donne le feu vert à l’intervention le 17 août. Des troupes franchissent les frontières dans la nuit du 20 au 21. Le présidium du parti tchécoslovaque condamne l’entrée des forces du pacte. [Documents diplomatiques et déclaration du présidium](https://nsarchive.gwu.edu/prague-spring-68).
+Le 13 août, Brejnev appelle Dubček et l’accuse de retarder les mesures réclamées. La
+[transcription de leur conversation](https://nsarchive2.gwu.edu/nsa/publications/DOC_readers/psread/doc81.htm)
+montre un interlocuteur soviétique convaincu que les assurances orales ne se traduisent
+pas en actes. Dans l’histoire établie, la direction soviétique donne le feu vert à
+l’intervention le 17 août. Des troupes franchissent les frontières dans la nuit du 20
+au 21. Le présidium du parti tchécoslovaque condamne l’entrée des forces du pacte.
+[Documents diplomatiques et déclaration du présidium](https://nsarchive.gwu.edu/prague-spring-68).
 
-La fédération a, elle aussi, une histoire réelle. Sa préparation possède une base légale dès le 24 juin 1968. La loi constitutionnelle du 27 octobre entre en vigueur le 1er janvier 1969, malgré l’occupation. La normalisation conserve ensuite les deux républiques fédérées et réduit la portée pratique de leur autonomie. [Dossier législatif de l’Assemblée nationale](https://www.psp.cz/eknih/1964ns/federace.htm).
+La fédération a, elle aussi, une histoire réelle. Sa préparation possède une base légale
+dès le 24 juin 1968. La loi constitutionnelle du 27 octobre entre en vigueur le 1er
+janvier 1969, malgré l’occupation. La normalisation conserve ensuite les deux républiques
+fédérées et réduit la portée pratique de leur autonomie. [Index des travaux du Parlement
+tchécoslovaque sur la fédération](https://www.psp.cz/eknih/1964ns/federace.htm).
 
 ## La divergence
 
@@ -101,7 +112,7 @@ trajectoires postérieurs à la décision sont ceux du récit.
 
 ## Les engagements du mois d’août
 
-Le 22 août, le gouvernement publie une note de quatre paragraphes. L’adhésion au pacte,
+Le 22 août, le gouvernement publie une note en trois points. L’adhésion au pacte,
 les obligations commerciales envers l’Union soviétique et la poursuite du programme de
 réformes y figurent dans cet ordre. Le relevé bilatéral reste confidentiel. Le ministre
 de la Défense tient une réunion mensuelle avec l’attaché militaire soviétique. Les
@@ -124,12 +135,13 @@ rédacteurs en chef. Les dirigeants régionaux tiennent aux deux décisions. Ils
 pouvoir se plaindre des journaux de leur district et cherchent déjà à s’en servir contre
 les ministères.
 
-### La bande de onze minutes
+### Onze minutes sur une bande
 
 En novembre, Věra enregistre la plainte d’un machiniste qui donne le montant dérisoire
 de l’indemnité versée à un collègue destitué sous Novotný. Son chef coupe la fin, parce
 que l’homme nomme le voisin qui a témoigné dans l’affaire. L’auditeur entend le récit du
 licenciement et le montant de la réparation. Il ignore le nom du voisin.
+La prise brute dure onze minutes ; la copie de diffusion en conserve huit.
 
 La semaine suivante, la fille du témoin vient au studio. Elle apporte une lettre et une
 quittance montrant que son père, lui aussi, se retrouve sans emploi au lendemain du
@@ -548,8 +560,9 @@ hérite d’un sol pollué dont elle ignorait le prix.
 complexe. L’argent public entre à condition que les unités publient leurs comptes et que
 le conseil des salariés dispose de sièges au conseil de surveillance. Il ne peut
 empêcher toutes les fermetures. Il obtient un calendrier et des moyens de vérifier
-l’usage des crédits de reconversion. Ján prend sa retraite au moment où l’usine change
-de statut. Son successeur lui demande la série des paies remontant à 1978. La banque
+l’usage des crédits de reconversion. Ján prend sa retraite de l’usine au moment où elle
+change de statut. Son successeur à la trésorerie du conseil lui demande les registres de
+paie qu’il avait conservés depuis 1978. La banque
 veut estimer les engagements de retraite qu’aucun compte de résultat ne fait apparaître.
 
 En 1995, la majorité fédérale inscrit dans le droit des sociétés deux sièges pour des
@@ -608,10 +621,11 @@ les suppressions de postes annoncées dans l’autre.
 
 La fédération entre dans l’Alliance en 1999. L’adhésion permet des commandes et des
 exercices communs. Elle expose aussitôt le pays aux désaccords sur les opérations de
-l’Alliance dans les Balkans. Le vote du pacte de Varsovie n’a jamais offert aux élus une
-audience comparable à celle où ils réclament au gouvernement l’étendue de ses
-autorisations. Pour les riverains des bases, la liberté de discuter de l’opération se
-mesure aussi à la publication des dépenses et aux réponses sur le bruit des vols.
+l’Alliance dans les Balkans. Sous le pacte de Varsovie, les décisions d’alliance n’ont
+jamais offert aux élus une audience comparable à celle où ils réclament au gouvernement
+l’étendue de ses autorisations. Pour les riverains des bases, la liberté de discuter de
+l’opération se mesure aussi à la publication des dépenses et aux réponses sur le bruit
+des vols.
 
 ## L’automobile change les bassins d’emploi
 
@@ -704,13 +718,13 @@ et les ouvriers qui veulent aller travailler à l’Ouest ne reçoivent pas les 
 le premier jour. Jana voit revenir cette asymétrie dans chaque réunion de préparation du
 référendum.
 
-En juin 2003, la majorité du oui est acquise séparément dans les deux républiques. Elle
-est plus faible dans les anciens bassins de commandes militaires et dans les communes où
-les électeurs craignent la fermeture de petites exploitations. Les deux gouvernements
-publient ensemble les résultats, puis font des promesses différentes sur le financement
-des mises aux normes. Le premier budget de l’adhésion emploie encore la formule de
-transfert dont Dubček ne parvient pas à obtenir la reconduction en 1983, profondément
-révisée depuis.
+En mai 2003 en Slovaquie, puis en juin dans la république tchèque, la majorité du oui est
+acquise séparément. Elle est plus faible dans les anciens bassins de commandes militaires
+et dans les communes où les électeurs craignent la fermeture de petites exploitations.
+Les deux gouvernements publient ensemble les résultats, puis font des promesses
+différentes sur le financement des mises aux normes. Le premier budget de l’adhésion
+reprend, profondément révisée, la
+formule triennale de péréquation conçue après la crise budgétaire de 1983.
 
 # XII. 2004 — Le dernier tampon
 
@@ -789,8 +803,9 @@ France comme à Prague, aucune des querelles sur qui supporte une fermeture.
 
 Věra se rend au studio le jour de l’adhésion pour écouter un montage sur les accords
 avec la France. Elle reconnaît la voix de Jana dans un ancien débat avec des
-syndicalistes français. La question porte sur l’arrêt de travail et la réponse sur un
-poste dangereux. Le montage conserve la question entière. Dans l’extrait suivant, une
+syndicalistes français. La question porte sur le droit de grève et la réponse sur
+l’interruption d’un poste dangereux. Le montage conserve la question entière. Dans
+l’extrait suivant, une
 députée française parle du droit des entreprises à circuler. L’archiviste demande à Věra
 si la différence de niveau entre les deux enregistrements est gênante. Věra lui montre
 jusqu’où elle peut remonter le son sans faire disparaître le souffle.
@@ -805,8 +820,8 @@ donneurs d’ordre déplacer des commandes.
 
 Dans le souvenir français, la survie du Printemps donne parfois aux conseils
 d’entreprise le beau rôle d’une opposition permanente. Au cours des débats sur la
-semaine de trente-cinq heures, des militants citent le vote sur les horaires du
-laminoir. Une note du patronat reprend le même exemple et relève qu’en contrepartie les
+semaine de trente-cinq heures, des militants citent le vote sur les arrêts de maintenance
+du laminoir. Une note du patronat reprend le même exemple et relève qu’en contrepartie les
 salariés supportent une partie du coût des arrêts. À Košice, une réduction des heures
 supplémentaires retire du salaire avant même que quelqu’un parle de libérer du temps.
 Les fiches de paie conservées par Ján montrent des conseils qui votent des réductions de

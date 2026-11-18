@@ -1,0 +1,12 @@
+schema_version: 1
+slug: charles-peguy
+nom: Charles Péguy
+fictif: false
+nom_de_tri: Péguy, Charles
+qualite: Écrivain, fondateur des Cahiers de la Quinzaine et lieutenant de réserve
+naissance: '1873-01-07'
+mort: '1914-09-05'
+alias:
+- Péguy
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_Péguy

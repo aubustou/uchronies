@@ -1,5 +1,7 @@
 schema_version: 1
 slug: italie
 nom: Italie
-type: lieu
-qualite: Péninsule méditerranéenne
+type: etat
+qualite: État italien
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Italie

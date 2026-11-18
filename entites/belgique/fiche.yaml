@@ -1,4 +1,6 @@
 schema_version: 1
 slug: belgique
 nom: Belgique
-type: lieu
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Belgique

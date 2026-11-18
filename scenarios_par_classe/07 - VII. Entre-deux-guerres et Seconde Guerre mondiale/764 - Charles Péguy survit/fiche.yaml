@@ -2,70 +2,23 @@ schema_version: 2
 numero: '764'
 slug: charles-peguy-survit
 titre: Charles Péguy survit
-resume: >-
-  Épargné à Villeroy en septembre 1914, Charles Péguy revient de la Grande Guerre
-  avec une autorité publique incomparable. En 1936, sa voix rend politiquement
-  possible une réaction française limitée à la remilitarisation de la Rhénanie,
-  et transforme la crise de Munich avant qu'elle ne devienne une capitulation.
+resume: 'Le 5 septembre 1914, Péguy survit à Villeroy. Sa campagne rend possible une intervention
+  française limitée en Rhénanie en 1936. Le recul allemand contribue au report de l’Anschluss et
+  au refus français de Munich : en novembre 1938, Prague conserve ses frontières, mais Hitler reste
+  au pouvoir.'
 date_divergence: '1914-09-05'
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  Le 5 septembre 1914, à Villeroy, Charles Péguy n'est pas tué à la tête de sa compagnie. La balle qui devait l'abattre le manque de quelques centimètres.
+  Le 5 septembre 1914, devant Villeroy, une balle manque Charles Péguy. Survivant de la guerre, il reprend les Cahiers de la Quinzaine au printemps 1919. Sa revue fragile et ses réseaux de lecteurs lui permettent de contester l’instrumentalisation des morts sans devenir chef de parti. Ses erreurs sur la Ruhr, ses querelles avec les vétérans et les résistances de Charlotte empêchent sa transformation en oracle.
 
-  Il survit à la bataille de la Marne, puis à la guerre.
+  En mars 1936, son appel à faire respecter les traités fournit un langage commun à des socialistes, des catholiques républicains et des anciens combattants divisés. Sarraut, soutenu notamment par Blum, assume une mobilisation partielle. Le 13 mars, des détachements français pénètrent de quelques kilomètres dans la zone démilitarisée par le secteur de la Lauter. Hitler ordonne le retrait allemand ; la France retire ensuite ses propres forces. La vérification demeure précaire, le réarmement continue et les familles paient le coût des rappels.
 
-  En 1918, Péguy revient avec une autorité qu'aucun intellectuel français ne possède. Il était déjà socialiste, dreyfusard, catholique, patriote, ennemi des appareils politiques et écrivain reconnu. Il est désormais aussi ancien combattant, officier de la Marne et survivant d'une génération dont tant d'autres sont morts.
+  Ce précédent renforce la crédibilité des alliances françaises. Les calculs britanniques et italiens contribuent au report de l’entrée allemande en Autriche en mars 1938. En septembre, Daladier refuse une conférence imposant l’abandon des défenses tchécoslovaques sans participation de Prague. La France ne signe pas à Munich. Face aux préparatifs adverses et aux réticences de son commandement, Hitler suspend ses échéances militaires en octobre ; aucun putsch ne réussit.
 
-  Il reprend les *Cahiers de la Quinzaine*.
-
-  Pendant l'entre-deux-guerres, Péguy devient une présence politique sans appartenir réellement à aucun parti. Il attaque les profiteurs de guerre, les anciens combattants transformés en clientèle électorale, les pacifistes qui réduisent la Grande Guerre à une absurdité, les nationalistes qui invoquent les morts sans avoir partagé leur sort, et les gouvernements qui prétendent préserver la paix en abandonnant progressivement les moyens de la défendre.
-
-  Sa réputation rend sa récupération presque impossible. La droite ne peut oublier Dreyfus. La gauche ne peut oublier Jeanne d'Arc. Les catholiques ne peuvent complètement le discipliner. Les nationalistes doivent supporter qu'il leur rappelle que la France n'est pas une abstraction mais une République.
-
-  Dans les années 1930, son obsession devient l'Allemagne.
-
-  Péguy n'aime ni Hitler ni ce que la France fait pour prétendre ne pas le voir. Il considère le traité de Versailles moins comme un règlement définitif que comme une promesse française : si l'Allemagne recommence, la France devra agir avant que recommence la guerre.
-
-  Lorsque Hitler remilitarise la Rhénanie en mars 1936, le gouvernement français cherche les moyens de ne rien faire.
-
-  Péguy, lui, prononce le mot que tout le monde évite :
-
-  **casus belli.**
-
-  Il rappelle que des centaines de milliers de Français sont morts pour que l'Allemagne ne puisse plus masser librement ses forces aux frontières françaises. Si Paris accepte sans réaction la violation d'une clause fondamentale des traités, affirme-t-il, alors les morts de 1914-1918 auront seulement acheté vingt années de délai.
-
-  Son intervention ne transforme pas Péguy en chef du gouvernement. Elle modifie quelque chose de plus important : le prix politique de l'inaction.
-
-  Une partie des anciens combattants le suit. Des catholiques républicains le suivent. Une fraction de la gauche, qui aurait difficilement accepté le même discours venant de la droite nationaliste, le suit également. Des militaires et des diplomates jusque-là isolés peuvent désormais défendre publiquement une réaction.
-
-  Le gouvernement français mobilise.
-
-  Il ne s'agit pas nécessairement d'envahir l'Allemagne. Quelques unités françaises franchissent la limite de la zone démilitarisée tandis que Paris exige le retrait des troupes allemandes.
-
-  Hitler doit choisir entre la guerre en 1936 et le recul.
-
-  L'armée allemande n'est pas prête à soutenir son pari.
-
-  Il recule.
-
-  La remilitarisation de la Rhénanie devient la première grande humiliation politique du régime nazi.
-
-  Deux ans plus tard, lorsque Hitler menace la Tchécoslovaquie, la situation n'est plus celle de notre histoire. Le précédent de 1936 existe. Les généraux allemands savent que la France peut agir. Les Tchèques savent que leurs alliances ont un sens. Les Britanniques savent qu'une crise continentale ne peut plus être résolue simplement en persuadant Paris de céder.
-
-  Et surtout Charles Péguy est toujours vivant.
-
-  Lorsque certains proposent encore une conférence destinée à livrer les Sudètes pour préserver la paix, il reprend le même argument :
-
-  **une paix qui consiste à abandonner aujourd'hui ce qu'il faudra défendre demain n'est pas une paix.**
-
-  La France ne signe pas à Munich.
-
-  Le paradoxe de cette autre histoire est alors complet.
-
-  Charles Péguy, mort dans notre monde au commencement de la Première Guerre mondiale, devient dans celui-ci l'une des raisons pour lesquelles la seconde ne commence pas de la même manière.
+  Au 11 novembre 1938, l’Autriche conserve une indépendance précaire et la Tchécoslovaquie ses frontières. Le régime nazi reste en place, poursuit les persécutions et prépare sa revanche. Les réfugiés rencontrent encore les frontières fermées ; l’empire français et les inégalités politiques demeurent. Péguy a rendu certaines décisions possibles sans remplacer les institutions ni garantir la paix.
 notes_conception: |-
   ## 1. Point de divergence minimal
 
@@ -429,8 +382,8 @@ notes_conception: |-
 
   **un ancien de 1914 capable d'expliquer que le souvenir de la guerre n'impose pas seulement la peur de la guerre, mais aussi le devoir d'empêcher la prochaine.**
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
@@ -440,11 +393,111 @@ classement:
   dominantes:
   - politique
   - militaire
+  - sociale
   - culturelle
-  - institutionnelle
   tonalites:
   - ambigue
-  - tragique
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - france
+  - troisieme-republique
+  - allemagne
+  - royaume-uni
+  - italie
+  - autriche
+  - tchecoslovaquie
+  - pologne
+  - hongrie
+  - belgique
+  - espagne
+  - ethiopie
+  - union-sovietique
+  - cahiers-de-la-quinzaine
+  - ecole-normale-superieure
+  - 276e-regiment-dinfanterie
+  - armee-francaise
+  - front-populaire
+  - union-federale-des-associations-francaises-danciens-combattants
+  - union-nationale-des-combattants
+  - societe-des-nations
+  - action-francaise
+  - sfio
+  - chambre-des-deputes
+  - wehrmacht
+  - schutzstaffel
+  - parti-national-socialiste-des-travailleurs-allemands
+  lieux:
+  - villeroy-seine-et-marne
+  - orleans
+  - paris
+  - londres
+  - berlin
+  - prague
+  - munich
+  - rhenanie
+  - ruhr
+  - alsace-lorraine
+  - alsace
+  - sudetes
+  - lauter-riviere-franco-allemande
+  - rhin
+  - europe
+  - afrique
+  - locarno
+  - versailles
+  personnages:
+  - charles-peguy
+  - charlotte-peguy
+  - albert-sarraut
+  - pierre-etienne-flandin
+  - anthony-eden
+  - neville-chamberlain
+  - kurt-schuschnigg
+  - georges-bonnet
+  - hans-oster
+  - erwin-von-witzleben
+  - konrad-henlein
+  - joseph-goebbels
+  - leon-blum
+  - maurice-gamelin
+  - adolf-hitler
+  - edouard-daladier
+  - edvard-benes
+  - ludwig-beck
+  - benito-mussolini
+  - raymond-poincare
+  - aristide-briand
+  - gustav-stresemann
+  - alfred-dreyfus
+  - joseph-staline
+  personnages_libres:
+  - Capitaine Guérin
+lieux_divergence:
+- nom: Champs du combat de Villeroy, près du mémorial Charles Péguy
+  latitude: 48.9819
+  longitude: 2.7964
+editorial:
+  question_centrale: Une voix indépendante peut-elle rendre la dissuasion crédible sans gouverner
+    ni promettre une guerre sans morts ?
+  singularite: 'Péguy vivant échappe à son emploi comme monument : les Cahiers et leurs lecteurs
+    rendent la fermeté soutenable, tandis que les gouvernants restent responsables de ses moyens
+    et de ses coûts.'
+  conflit_structurant: La mémoire combattante oppose le refus de revivre la guerre au devoir d’empêcher
+    un adversaire de choisir la prochaine.
+  motifs:
+  - homme-providentiel
+  - litterature-autrement
+jaquette:
+  outil: image_gen
+  prompt: >-
+    Peinture éditoriale réaliste, portrait 1024 × 1536. Paris, mars 1936 :
+    Charles Péguy survivant, 63 ans, moustache presque blanche, manteau sombre,
+    tient des épreuves sans inscriptions lisibles dans un bureau de revue.
+    Sur le bureau, liasses, encrier et photographie ancienne de camarades de 1914.
+    Dans la profondeur de la vitre, des réservistes français en capotes et casques
+    Adrian, dans une rue humide. Regard inquiet, lumière froide et lampe ambrée,
+    palette gris bleu et brun du papier. Tension entre parole imprimée et coût
+    humain de la mobilisation. Aucun titre, texte, logo, signature ni filigrane.

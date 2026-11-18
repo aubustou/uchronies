@@ -1,0 +1,6 @@
+schema_version: 1
+slug: alsace-lorraine
+nom: Alsace-Lorraine
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alsace-Lorraine

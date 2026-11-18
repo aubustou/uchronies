@@ -1,0 +1,12 @@
+schema_version: 1
+slug: anthony-eden
+nom: Anthony Eden
+fictif: false
+nom_de_tri: Eden, Anthony
+qualite: Homme d’État britannique, ministre des Affaires étrangères
+naissance: '1897-06-12'
+mort: '1977-01-14'
+alias:
+- Eden
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Anthony_Eden

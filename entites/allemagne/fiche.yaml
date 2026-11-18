@@ -1,4 +1,7 @@
 schema_version: 1
 slug: allemagne
 nom: Allemagne
-type: lieu
+type: etat
+qualite: État allemand, notamment sous le régime nazi.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Allemagne

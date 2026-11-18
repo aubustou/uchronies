@@ -1,0 +1,12 @@
+schema_version: 1
+slug: albert-sarraut
+nom: Albert Sarraut
+fictif: false
+nom_de_tri: Sarraut, Albert
+qualite: Homme d’État radical français, président du Conseil en 1936
+naissance: '1872-07-28'
+mort: '1962-11-26'
+alias:
+- Sarraut
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Albert_Sarraut

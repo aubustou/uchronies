@@ -2,3 +2,6 @@ schema_version: 1
 slug: rhenanie
 nom: Rhénanie
 type: lieu
+qualite: Région allemande soumise à la démilitarisation par Versailles et Locarno.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Rhénanie

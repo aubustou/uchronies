@@ -1,0 +1,12 @@
+schema_version: 1
+slug: joseph-goebbels
+nom: Joseph Goebbels
+fictif: false
+nom_de_tri: Goebbels, Joseph
+qualite: Ministre de la Propagande du régime nazi
+naissance: '1897-10-29'
+mort: '1945-05-01'
+alias:
+- Goebbels
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Joseph_Goebbels

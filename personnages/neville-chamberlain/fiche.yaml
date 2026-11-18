@@ -1,0 +1,12 @@
+schema_version: 1
+slug: neville-chamberlain
+nom: Neville Chamberlain
+fictif: false
+nom_de_tri: Chamberlain, Neville
+qualite: Premier ministre britannique de 1937 à 1940
+naissance: '1869-03-18'
+mort: '1940-11-09'
+alias:
+- Chamberlain
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Neville_Chamberlain
