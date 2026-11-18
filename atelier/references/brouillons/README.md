@@ -6,7 +6,10 @@ Ils ne sont **pas** des références. Ils ont été écrits le 9 novembre 2026 p
 Claude, sur le texte seul, sans voir aucune extraction de l'atelier, selon les
 règles de `../179-varron.reference.json` et au format de
 `../335-henri-iv.reference.json` : noyau seul (`exhaustive: false`), au plus un
-événement par phrase, date seulement là où le texte l'écrit.
+événement par phrase, date seulement là où le texte l'écrit. La règle des
+références est depuis le 18 novembre 2026 un événement par fait, citations
+disjointes (point 3 de `PROTOCOLE.md`) : un brouillon qui ne garde qu'un fait
+d'une phrase qui en énonce plusieurs peut donc manquer un attendu.
 
 `atelier banc --references references` ne les lit pas : il ne cherche que dans
 le dossier qu'on lui donne, pas dans ses sous-dossiers. Le test
@@ -57,7 +60,7 @@ document.
 
 | Brouillon | Noyau aveugle | Brouillon | Communs | Règle | Manques | Catégorie | Date | Hors noyau |
 |---|---|---|---|---|---|---|---|---|
-| `210-poitiers` | 42 | 49 | 38 | 1 | 3 | 1 | 0 | 3 |
+| `210-poitiers` | 42 | 49 | 38 | 0 | 3 | 1 | 0 | 3 |
 | `602-humanite-unie` | 128 | 65 | 58 | 0 | 12 | 4 | 4 | 3 |
 | `705-armistice` | 50 | 45 | 37 | 0 | 9 | 7 | 0 | 3 |
 | `1109-onze-septembre` | 39 | 40 | 35 | 2 | 4 | 3 | 0 | 2 |
@@ -83,16 +86,24 @@ Ce que cette contre-lecture établit, et ce qu'elle n'établit pas :
   précédent, dont certaines ne trouvent même pas leur année dans ce
   paragraphe (1109) ; et la question de savoir si un titre de partie `#` à
   une seule année date les événements de ses sous-sections (1604).
-- Des violations de règle : deux attendus dans une même phrase coupée par un
-  point-virgule dans 210 (« Le roi meurt… ; son fils ne survit pas… »), alors
-  que son `a_relire` parle de deux phrases ; dans 1109, des années prises deux
-  paragraphes plus haut ; dans 1519, une date relative (« le lendemain »)
+- Des violations de règle : dans 1109, des années prises deux paragraphes
+  plus haut ; dans 1519, une date relative (« le lendemain »)
   complétée en `1794-07-28`, et dans 602 une autre (« Le soir même du
   verdict ») que le relevé automatique ne voit pas, parce que l'année y est
   écrite.
 
 Les listes aveugles et les comparaisons détaillées ne sont pas versées au
 dépôt : elles ancreraient le relecteur une seconde fois.
+
+**Correction du 18 novembre 2026.** La contre-lecture appliquait la règle
+« au plus un événement par phrase » et comptait comme violation, dans 210,
+deux attendus tirés d'une même phrase (« Le roi meurt… ; son fils ne survit
+pas… »). Cette règle contredisait le domaine 0.6, la fiche de la séance
+humaine et la pratique de 179 lui-même, dont la référence relève trois
+événements dans la phrase sur Galien. Le point 3 du protocole dit désormais
+un événement par fait, citations disjointes : le constat de 210 est réécrit,
+celui sur Étienne Marcel aussi, et 210 ne compte plus de violation. Les
+autres constats ne dépendaient pas de cette règle.
 
 ## Ce qu'il faut relire, pour chaque brouillon
 

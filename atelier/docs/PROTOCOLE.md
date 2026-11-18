@@ -112,9 +112,15 @@ dans `references/` déclare le document qu'elle corrige dans un champ
    d'ensemble dépend de la granularité du relecteur et ne sert qu'à comparer
    deux conditions entre elles ; seul le rappel du noyau se lit seul, et seul
    il porte un seuil.
-3. Au plus un événement par phrase, pour qu'un événement extrait ne puisse pas
-   être réclamé par deux attendus. Une date n'est portée que là où le texte
-   l'écrit ; une date relative reste nulle.
+3. Un événement par fait, avec sa propre citation et sa propre date : une
+   phrase qui énonce plusieurs faits en donne plusieurs, comme le demande la
+   consigne du domaine (0.6). Deux citations ne se chevauchent jamais, pour
+   qu'un événement extrait ne puisse pas être réclamé par deux attendus. Une
+   date n'est portée que là où le texte l'écrit ; une date relative reste
+   nulle. Jusqu'au 18 novembre 2026, ce point disait « au plus un événement
+   par phrase », ce qui contredisait la consigne ; 179 suivait déjà la règle
+   actuelle (trois attendus dans la phrase sur Galien), 335 n'a aucune phrase
+   à deux attendus, et la note de 179 garde l'ancienne formulation.
    Le banc apparie un contre un : un événement extrait qui couvre deux
    attendus n'est crédité qu'une fois, et l'autre compte en manque. Il le
    nomme à part, parmi les `evenements_fondus`, pour qu'une fusion ne se

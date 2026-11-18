@@ -1873,7 +1873,10 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    17 novembre 2026, chacun a été contre-lu par une autre instance de Claude
    qui avait d'abord écrit son propre noyau sans l'ouvrir : 104 écarts
    maintenus après relecture du passage, dont 51 jalons possiblement oubliés,
-   sont ajoutés à leurs `a_relire`. Les deux noyaux ne partagent que 22 à
+   sont ajoutés à leurs `a_relire`. L'un d'eux, dans 210, appliquait la règle
+   « au plus un événement par phrase », remplacée le 18 novembre 2026 par un
+   événement par fait (point 3 de `PROTOCOLE.md`) : il est réécrit, et il
+   reste 103 écarts. Les deux noyaux ne partagent que 22 à
    58 attendus selon le document, et sur 602 la contre-lecture en relève 128
    contre 65 : la frontière du noyau reste à tracer par le relecteur, et
    cette contre-lecture, faite par le même modèle, ne vaut pas accord entre
