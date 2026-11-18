@@ -402,7 +402,8 @@ relations:
   scenarios_apparentes: []
 entites:
   organisations:
-  - republique-francaise
+  - france
+  - troisieme-republique
   - allemagne
   - royaume-uni
   - italie
