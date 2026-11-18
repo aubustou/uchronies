@@ -13,8 +13,8 @@ premisse_complete: 'En 2026, Charles de Gaulle a 136 ans. Contre toute attente, 
 
   Sa candidature ne peut être traitée comme celle d’un vieil homme parmi d’autres. Pour certains Français, le fondateur de la Ve République est le recours évident face à la crise politique, à la fragmentation sociale et au sentiment de déclin national. Pour d’autres, son retour vivant constitue une anomalie inquiétante : la démocratie peut-elle encore choisir librement lorsque son plus grand fantôme réclame le pouvoir ?'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -28,3 +28,31 @@ editorial:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - agence-france-presse
+  - arcom
+  - assemblee-nationale
+  - conseil-constitutionnel
+  - france
+  - ministere-des-armees
+  - otan
+  - quai-dorsay
+  - radio-france
+  - rassemblement-national
+  - senat
+  - union-europeenne
+  organisations_libres:
+  - Permanences du 22-Novembre
+  lieux:
+  - algerie
+  - bercy
+  - chaumont-haute-marne
+  - colombey-les-deux-eglises
+  - haute-marne
+  - lille
+  - mediterranee
+  - memorial-charles-de-gaulle
+  - paris
+  - rue-de-montpensier
+  - saint-nazaire
