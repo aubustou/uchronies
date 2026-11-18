@@ -1,0 +1,9 @@
+schema_version: 1
+slug: tibere
+nom: Tibère
+fictif: false
+qualite: Empereur romain de 14 à 37
+naissance: '-0042-11-16'
+mort: '0037-03-16'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tib%C3%A8re

@@ -2,11 +2,24 @@ schema_version: 2
 numero: '114'
 slug: jesus-regne-sur-la-judee
 titre: Jésus règne sur la Judée
-resume: '« INRI » devient un titre de règne : Jésus s''empare de Jérusalem, renverse l''autorité romaine locale et fonde un royaume messianique en Judée.'
+resume: Au printemps 30, Pilate renonce à isoler Jésus de la foule ; l'arrestation échoue et Jérusalem impose à Rome un roi client. Le christianisme devient alors la mémoire disputée d'un souverain qui a dû administrer l'impôt, la Loi et la violence.
 date_divergence: '0030'
 entites:
   personnages:
   - jesus
+  - pierre
+  - marie-de-magdala
+  - jacques-frere-de-jesus
+  - paul-de-tarse
+  - judas-iscariote
+  - ponce-pilate
+  - caiphe
+  - tibere
+  organisations:
+  - empire-romain
+  - temple-de-jerusalem
+  lieux:
+  - rome-ville
 precision_date: annee
 lieux_divergence:
 - nom: Jérusalem, Judée
@@ -23,15 +36,32 @@ premisse_complete: 'Vers l''an 30, l''entrée de Jésus à Jérusalem déclenche
 
   Rome peut reconnaître provisoirement un roi client, ou choisir une reconquête impitoyable de la Judée. Dans les deux cas, le christianisme naît non comme la foi d''un crucifié, mais comme la mémoire d''un souverain messianique. Ses successeurs devront décider si l''autorité du Christ se transmet par le sang, par l''élection des disciples ou par l''inspiration prophétique.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: I
   periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - politique
+  - religieuse
+  - sociale
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - tragique
 editorial:
-  motifs: []
+  question_centrale: Une promesse messianique peut-elle rester libératrice lorsqu'elle doit lever l'impôt, tenir des registres et empêcher la violence ?
+  singularite: Le récit remplace la croix par une royauté cliente et suit, jusqu'en 2026, le prix institutionnel d'un Royaume contraint de gouverner.
+  conflit_structurant: Les héritiers de Jésus doivent négocier avec les empires sans transformer la protection des faibles en police des populations.
+  motifs:
+  - etat-et-impossible
+  - homme-providentiel
+  - centre-contre-peripherie
+apport_original: Une contre-histoire du christianisme centrée non sur un messie vaincu, mais sur les règles, les compromis et les appareils que son règne aurait produits.
 relations:
   variantes: []
   scenarios_apparentes: []
