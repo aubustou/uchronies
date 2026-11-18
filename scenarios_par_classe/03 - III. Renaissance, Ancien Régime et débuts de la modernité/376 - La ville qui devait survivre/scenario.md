@@ -1051,7 +1051,7 @@ scénario.
 
 La formation, l'activité de graveur et la place de l'antique chez Piranèse
 sont exposées par le [Metropolitan Museum of
-Art](https://www.metmuseum.org/de/essays/giovanni-battista-piranesi-1720-1778).
+Art](https://www.metmuseum.org/fr/essays/giovanni-battista-piranesi-1720-1778).
 Ses réalisations et publications réelles postérieures au départ contrefactuel
 ne constituent pas un calendrier imposé à la branche.
 
