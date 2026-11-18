@@ -16,13 +16,18 @@ nom = "nemotron-3.5-super-vl"   # --served-model-name de la recette vLLM
 temperature = 0.0
 top_p = 1.0
 seed = 0
-max_jetons = 16384
-delai_s = 1800
+# Le raisonnement et la réponse partagent ce plafond. Le raisonnement complet
+# demande jusqu'à 30 000 jetons par appel et tronquait à 16 384 ; le désactivé
+# n'en dépasse pas 5 400 (mesuré le 16 novembre 2026, diagnostic § 5).
+max_jetons = 65536
+delai_s = 3600
 # Vérifié par `atelier sonder` le 6 novembre 2026 sur le Spark (vLLM 0.32.0rc1,
 # Nemotron 3.5 Super VL NVFP4). Repasser à false sur un serveur non sondé.
 sortie_structuree = true
-# Raisonnement désactivé par défaut pour l'extraction ; à comparer au banc
-# avec {enable_thinking = true} et {enable_thinking = true, medium_effort = true}.
+# Raisonnement désactivé par défaut pour l'extraction. Mesuré à cinq passes sur
+# 179 et 335 : le moyen ({enable_thinking = true, medium_effort = true}) coûte
+# trois fois plus et ne gagne rien ; le complet ({enable_thinking = true}) relève
+# plus du noyau pour neuf à onze fois plus de machine, sans dater mieux.
 chat_template_kwargs = { enable_thinking = false }
 # Noms d'hôtes autorisés en plus de la boucle locale et des réseaux privés.
 hotes_autorises = []

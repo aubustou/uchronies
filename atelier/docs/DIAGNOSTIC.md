@@ -1195,7 +1195,9 @@ il extrait plus d'événements que le moyen, avec un rappel d'ensemble plus haut
 et sa précision passe sous celle des deux autres conditions, 0,738 contre 0,886
 et 0,860. Le moyen, lui, perd face au désactivé sur le rappel d'ensemble et le
 nombre d'événements, et ne gagne sur aucune mesure : trois fois plus cher pour
-moins de texte relevé.
+moins de texte relevé. (Avec le plafond relevé, le 16 novembre 2026, la
+précision du complet n'est plus séparée de celle des deux autres conditions, et
+son coût tombe à neuf fois le désactivé : voir plus bas.)
 
 **Ce qui ne se démontre pas.** Le raisonnement complet rend la meilleure
 médiane de rappel du noyau jamais mesurée sur 179, **0,902** — au-dessus du
@@ -1207,6 +1209,8 @@ Il est aussi le seul des trois à ne manquer aucun fait du noyau dans ses cinq
 passes, contre trois pour le désactivé et cinq pour le moyen — avec la réserve
 déjà dite : ce compte favorise les conditions dispersées. Les dates ne séparent
 rien, et aucune condition ne s'approche de 0,95 : 0,769, 0,588 et 0,696.
+Avec le plafond relevé, le 16 novembre 2026, l'écart au désactivé se déclare :
+0,927 [0,829–0,976] contre 0,707 [0,683–0,780] (voir plus bas).
 
 **La phrase de Galien se découpe sous raisonnement, et le désactivé la découpe
 aussi.** Moyen et complet tirent trois événements de « Galien arrive à Rome en
@@ -1246,7 +1250,8 @@ sans l'atteindre, 13 464 jetons au plus, soit 82 % du plafond : rien ne dit
 qu'il resterait identique avec plus de place, et c'est la série qui le dira.
 Viendra ensuite 335, dont la passe complète
 prendrait plus d'une heure, soit environ huit heures de machine pour quinze
-passes.
+passes. Les deux sont faites le 16 novembre 2026, plus bas : le moyen et le
+désactivé n'ont pas bougé, et le complet ne tronque plus.
 
 Les quinze passes, `serie.sh`, `agreger.py` et `separer.py` sont sur le Spark
 dans `atelier/banc/raisonnement-179-2026-11-08/`, hors suivi git, avec
@@ -1318,6 +1323,186 @@ est écrite —, et 335.
 
 Les dix passes, `serie.sh`, `agreger.py` et `separer.py` sont sur le Spark dans
 `atelier/banc/temperature-179-2026-11-09/`, hors suivi git, avec
+`mesures-cinq.json`.
+
+**Le raisonnement avec le plafond relevé, sur 179 (16 novembre 2026).** La
+série du 8 novembre, refaite avec `max_jetons` à 65 536 pour **les trois**
+conditions, et `delai_s` à 3 600 s pour qu'un appel long ne tombe pas sur le
+délai. Cinq passes chacune, entrelacées par tour, quinze passes, trois heures
+quarante de machine. Domaine 0.6, code de `0ec16e02`, configuration copiée
+d'`atelier.toml.exemple` et relue dans les quinze `resultat.json` : une seule
+hors du raisonnement — décodage guidé, température 0, `top_p` 1, graine 0,
+segments de 6 000, `max_jetons` 65 536, `delai_s` 3 600 — et une seule empreinte
+de consigne, `59e485596248c570`. Document identique (sha256 `957c20cf…`).
+
+| raisonnement | extraits | rappel | noyau | précision | catégories | dates | couverture | Galien |
+|---|---|---|---|---|---|---|---|---|
+| désactivé | 60 [56–62] | 0,543 [0,511–0,606] | 0,707 [0,683–0,780] | 0,902 [0,800–0,919] | 0,917 [0,891–0,930] | 0,700 [0,500–0,810] | 0,643 [0,607–0,750] | 1, 1, 1, 1, 1 |
+| moyen | 48 [46–54] | 0,436 [0,426–0,468] | 0,683 [0,634–0,780] | 0,870 [0,815–0,917] | 0,864 [0,780–0,925] | 0,609 [0,500–0,818] | 0,625 [0,554–0,643] | 3, 3, 3, 3, 3 |
+| complet | 87 [74–91] | 0,766 [0,628–0,809] | **0,927** [0,829–0,976] | 0,816 [0,791–0,859] | 0,917 [0,898–0,945] | 0,741 [0,615–0,808] | 0,786 [0,696–0,786] | 3, 3, 3, 3, 3 |
+
+| raisonnement | minutes par passe | jetons en sortie | jetons par appel, au plus | réponses tronquées | segments perdus |
+|---|---|---|---|---|---|
+| désactivé | 3,2 [3,1–3,7] | 13 410 [12 861–15 068] | 3 882 [3 680–4 320] | 0 | 0 |
+| moyen | 11,5 [9,5–12,5] | 35 400 [30 626–41 198] | 11 386 [10 645–13 018] | 0 | 0 |
+| complet | 29,4 [28,9–30,8] | 100 127 [97 710–103 228] | 26 987 [26 029–29 455] | 0 | 0 |
+
+Le critère de séparation complète, sur les trois paires :
+
+| mesure | paires séparées |
+|---|---|
+| temps machine, jetons en sortie | les trois : complet > moyen > désactivé |
+| rappel d'ensemble, événements extraits | les trois : complet > désactivé > moyen |
+| **rappel du noyau** | **complet > désactivé ; complet > moyen** |
+| couverture | complet > moyen |
+| précision, catégories, dates | aucune |
+
+**Le plafond était bien la cause des troncatures.** Plus aucune réponse
+tronquée, aucune nouvelle tentative, aucun segment perdu dans les quinze passes.
+Le raisonnement complet demande 26 000 à 29 500 jetons par appel : 1,6 à 1,8 fois
+l'ancien plafond, moins de la moitié du nouveau. Il coûte d'ailleurs moins qu'au
+8 novembre, 29 minutes par passe contre 43, parce que les nouvelles tentatives
+qui suivaient chaque troncature ont disparu : neuf fois le désactivé, au lieu de
+quatorze.
+
+**Le raisonnement complet relève plus du noyau que les deux autres, et c'est
+séparé.** Ses cinq passes rendent 0,829 à 0,976, au-dessus des cinq du
+désactivé (0,683 à 0,780) et des cinq du moyen (0,634 à 0,780). C'est le premier
+écart de rappel du noyau qui se déclare sur 179 depuis que la série se fait à
+cinq passes. Il ne manque aucun fait du noyau dans ses cinq passes, quand le
+désactivé en manque six à chaque fois et le moyen quatre. Il relève aussi plus
+d'ensemble (0,766 contre 0,543) et plus d'événements (87 contre 60).
+
+**Ce qui tombe.** Deux énoncés du 9 novembre ne tiennent plus une fois le
+plafond relevé :
+
+- « Son rappel du noyau n'est pas séparé du désactivé » : il l'est maintenant.
+  Ce qui faisait le chevauchement était la passe qui avait perdu un segment
+  après trois troncatures.
+- « Le complet échange de la précision contre du volume », avec une précision
+  séparée sous celle des deux autres conditions : ce n'est plus séparé. Elle
+  monte de 0,738 à 0,816 [0,791–0,859], et son étendue recouvre celle du
+  désactivé (0,800 à 0,919) comme celle du moyen. Sa médiane reste la plus basse
+  des trois, et cet écart se publie sans conclusion.
+
+**Ce qui tient.** Le moyen ne gagne sur aucune mesure et perd face au désactivé
+en rappel d'ensemble et en nombre d'événements. Il ne doit rien au plafond : sa
+plus longue réponse fait 13 018 jetons, il n'avait jamais été tronqué, et ses
+médianes sont celles du 8 novembre à deux centièmes près. Il en va de même pour le
+désactivé (4 320 jetons au plus) : sa série et celle du 8 novembre sont la même
+condition à huit jours d'écart, et aucune des sept mesures ne les sépare
+(noyau 0,707 contre 0,707, précision 0,902 contre 0,886, dates 0,700 contre
+0,769).
+
+**Le seuil, encore une fois encadré.** La médiane du noyau, 0,927, et quatre
+passes sur cinq dépassent 0,85. La cinquième rend 0,829 : l'étendue encadre le
+seuil, et la condition n'est pas déclarée suffisante (`PROTOCOLE.md`). La
+précision (0,816) et les dates (0,741) restent loin de 0,90 et de 0,95, et les
+dates ne séparent aucune paire. L'hypothèse n'est donc toujours pas confirmée
+sur 179. Le raisonnement complet améliore ce que le modèle relève, pas
+l'exactitude des dates qu'il pose.
+
+**La phrase de Galien.** Elle donne trois événements dans les dix passes avec
+raisonnement, moyen et complet, et un seul dans les cinq passes du désactivé.
+Sous raisonnement complet, l'énumération que 0.4 obtenait est retrouvée sans
+toucher à la consigne 0.6. L'alerte « années citées » ne sonne sur aucune des
+dix passes avec raisonnement, et sur un événement dans quatre des cinq passes
+du désactivé.
+
+Les quinze passes, `agreger.py` et `separer.py` sont sur le Spark dans
+`atelier/banc/plafond-179-2026-11-16/`, hors suivi git, avec
+`mesures-cinq.json`. Le script commun aux deux séries de ce jour est
+`atelier/banc/serie-14-2026-11-16.sh`.
+
+**Le raisonnement et la température sur 335 (16 novembre 2026).** Quatre
+conditions, cinq passes chacune, entrelacées par tour : désactivé, moyen,
+complet, puis la température 1 en raisonnement désactivé. Vingt passes, six
+heures quarante-cinq de machine, lancées juste après la série précédente, avec
+le même code et la même configuration : `max_jetons` 65 536, `delai_s` 3 600,
+`top_p` 1, graine 0, décodage guidé, segments de 6 000, empreinte de consigne
+`59e485596248c570`. Relu dans les vingt `resultat.json` : hors du raisonnement
+et de la température, une seule configuration. Chaque paire comparée ne diffère
+que d'un réglage. Le désactivé sert de témoin aux deux questions, raisonnement
+et température. La référence de 335 ne relève que son noyau
+(`exhaustive: false`) : rappel d'ensemble et précision n'y sont pas mesurables.
+
+| condition | extraits | noyau | catégories | dates | couverture |
+|---|---|---|---|---|---|
+| désactivé, température 0 | 101 [96–106] | 0,892 [0,800–0,923] | 0,879 [0,865–0,893] | 0,881 [0,809–0,909] | 0,321 [0,310–0,331] |
+| moyen | 71 [66–85] | 0,785 [0,708–0,846] | 0,945 [0,935–0,961] | 0,886 [0,881–0,923] | 0,233 [0,220–0,275] |
+| complet | 140 [114–151] | **0,938** [0,862–0,954] | 0,952 [0,948–1,000] | 0,844 [0,809–0,891] | 0,418 [0,362–0,443] |
+| désactivé, température 1 | 94 [77–105] | 0,769 [0,692–0,892] | 0,880 [0,839–0,948] | 0,875 [0,787–0,972] | 0,317 [0,247–0,328] |
+
+| condition | minutes par passe | jetons en sortie | jetons par appel, au plus | réponses tronquées |
+|---|---|---|---|---|
+| désactivé, température 0 | 5,1 [4,8–5,2] | 20 998 [19 872–21 281] | 3 665 [3 252–4 087] | 0 |
+| moyen | 17,6 [14,3–19,0] | 56 446 [48 193–60 835] | 9 045 [7 874–10 109] | 0 |
+| complet | 54,3 [50,9–55,9] | 178 710 [171 188–184 463] | 23 654 [21 922–25 708] | 0 |
+| désactivé, température 1 | 5,2 [4,6–5,6] | 20 041 [17 379–22 094] | 3 411 [3 166–5 357] | 0 |
+
+Le critère de séparation complète, sur les six paires :
+
+| mesure | paires séparées |
+|---|---|
+| temps machine, jetons en sortie | complet > moyen > les deux désactivés ; rien entre les deux températures |
+| événements extraits, couverture | complet > les trois autres ; désactivé (température 0) > moyen |
+| rappel du noyau | complet > moyen |
+| catégories | complet > désactivé ; moyen > désactivé |
+| dates | aucune |
+
+**Le raisonnement complet franchit le seuil du noyau par toute son étendue.**
+0,938 [0,862–0,954] : les cinq passes sont au-dessus de 0,85, ce qui n'arrivait
+jusqu'ici qu'au 0.6 du 8 novembre sur ce document (0,908 [0,862–0,969]). Il
+n'est séparé que du moyen. Face au désactivé du même jour, 0,892 [0,800–0,923],
+les étendues se recouvrent, et l'écart de médianes se publie sans conclusion.
+Le désactivé, lui, encadre le seuil ce jour-là. Le complet ne manque à chaque
+passe qu'un seul fait du noyau, contre deux pour le désactivé et six pour le
+moyen. Ses catégories sont les meilleures, 0,952, séparées du désactivé. Ses
+dates ne le sont pas : 0,844, plutôt en dessous du désactivé (0,881), et loin de
+0,95. Comme sur 179, le raisonnement complet relève davantage sans dater plus
+juste. Avec une précision non mesurable sur ce document, aucun des trois seuils
+n'est atteint ensemble.
+
+**L'ordre des conditions se retrouve d'un document à l'autre.** Le moyen est la
+pire des trois sur les deux documents. Il relève moins d'événements que le
+désactivé, et une couverture plus basse ici, pour trois fois plus de machine. Sur
+335, il gagne pourtant en catégories face au désactivé, ce qu'il ne faisait pas
+sur 179. Le complet est en tête du noyau sur les deux, mais ne se sépare du
+désactivé que sur 179. Il coûte onze fois le désactivé sur 335, neuf fois sur 179.
+
+**La température 1 ne se sépare de la température 0 sur aucune mesure, sur 335
+non plus.** Noyau 0,769 [0,692–0,892] contre 0,892 [0,800–0,923], dates 0,875
+contre 0,881, couverture 0,317 contre 0,321, même coût. C'est le résultat de 179
+le 9 novembre : des médianes de la température 1 au niveau ou en dessous, sans
+séparation. Ce qui n'est toujours pas mesuré : la température 1 avec le `top_p`
+0,95 de la fiche, et la température 1 sous raisonnement.
+
+**La même condition, huit jours plus tard.** Le désactivé de cette série et le
+0.6 du 8 novembre sont la même consigne. Seuls le code (de quelques commits) et
+le plafond diffèrent, et ce plafond est un réglage que le désactivé n'approche
+jamais (4 087 jetons au plus). Le noyau ne les sépare pas (0,892 contre 0,908),
+les dates non plus (0,881 contre 0,816), ni les catégories. La couverture, si :
+0,321 [0,310–0,331] contre 0,362 [0,341–0,401], avec 101 événements contre 114
+sans séparation. C'est le premier écart complet entre deux séries de la même
+condition. Le code a changé entre-temps et le serveur a pu dériver : la mesure
+ne dit pas lequel des deux. Une comparaison entre séries de jours
+différents ne vaut donc pas une comparaison entrelacée, ce que le protocole
+supposait déjà.
+
+**Ce qu'on en retient pour l'atelier.** La configuration livrée reste en
+raisonnement désactivé et à la température 0. Le raisonnement complet est la
+seule condition qui ait jamais séparé le rappel du noyau sur 179, et il franchit
+le seuil du noyau par toute son étendue sur 335. Mais il coûte neuf à onze fois
+plus de machine, il ne date pas mieux, et son effet sur la précision ne se
+démontre ni dans un sens ni dans l'autre. Le passer par défaut ne ferait
+atteindre aucun seuil ensemble, et c'est au propriétaire de juger si ce gain
+de noyau vaut le coût. Le plafond d'`atelier.toml.exemple` passe en revanche à
+65 536 jetons et le délai à 3 600 s : le désactivé n'en approche jamais, et qui
+active le raisonnement complet avec l'ancien plafond retrouve les troncatures du
+8 novembre.
+
+Les vingt passes, `agreger.py` et `separer.py` sont sur le Spark dans
+`atelier/banc/raisonnement-temperature-335-2026-11-16/`, hors suivi git, avec
 `mesures-cinq.json`.
 
 **La confrontation au prototype v0.1 (10 novembre 2026).** L'archive
@@ -1645,12 +1830,19 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    sur 179 le 9 novembre 2026 (§ 5) : le moyen coûte 3,4 fois plus de machine
    et ne gagne rien, le complet 14 fois plus, perd de la précision et tronque
    ses réponses au plafond de 16 384 jetons ; son rappel du noyau, 0,902
-   [0,659–0,927], n'est pas séparé du désactivé. À refaire avec un plafond
-   relevé pour les trois conditions, puis sur 335 —, et ~~la température 0
-   contre 1~~ — mesurée sur 179 le 9 novembre 2026 (§ 5) : rien ne sépare
-   les deux, les médianes de la température 1 sont au niveau ou en dessous, et
-   la configuration livrée reste à 0. Non mesurés : `top_p` 0,95, la
-   température 1 sous raisonnement, et 335. ~~La date plus fine que sa formulation~~
+   [0,659–0,927], n'est pas séparé du désactivé. ~~À refaire avec un plafond
+   relevé pour les trois conditions, puis sur 335~~ — fait le 16 novembre 2026
+   à 65 536 jetons (§ 5) : plus aucune troncature ; sur 179, le complet sépare
+   le rappel du noyau des deux autres, 0,927 [0,829–0,976], mais encadre le
+   seuil, et sa précision n'est plus séparée ; sur 335, il franchit le seuil du
+   noyau par toute son étendue, 0,938 [0,862–0,954], sans se séparer du
+   désactivé. Sur les deux documents, il coûte neuf à onze fois le désactivé et
+   ne date pas mieux ; le moyen reste la pire des trois conditions —, et
+   ~~la température 0 contre 1~~ — mesurée sur 179 le 9 novembre 2026 et sur
+   335 le 16 novembre (§ 5) : rien ne sépare les deux sur aucun des deux
+   documents, les médianes de la température 1 sont au niveau ou en dessous, et
+   la configuration livrée reste à 0. Non mesurés : `top_p` 0,95 et la
+   température 1 sous raisonnement. ~~La date plus fine que sa formulation~~
    (« 1761 à 1774 » rendu `1761-12-31`) : ramenée par le code à la précision
    écrite le 8 novembre 2026, avec une alerte (§ 5).
 4. Constituer les dix références corrigées à la main (voir `PROTOCOLE.md`).
@@ -1664,10 +1856,12 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    `references/335-henri-iv.reference.json`, limitée à son noyau. Les seuils de
    `PROTOCOLE.md` portent désormais sur le rappel du noyau : sur 179, à cinq
    passes, la meilleure médiane de la série des six consignes est 0,659 pour un
-   seuil de 0,85, et le raisonnement complet porte la médiane à 0,902, mais
-   son étendue [0,659–0,927] encadre le seuil ; sur 335, à
+   seuil de 0,85, et le raisonnement complet, plafond relevé, porte la médiane
+   à 0,927, mais son étendue [0,829–0,976] encadre le seuil, avec 0,816 de
+   précision et 0,741 de dates ; sur 335, à
    cinq passes, 0.6 rend 0,908 [0,862–0,969], seuil franchi par toute
-   l'étendue, mais ses dates restent à 0,816 et sa précision n'est pas
+   l'étendue, et le raisonnement complet 0,938 [0,862–0,954], mais leurs dates
+   restent à 0,816 et 0,844 et la précision n'y est pas
    mesurable. Aucun document ne franchit les trois seuils ensemble.
    L'appariement reste un contre un : une fusion compte en manque, et le banc
    la nomme à part depuis le 8 novembre 2026 (§ 5). Sur 179, elle fait un tiers

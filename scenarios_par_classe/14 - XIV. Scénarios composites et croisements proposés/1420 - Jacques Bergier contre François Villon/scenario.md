@@ -19,9 +19,9 @@ Tout ce qui suit appartient à cette branche alternative.
 
 ---
 
-## I. 1463-1944 — L’homme qui possède les preuves
+# I. 1463-1944 — L’homme qui possède les preuves
 
-### Le bannissement
+## Le bannissement
 
 Le 5 janvier 1463, François Villon quitte Paris par la porte Saint-Jacques.
 
@@ -39,7 +39,7 @@ Il ne cherche donc jamais à devenir roi, cardinal ou ministre. Une fonction tro
 
 Il choisit une autre forme de pouvoir.
 
-### La doctrine de la Coquille
+## La doctrine de la Coquille
 
 Villon connaissait déjà les Coquillards, leurs signes, leurs faux noms et leur jargon. Il transforme progressivement ce milieu criminel en une organisation plus discrète : **la Coquille**.
 
@@ -70,7 +70,7 @@ Les deuxièmes sont modifiés. Villon ne fabrique pas des faux grossiers. Il ajo
 
 Les troisièmes sont des documents de réserve : des pièces vraies, mais conservées pour être révélées au moment où elles produiront le plus de dégâts.
 
-### Cinq siècles de petites poussées
+## Cinq siècles de petites poussées
 
 Villon ne provoque ni les guerres de Religion, ni la Fronde, ni la Révolution française. Il n’en aurait pas les moyens. Il apprend plutôt à reconnaître les crises qui peuvent être infléchies par une lettre, une rumeur ou une preuve compromettante.
 
@@ -94,7 +94,7 @@ Villon refuse cette mystique.
 
 Il ne veut ni disciples ni religion. Il veut des complices.
 
-### L’Occupation
+## L’Occupation
 
 La Seconde Guerre mondiale constitue sa crise la plus dangereuse.
 
@@ -114,9 +114,9 @@ Mais il n’oublie pas le nom.
 
 ---
 
-## II. 1945-1948 — Le point de divergence
+# II. 1945-1948 — Le point de divergence
 
-### Bergier devient une méthode
+## Bergier devient une méthode
 
 À son retour de déportation, Jacques Bergier retrouve une France qui reconstruit simultanément ses usines, son armée, ses services secrets et son récit national.
 
@@ -144,7 +144,7 @@ La règle du groupe est simple : aucune hypothèse ne doit être rejetée unique
 
 Cette règle va permettre à l’État français de découvrir François Villon.
 
-### Claire Delmas
+## Claire Delmas
 
 En mars 1948, Claire Delmas, archiviste-paléographe de vingt-neuf ans détachée au GHR, examine les dossiers saisis dans une étude notariale compromise avec l’Occupation.
 
@@ -174,7 +174,7 @@ Bergier est né à Odessa. Il a utilisé le nom de François des Neiges dans son
 
 Le message lui était destiné avant même qu’il ne reprenne l’enquête.
 
-### Le véritable point de divergence
+## Le véritable point de divergence
 
 La divergence décisive ne réside donc pas dans l’immortalité de Villon, vieille de près de cinq siècles.
 
@@ -188,9 +188,9 @@ L’opération reçoit le nom de code **NEIGE**.
 
 ---
 
-## III. 1948-1952 — L’opération NEIGE
+# III. 1948-1952 — L’opération NEIGE
 
-### Une enquête sans signalement
+## Une enquête sans signalement
 
 Rechercher Villon par les méthodes policières ordinaires est presque impossible.
 
@@ -214,7 +214,7 @@ Au centre du dispositif apparaît une association apparemment inoffensive : **la
 
 Ses membres comprennent des libraires, des graveurs, des antiquaires et quelques occultistes. La majorité ignore tout de Villon. Un cercle intérieur, en revanche, organise ses identités et protège ses dépôts.
 
-### Trois factions au sein de l’État
+## Trois factions au sein de l’État
 
 L’existence probable de Villon divise immédiatement les services.
 
@@ -228,7 +228,7 @@ Bergier résume le problème :
 
 — Ce n’est pas un homme qui détient des secrets. C’est un système de secrets qui a appris à marcher.
 
-### La bibliothèque de l’Arsenal
+## La bibliothèque de l’Arsenal
 
 En novembre 1951, le GHR organise un piège.
 
@@ -268,7 +268,7 @@ Le SDECE hésite.
 
 Cette hésitation suffit. Une panne électrique plonge la bibliothèque dans l’obscurité. Plusieurs membres du personnel appartiennent à la Coquille. Lorsque la lumière revient, Villon a disparu.
 
-### Les premières conséquences
+## Les premières conséquences
 
 L’échec transforme l’enquête en institution.
 
@@ -290,9 +290,9 @@ Cet avantage a cependant un prix. Des fichiers sont constitués sur des milliers
 
 ---
 
-## IV. 1953-1962 — La guerre des mémoires coloniales
+# IV. 1953-1962 — La guerre des mémoires coloniales
 
-### Villon contre l’Empire
+## Villon contre l’Empire
 
 Villon ne se considère pas comme un patriote au sens moderne. Il aime Paris, la langue française, les tavernes, les rues et les formes de liberté produites par le désordre urbain.
 
@@ -308,7 +308,7 @@ Il transmet à des nationalistes des preuves de divisions internes. Il communiqu
 
 Sa stratégie n’est pas l’indépendance. C’est l’ingouvernabilité.
 
-### La réponse de Bergier
+## La réponse de Bergier
 
 Bergier comprend que la meilleure défense contre Villon n’est pas le secret, mais la multiplication des vérifications.
 
@@ -320,7 +320,7 @@ Bergier répond :
 
 — Une décision lente fondée sur trois incertitudes vaut mieux qu’une décision rapide fondée sur un mensonge élégant.
 
-### De Gaulle est informé
+## De Gaulle est informé
 
 En juin 1958, le général de Gaulle reçoit un dossier de trente-sept pages intitulé :
 
@@ -344,7 +344,7 @@ De Gaulle accepte la poursuite de l’opération, mais refuse que Villon devienn
 
 Cette classification, surnommée **la règle des trois étages**, devient l’un des fondements de la méthode Bergier.
 
-### Le putsch d’Alger
+## Le putsch d’Alger
 
 En avril 1961, la Section N intercepte plusieurs messages contradictoires circulant parmi les unités françaises d’Algérie.
 
@@ -360,7 +360,7 @@ Pour le SDECE, cela prouve qu’il pourrait être utile.
 
 Pour Bergier, c’est plus inquiétant encore : Villon a pris parti pour le régime sans recevoir aucun ordre. Il se considère comme une autorité supérieure, libre de choisir quel gouvernement français mérite de survivre.
 
-### Une décolonisation plus documentaire
+## Une décolonisation plus documentaire
 
 La guerre d’Algérie s’achève selon une chronologie proche de celle de notre histoire, mais ses suites diffèrent.
 
@@ -372,9 +372,9 @@ Elle alimente aussi de nouvelles guerres mémorielles. Chaque gouvernement dispo
 
 ---
 
-## V. 1963-1974 — Le poète contre la technocratie
+# V. 1963-1974 — Le poète contre la technocratie
 
-### La France quadrillée
+## La France quadrillée
 
 Après la guerre d’Algérie, l’adversaire principal de Villon n’est plus l’Empire. C’est la modernisation.
 
@@ -390,7 +390,7 @@ Bergier veut que l’État maîtrise les technologies nouvelles avant ses advers
 
 Villon veut empêcher qu’un État, même français, possède une mémoire totale de ses habitants.
 
-### La capture de 1966
+## La capture de 1966
 
 En février 1966, la Section N localise Villon dans une ancienne imprimerie de la rue du Croissant.
 
@@ -422,7 +422,7 @@ Claire reconnaît ensuite sa responsabilité.
 
 Elle n’est pas jugée. Un procès obligerait le gouvernement à révéler l’existence du prisonnier. Elle est officiellement affectée aux Archives nationales et continue officieusement à servir d’intermédiaire entre Bergier et Villon.
 
-### Mai 1968
+## Mai 1968
 
 Villon participe à l’agitation de 1968, mais il ne la crée pas.
 
@@ -438,7 +438,7 @@ Cet épisode devient essentiel. Pour la première fois, la méthode Bergier sert
 
 L’État apprend que l’existence d’un conspirateur réel ne signifie pas que toute crise soit une conspiration.
 
-### SAFARI
+## SAFARI
 
 Lorsque le projet de mise en relation des fichiers administratifs se précise, Villon comprend qu’il s’agit d’une menace existentielle.
 
@@ -458,9 +458,9 @@ Cette victoire des libertés est paradoxalement due à un homme qui falsifie des
 
 ---
 
-## VI. 1975-1978 — Le dernier testament de Bergier
+# VI. 1975-1978 — Le dernier testament de Bergier
 
-### La maladie du conseiller
+## La maladie du conseiller
 
 À la fin des années 1970, Bergier sait que sa santé se dégrade.
 
@@ -477,7 +477,7 @@ Le document fixe quatre principes :
 
 Bergier organise ainsi contre sa propre création le même type de mécanisme que Villon utilise depuis des siècles : la menace d’une publication posthume.
 
-### La dernière rencontre
+## La dernière rencontre
 
 En octobre 1978, Villon vient voir Bergier dans une chambre discrètement surveillée.
 
@@ -509,9 +509,9 @@ L’écriture est celle de Villon.
 
 ---
 
-## VII. 1979-1991 — La République des palimpsestes
+# VII. 1979-1991 — La République des palimpsestes
 
-### Les héritiers de Bergier
+## Les héritiers de Bergier
 
 Après la mort de Bergier, la Section N se divise en trois courants.
 
@@ -525,7 +525,7 @@ Lorsque le SDECE devient la DGSE en 1982, la Section N est officiellement dissou
 
 Cette dispersion réduit les abus les plus visibles. Elle rend aussi le dispositif plus difficile à surveiller.
 
-### Les puissances étrangères
+## Les puissances étrangères
 
 Les Britanniques possèdent depuis longtemps des indices sur un agent français ayant traversé plusieurs siècles. Ils l’ont surnommé **the Parisian**.
 
@@ -539,7 +539,7 @@ La doctrine est résumée par une formule officieuse :
 
 **Villon est un ennemi français.**
 
-### La bataille du Bicentenaire
+## La bataille du Bicentenaire
 
 En 1989, à l’approche du bicentenaire de la Révolution, Villon diffuse une série de registres et de lettres inconnus. Ils montrent les rivalités personnelles, les arrangements financiers et les manipulations policières derrière plusieurs épisodes glorifiés.
 
@@ -563,9 +563,9 @@ Elle ne sait plus toujours à quelle histoire croire.
 
 ---
 
-## VIII. 1992-2005 — L’immortel face aux machines
+# VIII. 1992-2005 — L’immortel face aux machines
 
-### Le piège des bases de données
+## Le piège des bases de données
 
 L’informatique affaiblit progressivement la méthode traditionnelle de Villon.
 
@@ -577,7 +577,7 @@ Il fonde un réseau décentralisé appelé **les Gueux**. Il rassemble des pirat
 
 La plupart pensent servir une organisation politique libertaire. Très peu savent que « maître François », qui communique par messages chiffrés, est réellement François Villon.
 
-### L’avance française
+## L’avance française
 
 La lutte contre Villon pousse la France à développer précocement plusieurs technologies :
 
@@ -595,7 +595,7 @@ Elle devient en revanche une puissance de l’authenticité numérique.
 
 Ses entreprises vendent des systèmes de certification aux banques, aux administrations et aux organisations internationales. Ses diplomates promeuvent l’idée que la souveraineté ne consiste pas seulement à posséder des armes ou une monnaie, mais à pouvoir prouver l’origine de ses informations.
 
-### Villon et l’Europe
+## Villon et l’Europe
 
 Villon s’oppose au développement d’une administration européenne centralisée. Il ne rejette pas la réconciliation du continent, mais craint qu’un système supranational de données rende ses refuges nationaux inutiles.
 
@@ -607,7 +607,7 @@ Le scandale n’est pas rendu public, car il compromettrait plusieurs organisati
 
 Une fois encore, la démocratie se protège en utilisant des informations recueillies par un service qu’elle ne connaît pas.
 
-### Après 2001
+## Après 2001
 
 Les attentats du début du siècle renforcent les partisans d’une surveillance massive.
 
@@ -623,9 +623,9 @@ Cette distinction devient insupportable aux responsables politiques. L’immorte
 
 ---
 
-## IX. 2006-2026 — Tout le monde devient Villon
+# IX. 2006-2026 — Tout le monde devient Villon
 
-### La fin du monopole du faussaire
+## La fin du monopole du faussaire
 
 Les réseaux sociaux, les images synthétiques et la production automatisée de textes transforment radicalement le conflit.
 
@@ -639,7 +639,7 @@ Il n’est plus le maître du mensonge.
 
 Il devient l’un de ses spécialistes.
 
-### L’Office de l’authenticité
+## L’Office de l’authenticité
 
 Les structures issues de la Section N sont regroupées sous une façade administrative : l’**Office de l’authenticité et de la continuité documentaire**.
 
@@ -655,7 +655,7 @@ La direction opérationnelle est confiée en 2021 à **Samira Aït-Mokhtar**, ma
 
 Face à elle se trouve le général **Étienne Marçay**, héritier des anatomistes. Selon lui, l’immortalité de Villon représente une ressource comparable à l’énergie atomique. La France qui renoncerait à l’étudier abandonnerait son avantage à la première puissance moins scrupuleuse.
 
-### La pandémie et l’état d’exception
+## La pandémie et l’état d’exception
 
 Lors de la crise sanitaire du début des années 2020, l’État met en place plusieurs fichiers temporaires.
 
@@ -673,7 +673,7 @@ Mais l’Office obtient en échange des pouvoirs renforcés contre les falsifica
 
 Les libertés progressent d’un côté tandis que le renseignement s’étend de l’autre.
 
-### Le Codicille
+## Le Codicille
 
 En 2025, un modèle informatique expérimental est entraîné sur une partie des archives historiques de la Section N.
 
@@ -710,9 +710,9 @@ Villon a construit l’arme parfaite : une vérité impossible à séparer du me
 
 ---
 
-## X. 3 janvier 2027 — L’accord des absents
+# X. 3 janvier 2027 — L’accord des absents
 
-### La dernière confrontation
+## La dernière confrontation
 
 Le 3 janvier 2027, cinq cent soixante-quatre ans jour pour jour après le bannissement de Villon, Samira Aït-Mokhtar entre seule dans une salle fermée de la Bibliothèque nationale.
 

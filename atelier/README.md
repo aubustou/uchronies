@@ -26,9 +26,10 @@ entité non nommée est retirée ; aucune relation causale n'est extraite.
 | Client OpenAI, nouvelles tentatives, garde-fou de souveraineté | **Testé** contre un vrai serveur HTTP local factice |
 | Lecture PDF (texte) | **Testé** sur un PDF minimal |
 | Lecture des images : PDF scanné ou image de page, transcrits par le modèle visuel (`atelier transcrire`) | **Testé** contre le faux serveur et **mesuré** le 10 novembre 2026 sur 179 rendu en PDF scanné, à cinq passes : 0,02 % d'erreur caractère normalisée, aucune année perdue, et une extraction qui ne se sépare de celle du Markdown sur aucune mesure. Mais 3 % des citations retenues recopient une erreur de lecture : chaque événement extrait d'une transcription porte donc la page de l'image où le contrôler. Les niveaux de titre sont faux. Voir `docs/DIAGNOSTIC.md` § 5 |
-| Nemotron sur DGX Spark, sortie structurée vLLM, débit, énergie | **Mesuré du 6 au 8 novembre 2026** sur le Spark : sonde complète, extraction de la démonstration, banc. Rappel 0,75 et précision 1,0 face à la référence de démonstration ; sur 179, dont la référence corrigée à la main est exhaustive, les six consignes du domaine ont été mesurées à cinq passes chacune, et la meilleure médiane de rappel du noyau est 0,659 [0,585–0,780] pour un seuil de 0,85, avec 0,868 de précision, 0,907 de catégories et 0,783 de dates. Sur 335, à cinq passes, 0.6 rend 0,908 [0,862–0,969] de rappel du noyau, seuil franchi, mais 0,816 de dates, et la précision n'y est pas mesurable. Trois rédactions censées corriger le découpage des énumérations ont été mesurées et aucune n'est retenue ; le défaut est signalé par le code. Voir `docs/DIAGNOSTIC.md` § 5 |
+| Nemotron sur DGX Spark, sortie structurée vLLM, débit, énergie | **Mesuré du 6 au 8 novembre 2026** sur le Spark : sonde complète, extraction de la démonstration, banc. Rappel 0,75 et précision 1,0 face à la référence de démonstration ; sur 179, dont la référence corrigée à la main est exhaustive, les six consignes du domaine ont été mesurées à cinq passes chacune, et la meilleure médiane de rappel du noyau est 0,659 [0,585–0,780] pour un seuil de 0,85, avec 0,868 de précision, 0,907 de catégories et 0,783 de dates. Sur 335, à cinq passes, 0.6 rend 0,908 [0,862–0,969] de rappel du noyau, seuil franchi, mais 0,816 de dates, et la précision n'y est pas mesurable. Le raisonnement complet, mesuré le 16 novembre 2026 avec un plafond de 65 536 jetons, porte le noyau à 0,927 [0,829–0,976] sur 179, séparé du désactivé, et à 0,938 [0,862–0,954] sur 335, pour neuf à onze fois plus de machine et sans meilleures dates ; la configuration livrée reste en raisonnement désactivé. Trois rédactions censées corriger le découpage des énumérations ont été mesurées et aucune n'est retenue ; le défaut est signalé par le code. Voir `docs/DIAGNOSTIC.md` § 5 |
 | Mémoire GPU | **Illisible sur GB10** : `nvidia-smi` répond « Not Supported ». La puissance, elle, se lit |
 | Interface Web locale : consultation, correction, export | **Testée** contre le faux modèle (53 tests) et essayée sur une passe réelle de 179 ; la correction des entités, la scission et l'ajout d'un événement (16 novembre 2026) ne sont testés que sur la démonstration. Aucun correcteur ne s'en est encore servi sur un document entier |
+| Méthode humaine sans IA (#19) : vérification d'une saisie, chronomètre, confrontation au banc (`atelier humain`) | **Testée** sur la démonstration ; séance préparée sur 1412, 210 et 705 dans `seance-humaine/`, **pas encore faite** |
 | Coordinateur multi-agents | **Pas encore construit** |
 
 ## Installation
@@ -74,6 +75,7 @@ atelier banc scenario.md --references references   # référence rangée hors du
 atelier schemas                          # exporte les schémas JSON du domaine
 python scripts/demo_hors_ligne.py        # démonstration sans GPU (faux modèle)
 atelier interface travail --documents .. # 5. relire et corriger dans un navigateur
+atelier humain verifier|chrono|comparer  # 6. méthode humaine sans IA (seance-humaine/README.md)
 ```
 
 Le dossier de résultats porte le nom du document suivi des douze premiers
@@ -205,6 +207,7 @@ atelier/      moteur : documents, client, extraction, vérification, rapport, ba
   schemas/    schémas JSON exportés (un test vérifie qu'ils sont à jour)
 demo/         document de démonstration et sa référence corrigée à la main
 references/   références corrigées à la main pour des documents du corpus
+seance-humaine/ méthode humaine sans IA : fiche, gabarits de saisie, humain.csv
 docs/         DIAGNOSTIC.md (audit, contraintes, architecture), PROTOCOLE.md (évaluation)
 scripts/      audit du Spark, démonstration hors ligne
 tests/        tests unitaires et d'intégration (faux serveur HTTP)

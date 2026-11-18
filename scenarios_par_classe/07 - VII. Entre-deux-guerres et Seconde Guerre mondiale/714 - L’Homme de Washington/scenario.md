@@ -16,7 +16,7 @@ La dualité française est officialisée dès 1940.
 
 ---
 
-## 1940 : la France libre devient un gouvernement avant d’avoir un territoire
+# 1940 : la France libre devient un gouvernement avant d’avoir un territoire
 
 Dans l’histoire réelle, De Gaulle doit conquérir sa légitimité presque seul, territoire après territoire, administration après administration. Dans cette chronologie, la reconnaissance américaine transforme immédiatement son statut.
 
@@ -40,7 +40,7 @@ Le gouvernement de Vichy comprend alors que son adversaire n’est pas une poign
 
 ---
 
-## Roosevelt renonce à la politique du « bon Vichy »
+# Roosevelt renonce à la politique du « bon Vichy »
 
 Dans l’histoire réelle, Roosevelt espère longtemps détacher Vichy de Berlin, s’appuie sur l’amiral William Leahy et cherche des interlocuteurs français plus malléables que De Gaulle. Dans cette chronologie, cette stratégie ne disparaît pas complètement, mais elle est subordonnée à un principe : **le retour de la France dans la guerre doit se faire sous une autorité républicaine reconnue**.
 
@@ -54,7 +54,7 @@ La collaboration d’État devient plus risquée. Chaque concession faite à l�
 
 ---
 
-## 1941 : De Gaulle entre dans le système allié
+# 1941 : De Gaulle entre dans le système allié
 
 Lorsque les États-Unis adoptent la loi prêt-bail en mars 1941, la France libre obtient un statut spécifique. Ses forces restent modestes, mais elles peuvent recevoir des armes, des véhicules, des moyens de transmission et des navires sous pavillon français.
 
@@ -72,7 +72,7 @@ Cette position renforce sa légitimité, mais elle le place aussi sous surveilla
 
 ---
 
-## Jean Monnet : l’homme qui a perdu Roosevelt
+# Jean Monnet : l’homme qui a perdu Roosevelt
 
 L’échec de Jean Monnet auprès de Roosevelt constitue l’un des principaux déplacements de cette chronologie.
 
@@ -95,7 +95,7 @@ Le conflit qui, dans l’histoire réelle, éclate surtout après la guerre comm
 
 ---
 
-## 1942 : Torch sous pavillon français
+# 1942 : Torch sous pavillon français
 
 Le débarquement allié en Afrique du Nord constitue le principal test de la reconnaissance américaine de 1940.
 
@@ -121,7 +121,7 @@ Les forces françaises d’Afrique du Nord sont rééquipées par les États-Uni
 
 ---
 
-## Une Résistance intérieure moins divisée
+# Une Résistance intérieure moins divisée
 
 La reconnaissance américaine de De Gaulle ne supprime pas les rivalités au sein de la Résistance. Les communistes gardent leurs structures. Les mouvements de zone sud défendent leur autonomie. Henri Frenay, Emmanuel d’Astier, Pierre Brossolette, Georges Bidault et Jean Moulin conservent leurs désaccords.
 
@@ -137,7 +137,7 @@ Le programme du CNR demeure socialement ambitieux. Mais il est intégré plus t�
 
 ---
 
-## 1943-1944 : la France retrouve une armée et une voix
+# 1943-1944 : la France retrouve une armée et une voix
 
 La campagne de Tunisie, puis celle d’Italie, offrent à la France une visibilité militaire accrue.
 
@@ -161,7 +161,7 @@ Le 25 août 1944, De Gaulle entre dans Paris avec une légitimité international
 
 ---
 
-## L’épuration et la question de Vichy
+# L’épuration et la question de Vichy
 
 La reconnaissance précoce de De Gaulle modifie profondément l’interprétation juridique de Vichy.
 
@@ -179,7 +179,7 @@ Le Parti communiste demeure puissant grâce à son rôle dans la Résistance, ma
 
 ---
 
-## Roosevelt face à sa créature
+# Roosevelt face à sa créature
 
 La reconnaissance de 1940 ne produit pas une amitié durable entre Roosevelt et De Gaulle.
 
@@ -204,7 +204,7 @@ La France obtient sans difficulté majeure une zone d’occupation en Allemagne.
 
 ---
 
-## La mort de Roosevelt et la victoire française
+# La mort de Roosevelt et la victoire française
 
 La mort de Roosevelt, en avril 1945, met fin à une relation personnelle faite de mépris, de nécessité et de rivalité.
 
@@ -220,7 +220,7 @@ Le récit national de l’après-guerre est donc encore plus gaullien que dans l
 
 ---
 
-## Une IVe République différente
+# Une IVe République différente
 
 La libération politique de la France se déroule sous un gouvernement plus solide.
 
@@ -245,7 +245,7 @@ La IVe République de cette chronologie est plus stable, plus présidentielle et
 
 ---
 
-## Monnet et l’Europe
+# Monnet et l’Europe
 
 Jean Monnet revient en France avec un immense prestige technique, mais sans pouvoir revendiquer d’avoir préparé politiquement l’alternative française à De Gaulle.
 
@@ -271,7 +271,7 @@ L’Europe se construit tout de même, car les nécessités économiques et la m
 
 ---
 
-## L’Empire français : le prix de la reconnaissance américaine
+# L’Empire français : le prix de la reconnaissance américaine
 
 Le principal coût de l’appui précoce de Roosevelt concerne l’Empire.
 
@@ -293,7 +293,7 @@ Hô Chi Minh peut accepter une formule transitoire si elle garantit une indépen
 
 ---
 
-## La France dans la guerre froide
+# La France dans la guerre froide
 
 La France entre dans la guerre froide avec une position renforcée.
 
@@ -315,7 +315,7 @@ La crise de 1966, lorsque De Gaulle retire la France du commandement intégré d
 
 ---
 
-## Conséquences politiques intérieures
+# Conséquences politiques intérieures
 
 La reconnaissance américaine précoce modifie également les équilibres de la vie politique française.
 
@@ -339,7 +339,7 @@ Le modèle français d’après-guerre devient un **colbertisme social et milita
 
 ---
 
-## Les limites de l’uchronie
+# Les limites de l’uchronie
 
 La reconnaissance américaine de De Gaulle ne résout pas tous les problèmes français.
 
@@ -359,7 +359,7 @@ Enfin, elle ne transforme pas l’Europe en bloc français. Le Royaume-Uni, l’
 
 ---
 
-## Bilan général
+# Bilan général
 
 Cette chronologie produit une France plus légitime, plus stable et plus souveraine à la sortie de la guerre.
 

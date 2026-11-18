@@ -21,8 +21,9 @@ class ConfigModele:
     temperature: float = 0.0
     top_p: float = 1.0
     seed: int | None = 0
-    max_jetons: int = 16384
-    delai_s: float = 1800.0
+    # Partagé entre raisonnement et réponse : le raisonnement complet tronquait à 16 384.
+    max_jetons: int = 65536
+    delai_s: float = 3600.0
     # Envoie le schéma en `response_format` (décodage guidé). À activer
     # seulement après que `atelier sonder` l'a vérifié sur le serveur réel.
     sortie_structuree: bool = False

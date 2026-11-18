@@ -1,6 +1,10 @@
-# La langue qui ne fut jamais allemande
+# La langue allemande de Goethe échoue
 
-## 1522-1546 — Luther traduit la Bible, mais ne fonde pas une langue
+## Principe général
+
+Dans l’histoire réelle, l’allemand écrit moderne naît de la rencontre entre la Bible de Luther, les chancelleries saxonnes et un marché du livre qui finit par adopter une norme commune. Dans cette branche, cette rencontre n’a pas lieu : la Réforme se fait, mais chaque territoire garde sa langue écrite. Le récit suit, de 1522 au XXe siècle, ce que devient un espace germanique sans langue nationale, et la place qu’y prend le français.
+
+# 1522-1546 — Luther traduit la Bible, mais ne fonde pas une langue
 
 Dans l’histoire réelle, la traduction du Nouveau Testament publiée par Martin Luther en 1522, puis celle de la Bible complète en 1534, ne créent pas seules l’allemand moderne. Elles donnent toutefois un prestige exceptionnel à une forme écrite issue des usages des chancelleries de Saxe et facilitent sa diffusion dans une grande partie de l’espace germanique.
 
@@ -22,7 +26,7 @@ La Réforme divise ainsi l’espace germanique non seulement par la foi et les i
 
 ---
 
-## 1546-1648 — Un marché du livre sans centre
+# 1546-1648 — Un marché du livre sans centre
 
 Pendant le siècle suivant, aucune ville ne parvient à imposer durablement sa norme.
 
@@ -40,7 +44,7 @@ L’espace allemand sort de la guerre plus fragmenté que jamais. Il possède de
 
 Le français commence alors à occuper la place que la langue de Luther n’a pas prise.
 
-## 1648-1715 — La langue de Versailles entre dans l’Empire
+# 1648-1715 — La langue de Versailles entre dans l’Empire
 
 Après les traités de Westphalie, la France de Louis XIV devient la principale référence politique et culturelle des cours européennes. Les souverains allemands n’imitent pas seulement les jardins, les uniformes et les cérémonies de Versailles. Ils recrutent des précepteurs francophones, correspondent en français et confient leurs armées à des officiers formés dans le vocabulaire militaire français.
 
@@ -60,7 +64,7 @@ Les réfugiés fondent des écoles, des imprimeries, des manufactures, des maiso
 
 Cette langue n’est pas encore codifiée. Elle varie d’une rue à l’autre. Mais elle répond à un besoin que ni le latin, ni le français classique, ni les dialectes ne satisfont : permettre aux administrations, aux garnisons et aux villes de travailler ensemble.
 
-## 1715-1768 — Du langage professionnel à la langue maternelle
+# 1715-1768 — Du langage professionnel à la langue maternelle
 
 Au XVIIIe siècle, le français descend progressivement des cours vers les bourgeoisies urbaines.
 
@@ -94,7 +98,7 @@ Le nom qui finit par s’imposer est *Reichisch* : la langue de l’Empire.
 
 ---
 
-## 1768-1806 — La codification du *Reichisch*
+# 1768-1806 — La codification du *Reichisch*
 
 En 1768, l’Académie palatine des sciences de Mannheim reçoit du prince-électeur Charles-Théodore la mission de proposer une orthographe commune pour les administrations et les publications savantes.
 
@@ -119,7 +123,7 @@ La décision provoque des résistances.
 
 Le compromis survit parce qu’aucune puissance n’est assez forte pour imposer une solution concurrente.
 
-### Goethe sans la langue de Goethe
+## Goethe sans la langue de Goethe
 
 Johann Wolfgang Goethe naît toujours à Francfort en 1749. Mais il ne dispose pas d’un allemand littéraire reconnu de Hambourg à Vienne.
 
@@ -139,7 +143,7 @@ Les grands mots composés caractéristiques de l’allemand philosophique réel 
 
 Hegel reste difficile, mais il l’est dans une langue où les mots semblent français et les phrases profondément germaniques.
 
-### Herder et les patries dialectales
+## Herder et les patries dialectales
 
 Johann Gottfried Herder ne peut pas présenter une langue allemande unifiée comme l’expression spontanée d’un peuple unique. Il développe plutôt une théorie des communautés historiques.
 
@@ -151,7 +155,7 @@ Les fédéralistes retiennent que l’unité peut respecter la pluralité. Les f
 
 ---
 
-## 1806-1815 — Napoléon nationalise la langue de l’ennemi
+# 1806-1815 — Napoléon nationalise la langue de l’ennemi
 
 La dissolution du Saint-Empire en 1806 provoque une crise symbolique. Le *Reichisch* perd l’institution dont il porte le nom au moment même où il se diffuse plus largement.
 
@@ -175,7 +179,7 @@ Le *Reichisch* devient national au moment où l’Empire disparaît.
 
 ---
 
-## 1815-1848 — La restauration et la guerre des dictionnaires
+# 1815-1848 — La restauration et la guerre des dictionnaires
 
 Le congrès de Vienne crée une Confédération germanique politiquement lâche. Le *Reichisch* s’impose dans ses commissions, ses états-majors et une partie de sa presse, mais aucune autorité centrale ne peut le déclarer langue nationale.
 
@@ -197,7 +201,7 @@ Dans les cercles étudiants, leur manière de parler devient un signe politique.
 
 Parler sans vocabulaire français revient bientôt à porter un uniforme.
 
-## 1848-1871 — Une révolution sans langue nationale
+# 1848-1871 — Une révolution sans langue nationale
 
 Les révolutions de 1848 portent la question linguistique au cœur du conflit politique.
 
@@ -215,7 +219,7 @@ La foule comprend immédiatement la première. Des groupes d’étudiants doiven
 
 L’échec des révolutions ne règle rien. Il révèle cependant qu’une unification allemande ne pourra pas s’appuyer sur l’idée simple d’une langue, d’un peuple et d’un État.
 
-### Bismarck et la solution prussienne
+## Bismarck et la solution prussienne
 
 La Prusse conserve ses avantages historiques : une armée puissante, une bureaucratie efficace, une industrie en croissance et une position dominante dans l’union douanière.
 
@@ -229,7 +233,7 @@ Bismarck invoque donc l’efficacité institutionnelle : la monarchie danubienne
 
 Les partisans de la Grande Allemagne dénoncent une usurpation prussienne. Ils rappellent que le *Reichisch* est né dans les villes du Rhin et du Danube, non dans les casernes de Brandebourg.
 
-## 1871 — La Fédération impériale allemande
+# 1871 — La Fédération impériale allemande
 
 Après la défaite française, les princes proclament à Versailles non un État-nation homogène, mais la Fédération impériale allemande.
 
@@ -246,7 +250,7 @@ Ces garanties sont inégalement respectées. Les autorités prussiennes cherchen
 
 L’unité demeure donc impériale et hiérarchique. Elle est plus souple qu’un État-nation classique, mais elle n’est pas égalitaire.
 
-### L’Alsace-Lorraine, frontière sans ligne linguistique
+## L’Alsace-Lorraine, frontière sans ligne linguistique
 
 L’annexion de l’Alsace-Lorraine en 1871 provoque une crise durable.
 
@@ -262,7 +266,7 @@ La proximité linguistique ne pacifie pas la frontière. Elle fournit aux deux �
 
 ---
 
-## 1871-1914 — L’Empire fabrique enfin une langue commune
+# 1871-1914 — L’Empire fabrique enfin une langue commune
 
 L’ironie de l’unification est qu’elle accomplit ce que Luther n’avait pas réussi à faire.
 
@@ -276,7 +280,7 @@ Les puristes voient cette réussite comme une catastrophe.
 
 Plus le *Reichisch* devient naturel, plus la langue qu’ils veulent restaurer paraît artificielle.
 
-### Nietzsche et l’*Übermensch*
+## Nietzsche et l’*Übermensch*
 
 Friedrich Nietzsche naît en 1844 dans une société où le conflit entre la langue commune et la langue pure est déjà ancien.
 
@@ -298,11 +302,11 @@ Sa sœur, Elisabeth Förster-Nietzsche, organise l’édition de ses archives. E
 
 Plus le philosophe condamne leur projet, plus ils doivent falsifier son œuvre pour le transformer en prophète.
 
-## 1900-1914 — Les trois purismes
+# 1900-1914 — Les trois purismes
 
 Au début du XXe siècle, le mouvement de purification se divise en trois familles.
 
-### Les restaurateurs culturels
+## Les restaurateurs culturels
 
 Ils veulent créer une littérature germanique cohérente sans nécessairement renverser l’État fédéral.
 
@@ -310,7 +314,7 @@ Ils publient des dictionnaires, traduisent Goethe dans une langue épurée et de
 
 Leur projet est conservateur, parfois comique, mais pas encore totalitaire.
 
-### Les nietzschéens aristocratiques
+## Les nietzschéens aristocratiques
 
 Ils considèrent que la masse parlant le *Reichisch* est irrécupérable. Seule une minorité disciplinée pourrait créer une civilisation nouvelle.
 
@@ -318,7 +322,7 @@ Ils organisent des communautés éducatives, des clubs sportifs et des cercles p
 
 Ils ne veulent pas restaurer le passé. Ils veulent fabriquer une caste.
 
-### Les populistes raciaux
+## Les populistes raciaux
 
 Ils fusionnent le purisme linguistique, l’antisémitisme, le darwinisme social et le nationalisme impérial.
 
@@ -330,7 +334,7 @@ Les populistes répondent non en abandonnant leur théorie, mais en durcissant l
 
 ---
 
-## 1914-1918 — La guerre des deux langues sœurs
+# 1914-1918 — La guerre des deux langues sœurs
 
 Lorsque la France et l’Allemagne entrent en guerre en août 1914, leurs armées partagent une grande partie de leur vocabulaire.
 
@@ -354,7 +358,7 @@ La défaite de 1918 change le rapport de force.
 
 ---
 
-## 1918-1933 — La langue de la défaite
+# 1918-1933 — La langue de la défaite
 
 La Fédération impériale s’effondre sous le poids de la guerre, des pénuries et de la révolution.
 
@@ -384,7 +388,7 @@ Le purisme cesse alors d’être un projet de restauration. Il devient un progra
 
 ---
 
-## 1933-1939 — La révolution de l’*Urdeutsch*
+# 1933-1939 — La révolution de l’*Urdeutsch*
 
 Après la prise du pouvoir par Hitler, le nouveau régime proclame que l’unification politique de 1871 est restée inachevée. L’État aurait été uni, mais non le peuple. La révolution nationale doit désormais purifier simultanément la langue, les institutions, les corps et la mémoire.
 
@@ -406,7 +410,7 @@ L’antisémitisme du régime n’est pas créé par la politique linguistique. 
 
 Avant de vérifier les origines d’un individu, on peut contrôler sa manière de parler.
 
-### L’enfant qui parle mal
+## L’enfant qui parle mal
 
 En 1936, dans une école de Cologne, un garçon de neuf ans demande à son professeur la *permission* de quitter la classe. Le mot est désormais interdit dans l’enseignement officiel.
 
@@ -416,7 +420,7 @@ Son père, ancien combattant, est convoqué. Il présente ses décorations. Le d
 
 La scène se répète sous des formes différentes dans tout le pays. La langue naturelle des parents devient la faute politique des enfants.
 
-### Le procès de Goethe
+## Le procès de Goethe
 
 La même année, une exposition officielle organise le procès symbolique de Goethe.
 
@@ -430,7 +434,7 @@ L’*Urdeutsch* atteint ainsi sa forme définitive : une langue artificielle pr�
 
 ---
 
-## 1939-1945 — La langue totale à l’épreuve de la guerre
+# 1939-1945 — La langue totale à l’épreuve de la guerre
 
 La guerre commence en 1939 pour des raisons territoriales, stratégiques et idéologiques comparables à celles de l’histoire réelle. Le purisme linguistique n’est pas la cause unique de l’expansion allemande. Il en structure toutefois la représentation.
 
@@ -446,7 +450,7 @@ Les autorités découvrent qu’une population ne change pas d’identité simpl
 
 Des enfants créent un argot mêlant dialecte alsacien, français, *Reichisch* militaire et termes puristes tournés en dérision. La langue artificielle produit spontanément un nouveau mélange.
 
-### 1940 — La victoire empoisonnée sur la France
+## 1940 — La victoire empoisonnée sur la France
 
 La défaite française de 1940 semble confirmer la propagande du régime. Les idéologues affirment que l’Allemagne a vaincu la puissance qui avait autrefois dominé ses cours et son vocabulaire.
 
@@ -460,7 +464,7 @@ Le régime allemand lui-même refuse toute fraternité. Reconnaître la parenté
 
 La proximité culturelle, loin de rapprocher les deux pays, rend leur rivalité plus intime.
 
-### Les limites militaires de la purification
+## Les limites militaires de la purification
 
 À mesure que la guerre s’étend, l’armée réduit discrètement l’usage de l’*Urdeutsch*. Les communications techniques exigent des termes stables. Les pilotes, les artilleurs et les logisticiens reviennent au vieux vocabulaire hybride.
 
@@ -470,7 +474,7 @@ Cette contradiction ne provoque pas la défaite allemande. Le rapport industriel
 
 Le régime qui voulait créer une langue de commandement doit combattre dans celle qu’il prétend abolir.
 
-## 1945-1949 — Défaite du régime, survie du *Reichisch*
+# 1945-1949 — Défaite du régime, survie du *Reichisch*
 
 L’effondrement de 1945 détruit l’État puriste, mais ne restaure aucune langue originelle.
 
@@ -494,7 +498,7 @@ Le conflit survit sous une forme moins visible : faut-il enseigner aux enfants l
 
 ---
 
-## État du monde au 9 mai 1950
+# État du monde au 9 mai 1950
 
 Le 9 mai 1950, Robert Schuman propose de placer les productions française et ouest-allemande de charbon et d’acier sous une autorité commune.
 
@@ -524,7 +528,7 @@ Au 9 mai 1950, plusieurs tensions restent ouvertes :
 
 ---
 
-## Ce que la France a gagné, perdu et déformé
+# Ce que la France a gagné, perdu et déformé
 
 La France de cette histoire a gagné un empire culturel plus vaste que celui qu’elle avait jamais consciemment projeté.
 

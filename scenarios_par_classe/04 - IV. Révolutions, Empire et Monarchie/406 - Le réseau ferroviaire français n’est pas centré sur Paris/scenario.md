@@ -19,9 +19,9 @@ La divergence n’abolit donc pas la centralisation française. Elle empêche si
 
 ---
 
-## I. 1840-1842 — La querelle de la roue et du filet
+# I. 1840-1842 — La querelle de la roue et du filet
 
-### La crise qui change la carte
+## La crise qui change la carte
 
 Le point de divergence se situe à l’automne 1840.
 
@@ -45,7 +45,7 @@ Dans cette chronologie, Billault prononce devant la Chambre une formule qui devi
 
 La phrase est inventée dans cette branche, mais elle résume le basculement politique.
 
-### La loi du 11 juin 1842
+## La loi du 11 juin 1842
 
 La loi adoptée conserve les grandes lignes du système historique : l’État finance les terrains, les ouvrages d’art et une partie de l’infrastructure ; les compagnies posent les voies, achètent le matériel et exploitent les lignes.
 
@@ -65,9 +65,9 @@ Personne ne mesure encore l’ampleur de la décision.
 
 ---
 
-## II. 1842-1851 — Les villes entrent dans l’âge ferroviaire
+# II. 1842-1851 — Les villes entrent dans l’âge ferroviaire
 
-### Les premières compagnies transversales
+## Les premières compagnies transversales
 
 Les chantiers commencent lentement. La crise financière de 1846, la spéculation et la méfiance des investisseurs retardent plusieurs tronçons. Pourtant, les compagnies régionales disposent d’un avantage décisif : les municipalités et les chambres de commerce peuvent garantir une partie de leurs emprunts.
 
@@ -85,7 +85,7 @@ La liaison Toulouse–Clermont suit Montauban, Cahors, Figeac et Aurillac. Ses r
 
 Paris conserve ses lignes vers Rouen, Orléans, Lille et Strasbourg. Mais les compagnies parisiennes ne peuvent plus capter automatiquement toutes les marchandises circulant entre les régions.
 
-### La révolution de 1848
+## La révolution de 1848
 
 Lorsque la monarchie de Juillet s’effondre en février 1848, Paris reste le lieu de la révolution. Les barricades, la chute du gouvernement et la proclamation de la République se déroulent toujours dans la capitale.
 
@@ -103,7 +103,7 @@ Cette situation ne transforme pas la France en fédération. La majorité des r�
 
 La Constitution de 1848 demeure unitaire. Elle accorde cependant aux grandes villes des pouvoirs élargis pour les travaux publics, les transports et les emprunts municipaux.
 
-### L’élection de Louis-Napoléon Bonaparte
+## L’élection de Louis-Napoléon Bonaparte
 
 Louis-Napoléon remporte toujours l’élection présidentielle de décembre 1848. Son nom, son discours d’ordre et ses promesses sociales séduisent les campagnes.
 
@@ -115,9 +115,9 @@ Le futur empereur ne cherche donc pas à démanteler le réseau de 1842. Il veut
 
 ---
 
-## III. 1852-1870 — Le Second Empire des corridors
+# III. 1852-1870 — Le Second Empire des corridors
 
-### Napoléon III et les métropoles impériales
+## Napoléon III et les métropoles impériales
 
 Après le coup d’État de décembre 1851 et la proclamation de l’Empire, Napoléon III renforce l’autorité des préfets et réduit les libertés politiques. Pourtant, il accélère les grands travaux transversaux.
 
@@ -131,7 +131,7 @@ Une génération d’entrepreneurs régionaux apparaît. Ils ne sont plus oblig�
 
 Les frères Pereire bâtissent une partie de leur puissance à Bordeaux, Lyon et Marseille plutôt que de concentrer leurs opérations dans la capitale. Talabot devient le grand organisateur du corridor entre le Nord et la Méditerranée. Les Rothschild restent influents, mais ils ne peuvent imposer une compagnie unique contrôlant la majorité des grandes lignes.
 
-### La bataille des compagnies
+## La bataille des compagnies
 
 Le système produit une concurrence intense.
 
@@ -145,7 +145,7 @@ En 1861, une administration nationale de compensation ferroviaire est créée à
 
 C’est la première grande administration française installée durablement hors de la capitale pour des raisons d’équilibre territorial.
 
-### Le prix du maillage
+## Le prix du maillage
 
 Le réseau transversal coûte cher.
 
@@ -157,7 +157,7 @@ Les contribuables parisiens dénoncent des voies construites « pour desservir d
 
 Le conflit annonce une constante de cette autre France : la décentralisation ne supprime pas les luttes pour l’argent public. Elle les multiplie.
 
-### Une industrialisation moins concentrée
+## Une industrialisation moins concentrée
 
 Les conséquences économiques sont néanmoins profondes.
 
@@ -173,9 +173,9 @@ La domination parisienne est limitée, mais elle est remplacée par une mosaïqu
 
 ---
 
-## IV. 1870-1900 — La République des grandes villes
+# IV. 1870-1900 — La République des grandes villes
 
-### La guerre franco-prussienne
+## La guerre franco-prussienne
 
 Le réseau transversal améliore la capacité de transport française, mais il ne corrige ni les erreurs de commandement ni l’infériorité de la mobilisation impériale.
 
@@ -195,7 +195,7 @@ Les armées improvisées de la République restent insuffisantes pour vaincre l�
 
 La perte de la capitale est une tragédie, pas une décapitation.
 
-### Strasbourg amputée
+## Strasbourg amputée
 
 Le traité de Francfort retire l’Alsace et une partie de la Lorraine à la France. Le grand axe Nantes–Strasbourg se termine désormais à la frontière allemande.
 
@@ -205,7 +205,7 @@ Chaque train arrêté à Belfort devient un rappel de la défaite.
 
 Le revanchisme français se développe donc moins autour d’une opposition abstraite entre Paris et Berlin qu’autour de la rupture d’un réseau national. Des associations financées par les chambres de commerce entretiennent des liens avec les milieux francophiles d’Alsace-Lorraine.
 
-### La Commune et la peur de la fragmentation
+## La Commune et la peur de la fragmentation
 
 L’insurrection parisienne de 1871 survient toujours. Elle est alimentée par le siège, la radicalisation politique et le refus de la capitulation.
 
@@ -219,7 +219,7 @@ La Commune de Paris est finalement écrasée. Mais elle ne devient pas l’uniqu
 
 Les villes modérées utilisent au contraire la peur de la guerre civile pour réclamer des institutions municipales solides capables de contenir elles-mêmes les révoltes.
 
-### Les institutions de la Troisième République
+## Les institutions de la Troisième République
 
 La Troisième République reste une république parlementaire et unitaire. Les départements sont maintenus. Les préfets conservent des pouvoirs considérables.
 
@@ -231,7 +231,7 @@ Les municipalités gèrent les tramways, le gaz, l’eau, les marchés, les port
 
 Lyon, Lille, Bordeaux, Marseille et Nantes disposent bientôt de véritables administrations techniques. Leurs ingénieurs circulent d’une ville à l’autre et forment une haute fonction publique parallèle à celle des ministères.
 
-### Les banques et les journaux de province
+## Les banques et les journaux de province
 
 La concentration financière parisienne est freinée.
 
@@ -249,7 +249,7 @@ Pendant l’affaire Dreyfus, les fractures politiques varient selon les villes. 
 
 Il n’existe plus une seule conversation nationale, mais plusieurs conversations simultanées reliées par le train.
 
-### La France de 1900
+## La France de 1900
 
 À la fin du siècle, Paris reste la plus grande ville française, le siège du gouvernement, de la diplomatie, des grandes institutions culturelles et d’une industrie du luxe sans équivalent.
 
@@ -263,9 +263,9 @@ Paris demeure la capitale. Elle n’est plus la France à elle seule.
 
 ---
 
-## V. 1900-1918 — La nation des lignes
+# V. 1900-1918 — La nation des lignes
 
-### Une culture polycentrique
+## Une culture polycentrique
 
 La vie culturelle se réorganise.
 
@@ -279,7 +279,7 @@ L’usage du français standard progresse avec l’école, l’armée et le comm
 
 La France est moins uniforme, mais elle n’est pas moins nationale.
 
-### Le revers colonial
+## Le revers colonial
 
 La puissance des ports renforce les groupes favorables à l’expansion coloniale.
 
@@ -293,7 +293,7 @@ Dans l’histoire réelle, il est parfois possible de présenter l’expansion c
 
 La décentralisation intérieure s’accompagne ainsi d’une centralisation brutale dans les territoires colonisés.
 
-### La Première Guerre mondiale
+## La Première Guerre mondiale
 
 En août 1914, le réseau transversal démontre sa valeur militaire.
 
@@ -313,9 +313,9 @@ Le réseau ne rend pas la guerre moins meurtrière. Il empêche seulement l’ef
 
 ---
 
-## VI. 1919-1939 — La République dispersée
+# VI. 1919-1939 — La République dispersée
 
-### Reconstruire sans recentraliser
+## Reconstruire sans recentraliser
 
 Après 1918, la restitution de l’Alsace-Lorraine rétablit la liaison jusqu’à Strasbourg. Le premier train direct Nantes–Strasbourg devient une cérémonie nationale.
 
@@ -327,7 +327,7 @@ La République reste méfiante à l’égard du fédéralisme. Le souvenir de la
 
 La formule française devient paradoxale : **une loi nationale, plusieurs centres d’exécution**.
 
-### Les baronnies métropolitaines
+## Les baronnies métropolitaines
 
 La puissance locale favorise l’apparition de véritables baronnies politiques.
 
@@ -341,7 +341,7 @@ La France devient plus difficile à gouverner rapidement.
 
 En contrepartie, une crise parisienne ne suffit plus à immobiliser le pays.
 
-### L’aéronautique et les nouvelles industries
+## L’aéronautique et les nouvelles industries
 
 Le développement de l’aviation renforce Toulouse, Bordeaux et Nantes.
 
@@ -353,7 +353,7 @@ La crise des années 1930 frappe ces régions de manière inégale. Le textile d
 
 Il n’existe pas de conjoncture française unique. Il existe une addition de crises régionales.
 
-### Le plan de continuité
+## Le plan de continuité
 
 À partir de 1934, la menace aérienne pousse les gouvernements à préparer la dispersion des administrations essentielles.
 
@@ -379,9 +379,9 @@ La querelle reste théorique jusqu’en mai 1940.
 
 ---
 
-## VII. 1940 — Paris tombe, la France continue
+# VII. 1940 — Paris tombe, la France continue
 
-### La percée allemande
+## La percée allemande
 
 L’offensive allemande du 10 mai 1940 n’est pas empêchée par le réseau transversal.
 
@@ -399,7 +399,7 @@ Les industriels protestent. Certains refusent de démonter leurs équipements, c
 
 Le système polycentrique ne produit pas une évacuation ordonnée. Il produit des centaines d’initiatives concurrentes que l’État tente de coordonner.
 
-### Le 14 juin
+## Le 14 juin
 
 Le 14 juin 1940, les troupes allemandes entrent dans Paris.
 
@@ -413,7 +413,7 @@ La différence est psychologique autant que matérielle.
 
 Depuis près d’un siècle, les Français ont appris que la capitale est le premier centre du pays, non son unique incarnation.
 
-### La bataille du gouvernement
+## La bataille du gouvernement
 
 Le 16 juin, le Conseil des ministres se réunit à Clermont-Ferrand dans les locaux prévus par le plan de continuité. Plusieurs ministres arrivent de Bordeaux ou de Lyon. D’autres participent aux discussions par liaison téléphonique sécurisée.
 
@@ -445,7 +445,7 @@ L’appel n’est pas celui d’un dissident.
 
 C’est la parole du gouvernement légal.
 
-### La bataille des nœuds
+## La bataille des nœuds
 
 La France ne renverse pas la situation militaire.
 
@@ -467,9 +467,9 @@ Il n’y a donc ni État français installé à Vichy, ni partage négocié entr
 
 ---
 
-## VIII. 1940-1946 — La République d’Alger
+# VIII. 1940-1946 — La République d’Alger
 
-### Une guerre différente, pas une guerre facile
+## Une guerre différente, pas une guerre facile
 
 La poursuite française de la guerre modifie l’équilibre méditerranéen.
 
@@ -483,7 +483,7 @@ Mais le front méditerranéen est plus favorable aux Alliés. L’Afrique du Nor
 
 La métropole, en revanche, subit une occupation plus directe.
 
-### Une occupation sans Vichy
+## Une occupation sans Vichy
 
 L’absence de Vichy ne signifie pas l’absence de collaboration.
 
@@ -505,7 +505,7 @@ Les représailles allemandes se concentrent sur les villes ferroviaires. Des qua
 
 Le maillage qui a permis la continuité de l’État devient aussi la carte de la répression.
 
-### Alger, capitale provisoire
+## Alger, capitale provisoire
 
 La République installée à Alger se considère comme le gouvernement légal de toute la France.
 
@@ -521,7 +521,7 @@ Le pacte permet de maintenir l’effort de guerre. Il ne résout pas la question
 
 Les colons d’Algérie dénoncent les concessions. Les nationalistes les jugent insuffisantes. Les autorités françaises repoussent les décisions les plus difficiles jusqu’à la libération.
 
-### Le retour
+## Le retour
 
 Les débarquements alliés en Méditerranée puis en Provence sont facilités par la présence française en Afrique du Nord. Marseille et Toulon sont libérées avant Paris.
 
@@ -541,9 +541,9 @@ Cette différence pèsera sur toute l’histoire politique d’après-guerre.
 
 ---
 
-## IX. 1946-1981 — La République des nœuds
+# IX. 1946-1981 — La République des nœuds
 
-### La Constitution de 1946
+## La Constitution de 1946
 
 La nouvelle Constitution réaffirme que la République est une et indivisible. Les fédéralistes restent minoritaires.
 
@@ -564,7 +564,7 @@ Le Sénat devient une chambre des collectivités et des territoires. Il ne dispo
 
 La France reste centralisée par le droit. Elle est décentralisée par ses infrastructures.
 
-### La reconstruction
+## La reconstruction
 
 Le Commissariat au Plan ne raisonne pas seulement en secteurs industriels. Il organise l’investissement par corridors.
 
@@ -578,7 +578,7 @@ Marseille connaît des quartiers portuaires surpeuplés. Lyon voit s’étendre 
 
 Il n’existe pas une seule périphérie française. Il en existe plusieurs.
 
-### La décolonisation
+## La décolonisation
 
 Le Pacte d’Alger rend impossible un simple retour à l’ordre colonial antérieur.
 
@@ -600,7 +600,7 @@ De Gaulle devient président de la République en 1959. Il engage la négociatio
 
 L’Algérie accède à l’indépendance au début des années 1960 après une guerre meurtrière. Les rapatriés se répartissent surtout entre Marseille, Lyon, Toulouse, Montpellier et Bordeaux. Leur arrivée renforce encore le poids politique du Sud.
 
-### Un gaullisme limité
+## Un gaullisme limité
 
 De Gaulle cherche à restaurer l’autorité nationale. Il développe la force nucléaire, conduit une politique étrangère indépendante et modernise l’État.
 
@@ -612,7 +612,7 @@ Le chef de l’État reste élu par un collège composé des parlementaires et d
 
 La France possède donc un exécutif plus stable que la Quatrième République historique, mais moins personnel que la Cinquième.
 
-### Les événements de 1968
+## Les événements de 1968
 
 La crise de 1968 ne se concentre pas sur le Quartier latin.
 
@@ -624,7 +624,7 @@ Le gouvernement négocie ville par ville, branche par branche et réseau par ré
 
 Les accords sociaux sont suivis de réformes universitaires accordant davantage d’autonomie aux établissements.
 
-### Le train à grande vitesse
+## Le train à grande vitesse
 
 Au début des années 1970, le projet de train à grande vitesse provoque une nouvelle bataille.
 
@@ -640,9 +640,9 @@ Le chemin de fer demeure un choix politique avant d’être une simple entrepris
 
 ---
 
-## X. 1981-2026 — Une France sans centre unique
+# X. 1981-2026 — Une France sans centre unique
 
-### La décentralisation sans révolution
+## La décentralisation sans révolution
 
 Les réformes de décentralisation engagées au début des années 1980 ne constituent pas une rupture comparable à celle de l’histoire réelle.
 
@@ -656,7 +656,7 @@ Lyon se méfie de Grenoble et Saint-Étienne. Bordeaux et Toulouse se disputent 
 
 La France n’est pas devenue une fédération de régions historiques. Elle est devenue une coalition de systèmes métropolitains.
 
-### L’intégration européenne
+## L’intégration européenne
 
 Cette organisation favorise l’intégration européenne.
 
@@ -666,7 +666,7 @@ Les gouvernements français défendent régulièrement une Europe polycentrique.
 
 La monnaie unique est soutenue par les banques de Lyon, Lille et Bordeaux, qui espèrent accéder plus facilement aux marchés européens. La Banque de France conserve son siège juridique à Paris, mais plusieurs de ses directions sont réparties entre les grandes métropoles.
 
-### Paris
+## Paris
 
 Paris reste une ville mondiale.
 
@@ -682,7 +682,7 @@ Les provinciaux répondent que cette lenteur est le prix de leur existence polit
 
 ---
 
-## XI. État final — La France au 3 août 2026
+# XI. État final — La France au 3 août 2026
 
 La République française de 2026 compte toujours Paris comme capitale. Elle reste officiellement une République indivisible, dotée d’un gouvernement national, d’une armée unique, d’une fiscalité largement commune et d’un droit uniforme.
 
@@ -708,7 +708,7 @@ Clermont-Ferrand, Dijon, Bourges, Limoges, Reims et plusieurs autres villes joue
 
 Le réseau à grande vitesse permet de voyager de Lille à Marseille, de Bordeaux à Lyon ou de Nantes à Strasbourg sans passer par Paris. Les trains traversant la capitale existent toujours, mais ils ne structurent pas seuls le territoire.
 
-### Les forces de cette France
+## Les forces de cette France
 
 La richesse et les compétences sont mieux réparties.
 
@@ -718,7 +718,7 @@ Le souvenir de 1940 reste central. Chaque année, les cérémonies du 18 juin c�
 
 La résilience est devenue un élément de l’identité nationale.
 
-### Ses faiblesses
+## Ses faiblesses
 
 Cette France est coûteuse.
 
@@ -732,7 +732,7 @@ Les territoires éloignés des grands corridors se considèrent comme les oubli�
 
 La décentralisation n’a pas supprimé les périphéries. Elle les a déplacées.
 
-### Les tensions ouvertes
+## Les tensions ouvertes
 
 Trois conflits dominent la vie politique de 2026.
 
@@ -746,7 +746,7 @@ Le pays conserve donc la structure imaginée en 1842 : aucune ville ne peut gouv
 
 ---
 
-## XII. Conclusion — Ce que la France a gagné, perdu et déformé
+# XII. Conclusion — Ce que la France a gagné, perdu et déformé
 
 Cette autre France a gagné une chose essentielle : la capacité de survivre à la perte de son centre.
 

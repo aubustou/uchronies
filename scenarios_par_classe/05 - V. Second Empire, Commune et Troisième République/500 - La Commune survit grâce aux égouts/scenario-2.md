@@ -1,4 +1,4 @@
-# Le Vatican rouge
+# La Commune survit grâce aux égouts
 
 ## La prémisse
 
@@ -12,7 +12,7 @@ Au XXe siècle, Paris est devenue une sorte de Vatican rouge : petite puissance 
 
 ---
 
-## I. Une victoire qui ne peut pas être militaire
+# I. Une victoire qui ne peut pas être militaire
 
 La Commune ne peut pas battre Versailles sur un champ de bataille. La France de 1871 dispose encore d'une armée régulière, d'officiers, de provinces largement hostiles à l'insurrection parisienne et, surtout, de l'appui indirect de la Prusse victorieuse. Le scénario ne devient plausible que si la Commune cesse très tôt de chercher une bataille décisive et transforme Paris en problème politique international.
 
@@ -28,7 +28,7 @@ Les égouts ne deviennent ni une armée souterraine de milliers d'hommes, ni un 
 
 La Commune adopte une règle qui change toute sa stratégie : **on peut perdre une rue ; on ne doit jamais perdre tous les chemins qui y mènent.**
 
-### Une frontière avant l'heure
+## Une frontière avant l'heure
 
 La décision la plus importante est aussi la moins spectaculaire. Dès avril, la direction des infrastructures ne prépare pas seulement la défense de l'est ouvrier. Elle établit une ligne de repli suivant autant que possible l'enceinte de Thiers, les anciens passages de service, les collecteurs et les points où les égouts croisent les voies ferrées, les canaux ou les caves d'ateliers.
 
@@ -38,9 +38,9 @@ Les défenseurs commencent donc à parler de la « ceinture ». Le mot désigne 
 
 ---
 
-## II. Mai 1871 : la capitale se coupe en deux
+# II. Mai 1871 : la capitale se coupe en deux
 
-### La percée versaillaise et son échec politique
+## La percée versaillaise et son échec politique
 
 Les Versaillais entrent toujours par l'ouest le 21 mai. La porte de Saint-Cloud reste mal gardée ; l'armée de Mac-Mahon dispose d'effectifs, d'artillerie et d'une discipline dont la Garde nationale est dépourvue. Auteuil, Passy, les Champs-Élysées et les quartiers administratifs tombent rapidement.
 
@@ -50,7 +50,7 @@ Le 22 mai, l'effondrement contrôlé d'un branchement sous une rue de l'ouest bl
 
 La Semaine sanglante devient une guerre de plusieurs semaines. Versailles progresse, mais il ne sait plus transformer cette progression en effondrement de la Commune.
 
-### Les deux Paris
+## Les deux Paris
 
 À la fin de mai, une réalité étrange s'impose. L'ouest et une partie du centre sont occupés par l'armée versaillaise. L'est, les faubourgs populaires et plusieurs nœuds de circulation restent communards. Entre les deux, certaines rues changent de mains chaque nuit ; des immeubles ont une cave communarde et un premier étage tenu par des soldats ; des quartiers bourgeois demandent à Versailles de les protéger tout en ravitaillant discrètement leurs domestiques et leurs ateliers dans la zone insurgée.
 
@@ -60,7 +60,7 @@ Versailles contrôle les ministères, les hôtels particuliers, les grands boule
 
 Ce n'est pas une situation stable. Les communards manquent de vivres ; les Versaillais disposent d'une artillerie qu'ils hésitent à employer contre leur propre capitale ; les Prussiens tiennent toujours les approches du nord et de l'est. Mais cette instabilité produit ce que la Commune n'avait jamais eu : du temps.
 
-### Le rôle décisif de Bismarck
+## Le rôle décisif de Bismarck
 
 Bismarck veut une France faible, solvable et désarmée. Il ne veut pas nécessairement une France plongée pendant des années dans une guerre civile qui suspendrait le paiement de l'indemnité et rendrait l'Europe nerveuse. Il a laissé Thiers recevoir les prisonniers français libérés par les Prussiens afin d'écraser l'insurrection ; il ne souhaite pas pour autant que la Prusse devienne le bras armé d'une restauration versaillaise interminable.
 
@@ -72,9 +72,9 @@ Les diplomates britanniques, suisses, belges et américains commencent à propos
 
 ---
 
-## III. Le traité de Vincennes : une indépendance que personne ne voulait
+# III. Le traité de Vincennes : une indépendance que personne ne voulait
 
-### De l'armistice à la séparation
+## De l'armistice à la séparation
 
 L'été 1871 n'apporte pas une victoire spectaculaire. Il apporte l'épuisement. Les communards comprennent qu'ils ne soulèveront pas la province. Thiers comprend qu'il peut reprendre l'est de Paris au prix d'un carnage supplémentaire, mais qu'il lui faudrait ensuite l'administrer dans une ville ruinée, surveiller ses canalisations, payer ses troupes et répondre aux créanciers de la France.
 
@@ -86,7 +86,7 @@ La République française renonce « provisoirement » à exercer ses compétenc
 
 Le mot *provisoire* rassure tout le monde. C'est précisément ce qui permet à la séparation de durer.
 
-### Une frontière de murs, d'eau et de papier
+## Une frontière de murs, d'eau et de papier
 
 La frontière parisienne n'est jamais une belle ligne géométrique. Elle suit les fortifications là où c'est possible ; elle contourne une gare, une prise d'eau, un bassin de réserve ou un atelier sans lequel la capitale ne peut vivre. À plusieurs endroits, elle passe au-dessus d'un collecteur que les deux États doivent entretenir ensemble. Au nord et à l'est, les zones contrôlées par les Prussiens puis restituées compliquent encore son tracé.
 
@@ -94,7 +94,7 @@ On parle bientôt de la *frontière des regards*, parce qu'elle est marquée moi
 
 La frontière devient un grand marché noir, mais aussi un laboratoire administratif. La première institution véritablement commune aux deux États est la Commission des eaux de la Seine. Elle fixe les débits, surveille les épidémies, partage les coûts des réparations et arbitre les crises techniques. Les révolutionnaires la détestent parce qu'elle ressemble à une capitulation technocratique ; les nationalistes français la détestent parce qu'elle reconnaît Paris comme interlocuteur. Elle devient pourtant indispensable.
 
-### Ce que la Commune conserve
+## Ce que la Commune conserve
 
 Le traité ne donne pas aux communards une utopie. Il leur donne une cité pauvre, endommagée, encerclée par un pays hostile et presque dépourvue de terres agricoles. La survie dépend immédiatement du commerce avec la France, de la circulation sur la Seine et de la capacité à convaincre les ouvriers, les artisans et une partie des bourgeois de rester.
 
@@ -114,9 +114,9 @@ La Commune se proclame française par la langue, l'histoire et la population. El
 
 ---
 
-## IV. Faire fonctionner une révolution encerclée
+# IV. Faire fonctionner une révolution encerclée
 
-### Le problème du pain
+## Le problème du pain
 
 Une cité-État de deux millions d'habitants ne peut vivre de proclamations. Le pain, le charbon, la viande, le lait et les matériaux de construction viennent du territoire français. Versailles comprend immédiatement qu'il dispose d'une arme : la douane et les voies de ravitaillement.
 
@@ -126,7 +126,7 @@ Le compromis est froid et durable. La France impose des droits de passage, contr
 
 Cette dépendance transforme l'idéologie communarde. Les discours sur l'abolition immédiate de l'économie marchande deviennent difficiles à soutenir lorsque la farine arrive par train sous sceau douanier. Les plus pragmatiques parlent d'« économie sociale de siège » : une part publique et coopérative très forte, mais aussi des commerces, des échanges et un secteur privé étroitement taxé.
 
-### Les égouts deviennent une administration
+## Les égouts deviennent une administration
 
 Le réseau souterrain ne reste pas longtemps une affaire de conspirateurs. Il faut le nettoyer, ventiler, réparer, mesurer et cartographier. La Commune crée en 1873 un Corps des conduits, service civil doté d'une forte autonomie professionnelle. Les anciens combattants y sont nombreux, mais l'entrée se fait par formation technique et non par fidélité politique.
 
@@ -140,7 +140,7 @@ Cette bureaucratie est l'ironie centrale du régime. La Commune, née contre l'�
 
 Les adversaires du régime les surnomment les *caporaux de l'eau noire*. Les Parisiens, eux, les appellent simplement quand une cave est inondée, qu'une épidémie menace ou qu'un tunnel s'effondre. Le pouvoir communard devient concret parce qu'il sait où passent les eaux usées.
 
-### Une démocratie de guerre qui refuse de mourir
+## Une démocratie de guerre qui refuse de mourir
 
 Le Conseil communal est élu, mais il n'est ni calme ni libéral au sens classique. Les clubs de quartier pèsent sur les élus, les syndicats imposent des mandats, les anciens bataillons gardent un prestige politique et les périodes de tension frontalière justifient des mesures d'exception. Certains journaux sont suspendus ; des réseaux monarchistes ou bonapartistes sont expulsés ; des opposants dénoncent une République qui tolère mal la contradiction lorsqu'elle vient de l'intérieur.
 
@@ -152,9 +152,9 @@ Paris ne devient pas une société sans classes. Il devient une ville où les cl
 
 ---
 
-## V. La France versaillaise : une République contre sa capitale
+# V. La France versaillaise : une République contre sa capitale
 
-### Versailles cesse d'être un refuge temporaire
+## Versailles cesse d'être un refuge temporaire
 
 La République française installe d'abord ses administrations à Versailles comme une solution provisoire. Puis elle construit, agrandit, déplace des ministères, installe des casernes et organise des liaisons ferroviaires qui évitent la Commune. Au bout de dix ans, le provisoire forme un État.
 
@@ -164,7 +164,7 @@ Le paradoxe est que la France versaillaise demeure une République. La restaurat
 
 Elle est parlementaire, centralisée, méfiante envers les grandes villes et particulièrement attentive aux infrastructures. Son ministère de l'Intérieur possède une direction spéciale des réseaux urbains, créée pour prévenir toute autre « sécession des conduits » à Lyon, Marseille, Saint-Étienne ou Lille.
 
-### Le prix de l'anti-Paris
+## Le prix de l'anti-Paris
 
 La séparation de Paris offre à la France certains avantages inattendus. Les gouvernements peuvent moderniser les provinces sans que chaque réforme soit absorbée par les crises de la capitale. Des universités et des industries sont encouragées à s'installer à Lyon, Bordeaux, Lille, Toulouse, Nantes et Marseille. Le chemin de fer est réorienté pour ne plus converger exclusivement vers Paris.
 
@@ -174,7 +174,7 @@ Les ouvriers français regardent Paris avec fascination et méfiance. Les gouver
 
 La frontière ne contient pas l'idée communarde. Elle la rend plus visible.
 
-### Une Allemagne attentive, une Grande-Bretagne prudente
+## Une Allemagne attentive, une Grande-Bretagne prudente
 
 L'Empire allemand devient le garant indirect de la séparation tant qu'elle affaiblit la France. Berlin ne reconnaît pas toujours Paris avec enthousiasme ; il préfère parler de territoire autonome, de ville libre ou de régime spécial. Mais les banques et les industriels allemands apprécient un interlocuteur parisien qui ne peut menacer l'Alsace-Lorraine et qui cherche des partenaires commerciaux.
 
@@ -186,9 +186,9 @@ Paris apprend à faire de sa faiblesse militaire une question diplomatique.
 
 ---
 
-## VI. Le premier Vatican rouge
+# VI. Le premier Vatican rouge
 
-### Une puissance sans territoire profond
+## Une puissance sans territoire profond
 
 À la fin du XIXe siècle, le qualificatif apparaît dans la presse italienne puis allemande : *il Vaticano rosso*. L'expression est moqueuse, mais elle finit par plaire aux Parisiens. Comme le Vatican, la Commune possède un territoire minuscule, une administration dense, des symboles exportables et une influence très supérieure à ses canons. Comme le Vatican, elle reçoit des pèlerins, des exilés, des curieux et des adversaires qui viennent constater que l'institution existe vraiment.
 
@@ -196,7 +196,7 @@ La comparaison s'arrête là. Paris ne possède ni pape ni dogme unique. Ses éc
 
 Un militant italien, allemand, russe ou espagnol peut dire qu'il revient de Paris. Cela ne signifie pas seulement qu'il a lu un livre. Cela signifie qu'il a vu des ateliers coopératifs, des logements municipaux, des réunions de quartier et les tunnels que les Versaillais n'ont pas réussi à fermer.
 
-### L'exil change de direction
+## L'exil change de direction
 
 Dans notre histoire, la défaite de la Commune disperse ses survivants vers Londres, Bruxelles, Genève ou la Nouvelle-Calédonie. Ici, Paris devient le point de concentration de l'exil européen. Les réfugiés politiques y trouvent une ville déjà habituée à protéger des étrangers utiles et une population pour qui la police française est une puissance frontalière, non une autorité naturelle.
 
@@ -204,7 +204,7 @@ Cette ouverture produit des richesses intellectuelles considérables, mais aussi
 
 Le Conseil communal est forcé d'inventer un droit d'asile. Il garantit la protection politique, mais interdit officiellement de préparer depuis Paris des attentats sur le territoire voisin. Cette règle est constamment violée, puis constamment renégociée. Les services français et allemands recrutent des informateurs dans les cafés, les imprimeries et les syndicats. Le Vatican rouge est aussi une capitale d'espionnage.
 
-### Le socialisme s'institutionnalise autrement
+## Le socialisme s'institutionnalise autrement
 
 L'existence de Paris modifie profondément les débats du mouvement ouvrier. Les révolutionnaires n'ont plus seulement l'exemple abstrait d'une insurrection écrasée ; ils ont celui d'un régime qui survit en levant des impôts, en réparant des conduites et en négociant des traités commerciaux. Les réformistes ne peuvent plus dire que la révolution est forcément incapable d'administrer ; les insurrectionnels ne peuvent plus prétendre que l'administration est une trahison en soi.
 
@@ -216,9 +216,9 @@ Cette formule, attribuée à tort à Louise Michel, devient un slogan de la gauc
 
 ---
 
-## VII. 1914 : la guerre contourne Paris, puis l'atteint
+# VII. 1914 : la guerre contourne Paris, puis l'atteint
 
-### Une neutralité impossible
+## Une neutralité impossible
 
 Lorsque la guerre éclate en 1914, Paris se proclame neutre. La Commune ne possède ni les moyens ni l'intérêt de participer à une guerre entre la France versaillaise et l'Allemagne. Elle mobilise toutefois sa garde civique, ferme une partie des accès souterrains et transforme les stations de métro en abris et en hôpitaux.
 
@@ -228,7 +228,7 @@ La bataille de la Marne se déroule différemment dans ses marges. Les armées f
 
 La guerre ne se décide pas à cause de Paris. Elle devient cependant plus lente à l'approche de la capitale.
 
-### La Commune assiégée par les patriotes
+## La Commune assiégée par les patriotes
 
 Pendant les premières années du conflit, la Commune souffre d'un blocus partiel. La France limite les marchandises stratégiques ; l'Allemagne fait pression sur les fournisseurs du nord et de l'est ; les prix explosent. Les Parisiens découvrent que la neutralité n'est pas l'indépendance, mais la vulnérabilité organisée.
 
@@ -238,7 +238,7 @@ Le Conseil communal se déchire. Il finit par adopter une formule ambiguë : ass
 
 Après 1918, les anciens combattants français reprochent à la Commune d'avoir profité de la protection nationale sans payer le prix du sang. Les Parisiens répondent que la France les avait traités comme étrangers depuis 1871. La paix ne referme rien.
 
-### La révolution russe et le choc de 1917
+## La révolution russe et le choc de 1917
 
 La révolution russe place le Vatican rouge devant son plus grand défi idéologique. Les bolcheviks présentent Paris comme une expérience héroïque mais inachevée, trop municipale, trop prudente et trop liée au commerce capitaliste. Les élus parisiens admirent le renversement du tsarisme, mais redoutent la violence d'État et le parti unique.
 
@@ -248,9 +248,9 @@ Ce courant reste minoritaire à l'échelle mondiale. Il a pourtant une influence
 
 ---
 
-## VIII. Les années noires : 1940-1944
+# VIII. Les années noires : 1940-1944
 
-### Le piège géographique
+## Le piège géographique
 
 L'indépendance de Paris ne peut pas la protéger contre une invasion allemande. En 1940, lorsque la France versaillaise s'effondre, la Commune se retrouve encerclée par un territoire contrôlé par l'ennemi ou par des autorités françaises collaboratrices. Sa garde civique n'a aucune chance face à la Wehrmacht.
 
@@ -258,7 +258,7 @@ Le Conseil communal choisit de ne pas livrer bataille dans les rues. Il connaît
 
 Les Allemands entrent dans une capitale étrangère qu'ils considèrent comme une provocation vivante. Ils abolissent les institutions communales, saisissent les coopératives, arrêtent les militants connus et transforment les frontières anciennes en simples limites de police. Le Vatican rouge devient un territoire occupé parmi d'autres, mais sa mémoire donne à l'occupation une dimension particulière : Berlin veut prouver qu'aucune révolution ne survit lorsqu'elle rencontre la force.
 
-### Une Résistance qui connaît déjà le sous-sol
+## Une Résistance qui connaît déjà le sous-sol
 
 L'héritage des égouts ne rend pas la Résistance invincible. Les Allemands surveillent les personnels municipaux, réquisitionnent des plans, installent des grilles et exécutent des otages. Pourtant, les métiers de l'eau, du métro et de la voirie disposent depuis soixante-dix ans d'une culture professionnelle mêlée à la mémoire politique de la Commune.
 
@@ -266,7 +266,7 @@ Les réseaux clandestins utilisent les collecteurs avec parcimonie : passages co
 
 Le régime de Vichy éprouve une hostilité particulière envers la ville. Pour lui, Paris n'est pas seulement un territoire occupé : c'est la preuve qu'une République sociale, laïque et ouvrière peut survivre à côté de la France traditionnelle. La police française participe donc activement aux arrestations, ce qui rend la mémoire de la collaboration encore plus acérée après la guerre.
 
-### Une libération sans ambiguïté
+## Une libération sans ambiguïté
 
 En août 1944, l'insurrection parisienne éclate plus tôt et plus largement. Les anciens réseaux communaux ont une légitimité que le gouvernement provisoire français ne peut ignorer. Les résistants veulent rétablir la Commune ; les gaullistes veulent rétablir la France ; les communistes veulent empêcher que Paris ne soit abandonné à une municipalité réformiste.
 
@@ -276,9 +276,9 @@ La Libération transforme Paris en symbole mondial. Une cité ouvrière, indépe
 
 ---
 
-## IX. Guerre froide : ni Moscou ni Versailles
+# IX. Guerre froide : ni Moscou ni Versailles
 
-### Une capitale communiste qui ne l'est pas tout à fait
+## Une capitale communiste qui ne l'est pas tout à fait
 
 Après 1945, la Commune se définit comme une République sociale pluraliste. Elle nationalise les grands réseaux, protège les coopératives, développe le logement municipal et donne enfin le droit de vote complet aux femmes. Mais elle conserve des élections compétitives, une presse très politisée et un droit de résidence qui attire artistes, scientifiques, militants et réfugiés.
 
@@ -288,7 +288,7 @@ La Commune tire parti de cet équilibre. Elle refuse d'entrer dans l'OTAN comme 
 
 Les agents étrangers plaisantent : à Paris, tout le monde écoute tout le monde, mais personne n'a assez de territoire pour gagner complètement.
 
-### La décolonisation vue depuis les boulevards extérieurs
+## La décolonisation vue depuis les boulevards extérieurs
 
 La France versaillaise conserve un empire colonial plus longtemps qu'elle ne l'aurait voulu. Paris devient le refuge des militants anticoloniaux, algériens, vietnamiens, africains et antillais que la police française ne peut arrêter sans franchir une frontière internationale.
 
@@ -298,7 +298,7 @@ La guerre d'Algérie devient particulièrement dangereuse. Des attentats frappen
 
 Le Vatican rouge acquiert alors une réputation contradictoire : sanctuaire des libérations nationales pour les uns, plateforme de subversion pour les autres. Cette réputation lui assure une audience mondiale, mais abîme durablement la confiance entre Parisiens et Français.
 
-### Mai 1968 comme crise d'État étrangère
+## Mai 1968 comme crise d'État étrangère
 
 En mai 1968, les étudiants français franchissent la frontière pour rejoindre leurs homologues parisiens, et les étudiants parisiens franchissent la leur pour soutenir les grévistes français. La séparation étatique ne résiste pas à la géographie sociale : les usines, les universités, les familles et les transports forment une même agglomération.
 
@@ -310,9 +310,9 @@ La grande conséquence de 1968 est culturelle. La Commune, jusque-là vieille r�
 
 ---
 
-## X. Le Vatican rouge au XXIe siècle
+# X. Le Vatican rouge au XXIe siècle
 
-### Une ville-réseau
+## Une ville-réseau
 
 En 2026, la Commune de Paris couvre essentiellement l'ancienne ville intra-muros, quelques emprises techniques et des corridors négociés. Elle ne possède ni campagne, ni armée lourde, ni autonomie alimentaire. Sa population dépasse deux millions d'habitants, auxquels s'ajoutent chaque jour des centaines de milliers de travailleurs frontaliers français.
 
@@ -320,7 +320,7 @@ Son économie repose sur la finance coopérative, les industries culturelles, la
 
 Le Corps des conduits existe toujours. Il est devenu une administration admirée pour ses ingénieurs et inquiétante pour son goût du secret. Les catastrophes climatiques, les canicules et les pluies extrêmes donnent une importance nouvelle à cette vieille institution : dans une métropole dense, contrôler l'eau reste une question de souveraineté.
 
-### L'influence disproportionnée d'une petite République
+## L'influence disproportionnée d'une petite République
 
 La Commune n'exporte plus une doctrine unique. Elle finance des programmes d'urbanisme, accueille des médiations, protège des journalistes et des opposants, organise des forums syndicaux et forme des élus municipaux venus du monde entier. Ses adversaires dénoncent une diplomatie morale sélective ; ses partisans y voient la preuve qu'une ville peut peser dans le monde sans devenir un État-nation classique.
 
@@ -328,7 +328,7 @@ Les mouvements de gauche latino-américains, les municipalistes européens, les 
 
 La France, dont la capitale reste Versailles, a fini par transformer la rivalité en marque nationale. Les manuels scolaires parlent de « l'exception bicéphale ». Les touristes prennent une ligne rapide de Versailles à Paris et passent deux contrôles symboliquement sévères. Les gouvernements français dénoncent régulièrement l'évasion fiscale ou l'activisme diplomatique de la Commune ; les élus parisiens dénoncent le centralisme français et ses politiques migratoires. Puis les deux signent, comme toujours, un accord sur le métro, la Seine ou l'électricité.
 
-### Les tensions qui demeurent
+## Les tensions qui demeurent
 
 Le Vatican rouge n'est pas un paradis socialiste. Trois tensions dominent sa politique contemporaine :
 

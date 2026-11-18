@@ -1,4 +1,5 @@
-"""Commande `atelier` : sonder le serveur, extraire, transcrire, exporter les schémas, banc d'essai."""
+"""Commande `atelier` : sonder le serveur, extraire, transcrire, exporter les schémas, banc d'essai,
+méthode humaine de comparaison."""
 
 from __future__ import annotations
 
@@ -11,10 +12,11 @@ from dataclasses import replace
 from datetime import UTC, datetime
 from pathlib import Path
 
-from atelier import __version__
+from atelier import __version__, humain
 from atelier.banc import SondeGPU, compare, ecrit_banc, environnement
 from atelier.client import Client, ErreurServeur
 from atelier.config import Config, charge_config
+from atelier.documents import charge_document
 from atelier.domaine import charge_domaine
 from atelier.extraction import Atelier, _resume, lit_json
 from atelier.journal import Chrono, Journal
@@ -219,6 +221,67 @@ def cmd_banc(args: argparse.Namespace, config: Config) -> int:
     return 0
 
 
+def cmd_humain_verifier(args: argparse.Namespace, config: Config) -> int:
+    """Vérifie une saisie humaine comme le code vérifie le modèle, sans rien corriger."""
+    domaine = charge_domaine(config.domaine)
+    code = 0
+    for chemin in args.saisies:
+        saisie = humain.charge_saisie(chemin)
+        texte = charge_document(humain.document_de(saisie, args.racine)).texte
+        problemes = humain.verifie(saisie, texte, list(domaine.categories), list(domaine.types_entite))
+        bloquants = [m for niveau, m in problemes if niveau == humain.BLOQUANT]
+        alertes = [m for niveau, m in problemes if niveau == humain.ALERTE]
+        verdict = "à reprendre" if bloquants else "recevable"
+        print(
+            f"{chemin.name} : {len(saisie['evenements'])} événements, {verdict} "
+            f"({len(bloquants)} bloquant(s), {len(alertes)} alerte(s))"
+        )
+        for message in bloquants:
+            print(f"  - bloquant : {message}")
+        for message in alertes:
+            print(f"  - alerte : {message}")
+        # Une alerte n'empêche pas la mesure : seul un point bloquant fait échouer.
+        code = code or (1 if bloquants else 0)
+    return code
+
+
+def cmd_humain_chrono(args: argparse.Namespace, config: Config) -> int:
+    """Ouvre ou ferme une étape chronométrée dans `humain.csv`."""
+    etape = "stop" if args.scenario == "stop" else args.etape
+    scenario = None if args.scenario == "stop" else args.scenario
+    if etape is None:
+        raise ValueError("préciser l'étape : lecture, saisie ou verification, ou `atelier humain chrono stop`")
+    for message in humain.chrono(args.fichier, scenario, etape, args.relecteur, datetime.now().astimezone()):
+        print(message)
+    return 0
+
+
+def cmd_humain_comparer(args: argparse.Namespace, config: Config) -> int:
+    """Confronte chaque saisie aux références et aux passes du modèle sur le même document."""
+    temps = humain.lit_temps(args.temps)
+    confrontations = []
+    for chemin in args.saisies:
+        saisie = humain.charge_saisie(chemin)
+        document = humain.document_de(saisie, args.racine)
+        confrontations.append(
+            humain.confronte(
+                saisie,
+                document,
+                humain.references_de(document, args.references),
+                humain.passes_de(document, args.passes),
+                temps,
+            )
+        )
+    args.sortie.mkdir(parents=True, exist_ok=True)
+    chemin_json = args.sortie / "humain.json"
+    chemin_json.write_text(json.dumps(confrontations, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    chemin_md = args.sortie / "humain.md"
+    chemin_md.write_text(humain.rapport_markdown(confrontations), encoding="utf-8")
+    for chemin in (chemin_json, chemin_md):
+        print(f"→ {chemin}")
+    return 0
+
+
 def cmd_interface(args: argparse.Namespace, config: Config) -> int:
     """Sert l'interface de consultation et de correction, sur la boucle locale seulement."""
     from atelier.interface import serveur
@@ -260,6 +323,35 @@ def main(argv: list[str] | None = None) -> int:
         help="dossier de références rangées à l'écart du corpus (champ `document`)",
     )
     banc.set_defaults(action=cmd_banc)
+    methode = sous.add_parser("humain", help="méthode humaine sans IA : vérifier, chronométrer, confronter au banc")
+    actions = methode.add_subparsers(dest="action_humaine", required=True)
+    racine = {"type": Path, "default": Path(".."), "help": "racine du dépôt, d'où partent les chemins `document`"}
+    verifier = actions.add_parser("verifier", help="vérifie une saisie comme le code vérifie le modèle")
+    verifier.add_argument("saisies", nargs="+", type=Path)
+    verifier.add_argument("--racine", **racine)
+    verifier.set_defaults(action=cmd_humain_verifier)
+    chronometre = actions.add_parser("chrono", help="ouvre une étape dans humain.csv (ferme la précédente), ou `stop`")
+    chronometre.add_argument("scenario", help="numéro du scénario, ou `stop`")
+    chronometre.add_argument("etape", nargs="?", choices=humain.ETAPES, help="lecture, saisie ou verification")
+    chronometre.add_argument("--fichier", type=Path, default=Path("seance-humaine/humain.csv"))
+    chronometre.add_argument("--relecteur", default="relecteur")
+    chronometre.set_defaults(action=cmd_humain_chrono)
+    comparer = actions.add_parser("comparer", help="saisie face aux références et aux passes du modèle")
+    comparer.add_argument("saisies", nargs="+", type=Path)
+    comparer.add_argument("--racine", **racine)
+    comparer.add_argument(
+        "--references",
+        type=Path,
+        action="append",
+        default=[],
+        help="dossier de références (répétable : references, references/brouillons)",
+    )
+    comparer.add_argument(
+        "--passes", type=Path, action="append", default=[], help="dossier où chercher les resultat.json (répétable)"
+    )
+    comparer.add_argument("--temps", type=Path, default=Path("seance-humaine/humain.csv"))
+    comparer.add_argument("--sortie", type=Path, default=Path("seance-humaine/mesure"))
+    comparer.set_defaults(action=cmd_humain_comparer)
     interface = sous.add_parser("interface", help="consulter, corriger et exporter les résultats dans un navigateur")
     interface.add_argument("dossiers", nargs="*", type=Path, help="dossiers à parcourir (par défaut : dossier_travail)")
     interface.add_argument(

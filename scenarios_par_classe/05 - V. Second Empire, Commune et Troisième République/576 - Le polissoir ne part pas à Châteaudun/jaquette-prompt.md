@@ -1,0 +1,5 @@
+# Prompt de la jaquette
+
+Image créée avec l’outil intégré imagegen. Source finale : `jaquette.png`, PNG 1024 × 1536.
+
+Illustration historique picturale et cinématographique sobre, format portrait 2:3. Gohory en Beauce, septembre 1898. Au premier plan, un bloc massif de grès néolithique avec plusieurs rainures de polissage usées reste dans la terre au bord d’un champ labouré. Un cultivateur d’environ 47 ans, en casquette, gilet et vêtements de travail ruraux de 1898, se tient fermement près du bloc. Un instituteur en veste sombre prend des mesures avec une ficelle et un cahier sans inscription visible. Un chariot agricole en bois vide attend près d’une barrière. Horizon plat de Beauce, village discret au loin, lumière oblique d’automne, terre brune et grès gris chaud. La pierre domine la composition ; tension calme entre propriété et savoir. Matières sensibles, lisibilité en vignette, vêtements et objets historiquement crédibles. Aucune scène héroïque, aucune architecture mégalithique imaginaire. Aucun texte, titre, lettre lisible, logo, signature ni filigrane.
