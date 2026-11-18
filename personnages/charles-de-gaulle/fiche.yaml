@@ -1,6 +1,8 @@
 schema_version: 1
 slug: charles-de-gaulle
 nom: Charles de Gaulle
+alias:
+- Le Général
 fictif: false
 nom_de_tri: Gaulle, Charles de
 qualite: Militaire, résistant, homme d'État et écrivain français
