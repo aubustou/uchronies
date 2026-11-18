@@ -64,10 +64,10 @@ qui a déjà provoqué des conflits par des démonstrations de force, souhaite s
 désordre ne compromette la régularité du tribut et son propre rapport à la Syrie.
 
 Les disciples ne forment pas une armée. Certains attendent une délivrance prochaine ; d'autres
-espèrent seulement que le maître pourra parler dans le Temple. Pierre comprend les habitudes
-des hommes du lac, pas les intrigues du prétoire. Jacques, frère de Jésus, connaît mieux les
-familles de Jérusalem. Marie de Magdala est reçue dans plusieurs maisons de pèlerins et sait
-combien une rumeur peut faire déplacer une rue entière avant que les chefs ne prennent parole.
+espèrent seulement que le maître pourra parler dans le Temple. Les sources permettent de les
+situer autour de Jésus, mais non de leur attribuer déjà les réseaux qu'ils acquerront dans cette
+branche. Pierre connaît les hommes du lac ; Jacques, dont le rôle à Jérusalem n'est attesté que
+plus tard, et Marie de Magdala sont encore des relais incertains parmi les pèlerins.
 
 ## La divergence
 
@@ -87,7 +87,7 @@ fermée. Ceux qui espéraient une arrestation propre découvrent qu'ils ont orga
 À la porte orientale, un officier du Temple exige que Jésus soit retenu jusqu'au matin. Des
 pèlerins galiléens répondent que nul ne peut le livrer sans que l'accusation soit dite. Une
 partie des gardes, qui veut éviter que les Romains n'entrent dans l'enceinte sacrée, forme une
-chaîne entre la foule et les agents sacerdotaux. Pierre dégaine un couteau ; Jésus lui ordonne
+chaîne entre la foule et les agents sacerdotaux. Pierre dégaine une épée courte ; Jésus lui ordonne
 de le ranger. Ce geste, vu par des centaines de personnes, prive les prêtres du récit d'une
 conspiration armée et donne au refus de la garde une apparence de maintien de l'ordre.
 
@@ -258,8 +258,9 @@ chapitre. Pierre souhaite qu'un témoin des premiers jours soit préféré aux n
 accepte le mécanisme, à condition que le roi n'écrive pas de doctrine nouvelle pour le lier.
 Judas, devenu responsable des comptes, rappelle que la succession se jouera aussi dans les
 réserves de grain. Il est écarté du trésor quand des accusateurs affirment qu'il a détourné des
-fonds ; aucun texte ne prouve sa faute, et son nom devient dans la mémoire du Royaume celui de
-l'homme qui avait demandé des comptes à tous.
+fonds. L'évangile de Jean porte une accusation semblable contre lui, sans fournir de témoignage
+indépendant ; son nom devient dans la mémoire du Royaume celui de l'homme qui avait demandé des
+comptes à tous.
 
 ## La mort du roi
 
@@ -442,7 +443,7 @@ Les persécutions n'ont pas disparu, elles changent de grammaire. Un gouverneur 
 maison messianique explique qu'elle dissimule des fonds, dérobe des contribuables ou incite les
 gens à nier le serment civique. Les victimes répondent qu'un pouvoir qui exige toute loyauté cesse
 d'être le serviteur du peuple. Les deux camps parlent de sécurité et de comptes plutôt que de la
-vérité d'un dieu mort.
+fidélité à un roi disparu.
 
 Cette dispute donne une place inhabituelle aux archives. Une lettre saisie, un registre de dons
 ou un nom dans une liste de pèlerins peut sauver ou condamner un groupe. Les communautés apprennent
@@ -489,10 +490,11 @@ abolir l'antijudaïsme.
 ## L'islam et la cité du pacte
 
 L'apparition de l'islam au VIIe siècle rencontre un Proche-Orient où Jérusalem est déjà le
-siège d'une royauté juive messianique, liée à Rome mais limitée par ses propres conseils. Les
+siège d'une royauté juive messianique, héritière d'anciens pactes romains mais alors placée dans
+l'orbite de Constantinople et limitée par ses propres conseils. Les
 conquérants arabes ne trouvent pas une capitale byzantine chrétienne à arracher, mais une ville
 de pèlerinage dont les habitants ont l'habitude de négocier des statuts. Après plusieurs sièges
-et des batailles sur les routes, un pacte de 641 reconnaît les lieux de prière des musulmans et
+et des batailles sur les routes, un pacte de 638 reconnaît les lieux de prière des musulmans et
 un tribut partagé, en échange de la neutralité de Jérusalem dans les guerres syriennes.
 
 La coexistence est instable. Les rois du Royaume demandent l'aide de Constantinople lorsque les
@@ -503,7 +505,7 @@ pacifique : elle déplace les guerres vers les routes, les ports et les droits d
 
 # IX. 732-1095 — La France découvre une monarchie à distance
 
-## Les capétiens et la couronne vide
+## Les Carolingiens et la couronne vide
 
 Dans les royaumes francs, le messianisme venu de Jérusalem reste une source de textes et de
 prestige, non une administration supranationale. Les Carolingiens financent des écoles de
@@ -565,11 +567,12 @@ que tout corps intermédiaire peut fermer sa porte.
 
 Cette lente diffusion de l'écrit explique pourquoi la monarchie française ne peut jamais saisir
 tout à fait l'héritage de Jérusalem. Elle possède les notaires, les armées et les routes, pas les
-milliers de versions lues dans les marchés. Lorsque le roi prétend parler au nom du serviteur
-couronné, quelqu'un trouve presque toujours une autre copie pour répondre que servir commence par
-écouter ceux qui ne peuvent pas payer.
+versions recopiées et commentées dans chaque école, hospice ou confrérie. Lorsque le roi prétend
+parler au nom du serviteur couronné, quelqu'un trouve presque toujours un autre manuscrit pour
+répondre que servir commence par écouter ceux qui ne peuvent pas payer.
 
-Cet espace de discussion ne doit pas être idéalisé. Lire exige du temps, des maîtres et du papier.
+Cet espace de discussion ne doit pas être idéalisé. Lire exige du temps, des maîtres et des
+supports coûteux, le plus souvent du parchemin dans l'Occident de cette période.
 Les plus pauvres parlent par des récits rapportés et par des gestes collectifs, rarement par des
 traités. Leur entrée dans la politique reste coûteuse ; elle dépend d'un atelier, d'une paroisse,
 d'une famille ou d'une révolte capable de tenir assez longtemps pour se faire entendre.
@@ -578,19 +581,13 @@ La couronne vide demeure ainsi un objet de lettrés et de foules. Elle permet de
 puissant ; elle ne donne jamais à chacun le même pouvoir de le faire. C'est dans cet écart que
 la France moderne cherchera, bien plus tard, ses lois de publicité et ses procédures de recours.
 
-Mais la procédure ne nourrit pas seule une ville assiégée.
-
-Elle peut toutefois empêcher que le pain serve d'abord aux puissants.
-
-Elle ne peut pas garantir qu'il y en aura assez.
-
 # X. 1095-1453 — Les rois contre les lecteurs
 
 ## Une réforme sans pape
 
-La diffusion de l'écrit change la vieille Règle des témoins. Des lecteurs laïcs comparent les
-actes des évêques, les comptes des hôpitaux et les chroniques des rois aux paroles attribuées à
-Jésus. Ils ne peuvent faire appel à Rome ; ils organisent des assemblées de villes et réclament
+La diffusion de l'écrit étend la vieille exigence de publicité des comptes. Des lecteurs laïcs
+comparent les actes des évêques, les comptes des hôpitaux et les chroniques des rois aux paroles
+attribuées à Jésus. Ils ne peuvent faire appel à Rome ; ils organisent des assemblées de villes et réclament
 que les réserves soient vérifiées devant ceux qui les financent. Le pouvoir répond en qualifiant
 ces pratiques de désordre plutôt que d'hérésie.
 
@@ -693,7 +690,7 @@ accueille après la guerre des réfugiés juifs et des négociateurs arabes. Ell
 question des terres, de l'eau ou des mémoires. Son statut particulier évite la partition exacte
 de notre monde, mais crée une Fédération du Jourdain où les conseils locaux se bloquent, où les
 forces de sécurité sont accusées de protéger les quartiers riches, et où chaque parti invoque
-le pacte de 30 comme un titre de propriété.
+le compromis de l'été 31 comme un titre de propriété.
 
 En France, les migrations venues du Maghreb, du Proche-Orient et d'Afrique subsaharienne
 transforment des traditions religieuses déjà habituées à la pluralité juridique. Elles ne font
