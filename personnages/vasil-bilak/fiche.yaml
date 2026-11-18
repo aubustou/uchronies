@@ -1,0 +1,13 @@
+schema_version: 1
+slug: vasil-bilak
+nom: Vasiľ Biľak
+fictif: false
+nom_de_tri: Biľak, Vasiľ
+qualite: Dirigeant communiste slovaque opposé à la libéralisation du Printemps de Prague
+alias:
+- Biľak
+- Vasil Bilak
+naissance: '1917'
+mort: '2014'
+liens:
+  wikidata: Q1420607

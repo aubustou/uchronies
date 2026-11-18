@@ -1,0 +1,13 @@
+schema_version: 1
+slug: alexander-dubcek
+nom: Alexander Dubček
+fictif: false
+nom_de_tri: Dubček, Alexander
+qualite: Premier secrétaire du Parti communiste tchécoslovaque au moment du Printemps de Prague
+alias:
+- Dubček
+- Alexander Dubcek
+naissance: '1921'
+mort: '1992'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alexander_Dubček

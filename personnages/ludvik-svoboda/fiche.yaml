@@ -1,0 +1,12 @@
+schema_version: 1
+slug: ludvik-svoboda
+nom: Ludvík Svoboda
+fictif: false
+nom_de_tri: Svoboda, Ludvík
+qualite: Général et président de la Tchécoslovaquie à partir de 1968
+alias:
+- Svoboda
+naissance: '1895'
+mort: '1979'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ludvík_Svoboda

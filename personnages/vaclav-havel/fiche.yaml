@@ -1,0 +1,12 @@
+schema_version: 1
+slug: vaclav-havel
+nom: Václav Havel
+fictif: false
+nom_de_tri: Havel, Václav
+qualite: Dramaturge et dissident tchécoslovaque, défenseur des libertés civiques
+alias:
+- Havel
+naissance: '1936'
+mort: '2011'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Václav_Havel

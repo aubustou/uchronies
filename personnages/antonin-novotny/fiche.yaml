@@ -1,0 +1,12 @@
+schema_version: 1
+slug: antonin-novotny
+nom: Antonín Novotný
+fictif: false
+nom_de_tri: Novotný, Antonín
+qualite: Dirigeant communiste tchécoslovaque auquel Dubček succède à la tête du parti en 1968
+alias:
+- Novotný
+naissance: '1904'
+mort: '1975'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Antonín_Novotný

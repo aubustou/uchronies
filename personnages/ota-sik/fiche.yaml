@@ -1,0 +1,12 @@
+schema_version: 1
+slug: ota-sik
+nom: Ota Šik
+fictif: false
+nom_de_tri: Šik, Ota
+qualite: Économiste tchécoslovaque et artisan des réformes économiques du Printemps de Prague
+alias:
+- Šik
+naissance: '1919'
+mort: '2004'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ota_Šik

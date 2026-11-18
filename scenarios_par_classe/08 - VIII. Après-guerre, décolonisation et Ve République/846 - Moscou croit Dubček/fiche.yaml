@@ -2,14 +2,31 @@ schema_version: 2
 numero: '846'
 slug: moscou-croit-dubcek
 titre: Moscou croit Dubček
-resume: Pas d’invasion en 1968.
-date_divergence: '1968'
-precision_date: annee
+resume: >-
+  Le 17 août 1968, Brejnev ajourne l’invasion en échange du maintien de Prague
+  dans le pacte de Varsovie. Le Printemps de Prague se poursuit sous contrôle
+  soviétique et ouvre la voie à une fédération tchèque et slovaque qui survit
+  à la fin du bloc de l’Est et entre unie dans l’Union européenne.
+date_divergence: '1968-08-17'
+precision_date: jour
+lieux_divergence:
+  - nom: Kremlin de Moscou
+    latitude: 55.7517
+    longitude: 37.6178
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  En août 1968, Leonid Brejnev renonce à l’invasion de la Tchécoslovaquie et laisse Alexander Dubček poursuivre le Printemps de Prague sous surveillance soviétique.
+  Le 17 août 1968, Brejnev retire du dossier soumis au bureau politique
+  l’ordre d’envahir la Tchécoslovaquie. Il mise sur la parole de Dubček :
+  Prague reste dans le pacte de Varsovie et accepte un suivi bilatéral de
+  ses engagements militaires. Sous cette tutelle, la fédéralisation, la liberté
+  de la presse et les conseils d’entreprise avancent au prix de compromis.
+  Le récit suit ces réformes à la radio de Prague, dans les ateliers de Košice
+  et dans les écoles de langue hongroise de Komárno. Quand le bloc de l’Est
+  se défait, les deux républiques renégocient le partage des pouvoirs et des
+  ressources. Elles rejoignent ensemble l’OTAN en 1999 et l’Union européenne
+  le 1er mai 2004.
 notes_conception: >-
   Permettre à la fédéralisation tchécoslovaque et au socialisme réformateur de devenir durables.
 publication:
@@ -20,16 +37,49 @@ classement:
   classe: VIII
   periode: Après-guerre, décolonisation et Ve République
   plausibilite: historique
-  echelle: regionale
+  echelle: europeenne
   dominantes:
   - politique
   - institutionnelle
+  - economique
+  - sociale
   tonalites:
   - ambigue
+editorial:
+  question_centrale: >-
+    Une fédération réformée sous tutelle soviétique peut-elle rester unie
+    lorsque cette tutelle disparaît ?
+  singularite: >-
+    De la bande d’un studio de Prague aux livres de paie de Košice et aux
+    dossiers scolaires de Komárno, le récit suit les effets concrets de
+    l’autonomie fédérale et de la représentation des salariés jusqu’en 2004.
+  conflit_structurant: >-
+    Prague doit préserver ses libertés nouvelles sous le contrôle de Moscou,
+    puis maintenir la solidarité entre deux républiques qui se disputent
+    les recettes, les compétences et le coût de la reconversion industrielle.
+  motifs:
+  - idee-devenue-institution
+  - centre-contre-peripherie
+  - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+  - alexander-dubcek
+  - leonid-brejnev
+  - ludvik-svoboda
+  - oldrich-cernik
+  - vera-horska
+  - jan-kovac
+  - ilona-varga
+  - jana-benesova
+  - karel-toman-846
+  - vaclav-havel
+  - ota-sik
+  - vasil-bilak
+  - antonin-novotny
+  - mikhail-gorbatchev
   organisations:
   - acierie-de-kosice
   - armee-tchecoslovaque
