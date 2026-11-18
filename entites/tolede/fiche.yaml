@@ -1,0 +1,6 @@
+schema_version: 1
+slug: tolede
+nom: "Tolède"
+type: lieu
+alias:
+  - "Toletum"

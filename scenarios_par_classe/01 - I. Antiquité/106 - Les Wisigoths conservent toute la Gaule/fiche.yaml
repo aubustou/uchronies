@@ -8,6 +8,55 @@ entites:
   personnages:
   - alaric-ier
   - honorius
+  organisations:
+  - basilique-saint-martin-de-tours
+  - burgondes
+  - cites-provinciales-de-lempire-romain
+  - concile-dagde
+  - eglises-de-gaule
+  - empire-romain
+  - francs
+  - huns
+  - royaume-ostrogoth
+  - royaume-wisigoth
+  - sueves
+  - vandales
+  lieux:
+  - afrique
+  - agde
+  - aquitaine-antique
+  - aquitaine-seconde
+  - arles
+  - atlantique
+  - auvergne
+  - barcelone
+  - bordeaux
+  - clermont-auvergne
+  - detroit-de-gibraltar
+  - gades
+  - garonne
+  - gaule
+  - hispanie
+  - loire
+  - mediterranee
+  - merida
+  - narbonne
+  - paris
+  - peninsule-italienne
+  - poitiers
+  - pyrenees
+  - ravenne
+  - reims
+  - rhin
+  - rhone
+  - rome-ville
+  - soissons
+  - tarragone
+  - tolede
+  - toulouse
+  - tours
+  - treves
+  - vouille
 precision_date: annee
 source_idee:
   type: originale
@@ -27,8 +76,8 @@ notes_conception: |-
 
   Le second volet, 108, prolonge ce royaume face aux Vandales puis aux armées arabes et en déploie les conséquences de longue durée. Ne pas épuiser ici ces crises ultérieures.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:

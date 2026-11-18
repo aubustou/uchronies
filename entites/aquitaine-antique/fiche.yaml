@@ -1,0 +1,6 @@
+schema_version: 1
+slug: aquitaine-antique
+nom: "Aquitaine"
+type: lieu
+alias:
+  - "Aquitaine romaine"

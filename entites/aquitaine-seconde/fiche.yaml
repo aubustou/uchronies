@@ -1,0 +1,9 @@
+schema_version: 1
+slug: aquitaine-seconde
+nom: "Aquitaine Seconde"
+type: lieu
+alias:
+  - "Aquitania Secunda"
+qualite: "Province de la Gaule à la fin de l’Empire romain d’Occident"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Aquitaine_seconde

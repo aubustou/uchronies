@@ -1,0 +1,7 @@
+schema_version: 1
+slug: clermont-auvergne
+nom: "Clermont d’Auvergne"
+type: lieu
+alias:
+  - "Clermont"
+qualite: "Cité de l’Auvergne tardo-antique, sur le site de Clermont-Ferrand"

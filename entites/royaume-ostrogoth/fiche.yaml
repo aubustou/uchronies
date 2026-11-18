@@ -1,0 +1,8 @@
+schema_version: 1
+slug: royaume-ostrogoth
+nom: "Royaume ostrogoth"
+type: etat
+alias:
+  - "Italie ostrogothique"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Royaume_ostrogoth

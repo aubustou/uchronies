@@ -1,0 +1,6 @@
+schema_version: 1
+slug: merida
+nom: "Mérida"
+type: lieu
+alias:
+  - "Emerita Augusta"
