@@ -1,0 +1,14 @@
+schema_version: 1
+slug: albert-roche
+nom: Albert Séverin Roche
+alias:
+  - Albert Roche
+  - Le premier soldat de France
+fictif: false
+nom_de_tri: Roche, Albert
+qualite: Soldat français de la Première Guerre mondiale, dit « premier soldat de France »
+naissance: '1895-03-05'
+mort: '1939-04-14'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Albert_S%C3%A9verin_Roche
+  wikidata: Q16626129

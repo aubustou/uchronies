@@ -9,6 +9,10 @@ resume: >-
   mythologie à une légende déjà invraisemblable.
 date_divergence: '1939-04-14'
 precision_date: jour
+lieux_divergence:
+  - nom: Ancienne poudrerie nationale de Sorgues, France
+    latitude: 43.9965
+    longitude: 4.8661
 source_idee:
   type: originale
   auteur: moi
@@ -343,9 +347,20 @@ notes_conception: |-
   C’était bien lui.
 entites:
   personnages:
+    - albert-roche
+    - etienne-chabert
+    - henri-aymard
     - joseph-darnand
-  personnages_libres:
-    - Albert Roche
+    - odette-roussin
+    - marius-arnaud
+    - auguste-vial
+    - lucien-combe
+  organisations:
+    - 27e-bataillon-de-chasseurs-alpins
+    - forces-francaises-de-linterieur
+    - milice-francaise
+    - resistance-francaise
+    - wehrmacht
 publication:
   format: scenario
   statut: publie
@@ -363,6 +378,40 @@ classement:
   tonalites:
     - ambigue
     - epique
+editorial:
+  question_centrale: >-
+    Le prestige acquis au combat peut-il transmettre un savoir sans devenir
+    un droit à commander ?
+  singularite: >-
+    Cette micro-uchronie refuse de faire d’Albert Roche un homme providentiel :
+    sa survie ne change ni l’Occupation ni la Libération, mais quelques gestes
+    appris de lui déplacent le bilan humain d’un maquis et fabriquent une
+    seconde légende locale.
+  conflit_structurant: >-
+    Roche enseigne la préparation, la patience et le renoncement, tout en
+    restant tenté par les coups d’éclat qui ont fait sa gloire ; ceux qu’il a
+    formés doivent apprendre à lui résister pour préserver son propre héritage.
+  motifs:
+    - homme-providentiel
+    - les-savoirs-que-personne-ne-lisait
 relations:
   variantes: []
   scenarios_apparentes: []
+jaquette:
+  outil: image_gen
+  prompt: >-
+    Use case: historical-scene. Jaquette éditoriale d’uchronie, peinture
+    réaliste et sobre, portrait 1024 × 1536. Drôme provençale, soir d’hiver
+    1944 : au seuil d’une grange de pierre, Albert Roche, vétéran de 49 ans en
+    vêtements civils sombres et usés, se penche sur une carte sans texte
+    lisible pour instruire quatre jeunes maquisards. Odette Roussin se tient
+    près de sacs de toile, d’un carnet fermé et d’une vieille camionnette de
+    livraison. Au-delà, route sinueuse, collines froides et lueurs lointaines
+    d’une patrouille. Lanterne ambrée contre crépuscule bleu, tension retenue,
+    observation et coût humain. Matériel plausible de 1944, armes baissées et
+    secondaires, aucune violence, pose triomphale, croix gammée, inscription,
+    signature ni filigrane.
+  description: >-
+    Dans une grange de la Drôme en 1944, Albert Roche transmet son expérience
+    à des maquisards tandis qu’une patrouille approche au loin.
+  creation: Illustration originale générée avec l’outil imagegen.
