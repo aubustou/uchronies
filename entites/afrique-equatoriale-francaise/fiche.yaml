@@ -1,0 +1,8 @@
+schema_version: 1
+slug: afrique-equatoriale-francaise
+nom: Afrique équatoriale française
+type: lieu
+alias:
+- AEF
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Afrique-Équatoriale_française

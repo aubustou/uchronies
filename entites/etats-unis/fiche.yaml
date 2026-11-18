@@ -1,0 +1,6 @@
+schema_version: 1
+slug: etats-unis
+nom: États-Unis
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/États-Unis

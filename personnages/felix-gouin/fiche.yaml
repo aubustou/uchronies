@@ -1,0 +1,10 @@
+schema_version: 1
+slug: felix-gouin
+nom: Félix Gouin
+fictif: false
+nom_de_tri: Gouin, Félix
+qualite: Avocat, député socialiste et président du Gouvernement provisoire en 1946
+naissance: '1884-10-04'
+mort: '1977-10-25'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Félix_Gouin

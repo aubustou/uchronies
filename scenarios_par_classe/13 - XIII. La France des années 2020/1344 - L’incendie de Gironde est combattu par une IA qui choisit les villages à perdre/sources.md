@@ -1,0 +1,8 @@
+# Sources
+
+- Préfecture de la Gironde, « [Incendies en cours en Gironde : point le 15 juillet 2022 à 13 h](https://www.gironde.gouv.fr/layout/set/print/Actualites/Communiques-de-presse/Communiques-de-presse-2022/Juillet-2022/Incendies-en-cours-en-Gironde-point-le-15-juillet-a-13h00) », 15 juillet 2022, consulté le 18 novembre 2026. Le communiqué donne plus de 7 650 hectares brûlés à la mi-journée.
+- Préfecture de la Gironde, [*Retour d’expérience des incendies de Gironde et des Landes*](https://www.gironde.gouv.fr/contenu/telechargement/64007/426953/file/RETEX%2Bincendies%2B-%2BGironde%2Bet%2BLandes%2B-%2Boctobre%2B2022.pdf), octobre 2022, consulté le 18 novembre 2026. Le rapport documente le contexte et la chronologie des feux réels.
+- Assemblée nationale, « [Table ronde sur la gestion des incendies survenus en Gironde pendant l’été 2022](https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/micpciv/l16micpciv2324007_compte-rendu.pdf) », mission d’information sur les capacités d’anticipation et d’adaptation de notre modèle de protection et de sécurité civiles, 23 novembre 2023, consulté le 18 novembre 2026. L’audition situe le poste de commandement opérationnel à Landiras, puis son déplacement vers Villandraut et Langon, sans en préciser l’adresse.
+- IGN, « [Landiras](https://www.geoportail.gouv.fr/carte?c=-0.4153,44.5668&z=15) », Géoportail, consulté le 18 novembre 2026. Le repère de la fiche représente la commune et ne prétend pas localiser le poste de commandement.
+
+Sillage, ses concepteurs et utilisateurs, les trois villages, les victimes, les décisions, la loi de 2027 et les conséquences ultérieures appartiennent à la fiction. Les comparaisons de plans et les bilans de cette branche ne décrivent pas les incendies historiques.

@@ -1,0 +1,6 @@
+schema_version: 1
+slug: securite-sociale
+nom: Sécurité sociale
+type: institution
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sécurité_sociale_en_France

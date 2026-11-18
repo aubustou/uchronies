@@ -1,0 +1,8 @@
+schema_version: 1
+slug: union-pour-la-democratie-francaise
+nom: Union pour la démocratie française
+type: organisation
+alias:
+- UDF
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Union_pour_la_démocratie_française

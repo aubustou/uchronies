@@ -1,0 +1,6 @@
+schema_version: 1
+slug: hotel-de-matignon
+nom: Hôtel de Matignon
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hôtel_de_Matignon
