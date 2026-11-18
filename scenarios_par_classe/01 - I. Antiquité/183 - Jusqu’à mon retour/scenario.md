@@ -132,7 +132,7 @@ Il essaie.
 
 La première année, il tombe malade à deux reprises, d’une fièvre qui lui laisse le corps brisé mais ne l’emporte pas.
 
-La deuxième, il cesse de vieillir comme les autres hommes de son âge.
+La deuxième, il s’aperçoit qu’il ne vieillit plus au rythme des autres hommes de son âge : son corps avance encore, mais avec une lenteur que personne autour de lui ne partage.
 
 La troisième, une série de petites nécessités le pousse hors de Jérusalem : une dette, une rixe, un chantier qui ferme, puis la peur absurde de croiser sa mère et de lui montrer le même visage.
 
@@ -145,13 +145,13 @@ Au début, Isaac imagine une maladie lente.
 
 Il consulte un guérisseur de Césarée qui lui vend des feuilles amères et lui conseille de remercier Dieu pour sa vigueur.
 
-Il travaille dans les ports, dort dans des entrepôts et évite les connaissances qui pourraient remarquer que son visage ne change pas.
+Il travaille dans les ports, dort dans des entrepôts et évite les connaissances qui pourraient remarquer que son visage change à peine.
 
 Les décennies ne lui donnent ni richesse ni savoir secret.
 
 Elles lui donnent une peur mécanique de la question la plus simple : « Quel âge as-tu ? »
 
-Vers la cinquantaine apparente, il tente de s’installer à Tyr sous le nom d’un mort dont personne ne réclame le corps.
+Lorsque son corps atteint enfin la cinquantaine apparente, au bout de plusieurs décennies, il tente de s’installer à Tyr sous le nom d’un mort dont personne ne réclame le corps.
 
 Il loue une cour, apprend à réparer des amphores et partage son repas avec une veuve qui ne lui demande pas d’où il vient.
 
@@ -242,7 +242,7 @@ Il est alors à Édesse, employé chez un marchand de tissus qui apprécie son c
 
 Une fièvre le prend pendant trois jours.
 
-Il délire, perd connaissance et se réveille avec le corps qu’il avait vers trente ans, sans les douleurs dont les autres hommes se plaignent.
+Il délire, perd connaissance et se réveille avec le corps qu’il avait vers trente ans, l’âge de la Passion, sans les douleurs dont les autres hommes se plaignent. Les lentes années qui l’avaient mené à la cinquantaine sont effacées ; elles recommenceront, au même pas ralenti, sans qu’il sache ce qui les arrête ni ce qui les remet à zéro.
 
 Les marques d’un accident ancien ont disparu.
 
