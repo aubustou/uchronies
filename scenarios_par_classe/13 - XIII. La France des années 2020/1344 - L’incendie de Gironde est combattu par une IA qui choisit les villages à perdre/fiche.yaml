@@ -2,16 +2,19 @@ schema_version: 2
 numero: '1344'
 slug: lincendie-de-gironde-est-combattu-par-une-ia-qui-choisit-les-villages-a-perdre
 titre: L’incendie de Gironde est combattu par une IA qui choisit les villages à perdre
-resume: Face à plusieurs fronts simultanés, un système expérimental calcule quelles zones doivent être abandonnées pour sauver le maximum de personnes, de forêts et d’infrastructures.
-date_divergence: 2022-07
-precision_date: mois
+resume: Le 15 juillet 2022, un commandant engage un prototype de répartition des secours contre le feu
+  de Landiras ; son plan protège une route et un village au prix de deux bourgs abandonnés aux flammes.
+date_divergence: '2022-07-15'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Face à plusieurs fronts simultanés, un système expérimental calcule quelles zones doivent être abandonnées pour sauver le maximum de personnes, de forêts et d’infrastructures.
-
-
-  Ses décisions sont efficaces. Elles condamnent pourtant délibérément deux villages. Les habitants sauvés doivent ensuite vivre avec le fait qu’une machine a choisi leur survie plutôt que celle de leurs voisins.'
+premisse_complete: En pleine lutte contre les incendies girondins, le colonel Jean-Pierre Larrieu autorise
+  le prototype Sillage à comparer des plans de déploiement. Deux jours plus tard, il retient un retrait
+  qui protège Saint-Léger-des-Pins et son couloir d’évacuation, mais laisse Le Vignau-de-Lande et L’Estrade
+  brûler après leur évacuation. Huit personnes meurent. Les enquêtes confirment des avantages opérationnels
+  sans prouver ce qui se serait passé autrement ; la reconstruction et la traçabilité des décisions ne
+  referment pas les blessures entre voisins.
 publication:
   format: scenario
   statut: publie
@@ -20,19 +23,52 @@ publication:
 classement:
   classe: XIII
   periode: La France des années 2020
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - sociale
+  - institutionnelle
+  - scientifique
+  tonalites:
+  - tragique
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
 entites:
   organisations:
-    - france
-    - union-europeenne
-    - prefecture-de-la-gironde
+  - france
+  - union-europeenne
+  - prefecture-de-la-gironde
   lieux:
-    - gironde
-    - landiras
-    - la-teste-de-buch
+  - gironde
+  - landiras
+  - la-teste-de-buch
   lieux_libres:
-    - Le Vignau-de-Lande
-    - L’Estrade
-    - Saint-Léger-des-Pins
+  - Le Vignau-de-Lande
+  - L’Estrade
+  - Saint-Léger-des-Pins
+  personnages:
+  - jean-pierre-larrieu
+  - helene-darricau
+  - baptiste-peneau
+  - lucien-laborde
+  - eliane-barrere
+  - colette-ducasse
+  personnages_libres:
+  - Mireille Loubère
+lieux_divergence:
+- nom: Landiras, Gironde (secteur du poste de commandement)
+  latitude: 44.5668
+  longitude: -0.4153
+  commune: Landiras
+  pays: France
+editorial:
+  question_centrale: Qui répond du choix de protéger un territoire quand les moyens ne permettent pas
+    de les défendre tous ?
+  singularite: Un calcul opérationnel utile rend explicite le sacrifice de deux villages, puis ses hypothèses
+    et ses effets sont discutés pendant vingt ans.
+  conflit_structurant: La protection des vies et du couloir de secours exige un retrait qui expose des
+    maisons et fracture durablement les communautés.
+  motifs:
+  - victoire-empoisonnee
