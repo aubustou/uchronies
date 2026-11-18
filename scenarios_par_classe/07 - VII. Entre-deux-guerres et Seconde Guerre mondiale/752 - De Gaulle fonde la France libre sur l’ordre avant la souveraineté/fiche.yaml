@@ -7,14 +7,62 @@ date_divergence: '1940'
 entites:
   personnages:
   - charles-de-gaulle
+  organisations:
+  - assemblee-consultative-provisoire
+  - assemblee-nationale
+  - assemblee-nationale-constituante
+  - cgt
+  - comite-francais-de-la-liberation-nationale
+  - comite-national-francais
+  - comites-locaux-de-liberation
+  - commissaires-de-la-republique-liberation
+  - commissariat-general-du-plan
+  - conseil-de-defense-de-lempire
+  - conseil-de-securite-des-nations-unies
+  - conseil-national-de-la-resistance
+  - corps-expeditionnaire-francais-en-extreme-orient
+  - empire-francais
+  - etat-francais
+  - france
+  - france-libre
+  - gouvernement-britannique
+  - gouvernement-des-etats-unis
+  - gouvernement-provisoire-de-la-republique-francaise
+  - mouvement-republicain-populaire
+  - organisation-des-nations-unies
+  - parti-communiste-francais
+  - renault
+  - resistance-francaise
+  - royaume-uni
+  - securite-sociale
+  - sfio
+  - sncf
+  lieux:
+  - afrique-du-nord
+  - afrique-equatoriale-francaise
+  - alger
+  - algerie
+  - allemagne
+  - bayeux
+  - brazzaville
+  - dakar
+  - europe
+  - indochine-francaise
+  - londres
+  - lyon
+  - palais-du-luxembourg
+  - paris
+  - setif
+  - tchad
+  - vichy
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: 'De Gaulle ne promet pas immédiatement le retour au régime antérieur : il construit une administration provisoire presque technocratique dont toute la légitimité vient de sa capacité à restaurer l’État. Après la Libération surgit alors la question explosive : quand le régime d’exception doit-il réellement rendre le pouvoir ?'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: indochine-francaise
+nom: Indochine française
+type: lieu
+alias:
+- Indochine
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Indochine_française

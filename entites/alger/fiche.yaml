@@ -1,0 +1,6 @@
+schema_version: 1
+slug: alger
+nom: Alger
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alger

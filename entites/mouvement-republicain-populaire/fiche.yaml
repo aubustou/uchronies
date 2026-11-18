@@ -1,0 +1,8 @@
+schema_version: 1
+slug: mouvement-republicain-populaire
+nom: Mouvement républicain populaire
+type: mouvement
+alias:
+- MRP
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mouvement_républicain_populaire
