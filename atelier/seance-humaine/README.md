@@ -82,10 +82,13 @@ Pour chaque événement :
 | `description` | une phrase à soi, courte |
 | `entites` | les noms propres de l'événement, **tels qu'écrits** dans le document |
 
-Une phrase qui énonce plusieurs faits donne plusieurs événements, un par fait,
-chacun avec sa citation (la proposition) et sa date : « il prend la ville en
-1203, la perd en 1205 » en donne deux. Deux citations ne doivent jamais se
-chevaucher : le banc apparie un contre un.
+**Un événement par fait**, comme la consigne du modèle le demande : une
+phrase qui énonce plusieurs faits donne plusieurs événements, chacun avec sa
+citation (la proposition) et sa date. « Il prend la ville en 1203, la perd en
+1205 » en donne deux. C'est la règle unique de l'annotateur, du modèle et des
+références (`PROTOCOLE.md`, point 3). Deux citations ne doivent jamais se
+chevaucher : le banc apparie un contre un, et `atelier humain verifier` bloque
+deux événements sur le même passage.
 
 Les catégories :
 
@@ -137,13 +140,19 @@ atelier humain chrono stop
 Le temps de la **méthode seule** est la somme de `lecture` et `saisie` : c'est
 lui qu'on compare à l'atelier. La `verification` est chronométrée à part.
 `atelier humain verifier` passe la saisie aux vérifications que subit le
-modèle et ne corrige rien. Il bloque ce que le banc ne saurait pas placer — une
-citation introuvable ou présente plusieurs fois, une catégorie, un niveau ou
-une date mal formés — et signale le reste comme pour le modèle : date que le
-paragraphe n'écrit pas, citation à cheval sur deux phrases, plusieurs années
-citées sans date, deux événements sur le même passage, nom absent du document.
-Une date prise au titre d'une section à une seule année, que la règle admet,
-est signalée comme non écrite dans le paragraphe : c'est attendu, elle se garde.
+modèle et ne corrige rien. Il distingue deux niveaux. **Bloquant**, et la
+commande sort en erreur : ce qui empêche de mesurer la saisie ou de la prendre
+pour référence — citation introuvable ou présente plusieurs fois, deux
+événements sur le même passage, catégorie, niveau,
+date, `description` ou `entites` absents ou mal formés, saisie qui ne se
+déclare pas `exhaustive`. **Alerte**, et la saisie reste recevable : ce que le
+code signale aussi pour le modèle — date que le paragraphe n'écrit pas,
+citation à cheval sur deux phrases, plusieurs années citées sans date, nom
+absent du document. Une date prise au titre d'une section à une seule année,
+que la règle admet, reçoit ainsi une alerte : c'est attendu, elle se garde.
+Le chronomètre n'accepte que les étapes `lecture`, `saisie` et
+`verification` : une faute de frappe sortirait ses minutes du temps de la
+méthode sans rien dire.
 Ne corriger que ce qui bloque, et reporter le nombre de corrections dans la
 colonne `elements_corriges` de la ligne `verification` ; une alerte qu'on
 choisit de garder se laisse telle quelle.
@@ -167,8 +176,11 @@ for tour in 1 2 3 4 5; do
 done
 ```
 
-Relire ensuite dans chaque `resultat.json` que `modele.empreinte_consigne` et
-les paramètres sont les mêmes pour les quinze passes. Ces passes ne se lancent
+`atelier humain comparer` relit lui-même dans chaque `resultat.json` le
+modèle, ses paramètres, `modele.empreinte_consigne` et la version du domaine :
+si les passes trouvées pour un document en mêlent plusieurs, il s'arrête en
+les nommant au lieu d'agréger des conditions différentes. D'où les dossiers
+désignés un à un ci-dessous, plutôt que tout `banc/`. Ces passes ne se lancent
 qu'**après** les trois saisies : avant, elles existeraient, et une saisie
 pourrait les avoir vues.
 
@@ -177,7 +189,8 @@ pourrait les avoir vues.
 ```bash
 atelier humain comparer seance-humaine/*.saisie.json \
   --references references --references references/brouillons \
-  --passes banc
+  --passes banc/humain-tour-1 --passes banc/humain-tour-2 --passes banc/humain-tour-3 \
+  --passes banc/humain-tour-4 --passes banc/humain-tour-5
 ```
 
 Elle écrit `seance-humaine/mesure/humain.json` et `humain.md`. Pour chaque

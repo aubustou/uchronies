@@ -229,10 +229,19 @@ def cmd_humain_verifier(args: argparse.Namespace, config: Config) -> int:
         saisie = humain.charge_saisie(chemin)
         texte = charge_document(humain.document_de(saisie, args.racine)).texte
         problemes = humain.verifie(saisie, texte, list(domaine.categories), list(domaine.types_entite))
-        print(f"{chemin.name} : {len(saisie['evenements'])} événements, {len(problemes)} point(s) à revoir")
-        for probleme in problemes:
-            print(f"  - {probleme}")
-        code = code or (1 if problemes else 0)
+        bloquants = [m for niveau, m in problemes if niveau == humain.BLOQUANT]
+        alertes = [m for niveau, m in problemes if niveau == humain.ALERTE]
+        verdict = "à reprendre" if bloquants else "recevable"
+        print(
+            f"{chemin.name} : {len(saisie['evenements'])} événements, {verdict} "
+            f"({len(bloquants)} bloquant(s), {len(alertes)} alerte(s))"
+        )
+        for message in bloquants:
+            print(f"  - bloquant : {message}")
+        for message in alertes:
+            print(f"  - alerte : {message}")
+        # Une alerte n'empêche pas la mesure : seul un point bloquant fait échouer.
+        code = code or (1 if bloquants else 0)
     return code
 
 
@@ -241,7 +250,7 @@ def cmd_humain_chrono(args: argparse.Namespace, config: Config) -> int:
     etape = "stop" if args.scenario == "stop" else args.etape
     scenario = None if args.scenario == "stop" else args.scenario
     if etape is None:
-        raise ValueError("préciser l'étape : lecture, saisie, verification… ou `atelier humain chrono stop`")
+        raise ValueError("préciser l'étape : lecture, saisie ou verification, ou `atelier humain chrono stop`")
     for message in humain.chrono(args.fichier, scenario, etape, args.relecteur, datetime.now().astimezone()):
         print(message)
     return 0
@@ -323,7 +332,7 @@ def main(argv: list[str] | None = None) -> int:
     verifier.set_defaults(action=cmd_humain_verifier)
     chronometre = actions.add_parser("chrono", help="ouvre une étape dans humain.csv (ferme la précédente), ou `stop`")
     chronometre.add_argument("scenario", help="numéro du scénario, ou `stop`")
-    chronometre.add_argument("etape", nargs="?", help="lecture, saisie, verification…")
+    chronometre.add_argument("etape", nargs="?", choices=humain.ETAPES, help="lecture, saisie ou verification")
     chronometre.add_argument("--fichier", type=Path, default=Path("seance-humaine/humain.csv"))
     chronometre.add_argument("--relecteur", default="relecteur")
     chronometre.set_defaults(action=cmd_humain_chrono)

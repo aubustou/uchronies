@@ -27,6 +27,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import os
 import statistics
 from datetime import datetime
 from pathlib import Path
@@ -53,6 +54,10 @@ COLONNES_TEMPS = (
 # tout ce qui suit l'arrêt du chronomètre restent dans `humain.csv`, mais hors
 # du temps comparé à celui de l'atelier.
 ETAPES_METHODE = ("lecture", "saisie")
+# Toute étape chronométrée est l'une de celles-ci : une faute de frappe
+# (« lecure ») sortirait ses minutes du temps de la méthode sans rien dire.
+ETAPES = (*ETAPES_METHODE, "verification")
+BLOQUANT, ALERTE = "bloquant", "alerte"
 MESURES = ("rappel", "rappel_noyau", "precision", "categories_exactes", "dates_exactes", "couverture", "extraits")
 
 
@@ -76,57 +81,75 @@ def numero_scenario(saisie: dict) -> str:
     return Path(saisie["document"]).parent.name.split(" ", 1)[0]
 
 
-def verifie(saisie: dict, texte: str, categories: list[str], types_entite: list[str]) -> list[str]:
+def verifie(saisie: dict, texte: str, categories: list[str], types_entite: list[str]) -> list[tuple[str, str]]:
     """Ce qui, dans la saisie, ne passerait pas les vérifications faites au modèle.
 
-    Bloquant pour la mesure : une citation introuvable ou ambiguë (le banc ne
-    saurait pas où la placer), une catégorie ou un niveau inconnus, une date mal
-    formée. Signalé seulement, comme le code le signale pour le modèle : une
-    date que le paragraphe n'écrit pas, une citation à cheval sur deux phrases,
-    plusieurs années citées pour un événement sans date, deux événements sur le
-    même passage, un nom d'entité que le document n'écrit pas.
+    Rend des couples (niveau, message). **Bloquant** : ce qui empêche de mesurer
+    la saisie ou de la prendre pour référence — une citation introuvable ou
+    ambiguë, deux événements sur le même passage (le banc apparie un contre
+    un), une catégorie, un niveau, une date, une
+    description ou des entités absents ou mal formés, une saisie qui ne se
+    déclare pas exhaustive. **Alerte** : ce que le code signale aussi pour le
+    modèle, et qu'une saisie recevable peut garder — une date que le paragraphe
+    n'écrit pas (celle d'un titre à une seule année, que la règle admet), une
+    citation à cheval sur deux phrases, plusieurs années citées pour un
+    événement sans date, un nom d'entité que le document n'écrit pas.
     """
-    problemes: list[str] = []
+    problemes: list[tuple[str, str]] = []
+
+    def bloque(message: str) -> None:
+        problemes.append((BLOQUANT, message))
+
+    def alerte(message: str) -> None:
+        problemes.append((ALERTE, message))
+
+    if saisie.get("exhaustive") is not True:
+        bloque("la saisie relève tout le document : `exhaustive` doit valoir true")
     places: list[tuple[int, dict]] = []
     for rang, evenement in enumerate(saisie["evenements"], start=1):
         etiquette = f"événement {rang}"
         citation = evenement.get("citation") or ""
         if evenement.get("categorie") not in categories:
-            problemes.append(f"{etiquette} : catégorie inconnue : {evenement.get('categorie')!r}")
+            bloque(f"{etiquette} : catégorie inconnue : {evenement.get('categorie')!r}")
         if evenement.get("niveau") not in NIVEAUX:
-            problemes.append(f"{etiquette} : niveau à choisir entre noyau et complet : {evenement.get('niveau')!r}")
+            bloque(f"{etiquette} : niveau à choisir entre noyau et complet : {evenement.get('niveau')!r}")
+        if not isinstance(evenement.get("description"), str) or not evenement["description"].strip():
+            bloque(f"{etiquette} : description absente")
+        entites = evenement.get("entites")
+        if not isinstance(entites, list) or not all(isinstance(nom, str) for nom in entites):
+            bloque(f"{etiquette} : `entites` doit être une liste de noms, vide s'il n'y en a pas")
+            entites = []
+        if "date_iso" not in evenement:
+            bloque(f"{etiquette} : `date_iso` absente (null si le texte n'écrit pas de date)")
         iso = evenement.get("date_iso")
         if iso is not None and not (isinstance(iso, str) and FORME_ISO.match(iso)):
-            problemes.append(
-                f"{etiquette} : date mal formée : {iso!r} (AAAA, AAAA-MM ou AAAA-MM-JJ, -AAAA avant notre ère)"
-            )
+            bloque(f"{etiquette} : date mal formée : {iso!r} (AAAA, AAAA-MM ou AAAA-MM-JJ, -AAAA avant notre ère)")
             iso = None
         try:
             debut, fin, _ = place(citation, texte)
         except ValueError as erreur:
-            problemes.append(f"{etiquette} : {erreur}")
+            bloque(f"{etiquette} : {erreur}")
             continue
         passage = {"debut": debut, "fin": fin}
         for autre_rang, autre in places:
             if chevauche(passage, autre):
-                problemes.append(
-                    f"{etiquette} : même passage que l'événement {autre_rang} (au plus un événement par phrase)"
-                )
+                bloque(f"{etiquette} : même passage que l'événement {autre_rang}")
         places.append((rang, passage))
-        problemes += [f"{etiquette} : {alerte}" for alerte in alertes_date(iso, _paragraphe(texte, debut, fin))]
+        for message in alertes_date(iso, _paragraphe(texte, debut, fin)):
+            alerte(f"{etiquette} : {message}")
         if coupures_de_phrase(citation):
-            problemes.append(f"{etiquette} : citation à cheval sur deux phrases")
+            alerte(f"{etiquette} : citation à cheval sur deux phrases")
         if iso is None and len(annees_citees(citation)) > 1:
             annees = ", ".join(str(a) for a in sorted(annees_citees(citation)))
-            problemes.append(f"{etiquette} : sans date, mais la citation écrit plusieurs années ({annees})")
-        for nom in evenement.get("entites") or []:
+            alerte(f"{etiquette} : sans date, mais la citation écrit plusieurs années ({annees})")
+        for nom in entites:
             if not contient(texte, nom):
-                problemes.append(f"{etiquette} : entité non écrite dans le document : {nom!r}")
+                alerte(f"{etiquette} : entité non écrite dans le document : {nom!r}")
     for entite in saisie.get("entites") or []:
         if entite.get("type") not in types_entite:
-            problemes.append(f"entité {entite.get('nom')!r} : type inconnu : {entite.get('type')!r}")
+            bloque(f"entité {entite.get('nom')!r} : type inconnu : {entite.get('type')!r}")
         if not contient(texte, entite.get("nom") or ""):
-            problemes.append(f"entité {entite.get('nom')!r} : nom non écrit dans le document")
+            alerte(f"entité {entite.get('nom')!r} : nom non écrit dans le document")
     return problemes
 
 
@@ -165,11 +188,29 @@ def references_de(chemin_document: Path, dossiers: list[Path]) -> list[Path]:
     return trouvees
 
 
+def configuration(resultat: dict) -> dict:
+    """Ce qui doit être identique d'une passe à l'autre pour qu'on les agrège.
+
+    La consigne s'identifie par `modele.empreinte_consigne`, pas par
+    `domaine.empreinte`, qui hache le fichier entier, commentaires compris.
+    """
+    modele, domaine = resultat.get("modele") or {}, resultat.get("domaine") or {}
+    return {
+        "modele": modele.get("nom"),
+        "parametres": modele.get("parametres"),
+        "empreinte_consigne": modele.get("empreinte_consigne"),
+        "domaine": f"{domaine.get('nom')} {domaine.get('version')}",
+    }
+
+
 def passes_de(chemin_document: Path, dossiers: list[Path]) -> list[Path]:
     """Les `resultat.json` extraits de ce document exactement, par son empreinte.
 
     Un `resultat.corrige.json` n'en est pas un : il porte les décisions d'un
-    correcteur, et ne mesure plus le modèle.
+    correcteur, et ne mesure plus le modèle. Les passes trouvées doivent
+    partager une seule configuration (`PROTOCOLE.md`) : sinon la médiane
+    mêlerait des conditions, et la recherche s'arrête en les nommant, pour
+    qu'on désigne les dossiers d'une seule série.
     """
     empreinte = hashlib.sha256(chemin_document.read_bytes()).hexdigest()
     trouves = []
@@ -180,6 +221,19 @@ def passes_de(chemin_document: Path, dossiers: list[Path]) -> list[Path]:
                     trouves.append(candidat)
             except (KeyError, TypeError, ValueError):
                 continue
+    configurations: dict[str, list[Path]] = {}
+    for chemin in trouves:
+        cle = json.dumps(configuration(json.loads(chemin.read_text(encoding="utf-8"))), sort_keys=True)
+        configurations.setdefault(cle, []).append(chemin)
+    if len(configurations) > 1:
+        detail = "\n".join(
+            f"  - {len(chemins)} passe(s), {cle} : {', '.join(str(c.parent) for c in chemins[:3])}"
+            for cle, chemins in configurations.items()
+        )
+        raise ValueError(
+            f"{chemin_document.name} : les passes trouvées mêlent {len(configurations)} configurations ;"
+            f" désigner par --passes les dossiers d'une seule série.\n{detail}"
+        )
     return trouves
 
 
@@ -232,6 +286,8 @@ def chrono(chemin: Path, scenario: str | None, etape: str | None, relecteur: str
     ouverte à la fois : en ouvrir une ferme la précédente, et `stop` ferme sans
     rien ouvrir, pour une pause comme pour la fin.
     """
+    if etape not in (*ETAPES, "stop", None):
+        raise ValueError(f"étape inconnue : {etape!r} ; choisir parmi {', '.join(ETAPES)}, ou stop")
     lignes = lit_temps(chemin)
     messages = []
     horodatage = maintenant.isoformat(timespec="seconds")
@@ -248,10 +304,16 @@ def chrono(chemin: Path, scenario: str | None, etape: str | None, relecteur: str
             | {"scenario": scenario, "relecteur": relecteur, "etape": etape, "debut": horodatage}
         )
         messages.append(f"ouvert : {scenario} {etape}, à {horodatage}")
-    with chemin.open("w", encoding="utf-8", newline="") as flux:
+    # Écrit à côté, puis remplace d'un coup : une interruption au milieu de
+    # l'écriture ne peut pas tronquer les relevés déjà faits.
+    provisoire = chemin.with_name(chemin.name + ".provisoire")
+    with provisoire.open("w", encoding="utf-8", newline="") as flux:
         ecrivain = csv.DictWriter(flux, fieldnames=COLONNES_TEMPS, extrasaction="ignore")
         ecrivain.writeheader()
         ecrivain.writerows(lignes)
+        flux.flush()
+        os.fsync(flux.fileno())
+    os.replace(provisoire, chemin)
     return messages
 
 
@@ -299,6 +361,7 @@ def confronte(
         "evenements_places": len(extraction["evenements"]),
         "entites_saisies": len(saisie.get("entites") or []),
         "passes_modele": [str(p) for p in passes],
+        "configuration_modele": configuration(resultats[0]) if resultats else None,
         "face_aux_references": face_aux_references,
         "modele_face_a_la_saisie": synthese([compare(r, chemin_document, reference_humaine) for r in resultats]),
         "temps": {
@@ -327,6 +390,14 @@ def rapport_markdown(confrontations: list[dict]) -> str:
             "",
             f"{c['mots']} mots ; {c['evenements_saisis']} événements saisis, dont {c['evenements_places']} placés "
             f"dans le texte ; {c['entites_saisies']} entités ; {len(c['passes_modele'])} passes du modèle.",
+            "",
+            "Configuration des passes : "
+            + (
+                json.dumps(c["configuration_modele"], ensure_ascii=False)
+                if c["configuration_modele"]
+                else "aucune passe"
+            )
+            + ".",
             "",
             "Temps humain par étape (minutes) : "
             + (", ".join(f"{e} {m}" for e, m in t["par_etape"].items()) or "aucun relevé dans humain.csv")
