@@ -248,9 +248,12 @@ les étendues se recouvrent se publie comme tel, sans conclusion.
   suffisant ; sa précision, 0,816, et ses dates, 0,741, restent sous leurs
   seuils. Sur 335, il rend **0,938** [0,862–0,954], seuil franchi par toute
   l'étendue, avec 0,844 de dates (diagnostic § 5).
-  La température 1, mesurée de même sur 179 le 9 novembre 2026 et sur 335 le
-  16 novembre, ne se sépare de la température 0 sur aucune mesure ni sur aucun
-  des deux documents.
+  La température 1, mesurée de même sur 179 le 9 novembre 2026, sur 335 le
+  16 novembre et sur 602 le 17, ne gagne sur aucun des trois documents, et sur
+  602 elle perd de façon séparée en catégories et en nombre d'événements. Sur
+  602, le plus long du corpus, le raisonnement complet ne se sépare du
+  désactivé sur aucune mesure de rappel, contre un noyau de brouillon non relu,
+  pour sept fois plus de machine.
 - **Gain de productivité** : temps humain total avec l'atelier (relecture et
   correction comprises) ≤ 50 % du temps de la méthode humaine seule, à qualité
   égale.

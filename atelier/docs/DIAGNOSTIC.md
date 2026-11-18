@@ -1505,6 +1505,107 @@ Les vingt passes, `agreger.py` et `separer.py` sont sur le Spark dans
 `atelier/banc/raisonnement-temperature-335-2026-11-16/`, hors suivi git, avec
 `mesures-cinq.json`.
 
+**Le raisonnement et la température sur 602, le plus long du corpus (17 et
+18 novembre 2026).** #14 demandait trois scénarios de longueurs franchement
+différentes. Le troisième est 602, « Humanité unie », 17 904 mots, entré dans la
+liste des dix le 16 novembre comme le plus long scénario développé du corpus,
+face à 3 969 mots pour 179 et 8 848 pour 335. Ce sont les quatre conditions de
+335, avec cinq passes chacune entrelacées par tour : vingt passes, vingt heures
+de machine. Domaine 0.6, code de `b626da17`, configuration d'`atelier.toml.exemple`
+telle que la livre !400, relue dans les vingt `resultat.json` : hors du
+raisonnement et de la température, une seule configuration (`max_jetons` 65 536,
+`delai_s` 3 600, `top_p` 1, graine 0, décodage guidé, segments de 6 000), et une
+seule empreinte de consigne, `59e485596248c570`. Pour la première fois, la
+puissance du GPU est relevée chaque seconde pendant chaque passe
+(`nvidia-smi`, `puissance.csv`).
+
+**602 n'a pas de référence relue.** Son noyau, 65 événements, est celui du
+brouillon de `references/brouillons/602-humanite-unie.reference.json`, écrit
+sans voir d'extraction mais jamais relu (`exhaustive: false`). Le rappel du noyau
+ci-dessous est donc **indicatif** : il ne porte aucun seuil, et ne se compare
+qu'entre les conditions de cette série. Rappel d'ensemble et précision ne sont
+pas mesurables. La couverture, le nombre d'événements et le coût ne dépendent
+d'aucune référence.
+
+| condition | extraits | noyau (brouillon) | catégories | dates | couverture |
+|---|---|---|---|---|---|
+| désactivé, température 0 | 387 [378–399] | 0,923 [0,908–0,954] | 0,831 [0,814–0,839] | 0,839 [0,817–0,881] | 0,788 [0,770–0,802] |
+| moyen | 307 [281–325] | 0,877 [0,815–0,938] | 0,820 [0,792–0,825] | 0,830 [0,800–0,877] | 0,725 [0,689–0,730] |
+| complet | 458 [433–488] | 0,938 [0,923–0,969] | 0,833 [0,820–0,852] | 0,754 [0,746–0,820] | 0,802 [0,797–0,820] |
+| désactivé, température 1 | 349 [330–376] | 0,892 [0,862–0,938] | 0,776 [0,705–0,807] | 0,810 [0,789–0,857] | 0,752 [0,707–0,770] |
+
+| condition | minutes par passe | jetons en sortie | jetons par appel, au plus | puissance GPU | énergie GPU par passe |
+|---|---|---|---|---|---|
+| désactivé, température 0 | 21,6 [21,2–23,4] | 91 128 [89 934–97 648] | 7 484 [6 656–7 728] | 36,9 W [36,7–37,7] | 13,3 Wh [13,0–14,7] |
+| moyen | 52,1 [50,9–54,4] | 172 546 [161 253–181 077] | 14 461 [13 560–16 635] | 37,8 W [36,8–38,7] | 33,4 Wh [31,8–34,3] |
+| complet | 146,6 [139,8–148,8] | 510 357 [488 581–517 436] | 35 143 [32 127–35 998] | 37,0 W [36,9–38,1] | 91,7 Wh [86,1–93,0] |
+| désactivé, température 1 | 21,9 [21,0–22,7] | 87 002 [80 960–90 258] | 7 514 [6 867–7 816] | 37,1 W [36,8–37,3] | 13,5 Wh [13,1–14,0] |
+
+Aucune réponse tronquée, aucun segment perdu. Une seule nouvelle tentative, sur
+une passe de la température 1. Le plus long appel du complet, 35 998 jetons,
+reste à 55 % du plafond.
+
+Le critère de séparation complète, sur les six paires :
+
+| mesure | paires séparées |
+|---|---|
+| temps machine, jetons en sortie, énergie | complet > moyen > les deux désactivés ; rien entre les deux températures |
+| événements extraits | les six : complet > désactivé (température 0) > température 1 > moyen |
+| couverture | complet > moyen ; complet > température 1 ; désactivé > moyen |
+| catégories | désactivé (température 0) > température 1 ; complet > température 1 |
+| noyau (brouillon), dates | aucune |
+
+**Sur le document le plus long, le raisonnement ne paie pas.** Le complet extrait
+plus d'événements que tous les autres, 458 contre 387, mais il ne se sépare du
+désactivé ni sur le noyau (0,938 contre 0,923), ni sur la couverture, ni sur
+les catégories, et ses dates ont la plus basse médiane, 0,754 contre 0,839, sans
+séparation. Le désactivé est la seule condition qui ne manque aucun fait du
+noyau dans ses cinq passes, quand le complet en manque un et le moyen deux. Le
+complet coûte sept fois plus de temps et d'énergie : 2 h 27 et 92 Wh de GPU par
+passe, contre 22 minutes et 13 Wh. Le moyen perd face au désactivé en couverture
+et en nombre d'événements, pour 2,5 fois son énergie.
+
+**La température 1 perd, pour la première fois de façon séparée.** Sur 602, la
+température 1 extrait moins d'événements que la température 0 (349 contre 387)
+et a de moins bonnes catégories (0,776 contre 0,831), et ces deux écarts sont
+séparés. Sur 179 et sur 335, ses médianes étaient déjà au niveau ou en dessous,
+mais sans séparation. L'écart ne se déclare que sur le document le plus
+long, dix-neuf segments contre cinq et dix. Une hypothèse, non mesurée : le tirage
+plus dispersé de chaque segment s'y additionne sur un plus grand nombre de
+segments.
+
+**La puissance ne dépend pas de la condition.** 37 W en moyenne, à un watt près,
+dans les quatre conditions et les vingt passes, comme les 35,8 W relevés sur la
+démonstration le 6 novembre. Le GPU tourne à plein quelle que soit la
+condition, et l'énergie suit donc exactement le temps machine. Cela ne couvre
+que le GPU : la machine entière demande un wattmètre (`PROTOCOLE.md`).
+
+**Les trois documents ensemble, pour la question de #14.** Le raisonnement
+paie-t-il son coût en temps sur une extraction descriptive ?
+
+- Le **moyen**, jamais : sur les trois documents, il coûte deux fois et demie à trois
+  fois et demie le désactivé, ne gagne sur aucune mesure de rappel, et perd
+  partout en nombre d'événements. Son seul gain séparé, les catégories de 335,
+  ne se retrouve pas ailleurs.
+- Le **complet** sépare le rappel du noyau du désactivé sur un seul des trois
+  documents, 179, le plus court, aux paragraphes les plus longs, et celui où le
+  désactivé relève le moins (0,707). Sur 335 et sur 602, où le désactivé relève
+  déjà 0,89 à 0,92 du noyau, l'écart ne se déclare pas. Il extrait toujours
+  davantage, ne date jamais mieux, et coûte sept à onze fois le désactivé.
+- La **température 1** ne gagne nulle part, et perd de façon séparée sur le
+  document le plus long.
+
+La configuration livrée, raisonnement désactivé et température 0, est donc la
+bonne sur les trois documents. Le raisonnement complet reste à réserver à un
+document que le désactivé relève mal, comme 179, en acceptant son coût, et il
+n'y suffit toujours pas : sur aucun des trois, les seuils ne sont atteints
+ensemble.
+
+Les vingt passes, `agreger.py`, `separer.py` et le script de série
+`atelier/banc/serie-602-2026-11-17.sh` sont sur le Spark dans
+`atelier/banc/raisonnement-temperature-602-2026-11-17/`, hors suivi git, avec
+`mesures-cinq.json`.
+
 **La confrontation au prototype v0.1 (10 novembre 2026).** L'archive
 `atelier_uchronies_spark_v0.1.zip` a été déposée le 9 novembre au soir. Elle
 contient un seul script de 303 lignes (`atelier_uchronies.py`), quatre tests
@@ -1836,12 +1937,17 @@ mesure montrera qu'un contrôle déterministe ne suffit pas.
    le rappel du noyau des deux autres, 0,927 [0,829–0,976], mais encadre le
    seuil, et sa précision n'est plus séparée ; sur 335, il franchit le seuil du
    noyau par toute son étendue, 0,938 [0,862–0,954], sans se séparer du
-   désactivé. Sur les deux documents, il coûte neuf à onze fois le désactivé et
-   ne date pas mieux ; le moyen reste la pire des trois conditions —, et
-   ~~la température 0 contre 1~~ — mesurée sur 179 le 9 novembre 2026 et sur
-   335 le 16 novembre (§ 5) : rien ne sépare les deux sur aucun des deux
-   documents, les médianes de la température 1 sont au niveau ou en dessous, et
-   la configuration livrée reste à 0. Non mesurés : `top_p` 0,95 et la
+   désactivé. ~~Un troisième scénario de longueur franchement différente (#14)~~
+   — 602, le plus long du corpus, mesuré les 17 et 18 novembre 2026 (§ 5), contre
+   un noyau de brouillon non relu : le complet ne s'y sépare du désactivé sur
+   aucune mesure de rappel. Sur les trois documents, il coûte sept à onze fois
+   le désactivé et ne date pas mieux, et le moyen reste la pire des trois
+   conditions. La puissance du GPU, relevée sur 602, ne dépend pas de la
+   condition (37 W) : l'énergie suit le temps machine —, et
+   ~~la température 0 contre 1~~ — mesurée sur 179 le 9 novembre 2026, sur 335
+   le 16 et sur 602 le 17 (§ 5) : la température 1 ne gagne sur aucun des
+   trois documents, et sur 602 elle perd de façon séparée en catégories et en
+   nombre d'événements ; la configuration livrée reste à 0. Non mesurés : `top_p` 0,95 et la
    température 1 sous raisonnement. ~~La date plus fine que sa formulation~~
    (« 1761 à 1774 » rendu `1761-12-31`) : ramenée par le code à la précision
    écrite le 8 novembre 2026, avec une alerte (§ 5).
