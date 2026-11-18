@@ -1,0 +1,8 @@
+schema_version: 1
+slug: banque-federale-dallemagne
+nom: Banque fédérale d’Allemagne
+type: institution
+alias:
+- Bundesbank
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Deutsche_Bundesbank

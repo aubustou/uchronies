@@ -8,6 +8,55 @@ entites:
   personnages:
   - edouard-balladur
   - jacques-chirac
+  organisations:
+  - afghanistan
+  - air-france
+  - assemblee-nationale
+  - banque-centrale-europeenne
+  - banque-de-france
+  - banque-federale-dallemagne
+  - cfdt
+  - cgt
+  - conseil-de-securite-des-nations-unies
+  - conseil-europeen
+  - credit-lyonnais
+  - edf
+  - elf-aquitaine
+  - etats-unis
+  - france
+  - france-telecom
+  - irak
+  - ministere-des-armees
+  - organisation-des-nations-unies
+  - otan
+  - parlement-europeen
+  - parti-communiste-francais
+  - parti-socialiste
+  - pechiney
+  - rassemblement-national
+  - rassemblement-pour-la-republique
+  - renault
+  - sncf
+  - tresor-francais
+  - union-europeenne
+  - union-liberale-europeenne
+  - union-pour-la-democratie-francaise
+  - usinor
+  lieux:
+  - afghanistan
+  - allemagne
+  - bercy
+  - cher
+  - espagne
+  - etats-unis
+  - hotel-de-matignon
+  - irak
+  - lyon
+  - madrid
+  - paris
+  - rue-de-varenne
+  - vierzon
+  - washington
 precision_date: annee
 source_idee:
   type: originale
@@ -20,8 +69,8 @@ premisse_complete: 'Au lieu d’apparaître comme un conservateur rassurant, Bal
 
   La présidentielle oppose deux droites presque irréconciliables. Le balladurisme devient un grand courant libéral européen, tandis que le chiraquisme absorbe une partie de l’électorat populaire et communiste.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:

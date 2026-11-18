@@ -1,0 +1,8 @@
+schema_version: 1
+slug: pechiney
+nom: Péchiney
+type: entreprise
+alias:
+- Pechiney
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pechiney

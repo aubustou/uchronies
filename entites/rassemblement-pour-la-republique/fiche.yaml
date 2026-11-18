@@ -1,0 +1,8 @@
+schema_version: 1
+slug: rassemblement-pour-la-republique
+nom: Rassemblement pour la République
+type: organisation
+alias:
+- RPR
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Rassemblement_pour_la_République

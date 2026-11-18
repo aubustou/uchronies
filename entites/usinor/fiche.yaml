@@ -1,0 +1,8 @@
+schema_version: 1
+slug: usinor
+nom: Usinor
+type: entreprise
+alias:
+- Usinor-Sacilor
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Usinor

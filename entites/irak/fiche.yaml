@@ -1,0 +1,6 @@
+schema_version: 1
+slug: irak
+nom: Irak
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Irak

@@ -1,0 +1,6 @@
+schema_version: 1
+slug: afghanistan
+nom: Afghanistan
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Afghanistan

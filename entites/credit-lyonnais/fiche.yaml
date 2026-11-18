@@ -1,0 +1,6 @@
+schema_version: 1
+slug: credit-lyonnais
+nom: Crédit lyonnais
+type: entreprise
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Crédit_lyonnais

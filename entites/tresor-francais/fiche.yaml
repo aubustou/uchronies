@@ -1,0 +1,8 @@
+schema_version: 1
+slug: tresor-francais
+nom: Trésor public
+type: institution
+alias:
+- Trésor
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Trésor_public
