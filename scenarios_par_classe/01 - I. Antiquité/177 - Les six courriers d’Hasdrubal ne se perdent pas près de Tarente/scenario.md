@@ -202,10 +202,20 @@ Le combat, inventé pour cette branche, reste d’une ampleur inférieure aux gr
 Les frères prennent des bêtes, des sacs et plusieurs centaines de prisonniers.
 Ils n’anéantissent pas une nouvelle génération de citoyens en une après-midi.
 
+L’épreuve décisive vient au printemps 205.
+Hasdrubal menace le débouché ombrien de l’Apennin pendant qu’Hannibal remonte assez loin pour interdire aux Romains de concentrer leurs réserves contre lui.
+Une armée de secours échappe à l’encerclement, mais abandonne ses bagages et trois dépôts fortifiés.
+La défaite, propre à cette branche, ne met pas Rome à nu ; elle prouve que les deux Barca peuvent encore imposer le lieu et le rythme d’une campagne après deux années de jonction.
+
 L’effet politique dépasse pourtant la perte militaire.
 Deux communautés qui hésitent à recevoir des envoyés puniques acceptent désormais une suspension de leurs livraisons à Rome.
 D’autres réclament que les prisonniers de leur territoire soient rendus sans rançon.
 Hannibal accepte ces restitutions sélectives ; ses soldats les trouvent moins convaincantes qu’une distribution de butin.
+
+Le précédent de 209 devient alors une crise de coalition.
+Cette année-là, avant la divergence, douze colonies latines avaient déjà refusé de fournir de nouveaux hommes et de l’argent ; dix-huit autres avaient maintenu leur concours.
+En 205, plusieurs délégations de ce second groupe annoncent qu’elles livreront leurs contingents incomplets si leurs propres territoires restent sans protection.
+Elles ne passent pas à Carthage et ne disposent pas d’un droit de veto, mais leur refus partiel retire au Sénat la réserve avec laquelle il comptait renforcer à la fois l’Italie et l’Espagne.
 
 ## Scipio n’est pas effacé
 
@@ -224,6 +234,10 @@ Ses adversaires répondent qu’un avantage éloigné ne garde pas les champs d�
 Le désaccord oppose des stratégies défendables.
 Il ne sépare pas un homme lucide d’un Sénat devenu inexplicablement stupide.
 
+Lorsqu’il demande ensuite les moyens d’une offensive contre l’Afrique, ses partisans doivent nommer les soldats, les navires et les crédits qu’ils retireraient à la défense de l’Italie.
+La majorité sénatoriale refuse cette concentration sans nier la valeur de Scipio.
+Elle choisit de conserver des armées capables de protéger Rome et les colonies restées fidèles, au prix de l’abandon progressif de la conquête ibérique.
+
 ## Le crédit de la guerre
 
 À Carthage, les annonces des frères relancent les souscriptions et les avances.
@@ -236,29 +250,49 @@ Hannibal insiste sur l’argent nécessaire pour acheter la fidélité italienne
 Les deux demandes concurrencent l’entretien des escadres.
 Une puissance maritime ne dispose pas d’une flotte infinie simplement parce que ses généraux réussissent à terre.
 
-En 205, les deux camps peuvent encore espérer améliorer leur position.
-Aucun ne dispose d’un chemin court vers la destruction de l’autre.
-Des intermédiaires commencent à porter des propositions qu’aucune autorité n’avoue encore recevoir.
-Les premiers pourparlers concernent les captifs et les trêves locales ; la paix générale vient derrière eux.
+À la fin de 205, Rome peut encore défendre sa cité, ses îles et le noyau de sa fédération.
+Elle ne peut plus reconquérir l’Italie méridionale, soutenir au même niveau l’Espagne et préparer une expédition africaine avec les contingents effectivement votés.
+Carthage peut maintenir les deux frères en campagne ; elle ne peut ni nourrir indéfiniment leurs armées ni emporter les murs de Rome.
+Cette double limite, et non une soudaine lassitude morale, ouvre la négociation.
+
+Des échanges de prisonniers fournissent le premier canal reconnu.
+À l’hiver 205-204, une trêve locale de trente jours permet à des légats romains et à des envoyés des conseils de Carthage de comparer des listes de places, d’otages et de communautés.
+Les interlocuteurs n’ont encore mandat que pour suspendre les opérations.
+Le simple fait qu’ils reviennent avec des contre-propositions transforme pourtant les sondages en procédure politique.
 
 # V. 205-203 av. J.-C. — Une paix que personne ne nomme victoire
 
 ## Faire accepter le retrait
 
-La faction romaine favorable aux négociations ne prétend pas que la guerre est perdue sans retour.
-Elle soutient qu’une nouvelle année coûte davantage que les concessions nécessaires pour garder Rome et son noyau d’alliances.
-Des familles qui financent l’effort militaire refusent encore cette conclusion.
-Des propriétaires italiens favorables à Rome l’acceptent lorsqu’ils comprennent qu’aucune armée ne viendra protéger leur récolte suivante.
+Au Sénat, les partisans d’une négociation ne prétendent pas que la guerre est perdue sans retour.
+Ils font lire les états de levée, les arriérés de solde et les réponses des colonies : une nouvelle année coûte davantage que les concessions nécessaires pour garder Rome et son noyau d’alliances.
+Nero soutient que les armées romaines peuvent encore contenir Hannibal, mais ne promet pas de séparer les frères par une bataille décisive.
+Salinator réclame que tout accord conserve à Rome ses îles et les colonies demeurées fidèles.
+
+Fabius Maximus refuse d’abord une décision prise sous la peur.
+Scipio défend une dernière concentration contre l’Afrique et demande au moins des garanties pour ses alliés ibériques.
+Leurs objections obligent les négociateurs à préciser ce qu’ils sauvent : Rome garde sa cité, ses institutions, une armée, ses îles et une fédération réduite mais solide.
+La paix n’est votable qu’après avoir cessé de ressembler à une capitulation sans limites.
 
 Les négociateurs carthaginois doivent aussi convaincre les frères de quitter l’Italie.
 Hasdrubal veut une reconnaissance durable de leurs conquêtes diplomatiques.
 Hannibal sait qu’une garnison punique dans chaque cité restaurée ferait de la paix une occupation trop chère.
 Il accepte un dispositif d’évacuation contre des engagements publics et des remises de places par étapes.
 
-Fabius Maximus, toujours vivant au commencement des discussions, défend le refus d’une décision prise sous la peur.
-Scipio demande au moins de conserver des garanties pour ses alliés ibériques.
-Leurs objections obligent les partisans de l’accord à préciser ce qu’ils sauvent.
-Rome garde sa cité, ses institutions, une armée et une fédération réduite mais solide.
+À Carthage, les conseils examinent séparément le coût de l’armée, les garanties ibériques et le retour des troupes.
+L’assemblée du peuple reçoit ensuite le projet et l’autorise sous réserve du retour des deux Barca.
+Hannibal et Hasdrubal ne dictent donc pas seuls la paix ; leur accord rend applicable une décision prise par les institutions qui doivent financer le rapatriement.
+
+## Du mandat au traité
+
+Au printemps 204, le Sénat romain vote un mandat de négociation et désigne des légats.
+Les délégations des alliés sont entendues sans être transformées en membres du peuple romain.
+Les clauses reviennent plusieurs fois entre les camps, car un sénatus-consulte n’engage ni les cités italiennes garanties par Carthage ni les assemblées puniques.
+
+Lorsque le texte final est présenté en 203, les comices romains l’autorisent avant le serment des magistrats.
+L’opposition de Scipio et des familles qui espèrent une revanche est inscrite dans le débat, mais elle ne l’emporte pas sur la coalition des contribuables épuisés, des propriétaires exposés et des sénateurs qui veulent préserver les moyens restants.
+À Carthage, les conseils et l’assemblée ratifient à leur tour les engagements négociés par leurs envoyés.
+Le traité existe parce que chaque camp possède une procédure capable de contraindre ses propres chefs, non parce qu’un intermédiaire anonyme parle au nom de tous.
 
 ## La convention de 203
 
@@ -354,55 +388,7 @@ Elle récupère une cour et perd un champ.
 La paix la sauve de l’exil sans lui rendre son ancienne fortune.
 Lorsqu’une collecte honore Hannibal, elle donne une étoffe dont elle connaît exactement le prix.
 
-# VII. 195-180 av. J.-C. — Rome après la limite
-
-## Une république sans effondrement
-
-Rome conserve les élections annuelles, les assemblées, le Sénat et la compétition des familles.
-La limitation de son expansion ne démocratise pas mécaniquement ces institutions.
-Les commandements disponibles deviennent plus disputés parce que les occasions de butin sont moins abondantes.
-Les accusations de mauvaise gestion prennent la place de certains triomphes espérés.
-
-Scipio reste un chef prestigieux, lié à une campagne ibérique dont le résultat militaire dépasse le résultat diplomatique.
-Il défend ses anciens partenaires et conserve des clients parmi ceux qui ont quitté l’Espagne.
-Ses adversaires lui reprochent le coût d’une politique dont Rome n’a pu garder les fruits.
-Son influence n’a besoin ni du surnom Africain ni d’une victoire à Zama qui n’a pas lieu dans cette branche.
-
-Nero conserve également des défenseurs.
-Ils rappellent qu’il a suivi Hannibal au lieu de courir vers une rencontre inconnue.
-La paix lui reproche ce que la guerre ne pouvait lui demander de savoir.
-Ses ennemis politiques transforment cette ignorance en manque d’audace, et trouvent des auditeurs parmi les familles des morts.
-
-## La revanche a un budget
-
-La tentation de reprendre la guerre existe dès la sortie des derniers Puniques.
-Elle rencontre trois obstacles : les finances, la prudence des alliés demeurés fidèles et la présence d’une seconde puissance encore capable d’intervenir.
-Les colonies romaines isolées ne suffisent pas à mobiliser toutes les communautés environnantes.
-Les magistrats doivent promettre davantage de protection avant d’exiger de nouveaux hommes.
-
-Des raids et des incidents de bornage provoquent des campagnes limitées.
-Rome reprend quelques positions dont le statut est disputé, puis les échanges d’otages arrêtent l’escalade.
-Carthage proteste et envoie de l’argent à certaines cités garanties, sans débarquer à chaque plainte.
-La garantie punique se révèle assez forte pour gêner une reconquête, trop inégale pour supprimer la pression romaine.
-
-Les indépendances italiennes survivent donc par compromis successifs.
-Des communautés restent politiquement libres et économiquement liées au marché romain.
-Leurs notables marient leurs enfants, prêtent et empruntent au-delà des lignes d’alliance.
-L’échec d’une domination générale produit un réseau de dépendances plus fines, pas une Italie débarrassée de l’hégémonie.
-
-## Le grain des îles
-
-La Sicile conserve son rôle d’approvisionnement et de contrôle maritime pour Rome.
-Les prélèvements y restent lourds, car les ambitions de la République n’ont pas disparu avec ses possessions espagnoles.
-En Sardaigne et en Corse, les résistances locales continuent d’exiger des soldats.
-Carthage encourage parfois un négociant ou un intermédiaire, tout en évitant de fournir un cas de guerre manifeste.
-
-Les traversées entre l’Afrique, les îles et l’Italie deviennent des occasions de contrôle tatillon.
-Une cargaison peut être licite et son équipage soupçonné de transporter un émissaire.
-Les capitaines accumulent des attestations et recherchent des répondants dans plusieurs ports.
-La paix enrichit les courtiers capables d’expliquer la même marchandise à deux administrations méfiantes.
-
-# VIII. 203-175 av. J.-C. — L’Espagne rendue ne se laisse pas rendre
+# VII. 203-175 av. J.-C. — L’Espagne rendue ne se laisse pas rendre
 
 ## Reprendre les ports
 
@@ -457,7 +443,7 @@ Chaque fois qu’un sénateur romain annonce une reconquête prochaine, un magis
 La paix dure en partie parce que chacun voit les difficultés intérieures de l’autre.
 Elle repose sur des faiblesses réciproques autant que sur des forces.
 
-# IX. 200-165 av. J.-C. — Les rivages de la future France
+# VIII. 200-165 av. J.-C. — Les rivages de la future France
 
 ## Massalia conserve sa marge
 
@@ -516,6 +502,54 @@ Les dates de notre histoire postérieures à 207 ne constituent pas ici un progr
 Il n’est pas nécessaire de faire naître un conquérant romain pour lui faire manquer ensuite son destin.
 La transformation essentielle tient à l’absence d’un espace de ressources et d’alliances qu’une République victorieuse aurait pu accumuler.
 Le futur pays français reste un ensemble de trajectoires ouvertes.
+
+# IX. 195-180 av. J.-C. — Rome après la limite
+
+## Une république sans effondrement
+
+Rome conserve les élections annuelles, les assemblées, le Sénat et la compétition des familles.
+La limitation de son expansion ne démocratise pas mécaniquement ces institutions.
+Les commandements disponibles deviennent plus disputés parce que les occasions de butin sont moins abondantes.
+Les accusations de mauvaise gestion prennent la place de certains triomphes espérés.
+
+Scipio reste un chef prestigieux, lié à une campagne ibérique dont le résultat militaire dépasse le résultat diplomatique.
+Il défend ses anciens partenaires et conserve des clients parmi ceux qui ont quitté l’Espagne.
+Ses adversaires lui reprochent le coût d’une politique dont Rome n’a pu garder les fruits.
+Son influence n’a besoin ni du surnom Africain ni d’une victoire à Zama qui n’a pas lieu dans cette branche.
+
+Nero conserve également des défenseurs.
+Ils rappellent qu’il a suivi Hannibal au lieu de courir vers une rencontre inconnue.
+La paix lui reproche ce que la guerre ne pouvait lui demander de savoir.
+Ses ennemis politiques transforment cette ignorance en manque d’audace, et trouvent des auditeurs parmi les familles des morts.
+
+## La revanche a un budget
+
+La tentation de reprendre la guerre existe dès la sortie des derniers Puniques.
+Elle rencontre trois obstacles : les finances, la prudence des alliés demeurés fidèles et la présence d’une seconde puissance encore capable d’intervenir.
+Les colonies romaines isolées ne suffisent pas à mobiliser toutes les communautés environnantes.
+Les magistrats doivent promettre davantage de protection avant d’exiger de nouveaux hommes.
+
+Des raids et des incidents de bornage provoquent des campagnes limitées.
+Rome reprend quelques positions dont le statut est disputé, puis les échanges d’otages arrêtent l’escalade.
+Carthage proteste et envoie de l’argent à certaines cités garanties, sans débarquer à chaque plainte.
+La garantie punique se révèle assez forte pour gêner une reconquête, trop inégale pour supprimer la pression romaine.
+
+Les indépendances italiennes survivent donc par compromis successifs.
+Des communautés restent politiquement libres et économiquement liées au marché romain.
+Leurs notables marient leurs enfants, prêtent et empruntent au-delà des lignes d’alliance.
+L’échec d’une domination générale produit un réseau de dépendances plus fines, pas une Italie débarrassée de l’hégémonie.
+
+## Le grain des îles
+
+La Sicile conserve son rôle d’approvisionnement et de contrôle maritime pour Rome.
+Les prélèvements y restent lourds, car les ambitions de la République n’ont pas disparu avec ses possessions espagnoles.
+En Sardaigne et en Corse, les résistances locales continuent d’exiger des soldats.
+Carthage encourage parfois un négociant ou un intermédiaire, tout en évitant de fournir un cas de guerre manifeste.
+
+Les traversées entre l’Afrique, les îles et l’Italie deviennent des occasions de contrôle tatillon.
+Une cargaison peut être licite et son équipage soupçonné de transporter un émissaire.
+Les capitaines accumulent des attestations et recherchent des répondants dans plusieurs ports.
+La paix enrichit les courtiers capables d’expliquer la même marchandise à deux administrations méfiantes.
 
 # X. 190-155 av. J.-C. — Les usages d’une mer partagée
 

@@ -54,6 +54,7 @@ publication:
   statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-11-18'
 classement:
   classe: I
   periode: Antiquité
@@ -78,12 +79,11 @@ entites:
   - quintus-fabius-maximus-verrucosus
   - massinissa
   - syphax
-  - tite-live
-  - polybe
   personnages_libres:
   - Statius
   - Paculla
   - Abdmilqart
+  - Philon
   organisations:
   - senat-romain
   - armee-romaine
