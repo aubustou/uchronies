@@ -780,7 +780,7 @@ Le temps passé ensuite à porter le blessé disparaît presque entièrement.
 
 ## Une hiérarchie des preuves
 
-Chabert commence son enquête par la brochure de 1960 et finit par les papiers moins lisibles d'Aymard. Ils ne lui donnent pas tous le même Roche.
+Parti du compte rendu et de la demande d'homologation, Chabert remonte à la brochure de 1960, puis aux papiers moins lisibles d'Aymard. Ils ne lui donnent pas tous le même Roche.
 
 Le compte rendu du dépôt distingue neuf captifs et un blessé du groupe. Deux demandes de reconnaissance citent une intervention de Roche, mais une troisième lui attribue une sortie à laquelle son propre courrier dit qu'il ne participe pas.
 

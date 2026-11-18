@@ -12,7 +12,7 @@ Liens consultés le 18 novembre 2026.
 
 ## Résistance dans la Drôme et le Vaucluse
 
-- [Archives départementales de Vaucluse — « Et le SOT devint STO »](https://memento.vaucluse.fr/informations-transversales/toutes-les-actualites-1209/et-le-sot-devint-sto-6674.html) : mise en place du STO, réfractaires vauclusiens et recrutement des maquis du Ventoux.
+- [Archives départementales de Vaucluse — « Et le SOT devint STO »](https://memento.vaucluse.fr/toutes-les-ressources/et-le-sot-devint-sto) : mise en place du STO, réfractaires vauclusiens et recrutement des maquis du Ventoux.
 - [Musée de la Résistance en ligne — le massacre de Valréas](https://www.museedelaresistanceenligne.org/musee/pageDoc/pageDoc.php?id_expo=2&id_sstheme=216&id_stheme=48&id_theme=8) : contexte local de juin 1944 et répression allemande.
 - [Musée de la Résistance en ligne — le soutien de la paysannerie](https://www.museedelaresistanceenligne.org/musee/pageDoc/pageDoc.php?id_expo=2&id_sstheme=234&id_stheme=51&id_theme=7) : hébergement, ravitaillement et risques supportés par les civils.
 - [Chemins de mémoire — le Vercors](https://www.cheminsdememoire.gouv.fr/fr/le-vercors) : organisation, mobilisation et écrasement du maquis en 1944.
