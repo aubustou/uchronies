@@ -2,7 +2,7 @@ schema_version: 2
 numero: '1344'
 slug: lincendie-de-gironde-est-combattu-par-une-ia-qui-choisit-les-villages-a-perdre
 titre: L’incendie de Gironde est combattu par une IA qui choisit les villages à perdre
-resume: Le 15 juillet 2022, un commandant engage un prototype de répartition des secours contre le feu
+resume: Le 15 juillet 2022, un colonel engage un prototype de répartition des secours contre le feu
   de Landiras ; son plan protège une route et un village au prix de deux bourgs abandonnés aux flammes.
 date_divergence: '2022-07-15'
 precision_date: jour
@@ -57,6 +57,7 @@ entites:
   - colette-ducasse
   personnages_libres:
   - Mireille Loubère
+  - Sophie Lavergne
 lieux_divergence:
 - nom: Landiras, Gironde (secteur du poste de commandement)
   latitude: 44.5668
