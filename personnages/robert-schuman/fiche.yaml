@@ -1,0 +1,10 @@
+schema_version: 1
+slug: robert-schuman
+nom: Robert Schuman
+fictif: false
+nom_de_tri: Schuman, Robert
+qualite: Député de la Moselle, ministre et président du Conseil sous la IVe République
+naissance: '1886-06-29'
+mort: '1963-09-04'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Robert_Schuman
