@@ -17,11 +17,12 @@ source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  À Matignon, Édouard Balladur joint à sa déclaration de candidature un dossier
-  qui lie cessions d’entreprises publiques, économies budgétaires et calendrier
-  monétaire. Il s’engage à préserver l’indépendance déjà acquise de la Banque de
-  France. Jacques Chirac oppose à ce programme des garanties sur les tarifs et
-  les dessertes. Balladur remporte leur duel au second tour de 1995.
+  Au lieu d’apparaître comme un conservateur rassurant, Édouard Balladur assume
+  une ligne radicale : privatisations massives, réduction des dépenses publiques,
+  indépendance de la Banque de France et entrée accélérée dans la monnaie unique.
+  À Matignon, il joint à sa déclaration de candidature un dossier qui détaille
+  ce programme. Jacques Chirac lui oppose des garanties sur les tarifs et les
+  dessertes. Balladur remporte leur duel au second tour de 1995.
 
   Les grèves et la perte d’une majorité stable à l’Assemblée limitent les
   réformes. À Madrid, Balladur accepte le passage à la monnaie unique en 1999 et
@@ -92,7 +93,6 @@ entites:
   - alain-juppe
   - jean-marie-le-pen
   organisations:
-  - afghanistan
   - air-france
   - assemblee-nationale
   - banque-centrale-europeenne
@@ -105,18 +105,16 @@ entites:
   - credit-lyonnais
   - edf
   - elf-aquitaine
-  - etats-unis
   - france
   - france-telecom
-  - irak
-  - ministere-des-armees
+  - front-national
+  - ministere-de-la-defense
   - organisation-des-nations-unies
   - otan
   - parlement-europeen
   - parti-communiste-francais
   - parti-socialiste
   - pechiney
-  - rassemblement-national
   - rassemblement-pour-la-republique
   - renault
   - sncf
