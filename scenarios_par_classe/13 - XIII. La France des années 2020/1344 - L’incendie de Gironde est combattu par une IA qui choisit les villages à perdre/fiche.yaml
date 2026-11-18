@@ -13,8 +13,8 @@ premisse_complete: 'Face à plusieurs fronts simultanés, un système expérimen
 
   Ses décisions sont efficaces. Elles condamnent pourtant délibérément deux villages. Les habitants sauvés doivent ensuite vivre avec le fait qu’une machine a choisi leur survie plutôt que celle de leurs voisins.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -23,3 +23,16 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - france
+    - union-europeenne
+    - prefecture-de-la-gironde
+  lieux:
+    - gironde
+    - landiras
+    - la-teste-de-buch
+  lieux_libres:
+    - Le Vignau-de-Lande
+    - L’Estrade
+    - Saint-Léger-des-Pins
