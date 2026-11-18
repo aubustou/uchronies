@@ -1,0 +1,11 @@
+schema_version: 1
+slug: thierry-ier
+nom: Thierry Ier
+fictif: false
+qualite: Fils aîné de Clovis et roi des Francs
+alias:
+- Thierry
+- Théodoric
+mort: '0534'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Thierry_Ier

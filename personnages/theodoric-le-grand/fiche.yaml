@@ -1,0 +1,8 @@
+schema_version: 1
+slug: theodoric-le-grand
+nom: Théodoric le Grand
+fictif: false
+qualite: Roi des Ostrogoths et beau-père d’Alaric II
+mort: '0526'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Théodoric_le_Grand

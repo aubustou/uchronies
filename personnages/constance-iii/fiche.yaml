@@ -1,0 +1,11 @@
+schema_version: 1
+slug: constance-iii
+nom: Constance III
+fictif: false
+qualite: Patrice et général d’Honorius, empereur romain d’Occident en 421
+alias:
+- Constance
+- Flavius Constantius
+mort: '0421'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Constance_III
