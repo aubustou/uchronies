@@ -1,0 +1,11 @@
+schema_version: 1
+slug: praca-do-comercio
+nom: Praça do Comércio
+type: lieu
+alias:
+  - Place du Commerce
+  - Terreiro do Paço
+nom_de_tri: Praça do Comércio
+qualite: Grande place portuaire de la Baixa pombaline ouverte sur le Tage
+liens:
+  wikidata: Q999002

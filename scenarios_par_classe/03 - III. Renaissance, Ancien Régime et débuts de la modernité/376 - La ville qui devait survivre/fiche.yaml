@@ -8,8 +8,8 @@ resume: >-
   Manuel da Maia, il fait de la capitale un laboratoire où monumentalité,
   urbanisme pombalin et techniques antisismiques engendrent une école portugaise
   bientôt impériale.
-date_divergence: '1756'
-precision_date: annee
+date_divergence: '1756-02-12'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
@@ -135,6 +135,39 @@ classement:
 entites:
   personnages:
     - giovanni-battista-piranese
+    - sebastiao-jose-de-carvalho-e-melo
+    - manuel-da-maia
+    - eugenio-dos-santos
+    - carlos-mardel
+    - diogo-inacio-de-pina-manique
+    - antonio-rodrigues
+    - rosa-de-jesus
+    - domingos-ferreira
+    - joao-nunes-de-azevedo
+    - francisco-de-almeida-coutinho
+  personnages_libres:
+    - Manuel Rodrigues
+  organisations:
+    - portugal
+  lieux:
+    - lisbonne
+    - praca-do-comercio
+editorial:
+  question_centrale: >-
+    Une architecture conçue pour survivre peut-elle rester publique sans devenir
+    un instrument de contrôle et d'exclusion ?
+  singularite: >-
+    Le récit fait construire la profondeur monumentale de Piranèse sous le contrôle
+    des ingénieurs portugais, puis suit pendant un siècle les corrections qui seules
+    permettent à cette ville spectaculaire de rester habitable.
+  conflit_structurant: >-
+    Chaque gain de circulation, de visibilité et de permanence exige davantage de
+    crédit, de police et d'entretien ; Lisbonne ne survit qu'en refusant une part de
+    la grandeur qui l'a fondée.
+  motifs:
+    - idee-devenue-institution
+    - empire-des-flux
+    - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
   scenarios_apparentes: []

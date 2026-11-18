@@ -8,3 +8,6 @@ nom_de_tri: Piranèse, Giovanni Battista
 qualite: Graveur, architecte et antiquaire italien
 naissance: '1720-10-04'
 mort: '1778-11-09'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Giovanni_Battista_Piranesi
+  wikidata: Q316307

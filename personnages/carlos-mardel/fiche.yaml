@@ -1,0 +1,13 @@
+schema_version: 1
+slug: carlos-mardel
+nom: Carlos Mardel
+alias:
+  - Martell Károly
+  - Mardell Károly
+fictif: false
+nom_de_tri: Mardel, Carlos
+qualite: Ingénieur militaire et architecte d'origine hongroise au service du Portugal
+mort: '1763-09-08'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Carlos_Mardel
+  wikidata: Q9697203

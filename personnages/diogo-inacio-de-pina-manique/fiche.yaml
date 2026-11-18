@@ -1,0 +1,13 @@
+schema_version: 1
+slug: diogo-inacio-de-pina-manique
+nom: Diogo Inácio de Pina Manique
+alias:
+  - Pina Manique
+fictif: false
+nom_de_tri: Pina Manique, Diogo Inácio de
+qualite: Magistrat et intendant général de la police du royaume de Portugal
+naissance: '1733-10-03'
+mort: '1805-07-01'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Diogo_In%C3%A1cio_de_Pina_Manique
+  wikidata: Q3028686

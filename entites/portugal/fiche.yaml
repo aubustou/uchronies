@@ -1,0 +1,8 @@
+schema_version: 1
+slug: portugal
+nom: Portugal
+type: etat
+qualite: Royaume européen et puissance impériale dont Lisbonne est la capitale
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Portugal
+  wikidata: Q45

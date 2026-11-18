@@ -1,0 +1,14 @@
+schema_version: 1
+slug: sebastiao-jose-de-carvalho-e-melo
+nom: Sebastião José de Carvalho e Melo
+alias:
+  - Marquis de Pombal
+  - Pombal
+fictif: false
+nom_de_tri: Carvalho e Melo, Sebastião José de
+qualite: Homme d'État portugais, principal ministre de Joseph Ier
+naissance: '1699-05-13'
+mort: '1782-05-08'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sebasti%C3%A3o_Jos%C3%A9_de_Carvalho_e_Melo
+  wikidata: Q319511

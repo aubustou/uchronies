@@ -1,0 +1,13 @@
+schema_version: 1
+slug: eugenio-dos-santos
+nom: Eugénio dos Santos e Carvalho
+alias:
+  - Eugénio dos Santos
+fictif: false
+nom_de_tri: Santos, Eugénio dos
+qualite: Architecte et urbaniste portugais, auteur du plan de la Baixa pombaline
+naissance: '1711-03'
+mort: '1760'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Eug%C3%A9nio_dos_Santos
+  wikidata: Q10278169

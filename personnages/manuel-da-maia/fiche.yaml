@@ -1,0 +1,11 @@
+schema_version: 1
+slug: manuel-da-maia
+nom: Manuel da Maia
+fictif: false
+nom_de_tri: Maia, Manuel da
+qualite: Ingénieur en chef du royaume et coordinateur de la reconstruction de Lisbonne
+naissance: '1677'
+mort: '1768-09-17'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Manuel_da_Maia
+  wikidata: Q10324587

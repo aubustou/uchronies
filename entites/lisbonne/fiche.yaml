@@ -1,0 +1,8 @@
+schema_version: 1
+slug: lisbonne
+nom: Lisbonne
+type: lieu
+qualite: Capitale du Portugal reconstruite après le séisme de 1755
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lisbonne
+  wikidata: Q597
