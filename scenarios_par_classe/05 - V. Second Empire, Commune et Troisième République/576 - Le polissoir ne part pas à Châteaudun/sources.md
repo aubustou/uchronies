@@ -17,4 +17,4 @@
 
 Le refus du 18 septembre 1898, la convention du 6 juin 1920, les sondages, les séries lithiques et l’acquisition communale de 1948 sont inventés. Les membres de la famille Huchereau et les intervenants nommés dans cette histoire locale sont fictifs. Leurs dates biographiques viennent exclusivement du récit. La notice historique de Thibault ne prouve ni l’existence de cet atelier ni celle des acteurs inventés.
 
-La date de divergence reprend exactement le chapitre I ; elle ne date pas un événement réel vérifié. Le maintien de la classe VII et du numéro 100729 conserve le classement existant autour de la relance de 1920. Le scénario comporte encore la mention de l’ancien repère de fiche ; son texte n’a pas été modifié.
+La date de divergence reprend exactement le chapitre I ; elle ne date pas un événement réel vérifié. Elle range le scénario en classe V, celle des divergences des années 1890, sous le numéro 576 ; la relance de 1920 reste une étape du récit, non son point de divergence.

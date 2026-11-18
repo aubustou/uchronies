@@ -32,7 +32,7 @@ Les collections archéologiques de la Société dunoise participent réellement 
 
 En revanche, les propriétaires, les chercheurs locaux et les pièces administratives qui portent l'intrigue ci-dessous sont fictifs. Leurs découvertes ne décrivent pas un gisement attesté.
 
-La fiche conserve 1920 comme repère. Dans le récit, cette année est celle de la relance du dossier, pas celle du refus initial.
+La divergence date du refus de 1898. L'année 1920 est celle de la relance du dossier, pas celle du refus initial.
 
 Le refus appartient bien à la fin du XIXe siècle, conformément à la prémisse. Sa date exacte est une convention narrative, explicitement distincte des faits établis.
 
@@ -80,7 +80,7 @@ Ce consentement découle directement du refus : puisque l'objet reste, son entou
 
 C'est ici, en 1898, que la branche quitte le réel. La pierre n'est pas transférée. Aucun autre événement indépendant n'est ajouté pour assurer son succès.
 
-En 1920, un héritier et un instituteur reprennent le dossier. Cette reprise donne à l'affaire sa portée institutionnelle et explique le repère conservé par la fiche.
+En 1920, un héritier et un instituteur reprennent le dossier. Cette reprise donne à l'affaire sa portée institutionnelle, sans déplacer le point de divergence.
 
 Elle ne crée ni le refus ancien ni les vestiges préhistoriques. Elle transforme une permission fragile en programme de recherche renouvelable.
 
