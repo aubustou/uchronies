@@ -140,13 +140,13 @@ entites:
     - eugenio-dos-santos
     - carlos-mardel
     - diogo-inacio-de-pina-manique
-    - antonio-rodrigues
-    - rosa-de-jesus
-    - domingos-ferreira
-    - joao-nunes-de-azevedo
-    - francisco-de-almeida-coutinho
   personnages_libres:
+    - António Rodrigues
+    - Rosa de Jesus
+    - Domingos Ferreira
+    - João Nunes de Azevedo
     - Manuel Rodrigues
+    - Francisco de Almeida Coutinho
   organisations:
     - portugal
   lieux:
