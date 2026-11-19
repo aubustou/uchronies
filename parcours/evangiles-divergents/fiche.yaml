@@ -28,99 +28,42 @@ membres:
 - scenario: pierre-ne-renie-pas-jesus
   role: La fidélité de Pierre prive Rome de sa succession locale et renforce des conciles dépendants des puissants.
 - scenario: le-disciple-sans-heritage
-  role: >-
-    Vers 30, durant le dernier voyage de Jésus vers Jérusalem, en Judée, l’homme riche qui lui
-    demande comment obtenir la vie éternelle accepte la réponse que les Évangiles synoptiques le
-    montrent refuser. Il vend ses biens, en…
+  role: L’homme riche accepte de tout vendre et transforme une exhortation individuelle en précédent durable de dépossession.
 - scenario: les-disciples-de-jean-arrivent-ensemble
-  role: >-
-    Vers 30, après l’exécution de Jean le Baptiste par Hérode Antipas, un groupe de ses
-    disciples rejoint Jésus en Galilée avec l’appui des deux messagers que Jean, dans les
-    Évangiles de Matthieu et de Luc, avait envoyés lui…
+  role: Les disciples de Jean rejoignent Jésus en corps constitué et préservent leur baptême comme source d’autorité concurrente.
 - scenario: la-table-de-tyr
-  role: >-
-    Jésus lui demande de le conduire chez elle. Il y prend le repas avec ses disciples et, avant
-    de repartir pour la Galilée, charge la femme de recevoir à sa table les Juifs et les païens
-    du voisinage qui veulent entendre son…
+  role: Une table ouverte à Tyr fait de l’accueil commun des Juifs et des païens un foyer de transmission.
 - scenario: lazare-prend-la-route
-  role: >-
-    Lazare quitte Béthanie avec Jésus et rejoint ses disciples. Quand le groupe entre à
-    Jérusalem pour la Pâque, Lazare marche parmi eux, à la vue de ceux qui sont venus
-    l’accueillir.
+  role: Lazare devient le témoin itinérant de sa propre résurrection au cœur du groupe apostolique.
 - scenario: joseph-arrive-apres-le-sabbat
-  role: >-
-    lorsqu’il se présente enfin chez Pilate après le sabbat, le corps a déjà été enseveli sur
-    ordre romain avec ceux des deux autres suppliciés. Personne parmi les disciples ne sait où.
+  role: L’absence de tombe connue oblige les disciples à transmettre la résurrection sans sépulture fondatrice.
 - scenario: jean-laisse-jesus-sur-la-rive
-  role: >-
-    Jean maintient son refus. Jésus repart sans avoir reçu le baptême et commence à prêcher en
-    Galilée tandis que Jean continue à baptiser au Jourdain.
+  role: Le refus définitif de Jean sépare les deux ministères et prive Jésus du baptême qui les reliait.
 - scenario: il-manque-une-piece
-  role: >-
-    Judas marchande jusqu’à en obtenir soixante et exige d’être payé d’avance. Après la
-    condamnation, il regrette d’avoir livré Jésus et se rend au Temple pour tenter de le faire
-    libérer. Il emporte trente pièces et garde les trente…
+  role: Les trente pièces conservées par Judas divisent la mémoire de sa trahison entre remords et profit.
 - scenario: le-prix-de-la-nuit
-  role: >-
-    Judas réclame davantage et refuse de révéler où Jésus passe la nuit tant qu’il n’a pas
-    obtenu son prix. Les grands prêtres le font fouetter pour lui arracher le nom du lieu.
-    Lorsqu’il finit par parler, les hommes envoyés à…
+  role: La torture de Judas transforme la trahison volontaire en localisation arrachée sous la contrainte.
 - scenario: le-seul-qui-ait-compris
-  role: >-
-    Vers 30, à Jérusalem, à la veille de son arrestation, Jésus confie à Judas Iscariote, l’un
-    des Douze, que le créateur du monde visible tient les hommes sous son pouvoir jusque dans la
-    mort. Il lui demande de le livrer aux grands…
+  role: Judas devient l’unique dépositaire d’un enseignement secret qui donne à la trahison une fonction salvatrice.
 - scenario: pierre-ne-renie-pas-jesus-devant-les-pretres
-  role: >-
-    Pierre offre aux grands prêtres de leur indiquer où trouver Jésus à l’écart de la foule. Il
-    accepte trente pièces d’argent et obtient leur promesse que les autres disciples seront
-    laissés libres. Il leur indique le jardin de…
+  role: Pierre livre Jésus pour sauver les autres disciples et place une trahison calculée à l’origine de son autorité.
 - scenario: l-autre-fils-de-zebedee
-  role: >-
-    Jacques part seul. Jean déclare que l’un des deux doit rester auprès de leur père et
-    continue à pêcher, tout en accueillant les disciples chaque fois qu’ils reviennent au lac.
+  role: Jean demeure auprès de Zébédée et devient l’hôte sédentaire d’un mouvement conduit sur les routes par Jacques.
 - scenario: le-treizieme-est-un-enfant
-  role: >-
-    l’enfant revient le lendemain pour écouter la suite. Jésus lui garde sa place au milieu des
-    Douze et demande que, dans chaque maison où ils enseigneront, les enfants puissent rester et
-    les interroger.
+  role: Un enfant accueilli parmi les Douze inscrit la parole et les questions des plus jeunes dans la transmission.
 - scenario: le-second-fils-de-marie
-  role: >-
-    Paul précise que Marie a mis Jacques au monde quelques années après Jésus. Les communautés
-    qui reçoivent et recopient la lettre savent ainsi que Jésus et Jacques ont grandi comme deux
-    frères nés de la même mère.
+  role: La maternité commune de Jésus et Jacques entre explicitement dans la tradition apostolique.
 - scenario: joseph-hacohen
-  role: >-
-    Vers 4 av. J.-C., en Judée, Joseph, l’époux de Marie, appartient à une famille de prêtres
-    attachée au Temple de Jérusalem. Il gagne sa vie comme artisan en Galilée et élève Jésus
-    comme son fils. Lorsque Jésus atteint l’âge de…
+  role: L’ascendance sacerdotale de Joseph rattache l’enfance de Jésus au Temple autant qu’à la Galilée.
 - scenario: les-rois-mages-reviennent-vers-herode
-  role: >-
-    ils reviennent au palais après avoir vu Jésus et offrent de conduire Hérode auprès de lui,
-    persuadés que le roi veut, comme il le leur a dit, lui rendre hommage. Hérode les prend au
-    mot. Il se rend à Bethléem avec eux et fait…
+  role: Le retour confiant des mages donne à Hérode un accès direct à l’enfant qu’il redoute.
 - scenario: mon-nom-est-legion
-  role: >-
-    c’est un Gaulois qui servait comme auxiliaire auprès d’une légion romaine. Il a déserté avec
-    plusieurs compagnons et reste le seul survivant du groupe. Depuis son arrivée, personne au
-    village n’a compris un mot de ce qu’il…
+  role: Un auxiliaire gaulois pris pour un possédé transforme une incompréhension linguistique en récit d’exorcisme.
 - scenario: jean-garde-le-conseil-du-prince
-  role: >-
-    Jean réserve ses objections à ses entretiens avec Antipas et s’abstient de nommer Hérodiade
-    devant ses disciples. Le tétrarque, qui aime l’écouter, le laisse libre de prêcher et de
-    baptiser. Lorsque Jésus commence à rassembler…
+  role: Jean demeure le conseiller libre d’Antipas et inscrit son baptême dans les équilibres de la cour.
 - scenario: le-chien-du-bon-pasteur
-  role: >-
-    Vers 30, à Capharnaüm en Galilée, Jésus part prêcher accompagné du chien qui gardait la
-    maison familiale à Nazareth. L’animal apprend à marcher en queue de groupe et, chaque fois
-    que les disciples repartent, refuse d’avancer si…
+  role: Le chien de Nazareth devient le gardien concret des disciples et nourrit la mémoire du Bon Pasteur.
 - scenario: l-evangile-selon-le-chat
-  role: >-
-    Vers 30, à Capharnaüm en Galilée, Jésus recueille un chat qui prend l’habitude de dormir sur
-    son manteau pendant qu’il enseigne. Un jour où la maison est pleine, Jésus se lève pour
-    laisser entrer un paralytique et confie le chat…
+  role: Un chat familier entre dans la mémoire des gestes quotidiens de Jésus et de l’accueil des malades.
 - scenario: selon-la-perruche
-  role: >-
-    Vers 30, un marchand de passage à Capharnaüm offre à Jésus une petite perruche verte qu’il
-    emporte sur l’épaule au cours de sa prédication en Galilée. À force d’entendre les mêmes
-    paraboles de village en village, elle en retient…
+  role: Une perruche mémorise les paraboles et en devient un témoin oral fidèle, mobile et incontrôlable.
