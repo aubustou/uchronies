@@ -3,71 +3,47 @@ numero: '864'
 slug: la-cinquieme-avenue
 titre: La Cinquième Avenue
 resume: >-
-  En décembre 1965, un portrait de Jacques Brel dans The New Yorker fait du
-  chanteur belge, qui chante toujours en français, une révélation culturelle à
-  New York. L'Amérique le découvre au moment précis où il a décidé de quitter la
-  scène.
-date_divergence: '1965-12'
-precision_date: mois
+  Le 6 décembre 1965, William Shawn rouvre le dossier du portrait de Jacques
+  Brel au New Yorker. L’article mène le chanteur belge jusqu’à la télévision
+  nationale américaine, où il chante en français au moment où il prépare ses
+  adieux à la scène.
+date_divergence: '1965-12-06'
+precision_date: jour
 lieux_divergence:
-  - nom: Carnegie Hall, New York, États-Unis
-    latitude: 40.7651
-    longitude: -73.9799
+  - nom: Rédaction du New Yorker, 25 West 43rd Street, New York, États-Unis
+    latitude: 40.7549
+    longitude: -73.9819
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  En décembre 1965, après le succès du concert de Jacques Brel au Carnegie Hall
-  de New York, *The New Yorker* publie le portrait que Jeremy Bernstein vient de
-  consacrer au chanteur belge. Le magazine avait jusque-là écarté le sujet : Brel
-  restait trop peu connu du public américain. L'article provoque un engouement
-  dans les milieux culturels new-yorkais et convainc Reprise Records comme
-  plusieurs producteurs de télévision de promouvoir Brel lui-même, chantant en
-  français avec ses accompagnateurs habituels, plutôt que son seul répertoire
-  traduit et repris par des interprètes anglophones.
+  Le 6 décembre 1965, deux jours après le récital de Jacques Brel au Carnegie
+  Hall, William Shawn rouvre le dossier du portrait que Jeremy Bernstein a
+  consacré au chanteur belge. Le numéro du 25 décembre fait connaître son
+  disque américain. Chez Reprise, Len Mercer finance la promotion en magasin
+  et négocie les frais de voyage de Brel et de ses musiciens. Le 4 décembre
+  1966, Brel chante *Amsterdam* en français chez Ed Sullivan sur CBS. Quand
+  le dernier carton préparé par Ellen Heller disparaît une mesure trop tôt,
+  la voix et le geste du chanteur retiennent seuls l’attention. Les commandes
+  affluent, mais les radios peinent à suivre.
 
-  Entre 1966 et 1967, Jacques Brel devient aux États-Unis une vedette étrangère
-  immédiatement identifiable. Les critiques, le théâtre, les cabarets, les
-  musiciens et les acteurs de New York forment le premier cercle de cette
-  Brelmania. Une apparition nationale, où il chante *Amsterdam* ou *Mathilde*
-  avec de rudimentaires sous-titres, fait basculer le phénomène : le public ne
-  comprend pas chaque mot mais comprend qu'il se passe quelque chose.
+  Brel tient à sa décision d’arrêter les tours de chant. Les promoteurs
+  vendent ses rares dates américaines comme des adieux et le dernier récital
+  a lieu à Roubaix le 16 mai 1967. En 1968, au Village Gate, la revue d’Eric
+  Blau et de Mort Shuman donne d’autres voix et des mots anglais à des chansons
+  que le public associe déjà au visage de Brel. La curiosité pour les disques
+  en langue originale ouvre quelques débouchés, tributaires des budgets, des
+  circuits de vente et des formats radiophoniques. À Knokke en 1971, Brel
+  imagine Claude Nougaro sur la Cinquième Avenue. Les New-Yorkais qui ont
+  voulu y installer Brel entendent la comparaison comme un paradoxe.
 
-  Brel devient ainsi un performer américain avant d'être compris comme un
-  songwriter. Les adaptations de Mort Shuman, Eric Blau ou Rod McKuen deviennent
-  « les chansons de ce type français fou qu'on a vu à la télévision ». La revue
-  *Jacques Brel Is Alive and Well and Living in Paris*, en 1968, existe toujours,
-  mais prolonge une célébrité déjà établie au lieu de servir de véhicule de
-  découverte.
-
-  Le succès ouvre une petite brèche dans la culture populaire américaine : pour
-  un temps, une chanson étrangère cesse d'être cantonnée à l'exotisme ou au
-  raffinement. Il devient possible d'être une star aux États-Unis sans chanter
-  anglais. Des artistes américains conservent des couplets français lorsqu'ils
-  reprennent Brel, et les maisons de disques testent d'autres chanteurs européens
-  sans les traduire systématiquement.
-
-  Mais ce triomphe arrive au pire moment pour l'industrie américaine. En août
-  1966, Brel annonce à ses musiciens qu'il arrêtera quand même la scène. Les
-  invitations, les couvertures et les salles pleines ne le retiennent pas. Les
-  États-Unis vivent donc pendant un an la tournée d'adieux d'un homme qu'ils
-  viennent juste de rencontrer : « JACQUES BREL — SEE HIM BEFORE HE LEAVES. »
-
-  Le paradoxe s'installe durablement. La Cinquième Avenue a découvert Brel ;
-  Brel n'a jamais découvert qu'il était devenu Cinquième Avenue. En 1971,
-  lorsqu'il explique à un interviewer que Claude Nougaro est Cinquième Avenue et
-  que lui ne l'est pas, la phrase paraît absurde à tous les Américains, sauf à
-  Jacques Brel lui-même.
-
-  Épilogue américain : en 1993, Nirvana enregistre à Rio une reprise
-  volontairement bancale de *Seasons in the Sun*, adaptation anglaise du
-  *Moribond*. Brel étant depuis près de trente ans une figure connue du public
-  américain, la prise est comprise moins comme une reprise ironique du tube de
-  Terry Jacks que comme la rencontre improbable entre Nirvana et son répertoire.
-  Après la mort de Kurt Cobain en 1994, Geffen la publie en single. Portée par
-  les radios alternatives puis généralistes, elle entre dans le Top 50 du
-  Billboard Hot 100 et donne à Brel, près de seize ans après sa mort, un dernier
-  succès américain par procuration.
+  Ruth Feld suit cette histoire depuis le comptoir d’un disquaire, puis à
+  travers les rééditions et les rediffusions. Le succès réel de Terry Jacks
+  en 1974 installe durablement l’adaptation anglaise du *Moribond*. Après la
+  mort de Kurt Cobain, Geffen publie en single la reprise de Nirvana
+  enregistrée à Rio en janvier 1993. Le 17 septembre 1994, elle atteint la
+  46e place du *Billboard Hot 100* et ramène à l’antenne la voix française
+  de Brel.
 notes_conception: |-
   Éviter absolument un Brel qui apprend l'anglais, enregistre à Los Angeles et
   devient un Frank Sinatra européen : ce succès détruirait ce qui le rend
@@ -95,13 +71,53 @@ classement:
   echelle: mondiale
   dominantes:
     - culturelle
+    - economique
     - sociale
   tonalites:
     - ambigue
+editorial:
+  question_centrale: >-
+    Que faut-il pour qu’un public découvre un chanteur dans sa langue, et que
+    reste-t-il de cette découverte quand il quitte la scène ?
+  singularite: >-
+    Du registre de commandes d’un disquaire aux cartons de sous-titrage, puis
+    aux droits d’une reprise de Nirvana, trois décennies de travail donnent
+    plusieurs vies américaines à la même voix.
+  conflit_structurant: >-
+    Le succès pousse les diffuseurs à réclamer de nouvelles dates et des
+    chansons adaptées à leurs formats. Brel garde sa langue, ses musiciens
+    et son calendrier d’adieux. Les intermédiaires doivent faire circuler son
+    répertoire en son absence.
+  motifs:
+    - musique-autrement
+    - empire-des-flux
 relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+    - jacques-brel
+    - gerard-jouannest
+    - jeremy-bernstein
+    - william-shawn
+    - ruth-feld
+    - len-mercer
+    - ellen-heller
+    - ed-sullivan
+    - eric-blau
+    - mort-shuman
+    - rod-mckuen
+    - terry-jacks
+    - claude-nougaro
+    - kurt-cobain
+  personnages_libres:
+    - François Rauber
+    - Jean Corti
+    - Elly Stone
+    - Shawn Elliott
+    - Alice Whitfield
+    - Judy Collins
+    - Barbara
   organisations:
     - barclay
     - belgique

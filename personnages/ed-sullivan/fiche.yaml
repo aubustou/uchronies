@@ -1,0 +1,12 @@
+schema_version: 1
+slug: ed-sullivan
+nom: Ed Sullivan
+fictif: false
+nom_de_tri: Sullivan, Ed
+qualite: Présentateur américain de l’émission de variétés dominicale de CBS
+naissance: '1901-09-28'
+mort: '1974-10-13'
+alias:
+- Edward Vincent Sullivan
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ed_Sullivan

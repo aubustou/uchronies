@@ -1,0 +1,12 @@
+schema_version: 1
+slug: mort-shuman
+nom: Mort Shuman
+fictif: false
+nom_de_tri: Shuman, Mort
+qualite: Auteur-compositeur, adaptateur et interprète de la revue américaine sur Brel
+naissance: '1938-11-12'
+mort: '1991-11-02'
+alias:
+- Mortimer Shuman
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mort_Shuman

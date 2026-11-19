@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jacques-brel
+nom: Jacques Brel
+fictif: false
+nom_de_tri: Brel, Jacques
+qualite: Auteur-compositeur-interprète belge, également acteur et réalisateur
+naissance: '1929-04-08'
+mort: '1978-10-09'
+alias:
+- Jacques Romain Georges Brel
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_Brel
