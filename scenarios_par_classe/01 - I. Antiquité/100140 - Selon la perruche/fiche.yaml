@@ -20,8 +20,8 @@ notes_conception: |-
 
   Je lui laisserais aussi une scène de tendresse. Après la mort de Jésus, les disciples soupent en silence. Du haut d’une poutre, avec l’intonation exacte de leur ami, la petite voix demande si Pierre a pris le pain. Pour la première fois depuis trois jours, Pierre rit.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: I
@@ -38,6 +38,29 @@ classement:
 entites:
   personnages:
     - jesus
+    - pierre
+    - irenee-de-lyon
+  organisations:
+    - empire-romain
+    - armee-romaine
+    - communaute-de-jerusalem
+    - temple-de-jerusalem
+    - eglises-de-gaule
+  lieux:
+    - capharnaum
+    - galilee
+    - lac-de-tiberiade
+    - judee
+    - jerusalem
+    - antioche
+    - marseille
+    - rhone
+    - vienne-isere
+    - lyon
+    - gaule
+    - france-territoire
+  lieux_libres:
+    - Village du pressoir
 relations:
   variantes: []
   scenarios_apparentes: []
