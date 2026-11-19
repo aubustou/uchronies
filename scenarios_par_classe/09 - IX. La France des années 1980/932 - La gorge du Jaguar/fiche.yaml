@@ -63,12 +63,14 @@ editorial:
     - centre-contre-peripherie
 entites:
   personnages_libres:
-    - Didier Morville, dit JoeyStarr
     - Kool Shen
     - Trần Quang Hải
+  personnages:
+    - joey-starr
   organisations_libres:
-    - Suprême NTM
     - Maison des cultures du monde
+  organisations:
+    - supreme-ntm
 relations:
   variantes: []
   scenarios_apparentes: []
