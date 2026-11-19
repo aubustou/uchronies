@@ -1,0 +1,6 @@
+schema_version: 1
+slug: barclay
+nom: Barclay
+type: entreprise
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Barclay_(label)

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: iles-marquises
+nom: Îles Marquises
+type: lieu
+alias:
+- Les Marquises
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Îles_Marquises

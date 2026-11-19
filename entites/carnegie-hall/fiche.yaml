@@ -1,0 +1,6 @@
+schema_version: 1
+slug: carnegie-hall
+nom: Carnegie Hall
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Carnegie_Hall

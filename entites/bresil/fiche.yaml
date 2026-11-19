@@ -1,0 +1,6 @@
+schema_version: 1
+slug: bresil
+nom: Brésil
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Brésil

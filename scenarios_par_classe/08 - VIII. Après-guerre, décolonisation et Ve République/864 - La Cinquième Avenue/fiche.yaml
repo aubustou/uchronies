@@ -84,8 +84,8 @@ notes_conception: |-
   découvre au moment exact où Brel en a assez. Son refus de la tour, du prestige
   et de la vie new-yorkaise doit rester aussi important que son succès.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -101,3 +101,41 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - barclay
+    - belgique
+    - billboard
+    - bresil
+    - cbs
+    - columbia-records
+    - etats-unis
+    - france
+    - geffen-records
+    - kingston-trio
+    - nbc
+    - nirvana
+    - reprise-records
+    - the-new-yorker
+    - vietnam
+  lieux:
+    - bobigny
+    - boston
+    - bronx
+    - bruxelles
+    - carnegie-hall
+    - central-park
+    - chicago
+    - cinquieme-avenue
+    - greenwich-village
+    - iles-marquises
+    - knokke
+    - manhattan
+    - new-york
+    - ohio
+    - olympia
+    - paris
+    - rio-de-janeiro
+    - roubaix
+    - village-gate
+    - washington
