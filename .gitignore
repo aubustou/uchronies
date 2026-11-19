@@ -6,6 +6,7 @@ __pycache__/
 
 .venv/
 .worktrees/
+.vibe/
 logs/
 tools/jaquettes/banc-essai/
 tools/banc_glm/sorties/

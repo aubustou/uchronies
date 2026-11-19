@@ -28,8 +28,9 @@ trois Paris est disposé à payer.
 
 Les équipes, les missions supplémentaires et les scènes privées qui
 suivent appartiennent à la branche alternative. Les ingénieurs Rémi
-Vautrin et Hélène Rougier, l'électricien Lucien Pinas et l'employée
-municipale Mireille Patient sont des personnages fictifs.
+Vautrin et Hélène Rougier, l'électricien Lucien Pinas, la technicienne
+Solange Pinas et l'employée municipale Mireille Patient sont des
+personnages fictifs.
 
 # I. Le point de divergence — Octobre 1975, garder le pas de tir
 
