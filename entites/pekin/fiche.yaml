@@ -1,0 +1,8 @@
+schema_version: 1
+slug: pekin
+nom: Pékin
+type: lieu
+alias:
+  - Beijing
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pékin

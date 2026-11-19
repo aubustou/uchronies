@@ -67,8 +67,8 @@ notes_conception: |-
   Cette prémisse peut être traitée seule. Elle peut aussi former le premier
   mouvement de *La Chine vole Claude*.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -86,6 +86,28 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - alibaba-group
+    - anthropic
+    - bureau-de-lindustrie-et-de-la-securite
+    - cea
+    - chine
+    - deepseek
+    - etats-unis
+    - france
+    - gouvernement-des-etats-unis
+    - openai
+    - union-europeenne
+    - zhipu-ai
+  lieux:
+    - grenoble
+    - hangzhou
+    - paris
+    - pekin
+    - shenzhen
+    - washington
+    - zhongguancun
 apport_original: >-
   Un retard technologique devient une bifurcation industrielle parce qu’il tombe
   au moment où l’intelligence artificielle commence à améliorer les moyens mêmes
