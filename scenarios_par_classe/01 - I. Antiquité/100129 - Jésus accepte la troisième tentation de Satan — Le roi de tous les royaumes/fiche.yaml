@@ -1,0 +1,40 @@
+schema_version: 2
+numero: "100129"
+slug: jesus-accepte-la-troisieme-tentation-de-satan-le-roi-de-tous-les-royaumes
+titre: Jésus accepte la troisième tentation de Satan — Le roi de tous les royaumes
+resume: >-
+  Dans cette version, Jésus se prosterne et Satan tient parole. En Judée comme à Rome et
+  au-delà des frontières de l’Empire, les souverains reconnaissent dès ce jour l’autorité
+  de Jésus. Lorsqu’il revient auprès des siens, il peut donner force de loi aux paroles
+  qu’il s’apprêtait à prêcher.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, au terme du récit des tentations situé par Matthieu avant la prédication en Galilée, Satan montre à Jésus tous les royaumes du monde depuis une haute montagne et lui en offre la souveraineté s’il se prosterne devant lui pour l’adorer. Dans cette version, Jésus se prosterne et Satan tient parole. En Judée comme à Rome et au-delà des frontières de l’Empire, les souverains reconnaissent dès ce jour l’autorité de Jésus. Lorsqu’il revient auprès des siens, il peut donner force de loi aux paroles qu’il s’apprêtait à prêcher.
+notes_conception: |-
+  J’en ferais un souverain capable de faire réellement du bien. Il ouvre les greniers, fait libérer des captifs, obtient la fin d’une guerre. Des milliers de gens lui doivent la vie quand il leur révèle enfin devant qui il s’est agenouillé. La question la plus dure pourrait venir d’un esclave qu’il vient d’affranchir et qui veut se prosterner à ses pieds pour le remercier. **Qu’est-ce que Jésus lui dit de ce geste, maintenant qu’il en connaît le prix ?**
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - tragique
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

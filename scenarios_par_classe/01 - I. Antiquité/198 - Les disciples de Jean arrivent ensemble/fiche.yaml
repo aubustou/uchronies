@@ -1,0 +1,42 @@
+schema_version: 2
+numero: "198"
+slug: les-disciples-de-jean-arrivent-ensemble
+titre: Les disciples de Jean arrivent ensemble
+resume: >-
+  Vers 30, après l’exécution de Jean le Baptiste par Hérode Antipas, un groupe de ses
+  disciples rejoint Jésus en Galilée avec l’appui des deux messagers que Jean, dans les
+  Évangiles de Matthieu et de Luc, avait envoyés lui demander s’il était celui qui devait
+  venir. Jésus leur reconnaît le droit de continuer à baptiser au nom de la mission que
+  Jean leur avait confiée.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, après l’exécution de Jean le Baptiste par Hérode Antipas, un groupe de ses disciples rejoint Jésus en Galilée avec l’appui des deux messagers que Jean, dans les Évangiles de Matthieu et de Luc, avait envoyés lui demander s’il était celui qui devait venir. Jésus leur reconnaît le droit de continuer à baptiser au nom de la mission que Jean leur avait confiée.
+notes_conception: |-
+  Jésus accueille un groupe qui possède déjà un rite, une mémoire et des hommes reconnus. Après sa mort, les disciples doivent décider si l’on peut appartenir à la communauté par le seul baptême de Jean et de qui les baptiseurs tiennent leur autorité. Leur rivalité peut commencer très simplement, avec deux hommes qui se présentent dans la même maison et que personne ne sait départager.
+
+  Pour le corpus, je garderais les trois catégories selon **ce qui bifurque dans la prémisse**. *Le disciple sans héritage* relève de l’entourage même s’il finit par transformer la doctrine des biens. *La maison du puits* relève du lieu même si elle change le poids d’une disciple. Et *L’Église hydrique* part du prêche et du geste rituel, puis montre ce que cette divergence devient au fil des siècles. Les conciles peuvent entrer dans ces récits au moment où ils héritent de la dispute.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

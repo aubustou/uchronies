@@ -3,7 +3,7 @@ type: miroir
 titre: Paris, villes dans la ville
 question: Comment des projets conçus pour maîtriser ou soulager la ville deviennent-ils des organismes que les pouvoirs publics ne parviennent plus à gouverner ni à défaire ?
 resume: >-
-  Dix-sept villes murées franciliennes détournent des formes urbaines
+  Dix-huit villes murées franciliennes détournent des formes urbaines
   radicalement différentes. Bâtiments, quartiers, corridors, ceinture,
   carrières et stations de dirigeables deviennent les supports de villes
   autonomes ; une autre branche transforme Paris entier en masse verticale
@@ -12,6 +12,8 @@ resume: >-
   matériellement impossible. Ces scénarios restent indépendants.
 niveau_editorial: atelier
 membres:
+  - scenario: le-paris-de-piranese
+    role: L’héritage piranésien donne dès le Second Empire à Paris le vocabulaire architectural d’une ville labyrinthique qui ne cesse de croître sur elle-même.
   - scenario: plan-voisin-walled-city
     role: L’ordre moderniste absolu détruit le Paris ancien avant de disparaître sous son propre chaos.
   - scenario: la-zone

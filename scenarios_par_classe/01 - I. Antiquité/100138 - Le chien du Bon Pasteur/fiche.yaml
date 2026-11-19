@@ -1,0 +1,41 @@
+schema_version: 2
+numero: "100138"
+slug: le-chien-du-bon-pasteur
+titre: Le chien du Bon Pasteur
+resume: >-
+  Vers 30, à Capharnaüm en Galilée, Jésus part prêcher accompagné du chien qui gardait la
+  maison familiale à Nazareth. L’animal apprend à marcher en queue de groupe et, chaque
+  fois que les disciples repartent, refuse d’avancer si l’un d’eux manque à l’appel. Le
+  jour où Jésus raconte la parabole de la brebis perdue, Pierre s’aperçoit que tous les
+  auditeurs regardent le chien.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, à Capharnaüm en Galilée, Jésus part prêcher accompagné du chien qui gardait la maison familiale à Nazareth. L’animal apprend à marcher en queue de groupe et, chaque fois que les disciples repartent, refuse d’avancer si l’un d’eux manque à l’appel. Le jour où Jésus raconte la parabole de la brebis perdue, Pierre s’aperçoit que tous les auditeurs regardent le chien. La veille, plusieurs d’entre eux ont vu la bête ramener André, qui s’était endormi sous un figuier.
+notes_conception: |-
+  J’en ferais le seul être de l’Évangile pour qui Judas, même après le baiser, est encore quelqu’un qu’il faut aller chercher. Au matin, Judas entend gratter à sa porte. Il peut discuter de son indignité avec n’importe lequel des apôtres. Avec le chien, il va bien falloir ouvrir.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - optimiste
+    - satirique
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -170,4 +170,5 @@ editorial:
     - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - le-paris-de-piranese

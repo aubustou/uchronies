@@ -1,8 +1,8 @@
 id: les-jesus
 type: miroir
 titre: Les Jésus
-question: Quelle religion naît lorsque Jésus prêche autrement, ou grandit ailleurs ?
-resume: Dix bifurcations changent le message, le milieu ou le rôle politique de Jésus avant que le christianisme ne se fixe.
+question: Quelle religion naît lorsque Jésus prêche autrement, grandit ailleurs ou déplace son ministère ?
+resume: Trente-neuf bifurcations changent le message, le milieu ou le centre du ministère de Jésus avant que le christianisme ne se fixe.
 niveau_editorial: atelier
 redirections:
 - les-jesus
@@ -27,3 +27,147 @@ membres:
   role: Massalia partage les origines avec la Judée.
 - scenario: jesus-change-le-vin-en-eau
   role: L’eau plutôt que le vin organise la puissance chrétienne.
+- scenario: le-sabbat-des-serviteurs
+  role: >-
+    Vers 30, en Galilée, lors de la dispute sur les épis arrachés un jour de sabbat que rapporte
+    l’Évangile selon Marc, Jésus ajoute à sa défense des disciples une règle pour les maîtres de
+    maison. Quiconque laisse ses serviteurs…
+- scenario: le-pardon-des-absents
+  role: >-
+    Vers 30, en Galilée, lorsque Pierre lui demande combien de fois il doit pardonner à son
+    frère, dans la scène rapportée par l’Évangile selon Matthieu, Jésus réserve à celui qui a
+    subi le tort le droit de le remettre. Il enseigne…
+- scenario: la-maison-du-puits
+  role: >-
+    Vers 30, à Sychar, en Samarie, après la rencontre au puits de Jacob rapportée par l’Évangile
+    selon Jean, Jésus prolonge le séjour de deux jours que lui attribue le récit. Il établit à
+    Sychar le centre de son ministère et y…
+- scenario: jesus-au-dela-du-jourdain
+  role: >-
+    Vers 30, après l’arrestation de Jean le Baptiste par Hérode Antipas, Jésus quitte les
+    territoires gouvernés par le tétrarque au lieu de faire de la Galilée le centre de sa
+    prédication. Il s’établit dans la région de Pétra…
+- scenario: le-retour-qui-n-a-pas-lieu
+  role: >-
+    Joseph apprend qu’Archélaos a succédé à son père en Judée. Marie et lui décident de rester
+    en Égypte et s’établissent à Alexandrie. Jésus y demeure à l’âge adulte et, vers 30,
+    commence à prêcher dans les synagogues de la ville…
+- scenario: l-ane-de-bethphage
+  role: >-
+    lorsque les disciples lui amènent l’âne, Jésus leur demande de le rendre. Il reste à
+    Béthanie pendant la fête et invite ceux qui veulent l’entendre à venir le trouver au
+    village. Après la Pâque, il reprend la route de Galilée…
+- scenario: le-lendemain-des-pains
+  role: >-
+    Vers 30, sur les bords du lac de Galilée, Jésus nourrit une foule avec les cinq pains d’orge
+    et les deux poissons apportés par un garçon, comme le raconte l’Évangile selon Jean. Le
+    lendemain, à Capharnaüm, un autre enfant lui…
+- scenario: le-samaritain-presente-la-note
+  role: >-
+    Vers 30, au cours de sa prédication en Judée, Jésus raconte comment un Samaritain secourt un
+    voyageur blessé sur la route de Jérusalem à Jéricho et promet à un aubergiste de lui
+    rembourser ses frais. Là où l’Évangile selon Luc…
+- scenario: jesus-reste-au-pays-des-geraseniens
+  role: >-
+    une famille qui vivait du troupeau lui demande de rester jusqu’à ce qu’elle sache de quoi
+    elle vivra. Jésus renvoie la barque à Capharnaüm et passe les mois suivants parmi les
+    habitants, avec l’homme qu’il a guéri.
+- scenario: jesus-fait-le-chemin-d-ethiopie
+  role: >-
+    le fonctionnaire invite Jésus encore vivant à l’accompagner sur le chemin du retour. Jésus
+    accepte et poursuit sa prédication le long du Nil jusqu’à Méroé.
+- scenario: jesus-d-hippone
+  role: >-
+    Vers 4 av. J.-C., Marie et Joseph quittent la Judée avec Jésus encore enfant. Un parent de
+    Joseph leur trouve du travail à Hippone, sur la côte de l’actuelle Algérie. Jésus y grandit
+    dans une famille juive qui raconte la sortie…
+- scenario: jesus-de-samarkande
+  role: >-
+    Vers 4 av. J.-C., Joseph emmène Marie et Jésus rejoindre des parents en Babylonie. De relais
+    en relais, la famille gagne sa vie en réparant coffres et bâts de caravane, puis s’établit à
+    Maracanda, l’actuelle Samarkande, en…
+- scenario: jesus-du-pont-euxin
+  role: >-
+    Vers 4 av. J.-C., Marie et Joseph s’établissent avec Jésus à Sinope, port de la rive
+    méridionale du Pont-Euxin, l’actuelle mer Noire. Joseph y travaille le bois pour des
+    armateurs. Vers 30, Jésus entreprend de visiter avec des…
+- scenario: jesus-de-vindobona
+  role: >-
+    Au début du Ier siècle, Joseph quitte la Galilée avec Marie et Jésus pour travailler auprès
+    de bateliers sur le Danube. La famille s’établit sur le territoire de l’actuelle Vienne, en
+    amont du site où Rome aménagera le camp de…
+- scenario: jesus-de-rome
+  role: >-
+    Vers 4 av. J.-C., Marie et Joseph gagnent Rome avec Jésus et s’installent chez des parents
+    juifs établis au-delà du Tibre. Jésus grandit parmi des familles où se côtoient esclaves,
+    affranchis et hommes libres. Vers 30, il…
+- scenario: jesus-de-babylone
+  role: >-
+    Vers 4 av. J.-C., Joseph et Marie quittent la Judée avec Jésus pour rejoindre des parents en
+    Babylonie, sous domination parthe. Jésus grandit à Néhardéa, dans une communauté juive dont
+    les ancêtres vivent en Mésopotamie depuis…
+- scenario: jesus-de-saba
+  role: >-
+    Au début du Ier siècle, Joseph trouve du travail à Marib, au pays de Saba, dans l’actuel
+    Yémen, et y établit sa famille. Jésus grandit auprès d’artisans qui entretiennent les
+    ouvrages d’irrigation de la grande oasis. Vers 30…
+- scenario: jesus-de-medine
+  role: >-
+    Vers 10, Joseph et Marie s’établissent avec Jésus à Yathrib, l’oasis d’Arabie occidentale
+    qui prendra plus tard le nom de Médine. Devenu adulte, Jésus y est sollicité pour arbitrer
+    une querelle entre deux familles qui…
+- scenario: jesus-scribe
+  role: >-
+    Vers 15, à Nazareth en Galilée, Jésus entre en apprentissage auprès d’un scribe qui rédige
+    des reconnaissances de dette, des lettres et des contrats pour les familles du pays.
+    Lorsqu’il commence à prêcher vers 30, il conserve ce…
+- scenario: jesus-laboureur
+  role: >-
+    Vers 15, en Galilée, la famille de Jésus prend à ferme une terre près de Nazareth. Jésus y
+    devient laboureur et demeure responsable des semailles lorsqu’il commence à prêcher vers 30.
+    Un printemps, au moment où plusieurs…
+- scenario: jesus-accepte-la-premiere-tentation-de-satan-le-pain-pour-soi
+  role: >-
+    Jésus prend une pierre, la change en pain et la mange. Revenu en Galilée, il raconte à ses
+    premiers disciples que le premier miracle de son ministère lui a servi à se nourrir
+    lui-même.
+- scenario: jesus-accepte-la-deuxieme-tentation-de-satan-les-anges-le-portent
+  role: >-
+    Jésus saute. Des anges le déposent sain et sauf dans la cour du Temple, devant les fidèles.
+    Il quitte Jérusalem précédé par le témoignage de gens qui l’ont vu tomber et dont aucun ne
+    l’a encore entendu prêcher.
+- scenario: jesus-accepte-la-troisieme-tentation-de-satan-le-roi-de-tous-les-royaumes
+  role: >-
+    Jésus se prosterne et Satan tient parole. En Judée comme à Rome et au-delà des frontières de
+    l’Empire, les souverains reconnaissent dès ce jour l’autorité de Jésus. Lorsqu’il revient
+    auprès des siens, il peut donner force de loi…
+- scenario: jesus-prophete-en-son-pays
+  role: >-
+    ses voisins reconnaissent en lui un prophète et lui demandent de reprendre la parole le
+    sabbat suivant. Jésus accepte. Nazareth devient le lieu où il revient enseigner entre deux
+    voyages et où ses disciples conduisent ceux qui…
+- scenario: jesus-est-venu-abolir-la-loi
+  role: >-
+    il annonce expressément qu’il est venu abolir la Loi de Moïse. Les commandements reçus au
+    Sinaï cessent, selon lui, d’obliger ceux qui le suivent. Il charge ses disciples de juger
+    leurs actes selon l’amour de Dieu et du…
+- scenario: le-dieu-des-publicains-et-des-prostituees
+  role: >-
+    Jésus demande à un collecteur de taxes et à une prostituée qui ont reçu le baptême de Jean
+    de présider ensemble le prochain repas de ses disciples. Il leur confie le choix des
+    convives. Pierre et les autres devront, ce soir-là…
+- scenario: jesus-apporte-la-paix-et-non-l-epee
+  role: >-
+    il leur déclare qu’il est venu apporter la paix et leur donne une consigne précise. Si leur
+    prédication brouille deux membres d’une même maison, ils devront rester auprès d’eux jusqu’à
+    ce que chacun puisse de nouveau s’asseoir à…
+- scenario: matthieu-iii-11-le-bapteme-de-feu
+  role: >-
+    Jésus donne à cette annonce la forme d’un rite. Au début de sa prédication en Galilée, il
+    allume une lampe et y fait prendre feu à la mèche que lui tend son premier disciple. Chaque
+    nouveau baptisé reçoit ainsi la flamme d’un…
+- scenario: l-agneau-de-dieu-est-intouchable
+  role: >-
+    un disciple demande à Jésus, à l’approche de la Pâque, s’il peut encore égorger un agneau
+    pour le repas. Jésus lui demande de laisser vivre la bête et de servir autre chose à sa
+    table. Ses disciples transmettent cette consigne à…

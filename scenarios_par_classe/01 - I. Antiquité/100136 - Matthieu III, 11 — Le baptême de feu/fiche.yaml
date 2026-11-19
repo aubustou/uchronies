@@ -1,0 +1,42 @@
+schema_version: 2
+numero: "100136"
+slug: matthieu-iii-11-le-bapteme-de-feu
+titre: Matthieu III, 11 — Le baptême de feu
+resume: >-
+  Dans cette version, Jésus donne à cette annonce la forme d’un rite. Au début de sa
+  prédication en Galilée, il allume une lampe et y fait prendre feu à la mèche que lui
+  tend son premier disciple. Chaque nouveau baptisé reçoit ainsi la flamme d’un fidèle qui
+  l’a reçue avant lui. Ce baptême de feu devient le rite d’entrée dans la communauté de
+  Jésus.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, sur les bords du Jourdain, Jean le Baptiste plonge ses disciples dans l’eau et annonce, selon Matthieu, que celui qui vient après lui les baptisera « dans l’Esprit Saint et le feu ». Dans cette version, Jésus donne à cette annonce la forme d’un rite. Au début de sa prédication en Galilée, il allume une lampe et y fait prendre feu à la mèche que lui tend son premier disciple. Chaque nouveau baptisé reçoit ainsi la flamme d’un fidèle qui l’a reçue avant lui. Ce baptême de feu devient le rite d’entrée dans la communauté de Jésus.
+notes_conception: |-
+  Tant que Jésus est vivant, on peut revenir lui demander du feu. Après sa mort, certaines maisons se relaient jour et nuit pour entretenir leur lampe. Une veuve qui a reçu sa flamme de Jésus lui-même peut baptiser tout un village. Des années plus tard, l’homme envoyé pour y fonder une Église découvre, en arrivant chez elle, que presque tout le monde est déjà baptisé.
+
+  La première querelle tient dans une cuisine. Une nuit, la lampe s’éteint. La femme qui devait la veiller la rallume au four du boulanger. Vingt ans plus tard, elle le raconte à son fils, la veille du jour où il doit baptiser sa propre fille.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

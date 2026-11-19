@@ -1,0 +1,41 @@
+schema_version: 2
+numero: "100135"
+slug: jesus-apporte-la-paix-et-non-l-epee
+titre: Jésus apporte la paix et non l’épée
+resume: >-
+  Dans cette version, il leur déclare qu’il est venu apporter la paix et leur donne une
+  consigne précise. Si leur prédication brouille deux membres d’une même maison, ils
+  devront rester auprès d’eux jusqu’à ce que chacun puisse de nouveau s’asseoir à la table
+  de l’autre, même si un seul des deux décide de suivre Jésus.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, en Galilée, Jésus envoie les Douze prêcher de village en village. Dans l’Évangile selon Matthieu, il les avertit que leur parole divisera jusqu’aux familles et dit être venu apporter l’épée. Dans cette version, il leur déclare qu’il est venu apporter la paix et leur donne une consigne précise. Si leur prédication brouille deux membres d’une même maison, ils devront rester auprès d’eux jusqu’à ce que chacun puisse de nouveau s’asseoir à la table de l’autre, même si un seul des deux décide de suivre Jésus.
+notes_conception: |-
+  Le premier à mettre cette parole à l’épreuve pourrait être un père dont le fils veut partir avec les disciples. Le père tient à son fils, le fils tient à sa liberté, et tous deux savent que Pierre a lui-même laissé ses filets pour suivre Jésus. Pour mériter la confiance du père, Pierre devra pouvoir lui dire de bonne foi qu’il accepterait de repartir seul.
+
+  La difficulté grandit quand le père comprend qu’il lui suffit de refuser la paix pour garder son fils à la maison. Le soir où, enfin, il lui sert à manger, je lui ferais poser sur la table **un pain de plus pour la route**. C’est le premier geste de paix que Pierre pourra raconter sans trahir ni l’un ni l’autre.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

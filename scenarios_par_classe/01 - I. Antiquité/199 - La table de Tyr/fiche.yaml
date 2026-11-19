@@ -1,0 +1,42 @@
+schema_version: 2
+numero: "199"
+slug: la-table-de-tyr
+titre: La table de Tyr
+resume: >-
+  Dans cette version, Jésus lui demande de le conduire chez elle. Il y prend le repas avec
+  ses disciples et, avant de repartir pour la Galilée, charge la femme de recevoir à sa
+  table les Juifs et les païens du voisinage qui veulent entendre son enseignement.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, dans la région de Tyr, en Phénicie, une femme païenne demande à Jésus de délivrer sa fille d’un esprit impur. Dans l’Évangile selon Marc, elle obtient gain de cause en lui répondant que même les petits chiens mangent les miettes sous la table des enfants, puis retrouve sa fille guérie en rentrant chez elle. Dans cette version, Jésus lui demande de le conduire chez elle. Il y prend le repas avec ses disciples et, avant de repartir pour la Galilée, charge la femme de recevoir à sa table les Juifs et les païens du voisinage qui veulent entendre son enseignement.
+notes_conception: |-
+  - **Entourage.** La femme a déjà tenu tête à Jésus. Désormais, elle peut aussi dire à ses disciples ce qu’elle l’a entendu lui demander. Elle détient une autorité simple et difficile à lui retirer. C’est chez elle qu’on se réunit, et c’est elle qui ouvre la porte.
+  - **La première dispute tient dans un repas.** Un disciple veut bien parler du Royaume aux voisins païens, mais hésite à manger ce qu’ils ont apporté. L’hôtesse doit décider si elle prépare deux tables. Elle se souvient très bien de qui, dans sa propre histoire, était censé rester dessous.
+  - **Après la mort de Jésus, Tyr a un précédent à opposer aux conditions posées par les autres communautés.** Quand la circoncision des fidèles païens devient une question pour le mouvement, la femme ou sa fille peut être appelée à raconter qui mangeait ensemble chez elle du vivant de Jésus. Cela donne à Paul une maison et des témoins auxquels se référer des années plus tard.
+
+  Je commencerais par **le premier repas sans Jésus**. Un disciple galiléen revient, voit un voisin païen assis à la place qu’il occupait la dernière fois et demande à l’hôtesse qui l’a invité. « Moi. »
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

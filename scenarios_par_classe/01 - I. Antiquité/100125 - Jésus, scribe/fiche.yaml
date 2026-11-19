@@ -1,0 +1,39 @@
+schema_version: 2
+numero: "100125"
+slug: jesus-scribe
+titre: Jésus, scribe
+resume: >-
+  Vers 15, à Nazareth en Galilée, Jésus entre en apprentissage auprès d’un scribe qui
+  rédige des reconnaissances de dette, des lettres et des contrats pour les familles du
+  pays. Lorsqu’il commence à prêcher vers 30, il conserve ce métier. Une veuve lui demande
+  un jour d’écrire à ses fils partis travailler au loin.
+date_divergence: "0015"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 15, à Nazareth en Galilée, Jésus entre en apprentissage auprès d’un scribe qui rédige des reconnaissances de dette, des lettres et des contrats pour les familles du pays. Lorsqu’il commence à prêcher vers 30, il conserve ce métier. Une veuve lui demande un jour d’écrire à ses fils partis travailler au loin. Sous sa dictée, Jésus formule une parabole sur le devoir des enfants envers leurs parents. La veuve lui en fait reprendre la fin, puis emporte la lettre. Ses fils en font circuler des copies. Le premier enseignement de Jésus transmis par écrit porte ainsi les mots de deux auteurs dont un seul tient la plume.
+notes_conception: |-
+  Des années plus tard, les disciples retrouvent la lettre. Ils reconnaissent l’écriture de Jésus. La veuve, elle aussi, la reconnaît fort bien. Quand on lui demande l’autorisation d’en faire la lecture devant l’assemblée, elle exige qu’on lise aussi le début, où elle explique depuis combien de temps ses fils ne lui ont rien envoyé.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

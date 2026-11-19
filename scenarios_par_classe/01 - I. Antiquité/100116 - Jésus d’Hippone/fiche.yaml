@@ -1,0 +1,40 @@
+schema_version: 2
+numero: "100116"
+slug: jesus-d-hippone
+titre: Jésus d’Hippone
+resume: >-
+  Vers 4 av. J.-C., Marie et Joseph quittent la Judée avec Jésus encore enfant. Un parent
+  de Joseph leur trouve du travail à Hippone, sur la côte de l’actuelle Algérie. Jésus y
+  grandit dans une famille juive qui raconte la sortie d’Égypte en araméen à la maison et
+  en punique aux voisins qui partagent son repas. Vers 30, c’est en punique qu’il commence
+  à prêcher au port d’Hippone.
+date_divergence: "-0004"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 4 av. J.-C., Marie et Joseph quittent la Judée avec Jésus encore enfant. Un parent de Joseph leur trouve du travail à Hippone, sur la côte de l’actuelle Algérie. Jésus y grandit dans une famille juive qui raconte la sortie d’Égypte en araméen à la maison et en punique aux voisins qui partagent son repas. Vers 30, c’est en punique qu’il commence à prêcher au port d’Hippone. Ses premières paraboles circulent de bouche à oreille sur la côte africaine avant que ses disciples entreprennent de les traduire en grec et en latin.
+notes_conception: |-
+  Des siècles plus tard, un évêque d’Hippone veut citer Jésus dans un sermon latin. Deux vieilles femmes de sa ville lui expliquent qu’il a mal compris la plaisanterie du charpentier. C’est là que je ferais entrer Augustin dans le scénario. Que fait un théologien quand une marchande de poisson parle mieux que lui la langue du Christ ?
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

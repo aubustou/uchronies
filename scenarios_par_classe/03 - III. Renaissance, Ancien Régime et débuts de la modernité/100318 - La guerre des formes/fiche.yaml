@@ -1,0 +1,135 @@
+schema_version: 2
+numero: "100318"
+slug: la-guerre-des-formes
+titre: La guerre des formes
+resume: >-
+  En 1927, l’exposition du Weissenhof confronte l’école piranésienne
+  franco-portugaise au Bauhaus. La querelle entre complexité monumentale et
+  simplicité fonctionnelle, puis les synthèses qu’elle engendre, façonnent les
+  métropoles du XXe siècle et les Walled Cities de 2049.
+date_divergence: "1756"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1756, après le séisme de Lisbonne, le futur marquis de Pombal confie à
+  Giovanni Battista Piranèse la composition des grands espaces publics de la
+  capitale portugaise, donnant naissance à une école architecturale associant
+  monumentalité, standardisation constructive et circulations superposées. À
+  partir de 1855, le préfet Georges Eugène Haussmann adapte cette tradition à la
+  transformation de Paris, où elle devient progressivement dominante.
+
+  En 1927, lors de l’exposition internationale d’architecture du Weissenhof à
+  Stuttgart, Ludwig Mies van der Rohe invite des représentants de l’école
+  piranésienne franco-portugaise à présenter un ensemble résidentiel
+  expérimental aux côtés des réalisations de Walter Gropius et des autres
+  représentants de l’architecture moderniste européenne. La confrontation
+  entre les deux modèles déclenche une controverse internationale sur la
+  fonction de l’architecture, la densité urbaine et la place de la
+  monumentalité dans les sociétés industrielles. Leur rivalité, puis leurs
+  influences réciproques, donnent naissance à plusieurs courants
+  architecturaux concurrents qui façonnent les métropoles du XXe siècle.
+notes_conception: |-
+  ## Deux modernités concurrentes
+
+  Le piranésianisme défend la monumentalité, la profondeur spatiale,
+  l’imbrication des fonctions, la continuité historique, la complexité des
+  parcours et la ville conçue comme mégastructure. Le Bauhaus lui oppose la
+  sobriété, la lisibilité spatiale, la rationalisation des fonctions, la
+  rupture esthétique, la simplicité des parcours et le bâtiment comme unité
+  reproductible.
+
+  Les deux écoles partagent pourtant la standardisation, l’industrialisation
+  de la construction, la rationalité structurelle et l’ambition de transformer
+  la société par l’architecture. Le Bauhaus ne peut donc pas réduire le
+  piranésianisme à un académisme décoratif ; leur querelle porte sur deux
+  manières incompatibles de revendiquer la modernité.
+
+  ## Le Corbusier entre les deux mondes
+
+  Le Corbusier peut devenir le personnage central de cette confrontation. Son
+  goût pour les mégastructures, les circulations organisées et les ensembles
+  résidentiels autonomes le rapproche des piranésiens, tandis que son rejet de
+  l’ornementation historique le maintient dans le camp moderniste. Son Unité
+  d’habitation devient une tentative de synthèse entre les deux écoles, plutôt
+  que l’aboutissement isolé d’un modernisme pur.
+
+  ## Le piranésianisme fonctionnel
+
+  Un courant hybride apparaît dans les années 1930 : escaliers monumentaux en
+  béton nu, arcades dépourvues d’ornements, passerelles métalliques aux lignes
+  épurées, quartiers tridimensionnels composés de modules préfabriqués, mobilier
+  Bauhaus dans des espaces aux proportions piranésiennes et grandes verrières
+  éclairant des atriums de plusieurs étages.
+
+  Cette synthèse, appelée « mégastructuralisme fonctionnel », anticipe de
+  plusieurs décennies certaines recherches du brutalisme, du métabolisme
+  japonais et de l’urbanisme spatial. Déterminer comment chaque camp tente de
+  s’approprier ce courant et comment ses réalisations modifient la réception des
+  écoles rivales.
+
+  ## Après 1945, la bataille de la reconstruction
+
+  La destruction des villes européennes offre aux deux écoles un terrain
+  d’expérimentation gigantesque. Certaines villes choisissent une
+  reconstruction moderniste rapide et économique ; d’autres adoptent de grands
+  ensembles piranésiens intégrant logements, services et infrastructures ;
+  d’autres encore expérimentent leur fusion.
+
+  Comparer les coûts, les délais de construction, la capacité d’adaptation et
+  les usages réels de ces modèles. La monumentalité piranésienne ne doit pas
+  être automatiquement plus durable ni la simplicité moderniste forcément
+  plus humaine. Les réussites et les échecs circulent entre les deux écoles et
+  transforment leurs doctrines.
+
+  ## Les descendants incontrôlés
+
+  En 2049, les Walled Cities peuvent être les descendantes incontrôlées du
+  mégastructuralisme fonctionnel. Les proportions et les parcours viennent de
+  Piranèse ; la préfabrication et la reproductibilité viennent du Bauhaus. La
+  synthèse qui promettait d’unir monumentalité et efficacité fournit finalement
+  le vocabulaire d’organismes urbains que leurs concepteurs ne maîtrisent plus.
+
+  Formule directrice : Piranèse a fourni le labyrinthe ; le Bauhaus, les moyens
+  de le produire en série.
+lieux_divergence:
+  - nom: Lisbonne, Portugal
+    latitude: 38.7223
+    longitude: -9.1393
+  - nom: Paris, France
+    latitude: 48.8566
+    longitude: 2.3522
+  - nom: Stuttgart, Allemagne
+    latitude: 48.7758
+    longitude: 9.1829
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - culturelle
+    - infrastructurelle
+    - sociale
+    - economique
+  tonalites:
+    - ambigue
+    - epique
+entites:
+  personnages:
+    - giovanni-battista-piranese
+  lieux:
+    - paris
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - le-paris-de-piranese
+apport_original: >-
+  Transformer l’opposition entre piranésianisme et Bauhaus en conflit entre
+  deux modernités industrielles, puis faire de leur synthèse la matrice des
+  mégastructures et des Walled Cities du XXIe siècle.

@@ -1,0 +1,42 @@
+schema_version: 2
+numero: "100101"
+slug: joseph-arrive-apres-le-sabbat
+titre: Joseph arrive après le sabbat
+resume: >-
+  Dans cette version, lorsqu’il se présente enfin chez Pilate après le sabbat, le corps a
+  déjà été enseveli sur ordre romain avec ceux des deux autres suppliciés. Personne parmi
+  les disciples ne sait où.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, à Jérusalem, le vendredi de la crucifixion de Jésus, Joseph d’Arimathie, membre du Conseil, est retenu par une affaire de succession qu’il doit régler avant le sabbat. Dans l’Évangile selon Marc, il obtient de Pilate le corps de Jésus et le dépose dans un tombeau taillé dans le roc. Dans cette version, lorsqu’il se présente enfin chez Pilate après le sabbat, le corps a déjà été enseveli sur ordre romain avec ceux des deux autres suppliciés. Personne parmi les disciples ne sait où.
+notes_conception: |-
+  - **Entourage.** Le mouvement dépend, pendant quelques heures, d’un homme assez bien placé pour être reçu par Pilate. Joseph pense pouvoir s’occuper du corps après le sabbat. Marie-Madeleine, qui a vu la crucifixion, doit retrouver les hommes qui ont emporté Jésus.
+  - **Le premier récit pascal commence par un désaccord sur le lieu.** Quand Marie-Madeleine affirme avoir vu Jésus vivant, d’autres veulent savoir où il a été enterré. Certains cherchent la sépulture pour vérifier son témoignage. D’autres prennent son apparition pour une raison de cesser de chercher parmi les morts.
+  - **Avec Lazare, la scène prend une autre force.** À Béthanie, Jésus savait devant quelle pierre se placer et quel nom appeler. À Jérusalem, Lazare est prêt à appeler Jésus à son tour. Marie lui demande devant quelle pierre il compte le faire.
+
+  Je garderais à Joseph une raison qu’il juge défendable sur le moment. Il a promis à une veuve que le partage serait réglé avant le sabbat. Quand elle vient le remercier le lendemain, il est encore en train de chercher où l’on a mis Jésus.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

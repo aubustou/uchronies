@@ -1,0 +1,43 @@
+schema_version: 2
+numero: "100140"
+slug: selon-la-perruche
+titre: Selon la perruche
+resume: >-
+  Vers 30, un marchand de passage à Capharnaüm offre à Jésus une petite perruche verte
+  qu’il emporte sur l’épaule au cours de sa prédication en Galilée. À force d’entendre les
+  mêmes paraboles de village en village, elle en retient quelques phrases et les répète à
+  tout propos. Du vivant même de Jésus, des gens qui ne l’ont jamais entendu prêcher
+  connaissent déjà plusieurs de ses paroles.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, un marchand de passage à Capharnaüm offre à Jésus une petite perruche verte qu’il emporte sur l’épaule au cours de sa prédication en Galilée. À force d’entendre les mêmes paraboles de village en village, elle en retient quelques phrases et les répète à tout propos. Du vivant même de Jésus, des gens qui ne l’ont jamais entendu prêcher connaissent déjà plusieurs de ses paroles. Ils les ont apprises de l’oiseau, qui a une préférence marquée pour « Qui a des oreilles, qu’il entende ».
+notes_conception: |-
+  La perruche apprend aussi les phrases ordinaires. « Pierre, tu as pris le pain ? » entre très tôt dans la liturgie d’un village où Jésus n’est passé qu’une fois. Vingt ans plus tard, Pierre y est reçu avec de grands égards. Au moment du repas, quelqu’un lui pose solennellement la question. Content qu’on y pense, il répond que oui, le pain est dans son sac.
+
+  Je lui laisserais aussi une scène de tendresse. Après la mort de Jésus, les disciples soupent en silence. Du haut d’une poutre, avec l’intonation exacte de leur ami, la petite voix demande si Pierre a pris le pain. Pour la première fois depuis trois jours, Pierre rit.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - optimiste
+    - satirique
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

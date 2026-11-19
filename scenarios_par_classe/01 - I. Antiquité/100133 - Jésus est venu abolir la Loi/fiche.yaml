@@ -1,0 +1,40 @@
+schema_version: 2
+numero: "100133"
+slug: jesus-est-venu-abolir-la-loi
+titre: Jésus est venu abolir la Loi
+resume: >-
+  Dans cette version, il annonce expressément qu’il est venu abolir la Loi de Moïse. Les
+  commandements reçus au Sinaï cessent, selon lui, d’obliger ceux qui le suivent. Il
+  charge ses disciples de juger leurs actes selon l’amour de Dieu et du prochain.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, en Galilée, dans le discours que l’Évangile selon Matthieu situe sur une montagne, Jésus déclare être venu accomplir la Loi et les Prophètes. Dans cette version, il annonce expressément qu’il est venu abolir la Loi de Moïse. Les commandements reçus au Sinaï cessent, selon lui, d’obliger ceux qui le suivent. Il charge ses disciples de juger leurs actes selon l’amour de Dieu et du prochain. Parmi les premiers à prendre cette parole au sérieux se trouvent des débiteurs, des créanciers et des familles pauvres dont les droits dépendent précisément de la Loi qu’il vient d’abolir.
+notes_conception: |-
+  Je commencerais au bord d’un champ, le lendemain du prêche. Une veuve vient glaner comme elle en a le droit en vertu de la Loi de Moïse. Le propriétaire, qui a entendu Jésus, a fait moissonner jusqu’à la lisière. Il veut bien lui donner du grain. Elle lui répond que, jusqu’à hier, elle pouvait entrer dans le champ sans avoir à le lui demander.
+
+  Voilà de quoi diviser les disciples dès la première récolte. Les uns veulent obliger le propriétaire à lui laisser son dû. Les autres lui demandent de l’aimer assez pour lui donner davantage. **La veuve, elle, veut savoir si elle pourra encore glaner chez un homme qui ne l’aime pas.**
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

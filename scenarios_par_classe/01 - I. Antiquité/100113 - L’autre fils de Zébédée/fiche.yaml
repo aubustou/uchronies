@@ -1,0 +1,38 @@
+schema_version: 2
+numero: "100113"
+slug: l-autre-fils-de-zebedee
+titre: L’autre fils de Zébédée
+resume: >-
+  Dans cette version, Jacques part seul. Jean déclare que l’un des deux doit rester auprès
+  de leur père et continue à pêcher, tout en accueillant les disciples chaque fois qu’ils
+  reviennent au lac.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, au bord du lac de Galilée, Jésus appelle les frères Jacques et Jean, occupés à réparer leurs filets dans la barque de leur père Zébédée. Dans l’Évangile selon Marc, tous deux quittent la barque pour le suivre. Dans cette version, Jacques part seul. Jean déclare que l’un des deux doit rester auprès de leur père et continue à pêcher, tout en accueillant les disciples chaque fois qu’ils reviennent au lac.
+notes_conception: |-
+  Des années plus tard, quelqu’un demande à Jean s’il regrette d’avoir refusé l’appel. Jean s’étonne. De quoi son frère aurait-il vécu pendant les mois passés sur les routes ? On peut faire de cette barque l’origine d’une tradition chrétienne portée par ceux qui ont rendu le départ des apôtres matériellement possible.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

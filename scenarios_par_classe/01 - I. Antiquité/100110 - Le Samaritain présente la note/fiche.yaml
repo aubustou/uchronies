@@ -1,0 +1,40 @@
+schema_version: 2
+numero: "100110"
+slug: le-samaritain-presente-la-note
+titre: Le Samaritain présente la note
+resume: >-
+  Vers 30, au cours de sa prédication en Judée, Jésus raconte comment un Samaritain
+  secourt un voyageur blessé sur la route de Jérusalem à Jéricho et promet à un aubergiste
+  de lui rembourser ses frais. Là où l’Évangile selon Luc clôt la parabole sur l’exemple
+  du sauveteur, Jésus ajoute une scène. Au retour du Samaritain, l’aubergiste lui présente
+  une dépense supérieure à ses moyens.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, au cours de sa prédication en Judée, Jésus raconte comment un Samaritain secourt un voyageur blessé sur la route de Jérusalem à Jéricho et promet à un aubergiste de lui rembourser ses frais. Là où l’Évangile selon Luc clôt la parabole sur l’exemple du sauveteur, Jésus ajoute une scène. Au retour du Samaritain, l’aubergiste lui présente une dépense supérieure à ses moyens. Jésus demande à ceux qui l’écoutent de réunir la somme et leur enseigne que secourir son prochain engage aussi ceux qui arrivent après le premier secours.
+notes_conception: |-
+  L’aubergiste a nourri le blessé pendant des semaines. Le Samaritain a donné sa parole. Tous deux ont bien agi et l’un des deux risque la ruine. Une Église qui entend cette fin chaque année pourrait faire de la prise en charge des longues convalescences l’une de ses premières obligations.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

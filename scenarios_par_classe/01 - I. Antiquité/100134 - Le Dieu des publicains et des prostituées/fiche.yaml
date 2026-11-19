@@ -1,0 +1,41 @@
+schema_version: 2
+numero: "100134"
+slug: le-dieu-des-publicains-et-des-prostituees
+titre: Le Dieu des publicains et des prostituées
+resume: >-
+  Dans cette version, Jésus demande à un collecteur de taxes et à une prostituée qui ont
+  reçu le baptême de Jean de présider ensemble le prochain repas de ses disciples. Il leur
+  confie le choix des convives. Pierre et les autres devront, ce soir-là, attendre d’être
+  invités.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, à Jérusalem, Jésus déclare aux grands prêtres et aux anciens que les publicains et les prostituées les précèdent dans le Royaume de Dieu. Dans l’Évangile selon Matthieu, il rappelle ainsi que des gens méprisés ont cru Jean le Baptiste. Dans cette version, Jésus demande à un collecteur de taxes et à une prostituée qui ont reçu le baptême de Jean de présider ensemble le prochain repas de ses disciples. Il leur confie le choix des convives. Pierre et les autres devront, ce soir-là, attendre d’être invités.
+notes_conception: |-
+  Les deux hôtes ont de bonnes raisons de se méfier l’un de l’autre. Parmi les femmes que la prostituée veut faire venir, il en est une à qui le publicain a pris jusqu’à sa dernière pièce. Quand il propose d’offrir le repas, elle lui demande avec quel argent. Ils ont jusqu’au soir pour trouver une réponse, et Jésus leur a vraiment laissé la maison.
+
+  Je garderais pour titre *Le Dieu des publicains et des prostituées* en faisant d’abord entendre la formule dans la bouche d’un voisin indigné. Des années plus tard, une femme qui exerce toujours son métier entre dans une assemblée parce qu’elle a entendu ce nom-là. Qui va lui expliquer pourquoi on a cessé de l’employer ?
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []
