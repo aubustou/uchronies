@@ -1,0 +1,7 @@
+schema_version: 1
+slug: direction-du-budget
+nom: Direction du Budget
+type: institution
+qualite: Administration chargée de préparer et de suivre le budget de l’État.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Direction_du_Budget

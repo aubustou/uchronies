@@ -32,8 +32,8 @@ notes_conception: >-
 
   - Limite : ne pas opposer mécaniquement Diamant à Ariane. Les deux systèmes appartiennent à des catégories de puissance très différentes. Il est parfaitement possible que la filière Diamant survive pendant quelques années avant de redevenir économiquement injustifiable.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -54,6 +54,28 @@ editorial:
 entites:
   organisations:
   - cnes
+  - france
+  - cnrs
+  - agence-spatiale-europeenne
+  - agence-spatiale-italienne
+  - aerospatiale
+  - ministere-de-la-defense
+  - direction-du-budget
+  - assemblee-nationale
+  - allemagne-de-l-ouest
+  - italie
+  - conseil-regional-de-guyane
+  - mairie-de-kourou
+  lieux:
+  - centre-spatial-guyanais
+  - kourou
+  - guyane
+  - sinnamary
+  - cayenne
+  - hammaguir
+  - algerie
+  - paris
+  - toulouse
 relations:
   variantes: []
   scenarios_apparentes: []

@@ -1,0 +1,11 @@
+schema_version: 1
+slug: allemagne-de-l-ouest
+nom: République fédérale d’Allemagne
+type: etat
+alias:
+- RFA
+- Allemagne de l’Ouest
+qualite: État ouest-allemand entre 1949 et 1990, partenaire notamment du programme
+  Ariane.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Allemagne_de_l%27Ouest

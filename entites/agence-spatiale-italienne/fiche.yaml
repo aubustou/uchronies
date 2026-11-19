@@ -1,0 +1,10 @@
+schema_version: 1
+slug: agence-spatiale-italienne
+nom: Agence spatiale italienne
+type: institution
+alias:
+- ASI
+- Agenzia Spaziale Italiana
+qualite: Agence nationale qui porte le projet Vega auprès de ses partenaires européens.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Agence_spatiale_italienne
