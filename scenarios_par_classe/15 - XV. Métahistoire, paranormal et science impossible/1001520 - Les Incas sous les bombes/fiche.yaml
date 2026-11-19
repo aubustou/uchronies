@@ -64,7 +64,8 @@ entites:
     - france
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - la-gorge-du-jaguar
 apport_original: >-
   Faire d’un emprunt vocal de NTM le casus belli involontaire d’une occupation
   inca de la France, sans jamais relâcher le sérieux de l’analyse militaire.

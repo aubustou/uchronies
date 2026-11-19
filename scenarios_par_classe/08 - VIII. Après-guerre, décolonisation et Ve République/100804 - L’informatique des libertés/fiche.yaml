@@ -1,12 +1,12 @@
 schema_version: 2
 numero: '100804'
 slug: l-informatique-des-libertes
-titre: L'informatique des libertés
+titre: L’informatique des libertés
 resume: >-
-  En 1978, la création de la CNIL s'accompagne d'un programme national de
-  recherche sur l'exploitation de fichiers cloisonnés. Vingt ans de
+  En 1978, la création de la CNIL s’accompagne d’un programme national de
+  recherche sur l’exploitation de fichiers cloisonnés. Vingt ans de
   cryptographie et de calcul distribué font de la France une puissance mondiale
-  des données précisément parce qu'elle refuse leur libre interconnexion.
+  des données précisément parce qu’elle refuse leur libre interconnexion.
 date_divergence: '1978'
 precision_date: annee
 lieux_divergence:
@@ -21,20 +21,20 @@ premisse_complete: >-
   gouvernement français décide de compléter la protection juridique des
   données personnelles par un programme national de recherche informatique. Il
   charge les organismes publics de recherche et les industriels français de
-  développer des architectures permettant d'interroger et de croiser des
+  développer des architectures permettant d’interroger et de croiser des
   fichiers distincts sans les centraliser, sans identifiant universel et sans
   compromettre leur confidentialité. La CNIL participe à la définition et à la
   certification de ces technologies.
 notes_conception: |-
-  - Faire de la protection des données un moteur d'innovation industrielle plutôt qu'une simple contrainte réglementaire.
-  - Mobiliser l'INRIA, le CNRS, Bull et les laboratoires universitaires autour des bases de données distribuées, de la cryptographie et du contrôle des accès.
-  - Développer progressivement une école française de la recherche fédérée, de l'anonymisation, du calcul multipartite sécurisé et de l'analyse relationnelle sous contrôle.
+  - Faire de la protection des données un moteur d’innovation industrielle plutôt qu’une simple contrainte réglementaire.
+  - Mobiliser l’INRIA, le CNRS, Bull et les laboratoires universitaires autour des bases de données distribuées, de la cryptographie et du contrôle des accès.
+  - Développer progressivement une école française de la recherche fédérée, de l’anonymisation, du calcul multipartite sécurisé et de l’analyse relationnelle sous contrôle.
   - Faire bénéficier Exalead, dès sa fondation en 2000, de vingt années de recherche nationale dans ce domaine.
   - Permettre aux administrations de coopérer sans constituer de fichier universel de la population : autorisations limitées, rapprochements temporaires, journalisation des consultations.
-  - Développer un concurrent français de Palantir, dont l'architecture garantit techniquement le cloisonnement des données et permet leur exploitation dans un cadre juridique défini.
+  - Développer un concurrent français de Palantir, dont l’architecture garantit techniquement le cloisonnement des données et permet leur exploitation dans un cadre juridique défini.
   - Explorer les débouchés civils : médecine, recherche scientifique, statistiques publiques, lutte contre la fraude, intelligence économique et collaboration industrielle.
-  - Faire de la France une puissance normative internationale, exportatrice de logiciels respectueux de la confidentialité bien avant l'apparition du RGPD.
-  - Ne pas évacuer les risques de réidentification, de détournement de finalité, d'abus des services de renseignement ou d'assouplissement des garanties sous la pression terroriste.
+  - Faire de la France une puissance normative internationale, exportatrice de logiciels respectueux de la confidentialité bien avant l’apparition du RGPD.
+  - Ne pas évacuer les risques de réidentification, de détournement de finalité, d’abus des services de renseignement ou d’assouplissement des garanties sous la pression terroriste.
 publication:
   format: premisse
   statut: a_developper
@@ -62,5 +62,5 @@ relations:
   variantes: []
   scenarios_apparentes: []
 apport_original: >-
-  La France devient une championne mondiale de l'exploitation des données
-  précisément parce qu'elle refuse leur libre interconnexion.
+  La France devient une championne mondiale de l’exploitation des données
+  précisément parce qu’elle refuse leur libre interconnexion.

@@ -73,4 +73,5 @@ entites:
     - supreme-ntm
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - les-incas-sous-les-bombes
