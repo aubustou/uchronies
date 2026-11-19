@@ -3,18 +3,36 @@ numero: '100802'
 slug: diamant-ne-seteint-pas
 titre: Diamant ne s’éteint pas
 resume: >-
-  En octobre 1975, la France commande une nouvelle série de Diamant BP4 et maintient ses installations à Kourou, parallèlement à Ariane. Une capacité nationale de lancement de petits satellites subsiste, confrontée à la faiblesse du marché et au coût de deux filières spatiales.
-date_divergence: 1975-10
-precision_date: mois
+  Le 23 octobre 1975, la France commande cinq lanceurs Diamant BP4 et maintient
+  leur pas de tir à Kourou aux côtés d’Ariane. Cette série lui donne le choix du
+  calendrier et de l’orbite pour quelques missions légères, jusqu’à son
+  épuisement en 1988, faute de commandes suffisantes pour financer la suite.
+date_divergence: '1975-10-23'
+precision_date: jour
 lieux_divergence:
-- nom: Centre spatial guyanais, Kourou, Guyane
-  latitude: 5.2
-  longitude: -52.8
+- nom: Hôtel de Matignon, Paris (lieu représentatif de l’arbitrage)
+  latitude: 48.8547
+  longitude: 2.3203
+- nom: Ensemble de lancement Diamant, Centre spatial guyanais, Kourou
+  latitude: 5.2333
+  longitude: -52.7517
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  En octobre 1975, le gouvernement français décide de poursuivre la production du lanceur spatial léger Diamant BP4, dont les trois exemplaires ont réussi leurs lancements depuis le Centre spatial guyanais de Kourou au cours de l’année. Développé par le Centre national d’études spatiales à partir du programme Diamant, ce lanceur est capable de placer environ 200 kilogrammes en orbite basse. Dans l’histoire réelle, le programme Diamant fut arrêté en octobre 1975 pour concentrer les crédits français sur le développement du lanceur européen Ariane, décidé en juillet 1973. Le gouvernement choisit au contraire de maintenir une capacité nationale indépendante de lancement de petits satellites, commande une nouvelle série de Diamant BP4 et conserve les installations nécessaires à leur exploitation, parallèlement à la participation française au programme Ariane.
+  À Paris, le gouvernement de Jacques Chirac autorise une seconde série de cinq
+  Diamant BP4 après les trois succès de 1975. Il conserve le pas de tir de Kourou
+  et protège les crédits d’Ariane, qui garde la priorité sur les moyens communs
+  pendant sa qualification. Entre 1978 et 1988, quatre des cinq vols atteignent
+  l’orbite. Les laboratoires disposent de créneaux pour trois missions et
+  la Défense mène deux essais, dont un échoue avant la mise en orbite.
+  Une équipe allemande finance une expérience embarquée et aucun client
+  étranger n’achète de lancement complet. Les coûts de maintien et le manque
+  de commandes conduisent le gouvernement à renoncer à une nouvelle série
+  et à tout successeur national. En Guyane, la prolongation laisse des emplois,
+  des compétences et des accords locaux aux effets inégaux. Lors du premier
+  vol de Vega en 2012, l’héritage de Diamant tient surtout aux pratiques
+  de contrôle et aux règles de partage des installations.
 notes_conception: >-
   - Mécanisme budgétaire : la France maintient deux programmes spatiaux complémentaires, l’un national, l’autre européen. Cette décision impose des dépenses supplémentaires, la préservation de compétences spécifiques et des arbitrages entre le CNES, les industriels et les ministères concernés.
 
@@ -40,18 +58,38 @@ classement:
   classe: VIII
   periode: Après-guerre, décolonisation et Ve République
   plausibilite: historique
-  echelle: mondiale
+  echelle: europeenne
   dominantes:
   - scientifique
   - economique
-  - politique
+  - sociale
+  - institutionnelle
   - infrastructurelle
   tonalites:
   - ambigue
 editorial:
+  question_centrale: >-
+    Combien de temps l’État peut-il payer pour choisir la date et l’orbite
+    de ses petites missions lorsque les départs sont rares ?
+  singularite: >-
+    Les cinq vols supplémentaires se lisent à travers les inventaires,
+    les contrats et les habilitations qui relient les bureaux du CNES,
+    les laboratoires et les familles de Kourou.
+  conflit_structurant: >-
+    La liberté de programmer une mission légère exige d’entretenir
+    des équipes et des installations entre deux tirs, alors qu’Ariane
+    mobilise les moyens communs et que les commandes fermes restent rares.
   motifs:
-  - prototypes-reveles
+  - gardiens-de-continuite
+  - centre-contre-peripherie
 entites:
+  personnages:
+  - jacques-chirac
+  - lucien-pinas
+  - remi-vautrin
+  - helene-rougier
+  - mireille-patient
+  - solange-pinas
   organisations:
   - cnes
   - france
