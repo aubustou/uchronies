@@ -1,0 +1,7 @@
+schema_version: 1
+slug: troyes
+nom: "Troyes"
+type: lieu
+qualite: "Cité du bassin de la haute Seine"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Troyes

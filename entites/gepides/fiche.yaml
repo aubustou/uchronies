@@ -1,0 +1,7 @@
+schema_version: 1
+slug: gepides
+nom: "Gépides"
+type: groupe
+qualite: "Peuple établi dans le bassin danubien à la fin de l’Antiquité"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gépides

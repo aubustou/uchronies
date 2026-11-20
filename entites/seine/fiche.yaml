@@ -1,0 +1,7 @@
+schema_version: 1
+slug: seine
+nom: "Seine"
+type: lieu
+qualite: "Fleuve du nord de la Gaule, qui traverse le site de Troyes"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Seine
