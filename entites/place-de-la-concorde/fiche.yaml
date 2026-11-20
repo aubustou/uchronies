@@ -1,0 +1,10 @@
+schema_version: 1
+slug: place-de-la-concorde
+nom: Place de la Concorde
+type: lieu
+alias:
+- Place de la Révolution
+- Place Louis-XV
+qualite: Place parisienne où Louis XVI est exécuté en janvier 1793.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Place_de_la_Concorde

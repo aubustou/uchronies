@@ -1,0 +1,9 @@
+schema_version: 1
+slug: place-de-l-hotel-de-ville-paris
+nom: Place de l’Hôtel-de-Ville
+type: lieu
+alias:
+- Place de Grève
+qualite: Place parisienne de la première exécution mécanique de 1792.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Place_de_l'Hôtel-de-Ville_-_Esplanade_de_la_Libération
