@@ -1,0 +1,10 @@
+schema_version: 1
+slug: jean-baptiste-carrier
+nom: Jean-Baptiste Carrier
+fictif: false
+nom_de_tri: Carrier, Jean-Baptiste
+qualite: Conventionnel envoyé en mission à Nantes en 1793
+naissance: '1756'
+mort: '1794'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Baptiste_Carrier

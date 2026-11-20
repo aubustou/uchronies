@@ -46,4 +46,5 @@ classement:
     - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - guillotin-ne-guillotine-personne

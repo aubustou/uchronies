@@ -1,0 +1,12 @@
+schema_version: 1
+slug: joseph-ignace-guillotin
+nom: Joseph-Ignace Guillotin
+fictif: false
+nom_de_tri: Guillotin, Joseph-Ignace
+qualite: Médecin et député du tiers état de Paris à la Constituante
+naissance: '1738'
+mort: '1814'
+alias:
+- Guillotin
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Joseph-Ignace_Guillotin

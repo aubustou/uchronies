@@ -1,0 +1,13 @@
+schema_version: 1
+slug: louis-michel-lepeletier-de-saint-fargeau
+nom: Louis-Michel Lepeletier de Saint-Fargeau
+fictif: false
+nom_de_tri: Lepeletier de Saint-Fargeau, Louis-Michel
+qualite: Magistrat, rapporteur du projet de code pénal de 1791 et conventionnel
+naissance: '1760'
+mort: '1793'
+alias:
+- Le Peletier de Saint-Fargeau
+- Le Peletier
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis-Michel_Lepeletier_de_Saint-Fargeau
