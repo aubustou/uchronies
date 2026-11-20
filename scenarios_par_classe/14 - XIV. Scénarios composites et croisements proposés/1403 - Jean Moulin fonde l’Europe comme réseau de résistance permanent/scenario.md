@@ -336,7 +336,7 @@ Des collectifs français, italiens et allemands réclament un accès direct aux 
 Moulin, âgé et malade, comprend tardivement l’ampleur de cette défiance.
 
 Il accepte une réforme des archives.
-Les dossiers clos depuis quinze ans deviennent consultables, sauf risque précis pour une personne.
+Les dossiers clos depuis vingt ans deviennent consultables, sauf risque précis pour une personne.
 Cette décision révèle des erreurs, des hésitations et des interventions modestes présentées naguère comme héroïques.
 Elle sauve pourtant l’institution.
 
@@ -449,17 +449,6 @@ Il publie ses principes et accepte que des pacifistes en contestent l’applicat
 Cette retenue frustre certains militants polonais.
 Elle évite que les autorités communistes puissent prouver une direction occidentale du mouvement.
 
-## 1989, le danger de l’autosatisfaction
-
-La chute des régimes d’Europe centrale et orientale semble donner raison aux fondateurs du pacte.
-Les images de citoyens protégeant des archives, des imprimeries et des radios locales remplissent les rapports du RESC.
-L’institution se raconte trop vite comme la sage-femme de la liberté retrouvée.
-Des historiens rappellent que les peuples ont fait leur propre révolution.
-
-Les aides européennes ont compté, mais elles n’ont ni créé les oppositions ni décidé des moments de rupture.
-Cette critique devient obligatoire dans la formation des nouveaux correspondants.
-Le réseau apprend à se décrire comme une infrastructure d’accueil, pas comme le sujet de l’histoire.
-
 # VIII. 1983-1991 — Apprendre à ne pas choisir l’histoire
 
 ## Le piège des oppositions commodes
@@ -493,10 +482,19 @@ La lenteur évite néanmoins plusieurs campagnes de délation fondées sur des d
 
 ## 1989, une liberté sans propriétaire
 
+La chute des régimes d’Europe centrale et orientale semble donner raison aux fondateurs du pacte.
+Les images de citoyens protégeant des archives, des imprimeries et des radios locales remplissent les rapports du RESC.
+L’institution se raconte trop vite comme la sage-femme de la liberté retrouvée.
+Des historiens rappellent que les peuples ont fait leur propre révolution.
+
 Quand les foules renversent les régimes, les correspondants européens sont présents mais périphériques.
 Ils transportent des photocopieuses, des lignes téléphoniques et des listes de contacts.
 Ils ne rédigent pas les slogans.
 Ils ne font pas tomber les murs.
+
+Les aides européennes ont compté, mais elles n’ont ni créé les oppositions ni décidé des moments de rupture.
+Cette critique devient obligatoire dans la formation des nouveaux correspondants.
+Le réseau apprend à se décrire comme une infrastructure d’accueil, pas comme le sujet de l’histoire.
 
 La nouvelle direction du réseau refuse que son rapport annuel mette son emblème sur les photographies des places de Prague, Varsovie ou Berlin.
 Cette décision est discutée par les anciens combattants.
@@ -715,7 +713,7 @@ Il ne promet pas de délivrer l’Europe de ses conflits.
 
 Il promet seulement que ces conflits ne seront pas tous réglés hors de la vue des citoyens.
 
-## État final — 27 mai 2026
+# État final — 27 mai 2026
 
 Le 27 mai 2026, l’Union européenne n’est ni une fédération clandestine ni une simple zone de marché.
 Elle possède des institutions proches de celles que l’histoire réelle a produites : Commission, Conseil, Parlement, Cour, monnaie commune pour une partie de ses membres et espace de libre circulation contesté mais durable.
