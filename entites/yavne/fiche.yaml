@@ -1,0 +1,9 @@
+schema_version: 1
+slug: yavne
+nom: Yavné
+type: lieu
+alias:
+  - Jamnia
+qualite: Bourg de Judée où se rassemblent des maîtres de la Loi
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Yavn%C3%A9

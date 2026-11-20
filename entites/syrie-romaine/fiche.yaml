@@ -1,0 +1,6 @@
+schema_version: 1
+slug: syrie-romaine
+nom: Syrie romaine
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Syrie_(province_romaine)

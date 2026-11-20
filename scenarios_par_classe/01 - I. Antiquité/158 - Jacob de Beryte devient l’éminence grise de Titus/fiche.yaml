@@ -14,8 +14,8 @@ notes_conception: |-
 
   Il reste entièrement un homme du Ier siècle : ses questions, ses sources, son langage et ses hypothèses doivent venir des traditions juives et hellénistiques accessibles à son époque. Ne lui attribuer ni méthode scientifique moderne, ni information sur l’avenir, ni technologie ou catégories intellectuelles anachroniques.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: I
@@ -26,6 +26,37 @@ entites:
   - flavius-josephe
   - berenice
   - jacob-de-beryte
+  organisations:
+  - empire-romain
+  - administration-imperiale-romaine
+  - armee-romaine
+  - temple-de-jerusalem
+  - fisc-juif
+  - maitres-de-yavne-158
+  - pharisiens
+  - esseniens
+  - insurges-de-bar-kokhba
+  - dynastie-herodienne
+  - legion-x-fretensis
+  lieux:
+  - rome-ville
+  - jerusalem
+  - judee
+  - antioche
+  - galilee
+  - gaule
+  - lyon
+  - rhone
+  - mediterranee
+  - alexandrie
+  - beryte
+  - yavne
+  - mont-des-oliviers
+  - sepphoris
+  - aelia-capitolina
+  - capitole-rome
+  - egypte-romaine
+  - syrie-romaine
 relations:
   variantes: []
   scenarios_apparentes: []

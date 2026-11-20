@@ -1,0 +1,7 @@
+schema_version: 1
+slug: alexandrie
+nom: Alexandrie
+type: lieu
+qualite: Ville où Jacob naît et se forme
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alexandrie

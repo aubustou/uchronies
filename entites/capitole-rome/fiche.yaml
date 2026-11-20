@@ -1,0 +1,7 @@
+schema_version: 1
+slug: capitole-rome
+nom: Capitole
+type: lieu
+qualite: Colline de Rome et siège du temple de Jupiter Capitolin
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Capitole
