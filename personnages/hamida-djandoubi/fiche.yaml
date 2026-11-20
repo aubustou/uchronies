@@ -1,0 +1,10 @@
+schema_version: 1
+slug: hamida-djandoubi
+nom: Hamida Djandoubi
+fictif: false
+nom_de_tri: Djandoubi, Hamida
+qualite: Dernier condamné exécuté en France, à Marseille en 1977
+naissance: '1949'
+mort: '1977'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hamida_Djandoubi

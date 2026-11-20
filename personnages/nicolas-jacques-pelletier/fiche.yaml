@@ -1,0 +1,12 @@
+schema_version: 1
+slug: nicolas-jacques-pelletier
+nom: Nicolas Jacques Pelletier
+fictif: false
+nom_de_tri: Pelletier, Nicolas Jacques
+qualite: Condamné exécuté place de Grève le 25 avril 1792
+naissance: '1756'
+mort: '1792-04-25'
+alias:
+- Nicolas Pelletier
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Nicolas_Jacques_Pelletier

@@ -3,9 +3,9 @@ numero: "460"
 slug: guillotin-ne-guillotine-personne
 titre: Guillotin ne guillotine personne
 resume: >-
-  Le 9 octobre 1789, Joseph-Ignace Guillotin renonce à défendre devant
-  l’Assemblée l’égalité des condamnés par la décapitation. La Révolution doit
-  réformer la peine capitale sans l’homme dont le nom devait incarner sa machine.
+  Le 9 octobre 1789, à Paris, Guillotin renonce à déposer sa motion sur les
+  supplices. La décapitation est quand même uniformisée, mais la machine,
+  surnommée « louison » d’après Antoine Louis, reste surtout associée au régicide.
 date_divergence: "1789-10-09"
 precision_date: jour
 lieux_divergence:
@@ -15,24 +15,18 @@ lieux_divergence:
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: |-
-  En octobre 1789, à Paris, le médecin et député Joseph-Ignace Guillotin renonce
-  à présenter à l’Assemblée nationale constituante son projet de réforme pénale,
-  qui prévoyait notamment l’égalité des condamnés devant les supplices et la
-  généralisation de la décapitation pour les condamnés à mort. Il ne défend donc
-  pas davantage, en décembre 1789, l’emploi d’une machine destinée à rendre cette
-  décapitation rapide et uniforme, contrairement à ce qui s’est produit dans
-  l’histoire réelle.
-notes_conception: |-
-  L’absence de Guillotin n’empêche pas nécessairement l’invention de la machine,
-  conçue par Antoine Louis, ni la recherche d’une peine uniforme. Explorer une
-  Terreur conservant les anciennes méthodes d’exécution, adoptant une autre
-  machine ou donnant davantage d’espace aux abolitionnistes en 1791.
-
-  L’enjeu le plus fécond est mémoriel : la Révolution perd-elle son symbole
-  matériel le plus reconnaissable, ou celui-ci reçoit-il simplement un autre
-  nom ? Déterminer comment les violences révolutionnaires seraient représentées,
-  enseignées et utilisées politiquement sans la « guillotine » de Guillotin.
+premisse_complete: >-
+  Le 9 octobre 1789, dans son cabinet parisien, Joseph-Ignace Guillotin laisse
+  sa motion sur les supplices dans un dossier et part à Versailles défendre
+  les garanties de procédure. La Constituante maintient la peine capitale et
+  impose la décapitation en 1791. Pour appliquer le code, le ministère de la
+  Justice consulte Antoine Louis et fait adopter un procédé mécanique en 1792.
+  Le surnom « louison », emprunté au chirurgien, prend un second sens après
+  l’exécution de Louis XVI. La Terreur garde ses juridictions d’exception et
+  ses diverses formes de répression, et la peine de mort est abolie comme dans
+  notre histoire le 9 octobre 1981. Au Bicentenaire, la documentaliste Hélène
+  Vautrin confronte l’image de la machine aux dossiers judiciaires pour rendre
+  visibles les décisions que cette image tend à effacer.
 publication:
   format: scenario
   statut: publie
@@ -49,10 +43,49 @@ classement:
     - culturelle
   tonalites:
     - ambigue
+editorial:
+  question_centrale: >-
+    Que change à la mémoire de la violence d’État le nom donné à l’instrument
+    qui exécute ses sentences ?
+  singularite: >-
+    Le retrait de Guillotin déplace l’initiative vers le ministère de la
+    Justice. Deux siècles plus tard, l’homonymie entre le chirurgien et le roi
+    pèse encore sur la manière de raconter la peine capitale.
+  conflit_structurant: >-
+    Les défenseurs de la réforme veulent garantir l’égalité devant la peine
+    et protéger les droits de l’accusé. L’administration répond à la première
+    exigence en uniformisant l’exécution, tandis que les pouvoirs d’exception
+    réduisent les garanties du procès.
+  motifs:
+    - idee-devenue-institution
+    - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - le-penaliste-humaniste
 entites:
+  personnages:
+    - joseph-ignace-guillotin
+    - louis-michel-lepeletier-de-saint-fargeau
+    - adrien-duport
+    - maximilien-robespierre
+    - charles-henri-sanson
+    - antoine-louis
+    - tobias-schmidt
+    - nicolas-jacques-pelletier
+    - louis-xvi
+    - nicolas-de-condorcet
+    - jean-baptiste-carrier
+    - olympe-de-gouges
+    - barbe-renaud
+    - antoine-quentin-fouquier-tinville
+    - louisette-meunier
+    - jean-jaures
+    - eugene-weidmann
+    - hamida-djandoubi
+    - robert-badinter
+    - francois-mitterrand
+    - helene-vautrin-bicentenaire
   organisations:
     - assemblee-nationale-constituante
     - assemblee-legislative-1791

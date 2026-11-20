@@ -1,0 +1,12 @@
+schema_version: 1
+slug: nicolas-de-condorcet
+nom: Nicolas de Condorcet
+fictif: false
+nom_de_tri: Condorcet, Nicolas de
+qualite: Mathématicien et conventionnel, opposé à l’exécution de Louis XVI
+naissance: '1743'
+mort: '1794'
+alias:
+- Condorcet
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Nicolas_de_Condorcet

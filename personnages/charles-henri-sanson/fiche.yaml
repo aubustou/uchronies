@@ -1,0 +1,12 @@
+schema_version: 1
+slug: charles-henri-sanson
+nom: Charles-Henri Sanson
+fictif: false
+nom_de_tri: Sanson, Charles-Henri
+qualite: Exécuteur des sentences criminelles à Paris pendant la Révolution
+naissance: '1739'
+mort: '1806'
+alias:
+- Sanson
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles-Henri_Sanson
