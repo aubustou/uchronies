@@ -15,6 +15,21 @@ entites:
   - francois-darlan
   - charles-de-gaulle
   - winston-churchill
+  - lew-kowarski
+  - hans-von-halban
+  organisations:
+  - luftwaffe
+  - france-libre
+  - front-populaire
+  - france
+  - royaume-uni
+  - allemagne
+  lieux:
+  - paris
+  - bordeaux
+  - alger
+  - londres
+  - berlin
 precision_date: annee
 lieux_divergence:
 - nom: Rue d’Ulm, Paris, France

@@ -29,6 +29,34 @@ classement:
   - politique
   tonalites:
   - optimiste
+entites:
+  personnages:
+  - francois-arago
+  - adolphe-billault
+  - paulin-talabot
+  - emile-pereire
+  - isaac-pereire
+  - adolphe-thiers
+  - napoleon-iii
+  - edouard-herriot
+  - philippe-petain
+  - maxime-weygand
+  - charles-de-gaulle
+  - paul-reynaud
+  - georges-mandel
+  organisations:
+  - ponts-et-chaussees
+  - banque-de-france
+  - senat
+  - parlement-europeen
+  lieux:
+  - paris
+  - lyon
+  - marseille
+  - bordeaux
+  - lille
+  - toulouse
+  - clermont-auvergne
 relations:
   variantes: []
   scenarios_apparentes: []

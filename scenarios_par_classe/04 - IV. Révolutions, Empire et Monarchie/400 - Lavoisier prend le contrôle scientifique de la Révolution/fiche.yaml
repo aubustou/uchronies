@@ -9,6 +9,18 @@ entites:
   - antoine-lavoisier
   - maximilien-robespierre
   - napoleon-bonaparte
+  - lazare-carnot
+  organisations:
+  - convention-nationale
+  - comite-de-salut-public
+  - banque-de-france
+  - ponts-et-chaussees
+  - chambre-des-deputes
+  - france
+  lieux:
+  - paris
+  - lille
+  - rouen
 precision_date: jour
 lieux_divergence:
 - nom: Manège des Tuileries, Paris, France

@@ -12,12 +12,35 @@ entites:
   - jean-zay
   - jean-moulin
   - charles-de-gaulle
-  personnages_libres:
-  - Hélène Bérard
-  - Arezki Aït-Idir
-  - Jeanne Vialat
-  - Louise Delaunay
+  - helene-berard
+  - arezki-ait-idir
+  - jeanne-vialat
+  - louise-delaunay
+  - frederic-joliot-curie
+  - irene-joliot-curie
+  - lew-kowarski
+  - hans-von-halban
+  organisations:
+  - cea
+  - projet-manhattan
+  - banque-de-france
+  - securite-sociale
+  - front-de-liberation-nationale
+  - viet-minh
+  - france
+  - royaume-uni
+  - etats-unis
+  lieux:
+  - paris
+  - alger
+  - bordeaux
+  - londres
+  - moscou
 precision_date: annee
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
 source_idee:
   type: originale
   auteur: moi

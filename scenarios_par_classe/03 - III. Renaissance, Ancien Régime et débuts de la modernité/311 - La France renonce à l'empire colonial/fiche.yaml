@@ -9,6 +9,27 @@ entites:
   - francois-ier
   - jacques-cartier
   - jean-francois-de-la-rocque-de-roberval
+  - richelieu
+  - louis-xiv
+  - jules-ferry
+  - charles-de-gaulle
+  - leopold-sedar-senghor
+  - jean-monnet
+  - robert-schuman
+  organisations:
+  - monarchie-francaise
+  - marine-royale
+  - societe-des-nations
+  - union-francaise
+  - forces-francaises-libres
+  - france
+  lieux:
+  - afrique
+  - atlantique
+  - mediterranee
+  - guyane
+  - alger
+  - indochine-francaise
 precision_date: annee
 lieux_divergence:
 - nom: Château de Fontainebleau, France

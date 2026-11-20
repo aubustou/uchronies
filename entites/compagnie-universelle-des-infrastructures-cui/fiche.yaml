@@ -2,3 +2,6 @@ schema_version: 1
 slug: compagnie-universelle-des-infrastructures-cui
 nom: Compagnie universelle des infrastructures (CUI)
 type: organisation
+alias:
+- Compagnie universelle des infrastructures
+- CUI

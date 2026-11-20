@@ -65,16 +65,32 @@ editorial:
   motifs:
     - centre-contre-peripherie
     - idee-devenue-institution
+    - empire-des-flux
 entites:
   personnages:
   - lin-mei-yu
   - qiao-wen
   - rosario-villanueva
-  personnages_libres:
-  - Rim Aït-Ouali
-  - Hsu Yu-ting
-  - Miriam Cole
-  - Joel Aranas
+  - rim-ait-ouali
+  - hsu-yu-ting
+  - miriam-cole
+  - joel-aranas
+  organisations:
+  - haiyuan-autonomous-marine-systems
+  - deltananhai
+  - pelagic-shield
+  - navis-data
+  - conseil-de-continuite-de-hobart
+  - commission-europeenne
+  - france
+  lieux:
+  - sanya
+  - iles-spratleys
+  - detroit-de-malacca
+  - hobart
+  - mediterranee
+  - marseille
+  - londres
 relations:
   variantes: []
   scenarios_apparentes: []

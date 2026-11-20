@@ -73,6 +73,23 @@ entites:
   - jacques-frere-de-jesus
   - paul-de-tarse
   - judas-iscariote
+  - ponce-pilate
+  organisations:
+  - maisons-de-la-table-ouverte
+  - temple-de-jerusalem
+  - empire-romain
+  - eglise-de-rome
+  - eglise-catholique
+  - commune-de-paris
+  - securite-sociale
+  - tresor-francais
+  - france
+  lieux:
+  - capharnaum
+  - jerusalem
+  - galilee
+  - antioche
+  - carthage-ville
 editorial:
   question_centrale: Une religion née pour arracher le pain et la terre à l'accumulation peut-elle devenir une institution puissante sans recréer la domination qu'elle dénonce ?
   singularite: 'Le scénario ne se limite pas à un Jésus « social » : il lui donne une règle matérielle transmissible — table ouverte, caisses, contrôle des dettes et clefs séparées — dont les détournements façonnent dix-neuf siècles d''histoire.'

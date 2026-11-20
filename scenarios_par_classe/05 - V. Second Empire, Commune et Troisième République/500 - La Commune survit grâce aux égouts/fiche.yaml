@@ -8,6 +8,21 @@ entites:
   personnages:
   - adolphe-thiers
   - otto-von-bismarck
+  - auguste-blanqui
+  - louise-michel
+  - elisabeth-dmitrieff
+  organisations:
+  - commune-de-paris
+  - garde-nationale
+  - comite-central-de-la-garde-nationale
+  - gouvernement-de-versailles
+  - armee-francaise
+  - troisieme-republique
+  lieux:
+  - paris
+  - versailles
+  - berlin
+  - moscou
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France

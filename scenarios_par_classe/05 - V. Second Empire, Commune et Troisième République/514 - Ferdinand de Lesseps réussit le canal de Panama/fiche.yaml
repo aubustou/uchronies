@@ -7,6 +7,24 @@ date_divergence: '1881-08-14'
 entites:
   personnages:
   - ferdinand-de-lesseps
+  - carlos-finlay
+  - charles-de-lesseps
+  - adolphe-godin-de-lepinay
+  - gustave-eiffel
+  - theophile-delcasse
+  - gamal-abdel-nasser
+  organisations:
+  - compagnie-universelle-des-infrastructures-cui
+  - marine-francaise
+  - societe-des-nations
+  - france-libre
+  - troisieme-republique
+  lieux:
+  - canal-de-panama
+  - paris
+  - marseille
+  - washington
+  - dakar
 precision_date: jour
 lieux_divergence:
 - nom: Académie des sciences de Cuba, La Havane, Cuba
@@ -40,8 +58,7 @@ classement:
   - ambigue
 relations:
   variantes: []
-  scenarios_apparentes:
-  - la-compagnie-universelle-des-infrastructures-developpe-lascenseur-spatial-a-kourou
+  scenarios_apparentes: []
 editorial:
   question_centrale: Peut-on dominer le monde en tenant ses passages plutôt que ses terres ?
   singularite: La divergence tient à une hypothèse médicale prise au sérieux, non à une victoire militaire.

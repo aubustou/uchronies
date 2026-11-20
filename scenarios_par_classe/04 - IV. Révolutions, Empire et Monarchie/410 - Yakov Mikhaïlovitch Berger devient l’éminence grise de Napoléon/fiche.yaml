@@ -34,8 +34,18 @@ entites:
   - marie-louise-d-autriche
   - napoleon-ii
   - yakov-mikhailovitch-berger
-  personnages_libres:
-  - David Sintzheim
+  - david-sintzheim
+  organisations:
+  - le-bureau
+  - conseil-detat
+  - banque-de-france
+  - confederation-du-rhin
+  lieux:
+  - paris
+  - moscou
+  - francfort-sur-le-main
+  - prague
+  - tilsit
 publication:
   format: scenario
   statut: publie

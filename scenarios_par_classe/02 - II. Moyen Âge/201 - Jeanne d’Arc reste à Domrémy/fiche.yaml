@@ -11,6 +11,20 @@ entites:
   - yolande-d-aragon
   - henri-vi
   - philippe-le-bon
+  - arthur-de-richemont
+  - jean-de-dunois
+  - louis-xi
+  organisations:
+  - monarchie-francaise
+  - couronne-de-france
+  - parlement-de-paris
+  - marine-royale
+  lieux:
+  - orleans
+  - reims
+  - paris
+  - rouen
+  - londres
 precision_date: annee
 lieux_divergence:
 - nom: Domrémy-la-Pucelle, France

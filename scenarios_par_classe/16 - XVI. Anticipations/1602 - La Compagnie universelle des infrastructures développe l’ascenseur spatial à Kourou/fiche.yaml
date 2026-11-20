@@ -5,11 +5,27 @@ titre: La Compagnie universelle des infrastructures développe l’ascenseur spa
 resume: En 2031, le Carbone-9 rend plausible un ascenseur spatial piloté depuis Kourou, donnant à la France un contrôle stratégique de l’accès à l’orbite.
 date_divergence: '2031'
 entites:
-  personnages_libres:
-  - Léonie Castaing
-  - Lina Sato-Mercier
-  - Étienne Varga
-  - Maya Anato
+  personnages:
+  - leonie-castaing
+  - lina-sato-mercier
+  - etienne-varga
+  - maya-anato
+  organisations:
+  - compagnie-universelle-des-infrastructures-cui
+  - pacte-guyanais
+  - autorite-equatoriale
+  - agence-spatiale-europeenne
+  - union-europeenne
+  - union-africaine
+  - cea
+  - parlement-europeen
+  - france
+  - bresil
+  lieux:
+  - kourou
+  - guyane
+  - centre-spatial-guyanais
+  - cayenne
 precision_date: annee
 lieux_divergence:
 - nom: Centre spatial guyanais, Kourou, Guyane française
@@ -37,8 +53,7 @@ classement:
   - ambigue
 relations:
   variantes: []
-  scenarios_apparentes:
-  - ferdinand-de-lesseps-reussit-le-canal-de-panama
+  scenarios_apparentes: []
 editorial:
   question_centrale: À qui appartient un passage qui n’est plus posé sur un territoire ?
   singularite: L’ascenseur relie la Guyane à l’orbite et sépare la Guyane de la France.
