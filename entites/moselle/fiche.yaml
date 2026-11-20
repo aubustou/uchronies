@@ -1,0 +1,7 @@
+schema_version: 1
+slug: moselle
+nom: "Moselle"
+type: lieu
+qualite: "Affluent du Rhin qui traverse Trèves"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Moselle_(rivière)

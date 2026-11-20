@@ -8,6 +8,40 @@ entites:
   personnages:
   - attila
   - aetius
+  organisations:
+  - alains
+  - armee-romaine
+  - burgondes
+  - eglises-de-gaule
+  - empire-romain
+  - francs
+  - gepides
+  - huns
+  - royaume-wisigoth
+  - vandales
+  organisations_libres:
+  - Cour royale de Reims
+  lieux:
+  - aquitaine-antique
+  - danube
+  - france-territoire
+  - gaule
+  - loire
+  - moselle
+  - orleans
+  - peninsule-italienne
+  - ravenne
+  - reims
+  - rhin
+  - rhone
+  - seine
+  - soissons
+  - toulouse
+  - treves
+  - troyes
+  lieux_libres:
+  - Champs Catalauniques
+  - Nedao
 precision_date: annee
 source_idee:
   type: originale
@@ -20,8 +54,8 @@ premisse_complete: 'La bataille des Champs Catalauniques se termine par une vict
 
   Après la mort d’Attila, ses fils tentent de transformer cette domination en monarchie durable. La future France pourrait naître d’une fusion entre Huns, Francs, Alains et Gallo-Romains.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:

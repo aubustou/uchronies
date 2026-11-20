@@ -1,0 +1,7 @@
+schema_version: 1
+slug: danube
+nom: "Danube"
+type: lieu
+qualite: "Fleuve d’Europe centrale et orientale"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Danube
