@@ -2,17 +2,40 @@ schema_version: 2
 numero: '158'
 slug: jacob-de-beryte-devient-leminence-grise-de-titus
 titre: Jacob de Beryte devient l’éminence grise de Titus
-resume: Un érudit juif alexandrin persuade Titus que les docteurs de la Loi peuvent administrer une Judée privée de son Temple.
-date_divergence: '0070'
-precision_date: annee
+resume: >-
+  Le 15 août 70, devant Jérusalem, Jacob de Beryte convainc Titus de reconnaître
+  les attestations des maîtres de Yavné. En cherchant des intermédiaires pour
+  gouverner la Judée, Rome accélère l’essor d’une autorité rabbinique qui survit
+  à la protection impériale.
+date_divergence: '0070-08-15'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'En 70, Jacob de Beryte est un Juif alexandrin, né et formé dans le Ier siècle, qui arrive auprès de Titus tandis que Jérusalem va tomber. Sa mémoire prodigieuse, sa physionomie singulière et son goût pour Héron, les automates, l’astronomie, la médecine et les sectes religieuses ne lui donnent aucune connaissance de l’avenir : ils lui donnent seulement l’idée d’interroger toutes les formes du judaïsme pour comprendre comment elles survivent. Avec Josèphe et Bérénice, il persuade Rome que les docteurs de la Loi sont des intermédiaires plus solides que les ruines du Temple. La politique impériale accélère ainsi, sans le vouloir, la révolution rabbinique qu’elle croyait pouvoir administrer.'
+premisse_complete: >-
+  Au mont des Oliviers, le copiste alexandrin Jacob de Beryte montre à Titus
+  comment les maîtres de la Loi peuvent retrouver des témoins et régler des
+  différends entre familles déplacées. Josèphe confirme leur expérience et
+  Bérénice engage le crédit de sa maison. Titus autorise les maîtres à siéger
+  à Yavné, à certifier des accords volontaires et à attester l’identité et le
+  domicile des habitants. Jérusalem tombe et le Temple brûle. Rome conserve
+  l’impôt, les peines et la décision sur les terres, tandis que les maîtres
+  acquièrent une autorité par les affaires de dot, de dette et d’héritage
+  qu’on leur soumet. Sous Domitien, le fisc retourne les anciens dossiers
+  contre les familles qu’ils devaient protéger. La répression de la révolte
+  de Bar Kokhba met fin au premier établissement de Yavné, mais des élèves
+  emportent les cas qu’ils ont appris à juger. En 180, les leçons circulent
+  entre les maisons de Galilée et les ports de la diaspora. Un litige
+  commercial à Lugdunum montre jusqu’où elles peuvent porter, à condition
+  qu’un témoin ou une caution accepte encore d’engager son nom.
 notes_conception: |-
   Jacob de Beryte n’est pas Jacques Bergier, né en 1912, déplacé dans le passé. C’est un personnage fictif qui en reprend la mémoire exceptionnelle, l’intelligence, la curiosité encyclopédique, le goût des savoirs étranges et la judaïté, sans en posséder les connaissances ni le destin.
 
   Il reste entièrement un homme du Ier siècle : ses questions, ses sources, son langage et ses hypothèses doivent venir des traditions juives et hellénistiques accessibles à son époque. Ne lui attribuer ni méthode scientifique moderne, ni information sur l’avenir, ni technologie ou catégories intellectuelles anachroniques.
+lieux_divergence:
+  - nom: Mont des Oliviers, à l’est de Jérusalem
+    latitude: 31.7779
+    longitude: 35.2451
 publication:
   format: scenario
   statut: publie
@@ -20,12 +43,43 @@ publication:
 classement:
   classe: I
   periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - institutionnelle
+    - religieuse
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Comment des maîtres reconnus par Rome pour garantir des accords locaux
+    acquièrent-ils une autorité qui survit au retrait de cette protection ?
+  singularite: >-
+    D’un partage de puits en Judée à une dette d’étoffes sur le Rhône, le récit
+    suit des cas de droit que les élèves apprennent à transmettre et à discuter.
+  conflit_structurant: >-
+    La signature qui rend à une famille ses biens ou lui ouvre un recours donne
+    aussi au fisc le moyen de la retrouver. Les maîtres doivent préserver leurs
+    jugements quand les listes qui fondent leur crédit deviennent dangereuses.
+  motifs:
+    - idee-devenue-institution
+    - gardiens-de-continuite
+    - empire-des-flux
 entites:
   personnages:
   - titus
   - flavius-josephe
   - berenice
   - jacob-de-beryte
+  - yohanan-ben-zakkai
+  - gamaliel-ii
+  - rabbi-akiva
+  - shimon-bar-kokhba
+  - mariam-de-yavne
+  personnages_libres:
+  - Hanania
+  - Isaac fils de Sabbataios
   organisations:
   - empire-romain
   - administration-imperiale-romaine
@@ -59,4 +113,6 @@ entites:
   - syrie-romaine
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - jacob-de-beziers-devient-leminence-grise-de-saint-louis
+  - jacob-de-bergerac-devient-leminence-grise-de-philippe-le-bel

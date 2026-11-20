@@ -26,4 +26,5 @@ entites:
   - jacob-de-beziers
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - jacob-de-beryte-devient-leminence-grise-de-titus
