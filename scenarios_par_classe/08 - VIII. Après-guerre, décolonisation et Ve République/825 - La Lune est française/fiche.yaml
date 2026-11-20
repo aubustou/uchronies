@@ -47,9 +47,29 @@ entites:
   - georges-pompidou
   - jean-loup-chretien
   - herge
+  - michel-debre
+  - john-f-kennedy
+  - francois-mitterrand
   personnages_libres:
   - Marc Delorme
   - Anne-Marie Soubeyran
+  organisations:
+  - cnes
+  - aerospatiale
+  - agence-spatiale-europeenne
+  - union-sovietique
+  - elysee
+  - ministere-des-armees
+  - maison-blanche
+  - france
+  - etats-unis
+  lieux:
+  - kourou
+  - guyane
+  - paris
+  - toulouse
+  - hammaguir
+  - moscou
 editorial:
   question_centrale: >-
     Une puissance moyenne peut-elle prouver son indépendance sans reproduire, au sol, les asymétries qu’elle prétend dépasser dans le ciel ?

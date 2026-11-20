@@ -17,6 +17,22 @@ entites:
   - claude-bouchinet-serreulles
   - charles-de-gaulle
   - pierre-brossolette
+  - philippe-leclerc-de-hauteclocque
+  - klaus-barbie
+  organisations:
+  - conseil-national-de-la-resistance
+  - france-libre
+  - liberation-sud
+  - franc-tireur
+  - 2e-division-blindee
+  - viet-minh
+  - securite-sociale
+  - france
+  lieux:
+  - paris
+  - londres
+  - vichy
+  - indochine-francaise
 source_idee:
   type: inspiration
   oeuvre: Andor

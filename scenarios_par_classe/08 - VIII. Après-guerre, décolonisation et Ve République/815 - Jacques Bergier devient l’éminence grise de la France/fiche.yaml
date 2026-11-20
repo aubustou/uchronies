@@ -9,6 +9,21 @@ entites:
   - jacques-bergier
   - gaston-berger
   - charles-de-gaulle
+  - andre-malraux
+  - raoul-dautry
+  - georges-pompidou
+  - frederic-joliot-curie
+  - francois-mitterrand
+  organisations:
+  - cellule-h
+  - conseil-des-hypotheses-strategiques
+  - quai-dorsay
+  - france-libre
+  - armee-de-lair
+  - viet-minh
+  - france
+  lieux:
+  - paris
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France
@@ -49,7 +64,6 @@ editorial:
   conflit_structurant: Examiner sérieusement toute hypothèse rend l’État plus lucide et l’expose au délire.
   motifs:
     - les-savoirs-que-personne-ne-lisait
-    - gardiens-de-continuite
     - idee-devenue-institution
     - etat-et-impossible
 relations:

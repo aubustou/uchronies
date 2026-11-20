@@ -8,9 +8,26 @@ entites:
   personnages:
   - antiochos-ier
   - diodote-ier
-  personnages_libres:
-  - Meng Ru
-  - Nikanor de Séleucie
+  - meng-ru
+  - nikanor-de-seleucie
+  - confucius
+  - auguste
+  - jesus
+  - paul-de-tarse
+  - clovis-ier
+  - charlemagne
+  organisations:
+  - maison-des-precepteurs-royaux
+  - conseil-des-remontrances
+  - senat
+  - empire-romain
+  - concile-de-nicee
+  lieux:
+  - mediterranee
+  - antioche
+  - gaule
+  - soissons
+  - reims
 precision_date: annee
 lieux_divergence:
 - nom: Séleucie du Tigre, Irak

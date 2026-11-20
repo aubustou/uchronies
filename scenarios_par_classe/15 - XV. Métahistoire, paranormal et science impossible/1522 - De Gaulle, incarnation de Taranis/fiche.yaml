@@ -9,6 +9,28 @@ entites:
   - charles-de-gaulle
   - winston-churchill
   - jean-moulin
+  - rene-cassin
+  - felix-eboue
+  - paul-reynaud
+  - philippe-petain
+  - georges-pompidou
+  organisations:
+  - taranistes
+  - france-libre
+  - comite-francais-de-la-liberation-nationale
+  - conseil-national-de-la-resistance
+  - conseil-detat
+  - royal-navy
+  - luftwaffe
+  - france
+  - royaume-uni
+  - allemagne
+  lieux:
+  - londres
+  - dakar
+  - alger
+  - paris
+  - colombey-les-deux-eglises
 precision_date: annee
 lieux_divergence:
 - nom: Broadcasting House, Londres, Royaume-Uni

@@ -9,6 +9,27 @@ entites:
   - francois-rabelais
   - francois-ier
   - marguerite-de-navarre
+  - ambroise-pare
+  - catherine-de-medicis
+  - richelieu
+  - louis-xiv
+  - moliere
+  - napoleon-bonaparte
+  - napoleon-iii
+  - louis-pasteur
+  organisations:
+  - college-des-joyeuses-sciences
+  - parlement-de-paris
+  - conseil-du-roi
+  - comite-de-salut-public
+  - troisieme-republique
+  - securite-sociale
+  - conseil-constitutionnel
+  - france
+  lieux:
+  - lyon
+  - paris
+  - versailles
 precision_date: mois
 lieux_divergence:
 - nom: Hôtel-Dieu de Lyon, Lyon, France

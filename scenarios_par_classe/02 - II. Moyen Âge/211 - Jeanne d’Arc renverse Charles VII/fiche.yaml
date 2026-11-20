@@ -79,8 +79,18 @@ entites:
   - jean-de-dunois
   - philippe-le-bon
   - louis-xi
-  personnages_libres:
-  - Guillaume de Flavy
+  - guillaume-de-flavy
+  - henri-vi
+  organisations:
+  - conseil-de-sauvegarde
+  - parlement-de-paris
+  - couronne-de-france
+  lieux:
+  - orleans
+  - reims
+  - paris
+  - rouen
+  - tours
 relations:
   variantes: []
   scenarios_apparentes: []

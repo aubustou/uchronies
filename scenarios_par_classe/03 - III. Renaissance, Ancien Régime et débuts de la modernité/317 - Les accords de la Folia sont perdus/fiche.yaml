@@ -43,10 +43,20 @@ entites:
   - marin-marais
   - franz-liszt
   - serguei-rachmaninov
-  personnages_libres:
-  - Hernando de León
-  - Martín de Olmedo
-  - Lucía Herrero
+  - hernando-de-leon
+  - martin-de-olmedo
+  - lucia-herrero
+  - louis-xiv
+  organisations:
+  - ministere-de-la-culture
+  - france
+  - espagne
+  lieux:
+  - tolede
+  - madrid
+  - paris
+  - lisbonne
+  - barcelone
 relations:
   variantes: []
   scenarios_apparentes: []

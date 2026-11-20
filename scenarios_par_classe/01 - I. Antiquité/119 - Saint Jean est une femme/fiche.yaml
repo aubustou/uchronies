@@ -63,15 +63,26 @@ lieux_divergence:
   longitude: 35.21633
 entites:
   personnages:
+  - jesus
   - pierre
   - marie-de-magdala
   - jacques-fils-de-zebedee
   - paul-de-tarse
   - ioanna
   personnages_libres:
-  - Damaris d’Éphèse
-  - Eutychia d’Éphèse
   - Émilie Richaud
+  organisations:
+  - communion-de-jean
+  - empire-romain
+  - eglise-catholique
+  - concile-de-chalcedoine
+  - france
+  lieux:
+  - jerusalem
+  - galilee
+  - antioche
+  - carthage-ville
+  - marseille
 editorial:
   question_centrale: Une exception apostolique peut-elle fonder un droit durable sans être aussitôt enfermée dans une exception institutionnelle ?
   singularite: Le récit fait de l'identité féminine du disciple bien-aimé non une victoire immédiate, mais une archive disputée dont des communautés tirent une succession de mains, des écoles, des caisses et des frontières nouvelles.
