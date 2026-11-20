@@ -1,0 +1,7 @@
+schema_version: 1
+slug: tribunal-revolutionnaire
+nom: Tribunal révolutionnaire
+type: institution
+qualite: Juridiction criminelle d’exception établie à Paris en 1793.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tribunal_révolutionnaire

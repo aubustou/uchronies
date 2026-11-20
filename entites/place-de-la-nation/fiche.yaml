@@ -1,0 +1,10 @@
+schema_version: 1
+slug: place-de-la-nation
+nom: Place de la Nation
+type: lieu
+alias:
+- Place du Trône-Renversé
+- Place du Trône
+qualite: Place parisienne utilisée pour les exécutions de l’été 1794.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Place_de_la_Nation

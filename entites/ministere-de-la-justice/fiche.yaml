@@ -1,0 +1,7 @@
+schema_version: 1
+slug: ministere-de-la-justice
+nom: Ministère de la Justice
+type: institution
+qualite: Administration de la justice française.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ministère_de_la_Justice_(France)

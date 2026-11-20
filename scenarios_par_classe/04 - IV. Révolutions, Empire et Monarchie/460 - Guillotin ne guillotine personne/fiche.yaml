@@ -34,8 +34,8 @@ notes_conception: |-
   nom ? Déterminer comment les violences révolutionnaires seraient représentées,
   enseignées et utilisées politiquement sans la « guillotine » de Guillotin.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -52,3 +52,37 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - assemblee-nationale-constituante
+    - assemblee-legislative-1791
+    - ministere-de-la-justice
+    - convention-nationale
+    - tribunal-revolutionnaire
+    - comite-de-salut-public
+    - directoire
+    - commune-de-paris
+    - chambre-des-deputes
+    - etat-francais
+    - section-speciale-de-paris
+    - allemagne
+    - france
+    - presidence-de-la-republique-francaise
+    - assemblee-nationale
+    - senat
+    - communaute-economique-europeenne
+    - conseil-de-leurope
+  lieux:
+    - paris
+    - versailles
+    - salle-du-manege
+    - place-de-l-hotel-de-ville-paris
+    - place-de-la-concorde
+    - lyon
+    - nantes
+    - conciergerie
+    - place-de-la-nation
+    - mairie-du-11e-arrondissement-de-paris
+    - algerie
+    - marseille
+    - europe

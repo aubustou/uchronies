@@ -1,0 +1,8 @@
+schema_version: 1
+slug: mairie-du-11e-arrondissement-de-paris
+nom: Mairie du 11e arrondissement de Paris
+type: lieu
+alias:
+  - Mairie du XIe arrondissement
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mairie_du_11e_arrondissement_de_Paris
