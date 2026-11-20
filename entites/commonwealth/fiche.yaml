@@ -1,0 +1,8 @@
+schema_version: 1
+slug: commonwealth
+nom: Commonwealth
+type: organisation
+alias:
+- Commonwealth des nations
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Commonwealth

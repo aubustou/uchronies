@@ -1,0 +1,8 @@
+schema_version: 1
+slug: federation-des-indes-occidentales
+nom: Fédération des Indes occidentales
+type: etat
+alias:
+- West Indies Federation
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Fédération_des_Indes_occidentales

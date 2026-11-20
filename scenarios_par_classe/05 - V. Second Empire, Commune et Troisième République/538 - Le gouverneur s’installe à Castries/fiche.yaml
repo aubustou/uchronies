@@ -14,8 +14,8 @@ premisse_complete: >-
 notes_conception: >-
   Accumuler à Castries administrations, tribunaux, écoles et fonctions régionales avant la décolonisation.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: V
@@ -30,3 +30,42 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - colonial-office
+  - royaume-uni
+  - etats-unis
+  - france
+  - iles-du-vent-britanniques
+  - iles-sous-le-vent-britanniques
+  - cour-appel-antillaise
+  - juridictions-iles-du-vent-et-sous-le-vent
+  - federation-des-indes-occidentales
+  - cour-supreme-federale-antillaise
+  - cour-supreme-caraibe-orientale
+  - commonwealth
+  - etat-francais
+  lieux:
+  - londres
+  - sainte-lucie
+  - grenade
+  - dominique
+  - saint-vincent
+  - barbade
+  - martinique
+  - trinite-antilles
+  - tobago
+  - jamaique
+  - castries
+  - saint-georges-grenade
+  - bridgetown
+  - kingstown
+  - roseau-dominique
+  - vieux-fort-sainte-lucie
+  - soufriere-sainte-lucie
+  - fort-de-france
+  organisations_libres:
+  - École de service de Castries
+  lieux_libres:
+  - Marchand
+  - Canal de Sainte-Lucie

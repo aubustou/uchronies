@@ -1,0 +1,8 @@
+schema_version: 1
+slug: sainte-lucie
+nom: Sainte-Lucie
+type: lieu
+alias:
+- Saint Lucia
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sainte-Lucie
