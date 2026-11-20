@@ -1,0 +1,14 @@
+schema_version: 1
+vignettes:
+- nom: Jésus abreuve une perruche à Capharnaüm-1.png
+  legende: 'Capharnaüm, 21 septembre 30 : Jésus montre à une enfant comment faire boire la perruche dans un tesson.'
+  position: I. Le point de divergence — Un cadeau à Capharnaüm
+- nom: La perruche qui interpelle le maçon.png
+  legende: 'Galilée, vers 30–31 : la perruche lance « Qui a des oreilles, qu’il entende » dans le dos d’un homme qui examine un mur.'
+  position: II. 30–31 — Les mots qui devancent le maître
+- nom: Papyrus et mémoire à Antioche-3.png
+  legende: 'Antioche, entre 70 et 100 : Démétrios compare le récit grec du semeur au feuillet qui commence par la cage de la perruche.'
+  position: VII. 70–100 — Les marges du récit
+- nom: Une miche sous la pluie-2.png
+  legende: 'Lugdunum, 18 octobre 178 : Fausta demande au porteur trempé par la pluie s’il a encore le pain destiné à une absente.'
+  position: État final — 18 octobre 178
