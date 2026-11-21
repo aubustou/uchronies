@@ -2,19 +2,31 @@ schema_version: 2
 numero: '1613'
 slug: l-islande-vend-du-carbone-negatif
 titre: L’Islande vend du carbone négatif
-resume: En 2032, la minéralisation du CO₂ dans le basalte devient rentable et l’Islande vend au monde une capacité à remettre le carbone sous terre.
-date_divergence: '2032'
-precision_date: annee
+resume: >-
+  Le 17 novembre 2032, Carbfix peut offrir douze ans de retraits de CO₂ atmosphérique à prix ferme.
+  L’Islande transforme ses capacités d’injection en concessions et acquiert un levier sur la décarbonation industrielle européenne.
+date_divergence: '2032-11-17'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  La méthode Carbfix de dissolution et minéralisation du CO₂ dans le basalte devient assez bon marché pour dépasser le statut de
-  démonstrateur climatique. Extraire du carbone de l’atmosphère et fabriquer géologiquement de la roche carbonatée devient une
-  activité rentable. Le problème n’est donc plus seulement de réduire les émissions, mais de savoir qui possède le carbone
-  négatif, qui délivre les droits d’enfouissement et comment s’échange une capacité de stockage définitive. L’Islande devient une
-  Arabie saoudite inversée : elle ne vend pas un carbone à sortir du sol, mais une souveraineté sur la capacité de le remettre
-  dedans.
+  À Hellisheiði, Sigríður Jónsdóttir valide une offre de Carbfix à 260 euros de 2032 par tonne nette
+  de CO₂ retirée de l’air, pour un premier bloc de 36 000 tonnes par an. La mutualisation des équipements,
+  le recours à l’eau industrielle et l’accès à la chaleur géothermique permettent de garantir ce prix
+  pendant douze ans et de financer l’exploitation. L’Islande organise ensuite les enchères de concessions
+  et distingue le permis d’injecter, la réservation d’un créneau et le certificat de retrait vérifié.
+  À Dunkerque, la cimenterie achète séparément le stockage du CO₂ de son four et le retrait de CO₂
+  atmosphérique pour une partie de ses émissions résiduelles. L’accord de Reykjavík ouvre le marché
+  européen aux titres islandais et laisse à l’Islande la maîtrise des débits, tributaires de l’eau,
+  de l’énergie et du suivi des puits. La France finance une partie de cette filière et se ménage
+  une route de secours vers la Norvège pour son CO₂ industriel.
+lieux_divergence:
+  - nom: Centrale géothermique de Hellisheiði
+    commune: Ölfus
+    pays: Islande
+    latitude: 64.0374
+    longitude: -21.4002
 publication:
   format: scenario
   statut: publie
@@ -23,19 +35,38 @@ classement:
   classe: XVI
   periode: Anticipations
   plausibilite: speculative
-  echelle: mondiale
+  echelle: europeenne
   dominantes:
-  - scientifique
-  - economique
-  - politique
+    - economique
+    - institutionnelle
+    - infrastructurelle
   tonalites:
-  - ambigue
-  - optimiste
+    - ambigue
+editorial:
+  question_centrale: Qui maîtrise le retrait du CO₂ quand les acheteurs financent les installations et que l’Islande règle le débit des puits ?
+  singularite: >-
+    Du quai de Dunkerque à la salle de conduite islandaise, le récit suit trois biens qui s’échangent séparément,
+    le service de stockage industriel, le créneau d’injection et la preuve d’un retrait net.
+  conflit_structurant: >-
+    Les acheteurs veulent des volumes et des délais garantis. L’État islandais et les communes hôtes
+    gardent la main sur les concessions, l’eau et les priorités énergétiques, même lorsque les contrats
+    financent les installations.
+  motifs:
+    - empire-des-flux
+    - idee-devenue-institution
 relations:
   variantes: []
   scenarios_apparentes: []
-apport_original: Inverser la géopolitique fossile sans recourir à l’effondrement climatique comme moteur narratif.
+apport_original: >-
+  Faire naître une rente climatique de la capacité à livrer, vérifier et garantir des retraits durables.
 entites:
+  personnages:
+    - sigridur-jonsdottir
+    - einar-gudmundsson
+    - loic-hellebois
+    - ragna-olafsdottir
+    - elodie-le-goff
+    - solene-duhamel
   organisations:
     - althing
     - arabie-saoudite
