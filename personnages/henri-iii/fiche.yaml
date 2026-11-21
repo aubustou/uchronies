@@ -1,0 +1,11 @@
+schema_version: 1
+slug: henri-iii
+nom: Henri III
+fictif: false
+qualite: Dernier roi de France de la dynastie des Valois
+naissance: '1551-09-19'
+mort: '1589-08-02'
+alias:
+- Alexandre Édouard de France
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_III_%28roi_de_France%29

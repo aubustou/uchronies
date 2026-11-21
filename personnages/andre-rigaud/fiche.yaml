@@ -1,0 +1,11 @@
+schema_version: 1
+slug: andre-rigaud
+nom: André Rigaud
+fictif: false
+qualite: Officier et chef militaire du Sud de Saint-Domingue pendant la révolution
+  haïtienne
+naissance: '1761-01-17'
+mort: '1811-09-18'
+nom_de_tri: Rigaud, André
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Andr%C3%A9_Rigaud_%28militaire%29

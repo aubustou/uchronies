@@ -1,0 +1,13 @@
+schema_version: 1
+slug: emmanuel-joseph-sieyes
+nom: Emmanuel-Joseph Sieyès
+fictif: false
+qualite: Abbé, pamphlétaire et député du tiers état aux États généraux de 1789
+naissance: "1748-05-03"
+mort: "1836-06-20"
+alias:
+  - Sieyès
+  - Abbé Sieyès
+nom_de_tri: Sieyès, Emmanuel-Joseph
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Emmanuel-Joseph_Siey%C3%A8s

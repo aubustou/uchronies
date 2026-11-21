@@ -1,0 +1,13 @@
+schema_version: 1
+slug: louis-auguste-le-tonnelier-de-breteuil
+nom: Louis Auguste Le Tonnelier de Breteuil
+fictif: false
+qualite: Diplomate et ministre de la Maison du roi sous Louis XVI
+naissance: '1730-03-07'
+mort: '1807-11-02'
+alias:
+- Breteuil
+- Baron de Breteuil
+nom_de_tri: Breteuil, Louis Auguste Le Tonnelier de
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_Auguste_Le_Tonnelier_de_Breteuil

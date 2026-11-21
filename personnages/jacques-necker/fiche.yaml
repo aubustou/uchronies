@@ -1,0 +1,10 @@
+schema_version: 1
+slug: jacques-necker
+nom: Jacques Necker
+fictif: false
+qualite: Banquier genevois et ministre des finances de Louis XVI
+naissance: '1732'
+mort: '1804'
+nom_de_tri: Necker, Jacques
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_Necker
