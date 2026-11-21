@@ -244,7 +244,7 @@ a.puce:hover { border-color:var(--accent); color:var(--texte); }
 .selection-motif, .autres-motifs { border-top:1px solid var(--bordure); padding-top:28px; }
 .parcours-page .carte { display:block; padding:0; overflow:hidden; }
 .parcours-page .carte-visuel { border-radius:0; }
-.parcours-page .carte-image { aspect-ratio:3/2; }
+.parcours-page .carte-image { aspect-ratio:2/3; }
 .parcours-page .carte-corps { padding:16px; }
 .coulisses { margin-top:48px; background:var(--panneau); border:1px solid var(--bordure); border-radius:10px; padding:16px 20px; }
 .coulisses summary { color:var(--sourdine); cursor:pointer; font:700 0.85rem system-ui,sans-serif; }

@@ -921,6 +921,7 @@ membres:
             self.genere(sortie)
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
             parcours = (sortie / "parcours" / "victoire-empoisonnee.html").read_text(encoding="utf-8")
+            styles = (sortie / "assets" / "style.css").read_text(encoding="utf-8")
 
         self.assertIn('href="parcours/miroir-test.html"', accueil)
         self.assertIn("<h3>Motifs</h3>", accueil)
@@ -931,6 +932,7 @@ membres:
         self.assertIn("Prémisse à revoir", parcours)
         self.assertIn('class="carte-image"', parcours)
         self.assertIn("Une prémisse mal formatée.", parcours)
+        self.assertIn(".parcours-page .carte-image { aspect-ratio:2/3; }", styles)
 
     def test_un_motif_decouvre_son_visuel_sans_champ_dans_son_vocabulaire(self) -> None:
         """Un PNG nommé comme le motif remplace sa jaquette de repli."""
