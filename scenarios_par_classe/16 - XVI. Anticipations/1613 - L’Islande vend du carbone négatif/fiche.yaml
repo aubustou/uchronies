@@ -16,8 +16,8 @@ premisse_complete: >-
   Arabie saoudite inversée : elle ne vend pas un carbone à sortir du sol, mais une souveraineté sur la capacité de le remettre
   dedans.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: XVI
@@ -35,3 +35,25 @@ relations:
   variantes: []
   scenarios_apparentes: []
 apport_original: Inverser la géopolitique fossile sans recourir à l’effondrement climatique comme moteur narratif.
+entites:
+  organisations:
+    - althing
+    - arabie-saoudite
+    - carbfix
+    - climeworks
+    - commission-europeenne
+    - france
+    - garde-cotes-islandais
+    - islande
+    - marine-nationale
+    - ministere-des-armees
+    - norvege
+    - otan
+    - pologne
+    - union-europeenne
+  lieux:
+    - dunkerque
+    - hafnarfjordur
+    - hellisheidi
+    - reykjavik
+    - straumsvik
