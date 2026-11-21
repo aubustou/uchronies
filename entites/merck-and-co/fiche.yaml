@@ -1,0 +1,11 @@
+schema_version: 1
+slug: merck-and-co
+nom: "Merck & Co."
+type: entreprise
+alias:
+  - "Merck & Company"
+  - "Merck Sharp & Dohme"
+  - "MSD"
+qualite: "Entreprise pharmaceutique américaine"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Merck_%26_Co.

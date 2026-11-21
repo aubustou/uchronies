@@ -8,6 +8,29 @@ precision_date: annee
 source_idee: {type: originale, auteur: moi}
 premisse_complete: En 1943, les programmes américains étudiant les hormones du cortex surrénalien pour le stress, le choc et l’altitude disposent de suffisamment de cortisone pour qu’un médecin l’administre fortuitement à un militaire atteint d’une maladie inflammatoire sévère et observe son effet.
 notes_conception: La guerre poursuivait déjà les corticostéroïdes, mais pour de mauvaises indications — la bifurcation fait rencontrer le bon produit et le bon malade. La production reste difficile ; reconnaître l’effet anti-inflammatoire accroît la pression pour améliorer la synthèse et avancer toute la pharmacologie des stéroïdes.
-publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+publication: {format: scenario, statut: publie, niveau_editorial: atelier}
 classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: speculative, echelle: mondiale, dominantes: [scientifique, sociale, militaire, economique], tonalites: [ambigue]}
 relations: {variantes: [], scenarios_apparentes: []}
+entites:
+  organisations:
+    - etats-unis
+    - france
+    - armee-des-etats-unis
+    - mayo-clinic
+    - merck-and-co
+    - hopital-cochin
+    - securite-sociale
+    - upjohn
+    - service-de-sante-des-armees
+  lieux:
+    - rochester-minnesota
+    - minnesota
+    - bale
+    - rahway
+    - new-jersey
+    - paris
+    - pas-de-calais
+    - kalamazoo
+    - michigan
+    - lyon
+    - algerie

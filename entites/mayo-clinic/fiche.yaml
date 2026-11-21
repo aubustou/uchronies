@@ -1,0 +1,9 @@
+schema_version: 1
+slug: mayo-clinic
+nom: "Mayo Clinic"
+type: institution
+alias:
+  - "Clinique Mayo"
+qualite: "Centre médical de Rochester, dans le Minnesota"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mayo_Clinic
