@@ -3,22 +3,36 @@ numero: "396"
 slug: le-batailleur
 titre: Le Batailleur
 resume: >-
-  Inspiré par Louis VI le Gros, Louis XVI combat les abus seigneuriaux, protège
-  villes et communautés paysannes et risque de conduire lui-même une révolution
-  royale contre les privilèges.
+  Le 10 mai 1774, Louis XVI monte sur le trône avec le tempérament de Louis VI le
+  Gros et maintient les cours de Maupeou pour combattre les abus seigneuriaux.
+  Les communautés gagnent des recours et les députés un droit de regard sur les
+  comptes, tandis que le roi conserve la convocation des États.
 date_divergence: "1774-05-10"
 precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles
+    commune: Versailles
+    pays: France
+    latitude: 48.8047
+    longitude: 2.1203
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Le 10 mai 1774, Louis XVI accède au trône de France avec le caractère énergique,
-  combatif et protecteur de Louis VI le Gros, qui avait combattu les seigneurs
-  pillards, renforcé la justice monarchique et favorisé les communautés urbaines
-  et rurales. Dans un royaume où les privilèges seigneuriaux et fiscaux suscitent
-  des tensions croissantes, il combat personnellement les abus des puissants,
-  renforce la justice royale et accorde de nouvelles protections aux villes et
-  aux communautés paysannes.
+  À la mort de Louis XV, son petit-fils réclame les plaintes écartées par les
+  justices seigneuriales. Il garde les cours de Maupeou pour instruire ces
+  affaires. Le procès des Aulnes montre ce que l'appui des juges royaux change
+  pour les tenanciers et les meuniers. En 1789, la couronne engage le
+  remplacement des juridictions seigneuriales par des sièges salariés. Les
+  banalités imposées par le pouvoir seigneurial reculent, tandis que les rentes
+  fondées sur un contrat restent dues et que les propriétaires peuvent relever
+  les loyers. Pour assurer le crédit de la monarchie, Louis accepte une
+  contribution foncière renouvelable tous les cinq ans et le contrôle des
+  comptes par des députés. Il leur refuse la réunion de plein droit. À
+  Saint-Domingue, l'insurrection oblige la couronne à reconnaître la liberté
+  générale et à composer avec le commandement local. En 1815, Louis règne
+  toujours, mais le renouvellement de l'impôt l'oblige à rappeler les États
+  et à leur rendre des comptes.
 notes_conception: |-
   Des enquêtes royales provinciales, des intendants protecteurs des communautés et
   la répression de seigneurs particulièrement impopulaires peuvent rendre le roi
@@ -43,10 +57,49 @@ classement:
     - sociale
     - politique
     - institutionnelle
+    - economique
   tonalites:
-    - epique
     - ambigue
+editorial:
+  question_centrale: >-
+    Jusqu'où les communautés peuvent-elles demander des comptes à un roi qui leur
+    a donné les moyens de contester les puissants ?
+  singularite: >-
+    La réforme se lit dans les registres d'une meunière et dans les quittances
+    de l'État. Dans les deux cas, pouvoir produire une pièce change le rapport
+    de force, du bail limousin au renouvellement de l'impôt.
+  conflit_structurant: >-
+    Louis XVI veut protéger les justiciables et garder la maîtrise de ses
+    intendants et de la convocation des États. Les députés cherchent à faire
+    du contrôle des comptes un droit qu'ils pourraient exercer sans l'attendre.
+  motifs:
+    - idee-devenue-institution
+    - centre-contre-peripherie
+    - ordre-et-liberte-liberte-et-ordre
 entites:
+  personnages:
+    - louis-xvi
+    - louis-vi-le-gros
+    - louis-xv
+    - rene-nicolas-de-maupeou
+    - anne-robert-jacques-turgot
+    - chretien-guillaume-de-lamoignon-de-malesherbes
+    - charles-gravier-de-vergennes
+    - charles-alexandre-de-calonne
+    - marguerite-borie
+    - etienne-chabroux
+    - marquis-des-aulnes
+    - yves-le-guen
+    - charles-x
+    - louis-xviii
+    - toussaint-louverture
+    - marie-antoinette-d-autriche
+    - louis-joseph-de-france
+    - louis-xvii
+    - francoise-fille-de-marguerite-borie
+  personnages_libres:
+    - Agathe Lorrain
+    - Pierre Le Ribault
   organisations:
     - armee-francaise
     - commission-des-comptes-des-etats

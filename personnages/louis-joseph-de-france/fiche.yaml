@@ -1,0 +1,11 @@
+schema_version: 1
+slug: louis-joseph-de-france
+nom: Louis-Joseph de France
+fictif: false
+qualite: Premier fils de Louis XVI et de Marie-Antoinette
+naissance: "1781-10-22"
+mort: "1789-06-04"
+alias:
+  - Louis-Joseph
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis-Joseph_de_France

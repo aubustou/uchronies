@@ -1,0 +1,12 @@
+schema_version: 1
+slug: charles-gravier-de-vergennes
+nom: Charles Gravier de Vergennes
+fictif: false
+qualite: Secrétaire d’État des Affaires étrangères de Louis XVI
+naissance: "1719"
+mort: "1787"
+nom_de_tri: Vergennes, Charles Gravier de
+alias:
+  - Vergennes
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_Gravier_de_Vergennes

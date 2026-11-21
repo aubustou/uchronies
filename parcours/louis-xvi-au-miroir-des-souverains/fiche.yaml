@@ -60,8 +60,8 @@ membres:
       l’épreuve d’une guerre résolue.
   - scenario: le-batailleur
     role: >-
-      La justice royale de Louis VI place le souverain à la tête d’un mouvement
-      antiseigneurial qu’il ne contrôle pas nécessairement.
+      En retirant la justice aux seigneurs, le roi donne aux communautés les moyens
+      de défendre leurs droits. Les députés s’en saisissent pour contrôler ses comptes.
   - scenario: le-premier-valois
     role: >-
       L’honneur militaire de Philippe VI fait dépendre la légitimité du roi de ses
