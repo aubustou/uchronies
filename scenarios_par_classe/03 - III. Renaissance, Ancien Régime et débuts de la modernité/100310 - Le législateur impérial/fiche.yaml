@@ -3,22 +3,31 @@ numero: "100310"
 slug: le-legislateur-imperial
 titre: Le législateur impérial
 resume: >-
-  Avec le souci juridique de Soliman le Magnifique, Louis XVI entreprend dès les
-  années 1770 une codification générale qui unifie l’État sans effacer tous les
-  statuts locaux et sociaux.
+  À son avènement, Louis XVI gouverne avec le tempérament de Soliman Ier
+  et maintient la réforme judiciaire de Maupeou. Il dote le royaume de règles
+  communes sans abolir les statuts particuliers et doit partager le
+  consentement à l’impôt pour préserver le crédit de la Couronne.
 date_divergence: "1774-05-10"
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Le 10 mai 1774, Louis XVI devient roi de France avec le tempérament autoritaire,
-  cultivé et soucieux d’organiser juridiquement son empire de Soliman Ier,
-  surnommé le Législateur. Confronté à la coexistence de coutumes provinciales, de
-  privilèges particuliers et d’institutions judiciaires concurrentes, il entreprend
-  une vaste codification des lois et une clarification des compétences
-  administratives afin de renforcer l’unité de l’État tout en conservant certains
-  régimes locaux distincts.
+  Le 10 mai 1774, au château de Versailles, Louis XVI accède au trône
+  avec le tempérament de Soliman Ier. Il maintient Maupeou et ses cours
+  réformées, étend progressivement le recrutement de juges salariés et
+  codifie les règles de preuve, de recours et de compétence. La guerre
+  d’indépendance américaine aggrave la dette et oblige la Couronne à
+  négocier avec les États généraux une contribution foncière commune
+  dont le renouvellement dépend des députés. En 1815, Louis XVI règne
+  encore. Les justiciables disposent de recours plus lisibles, mais des
+  droits seigneuriaux, des régimes confessionnels distincts et le pouvoir
+  marital subsistent. À Saint-Domingue, la Couronne tient encore des ports
+  et maintient l’esclavage en dehors des accords d’affranchissement locaux.
+lieux_divergence:
+  - nom: Château de Versailles
+    latitude: 48.80472
+    longitude: 2.12083
 notes_conception: |-
   La branche ne doit pas avancer artificiellement le Code civil napoléonien. La
   codification monarchique conserve probablement des ordres, des droits
@@ -43,12 +52,50 @@ classement:
     - institutionnelle
     - politique
     - sociale
+    - economique
   tonalites:
     - ambigue
+editorial:
+  question_centrale: >-
+    Quelles inégalités la monarchie rend-elle plus faciles à contester,
+    et lesquelles consolide-t-elle en fixant le droit par écrit ?
+  singularite: >-
+    Les mêmes registres suivent une réforme de Versailles aux greffes de
+    province et de Saint-Domingue. Une quittance permet à Perrine Le Bihan
+    d’écarter un supplément de rente, tandis qu’un formulaire colonial
+    enregistre des personnes asservies parmi les biens saisissables.
+  conflit_structurant: >-
+    Le roi impose des formes communes pour affermir son autorité, mais
+    la dette l’oblige à négocier l’impôt avec les députés et les provinces.
+    L’unification dépend aussi des exemptions et des statuts que la
+    Couronne accepte de garantir.
+  motifs:
+    - idee-devenue-institution
+    - centre-contre-peripherie
+    - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+    - louis-xvi
+    - soliman-ier
+    - louis-xv
+    - rene-nicolas-de-maupeou
+    - jean-frederic-phelypeaux-de-maurepas
+    - anne-robert-jacques-turgot
+    - charles-gravier-de-vergennes
+    - jacques-necker
+    - charles-alexandre-de-calonne
+    - julien-raimond
+    - louis-joseph-de-france
+    - louis-xvii
+    - perrine-le-bihan-rennes
+    - pierre-jousseaume
+    - jacob-vidal
+    - jeanne-giraudeau
+  personnages_libres:
+    - Jean-Baptiste Pélissier
   organisations:
     - monarchie-francaise
     - maison-de-bourbon
