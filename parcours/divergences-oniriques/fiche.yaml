@@ -1,0 +1,26 @@
+id: divergences-oniriques
+type: miroir
+titre: Divergences oniriques
+question: >-
+  Que devient l'humanité lorsque l'expérience du rêve est réservée à certains,
+  introduite volontairement dans l'éveil ou entièrement absente du sommeil ?
+resume: >-
+  Trois humanités issues de divergences indépendantes mettent en regard le
+  pouvoir de raconter une expérience intérieure invérifiable : dans la première,
+  seules les femmes rêvent ; dans la deuxième, chacun peut mêler volontairement
+  le songe au monde éveillé ; dans la troisième, aucune nuit ne contient la
+  moindre expérience consciente.
+niveau_editorial: atelier
+membres:
+  - scenario: ce-que-les-femmes-voient-la-nuit
+    role: >-
+      Le rêve nocturne appartient aux seules femmes, sans leur garantir le
+      pouvoir d'interpréter ni de publier ce qu'elles ont vu.
+  - scenario: les-songes-de-plein-jour
+    role: >-
+      Chacun peut suspendre volontairement la frontière entre perception et
+      imagination, tandis que les témoins restés attentifs gardent les faits.
+  - scenario: les-nuits-sans-histoires
+    role: >-
+      Le sommeil ne produit aucune expérience consciente ; religions, arts et
+      sciences doivent inventer l'irréel sans connaître la logique du rêve.

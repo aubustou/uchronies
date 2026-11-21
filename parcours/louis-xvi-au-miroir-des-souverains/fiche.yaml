@@ -5,7 +5,7 @@ question: >-
   La forme prise par la Révolution française dépendait-elle du caractère de Louis
   XVI, ou des contradictions qu’aucun souverain n’aurait pu résoudre ?
 resume: >-
-  Trente-deux expériences conservent Louis XVI sur le trône et font varier son
+  Trente-trois expériences conservent Louis XVI sur le trône et font varier son
   tempérament, sa philosophie du pouvoir ou ses capacités, afin de comparer leurs
   effets jusqu’en 1815 au plus tard.
 niveau_editorial: atelier
@@ -139,3 +139,8 @@ membres:
     role: >-
       Napoléon tente d’accomplir depuis le trône les transformations que la
       Révolution rendra historiquement possibles.
+  - scenario: le-roi-talonneur
+    role: >-
+      La faconde et le goût de la contradiction de Vincent Moscato transforment
+      le conseil en spectacle, jusqu'à ce qu'une assemblée veuille débattre et
+      décider sans le roi.
