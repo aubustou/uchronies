@@ -1,0 +1,12 @@
+schema_version: 1
+slug: rene-nicolas-de-maupeou
+nom: René-Nicolas de Maupeou
+fictif: false
+qualite: Chancelier de France, auteur de la réforme des parlements de 1771
+naissance: "1714"
+mort: "1792"
+nom_de_tri: Maupeou, René-Nicolas de
+alias:
+  - Maupeou
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ren%C3%A9-Nicolas_de_Maupeou

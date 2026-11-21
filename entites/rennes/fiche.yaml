@@ -1,0 +1,6 @@
+schema_version: 1
+slug: rennes
+nom: Rennes
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Rennes
