@@ -1,0 +1,13 @@
+schema_version: 1
+slug: jean-baptiste-donatien-de-rochambeau
+nom: Jean-Baptiste Donatien de Vimeur de Rochambeau
+fictif: false
+qualite: Commandant du corps expéditionnaire français à Yorktown
+nom_de_tri: Rochambeau, Jean-Baptiste Donatien de Vimeur de
+naissance: '1725'
+mort: '1807'
+alias:
+- Rochambeau (père)
+- Comte de Rochambeau
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Baptiste-Donatien_de_Vimeur_de_Rochambeau

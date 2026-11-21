@@ -64,8 +64,9 @@ membres:
       de défendre leurs droits. Les députés s’en saisissent pour contrôler ses comptes.
   - scenario: le-premier-valois
     role: >-
-      L’honneur militaire de Philippe VI fait dépendre la légitimité du roi de ses
-      engagements contre la Grande-Bretagne.
+      Fidèle à Madrid après Yorktown, Louis XVI prolonge la guerre et accroît la
+      dette. Les députés obtiennent le vote annuel des crédits, puis le roi
+      abdique en faveur de son fils lors d’une crise sur l’emploi des fonds.
   - scenario: le-dernier-valois
     role: >-
       L’arbitrage administratif d’Henri III bascule dans la violence lorsqu’une

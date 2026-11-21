@@ -1,0 +1,12 @@
+schema_version: 1
+slug: pierre-augustin-caron-de-beaumarchais
+nom: Pierre-Augustin Caron de Beaumarchais
+fictif: false
+qualite: Dramaturge et intermédiaire de l’aide française aux insurgés américains
+nom_de_tri: Beaumarchais, Pierre-Augustin Caron de
+naissance: '1732'
+mort: '1799'
+alias:
+- Beaumarchais
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre-Augustin_Caron_de_Beaumarchais

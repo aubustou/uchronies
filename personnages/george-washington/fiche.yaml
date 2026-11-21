@@ -1,0 +1,10 @@
+schema_version: 1
+slug: george-washington
+nom: George Washington
+fictif: false
+qualite: Commandant de l’armée continentale et premier président des États-Unis
+nom_de_tri: Washington, George
+naissance: '1732'
+mort: '1799'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/George_Washington

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jacques-necker
+nom: Jacques Necker
+fictif: false
+qualite: Banquier et directeur général des finances de Louis XVI
+nom_de_tri: Necker, Jacques
+naissance: '1732'
+mort: '1804'
+alias:
+- Necker
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_Necker

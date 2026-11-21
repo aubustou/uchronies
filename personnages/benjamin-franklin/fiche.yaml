@@ -1,0 +1,12 @@
+schema_version: 1
+slug: benjamin-franklin
+nom: Benjamin Franklin
+fictif: false
+qualite: Diplomate américain, négociateur de l’alliance française et de la paix
+nom_de_tri: Franklin, Benjamin
+naissance: '1706'
+mort: '1790'
+alias:
+- Franklin
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Benjamin_Franklin

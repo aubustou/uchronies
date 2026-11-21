@@ -1,0 +1,13 @@
+schema_version: 1
+slug: philippe-egalite
+nom: Louis-Philippe d’Orléans
+fictif: false
+qualite: Duc d’Orléans à partir de 1785, connu sous le nom de Philippe Égalité
+nom_de_tri: Orléans, Louis-Philippe d’
+naissance: '1747'
+mort: '1793'
+alias:
+- Philippe Égalité
+- Duc d’Orléans
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis-Philippe_d%27Orl%C3%A9ans_(1747-1793)

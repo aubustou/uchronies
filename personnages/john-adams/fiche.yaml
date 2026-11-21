@@ -1,0 +1,10 @@
+schema_version: 1
+slug: john-adams
+nom: John Adams
+fictif: false
+qualite: Négociateur américain de la paix et deuxième président des États-Unis
+nom_de_tri: Adams, John
+naissance: '1735'
+mort: '1826'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/John_Adams
