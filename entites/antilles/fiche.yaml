@@ -1,0 +1,6 @@
+schema_version: 1
+slug: antilles
+nom: Antilles
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Antilles

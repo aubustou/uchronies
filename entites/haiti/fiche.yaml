@@ -1,0 +1,6 @@
+schema_version: 1
+slug: haiti
+nom: Haïti
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Haïti

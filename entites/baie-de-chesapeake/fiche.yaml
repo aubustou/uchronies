@@ -1,0 +1,8 @@
+schema_version: 1
+slug: baie-de-chesapeake
+nom: Baie de Chesapeake
+type: lieu
+alias:
+- Chesapeake
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Baie_de_Chesapeake

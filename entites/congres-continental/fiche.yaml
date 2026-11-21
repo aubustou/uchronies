@@ -1,0 +1,6 @@
+schema_version: 1
+slug: congres-continental
+nom: Congrès continental
+type: institution
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Congrès_continental
