@@ -1,0 +1,7 @@
+schema_version: 1
+slug: rahway
+nom: "Rahway"
+type: lieu
+qualite: "Ville du New Jersey où Merck mène des recherches"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Rahway

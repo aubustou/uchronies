@@ -1,0 +1,9 @@
+schema_version: 1
+slug: bale
+nom: "Bâle"
+type: lieu
+alias:
+  - "Basel"
+qualite: "Ville suisse"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bâle

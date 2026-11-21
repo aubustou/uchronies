@@ -1,0 +1,7 @@
+schema_version: 1
+slug: upjohn
+nom: "Upjohn"
+type: entreprise
+alias:
+  - "The Upjohn Company"
+qualite: "Entreprise pharmaceutique américaine établie à Kalamazoo"

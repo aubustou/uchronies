@@ -1,0 +1,7 @@
+schema_version: 1
+slug: michigan
+nom: "Michigan"
+type: lieu
+qualite: "État des États-Unis"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Michigan
