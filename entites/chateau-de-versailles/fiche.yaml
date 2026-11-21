@@ -1,0 +1,6 @@
+schema_version: 1
+slug: chateau-de-versailles
+nom: Château de Versailles
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Château_de_Versailles

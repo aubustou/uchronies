@@ -1,0 +1,8 @@
+schema_version: 1
+slug: bastille
+nom: Bastille
+type: lieu
+alias:
+  - Bastille Saint-Antoine
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bastille

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: hotel-des-menus-plaisirs
+nom: Hôtel des Menus-Plaisirs
+type: lieu
+alias:
+  - Menus-Plaisirs
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hôtel_des_Menus-Plaisirs_(Versailles)

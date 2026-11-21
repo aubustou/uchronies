@@ -1,0 +1,8 @@
+schema_version: 1
+slug: ligue-catholique
+nom: Ligue catholique
+type: mouvement
+alias:
+  - Sainte Ligue
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ligue_catholique_(France)
