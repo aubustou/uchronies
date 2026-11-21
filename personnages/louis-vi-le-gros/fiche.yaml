@@ -1,0 +1,10 @@
+schema_version: 1
+slug: louis-vi-le-gros
+nom: Louis VI le Gros
+fictif: false
+qualite: Roi des Francs de 1108 à 1137
+mort: "1137-08-01"
+alias:
+  - Louis VI
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_VI_le_Gros
