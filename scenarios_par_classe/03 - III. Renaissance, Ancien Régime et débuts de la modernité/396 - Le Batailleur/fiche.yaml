@@ -31,8 +31,8 @@ notes_conception: |-
 
   Le récit et son état final doivent s’arrêter au plus tard en 1815.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: III
@@ -46,6 +46,37 @@ classement:
   tonalites:
     - epique
     - ambigue
+entites:
+  organisations:
+    - armee-francaise
+    - commission-des-comptes-des-etats
+    - conseil-du-roi
+    - espagne
+    - etats-de-bretagne
+    - etats-generaux
+    - etats-unis
+    - ferme-generale
+    - france
+    - monarchie-des-habsbourg
+    - parlement-de-paris
+    - royaume-de-grande-bretagne
+  lieux:
+    - bordeaux
+    - bretagne
+    - brest
+    - cap-francais
+    - choisy-le-roi
+    - limoges
+    - limousin
+    - londres
+    - paris
+    - pays-bas-autrichiens
+    - rennes
+    - saint-domingue
+    - saratoga
+    - versailles
+  lieux_libres:
+    - Seigneurie des Aulnes
 relations:
   variantes: []
   scenarios_apparentes: []

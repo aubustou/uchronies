@@ -1,0 +1,8 @@
+schema_version: 1
+slug: etats-generaux
+nom: États généraux du royaume de France
+type: institution
+alias:
+- États du royaume
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/États_généraux_(France)
