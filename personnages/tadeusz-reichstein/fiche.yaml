@@ -1,0 +1,12 @@
+schema_version: 1
+slug: tadeusz-reichstein
+nom: Tadeusz Reichstein
+fictif: false
+nom_de_tri: Reichstein, Tadeusz
+qualite: Chimiste suisse d’origine polonaise, étudie à Bâle les hormones du cortex surrénalien
+alias:
+- Tadeus Reichstein
+naissance: '1897-07-20'
+mort: '1996-08-01'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tadeusz_Reichstein
