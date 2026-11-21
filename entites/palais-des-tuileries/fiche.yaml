@@ -1,0 +1,8 @@
+schema_version: 1
+slug: palais-des-tuileries
+nom: Palais des Tuileries
+type: lieu
+alias:
+  - Tuileries
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Palais_des_Tuileries

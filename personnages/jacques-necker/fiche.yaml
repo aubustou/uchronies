@@ -2,7 +2,7 @@ schema_version: 1
 slug: jacques-necker
 nom: Jacques Necker
 fictif: false
-qualite: Banquier et directeur général des finances de Louis XVI
+qualite: Banquier genevois et directeur général des finances de Louis XVI
 nom_de_tri: Necker, Jacques
 naissance: '1732'
 mort: '1804'

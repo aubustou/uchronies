@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jean-sylvain-bailly
+nom: Jean Sylvain Bailly
+fictif: false
+qualite: Astronome, député du tiers état et premier maire de Paris
+naissance: '1736'
+mort: '1793'
+alias:
+- Bailly
+nom_de_tri: Bailly, Jean Sylvain
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_Sylvain_Bailly
