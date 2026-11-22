@@ -1,0 +1,12 @@
+schema_version: 1
+slug: charles-claude-flahaut-de-la-billarderie
+nom: Charles Claude Flahaut de La Billarderie
+fictif: false
+qualite: Comte d’Angiviller, directeur général des Bâtiments du roi sous Louis XVI
+nom_de_tri: Angiviller, comte d’
+naissance: '1730'
+mort: '1809'
+alias:
+- Comte d’Angiviller
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_Claude_Flahaut_de_La_Billarderie

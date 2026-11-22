@@ -1,0 +1,12 @@
+schema_version: 1
+slug: antoine-de-sartine
+nom: Antoine de Sartine
+fictif: false
+qualite: Secrétaire d’État à la Marine sous Louis XVI
+nom_de_tri: Sartine, Antoine de
+naissance: '1729'
+mort: '1801'
+alias:
+- Sartine
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Antoine_de_Sartine

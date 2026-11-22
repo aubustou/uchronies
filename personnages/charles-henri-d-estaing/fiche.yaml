@@ -1,0 +1,13 @@
+schema_version: 1
+slug: charles-henri-d-estaing
+nom: Charles Henri d’Estaing
+fictif: false
+qualite: Officier de marine français engagé dans la guerre d’indépendance américaine
+nom_de_tri: Estaing, Charles Henri d’
+naissance: '1729'
+mort: '1794'
+alias:
+- Charles d’Estaing
+- Comte d’Estaing
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_Henri_d%27Estaing

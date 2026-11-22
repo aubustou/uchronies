@@ -1,0 +1,10 @@
+schema_version: 1
+slug: elisabeth-vigee-le-brun
+nom: Élisabeth Vigée Le Brun
+fictif: false
+qualite: Portraitiste de Marie-Antoinette, reçue à l’Académie royale en 1783
+nom_de_tri: Vigée Le Brun, Élisabeth
+naissance: '1755'
+mort: '1842'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/%C3%89lisabeth_Vig%C3%A9e_Le_Brun
