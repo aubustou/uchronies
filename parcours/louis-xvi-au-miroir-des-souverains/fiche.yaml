@@ -45,8 +45,9 @@ membres:
       personnelles au souverain.
   - scenario: l-universelle-araigne
     role: >-
-      La ruse de Louis XI dissout les coalitions jusqu’au jour où ses intrigues
-      menacent toute confiance politique.
+      Quand les quittances de Rouen révèlent les promesses contradictoires du roi,
+      les trois ordres réclament ensemble l’ouverture des comptes. Louis XVI
+      garde la couronne en cédant aux députés le contrôle de l’impôt.
   - scenario: le-roi-soleil-deuxieme-service
     role: >-
       La conception louis-quatorzienne du pouvoir tente de sauver par la

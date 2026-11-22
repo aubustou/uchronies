@@ -3,23 +3,27 @@ numero: "392"
 slug: l-universelle-araigne
 titre: L’universelle araigne
 resume: >-
-  Avec la patience méfiante de Louis XI, Louis XVI divise les parlements, achète
-  des fidélités et réforme par coalitions successives, au risque de détruire toute
-  confiance lorsqu’apparaît la toile de ses intrigues.
+  Le 10 mai 1774, Louis XVI monte sur le trône avec la méfiance et la patience
+  de Louis XI. Lorsque ses accords secrets éclatent au grand jour, il conserve
+  la couronne en cédant aux députés le contrôle des comptes et de l’impôt.
 date_divergence: "1774-05-10"
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Le 10 mai 1774, au château de Versailles, Louis XVI succède à Louis XV avec le
-  tempérament patient, méfiant, calculateur et profondément pragmatique de Louis
-  XI, qui avait renforcé l’autorité royale par la diplomatie, les intrigues, les
-  alliances avec les villes et l’affaiblissement des grands princes. Confronté aux
-  difficultés financières et aux résistances des corps privilégiés, ce Louis XVI
-  divise méthodiquement ses adversaires, développe les ressources économiques du
-  royaume et réforme ses institutions sans provoquer d’affrontement général
-  prématuré.
+  À Versailles, dès son avènement, Louis XVI met les cours de justice en
+  concurrence et traite séparément avec les provinces, les villes et les
+  créanciers. Il garde Turgot aux finances en renonçant à imposer partout les
+  mêmes réformes. L’intervention auprès des insurgés américains alourdit la
+  dette et multiplie les engagements dissimulés. En 1789, les quittances de
+  Judith Le Carpentier et des lettres contradictoires donnent aux députés des
+  trois ordres une raison commune d’exiger l’ouverture des comptes.
+  Le roi conserve la nomination des ministres et le commandement des forces,
+  mais la Chambre du royaume finit par voter l’impôt, les emprunts et les
+  crédits. En 1815, la monarchie repose sur ce compromis censitaire. Saint-Domingue
+  a obtenu l’abolition de l’esclavage puis l’autonomie, tandis que l’esclavage
+  demeure légal dans les autres colonies françaises.
 notes_conception: |-
   Ne pas reprendre la caricature du tyran grotesque. Ce souverain joue les
   parlements les uns contre les autres, soutient certaines villes, achète des
@@ -31,6 +35,10 @@ notes_conception: |-
   ses manœuvres secrètes deviennent visibles.
 
   Le récit et son état final doivent s’arrêter au plus tard en 1815.
+lieux_divergence:
+  - nom: Château de Versailles
+    latitude: 48.8047
+    longitude: 2.1203
 publication:
   format: scenario
   statut: publie
@@ -44,12 +52,48 @@ classement:
     - politique
     - institutionnelle
     - economique
+    - sociale
   tonalites:
     - ambigue
+editorial:
+  question_centrale: >-
+    Comment un roi qui gouverne par accords secrets peut-il conserver la
+    confiance nécessaire pour lever l’impôt et emprunter ?
+  singularite: >-
+    Les doubles quittances, conçues par Louis XVI pour surveiller ses agents,
+    permettent aux créanciers puis aux députés de confronter ses promesses
+    et de lui imposer la publication des comptes.
+  conflit_structurant: >-
+    La Couronne veut garder la liberté de promettre et de dépenser, tandis
+    que ses créanciers et les députés exigent des engagements vérifiables.
+    Le contrôle qu’ils obtiennent laisse peu de prise à ceux qui restent
+    hors du corps électoral.
+  motifs:
+    - idee-devenue-institution
+    - ordre-et-liberte-liberte-et-ordre
+    - centre-contre-peripherie
 relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+    - louis-xvi
+    - louis-xi
+    - louis-xv
+    - jean-frederic-phelypeaux-de-maurepas
+    - rene-nicolas-de-maupeou
+    - anne-robert-jacques-turgot
+    - judith-le-carpentier
+    - charles-gravier-de-vergennes
+    - benjamin-franklin
+    - jacques-necker
+    - martial-chabrol
+    - toussaint-louverture
+    - rosalie-saint-domingue-392
+    - louis-joseph-de-france
+    - louis-xvii
+  personnages_libres:
+    - Nicolas Le Couteulx
   organisations:
     - armee-francaise
     - assemblee-des-notables
