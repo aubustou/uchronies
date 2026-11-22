@@ -31,8 +31,8 @@ notes_conception: |-
 
   Le récit et son état final doivent s’arrêter au plus tard en 1815.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: III
@@ -48,3 +48,42 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - armee-francaise
+    - assemblee-des-notables
+    - bureau-des-etats-de-finance
+    - chambre-des-contributions
+    - congres-continental
+    - conseil-du-roi
+    - couronne-de-france
+    - eglise-catholique
+    - espagne
+    - etats-de-bretagne
+    - etats-generaux
+    - etats-unis
+    - ferme-generale
+    - france
+    - marine-royale
+    - monarchie-des-habsbourg
+    - parlement-de-paris
+    - royaume-de-grande-bretagne
+  lieux:
+    - alsace
+    - antilles
+    - bordeaux
+    - brest
+    - bretagne
+    - canada
+    - cap-francais
+    - chateau-de-versailles
+    - france-territoire
+    - grande-bretagne
+    - italie
+    - paris
+    - rennes
+    - saint-domingue
+    - saratoga
+    - tours
+    - versailles
+    - yorktown
