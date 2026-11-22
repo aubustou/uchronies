@@ -1,0 +1,10 @@
+schema_version: 1
+slug: charlie-parker
+nom: Charlie Parker
+fictif: false
+nom_de_tri: Parker, Charlie
+qualite: Saxophoniste américain, figure majeure du bebop
+naissance: '1920-08-29'
+mort: '1955-03-12'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charlie_Parker

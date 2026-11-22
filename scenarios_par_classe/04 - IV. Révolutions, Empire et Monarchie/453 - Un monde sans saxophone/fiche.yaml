@@ -2,7 +2,10 @@ schema_version: 2
 numero: "453"
 slug: un-monde-sans-saxophone
 titre: Un monde sans saxophone
-resume: En 1846, la France écarte le saxophone des formations militaires. Privé de commandes publiques, Adolphe Sax abandonne peu à peu l’instrument, qui reste une curiosité et ne devient jamais une voix centrale du jazz.
+resume: >-
+  En 1846, l’armée française refuse d’intégrer le saxophone à ses effectifs.
+  Privé de commandes, l’instrument reste une curiosité et le jazz s’invente
+  autour des clarinettes, des cuivres et de la guitare électrique.
 date_divergence: "1846"
 precision_date: annee
 source_idee:
@@ -24,8 +27,8 @@ notes_conception: >-
   saxophone historique est passée par les formations instrumentales avant son
   adoption massive par le jazz : c’est cette chaîne sociale qu’il faut défaire.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -36,8 +39,24 @@ classement:
   dominantes:
     - culturelle
     - institutionnelle
+    - economique
   tonalites:
     - ambigue
+lieux_divergence:
+  - nom: Paris, France
+    commune: Paris
+    pays: France
+    latitude: 48.8566
+    longitude: 2.3522
+entites:
+  personnages:
+    - adolphe-sax
+    - hector-berlioz
+    - charlie-parker
+    - maurice-ravel
+  organisations:
+    - armee-francaise
+  lieux: []
 relations:
   variantes: []
   scenarios_apparentes: []
