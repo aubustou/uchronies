@@ -32,8 +32,8 @@ notes_conception: |-
 
   Le récit et son état final doivent s’arrêter au plus tard en 1815.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: III
@@ -51,3 +51,59 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - academie-royale-de-peinture-et-de-sculpture
+    - assemblee-des-notables
+    - assemblee-nationale
+    - caisse-d-escompte
+    - chambre-du-royaume-385
+    - congres-continental
+    - conseil-du-roi
+    - conseil-regence-louis-charles
+    - couronne-dangleterre
+    - eglise-catholique
+    - espagne
+    - etats-generaux
+    - etats-unis
+    - ferme-generale
+    - france
+    - garde-nationale
+    - gouvernement-britannique
+    - gouvernement-des-etats-unis
+    - haiti
+    - hortalez-et-compagnie
+    - marine-royale
+    - menus-plaisirs-du-roi
+    - monarchie-des-habsbourg
+    - parlement-de-paris
+    - tresor-francais
+    - ville-de-paris
+  lieux:
+    - antilles
+    - baie-de-chesapeake
+    - brest
+    - canada
+    - cap-francais
+    - chateau-de-versailles
+    - choisy-le-roi
+    - gibraltar
+    - grande-bretagne
+    - guadeloupe
+    - londres
+    - louisiane-espagnole
+    - madrid
+    - martinique
+    - minorque
+    - mississippi-fleuve
+    - new-york
+    - palais-du-louvre
+    - paris
+    - pays-bas-autrichiens
+    - reims
+    - rouen
+    - saint-domingue
+    - tobago
+    - versailles
+    - virginie
+    - yorktown
