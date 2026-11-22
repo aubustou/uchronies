@@ -9,7 +9,12 @@
 
 - [Ministère de la Justice, « La peine de mort, une histoire pénitentiaire »](https://www.justice.gouv.fr/actualites/actualite/peine-mort-histoire-penitentiaire) — exécution publique d’Eugène Weidmann à Versailles et décret du 24 juin 1939 imposant le huis clos.
 - [Ministère de la Justice et Centre des monuments nationaux, « Un combat capital »](https://www.justice.gouv.fr/sites/default/files/migrations/presse/art_pix/DP%20un%20combat%20capital.pdf) — dossier de l’exposition sur l’histoire de la peine de mort et de son abolition.
+- [Ministère de la Justice, « Cahiers d’études pénitentiaires et criminologiques » n° 57](https://www.justice.gouv.fr/sites/default/files/media/2023-05/Cahiers_etudes_penitentiaires_et_criminologiques_n57.pdf) — instructions pour l’organisation des exécutions à l’intérieur des prisons après 1939.
 - [Sénat, dossier de la loi du 9 octobre 1981](https://www.senat.fr/dossier-legislatif/a80810310.html) — étapes parlementaires du vote de l’abolition.
+
+## Guillotin, médecin
+
+- [Notice de Guillotin et documents relatifs au comité de vaccine](https://femenrev.persee.fr/authority/401498) — activité vaccinale de Guillotin et documents du comité de vaccine.
 
 ## La part du récit
 
