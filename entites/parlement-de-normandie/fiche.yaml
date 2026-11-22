@@ -1,0 +1,8 @@
+schema_version: 1
+slug: parlement-de-normandie
+nom: Parlement de Normandie
+type: institution
+alias:
+- Parlement de Rouen
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Parlement_de_Normandie
