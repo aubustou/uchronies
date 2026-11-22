@@ -1,0 +1,10 @@
+schema_version: 1
+slug: yehiel-de-paris
+nom: Yehiel de Paris
+fictif: false
+qualite: Rabbin qui défend le Talmud lors de la dispute de Paris en 1240
+alias:
+  - Yehiel ben Joseph
+  - Vivo de Meaux
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Yehiel_de_Paris
