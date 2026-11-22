@@ -109,8 +109,8 @@ membres:
       fonctions publiques, patrimoines privés et pouvoirs politiques.
   - scenario: le-pacificateur-institutionnel
     role: >-
-      Tokugawa Ieyasu construit un ordre moins dépendant de la personne du roi,
-      mais susceptible de figer ses hiérarchies.
+      Le tempérament de Tokugawa Ieyasu conduit Louis XVI à soumettre l’impôt
+      à des règles qui lui survivent et laissent subsister les privilèges.
   - scenario: le-roi-constitutionnel-par-interet
     role: >-
       Guillaume III échange la limitation de la couronne contre le consentement à

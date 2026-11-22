@@ -1,7 +1,14 @@
 # Jaquette
 
-Direction de génération pour imagegen, avec une sortie finale en PNG 1024 × 1536.
+## Prompt utilisé avec ImageGen
 
-## Prompt à utiliser
-
-Use case: historical-portrait. Jaquette originale d’uchronie française, peinture à l’huile de galerie royale organisée comme le portrait shogunal canonique de Tokugawa Ieyasu assis sur une estrade basse, format portrait 2:3, 1024 × 1536. Conserver la stabilité frontale, le bonnet de cour noir, les épaules très larges de la tenue formelle et le mon aux trois feuilles de rose trémière qui rendent Ieyasu immédiatement reconnaissable, mais remplacer entièrement son visage par celui de Louis XVI âgé d’environ vingt ans, inspiré du portrait de Joseph-Siffred Duplessis : visage rond et plein, nez bourbonien marqué, yeux bleu gris, teint clair ; aucun mélange de physionomies. Le modèle transmet seulement la patience, la méfiance, le calcul et la volonté d’institutionnaliser la paix. Louis XVI porte une tenue shogunale formelle bleu nuit aux volumes du portrait source, ornée très discrètement du mon Tokugawa et de fleurs de lys ; une cravate de dentelle française apparaît au col comme seul rappel vestimentaire de 1774. Devant l’estrade, trois boîtes laquées fermées sont reliées par des rubans à une maquette de province, un sceau parlementaire et un sabre japonais cérémoniel entièrement au fourreau. Les objets forment un équilibre triangulaire qui semble stable mais rigide. Un fragment de miroir doré adopte la simplicité d’un paravent et reflète plusieurs portes successives de Versailles, toutes fermées mais alignées. Conserver les invariants de la série « Louis XVI au miroir des souverains » : visage dans le tiers supérieur, même échelle de tête, lumière douce venant de la gauche, bleu nuit, or ancien, laque noire et ombres profondes, composition calme et lisible en vignette. Une seule figure principale, pas d’armure de samouraï, pas de geisha, pas de scène de combat, pas de second souverain, pas de visage fusionné, pas de caricature orientaliste, pas de collage. Aucun titre, aucun texte, aucune calligraphie, aucune lettre, aucun chiffre, aucun logo, aucune signature, aucun filigrane.
+Jaquette originale d’uchronie, peinture à l’huile, portrait 2:3 1024 × 1536.
+Louis XVI à dix-neuf ans, visage rond et nez bourbonien inspirés des portraits
+de Duplessis, seul, assis frontalement dans un cabinet de Versailles, habit de
+cour français de 1774 en soie bleu nuit et dentelle. Composition calme et
+symétrique inspirée de la frontalité des portraits de Tokugawa Ieyasu. Sur la
+table trois registres fermés, à tranches de papier et reliures usées, un sceau
+et une quittance retournée, sous la main immobile du roi. Dans le miroir doré,
+l’enfilade de portes fermées. Visage dans le tiers supérieur, lumière de gauche,
+or ancien et ombres profondes. Lisible en miniature. Aucun titre, texte,
+caractère, chiffre, logo, signature ou filigrane.
