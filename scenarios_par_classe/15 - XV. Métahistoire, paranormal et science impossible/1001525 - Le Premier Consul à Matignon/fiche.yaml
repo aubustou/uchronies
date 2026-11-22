@@ -1,0 +1,105 @@
+schema_version: 2
+numero: '1001525'
+slug: le-premier-consul-a-matignon
+titre: Le Premier Consul à Matignon
+resume: >-
+  Le 2 mai 1936, Napoléon Bonaparte, arraché à l’année 1802, apparaît à Paris.
+  Après un an d’apprentissage et de contacts avec les radicaux, Albert Lebrun
+  le nomme président du Conseil à la chute de Léon Blum. Le Premier consul
+  découvre alors qu’une majorité parlementaire se négocie deux fois.
+date_divergence: '1936-05-02'
+precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    Le 2 mai 1936, veille du second tour des élections législatives, Napoléon
+    Bonaparte est physiquement transporté de l’année 1802 à Paris. Il ne connaît
+    ni les événements ni les techniques postérieurs à son époque.
+lieux_divergence:
+  - nom: Paris, France
+    latitude: 48.8566
+    longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En mai 1936, à la veille du second tour des élections législatives françaises
+  qui donnent la majorité au Front populaire, Napoléon Bonaparte, alors Premier
+  consul en 1802, se retrouve inexplicablement à Paris. Il passe un an à se
+  faire reconnaître et à nouer des liens avec les radicaux. Le 22 juin 1937,
+  après la démission de Léon Blum, à qui le Sénat a refusé les pleins pouvoirs
+  financiers, le président de la République Albert Lebrun confie à Bonaparte la
+  présidence du Conseil à la place de Camille Chautemps. Bonaparte obtient
+  l’appui des radicaux et la neutralité des socialistes en s’engageant à
+  maintenir les congés payés et la semaine de quarante heures.
+notes_conception: |-
+  - Bonaparte arrive avec les connaissances, les habitudes et les ambitions du Premier consul de 1802, non avec un résumé du siècle à venir. Son année d'apprentissage doit rendre concret le choc de la presse de masse, des partis, du suffrage universel masculin, de l'administration républicaine, des transports et des communications modernes.
+  - Sa reconnaissance ne va pas de soi. Des historiens, des médecins, la police et la justice peuvent conclure qu'il est bien Napoléon Bonaparte sans résoudre immédiatement son état civil, son droit au séjour ni la façon dont un homme né en 1769 peut occuper une fonction publique en 1937. Les radicaux ne le présentent à Lebrun qu'après avoir obtenu une solution politique et juridique défendable.
+  - Dès l'été 1936, Bonaparte fréquente les maires et les élus radicaux de province. Il leur parle du prix du blé, de l'endettement des communes et des commandes que l'État peut passer aux ateliers locaux. En juin 1937, ils ont eu le temps de juger ses méthodes et de lui compter les voix qu'ils peuvent réellement apporter.
+  - La nomination par Albert Lebrun ne dispense pas Bonaparte de réunir une majorité à la Chambre des députés et de composer avec le Sénat. Sa célébrité explique l'audace du choix ; elle ne remplace ni la déclaration ministérielle, ni les portefeuilles promis aux alliés, ni les votes dont dépend la survie du cabinet.
+  - Son premier adversaire est Joseph Caillaux, président de la commission des finances du Sénat. Bonaparte veut les pouvoirs financiers qui viennent de coûter son poste à Blum. Pour les obtenir, il accepte que le Sénat en fixe la durée et exige des comptes. Il découvre qu'une majorité se négocie deux fois, et que les concessions consenties au Palais du Luxembourg peuvent lui faire perdre des voix à la Chambre.
+  - Blum laisse le cabinet se former sur deux engagements précis : maintenir les congés payés et la semaine de quarante heures. Dès que le patronat réclame des dérogations aux quarante heures au nom du réarmement, Bonaparte doit choisir combien il peut céder sans que les socialistes joignent leurs voix à celles de ses adversaires.
+  - La guerre d'Espagne met son jugement à l'épreuve. Bonaparte voit dans une victoire de Franco le risque d'une frontière supplémentaire à surveiller. Les Britanniques tiennent à la non-intervention, les communistes veulent aider Madrid et les radicaux redoutent une guerre européenne. Il peut se faire une opinion en une soirée et passer tout l'été à chercher une majorité pour l'appliquer.
+  - Ne pas transformer mécaniquement le Premier consul en dictateur ni la IIIe République en décor impuissant. Toute tentative de coup de force rencontre des administrations, des partis, deux Chambres, une opinion organisée et des forces armées qui n'ont aucune raison de lui obéir personnellement. Son efficacité se mesure d'abord à ce qu'il parvient à faire voter.
+  - À son premier Conseil, Bonaparte demande qui commande en cas de désaccord. Lebrun lui répond qu'il préside la séance. Bonaparte répète sa question.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - economique
+    - militaire
+  tonalites:
+    - satirique
+    - ambigue
+editorial:
+  question_centrale: >-
+    Un homme habitué à concentrer l’exécutif peut-il gouverner la IIIe
+    République sans prendre chaque compromis parlementaire pour une épreuve
+    d’obéissance ?
+  singularite: >-
+    Le Bonaparte de 1802 ne conquiert pas la France de 1937 : il doit apprendre
+    pendant un an à devenir le chef d’un gouvernement dont deux Chambres
+    peuvent défaire la majorité.
+  conflit_structurant: >-
+    La crise financière et le réarmement réclament des décisions rapides, mais
+    chaque décision menace l’alliance des radicaux, la neutralité socialiste ou
+    l’assentiment du Sénat dont le cabinet a besoin pour durer.
+  motifs:
+    - homme-providentiel
+entites:
+  personnages:
+    - napoleon-bonaparte
+    - albert-lebrun
+    - leon-blum
+    - joseph-caillaux
+    - francisco-franco
+  personnages_libres:
+    - Camille Chautemps
+  organisations:
+    - front-populaire
+    - parti-radical
+    - sfio
+    - parti-communiste-francais
+    - chambre-des-deputes
+    - senat
+  lieux:
+    - paris
+    - hotel-de-matignon
+    - palais-du-luxembourg
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Déplacer le Premier consul de 1802 au cœur du parlementarisme de 1937 pour
+  faire de son talent de décision un problème de coalition : Bonaparte peut
+  trancher en une soirée, mais il ne peut gouverner qu'après avoir convaincu la
+  Chambre, le Sénat et les partis de lui laisser appliquer son choix.

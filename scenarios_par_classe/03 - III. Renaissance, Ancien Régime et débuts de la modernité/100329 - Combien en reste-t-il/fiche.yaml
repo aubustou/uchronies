@@ -1,0 +1,75 @@
+schema_version: 2
+numero: '100329'
+slug: combien-en-reste-t-il
+titre: Combien en reste-t-il ?
+resume: >-
+  En 1774, Louis XVI reçoit la personnalité de Joseph Joffre. Lors de la guerre
+  des Farines, il maintient les livraisons de grain vers Paris malgré les
+  réserves épuisées des districts fournisseurs. Le prix du pain baisse dans la
+  capitale ; les paroisses qui ont payé l'opération apprennent qu'elle est un
+  succès.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI succède à Louis XV avec la
+  personnalité de Joseph Joffre, le général qui commandera les armées françaises
+  au début de la Première Guerre mondiale. Dans cette transposition, il exerce
+  l'autorité royale avec le calme et la dureté d'un commandant qui accepte de
+  lourdes pertes humaines pour atteindre son objectif. Au printemps 1775, lors
+  de la guerre des Farines, les émeutes contre la cherté du pain menacent
+  l'approvisionnement des marchés. Louis XVI ordonne de maintenir les livraisons
+  prévues vers Paris, y compris depuis les districts dont les intendants lui
+  signalent que les habitants manquent déjà de grain.
+notes_conception: |-
+  - Procéder à une greffe de personnalité au 10 mai 1774. Louis XVI conserve sa famille, son éducation, ses connaissances et les institutions de la monarchie. Il ne connaît ni Joseph Joffre ni la Première Guerre mondiale. Le jardinier appartient au point de comparaison bourbonien ; le tempérament greffé dans cette branche est exclusivement celui que la prémisse prête à Joffre.
+  - Construire ce tempérament à partir du commandement public : calme devant l'adversité, méthode, goût des responsabilités, concentration sur l'objectif et capacité à exposer des hommes à la souffrance jugée nécessaire. Ne pas en faire un diagnostic sur Joffre privé ni prétendre résumer par la seule indifférence toute sa conduite militaire.
+  - La guerre des Farines fournit la première épreuve parce qu'elle transforme des vies en flux mesurables. Cartographier récoltes, greniers, marchés, routes, convois, prix et délais. Le roi ne demande pas de faire mourir une paroisse ; il fixe un objectif d'approvisionnement et accepte que les zones placées en amont du dispositif supportent le risque.
+  - Un intendant arrive au Conseil avec deux chiffres. Le premier est le nombre de villages où les réserves sont épuisées. Le second est le nombre de jours de farine dont dispose Paris. Le roi lui demande de combien de jours Paris disposera une fois les livraisons arrivées. L'intendant comprend que le roi a parfaitement entendu le premier chiffre.
+  - Donner au choix royal une efficacité réelle. Les escortes protègent les convois, les arrivages augmentent, le prix du pain baisse à Paris et les émeutes de la capitale reculent. Si l'opération échouait sur tous ses objectifs, la branche ne mesurerait plus le coût d'une réussite mais seulement celui d'une erreur.
+  - La scène suivante se joue dans une paroisse qui a livré son blé. Le curé lit aux habitants le compte rendu de Versailles : les marchés parisiens sont de nouveau fournis et l'opération est tenue pour un succès. Autour de lui, les comptes du grenier, les départs vers les bourgs voisins, les maladies et les ventes de biens disent ce que le rapport central ne mesure pas.
+  - Ne pas rendre intendants, communautés et marchands passifs. Ils peuvent contester les chiffres, retarder un convoi, cacher des réserves, demander une répartition différente, acheter ailleurs ou exiger une décharge fiscale. Le roi répond par des objectifs, des délais et le remplacement des agents qu'il juge incapables de les tenir.
+  - Éviter une opposition trop simple entre Paris privilégié et campagnes sacrifiées. Paris concentre une population nombreuse, des travailleurs pauvres et un risque politique immédiat ; approvisionner la capitale répond à un danger réel. L'injustice vient de la manière dont le Conseil distribue le risque, compense les pertes et décide quelles souffrances entrent dans son bilan.
+  - Le premier refus fiscal sérieux répète le mécanisme à une autre échelle. Si une province ou une assemblée refuse l'impôt, ce Louis XVI ne traite pas d'abord le refus comme une objection de droit : il recalcule les recettes, déplace la charge et demande combien de ressources restent disponibles. Vérifier alors qui peut encore lever l'impôt, obtenir du crédit et faire exécuter les décisions royales.
+  - Jusqu'en 1815 au plus tard, suivre l'écart entre capacité administrative et consentement. Ce roi peut mieux ravitailler, mobiliser ou réprimer que beaucoup d'autres versions de Louis XVI, tout en apprenant trop tard que des opérations réussies ont transformé les sujets qui en supportaient le coût en adversaires de l'État qui les comptabilisait comme pertes acceptables.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - sociale
+    - economique
+    - politique
+    - institutionnelle
+  tonalites:
+    - tragique
+    - ambigue
+entites:
+  personnages:
+    - louis-xv
+    - louis-xvi
+    - joseph-joffre
+    - anne-robert-jacques-turgot
+  lieux:
+    - chateau-de-versailles
+    - paris
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Mesurer une réussite monarchique depuis ses deux extrémités : Versailles et
+  Paris peuvent constater que l'objectif d'approvisionnement est atteint au
+  moment même où les paroisses fournisseuses découvrent que leurs morts, leurs
+  départs et leurs réserves épuisées n'entraient pas dans le chiffre du succès.

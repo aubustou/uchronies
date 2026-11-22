@@ -1,0 +1,12 @@
+schema_version: 1
+slug: francois-coty
+nom: François Coty
+fictif: false
+alias:
+- François Spoturno
+nom_de_tri: Coty, François
+qualite: Parfumeur, patron de presse et homme politique français
+naissance: '1874-05-03'
+mort: '1934-07-25'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Coty

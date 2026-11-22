@@ -46,6 +46,10 @@ classement:
     - sociale
   tonalites:
     - ambigue
+entites:
+  personnages:
+    - napoleon-bonaparte
+    - ferdinand-vii-d-espagne
 relations:
   variantes: []
   scenarios_apparentes: []

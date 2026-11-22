@@ -1,0 +1,69 @@
+schema_version: 2
+numero: '1007138'
+slug: madame-francois-coty-aime-beaucoup-son-mari
+titre: Madame François Coty aime BEAUCOUP son mari
+resume: >-
+  En 1929, Yvonne Le Baron renonce à divorcer de François Coty et reste auprès
+  de lui sans exiger qu'il abandonne ses journaux ni ses combats politiques.
+  Cette fidélité peut laisser davantage de moyens à des entreprises qu'elle
+  désapprouve, avant de la placer comme veuve au cœur de sa succession en 1934.
+date_divergence: '1929'
+precision_date: annee
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Paris, en 1929, Yvonne Alexandrine Le Baron, épouse depuis 1900 du
+  parfumeur François Coty, décide de rester mariée à l'homme qu'elle aime. Leur
+  mariage, qui s'est historiquement terminé par un divorce cette année-là, dure
+  jusqu'à la mort de François en 1934. Yvonne reste auprès de lui sans lui
+  demander de renoncer à ses journaux ni à ses engagements politiques.
+notes_conception: |-
+  - Yvonne peut trouver les éditoriaux de son mari odieux et attendre quand même qu'il rentre pour dîner avec lui. Quand les amis de François viennent lui demander de le raisonner, elle peut très bien leur répondre qu'ils le connaissent depuis assez longtemps pour oser le faire eux-mêmes.
+  - Sans règlement de divorce à financer, François peut disposer d'une marge supplémentaire pour soutenir Le Figaro, L'Ami du peuple ou la ligue Solidarité française, qu'il fonde en 1933. L'ironie est que la fidélité d'Yvonne peut prolonger des entreprises qu'elle désapprouve, simplement parce qu'une dépense importante disparaît. Les pertes des journaux, elles, continuent.
+  - Ne pas convertir automatiquement l'absence de divorce en une somme disponible précise. Reconstituer autant que les sources le permettent le règlement historique, les patrimoines des époux, les pertes de la presse et les autres dépenses de François avant de mesurer l'effet financier de la divergence.
+  - Le maintien du mariage ne rend pas Yvonne solidaire des opinions de François. Elle peut protéger l'homme, refuser le rôle de conscience politique que son entourage veut lui imposer et laisser les adversaires de son mari le combattre directement.
+  - Cette variante doit rester distincte de celle où Yvonne obtient Le Figaro en 1929. Ici, elle ne pose aucune condition éditoriale ou financière à son maintien dans le mariage ; les journaux et la parfumerie restent sous le contrôle de François jusqu'à sa mort.
+  - Le vrai changement de rôle arrive en 1934. Historiquement, Yvonne devient la principale actionnaire du Figaro après la mort de son ex-mari. Ici, elle aborde la succession comme sa veuve. Au premier conseil du journal après l'enterrement, chacun pense savoir ce que François aurait voulu. Yvonne a passé trente-quatre ans avec lui et, pour la première fois, elle doit dire ce qu'elle veut pour elle-même.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - economique
+  - culturelle
+  - sociale
+  tonalites:
+  - satirique
+  - ambigue
+entites:
+  personnages:
+  - francois-coty
+  - yvonne-le-baron
+  organisations:
+  - le-figaro
+  - l-ami-du-peuple
+  - parfums-coty
+  - solidarite-francaise
+  lieux:
+  - paris
+relations:
+  variantes:
+  - madame-francois-coty-aime-son-mari
+  scenarios_apparentes:
+  - madame-coty-aime-son-mari
+apport_original: >-
+  L'amour conjugal ne retire à François Coty aucun instrument de pouvoir : il
+  peut au contraire prolonger indirectement ses entreprises politiques avant
+  d'obliger Yvonne, devenue sa veuve, à exercer elle-même le pouvoir hérité.

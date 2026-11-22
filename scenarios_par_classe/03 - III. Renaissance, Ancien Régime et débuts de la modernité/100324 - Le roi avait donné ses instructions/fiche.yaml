@@ -1,0 +1,78 @@
+schema_version: 2
+numero: '100324'
+slug: le-roi-avait-donne-ses-instructions
+titre: Le roi avait donné ses instructions
+resume: >-
+  En 1774, Louis XVI reçoit un tempérament de commandement inspiré de Maurice
+  Gamelin : indécis avant le choix, il devient obstiné lorsqu'il faudrait se
+  déjuger. Il promet la réforme aux ministres et la préservation des droits aux
+  privilégiés, puis leur reproche de n'avoir pas concilié ses ordres.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI succède à Louis XV à la tête d'une
+  monarchie endettée où les privilèges fiscaux compliquent toute réforme de
+  l'impôt. Il reçoit un tempérament de commandement inspiré du général Maurice
+  Gamelin tel qu'on le transpose à partir de la campagne de France de 1940. Pour
+  ménager à la fois ses ministres réformateurs et les corps privilégiés, il
+  donne aux premiers mandat d'élargir l'assiette de l'impôt et assure aux
+  seconds que leurs droits seront préservés. Lorsque les deux engagements
+  entrent en conflit, il charge ses ministres de les concilier et leur impute
+  l'échec.
+notes_conception: |-
+  - Procéder à une greffe de tempérament au 10 mai 1774. Louis XVI conserve sa famille, son éducation, ses connaissances et les institutions de la monarchie. Il ne connaît ni Maurice Gamelin, ni les Ardennes, ni la campagne de 1940. L'analogie décrit un mécanisme de décision : indécis tant que plusieurs choix restent ouverts, il devient obstiné dès qu'une correction l'obligerait à reconnaître que ses instructions étaient incompatibles.
+  - Traiter ce mécanisme comme une hypothèse de personnage inspirée du commandement de Gamelin en 1940, non comme un diagnostic médical ou une vérité exhaustive sur l'homme privé. Le roi peut être intelligent, travailleur et attentif aux dossiers ; son défaut consiste à confondre l'existence d'instructions avec celle d'une décision exécutable.
+  - Turgot sort d'une audience persuadé d'avoir carte blanche. Une délégation de magistrats sort de la suivante persuadée que le roi fera reculer Turgot. Les deux audiences se sont bien passées. C'est même ce que le roi en retient. Lorsque le conflit éclate, il demande au ministre une réforme qui ne lèse aucun droit qu'il vient de garantir.
+  - Donner d'abord un rendement politique à cette méthode. Des promesses séparées retardent la coalition des opposants, permettent au roi de changer de ministre sans changer de langage et font croire à chaque camp qu'il lui reste une audience décisive à obtenir. Le coût apparaît lorsque les ministres exigent des arbitrages écrits ou cessent d'engager leur crédit sur des instructions que le roi peut nier avoir rendues incompatibles.
+  - Son équivalent des Ardennes n'est pas une manœuvre militaire transposée, mais une information qui contredit le cadre sur lequel repose toute sa conduite. Des rapports annoncent que des curés élus aux États généraux sont prêts à rejoindre le tiers. Le roi demande qu'on vérifie les noms, puis qu'on distingue les intentions, les promesses et les engagements fermes. Pendant ce temps, ses ministres continuent de négocier comme si les trois ordres allaient rester séparés.
+  - Faire avancer la crise par des faits datés et comptables. Trois curés rejoignent d'abord le tiers, puis six, parmi lesquels Henri Grégoire ; le 17 juin, le tiers et dix-neuf députés du clergé se constituent en Assemblée nationale ; le 19, la majorité du clergé vote la réunion. Chaque liste rend le danger plus certain, mais réduit aussi le nombre de députés que l'ordre royal pourrait encore retenir.
+  - Son entêtement arrive au pire moment. Une fois que des curés ont effectivement rejoint le tiers, le roi tient d'autant plus au vote par ordre, parce que céder reviendrait à reconnaître que les instructions précédentes ont échoué. Il renvoie le ministre chargé de ramener les curés et donne la même mission à son successeur, avec des délais plus courts et moins de moyens.
+  - Ne pas rendre les ministres passifs. Turgot peut réclamer une lettre précise, démissionner, faire circuler sa version des audiences ou contraindre le roi à choisir publiquement. En 1789, un ministre peut refuser une mission devenue impossible, avertir les députés ou proposer la réunion des ordres comme seule manière de sauver une autorité royale déjà contournée.
+  - La scène centrale montre un secrétaire apportant la liste des curés déjà passés au tiers. Louis XVI la lit, puis demande lesquels on peut encore empêcher de passer. Le secrétaire doit comprendre s'il lui est demandé un renseignement, une négociation ou la preuve que la décision du roi reste applicable.
+  - Ne pas conclure automatiquement à la même Révolution. Les instructions contradictoires peuvent accélérer la formation de l'Assemblée nationale, provoquer plus tôt un changement de ministère ou conduire le roi à accepter tardivement une assemblée unique tout en soutenant qu'il l'avait toujours envisagée. Suivre jusqu'en 1815 au plus tard ce que devient un pouvoir qui remplace ses exécutants sans réviser ses ordres.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - economique
+    - sociale
+  tonalites:
+    - satirique
+    - ambigue
+entites:
+  personnages:
+    - louis-xv
+    - louis-xvi
+    - maurice-gamelin
+    - anne-robert-jacques-turgot
+    - henri-gregoire
+  organisations:
+    - parlement-de-paris
+    - etats-generaux
+  lieux:
+    - chateau-de-versailles
+    - hotel-des-menus-plaisirs
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  La faiblesse royale ne réside plus dans une indécision continue, mais dans le
+  passage de l'hésitation à l'entêtement : Louis XVI diffère l'arbitrage entre
+  des ordres incompatibles, puis défend d'autant plus fermement ses instructions
+  que les faits ont commencé à les rendre irréalisables.

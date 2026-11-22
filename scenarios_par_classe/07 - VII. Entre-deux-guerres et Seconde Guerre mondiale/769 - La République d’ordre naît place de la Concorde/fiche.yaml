@@ -21,6 +21,8 @@ entites:
     - albert-lebrun
   personnages_libres:
     - Gaston Doumergue
+  organisations:
+    - solidarite-francaise
 source_idee:
   type: originale
   auteur: moi

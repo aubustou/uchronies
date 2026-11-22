@@ -1,0 +1,10 @@
+schema_version: 1
+slug: charles-ier-d-angleterre
+nom: Charles Ier d'Angleterre
+alias:
+  - Charles Ier
+fictif: false
+nom_de_tri: Charles Ier d'Angleterre
+qualite: Roi d'Angleterre, d'Écosse et d'Irlande
+naissance: '1600-11-19'
+mort: '1649-01-30'

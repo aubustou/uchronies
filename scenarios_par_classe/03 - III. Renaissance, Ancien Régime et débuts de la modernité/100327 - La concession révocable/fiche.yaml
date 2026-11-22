@@ -1,0 +1,74 @@
+schema_version: 2
+numero: '100327'
+slug: la-concession-revocable
+titre: La concession révocable
+resume: >-
+  En 1774, Louis XVI reçoit le réflexe politique de Nicolas II : il partage le
+  pouvoir lorsque la crise l'y contraint, puis reprend par les règlements, les
+  nominations et les exceptions ce qu'il a concédé. Le premier budget refusé
+  révèle si le compromis peut survivre à son succès initial.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI monte sur le trône d'une France
+  endettée dont les États généraux n'ont plus été réunis depuis 1614. Il reçoit
+  le réflexe de Nicolas II face à la représentation politique, illustré en
+  Russie par le manifeste d'Octobre 1905 puis par les lois fondamentales de
+  1906, qui maintiennent d'importantes prérogatives impériales. Louis XVI
+  accepte de partager certaines décisions quand la crise l'y contraint, puis
+  cherche à reprendre la maîtrise de leur application dès que la pression
+  retombe.
+notes_conception: |-
+  - Procéder à une greffe de réflexe politique au 10 mai 1774. Louis XVI ne connaît ni Nicolas II, ni la révolution russe de 1905, ni la Douma. Il conserve les institutions françaises mais considère toute concession représentative comme une mesure de pacification dictée par la crise, non comme une limite devenue indépendante de la volonté royale.
+  - Distinguer le texte concédé de ses moyens d'application. Le roi peut reconnaître la périodicité des États, le consentement à l'impôt, la publicité des comptes ou le contrôle de certains ministres, puis conserver la nomination des agents, le choix des règlements, le calendrier des sessions, le veto et la possibilité d'agir entre deux réunions.
+  - Il peut très bien réussir son premier compromis. Les prêteurs reviennent, les députés votent une ressource provisoire et les modérés défendent devant leurs électeurs un partage du pouvoir qui évite la rupture. L'expérience commence vraiment au premier budget que les députés refusent ou amendent au-delà de ce que le roi juge acceptable.
+  - Chaque fois qu'un ministre trouve un accord, le roi cherche une exception qui lui rend sa liberté : dépense déclarée extraordinaire, recette soustraite aux comptes, nomination réservée, édit pris pendant l'ajournement ou seconde chambre composée de fidèles. Ces corrections peuvent être juridiquement défendables séparément et détruire ensemble la confiance dans le compromis.
+  - Ceux qui ont défendu la concession sont les premiers à en payer le prix. Les députés modérés doivent expliquer pourquoi ils ont obtenu des droits que l'administration peut contourner ; les ministres doivent choisir entre couvrir le roi, démissionner ou publier l'interprétation sur laquelle ils avaient engagé leur parole.
+  - Le premier refus fiscal sérieux fournit le test commun du miroir. Qui peut encore lever l'impôt, obtenir du crédit et faire exécuter une décision si l'assemblée refuse le budget et si le roi conteste qu'elle puisse lui imposer ce refus ? Répondre séparément pour la loi, les caisses, les prêteurs, les intendants et les contribuables.
+  - Ne pas rendre la reprise en main instantanée ni nécessairement victorieuse. Une concession appliquée crée des procédures, des archives, des attentes et des coalitions. Même dissoute ou réduite, l'assemblée peut laisser derrière elle des comptes publiés, des créanciers organisés et des agents qui demandent quel texte ils doivent obéir.
+  - Ne pas assimiler mécaniquement Louis XVI à Nicolas II ni annoncer 1917 sous des habits français. Le modèle russe sert à construire l'écart entre promesse représentative et prérogatives conservées. Les conflits sociaux, les institutions, l'armée et la chronologie demeurent ceux de la France de la fin du XVIIIe siècle.
+  - Jusqu'en 1815 au plus tard, suivre les effets cumulatifs de concessions partiellement reprises. Le roi peut conserver longtemps son trône et de larges pouvoirs ; l'enjeu est de savoir si ministres, députés et prêteurs croient encore qu'un accord signé avec lui survivra à la fin de la crise qui l'a rendu nécessaire.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+entites:
+  personnages:
+    - louis-xv
+    - louis-xvi
+    - nicolas-ii
+  organisations:
+    - parlement-de-paris
+    - etats-generaux
+  lieux:
+    - chateau-de-versailles
+    - hotel-des-menus-plaisirs
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Déplacer l'épreuve du compromis après sa signature : le roi peut accorder une
+  représentation, rétablir le crédit et éviter la rupture immédiate, puis vider
+  progressivement l'accord par les prérogatives qu'il a conservées jusqu'à
+  ruiner ceux qui avaient cru pouvoir parler en son nom.

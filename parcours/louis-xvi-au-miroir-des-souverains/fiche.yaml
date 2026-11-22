@@ -2,12 +2,13 @@ id: louis-xvi-au-miroir-des-souverains
 type: miroir
 titre: Louis XVI au miroir des souverains
 question: >-
-  La forme prise par la Révolution française dépendait-elle du caractère de Louis
-  XVI, ou des contradictions qu’aucun souverain n’aurait pu résoudre ?
+  Après le premier refus fiscal sérieux, qui peut encore lever l’impôt, obtenir
+  du crédit et faire exécuter une décision ?
 resume: >-
-  Trente-trois expériences conservent Louis XVI sur le trône et font varier son
-  tempérament, sa philosophie du pouvoir ou ses capacités, afin de comparer leurs
-  effets jusqu’en 1815 au plus tard.
+  Quarante-deux expériences conservent Louis XVI sur le trône et font varier
+  son tempérament, sa philosophie du pouvoir ou ses capacités. Elles ne mesurent
+  pas leur réussite à l’évitement de la Révolution, mais comparent l’autorité qui
+  subsiste après le premier refus fiscal sérieux, jusqu’en 1815 au plus tard.
 niveau_editorial: atelier
 membres:
   - scenario: louis-xvi-possede-le-caractere-de-charles-x
@@ -144,3 +145,47 @@ membres:
       La faconde et le goût de la contradiction de Vincent Moscato transforment
       le conseil en spectacle, jusqu'à ce qu'une assemblée veuille débattre et
       décider sans le roi.
+  - scenario: le-credit-de-sa-majeste
+    role: >-
+      La négociation comme épreuve de force et l'exigence de fidélité personnelle
+      opposent le crédit du roi à celui de ses ministres, puis à celui d'une
+      assemblée capable de signer ses propres refus.
+  - scenario: le-pari-du-roi
+    role: >-
+      L'intelligence des objections pousse le roi à croire le désaccord surmonté,
+      puis à rouvrir le jeu institutionnel lorsqu'il découvre que ses
+      interlocuteurs n'ont pas été convaincus.
+  - scenario: le-roi-maintient-sa-confiance-au-groupe
+    role: >-
+      La protection du groupe et l'ambiguïté des réponses donnent du temps au
+      roi, jusqu'au jour où ses interlocuteurs transforment en reconnaissance
+      constitutionnelle une formule qu'il croyait encore négociable.
+  - scenario: le-roi-avait-donne-ses-instructions
+    role: >-
+      L'hésitation produit des ordres incompatibles, puis l'obstination défend
+      ces ordres contre les faits et remplace les ministres sans réviser la
+      décision qu'ils ne pouvaient exécuter.
+  - scenario: le-roi-des-suppliques
+    role: >-
+      La faveur et les exceptions conservent au roi sa popularité personnelle,
+      mais rendent ses ministres impuissants et dispersent entre les factions le
+      pouvoir de faire exécuter une décision.
+  - scenario: les-etats-de-trois-semaines
+    role: >-
+      Le roi renvoie l'assemblée qui conditionne l'impôt à des garanties et se
+      prive ainsi de l'institution dont son crédit avait besoin.
+  - scenario: la-concession-revocable
+    role: >-
+      La représentation rétablit d'abord le crédit, puis les exceptions par
+      lesquelles le roi reprend sa liberté détruisent la confiance des modérés
+      qui avaient garanti le compromis.
+  - scenario: le-serment-du-roi
+    role: >-
+      Le serment constitutionnel préserve le trône jusqu'au jour où la preuve du
+      double jeu royal oblige les monarchistes à choisir entre le roi et la
+      parole qu'ils avaient défendue.
+  - scenario: combien-en-reste-t-il
+    role: >-
+      Le calme et la méthode de Joffre permettent au roi d'atteindre l'objectif
+      d'approvisionnement de Paris, tandis que les paroisses qui en supportent
+      le coût disparaissent du compte rendu officiel de la réussite.

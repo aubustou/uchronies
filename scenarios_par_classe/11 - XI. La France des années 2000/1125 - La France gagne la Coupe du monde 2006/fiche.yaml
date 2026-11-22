@@ -13,10 +13,10 @@ entites:
   personnages:
     - zinedine-zidane
     - marco-materazzi
+    - raymond-domenech
   personnages_libres:
     - Willy Sagnol
     - Gianluigi Buffon
-    - Raymond Domenech
 source_idee:
   type: originale
   auteur: moi

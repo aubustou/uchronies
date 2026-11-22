@@ -64,13 +64,13 @@ editorial:
 entites:
   personnages:
     - georges-clemenceau
+    - joseph-caillaux
     - aristide-briand
     - raymond-poincare
     - paul-painleve
     - ferdinand-foch
     - woodrow-wilson
   personnages_libres:
-    - Joseph Caillaux
     - David Lloyd George
 relations:
   variantes: []
