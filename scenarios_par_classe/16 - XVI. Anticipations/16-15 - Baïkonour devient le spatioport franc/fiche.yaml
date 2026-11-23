@@ -15,8 +15,8 @@ premisse_complete: >-
   port franc : un spatioport franc. Chaque lancement engage alors un équilibre instable entre souveraineté terrestre, accès
   orbital, concurrence technologique et coexistence quotidienne de puissances qui ne veulent pas se céder le sol.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: XVI
@@ -34,3 +34,32 @@ relations:
   variantes: []
   scenarios_apparentes: []
 apport_original: Déplacer l’anomalie territoriale actuelle de Baïkonour vers une internationalisation concrète de l’accès à l’espace.
+entites:
+  organisations:
+  - agence-spatiale-europeenne
+  - kazakhstan
+  - russie
+  - inde
+  - chine
+  - france
+  - union-sovietique
+  - cnes
+  - ministere-des-armees
+  organisations_libres:
+  - Autorité commune du spatioport
+  - Municipalité de Baïkonour
+  - Orbe Passage
+  lieux:
+  - baikonour
+  - cosmodrome-de-baikonour
+  - toretam
+  - kyzylorda
+  - syr-daria
+  - astana
+  - tanger
+  - shanghai
+  - dantzig
+  - kourou
+  - guyane
+  - paris
+  - toulouse
