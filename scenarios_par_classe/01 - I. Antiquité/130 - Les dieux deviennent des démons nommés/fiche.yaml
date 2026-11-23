@@ -2,20 +2,56 @@ schema_version: 2
 numero: '130'
 slug: les-dieux-deviennent-des-demons-nommes
 titre: Les dieux deviennent des démons nommés
-resume: L’Église préserve les traditions païennes dans des catalogues d’exorcisme.
+resume: >-
+  En 380, l’Église impériale consigne les noms des dieux qu’elle dénonce comme
+  démons. Leurs archives adversariales survivent et façonnent jusqu’en 2026 la
+  mémoire française et la police des croyances.
 date_divergence: 0380
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: Les noms et attributs des divinités sont conservés parce que l’Église cherche à les combattre.
+premisse_complete: >-
+  À Constantinople, en 380, l’administration de Théodose autorise les évêques
+  à dresser une notice des noms, lieux et attributs des divinités qu’ils
+  assimilent à des démons. La mesure vise à mieux poursuivre les cultes
+  interdits, mais ses copies médiévales, royales puis républicaines conservent
+  une mémoire exceptionnelle et biaisée des croyances locales. En 2026, la
+  France dispose d’un Répertoire public qui a fait de la critique des archives
+  une part de sa culture civique, sans effacer les violences de classement qui
+  l’ont produit.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: I
   periode: Antiquité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - culturelle
+    - religieuse
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - pessimiste
+lieux_divergence:
+  - nom: Constantinople, Empire romain d’Orient
+    latitude: 41.0082
+    longitude: 28.9784
+entites:
+  personnages:
+    - theodose-ier
+    - augustin-d-hippone
+    - francois-ier
+  organisations:
+    - empire-romain-dorient
+    - concile-de-constantinople
 relations:
   variantes: []
   scenarios_apparentes: []
+apport_original: >-
+  Une archive née pour combattre l’idolâtrie devient le foyer d’une mémoire
+  critique française, tout en transmettant les biais et les violences de sa
+  collecte.
