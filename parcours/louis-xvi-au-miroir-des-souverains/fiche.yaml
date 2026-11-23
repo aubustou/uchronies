@@ -41,8 +41,9 @@ membres:
       souveraineté capable de fonctionner sans lui.
   - scenario: louis-xvi-avec-la-personnalite-de-clovis-ier
     role: >-
-      Le Clovis des chroniques transforme institutions et armée en fidélités
-      personnelles au souverain.
+      Les fidélités nouées par le roi lui permettent de garder la Bastille. Après
+      la guerre civile, il conserve la Couronne en cédant à une chambre le
+      consentement à l’impôt.
   - scenario: l-universelle-araigne
     role: >-
       Quand les quittances de Rouen révèlent les promesses contradictoires du roi,

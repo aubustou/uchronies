@@ -3,22 +3,29 @@ numero: "391"
 slug: louis-xvi-avec-la-personnalite-de-clovis-ier
 titre: Louis XVI avec la personnalité de Clovis Ier
 resume: >-
-  Le Clovis des chroniques donne à Louis XVI un tempérament guerrier, opportuniste
-  et personnellement autoritaire qui traite les États généraux, l’armée et les
-  factions comme des instruments de fidélité au souverain.
+  Le 10 mai 1774, Louis XVI monte sur le trône avec le tempérament du Clovis
+  des chroniques. Il conserve la Bastille en 1789, mais la guerre civile
+  l’oblige à partager le pouvoir fiscal pour sauver la Couronne.
 date_divergence: "1774-05-10"
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Le 10 mai 1774, à Versailles, Louis XVI devient roi de France avec un
-  tempérament guerrier, ambitieux, opportuniste et personnellement autoritaire
-  inspiré de celui que les chroniques médiévales attribuent à Clovis Ier. À la
-  tête de la monarchie du XVIIIe siècle, il privilégie les fidélités personnelles,
-  l’affirmation militaire de son autorité et l’exploitation des rivalités entre
-  les puissances du royaume, plutôt que les compromis institutionnels et les
-  arbitrages prudents.
+  À son avènement au château de Versailles, Louis XVI prend le tempérament
+  guerrier et calculateur du Clovis des chroniques. Il lie les officiers et
+  les magistrats à sa personne par les charges, les pensions et les serments.
+  L’intervention en Amérique accroît son prestige et alourdit sa
+  dette. En juillet 1789, sa présence à Paris lui permet de garder la Bastille,
+  tandis que des députés se regroupent à Rouen et que des municipalités
+  retiennent leurs recettes. Après des années de guerre civile, les accords de
+  Rouen de 1797 maintiennent la Couronne et soumettent l’impôt au consentement
+  annuel d’une Chambre des subsides. En 1815, le roi commande toujours l’armée,
+  mais la chambre tient les crédits qui permettent de la payer.
+lieux_divergence:
+  - nom: Château de Versailles
+    latitude: 48.8047
+    longitude: 2.1208
 notes_conception: |-
   Notre connaissance de Clovis repose largement sur des sources tardives et
   orientées. La greffe porte explicitement sur le Clovis des chroniques, non sur
@@ -41,16 +48,62 @@ classement:
   plausibilite: speculative
   echelle: francaise
   dominantes:
+    - institutionnelle
+    - economique
     - politique
     - militaire
-    - institutionnelle
   tonalites:
-    - epique
+    - ambigue
     - tragique
+editorial:
+  question_centrale: >-
+    Jusqu’où un roi peut-il gouverner par les fidélités personnelles quand
+    le paiement de ses troupes dépend du consentement à l’impôt ?
+  singularite: >-
+    La Bastille reste au roi et la Révolution se joue entre les caisses
+    municipales et le Trésor. Une boutiquière, un sergent et un marchand
+    rouennais éprouvent les effets de cette rivalité sur les revenus de
+    leurs familles.
+  conflit_structurant: >-
+    Le roi distribue les charges et réclame des serments. Les députés appuyés
+    par les villes contrôlent des recettes et exigent des comptes en échange
+    de leur concours.
+  motifs:
+    - homme-providentiel
+    - centre-contre-peripherie
+    - empire-des-flux
 relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+    - louis-xvi
+    - clovis-ier
+    - etienne-larcher
+    - barbe-roussel
+    - augustin-briere
+    - charles-de-vaubecourt
+    - marie-antoinette-d-autriche
+    - louis-xvii
+    - rene-nicolas-de-maupeou
+    - jean-frederic-phelypeaux-de-maurepas
+    - anne-robert-jacques-turgot
+    - charles-gravier-de-vergennes
+    - benjamin-franklin
+    - jacques-necker
+    - jean-baptiste-donatien-de-rochambeau
+    - george-washington
+    - francois-joseph-paul-de-grasse
+    - charles-alexandre-de-calonne
+    - emmanuel-joseph-sieyes
+    - jean-sylvain-bailly
+    - gilbert-du-motier-de-la-fayette
+    - bernard-rene-jourdan-de-launay
+    - toussaint-louverture
+  personnages_libres:
+    - Marguerite Lenoir
+    - Pierre Vautrin
+    - Yves Le Guern
   organisations:
     - assemblee-des-notables
     - assemblee-nationale
@@ -73,8 +126,7 @@ entites:
     - royaume-de-grande-bretagne
     - royaume-de-prusse
     - royaume-uni
-  organisations_libres:
-    - Chambre des subsides
+    - chambre-des-subsides
   lieux:
     - atlantique
     - bastille
