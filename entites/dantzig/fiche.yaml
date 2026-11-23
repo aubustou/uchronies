@@ -1,0 +1,8 @@
+schema_version: 1
+slug: dantzig
+nom: Gdańsk
+type: lieu
+alias:
+- Dantzig
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gdańsk

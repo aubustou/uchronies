@@ -1,0 +1,8 @@
+schema_version: 1
+slug: kazakhstan
+nom: Kazakhstan
+type: etat
+alias:
+- République du Kazakhstan
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Kazakhstan

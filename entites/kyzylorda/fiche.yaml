@@ -1,0 +1,8 @@
+schema_version: 1
+slug: kyzylorda
+nom: Kyzylorda
+type: lieu
+alias:
+- Qyzylorda
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Kyzylorda
