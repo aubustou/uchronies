@@ -3,10 +3,9 @@ numero: '14'
 slug: le-dernier-seigneur-des-mers
 titre: Le dernier seigneur des mers
 resume: >-
-  Une lignée de plésiosaures survit à la crise de la fin du Crétacé et se
-  diversifie jusqu’à coexister avec l’humanité. Au XXIe siècle, ces animaux
-  familiers des sociétés maritimes affrontent la pêche industrielle, le
-  réchauffement des eaux et la destruction de leurs habitats.
+  À la fin du Crétacé, des plésiosaures survivent dans des chenaux antarctiques.
+  Leurs descendants peuplent encore les mers en 2004. Au Guilvinec, le sauvetage
+  d’un ardoisé pris au chalut pose la question du coût de leur protection.
 date_divergence: '-66000000'
 precision_date: annee
 ancrage_temporel:
@@ -18,16 +17,23 @@ ancrage_temporel:
 source_idee:
   type: originale
   auteur: moi
+lieux_divergence:
+  - nom: Marge orientale de la péninsule Antarctique (repère actuel, île Seymour)
+    latitude: -64.2833
+    longitude: -56.75
 premisse_complete: >-
-  Il y a 66 millions d’années, lors de la crise biologique qui marque la fin
-  du Crétacé, une petite lignée de plésiosaures survit dans les mers côtières
-  de l’hémisphère Sud. Ces reptiles marins se diversifient de nouveau et
-  traversent les millions d’années suivants jusqu’à coexister avec
-  l’humanité. Au début du XXIe siècle, plusieurs espèces de plésiosaures
-  vivent encore dans les océans : aussi réelles et connues que les
-  crocodiles, elles entrent dans l’Anthropocène, confrontées à la pêche
-  industrielle, au réchauffement des eaux et à la destruction de leurs
-  habitats.
+  Il y a environ 66 millions d’années, des chenaux saumâtres de la future
+  péninsule Antarctique gardent assez de proies et de reproducteurs pour qu’une
+  petite lignée de plésiosaures traverse la crise de la fin du Crétacé. Ses
+  descendants se diversifient au fil des changements de climat et de littoral.
+  En 2004, l’ardoisé atlantique se nourrit près des ports et des cages à saumons,
+  les jeunes tachetés dépendent des fonds végétalisés du Pacifique sud-ouest et
+  les reproducteurs du grand du large se raréfient sur les fonds atlantiques
+  étudiés. Au Guilvinec, la remise à l’eau d’un ardoisé blessé laisse un patron
+  avec un chalut à réparer et deux dépositions qui divergent sur l’heure de la
+  capture. Le syndicat cherche à faire indemniser les filets coupés pour
+  libérer les animaux, tandis que les scientifiques proposent des fermetures
+  saisonnières pour réduire la mortalité au large.
 notes_conception: |-
   - **Prendre au sérieux le « comme le crocodile ».** Le plésiosaure appartient au monde ordinaire. Les pêcheurs connaissent ses habitudes, les enfants apprennent son nom, les ports ont des consignes pour sa présence. Personne ne part découvrir un survivant miraculeux : on négocie quotidiennement avec son existence.
   - **Faire survivre une lignée, puis la laisser évoluer.** Les espèces contemporaines ne sont pas des copies intactes de celles du Crétacé. Taille, alimentation, reproduction et distribution doivent découler de leurs adaptations successives. Le véritable verrou du scénario est le franchissement de la crise initiale.
@@ -50,14 +56,38 @@ classement:
     - scientifique
     - economique
     - sociale
-    - culturelle
+    - institutionnelle
   tonalites:
     - ambigue
-    - tragique
+editorial:
+  question_centrale: Qui paie quand protéger un animal oblige un équipage à sacrifier son filet ?
+  singularite: >-
+    Le récit suit la survie des plésiosaures depuis les chenaux du Crétacé
+    jusqu’aux déclarations de sinistre d’une criée bretonne. Les carnets de
+    pêche, les registres de musée et les observations en mer montrent chacun
+    une part différente de ce qui se passe sous l’eau.
+  conflit_structurant: >-
+    Les pêcheurs ont besoin de préserver leurs revenus et le secret de leurs
+    fonds. Les vétérinaires et les chercheurs ont besoin de témoignages et de
+    positions fiables pour sauver les animaux pris au filet et protéger les
+    zones où les reproducteurs se raréfient.
+  motifs:
+    - les-savoirs-que-personne-ne-lisait
 relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+    - ronan-tanguy
+    - michel-jegou
+    - elodie-kerloch
+    - simone-kervarec
+    - maud-le-saux
+  personnages_libres:
+    - Yves Le Berre
+    - Firmin Hélias
+    - Marcel Pencalet
+    - Olav Tveit
   organisations:
     - ccamlr
     - france
