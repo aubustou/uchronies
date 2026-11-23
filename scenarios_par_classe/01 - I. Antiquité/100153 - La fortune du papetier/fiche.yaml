@@ -1,0 +1,81 @@
+schema_version: 2
+numero: "100153"
+slug: la-fortune-du-papetier
+titre: La fortune du papetier
+resume: >-
+  Vers 125 apr. J.-C., un artisan papetier venu de la Chine des Han orientaux
+  s'installe à Alexandrie et lance la fabrication du papier de chiffons de lin.
+  Vers 150, il finance un ancien apprenti près d'Arles, aux moulins de Barbegal,
+  où celui-ci met au point un papier mêlant lin et pâte de bois. La fabrication
+  se diffuse ensuite dans l'Empire romain.
+date_divergence: "0125"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 125 apr. J.-C., sous Hadrien, un artisan de la Chine des Han orientaux
+  arrive à Alexandrie par les routes marchandes de l'Inde et de la mer Rouge.
+  Dans cette ville d'Égypte romaine où les marchands et les lettrés écrivent
+  couramment sur du papyrus, il ouvre une fabrique de papier de chiffons de lin.
+  Il fait fortune en fournissant les maisons de commerce du port et finance,
+  vers 150, l'installation d'un ancien apprenti près d'Arles, en Gaule romaine.
+  Aux moulins hydrauliques de Barbegal, celui-ci met au point un papier mêlant
+  fibres de lin et pâte de bois. Des artisans formés dans les deux ateliers
+  diffusent ensuite la fabrication du papier dans l'Empire romain et au-delà de
+  ses frontières.
+notes_conception: |-
+  - **Alexandrie paie l'amorçage.** Un négociant avance à l'artisan de quoi
+    acheter ses chiffons en échange de livraisons régulières. Avec un potier, le
+    papetier met aussi au point un enduit au kaolin et vend plus cher les
+    feuilles destinées aux cahiers. Quand son apprenti part pour Arles, il
+    investit dans l'atelier et garde une part des bénéfices.
+  - **Arles change l'échelle.** Les moulins de Barbegal constituent le point
+    d'appui historique. Dans l'uchronie, le défi de l'apprenti est d'obtenir une
+    pâte de bois assez fibreuse pour réduire la part du lin sans que la feuille
+    se déchire. Chaque gain se mesure dans les commandes des négociants du Rhône.
+  - **Les feuilles voyagent d'abord, les artisans ensuite.** Depuis Arles, le
+    papier remonte le Rhône. Depuis Alexandrie, il gagne les ports de la
+    Méditerranée orientale et de la mer Rouge. Un marchand qui en commande chaque
+    année finit par financer un atelier plus proche, et le procédé passe ainsi
+    d'un marché à l'autre, y compris hors de l'Empire.
+  - **Les feuilles illustrées dès les premiers tirages, avant les livres.** La même planche gravée peut porter un refrain, le tracé du Nil et un crocodile dessiné par un gamin.
+  - **Des chansons qu’on peut rejouer.** Vers 160, un maître de musique alexandrin fait tirer des feuilles avec les paroles et les signes musicaux au-dessus des syllabes, comme sur la stèle de Seikilos. On pourrait ainsi retrouver la mélodie d’une chanson à boire, avec un couplet de plus dans le tirage d’Antioche.
+  - **Des cartes qu’on peut corriger.** Ptolémée travaille justement à Alexandrie au IIᵉ siècle. À côté de sa Géographie, j’imagine une feuille vendue aux bateliers, avec les bras du Nil, les ports et les distances. Un batelier signale qu’un débarcadère a changé de place. Au tirage suivant, le graveur remplace le petit morceau de bois qui porte le détail. On peut suivre une erreur d’édition en édition, puis voir qui l’a corrigée.
+  - **Des dessins de gamins qui deviennent des images communes.** Un maître demande à ses élèves de dessiner ce qu’ils voient au port. Le graveur reprend le crocodile à huit pattes d’un élève pour illustrer une chanson. Cent ans plus tard, un imprimeur d’Arles le recopie dans un cahier d’exercices, et les enfants du Rhône ajoutent leurs propres bêtes dans les marges.
+  C’est ce crocodile que j’aurais envie de retrouver vers 600, dans un cahier dont on aurait perdu la couverture. On pourrait remonter d’une copie à l’autre jusqu’à une salle de classe d’Alexandrie, et se demander si le gamin avait déjà vu un crocodile ou s’il avait juste voulu faire rire ses copains.
+lieux_divergence:
+  - nom: Alexandrie, Égypte
+    latitude: 31.2
+    longitude: 29.9167
+  - nom: Arles, France
+    latitude: 43.6768
+    longitude: 4.6267
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: regionale
+  dominantes:
+    - economique
+    - scientifique
+    - culturelle
+  tonalites:
+    - optimiste
+entites:
+  personnages:
+    - le-papetier-chinois
+    - le-potier-d-alexandrie
+  personnages_libres:
+    - Hadrien
+    - l'apprenti d'Arles
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - le-monde-sous-les-ruines
+    - les-livres-de-quierzy
+    - la-commande-de-bagdad
