@@ -1,0 +1,86 @@
+schema_version: 2
+numero: "100154"
+slug: le-monde-sous-les-ruines
+titre: Le monde sous les ruines
+resume: >-
+  Vers 150 apr. J.-C., à Alexandrie, un papetier venu de la Chine des Han
+  orientaux et un potier local adaptent le poinçon des potiers romains à
+  l'impression sur papier. Le procédé gagne les écoles, les librairies et les
+  ateliers de cartographie. En 789, Charlemagne dispose déjà d'imprimés pour sa
+  réforme carolingienne et fait tirer des éditions corrigées pour les évêchés.
+date_divergence: "0150"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 150 apr. J.-C., à Alexandrie, en Égypte romaine, un papetier venu de la
+  Chine des Han orientaux et un potier local adaptent le principe du poinçon
+  des potiers romains à l'impression sur papier. Avec une planche de bois
+  gravée et encrée, ils tirent des reçus identiques pour les entrepôts du port.
+  Le procédé gagne les écoles, les librairies et les ateliers de cartographie.
+  Au fil des siècles, les rééditions et la dispersion des exemplaires permettent
+  à des cartes, des plans, des traités et des chansons de l'Antiquité de rester
+  en circulation dans les royaumes issus de l'Empire romain d'Occident. En 789,
+  lorsque Charlemagne promulgue l'Admonitio generalis pour réformer notamment
+  l'enseignement et corriger les livres, sa cour dispose déjà d'imprimés qui lui
+  permettent de reconnaître les routes, les villes et les édifices romains dont
+  il voit les vestiges. Le roi emploie les ateliers d'impression pour diffuser
+  les éditions corrigées et les livres de ses écoles.
+notes_conception: |-
+  - **Du reçu au livre.** Vers 170, les graveurs tirent des tables de calcul,
+    des cartes, des chansons avec leurs signes musicaux et des feuilles
+    illustrées. Vers 190, des libraires peuvent financer de petits livres
+    gravés page par page. Un crocodile à huit pattes, dessiné par un élève
+    d'Alexandrie, voyage aussi bien qu'un hymne ou une carte.
+  - **Les livres traversent les siècles parce qu'on s'en sert.** Une carte des
+    routes est rééditée tant qu'elle aide à trouver son chemin. Un manuel
+    d'arpentage continue de servir quand les propriétaires et les frontières
+    changent. Au bout de quelques générations, certains imprimés disent autant
+    sur les gens qui les ont corrigés que sur ceux qui les ont écrits.
+  - **Charlemagne peut mettre un nom sur les ruines.** En route vers Rome, il
+    voit les arches d'un aqueduc. Un clerc de sa suite ouvre un vieux livre
+    imprimé et lui montre d'où venait l'eau, quels quartiers elle desservait et
+    où s'élevaient les thermes. Charlemagne peut alors demander ce qu'il
+    faudrait pour remettre une partie de l'ouvrage en service.
+  - **La réforme carolingienne prend la forme d'une commande.** Historiquement,
+    l'Admonitio generalis de 789 prescrit d'ouvrir des écoles et de corriger les
+    textes qui y servent. Ici, la cour peut comparer des éditions venues de
+    plusieurs villes, faire établir une version et en commander des tirages pour
+    les évêchés. La même technique qui a conservé plusieurs versions donne à
+    Charlemagne le moyen d'en faire lire une dans tout son royaume.
+  - **Le livre du crocodile.** Il faut une mention du livre du crocodile dans ce volet.
+lieux_divergence:
+  - nom: Alexandrie, Égypte
+    latitude: 31.2
+    longitude: 29.9167
+  - nom: Aix-la-Chapelle, Allemagne
+    latitude: 50.7753
+    longitude: 6.0839
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - culturelle
+    - scientifique
+    - institutionnelle
+  tonalites:
+    - optimiste
+entites:
+  personnages:
+    - le-papetier-chinois
+    - le-potier-d-alexandrie
+    - charlemagne
+  personnages_libres: []
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - la-fortune-du-papetier
+    - les-livres-de-quierzy
+    - la-commande-de-bagdad
