@@ -1,0 +1,7 @@
+schema_version: 1
+slug: atari
+nom: "Atari"
+type: entreprise
+qualite: "Constructeur de la gamme de micro-ordinateurs Atari ST."
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Atari

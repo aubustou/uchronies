@@ -1,0 +1,7 @@
+schema_version: 1
+slug: anaheim
+nom: "Anaheim"
+type: lieu
+qualite: "Ville de Californie qui accueille le salon NAMM de janvier 1983."
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Anaheim

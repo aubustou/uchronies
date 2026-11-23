@@ -1,0 +1,7 @@
+schema_version: 1
+slug: lorient
+nom: Lorient
+type: lieu
+qualite: Ville du Morbihan où naît Mireille Le Guen.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lorient

@@ -1,0 +1,7 @@
+schema_version: 1
+slug: namm
+nom: "National Association of Music Merchants"
+type: organisation
+alias:
+  - NAMM
+qualite: "Organisation professionnelle qui organise le salon d’hiver des instruments de musique."

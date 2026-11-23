@@ -24,8 +24,8 @@ notes_conception: >-
   house, de techno et de hip-hop peuvent construire les mêmes chaînes
   instrumentales sans interface universelle bon marché.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -42,3 +42,32 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - namm
+    - audio-engineering-society
+    - sequential-circuits
+    - roland
+    - yamaha
+    - akai
+    - atari
+    - science-museum-group
+    - ircam
+    - ministere-de-la-culture
+    - france
+    - armee-francaise
+  organisations_libres:
+    - Archives municipales de Montreuil
+    - Studio du Passage
+  lieux:
+    - anaheim
+    - anaheim-convention-center
+    - californie
+    - paris
+    - montreuil-seine-saint-denis
+    - chicago
+    - detroit-michigan
+    - new-york
+    - bronx
+    - berlin
+    - lorient
