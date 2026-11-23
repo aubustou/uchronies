@@ -218,8 +218,10 @@ runtime dependencies, and French identifiers/messages.
 Images and videos are committed as sources: a scenario's `jaquette.png` at
 1024 × 1536, a character's `portrait.*`, a parcours' `couverture.*`, a
 `video-intro.webm`. The generator derives every published WebP, so derived
-files are never committed. A scenario's `vignettes/` holds the final illustrative
-images and their `vignettes.yaml` manifest, never intermediate renders.
+files are never committed. When a scenario already contains a
+`jaquette-prompt.md`, preserve it unchanged: do not edit, replace, or regenerate
+it. A scenario's `vignettes/` holds the final illustrative images and their
+`vignettes.yaml` manifest, never intermediate renders.
 Every replaced version of a binary stays in the
 history forever: as of October 2026 the repository history holds 2.8 GiB of
 PNG for 0.55 GiB of current PNG. Commit a visual once it is final, do not
