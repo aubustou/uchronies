@@ -74,8 +74,6 @@ classement:
     - optimiste
 entites:
   personnages:
-    - le-papetier-chinois
-    - le-potier-d-alexandrie
     - charlemagne
   personnages_libres: []
 relations:
