@@ -67,9 +67,6 @@ classement:
   tonalites:
     - optimiste
 entites:
-  personnages:
-    - le-papetier-chinois
-    - le-potier-d-alexandrie
   personnages_libres:
     - Hadrien
     - l'apprenti d'Arles
