@@ -18,15 +18,13 @@ publication:
   niveau_editorial: atelier
   mise_en_avant: false
 revision:
-  categorie: developpement
+  categorie: format
   problemes:
-  - "Le texte fait 4 739 mots, contre 8 862 de médiane dans le corpus : il est plus court que 97 % des scénarios développés, chacun de ses sept chapitres tenant en quelques paragraphes."
   - "Le resume reprend mot pour mot le premier paragraphe de premisse_complete, au lieu de décrire le scénario réellement écrit."
   - "Le classement se limite à la classe et à la période ; plausibilité, échelle, dominantes et tonalités manquent."
   - "La fiche n'a ni lieux_divergence ni entites, alors que le récit nomme Nouméa et fait négocier des acteurs identifiables."
   - "Le scénario n'a ni jaquette ni prompt de jaquette."
   priorites:
-  - "Déployer les chapitres existants, en particulier la négociation à quatre et la sortie de guerre, qui portent la prémisse et sont les plus resserrés."
   - "Réécrire le resume d'après le texte, puis renseigner le classement complet, le lieu de divergence et les personnages décisifs."
   - "Produire la jaquette et son prompt."
 classement:
