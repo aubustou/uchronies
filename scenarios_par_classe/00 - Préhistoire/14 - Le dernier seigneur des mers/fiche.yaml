@@ -37,8 +37,8 @@ notes_conception: |-
 
   L’image forte serait celle d’un plésiosaure échoué sur une criée bretonne, entre deux chalutiers : les marins discutent de l’indemnisation du filet déchiré, tandis qu’un vétérinaire essaie encore de le sauver.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -57,3 +57,25 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - ccamlr
+    - france
+    - ifremer
+    - marine-nationale
+    - museum-national-dhistoire-naturelle
+    - norvege
+    - union-europeenne
+  lieux:
+    - atlantique
+    - brest
+    - bretagne
+    - chicxulub
+    - cornouaille
+    - ile-seymour
+    - iles-kerguelen
+    - le-guilvinec
+    - pacifique
+    - patagonie
+    - peninsule-antarctique
+    - tasmanie
