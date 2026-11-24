@@ -79,4 +79,5 @@ entites:
   - centre-national-d-etudes-des-telecommunications
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - le-minitel-refuse-de-mourir

@@ -1,0 +1,6 @@
+- Assemblée nationale, [question écrite n° 119752 et réponse du gouvernement](https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE119752). La réponse fixe la fermeture technique de Télétel au 30 juin 2012 et décrit l’accompagnement des éditeurs par France Télécom.
+- UFR d’informatique de l’université Paris Diderot, [notice du Minitel](https://www.informatique.univ-paris-diderot.fr/ufr/musee/collection/minitel). Le musée décrit le terminal et son rôle dans le service de vidéotex Télétel.
+- Parlement européen et Conseil de l’Union européenne, [règlement (UE) n° 910/2014, dit eIDAS](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX%3A02014R0910-20240520). Le dispositif européen fournit un repère réel pour la reconnaissance des moyens d’identification électronique et les services de confiance.
+- Inist-CNRS, Loterre, [notice géographique de Rennes](https://loterre.istex.fr/D63/en/page/-FQD5L3MX-8?anylang=on&clang=en). Les coordonnées sont celles de la ville. Le récit situe l’exercice dans un local technique dont il ne précise pas l’adresse.
+
+L’exercice rennais, le contrat de maintien, Minitel 2, ses lois et les incidents de 2029 appartiennent à l’uchronie. L’hôpital des Ajoncs et les personnages nommés sont fictifs.

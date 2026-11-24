@@ -2,22 +2,28 @@ schema_version: 2
 numero: '1206'
 slug: le-minitel-refuse-de-mourir
 titre: Le Minitel refuse de mourir
-resume: Lors de l’arrêt officiel du Minitel en 2012, plusieurs administrations découvrent que le système reste plus robuste que l’internet moderne pour certaines opérations sensibles.
-date_divergence: 2012-06
-precision_date: mois
+resume: >-
+  Le 30 juin 2012, un exercice de continuité à Rennes convainc l’État
+  de maintenir un accès réservé à Télétel. De ce sursis naît Minitel 2,
+  un réseau public qui protège les démarches essentielles lorsque les
+  portails ordinaires deviennent indisponibles.
+date_divergence: '2012-06-30'
+precision_date: jour
+lieux_divergence:
+  - nom: Rennes, France
+    latitude: 48.11198
+    longitude: -1.67429
+    commune: Rennes
+    pays: France
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Lors de l’arrêt officiel du Minitel en 2012, plusieurs administrations découvrent que le système reste plus robuste que l’internet moderne pour certaines opérations sensibles.
+premisse_complete: |-
+  Le jour de la fermeture de Télétel, un exercice rennais montre que la mairie, la trésorerie et l’hôpital des Ajoncs peuvent encore échanger des accusés de réception par le circuit vidéotex réservé quand leurs accès Web sont retirés. Le cabinet du Premier ministre finance trois mois de maintien du noyau d’accès. Les anciens services commerciaux ferment à la date prévue.
 
+  L’État fait de ce sursis un réseau de secours à faible débit, avec une identité numérique facultative, une messagerie chiffrée et un portefeuille en euros dont les soldes restent chez les établissements agréés. Les guichets, les terminaux de prêt et les exercices de bascule permettent aux administrations, aux hôpitaux et aux banques de garder ouvertes certaines démarches. Le coût des permanences, les inégalités d’accès et la réutilisation des traces de connexion mettent la garantie à l’épreuve.
 
-  Au lieu de le débrancher, l’État transforme son architecture en réseau public sécurisé : **Minitel 2**. Les Français disposent d’une identité numérique nationale, d’une messagerie chiffrée, d’un portefeuille électronique et d’un accès garanti aux services publics, même sans ordinateur récent.
-
-
-  Le Minitel 2 devient le refuge des banques, des hôpitaux et des mairies après plusieurs cyberattaques. La France possède alors deux internets parallèles : le Web international, rapide et commercial, et le réseau national, lent, austère, mais presque impossible à couper.
-
-
-  Les adolescents le surnomment « le réseau des vieux ». Puis une panne mondiale de Google et d’Amazon laisse le pays fonctionner normalement.'
+  Le 18 octobre 2029, des incidents simultanés chez Google et Amazon perturbent le courrier, les connexions et le commerce en ligne. À Rennes, Lucette Le Guen continue de délivrer des reçus à la mairie et les urgences peuvent encore partager l’état des lits. La panne laisse des pertes commerciales et ouvre un débat sur les moyens et les pouvoirs à accorder au réseau public.
 publication:
   format: scenario
   statut: publie
@@ -26,10 +32,40 @@ publication:
 classement:
   classe: XII
   periode: La France des années 2010
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - infrastructurelle
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Que faut-il financer les jours ordinaires pour que chacun puisse
+    faire valoir ses droits un jour de panne ?
+  singularite: >-
+    La survie de Télétel se mesure au reçu jaune qui permet à un père
+    de prouver le dépôt de sa demande d’aide à la cantine.
+  conflit_structurant: >-
+    Garantir les démarches exige de financer des postes, des permanences et
+    des solutions de repli. À mesure que le réseau devient indispensable,
+    l’État est tenté d’étendre les usages de l’identité et des traces qu’il recueille.
+  motifs:
+    - gardiens-de-continuite
+    - idee-devenue-institution
+    - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - le-minitel-absorbe-linternet-francais
 entites:
+  personnages:
+    - lucette-le-guen
+    - alain-kerbrat
+    - nora-le-bihan
+    - gaelle-pichon
+    - mael-du-minitel
   organisations:
     - amazon
     - anssi
