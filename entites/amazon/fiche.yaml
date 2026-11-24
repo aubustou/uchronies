@@ -1,0 +1,9 @@
+schema_version: 1
+slug: amazon
+nom: Amazon
+type: entreprise
+alias:
+  - Amazon.com
+qualite: Groupe américain de commerce en ligne et de services infonuagiques
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Amazon

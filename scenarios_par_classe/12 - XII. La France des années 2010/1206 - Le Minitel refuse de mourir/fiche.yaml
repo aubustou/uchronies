@@ -19,8 +19,8 @@ premisse_complete: 'Lors de l’arrêt officiel du Minitel en 2012, plusieurs ad
 
   Les adolescents le surnomment « le réseau des vieux ». Puis une panne mondiale de Google et d’Amazon laisse le pays fonctionner normalement.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -29,3 +29,22 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - amazon
+    - anssi
+    - assemblee-nationale
+    - banque-de-france
+    - cnil
+    - conseil-detat
+    - france
+    - france-telecom
+    - google
+    - tresor-francais
+    - union-europeenne
+  organisations_libres:
+    - Mairie de Rennes
+    - Hôpital des Ajoncs
+  lieux:
+    - guyane
+    - rennes
