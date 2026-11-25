@@ -1,0 +1,6 @@
+schema_version: 1
+slug: saone
+nom: Saône
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sa%C3%B4ne

@@ -8,6 +8,41 @@ entites:
   personnages:
   - gondebaud
   - clovis-ier
+  organisations:
+  - burgondes
+  - empire-romain-dorient
+  - france
+  - francs
+  - lombards
+  - royaume-burgonde
+  - royaume-ostrogoth
+  lieux:
+  - alpes
+  - arles
+  - autun
+  - gaule
+  - geneve
+  - italie
+  - loire
+  - lyon
+  - marseille
+  - mediterranee
+  - narbonne
+  - orleans
+  - paris
+  - provence
+  - pyrenees
+  - ravenne
+  - rhone
+  - saone
+  - seine
+  - suse-italie
+  - turin
+  - val-de-suse
+  - vallee-daoste
+  - vezeronce
+  lieux_libres:
+  - Porte d’Arroux
 precision_date: annee
 source_idee:
   type: originale
@@ -20,8 +55,8 @@ premisse_complete: 'Les Burgondes remportent leurs guerres contre les Francs et 
 
   La France pourrait se construire autour du Rhône plutôt qu’autour de la Seine.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: suse-italie
+nom: Suse (Italie)
+type: lieu
+alias:
+  - Suse
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Suse_(Italie)
