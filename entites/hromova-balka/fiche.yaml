@@ -1,0 +1,9 @@
+schema_version: 1
+slug: hromova-balka
+nom: Hromova Balka
+type: lieu
+alias:
+- Громова Балка
+qualite: Village ukrainien de l’oblast de Donetsk
+liens:
+  wikidata: Q4150233

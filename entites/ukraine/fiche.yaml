@@ -1,0 +1,7 @@
+schema_version: 1
+slug: ukraine
+nom: Ukraine
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ukraine
+  wikidata: Q212

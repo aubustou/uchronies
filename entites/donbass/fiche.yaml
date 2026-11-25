@@ -1,0 +1,8 @@
+schema_version: 1
+slug: donbass
+nom: Donbass
+type: lieu
+alias:
+- Donbas
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Donbass

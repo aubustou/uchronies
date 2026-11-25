@@ -1,0 +1,7 @@
+schema_version: 1
+slug: federation-de-russie
+nom: Fédération de Russie
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Russie
+  wikidata: Q159
