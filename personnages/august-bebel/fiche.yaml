@@ -1,0 +1,10 @@
+schema_version: 1
+slug: august-bebel
+nom: August Bebel
+fictif: false
+nom_de_tri: Bebel, August
+qualite: Dirigeant social-démocrate allemand
+naissance: '1840-02-22'
+mort: '1913-08-13'
+liens:
+  wikidata: Q57471

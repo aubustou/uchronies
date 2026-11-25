@@ -1,0 +1,10 @@
+schema_version: 1
+slug: leo-von-caprivi
+nom: Leo von Caprivi
+fictif: false
+nom_de_tri: Caprivi, Leo von
+qualite: Chancelier impérial allemand de 1890 à 1894
+naissance: '1831-02-24'
+mort: '1899-02-06'
+liens:
+  wikidata: Q76967
