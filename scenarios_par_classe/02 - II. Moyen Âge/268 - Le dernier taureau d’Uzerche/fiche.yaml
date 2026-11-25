@@ -37,8 +37,8 @@ notes_conception: |-
   L’intérêt est précisément de faire échouer une légende fondatrice sans
   bouleverser nécessairement la grande Histoire.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: II
@@ -54,3 +54,18 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - abbaye-saint-pierre-duzerche
+    - al-andalus
+    - duche-daquitaine
+    - france
+  organisations_libres:
+    - Municipalité d’Uzerche
+    - Détachement assiégeant Uzerche
+    - Comité de la fête du taureau
+  lieux:
+    - uzerche
+    - vezere
+    - limousin
+    - poitiers
