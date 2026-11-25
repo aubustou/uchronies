@@ -3,28 +3,35 @@ numero: '268'
 slug: le-dernier-taureau-duzerche
 titre: Le dernier taureau d’Uzerche
 resume: >-
-  En 732, les assiégeants sarrasins d’Uzerche comprennent que le dernier taureau
-  nourri de grain est une ruse. La ville capitule, et une légende fondatrice du
-  Limousin devient le récit d’une supercherie manquée.
-date_divergence: '0732'
-precision_date: annee
+  Le 23 septembre 732, le boucher du camp assiégeant déjoue la ruse du dernier
+  taureau d’Uzerche. Le bourg doit se rendre et transmet, au fil des siècles,
+  une mémoire disputée de la faim et du partage.
+date_divergence: '0732-09-23'
+precision_date: jour
 lieux_divergence:
-  - nom: Uzerche, France
+  - nom: Éperon d’Uzerche, France
     latitude: 45.4245
-    longitude: 1.5644
+    longitude: 1.5637
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: |-
-  Au VIIIe siècle, selon la légende du siège sarrasin d’Uzerche, en Limousin,
-  les habitants, affamés après sept années de résistance, nourrissent leur
-  dernier taureau avec leurs ultimes réserves de grain et l’envoient aux
-  assiégeants pour leur faire croire que la ville possède encore des vivres en
-  abondance.
+premisse_complete: >-
+  À Uzerche, la légende veut que les habitants mettent fin à sept ans de
+  siège en faisant avaler leurs dernières réserves de grain à un taureau
+  lâché vers le camp ennemi. Dans cette branche, le 23 septembre 732, le
+  boucher Salim comprend en examinant la panse de la bête que le grain
+  vient d’être donné à un animal affamé. Le chef du détachement renonce à
+  lever le siège. Les habitants négocient la reddition et le détachement
+  repart après avoir exigé une contribution, sans laisser de garnison.
 
-  Mais, contrairement à la légende traditionnelle, les Sarrasins comprennent la
-  supercherie en découvrant le grain dans l’estomac de l’animal. Ils poursuivent
-  le siège et obtiennent la reddition d’Uzerche.
+
+  La campagne d’Aquitaine garde son cours. À Uzerche, la reprise des terres
+  et l’approvisionnement redistribuent les dettes entre les maisons du haut
+  et celles des campagnes. Un don de six pains, un boisseau de marché et un
+  écu à la mesure vide donnent des formes successives au souvenir de la
+  reddition. En 2026, une plaque et les voix recueillies par des élèves
+  prolongent la dispute sur ce que la ville doit raconter et à qui elle doit
+  d’avoir tenu.
 notes_conception: |-
   Conserver intégralement le cadre légendaire, sans chercher à démontrer
   l’historicité du siège ni à modifier les campagnes musulmanes en Aquitaine.
@@ -43,25 +50,56 @@ publication:
 classement:
   classe: II
   periode: Moyen Âge
-  plausibilite: fantastique
+  plausibilite: speculative
   echelle: locale
   dominantes:
     - sociale
     - culturelle
+    - economique
   tonalites:
     - ambigue
-    - pessimiste
+editorial:
+  question_centrale: >-
+    Que se doit une communauté quand sa légende fondatrice transmet
+    le souvenir d’une reddition et de la faim qui l’a imposée ?
+  singularite: >-
+    Du bol de Ragnilde au boisseau de la plaque de 2026, les récipients
+    gardent la trace de ce que les habitants ont donné, prêté ou dû réclamer.
+  conflit_structurant: >-
+    Les familles, l’abbaye, les marchands et la commune se disputent
+    la manière de raconter la reddition et la charge très concrète du secours.
+  motifs:
+    - idee-devenue-institution
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - l-atlantide-est-a-gueret
 entites:
+  personnages:
+    - ragnilde-duzerche
+    - aigulf-duzerche
+    - salim-du-siege-duzerche
+    - chef-du-detachement-duzerche
+    - leonce-duzerche
+    - geraud-duzerche
+    - ademar-duzerche
+    - bernard-de-saint-pierre-duzerche
+    - pons-del-pueg
+    - antoine-besse-duzerche
+    - marguerite-chastanet
+    - jean-baptiste-borie
+    - joseph-combet
+    - leontine-vialle
+    - marcel-bouyssou
+    - josette-lachenaud
+    - maelys-pouget
   organisations:
     - abbaye-saint-pierre-duzerche
     - al-andalus
     - duche-daquitaine
     - france
+    - municipalite-duzerche
   organisations_libres:
-    - Municipalité d’Uzerche
     - Détachement assiégeant Uzerche
     - Comité de la fête du taureau
   lieux:

@@ -1,0 +1,10 @@
+## Le siège dans la tradition locale
+
+- La fiche de site de la DREAL décrit l’éperon dans le méandre de la Vézère et rapporte une version de la légende qui situe le siège au VIIe siècle. Après sept ans, le taureau convainc les assiégeants de partir. [Vieille ville d’Uzerche](https://www.nouvelle-aquitaine.developpement-durable.gouv.fr/IMG/pdf/UZERCHE_sites_.pdf)
+- La date du 23 septembre 732 appartient à la fiction, comme le diagnostic de Salim, la reddition et ses conditions. Le point cartographique repère l’éperon par l’emplacement de l’actuelle abbatiale. Le lieu précis où la bête aurait été conduite reste inconnu. [Église Saint-Pierre d’Uzerche, carte et coordonnées](https://www.cirkwi.com/fr/point-interet/1217034-eglise-saint-pierre-d-uzerche)
+
+## Repères historiques
+
+- James T. Palmer étudie les récits médiévaux de la campagne d’Aquitaine, notamment la défaite d’Eudes et la victoire de Charles Martel traditionnellement associée à Poitiers. Ce cadre régional sert de repère au récit. [The Making of a World Historical Moment: The Battle of Tours (732/3) in the Nineteenth Century](https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/20274/Palmer_2018_Postmed_WHMBattleofTours_AAM.pdf?sequence=1)
+- Le fonds de l’abbaye d’Uzerche, coté 9 H, situe une restauration de la vie monastique vers 930. Le don de 1068 et l’obligation annuelle des six pains sont propres au scénario. [Archives départementales de la Corrèze, fonds du clergé régulier](https://www.archives.correze.fr/wp-content/uploads/FRAD019_H.pdf)
+- L’histoire locale de Joseph Combet commence à paraître en 1853. La Bibliothèque nationale de France décrit la quatrième livraison, datée de 1857. Les témoignages que Combet réunit dans le récit relèvent de la fiction, tout comme l’écu à la mesure vide, les enregistrements scolaires et la plaque de 2026. [Notice bibliographique de la BnF](https://catalogue.bnf.fr/ark:/12148/cb36398737s), [description de l’édition originale en livraisons](https://www.marambat-malafosse.com/lot/100633/10849248-combet-joseph-histoire-de-la-ville-et-du-canton-d-uzerche)

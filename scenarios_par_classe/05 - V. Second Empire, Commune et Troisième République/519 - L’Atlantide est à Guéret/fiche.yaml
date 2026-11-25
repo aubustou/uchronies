@@ -60,7 +60,8 @@ editorial:
   motifs: []
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - le-dernier-taureau-duzerche
 entites:
   personnages:
   - etienne-besse
