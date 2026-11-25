@@ -1,0 +1,8 @@
+schema_version: 1
+slug: vallee-daoste
+nom: Vallée d’Aoste
+type: lieu
+alias:
+  - Val d’Aoste
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Vall%C3%A9e_d%27Aoste
