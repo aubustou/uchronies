@@ -1,0 +1,6 @@
+schema_version: 1
+slug: wallis
+nom: Wallis
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Wallis_%28%C3%AEle%29

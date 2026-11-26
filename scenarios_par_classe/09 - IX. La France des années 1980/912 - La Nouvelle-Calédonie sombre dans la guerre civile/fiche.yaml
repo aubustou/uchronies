@@ -8,6 +8,48 @@ entites:
   personnages:
   - jean-marie-tjibaou
   - jacques-lafleur
+  organisations:
+  - france
+  - armee-francaise
+  - gendarmerie-nationale
+  - tresor-francais
+  - assemblee-nationale
+  - organisation-des-nations-unies
+  - condominium-franco-britannique-des-nouvelles-hebrides
+  - australie
+  - nouvelle-zelande
+  - vanuatu
+  - iles-salomon
+  - flnks
+  - rpcr
+  - societe-le-nickel
+  - forum-du-pacifique-sud
+  - kanaky-nouvelle-caledonie-etat-associe
+  - haut-commissariat-de-nouvelle-caledonie
+  organisations_libres:
+  - Gouvernement provisoire de Kanaky
+  - Commission de suivi de la trêve
+  - Caisse territoriale de reconstruction
+  - Chambre foncière de transition
+  - Commission des disparus
+  lieux:
+  - paris
+  - pacifique
+  - algerie
+  - nouvelle-caledonie
+  - noumea
+  - canala
+  - hienghene
+  - thio
+  - doniambo
+  - iles-loyaute
+  - ouvea
+  - port-vila
+  - canberra
+  - wellington
+  - wallis
+  - polynesie-francaise
+  - nainville-les-roches
 precision_date: annee
 lieux_divergence:
 - nom: Nouméa, Nouvelle-Calédonie
@@ -24,8 +66,8 @@ premisse_complete: 'Les accords politiques échouent, les affrontements entre in
 
   La France doit choisir entre abandon, partition territoriale et intégration forcée. La crise devient son équivalent tardif de la guerre d’Algérie et transforme toute sa politique ultramarine.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
