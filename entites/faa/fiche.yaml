@@ -1,0 +1,6 @@
+schema_version: 1
+slug: faa
+nom: Federal Aviation Administration
+type: institution
+alias:
+  - FAA
