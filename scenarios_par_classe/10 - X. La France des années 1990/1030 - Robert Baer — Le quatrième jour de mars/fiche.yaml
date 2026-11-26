@@ -39,8 +39,8 @@ notes_conception: |-
   américaine huit ans avant 2003 transforme l’Irak ou prépare un désastre d’une
   autre nature.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -54,6 +54,50 @@ classement:
   tonalites:
     - ambigue
     - tragique
+entites:
+  organisations:
+  - cia
+  - maison-blanche
+  - gouvernement-des-etats-unis
+  - pentagone
+  - congres-des-etats-unis
+  - congres-national-irakien
+  - parti-democratique-du-kurdistan
+  - union-patriotique-du-kurdistan
+  - parti-des-travailleurs-du-kurdistan
+  - conseil-supreme-de-la-revolution-islamique-en-irak
+  - organisation-des-nations-unies
+  - conseil-de-securite-des-nations-unies
+  - commission-speciale-des-nations-unies
+  - france
+  - quai-dorsay
+  - elf-aquitaine
+  - gouvernement-britannique
+  - royaume-uni
+  - etats-unis
+  - irak
+  - iran
+  - turquie
+  - koweit
+  - arabie-saoudite
+  - jordanie
+  - al-qaida
+  lieux:
+  - washington
+  - kurdistan-irakien
+  - erbil
+  - souleimaniye
+  - bagdad
+  - mossoul
+  - kirkouk
+  - ankara
+  - teheran
+  - riyad
+  - golfe-persique
+  - paris
+  - londres
+  lieux_libres:
+  - Poste-frontière d’Habur
 relations:
   variantes: []
   scenarios_apparentes: []
