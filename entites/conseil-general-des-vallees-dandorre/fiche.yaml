@@ -1,0 +1,9 @@
+schema_version: 1
+slug: conseil-general-des-vallees-dandorre
+nom: "Conseil général des Vallées d'Andorre"
+type: institution
+qualite: "Assemblée élue des paroisses andorranes"
+alias:
+  - "Conseil général d'Andorre"
+liens:
+  wikipedia: "https://fr.wikipedia.org/wiki/Conseil_général_(Andorre)"

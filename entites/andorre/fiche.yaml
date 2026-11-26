@@ -1,0 +1,9 @@
+schema_version: 1
+slug: andorre
+nom: "Andorre"
+type: etat
+qualite: "Coprincipauté pyrénéenne"
+alias:
+  - "Vallées d'Andorre"
+liens:
+  wikipedia: "https://fr.wikipedia.org/wiki/Andorre"
