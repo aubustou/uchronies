@@ -86,7 +86,8 @@ classement:
   - tragique
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - le-heros-mort
 editorial:
   question_centrale: Comment juger un propagandiste sans lui offrir une tribune, puis le laisser vivre
     sans confisquer la justice des victimes ?
