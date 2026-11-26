@@ -3,15 +3,15 @@ numero: "11-29"
 slug: john-oneill-un-jour-de-plus
 titre: John O'Neill — Un jour de plus
 resume: >-
-  Le 22 août 2001, John O’Neill reporte son départ du FBI. Lorsque de nouveaux
-  renseignements signalent deux membres d’Al-Qaïda présents aux États-Unis, il
-  peut engager directement son service dans leur recherche.
+  Resté quelques jours de plus au FBI le 22 août 2001, John O’Neill accélère
+  la recherche de Khalid al-Mihdhar et Nawaf al-Hazmi. Les indices dispersés
+  deviennent une opération encadrée qui empêche les détournements prévus.
 date_divergence: "2001-08-22"
 precision_date: jour
 lieux_divergence:
-  - nom: "New York, États-Unis"
-    latitude: 40.7128
-    longitude: -74.0060
+  - nom: "Bureau du FBI, 26 Federal Plaza, New York, États-Unis"
+    latitude: 40.7154
+    longitude: -74.0031
 source_idee:
   type: originale
   auteur: moi
@@ -35,8 +35,8 @@ notes_conception: |-
   perturber le complot : retards, arrestations partielles, modification des cibles
   ou échec de l’enquête doivent rester des trajectoires crédibles.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -51,6 +51,29 @@ classement:
   tonalites:
     - ambigue
     - tragique
+entites:
+  personnages:
+    - john-oneill
+    - khalid-al-mihdhar
+    - nawaf-al-hazmi
+    - hani-hanjour
+    - mohamed-atta
+    - george-w-bush
+  organisations:
+    - fbi
+    - cia
+    - immigration-and-naturalization-service
+    - faa
+    - al-qaida
+    - talibans
+  lieux:
+    - new-york
+    - alexandria-virginie
+    - washington
 relations:
   variantes: []
   scenarios_apparentes: []
+apport_original: >-
+  Une uchronie de prévention qui suit les contraintes juridiques et
+  administratives d’une enquête, plutôt que d’attribuer à O’Neill une
+  clairvoyance ou des pouvoirs qu’il n’avait pas.
