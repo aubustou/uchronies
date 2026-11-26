@@ -1,0 +1,9 @@
+schema_version: 1
+slug: malaga
+nom: Malaga
+type: lieu
+qualite: Ville d’Andalousie où Léon Degrelle meurt en 1994 dans l’histoire réelle.
+alias:
+- Málaga
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Malaga
