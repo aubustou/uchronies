@@ -3,21 +3,32 @@ numero: "7-89"
 slug: le-heros-mort
 titre: Le héros mort
 resume: >-
-  En février 1944, Léon Degrelle est tué dans la poche de Tcherkassy. Sa mort à
-  trente-sept ans lui évite l’exil espagnol et transforme le propagandiste vivant
-  en icône photogénique et durable du néofascisme européen.
-date_divergence: '1944-02'
-precision_date: mois
+  Le 17 février 1944, Léon Degrelle est tué en tentant de sortir de la poche de Tcherkassy.
+  Son portrait devient une icône du néofascisme européen, tandis que témoins et archivistes
+  s’efforcent de restituer ce que ses légendes effacent.
+date_divergence: '1944-02-17'
+precision_date: jour
 lieux_divergence:
-  - nom: Poche de Tcherkassy, Ukraine
-    latitude: 49.0900
-    longitude: 31.2500
+  - nom: Chenderivka, secteur ouest (poche de Tcherkassy), Ukraine
+    latitude: 49.34
+    longitude: 31.02
 source_idee:
   type: originale
   auteur: moi
 entites:
   personnages:
     - leon-degrelle
+    - emile-delsaut
+    - roger-vautrin
+    - berthe-lemaire
+    - andre-lecocq
+    - juliette-cottin
+    - helene-szwarc
+    - esther-szwarc
+    - victor-matthys
+    - lucien-lippert
+  personnages_libres:
+    - Raymond Delvaux
   organisations:
     - allemagne
     - armee-rouge
@@ -48,41 +59,33 @@ entites:
     - paris
     - poche-de-tcherkassy
 premisse_complete: |-
-  En février 1944, dans la poche de Tcherkassy, Léon Degrelle est tué.
+  Peu après minuit, le 17 février 1944, un éclat d’obus tue Léon Degrelle dans les
+  vergers à l’ouest de Chenderivka. Le brancardier qui constate sa mort rejoint
+  les hommes en retraite. Émile Delsaut a vu Degrelle passer devant lui. Le
+  compte rendu abrège sa réponse et permet de dire que le chef est mort à la
+  tête de ses hommes. Le Pays réel publie un portrait pris avant la bataille.
 
-  Il n’y a pas de fuite en Espagne, pas de Malaga, pas de quarante-neuf années
-  d’interviews, pas de mémoires gonflés, pas de vieux monsieur répétant qu’il
-  avait pratiquement été le meilleur ami de Hitler.
+  Rex conserve ses cadres et ses milices, qui commettent les représailles de
+  Courcelles. La défaite allemande suit son cours. En Belgique, les pièces
+  concernant Degrelle se dispersent dans les dossiers de la justice militaire.
+  Delsaut rassemble des témoignages pour les familles. André Lecocq reprend
+  la brochure qui en est tirée et diffuse le portrait parmi les jeunes
+  militants. En France et en Italie, les éditions et les traductions
+  transforment des rumeurs en promesses de pouvoir. À Paris, Roger Vautrin
+  facture séparément les portraits et leurs légendes.
 
-  Degrelle meurt à trente-sept ans, décoré, sur le front de l’Est. Ses compagnons
-  écrivent son histoire à sa place.
-
-  Chaque absurdité devient alors presque impossible à réfuter : Hitler l’aimait
-  comme un fils ; il devait gouverner la Belgique après la victoire ; Himmler
-  voulait lui confier l’Occident ; il est mort à la tête de ses hommes.
-
-  Les photographies restent celles du jeune Degrelle : cheveux noirs, uniforme
-  impeccable, sourire de propagandiste. Jamais de vieillissement. Jamais Malaga.
-  Jamais cette étrange transformation en baron de Münchhausen du nazisme
-  européen.
-
-  Le beau Léon devient réellement beau pour toujours.
-
-  Dans les années 1960 à 1980, le néofascisme européen possède ce qui lui manque
-  dans notre histoire : un Che Guevara fasciste, jeune mort, photogénique,
-  catholique et combattant.
-
-  La divergence ne change rien au sort du IIIe Reich. Elle change profondément la
-  mémoire de l’extrême droite européenne.
-notes_conception: |-
-  Le récit doit être frontalement inquiétant : Degrelle ne devient pas admirable,
-  mais sa mort précoce retire à sa légende les démentis fournis par sa vieillesse,
-  ses contradictions et ses affabulations.
-
-  L’ironie centrale est à conserver : en survivant jusqu’en 1994, Degrelle a peut-
-  être été le principal responsable de la démolition de sa propre légende. Ne pas
-  transformer cette icône en héros ; montrer au contraire le travail de
-  propagande, de sélection des images et d’effacement des victimes qui la fabrique.
+  La documentaliste Juliette Cottin remonte la circulation du cliché à partir
+  des cahiers de Delsaut, des pièces retrouvées avec Berthe Lemaire et des
+  factures de Vautrin. En 1994, elle peut retracer l’origine des quatre
+  affirmations qui entourent l’image, sans mesurer combien de militants
+  celle-ci a recrutés. Hélène Szwarc obtient que le dossier de sa sœur Esther,
+  déportée depuis la caserne Dossin, puisse être consulté sous son propre nom.
+notes_conception: >-
+  La date du 17 février est celle de la bifurcation fictive, située pendant
+  la sortie historique de la poche. Le point cartographique repère le
+  village de Chenderivka et ses abords, avec un arrondi au centième de degré.
+  Le verger et le talus restent sans localisation précise. La fiche de
+  Léon Degrelle conserve les dates de sa biographie réelle.
 publication:
   format: scenario
   statut: publie
@@ -96,10 +99,26 @@ classement:
     - politique
     - culturelle
     - sociale
-    - militaire
+    - institutionnelle
   tonalites:
     - pessimiste
     - tragique
+editorial:
+  question_centrale: >-
+    Comment la mort d’un collaborateur permet-elle de fabriquer une icône,
+    et que peuvent les archives face à un portrait qui circule seul ?
+  singularite: >-
+    De l’épreuve du journal au bon de commande et à l’arrêt sur image,
+    chaque support détache un peu plus le portrait des faits. Le dossier
+    d’Esther Szwarc donne un autre usage à la photographie et à sa légende.
+  conflit_structurant: >-
+    Les militants et les éditeurs gagnent à faire circuler un visage aux
+    légendes interchangeables. Les témoins, la documentaliste et les
+    familles cherchent à rendre aux pièces leur provenance et aux victimes
+    leur place dans les archives.
+  motifs:
+    - homme-providentiel
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - le-proces-du-beau-leon
