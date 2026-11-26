@@ -2,12 +2,81 @@ schema_version: 2
 numero: '912'
 slug: la-nouvelle-caledonie-sombre-dans-la-guerre-civile
 titre: La Nouvelle-Calédonie sombre dans la guerre civile
-resume: Les compromis échouent et les affrontements entre indépendantistes kanaks et loyalistes deviennent généralisés. L’armée intervient massivement.
-date_divergence: '1984'
+resume: >-
+  Le 6 décembre 1984, Paris fait arrêter à Nouméa des émissaires kanak venus
+  demander des garanties sur l’enquête de Hienghène. La rupture du dialogue
+  précipite une guerre civile qui débouche sur l’indépendance de l’archipel,
+  associé à la France par traité.
+date_divergence: '1984-12-06'
+precision_date: jour
+lieux_divergence:
+  - nom: Haut-commissariat de la République, Nouméa
+    commune: Nouméa
+    latitude: -22.2679
+    longitude: 166.4430
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Au lendemain de l’embuscade de Hienghène, Paris ordonne l’arrestation de trois
+  émissaires kanak reçus au haut-commissariat de Nouméa, malgré l’assurance qu’ils
+  pourraient repartir. La médiation échoue, les violences et les déplacements
+  s’étendent et l’armée française intervient. Le Vanuatu accueille des représentants
+  du FLNKS, tandis que l’Australie et la Nouvelle-Zélande réduisent leurs liens
+  militaires avec Paris.
+
+  La trêve conclue à Port-Vila en 1990 ouvre une transition où le retour des déplacés,
+  les restitutions foncières et la recherche des disparus conditionnent la reprise
+  du dialogue. Les parcours de Raymonde Gervais et de Gabriel Poadja donnent à
+  ces procédures le poids des biens perdus et des proches dont on attend le retour.
+
+  Le référendum de 1999 ouvre la voie au transfert de souveraineté sur tout l’archipel
+  en 2001. La Kanaky–Nouvelle-Calédonie reste liée à la France par un traité
+  d’association et des garanties financières. À Paris, la guerre conduit à
+  encadrer l’emploi intérieur de l’armée et à soumettre les changements de statut
+  ultramarin à des consultations locales.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IX
+  periode: La France des années 1980
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - politique
+    - militaire
+    - sociale
+    - institutionnelle
+    - economique
+  tonalites:
+    - tragique
+    - ambigue
+editorial:
+  question_centrale: >-
+    Comment rétablir une confiance suffisante pour décider ensemble de la
+    souveraineté après une guerre de décolonisation ?
+  singularite: >-
+    Du haut-commissariat au guichet d’indemnisation, les registres de détention,
+    les titres fonciers et les preuves de résidence déterminent qui peut
+    faire reconnaître une disparition, récupérer un bien ou voter.
+  conflit_structurant: >-
+    Les camps se disputent la souveraineté d’un archipel dont les familles,
+    les emplois et les ressources rendent la partition impraticable.
+  motifs:
+    - centre-contre-peripherie
+    - ordre-et-liberte-liberte-et-ordre
+    - victoire-empoisonnee
 entites:
   personnages:
   - jean-marie-tjibaou
   - jacques-lafleur
+  - raymonde-gervais
+  - gabriel-poadja
+  - edgard-pisani
+  - michel-rocard
   organisations:
   - france
   - armee-francaise
@@ -26,8 +95,8 @@ entites:
   - forum-du-pacifique-sud
   - kanaky-nouvelle-caledonie-etat-associe
   - haut-commissariat-de-nouvelle-caledonie
+  - gouvernement-provisoire-de-kanaky
   organisations_libres:
-  - Gouvernement provisoire de Kanaky
   - Commission de suivi de la trêve
   - Caisse territoriale de reconstruction
   - Chambre foncière de transition
@@ -50,29 +119,7 @@ entites:
   - wallis
   - polynesie-francaise
   - nainville-les-roches
-precision_date: annee
-lieux_divergence:
-- nom: Nouméa, Nouvelle-Calédonie
-  latitude: -22.2758
-  longitude: 166.458
-source_idee:
-  type: originale
-  auteur: moi
-premisse_complete: 'Les accords politiques échouent, les affrontements entre indépendantistes kanaks et loyalistes deviennent généralisés, et l’armée française intervient massivement.
-
-
-  Des voisins du Pacifique soutiennent diplomatiquement ou matériellement l’indépendance. L’Australie et la Nouvelle-Zélande prennent leurs distances avec Paris.
-
-
-  La France doit choisir entre abandon, partition territoriale et intégration forcée. La crise devient son équivalent tardif de la guerre d’Algérie et transforme toute sa politique ultramarine.'
-publication:
-  format: scenario
-  statut: publie
-  niveau_editorial: atelier
-  mise_en_avant: false
-classement:
-  classe: IX
-  periode: La France des années 1980
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - la-france-federale-nait-de-la-nouvelle-caledonie
