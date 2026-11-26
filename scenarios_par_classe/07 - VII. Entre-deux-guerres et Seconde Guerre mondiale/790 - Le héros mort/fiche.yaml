@@ -18,6 +18,35 @@ source_idee:
 entites:
   personnages:
     - leon-degrelle
+  organisations:
+    - allemagne
+    - armee-rouge
+    - belgique
+    - brigade-ss-wallonie
+    - congo
+    - conseil-de-guerre-de-bruxelles
+    - eglise-catholique
+    - espagne
+    - france
+    - italie
+    - le-pays-reel
+    - pologne
+    - rex
+    - ukraine
+    - union-sovietique
+    - waffen-ss
+    - wehrmacht
+  lieux:
+    - auschwitz-birkenau
+    - bruxelles
+    - caserne-dossin
+    - chenderivka
+    - courcelles
+    - liege
+    - malaga
+    - malines
+    - paris
+    - poche-de-tcherkassy
 premisse_complete: |-
   En février 1944, dans la poche de Tcherkassy, Léon Degrelle est tué.
 
@@ -55,8 +84,8 @@ notes_conception: |-
   transformer cette icône en héros ; montrer au contraire le travail de
   propagande, de sélection des images et d’effacement des victimes qui la fabrique.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII

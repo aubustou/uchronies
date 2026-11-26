@@ -1,0 +1,10 @@
+schema_version: 1
+slug: congo
+nom: République démocratique du Congo
+type: etat
+qualite: Ancienne colonie belge devenue indépendante en 1960.
+alias:
+- Congo
+- Congo-Léopoldville
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/République_démocratique_du_Congo

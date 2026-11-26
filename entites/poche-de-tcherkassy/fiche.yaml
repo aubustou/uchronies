@@ -1,0 +1,9 @@
+schema_version: 1
+slug: poche-de-tcherkassy
+nom: Poche de Tcherkassy
+type: lieu
+qualite: Secteur de l’encerclement de Korsoun en janvier et février 1944, en Ukraine.
+alias:
+- Poche de Korsoun
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bataille_de_Tcherkassy
