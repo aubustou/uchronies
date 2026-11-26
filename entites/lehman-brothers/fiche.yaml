@@ -1,0 +1,6 @@
+schema_version: 1
+slug: lehman-brothers
+nom: Lehman Brothers
+type: entreprise
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lehman_Brothers

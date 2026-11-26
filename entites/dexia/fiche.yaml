@@ -1,0 +1,6 @@
+schema_version: 1
+slug: dexia
+nom: Dexia
+type: entreprise
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Dexia

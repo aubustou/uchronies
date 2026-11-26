@@ -1,0 +1,6 @@
+schema_version: 1
+slug: credit-agricole
+nom: Crédit agricole
+type: entreprise
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Crédit_agricole

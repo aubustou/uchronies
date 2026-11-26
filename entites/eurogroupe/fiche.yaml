@@ -1,0 +1,6 @@
+schema_version: 1
+slug: eurogroupe
+nom: Eurogroupe
+type: institution
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Eurogroupe
