@@ -1,0 +1,6 @@
+schema_version: 1
+slug: soundcloud
+nom: SoundCloud
+type: entreprise
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/SoundCloud

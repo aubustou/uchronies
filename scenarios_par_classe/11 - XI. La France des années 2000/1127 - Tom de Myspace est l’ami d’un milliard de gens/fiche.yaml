@@ -16,6 +16,37 @@ entites:
     - news-corporation
     - facebook
     - google
+    - intermix-media
+    - fox-interactive-media
+    - news-corp
+    - universite-harvard
+    - universite-de-nantes
+    - skyrock
+    - sacem
+    - youtube
+    - spotify
+    - soundcloud
+    - instagram
+    - whatsapp
+    - twitter
+    - orkut
+    - tiktok
+    - cnil
+    - gilets-jaunes
+    - armee-francaise
+    - france
+    - etats-unis
+    - bresil
+    - union-europeenne
+  lieux:
+    - los-angeles
+    - nantes
+    - paris
+    - londres
+    - bruxelles
+    - quebec
+  organisations_libres:
+    - Les Heures creuses
 source_idee:
   type: originale
   auteur: moi
@@ -55,8 +86,8 @@ notes_conception: >-
   discret tandis que son réseau devient l’une des institutions les plus
   puissantes du monde.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
