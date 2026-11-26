@@ -1,0 +1,8 @@
+schema_version: 1
+slug: cour-de-justice-de-l-union-europeenne
+nom: Cour de justice de l’Union européenne
+type: institution
+alias:
+- CJUE
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Cour_de_justice_de_l’Union_européenne

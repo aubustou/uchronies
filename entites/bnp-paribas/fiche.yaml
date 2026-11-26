@@ -1,0 +1,6 @@
+schema_version: 1
+slug: bnp-paribas
+nom: BNP Paribas
+type: entreprise
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/BNP_Paribas
