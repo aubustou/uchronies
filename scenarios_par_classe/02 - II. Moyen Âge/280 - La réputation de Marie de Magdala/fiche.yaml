@@ -1,0 +1,57 @@
+schema_version: 2
+numero: '280'
+slug: la-reputation-de-marie-de-magdala
+titre: La réputation de Marie de Magdala
+resume: >-
+  En 592, Grégoire le Grand distingue Marie de Magdala de la pécheresse anonyme
+  de Luc et rappelle qu’elle contribuait de ses biens à la subsistance du groupe
+  de Jésus. La prédication latine en fait le modèle des femmes auxquelles une
+  communauté peut confier ses ressources.
+date_divergence: '0592'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Rome, en 592, le pape Grégoire le Grand consacre une homélie à la pécheresse
+  anonyme de l’Évangile selon Luc. Dans l’histoire réelle, il l’identifie à
+  Marie de Magdala et contribue à fixer en Occident l’image de la Madeleine
+  pénitente. Dans cette version, Grégoire distingue expressément les deux femmes
+  et rappelle ce que Luc rapporte de Marie sous son nom : elle accompagnait
+  Jésus en Galilée et contribuait de ses propres biens à faire vivre le groupe.
+  Reprise par les prédicateurs latins, l’homélie fait de Marie Madeleine le
+  modèle de la femme de confiance à qui une communauté chrétienne peut remettre
+  sa subsistance.
+notes_conception: |-
+  Le prolongement le plus intéressant serait une coutume paroissiale. À la Sainte-Madeleine, la femme qui tient les comptes de l’aumône les présente devant l’assemblée. De proche en proche, on prend l’habitude de l’appeler « la Madeleine ». Quelques siècles plus tard, dans un bourg de France, le curé veut acheter une cloche avec l’argent laissé aux pauvres. La Madeleine refuse de lui remettre la clef du coffre. Tout le village découvre ce jour-là qu’il y avait deux manières d’entendre le sermon de Grégoire : cette femme est assez respectable pour garder l’argent, et sa parole compte quand il s’agit de le dépenser.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - religieuse
+  - sociale
+  - institutionnelle
+  - economique
+  tonalites:
+  - ambigue
+entites:
+  personnages:
+  - gregoire-ier
+  - marie-de-magdala
+  lieux:
+  - rome-ville
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - l-evangile-selon-sainte-marie-madeleine-devient-le-cinquieme-evangile
+  - les-maries-de-cana
+apport_original: >-
+  Remplacer la Madeleine pénitente par une figure de confiance économique : une
+  distinction exégétique devient une charge paroissiale, puis donne aux femmes
+  responsables des aumônes une autorité concrète sur l’usage des biens communs.

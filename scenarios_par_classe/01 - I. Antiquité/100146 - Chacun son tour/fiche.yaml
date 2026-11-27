@@ -1,0 +1,63 @@
+schema_version: 2
+numero: '100146'
+slug: chacun-son-tour
+titre: Chacun son tour
+resume: >-
+  Vers l’an 30, des habitants de Jérusalem et des pèlerins se relaient auprès de
+  Simon de Cyrène pour porter la croix de Jésus jusqu’au Golgotha. Leur geste
+  ambigu devient une coutume où chaque porteur décide lui-même quand demander la
+  relève.
+date_divergence: '0030'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 30, à Jérusalem, des soldats romains conduisent Jésus de Nazareth au
+  Golgotha pour le crucifier. Dans l’Évangile selon Luc, ils réquisitionnent
+  Simon de Cyrène pour porter la croix derrière Jésus, tandis qu’une foule les
+  suit. Dans cette version, lorsque Simon ralentit dans la montée, une femme sort
+  du rang et prend le bois avec lui. Puis un homme lui offre son épaule. Comme le
+  cortège avance mieux, les soldats laissent faire. Jusqu’au lieu du supplice,
+  des gens de Jérusalem et des pèlerins venus pour la Pâque se relaient auprès de
+  Jésus et de Simon. La crucifixion a lieu devant une foule dont une partie a
+  porté la croix.
+notes_conception: |-
+  Je garderais à Simon sa place singulière. Il est le seul à qui personne n’a demandé son avis. Quand la première femme le rejoint, il croit qu’elle veut le remplacer et commence à se dégager. Elle lui dit simplement d’attendre qu’elle ait trouvé comment mettre son épaule. Pendant quelques pas, ils portent ensemble. C’est ce geste-là que les suivants peuvent imiter.
+
+  Au Golgotha, le dernier porteur doit remettre le bois aux soldats. Il reconnaît alors, parmi eux, celui qui lui en a tenu l’extrémité le temps qu’il ajuste sa prise. Tous deux se sont entraidés l’espace d’un instant pour conduire un condamné jusqu’au lieu de son exécution. Des années plus tard, si ses enfants lui demandent ce qu’il a fait ce jour-là, cet homme peut leur répondre, avec la même sincérité, qu’il a soulagé Jésus et qu’il voudrait encore n’avoir jamais eu à lâcher cette croix.
+
+  J’en tirerais une coutume toute simple pour le Vendredi saint. Dans chaque village, les habitants portent la croix à tour de rôle. **C’est celui qui porte qui demande la relève.** Les années où le menuisier la prend, il la garde jusqu’en haut de la côte. L’année où sa fille la reprend après sa mort, elle s’arrête au bout de dix pas. Toute la procession s’arrête avec elle, le temps qu’une épaule se glisse sous le bois.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - sociale
+  - culturelle
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - tragique
+  - optimiste
+entites:
+  personnages:
+  - jesus
+  personnages_libres:
+  - Simon de Cyrène
+  lieux:
+  - jerusalem
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Transformer le port de la croix en geste collectif sans en effacer la
+  contrainte : aider Jésus revient aussi à conduire son exécution, et la coutume
+  qui en naît rend au porteur le droit de nommer lui-même le moment où il ne peut
+  plus continuer seul.
