@@ -1,0 +1,72 @@
+schema_version: 2
+numero: "7-49"
+slug: saint-nazaire-se-souleve-apres-lexplosion-du-campbeltown
+titre: Saint-Nazaire se soulève après l’explosion du Campbeltown
+resume: >-
+  Le 28 mars 1942, après l’explosion du Campbeltown, des dockers occupent une partie du port de Saint-Nazaire pendant trois jours. Leur défaite entraîne une politique de remplacement forcé des ouvriers suspects par des captifs étrangers, dont la ville peine ensuite à reconnaître les noms et les droits.
+date_divergence: '1942-03-28'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Après l’explosion du Campbeltown, le 28 mars 1942, Joseph Le Guen engage un plan clandestin de prise des accès portuaires. Des dockers et des ouvriers s’emparent de grues, de magasins et de petits ouvrages bétonnés. Sans maîtriser la base sous-marine ni les routes extérieures, le comité des bassins organise ravitaillement, soins et défense de plusieurs îlots jusqu’au 31 mars. Aucun secours allié ne lui a été promis.
+
+
+  La reprise allemande entraîne fusillades, expulsions et retrait des ouvriers jugés suspects. L’occupant étend aux ports atlantiques une politique de séparation des travailleurs et réaffecte sous contrainte des civils étrangers et des prisonniers de guerre. Le remplacement reste partiel : la pénurie de spécialistes, les rivalités administratives et les résistances limitent son efficacité. Cette branche aggrave un système de travail forcé déjà existant sans modifier le cours général de la guerre ni avancer la libération de la poche nazairienne.
+
+
+  Léontine et Suzanne Le Guen, Pierre Renaudineau et Yvonne Gicquel aident les captifs, puis recherchent les disparus. Jan Włodarczyk retrouve une partie de sa famille ; Mykola Hrytsenko reste sans destination connue. Jusqu’au 31 mars 1962, archives lacunaires, pensions inégales et commémorations disputées confrontent l’héroïsme des trois journées à la reconnaissance des hommes amenés pour remplacer les insurgés.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - sociale
+  - militaire
+  - economique
+  - politique
+  tonalites:
+  - tragique
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Forme-écluse Joubert et accès aux bassins, Saint-Nazaire
+  latitude: 47.2775
+  longitude: -2.1975
+editorial:
+  question_centrale: >-
+    Que doit une ville insurgée aux captifs que l’occupant lui impose pour remplacer ses travailleurs ?
+  singularite: >-
+    Trois jours de pouvoir ouvrier ouvrent vingt ans d’enquête sur les effets du remplacement forcé : laissez-passer, savoir-faire retenus, lettres traduites et registres mutilés.
+  conflit_structurant: >-
+    La maîtrise solidaire du port affronte une politique de sécurité qui sépare les hommes de leurs outils ; après la guerre, la célébration des insurgés menace d’effacer les captifs étrangers.
+  motifs:
+  - victoire-empoisonnee
+  - ordre-et-liberte-liberte-et-ordre
+entites:
+  personnages:
+  - joseph-le-guen
+  - leontine-le-guen
+  - pierre-renaudineau
+  - armand-mahe
+  - yvonne-gicquel
+  - suzanne-le-guen
+  - jan-wlodarczyk
+  - mykola-hrytsenko
+  personnages_libres: []
+  organisations:
+  - comite-des-bassins-de-saint-nazaire
+  - kriegsmarine
+  - organisation-todt
+  - commission-municipale-de-memoire
+notes_conception: >-
+  Le point de divergence retenu est la décision d’occuper et de tenir après l’explosion du 28 mars 1942, explicitement située au chapitre I. Le plan clandestin antérieur est une condition fictive sans date certaine. Le point cartographique représente la forme Joubert et les accès voisins, non une barricade dont le récit ne donne pas l’adresse. Les âges des personnages ne permettent pas de déduire avec certitude leur année de naissance. Mykola reste disparu : aucune date de mort ne lui est attribuée. Les sources documentent le contexte réel, jamais le soulèvement ni ses bilans inventés.

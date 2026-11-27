@@ -1,0 +1,70 @@
+schema_version: 2
+numero: "5-75"
+slug: le-siecle-de-l-abondance
+titre: Le siècle de l’abondance
+resume: >-
+  En 1895, BASF industrialise à Ludwigshafen un procédé économique de fixation de l’azote atmosphérique. Une révolution agricole avancée d’une génération accroît les rendements mondiaux, transforme les échanges alimentaires et déplace sans les abolir les conflits sur la faim, la pauvreté et la population.
+date_divergence: "1895"
+precision_date: annee
+lieux_divergence:
+  - nom: Ludwigshafen, Empire allemand
+    latitude: 49.4774
+    longitude: 8.4452
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1895, à Ludwigshafen, dans l’Empire allemand, les chimistes de BASF parviennent à industrialiser un procédé économique de fixation de l’azote atmosphérique permettant la production massive d’engrais azotés. Cette percée intervient dix-huit ans avant la mise en service historique de la première usine de synthèse de l’ammoniac par le procédé Haber-Bosch, en 1913, et permet une diffusion beaucoup plus précoce des engrais industriels dans l’agriculture européenne et mondiale.
+
+  Cette révolution agricole avancée d’une génération augmente progressivement les rendements, transforme le commerce alimentaire et réduit certaines contraintes foncières. L’abondance ne se diffuse toutefois ni instantanément ni uniformément : les réseaux de transport, le crédit, les prix, les savoir-faire agronomiques, la pauvreté rurale et le pouvoir des propriétaires continuent de décider qui peut employer l’engrais et qui peut acheter la nourriture produite.
+
+  Dans les années 1950 à 1970, les sociétés industrielles possèdent déjà plusieurs décennies d’expérience de récoltes soutenues par l’azote de synthèse. Les prédictions catastrophistes fondées sur un plafond agricole rencontrent moins d’écho, tandis que l’optimisme technologique devient une tradition politique solidement installée. La croissance démographique, les inégalités d’accès, les pollutions et la dépendance à une industrie concentrée déplacent cependant le problème au lieu de le résoudre définitivement.
+notes_conception: >-
+  Explorer une révolution agricole avancée d’une génération sans transformer l’invention en abondance immédiate. L’industrialisation doit être suivie par la construction d’usines, la baisse des prix, la formation des agriculteurs, le financement des achats et l’extension des transports. Les régions pauvres ou dominées peuvent produire davantage tout en continuant à connaître la faim.
+
+  Les procédés Frank-Caro et Birkeland-Eyde constituent un point d’appui technique réel : la fixation industrielle de l’azote était possible avant Haber-Bosch, mais demeurait plus coûteuse et dépendante de conditions particulières. La divergence doit donc expliquer ce qui rend dès 1895 le procédé de BASF suffisamment économique, reproductible et extensible pour changer l’agriculture.
+
+  Examiner les conséquences géopolitiques et militaires de la disponibilité précoce de l’azote fixé, sans laisser les explosifs absorber tout le scénario. Les États, les entreprises chimiques et les puissances agricoles cherchent à contrôler les usines, les brevets, l’énergie et les marchés d’engrais autant que les récoltes elles-mêmes.
+
+  Faire des années 1950 à 1970 le test intellectuel de cette longue abondance. Les alertes démographiques peuvent paraître démenties par l’expérience, mais leurs adversaires risquent alors de sous-estimer les problèmes de distribution, les effets environnementaux, la croissance de la population et les nouvelles dépendances industrielles.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - economique
+    - sociale
+    - infrastructurelle
+  tonalites:
+    - optimiste
+    - ambigue
+editorial:
+  question_centrale: >-
+    Une abondance agricole ancienne abolit-elle la peur de manquer, ou la transforme-t-elle en dépendance envers l’industrie qui repousse les limites ?
+  singularite: >-
+    La fixation industrielle de l’azote commence assez tôt pour faire de l’abondance chimique une expérience historique ordinaire avant les grandes controverses démographiques du milieu du XXe siècle.
+  conflit_structurant: >-
+    Les engrais augmentent réellement les récoltes et discréditent les plafonds annoncés, mais leur diffusion inégale, leur concentration industrielle et leurs effets environnementaux empêchent la victoire technique de supprimer la faim et la vulnérabilité.
+  motifs:
+    - prototypes-reveles
+    - empire-des-flux
+    - la-reussite-comme-catastrophe
+entites:
+  personnages:
+    - fritz-haber
+  personnages_libres:
+    - Carl Bosch
+  organisations_libres:
+    - BASF
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - le-monde-sans-malthus
+    - fritz-haber-perd-quinze-ans

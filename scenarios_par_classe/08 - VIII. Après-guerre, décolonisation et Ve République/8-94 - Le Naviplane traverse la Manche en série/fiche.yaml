@@ -1,0 +1,49 @@
+schema_version: 2
+numero: "8-94"
+slug: le-naviplane-traverse-la-manche-en-serie
+titre: Le Naviplane traverse la Manche en série
+resume: >-
+  En 1978, après l’entrée en exploitation du Naviplane N500 sur la Manche, la SNCF confirme une série de trois appareils améliorés. La filière française des grands aéroglisseurs affronte les coûts du carburant, la maintenance et la concurrence des liaisons maritimes et du futur tunnel.
+date_divergence: '1978'
+precision_date: annee
+lieux_divergence:
+- nom: Pauillac, France
+  latitude: 45.2
+  longitude: -0.75
+- nom: Calais, France
+  latitude: 50.95
+  longitude: 1.85
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1978, après la mise en exploitation du Naviplane N500 Ingénieur Jean Bertin, grand aéroglisseur français construit à Pauillac et capable de transporter des passagers et des véhicules sur la Manche, la SNCF confirme la commande d’une nouvelle série de trois appareils améliorés. Dans l’histoire réelle, le N500 exploité commercialement rencontra des difficultés de fiabilité, de maintenance et de consommation qui entraînèrent son retrait définitif en 1983.
+notes_conception: >-
+  Examiner les coûts du carburant, la concurrence britannique, la rentabilité des liaisons maritimes et la possibilité que ce succès industriel provisoire retarde l’essor des ferries rapides ou modifie la concurrence avec le futur tunnel sous la Manche.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - economique
+  - infrastructurelle
+  - scientifique
+  tonalites:
+  - ambigue
+editorial:
+  motifs:
+  - prototypes-reveles
+entites:
+  organisations:
+  - sncf
+  - sedam
+  - seaspeed
+relations:
+  variantes: []
+  scenarios_apparentes: []

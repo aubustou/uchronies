@@ -1,0 +1,61 @@
+schema_version: 2
+numero: "2-64"
+slug: les-decombres-de-syracuse
+titre: Les décombres de Syracuse
+resume: >-
+  En 1038, l'expédition de Georges Maniakès échoue dès son débarquement près
+  de Messine, détruisant ou dispersant les contingents byzantins, varangiens,
+  normands et lombards.
+date_divergence: '1038'
+precision_date: annee
+lieux_divergence:
+  - nom: Messine, Sicile
+    latitude: 38.1938
+    longitude: 15.5540
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1038, l'expédition envoyée par l'empereur byzantin Michel IV pour
+  reconquérir la Sicile musulmane, commandée par Georges Maniakès et comprenant
+  des contingents varangien, normand et lombard, subit une défaite
+  catastrophique peu après son débarquement près de Messine. Harald Sigurdsson,
+  prince norvégien exilé servant comme officier des Varègues, survit au
+  désastre, mais une grande partie de ses hommes est tuée ou capturée. Dans
+  l'histoire réelle, l'expédition remporte plusieurs victoires avant que les
+  querelles de commandement et le rappel de Maniakès ne compromettent ses
+  conquêtes.
+notes_conception: >-
+  Étudier les conséquences d'une défaite précoce sur la puissance militaire et
+  le prestige de Byzance, sur la sécurité de l'Italie méridionale et sur la
+  situation des pouvoirs musulmans siciliens.
+
+  La destruction ou la dispersion des contingents varangien et normand peut
+  modifier la carrière de Harald, celle de Guillaume Bras-de-Fer et les
+  relations entre les Normands, les Lombards et l'administration impériale.
+
+  Examiner notamment si une défaite aussi précoce décourage les ambitions
+  normandes en Sicile ou, au contraire, les encourage à agir indépendamment
+  des Byzantins.
+
+  Harald pourrait revenir en Scandinavie sans la fortune et la réputation
+  acquises historiquement au service impérial, ou prolonger son séjour oriental
+  pour reconstituer ses ressources.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+  tonalites:
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

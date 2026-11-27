@@ -1,0 +1,95 @@
+schema_version: 2
+numero: "8-41"
+slug: le-30-septembre-est-decouvert-le-29
+titre: Le 30 septembre est découvert le 29
+resume: Le 29 septembre 1965, une réquisition suspecte révèle les enlèvements projetés à Jakarta.
+  Les généraux survivants empêchent l’ascension de Suharto ; jusqu’en 1980, l’Indonésie négocie un
+  pluralisme sous tutelle militaire et évite les massacres de masse.
+date_divergence: '1965-09-29'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Le 29 septembre 1965, le sous-officier fictif Sersan Sastro transmet une réquisition
+  de véhicules et de liens à la garnison de Jakarta. Les vérifications permettent à Ahmad Yani et
+  Sukarno de désorganiser les enlèvements avant leur exécution. La survie des généraux empêche Suharto
+  de monopoliser le rétablissement de l’ordre et limite la répression sans supprimer violences locales
+  ni détentions arbitraires. Le PKI reste légal sous surveillance, après la condamnation d’Aidit.
+  Hamengkubuwono IX succède à Sukarno en 1970, puis préside une coalition issue des élections de
+  1972, avec des sièges militaires réservés. Jusqu’au 31 décembre 1980, le compromis permet des réparations
+  partielles et une coopération technique française, mais protège les entreprises militaires, bride
+  les libertés et maintient la coercition en Papouasie. Une transition internationale fragile remplace
+  la grande invasion du Timor oriental.
+notes_conception: 'L’alerte du 29 septembre et ses conséquences sont fictives. Le bureau de liaison
+  n’est pas identifié : les coordonnées représentent Jakarta, sans attribuer une adresse réelle à
+  la scène. Les dates de décès des fiches de personnes réelles relèvent de leur biographie historique,
+  pas de cette branche alternative. Les protagonistes fictifs ne décalquent aucune figure réelle
+  identifiée.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  - militaire
+  - economique
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Jakarta, Indonésie — garnison (bureau de liaison fictif non localisé)
+  latitude: -6.1753
+  longitude: 106.8269
+editorial:
+  question_centrale: Empêcher une nuit d’assassinats suffit-il à empêcher une dictature, sans livrer
+    le pays aux pouvoirs qui l’ont sauvée ?
+  singularite: 'La survie simultanée des généraux et du communisme légal impose quinze années de
+    compromis : les registres d’arrestation, les sièges réservés et les archives deviennent les instruments
+    d’un pluralisme incomplet.'
+  conflit_structurant: Les partis ont besoin de l’armée pour garantir leur survie, tandis que l’armée
+    exige des privilèges qui empêchent leur pleine souveraineté ; les périphéries subissent les limites
+    de cet accord central.
+  motifs:
+  - ordre-et-liberte-liberte-et-ordre
+  - homme-providentiel
+  - centre-contre-peripherie
+entites:
+  personnages:
+  - sukarno
+  - suharto
+  - ahmad-yani
+  - abdul-haris-nasution
+  - dipa-nusantara-aidit
+  - hamengkubuwono-ix
+  - mohammad-hatta
+  - untung-syamsuri
+  - sersan-sastro
+  - rukmini-semarang
+  - jacques-le-goff-java
+  - sutrisno-java
+  personnages_libres:
+  - Latief
+  - Supardjo
+  - Sjam
+  - Lukman
+  - Njoto
+  - Widjojo Nitisastro
+  - Subandrio
+  - Adam Malik
+  - Ibnu Sutowo
+  - Liem Tjoan Hwat
+  organisations:
+    - parti-communiste-indonesien-pki
+    - kostrad
+    - parti-national-indonesien-pni
+    - nahdlatul-ulama
+    - assemblee-consultative-provisoire-mprs

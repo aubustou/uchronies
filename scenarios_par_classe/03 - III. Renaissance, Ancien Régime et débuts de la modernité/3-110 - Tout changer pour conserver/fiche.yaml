@@ -1,0 +1,52 @@
+schema_version: 2
+numero: "3-110"
+slug: tout-changer-pour-conserver
+titre: Tout changer pour conserver
+resume: >-
+  Volontaire, catholique et pragmatique comme Marie-Thérèse d’Autriche, Louis XVI
+  réforme fiscalité, administration et enseignement pour préserver la dynastie et
+  l’ordre monarchique.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, Louis XVI devient roi de France avec le tempérament volontaire,
+  pragmatique, profondément catholique et attaché à la continuité dynastique de
+  sa belle-mère Marie-Thérèse d’Autriche. Face aux difficultés financières et aux
+  résistances institutionnelles, il considère les réformes comme indispensables à
+  la survie de sa dynastie et renforce l’autorité royale par une modernisation
+  progressive mais déterminée de l’État, tout en préservant les fondements
+  religieux et monarchiques de son pouvoir.
+notes_conception: |-
+  Ce modèle se distingue de Joseph II : la réforme est pragmatique et attentive
+  aux traditions jugées nécessaires. Le roi maintient ses ministres, cherche une
+  contribution accrue des privilégiés, développe l’instruction et réorganise les
+  provinces sans vouloir démocratiser la monarchie.
+
+  La modernisation peut coexister avec une politique confessionnelle restrictive.
+  Jusqu’en 1780, la véritable Marie-Thérèse observe à Vienne un gendre dont les
+  réflexes ressemblent aux siens, mais dont les intérêts restent français. La
+  réforme destinée à sauver la dynastie peut souder contre elle les privilégiés.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - institutionnelle
+    - politique
+    - religieuse
+    - economique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

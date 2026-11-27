@@ -1,0 +1,37 @@
+schema_version: 2
+numero: "13-58"
+slug: aadhaar-decide-qui-existe
+titre: Aadhaar décide qui existe
+resume: L’identité biométrique indienne devient la couche de base de la société et force les tribunaux à arbitrer entre les registres et les vies réelles.
+date_divergence: '2027'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Aadhaar cesse progressivement d’être l’un des documents indiens parmi d’autres. Naissance, diplôme, propriété, santé, contrat,
+  procuration et pension se raccordent à une identité cryptographiquement vérifiable, plus décisive que les vieux registres
+  d’état civil. Cette efficacité fait surgir des millions de cas où la base informatique et la société ne racontent pas exactement
+  la même histoire : décès administratifs, filiations coutumières, identités corrigées, personnes sans preuve numérique mais avec
+  une communauté entière pour attester leur existence. L’Inde invente alors une jurisprudence du XXIe siècle sur la question
+  brutale de savoir qui existe lorsqu’une personne et sa preuve officielle divergent.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: regionale
+  dominantes:
+  - scientifique
+  - sociale
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Traiter l’identité numérique comme un conflit de preuves et de vies plutôt que comme une surveillance abstraite.

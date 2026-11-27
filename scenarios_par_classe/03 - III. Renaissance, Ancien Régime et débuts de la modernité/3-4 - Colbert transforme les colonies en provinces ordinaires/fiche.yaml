@@ -1,0 +1,55 @@
+schema_version: 2
+numero: "3-4"
+slug: colbert-transforme-les-colonies-en-provinces-ordinaires
+titre: Colbert transforme les colonies en provinces ordinaires
+resume: >-
+  En 1664, Colbert lie les subsides de peuplement à la création de provinces dotées de conseils et de représentation fiscale. La Nouvelle-France devenue fédérale survit aux guerres, mais oblige Paris à partager durablement sa souveraineté avec Montréal, les Antilles et Dakar.
+date_divergence: "1664"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Colbert impose qu’aucune colonie durable n’existe sans peuplement français massif, villes, conseils locaux et représentation fiscale. L’effort attire des familles, puis des protestants que la métropole relègue dans une tolérance coloniale précaire. La Nouvelle-France devient assez peuplée pour résister à la conquête et se transforme, avec la Louisiane, les Antilles, Saint-Domingue puis Dakar, en fédération transatlantique. Son conflit central n’est plus l’indépendance, mais le partage réel du pouvoir entre une capitale parisienne et des provinces qui ont appris à payer, combattre et légiférer.
+lieux_divergence:
+  - nom: Paris, France
+    latitude: 48.8566
+    longitude: 2.3522
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_revision: "2026-08-15"
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - sociale
+    - economique
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - epique
+editorial:
+  question_centrale: Comment une colonie peuplée et représentée transforme-t-elle l’empire en fédération sans effacer ses violences fondatrices ?
+  singularite: Une uchronie où la bascule vient d’une clause budgétaire et se déploie en trois siècles de conflits sur la représentation.
+  conflit_structurant: Les provinces nées pour rentabiliser l’expansion revendiquent un pouvoir égal à celui de la métropole qui les a créées.
+  motifs:
+    - idee-devenue-institution
+    - centre-contre-peripherie
+    - confederation-instable
+entites:
+  personnages:
+    - jean-baptiste-colbert
+    - louis-xiv
+    - jean-talon
+    - toussaint-louverture
+    - napoleon-bonaparte
+    - charles-de-gaulle
+relations:
+  variantes: []
+  scenarios_apparentes: []

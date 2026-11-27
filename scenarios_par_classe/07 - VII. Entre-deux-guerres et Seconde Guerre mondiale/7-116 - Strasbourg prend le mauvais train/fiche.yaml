@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "7-116"
+slug: strasbourg-prend-le-mauvais-train
+titre: Strasbourg prend le mauvais train
+resume: En 1939, son université est évacuée à Périgueux et non à Clermont.
+date_divergence: '1939'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1939, l’Université de Strasbourg évacuée devant la guerre est installée à Périgueux plutôt qu’à Clermont-Ferrand.
+notes_conception: >-
+  Faire survivre après 1945 une partie des facultés, laboratoires et personnels installés pendant l’exil.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

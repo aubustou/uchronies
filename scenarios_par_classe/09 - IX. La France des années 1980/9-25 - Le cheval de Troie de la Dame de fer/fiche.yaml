@@ -1,0 +1,110 @@
+schema_version: 2
+numero: "9-25"
+slug: le-cheval-de-troie-de-la-dame-de-fer
+titre: Le cheval de Troie de la Dame de fer
+resume: >-
+  Le bail des Nouveaux Territoires expire en 1987. Thatcher restitue alors tout
+  Hong Kong à Deng Xiaoping contre le maintien de ses institutions et libertés,
+  espérant faire de l’enclave libérale un agent de transformation de la Chine.
+date_divergence: '1987-06-30'
+precision_date: jour
+lieux_divergence:
+  - nom: Hong Kong
+    latitude: 22.3193
+    longitude: 114.1694
+source_idee:
+  type: originale
+  auteur: moi
+entites:
+  personnages:
+    - deng-xiaoping
+  personnages_libres:
+    - Margaret Thatcher
+premisse_complete: |-
+  En 1898, la convention par laquelle la Chine concède au Royaume-Uni les
+  Nouveaux Territoires de Hong Kong fixe la durée du bail à 89 ans au lieu de
+  99. Son expiration intervient donc le 30 juin 1987, sous le gouvernement de
+  Margaret Thatcher.
+
+  À l’issue de négociations avec Deng Xiaoping, Londres accepte de restituer à
+  la République populaire de Chine l’ensemble de Hong Kong, y compris l’île et
+  le sud de Kowloon, qui avaient pourtant été cédés à perpétuité. En
+  contrepartie, Thatcher obtient des engagements garantissant le maintien du
+  système capitaliste, des institutions judiciaires et des libertés publiques de
+  l’ancienne colonie.
+
+  Convaincue que Pékin ne pourra conserver la prospérité de Hong Kong sans
+  préserver ces particularités, elle espère transformer sa défaite territoriale
+  en victoire idéologique : introduire au sein même de la Chine communiste une
+  enclave libérale susceptible de favoriser, à terme, sa transformation
+  politique.
+notes_conception: |-
+  Une victoire chinoise à double tranchant : Deng Xiaoping récupère Hong Kong
+  dix ans avant la date historique, alors que les réformes économiques chinoises
+  sont encore fragiles. Le territoire apporte capitaux, technologies,
+  compétences et accès aux marchés internationaux. Pékin doit préserver son
+  attractivité tout en empêchant ses libertés politiques de remettre en cause
+  l’autorité du Parti communiste chinois.
+
+  Thatcher ne cherche pas à renverser directement le régime chinois. Elle
+  exploite sa dépendance économique envers Hong Kong pour obtenir des garanties
+  institutionnelles et préserver l’influence britannique après la rétrocession.
+  Son calcul peut se former progressivement au cours des négociations : pour
+  profiter pleinement de Hong Kong, Pékin doit accepter sur son territoire la
+  persistance d’institutions et de libertés incompatibles avec son système
+  continental.
+
+  L’échéance de 1987 précipite la transition institutionnelle. La Loi
+  fondamentale, adoptée en 1990 dans notre histoire, doit être préparée beaucoup
+  plus vite, éventuellement avec des arrangements provisoires. Les modalités de
+  désignation du gouvernement local, l’indépendance de la justice, la liberté de
+  la presse et les garanties internationales deviennent des enjeux majeurs.
+
+  En 1989, les mobilisations hongkongaises de solidarité avec les étudiants de
+  Pékin deviennent celles de citoyens chinois protestant contre leur propre
+  gouvernement dans un territoire doté de libertés particulières. Deng doit
+  arbitrer entre répression, tolérance et restrictions sélectives : Tian’anmen
+  peut s’en trouver modifié dans son déroulement comme dans ses conséquences.
+
+  Le double cheval de Troie fonctionne dans les deux sens. Thatcher espère que
+  Hong Kong diffuse ses pratiques libérales dans la société chinoise ; Deng veut
+  employer ses capitaux et ses savoir-faire pour renforcer le régime communiste
+  sans en modifier les fondements politiques. Les deux stratégies peuvent se
+  renforcer pendant des années avant que leurs contradictions apparaissent.
+
+  Explorer les réactions des États-Unis, du Japon, de Taïwan et des milieux
+  financiers internationaux. La rétrocession anticipée peut modifier les
+  relations sino-britanniques, accélérer certaines réformes économiques chinoises
+  et affecter la perception du principe « un pays, deux systèmes » à Taïwan.
+  Les événements d’Europe de l’Est en 1989 pèsent également sur l’interprétation
+  britannique et chinoise de l’expérience.
+
+  Ne pas confondre les libertés civiles de Hong Kong avec une démocratie
+  intégrale, que la colonie britannique ne possédait pas. Ne pas supposer que le
+  capitalisme entraîne mécaniquement la démocratisation. La stratégie de
+  Thatcher peut échouer, réussir partiellement ou contribuer involontairement à
+  consolider le régime de Deng, dont les dirigeants gardent une pleine autonomie
+  politique et des moyens considérables pour contenir la contagion idéologique.
+
+  Question directrice : en récupérant Hong Kong dès 1987, Deng Xiaoping
+  importe-t-il dans la République populaire un instrument de modernisation
+  économique, un foyer de contestation politique ou les deux à la fois ?
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IX
+  periode: La France des années 1980
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - economique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

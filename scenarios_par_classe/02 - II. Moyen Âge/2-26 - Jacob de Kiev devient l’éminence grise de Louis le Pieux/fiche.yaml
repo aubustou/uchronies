@@ -1,0 +1,244 @@
+schema_version: 2
+numero: "2-26"
+slug: jacob-de-kiev-devient-leminence-grise-de-louis-le-pieux
+titre: Jacob de Kiev devient l’éminence grise de Louis le Pieux
+resume: Protégé personnel de Louis le Pieux, Jacob de Kiev devient pour Agobard de Lyon la preuve vivante d’une cour contaminée par le judaïsme.
+date_divergence: 0825
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 825, Louis le Pieux donne à son conseiller juif Jacob de Kiev une protection si visible que l’affaire dépasse la querelle habituelle sur les privilèges des Juifs de Lyon. Jacob est un homme de son temps : mémoire démesurée, physionomie immédiatement reconnaissable, appétit pour les textes grecs et arabes, discussions sur l’astrologie, la médecine et le calcul du calendrier avec tous ceux qu’il rencontre. Agobard fait de cet énergumène la preuve que la cour carolingienne est contaminée par des influences judaïques. Louis répond qu’il le garde précisément pour cela. La dispute entre l’empereur et les évêques devient une crise politique et théologique sur les savoirs, les protections impériales et les limites de l’unité chrétienne.'
+notes_conception: |-
+  Jacob de Kiev n’est pas Jacques Bergier, né en 1912, déplacé dans le passé. C’est un personnage fictif qui en reprend la mémoire exceptionnelle, l’intelligence, la curiosité encyclopédique, le goût des savoirs étranges et la judaïté, sans en posséder les connaissances ni le destin.
+
+  Il reste entièrement un homme de l’époque carolingienne : ses questions, ses sources, son langage et ses hypothèses doivent venir des savoirs latins, grecs, arabes et juifs alors accessibles. Ne lui attribuer ni méthode scientifique moderne, ni information sur l’avenir, ni technologie ou catégories intellectuelles anachroniques.
+
+  # Notes de conception — scénario 226
+
+  ## Relation avec le scénario 225
+
+  Le scénario 226 est une bifurcation fille directe du 225 révisé.
+
+  Le 225 établit que Jacob survit à Charlemagne, demeure à la cour de Louis et devient dans sa vieillesse un antiquaire extrêmement curieux, entouré de textes, d'inscriptions, de monnaies, de dessins de ruines et de correspondants.
+
+  Cette situation n'est pas encore la divergence de 226.
+
+  La divergence de 226 est le moment où Louis décide de rendre sa protection personnelle, visible et politiquement assumée.
+
+  ## Point de divergence : 825
+
+  Utiliser une assemblée tenue à Aix en 825.
+
+  Une plainte liée aux protections impériales accordées à des Juifs, aux agents du palais ou aux activités de Jacob atteint publiquement Louis. Agobard ou des hommes proches de sa position présentent Jacob comme un exemple particulièrement scandaleux : un Juif âgé, sans charge ecclésiastique, admis auprès de l'empereur, qui questionne des clercs, reçoit des textes étrangers, discute avec des voyageurs, examine des monuments païens et compare des traditions que l'Église ne place pas sur le même plan.
+
+  Louis pourrait résoudre l'affaire discrètement en éloignant Jacob ou en réduisant son accès.
+
+  Il fait l'inverse.
+
+  Il confirme publiquement que Jacob agit avec sa permission, ordonne qu'on ne l'empêche pas de recevoir ses correspondants et assume qu'il le conserve justement parce que Jacob connaît, lit ou demande des choses que les membres ordinaires de sa cour ne connaissent pas.
+
+  C'est la divergence.
+
+  La faveur privée devient un acte politique.
+
+  ## Question centrale
+
+  Jusqu'où un empereur chrétien peut-il protéger un homme dont il juge le savoir utile lorsque cette protection semble contredire l'ordre religieux qu'il prétend lui-même défendre ?
+
+  ## Singularité
+
+  Un très vieux savant juif, déjà connu pour ses enquêtes sur les ruines romaines, devient le symbole involontaire d'une querelle beaucoup plus vaste : qui peut conseiller l'empereur, quelles autorités peuvent être écoutées, et l'utilité d'un savoir suffit-elle à légitimer celui qui le transmet ?
+
+  ## Conflit structurant
+
+  Ne pas réduire le conflit à :
+
+  « Jacob représente la science, Agobard l'obscurantisme. »
+
+  Ce serait faux et beaucoup moins intéressant.
+
+  Agobard est lui-même un lettré considérable, soucieux des textes, de la doctrine, de la discipline et de l'ordre chrétien.
+
+  Le conflit porte sur l'autorité.
+
+  Jacob estime qu'on peut écouter une source sans lui accorder raison.
+
+  Louis estime qu'un souverain peut protéger un conseiller utile sans approuver sa religion.
+
+  Agobard estime que la faveur impériale possède nécessairement une signification publique et religieuse : faire d'un Juif un interlocuteur privilégié de l'empereur chrétien n'est donc jamais une simple question technique.
+
+  Les trois positions doivent être intelligibles dans leur propre logique.
+
+  ## Jacob en 825
+
+  Jacob est très vieux. Il ne doit plus courir l'Empire.
+
+  Sa puissance vient précisément de son immobilité.
+
+  Les gens viennent à lui.
+
+  Il possède une mémoire extraordinaire et plusieurs décennies de notes. Il reconnaît une inscription recopiée trente ans auparavant, se rappelle qu'un voyageur a donné une autre version d'un récit, rapproche une monnaie d'un nom impérial ou demande à un messager de retourner vérifier une lettre mal dessinée.
+
+  Son héritage du scénario 225 doit rester constamment visible.
+
+  Il ne collectionne pas les antiquités pour leur beauté. Il veut savoir :
+
+  * où elles ont été trouvées ;
+  * avec quoi ;
+  * sous quoi ;
+  * si elles ont été déplacées ;
+  * quel texte les décrit ;
+  * quelle autre source les contredit.
+
+  Sa curiosité déborde cependant largement les ruines : médecine, calcul du calendrier, astronomie et astrologie, traditions grecques, hébraïques ou arabes, remèdes, récits de voyageurs.
+
+  Il reste crédule sur certaines questions et extrêmement prudent sur d'autres.
+
+  Il n'est pas un rationaliste moderne.
+
+  ## Louis le Pieux
+
+  Ne pas transformer Louis en apôtre de la tolérance religieuse.
+
+  Il reste un empereur chrétien convaincu de ses responsabilités religieuses.
+
+  Sa protection de Jacob est particulière et personnelle.
+
+  Il peut penser simultanément :
+
+  * que le christianisme est la vraie foi ;
+  * que l'ordre chrétien doit gouverner l'Empire ;
+  * que Jacob se trompe religieusement ;
+  * et qu'il serait stupide de se priver de ce qu'il sait.
+
+  C'est précisément cette distinction qu'Agobard refuse de considérer comme politiquement neutre.
+
+  Louis doit également apprécier chez Jacob ce que son père appréciait moins : son incapacité à transformer chaque question en promesse de grandeur. Jacob lui sert parfois parce qu'il sait répondre « je ne sais pas ».
+
+  ## Agobard
+
+  Agobard ne doit pas devenir l'antagoniste d'une seule intrigue personnelle.
+
+  Jacob lui fournit un cas exemplaire.
+
+  À ses yeux, le problème est moins qu'un Juif connaisse des choses que le fait que l'empereur chrétien lui accorde protection, accès et prestige malgré les protestations épiscopales.
+
+  Jacob devient donc dans ses textes et ses interventions une preuve visible d'un désordre plus large de la cour.
+
+  Agobard peut exagérer son influence.
+
+  C'est même souhaitable.
+
+  Jacob devient ainsi « éminence grise » autant parce que ses ennemis lui attribuent une puissance énorme que parce qu'il la possède réellement.
+
+  ## L'archéologie dans 226
+
+  Elle ne doit plus constituer le sujet central.
+
+  Elle explique pourquoi Jacob est là et pourquoi Louis le trouve irremplaçable.
+
+  Elle fournit aussi plusieurs incidents possibles :
+
+  * un évêque refuse que des hommes de Jacob examinent une inscription conservée dans une propriété ecclésiastique ;
+  * un tombeau ouvert lors de travaux produit des objets dont l'identification religieuse devient polémique ;
+  * une inscription romaine contredit une tradition locale prestigieuse ;
+  * Jacob demande qu'on ne déplace pas une pierre avant son relevé alors qu'un établissement veut la réemployer ;
+  * une série de vestiges montre que plusieurs époques ont occupé le même lieu, mettant en difficulté une histoire locale trop simple.
+
+  Mais ces affaires doivent désormais devenir des problèmes d'autorité, de juridiction ou de religion.
+
+  Le 225 invente la pratique.
+
+  Le 226 politise celui qui la pratique.
+
+  ## Développement possible
+
+  825-827 : la protection publique de Jacob transforme une querelle locale en affaire impériale. Agobard accumule les griefs contre la politique de Louis et contre les agents qui protègent les Juifs. Jacob devient l'un des noms autour desquels circulent les accusations.
+
+  827-829 : la réputation de Jacob enfle. On lui prête des pouvoirs et une influence qu'il n'a pas. Des solliciteurs cherchent à passer par lui pour atteindre Louis. Il refuse certaines requêtes, en accepte d'autres et devient malgré lui un point d'accès à la cour.
+
+  829-830 : les tensions dynastiques ont leurs causes propres. Ne jamais faire de Jacob la cause des conflits entre Louis et ses fils. En revanche, les adversaires du gouvernement peuvent ajouter sa présence à la liste des preuves que la cour est mal conseillée.
+
+  830-833 : dans les révoltes contre Louis, les papiers, correspondants et protections de Jacob deviennent politiquement dangereux. Ses adversaires cherchent moins ses « secrets scientifiques » que les noms de ceux avec qui il correspond et les faveurs qu'ils ont reçues.
+
+  833 : lors de l'effondrement momentanée de l'autorité de Louis, la protection personnelle de Jacob révèle son prix. Sans l'empereur, elle ne vaut presque plus rien.
+
+  834-835 : le retour de Louis permet de régler des comptes. Ne pas faire déposer Agobard uniquement à cause de Jacob : son engagement dans la crise dynastique suffit historiquement. Mais l'affaire Jacob peut rendre leur antagonisme personnel beaucoup plus visible dans cette branche.
+
+  ## Mort de Jacob
+
+  Ne pas décider sa mort trop tôt dans la conception.
+
+  Il est cependant déjà très âgé en 825. Une mort dans la première moitié des années 830 serait vraisemblable et narrativement forte.
+
+  L'idéal serait qu'il vive assez longtemps pour connaître la chute de Louis en 833 ou son rétablissement en 834.
+
+  Sa mort ne doit pas résoudre le conflit.
+
+  Au contraire, elle doit révéler qu'il est devenu un symbole dont personne ne contrôle plus le sens.
+
+  Les partisans de Louis peuvent en faire la preuve que l'empereur sait reconnaître le mérite.
+
+  Ses adversaires peuvent continuer à parler du « Juif de l'empereur ».
+
+  Les héritiers de ses cahiers peuvent surtout constater que cette querelle politique a presque entièrement éclipsé ce que Jacob voulait réellement comprendre.
+
+  ## Horizon final
+
+  Le meilleur terme paraît être 840, à la mort de Louis le Pieux, plutôt que de repartir jusqu'à la fin du IXe siècle.
+
+  Le scénario formerait ainsi un ensemble cohérent :
+
+  225 : 789-824 — Jacob sous Charlemagne, de l'entretien des ruines à leur étude.
+
+  226 : 825-840 — Jacob sous Louis, de la curiosité protégée à la crise politique sur l'autorité du savoir.
+
+  À l'état final de 840, l'expérience n'a créé ni tolérance religieuse générale ni communauté savante moderne.
+
+  Elle a cependant laissé un précédent dangereux et fécond : un empereur chrétien a publiquement affirmé qu'un homme extérieur à l'Église pouvait être nécessaire à son gouvernement précisément parce qu'il apportait des savoirs et des interlocuteurs que l'Église ne contrôlait pas entièrement.
+
+  La question laissée ouverte n'est donc plus :
+
+  « Les ruines peuvent-elles parler ? »
+
+  Elle devient :
+
+  « Qui a le droit d'écouter ceux qui les font parler ? »
+
+  ## À éviter absolument
+
+  Ne pas faire de Jacob le responsable des guerres civiles carolingiennes.
+
+  Ne pas faire de Louis un souverain laïc moderne.
+
+  Ne pas faire d'Agobard un ignorant ou un idiot.
+
+  Ne pas créer une école scientifique juive officielle.
+
+  Ne pas donner à Jacob accès à des œuvres arabes postérieures à son époque.
+
+  Ne pas faire de son archéologie une discipline autonome dotée d'un vocabulaire moderne.
+
+  Ne pas résoudre les conflits religieux par l'efficacité pratique.
+
+  Ne pas refaire dans 226 les vingt-cinq années d'apprentissage racontées dans 225.
+
+  Le cœur du scénario n'est plus la naissance d'une méthode.
+
+  C'est le prix politique de la protection accordée à celui qui l'incarne.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+entites:
+  personnages:
+  - louis-le-pieux
+  - jacob-de-kiev
+  - agobard-de-lyon
+relations:
+  variantes: []
+  scenarios_apparentes: []

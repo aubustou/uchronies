@@ -1,0 +1,100 @@
+schema_version: 2
+numero: "7-56"
+slug: le-retour-de-hokkaido
+titre: Le retour de Hokkaidō
+resume: >-
+  La chute du bloc soviétique rend la réunification japonaise inévitable, mais Tokyo absorbe économiquement le Nord tandis que ses anciennes élites, ses ouvriers et ses intellectuels refusent de redevenir une périphérie administrée par les conglomérats du Sud.
+date_divergence: '1945-06'
+precision_date: mois
+source_idee:
+  type: inspiration
+  oeuvre: Jour J, t. 32 et 33 — Sur la route de Los Alamos / Opération Downfall
+  support: bande_dessinee
+  element: Le partage durable de Hokkaidō après le retard atomique américain.
+premisse_complete: >-
+  Quand le bloc soviétique se défait, la République populaire japonaise ne peut plus financer son économie ni justifier son isolement. La réunification paraît évidente : les familles séparées la veulent, Tokyo possède le capital, et le Nord espère trouver enfin le niveau de vie du Sud. L’absorption administrative est pourtant brutale. La monnaie, le droit, les ministères, les banques et les grands médias viennent de Tokyo ; les entreprises publiques de Hokkaidō sont privatisées à bas prix.
+
+  Les vainqueurs économiques sont précisément les keiretsu que l’école nordiste avait appris à considérer comme les héritiers des zaibatsu. Dans les anciennes mines et les ports nationalisés en 1946, les enseignes de Mitsui ou Mitsubishi reviennent au-dessus des portes. Les anciens apparatchiks perdent leur régime, les ouvriers perdent leur emploi, et les diplômés de Sapporo découvrent que leur vocabulaire critique décrit parfaitement la nouvelle domination. De ce ressentiment naît une coalition qui mêle petits patrons, syndicalistes déçus, ex-communistes patriotes et nationalistes : elle ne veut ni restaurer l’Empire ni sauver la République populaire, mais empêcher Tokyo de posséder à nouveau Hokkaidō.
+lieux_divergence:
+  - nom: Los Alamos, Nouveau-Mexique, États-Unis
+    latitude: 35.8800
+    longitude: -106.3031
+notes_conception: |-
+  ## Place dans le cycle
+
+  Cette fiche dépend du cycle chronologique *Le Japon de la réaction en chaîne*. Elle prolonge `les-deux-japon` (*Les deux Japon*) et doit préparer `zipangu` (*Zipangu*).
+
+  ## Fonction du scénario
+
+  Ce volet doit raconter comment une réunification désirée devient progressivement une absorption ressentie. L’euphorie initiale est nécessaire. Si tout le monde sait dès la première page que la réunification sera un désastre, le scénario devient mécanique. Au début, les familles veulent se revoir, les Nordistes veulent les biens de consommation du Sud et Tokyo considère la disparition de la République populaire comme l’achèvement naturel de 1945.
+
+  ## Une réunification profondément asymétrique
+
+  Hokkaidō est trop peu peuplé pour négocier d’égal à égal avec le reste du Japon. Le Sud apporte le yen, les banques, la Constitution, le droit, les médias, les assurances, les grands groupes, l’alliance américaine et la reconnaissance internationale. Le Nord apporte essentiellement son territoire et sa population. La réunification doit donc juridiquement ressembler davantage à une extension du Japon de Tokyo qu’à la création d’un nouvel État.
+
+  ## Les premières années
+
+  Multiplier les scènes concrètes plutôt que les statistiques :
+
+  - première rame ou premier ferry traversant librement l’ancienne frontière ;
+  - familles qui se retrouvent après plusieurs décennies ;
+  - premier supermarché du Sud pris d’assaut ;
+  - anciens drapeaux descendus ;
+  - fonctionnaire nordiste découvrant un formulaire administratif tokyoïte ;
+  - étudiant de Sapporo qui constate que son diplôme est considéré avec méfiance ;
+  - responsable d’usine qui doit expliquer une privatisation qu’il ne comprend lui-même qu’à moitié.
+
+  ## La privatisation
+
+  Elle constitue le cœur matériel du ressentiment. Certaines entreprises nordistes sont réellement obsolètes et doivent fermer. Il ne faut pas présenter chaque fermeture comme un complot du Sud. Mais les acheteurs qui disposent du capital sont mécaniquement les grands groupes méridionaux.
+
+  L’image centrale est une installation anciennement Mitsui, nationalisée en 1946, privatisée après la réunification, puis reprise par un groupe Mitsui ou apparenté. Le vieux mineur voit revenir sur son lieu de travail le nom que son école lui avait appris à considérer comme celui de l’ancien propriétaire du pays.
+
+  ## Les archives
+
+  L’ouverture des dossiers de la police politique doit produire un second traumatisme, distinct du choc économique. Des familles découvrent des informateurs. Des universitaires respectés sont compromis. Des opposants découvrent parfois qu’un proche les protégeait en rédigeant des rapports anodins. Éviter la séparation confortable entre victimes innocentes et collaborateurs monstrueux. Quarante ans de dictature ont produit quantité de compromis ordinaires.
+
+  ## Les intellectuels nordistes
+
+  C’est ici que commence la victoire culturelle inattendue du Nord. Un professeur de Sapporo peut perdre sa chaire administrative mais publier un ouvrage brillant sur la privatisation. Un économiste officiellement marxiste abandonne le marxisme-léninisme tout en conservant son analyse de la concentration du capital. Des jeunes chercheurs migrent vers Tokyo, Kyoto, Osaka ou Sendai. Le Sud absorbe les institutions nordistes et, sans s’en apercevoir, **importe leurs outils intellectuels**.
+
+  ## Naissance du souverainisme nordiste
+
+  Le premier mouvement ne doit pas être une extrême droite. Il peut réunir ouvriers licenciés, syndicats, petits entrepreneurs, agriculteurs, anciens communistes devenus patriotes, conservateurs locaux et universitaires critiques.
+
+  Leur point commun est géographique et politique : « Hokkaidō n’a pas rejoint le Japon pour devenir la propriété de Tokyo. » Ce mouvement peut être contradictoire, brouillon et parfois ridicule. C’est justement ce qui permettra à une génération suivante de transformer ce ressentiment en doctrine cohérente.
+
+  ## Question impériale
+
+  Les Nordistes ont vécu quarante ans sans empereur. La réunification ne les transforme pas instantanément en monarchistes. L’empereur peut être accepté comme institution du nouvel État sans acquérir automatiquement la sacralité affective qu’il possède chez certains Sudistes. Cette dissociation prépare *Zipangu* : on peut être intensément japonais sans faire de la monarchie le principe de cette identité.
+
+  ## Fin
+
+  Une promotion d’étudiants entre à l’université de Sapporo au tournant du siècle. Le portrait du dirigeant communiste a disparu. Les livres de Marx sont toujours dans la bibliothèque. Et les étudiants commencent à les lire non parce qu’ils y sont obligés, mais parce qu’ils veulent comprendre pourquoi les banques de Tokyo possèdent désormais leur ville.
+
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - politique
+    - economique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - tragique
+entites:
+  personnages:
+    - robert-oppenheimer
+editorial:
+  motifs: []
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: La réunification transforme l’anticapitalisme enseigné au Nord en un nationalisme anti-keiretsu, sans lui faire oublier son héritage communiste.

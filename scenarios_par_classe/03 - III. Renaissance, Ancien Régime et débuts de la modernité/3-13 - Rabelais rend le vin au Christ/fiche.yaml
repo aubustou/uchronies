@@ -1,0 +1,64 @@
+schema_version: 2
+numero: "3-13"
+slug: rabelais-rend-le-vin-au-christ
+titre: Rabelais rend le vin au Christ
+resume: Rabelais accuse l’Église hydrique d’avoir falsifié Cana et la Cène.
+date_divergence: '1534'
+entites:
+  personnages:
+  - francois-rabelais
+  - jesus
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Le vin, le rire, la chair et le banquet deviennent des preuves de la bonté de la Création ; la réforme est bachique, bruyante et festive.
+notes_conception: |-
+  ## Place dans le cycle
+
+  Cette fiche dépend du cycle chronologique *L’Église hydrique*. Elle prolonge `jesus-change-le-vin-en-eau` (*Jésus change le vin en eau*) et doit préparer `ronsard-ressuscite-les-dieux` (*Ronsard ressuscite les dieux*).
+
+  ## Rabelais, Réformateur bachique
+
+  Le rôle de Rabelais dans cette chronologie doit être pensé comme l’équivalent structurel de Martin Luther, sans chercher à transformer Rabelais en théologien luthérien. Il demeure profondément rabelaisien : médecin, humaniste, philologue, satiriste, amateur de corps, de nourriture, de vin et de liberté intellectuelle. Ce qui change est l’effet historique de son œuvre.
+
+  La rupture doit partir d’une controverse philologique avant de devenir politique. Rabelais travaille sur les textes anciens des Évangiles, compare les traditions manuscrites et conteste l’interprétation hydrique de la Cène. Là où l’Église affirme que le Christ institua le partage sacré de l’eau, Rabelais conclut que le vin occupait originellement cette place et que la tradition ecclésiastique a progressivement privilégié, corrigé ou interprété les textes en faveur de sa propre doctrine.
+
+  Il n’est pas nécessaire que Rabelais démontre une falsification volontaire et centralisée. Ce serait trop simple et historiquement peu crédible. Il suffit que quinze siècles de sélection de variantes, de traductions orientées, d’exégèse et de pratiques liturgiques aient progressivement construit une tradition hydrique que les contemporains considèrent désormais comme évidente.
+
+  Le slogan de la Réforme rabelaisienne doit rester d’une simplicité redoutable : **« Qu’a bu le Christ ? »** Cette question rend immédiatement compréhensible au peuple une controverse jusque-là réservée aux théologiens. Le conflit ne porte plus seulement sur la fiscalité de l’eau, les privilèges ecclésiastiques ou les fontaines sacrées : il porte sur la fidélité même de l’Église à son fondateur.
+
+  À partir de cette question eucharistique, Rabelais développe une critique beaucoup plus large de l’ascétisme hydrique. Si le Christ a bu du vin, participé à des repas, accepté la fête et inscrit son enseignement dans une culture de banquet, alors le plaisir corporel ne saurait être intrinsèquement suspect. La vigne, la nourriture, le rire, le désir et les plaisirs raisonnables deviennent autant de preuves de la bonté de la Création.
+
+  La doctrine bachique ne doit cependant pas devenir un simple hédonisme. Rabelais ne prêche pas l’ivresse permanente. Son adversaire est surtout l’idée selon laquelle la privation serait nécessairement plus sainte que la jouissance. Le banquet devient un lieu théologique parce qu’il est un lieu de partage.
+
+  Rabelais commence comme un réformateur interne. Avant le schisme, il doit encore croire possible de corriger l’Église hydrique par l’érudition, le rire et la publication des textes. Cette première période le rapproche davantage d’Érasme que de Luther.
+
+  Le basculement doit venir d’une réaction institutionnelle disproportionnée : condamnation universitaire, saisie d’une édition, interdiction d’imprimer, excommunication, emprisonnement d’un proche ou exécution d’un imprimeur. Cet événement fait comprendre à Rabelais que la controverse ne peut plus être réglée à l’intérieur de l’institution. Il devient alors le Luther de cet univers par nécessité plus que par tempérament.
+
+  Il ne faut surtout pas faire de Rabelais le fondateur conscient d’une nouvelle Église. Il préférerait probablement une constellation de communautés locales, de tavernes fraternelles, d’universités libres et de prédicateurs incontrôlables. La création d’une confession organisée est une conséquence qu’il observe avec amusement, puis avec inquiétude.
+
+  Son œuvre littéraire prend parallèlement une dimension quasi canonique qu’il n’avait pas prévue. Certaines plaisanteries deviennent des maximes théologiques. Des passages volontairement ambigus sont commentés comme des professions de foi. Des générations de docteurs bachiques cherchent à déterminer si Thélème constitue une véritable ecclésiologie. Rabelais doit trouver cette évolution grotesque.
+
+  Une partie importante de son personnage peut reposer sur le décalage entre ses intentions et leur réception. Il voulait ridiculiser les théologiens ; il finit avec des théologiens rabelaisiens qui écrivent des traités de six cents pages sur ses calembours.
+
+  La réforme bachique doit également avoir ses précurseurs. Un mouvement du XVe siècle analogue au hussitisme peut avoir demandé la communion sous les deux boissons, eau et vin, et avoir été condamné par l’Église hydrique. Rabelais redécouvre leurs textes et les transforme rétrospectivement en proto-réformateurs. Cela donne au mouvement une généalogie et évite l’impression que tout commence soudainement en 1534.
+
+  Les conséquences sociales doivent dépasser la seule religion. Les régions viticoles, les taverniers, les marchands de vin, certaines villes universitaires et les aristocraties hostiles au contrôle ecclésiastique de l’eau disposent désormais d’une doctrine susceptible de justifier leurs intérêts. Certains adhèrent sincèrement ; d’autres découvrent opportunément que la théologie bachique correspond remarquablement à leurs ambitions. Rabelais doit en être parfaitement conscient.
+
+  La Réforme bachique n’est donc jamais pure : elle mélange conviction religieuse, libération économique, querelles municipales, intérêts princiers, culture populaire et gigantesque plaisanterie devenue affaire d’État.
+
+  Le personnage conserve jusqu’au bout une position inconfortable. Les Hydriques le considèrent comme le père d’une hérésie. Les Bachiques veulent en faire leur prophète. Les futurs Poétiques prétendront qu’il a découvert, sans la comprendre entièrement, une vérité théologique plus vaste. Rabelais, lui, pourra continuer à soutenir qu’il voulait surtout que les gens lisent correctement les textes et cessent de prendre leurs propres institutions pour des commandements divins.
+
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+editorial:
+  motifs: []
+relations:
+  variantes: []
+  scenarios_apparentes: []

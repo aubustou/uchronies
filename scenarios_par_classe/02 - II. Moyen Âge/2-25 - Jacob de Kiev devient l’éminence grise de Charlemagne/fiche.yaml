@@ -1,0 +1,88 @@
+schema_version: 2
+numero: "2-25"
+slug: jacob-de-kiev-devient-leminence-grise-de-charlemagne
+titre: Jacob de Kiev devient l’éminence grise de Charlemagne
+resume: >-
+  Le 23 mars 789, Jacob de Kiev convainc Charlemagne de relever les ouvrages anciens
+  pour les comprendre et les entretenir. De réparation en inventaire, son enquête fait
+  des traces romaines — inscriptions, routes, monnaies et bâtiments — les archives
+  d’un monde que le nouvel Empire ne peut ressusciter.
+date_divergence: '0789-03-23'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'À Aix-la-Chapelle, le 23 mars 789, l’érudit juif fictif Jacob de Kiev convainc Charlemagne de faire relever ouvrages d’eau, inscriptions et titres de livres. Avec le clerc Adalhard et le charpentier Raginbert, il rapproche témoignages, textes et gestes de métier, en conservant lacunes, erreurs et comptes de chantiers. L’échec partiel du canal carolingien impose des limites ; les réparations de moulins et de conduites profitent surtout aux domaines capables de les financer, parfois au prix de charges accrues pour les dépendants. Mais les chantiers apprennent involontairement à Jacob à observer les vestiges : un conduit ouvert révèle plusieurs états, une colonne réemployée perd son histoire, une inscription déplacée ne vaut plus une vue. L’enquête d’entretien devient peu à peu un inventaire des traces de Rome — routes, tombeaux, monnaies, inscriptions — qui mesure l’étendue d’un monde que le titre impérial de 800 ne suffit pas à ressusciter. À la mort de Charlemagne, Louis le Pieux conserve le vieux savant sans lui accorder de protection spectaculaire : Jacob, que les objets viennent désormais trouver, répond à qui lui apporte une chose trouvée en demandant d’abord où elle a été trouvée. Au 31 décembre 824, son legs est un réseau fragile de correspondants, de cahiers et d’habitudes de relevé, sans révolution technique ni méthode constituée : mieux conserver les savoirs n’apprend toujours pas aux princes à financer leur entretien ni à respecter leurs limites.'
+notes_conception: |-
+  Jacob de Kiev n’est pas Jacques Bergier, né en 1912, déplacé dans le passé. C’est un personnage fictif qui en reprend la mémoire exceptionnelle, l’intelligence, la curiosité encyclopédique, le goût des savoirs étranges et la judaïté, sans en posséder les connaissances ni le destin.
+
+  Il reste entièrement un homme de la Renaissance carolingienne : ses questions, ses sources, son langage et ses hypothèses doivent venir des savoirs latins, grecs, arabes et juifs alors accessibles. Ne lui attribuer ni méthode scientifique moderne, ni information sur l’avenir, ni technologie ou catégories intellectuelles anachroniques.
+
+  La date du 23 mars 789 reprend celle de l’Admonitio generalis, mais l’audience et les ordres de relevé sont fictifs. Le repère cartographique désigne le site palatial, non une salle identifiée ; le grand ensemble monumental est principalement postérieur à 789. La biographie kiévienne de Jacob est une convention romanesque ; sa naissance approximative n’est pas convertie en date certaine.
+
+  # Cadre narratif du scénario 225
+
+  Le récit suit la transformation intellectuelle de Jacob de 789 à la fin de 824 : l’enquête d’entretien des ouvrages antiques devient peu à peu une proto-archéologie qui ne porte pas de nom. Le centre de gravité glisse de la question « comment cet ouvrage fonctionnait-il ? » vers « qu’est-ce que cet ouvrage nous apprend sur ceux qui l’ont construit ? », puis vers « jusqu’où s’étendait le monde capable de construire de telles choses ? ». Le réemploi antique autour du couronnement de 800 constitue le tournant : arracher une colonne, une inscription ou une statue à son emplacement conserve l’objet mais détruit une information.
+
+  Jacob ne formule aucune loi stratigraphique générale : il constate seulement que les choses ne sont pas déposées au hasard et que les travaux détruisent parfois l’ordre qui permettait de les comprendre. Ses habitudes — noter le lieu exact, distinguer la pierre en place de la pierre réemployée, dessiner avant démontage, conserver ensemble les objets d’un même endroit, garder la provenance inconnue comme une ignorance — restent des pratiques d’atelier, jamais une méthode établie.
+
+  Le scénario s’arrête au 31 décembre 824, avant la protection publique de 825 qui constitue la divergence du scénario 226. Le conflit avec Agobard n’y est pas développé : les attaques contre les protections accordées aux Juifs commencent à créer un environnement dangereux, mais Louis ne transforme pas encore Jacob en symbole politique. Ne pas consommer la divergence de 226 dans ce scénario.
+
+  La mort de Jacob en 819-820, les cahiers jusqu’en 877, les restaurateurs de Lothaire, la transmission par Ermenrich en Francie occidentale et l’état final de 877 appartenaient à une rédaction antérieure, remplacée par la trajectoire 789-824. Le personnage d’Ermenrich, prévu comme successeur d’Adalhard après 838 dans cette ancienne trame, n’apparaît plus dans le récit ; il reste disponible pour un éventuel maillon aval.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  date_revision: '2026-09-21'
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - culturelle
+  - infrastructurelle
+  - institutionnelle
+  - politique
+  - sociale
+  - religieuse
+  tonalites:
+  - ambigue
+entites:
+  personnages:
+  - jacob-de-kiev
+  - charlemagne
+  - alcuin
+  - adalhard-des-cahiers
+  - raginbert
+  - eginhard
+  - louis-le-pieux
+  - agobard-de-lyon
+  - lothaire-ier
+  - charles-le-chauve
+  personnages_libres:
+  - Isaac
+  - Agiulf
+  - Bertrude
+  - Hadebert
+  - Frotland
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Résidence royale d’Aix-la-Chapelle, site du palais carolingien
+  latitude: 50.77556
+  longitude: 6.08389
+editorial:
+  question_centrale: Que devient l’idée de grandeur romaine lorsque les ruines cessent
+    d’être seulement des modèles à restaurer et deviennent des témoignages à interroger ?
+  singularite: Une enquête carolingienne destinée à entretenir les ouvrages antiques
+    produit, par accumulation de relevés, de provenances et d’erreurs conservées,
+    les premiers usages d’une archéologie qui ne porte pas encore de nom.
+  conflit_structurant: Le pouvoir, les propriétaires et les artisans veulent utiliser
+    les vestiges ; Jacob découvre progressivement que leur utilisation peut détruire
+    l’information qu’il cherche à conserver.
+  motifs:
+  - idee-devenue-institution
+  - les-savoirs-que-personne-ne-lisait
+  - gardiens-de-continuite

@@ -1,0 +1,36 @@
+schema_version: 2
+numero: "1-60"
+slug: julien-acheve-le-troisieme-temple
+titre: Julien achève le Troisième Temple
+resume: En 363, le chantier ordonné par Julien aboutit ; le judaïsme retrouve un sanctuaire sacrificiel au moment où le christianisme impérial s’affirme.
+date_divergence: '0363'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  L’empereur Julien survit assez longtemps à sa campagne perse pour voir le Temple de Jérusalem reconstruit et consacré. Son geste
+  antichrétien ne restaure pas le paganisme romain : il rend au judaïsme une institution impérialement garantie, précisément lorsque
+  les évêques font de sa disparition la preuve d’un dépassement théologique. Prêtres, rabbins, empereurs et chrétiens doivent alors
+  définir leurs droits autour d’un sanctuaire reconstruit par l’Empire. Constantinople, Rome et Jérusalem se disputent moins la
+  mémoire d’un Temple disparu que le contrôle politique d’un Temple bien vivant.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Déplacer la grande controverse chrétienne du souvenir du Temple à la coexistence forcée avec sa reconstruction romaine.

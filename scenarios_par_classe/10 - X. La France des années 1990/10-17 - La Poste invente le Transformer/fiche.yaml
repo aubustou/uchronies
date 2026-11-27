@@ -1,0 +1,71 @@
+schema_version: 2
+numero: "10-17"
+slug: la-poste-invente-le-transformer
+titre: La Poste invente le Transformer
+resume: >-
+  En 1993, un laboratoire de La Poste formalise, pour lire les adresses
+  manuscrites, une attention globale qui préfigure le Transformer. Cette avance
+  fait naître une filière française du langage, partagée entre service public,
+  industrialisation et surveillance.
+date_divergence: '1993'
+precision_date: annee
+lieux_divergence:
+  - nom: Paris, France
+    commune: Paris
+    pays: France
+    latitude: 48.8566
+    longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1993, Étienne Vautrin, Nadir Cheriet et Lucie Rigal conçoivent à La Poste
+  un mécanisme d’attention globale qui compare tous les fragments d’une adresse
+  avant de l’interpréter. Trop lent pour produire d’emblée des modèles de
+  langage géants, ce principe devient pourtant le socle d’une filière française
+  de reconnaissance documentaire, de traduction et d’intelligence artificielle,
+  dont chaque gain d’autonomie technique rouvre le conflit entre service public,
+  contrôle des citoyens et captation industrielle.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: La France des années 1990
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - institutionnelle
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Une invention née pour mieux acheminer une lettre peut-elle devenir une
+    infrastructure linguistique sans donner à l’État un nouvel instrument de
+    surveillance ?
+  singularite: >-
+    Le Transformer naît dans un centre de tri français : son histoire suit
+    moins le mythe d’un génie isolé que les compromis entre postiers,
+    chercheurs, agents publics et citoyens.
+  conflit_structurant: >-
+    Pour conserver l’avance conceptuelle de La Poste, la France doit ouvrir ses
+    méthodes et financer leur mise à l’échelle sans abandonner les données, les
+    travailleurs et les droits qui donnent un sens public à cette avance.
+  motifs:
+    - idee-devenue-institution
+    - gardiens-de-continuite
+entites:
+  personnages_libres:
+    - Étienne Vautrin
+    - Nadir Cheriet
+    - Lucie Rigal
+    - Michel Delaunay
+    - Élodie Marin
+relations:
+  variantes: []
+  scenarios_apparentes: []

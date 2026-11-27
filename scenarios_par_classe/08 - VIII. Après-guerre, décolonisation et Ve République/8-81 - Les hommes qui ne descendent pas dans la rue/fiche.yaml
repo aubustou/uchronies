@@ -1,0 +1,62 @@
+schema_version: 2
+numero: "8-81"
+slug: les-hommes-qui-ne-descendent-pas-dans-la-rue
+titre: Les hommes qui ne descendent pas dans la rue
+resume: >-
+  Le 19 août 1953, les principaux chefs luti de Téhéran refusent de mobiliser
+  leurs hommes contre Mossadegh. Privé d’une partie de ses forces de rue, le
+  coup d’État favorable au chah doit compter davantage sur l’armée et la
+  police, sans garantie de succès ni d’échec.
+date_divergence: '1953-08-19'
+precision_date: jour
+lieux_divergence:
+  - nom: Téhéran, Iran
+    latitude: 35.69
+    longitude: 51.39
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 19 août 1953, à Téhéran, les principaux chefs luti sollicités par les
+  réseaux favorables au chah Mohammad Reza Pahlavi refusent de mobiliser leurs
+  hommes contre le Premier ministre Mohammad Mossadegh. Alors que le coup
+  d’État soutenu par les services britanniques et américains entre dans sa
+  phase décisive, les quartiers populaires restent largement à l’écart des
+  rassemblements monarchistes, privant les putschistes d’une partie des forces
+  de rue qui avaient contribué à leur succès historique.
+notes_conception: |-
+  Ne pas transformer les luti en acteurs uniques du coup d’État. Les unités
+  militaires, la police, les réseaux religieux, les intérêts étrangers et les
+  divisions internes du camp de Mossadegh restent déterminants.
+
+  Shaban Jafari, souvent présenté comme l’un des chefs des manifestations du
+  19 août, était encore emprisonné lorsque celles-ci ont commencé. Il n’a
+  rejoint les cortèges qu’après sa libération dans l’après-midi. Tenir compte
+  de cette chronologie dans le choix des chefs et des réseaux qui refusent la
+  mobilisation.
+
+  Explorer une situation où le coup d’État militaire réussit, mais sans
+  mobilisation populaire favorable, ou échoue à contrôler Téhéran faute
+  d’appuis suffisants dans les rues.
+
+  Examiner particulièrement la possibilité d’un Mossadegh sauvé par des
+  hommes dont les motivations ne seraient ni libérales, ni démocratiques,
+  ni même particulièrement politiques.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - politique
+    - sociale
+    - militaire
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,91 @@
+schema_version: 2
+numero: "12-20"
+slug: macron-ne-reforme-qu-une-chose-a-la-fois
+titre: Macron ne réforme qu’une chose à la fois
+resume: En septembre 2017, Macron sépare la réforme des droits à retraite de son financement. Le régime
+  universel est voté en 2018, mais sa transition coûteuse et le passage à 64 ans décidé en 2023 entretiennent
+  les conflits jusqu’en 2032.
+date_divergence: 2017-09
+precision_date: mois
+lieux_divergence:
+- nom: Palais de l’Élysée, Paris, France
+  latitude: 48.870567
+  longitude: 2.31691
+entites:
+  personnages:
+  - emmanuel-macron
+  - edouard-philippe
+  - laurent-berger
+  - elisabeth-borne
+  - marine-le-pen
+  - jean-luc-melenchon
+  - agnes-buzyn
+  - philippe-martinez
+  - jean-michel-blanquer
+  - etienne-rochereau
+  - jocelyne-le-goff
+  - pascal-favre
+  - helene-vandenbroucke
+  - gerard-hantz
+  personnages_libres:
+  - Alain
+  organisations:
+    - cfdt
+    - cgt
+    - force-ouvriere
+    - fsu
+    - conseil-dorientation-des-retraites
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En septembre 2017, Macron fait des retraites le chantier social central du quinquennat
+  et sépare la transformation des droits de toute mesure d’économie. Étienne Rochereau, haut-commissaire
+  fictif sans liens avec les organismes concernés, publie ses intérêts avant sa nomination. La CFDT participe
+  aux modalités ; les simulations exposent les pertes possibles et les compensations salariales sont financées
+  avec la loi.
+
+
+  Adoptée en septembre 2018, la réforme conserve les droits anciens dans leurs régimes et ne fait converger
+  que les acquisitions futures. Le compte universel entre progressivement en service pour les cohortes
+  concernées : salariés du privé en 2022, agents publics en 2024, indépendants en 2025. Cette garantie
+  impose une coexistence administrative longue et coûteuse ; elle ne supprime ni les archives manquantes
+  ni les inégalités de pénibilité.
+
+
+  Réélu en 2022 sans retrouver de majorité absolue, Macron porte un projet financier distinct. En juillet
+  2023, Borne obtient sans 49.3 une loi combinant un âge légal de 64 ans à l’horizon 2030 et une hausse
+  de cotisations, contre une intersyndicale désormais unie. Au 30 juin 2032, le système demeure par répartition,
+  les caisses anciennes restent nécessaires et les injustices professionnelles persistent. La France gagne
+  des décisions plus vérifiables, sans obtenir de consensus ni d’équilibre financier automatique.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XII
+  periode: La France des années 2010
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - sociale
+  - institutionnelle
+  - economique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+notes_conception: Le chapitre I situe la réunion fictive au 4 septembre 2017 et qualifie ce jour de convention
+  narrative. La datation de la fiche reste donc au mois. Les lois, votes, montants et calendriers postérieurs
+  relèvent de la branche, non de prévisions officielles.
+editorial:
+  question_centrale: Rendre une réforme vérifiable suffit-il à rendre ses sacrifices acceptables ?
+  singularite: Deux lois et deux coalitions distinguent l’unification des droits du financement, tandis
+    que les carrières ordinaires révèlent le coût des garanties anciennes.
+  conflit_structurant: L’universalité des acquisitions futures contre la préservation des droits hérités,
+    puis la transparence des arbitrages contre le refus de travailler plus longtemps.
+  motifs:
+  - idee-devenue-institution
+  - etat-et-impossible

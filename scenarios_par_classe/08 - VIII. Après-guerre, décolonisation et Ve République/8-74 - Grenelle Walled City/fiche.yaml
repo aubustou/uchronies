@@ -1,0 +1,92 @@
+schema_version: 2
+numero: "8-74"
+slug: grenelle-walled-city
+titre: Grenelle Walled City
+resume: >-
+  En 1959, le Front de Seine adopte les principes de la « Ville spatiale » de
+  Yona Friedman. Conçue pour recevoir des modules ajoutés par ses occupants,
+  son ossature se densifie jusqu’à former en 2049 une cité verticale parisienne
+  partiellement autonome, surnommée « Grenelle Walled City ».
+date_divergence: "1959"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1959, à Paris, lorsque les architectes Raymond Lopez et Henry Pottier
+  élaborent le projet de rénovation du Front de Seine, dans le quartier de
+  Grenelle du 15e arrondissement, la Ville de Paris décide d’intégrer au
+  programme les principes de la « Ville spatiale » imaginée par l’architecte
+  Yona Friedman.
+
+  Au lieu de construire uniquement des tours indépendantes sur une dalle, les
+  aménageurs réalisent une infrastructure tridimensionnelle conçue pour
+  accueillir progressivement des logements modulaires, des ateliers et des
+  circulations supplémentaires, dont l’aménagement est largement laissé aux
+  occupants. Initialement encadrée, cette liberté de construction se développe
+  au fil des décennies, alimentée par la pénurie de logements parisiens et par
+  les possibilités d’extension de la structure.
+
+  Les immeubles se rejoignent, les espaces interstitiels sont progressivement
+  occupés et plusieurs niveaux de circulation se superposent. En 2049, le Front
+  de Seine est devenu une gigantesque cité verticale à l’organisation
+  partiellement autonome, surnommée « Grenelle Walled City », qui domine la rive
+  gauche de la Seine à proximité de la tour Eiffel et rappelle, par sa densité
+  et son architecture évolutive, l’ancienne cité murée de Kowloon, à Hong Kong.
+notes_conception: |-
+  ## Une anarchie initialement légale
+
+  Contrairement aux autres villes murées de cette famille de scénarios,
+  l’autoconstruction n’apparaît pas nécessairement à la faveur d’un effondrement
+  administratif. Elle est prévue par les architectes et encadrée par les
+  aménageurs, mais finit par dépasser les mécanismes de contrôle qui devaient
+  l’organiser.
+
+  ## Une densification en plein Paris
+
+  Le foncier extrêmement cher rend progressivement chaque espace constructible
+  précieux. Les anciennes surfaces commerciales et les volumes inoccupés
+  deviennent des logements, des ateliers ou des équipements collectifs. Cette
+  utilité résidentielle explique aussi pourquoi Paris protège finalement un
+  ensemble qui contredit radicalement sa conception réglementée de l’urbanisme :
+  la cité héberge une population nombreuse dans un quartier où créer des
+  logements supplémentaires est devenu extrêmement difficile.
+
+  ## Une véritable ville tridimensionnelle
+
+  Le niveau de la rue, celui de la dalle, les galeries intermédiaires et les
+  passerelles constituent autant de réseaux différents. Certains habitants
+  peuvent presque ne jamais descendre au sol.
+
+  Les contraintes structurelles, les charges admissibles, les accès des secours
+  et l’ensoleillement doivent néanmoins rester au cœur du scénario. La
+  construction, dès l’origine, d’une ossature spécialement dimensionnée rend
+  cette évolution nettement plus crédible qu’une accumulation d’étages sur les
+  tours historiques, sans abolir les conflits liés à la sécurité et à
+  l’entretien.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: regionale
+  dominantes:
+    - infrastructurelle
+    - sociale
+    - institutionnelle
+    - politique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - les-4000-walled-city
+    - vitry-choisy-orly-walled-city
+apport_original: >-
+  Faire naître la ville murée d’une infrastructure légalement conçue pour être
+  transformée par ses habitants, puis montrer comment cette liberté planifiée
+  devient, au cœur de Paris, un ordre urbain que son utilité protège de la
+  normalisation.

@@ -1,0 +1,55 @@
+schema_version: 2
+numero: "16-8"
+slug: les-seigneurs-du-signal
+titre: Les seigneurs du signal
+resume: Les propriétaires des constellations satellitaires acquièrent une souveraineté de fait.
+date_divergence: '2032'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: Cyberpunk 2077
+  support: jeu_video
+  element: Mines navales autonomes autoréplicantes
+premisse_complete: Les constellations satellitaires deviennent les infrastructures principales de communication, de synchronisation, de navigation et de certification des routes. Leurs propriétaires acquièrent une souveraineté de fait.
+notes_conception: |-
+  ## Place dans le cycle
+
+  Cette fiche dépend du cycle chronologique *La fin de la mer libre*. Elle prolonge `le-dernier-cablier` (*Le dernier câblier*) et doit préparer `les-royaumes-immobiles` (*Les royaumes immobiles*).
+
+  ## Fonction du scénario
+
+  Les **agaçants spatiaux** apparaissent ici. Au début, les opérateurs sauvent littéralement le commerce terrestre : géolocalisation des trains, synchronisation des aiguillages, communications des corridors, certification des conteneurs, observation maritime, transmission financière.
+
+  Puis quelqu’un découvre qu’un abonnement satellite peut produire exactement le même pouvoir qu’un détroit. Un opérateur n’a pas besoin d’interdire une voie ferrée. Il peut simplement annoncer que les données de cette voie ne sont plus certifiées. Les trains roulent encore physiquement ; les assureurs cessent simplement de les reconnaître.
+
+  C’est beaucoup plus intéressant qu’un SpaceX devenu État par accumulation de richesse. Leur souveraineté naît du **pouvoir de validation**.
+
+  ## Constellations et conditions de service
+
+  Il faut quelques sociétés ou consortiums concurrents, pas un monopole mondial : constellation américaine, chinoise, européenne, peut-être indienne. Cela permet aux États de jouer les réseaux les uns contre les autres tout en constatant qu’ils ne peuvent plus s’en passer.
+
+  Les conditions générales d’utilisation deviennent progressivement des quasi-traités : neutralité du signal, continuité de service, zones sanctionnées, obligations envers les forces armées.
+
+  Scène centrale possible : crise entre deux États-corridors. Une constellation suspend sa certification dans la zone. Aucun rail n’a été saboté ; pourtant les trains internationaux s’arrêtent en quelques heures.
+
+  À partir de là, les gouvernements cherchent à imposer aux sociétés satellitaires une obligation de continuité. Les sociétés répondent que leurs actifs sont en orbite et que leur siège social peut déménager.
+
+  Mais elles restent dépendantes de la Terre : lancements, stations au sol, énergie industrielle, personnel. Il faut conserver cette dépendance, qui prépare précisément le scénario suivant.
+
+  ## Fin du scénario
+
+  Pour diminuer leur vulnérabilité terrestre, les Seigneurs du signal commencent à déplacer maintenance, stocks et centres de contrôle vers l’orbite elle-même. On passe à `les-royaumes-immobiles`.
+
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+editorial:
+  motifs: []
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Étudier les conséquences de la disparition de la mer comme infrastructure fiable.

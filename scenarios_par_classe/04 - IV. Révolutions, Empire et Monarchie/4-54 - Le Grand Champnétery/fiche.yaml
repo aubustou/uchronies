@@ -1,0 +1,78 @@
+schema_version: 2
+numero: "4-54"
+slug: le-grand-champnetery
+titre: Le Grand Champnétery
+resume: Le 6 janvier 1826, une ordonnance réunit durablement Champnétery, Cheissoux et Moissannes.
+  Deux siècles de compromis sur les routes, les écoles et les soins font tenir une commune rurale
+  dont le chef-lieu doit financer ses périphéries.
+date_divergence: '1826-01-06'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Le 6 janvier 1826, l’ordonnance royale conserve Cheissoux dans l’ensemble administré
+  par Champnétery, y confirme Moissannes et lui attribue Pret, Marcrochet et Le Mazet. Elle transforme
+  une administration commune en réunion juridique durable, sans créer de canton ni de privilège fiscal.
+  Jusqu’au bicentenaire du 6 janvier 2026, écoles, chemins, eau, transports et soins deviennent les
+  objets d’une négociation permanente entre le chef-lieu et ses villages. Le compromis scolaire de
+  1878 désamorce la séparation de Cheissoux ; les équipements partagés consolident ensuite un petit
+  centre de services dépendant de Saint-Léonard et de Limoges. La commune compte fictivement 1 480
+  habitants en 2026, mais sa continuité laisse subsister des inégalités d’accès et des mémoires distinctes.
+notes_conception: Les décisions, agents municipaux, élus, familles, budgets et effectifs locaux de
+  la branche sont fictifs. Distinguer l’administration commune attestée sous le Consulat de la réunion
+  juridique imaginée en 1826. Les graphies anciennes des hameaux varient selon les sources. Le récit
+  ne prétend pas documenter les motivations réelles des administrateurs ni le lieu exact de signature
+  à Paris.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - institutionnelle
+  - sociale
+  - infrastructurelle
+  - politique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Champnétery, bourg et chef-lieu de la commune réunie
+  latitude: 45.8326
+  longitude: 1.5721
+editorial:
+  question_centrale: Une commune peut-elle durer si ses villages doivent sans cesse négocier le prix
+    de leur appartenance ?
+  singularite: 'Deux siècles d’histoire à l’échelle d’une seule commune limousine : la divergence
+    transforme les trajets et les services ordinaires sans infléchir l’histoire nationale.'
+  conflit_structurant: Le chef-lieu concentre les services et le pouvoir ; les écarts exigent des
+    investissements qui leur permettent réellement d’y accéder.
+  motifs:
+  - centre-contre-peripherie
+  - empire-des-flux
+entites:
+  personnages:
+  - charles-x
+  - jacques-joseph-corbiere
+  - jean-baptiste-chabroulet
+  - antoine-rebeyrolle
+  - pierre-lachaud
+  - leonard-lachaud
+  - martial-veyriras
+  - jeanne-lachaud
+  - emile-veyriras
+  - andre-chatenet
+  - henri-chatenet
+  - yvette-nouhaud
+  - sylvie-fargeas
+  - monique-desbordes
+  - georges-guingouin
+  personnages_libres:
+  - François Chabroulet
+  - Alain Nouhaud

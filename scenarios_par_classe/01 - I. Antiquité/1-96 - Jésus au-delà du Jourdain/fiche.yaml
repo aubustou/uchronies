@@ -1,0 +1,40 @@
+schema_version: 2
+numero: "1-96"
+slug: jesus-au-dela-du-jourdain
+titre: Jésus au-delà du Jourdain
+resume: >-
+  Vers 30, après l’arrestation de Jean le Baptiste par Hérode Antipas, Jésus quitte les
+  territoires gouvernés par le tétrarque au lieu de faire de la Galilée le centre de sa
+  prédication. Il s’établit dans la région de Pétra, capitale du royaume nabatéen d’Arétas
+  IV, où il forme sa première communauté durable auprès de familles juives établies dans
+  le royaume.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, après l’arrestation de Jean le Baptiste par Hérode Antipas, Jésus quitte les territoires gouvernés par le tétrarque au lieu de faire de la Galilée le centre de sa prédication. Il s’établit dans la région de Pétra, capitale du royaume nabatéen d’Arétas IV, où il forme sa première communauté durable auprès de familles juives établies dans le royaume.
+notes_conception: |-
+  Le passage d’une frontière change les autorités auxquelles Jésus doit répondre et les gens qui peuvent lui offrir l’hospitalité. Le mouvement doit trouver sa place dans un royaume voisin avant de chercher à se faire entendre en Judée. La question qui peut porter tout le récit est celle du retour. Quand ses disciples demandent à Jésus de monter à Jérusalem pour Pâque, qu’a-t-il désormais à perdre en quittant Pétra ?
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

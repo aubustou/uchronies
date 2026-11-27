@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "5-27"
+slug: frederic-guillaume-accepte-la-couronne
+titre: Frédéric-Guillaume accepte la couronne
+resume: En 1849, le roi de Prusse accepte la couronne proposée par Francfort.
+date_divergence: '1849'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En avril 1849, Frédéric-Guillaume IV de Prusse accepte la couronne impériale et la constitution proposées par le Parlement de Francfort au lieu de les rejeter.
+notes_conception: Faire naître une Allemagne fédérale et constitutionnelle dès 1849.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

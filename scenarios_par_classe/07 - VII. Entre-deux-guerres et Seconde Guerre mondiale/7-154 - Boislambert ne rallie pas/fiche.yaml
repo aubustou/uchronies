@@ -1,0 +1,39 @@
+schema_version: 2
+numero: "7-154"
+slug: boislambert-ne-rallie-pas
+titre: Boislambert ne rallie pas
+resume: >-
+  En juin 1940, Boislambert ne rejoint pas de Gaulle : le premier état-major et
+  la mission africaine de Leclerc perdent l’un de leurs rares hommes de terrain.
+date_divergence: '1940-06-18'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 18 juin 1940, Claude Hettier de Boislambert, officier de liaison français
+  réfugié en Grande-Bretagne après la campagne de France et qui connaît déjà
+  Charles de Gaulle, décide de rester sous l’autorité du gouvernement français au
+  lieu de rejoindre le général à Londres. De Gaulle perd ainsi l’un des membres
+  de son premier état-major et l’un des trois hommes qu’il devait envoyer en août
+  avec Leclerc et René Pleven pour provoquer le ralliement du Cameroun et de
+  l’Afrique-Équatoriale française.
+notes_conception: >-
+  Isolée, cette absence fragilise une mission déjà hasardeuse ; combinée dans
+  d’autres variantes à l’absence de Pleven ou de Leclerc, elle peut faire de
+  Douala un pari presque sans équipe. Ne pas imposer ce croisement à la prémisse
+  elle-même.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: regionale
+  dominantes: [politique, militaire, institutionnelle]
+  tonalites: [ambigue]
+relations:
+  variantes: []
+  scenarios_apparentes: []

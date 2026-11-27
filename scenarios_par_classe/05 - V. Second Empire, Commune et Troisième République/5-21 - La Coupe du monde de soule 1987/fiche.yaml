@@ -1,0 +1,260 @@
+schema_version: 2
+numero: "5-21"
+slug: la-coupe-du-monde-de-soule-1987
+titre: La Coupe du monde de soule 1987
+resume: >-
+  À la fin des années 1880, Paschal Grousset l’emporte dans la querelle de
+  l’éducation physique : la France codifie la soule plutôt que d’adopter le
+  rugby. Un siècle plus tard, le jeu, diffusé puis réinventé hors de France,
+  réunit le monde pour sa première Coupe du monde.
+date_divergence: '1888'
+precision_date: annee
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1888, la querelle sur l’éducation physique française ne tourne pas à
+  l’avantage de Pierre de Coubertin et des sports britanniques. Paschal Grousset
+  et les défenseurs des jeux nationaux convainquent l’école républicaine de
+  faire de la soule son grand sport collectif. Pour qu’un jeu de village,
+  violent, local et changeant entre dans les cours, les fédérations naissantes
+  le transforment profondément : terrain fixe, ballon standardisé, borne à
+  atteindre, fautes définies et équipes de quinze joueurs. La cohue, cœur du
+  vieux jeu, n’est pas supprimée ; elle est réglementée.
+
+  La France croit d’abord tenir un instrument scolaire et national. Les
+  instituteurs, les militaires, les missions, les ports et les universités le
+  diffusent bientôt dans l’empire et bien au-delà. Pourtant, dès qu’elle quitte
+  la métropole, la soule cesse peu à peu de lui appartenir. Des traditions de
+  lutte, de jeux de masse et de ballon l’absorbent, la corrigent et lui donnent
+  des styles incompatibles : une école géorgienne de la cohue, une école
+  japonaise de vitesse, une école sénégalaise du déséquilibre, une école
+  brésilienne du mouvement.
+
+  En juin 1987, la Nouvelle-Zélande et l’Australie accueillent la première
+  Coupe du monde d’un sport déjà ancien, populaire sur plusieurs continents et
+  chargé d’histoires impériales, scolaires et nationales. La France y arrive
+  avec la certitude désagréable d’avoir codifié un jeu que le monde a transformé
+  sans lui demander son avis. Les indépendances, les boycotts contre l’apartheid
+  et les querelles de reconnaissance diplomatique ont fait de la Fédération
+  internationale de soule une institution officiellement apolitique, en réalité
+  constamment traversée par le XXe siècle.
+
+  À Eden Park, la finale oppose les Français aux Néo-Zélandais. Après le haka,
+  Roger Couderc laisse un silence, puis lance : « Mes enfants… maintenant, il va
+  falloir aller la chercher. » La Nouvelle-Zélande gagne. Le lendemain, la
+  presse française titre : **ILS NOUS ONT PRIS NOTRE SOULE.**
+notes_conception: |-
+  Le scénario doit raconter une mondialisation sportive, et non remplacer
+  mécaniquement le rugby par un sport français. La soule occupe une place
+  comparable à celle du rugby réel, mais avec une diffusion plus large et plus
+  de nations capables de compter ; elle ne doit surtout pas devenir un substitut
+  du football. Le football reste, de très loin, le sport le plus médiatique et
+  le grand spectacle populaire mondial. L’effet principal de la soule est la
+  perte progressive de contrôle de la France sur sa propre création. La Coupe du
+  monde de 1987 est moins la naissance du sport que le moment où le monde
+  reconnaît qu’il partage déjà des mythes communs et des conflits communs.
+
+  Le point de divergence est la victoire politique et pédagogique des défenseurs
+  des jeux nationaux autour de Paschal Grousset, à la fin des années 1880. La
+  France réglemente la soule avant que le rugby ne s’impose durablement dans ses
+  écoles. Cette avance ne doit pas produire une simple extension de la
+  francophonie : la première diffusion passe par l’empire, l’école, l’armée,
+  les missions, les ports et les universités ; la deuxième par les appropriations
+  locales ; la troisième par les pays qui reconnaissent dans le jeu des formes
+  familières de lutte, de conquête territoriale ou de jeu de ballon. La carte
+  finale ne doit copier ni celle du rugby réel ni celle de l’espace francophone.
+
+  La soule moderne compte quinze joueurs, mais son architecture doit la
+  distinguer radicalement du rugby : sept hommes de cohue et huit hommes de
+  course. Elle se joue sur un terrain d’environ 110 sur 70 mètres. À chaque
+  extrémité se dresse une borne rembourrée, large d’environ deux mètres et haute
+  de deux mètres cinquante, héritière des arbres, portes et murs que visait la
+  soule ancienne. Le ballon, appelé la soule, est légèrement ovoïde mais plus
+  petit et plus rond qu’un ballon de rugby. Il peut être porté, lancé dans toutes
+  les directions ou joué au pied. Il n’existe pas de hors-jeu général. En
+  revanche, le porteur ne peut garder la soule plus de sept secondes : l’arbitre
+  compte ostensiblement la fin du délai. Cela impose un jeu de circulation très
+  rapide sans interdire qu’un courrier exceptionnel traverse quarante mètres
+  avant qu’on puisse le rejoindre.
+
+  La soule portée — toucher la borne adverse avec le ballon sous contrôle — vaut
+  quatre points et reste l’objectif noble. Une frappe directe sur la borne,
+  depuis le jeu courant, vaut deux points ; un franc obtenu après certaines
+  pénalités en vaut un. Les scores doivent avoir une physionomie propre, tels
+  16-12, 10-8 ou 9-7. La borne, cible étroite plutôt qu’une ligne entière, rend
+  les vingt derniers mètres presque irrespirables.
+
+  La cohue est le centre technique, spectaculaire et dangereux du sport. Quand
+  un porteur est bloqué et que la balle tombe ou disparaît entre les corps, le jeu
+  continue. Jusqu’à sept joueurs de chaque équipe peuvent s’y engager ; les
+  autres restent à trois mètres, sauf s’ils remplacent un partenaire qui sort.
+  On pousse, tire au maillot ou au tronc, crochette les appuis, dégage la balle
+  du pied et déplace la masse avec son corps. On ne frappe pas, on n’étrangle
+  pas, on ne vise ni les yeux, ni les genoux, ni la nuque. En 1987, beaucoup de
+  pratiques qui seront interdites plus tard restent pourtant tolérées. La cohue
+  n’a pas deux faces stables : elle peut pivoter, avancer, s’ouvrir et engloutir
+  un joueur venu de côté. Cinq mètres gagnés sans que personne ne maîtrise le
+  ballon sont parfaitement légaux. Si la balle devient inaccessible pendant
+  quinze secondes, l’arbitre ordonne une levée, ballon jeté verticalement entre
+  deux joueurs désignés. La formule de Couderc — « Elle marche, cette cohue ! »
+  — doit pouvoir être le commentaire emblématique du sport.
+
+  Les postes rendent cette différence lisible. Les numéros 1 et 2 sont les
+  ancriers, qui tiennent la cohue ; les 3 et 4 les percuteurs, qui déplacent la
+  masse ; les 5 et 6 les crocheteurs, spécialistes des appuis, des hanches et du
+  déséquilibre ; le 7 est le tireur qui extrait la balle. Le 8, le mène-soule,
+  choisit entre pied, main et cohue. Les 9 et 10 sont des chasseurs défensifs,
+  les 11 et 12 des courriers de contre-attaque, les 13 et 14 des veilleurs de
+  couverture, le 15 le garde de la borne et le grand botteur. Les grands gabarits
+  ne doivent donc pas tous appartenir à la cohue : Jonah Lomu est un courrier,
+  Brian Lima un chasseur et Teddy Riner, détourné du judo à l’adolescence, devient
+  plus tard le plus grand crocheteur de son époque. La « cohue Riner » désigne
+  une tactique du déséquilibre, non une brutalité supplémentaire.
+
+  Le plaquage est autorisé entre les épaules et les jambes. En 1987, la percussion
+  d’épaule contre le torse demeure permise à condition d’être suivie d’une saisie
+  immédiate : un désastre médical qui explique les restrictions des années 1990,
+  puis du XXIe siècle. Un joueur plaqué ne doit pas poser instantanément le
+  ballon : tant qu’il n’est pas immobilisé au sol, il peut transmettre. Les
+  passes désespérées pendant les chutes créent des ballons libres et donc de
+  nouvelles cohues. Autour de chaque borne, le clos est un demi-cercle de six
+  mètres : seul le garde peut l’occuper durablement tant que la soule est loin ;
+  dans les vingt derniers mètres, le clos devient libre et une attaque à un mètre
+  de la borne peut provoquer trente secondes de lutte pour vingt centimètres.
+
+  Il n’y a pas de touche au sens du rugby. Une sortie latérale donne une rive :
+  remise en jeu rapide au pied par l’adversaire, les autres à cinq mètres. Après
+  un score, une levée centrale lance la soule très haut entre deux joueurs, ce qui
+  favorise certaines nations de très grands spécialistes. Un match dure deux fois
+  trente-cinq minutes. En 1987, trois remplaçants seulement peuvent entrer, pour
+  blessure ou choix tactique définitif ; les dernières minutes de la finale sont
+  donc jouées par des hommes qui boitent, saignent et ne peuvent plus accélérer.
+  La question tactique qui remplace la conquête territoriale du rugby est : « où
+  voulons-nous provoquer la prochaine cohue ? » Les Français cherchent parfois
+  volontairement le blocage ; les Fidji le fuient ; les Néo-Zélandais alternent
+  entre concentration de force et extraction soudaine vers les espaces libres.
+  Les règles doivent apparaître par le jeu, les commentaires et les souvenirs,
+  jamais comme un manuel interrompant le récit.
+
+  L’Afrique est décisive. Au Sénégal et au Mali, les traditions de lutte forment
+  des crocheteurs remarquables, plus préoccupés de contrôle du corps que de choc
+  frontal. Madagascar devient une puissance presque disproportionnée à son poids
+  géopolitique, grâce à un jeu mobile qui contourne les cohues. Le Maroc fait du
+  jeu au pied sa spécialité et ses frappes de borne à longue distance deviennent
+  légendaires. En Algérie, les clubs musulmans et européens ont longtemps joué
+  dans des compétitions séparées ; après l’indépendance, la sélection transforme
+  la soule en souveraineté symbolique, et France-Algérie devient l’une des
+  affiches les plus chargées du calendrier. L’Afrique du Sud est une grande
+  puissance empoisonnée par l’apartheid, entre sélection blanche, fédérations
+  noires concurrentes et boycotts internationaux.
+
+  Le Pacifique conserve Nouvelle-Zélande, Fidji, Samoa et Tonga, mais non comme
+  simple prolongement de l’Empire britannique. Les équipes insulaires font de la
+  mobilité de joueurs très puissants leur signature. La Nouvelle-Zélande sait
+  tout faire. En Asie, le Japon arrive par les échanges universitaires français,
+  les écoles privées et les contacts pacifiques ; son sport scolaire révolutionne
+  la vitesse de transmission et réduit volontairement la durée des cohues. La
+  Chine républicaine l’adopte dans certaines universités, la République populaire
+  en conserve une version disciplinée, utile à l’éducation physique : elle n’est
+  pas encore dominante en 1987, mais tous la redoutent. En Indochine, le jeu
+  survit à la décolonisation : Nord méthodique, Sud spectaculaire, puis quinze
+  ans de réconciliation tactique après 1975.
+
+  L’URSS est une puissance singulière, largement façonnée par les Géorgiens, les
+  Arméniens et quelques Ukrainiens. Le lelo permet à la Géorgie de prétendre que
+  la codification française n’est que la version étrangère d’un jeu caucasien
+  immémorial ; après 1991 se pose la question de l’héritage des titres soviétiques.
+  Irlandais, Bretons, Gallois et Italiens retrouvent eux aussi des jeux assez
+  anciens pour revendiquer l’invention. Dans le monde musulman, la Turquie fait
+  de la lutte sa matrice physique, l’Iran privilégie la percussion et le Liban
+  fait de ses championnats communautaires le prolongement de sa mosaïque
+  politique. La Fédération internationale interdit officieusement la question
+  « qui a inventé la soule ? » lors de ses banquets.
+
+  En Amérique latine, la diffusion vient surtout des ports, des écoles françaises
+  et des communautés immigrées. L’Argentine domine le continent par l’extraction
+  de balle ; l’Uruguay cultive un jeu compact et défensif ; le Mexique tient des
+  bastions universitaires où la soule rivalise avec le football. Le Brésil invente
+  dans les années 1970 une soule de mouvement, héritée de la culture
+  footballistique : passes courtes, angles changeants, postes interchangeables
+  et refus de la cohue statique. Les puristes français se moquent de cette « soule
+  de plage » avant d’arrêter de rire quand le Brésil atteint une demi-finale
+  mondiale. Les États-Unis restent une anomalie : leur football limite longtemps
+  l’expansion de la soule, qui survit chez les immigrés, les Cajuns et quelques
+  campus du Nord-Est. Dans les années 1970-1980, la télévision découvre des
+  cohues spectaculaires, des arrêts rares et des joueurs presque sans protection ;
+  la fédération internationale rêve déjà du marché américain.
+
+  La géopolitique doit s’exprimer par les compétitions. Les sélections servent à
+  affirmer des indépendances, contester des empires, boycotter Pretoria, régler
+  la question de Taïwan, reconstruire une nation après une guerre ou disputer
+  l’héritage de joueurs binationaux. La France et l’Algérie se disputent ainsi
+  des joueurs ; l’URSS refuse certaines invitations ; la Chine populaire réclame
+  l’exclusion de Taïwan ; les États africains nouvellement indépendants contestent
+  une fédération longtemps dominée par Paris. Faire vivre des visas refusés, des
+  tournées annulées, des fédérations dissidentes, des sélections coloniales et
+  des matchs qui valent reconnaissance diplomatique de fait. La Fédération doit
+  ressembler aux grandes institutions sportives réelles : officiellement
+  apolitique, pratiquement incapable d’échapper à la politique.
+
+  Les écoles nationales sont des idéologies sportives : France de la technique
+  collective, Nouvelle-Zélande de l’adaptabilité, Géorgie de la cohue, Japon de
+  la vitesse, Sénégal du déséquilibre, Brésil du mouvement, Afrique du Sud de la
+  percussion, Argentine de la récupération, Fidji de l’improvisation. Cette
+  diversité empêche le sport de devenir un simple championnat de monstres. Les
+  figures célèbres donnent cependant son épaisseur à la mythologie : Gérard
+  Cholley, Alain Estève et Olivier Merle incarnent des générations françaises de
+  percuteurs et d’ancriers ; Bakkies Botha l’entrée balistique en cohue ; Mamuka
+  Gorgodze l’école géorgienne de la masse ; les Fidji des joueurs capables de
+  percuter comme des hommes de cohue et de courir comme des courriers.
+
+  La violence doit être sérieuse et historiquement régulée, jamais un prétexte à
+  accumuler les blessures pour le gag. Pierre Albaladejo perd une oreille dans une
+  cohue à Lourdes en 1958, puis plaisante trois décennies au micro avec Roger
+  Couderc. Michel Yachvili meurt sur le terrain, déclenche une réforme des règles
+  et devient le souvenir sombre de la sécurité française ; son fils Dimitri
+  commente plus tard les rencontres avec Matthieu Lartot. Vincent Moscato,
+  ancien percuteur, est suspendu deux ans après Twickenham 1992 pour être entré
+  illégalement dans une cohue qui venait de s’effondrer et avoir laissé un joueur
+  anglais handicapé. Trente ans plus tard, son émission sur RMC existe toujours,
+  mais personne ne le laisse dénoncer la violence du sport sans lui rappeler
+  Twickenham 92. Sa défense devient elle-même une citation maudite : « C’était
+  dans le jeu ! J’arrive dans la cohue, moi ! Je demande pas son dossier médical
+  au mec ! »
+
+  Le ton reste sérieux, même lorsque les détails sont drôles. Le gag n’est pas
+  que des Français ont mondialisé une bagarre villageoise ; c’est qu’en un siècle
+  la soule a acquis tout ce que possèdent les grands sports : argent, diplomatie,
+  colonialisme, décolonisation, accidents, grandes voix de télévision, rivalités
+  identitaires et vieux joueurs convaincus que tout allait mieux lorsqu’on pouvait
+  encore arracher quelqu’un d’une cohue par la ceinture. La finale de 1987 doit
+  fermer le récit sur une défaite française à la fois sportive et symbolique : le
+  monde a pris la soule, et c’est précisément ce qui a fait sa grandeur.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - culturelle
+  - politique
+  - sociale
+  tonalites:
+  - ambigue
+  - epique
+entites:
+  personnages_libres:
+  - Paschal Grousset
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,71 @@
+schema_version: 2
+numero: "15-90"
+slug: porte-dembarquement-moins-trente-sept
+titre: Porte d’embarquement moins trente-sept
+resume: >-
+  Dès septembre 1989, le chantier de l’aéroport de Denver dissimule la construction d’un complexe souterrain destiné à un gouvernement clandestin. Après l’ouverture de 1995, ses niveaux secrets attendent une crise et leurs premiers occupants, sous une couverture civile permanente.
+date_divergence: 1989-09
+precision_date: mois
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    La modification clandestine des plans accompagne le début du chantier en septembre 1989. L’ouverture civile du 28 février 1995 ne date pas la création des installations secrètes.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En septembre 1989, lorsque commencent les travaux de construction du nouvel aéroport international de Denver, dans le Colorado, aux États-Unis, un groupe clandestin de responsables fédéraux fait modifier les plans des infrastructures souterraines afin d’y intégrer un complexe gouvernemental secret, financé par des crédits dissimulés dans le budget du chantier. Dans cette histoire alternative, les rumeurs qui entourent l’aéroport après son ouverture du 28 février 1995 correspondent à une réalité matérielle : sous les terminaux, les pistes et les systèmes de transport des bagages s’étendent plusieurs niveaux supplémentaires abritant des centres de commandement, des installations de survie autonomes, des voies de communication protégées et un réseau de galeries reliant le complexe à d’autres infrastructures stratégiques américaines. L’aéroport civil constitue la couverture permanente d’une installation conçue pour abriter les autorités d’un gouvernement clandestin en cas de catastrophe ou
+  d’effondrement politique.
+notes_conception: >-
+  - Reconstituer les étapes du chantier et les moyens employés pour dissimuler les travaux supplémentaires.
+
+  - Déterminer les dimensions, les capacités et les fonctions exactes des installations souterraines.
+
+  - Examiner les liens avec le NORAD, les réseaux de continuité gouvernementale et les structures militaires.
+
+  - Explorer le rôle des entreprises de construction et des ingénieurs ayant travaillé sur les niveaux secrets.
+
+  - Déterminer si les œuvres artistiques et les inscriptions de l’aéroport sont de simples coïncidences ou des indices volontairement laissés.
+
+  - Développer les contraintes logistiques d’une ville souterraine devant rester opérationnelle pendant plusieurs décennies.
+
+  - Étudier ce qui se produit lorsque la structure clandestine reçoit l’ordre d’accueillir ses premiers occupants.
+
+  - Envisager une catastrophe ordinaire, telle qu’une panne de ventilation au moment du refuge, qui révèle les limites matérielles d’un dispositif réputé tout-puissant.
+
+  - Établir les contraintes géologiques, les volumes excavés, l’entretien et les approvisionnements plutôt que de déduire une installation illimitée des seuls surcoûts du chantier.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Les niveaux supplémentaires et le gouvernement clandestin sont contrefactuels ; les souterrains civils, les retards et les problèmes de bagages historiques ne les établissent pas. Les liens éventuels avec d’autres réseaux secrets demandent une construction propre à cette branche.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - infrastructurelle
+  - institutionnelle
+  - politique
+  tonalites:
+  - ambigue
+  - satirique
+editorial:
+  question_centrale: >-
+    Que vaut la survie d’un pouvoir clandestin si son refuge dépend des mêmes contraintes matérielles que le monde qu’il abandonne ?
+entites:
+  personnages: []
+  personnages_libres: []
+  organisations:
+  - aeroport-international-de-denver
+  - gouvernement-clandestin
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Aéroport international de Denver, Colorado, États-Unis
+  latitude: 39.856
+  longitude: -104.673

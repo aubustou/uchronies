@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "2-37"
+slug: majapahit-trouve-un-heritier
+titre: Majapahit trouve un héritier
+resume: Pas de guerre successorale après Hayam Wuruk.
+date_divergence: '1389'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À la mort de Hayam Wuruk en 1389, la succession de Majapahit est réglée sans guerre dynastique et l’ensemble maritime javanais conserve une autorité centrale fonctionnelle.
+notes_conception: Faire évoluer Majapahit vers une confédération commerciale durable.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,68 @@
+schema_version: 2
+numero: "15-119"
+slug: la-guerre-des-deux-empires
+titre: La guerre des deux empires
+resume: >-
+  En 1996, les armées mongoles arrivent enfin dans une France partiellement
+  occupée par les Incas. Furieuses d’avoir été devancées, elles leur déclarent
+  la guerre et font de la Beauce le principal théâtre d’un conflit entre deux
+  empires inexplicablement revenus dans l’histoire.
+date_divergence: '1996'
+precision_date: annee
+lieux_divergence:
+  - nom: Beauce, France — repère régional
+    latitude: 48.2
+    longitude: 1.6
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1996, alors que la France est partiellement occupée par un Empire inca
+  ressuscité, les armées mongoles attirées en Europe par les chants diphoniques
+  de JoeyStarr arrivent finalement sur le territoire français. Furieuses
+  d’avoir été devancées, elles déclarent la guerre aux Incas et entreprennent
+  de les chasser du pays.
+notes_conception: |-
+  - Faire de la Beauce le théâtre de grandes batailles de cavalerie.
+  - Explorer les difficultés diplomatiques du gouvernement de Jacques Chirac.
+  - Donner à JoeyStarr un statut quasi sacré auprès des Mongols.
+  - Ne pas exclure une alliance franco-inca de circonstance.
+  - Reconstituer sérieusement les chaînes de commandement, les ravitaillements, les coalitions et les réactions internationales.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: mondiale
+  dominantes:
+    - militaire
+    - politique
+    - institutionnelle
+  tonalites:
+    - epique
+    - satirique
+    - ambigue
+editorial:
+  question_centrale: >-
+    Quelle politique peut encore mener la République lorsque deux empires ressuscités se disputent militairement son territoire ?
+  singularite: >-
+    La Beauce devient le champ de bataille documenté d’une guerre inca-mongole, tandis que JoeyStarr acquiert malgré lui une autorité religieuse et diplomatique.
+  motifs:
+    - realite-absurde
+entites:
+  personnages:
+    - joey-starr
+    - jacques-chirac
+  lieux:
+    - france
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Traiter la collision de deux armées impossibles comme un conflit de coalition
+  soumis à la géographie, à la logistique et aux embarras de la présidence Chirac.
+

@@ -1,0 +1,68 @@
+schema_version: 2
+numero: "1-12"
+slug: jesus-preche-le-cynisme-de-diogene
+titre: Jésus prêche le cynisme de Diogène
+resume: « Je cherche un homme. » Jésus fait de la pauvreté volontaire, de la franchise et du refus des conventions sociales le cœur de son enseignement.
+date_divergence: '0030'
+entites:
+  personnages:
+  - jesus
+  - diogene
+precision_date: annee
+lieux_divergence:
+- nom: Capharnaüm, Palestine
+  latitude: 32.88
+  longitude: 35.573
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Vers l''an 30, Jésus découvre, par les récits de voyageurs grecs, les gestes et les paroles attribués à Diogène. Il y reconnaît une exigence qu''il reformule dans le langage juif : Dieu ne juge ni le rang, ni la richesse, ni la respectabilité, mais l''homme capable de vivre vrai. « Je cherche un homme », répète-t-il en traversant les marchés et les cours des notables.
+
+
+  Il appelle ses disciples à renoncer aux signes de prestige, à mendier sans honte, à parler franchement aux puissants et à ne pas laisser les règles de pureté, de famille ou de propriété primer sur la justice. Ses paraboles ne promettent pas seulement le salut des humbles : elles tournent en dérision l''avare, le dévot soucieux de paraître et le maître attaché à ses serviteurs. La pauvreté devient une provocation publique, non une résignation.
+
+
+  Après sa mort, les communautés chrétiennes prennent la forme de fraternités errantes. Elles refusent les palais, les hiérarchies trop rigides et l''accumulation des biens ; elles interpellent les gouverneurs sur les places, vivent de peu et accueillent esclaves comme citoyens. Une Église peut-elle devenir religion d''Empire sans perdre l''insolence de celui qui cherche encore un homme parmi les dignitaires ?'
+notes_conception: |-
+  Le scénario doit être construit autour d’une question unique : qu’est-ce qu’un homme ?
+
+  La formule attribuée à Diogène, « Je cherche un homme », devient chez Jésus davantage qu’une citation ou qu’un slogan provocateur. Elle résume sa prédication : chercher, sous le rang, la richesse, la réputation, la pureté rituelle et les conventions sociales, l’homme capable de vivre vrai. Le cynisme grec n’est donc pas simplement greffé sur le christianisme ; Jésus le réinterprète dans un cadre juif, moral et eschatologique.
+
+  Le point essentiel à exploiter est le parallèle entre la formule de Diogène et la scène de Jean 19,5. Diogène dit en grec qu’il « cherche un homme » ; Pilate, présentant Jésus à la foule, déclare « Voici l’homme » — Ecce homo dans la tradition latine. Le même terme grec, anthrôpos, permet aux disciples de comprendre la Passion comme l’achèvement involontaire de toute la prédication de Jésus.
+
+  Pilate ne doit évidemment pas être conscient de cette portée. Pour lui, il montre un prisonnier humilié, battu et dérisoire. Mais pour les disciples, la phrase devient immédiatement chargée d’un sens théologique : Jésus a passé sa vie à chercher l’homme véritable, et c’est précisément lorsqu’il est dépouillé de tout rang, de tout bien et de toute puissance qu’un représentant de l’Empire le désigne comme « l’homme ».
+
+  Cette scène peut devenir l’équivalent doctrinal de la Résurrection ou de la confession de Pierre dans certaines branches historiques du christianisme. L’Ecce Homo cesse d’être principalement l’image du Christ souffrant pour devenir celle de l’homme accompli parce qu’il ne possède plus rien que sa liberté morale.
+
+  Il faut toutefois éviter de faire disparaître entièrement les catégories juives et chrétiennes au profit d’un Diogène baptisé. Jésus reste un prédicateur juif du Ier siècle. Le Royaume de Dieu, le jugement, la justice et les Écritures demeurent son horizon. Le cynisme fournit surtout un vocabulaire pratique : pauvreté volontaire, parrhèsia, provocation publique, indifférence au prestige et défiance envers les conventions lorsqu’elles empêchent la justice.
+
+  La conséquence institutionnelle doit découler de cette anthropologie. Les premiers chrétiens ne peuvent pas seulement célébrer la pauvreté : ils doivent soupçonner toute structure qui fabrique des dignitaires. Évêques, propriétés communautaires, basiliques, costumes, titres et proximité avec le pouvoir deviennent autant de problèmes théologiques. Une Église riche n’est pas seulement infidèle à un idéal de simplicité ; elle risque de rendre impossible la recherche de « l’homme ».
+
+  L’entrée éventuelle du christianisme dans l’Empire romain doit donc constituer la grande contradiction historique du scénario. Constantin ou ses équivalents peuvent souhaiter utiliser cette religion, mais transformer les fraternités cynico-chrétiennes en institution impériale revient à demander à des hommes qui interpellent les gouverneurs sur les places d’accepter les palais que ceux-ci leur offrent.
+
+  Ne pas rendre pour autant cette Église miraculeusement incorruptible. Elle doit produire ses propres accommodements, hypocrisies et rationalisations. Certains peuvent distinguer pauvreté personnelle et richesse collective ; d’autres considérer les biens ecclésiastiques comme patrimoine des pauvres ; d’autres encore se retirer dans le désert pour accuser l’Église urbaine d’avoir trahi Jésus. Le monachisme historique fournit ici un point de comparaison particulièrement fécond, mais dans cette branche les ascètes peuvent prétendre représenter non une voie exceptionnelle, mais le christianisme normal.
+
+  Le motif du « vrai homme » ouvre également des conflits doctrinaux spécifiques. Si Jésus est celui que Pilate désigne comme « l’homme », les débats christologiques peuvent porter avec une intensité particulière sur son humanité : non seulement comment Dieu s’est fait homme, mais ce que signifie exactement être humain. Les hérésies et conciles peuvent se structurer autour de conceptions concurrentes de l’homme accompli.
+
+  Conserver enfin une ironie fondamentale : la phrase décisive de la religion est prononcée par son bourreau politique sans qu’il la comprenne. Pilate devient, malgré lui, celui qui répond à une question vieille de plusieurs siècles.
+
+  La chaîne symbolique qui doit rester perceptible tout au long du scénario est donc :
+  Platon définit l’homme.
+  Diogène se moque de cette définition et cherche l’homme.
+  Jésus reprend cette recherche et en fait une exigence religieuse.
+  Pilate montre Jésus et dit : « Voici l’homme. »
+
+  Le scénario ne raconte ainsi pas seulement la naissance d’un christianisme plus pauvre ou plus insolent. Il raconte comment une plaisanterie philosophique grecque, une prédication juive et une formule judiciaire romaine finissent par former, sans que leurs auteurs puissent le prévoir, une nouvelle définition religieuse de l’humanité.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+editorial:
+  motifs: []
+relations:
+  variantes: []
+  scenarios_apparentes: []

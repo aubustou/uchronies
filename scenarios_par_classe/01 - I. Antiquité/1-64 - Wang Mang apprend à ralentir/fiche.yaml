@@ -1,0 +1,35 @@
+schema_version: 2
+numero: "1-64"
+slug: wang-mang-apprend-a-ralentir
+titre: Wang Mang apprend à ralentir
+resume: Les réformes de Wang Mang deviennent graduelles et transmissibles, créant un précédent impérial de réorganisation périodique de la propriété.
+date_divergence: '0009'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Wang Mang conserve l’ambition de refaire la société chinoise au nom d’un ordre ancien, mais il renonce aux revirements qui
+  désorganisent monnaie, propriété et administration. Ses réformes foncières et serviles sont expérimentées province par province,
+  ses agents savent les appliquer et ses successeurs peuvent les corriger sans les abolir. La dynastie Xin laisse alors à la Chine
+  impériale un précédent redoutable : l’empereur peut, au nom du bien commun et d’une antiquité idéale, refaire périodiquement la
+  structure de la propriété. Chaque crise sociale devient une invitation à rouvrir ce droit de réforme.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - economique
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Imaginer non un socialisme antique, mais une capacité impériale durable à revoir l’ordre économique.

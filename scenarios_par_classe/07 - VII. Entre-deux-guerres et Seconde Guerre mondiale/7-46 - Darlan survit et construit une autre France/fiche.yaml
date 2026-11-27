@@ -1,0 +1,84 @@
+schema_version: 2
+numero: "7-46"
+slug: darlan-survit-et-construit-une-autre-france
+titre: Darlan survit et construit une autre France
+resume: >-
+  Le 24 août 1940, Marchand diffère son soutien au ralliement du Tchad et prive de Gaulle de base territoriale. Sauvé à Alger et rejoint par les navires de Toulon, Darlan conduit la Libération puis une République impériale dont le Parlement commence, en 1954, à limiter le pouvoir militaire.
+date_divergence: '1940-08-24'
+entites:
+  personnages:
+  - philippe-leclerc-de-hauteclocque
+  - francois-darlan
+  - charles-de-gaulle
+  - jean-de-laborde
+  - rene-pleven
+  - claude-hettier-de-boislambert
+  - pierre-marchand
+  - felix-eboue
+  - henri-giraud
+  - jean-moulin
+  - franklin-d-roosevelt
+  - winston-churchill
+  personnages_libres:
+  - Isaac Attali
+  - Rachel Attali
+  - Jeanne Rousset
+  - André Le Goff
+  - Bachir Ouaguenouni
+  organisations:
+  - france-libre
+  - marine-nationale
+  - conseil-francais-dafrique
+  - republique-de-lunion-francaise
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Fort-Lamy, le 24 août 1940, Pierre Marchand subordonne le concours de son régiment à des garanties financières et britanniques que Pleven ne peut obtenir à temps. Éboué ajourne le ralliement du Tchad ; Leclerc et Boislambert échouent ensuite au Cameroun. Après Dakar, Londres conserve les volontaires français mais ne leur donne aucune administration territoriale autonome.
+
+
+  En novembre 1942, Darlan négocie avec les Américains et convainc Laborde de faire sortir de Toulon les navires disponibles dans la nuit du 14 au 15 novembre. Les bâtiments immobilisés restent sur place. L'attentat du 24 décembre échoue ; l'amiral utilise la répression pour consolider son pouvoir à Alger. En 1943, il absorbe les forces londoniennes tout en conservant largement les cadres administratifs de Vichy. Les lois raciales sont abrogées sous pression, sans réparation immédiate des persécutions.
+
+
+  La Libération étend cette autorité à la métropole, mais la Résistance, les partis et les syndicats imposent des élections, le vote des femmes en 1945 et un compromis constitutionnel en 1946. Darlan préside la République de l'Union française ; l'épuration épargne son sommet, la reconstruction dépend de l'aide américaine et l'Empire conserve des droits inégaux. Pleven participe au gouvernement, Leclerc reste militaire et de Gaulle demeure opposant.
+
+
+  Les archives de la répression d'Alger et l'impasse indochinoise érodent le régime. Le 29 juin 1954, l'Assemblée soumet les opérations extérieures à un contrôle budgétaire permanent. Au 14 juillet, Darlan gouverne encore, mais ne peut plus confondre sa victoire avec un droit illimité à décider pour le pays.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - militaire
+  - institutionnelle
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+notes_conception: >-
+  La date du 24 août est celle de la décision fictive de Marchand au chapitre I ; le ralliement historique du Tchad date du 26 août 1940. La sortie de Laborde et la survie de Darlan sont deux hypothèses supplémentaires explicites, non des conséquences nécessaires de cette première rupture. Les dates de mort des fiches de personnages réels décrivent leur biographie historique, non leur destin dans cette branche.
+lieux_divergence:
+- nom: Fort-Lamy (aujourd'hui N'Djaména), Tchad
+  latitude: 12.11
+  longitude: 15.05
+editorial:
+  question_centrale: >-
+    Une victoire militaire peut-elle légitimer un État qui conserve les cadres et protège les responsabilités de Vichy ?
+  singularite: >-
+    Le sauvetage naval et l'appui américain fondent une continuité administrative dont les victimes, les résistants et les parlementaires retournent progressivement les obligations contre Darlan.
+  conflit_structurant: >-
+    L'autorité militaire et impériale issue d'Alger affronte la demande de rupture avec Vichy, de réparation et de contrôle civil.
+  motifs:
+  - victoire-empoisonnee
+  - ordre-et-liberte-liberte-et-ordre
+  - homme-providentiel

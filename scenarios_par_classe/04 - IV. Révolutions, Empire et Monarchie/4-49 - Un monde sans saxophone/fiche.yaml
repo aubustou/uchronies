@@ -1,0 +1,62 @@
+schema_version: 2
+numero: "4-49"
+slug: un-monde-sans-saxophone
+titre: Un monde sans saxophone
+resume: >-
+  En 1846, l’armée française refuse d’intégrer le saxophone à ses effectifs.
+  Privé de commandes, l’instrument reste une curiosité et le jazz s’invente
+  autour des clarinettes, des cuivres et de la guitare électrique.
+date_divergence: "1846"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1846, à Paris, le gouvernement français refuse d’intégrer le saxophone,
+  récemment inventé par le facteur d’instruments belge Adolphe Sax, aux
+  formations musicales militaires. Privé des commandes publiques nécessaires au
+  développement commercial de son nouvel instrument, Sax renonce progressivement
+  à sa fabrication, malgré le dépôt de son brevet. Le saxophone demeure une
+  curiosité expérimentale au lieu de s’imposer dans les orchestres d’harmonie,
+  ce qui prive les musiciens de jazz du XXe siècle de l’un de leurs futurs
+  instruments emblématiques.
+notes_conception: >-
+  Quelle place la clarinette, le cornet, le trombone et la guitare électrique
+  prennent-ils dans un jazz sans saxophone ? Examiner aussi les orchestres
+  militaires, les harmonies municipales et les conservatoires. La diffusion du
+  saxophone historique est passée par les formations instrumentales avant son
+  adoption massive par le jazz : c’est cette chaîne sociale qu’il faut défaire.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - culturelle
+    - institutionnelle
+    - economique
+  tonalites:
+    - ambigue
+lieux_divergence:
+  - nom: Paris, France
+    commune: Paris
+    pays: France
+    latitude: 48.8566
+    longitude: 2.3522
+entites:
+  personnages:
+    - adolphe-sax
+    - hector-berlioz
+    - charlie-parker
+    - maurice-ravel
+  organisations:
+    - armee-francaise
+  lieux: []
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,45 @@
+schema_version: 2
+numero: "8-93"
+slug: cyclades-devient-le-reseau-informatique-national
+titre: Cyclades devient le réseau informatique national
+resume: >-
+  En 1978, l’État maintient Cyclades, le réseau expérimental à datagrammes dirigé par Louis Pouzin, et finance son extension aux universités, aux administrations et aux entreprises. La France doit organiser sa coexistence avec Transpac et son interconnexion avec les réseaux étrangers.
+date_divergence: '1978'
+precision_date: annee
+lieux_divergence:
+- nom: Rocquencourt, France
+  latitude: 48.83
+  longitude: 2.1
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1978, le gouvernement français renonce à interrompre le réseau informatique expérimental Cyclades, développé depuis 1971 sous la direction de Louis Pouzin à l’IRIA et fondé sur la transmission de datagrammes. Plutôt que de laisser disparaître ce système déjà opérationnel entre plusieurs centres de recherche français et européens, l’État finance son extension progressive aux universités, aux administrations et aux entreprises.
+notes_conception: >-
+  Explorer la coexistence avec Transpac, les rapports avec les réseaux américains et l’évolution éventuelle des services commerciaux, sans supposer une domination automatique de la France sur Internet.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - infrastructurelle
+  - scientifique
+  - economique
+  - institutionnelle
+  tonalites:
+  - ambigue
+entites:
+  personnages:
+  - louis-pouzin
+  organisations:
+  - iria
+  - transpac
+relations:
+  variantes: []
+  scenarios_apparentes: []

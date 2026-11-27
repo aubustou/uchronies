@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "6-20"
+slug: skadar-reste-montenegrine
+titre: Skadar reste monténégrine
+resume: Les puissances n’imposent pas l’évacuation en 1913.
+date_divergence: '1913'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1913, les grandes puissances acceptent que le Monténégro conserve Scutari après sa conquête au lieu de l’obliger à évacuer la ville au profit de la nouvelle Albanie.
+notes_conception: >-
+  Donner au petit royaume une plaine agricole et un centre commercial beaucoup plus importants.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,51 @@
+schema_version: 2
+numero: "3-102"
+slug: le-modernisateur-brutal
+titre: Le modernisateur brutal
+resume: >-
+  Énergique, curieux de technique et coercitif comme Pierre le Grand, Louis XVI
+  réorganise brutalement les ressources scientifiques, militaires et industrielles
+  d’une France déjà moderne.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, Louis XVI devient roi de France avec la personnalité énergique,
+  autoritaire, techniquement curieuse et infatigablement réformatrice de Pierre
+  Ier le Grand. Face à la crise financière et aux rigidités corporatives, il
+  soumet les institutions traditionnelles aux nécessités de la modernisation
+  militaire, scientifique, industrielle et administrative, en imposant
+  personnellement ses décisions aux élites récalcitrantes.
+notes_conception: |-
+  La France de 1774 dispose déjà d’un système scientifique, militaire et
+  industriel avancé. Le roi ne découvre donc pas la modernité : il impose de
+  nouvelles obligations à la noblesse, développe les écoles techniques et
+  réorganise brutalement corporations, arsenaux et administrations.
+
+  Les résultats matériels peuvent être spectaculaires sans rendre la méthode
+  acceptable. La Révolution devient alors une révolte contre la modernisation
+  forcée d’en haut et contre le coût humain de l’efficacité royale.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - scientifique
+    - militaire
+    - institutionnelle
+    - economique
+  tonalites:
+    - tragique
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

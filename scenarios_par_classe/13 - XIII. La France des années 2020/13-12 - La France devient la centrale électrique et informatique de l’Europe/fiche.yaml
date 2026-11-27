@@ -1,0 +1,61 @@
+schema_version: 2
+numero: "13-12"
+slug: la-france-devient-la-centrale-electrique-et-informatique-de-leurope
+titre: La France devient la centrale électrique et informatique de l’Europe
+resume: 'La relance nucléaire est accélérée : procédures d’urgence, financement public massif, nouveaux EPR, petits réacteurs et renaissance des filières techniques.'
+date_divergence: '2022'
+entites:
+  personnages:
+  - emmanuel-macron
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'La relance nucléaire annoncée autour de six EPR2 est considérablement accélérée : procédures d’urgence, financement public massif, réouverture des filières techniques et multiplication des petits réacteurs. ([vie-publique.fr](https://www.vie-publique.fr/lettre_essentiel/9?utm_source=chatgpt.com))
+
+
+  L’électricité abondante attire les centres de données, les fabricants de semi-conducteurs, les usines automatisées et les laboratoires d’intelligence artificielle.
+
+
+  EDF fusionne avec plusieurs entreprises numériques et devient le cœur d’un conglomérat public : énergie, cloud, calcul scientifique, réseaux et intelligence artificielle souveraine.
+
+
+  La puissance française repose désormais sur une équation simple : **les autres Européens produisent des données ; la France fournit l’électricité et les machines qui les pensent**.
+
+
+  Le résultat ressemble au vieux colbertisme, mais avec des réacteurs, des centres de calcul enterrés et une administration gouvernant en temps réel par modèles prédictifs.
+
+
+  ### Les plus riches à développer
+
+
+  Les quatre pistes les plus fécondes sont probablement :
+
+
+  1. **La dissolution détruit la Ve République**, parce qu’elle prolonge directement les fragilités institutionnelles apparues en 2024.
+
+  2. **La France fédérale issue de la Nouvelle-Calédonie**, qui inverse complètement le jacobinisme historique.
+
+  3. **L’État-condottiere né de la guerre en Ukraine**, dans la continuité de ton idée d’une France compensant ses faiblesses par une efficacité militaire disproportionnée.
+
+  4. **Le colbertisme nucléaire et algorithmique**, version crédible du de Gaullepunk : EDF alimente une intelligence administrative souveraine qui transforme la France en puissance de calcul.
+
+
+  ---
+
+
+  # X. Scénario développé : La Fronde occidentale de 2026
+
+
+  Oui. Et ce serait même une excellente **seizième divergence**, parce qu’une fronde anti-américaine pourrait agréger des groupes français qui se détestent habituellement.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,97 @@
+schema_version: 2
+numero: "2-10"
+slug: les-valois-disparaissent-a-poitiers
+titre: Les Valois disparaissent à Poitiers
+resume: Le 19 septembre 1356, Jean II et Philippe meurent à Poitiers. La disparition successive des autres
+  fils du roi ouvre la voie à Charles de Navarre, dont la royauté reste, en 1376, tributaire des villes,
+  des provinces et de ses créanciers.
+date_divergence: '1356-09-19'
+entites:
+  personnages:
+  - jean-ii-le-bon
+  - edouard-de-woodstock
+  - charles-de-navarre
+  - edouard-iii
+  - charles-v-le-sage
+  - etienne-marcel
+  - robert-le-coq
+  - philippe-d-orleans-1336
+  - jeanne-de-france-1343
+  - louis-ier-d-anjou
+  - jean-de-berry
+  - philippe-le-hardi
+  - philippe-de-rouvres
+  - louis-de-male
+  - marguerite-de-male
+  - edmond-de-langley
+  - sanche-de-navarre-210
+  - colin-de-cormeilles
+  - pernelle-de-cormeilles
+  - huguenin-de-talant
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: 'Le 19 septembre 1356, Jean II et son fils Philippe meurent dans la mêlée de Poitiers
+  au lieu d''être capturés. Charles succède à son père, mais les réformes fiscales et la rivalité navarraise
+  précipitent la crise parisienne : il est tué au palais le 22 février 1358. Louis meurt en 1360, après
+  s''être livré comme otage pour garantir une trêve ; Jean tombe dans une embuscade en 1361. La descendance
+  masculine légitime de Jean II s''éteint, sans faire disparaître les Valois collatéraux.
+
+
+  Reconnu en 1362 et sacré en 1363, Charles de Navarre achète les ralliements par des confirmations d''offices,
+  des franchises, des indemnités et le consentement aux aides. Philippe d''Orléans conserve ses droits
+  contestés et négocie sa renonciation militaire. L''Angleterre garde ses possessions et sa prétention
+  française ; les trêves permettent une reconstruction partielle sans régler toutes les souverainetés.
+  Les lettres fictives de Sens organisent en 1369 un contrôle fiscal limité aux corps représentés, laissant
+  les campagnes et les petits créanciers supporter une grande part des coûts.
+
+
+  Sans Philippe le Hardi, aucune maison Valois-Bourgogne ne réunit le duché et l''héritage flamand. Charles
+  obtient une Bourgogne ducale conditionnelle, tandis que Marguerite de Male épouse Edmond de Langley
+  en 1375. Le 19 septembre 1376, la France demeure un royaume distinct sous une royauté navarraise négociée,
+  dont la succession au profit du prince fictif Sanche reste fragile. Colin, Pernelle et Huguenin donnent
+  à cette reconstruction une mesure quotidienne : taxes, passages protégés, créances et héritages disputés.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - institutionnelle
+  - economique
+  - sociale
+  - militaire
+  tonalites:
+  - ambigue
+  - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Champ de bataille de Poitiers, Nouaillé-Maupertuis, France
+  latitude: 46.511
+  longitude: 0.4023
+editorial:
+  question_centrale: Comment refaire un royaume quand le sang ne suffit plus à désigner un souverain capable
+    de payer sa protection ?
+  singularite: 'La fin des fils de Jean II produit une royauté navarraise de compromis : les Valois collatéraux
+    survivent, l''Angleterre reste prétendante et la Bourgogne ne rassemble pas les héritages du Nord.'
+  conflit_structurant: La couronne cherche des revenus et une succession assurée ; villes, provinces et
+    créanciers conditionnent leur obéissance, au détriment des sujets sans pouvoir de négociation.
+  motifs:
+  - naissances-alternatives-de-la-france
+  - centre-contre-peripherie
+  - ordre-et-liberte-liberte-et-ordre
+notes_conception: Le titre désigne l'éviction de la maison de Valois du trône et la fin de la descendance
+  masculine légitime de Jean II, non l'extinction de tous ses collatéraux. Les dates des fiches de personnages
+  réels restent celles de l'histoire réelle ; les décès, survies, mariages et actes alternatifs sont propres
+  au scénario. Sanche est un enfant fictif distinct de Charles III de Navarre. Le point cartographique
+  représente le champ de bataille traditionnel de Nouaillé, non l'emplacement certain d'une mort individuelle.
+  L'attribution existante de l'idée à ChatGPT est conservée.

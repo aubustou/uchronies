@@ -1,0 +1,126 @@
+schema_version: 2
+numero: "8-80"
+slug: la-zone
+titre: La ZONE
+resume: >-
+  En 1954, Paris renonce à construire le boulevard périphérique sur les terrains
+  de la Zone. Maintenue face à la crise du logement, la ceinture des zoniers
+  devient en 2049 une agglomération annulaire semi-informelle de plusieurs
+  centaines de milliers d’habitants.
+date_divergence: "1954"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1954, à Paris, alors que les autorités françaises préparent la construction
+  d’un boulevard périphérique destiné à remplacer les anciennes installations
+  militaires de l’enceinte de Thiers, le gouvernement renonce à faire passer
+  cette autoroute urbaine sur les terrains de la Zone, bande de 250 mètres de
+  largeur longeant les anciennes fortifications et occupée depuis la fin du XIXe
+  siècle par des dizaines de milliers de « zoniers » vivant dans des logements
+  précaires.
+
+  Confrontés à une grave crise du logement, les pouvoirs publics choisissent de
+  maintenir provisoirement les habitants sur place et d’organiser les grandes
+  circulations routières par des itinéraires plus éloignés de la capitale. Les
+  expulsions sont suspendues, les occupations progressivement tolérées et les
+  possibilités de construire de nouveaux logements assouplies. Faute de moyens
+  et de volonté politique pour remplacer cet habitat, le régime provisoire se
+  pérennise pendant des décennies.
+
+  Les cabanes se transforment en maisons, puis en immeubles, les terrains sont
+  densifiés et les constructions se superposent autour des anciennes voies et
+  des quartiers populaires. En 2049, la Zone forme une immense agglomération
+  annulaire semi-informelle, mêlant logements, ateliers, marchés, rues couvertes
+  et constructions labyrinthiques sur une grande partie du pourtour de Paris.
+  Surnommée simplement « la ZONE », elle constitue une ville dans la ville qui
+  prolonge, amplifie et transforme l’ancienne société des zoniers, jusqu’à
+  devenir l’une des concentrations urbaines les plus singulières d’Europe.
+notes_conception: |-
+  ## Une ville longue de trente-quatre kilomètres
+
+  Une bande théorique de trente-quatre kilomètres sur 250 mètres représente
+  environ 850 hectares, même si sa totalité n’est pas habitable. La Zone ne
+  forme pas une muraille continue : portes de Paris, voies ferrées, grands axes
+  et traversées de la Seine l’interrompent, mais ses différents secteurs se
+  rejoignent progressivement.
+
+  Les 42 400 habitants recensés en 1926 deviennent entre 200 000 et 400 000 en
+  2049. Ces nombres sont des hypothèses de récit, non des prévisions. À 400 000
+  habitants, la densité moyenne théorique approche 47 000 habitants par
+  kilomètre carré sur la superficie totale, avec des secteurs construits encore
+  plus denses.
+
+  La géographie reste profondément hétérogène : marchés compacts autour de la
+  porte de Clignancourt, ateliers superposés vers Montreuil, terrains logistiques
+  transformés en habitat à la porte de la Chapelle, mais aussi maisons minuscules,
+  jardins, ruelles et immeubles progressivement agrandis.
+
+  ## Une accumulation sans grand architecte
+
+  La Zone ne reproduit pas Kowloon sur trente-quatre kilomètres. Ses formes
+  viennent d’additions successives, sans plan directeur ni esthétique commune.
+  Une baraque de 1910 peut devenir le rez-de-chaussée d’un immeuble agrandi en
+  1970, transformé en atelier et surélevé en 2020. Certaines familles occupent la
+  même parcelle pendant cinq générations ; d’autres bâtiments changent sans
+  cesse de propriétaires et d’usages.
+
+  Les habitants créent des associations foncières, des coopératives, des réseaux
+  de distribution et des médiations de quartier. La Zone n’est pas uniformément
+  criminelle : elle juxtapose secteurs dangereux, logements insalubres,
+  communautés solidaires et pôles commerciaux prospères.
+
+  ## Le piège du provisoire
+
+  En 1960, une évacuation progressive demeure imaginable. En 1980, elle est déjà
+  coûteuse. En 2000, des milliers de commerces et des dizaines de milliers de
+  familles rendent l’opération politiquement explosive. En 2049, démanteler une
+  agglomération de plusieurs centaines de milliers d’habitants est presque
+  inconcevable.
+
+  L’État finance l’eau, l’assainissement, la protection contre les incendies et
+  l’électricité tout en refusant de régulariser une partie des constructions.
+  Chaque amélioration rend la Zone plus habitable, donc plus durable, et
+  complique encore sa disparition.
+
+  ## Une frontière devenue territoire
+
+  Là où le périphérique historique sépare Paris de sa banlieue, la frontière est
+  ici une ville. Entrer dans Paris impose de traverser un territoire habité,
+  parfois quelques dizaines de mètres de galeries, parfois plusieurs centaines.
+  Les anciennes portes deviennent des carrefours commerciaux ou des passages
+  encombrés dominés par des bâtiments qui se rejoignent presque au-dessus des
+  rues.
+
+  Ses habitants développent une identité ni pleinement parisienne ni vraiment
+  banlieusarde : on est de la Zone. Celle-ci forme un contrepoint aux « Deux
+  poumons » : l’un protège deux frontières naturelles contre l’urbanisation,
+  l’autre laisse une ancienne ceinture hygiéniste être entièrement dévorée par
+  elle.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: regionale
+  dominantes:
+    - sociale
+    - infrastructurelle
+    - institutionnelle
+    - economique
+    - politique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - les-deux-poumons
+    - paris-d-en-bas
+apport_original: >-
+  Ne pas inventer une ville murée, mais empêcher la disparition de celle qui
+  entourait déjà Paris : la frontière historique devient une agglomération
+  annulaire habitée, et le provisoire se change en identité collective.

@@ -1,0 +1,44 @@
+schema_version: 2
+numero: "8-64"
+slug: la-musique-reste-une-affaire-de-chansons
+titre: La musique reste une affaire de chansons
+resume: En juin 1948, Columbia Records renonce à lancer son microsillon. L’industrie privilégie les 78 puis les 45 tours, retardant de plusieurs années l’album comme unité artistique et économique de la musique populaire.
+date_divergence: "1948-06"
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En juin 1948, à New York, la direction de Columbia Records décide de ne pas
+  commercialiser le disque microsillon de longue durée à 33⅓ tours développé par
+  ses ingénieurs, estimant que le coût d’un nouveau parc de platines compromettrait
+  les ventes. L’industrie américaine continue à privilégier les disques 78 tours,
+  puis les petits formats à 45 tours introduits par RCA Victor en 1949. La
+  commercialisation du disque longue durée est repoussée de plusieurs années,
+  retardant l’apparition de l’album comme unité économique et artistique dominante.
+notes_conception: >-
+  La divergence touche le fondement du rock, du jazz moderne et de la musique
+  populaire de la seconde moitié du XXe siècle. Que deviennent l’album-concept,
+  les longues improvisations et le rock progressif dans une industrie encore
+  dominée par les chansons courtes ? Ne pas négliger la bande magnétique, déjà
+  capable d’enregistrer des œuvres longues : c’est leur distribution commerciale
+  qui est transformée.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - economique
+    - scientifique
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

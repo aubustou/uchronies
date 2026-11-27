@@ -1,0 +1,29 @@
+schema_version: 2
+numero: "13-65"
+slug: thomas-pesquet-ne-peut-pas-ne-pas-revenir-sur-terre
+titre: Thomas Pesquet ne peut pas ne pas revenir sur Terre
+resume: En 2021, tout permettrait à Thomas Pesquet de prolonger sa mission. Les accords, certifications et rotations d’équipage l’obligent pourtant à quitter l’ISS.
+date_divergence: 2021-10
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En octobre 2021, Thomas Pesquet souhaite prolonger une mission dont les résultats scientifiques sont exceptionnels. L’ESA y voit un bénéfice, les médecins l’autorisent et les vaisseaux comme les approvisionnements le permettraient. Aucun danger matériel n’impose son départ.
+
+  Mais les accords internationaux réservent sa couchette à la rotation suivante, les contrats industriels ont été conclus pour une durée fixe, les assurances médicales ne couvrent pas son maintien, et la représentation française a déjà été comptée dans l’équilibre des équipages. Modifier une clause en entraîne des dizaines d’autres : indemnités, habilitations, sièges négociés, responsabilités en cas d’accident et précédents pour toutes les agences.
+
+  Pesquet doit donc revenir sur Terre précisément parce que personne n’a besoin qu’il parte. Cette comédie administrative révèle une règle plus profonde : l’orbite est conçue comme un poste temporaire, jamais comme un lieu où l’on pourrait demeurer. La controverse produit une politique européenne de la rotation obligatoire, où l’espace reste accessible aux individus mais demeure institutionnellement inhabitable.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  motifs: []

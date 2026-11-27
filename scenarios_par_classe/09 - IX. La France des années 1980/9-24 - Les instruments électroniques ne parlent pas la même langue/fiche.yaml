@@ -1,0 +1,44 @@
+schema_version: 2
+numero: "9-24"
+slug: les-instruments-electroniques-ne-parlent-pas-la-meme-langue
+titre: Les instruments électroniques ne parlent pas la même langue
+resume: En janvier 1983, les fabricants de synthétiseurs échouent à définir MIDI. Les interfaces propriétaires fragmentent les studios et rendent plus coûteuse la chaîne instrumentale des musiques électroniques indépendantes.
+date_divergence: "1983-01"
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En janvier 1983, lors du salon NAMM d’Anaheim, en Californie, les négociations
+  entre fabricants américains et japonais de synthétiseurs échouent sur la
+  publication d’un protocole commun de communication numérique. La démonstration
+  d’interopérabilité entre un Sequential Circuits Prophet-600 et un Roland
+  Jupiter-6 ne débouche pas sur l’adoption industrielle du standard MIDI
+  (Musical Instrument Digital Interface). Roland, Sequential Circuits, Yamaha et
+  leurs concurrents développent des interfaces propriétaires incompatibles,
+  fragmentant durablement le marché des instruments électroniques programmables.
+notes_conception: >-
+  Le scénario ne supprime pas les synthétiseurs, mais complique leur coopération.
+  Explorer les séquenceurs, les studios, les coûts d’équipement, les logiciels et
+  la standardisation. L’enjeu est de déterminer si les producteurs indépendants de
+  house, de techno et de hip-hop peuvent construire les mêmes chaînes
+  instrumentales sans interface universelle bon marché.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IX
+  periode: La France des années 1980
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - economique
+    - scientifique
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

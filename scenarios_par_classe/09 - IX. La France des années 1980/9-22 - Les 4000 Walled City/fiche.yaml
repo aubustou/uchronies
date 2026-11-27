@@ -1,0 +1,75 @@
+schema_version: 2
+numero: "9-22"
+slug: les-4000-walled-city
+titre: Les 4000 Walled City
+resume: >-
+  Le 18 février 1986, la barre Debussy n’est pas démolie. Le renoncement aux
+  destructions des 4000 de La Courneuve ouvre quarante ans de réhabilitation,
+  de densification et d’arrangements qui font du grand ensemble une ville
+  verticale indispensable, mais partiellement soustraite aux règles ordinaires.
+date_divergence: '1986-02-18'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 18 février 1986, à La Courneuve, la démolition programmée de la barre
+  Debussy est annulée après une mobilisation d’habitants et un blocage financier.
+  Les pouvoirs publics renoncent progressivement à la destruction des grandes
+  barres de la cité des 4000 et privilégient leur réhabilitation.
+
+  Lorsque la pénurie de logements francilienne s’aggrave, les réhabilitations
+  deviennent une densification tolérée : extensions construites par les
+  habitants, surélévations, passerelles et bâtiments intercalaires comblent peu
+  à peu les vides entre les barres. Les régularisations successives font émerger
+  une économie de construction et de maintenance qui concurrence les acteurs
+  officiels. En 2049, les 4000 sont une immense ville verticale, partiellement
+  autonome, surnommée « Les 4000 Walled City ».
+notes_conception: |-
+  ## Une ville plutôt qu’une copie de Kowloon
+
+  La cité des 4000 a déjà accueilli plus de 20 000 personnes : le scénario ne
+  doit donc pas créer sa densité à partir de rien. Mais ses quelque 38 hectares
+  ne sont pas les 2,6 hectares de Kowloon. La transformation doit passer par les
+  espaces libres, les rez-de-chaussée, les liaisons entre barres et la
+  constitution de centralités, pas par une simple surcharge des immeubles des
+  années 1960.
+
+  ## Trois mécanismes à tenir ensemble
+
+  - La crise du logement rend politiquement impossible la disparition de milliers
+    d’appartements ; la conservation du bâti paraît d’abord provisoire, puis
+    devient un choix par défaut.
+  - Des artisans, des régies de fait et des commerces locaux acquièrent une
+    capacité de construction et de maintenance que les institutions doivent
+    négocier plutôt que supprimer.
+  - L’État et la ville interviennent encore, mais par une succession
+    d’arrangements localisés qui empêche toute reprise globale de contrôle.
+
+  Les contraintes de charge, d’incendie, d’eau et d’assainissement ne doivent
+  jamais disparaître. Elles organisent les conflits de la ville murée autant que
+  les solidarités qui la maintiennent vivable.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IX
+  periode: La France des années 1980
+  plausibilite: speculative
+  echelle: regionale
+  dominantes:
+    - sociale
+    - institutionnelle
+    - infrastructurelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - grenelle-walled-city
+    - vitry-choisy-orly-walled-city
+apport_original: >-
+  Faire de l’abandon d’une démolition emblématique non le sauvetage figé d’un
+  grand ensemble, mais le début d’une ville populaire dont l’utilité finit par
+  neutraliser les projets de normalisation.

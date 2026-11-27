@@ -1,0 +1,105 @@
+schema_version: 2
+numero: "2-75"
+slug: le-carrefour-du-royaume
+titre: Le carrefour du royaume
+resume: Le 24 février 1445, Charles VII achète Meyzac pour y entretenir un relais royal. En 1515,
+  ses chevaux et ses courriers font vivre un petit centre de services voisin de Lubersac, mais l’accès
+  privé reste révocable et la régularité repose sur les avances et les dettes des habitants.
+date_divergence: '1445-02-24'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le 24 février 1445, un procureur de Charles VII achète le domaine de Meyzac au
+  nom de la Couronne, à la place d’Olivier de Bonneval. Le roi y prescrit une réserve permanente
+  de chevaux, de vivres et de logements pour ses agents, dans un royaume où la reconquête reste inachevée.
+
+
+  De 1445 à 1515, gardiens, clercs, fournisseurs et familles d’aubergistes maintiennent ce service
+  malgré les arriérés, les successions royales, la pente et les franchissements incertains de l’Auvézère.
+  Des lettres privées profitent progressivement des départs autorisés ; des hôtes organisent aussi
+  leurs propres transmissions. L’intégration aux relais de Louis XI ne fait de Meyzac ni le modèle
+  unique des postes françaises ni un service universel.
+
+
+  Le règlement fictif du 12 décembre 1514 maintient la propriété royale, sépare les recettes privées
+  des dépenses du roi et garantit une disponibilité minimale de montures. Au 1er janvier 1515, Meyzac
+  rassemble environ trois cents à quatre cents habitants dans cette branche. Lubersac conserve ses
+  marchés et ses fonctions paroissiales ; le nouveau centre reste distinct, complémentaire et concurrent,
+  avec une prospérité concentrée chez les détenteurs de bâtiments et de crédit. Les travailleurs
+  supportent une part des dettes et les correspondants restent soumis à la priorité et au regard
+  du pouvoir.'
+notes_conception: 'La date de vente à Olivier de Bonneval provient de la notice de Poulbrière sur
+  Lubersac, reproduite par le CGHML ; l’acte original n’a pas été examiné. Le plan du château, la
+  datation de la croix et le tracé médiéval des chemins ne sont pas établis. Les règlements, comptes,
+  effectifs, dénombrements et événements locaux postérieurs à l’achat royal sont fictifs.
+
+
+  Le point géographique repère le secteur actuel de la rue de la Croix de Meyzac, arrondi au millième
+  de degré à partir d’un itinéraire géolocalisé ; il ne constitue pas une localisation archéologique
+  du château ou de la signature de l’acte. Le guide communal confirme le relief et le repère toponymique,
+  sans prouver une continuité des équipements depuis le XVe siècle.
+
+
+  Les personnages locaux inventés sont propres à cette branche. Léonard Veyssière de Meyzac est distinct
+  du charpentier homonyme du XIXe siècle déjà documenté dans le corpus. La précocité du relais reste
+  locale ; les grandes campagnes et successions du royaume conservent leur chronologie historique.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - economique
+  - institutionnelle
+  - infrastructurelle
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Meyzac — secteur de la Croix de Meyzac, Lubersac (France)
+  latitude: 45.45
+  longitude: 1.4
+editorial:
+  question_centrale: Qui paie la permanence d’un service royal, et qui peut réellement en emprunter
+    les chemins ?
+  singularite: 'Soixante-dix ans d’un relais limousin vus par ses chevaux, ses comptes et ses maisons
+    : l’entretien quotidien fait durer une institution sans produire de révolution postale nationale.'
+  conflit_structurant: La priorité royale exige des réserves permanentes ; fournisseurs, travailleurs
+    et hôtes en avancent le coût, tandis que Lubersac défend ses droits et que les clients privés
+    réclament une régularité révocable.
+  motifs:
+  - empire-des-flux
+  - idee-devenue-institution
+entites:
+  personnages:
+  - charles-vii
+  - olivier-de-bonneval
+  - louis-xi
+  - charles-viii
+  - louis-xii
+  - geraud-de-la-borie
+  - etienne-chabassier
+  - bernarde-farge
+  - huguet-farge
+  - petronille-veyssiere
+  - antoine-farge
+  - martial-lacoste
+  - bertrand-de-chassagne
+  - arnaud-de-la-roche
+  - pierre-veyssiere
+  - leonard-veyssiere-meyzac
+  - jeannet-peuch
+  - francois-ier
+  personnages_libres:
+  - Guilhem Peuch
+  - Marguerite Chatenet
+  - Aélis Farge

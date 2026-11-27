@@ -1,0 +1,73 @@
+schema_version: 2
+numero: "7-210"
+slug: la-derniere-guerre-de-lloyd-george
+titre: La dernière guerre de Lloyd George
+resume: >-
+  Le 23 septembre 1922, à Chanak, le général Harington ordonne d’ouvrir le feu
+  sur des nationalistes turcs. Les premières pertes font basculer la crise des
+  Dardanelles vers la guerre et confrontent Lloyd George à l’isolement de son
+  gouvernement et de l’Empire britannique.
+date_divergence: '1922-09-23'
+precision_date: jour
+lieux_divergence:
+  - nom: Chanak (Çanakkale), Turquie
+    latitude: 40.1456
+    longitude: 26.4064
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 23 septembre 1922, à Chanak, aujourd’hui Çanakkale, sur la rive asiatique
+  des Dardanelles, le général britannique Charles Harington ordonne à ses soldats
+  d’ouvrir le feu sur une unité nationaliste turque qui refuse de s’éloigner des
+  positions britanniques.
+
+  Cette décision intervient après la défaite des forces grecques en Anatolie face
+  à l’armée de Mustafa Kemal, alors que le Royaume-Uni tente de maintenir le
+  contrôle allié des détroits et que la France et l’Italie ont retiré leurs
+  troupes de la zone. Contrairement à la crise historique, résolue par des
+  négociations qui aboutissent à l’armistice de Mudanya, l’affrontement provoque
+  des pertes militaires et place le gouvernement de David Lloyd George devant la
+  perspective d’une nouvelle guerre contre les nationalistes turcs.
+notes_conception: |-
+  Étudier la réaction immédiate de Mustafa Kemal, la capacité britannique à
+  défendre les Dardanelles et Constantinople, ainsi que la possibilité d’une
+  extension du conflit vers la Thrace. Examiner les positions françaises et
+  italiennes, les intérêts soviétiques en Turquie et les perspectives d’une
+  reprise des hostilités entre Grecs et Turcs.
+
+  Accorder une attention particulière aux dominions britanniques, notamment au
+  Canada, à l’Australie, à la Nouvelle-Zélande et à l’Afrique du Sud, dont les
+  gouvernements n’envisagent pas tous de participer à une nouvelle guerre
+  impériale. Explorer les conséquences sur la chute éventuelle du gouvernement
+  Lloyd George, l’autonomie diplomatique des dominions et l’évolution
+  constitutionnelle de l’Empire britannique.
+
+  Ne pas supposer que l’ouverture du feu provoque automatiquement une guerre
+  longue. Les deux camps peuvent rechercher une désescalade après un premier
+  affrontement. La détermination réelle du gouvernement britannique, son
+  isolement diplomatique et les moyens disponibles pour soutenir une campagne
+  militaire doivent être examinés.
+
+  Point historique vérifié : Harington avait choisi de ne pas transmettre
+  l’ultimatum envisagé et de privilégier les négociations. La crise joua un rôle
+  dans la chute du gouvernement Lloyd George.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - militaire
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

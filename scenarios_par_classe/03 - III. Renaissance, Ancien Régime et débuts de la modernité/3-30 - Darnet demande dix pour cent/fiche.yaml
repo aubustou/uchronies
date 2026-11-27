@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "3-30"
+slug: darnet-demande-dix-pour-cent
+titre: Darnet demande dix pour cent
+resume: Le découvreur du kaolin conserve une participation dans son exploitation.
+date_divergence: '1768'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Au XVIIIe siècle, Jean-Baptiste Darnet et plusieurs propriétaires du pays de Saint-Yrieix conservent une participation financière dans l’exploitation du kaolin qu’ils fournissent aux manufactures de porcelaine.
+notes_conception: >-
+  Empêcher que toute la valeur ajoutée et tout le capital quittent le bassin d’extraction.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

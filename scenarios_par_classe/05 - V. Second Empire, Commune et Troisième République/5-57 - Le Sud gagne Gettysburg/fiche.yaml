@@ -1,0 +1,73 @@
+schema_version: 2
+numero: "5-57"
+slug: le-sud-gagne-gettysburg
+titre: Le Sud gagne Gettysburg
+resume: >-
+  Le soir du 1er juillet 1863, Ewell reçoit l’ordre sans équivoque de prendre
+  Cemetery Hill. Gettysburg devient une victoire confédérée qui rend une paix
+  négociée politiquement plausible avant l’élection américaine de 1864.
+date_divergence: '1863-07-01'
+precision_date: jour
+lieux_divergence:
+  - nom: Gettysburg, États-Unis
+    latitude: 39.8309
+    longitude: -77.2311
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le soir du 1er juillet 1863, l’armée de l’Union vaincue au nord et à l’ouest de
+  Gettysburg se replie en désordre sur Cemetery Hill. Robert E. Lee comprend
+  immédiatement l’importance de la hauteur et ordonne à Richard Ewell de la
+  prendre « if practicable ». Ewell, dont les troupes sont épuisées et qui reçoit
+  en même temps l’instruction d’éviter un engagement général, décide de ne pas
+  attaquer.
+
+  Dans cette branche, l’aide de camp de Lee transmet un ordre légèrement différent :
+
+  Take that hill before dark.
+
+  Aucune clause discrétionnaire.
+
+  Ewell proteste, puis obéit. Il engage les brigades encore disponibles avant que
+  Hancock ait complètement réorganisé les débris des Ier et XIe corps. L’assaut
+  coûte cher, mais Cemetery Hill tombe avant la nuit.
+
+  Meade arrive devant un champ de bataille dont les meilleures hauteurs sont
+  désormais occupées par les Confédérés. Plutôt que de lancer l’armée du Potomac
+  dans une bataille improvisée en position défavorable, il se replie vers la ligne
+  préparée de Pipe Creek.
+
+  Gettysburg devient donc une victoire confédérée non parce que Pickett réussit
+  miraculeusement sa charge le troisième jour, mais parce qu’il n’y a jamais de
+  troisième jour.
+
+  Lee possède encore une armée intacte au nord du Potomac et peut continuer sa
+  campagne en Pennsylvanie. Vicksburg tombe toujours à l’Ouest : la Confédération
+  ne gagne donc pas la guerre en une semaine. Mais le Nord ne dispose plus de sa
+  victoire symbolique de Gettysburg pour compenser ce succès occidental.
+
+  La campagne présidentielle de 1864 commence avec une question qui n’existe pas
+  dans notre histoire : combien d’invasions du Nord faudra-t-il encore subir avant
+  de négocier ?
+
+  Deux mots supprimés d’un ordre ne donnent pas automatiquement l’indépendance au
+  Sud. Ils rendent enfin cette vieille uchronie politiquement jouable.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - militaire
+    - politique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

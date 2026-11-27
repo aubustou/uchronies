@@ -1,0 +1,65 @@
+schema_version: 2
+numero: "8-62"
+slug: apres-zhou-sans-deng
+titre: Après Zhou, sans Deng
+resume: >-
+  Fin 1973, Mao sacrifie Zhou Enlai et Deng Xiaoping aux radicaux. À sa mort,
+  la Chine doit sortir de la Révolution culturelle sans les deux dirigeants qui
+  avaient, dans notre histoire, porté sa remise en ordre.
+date_divergence: '1973'
+precision_date: annee
+lieux_divergence:
+  - nom: Pékin, Chine
+    latitude: 39.9042
+    longitude: 116.4074
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  À l’automne 1973, en République populaire de Chine, Mao Zedong autorise Jiang Qing, Zhang Chunqiao, Yao Wenyuan et Wang Hongwen à préparer, sous le couvert de la campagne « Critiquer Lin Biao et Confucius », une purge ouverte contre le Premier ministre Zhou Enlai et contre Deng Xiaoping, que Mao vient de rappeler au gouvernement. Lorsque la campagne est publiquement lancée au début de 1974, Zhou — déjà atteint d’un cancer de la vessie — est écarté de toutes ses fonctions et disparaît de la vie politique ; Deng est de nouveau envoyé en résidence surveillée et ne retrouve jamais de responsabilités nationales. À la mort de Mao, en septembre 1976, ni Zhou ni Deng ne peuvent donc participer à la sortie de la Révolution culturelle. Hua Guofeng, Ye Jianying, Li Xiannian, Chen Yun et les cadres issus de la Révolution culturelle se disputent la définition de la Chine post-maoïste.
+notes_conception: |-
+  La divergence doit rester tardive. Le rapprochement sino-américain de 1972, la Chine maoïste et les réseaux du Parti existent déjà : le scénario ne demande pas de réinventer toute l’histoire du PCC à partir des années 1930. Le changement est le choix de Mao, entre 1973 et 1974, de ne plus équilibrer les radicaux et les administrateurs, mais de laisser les premiers détruire les deux principaux artisans de la remise en ordre.
+
+  Il ne faut pas transformer cette purge en victoire automatique de la Bande des Quatre. Même sans Deng, Hua Guofeng, Ye Jianying et leurs relais dans l’appareil d’État et l’Armée populaire de libération peuvent encore arrêter Jiang Qing et ses alliés après la mort de Mao. Le premier embranchement du scénario porte donc sur l’issue de l’automne 1976 : restauration prudente autour de Hua, compromis instable entre factions, ou survie partielle des cadres de la Révolution culturelle.
+
+  L’absence de Deng ne doit surtout pas signifier l’absence de modernisation. Les Quatre Modernisations avaient déjà été formulées par Zhou, et Hua défendait lui-même l’importation de machines, d’usines clés en main et de technologies étrangères. L’ouverture vers les États-Unis, le Japon et l’Europe peut continuer ; la vraie question est qui décide de son rythme et qui en contrôle les effets sociaux et politiques.
+
+  Chen Yun devient alors une variable centrale. Son horizon admet des usages limités du marché, mais les subordonne à une économie dont la planification, l’industrie publique et le contrôle de l’investissement restent structurants. Le grand conflit des années 1980 peut ainsi opposer Hua à Chen — moderniser rapidement un socialisme planifié ou moderniser plus lentement pour préserver son armature — plutôt que Deng à Chen.
+
+  Les réformes agricoles ne doivent pas disparaître par décret narratif. Des pratiques locales de responsabilité familiale peuvent encore naître dans l’Anhui ou le Sichuan, mais leur généralisation nationale rencontre davantage de résistances. Inversement, les zones économiques spéciales et une expérience telle que Shenzhen deviennent beaucoup moins certaines : elles supposent de tolérer des enclaves plus éloignées de la planification traditionnelle et de confier un pouvoir expérimental durable à des dirigeants provinciaux.
+
+  Zhao Ziyang, Hu Yaobang, Wan Li et Xi Zhongxun ne sont pas effacés mécaniquement ; leurs trajectoires deviennent incertaines parce qu’ils perdent le protecteur susceptible de convertir leurs expériences locales en politique nationale. Il faut laisser à chacun plusieurs voies : ascension au sein du compromis Hua–Chen, marginalisation bureaucratique ou alliance provisoire avec une faction inattendue.
+
+  Vers 1990, le résultat plausible n’est ni une Chine restée éternellement dans la Révolution culturelle ni une simple URSS asiatique. C’est une puissance renouant avec l’extérieur, important massivement équipements et savoir-faire, admettant de petits marchés et certaines activités privées, mais conservant plus longtemps les successeurs des communes, un secteur industriel très majoritairement public et une planification beaucoup plus lourde. La transformation ultérieure de la géographie industrielle mondiale doit être découverte par le développement du scénario, non posée dès sa prémisse.
+entites:
+  personnages:
+    - mao-zedong
+    - zhou-enlai
+    - deng-xiaoping
+    - jiang-qing
+    - zhang-chunqiao
+    - yao-wenyuan
+    - wang-hongwen
+    - hua-guofeng
+    - ye-jianying
+    - li-xiannian
+    - chen-yun
+  personnages_libres: []
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - economique
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

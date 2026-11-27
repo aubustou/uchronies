@@ -7,7 +7,7 @@ import argparse
 import re
 from pathlib import Path
 
-from .site import SOURCE_DIR, ecrit_fiche, lit_fiche, verifie_dossiers_sans_fiche
+from .site import SOURCE_DIR, lit_fiche, verifie_dossiers_sans_fiche
 
 
 def numero_pour_position(classe_id: int, position: int) -> str:
@@ -44,13 +44,29 @@ def changements_classe(classe: Path) -> list[tuple[Path, Path, str, dict[str, ob
             raise ValueError(
                 f"{dossier / 'fiche.yaml'}: champ(s) requis manquant(s) : {', '.join(sorted(champs_manquants))}"
             )
-        titre = metadata["titre"]
+        titre_dossier = dossier.name.split(" - ", 1)[1] if " - " in dossier.name else str(metadata["titre"])
         numero = numero_pour_position(classe_id, position)
-        nouveau_nom = f"{numero} - {titre}"
+        # Le segment de titre existant est conservé : il est déjà débarrassé des
+        # caractères que Windows refuse dans un nom de dossier.
+        nouveau_nom = f"{numero} - {titre_dossier}"
         temporaire = dossier.with_name(f".__renumerotation_{position:03d}")
         metadata["numero"] = numero
         changements.append((dossier, temporaire, nouveau_nom, metadata))
     return changements
+
+
+def reecrit_numero(dossier: Path, numero: str) -> None:
+    """Remplace la seule ligne `numero:` : la fiche garde sa mise en forme."""
+    chemin = dossier / "fiche.yaml"
+    contenu, nombre = re.subn(
+        rb"(?m)^numero:[^\r\n]*",
+        f'numero: "{numero}"'.encode(),
+        chemin.read_bytes(),
+        count=1,
+    )
+    if nombre != 1:
+        raise ValueError(f"{chemin}: ligne `numero:` introuvable.")
+    chemin.write_bytes(contenu)
 
 
 def renomme_classe(classe: Path, appliquer: bool) -> int:
@@ -66,7 +82,7 @@ def renomme_classe(classe: Path, appliquer: bool) -> int:
     for _, temporaire, nouveau_nom, metadata in changements:
         destination = classe / nouveau_nom
         temporaire.rename(destination)
-        ecrit_fiche(destination, metadata)
+        reecrit_numero(destination, str(metadata["numero"]))
     return len(changements)
 
 

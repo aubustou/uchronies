@@ -1,0 +1,84 @@
+schema_version: 2
+numero: "2-2"
+slug: syagrius-fonde-une-nouvelle-rome-en-gaule
+titre: Syagrius fonde une Nouvelle Rome en Gaule
+resume: En 486, Syagrius refuse la bataille rangée et conserve Soissons derrière les passages de l’Aisne.
+  Le ravitaillement négocié et les contrats des fédérés font naître une république aristocratique latine,
+  encore debout en 600, dont les chefs militaires disputent les recettes communes.
+date_divergence: '486'
+entites:
+  personnages:
+  - syagrius
+  - clovis-ier
+  - remi-de-reims
+  - alaric-ii
+  - victorinus-de-soissons
+  - iudicael-de-la-loire
+  - audo-de-cambrai
+  - marcellus-de-soissons
+  - chariulf-de-senlis
+  - felix-d-orleans
+  - bertharius-de-la-somme
+  personnages_libres:
+  - Paulina
+  - Leontia
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 486, Syagrius replie son armée derrière les passages défendus de l’Aisne au lieu
+  de chercher la décision en rase campagne. Les vivres avancés par les cités et le renfort de groupes
+  bretons permettent de conserver Soissons. Le pacte fictif de Noyon, en 492, engage ensuite Clovis comme
+  partenaire militaire rémunéré, sans abolir sa royauté extérieure au domaine.
+
+
+  Après la mort alternative de Syagrius en 503, les cités, les évêques et les commandants négocient chaque
+  succession. Victorinus, Marcellus, Chariulf puis Felix gouvernent une république aristocratique chrétienne
+  dont le conseil s’efforce de distinguer les recettes communes des patrimoines familiaux. Les quittances
+  et les recours limitent certaines prédations tout en consolidant les dettes, les dépendances et les
+  privilèges des propriétaires.
+
+
+  Les crises climatiques, les mortalités et les ambitions de Bertharius éprouvent cet équilibre. Au 11
+  novembre 600, Soissons demeure la capitale d’un réseau de cités entre Loire moyenne et Somme, organisé
+  autour de la Seine. Les Francs participent au gouvernement par le service ; les voisins empruntent ses
+  procédures sans se soumettre. La survie romaine ne produit ni une Gaule unifiée ni une société égalitaire.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - institutionnelle
+  - militaire
+  - economique
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Soissons, France
+  latitude: 49.3817
+  longitude: 3.3236
+notes_conception: Le 18 septembre 486 du chapitre I est une date narrative explicitement fictive. La fiche
+  conserve 486, datation conventionnelle de la campagne, à la précision annuelle. Le point cartographique
+  représente Soissons, non le camp occidental ni un passage antique identifié. Les effectifs, accords,
+  successions alternatives et personnages fictifs ne sont pas des données historiques.
+editorial:
+  question_centrale: Comment garder des recettes publiques lorsque les hommes qui défendent les cités
+    peuvent les transformer en héritage ?
+  singularite: La continuité romaine se construit par les magasins, les quittances et les successions
+    négociées ; l’archive protège des droits tout en perpétuant les dépendances.
+  conflit_structurant: Les cités et les évêques ont besoin des avances des chefs militaires, mais chaque
+    dette donne à ces derniers les moyens de privatiser le commandement et ses revenus.
+  motifs:
+  - idee-devenue-institution
+  - confederation-instable
+  - naissances-alternatives-de-la-france

@@ -1,0 +1,78 @@
+schema_version: 2
+numero: "15-112"
+slug: la-seconde-bataille-des-cieux
+titre: La seconde bataille des cieux
+resume: >-
+  Les 27 et 28 juillet puis le 7 août 1566, des véhicules non humains manœuvrent et combattent au-dessus de Bâle. La feuille de Coccius et d’Apiarius transmet des observations authentiques, interprétées comme des avertissements divins dans une ville marquée par la Réforme.
+date_divergence: '1566-07-27'
+precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    Le 27 juillet 1566 ouvre la série des manifestations retenues, poursuivie le 28 juillet et le 7 août. Les civilisations et leurs opérations lui sont antérieures ; la publication rassemble ensuite les observations rapportées.
+source_idee:
+  type: inspiration
+  oeuvre: >-
+    Feuille volante de Samuel Coccius et Samuel Apiarius sur les phénomènes de Bâle en 1566
+  element: >-
+    Donner une réalité militaire extraterrestre aux événements rapportés, en conservant leur mise en récit religieuse et le statut indirect de leurs auteurs.
+premisse_complete: >-
+  Les 27 et 28 juillet puis le 7 août 1566, au-dessus de la ville de Bâle, membre de la Confédération suisse, plusieurs habitants observent des phénomènes célestes inhabituels que le chroniqueur Samuel Coccius fait représenter dans une feuille volante imprimée la même année par Samuel Apiarius. Le récit décrit notamment de nombreuses sphères sombres et claires apparaissant autour du Soleil, se déplaçant rapidement et donnant l’impression de se livrer combat. Dans cette histoire alternative, les observations rapportées correspondent à des événements matériels authentiques : plusieurs groupes de véhicules aériens non humains, dotés de technologies inconnues du XVIe siècle, effectuent au-dessus de Bâle des manœuvres militaires et engagent des affrontements qui provoquent la destruction de certains appareils. Les habitants assistent donc à une véritable opération militaire extraterrestre qu’ils interprètent comme un avertissement religieux, tandis que les autorités bâloises ne disposent d’aucun
+  moyen de comprendre l’origine des forces engagées.
+notes_conception: >-
+  - Reconstituer séparément les phénomènes des 27 et 28 juillet et celui du 7 août 1566.
+
+  - Déterminer les caractéristiques des véhicules représentés sous la forme de sphères claires et sombres.
+
+  - Identifier les forces engagées, leurs objectifs et les raisons de leur présence au-dessus de Bâle.
+
+  - Examiner les éventuelles traces matérielles des combats : débris, impacts, incendies ou perturbations atmosphériques.
+
+  - Explorer les réactions des autorités municipales, des pasteurs et des populations dans le contexte des tensions religieuses de la Réforme.
+
+  - Étudier la transformation des observations en interprétations théologiques.
+
+  - Déterminer pourquoi les témoignages ne permettent pas aux savants européens de découvrir l’existence des civilisations concernées.
+
+  - Comparer éventuellement la bataille de Bâle à celle rapportée à Nuremberg en 1561, mais ne présupposer aucun lien entre les deux événements.
+
+  - Examiner comment l’existence de véritables combats célestes aurait influencé l’art religieux, les chroniques et la pensée cosmologique du XVIe siècle.
+
+  - Conserver le statut documentaire de Coccius et d’Apiarius : ils transmettent des récits et ne sont pas présentés comme des témoins directs.
+
+
+  Cette branche est indépendante de Nuremberg et des autres scénarios du parcours. Le titre désigne un second dossier de combats célestes dans la série, sans imposer une guerre commune. L’opération extraterrestre est la réalité alternative donnée aux observations, non une identification historique établie par leurs auteurs.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+  - religieuse
+  - militaire
+  - culturelle
+  tonalites:
+  - ambigue
+  - epique
+editorial:
+  question_centrale: >-
+    Comment des affrontements matériels inconnus deviennent-ils des avertissements divins dans les chroniques et les débats de la Réforme ?
+entites:
+  personnages: []
+  personnages_libres:
+  - Samuel Coccius
+  - Samuel Apiarius
+  organisations:
+  - autorites-municipales-de-bale
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - la-guerre-des-anges
+lieux_divergence:
+- nom: Bâle, Confédération suisse
+  latitude: 47.56
+  longitude: 7.59

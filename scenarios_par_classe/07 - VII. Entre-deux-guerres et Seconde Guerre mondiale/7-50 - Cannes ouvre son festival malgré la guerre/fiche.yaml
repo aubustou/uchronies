@@ -1,0 +1,25 @@
+schema_version: 2
+numero: "7-50"
+slug: cannes-ouvre-son-festival-malgre-la-guerre
+titre: Cannes ouvre son festival malgré la guerre
+resume: Le premier Festival de Cannes, prévu en septembre 1939, commence quelques jours plus tôt que dans notre histoire. Lorsque la guerre éclate, acteurs, réalisateurs, journalistes et diplomates de plusieurs dizaines de pays se trouvent réunis sur la Côte d’Azur.
+date_divergence: 1939-09
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le premier Festival de Cannes, prévu en septembre 1939, commence quelques jours plus tôt que dans notre histoire. Lorsque la guerre éclate, acteurs, réalisateurs, journalistes et diplomates de plusieurs dizaines de pays se trouvent réunis sur la Côte d’Azur.
+
+
+  Au lieu de se disperser, ils créent un comité international du cinéma antifasciste. Cannes devient pendant quelques mois une capitale médiatique mondiale, puis un centre d’évasion, de propagande et d’espionnage où Hollywood, Moscou, Rome, Berlin et Londres se livrent une guerre par films interposés.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []

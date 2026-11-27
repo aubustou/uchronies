@@ -143,6 +143,8 @@ QUALITE_PORTRAIT_WEBP = 82
 # À incrémenter si l'encodeur change sans que ses paramètres n'entrent dans la clé.
 VERSION_CACHE_IMAGES = "1"
 LONGUEUR_PROSE_REPLIEE = 80
+# Un numéro « classe-rang » reste une chaîne : les guillemets le disent au lecteur.
+MOTIF_NUMERO_CLASSE = re.compile(r"\d+-\d+")
 
 
 @dataclass
@@ -497,6 +499,8 @@ class EcrivainFiche(yaml.SafeDumper):
 
 def _represente_texte(dumper: EcrivainFiche, texte: str) -> yaml.ScalarNode:
     style = ">" if len(texte) > LONGUEUR_PROSE_REPLIEE or "\n" in texte else None
+    if style is None and MOTIF_NUMERO_CLASSE.fullmatch(texte):
+        style = '"'
     return dumper.represent_scalar("tag:yaml.org,2002:str", texte, style=style)
 
 
@@ -1324,6 +1328,8 @@ def charge_uchronies(source: Path = SOURCE_DIR) -> list[Uchronie]:
         charge_uchronie(fiche_path, jaquettes_defaut_dir, personnages, organisations)
         for fiche_path in sorted(source.glob("*/*/fiche.yaml"))
     ]
+    # Le nom de dossier ne dit plus l'ordre : « 1-10 » y précède « 1-2 ».
+    uchronies.sort(key=lambda item: (item.classe_id, item.cle_numero))
     for uchronie in uchronies:
         # Une entrée absente est un dossier non encore suivi par Git : la date déclarée
         # reste alors utile lors de la préparation locale d'une publication.
@@ -1347,6 +1353,43 @@ def dossier_uchronie_depuis_chemin_git(chemin: str, racine_git: Path, source: Pa
     if len(relatif.parts) < 3:
         return None
     return source / relatif.parts[0] / relatif.parts[1]
+
+
+def _chemin_actuel(chemin: str, fichiers: dict[str, str], dossiers: dict[str, str]) -> str:
+    """Suit les renommages de fichiers et de dossiers jusqu'au chemin d'aujourd'hui."""
+    if chemin in fichiers:
+        return fichiers[chemin]
+    parent, _, nom = chemin.rpartition("/")
+    if parent in dossiers:
+        return f"{dossiers[parent]}/{nom}"
+    return chemin
+
+
+def _entrees_historique(flux: bytes) -> list[tuple[str, list[tuple[str, ...]]]]:
+    """Découpe une sortie `git log -z --format=%x00%H%x00%cI --name-status`.
+
+    Chaque commit donne sa date et ses entrées : `(statut, chemin)` pour une
+    modification, `(statut, ancien, nouveau)` pour un renommage ou une copie.
+    """
+    jetons = flux.decode("utf-8").split("\0")
+    commits: list[tuple[str, list[tuple[str, ...]]]] = []
+    index = 0
+    while index < len(jetons):
+        if jetons[index]:
+            index += 1
+            continue
+        if index + 2 >= len(jetons):
+            break
+        date = jetons[index + 2]
+        index += 3
+        entrees: list[tuple[str, ...]] = []
+        while index < len(jetons) and jetons[index]:
+            statut = jetons[index].lstrip("\n")
+            nombre = 2 if statut[0] in "RC" else 1
+            entrees.append((statut, *(jetons[index + rang] for rang in range(1, nombre + 1))))
+            index += 1 + nombre
+        commits.append((date, entrees))
+    return commits
 
 
 def dates_publication_git(source: Path) -> dict[Path, str]:
@@ -1385,7 +1428,9 @@ def dates_publication_git(source: Path) -> dict[Path, str]:
                 "log",
                 "-z",
                 "--format=%x00%H%x00%cI",
-                "--name-only",
+                "--name-status",
+                "-M",
+                "-l5000",
                 "--",
                 chemin_source,
             ],
@@ -1404,23 +1449,35 @@ def dates_publication_git(source: Path) -> dict[Path, str]:
         if Path(entree).name == "scenario.md"
         if (dossier := dossier_uchronie_depuis_chemin_git(entree, racine_git, source)) is not None
     }
-    elements = historique.stdout.decode("utf-8").split("\0")
-    index = 0
-    while index + 2 < len(elements):
-        if elements[index]:
-            index += 1
-            continue
-        date = elements[index + 2]
-        index += 3
-        while index < len(elements) and elements[index]:
-            chemin = elements[index].lstrip("\n")
-            if Path(chemin).name != "scenario.md":
-                index += 1
+    fichiers: dict[str, str] = {}
+    dossiers: dict[str, str] = {}
+    for date, entrees in _entrees_historique(historique.stdout):
+        for entree in entrees:
+            statut, *chemins = entree
+            if statut[0] != "R":
                 continue
-            dossier = dossier_uchronie_depuis_chemin_git(chemin, racine_git, source)
+            ancien, nouveau = chemins
+            fichiers[ancien] = _chemin_actuel(nouveau, fichiers, dossiers)
+            ancien_dossier, _, _ = ancien.rpartition("/")
+            nouveau_dossier, _, _ = nouveau.rpartition("/")
+            if ancien_dossier and nouveau_dossier and ancien_dossier != nouveau_dossier:
+                dossiers[ancien_dossier] = dossiers.get(nouveau_dossier, nouveau_dossier)
+        supprimes = {_chemin_actuel(entree[1], fichiers, dossiers) for entree in entrees if entree[0] == "D"}
+        for entree in entrees:
+            statut, *chemins = entree
+            chemin = chemins[0]
+            if statut == "R100":
+                # Un renommage pur ne révise pas le texte : la date reste celle du contenu.
+                continue
+            if statut == "A" and chemin in supprimes:
+                # Un dossier renommé sans appariement apparaît comme A + D.
+                continue
+            cible = _chemin_actuel(chemin, fichiers, dossiers)
+            if Path(cible).name != "scenario.md":
+                continue
+            dossier = dossier_uchronie_depuis_chemin_git(cible, racine_git, source)
             if dossier in dates and not dates[dossier]:
                 dates[dossier] = date
-            index += 1
     return dates
 
 
@@ -1449,11 +1506,11 @@ def dates_ajout_git(source: Path) -> dict[Path, str]:
                 "-C",
                 str(racine_git),
                 "log",
-                "--reverse",
                 "-z",
                 "--format=%x00%H%x00%cI",
-                "--name-only",
-                "--diff-filter=A",
+                "--name-status",
+                "-M",
+                "-l5000",
                 "--",
                 chemin_source,
             ],
@@ -1466,20 +1523,34 @@ def dates_ajout_git(source: Path) -> dict[Path, str]:
         return {}
 
     dates: dict[Path, str] = {}
-    elements = historique.stdout.decode("utf-8").split("\0")
-    index = 0
-    while index + 2 < len(elements):
-        if elements[index]:
-            index += 1
-            continue
-        date = elements[index + 2]
-        index += 3
-        while index < len(elements) and elements[index]:
-            chemin = elements[index].lstrip("\n")
-            dossier = dossier_uchronie_depuis_chemin_git(chemin, racine_git, source)
-            if dossier is not None and chemin.endswith("/fiche.yaml"):
-                dates.setdefault(dossier, date)
-            index += 1
+    fichiers: dict[str, str] = {}
+    dossiers: dict[str, str] = {}
+    # La lecture va du plus récent au plus ancien : le dernier « A » rencontré
+    # pour une fiche est celui de sa création.
+    for date, entrees in _entrees_historique(historique.stdout):
+        for entree in entrees:
+            statut, *chemins = entree
+            if statut[0] != "R":
+                continue
+            ancien, nouveau = chemins
+            fichiers[ancien] = _chemin_actuel(nouveau, fichiers, dossiers)
+            ancien_dossier, _, _ = ancien.rpartition("/")
+            nouveau_dossier, _, _ = nouveau.rpartition("/")
+            if ancien_dossier and nouveau_dossier and ancien_dossier != nouveau_dossier:
+                dossiers[ancien_dossier] = dossiers.get(nouveau_dossier, nouveau_dossier)
+        supprimes = {_chemin_actuel(entree[1], fichiers, dossiers) for entree in entrees if entree[0] == "D"}
+        for entree in entrees:
+            if entree[0] != "A":
+                continue
+            chemin = entree[1]
+            if chemin in supprimes:
+                continue
+            cible = _chemin_actuel(chemin, fichiers, dossiers)
+            if not cible.endswith("/fiche.yaml"):
+                continue
+            dossier = dossier_uchronie_depuis_chemin_git(cible, racine_git, source)
+            if dossier is not None:
+                dates[dossier] = date
     return dates
 
 

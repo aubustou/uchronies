@@ -785,7 +785,7 @@ membres:
         """Le journal Git fournit la date de publication du texte principal."""
         scenario = self.source / "01 - Antiquité" / "1-1 - Scénario développé" / "scenario.md"
         chemin_git = scenario.relative_to(self.racine).as_posix().encode("utf-8")
-        historique = b"\0" + (b"f" * 40) + b"\0" + b"2026-08-13T10:00:00+00:00\0\n" + chemin_git + b"\0"
+        historique = b"\0" + (b"f" * 40) + b"\0" + b"2026-08-13T10:00:00+00:00\0\nM\0" + chemin_git + b"\0"
         with patch(
             "uchronies.site.subprocess.run",
             side_effect=[
@@ -810,12 +810,12 @@ membres:
             b"\0"
             + (b"f" * 40)
             + b"\0"
-            + b"2026-08-13T10:00:00+00:00\0\n"
+            + b"2026-08-13T10:00:00+00:00\0\nM\0"
             + chemin_fiche
             + b"\0\0"
             + (b"e" * 40)
             + b"\0"
-            + b"2026-08-10T10:00:00+00:00\0\n"
+            + b"2026-08-10T10:00:00+00:00\0\nM\0"
             + chemin_scenario
             + b"\0"
         )
@@ -831,11 +831,44 @@ membres:
 
         self.assertEqual(dates[dossier], "2026-08-10T10:00:00+00:00")
 
+    def test_un_renommage_pur_ne_republie_pas_un_scenario(self) -> None:
+        """Renommer le dossier d'un scénario ne change pas la date de son texte."""
+        scenario = self.source / "01 - Antiquité" / "1-1 - Scénario développé" / "scenario.md"
+        ancien = b"scenarios_par_classe/01 - Antiquit\xc3\xa9/101 - Ancien nom/scenario.md"
+        chemin = scenario.relative_to(self.racine).as_posix().encode("utf-8")
+        fichiers_suivis = chemin + b"\0"
+        historique = (
+            b"\0"
+            + (b"a" * 40)
+            + b"\0"
+            + b"2026-09-01T10:00:00+00:00\0\nR100\0"
+            + ancien
+            + b"\0"
+            + chemin
+            + b"\0\0"
+            + (b"b" * 40)
+            + b"\0"
+            + b"2026-08-20T10:00:00+00:00\0\nM\0"
+            + ancien
+            + b"\0"
+        )
+        with patch(
+            "uchronies.site.subprocess.run",
+            side_effect=[
+                CompletedProcess([], 0, stdout=f"{self.racine}\n"),
+                CompletedProcess([], 0, stdout=fichiers_suivis),
+                CompletedProcess([], 0, stdout=historique),
+            ],
+        ):
+            dates = dates_publication_git(self.source)
+
+        self.assertEqual(dates[scenario.parent], "2026-08-20T10:00:00+00:00")
+
     def test_la_date_d_ajout_git_suit_la_premiere_creation_de_la_fiche(self) -> None:
         """Le tri par ajout s'appuie sur la création Git de fiche.yaml."""
         fiche = self.source / "01 - Antiquité" / "1-1 - Scénario développé" / "fiche.yaml"
         chemin_git = fiche.relative_to(self.racine).as_posix().encode("utf-8")
-        historique = b"\0" + (b"a" * 40) + b"\0" + b"2026-08-01T10:00:00+00:00\0\n" + chemin_git + b"\0"
+        historique = b"\0" + (b"a" * 40) + b"\0" + b"2026-08-01T10:00:00+00:00\0\nA\0" + chemin_git + b"\0"
         with patch(
             "uchronies.site.subprocess.run",
             side_effect=[
@@ -1047,8 +1080,38 @@ membres:
 
             self.assertEqual(trouve_dossiers_sans_fiche(source), [incomplet])
 
+    def test_le_chargement_trie_les_numeros_numeriquement(self) -> None:
+        """« 1-10 » est chargé après « 1-9 » : le nom du dossier ne dit plus l'ordre."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            source = Path(dossier_temporaire) / "scenarios_par_classe"
+            for numero in ("1-10", "1-2", "1-9"):
+                dossier = source / "01 - Antiquité" / f"{numero} - Fiche {numero}"
+                dossier.mkdir(parents=True)
+                (dossier / "fiche.yaml").write_text(
+                    "\n".join(
+                        (
+                            "schema_version: 2",
+                            f'numero: "{numero}"',
+                            f"slug: fiche-{numero}",
+                            f"titre: Fiche {numero}",
+                            'resume: "Une divergence de test."',
+                            'date_divergence: "1789"',
+                            'precision_date: "annee"',
+                            'source_idee: {"type": "originale", "auteur": "moi"}',
+                            'publication: {"format": "premisse", "statut": "publie", "niveau_editorial": "atelier"}',
+                            'classement: {"classe": "I"}',
+                            'relations: {"variantes": [], "scenarios_apparentes": []}',
+                        )
+                    ),
+                    encoding="utf-8",
+                )
+
+            identifiants = [uchronie.identifiant for uchronie in charge_uchronies(source)]
+
+        self.assertEqual(identifiants, ["1-2", "1-9", "1-10"])
+
     def test_la_renumerotation_conserve_toutes_les_metadonnees(self) -> None:
-        """Seul numero change lorsque le renuméroteur réécrit une fiche."""
+        """Seul numero change, et la fiche garde sa mise en forme d'origine."""
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             classe = Path(dossier_temporaire) / "11 - Test"
             dossier = classe / "1199 - Fiche de test"
@@ -1061,13 +1124,17 @@ membres:
                         'resume: "Résumé de test."',
                         'date_divergence: "2026"',
                         'source_idee: {"type": "originale", "auteur": "source"}',
-                        'premisse_complete: "Prémisse"',
+                        "premisse_complete: >-",
+                        "  Une prémisse longue,",
+                        "  repliée sur deux lignes.",
                         'lieux_divergence: [{"nom": "Paris", "latitude": 48.8566, "longitude": 2.3522}]',
                         "",
                     )
                 ),
                 encoding="utf-8",
+                newline="\n",
             )
+            avant = (dossier / "fiche.yaml").read_bytes()
 
             self.assertEqual(renomme_classe(classe, appliquer=False), 1)
             self.assertTrue(dossier.is_dir())
@@ -1076,10 +1143,36 @@ membres:
             contenu = (classe / "11-0 - Fiche de test" / "fiche.yaml").read_bytes()
 
         self.assertEqual(metadata["numero"], "11-0")
+        self.assertEqual(contenu, avant.replace(b'numero: "1199"', b'numero: "11-0"'))
         self.assertEqual(metadata["source_idee"]["auteur"], "source")
-        self.assertEqual(metadata["premisse_complete"], "Prémisse")
+        self.assertEqual(metadata["premisse_complete"], "Une prémisse longue, repliée sur deux lignes.")
         self.assertEqual(metadata["lieux_divergence"][0]["nom"], "Paris")
         self.assertNotIn(b"\r\n", contenu)
+
+    def test_la_renumerotation_garde_le_titre_du_dossier(self) -> None:
+        """Un titre que Windows refuse dans un chemin ne revient pas dans le nom du dossier."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            classe = Path(dossier_temporaire) / "11 - Test"
+            dossier = classe / "1105 - Fiche de test"
+            dossier.mkdir(parents=True)
+            (dossier / "fiche.yaml").write_text(
+                "\n".join(
+                    (
+                        'numero: "1105"',
+                        'titre: "Fiche de test ?"',
+                        'resume: "Résumé de test."',
+                        'date_divergence: "2026"',
+                        "",
+                    )
+                ),
+                encoding="utf-8",
+            )
+
+            self.assertEqual(renomme_classe(classe, appliquer=True), 1)
+
+            renomme = classe / "11-0 - Fiche de test"
+            self.assertTrue(renomme.is_dir())
+            self.assertEqual(lit_fiche(renomme)["titre"], "Fiche de test ?")
 
     def test_la_renumerotation_numerote_classe_et_rang(self) -> None:
         """Le numéro porte la classe et le rang, sans centaine ni préfixe de débordement."""
@@ -1875,6 +1968,10 @@ liens:
 
         metadata["numero"] = "4-0"
         with self.assertRaisesRegex(ValueError, "ne correspond pas à la classe 05"):
+            verifie_classement_dossiers([(fiche, metadata)])
+
+        metadata["numero"] = "500"
+        with self.assertRaisesRegex(ValueError, "doit s'écrire <classe>-<rang>"):
             verifie_classement_dossiers([(fiche, metadata)])
 
         metadata["numero"] = "5-0"

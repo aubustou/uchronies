@@ -1,0 +1,81 @@
+schema_version: 2
+numero: "13-0"
+slug: letat-durgence-sanitaire-devient-permanent
+titre: L’état d’urgence sanitaire devient permanent
+resume: Le 9 mars 2020, les remontées hospitalières de Mulhouse révèlent une vague plus grave et
+  plus synchronisée. La catastrophe conduit à constitutionnaliser une urgence permanente, ensuite
+  étendue aux crises environnementales et aux déplacements sous autorisation.
+date_divergence: '2020-03-09'
+entites:
+  personnages:
+  - emmanuel-macron
+  - edouard-philippe
+  - olivier-veran
+  - franck-riester
+  - elisabeth-borne
+  - marine-le-pen
+  personnages_libres:
+  - Élise Keller
+  - Mourad Aït-Messaoud
+  - Marianne Vidal
+  - Véronique Fabre
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le 9 mars 2020, les remontées hospitalières de Mulhouse vers Paris révèlent une
+  diffusion du virus plus ample et simultanée, qui frappe aussi les plateformes logistiques et les
+  milieux gouvernementaux. La saturation des soins, les pénuries locales et l’hospitalisation de
+  trois ministres nourrissent une demande durable de coordination. Emmanuel Macron et Édouard Philippe
+  maintiennent les prorogations, puis obtiennent le 22 novembre 2021 une révision constitutionnelle
+  fictive inscrivant la continuité sanitaire dans les institutions.
+
+
+  Une veille nationale permanente s’articule à deux niveaux de restrictions territoriales. Une identité
+  sanitaire sur téléphone ou carte physique permet de vérifier des permissions sans ouvrir le dossier
+  médical complet. Après la pandémie, réquisitions, réserves et contrôles de circulation servent
+  contre la chaleur, les épizooties, les pénuries d’eau et la pollution. Les élections, les recours
+  et les limites européennes subsistent ; leurs corrections rendent aussi l’appareil plus durable.
+
+
+  Jusqu’au 30 septembre 2036, les parcours de la soignante Élise Keller, du transporteur Mourad Aït-Messaoud
+  et de la juriste Marianne Vidal montrent les secours rendus possibles, les dépendances économiques
+  et les inégalités d’accès aux dérogations. Les présidences de Philippe puis de Véronique Fabre conservent
+  un régime dont les restrictions locales prennent fin, mais dont le principe ne s’éteint jamais.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - institutionnelle
+  - politique
+  - sociale
+  - infrastructurelle
+  - economique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Hôpital Émile-Muller, Mulhouse, France
+  latitude: 47.72501
+  longitude: 7.34194
+editorial:
+  question_centrale: Une démocratie peut-elle conserver ses libertés lorsque l’organisation des secours
+    devient un pouvoir permanent de délivrer des permissions ?
+  singularite: Le régime survit à ses fondateurs grâce aux services qu’il rend, aux emplois qu’il
+    finance et aux recours qui le corrigent. Trois trajectoires civiles suivent le passage de la
+    protection sanitaire au classement administratif des déplacements.
+  conflit_structurant: La capacité collective de soigner et de ravitailler dépend d’un appareil qui
+    conditionne la mobilité individuelle ; les garanties juridiques arrivent souvent après le besoin
+    de passer.
+  motifs:
+    - idee-devenue-institution
+    - centre-contre-peripherie

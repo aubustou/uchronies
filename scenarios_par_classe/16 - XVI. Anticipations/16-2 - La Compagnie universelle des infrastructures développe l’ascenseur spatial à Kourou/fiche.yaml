@@ -1,0 +1,63 @@
+schema_version: 2
+numero: "16-2"
+slug: la-compagnie-universelle-des-infrastructures-developpe-lascenseur-spatial-a-kourou
+titre: La Compagnie universelle des infrastructures développe l’ascenseur spatial à Kourou
+resume: En 2031, le Carbone-9 rend plausible un ascenseur spatial piloté depuis Kourou, donnant à la France un contrôle stratégique de l’accès à l’orbite.
+date_divergence: '2031'
+entites:
+  personnages:
+  - leonie-castaing
+  - lina-sato-mercier
+  - etienne-varga
+  - maya-anato
+  organisations:
+  - compagnie-universelle-des-infrastructures-cui
+  - pacte-guyanais
+  - autorite-equatoriale
+  - agence-spatiale-europeenne
+  - union-europeenne
+  - union-africaine
+  - cea
+  - parlement-europeen
+  - france
+  - bresil
+  lieux:
+  - kourou
+  - guyane
+  - centre-spatial-guyanais
+  - cayenne
+precision_date: annee
+lieux_divergence:
+- nom: Centre spatial guyanais, Kourou, Guyane française
+  latitude: 5.2092
+  longitude: -52.7481
+source_idee:
+  type: inspiration
+  oeuvre: Scénario 514 — Ferdinand de Lesseps réussit le canal de Panama
+premisse_complete: 'En 2031, le composite fictif Carbone-9 transforme l’ascenseur spatial d’un obstacle physique absolu en un chantier industriel. Héritière du succès panaméen du scénario n°514, la Compagnie universelle des infrastructures lance alors le Passage Zénith : un ascenseur ancré sur une plateforme équatoriale mais piloté depuis Kourou, qui donne à la France une influence déterminante sur l’accès à l’orbite tout en ouvrant une crise de souveraineté avec la Guyane, le Brésil et les autres puissances spatiales.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: canon
+  mise_en_avant: false
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: cosmique
+  dominantes:
+  - infrastructurelle
+  - economique
+  - politique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: À qui appartient un passage qui n’est plus posé sur un territoire ?
+  singularite: L’ascenseur relie la Guyane à l’orbite et sépare la Guyane de la France.
+  conflit_structurant: Contrôler l’accès à l’orbite suppose de déposséder ceux qui l’ancrent au sol.
+  motifs:
+    - centre-contre-peripherie
+    - empire-des-flux

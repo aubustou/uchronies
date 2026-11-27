@@ -1,0 +1,40 @@
+schema_version: 2
+numero: "1-93"
+slug: le-sabbat-des-serviteurs
+titre: Le sabbat des serviteurs
+resume: >-
+  Vers 30, en Galilée, lors de la dispute sur les épis arrachés un jour de sabbat que
+  rapporte l’Évangile selon Marc, Jésus ajoute à sa défense des disciples une règle pour
+  les maîtres de maison. Quiconque laisse ses serviteurs travailler pour assurer son
+  propre repos profane le sabbat. Il fait de cette règle une condition d’admission dans sa
+  communauté.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, en Galilée, lors de la dispute sur les épis arrachés un jour de sabbat que rapporte l’Évangile selon Marc, Jésus ajoute à sa défense des disciples une règle pour les maîtres de maison. Quiconque laisse ses serviteurs travailler pour assurer son propre repos profane le sabbat. Il fait de cette règle une condition d’admission dans sa communauté.
+notes_conception: |-
+  Le droit au repos des serviteurs existe déjà dans la Loi. La bifurcation tient à la sanction communautaire et à son application aux tâches domestiques qui rendent possible le repos du maître. À suivre jusque dans les maisons chrétiennes qui possèdent des esclaves, puis dans les institutions de l’Église qui vivent du travail de leurs dépendants. Qui peut dispenser quelqu’un de la règle, et au bénéfice de qui ?
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

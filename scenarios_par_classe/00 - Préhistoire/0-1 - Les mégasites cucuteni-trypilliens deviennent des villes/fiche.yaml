@@ -1,0 +1,41 @@
+schema_version: 2
+numero: "0-1"
+slug: les-megasites-cucuteni-trypilliens-deviennent-des-villes
+titre: Les mégasites cucuteni-trypilliens deviennent des villes
+resume: Les immenses établissements agricoles de Cucuteni-Trypillia trouvent les institutions qui leur permettent de durer et font naître, dans les plaines ukrainiennes, une urbanisation parallèle à celle du Proche-Orient.
+date_divergence: '-4100'
+precision_date: annee
+lieux_divergence:
+- nom: Nebelivka, Ukraine
+  latitude: 48.5417
+  longitude: 31.5944
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Entre 4100 et 3800 av. J.-C., les mégasites du complexe Cucuteni-Trypillia cessent d'être des rassemblements temporaires ou cycliques. À Nebelivka et dans les plaines voisines, les communautés inventent des quartiers autonomes, des conseils fédéraux, une gestion commune des pâtures et des rituels centraux capables d'arbitrer les conflits et de maintenir les milliers de maisons d'un même établissement.
+
+
+  Une tradition urbaine agricole durable apparaît ainsi au nord de la mer Noire, parallèlement aux premières villes du Proche-Orient. Ces villes ne contrôlent pas seulement des champs : elles deviennent les lieux où se concentrent artisanat, échanges, culte et décision politique sur les grandes plaines.
+
+
+  Elles se trouvent surtout au contact direct des populations pastorales de la steppe. Au lieu d'une absorption progressive des sédentaires par des pasteurs mobiles, une symbiose devient possible : villes céréalières, confédérations cavalières, marchés de bétail et alliances militaires composent une « Mésopotamie de la steppe », susceptible de transformer les futures circulations de l'Eurasie.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: '0'
+  periode: Préhistoire
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - economique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
