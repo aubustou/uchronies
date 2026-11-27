@@ -9,8 +9,8 @@ rues de sa maison brûlée. La consigne vient des dossiers retournés par le Tr�
 refuse de distinguer un logement occupé d'un logement revendiqué quand les deux portent le
 même numéro.
 
-Raymonde Gervais, secrétaire de direction dans une entreprise de roulage en 1984, connaît la
-troisième adresse, celle où ses enfants l'attendent en fin de semaine. Elle ne la donne pas.
+Raymonde Gervais, qui tenait en 1984 le secrétariat de l'entreprise familiale de roulage à
+Thio, connaît la troisième adresse, celle où ses enfants l'attendent en fin de semaine. Elle ne la donne pas.
 Depuis leur départ de Thio, ils ont changé quatre fois d'école. Son mari a conservé sa part
 dans deux camions dont personne ne sait exactement où se trouvent les moteurs. Sur le
 formulaire, il doit choisir entre la perte d'un outil de travail et celle d'un capital. C'est
@@ -36,16 +36,26 @@ Le recensement de 1983 compte 145 368 habitants. La capitale concentre l'adminis
 
 En juillet 1983, la rencontre de Nainville-les-Roches esquisse une reconnaissance du droit à l'indépendance du peuple kanak et de la place des autres populations enracinées dans le territoire. Le Rassemblement pour la Calédonie dans la République, le RPCR de Jacques Lafleur, refuse les conclusions du compromis. Le statut dit Lemoine, promulgué le 6 septembre 1984, accroît l'autonomie mais laisse en suspens le corps électoral de l'autodétermination. Une autonomie exercée par la majorité issue des listes existantes peut, aux yeux du camp indépendantiste, prolonger le pouvoir acquis par le peuplement colonial. [Statut Lemoine](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000878217)
 
-Le Front de libération nationale kanak et socialiste, constitué en septembre, appelle au boycott actif des territoriales du 18 novembre. Éloi Machoro brise une urne à Canala. Le RPCR domine le scrutin. Les barrages se multiplient, notamment autour de Thio, et le FLNKS proclame un gouvernement provisoire de Kanaky présidé par Jean-Marie Tjibaou. Le 5 décembre, dans une embuscade à Hienghène, dix Kanak sont tués, dont deux frères de Tjibaou. Ces faits appartiennent à l'histoire réelle. [Chronologie de l'Assemblée nationale](https://www.assemblee-nationale.fr/dyn/opendata/RINFANR5L17B0774.html)
+Le Front de libération nationale kanak et socialiste, constitué en septembre, appelle au boycott actif des territoriales du 18 novembre. Éloi Machoro brise une urne à Canala. Le RPCR domine le scrutin. Les barrages se multiplient, notamment autour de Thio, et le FLNKS proclame un gouvernement provisoire de Kanaky présidé par Jean-Marie Tjibaou. Le 4 décembre, Edgard Pisani arrive à Nouméa, nommé haut-commissaire et délégué du gouvernement pour renouer le dialogue. Le lendemain, dans une embuscade à Hienghène, dix Kanak sont tués, dont deux frères de Tjibaou. Ces faits appartiennent à l'histoire réelle. [Chronologie de l'Assemblée nationale](https://www.assemblee-nationale.fr/dyn/opendata/RINFANR5L17B0774.html)
 
 ## La divergence
 
-Le jeudi 6 décembre 1984, à dix-huit heures, au haut-commissariat de Nouméa, le représentant
-de l'État reçoit l'instruction de Paris de faire arrêter les émissaires qui viennent demander
-des garanties sur l'enquête de Hienghène. La note qualifie leur démarche de représentation
-d'une autorité insurrectionnelle. Elle prescrit une garde à vue pour les délits imputés à
-plusieurs des intéressés lors des blocages de novembre. Elle survient alors que la délégation
-s'est déplacée sur l'assurance orale de pouvoir repartir.
+Le jeudi 6 décembre 1984, à dix-huit heures, au haut-commissariat de Nouméa, Edgard Pisani
+reçoit de Paris l'instruction de faire arrêter les émissaires qui viennent demander des
+garanties sur l'enquête de Hienghène. Il est arrivé depuis deux jours et c'est lui qui les
+reçoit, sur l'assurance orale, donnée par son cabinet, qu'ils pourront repartir. La note
+qualifie leur démarche de représentation d'une autorité insurrectionnelle. Elle prescrit une
+garde à vue pour les délits imputés à plusieurs des intéressés lors des blocages de novembre.
+L'ordre est pris au-dessus de lui, au lendemain de dix morts, par un gouvernement qui ne veut
+pas laisser repartir librement des hommes recherchés pour les barrages.
+
+Pisani appelle Paris pour en obtenir la suspension. Il fait valoir qu'un médiateur qui retient
+ses visiteurs ne sera plus reçu nulle part. On lui répond que l'instruction est maintenue et
+qu'un refus d'exécuter vaudrait démission. Il réclame une confirmation écrite, la reçoit par
+télégramme dans la soirée et fait exécuter l'ordre. Dans une seconde dépêche, il annonce qu'il
+quittera ses fonctions si les émissaires ne sont pas présentés à un juge sous quarante-huit
+heures. Il reste, jugeant qu'un successeur nommé dans ces conditions n'aurait plus aucun
+crédit. Ce calcul fait de lui, aux yeux du Front, l'auteur d'un ordre qu'il a combattu.
 
 Un fonctionnaire appelle le secrétariat pour savoir s'il faut maintenir la voiture du retour.
 On lui répond que le véhicule relève du service général. Il signe sa feuille de mouvement et
@@ -54,10 +64,10 @@ escorte. Leurs familles l'apprennent par un correspondant de presse qui attendai
 trottoir. L'enquête de Hienghène reste ouverte, mais ce soir-là les seuls noms que la radio
 peut donner sont ceux des émissaires kanak détenus.
 
-Dans l'histoire réelle, le gouvernement envoie Edgar Pisani en décembre, et celui-ci présente
-en janvier 1985 un projet d'indépendance-association. Ici, la décision du 6 décembre
-transforme une garantie de circulation en piège politique. Toute la suite procède de cette
-rupture publique. Le texte de l'ordre est fictif, comme les procès, les accords et les scènes
+Dans l'histoire réelle, Pisani, arrivé le 4, obtient la levée des barrages et présente le
+7 janvier 1985 un projet d'indépendance-association. Ici, la décision du 6 décembre
+transforme une garantie de circulation en piège politique, et c'est le médiateur lui-même qui
+l'exécute. Toute la suite procède de cette rupture publique. Le texte de l'ordre est fictif, comme les procès, les accords et les scènes
 qui suivent.
 
 Tjibaou refuse de retirer sa consigne de retenue aux familles de Hienghène. Il perd en
@@ -78,7 +88,8 @@ propriétés ?
 
 ## La semaine des départs
 
-Les émissaires sortent après deux jours. Deux restent inculpés. Les inculpations peuvent être
+Pisani obtient leur présentation à un juge dans le délai qu'il avait fixé, et garde son
+poste. Les émissaires sortent après deux jours. Deux restent inculpés. Les inculpations peuvent être
 discutées devant un juge, mais l'invitation trahie devient le fait que chacun peut raconter
 sans connaître le dossier. Les maires qui offraient leur salle pour des entrevues se retirent.
 Un gendarme et un ouvrier loyaliste sont tués dans des incidents distincts à Thio. Après un
@@ -100,20 +111,23 @@ que les nouvelles des chauffeurs.
 
 ## Le rendez-vous manqué de janvier
 
-À Nouméa, le délégué du gouvernement apporte en janvier une formule
-d'indépendance-association. Il propose une consultation rapide et un seuil de résidence qui
-retiendrait bien davantage de votants que celui réclamé par les indépendantistes. Le texte
-circule sous le nom d'Edgar Pisani. En l'absence de garanties acceptées, la délégation du
-FLNKS ne franchit pas la porte du haut-commissariat. Le médiateur parle donc séparément à des
+À Nouméa, Edgard Pisani présente en janvier une formule d'indépendance-association. Il
+propose une consultation rapide et un seuil de résidence qui retiendrait bien davantage de
+votants que celui réclamé par les indépendantistes. Le texte est proche de celui qu'il aurait
+pu défendre sans le 6 décembre, mais il porte la signature de l'homme qui a fait exécuter les
+arrestations. En l'absence de garanties acceptées, la délégation du FLNKS ne franchit pas la
+porte du haut-commissariat. Le médiateur parle donc séparément à des
 hommes qui savent que chaque photographie prise à l'entrée sera utilisée contre eux.
 
 Pour Tjibaou, une promesse de consultation a peu de poids si les mandataires du Front peuvent
-être arrêtés quand ils viennent en discuter. Il demande une instance extérieure pour vérifier
+être arrêtés, sur l'ordre même de celui qui la porte, quand ils viennent en discuter. Il demande une instance extérieure pour vérifier
 les engagements français. Lafleur refuse pour sa part un statut qui placerait la nationalité
 et les propriétés sous la garantie d'un État que ses électeurs combattent. Son conseil
 économique estime à plusieurs mois le délai nécessaire pour rétablir des assurances
 ordinaires. Les deux camps discutent de la destination du territoire pendant que les
-entrepreneurs discutent déjà de la destination de leurs machines.
+entrepreneurs discutent déjà de la destination de leurs machines. Au printemps, Pisani est
+rappelé à Paris. Son plan reste sur la table, mais aucun successeur ne peut le reprendre sans
+hériter aussi du soir du 6 décembre.
 
 En février, une tentative de reprise des livraisons échoue quand les listes de passagers sont
 employées pour rechercher des militants. Les syndicats suspendent leur participation au
@@ -167,7 +181,7 @@ familles. D'autres profitent de leur position pour régler des conflits de terre
 une série de funérailles rivales apporte les violences jusque dans les quartiers proches du
 port. Les arrêts de travail se succèdent à mesure que les équipes enterrent leurs morts. Les
 services municipaux ferment deux écoles dont les maîtres ne peuvent plus rejoindre leurs
-classes. Les victimes cessent de lui dire à quel parti elles appartiennent, de peur que la
+classes. Les victimes cessent de dire aux enquêteurs à quel parti elles appartiennent, de peur que la
 déclaration ne vaille comme renonciation à l'enquête.
 
 ## L'usine de Doniambo
@@ -236,7 +250,7 @@ demandent quand ils pourront retourner à Thio.
 
 Le dossier de l'intégration prévoit d'appliquer plus largement les lois de la République,
 d'unifier les prestations et de neutraliser les pouvoirs exercés en dehors des institutions
-élues. Le ministre des finances calcule les transferts permanents. Les juristes énumèrent les
+élues. Le ministre des Finances calcule les transferts permanents. Les juristes énumèrent les
 règles foncières qu'une intégration complète rendrait litigieuses. Beaucoup de petits salariés
 loyalistes y voient l'accès à des droits sociaux qu'ils réclament depuis longtemps. Le conflit
 tient pour eux à la différence entre une égalité promise par la loi et une égalité qui aurait
@@ -302,9 +316,9 @@ salle qu'au printemps 1989, après un engagement écrit sur leur retour et la po
 chaque délégation d'amener ses témoins. Deux invités ne viennent pas. L'un est contesté par sa
 propre section, l'autre craint de laisser sa famille derrière lui.
 
-Dans l’histoire réelle, Tjibaou est assassiné à Ouvéa le 4 mai 1989 lors d’une commémoration
-des morts de la prise d’otages de 1988. Ici, les accords de 1988 et la prise d’otages qui
-précède leur conclusion n’ont pas lieu sous cette forme. La délégation que conduit Tjibaou au
+Dans l'histoire réelle, Tjibaou est assassiné à Ouvéa le 4 mai 1989 lors d'une commémoration
+des morts de la prise d'otages de 1988. Ici, les accords de 1988 et la prise d'otages qui
+précède leur conclusion n'ont pas lieu sous cette forme. La délégation que conduit Tjibaou au
 printemps 1989 se déplace pour engager les communes dans une trêve encore à écrire. Ses
 adversaires au sein du Front peuvent en contester les mandats, et le font dès la première
 rencontre.
@@ -506,8 +520,9 @@ souveraineté assorti d'un traité d'association. La participation dépasse les 
 du collège spécial. Le Sud vote majoritairement contre. Dans la capitale, les résultats par
 quartier interdisent pourtant de parler d'un vote européen ou kanak au singulier. Des ouvriers
 partisans du maintien votent comme leur employeur. Des propriétaires favorables à la sortie
-ont gardé le souvenir des réquisitions. Beaucoup de familles comptent un enfant qui gagne sa
-vie dans un pays où il leur faut encore un tuteur pour lui envoyer sa part d'héritage.
+ont gardé le souvenir des réquisitions. Beaucoup de familles comptent un enfant parti
+travailler en métropole ou en Australie, et pèsent ce qu'une nationalité de plus changerait à
+chaque visite, à chaque mandat et à chaque succession.
 
 La majorité territoriale suffit en droit. En pratique, le transfert doit attendre une
 constitution, un budget et la reprise locale de registres sur lesquels les administrations
@@ -548,7 +563,7 @@ commercial et voter l'impôt, mais qu'elle ne peut pas faire payer la reconstruc
 
 L'aide française ferme progressivement le déficit par des versements négociés sur huit ans. Un
 contrôle conjoint porte sur l'emploi des fonds versés. Le contrôle du budget ordinaire
-appartient au parlement du nouvel État. Les débats financiers s'enveniment dès la première
+appartient au Parlement du nouvel État. Les débats financiers s'enveniment dès la première
 année. Une part croissante des ressources publiques doit financer désormais des services
 modestes mais coûteux à l'échelle d'une petite population, notamment la diplomatie, les
 douanes et la formation des magistrats.
@@ -573,7 +588,7 @@ famille peut enfin mettre fin à l'indivision.
 Tjibaou se retire de l'exécutif après le transfert, et reste sollicité pour des arbitrages
 communaux que la loi ne sait pas prendre en charge. Il refuse de cautionner les nominations
 accordées aux anciens responsables de la guerre à titre de réparation. Certains lui font
-observer qu'il continue lui-même à tenir sa place de décisions prises dans la clandestinité.
+observer qu'il doit lui-même sa place à des décisions prises dans la clandestinité.
 Lafleur siège dans l'opposition parlementaire, où ses élus se servent du nouveau droit
 budgétaire pour exiger la publication des garanties consenties aux mines. Il peut défendre une
 entreprise de Nouméa en s'appuyant sur une Constitution contre laquelle il a voté.
@@ -587,7 +602,7 @@ depuis des années et on fait venir des spécialistes pour les chantiers les plu
 gouvernement renégocie les redevances. Les syndicats obtiennent une prime liée aux volumes.
 Les communes minières demandent une garantie pour la remise en état des sols et une part du
 coût du chargement maritime. Dans l'ancien Sud loyaliste, des élus dénoncent une subvention à
-des communes qui exportent la matière première. Dans le Nord, l'usine de la capitale reste le
+des communes qui exportent la matière première. Pour le Nord, l'usine de Doniambo reste le
 lieu où se décident les reports de livraison et donc de salaire.
 
 La reconstruction suit l'ordre des garanties bancaires. Un propriétaire capable de montrer un
@@ -677,7 +692,7 @@ des engagements publiés. Les différends sur les crédits de l'État restent ou
 souveraineté et la représentation internationale des collectivités françaises demeurent des
 sujets de négociation propres à chacune.
 
-La dernière séance annuelle du parlement de l'État associé se termine sur le report d'un vote
+La dernière séance annuelle du Parlement de l'État associé se termine sur le report d'un vote
 relatif aux indemnisations individuelles. Le crédit sera disponible en janvier. Les députés
 demandent une vérification sur la liste, que deux communes ont retournée avec les mêmes
 numéros de dossier pour des personnes différentes. À Nouméa, le service chargé des corrections

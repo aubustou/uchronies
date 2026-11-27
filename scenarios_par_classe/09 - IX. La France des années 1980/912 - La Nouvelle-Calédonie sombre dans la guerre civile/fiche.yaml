@@ -18,12 +18,13 @@ source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  Au lendemain de l’embuscade de Hienghène, Paris ordonne l’arrestation de trois
-  émissaires kanak reçus au haut-commissariat de Nouméa, malgré l’assurance qu’ils
-  pourraient repartir. La médiation échoue, les violences et les déplacements
-  s’étendent et l’armée française intervient. Le Vanuatu accueille des représentants
-  du FLNKS, tandis que l’Australie et la Nouvelle-Zélande réduisent leurs liens
-  militaires avec Paris.
+  Au lendemain de l’embuscade de Hienghène, Paris ordonne à Edgard Pisani, arrivé
+  à Nouméa l’avant-veille comme délégué du gouvernement, de faire arrêter trois
+  émissaires kanak reçus au haut-commissariat malgré l’assurance qu’ils pourraient
+  repartir. Pisani proteste mais obéit, et sa médiation ne s’en relève pas. Les
+  violences et les déplacements s’étendent et l’armée française intervient. Le
+  Vanuatu accueille des représentants du FLNKS, tandis que l’Australie et la
+  Nouvelle-Zélande réduisent leurs liens militaires avec Paris.
 
   La trêve conclue à Port-Vila en 1990 ouvre une transition où le retour des déplacés,
   les restitutions foncières et la recherche des disparus conditionnent la reprise
@@ -77,6 +78,11 @@ entites:
   - gabriel-poadja
   - edgard-pisani
   - michel-rocard
+  - francois-mitterrand
+  - jacques-chirac
+  personnages_libres:
+  - Éloi Machoro
+  - Walter Lini
   organisations:
   - france
   - armee-francaise
@@ -121,5 +127,4 @@ entites:
   - nainville-les-roches
 relations:
   variantes: []
-  scenarios_apparentes:
-    - la-france-federale-nait-de-la-nouvelle-caledonie
+  scenarios_apparentes: []
