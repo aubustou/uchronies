@@ -1,0 +1,70 @@
+schema_version: 2
+numero: "14-23"
+slug: dis-seulement-une-parole
+titre: Dis seulement une parole
+resume: >-
+  Vers 27, Jésus découvre dans les écrits de la troisième colonne qu’une parole
+  assortie d’une condition et d’un terme peut infléchir les convergences du réel.
+  En 33, il condamne un homme à marcher jusqu’à son retour et prononce pour la
+  première fois une condition dont il ignore lui-même la fin.
+date_divergence: '0027'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 27, à Capharnaüm, en Galilée, Jésus de Nazareth lit une copie grecque des
+  écrits de la « troisième colonne », une méthode née à Acharnes en 442 av. J.-C.
+  pour étudier comment des événements ordinaires finissent par concourir à une
+  même issue. En reprenant pour son compte des observations sur les traversées
+  du lac, Jésus découvre empiriquement qu’il peut agir sur le système qui oriente
+  ces convergences. Lorsqu’il énonce à voix haute une condition précise et fixe
+  le moment où elle prendra fin, des événements indépendants tendent à la
+  maintenir. Il apprend ainsi à infléchir le cours du réel, avec une efficacité
+  imparfaite et sans pouvoir choisir les moyens par lesquels sa parole
+  s’accomplit. En 33, à Jérusalem, sur le chemin de son supplice, un homme le
+  presse de marcher. Jésus lui impose à son tour de marcher « jusqu’à mon
+  retour ». Pour la première fois, il prononce une condition dont il ignore
+  lui-même le terme.
+notes_conception: |-
+  - **Le premier essai qui convainc Jésus.** Il fait choisir à un disciple, par tirage au sort, une barque parmi celles qui doivent sortir le lendemain. Avant de savoir à qui elle appartient, il dit qu’elle restera à terre jusqu’au soir. La première fois, le patron est malade. La deuxième, le filet se déchire. La troisième, la barque désignée sort comme prévu, et Jésus inscrit l’échec. Ce qui finit par le convaincre, après des semaines, c’est la fréquence avec laquelle il aurait suffi de désigner la barque d’à côté pour que sa parole tombe à faux. Il garde le relevé des autres bateaux, conformément à la discipline héritée de Mnésithéos.
+  - **Le prix du miracle.** Un soir, le pêcheur dont la barque est restée à terre vient lui emprunter de quoi nourrir ses enfants. Jésus lui donne l’argent. Il sait désormais quelque chose que le registre grec ne pouvait pas lui apprendre. Il a choisi cet homme au hasard, il a obtenu ce qu’il voulait, et c’est cet homme qui a perdu sa journée. J’en ferais le moment où Jésus commence à demander aux gens ce qu’ils veulent qu’il fasse pour eux.
+  - **La faute de la Passion.** Épuisé, Jésus se sert une fois de sa découverte contre quelqu’un qui l’exaspère. Les mots *jusqu’à mon retour* lui viennent aussi naturellement que *jusqu’au soir* sur le lac. L’homme qui deviendra Isaac Laquedem passe sa première nuit dehors, puis trouve de quoi se loger. Il peut même connaître quelques années heureuses avant qu’une raison tout à fait valable le remette en route. Son vieillissement suspendu serait la conséquence la plus terrible de la phrase de Jésus. Pour qu’il puisse encore marcher au retour de celui qui l’a condamné, il faut qu’il soit encore là.
+  - **Ce que Vallée peut en retrouver.** En 1977, les tirages de *Ramifications* peuvent rester parfaitement ordinaires. Sur le lac aussi, le sort avait désigné les barques tout à fait normalement. Jésus avait découvert comment peser sur ce qui leur arrivait **après**. Vallée approche la même question lorsque les bonnes nouvelles dispersent ses chercheurs, mais ses résultats demeurent ambigus. Le lecteur, lui, aura déjà rencontré un homme à qui l’on propose depuis deux mille ans d’excellentes raisons de partir.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XIV
+  periode: Scénarios composites et croisements proposés
+  plausibilite: fantastique
+  echelle: cosmique
+  dominantes:
+  - religieuse
+  - scientifique
+  - sociale
+  - culturelle
+  tonalites:
+  - ambigue
+  - tragique
+entites:
+  personnages:
+  - jesus
+  - mnesitheos
+  - isaac-laquedem
+  - jacques-vallee
+  organisations:
+  - cercle-de-la-troisieme-colonne-groupe-fictif
+  - ramifications-programme-fictif
+  lieux:
+  - galilee
+  - jerusalem
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Unifier sans révélation totale la troisième colonne, les miracles de Jésus,
+  l’errance de Laquedem et l’hypothèse de Vallée : la parole ne provoque aucun
+  événement impossible, mais incline des causes ordinaires jusqu’à maintenir
+  une condition dont celui qui l’énonce ne maîtrise ni le coût ni la durée.

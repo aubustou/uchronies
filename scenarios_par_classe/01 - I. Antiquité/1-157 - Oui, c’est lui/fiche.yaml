@@ -1,0 +1,63 @@
+schema_version: 2
+numero: "1-157"
+slug: oui-c-est-lui
+titre: Oui, c’est lui
+resume: >-
+  Vers l’an 30, un passant reconnaît Jésus au mont des Oliviers et confirme
+  innocemment son identité aux hommes venus l’arrêter. Judas reste auprès des
+  autres disciples : personne n’a trahi Jésus, parce qu’il suffisait de savoir
+  qui il était.
+date_divergence: '0030'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 30, à Jérusalem, à l’approche de la Pâque, les hommes envoyés par les
+  grands prêtres pour arrêter Jésus de Nazareth le cherchent de nuit au mont
+  des Oliviers. Dans les récits évangéliques, Judas Iscariote, l’un des Douze,
+  les conduit jusqu’à lui. Dans cette version, un passant dont le nom restera
+  inconnu reconnaît Jésus parmi ses disciples. Il appartient à un groupe qui a
+  publiquement contesté son enseignement au Temple et l’a entendu d’assez près
+  pour se souvenir de son visage. Un homme lui demande si c’est bien le
+  Galiléen qui enseignait l’autre jour. Il répond que oui et poursuit son
+  chemin, ignorant qu’il vient de permettre une arrestation. Personne ne l’a
+  payé. Judas se trouve auprès de Jésus avec les autres disciples.
+notes_conception: |-
+  Je laisserais au passant une raison toute simple de se souvenir de Jésus. Quelques jours plus tôt, au milieu d’une controverse, Jésus lui a demandé de répéter une objection que le bruit l’empêchait d’entendre. L’homme a apprécié qu’on le laisse finir. Il est reparti du même avis qu’en arrivant et aurait volontiers repris la discussion. C’est même ce qu’il s’imagine que veut faire celui qui l’interroge au mont des Oliviers.
+
+  **Judas passe la nuit à chercher où l’on a emmené Jésus.** Les Douze disposent encore d’un homme qui tient leur bourse, connaît les logeurs et peut payer un repas à ceux qui attendent. Des années plus tard, quand on lui demande ce qu’il faisait pendant l’arrestation, il se rappelle surtout une corbeille de pain achetée au matin et dont personne n’a voulu.
+
+  Reste une conséquence pour les récits de la Passion. Quand un enfant demande qui a trahi Jésus, un vieux disciple doit pouvoir lui répondre en toute bonne foi : **« Personne. On savait qui il était. »**
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - sociale
+  - institutionnelle
+  tonalites:
+  - ambigue
+entites:
+  personnages:
+  - jesus
+  - judas-iscariote
+  lieux:
+  - jerusalem
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - le-seul-qui-ait-compris
+  - il-manque-une-piece
+  - le-prix-de-la-nuit
+apport_original: >-
+  Supprimer la nécessité d’un traître sans empêcher l’arrestation : un simple
+  témoin reconnaît publiquement Jésus, tandis que Judas demeure parmi les
+  Douze et devient le gardien d’une mémoire de la Passion où personne ne l’a
+  livré.

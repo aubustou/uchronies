@@ -1,0 +1,60 @@
+schema_version: 2
+numero: "1-155"
+slug: jesus-de-samarie
+titre: Jésus de Samarie
+resume: >-
+  Vers 4 av. J.-C., Joseph et Marie s’établissent près de Sichem. Jésus grandit
+  au pied du mont Garizim et commence son ministère parmi les Samaritains, avant
+  d’arriver en Galilée comme un étranger que l’on appelle Jésus de Samarie.
+date_divergence: '-0004'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: La maison du puits
+  element: Faire de la Samarie le pays d’enfance de Jésus plutôt qu’un centre choisi pendant son ministère
+premisse_complete: >-
+  Vers 4 av. J.-C., Joseph et Marie s’établissent près de Sichem, en Samarie, où
+  Joseph a trouvé du travail. Jésus grandit au pied du mont Garizim parmi des
+  familles samaritaines qui tiennent cette montagne pour le lieu saint d’Israël,
+  tandis que ses parents restent attachés au Temple de Jérusalem. Vers 30, il
+  commence à prêcher à ses voisins et monte avec eux au Garizim pour la Pâque.
+  Des pèlerins de Galilée l’entendent et lui demandent de venir répéter son
+  enseignement chez eux. Les premiers Galiléens qui le suivent le connaissent
+  ainsi sous le nom de Jésus de Samarie.
+notes_conception: |-
+  Dans *La maison du puits*, Jésus arrivait en Samarie avec des disciples galiléens et choisissait d’y rester. Ici, **c’est en Galilée qu’il arrive en étranger**. Je garderais l’épisode du puits de Jacob en donnant toute sa portée à un détail domestique. Quand Jésus y demande à boire, la femme qui remonte la cruche le connaît depuis l’enfance. Ce qui l’étonne, ce sont les Galiléens qu’il ramène et qui hésitent à boire dans sa cruche. Elle se souvient très bien que, petit, il y buvait directement au goulot.
+
+  La parabole du bon Samaritain change aussi de bouche. À Capharnaüm, un homme demande à Jésus qui est son prochain. Jésus raconte l’histoire du blessé sur la route de Jéricho. Quand il en vient au Samaritain qui s’arrête, un auditeur lui reproche de donner le beau rôle aux gens de chez lui. Je laisserais Jésus en convenir. Puis un autre auditeur, qui a fait cette route, pose la question qu’il n’aurait jamais osé poser à un Galiléen : **« Et si c’était toi qu’on avait trouvé par terre, tu crois qu’on se serait arrêtés ? »**
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - culturelle
+  - sociale
+  - politique
+  tonalites:
+  - ambigue
+entites:
+  personnages:
+  - jesus
+  - marie-mere-de-jesus
+  lieux:
+  - galilee
+  - jerusalem
+  - capharnaum
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - la-maison-du-puits
+apport_original: >-
+  Inverser l’étrangeté de l’épisode du puits : la femme samaritaine connaît
+  Jésus depuis l’enfance, les Galiléens hésitent devant sa cruche et la parabole
+  du bon Samaritain devient la parole située d’un homme sommé de reconnaître ce
+  que son propre pays ferait d’un blessé étranger.

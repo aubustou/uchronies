@@ -1,0 +1,55 @@
+schema_version: 2
+numero: "1-148"
+slug: les-anges-ne-le-retiennent-pas
+titre: Les anges ne le retiennent pas
+resume: >-
+  Vers l’an 30, des adversaires précipitent Jésus d’une hauteur du Temple avant
+  qu’il soit conduit devant Pilate. Sa mort oblige les disciples à raconter une
+  Passion dans laquelle il avait déjà refusé d’exiger que les anges le sauvent.
+date_divergence: '0030'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 30, à Jérusalem, pendant la Pâque, des adversaires de Jésus de Nazareth
+  s’emparent de lui dans l’enceinte du Temple après une dispute sur l’autorité au
+  nom de laquelle il y enseigne. Avant que les gardes puissent le conduire
+  devant Ponce Pilate, quelques hommes de l’attroupement l’entraînent sur une
+  hauteur du sanctuaire et le précipitent. Jésus meurt au lieu même où, selon le
+  récit des tentations de l’Évangile de Matthieu, il avait refusé de se jeter pour
+  mettre Dieu à l’épreuve. Les premiers disciples doivent raconter une Passion
+  où Jésus avait déjà répondu, de son vivant, à ceux qui leur demanderont
+  pourquoi les anges ne l’ont pas retenu.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - politique
+  - sociale
+  tonalites:
+  - tragique
+  - ambigue
+entites:
+  personnages:
+  - jesus
+  - ponce-pilate
+  lieux:
+  - jerusalem
+  - temple-de-jerusalem
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - jesus-accepte-la-deuxieme-tentation-de-satan-les-anges-le-portent
+  - je-suis-la
+apport_original: >-
+  Faire du lieu de la seconde tentation celui de la mort de Jésus : son refus de
+  mettre Dieu à l’épreuve devient la réponse laissée d’avance à une communauté
+  confrontée à l’absence visible des anges.
