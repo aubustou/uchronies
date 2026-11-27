@@ -18,8 +18,8 @@ source_idee:
 entites:
   personnages:
     - deng-xiaoping
-  personnages_libres:
-    - Margaret Thatcher
+    - margaret-thatcher
+  personnages_libres: []
 premisse_complete: |-
   En 1898, la convention par laquelle la Chine concède au Royaume-Uni les
   Nouveaux Territoires de Hong Kong fixe la durée du bail à 89 ans au lieu de

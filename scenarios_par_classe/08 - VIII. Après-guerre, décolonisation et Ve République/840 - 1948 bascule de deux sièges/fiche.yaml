@@ -28,4 +28,5 @@ classement:
   - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - le-vrai-discours-du-rubicon

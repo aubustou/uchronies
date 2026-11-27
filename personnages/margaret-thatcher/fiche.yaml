@@ -1,0 +1,12 @@
+schema_version: 1
+slug: margaret-thatcher
+nom: 'Margaret Thatcher'
+fictif: false
+nom_de_tri: 'Thatcher, Margaret'
+qualite: 'Première ministre du Royaume-Uni de 1979 à 1990'
+naissance: '1925'
+mort: '2013'
+alias:
+- 'Thatcher'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Margaret_Thatcher

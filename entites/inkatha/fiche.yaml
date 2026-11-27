@@ -1,0 +1,10 @@
+schema_version: 1
+slug: inkatha
+nom: 'Inkatha'
+type: mouvement
+qualite: 'Mouvement politique zoulou dirigé par Mangosuthu Buthelezi'
+alias:
+- 'Inkatha Freedom Party'
+- 'Parti Inkatha de la liberté'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Inkatha_Freedom_Party

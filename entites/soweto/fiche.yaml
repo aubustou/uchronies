@@ -1,0 +1,7 @@
+schema_version: 1
+slug: soweto
+nom: 'Soweto'
+type: lieu
+qualite: 'Ensemble de townships au sud-ouest de Johannesburg'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Soweto

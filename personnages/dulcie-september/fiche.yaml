@@ -1,0 +1,10 @@
+schema_version: 1
+slug: dulcie-september
+nom: 'Dulcie September'
+fictif: false
+nom_de_tri: 'September, Dulcie'
+qualite: 'Militante antiapartheid, représentante de l''ANC en France'
+naissance: '1935'
+mort: '1988'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Dulcie_September

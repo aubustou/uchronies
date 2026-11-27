@@ -2,19 +2,55 @@ schema_version: 2
 numero: '917'
 slug: le-vrai-discours-du-rubicon
 titre: Le vrai discours du Rubicon
-resume: Botha annonce réellement la grande réforme attendue en 1985.
-date_divergence: '1985'
-precision_date: annee
+resume: >-
+  Le 15 août 1985, à Durban, Botha libère Mandela sans condition et ouvre une
+  négociation constitutionnelle. Commencée cinq ans plus tôt, en pleine guerre
+  froide, la transition aboutit dès 1990 à un premier scrutin commun, au prix
+  d'une coalition imposée, de réseaux clandestins actifs et de réparations
+  rationnées.
+date_divergence: '1985-08-15'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  En août 1985, Pieter Willem Botha utilise son discours de Durban pour annoncer la libération de Nelson Mandela et l’ouverture d’une négociation constitutionnelle avec l’opposition noire.
-notes_conception: Faire commencer la transition plusieurs années plus tôt.
+  Le 15 août 1985, au congrès du Parti national du Natal à Durban, Pieter
+  Willem Botha annonce la fin de la peine de Nelson Mandela sans engagement
+  préalable et invite l'opposition noire à négocier une nouvelle constitution.
+  Il espère encore fixer lui-même les règles du compromis avant que la révolte
+  des townships et la crise de la dette ne les lui imposent. La conférence
+  ouverte en 1986 doit composer avec les raids de l'armée, les sanctions
+  américaines, la doctrine de l'assaut total, les escadrons de Vlakplaas et du
+  Bureau de coopération civile et la rivalité entre l'ANC et Inkatha. Une
+  coalition à durée fixe, issue d'une note de Joe Slovo, et une clause
+  d'indemnité limitée aux actes antérieurs au 7 mars 1986 permettent l'accord
+  intérimaire de novembre 1989. Le 24 octobre 1990, le premier scrutin commun
+  fait de Mandela le Premier ministre d'un gouvernement d'union, sous la
+  présidence de l'État conservée par De Klerk. La constitution de 1992 met fin
+  au partage des ministères avec les élections d'octobre 1994, qui portent
+  Mandela à la présidence de la République et renvoient le Parti national dans
+  l'opposition. Dulcie September, mutée au Cap avant le 29 mars 1988, survit ;
+  la France récupère plus tôt un partenaire commercial, sans le rôle de garant
+  qu'elle espérait.
+notes_conception: >-
+  Nomsa Dlamini, Piet van Wyk et Gérard Le Guen sont des personnages fictifs.
+  Le discours prononcé, la conférence, l'accord intérimaire de 1989, les
+  scrutins de 1990 et 1994, la clause d'indemnité et la commission des disparus
+  appartiennent à la branche. Les accidents vasculaires de Botha et de Tambo
+  (1989) et la mort de Slovo (janvier 1995) sont conservés parce qu'ils ne
+  dépendent pas de la divergence. Chris Hani survit, son assassinat d'avril
+  1993 tenant à une conjoncture qui n'existe pas dans la branche.
+lieux_divergence:
+- nom: Durban, Afrique du Sud
+  commune: Durban
+  pays: Afrique du Sud
+  latitude: -29.8585
+  longitude: 31.0265
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: a_revoir
   niveau_editorial: atelier
+  date_revision: '2026-11-27'
 classement:
   classe: IX
   periode: La France des années 1980
@@ -23,8 +59,128 @@ classement:
   dominantes:
   - politique
   - institutionnelle
+  - economique
+  - militaire
   tonalites:
   - ambigue
+editorial:
+  question_centrale: Une transition négociée plus tôt, par un pouvoir qui croit encore en fixer les règles,
+    désarme-t-elle l'appareil de répression ou lui laisse-t-elle le temps de se cacher ?
+  singularite: La sortie de l'apartheid commence en pleine guerre froide, sous la doctrine de l'assaut
+    total, et doit inventer une coalition imposée, un chef de l'État conservateur sans pouvoir et une
+    amnistie bornée par la date même de l'ouverture.
+  conflit_structurant: Les négociateurs civils construisent une table que les généraux et les unités
+    clandestines continuent de traiter comme un front.
+  motifs:
+  - ordre-et-liberte-liberte-et-ordre
+entites:
+  personnages:
+  - pieter-willem-botha
+  - nelson-mandela
+  - oliver-tambo
+  - walter-sisulu
+  - kobie-coetsee
+  - desmond-tutu
+  - mangosuthu-buthelezi
+  - cyril-ramaphosa
+  - thabo-mbeki
+  - joe-slovo
+  - chris-hani
+  - winnie-madikizela-mandela
+  - frederik-de-klerk
+  - magnus-malan
+  - eugene-de-kock
+  - dirk-coetzee
+  - andries-treurnicht
+  - dulcie-september
+  - francois-mitterrand
+  - laurent-fabius
+  - jacques-chirac
+  - ronald-reagan
+  - margaret-thatcher
+  - mikhail-gorbatchev
+  - fidel-castro
+  personnages_libres:
+  - Nomsa Dlamini
+  - Piet van Wyk
+  - Gérard Le Guen
+  - Zindzi Mandela
+  - Chester Crocker
+  - Gavin Relly
+  - Kenneth Kaunda
+  - Gerhard de Kock
+  - Fritz Leutwiler
+  - Moses Mabhida
+  - Pierre-André Albertini
+  - Jean-Bernard Raimond
+  - Roland Dumas
+  - Albie Sachs
+  - Barend du Plessis
+  - Pik Botha
+  - Joe Modise
+  - Frank Mdlalose
+  organisations:
+  - afrique-du-sud
+  - parti-national
+  - south-african-native-national-congress-congres-national-africain
+  - umkhonto-we-sizwe
+  - parti-communiste-sud-africain
+  - front-democratique-uni
+  - inkatha
+  - congres-des-syndicats-sud-africains
+  - congres-panafricain-dazanie
+  - parti-conservateur-sud-africain
+  - conseil-de-securite-de-letat-sud-africain
+  - force-de-defense-sud-africaine
+  - police-sud-africaine
+  - unite-de-vlakplaas
+  - bureau-de-cooperation-civile
+  - banque-de-reserve-sud-africaine
+  - anglo-american
+  - eskom
+  - quai-dorsay
+  - tresor-francais
+  - direction-de-la-surveillance-du-territoire-dst
+  - edf
+  - communaute-economique-europeenne
+  - conseil-de-securite-des-nations-unies
+  - congres-des-etats-unis
+  - union-sovietique
+  - agence-internationale-de-lenergie-atomique-aiea
+  organisations_libres:
+  - Commonwealth
+  - Chambre des mines
+  - Parti démocrate (Afrique du Sud)
+  - UNITA
+  - Fédération sud-africaine de rugby
+  lieux:
+  - soweto
+  - prison-de-pollsmoor
+  - centrale-nucleaire-de-koeberg
+  - paris
+  lieux_libres:
+  - Durban
+  - Lusaka
+  - Pretoria
+  - Le Cap
+  - Orlando West
+  - Mondeor
+  - Pietermaritzburg
+  - Bande de Caprivi
+  - Cuito Cuanavale
+  - Maputo
+  - Ulundi
+  - Union Buildings
+  - Tuynhuys
+  - Ellis Park
+  - Ciskei
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - 1948-bascule-de-deux-sieges
+revision:
+  categorie: format
+  problemes:
+  - "Le scénario n'a pas encore de jaquette : la chaîne locale de génération (ComfyUI sur le Spark) n'était pas joignable lors de la reprise du 27 novembre 2026."
+  priorites:
+  - Produire la jaquette.png (1024 × 1536) et son prompt, puis passer la fiche en statut publie.
