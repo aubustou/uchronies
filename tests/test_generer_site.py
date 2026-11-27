@@ -902,6 +902,37 @@ membres:
 
         self.assertEqual(dates[fiche.parent], "2026-08-01T10:00:00+00:00")
 
+    def test_la_date_d_ajout_suit_un_dossier_renomme(self) -> None:
+        """Une fiche renommée garde la date de sa création, pas celle du renommage."""
+        fiche = self.source / "01 - Antiquité" / "1-1 - Scénario développé" / "fiche.yaml"
+        ancien = b"scenarios_par_classe/01 - Antiquit\xc3\xa9/101 - Ancien nom/fiche.yaml"
+        chemin = fiche.relative_to(self.racine).as_posix().encode("utf-8")
+        historique = (
+            b"\0"
+            + (b"a" * 40)
+            + b"\0"
+            + b"2026-09-01T10:00:00+00:00\0\nR100\0"
+            + ancien
+            + b"\0"
+            + chemin
+            + b"\0\0"
+            + (b"b" * 40)
+            + b"\0"
+            + b"2026-08-01T10:00:00+00:00\0\nA\0"
+            + ancien
+            + b"\0"
+        )
+        with patch(
+            "uchronies.site.subprocess.run",
+            side_effect=[
+                CompletedProcess([], 0, stdout=f"{self.racine}\n"),
+                CompletedProcess([], 0, stdout=historique),
+            ],
+        ):
+            dates = dates_ajout_git(self.source)
+
+        self.assertEqual(dates[fiche.parent], "2026-08-01T10:00:00+00:00")
+
     def test_la_fiche_expose_sa_couche_editoriale_et_son_sommaire(self) -> None:
         """Une fiche canonique présente sa question centrale, ses motifs et ses chapitres."""
         with tempfile.TemporaryDirectory() as dossier_temporaire:
