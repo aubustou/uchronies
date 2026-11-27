@@ -10,11 +10,12 @@ antérieures à l'Antiquité. La classe IV couvre les révolutions, l'Empire et 
 monarchies de la première moitié du XIXe siècle ; la classe V réunit le Second
 Empire, la Commune et la Troisième République.
 
-Le numéro d'un scénario s'écrit `<classe>-<rang>`, par exemple `1-134` : le
-rang part de zéro et suit l'ordre des fiches dans leur classe. Plus de centaine
-réservée ni de préfixe de débordement, donc plus de plafond. Le rang est celui
-du dossier ; `uchronies-renumeroter` le recalcule à partir de l'ordre courant et
-`uchronies-verifier` refuse un préfixe qui ne correspond pas à la classe.
+Le numéro d'un scénario s'écrit `<classe>-<rang>`, par exemple `1-134` : deux
+entiers sans zéro de tête, et le préfixe est celui de la classe. Une fiche déjà
+numérotée garde son numéro : `uchronies-renumeroter` n'attribue un rang qu'aux
+fiches venues d'une branche restée à l'ancienne forme, et leur donne le rang max
++ 1 de la classe. Le dossier doit commencer par le numéro, ce que refusent le
+schéma et `uchronies-verifier`.
 
 | Classe | Période |
 | --- | --- |
@@ -95,6 +96,7 @@ manuellement.
 | --- | --- | --- |
 | Accueil | `index.html` | Canon, dernières publications, parcours, carte et frise, catalogue intégral filtrable |
 | Fiche | `scenarios/<numero>.html` | Couche éditoriale, sommaire du scénario, texte, scénarios apparentés |
+| Ancienne fiche | `scenarios/<classe>-<ancien numéro>.html` | Redirection vers la page actuelle, d'après `redirections-scenarios.yaml` |
 | Parcours | `parcours/<id>.html` | Un cycle narratif numéroté ou un miroir de scénarios |
 | Personnage | `personnages/<slug>.html` | Portrait, identité, dates, liens externes, notice, scénarios où le personnage apparaît et incarnations qu'il inspire |
 | Index des personnages | `personnages.html` | Index filtrable des personnages documentés, classé par nom ou par nombre d'apparitions |
@@ -554,19 +556,29 @@ porte une notice longue dans le même sous-ensemble Markdown que les scénarios.
 Le site publie une page par entité, l'index `entites.html` et les liens depuis
 la ligne de faits de chaque scénario.
 
-Pour remettre automatiquement la numérotation des fiches existantes en ordre,
-par classe et dans l'ordre courant :
+Pour rattraper les numéros d'une branche restée à l'ancienne forme, par classe
+et sans toucher aux fiches déjà numérotées :
 
 ```powershell
 uchronies-renumeroter              # aperçu
 uchronies-renumeroter --appliquer  # renomme les dossiers et réécrit les fiches
 ```
 
-Pour ajouter une nouvelle uchronie, créez son dossier avec un numéro disponible, puis une `fiche.yaml` sur ce modèle :
+Une fiche au format `classe-rang` n'est jamais renumérotée : elle garde son
+adresse, et les nouvelles reçoivent le rang max + 1 de leur classe.
+
+`redirections-scenarios.yaml`, à la racine, retient les anciennes adresses de
+scénarios (`07-709`) et le numéro actuel vers lequel elles mènent (`7-9`). Le
+générateur écrit pour chacune une page de redirection : une adresse déjà publiée
+ne tombe jamais en 404. Une entrée dont la cible a disparu fait échouer la
+génération.
+
+Pour ajouter une nouvelle uchronie, créez son dossier avec le rang max + 1 de
+sa classe, puis une `fiche.yaml` sur ce modèle :
 
 ```yaml
 schema_version: 2
-numero: "12-34"
+numero: "1-34"
 slug: "titre-de-luchronie"
 titre: "Titre de l’uchronie"
 resume: >-

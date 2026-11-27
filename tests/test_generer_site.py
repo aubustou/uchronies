@@ -15,7 +15,7 @@ from unittest.mock import patch
 import yaml
 from PIL import Image
 
-from uchronies.renumerer import numero_pour_position, renomme_classe
+from uchronies.renumerer import cle_numero, renomme_classe
 from uchronies.site import (
     EMPREINTES_LEAFLET,
     VERSION_LEAFLET,
@@ -532,6 +532,28 @@ membres:
         self.assertIn("Une chronologie partagée éclaire les scénarios", parcours)
         self.assertIn('http-equiv="refresh"', redirection)
         self.assertIn("../parcours/miroir-test.html", redirection)
+
+    def test_les_anciennes_urls_redirigent_vers_la_fiche_actuelle(self) -> None:
+        """Une adresse d'avant la renumérotation mène à la page actuelle, et survit au nettoyage."""
+        (self.racine / "redirections-scenarios.yaml").write_text('"01-100": "1-0"\n', encoding="utf-8")
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            sortie = Path(dossier_temporaire)
+            self.genere(sortie)
+            redirection = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            self.genere(sortie)
+            conservee = (sortie / "scenarios" / "01-100.html").is_file()
+
+        self.assertIn('http-equiv="refresh" content="0; url=1-0.html"', redirection)
+        self.assertIn('href="1-0.html"', redirection)
+        self.assertIn('<meta name="robots" content="noindex">', redirection)
+        self.assertTrue(conservee)
+
+    def test_une_redirection_vers_un_numero_inconnu_est_refusee(self) -> None:
+        """La table ne peut pas renvoyer vers une fiche qui n'existe pas."""
+        (self.racine / "redirections-scenarios.yaml").write_text('"01-999": "1-999"\n', encoding="utf-8")
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            with self.assertRaisesRegex(ValueError, "numéro inconnu"):
+                self.genere(Path(dossier_temporaire))
 
     def test_un_scenario_et_une_premisse_peuvent_appartenir_a_deux_cycles(self) -> None:
         """Les numéros, rôles et liens de chaque cycle restent indépendants."""
@@ -1174,11 +1196,56 @@ membres:
             self.assertTrue(renomme.is_dir())
             self.assertEqual(lit_fiche(renomme)["titre"], "Fiche de test ?")
 
-    def test_la_renumerotation_numerote_classe_et_rang(self) -> None:
-        """Le numéro porte la classe et le rang, sans centaine ni préfixe de débordement."""
-        self.assertEqual(numero_pour_position(7, 1), "7-0")
-        self.assertEqual(numero_pour_position(7, 100), "7-99")
-        self.assertEqual(numero_pour_position(7, 238), "7-237")
+    def test_cle_numero_range_les_anciens_numeros_apres_les_nouveaux(self) -> None:
+        """Un numéro hors format ne s'intercale pas : il vient après les numéros classe-rang."""
+        self.assertLess(cle_numero("1-2"), cle_numero("1-10"))
+        self.assertLess(cle_numero("15-123"), cle_numero("1598"))
+        self.assertLess(cle_numero("7-236"), cle_numero("http"))
+
+    def test_la_renumerotation_n_insere_pas_un_ancien_numero_dans_la_classe(self) -> None:
+        """Une fiche d'une branche ancienne prend le rang max + 1, sans décaler les autres."""
+        with tempfile.TemporaryDirectory() as dossier_temporaire:
+            classe = Path(dossier_temporaire) / "15 - XV. Test"
+            fiches = (
+                ("15-0 - Première", "15-0", "Première"),
+                ("15-1 - Deuxième", "15-1", "Deuxième"),
+                ("15-3 - Troisième", "15-3", "Troisième"),
+                ("1598 - La marge commune", "1598", "La marge commune"),
+                ("15-02 - Ancienne forme", "15-02", "Ancienne forme"),
+            )
+            for rang, (nom, numero, titre) in enumerate(fiches):
+                dossier = classe / nom
+                dossier.mkdir(parents=True)
+                (dossier / "fiche.yaml").write_text(
+                    "\n".join(
+                        (
+                            "schema_version: 2",
+                            f'numero: "{numero}"',
+                            f"slug: fiche-{rang}",
+                            f"titre: {titre}",
+                            'resume: "Un résumé."',
+                            'date_divergence: "1598"',
+                        )
+                    ),
+                    encoding="utf-8",
+                )
+
+            self.assertEqual(renomme_classe(classe, appliquer=True), 2)
+
+            noms = sorted(dossier.name for dossier in classe.iterdir())
+            numeros = sorted(str(lit_fiche(dossier)["numero"]) for dossier in classe.iterdir())
+
+        self.assertEqual(
+            noms,
+            [
+                "15-0 - Première",
+                "15-1 - Deuxième",
+                "15-3 - Troisième",
+                "15-4 - La marge commune",
+                "15-5 - Ancienne forme",
+            ],
+        )
+        self.assertEqual(numeros, ["15-0", "15-1", "15-3", "15-4", "15-5"])
 
     def test_les_cartes_masquees_restent_invisibles(self) -> None:
         """Le style des cartes ne doit pas annuler leur attribut HTML hidden."""
@@ -1971,7 +2038,15 @@ liens:
             verifie_classement_dossiers([(fiche, metadata)])
 
         metadata["numero"] = "500"
-        with self.assertRaisesRegex(ValueError, "doit s'écrire <classe>-<rang>"):
+        with self.assertRaisesRegex(ValueError, "doit s'écrire <classe>-<rang>, sans zéro de tête"):
+            verifie_classement_dossiers([(fiche, metadata)])
+
+        metadata["numero"] = "05-0"
+        with self.assertRaisesRegex(ValueError, "sans zéro de tête"):
+            verifie_classement_dossiers([(fiche, metadata)])
+
+        metadata["numero"] = "5-1"
+        with self.assertRaisesRegex(ValueError, "ne commence pas par le numéro"):
             verifie_classement_dossiers([(fiche, metadata)])
 
         metadata["numero"] = "5-0"

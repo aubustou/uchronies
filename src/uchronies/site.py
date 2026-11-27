@@ -24,6 +24,7 @@ import yaml
 from PIL import Image
 
 SOURCE_DIR = Path.cwd() / "scenarios_par_classe"
+REDIRECTIONS_SCENARIOS = "redirections-scenarios.yaml"
 SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
 SOURCES_FILENAME = "sources.md"
 VIGNETTES_DIRNAME = "vignettes"
@@ -145,6 +146,8 @@ VERSION_CACHE_IMAGES = "1"
 LONGUEUR_PROSE_REPLIEE = 80
 # Un numéro « classe-rang » reste une chaîne : les guillemets le disent au lecteur.
 MOTIF_NUMERO_CLASSE = re.compile(r"\d+-\d+")
+# Forme d'un numéro de fiche : « classe-rang », sans zéro de tête.
+MOTIF_NUMERO_FICHE = re.compile(r"(0|[1-9][0-9]*)-(0|[1-9][0-9]*)")
 
 
 @dataclass
@@ -1311,6 +1314,24 @@ def charge_uchronie(
         nature_date=str(ancrage.get("nature", "divergence")),
         origine_alternative=texte_optionnel(ancrage, "origine"),
     )
+
+
+def charge_redirections_scenarios(source: Path = SOURCE_DIR) -> dict[str, str]:
+    """Anciennes adresses de scénarios, à rediriger vers leur numéro actuel."""
+    chemin = source.parent / REDIRECTIONS_SCENARIOS
+    if not chemin.is_file():
+        return {}
+    contenu = yaml.safe_load(chemin.read_text(encoding="utf-8")) or {}
+    if not isinstance(contenu, dict):
+        raise ValueError(f"{chemin}: la table doit associer une ancienne adresse à un numéro.")
+    redirections: dict[str, str] = {}
+    for ancienne, numero in contenu.items():
+        if not isinstance(ancienne, str) or not isinstance(numero, str):
+            raise ValueError(f"{chemin}: entrée invalide {ancienne!r} → {numero!r}.")
+        if MOTIF_NUMERO_CLASSE.fullmatch(ancienne) is None:
+            raise ValueError(f"{chemin}: l'ancienne adresse {ancienne!r} doit avoir la forme <classe>-<numéro>.")
+        redirections[ancienne] = numero
+    return redirections
 
 
 def charge_uchronies(source: Path = SOURCE_DIR) -> list[Uchronie]:
@@ -3584,6 +3605,7 @@ def genere(
     classes = charge_classes(source)
     vocabulaire_motifs = charge_motifs(source)
     parcours = charge_parcours(source)
+    redirections_scenarios = charge_redirections_scenarios(source)
     personnages = charge_personnages(source)
     entites = charge_entites(source)
     verifie_motifs(uchronies, vocabulaire_motifs)
@@ -3622,7 +3644,7 @@ def genere(
         )
 
     pages = sortie / "scenarios"
-    nettoie_pages(pages, {uchronie.slug for uchronie in uchronies})
+    nettoie_pages(pages, {uchronie.slug for uchronie in uchronies} | set(redirections_scenarios))
     pages_collections = sortie / "collections"
     redirections_collections = {
         redirection: ensemble.identifiant for ensemble in parcours.values() for redirection in ensemble.redirections
@@ -3663,6 +3685,29 @@ def genere(
                 "../",
                 version_assets,
                 "catalogue",
+            ),
+            encoding="utf-8",
+        )
+
+    par_numero = {uchronie.identifiant: uchronie for uchronie in uchronies}
+    for ancienne, numero in redirections_scenarios.items():
+        cible_uchronie = par_numero.get(numero)
+        if cible_uchronie is None:
+            raise ValueError(f"{REDIRECTIONS_SCENARIOS}: {ancienne} renvoie vers le numéro inconnu {numero!r}.")
+        cible = f"{cible_uchronie.slug}.html"
+        (pages / f"{ancienne}.html").write_text(
+            page_html(
+                cible_uchronie.titre,
+                f'<article class="fiche"><p>Ce scénario a changé d’adresse : '
+                f'<a href="{cible}">{html.escape(cible_uchronie.titre)}</a>.</p></article>',
+                f"Redirection vers « {cible_uchronie.titre} ».",
+                f"scenarios/{ancienne}.html",
+                None,
+                "../",
+                version_assets,
+                "catalogue",
+                cible,
+                '<meta name="robots" content="noindex">',
             ),
             encoding="utf-8",
         )

@@ -10,6 +10,7 @@ from collections import Counter
 from pathlib import Path
 
 from .site import (
+    MOTIF_NUMERO_FICHE,
     SOURCE_DIR,
     charge_entites,
     charge_motifs,
@@ -64,11 +65,14 @@ def verifie_classement_dossiers(fiches: list[tuple[Path, dict[str, object]]]) ->
         if classement["classe"] != classe_attendue:
             erreurs.append(f"{fiche}: classement.classe doit valoir {classe_attendue!r} pour {dossier_classe.name!r}.")
         numero = str(metadata["numero"])
-        correspondance_numero = re.fullmatch(r"(\d+)-(\d+)", numero)
+        correspondance_numero = MOTIF_NUMERO_FICHE.fullmatch(numero)
         if correspondance_numero is None:
-            erreurs.append(f"{fiche}: numero {numero!r} doit s'écrire <classe>-<rang>, par exemple 5-0.")
-        elif int(correspondance_numero.group(1)) != identifiant_classe:
-            erreurs.append(f"{fiche}: numero {numero!r} ne correspond pas à la classe {identifiant_classe:02d}.")
+            erreurs.append(f"{fiche}: numero {numero!r} doit s'écrire <classe>-<rang>, sans zéro de tête.")
+        else:
+            if int(correspondance_numero.group(1)) != identifiant_classe:
+                erreurs.append(f"{fiche}: numero {numero!r} ne correspond pas à la classe {identifiant_classe:02d}.")
+            if fiche.parent.name.split(" - ", 1)[0] != numero:
+                erreurs.append(f"{fiche}: le dossier {fiche.parent.name!r} ne commence pas par le numéro {numero!r}.")
         periode = classement.get("periode")
         libelle = correspondance.group(2)
         if periode is not None and periode != libelle:
