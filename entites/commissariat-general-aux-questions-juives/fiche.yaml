@@ -1,0 +1,9 @@
+schema_version: 1
+slug: commissariat-general-aux-questions-juives
+nom: Commissariat général aux questions juives
+type: institution
+alias:
+- CGQJ
+qualite: Organisme du régime de Vichy chargé de la politique antisémite.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Commissariat_g%C3%A9n%C3%A9ral_aux_questions_juives
