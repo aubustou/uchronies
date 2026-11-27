@@ -21,8 +21,8 @@ notes_conception: >-
   afin de faire de l’absence d’image un enjeu de mémoire, de procès et de
   réhabilitation plutôt qu’une absolution politique.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
@@ -34,3 +34,46 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - france
+  - allemagne
+  - pologne
+  - assemblee-nationale-10-juillet-1940
+  - etat-francais
+  - wehrmacht
+  - france-libre
+  - bbc
+  - commissariat-general-aux-questions-juives
+  - prefecture-de-police-de-paris
+  - milice-francaise
+  - gouvernement-provisoire-de-la-republique-francaise
+  - haute-cour-de-justice-liberation
+  - admp
+  - presidence-de-la-republique-francaise
+  - commission-indemnisation-victimes-spoliations
+  - conseil-detat
+  - conseil-de-securite-des-nations-unies
+  - union-europeenne
+  lieux:
+  - montoire-sur-le-loir
+  - gare-de-montoire-sur-le-loir
+  - loir-et-cher
+  - vichy
+  - hendaye
+  - paris
+  - londres
+  - velodrome-d-hiver
+  - camp-de-drancy
+  - afrique-du-nord
+  - sigmaringen
+  - ile-d-yeu
+  - port-joinville
+  - verdun
+  - douaumont
+  - pantheon-paris
+  - lyon
+  - gironde
+  lieux_libres:
+  - Rue du Faubourg-du-Temple
+  - Vendômois
