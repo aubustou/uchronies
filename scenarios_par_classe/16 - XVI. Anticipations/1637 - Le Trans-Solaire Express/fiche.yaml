@@ -1,0 +1,52 @@
+schema_version: 2
+numero: '1637'
+slug: le-trans-solaire-express
+titre: Le Trans-Solaire Express
+resume: >-
+  En 2250, la CUI relie des établissements indépendants par des services
+  réguliers, mais les distances du système solaire l’obligent à confier ses
+  engagements à ceux qui ne peuvent plus attendre un ordre venu du centre.
+date_divergence: '2250'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: Scénario 1602 — La Compagnie universelle des infrastructures développe l’ascenseur spatial à Kourou
+  element: Prolongement du cycle « Du Panama à l’orbite » et transposition du scénario 830
+premisse_complete: >-
+  En 2250, la CUI transpose à l’échelle solaire la leçon apprise avec le
+  Trans-Europ-Express. Elle garantit des départs réguliers, du fret, des dépôts,
+  des secours, des pièces interchangeables et des règlements communs entre des
+  établissements qui conservent leurs véhicules et leurs institutions. Les
+  trajets sont cependant trop longs, les fenêtres de départ trop rares et les
+  communications parfois trop lentes pour attendre un arbitrage central. Un
+  capitaine, un dépôt ou un habitat doit pouvoir modifier une mission et engager
+  les autres sans consulter Paris, Kourou ni même le siège orbital de la
+  Compagnie. Pour assurer la continuité, la CUI doit déléguer le pouvoir de la
+  représenter à des acteurs largement autonomes, puis répondre de décisions
+  qu’elle n’a pas prises.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: cosmique
+  dominantes:
+  - infrastructurelle
+  - institutionnelle
+  - economique
+  - politique
+  tonalites:
+  - ambigue
+entites:
+  organisations:
+  - compagnie-universelle-des-infrastructures-cui
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Rejouer la continuité ferroviaire dans un espace où la distance interdit la
+  centralisation : la Compagnie ne coordonne le réseau qu’en abandonnant à ses
+  agents l’autorité nécessaire pour la lier.

@@ -1,0 +1,50 @@
+schema_version: 2
+numero: '1635'
+slug: les-marchandises-qui-ne-descendent-plus
+titre: Les marchandises qui ne descendent plus
+resume: >-
+  En 2100, une commande fabriquée dans l’espace avec des matériaux lunaires
+  contourne pour la première fois la Terre et oblige la CUI à choisir entre la
+  protection du passage de Kourou et l’organisation des flux qui lui échappent.
+date_divergence: '2100'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: Scénario 1602 — La Compagnie universelle des infrastructures développe l’ascenseur spatial à Kourou
+  element: Prolongement du cycle « Du Panama à l’orbite »
+premisse_complete: >-
+  En 2100, un habitat orbital commande une grande structure produite avec des
+  matériaux lunaires et livrée sans passer par la Terre. Les contrats de la
+  Compagnie universelle des infrastructures supposent encore que les contrôles,
+  les assurances et les règlements s’organisent autour de l’ascenseur de Kourou.
+  Une partie de sa direction veut protéger les recettes du passage ; une autre
+  propose de financer les mines, les remorqueurs et les chantiers capables de le
+  contourner. En acceptant d’organiser ce commerce extraterrestre, la CUI rend
+  possible une chaîne d’approvisionnement durable entre la Lune et l’orbite.
+  Kourou reste indispensable aux personnes et aux biens venus de la Terre, mais
+  cesse d’être le centre obligé de l’économie spatiale.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: cosmique
+  dominantes:
+  - economique
+  - infrastructurelle
+  - institutionnelle
+  tonalites:
+  - ambigue
+entites:
+  organisations:
+  - compagnie-universelle-des-infrastructures-cui
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire de la première marchandise qui ne touche plus la Terre le test décisif
+  d’une compagnie fondée sur les passages : défendre son ouvrage ou organiser
+  les flux qui le rendent secondaire.
