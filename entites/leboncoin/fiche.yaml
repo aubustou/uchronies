@@ -1,0 +1,7 @@
+schema_version: 1
+slug: leboncoin
+nom: Leboncoin
+type: entreprise
+qualite: Plateforme française de petites annonces et de mise en relation
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Leboncoin
