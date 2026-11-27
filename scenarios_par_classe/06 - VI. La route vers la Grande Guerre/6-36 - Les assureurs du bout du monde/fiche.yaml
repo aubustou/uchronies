@@ -1,0 +1,69 @@
+schema_version: 2
+numero: "6-36"
+slug: les-assureurs-du-bout-du-monde
+titre: Les assureurs du bout du monde
+resume: >-
+  Après le séisme de San Francisco en 1906, Cuthbert Heath refuse les règlements
+  intégraux du Lloyd’s. Les indemnisations britanniques sont retardées et les
+  transferts d’or transatlantiques susceptibles d’influencer la crise de 1907
+  changent de nature.
+date_divergence: '1906-04'
+precision_date: mois
+lieux_divergence:
+  - nom: San Francisco, Californie, États-Unis
+    latitude: 37.7749
+    longitude: -122.4194
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En avril 1906, après le séisme du 18 avril et les incendies qui détruisent une
+  grande partie de San Francisco, en Californie, Cuthbert Heath, influent assureur
+  du Lloyd’s de Londres, renonce à sa politique historique de règlement intégral
+  des sinistres indépendamment des clauses contractuelles.
+
+  Il convainc plusieurs syndicats d’assurance londoniens de contester
+  systématiquement les demandes d’indemnisation liées aux incendies provoqués par
+  le tremblement de terre. Cette décision retarde une partie des versements
+  britanniques aux sinistrés américains et modifie les transferts internationaux
+  d’or qui, dans la réalité, ont contribué aux tensions monétaires précédant la
+  panique bancaire américaine de 1907.
+notes_conception: |-
+  Explorer les effets immédiats sur la reconstruction de San Francisco, les
+  faillites d’entreprises, les litiges judiciaires et la confiance dans les
+  assureurs britanniques. Distinguer les dommages directement causés par le
+  séisme de ceux provoqués par les incendies, ainsi que les engagements du Lloyd’s
+  de ceux des autres compagnies.
+
+  Étudier les répercussions possibles sur les mouvements d’or transatlantiques,
+  les décisions de la Banque d’Angleterre, les conditions du crédit américain et
+  la panique financière de 1907. Examiner si une crise différente retarde,
+  accélère ou transforme les réformes monétaires qui conduisent à la création de
+  la Réserve fédérale en 1913.
+
+  Ne pas présupposer que la réduction des indemnisations empêche la panique de
+  1907. Elle peut au contraire aggraver les difficultés économiques locales ou
+  déplacer la crise vers les marchés de l’assurance. Évaluer la part effective
+  des règlements du Lloyd’s dans les transferts internationaux de capitaux.
+
+  Point historique vérifié : les travaux de Kerry Odell et Marc Weidenmier
+  établissent une chaîne causale entre les indemnisations étrangères du séisme de
+  1906, les mouvements d’or et la crise de 1907.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - economique
+    - politique
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

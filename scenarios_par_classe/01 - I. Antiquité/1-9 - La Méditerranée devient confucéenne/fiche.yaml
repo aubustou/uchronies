@@ -1,0 +1,64 @@
+schema_version: 2
+numero: "1-9"
+slug: la-mediterranee-devient-confuceenne
+titre: La Méditerranée devient confucéenne
+resume: 'Les échanges ouverts par les conquêtes d’Alexandre font connaître les Entretiens de Confucius aux élites hellénistiques : l’éthique des devoirs et de l’harmonie sociale supplante la philosophie grecque.'
+date_divergence: '-0323'
+entites:
+  personnages:
+  - antiochos-ier
+  - diodote-ier
+  - meng-ru
+  - nikanor-de-seleucie
+  - confucius
+  - auguste
+  - jesus
+  - paul-de-tarse
+  - clovis-ier
+  - charlemagne
+  organisations:
+  - maison-des-precepteurs-royaux
+  - conseil-des-remontrances
+  - senat
+  - empire-romain
+  - concile-de-nicee
+  lieux:
+  - mediterranee
+  - antioche
+  - gaule
+  - soissons
+  - reims
+precision_date: annee
+lieux_divergence:
+- nom: Séleucie du Tigre, Irak
+  latitude: 33.093
+  longitude: 44.579
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Après la mort d’Alexandre, les routes entre la Méditerranée, la Perse, l’Inde et l’Asie centrale restent ouvertes et durablement protégées par les royaumes hellénistiques. Des lettrés venus de Chine circulent jusqu’à Antioche et Alexandrie ; ils apportent des recueils attribués à Confucius, traduits en araméen puis en grec.
+
+
+  Les souverains et les cités méditerranéennes y trouvent une doctrine politique immédiatement utilisable : le prince doit gouverner par l’exemple, les familles et les hiérarchies ont des devoirs réciproques, et l’ordre social dépend moins de la recherche spéculative que de l’éducation et des rites. Cette tradition confucéenne s’impose progressivement comme la base de la réflexion morale et politique, là où l’histoire réelle avait fait de la philosophie grecque la référence centrale.
+
+
+  Lorsque le christianisme naît dans cet univers, ses théologiens lisent Jésus avant tout comme un maître de la rectitude, de la piété filiale et de la concorde communautaire. L’Église devient plus confucéenne qu’épicurienne : elle valorise le devoir, la discipline des rites et l’harmonie de la cité chrétienne plutôt que le détachement individuel et la quête de l’ataraxie.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: canon
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Une éthique arrivée par les routes lointaines peut-elle devenir le principe d’ordre de la Méditerranée sans effacer les traditions qu’elle prétend harmoniser ?
+  singularite: 'La Chine ne conquiert pas l’Occident : des textes circulant dans les royaumes hellénistiques donnent aux cités méditerranéennes un vocabulaire politique inédit.'
+  conflit_structurant: L’harmonie des devoirs réciproques promet de limiter l’arbitraire tout en donnant aux hiérarchies et aux administrations une nouvelle légitimité.
+  motifs:
+    - idee-devenue-institution
+    - les-savoirs-que-personne-ne-lisait
+    - centre-contre-peripherie

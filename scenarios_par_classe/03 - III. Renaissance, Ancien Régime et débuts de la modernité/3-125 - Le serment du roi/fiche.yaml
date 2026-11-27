@@ -1,0 +1,73 @@
+schema_version: 2
+numero: "3-125"
+slug: le-serment-du-roi
+titre: Le serment du roi
+resume: >-
+  En 1774, Louis XVI reçoit le rapport de Ferdinand VII d'Espagne au pouvoir
+  constitutionnel. Il peut prêter publiquement serment à une limitation de la
+  Couronne tout en cherchant secrètement les moyens de la défaire. La preuve de
+  ce double jeu tombe entre les mains de députés monarchistes.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI monte sur le trône d'une France
+  endettée dont les États généraux n'ont plus été réunis depuis 1614. Il reçoit
+  le rapport de Ferdinand VII d'Espagne à la représentation politique : le roi
+  espagnol rétablit sous la contrainte la Constitution de 1812 et lui prêta
+  serment en 1820, avant le retour de l'absolutisme en 1823. Louis XVI peut
+  accepter publiquement une limitation de la Couronne tout en chargeant ses
+  proches de chercher les appuis nécessaires pour rétablir son autorité.
+notes_conception: |-
+  - Procéder à une greffe de rapport au serment au 10 mai 1774. Louis XVI ne connaît ni Ferdinand VII, ni la Constitution de Cadix, ni le Triennat libéral. Il conserve la religion, les formes juridiques et les institutions françaises, mais considère qu'un engagement constitutionnel arraché par la crise peut être publiquement observé et secrètement préparé pour révocation.
+  - Le serment ne doit pas arriver sans contenu. Définir le texte auquel le roi jure fidélité, l'assemblée devant laquelle il le fait, les pouvoirs qu'il conserve, les actes qui exigent un contreseing et les moyens matériels dont disposent les députés pour contrôler son exécution.
+  - Il peut prêter serment sincèrement au sens étroit qu'il donne aux mots. Il promet d'observer la constitution tant qu'elle est la loi du royaume, tout en estimant légitime de chercher une révision, des alliés étrangers, une majorité nouvelle ou les moyens de rétablir une prérogative qu'il tient pour antérieure au texte.
+  - Le double jeu doit passer par des opérations vérifiables : lettres chiffrées, fonds secrets, nominations militaires, missions confiées à des ambassadeurs, négociations avec des princes ou instructions orales consignées par un secrétaire. Chaque geste a un auteur, un destinataire et une chaîne possible de fuite.
+  - Le moment décisif arrive lorsqu'une preuve tombe entre les mains de députés monarchistes. Ils ont défendu le compromis devant leurs électeurs parce que la parole du roi devait en garantir la durée. Publier la preuve peut sauver la constitution et détruire la confiance dans la personne qui devait l'incarner ; la cacher peut préserver le trône et rendre les députés complices de sa révocation.
+  - Les proches du roi ne sont pas un bloc. Certains veulent restaurer immédiatement l'autorité, d'autres jugent qu'un serment violé ferait perdre à la monarchie ce que la constitution lui a conservé. Leur désaccord détermine si le projet secret devient une politique, un moyen de pression ou une pièce livrée à l'opposition.
+  - Le premier refus fiscal sérieux fournit le test commun du miroir. Qui peut lever l'impôt, obtenir du crédit et faire exécuter une décision lorsque les députés refusent un budget et soupçonnent déjà le roi de préparer la fin du régime auquel il a juré fidélité ? La valeur financière du serment compte autant que sa valeur morale.
+  - Ne pas reproduire automatiquement le Triennat libéral ni importer une intervention étrangère victorieuse. Les puissances européennes ont leurs propres intérêts, l'armée française ses fidélités et les monarchistes constitutionnels leurs moyens d'action. Une demande d'aide extérieure peut échouer, être interceptée ou coûter au roi davantage d'autorité qu'elle ne lui en rend.
+  - Jusqu'en 1815 au plus tard, suivre ce qui subsiste après la révélation. Le roi peut rester en place sous surveillance, abdiquer, restaurer une partie de ses pouvoirs ou obtenir légalement une révision ; dans chaque cas, ministres, députés, créanciers et agents doivent décider si sa signature engage encore autre chose que le rapport de forces du moment.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - economique
+    - militaire
+  tonalites:
+    - tragique
+    - ambigue
+entites:
+  personnages:
+    - louis-xv
+    - louis-xvi
+    - ferdinand-vii-d-espagne
+  organisations:
+    - parlement-de-paris
+    - etats-generaux
+  lieux:
+    - chateau-de-versailles
+    - hotel-des-menus-plaisirs
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire du serment constitutionnel non l'aboutissement mais le commencement de
+  l'épreuve : lorsque la preuve du double jeu royal apparaît, les monarchistes
+  doivent choisir entre la personne du roi, la parole qu'ils ont garantie et
+  les institutions qui rendent encore l'impôt et le crédit possibles.

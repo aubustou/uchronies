@@ -1,0 +1,77 @@
+schema_version: 2
+numero: "6-0"
+slug: jaures-survit-mais-ne-parvient-pas-a-empecher-la-guerre
+titre: Jaurès survit mais ne parvient pas à empêcher la guerre
+resume: >-
+  Le 31 juillet 1914, Jaurès survit à l’attentat du Croissant sans empêcher la guerre. Son opposition maintient une majorité socialiste indépendante de Moscou ; devenu président du Conseil en 1924, il négocie la sécurité européenne avant de tomber sur la crise du franc en 1926.
+date_divergence: '1914-07-31'
+entites:
+  personnages:
+  - jean-jaures
+  - raoul-villain
+  - pierre-renaudel
+  - paul-painleve
+  - aristide-briand
+  - georges-clemenceau
+  - leon-blum
+  - jean-longuet
+  - marcel-cachin
+  - ludovic-oscar-frossard
+  - edouard-herriot
+  - etienne-clementel
+  - gustav-stresemann
+  - raymond-poincare
+  organisations:
+  - sfio
+  - lhumanite
+  - internationale-communiste
+  - societe-des-nations
+  - action-francaise
+precision_date: jour
+lieux_divergence:
+- nom: Café du Croissant, Paris, France
+  latitude: 48.8692
+  longitude: 2.3433
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Blessé à l’épaule après s’être penché pour ramasser un papier au café du Croissant, Jaurès survit aux tirs de Raoul Villain le 31 juillet 1914. La mobilisation et la guerre suivent leur cours. Il vote les crédits de défense tout en organisant une opposition parlementaire attentive aux approvisionnements, aux condamnations militaires et aux buts de guerre. Ce contrôle laisse des traces écrites sans empêcher les désastres ni obtenir une paix anticipée.
+
+
+  À Tours, en décembre 1920, l’alliance Jaurès-Longuet-Blum conserve de justesse la majorité socialiste et L’Humanité. Une minorité fonde néanmoins un parti communiste. En juin 1924, Jaurès prend la tête d’une coalition avec les radicaux. Son gouvernement négocie les paiements allemands et le retrait de la Ruhr, puis un règlement voisin de Locarno, sans effacer la dépendance au crédit américain ni les inquiétudes des alliés orientaux.
+
+
+  La reconstruction impose des dépenses et une fiscalité contestée. Le cabinet maintient le protectorat marocain et conduit la guerre du Rif ; il échoue à obtenir le suffrage féminin. Renversé le 19 juillet 1926 sur son programme financier, Jaurès retrouve l’opposition. Au 11 novembre 1926, la France possède un socialisme majoritaire dans la gauche ouvrière et quelques garanties européennes, mais demeure endettée, coloniale et exposée aux crises futures.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - institutionnelle
+  - economique
+  - militaire
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Que peut changer un opposant survivant lorsque ni la guerre, ni les contraintes du pouvoir ne disparaissent ?
+  singularite: >-
+    La survie de Jaurès préserve une majorité socialiste à Tours, puis confronte le tribun devenu gouvernant aux factures de la réconciliation et aux violences coloniales.
+  conflit_structurant: >-
+    Défendre le territoire et contrôler la guerre, puis garantir la paix sans renoncer aux intérêts nationaux, oblige Jaurès à financer et à encadrer les violences qu’il combat.
+  motifs:
+  - homme-providentiel
+  - idee-devenue-institution
+  - victoire-empoisonnee

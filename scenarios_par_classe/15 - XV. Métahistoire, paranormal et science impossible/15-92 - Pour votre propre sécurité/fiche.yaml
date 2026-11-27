@@ -1,0 +1,71 @@
+schema_version: 2
+numero: "15-92"
+slug: pour-votre-propre-securite
+titre: Pour votre propre sécurité
+resume: >-
+  En 1984, des responsables américains autorisent secrètement un réseau de détention massive sous couverture de la FEMA. Les centres et les listes d’arrestation peuvent attendre une crise pendant des décennies : leur seule existence transforme déjà les garanties de la démocratie.
+date_divergence: '1984'
+precision_date: annee
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    L’autorisation et l’équipement du réseau commencent en 1984. Les accusations diffusées dès 1982 précèdent cette décision ; elles trouvent désormais une correspondance matérielle sans supposer des camps déjà opérationnels deux ans plus tôt.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1984, aux États-Unis, au cours des préparatifs fédéraux de continuité gouvernementale destinés à faire face à une guerre, à une catastrophe majeure ou à de graves troubles intérieurs, un groupe clandestin de responsables de la sécurité nationale obtient l’autorisation secrète de transformer certaines installations civiles et militaires en centres de détention de masse. Dans cette histoire alternative, les accusations diffusées depuis 1982 concernant l’existence de camps d’internement administrés sous couvert de la Federal Emergency Management Agency deviennent exactes à partir de cette décision : des infrastructures réparties sur le territoire américain sont progressivement équipées pour accueillir de grandes populations civiles, tandis que des listes de personnes à arrêter sont préparées à partir de critères politiques et administratifs confidentiels. L’organisation officielle de gestion des catastrophes sert de couverture logistique à un programme de suspension des libertés constitutionnelles,
+  destiné à être activé lors d’une crise nationale suffisamment grave.
+notes_conception: >-
+  - Reconstituer les origines du programme, ses structures juridiques apparentes et son financement clandestin.
+
+  - Déterminer les conditions prévues pour son activation et les autorités habilitées à donner les ordres.
+
+  - Explorer les conséquences sur les rapports entre pouvoirs fédéraux, gouverneurs et autorités locales.
+
+  - Examiner les difficultés logistiques de la détention massive de civils.
+
+  - Étudier le rôle des fonctionnaires et des militaires chargés de préparer les installations sans connaître leur destination finale.
+
+  - Explorer les tensions internes entre les responsables attachés aux garanties constitutionnelles et ceux qui considèrent le programme comme indispensable.
+
+  - Développer une crise majeure, éventuellement après le 11 septembre 2001, qui confronte les autorités à la décision d’activer ou de démanteler le dispositif.
+
+  - Envisager que le réseau ne serve jamais : posséder en permanence les moyens matériels de suspendre les libertés peut néanmoins transformer la nature du régime.
+
+  - Conserver l’ordre chronologique entre les accusations de 1982 et la décision contrefactuelle de 1984 ; ne pas faire remonter automatiquement les camps à la naissance de la rumeur.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. La FEMA historique et les dispositifs de continuité gouvernementale ne constituent pas la preuve d’un réseau de camps politiques. L’autorisation secrète, les centres et les listes sont les ajouts propres à la prémisse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - institutionnelle
+  - politique
+  - infrastructurelle
+  tonalites:
+  - pessimiste
+  - ambigue
+editorial:
+  question_centrale: >-
+    Que reste-t-il des garanties démocratiques lorsqu’un État entretient secrètement les moyens matériels de les suspendre ?
+entites:
+  personnages: []
+  personnages_libres: []
+  organisations:
+  - federal-emergency-management-agency
+  - autorites-federales-americaines
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Washington, États-Unis
+  latitude: 38.907
+  longitude: -77.037

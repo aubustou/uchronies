@@ -1,0 +1,61 @@
+schema_version: 2
+numero: "3-79"
+slug: les-dividendes-du-bengale
+titre: Les dividendes du Bengale
+resume: >-
+  Après la défaite britannique de Plassey en 1757, le nawab du Bengale accorde à
+  la Compagnie française des Indes des privilèges et recettes durables dont
+  l’État français devient le principal actionnaire.
+date_divergence: "1757-06-23"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 23 juin 1757, lors de la bataille de Plassey au Bengale, le nawab
+  Siraj-ud-Daulah, soutenu par les forces françaises, déjoue la trahison d’une
+  partie de son commandement et écrase les troupes de la Compagnie britannique
+  des Indes orientales dirigées par Robert Clive. Le nawab accorde ensuite à la
+  Compagnie française des Indes des privilèges commerciaux étendus et une
+  participation durable à certaines recettes douanières et fiscales du Bengale,
+  en échange de son assistance militaire. Le gouvernement français acquiert une
+  participation majoritaire dans cette compagnie et bénéficie directement des
+  revenus d’une des régions les plus riches d’Asie.
+notes_conception: |-
+  Cette fiche développe une branche de « Plassey, la victoire du Bengale » : elle
+  ne s’arrête pas à l’échec britannique, mais demande comment la France tente de
+  convertir son aide militaire en rente publique durable.
+
+  Ce n’est pas de l’argent gratuit. Le système repose sur une relation de
+  puissance asymétrique avec le Bengale et doit affronter la résistance des
+  élites locales, les conflits sociaux, la concurrence des négociants et le
+  risque de rupture politique. Une victoire bengalie ne doit pas devenir par
+  automatisme une conquête française de l’Inde.
+
+  Les revenus peuvent donner à la France les moyens qui lui manquent pour
+  rivaliser avec la Grande-Bretagne, mais ils la rendent aussi dépendante d’une
+  richesse asiatique qu’elle ne maîtrise pas totalement. Le scénario doit suivre
+  la tension entre alliance, investissement, prédation et souveraineté.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - economique
+    - politique
+    - militaire
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes:
+    - plassey-la-victoire-du-bengale
+  scenarios_apparentes: []
+apport_original: >-
+  Prolonger la victoire bengalie de Plassey par un compromis financier qui
+  enrichit la France sans effacer la souveraineté ni les résistances du Bengale.

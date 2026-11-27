@@ -1,0 +1,17 @@
+schema_version: 2
+numero: "7-180"
+slug: l-eniac-refuse
+titre: L’ENIAC refusé
+resume: L’Army Ordnance Department refuse de financer l’ENIAC en 1943. L’informatique survit, mais les États-Unis perdent une voie décisive vers le calcul électronique généraliste.
+date_divergence: '1943'
+precision_date: annee
+lieux_divergence:
+  - nom: Aberdeen Proving Ground, Maryland, États-Unis
+    latitude: 39.468
+    longitude: -76.171
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1943, l’Army Ordnance Department juge irréaliste le calculateur à milliers de tubes proposé par John Mauchly et J. Presper Eckert pour établir les tables de tir et refuse de financer l’ENIAC.
+notes_conception: Colossus, Zuse et les autres lignées demeurent. La bifurcation retire une expérience américaine majeure, puis les équipes d’EDVAC — il faut examiner un après-guerre où IBM, les militaires, Manchester ou Cambridge prennent l’initiative sans ENIAC.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: historique, echelle: mondiale, dominantes: [scientifique, militaire, economique], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}

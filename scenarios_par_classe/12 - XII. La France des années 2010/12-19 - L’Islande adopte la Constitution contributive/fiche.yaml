@@ -1,0 +1,37 @@
+schema_version: 2
+numero: "12-19"
+slug: l-islande-adopte-la-constitution-contributive
+titre: L’Islande adopte la Constitution contributive
+resume: En 2012, l’Althing adopte le projet constitutionnel élaboré publiquement en ligne et lance un constitutionnalisme open source.
+date_divergence: '2012'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  L’Althing adopte le texte issu du Conseil constitutionnel islandais après le référendum consultatif. La nouveauté ne réside pas
+  seulement dans plusieurs articles, mais dans la méthode : contributions publiques, discussions en ligne et versions visibles
+  deviennent partie de sa légitimité. Lorsqu’en 2025 le Chili, la Tunisie ou un autre État veut réécrire sa loi fondamentale, il
+  ne réunit plus seulement une Constituante. Il ouvre un dépôt public où chaque article possède ses amendements, son historique et
+  ses commentaires. Git devient la métaphore et l’infrastructure d’un constitutionnalisme où l’auteur collectif ne disparaît plus
+  après l’élection des constituants.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XII
+  periode: La France des années 2010
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - institutionnelle
+  - scientifique
+  tonalites:
+  - optimiste
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Faire de l’adoption du texte islandais le précédent technique et politique de constitutions versionnées publiquement.

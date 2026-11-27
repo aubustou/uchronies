@@ -661,8 +661,8 @@ def arguments_cli(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--numero",
         help=(
-            "choisit cette prémisse (numéro ou slug) au lieu d'un tirage aléatoire, "
-            "même si elle est ultérieure dans un cycle ou prise dans un miroir"
+            "choisit cette prémisse (numéro « classe-rang », par exemple 12-34, ou slug) "
+            "au lieu d'un tirage aléatoire, même si elle est ultérieure dans un cycle ou prise dans un miroir"
         ),
     )
     parser.add_argument("--agent", default=AGENT_DEFAUT, help=f"agent en ligne de commande à lancer ({AGENT_DEFAUT})")

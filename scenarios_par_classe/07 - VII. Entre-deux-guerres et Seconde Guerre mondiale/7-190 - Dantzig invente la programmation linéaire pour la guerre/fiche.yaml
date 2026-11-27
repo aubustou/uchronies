@@ -1,0 +1,17 @@
+schema_version: 2
+numero: "7-190"
+slug: dantzig-invente-la-programmation-lineaire-pour-la-guerre
+titre: Dantzig invente la programmation linéaire pour la guerre
+resume: Chargé d’allouer les ressources américaines, George Dantzig formalise dès 1941 une méthode proche du simplexe. L’optimisation rencontre immédiatement les gigantesques problèmes de la guerre.
+date_divergence: '1941'
+precision_date: annee
+lieux_divergence:
+  - nom: Washington, D.C., États-Unis
+    latitude: 38.9072
+    longitude: -77.0369
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1941, le département de la Guerre charge George Dantzig de formaliser l’allocation conjointe des avions, navires, carburants, matières premières, équipages et capacités industrielles. Il élabore pendant la guerre une méthode équivalente au futur algorithme du simplexe.
+notes_conception: Le calcul limite d’abord les problèmes à des tableaux IBM et à des calculateurs humains. L’optimisation peut ensuite motiver les calculateurs électroniques et transformer à la fois la conduite de guerre, la planification industrielle et le management de l’après-guerre.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: speculative, echelle: mondiale, dominantes: [scientifique, militaire, economique, institutionnelle], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}

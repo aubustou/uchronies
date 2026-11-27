@@ -1,0 +1,67 @@
+schema_version: 2
+numero: "3-57"
+slug: la-musique-n-appartient-a-personne
+titre: La musique n’appartient à personne
+resume: Le 25 mai 1498, Venise refuse à Ottaviano Petrucci le monopole de l’impression musicale. La concurrence, d’abord coûteuse et incertaine, installe en Europe une culture où l’on protège l’édition et le travail sans confisquer durablement le répertoire.
+date_divergence: "1498-05-25"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 25 mai 1498, le Collegio de Venise refuse à Ottaviano Petrucci l’exclusivité
+  de vingt ans qu’il demande pour imprimer la polyphonie. Petrucci conserve son
+  avance technique, mais des ateliers concurrents apprennent à produire des
+  cahiers moins parfaits et plus accessibles. De cette rivalité lente naît une
+  Europe où l’on protège temporairement le travail éditorial, la correction et
+  l’interprétation, sans enfermer durablement les œuvres dans un seul catalogue.
+notes_conception: >-
+  Explorer la baisse éventuelle du prix des partitions, l’accélération des échanges
+  entre traditions régionales, les conflits de propriété intellectuelle et la
+  possibilité d’une standardisation musicale plus précoce. La concurrence ne doit
+  pas produire immédiatement une impression moins coûteuse : Petrucci dispose d’un
+  savoir-faire technique réel que ses concurrents doivent encore acquérir.
+lieux_divergence:
+  - nom: Palais des Doges
+    commune: Venise
+    pays: Italie
+    latitude: 45.4340
+    longitude: 12.3400
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_revision: "2026-10-19"
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - economique
+    - culturelle
+    - institutionnelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: Qui peut vivre d’une musique que chacun est libre de recopier, corriger et transmettre ?
+  singularite: Un vote sur l’imprimerie musicale en 1498 fait de la partition un terrain de négociation entre atelier, auteur, interprète, archive et lecteur.
+  conflit_structurant: La circulation des œuvres libère des usages et des apprentissages, mais déplace le coût vers la correction, la traçabilité et le travail précaire.
+  motifs:
+    - musique-autrement
+    - empire-des-flux
+entites:
+  personnages:
+    - ottaviano-petrucci
+    - alde-manuce
+    - josquin-des-prez
+    - bartolomeo-zorzi
+  personnages_libres: []
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire d’une décision technique et commerciale de la République de Venise le point
+  de départ d’une autre économie de la partition, où l’ouverture du répertoire ne
+  supprime ni les métiers éditoriaux ni leurs inégalités.

@@ -1,0 +1,39 @@
+schema_version: 2
+numero: "1-117"
+slug: jesus-de-samarkande
+titre: Jésus de Samarkande
+resume: >-
+  Vers 4 av. J.-C., Joseph emmène Marie et Jésus rejoindre des parents en Babylonie. De
+  relais en relais, la famille gagne sa vie en réparant coffres et bâts de caravane, puis
+  s’établit à Maracanda, l’actuelle Samarkande, en Sogdiane. Vers 30, Jésus y raconte les
+  paraboles du Royaume aux voyageurs qui logent dans la cour familiale.
+date_divergence: "-0004"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 4 av. J.-C., Joseph emmène Marie et Jésus rejoindre des parents en Babylonie. De relais en relais, la famille gagne sa vie en réparant coffres et bâts de caravane, puis s’établit à Maracanda, l’actuelle Samarkande, en Sogdiane. Vers 30, Jésus y raconte les paraboles du Royaume aux voyageurs qui logent dans la cour familiale. Deux de ses premiers disciples repartent avec les caravanes, l’un vers la Bactriane, l’autre vers l’ouest. Des communautés séparées par plusieurs mois de voyage commencent ainsi à transmettre sa parole de son vivant.
+notes_conception: |-
+  Un disciple revient après trois ans. En chemin, il a enseigné une parabole à des centaines de gens et dû en inventer la fin dans une langue qu’il parlait mal. Il peut encore demander à Jésus s’il a bien compris. Mais qui refera trois ans de route pour porter la correction ? À Samarkande, Jésus pourrait être le premier à découvrir ce qu’est devenu son propre Évangile.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

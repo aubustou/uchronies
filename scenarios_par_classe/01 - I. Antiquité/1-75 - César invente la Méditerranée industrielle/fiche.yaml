@@ -1,0 +1,96 @@
+schema_version: 2
+numero: "1-75"
+slug: cesar-invente-la-mediterranee-industrielle
+titre: César invente la Méditerranée industrielle
+resume: Face à une Gaule déjà métallurgique, César comprend qu’il tirera davantage de pouvoir des concessions, des routes et des standards que d’une conquête destructrice ; il relie ainsi capitaux romains, technique grecque et production gauloise.
+date_divergence: '-0058'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Lorsque César reçoit ses commandements gaulois au Ier siècle avant notre ère,
+  il s’attend à trouver au nord une source de gloire, de captifs et de butin. Il
+  découvre des puissances difficiles à conquérir : deux siècles de sidérurgie
+  lourde ont créé des routes commerciales, des bassins miniers et des centres
+  métallurgiques dont la destruction rapporterait moins que l’exploitation. Les
+  meilleurs ateliers travaillent déjà avec des mécaniciens et négociants grecs par
+  l’intermédiaire de Massalia.
+
+  César comprend alors que la Gaule est plus rentable comme partenaire que comme
+  conquête. Il relie capital italien, métallurgie gauloise, commerce massaliote,
+  mécanique alexandrine et marché méditerranéen. Il standardise poids, dimensions
+  et fournitures ; finance routes, ports, mines et ateliers ; transforme les
+  concessions publiques en entreprises à grande échelle ; fait circuler les
+  ingénieurs aussi facilement que les légions.
+
+  Plusieurs crises rurales modifient en outre le prix du travail. Les juristes,
+  nourris depuis des siècles de la charte athénienne du scénario n°1-17, disposent
+  d’un langage de plus en plus embarrassant pour justifier la propriété absolue
+  d’un homme par un autre. César ne devient ni pacifiste ni philanthrope : il
+  découvre simplement que l’organisation de la production lui donne davantage
+  d’argent et de pouvoir que sa destruction. Sans le savoir, il transforme des
+  innovations dispersées en système industriel.
+notes_conception: |-
+  ## César, au centre
+
+  Le scénario reste centré sur César. Il conserve son ambition, son goût du risque, son endettement, son intelligence politique et sa capacité à identifier les moyens de transformer une situation en levier personnel. Au début, il envisage encore la Gaule comme le César historique : il intervient militairement, arbitre des conflits, bat certains adversaires et impose des traités. Il comprend toutefois que la conquête totale a un rapport coût-bénéfice médiocre.
+
+  Les États gaulois peuvent perdre une bataille sans que leur structure économique s’effondre. Une campagne détruit les installations que César voudrait exploiter ; la razzia d’esclaves devient donc un modèle économique inférieur à la concession minière. César fait ses comptes : une guerre rapporte des captifs et des trésors une fois ; une route sécurisée entre bassin métallurgique et Massalia, un haut-fourneau financé par des capitaux romains ou un port modernisé rapportent pendant des décennies. Il découvre la valeur politique du revenu productif récurrent.
+
+  ## Travail, dépendance et tradition athénienne
+
+  Les premières « Bagaudes » doivent être maniées avec prudence. Ce ne sont pas les Bagaudes historiques déplacées dans le temps, mais plusieurs soulèvements de travailleurs ruraux, débiteurs, mineurs et communautés dépendantes. Endettement et mobilité du travail déclenchent une première vague : des ouvriers refusent de rester attachés à une exploitation ou à une dette héréditaire. Les autorités répriment puis négocient lorsque l’arrêt du travail paralyse plusieurs hauts-fourneaux.
+
+  Le point important n’est pas une victoire sociale, mais la découverte par les propriétaires que la main-d’œuvre possède désormais un pouvoir économique. Après un hiver particulièrement mauvais, le prix alimentaire augmente, entretenir de grandes populations serviles devient coûteux et les travailleurs libres exigent davantage. Certains domaines doivent choisir entre mécanisation, hausse des salaires ou abandon d’une part de leur production : le travail devient un facteur à économiser.
+
+  Ce mouvement est relié au scénario n°1-17 sans causalité mécanique. La charte athénienne n’a pas aboli l’esclavage ; elle a créé une anomalie conceptuelle. Pendant trois siècles, juristes et philosophes ont discuté la frontière entre liberté, dépendance, contrat et propriété. Sous César, cette tradition rencontre enfin un contexte économique qui lui donne des conséquences concrètes : contrats de travail de longue durée, servitudes pour dette limitées dans le temps, possibilité de rachat, protection de certains biens personnels, interdiction de séparer certaines familles et limitation progressive de la transmissibilité héréditaire de la condition servile. L’esclavage subsiste, mais devient moins intéressant que le salariat spécialisé dans certaines activités.
+
+  ## Agriculture, machines et standardisation
+
+  La Gaule métallurgique produit déjà de nombreux outils ; Rome apporte la comparaison, la normalisation et l’organisation à grande échelle. Il ne faut pas attribuer une « rationalité romaine » génétique : propriétaires, administrateurs et ingénieurs ont intérêt à comparer les rendements. Ils testent formes de soc, définissent des dimensions, mettent les ateliers en concurrence et calculent les journées économisées.
+
+  Un soc plus efficace permet à une équipe de labourer davantage ; une meilleure faux réduit le travail de récolte ; un moulin hydraulique remplace plusieurs travailleurs ; une pompe irrigue davantage. La hausse de productivité agricole libère une main-d’œuvre désormais relativement chère pour les villes, les mines et les ateliers, ce qui pousse de nouveau à la mécanisation.
+
+  César fait ensuite ce que les autres mondes méditerranéens ne savent pas faire seuls : normaliser. Grecs, Gaulois et ateliers possèdent chacun dimensions, habitudes et références propres. Il impose des standards aux marchés publics et concessions. Une roue commandée par l’administration accepte certains diamètres d’essieu ; une conduite possède des calibres définis ; poids et jauges deviennent compatibles. Les pièces ne sont pas encore interchangeables au sens moderne, mais deviennent reproductibles dans une même famille de machines. Cette logique découle de l’administration militaire, que César étend au monde civil.
+
+  ## La coalition césarienne
+
+  Un aristocrate gaulois fournit l’accès aux mines ; un financier romain le capital ; un négociant massaliote l’exportation ; un ingénieur grec la conception ; une autorité publique garantit les routes et perçoit sa part. César ne possède pas nécessairement toutes ces entreprises : il possède participations, créances, droits et surtout la capacité politique qui fait fonctionner l’ensemble.
+
+  Son pouvoir à Rome ne dépend donc plus exclusivement des légions et de sa clientèle politique. Investisseurs, négociants, propriétaires miniers, ingénieurs, transporteurs, grands exploitants, travailleurs qualifiés et cités de passage deviennent objectivement favorables à sa stabilité. Caton demeure son adversaire naturel : pour lui et une part du Sénat, César bâtit un réseau économique transnational qui échappe aux anciennes hiérarchies romaines. Une Gaule prospère, liée directement à César, est plus dangereuse qu’une province ruinée.
+
+  ## Alexandrie et la boucle à venir
+
+  À Alexandrie, César arrive avec des problèmes industriels concrets. Devant pompes, dispositifs pneumatiques et automates, il demande : combien cela soulève-t-il, combien d’hommes cela remplace-t-il, combien cela coûte-t-il, peut-on le fabriquer plus grand, le reproduire, l’utiliser dans une mine ? Il ne transforme pas immédiatement l’éolipyle en machine à vapeur ; il transforme le savant en ingénieur industriel.
+
+  Le récit s’achève avec les signes d’une boucle auto-entretenue : les machines exigent plus de fer, le fer plus de combustible, la demande de charbon augmente, les mines descendent plus profondément et rencontrent davantage d’eau. Le pompage devient coûteux ; les ingénieurs disposent de pompes, de fonte, de cylindres de meilleure qualité, d’une tradition pneumatique, de capitaux, de combustible sur place et surtout d’un client prêt à payer. Le lecteur comprend ce qui se prépare ; César pense seulement avoir construit l’économie la plus rentable de Méditerranée.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - economique
+  - politique
+  - sociale
+  - scientifique
+  - infrastructurelle
+  tonalites:
+  - ambigue
+  - epique
+editorial:
+  motifs: []
+entites:
+  personnages:
+  - jules-cesar
+  personnages_libres:
+  - Caton d’Utique
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,83 @@
+schema_version: 2
+numero: "7-86"
+slug: le-president-de-huit-jours
+titre: Le président de huit jours
+resume: >-
+  En décembre 1944, une percée allemande légèrement moins brève permet à Léon
+  Degrelle de présider huit jours un « Gouvernement provisoire de Wallonie ».
+  Après-guerre, son mensonge favori devient techniquement vrai et empoisonne la
+  mémoire wallonne pendant un demi-siècle.
+date_divergence: '1944-12'
+precision_date: mois
+lieux_divergence:
+  - nom: Saint-Vith, Belgique
+    latitude: 50.2818
+    longitude: 6.1277
+source_idee:
+  type: originale
+  auteur: moi
+entites:
+  personnages:
+    - leon-degrelle
+premisse_complete: |-
+  En décembre 1944, la bataille des Ardennes va légèrement mieux pour les
+  Allemands. Pas assez pour prendre Anvers, ni pour changer l’issue de la guerre,
+  mais assez pour reprendre durablement une petite ville wallonne importante,
+  Saint-Vith, pendant une semaine supplémentaire.
+
+  Hitler vient de nommer Léon Degrelle chef des Wallons. Il commet alors l’erreur
+  magnifique : puisqu’il a un chef, il lui donne un État.
+
+  Pas la Wallonie. Quelques cantons.
+
+  Degrelle arrive avec vingt fonctionnaires rexistes, une imprimerie, une voiture
+  noire et des brassards. Il proclame le « Gouvernement provisoire de Wallonie »,
+  nomme des ministres, fait imprimer des timbres, crée une radio, promulgue des
+  décrets, annonce une mobilisation générale et explique que Bruxelles sera
+  libérée sous quinze jours.
+
+  Le 6 janvier 1945, les Américains reviennent.
+
+  Voilà tout.
+
+  Mais pendant les cinquante années suivantes, Degrelle n’a plus besoin de mentir
+  lorsqu’il dit : « J’ai gouverné la Wallonie. » Techniquement, c’est vrai.
+
+  La suite est une bataille de mémoire à l’échelle d’une grotesque semaine : des
+  collectionneurs recherchent les rares timbres du gouvernement Degrelle, des
+  juristes se demandent si ses arrêtés ont jamais eu une existence légale, des
+  historiens étudient les huit jours du Reichsgau wallonien et de vieux habitants
+  jurent avoir vu « le président » passer dans sa Mercedes.
+
+  En 1994, Degrelle meurt à Malaga, convaincu d’avoir été le dernier chef d’État
+  wallon.
+notes_conception: |-
+  Le récit ne doit jamais transformer cette occupation fugace en véritable État
+  wallon, ni rendre Degrelle durablement puissant. Toute sa force tient au
+  décalage entre l’échelle grotesquement minuscule de son pouvoir et l’immense
+  valeur autobiographique qu’il peut lui donner ensuite.
+
+  Les objets, archives et souvenirs contradictoires — timbres, décrets, radio,
+  photographies, témoignages de riverains — doivent faire vivre la querelle de
+  mémoire. La formule « J’ai gouverné la Wallonie » est factuellement défendable,
+  mais politiquement et moralement scandaleuse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - culturelle
+  tonalites:
+    - ambigue
+    - satirique
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,41 @@
+schema_version: 2
+numero: "1-122"
+slug: joseph-hacohen
+titre: Joseph haCohen
+resume: >-
+  Vers 4 av. J.-C., en Judée, Joseph, l’époux de Marie, appartient à une famille de
+  prêtres attachée au Temple de Jérusalem. Il gagne sa vie comme artisan en Galilée et
+  élève Jésus comme son fils. Lorsque Jésus atteint l’âge de servir, Joseph demande à ses
+  parents de l’inscrire parmi les hommes de leur lignée appelés à officier au Temple.
+date_divergence: "-0004"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 4 av. J.-C., en Judée, Joseph, l’époux de Marie, appartient à une famille de prêtres attachée au Temple de Jérusalem. Il gagne sa vie comme artisan en Galilée et élève Jésus comme son fils. Lorsque Jésus atteint l’âge de servir, Joseph demande à ses parents de l’inscrire parmi les hommes de leur lignée appelés à officier au Temple. Pour la première fois, Marie doit décider si elle laisse son mari attester publiquement une paternité dont dépend désormais le droit de son fils à exercer la prêtrise.
+notes_conception: |-
+  Le nom *haCohen* signale ici une filiation sacerdotale de Joseph.
+
+  Je donnerais à Joseph une phrase très ordinaire, prononcée devant son propre frère chargé de dresser la liste familiale. « Tu as oublié mon fils. » Il suffit que son frère reprenne le calame pour que toute la question de la naissance de Jésus tienne dans le temps que Marie met à répondre.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

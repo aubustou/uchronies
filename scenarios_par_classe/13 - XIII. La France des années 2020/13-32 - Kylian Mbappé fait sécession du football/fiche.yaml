@@ -1,0 +1,25 @@
+schema_version: 2
+numero: "13-32"
+slug: kylian-mbappe-fait-secession-du-football
+titre: Kylian Mbappé fait sécession du football
+resume: Après un conflit sur les droits à l’image et l’exploitation des données biométriques, Mbappé refuse que son corps, ses statistiques et son visage appartiennent aux clubs, aux diffuseurs ou aux fédérations.
+date_divergence: '2025'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Après un conflit sur les droits à l’image et l’exploitation des données biométriques, Mbappé refuse que son corps, ses statistiques et son visage appartiennent aux clubs, aux diffuseurs ou aux fédérations.
+
+
+  Les meilleurs joueurs européens le suivent et créent une organisation possédée par les athlètes. Les clubs conservent les stades ; les joueurs emportent avec eux le spectacle, les abonnés et les sponsors.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []

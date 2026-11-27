@@ -74,12 +74,12 @@ def construit_file(corpus: Path = CORPUS) -> dict:
         publication = fiche.get("publication", {})
         entrees.append(
             Entree(
-                cle=f"{classe}-{numero}",
+                cle=numero,
                 classe=classe,
                 numero=numero,
                 slug=fiche["slug"],
                 titre=fiche["titre"],
-                dossier=str(dossier.relative_to(RACINE)),
+                dossier=dossier.relative_to(RACINE).as_posix(),
                 modele_defaut=modele_defaut(int(classe)),
                 format=publication.get("format", ""),
                 statut=publication.get("statut", ""),

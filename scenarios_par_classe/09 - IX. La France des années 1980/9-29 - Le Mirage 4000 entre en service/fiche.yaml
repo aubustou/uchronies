@@ -1,0 +1,72 @@
+schema_version: 2
+numero: "9-29"
+slug: le-mirage-4000-entre-en-service
+titre: Le Mirage 4000 entre en service
+resume: >-
+  En 1980, la France finance cinq Mirage 4000 de présérie et prépare leur
+  industrialisation. Le chasseur biréacteur impose un arbitrage entre puissance,
+  exportations, équipement en Mirage 2000 et développement du futur Rafale.
+date_divergence: '1980'
+precision_date: annee
+lieux_divergence:
+  - nom: Paris, France
+    latitude: 48.86
+    longitude: 2.35
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1980, le gouvernement français décide de financer une présérie de cinq
+  Dassault Mirage 4000, chasseurs biréacteurs à aile delta et plans canards dont
+  le prototype a volé en mars 1979, puis de préparer leur production en série
+  pour l’armée de l’air. Dans l’histoire réelle, celle-ci avait refusé de
+  financer leur industrialisation pour préserver les crédits du Mirage 2000,
+  malgré l’intérêt manifesté par l’Arabie saoudite et, avant sa révolution, par
+  l’Iran. La commande française donne au constructeur une référence nationale
+  pour tenter de convertir ces perspectives en contrats, mais engage aussi
+  durablement l’État dans le financement de deux familles de chasseurs.
+notes_conception: |-
+  Le prototype a réellement volé ; le financement français de la présérie en
+  1980 constitue la divergence. Distinguer les performances de démonstration
+  des essais, équipements et outillages nécessaires à un appareil de série.
+
+  Explorer les exportations et la concurrence avec le F-15 américain sans
+  transformer l’intérêt d’un client en commande certaine. L’intérêt iranien
+  appartient au contexte antérieur à la révolution de 1979 : un contrat avec
+  Téhéran en 1980 exigerait des conditions politiques supplémentaires.
+
+  Chiffrer les arbitrages entre nombre d’appareils, disponibilité, coût des
+  moteurs et maintien du Mirage 2000. Un chasseur plus puissant peut équiper
+  moins d’escadrons et absorber les crédits de leurs infrastructures.
+
+  Suivre les conséquences sur la naissance du Rafale, les coopérations
+  européennes et les besoins de l’aéronautique navale. Ne pas faire du Mirage
+  4000 un remplaçant universel et immédiatement disponible pour chaque mission.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IX
+  periode: La France des années 1980
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - militaire
+    - economique
+    - politique
+    - scientifique
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    La France peut-elle financer un chasseur de grande puissance sans réduire
+    la force aérienne et les programmes qui doivent lui donner un avenir ?
+  singularite: >-
+    Une présérie de cinq avions transforme un démonstrateur spectaculaire en
+    engagement budgétaire national dont dépendent les exportations et le Rafale.
+  motifs:
+    - prototypes-reveles
+relations:
+  variantes: []
+  scenarios_apparentes: []

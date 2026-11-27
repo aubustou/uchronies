@@ -1,0 +1,86 @@
+schema_version: 2
+numero: "5-3"
+slug: la-commune-saisit-la-banque-de-france
+titre: La Commune saisit la Banque de France
+resume: Le 20 mars 1871, Jourde et Varlin occupent la Banque de France. Le séquestre des titres impose
+  une paix négociée à Versailles ; la Commune survit, mais son contrôle du crédit la rend responsable
+  des dettes et des exclusions qu’elle voulait combattre.
+date_divergence: '1871-03-20'
+precision_date: jour
+lieux_divergence:
+- nom: Banque de France, hôtel de Toulouse, rue de La Vrillière, Paris, France
+  latitude: 48.865333
+  longitude: 2.340133
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le 20 mars 1871, la délégation de Jourde et Varlin ne quitte pas la Banque après sa
+  demande de fonds : elle occupe le siège, impose un visa aux mouvements de valeurs et séquestre les dépôts.
+  Le contrôle reste disputé par les succursales ; les avances soutiennent Paris et certaines organisations
+  provinciales sans leur assurer une victoire militaire. La menace de détruire des titres conduit au compromis
+  fictif de Sèvres du 24 mai, qui évite la Semaine sanglante et maintient une Commune municipale sous
+  autorité nationale. En 1872, un Conseil national du crédit donne aux représentants du travail neuf sièges
+  sur dix-huit et un veto sur les émissions extraordinaires. Il doit financer la paix, indemniser les
+  anciens actionnaires et maintenir les paiements. La crise de 1882 oppose le sauvetage des banques aux
+  besoins des ateliers. Au 18 mars 1901, les comptes sont contrôlés et les mandats révocables, mais la
+  dette, les fortunes privées, les exclusions sociales et la domination coloniale subsistent. Aucun titre
+  n’a été brûlé : la révolution a conservé l’institution dont elle dépend désormais.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - economique
+  - institutionnelle
+  - politique
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Que devient un pouvoir ouvrier lorsqu’il doit garantir les paiements de ceux qu’il
+    combat ?
+  singularite: La saisie devient un pouvoir de négociation puis un veto ouvrier sur le crédit, suivi pendant
+    trente ans à travers les comptes d’un ajusteur, d’une relieuse et d’un employé de banque.
+  conflit_structurant: Préserver le crédit qui fait vivre la Commune oblige ses élus à servir la dette,
+    refuser des secours et sauver des établissements privés.
+  motifs:
+  - idee-devenue-institution
+  - imitation-de-l-adversaire
+  - victoire-empoisonnee
+entites:
+  personnages:
+  - francois-jourde
+  - eugene-varlin
+  - adolphe-thiers
+  - gustave-rouland
+  - alexandre-de-ploeuc
+  - charles-beslay
+  - leo-frankel
+  - nathalie-lemel
+  - louise-michel
+  - gaston-cremieux
+  - otto-von-bismarck
+  - baptiste-rouchon
+  - felicite-le-goff
+  - emile-vautrin-banque
+  - jules-favre
+  organisations:
+    - banque-de-france
+    - comite-central-de-la-garde-nationale
+    - commune-de-paris
+    - assemblee-nationale
+    - union-des-femmes-pour-la-defense-de-paris-et-les-soins-aux-blesses
+    - conseil-national-du-credit-institution-fictive
+notes_conception: La rencontre du 20 mars est historique ; son prolongement en occupation, ses horaires
+  et les accords ultérieurs sont fictifs. Les dates de décès des fiches de personnes réelles décrivent
+  notre histoire, et non leurs trajectoires alternatives. Émile Vautrin, employé de banque, est distinct
+  des homonymes fictifs des autres scénarios.

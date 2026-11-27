@@ -1,0 +1,17 @@
+schema_version: 2
+numero: "7-188"
+slug: matare-reconnait-le-transistor-en-1944
+titre: Mataré reconnaît le transistor en 1944
+resume: À Leubus, Herbert Mataré comprend qu’une interférence entre deux pointes sur germanium amplifie un signal. L’effet transistor est connu avant 1945, mais reste artisanal et fragile.
+date_divergence: '1944'
+precision_date: annee
+lieux_divergence:
+  - nom: Lubiąż, Silésie, Allemagne
+    latitude: 51.2566
+    longitude: 16.4698
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1944, dans le laboratoire Telefunken replié à Leubus, Herbert Mataré obtient l’autorisation d’étudier l’interférence électrique entre deux pointes sur un cristal de germanium pour détecteur radar et reconnaît son pouvoir d’amplification, avant l’effondrement du Reich.
+notes_conception: Pas de radios de poche en 1944 — le dispositif est difficile à reproduire. L’enjeu est sa capture en 1945 et l’appropriation par États-Unis, France, Royaume-Uni ou URSS ; Bell Labs peut perdre son monopole narratif et industriel sans que la diffusion soit instantanée.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: speculative, echelle: mondiale, dominantes: [scientifique, militaire, economique], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}

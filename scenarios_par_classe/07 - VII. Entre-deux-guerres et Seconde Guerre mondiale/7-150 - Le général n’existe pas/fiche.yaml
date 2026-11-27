@@ -1,0 +1,40 @@
+schema_version: 2
+numero: "7-150"
+slug: le-general-nexiste-pas
+titre: Le général n’existe pas
+resume: >-
+  Mort à Douaumont en 1916, de Gaulle devient en 1940 une voix fictive de la BBC
+  qui finit par recevoir une armée, un Empire et une légitimité qu’elle n’aurait
+  jamais dû posséder.
+date_divergence: '1916-03-02'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 2 mars 1916, le capitaine Charles de Gaulle meurt réellement des blessures
+  reçues près du fort de Douaumont. En juin 1940, faute de personnalité française
+  suffisamment connue disposée à appeler publiquement depuis Londres à poursuivre
+  la guerre, les services britanniques reprennent le nom de cet officier mort à
+  Verdun et engagent un comédien francophone pour incarner à la BBC un fictif
+  « général de Gaulle », présenté aux auditeurs français comme le chef militaire
+  d’une résistance extérieure encore inexistante.
+notes_conception: >-
+  Faire d’abord exister une voix, puis suivre la fiction qui fabrique son propre
+  objet : ralliements, télégrammes, institutions et soldats exigent bientôt un
+  chef visible. La question centrale devient celle de l’acteur devenu légitime
+  parce qu’un peuple et un État le reconnaissent comme tel.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: speculative
+  echelle: francaise
+  dominantes: [politique, culturelle, institutionnelle]
+  tonalites: [ambigue, tragique]
+relations:
+  variantes: []
+  scenarios_apparentes: []

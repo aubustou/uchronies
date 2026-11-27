@@ -1,0 +1,27 @@
+schema_version: 2
+numero: "7-38"
+slug: la-france-invente-la-guerre-des-statistiques
+titre: La France invente la guerre des statistiques
+resume: Les services de rationnement, la SNCF, les cartes perforées de René Carmille et les enquêtes industrielles sont réunis dans une administration clandestine commune.
+date_divergence: '1942'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Les services de rationnement, la SNCF, les cartes perforées de René Carmille et les enquêtes industrielles sont réunis dans une administration clandestine commune.
+
+
+  La Résistance ne cherche plus seulement à saboter les trains : elle calcule les flux de charbon, la consommation des garnisons et les pénuries allemandes. En 1944, les Alliés découvrent que les Français possèdent la base de données économique la plus précise d’Europe — ainsi que les moyens de surveiller presque toute leur propre population.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+editorial:
+  motifs: []
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,57 @@
+schema_version: 2
+numero: "11-31"
+slug: robert-baer-le-temoin-de-l-ombre
+titre: Robert Baer — Le témoin de l'ombre
+resume: >-
+  En septembre 2002, le Sénat entend publiquement Robert Baer sur la fiabilité des
+  renseignements fournis par l’opposition irakienne. Ses réserves entrent dans le
+  débat officiel avant le vote autorisant l’emploi de la force.
+date_divergence: "2002-09"
+precision_date: mois
+lieux_divergence:
+  - nom: "Washington, États-Unis"
+    latitude: 38.9072
+    longitude: -77.0369
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En septembre 2002, alors que l’administration de George W. Bush prépare une
+  intervention militaire contre l’Irak de Saddam Hussein, la commission des
+  affaires étrangères du Sénat américain invite publiquement Robert Baer, ancien
+  officier de la CIA ayant travaillé auprès de l’opposition irakienne au Kurdistan
+  en 1995, à témoigner sur la fiabilité des renseignements fournis par le Congrès
+  national irakien d’Ahmed Chalabi. Son expérience des opérations clandestines et
+  ses mises en garde contre les informations invérifiables de certains opposants
+  irakiens deviennent ainsi un élément officiel des débats précédant
+  l’autorisation parlementaire d’employer la force contre l’Irak.
+notes_conception: |-
+  Examiner comment une audition supplémentaire modifie, ou non, le débat public.
+  Les sénateurs peuvent prendre les avertissements au sérieux, les ignorer ou les
+  exploiter à des fins partisanes. Baer ne connaît pas l’état réel de tous les
+  programmes d’armement : son témoignage porte d’abord sur la provenance et la
+  crédibilité des informations.
+
+  Une intervention peut être retardée, politiquement transformée ou menée presque
+  exactement comme dans l’histoire réelle malgré les réserves versées aux
+  archives. L’enjeu est de mesurer ce que change l’audience institutionnelle d’une
+  information déjà disponible mais jusque-là dépourvue de cette tribune.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: La France des années 2000
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - institutionnelle
+    - militaire
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

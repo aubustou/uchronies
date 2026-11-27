@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "6-25"
+slug: brazzaville-reste-une-ville-interieure
+titre: Brazzaville reste une ville intérieure
+resume: Libreville conserve la capitale de l’Afrique équatoriale.
+date_divergence: '1903'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Au début du XXe siècle, la France conserve à Libreville le siège administratif principal de ses possessions d’Afrique équatoriale au lieu de déplacer progressivement cette fonction à Brazzaville.
+notes_conception: >-
+  Faire de Libreville une métropole administrative centenaire avant l’indépendance.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

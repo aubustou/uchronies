@@ -1,0 +1,65 @@
+schema_version: 2
+numero: "15-104"
+slug: il-y-avait-un-autre-ciel-sous-nos-pieds
+titre: Il y avait un autre ciel sous nos pieds
+resume: >-
+  Le 10 avril 1818, Symmes décrit la structure véritable de la Terre : plusieurs sphères creuses et habitables, ouvertes aux pôles. Son projet d’expédition donne accès à des océans, des continents et des formes de vie internes dont la découverte bouleverserait le partage du monde.
+date_divergence: '1818-04-10'
+precision_date: jour
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    Les enveloppes creuses et leurs ouvertures existent depuis la formation alternative de la Terre. La circulaire du 10 avril 1818 révèle cette structure sans la créer.
+source_idee:
+  type: inspiration
+  auteur: John Cleves Symmes Jr.
+  oeuvre: Circulaire du 10 avril 1818 sur la structure creuse de la Terre
+  element: >-
+    Rendre exacte la géographie des sphères concentriques habitables et de leurs ouvertures polaires.
+premisse_complete: >-
+  Le 10 avril 1818, à Saint-Louis, dans le territoire américain du Missouri, John Cleves Symmes Jr., ancien capitaine de l’armée des États-Unis, publie une circulaire dans laquelle il affirme que la Terre est constituée de plusieurs sphères creuses concentriques, séparées par des espaces habitables et possédant de gigantesques ouvertures aux pôles. Contrairement à la géologie conventionnelle, cette conception est exacte dans cette histoire alternative : depuis sa formation, la Terre possède une structure interne composée de plusieurs enveloppes sphériques, dont certaines surfaces intérieures abritent des océans, des continents, des atmosphères et des formes de vie inconnues des habitants de la surface extérieure. Les ouvertures polaires permettent effectivement de passer entre ces mondes. Lorsque Symmes propose en 1818 d’organiser une expédition vers le pôle Nord, il décrit sans le savoir l’accès à plusieurs régions terrestres supplémentaires dont l’existence bouleverserait la géographie et la compréhension de la planète.
+notes_conception: |-
+  - Reconstituer la structure exacte des sphères concentriques, leurs dimensions et les espaces qui les séparent.
+  - Déterminer les mécanismes physiques assurant la gravitation, l’éclairage, la température et la circulation atmosphérique sur les surfaces intérieures.
+  - Explorer l’origine et l’évolution des écosystèmes internes.
+  - Examiner la possibilité de civilisations humaines ou non humaines ayant évolué indépendamment de celles de la surface.
+  - Déterminer comment les ouvertures polaires échappent aux observations et aux expéditions historiques.
+  - Étudier les conséquences d’une expédition réellement financée par le gouvernement américain au début du XIXe siècle.
+  - Reconstituer les réactions des puissances européennes devant la découverte de vastes territoires accessibles sous les pôles.
+  - Explorer les conséquences politiques de la colonisation éventuelle de ces mondes.
+  - Comparer cette branche aux scénarios de Richard Shaver et des civilisations souterraines, sans les fusionner : les mondes internes de Symmes résultent de la structure géologique naturelle de la planète.
+  - Conserver une Terre sphérique, distincte des Terres plates de Rowbotham ou de Ferguson, et expliciter les propriétés physiques alternatives nécessaires à son habitabilité intérieure.
+
+  Cette branche est indépendante des autres scénarios du parcours. La géographie interne est constitutive de ce monde et ne résulte pas d’une civilisation ayant creusé une Terre ordinaire. Ses observations astronomiques et géophysiques doivent être reconstruites en cohérence avec sa structure propre.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - politique
+  - infrastructurelle
+  tonalites:
+  - epique
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment partager et comprendre une planète dont les surfaces intérieures révèlent plusieurs mondes habitables supplémentaires ?
+entites:
+  personnages: []
+  personnages_libres:
+  - John Cleves Symmes Jr.
+  organisations: []
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - les-deros-sont-parmi-nous
+lieux_divergence:
+- nom: Saint-Louis, territoire du Missouri, États-Unis
+  latitude: 38.627
+  longitude: -90.199

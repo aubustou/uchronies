@@ -1,0 +1,92 @@
+schema_version: 2
+numero: "7-90"
+slug: monsieur-le-depute-degrelle
+titre: Monsieur le député Degrelle
+resume: >-
+  En 1937, un vrai scandale financier fait tomber Paul van Zeeland et donne à
+  Léon Degrelle une victoire électorale étroite. Rex reste puissant, et son chef
+  fasciste a désormais assez de capital belge pour refuser la collaboration que
+  Berlin lui propose en 1940.
+date_divergence: '1937-04'
+precision_date: mois
+lieux_divergence:
+  - nom: Bruxelles, Belgique
+    latitude: 50.8503
+    longitude: 4.3517
+source_idee:
+  type: originale
+  auteur: moi
+entites:
+  personnages:
+    - leon-degrelle
+premisse_complete: |-
+  L’élection partielle de Bruxelles de 1937 est le moment où l’ascension réelle
+  de Léon Degrelle se brise. Il défie Paul van Zeeland et subit une défaite
+  massive ; Rex ne retrouve jamais la dynamique de 1936.
+
+  Quelques jours avant le scrutin, un scandale financier documenté éclate autour
+  de Van Zeeland.
+
+  Pas une invention rexiste : un vrai dossier.
+
+  L’électorat catholique hésite. Degrelle gagne de quelques milliers de voix.
+
+  Il ne prend pas le pouvoir. Rex reste simplement une force politique
+  importante : quinze, peut-être dix-huit pour cent, une trentaine de députés,
+  des municipalités, des journaux, des permanents, de l’argent.
+
+  Et quelque chose d’étrange arrive au beau Léon : la réalité commence à
+  satisfaire son narcissisme. Il n’a plus besoin de chercher auprès de Hitler la
+  reconnaissance que la Belgique lui refuse. Il possède réellement des députés,
+  une presse, des militants et une tribune parlementaire.
+
+  Conséquence paradoxale : Degrelle se nazifie moins vite. Il demeure autoritaire,
+  antisémite, populiste, corporatiste et antiparlementaire, mais son intérêt
+  personnel lui commande désormais de défendre son capital politique belge contre
+  la concurrence allemande.
+
+  En mai 1940, lorsque les Allemands envahissent, il commet l’acte auquel personne
+  ne s’attend : il refuse de collaborer immédiatement. Pas par démocratisme, mais
+  parce qu’il considère que c’est son pays et que Berlin vient lui voler son
+  public.
+
+  Apparaît alors le personnage presque incompréhensible d’un Léon Degrelle
+  fasciste belge emprisonné par les Allemands, éventuellement déporté quelques
+  mois, puis libéré ou récupéré.
+
+  En 1945, il peut dire : « Moi, j’ai résisté à Hitler. » Et, cette fois, ce n’est
+  pas entièrement faux.
+
+  Après-guerre, Degrelle tente de reconstruire Rex en expliquant que son mouvement
+  constituait une « troisième voie nationale », opposée au nazisme comme au
+  communisme. Il réécrit évidemment son passé, sauf que l’uchronie lui fournit
+  assez de faits véritables pour rendre la falsification crédible.
+notes_conception: |-
+  Le scénario ne doit ni blanchir Degrelle ni faire de Rex un parti démocratique.
+  Sa rupture avec Berlin est intéressée, nationaliste et concurrentielle ; elle ne
+  supprime ni son antisémitisme, ni son autoritarisme, ni ses ambitions.
+
+  Le sujet est la perversité d’une « résistance » partielle qui offre après-guerre
+  une matière vraie à une entreprise de falsification. Suivre les compromis
+  nécessaires pour conserver des électeurs, la réaction allemande à ce rival et
+  les usages contradictoires de son emprisonnement dans la mémoire belge.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - sociale
+    - culturelle
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,78 @@
+schema_version: 2
+numero: "7-22"
+slug: rene-carmille-retourne-letat-informatique-contre-vichy
+titre: René Carmille retourne l’État informatique contre Vichy
+resume: Le 18 novembre 1941, à Lyon, Carmille organise la falsification coordonnée de dossiers pour protéger
+  des clandestins. L’insurrection des bureaux laisse après la Libération des identités à réparer et nourrit,
+  jusqu’en 1978, les droits de rectification et le contrôle des fichiers.
+date_divergence: '1941-11-18'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: À Lyon, le 18 novembre 1941, René Carmille ordonne de faire circuler un dossier faux
+  que plusieurs bureaux pourront confirmer. Des agents du SNS, des mairies et du ravitaillement construisent
+  un réseau clandestin dispersé, où la mécanographie aide à maintenir des situations administratives cohérentes
+  sans remplacer les signatures, les relais ni les denrées. Juifs persécutés, réfractaires et familles
+  de résistants reçoivent une protection inégale, exposée aux dénonciations et aux enquêtes. Le bilan
+  fictif estime 640 000 pièces pour 85 000 à 115 000 bénéficiaires, sans les assimiler à autant de vies
+  sauvées. Après l’arrestation et la mort de Carmille, la réparation des identités, les droits sociaux
+  et la mémoire ambiguë des bureaux prolongent le conflit. Jusqu’au 31 décembre 1978, cet héritage renforce
+  les recours et le contrôle des rapprochements de fichiers, sans abolir les exceptions policières, les
+  inégalités coloniales ni les erreurs administratives.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - institutionnelle
+  - sociale
+  - politique
+  tonalites:
+  - ambigue
+  - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Lyon, France — bureau du SNS (adresse non précisée dans le récit)
+  latitude: 45.7578
+  longitude: 4.8322
+editorial:
+  question_centrale: Comment protéger une personne en falsifiant son dossier, puis lui rendre ses droits
+    sans la livrer à tous les fichiers ?
+  singularite: Une résistance de guichets et de dossiers concordants, suivie pendant trente-sept ans à
+    travers le coût humain de la réparation documentaire.
+  conflit_structurant: Rompre les correspondances sauve les clandestins ; conserver des preuves restaure
+    leurs droits mais recrée la possibilité de les surveiller.
+  motifs:
+  - ordre-et-liberte-liberte-et-ordre
+  - idee-devenue-institution
+  - victoire-empoisonnee
+entites:
+  personnages:
+  - rene-carmille
+  - lucien-chazalet
+  - berthe-vignal
+  - etienne-rouchon
+  - helene-rosenfeld
+  - paul-lacombe
+  - abdelkader-bentoumi
+  - simon-rosenfeld
+  - francis-louis-closon
+  personnages_libres: []
+  organisations:
+    - service-national-des-statistiques-sns
+    - resistance-francaise
+    - insee
+    - cnil
+notes_conception: La réunion du 18 novembre 1941 est une invention explicitement datée au chapitre I.
+  Le repère cartographique désigne Lyon, non un bâtiment identifié. La date de décès de Carmille donnée
+  dans le récit (26 janvier 1945) diffère du 25 janvier indiqué par le référentiel et par la source INED
+  ; voir sources.md. Le scénario reste inchangé.

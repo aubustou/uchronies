@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "9-18"
+slug: lunion-patriotique-survit
+titre: L’Union patriotique survit
+resume: L’État protège réellement ses militants dans les années 1980.
+date_divergence: '1980'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Dans les années 1980, l’État colombien désarme réellement les réseaux responsables des assassinats de militants de l’Union patriotique et garantit à ce parti une participation électorale durable.
+notes_conception: Démontrer beaucoup plus tôt qu’une sortie politique de la guérilla est possible.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IX
+  periode: La France des années 1980
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

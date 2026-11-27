@@ -1,0 +1,110 @@
+schema_version: 2
+numero: "7-231"
+slug: la-vierge-de-staline
+titre: La Vierge de Staline
+resume: >-
+  Le 11 novembre 1942, une femme portant un enfant apparaît au-dessus de la Volga
+  à Stalingrad. Visible des deux camps, photographiée et filmée, elle demeure
+  silencieuse et immobile sans intervenir. L’apparition confronte soldats,
+  croyants, scientifiques et pouvoir soviétique à une présence durable.
+date_divergence: '1942-11-11'
+precision_date: jour
+lieux_divergence:
+  - nom: Stalingrad, Union soviétique
+    latitude: 48.7
+    longitude: 44.5
+source_idee:
+  type: inspiration
+  oeuvre: Légende d’une apparition mariale à Stalingrad
+  element: >-
+    Prendre au pied de la lettre un récit d’apparition sans le présenter comme
+    un fait historique établi, en rendant le phénomène permanent, publiquement
+    observable et matériellement enregistrable.
+premisse_complete: |-
+  Le 11 novembre 1942, à Stalingrad, en Union soviétique, alors que la 62e armée
+  du général Vassili Tchouïkov défend les ruines de la ville contre les forces
+  allemandes, une femme portant un enfant apparaît dans le ciel au-dessus de
+  la Volga. Les témoins reconnaissent dans cette figure la Vierge Marie et
+  l’Enfant Jésus. Visible depuis les positions des deux camps et enregistrée
+  sur leurs photographies et leurs films, l’apparition demeure ensuite au
+  même endroit, de jour comme de nuit, sans jamais parler ni intervenir
+  dans les combats.
+notes_conception: |-
+  - **Prendre la légende au pied de la lettre.** Le récit d’une apparition
+    à Stalingrad fournit le matériau initial, sans être présenté comme un
+    fait historique établi. La divergence consiste à rendre le phénomène
+    durable, publiquement observable et matériellement enregistrable.
+    Son existence devient certaine ; son identité et sa signification
+    restent discutables.
+
+  - **Maintenir le silence et la permanence.** Aucun message, aucune guérison,
+    aucun projectile arrêté, aucune sanction des profanateurs. La figure
+    ne réagit ni aux prières ni aux atrocités. Cette règle doit tenir jusque
+    dans les moments où une intervention résoudrait commodément l’intrigue.
+
+  - **Laisser la bataille se poursuivre.** La présence céleste ne supprime
+    ni les ordres, ni la faim, ni la peur. Explorer les effets militaires
+    concrets des premières observations : interruptions locales des tirs,
+    mouvements de curiosité, désertions, ferveur nouvelle ou terreur.
+    Une fraternisation générale ne doit pas découler automatiquement
+    d’une vision commune.
+
+  - **Placer le régime soviétique devant un fait impossible à administrer.**
+    Les rapports militaires, les enquêtes des services de sécurité et les
+    examens des films précèdent toute reconnaissance publique. Staline peut
+    tenter de faire de l’apparition un emblème patriotique ; il doit cependant
+    composer avec une source d’autorité qu’il ne peut ni convoquer,
+    ni faire taire, ni déplacer.
+
+  - **Faire éclater les interprétations religieuses.** Orthodoxes, catholiques
+    et protestants ne tirent pas nécessairement les mêmes conclusions du
+    phénomène. Les croyants soviétiques peuvent y voir la protection d’un
+    peuple persécuté, les combattants allemands un appel au repentir ou une
+    promesse de salut personnel. Préserver aussi les regards des musulmans,
+    des juifs et des incroyants : tous voient la figure, sans être obligés
+    d’accepter son identification chrétienne.
+
+  - **Refuser que la victoire tranche le sens du miracle.** Une victoire
+    soviétique permettrait au pouvoir de revendiquer une protection divine,
+    mais laisserait entière la question des morts survenus sous l’apparition.
+    Les survivants peuvent vénérer cette présence, lui reprocher son inaction
+    ou perdre la foi précisément parce qu’ils l’ont vue.
+
+  - **Prolonger le phénomène après la guerre.** La reconstruction doit
+    intégrer une présence indéplaçable : périmètre militaire, observatoires,
+    pèlerinages, accès des étrangers, commerce des images. Stalingrad devient
+    simultanément lieu de victoire, sanctuaire et objet scientifique.
+    Suivre les conflits entre ces usages jusque dans la déstalinisation
+    et le changement de nom de la ville.
+
+  - **Garder une échelle humaine.** Ancrer le récit dans quelques témoins dont
+    les interprétations évoluent : un commissaire politique qui a photographié
+    la figure, une habitante qui continue de chercher son enfant dans les
+    ruines, un prisonnier allemand persuadé qu’elle l’a suivi jusque dans
+    la captivité. Le moteur du scénario est ce que les hommes font au nom
+    d’une présence qui ne leur a rien demandé.
+entites:
+  personnages:
+    - joseph-staline
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: fantastique
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - politique
+    - militaire
+    - scientifique
+    - sociale
+    - culturelle
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

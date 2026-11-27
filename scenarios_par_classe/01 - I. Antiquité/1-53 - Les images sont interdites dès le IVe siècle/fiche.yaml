@@ -1,0 +1,74 @@
+schema_version: 2
+numero: "1-53"
+slug: les-images-sont-interdites-des-le-ive-siecle
+titre: Les images sont interdites dès le IVe siècle
+resume: 'En 381, un canon de Constantinople interdit la figuration sacrée. Jusqu’en 1648, le culte des signes, des voix et des registres transforme la France sans abolir les privilèges : clercs et donateurs contrôlent la mémoire, tandis que les princes monopolisent le prestige du portrait.'
+date_divergence: 0381
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Au concile de Constantinople de 381, une coalition épiscopale obtient, avec le soutien de Théodose, l’interdiction des figures du Christ, des anges, des saints et des scènes bibliques destinées au culte. Le retrait progressif des décors et la réception négociée du canon en Occident déplacent les commandes vers l’ornement, les livres, les verrières et les voix. Les reliques subsistent ; la peinture profane reste permise. Dans la France qui se forme autour d’une maison alternative de Senlis, les fondations de lectures rémunérées font de la mémoire un revenu et de ses gardiens des arbitres. L’imprimerie et la Réforme contestent ces monopoles sans produire une égalité devant l’écrit. Au 24 octobre 1648, la coexistence confessionnelle demeure limitée, les portraits princiers prospèrent et les archives donnent aux sujets des preuves sans leur garantir justice.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - religieuse
+  - culturelle
+  - sociale
+  - economique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+notes_conception: Le chapitre I situe le canon fictif au 9 juillet 381, expressément qualifié de date conventionnelle de la branche. La fiche conserve la précision annuelle du cadre historique vérifié. Sainte-Irène est géolocalisée comme site traditionnel du concile, non comme restitution du bâtiment actuel en 381. Les scènes, contrats et règlements postérieurs sont uchroniques ; la réception occidentale du canon reste l’hypothèse politique la plus fragile.
+lieux_divergence:
+- nom: Site de l’église Sainte-Irène, Constantinople (Istanbul actuelle)
+  latitude: 41.00972
+  longitude: 28.98126
+editorial:
+  question_centrale: Qui possède la mémoire et la parole sacrées lorsque les saints n’ont plus de visage ?
+  singularite: 'Une chronique de 381 à 1648 suit les salaires des lecteurs, les fondations funéraires, les ateliers et les archives : l’absence d’images déplace les inégalités vers le temps de parole, la preuve et l’accès au texte.'
+  conflit_structurant: La lutte contre l’idolâtrie renforce les institutions qui administrent les signes ; fidèles, artisans et communautés disputent aux clercs, aux donateurs et aux princes le droit de rendre un nom ou une parole présents.
+  motifs:
+  - idee-devenue-institution
+  - ordre-et-liberte-liberte-et-ordre
+entites:
+  personnages:
+  - theodose-ier
+  - nectaire-de-constantinople
+  - gregoire-ier
+  - serenus-de-marseille
+  - charlemagne
+  - charles-de-senlis
+  personnages_libres:
+  - Stephanos
+  - Aunacharius
+  - Radegundis, veuve de marchand à Tours
+  - Adalbert
+  - Ermenric, élève près d’Orléans en 812
+  - Robert de Senlis
+  - Hugues de Malay
+  - Perronnelle
+  - Colin de Bar
+  - Ysabeau de Crécy
+  - Guillemette Le Pelletier
+  - Antoine Veyrat
+  - Benoîte
+  - Marguerite Chasset
+  - Étienne Lhoste
+  - Nicolas Bellange
+  - Claude Le Hongre
+  organisations:
+    - concile-de-constantinople
+    - eglise-de-rome
+    - maison-de-senlis
+    - communautes-reformees-francaises

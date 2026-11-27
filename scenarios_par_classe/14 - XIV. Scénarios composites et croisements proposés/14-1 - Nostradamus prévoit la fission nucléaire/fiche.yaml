@@ -1,0 +1,32 @@
+schema_version: 2
+numero: "14-1"
+slug: nostradamus-prevoit-la-fission-nucleaire
+titre: Nostradamus prévoit la fission nucléaire
+resume: Nostradamus aperçoit la fission mais rédige ses calculs sous forme de quatrains incompréhensibles. Joliot-Curie est le premier à les décoder, ce qui permet à la France de construire sa bombe en 1940.
+date_divergence: '1540'
+entites:
+  personnages:
+  - nostradamus
+  - frederic-joliot-curie
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: '**Nostradamus prévoit la fission nucléaire**, mais rédige ses calculs sous forme de quatrains incompréhensibles ; Joliot-Curie est le premier à les décoder.'
+notes_conception: |-
+  Scénarios de base à composer :
+  - 1501 — Nostradamus possède de véritables pouvoirs prophétiques : des aperçus réels, partiels et dangereux du futur.
+  - 702 — Joliot-Curie construit la bombe française en 1940 : la course française à l’arme atomique avant la défaite.
+
+  Les quatrains ne doivent pas livrer une physique complète ni faire de Joliot-Curie un simple lecteur de prophéties : ils lui fournissent des anomalies à confronter à son propre travail expérimental, avec tous les risques d’erreur et d’autoréalisation de 1501.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIV
+  periode: Scénarios composites et croisements proposés
+relations:
+  variantes: []
+  scenarios_apparentes: []

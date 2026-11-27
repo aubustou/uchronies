@@ -1,0 +1,53 @@
+schema_version: 2
+numero: "3-109"
+slug: les-frontieres-de-la-grandeur
+titre: Les frontières de la grandeur
+resume: >-
+  Avec le tempérament d’Hadrien, Louis XVI renonce aux entreprises extérieures
+  trop coûteuses, parcourt ses provinces et concentre les ressources sur la
+  défense, les infrastructures et la cohésion du royaume.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, au château de Versailles, Louis XVI succède à Louis XV avec le
+  tempérament cultivé, méthodique, voyageur et attaché à la consolidation
+  territoriale d’Hadrien, qui avait renoncé à certaines conquêtes de Trajan pour
+  privilégier la défense des frontières, l’administration des provinces et
+  l’unité de l’Empire romain. Face à une France endettée, engagée dans des
+  rivalités coloniales et traversée de profondes disparités administratives, il
+  renonce aux entreprises trop coûteuses, inspecte ses provinces et concentre les
+  ressources sur les infrastructures, la défense, la justice et la cohésion.
+notes_conception: |-
+  Hadrien ne doit pas devenir pacifiste : il est capable de réprimer durement une
+  révolte et maintient une puissance navale défensive. Pendant la guerre
+  d’indépendance américaine, le roi peut privilégier les soutiens financiers et
+  diplomatiques sans intervention militaire directe.
+
+  Voyages, routes, ports, fortifications et inspections rapprochent Versailles
+  des provinces tout en renforçant son contrôle. Dans les colonies, consolider
+  l’existant ne signifie ni émanciper ni autonomiser. L’économie obtenue sur les
+  guerres extérieures ne résout pas automatiquement les contradictions fiscales.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - infrastructurelle
+    - politique
+    - militaire
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

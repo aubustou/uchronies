@@ -1,0 +1,71 @@
+schema_version: 2
+numero: "3-118"
+slug: le-credit-de-sa-majeste
+titre: Le crédit de Sa Majesté
+resume: >-
+  En 1774, Louis XVI monte sur le trône avec le tempérament public de Donald
+  Trump : il personnalise les négociations, revendique le crédit des succès et
+  exige la fidélité de ses ministres. La monarchie découvre que la confiance des
+  prêteurs ne se confond pas avec la victoire personnelle du roi.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+- nom: Château de Versailles, France
+  latitude: 48.8049
+  longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, à la mort de Louis XV, Louis XVI monte sur le trône d'une
+  France endettée dont la Couronne dépend des emprunts et doit composer avec les
+  privilèges fiscaux du clergé et de la noblesse. Dès son avènement, il reçoit le
+  tempérament prêté à Donald Trump dans sa vie publique. Il voit volontiers une
+  négociation comme une épreuve de force personnelle, recherche le crédit public
+  des succès et traite l'autonomie de ses ministres comme un risque de
+  déloyauté. Pour obtenir de l'argent ou des concessions, il négocie séparément
+  avec les grands du royaume, rend publiques certaines de leurs faveurs et
+  récompense ceux qui lui doivent ouvertement leur position.
+notes_conception: |-
+  - Procéder à une greffe de tempérament au 10 mai 1774. Louis XVI conserve sa famille, son éducation, ses connaissances et les institutions de la monarchie. Il n'acquiert aucun souvenir de Donald Trump, aucun vocabulaire contemporain et aucune connaissance de la Révolution ou des techniques modernes de communication.
+  - Le modèle porte sur la figure publique documentée : personnalisation de la négociation, revendication des succès, goût de l'épreuve de force et importance accordée à la fidélité de l'entourage. Ne pas transformer cette greffe narrative en diagnostic psychologique sur Donald Trump ni en imitation de ses tics de langage.
+  - À Versailles, le roi sait où appuyer. Il menace de faire imprimer le nom et la pension d'un duc qui refuse de contribuer à un emprunt, puis offre à ce même duc d'en annoncer la souscription en tête de liste. Le duc peut sauver la face et le roi obtenir de l'argent. Ceux qui ont vu la manœuvre commencent à se concerter avant d'aller le voir.
+  - Ne pas confondre efficacité tactique et réforme fiscale. La négociation séparée peut arracher une faveur ou une souscription, mais elle apprend aussi aux privilégiés à coordonner leurs refus, à exiger des garanties et à traiter chaque concession comme un précédent dangereux.
+  - En 1781, Louis XVI veut reprendre le crédit à son compte. Il s'enthousiasme pour la publication du Compte rendu au roi de Necker et s'en attribue l'initiative. Puis il découvre que les prêteurs lui demandent si Necker restera en poste. Il exige alors que le ministre défende publiquement une nouvelle émission d'emprunt dont le roi a fixé lui-même les conditions. Si Necker refuse, le renvoyer devient une manière de montrer qui commande, au moment précis où ce renvoi peut renchérir l'emprunt.
+  - Faire du crédit un rapport triangulaire. Le roi veut que les prêteurs lui fassent confiance personnellement ; les prêteurs cherchent des comptes et la continuité d'une politique ; le ministre ne peut garantir cette continuité sans acquérir une autorité propre que le souverain risque d'interpréter comme une rivalité.
+  - Ce Louis XVI peut céder beaucoup si l'accord lui permet de proclamer une victoire. Il pourrait même accorder à une assemblée un droit de regard sur les comptes en s'en présentant comme le fondateur. L'épreuve, d'ici à 1815, vient le jour où cette assemblée se sert de ce droit pour lui refuser un emprunt et publie ses raisons sous sa propre signature.
+  - Arrêter l'état final en 1815 au plus tard, conformément au miroir. Déterminer si la personnalisation du crédit retarde l'effondrement, accélère la coalition des oppositions ou conduit le roi à accepter une monarchie représentative dont il revendique encore la paternité.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - economique
+  - politique
+  - institutionnelle
+  - culturelle
+  tonalites:
+  - satirique
+  - ambigue
+entites:
+  personnages:
+  - louis-xv
+  - louis-xvi
+  - jacques-necker
+  - donald-trump
+  lieux:
+  - chateau-de-versailles
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  La crise financière devient une lutte pour la propriété symbolique du crédit :
+  Louis XVI peut accepter des comptes publics ou une assemblée tant qu'ils
+  attestent sa victoire, puis les combattre dès qu'ils acquièrent une signature
+  et une confiance indépendantes de la sienne.

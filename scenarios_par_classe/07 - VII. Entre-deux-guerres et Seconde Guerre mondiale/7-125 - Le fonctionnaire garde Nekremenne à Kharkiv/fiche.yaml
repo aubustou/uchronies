@@ -1,0 +1,83 @@
+schema_version: 2
+numero: "7-125"
+slug: le-fonctionnaire-garde-nekremenne-a-kharkiv
+titre: Le fonctionnaire garde Nekremenne à Kharkiv
+resume: Le 7 mars 1923, un arbitrage maintient Nekremenne et Hromova Balka dans le ressort d’Izium. Un
+  siècle de services tournés vers Kharkiv façonne leur appartenance et les place hors du périmètre revendiqué
+  par Moscou au titre de Donetsk en 2022, sans les soustraire à la guerre.
+date_divergence: '1923-03-07'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: À Kharkiv, le 7 mars 1923, le fonctionnaire fictif Hryhorii Ostapenko obtient la validation
+  d’une réserve maintenant Nekremenne et Hromova Balka dans l’ensemble d’Izium, avec rattachement local
+  à Barvinkove. La continuité des registres oriente progressivement écoles, soins, formations et solidarités
+  vers Kharkiv, puis inscrit les deux localités dans son oblast en 1932. Les familles traversent collectivisation,
+  Holodomor, guerre, migrations et indépendance sans échapper aux violences nationales. Après la réforme
+  de 2020, elles relèvent dans cette branche de la communauté de Barvinkove et du raïon d’Izium. En 2022,
+  leur classement les exclut de la revendication russe portant sur l’oblast de Donetsk, mais non des bombardements
+  ni des déplacements. Au 7 mars 2023, Tetiana Bondarenko préserve les droits des habitants dispersés
+  tandis qu’une aide associative française limitée révèle les inégalités d’accès aux services, notamment
+  pour le hameau.
+notes_conception: Le 7 mars 1923 est la date attestée des textes de réforme ; l’annexe, son rédacteur
+  et son circuit de validation sont fictifs. Le point cartographique représente Kharkiv, sans identifier
+  un bâtiment administratif. Le tracé parcellaire, les biographies locales, les chiffres et le contrôle
+  des deux localités en 2022-2023 relèvent de la branche narrative. Ne pas confondre rattachement régional,
+  identité linguistique, contrôle militaire et revendication d’annexion. La jaquette est une évocation
+  symbolique du bureau et du village, non une vue documentaire depuis Kharkiv.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - institutionnelle
+  - sociale
+  - politique
+  tonalites:
+  - ambigue
+  - tragique
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - la-station-de-tracteurs
+lieux_divergence:
+- nom: Kharkiv, Ukraine — validation du redécoupage
+  latitude: 49.9925
+  longitude: 36.2311
+editorial:
+  question_centrale: Comment une décision de classement finit-elle par fabriquer une appartenance sans
+    garantir protection ni égalité d’accès aux services ?
+  singularite: 'Un siècle d’histoire suivi depuis deux localités immobiles : les registres, les écoles,
+    les soins et les migrations changent leur orientation, tandis que les violences nationales demeurent.'
+  conflit_structurant: La continuité administrative préserve des droits et des interlocuteurs, mais concentre
+    les ressources au centre, éloigne les services et nourrit une légende de salut que les archives contredisent.
+  motifs:
+  - centre-contre-peripherie
+  - gardiens-de-continuite
+  - homme-providentiel
+entites:
+  personnages:
+  - hryhorii-ostapenko
+  - pavlo-koval
+  - hanna-dovhal
+  - mykola-koval
+  - semen-rudenko
+  - ulyana-bezuhla
+  - lidiia-bezuhla
+  - viktor-marchenko
+  - oleksii-taran
+  - andrii-marchenko
+  - iryna-marchenko
+  - tetiana-bondarenko
+  - danylo-marchenko
+  personnages_libres:
+  - Kateryna Rudenko
+  - Mariia Koval
+  - Petro Bezuhlyi
+  - Valentyna

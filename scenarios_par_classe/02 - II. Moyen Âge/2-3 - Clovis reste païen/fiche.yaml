@@ -1,0 +1,70 @@
+schema_version: 2
+numero: "2-3"
+slug: clovis-reste-paien
+titre: Clovis reste païen
+resume: >-
+  À Reims, Clovis refuse le baptême nicéen ; la Gaule franque demeure divisée
+  entre cités chrétiennes et pouvoir royal païen, jusqu'à faire émerger une
+  religion civique syncrétique durable.
+date_divergence: '496'
+precision_date: annee
+lieux_divergence:
+  - nom: Reims, France
+    commune: Reims
+    pays: France
+    latitude: 49.2628
+    longitude: 4.0347
+entites:
+  personnages:
+  - clovis-ier
+  - clotilde
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Reims, Clovis refuse de recevoir le baptême nicéen attendu par Rémi et
+  Clotilde. Le royaume franc conserve alors un pouvoir royal païen face à des
+  cités gallo-romaines chrétiennes, reliées aux Burgondes, aux Wisigoths et à
+  Constantinople. De cette coexistence contrainte naît, sur des siècles, une
+  religion civique mêlant les ancêtres francs, Wotan, le Christ, les saints
+  militaires et la mémoire mérovingienne.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+  - politique
+  - religieuse
+  - institutionnelle
+  - sociale
+  - culturelle
+  tonalites:
+  - ambigue
+  - tragique
+editorial:
+  question_centrale: >-
+    Que devient la France lorsque le refus d'un baptême royal interdit
+    l'alliance fondatrice entre la monarchie franque et l'Église nicéenne ?
+  singularite: >-
+    La divergence suit une absence de geste à Reims jusqu'aux institutions,
+    aux mémoires et aux conflits de reconnaissance de la France contemporaine.
+  conflit_structurant: >-
+    Un État né d'un roi païen doit administrer des cités chrétiennes sans
+    pouvoir ni les absorber ni renoncer à leur écriture et à leurs ressources.
+  motifs:
+    - idee-devenue-institution
+    - confederation-instable
+    - retour-du-fondateur
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Une France où l'alternative au baptême de Clovis n'est pas une restauration
+  païenne homogène, mais une longue négociation civique entre rites, villes,
+  lignages et institutions.

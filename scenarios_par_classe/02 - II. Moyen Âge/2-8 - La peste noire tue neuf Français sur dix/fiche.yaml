@@ -1,0 +1,101 @@
+schema_version: 2
+numero: "2-8"
+slug: la-peste-noire-tue-neuf-francais-sur-dix
+titre: La peste noire tue neuf Français sur dix
+resume: Le 15 février 1348, une lignée de peste exceptionnellement meurtrière apparaît à Narbonne. La
+  disparition de neuf habitants sur dix désagrège le royaume et fait naître des communes qui subordonnent
+  le pouvoir au service rendu.
+date_divergence: '1348-02-15'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: 'À Narbonne, le 15 février 1348, apparaît une lignée du bacille dont la virulence et
+  la diffusion exceptionnelles emportent environ neuf habitants sur dix dans l’espace français entre 1348
+  et 1350. Les villes perdent leurs fonctions, les chaînes administratives se rompent et la mort anticipée
+  de Philippe VI laisse à ses successeurs un titre sans moyens de gouvernement.
+
+  Dans le Beauvaisis, les survivants regroupent les attelages, entretiennent un moulin et fondent des
+  communautés jurées. Ils détruisent les titres de commandement seigneurial tout en conservant les preuves
+  utiles aux limites et aux contrats. Communes rurales, cités autonomes et principautés de garnison se
+  partagent l’ancien royaume ; les tentatives françaises et anglaises de restauration échouent à obtenir
+  les ressources nécessaires.
+
+  Les descendants des fondateurs accaparent pourtant les terres protégées et limitent l’admission des
+  nouveaux venus. Les capitaines cherchent à transmettre leurs charges, les villes imposent leurs péages
+  et les ligues commerciales doivent financer des escortes. Le pacte des passages, formé en 1438 dans
+  une partie des pays de Seine et de Loire, reconstitue une autorité commune limitée.
+
+  Au 1er novembre 1448, la France demeure un nom sans État unifié. Le prétendant fictif Philippe de Valois
+  n’est qu’un arbitre temporaire du pacte. La naissance noble ne suffit plus à commander dans les communautés
+  libres, mais le crédit, l’ancienneté et la protection y produisent de nouvelles dépendances.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - institutionnelle
+  - sociale
+  - economique
+  - politique
+  tonalites:
+  - tragique
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+notes_conception: Le jour du 15 février 1348 est explicitement fixé par le chapitre I comme convention
+  narrative fictive, non comme date historique attestée d’une mutation. La surmortalité de 90 % et sa
+  concentration durable dans l’espace français sont une hypothèse spéculative assumée. Le repère cartographique
+  situe Narbonne ; l’entrepôt fictif ne peut être géolocalisé. Les fiches des souverains réels conservent
+  leurs dates historiques, distinctes des morts alternatives du récit. Louis et Philippe de Valois sont
+  des descendants inventés, non des incarnations de souverains historiques homonymes.
+lieux_divergence:
+- nom: Narbonne — repère urbain du port évoqué dans le récit
+  latitude: 43.1836
+  longitude: 3.0042
+editorial:
+  question_centrale: Peut-on reconstruire une autorité commune sans rendre héréditaire le droit de commander
+    ?
+  singularite: Un siècle de reconstruction après une mortalité de 90 %, suivi par les droits sur les moulins,
+    les terres, les routes et la mémoire des survivants.
+  conflit_structurant: Le service présent et le consentement des communautés affrontent les prétentions
+    héréditaires, puis les privilèges des familles fondatrices et des protecteurs.
+  motifs:
+  - idee-devenue-institution
+  - confederation-instable
+  - ordre-et-liberte-liberte-et-ordre
+  - la-biologie-fait-l-histoire
+entites:
+  personnages:
+  - philippe-vi-de-valois
+  - jean-ii-le-bon
+  - charles-v-le-sage
+  - edouard-iii
+  - colin-hurel
+  - frere-huet
+  - aelis-du-beauvaisis
+  - guillaume-de-vatan
+  - huguenin-de-vatan
+  - pons-fabre
+  - jehan-hurel
+  - robin-le-fevre
+  - mahaut-du-beauvaisis
+  - gilet-des-hayes
+  - louis-de-valois-des-serments
+  - philippe-de-valois-des-passages
+  personnages_libres:
+  - Raimon Fabre
+  - Colart
+  organisations:
+    - serment-de-la-grange
+    - conseil-des-portes-de-rouen
+    - pacte-des-passages
+    - couronne-de-france
+    - couronne-dangleterre

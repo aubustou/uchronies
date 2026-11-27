@@ -1,0 +1,114 @@
+schema_version: 2
+numero: "8-10"
+slug: la-france-gagne-militairement-la-guerre-dindochine
+titre: La France gagne militairement la guerre d’Indochine
+resume: Le 1er mai 1954, Eisenhower autorise Vautour et sauve Diên Biên Phủ. La victoire maintient un
+  Viêt Nam sans partition sous Bảo Đại, mais prolonge une tutelle que la guérilla et son coût obligent
+  la France à abandonner entre 1963 et 1965.
+date_divergence: '1954-05-01'
+precision_date: jour
+lieux_divergence:
+- nom: Maison-Blanche, Washington, États-Unis
+  latitude: 38.8978
+  longitude: -77.0367
+- nom: Champ de bataille de Diên Biên Phủ, Viêt Nam
+  latitude: 21.3869
+  longitude: 103.0156
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le 1er mai 1954, à Washington, Eisenhower autorise une intervention aérienne conventionnelle
+  sans participation britannique. Les frappes commencées le 3 mai, les parachutages et le dégagement terrestre
+  permettent à la garnison de Diên Biên Phủ de survivre. L’usure du siège et une retraite tardive privent
+  le Việt Minh de l’essentiel de sa force de manœuvre disponible au Tonkin. Le cessez-le-feu du 18 août
+  maintient l’État de Bảo Đại sur un Viêt Nam sans partition, avec des bases françaises et une souveraineté
+  militaire encore restreinte.
+
+
+  Les restitutions de terres, les élections contrôlées et les violences de la pacification alimentent
+  une guérilla soutenue depuis la Chine. L’aide américaine donne à Washington prise sur son allié, tandis
+  que la guerre algérienne épuise les ressources françaises. Une IVe République révisée en 1958 organise
+  la sortie : le traité fictif du 22 mars 1962 transfère le commandement au Viêt Nam en 1963 et prévoit
+  la remise des grandes bases avant la fin de 1965.
+
+
+  Au 31 décembre 1968, Bảo Đại demeure chef d’un État unifié, constitutionnel mais autoritaire, engagé
+  dans une réforme foncière inégale et dépendant de l’aide américaine. La guérilla subsiste sans retrouver
+  sa puissance régulière de 1954. La France conserve une coopération consentie et des intérêts économiques,
+  mais a perdu sa tutelle. Les parcours du militaire Marcel Kervadec, de l’instituteur Phạm Văn Lộc et
+  de la commerçante Trần Thị Hảo rendent visibles les vies sauvées, les dépendances prolongées et le coût
+  social du retrait.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - militaire
+  - politique
+  - sociale
+  - economique
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+notes_conception: Le 1er mai 1954 est la date explicitement choisie au chapitre I pour une décision fictive,
+  non la date d’une autorisation historique de Vautour. La Maison-Blanche représente le pouvoir présidentiel
+  à Washington ; le récit ne précise pas la salle de décision. Diên Biên Phủ représente le théâtre immédiatement
+  affecté. La désorganisation massive des divisions du Việt Minh demeure une hypothèse militaire forte,
+  explicitement reconnue par le récit. Les accords, réformes et calendriers postérieurs appartiennent
+  à cette branche ; les dates biographiques des personnes réelles relèvent du référentiel historique.
+editorial:
+  question_centrale: Que vaut une victoire militaire lorsqu’elle prolonge une tutelle sans lui donner
+    de légitimité ?
+  singularite: Le sauvetage de Diên Biên Phủ débouche sur un Viêt Nam sans partition et un retrait français
+    négocié sans défaite, suivi à travers la terre, l’école, les bases et leurs travailleurs.
+  conflit_structurant: La France veut préserver les fruits de sa victoire, mais chaque année de présence
+    accroît la dépendance envers Washington et les revendications de souveraineté de ses alliés vietnamiens.
+  motifs:
+  - victoire-empoisonnee
+  - la-reussite-comme-catastrophe
+entites:
+  personnages:
+  - dwight-eisenhower
+  - arthur-radford
+  - john-foster-dulles
+  - joseph-laniel
+  - vo-nguyen-giap
+  - zhou-enlai
+  - georges-bidault
+  - pham-van-dong
+  - nguyen-phuc-buu-loc
+  - ngo-dinh-diem
+  - nguyen-van-hinh
+  - le-duan
+  - christian-de-castries
+  - norodom-sihanouk
+  - marcel-kervadec
+  - pham-van-loc
+  - tran-thi-hao
+  - bao-dai
+  - ho-chi-minh
+  - pierre-mendes-france
+  - rene-coty
+  - charles-de-gaulle
+  personnages_libres: []
+  organisations:
+    - viet-minh
+    - etat-du-viet-nam
+    - corps-expeditionnaire-francais-en-extreme-orient
+    - armee-nationale-vietnamienne
+    - congres-des-etats-unis
+    - union-francaise
+    - cao-ai
+    - hoa-hao
+    - binh-xuyen
+    - pathet-lao

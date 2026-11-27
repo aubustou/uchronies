@@ -1,0 +1,50 @@
+schema_version: 2
+numero: "3-99"
+slug: le-penaliste-humaniste
+titre: Le pénaliste humaniste
+resume: >-
+  Inspiré par Pierre-Léopold de Toscane, Louis XVI fait de l’abolition de la
+  torture, de la proportion des peines et des garanties de l’accusé la première
+  réforme de son règne.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, Louis XVI devient roi de France avec le tempérament méthodique,
+  réformateur et soucieux des garanties judiciaires de Pierre-Léopold de
+  Habsbourg-Lorraine, grand-duc de Toscane et futur Léopold II, qui abolira la
+  torture et la peine de mort en Toscane. Face aux abus de la justice pénale
+  française, ce Louis XVI fait de la réforme des tribunaux, de la proportionnalité
+  des peines et de la protection des accusés l’une des priorités de son règne.
+notes_conception: |-
+  Le modèle traduit les idées de Beccaria en droit positif. La particularité
+  familiale doit compter : Pierre-Léopold est le frère de Marie-Antoinette, ce qui
+  transforme les échanges entre Versailles, Florence et Vienne.
+
+  Une réforme pénale précoce modifie la culture politique, la police et la
+  répression si une révolution survient malgré tout. Elle ne résout cependant ni
+  la dette, ni les privilèges fiscaux, ni la question de la souveraineté.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - institutionnelle
+    - sociale
+    - politique
+  tonalites:
+    - optimiste
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - guillotin-ne-guillotine-personne

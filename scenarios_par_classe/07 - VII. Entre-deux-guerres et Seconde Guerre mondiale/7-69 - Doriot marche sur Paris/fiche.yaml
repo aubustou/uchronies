@@ -1,0 +1,336 @@
+schema_version: 2
+numero: "7-69"
+slug: doriot-marche-sur-paris
+titre: Doriot marche sur Paris
+resume: >-
+  Le massacre de Clichy, le 16 mars 1937, déclenche une panique politique que
+  Jacques Doriot transforme en marche nationale contre la guerre civile. Son
+  bluff obtient la chute de Léon Blum et l’accès au pouvoir, mais le chef du PPF
+  doit alors devenir le dictateur que ses adversaires lui prêtaient déjà.
+date_divergence: '1937-03-16'
+precision_date: jour
+lieux_divergence:
+  - nom: Clichy, Hauts-de-Seine, France
+    commune: Clichy
+    pays: France
+    latitude: 48.9043
+    longitude: 2.3063
+  - nom: Saint-Denis, Seine-Saint-Denis, France
+    commune: Saint-Denis
+    pays: France
+    latitude: 48.9362
+    longitude: 2.3574
+entites:
+  personnages:
+    - jacques-doriot
+    - francois-de-la-rocque
+    - albert-lebrun
+    - leon-blum
+  personnages_libres:
+    - Simon Sabiani
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  **Mars 1937.** La fusillade de Clichy tourne au massacre.
+
+  L'affrontement entre militants de gauche, policiers et hommes du Parti social français fait beaucoup plus de morts que dans notre histoire. Pendant plusieurs jours, Paris et sa banlieue sont parcourus de rumeurs d'insurrection, de représailles et d'armement clandestin. Des usines sont occupées, des permanences politiques attaquées, plusieurs policiers tués. La droite parle désormais ouvertement de guerre civile.
+
+  Jacques Doriot comprend avant tout le monde que l'essentiel n'est pas de savoir si une révolution communiste est réellement en préparation, mais de convaincre le pays qu'elle peut commencer demain.
+
+  Depuis Saint-Denis, son ancien bastion communiste devenu vitrine du Parti populaire français, il annonce une **« Marche nationale contre la guerre civile »**.
+
+  Officiellement, il ne s'agit ni d'un coup d'État ni d'une attaque contre la République. Doriot exige seulement la démission du gouvernement Blum, la dissolution des organisations révolutionnaires et la constitution d'un gouvernement de salut national.
+
+  Des trains et des autocars amènent les militants du PPF de province. Marseille envoie les hommes de Simon Sabiani. Les services d'ordre des droites parisiennes se mobilisent. D'anciens communistes marchent avec d'anciens ligueurs. Plusieurs industriels financent discrètement le transport.
+
+  La colonne principale part de Saint-Denis et descend vers Paris.
+
+  Doriot reste en arrière.
+
+  Comme Mussolini quinze ans auparavant, il comprend que la réussite de la marche dépend moins de la capacité de ses hommes à vaincre la police que de la peur qu'ils inspirent à ceux qui donnent les ordres à la police.
+
+  Le véritable arbitre devient François de La Rocque.
+
+  Le chef du PSF refuse officiellement de participer à une aventure fasciste. Mais il refuse également de mobiliser ses centaines de milliers de sympathisants pour défendre le gouvernement du Front populaire. Il déclare que chacun agira « selon sa conscience ».
+
+  Des milliers de militants du PSF rejoignent alors spontanément les cortèges.
+
+  À mesure que les colonnes approchent de Paris, les estimations deviennent incontrôlables : cinquante mille hommes, cent mille, deux cent mille. Personne ne sait combien ils sont réellement.
+
+  Le gouvernement envisage l'état de siège.
+
+  Les chefs militaires sont consultés.
+
+  Les radicaux refusent d'assumer la responsabilité d'un bain de sang.
+
+  Le patronat réclame le retour à l'ordre.
+
+  Albert Lebrun commence ses consultations.
+
+  Dans la soirée, un intermédiaire se présente devant Doriot.
+
+  Le président de la République accepte de le recevoir.
+
+  Doriot monte dans une voiture pour l'Élysée.
+
+  Il n'avait peut-être jamais réellement prévu d'aller plus loin.
+
+  Mais personne, au sommet de l'État, n'a voulu prendre le risque de vérifier s'il bluffait.
+
+  La **Marche sur Paris** vient de réussir.
+
+  Et Jacques Doriot découvre qu'il est désormais obligé de devenir le dictateur que ses adversaires l'accusaient déjà d'être.
+notes_conception: |-
+  ## L’objectif
+
+  L'objectif du scénario n'est pas de fabriquer artificiellement un fascisme français victorieux, mais d'exploiter une faiblesse réelle de la IIIe République : **un régime parlementaire capable de survivre aux émeutes, mais susceptible de céder politiquement devant la menace d'une confrontation qu'il juge incontrôlable.**
+
+  Le modèle n'est donc pas un putsch militaire.
+
+  Le modèle est la **Marche sur Rome**.
+
+  En octobre 1922, les fascistes italiens ne conquièrent pas Rome par la force. Leur succès vient de l'effondrement de la volonté politique de leurs adversaires et de la décision de Victor-Emmanuel III de confier le gouvernement à Mussolini plutôt que de risquer une guerre civile.
+
+  Doriot doit gagner de la même manière.
+
+  Ses militants seraient incapables de vaincre durablement l'armée française. Toute version où quelques dizaines de milliers d'hommes du PPF prennent d'assaut l'Élysée, le Palais-Bourbon ou les ministères rendrait le scénario beaucoup moins crédible.
+
+  La marche doit donc rester en grande partie **une menace**.
+
+  Personne ne sait exactement jusqu'où Doriot est prêt à aller.
+
+  Doriot lui-même ne le sait peut-être pas.
+
+  ## Pourquoi 1937
+
+  1934 serait une date beaucoup plus évidente pour un coup de force d'extrême droite, mais Doriot n'est alors pas encore Doriot.
+
+  Le PPF n'existe qu'à partir de 1936.
+
+  La période 1936-1937 offre au contraire une combinaison particulièrement favorable : crise politique provoquée par le Front populaire, peur du communisme, multiplication des violences militantes, structuration rapide du PPF et transformation personnelle de Doriot en chef charismatique.
+
+  Surtout, Doriot possède encore **Saint-Denis**.
+
+  C'est un élément essentiel de l'imaginaire du scénario.
+
+  La Marche sur Paris ne doit pas partir des beaux quartiers.
+
+  Elle doit sortir de la banlieue rouge.
+
+  Le grand symbole politique de Doriot est précisément d'avoir été un dirigeant communiste capable de conserver autour de lui une partie d'un électorat ouvrier après sa rupture avec le PCF.
+
+  La colonne descendant de Saint-Denis vers la porte de la Chapelle fournit donc l'image centrale du scénario : **des ouvriers anciennement communistes marchant sur Paris derrière un ancien dirigeant communiste devenu fasciste afin de sauver le pays du communisme.**
+
+  Cette contradiction doit rester visible en permanence.
+
+  ## Clichy comme détonateur
+
+  La fusillade de Clichy du 16 mars 1937 constitue un excellent point de divergence parce qu'elle nécessite très peu de modifications.
+
+  Il suffit d'augmenter légèrement l'intensité de l'affrontement.
+
+  Quelques morts supplémentaires peuvent produire une mécanique d'escalade :
+
+  manifestations de protestation ;
+
+  grèves ;
+
+  attaques de permanences ;
+
+  rumeurs d'armement communiste ;
+
+  représailles ;
+
+  panique de la droite ;
+
+  pression sur le gouvernement.
+
+  La réalité de la menace révolutionnaire importe finalement assez peu.
+
+  Ce qui compte est sa perception.
+
+  Le scénario doit éviter de transformer artificiellement le PCF en organisation préparant sérieusement une insurrection. La peur d'un coup de force communiste est beaucoup plus intéressante si elle repose sur un mélange de faits réels, de rumeurs et de propagande.
+
+  ## Le problème La Rocque
+
+  La Rocque est la principale difficulté historique.
+
+  Son mouvement dispose d'une base beaucoup plus large que celle de Doriot. Il représente une droite autoritaire, nationaliste et anticommuniste, mais reste hostile au coup d'État fasciste classique.
+
+  Doriot ne peut donc pas simplement l'absorber.
+
+  La meilleure solution est de maintenir La Rocque dans une position ambiguë.
+
+  Il condamne la marche.
+
+  Mais il refuse de défendre Blum.
+
+  Cette neutralité suffit.
+
+  Une partie de ses militants rejoint spontanément les cortèges tandis que d'autres restent chez eux. La Rocque perd alors le contrôle d'une partie de son mouvement sans avoir officiellement donné son soutien à Doriot.
+
+  Ce choix permet également de produire une lutte ultérieure entre les deux hommes.
+
+  Doriot devient le chef de la droite française parce qu'il a osé agir au moment où La Rocque hésitait.
+
+  ## Ne pas faire de Doriot un Mussolini miniature
+
+  Doriot possède évidemment de nombreux traits permettant la comparaison avec Mussolini : origine socialiste ou communiste, talent oratoire, évolution vers le fascisme, culte du chef, nationalisme populaire.
+
+  Mais il ne doit pas devenir une simple copie française.
+
+  Son identité politique reste profondément marquée par son passé communiste.
+
+  Il connaît les méthodes d'organisation du PCF.
+
+  Il sait parler aux ouvriers.
+
+  Il comprend la discipline militante.
+
+  Il connaît personnellement une partie de ceux qu'il désigne désormais comme ses ennemis.
+
+  Son fascisme peut donc prendre une coloration beaucoup plus sociale et plébéienne que celui des vieilles ligues.
+
+  Le régime issu de la Marche sur Paris pourrait ainsi chercher à construire un parti de masse mêlant :
+
+  anciens communistes ;
+
+  anciens combattants ;
+
+  nationalistes ;
+
+  syndicalistes anticommunistes ;
+
+  classes moyennes ruinées ;
+
+  industriels cherchant un rempart contre le Front populaire.
+
+  La tension entre ces groupes fournirait une grande partie de la politique intérieure du régime.
+
+  ## Le bluff
+
+  Le meilleur élément dramatique du scénario est que Doriot ne doit pas nécessairement avoir préparé un coup d'État.
+
+  Il organise une démonstration de force.
+
+  Il exige la chute de Blum.
+
+  Il espère devenir incontournable dans une future coalition de droite.
+
+  Puis la République lui offre davantage qu'il n'avait demandé.
+
+  Cela permet d'éviter le Doriot machiavélique ayant planifié depuis des mois une prise du pouvoir parfaite.
+
+  Au contraire, il peut être momentanément dépassé par son propre succès.
+
+  Le scénario devient alors moins :
+
+  **« Comment Doriot prend le pouvoir ? »**
+
+  que :
+
+  **« Que fait Doriot une fois que le pouvoir lui tombe entre les mains ? »**
+
+  C'est là que commence réellement l'uchronie.
+
+  ## Le premier gouvernement
+
+  Lebrun ne devrait probablement pas nommer immédiatement Doriot président du Conseil avec les pleins pouvoirs.
+
+  Une solution plus crédible consiste à constituer d'abord un gouvernement de salut national comprenant militaires, modérés, radicaux dissidents et représentants de la droite.
+
+  Doriot obtient un ministère essentiel — Intérieur, Travail ou vice-présidence du Conseil.
+
+  Puis, en quelques mois, il transforme sa victoire de rue en domination politique.
+
+  Cela reproduit un mécanisme classique des régimes autoritaires : l'accès au pouvoir reste formellement légal, puis les règles sont progressivement vidées de leur substance.
+
+  Le Parlement continue d'exister quelque temps.
+
+  La presse n'est pas immédiatement supprimée.
+
+  Les élections ne disparaissent pas nécessairement dès le premier jour.
+
+  Le régime se durcit par étapes.
+
+  Cela est beaucoup plus crédible qu'une proclamation immédiate d'un « État fasciste français » depuis le balcon de l'Élysée.
+
+  ## La grande question : jusqu'où va Doriot ?
+
+  Le scénario doit conserver cette interrogation.
+
+  Doriot de 1937 n'est pas encore Doriot de 1942.
+
+  Sans occupation allemande, sans collaboration et sans guerre menée aux côtés du Reich, son évolution peut être différente.
+
+  Son régime pourrait devenir :
+
+  un fascisme français autonome ;
+
+  une dictature nationaliste proche de l'Italie ;
+
+  un régime autoritaire conservateur progressivement dominé par le PPF ;
+
+  ou un système hybride où Doriot doit continuellement négocier avec l'armée, le patronat, l'Église et les anciennes élites républicaines.
+
+  Il ne faut donc pas appliquer mécaniquement au Doriot victorieux de 1937 les positions du Doriot collaborationniste de notre histoire.
+
+  L'intérêt de l'uchronie consiste précisément à voir **ce que devient Doriot lorsqu'il obtient le pouvoir sans avoir besoin de l'Allemagne pour le lui donner**.
+
+  ## Image centrale
+
+  La représentation idéale du scénario est extrêmement simple :
+
+  **une immense colonne remontant l'avenue de la Porte-de-la-Chapelle depuis Saint-Denis vers Paris.**
+
+  Au premier plan, ouvriers, anciens combattants et militants du PPF.
+
+  Au loin, Paris.
+
+  Doriot n'est pas forcément visible.
+
+  C'est même préférable.
+
+  L'image doit laisser planer la question qui terrorise le gouvernement :
+
+  **« Où est Doriot ? »**
+
+  Parce que la Marche sur Paris ne repose finalement pas sur l'homme qui marche à sa tête.
+
+  Elle repose sur la possibilité qu'il puisse ordonner à tous les autres de continuer.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+editorial:
+  question_centrale: >-
+    Comment un régime parlementaire qui peut contenir une émeute cède-t-il
+    devant la peur d'une guerre civile qu'il ne veut pas risquer ?
+  singularite: >-
+    Un ancien dirigeant communiste devenu fasciste ne conquiert pas Paris par
+    les armes : il exploite la menace de sa colonne partie de la banlieue rouge
+    pour recevoir un pouvoir qu'il n'avait peut-être pas prévu de prendre.
+  conflit_structurant: >-
+    Doriot doit faire d'une démonstration de force un régime, tandis que
+    La Rocque, l'armée, le patronat et les élites républicaines tentent de
+    canaliser ou de reprendre une crise qu'ils ont laissé grandir.
+  motifs:
+    - homme-providentiel
+    - victoire-empoisonnee
+relations:
+  variantes: []
+  scenarios_apparentes: []

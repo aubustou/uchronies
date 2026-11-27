@@ -1,0 +1,38 @@
+schema_version: 2
+numero: "1-111"
+slug: jesus-reste-au-pays-des-geraseniens
+titre: Jésus reste au pays des Géraséniens
+resume: >-
+  Dans cette version, une famille qui vivait du troupeau lui demande de rester jusqu’à ce
+  qu’elle sache de quoi elle vivra. Jésus renvoie la barque à Capharnaüm et passe les mois
+  suivants parmi les habitants, avec l’homme qu’il a guéri.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, sur la rive orientale du lac de Galilée, Jésus guérit un possédé dans le pays des Géraséniens. Dans l’Évangile selon Marc, après la perte d’un troupeau de porcs, les habitants le prient de repartir et il reprend la barque. Dans cette version, une famille qui vivait du troupeau lui demande de rester jusqu’à ce qu’elle sache de quoi elle vivra. Jésus renvoie la barque à Capharnaüm et passe les mois suivants parmi les habitants, avec l’homme qu’il a guéri.
+notes_conception: |-
+  Pour la première fois, on peut raconter un miracle depuis le village qui en paie le prix. L’homme guéri voudrait parler de ce que Jésus a fait pour lui. Il connaît depuis l’enfance les porchers qui viennent de perdre leur travail. C’est à la même table que les deux récits vont se former.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

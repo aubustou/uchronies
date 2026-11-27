@@ -1,0 +1,63 @@
+schema_version: 2
+numero: "4-71"
+slug: la-caisse-des-depots-possede-le-monde
+titre: La Caisse des dépôts possède le monde
+resume: >-
+  En avril 1816, la nouvelle Caisse des dépôts reçoit la mission de constituer un
+  fonds souverain national inaliénable qui investit pendant tout le XIXe siècle
+  dans les infrastructures, l’industrie et les entreprises étrangères.
+date_divergence: "1816-04"
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En avril 1816, lors de la création de la Caisse des dépôts et consignations
+  dans la France de la Restauration, le gouvernement de Louis XVIII lui confie
+  non seulement la gestion sécurisée de certains fonds privés, comme dans
+  l’histoire réelle, mais également la constitution d’un fonds souverain national
+  alimenté par des recettes publiques affectées et par les dividendes
+  d’entreprises appartenant à l’État. L’établissement reçoit pour mission
+  d’investir à long terme dans les chemins de fer, les banques, les mines, les
+  industries et les entreprises étrangères, avec interdiction de distribuer son
+  capital. Au cours du XIXe siècle, la France constitue ainsi un patrimoine
+  financier public considérable.
+notes_conception: |-
+  La création historique de la Caisse répond à une crise de confiance financière
+  après la chute de Napoléon. La divergence transforme les gouvernements
+  successifs en gestionnaires d’une fortune nationale qui peut posséder une part
+  importante de l’industrie européenne sans conquérir les territoires
+  correspondants.
+
+  La difficulté est d’abord politique : comment faire survivre le capital aux
+  révolutions de 1830 et 1848, au changement d’Empire, aux guerres et aux
+  pressions sociales qui rendent sa dépense immédiate tentante ? La protection
+  juridique ne suffit pas ; la Caisse doit acquérir des soutiens institutionnels
+  et une légitimité propres.
+
+  Examiner aussi ce que signifie la propriété publique d’entreprises étrangères.
+  Les dividendes enrichissent l’État français, mais ses votes d’actionnaire, ses
+  arbitrages industriels et ses éventuels désinvestissements deviennent des actes
+  de politique extérieure.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - economique
+    - institutionnelle
+    - politique
+    - infrastructurelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire de la continuité patrimoniale de la Caisse le contrepoint financier de
+  l’instabilité politique française du XIXe siècle.

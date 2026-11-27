@@ -1,0 +1,25 @@
+schema_version: 2
+numero: "7-41"
+slug: saint-pierre-et-miquelon-provoque-une-crise-franco-americaine
+titre: Saint-Pierre-et-Miquelon provoque une crise franco-américaine
+resume: La prise de Saint-Pierre-et-Miquelon par les forces de la France libre déclenche une réaction beaucoup plus dure de Roosevelt. Les garde-côtes américains encerclent l’archipel et exigent le retrait des gaullistes.
+date_divergence: 1941-12
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'La prise de Saint-Pierre-et-Miquelon par les forces de la France libre déclenche une réaction beaucoup plus dure de Roosevelt. Les garde-côtes américains encerclent l’archipel et exigent le retrait des gaullistes.
+
+
+  Les habitants organisent leur propre défense, tandis que les stations météorologiques locales deviennent cruciales pour la bataille de l’Atlantique. Un minuscule territoire de pêcheurs menace de rompre les relations entre Washington, Londres et de Gaulle.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []

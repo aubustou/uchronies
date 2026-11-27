@@ -1,0 +1,142 @@
+schema_version: 2
+numero: "1-89"
+slug: rome-est-partout
+titre: Rome est partout
+resume: >-
+  En 212, Caracalla impose le droit civil romain exclusif et retire aux juridictions locales leur compétence propre. Le coût des procès renforce les intermédiaires provinciaux ; en 274, Aurélien doit confirmer leurs juges et leurs actes pour réunifier l’Empire.
+date_divergence: '0212'
+precision_date: annee
+lieux_divergence:
+- nom: Rome, Empire romain
+  latitude: 41.8919
+  longitude: 12.5113
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Rome, en 212, Caracalla accompagne la citoyenneté accordée à presque tous
+
+  les habitants libres d’une obligation nouvelle : les rapports civils relèvent
+
+  exclusivement du droit romain, et les juridictions locales perdent leur
+
+  compétence propre. Les gouverneurs doivent reprendre les affaires sans
+
+  disposer des juges ni des moyens nécessaires ; les cités continuent de
+
+  financer les locaux, les copies et les déplacements.
+
+
+  Jusqu’en 274, trois générations de familles d’Oxyrhynque et d’Augustodunum,
+
+  ainsi qu’un marchand de Palmyre, éprouvent le prix de la preuve, du voyage
+
+  et de l’attente. Les garanties communes facilitent certains échanges mais
+
+  favorisent les propriétaires capables de payer des praticiens. Les usages
+
+  locaux survivent comme clauses contractuelles et solutions homologuées.
+
+
+  Pendant les sécessions gauloise et palmyrénienne, les pouvoirs régionaux
+
+  conservent le droit romain et promettent des juges proches. Aurélien facilite
+
+  les ralliements en garantissant les actes civils ordinaires malgré les
+
+  changements de prince. En 274, son instruction fictive de concorde confirme
+
+  les juges résidents et permet l’approbation de solutions provinciales :
+
+  l’unité juridique subsiste grâce aux intermédiaires que la réforme voulait
+
+  subordonner, sans abolir les inégalités d’accès à la justice.
+notes_conception: >-
+  Le chapitre I situe l’édit alternatif au 15 octobre 212, mais le préambule
+
+  précise que ce jour relève de la mise en scène. La fiche conserve donc
+
+  l’année seule : ni le mois ni le jour de l’édit historique ne sont assurés.
+
+  Rome est le lieu représentatif de la décision ; aucun palais précis n’est
+
+  identifié. Le point cartographique est celui de la ville, arrondi d’après
+
+  GeoNames, et non celui d’une salle de promulgation attestée.
+
+
+  Le récit s’arrête au 31 décembre 274. Les procès, leurs chiffres, les
+
+  instructions de réforme et de concorde et les familles provinciales sont
+
+  fictifs. Les guerres, les crises de succession et les épidémies ne découlent
+
+  pas toutes de l’édit. L’échelle régionale désigne ici l’espace impérial
+
+  méditerranéen ; aucune trajectoire ultérieure de la France n’est déduite.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - institutionnelle
+  - politique
+  - sociale
+  - economique
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Une loi commune rapproche-t-elle les citoyens lorsque son application éloigne leurs juges et renchérit la preuve de leurs droits ?
+  singularite: >-
+    De 212 à 274, des contrats, des successions et des archives suivis sur trois générations relient l’attente d’une veuve d’Égypte aux conditions civiles de la réunification impériale.
+  conflit_structurant: >-
+    Le centre veut retirer aux provinces leur autonomie juridique, mais doit leur confier les hommes et le financement de sa justice ; les garanties communes protègent les patrimoines tout en renforçant ceux qui peuvent payer leur mise en œuvre.
+  motifs:
+  - centre-contre-peripherie
+  - etat-et-impossible
+  - idee-devenue-institution
+entites:
+  personnages:
+  - caracalla
+  - macrin
+  - elagabal
+  - severe-alexandre
+  - ulpien
+  - postumus
+  - odenath
+  - zenobie
+  - vaballath
+  - tetricus-ier
+  - aurelien
+  - apion-oxyrhynque
+  - herais-oxyrhynque
+  - dionysios-oxyrhynque
+  - herakleides-oxyrhynque
+  - apion-le-jeune-oxyrhynque
+  - isidora-oxyrhynque
+  - diodoros-ephese
+  - cintugnatus-augustodunum
+  - secundus-augustodunum
+  - victor-augustodunum
+  - malchos-palmyre
+  personnages_libres:
+  - Démétrios, mari d’Héraïs
+  - Sarapion
+  - Thaïs
+  organisations:
+  - administration-imperiale-romaine
+  - cites-provinciales-de-lempire-romain
+  - armee-romaine
+  - empire-des-gaules
+  - pouvoir-palmyrenien
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - tous-romains-sauf-vous
+  - le-prix-de-la-citoyennete
