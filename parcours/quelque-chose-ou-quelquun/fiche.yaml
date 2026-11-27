@@ -3,10 +3,11 @@ type: cycle
 titre: Quelque chose ou quelqu’un
 question: Qu’est-ce qui contraint certains destins sans jamais se laisser observer comme une volonté ?
 resume: >-
-  François Villon ne peut quitter durablement la France, Isaac Laquedem ne peut
-  s’établir nulle part et Jacques Vallée découvre que leurs échecs partagent une
-  structure. Ni l’origine de ces phénomènes ni l’objectif du système de contrôle
-  supposé ne reçoivent de réponse canonique.
+  Une méthode née à Acharnes apprend à Jésus comment une parole peut infléchir
+  des convergences ordinaires. Isaac Laquedem ne peut ensuite s’établir nulle
+  part, François Villon ne peut quitter durablement la France et Jacques Vallée
+  découvre que leurs contraintes partagent une structure. Ni la nature ni
+  l’objectif du système de contrôle supposé ne reçoivent de réponse canonique.
 niveau_editorial: atelier
 membres:
   - scenario: ceux-que-les-dieux-veulent-perdre
@@ -17,6 +18,11 @@ membres:
     role: Origine de la contrainte d’errance de Laquedem.
     numero: '1'
     relation: principal
+  - scenario: dis-seulement-une-parole
+    role: Jésus apprend à infléchir les convergences et donne involontairement à la contrainte de Laquedem une durée indéfinie.
+    numero: '1.1'
+    relation: parallele
+    rattache_a: jusqua-mon-retour
   - scenario: le-tsar-qui-ne-mourait-pas
     role: Une occurrence historiquement impossible de l’Errant.
     numero: '2'

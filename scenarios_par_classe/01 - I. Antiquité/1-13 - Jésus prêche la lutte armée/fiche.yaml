@@ -34,4 +34,5 @@ editorial:
   motifs: []
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - les-douze-epees

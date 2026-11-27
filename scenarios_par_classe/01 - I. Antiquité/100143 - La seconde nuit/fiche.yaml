@@ -1,0 +1,62 @@
+schema_version: 2
+numero: '100143'
+slug: la-seconde-nuit
+titre: La seconde nuit
+resume: >-
+  Vers l’an 30, Pilate gracie les deux larrons au milieu de la nuit mais maintient
+  Jésus sur la croix pendant tout le sabbat. Tandis qu’il agonise encore, un
+  condamné sauvé revient lui raconter son retour chez lui et Pierre cherche une
+  grâce qui arrivera trop tard.
+date_divergence: '0030'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers l’an 30, à Jérusalem, Jésus de Nazareth est crucifié avec deux autres
+  condamnés le vendredi qui précède le sabbat. Dans les récits évangéliques,
+  Jésus meurt le jour même. Dans cette version, il est toujours vivant au
+  coucher du soleil. Au cœur de la première nuit, Pilate accorde aux deux
+  larrons une remise de peine. Les soldats les détachent et laissent leurs
+  proches les emporter. L’ordre de grâce porte deux noms. Pour Jésus, condamné
+  sous le titre de « roi des Juifs », Pilate maintient l’exécution et fait
+  relever la garde. Jésus agonise ainsi deux jours et deux nuits sur la croix. À
+  l’aube du premier jour de la semaine, les femmes venues au Golgotha le trouvent
+  encore vivant. Il meurt peu après leur arrivée.
+notes_conception: |-
+  Je donnerais à la grâce une origine modeste. Les familles des deux hommes ont passé le vendredi à faire porter une requête. Elles ont demandé ce qu’elles pouvaient espérer obtenir, la vie des leurs. Quand la mère de l’un des larrons vient reprendre son fils en pleine nuit, elle passe devant Marie. Depuis le matin, ces deux femmes se tenaient compagnie. C’est Marie qui l’aide à soulever son garçon pour l’emporter.
+
+  Les deux larrons ont désormais une vie à mener. Celui à qui Jésus, dans le récit de Luc, a promis le paradis pour *aujourd’hui* se réveille au matin du sabbat dans son propre lit. Il apprend que Jésus vit encore. J’aimerais qu’il soit le premier, à la tombée du soir, à demander qu’on le ramène au Golgotha. Il sait ce que représente une deuxième nuit là-haut. Il demande aux gardes la permission de rester assez près pour que Jésus puisse l’entendre.
+
+  **Du côté des disciples, le sabbat entier reste un temps où quelque chose est encore possible.** On peut chercher un homme qui connaisse Pilate, rédiger une troisième requête, ou simplement venir. Pierre passe la journée à obtenir une audience. Quand il revient enfin avec la promesse que sa demande sera examinée au matin, il trouve au pied de la croix un homme dont il ignore le nom, qui parle à Jésus depuis des heures. Pierre lui demande ce qu’il peut bien lui raconter. « Comment je suis rentré chez moi. Il voulait savoir. »
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - sociale
+  - politique
+  tonalites:
+  - tragique
+  - ambigue
+entites:
+  personnages:
+  - jesus
+  - ponce-pilate
+  - marie-mere-de-jesus
+  - pierre
+  lieux:
+  - jerusalem
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Étendre la Passion à tout le sabbat pour maintenir l’action encore possible :
+  une grâce partielle sauve les deux anonymes, renvoie l’un d’eux vers Jésus et
+  transforme l’attente des disciples en course concrète contre une mort lente.
