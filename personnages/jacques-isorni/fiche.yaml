@@ -1,0 +1,10 @@
+schema_version: 1
+slug: jacques-isorni
+nom: Jacques Isorni
+fictif: false
+nom_de_tri: Isorni, Jacques
+qualite: Avocat de Philippe Pétain lors de son procès en 1945
+naissance: '1911-07-03'
+mort: '1995-05-08'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_Isorni

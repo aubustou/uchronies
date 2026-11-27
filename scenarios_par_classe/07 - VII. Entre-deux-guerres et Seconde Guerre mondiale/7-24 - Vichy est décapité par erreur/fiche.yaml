@@ -48,7 +48,8 @@ classement:
   - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - montoire-sans-poignee-de-main
 notes_conception: La date du 17 septembre 1943 et la mission aérienne sont explicitement fictives dans
   le chapitre I. Leur précision appartient au récit, non à une opération attestée. La plausibilité opérationnelle
   du détachement de Lancaster reste à approfondir. Les dates des fiches de personnes réelles restent celles
