@@ -58,7 +58,8 @@ entites:
   - capharnaum
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - barabbas-est-crucifie-a-la-place-de-jesus
 apport_original: >-
   Remplacer la Passion par une absence durable : l’exil laisse Jésus vivant mais
   incapable de rejoindre Jérusalem, donne à Pierre une première autorité

@@ -33,4 +33,5 @@ classement:
   periode: Antiquité
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - la-paque-de-l-exile

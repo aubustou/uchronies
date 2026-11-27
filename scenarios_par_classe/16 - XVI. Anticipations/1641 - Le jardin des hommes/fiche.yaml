@@ -10,7 +10,7 @@ date_divergence: '3100'
 precision_date: annee
 source_idee:
   type: inspiration
-  oeuvre: Scénario 1602 — La Compagnie universelle des infrastructures développe l’ascenseur spatial à Kourou
+  oeuvre: La Compagnie universelle des infrastructures développe l’ascenseur spatial à Kourou
   element: Épilogue du cycle « Du Panama à l’orbite »
 premisse_complete: >-
   En 3100, mines, raffineries et grands complexes industriels ont presque tous
@@ -22,8 +22,9 @@ premisse_complete: >-
   ordinaire, alors que sa douceur dépend d’équipements fournis par des sociétés
   spatiales qui discutent ce qu’elles doivent encore au berceau. Et la médecine
   n’a pas aboli la mort. Le jour où l’humanité annonce avoir atteint le type II,
-  un homme coupe le message pour écouter sa femme mourante dans une maison
-  entourée d’arbres : on a rendu son enfance au paysage, pas son enfance à lui.
+  un homme coupe le message pour écouter sa femme mourir dans une maison
+  entourée d’arbres : on a su rendre sa jeunesse au paysage, pas garder celle
+  qu’il aime.
 publication:
   format: premisse
   statut: a_developper
