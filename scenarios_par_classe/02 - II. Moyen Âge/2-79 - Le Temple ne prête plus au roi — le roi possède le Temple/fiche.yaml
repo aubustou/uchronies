@@ -1,0 +1,61 @@
+schema_version: 2
+numero: "2-79"
+slug: le-temple-ne-prete-plus-au-roi-le-roi-possede-le-temple
+titre: "Le Temple ne prête plus au roi : le roi possède le Temple"
+resume: >-
+  En octobre 1307, Philippe le Bel renonce à supprimer l’ordre du Temple et en
+  fait une banque internationale autonome dont la Couronne reçoit une part
+  durable des bénéfices.
+date_divergence: "1307-10"
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En octobre 1307, Philippe IV le Bel, roi de France, renonce à faire arrêter et
+  supprimer l’ordre du Temple, qui possède alors un réseau international de
+  biens, de dépôts et de services financiers. Au lieu de démanteler
+  l’organisation, le roi conclut avec son grand maître Jacques de Molay un accord
+  transformant ses activités financières en une banque internationale protégée
+  par la Couronne, dotée d’une autonomie juridique permanente et reversant à
+  celle-ci une part de ses bénéfices. La monarchie française devient ainsi
+  l’actionnaire privilégié d’un réseau bancaire européen appelé à se développer
+  pendant les siècles suivants.
+notes_conception: |-
+  Le point d’appui est une véritable bifurcation : les Templiers sont
+  historiquement arrêtés en France le 13 octobre 1307 et leur ordre supprimé en
+  1312. Le royaume ne dispose pas immédiatement d’une quantité illimitée
+  d’argent, mais d’une participation dans un système de crédit européen dont les
+  revenus peuvent croître avec l’économie.
+
+  L’indépendance de la banque est la condition fondamentale de sa survie. Si
+  chaque souverain peut vider ses caisses ou effacer ses créances, le réseau
+  perd sa crédibilité et disparaît. Il faut donc suivre le conflit permanent
+  entre le besoin d’argent du roi et l’autonomie juridique qui fait la valeur de
+  son actif.
+
+  Paris peut acquérir une fonction financière comparable à celles qu’occuperont
+  plus tard Londres, Amsterdam ou Francfort. La question centrale devient alors :
+  que devient l’Europe lorsque ses souverains empruntent à une institution dont
+  le roi de France est le principal bénéficiaire ?
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - economique
+    - institutionnelle
+    - politique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire de la Couronne non la débitrice ni la liquidatrice du Temple, mais
+  l’actionnaire contraint de préserver l’autonomie de son réseau financier.

@@ -1,0 +1,38 @@
+schema_version: 2
+numero: "13-14"
+slug: la-france-sans-mesures-sanitaires-contre-le-covid-19
+titre: La France sans mesures sanitaires contre le Covid-19
+resume: Durant la pandémie de Covid-19, la France n'applique aucune mesure sanitaire.
+date_divergence: '2020'
+entites:
+  personnages:
+  - emmanuel-macron
+  - olivier-veran
+  - edouard-philippe
+  - marine-le-pen
+precision_date: annee
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Refuser toute mesure sanitaire peut-il préserver une société ouverte, ou ne fait-il que déplacer la protection vers des forteresses privées et inégales ?
+  singularite: 'L’absence de confinement ne produit pas le retour à la normale : elle invente une République de protections privées, de travail fragmenté et d’absences publiques.'
+  conflit_structurant: Le gouvernement défend la continuité des libertés, tandis que l’hôpital et les citoyens doivent supporter une mortalité et des inégalités devenues politiques.
+  motifs:
+    - idee-devenue-institution
+    - centre-contre-peripherie

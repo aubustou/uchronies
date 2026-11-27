@@ -1,0 +1,168 @@
+schema_version: 2
+numero: "3-94"
+slug: le-premier-valois
+titre: Le premier Valois
+resume: >-
+  À son avènement, Louis XVI fait de la parole donnée, à la manière de
+  Philippe VI, une obligation qui prime son coût. Après Yorktown, il prolonge
+  la guerre par fidélité à l’Espagne. La dette donne aux députés la maîtrise des
+  crédits et une crise coloniale pousse le roi à abdiquer en faveur de son fils.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI accède au trône avec le tempérament
+  chevaleresque et autoritaire prêté à Philippe VI de Valois. Il garde son
+  éducation et sa famille, mais conçoit désormais la parole du roi comme un
+  engagement qu’il doit tenir même si son prix augmente. La victoire de
+  Yorktown assure l’indépendance américaine. En refusant les préliminaires
+  de 1783 par fidélité à Madrid, Louis prolonge pourtant la guerre jusqu’en
+  mars 1784. Le service de la dette l’oblige à céder aux députés le vote
+  annuel des recettes et des crédits. Quand la crise de Saint-Domingue le
+  conduit à vouloir financer des renforts sur des fonds affectés à un autre
+  usage, la résistance des bureaux de Brest puis celle des députés le poussent
+  à abdiquer en avril 1792. En 1815, Louis XVII gouverne sous une charte
+  bicamérale et commerce avec Haïti sans reconnaître formellement son
+  indépendance. À Brest, Corentin Jacob, marin blessé pendant la campagne, et sa sœur
+  Marguerite éprouvent les effets de la dette et du contrôle des comptes dans
+  la solde, les pensions et le financement de l’école communale.
+lieux_divergence:
+  - nom: Château de Versailles
+    latitude: 48.8047
+    longitude: 2.1203
+    commune: Versailles
+    pays: France
+notes_conception: |-
+  Une réputation posthume de vaincu ne constitue pas un diagnostic psychologique.
+  Transposer les conceptions du prestige et de la guerre de Philippe VI sans
+  reproduire mécaniquement Crécy ni les catastrophes du XIVe siècle.
+
+  Une implication maximale dans la guerre d’indépendance américaine et le refus
+  de certains compromis peuvent produire victoire coûteuse ou défaite. Dans les
+  deux cas, le lien entre honneur royal, dette et légitimité devient le centre de
+  la crise.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - militaire
+    - politique
+    - economique
+  tonalites:
+    - ambigue
+    - tragique
+editorial:
+  question_centrale: >-
+    Qui doit décider du prix d’une promesse royale lorsque ceux qui la financent
+    exigent de voter les crédits ?
+  singularite: >-
+    Le récit suit la même victoire depuis le commandement de Yorktown jusqu’au
+    bureau des classes de Brest, où la blessure et la pension de Corentin Jacob
+    donnent une mesure concrète du prix des engagements du roi.
+  conflit_structurant: >-
+    Louis XVI tient sa légitimité de la parole qu’il engage au nom de la
+    Couronne. Les députés et les commis tiennent la leur du droit de savoir
+    à quoi servent les fonds et de refuser un paiement hors des crédits votés.
+  motifs:
+    - victoire-empoisonnee
+    - ordre-et-liberte-liberte-et-ordre
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages:
+    - louis-xvi
+    - philippe-vi-de-valois
+    - louis-xv
+    - marie-antoinette-d-autriche
+    - corentin-jacob
+    - marguerite-jacob
+    - yves-le-guen-brest
+    - jean-frederic-phelypeaux-de-maurepas
+    - rene-nicolas-de-maupeou
+    - anne-robert-jacques-turgot
+    - charles-gravier-de-vergennes
+    - pierre-augustin-caron-de-beaumarchais
+    - jacques-necker
+    - benjamin-franklin
+    - george-washington
+    - jean-baptiste-donatien-de-rochambeau
+    - francois-joseph-paul-de-grasse
+    - charles-eugene-gabriel-de-castries
+    - charles-alexandre-de-calonne
+    - etienne-charles-de-lomenie-de-brienne
+    - julien-raimond
+    - charles-x
+    - leopold-ii-du-saint-empire
+    - gilbert-du-motier-de-la-fayette
+    - louis-xvii
+    - philippe-egalite
+    - louis-xviii
+    - henri-gregoire
+    - toussaint-louverture
+    - charles-cornwallis
+    - john-jay
+    - john-adams
+  organisations:
+    - france
+    - couronne-de-france
+    - royaume-de-grande-bretagne
+    - monarchie-des-habsbourg
+    - marine-royale
+    - conseil-du-roi
+    - parlement-de-paris
+    - congres-continental
+    - etats-unis
+    - espagne
+    - assemblee-des-notables
+    - etats-generaux
+    - caisse-d-escompte
+    - garde-nationale
+    - chambre-des-deputes-du-royaume-397
+    - chambre-des-pairs-du-royaume-397
+    - haiti
+    - royaume-de-prusse
+    - saint-empire-romain-germanique
+    - parlement-britannique
+    - hortalez-et-compagnie
+  lieux:
+    - versailles
+    - brest
+    - canada
+    - londres
+    - paris
+    - reims
+    - saratoga
+    - new-york
+    - antilles
+    - madrid
+    - gibraltar
+    - baie-de-chesapeake
+    - yorktown
+    - virginie
+    - iles-des-saintes
+    - mississippi-fleuve
+    - golfe-du-mexique
+    - bordeaux
+    - florides-espagnoles
+    - minorque
+    - tobago
+    - saint-domingue
+    - cap-francais
+    - vienne
+    - alsace
+    - rhin
+    - pays-bas-autrichiens
+    - manche-mer
+    - martinique
+    - guadeloupe

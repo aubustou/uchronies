@@ -1,0 +1,81 @@
+schema_version: 2
+numero: "1-72"
+slug: meroe-devient-l-egale-de-rome
+titre: Méroé devient l’égale de Rome
+resume: >-
+  À Samos, en 21 av. J.-C., Auguste reconnaît la souveraineté de Méroé et ses garanties en Haute-Égypte. Le traité permet à la couronne kushite de survivre jusqu’en 452, recentrée vers Napata et les passages du Nord, au prix d’une dépendance accrue envers ses créanciers.
+date_divergence: '-0021'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Samos, en 21 av. J.-C., Auguste accepte une reconnaissance réciproque des deux souverainetés et des garanties kushites en Haute-Égypte. Amanirenas et ses successeurs transforment ces clauses en maisons du passage, dépôts, procédures contradictoires et contrats militaires. Les crises romaines donnent à la couronne un levier limité sur la frontière, sans lui livrer l’Égypte ni son grain. Les revenus des échanges renforcent aussi les créanciers et les grandes maisons, tandis que cultivateurs, porteurs et captifs supportent les coûts du système. Au IVe siècle, la cour déplace ses archives et ses moyens vers Napata, abandonne une partie du Sud sous la pression d’Aksum et survit aux difficultés du royaume ancien. En 452, elle obtient encore un examen commun de demandes d’arrestation romaines, mais sa souveraineté dépend des services qu’elle peut fournir et des intérêts privés qui les financent.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - economique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Fonder une centralité africaine méditerranéenne sur une reconnaissance diplomatique plutôt que sur une conquête de l’Égypte.
+notes_conception: >-
+  Le 15 décembre 21 av. J.-C. du chapitre I est une date romanesque explicitement signalée par le récit. La fiche conserve seulement le millésime -0021 ; le règlement historique est généralement situé vers 21-20 av. J.-C. Samos est localisée par la cité antique, aujourd’hui Pythagoreio, sans prétendre identifier le bâtiment de l’audience. Les dates de vie incertaines des souverains kushites ne sont pas renseignées. Les personnages fictifs sont des créations narratives sans modèle individuel identifié.
+lieux_divergence:
+- nom: Samos antique (Pythagoreio), Grèce
+  latitude: 37.695
+  longitude: 26.935
+editorial:
+  question_centrale: >-
+    Comment une monarchie moins puissante que Rome peut-elle faire durer sa souveraineté sans devenir captive des services qui la rendent indispensable ?
+  singularite: >-
+    Le traité survit par les dépôts, les reçus et les garanties du passage ; la couronne conserve son nom en déplaçant ses moyens vers Napata et en abandonnant une partie de son territoire ancien.
+  conflit_structurant: >-
+    L’égalité diplomatique exige des recettes et des relais qui renforcent les créanciers du Nord, tandis que les populations rurales et les captifs paient une paix qui ne les rend pas égaux.
+  motifs:
+  - idee-devenue-institution
+  - empire-des-flux
+  - centre-contre-peripherie
+entites:
+  personnages:
+  - amanirenas
+  - auguste
+  - amanishakheto
+  - natakamani
+  - amanitore
+  - tiberius-julius-alexander
+  - vespasien
+  - diocletien
+  - amanitara-meroe
+  - horion-des-passages
+  - amanise-meroe
+  - theodoros-des-passages
+  - demetrios-secretaire-de-samos
+  - felix-negociant-de-marseille
+  personnages_libres:
+  - Taésis
+  - Tathôtis
+  - Marcus Julius Crispus
+  - Apollonios, fils d’Hérakleidès
+  - Panehsy
+  - Arébek
+  - Pakhôm
+  - Senouthi
+  organisations:
+  - couronne-de-meroe
+  - empire-romain
+  - empire-romain-dorient
+  - royaume-daksum

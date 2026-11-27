@@ -1,0 +1,85 @@
+schema_version: 2
+numero: "6-12"
+slug: georges-guynemer-finit-la-guerre
+titre: Georges Guynemer finit la guerre
+resume: Le 11 septembre 1917, Guynemer rompt le combat au-dessus de Poelkapelle et revient vivant. Son
+  influence fait naître un chasseur français performant sans empêcher la défaite de 1940 ; le héros doit
+  ensuite apprendre à vieillir avec sa légende.
+date_divergence: '1917-09-11'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 11 septembre 1917, au-dessus de Poelkapelle, Georges Guynemer abandonne une poursuite après avoir été touché et rejoint les lignes françaises. Son retour permet à sa hiérarchie de lui imposer du repos, puis une affectation à l’instruction et aux essais. Il reprend les opérations en 1918 en apprenant à commander et à transmettre ; René Fonck conserve le premier palmarès français.
+
+  Une collaboration personnelle avec Marcel Bloch commence en décembre 1917. Après la guerre, Guynemer devient conseiller technique et défenseur de l’aviation commerciale. En 1933, il entre au premier conseil d’Air France, sous la présidence d’Ernest Roume, et favorise le rapprochement de Bugatti et de Louis de Monge autour d’études financées plusieurs années plus tôt que dans notre histoire.
+
+  Le projet militaire 110P se sépare du racer : moteur Hispano-Suiza unique derrière le pilote, transmission longuement éprouvée, armement et maintenance imposent des compromis. Bloch contribue à l’industrialisation dans le cadre des nationalisations. La priorité accordée au programme réduit les moyens des chasseurs concurrents. En mai 1940, le 110P est le principal type moderne de la chasse française, mais ses succès locaux ne compensent ni la rupture de Sedan ni les défaillances de coordination et de logistique.
+
+  Guynemer refuse Vichy et rejoint Londres à la fin d’octobre 1940, après un passage par l’Afrique du Nord, Tanger et Gibraltar. Sa contribution à la France libre est surtout symbolique. Les transformations allemandes d’un 110P capturé lui inspirent une ironie qui ne masque ni l’Occupation ni son impuissance face à la déportation de Bloch.
+
+  Après 1945, il accompagne les mutations de l’aviation sans en devenir le maître. Le 11 septembre 1975, au Bourget, il contemple deux 110P restaurés, français et allemand. Toujours vivant à quatre-vingts ans, il oblige les commémorations à composer avec les erreurs, la fatigue et la curiosité d’un homme que les images nationales voudraient garder jeune.
+notes_conception: Le récit conserve les grandes issues militaires et politiques du siècle. La survie durable
+  suppose un retrait du front puis une moindre exposition. La rencontre de décembre 1917, le rôle de Guynemer
+  chez Air France, le calendrier industriel avancé à 1933, les caractéristiques et effectifs du 110P ainsi
+  que la présentation du 11 septembre 1975 sont fictifs. Le passage à une série dominante dès 1940 demeure
+  le pari spéculatif principal. Les coordonnées désignent le village de Poelkapelle comme repère du combat
+  aérien, dont la position exacte est inconnue. Les dates des fiches de personnes réelles sont celles
+  de notre histoire, non celles de la branche.
+entites:
+  personnages:
+  - georges-guynemer
+  - rene-fonck
+  - marcel-dassault
+  - ettore-bugatti
+  - louis-de-monge
+  - charles-de-gaulle
+  - emile-vautrin
+  - henri-delrieu
+  personnages_libres: []
+  organisations:
+    - escadrille-des-cigognes
+    - air-france
+    - sncaso
+    - armee-de-lair
+    - france-libre
+    - luftwaffe
+    - musee-de-lair-et-de-lespace
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - militaire
+  - economique
+  - scientifique
+  - culturelle
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - satirique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Poelkapelle, Belgique — secteur du combat aérien
+  latitude: 50.918
+  longitude: 2.957
+editorial:
+  question_centrale: Que peut changer un héros national survivant lorsque le meilleur avion ne suffit
+    pas à gagner la guerre ?
+  singularite: Un Guynemer vieillissant et deux Bugatti exposés au musée donnent un visage aux limites
+    du prestige, de la performance technique et du récit national.
+  conflit_structurant: L’expérience d’un pilote exige des compromis et accepte des limites ; sa légende
+    promet une jeunesse immuable et une puissance salvatrice.
+  motifs:
+  - homme-providentiel
+  - idee-devenue-institution
+  - prototypes-reveles

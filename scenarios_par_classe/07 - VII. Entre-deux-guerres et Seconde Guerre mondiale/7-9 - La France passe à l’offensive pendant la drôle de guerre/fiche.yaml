@@ -1,0 +1,157 @@
+schema_version: 2
+numero: "7-9"
+slug: la-france-passe-a-loffensive-pendant-la-drole-de-guerre
+titre: La France passe à l’offensive pendant la drôle de guerre
+resume: En septembre 1939, la France lance une offensive générale en Sarre. Elle retire à Hitler le contrôle du calendrier stratégique et évite la catastrophe de 1940.
+date_divergence: 1939-09
+entites:
+  personnages:
+  - adolf-hitler
+  - edouard-daladier
+  - maurice-gamelin
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+publication:
+  format: scenario
+  statut: a_revoir
+  niveau_editorial: atelier
+  mise_en_avant: false
+revision:
+  categorie: developpement
+  problemes:
+  - >-
+    Les vingt et une sections, les paragraphes très courts et les inventaires
+    donnent au texte le rythme d’une note préparatoire. Les mêmes conséquences
+    reviennent dans les bilans humain et politique, le panorama de 1960 et la
+    conclusion, tandis que les décisions décisives restent peu développées.
+  - >-
+    Les bifurcations essentielles restent ouvertes : entrée des pays neutres,
+    intervention soviétique, sort de Hitler, capitulation et limite d’occupation.
+    Le texte propose plusieurs possibilités, puis décrit leurs conséquences
+    comme si une chronologie avait été arrêtée.
+  - >-
+    La victoire est envisagée en 1940 ou 1941, alors que l’armée de 1942 et le
+    Renault G1 participent à sa démonstration. Deux cycles partagent cet
+    épisode zéro : « Destins de la France victorieuse de 1942 » retient le
+    printemps 1942, « L’abyme regarde en toi » une victoire en 1941 dans le
+    1007127. Leur socle commun et leurs chronologies propres doivent être
+    explicités avant de fixer les matériels et les opérations.
+  - >-
+    Les obstacles sont énumérés puis rapidement surmontés : l’armée apprend,
+    les neutres ouvrent leurs frontières et les élites allemandes capitulent.
+    Les pertes, les délais industriels, les contre-offensives allemandes et les
+    résistances politiques pèsent peu sur le déroulement effectivement raconté.
+  - >-
+    Des formules comme « La France gagne presque tout » ou l’URSS « mollassonne »
+    remplacent l’analyse par un jugement. Les autres pays sont surtout décrits
+    par ce qu’ils perdent au profit de Paris ; leurs initiatives propres et les
+    contraintes de la prépondérance française restent insuffisantes.
+  - >-
+    Les développements jusqu’en 1960 empiètent sur les autres volets du cycle,
+    notamment L’Action, L’Empire et le nouveau volet Le Monde. Dans ce fil,
+    la nouvelle Internationale annoncée ne tient pas compte de L’Action, où
+    les dissidents fondent le Parti ouvrier français sans prétendre créer
+    une Internationale. Cette issue ne doit pas être imposée à l’autre cycle.
+  priorites:
+  - >-
+    Relire les deux cycles auxquels appartient le 709, leurs tronc-commun.md,
+    L’Action et la fiche 1007127 avant toute reprise. Le socle militaire commun
+    est l’offensive de septembre 1939 et sa poursuite. Pour « Destins de la
+    France victorieuse de 1942 », conserver la victoire du printemps 1942,
+    Lebrun président, les législatives de l’automne et la relève de Daladier
+    par Mandel. « L’abyme regarde en toi » retient une victoire en 1941 et
+    explore le refus de rendre les pouvoirs. Préserver cette variante sans
+    lui imposer les gouvernements ni le dénouement de l’autre fil.
+  - >-
+    Recentrer le récit sur septembre 1939–fin 1942 dans le fil des Destins :
+    décision d’attaquer, campagne de Sarre, persistance pendant l’hiver,
+    élargissement du front, lutte pour la Ruhr, rupture du Reich et sortie
+    de guerre. Expliquer quel
+    arbitrage permet à Daladier d’imposer l’offensive, qui s’y oppose et quel
+    prix humain et politique rend sa poursuite difficile après la chute de la
+    Pologne. Donner aux revers français et aux réactions allemandes des effets
+    durables sur le calendrier et les choix suivants. Signaler explicitement
+    l’hypothèse de victoire accélérée en 1941 retenue par le 1007127 et les
+    conditions qu’elle exige, sans réécrire cette prémisse en victoire de 1942.
+  - >-
+    Construire et dater séparément les décisions belges et néerlandaises.
+    Documenter les forces disponibles, la mobilisation, les transports, les
+    fortifications et les approvisionnements avant de fixer les opérations.
+    Montrer quelques apprentissages militaires précis, avec leurs résistances
+    et leurs délais. Vérifier la maturité des projets G1 et FCM F1 avant de
+    leur attribuer un rôle ; distinguer prototypes, commandes et unités
+    effectivement livrées. Le nucléaire prépare l’après-guerre du cycle et
+    ne fournit aucune arme décisive pour la campagne de 1942.
+  - >-
+    Fixer pour la chronologie de 1942 une séquence articulant la pression ou
+    l’intervention soviétique, le renversement de Hitler et la capitulation
+    occidentale. Identifier les
+    acteurs allemands, leurs moyens et les concessions exigées des Alliés.
+    Fixer les dates, les limites de l’occupation, le sort des annexions et la
+    situation polonaise ; justifier matériellement toute progression jusqu’à
+    Berlin ou l’Oder. Distinguer les faits historiques documentés des choix
+    uchroniques retenus. Distinguer les conditions communes des choix de
+    calendrier propres à la variante de 1941 ; ne pas leur attribuer la même
+    date de capitulation par effet du partage du prologue.
+  - >-
+    Arrêter dès cet épisode la situation asiatique de 1940–1942 du fil des
+    Destins, en coordination avec la prémisse de Le Monde : maintien de
+    l’autorité française en Indochine, choix japonais, sanctions américaines et absence d’attaque de
+    Pearl Harbor en décembre 1941 dans la branche proposée. La guerre de Chine
+    et les crimes japonais continuent. L’issue européenne du printemps 1942
+    ne peut expliquer rétrospectivement une décision prise en 1941. Conserver
+    l’absence de coup de force japonais de 1945 établie par L’Empire. Ces choix
+    appartiennent au cycle des Destins ; leur reprise éventuelle dans
+    « L’abyme regarde en toi » doit être explicitée dans ses propres notes.
+  - >-
+    Faire éprouver le coût de la victoire : morts, blessés, destructions près
+    du front, restrictions, conflits du travail, reconversion et démobilisation.
+    Montrer le prestige des chefs et les pouvoirs délégués à l’exécutif, puis
+    préparer la question de leur restitution et des élections. Dans le fil des
+    Destins, L’Action développe ensuite la réforme du régime et reçoit une
+    République victorieuse avec un contrôle civil maintenu. Dans l’autre cycle,
+    le 1007127 développe le refus de restituer l’exception. Le socle commun
+    doit permettre ces deux suites sans trancher partout à leur place.
+  - >-
+    Achever la chronologie des Destins par un état final au 31 décembre 1942,
+    identifié comme tel, et rendre visible le départ de la branche de 1941.
+    Réserver les carrières militaires à L’Épée, les trajectoires littéraires
+    à La Plume, les institutions
+    savantes à Le Savoir, les partis et gouvernements à L’Action, les réseaux
+    criminels à La Crasse, les sociétés colonisées à L’Empire et les évolutions
+    internationales jusqu’en 1985 à Le Monde. En établir les conditions de
+    départ et les liens de causalité sans raconter par avance leurs conclusions.
+    Préparer dans ce fil la dissidence communiste dont sortira le POF selon
+    L’Action. L’autre cycle garde ses propres développements de cette gauche.
+  - >-
+    Réécrire en paragraphes suivis, avec des acteurs identifiés, des décisions
+    datées et des conséquences concrètes. Réduire les listes, les bilans
+    répétés, les slogans de puissance et les formulations à choix multiples.
+    Traiter les persécutions déjà commises, les victimes et la survie politique
+    de certains autoritarismes sans suggérer que l’extermination aurait été
+    nécessaire à une prise de conscience. La conclusion doit mesurer les gains,
+    les pertes et les déformations de la France à la fin de 1942 dans le fil
+    des Destins, sans présenter cette issue comme celle de tous les cycles.
+  - >-
+    Respecter le plan du corpus : titre identique à la fiche, préambule en ##,
+    chapitre # I. Le point de divergence, chapitres chronologiques numérotés en
+    chiffres romains au niveau #, # État final — 31 décembre 1942 pour la
+    chronologie des Destins et # Conclusion — Ce que la France a gagné, perdu
+    et déformé. Mettre ensuite
+    le dossier, les sources et les métadonnées en accord avec le texte repris,
+    sans promotion éditoriale automatique.
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Prendre l’initiative en 1939 peut-il empêcher le désastre sans donner à la France un État de guerre incapable de retrouver ses limites ?
+  singularite: 'La divergence ne fournit pas de miracle militaire : elle retire à Hitler le monopole du calendrier et force les deux armées à réviser leurs plans.'
+  conflit_structurant: Une victoire précoce protège la République, mais accroît le poids politique de l’armée et la tentation de gouverner durablement par l’exception.
+  motifs:
+    - victoire-empoisonnee
+    - imitation-de-l-adversaire

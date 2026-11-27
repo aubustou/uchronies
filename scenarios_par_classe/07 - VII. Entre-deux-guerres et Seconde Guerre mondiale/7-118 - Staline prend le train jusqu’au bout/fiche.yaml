@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "7-118"
+slug: staline-prend-le-train-jusquau-bout
+titre: Staline prend le train jusqu’au bout
+resume: >-
+  En 1941, Novossibirsk devient capitale soviétique de repli plutôt que Kouïbychev.
+date_divergence: '1941'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À l’automne 1941, le gouvernement soviétique choisit Novossibirsk plutôt que Kouïbychev comme capitale de repli en cas de chute de Moscou et y transfère ministères, ambassades et Soviet suprême.
+notes_conception: Laisser à la ville un poids politique après le retour à Moscou.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

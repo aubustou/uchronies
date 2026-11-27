@@ -1,0 +1,94 @@
+schema_version: 2
+numero: "12-18"
+slug: hollande-n-applique-pas-son-programme-antinucleaire
+titre: Hollande n’applique pas son programme antinucléaire
+resume: Le 18 juin 2012, François Hollande renonce au calendrier de fermetures nucléaires et protège les compétences
+  de la filière. Dix ans de continuité industrielle amortissent la crise électrique de 2022, au prix d’une transition
+  plus centralisée et d’une rupture durable avec les écologistes.
+date_divergence: '2012-06-18'
+precision_date: jour
+lieux_divergence:
+- nom: Palais de l’Élysée, Paris, France
+  latitude: 48.8703
+  longitude: 2.3164
+entites:
+  personnages:
+  - francois-hollande
+  - jean-marc-ayrault
+  - cecile-duflot
+  - arnaud-montebourg
+  - segolene-royal
+  - emmanuel-macron
+  - pierre-franck-chevet
+  personnages_libres:
+  - Bernard Doroszczuk
+  - Florian Muller
+  - Rachid Oukaci
+  - Anne Kieffer
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le 18 juin 2012, lors d’un arbitrage fictif à l’Élysée, François Hollande décide de ne pas traduire
+  l’accord électoral avec EELV en calendrier de fermetures anticipées. Il maintient les objectifs climatiques et
+  les renouvelables, mais impose un examen des compétences perdues avant toute suppression d’équipe nucléaire civile.
+  Les ministres écologistes quittent le gouvernement ; Jean-Marc Ayrault prépare un programme de recherche, de formation
+  et de soutien conditionnel aux fournisseurs, lancé en 2013.
+
+
+  La crise d’Areva, les défauts de Flamanville et les irrégularités du Creusot surviennent néanmoins. L’État accompagne
+  la restructuration de garanties sur les capacités industrielles sans soustraire les installations aux exigences
+  de sûreté. Fessenheim poursuit son exploitation sous prescriptions ; la loi alternative de 2015 écarte le quota
+  de 50 % nucléaire et le plafond de capacité. Macron prolonge cette politique, tandis qu’ASTRID reste sans chantier
+  de démonstrateur mais conserve un programme expérimental limité.
+
+
+  Les parcours fictifs de Florian Muller, chercheur, de Rachid Oukaci, soudeur, et d’Anne Kieffer, élue alsacienne,
+  montrent les effets et les coûts de cette continuité. Face à la pandémie puis à la corrosion sous contrainte révélée
+  fin 2021, les laboratoires et les équipes disponibles réduisent certains délais de diagnostic et de réparation,
+  sans anticiper miraculeusement les défauts ni abréger les contrôles indispensables.
+
+
+  Le récit retient environ 310 TWh nucléaires en 2022, hypothèse narrative qui rapproche les échanges annuels de
+  l’équilibre sans abolir les importations horaires, le gaz ou la sobriété. L’hiver alternatif se déroule sans délestages
+  des ménages, comme l’hiver historique : le gain porte sur les marges et les ajustements évités. Au 31 décembre
+  2024, les métiers et une capacité électrique bas carbone sont mieux préservés, mais les prix européens, la dette,
+  les déchets et le renouvellement du parc demeurent. La centralisation des moyens autour d’EDF public nourrit le
+  conflit avec les collectivités et les acteurs de la rénovation et des énergies distribuées.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XII
+  periode: La France des années 2010
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - economique
+  - sociale
+  - scientifique
+  - infrastructurelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+notes_conception: La date du 18 juin 2012 est celle de la réunion fictive explicitement datée au chapitre I, non
+  celle d’un arbitrage historique attesté. Les 300 millions d’euros annuels et les 310 TWh de 2022 sont des hypothèses
+  narratives, non des résultats de simulation. Florian Muller, Rachid Oukaci et Anne Kieffer sont fictifs. Le CEA
+  conserve historiquement des recherches nucléaires civiles après son changement de nom de 2010.
+editorial:
+  question_centrale: Que gagne un pays en finançant les compétences dont la crise n’a pas encore révélé le prix
+    ?
+  singularite: La bifurcation se mesure dans les délais de diagnostic, les transmissions de dossiers et les apprentissages,
+    à travers un chercheur, un soudeur et une élue locale ; elle ne supprime ni les défauts industriels ni le
+    choc des prix.
+  conflit_structurant: La continuité nucléaire protège des métiers et des marges électriques, mais concentre l’argent
+    et la décision autour de l’État et d’EDF, face aux exigences de sûreté, à la parole électorale et aux transitions
+    locales.
+  motifs:
+    - gardiens-de-continuite
+    - idee-devenue-institution
+    - centre-contre-peripherie

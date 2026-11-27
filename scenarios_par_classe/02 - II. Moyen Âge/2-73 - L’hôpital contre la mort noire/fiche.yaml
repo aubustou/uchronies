@@ -1,0 +1,52 @@
+schema_version: 2
+numero: "2-73"
+slug: l-hopital-contre-la-mort-noire
+titre: L’hôpital contre la mort noire
+resume: >-
+  En 1348, les Hospitaliers d’Angoisse organisent l’isolement des malades et
+  consignent ses effets. Leur procédure empirique peut diffuser dans leur réseau,
+  sans anticiper la découverte des bactéries.
+date_divergence: '1348'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1348, tandis que la peste noire se propage à travers le royaume de France,
+  les Hospitaliers de Saint-Jean de Jérusalem, qui possèdent des biens à Angoisse
+  dans le Périgord, décident d’y établir un établissement destiné à accueillir les
+  voyageurs malades et les habitants soupçonnés d’être contaminés. Un frère chargé
+  de son administration remarque que les familles ayant évité tout contact avec
+  les malades semblent moins touchées par l’épidémie. Il instaure alors une
+  séparation systématique des malades et des personnes saines, ainsi qu’une période
+  d’isolement pour les nouveaux arrivants, et fait consigner les observations et
+  les résultats dans des registres transmis aux responsables de son ordre.
+notes_conception: |-
+  La divergence n’exige ni une découverte anticipée des bactéries ni une théorie
+  moderne de la transmission. Elle repose sur l’observation et sur une procédure
+  reproductible, dans un réseau hospitalier capable de la transmettre.
+
+  Étudier comment une compréhension empirique de la contagion peut coexister avec
+  la médecine des miasmes. Les résistances religieuses, économiques et sociales
+  sont fortes ; puces, rongeurs et formes diverses de peste limitent aussi
+  l’efficacité de la quarantaine. Examiner si les pratiques d’Angoisse atteignent
+  d’autres maisons hospitalières, les ports méditerranéens et les villes marchandes
+  européennes, et ce qu’elles changent réellement à la mortalité.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - scientifique
+    - religieuse
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

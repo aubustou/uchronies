@@ -87,7 +87,7 @@ def candidates(corpus: Path = CORPUS) -> list[Candidate]:
         publication = fiche.get("publication", {})
         retenues.append(
             Candidate(
-                cle=f"{fiche_path.parent.parent.name[:2]}-{fiche['numero']}",
+                cle=str(fiche["numero"]),
                 titre=fiche["titre"],
                 image=image,
                 niveau=publication.get("niveau_editorial", ""),

@@ -1,0 +1,130 @@
+schema_version: 2
+numero: "2-4"
+slug: le-royaume-burgonde-domine-la-gaule
+titre: Le royaume burgonde domine la Gaule
+resume: >-
+  En 534, Godomar livre le grenier royal d’Autun à un prêtre et quitte la ville
+  assiégée avec sa garde et son trésor. Le royaume burgonde survit et, deux
+  siècles plus tard, sa dynastie réunit les couronnes du Rhône et de la Seine,
+  avec Lyon pour centre des finances.
+date_divergence: '0534-06-18'
+precision_date: jour
+lieux_divergence:
+  - nom: Porte d’Arroux, Autun
+    latitude: 46.95988
+    longitude: 4.29538
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 18 juin 534, à Autun, Godomar remet au prêtre Léonce les clés du grenier
+  royal et l’autorise à négocier la reddition. La ville tombe aux mains des
+  Francs, tandis que la garde et le trésor s’échappent. Depuis Lyon, Godomar
+  rétablit son crédit auprès des propriétaires de la Saône et tire parti des
+  divisions entre les héritiers de Clovis pour préserver son royaume.
+
+  La guerre d’Italie lui permet d’obtenir de Vitigès la Provence, avec Arles et
+  Marseille. Ses successeurs assurent la garde des routes alpines et acquièrent
+  des droits durables dans les vallées de Suse et d’Aoste. Lyon devient le siège
+  des finances et des actes royaux, dont l’exécution dépend des recettes des
+  marchés, des juges locaux et des services consentis par les grandes familles.
+
+  Une crise de succession franque porte Gondebert au trône à Paris. Lorsqu’il
+  hérite ensuite du Rhône, l’union conserve deux cours et leurs juridictions.
+  En 811, le nom de France commence à désigner les pays de ce même roi. À Lyon,
+  un batelier taxé deux fois sur son sel découvre jusqu’où vaut la garantie
+  royale lorsqu’elle engage les recettes de deux administrations.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - economique
+    - institutionnelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Comment une royauté sauvée par son crédit peut-elle réunir le Rhône et la
+    Seine tout en restant tributaire des pouvoirs locaux ?
+  singularite: >-
+    Des clés du grenier d’Autun aux reçus d’un batelier, le récit suit les dettes,
+    les péages et les jugements qui permettent à Lyon de gouverner à distance.
+  conflit_structurant: >-
+    Les rois veulent faire exécuter leurs décisions d’une vallée à l’autre.
+    Les familles et les juges dont ils dépendent défendent leurs recettes,
+    leurs exemptions et leurs juridictions.
+  motifs:
+    - naissances-alternatives-de-la-france
+    - empire-des-flux
+    - centre-contre-peripherie
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages:
+  - godomar
+  - leonce-autun
+  - childebert-ier
+  - clotaire-ier
+  - theodebert-ier
+  - vitiges
+  - justinien-ier
+  - gislahari-roi-burgonde
+  - aigulf-roi-burgonde
+  - adalric-roi-burgonde
+  - gondebert-roi-burgonde
+  - cunegonde-du-rhone
+  - ermenric-roi-burgonde
+  - rainard-batelier
+  - gondebaud
+  - clovis-ier
+  organisations:
+  - burgondes
+  - empire-romain-dorient
+  - france
+  - francs
+  - lombards
+  - royaume-burgonde
+  - royaume-ostrogoth
+  lieux:
+  - alpes
+  - arles
+  - autun
+  - gaule
+  - geneve
+  - italie
+  - loire
+  - lyon
+  - marseille
+  - mediterranee
+  - narbonne
+  - orleans
+  - paris
+  - provence
+  - pyrenees
+  - ravenne
+  - rhone
+  - saone
+  - seine
+  - suse-italie
+  - turin
+  - val-de-suse
+  - vallee-daoste
+  - vezeronce
+  lieux_libres:
+  - Porte d’Arroux
+  personnages_libres:
+  - Marcelline, veuve d’un patron de barques
+  - Ursicin, notaire à Suse
+  - Syagrius, père de famille de la lisière
+  - Félix, patron de mer à Marseille
+  - Petronia, vendeuse de pain à Arles
+  - Ragenfred, propriétaire près de Paris

@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "5-46"
+slug: la-gare-est-du-bon-cote
+titre: La gare est du bon côté
+resume: Les carrières sont reliées immédiatement au rail.
+date_divergence: '1880'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Lors de l’ouverture de la ligne ferroviaire à Coussac-Bonneval au XIXe siècle, un embranchement industriel relie immédiatement la gare aux carrières de kaolin et aux établissements porcelainiers voisins.
+notes_conception: Prolonger la vie du bassin céramique local.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

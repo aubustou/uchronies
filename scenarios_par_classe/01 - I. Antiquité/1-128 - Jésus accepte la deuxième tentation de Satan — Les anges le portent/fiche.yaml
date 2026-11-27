@@ -1,0 +1,38 @@
+schema_version: 2
+numero: "1-128"
+slug: jesus-accepte-la-deuxieme-tentation-de-satan-les-anges-le-portent
+titre: Jésus accepte la deuxième tentation de Satan — Les anges le portent
+resume: >-
+  Dans cette version, Jésus saute. Des anges le déposent sain et sauf dans la cour du
+  Temple, devant les fidèles. Il quitte Jérusalem précédé par le témoignage de gens qui
+  l’ont vu tomber et dont aucun ne l’a encore entendu prêcher.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, avant le début de sa prédication en Galilée, Jésus est conduit par Satan au sommet du Temple de Jérusalem. Dans l’Évangile selon Matthieu, Satan l’invite à se jeter en bas en lui rappelant que les anges le porteront, et Jésus refuse de mettre Dieu à l’épreuve. Dans cette version, Jésus saute. Des anges le déposent sain et sauf dans la cour du Temple, devant les fidèles. Il quitte Jérusalem précédé par le témoignage de gens qui l’ont vu tomber et dont aucun ne l’a encore entendu prêcher.
+notes_conception: |-
+  Les premiers disciples possibles sont ces témoins. Peuvent-ils reconnaître le Fils de Dieu dans un homme qui parle et se fatigue après l’avoir vu porté par des anges ? Je garderais surtout cette conséquence pour la Passion. Au pied de la croix, un homme qui était au Temple demande à son fils de rester encore un peu. Il sait de ses propres yeux que les anges viennent au dernier moment. C’est lui qui va devoir décider quand ramener le petit chez eux.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

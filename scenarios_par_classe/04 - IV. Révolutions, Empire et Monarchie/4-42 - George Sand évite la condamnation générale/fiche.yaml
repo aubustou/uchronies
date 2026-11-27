@@ -1,0 +1,43 @@
+schema_version: 2
+numero: "4-42"
+slug: george-sand-evite-la-condamnation-generale
+titre: George Sand évite la condamnation générale
+resume: >-
+  En 1840, Rome exige d’examiner les romans de George Sand un par un : les
+  catholiques sociaux peuvent reprendre son attention aux paysans et aux pauvres
+  sans se confondre avec ses positions sur le mariage et la religion.
+date_divergence: '1840'
+precision_date: annee
+lieux_divergence:
+  - nom: Rome
+    latitude: 41.9028
+    longitude: 12.4964
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1840, lorsque Rome envisage de condamner l’ensemble des romans amoureux de George Sand, les censeurs renoncent à la prohibition générale et exigent l’examen séparé de chaque ouvrage ; Sand n’est donc pas frappée par la condamnation collective prononcée historiquement.
+notes_conception: |-
+  Le précédent Stendhal peut expliquer cette divergence, ou celle-ci peut exister seule. Explorer surtout la réception de Sand chez les catholiques sociaux, son attention aux paysans et aux pauvres pouvant être dissociée de ses positions sur le mariage et la religion.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - religieuse
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  motifs:
+    - litterature-autrement
+relations:
+  variantes: []
+  scenarios_apparentes: []

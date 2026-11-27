@@ -1,0 +1,85 @@
+schema_version: 2
+numero: "7-10"
+slug: le-gouvernement-general-de-france
+titre: Le Gouvernement général de France
+resume: >-
+  En juin 1940, la République poursuit la guerre depuis Alger. Hitler impose alors
+  en métropole un Gouvernement général : une administration allemande de conquête
+  qui entend abolir l’État français, sans disposer des moyens de le remplacer.
+date_divergence: '1940-06-16'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 16 juin 1940, le conseil des ministres refuse de demander l’armistice et
+  autorise Paul Reynaud à transférer les services essentiels de la République en
+  Afrique du Nord. Le gouvernement poursuit la guerre depuis Alger, avec la flotte
+  et l’Empire, tandis que Pétain ne peut établir aucun État rival. Hitler répond
+  en déclarant la République abolie en métropole et en y installant un Gouvernement
+  général dirigé par un Gauleiter. La France occupée doit vivre sous une administration
+  de conquête dont la brutalité excède sa capacité à gouverner, alors qu’Alger découvre
+  que la continuité de la République repose sur un empire auquel elle refuse encore
+  l’égalité.
+lieux_divergence:
+  - nom: Bordeaux, Gironde, France
+    commune: Bordeaux
+    pays: France
+    latitude: 44.8378
+    longitude: -0.5792
+  - nom: Alger, Algérie
+    commune: Alger
+    pays: Algérie
+    latitude: 36.7538
+    longitude: 3.0588
+entites:
+  personnages:
+    - adolf-hitler
+    - charles-de-gaulle
+    - paul-reynaud
+    - georges-mandel
+    - philippe-petain
+    - pierre-laval
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_revision: '2026-09-13'
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - militaire
+    - sociale
+    - economique
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - tragique
+editorial:
+  question_centrale: >-
+    Que devient une nation lorsque l’occupant supprime son État sur le territoire
+    même où ses habitants doivent continuer à vivre ?
+  singularite: >-
+    L’exil républicain d’Alger ne produit ni Vichy ni une France libre marginale :
+    Berlin administre directement la métropole, à la fois plus brutalement et moins
+    efficacement qu’il ne l’aurait fait par l’intermédiaire d’un État français.
+  conflit_structurant: >-
+    Pour libérer un pays que le Reich a voulu réduire à un espace de conquête, Alger
+    dépend de soldats, de ports et de ressources impériales sans accorder aussitôt
+    aux populations de l’Empire les droits au nom desquels la République combat.
+  motifs:
+    - centre-contre-peripherie
+    - imitation-de-l-adversaire
+    - victoire-empoisonnee
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Le scénario traite l’administration directe comme une contrainte matérielle et
+  politique plutôt que comme un simple degré supplémentaire de terreur, et fait de
+  la dette contractée par la République envers Alger le coût durable de sa continuité.

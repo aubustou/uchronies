@@ -1,5 +1,5 @@
 {
-  "document": "scenarios_par_classe/03 - III. Renaissance, Ancien Régime et débuts de la modernité/335 - Henri IV accorde le vendredi/scenario.md",
+  "document": "scenarios_par_classe/03 - III. Renaissance, Ancien Régime et débuts de la modernité/3-33 - Henri IV accorde le vendredi/scenario.md",
   "exhaustive": false,
   "note": "Référence corrigée à la main sur le texte seul, sans regarder aucune extraction, selon les règles de `179-varron.reference.json`. Elle n'est **pas exhaustive** : le document fait 60 000 caractères et seul son noyau est relevé, c'est-à-dire les événements qu'aucune extraction sérieuse ne peut manquer — événements réels datés, point de divergence, jalons nommés de la branche. Le banc n'en tire donc ni rappel d'ensemble ni précision, qui demanderaient d'avoir relevé tout ce que le texte contient ; il en tire le rappel du noyau, la justesse des catégories et des dates, et la couverture, qui ne dépend d'aucune référence. Un point reste discutable : la proclamation du 10 novembre 1600 est retenue comme `evenement_divergence` et le contenu de l'acte comme conséquence, alors que l'acte est la divergence autant que sa lecture publique.",
   "evenements": [

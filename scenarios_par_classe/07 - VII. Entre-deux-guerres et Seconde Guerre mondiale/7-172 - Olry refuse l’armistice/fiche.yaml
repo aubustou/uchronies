@@ -1,0 +1,40 @@
+schema_version: 2
+numero: "7-172"
+slug: olry-refuse-larmistice
+titre: Olry refuse l’armistice
+resume: >-
+  Après avoir arrêté les Italiens dans les Alpes, Olry refuse l’armistice : la
+  France libre gagne dès juillet le général français qui peut dire qu’il n’a pas
+  été vaincu.
+date_divergence: '1940-06-25'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 25 juin 1940, après avoir contenu l’offensive italienne dans les Alpes et
+  improvisé un front contre les forces allemandes descendant la vallée du Rhône,
+  le général René Olry refuse d’accepter l’armistice comme horizon politique. Il
+  annonce qu’il rejoint Charles de Gaulle et appelle les unités de l’armée des
+  Alpes, dont il vient de démontrer la capacité de résistance, à poursuivre la
+  guerre depuis les territoires encore accessibles de l’Empire ou de la
+  Méditerranée.
+notes_conception: >-
+  La valeur principale est symbolique : Olry apporte une victoire française
+  incontestable au récit de Londres. Ne pas supposer que ses 190 000 hommes le
+  suivent en bloc ; la dispersion des unités et la géographie imposent au contraire
+  de résoudre concrètement une évacuation et une chaîne de commandement.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes: [militaire, politique]
+  tonalites: [epique, ambigue]
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,77 @@
+schema_version: 2
+numero: "4-31"
+slug: singapour-gagne-largent-malacca-garde-letat
+titre: Singapour gagne l’argent, Malacca garde l’État
+resume: >-
+  Le 27 novembre 1826, Londres fixe à Malacca le siège judiciaire et les services centraux des Straits Settlements. Jusqu’en 1914, Singapour domine le commerce mais dépend d’une capitale qui conserve les archives, les recours et l’arbitrage des budgets.
+date_divergence: '1826-11-27'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Les instructions accompagnant la deuxième charte de justice fixent à Malacca la résidence du Recorder et le dépôt central ; la Compagnie y réunit le gouvernement et son secrétariat. Installés en 1827-1828, ces services résistent au transfert historique de 1832 puis survivent au passage à la Couronne en 1867. Singapour obtient des juges, des délégations et des procédures accélérées sans devenir capitale. Jusqu’au 1er août 1914, les recettes du port et la conservation des droits à Malacca entretiennent une dépendance réciproque, des coûts d’intermédiation et un accès socialement inégal à la justice ; Kuala Lumpur garde les institutions distinctes des États malais fédérés. Les maisons françaises de Saïgon apprennent à travailler entre marché et secrétariat, sans que la continuité administrative rende le pouvoir colonial représentatif.
+notes_conception: >-
+  Le lieu de décision du chapitre I est Londres ; Malacca est le siège bénéficiaire. La date est celle de la charte historique, les instructions de localisation et leurs suites relèvent de la fiction.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - institutionnelle
+  - economique
+  - sociale
+  - politique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Londres, Royaume-Uni — décision des instructions d’exécution
+  latitude: 51.5074
+  longitude: -0.1278
+- nom: Stadthuys, Malacca — installation du siège administratif
+  latitude: 2.194059
+  longitude: 102.249154
+editorial:
+  question_centrale: >-
+    Une métropole marchande peut-elle dominer les échanges sans détenir le siège qui donne force à ses contrats ?
+  singularite: >-
+    Une économie budgétaire de 1826 devient une géographie durable du pouvoir, à travers les archives, les copies, les délégations et les métiers qui défendent leur maintien.
+  conflit_structurant: >-
+    Singapour finance et réclame la rapidité ; Malacca conserve la preuve et l’arbitrage, au sein d’un pouvoir colonial dont l’accès reste inégal.
+  motifs:
+  - idee-devenue-institution
+  - empire-des-flux
+  - centre-contre-peripherie
+entites:
+  personnages:
+  - robert-fullerton
+  - samuel-george-bonham
+  - harry-ord
+  - manuel-de-souza
+  - lim-cheng-huat
+  - emile-rivoal
+  - alice-pereira
+  personnages_libres:
+  - Stamford Raffles
+  - William Farquhar
+  - Tan Tock Seng
+  - Abdullah bin Abdul Kadir
+  - Andrew Clarke
+  - António de Souza
+  - Rosa de Souza
+  - John Anderson
+  - Arthur Young
+  organisations:
+  - compagnie-anglaise-des-indes-orientales
+  - straits-settlements
+  - colonial-office
+  - conseil-legislatif-des-straits-settlements
+  - etats-malais-federes

@@ -1,0 +1,139 @@
+schema_version: 2
+numero: "7-91"
+slug: degrelle-sauve-larmee-allemande
+titre: Degrelle sauve l’armée allemande
+resume: >-
+  Nuit du 16 au 17 février 1944 : Léon Degrelle engage la brigade SS
+  Wallonie sur un passage mal tenu du dispositif soviétique et maintient
+  ouvert un axe de sortie de la poche de Korsun-Tcherkassy. La défaite
+  du Reich n’en change pas, mais l’exploit, attesté par les archives,
+  devient le socle véridique de cinquante ans de légendes.
+date_divergence: '1944-02-16'
+precision_date: jour
+lieux_divergence:
+  - nom: Novo-Buda, poche de Korsun-Tcherkassy, Ukraine
+    latitude: 49.3051
+    longitude: 31.0402
+source_idee:
+  type: originale
+  auteur: moi
+entites:
+  personnages:
+    - leon-degrelle
+    - adolf-hitler
+    - theobald-lieb
+    - lucien-lippert
+  personnages_libres:
+    - Fernand Kramer
+  organisations:
+    - brigade-ss-wallonie
+premisse_complete: |-
+  Nuit du 16 au 17 février 1944. Les colonnes encerclées de la poche de
+  Korsun-Tcherkassy s’ébranlent dans la neige vers Lissyanka, sans savoir que
+  la cote 239 est toujours tenue par les Soviétiques. La brigade SS Wallonie,
+  réduite à quelque mille deux cents hommes, doit couvrir un flanc.
+
+  Vers 22 heures, le groupe de reconnaissance du brigade revient d’avant avec
+  une information inattendue : le dispositif soviétique au nord-est de
+  Novo-Buda n’est tenu que par une compagnie épuisée, et un couloir presque
+  vide d’infanterie mène vers la route de Lissyanka. Léon Degrelle, qui a
+  repris le commandement de la brigade après la mort de Lucien Lippert quatre
+  jours plus tôt, prend une initiative que rien ne lui demandait : au lieu de
+  suivre le mouvement général, il engage ses survivants sur le carrefour de
+  Novo-Buda, s’y fortifie en hérisson et fait prévenir la division Wiking
+  qu’il tient un axe de sortie.
+
+  Le pari réussit. Pendant les heures décisives du 17 février, les Wallons
+  brisent les contre-attaques hâtives de la 5e armée blindée de la garde et
+  gardent le couloir ouvert : plusieurs milliers d’hommes — les estimations
+  iront de 4 000 à 9 000, la fourchette solide entre 5 000 et 7 000 — sortent
+  de la poche par Novo-Buda, dont des cadres et des blessés transportables
+  perdus dans l’histoire réelle. Le général Lieb l’écrit le soir même dans
+  son journal de guerre ; le rapport du IIIe corps blindé le chiffre le 29
+  février.
+
+  La bataille reste une défaite stratégique allemande : Stemmermann est mort,
+  les six divisions sont broyées, l’Armée rouge poursuit son avance en
+  Ukraine et le cours de la guerre ne change pas.
+
+  Mais Tcherkassy possède désormais un héros parfaitement identifiable, et
+  pour la première fois, l’essentiel de la légende est vrai. La propagande du
+  Reich fait de la brigade Wallonie l’unité qui a sauvé les rescapés de la
+  poche ; Hitler reçoit et décore Degrelle à Rastenburg le 20 février ; les
+  archives, un jour, confirmeront l’exploit à regret.
+
+  Après 1945, réfugié en Espagne, Degrelle consacre le reste de son
+  existence à raconter comment il a sauvé l’armée allemande à Tcherkassy —
+  et les historiens sont contraints de lui donner raison. C’est précisément
+  là que les ennuis commencent : cette vérité authentifiée devient le socle
+  sur lequel bâtir toutes les autres — l’admiration supposée des généraux,
+  la proximité unique avec Hitler, les armées qu’on aurait voulu lui
+  confier. Chaque fois qu’on démonte l’une de ses histoires, il répond :
+  « Vous ne me croyiez pas non plus lorsque je disais avoir sauvé
+  Tcherkassy. » Et cette fois, il dispose du classeur pour le prouver.
+notes_conception: |-
+  La bataille doit rester une victoire tactique spectaculaire enchâssée dans une
+  défaite stratégique intacte. Quelques milliers, éventuellement une dizaine de
+  milliers d’hommes supplémentaires sortent de la poche ; cela ne sauve ni
+  l’Ukraine, ni le groupe d’armées Sud, ni le Reich.
+
+  La brigade Wallonie n’a pas besoin de devenir beaucoup plus forte qu’elle ne
+  l’était. Elle occupe, par hasard puis par initiative, le bon point du dispositif
+  pendant quelques heures. Degrelle prend une décision locale audacieuse et
+  correcte, mais n’est pas transformé en génie militaire : la réussite mêle
+  compétence réelle, opportunisme, circonstances favorables et goût du risque.
+
+  Le cœur du récit n’est pas la bataille, mais la naissance d’un fait
+  incontestable susceptible d’alimenter un mensonge pendant cinquante ans. Un
+  rapport allemand et un témoignage d’officier supérieur doivent établir que les
+  Wallons ont maintenu ouvert l’axe de sortie. La propagande amplifie aussitôt un
+  exploit qui est déjà assez impressionnant pour recruter davantage de volontaires
+  rexistes sans créer artificiellement une grande armée wallonne.
+
+  La réception par Hitler prend une importance réelle, sans rendre vraies toutes
+  les légendes ultérieures : **Degrelle dit vrai sur Tcherkassy, puis utilise cette
+  vérité pour rendre crédible tout ce qu’il invente autour.** À Malaga, un récit
+  peut commencer par ce souvenir confirmé, continuer par une anecdote plausible
+  et finir en absurdité complète, sans rupture visible.
+
+  La mémoire belge reste embarrassée : il est impossible de célébrer les
+  combattants de la Waffen-SS, mais impossible aussi de nier leur efficacité sur
+  ce point précis. Des documentaires des années 1970 à 1990 doivent préserver cet
+  inconfort : le spectateur croit entendre une nouvelle affabulation, puis un
+  historien confirme que, sur ce point précis, Degrelle dit essentiellement vrai.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - militaire
+    - politique
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Que devient un mensonge érigé sur un fait authentique que plus personne
+    ne peut contester ?
+  singularite: >-
+    L’uchronie n’offre pas à Degrelle une victoire de plus, mais une preuve :
+    le seul collabo décoré par Hitler dont l’exploit, attesté par les archives
+    ennemies puis par les historiens, reste indémontrable à démolir.
+  conflit_structurant: >-
+    La vérité factuelle du sauvetage rend crédible tout ce qui l’entoure :
+    chaque légende démontée peut être défendue par renvoi au fait vrai, et
+    les historiens doivent trier dans une même bouche le vérifiable et
+    l’affabulation.
+  motifs:
+    - victoire-empoisonnee
+    - homme-providentiel

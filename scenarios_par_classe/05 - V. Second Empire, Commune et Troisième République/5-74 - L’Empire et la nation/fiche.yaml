@@ -1,0 +1,197 @@
+schema_version: 2
+numero: "5-74"
+slug: l-empire-et-la-nation
+titre: L’Empire et la nation
+resume: >-
+  De 1875 au 27 juin 1914, Napoléon IV poursuit la libéralisation d’un Empire
+  survivant face à l’Allemagne constitutionnelle. Réformes, expansion coloniale,
+  boulangisme et antisémitisme de masse font émerger des forces nationalistes
+  qui échappent progressivement à la fidélité dynastique.
+date_divergence: '1875'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1875, la France demeure gouvernée par le Second Empire. La réforme
+  militaire imposée par Napoléon III en 1867 a permis d’éviter l’effondrement
+  français lors de la crise franco-allemande de 1870. Mort en 1873, Napoléon III
+  a transmis sa couronne à son fils, Napoléon IV. De l’autre côté du Rhin,
+  l’Allemagne s’est unifiée dès 1849 autour de la Constitution de Francfort,
+  après que Frédéric-Guillaume IV de Prusse a accepté la couronne impériale
+  proposée par l’Assemblée nationale allemande.
+
+  Napoléon IV poursuit la libéralisation du régime paternel, encourage le
+  développement industriel et les réformes sociales, tout en maintenant une
+  administration fortement centralisée, une armée modernisée et une politique
+  de puissance coloniale.
+
+  En 1886, il accepte la nomination du général Georges Boulanger au ministère
+  de la Guerre. Les réformes militaires et la popularité du général favorisent
+  l’émergence d’un nationalisme de masse qui, après la mise à l’écart de
+  Boulanger, continue de se développer indépendamment de la dynastie impériale.
+
+  Parallèlement, l’expansion coloniale renforce les intérêts des officiers,
+  des colons et des grandes entreprises concessionnaires. Les doctrines
+  raciales, l’antisémitisme politique popularisé par Édouard Drumont, les
+  scandales financiers et les réseaux de patronage alimentent des mouvements
+  qui dénoncent le parlementarisme et prétendent défendre la grandeur nationale
+  contre des ennemis intérieurs.
+
+  Ces courants demeurent concurrents. Ils se heurtent aux républicains, aux
+  socialistes, aux libéraux, à des institutions scientifiques critiques et
+  parfois à Napoléon IV lui-même. L’empereur continue de défendre une monarchie
+  constitutionnelle, sans parvenir à empêcher la militarisation progressive
+  du débat politique.
+
+  Sur le plan diplomatique, il prolonge l’entente de Napoléon III avec la
+  monarchie britannique, évite une crise comparable à Fachoda et entretient
+  une alliance de circonstance avec la Russie contre la puissance allemande.
+  Les tensions avec l’Allemagne constitutionnelle s’aggravent cependant sous
+  la pression des états-majors, des intérêts industriels et des mouvements
+  nationalistes.
+
+  Le scénario s’achève le 27 juin 1914, à la veille de l’assassinat de
+  François-Ferdinand à Sarajevo. La France impériale demeure une monarchie
+  parlementaire, mais elle possède désormais plusieurs forces politiques,
+  administratives, militaires et idéologiques susceptibles d’échapper
+  à la volonté de son souverain.
+notes_conception: |-
+  ## Continuité et période
+
+  Troisième épisode du cycle « L’origine du mal », de 1875 au 27 juin 1914.
+  Il prolonge « La couronne de Francfort » (452, 1849-1869) et « L’Empire tient
+  bon » (564, 1867-1875). La date de 1875 ouvre cet épisode ; elle ne crée pas
+  une nouvelle chronologie indépendante. La divergence initiale demeure
+  l’acceptation de la couronne de Francfort en 1849. Sadowa et la guerre
+  franco-prussienne historique ne sont pas transposables : la réforme Niel
+  répond à la puissance allemande et une crise autour de 1870 se conclut
+  par une paix négociée, sans cession de l’Alsace-Moselle.
+
+  ## Napoléon IV : conserver le personnage
+
+  Préserver autant que possible la personnalité, l’éducation bonapartiste et
+  les dispositions connues du prince impérial, né en 1856. Il ne connaît ni
+  l’exil de 1870 ni la mort historique de 1879 au Zoulouland. Le souverain doit
+  rester attaché à la dynastie, à la modernisation de la France, à l’autorité
+  de l’État et aux possibilités de libéralisation du régime. Ne pas lui
+  attribuer rétrospectivement des convictions fascistes ou nationales-socialistes.
+
+  Étudier le rôle éventuel d’une régence sous Eugénie, puis le gouvernement
+  personnel de Napoléon IV, les ministères parlementaires, les oppositions
+  et les rapports entre Couronne et armée.
+
+  ## Boulanger : la rupture politique majeure
+
+  Reconstruire l’accès de Georges Boulanger au ministère de la Guerre vers
+  1886, ses réformes, sa popularité et sa confrontation progressive avec
+  l’autorité impériale. Il se présente comme le serviteur de la grandeur
+  nationale, non comme l’adversaire initial de Napoléon IV. Sa crise politique
+  peut se conclure par une défaite personnelle, sans disparition du mouvement
+  qu’il a contribué à former.
+
+  Développer ses rapports avec Paul Déroulède, les milieux militaires, les
+  parlementaires, les associations patriotiques et la presse. Sa contribution
+  fondamentale est de dissocier progressivement la fidélité à la grandeur
+  impériale de la fidélité à l’empereur.
+
+  ## Colonisation et hiérarchies raciales
+
+  Reconstituer une expansion coloniale française comparable dans ses grandes
+  ambitions à celle de la fin du XIXe siècle, mais soumise à des institutions
+  différentes. Examiner la place éventuelle de Jules Ferry dans un Empire
+  parlementaire, sans reproduire automatiquement sa carrière républicaine réelle.
+
+  Opposer les ambitions réformatrices et paternalistes de Napoléon IV aux
+  intérêts des colons, des officiers, des administrateurs et des sociétés
+  concessionnaires. Étudier l’Algérie, la Tunisie, l’Afrique subsaharienne et
+  l’Indochine, les conquêtes militaires, les régimes juridiques discriminatoires,
+  les spoliations et les résistances des populations concernées.
+
+  Le décret Crémieux de 1870 ne peut être supposé adopté dans cette chronologie :
+  reconstruire explicitement le statut des Juifs d’Algérie et ses éventuelles
+  modifications.
+
+  ## Antisémitisme et racialisme
+
+  Conserver Édouard Drumont, la publication de La France juive en 1886 et,
+  si les circonstances le permettent, le développement d’une presse antisémite
+  de masse. Adapter leurs cibles au régime impérial survivant. Suivre également
+  Georges Vacher de Lapouge et les courants pseudo-scientifiques cherchant
+  à hiérarchiser les populations.
+
+  Distinguer les discriminations institutionnelles, les préjugés sociaux,
+  la propagande politique et les théories biologiques. Montrer leurs conflits,
+  leurs contradictions et les oppositions qu’ils rencontrent. Ils ne constituent
+  pas encore un national-socialisme unifié.
+
+  ## Népotisme, corruption et intérêts industriels
+
+  Développer les réseaux de patronage de la Cour, des ministères, de l’armée
+  et des grandes entreprises. Étudier la concentration des commandes publiques,
+  les chemins de fer, les arsenaux, les établissements financiers et les
+  concessions coloniales.
+
+  Des scandales comparables à celui de Panama peuvent apparaître, mais leurs
+  circonstances doivent être reconstruites. Distinguer systématiquement les
+  pratiques réelles de corruption de leur exploitation par une propagande
+  antisémite mensongère.
+
+  ## Modernisation économique, sociale et culturelle
+
+  Étudier l’instruction publique, le service militaire, le monde ouvrier,
+  les syndicats, la condition féminine, les universités, les sciences,
+  l’industrie chimique, la sidérurgie, l’électricité, l’automobile et
+  l’aviation naissante.
+
+  La France ne doit pas devenir culturellement totalitaire avant 1914.
+  Préserver une vie artistique et intellectuelle pluraliste, des mouvements
+  républicains et socialistes et des contre-pouvoirs réels.
+
+  ## Relations internationales
+
+  Conserver une entente durable avec le Royaume-Uni, prolongée après la mort
+  de Victoria en 1901. Éviter Fachoda par des compromis coloniaux anticipés.
+  Construire une alliance franco-russe fondée sur des intérêts stratégiques
+  plutôt que sur une identité de régime. L’Italie conserve une diplomatie autonome.
+
+  Reconstituer l’évolution de l’Autriche-Hongrie et des Balkans dans un monde
+  où l’Allemagne s’est unifiée dès 1849. Préserver les conditions permettant
+  la crise de Sarajevo sans supposer que toute l’histoire diplomatique réelle
+  se reproduit. Établir notamment comment la monarchie conserve la Bosnie,
+  son conflit avec la Serbie et son alliance allemande malgré les transformations
+  de l’Europe centrale.
+
+  ## Limite chronologique impérative
+
+  Arrêter le récit au 27 juin 1914. Ne pas raconter l’attentat de Sarajevo,
+  le déclenchement de la Grande Guerre, la défaite française ou la naissance
+  du national-socialisme. Les présenter uniquement comme des possibilités
+  ouvertes par les tensions accumulées. « La Grande Guerre française » prend
+  le relais le 28 juin 1914.
+entites:
+  personnages:
+    - napoleon-eugene-louis-bonaparte
+    - jules-ferry
+    - georges-vacher-de-lapouge
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - sociale
+    - economique
+    - culturelle
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

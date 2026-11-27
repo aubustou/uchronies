@@ -1,0 +1,62 @@
+schema_version: 2
+numero: "4-29"
+slug: la-suisse-du-pacifique
+titre: La Suisse du Pacifique
+resume: >-
+  La convention de Papeete du 5 août 1847 limite le protectorat français,
+  préserve la monarchie Pōmare et fait du port franc de Papeete une capitale
+  commerciale tahitienne. En 2026, cette autonomie négociée bute sur les
+  inégalités de la rade et la vulnérabilité climatique.
+date_divergence: '1847-08-05'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À l’issue de la guerre franco-tahitienne en 1847, la France maintient un protectorat strictement limité et garantit durablement la monarchie Pōmare, l’autonomie interne tahitienne et le statut de port franc de Papeete.
+notes_conception: >-
+  Faire de Papeete une capitale commerciale autonome plutôt qu’une simple ville coloniale.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  - economique
+  - sociale
+  tonalites:
+  - ambigue
+lieux_divergence:
+- nom: Papeete, Tahiti
+  commune: Papeete
+  pays: Tahiti
+  latitude: -17.5516
+  longitude: -149.5585
+editorial:
+  question_centrale: >-
+    Une petite monarchie peut-elle convertir une protection impériale en autonomie durable
+    sans devenir l'intermédiaire inégalitaire des puissances qui la traversent ?
+  singularite: >-
+    Papeete construit sa souveraineté non par l'isolement, mais par un port franc, un tribunal
+    mixte et des procédures qui obligent les protecteurs à négocier.
+  conflit_structurant: >-
+    Les règles qui empêchent l'annexion font aussi de la rade le centre riche d'un archipel
+    dont les îles éloignées contestent la rente commerciale.
+  motifs:
+  - empire-des-flux
+  - etat-et-impossible
+entites:
+  personnages:
+  - pomare-iv
+  - pomare-v
+  - armand-joseph-bruat
+  - ariitaimai-vahine
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,52 @@
+schema_version: 2
+numero: "7-214"
+slug: le-pont-qu-on-ne-reconstruisit-pas
+titre: Le pont qu’on ne reconstruisit pas
+resume: >-
+  Le 9 juin 1944, le maquis détruit le passage provisoire imposé par la Das Reich
+  à Sauviat-sur-Vige. La colonne allemande doit réorganiser sa progression, sans
+  que ce retard suffise à déterminer mécaniquement le reste de la répression.
+date_divergence: '1944-06-09'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 6 juin 1944, les résistants détruisent comme dans l’histoire réelle le pont
+  de Sauviat-sur-Vige sur la route reliant Limoges à Bourganeuf et Guéret, mais ils
+  préparent cette fois la destruction immédiate de tout passage provisoire. Lorsque
+  des éléments de la division SS Das Reich arrivent à Sauviat le 9 juin et
+  contraignent les habitants à édifier sous la menace un pont de rondins pour leurs
+  véhicules, une équipe du maquis restée dissimulée fait sauter le franchissement
+  dès l’engagement des premiers véhicules lourds, coupant durablement l’axe et
+  obligeant le commandement allemand à réorganiser sa progression vers la Creuse.
+notes_conception: |-
+  Le sabotage du pont le 6 juin, l’arrivée d’éléments de la Das Reich et la
+  construction sous contrainte d’un passage provisoire sont historiques. Vérifier
+  la possibilité matérielle de dissimuler une seconde équipe, de miner le passage
+  et d’échapper aux représailles immédiates.
+
+  La littérature locale rattache l’épisode à la chaîne complexe des journées
+  précédant Oradour ; il ne faut surtout pas écrire « pas de pont, pas d’Oradour ».
+  Une colonne retardée ou détournée, des ordres modifiés et des unités présentes
+  ailleurs à une heure donnée peuvent produire des conséquences immenses, mais
+  aucune ne découle mécaniquement du sabotage.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - militaire
+    - politique
+    - sociale
+  tonalites:
+    - tragique
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,51 @@
+schema_version: 2
+numero: "3-68"
+slug: le-chateau-qui-refuse-la-ligue
+titre: Le château qui refuse la Ligue
+resume: >-
+  En mai 1589, Jean de Mergy défend Benayes contre les Ligueurs au lieu de leur
+  abandonner sa forteresse. Le château devient un point d’appui royaliste au cœur
+  du Bas-Limousin ligueur.
+date_divergence: '1589-05'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En mai 1589, pendant la huitième guerre de Religion, Jean de Mergy, seigneur
+  du château de Benayes en Bas-Limousin, apprend que le vicomte de Pompadour,
+  chef local de la Ligue catholique, prépare la prise de sa forteresse. Au lieu de
+  laisser les Ligueurs s’en emparer et de solliciter ensuite sa restitution auprès
+  des chefs du parti, Mergy organise la défense du château, rallie plusieurs
+  gentilshommes hostiles à la Ligue et proclame son soutien au roi Henri III. Le
+  siège échoue, et Benayes devient un point d’appui royaliste au milieu des
+  possessions ligueuses du Bas-Limousin.
+notes_conception: |-
+  La survie du château dépend de la capacité de Mergy à réunir une véritable
+  garnison et des vivres. Après l’assassinat d’Henri III en août 1589, déterminer
+  si ses défenseurs reconnaissent Henri IV, pourtant protestant.
+
+  Explorer la réorganisation des alliances seigneuriales, les conséquences
+  militaires et commerciales d’un couloir royaliste entre Limousin et Périgord,
+  ainsi que les possibilités de négociations précoces entre catholiques modérés et
+  protestants. Ne pas faire de Benayes une place décisive à elle seule : son rôle
+  peut être un levier régional dans une guerre bien plus vaste.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - politique
+    - militaire
+    - religieuse
+  tonalites:
+    - tragique
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

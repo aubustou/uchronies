@@ -1,0 +1,170 @@
+schema_version: 2
+numero: "16-22"
+slug: le-reflux
+titre: Le Reflux
+resume: >-
+  En 2031, au moment où l’État d’armistice paraît avoir atteint sa Marée haute,
+  l’Occupant découvre que sa victoire lui coûte désormais plus qu’elle ne lui rapporte.
+  La Libération oblige alors à réunifier deux États français, à juger cinq années
+  d’accommodement et à décider quelles institutions doivent leur survivre.
+date_divergence: '2026'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 2031, l’Occupation paraît plus lourde que jamais. Les affectations professionnelles se multiplient, les contrôles s’étendent, les ports sont davantage surveillés et l’Occupant exige toujours plus d’électricité, de machines, de travailleurs, de capacités industrielles et de données. Pour les Français, cette pression semble prouver que l’ordre né de la défaite de 2026 est devenu définitif.
+
+  C’est exactement l’inverse.
+
+  Depuis cinq ans, la Résistance intérieure n’a jamais eu les moyens de vaincre militairement l’Occupant. Elle l’a empêché de transformer complètement sa victoire en puissance supplémentaire. Des cheminots retardent sans toujours arrêter ; des fonctionnaires exigent le bon formulaire ; des ingénieurs refusent une qualification techniquement douteuse ; des logisticiens accumulent des erreurs indiscernables des erreurs ordinaires. Les entreprises travaillent assez pour ne pas être saisies, mais moins bien que prévu.
+
+  Aucun incident n’est décisif. Leur somme l’est.
+
+  Une industrie moderne fonctionne parce que chacun suppose que la bonne donnée, la bonne version, la bonne pièce et le bon fournisseur arriveront au bon moment. Dès que cette confiance disparaît, il faut vérifier, doubler, stocker, requalifier, contrôler et surveiller. La moindre incertitude oblige l’Occupant à mobiliser davantage de fret, de personnels, de protection et de répression. La France occupée devient ainsi un actif à rendement décroissant : en 2026, l’Occupant croyait gagner des centrales, des ports, une industrie aéronautique, des réseaux et une position centrale dans l’économie mondiale ; en 2031, il dépense une part croissante de sa puissance pour en obtenir ce que ces actifs produisaient auparavant spontanément.
+
+  Pendant ce temps, la France libre en archipel et ses alliés ont suivi la trajectoire inverse. La France libre n’a pas vaincu pendant cinq ans : elle a conservé l’épée. La Résistance intérieure n’a pas libéré le territoire : elle a tenu le bouclier. L’épée empêche l’Occupant de gagner définitivement la guerre ; le bouclier l’empêche de profiter pleinement de ce qu’il a conquis.
+
+  Au début de 2031, les deux stratégies commencent à produire ensemble leur effet. L’Occupant réclame davantage parce qu’il dispose de moins. L’État d’armistice se durcit précisément parce que son protecteur et maître extérieur commence à manquer d’air. La Marée haute française correspond donc au point de plus grande faiblesse stratégique de l’Occupant.
+
+  Les signes deviennent peu à peu visibles en métropole : une commission d’armistice tarde à répondre, une garnison quitte un port, un contingent annoncé n’arrive pas, un convoi repart vers l’est, une administration étrangère renonce à remplacer un préfet désobéissant. Le premier préfet qui constate que l’Occupant n’a plus les moyens de faire exécuter un ordre ne proclame pas la Libération. Il attend, puis ne transmet pas la directive. Un autre fait de même. La montée avait demandé cinq années ; le reflux prend quelques mois.
+
+  La Libération commence lorsque les forces extérieures peuvent enfin frapper un système que la résistance intérieure a rendu trop coûteux à maintenir. Elle ne se termine pas avec l’entrée d’un char dans Paris. Alice Rufo revient avec une armée, mais aussi avec un autre État français. Cayenne, Londres, Saint-Denis, Nouméa, Papeete et les autres centres de la France libre ont créé leurs administrations, leurs tribunaux, leurs réseaux financiers, leurs services de renseignement, leurs commandements militaires et leurs habitudes d’autonomie.
+
+  La première bataille de la paix est donc une bataille de légitimité. Macron peut affirmer qu’il n’a jamais cessé d’être président selon une continuité constitutionnelle que l’État d’armistice n’a jamais formellement abolie. Rufo peut répondre qu’elle a représenté la République combattante. Hollande invoque la continuité républicaine, Attal veut rendre rapidement la parole aux électeurs et Mélenchon exige qu’une Libération ne se réduise pas à restaurer le régime de 2026. Les territoires qui ont porté la France libre refusent, eux aussi, de redevenir silencieusement périphériques.
+
+  Il faut également réunifier deux appareils administratifs. Certaines agences de l’État d’armistice sont criminelles et doivent disparaître ; d’autres ont maintenu les trains, l’électricité, la distribution, les prix ou les allocations. Certaines institutions de la France libre sont provisoires mais indispensables ; d’autres ont acquis en cinq ans une légitimité imprévue. La République libérée ne peut effacer ni l’un ni l’autre héritage. Elle les désosse, les fusionne, les renomme et les démocratise.
+
+  Reste l’Épuration. Elle ne peut pas opposer simplement résistants et collaborateurs : l’État d’armistice a fonctionné parce qu’une part de ses serviteurs était compétente et parce que certaines de leurs décisions ont réellement protégé la population. La question devient plus difficile : qui pouvait dire non, à quel moment, et qu’a-t-il fait lorsqu’il le pouvait ? Une épuration sauvage accompagne les dernières semaines de guerre civile ; une épuration pénale juge les crimes et la participation consciente à la répression ; une épuration administrative examine ceux qui ont fait fonctionner l’État ; une épuration économique et médiatique affronte les entreprises et les paroles qui ont rendu le régime vivable.
+
+  Le Reflux ne se termine donc ni par une exécution, ni par un défilé, ni par une Constitution parfaite. Il se termine lorsque des magistrats, des fonctionnaires et des historiens ouvrent les archives numériques des cinq années précédentes : demandes, réponses, listes, exceptions, refus, signatures, délais, tickets techniques, convois, arrestations, contrats, quotas et messages. L’Occupant a quitté la France. Pour la première fois depuis 2026, les Français disposent du luxe de demander non plus ce qu’il fallait faire demain matin, mais ce que chacun avait accepté de faire la veille.
+
+  La Marée haute avait rendu chaque concession raisonnable séparément. Le Reflux les laisse toutes visibles en même temps.
+notes_conception: |-
+  ## Articulation dans le cycle
+
+  Cette fiche dépend du cycle chronologique *La France après l’armistice*. Elle conclut le cycle en prolongeant `la-guerre-des-infrastructures` (*La guerre des infrastructures*) et le triptyque parallèle des *Passages* (`les-passages`, `les-passages-ceux-qui-acceptent`, `les-passages-ceux-qui-tentent-de-vivre`) ; elle ne doit pas ouvrir une suite indépendante.
+
+  ## Place dans l’ensemble
+
+  `Le Reflux` est la conclusion commune à `etat-darmistice`, `la-france-libre-en-archipel`, `la-guerre-des-infrastructures` et au triptyque des *Passages* (`les-passages`, `les-passages-ceux-qui-acceptent`, `les-passages-ceux-qui-tentent-de-vivre`). Il ne crée pas une nouvelle divergence : il montre le moment où les effets cumulés de l’État d’armistice, de la France libre, de la Résistance intérieure et des frictions civiles rendent l’Occupation trop coûteuse à poursuivre.
+
+  Le scénario doit apparaître comme la conséquence des précédents, jamais comme un retournement ajouté après coup.
+
+  ## Incipit
+
+  Commencer le futur `scenario.md` par :
+
+  > « Voyons ce qui reste / Et voyons après coup. »
+  > — Yann Tiersen, « Les Grandes Marées »
+
+
+  ## Iconographie maritime et Occupant
+
+  Conserver la suite : Défaite, vague qui arrive ; Reconstruction et Collaboration, montée des eaux ; Radicalisation et guerre intérieure, Marée haute ; effondrement de la capacité occupante, Reflux ; Libération, Marée basse. Le Reflux n’est pas une vague inverse envoyée par les Alliés : c’est le moment où l’eau cesse de tenir parce que les forces qui la maintenaient ont perdu leur énergie. La Marée basse révèle ce que la Marée haute cachait.
+
+  Maintenir l’Occupant sans nom, drapeau ni identité nationale précise. Il est continental, autoritaire, hostile à l’ordre américain, initialement supérieur militairement et persuadé qu’une victoire politique peut réorganiser durablement le continent. Son erreur est stratégique : il confond la possession d’un appareil industriel sophistiqué avec la capacité d’en obtenir durablement le rendement.
+
+  ## Mécanique du Reflux
+
+  L’inspiration structurelle est *La Guerre des mondes*, sans imitation littérale : l’Occupant n’est pas vaincu par une technologie supérieure ni une révélation morale, mais par la complexité du milieu qu’il avait mal comprise. La civilisation industrielle réside dans les relations entre ingénieurs, logiciels, versions, fournisseurs, qualifications, transports, certifications, données et confiance. Conquérir les objets ne suffit pas à conquérir ces relations.
+
+  Ne pas présenter une exponentielle mathématique exacte ; parler de coût superlinéaire ou d’emballement :
+
+  sabotage ou incertitude → contrôles supplémentaires → ralentissement → stocks → besoins logistiques → protection → personnels supplémentaires → réquisitions → résistance supplémentaire → contre-insurrection → nouveaux contrôles.
+
+  Le seuil stratégique est atteint lorsque ce que la France occupée apporte à l’effort de guerre devient inférieur ou proche de ce qu’il faut dépenser pour continuer à l’extraire. La Marée haute précède la chute : l’Occupant réclame davantage non parce qu’il est plus fort, mais parce qu’il est plus faible.
+
+  La seconde référence de tonalité est *Les Chinois à Paris* de Jean Yanne. Une partie du Reflux vient d’une France extraordinairement difficile à administrer : procédures appliquées avec un zèle destructeur, horaires respectés exactement, formulaires manquants, normes techniquement pertinentes, responsabilités que personne ne veut endosser, entreprises capables de facturer chaque contrainte et problèmes impossibles à distinguer d’un sabotage. Garder cependant la noirceur : la bureaucratie comique existe à côté des camps, des disparitions et des morts.
+
+  ## Épée et bouclier
+
+  Formulation centrale : « La France libre conserve l’épée ; la Résistance intérieure tient le bouclier. » Variante : « L’épée empêche l’Occupant de gagner définitivement la guerre. Le bouclier l’empêche de profiter pleinement de ce qu’il a conquis. » Les deux sont insuffisants séparément. La Libération devient possible lorsque leurs effets se rejoignent.
+
+  ## Dassault Aviation et Dassault Systèmes
+
+  Dassault Aviation conserve le rôle du Peugeot contemporain. Éric Trappier et la maison Dassault restent assez longtemps pour protéger installations et salariés. Le sabotage est progressif, défendable techniquement et ne doit pas offrir immédiatement un motif simple de saisie totale : rendements dégradés, délais, outillages indisponibles, documentations incomplètes mais exactes, spécialistes absents, exigences de certification et production juste suffisante pour maintenir l’entreprise en place.
+
+  Dassault Systèmes est stratégique sans devenir une arme magique : aucun bouton ne permet de « couper le monde ». Son pouvoir vient de sa compréhension des flux industriels mondiaux. Favoriser les environnements alliés et rendre ceux de la sphère occupée plus chers à maintenir, plus lents à qualifier et moins dignes de confiance. Les effets se composent sur plusieurs années et à l’échelle mondiale.
+
+  Garder le personnage composite du responsable Infrastructure/Data Centers des *Passages* : petite équipe, responsabilité énorme, connaissance concrète des achats, capacités de calcul, réseaux, déploiements, sécurité et priorités ; sabotage indiscernable du travail normal ; vie privée ordinaire. Principe : « Il n’a jamais arrêté de faire son travail. Il a seulement cessé de le faire pour eux. » Il rentre chez lui le soir.
+
+  ## De Villiers, Lecornu et Saadé
+
+  Ne pas donner à Pierre de Villiers un arc de rédemption. Il peut demeurer cohérent : il a accepté l’armistice parce qu’il estimait la métropole incapable de défendre militairement une autre politique. Sa prémisse meurt lorsque l’Occupant n’est plus capable de reprendre le contrôle de ce qu’il abandonne ; le rapport de forces change, pas nécessairement l’homme.
+
+  Conserver la séquence Bayrou-Lecornu. Bayrou est le premier vice-président du Conseil en 2026, puis démissionne en janvier 2027 à propos des travailleurs contraints sans nécessairement rejoindre la France libre. Lecornu le remplace et obtient un accord objectivement meilleur ; ce succès le rend indispensable. Il devient le Laval de l’uchronie : chaque concession améliorée renforce sa conviction que sa présence évite pire. Au Reflux, sa compétence perd sa raison d’être parce que l’Occupant cède sans négociation ce qu’il n’a plus les moyens de tenir.
+
+  Ne pas chercher un Darlan ministériel. Rodolphe Saadé occupe une fonction grise sans portefeuille : flotte mondiale, logistique, ports, médias, actifs hors métropole et interlocution avec les deux France comme avec les puissances étrangères. À l’Épuration, il doit être presque possible qu’il soit décoré et poursuivi dans la même semaine.
+
+  ## Libération et réunification
+
+  Rufo n’est pas un de Gaulle mimétique. Elle est la ministre obscure qui a refusé l’armistice et construit cinq ans durant un État combattant mondial. Après la victoire, elle découvre que ses institutions ont leurs intérêts propres et que sa légitimité de guerre ne règle pas le droit constitutionnel. Macron peut encore détenir un titre constitutionnel que la France libre a prétendu défendre ; la querelle doit rester sérieuse.
+
+  Au retour, Londres ne ferme pas simplement, Cayenne ne redevient pas une préfecture lointaine, Saint-Denis ne rend pas sans discussion les compétences acquises, Nouméa et Papeete ont exercé une souveraineté pratique et les relais de New York, Washington, Marrakech, Abidjan, Libreville, Dubaï, Abu Dhabi et Tel Aviv ne disparaissent pas d’un coup. La France libérée doit être plus polycentrique que celle de 2026.
+
+  Deux États français ont cinq années d’existence, avec fonctionnaires, règles, dettes, tribunaux, systèmes informatiques, archives, commandements, engagements internationaux, carrières et habitudes de décision. La France nouvelle doit les fusionner. Des organismes de l’État d’armistice survivent après démocratisation : outils ferroviaires de Castex, mécanismes énergétiques de Fontana, coordination industrielle de Caine, contrôles de prix de Guetté, représentations salariales, Agora privée de sa surveillance et outils de rationnement ou d’accès aux services. Les structures ultramarines, cyber, spatiales, de renseignement, de financement et d’achats internationaux de la France libre survivent aussi. L’origine d’une institution ne suffit jamais à décider de sa conservation.
+
+  ## Épuration
+
+  Ne jamais écrire « l’Épuration » comme un processus unique. Prévoir au minimum : épuration sauvage, pénale, administrative, économique et médiatique. Éviter deux erreurs symétriques : considérer que tout fonctionnaire resté en poste est coupable, ou accepter automatiquement l’argument « je suis resté pour limiter les dégâts ». Question directrice : « Qui pouvait dire non, quand pouvait-il le dire, et qu’a-t-il fait lorsqu’il le pouvait ? » Les départs de Bayrou, Berger, Cazeneuve ou Lecointre servent de points de comparaison sans devenir des frontières morales universelles.
+
+  Le procès de Lecornu est un grand moment de l’après-guerre : chaque décision de l’accusation doit trouver dans la défense l’exigence plus dure qu’elle a remplacée. Nicolas Lerner est presque insoluble : son appareil a protégé des individus contre des listes étrangères, conservé des traces utiles et empêché des interventions directes, mais a aussi centralisé les informations qui ont rendu d’autres arrestations plus efficaces. Les archives doivent être nécessaires pour le juger. Valette et les responsables directs des brigades, camps, tortures ou disparitions relèvent, eux, de crimes dont la matérialité ne dépend pas d’un débat sur l’accommodement.
+
+  Les grands patrons restent gris. Les critères sont matériels : localisation des actifs, déplacement possible du capital humain, nécessité de poursuivre un service vital, rôle dans les chaînes mondiales et rapports avec les deux États. Conserver notamment Trappier, Daloz, Saadé, Pouyanné, Faury, Andriès, Fontana, Heydemann, Bouygues, la grande distribution, Niel et Mistral comme cas irréductibles à un classement moral préalable.
+
+  L’Épuration médiatique est la première où presque tout est archivé. Les émissions, messages et clips peuvent être recherchés automatiquement. La responsabilité morale d’un propagandiste ne devient pourtant pas automatiquement la culpabilité pénale d’un meurtrier : les procureurs doivent établir les liens entre parole, connaissance, fonction, désignation des cibles et crimes. Motif récurrent : « Les mots des salauds arment les bras des imbéciles ; les données leur donnent l’adresse. » Ne pas en faire une règle juridique.
+
+  La fraction ralliée de LFI a pu obtenir des résultats sociaux réels et participer à la construction d’un appareil autoritaire. Son épuration est d’abord politique et historique ; certaines institutions peuvent survivre. Mélenchon peut leur répondre : « Vous avez gardé nos mots et abandonné nos principes. »
+
+  ## Ton et dernière image
+
+  Mélanger la mécanique impersonnelle de Wells, l’impossibilité yannienne d’administrer proprement une société française complexe, les choix irréversibles de *L’Armée des ombres* et le droit administratif de l’après-guerre. Éviter tout triomphalisme et toute fausse équivalence : la dissymétrie des responsabilités doit demeurer nette.
+
+  Ne pas terminer sur la foule parisienne. Terminer sur les archives : armoire numérique, salle sécurisée ou serveurs contenant cinq années d’actes de l’État d’armistice, de communications avec l’Occupant et de dossiers de sécurité. Les magistrats disposent enfin de ce qui manquait pendant la guerre : le temps.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - politique
+  - militaire
+  - institutionnelle
+  - infrastructurelle
+  - sociale
+  tonalites:
+  - ambigue
+  - tragique
+  - satirique
+editorial:
+  question_centrale: >-
+    Que devient une République lorsque la puissance qui la dominait se retire avant
+    que les institutions, les responsabilités et les compromis nés de l’Occupation aient disparu ?
+  singularite: >-
+    La Libération découle moins d’un retournement politique que de l’incapacité croissante
+    de l’Occupant à exploiter une économie mondiale rendue hostile par la résistance des flux,
+    tandis que la victoire oblige à réunifier deux États français concurrents.
+  conflit_structurant: >-
+    Vaincre l’Occupant ne suffit pas : il faut décider quelles personnes, quelles institutions
+    et quelles obligations peuvent survivre au système qui les a produites.
+  motifs: []
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - etat-darmistice
+  - la-france-libre-en-archipel
+  - la-guerre-des-infrastructures
+  - les-passages
+  - les-passages-ceux-qui-acceptent
+  - les-passages-ceux-qui-tentent-de-vivre
+apport_original: >-
+  Faire de la Libération non une victoire militaire ajoutée à la fin du récit, mais la conséquence
+  de cinq années de résistance industrielle, numérique, administrative et sociale qui rendent la
+  conquête inexploitable ; puis traiter la victoire comme le début d’un problème plus difficile :
+  réunifier deux États français, épurer sans effacer l’administration et déterminer ce qui peut
+  survivre aux régimes qui l’ont créé.

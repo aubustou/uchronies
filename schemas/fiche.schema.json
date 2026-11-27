@@ -8,7 +8,7 @@
   "required": ["schema_version", "numero", "slug", "titre", "resume", "date_divergence", "precision_date", "source_idee", "publication", "classement", "relations"],
   "properties": {
     "schema_version": {"const": 2},
-    "numero": {"type": "string", "pattern": "^[0-9]+$"},
+    "numero": {"type": "string", "pattern": "^(0|[1-9][0-9]*)-(0|[1-9][0-9]*)$"},
     "slug": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
     "titre": {"type": "string", "minLength": 1},
     "resume": {"type": "string", "minLength": 1, "maxLength": 400},

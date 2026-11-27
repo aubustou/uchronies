@@ -1,0 +1,191 @@
+schema_version: 2
+numero: "6-42"
+slug: la-grande-guerre-francaise
+titre: La Grande Guerre française
+resume: >-
+  Du 28 juin 1914 au 28 juin 1919, la France de Napoléon IV affronte l’Allemagne
+  constitutionnelle. Son offensive par la Belgique échoue à décider la guerre.
+  Le Royaume-Uni reste neutre ; la sortie russe et la contre-offensive allemande
+  provoquent la défaite française, l’abdication et une paix imposée.
+date_divergence: '1914-06-28'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 28 juin 1914, à Sarajevo, Gavrilo Princip assassine l’archiduc
+  François-Ferdinand, héritier du trône austro-hongrois, et son épouse Sophie.
+  L’attentat déclenche une crise entre l’Autriche-Hongrie et la Serbie,
+  bientôt étendue aux grandes puissances européennes.
+
+  Dans cette histoire, la France est toujours gouvernée par Napoléon IV,
+  fils de Napoléon III, dont la dynastie a survécu à la crise franco-allemande
+  de 1870. Depuis 1849, l’Allemagne est une fédération constitutionnelle issue
+  du Parlement de Francfort. Napoléon IV a maintenu une entente avec la
+  monarchie britannique et rapproché son Empire de la Russie, mais plusieurs
+  décennies de militarisation et de nationalisme ont aggravé les tensions
+  franco-allemandes.
+
+  L’Allemagne soutient l’Autriche-Hongrie face à la Russie. La France mobilise
+  ses forces aux côtés de Saint-Pétersbourg. Sous la pression de l’état-major
+  et des milieux nationalistes, Napoléon IV autorise en août 1914 une offensive
+  française à travers la Belgique neutre, destinée à contourner les défenses
+  allemandes et à menacer la région industrielle de la Ruhr.
+
+  Le gouvernement britannique condamne la violation de la neutralité belge,
+  mais conserve sa neutralité après avoir reçu de Paris des garanties
+  concernant l’indépendance belge, l’évacuation future du territoire et la
+  sécurité des ports de la Manche. La Belgique résiste néanmoins à l’invasion.
+
+  L’offensive française obtient des succès initiaux avant de s’enliser.
+  En 1915, l’Italie rejoint la France et la Russie contre l’Autriche-Hongrie.
+  La guerre s’étend et devient une confrontation industrielle et démographique
+  dont l’Allemagne dispose des ressources les plus importantes.
+
+  En 1917, les révolutions russes désorganisent le front oriental. Les
+  bolcheviks prennent le pouvoir et engagent la Russie soviétique dans des
+  négociations de paix avec les puissances centrales. Après la sortie russe
+  de la guerre, l’Allemagne peut transférer une partie de ses forces vers l’Ouest.
+
+  Sans blocus naval britannique contre l’Allemagne, sans corps expéditionnaire
+  britannique et sans intervention américaine, la France doit soutenir presque
+  seule le front occidental. En 1918, une grande contre-offensive allemande
+  repousse les forces françaises et pénètre en France.
+
+  La crise militaire provoque l’effondrement politique du Second Empire.
+  Napoléon IV abdique à la fin de 1918 pour éviter une guerre civile.
+  Un gouvernement provisoire organise la transition républicaine et prépare
+  une assemblée constituante réunie à Vichy, à l’écart des troubles parisiens.
+
+  Le scénario s’achève le 28 juin 1919 par la signature d’un traité de paix
+  imposant à la France des réparations, des limitations militaires et des
+  pertes territoriales, notamment en Alsace-Moselle. L’Allemagne constitutionnelle
+  sort victorieuse mais épuisée du conflit, tandis que la France doit
+  reconstruire ses institutions après la disparition des Bonaparte.
+notes_conception: |-
+  ## Continuité et période
+
+  Quatrième épisode du cycle « L’origine du mal », du 28 juin 1914 au
+  28 juin 1919. Il reprend l’état final de « L’Empire et la nation », arrêté
+  au 27 juin 1914. La date d’ouverture est celle de Sarajevo, non une nouvelle
+  divergence indépendante : l’Allemagne s’est unifiée autour de la Constitution
+  de Francfort en 1849, la réforme Niel renforcée date de 1867, la crise
+  franco-allemande autour de 1870 s’est conclue par une paix négociée et
+  Napoléon IV a succédé à son père en 1873. L’Alsace-Moselle est encore française.
+
+  ## La crise de juillet 1914
+
+  Conserver l’assassinat de François-Ferdinand par Gavrilo Princip et les
+  principales tensions austro-serbes. Reconstituer néanmoins les alliances
+  et les décisions à partir de la situation alternative. L’Allemagne
+  constitutionnelle n’est pas nécessairement pacifiste et l’Autriche-Hongrie
+  conserve ses ambitions balkaniques. Consolider le raccord hérité de l’épisode
+  précédent : Bosnie, conflit avec la Serbie et alliance allemande doivent
+  résulter de l’évolution de l’Europe centrale depuis 1849.
+
+  Napoléon IV doit être confronté à des choix diplomatiques et militaires
+  qu’il peut hésiter à approuver. Ne pas lui attribuer artificiellement une
+  volonté personnelle de guerre totale. Il reste responsable des décisions
+  qu’il finit par autoriser.
+
+  ## L’offensive française et la Belgique
+
+  Établir les objectifs militaires précis de l’offensive : passages belges,
+  Liège, Aix-la-Chapelle, Cologne et approches de la Ruhr. Tenir compte des
+  fortifications, du Rhin, des réseaux ferroviaires et du ravitaillement.
+
+  La France viole effectivement la neutralité belge. Les garanties données
+  à Londres ne rendent pas cette violation légitime et ne privent pas la
+  Belgique de son droit à résister.
+
+  ## La Grande-Bretagne et les États-Unis
+
+  Le Royaume-Uni demeure neutre malgré une grave crise diplomatique.
+  Construire les divisions du cabinet britannique, le rôle des garanties
+  françaises et les pressions de l’opinion publique. Maintenir la possibilité
+  de sanctions ou d’un durcissement britannique, sans imposer une entrée en guerre.
+
+  Les États-Unis ne deviennent pas belligérants. Ne pas leur attribuer
+  automatiquement les mêmes décisions diplomatiques, financières ou
+  commerciales que dans l’histoire réelle.
+
+  ## L’Italie et la Russie
+
+  Conserver l’opportunisme italien et ses revendications contre
+  l’Autriche-Hongrie. L’entrée en guerre de l’Italie doit avoir des conséquences
+  militaires réelles sans résoudre le déséquilibre industriel franco-allemand.
+
+  Faire se produire les révolutions russes de 1917, l’arrivée des bolcheviks
+  au pouvoir et une paix orientale comparable dans sa fonction à Brest-Litovsk.
+  Les mécanismes politiques et militaires de cette trajectoire doivent être
+  reconstruits, non simplement déclarés identiques à ceux de notre histoire.
+
+  ## La guerre industrielle
+
+  Comparer les capacités démographiques et productives des belligérants :
+  charbon, acier, chimie, obus, artillerie, transports, aviation, chars et
+  carburants. Préserver la supériorité structurelle de l’industrie allemande,
+  sans supposer que sa victoire est automatique.
+
+  Étudier les effets de l’absence du blocus britannique, la possibilité
+  d’importations allemandes, la pression sur l’économie française, les pertes
+  humaines, le rationnement et les mouvements sociaux.
+
+  L’Allemagne doit réussir sa reconquête par des campagnes militaires concrètes.
+  Ne pas décréter la rupture française de 1918 sans reconstituer les opérations,
+  les pertes et les problèmes de commandement.
+
+  ## La chute de Napoléon IV
+
+  Napoléon IV, né en 1856, a soixante-deux ans en 1918. Préserver sa personnalité
+  et faire de son abdication une décision politique destinée à permettre
+  l’armistice et à prévenir une guerre civile.
+
+  Étudier les responsabilités de l’état-major, des ministres, du Parlement
+  et du souverain dans la conduite de la guerre. Ne pas absoudre Napoléon IV
+  de sa responsabilité politique, mais ne pas transformer son abdication
+  en simple fuite.
+
+  ## Le traité de paix de 1919
+
+  Reconstituer les exigences allemandes, les revendications belges, la médiation
+  britannique éventuelle, les réparations, les limitations militaires et les
+  modifications frontalières.
+
+  L’Alsace-Moselle n’ayant pas été annexée par l’Allemagne en 1871 dans cette
+  continuité, sa cession de 1919 constitue une conquête nouvelle, non une
+  restitution.
+
+  Ne pas reproduire mécaniquement toutes les clauses du Versailles historique.
+  Les conditions doivent refléter les intérêts réels des vainqueurs et les
+  responsabilités de la France dans la guerre.
+
+  ## Limite chronologique impérative
+
+  Terminer le 28 juin 1919, avec la signature du traité et l’installation des
+  conditions institutionnelles de l’après-guerre. Ne pas développer la crise
+  des années 1920, la Grande Dépression ni la prise du pouvoir nationale-socialiste.
+  « La République de Vichy » reprend le 29 juin 1919.
+entites:
+  personnages:
+    - napoleon-eugene-louis-bonaparte
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - militaire
+    - politique
+    - economique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

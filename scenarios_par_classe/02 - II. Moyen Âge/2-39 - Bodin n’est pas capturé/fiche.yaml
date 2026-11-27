@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "2-39"
+slug: bodin-nest-pas-capture
+titre: Bodin n’est pas capturé
+resume: L’insurrection de 1072 tient.
+date_divergence: '1072'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1072, Constantin Bodin de Duklja échappe à la défaite et à la capture qui interrompent son rôle dans l’insurrection slave contre Byzance.
+notes_conception: Faire de Duklja le noyau possible d’un grand État balkanique occidental.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,79 @@
+schema_version: 2
+numero: "1-144"
+slug: les-livres-de-quierzy
+titre: Les livres de Quierzy
+resume: >-
+  Vers 845, à Mayence, un atelier qui imprime sur papier met au point des
+  caractères métalliques mobiles. En 849, au concile de Quierzy, quand les
+  écrits de Gottschalk d'Orbais sont condamnés au bûcher, des éditions
+  imprimées de sa défense circulent déjà dans plusieurs royaumes carolingiens.
+date_divergence: "0845"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 845, à Mayence, en Francie orientale, un atelier qui imprime sur papier à
+  l’aide de planches de bois gravées met au point des caractères métalliques
+  mobiles pour composer les textes à partir de lettres réutilisables. En 849,
+  lorsque le concile de Quierzy, en Francie occidentale, condamne le moine
+  Gottschalk d’Orbais pour sa doctrine de la prédestination et lui fait brûler
+  ses écrits, des éditions imprimées de sa défense circulent déjà dans plusieurs
+  royaumes carolingiens. Les condamnations publiques et les bûchers de livres se
+  multiplient. Des évêques et des princes rivaux protègent les ateliers qui
+  défendent leur camp, contestent les condamnations prononcées chez leurs
+  voisins et finissent par se faire la guerre au nom de la foi.
+notes_conception: |-
+  - **La commande de Charlemagne prépare l’invention.** Les écoles et les
+    évêchés veulent des textes corrigés. Avec une planche gravée, une
+    correction peut obliger l’atelier à refaire toute une page. Avec des lettres
+    mobiles, il peut reprendre quelques lignes et recomposer la page suivante
+    avec les mêmes caractères. Les commandes de la réforme carolingienne
+    donnent du travail aux ateliers qui sauront le faire.
+  - **Le bûcher devient lui-même un imprimé.** Sur la place, on lit la
+    condamnation avant de jeter les livres au feu. La semaine suivante, un
+    atelier de l’autre côté de la frontière imprime la défense du moine avec le
+    texte de la condamnation en regard. Le lecteur peut comparer les deux. Les
+    partisans de Gottschalk vendent le livret sous un titre que tout le monde
+    retient, *Le livre qu’on a brûlé à Quierzy*.
+  - **La guerre commence quand il faut choisir à qui obéir.** Un évêque dépose
+    un abbé qui a fait distribuer le livret. Le comte dont dépend l’abbaye
+    maintient l’abbé en place et se réclame d’un autre concile. Deux autorités
+    revendiquent alors le droit de nommer le même homme et de disposer des
+    revenus de l’abbaye. Quand le roi intervient, il trouve des adversaires qui
+    ont déjà fait imprimer les raisons pour lesquelles ils lui désobéissent.
+  - **Le livre du crocodile.** Il faut une mention du livre du crocodile dans ce volet.
+lieux_divergence:
+  - nom: Mayence, Allemagne
+    latitude: 50.0
+    longitude: 8.2667
+  - nom: Quierzy, France
+    latitude: 49.5667
+    longitude: 3.0333
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - religieuse
+    - institutionnelle
+    - culturelle
+  tonalites:
+    - tragique
+entites:
+  personnages:
+    - hincmar-de-reims
+  personnages_libres:
+    - Gottschalk d'Orbais
+    - le libraire de Quierzy
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - la-fortune-du-papetier
+    - le-monde-sous-les-ruines
+    - la-commande-de-bagdad

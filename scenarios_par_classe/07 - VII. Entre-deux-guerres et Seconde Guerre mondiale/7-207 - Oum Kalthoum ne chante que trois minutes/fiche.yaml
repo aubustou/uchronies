@@ -1,0 +1,44 @@
+schema_version: 2
+numero: "7-207"
+slug: oum-kalthoum-ne-chante-que-trois-minutes
+titre: Oum Kalthoum ne chante que trois minutes
+resume: En 1934, la radio nationale égyptienne impose des chansons courtes enregistrées. Oum Kalthoum devient une vedette du disque, du cinéma et de la scène, mais ses longs récitals ne façonnent plus une écoute arabe de masse.
+date_divergence: "1934"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1934, lors de la création de la radiodiffusion nationale égyptienne au
+  Caire, les responsables de la programmation imposent à Oum Kalthoum et aux
+  autres chanteurs un format radiophonique limité à de courtes pièces enregistrées,
+  inspiré de la durée des disques commerciaux, au lieu de diffuser de longs
+  concerts en direct. Privée de la retransmission mensuelle de ses récitals, qui
+  contribua historiquement à faire d’elle une figure majeure de la culture arabe,
+  Oum Kalthoum développe une carrière centrée sur le disque, le cinéma et les
+  spectacles publics, tandis que les habitudes d’écoute du monde arabe évoluent
+  autour de programmes musicaux plus courts.
+notes_conception: >-
+  Ici, c’est la durée qui change la musique. Étudier les traditions d’improvisation,
+  l’interaction avec le public, le tarab et la radio comme institution culturelle
+  commune à des sociétés séparées par des frontières. Ne pas faire disparaître les
+  longues formes musicales de la scène : elles perdent surtout leur principal moyen
+  de diffusion de masse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - culturelle
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,72 @@
+schema_version: 2
+numero: "7-33"
+slug: le-normandie-devient-le-navire-de-la-france-libre
+titre: Le Normandie devient le navire de la France libre
+resume: Le 9 février 1942, une interruption du chantier évite l’incendie du Normandie à New York. Converti en Lafayette sous commandement américain, il transporte les troupes alliées et donne aux Français libres une vitrine de souveraineté dont les comptes, les statuts coloniaux et la mémoire révèlent les limites.
+date_divergence: '1942-02-09'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Au quai 88 de New York, un surveillant interrompt les travaux au chalumeau le 9 février 1942 et fait déplacer les matériaux combustibles : le départ de feu reste maîtrisé. Après une conversion retardée et sécurisée, le Lafayette commence ses transports sous commandement américain. Le protocole fictif du 24 septembre 1942 accorde aux Français libres un détachement et une représentation symbolique, sans transférer la propriété ni le pouvoir de choisir les routes. De Gaulle transforme cette présence en instrument de propagande auprès du public américain, sans avancer la reconnaissance du Gouvernement provisoire, maintenue au 23 octobre 1944.
+
+
+  De juillet 1942 à décembre 1945, le navire assure dans cette branche 484 000 passages militaires, dont 305 000 acheminements vers les théâtres d’opérations : ces comptes incluent des voyages répétés des mêmes personnes. L’axe New York–Grande-Bretagne domine, avec des rotations vers Casablanca. Jean Le Goff, Armand Le Cavelier, Ruth Feld et Abdelkader Ouachera font apparaître les contraintes techniques, les arbitrages de propagande et les inégalités que le pavillon ne supprime pas.
+
+
+  Restitué à l’exploitation française en 1946 et remis en service commercial en 1948, le Normandie mobilise des crédits au détriment d’autres investissements. Retiré du service en 1958, il devient au Havre un musée partiellement ouvert le 18 juin 1962. Sa conservation sauve une mémoire du travail et de la coopération alliée, mais ne réconcilie ni les comptes publics ni les expériences coloniales avec le récit d’une souveraineté retrouvée.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - militaire
+  - infrastructurelle
+  - economique
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Grand salon du Lafayette (ex-Normandie), quai 88, New York, États-Unis
+  latitude: 40.76649
+  longitude: -73.99986
+editorial:
+  question_centrale: Que vaut une souveraineté rendue visible par un navire dont les routes et les moyens dépendent des Alliés ?
+  singularite: Un paquebot devient un instrument de légitimité par ses transports, ses bureaux et ses images, puis une charge patrimoniale dont la mémoire reste disputée.
+  conflit_structurant: La représentation d’une France indépendante et unie repose sur le commandement américain, des dépenses collectives et des passagers auxquels elle ne reconnaît pas les mêmes droits.
+  motifs:
+  - empire-des-flux
+  - centre-contre-peripherie
+  - victoire-empoisonnee
+entites:
+  personnages:
+  - charles-de-gaulle
+  - franklin-d-roosevelt
+  - robert-grimes-coman
+  - rene-pleven
+  - maurice-dejean
+  - harold-rainsford-stark
+  - jean-le-goff
+  - armand-le-cavelier
+  - ruth-feld
+  - abdelkader-ouachera
+  - francois-darlan
+  - henri-giraud
+  organisations:
+    - forces-francaises-libres
+    - forces-navales-francaises-libres
+    - united-states-navy
+    - comite-national-francais
+    - comite-francais-de-la-liberation-nationale
+    - gouvernement-provisoire-de-la-republique-francaise
+    - compagnie-generale-transatlantique

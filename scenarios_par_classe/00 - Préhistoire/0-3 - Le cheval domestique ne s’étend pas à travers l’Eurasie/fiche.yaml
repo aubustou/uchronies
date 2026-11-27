@@ -1,0 +1,68 @@
+schema_version: 2
+numero: "0-3"
+slug: le-cheval-domestique-ne-s-etend-pas-a-travers-l-eurasie
+titre: Le cheval domestique ne s’étend pas à travers l’Eurasie
+resume: >-
+  En 2200 av. J.-C., une épizootie détruit dans le bassin du Manytch la lignée de chevaux appelée à devenir dominante ; sans cheptel fiable de monte et de traction, l’Eurasie se construit autour des fleuves, des ports et de pouvoirs durablement lents.
+date_divergence: '-2200'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 2200 av. J.-C., une épizootie frappe les troupeaux étroitement gérés du bas Manytch et détruit la lignée dont la sélection devait faire le cheval domestique dominant. Les chevaux sauvages survivent, mais les essais locaux ne réunissent plus durablement docilité, robustesse et fécondité ; le seuil biologique et social d’un élevage de masse n’est jamais franchi.
+
+
+  Les chars légers, les cavaleries et les relais ne deviennent donc pas une infrastructure eurasienne. Les migrations et les conquêtes subsistent, mais elles doivent suivre les bœufs, les cours d’eau, les greniers et les ports. Les empires s’étendent par archipels de villes et de passages plutôt qu’en tenant rapidement les plaines intermédiaires.
+
+
+  Du Bronze ancien à la République française de 2026, le scénario suit les effets de cette lenteur : une Méditerranée et des fleuves plus centraux, des confédérations plus persistantes, une mondialisation maritime précoce, puis des États industriels dont les réseaux modernes conservent la mémoire des anciennes distances.
+lieux_divergence:
+  - nom: Lac Manytch-Goudilo
+    pays: Russie
+    latitude: 46.33583
+    longitude: 42.79944
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: '0'
+  periode: Préhistoire
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - militaire
+  - economique
+  - sociale
+  - institutionnelle
+  - infrastructurelle
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Que devient l’exercice du pouvoir lorsqu’aucune monture fiable ne transforme la distance terrestre en avantage militaire et administratif ?
+  singularite: >-
+    À partir d’une vulnérabilité de la sélection animale autour de 2200 av. J.-C., le récit décrit moins une absence du cheval qu’une Eurasie organisée pendant quatre millénaires par les fleuves, les ports, le crédit et les seuils logistiques.
+  conflit_structurant: >-
+    La lenteur protège des conquêtes éclair, mais elle fait des passages, des greniers et des réseaux des instruments de domination durable.
+  motifs:
+    - centre-contre-peripherie
+    - confederation-instable
+entites:
+  personnages:
+  - jules-cesar
+  - vercingetorix
+  - clovis-ier
+  - louise-michel
+  personnages_libres:
+  - Oren
+  - Makar
+  - Irtam
+  - Araka
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - le-cheval-ne-disparait-jamais-d-amerique

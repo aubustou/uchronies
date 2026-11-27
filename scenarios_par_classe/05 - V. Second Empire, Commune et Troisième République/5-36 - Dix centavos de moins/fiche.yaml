@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "5-36"
+slug: dix-centavos-de-moins
+titre: Dix centavos de moins
+resume: La taxe sur le salpêtre d’Antofagasta n’est pas votée en 1878.
+date_divergence: '1878'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1878, le Parlement bolivien renonce à imposer la nouvelle taxe de dix centavos sur les exportations de salpêtre d’Antofagasta, supprimant le déclencheur immédiat de la crise avec le Chili.
+notes_conception: >-
+  Préserver l’accès bolivien au Pacifique sans supposer l’absence éternelle de rivalités régionales.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

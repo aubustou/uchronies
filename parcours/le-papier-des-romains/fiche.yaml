@@ -1,0 +1,29 @@
+id: le-papier-des-romains
+type: cycle
+titre: Le papier des Romains
+question: >-
+  Que change l’arrivée du papier, puis de l’impression sur bois, dans
+  l’Empire romain et les royaumes qui lui succèdent ?
+resume: >-
+  Quatre prémisses racontent la diffusion du papier de chiffons, puis de
+  l’impression, depuis Alexandrie et Arles à travers l’Empire romain, jusqu’à
+  équiper les écoles de la réforme carolingienne de Charlemagne, les conflits
+  qui s’ensuivent et la bibliothèque de Bagdad.
+niveau_editorial: atelier
+membres:
+- scenario: la-fortune-du-papetier
+  numero: '0'
+  relation: principal
+  role: Un papetier venu de Chine installe la fabrication du papier à Alexandrie, puis à Arles aux moulins de Barbegal.
+- scenario: le-monde-sous-les-ruines
+  numero: '1'
+  relation: principal
+  role: Le poinçon des potiers romains adapté à l’impression sur papier conserve les textes de l’Antiquité et équipe les écoles de Charlemagne.
+- scenario: les-livres-de-quierzy
+  numero: '2'
+  relation: principal
+  role: À Mayence, puis à Quierzy, l’impression de caractères mobiles transforme les condamnations conciliaires en guerres imprimées entre évêques et princes.
+- scenario: la-commande-de-bagdad
+  numero: '3'
+  relation: principal
+  role: À Bagdad, al-Ma’mūn fait cataloguer, traduire et imprimer les éditions reçues, y compris le livret brûlé à Quierzy.

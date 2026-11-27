@@ -1,0 +1,36 @@
+schema_version: 2
+numero: "7-140"
+slug: non-merci-mon-general
+titre: Non merci, mon général
+resume: >-
+  Le 17 juin 1940, Geoffroy Chodron de Courcel refuse de suivre de Gaulle à
+  Londres, privant le général de son premier aide de camp et d’un relais décisif.
+date_divergence: '1940-06-17'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 17 juin 1940 à Bordeaux, lorsque Charles de Gaulle propose à son officier
+  d’ordonnance Geoffroy Chodron de Courcel de l’accompagner immédiatement en
+  Angleterre, celui-ci refuse et maintient son projet de rejoindre son
+  affectation au Levant. De Gaulle part à Londres sans le premier officier qui
+  devait devenir son aide de camp et l’un de ses tout premiers collaborateurs.
+notes_conception: >-
+  Ne pas faire disparaître mécaniquement l’appel du 18 Juin : modifier plutôt
+  le premier réseau humain du général, puis laisser réapparaître cette absence
+  dans sa trajectoire politique et diplomatique ultérieure.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes: [politique, institutionnelle]
+  tonalites: [ambigue]
+relations:
+  variantes: []
+  scenarios_apparentes: []

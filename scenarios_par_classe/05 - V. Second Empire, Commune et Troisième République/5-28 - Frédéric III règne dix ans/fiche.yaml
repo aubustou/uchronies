@@ -1,0 +1,71 @@
+schema_version: 2
+numero: "5-28"
+slug: frederic-iii-regne-dix-ans
+titre: Frédéric III règne dix ans
+resume: >-
+  Le 4 mars 1888, Frédéric III accepte une laryngectomie qui lui sauve la vie
+  mais le prive de sa voix. Pendant dix ans, son règne libéralise prudemment les
+  pratiques du Reich sans l'arracher à la domination prussienne ni désarmer les
+  ambitions de Guillaume II.
+date_divergence: '1888-03-04'
+precision_date: jour
+lieux_divergence:
+  - nom: San Remo, Italie
+    latitude: 43.8159
+    longitude: 7.7766
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 4 mars 1888, après que l'examen histologique a enfin confirmé le cancer du
+  larynx, Frédéric III accepte une laryngectomie complète à San Remo. Il survit,
+  perd presque entièrement la parole et règne jusqu'en 1898. Son gouvernement
+  desserre graduellement l'étau des lois d'exception et contraint les ministres à
+  davantage de comptes rendus, sans abolir la prépondérance prussienne ni faire
+  de l'Empire une démocratie parlementaire.
+notes_conception: >-
+  La survie de Frédéric repose sur une laryngectomie dont le prix humain et
+  politique est central : son silence impose l'écrit, mais ne le transforme pas
+  en démocrate moderne. La libéralisation doit rester graduelle, réversible et
+  combattue par les conservateurs, les pangermanistes et Guillaume II.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - institutionnelle
+    - militaire
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages:
+    - frederic-iii
+    - victoria-princesse-royale
+    - otto-von-bismarck
+    - guillaume-ii
+    - leo-von-caprivi
+    - august-bebel
+  personnages_libres:
+    - Morell Mackenzie
+    - Ernst von Bergmann
+  organisations:
+    - empire-allemand-1871-1918
+    - reichstag-de-l-empire-allemand
+    - royaume-de-prusse
+    - spd
+    - empire-russe
+    - autriche-hongrie
+    - france
+    - royaume-uni
+  lieux:
+    - berlin

@@ -1,0 +1,51 @@
+schema_version: 2
+numero: "3-83"
+slug: louis-xvi-avec-la-personnalite-de-henri-iv
+titre: Louis XVI avec la personnalité d’Henri IV
+resume: >-
+  Doté du pragmatisme énergique et conciliateur d’Henri IV, Louis XVI cherche à
+  transformer la crise des privilèges et des finances en compromis institutionnel
+  sans abandonner la puissance monarchique.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, Louis XVI devient roi de France avec le tempérament pragmatique,
+  énergique, sociable et conciliateur d’Henri IV, souverain qui avait mis fin aux
+  guerres de Religion. Dans un royaume confronté aux privilèges fiscaux, aux
+  résistances parlementaires et à une situation financière difficile, ce nouveau
+  Louis XVI privilégie les compromis négociés, les alliances personnelles et la
+  recherche d’un apaisement durable, plutôt que de laisser les oppositions
+  politiques s’accumuler jusqu’à la crise révolutionnaire.
+notes_conception: |-
+  Henri IV savait négocier, mais aussi réprimer fermement ; il ne devient pas un
+  démocrate du XVIIIe siècle. Son aptitude à concilier les élites ne résout pas à
+  elle seule le problème décisif : faire contribuer fiscalement les privilégiés.
+
+  Explorer une monarchie qui transforme le conflit en compromis institutionnel,
+  notamment à l’approche de 1789. La question n’est pas seulement de savoir si le
+  roi désamorce une révolution, mais ce qu’il accepte de céder pour préserver
+  l’essentiel de son autorité.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - economique
+  tonalites:
+    - optimiste
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

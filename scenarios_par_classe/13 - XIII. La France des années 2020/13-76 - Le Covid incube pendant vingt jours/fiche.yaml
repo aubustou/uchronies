@@ -1,0 +1,56 @@
+schema_version: 2
+numero: "13-76"
+slug: le-covid-incube-pendant-vingt-jours
+titre: Le Covid incube pendant vingt jours
+resume: >-
+  Le SARS-CoV-2 reste silencieux près de trois semaines avant les premiers
+  symptômes. Chaque cas révélé renvoie à des chaînes de contacts déjà dispersées
+  entre pays, et la quarantaine devient une attente longue qui finit par mettre
+  en crise le transport international.
+date_divergence: '2019-12'
+precision_date: mois
+lieux_divergence:
+  - nom: Wuhan, Hubei, Chine
+    latitude: 30.5928
+    longitude: 114.3055
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le SARS-CoV-2 apparu à Wuhan met environ vingt jours à provoquer des symptômes, sans cesser pour autant de se transmettre. Quand un premier malade est hospitalisé, ses contacts directs ont déjà voyagé, travaillé, vu leurs proches et contaminé à leur tour sans savoir qu’ils entraient dans la chaîne.
+
+  Les gouvernements répondent par des quarantaines de plus en plus longues, parce qu’une semaine sans symptôme ne prouve plus rien. Ports, aéroports, équipages et travailleurs saisonniers deviennent les nœuds d’un système de transit qui ne peut plus promettre ni l’arrivée des marchandises ni le retour des personnes. La carte du monde se couvre de couloirs sanitaires, de stations d’attente et de frontières dont personne ne sait quand elles rouvriront.
+
+  Les vaccins ne résolvent pas immédiatement la crise de mobilité : il faut aussi convaincre que l’on n’est pas le début invisible d’une nouvelle chaîne. La mondialisation ne s’effondre pas d’un coup ; elle devient lente, chère et obsédée par le temps qu’elle ne voit pas.
+notes_conception: |-
+  La longue incubation ne doit pas donner au virus des pouvoirs magiques. Il faut fixer une contagiosité, des protocoles de test imparfaits et des règles de sortie de quarantaine crédibles, puis montrer pourquoi ces règles échouent parfois. L’incertitude est le moteur du récit, non une permission d’affirmer que toute circulation s’arrête partout.
+
+  Privilégier les effets sur les gens du transit : marins, étudiants étrangers, travailleurs frontaliers, familles séparées, logisticiens et agents de quarantaine. Leur attente révèle comment une durée biologique peut reconfigurer le commerce et le droit de circuler.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - economique
+    - sociale
+    - infrastructurelle
+    - politique
+  tonalites:
+    - ambigue
+    - tragique
+editorial:
+  question_centrale: Que devient le droit de circuler lorsque personne ne peut prouver assez vite qu’il ne transporte pas encore une maladie ?
+  singularite: La crise ne tient pas à une frontière définitivement fermée, mais à une quarantaine assez longue pour faire de chaque voyage une entreprise incertaine.
+  conflit_structurant: Les États veulent rassurer leurs populations par l’attente, tandis que les travailleurs et les flux dont ils dépendent ne peuvent survivre à une immobilisation sans horizon.
+  motifs:
+    - la-biologie-fait-l-histoire
+    - empire-des-flux
+relations:
+  variantes: []
+  scenarios_apparentes: []

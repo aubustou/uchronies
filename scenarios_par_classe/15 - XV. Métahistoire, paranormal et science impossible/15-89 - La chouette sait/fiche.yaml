@@ -1,0 +1,69 @@
+schema_version: 2
+numero: "15-89"
+slug: la-chouette-sait
+titre: La chouette sait
+resume: >-
+  En juillet 1899, une cérémonie du Bohemian Club établit un véritable contact avec une intelligence non humaine. Des initiés réservent ses révélations sur l’avenir à leur cercle, transformant un divertissement de club en privilège politique et économique.
+date_divergence: 1899-07
+precision_date: mois
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    Le premier contact surnaturel se produit en juillet 1899, au cours d’un rituel théâtral déjà pratiqué auparavant. Cette date est un choix contrefactuel et non une manifestation historique attestée.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En juillet 1899, dans une forêt de séquoias située près du fleuve Russian, dans le comté de Sonoma, en Californie, les membres du Bohemian Club de San Francisco organisent une nouvelle représentation nocturne de la cérémonie de la Cremation of Care, au cours de laquelle ils brûlent symboliquement les soucis du monde. Dans cette histoire alternative, le rituel produit pour la première fois un phénomène surnaturel véritable : plusieurs participants établissent un contact avec une intelligence non humaine capable de leur communiquer des informations sur des événements futurs et d’influencer certaines décisions individuelles. Un petit groupe d’initiés décide de garder cette découverte secrète et de renouveler chaque année le contact durant les rassemblements estivaux du club. Au cours du XXe siècle, des responsables politiques et économiques américains utilisent discrètement les révélations obtenues dans la forêt pour orienter leurs décisions, tandis que le public considère les cérémonies
+  comme de simples divertissements extravagants.
+notes_conception: >-
+  - Déterminer la nature de l’entité contactée, ses motivations et les limites de ses connaissances.
+
+  - Examiner les conditions précises permettant au rituel de fonctionner.
+
+  - Reconstituer la transmission du secret entre les générations de membres.
+
+  - Explorer les décisions politiques et économiques influencées par les révélations obtenues.
+
+  - Déterminer ce que l’entité réclame en échange de ses informations.
+
+  - Étudier la manière dont un groupe d’industriels et de responsables politiques interprète les messages d’une intelligence non humaine.
+
+  - Conserver le contraste entre les cérémonies théâtrales publiques et les pratiques réellement efficaces du cercle intérieur.
+
+  - Explorer pourquoi une société privée transforme une découverte sur la nature du monde en privilège de club plutôt que de la soumettre à une enquête scientifique.
+
+  - Vérifier la scénographie attestée en 1899 avant de lui attribuer tous les éléments de la cérémonie actuelle.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Le contact et ses effets sont surnaturels dans cet univers ; la sociabilité et le rituel historiques ne les prouvent pas. La prémisse n’introduit pas automatiquement des sacrifices humains ni l’initiation de tous les membres au secret.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - economique
+  - religieuse
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Que devient le pouvoir lorsque des informations sur l’avenir sont réservées aux initiés d’un club privé ?
+entites:
+  personnages: []
+  personnages_libres: []
+  organisations:
+  - bohemian-club
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Bohemian Grove, comté de Sonoma, Californie, États-Unis
+  latitude: 38.465
+  longitude: -123.003

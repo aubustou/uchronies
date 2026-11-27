@@ -1,0 +1,112 @@
+schema_version: 2
+numero: "7-24"
+slug: vichy-est-decapite-par-erreur
+titre: Vichy est décapité par erreur
+resume: Le 17 septembre 1943, un bombardement britannique destiné à Saint-Germain-des-Fossés tue par erreur
+  Pétain et Laval à Vichy. Leur succession sous tutelle allemande fragmente le pouvoir sans interrompre
+  la persécution, puis prive la France de leurs procès.
+date_divergence: '1943-09-17'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Dans la nuit du 16 au 17 septembre 1943, douze Lancaster engagés dans une mission
+  fictive contre le nœud ferroviaire de Saint-Germain-des-Fossés suivent un marquage erroné sur Vichy.
+  Le bombardement tue Pétain, Laval, trois autres ministres et des centaines de personnes ; le triage
+  reste utilisable. Les survivants désignent Brinon, avec Bichelonne à la direction administrative, sous
+  surveillance allemande.
+
+
+  La Milice, la police, les préfets et les partis collaborationnistes se disputent fichiers, crédits et
+  réquisitions ; les anciens militaires clandestins cherchent surtout à préserver leurs réseaux. Cette
+  fragmentation ouvre des possibilités de fuite mais nourrit aussi la concurrence répressive. Alger refuse
+  d''hériter de Vichy et prépare le rétablissement républicain, sans libération anticipée.
+
+
+  Après 1944, l''épuration et les restitutions dépendent des administrations compromises et des copies
+  d''archives accumulées pendant la succession. Jusqu''au 17 septembre 1953, les parcours d''Eugénie Chazal,
+  d''Étienne Vialle, d''Antonin Chouvier et de la famille Wajcman confrontent secours, responsabilité
+  et réparation. L''absence des procès de Pétain et Laval alimente une mémoire qui tente de faire oublier
+  les crimes antérieurs au bombardement.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  - militaire
+  tonalites:
+  - tragique
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+notes_conception: La date du 17 septembre 1943 et la mission aérienne sont explicitement fictives dans
+  le chapitre I. Leur précision appartient au récit, non à une opération attestée. La plausibilité opérationnelle
+  du détachement de Lancaster reste à approfondir. Les dates des fiches de personnes réelles restent celles
+  de leurs biographies historiques, indépendamment de leur destin dans cette branche.
+lieux_divergence:
+- nom: Hôtel du Parc, quartier gouvernemental de Vichy, France
+  latitude: 46.12525
+  longitude: 3.4192
+editorial:
+  question_centrale: Que reste-t-il d'un régime persécuteur lorsque ses chefs meurent, mais que ses bureaux
+    et ses fichiers continuent de fonctionner ?
+  singularite: Une erreur de bombardement ouvre une succession disputée sous tutelle allemande ; les copies
+    d'ordres, les secours et les restitutions prolongent cette crise jusqu'à une mémoire privée des procès
+    de Pétain et Laval.
+  conflit_structurant: Les factions disputent le droit de commander au nom de la continuité de l'État
+    ; les résistants et les victimes cherchent à rompre les obéissances sans perdre les preuves ni les
+    services nécessaires à la reconstruction.
+  motifs:
+  - centre-contre-peripherie
+  - homme-providentiel
+entites:
+  personnages:
+  - philippe-petain
+  - pierre-laval
+  - fernand-de-brinon
+  - jean-bichelonne
+  - joseph-darnand
+  - rene-bousquet
+  - otto-abetz
+  - carl-oberg
+  - marcel-deat
+  - jacques-doriot
+  - jean-edouard-verneau
+  - georges-revers
+  - charles-de-gaulle
+  - abel-bonnard
+  - maxime-weygand
+  - jean-moulin
+  - eugenie-chazal
+  - etienne-vialle
+  - antonin-chouvier
+  - salomon-wajcman
+  - ruchla-wajcman
+  - berthe-wajcman
+  - aubert-frere
+  personnages_libres:
+  - Pierre Cathala
+  - Raymond Grasset
+  - Lucien Romier
+  - Eugène Bridoux
+  organisations:
+    - milice-francaise
+    - organisation-de-resistance-de-larmee
+    - comite-francais-de-la-liberation-nationale
+    - conseil-national-de-la-resistance
+    - forces-francaises-de-linterieur
+    - francs-tireurs-et-partisans
+    - gouvernement-provisoire-de-la-republique-francaise
+    - royal-air-force
+    - ss-et-police-allemande-en-france
+    - wehrmacht

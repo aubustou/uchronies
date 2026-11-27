@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "3-25"
+slug: le-shabdrung-regle-sa-succession
+titre: Le Shabdrung règle sa succession
+resume: Pas de mort dissimulée et de réincarnations politiques concurrentes.
+date_divergence: '1651'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Avant sa mort en 1651, Ngawang Namgyal fixe publiquement une règle de succession claire et empêche que son décès soit dissimulé puis exploité par plusieurs lignées de réincarnations rivales.
+notes_conception: Donner au Bhoutan deux siècles supplémentaires de continuité institutionnelle.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

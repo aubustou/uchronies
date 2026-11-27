@@ -1,0 +1,38 @@
+schema_version: 2
+numero: "7-143"
+slug: la-famille-captive
+titre: La famille captive
+resume: >-
+  La famille de Gaulle manque son évacuation de Brest, puis devient en France
+  occupée un moyen de pression permanent contre le chef de la dissidence.
+date_divergence: '1940-06-18'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 18 juin 1940, Yvonne de Gaulle, ses enfants Philippe, Élisabeth et Anne,
+  ainsi que la gouvernante d’Anne, manquent le navire qui devait les évacuer de
+  Brest vers l’Angleterre. Rattrapés en Bretagne par l’avance allemande, ils sont
+  identifiés quelques semaines plus tard comme la famille du général Charles de
+  Gaulle, devenu à Londres le chef de la dissidence française, puis placés en
+  résidence surveillée et utilisés comme moyen de pression par les autorités
+  allemandes et françaises.
+notes_conception: >-
+  Ne pas réduire l’intrigue à une capitulation sentimentale : de Gaulle ne cède
+  pas, mais ses choix publics, les tentatives d’extraction et la propagande de
+  Vichy prennent une dimension intime et cruelle.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes: [politique, sociale]
+  tonalites: [tragique]
+relations:
+  variantes: []
+  scenarios_apparentes: []
