@@ -1,0 +1,65 @@
+schema_version: 2
+numero: "3-140"
+slug: le-roi-prend-les-exclus-a-son-service
+titre: Le roi prend les exclus à son service
+resume: >-
+  Louis XVI protège des communautés protestantes et ouvre à leurs membres des
+  emplois de la Couronne en échange de leur service direct. Leur fidélité au roi
+  les protège, mais les pousse aussi à transformer une faveur révocable en droit
+  opposable à la Couronne.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI succède à Louis XV avec un
+  tempérament inspiré de Seldjouk ibn Duqaq, chef oghouz dont le groupe
+  s'établit à Jand, en Asie centrale, à la fin du Xe siècle. Dans une France où
+  une partie des réformés pratique encore son culte dans la clandestinité,
+  Louis XVI garantit la protection royale à des communautés protestantes et
+  ouvre des emplois de la Couronne à leurs membres en échange de leur service
+  direct.
+notes_conception: |-
+  - Procéder à une greffe de logique de fidélité personnelle au 10 mai 1774. Louis XVI ne connaît ni Seldjouk ibn Duqaq ni Jand ; il emploie les offices, commissions, protections et serments disponibles dans la monarchie française.
+  - Garder cette branche comme une greffe plus spéculative, compte tenu de la minceur du portrait historique disponible. Ne pas attribuer à Seldjouk une psychologie que la source ne permet pas d'établir.
+  - Les communautés protégées ont intérêt à défendre le roi qui leur a ouvert ces places. Elles ont aussi intérêt à transformer cette faveur, qu'un successeur peut retirer, en droit opposable à la Couronne.
+  - Préciser les emplois ouverts, les garanties cultuelles accordées, les obligations de service et les conflits avec les titulaires catholiques, les parlements et le clergé.
+  - Le récit et son état final doivent s'arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - religieuse
+    - politique
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+    - optimiste
+entites:
+  personnages:
+    - louis-xv
+    - louis-xvi
+  organisations:
+    - parlement-de-paris
+  lieux:
+    - chateau-de-versailles
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Nouer émancipation et dépendance personnelle : les protestants obtiennent des
+  protections et des charges par le service royal, puis doivent convertir ce
+  lien privilégié en droit durable sans perdre le protecteur qui le garantit.

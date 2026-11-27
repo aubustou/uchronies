@@ -1,0 +1,56 @@
+schema_version: 2
+numero: "0-13"
+slug: le-jour-ou-toba-se-tait
+titre: Le jour où Toba se tait
+resume: >-
+  Il y a environ 74 000 ans, le système volcanique du Toba ne produit pas sa
+  super-éruption. Les groupes proches conservent leurs territoires et leurs
+  liens ; la divergence mondiale éventuelle naît de continuités régionales
+  modestes plutôt que d'un sauvetage spectaculaire de l'humanité.
+date_divergence: '-74000'
+precision_date: annee
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    La divergence correspond à l'absence de la super-éruption du Toba, au nord
+    de Sumatra, il y a environ 74 000 ans. La date demeure une estimation
+    géologique et ne désigne pas un jour précis du calendrier.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Il y a environ 74 000 ans, au nord de Sumatra, le système volcanique du Toba
+  ne déclenche pas la super-éruption qui, dans notre histoire, a dispersé des
+  cendres sur une grande partie de l'océan Indien et jusque dans le
+  sous-continent indien. Les populations humaines présentes dans les régions
+  exposées poursuivent leur histoire sans les retombées de cet événement.
+notes_conception: |-
+  - Commencer près du volcan, avec des territoires de chasse, de collecte et de circulation qui restent utilisables. Quelques groupes gardent leurs lieux de rencontre et leurs voisins. Des milliers d'années plus tard, ce sont ces liens qui peuvent avoir fait bifurquer les routes de peuplement.
+  - En Inde centrale, la continuité des outils de pierre à Dhaba de part et d'autre de l'éruption invite à chercher un effet plus fin qu'un effondrement général. Un groupe qui ne se disperse pas peut compter s'il occupe un passage fréquenté, sans devenir pour autant l'ancêtre unique d'une population future.
+  - L'hypothèse d'un quasi-anéantissement mondial de Sapiens par Toba est contestée. Partir de conséquences régionales et laisser leur ampleur se construire au fil des générations plutôt que présenter l'absence d'éruption comme le sauvetage certain de l'espèce.
+  - Distinguer les effets des cendres, des aérosols, du climat et des perturbations écologiques. Leur absence n'améliore pas uniformément toutes les régions et ne suspend ni les autres variations climatiques ni les risques ordinaires du Pléistocène.
+  - Construire les conséquences par les réseaux : maintien d'un mariage, d'un échange de matière lithique, d'une route côtière ou d'un lieu de rassemblement. La branche devient lisible lorsque plusieurs petites continuités finissent par se renforcer.
+  - Ne pas attribuer sans preuve une identité biologique ou culturelle précise aux groupes vivant près de Toba. Le récit peut suivre des humains sans résoudre artificiellement toutes les incertitudes du peuplement régional.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: '0'
+  periode: Préhistoire
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - sociale
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Retirer Toba sans reprendre le récit contesté du goulot d'étranglement mondial :
+  la branche mesure comment quelques territoires, passages et relations qui ne
+  sont pas interrompus peuvent infléchir lentement les peuplements futurs.
