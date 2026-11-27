@@ -1,0 +1,53 @@
+schema_version: 2
+numero: "3-90"
+slug: le-roi-soleil-deuxieme-service
+titre: Le Roi-Soleil, deuxième service
+resume: >-
+  Louis XVI reçoit la discipline, l’ambition et la conception personnelle du
+  pouvoir de Louis XIV, et tente de sauver par davantage de centralisation un
+  système monarchique arrivé à l’épuisement.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI devient roi de France avec la
+  personnalité autoritaire, disciplinée, ambitieuse et attachée au prestige
+  monarchique de Louis XIV. À la tête d’un royaume confronté à des difficultés
+  financières croissantes et à la contestation des privilèges fiscaux, il prend
+  directement le contrôle de son gouvernement, refuse de partager durablement son
+  autorité avec les parlements et entreprend de restaurer la puissance de l’État
+  par la centralisation, le contrôle de la noblesse et la grandeur extérieure.
+notes_conception: |-
+  Louis XIV a contribué à construire le système dont cette branche hérite : un
+  tempérament parfaitement adapté à son apogée doit maintenant affronter son
+  épuisement financier et institutionnel. Le pouvoir personnel peut accélérer les
+  réformes sans savoir négocier leur légitimité.
+
+  La guerre et le prestige extérieur risquent d’accroître encore la dette. La
+  rencontre avec d’éventuels États généraux constitue le test décisif : ce roi
+  reconnaît-il qu’une autre monarchie devient nécessaire, ou préfère-t-il rompre
+  l’assemblée ?
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - economique
+    - culturelle
+  tonalites:
+    - tragique
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,61 @@
+schema_version: 2
+numero: "15-73"
+slug: quinze-hommes-chaque-annee
+titre: Quinze hommes chaque année
+resume: >-
+  En 1832, les fondateurs de Skull and Bones organisent une conquête clandestine des institutions américaines par générations successives. Les fidélités universitaires deviennent un réseau capable de coordonner des décisions fédérales par-delà les alternances politiques.
+date_divergence: '1832'
+precision_date: annee
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    Le projet clandestin est adopté lors de la fondation de 1832 ; son influence se construit progressivement avec les carrières de ses initiés.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1832, à l’université Yale, dans le Connecticut, un groupe d’étudiants fonde la société secrète Skull and Bones, destinée à recruter chaque année un petit nombre d’étudiants prometteurs et à entretenir entre ses anciens membres des liens durables. Dans cette histoire alternative, les fondateurs établissent dès 1832 un projet clandestin de conquête progressive des institutions américaines : chaque génération d’initiés doit favoriser l’accession de ses successeurs aux fonctions politiques, financières, judiciaires et militaires les plus influentes. Au cours du XIXe et du XXe siècle, la société devient un réseau institutionnel capable de coordonner discrètement certaines décisions de l’État fédéral, tout en conservant l’apparence d’une association universitaire élitiste.
+notes_conception: >-
+  - Reconstituer les générations successives d’initiés et les réseaux professionnels créés par la société.
+
+  - Explorer les rapports entre fidélités personnelles, carrières individuelles et intérêts institutionnels.
+
+  - Examiner les conflits internes entre membres appartenant à des partis politiques adverses.
+
+  - Déterminer les limites de l’influence réelle du réseau sur les présidences américaines.
+
+  - Étudier les conséquences de l’existence d’une continuité clandestine supérieure aux alternances électorales.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. La société universitaire fondée à Yale en 1832 est historique ; le programme de conquête institutionnelle et la coordination politique de ses anciens membres sont contrefactuels. Leur obéissance, leurs rivalités et l’étendue réelle de leur pouvoir restent à établir dans la branche.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  - economique
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Que reste-t-il de l’alternance quand des adversaires politiques doivent une fidélité supérieure au même réseau d’anciens étudiants ?
+entites:
+  personnages: []
+  personnages_libres: []
+  organisations:
+  - skull-and-bones
+  - universite-yale
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: New Haven, Connecticut
+  latitude: 41.308
+  longitude: -72.928

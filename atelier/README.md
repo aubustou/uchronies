@@ -81,9 +81,9 @@ atelier humain verifier|chrono|comparer  # 6. méthode humaine sans IA (seance-h
 Le dossier de résultats porte le nom du document suivi des douze premiers
 caractères de son empreinte, qui garantit la reprise sur cache. Un document au
 nom générique du corpus (`scenario.md`, `scenario-2.md`, `scenario-complet.md`,
-`developpement.md`) prend en tête le nom de son dossier : `179 - Varron démontre
+`developpement.md`) prend en tête le nom de son dossier : `1-79 - Varron démontre
 les contagions invisibles/scenario.md` donne
-`travail/179-varron-demontre-les-contagions-invisibles-scenario-<empreinte>/`.
+`travail/1-79-varron-demontre-les-contagions-invisibles-scenario-<empreinte>/`.
 Un dossier déjà écrit sous l'ancien nom `scenario-<empreinte>` est repris tel
 quel, avec son cache, sans être déplacé.
 

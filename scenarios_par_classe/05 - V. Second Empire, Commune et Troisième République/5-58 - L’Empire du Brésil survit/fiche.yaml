@@ -1,0 +1,74 @@
+schema_version: 2
+numero: "5-58"
+slug: l-empire-du-bresil-survit
+titre: L’Empire du Brésil survit
+resume: >-
+  La rumeur d’arrestation lancée par les républicains ne convainc pas Deodoro da
+  Fonseca. Le coup de 1889 échoue et la monarchie brésilienne survit en se
+  réformant pour préparer l’accession d’Isabelle.
+date_divergence: '1889-11-14'
+precision_date: jour
+lieux_divergence:
+  - nom: Rio de Janeiro, Brésil
+    latitude: -22.9068
+    longitude: -43.1729
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 14 novembre 1889, les conspirateurs républicains de Rio de Janeiro font
+  circuler une fausse information : le gouvernement aurait ordonné l’arrestation
+  du maréchal Deodoro da Fonseca et de Benjamin Constant. Deodoro est pourtant
+  personnellement attaché à Pedro II et peu disposé à renverser la monarchie.
+  Selon plusieurs récits brésiliens, cette rumeur joue un rôle décisif pour le
+  convaincre de prendre la tête du mouvement militaire du lendemain.
+
+  Dans cette branche, le mensonge voyage mal.
+
+  Avant que les émissaires républicains n’arrivent chez Deodoro, un officier du
+  ministère de la Guerre lui transmet un message officiel concernant une tout autre
+  affaire. Deodoro lui demande directement si un mandat existe contre lui ou contre
+  Benjamin Constant. L’homme, stupéfait, répond que non et fait confirmer
+  l’information par télégraphe.
+
+  Lorsque les conspirateurs arrivent avec leur nouvelle, Deodoro sait qu’ils
+  mentent.
+
+  Il refuse.
+
+  Le mouvement prévu pour le 15 novembre perd le seul officier capable de donner à
+  quelques centaines de soldats mutinés l’apparence d’une décision de l’armée tout
+  entière. Une tentative républicaine a tout de même lieu ; elle est contenue sans
+  grande effusion de sang.
+
+  Pedro II ne peut cependant plus prétendre que rien ne s’est passé. L’épisode
+  révèle l’hostilité d’une partie du corps des officiers, la faiblesse du
+  gouvernement et la nécessité de préparer sérieusement la succession d’Isabelle.
+
+  La monarchie survit donc en se réformant : fédéralisation plus poussée des
+  provinces, clarification du pouvoir civil sur l’armée, élargissement progressif
+  du corps électoral et accession d’Isabelle dans un cadre constitutionnel renforcé
+  après la mort de son père.
+
+  L’Empire brésilien entre dans le XXe siècle non parce que les républicains
+  disparaissent, mais parce que leur premier coup d’État échoue de manière presque
+  ridicule : ils racontent un mensonge à quelqu’un qui vient précisément
+  d’apprendre la vérité.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - politique
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

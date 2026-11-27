@@ -1,0 +1,60 @@
+schema_version: 2
+numero: "3-111"
+slug: le-prophete-de-versailles
+titre: Le Prophète de Versailles
+resume: >-
+  Avec la personnalité fondatrice de Mahomet, Louis XVI rassemble des idées des
+  Lumières en une religion de la raison dont il devient prophète, législateur et
+  chef politique.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, au château de Versailles, Louis XVI succède à Louis XV avec la
+  personnalité de Mahomet, fondateur de l’islam, dont la prédication avait donné
+  naissance à une communauté de croyants, à un ordre juridique et à une puissance
+  politique. Convaincu que les philosophes des Lumières ont découvert les
+  principes dispersés d’une vérité universelle, le roi entreprend de les réunir
+  en une religion de la raison, des lois naturelles, de la justice et du progrès
+  humain, dont il entend devenir le prophète, le législateur et le chef.
+notes_conception: |-
+  La greffe ne se réduit pas à l’énergie ni au talent militaire : elle porte sur
+  la capacité à fonder une communauté religieuse et politique. Louis XVI possède
+  déjà l’État, mais cet État tire sa légitimité d’un catholicisme que sa nouvelle
+  révélation menace directement.
+
+  Rousseau, Voltaire, Diderot et Montesquieu ne forment pas une doctrine commune.
+  Le roi choisit, ordonne et dogmatise leurs désaccords : raison, progrès, justice
+  et instruction deviennent commandements. Église, papauté, clergé, parlements et
+  campagnes doivent réagir à cette hérésie monarchique.
+
+  Suivre la formation de textes, rites, écoles, prédicateurs et droit propre, puis
+  les conflits entre conversion, contrainte et liberté critique. L’égalité
+  spirituelle ne garantit ni l’égalité sociale ni l’abolition de l’esclavage. La
+  succession spirituelle du roi peut enfin dissocier la nouvelle foi de la
+  dynastie qui l’a fondée.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - religieuse
+    - politique
+    - institutionnelle
+    - sociale
+  tonalites:
+    - epique
+    - tragique
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

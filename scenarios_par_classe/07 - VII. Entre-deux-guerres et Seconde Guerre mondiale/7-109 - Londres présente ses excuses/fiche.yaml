@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "7-109"
+slug: londres-presente-ses-excuses
+titre: Londres présente ses excuses
+resume: >-
+  Après le bombardement de 1944, la neutralité saint-marinaise est renforcée internationalement.
+date_divergence: '1944'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Après le bombardement britannique erroné de Saint-Marin en juin 1944, Londres reconnaît publiquement sa responsabilité et soutient après guerre une garantie internationale renforcée de la neutralité saint-marinaise.
+notes_conception: Sanctuariser davantage le territoire.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,181 @@
+schema_version: 2
+numero: "12-29"
+slug: l-ordre-de-cologne
+titre: L’ordre de Cologne
+resume: >-
+  En janvier 2016, après les violences du Nouvel An à Cologne, Merkel impose un pacte de sécurité durable pour préserver sa politique d’accueil. L’État étend ses pouvoirs, mais les enquêtes, les éloignements et la justice pour les victimes ne suivent pas nécessairement.
+date_divergence: 2016-01
+precision_date: mois
+lieux_divergence:
+- nom: Berlin, Allemagne
+  latitude: 52.52
+  longitude: 13.41
+- nom: Gare centrale de Cologne, Allemagne
+  latitude: 50.943
+  longitude: 6.959
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En janvier 2016, en Allemagne, après les agressions sexuelles collectives, les viols et les vols commis autour de la gare centrale de Cologne pendant la nuit du Nouvel An, Angela Merkel estime que les défaillances policières et la perte de confiance dans l’État menacent la survie de son gouvernement et sa politique d’accueil des réfugiés engagée en 2015. Elle obtient de sa coalition CDU-CSU-SPD et des gouvernements des Länder un pacte de sécurité intérieure d’une ampleur inédite : renforcement massif des effectifs policiers et judiciaires, opérations répétées contre les réseaux délinquants, extension des pouvoirs de contrôle et de surveillance, développement de la rétention administrative et pression diplomatique pour obtenir la réadmission des étrangers faisant l’objet d’une mesure d’éloignement. La protection des femmes et la restauration de l’autorité publique deviennent les justifications d’un tournant répressif durable, que la chancelière présente comme la condition du maintien de
+  l’accueil.
+notes_conception: >-
+  ## Aller au-delà du durcissement réel
+
+
+  La divergence porte sur l’ampleur, les moyens et la permanence de la
+
+  répression, pas sur l’apparition de toute réponse politique après Cologne.
+
+  Dans l’histoire réelle, le Bundestag vote le 25 février 2016 un texte
+
+  facilitant l’expulsion des étrangers délinquants et élargissant les motifs
+
+  d’exclusion de la reconnaissance du statut de réfugié. Le pacte décrit
+
+  ici et sa trajectoire durable sont uchroniques.
+
+
+  Merkel prend elle-même la tête de ce tournant. La chancelière qui a défendu
+
+  l’accueil organise la reprise en main et cherche à la rendre compatible
+
+  avec le maintien de sa politique de 2015.
+
+
+  ## Une coalition de motivations
+
+
+  Le moteur politique peut être résumé par cette formule fictive de la
+
+  branche :
+
+
+  > Pour continuer à accueillir, nous devons démontrer que nous pouvons
+
+  > faire respecter nos lois.
+
+
+  Merkel entraîne ainsi une partie des défenseurs de l’accueil, tandis que
+
+  la CSU obtient les instruments qu’elle réclame. Le SPD accepte le pacte
+
+  au nom de la protection des femmes, des services publics et de la lutte
+
+  contre la délinquance. Cette coalition de motivations rend le durcissement
+
+  beaucoup plus solide qu’un simple accès de colère.
+
+
+  L’accord des gouvernements des Länder doit se construire : leurs moyens,
+
+  leurs majorités et leurs compétences ne se confondent pas avec ceux du
+
+  gouvernement fédéral. Un pacte initial ne garantit pas leur soutien à
+
+  chaque extension ultérieure.
+
+
+  ## Les moyens ne produisent pas automatiquement des résultats
+
+
+  La première difficulté est matérielle. Déployer des policiers ne produit
+
+  pas automatiquement des preuves ; prononcer un éloignement ne garantit
+
+  pas son exécution. Les résultats tardent, les dossiers s’accumulent et
+
+  certains États refusent les réadmissions.
+
+
+  Le gouvernement doit choisir entre reconnaître les limites de son
+
+  programme et étendre encore ses pouvoirs. Suivre les recrutements, la
+
+  formation, les capacités judiciaires et les accords diplomatiques avec
+
+  leurs délais. Une annonce massive en janvier n’ajoute pas immédiatement
+
+  des enquêteurs expérimentés ni des audiences disponibles.
+
+
+  Distinguer les personnes suspectées, poursuivies et condamnées, ainsi que
+
+  les décisions administratives et leur exécution. Les objectifs politiques
+
+  doivent rencontrer des dossiers individuels et des résultats mesurables.
+
+
+  ## Trois tensions pour la suite
+
+
+  - **L’accueil sous surveillance.** Les structures d’hébergement et
+    d’intégration deviennent aussi des points de contrôle administratif.
+    Des réfugiés favorables au rétablissement de l’ordre découvrent qu’ils
+    sont eux-mêmes soumis à une suspicion permanente.
+  - **La bataille institutionnelle.** Des Länder, des magistrats et la Cour
+    constitutionnelle contestent certains dispositifs. Le gouvernement
+    commence à présenter ces résistances comme des obstacles à la protection
+    des victimes. Décrire chaque conflit plutôt que supposer que les
+    contre-pouvoirs cèdent tous ensemble.
+  - **Le piège électoral.** L’AfD peut perdre des électeurs satisfaits du
+    durcissement, mais aussi gagner une victoire idéologique : si Merkel
+    adopte une partie de son diagnostic, pourquoi ne pas réclamer davantage ?
+    Ne pas considérer comme acquise l’une ou l’autre de ces évolutions.
+
+  ## Les victimes restent présentes
+
+
+  Certaines victimes soutiennent la fermeté ; d’autres constatent que leur
+
+  affaire reste irrésolue tandis que leur agression sert à justifier des
+
+  mesures toujours plus générales. Conserver leurs démarches, leurs attentes
+
+  et leurs désaccords dans le récit, au-delà de leur rôle de déclencheur.
+
+
+  Le cœur du scénario tient à cet écart : l’État devient beaucoup plus
+
+  puissant sans nécessairement devenir beaucoup plus capable de leur
+
+  rendre justice. L’extension de ses instruments peut durer après la
+
+  disparition de l’urgence qui les a légitimés.
+entites:
+  personnages:
+  - angela-merkel
+  organisations:
+  - gouvernement-federal-allemand
+  - cdu
+  - csu
+  - spd
+  - afd
+  - gouvernements-des-lander
+  - cour-constitutionnelle-federale
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XII
+  periode: La France des années 2010
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Un État peut-il préserver l’accueil en étendant durablement la répression sans confondre sa puissance accrue avec sa capacité à rendre justice ?
+  singularite: >-
+    Merkel conduit elle-même le tournant répressif et lui donne une coalition durable au nom du maintien de l’accueil, tandis que les victimes attendent encore les résultats promis.
+  motifs:
+  - ordre-et-liberte-liberte-et-ordre
+  - etat-et-impossible
+relations:
+  variantes: []
+  scenarios_apparentes: []

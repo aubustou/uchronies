@@ -1,0 +1,99 @@
+schema_version: 2
+numero: "7-88"
+slug: le-proces-du-beau-leon
+titre: Le procès du beau Léon
+resume: 'En mai 1945, le Heinkel de Léon Degrelle s’écrase à Hendaye : arrêté en France, il est rejugé
+  en Belgique. Sa condamnation à mort, commuée en 1947, ouvre vingt ans de conflit sur la justice, les
+  victimes et la tribune offerte au fascisme.'
+date_divergence: 1945-05
+precision_date: mois
+lieux_divergence:
+- nom: Grande plage d’Hendaye, France
+  latitude: 43.3718
+  longitude: -1.78546
+source_idee:
+  type: originale
+  auteur: moi
+entites:
+  personnages:
+  - leon-degrelle
+  - walter-ganshof-van-der-meersch
+  - paul-struye
+  - charles-de-belgique
+  - leopold-iii
+  - armand-delhaye
+  - jules-wauters
+  - madeleine-dricot
+  - pieter-verhaeghe
+  - joseph-delsaux
+  organisations:
+    - rex
+    - institut-national-de-radiodiffusion
+    - conseil-de-guerre-de-bruxelles
+    - auditorat-general
+premisse_complete: 'En mai 1945, un manque de carburant et un vent contraire contraignent le Heinkel de
+  Léon Degrelle à se poser sur la plage d’Hendaye au lieu de gagner l’Espagne. Arrêté et soigné en France,
+  il est remis à la Belgique en septembre. Sa condamnation par contumace de 1944 est reprise contradictoirement
+  devant la justice militaire.
+
+
+  Le procès s’ouvre à Bruxelles le 6 mai 1946 dans cette branche. Degrelle tente de transformer sa défense
+  en campagne politique. L’accusation lui oppose les pièces et la chronologie ; l’INR diffuse des comptes
+  rendus quotidiens sans retransmission continue. Les controverses sur la censure, la place des victimes,
+  les origines catholiques de Rex et la question royale traversent les audiences.
+
+
+  Condamné à mort le 22 novembre 1946, Degrelle épuise les recours. Le 19 décembre 1947, le régent Charles,
+  avec la responsabilité ministérielle du gouvernement et de Paul Struye, commue sa peine en travaux forcés
+  à perpétuité. Le refus de fabriquer un martyr laisse aux familles une survie qu’elles vivent comme une
+  injustice, sans effacer la culpabilité du condamné.
+
+
+  Jusqu’au 8 mai 1965, la détention à Louvain, le travail documentaire des proches de victimes et la lassitude
+  des médias réduisent son audience. Les personnages fictifs Armand Delhaye, Jules Wauters, Madeleine
+  Dricot, Pieter Verhaeghe et Joseph Delsaux en montrent les coûts quotidiens. Degrelle reste détenu,
+  sans repentir, entouré d’un cercle de fidèles ; la Belgique conserve sa trajectoire générale, ses fractures
+  et une mémoire disputée.'
+notes_conception: 'Le dénouement écrit est la commutation du 19 décembre 1947, suivie d’un effacement
+  médiatique relatif jusqu’en 1965, sans disparition du fascisme ni réconciliation imposée aux victimes.
+
+
+  Le chapitre I fixe l’accident fictif au matin du 8 mai 1945. La fiche conserve la précision au mois
+  pour le vol historique : les sources consultées ne permettent pas d’établir unanimement le jour de l’arrivée.
+  Les dates du procès en présence, la remise française, la grâce et le dispositif radiophonique sont uchroniques.
+  Le point cartographique représente la Grande plage, sans prétendre localiser une épave réelle.
+
+
+  L’échelle européenne désigne ici une affaire principalement belge, déclenchée en France et commentée
+  chez ses voisins ; elle ne suppose aucun bouleversement continental. Les cinq personnages privés sont
+  des créations du récit, sans modèle individuel déclaré.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - sociale
+  - culturelle
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Comment juger un propagandiste sans lui offrir une tribune, puis le laisser vivre
+    sans confisquer la justice des victimes ?
+  singularite: 'Le récit suit vingt ans de survie après une grâce contestée : aux performances de l’accusé
+    répondent le travail des preuves, les coûts de la détention et la fatigue des familles.'
+  conflit_structurant: Garanties judiciaires et liberté d’informer contre exploitation fasciste de la
+    publicité ; refus du martyr contre demande d’exécution et égalité des peines.
+  motifs:
+  - ordre-et-liberte-liberte-et-ordre
+  - victoire-empoisonnee

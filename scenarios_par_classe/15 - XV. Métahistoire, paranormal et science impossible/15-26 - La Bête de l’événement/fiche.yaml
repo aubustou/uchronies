@@ -1,0 +1,167 @@
+schema_version: 2
+numero: "15-26"
+slug: la-bete-de-l-evenement
+titre: La Bête de l’événement
+resume: >-
+  Le 14 avril 2020, une formule d’Emmanuel Macron au Financial Times déclenche
+  sans qu’il le sache une suite de crises qui épousent toujours plus précisément
+  l’Apocalypse et les apocryphes. De la cellule de la rue de l’Université à
+  l’Antenne 14, la France devient la greffière d’une fin du monde qu’elle archive
+  sans la comprendre.
+date_divergence: "2020-04-14"
+precision_date: jour
+lieux_divergence:
+  - nom: "Palais de l’Élysée, Paris, France"
+    latitude: 48.8704
+    longitude: 2.3161
+entites:
+  personnages:
+    - emmanuel-macron
+    - leon-xiv
+  personnages_libres:
+    - Anne-Sophie Marchadier
+    - Josiane Eidelman
+    - Hugues Sorre
+    - Camille Rouvray
+    - Béatrice Hersant
+  organisations:
+    - antenne-14
+    - la-famille
+    - falcon-ledger
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 14 avril 2020, au plus fort de la pandémie, Emmanuel Macron prononce devant
+  le Financial Times une formule étrange : « la Bête de l’événement est là, elle
+  arrive ». Elle ne désigne qu’une succession de crises ; personne à l’Élysée ne
+  remarque qu’il vient peut-être de dire la première phrase correcte.
+
+  À partir de 2022, les événements épousent les motifs de l’Apocalypse : un
+  accident nucléaire à Tchernobyl, le 14 octobre 2023, fait tomber l’« étoile
+  Absinthe » sur les eaux par l’armoise attachée au nom du lieu ; un registre de
+  paiement américain, le Falcon Ledger, conditionne peu à peu l’achat
+  et la vente à la main ou au visage ; un essaim de drones autonome, le
+  11 septembre 2026, remplit la fonction des sauterelles de l’Abîme ; les eaux
+  rouges liées à la dégradation de Rytiphlaea tinctoria, observées en Bretagne les
+  25 et 26 octobre 2026 dans les deux branches, deviennent dans celle-ci le premier
+  épisode d’une extension atlantique exceptionnelle, qui entrave la pêche et fait
+  redouter le « tiers de la mer » d’Apocalypse 8:8. Chaque crise demeure explicable ;
+  leur rapprochement devient obsédant, malgré un ordre différent des trompettes.
+
+  De la cellule clandestine de la rue de l’Université à l’Antenne 14,
+  statisticiens, philologues et agents de renseignement comparent les textes
+  grecs, leurs variantes et des images satellites : la bureaucratisation de
+  l’Apocalypse devient une nécessité d’État. Puis la liste des papes de saint
+  Malachie, un faux de la Renaissance, se met elle aussi à correspondre et ruine
+  l’hypothèse d’une prophétie qui s’accomplit. Dans les archives de la Famille,
+  communauté convulsionnaire de l’Est parisien, les services trouvent des cahiers confus
+  annonçant qu’après le jour où « la Bête sera nommée sans être reconnue »
+  commencera le dernier compte.
+
+  En avril 2027, un pronostic déposé sous pli scellé se réalise : un séisme
+  frappe Istanbul dans la fenêtre prévue. Les gouvernements ne commentent plus
+  des coïncidences ; la question devient : la réalité exécute-t-elle les textes,
+  ou les textes disponibles sur la fin du monde obligent-ils la réalité à leur
+  ressembler ? En 2033, la France, greffière d’une apocalypse qui ne fait que
+  s’approcher, tient le registre.
+notes_conception: |-
+  Macron doit rester un déclencheur accidentel. Ne jamais révéler qu’il est
+  sataniste, initié, possédé ou conscient du phénomène. Toute la force du scénario
+  vient de la disproportion entre une formule rhétorique banale et ses
+  conséquences métaphysiques. Plus il demeure rationnel et incrédule, plus la
+  situation fonctionne. Éviter toute satire politique contemporaine : il devient
+  rapidement une fonction narrative, le président qui a déclenché quelque chose
+  qu’il ne comprend pas.
+
+  Les réalisations prophétiques doivent être indirectes et d’abord discutables,
+  rarement des miracles littéraux. Chercher des équivalents modernes qui remplissent
+  une fonction biblique : biométrie pour la marque, monnaie électronique pour
+  l’interdiction d’acheter et vendre, drones pour les sauterelles, catastrophe
+  nucléaire à Tchernobyl pour Absinthe, dégradation d’algues rouges et libération
+  de pigments pour la mer changée
+  en sang. La précision augmente à chaque étape, jusqu’à une prédiction testable
+  faite avant l’événement : ce basculement fait paniquer les États.
+
+  Tchernobyl / Absinthe est un pivot majeur. Ne pas prétendre que « Tchernobyl »
+  signifie exactement « absinthe » : le rapprochement passe par l’armoise, assez
+  proche pour devenir obsédant dans ce contexte. Les observations des 25 et
+  26 octobre 2026 à Logonna-Daoulas et Landévennec sont réelles et communes aux deux
+  branches ; seule leur extension exceptionnelle à partir de 2027 est inventée.
+  Rytiphlaea tinctoria ne doit pas être confondue avec les sargasses tropicales.
+  Introduire l’épisode après les drones du 11 septembre 2026. Les scientifiques
+  comprennent la coloration locale, pas son extension ni sa répétition. Mesurer
+  séparément couleur, surface, durée et manque d’oxygène ; les difficultés de pêche
+  viennent des fermetures locales, des mortalités et de la défiance des marchés,
+  sans toxicité déduite de la couleur. Le « tiers » d’Apocalypse 8:8 doit inquiéter
+  sans devenir une proportion océanique acquise : préciser le périmètre et les
+  limites des cartes. Conserver la discordance avec l’ordre des trompettes.
+  La monnaie électronique américaine doit résoudre de vrais problèmes et ne jamais
+  avoir de motivation religieuse ; la catastrophe politique tient à ce que son
+  évolution logique exige une authentification faciale ou palmaire. Préférer celle-ci
+  à tout implant : la correspondance avec le front et la main devient embarrassante
+  sans devenir caricaturale.
+
+  Saint Malachie sert à casser la première théorie. Accumuler plutôt que résoudre
+  les faibles correspondances de Petrus Romanus : prénom de naissance, origine
+  romaine, fonction antérieure, devise familiale ou circonstances du pontificat.
+  Le Vatican doit résister le plus longtemps, parce que ses historiens savent que
+  le texte est douteux. La Famille doit être une communauté réelle avant la
+  divergence : son matériau décisif vient de cahiers privés, de variantes internes
+  et de transmissions altérées de la branche uchronique. Elle n’a pas tout compris ;
+  ses archives sont utiles parce qu’elles sont fragmentaires, contradictoires et
+  largement fausses.
+
+  La France devient centralement importante grâce à Macron et à ces archives, mais
+  nullement toute-puissante. Les États-Unis, le Vatican, la Russie, Israël, la
+  Chine et d’autres puissances créent leurs propres cellules eschatologiques. La
+  bureaucratisation de l’Apocalypse est un ressort majeur : notes classifiées,
+  tableaux de correspondance, niveaux d’alerte, philologues sous protection et
+  variantes manuscrites traitées comme du renseignement stratégique.
+
+  Ne pas résoudre trop tôt le 666 : les calculs numérologiques produisent surtout
+  du bruit et des faux positifs. Préserver l’ambiguïté entre intervention divine,
+  mécanisme surnaturel impersonnel, causalité informationnelle, simulation ou
+  croyance collective. La tonalité recherchée est une apocalypse authentique avec
+  des acteurs sérieux et des circonstances parfois absurdement administratives ; le
+  comique vient du contraste, jamais des catastrophes elles-mêmes.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - scientifique
+    - religieuse
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - tragique
+editorial:
+  question_centrale: >-
+    Si les récits de la fin des temps deviennent des mécanismes qui contraignent le
+    réel, peut-on les étudier et s’en servir sans les rendre plus vrais encore ?
+  singularite: >-
+    La fin du monde n’est pas révélée par des visions, mais instruite par une
+    administration française qui confronte la critique textuelle, les images
+    satellites et les crises les plus rationnelles du présent.
+  conflit_structurant: >-
+    Les États ont besoin des textes pour prévoir les catastrophes, mais chaque
+    lecture publique ou opération préventive risque de fournir à la réalité un
+    nouveau scénario à accomplir.
+  motifs:
+    - les-savoirs-que-personne-ne-lisait
+    - idee-devenue-institution
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire de la biblique Apocalypse un problème de renseignement et de philologie :
+  les prophéties ne prédisent peut-être rien, elles donnent à la réalité le modèle
+  qu’elle est forcée de rejoindre.

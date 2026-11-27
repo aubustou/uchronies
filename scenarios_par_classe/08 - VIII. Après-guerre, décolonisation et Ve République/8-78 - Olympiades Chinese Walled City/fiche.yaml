@@ -1,0 +1,91 @@
+schema_version: 2
+numero: "8-78"
+slug: olympiades-chinese-walled-city
+titre: Olympiades Chinese Walled City
+resume: >-
+  En 1978, les Olympiades autorisent logements et commerces supplémentaires sur
+  leur dalle. En 2049, tours, marchés et ateliers forment une cité verticale,
+  centre majeur des diasporas asiatiques mais quartier parisien toujours
+  pluriel.
+date_divergence: "1978"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1978, à Paris, dans le 13e arrondissement, les copropriétaires, bailleurs et
+  autorités municipales du quartier des Olympiades, grand ensemble de tours
+  résidentielles et de galeries commerciales construit sur dalle au-dessus de
+  l’ancienne gare de marchandises des Gobelins, adoptent un régime expérimental
+  autorisant la construction de locaux commerciaux et de logements
+  supplémentaires dans certains espaces inutilisés.
+
+  Le dispositif accompagne notamment le développement des activités des
+  commerçants et des familles d’origine chinoise, vietnamienne, cambodgienne et
+  laotienne qui s’installent dans le sud du 13e arrondissement. Face au succès
+  des nouvelles activités et à la demande persistante de logements, les
+  autorisations sont progressivement étendues aux passerelles, bâtiments
+  intercalaires et surélévations reposant sur des structures porteuses
+  indépendantes. La densification devient difficile à contrôler, tandis que les
+  organisations de commerçants, les associations d’habitants et les
+  copropriétés prennent une place croissante dans la gestion du quartier.
+
+  En 2049, les Olympiades forment une gigantesque cité verticale densément
+  peuplée, où tours, galeries, marchés, ateliers et logements sont reliés par un
+  labyrinthe de passages à plusieurs niveaux. Surnommée « Olympiades Chinese
+  Walled City », elle constitue un centre commercial, culturel et résidentiel
+  majeur des diasporas asiatiques en Europe, tout en restant un quartier
+  parisien pluriel.
+notes_conception: |-
+  ## Densifier plutôt que requalifier
+
+  La divergence prend le contrepied de la trajectoire historique. Au lieu de
+  rénover les accès, les espaces délaissés et les circulations complexes des
+  Olympiades, les autorités facilitent leur densification et organisent la
+  coexistence de constructions supplémentaires avec les immeubles d’origine.
+
+  Les associations d’habitants développent leurs services, les commerçants
+  structurent des chaînes d’approvisionnement et les copropriétés négocient
+  l’utilisation de nouveaux volumes. Marchés alimentaires, ateliers de
+  confection, restaurants, lieux de culte, salles de spectacle, écoles et
+  services de proximité composent une société urbaine autant qu’une structure
+  architecturale.
+
+  ## Une identité forte, mais non exclusive
+
+  Il faut éviter de réduire le quartier à une image exotique de Chinatown. Les
+  populations asiatiques du 13e arrondissement sont diverses et la cité compte
+  nécessairement des habitants de multiples origines. Son caractère chinois est
+  une identité culturelle et commerciale importante, pas une exclusivité
+  démographique.
+
+  Les Olympiades historiques accueillent environ 10 000 habitants sur 9,8
+  hectares. Une population de 20 000 à 30 000 habitants en 2049 constitue une
+  hypothèse de récit, non une prévision, et suppose d’importants investissements
+  dans les structures porteuses et les réseaux. Les tours Tokyo, Mexico,
+  Helsinki et les autres restent visibles derrière la masse des constructions
+  nouvelles comme les vestiges d’une ville antérieure.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: locale
+  dominantes:
+    - sociale
+    - economique
+    - infrastructurelle
+    - culturelle
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire des structures, commerces et institutions déjà superposés des
+  Olympiades le point de départ d’une ville verticale propre, sans réduire sa
+  population plurielle à un décor exotique de Chinatown.

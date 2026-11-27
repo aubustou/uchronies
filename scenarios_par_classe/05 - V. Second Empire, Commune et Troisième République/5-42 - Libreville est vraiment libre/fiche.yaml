@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "5-42"
+slug: libreville-est-vraiment-libre
+titre: Libreville est vraiment libre
+resume: >-
+  Les esclaves libérés de 1849 reçoivent terre et institutions municipales propres.
+date_divergence: '1849'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Lors de la fondation de Libreville en 1849, les esclaves libérés qui y sont installés reçoivent collectivement des terres, une municipalité élue et un statut personnel libre garanti par l’administration française.
+notes_conception: Créer dans l’Empire français une véritable commune créole africaine autonome.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

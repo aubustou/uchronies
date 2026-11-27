@@ -1,0 +1,63 @@
+schema_version: 2
+numero: "3-15"
+slug: les-accords-de-la-folia-sont-perdus
+titre: Les accords de la Folia sont perdus
+resume: Le 18 septembre 1500, six feuillets du Cancionero de Palacio se perdent à Tolède et empêchent la Folia de devenir le standard européen des variations ; leur découverte en 2026 rouvre cinq siècles d'histoire musicale.
+date_divergence: '1500-09-18'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'À Tolède, le 18 septembre 1500, la perte de six feuillets du Cancionero de Palacio ôte à la Folia son seul témoin écrit associant un nom, une basse et des variations. L’Europe développe son art des basses obstinées autour d’autres formules : Corelli, Vivaldi, Marais, Liszt et Rachmaninov écrivent autrement, tandis que l’Espagne est surtout imaginée par ses rythmes et ses timbres. Retrouvés en 2026 dans un registre fiscal de Talavera, les accords deviennent l''objet d''un conflit entre restitution savante, industrie culturelle et patrimoine vivant.'
+lieux_divergence:
+- nom: Alcázar de Tolède
+  commune: Tolède
+  pays: Espagne
+  latitude: 39.8581
+  longitude: -4.0206
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: canon
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+  - culturelle
+  - institutionnelle
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: Que devient une culture lorsque la disparition matérielle d'un accord lui retire, pendant cinq siècles, l'un de ses langages communs ?
+  singularite: Six feuilles égarées, plutôt qu'une bataille ou une invention, déplacent l'histoire européenne des variations et la manière même de représenter musicalement l'Espagne.
+  conflit_structurant: Le manuscrit retrouvé doit-il être protégé comme une preuve irremplaçable, ou rendu aux interprètes qui veulent en faire la tradition partagée qu'il n'a jamais pu devenir ?
+  motifs:
+    - musique-autrement
+    - gardiens-de-continuite
+entites:
+  personnages:
+  - arcangelo-corelli
+  - marin-marais
+  - franz-liszt
+  - serguei-rachmaninov
+  - hernando-de-leon
+  - martin-de-olmedo
+  - lucia-herrero
+  - louis-xiv
+  organisations:
+  - ministere-de-la-culture
+  - france
+  - espagne
+  lieux:
+  - tolede
+  - madrid
+  - paris
+  - lisbonne
+  - barcelone
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: 'Faire d''une perte d''archive musicale une divergence de longue durée : le scénario suit moins la disparition d''un air que celle d''un langage commun, puis les conflits produits par sa restitution tardive.'

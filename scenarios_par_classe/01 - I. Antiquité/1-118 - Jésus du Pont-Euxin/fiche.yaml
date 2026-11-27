@@ -1,0 +1,39 @@
+schema_version: 2
+numero: "1-118"
+slug: jesus-du-pont-euxin
+titre: Jésus du Pont-Euxin
+resume: >-
+  Vers 4 av. J.-C., Marie et Joseph s’établissent avec Jésus à Sinope, port de la rive
+  méridionale du Pont-Euxin, l’actuelle mer Noire. Joseph y travaille le bois pour des
+  armateurs. Vers 30, Jésus entreprend de visiter avec des marins les maisons qui
+  accueillent les équipages d’une rive à l’autre.
+date_divergence: "-0004"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 4 av. J.-C., Marie et Joseph s’établissent avec Jésus à Sinope, port de la rive méridionale du Pont-Euxin, l’actuelle mer Noire. Joseph y travaille le bois pour des armateurs. Vers 30, Jésus entreprend de visiter avec des marins les maisons qui accueillent les équipages d’une rive à l’autre. Pendant un hiver qui le retient loin de Sinope, une tempête fait disparaître un navire de son port d’attache. À son retour, les familles lui demandent de célébrer les funérailles des disparus, dont aucun corps n’a été rendu. Le repas qu’il partage avec elles devient le premier rite commun de ses disciples.
+notes_conception: |-
+  Je garderais une place vide au repas. Pour une mère, elle signifie que son fils est mort et qu’on se souvient de lui. Pour sa femme, elle signifie qu’il peut encore rentrer. Les deux femmes accomplissent exactement le même geste. Pendant combien de générations l’Église du Pont pourra-t-elle le transmettre avant que quelqu’un exige de savoir laquelle avait raison ?
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "12-3"
+slug: edward-snowden-obtient-lasile-politique-en-france
+titre: Edward Snowden obtient l’asile politique en France
+resume: En juillet 2013, François Hollande accepte la demande d’asile d’Edward Snowden, contrairement à la décision historique du gouvernement français. ([Ministère de l'Intérieur](https://www.interieur.gouv.fr/archive/demande-d-asile-de-m-edward-snowden))
+date_divergence: 2013-07
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En juillet 2013, François Hollande accepte la demande d’asile d’Edward Snowden, contrairement à la décision historique du gouvernement français. ([Ministère de l''Intérieur](https://www.interieur.gouv.fr/archive/demande-d-asile-de-m-edward-snowden))
+
+
+  Snowden est exfiltré de Moscou dans un avion militaire français et installé sous protection de la DGSI. Il révèle progressivement non seulement les programmes de la NSA, mais aussi la coopération ancienne entre services français et américains.
+
+
+  La France devient le centre mondial de la dissidence numérique. Julian Assange, des ingénieurs de Google et d’anciens agents européens rejoignent Paris. L’État impose le chiffrement des communications publiques, rapatrie les données administratives et finance un système d’exploitation européen.
+
+
+  Mais Snowden possède également des documents compromettants pour la France. L’asile se transforme en étrange prise d’otage réciproque : la République protège l’homme qui peut exposer ses propres secrets.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XII
+  periode: La France des années 2010
+relations:
+  variantes: []
+  scenarios_apparentes: []

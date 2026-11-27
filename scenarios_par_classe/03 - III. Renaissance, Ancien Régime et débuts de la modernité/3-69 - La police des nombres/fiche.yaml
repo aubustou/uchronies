@@ -1,0 +1,52 @@
+schema_version: 2
+numero: "3-69"
+slug: la-police-des-nombres
+titre: La police des nombres
+resume: >-
+  En 1667, Gabriel Nicolas de La Reynie ajoute à la police parisienne un relevé
+  annuel standardisé des risques et de la population. La monarchie devient un État
+  statistique avant l’heure, entre santé publique et surveillance accrue.
+date_divergence: '1667'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1667, Gabriel Nicolas de La Reynie, magistrat limousin possédant la terre de
+  La Reynie à Vicq-sur-Breuilh en Haute-Vienne et nommé par Louis XIV premier
+  lieutenant général de police de Paris, convainc Colbert de compléter la nouvelle
+  administration policière par un système permanent de collecte de données sur la
+  population. Chaque quartier de Paris doit désormais produire des relevés
+  standardisés des décès, des maladies, des incendies, des logements insalubres,
+  des activités commerciales et de la criminalité. La Reynie fait publier chaque
+  année une synthèse de ces informations, permettant au pouvoir royal de mesurer
+  l’évolution de la capitale et d’adapter ses décisions aux observations recueillies.
+notes_conception: |-
+  La divergence introduit une administration statistique à grande échelle dans la
+  France de Louis XIV. Registres paroissiaux et recensements locaux offrent déjà
+  des matériaux, mais leur normalisation représente une tâche immense.
+
+  Le gouvernement peut identifier plus tôt les concentrations de mortalité, les
+  conditions de propagation des maladies et certains risques urbains. Étudier une
+  extension éventuelle à Lyon, Bordeaux, Rouen et aux intendances, ainsi que les
+  effets sur la statistique, la démographie et l’épidémiologie. Le revers est
+  essentiel : fichage des individus, répression des minorités religieuses, police
+  politique et extension de la surveillance royale.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - scientifique
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

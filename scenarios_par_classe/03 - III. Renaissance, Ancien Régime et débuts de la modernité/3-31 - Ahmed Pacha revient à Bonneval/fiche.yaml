@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "3-31"
+slug: ahmed-pacha-revient-a-bonneval
+titre: Ahmed Pacha revient à Bonneval
+resume: >-
+  Claude-Alexandre de Bonneval obtient son pardon et revient avec techniciens et bibliothèque.
+date_divergence: '1740'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Au XVIIIe siècle, Claude-Alexandre de Bonneval, devenu Ahmed Pacha dans l’Empire ottoman, obtient finalement son pardon français et revient au château de Bonneval avec une partie de sa bibliothèque et plusieurs techniciens militaires.
+notes_conception: Faire naître à Coussac une école durable d’artillerie et de métallurgie.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

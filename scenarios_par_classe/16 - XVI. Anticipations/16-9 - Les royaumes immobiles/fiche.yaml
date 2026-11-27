@@ -1,0 +1,66 @@
+schema_version: 2
+numero: "16-9"
+slug: les-royaumes-immobiles
+titre: Les royaumes immobiles
+resume: Des cités géostationnaires contrôlent leurs faisceaux terrestres et deviennent des capitales suspendues.
+date_divergence: '2032'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: Cyberpunk 2077
+  support: jeu_video
+  element: Mines navales autonomes autoréplicantes
+premisse_complete: 'Les installations géostationnaires grossissent jusqu’à devenir des cités permanentes. Elles contrôlent chacune un faisceau terrestre : la Terre nourrit l’orbite, et l’orbite autorise la Terre à communiquer.'
+notes_conception: |-
+  ## Place dans le cycle
+
+  Cette fiche dépend du cycle chronologique *La fin de la mer libre*. Elle prolonge `les-seigneurs-du-signal` (*Les seigneurs du signal*) et doit préparer `le-premier-convoi` (*Le premier convoi*).
+
+  ## Fonction du scénario
+
+  Pas besoin de scénario intermédiaire. Il suffit que celui-ci couvre vingt ou trente ans et commence par rappeler que les premières installations n’étaient absolument pas censées devenir des villes.
+
+  D’abord : ateliers orbitaux. Puis : dépôts. Puis : chantiers. Puis : personnel permanent. Puis écoles, hôpitaux, tribunaux, familles. À un moment impossible à dater précisément, une plateforme a cessé d’être une installation industrielle et est devenue une société.
+
+  ## Des royaumes immobiles
+
+  La géostationnaire donne une très belle justification politique au titre : **ces royaumes ne se déplacent pas**. Chacun reste suspendu au-dessus d’une longitude et entretient donc une relation permanente avec la région terrestre située sous son faisceau. Le territoire n’est plus une surface. C’est un cône.
+
+  Ne pas faire des cités gigantesques. Quelques milliers ou dizaines de milliers d’habitants suffisent largement pour produire une société permanente. Leur importance vient de ce qu’elles contrôlent, pas de leur démographie.
+
+  Le mot « royaume » peut rester ironique. Certaines sont encore juridiquement des sociétés commerciales. Mais elles ont une population, une justice interne, une sécurité, une monnaie de compte et surtout des dirigeants que personne sur Terre n’arrive véritablement à destituer.
+
+  La dimension dynastique peut venir ensuite : dans des communautés très petites, contrôlant des infrastructures immenses, certaines familles techniques ou dirigeantes deviennent incontournables sur plusieurs générations.
+
+  ## Chantage réciproque
+
+  La relation Terre-orbite doit rester un **chantage réciproque** :
+
+  - Terre : « Nous pouvons couper vos lancements et vos ravitaillements. »
+  - Orbite : « Nous pouvons couper votre signal. »
+
+  Personne ne peut gagner sans se mutiler.
+
+  Kourou donne à la France une importance disproportionnée : l’Europe possède l’une des portes par lesquelles les royaumes peuvent encore être alimentés.
+
+  Scène centrale : conflit fiscal ou judiciaire entre une cité orbitale et un État terrestre. La Terre bloque une cargaison. L’orbite réduit certains services. En vingt-quatre heures, des trains s’accumulent sur plusieurs continents.
+
+  Un compromis est signé. Et tout le monde comprend avec gêne qu’il vient de signer **un traité international avec ce qui était encore juridiquement une entreprise quelques années auparavant**.
+
+  ## Fin du scénario
+
+  Cette souveraineté orbitale fonde un ordre de certification puissant mais dépendant de la circulation terrestre. Elle prépare le moment où la mer peut redevenir assurée sous de nouvelles conditions : `le-premier-convoi`.
+
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+editorial:
+  motifs: []
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Étudier les conséquences de la disparition de la mer comme infrastructure fiable.

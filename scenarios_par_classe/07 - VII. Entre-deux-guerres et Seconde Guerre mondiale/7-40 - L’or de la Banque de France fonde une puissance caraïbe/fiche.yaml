@@ -1,0 +1,25 @@
+schema_version: 2
+numero: "7-40"
+slug: lor-de-la-banque-de-france-fonde-une-puissance-caraibe
+titre: L’or de la Banque de France fonde une puissance caraïbe
+resume: Les réserves d’or transportées aux Antilles ne restent pas sous l’autorité de l’amiral Robert. Une révolte locale place la Martinique et les navires présents dans la rade sous le contrôle d’un gouvernement favorable à la France libre.
+date_divergence: '1940'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Les réserves d’or transportées aux Antilles ne restent pas sous l’autorité de l’amiral Robert. Une révolte locale place la Martinique et les navires présents dans la rade sous le contrôle d’un gouvernement favorable à la France libre.
+
+
+  Fort-de-France devient une place financière de guerre alimentant la Résistance, achetant des armes américaines et négociant directement avec Washington. Après 1945, les élus antillais refusent de redevenir une simple périphérie administrative.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []

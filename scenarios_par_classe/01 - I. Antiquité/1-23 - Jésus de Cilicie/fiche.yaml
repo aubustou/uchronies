@@ -1,0 +1,61 @@
+schema_version: 2
+numero: "1-23"
+slug: jesus-de-cilicie
+titre: Jésus de Cilicie
+resume: >-
+  La famille de Jésus quitte la Galilée en ruine pour l'atelier d'un tisserand
+  de Tarse ; la religion qui naît de son pacte d'artisans devient, de la
+  Cilicie à Lyon, l'infrastructure de crédit et d'arbitrage du monde.
+date_divergence: '-0004'
+precision_date: annee
+entites:
+  personnages:
+  - jesus
+  - paul-de-tarse
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 4 av. J.-C., après la répression de la sédition galiléenne par les
+  forces de Varus et l'incendie de Séphoris, un artisan de Nazareth signe un
+  contrat de rebâtissement et emmène sa famille à Tarse. La branche suppose
+  qu'une communauté juive hellénophone y accueille les siens. Jésus y grandit
+  fils d'atelier, trilingue et formé à la Loi lue comme un code des contrats.
+  À trente ans, il ne prêche ni royaume ni fin des temps : il propose aux
+  maisons de la route un pacte d'associés — dîme de route, prêt sans intérêt,
+  arbitrage à trois, relais des maisons — qui étend cette solidarité aux
+  corporations de tout l'Orient.
+
+  Tarse, Antioche et Édesse deviennent les centres de cette Voie, une religion
+  de registres et de caisses, sans martyrs fondateurs, sans dogme imposé et
+  sans Église d'État, qui traverse Rome, les califes, les croisés et les
+  empires en finançant leurs ravitaillements. Quand la Révolution française
+  nationalise ses caisses, la Voie devient l'âme mutualiste de la République ;
+  la France de 2026 est un pays sans guerres de Religion, doté d'un crédit
+  social dix-neuf fois centenaire — et d'un ciel que plus personne ne réclame.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - economique
+  - institutionnelle
+  tonalites:
+  - ambigue
+editorial:
+  motifs:
+  - empire-des-flux
+  - idee-devenue-institution
+lieux_divergence:
+- nom: "Tarse, Turquie"
+  latitude: 36.9176
+  longitude: 34.7956
+relations:
+  variantes: []
+  scenarios_apparentes: []

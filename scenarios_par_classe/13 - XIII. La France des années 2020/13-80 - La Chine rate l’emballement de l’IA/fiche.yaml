@@ -1,0 +1,92 @@
+schema_version: 2
+numero: "13-80"
+slug: la-chine-rate-l-emballement-de-l-ia
+titre: La Chine rate l’emballement de l’IA
+resume: >-
+  Entre 2026 et 2028, les laboratoires chinois restent durablement en retrait
+  sur le raisonnement long, les agents autonomes et l’automatisation de la
+  recherche. L’écart, apparemment limité à deux ans, prive le premier appareil
+  manufacturier mondial de la boucle qui aurait permis à l’IA d’améliorer à la
+  fois son industrie, son calcul et sa recherche.
+date_divergence: '2026'
+precision_date: annee
+lieux_divergence:
+  - nom: Pékin, Chine
+    latitude: 39.9042
+    longitude: 116.4074
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Entre 2026 et 2028, alors que DeepSeek, Alibaba, Zhipu AI et les autres
+  laboratoires chinois cherchent à rejoindre OpenAI et Anthropic à la frontière
+  des grands modèles d’intelligence artificielle, plusieurs générations de
+  modèles chinois échouent à reproduire les progrès américains dans le
+  raisonnement long, les agents autonomes et l’automatisation de la recherche.
+  Les restrictions américaines sur les accélérateurs et les mémoires avancées
+  aggravent ces échecs, tandis que certaines pistes algorithmiques privilégiées
+  en Chine se révèlent être des impasses.
+
+  Au lieu de continuer à se réduire, l’écart avec les meilleurs modèles
+  américains se stabilise autour de deux années. La Chine conserve alors le
+  premier appareil manufacturier mondial, mais ne dispose pas au moment décisif
+  des systèmes d’intelligence artificielle capables d’automatiser massivement la
+  recherche, l’ingénierie, la robotique et l’optimisation industrielle.
+notes_conception: |-
+  ## La boucle qui ne se produit pas
+
+  Le scénario doit porter moins sur le prestige des benchmarks que sur la boucle
+  d’accélération qui ne se produit pas. La Chine possède déjà les usines, les
+  chaînes logistiques, les fabricants de batteries, d’électronique, de machines
+  et de robots ; ce qui lui manque est l’intelligence de frontière susceptible
+  d’améliorer simultanément tous ces secteurs.
+
+  Explorer les conséquences cumulatives d’un retard initialement modeste :
+  conception de robots moins bonne, automatisation industrielle plus lente,
+  difficultés persistantes dans les semi-conducteurs, recherche scientifique moins
+  fortement accélérée et moindre capacité à utiliser l’IA pour améliorer les
+  outils servant eux-mêmes à produire davantage de calcul.
+
+  ## Une fenêtre de tir
+
+  Deux années de retard entre 2026 et 2028 peuvent compter beaucoup plus que deux
+  années de retard dix ans auparavant si cette période correspond précisément au
+  moment où l’IA devient capable d’améliorer directement l’ingénierie et la
+  production.
+
+  Les États-Unis ne doivent pas nécessairement réindustrialiser massivement. Leur
+  avantage peut devenir celui d’un fournisseur mondial de « cerveaux » : modèles
+  propriétaires, agents scientifiques, outils de conception et services de
+  recherche utilisés jusque dans des économies industriellement concurrentes.
+
+  Tester néanmoins les compensations chinoises : modèles spécialisés, robotique
+  moins dépendante des LLM, optimisation logicielle, espionnage, recrutement,
+  investissements gigantesques ou abandon partiel de la course aux modèles
+  généralistes.
+
+  Cette prémisse peut être traitée seule. Elle peut aussi former le premier
+  mouvement de *La Chine vole Claude*.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - economique
+    - infrastructurelle
+    - politique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Un retard technologique devient une bifurcation industrielle parce qu’il tombe
+  au moment où l’intelligence artificielle commence à améliorer les moyens mêmes
+  de produire, d’expérimenter et de calculer.

@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "7-122"
+slug: le-commandant-ouvre-la-porte
+titre: Le commandant ouvre la porte
+resume: En juin 1940, les internés du camp de Bagatelle sont libérés.
+date_divergence: '1940'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En juin 1940, l’officier responsable du camp d’internement de Bagatelle à Saint-Germain-les-Belles libère les militants détenus avant que le nouveau régime puisse les récupérer.
+notes_conception: >-
+  Faire de plusieurs dizaines ou centaines de militants expérimentés un accélérateur de la clandestinité limousine.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

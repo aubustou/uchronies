@@ -1,0 +1,93 @@
+schema_version: 2
+numero: "1-50"
+slug: les-eveques-n-ont-pas-le-droit-de-posseder-des-biens
+titre: Les évêques n’ont pas le droit de posséder des biens
+resume: >-
+  En octobre 451, le concile de Chalcédoine interdit aux évêques toute propriété
+  personnelle. En Gaule puis en Francie, les économes et les gardiens des titres
+  renforcent les patrimoines ecclésiastiques, jusqu’à négocier en 987 les
+  garanties d’un nouveau roi, sans donner aux pauvres le pouvoir sur ces biens.
+date_divergence: '0451-10'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Chalcédoine, une rédaction alternative du canon 26 impose aux évêques de
+  se dessaisir de leurs biens personnels, sans interdire les possessions
+  collectives des églises. Le récit place cette décision le 31 octobre 451,
+  date de fiction à l’intérieur du concile historique. Inventaires, témoins
+  et doubles des actes deviennent progressivement les instruments d’une
+  continuité patrimoniale. En Gaule puis dans les royaumes francs, économes,
+  familles donatrices et protecteurs armés disputent aux prélats le pouvoir
+  d’affecter les ressources. La charité gagne en durée mais perd en souplesse ;
+  les cultivateurs affrontent des créances qui survivent aux personnes.
+  Les concessions militaires préservent la propriété ecclésiale tout en
+  détournant ses revenus. En 987, le soutien épiscopal à Hugues Capet obtient
+  une promesse d’audition des gardiens des biens, sans créer de constitution
+  ni soustraire les églises aux puissants. La pauvreté individuelle rend
+  ainsi moins visible la concentration institutionnelle des richesses.
+lieux_divergence:
+  - nom: Chalcédoine (Kadıköy), ville du concile de Sainte-Euphémie
+    latitude: 40.9844
+    longitude: 29.0272
+    commune: Istanbul
+    pays: Turquie
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes: [religieuse, institutionnelle, economique, sociale, politique]
+  tonalites: [ambigue]
+editorial:
+  question_centrale: Qui gouverne une richesse collective lorsque son pasteur ne peut rien posséder ?
+  singularite: >-
+    Cinq siècles d’inventaires, de quittances et de concessions font de la
+    pauvreté épiscopale une puissance institutionnelle, observée aussi depuis
+    les tenures qui la financent.
+  conflit_structurant: >-
+    Préserver les biens des pauvres donne aux gardiens des titres les moyens
+    de différer les secours et de perpétuer les prélèvements sur les dépendants.
+  motifs: [idee-devenue-institution]
+entites:
+  personnages:
+    - marcien
+    - anatole-de-constantinople
+    - leon-ier
+    - sidoine-apollinaire
+    - clovis-ier
+    - cesaire-d-arles
+    - radegonde-de-poitiers
+    - gregoire-ier
+    - charles-martel
+    - pepin-le-bref
+    - charlemagne
+    - theodulf-d-orleans
+    - leon-iii-pape
+    - louis-le-pieux
+    - hincmar-de-reims
+    - adalberon-de-reims
+    - hugues-capet
+    - faustinus-des-inventaires
+    - desiderius-d-autun
+    - lupula-d-autun
+    - berchar-de-soissons
+    - adalhard-de-l-oise
+    - rainald-de-sens
+    - odo-protecteur-de-sens
+    - ermenric-de-noyon
+    - wulfard-de-la-loire
+  personnages_libres: [Leontius, Asterius, Rado, Carloman, Boniface]
+  organisations:
+    - concile-de-chalcedoine
+    - eglises-episcopales-de-gaule-et-de-francie
+    - eglise-de-rome
+    - monastere-sainte-croix-de-poitiers
+relations:
+  variantes: []
+  scenarios_apparentes: []

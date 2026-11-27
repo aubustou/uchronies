@@ -1,0 +1,41 @@
+schema_version: 2
+numero: "1-103"
+slug: jean-laisse-jesus-sur-la-rive
+titre: Jean laisse Jésus sur la rive
+resume: >-
+  Dans cette version, Jean maintient son refus. Jésus repart sans avoir reçu le baptême et
+  commence à prêcher en Galilée tandis que Jean continue à baptiser au Jourdain.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, sur les rives du Jourdain, Jésus vient de Galilée pour recevoir le baptême de Jean le Baptiste. Dans l’Évangile selon Matthieu, Jean hésite, dit que c’est lui qui devrait être baptisé par Jésus, puis cède à la demande de ce dernier. Dans cette version, Jean maintient son refus. Jésus repart sans avoir reçu le baptême et commence à prêcher en Galilée tandis que Jean continue à baptiser au Jourdain.
+notes_conception: |-
+  - **Entourage.** Jean refuse par déférence. Ses disciples, qui l’ont vu renvoyer Jésus, peuvent y lire un désaveu. Jésus et Jean ont chacun entendu la même phrase, mais leurs disciples la racontent différemment dès le soir même.
+  - **Deux débuts possibles pour le récit.** À la sortie de l’eau, chez Matthieu, une voix céleste désigne Jésus comme son fils bien-aimé. Ici, la scène du Jourdain s’arrête au refus. Des années plus tard, les premiers récits de la vie de Jésus peuvent commencer à cet endroit, sur un malentendu entre deux hommes, ou en Galilée, au premier appel des disciples.
+  - **Le baptême reste à régler.** Quand les disciples de Jésus commencent à baptiser à leur tour, quelqu’un finit par leur demander de qui Jésus a reçu le sien. Ils peuvent encore aller poser la question à Jean. Après son arrestation, il ne leur reste que les gens qui étaient sur la rive.
+
+  Je garderais une scène très simple. Un homme que Jean vient de baptiser rattrape Jésus sur la route de Galilée et lui demande s’il peut le suivre. **Il a reçu de Jean le geste que Jésus était venu chercher.**
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

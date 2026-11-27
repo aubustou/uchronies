@@ -1,0 +1,102 @@
+schema_version: 2
+numero: "2-69"
+slug: la-loi-du-passage
+titre: La Loi du Passage
+resume: >-
+  Vers 900, un corridor praticable du Darién fait de l’isthme panaméen une route
+  commerciale majeure. Une religion issue de ses communautés marchandes y forge
+  un ordre commun, puis s’étend vers la Mésoamérique et les Andes.
+date_divergence: '0900'
+precision_date: annee
+lieux_divergence:
+  - nom: Darién, Panama
+    latitude: 8.3
+    longitude: -77.3
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 900, dans l’isthme de Panama, entre l’Amérique centrale et l’Amérique du
+  Sud, la région du Darién présente, contrairement à la réalité historique, un
+  corridor terrestre naturellement praticable. Depuis plusieurs siècles, il
+  permet le développement d’une grande route commerciale précolombienne.
+
+  Dans ce carrefour où se rencontrent des peuples, des langues et des traditions
+  religieuses différentes, un prédicateur issu des communautés marchandes fonde
+  une religion universaliste qui proclame l’existence d’un ordre divin supérieur
+  aux appartenances tribales. Son enseignement ne se limite pas aux croyances et
+  aux rites : il établit aussi des règles communes pour le commerce, la justice,
+  la famille, la guerre et le gouvernement.
+
+  Portée par les marchands, les pèlerins et les conquérants, cette nouvelle
+  religion entreprend progressivement d’unifier les sociétés de l’isthme et de
+  s’étendre vers les civilisations mésoaméricaines et andines. Elle donne
+  naissance à une tradition religieuse américaine comparable à l’islam par son
+  ambition d’organiser l’ensemble de la société.
+notes_conception: |-
+  Explorer les conditions d’apparition d’une religion totale dans l’Amérique
+  précolombienne, en prenant pour référence structurelle la naissance et
+  l’expansion de l’islam dans l’Arabie du VIIe siècle, sans transposer ses
+  personnages, ses textes ni ses doctrines.
+
+  Le corridor du Darién est le moteur du scénario. Sa fréquentation régulière
+  favorise communautés marchandes, marchés permanents, sanctuaires, relais et
+  autorités chargées de sécuriser les échanges. La fragmentation politique et
+  religieuse de cet espace permet à une doctrine universaliste de proposer une
+  réponse aux conflits entre communautés.
+
+  Étudier la transformation d’un mouvement religieux en civilisation organisée :
+  constitution d’un droit commun, obligations rituelles et sociales, autorité
+  spirituelle et politique, solidarité entre croyants, légitimation de la
+  conquête et structures administratives durables.
+
+  Ne pas présupposer une religion monothéiste ni une trajectoire doctrinale
+  calquée sur l’islam historique. Théologie, pratiques, institutions et
+  conceptions du sacré doivent naître des traditions amérindiennes et des
+  conditions de l’isthme. L’analogie porte sur le caractère englobant de la foi
+  et sur sa capacité à produire un ordre civilisationnel.
+
+  Explorer sa diffusion vers la Mésoamérique et vers les Andes, en tenant compte
+  des obstacles géographiques, des résistances culturelles, des réseaux
+  commerciaux préexistants et des puissances politiques locales. Conversion,
+  alliance, assimilation, prédication et conquête peuvent coexister, sans mener
+  nécessairement à un empire continental homogène.
+
+  Examiner à long terme les centres intellectuels et religieux, une éventuelle
+  langue sacrée, une littérature doctrinale, les conflits de succession, les
+  schismes, les hérésies et la coexistence avec les religions antérieures. Les
+  chaussées, les ports et les routes maritimes demeurent complémentaires : le
+  franchissement du Darién ne garantit pas une circulation terrestre continue
+  entre le Mexique et le Pérou.
+
+  Enfin, étudier la situation de cette religion et des États qui s’en réclament
+  à la veille des premiers contacts européens, puis leur réaction à l’arrivée du
+  christianisme et à la conquête espagnole. Les Européens rencontrent-ils des
+  sociétés toujours fragmentées, une communauté de croyants transcontinentale ou
+  plusieurs puissances rivales héritières d’une même tradition ?
+
+  Question directrice : une religion totale née du commerce et des rivalités
+  politiques dans l’isthme panaméen peut-elle engendrer, plusieurs siècles avant
+  l’arrivée des Européens, une aire de civilisation unissant une partie des deux
+  Amériques ?
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - politique
+    - economique
+    - sociale
+    - religieuse
+    - infrastructurelle
+  tonalites:
+    - ambigue
+    - epique
+relations:
+  variantes: []
+  scenarios_apparentes: []

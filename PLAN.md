@@ -1085,7 +1085,7 @@ Critères d’acceptation :
 * les nouveaux tests utilisent des temporaires et ne modifient pas le corpus ;
 * une génération complète produit toujours 258 fiches et 54 scénarios
   développés ;
-* les URL de scénario conservent la forme `scenarios/<classe>-<numero>.html`.
+* les URL de scénario prennent la forme `scenarios/<numero>.html` ; les anciennes adresses restent servies par `redirections-scenarios.yaml`.
 
 ### Lot 0.2 — sécuriser les fiches et la renumérotation
 

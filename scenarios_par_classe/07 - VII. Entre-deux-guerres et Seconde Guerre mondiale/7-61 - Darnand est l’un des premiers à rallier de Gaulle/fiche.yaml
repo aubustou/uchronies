@@ -1,0 +1,47 @@
+schema_version: 2
+numero: "7-61"
+slug: darnand-est-lun-des-premiers-a-rallier-de-gaulle
+titre: Darnand est l’un des premiers à rallier de Gaulle
+resume: À l’été 1940, Joseph Darnand rallie Londres après son évasion et apporte à la France libre un héros de guerre, des groupes francs et des réseaux d’anciens combattants.
+date_divergence: '1940'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À l’été 1940, Joseph Darnand s’évade et refuse de se placer sous l’autorité
+  de Vichy. Il gagne Londres parmi les premiers ralliés de de Gaulle. Son
+  prestige de combattant, ses anciens groupes francs et ses relations dans les
+  milieux d’anciens combattants donnent à la France libre ce qui lui manque
+  encore : des recruteurs, des hommes d’action et des relais capables de
+  travailler dans la France vaincue.
+
+  En 1940, personne ne lit encore dans ce ralliement l’itinéraire qui sera le
+  sien dans notre histoire. Darnand est un héros de guerre, et son choix rend
+  à de Gaulle une part de la France combattante de 1914 et de 1940. Ses groupes
+  francs deviennent l’un des noyaux de l’action clandestine ; ils fournissent
+  aux premiers réseaux une culture militaire, des méthodes de recrutement et
+  une aura populaire que Londres ne possède pas encore.
+
+  La France libre se construit ainsi moins comme le rassemblement précaire de
+  quelques exilés que comme le prolongement visible d’une armée française qui
+  refuse la défaite. Darnand peut devenir un grand chef de commandos, un
+  organisateur de la Résistance intérieure ou l’un des rivaux de de Gaulle dans
+  la définition même de cette France en guerre. La Libération hérite d’un héros
+  fondateur dont l’autorité, cette fois, vient d’avoir choisi le bon camp dès
+  le premier jour.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+entites:
+  personnages:
+  - joseph-darnand
+  - charles-de-gaulle
+relations:
+  variantes: []
+  scenarios_apparentes: []

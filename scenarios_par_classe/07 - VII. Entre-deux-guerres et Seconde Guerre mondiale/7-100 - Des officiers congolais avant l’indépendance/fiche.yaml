@@ -1,0 +1,87 @@
+schema_version: 2
+numero: "7-100"
+slug: des-officiers-congolais-avant-lindependance
+titre: Des officiers congolais avant l’indépendance
+resume: En décembre 1945, la Belgique ouvre les grades d’officiers aux Congolais. Leur corps contient
+  la mutinerie de 1960, puis impose une tutelle militaire au Congo indépendant.
+date_divergence: '1945-12-18'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: À Bruxelles, le 18 décembre 1945, Robert Godding obtient l’ouverture progressive des
+  grades d’officiers de la Force publique aux Congolais, avec une formation financée et des nominations
+  effectives. Les promotions créent un corps professionnel solidaire sans abolir les discriminations coloniales.
+  En juillet 1960, ses cadres limitent la contagion de la mutinerie et maintiennent une chaîne de commandement
+  nationale. La sécession katangaise et les violences au Kasaï subsistent ; un compromis fiscal réunit
+  le territoire, tandis que Lumumba survit et que Mobutu reste sans monopole militaire. La compétence
+  administrative de l’armée devient ensuite un droit de veto sur les civils. Le 19 septembre 1964, un
+  conseil militaire présidé par Joseph Nsimba suspend les assemblées. Au 30 juin 1965, le Congo conserve
+  davantage de capacités publiques, mais Lumumba est en résidence surveillée et aucune autorité indépendante
+  ne garantit le retour aux élections.
+notes_conception: 'Le 18 décembre 1945 est la date fictive explicitement fixée par le chapitre I, non
+  celle d’une réforme historique attestée. Le décret du 12 mars 1946, les effectifs, les accords et le
+  coup de force de 1964 appartiennent à cette branche. Bruxelles est localisée à l’échelle de la ville
+  : le récit ne nomme aucun bâtiment pour la séance. Les cinq protagonistes fictifs sont originaux, sans
+  décalque individuel établi. Conserver le texte du scénario.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - militaire
+  - institutionnelle
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Bruxelles, Belgique
+  latitude: 50.8467
+  longitude: 4.3525
+editorial:
+  question_centrale: Une armée mieux préparée à l’indépendance peut-elle préserver l’État sans s’attribuer
+    le droit de le gouverner ?
+  singularite: Quinze années de formation, de soldes, de registres et de solidarités professionnelles
+    contiennent l’effondrement militaire de 1960, puis fournissent les moyens d’un coup de force collégial.
+  conflit_structurant: La continuité du commandement et la défense des privilèges du corps entrent en
+    conflit avec le contrôle parlementaire, les droits de la troupe et la justice pour les civils.
+  motifs:
+  - idee-devenue-institution
+  - la-reussite-comme-catastrophe
+  - ordre-et-liberte-liberte-et-ordre
+entites:
+  personnages:
+  - robert-godding
+  - pierre-ryckmans
+  - emile-janssens
+  - patrice-lumumba
+  - joseph-kasa-vubu
+  - moise-tshombe
+  - cyrille-adoula
+  - mobutu-sese-seko
+  - albert-kalonji
+  - pierre-mulele
+  - joseph-nsimba
+  - andre-ilunga
+  - francois-bofala
+  - madeleine-nsimba
+  - leon-delvaux
+  personnages_libres:
+  - Jason Sendwe
+  organisations:
+    - force-publique
+    - armee-nationale-congolaise
+    - ministere-belge-des-colonies
+    - organisation-des-nations-unies
+    - conakat
+    - union-miniere-du-haut-katanga
+    - conseil-de-sauvegarde

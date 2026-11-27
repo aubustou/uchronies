@@ -1,0 +1,68 @@
+schema_version: 2
+numero: "8-101"
+slug: madame-coty-aime-son-mari
+titre: Madame Coty aime son mari
+resume: >-
+  Le 23 décembre 1953, alors que le Parlement s'apprête à l'élire au
+  treizième tour, René Coty renonce à l'Élysée à la demande de son épouse
+  Germaine. La IVe République doit choisir un autre président de compromis,
+  auquel reviendra cinq ans plus tard la décision d'appeler ou non de Gaulle.
+date_divergence: '1953-12-23'
+precision_date: jour
+lieux_divergence:
+- nom: Versailles, France
+  latitude: 48.8049
+  longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 23 décembre 1953, à Versailles, le Parlement réuni en Congrès peine à
+  élire le successeur de Vincent Auriol à la présidence de la IVe République.
+  Le sénateur René Coty, entré tardivement dans la course, est sur le point de
+  réunir au treizième tour la majorité qui, dans l'histoire réelle, l'a porté à
+  l'Élysée. Entre les deux derniers tours, son épouse Germaine Corblet lui dit
+  qu'elle tient à la vie qu'ils ont ensemble au Havre et lui demande s'il
+  désire vraiment devenir président. Coty, qui avait accepté de se présenter
+  par devoir, retire sa candidature avant le vote.
+notes_conception: |-
+  - Germaine peut être fière que les parlementaires aient pensé à lui. Elle connaît aussi son défaut domestique. Dès que quelqu'un lui dit qu'il n'y a que lui pour rendre service, René accepte, quitte à rentrer trois heures plus tard. Cette fois, le service dure sept ans.
+  - Le ressort comique tient à ce que chaque groupe parlementaire prête à ce retrait un calcul différent. On dépêche un collègue au Havre pour savoir ce que Coty veut en échange de son retour dans la course. Il le trouve en train de mettre la table.
+  - Le premier effet politique se joue dès le treizième tour. Les voix qui allaient se réunir sur Coty se dispersent et les groupes doivent trouver un autre président de compromis.
+  - Ne pas choisir le successeur pour obtenir mécaniquement un résultat prédéterminé en 1958. Reconstituer d'abord les candidatures, les reports de voix et les qualités recherchées après douze tours infructueux ; suivre ensuite la manière dont cet autre président exerce ses pouvoirs pendant les crises de la IVe République.
+  - En mai 1958, c'est cet autre président qui doit décider s'il appelle de Gaulle, cherche une autre issue parlementaire ou menace lui aussi de démissionner. La divergence peut retarder, modifier ou empêcher la naissance de la Ve République, mais aucune de ces issues ne doit être tenue pour acquise.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - satirique
+  - ambigue
+entites:
+  personnages:
+  - rene-coty
+  - vincent-auriol
+  - charles-de-gaulle
+  personnages_libres:
+  - Germaine Coty
+  lieux:
+  - chateau-de-versailles
+  - elysee
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - madame-francois-coty-aime-son-mari
+  - madame-francois-coty-aime-beaucoup-son-mari
+apport_original: >-
+  Un geste conjugal sans ambition politique oblige la IVe République à confier
+  à un autre président le choix institutionnel décisif de mai 1958.

@@ -1,0 +1,32 @@
+schema_version: 2
+numero: "10-0"
+slug: maastricht-est-rejete-en-1992
+titre: Maastricht est rejeté en 1992
+resume: Le « non » l’emporte de très peu. Mitterrand refuse de faire revoter les Français et le traité entre en crise dans toute l’Europe.
+date_divergence: '1992'
+entites:
+  personnages:
+  - francois-mitterrand
+  - jacques-delors
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le « non » l’emporte de très peu. Mitterrand refuse de refaire voter immédiatement les Français et le traité entre en crise à l’échelle européenne.
+
+
+  L’Allemagne, le Benelux et quelques partenaires poursuivent l’union monétaire sans la France. Paris tente de constituer une Europe confédérale, fondée sur les États, les coopérations industrielles et une monnaie commune sans banque centrale souveraine.
+
+
+  La décennie française est dominée par une question : **la France doit-elle rejoindre l’Europe allemande ou construire sa propre Europe ?**'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: La France des années 1990
+relations:
+  variantes: []
+  scenarios_apparentes: []

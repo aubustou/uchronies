@@ -1,0 +1,80 @@
+schema_version: 2
+numero: "7-114"
+slug: papeete-capitale-francaise-du-pacifique
+titre: Papeete capitale française du Pacifique
+resume: Le 24 septembre 1940, de Gaulle fixe à Papeete le siège civil et radiophonique du Pacifique français
+  libre. Ses bureaux et ses archives deviennent des instruments de contestation de la tutelle, jusqu'aux
+  essais nucléaires de 1966-1967.
+date_divergence: '1940-09-24'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Le 24 septembre 1940, une instruction fictive transmise au nom de de Gaulle attribue
+  à Papeete le secrétariat civil, les archives et le bulletin radiophonique de la France libre dans le
+  Pacifique, tandis que Nouméa conserve ses avantages militaires. Pérennisé en 1946 par un commissariat
+  de liaison, le siège forme des employés locaux et des rédacteurs dont les procédures rendent les décisions
+  contestables. Samuel et Ruth Teva, Mere, Yves Le Goff et Armand Delmas éprouvent les gains de carrière,
+  les inégalités et les dépendances créés par cette capitale. Les archives contribuent à empêcher l'arrestation
+  de Pouvanaa en 1958 dans cette branche. Au 31 décembre 1967, elles permettent de demander des comptes
+  sur les engagements civils du programme nucléaire, sans empêcher les essais ni abolir le secret militaire,
+  la tutelle parisienne ou la domination de Tahiti sur les archipels.
+notes_conception: Le 24 septembre 1940 est la date explicite de l'instruction fictive du chapitre I, et
+  non celle du ralliement historique de Tahiti, formalisé le 2 septembre. Le lieu retenu représente la
+  réception de l'instruction à Papeete ; le récit ne donne pas d'adresse de bâtiment. Les textes régionaux,
+  effectifs et personnages fictifs sont des constructions narratives. Le siège ne constitue ni un gouvernement
+  mondial de la France libre ni une fédération souveraine du Pacifique.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  - infrastructurelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Papeete, Tahiti, Polynésie française
+  latitude: -17.535
+  longitude: -149.5696
+editorial:
+  question_centrale: Une capitale créée pour faire entendre la France peut-elle donner aux sociétés océaniennes
+    les moyens de lui répondre ?
+  singularite: 'Le pouvoir naît de petits bureaux, de transmissions incertaines et de registres : les
+    outils de la souveraineté coloniale deviennent ceux de sa contestation, sans neutraliser la dépendance
+    budgétaire ni le secret nucléaire.'
+  conflit_structurant: La tutelle française défend sa parole régionale ; agents, élus et auditeurs réclament
+    des comptes, tandis que Nouméa et les archipels refusent une nouvelle centralisation tahitienne.
+  motifs:
+  - idee-devenue-institution
+  - centre-contre-peripherie
+  - ordre-et-liberte-liberte-et-ordre
+entites:
+  personnages:
+  - charles-de-gaulle
+  - henri-sautot
+  - georges-thierry-d-argenlieu
+  - pouvanaa-a-oopa
+  - yves-le-goff
+  - armand-delmas
+  - samuel-teva
+  - mere
+  - ruth-teva
+  personnages_libres:
+  - Frédéric Chastenet de Géry
+  - Félix Broche
+  organisations:
+    - france-libre
+    - commissariat-de-liaison-francaise-du-pacifique
+    - bataillon-du-pacifique
+    - centre-dexperimentation-du-pacifique

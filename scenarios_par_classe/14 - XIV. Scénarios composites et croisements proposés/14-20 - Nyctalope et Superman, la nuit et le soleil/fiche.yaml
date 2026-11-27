@@ -1,0 +1,68 @@
+schema_version: 2
+numero: "14-20"
+slug: nyctalope-superman-la-nuit-et-le-soleil
+titre: 'Nyctalope / Superman : La nuit et le soleil'
+resume: Le 16 juin 1940, Reynaud poursuit la guerre depuis Alger ; la métropole devient une possession allemande où le Nyctalope et Superman fondent une tradition française contestée du héros extraordinaire.
+date_divergence: '1940-06-16'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 16 juin 1940, à Bordeaux, le conseil des ministres refuse de demander l’armistice. Paul Reynaud ne démissionne pas, Pétain quitte le cabinet, et les services essentiels de l’État gagnent Alger pour poursuivre la guerre. Privé de Vichy, le Reich soumet la métropole à une administration de conquête : la France continentale est démembrée, exploitée et placée sous un Gouvernement général allemand qui ne possède pas les moyens de remplacer entièrement les administrations françaises.
+
+  Dans cette occupation directe, Jean de La Hire ne devient pas démocrate, mais son nationalisme refuse une France juridiquement niée. Son héros, Léo Saint-Clair, dirige depuis le Service des études spéciales un réseau clandestin de renseignement et de sabotage. En 1942, il rencontre Superman, dont les sauvetages publics lui semblent annoncer une tutelle américaine aussi redoutable que salutaire.
+
+  Leur opération contre le projet Héliotrope les contraint à unir la vision nocturne, les plans et les secrets du Nyctalope à la force visible de Superman. Après la guerre, cette alliance inachevée fonde une tradition française du héros extraordinaire, constamment réinterprétée à l'épreuve de la guerre froide, de la décolonisation et des interventions américaines.
+lieux_divergence:
+  - nom: Hôtel de Nesmond, résidence préfectorale de la Gironde
+    commune: Bordeaux
+    pays: France
+    latitude: 44.840467
+    longitude: -0.578575
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIV
+  periode: Scénarios composites et croisements proposés
+  plausibilite: metahistorique
+  echelle: mondiale
+  dominantes:
+  - culturelle
+  - politique
+  - militaire
+  tonalites:
+  - epique
+  - ambigue
+  - tragique
+editorial:
+  question_centrale: "Que doit faire un homme supérieur aux autres : se limiter ou décider pour eux ?"
+  singularite: Un crossover situé dans la France sans Vichy oppose la puissance visible de Superman à l'intelligence clandestine du Nyctalope.
+  conflit_structurant: L'alliance contre le Reich unit deux héros qui jugent l'autre dangereusement proche de la domination qu'ils combattent.
+  motifs:
+    - homme-providentiel
+    - incarnations-de-la-france
+    - imitation-de-l-adversaire
+    - victoire-empoisonnee
+entites:
+  personnages:
+  - jean-de-la-hire
+  - leo-saint-clair
+  - superman
+  personnages_libres: []
+  organisations:
+    - gouvernement-general-de-france
+    - service-des-etudes-speciales
+    - projet-heliotrope
+relations:
+  variantes:
+  - le-gouvernement-general-de-france
+  scenarios_apparentes: []
+jaquette:
+  description: Face-à-face sans texte entre le Nyctalope, la nuit de Paris et ses machines clandestines, et Superman dans un ciel solaire traversé d’avions alliés.
+  titre: NYCTALOPE / SUPERMAN
+  sous_titre: LA NUIT ET LE SOLEIL
+  accroche: Deux héros. Deux visions du monde. Une seule guerre.

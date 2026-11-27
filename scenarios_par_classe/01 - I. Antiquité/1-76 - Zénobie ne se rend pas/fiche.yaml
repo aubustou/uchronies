@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "1-76"
+slug: zenobie-ne-se-rend-pas
+titre: Zénobie ne se rend pas
+resume: Aurélien échoue devant Palmyre.
+date_divergence: '273'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 272, l’empereur Aurélien échoue à reprendre Palmyre et le royaume de Zénobie conserve une indépendance durable entre Rome et la Perse.
+notes_conception: >-
+  Fournir à la Syrie un précédent impérial antique continu et politiquement exploitable.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

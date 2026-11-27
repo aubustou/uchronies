@@ -1,0 +1,131 @@
+schema_version: 2
+numero: "3-105"
+slug: le-pacificateur-institutionnel
+titre: Le pacificateur institutionnel
+resume: >-
+  Le 10 mai 1774, Louis XVI monte sur le trône avec le tempérament de Tokugawa
+  Ieyasu. En soumettant les nouveaux impôts et emprunts à des règles qui lui
+  survivent, il préserve la monarchie sans abolir les privilèges.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Versailles, lors de ses premières audiences du 10 mai 1774, Louis XVI
+  aborde avec la patience méfiante de Tokugawa Ieyasu la querelle des
+  parlements. Il négocie un rappel partiel des magistrats et encadre les
+  remontrances. La dette de la guerre d’Amérique le pousse à publier les
+  comptes et à reconnaître en 1789 à la Chambre des contributions le
+  pouvoir de refuser de nouveaux impôts et certains emprunts. Le refus de
+  financer la reconquête de Saint-Domingue ouvre la voie à un accord qui
+  garantit la liberté personnelle sur l’île, où le travail reste contraint.
+  Louis-Charles succède à son père en 1812 et hérite de ces règles. En 1815,
+  la Couronne tient encore, avec ses hiérarchies, ses droits seigneuriaux
+  et l’esclavage dans les autres colonies françaises.
+lieux_divergence:
+  - nom: Château de Versailles
+    latitude: 48.8047
+    longitude: 2.1208
+notes_conception: |-
+  Ieyasu fut shogun, non empereur. Transposer sa construction patiente d’un ordre
+  durable sans importer les institutions japonaises, l’alternance des résidences
+  ou une fermeture qui répondraient à d’autres contextes.
+
+  Le roi peut établir des équilibres entre cour, provinces, parlements et armée
+  qui rendent le régime moins dépendant de ses successeurs. Leur stabilité peut
+  toutefois figer les hiérarchies plutôt que résoudre les injustices qui les
+  traversent.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - institutionnelle
+    - politique
+    - sociale
+    - economique
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Jusqu’où la Couronne peut-elle se lier par ses propres règles pour
+    survivre à la crise de 1789 et à la mort du roi ?
+  singularite: >-
+    La succession se joue dans les échéances et les registres. Louis XVII
+    obtient deux ans d’impôt au lieu de quatre, tandis qu’une lettre du roi
+    ne suffit plus à faire payer une pension.
+  conflit_structurant: >-
+    Les comptes publics et le vote de l’impôt permettent de contester les
+    dépenses royales. Pour peser sur une décision, il faut encore avoir
+    accès à un greffe, à un député ou au crédit.
+  motifs:
+    - idee-devenue-institution
+    - ordre-et-liberte-liberte-et-ordre
+    - centre-contre-peripherie
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages:
+    - louis-xvi
+    - tokugawa-ieyasu
+    - louis-xvii
+    - rene-nicolas-de-maupeou
+    - jean-frederic-phelypeaux-de-maurepas
+    - anne-robert-jacques-turgot
+    - jacques-necker
+    - charles-gravier-de-vergennes
+    - charles-alexandre-de-calonne
+    - toussaint-louverture
+    - charles-x
+    - louis-xviii
+    - marguerite-lecoq
+    - rosalie-du-cap-francais
+    - nicolas-gervais
+    - pierre-etienne-lenoir
+  organisations:
+    - armee-francaise
+    - assemblee-des-notables
+    - bureau-des-etats-de-finance
+    - chambre-des-contributions
+    - congres-continental
+    - conseil-du-roi
+    - couronne-de-france
+    - eglise-catholique
+    - espagne
+    - etats-de-bretagne
+    - etats-generaux
+    - etats-unis
+    - ferme-generale
+    - france
+    - marine-royale
+    - monarchie-des-habsbourg
+    - parlement-de-paris
+    - royaume-de-grande-bretagne
+  lieux:
+    - alsace
+    - antilles
+    - bordeaux
+    - brest
+    - bretagne
+    - canada
+    - cap-francais
+    - chateau-de-versailles
+    - france-territoire
+    - grande-bretagne
+    - italie
+    - paris
+    - rennes
+    - saint-domingue
+    - saratoga
+    - tours
+    - versailles
+    - yorktown

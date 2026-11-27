@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "5-37"
+slug: lacre-devient-reellement-bolivien
+titre: L’Acre devient réellement bolivien
+resume: La région est administrée et autonomisée plus tôt.
+date_divergence: '1899'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Dans les années 1890, la Bolivie investit assez tôt dans l’administration, les ports fluviaux et l’autonomie de l’Acre pour empêcher les colons brésiliens d’y organiser une sécession victorieuse.
+notes_conception: Faire de la Bolivie une puissance amazonienne autant qu’andine.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

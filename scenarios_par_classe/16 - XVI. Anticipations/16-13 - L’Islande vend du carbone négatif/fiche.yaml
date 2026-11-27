@@ -1,0 +1,90 @@
+schema_version: 2
+numero: "16-13"
+slug: l-islande-vend-du-carbone-negatif
+titre: L’Islande vend du carbone négatif
+resume: >-
+  Le 17 novembre 2032, Carbfix peut offrir douze ans de retraits de CO₂ atmosphérique à prix ferme.
+  L’Islande transforme ses capacités d’injection en concessions et acquiert un levier sur la décarbonation industrielle européenne.
+date_divergence: '2032-11-17'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Hellisheiði, Sigríður Jónsdóttir valide une offre de Carbfix à 260 euros de 2032 par tonne nette
+  de CO₂ retirée de l’air, pour un premier bloc de 36 000 tonnes par an. La mutualisation des équipements,
+  le recours à l’eau industrielle et l’accès à la chaleur géothermique permettent de garantir ce prix
+  pendant douze ans et de financer l’exploitation. L’Islande organise ensuite les enchères de concessions
+  et distingue le permis d’injecter, la réservation d’un créneau et le certificat de retrait vérifié.
+  À Dunkerque, la cimenterie achète séparément le stockage du CO₂ de son four et le retrait de CO₂
+  atmosphérique pour une partie de ses émissions résiduelles. L’accord de Reykjavík ouvre le marché
+  européen aux titres islandais et laisse à l’Islande la maîtrise des débits, tributaires de l’eau,
+  de l’énergie et du suivi des puits. La France finance une partie de cette filière et se ménage
+  une route de secours vers la Norvège pour son CO₂ industriel.
+lieux_divergence:
+  - nom: Centrale géothermique de Hellisheiði
+    commune: Ölfus
+    pays: Islande
+    latitude: 64.0374
+    longitude: -21.4002
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - economique
+    - institutionnelle
+    - infrastructurelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: Qui maîtrise le retrait du CO₂ quand les acheteurs financent les installations et que l’Islande règle le débit des puits ?
+  singularite: >-
+    Du quai de Dunkerque à la salle de conduite islandaise, le récit suit trois biens qui s’échangent séparément,
+    le service de stockage industriel, le créneau d’injection et la preuve d’un retrait net.
+  conflit_structurant: >-
+    Les acheteurs veulent des volumes et des délais garantis. L’État islandais et les communes hôtes
+    gardent la main sur les concessions, l’eau et les priorités énergétiques, même lorsque les contrats
+    financent les installations.
+  motifs:
+    - empire-des-flux
+    - idee-devenue-institution
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire naître une rente climatique de la capacité à livrer, vérifier et garantir des retraits durables.
+entites:
+  personnages:
+    - sigridur-jonsdottir
+    - einar-gudmundsson
+    - loic-hellebois
+    - ragna-olafsdottir
+    - elodie-le-goff
+    - solene-duhamel
+  organisations:
+    - althing
+    - arabie-saoudite
+    - carbfix
+    - climeworks
+    - commission-europeenne
+    - france
+    - garde-cotes-islandais
+    - islande
+    - marine-nationale
+    - ministere-des-armees
+    - norvege
+    - otan
+    - pologne
+    - union-europeenne
+  lieux:
+    - dunkerque
+    - hafnarfjordur
+    - hellisheidi
+    - reykjavik
+    - straumsvik

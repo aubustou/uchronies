@@ -1,0 +1,40 @@
+schema_version: 2
+numero: "3-47"
+slug: rousseau-sauve-emile
+titre: Rousseau sauve Émile
+resume: >-
+  En 1762, Rome condamne le Contrat social et la Profession de foi du vicaire
+  savoyard, mais autorise une version expurgée d’Émile : l’éducation catholique
+  devient paradoxalement rousseauiste avant l’école d’État.
+date_divergence: '1762'
+precision_date: annee
+lieux_divergence:
+  - nom: Rome
+    latitude: 41.9028
+    longitude: 12.4964
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1762, lorsque l’Émile et Du contrat social de Jean-Jacques Rousseau sont examinés par Rome, la condamnation catholique est limitée au Contrat social et à la « Profession de foi du vicaire savoyard » : une édition expurgée d’Émile demeure autorisée au lieu de rejoindre les œuvres de Rousseau condamnées par l’Index.
+notes_conception: |-
+  La bifurcation sépare pédagogie et théologie. Les éducateurs catholiques peuvent absorber Rousseau beaucoup plus tôt. Au XIXe siècle, l’école confessionnelle pourrait devenir paradoxalement plus rousseauiste que l’école d’État.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - religieuse
+    - culturelle
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

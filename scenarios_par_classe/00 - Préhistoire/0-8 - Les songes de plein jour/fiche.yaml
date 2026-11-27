@@ -1,0 +1,107 @@
+schema_version: 2
+numero: "0-8"
+slug: les-songes-de-plein-jour
+titre: Les songes de plein jour
+resume: >-
+  Depuis l'apparition d'Homo sapiens, chacun peut volontairement mêler à la
+  réalité éveillée un songe impossible à distinguer d'elle sur le moment. Les
+  religions, les arts et les tribunaux se construisent autour d'une question :
+  qui est resté éveillé pour établir ce qui s'est réellement passé ?
+date_divergence: '-300000'
+precision_date: annee
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    La divergence accompagne les premiers Homo sapiens, il y a environ 300 000
+    ans en Afrique. Cette date est un ordre de grandeur paléoanthropologique et
+    ne désigne ni une année ni un lieu de naissance unique de l'espèce.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Il y a environ 300 000 ans, en Afrique, les premiers Homo sapiens acquièrent
+  une faculté que conservent leurs descendants. Tout en restant éveillés, les
+  yeux ouverts et capables de bouger, ils peuvent entrer volontairement dans un
+  songe aussi convaincant qu'un rêve de sommeil. Pendant quelques instants, ils
+  voient et entendent des êtres ou des événements imaginaires se mêler à ce qui
+  les entoure, sans pouvoir distinguer les uns des autres. En revenant à eux,
+  ils savent qu'ils ont rêvé, mais doivent reconstituer ce qui s'est réellement
+  passé autour d'eux.
+notes_conception: >-
+  - On peut rêver à deux. Au chevet d'un mourant, sa femme entre en songe
+  pendant que leur fils reste éveillé et lui tient la main. Au sortir du songe,
+  elle lui demande lequel des deux a dit « je te pardonne ». Le fils n'a entendu
+  que sa mère. Il partage le moment et en conserve les faits ; il ne partage pas
+  les images qu'elle a vues.
+
+  - Le témoin doit dire quand il a rêvé. Un homme jure avoir vu son voisin
+  franchir la porte avec un couteau. Il sait qu'il est entré en songe ce soir-là
+  et ignore à quel moment il en est sorti. Son témoignage peut suffire à
+  convaincre sa famille et rester inutilisable devant un juge. Les sociétés
+  doivent distinguer le mensonge, l'erreur sincère et le souvenir contaminé.
+
+  - La vision religieuse devient une pratique ordinaire. Chacun peut essayer de
+  rencontrer un saint au pied de sa statue. Deux pèlerins y parviennent et
+  reviennent avec des ordres incompatibles. Le sanctuaire doit décider à
+  quelles conditions un songe engage quelqu'un d'autre que celui qui l'a fait.
+  La facilité de la vision peut affaiblir son autorité autant que la renforcer.
+
+  - Le théâtre peut se jouer dans la salle. Un dramaturge fait décrire un
+  personnage par les comédiens, puis ménage un silence où le public peut entrer
+  en songe. Au même instant, un machiniste traverse réellement la scène. À la
+  sortie, plusieurs spectateurs jurent que le mort est revenu. Ils se disputent
+  sur le visage qu'il avait.
+
+  - Ne pas faire du songe une hallucination partagée ni une télépathie. Deux
+  personnes qui songent côte à côte peuvent voir des êtres différents et
+  attribuer des paroles incompatibles à la même silhouette réelle. Elles ne
+  mettent ensuite en commun que leurs récits, leurs gestes observables et les
+  traces matérielles laissées pendant leur absence au monde partagé.
+
+  - Le songe diurne s'ajoute au rêve de sommeil ordinaire. L'individu choisit
+  d'y entrer, mais ne maîtrise pas nécessairement son contenu et perd, pendant
+  quelques instants, la capacité de séparer perception et invention. Il peut
+  continuer à marcher, parler ou saisir un objet : la sécurité dépend donc des
+  compagnons qui restent pleinement attentifs.
+
+  - Construire une éthique de l'annonce et de la garde. Avant de songer, on peut
+  prévenir son entourage, confier une arme, s'asseoir, désigner un témoin ou
+  tracer l'instant d'entrée. Certains métiers interdisent la pratique pendant
+  le service ; certains rites exigent au contraire qu'une personne reste
+  éveillée auprès de chaque songeur. Refuser de dire que l'on a songé peut être
+  une faute plus grave que ce qu'on croit avoir vu.
+
+  - Suivre les instruments de réalité. Écritures, sceaux, horloges, caméras,
+  enregistrements et journaux de bord ne suppriment pas le doute, mais donnent
+  aux absents du réel des points auxquels raccrocher leur mémoire. À l'inverse,
+  un pouvoir peut falsifier ces traces et faire passer pour songe ce qu'il veut
+  nier.
+
+  - Garder la faculté universelle sans la rendre uniforme. L'aisance, la durée,
+  la vivacité et le désir de songer peuvent varier selon les personnes et les
+  apprentissages. Ces différences produisent des virtuoses, des réfractaires,
+  des dépendances et des marchés, mais personne n'appartient à une humanité
+  dépourvue par nature de ce seuil intérieur.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: '0'
+  periode: Préhistoire
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - sociale
+  - culturelle
+  - religieuse
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - ce-que-les-femmes-voient-la-nuit
+  - les-nuits-sans-histoires

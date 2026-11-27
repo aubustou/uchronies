@@ -1,0 +1,66 @@
+schema_version: 2
+numero: "2-49"
+slug: mehmed-ii-meurt-pendant-le-siege-de-constantinople
+titre: Mehmed II meurt pendant le siège de Constantinople
+resume: >-
+  La mort soudaine de Mehmed II pendant le siège ouvre une crise dynastique
+  ottomane. Constantinople devient la place diplomatique et le coffre-fort des
+  prétendants, plutôt que la capitale conquise d’un nouvel empire.
+date_divergence: '1453-05'
+precision_date: mois
+lieux_divergence:
+  - nom: Constantinople, Empire romain d’Orient
+    latitude: 41.0082
+    longitude: 28.9784
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Au printemps 1453, Mehmed II dirige personnellement le siège de
+  Constantinople. Dans cette branche, il meurt brutalement avant l’assaut final :
+  maladie fulgurante, accident dans les lignes ou éclat d’artillerie. La cause
+  importe moins que le moment.
+
+  Le problème ottoman devient immédiatement dynastique. Mehmed n’a que vingt et
+  un ans ; ses fils Bayezid et Mustafa sont encore de jeunes enfants. Surtout,
+  Constantinople abrite alors Orhan Çelebi, prince ottoman adulte et prétendant
+  potentiel au trône, que les Byzantins utilisent déjà comme menace politique
+  contre Mehmed et qui participe à la défense de la ville.
+
+  L’armée assiégeante n’est donc plus seulement devant une muraille : elle campe
+  devant la résidence possible d’un rival dynastique. Les grands dignitaires
+  ottomans doivent choisir entre poursuivre une opération extrêmement risquée
+  sans sultan, proclamer l’un des enfants de Mehmed ou se retirer pour contrôler
+  la succession.
+
+  Ils choisissent le retrait.
+
+  Constantin XI comprend immédiatement l’occasion. Orhan est proclamé candidat
+  au trône ottoman avec le soutien de Constantinople, tandis que différentes
+  factions d’Anatolie et des Balkans se rangent derrière des princes ou des
+  régents concurrents. L’Empire byzantin ne retrouve aucune province par magie ;
+  il devient en revanche le coffre-fort, la place diplomatique et parfois le
+  faiseur de rois de la crise ottomane.
+
+  La ville survit parce que le conquérant meurt quelques semaines trop tôt. C’est
+  la moins élégante des divergences de cette série, mais elle produit une
+  conséquence intéressante : la survie de Rome résulte moins d’une victoire
+  byzantine que d’une crise de succession turque.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

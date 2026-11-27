@@ -1,0 +1,100 @@
+schema_version: 2
+numero: "11-1"
+slug: le-passeport-retrouve-au-world-trade-center-est-francais
+titre: Le passeport retrouvé au World Trade Center est français
+resume: Le 11 septembre 2001, le passeport retrouvé près du World Trade Center appartient à un Français
+  fictif du commando du vol 11. Pour dissiper le soupçon, Paris intensifie les échanges de renseignement
+  et son engagement afghan ; dix ans plus tard, les erreurs de fichiers et le coût de cette coopération
+  survivent à la crise.
+date_divergence: '2001-09-11'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le 11 septembre 2001, un passant remet à un policier, dans le secteur de Vesey
+  Street, le passeport français de Mourad Aït Seddik. Ce personnage fictif remplace Satam al-Suqami
+  parmi les cinq auteurs du détournement du vol American Airlines 11. Le document est authentique
+  ; les recoupements établissent son implication sans démontrer la culpabilité de sa famille ni l''existence
+  d''une direction française du complot.
+
+
+  Chirac et Jospin maintiennent les procédures nationales et refusent l''accès américain direct aux
+  fichiers, mais acceptent des circuits permanents de requêtes. Les délais et volumes de réponse
+  deviennent des preuves de loyauté. La France conserve son refus de l''invasion de l''Irak en 2003,
+  au prix d''un engagement afghan accru qui pèse sur ses choix ultérieurs.
+
+
+  Jusqu''au 11 septembre 2011, le policier Philippe Delmasure et la documentaliste Brigitte Hennion
+  tentent de suivre les corrections au-delà des fichiers français. Djamila, sœur de Mourad, le garagiste
+  Abdelkader Zemmouri et le technicien Rachid Aït Seddik subissent des soupçons aux effets familiaux,
+  bancaires et professionnels. L''officier Hervé Le Goff et l''interprète Farid Safi donnent une
+  dimension humaine à la dette militaire. La coopération et les contrôles progressent, mais ni les
+  recours ni le contrôle parlementaire ne maîtrisent toutes les copies étrangères et toutes les dépendances
+  créées.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: La France des années 2000
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  - militaire
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Vesey Street, secteur du World Trade Center, Manhattan, New York
+  latitude: 40.7137
+  longitude: -74.0148
+editorial:
+  question_centrale: Que reste-t-il de la souveraineté et du droit à la rectification lorsque coopérer
+    devient une preuve permanente de loyauté ?
+  singularite: 'Un passeport authentique déclenche une décennie de transmissions : le récit suit
+    autant les copies d''une erreur que les contreparties militaires d''un refus diplomatique.'
+  conflit_structurant: L'efficacité du renseignement exige des échanges rapides, tandis que la responsabilité
+    individuelle et la maîtrise nationale exigent des preuves, des limites et des corrections que
+    les partenaires ne garantissent pas.
+  motifs:
+  - ordre-et-liberte-liberte-et-ordre
+  - empire-des-flux
+entites:
+  personnages:
+  - mourad-ait-seddik
+  - djamila-ait-seddik
+  - philippe-delmasure
+  - brigitte-hennion
+  - abdelkader-zemmouri
+  - rachid-ait-seddik
+  - herve-le-goff
+  - farid-safi
+  - jacques-chirac
+  - lionel-jospin
+  - daniel-vaillant
+  - hubert-vedrine
+  - francois-bujon-de-l-estang
+  - dominique-de-villepin
+  - nicolas-sarkozy
+  - jean-marie-le-pen
+  personnages_libres:
+  - Nouredine Belkacem
+  organisations:
+    - direction-de-la-surveillance-du-territoire-dst
+    - renseignements-generaux-rg
+    - direction-generale-de-la-securite-exterieure-dgse
+    - dcri
+    - fbi
+    - cia
+    - al-qaida
+    - otan
+    - cnil
+    - delegation-parlementaire-au-renseignement
+    - tracfin

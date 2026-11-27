@@ -1,0 +1,60 @@
+schema_version: 2
+numero: "2-55"
+slug: les-empereurs-passent
+titre: Les empereurs passent
+resume: >-
+  Entre 950 et 1020, la disparition d’un héritier carolingien incontesté menace
+  l’Empire franc unifié. Évêques, aristocrates et administrateurs attribuent la
+  couronne à une nouvelle maison : pour la première fois, l’institution impériale
+  survit explicitement à sa dynastie fondatrice.
+date_divergence: '0842-02-14'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Au tournant de l’an mille, l’Empire franc unifié traverse une crise lorsque sa
+  dynastie carolingienne se retrouve privée de successeur incontesté. Dans une
+  histoire où les royaumes n’ont pas été séparés, les grands évêques, les familles
+  aristocratiques et les administrateurs impériaux refusent de traiter cette crise
+  comme la fin de la souveraineté commune.
+
+  Une assemblée réunie à Aix-la-Chapelle attribue la dignité impériale à une
+  nouvelle maison aristocratique. Celle-ci confirme les institutions et les règles
+  successorales existantes : pour la première fois, l’Empire survit à la
+  disparition de sa dynastie fondatrice.
+notes_conception: |-
+  Ne pas importer mécaniquement les trajectoires capétienne ou ottonienne.
+  Déterminer qui convoque l’assemblée, qui y participe, comment sont obtenues la
+  reconnaissance des provinces et la consécration religieuse du souverain. Le
+  risque d’interrègne doit être réel : les fonctions locales continuent-elles à
+  fonctionner parce que les archives, les tribunaux et les agents subsistent, ou
+  seulement parce que les grands y trouvent provisoirement leur intérêt ?
+
+  Explorer une doctrine de légitimité impériale qui ne se réduit plus à l’hérédité
+  carolingienne. Elle doit composer avec les aristocraties militaires, les évêques
+  et des administrateurs lettrés dont les intérêts divergent. L’analogie possible
+  avec des États dynastiques de longue durée sert à penser la permanence de
+  l’institution, non à transplanter des bureaucraties chinoises dans l’Occident
+  médiéval.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: fantastique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - institutionnelle
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Poser la succession non comme une fondation nationale, mais comme l’épreuve qui
+  distingue une dynastie victorieuse d’un État capable de changer de maison.

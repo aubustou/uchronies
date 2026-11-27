@@ -1,0 +1,80 @@
+schema_version: 2
+numero: "15-97"
+slug: sa-majeste-norton-ier
+titre: Sa Majesté Norton Ier
+resume: >-
+  Le 17 septembre 1859, des responsables californiens soutiennent la proclamation impériale de Norton. Une coalition transforme son appel en réforme constitutionnelle ratifiée pendant la crise de 1860–1861 : le monarque de San Francisco devient légalement empereur des États-Unis.
+date_divergence: '1859-09-17'
+precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    Le soutien politique reçu le 17 septembre 1859 fait bifurquer une proclamation historique. L’assemblée envisagée pour le 1er février 1860 puis la réforme de 1860–1861 conduisent à la reconnaissance légale, sans supposer Norton déjà souverain constitutionnel le jour de sa déclaration.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 17 septembre 1859, à San Francisco, en Californie, Joshua Abraham Norton, ancien négociant ruiné qui vient de publier dans le San Francisco Daily Evening Bulletin une proclamation se déclarant empereur des États-Unis, reçoit un soutien politique inattendu. Alors que la République américaine traverse une crise profonde autour de l’esclavage et des rapports entre les États fédérés, plusieurs responsables californiens décident de prendre au sérieux son appel à une réforme constitutionnelle et de soutenir la convocation d’une assemblée nationale à San Francisco le 1er février 1860. Dans cette histoire alternative, une coalition de mouvements civiques et d’élus issus de plusieurs États transforme progressivement sa proclamation en projet institutionnel : une convention constituante propose de remplacer la présidence républicaine par une monarchie constitutionnelle fédérale, avec Norton comme premier souverain. La réforme est approuvée selon les procédures constitutionnelles extraordinaires
+  mises en place pendant la crise de 1860–1861. Joshua Abraham Norton devient ainsi légalement Norton Ier, empereur constitutionnel des États-Unis, au lieu de rester le monarque symbolique que les habitants de San Francisco reconnaissaient par affection et amusement.
+notes_conception: >-
+  - Déterminer pourquoi les responsables californiens décident de soutenir Norton et comment son mouvement s’étend au-delà de San Francisco.
+
+  - Reconstituer le processus constitutionnel permettant le remplacement de la présidence par une monarchie fédérale, notamment les conditions de ratification par les États.
+
+  - Définir les pouvoirs de Norton : arbitre constitutionnel, chef de l’exécutif, souverain symbolique ou autorité de dernier recours.
+
+  - Examiner les réactions d’Abraham Lincoln, de James Buchanan, des dirigeants démocrates et des responsables esclavagistes du Sud.
+
+  - Explorer les conséquences sur la sécession et la guerre de Sécession, sans présupposer que l’installation d’un empereur suffit à résoudre la question de l’esclavage.
+
+  - Reconstituer les rapports du nouvel empire américain avec les monarchies européennes.
+
+  - Examiner le sort de la revendication de Norton au titre de protecteur du Mexique, qui ne découle pas automatiquement de sa reconnaissance américaine.
+
+  - Explorer l’application de ses véritables proclamations, notamment ses projets de réforme politique et de liaison entre San Francisco et Oakland.
+
+  - Déterminer les règles de succession à la mort de Norton, historiquement survenue le 8 janvier 1880, puisqu’il ne laisse aucun héritier direct.
+
+  - Conserver son caractère personnel : Norton demeure le même homme, avec ses habitudes, ses relations locales et ses conceptions politiques. Ce sont les institutions américaines qui changent autour de lui.
+
+  - Distinguer l’assemblée convoquée par sa proclamation d’une convention constitutionnellement habilitée. Établir comment le projet rejoint une procédure de l’article V, avec proposition par les deux tiers de chaque chambre du Congrès ou convention convoquée à la demande des législatures des deux tiers des États, puis ratification par les trois quarts des États selon le mode retenu.
+
+  - Traiter explicitement les dispositions sur la présidence, les titres de noblesse et la garantie d’un gouvernement républicain aux États ; préserver ou réviser les clauses concernées sans prétendre qu’une proclamation ou une loi ordinaire suffit. Respecter la protection du suffrage égal des États au Sénat et calculer les majorités selon la composition de l’Union à chaque étape.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. La proclamation et la personnalité de Norton constituent le socle historique ; le soutien des élus, la coalition constituante et la ratification impériale sont contrefactuels. Sa légitimité résulte d’une transformation institutionnelle, et la question de l’esclavage conserve ses acteurs et ses conflits propres.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Quelles institutions peuvent rendre légitime un empereur autoproclamé sans résoudre les conflits qui menacent l’Union ?
+entites:
+  personnages: []
+  personnages_libres:
+  - Joshua Abraham Norton
+  - Abraham Lincoln
+  - James Buchanan
+  organisations:
+  - congres-des-etats-unis
+  - convention-constituante-federale
+  - san-francisco-daily-evening-bulletin
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: San Francisco, Californie, États-Unis
+  latitude: 37.775
+  longitude: -122.419

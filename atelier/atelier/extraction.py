@@ -62,7 +62,7 @@ def nom_dossier(chemin: Path, sha256: str) -> str:
 
     L'empreinte garantit la reprise sur cache ; le préfixe sert à s'y retrouver.
     Un document au nom générique (`scenario.md`) prend celui de son dossier
-    parent, `179 - Varron démontre…` → `179-varron-demontre-…-scenario-<empreinte>`.
+    parent, `1-79 - Varron démontre…` → `1-79-varron-demontre-…-scenario-<empreinte>`.
     """
     nom = _slug(chemin.stem) or "document"
     if NOM_GENERIQUE.fullmatch(chemin.stem) and _slug(chemin.resolve().parent.name):

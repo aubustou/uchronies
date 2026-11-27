@@ -1,0 +1,85 @@
+schema_version: 2
+numero: "4-48"
+slug: la-couronne-de-francfort
+titre: La couronne de Francfort
+resume: >-
+  Le 3 avril 1849, Frédéric-Guillaume IV accepte la couronne impériale proposée
+  par l’Assemblée de Francfort et la constitution qui l’accompagne. Une Allemagne
+  fédérale et constitutionnelle se construit alors sans les guerres d’unification
+  bismarckiennes, au prix de compromis difficiles avec ses princes et ses voisins.
+date_divergence: '1849-04-03'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 3 avril 1849, Frédéric-Guillaume IV de Prusse accepte la couronne d’empereur
+  des Allemands proposée par l’Assemblée nationale réunie à l’église Saint-Paul de
+  Francfort. Sous la pression des libéraux prussiens et des partisans de
+  l’unification, il accepte aussi l’entrée en vigueur de la constitution élaborée
+  par l’Assemblée.
+
+  La révolution allemande de 1848 débouche ainsi sur un État fédéral et
+  constitutionnel, d’abord conçu sans les territoires non allemands de l’Empire
+  d’Autriche. Malgré les résistances des souverains allemands, la nouvelle
+  Allemagne consolide progressivement ses institutions et son unité politique,
+  sans les guerres d’unification de Bismarck. Le scénario s’arrête en 1869, après
+  vingt années de conflits politiques, sociaux, économiques et diplomatiques.
+notes_conception: |-
+  ## Une acceptation qui doit avoir un prix politique
+
+  Frédéric-Guillaume IV ne peut accepter la couronne comme s’il devenait soudain
+  démocrate. Il faut reconstituer une pression crédible de ses ministres libéraux,
+  des élites économiques et des partisans de l’unité, qui présente le compromis
+  constitutionnel comme le moyen le moins dangereux de préserver la monarchie et
+  l’influence prussienne. Sa décision doit aussi laisser subsister sa conception
+  dynastique du pouvoir et l’autorité de l’armée.
+
+  ## Faire fonctionner une Constitution, pas seulement la proclamer
+
+  Conserver autant que possible les dispositions de la Constitution de Francfort,
+  puis montrer les négociations avec la Bavière, la Saxe, le Hanovre et le
+  Wurtemberg. Préciser, étape par étape, les relations entre l’empereur, le
+  gouvernement, les deux chambres du Parlement et les États fédérés. L’Autriche
+  et la Russie ne sont pas de simples spectateurs ; leurs intérêts rendent la
+  solution petite-allemande fragile, sans rendre la guerre inévitable.
+
+  ## Une autre identité allemande, des conflits réels
+
+  Étudier l’intégration des douanes, de la monnaie, des chemins de fer, de la
+  sidérurgie, de l’enseignement supérieur et des mobilités. Elle donne une
+  matérialité à l’unité, mais ne dissout ni la prépondérance prussienne, ni les
+  conservateurs, les démocrates, les catholiques ou les mouvements ouvriers.
+  L’enjeu central est une identité nationale fondée sur des institutions
+  constitutionnelles plutôt que sur des victoires militaires.
+
+  Examiner enfin les rapports avec la France de Napoléon III, le Royaume-Uni,
+  l’Autriche, la Russie et les États italiens. Terminer en 1869 : ne pas traiter
+  1870, la Première Guerre mondiale ou le destin ultérieur du nouvel Empire comme
+  des conséquences déjà écrites.
+entites:
+  personnages:
+    - frederic-guillaume-iv
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - institutionnelle
+    - economique
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire de la Constitution de Francfort un compromis monarchique réellement
+  opérant, afin d’explorer une unité allemande qui se légitime par son droit et
+  ses institutions plutôt que par la victoire militaire.

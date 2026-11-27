@@ -1,0 +1,103 @@
+schema_version: 2
+numero: "16-23"
+slug: la-chine-vole-claude
+titre: La Chine vole Claude
+resume: >-
+  En 2029, les services chinois compromettent Anthropic et obtiennent bien plus
+  que les poids de Claude : recettes de post-entraînement, évaluations, données
+  synthétiques et méthodes agentiques. Ce raccourci efface le retard de la Chine
+  et branche une IA de frontière sur son appareil manufacturier, sans abolir les
+  goulets d’étranglement physiques qui peuvent encore freiner son accélération.
+date_divergence: '2029'
+precision_date: annee
+lieux_divergence:
+  - nom: San Francisco, Californie, États-Unis
+    latitude: 37.7749
+    longitude: -122.4194
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 2029, après plusieurs années durant lesquelles les meilleurs laboratoires
+  chinois sont restés derrière OpenAI et Anthropic dans le raisonnement avancé et
+  les agents autonomes, une opération de renseignement chinoise compromet les
+  systèmes internes d’Anthropic aux États-Unis. Les services chinois obtiennent
+  non seulement les poids de la version alors la plus avancée de Claude, mais
+  aussi une partie substantielle de ses recettes de post-entraînement, de ses
+  évaluations internes, de ses données synthétiques et des outils employés pour
+  développer ses capacités de raisonnement et d’action autonome.
+
+  Ces informations sont distribuées à plusieurs laboratoires et industriels
+  chinois, qui s’en servent pour identifier leurs propres impasses de recherche,
+  reproduire les avancées d’Anthropic puis les adapter aux infrastructures de
+  calcul, aux robots et à l’appareil industriel chinois. En quelques mois, la
+  Chine efface l’essentiel de son retard et associe pour la première fois une
+  intelligence artificielle de niveau frontière au premier appareil manufacturier
+  mondial.
+notes_conception: |-
+  ## Le savoir-faire plutôt que le fichier
+
+  Ne pas réduire le scénario au vol d’un fichier contenant « Claude ». Les poids
+  donnent une capacité immédiatement exploitable mais périssable. Le véritable
+  trésor est le savoir-faire : recettes d’entraînement, choix qui ont fonctionné
+  ou échoué, méthodes d’évaluation, corpus synthétiques, techniques agentiques
+  et connaissances tacites permettant de raccourcir plusieurs années d’essais.
+
+  Le renseignement fonctionne comme un mécanisme de franchissement brutal d’un
+  verrou technologique, comparable dans sa fonction historique au transfert de
+  secrets atomiques, avec une particularité : la technologie volée peut
+  immédiatement contribuer à améliorer celle qui lui succédera.
+
+  ## La réponse américaine
+
+  Explorer le contrôle renforcé des laboratoires, la classification de certaines
+  recherches, les restrictions sur les poids et les services d’inférence, la
+  surveillance accrue des chercheurs et la fragmentation internationale de
+  l’écosystème scientifique.
+
+  L’effet décisif se produit toutefois du côté chinois après le vol. Le système
+  n’est pas seulement utilisé comme chatbot ou assistant scientifique : il est
+  injecté dans Huawei, SMIC, BYD, CATL, les fabricants de machines-outils, de
+  drones et de robots, la chimie, la construction navale et les laboratoires
+  publics.
+
+  ## La boucle et ses limites
+
+  La dynamique recherchée est : meilleure IA → meilleure industrie → meilleur
+  matériel informatique et davantage de robots → davantage de calcul et de
+  données physiques → meilleure IA.
+
+  Examiner si cette boucle permet un dépassement américain rapide, ou si les
+  goulets d’étranglement physiques — lithographie, énergie, mémoire, logiciels,
+  matériaux et machines de précision — continuent d’empêcher une accélération
+  totale.
+
+  Conserver l’ironie : les restrictions américaines ont peut-être efficacement
+  concentré la technologie de pointe dans quelques laboratoires extrêmement
+  protégés, mais aussi extrêmement précieux, transformant Anthropic en cible
+  stratégique dont la compromission offre un raccourci gigantesque.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - economique
+    - infrastructurelle
+    - politique
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  L’espionnage ne livre pas seulement un modèle performant : il transfère la
+  capacité d’apprendre plus vite, puis la raccorde à une industrie capable de
+  transformer cet avantage cognitif en nouveaux robots, données et calcul.
