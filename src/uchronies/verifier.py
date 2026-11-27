@@ -65,14 +65,10 @@ def verifie_classement_dossiers(fiches: list[tuple[Path, dict[str, object]]]) ->
             erreurs.append(f"{fiche}: classement.classe doit valoir {classe_attendue!r} pour {dossier_classe.name!r}.")
         numero = str(metadata["numero"])
         correspondance_numero = re.fullmatch(r"(\d+)-(\d+)", numero)
-        if correspondance_numero is not None:
-            if int(correspondance_numero.group(1)) != identifiant_classe:
-                erreurs.append(f"{fiche}: numero {numero!r} ne correspond pas à la classe {identifiant_classe:02d}.")
-        else:
-            valeur_numero = int(numero) if numero.isdigit() else -1
-            numero_de_debordement = re.fullmatch(rf"100{identifiant_classe}\d{{2,}}", numero) is not None
-            if not numero.isdigit() or (valeur_numero // 100 != identifiant_classe and not numero_de_debordement):
-                erreurs.append(f"{fiche}: numero {numero!r} ne correspond pas à la classe {identifiant_classe:02d}.")
+        if correspondance_numero is None:
+            erreurs.append(f"{fiche}: numero {numero!r} doit s'écrire <classe>-<rang>, par exemple 5-0.")
+        elif int(correspondance_numero.group(1)) != identifiant_classe:
+            erreurs.append(f"{fiche}: numero {numero!r} ne correspond pas à la classe {identifiant_classe:02d}.")
         periode = classement.get("periode")
         libelle = correspondance.group(2)
         if periode is not None and periode != libelle:

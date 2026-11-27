@@ -4,19 +4,17 @@ Les uchronies sont classées dans `scenarios_par_classe`, un dossier par classe 
 
 ## Classes chronologiques
 
-Les identifiants de classe sont stables : les scénarios et leur fiche doivent
-porter le même préfixe numérique. La classe `00 - Préhistoire` est prête à
-accueillir les divergences antérieures à l'Antiquité ; elle est actuellement
-vide. La classe IV couvre les révolutions, l'Empire et les monarchies de la
-première moitié du XIXe siècle ; la classe V réunit le Second Empire, la
-Commune et la Troisième République.
+Les identifiants de classe sont stables : le numéro d'une fiche commence par
+celui de sa classe. La classe `00 - Préhistoire` accueille les divergences
+antérieures à l'Antiquité. La classe IV couvre les révolutions, l'Empire et les
+monarchies de la première moitié du XIXe siècle ; la classe V réunit le Second
+Empire, la Commune et la Troisième République.
 
-Chaque classe dispose d'abord de sa centaine habituelle (`700` à `799` pour
-la classe VII). En cas de dépassement, le numéro reçoit le préfixe `100` :
-`100700`, `100701`, etc. Cette réserve évite toute collision avec les
-centaines des classes ultérieures. Son suffixe peut dépasser deux chiffres :
-`100799`, `1007100`, puis `1007129` restent des numéros de la classe VII,
-comme le vérifie `uchronies-verifier`.
+Le numéro d'un scénario s'écrit `<classe>-<rang>`, par exemple `1-134` : le
+rang part de zéro et suit l'ordre des fiches dans leur classe. Plus de centaine
+réservée ni de préfixe de débordement, donc plus de plafond. Le rang est celui
+du dossier ; `uchronies-renumeroter` le recalcule à partir de l'ordre courant et
+`uchronies-verifier` refuse un préfixe qui ne correspond pas à la classe.
 
 | Classe | Période |
 | --- | --- |
@@ -96,7 +94,7 @@ manuellement.
 | Page | Chemin | Contenu |
 | --- | --- | --- |
 | Accueil | `index.html` | Canon, dernières publications, parcours, carte et frise, catalogue intégral filtrable |
-| Fiche | `scenarios/<classe>-<numero>.html` | Couche éditoriale, sommaire du scénario, texte, scénarios apparentés |
+| Fiche | `scenarios/<numero>.html` | Couche éditoriale, sommaire du scénario, texte, scénarios apparentés |
 | Parcours | `parcours/<id>.html` | Un cycle narratif numéroté ou un miroir de scénarios |
 | Personnage | `personnages/<slug>.html` | Portrait, identité, dates, liens externes, notice, scénarios où le personnage apparaît et incarnations qu'il inspire |
 | Index des personnages | `personnages.html` | Index filtrable des personnages documentés, classé par nom ou par nombre d'apparitions |
@@ -134,7 +132,7 @@ production, qui sont générés dans les coulisses de chaque fiche.
 Un scénario peut ouvrir sa jaquette sur une courte vidéo : déposer un fichier
 `video-intro.webm` — ou `video-intro.mp4` — dans son dossier suffit, rien n'est
 à déclarer dans la fiche. Le générateur le publie tel quel dans
-`assets/intros/<classe>-<numero>.webm`, avec une empreinte de cache. Les
+`assets/intros/<numero>.webm`, avec une empreinte de cache. Les
 scénarios sans ce fichier affichent directement leur jaquette. Le corpus est en
 WebM/VP9 : à qualité voisine il pèse un tiers de moins que le H.264, et un
 navigateur qui ne sait pas le lire retombe sur la jaquette seule.
@@ -412,9 +410,8 @@ acceptées, par exemple `-66000000` pour une divergence située il y a environ
 66 millions d’années ; `ancrage_temporel.origine` permet d’en préciser le
 caractère approximatif. La date alimente la frise et les filtres du site. La source d'idée est
 structurée ; `premisse_complete`, `notes_conception` et `lieux_divergence` restent facultatifs.
-Chaque classe possède une centaine réservée et les
-numéros sont donc uniques : la première utilise `100` à `199`, la deuxième
-`200` à `299`, et ainsi de suite. Le champ facultatif `lieux_divergence`
+Le numéro d'une fiche est unique et commence par l'identifiant de sa classe :
+`1-134` désigne la 135e fiche de la classe I. Le champ facultatif `lieux_divergence`
 associe un ou plusieurs points géographiques à un scénario ; le générateur
 les affiche dans la fiche, avec un lien vers OpenStreetMap.
 
@@ -557,17 +554,19 @@ porte une notice longue dans le même sous-ensemble Markdown que les scénarios.
 Le site publie une page par entité, l'index `entites.html` et les liens depuis
 la ligne de faits de chaque scénario.
 
-Pour remettre automatiquement la numérotation des fiches existantes en ordre :
+Pour remettre automatiquement la numérotation des fiches existantes en ordre,
+par classe et dans l'ordre courant :
 
 ```powershell
-uchronies-renumeroter
+uchronies-renumeroter              # aperçu
+uchronies-renumeroter --appliquer  # renomme les dossiers et réécrit les fiches
 ```
 
 Pour ajouter une nouvelle uchronie, créez son dossier avec un numéro disponible, puis une `fiche.yaml` sur ce modèle :
 
 ```yaml
 schema_version: 2
-numero: "150"
+numero: "12-34"
 slug: "titre-de-luchronie"
 titre: "Titre de l’uchronie"
 resume: >-
@@ -614,8 +613,8 @@ ce tableau est refusé par `uchronies-verifier`.
 | Champ | Requis | Forme | Rôle |
 | --- | --- | --- | --- |
 | `schema_version` | oui | `2` | Version du contrat. |
-| `numero` | oui | chiffres | Numéro unique ; la centaine correspond à la classe. |
-| `slug` | oui | minuscules et tirets | Identifiant éditorial, cible des relations. Les URL restent `<classe>-<numero>`. |
+| `numero` | oui | `<classe>-<rang>`, par exemple `12-34` | Numéro unique ; le préfixe est celui de la classe. |
+| `slug` | oui | minuscules et tirets | Identifiant éditorial, cible des relations. Les URL sont `scenarios/<numero>.html`. |
 | `titre` | oui | texte | Titre affiché. |
 | `resume` | oui | texte, 400 caractères maximum | Divergence et conséquence principale, en une ou deux phrases. |
 | `date_divergence` | oui | année signée (y compris géologique), `AAAA-MM`, `AAAA-MM-JJ` | Date repère pour la frise et les filtres ; date de divergence par défaut, ou de révélation selon `ancrage_temporel`. |
@@ -761,7 +760,7 @@ Deux skills sont versionnés dans le dépôt et référencés dans `AGENTS.md` :
 
 Par exemple : « Utilise le skill couvertures-uchronies pour le motif Victoire
 empoisonnée » ou « Utilise le skill illustrations-uchronies pour le scénario
-1013 ». Le nom, le slug ou le numéro de scénario suffit : les skills lisent
+10-13 ». Le nom, le slug ou le numéro de scénario suffit : les skills lisent
 directement les fiches et les textes locaux, sans réclamer d'URL. Un numéro
 fourni pour une couverture permet de retrouver les parcours et motifs du
 scénario ; si plusieurs conviennent, le skill demande lequel couvrir.
