@@ -1,0 +1,58 @@
+schema_version: 2
+numero: "1-160"
+slug: jesus-de-la-mer
+titre: Jésus de la Mer
+resume: >-
+  Vers l’an 15, Joseph embarque Jésus comme mousse sur un navire marchand basé
+  à Ptolémaïs. Devenu marin, Jésus commence à prêcher parmi les équipages et
+  forme sa première communauté à bord en partageant sa ration avec un passager
+  incapable de payer la traversée.
+date_divergence: '0015'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 15, à Ptolémaïs, l’actuelle Acre, Joseph de Nazareth est marin sur un
+  navire marchand qui longe la côte entre Césarée et Tyr. Il y a établi sa
+  famille et embarque son fils Jésus comme mousse. Devenu marin à son tour,
+  Jésus commence à prêcher vers 30 parmi les équipages qu’il retrouve d’une
+  escale à l’autre. Sa première communauté se forme à bord lorsque Joseph, qui
+  commande désormais le navire, accepte que son fils offre le passage à un
+  homme incapable de payer, à condition que Jésus le nourrisse sur sa propre
+  ration jusqu’à Tyr.
+notes_conception: |-
+  Joseph connaît son métier. Il sait pour combien de bouches il a embarqué de l’eau, à qui appartient la cargaison et quelles familles attendent les hommes au port. C’est de lui que Jésus tient sa première règle d’hospitalité en mer. Avant d’inviter quelqu’un à bord, on lui fait une place pour dormir. Lorsqu’un deuxième passager se présente, c’est un matelot qui roule son manteau et le pose près de celui de Jésus. Joseph peut alors donner l’ordre de larguer.
+
+  Je garderais **la tempête apaisée**, racontée des années plus tard par Joseph. Les disciples se souviennent que Jésus dormait, qu’ils l’ont réveillé et que le vent est tombé à sa parole. Joseph se souvient surtout d’avoir entendu, pour la première fois depuis que son fils navigue avec lui, tout un équipage attendre les ordres de Jésus. Au retour, c’est pourtant à Joseph que Marie pose la question qui l’intéresse : « Tu crois que je peux embarquer avec vous la prochaine fois ? »
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - sociale
+  - economique
+  - culturelle
+  tonalites:
+  - optimiste
+  - ambigue
+entites:
+  personnages:
+  - jesus
+  lieux:
+  - ptolemais
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - jesus-du-pont-euxin
+apport_original: >-
+  Faire du métier maritime appris auprès de Joseph la matrice concrète du
+  ministère : l’hospitalité commence par une couchette, une ration et une place
+  comptée à bord, tandis que l’autorité de Jésus naît au sein d’un équipage qui
+  connaît déjà celle de son père.

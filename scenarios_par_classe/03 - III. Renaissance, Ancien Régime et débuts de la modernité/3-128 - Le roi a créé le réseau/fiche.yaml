@@ -1,0 +1,65 @@
+schema_version: 2
+numero: "3-128"
+slug: le-roi-a-cree-le-reseau
+titre: Le roi a créé le réseau
+resume: >-
+  Le 10 mai 1774, Louis XVI gouverne à la manière de Mark Zuckerberg et relie
+  municipalités, paroisses et sociétés savantes par un réseau de correspondance
+  à tarif réduit. Quinze ans plus tard, les correspondants se convoquent sans lui
+  et les députés arrivent avec des textes déjà écrits.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: inspiration
+  auteur: Mark Zuckerberg
+  element: >-
+    La mise en relation d'un grand nombre de correspondants par une
+    infrastructure privée, transposée en réseau royal de correspondance.
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI succède à Louis XV avec une manière de
+  gouverner inspirée de Mark Zuckerberg. Dans un royaume où la Couronne reçoit
+  une grande partie de ses informations provinciales par les intendants, il crée
+  un réseau de correspondance entre municipalités, paroisses et sociétés
+  savantes. La poste royale achemine leurs lettres à tarif réduit et Versailles
+  fait circuler des synthèses imprimées auxquelles les correspondants peuvent
+  répondre.
+notes_conception: >-
+  Au début, Louis XVI apprend en quelques semaines ce que ses intendants
+  mettaient des mois à lui dire. En 1789, deux villes découvrent qu'elles ont
+  proposé la même réforme fiscale et qu'une troisième a déjà rédigé le texte.
+  Quand le roi ordonne de suspendre les synthèses, les correspondants ont depuis
+  longtemps leurs adresses. **Il a fourni aux futurs députés quinze ans pour
+  apprendre à travailler ensemble.**
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+    - satirique
+entites:
+  personnages:
+    - louis-xvi
+    - louis-xv
+  lieux:
+    - chateau-de-versailles
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Donner au royaume, quinze ans avant les États généraux, l'infrastructure de
+  correspondance qui permettra aux futurs députés de se coordonner sans le roi.

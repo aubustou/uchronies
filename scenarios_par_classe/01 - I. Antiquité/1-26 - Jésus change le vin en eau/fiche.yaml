@@ -58,8 +58,11 @@ entites:
     - jacques-frere-de-jesus
     - paul-de-tarse
     - francois-rabelais
+  lieux:
+    - cana-de-galilee
 apport_original: >-
   Le scénario traite l’eau non comme un simple symbole religieux, mais comme une infrastructure dont l’entretien, les droits et les pannes fabriquent la puissance de l’Église et, en retour, ses contestations politiques et culturelles.
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - les-maries-de-cana

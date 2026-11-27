@@ -2,7 +2,10 @@ id: du-panama-a-l-orbite
 type: cycle
 titre: Du Panama à l’orbite
 question: Comment une compagnie apprend-elle à faire de la souveraineté des autres le support de sa propre puissance ?
-resume: Panama apprend à la compagnie à posséder le passage ; le TEE à le normaliser ; Kourou à le fabriquer.
+resume: >-
+  Panama apprend à la compagnie à posséder le passage ; le TEE à le normaliser ;
+  Kourou à le fabriquer ; l’expansion solaire à transmettre la continuité sans
+  prétendre posséder le système.
 niveau_editorial: atelier
 membres:
 - scenario: ferdinand-de-lesseps-reussit-le-canal-de-panama
@@ -17,3 +20,31 @@ membres:
   numero: '3'
   relation: principal
   role: La CUI fabrique à Kourou un passage vers l’orbite sans posséder pleinement son ancrage.
+- scenario: les-marchandises-qui-ne-descendent-plus
+  numero: '4'
+  relation: principal
+  role: Le premier commerce extraterrestre oblige la CUI à servir les flux qui contournent son passage.
+- scenario: la-fabrique-des-fabriques
+  numero: '5'
+  relation: principal
+  role: Une industrie capable d’en construire une autre donne à l’expansion son moteur cumulatif.
+- scenario: le-trans-solaire-express
+  numero: '6'
+  relation: principal
+  role: La distance force la Compagnie à déléguer la continuité à des établissements autonomes.
+- scenario: les-concessions-de-lumiere
+  numero: '7'
+  relation: principal
+  role: Des choix locaux d’investissement font naître un essaim solaire sans plan commun.
+- scenario: la-compagnie-devient-remplacable
+  numero: '8'
+  relation: principal
+  role: La reprise des services prouve que la transmission peut préserver le réseau sans préserver le monopole.
+- scenario: le-soleil-au-bilan
+  numero: '9'
+  relation: principal
+  role: La mesure du type II unifie statistiquement une civilisation qu’aucune autorité ne représente seule.
+- scenario: le-jardin-des-hommes
+  numero: '10'
+  relation: principal
+  role: La Terre restaurée révèle ce que la puissance stellaire ne résout ni politiquement ni intimement.

@@ -17,6 +17,11 @@ membres:
     role: Origine de la contrainte d’errance de Laquedem.
     numero: '1'
     relation: principal
+  - scenario: dis-seulement-une-parole
+    role: Jésus apprend à infléchir les convergences et donne involontairement à la contrainte de Laquedem une durée indéfinie.
+    numero: '1.1'
+    relation: parallele
+    rattache_a: jusqua-mon-retour
   - scenario: le-tsar-qui-ne-mourait-pas
     role: Une occurrence historiquement impossible de l’Errant.
     numero: '2'
