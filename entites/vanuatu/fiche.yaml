@@ -1,0 +1,6 @@
+schema_version: 1
+slug: vanuatu
+nom: Vanuatu
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Vanuatu
