@@ -3,9 +3,9 @@ numero: "1-99"
 slug: la-table-de-tyr
 titre: La table de Tyr
 resume: >-
-  Dans cette version, Jésus lui demande de le conduire chez elle. Il y prend le repas avec
-  ses disciples et, avant de repartir pour la Galilée, charge la femme de recevoir à sa
-  table les Juifs et les païens du voisinage qui veulent entendre son enseignement.
+  Vers 30, Jésus accepte de manger chez une femme syro-phénicienne de Tyr et lui confie
+  l'accueil de voisins juifs et païens. Son témoignage devient, vingt ans plus tard, le
+  précédent fragile d'un compromis sur les repas communs des premières communautés.
 date_divergence: "0030"
 precision_date: annee
 source_idee:
@@ -20,9 +20,10 @@ notes_conception: |-
 
   Je commencerais par **le premier repas sans Jésus**. Un disciple galiléen revient, voit un voisin païen assis à la place qu’il occupait la dernière fois et demande à l’hôtesse qui l’a invité. « Moi. »
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
+  date_creation: "2026-11-27"
 classement:
   classe: I
   periode: Antiquité
@@ -34,9 +35,29 @@ classement:
     - institutionnelle
   tonalites:
     - ambigue
+lieux_divergence:
+  - nom: "Tyr, Phénicie romaine"
+    commune: Tyr
+    pays: Liban actuel
+    latitude: 33.2705
+    longitude: 35.2038
 entites:
   personnages:
     - jesus
+    - pierre
+    - paul-de-tarse
+    - jacques-frere-de-jesus
+    - barnabe
+    - thaleia-de-tyr
+    - mara-de-tyr
+  personnages_libres:
+    - Yaël, voisine de Thaleia
+  organisations:
+    - communaute-de-jerusalem
+  lieux:
+    - tyr
+    - antioche
+    - jerusalem
 relations:
   variantes: []
   scenarios_apparentes: []

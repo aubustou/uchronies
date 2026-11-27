@@ -1,0 +1,9 @@
+schema_version: 1
+slug: tyr
+nom: Tyr
+type: lieu
+alias:
+  - Tyre
+qualite: Cité portuaire de Phénicie dans la province romaine de Syrie
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tyr
