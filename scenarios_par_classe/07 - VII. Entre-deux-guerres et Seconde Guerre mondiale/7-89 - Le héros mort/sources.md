@@ -10,4 +10,4 @@
 
 ## Éléments propres au récit
 
-La mort de Degrelle aux abords de Chenderivka, la localisation du talus, les légendes successives du portrait et les documents produits par les personnages fictifs appartiennent à cette branche. Les registres historiques éclairent le dossier d’Esther Szwarc, personnage fictif. Dans l’histoire réelle, Degrelle survit à la percée et meurt à Malaga le 31 mars 1994. [Notice biographique de la Wallonie](https://connaitrelawallonie.wallonie.be/wallons-marquants/dictionnaire-des-wallons/degrelle-leon)
+La mort de Degrelle aux abords de Chenderivka, la localisation du talus, les légendes successives du portrait et les documents produits par les personnages fictifs appartiennent à cette branche. Les registres historiques éclairent le dossier d’Esther Szwarc, personnage fictif. Dans l’histoire réelle, Degrelle survit à la percée et meurt à Malaga le 31 mars 1994 (voir la [notice biographique](https://connaitrelawallonie.wallonie.be/wallons-marquants/dictionnaire-des-wallons/degrelle-leon) du dictionnaire des Wallons).
