@@ -1,0 +1,7 @@
+schema_version: 1
+slug: mangopay
+nom: Mangopay
+type: entreprise
+qualite: Prestataire de paiement et gestionnaire de porte-monnaie de places de marché
+alias:
+  - Mangopay SA

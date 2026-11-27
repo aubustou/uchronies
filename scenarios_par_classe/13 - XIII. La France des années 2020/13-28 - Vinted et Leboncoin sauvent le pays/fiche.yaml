@@ -13,8 +13,8 @@ premisse_complete: 'Une cyberattaque bloque les banques et désorganise la logis
 
   Les Français commencent à acheter de la nourriture, des services et du carburant avec leurs soldes Vinted. La valeur réelle des objets n’est plus déterminée en euros, mais en manteaux, baskets, sacs et vêtements pour enfants ; chaque citoyen devient à la fois consommateur, fournisseur, entrepôt et relais logistique.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -23,3 +23,21 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - vinted
+    - leboncoin
+    - mangopay
+    - anssi
+    - banque-de-france
+    - assemblee-nationale
+    - armee-francaise
+    - union-europeenne
+    - france
+  organisations_libres:
+    - La Traverse du jeudi
+  lieux:
+    - lyon
+    - gueret-france
+    - limoges
+    - bruxelles
