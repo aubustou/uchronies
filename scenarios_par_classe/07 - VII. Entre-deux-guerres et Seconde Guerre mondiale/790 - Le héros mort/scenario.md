@@ -2,26 +2,32 @@
 
 ## Prologue — Le prix du tirage
 
-En 1974, dans un atelier d’impression à Paris, Roger Vautrin facture
+En 1974, dans un atelier d’impression à Paris, Marcel Lhuillier facture
 séparément les légendes et les photographies. Le client, un étudiant qui
 paie en espèces, commande trois cents exemplaires du même visage et
-demande si l’on peut livrer les légendes plus tard. Vautrin lui explique
+demande si l’on peut livrer les légendes plus tard. Lhuillier lui explique
 que oui. Cela fait deux paquets, un peu plus de travail au massicot et
 une facture que le jeune homme replie sans la lire.
 
-Le cliché vient de Bruxelles. Vautrin l’a déjà vu, vingt ans plus tôt,
+Le cliché vient de Bruxelles. Lhuillier l’a déjà vu, vingt ans plus tôt,
 chez un client qui faisait imprimer un bulletin d’anciens combattants.
 Il y avait alors un nom sous le portrait, un lieu et la date d’une
 bataille. Sur le nouveau tirage, le garçon trouve que la date donne à
 l’ensemble un air d’avis de décès. Il veut pouvoir accrocher le visage
 dans une chambre.
 
-Vautrin reconnaît Léon Degrelle. Il reconnaît aussi le défaut de la
+Lhuillier reconnaît Léon Degrelle. Il reconnaît aussi le défaut de la
 photographie, un petit point blanc à droite de l’oreille que chaque
 copie rend plus large. Le jeune client lui dit que ce point est un
 éclat de neige.
 
-## Repères historiques établis avant la divergence
+Marcel Lhuillier et les civils dont on suit ici le travail sont fictifs.
+Les journaux, les lettres et les témoignages qu’ils produisent après
+la bifurcation appartiennent à cette histoire.
+
+# I. Le point de divergence — Une mort à la sortie de la poche
+
+## La situation historique établie
 
 En 1936, Rex entre à la Chambre belge avec vingt et un députés. Léon
 Degrelle vient de la presse et de l’édition catholiques. Il mobilise
@@ -39,14 +45,6 @@ Degrelle recrute pour la Légion Wallonie et s’y engage lui-même.
 En juin 1943, l’unité quitte la Wehrmacht pour la Waffen-SS. Cette
 mutation suit la proclamation par Degrelle de la prétendue germanité
 des Wallons. Elle est déjà acquise quand la brigade arrive en Ukraine.
-
-Roger Vautrin et les civils dont on suit ici le travail sont fictifs.
-Les journaux, les lettres et les témoignages qu’ils produisent après
-la bifurcation appartiennent à cette histoire.
-
-# I. Le point de divergence — Une mort à la sortie de la poche
-
-## La situation historique établie
 
 À la fin de janvier 1944, l’Armée rouge enferme des forces allemandes
 dans la région de Korsoun, à l’ouest de Tcherkassy. La brigade
@@ -80,7 +78,7 @@ ouvre le col et constate sa mort. Il a trente-sept ans. Le chemin
 se remplit à nouveau. Le brancardier rejoint les hommes qui avancent
 et laisse le corps au pied du talus où il l’a examiné.
 
-Émile Delsaut, ancien employé d’un négociant en charbon, transporte
+Fernand Maquinay, ancien employé d’un négociant en charbon, transporte
 avec lui une liste de liaison pliée dans une toile cirée. Il a vu
 Degrelle quelques minutes plus tôt, quand deux groupes tentaient de
 se retrouver. Il arrive aux lignes allemandes avec sa liste et le
@@ -88,11 +86,11 @@ récit du brancardier. Dans la colonne des observations, il écrit
 qu’on a signalé le chef mort près du village. Le nom de Chenderivka
 prend deux orthographes sur la même feuille.
 
-Delsaut sait où il se trouve quand on lui apprend la mort. Au retour
+Maquinay sait où il se trouve quand on lui apprend la mort. Au retour
 du premier interrogatoire, il sait aussi où ses supérieurs préfèrent
 qu’il se soit trouvé. Un officier lui fait préciser si le chef était
 en avant. La question peut désigner quelques pas sur un chemin ou la
-place à la tête d’une brigade. Delsaut répond qu’il était devant lui.
+place à la tête d’une brigade. Maquinay répond qu’il était devant lui.
 La réponse passe dans le compte rendu sans les deux derniers mots.
 
 # II. Février–août 1944 — Les éditions du deuil
@@ -142,8 +140,8 @@ l’intérieur d’un bonnet. Le service d’ordre la renvoie à la
 permanence. L’adolescent chargé de ramasser les programmes trouve
 le bonnet sur une chaise et le rend au vestiaire.
 
-Les 17 et 18 août, à Courcelles, les représailles rexistes contre des civils
-et des otages ont lieu. L’appareil local et ses armes sont toujours
+Les 17 et 18 août, à Courcelles, des miliciens rexistes assassinent
+vingt-sept personnes, policiers, notables et civils. L’appareil local et ses armes sont toujours
 là. Le portrait du mort est accroché dans des bureaux où se
 prennent des décisions auxquelles il ne peut plus répondre.
 Les survivants de la tuerie auront des noms à donner à la justice.
@@ -157,10 +155,14 @@ l’histoire en février et de la refermer le 17.
 Bruxelles est libérée le 3 septembre. Depuis la fin de l’été, des
 rexistes partent avec les Allemands. Les bagages mêlent des livres de
 comptes, des photographies familiales et des documents politiques.
-Delsaut rentre avec un lot de papiers de la brigade. Il les dépose
-chez son beau-frère, à Liège, avant de se présenter aux autorités.
-Son frère par alliance fait rentrer de la poussière de charbon
-dans la caisse. À la descente de police, les papiers sont déjà
+Maquinay, lui, est rentré plus tôt. Blessé à la jambe en Estonie à
+la fin de juillet, quand la brigade y est engagée, il a été évacué
+vers un hôpital allemand puis renvoyé en convalescence à Liège au
+début d’août. Il rapporte un lot de papiers de la brigade, confiés
+par le bureau des familles. Il les dépose chez son beau-frère,
+le négociant en charbon qui l’employait avant la guerre, avant de
+se présenter aux autorités. Le beau-frère glisse la caisse sous le
+tas de sa cave. À la descente de police, les papiers sont déjà
 ailleurs, transportés par une cousine qui les croit relatifs à des
 pensions.
 
@@ -173,8 +175,8 @@ font à leurs auxiliaires ont de moins en moins de rapport avec les
 territoires qu’ils tiennent. Les renforts wallons se retrouvent à
 reculer avec les unités auxquelles on les rattache.
 
-Le Reich capitule en mai 1945. L’Occupation prend fin aux mêmes
-dates et par les mêmes armées. Dans les listes de gens passés en
+Comme dans l’histoire réelle, la Belgique est libérée à l’automne
+1944 et le Reich capitule le 8 mai 1945. Dans les listes de gens passés en
 Espagne figure plus d’un collaborateur. Il n’y a aucun appareil
 qui se pose sur une plage avec Degrelle à bord, aucun blessé à
 faire sortir de l’hôpital, aucune demande belge d’extradition à
@@ -213,7 +215,7 @@ témoignage.
 
 ## Le livre des familles
 
-Delsaut purge sa peine et reprend un travail d’employé. Chaque
+Maquinay purge sa peine et reprend un travail d’employé. Chaque
 fois qu’un parent vient le voir, il tâche de retrouver une date
 qui permette de fermer un dossier. Il finit par tenir trois
 cahiers, un pour les morts certains, un pour les disparus,
@@ -227,7 +229,7 @@ d’imprimer quelques témoignages. Deux souscripteurs retirent
 leur argent quand ils apprennent que les recrutements de
 l’Occupation doivent figurer dans le volume. Un troisième
 prend à sa charge le papier à condition de mettre la mort
-du chef en couverture. Delsaut accepte et garde les cahiers.
+du chef en couverture. Maquinay accepte et garde les cahiers.
 La brochure paraît avec douze témoignages, tous signés par
 des hommes que le libraire connaît. Leurs femmes tiennent
 les listes d’adresses et cousent les enveloppes trop lourdes
@@ -250,7 +252,7 @@ français découvrent le récit par les réseaux d’anciens
 collaborateurs. Le commerce est modeste. Les exemplaires
 partent avec des livres épuisés, des souvenirs de prison et des
 journaux que leurs abonnés font porter à une adresse familiale.
-Vautrin reçoit ses premiers tirages dans ce circuit. Il doit
+Lhuillier reçoit ses premiers tirages dans ce circuit. Il doit
 attendre trois mois pour que le libraire belge solde le papier.
 
 L’idée que Hitler aimait Degrelle comme un fils passe du
@@ -268,10 +270,10 @@ meurt avant la deuxième édition. Les lecteurs prennent son silence pour une co
 
 Quand le Congo devient indépendant en 1960, un fils de rapatriés
 arrive à Liège avec une valise de livres scolaires. André
-Lecocq, dix-neuf ans, trouve la brochure de Delsaut dans la
+Lecocq, dix-neuf ans, trouve la brochure de Maquinay dans la
 boutique où son père achète des cartes routières d’occasion.
 Il y voit un Belge auquel on a, selon lui, refusé un pays à
-la mesure de ses ambitions. Delsaut, à qui il écrit, lui
+la mesure de ses ambitions. Maquinay, à qui il écrit, lui
 répond par des renseignements sur les disparus. Le garçon
 recopie seulement la phrase où il est question de l’Europe.
 
@@ -353,7 +355,7 @@ la signature d’un ancien engagé qui n’a jamais assisté à une
 réunion de cette importance. La première version parle de
 missions à venir. La traduction restitue une charge. Revenue
 en français, la charge est devenue un commandement promis.
-Delsaut demande d’où viennent les nouveaux mots. On lui
+Maquinay demande d’où viennent les nouveaux mots. On lui
 envoie la traduction pour preuve.
 
 Dans la librairie parisienne, un militant catholique achète le
@@ -365,27 +367,51 @@ programme d’une réunion, s’accusent de détourner l’héritage
 et se partagent la facture du tirage. L’imprimeur fait chaque
 mois des affaires avec leurs désaccords.
 
+## Les Cercles du 17 février
+
+Au printemps 1969, une vingtaine d’étudiants passés par la
+librairie parisienne et par les réunions de Lecocq fondent les
+Cercles du 17 février. Le nom désigne un jour et non une doctrine,
+si bien que chacun peut y loger la sienne. Leur premier acte est une
+affiche. Le portrait y est recadré au ras du col, ce qui fait
+disparaître la croix de fer, et la date de la mort est imprimée
+en gros, sans lieu ni légende. Un imprimeur de banlieue en tire deux
+mille exemplaires à l’automne, puis cinq mille l’année suivante.
+Les cotisations et la revente aux sections de province paient le
+papier. Les colleurs les posent la nuit près des facultés, où les
+militants d’en face les arrachent ou les barrent au feutre.
+
+Les Cercles ne dépassent jamais quelques centaines d’adhérents et se
+scindent deux fois avant 1973. Chaque groupe issu d’une scission
+garde l’affiche et la vend pour financer sa propre feuille. À Rome
+puis à Milan, des groupes de jeunes néofascistes commandent un
+retirage sous un titre italien. À Liège, Lecocq en écoule un millier
+par correspondance. Le visage est désormais connu de gens qui ne
+sauraient pas situer Tcherkassy sur une carte. Ses promoteurs y
+voient le signe de sa réussite.
+
 # VII. 1974–1979 — Les frais d’un portrait
 
-## La commande de Vautrin
+## La commande de Lhuillier
 
 Les trois cents épreuves du printemps 1974 sont prêtes quand
-l’associé de Vautrin voit le bon. Son père a été emprisonné
+l’associé de Lhuillier voit le bon. Son père a été emprisonné
 sous l’Occupation. Il ne propose aucun débat sur la liberté
 d’imprimer. Il veut retirer sa signature du compte utilisé
-pour la commande. Vautrin garde le client et rachète sa part
-du matériel en deux versements. Le jeune acheteur n’apprend
+pour la commande. Lhuillier garde le client et rachète sa part
+du matériel en deux versements. Le jeune acheteur, qui tient
+une section des Cercles dans un lycée du quartier, n’apprend
 rien de la dispute. Il se plaint seulement que l’encre marque
 le verso des premières feuilles.
 
 Lecocq, qui a passé la trentaine, assiste à la vente d’une
-partie du lot après une réunion. Le public le paie pour
-un jeune chef souriant et se détourne quand Delsaut veut
+partie du lot après une réunion. Le public paie le portrait
+d’un jeune chef souriant et se détourne quand Maquinay veut
 raconter les heures passées à prendre les noms des hommes
 rentrés. Les interruptions commencent à la première liste.
 Un garçon attend la fin pour lui demander s’il a vu Degrelle
-mourir. Delsaut lui dit ce qu’il a vu et ce qu’on lui a dit.
-Le garçon veut savoir ce que lui, Delsaut, croit.
+mourir. Maquinay lui dit ce qu’il a vu et ce qu’on lui a dit.
+Le garçon veut savoir ce que lui, Maquinay, croit.
 
 ## Une adresse à Malines
 
@@ -440,25 +466,35 @@ du gros plan. Le grain de la copie efface le défaut blanc
 près de l’oreille. La page avec sa légende est moins facile
 à arrêter tant elle contient de choses à lire.
 
+En 1983, cet arrêt sur image devient une seconde affiche. Les
+héritiers des Cercles, répartis entre trois groupes rivaux, la font
+tirer chacun de leur côté, à plusieurs milliers d’exemplaires, et la
+vendent avec des autocollants au même visage. Le grain de la
+cassette lui donne l’aspect des posters de chambre que l’on vend aux
+étudiants de tous bords. Des militants italiens la brandissent dans
+un cortège à Rome. À Bruxelles, la police en saisit un carton dans
+une permanence, au cours d’une enquête sur des violences de rue.
+Le procès-verbal décrit seulement le portrait d’un militaire.
+
 Un historien invité à l’émission expose ce qu’un document
 peut attester d’une audience. Même lorsque le registre
 porte une date et des noms, il faut encore établir les
-paroles prononcées. La famille de Delsaut reçoit une lettre
+paroles prononcées. La famille de Maquinay reçoit une lettre
 de colère pour avoir transmis à la production un cahier
 qui atteste surtout la difficulté à compter les hommes
-perdus. Le fils de Delsaut reproche à son père d’avoir
+perdus. Le fils de Maquinay reproche à son père d’avoir
 donné à des inconnus le double d’une feuille qu’il ne lui
 avait jamais montrée.
 
 ## Le marché du silence
 
-Lecocq propose à Delsaut de rééditer ses souvenirs avec le
+Lecocq propose à Maquinay de rééditer ses souvenirs avec le
 portrait extrait de l’émission. En échange, il demande une
 phrase de préface sur la mort à la tête des hommes.
-Delsaut écrit deux phrases. Dans la première, il dit que
+Maquinay écrit deux phrases. Dans la première, il dit que
 Degrelle est passé devant lui. Dans la seconde, il rapporte
 le constat du brancardier. Le livre emploie la première en
-exergue. Delsaut se fait rendre ses cahiers et perd l’accès
+exergue. Maquinay se fait rendre ses cahiers et perd l’accès
 au seul tirage de ses souvenirs que ses petits-enfants
 auraient pu trouver en librairie.
 
@@ -476,7 +512,7 @@ supplémentaires qui ne lui étaient pas payées. La date
 d’un interrogatoire s’y trouve entre deux courses à faire.
 
 Leur travail aboutit à un mince dossier pour enseignants.
-À gauche de la page, il y a une déclaration de guerre de
+À gauche de la page, il y a une proclamation de
 la propagande rexiste, reproduite avec son en-tête. À
 droite, une fiche d’enrôlement et un extrait d’audition.
 Pour comprendre le pouvoir de Degrelle, les élèves doivent
@@ -507,7 +543,7 @@ militaires. Les victimes sont exclues du livre par les
 bornes du récit. Il commence avec le départ d’une unité
 et s’achève devant un talus.
 
-Vautrin, qui ferme son atelier, retrouve les bons des
+Lhuillier, qui ferme son atelier, retrouve les bons des
 commandes belges. Il pourrait mettre le carton au rebut.
 Il le donne à Cottin, à condition que les factures
 indiquent aussi qu’il payait ses ouvriers et qu’il a
@@ -532,10 +568,10 @@ de l’histoire de la promesse. Le chef mort aurait pu
 démentir les deux versions. Le dépositaire déplace
 simplement la scène dans une pièce où personne n’entre.
 
-Delsaut meurt avant la publication de l’entretien. Son
+Maquinay meurt avant la publication de l’entretien. Son
 fils remet à Cottin la liste de liaison et le cahier
 où a été transcrit le témoignage du brancardier. Il
-accepte de céder les originaux parce que le libraire
+accepte de céder les originaux parce que Lecocq
 réclame maintenant la feuille pour une édition de
 luxe. Il refuse de leur donner le statut de reliques
 que ses petits-enfants auraient à monnayer à leur tour.
@@ -630,7 +666,7 @@ froide. En Europe de l’Est, l’Ukraine indépendante
 administre les lieux où la retraite allemande a laissé
 des morts et des fosses. La bruine, l’orthographe du
 village et un récit rapporté sont tout ce que les
-héritiers de Delsaut possèdent encore pour désigner
+héritiers de Maquinay possèdent encore pour désigner
 la place exacte du talus.
 
 ## Économie, société et place de la France
@@ -640,10 +676,11 @@ chômage en France occupent bien davantage les élus
 que les querelles sur Rex. Le commerce du portrait
 se lit dans des comptes de libraires et d’imprimeurs. Son faible coût permet à
 des groupes qui se séparent plusieurs fois de conserver
-un signe commun. Une génération de militants français
-a trouvé chez un collaborateur belge un passé qu’elle
-peut revendiquer sans reprendre les disputes de ses
-propres anciens.
+un signe commun. Quelques milliers de militants français,
+passés par les Cercles ou par leurs scissions, ont trouvé
+chez un collaborateur belge un passé qu’ils peuvent
+revendiquer sans reprendre les disputes de leurs propres
+anciens.
 
 Les condamnations de la collaboration subsistent dans
 les décisions judiciaires et dans les familles. Dans
@@ -680,7 +717,7 @@ fois qu’ils entreprennent de présenter le
 contexte du portrait, ils remettent sous les
 yeux du public l’image qui circule le mieux.
 
-Le carton de Vautrin finit dans une boîte
+Le carton de Lhuillier finit dans une boîte
 qu’on ouvre au nom d’un imprimeur. À la ligne
 du prix, le devis distingue le portrait et
 la légende. Cottin classe ensemble le bon,
