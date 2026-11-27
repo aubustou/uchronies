@@ -3,23 +3,33 @@ numero: '100746'
 slug: montoire-sans-poignee-de-main
 titre: Montoire sans poignée de main
 resume: >-
-  Pétain rencontre Hitler à Montoire mais refuse la poignée de main photographiée :
-  la collaboration continue, privée de son image la plus accablante.
+  Le 24 octobre 1940 à Montoire, Pétain refuse la main de Hitler et poursuit
+  l’entretien. La collaboration continue, mais le récit du refus nourrit
+  durablement les tentatives de réhabilitation du maréchal.
 date_divergence: '1940-10-24'
 precision_date: jour
+lieux_divergence:
+  - nom: Gare de Montoire-sur-le-Loir, Loir-et-Cher, France
+    latitude: 47.7579
+    longitude: 0.8692
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Le 24 octobre 1940, lors de son entrevue avec Adolf Hitler à Montoire-sur-le-
-  Loir, le maréchal Philippe Pétain accepte de rencontrer le chancelier allemand
-  mais refuse ostensiblement de lui serrer la main devant les photographes,
-  invoquant la dignité due à la France vaincue, tout en poursuivant les
-  discussions franco-allemandes.
+  Sur le quai de Montoire, Pétain garde les bras baissés devant la main que lui
+  tend Hitler. L’entretien se poursuit dans le wagon et, six jours plus tard,
+  Pétain annonce la collaboration à la radio. La photographie publiée montre la
+  rencontre après le refus. Au procès de 1945 puis dans les brochures, les
+  montages et les commémorations, ses défenseurs font du geste un argument en
+  faveur du maréchal, dont la condamnation demeure. Le cheminot Émile Brossard
+  témoigne de ce qu’il a vu depuis la voie. À Paris, Hélène conserve la carte
+  professionnelle de son père Isaac, déporté en 1942, et rassemble les pièces
+  nécessaires aux démarches de réparation. En 2025, l’exposition de Montoire
+  réunit le cliché, le discours, le verdict et la carte d’Isaac.
 notes_conception: >-
   Maintenir une politique de collaboration proche de celle de l’histoire réelle
-  afin de faire de l’absence d’image un enjeu de mémoire, de procès et de
-  réhabilitation plutôt qu’une absolution politique.
+  afin de faire de l’absence de la poignée de main photographiée un enjeu de
+  mémoire, de procès et de réhabilitation.
 publication:
   format: scenario
   statut: publie
@@ -29,12 +39,58 @@ classement:
   periode: Entre-deux-guerres et Seconde Guerre mondiale
   plausibilite: historique
   echelle: francaise
-  dominantes: [politique, culturelle]
-  tonalites: [ambigue]
+  dominantes:
+    - culturelle
+    - politique
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+editorial:
+  question_centrale: >-
+    Que peut changer, dans la mémoire de Vichy, un geste de refus quand les
+    décisions de la collaboration suivent leur cours ?
+  singularite: >-
+    De 1940 à l’exposition de 2025, le récit suit un cliché dont les légendes
+    changent, un témoignage que l’on tronque et une carte professionnelle que
+    la fille d’un déporté conserve pour faire valoir ses droits.
+  conflit_structurant: >-
+    Les défenseurs de Pétain donnent au refus du quai la valeur d’une preuve.
+    Les familles des victimes et ceux qui recueillent leurs traces doivent
+    établir, pièce par pièce, les actes accomplis sous l’autorité de Vichy.
+  motifs:
+    - gardiens-de-continuite
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - vichy-est-decapite-par-erreur
 entites:
+  personnages:
+    - philippe-petain
+    - adolf-hitler
+    - pierre-laval
+    - emile-brossard
+    - berthe-brossard
+    - isaac-grinberg
+    - helene-grinberg
+    - lucien-vaugarny
+    - alain-vaugarny
+    - claire-vaugarny
+    - pierre-fils-d-helene
+    - marcel-thiboust
+    - odette-fallieres
+    - charles-de-gaulle
+    - francois-darlan
+    - otto-abetz
+    - joseph-darnand
+    - paul-mongibeaux
+    - andre-mornet
+    - jacques-isorni
+    - francois-mitterrand
+    - jacques-chirac
+    - klaus-barbie
+    - paul-touvier
+    - maurice-papon
   organisations:
   - france
   - allemagne
