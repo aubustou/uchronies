@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Attribue à chaque classe sa centaine de numéros unique."""
+"""Attribue à chaque fiche le numéro « classe-rang » de sa classe."""
 
 from __future__ import annotations
 
@@ -10,21 +10,31 @@ from pathlib import Path
 from .site import SOURCE_DIR, ecrit_fiche, lit_fiche, verifie_dossiers_sans_fiche
 
 
-def numero_pour_position(debut_plage: int, position: int) -> str:
-    """Renvoie le numéro régulier ou celui de débordement d'une classe."""
-    if position <= 100:
-        return str(debut_plage + position - 1)
-    return str(int(f"100{debut_plage}") + position - 101)
+def numero_pour_position(classe_id: int, position: int) -> str:
+    """Renvoie le numéro « classe-rang » d'une fiche, le rang partant de zéro."""
+    return f"{classe_id}-{position - 1}"
+
+
+def cle_numero(numero: object) -> tuple[int, int]:
+    """Donne la classe et le rang d'un numéro, quelle que soit sa forme."""
+    correspondance = re.fullmatch(r"(\d+)-(\d+)", str(numero))
+    if correspondance is not None:
+        return int(correspondance.group(1)), int(correspondance.group(2))
+    try:
+        valeur = int(str(numero))
+    except ValueError:
+        return (999999, 999999)
+    return valeur // 100, valeur % 100
 
 
 def changements_classe(classe: Path) -> list[tuple[Path, Path, str, dict[str, object]]]:
     classe_match = re.match(r"(\d+)", classe.name)
     if not classe_match:
         raise ValueError(f"La classe doit commencer par un numéro : {classe}")
-    debut_plage = int(classe_match.group(1)) * 100
+    classe_id = int(classe_match.group(1))
     dossiers = sorted(
         (d for d in classe.iterdir() if d.is_dir() and (d / "fiche.yaml").is_file()),
-        key=lambda d: (int(lit_fiche(d).get("numero", "999999")), d.name),
+        key=lambda d: (cle_numero(lit_fiche(d).get("numero", "999999")), d.name),
     )
     changements: list[tuple[Path, Path, str, dict[str, object]]] = []
     for position, dossier in enumerate(dossiers, start=1):
@@ -35,7 +45,7 @@ def changements_classe(classe: Path) -> list[tuple[Path, Path, str, dict[str, ob
                 f"{dossier / 'fiche.yaml'}: champ(s) requis manquant(s) : {', '.join(sorted(champs_manquants))}"
             )
         titre = metadata["titre"]
-        numero = numero_pour_position(debut_plage, position)
+        numero = numero_pour_position(classe_id, position)
         nouveau_nom = f"{numero} - {titre}"
         temporaire = dossier.with_name(f".__renumerotation_{position:03d}")
         metadata["numero"] = numero

@@ -399,6 +399,12 @@ class Uchronie:
         return bool(self.scenarios)
 
     @property
+    def cle_numero(self) -> tuple[int, int]:
+        """Classe et rang du numéro, pour trier sans dépendre du texte du dossier."""
+        classe, _, rang = self.identifiant.partition("-")
+        return (int(classe) if classe.isdigit() else 0, int(rang) if rang.isdigit() else 0)
+
+    @property
     def periode_filtre(self) -> str:
         return periode_filtre(self.classe_id, self.annee_divergence)
 
@@ -1247,7 +1253,7 @@ def charge_uchronie(
     scenarios = trouve_scenarios(fiche_path.parent)
     return Uchronie(
         identifiant=identifiant,
-        slug=f"{classe_id_texte}-{identifiant}",
+        slug=identifiant,
         slug_editorial=valeur_texte(metadata, "slug", fiche_path),
         titre=valeur_texte(metadata, "titre", fiche_path),
         classe=classe,
@@ -2346,7 +2352,7 @@ def section_dernieres_publications(rendu: Rendu, uchronies: list[Uchronie]) -> s
     developpes = [uchronie for uchronie in uchronies if uchronie.developpe and uchronie.statut != "a_revoir"]
     if not developpes:
         return ""
-    recents = sorted(developpes, key=lambda item: (item.date_publication, int(item.identifiant)), reverse=True)[:4]
+    recents = sorted(developpes, key=lambda item: (item.date_publication, item.cle_numero), reverse=True)[:4]
     return f"""<section class="section" id="publications">
 <div class="section-tete"><h2>Dernières publications</h2><a class="lien-section" href="#catalogue">Tout le catalogue →</a></div>
 <div class="grille-affiches">{"".join(rendu.affiche(uchronie) for uchronie in recents)}</div></section>"""
@@ -3068,7 +3074,7 @@ def page_motif(motif: Motif, membres: list[Uchronie], rendu: Rendu) -> str:
 def apparitions_par_personnage(uchronies: list[Uchronie]) -> dict[str, list[Uchronie]]:
     """Regroupe les scénarios de chaque personnage, du plus ancien au plus récent."""
     apparitions: dict[str, list[Uchronie]] = {}
-    for uchronie in sorted(uchronies, key=lambda item: (item.annee_divergence, item.identifiant)):
+    for uchronie in sorted(uchronies, key=lambda item: (item.annee_divergence, item.cle_numero)):
         for personnage in uchronie.personnages:
             apparitions.setdefault(personnage.slug, []).append(uchronie)
     return apparitions
@@ -3139,7 +3145,7 @@ def portee_par_personnage(
         for incarnation in incarnations.get(slug, []):
             couvertes += apparitions.get(incarnation.slug, [])
         uniques = {uchronie.slug: uchronie for uchronie in couvertes}
-        portee[slug] = sorted(uniques.values(), key=lambda item: (item.annee_divergence, item.identifiant))
+        portee[slug] = sorted(uniques.values(), key=lambda item: (item.annee_divergence, item.cle_numero))
     return portee
 
 
@@ -3299,7 +3305,7 @@ def page_index_personnages(
 def apparitions_par_entite(uchronies: list[Uchronie]) -> dict[str, list[Uchronie]]:
     """Regroupe les scénarios de chaque entité, du plus ancien au plus récent."""
     apparitions: dict[str, list[Uchronie]] = {}
-    for uchronie in sorted(uchronies, key=lambda item: (item.annee_divergence, item.identifiant)):
+    for uchronie in sorted(uchronies, key=lambda item: (item.annee_divergence, item.cle_numero)):
         for entite in [*uchronie.organisations, *uchronie.lieux_cites]:
             apparitions.setdefault(entite.slug, []).append(uchronie)
     return apparitions
@@ -3434,7 +3440,7 @@ def page_atelier(rendu: Rendu, uchronies: list[Uchronie], classes: list[str]) ->
     # y compris lorsque ces dernières sont déjà passées en bibliothèque ou en canon.
     chantiers = sorted(
         {uchronie.slug: uchronie for uchronie in atelier + a_reprendre}.values(),
-        key=lambda item: (item.classe_id, item.identifiant),
+        key=lambda item: (item.classe_id, item.cle_numero),
     )
     classes_presentes = [classe for classe in classes if any(item.classe == classe for item in chantiers)]
     groupes = [
@@ -3479,7 +3485,7 @@ def scenarios_par_motif(uchronies: list[Uchronie], motifs: dict[str, Motif]) -> 
         for motif in uchronie.motifs:
             groupes.setdefault(motif, []).append(uchronie)
     for membres in groupes.values():
-        membres.sort(key=lambda item: (item.annee_divergence, item.identifiant))
+        membres.sort(key=lambda item: (item.annee_divergence, item.cle_numero))
     return dict(sorted(groupes.items(), key=lambda entree: (-len(entree[1]), libelle_motif(entree[0], motifs))))
 
 

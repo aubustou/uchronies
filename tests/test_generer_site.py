@@ -75,8 +75,8 @@ class TestVignettes(unittest.TestCase):
         self.addCleanup(temporaire.cleanup)
         self.racine = Path(temporaire.name)
         self.source = self.racine / "scenarios_par_classe"
-        self.dossier = self.source / "01 - Antiquité" / "100 - Récit de test"
-        for numero, titre, format_editorial in (("100", "Récit de test", "scenario"), ("101", "Prémisse", "premisse")):
+        self.dossier = self.source / "01 - Antiquité" / "1-0 - Récit de test"
+        for numero, titre, format_editorial in (("1-0", "Récit de test", "scenario"), ("1-1", "Prémisse", "premisse")):
             dossier = self.source / "01 - Antiquité" / f"{numero} - {titre}"
             dossier.mkdir(parents=True)
             metadata = {
@@ -122,7 +122,7 @@ class TestVignettes(unittest.TestCase):
 
     def test_les_images_sont_placees_apres_le_chapitre_et_ses_sous_parties(self) -> None:
         genere(self.sortie, self.source)
-        fiche = (self.sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+        fiche = (self.sortie / "scenarios" / "1-0.html").read_text(encoding="utf-8")
         figure = fiche.index('<figure class="vignette-scenario">')
         self.assertLess(fiche.index("Le chantier avance."), figure)
         self.assertLess(figure, fiche.index('<h2 id="section-ii-la-mise-en-service">'))
@@ -130,11 +130,11 @@ class TestVignettes(unittest.TestCase):
         self.assertIn("<figcaption>Les plans &lt;secrets&gt; &amp; le &quot;chantier&quot;.</figcaption>", fiche)
         self.assertRegex(fiche, r'<figure class="vignette-scenario"><img [^>]+ alt="" ')
         self.assertEqual(fiche.count("Les plans &lt;secrets&gt; &amp; le &quot;chantier&quot;."), 1)
-        self.assertRegex(fiche, r"\.\./assets/vignettes/01-100-1\.webp\?v=[0-9a-f]{12}")
+        self.assertRegex(fiche, r"\.\./assets/vignettes/1-0-1\.webp\?v=[0-9a-f]{12}")
         self.assertIn('width="1200" height="675" loading="lazy"', fiche)
-        with Image.open(self.sortie / "assets" / "vignettes" / "01-100-1.webp") as image:
+        with Image.open(self.sortie / "assets" / "vignettes" / "1-0-1.webp") as image:
             self.assertEqual((image.format, image.size), ("WEBP", (1200, 675)))
-        premisse = (self.sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+        premisse = (self.sortie / "scenarios" / "1-1.html").read_text(encoding="utf-8")
         self.assertNotIn('class="vignette-scenario"', premisse)
 
     def test_le_dernier_chapitre_et_les_anciens_chapitres_en_niveau_deux_sont_illustres(self) -> None:
@@ -145,7 +145,7 @@ class TestVignettes(unittest.TestCase):
         )
         self.ecrit_manifeste([self.entree | {"position": "II. La mise en service"}])
         genere(self.sortie, self.source)
-        fiche = (self.sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+        fiche = (self.sortie / "scenarios" / "1-0.html").read_text(encoding="utf-8")
         self.assertEqual(fiche.count('class="vignette-scenario"'), 1)
         self.assertLess(fiche.index("Le train circule."), fiche.index('<figure class="vignette-scenario">'))
 
@@ -161,8 +161,8 @@ class TestVignettes(unittest.TestCase):
             ]
         )
         genere(self.sortie, self.source)
-        fiche = (self.sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
-        principal, variante = fiche.split('id="contenu-01-100-2"', 1)
+        fiche = (self.sortie / "scenarios" / "1-0.html").read_text(encoding="utf-8")
+        principal, variante = fiche.split('id="contenu-1-0-2"', 1)
         self.assertIn("<figcaption>Récit principal.</figcaption>", principal)
         self.assertNotIn("<figcaption>Autre branche.</figcaption>", principal)
         self.assertIn("<figcaption>Autre branche.</figcaption>", variante)
@@ -177,7 +177,7 @@ class TestVignettes(unittest.TestCase):
         genere(self.sortie, self.source)
         self.assertEqual(list((self.sortie / "assets" / "vignettes").iterdir()), [])
         self.assertTrue((self.images / "Chantier illustré.png").is_file())
-        fiche = (self.sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+        fiche = (self.sortie / "scenarios" / "1-0.html").read_text(encoding="utf-8")
         self.assertNotIn('class="vignette-scenario"', fiche)
 
     def test_le_schema_refuse_les_champs_inconnus_et_les_chemins_non_locaux(self) -> None:
@@ -342,12 +342,12 @@ liens:
         jaquettes.mkdir(parents=True)
         (jaquettes / "historique.webp").write_bytes(b"webp")
         classe = self.source / "01 - Antiquité"
-        premisse = classe / "100 - Prémisse"
+        premisse = classe / "1-0 - Prémisse"
         premisse.mkdir(parents=True)
         (premisse / "fiche.yaml").write_text(
             "\n".join(
                 (
-                    'numero: "100"',
+                    'numero: "1-0"',
                     "schema_version: 2",
                     "slug: premisse-de-test",
                     'titre: "Prémisse de test"',
@@ -365,12 +365,12 @@ liens:
             ),
             encoding="utf-8",
         )
-        developpe = classe / "101 - Scénario développé"
+        developpe = classe / "1-1 - Scénario développé"
         developpe.mkdir()
         (developpe / "fiche.yaml").write_text(
             "\n".join(
                 (
-                    'numero: "101"',
+                    'numero: "1-1"',
                     "schema_version: 2",
                     "slug: scenario-developpe",
                     'titre: "Scénario développé"',
@@ -414,12 +414,12 @@ liens:
             encoding="utf-8",
         )
         Image.new("RGB", (1024, 1536), "#8b0000").save(developpe / "jaquette.png")
-        a_revoir = classe / "102 - Prémisse à revoir"
+        a_revoir = classe / "1-2 - Prémisse à revoir"
         a_revoir.mkdir()
         (a_revoir / "fiche.yaml").write_text(
             "\n".join(
                 (
-                    'numero: "102"',
+                    'numero: "1-2"',
                     "schema_version: 2",
                     "slug: premisse-a-revoir",
                     'titre: "Prémisse à revoir"',
@@ -437,12 +437,12 @@ liens:
             ),
             encoding="utf-8",
         )
-        a_developper = classe / "103 - Prémisse à développer"
+        a_developper = classe / "1-3 - Prémisse à développer"
         a_developper.mkdir()
         (a_developper / "fiche.yaml").write_text(
             "\n".join(
                 (
-                    'numero: "103"',
+                    'numero: "1-3"',
                     "schema_version: 2",
                     "slug: premisse-a-developper",
                     'titre: "Prémisse à développer"',
@@ -568,14 +568,14 @@ membres:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
-            for numero in ("101", "103"):
+            for numero in ("1-1", "1-3"):
                 with self.subTest(numero=numero):
-                    fiche = (sortie / "scenarios" / f"01-{numero}.html").read_text(encoding="utf-8")
+                    fiche = (sortie / "scenarios" / f"{numero}.html").read_text(encoding="utf-8")
                     for identifiant in ("cycle-a", "cycle-b"):
                         self.assertEqual(fiche.count(f'href="../parcours/{identifiant}.html"'), 1)
-                    self.assertIn("Épisode 0" if numero == "101" else "Épisode 1", fiche)
-                    self.assertIn("Épisode 3" if numero == "101" else "Épisode 3.1", fiche)
-                    if numero == "103":
+                    self.assertIn("Épisode 0" if numero == "1-1" else "Épisode 1", fiche)
+                    self.assertIn("Épisode 3" if numero == "1-1" else "Épisode 3.1", fiche)
+                    if numero == "1-3":
                         self.assertIn("Spin-off de l’épisode 3", fiche)
 
             for identifiant, role in (("cycle-a", "La guerre commune"), ("cycle-b", "Le point de départ partagé")):
@@ -583,8 +583,8 @@ membres:
                     parcours = (sortie / "parcours" / f"{identifiant}.html").read_text(encoding="utf-8")
                     self.assertIn(f'href="parcours/{identifiant}.html"', accueil)
                     self.assertIn(role, parcours)
-                    self.assertEqual(parcours.count('href="../scenarios/01-101.html"'), 1)
-                    self.assertEqual(parcours.count('href="../scenarios/01-103.html"'), 1)
+                    self.assertEqual(parcours.count('href="../scenarios/1-1.html"'), 1)
+                    self.assertEqual(parcours.count('href="../scenarios/1-3.html"'), 1)
 
             self.assertEqual(len(list((sortie / "scenarios").glob("*.html"))), 4)
 
@@ -617,7 +617,7 @@ membres:
             self.genere(sortie)
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
             atelier = (sortie / "atelier.html").read_text(encoding="utf-8")
-            fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "1-0.html").read_text(encoding="utf-8")
             assets = sorted(chemin.name for chemin in (sortie / "assets").glob("*.js"))
 
         self.assertIn('<a href="atelier.html">Atelier</a>', accueil)
@@ -642,8 +642,8 @@ membres:
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
-            premisse = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
-            developpee = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+            premisse = (sortie / "scenarios" / "1-0.html").read_text(encoding="utf-8")
+            developpee = (sortie / "scenarios" / "1-1.html").read_text(encoding="utf-8")
 
         self.assertEqual(premisse.count('class="prompt-outil"'), 2)
         self.assertEqual(premisse.count('class="prompt-texte"'), 2)
@@ -659,7 +659,7 @@ membres:
         self.assertIn("Personnages fictifs et groupes humains", premisse)
         self.assertIn("composition globale de tout collectif fictif", premisse)
         # Les deux prompts sont interpolés avec les données de la fiche.
-        self.assertIn("scenarios_par_classe/01 - Antiquité/100 - Prémisse", premisse)
+        self.assertIn("scenarios_par_classe/01 - Antiquité/1-0 - Prémisse", premisse)
         self.assertIn("Vercingétorix", premisse)
         # Le prompt d'habillage s'ouvre différemment selon que le scénario existe.
         self.assertIn("Ce prompt suppose que le `scenario.md` de cette fiche existe", premisse)
@@ -688,8 +688,8 @@ membres:
         # Les cartes filtrables du catalogue remplacent les anciennes vignettes .chantier.
         self.assertIn('class="carte"', atelier)
         self.assertIn('data-statut="a_developper"', atelier)
-        self.assertIn('href="scenarios/01-103.html"', atelier)
-        self.assertIn('href="scenarios/01-102.html"', atelier)
+        self.assertIn('href="scenarios/1-3.html"', atelier)
+        self.assertIn('href="scenarios/1-2.html"', atelier)
         self.assertNotIn('class="chantier"', atelier)
         # La bascule « disponibles » et la frise restent propres à l'accueil.
         self.assertNotIn('id="filtre-disponibles"', atelier)
@@ -752,8 +752,8 @@ membres:
     def test_les_dernieres_publications_suivent_les_modifications_git(self) -> None:
         """Une publication récente remonte sans modifier sa fiche à la main."""
         classe = self.source / "01 - Antiquité"
-        ancienne = classe / "101 - Scénario développé"
-        recente = classe / "103 - Prémisse à développer"
+        ancienne = classe / "1-1 - Scénario développé"
+        recente = classe / "1-3 - Prémisse à développer"
         fiche_recente = recente / "fiche.yaml"
         fiche_recente.write_text(
             fiche_recente.read_text(encoding="utf-8").replace(
@@ -783,7 +783,7 @@ membres:
 
     def test_les_dates_git_sont_lues_depuis_scenario_md(self) -> None:
         """Le journal Git fournit la date de publication du texte principal."""
-        scenario = self.source / "01 - Antiquité" / "101 - Scénario développé" / "scenario.md"
+        scenario = self.source / "01 - Antiquité" / "1-1 - Scénario développé" / "scenario.md"
         chemin_git = scenario.relative_to(self.racine).as_posix().encode("utf-8")
         historique = b"\0" + (b"f" * 40) + b"\0" + b"2026-08-13T10:00:00+00:00\0\n" + chemin_git + b"\0"
         with patch(
@@ -800,7 +800,7 @@ membres:
 
     def test_les_dates_git_ignorent_les_modifications_hors_scenario_md(self) -> None:
         """Une modification de fiche ne fait pas remonter une publication."""
-        dossier = self.source / "01 - Antiquité" / "101 - Scénario développé"
+        dossier = self.source / "01 - Antiquité" / "1-1 - Scénario développé"
         scenario = dossier / "scenario.md"
         fiche = dossier / "fiche.yaml"
         chemin_scenario = scenario.relative_to(self.racine).as_posix().encode("utf-8")
@@ -833,7 +833,7 @@ membres:
 
     def test_la_date_d_ajout_git_suit_la_premiere_creation_de_la_fiche(self) -> None:
         """Le tri par ajout s'appuie sur la création Git de fiche.yaml."""
-        fiche = self.source / "01 - Antiquité" / "101 - Scénario développé" / "fiche.yaml"
+        fiche = self.source / "01 - Antiquité" / "1-1 - Scénario développé" / "fiche.yaml"
         chemin_git = fiche.relative_to(self.racine).as_posix().encode("utf-8")
         historique = b"\0" + (b"a" * 40) + b"\0" + b"2026-08-01T10:00:00+00:00\0\n" + chemin_git + b"\0"
         with patch(
@@ -852,7 +852,7 @@ membres:
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
-            fiche = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "1-1.html").read_text(encoding="utf-8")
 
         self.assertIn(">Canon</span>", fiche)
         self.assertIn("Une question ?", fiche)
@@ -866,15 +866,15 @@ membres:
         self.assertNotIn('href="#section-une-sous-partie"', fiche)
         self.assertIn('id="section-ii-second-chapitre"', fiche)
         self.assertIn("Scénarios apparentés", fiche)
-        self.assertIn('href="../scenarios/01-102.html"', fiche)
+        self.assertIn('href="../scenarios/1-2.html"', fiche)
 
     def test_une_fiche_sans_sommaire_occupe_toute_la_largeur(self) -> None:
         """Sans sommaire, le texte ne doit pas rester coincé dans la colonne de 260 px."""
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
-            sans_sommaire = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
-            avec_sommaire = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+            sans_sommaire = (sortie / "scenarios" / "1-0.html").read_text(encoding="utf-8")
+            avec_sommaire = (sortie / "scenarios" / "1-1.html").read_text(encoding="utf-8")
             style = (sortie / "assets" / "style.css").read_text(encoding="utf-8")
 
         self.assertNotIn('class="sommaire"', sans_sommaire)
@@ -888,24 +888,24 @@ membres:
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
-            developpe = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+            developpe = (sortie / "scenarios" / "1-1.html").read_text(encoding="utf-8")
 
         # 101 partage un motif avec 102 et le déclare aussi explicitement : une seule carte.
-        self.assertEqual(developpe.count('href="../scenarios/01-102.html"'), 1)
+        self.assertEqual(developpe.count('href="../scenarios/1-2.html"'), 1)
         self.assertIn("Scénario apparenté", developpe)
         # Une fiche ne peut pas être sa propre apparentée.
         bloc = developpe[developpe.index("Scénarios apparentés") :]
-        self.assertNotIn('href="../scenarios/01-101.html"', bloc[: bloc.index("</section>")])
+        self.assertNotIn('href="../scenarios/1-1.html"', bloc[: bloc.index("</section>")])
 
     def test_le_vocabulaire_des_motifs_est_declare_et_verifie(self) -> None:
         """Un motif non déclaré arrête la génération au lieu d'afficher son identifiant brut."""
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
-            fiche_generee = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+            fiche_generee = (sortie / "scenarios" / "1-1.html").read_text(encoding="utf-8")
             self.assertIn("Victoire empoisonnée", fiche_generee)
 
-            fiche = self.source / "01 - Antiquité" / "102 - Prémisse à revoir" / "fiche.yaml"
+            fiche = self.source / "01 - Antiquité" / "1-2 - Prémisse à revoir" / "fiche.yaml"
             fiche.write_text(
                 fiche.read_text(encoding="utf-8").replace("victoire-empoisonnee", "motif-jamais-declare"),
                 encoding="utf-8",
@@ -961,14 +961,14 @@ membres:
 
     def test_une_divergence_geologique_traverse_les_fiches_et_la_frise(self) -> None:
         """Une année de huit chiffres se charge et se publie, avec ou sans scénario."""
-        for nom in ("100 - Prémisse", "101 - Scénario développé"):
+        for nom in ("1-0 - Prémisse", "1-1 - Scénario développé"):
             dossier = self.source / "01 - Antiquité" / nom
             metadata = lit_fiche(dossier)
             metadata["date_divergence"] = "-66000000"
             ecrit_fiche(dossier, metadata)
 
         uchronies = {uchronie.identifiant: uchronie for uchronie in charge_uchronies(self.source)}
-        for identifiant in ("100", "101"):
+        for identifiant in ("1-0", "1-1"):
             with self.subTest(identifiant=identifiant):
                 self.assertEqual(uchronies[identifiant].annee_divergence, -66000000)
                 self.assertEqual(uchronies[identifiant].precision_date, "annee")
@@ -980,16 +980,16 @@ membres:
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
             self.assertIn('data-annee-min="-66000000"', accueil)
             self.assertIn('data-annee-divergence="-66000000"', accueil)
-            for identifiant in ("100", "101"):
+            for identifiant in ("1-0", "1-1"):
                 with self.subTest(identifiant=identifiant):
-                    fiche = (sortie / "scenarios" / f"01-{identifiant}.html").read_text(encoding="utf-8")
+                    fiche = (sortie / "scenarios" / f"{identifiant}.html").read_text(encoding="utf-8")
                     self.assertIn('class="fait-cle">Divergence</span> 66000000 av. J.-C.', fiche)
-            developpe = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+            developpe = (sortie / "scenarios" / "1-1.html").read_text(encoding="utf-8")
             self.assertIn("Premier chapitre", developpe)
 
     def test_une_revelation_ne_devient_pas_l_origine_du_monde_alternatif(self) -> None:
         """La qualification temporelle traverse le YAML, les cartes, la fiche et ses prompts."""
-        dossier = self.source / "01 - Antiquité" / "100 - Prémisse"
+        dossier = self.source / "01 - Antiquité" / "1-0 - Prémisse"
         metadata = lit_fiche(dossier)
         metadata["date_divergence"] = "1945-03"
         metadata["precision_date"] = "mois"
@@ -998,7 +998,7 @@ membres:
             "origine": "Les machines existent depuis des millénaires, avant leur découverte.",
         }
         ecrit_fiche(dossier, metadata)
-        uchronie = next(uchronie for uchronie in charge_uchronies(self.source) if uchronie.identifiant == "100")
+        uchronie = next(uchronie for uchronie in charge_uchronies(self.source) if uchronie.identifiant == "1-0")
         self.assertEqual(uchronie.annee_divergence, 1945)
         self.assertEqual(uchronie.nature_date, "revelation")
 
@@ -1006,8 +1006,8 @@ membres:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
-            fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
-            ordinaire = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "1-0.html").read_text(encoding="utf-8")
+            ordinaire = (sortie / "scenarios" / "1-1.html").read_text(encoding="utf-8")
 
         self.assertIn("Révélation : 1945", accueil)
         self.assertIn('class="fait-cle">Révélation</span> mars 1945', fiche)
@@ -1018,7 +1018,7 @@ membres:
         self.assertIn('class="fait-cle">Divergence</span>', ordinaire)
 
     def test_le_bloc_temporel_refuse_les_qualifications_inconnues_ou_incompletes(self) -> None:
-        metadata = lit_fiche(self.source / "01 - Antiquité" / "100 - Prémisse")
+        metadata = lit_fiche(self.source / "01 - Antiquité" / "1-0 - Prémisse")
         for ancrage in (
             {"nature": "publication", "origine": "Un monde ancien."},
             {"nature": "revelation"},
@@ -1072,20 +1072,20 @@ membres:
             self.assertEqual(renomme_classe(classe, appliquer=False), 1)
             self.assertTrue(dossier.is_dir())
             self.assertEqual(renomme_classe(classe, appliquer=True), 1)
-            metadata = lit_fiche(classe / "1100 - Fiche de test")
-            contenu = (classe / "1100 - Fiche de test" / "fiche.yaml").read_bytes()
+            metadata = lit_fiche(classe / "11-0 - Fiche de test")
+            contenu = (classe / "11-0 - Fiche de test" / "fiche.yaml").read_bytes()
 
-        self.assertEqual(metadata["numero"], "1100")
+        self.assertEqual(metadata["numero"], "11-0")
         self.assertEqual(metadata["source_idee"]["auteur"], "source")
         self.assertEqual(metadata["premisse_complete"], "Prémisse")
         self.assertEqual(metadata["lieux_divergence"][0]["nom"], "Paris")
         self.assertNotIn(b"\r\n", contenu)
 
-    def test_la_renumerotation_reserve_un_espace_de_debordement(self) -> None:
-        """Une classe pleine ne peut pas empiéter sur la centaine suivante."""
-        self.assertEqual(numero_pour_position(700, 100), "799")
-        self.assertEqual(numero_pour_position(700, 101), "100700")
-        self.assertEqual(numero_pour_position(700, 102), "100701")
+    def test_la_renumerotation_numerote_classe_et_rang(self) -> None:
+        """Le numéro porte la classe et le rang, sans centaine ni préfixe de débordement."""
+        self.assertEqual(numero_pour_position(7, 1), "7-0")
+        self.assertEqual(numero_pour_position(7, 100), "7-99")
+        self.assertEqual(numero_pour_position(7, 238), "7-237")
 
     def test_les_cartes_masquees_restent_invisibles(self) -> None:
         """Le style des cartes ne doit pas annuler leur attribut HTML hidden."""
@@ -1109,17 +1109,17 @@ membres:
             self.genere(sortie)
 
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
-            fiche = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "1-1.html").read_text(encoding="utf-8")
 
-            jaquette = sortie / "assets" / "jaquettes" / "01-101.webp"
+            jaquette = sortie / "assets" / "jaquettes" / "1-1.webp"
             self.assertTrue(jaquette.is_file())
             with Image.open(jaquette) as image:
                 self.assertEqual(image.format, "WEBP")
                 self.assertEqual(image.width, 720)
             self.assertIn('class="vedette-image"', accueil)
-            self.assertIn("assets/jaquettes/01-101.webp?v=", accueil)
+            self.assertIn("assets/jaquettes/1-1.webp?v=", accueil)
             self.assertIn('class="jaquette-fiche"', fiche)
-            self.assertIn("../assets/jaquettes/01-101.webp?v=", fiche)
+            self.assertIn("../assets/jaquettes/1-1.webp?v=", fiche)
 
     def test_les_images_optimisees_sont_reemployees_depuis_le_cache(self) -> None:
         """Une seconde sortie ne doit pas déclencher le coûteux encodage WebP."""
@@ -1132,7 +1132,7 @@ membres:
                 self.genere(Path(second_dossier))
 
             optimisation.assert_not_called()
-            jaquette = Path(second_dossier) / "assets" / "jaquettes" / "01-101.webp"
+            jaquette = Path(second_dossier) / "assets" / "jaquettes" / "1-1.webp"
             with Image.open(jaquette) as image:
                 self.assertEqual(image.format, "WEBP")
 
@@ -1154,7 +1154,7 @@ membres:
                 self.genere(Path(second_dossier))
 
             optimisation.assert_called_once()
-            with Image.open(Path(second_dossier) / "assets" / "jaquettes" / "01-101.webp") as image:
+            with Image.open(Path(second_dossier) / "assets" / "jaquettes" / "1-1.webp") as image:
                 self.assertEqual(image.format, "WEBP")
 
     def test_l_intro_video_precede_la_jaquette_quand_elle_existe(self) -> None:
@@ -1162,23 +1162,23 @@ membres:
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
-            sans_intro = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+            sans_intro = (sortie / "scenarios" / "1-1.html").read_text(encoding="utf-8")
 
-            developpe = self.source / "01 - Antiquité" / "101 - Scénario développé"
+            developpe = self.source / "01 - Antiquité" / "1-1 - Scénario développé"
             (developpe / "video-intro.webm").write_bytes(b"webm de test")
             self.genere(sortie)
-            avec_intro = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
-            publiee = sortie / "assets" / "intros" / "01-101.webm"
+            avec_intro = (sortie / "scenarios" / "1-1.html").read_text(encoding="utf-8")
+            publiee = sortie / "assets" / "intros" / "1-1.webm"
             self.assertTrue(publiee.is_file())
             self.assertEqual(publiee.read_bytes(), b"webm de test")
             styles = (sortie / "assets" / "style.css").read_text(encoding="utf-8")
-            autre_fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            autre_fiche = (sortie / "scenarios" / "1-0.html").read_text(encoding="utf-8")
 
         self.assertNotIn("jaquette-intro", sans_intro)
         self.assertNotIn("jaquette-intro", autre_fiche)
         self.assertRegex(
             avec_intro,
-            r'<video class="jaquette-intro" src="\.\./assets/intros/01-101\.webm\?v=[0-9a-f]{12}"',
+            r'<video class="jaquette-intro" src="\.\./assets/intros/1-1\.webm\?v=[0-9a-f]{12}"',
         )
         self.assertIn('<div class="jaquette-cadre">', avec_intro)
         self.assertIn('.jaquette-intro[data-etat="joue"]', styles)
@@ -1190,16 +1190,16 @@ membres:
         """
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
-            intro = self.source / "01 - Antiquité" / "101 - Scénario développé" / "video-intro.mp4"
+            intro = self.source / "01 - Antiquité" / "1-1 - Scénario développé" / "video-intro.mp4"
             intro.write_bytes(b"mp4 de test")
             self.genere(sortie)
-            self.assertTrue((sortie / "assets" / "intros" / "01-101.mp4").is_file())
+            self.assertTrue((sortie / "assets" / "intros" / "1-1.mp4").is_file())
 
             intro.unlink()
             self.genere(sortie)
 
-            self.assertFalse((sortie / "assets" / "intros" / "01-101.mp4").is_file())
-            fiche = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
+            self.assertFalse((sortie / "assets" / "intros" / "1-1.mp4").is_file())
+            fiche = (sortie / "scenarios" / "1-1.html").read_text(encoding="utf-8")
 
         self.assertNotIn("jaquette-intro", fiche)
 
@@ -1211,14 +1211,14 @@ membres:
             self.genere(sortie)
 
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
-            fiche = (sortie / "scenarios" / "01-101.html").read_text(encoding="utf-8")
-            premisse = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "1-1.html").read_text(encoding="utf-8")
+            premisse = (sortie / "scenarios" / "1-0.html").read_text(encoding="utf-8")
 
         self.assertIn(f'href="{site}/"', accueil)
         self.assertIn(f'property="og:image" content="{site}/assets/jaquettes/', accueil)
-        self.assertIn(f'content="{site}/scenarios/01-101.html"', fiche)
+        self.assertIn(f'content="{site}/scenarios/1-1.html"', fiche)
         self.assertIn(
-            f'property="og:image" content="{site}/assets/jaquettes/01-101.webp"',
+            f'property="og:image" content="{site}/assets/jaquettes/1-1.webp"',
             fiche,
         )
         self.assertNotIn('property="og:image"', premisse)
@@ -1226,14 +1226,14 @@ membres:
 
     def test_les_lieux_de_divergence_sont_valides_et_affiches(self) -> None:
         """Les coordonnées de fiche alimentent des liens de carte dans la page."""
-        uchronie = next(item for item in charge_uchronies(self.source) if item.identifiant == "100")
+        uchronie = next(item for item in charge_uchronies(self.source) if item.identifiant == "1-0")
         self.assertEqual(uchronie.lieux_divergence[0].nom, "Alésia")
         self.assertAlmostEqual(uchronie.lieux_divergence[0].latitude, 47.5373)
 
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
-            fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "1-0.html").read_text(encoding="utf-8")
 
         self.assertIn(">Lieu</span>", fiche)
         self.assertIn("Alésia", fiche)
@@ -1241,7 +1241,7 @@ membres:
 
     def test_les_personnages_sont_valides_et_affiches(self) -> None:
         """Les slugs d'une fiche sont résolus, et la ligne de faits mène aux pages locales."""
-        uchronie = next(item for item in charge_uchronies(self.source) if item.identifiant == "100")
+        uchronie = next(item for item in charge_uchronies(self.source) if item.identifiant == "1-0")
         self.assertEqual([personnage.nom for personnage in uchronie.personnages], ["Vercingétorix", "Jules César"])
         self.assertEqual(uchronie.personnages_libres, ["Un légat anonyme"])
         self.assertEqual(
@@ -1252,7 +1252,7 @@ membres:
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
-            fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "1-0.html").read_text(encoding="utf-8")
 
         self.assertIn(">Personnages</span>", fiche)
         self.assertIn('class="personnage-lien" href="../personnages/vercingetorix.html">Vercingétorix</a>', fiche)
@@ -1262,7 +1262,7 @@ membres:
 
     def test_une_fiche_refuse_un_personnage_inconnu(self) -> None:
         """Une faute de frappe dans un slug ne peut plus dégrader silencieusement le rendu."""
-        fiche = self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml"
+        fiche = self.source / "01 - Antiquité" / "1-0 - Prémisse" / "fiche.yaml"
         fiche.write_text(
             fiche.read_text(encoding="utf-8").replace('"vercingetorix"', '"vercingetorics"'),
             encoding="utf-8",
@@ -1273,7 +1273,7 @@ membres:
 
     def test_les_entites_sont_validees_liees_et_indexees(self) -> None:
         """Une organisation documentée se résout par slug et reçoit sa page."""
-        uchronie = next(item for item in charge_uchronies(self.source) if item.identifiant == "100")
+        uchronie = next(item for item in charge_uchronies(self.source) if item.identifiant == "1-0")
         self.assertEqual([entite.nom for entite in uchronie.organisations], ["Sénat romain"])
         self.assertEqual([entite.nom for entite in uchronie.lieux_cites], ["Alésia"])
         self.assertEqual(uchronie.organisations_libres, ["Cohorte municipale"])
@@ -1282,7 +1282,7 @@ membres:
         with tempfile.TemporaryDirectory() as dossier_temporaire:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
-            fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "1-0.html").read_text(encoding="utf-8")
             page = (sortie / "entites" / "senat-romain.html").read_text(encoding="utf-8")
             index = (sortie / "entites.html").read_text(encoding="utf-8")
 
@@ -1290,13 +1290,13 @@ membres:
         self.assertIn('class="entite-lien" href="../entites/alesia.html">Alésia</a>', fiche)
         self.assertIn("Cohorte municipale", fiche)
         self.assertIn("Assemblée politique de la République romaine", page)
-        self.assertIn('href="../scenarios/01-100.html"', page)
+        self.assertIn('href="../scenarios/1-0.html"', page)
         self.assertIn('href="entites/senat-romain.html"', index)
         self.assertIn('data-ordre-entites="apparitions" aria-pressed="false"', index)
 
     def test_une_organisation_inconnue_est_refusee(self) -> None:
         """Un slug erroné ne peut pas dégrader une fiche en texte non lié."""
-        fiche = self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml"
+        fiche = self.source / "01 - Antiquité" / "1-0 - Prémisse" / "fiche.yaml"
         fiche.write_text(
             fiche.read_text(encoding="utf-8").replace('"senat-romain"', '"senat-romains"'),
             encoding="utf-8",
@@ -1307,11 +1307,11 @@ membres:
 
     def test_une_organisation_libre_recurrente_est_refusee(self) -> None:
         """Le texte libre est une exception locale, comme pour les figurants."""
-        autre = self.source / "01 - Antiquité" / "101 - Second"
+        autre = self.source / "01 - Antiquité" / "1-1 - Second"
         autre.mkdir(parents=True)
-        modele = (self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml").read_text(encoding="utf-8")
+        modele = (self.source / "01 - Antiquité" / "1-0 - Prémisse" / "fiche.yaml").read_text(encoding="utf-8")
         (autre / "fiche.yaml").write_text(
-            modele.replace('"100"', '"101"').replace("premisse-de-test", "second-test"),
+            modele.replace('"1-0"', '"1-1"').replace("premisse-de-test", "second-test"),
             encoding="utf-8",
         )
 
@@ -1388,11 +1388,11 @@ fictif: false
 
     def test_un_personnage_recurrent_ne_peut_pas_rester_en_texte_libre(self) -> None:
         """Un figurant cité par deux scénarios doit recevoir sa propre fiche."""
-        autre = self.source / "01 - Antiquité" / "101 - Second"
+        autre = self.source / "01 - Antiquité" / "1-1 - Second"
         autre.mkdir(parents=True)
-        modele = (self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml").read_text(encoding="utf-8")
+        modele = (self.source / "01 - Antiquité" / "1-0 - Prémisse" / "fiche.yaml").read_text(encoding="utf-8")
         (autre / "fiche.yaml").write_text(
-            modele.replace('"100"', '"101"').replace("premisse-de-test", "second-test"),
+            modele.replace('"1-0"', '"1-1"').replace("premisse-de-test", "second-test"),
             encoding="utf-8",
         )
 
@@ -1401,7 +1401,7 @@ fictif: false
 
     def test_un_personnage_documente_ne_peut_pas_etre_cite_en_texte_libre(self) -> None:
         """Le texte libre ne doit pas doubler une fiche existante."""
-        fiche = self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml"
+        fiche = self.source / "01 - Antiquité" / "1-0 - Prémisse" / "fiche.yaml"
         fiche.write_text(
             fiche.read_text(encoding="utf-8").replace('"Un légat anonyme"', '"Vercingétorix l’Arverne"'),
             encoding="utf-8",
@@ -1426,7 +1426,7 @@ fictif: false
         self.assertIn('href="https://fr.wikipedia.org/wiki/Vercingétorix"', page)
         self.assertIn('href="https://www.wikidata.org/wiki/Q133386"', page)
         self.assertIn('rel="noopener noreferrer"', page)
-        self.assertIn('href="../scenarios/01-100.html"', page)
+        self.assertIn('href="../scenarios/1-0.html"', page)
         self.assertIn("<h2>Le recours gaulois du corpus.</h2>", page.replace("<p>", "<h2>").replace("</p>", "</h2>"))
         self.assertIn('href="personnages/vercingetorix.html"', index)
         self.assertIn('data-libelle="personnage(s)"', index)
@@ -1444,7 +1444,7 @@ fictif: true
 """,
             encoding="utf-8",
         )
-        fiche = self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml"
+        fiche = self.source / "01 - Antiquité" / "1-0 - Prémisse" / "fiche.yaml"
         fiche.write_text(
             fiche.read_text(encoding="utf-8").replace('"jules-cesar"', '"jules-cesar", "figurant-fictif"'),
             encoding="utf-8",
@@ -1454,7 +1454,7 @@ fictif: true
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
             index = (sortie / "personnages.html").read_text(encoding="utf-8")
-            page = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            page = (sortie / "scenarios" / "1-0.html").read_text(encoding="utf-8")
 
             self.assertNotIn("Figurant fictif", index)
             self.assertFalse((sortie / "personnages" / "figurant-fictif.html").exists())
@@ -1462,11 +1462,11 @@ fictif: true
             self.assertIn('<span class="fait-cle">Personnages</span>', page)
             self.assertIn("· Figurant fictif ·", page)
 
-            autre = self.source / "01 - Antiquité" / "102 - Second scénario"
+            autre = self.source / "01 - Antiquité" / "1-2 - Second scénario"
             autre.mkdir()
             (autre / "fiche.yaml").write_text(
                 fiche.read_text(encoding="utf-8")
-                .replace('"100"', '"102"')
+                .replace('"1-0"', '"1-2"')
                 .replace("premisse-de-test", "second-scenario")
                 .replace('"personnages_libres": ["Un légat anonyme"]', '"personnages_libres": []')
                 .replace('"organisations_libres": ["Cohorte municipale"]', '"organisations_libres": []'),
@@ -1475,7 +1475,7 @@ fictif: true
             self.genere(sortie)
             index = (sortie / "personnages.html").read_text(encoding="utf-8")
 
-            page = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            page = (sortie / "scenarios" / "1-0.html").read_text(encoding="utf-8")
             publiee = (sortie / "personnages" / "figurant-fictif.html").exists()
 
         self.assertIn('href="personnages/figurant-fictif.html"', index)
@@ -1497,7 +1497,7 @@ inspire_de: vercingetorix
 """,
             encoding="utf-8",
         )
-        fiche = self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml"
+        fiche = self.source / "01 - Antiquité" / "1-0 - Prémisse" / "fiche.yaml"
         fiche.write_text(
             fiche.read_text(encoding="utf-8").replace('"jules-cesar"', '"jules-cesar", "vercingetorix-de-mars"'),
             encoding="utf-8",
@@ -1592,7 +1592,7 @@ fictif: true
             encoding="utf-8",
         )
         self._depose_portrait("figurant-fictif")
-        fiche = self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml"
+        fiche = self.source / "01 - Antiquité" / "1-0 - Prémisse" / "fiche.yaml"
         fiche.write_text(
             fiche.read_text(encoding="utf-8").replace('"jules-cesar"', '"jules-cesar", "figurant-fictif"'),
             encoding="utf-8",
@@ -1665,7 +1665,7 @@ liens:
             sortie = Path(dossier_temporaire)
             self.genere(sortie)
             accueil = (sortie / "index.html").read_text(encoding="utf-8")
-            fiche = (sortie / "scenarios" / "01-100.html").read_text(encoding="utf-8")
+            fiche = (sortie / "scenarios" / "1-0.html").read_text(encoding="utf-8")
 
         self.assertIn('<a href="personnages.html">Personnages</a>', accueil)
         self.assertIn('<a href="../personnages.html">Personnages</a>', fiche)
@@ -1677,7 +1677,7 @@ liens:
             self.genere(sortie)
             self.assertTrue((sortie / "personnages" / "jules-cesar.html").is_file())
 
-            fiche = self.source / "01 - Antiquité" / "100 - Prémisse" / "fiche.yaml"
+            fiche = self.source / "01 - Antiquité" / "1-0 - Prémisse" / "fiche.yaml"
             fiche.write_text(
                 fiche.read_text(encoding="utf-8").replace(', "jules-cesar"', ""),
                 encoding="utf-8",
@@ -1856,30 +1856,28 @@ liens:
         """Un même numéro ne peut désigner deux scénarios distincts."""
         fiche_alpha = Path("alpha/fiche.yaml")
         fiche_beta = Path("beta/fiche.yaml")
-        self.assertIsNone(verifie_numeros_uniques([(fiche_alpha, {"numero": "100"}), (fiche_beta, {"numero": "101"})]))
-        with self.assertRaisesRegex(ValueError, "Numéro dupliqué '100'"):
-            verifie_numeros_uniques([(fiche_alpha, {"numero": "100"}), (fiche_beta, {"numero": "100"})])
+        self.assertIsNone(verifie_numeros_uniques([(fiche_alpha, {"numero": "1-0"}), (fiche_beta, {"numero": "1-1"})]))
+        with self.assertRaisesRegex(ValueError, "Numéro dupliqué '1-0'"):
+            verifie_numeros_uniques([(fiche_alpha, {"numero": "1-0"}), (fiche_beta, {"numero": "1-0"})])
         fiche_autre_classe = Path("autre-classe/gamma/fiche.yaml")
-        with self.assertRaisesRegex(ValueError, "Numéro dupliqué '100'"):
-            verifie_numeros_uniques([(fiche_alpha, {"numero": "100"}), (fiche_autre_classe, {"numero": "100"})])
+        with self.assertRaisesRegex(ValueError, "Numéro dupliqué '1-0'"):
+            verifie_numeros_uniques([(fiche_alpha, {"numero": "1-0"}), (fiche_autre_classe, {"numero": "1-0"})])
 
     def test_le_classement_suit_le_dossier_et_le_numero(self) -> None:
-        """Une fiche déplacée doit déclarer la classe et la période de son dossier."""
-        fiche = Path("scenarios/05 - V. Test/500 - Test/fiche.yaml")
+        """Une fiche déplacée doit déclarer la classe, la période et le préfixe de son dossier."""
+        fiche = Path("scenarios/05 - V. Test/5-0 - Test/fiche.yaml")
         metadata: dict[str, object] = {
-            "numero": "500",
+            "numero": "5-0",
             "classement": {"classe": "V", "periode": "Test"},
         }
 
         self.assertIsNone(verifie_classement_dossiers([(fiche, metadata)]))
 
-        fiche_debordement = Path("scenarios/07 - VII. Test/100700 - Test/fiche.yaml")
-        metadata_debordement: dict[str, object] = {
-            "numero": "100700",
-            "classement": {"classe": "VII", "periode": "Test"},
-        }
-        self.assertIsNone(verifie_classement_dossiers([(fiche_debordement, metadata_debordement)]))
+        metadata["numero"] = "4-0"
+        with self.assertRaisesRegex(ValueError, "ne correspond pas à la classe 05"):
+            verifie_classement_dossiers([(fiche, metadata)])
 
+        metadata["numero"] = "5-0"
         metadata["classement"] = {"classe": "IV", "periode": "Autre période"}
         with self.assertRaisesRegex(ValueError, "classement.classe doit valoir 'V'"):
             verifie_classement_dossiers([(fiche, metadata)])
