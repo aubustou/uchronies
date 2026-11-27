@@ -2,7 +2,7 @@ id: les-jesus
 type: miroir
 titre: Les Jésus
 question: Quelle religion naît lorsque Jésus prêche autrement, grandit ailleurs ou déplace son ministère ?
-resume: Trente-neuf bifurcations changent le message, le milieu ou le centre du ministère de Jésus avant que le christianisme ne se fixe.
+resume: Quarante-neuf bifurcations changent le message, le milieu ou le centre du ministère de Jésus avant que le christianisme ne se fixe.
 niveau_editorial: atelier
 redirections:
 - les-jesus
@@ -85,3 +85,23 @@ membres:
   role: Une flamme transmise de lampe en lampe fait du baptême de feu un rite matériel et reproductible.
 - scenario: l-agneau-de-dieu-est-intouchable
   role: Le refus d’égorger l’agneau pascal transforme une consigne de table en discipline durable envers les animaux.
+- scenario: la-paque-de-l-exile
+  role: L’interdiction de revenir en Judée transforme l’absence de Jésus à Jérusalem en responsabilité pour ses proches et fait de Capharnaüm une destination pascale.
+- scenario: les-douze-du-bout-du-monde
+  role: Ptolémaïs donne au ministère un port cosmopolite dont les douze disciples repartent vers leurs langues et leurs pays d’origine.
+- scenario: aucun-signe-ne-leur-sera-donne
+  role: Un ministère sans miracles fait du pardon, de la conversation et de l’hospitalité les seuls signes laissés aux disciples.
+- scenario: le-cheval-du-samaritain
+  role: Le cheval familial étend le ministère de Jésus et transforme un secours vécu sur la route en parabole attribuée à un Samaritain.
+- scenario: jesus-de-samarie
+  role: Une enfance au pied du Garizim fait de Jésus un Samaritain aux yeux des Galiléens et inverse l’étranger de l’épisode du puits.
+- scenario: les-douze-epees
+  role: L’armement public des Douze transforme leur accueil dans les villages avant que Jésus leur ordonne de renoncer ensemble à la résistance.
+- scenario: jesus-de-la-mer
+  role: Le métier de marin fait du navire de Joseph le premier lieu d’un ministère fondé sur les places, les rations et l’hospitalité à bord.
+- scenario: le-fils-des-maries-de-cana
+  role: Le mariage de Jésus et de Marie de Magdala donne au signe de Cana un foyer, un enfant et une possible succession familiale.
+- scenario: les-maries-de-cana
+  role: Les propres noces de Jésus font de la maison qu’il fonde avec Marie de Magdala le premier lieu stable de sa communauté.
+- scenario: dis-seulement-une-parole
+  role: Jésus expérimente une parole qui incline les événements ordinaires et découvre que chaque miracle reporte son coût sur ceux qui l’accomplissent.

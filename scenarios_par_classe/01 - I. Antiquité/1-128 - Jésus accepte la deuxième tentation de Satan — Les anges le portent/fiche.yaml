@@ -35,4 +35,5 @@ entites:
     - jesus
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - les-anges-ne-le-retiennent-pas

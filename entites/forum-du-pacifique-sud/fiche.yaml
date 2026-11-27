@@ -1,0 +1,8 @@
+schema_version: 1
+slug: forum-du-pacifique-sud
+nom: Forum du Pacifique Sud
+type: organisation
+alias:
+- Forum des îles du Pacifique
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Forum_des_%C3%AEles_du_Pacifique

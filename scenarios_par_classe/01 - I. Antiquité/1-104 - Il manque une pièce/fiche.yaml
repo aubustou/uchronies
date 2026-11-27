@@ -38,4 +38,5 @@ entites:
     - jesus
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - oui-c-est-lui

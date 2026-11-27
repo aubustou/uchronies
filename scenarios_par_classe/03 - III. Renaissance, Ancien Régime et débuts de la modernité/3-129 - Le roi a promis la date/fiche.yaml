@@ -1,0 +1,66 @@
+schema_version: 2
+numero: "3-129"
+slug: le-roi-a-promis-la-date
+titre: Le roi a promis la date
+resume: >-
+  Le 10 mai 1774, Louis XVI applique à la Marine un style de direction inspiré
+  d'Elon Musk : dates publiques de mise à l'eau, crédits concentrés, responsables
+  remplacés. En 1778, ses ministres doivent lui dire combien des bâtiments lancés
+  ont un équipage, des canons et des vivres.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: inspiration
+  auteur: Elon Musk
+  element: >-
+    L'annonce publique de dates de livraison avant l'examen des capacités
+    techniques, transposée à la reconstruction de la flotte de guerre.
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI succède à Louis XV avec un style de
+  direction inspiré d'Elon Musk. La France cherche à rétablir sa puissance
+  navale après la guerre de Sept Ans, alors que sa dette limite les moyens
+  disponibles. Louis XVI fait de la construction rapide d'une flotte de guerre
+  son projet personnel. Il annonce publiquement des dates de mise à l'eau avant
+  l'examen des capacités des arsenaux, concentre les crédits sur quelques
+  chantiers et remplace les responsables qui demandent un report.
+notes_conception: >-
+  Un arsenal tient le délai et le lancement donne raison au roi devant toute la
+  cour. Louis XVI exige alors le même résultat partout. Quand la France entre en
+  guerre contre la Grande-Bretagne en 1778, ses ministres doivent lui expliquer
+  combien de bâtiments mis à l'eau disposent aussi d'un équipage formé, de
+  canons et de vivres. Le roi a choisi lui-même le chiffre que tout le monde
+  s'est appliqué à faire monter.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - militaire
+    - politique
+    - economique
+  tonalites:
+    - ambigue
+    - tragique
+entites:
+  personnages:
+    - louis-xvi
+    - louis-xv
+  lieux:
+    - chateau-de-versailles
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Mesurer une politique de prestige naval au nombre de bâtiments réellement
+  disponibles, quand la date annoncée est devenue le principal critère de
+  réussite.

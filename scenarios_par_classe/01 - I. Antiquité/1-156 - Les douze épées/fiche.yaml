@@ -1,0 +1,62 @@
+schema_version: 2
+numero: "1-156"
+slug: les-douze-epees
+titre: Les douze épées
+resume: >-
+  Vers l’an 30, Jésus envoie chacun des Douze prêcher avec une épée. À
+  Gethsémani, il leur demande pourtant de déposer les armes devant ceux qui
+  viennent l’arrêter, leur laissant la charge de décider après Pâques lequel de
+  ses deux gestes ils transmettront.
+date_divergence: '0030'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 30, en Galilée, lorsque Jésus de Nazareth envoie les Douze prêcher de
+  village en village, il demande à chacun de porter une épée et d’en répondre
+  personnellement. Les Évangiles rapportent qu’un compagnon de Jésus tire une
+  arme lors de son arrestation. Dans cette version, les Douze l’accompagnent
+  ouvertement armés pendant sa prédication et jusqu’à Jérusalem. Au jardin de
+  Gethsémani, quand les hommes qui viennent l’arrêter découvrent douze épées
+  autour de lui, Jésus demande à ses disciples de les déposer. Ils lui
+  obéissent. Les Douze devront vivre avec le souvenir d’avoir eu les moyens de
+  résister et d’avoir, à sa demande, laissé emmener leur maître.
+notes_conception: |-
+  - **Le premier à s’en plaindre est un hôte.** À l’entrée d’un village, un homme reconnaît André, l’embrasse et lui offre un lit. En apercevant son épée, il ajoute qu’il faudra la laisser dehors : ses enfants dorment dans la même pièce. André accepte. Son compagnon estime que Jésus leur a confié ces armes et qu’ils en répondent. Pour la première fois, les deux hommes doivent se demander de quoi ils ont l’air, sur le seuil, à discuter les conditions auxquelles un paysan peut les recevoir chez lui.
+  - **À Gethsémani, quelqu’un doit poser son épée le premier.** Je choisirais Pierre. Il obéit tout de suite, convaincu que Jésus sait ce qu’il fait. C’est seulement quand on emmène son maître qu’il regarde l’arme par terre et comprend qu’il pourrait encore la reprendre. Son reniement, quelques heures plus tard, en devient plus douloureux. Il a eu le courage de déposer son épée devant des hommes armés. Il lui manque celui de donner son nom à une servante.
+  - **Que fait-on des épées après Pâques ?** À Jérusalem, une veuve apporte à Pierre celle de son mari. Son fils doit partir prêcher le lendemain et elle a entendu dire que c’était ainsi que Jésus envoyait les siens. Elle voudrait que Pierre la lui remette lui-même. Pour la première fois, il doit décider lequel des deux gestes de son maître il veut transmettre.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - militaire
+  - politique
+  - sociale
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - tragique
+entites:
+  personnages:
+  - jesus
+  - pierre
+  lieux:
+  - galilee
+  - jerusalem
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - jesus-preche-la-lutte-armee
+apport_original: >-
+  Faire du désarmement un choix accompli par des hommes réellement capables de
+  résister : les épées modifient l’accueil quotidien des disciples, donnent son
+  poids à l’ordre de Gethsémani et obligent Pierre à choisir après Pâques entre
+  deux gestes également attribués à Jésus.
