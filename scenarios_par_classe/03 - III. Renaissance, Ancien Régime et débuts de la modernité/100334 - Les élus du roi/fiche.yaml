@@ -1,0 +1,65 @@
+schema_version: 2
+numero: '100334'
+slug: les-elus-du-roi
+titre: Les élus du roi
+resume: >-
+  Le 10 mai 1774, Louis XVI choisit à la manière de Peter Thiel quelques
+  entrepreneurs à qui il donne monopoles et avances royales. L'un réussit, fait
+  vivre une ville et prête au roi ; le jour où l'Assemblée veut abolir le
+  privilège, la ville entière a intérêt à le défendre.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: inspiration
+  auteur: Peter Thiel
+  element: >-
+    Le choix de quelques entrepreneurs jugés capables de transformer un secteur,
+    avec monopoles de longue durée et capital d'amorçage, transposé aux
+    manufactures du royaume.
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI succède à Louis XV avec une conception
+  du pouvoir inspirée de Peter Thiel. Face à la dette de la monarchie et au
+  besoin de financer des manufactures nouvelles, il choisit quelques
+  entrepreneurs qu'il juge capables de transformer l'économie du royaume. Il
+  leur accorde des monopoles de longue durée et des avances sur fonds royaux, en
+  échange d'investissements qu'ils s'engagent à diriger en personne.
+notes_conception: >-
+  Je ferais réussir l'un des protégés du roi. Il invente un procédé, fait vivre
+  une ville et finit par prêter de l'argent à la Couronne. Quand des députés
+  réclament l'abolition de son privilège, il a de quoi faire répondre le Trésor
+  et de quoi inquiéter les ouvriers de la ville. La question devient très
+  concrète. **Qu'est-ce qu'on abolit exactement quand le privilège a créé
+  quelque chose dont tout le monde a besoin ?**
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - economique
+    - politique
+    - sociale
+  tonalites:
+    - ambigue
+    - pessimiste
+entites:
+  personnages:
+    - louis-xvi
+    - louis-xv
+  lieux:
+    - chateau-de-versailles
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Rendre un privilège indispensable en le chargeant d'une ville, jusqu'à ce que
+  l'abolir revienne à ruiner ceux qui en vivent.

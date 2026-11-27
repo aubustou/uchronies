@@ -1,0 +1,65 @@
+schema_version: 2
+numero: '100338'
+slug: la-garde-demande-audience
+titre: La garde demande audience
+resume: >-
+  Le 10 mai 1774, Louis XVI réserve les commandements aux hommes dont il connaît
+  la fidélité, à la manière de Farouk Ier. Quand les économies touchent la solde,
+  il charge ses favoris de lui rapporter l'humeur des officiers, jusqu'au jour où
+  la garde laisse entrer une délégation.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: inspiration
+  auteur: Farouk Ier
+  element: >-
+    Un souverain qui distribue les commandements à ses fidèles et s'informe par
+    eux, jusqu'à ce que l'armée parle au nom d'un groupe, transposé à Louis XVI.
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI succède à Louis XV avec un tempérament
+  inspiré de Farouk Ier, roi d'Égypte contraint d'abdiquer par les Officiers
+  libres en 1952. Dans une France où la guerre d'Amérique alourdit la dette,
+  Louis XVI réserve les commandements les plus recherchés à des hommes dont il
+  connaît personnellement la fidélité. Lorsque les premières économies frappent la
+  solde et les perspectives d'avancement, il charge ces mêmes favoris de lui
+  rendre compte de l'état d'esprit des officiers.
+notes_conception: >-
+  Le roi sait que certains officiers protestent. Il croit qu'un avancement ou une
+  audience peut encore régler chaque cas. Il découvre qu'ils parlent au nom d'un
+  groupe le jour où la garde laisse entrer une délégation venue lui demander de
+  transmettre la couronne à son fils. **L'abdication peut sauver la dynastie pour
+  quelques mois et donner à ses adversaires le temps de décider s'ils en ont
+  encore besoin.**
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - militaire
+    - politique
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+entites:
+  personnages:
+    - louis-xvi
+    - louis-xv
+  lieux:
+    - chateau-de-versailles
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire de la fidélité personnelle le critère du commandement, et de l'état
+  d'esprit des officiers un rapport que seuls les favoris peuvent rendre.

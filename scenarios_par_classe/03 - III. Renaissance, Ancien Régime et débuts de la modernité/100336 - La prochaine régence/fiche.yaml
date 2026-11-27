@@ -1,0 +1,66 @@
+schema_version: 2
+numero: '100336'
+slug: la-prochaine-regence
+titre: La prochaine régence
+resume: >-
+  Le 10 mai 1774, Louis XVI gouverne avec le tempérament prêté à Charles II
+  d'Espagne : chacun négocie déjà sa place dans la succession. En juin 1789,
+  après la mort de son fils aîné, la reine et le comte de Provence négocient
+  séparément une régence, et des députés royalistes réclament une constitution.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: inspiration
+  auteur: Charles II d'Espagne
+  element: >-
+    Le tempérament politique d'un roi dont la fin de règne est déjà disputée par
+    les factions de cour et les puissances étrangères, transposé à Louis XVI.
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI succède à Louis XV avec le tempérament
+  politique prêté à Charles II d'Espagne à la fin de son règne, quand les
+  factions de cour et les puissances européennes disputaient déjà de sa
+  succession. En juin 1789, alors que les États généraux siègent et que son fils
+  aîné vient de mourir, Louis XVI laisse les partisans de Marie-Antoinette et
+  ceux du comte de Provence négocier séparément les conditions d'une éventuelle
+  régence pour le nouveau dauphin, âgé de quatre ans. Chaque camp entreprend de
+  gagner des ministres et des députés à ses conditions.
+notes_conception: >-
+  Le roi peut rester en bonne santé pendant toute la crise. Il suffit que les
+  gens qui devraient résoudre ses difficultés présentes commencent à négocier
+  leur place dans le prochain gouvernement. Des députés royalistes peuvent alors
+  réclamer une constitution pour que ni la reine ni Provence ne puissent
+  s'emparer de la régence à leur guise.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+    - satirique
+entites:
+  personnages:
+    - louis-xvi
+    - louis-xv
+    - marie-antoinette-d-autriche
+  lieux:
+    - chateau-de-versailles
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire d'une succession anticipée le vrai gouvernement : le roi règne encore,
+  mais ses ministres et ses députés travaillent déjà pour la régence.

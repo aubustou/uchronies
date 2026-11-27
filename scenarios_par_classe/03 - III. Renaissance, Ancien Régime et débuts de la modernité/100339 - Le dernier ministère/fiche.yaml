@@ -1,0 +1,64 @@
+schema_version: 2
+numero: '100339'
+slug: le-dernier-ministere
+titre: Le dernier ministère
+resume: >-
+  Le 10 mai 1774, Louis XVI concentre les arbitrages à la manière de Mohammad Reza
+  Pahlavi. En 1789, il appelle un réformateur tenu à l'écart, l'autorise à
+  négocier une constitution et quitte Versailles : le nouveau ministre obtient le
+  droit de parler au nom d'un roi dont la signature ne vaut plus rien.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: inspiration
+  auteur: Mohammad Reza Pahlavi
+  element: >-
+    Le départ du souverain après avoir confié le gouvernement à un homme issu de
+    l'opposition, transposé à Louis XVI en 1789.
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI succède à Louis XV avec le tempérament
+  politique prêté à Mohammad Reza Pahlavi, dernier shah d'Iran, qui quitte son
+  pays en janvier 1979 après avoir confié le gouvernement à un homme issu de
+  l'opposition. À la tête d'une monarchie française endettée, Louis XVI concentre
+  les arbitrages entre ses mains. Lorsque la crise des États généraux débouche sur
+  une contestation ouverte de son autorité en 1789, il appelle au gouvernement un
+  réformateur jusque-là tenu à l'écart, l'autorise à négocier une constitution et
+  quitte Versailles en présentant son départ comme provisoire.
+notes_conception: >-
+  Le nouveau ministre reçoit enfin le droit de négocier au nom du roi au moment où
+  la signature royale perd sa valeur. Il peut avoir un programme que les députés
+  auraient accepté six mois plus tôt. La première chose qu'ils lui demandent
+  désormais, c'est **qui répondra de ses engagements si Louis XVI décide de
+  rentrer**.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - tragique
+entites:
+  personnages:
+    - louis-xvi
+    - louis-xv
+  lieux:
+    - chateau-de-versailles
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Confier le gouvernement au réformateur que l'on écartait, au moment précis où la
+  signature royale cesse d'engager celui qui l'a donnée.

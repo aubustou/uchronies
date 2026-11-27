@@ -1,0 +1,66 @@
+schema_version: 2
+numero: '100337'
+slug: sa-majeste-recoit-a-onze-heures
+titre: Sa Majesté reçoit à onze heures
+resume: >-
+  Le 10 mai 1774, Louis XVI gouverne avec le tempérament prêté à Puyi : il garde
+  titre, maison et cour, et laisse l'Assemblée prendre les finances. Puis une
+  famille vient le remercier d'une pension qu'il n'a jamais accordée, et sa cour
+  commence à coûter cher à ceux qui la paient.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: inspiration
+  auteur: Puyi
+  element: >-
+    Le maintien d'un titre, d'une maison et d'une cour après la perte du pouvoir
+    réel, transposé à Louis XVI devant l'Assemblée nationale.
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI succède à Louis XV avec le tempérament
+  politique prêté à Puyi, dernier empereur de Chine, qui conserva son titre et sa
+  cour dans la Cité interdite après son abdication en 1912. Lorsque les députés
+  du tiers état se constituent en Assemblée nationale en juin 1789, Louis XVI
+  accepte que l'Assemblée prenne en main les finances et que les ministres
+  traitent directement avec elle, pourvu qu'il conserve son titre, sa maison et
+  la liberté de tenir sa cour à Versailles.
+notes_conception: >-
+  Les premiers mois peuvent être très paisibles pour lui. Il continue de recevoir
+  des solliciteurs et de promettre des secours. Puis une famille revient le
+  remercier pour une pension accordée en son nom. **C'est la première fois qu'il
+  en entend parler.** Si la cour finit par coûter trop cher à l'Assemblée, un
+  prince étranger peut lui proposer de lui rendre une couronne dont il choisira
+  lui-même les ministres.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - economique
+  tonalites:
+    - ambigue
+    - satirique
+entites:
+  personnages:
+    - louis-xvi
+    - louis-xv
+  lieux:
+    - chateau-de-versailles
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Séparer le titre de la souveraineté : le roi garde son nom et sa cour pendant
+  que l'Assemblée prend les finances, jusqu'à ce que la cour coûte plus cher que
+  le trône.

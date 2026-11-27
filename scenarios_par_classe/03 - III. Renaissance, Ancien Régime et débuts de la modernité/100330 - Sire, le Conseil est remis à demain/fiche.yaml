@@ -1,0 +1,106 @@
+schema_version: 2
+numero: '100330'
+slug: sire-le-conseil-est-remis-a-demain
+titre: Sire, le Conseil est remis à demain
+resume: >-
+  Le 10 mai 1774, Louis XVI hérite d'une monarchie endettée. Dès son avènement,
+  les lettres arrivent dans un autre ordre, les audiences sont reportées et les
+  hommes dont dépend une décision sont retenus ailleurs. En mai 1776, ce délai
+  sauve Turgot. En 1789, il laisse au roi le temps de reconnaître l'Assemblée.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: inspiration
+  oeuvre: Scénario 1528 - Le hasard n'est pas isotrope
+  element: >-
+    Le système de contrôle qui disperse une équipe de recherche par de bonnes
+    nouvelles, transposé de la parapsychologie des années 1970 à la cour de
+    Versailles.
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI succède à Louis XV à la tête d'une
+  monarchie française endettée, où les privilèges fiscaux font obstacle aux
+  réformes. À partir de son avènement, un système de contrôle infléchit en sa
+  faveur l'enchaînement d'événements ordinaires. Des lettres arrivent dans un
+  autre ordre, des audiences sont reportées et des personnes dont dépend une
+  décision se trouvent retenues ailleurs. En mai 1776, alors que les réformes de
+  Turgot lui ont valu de puissants adversaires à la cour, un report du Conseil
+  donne au ministre le temps d'obtenir une dernière audience. Louis XVI, qui
+  s'apprêtait à le renvoyer, lui accorde un sursis. Le même type de circonstances
+  favorables se reproduit aux moments où le roi risque de perdre toute
+  possibilité de compromis.
+
+  Louis XVI reste le même homme. Il a simplement, beaucoup plus souvent, le
+  temps de revenir sur une décision.
+notes_conception: |-
+  - **Les bonnes nouvelles font le travail.** Deux hommes devaient se retrouver
+    pour décider d'une démarche commune contre Turgot. L'un apprend qu'une charge
+    qu'il espérait depuis des années vient de se libérer. Il part aussitôt
+    présenter sa candidature. Quand les deux hommes se revoient, le roi a déjà
+    accordé son sursis.
+
+  - **En 1789, l'aide peut prendre la forme d'une mauvaise nouvelle pour Louis
+    XVI.** Une délégation parvient à lui parler avant la séance où il entend
+    faire plier les députés. Il apprend que des curés ont déjà rejoint le tiers
+    et qu'une partie de la noblesse s'apprête à suivre. Il a encore le temps de
+    reconnaître l'Assemblée et de négocier ce qui restera du pouvoir royal. La
+    concession lui coûte davantage qu'il ne voulait céder la veille et lui laisse
+    davantage qu'il ne pourrait sauver le lendemain.
+
+  - **L'aide est réelle dans la prémisse. La preuve reste hors de portée des
+    personnages.** Les lettres ont de vrais expéditeurs, les reports de bonnes
+    raisons. Un secrétaire peut relever les coïncidences et tenir pendant des
+    années le registre des affaires qui ont failli tourner autrement. À la fin,
+    il reçoit la place en province qu'il avait demandée bien avant de commencer
+    son registre. Il est ravi.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+    - satirique
+entites:
+  personnages:
+    - louis-xvi
+    - louis-xv
+    - anne-robert-jacques-turgot
+  lieux:
+    - chateau-de-versailles
+editorial:
+  question_centrale: >-
+    Que peut décider un roi lorsque les circonstances lui accordent toujours un
+    jour de plus, et que ce délai ne peut jamais être distingué du hasard ?
+  singularite: >-
+    Le caractère de Louis XVI ne change pas : c'est la conjoncture qui s'infléchit
+    autour de lui, et chaque décision repoussée redevient une réforme possible. La
+    réussite du règne tient à des réunions qui n'ont pas eu lieu.
+  conflit_structurant: >-
+    Un délai sauve le compromis et laisse intacte la cause du conflit : le
+    privilège survit d'autant mieux qu'on a eu le temps de ne pas le trancher, et
+    le roi attribue à sa patience un secours qu'il ne peut ni prouver, ni
+    remercier, ni refuser.
+  motifs:
+    - connaissance-interdite-par-retroaction
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire dépendre une réussite monarchique non du caractère du roi mais de la
+  conjoncture : le même homme, la même indécision, et un royaume où les
+  décisions arrivent toujours un jour plus tard. La branche mesure ce qu'un
+  délai vaut politiquement, et ce qu'il coûte de ne jamais pouvoir prouver
+  qu'on a été aidé.
