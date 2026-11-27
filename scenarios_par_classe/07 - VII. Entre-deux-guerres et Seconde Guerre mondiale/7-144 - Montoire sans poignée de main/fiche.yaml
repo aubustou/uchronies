@@ -59,7 +59,7 @@ editorial:
     Les familles des victimes et ceux qui recueillent leurs traces doivent
     établir, pièce par pièce, les actes accomplis sous l’autorité de Vichy.
   motifs:
-    - gardiens-de-continuite
+    - homme-providentiel
 relations:
   variantes: []
   scenarios_apparentes:
@@ -76,12 +76,15 @@ entites:
     - lucien-vaugarny
     - alain-vaugarny
     - claire-vaugarny
-    - pierre-fils-d-helene
+    - pierre-lederman
     - marcel-thiboust
     - odette-fallieres
     - charles-de-gaulle
+    - jean-moulin
+    - andre-malraux
     - francois-darlan
     - otto-abetz
+    - joachim-von-ribbentrop
     - joseph-darnand
     - paul-mongibeaux
     - andre-mornet
@@ -133,3 +136,5 @@ entites:
   lieux_libres:
   - Rue du Faubourg-du-Temple
   - Vendômois
+  organisations_libres:
+  - Propaganda-Abteilung

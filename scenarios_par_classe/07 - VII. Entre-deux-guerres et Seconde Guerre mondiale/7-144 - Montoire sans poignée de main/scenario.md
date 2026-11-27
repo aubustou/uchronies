@@ -58,7 +58,7 @@ Les Brossard, les Vaugarny et les Grinberg, ainsi que le greffier et l'assistant
 apparaissent plus tard, appartiennent à la fiction. Leurs documents de famille et le témoignage
 enregistré d'Émile suivent le sort imaginé de l'entrevue.
 
-Le jeudi 24 octobre 1940, devant le train d'Hitler, à la gare de Montoire-sur-le-Loir, Pétain voit le
+Le jeudi 24 octobre 1940, devant le train de Hitler, à la gare de Montoire-sur-le-Loir, Pétain voit le
 chancelier tendre la main. Il s'immobilise. Il laisse aux photographes le temps de comprendre qu'il voit
 lui aussi cette main. Il garde les bras baissés.
 
@@ -82,8 +82,12 @@ avoir vu la main partir la première. Il lui montre les deux mouvements au-dessu
 manche de sa cuiller.
 
 Le photographe allemand dispose de plusieurs vues exploitables. Sur la plus nette, les deux hommes sont
-déjà tournés vers le train. Sur une autre, l'espace qui les sépare est plus lisible. Les responsables de
-la diffusion retiennent la première. Le public reçoit une image de l'entrevue. Les personnes qui peuvent
+déjà tournés vers le train. Sur une autre, l'espace qui les sépare est plus lisible. Côté allemand,
+personne n'a intérêt à publier l'affront fait au chancelier, ni à le démentir. Ribbentrop et l'ambassadeur
+Otto Abetz, présents sur le quai, veulent garder Vichy dans la collaboration : un incident rendu public
+obligerait Hitler à punir ce qu'il a choisi d'ignorer. À Paris, la Propaganda-Abteilung, qui contrôle la
+presse de la zone occupée, fait présenter une entrevue courtoise et sans commentaire. La première vue est
+retenue parce qu'elle ne montre rien. Le public reçoit une image de l'entrevue. Les personnes qui peuvent
 raconter ce qui précède l'image sont peu nombreuses et ne s'accordent bientôt plus sur les mots exacts.
 
 Dans le wagon, Laval prend des notes en laissant une marge sur sa feuille. Lorsqu'il est question de
@@ -140,8 +144,9 @@ moins bien quel nom écrire sous une dictée.
 
 Le 13 décembre, Pétain renvoie Laval. La lutte d'autorité au sein du gouvernement et la volonté du
 maréchal de rester maître de ses ministres pèsent bien plus que le différend de politesse d'octobre.
-L'ambassadeur Otto Abetz intervient auprès des Français. À Vichy, on mesure vite combien la destitution
-d'un homme irrite davantage Berlin que le geste sur le quai.
+Le 16 décembre, Otto Abetz arrive à Vichy sous escorte armée et obtient que Laval soit libéré. À Vichy,
+on mesure vite combien la destitution d'un homme irrite davantage Berlin que le geste sur le quai, que la
+diplomatie allemande a choisi de traiter comme un incident de protocole sans suite.
 
 La rumeur locale change pourtant la manière dont certains partisans de Pétain expliquent ce renvoi. On
 retrouve dans les conversations le même homme qui aurait refusé une main et congédié un ministre trop
@@ -204,7 +209,7 @@ en voyant l'étoile sur le manteau. Elle revient avec les achats et les pose à 
 
 La Relève commence aussi en juin. L'annonce selon laquelle un prisonnier doit rentrer pour trois
 volontaires partis travailler en Allemagne fait courir les mêmes nombres dans les journaux et les
-familles. Émile les entend à la gare. Il recommande à Lucien Vaugarny de rester prudent quand un
+familles. Émile les entend à la gare. Il recommande au jeune livreur de journaux de rester prudent quand un
 recruteur lui parle de ce départ comme d'un échange entre hommes libres.
 
 ### Une adresse à recopier
@@ -307,7 +312,7 @@ lui donner. Elle la garde quelque temps et finit par s'en servir.
 ## La Haute Cour
 
 Pétain rentre en France en avril et se constitue prisonnier. Son procès s'ouvre le 23 juillet devant la
-Haute Cour de justice, à Paris. Pierre Mongibeaux préside. Le procureur général André Mornet soutient
+Haute Cour de justice, à Paris. Paul Mongibeaux préside. Le procureur général André Mornet soutient
 l'accusation. La défense, où plaide Jacques Isorni, insiste sur les intentions de l'accusé et sur les
 contraintes subies par un chef qui dit avoir protégé la population.
 
@@ -454,7 +459,7 @@ l'emprunter pour une rédaction scolaire sur la guerre. Berthe choisit plutôt u
 Lucien qu'il lui a permis de conserver. Il y remercie sa mère d'avoir envoyé du tabac. La nièce devra
 expliquer elle-même pourquoi le tabac compte.
 
-Au buffet de la gare, on raconte qu'Hitler a laissé sa main en l'air pendant une minute. Émile rétablit
+Au buffet de la gare, on raconte que Hitler a laissé sa main en l'air pendant une minute. Émile rétablit
 la durée en montrant un geste bref. On demande à quelqu'un de recommencer avec plus de lenteur, afin que
 le client assis au bout du comptoir voie bien. Dès que le récit demande un public, la minute prend
 l'avantage.
@@ -667,7 +672,8 @@ Pierre reçoit de sa mère l'autorisation de faire numériser la carte. Il la lu
 transparente. Elle la sort pour vérifier qu'il n'a pas collé de ruban adhésif sur un angle. Tout ce
 qu'elle pourra montrer ensuite dépend du soin ordinaire avec lequel quelqu'un aura manipulé ce rectangle.
 
-[Conseil d'État, décisions sur la responsabilité de l'État et les persécutions](https://www.conseil-etat.fr/site/actualites/21-mars-6-decisions-qui-illustrent-le-role-du-juge-administratif-dans-la-lutte-contre-le-racisme-et-l-antisemitisme)
+[Conseil d'État, arrêt Papon du 12 avril 2002](https://www.legifrance.gouv.fr/ceta/id/CETATEXT000008087555)
+et [avis Hoffman-Glemane du 16 février 2009](https://www.conseil-etat.fr/decisions-de-justice/jurisprudence/les-grandes-decisions-depuis-1873/conseil-d-etat-16-fevrier-2009-hoffman-glemane)
 
 # XI. 2010–2018 — Une image disponible
 
@@ -691,12 +697,12 @@ prêtées, avec des horaires réduits. L'accord coûte du travail à des bénév
 ## La légende voyage seule
 
 Un recadrage de l'image du quai circule sur les réseaux sociaux au moment du centenaire. Il laisse voir
-les bras de Pétain et coupe une partie du train. Les personnes qui reprennent l'image ajoutent sous le
-négatif des mots qu'elles présentent comme la déclaration exacte du maréchal. Certaines les ont lus la
+les bras de Pétain et coupe une partie du train. Les personnes qui reprennent l'image ajoutent sous
+l'image des mots qu'elles présentent comme la déclaration exacte du maréchal. Certaines les ont lus la
 veille sous la photographie qu'elles diffusent.
 
 Claire Vaugarny, petite-fille de Lucien et chargée de documentation dans un équipement culturel
-départemental, dispose de l'enregistrement complet d'Émile par son père. Elle publie la transcription de
+départemental, dispose de l'enregistrement complet qu'Alain, son père, a fait d'Émile. Elle publie la transcription de
 la réponse sur la distance et les paroles inaudibles. Une personne lui reproche de supprimer des mots que
 son propre document ne contient pas.
 
@@ -710,8 +716,8 @@ nouveau Pétain. Les ministères peuvent préparer la place du commandement de 1
 centenaire. Chaque fois qu'on annonce un hommage à un homme, il faut dire quelle autorité signe et quel
 siècle entre avec lui dans la salle.
 
-À Montoire, la petite association historique reçoit trois fois plus de demandes de reproduction durant
-une semaine ordinaire d'automne. Le trésorier pense pouvoir financer de nouveaux classeurs. Le courrier
+À Montoire, la petite association historique reçoit en une semaine trois fois plus de demandes de
+reproduction qu'au cours d'une semaine ordinaire d'automne. Le trésorier pense pouvoir financer de nouveaux classeurs. Le courrier
 de protestation, lui, prend du temps et n'apporte rien à la caisse. Lors de l'assemblée suivante, il
 demande s'il faut facturer aussi la recherche des références.
 
@@ -726,9 +732,10 @@ le jeudi si quelqu'un peut le remplacer pour aller chercher sa femme.
 
 Les objets retenus tiennent sur deux murs et dans une vitrine. Il y a une reproduction du cliché, la
 transcription d'un extrait du discours du 30 octobre, le relevé du verdict de 1945 et la reproduction de
-la carte professionnelle d'Isaac Grinberg. Pierre a accepté le prêt après avoir demandé quelle lumière
-atteindrait le papier. Claire lui a dit qu'une copie serait suffisante. Il a apporté l'original le jour
-de l'installation pour qu'elle voie le format réel.
+la carte professionnelle d'Isaac Grinberg. Pierre Lederman, le fils d'Hélène, a accepté qu'on reproduise
+la carte après avoir demandé quelle lumière atteindrait le papier. Claire lui a dit qu'une copie
+suffirait et que l'original resterait chez lui. Il l'a tout de même apporté le jour de l'installation
+pour qu'elle voie le format réel.
 
 Le descendant d'un prisonnier propose une lettre qui aurait été écrite après l'annonce de Montoire. Elle
 porte une date du début d'octobre. Claire la feuillette avec lui. Ils finissent par l'utiliser dans une
@@ -776,7 +783,7 @@ Pierre repart avec l'original de la carte et une copie du cartel. Chez lui, il l
 transparente de sa mère. Il dispose désormais de trois descriptions du même travail, celle de
 l'administration, celle d'Hélène et celle que la salle a imprimée.
 
-Claire rembourse ses titres de transport sur le budget prévu pour l'accrochage. En faisant les comptes,
+Claire fait rembourser à Pierre ses titres de transport sur le budget prévu pour l'accrochage. En faisant les comptes,
 elle découvre qu'il manque une date au justificatif. Pierre, qui prend le train peu souvent, lui envoie
 sa réservation et la remercie par deux lignes. Dans l'enveloppe, le prix du billet figure à côté de la
 date. Claire entre les deux dans le tableau de dépenses de la mairie.
@@ -852,4 +859,4 @@ barré le nom.
 
 Lorsque la salle ferme, le cliché de Montoire reste au mur. La carte originale, elle, est rentrée chez
 Pierre. Le lendemain, un visiteur pourra lire les lettres à travers le trait rouge. Claire a fait tirer
-la copie à la taille du document pour que les deux prénoms tiennent sur la même ligne.
+la copie à la taille du document pour que les deux prénoms restent lisibles l'un sous l'autre.
