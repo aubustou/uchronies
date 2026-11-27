@@ -31,13 +31,13 @@ Elle oppose plus profondément ceux qui demandent comment empêcher le vainqueur
 Dans l'histoire réelle, le projet de *Dune* préparé par Alejandro Jodorowsky dans les années 1970 ne dépasse pas la préproduction.
 Ses dessins et ses artistes influencent ensuite plusieurs œuvres majeures, mais aucune trilogie de Jodorowsky ne façonne la culture de masse.
 
-Dans la branche ouverte par le scénario 820, Michel Seydoux obtient le 18 juin 1975 que Jodorowsky transforme son film-monstre en une trilogie produisible.
+Dans la branche ouverte par le scénario 8-18, Michel Seydoux obtient le 18 juin 1975 que Jodorowsky transforme son film-monstre en une trilogie produisible.
 *Dune* paraît en 1976, *Dune II : Muad'Dib* en 1978 et *Dune III : L'Empire du sable* en 1981.
 
 Le premier film associe les images de Moebius, Chris Foss, H. R. Giger et Dan O'Bannon à une science-fiction populaire, rituelle et volontairement inconfortable.
 Le troisième refuse de célébrer Paul Atréides : son pouvoir provoque des guerres qu'il ne maîtrise plus et sa victoire ne referme rien.
 
-Dans la branche ouverte par le scénario 821, Caméra One accepte en septembre 1977 une avance sur les produits dérivés de *Dune II*.
+Dans la branche ouverte par le scénario 8-19, Caméra One accepte en septembre 1977 une avance sur les produits dérivés de *Dune II*.
 Les jouets rendent les factions et les machines lisibles pour les enfants, tout en révélant les ateliers sous-traitants, les peintures toxiques et la fragilité des droits des artistes.
 
 *Star Wars* sort toujours en 1977 et connaît un succès considérable.

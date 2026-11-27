@@ -5,7 +5,7 @@
 À l’automne 1977, les enfants américains qui ne trouvent pas encore de figurines *Star Wars* reçoivent des bons de commande et la promesse d’un avenir en plastique.
 À Paris, cette pénurie est étudiée avec une attention presque religieuse dans les bureaux de Caméra One.
 
-Le premier *Dune* de Jodorowsky, sorti l’année précédente dans la branche ouverte par le scénario 820, a prouvé qu’une science-fiction franco-mexicano-italienne peut remplir des salles.
+Le premier *Dune* de Jodorowsky, sorti l’année précédente dans la branche ouverte par le scénario 8-18, a prouvé qu’une science-fiction franco-mexicano-italienne peut remplir des salles.
 Il n’a pas prouvé qu’elle peut payer sans cesse les décors, les maquettes et les retards d’un second film.
 
 Les producteurs regardent donc moins le récit limpide de George Lucas que les silhouettes noires des TIE Fighters, les ailes des X-Wing et les emballages que les détaillants savent empiler.
@@ -41,7 +41,7 @@ La demande est si forte que les premiers acheteurs américains reçoivent parfoi
 Cette économie ne naît pas du néant : les jouets liés à la télévision, aux bandes dessinées et aux films existent déjà.
 
 Elle change d’échelle parce que les personnages ont des contours simples, des rôles lisibles et une continuité qui appelle de nouveaux achats.
-Dans la branche du scénario 820, Michel Seydoux obtient le 18 juin 1975 que Jodorowsky accepte une trilogie filmable.
+Dans la branche du scénario 8-18, Michel Seydoux obtient le 18 juin 1975 que Jodorowsky accepte une trilogie filmable.
 
 Le premier *Dune* sort en 1976, rencontre un succès mondial assez net pour déclencher une suite et impose un imaginaire visuel où Moebius, Foss et Giger ne sont plus inconnus du grand public.
 *Dune II : Muad’Dib* est alors engagé, mais son budget, ses contrats internationaux et son calendrier restent fragiles.
@@ -862,7 +862,7 @@ Il a laissé une culture où même l’empire le plus rentable doit feindre de l
 
 # État final — 13 août 2026
 
-Au 13 août 2026, la trilogie *Dune* de Jodorowsky, sortie en 1976, 1978 et 1981 dans la branche issue du scénario 820, reste une œuvre franco-mexicano-italienne mondialement connue, mais juridiquement fragmentée entre les héritiers de Frank Herbert, les sociétés de production et les ayants droit de ses créateurs visuels.
+Au 13 août 2026, la trilogie *Dune* de Jodorowsky, sortie en 1976, 1978 et 1981 dans la branche issue du scénario 8-18, reste une œuvre franco-mexicano-italienne mondialement connue, mais juridiquement fragmentée entre les héritiers de Frank Herbert, les sociétés de production et les ayants droit de ses créateurs visuels.
 
 Ses figurines, ses véhicules et ses décors ont fait de l’esthétique de Moebius, Foss et Giger une partie durable de la culture d’enfance occidentale et japonaise, sans leur donner à eux-mêmes une souveraineté complète sur ces usages.
 

@@ -25,7 +25,7 @@ Les études et prestations de la CGRM pour Kourou sont fictives. Le récit ne lu
 
 ## Continuité du cycle et inventions narratives
 
-La réussite panaméenne, la CGRM de 1924, son statut de 1936, la Charte de Marseille de 1948, le traité de Colón de 1961 et le nom de CUI adopté en 1967 proviennent du scénario 514. Les souverainetés et contrats du futur passage orbital renvoient au scénario 1602. Ce sont des éléments uchroniques, non des faits historiques.
+La réussite panaméenne, la CGRM de 1924, son statut de 1936, la Charte de Marseille de 1948, le traité de Colón de 1961 et le nom de CUI adopté en 1967 proviennent du scénario 5-14. Les souverainetés et contrats du futur passage orbital renvoient au scénario 16-2. Ce sont des éléments uchroniques, non des faits historiques.
 
 Europexpress, le mandat confié à la compagnie en 1957, ses conventions, ses réunions internes, ses incidents de réservation, ses annexes panaméennes et ses études portuaires déploient la prémisse de la fiche 830. Les mécanismes sont des reconstitutions plausibles, pas des procédures TEE attestées mot pour mot.
 

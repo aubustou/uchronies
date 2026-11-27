@@ -46,7 +46,7 @@ Au début du XXIe siècle, aucun matériau produit industriellement ne permet pa
 
 L’ascenseur spatial demeure une proposition théorique.
 
-## L’héritage du scénario n°514
+## L’héritage du scénario n°5-14
 
 Dans cette chronologie, la France a développé depuis la réussite du canal de Panama une culture politique particulière. Elle préfère contrôler les passages, les normes, les assurances et les systèmes techniques plutôt que conquérir directement les territoires.
 

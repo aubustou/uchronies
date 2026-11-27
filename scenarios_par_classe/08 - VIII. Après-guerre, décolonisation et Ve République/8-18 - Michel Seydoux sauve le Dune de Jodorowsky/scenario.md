@@ -863,7 +863,7 @@ Le 15 octobre 1990, au MIPCOM de Cannes, Seydoux accepte pourtant une licence co
 Les trois soirées coordonnées de la fin octobre, accompagnées d'une cassette intégrale et de son livret critique, font passer cette culture de collectionneurs à une audience mondiale au moment de la guerre du Golfe.
 
 L'accord ne rassemble pas définitivement les droits : il suspend leur morcellement pour l'opération, puis les distributeurs et les ayants droit retrouvent leurs territoires, leurs versions et leurs intérêts divergents.
-Il fournit seulement le rendez-vous collectif qui permettra, dans la branche du scénario 1019, à la trilogie de devenir le vocabulaire populaire de la méfiance envers le vainqueur.
+Il fournit seulement le rendez-vous collectif qui permettra, dans la branche du scénario 10-18, à la trilogie de devenir le vocabulaire populaire de la méfiance envers le vainqueur.
 
 En 1994, Seydoux et Jodorowsky s'opposent publiquement sur une première réédition vidéo européenne, le premier voulant préserver le montage distribué et le second réintroduire des visions retirées avant Cannes.
 Le compromis de cette année-là réserve les scènes écartées à un supplément, sans prétendre réécrire le film de 1976.

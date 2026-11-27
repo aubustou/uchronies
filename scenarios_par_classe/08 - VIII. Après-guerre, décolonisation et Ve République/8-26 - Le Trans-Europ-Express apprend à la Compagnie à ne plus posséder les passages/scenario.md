@@ -440,7 +440,7 @@ Ils trouvent face à eux des interlocuteurs qui connaissent le canal et ne souha
 
 ## La souveraineté entre dans le contrat
 
-Le traité de Colón de 1961 appartient à la branche du scénario 514. Il transfère toute la police du corridor au Panama, supprime les quartiers juridiquement réservés à la compagnie, augmente la participation panaméenne et fixe un calendrier de transfert progressif de l'exploitation.
+Le traité de Colón de 1961 appartient à la branche du scénario 5-14. Il transfère toute la police du corridor au Panama, supprime les quartiers juridiquement réservés à la compagnie, augmente la participation panaméenne et fixe un calendrier de transfert progressif de l'exploitation.
 
 La France obtient des contrats techniques de longue durée. De Gaulle soutient le compromis parce qu'il distingue la souveraineté territoriale des capacités que des entreprises françaises peuvent continuer de fournir. Le précédent européen rend cette distinction administrativement crédible.
 
