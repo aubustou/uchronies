@@ -1,0 +1,61 @@
+schema_version: 2
+numero: "15-61"
+slug: la-douzieme-planete
+titre: La douzième planète
+resume: >-
+  Les récits de Nibiru ont un fondement matériel : la planète décrite par Sitchin existe et sa civilisation a visité la Terre. En mai 2003, un passage rapproché conforme à la prédiction de Lieder déclenche des perturbations géophysiques majeures.
+date_divergence: '1976'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    Nibiru et ses visites anciennes précèdent le livre de Sitchin de 1976 ; les annonces de Lieder commencent en 1995 et la catastrophe propre à cette branche survient en mai 2003.
+source_idee:
+  type: inspiration
+  auteur: Zecharia Sitchin et Nancy Lieder
+  oeuvre: The 12th Planet et annonces de ZetaTalk sur mai 2003
+  element: >-
+    Rendre matériellement exactes, dans un univers alternatif, les affirmations précisées par la prémisse.
+premisse_complete: >-
+  En 1976, aux États-Unis, Zecharia Sitchin publie The 12th Planet, ouvrage interprétant des traditions mésopotamiennes comme le témoignage de l’existence d’une planète appelée Nibiru, parcourant une orbite très allongée autour du Soleil avec une période d’environ 3 600 ans et liée à une ancienne civilisation extraterrestre. À partir de 1995, Nancy Lieder diffuse sur son site ZetaTalk des affirmations concernant une planète inconnue, assimilée à Nibiru, dont le passage provoquerait une catastrophe terrestre en mai 2003. Dans cette histoire alternative, Nibiru existe effectivement, la civilisation extraterrestre décrite par Sitchin a visité la Terre et l’astre revient à proximité de notre planète en mai 2003, provoquant de graves perturbations gravitationnelles et géophysiques que les autorités scientifiques n’avaient pas anticipées.
+notes_conception: >-
+  - Reconstituer la trajectoire orbitale de Nibiru et ses effets sur le Système solaire.
+
+  - Déterminer l’histoire et les capacités de la civilisation extraterrestre associée à cet astre.
+
+  - Explorer les conséquences d’un passage rapproché sur les marées, la tectonique, les climats et la rotation terrestre.
+
+  - Analyser les réactions scientifiques et gouvernementales aux observations précédant mai 2003.
+
+  - Développer les effets de la catastrophe sur les sociétés humaines, les États et l’économie mondiale.
+
+  - Distinguer les publications de Sitchin, les prédictions de Lieder et les théories ultérieures de l’apocalypse de 2012, sans attribuer à l’un les affirmations de l’autre.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Seules les affirmations retenues dans sa prémisse deviennent matériellement exactes ; leur auteur ne devient ni omniscient ni automatiquement légitime. Toute extension documentaire doit être vérifiée avant de modifier la réalité alternative. Les notes développent les conséquences sans fournir de condition indispensable à la compréhension de la prémisse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - politique
+  - sociale
+  tonalites:
+  - tragique
+editorial:
+  question_centrale: >-
+    Comment préparer une catastrophe réelle lorsque les seuls annonciateurs disponibles défendent des récits que la science rejette ?
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages: []
+  personnages_libres:
+  - Zecharia Sitchin
+  - Nancy Lieder

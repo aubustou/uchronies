@@ -1,0 +1,51 @@
+schema_version: 2
+numero: "11-9"
+slug: la-france-subit-son-11-septembre
+titre: La France subit son 11-Septembre
+resume: Le 16 septembre 2004, trois avions détournés frappent Paris et Strasbourg. La riposte installe une France sécuritaire, frontalière et engagée pendant vingt ans dans une guerre maghrébine sans victoire définissable.
+date_divergence: '2004-09-16'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: Le 16 septembre 2004, plusieurs avions détournés frappent simultanément la tour Eiffel, La Défense et le Parlement européen à Strasbourg. Le gouvernement proclame l’état d’urgence, rétablit les contrôles aux frontières et lance une intervention militaire massive au Maghreb. Les attentats produisent une France sécuritaire, militarisée et durablement engagée dans une guerre extérieure impossible à gagner.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_revision: '2026-09-12'
+classement:
+  classe: XI
+  periode: La France des années 2000
+  plausibilite: historique
+  echelle: europeenne
+  dominantes: [politique, militaire, sociale, institutionnelle]
+  tonalites: [tragique, ambigue]
+lieux_divergence:
+  - nom: "Tour Eiffel"
+    commune: "Paris"
+    pays: "France"
+    latitude: 48.8584
+    longitude: 2.2945
+  - nom: "La Défense"
+    commune: "Puteaux"
+    pays: "France"
+    latitude: 48.8925
+    longitude: 2.2380
+  - nom: "Parlement européen"
+    commune: "Strasbourg"
+    pays: "France"
+    latitude: 48.5974
+    longitude: 7.7695
+entites:
+  personnages:
+    - jacques-chirac
+    - dominique-de-villepin
+    - nicolas-sarkozy
+  organisations:
+    - parlement-europeen
+    - presidence-de-la-republique-francaise
+relations:
+  variantes: []
+  scenarios_apparentes: []

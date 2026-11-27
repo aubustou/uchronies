@@ -1,0 +1,57 @@
+schema_version: 2
+numero: "16-5"
+slug: l-empire-des-rails
+titre: L’Empire des rails
+resume: Après la fermeture des mers, les nouvelles routes de la soie deviennent le système circulatoire principal de l’économie mondiale.
+date_divergence: '2032'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: Cyberpunk 2077
+  support: jeu_video
+  element: Mines navales autonomes autoréplicantes
+premisse_complete: Les nouvelles routes de la soie deviennent le système circulatoire principal de l’économie mondiale. Les gares de triage et les changements d’écartement prennent la valeur stratégique des anciens détroits.
+notes_conception: |-
+  ## Place dans le cycle
+
+  Cette fiche dépend du cycle chronologique *La fin de la mer libre*. Elle prolonge `la-derniere-route-maritime` (*La dernière route maritime*) et doit préparer `les-etats-corridors` (*Les États-corridors*).
+
+  ## Fonction du scénario
+
+  Le rail ne remplace pas physiquement tout le fret maritime. Il récupère d’abord ce qui justifie son coût : composants industriels, produits manufacturés, pièces détachées, médicaments, électronique, cargaisons dont une semaine de retard coûte très cher. Les vracs lourds se régionalisent, deviennent hors de prix ou continuent par mer sous forte contrainte.
+
+  Le scénario raconte donc moins « tous les bateaux deviennent des trains » que **le commerce critique devient ferroviaire**.
+
+  ## Les nouveaux détroits
+
+  Le héros du monde n’est plus le grand port mais le triage. Les gares de rupture de charge sont les nouveaux Suez. Une grue en panne à la frontière kazakhe peut interrompre davantage de production européenne qu’une grève portuaire d’autrefois.
+
+  Faire apparaître une véritable hiérarchie : **voie → gare → triage → rupture d’écartement → corridor → terminal continental.**
+
+  Les horaires deviennent de la géopolitique. Une entreprise peut attendre trois semaines un sillon ferroviaire. Les États commencent à réserver des trains prioritaires aux médicaments, aux composants militaires ou aux semi-conducteurs.
+
+  Il faut une scène emblématique : une cargaison débarquée du dernier convoi maritime met quinze jours à traverser l’océan, puis reste immobilisée trente-six heures parce qu’un terminal ferroviaire refuse sa priorité. **On a vaincu les Houthis pour se retrouver entre les mains d’un chef de gare.**
+
+  ## Conséquences françaises et sociales
+
+  Faire sentir la renaissance des villes ferroviaires, le déclin des ports maritimes, l’enrichissement de villes continentales autrefois périphériques, le recrutement massif de cheminots et le nouveau prestige des ingénieurs réseau.
+
+  Pour la France : recul relatif de Marseille et du Havre comme portes du monde, montée de Strasbourg, Lyon et des grands axes européens. SNCF Réseau devient une institution beaucoup plus stratégique qu’avant 2032.
+
+  ## Fin du scénario
+
+  Tout fonctionne. C’est précisément le problème. Puisque quelques corridors terrestres sont devenus indispensables, les pays qu’ils traversent comprennent qu’ils possèdent quelque chose de mieux qu’un gisement. On passe à `les-etats-corridors`.
+
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+editorial:
+  motifs: []
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Étudier les conséquences de la disparition de la mer comme infrastructure fiable.

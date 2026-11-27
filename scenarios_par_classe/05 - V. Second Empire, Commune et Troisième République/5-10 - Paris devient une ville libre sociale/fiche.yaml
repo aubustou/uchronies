@@ -1,0 +1,52 @@
+schema_version: 2
+numero: "5-10"
+slug: paris-devient-une-ville-libre-sociale
+titre: Paris devient une ville libre sociale
+resume: Versailles ne peut reprendre Paris et la Commune ne peut conquérir la France. Après plusieurs mois, les deux camps négocient.
+date_divergence: '1871'
+entites:
+  personnages:
+  - adolphe-thiers
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Versailles échoue à reprendre immédiatement Paris, mais Paris ne peut pas conquérir la France. Après plusieurs mois de blocus, les deux camps négocient.
+
+
+  La capitale conserve une autonomie exceptionnelle : conseil élu, garde municipale, propriété collective de certains services, écoles laïques et droit du travail avancé. En échange, elle reconnaît l’Assemblée nationale et abandonne l’idée de révolution générale.
+
+
+  Paris devient une **ville libre sociale** à l’intérieur de la République française, comparable à un canton autonome ou à une cité-État fédérée.
+
+
+  Cette anomalie change tout le développement français : les lois sociales sont expérimentées à Paris avant d’être étendues au reste du pays, tandis que les gouvernements conservateurs craignent en permanence que la capitale ne fasse sécession.
+
+
+  La plus riche pour une grande fresque serait probablement la quatrième : **Paris, Lyon, Marseille et Saint-Étienne constituent une Fédération des communes, face à une République versaillaise appuyée sur les campagnes**. Cela permet une véritable guerre civile, des frontières mouvantes, des interventions étrangères et deux conceptions concurrentes de la France.
+
+
+  ---
+
+
+  # V. Scénario développé : Napoléon III libéré par les Allemands
+
+
+  Tu as raison : **c’est probablement l’une des meilleures divergences possibles autour de la Commune**. Le calendrier historique semble presque préparé pour elle.
+
+
+  La Commune débute le **18 mars 1871**. Napoléon III, prisonnier à Wilhelmshöhe depuis Sedan, est libéré par les Allemands le **19 mars** et part dès le lendemain rejoindre Eugénie en Angleterre. Autrement dit, Bismarck remet réellement l’ancien empereur en circulation au moment précis où la France entre dans une nouvelle guerre civile. ([napoleon.org](https://www.napoleon.org/en/history-of-the-two-empires/articles/camden-place-chislehurst-uk-the-last-home-of-napoleon-iii/?utm_source=chatgpt.com))'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+editorial:
+  motifs:
+    - ordre-et-liberte-liberte-et-ordre
+relations:
+  variantes: []
+  scenarios_apparentes: []

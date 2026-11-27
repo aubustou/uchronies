@@ -1,0 +1,61 @@
+schema_version: 2
+numero: "15-68"
+slug: les-illuminati-nont-jamais-disparu
+titre: Les Illuminati n’ont jamais disparu
+resume: >-
+  En 1785, Weishaupt prépare la survie clandestine des Illuminati avant leur interdiction en Bavière. Dispersé en Europe, l’ordre place progressivement ses initiés au pouvoir et devient une organisation internationale que ses idéaux émancipateurs ne protègent pas de la domination.
+date_divergence: '1785'
+precision_date: annee
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    L’ordre fondé en 1776 survit aux interdictions de 1785 grâce à une réorganisation clandestine ; son pouvoir international se construit ensuite.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1785, dans l’électorat de Bavière, le prince-électeur Charles-Théodore interdit les sociétés secrètes, notamment l’ordre des Illuminati, fondé à Ingolstadt en 1776 par le professeur Adam Weishaupt pour diffuser les idéaux radicaux des Lumières et influencer les institutions politiques. Dans cette histoire alternative, Weishaupt prépare clandestinement la survie de son organisation avant les interdictions : les Illuminati abandonnent leurs structures publiques, dispersent leurs membres dans plusieurs pays européens et poursuivent secrètement leur objectif de placer leurs initiés aux principaux postes de pouvoir. Au cours des siècles suivants, l’ordre devient progressivement une organisation internationale capable d’orienter des décisions politiques majeures sans révéler son existence.
+notes_conception: >-
+  - Reconstituer la continuité institutionnelle entre l’ordre bavarois et ses branches internationales.
+
+  - Explorer les relations avec la Révolution française, les guerres napoléoniennes, les révolutions de 1848 et la formation des États modernes.
+
+  - Déterminer les moyens de recrutement, de communication et de contrôle de ses membres.
+
+  - Étudier les conflits entre les idéaux émancipateurs des fondateurs et les intérêts d’une organisation devenue puissante.
+
+  - Explorer le paradoxe d’une société vouée à libérer l’humanité qui finit par lui dissimuler les véritables centres de décision.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. La fondation des Illuminati et les interdictions bavaroises sont les points d’appui historiques ; la survie institutionnelle de l’ordre après 1785 et sa coordination internationale sont contrefactuelles. Leur efficacité doit être reconstruite au fil des générations, sans attribuer à l’ordre tous les bouleversements politiques ultérieurs.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  - culturelle
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Une société vouée à libérer l’humanité peut-elle conserver cet idéal en lui dissimulant les véritables centres de décision ?
+entites:
+  personnages: []
+  personnages_libres:
+  - Adam Weishaupt
+  organisations:
+  - illuminati-de-baviere
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Ingolstadt, Bavière
+  latitude: 48.765
+  longitude: 11.424

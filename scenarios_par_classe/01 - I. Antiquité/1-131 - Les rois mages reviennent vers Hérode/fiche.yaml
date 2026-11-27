@@ -1,0 +1,42 @@
+schema_version: 2
+numero: "1-131"
+slug: les-rois-mages-reviennent-vers-herode
+titre: Les rois mages reviennent vers Hérode
+resume: >-
+  Dans cette version, ils reviennent au palais après avoir vu Jésus et offrent de conduire
+  Hérode auprès de lui, persuadés que le roi veut, comme il le leur a dit, lui rendre
+  hommage. Hérode les prend au mot. Il se rend à Bethléem avec eux et fait emmener Jésus
+  et ses parents à sa cour, où l’enfant grandira sous sa garde.
+date_divergence: "-0005"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 6–4 av. J.-C., à Jérusalem, Hérode le Grand charge des mages venus d’Orient de retrouver à Bethléem l’enfant qu’ils désignent comme le roi des Juifs, puis de lui indiquer où il demeure. Dans l’Évangile selon Matthieu, un songe avertit les mages de rentrer chez eux par un autre chemin. Dans cette version, ils reviennent au palais après avoir vu Jésus et offrent de conduire Hérode auprès de lui, persuadés que le roi veut, comme il le leur a dit, lui rendre hommage. Hérode les prend au mot. Il se rend à Bethléem avec eux et fait emmener Jésus et ses parents à sa cour, où l’enfant grandira sous sa garde.
+notes_conception: |-
+  Ce qui sauve provisoirement Jésus, c’est que les mages tiennent à assister à l’hommage. Hérode peut difficilement leur faire fête à Jérusalem, les suivre à Bethléem et tuer l’enfant sous leurs yeux. En prenant sa famille sous sa protection, il obtient des témoins qui raconteront de bonne foi, jusque dans leur pays, combien le roi de Judée s’est montré généreux.
+
+  Hérode meurt peu après. Au palais, quelqu’un doit alors décider quoi faire d’un petit garçon que le roi entretenait à ses frais et qu’une ambassade étrangère est venue saluer. **Les mages croyaient avoir trouvé un roi. Leur visite vient de faire de Jésus un prétendant.**
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - tragique
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "5-31"
+slug: pas-detat-personnel-de-leopold-ii
+titre: Pas d’État personnel de Léopold II
+resume: Les puissances refusent qu’un immense territoire devienne domaine privé royal.
+date_divergence: '1885'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Lors du partage colonial de l’Afrique centrale dans les années 1880, les puissances européennes refusent que le bassin du Congo devienne la possession personnelle de Léopold II et imposent une administration internationale ou publique contrôlée.
+notes_conception: >-
+  Modifier la formation de l’État congolais dès son origine sans supprimer le colonialisme.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

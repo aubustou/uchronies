@@ -1,0 +1,40 @@
+schema_version: 2
+numero: "1-121"
+slug: jesus-de-babylone
+titre: Jésus de Babylone
+resume: >-
+  Vers 4 av. J.-C., Joseph et Marie quittent la Judée avec Jésus pour rejoindre des
+  parents en Babylonie, sous domination parthe. Jésus grandit à Néhardéa, dans une
+  communauté juive dont les ancêtres vivent en Mésopotamie depuis des générations. Vers
+  30, au départ d’un groupe de pèlerins pour Jérusalem, il prononce son premier prêche
+  devant ceux qui restent.
+date_divergence: "-0004"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 4 av. J.-C., Joseph et Marie quittent la Judée avec Jésus pour rejoindre des parents en Babylonie, sous domination parthe. Jésus grandit à Néhardéa, dans une communauté juive dont les ancêtres vivent en Mésopotamie depuis des générations. Vers 30, au départ d’un groupe de pèlerins pour Jérusalem, il prononce son premier prêche devant ceux qui restent. Il leur demande de raconter à leurs enfants pourquoi leurs familles sont restées en Babylonie après la fin de l’exil. Ces récits entrent dans l’enseignement de ses premiers disciples.
+notes_conception: |-
+  Un vieux teinturier se rappelle la réponse de son grand-père. Un de ses fils était enterré là et il voulait pouvoir se rendre sur sa tombe. Que signifie « l’an prochain à Jérusalem » pour une famille dont les morts sont à Babylone ? Ce Jésus-là pourrait donner à la diaspora une théologie du pays natal.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

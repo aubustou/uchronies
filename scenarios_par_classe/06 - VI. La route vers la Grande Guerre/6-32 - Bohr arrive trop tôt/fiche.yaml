@@ -1,0 +1,62 @@
+schema_version: 2
+numero: "6-32"
+slug: bohr-arrive-trop-tot
+titre: Bohr arrive trop tôt
+resume: Privé du couple conceptuel « noyau + électrons », Bohr ne peut pas, en 1913, réunir le quantum et l’atome dans son modèle historique.
+date_divergence: '1911'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1911, Niels Bohr, qui vient de soutenir une thèse utilisant la théorie
+  électronique des métaux, séjourne au Cavendish auprès de Joseph John Thomson
+  avant de rejoindre Ernest Rutherford à Manchester au printemps 1912. Dans
+  cette chronologie, Thomson n’a jamais fait accepter l’électron comme
+  constituant universel et Rutherford a découvert une concentration centrale de
+  masse et de charge positive sans la placer dans une architecture atomique
+  stabilisée. Bohr ne dispose donc pas du couple simple « noyau central +
+  électrons périphériques » qu’il combina historiquement avec les quanta de
+  Planck. Il ne publie pas en 1913 son modèle à états électroniques quantifiés
+  et poursuit ses recherches dans une Europe où la structure de l’atome reste
+  disputée.
+notes_conception: |-
+  ## Place dans le cycle
+
+  Cette fiche est le troisième moment de *La fatalité d’un modèle atomique*. Après `le-noyau-sans-atome`, elle empêche la jonction historique entre le centre de Rutherford, les charges électroniques et les quanta ; elle prépare ainsi la physique fragmentée dans laquelle travaillera Fermi.
+
+  ## Les pièces existent, leur assemblage manque
+
+  La mécanique quantique ne doit pas disparaître. Planck, Einstein, la spectroscopie, les travaux continentaux sur l’électron et les anomalies atomiques existent toujours. Le problème est que les pièces ne sont plus réunies au même instant par Bohr : le modèle du noyau britannique reste incomplet, et l’électron continental ne bénéficie pas encore d’un statut universel accepté à Cambridge et Manchester.
+
+  Bohr peut se rapprocher de Lorentz, Sommerfeld ou d’autres physiciens continentaux ; il peut aussi devenir l’homme qui tente, plus tard, de réconcilier l’électron continental et le centre de diffusion britannique. Ne pas en faire un simple retardataire. Le meilleur drame intellectuel est qu’il voit l’insuffisance des descriptions disponibles, mais qu’il ne peut pas encore démontrer quelle synthèse les rendrait fécondes.
+
+  ## Les contraintes qui finissent par parler
+
+  Donner un rôle accru aux phénomènes qui obligent graduellement les modèles à se préciser : spectres atomiques, séries de Balmer, rayons X, numéro atomique de Moseley, régularités chimiques. Une autre théorie de l’atome peut émerger de ces contraintes, sans reproduire paresseusement le modèle de Bohr avec cinq ans de retard.
+
+  Le récit doit donc suivre des lignées concurrentes de calcul, de mesure et de langage. Un chercheur peut prédire un spectre sans vouloir dire ce qu’orbite autour de quoi ; un autre peut défendre les corpuscules sans comprendre la quantification ; un troisième peut mesurer le centre positif tout en refusant une image planétaire de l’atome.
+
+  ## Une autre généalogie quantique
+
+  La conséquence recherchée n’est pas « pas de physique quantique », mais une généalogie différente. Sommerfeld, Heisenberg, Born, Pauli et Schrödinger doivent être réévalués selon la théorie atomique qu’ils héritent réellement, les problèmes que les laboratoires jugent légitimes et les objets que les manuels leur donnent le droit de manipuler. Certaines idées peuvent mûrir ailleurs ou plus vite ; d’autres perdent la passerelle qui les rendait immédiatement intelligibles.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - institutionnelle
+  tonalites:
+    - ambigue
+editorial:
+  motifs: []
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Faire de l’absence du modèle de Bohr en 1913 une bifurcation de généalogie scientifique, non l’annulation de la physique quantique.

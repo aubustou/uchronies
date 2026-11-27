@@ -1,0 +1,71 @@
+schema_version: 2
+numero: "15-122"
+slug: l-estafette-de-la-derniere-chance
+titre: L’Estafette de la dernière chance
+resume: >-
+  En 1998, après la pacification mariale, Charlemagne, JoeyStarr et plusieurs
+  protagonistes de la guerre s’évadent ensemble dans une Renault Estafette de
+  la Gendarmerie nationale. Le conflit des empires devient un road movie dont
+  nul ne connaît la destination.
+date_divergence: '1998'
+precision_date: annee
+lieux_divergence:
+  - nom: France — point de départ indéterminé
+    latitude: 46.6034
+    longitude: 1.8883
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1998, après la neutralisation par les vaisseaux de la Vierge Marie des
+  armées incas, mongoles, carolingiennes et ninjas qui se disputaient le
+  territoire français, les principaux protagonistes du conflit, dont
+  Charlemagne et JoeyStarr, parviennent à s’enfuir ensemble à bord d’une Renault
+  Estafette de la Gendarmerie nationale.
+notes_conception: |-
+  - Transformer le récit en road movie.
+  - Ne jamais remettre en question la capacité d’accueil du véhicule.
+  - Introduire une solidarité inattendue entre les anciens belligérants.
+  - Laisser mystérieuse leur destination finale.
+  - Terminer éventuellement sur JoeyStarr qui recommence à chanter.
+  - Conserver une géographie routière, des procédures de recherche et des réactions administratives scrupuleusement réalistes.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: francaise
+  dominantes:
+    - culturelle
+    - sociale
+    - politique
+    - infrastructurelle
+  tonalites:
+    - satirique
+    - epique
+    - ambigue
+editorial:
+  question_centrale: >-
+    Quelle solidarité peut naître entre les responsables d’une guerre impossible lorsqu’ils ne disposent plus que d’une Estafette et d’une route sans destination ?
+  singularite: >-
+    Après quatre années de surenchère impériale et cosmique, l’échelle se resserre sur un véhicule administrativement banal dont l’habitacle accueille sans difficulté tous les anciens ennemis.
+  motifs:
+    - realite-absurde
+entites:
+  personnages:
+    - charlemagne
+    - joey-starr
+  organisations:
+    - gendarmerie-nationale
+  lieux:
+    - france
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Achever une guerre de civilisations, de ninjas et de soucoupes par la précision
+  documentaire d’un road movie en Renault Estafette.

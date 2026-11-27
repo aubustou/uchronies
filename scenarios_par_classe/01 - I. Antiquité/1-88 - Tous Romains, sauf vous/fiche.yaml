@@ -1,0 +1,52 @@
+schema_version: 2
+numero: "1-88"
+slug: tous-romains-sauf-vous
+titre: Tous Romains, sauf vous
+resume: >-
+  En 212, Caracalla renonce à la Constitutio Antoniniana. La distinction entre
+  citoyens romains et pérégrins perdure, tandis que la citoyenneté reste accordée
+  par concessions individuelles ou collectives. Sa survie dépend des choix des
+  empereurs suivants.
+date_divergence: '0212'
+precision_date: annee
+lieux_divergence:
+  - nom: Rome, Empire romain
+    latitude: 41.9
+    longitude: 12.5
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 212 après J.-C., dans l’Empire romain, l’empereur Caracalla renonce à
+  promulguer la Constitutio Antoniniana, qui devait accorder la citoyenneté
+  romaine à presque tous les habitants libres de l’Empire. Il maintient la
+  distinction juridique entre citoyens romains et pérégrins, privilégiant les
+  concessions individuelles et collectives de citoyenneté pratiquées par ses
+  prédécesseurs.
+notes_conception: |-
+  Examiner la persistance des statuts provinciaux, les différences en matière
+  de mariage, de succession, de recrutement militaire et de fiscalité. La
+  question déterminante est de savoir si un successeur finit par promulguer une
+  réforme comparable. Sans mécanisme empêchant ce rattrapage, une reconvergence
+  demeure plausible.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - institutionnelle
+    - sociale
+    - politique
+    - economique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - rome-est-partout
+    - le-prix-de-la-citoyennete

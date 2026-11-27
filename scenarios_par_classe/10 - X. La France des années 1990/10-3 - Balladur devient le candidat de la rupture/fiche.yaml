@@ -1,0 +1,142 @@
+schema_version: 2
+numero: "10-3"
+slug: balladur-devient-le-candidat-de-la-rupture
+titre: Balladur devient le candidat de la rupture
+resume: >-
+  Le 18 janvier 1995, Balladur fait des privatisations, des économies budgétaires
+  et de l’accélération de l’union monétaire son programme de campagne. Élu face à
+  Chirac, il avance d’un an l’arrivée des pièces et des billets en euros et ouvre
+  une scission durable entre libéraux européens et gaullistes sociaux.
+date_divergence: "1995-01-18"
+precision_date: jour
+lieux_divergence:
+  - nom: Hôtel de Matignon, 57 rue de Varenne, Paris
+    latitude: 48.8542
+    longitude: 2.3207
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Au lieu d’apparaître comme un conservateur rassurant, Édouard Balladur assume
+  une ligne radicale : privatisations massives, réduction des dépenses publiques,
+  indépendance de la Banque de France et entrée accélérée dans la monnaie unique.
+  À Matignon, il joint à sa déclaration de candidature un dossier qui détaille
+  ce programme. Jacques Chirac lui oppose des garanties sur les tarifs et les
+  dessertes. Balladur remporte leur duel au second tour de 1995.
+
+  Les grèves et la perte d’une majorité stable à l’Assemblée limitent les
+  réformes. À Madrid, Balladur accepte le passage à la monnaie unique en 1999 et
+  obtient un calendrier qui permet de mettre les pièces et les billets en
+  circulation en 2001. À Vierzon et à Lyon, les nouveaux horaires, les caisses
+  et la sous-traitance donnent la mesure des coûts que le programme déplace.
+
+  Chirac gagne la revanche de 2002, maintient l’euro et protège certaines
+  dessertes par des conventions régionales. En 2007, Nicolas Sarkozy ramène
+  l’Union libérale européenne au pouvoir. La crise financière oblige son
+  gouvernement à garantir les banques, tandis que le RPR gaulliste social
+  conserve sa propre base populaire et territoriale.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: La France des années 1990
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - economique
+    - sociale
+    - infrastructurelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Quand la France ouvre ses entreprises publiques à la concurrence et partage
+    sa monnaie avec ses voisins, qui décide des services à maintenir et qui en
+    paie le coût ?
+  singularite: >-
+    À Vierzon et à Lyon, les horaires de train, les tickets de caisse et les
+    fiches de paie permettent de suivre les effets des arbitrages présidentiels
+    jusqu’aux ménages et aux lieux de travail.
+  conflit_structurant: >-
+    Les libéraux veulent ouvrir les marchés et tenir leurs engagements
+    budgétaires européens. Les gaullistes sociaux veulent soumettre les tarifs
+    et les dessertes à des garanties votées et financées. Chaque camp hérite
+    des engagements pris par l’autre.
+  motifs:
+    - idee-devenue-institution
+    - centre-contre-peripherie
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - la-france-hors-de-leuro-mais-au-centre-de-leurope
+entites:
+  personnages:
+  - edouard-balladur
+  - jacques-chirac
+  - philippe-seguin
+  - francois-leotard
+  - nicolas-sarkozy
+  - jean-louis-borloo
+  - lionel-jospin
+  - robert-hue
+  - segolene-royal
+  - francois-mitterrand
+  - helmut-kohl
+  - daniel-pichon
+  - maurice-billaud
+  - ghislaine-prevost
+  - monique-rivoire
+  - alain-juppe
+  - jean-marie-le-pen
+  organisations:
+  - air-france
+  - assemblee-nationale
+  - banque-centrale-europeenne
+  - banque-de-france
+  - banque-federale-dallemagne
+  - cfdt
+  - cgt
+  - conseil-de-securite-des-nations-unies
+  - conseil-europeen
+  - credit-lyonnais
+  - edf
+  - elf-aquitaine
+  - france
+  - france-telecom
+  - front-national
+  - ministere-de-la-defense
+  - organisation-des-nations-unies
+  - otan
+  - parlement-europeen
+  - parti-communiste-francais
+  - parti-socialiste
+  - pechiney
+  - rassemblement-pour-la-republique
+  - renault
+  - sncf
+  - tresor-francais
+  - union-europeenne
+  - union-liberale-europeenne
+  - union-pour-la-democratie-francaise
+  - usinor
+  lieux:
+  - afghanistan
+  - allemagne
+  - bercy
+  - cher
+  - espagne
+  - etats-unis
+  - hotel-de-matignon
+  - irak
+  - lyon
+  - madrid
+  - paris
+  - rue-de-varenne
+  - vierzon
+  - washington
+  personnages_libres:
+  - Philippe de Villiers

@@ -1,0 +1,70 @@
+schema_version: 2
+numero: "12-4"
+slug: dailymotion-devient-le-youtube-europeen
+titre: Dailymotion devient le YouTube européen
+resume: >-
+  Le 2 mai 2013, l'opposition d'Arnaud Montebourg au rachat de Dailymotion par
+  Yahoo devient à Bercy un pacte industriel entre Orange, Canal+, Deezer et des
+  diffuseurs européens. Leur plateforme concurrente de YouTube fait du contrôle
+  des recommandations et de la modération une question de souveraineté européenne.
+date_divergence: '2013-05-02'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 2 mai 2013, au moment où le refus français du rachat de Dailymotion par Yahoo devient public, Arnaud Montebourg ne s'arrête pas au veto. À Bercy, il obtient d'Orange un mandat pour réunir autour de la plateforme Canal+, Deezer, des télévisions publiques et des investisseurs européens.
+
+  Le Pacte pour la circulation européenne des images crée Dailymotion Europe : un concurrent de YouTube, moins rentable mais distribué par les réseaux d'Orange, nourri de droits sportifs et culturels, et tenu de rendre ses recommandations explicables. Son capital européen ne résout ni la dépendance technique ni le conflit entre créateurs, diffuseurs, régulateurs et actionnaires.
+
+  De l'Eurovision de 2016 aux règles européennes sur les plateformes, de la pandémie aux images de la guerre en Ukraine et aux contenus synthétiques, la plateforme devient une infrastructure culturelle contestée. En 2026, deux cents millions d'utilisateurs la regardent sans qu'aucune institution puisse prétendre gouverner paisiblement les images qu'elle organise.
+lieux_divergence:
+  - nom: Ministère de l'Économie et des Finances, 139 rue de Bercy
+    commune: Paris
+    pays: France
+    latitude: 48.841003
+    longitude: 2.377935
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XII
+  periode: La France des années 2010
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - economique
+    - culturelle
+    - institutionnelle
+    - infrastructurelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Une plateforme peut-elle organiser la circulation des images sans devenir une
+    administration culturelle invisible ?
+  singularite: >-
+    Le refus de vendre Dailymotion devient une construction européenne dont le
+    nerf n'est pas seulement le capital, mais l'audit public des recommandations.
+  conflit_structurant: >-
+    L'autonomie culturelle exige des droits, des règles et des infrastructures
+    communes ; ces protections donnent à leur tour à la plateforme un pouvoir de
+    classement que ses propres usagers contestent.
+  motifs:
+    - idee-devenue-institution
+entites:
+  personnages:
+    - arnaud-montebourg
+    - stephane-richard
+    - fleur-pellerin
+    - thierry-fremaux
+  personnages_libres:
+    - Aïcha El Fassi
+    - Caroline Bouchard
+    - Anke Rehberg
+relations:
+  variantes: []
+  scenarios_apparentes: []

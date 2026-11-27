@@ -1,0 +1,75 @@
+schema_version: 2
+numero: "3-119"
+slug: le-pari-du-roi
+titre: Le pari du roi
+resume: >-
+  En 1774, Louis XVI monte sur le trône avec le tempérament public d'Emmanuel
+  Macron : il recherche les objections difficiles, les incorpore à ses projets
+  et croit parfois avoir convaincu parce qu'il a su répondre. Quand les blocages
+  persistent, il parie sur une recomposition institutionnelle plus vaste.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+- nom: Château de Versailles, France
+  latitude: 48.8049
+  longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, à la mort de Louis XV, Louis XVI monte sur le trône d'une
+  France endettée où les privilèges du clergé et de la noblesse compliquent
+  toute réforme fiscale. Il reçoit le tempérament prêté à Emmanuel Macron dans
+  l'exercice de la présidence française. Curieux des raisonnements adverses et
+  sûr de sa capacité à les intégrer à ses propres projets, il s'impatiente
+  lorsqu'un désaccord persiste après qu'il estime y avoir répondu. Dès les
+  premières résistances à ses réformes, il modifie lui-même les projets de ses
+  ministres pour y incorporer certaines objections. Lorsque ces concessions
+  échouent à rallier les corps privilégiés, il prend le risque de rouvrir des
+  questions plus vastes, convaincu qu'il saura recomposer les alliances à son
+  avantage.
+notes_conception: |-
+  - Procéder à une greffe de tempérament au 10 mai 1774. Louis XVI conserve sa famille, son éducation, ses connaissances et les institutions de la monarchie. Il n'acquiert aucun souvenir d'Emmanuel Macron, aucun vocabulaire contemporain et aucune connaissance de la Révolution ou de la Ve République.
+  - Le trait de caractère est une hypothèse de personnage, non un diagnostic. La dissolution de 2024 et la reconnaissance publique de ses effets servent de point d'appui pour construire le rapport au pari et à l'erreur ; elles ne suffisent pas, à elles seules, à prouver toute la psychologie attribuée ici à Emmanuel Macron.
+  - Son intelligence doit lui servir. Face à un magistrat qui conteste un impôt, il comprend très vite que l'objection porte sur la façon dont on évaluera les terres et trouve une concession précise. Il sous-estime ensuite ce qu'il reste de leur désaccord. Le magistrat peut être satisfait de la méthode et persister à contester le droit du roi de lever cet impôt seul.
+  - Faire de l'incorporation des objections une force réelle et un piège politique. Le projet royal s'améliore, les ministres doivent justifier plus précisément leurs choix et certains adversaires se rallient. Mais ceux dont l'argument a été repris sans que leur conclusion soit acceptée peuvent se sentir mieux compris et nullement convaincus.
+  - Ne pas réduire le pari à de l'impulsivité. Le roi identifie correctement des divisions, des intérêts mobiles et des possibilités de coalition. Son erreur possible consiste à croire que sa capacité à recomposer le jeu lui garantit d'en fixer l'issue et d'en rester l'arbitre.
+  - En 1787, si les notables bloquent le projet fiscal de Calonne, ce Louis XVI peut convoquer les États généraux de sa propre initiative, deux ans avant leur réunion historique. Il croit que les divisions de la noblesse, du clergé et du tiers lui rendront son rôle d'arbitre. Il a vu juste sur les divisions. Il a sous-estimé la possibilité que des députés divisés sur presque tout s'accordent pour lui retirer le dernier mot sur l'impôt.
+  - Construire les États généraux de 1787 au lieu d'importer simplement ceux de 1789. Déterminer les règles de convocation, les cahiers, les élections, la représentation du tiers et l'état des finances deux ans plus tôt ; ces différences doivent modifier les acteurs, les revendications et la vitesse de la crise.
+  - L'épreuve intime doit arriver avant 1815. Louis XVI peut reconnaître sincèrement qu'il s'est trompé sur les effets de la convocation et rester persuadé que c'est à lui d'en réparer les conséquences. Même après lui avoir donné raison contre ses ministres, ses meilleurs conseillers peuvent finir par lui demander de laisser une décision importante suivre son cours sans y revenir. C'est peut-être la concession qui lui coûterait le plus.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - politique
+  - institutionnelle
+  - economique
+  - sociale
+  tonalites:
+  - ambigue
+entites:
+  personnages:
+  - louis-xv
+  - louis-xvi
+  - charles-alexandre-de-calonne
+  - emmanuel-macron
+  organisations:
+  - assemblee-des-notables
+  - etats-generaux
+  lieux:
+  - chateau-de-versailles
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  La capacité du roi à comprendre et à absorber les objections améliore ses
+  projets tout en masquant la persistance du désaccord ; chaque blocage l'incite
+  alors à ouvrir un pari institutionnel plus vaste dont il surestime sa capacité
+  à fixer l'issue.

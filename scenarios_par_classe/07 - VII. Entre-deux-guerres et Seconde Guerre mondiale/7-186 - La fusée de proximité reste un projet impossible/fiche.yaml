@@ -1,0 +1,13 @@
+schema_version: 2
+numero: "7-186"
+slug: la-fusee-de-proximite-reste-un-projet-impossible
+titre: La fusée de proximité reste un projet impossible
+resume: Les fusées de proximité américaines ne survivent pas au tir. La DCA et l’artillerie perdent un multiplicateur, avec elles un programme massif de miniaturisation et de contrôle qualité.
+date_divergence: '1941'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1941-1942, les essais américains de fusées de proximité radio échouent à miniaturiser et durcir les composants électroniques pour qu’ils survivent à l’accélération du tir ; Navy et Army cessent d’en financer l’industrialisation de masse.
+notes_conception: La DCA et certaines formes d’artillerie deviennent moins efficaces. Le cœur est la perte d’un programme qui exigeait tubes miniatures, contrôle qualité extrême et grande série ; suivre les compétences transférées après-guerre sans en faire la cause unique de l’électronique miniature.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: historique, echelle: mondiale, dominantes: [militaire, scientifique, economique], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}

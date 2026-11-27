@@ -1,0 +1,49 @@
+schema_version: 2
+numero: "5-67"
+slug: on-ne-demolit-pas-saint-thomas
+titre: On ne démolit pas Saint-Thomas
+resume: >-
+  En 1884, Charles Geay obtient la restauration de l’ancienne église
+  Saint-Thomas-de-Cantorbéry de Champnétery au lieu de sa démolition. Le village
+  conserve son sanctuaire médiéval et un improbable lien avec la mémoire de Becket.
+date_divergence: '1884'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1884, lorsque l’architecte diocésain Charles Geay examine l’ancienne église
+  Saint-Thomas-de-Cantorbéry de Champnétery, probablement construite aux XIIe et
+  XIIIe siècles et devenue très vétuste, il identifie dans sa maçonnerie des
+  éléments romans suffisamment importants pour obtenir sa restauration et sa
+  protection au lieu de sa démolition historique de 1886. Les paroissiens
+  financent alors une reconstruction partielle conservant le sanctuaire médiéval,
+  ce qui empêche le déplacement du centre religieux et monumental du village vers
+  la nouvelle église consacrée en 1888.
+notes_conception: |-
+  Cette divergence doit rester à l’échelle de Champnétery. Étudier le coût de la
+  restauration, l’intervention de l’administration des monuments, les compromis
+  liturgiques et la mobilisation des paroissiens.
+
+  En 2026, le village peut ainsi posséder une petite église romane consacrée à
+  Thomas Becket, restaurée à plusieurs reprises, et la cloche de 1582 dédiée au
+  saint devient un élément d’un patrimoine cohérent. L’origine du patronage peut
+  rester incertaine : cette énigme constitue une part de l’intérêt du lieu.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+    - culturelle
+    - religieuse
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,74 @@
+schema_version: 2
+numero: "8-86"
+slug: les-transports-breguet-se-posent-partout
+titre: Les transports Breguet se posent partout
+resume: >-
+  En 1966, la France commande quarante Breguet 941S au lieu d’une série
+  marginale. La voilure soufflée devient le support d’une doctrine de
+  transport dispersé et d’une tentative de débouché civil.
+date_divergence: '1966'
+precision_date: annee
+lieux_divergence:
+  - nom: Paris, France
+    latitude: 48.86
+    longitude: 2.35
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1966, le ministère français des Armées décide de commander quarante
+  Breguet 941S, avions quadrimoteurs de transport tactique à décollage et
+  atterrissage courts, dérivés d’un prototype qui a volé dès juin 1961. Dans
+  l’histoire réelle, seuls quatre appareils de série furent construits malgré
+  les performances démontrées par leur système de voilure soufflée. La commande
+  finance cette fois une production durable, les unités et le soutien nécessaires
+  pour faire des terrains courts un élément central du transport militaire
+  français, tout en donnant au constructeur une base pour chercher des
+  débouchés civils et étrangers.
+notes_conception: |-
+  Le Breguet 941 constitue un cas voisin du motif : il a dépassé le prototype
+  avec quatre appareils de série, sans connaître d’essor industriel. La
+  divergence porte sur le changement d’échelle et la continuité de la filière.
+  Le nombre de quarante appareils est un choix uchronique.
+
+  Explorer une doctrine française de transport depuis des terrains sommaires.
+  Ne pas confondre faible longueur de piste et absence d’infrastructure : les
+  sols, les obstacles, le ravitaillement et la maintenance restent déterminants.
+
+  Examiner la transmission entre moteurs, la formation des équipages, la
+  disponibilité et la charge utile réellement transportée. Comparer la dépense
+  à celle d’autres transports et des hélicoptères, sans attribuer au 941 toutes
+  leurs missions.
+
+  Étudier un marché civil des liaisons courtes et les démonstrations à
+  l’étranger. Une capacité de décollage remarquable ne garantit ni une ligne
+  rentable ni l’acceptation du bruit, des coûts et des équipements par les
+  villes desservies.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - militaire
+    - infrastructurelle
+    - economique
+    - scientifique
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Que change un transport capable d’utiliser de très courtes pistes lorsque
+    sa véritable limite devient le coût d’entretenir les destinations ?
+  singularite: >-
+    Une série de quarante avions fait de la voilure soufflée une organisation
+    de transport et un pari commercial au-delà de la démonstration technique.
+  motifs:
+    - prototypes-reveles
+relations:
+  variantes: []
+  scenarios_apparentes: []

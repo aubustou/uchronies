@@ -1,0 +1,48 @@
+schema_version: 2
+numero: "16-0"
+slug: limoges
+titre: Limoges
+resume: Le 14 octobre 2025, la mise en ligne mondiale d’une série franco-internationale sur les compromis ordinaires d’une ville moyenne fait de Limoges un phénomène culturel. Son succès attire capitaux et visiteurs, mais oblige aussi la ville à choisir entre la rente de son image et le droit de ses habitants à ne pas devenir un décor.
+date_divergence: '2025-10-14'
+precision_date: jour
+lieux_divergence:
+- nom: Limoges, France
+  latitude: 45.8336
+  longitude: 1.2611
+source_idee:
+  type: inspiration
+  oeuvre: Palmashow
+  support: chaine_youtube
+premisse_complete: |-
+  Le 14 octobre 2025, une série franco-internationale, Limoges, est mise en ligne simultanément dans plusieurs pays. En racontant, par une fiction d’enquête, les arrangements, les dépendances et les conflits qui organisent une ville moyenne, elle échappe au décor provincial attendu et devient un succès mondial. La notoriété qui en résulte transforme Limoges en destination culturelle et touristique, hausse la valeur de certains lieux, déplace les rapports entre habitants, producteurs et élus, et fait de la ville un laboratoire politique : comment tirer parti d’une image devenue internationale sans livrer le territoire et ses institutions au regard qui l’a rendu célèbre ?
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_revision: '2026-08-27'
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - culturelle
+  - sociale
+  - politique
+  tonalites:
+  - satirique
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Une série peut-elle transformer le territoire qu’elle prétend seulement représenter ?
+  singularite: 'L’uchronie porte sur les effets matériels d’un succès culturel mondial : tourisme, réputation, prix immobiliers et reconfiguration des réseaux locaux.'
+  conflit_structurant: Rendre visibles les pouvoirs d’une ville moyenne les expose, tout en leur donnant de nouveaux moyens de se renforcer.
+  motifs:
+    - idee-devenue-institution
+    - centre-contre-peripherie
+    - la-reussite-comme-catastrophe
+apport_original: >-
+  La notoriété d’une fiction n’est pas traitée comme un décor médiatique, mais comme une infrastructure disputée : elle modifie les locations, les budgets, les procédures municipales, les métiers culturels et la manière dont une ville moyenne accepte d’être regardée.

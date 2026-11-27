@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "12-8"
+slug: les-drones-des-centrales-preparent-une-attaque-reelle
+titre: Les drones des centrales préparent une attaque réelle
+resume: En 2014 et 2015, les survols inexpliqués des installations nucléaires ne sont pas de simples provocations. De nombreux sites français ont effectivement été concernés par ces intrusions. ([Le Monde.fr](https://www.lemonde.fr/planete/article/2015/01/29/dix-sept-sites-nucleaires-ont-ete-survoles-par-des-drones-depuis-octobre_4565967_3244.html))
+date_divergence: 2014-10
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 2014 et 2015, les survols inexpliqués des installations nucléaires ne sont pas de simples provocations. De nombreux sites français ont effectivement été concernés par ces intrusions. ([Le Monde.fr](https://www.lemonde.fr/planete/article/2015/01/29/dix-sept-sites-nucleaires-ont-ete-survoles-par-des-drones-depuis-octobre_4565967_3244.html))
+
+
+  Dans l’uchronie, les drones cartographient les rotations des gardes, les communications et les points aveugles des centrales. Quelques mois plus tard, un essaim de plusieurs centaines d’appareils attaque simultanément transformateurs, lignes électriques et centres de contrôle.
+
+
+  Aucun réacteur n’explose, mais la moitié du pays est privée d’électricité. Les appareils ont été fabriqués à partir de pièces commerciales et programmés depuis plusieurs pays.
+
+
+  La France transforme alors son territoire en espace aérien automatisé. Chaque drone doit être identifié, suivi et susceptible d’être neutralisé à distance. Les chasseurs ne sont plus seulement des avions : ce sont des administrateurs de nuées mécaniques.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XII
+  periode: La France des années 2010
+relations:
+  variantes: []
+  scenarios_apparentes: []

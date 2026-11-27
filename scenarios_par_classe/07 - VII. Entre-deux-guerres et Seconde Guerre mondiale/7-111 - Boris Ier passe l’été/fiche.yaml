@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "7-111"
+slug: boris-ier-passe-lete
+titre: Boris Ier passe l’été
+resume: Skossyreff n’est pas arrêté en 1934.
+date_divergence: '1934'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En juillet 1934, la Garde civile espagnole n’intervient pas pour arrêter Boris Skossyreff et le Conseil général maintient provisoirement le régime monarchique constitutionnel qu’il vient d’accepter.
+notes_conception: >-
+  Exploiter sérieusement l’absurde coexistence possible d’un roi, de deux coprinces et d’un Parlement.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

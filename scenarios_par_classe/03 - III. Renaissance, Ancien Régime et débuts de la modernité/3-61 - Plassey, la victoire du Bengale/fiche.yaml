@@ -1,0 +1,48 @@
+schema_version: 2
+numero: "3-61"
+slug: plassey-la-victoire-du-bengale
+titre: Plassey, la victoire du Bengale
+resume: Le 23 juin 1757, Mir Jafar reste fidèle au nawab Siraj-ud-Daulah à Plassey. Les forces bengalies, soutenues par des artilleurs français, écrasent Robert Clive et empêchent la Compagnie britannique de transformer le Bengale en base financière de son expansion indienne.
+date_divergence: "1757-06-23"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 23 juin 1757, pendant la guerre de Sept Ans, à Plassey au Bengale, Mir Jafar
+  renonce à sa conspiration avec la Compagnie britannique des Indes orientales et
+  engage effectivement ses troupes aux côtés de celles du nawab Siraj-ud-Daulah,
+  soutenues par des artilleurs français. L’armée du nawab écrase les forces de
+  Robert Clive, empêchant la Compagnie britannique de prendre le contrôle politique
+  et financier du Bengale et consolidant l’alliance entre le pouvoir bengali et les
+  intérêts français en Inde.
+notes_conception: >-
+  La victoire britannique historique est largement facilitée par la défection de
+  Mir Jafar, que la Compagnie britannique et ses partenaires bengalis prévoient de
+  porter au pouvoir. L’acquisition ultérieure des revenus fiscaux du Bengale est
+  déterminante dans l’expansion britannique en Inde. Explorer prioritairement la
+  survie politique de Siraj-ud-Daulah, le rôle des banquiers Jagat Seth, la
+  rivalité entre les compagnies européennes, les rapports entre le Bengale et la
+  cour moghole de Delhi, ainsi que l’évolution des pouvoirs régionaux indiens. Ne
+  surtout pas transformer mécaniquement la victoire en conquête française : la
+  divergence peut produire l’absence d’une Inde britannique sans faire naître une
+  Inde française à sa place.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - militaire
+    - economique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,101 @@
+schema_version: 2
+numero: "8-26"
+slug: le-trans-europ-express-apprend-a-la-compagnie-a-ne-plus-posseder-les-passages
+titre: Le Trans-Europ-Express apprend à la Compagnie à ne plus posséder les passages
+resume: 'En novembre 1954, à La Haye, la CGRM est admise aux études du TEE. Après Suez et le refus d’Europexpress,
+  elle obtient un secrétariat technique : cette influence sans propriété nourrit le compromis panaméen
+  et la CUI de 1967, sous le contrôle contesté de ses clients.'
+date_divergence: 1954-11
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En novembre 1954, à La Haye, Frans den Hollander fait accepter la participation de
+  la Compagnie générale des routes mondiales aux études du Trans-Europ-Express. Lucien Delmas veut transformer
+  ce mandat en Europexpress, une société qui organiserait les trains internationaux et centraliserait
+  leurs recettes sans acquérir les voies ni les gares. André Veyrenc, Suzanne Chabrier et Pieter van der
+  Velde découvrent au travail les responsabilités que cette centralisation déplacerait.
+
+
+  La nationalisation de Suez par Nasser, le 26 juillet 1956, frappe la compagnie pendant les négociations.
+  En 1957, les gouvernements refusent Europexpress. Les réseaux gardent leurs trains, leurs recettes et
+  leurs décisions de sécurité ; la CGRM reçoit un mandat révocable de secrétariat technique, chargé des
+  dossiers transfrontaliers, des réservations, des compensations et des télécommunications. Son influence
+  tient à la préparation des décisions et au coût de son remplacement, mais les clients imposent des archives
+  communes et des procédures de reprise.
+
+
+  Cette expérience nourrit les annexes du traité uchronique de Colón de 1961 : le Panama retrouve des
+  pouvoirs tandis que la compagnie négocie maintenance et formation, sous les exigences du juriste Ernesto
+  Arosemena. La méthode gagne ensuite les études portuaires et les premières prestations pour Kourou,
+  sans transférer les compétences des ingénieurs ferroviaires à la propulsion spatiale. Au 31 décembre
+  1967, la Compagnie universelle des infrastructures vend la continuité entre souverainetés distinctes.
+  Elle demeure dépendante des travailleurs des bureaux, du consentement de ses clients et des crises matérielles,
+  comme la nouvelle fermeture de Suez.'
+notes_conception: 'Le récit développe le deuxième jalon du cycle Du Panama à l’orbite, entre les scénarios
+  514 et 1602. Les antécédents panaméens, Colón en 1961 et le nom de CUI en 1967 relèvent de cette continuité
+  alternative.
+
+
+  L’échec d’Europexpress ne transfère à la compagnie ni les trains, ni les encaissements des réseaux,
+  ni les décisions de sécurité. Son mandat est limité et révocable. La documentation, la formation des
+  clients et les droits de reprise freinent sa puissance sans annuler les dépendances acquises.
+
+
+  Les sept années d’expérimentation vont de 1954 à 1961, études comprises ; le service TEE commence en
+  1957. L’état final est le 31 décembre 1967. Le mois et le siège de la commission ont un appui historique
+  ; la séance d’admission de la CGRM est fictive, sans jour ni bâtiment attestés. Les protagonistes des
+  bureaux sont inventés, sans modèle individuel déclaré.'
+lieux_divergence:
+- nom: La Haye, Pays-Bas
+  latitude: 52.08
+  longitude: 4.3
+entites:
+  personnages:
+  - frans-den-hollander
+  - gamal-abdel-nasser
+  - charles-de-gaulle
+  - lucien-delmas
+  - andre-veyrenc
+  - suzanne-chabrier
+  - pieter-van-der-velde
+  - ernesto-arosemena
+  personnages_libres: []
+  organisations:
+    - compagnie-generale-des-routes-mondiales-cgrm
+    - compagnie-universelle-des-infrastructures-cui
+    - commission-tee
+    - europexpress
+    - union-internationale-des-chemins-de-fer-uic
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - infrastructurelle
+  - economique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Comment rester maître d’un passage lorsque sa coordination dépend d’une entreprise
+    extérieure ?
+  singularite: L’échec d’une exploitation ferroviaire supranationale devient un laboratoire de services
+    révocables, dont les écritures et les savoirs de bureau nourrissent la reconversion mondiale d’une
+    compagnie de concessions.
+  conflit_structurant: La compagnie veut rendre ses services indispensables ; les réseaux et les États
+    veulent bénéficier de cette coordination tout en conservant les compétences et les documents nécessaires
+    pour la reprendre.
+  motifs:
+  - empire-des-flux
+  - les-savoirs-que-personne-ne-lisait

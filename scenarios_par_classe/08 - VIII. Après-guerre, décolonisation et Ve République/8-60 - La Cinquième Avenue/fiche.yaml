@@ -1,0 +1,157 @@
+schema_version: 2
+numero: "8-60"
+slug: la-cinquieme-avenue
+titre: La Cinquième Avenue
+resume: >-
+  Le 6 décembre 1965, William Shawn rouvre le dossier du portrait de Jacques
+  Brel au New Yorker. L’article mène le chanteur belge jusqu’à la télévision
+  nationale américaine, où il chante en français au moment où il prépare ses
+  adieux à la scène.
+date_divergence: '1965-12-06'
+precision_date: jour
+lieux_divergence:
+  - nom: Rédaction du New Yorker, 25 West 43rd Street, New York, États-Unis
+    latitude: 40.7549
+    longitude: -73.9819
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 6 décembre 1965, deux jours après le récital de Jacques Brel au Carnegie
+  Hall, William Shawn rouvre le dossier du portrait que Jeremy Bernstein a
+  consacré au chanteur belge. Le numéro du 25 décembre fait connaître son
+  disque américain. Chez Reprise, Len Mercer finance la promotion en magasin
+  et négocie les frais de voyage de Brel et de ses musiciens. Le 4 décembre
+  1966, Brel chante *Amsterdam* en français chez Ed Sullivan sur CBS. Quand
+  le dernier carton préparé par Ellen Heller disparaît une mesure trop tôt,
+  la voix et le geste du chanteur retiennent seuls l’attention. Les commandes
+  affluent, mais les radios peinent à suivre.
+
+  Brel tient à sa décision d’arrêter les tours de chant. Les promoteurs
+  vendent ses rares dates américaines comme des adieux et le dernier récital
+  a lieu à Roubaix le 16 mai 1967. En 1968, au Village Gate, la revue d’Eric
+  Blau et de Mort Shuman donne d’autres voix et des mots anglais à des chansons
+  que le public associe déjà au visage de Brel. La curiosité pour les disques
+  en langue originale ouvre quelques débouchés, tributaires des budgets, des
+  circuits de vente et des formats radiophoniques. À Knokke en 1971, Brel
+  imagine Claude Nougaro sur la Cinquième Avenue. Les New-Yorkais qui ont
+  voulu y installer Brel entendent la comparaison comme un paradoxe.
+
+  Ruth Feld suit cette histoire depuis le comptoir d’un disquaire, puis à
+  travers les rééditions et les rediffusions. Le succès réel de Terry Jacks
+  en 1974 installe durablement l’adaptation anglaise du *Moribond*. Après la
+  mort de Kurt Cobain, Geffen publie en single la reprise de Nirvana
+  enregistrée à Rio en janvier 1993. Le 17 septembre 1994, elle atteint la
+  46e place du *Billboard Hot 100* et ramène à l’antenne la voix française
+  de Brel.
+notes_conception: |-
+  Éviter absolument un Brel qui apprend l'anglais, enregistre à Los Angeles et
+  devient un Frank Sinatra européen : ce succès détruirait ce qui le rend
+  désirable. La Cinquième Avenue découvre un Belge maigre, ruisselant de sueur,
+  qui transforme trois minutes de chanson française en tragédie.
+
+  La divergence ne demande pas de révolution culturelle. Brel a déjà des disques
+  publiés aux États-Unis, Reprise vient de sortir un album américain, Carnegie
+  Hall l'accueille et les adaptations anglophones commencent à circuler. Il ne
+  manque qu'un relais médiatique qui fasse de l'auteur l'objet de la curiosité
+  américaine plutôt que de ses seules chansons.
+
+  Ne pas résoudre le paradoxe en prolongeant sa carrière scénique : l'Amérique le
+  découvre au moment exact où Brel en a assez. Son refus de la tour, du prestige
+  et de la vie new-yorkaise doit rester aussi important que son succès.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - culturelle
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Que faut-il pour qu’un public découvre un chanteur dans sa langue, et que
+    reste-t-il de cette découverte quand il quitte la scène ?
+  singularite: >-
+    Du registre de commandes d’un disquaire aux cartons de sous-titrage, puis
+    aux droits d’une reprise de Nirvana, trois décennies de travail donnent
+    plusieurs vies américaines à la même voix.
+  conflit_structurant: >-
+    Le succès pousse les diffuseurs à réclamer de nouvelles dates et des
+    chansons adaptées à leurs formats. Brel garde sa langue, ses musiciens
+    et son calendrier d’adieux. Les intermédiaires doivent faire circuler son
+    répertoire en son absence.
+  motifs:
+    - musique-autrement
+    - empire-des-flux
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages:
+    - jacques-brel
+    - gerard-jouannest
+    - jeremy-bernstein
+    - william-shawn
+    - ruth-feld
+    - len-mercer
+    - ellen-heller
+    - ed-sullivan
+    - eric-blau
+    - mort-shuman
+    - rod-mckuen
+    - terry-jacks
+    - claude-nougaro
+    - kurt-cobain
+  personnages_libres:
+    - François Rauber
+    - Jean Corti
+    - Elly Stone
+    - Shawn Elliott
+    - Alice Whitfield
+    - Judy Collins
+    - Barbara
+  organisations:
+    - barclay
+    - belgique
+    - billboard
+    - bresil
+    - cbs
+    - columbia-records
+    - etats-unis
+    - france
+    - geffen-records
+    - kingston-trio
+    - nbc
+    - nirvana
+    - reprise-records
+    - the-new-yorker
+    - vietnam
+  lieux:
+    - bobigny
+    - boston
+    - bronx
+    - bruxelles
+    - carnegie-hall
+    - central-park
+    - chicago
+    - cinquieme-avenue
+    - greenwich-village
+    - iles-marquises
+    - knokke
+    - manhattan
+    - new-york
+    - ohio
+    - olympia
+    - paris
+    - rio-de-janeiro
+    - roubaix
+    - village-gate
+    - washington

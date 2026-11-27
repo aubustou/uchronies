@@ -1,0 +1,25 @@
+schema_version: 2
+numero: "7-47"
+slug: paris-est-libere-sans-de-gaulle
+titre: Paris est libéré sans de Gaulle
+resume: Eisenhower refuse définitivement de détourner les forces alliées vers Paris. Leclerc reçoit l’ordre de poursuivre vers l’est et obéit. L’insurrection parisienne est menée presque seule par les résistants communistes, les policiers insurgés et les habitants.
+date_divergence: 1944-08
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Eisenhower refuse définitivement de détourner les forces alliées vers Paris. Leclerc reçoit l’ordre de poursuivre vers l’est et obéit. L’insurrection parisienne est menée presque seule par les résistants communistes, les policiers insurgés et les habitants.
+
+
+  Lorsque les Américains entrent enfin dans la capitale, un gouvernement révolutionnaire y siège depuis plusieurs jours. De Gaulle doit négocier son entrée dans Paris au lieu d’y restaurer immédiatement l’État.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []

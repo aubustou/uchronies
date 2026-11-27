@@ -1,0 +1,77 @@
+schema_version: 2
+numero: "15-105"
+slug: neuf-objets-au-dessus-du-rainier
+titre: Neuf objets au-dessus du Rainier
+resume: >-
+  Le 24 juin 1947, Kenneth Arnold observe près du mont Rainier neuf véritables engins dotés d’une technologie inconnue. Son récit lance les « soucoupes volantes », mais l’authenticité de cette rencontre ne révèle ni l’origine des appareils ni la valeur des témoignages qui suivent.
+date_divergence: '1947-06-24'
+precision_date: jour
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    Les engins et leur organisation technologiquement avancée existent avant le survol du 24 juin 1947. L’observation d’Arnold révèle leur présence sans dater leur origine ni celle de leurs systèmes de propulsion.
+source_idee:
+  type: inspiration
+  auteur: Kenneth Arnold
+  oeuvre: Témoignage sur les neuf objets observés le 24 juin 1947
+  element: >-
+    Faire de l’observation une rencontre authentique avec des véhicules artificiels avancés, sans fixer d’avance leur origine.
+premisse_complete: >-
+  Le 24 juin 1947, dans l’État de Washington, aux États-Unis, le pilote civil Kenneth Arnold survole la région du mont Rainier lorsqu’il aperçoit neuf objets brillants évoluant en formation à une vitesse considérablement supérieure à celle des avions connus de son époque. Dans cette histoire alternative, Arnold observe réellement neuf engins artificiels dotés de systèmes de propulsion inconnus de l’aéronautique terrestre de 1947, capables de manœuvrer à très grande vitesse sans présenter les caractéristiques habituelles des avions. Les engins appartiennent à une organisation technologiquement avancée dont l’existence est ignorée du public et des autorités américaines ordinaires. Lorsqu’Arnold décrit son observation aux journalistes dans les jours suivants, ses propos déclenchent l’apparition de l’expression « soucoupes volantes » et une vague internationale de témoignages. Le premier grand récit médiatique de l’ufologie contemporaine correspond ainsi à l’observation authentique de véhicules
+  dont la technologie dépasse radicalement les capacités humaines connues.
+notes_conception: >-
+  - Déterminer l’origine des neuf engins : civilisation extraterrestre, organisation humaine clandestine ou autre acteur technologiquement avancé.
+
+  - Reconstituer les trajectoires, les vitesses et les manœuvres observées par Arnold.
+
+  - Explorer les propriétés physiques des systèmes de propulsion et leurs conséquences pour l’aéronautique.
+
+  - Examiner les rapports officiels rédigés après l’observation.
+
+  - Étudier les réactions de l’armée de l’air américaine et des services de renseignement.
+
+  - Distinguer les témoignages indépendants authentiques des canulars provoqués par l’emballement médiatique.
+
+  - Explorer les conséquences de l’obtention d’une preuve photographique, radar ou matérielle.
+
+  - Ne pas considérer automatiquement les neuf engins comme des disques : préserver les particularités des descriptions originelles.
+
+  - Déterminer pourquoi les pilotes des engins ont choisi de traverser cette région à une altitude permettant leur observation.
+
+  - Garder le scénario indépendant des récits de George Adamski et de l’affaire de Roswell : une rencontre authentique n’impose pas l’authenticité de toutes les autres.
+
+  - Envisager que le fonctionnement ordinaire du monde se poursuive plusieurs années malgré la réalité objective de cette seule observation.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Le caractère artificiel et avancé des engins est fixé ; leur origine humaine, extraterrestre ou autre reste une décision de développement. Les désignations médiatiques ne remplacent pas la description des objets observés.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - militaire
+  - culturelle
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment établir la nature d’une technologie inconnue lorsque l’observation qui la révèle déclenche autant de récits que de canulars ?
+entites:
+  personnages: []
+  personnages_libres:
+  - Kenneth Arnold
+  organisations:
+  - organisation-technologiquement-avancee
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Mont Rainier, État de Washington, États-Unis
+  latitude: 46.853
+  longitude: -121.76

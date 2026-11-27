@@ -1,0 +1,368 @@
+schema_version: 2
+numero: "9-10"
+slug: lurss-ne-tombe-pas-en-1991
+titre: L’URSS ne tombe pas en 1991
+resume: Le 11 novembre 1982, Andropov renonce à la succession de Brejnev et soutient Romanov. La
+  restauration autoritaire du plan et du Parti maintient l’URSS jusqu’en 2026, laissant l’Allemagne
+  divisée et la France dans une guerre froide prolongée.
+date_divergence: '1982-11-11'
+precision_date: jour
+lieux_divergence:
+- nom: Kremlin, Moscou, URSS
+  latitude: 55.7525
+  longitude: 37.6172
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 11 novembre 1982, une consultation médicale fictive au Kremlin convainc Iouri Andropov que son insuffisance rénale ne lui permettra pas de diriger durablement l’Union soviétique. Il renonce à succéder à Brejnev et rallie Dmitri Oustinov et Andreï Gromyko à Grigori Romanov, confirmé au secrétariat général le lendemain.
+
+  Romanov utilise les réseaux d’Andropov pour combattre la corruption et renouveler les cadres. Il expérimente des indicateurs de qualité, des contrats de livraison et une autonomie limitée des entreprises, sans privatisation générale. Gorbatchev demeure chargé de l’agriculture et des approvisionnements, sans contrôler la presse ni la réforme constitutionnelle. Les résultats restent inégaux ; les sanctions frappent aussi les travailleurs et les nouvelles mesures produisent de nouveaux mensonges.
+
+  Le retrait des grandes unités soviétiques d’Afghanistan s’achève au printemps 1987. La rationalisation militaire préserve la dissuasion et la fidélité stratégique de l’Europe orientale. Le patrimoine religieux retrouve une visibilité encadrée, mais les traditions nationales et confessionnelles alimentent des contestations que le Parti réprime. La catastrophe de Tchernobyl, conservée dans cette branche, révèle les limites du contrôle autoritaire de l’information.
+
+  En 1989, le mur de Berlin ne tombe pas. En 1991, les conflits nationaux persistent, mais aucune présidence russe rivale ne donne à Eltsine les moyens de dissoudre le centre. L’Union conserve ses quinze républiques, au prix de concessions administratives, de transferts et de répression.
+
+  Les dirigeants fictifs Viktor Anissimov, en 1998, puis Pavel Zorine, en 2016, poursuivent la modernisation publique et le monopole du Parti. Au 13 octobre 2026, l’URSS dispose de services et d’infrastructures améliorés, mais reste marquée par les pénuries, le retard technologique et des frontières surveillées. La France conserve sa fonction diplomatique et ses industries stratégiques dans une Europe occidentale intégrée, sans réunification allemande ni dividende durable de la paix. La continuité protège certaines garanties sociales tout en prolongeant la tutelle politique.
+notes_conception: |-
+  La consultation du 11 novembre 1982 et son bureau médical sont des éléments fictifs explicitement datés par le chapitre I. Les coordonnées situent le Kremlin, sans prétendre localiser ce bureau. Les personnages fictifs ne décalquent pas de figure réelle déterminée.
+
+  ### 1. Le point de divergence doit rester minuscule
+
+  Ne pas faire survivre Andropov artificiellement pendant cinq ou dix ans.
+
+  La divergence tient seulement à un diagnostic médical légèrement plus
+  pessimiste en novembre 1982. Andropov comprend quelques mois plus tôt ce que
+  son corps finira de toute façon par lui imposer : il ne peut pas devenir le
+  dirigeant durable dont l’URSS aurait besoin.
+
+  Il décide donc de devenir faiseur de roi plutôt que secrétaire général.
+
+  Toute l’uchronie découle de cette décision.
+
+  **Un néphrologue formule autrement un pronostic ; l’URSS existe encore après
+  1991.**
+
+  ### 2. Romanov ne doit surtout pas devenir Gorbatchev avec un autre nom
+
+  Le scénario n’a d’intérêt que si Romanov sauve l’URSS **en restant profondément
+  soviétique**.
+
+  Il ne croit ni au pluralisme, ni au marché souverain, ni à la liberté de la
+  presse comme principe politique.
+
+  Sa réforme repose sur :
+
+  * la discipline ;
+  * la responsabilité des cadres ;
+  * la lutte contre la corruption ;
+  * le renouvellement générationnel ;
+  * la modernisation industrielle ;
+  * l’amélioration de la consommation ;
+  * le maintien du monopole du Parti.
+
+  Il faut conserver son caractère rugueux, autoritaire et parfois brutal.
+
+  ### 3. Andropov n’est pas le héros secret du scénario
+
+  Il ouvre la porte puis disparaît.
+
+  Son utilité est précise : il fournit à Romanov l’appareil de sécurité
+  nécessaire pour attaquer les réseaux corrompus du brejnévisme.
+
+  Sa mort reste proche de la réalité historique.
+
+  Cela évite de transformer le scénario en l’habituelle « URSS d’Andropov ».
+
+  ### 4. Tchernenko représente les deux années que l’URSS ne perd pas
+
+  Son absence du sommet est presque aussi importante que l’arrivée de Romanov.
+
+  Dans notre histoire, 1984-1985 prolongent une gérontocratie déjà épuisée. Ici,
+  cette pause n’existe pas.
+
+  Les réformes commencent deux à trois ans avant celles de Gorbatchev, mais dans
+  une direction différente.
+
+  ### 5. Gorbatchev doit rester présent
+
+  Ne pas le purger inutilement.
+
+  Il est intelligent, énergique et utile sur certaines questions pratiques.
+  Romanov peut donc l’utiliser sur l’agriculture, les approvisionnements, les
+  cadres régionaux ou certaines réformes administratives.
+
+  Ce qu’il ne doit jamais obtenir, ce sont les leviers permettant une révolution
+  institutionnelle :
+
+  la presse, l’idéologie, les nationalités, la réforme constitutionnelle et
+  surtout la direction suprême.
+
+  ### 6. La réforme économique ne doit pas devenir du dengisme
+
+  C’est l’un des points fondamentaux du scénario.
+
+  La solution romanovienne n’est pas :
+
+  **« enrichissez-vous sous le drapeau rouge ».**
+
+  Elle ressemble davantage à :
+
+  **« produisez correctement, cessez de mentir, et servez l’État ».**
+
+  Le marché reste périphérique.
+
+  L’objectif est d’obtenir une économie planifiée moins absurde, pas une économie
+  capitaliste dirigée par un Parti communiste.
+
+  ### 7. La réforme du plan doit être concrète
+
+  Éviter les formules vagues du genre « l’économie devient plus efficace ».
+
+  Montrer précisément ce qui change :
+
+  une usine de chaussures n’est plus récompensée uniquement parce qu’elle produit
+  trois millions de paires, mais parce que les chaussures existent dans les bonnes
+  tailles, arrivent dans les magasins, tiennent plus de six mois et correspondent
+  à la demande.
+
+  La réforme romanovienne doit être visible dans ces détails.
+
+  ### 8. Ne pas rendre l’URSS miraculeusement prospère
+
+  Le pays conserve :
+
+  * une faible productivité ;
+  * de gigantesques dépenses militaires ;
+  * une agriculture difficile ;
+  * des pénuries périodiques ;
+  * des problèmes démographiques ;
+  * une administration lourde ;
+  * un retard informatique ;
+  * des conflits nationaux.
+
+  Romanov ne transforme pas l’URSS en Japon.
+
+  Il transforme un système en décomposition en système médiocre mais fonctionnel.
+
+  Cela suffit.
+
+  ### 9. L’innovation idéologique est aussi importante que l’économie
+
+  Le régime doit comprendre que le marxisme-léninisme officiel ne suffit plus à
+  produire de la loyauté.
+
+  La solution est une sorte de **soviétisme civilisationnel** combinant :
+
+  * Lénine ;
+  * la Grande Guerre patriotique ;
+  * la puissance industrielle ;
+  * la mémoire impériale russe réinterprétée ;
+  * les traditions nationales ;
+  * le sacrifice collectif ;
+  * une morale de service public.
+
+  Ne jamais faire de l’orthodoxie une religion d’État.
+
+  Cela détruirait immédiatement l’équilibre multinational.
+
+  ### 10. La religion doit rester une source de tension
+
+  La récupération religieuse n’est pas magique.
+
+  Le christianisme peut légitimer le sacrifice et la communauté, mais il possède
+  également une vérité propre qui échappe au Parti.
+
+  L’islam peut moraliser certaines sociétés soviétiques, mais aussi renforcer
+  leurs identités nationales.
+
+  Le catholicisme lituanien ou l’uniatisme ukrainien peuvent devenir des foyers
+  de résistance.
+
+  Romanov joue donc constamment avec un outil qu’il ne contrôle jamais
+  totalement.
+
+  ### 11. Le problème des nationalités ne disparaît pas
+
+  Il faut éviter le déterminisme inverse consistant à penser que l’absence de
+  Gorbatchev supprime automatiquement les tensions nationales.
+
+  Elles restent extrêmement fortes.
+
+  La différence est institutionnelle : elles ne rencontrent pas simultanément un
+  centre qui délégitime son propre pouvoir, autorise la création de tribunes
+  politiques concurrentes et crée une souveraineté russe opposée à l’Union.
+
+  La crise nationale existe.
+
+  Elle ne devient simplement pas une réaction en chaîne générale.
+
+  ### 12. Eltsine est un personnage structurellement dangereux
+
+  Il ne faut pas nécessairement le faire arrêter ou disparaître.
+
+  Il suffit que le système romanovien ne lui fournisse jamais ce que Gorbatchev
+  lui a fourni : une scène nationale, des élections concurrentielles et surtout
+  une institution russe capable de rivaliser avec l’Union.
+
+  Sans présidence de la RSFSR, Eltsine peut rester un apparatchik turbulent.
+
+  Il ne peut pas démanteler l’État soviétique de l’intérieur.
+
+  ### 13. Le bloc de l’Est doit survivre autrement qu’en 1968 permanent
+
+  Romanov sait qu’envoyer des chars partout finirait par coûter trop cher.
+
+  La doctrine devient :
+
+  **autonomie économique relative, fidélité stratégique absolue.**
+
+  La Hongrie peut expérimenter.
+
+  La Pologne peut négocier.
+
+  La RDA peut moderniser son économie.
+
+  Mais personne ne quitte le pacte de Varsovie.
+
+  ### 14. Ne pas faire « gagner » immédiatement l’URSS
+
+  Le résultat le plus intéressant est précisément l’absence de victoire
+  spectaculaire.
+
+  En 1991, les États-Unis peuvent encore être nettement plus riches,
+  technologiquement plus avancés et culturellement plus attractifs.
+
+  Simplement, leur adversaire n’a pas disparu.
+
+  Le « gagnant » de la guerre froide cesse donc d’être évident.
+
+  Et plus l’URSS romanovienne survit longtemps, plus la notion même de victoire
+  américaine de 1991 devient incompréhensible.
+
+  ### 15. Ce n’est pas une Chine soviétique
+
+  Toujours conserver les différences structurelles :
+
+  la Chine dispose d’une immense paysannerie dont la libéralisation peut produire
+  une croissance spectaculaire ; l’URSS est déjà une société industrielle et
+  urbaine.
+
+  La Chine est beaucoup plus homogène civilisationnellement ; l’URSS est une
+  fédération impériale multinationale.
+
+  La Chine peut réutiliser le confucianisme ; l’URSS doit bricoler une synthèse
+  nouvelle entre léninisme, patriotisme soviétique et traditions nationales.
+
+  Enfin, Romanov refuse de faire de l’enrichissement individuel le moteur du
+  système.
+
+  ### 16. Garder une URSS reconnaissable
+
+  C’est probablement la règle esthétique essentielle.
+
+  Moscou en 2026 ne doit pas ressembler à Shanghai avec des étoiles rouges.
+
+  Elle doit avoir évolué à partir de ce qu’était réellement l’Union soviétique :
+
+  métro monumental, grands ensembles rénovés, ministères gigantesques, industrie
+  publique, infrastructures collectives, architectures nouvelles mais massives,
+  technologie intégrée à un État omniprésent.
+
+  À très long terme, l’esthétique peut devenir celle d’une sorte de **Rome
+  soviétique** : un régime qui a cessé depuis longtemps d’être révolutionnaire
+  mais qui continue à se percevoir comme une civilisation, avec ses symboles, ses
+  rites, ses monuments, ses saints laïques et désormais une relation complexe avec
+  les religions historiques.
+
+  ### 17. Principe général du scénario
+
+  Ne jamais raconter :
+
+  **« Romanov avait les bonnes idées et tout fonctionne. »**
+
+  Raconter :
+
+  **« Romanov évite plusieurs erreurs catastrophiques commises simultanément dans
+  notre histoire, ce qui suffit à empêcher un système immense mais fragile de
+  s’effondrer. »**
+
+  L’uchronie repose moins sur un miracle soviétique que sur l’absence d’une
+  succession de catastrophes politiques entre 1985 et 1991.
+
+  C’est précisément ce qui la rend plausible.
+
+  Et c’est aussi ce qui fait toute l’ironie de son titre :
+
+  **L’URSS ne tombe pas en 1991.**
+
+  Elle n’a pas lieu.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: IX
+  periode: La France des années 1980
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - economique
+  - institutionnelle
+  - militaire
+  - religieuse
+  - sociale
+  tonalites:
+  - ambigue
+  - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Un régime peut-il éviter son effondrement en améliorant ses services sans libérer
+    ses citoyens ?
+  singularite: La survie soviétique procède d’une succession différente et de réformes limitées du
+    plan ; elle se prolonge jusqu’en 2026 sans prospérité miraculeuse ni victoire sur l’Occident.
+  conflit_structurant: La continuité du centre protège l’emploi, les pensions et les infrastructures,
+    mais exige le monopole du Parti, la surveillance et le refus de la souveraineté des peuples.
+  motifs:
+  - etat-et-impossible
+  - ordre-et-liberte-liberte-et-ordre
+  - centre-contre-peripherie
+entites:
+  personnages:
+  - iouri-andropov
+  - grigori-romanov
+  - mikhail-gorbatchev
+  - konstantin-tchernenko
+  - dmitri-oustinov
+  - andrei-gromyko
+  - serguei-akhromeiev
+  - boris-eltsine
+  - pimene-de-moscou
+  - valeri-legassov
+  - wojciech-jaruzelski
+  - erich-honecker
+  - helmut-kohl
+  - ronald-reagan
+  - leonid-brejnev
+  - francois-mitterrand
+  - georges-marchais
+  - lech-waesa
+  - viktor-anissimov
+  - pavel-zorine
+  personnages_libres:
+  - Vitali Fedortchouk
+  - Viktor Tchebrikov
+  - Vera Soukhanova
+  - Ona Vaitkutė
+  - René Le Floch
+  organisations:
+    - parti-communiste-de-lunion-sovietique
+    - kgb
+    - gosplan
+    - gossnab
+    - pacte-de-varsovie
+    - solidarnosc
+    - parti-communiste-francais

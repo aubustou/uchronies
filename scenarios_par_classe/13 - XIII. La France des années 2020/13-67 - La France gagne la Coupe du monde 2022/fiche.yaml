@@ -1,0 +1,91 @@
+schema_version: 2
+numero: "13-67"
+slug: la-france-gagne-la-coupe-du-monde-2022
+titre: La France gagne la Coupe du monde 2022
+resume: À Lusail, la France remporte la Coupe du monde 2022 aux tirs au but après le triplé de Kylian Mbappé. Sa troisième étoile consacre la dynastie des Bleus et transforme Didier Deschamps en institution du football français.
+date_divergence: "2022-12-18"
+precision_date: jour
+lieux_divergence:
+  - nom: Stade de Lusail, Lusail, Qatar
+    latitude: 25.4200
+    longitude: 51.4900
+entites:
+  personnages:
+    - zinedine-zidane
+  personnages_libres:
+    - Kylian Mbappé
+    - Didier Deschamps
+    - Kingsley Coman
+    - Aurélien Tchouaméni
+    - Hugo Lloris
+    - Emiliano Martínez
+    - Lionel Messi
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Lusail, 18 décembre 2022. Après cent vingt minutes d’une finale devenue
+  instantanément légendaire, la France et l’Argentine sont à égalité, trois buts
+  partout. Kylian Mbappé a inscrit les trois buts français.
+
+  Lors de la séance de tirs au but, Emiliano Martínez ne repousse pas la
+  tentative de Kingsley Coman. Aurélien Tchouaméni marque également la sienne.
+  Hugo Lloris, lui, arrête un tir argentin. La France remporte la Coupe du monde
+  2022.
+
+  Elle devient la première sélection depuis le Brésil de 1962 à conserver son
+  titre mondial. Une génération française déjà championne en 2018 devient
+  immédiatement l’une des grandes dynasties de l’histoire du football.
+
+  Mais la victoire transforme surtout la place de Didier Deschamps dans
+  l’histoire. Champion du monde comme joueur en 1998, vainqueur comme
+  sélectionneur en 2018 puis en 2022, il devient l’architecte incontestable de
+  quinze années de domination française. Il rejoint Vittorio Pozzo parmi les
+  rares sélectionneurs sacrés deux fois de suite et peut désormais revendiquer
+  un bilan presque sans équivalent dans le football international moderne.
+
+  Toutes les critiques sur son jeu prudent, ses choix humains ou son
+  conservatisme tactique deviennent beaucoup plus difficiles à porter. Elles
+  existent encore, mais elles ressemblent désormais à des querelles esthétiques
+  face à un homme qui gagne. La Fédération n’a plus seulement intérêt à le
+  conserver : elle construit autour de lui.
+
+  Deschamps devient progressivement autre chose qu’un sélectionneur. Il devient
+  une institution du football français, presque un équivalent sportif d’un grand
+  serviteur de l’État. Chaque compétition suivante pose moins la question de son
+  maintien que celle de savoir quand lui-même décidera de partir.
+
+  La succession devient donc un problème majeur. Aucun entraîneur français ne
+  peut facilement prendre la place d’un homme ayant remporté deux Coupes du
+  monde consécutives. Zinédine Zidane, longtemps présenté comme son successeur
+  naturel, doit attendre ou accepter de construire sa carrière internationale
+  ailleurs. La victoire de 2022 peut ainsi prolonger l’ère Deschamps de
+  plusieurs années et retarder profondément le renouvellement du football
+  français.
+
+  La finale appartient néanmoins à Mbappé. À vingt-trois ans, il devient double
+  champion du monde après avoir marqué quatre buts en deux finales, dont un
+  triplé lors de la seconde. Une performance qui aurait dû rester comme l’un des
+  exploits les plus extraordinaires accomplis dans une finale de Coupe du monde
+  cesse d’être associée à une défaite.
+
+  Lionel Messi, en revanche, quitte le Qatar sans le seul trophée majeur qui
+  manque encore à sa carrière. Son tournoi reste immense, mais la finale de
+  Lusail devient son grand rendez-vous manqué. Le paradoxe est cruel :
+  l’Argentine de Messi inscrit trois buts dans une finale de Coupe du monde et
+  perd. La France en inscrit trois grâce au même joueur et gagne.
+
+  Après 1998, 2018 et 2022, la France possède désormais trois étoiles. Didier
+  Deschamps en a remporté trois. Et Kylian Mbappé, à vingt-trois ans, en possède
+  déjà deux.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []

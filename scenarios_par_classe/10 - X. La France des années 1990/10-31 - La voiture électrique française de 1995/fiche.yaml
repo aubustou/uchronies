@@ -1,0 +1,46 @@
+schema_version: 2
+numero: "10-31"
+slug: la-voiture-electrique-francaise-de-1995
+titre: La voiture électrique française de 1995
+resume: >-
+  En 1992, Renault et Matra financent l’homologation et la mise en série de la Zoom, petite voiture électrique à empattement variable. Une première série commerciale est prévue pour 1995, confrontant l’industrie aux batteries, aux bornes et aux usages urbains réels.
+date_divergence: '1992'
+precision_date: annee
+lieux_divergence:
+- nom: Boulogne-Billancourt, France
+  latitude: 48.84
+  longitude: 2.24
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1992, Renault et Matra décident de concrétiser leur projet de petite voiture électrique urbaine Zoom, prototype doté d’un empattement variable permettant de réduire son encombrement au stationnement. Alors qu’une commercialisation avait été envisagée pour 1995-1996 sans aboutir, les deux entreprises s’engagent cette fois dans le développement d’une version homologuée et financent une première série commerciale pour 1995.
+notes_conception: >-
+  Étudier la fiabilité des batteries, l’implantation de bornes, les usages urbains et la concurrence avec les citadines thermiques. Ne pas présumer que cette première génération aurait remporté le marché.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: La France des années 1990
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - economique
+  - infrastructurelle
+  - scientifique
+  - sociale
+  tonalites:
+  - ambigue
+editorial:
+  motifs:
+  - prototypes-reveles
+entites:
+  organisations:
+  - renault
+  - matra
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,115 @@
+schema_version: 2
+numero: "2-17"
+slug: menton-declenche-la-guerre-des-trois-mers
+titre: Menton déclenche la guerre des trois mers
+resume: En 1450, un immense gisement argentifère du haut Careï finance la puissance maritime des Grimaldi.
+  Pour empêcher leur partage, Menton divulgue les dettes dynastiques en 1482 et déclenche trente ans de
+  guerre, au prix de sa propre puissance.
+date_divergence: '1450-10-17'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: 'Le 17 octobre 1450, Giacomo da Tenda découvre dans le haut Careï un réseau exceptionnel
+  de veines de plomb argentifère. Jean Ier Grimaldi négocie une redevance avec la Savoie et emprunte pour
+  exploiter la mine. Sous ses successeurs, le conseil des trois sceaux et la Compagnie des trois places
+  associent dynastie, créanciers et communautés propriétaires. L’argent finance des galères louées, des
+  escortes et des droits portuaires sur la côte ligure, puis à Saint-Florent, Porto Conte et Portopetro,
+  sans constituer un empire territorial continu.
+
+
+  La caisse de Menton refinance marchands, agents princiers et capitaines de course ; ses archives accumulent
+  leurs garanties secrètes. Menacé de partage par la France, la Savoie et Gênes, le conseil fait publier
+  en septembre 1482 les obligations dynastiques qu’il conserve. La révélation des garanties concurrentes
+  provoque une crise du crédit et ruine aussi la confiance dans la caisse. La guerre des trois mers se
+  prolonge jusqu’en 1512, entre blocus, prises, réquisitions et négociations locales.
+
+
+  Les créanciers limitent les décisions des Grimaldi et empêchent en 1505 la succession violente de Jean
+  II par Lucien. La paix laisse les trois places à la dynastie mais retire les garnisons extérieures,
+  interdit la course et limite la flotte à trois galères. Au 1er novembre 1512, Menton demeure un centre
+  de comptes et de liquidation sous contraintes françaises, savoyardes et génoises ; les communautés obtiennent
+  des recours sans réparation intégrale. La France gagne des routes et une organisation maritime plus
+  solide au prix d’une guerre coûteuse.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+  - economique
+  - politique
+  - militaire
+  - institutionnelle
+  - sociale
+  tonalites:
+  - ambigue
+  - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+notes_conception: 'La date au jour est celle, explicitement fictive, du chapitre I ; elle ne désigne pas
+  une découverte historique attestée. Le point cartographique reprend la source réelle du Careï, repère
+  du haut bassin à Castillon, et non une localisation prétendument connue de la mine. Le gisement, ses
+  rendements, les actes de la compagnie et la guerre sont inventés. Les dates des personnages historiques
+  décrivent leur biographie réelle : Jean II meurt en 1505 dans notre histoire mais vit encore en 1512
+  dans cette branche. Les naissances incertaines de Claudine, Lambert et Louis de Savoie et les dates
+  contradictoires de Pomelline ne sont pas fixées dans leurs fiches. L’attribution existante de l’idée
+  à ChatGPT est conservée.'
+lieux_divergence:
+- nom: Haut Careï — source du Careï, Castillon (repère du bassin minier fictif)
+  latitude: 43.845
+  longitude: 7.4654
+editorial:
+  question_centrale: Un petit État peut-il défendre son autonomie en dévoilant les dettes des puissants
+    sans détruire le crédit qui le fait vivre ?
+  singularite: Une puissance minière devient un réseau d’escales, de créances et de preuves ; trois générations
+    de notaires, de transporteurs et de marins montrent comment sa survie laisse les pertes aux plus petits.
+  conflit_structurant: La souveraineté des Grimaldi dépend des créanciers qui financent leur défense,
+    tandis que les communautés et les équipages supportent le coût des garanties.
+  motifs:
+  - empire-des-flux
+  - idee-devenue-institution
+  - la-reussite-comme-catastrophe
+entites:
+  personnages:
+  - jean-ier-de-monaco
+  - catalan-de-monaco
+  - claudine-de-monaco
+  - lambert-de-monaco
+  - pomelline-fregoso
+  - jean-ii-de-monaco
+  - lucien-de-monaco
+  - louis-ier-de-savoie
+  - charles-viii
+  - louis-xii
+  - louis-xi
+  - giacomo-da-tenda
+  - antonio-borrone
+  - niccolo-borrone
+  - tommaso-borrone
+  - oberto-viale
+  - battista-lanteri
+  - benedetta-viale
+  - petru-d-oletta
+  personnages_libres:
+  - Pietro Lanteri
+  - Andrea Lanteri
+  - Francesch Esteve
+  - Margarida
+  - Lorenzo Viale
+  - Jehan de Cuges
+  organisations:
+    - maison-grimaldi
+    - compagnie-des-trois-places
+    - conseil-des-trois-sceaux
+    - casa-di-san-giorgio
+    - couronne-de-france
+    - maison-de-savoie
+    - republique-de-genes
+    - couronne-daragon

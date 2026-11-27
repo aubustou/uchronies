@@ -1,0 +1,80 @@
+schema_version: 2
+numero: "14-18"
+slug: la-france-reussit-trop-bien
+titre: La France réussit trop bien
+resume: 'Fil rouge général de nombreux scénarios : la France découvre plus tôt une forme de puissance anormale — scientifique, clandestine, linguistique, institutionnelle, nucléaire ou numérique — puis doit vivre avec les conséquences monstrueuses de sa réussite.'
+date_divergence: '1938'
+entites:
+  personnages:
+  - georges-mandel
+  - jean-perrin
+  - rene-carmille
+  - jean-zay
+  - jean-moulin
+  - charles-de-gaulle
+  - helene-berard
+  - arezki-ait-idir
+  - jeanne-vialat
+  - louise-delaunay
+  - frederic-joliot-curie
+  - irene-joliot-curie
+  - lew-kowarski
+  - hans-von-halban
+  organisations:
+  - cea
+  - projet-manhattan
+  - banque-de-france
+  - securite-sociale
+  - front-de-liberation-nationale
+  - viet-minh
+  - france
+  - royaume-uni
+  - etats-unis
+  lieux:
+  - paris
+  - alger
+  - bordeaux
+  - londres
+  - moscou
+precision_date: annee
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+notes_conception: |-
+  Composition transversale, sans unique scénario de base. Prendre notamment pour points d’appui :
+  - 702 — Joliot-Curie construit la bombe française en 1940 : la réussite scientifique devenue puissance dangereuse.
+  - 815 — Jacques Bergier devient l’éminence grise de la France : l’État qui absorbe le savoir marginal.
+  - 1313 — Les Jeux olympiques fondent l’État algorithmique : l’efficacité technique convertie en gouvernement.
+  - 1500 — François Villon, puissance occulte immortelle : la puissance clandestine qui dévore archives et institutions.
+  - 1516 — Le français devient physiquement contagieux : la réussite culturelle qui devient contrainte collective.
+
+  Ne pas les additionner dans une seule chronologie littérale. Le scénario doit construire un fil rouge, comparer les mécanismes de réussite et montrer leur catastrophe commune : une France plus capable, mais moins libre et moins gouvernable.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: canon
+  mise_en_avant: false
+classement:
+  classe: XIV
+  periode: Scénarios composites et croisements proposés
+  plausibilite: metahistorique
+  echelle: francaise
+  dominantes:
+  - politique
+  - scientifique
+  - institutionnelle
+  tonalites:
+  - pessimiste
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Que devient un pays qui obtient exactement ce qu’il voulait ?
+  singularite: Ce n’est pas un scénario mais le fil rouge qui relie les réussites anormales du corpus.
+  conflit_structurant: Chaque avance décisive rend la France plus puissante et moins gouvernable.
+  motifs:
+    - la-reussite-comme-catastrophe

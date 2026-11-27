@@ -1,0 +1,67 @@
+schema_version: 2
+numero: "7-75"
+slug: lhomme-de-quebec
+titre: L’Homme de Québec
+resume: >-
+  Installé à Québec et Montréal après 1940, de Gaulle découvre que la France
+  n’est pas seule à parler français. Cette France libre nord-atlantique fait de
+  Saint-Pierre-et-Miquelon son premier territoire et politise la francophonie.
+date_divergence: '1940-06'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Après l’effondrement français, le gouvernement québécois propose d’accueillir Charles de Gaulle pour une visite qui devait être symbolique. Ottawa, soucieux de ménager à la fois Londres, Washington, Vichy et une opinion canadienne-française extrêmement sensible à la question de la conscription, n’autorise qu’un séjour limité.
+
+  De Gaulle s’installe.
+
+  Depuis Québec et Montréal, il lance des appels non seulement aux Français de métropole et de l’Empire, mais à la diaspora française et au monde francophone. Saint-Pierre-et-Miquelon devient son premier objectif territorial. Les comités de la France libre se multiplient au Canada, en Nouvelle-Angleterre et dans les Caraïbes.
+
+  La France libre se découvre alors une dimension qu’elle n’avait presque jamais pensée politiquement : la France n’est pas seule à parler français.
+
+  Mais la présence du général fracture le Canada. Les anglophones craignent une agitation étrangère ; une partie du clergé et des nationalistes québécois se méfie de la guerre britannique ; les fédéralistes craignent que Paris ne transforme une solidarité culturelle en revendication politique.
+
+  De Gaulle doit apprendre à mobiliser les Québécois pour la France sans leur dire quelle doit être leur relation avec Ottawa.
+notes_conception: |-
+  ### Principe
+
+  C’est le scénario de la francophonie avant la Francophonie. Ottawa ne remplace pas Washington : le Canada conserve ses relations avec Vichy jusqu’en 1942 et la conscription reste politiquement explosive au Québec. Il tolère de Gaulle parce qu’il est allié de Londres et populaire dans une partie de la population, sans le reconnaître comme gouvernement français.
+
+  Saint-Pierre-et-Miquelon devient beaucoup plus important : le minuscule territoire voisin matérialise cette France libre nord-atlantique. À long terme, le passage de de Gaulle transforme la référence française du nationalisme québécois, qui cesse d’être seulement généalogique ou culturelle.
+
+  Le « Vive le Québec libre ! » de 1967 ne peut alors plus surgir isolément : soit il n’est jamais prononcé, parce que le rapport est institutionnalisé depuis la guerre, soit il reprend un vocabulaire de 1940 dont la charge est plus lourde encore.
+entites:
+  personnages:
+    - charles-de-gaulle
+    - william-lyon-mackenzie-king
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - culturelle
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Une solidarité francophone de guerre peut-elle mobiliser le Québec sans
+    transformer la France libre en acteur de la politique canadienne ?
+  singularite: >-
+    De Gaulle découvre depuis Québec une France qui dépasse l’État français et
+    fait de la diaspora francophone une ressource politique contemporaine.
+  conflit_structurant: >-
+    La France libre veut la solidarité québécoise, tandis qu’Ottawa redoute que
+    cette solidarité devienne une revendication nationale concurrente.
+  motifs: []

@@ -1,0 +1,56 @@
+schema_version: 2
+numero: "4-58"
+slug: le-general-qui-manquait
+titre: Le général qui manquait
+resume: >-
+  Le 5 octobre 1795, Napoléon Bonaparte est retenu loin de Paris tandis que les
+  sections royalistes menacent la Convention. Barras doit sauver le régime sans
+  l’officier dont Vendémiaire devait lancer la carrière.
+date_divergence: "1795-10-05"
+precision_date: jour
+lieux_divergence:
+  - nom: "Paris, France"
+    latitude: 48.8566
+    longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 13 vendémiaire an IV, soit le 5 octobre 1795, le général Napoléon Bonaparte
+  se trouve hors de Paris, retenu par une mission militaire, alors qu’une
+  insurrection des sections royalistes menace la Convention nationale et le
+  nouveau régime républicain. Paul Barras, chargé de défendre le gouvernement,
+  ne peut donc pas confier à Bonaparte la direction opérationnelle de la
+  répression, contrairement à l’histoire réelle, où l’emploi décisif de
+  l’artillerie contre les insurgés a ouvert au jeune général la voie d’une
+  ascension politique et militaire fulgurante.
+notes_conception: |-
+  Suivre deux histoires parallèles : Paris sans Bonaparte et Bonaparte sans
+  Vendémiaire. Barras peut choisir Brune ou un autre général ; la Convention peut
+  vaincre, subir un siège ou tomber. Bonaparte reste un officier compétent et
+  remarqué à Toulon, mais son accès au commandement de l’armée d’Italie devient
+  beaucoup moins assuré.
+
+  Étudier une campagne d’Italie menée par un autre, une ascension différée de
+  Bonaparte, l’absence de Brumaire ou l’apparition d’un « napoléonisme sans
+  Napoléon », porté par un autre général que les guerres rendent indispensable.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - epique
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,73 @@
+schema_version: 2
+numero: "0-0"
+slug: la-nouvelle-guinee-devient-un-grand-foyer-de-civilisation
+titre: La Nouvelle-Guinée devient un grand foyer de civilisation
+resume: >-
+  Vers 3000 av. J.-C., un drainage partagé à Kuk soutient une croissance durable et des chefferies montagnardes. Leurs réseaux de jardins, de relais et de ports aboutissent en 1901 à une union capable de négocier avec les puissances coloniales, mais traversée de dettes et d’inégalités.
+date_divergence: '-3000'
+precision_date: annee
+lieux_divergence:
+- nom: Kuk Swamp, Papouasie-Nouvelle-Guinée
+  latitude: -5.7837
+  longitude: 144.3317
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 3000 av. J.-C., plusieurs communautés de la marge occidentale du marais de Kuk relient leurs fossés à un exutoire entretenu ensemble. Ce Premier Accord des prises réduit les pertes de récoltes et soutient une croissance démographique durable. La garde des ouvrages se transmet dans certaines maisons : la sécurité alimentaire progresse avec les obligations de travail et les dépendances héréditaires.
+
+
+  Les jardins, les relais de portage et les accords entre bassins constituent un foyer montagnard dense, sans empire unifié. Les intermédiaires littoraux négocient avec les navigateurs austronésiens et conservent leurs propres intérêts. Des ligues organisent les compensations et les passages ; l’écriture commerciale reste disputée. La patate douce, diffusée dans les hautes terres au XVIIe siècle dans cette branche, permet aux nouvelles pentes de contester les anciens gardiens.
+
+
+  La Convention des quatre débouchés de 1836 puis le Pacte des Routes et des Eaux de 1869 associent bassins et ports dans une union à deux collèges, aux territoires discontinus. Au 1er juillet 1901, elle protège une autonomie contractuelle face aux puissances industrielles sans représenter toute la Nouvelle-Guinée. L’affaire Desfossés et l’intervention de Nembi montrent les limites de cette réussite : les jardins résistent aux créances commerciales, mais les familles dépendantes, les porteurs et les cultivatrices restent inégalement représentés, tandis que capitaux et armes viennent de l’extérieur.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: '0'
+  periode: Préhistoire
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - institutionnelle
+  - infrastructurelle
+  - sociale
+  - economique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Comment une coopération agricole durable peut-elle préserver une autonomie collective tout en créant des dépendances héréditaires ?
+  singularite: >-
+    Cinq millénaires de jardins et de relais produisent une souveraineté contractuelle entre bassins et ports, sans empire insulaire ni conquête du Pacifique.
+  conflit_structurant: >-
+    Ceux qui garantissent l’eau et les passages transforment leur service en prélèvements ; résister aux puissances étrangères renforce aussi les élites qui parlent au nom des cultivateurs.
+  motifs:
+  - idee-devenue-institution
+  - empire-des-flux
+  - confederation-instable
+entites:
+  personnages:
+  - porte-bois
+  - deux-boutures
+  - voile-rousse
+  - nasse-longue
+  - grand-seuil
+  - feuille-seche
+  - sori-des-deux-rades
+  - wena-des-jardins-hauts
+  - sapar-du-bas-ramu
+  - armand-desfosses
+  - nembi-du-jardin-des-casuarinas
+  personnages_libres:
+  - Bord-Clair
+  organisations:
+  - ligue-des-neuf-traverses
+  - union-des-routes-et-des-eaux
+  - desfosses-freres

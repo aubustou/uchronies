@@ -16,7 +16,8 @@ The generator places each image at the end of its chapter and publishes a WebP.
 
 `uchronies-generer` reads that content and produces the static site: an
 editorial home page (`index.html`), one page per scenario
-(`scenarios/<classe>-<numero>.html`), one per editorial parcours or structural
+(`scenarios/<numero>.html` — les anciennes adresses listées dans
+`redirections-scenarios.yaml` y redirigent), one per editorial parcours or structural
 motif (`parcours/<id>.html`), and `atelier.html`, linked from every page. Les
 anciennes URL de collections peuvent être conservées comme redirections vers un
 parcours. There is
@@ -87,7 +88,7 @@ refuses a fiche serialized as JSON or as an inline mapping.
 
 ```yaml
 schema_version: 2
-numero: "615"
+numero: "16-35"
 slug: "une-divergence-plausible"
 titre: "Une divergence plausible"
 resume: >-
@@ -197,7 +198,7 @@ de scénario s'intègrent par leur manifeste `vignettes/vignettes.yaml`.
 ## Content, Style, and Naming
 
 Keep prose and user-facing metadata in French. Name a new directory
-`<numero> - <Titre>`; for example, `615 - Une divergence plausible`. Keep
+`<numero> - <Titre>`; for example, `16-35 - Une divergence plausible`. Keep
 scenario Markdown within the renderer's supported subset: headings (`#` to
 `###`), paragraphs, `-` or `*` lists, blockquotes, horizontal rules, emphasis,
 HTTP(S) Markdown links, and fenced code blocks — no tables, no `####`, no HTML.

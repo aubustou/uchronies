@@ -1,0 +1,145 @@
+schema_version: 2
+numero: "4-72"
+slug: les-chevaux-tranquilles
+titre: Les chevaux tranquilles
+resume: >-
+  Le 13 juillet 1842, les chevaux de Ferdinand-Philippe d’Orléans ne s’emballent
+  pas à la porte Maillot. L’héritier de Louis-Philippe survit et peut affronter
+  en adulte la crise de 1848. Sa présence ouvre une autre succession sans
+  garantir le salut d’une monarchie minée par ses contradictions politiques
+  et sociales.
+date_divergence: '1842-07-13'
+precision_date: jour
+lieux_divergence:
+  - nom: Porte Maillot, Paris, France
+    latitude: 48.878
+    longitude: 2.283
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 13 juillet 1842, alors que Ferdinand-Philippe d’Orléans, duc d’Orléans
+  et fils aîné du roi des Français Louis-Philippe Ier, se rend en voiture
+  du palais des Tuileries au château de Neuilly, ses chevaux restent calmes
+  au passage de la porte Maillot. Dans l’histoire réelle, leur emballement
+  avait poussé le prince royal à sauter de la voiture, provoquant une chute
+  mortelle. Cette fois, Ferdinand-Philippe poursuit son trajet sans incident
+  et demeure l’héritier du trône de la monarchie de Juillet.
+notes_conception: |-
+  L’intérêt du scénario réside dans le fait que la disparition de
+  Ferdinand-Philippe a privé la monarchie de Juillet d’un héritier adulte,
+  populaire et relativement réformateur, précisément quelques années avant
+  sa crise décisive. Militaire, amateur d’art et prince royal, il conserve
+  les dispositions et les contradictions de son milieu et de son époque.
+
+  L’historien Charles de Rémusat considérait rétrospectivement que la monarchie
+  n’aurait pas disparu en 1848 sans cet accident. Cette appréciation, rapportée
+  dans l’étude d’Hervé Robert, mérite d’être mise à l’épreuve plutôt que
+  considérée comme une certitude.
+
+  ## Le point de divergence : un accident évité
+
+  La divergence se limite aux chevaux qui restent calmes le 13 juillet 1842
+  à la porte Maillot. Le prince ne connaît pas l’avenir et ne bénéficie
+  d’aucune clairvoyance nouvelle. La dépêche de Guizot du 14 juillet décrit
+  une tentative de sortie de voiture pour échapper au danger ; les collections
+  de Carnavalet documentent la chute et les derniers instants du prince.
+  Distinguer ces témoignages historiques de la survie uchronique et des
+  conséquences politiques qu’il reste à construire.
+
+  ## 1842-1847 : un héritier encombrant
+
+  Ferdinand-Philippe conserve sa place dans la dynastie et ses relations avec
+  les milieux militaires, artistiques et libéraux. Sa popularité lui procure
+  une autorité personnelle qui peut progressivement entrer en contradiction
+  avec le conservatisme de son père et de François Guizot.
+
+  Explorer les possibilités d’une réforme électorale anticipée, d’un
+  rapprochement avec l’opposition dynastique et d’un conflit entre
+  Louis-Philippe et son héritier sur l’avenir du régime.
+
+  ## Février 1848 : l’épreuve décisive
+
+  Dans l’histoire réelle, Louis-Philippe abdique en faveur de son petit-fils
+  de neuf ans, le comte de Paris. La tentative d’établir une régence échoue
+  devant l’insurrection parisienne.
+
+  Dans cette uchronie, Ferdinand-Philippe a 37 ans et peut personnellement
+  assumer la succession. Il pourrait obtenir l’abdication de son père,
+  former un ministère réformateur, négocier avec les opposants ou prendre
+  la tête des forces chargées de maintenir l’ordre.
+
+  Mais sa présence ne supprime ni la crise économique, ni la question sociale,
+  ni le mouvement républicain. Sa popularité et ses convictions libérales
+  de 1842 pourraient également se révéler insuffisantes face aux
+  revendications de 1848.
+
+  ## Après 1848 : deux France possibles
+
+  Si Ferdinand-Philippe sauve la dynastie, explorer l’évolution d’une monarchie
+  parlementaire française, ses rapports avec les mouvements nationaux
+  européens et le destin politique de Louis-Napoléon Bonaparte. La Deuxième
+  République, le Second Empire et la guerre de 1870 pourraient alors connaître
+  des trajectoires profondément différentes.
+
+  Si la révolution l’emporte malgré tout, étudier la place d’un prétendant
+  orléaniste adulte, doté d’une expérience militaire et d’une légitimité
+  personnelle, dans la vie politique de la Deuxième République.
+
+  Ces deux issues restent des possibilités de développement, non deux
+  résultats simultanés. Le récit devra établir laquelle découle des
+  décisions prises depuis 1842, sans transformer l’autre en impossibilité
+  rétrospective.
+
+  ## Point de vigilance
+
+  Ne pas transformer Ferdinand-Philippe en démocrate moderne ou en sauveur
+  prédestiné de la monarchie. Son libéralisme s’inscrit dans les traditions
+  politiques de son temps et ne garantit ni son adhésion au suffrage universel,
+  ni sa capacité à résoudre les contradictions sociales du régime.
+
+  L’enjeu central reste donc : la monarchie de Juillet était-elle condamnée
+  par ses structures ou par les hommes qui la dirigeaient ?
+
+  Inscrire le scénario dans le motif « Homme providentiel » : deux chevaux
+  qui ne s’emballent pas suffisent à laisser ouverte la possibilité d’une
+  autre France au XIXe siècle. Le hasard préserve un acteur ; il ne tranche
+  pas à lui seul le rapport entre les hommes et les institutions.
+entites:
+  personnages:
+    - ferdinand-philippe-d-orleans
+    - louis-philippe-ier
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - institutionnelle
+    - sociale
+    - militaire
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    La monarchie de Juillet était-elle condamnée par ses structures ou par
+    les hommes qui la dirigeaient ?
+  singularite: >-
+    Un attelage qui reste calme préserve un héritier adulte, populaire et
+    relativement libéral, sans résoudre les contradictions du régime
+    qu’il pourrait recevoir en 1848.
+  motifs:
+    - homme-providentiel
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Mettre à l’épreuve l’hypothèse d’une monarchie sauvée par son héritier en
+  conservant la possibilité de son échec : la survie de Ferdinand-Philippe
+  transforme la succession de 1848, sans effacer les forces qui menacent
+  la monarchie de Juillet.

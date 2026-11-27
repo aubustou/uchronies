@@ -1,0 +1,55 @@
+schema_version: 2
+numero: "13-84"
+slug: le-general-dit-oui
+titre: Le général dit oui
+resume: >-
+  Le 7 décembre 2022, le général Marco Antônio Freire Gomes accepte d’engager
+  l’armée de terre brésilienne dans le projet de coup d’État de Jair Bolsonaro.
+  L’investiture de Lula devient l’enjeu d’une confrontation entre institutions.
+date_divergence: "2022-12-07"
+precision_date: jour
+lieux_divergence:
+  - nom: "Palais de l’Alvorada, Brasília, Brésil"
+    latitude: -15.7926
+    longitude: -47.8221
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 7 décembre 2022, au palais de l’Alvorada à Brasília, le général Marco
+  Antônio Freire Gomes, commandant de l’armée de terre brésilienne, accepte de
+  soutenir le projet de coup d’État présenté par le président Jair Bolsonaro
+  après sa défaite électorale face à Luiz Inácio Lula da Silva. Contrairement à
+  son refus historique, il engage l’armée de terre dans le processus destiné à
+  empêcher l’investiture du président élu, prévue pour le 1er janvier 2023.
+notes_conception: |-
+  Le premier enjeu est de déterminer si l’adhésion de Freire Gomes suffit à
+  entraîner la majorité du haut commandement, malgré l’opposition de l’armée de
+  l’air et les résistances institutionnelles. Examiner ensuite les réactions du
+  Congrès, des gouverneurs, des polices militaires des États et des principaux
+  partenaires étrangers.
+
+  La chronologie doit étudier la possibilité d’une prise de pouvoir suivie d’un
+  conflit entre les différentes composantes du camp victorieux : présidence,
+  généraux, partis conservateurs et militants bolsonaristes. Ne pas supposer que
+  l’accord d’un seul chef militaire garantit le succès ni l’unité du coup.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - militaire
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,149 @@
+schema_version: 2
+numero: "15-40"
+slug: la-derniere-planche
+titre: La dernière planche
+resume: >-
+  En 1762, Piranèse grave les ruines de bâtiments qui n’existent pas encore,
+  dont une Rome future dévastée qui semble accomplir la prophétie apocryphe de
+  Petrus Romanus. Placé sous scellés par Clément XIII, le dossier se transmet de
+  pape en pape à mesure que les autres planches se vérifient — jusqu’à ce qu’il
+  n’en reste plus qu’une.
+date_divergence: '1762'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1762, à Rome, Giovanni Battista Piranèse, graveur et architecte italien
+  célèbre pour ses représentations monumentales des ruines antiques, réalise
+  plusieurs gravures montrant les vestiges de bâtiments qui n’existent pas encore.
+  L’une d’elles représente la ville de Rome entièrement dévastée, avec des
+  monuments appartenant manifestement à un avenir lointain, et une scène qui
+  correspond au dernier passage des prophéties pontificales attribuées à saint
+  Malachie, publiées en 1595 : sous le pontificat de « Pierre le Romain », la cité
+  aux sept collines est détruite avant le Jugement dernier.
+
+  Informé de ces visions, le pape Clément XIII fait placer les plaques de cuivre et
+  leurs épreuves sous scellés dans les archives pontificales. Au cours des siècles
+  suivants, plusieurs édifices représentés par Piranèse sont effectivement
+  construits puis détruits dans les circonstances annoncées. Les papes prennent
+  progressivement conscience qu’ils conservent peut-être une représentation exacte
+  de la destruction future de Rome. Mais personne ne peut établir si la dernière
+  planche montre le Jugement dernier, une catastrophe naturelle, une destruction
+  politique de la cité, ou seulement l’interprétation que l’Église a donnée à une
+  image exacte.
+notes_conception: |-
+  ## Une prophétie apocryphe devenue terriblement crédible
+
+  Les prophéties attribuées à saint Malachie sont généralement considérées comme
+  une composition tardive. Le Vatican ne dispose d’aucune raison de les reconnaître
+  comme authentiques. Les gravures de Piranèse doivent constituer un phénomène
+  indépendant, dont les prédictions architecturales deviennent progressivement
+  vérifiables.
+
+  Le passage final, dit *Petrus Romanus*, annonce qu’après de nombreuses
+  tribulations la cité aux sept collines sera détruite. L’attribution de la
+  prophétie à Malachie n’est pas une doctrine officielle de l’Église : elle n’est
+  attestée dans les sources qu’en 1595, sous la plume d’Arnold Wion. La force du
+  scénario naît de la coexistence d’une prophétie douteuse et d’une preuve
+  matérielle qui paraît l’étayer.
+
+  ## Une planche différente des autres
+
+  Les premières gravures permettent d’identifier des édifices futurs et les ruines
+  qu’ils deviendront. La dernière montre la destruction de Rome dans des conditions
+  qui semblent correspondre à *Petrus Romanus*. La présence de bâtiments encore
+  inconnus doit empêcher de dater précisément la scène.
+
+  ## Une confirmation progressive
+
+  Chaque pontificat hérite du dossier et l’enrichit. Les constructions et les
+  destructions successives permettent d’identifier certaines planches. Ce n’est
+  qu’après plusieurs correspondances incontestables que le Vatican comprend toute
+  la portée possible de la dernière gravure.
+
+  Les archives peuvent conserver des annotations fictives telles que :
+
+  - 1762, Clément XIII : « À ne montrer à personne sans notre permission. »
+  - 1936, Pie XI : « La destruction du palais de cristal confirme la septième
+    planche. »
+  - 1944, Pie XII : « Les dernières ruines de la sixième planche ont été
+    identifiées. Nous ne pouvons plus invoquer la coïncidence. »
+  - Époque indéterminée : « Il ne reste désormais qu’une seule planche. »
+
+  Ces extraits ne doivent pas établir une chronologie rigide avant que le scénario
+  ne décide quelles planches se sont vérifiées, ni convertir le mystère en simple
+  mécanisme d’horlogerie.
+
+  ## Le secret pontifical
+
+  Développer une histoire institutionnelle du dossier, transmis de pape en pape
+  avec ses annotations, ses hypothèses et ses décisions. Les souverains pontifes
+  ne sont pas nécessairement d’accord sur sa signification : avertissement divin,
+  énigme naturelle, tentation ou dangereuse mystification.
+
+  ## Le problème de Pierre le Romain
+
+  Rien ne garantit que cette désignation soit un nom pontifical littéral. Les
+  autorités ecclésiastiques peuvent tenter de déterminer si elle annonce un pape
+  particulier, une fonction symbolique ou une figure encore inconnue. L’approche
+  d’un conclave peut rendre ce problème particulièrement aigu.
+
+  ## Prédestination et liberté
+
+  Les papes peuvent-ils empêcher l’accomplissement de la dernière gravure ? Les
+  tentatives de prévenir certaines destructions ont-elles réussi ? Une prophétie
+  peut-elle être déjouée, ou son accomplissement dépend-il précisément des
+  décisions prises pour l’éviter ?
+
+  ## Le scandale des archives
+
+  La divulgation du dossier exposerait non seulement le phénomène prophétique,
+  mais aussi les décisions successives des souverains pontifes. Certaines
+  catastrophes pourraient avoir été annoncées, certaines victimes averties et
+  d’autres abandonnées à leur sort.
+
+  ## Le détail topographique
+
+  Dans les ruines de Rome, la basilique Saint-Pierre peut encore être debout. La
+  prophétie annonce la destruction de la cité aux sept collines, non explicitement
+  celle de la basilique ; le Vatican ne se trouve pas sur l’une des sept collines
+  traditionnelles de Rome. Cette distinction devient théologiquement et
+  politiquement immense : l’Église survivrait-elle à Rome ? La destruction
+  annoncerait-elle la fin du monde, ou seulement celle de la cité qui a accueilli
+  la papauté pendant près de deux millénaires ?
+
+  ## Une fin volontairement indéterminée
+
+  Ne pas établir d’emblée si la dernière gravure montre réellement le Jugement
+  dernier, une destruction politique de Rome, une catastrophe naturelle ou un
+  autre événement interprété religieusement. La puissance du scénario réside dans
+  la confrontation entre une image apparemment exacte et une prophétie dont le
+  sens demeure incertain.
+lieux_divergence:
+  - nom: Rome, États pontificaux
+    latitude: 41.9028
+    longitude: 12.4964
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - culturelle
+    - religieuse
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - tragique
+entites:
+  personnages:
+    - giovanni-battista-piranese
+relations:
+  variantes: []
+  scenarios_apparentes: []

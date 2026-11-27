@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "7-101"
+slug: stefanik-atterrit
+titre: Štefánik atterrit
+resume: Il survit à l’accident de 1919.
+date_divergence: '1919'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 4 mai 1919, l’avion de Milan Rastislav Štefánik atterrit normalement près de Bratislava et le cofondateur slovaque de la Tchécoslovaquie survit.
+notes_conception: En faire un contrepoids durable au centralisme pragois.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

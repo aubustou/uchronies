@@ -1,0 +1,40 @@
+schema_version: 2
+numero: "1-94"
+slug: le-pardon-des-absents
+titre: Le pardon des absents
+resume: >-
+  Vers 30, en Galilée, lorsque Pierre lui demande combien de fois il doit pardonner à son
+  frère, dans la scène rapportée par l’Évangile selon Matthieu, Jésus réserve à celui qui
+  a subi le tort le droit de le remettre. Il enseigne à ses disciples que leur communauté
+  peut accueillir un coupable repentant, mais ne peut prononcer le pardon au nom de sa
+  victime, même si celle-ci est morte.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, en Galilée, lorsque Pierre lui demande combien de fois il doit pardonner à son frère, dans la scène rapportée par l’Évangile selon Matthieu, Jésus réserve à celui qui a subi le tort le droit de le remettre. Il enseigne à ses disciples que leur communauté peut accueillir un coupable repentant, mais ne peut prononcer le pardon au nom de sa victime, même si celle-ci est morte.
+notes_conception: |-
+  L’Église doit apprendre à faire une place au repentir tout en reconnaissant des torts qu’elle ne peut remettre. Le cas le plus fort serait celui d’un persécuteur converti qui demande à communier avec les proches de ceux qu’il a fait condamner. Les proches peuvent lui pardonner ce qu’ils ont eux-mêmes subi. Pour le reste, ils n’ont pas mandat.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

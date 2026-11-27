@@ -1,0 +1,37 @@
+schema_version: 2
+numero: "13-57"
+slug: diella-devient-ministre-par-defaut
+titre: Diella devient ministre par défaut
+resume: L’expérience albanaise réussit et inaugure des autorités politiques non humaines, dont les ministres humains ne sont plus que les responsables juridiques.
+date_divergence: '2026'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  L’avatar Diella produit des résultats suffisamment convaincants dans les marchés publics albanais pour que d’autres États lui
+  confient des décisions dont aucun ministre ne veut porter seul l’impopularité. Viennent les fréquences, les concours
+  administratifs, les allocations et les marchés. En trente ans, l’Europe invente une catégorie constitutionnelle nouvelle :
+  l’autorité politique non humaine, dont le ministre de tutelle est le responsable juridique sans être l’auteur visible de chaque
+  décision. La formule devient politiquement irrésistible et démocratiquement toxique : ce n’est pas le gouvernement qui a
+  refusé votre dossier, c’est Diella.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+  - politique
+  - institutionnelle
+  - scientifique
+  tonalites:
+  - ambigue
+  - satirique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Déplacer le scénario de l’IA souveraine vers le refuge administratif offert par une responsabilité politique déléguée.

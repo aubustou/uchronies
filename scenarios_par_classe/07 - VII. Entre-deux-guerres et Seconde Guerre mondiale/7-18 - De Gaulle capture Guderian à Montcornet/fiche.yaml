@@ -1,0 +1,25 @@
+schema_version: 2
+numero: "7-18"
+slug: de-gaulle-capture-guderian-a-montcornet
+titre: De Gaulle capture Guderian à Montcornet
+resume: Lors de la contre-attaque de Montcornet, un détachement français tombe par hasard sur le poste de commandement avancé de Heinz Guderian. Le général allemand est capturé avec ses cartes, ses transmissions et plusieurs officiers d’état-major.
+date_divergence: 1940-05
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Lors de la contre-attaque de Montcornet, un détachement français tombe par hasard sur le poste de commandement avancé de Heinz Guderian. Le général allemand est capturé avec ses cartes, ses transmissions et plusieurs officiers d’état-major.
+
+
+  La victoire demeure tactiquement limitée, mais son impact politique est immense. Charles de Gaulle devient en quelques jours le visage de la guerre française, tandis que l’armée allemande découvre que son système de commandement audacieux expose dangereusement ses chefs.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []

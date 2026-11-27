@@ -1,0 +1,78 @@
+schema_version: 2
+numero: "3-71"
+slug: la-moisson-du-pouyoulou
+titre: La moisson du Pouyoulou
+resume: >-
+  En 1525, Paul de Chouly fait du grenier du Pouyoulou une caisse de crédit
+  solidaire soutenue par le chapitre de Saint-Yrieix. Des crises de subsistance
+  à la Révolution, ses règles de réserve et de report fondent un crédit rural
+  que l’État récupère sans jamais le maîtriser complètement.
+date_divergence: '1525'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Au Pouyoulou, Paul de Chouly convainc en 1525 le chapitre de Saint-Yrieix de
+  détacher une partie de ses recettes pour financer semences, bétail et menues
+  améliorations. Les emprunteurs se portent collectivement garants et les
+  écritures sont lues publiquement ; lorsque la récolte manque à tous, la dette
+  est reportée plutôt qu’exécutée. D’abord imité par les chapitres limousins,
+  ce compromis entre réserve de grain, crédit marchand et autorité paroissiale
+  résiste aux guerres, aux famines et à la Révolution. Il devient une tradition
+  de caisses rurales que les physiocrates, les municipalités et l’État
+  napoléonien tentent de transformer, au prix d’une surveillance accrue et du
+  maintien des exclus du crédit.
+lieux_divergence:
+  - nom: Le Pouyoulou du Levant
+    commune: Coussac-Bonneval
+    pays: France
+    latitude: 45.53675
+    longitude: 1.2597
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - economique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Une caisse rurale peut-elle protéger les exploitations sans substituer au
+    créancier privé le regard du village, puis celui de l’État ?
+  singularite: >-
+    Du grenier capitulaire à la caisse communale, le crédit rural devient une
+    infrastructure de subsistance, de mémoire et de surveillance.
+  conflit_structurant: >-
+    La réserve commune protège les débiteurs des crises, mais les notables et
+    l’administration cherchent sans cesse à en définir les bénéficiaires et les usages.
+  motifs:
+    - idee-devenue-institution
+    - ordre-et-liberte-liberte-et-ordre
+    - etat-et-impossible
+entites:
+  personnages:
+    - paul-de-chouly
+    - anne-robert-jacques-turgot
+    - jeanne-chabrol-de-nexon
+  personnages_libres:
+    - Françoise Gentil
+    - Pierre de La Faye
+    - Huguette Boucharel
+    - Étienne Verlhac
+    - Antoine Lestang
+    - Jeanne Verlhac
+  organisations:
+    - chapitre-de-saint-yrieix
+    - caisses-de-culture-limousines
+relations:
+  variantes: []
+  scenarios_apparentes: []
