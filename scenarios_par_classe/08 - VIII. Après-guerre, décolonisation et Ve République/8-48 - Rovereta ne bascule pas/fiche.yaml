@@ -13,8 +13,8 @@ premisse_complete: >-
 notes_conception: >-
   Maintenir plus longtemps le seul gouvernement démocratiquement communiste d’Europe occidentale.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VIII
@@ -29,3 +29,31 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - chambre-des-deputes-italie
+  - comite-de-la-liberte-saint-marin
+  - conseil-de-leurope
+  - france
+  - grand-conseil-general-saint-marin
+  - hongrie
+  - italie
+  - parti-communiste-francais
+  - parti-communiste-italien
+  - parti-communiste-saint-marinais
+  - parti-democrate-chretien-saint-marinais
+  - parti-socialiste-saint-marinais
+  - regence-saint-marin
+  - saint-marin
+  - tchecoslovaquie
+  - union-sovietique
+  lieux:
+  - budapest
+  - dogana-saint-marin
+  - mont-titano
+  - palais-public-saint-marin
+  - paris
+  - rimini
+  - rome-ville
+  - rovereta
+  - serravalle-saint-marin
