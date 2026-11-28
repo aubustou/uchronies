@@ -1,0 +1,12 @@
+schema_version: 1
+slug: federico-bigi
+nom: Federico Bigi
+fictif: false
+nom_de_tri: Bigi, Federico
+qualite: Dirigeant démocrate-chrétien saint-marinais.
+alias:
+- Bigi
+naissance: '1920'
+mort: '1996-04-24'
+liens:
+  wikidata: Q28859148
