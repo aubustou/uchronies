@@ -1,0 +1,6 @@
+schema_version: 1
+slug: yonkers
+nom: Yonkers
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Yonkers

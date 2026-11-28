@@ -1,0 +1,6 @@
+schema_version: 1
+slug: universite-de-limoges
+nom: Université de Limoges
+type: institution
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Université_de_Limoges
