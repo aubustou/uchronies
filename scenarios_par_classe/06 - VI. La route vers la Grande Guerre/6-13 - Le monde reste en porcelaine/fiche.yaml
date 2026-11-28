@@ -246,9 +246,36 @@ entites:
     - Leo Baekeland
   organisations:
     - legrand
+    - edf
+    - ptt
+    - sncf
+    - universite-de-limoges
+    - communaute-economique-europeenne
+    - schneider-et-cie
+    - siemens
+    - philips
+    - general-electric
+    - france
+    - etats-unis
+    - allemagne
+    - allemagne-de-l-ouest
+    - belgique
+    - italie
+    - suisse
+  lieux:
+    - limoges
+    - limousin
+    - europe
+    - yonkers
+    - etat-de-new-york
+    - new-york
+    - exideuil
+    - sevres
+  lieux_libres:
+    - Snug Rock
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:

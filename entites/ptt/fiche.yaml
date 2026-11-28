@@ -1,0 +1,9 @@
+schema_version: 1
+slug: ptt
+nom: Postes, télégraphes et téléphones
+type: institution
+alias:
+  - PTT
+  - Postes et télécommunications
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Postes,_télégraphes_et_téléphones_(France)
