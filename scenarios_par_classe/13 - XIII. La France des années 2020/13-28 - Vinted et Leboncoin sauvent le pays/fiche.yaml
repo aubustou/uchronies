@@ -1,0 +1,92 @@
+schema_version: 2
+numero: "13-28"
+slug: vinted-et-leboncoin-sauvent-le-pays
+titre: Vinted et Leboncoin sauvent le pays
+resume: >-
+  Le 17 novembre 2025, une cyberattaque paralyse les paiements bancaires et
+  désorganise la grande distribution française. Les soldes Vinted encore
+  utilisables et les trajets mutualisés via Leboncoin soutiennent les échanges
+  de proximité et donnent naissance à des circuits qui survivent à la panne.
+date_divergence: "2025-11-17"
+precision_date: jour
+lieux_divergence:
+  - nom: Lyon, France
+    latitude: 45.75
+    longitude: 4.85
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Lyon, Nadège Chabert voit les paiements par carte cesser dans sa supérette.
+  Une partie des soldes Vinted déjà constitués reste dépensable sur la
+  plateforme. À Guéret, le garagiste Patrice Rouchon et la pharmacienne Djamila
+  Zeroual s’appuient sur les trajets repérés via Leboncoin pour acheminer des
+  pièces et des denrées et libérer de la capacité pour les transporteurs des
+  officines. À Lyon, une expérimentation permet à des commerces agréés
+  d’accepter des soldes de portefeuille sous suivi public.
+
+  Après le retour des paiements bancaires, des relais de quartier et la
+  coopérative de Guéret pérennisent certains trajets et dépôts. Des vêtements
+  et des sacs de seconde main servent de repères de valeur, tandis que l’euro
+  demeure l’unité des comptes et de l’impôt. Jusqu’en 2041, ménages, commerces
+  et communes négocient le prix des détours, du stockage et du temps passé
+  à tenir les relais.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - economique
+    - sociale
+    - infrastructurelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Qui paie le temps, la place et les détours des habitants quand leurs
+    arrangements de secours deviennent un service durable ?
+  singularite: >-
+    Le récit suit le paiement, la garde des colis et la livraison du comptoir
+    lyonnais aux tournées creusoises. Il montre comment des vêtements deviennent
+    des repères de valeur dans des échanges toujours comptés en euros.
+  conflit_structurant: >-
+    Les communes et les plateformes ont besoin de relais fiables et accessibles.
+    Les personnes qui tiennent ces relais veulent pouvoir fixer leurs horaires,
+    faire payer leur travail et refuser un colis.
+  motifs:
+    - idee-devenue-institution
+    - empire-des-flux
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages:
+    - nadege-chabert
+    - patrice-rouchon
+    - djamila-zeroual
+    - lucie-barataud
+  personnages_libres:
+    - Bastien (fils de Nadège Chabert)
+    - Aurore
+  organisations:
+    - vinted
+    - leboncoin
+    - mangopay
+    - anssi
+    - banque-de-france
+    - assemblee-nationale
+    - armee-francaise
+    - union-europeenne
+    - france
+    - la-traverse-du-jeudi
+  lieux:
+    - lyon
+    - gueret-france
+    - limoges
+    - bruxelles

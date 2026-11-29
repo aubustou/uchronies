@@ -1,0 +1,50 @@
+schema_version: 2
+numero: "4-55"
+slug: la-derniere-chance-de-l-empereur
+titre: La dernière chance de l’Empereur
+resume: >-
+  En juin 1815, le général Materre propose à Napoléon une évacuation clandestine
+  par Cherbourg, au lieu de l’itinéraire de Rochefort. Sa tentative d’évasion
+  bouleverse l’issue personnelle de l’Empereur et le règlement de 1815.
+date_divergence: '1815-06'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En juin 1815, après la défaite de Waterloo, le général Jean-Baptiste Martial
+  Materre, officier napoléonien originaire du Limousin, futur résident de
+  Montagnac à Saint-Martin-Sepert en Corrèze et alors commandant militaire du
+  département de la Manche, propose à Napoléon Bonaparte d’organiser clandestinement
+  son évacuation depuis Cherbourg. L’Empereur accepte ce plan au lieu de se diriger
+  vers Rochefort, où il cherchera dans l’histoire réelle à gagner l’Amérique avant
+  de se rendre aux Britanniques. Materre mobilise les ressources militaires et
+  portuaires de Cherbourg afin de soustraire Napoléon à la surveillance des Alliés.
+notes_conception: |-
+  Déterminer si Cherbourg offre réellement de meilleures possibilités d’évasion
+  que Rochefort : le blocus britannique demeure l’obstacle majeur. Étudier la
+  réaction des autorités royalistes, de la garnison et de la population normande,
+  ainsi que les itinéraires possibles vers les États-Unis, la Scandinavie ou un
+  autre asile.
+
+  L’évasion de Napoléon peut compliquer le règlement diplomatique européen de
+  1815 sans garantir son retour au pouvoir. Materre peut devenir un héros
+  bonapartiste ou être poursuivi pour trahison par la monarchie restaurée.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

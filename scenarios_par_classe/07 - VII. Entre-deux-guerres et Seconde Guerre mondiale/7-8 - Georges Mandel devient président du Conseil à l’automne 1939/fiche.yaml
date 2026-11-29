@@ -1,0 +1,62 @@
+schema_version: 2
+numero: "7-8"
+slug: georges-mandel-devient-president-du-conseil-a-lautomne-1939
+titre: Georges Mandel devient président du Conseil à l’automne 1939
+resume: >-
+  En novembre 1939, une crise parlementaire porte Georges Mandel à la présidence du Conseil. Il ne sauve pas la campagne de France, mais prépare assez tôt la continuité de l’État pour que la République poursuive légalement la guerre depuis Alger.
+date_divergence: '1939-11'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Après l’invasion de la Pologne, Daladier forme un gouvernement d’union nationale mais s’épuise rapidement. Une crise politique éclate à l’automne 1939 et Albert Lebrun appelle Georges Mandel comme homme de guerre et d’autorité, avec le soutien conditionnel de Reynaud, de certains radicaux et d’une partie de la droite patriote.
+
+  Mandel ne transforme pas miraculeusement l’armée française. Il lui impose une réserve, une chaîne de repli et une préparation administrative qui rendent la défaite de 1940 moins dissolvante, puis permettent au gouvernement de refuser l’armistice et de poursuivre légalement la guerre depuis Alger.
+entites:
+  personnages:
+    - georges-mandel
+    - edouard-daladier
+    - albert-lebrun
+    - paul-reynaud
+    - maurice-gamelin
+    - maxime-weygand
+    - charles-de-gaulle
+    - philippe-petain
+lieux_divergence:
+  - nom: Paris, France
+    latitude: 48.8566
+    longitude: 2.3522
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_revision: '2026-08-31'
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - militaire
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+editorial:
+  question_centrale: >-
+    Un gouvernement parlementaire peut-il préparer sa propre continuité sans apprendre à vivre durablement de l’exception ?
+  singularite: >-
+    Mandel ne vainc pas l’Allemagne en 1940 : il transforme une défaite militaire en guerre d’exil, puis fait d’Alger le lieu où la République doit répondre de son Empire.
+  conflit_structurant: >-
+    Les instruments qui empêchent l’armistice — secret, concentration administrative et contrôle politique — fragilisent la démocratie et rendent les inégalités coloniales impossibles à différer.
+  motifs:
+    - homme-providentiel
+    - imitation-de-l-adversaire
+    - victoire-empoisonnee
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,76 @@
+schema_version: 2
+numero: "3-39"
+slug: les-azteques-repoussent-cortes
+titre: Les Aztèques repoussent Cortés
+resume: >-
+  Une expédition de Narváez met ses malades à l’écart avant de quitter Cuba. Sans
+  variole à Tenochtitlan, le siège de 1521 échoue et la conquête espagnole devient
+  une guerre longue contre un État mésoaméricain averti.
+date_divergence: '1520-03'
+precision_date: mois
+lieux_divergence:
+  - nom: Cempoala, Mexique
+    latitude: 19.4417
+    longitude: -96.3756
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  La petite vérole atteint le Mexique en 1520 avec l’expédition de Pánfilo de
+  Narváez. Les sources anciennes ont longtemps désigné un esclave africain,
+  Francisco de Eguía, comme porteur initial, mais les recherches modernes
+  soulignent que plusieurs membres de l’expédition pouvaient être infectés ; la
+  maladie se diffuse depuis la côte jusqu’à Tenochtitlan et ravage une population
+  sans immunité préalable.
+
+  La divergence doit donc être collective plutôt que reposer sur un « patient
+  zéro ».
+
+  En mars 1520, une maladie éclate sur l’un des bâtiments de Narváez avant le
+  départ définitif de Cuba. Le capitaine refuse de prendre la mer avec des malades
+  et leurs compagnons immédiats. Le navire reste au mouillage quelques semaines.
+  Lorsque Narváez atteint Cempoala, son expédition n’introduit pas la variole sur
+  le continent.
+
+  Cortés bat toujours Narváez. Il revient toujours vers Tenochtitlan. La Noche
+  Triste a toujours lieu.
+
+  Mais pendant que les Espagnols reconstruisent leurs forces à Tlaxcala, la
+  capitale mexica ne subit pas l’épidémie qui, dans notre histoire, tue une
+  fraction énorme de la population, désorganise les familles, les réseaux de
+  ravitaillement et le commandement politique.
+
+  Lorsque Cortés revient avec ses brigantins en 1521, il affronte donc une ville
+  affamée et politiquement isolée, mais pas une ville sortant d’une catastrophe
+  biologique.
+
+  Le siège échoue. Les Tlaxcaltèques commencent à calculer le prix d’une guerre
+  prolongée menée au profit de quelques centaines d’Espagnols. Cortés doit regagner
+  la côte.
+
+  La conquête espagnole du Mexique n’est pas annulée pour toujours. Elle devient
+  une entreprise de plusieurs décennies contre un État mésoaméricain qui a eu le
+  temps d’apprendre ce que sont les Espagnols, leurs chevaux, leurs armes et
+  surtout leurs alliances.
+
+  Tenochtitlan survit parce qu’un capitaine de navire refuse d’embarquer des
+  malades.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - militaire
+    - politique
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "5-50"
+slug: on-ne-germanise-pas-le-seminaire
+titre: On ne germanise pas le séminaire
+resume: >-
+  Le séminaire protestant bilingue polonais-allemand conserve cette vocation après les années 1870.
+date_divergence: '1870'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Dans les années 1870, le séminaire protestant de Kluczbork, fondé en 1858 pour former des instituteurs capables d’enseigner en polonais et en allemand, est explicitement exempté de la politique de germanisation et conserve durablement son enseignement bilingue.
+notes_conception: Institutionnaliser une identité silésienne bilingue jusqu’au XXe siècle.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

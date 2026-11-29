@@ -1,0 +1,43 @@
+schema_version: 2
+numero: "1-100"
+slug: lazare-prend-la-route
+titre: Lazare prend la route
+resume: >-
+  Dans cette version, Lazare quitte Béthanie avec Jésus et rejoint ses disciples. Quand le
+  groupe entre à Jérusalem pour la Pâque, Lazare marche parmi eux, à la vue de ceux qui
+  sont venus l’accueillir.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, à Béthanie, près de Jérusalem, Jésus rappelle à la vie Lazare, le frère de Marthe et Marie. Dans l’Évangile selon Jean, Lazare reparaît ensuite à table à Béthanie, où les grands prêtres projettent de le tuer parce que sa résurrection amène des gens à croire en Jésus. Dans cette version, Lazare quitte Béthanie avec Jésus et rejoint ses disciples. Quand le groupe entre à Jérusalem pour la Pâque, Lazare marche parmi eux, à la vue de ceux qui sont venus l’accueillir.
+notes_conception: |-
+  - **Entourage.** Lazare peut dire ce dont il se souvient, mais il dépend de ses sœurs pour tout ce qui s’est passé entre sa mort et sa sortie du tombeau. À Jérusalem, les gens veulent lui faire raconter ces quatre jours. Il se souvient surtout de la voix de Jésus et du linge qui lui serrait les pieds.
+  - **Béthanie reste dans l’histoire.** Marthe et Marie connaissent ceux qui sont venus pleurer leur frère et ceux qui, depuis, viennent l’examiner. Quand Lazare part, la maison reste le premier endroit où on le cherche. Les deux sœurs peuvent décider à qui elles ouvrent et ce qu’elles acceptent de raconter.
+  - **Après la crucifixion, les disciples ont Lazare sous les yeux.** Ils ont déjà vu un mort revenir et reprendre sa place à table. Certains s’attendent donc à ce que Jésus revienne de la même manière. Lazare, lui, se rappelle qu’en sortant du tombeau, il y avait quelqu’un pour l’appeler. Qui appellera Jésus ?
+
+  La scène que je garderais est **le premier repas après la crucifixion**. Quelqu’un a mis une coupe à la place de Jésus. Quand on demande à Lazare combien de temps ils doivent attendre, il répond qu’il n’a jamais su combien de temps il était resté au tombeau.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - joseph-arrive-apres-le-sabbat

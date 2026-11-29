@@ -1,0 +1,17 @@
+schema_version: 2
+numero: "7-182"
+slug: le-programme-americain-de-caoutchouc-synthetique-se-disperse
+titre: Le programme américain de caoutchouc synthétique se disperse
+resume: Privés du caoutchouc asiatique, les États-Unis échouent à coordonner brevets, recettes et usines. La pénurie de guerre laisse une industrie des élastomères durablement fragmentée.
+date_divergence: '1942'
+precision_date: annee
+lieux_divergence:
+  - nom: Washington, D.C., États-Unis
+    latitude: 38.9072
+    longitude: -77.0369
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1942, après les conquêtes japonaises en Asie du Sud-Est, Washington ne parvient pas à imposer aux compagnies chimiques et pétrolières une formule commune, le partage des brevets et la standardisation qui ont rendu possible le vaste programme américain de caoutchouc synthétique.
+notes_conception: La pénurie doit peser réellement sur la guerre, mais l’enjeu est industriel — procédés chimiques, polymères, pétrochimie, contrôle qualité et production de masse. Suivre après 1945 les pneumatiques, l’automobile, l’aviation, les plastiques et l’organisation de la chimie.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: historique, echelle: mondiale, dominantes: [economique, militaire, scientifique], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}

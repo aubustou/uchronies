@@ -1,0 +1,131 @@
+schema_version: 2
+numero: "8-70"
+slug: les-avions-nont-pas-fait-demi-tour
+titre: Les avions n’ont pas fait demi-tour
+resume: >-
+  Le 8 juin 1967, le rappel des avions américains envoyés au secours de l’USS *Liberty* arrive trop tard. Ils rencontrent encore des vedettes israéliennes et ouvrent le feu. L’affrontement accidentel qui en résulte rend l’aide américaine à Israël durablement publique, conditionnelle et politiquement contestée.
+date_divergence: '1967-06-08'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+lieux_divergence:
+- nom: Au large d’El-Arich, Égypte
+  latitude: 31.3833
+  longitude: 33.4167
+premisse_complete: >-
+  Le 8 juin 1967, pendant la guerre des Six Jours, en Méditerranée orientale, le
+
+  message israélien reconnaissant que des avions et des vedettes de la marine
+
+  israélienne viennent d’attaquer par erreur le navire américain de renseignement
+
+  USS *Liberty* parvient trop tard au commandement de la Sixième flotte des
+
+  États-Unis.
+
+
+  Des avions de combat américains déjà envoyés depuis les porte-avions USS
+
+  *America* et USS *Saratoga* pour protéger le bâtiment endommagé atteignent la
+
+  zone alors que des vedettes israéliennes s’y trouvent encore. Croyant que
+
+  l’attaque se poursuit, les pilotes américains ouvrent le feu sur ces unités,
+
+  provoquant des pertes israéliennes et une riposte. Au lieu de rester une grave
+
+  crise diplomatique entre alliés, l’incident du *Liberty* devient un affrontement
+
+  militaire direct entre les États-Unis et Israël au milieu de la guerre
+
+  israélo-arabe.
+notes_conception: >-
+  Reconstituer précisément les horaires des attaques contre le *Liberty*, des
+
+  messages transmis entre le navire et la Sixième flotte, du lancement des
+
+  appareils américains et de la reconnaissance de l’erreur par les autorités
+
+  israéliennes. Vérifier que les distances, les vitesses des appareils et la
+
+  présence éventuelle d’unités israéliennes permettent effectivement leur
+
+  rencontre : c’est le principal verrou matériel du scénario.
+
+
+  Explorer les réactions de Lyndon B. Johnson, du secrétaire à la Défense Robert
+
+  McNamara et du gouvernement israélien de Levi Eshkol. Examiner les possibilités
+
+  d’une cessation immédiate des hostilités, d’une crise politique intérieure
+
+  américaine, d’une rupture diplomatique durable ou d’une extension des
+
+  affrontements.
+
+
+  Étudier les conséquences pour les opérations de la guerre des Six Jours, les
+
+  relations des États-Unis avec les États arabes, la position soviétique et
+
+  l’évolution ultérieure de la coopération militaire américano-israélienne.
+
+
+  Ne pas présupposer que l’attaque américaine entraîne une guerre générale contre
+
+  Israël. Distinguer une riposte accidentelle, une action défensive et une
+
+  décision politique délibérée de représailles. Éviter également de transformer
+
+  les controverses historiques relatives aux intentions israéliennes lors de
+
+  l’attaque du *Liberty* en certitudes documentaires.
+
+
+  Point historique vérifié : la Sixième flotte avait bien fait lancer des
+
+  appareils pour défendre le *Liberty* avant leur rappel. Les archives américaines
+
+  permettent de reconstituer la chronologie et les ordres d’engagement.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  date_revision: '2026-10-27'
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - militaire
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - tragique
+entites:
+  personnages:
+  - robert-mcnamara
+  personnages_libres:
+  - David Harker
+  organisations:
+  - sixieme-flotte-des-etats-unis
+  - conseil-de-securite-des-nations-unies
+  - united-states-navy
+editorial:
+  question_centrale: >-
+    Comment une alliance survit-elle lorsqu’une erreur opérationnelle rend ses promesses de protection aussi dangereuses que son abandon ?
+  singularite: >-
+    Un incident naval bref transforme non la guerre des Six Jours elle-même, mais la procédure, le prix politique et les limites de l’alliance américano-israélienne.
+  conflit_structurant: >-
+    La sécurité immédiate exige de réagir vite ; la survie d’une alliance exige ensuite de rendre cette réaction contrôlable et dicible.
+  motifs:
+  - victoire-empoisonnee
+  - ordre-et-liberte-liberte-et-ordre
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Le scénario prend au sérieux la fenêtre matérielle ouverte par le lancement réel d’avions américains et imagine les effets institutionnels d’un échange de tirs bref, sans le transformer mécaniquement en guerre générale.

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: admp
+nom: Association pour défendre la mémoire du maréchal Pétain
+type: organisation
+alias:
+- ADMP
+qualite: Association constituée en 1951 pour défendre la mémoire de Philippe Pétain.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Association_pour_d%C3%A9fendre_la_m%C3%A9moire_du_mar%C3%A9chal_P%C3%A9tain

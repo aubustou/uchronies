@@ -1,0 +1,37 @@
+schema_version: 2
+numero: "1-59"
+slug: le-temple-d-egypte-ne-ferme-pas
+titre: Le Temple d’Égypte ne ferme pas
+resume: En 73, Rome laisse ouvert le temple juif de Léontopolis ; le sacrifice survit donc à la destruction de Jérusalem, loin de la Judée.
+date_divergence: '0073'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Après la chute de Jérusalem, Vespasien renonce à fermer le temple fondé par Onias à Léontopolis. Les prêtres qui refusent de
+  voir dans la ruine du sanctuaire judéen la fin de leur charge trouvent en Égypte un lieu où les offrandes, les pèlerinages et
+  les débats sur la Loi continuent. Le judaïsme rabbinique ne se construit plus seul face à l’absence de Temple, mais contre et
+  avec une institution sacrificielle concurrente, protégée par Rome et située hors de Judée. Le christianisme naissant doit à son
+  tour expliquer pourquoi les sacrifices juifs se poursuivent après 70. Alexandrie, Jérusalem et Léontopolis deviennent les trois
+  pôles d’une querelle religieuse qui traverse l’Empire.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - politique
+  - culturelle
+  tonalites:
+  - ambigue
+  - epique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Faire de la survie matérielle d’un second Temple le problème commun du judaïsme rabbinique et du christianisme antique.

@@ -1,0 +1,51 @@
+schema_version: 2
+numero: "4-51"
+slug: la-manufacture-de-lucay
+titre: La manufacture de Luçay
+resume: >-
+  En 1794, la Convention pérennise la réquisition des forges de Luçay-le-Mâle
+  en manufacture nationale. Ce bassin industriel public du Berry doit ensuite
+  trouver sa place dans l’industrialisation du XIXe siècle.
+date_divergence: '1794'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1794, alors que les forges de Luçay-le-Mâle, dans l’Indre, constituent déjà
+  un important établissement métallurgique créé sous l’Ancien Régime par Legendre
+  de Villemorien, la Convention les réquisitionne pour les besoins de guerre mais,
+  au lieu de les rendre ensuite à une exploitation privée ordinaire, en fait une
+  manufacture nationale permanente de pièces métalliques, d’outils et de matériel
+  militaire. Jean-Baptiste Legendre de Luçay, historiquement épargné pendant la
+  Terreur notamment parce que son activité industrielle est jugée utile à la
+  République, demeure sur place comme administrateur technique de l’établissement.
+notes_conception: |-
+  Le scénario donne au Berry un petit bassin industriel public avant la grande
+  industrialisation. Étudier les marchés militaires, le statut administratif de
+  la manufacture, ses approvisionnements en combustible et en minerai, ainsi que
+  la capacité de son personnel à traverser les changements de régime.
+
+  L’enjeu est de savoir si Luçay peut traverser le XIXe siècle comme une
+  mini-Ruelle ou une mini-Imphy, sans lui attribuer mécaniquement une place
+  nationale démesurée. Explorer ses relations avec les ouvriers, les paysans, les
+  réseaux de transport et les industriels privés qui contestent ou exploitent ce
+  statut exceptionnel.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - economique
+    - militaire
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

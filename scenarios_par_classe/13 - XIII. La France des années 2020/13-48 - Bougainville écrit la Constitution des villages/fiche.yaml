@@ -1,0 +1,62 @@
+schema_version: 2
+numero: "13-48"
+slug: bougainville-ecrit-la-constitution-des-villages
+titre: Bougainville écrit la Constitution des villages
+resume: Le 27 août 2026, la ratification de l’indépendance oblige Bougainville à inventer une république où les villages, les terres et les citoyens peuvent ralentir le retour d’un pouvoir capturé.
+date_divergence: '2026-08-27'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 27 août 2026, le Parlement national de Papouasie-Nouvelle-Guinée ne se contente pas d’examiner le référendum de 2019 : il
+  reconnaît le principe de l’indépendance et fixe une transition jusqu’au 1er septembre 2030. À Bougainville, la Constituante
+  refuse alors le modèle d’une présidence forte. Elle invente une république à exécutif collégial, avec une Assemblée des
+  habitants, un Conseil des terres et de la paix, des recours contre les exclusions coutumières et une « triple serrure » pour
+  les grands projets miniers. De 2026 à 2038, le texte suit le prix de cette lenteur : Panguna reste une promesse conflictuelle,
+  les services publics manquent de ressources et la paix ne tient qu’en acceptant de rendre les décisions contestables.
+lieux_divergence:
+  - nom: Port Moresby, Papouasie-Nouvelle-Guinée
+    commune: Port Moresby
+    pays: Papouasie-Nouvelle-Guinée
+    latitude: -9.4438
+    longitude: 147.1803
+entites:
+  personnages:
+    - ishmael-toroama
+    - james-marape
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  - economique
+  tonalites:
+  - ambigue
+  - optimiste
+editorial:
+  question_centrale: >-
+    Une indépendance peut-elle fonder un État efficace sans concentrer le pouvoir dans une présidence ou dans les seules autorités
+    coutumières ?
+  singularite: >-
+    Le récit suit une ratification plausible du référendum jusqu’aux mécanismes ordinaires d’une Constitution : budgets, recours,
+    police, élections locales et consentement minier plutôt qu’une proclamation abstraite de souveraineté.
+  conflit_structurant: >-
+    Les freins qui empêchent la capture du territoire protègent une paix issue de la guerre, mais ils retardent aussi les revenus,
+    les investissements et les services que l’indépendance était censée apporter.
+  motifs:
+    - idee-devenue-institution
+    - centre-contre-peripherie
+    - victoire-empoisonnee
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Faire de la ratification du référendum le point de départ d’une expérimentation constitutionnelle pacifique, où le refus d’un homme providentiel est testé contre la mine, les droits et les urgences très concrètes d’un État nouveau.

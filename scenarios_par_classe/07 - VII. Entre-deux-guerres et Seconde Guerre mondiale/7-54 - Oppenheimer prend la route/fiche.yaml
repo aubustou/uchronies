@@ -1,0 +1,171 @@
+schema_version: 2
+numero: "7-54"
+slug: oppenheimer-prend-la-route
+titre: Oppenheimer prend la route
+resume: >-
+  Le 18 juin 1945, Oppenheimer part sur les routes avec Kerouac. La crise de sécurité de Los Alamos, puis les arbitrages de Truman retardent l’emploi de la bombe : la guerre se prolonge jusqu’en septembre et laisse une zone d’occupation soviétique à Hokkaidō, administrée depuis Sapporo.
+date_divergence: '1945-06-18'
+precision_date: jour
+source_idee:
+  type: inspiration
+  oeuvre: Jour J, t. 32 et 33 — Sur la route de Los Alamos / Opération Downfall
+  support: bande_dessinee
+  element: >-
+    La fuite de Robert Oppenheimer avec Jack Kerouac au moment décisif du projet Manhattan.
+premisse_complete: >-
+  Le 18 juin 1945, Robert Oppenheimer quitte Los Alamos, rencontre Jack Kerouac à Santa Fe et décide de poursuivre la route avec lui. Retrouvés le 3 juillet, les deux hommes n’ont ni livré de secret ni organisé de sabotage. Mais Leslie Groves a traité la disparition du directeur comme une possible compromission de sécurité. Hans Bethe, Norris Bradbury et les autres savent poursuivre le programme ; les interrogatoires, les suspensions d’accès et le cloisonnement ont désorganisé les échanges dont dépend l’implosion, et les reprises d’essais prolongent le retard après le rétablissement des réunions.
+
+  La filière à uranium reste distincte. Little Boy devient utilisable le 23 août, après des retards administratifs et opérationnels ; Truman en diffère pourtant l’emploi pour disposer d’une seconde frappe rapprochée au plutonium. Trinity réussit le 2 septembre. Les bombardements atomiques frappent Hiroshima le 13 septembre et Kokura le 20. Entre-temps, l’URSS poursuit sa campagne, débarque à Rumoi le 31 août et progresse vers Sapporo ; les Américains engagent le 158e groupement de combat à Tanegashima le 7 septembre. La fragilité des transports, la résistance japonaise et les typhons font de ces semaines une victoire coûteuse pour tous les camps.
+
+  Sapporo tombe le 23 septembre, avant le cessez-le-feu du 25. Le protocole d’occupation du 30 septembre laisse la ville et le bassin d’Ishikari dans le secteur soviétique, au sud de l’objectif initial Rumoi-Kushiro. La capitulation formelle intervient le 6 octobre. Au 31 décembre 1945, Tokyo et Sapporo administrent deux zones d’un même Japon vaincu, pas encore deux États constitués. Oppenheimer perd sa direction ; Kerouac devient le visage d’une irresponsabilité à laquelle les familles américaines attribuent leurs morts tardifs. La France, dépendante des moyens alliés en Asie, ne gagne aucun secteur japonais ni raccourci vers la bombe. La fugue ouvre une chaîne de décisions institutionnelles et politiques : elle ne suffit jamais, à elle seule, à expliquer la partition.
+lieux_divergence:
+- nom: Los Alamos, Nouveau-Mexique, États-Unis
+  latitude: 35.88
+  longitude: -106.3
+- nom: Santa Fe, Nouveau-Mexique, États-Unis
+  latitude: 35.69
+  longitude: -105.94
+notes_conception: >-
+  ## Place dans le cycle
+
+
+  Cette fiche dépend du cycle chronologique *Le Japon de la réaction en chaîne*. Elle en ouvre la chronologie et doit préparer `les-deux-japon` (*Les deux Japon*).
+
+
+  ## Fonction du scénario
+
+
+  Ce premier volet doit rester le plus mécanique de la série. Il ne raconte pas encore les deux Japon : il explique comment quelques semaines perdues deviennent suffisantes pour que la fin de la guerre échappe au calendrier américain.
+
+
+  Le principe essentiel est de ne jamais faire d’Oppenheimer un génie irremplaçable. Los Alamos sait continuer sans lui. Ce qui manque est son rôle d’intégrateur et, surtout, la confiance nécessaire au fonctionnement transversal du laboratoire. Groves réagit rationnellement à une disparition inexplicable : il traite l’affaire comme une possible compromission de sécurité et détruit provisoirement, par prudence, ce qui faisait l’efficacité du laboratoire.
+
+
+  ## Chaîne causale à maintenir
+
+
+  - Oppenheimer abandonne Los Alamos et part avec Kerouac.
+
+  - Groves ne sait pas s’il s’agit d’une fugue, d’un enlèvement, d’une défection ou d’une opération soviétique.
+
+  - Les accès sont suspendus, les personnels interrogés, les communications cloisonnées.
+
+  - Bethe, Bradbury, Fermi et les autres compensent intellectuellement, mais l’implosion prend du retard.
+
+  - La bombe existe toujours : elle rate seulement sa fenêtre politique de juillet-août.
+
+  - L’URSS entre en guerre comme prévu et ne rencontre pas de capitulation japonaise immédiate.
+
+  - Les opérations soviétiques continuent vers Sakhaline, les Kouriles puis Hokkaidō.
+
+  - Les États-Unis doivent effectivement engager une partie de l’invasion prévue du Japon ou des opérations préparatoires suffisamment coûteuses pour produire des morts américains directement associés, dans la mémoire publique, au retard atomique.
+
+  - Le mauvais temps automnal et les difficultés logistiques empêchent Washington de simplement rattraper son calendrier.
+
+  - Un cessez-le-feu intervient alors que l’Armée rouge tient suffisamment de terrain à Hokkaidō pour imposer une zone d’occupation.
+
+
+  ## Hokkaidō
+
+
+  Il faut résoudre explicitement la question de Sapporo. Les Soviétiques ne doivent pas apparaître miraculeusement dans la ville. Leur objectif initial peut rester plus septentrional. La prolongation des combats permet ensuite une poussée vers le bassin d’Ishikari et Sapporo avant la fixation de l’armistice. La frontière définitive doit laisser Sapporo au Nord et peut donc se situer sensiblement au sud de la ligne envisagée initialement par Moscou.
+
+
+  Cette conquête doit coûter cher aux Soviétiques. Leur faiblesse amphibie est une contrainte narrative utile : ils réussissent parce qu’ils disposent de temps et parce que le Japon doit simultanément préparer l’invasion américaine au sud, non parce que l’Armée rouge serait devenue subitement une marine océanique.
+
+
+  ## Oppenheimer et Kerouac
+
+
+  La virée doit rester presque obscènement légère par rapport à ce qui se passe ailleurs. Oppenheimer ne part pas avec le projet conscient de saboter la guerre. Il craque, veut sortir de Los Alamos et rencontre une Amérique qui lui était devenue étrangère. Kerouac ne doit pas devenir un gourou qui détourne Oppenheimer de son devoir. Il est surtout le véhicule d’une autre manière de vivre : mouvement, alcool, jazz, conversations interminables, irresponsabilité assumée.
+
+
+  Plus l’aventure paraît humaine et presque banale, plus la conséquence devient cruelle.
+
+
+  ## Les morts américains
+
+
+  Ils sont indispensables pour les scénarios suivants. Il ne faut pas nécessairement produire l’hécatombe maximale imaginée par les plans pessimistes de Downfall. Quelques semaines de combats terrestres, amphibies ou aériens suffisent à créer plusieurs milliers ou dizaines de milliers de morts et blessés dont les familles pourront ensuite penser : « Si la bombe avait été prête, il ne serait pas mort. »
+
+
+  Cette accusation n’a pas besoin d’être historiquement démontrable. Il suffit qu’elle soit politiquement irrésistible.
+
+
+  ## Ton
+
+
+  Alterner trois registres :
+
+
+  - quasi-comédie de route autour d’Oppenheimer et Kerouac ;
+
+  - thriller paranoïaque à Los Alamos ;
+
+  - accélération militaire tragique dans le Pacifique.
+
+
+  Plus ces trois récits restent disjoints longtemps, mieux fonctionne leur collision finale.
+
+
+  ## Image de fin possible
+
+
+  Oppenheimer découvre dans un journal la carte des zones d’occupation japonaises. Il n’a pas « perdu le Japon ». Il comprend simplement qu’entre son départ et ce rectangle imprimé dans le journal existe désormais une chaîne de causalité qu’il ne pourra plus jamais entièrement démonter.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - militaire
+  - politique
+  - scientifique
+  - institutionnelle
+  tonalites:
+  - tragique
+  - ambigue
+entites:
+  personnages:
+  - robert-oppenheimer
+  - jack-kerouac
+  - leslie-groves
+  - hans-bethe
+  - norris-bradbury
+  - enrico-fermi
+  - george-kistiakowsky
+  - harry-s-truman
+  - joseph-staline
+  - hirohito
+  - douglas-macarthur
+  - chester-nimitz
+  - alexandre-vassilievski
+  - viatcheslav-molotov
+  personnages_libres:
+  - Rubén Valenzuela
+  - Fujita Kinu
+  organisations:
+  - projet-manhattan
+  - laboratoire-de-los-alamos
+  - armee-rouge
+  - 158e-groupement-de-combat-regimentaire-americain
+editorial:
+  question_centrale: >-
+    Comment une fugue de deux semaines peut-elle laisser une frontière durable au Japon ?
+  singularite: >-
+    L’absence du directeur ne supprime aucune compétence scientifique : la réaction sécuritaire désorganise les interfaces de Los Alamos, puis les choix de Truman transforment un retard technique en perte de l’initiative diplomatique.
+  conflit_structurant: >-
+    Groves doit protéger le secret sans empêcher les savants de coopérer ; Truman veut une victoire atomique décisive avant que les opérations de son allié soviétique ne rendent le partage du Japon irréversible.
+  motifs:
+  - homme-providentiel
+  - etat-et-impossible
+  - victoire-empoisonnee
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  La fuite d’Oppenheimer ne retire pas la bombe à l’Amérique ; elle déclenche une crise de sécurité qui détruit, au pire moment, la coopération qui permettait de l’achever à temps.

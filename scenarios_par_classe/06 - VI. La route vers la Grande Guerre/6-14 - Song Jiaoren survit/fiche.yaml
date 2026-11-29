@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "6-14"
+slug: song-jiaoren-survit
+titre: Song Jiaoren survit
+resume: L’attentat de 1913 échoue.
+date_divergence: '1913'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  L’attentat de mars 1913 contre Song Jiaoren échoue ; le dirigeant du Guomindang peut donc utiliser sa victoire électorale pour défendre un régime parlementaire face à Yuan Shikai.
+notes_conception: Donner à la République chinoise une tradition parlementaire précoce et durable.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

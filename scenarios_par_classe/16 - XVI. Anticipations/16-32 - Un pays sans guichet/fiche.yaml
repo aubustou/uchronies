@@ -1,0 +1,93 @@
+schema_version: 2
+numero: "16-32"
+slug: un-pays-sans-guichet
+titre: Un pays sans guichet
+resume: >-
+  En 2028, la France adopte la même refondation radicale que dans « L’État à
+  blanc », mais refuse toute transition. Dès janvier 2029, paiements, contrats et
+  délégations se brisent ; les organismes recréés dans l’urgence rendent bientôt
+  l’administration plus complexe qu’avant sa suppression.
+date_divergence: '2028'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En France, en 2028, à la suite d’une crise prolongée de gouvernabilité et de
+  finances publiques, une large coalition parlementaire fait adopter par
+  référendum une réforme constitutionnelle supprimant les départements en tant que
+  collectivités territoriales et réduisant l’organisation territoriale aux
+  communes et aux régions.
+
+  Contrairement aux dispositions transitoires initialement envisagées, le
+  gouvernement décide de réaliser dès le 1er janvier 2029 la dissolution des
+  départements, des structures intercommunales et d’une grande partie des agences
+  nationales d’exécution, en transférant immédiatement leurs missions aux
+  administrations conservées.
+
+  Les transferts informatiques, comptables, contractuels et humains ne sont pas
+  achevés à la date d’entrée en vigueur, mais le gouvernement refuse de reporter
+  la réforme, convaincu qu’une transition progressive favoriserait la
+  reconstitution des anciennes structures.
+notes_conception: |-
+  ## Une catastrophe de relations
+
+  La réforme de principe est presque identique à celle de « L’État à blanc » ; une
+  différence de méthode produit la divergence majeure. La catastrophe ne résulte
+  pas d’une incompétence générale. Les agents font ce qu’ils peuvent pour sauver
+  leurs missions, mais les relations juridiques et techniques entre institutions
+  sont rompues.
+
+  ## Une trajectoire possible
+
+  - En janvier 2029, les organismes supprimés cessent juridiquement d’exister. Les
+    personnels transférés ne disposent pas toujours des délégations, des outils ou
+    des informations nécessaires pour reprendre les dossiers.
+  - Au printemps, des aides sociales sont retardées et des contrats de maintenance
+    ne peuvent plus être renouvelés normalement. Les collectivités recourent à des
+    procédures exceptionnelles.
+  - Pendant l’été, les agents reconstituent des circuits informels. Des cellules de
+    crise temporaires deviennent indispensables et des prestataires privés
+    reprennent des tâches auparavant publiques.
+  - En 2030, tribunaux, urgences sociales et contraintes opérationnelles imposent
+    de rétablir des autorités intermédiaires, mais les équipes sont dispersées, les
+    systèmes incompatibles et certaines compétences perdues.
+  - En 2032, le pays possède de nouveau des organismes, des délégations et des fonds
+    particuliers. Leur architecture juxtapose les vestiges de la réforme et les
+    dispositifs créés dans l’urgence.
+
+  Cette chronologie est fictive. Elle montre que la complexité qu’on voulait
+  détruire contenait aussi une mémoire organisationnelle, une répartition tacite
+  des tâches et des arrangements capables de faire tenir le pays. Le récit doit
+  suivre une catastrophe d’abord peu spectaculaire : des paiements qui n’arrivent
+  plus, des responsables qui ne peuvent plus signer et des services qui ne savent
+  plus à qui s’adresser.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - institutionnelle
+    - politique
+    - sociale
+    - economique
+  tonalites:
+    - pessimiste
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - une-place-pour-chaque-chose
+    - la-republique-des-ramettes
+    - l-etat-a-blanc
+    - l-etat-existe-encore
+    - le-feu-derriere-le-barrage
+apport_original: >-
+  Opposer à une refondation maîtrisée son expérience jumelle : les institutions
+  supprimées réapparaissent dans l’urgence parce que leur complexité contenait
+  aussi la mémoire opérationnelle que le nouvel ordre n’a pas su transférer.

@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "13-16"
+slug: un-nouveau-de-gaulle-apparait-en-2027
+titre: Un nouveau de Gaulle apparaît en 2027
+resume: 'En 2027, un candidat présidentiel semble réunir spontanément les traits politiques du général de Gaulle : autorité de l’État, indépendance nationale, participation sociale et refus des blocs établis.'
+date_divergence: '2027'
+entites:
+  personnages:
+  - charles-de-gaulle
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 2027, un candidat à l’élection présidentielle ne se réclame pas seulement du gaullisme : il semble en être l’apparition contemporaine. Sans avoir été fabriqué par les appareils ni par une crise constituante, il retrouve les traits politiques essentiels du Général : autorité de l’État sans confusion avec l’extrême droite, indépendance nationale sans isolement, participation sociale contre la seule opposition entre capital et travail, et Europe-puissance capable de résister aux deux grands blocs.
+
+
+  Cette candidature bouleverse les repères. La droite traditionnelle y voit un concurrent imprévisible, la gauche hésite entre la dénonciation d’un présidentialisme autoritaire et l’intérêt pour son programme social, tandis que les souverainistes doivent choisir entre leur rejet de l’Europe et une ambition continentale rénovée. Ici, la France ne produit pas délibérément son homme de recours : elle découvre qu’il est déjà là.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+editorial:
+  motifs: []
+relations:
+  variantes: []
+  scenarios_apparentes: []

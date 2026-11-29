@@ -1,0 +1,13 @@
+schema_version: 1
+slug: paul-mongibeaux
+nom: Paul Mongibeaux
+fictif: false
+nom_de_tri: Mongibeaux, Paul
+qualite: Président de la Haute Cour de justice lors du procès de Pétain
+naissance: '1879-05-29'
+mort: '1950-09-23'
+alias:
+  - Pierre Mongibeaux
+  - Pierre Sylvain Paul Mongibeaux
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Paul_Mongibeaux

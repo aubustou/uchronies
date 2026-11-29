@@ -1,0 +1,503 @@
+schema_version: 2
+numero: "7-63"
+slug: charles-peguy-survit
+titre: Charles Péguy survit
+resume: 'Le 5 septembre 1914, Péguy survit à Villeroy. Sa campagne rend possible une intervention
+  française limitée en Rhénanie en 1936. Le recul allemand contribue au report de l’Anschluss et
+  au refus français de Munich : en novembre 1938, Prague conserve ses frontières, mais Hitler reste
+  au pouvoir.'
+date_divergence: '1914-09-05'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 5 septembre 1914, devant Villeroy, une balle manque Charles Péguy. Survivant de la guerre, il reprend les Cahiers de la Quinzaine au printemps 1919. Sa revue fragile et ses réseaux de lecteurs lui permettent de contester l’instrumentalisation des morts sans devenir chef de parti. Ses erreurs sur la Ruhr, ses querelles avec les vétérans et les résistances de Charlotte empêchent sa transformation en oracle.
+
+  En mars 1936, son appel à faire respecter les traités fournit un langage commun à des socialistes, des catholiques républicains et des anciens combattants divisés. Sarraut, soutenu notamment par Blum, assume une mobilisation partielle. Le 13 mars, des détachements français pénètrent de quelques kilomètres dans la zone démilitarisée par le secteur de la Lauter. Hitler ordonne le retrait allemand ; la France retire ensuite ses propres forces. La vérification demeure précaire, le réarmement continue et les familles paient le coût des rappels.
+
+  Ce précédent renforce la crédibilité des alliances françaises. Les calculs britanniques et italiens contribuent au report de l’entrée allemande en Autriche en mars 1938. En septembre, Daladier refuse une conférence imposant l’abandon des défenses tchécoslovaques sans participation de Prague. La France ne signe pas à Munich. Face aux préparatifs adverses et aux réticences de son commandement, Hitler suspend ses échéances militaires en octobre ; aucun putsch ne réussit.
+
+  Au 11 novembre 1938, l’Autriche conserve une indépendance précaire et la Tchécoslovaquie ses frontières. Le régime nazi reste en place, poursuit les persécutions et prépare sa revanche. Les réfugiés rencontrent encore les frontières fermées ; l’empire français et les inégalités politiques demeurent. Péguy a rendu certaines décisions possibles sans remplacer les institutions ni garantir la paix.
+notes_conception: |-
+  ## 1. Point de divergence minimal
+
+  Le point de divergence doit rester dérisoire.
+
+  Péguy n'a pas une révélation, ne rencontre personne de nouveau et ne change pas de convictions avant la guerre.
+
+  Il survit simplement à Villeroy le 5 septembre 1914.
+
+  Une balle passe ailleurs.
+
+  C'est important : toute l'uchronie repose ensuite non sur une transformation du personnage, mais sur la prolongation d'un homme qui existait déjà.
+
+  ---
+
+  ## 2. Ne pas faire de Péguy un homme politique classique
+
+  Péguy ne doit idéalement devenir ni député important, ni ministre, ni président du Conseil.
+
+  Ce serait diminuer son intérêt.
+
+  Son pouvoir vient précisément de son indépendance.
+
+  Il peut soutenir un gouvernement un mois et l'éreinter le mois suivant. Il n'a pas à défendre une majorité parlementaire, une coalition ou une ligne de parti.
+
+  Les *Cahiers de la Quinzaine* peuvent devenir son principal instrument.
+
+  Péguy est une sorte d'institution personnelle.
+
+  ---
+
+  ## 3. Son principal pouvoir est de rendre certaines positions honteuses
+
+  Péguy ne convainc pas soudain toute la population française qu'il faut faire la guerre à l'Allemagne.
+
+  Il modifie les termes du débat.
+
+  Dans notre histoire, une intervention française en 1936 pouvait être présentée comme une politique aventureuse susceptible de déclencher une nouvelle guerre mondiale.
+
+  Péguy permet de retourner l'accusation :
+
+  **ne pas intervenir maintenant, alors que l'Allemagne est faible, c'est accepter de combattre plus tard une Allemagne beaucoup plus forte.**
+
+  Il transforme donc la fermeté en politique préventive.
+
+  C'est beaucoup plus crédible qu'une conversion soudaine de la France au bellicisme.
+
+  ---
+
+  ## 4. Sa légitimité repose sur l'accumulation de contradictions
+
+  Il faut constamment exploiter le fait que Péguy est difficilement classable.
+
+  Il est :
+
+  * dreyfusard, donc difficile à assimiler à la droite nationaliste ;
+  * patriote, donc difficile à assimiler au pacifisme internationaliste ;
+  * issu du socialisme ;
+  * hostile aux appareils socialistes ;
+  * catholique ;
+  * peu docile envers l'institution ecclésiastique ;
+  * officier de 1914 ;
+  * intellectuel ;
+  * fils d'une rempailleuse de chaises ;
+  * républicain ;
+  * fasciné par Jeanne d'Arc.
+
+  Chaque tentative pour le discréditer rencontre une partie différente de sa biographie.
+
+  Son adversaire idéal commence une phrase par :
+
+  « Péguy est un homme de droite… »
+
+  Et quelqu'un répond :
+
+  « Dreyfus. »
+
+  Ou :
+
+  « Péguy est un homme de gauche… »
+
+  Et quelqu'un répond :
+
+  « Notre-Dame. »
+
+  Cette impossibilité de le ranger constitue son blindage politique.
+
+  ---
+
+  ## 5. Il faut éviter d'en faire un prophète infaillible
+
+  Péguy doit également dire des conneries.
+
+  Il peut être excessif, injuste, répétitif, obsessionnel, capable de transformer une polémique mineure en question de civilisation.
+
+  Il peut se tromper sur l'économie, la stratégie militaire ou certains hommes.
+
+  Son influence est plus crédible si les Français savent parfaitement qu'il est parfois insupportable.
+
+  Il ne devient pas « le sage de la République ».
+
+  Il devient **Péguy**.
+
+  C'est pire.
+
+  ---
+
+  ## 6. La Grande Guerre doit le transformer sans le retourner
+
+  Quatre années de guerre ont forcément des conséquences.
+
+  Mais il ne faut pas fabriquer un Péguy pacifiste par traumatisme.
+
+  Ce serait probablement trop simple.
+
+  Il peut au contraire tirer de la guerre une conviction fondamentale :
+
+  **on ne doit entrer en guerre que pour quelque chose qui mérite réellement les morts ; mais lorsqu'on a décidé que quelque chose mérite les morts, il faut aller jusqu'au bout.**
+
+  Cela permet ensuite son attitude envers l'Allemagne.
+
+  Il ne réclame pas la guerre avec légèreté.
+
+  Il considère précisément que céder continuellement augmente la probabilité d'une guerre future beaucoup plus coûteuse.
+
+  ---
+
+  ## 7. Versailles : ni pacifiste, ni revanchard
+
+  Péguy peut parfaitement approuver :
+
+  * le retour de l'Alsace-Lorraine ;
+  * la limitation militaire allemande ;
+  * les garanties de sécurité françaises ;
+  * certaines réparations.
+
+  Mais il peut attaquer la transformation de la victoire en comptabilité financière et en arrangements diplomatiques.
+
+  Il doit surtout considérer les clauses de sécurité comme des engagements réels.
+
+  Si la France signe un traité mais annonce implicitement qu'elle ne fera rien lorsqu'il sera violé, alors le traité n'existe pas.
+
+  Cela prépare directement 1936.
+
+  ---
+
+  ## 8. Le cœur du scénario est 1936, pas 1938
+
+  Munich est la conséquence.
+
+  La véritable bifurcation doit être la remilitarisation de la Rhénanie.
+
+  C'est là que le rapport de forces permet une réaction française relativement limitée et où le régime hitlérien prend un risque considérable.
+
+  L'uchronie devient moins crédible si la France laisse passer 1936, l'Anschluss, puis décide soudain d'être héroïque à Munich.
+
+  Péguy doit permettre à la France de **ne pas perdre l'habitude de dire non**.
+
+  ---
+
+  ## 9. Attention : Rhénanie, pas Ruhr
+
+  La crise de mars 1936 concerne la **remilitarisation de la Rhénanie**, zone démilitarisée par Versailles et Locarno.
+
+  La Ruhr peut naturellement apparaître dans le scénario en raison de son importance industrielle et de l'occupation franco-belge de 1923-1925, mais ce n'est pas elle qui est « remilitarisée » en 1936.
+
+  Péguy pourrait d'ailleurs avoir pris position lors de l'occupation de la Ruhr, ce qui permet de préparer sa doctrine allemande dès les années 1920.
+
+  ---
+
+  ## 10. La réaction française de 1936 doit rester limitée
+
+  Éviter :
+
+  « Péguy parle, la France envahit l'Allemagne. »
+
+  Préférer :
+
+  * mobilisation partielle ;
+  * rappel de réservistes ;
+  * concentration de forces ;
+  * entrée limitée en Rhénanie ;
+  * ultimatum ;
+  * pression diplomatique sur Londres ;
+  * annonce publique que la France appliquera les traités.
+
+  Le but français est de forcer Hitler à révéler s'il est réellement prêt à déclencher une guerre générale pour défendre son coup de force.
+
+  En 1936, ce pari est beaucoup plus dangereux pour lui qu'en 1938 ou 1939.
+
+  ---
+
+  ## 11. Le recul allemand ne doit pas automatiquement renverser Hitler
+
+  Tentant, mais trop facile.
+
+  Un recul en Rhénanie peut :
+
+  * ridiculiser Hitler ;
+  * renforcer les sceptiques dans la Wehrmacht ;
+  * ralentir certaines initiatives ;
+  * provoquer une crise interne ;
+  * rendre les industriels et conservateurs allemands plus prudents ;
+  * dégrader considérablement le mythe de son infaillibilité.
+
+  Mais le régime peut survivre.
+
+  C'est plus intéressant.
+
+  Hitler reste Hitler, mais il vient de découvrir une limite.
+
+  Et les autres Européens également.
+
+  ---
+
+  ## 12. Cela change mécaniquement l'Anschluss
+
+  Si Hitler a reculé en 1936, l'Autriche devient une opération beaucoup plus risquée.
+
+  Même si l'Anschluss se produit encore en 1938, son déroulement doit probablement différer.
+
+  Les opposants allemands savent désormais qu'une menace extérieure crédible peut faire reculer Hitler.
+
+  Mussolini peut également se comporter autrement si la puissance allemande semble moins irrésistible.
+
+  Il ne faut donc pas nécessairement maintenir tous les événements de 1936-1938 à l'identique simplement pour arriver à Munich.
+
+  ---
+
+  ## 13. Munich peut devenir une crise allemande
+
+  La version la plus intéressante n'est peut-être même pas une guerre franco-allemande en septembre 1938.
+
+  Face à une France et une Tchécoslovaquie résolues, et à une Grande-Bretagne qui comprend que Paris ne cédera pas, Hitler peut découvrir que son entourage militaire refuse le risque.
+
+  Le projet de putsch envisagé par certains officiers allemands contre Hitler en cas de guerre devient alors beaucoup plus sérieux.
+
+  Péguy pourrait donc contribuer indirectement à provoquer non pas la Seconde Guerre mondiale anticipée, mais **la première véritable crise de survie du régime nazi**.
+
+  ---
+
+  ## 14. La Grande-Bretagne ne devient pas magiquement française
+
+  Il ne faut surtout pas faire de Londres un partisan enthousiaste de Péguy.
+
+  La politique britannique continue à rechercher l'apaisement.
+
+  Mais une France beaucoup plus ferme modifie son calcul.
+
+  Dans notre histoire, les Britanniques peuvent compter sur les hésitations françaises.
+
+  Dans cette uchronie, ils doivent prendre en compte l'hypothèse que Paris agisse malgré eux.
+
+  Londres peut donc exercer davantage de pression sur Berlin précisément pour empêcher une initiative française unilatérale.
+
+  Paradoxalement, la fermeté française peut rendre la diplomatie britannique plus efficace.
+
+  ---
+
+  ## 15. Péguy et le Front populaire
+
+  C'est un terrain excellent.
+
+  En 1936, Péguy a 63 ans.
+
+  Il peut avoir avec Léon Blum une relation particulièrement compliquée : proximité issue de l'affaire Dreyfus et de la gauche intellectuelle, mais divergences profondes sur quantité de sujets.
+
+  Surtout, une prise de position de Péguy en faveur d'une réaction en Rhénanie fournit à Blum et à la gauche patriote une couverture politique considérable.
+
+  La question allemande cesse d'être une spécialité de la droite.
+
+  C'est probablement l'un des mécanismes essentiels du scénario.
+
+  ---
+
+  ## 16. Péguy contre le pacifisme ancien combattant
+
+  L'affrontement le plus douloureux doit avoir lieu avec certains anciens combattants.
+
+  Tous les survivants de 14-18 ne veulent évidemment pas recommencer.
+
+  Le slogan implicite de nombreux Français est :
+
+  **« Plus jamais ça. »**
+
+  Péguy doit répondre :
+
+  **« Justement. »**
+
+  Toute sa position repose sur cette inversion.
+
+  Il considère que l'expérience de 1914 ne commande pas de céder devant toutes les menaces, mais d'empêcher qu'une puissance européenne puisse de nouveau atteindre une position depuis laquelle la guerre générale devient possible.
+
+  ---
+
+  ## 17. Une phrase récurrente
+
+  On peut lui attribuer dans le récit une formule apocryphe qui devient célèbre :
+
+  **« Un casus belli auquel on ne répond pas devient la cause de la prochaine guerre. »**
+
+  Ou plus péguyste dans le principe :
+
+  **« Ce n'est pas la guerre que vous évitez. C'est la date que vous déplacez. »**
+
+  À utiliser comme motif, pas nécessairement comme imitation stylistique précise de Péguy.
+
+  ---
+
+  ## 18. Ne pas pasticher Péguy trop longtemps
+
+  Son style est extrêmement reconnaissable et extrêmement facile à caricaturer.
+
+  Quelques phrases fictives peuvent fonctionner, mais les longs textes apocryphes risqueraient de devenir une imitation comique.
+
+  Il vaut mieux montrer :
+
+  * les titres des *Cahiers* ;
+  * les réactions de la presse ;
+  * quelques fragments ;
+  * les controverses déclenchées ;
+  * les conséquences politiques.
+
+  Le lecteur reconstruira lui-même le vacarme.
+
+  ---
+
+  ## 19. Artefacts possibles
+
+  Plusieurs artefacts pourraient incarner l'uchronie :
+
+  **Un numéro des *Cahiers de la Quinzaine*, mars 1936**, avec un titre énorme :
+
+  ### CASUS BELLI
+
+  Ou :
+
+  ### NOUS AVONS DÉJÀ PAYÉ
+
+  Autre possibilité : une photographie de Péguy âgé, moustache blanche, au milieu d'anciens combattants devant un monument aux morts lors d'une manifestation demandant l'application du traité de Locarno.
+
+  Ou encore une une de journal après le recul allemand :
+
+  ### HITLER RETIRE SES TROUPES
+
+  ### PÉGUY : « IL SUFFISAIT DE DIRE NON »
+
+  ---
+
+  ## 20. La beauté particulière de cette uchronie
+
+  Dans notre histoire, Péguy acquiert une puissance symbolique immense parce qu'il meurt en 1914.
+
+  Dans cette histoire, il acquiert une puissance politique parce qu'il **ne meurt pas**.
+
+  Les hommes qui l'ont utilisé comme symbole pendant vingt ans doivent continuellement composer avec le fait gênant que le symbole possède encore une bouche.
+
+  Sa survie lui retire peut-être une partie de son aura littéraire posthume.
+
+  Mais elle donne à la République française quelque chose dont elle manque cruellement pendant les années 1930 :
+
+  **un ancien de 1914 capable d'expliquer que le souvenir de la guerre n'impose pas seulement la peur de la guerre, mais aussi le devoir d'empêcher la prochaine.**
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - militaire
+  - sociale
+  - culturelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  organisations:
+  - france
+  - troisieme-republique
+  - allemagne
+  - royaume-uni
+  - italie
+  - autriche
+  - tchecoslovaquie
+  - pologne
+  - hongrie
+  - belgique
+  - espagne
+  - ethiopie
+  - union-sovietique
+  - cahiers-de-la-quinzaine
+  - ecole-normale-superieure
+  - 276e-regiment-dinfanterie
+  - armee-francaise
+  - front-populaire
+  - union-federale-des-associations-francaises-danciens-combattants
+  - union-nationale-des-combattants
+  - societe-des-nations
+  - action-francaise
+  - sfio
+  - chambre-des-deputes
+  - wehrmacht
+  - schutzstaffel
+  - parti-national-socialiste-des-travailleurs-allemands
+  lieux:
+  - villeroy-seine-et-marne
+  - orleans
+  - paris
+  - londres
+  - berlin
+  - prague
+  - munich
+  - rhenanie
+  - ruhr
+  - alsace-lorraine
+  - alsace
+  - sudetes
+  - lauter-riviere-franco-allemande
+  - rhin
+  - europe
+  - afrique
+  - locarno
+  - versailles
+  personnages:
+  - charles-peguy
+  - charlotte-peguy
+  - albert-sarraut
+  - pierre-etienne-flandin
+  - anthony-eden
+  - neville-chamberlain
+  - kurt-schuschnigg
+  - georges-bonnet
+  - hans-oster
+  - erwin-von-witzleben
+  - konrad-henlein
+  - joseph-goebbels
+  - leon-blum
+  - maurice-gamelin
+  - adolf-hitler
+  - edouard-daladier
+  - edvard-benes
+  - ludwig-beck
+  - benito-mussolini
+  - raymond-poincare
+  - aristide-briand
+  - gustav-stresemann
+  - alfred-dreyfus
+  - joseph-staline
+  personnages_libres:
+  - Capitaine Guérin
+lieux_divergence:
+- nom: Champs du combat de Villeroy, près du mémorial Charles Péguy
+  latitude: 48.9819
+  longitude: 2.7964
+editorial:
+  question_centrale: Une voix indépendante peut-elle rendre la dissuasion crédible sans gouverner
+    ni promettre une guerre sans morts ?
+  singularite: 'Péguy vivant échappe à son emploi comme monument : les Cahiers et leurs lecteurs
+    rendent la fermeté soutenable, tandis que les gouvernants restent responsables de ses moyens
+    et de ses coûts.'
+  conflit_structurant: La mémoire combattante oppose le refus de revivre la guerre au devoir d’empêcher
+    un adversaire de choisir la prochaine.
+  motifs:
+  - homme-providentiel
+  - litterature-autrement
+jaquette:
+  outil: image_gen
+  prompt: >-
+    Peinture éditoriale réaliste, portrait 1024 × 1536. Paris, mars 1936 :
+    Charles Péguy survivant, 63 ans, moustache presque blanche, manteau sombre,
+    tient des épreuves sans inscriptions lisibles dans un bureau de revue.
+    Sur le bureau, liasses, encrier et photographie ancienne de camarades de 1914.
+    Dans la profondeur de la vitre, des réservistes français en capotes et casques
+    Adrian, dans une rue humide. Regard inquiet, lumière froide et lampe ambrée,
+    palette gris bleu et brun du papier. Tension entre parole imprimée et coût
+    humain de la mobilisation. Aucun titre, texte, logo, signature ni filigrane.

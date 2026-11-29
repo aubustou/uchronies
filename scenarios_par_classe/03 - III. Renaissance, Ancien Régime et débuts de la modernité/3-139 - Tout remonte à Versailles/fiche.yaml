@@ -1,0 +1,64 @@
+schema_version: 2
+numero: "3-139"
+slug: tout-remonte-a-versailles
+titre: Tout remonte à Versailles
+resume: >-
+  Louis XVI sanctionne une ville récalcitrante en transférant ses meilleurs
+  ateliers près de Versailles. La Cour gagne des manufactures ; les villes
+  comprennent que leurs privilèges sont leur seule défense contre une politique
+  qui enrichit le centre en appauvrissant les contribuables.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI succède à Louis XV avec le
+  tempérament de Tamerlan, conquérant d'Asie centrale qui fit transférer à
+  Samarcande des artisans et des savants des villes conquises. À la tête d'une
+  monarchie française endettée, Louis XVI traite le refus des villes de
+  consentir de nouvelles contributions comme une rébellion. Dès le premier
+  conflit fiscal sérieux, il retire à une ville récalcitrante ses commandes
+  royales et impose le transfert de ses meilleurs ateliers travaillant pour la
+  Couronne vers des manufactures proches de Versailles.
+notes_conception: |-
+  - Procéder à une greffe de tempérament centralisateur au 10 mai 1774. Louis XVI ne connaît ni Tamerlan ni Samarcande et agit au moyen des commandes, privilèges, maîtrises, manufactures et agents de la monarchie française.
+  - Son Versailles peut être magnifique et son royaume s'appauvrir. La première ville qui perd ses ateliers perd aussi des emplois, du crédit et une part des recettes que le roi voulait lui faire verser.
+  - Choisir la ville, les métiers et les commandes concernés. Montrer les obstacles matériels au transfert des maîtres, des ouvriers, des outils, des secrets de fabrication et des réseaux de fournisseurs.
+  - Les villes voisines commencent à voir dans leurs privilèges municipaux leur seule protection contre le même sort. Elles peuvent coordonner leur résistance fiscale, attirer les ateliers menacés ou négocier séparément avec Versailles.
+  - Le récit et son état final doivent s'arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - economique
+    - politique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - tragique
+entites:
+  personnages:
+    - louis-xv
+    - louis-xvi
+  lieux:
+    - chateau-de-versailles
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire de la concentration manufacturière une punition fiscale qui réussit à
+  embellir Versailles tout en détruisant l'assiette de l'impôt et en transformant
+  les privilèges urbains en instruments de défense collective.

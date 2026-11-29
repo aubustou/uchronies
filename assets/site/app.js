@@ -111,10 +111,15 @@ function valeurTriCarte(carte) {
 function compareValeursTri(a,b) {
   return critereCatalogueActif==='ajout' ? String(a).localeCompare(String(b),'fr') : Number(a)-Number(b);
 }
+function cleNumeroCarte(carte) {
+  const [classe,rang]=String(carte.dataset.numero||'').split('-').map(Number);
+  return [classe||0,rang||0];
+}
 function compareCartes(a,b,ordreChronologique) {
   const ecart=compareValeursTri(valeurTriCarte(a),valeurTriCarte(b));
   if(ecart) return ordreChronologique*ecart;
-  return ordreChronologique*(Number(a.dataset.numero)-Number(b.dataset.numero));
+  const [classeA,rangA]=cleNumeroCarte(a),[classeB,rangB]=cleNumeroCarte(b);
+  return ordreChronologique*((classeA-classeB)||(rangA-rangB));
 }
 function melange(elements) {
   const elementsMelanges=[...elements];

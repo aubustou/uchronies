@@ -1,0 +1,98 @@
+schema_version: 2
+numero: "2-27"
+slug: jacob-de-beziers-devient-leminence-grise-de-saint-louis
+titre: Jacob de Béziers devient l’éminence grise de Saint Louis
+resume: >-
+  À la dispute du Talmud de 1240, Jacob de Béziers obtient que Louis IX
+  fasse lire une accusation dans son contexte. Le roi ordonne de garder
+  les exemplaires entiers. De ce dépôt judiciaire naît la Chambre des
+  Erreurs, où la Couronne et l’Église conservent sous clef des savoirs suspects.
+date_divergence: '1240-06-25'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Pendant la dispute du Talmud à Paris, Jacob de Béziers, lecteur venu du
+  Midi, montre à Louis IX qu’un passage incriminé énonce une objection à
+  laquelle le livre répond. Le roi ordonne de mettre à part des exemplaires
+  entiers pour vérifier les accusations. Les brûlements ont lieu et les
+  familles perdent leurs livres, tandis que le dépôt du palais s’étend aux
+  dépositions d’hérésie, aux traités arabes, aux remèdes et aux récits de
+  merveilles. Jacob, le clerc Odon de Meaux et frère Aubert font de ce
+  dépôt la Chambre des Erreurs. La maison du roi garde les volumes,
+  l’évêque autorise leur lecture. Les traductions servent aux enquêtes,
+  aux comptes de rançon et à la diplomatie, tandis que les registres
+  permettent aussi de retrouver les personnes liées aux textes saisis.
+  Jacob refuse le baptême à chaque demande du roi et doit porter la
+  rouelle à partir de 1269. À la mort de Louis devant Tunis en 1270,
+  Philippe hérite des coffres et des gages dont dépend la Chambre, qui
+  a toujours besoin de ses lecteurs et des permissions de l’évêque.
+notes_conception: |-
+  Jacob de Béziers n’est pas Jacques Bergier, né en 1912, déplacé dans le passé. C’est un personnage fictif qui en reprend la mémoire exceptionnelle, l’intelligence, la curiosité encyclopédique, le goût des savoirs étranges et la judaïté, sans en posséder les connaissances ni le destin.
+
+  Il reste entièrement un homme du XIIIe siècle : ses questions, ses sources, son langage et ses hypothèses doivent venir du Talmud, de Maïmonide, des sciences arabes et des controverses chrétiennes de son temps. Ne lui attribuer ni méthode scientifique moderne, ni information sur l’avenir, ni technologie ou catégories intellectuelles anachroniques.
+lieux_divergence:
+  - nom: Palais de la Cité, Paris
+    latitude: 48.8560
+    longitude: 2.3460
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - institutionnelle
+    - religieuse
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Que devient un savoir quand ceux qui le condamnent doivent le conserver
+    pour instruire leurs procès ?
+  singularite: >-
+    Des cahiers inventoriés et des billets de prêt montrent comment une
+    pièce à conviction devient un fonds que les enquêteurs, les médecins et
+    les clercs du roi apprennent à consulter.
+  conflit_structurant: >-
+    Jacob préserve le contexte des textes saisis. Les mêmes registres
+    permettent aux sergents de retrouver leurs lecteurs, tandis que
+    l’Église et la Couronne se partagent les clefs.
+  motifs:
+    - idee-devenue-institution
+    - gardiens-de-continuite
+entites:
+  personnages:
+    - louis-ix
+    - jacob-de-beziers
+    - blanche-de-castille
+    - nicolas-donin
+    - yehiel-de-paris
+    - guillaume-d-auvergne
+    - odon-de-meaux
+    - frere-aubert
+    - isaac-le-marchand
+    - eudes-de-chateauroux
+    - renaud-de-corbeil
+    - philippe-iii-le-hardi
+  personnages_libres:
+    - Raimonda
+    - Maître Gervais
+    - Hersent
+  organisations:
+    - chambre-des-erreurs
+    - couronne-de-france
+    - diocese-de-paris
+    - saint-siege
+  lieux:
+    - palais-de-la-cite
+    - paris
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - jacob-de-beryte-devient-leminence-grise-de-titus

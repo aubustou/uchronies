@@ -1,0 +1,17 @@
+schema_version: 2
+numero: "7-201"
+slug: townes-invente-le-maser-dans-la-guerre-des-micro-ondes
+titre: Townes invente le maser dans la guerre des micro-ondes
+resume: Aux Bell Laboratories en 1943, Charles Townes imagine l’émission stimulée comme source micro-onde cohérente. Le maser reste difficile, mais les amplificateurs et étalons changent d’avance.
+date_divergence: '1943'
+precision_date: annee
+lieux_divergence:
+  - nom: Bell Laboratories, New York, États-Unis
+    latitude: 40.7249
+    longitude: -74.012
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1943, aux Bell Laboratories, Charles Townes, mobilisé sur les systèmes radar et les micro-ondes, comprend que l’émission stimulée peut produire ou amplifier un rayonnement micro-onde très cohérent et commence à développer le principe du maser.
+notes_conception: Conserver les difficultés de réalisation — connaître le principe ne fournit pas un appareil utilisable. Bell Labs et les programmes radar apportent toutefois spécialistes, sources et instruments ; effets plausibles sur le faible bruit, la spectroscopie et les étalons de fréquence. Le laser précoce reste éventuel.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: speculative, echelle: mondiale, dominantes: [scientifique, militaire, economique], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}

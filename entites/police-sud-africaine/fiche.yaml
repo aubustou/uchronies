@@ -1,0 +1,8 @@
+schema_version: 1
+slug: police-sud-africaine
+nom: 'Police sud-africaine'
+type: institution
+qualite: 'Police nationale de l''Afrique du Sud, dont la police de sécurité'
+alias:
+- 'South African Police'
+- 'SAP'

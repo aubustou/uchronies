@@ -1,0 +1,87 @@
+schema_version: 2
+numero: "7-224"
+slug: plan-voisin-walled-city
+titre: Plan Voisin Walled City
+resume: >-
+  En 1925, Paris adopte le Plan Voisin de Le Corbusier et détruit une partie de
+  son centre ancien. En 2049, les tours conçues pour imposer un ordre absolu ont
+  été absorbées par un labyrinthe surpeuplé : la « Plan Voisin Walled City ».
+date_divergence: "1925"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1925, à Paris, à la suite de la présentation du Plan Voisin par
+  l’architecte Le Corbusier lors de l’Exposition internationale des arts
+  décoratifs et industriels modernes, les autorités françaises décident
+  d’adopter son projet de reconstruction d’une vaste partie du centre de la
+  capitale. Un organisme public est créé pour organiser les expropriations et
+  entreprendre progressivement la destruction de quartiers anciens de la rive
+  droite, notamment autour des Halles et du Marais, afin d’y édifier des
+  gratte-ciel cruciformes, des immeubles collectifs et de grandes
+  infrastructures de circulation.
+
+  Malgré les crises économiques, la guerre et les changements politiques, le
+  programme est poursuivi pendant plusieurs décennies, au prix de
+  transformations et de compromis successifs. À mesure que les immeubles
+  vieillissent et que la pénurie de logements s’aggrave, les occupants
+  multiplient les subdivisions, les extensions et les constructions dans les
+  espaces initialement laissés libres.
+
+  En 2049, le centre de Paris est occupé par une immense mégastructure urbaine
+  surpeuplée, insalubre et enchevêtrée, surnommée « Plan Voisin Walled City »,
+  où les anciennes tours modernistes, reliées par des constructions
+  informelles, constituent un gigantesque labyrinthe de béton.
+notes_conception: |-
+  ## L’échec de l’ordre absolu
+
+  Le Corbusier voulait une ville lumineuse, aérée, géométrique et parfaitement
+  organisée. En 2049, elle présente exactement l’inverse : les espaces verts ont
+  presque disparu sous les constructions, les larges avenues sont partiellement
+  couvertes par des galeries et des passerelles, les tours cruciformes sont
+  enveloppées d’extensions et les étages inférieurs ne reçoivent presque plus de
+  lumière naturelle.
+
+  Il faut néanmoins conserver la trace de la géométrie initiale. Sous le
+  désordre monstrueux doit encore apparaître le Paris parfaitement rationnel des
+  années 1920. Quelques monuments épargnés par le projet subsistent comme des
+  îlots isolés au milieu d’une catastrophe patrimoniale vieille de plusieurs
+  générations.
+
+  ## Faire durer le projet
+
+  L’adoption du Plan Voisin ne garantit pas sa réalisation. Un organisme
+  d’aménagement durable doit lui permettre de survivre à la crise de 1929, à la
+  Seconde Guerre mondiale et aux changements de régime, quitte à modifier
+  profondément le programme initial. Chaque compromis destiné à sauver le projet
+  prépare aussi sa densification future.
+
+  L’image finale doit rester oppressante : l’humidité s’accumule dans des rues
+  privées de soleil, des cheminées improvisées débouchent entre les bâtiments et
+  des kilomètres de couloirs relient les anciennes tours. Le plus grand échec de
+  Le Corbusier est d’avoir réussi à construire sa ville idéale.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: speculative
+  echelle: locale
+  dominantes:
+    - infrastructurelle
+    - politique
+    - sociale
+    - culturelle
+  tonalites:
+    - pessimiste
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Retourner l’utopie ordonnatrice de Le Corbusier contre elle-même : la réussite
+  matérielle du Plan Voisin détruit le Paris ancien avant que sa géométrie ne
+  disparaisse sous le désordre qu’elle prétendait abolir.

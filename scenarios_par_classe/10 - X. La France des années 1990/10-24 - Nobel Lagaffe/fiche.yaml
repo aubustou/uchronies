@@ -1,0 +1,80 @@
+schema_version: 2
+numero: "10-24"
+slug: nobel-lagaffe
+titre: Nobel Lagaffe
+resume: >-
+  Le 11 octobre 1990, l’Académie suédoise annonce le Nobel de littérature d’André Franquin. Jusqu’en 2020, cette consécration accélère l’accueil de la bande dessinée dans les bibliothèques, les universités et la critique, tout en créant de nouvelles hiérarchies et contraintes commerciales.
+date_divergence: '1990-10-11'
+precision_date: jour
+lieux_divergence:
+- nom: Bourse de Stockholm, Suède
+  commune: Stockholm
+  pays: Suède
+  latitude: 59.32528
+  longitude: 18.07083
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 11 octobre 1990, à la Bourse de Stockholm, Sture Allén annonce que l’Académie suédoise attribue le Nobel de littérature à André Franquin plutôt qu’à Octavio Paz. Le choix reconnaît comme littérature la composition du dessin et du langage, du gag et de la satire. Franquin accepte sans devenir le théoricien que les journalistes réclament ; la cérémonie de décembre expose les difficultés très matérielles de montrer une planche entière au public.
+
+
+  Le récit suit jusqu’au 11 octobre 2020 les effets inégaux de cette décision. À Tours, la bibliothécaire fictive Hélène Brossard défend un fonds adulte avec des moyens limités. À Poitiers, l’universitaire fictif Bernard Delavault transforme un séminaire expérimental en enseignement durable, en apprenant à analyser les pages plutôt que leur seul message. À Bruxelles, le lettreur fictif Lucien De Smet affronte les délais, les corrections et l’invisibilité du travail de traduction graphique.
+
+
+  Angoulême gagne dès les années 1990 une audience culturelle générale, sur une infrastructure engagée avant le Nobel. Les traductions, les collections littéraires et les recherches se développent ; la reconnaissance américaine et l’accueil critique du manga s’inscrivent dans des circulations déjà existantes. Le précédent ne supprime ni les arbitrages budgétaires ni les exclusions : autrices, séries populaires, collaborateurs et langues peu traduites restent inégalement consacrés.
+
+
+  Franquin meurt le 5 janvier 1997 comme dans l’histoire réelle. Le prestige patrimonial augmente ensuite la valeur des originaux et favorise un modèle commercial de grand auteur graphique. En 2020, la bande dessinée dispose d’institutions plus solides, mais le prestige ne garantit ni les revenus ni l’accès public aux œuvres. Les Idées noires continuent de contester les autorités et le productivisme, y compris chez ceux qui célèbrent leur auteur.
+notes_conception: >-
+  Ne surtout pas faire de ce scénario une simple consécration biographique : Franquin est le caillou qui fait sauter la frontière institutionnelle entre littérature et bande dessinée.
+
+
+  Le cœur du récit est la lutte pour définir ce que le Nobel vient de récompenser. La reconnaissance doit créer des usages concrets — programmes universitaires, classement des bibliothèques, traduction, critique littéraire, politiques éditoriales — tout en laissant subsister les hiérarchies, les récupérations et les résistances qu’elle prétend abolir.
+
+
+  La cérémonie suédoise doit conserver une énergie presque gastonienne. Ne pas prêter à Franquin un manifeste académique qu’il n’aurait pas voulu écrire : son retrait, son trait et son humour noir sont précisément ce qui déjoue la cérémonie. Les *Idées noires* empêchent surtout que le prix soit réduit à la célébration inoffensive d’un patrimoine belge ou européen.
+
+
+  Éviter enfin le raccourci selon lequel le Nobel rendrait toute la bande dessinée respectable, ou anoblirait mécaniquement chaque auteur. Il ouvre une bataille mondiale sur les critères de la littérature, sur la sélection de ses nouveaux classiques et sur le prix de cette institutionnalisation pour des formes qui se sont aussi construites contre le prestige culturel.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: La France des années 1990
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - culturelle
+  - institutionnelle
+  - sociale
+  - economique
+  tonalites:
+  - ambigue
+  - satirique
+entites:
+  personnages:
+  - andre-franquin
+  - helene-brossard-nobel-lagaffe
+  - bernard-delavault-nobel-lagaffe
+  - lucien-de-smet-nobel-lagaffe
+  organisations:
+  - academie-suedoise
+editorial:
+  question_centrale: >-
+    Que change la reconnaissance littéraire de la bande dessinée pour ceux qui la lisent, la fabriquent et décident de sa valeur ?
+  singularite: >-
+    Un Nobel attribué à un satiriste rétif aux honneurs est suivi à travers les budgets, les rayonnages, les cours et le lettrage, jusqu’en 2020.
+  conflit_structurant: >-
+    L’ouverture des institutions littéraires élargit l’accès aux œuvres, mais leur consécration marchande et patrimoniale impose de nouveaux filtres à un art qui conteste l’autorité et la respectabilité.
+  motifs:
+  - litterature-autrement
+  - idee-devenue-institution
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Le scénario déplace l’uchronie d’une réussite individuelle vers les effets institutionnels d’un prix littéraire décerné à un dessinateur qui conteste, par son œuvre même, la respectabilité que l’institution tente de lui conférer.

@@ -1,0 +1,55 @@
+schema_version: 2
+numero: "16-41"
+slug: le-jardin-des-hommes
+titre: Le jardin des hommes
+resume: >-
+  En 3100, l’industrie lourde a quitté une Terre redevenue jardin, mais son
+  entretien dépend encore des sociétés spatiales et l’annonce du type II ne
+  peut rien contre la mort d’une femme au milieu du paysage restauré.
+date_divergence: '3100'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: La Compagnie universelle des infrastructures développe l’ascenseur spatial à Kourou
+  element: Épilogue du cycle « Du Panama à l’orbite »
+premisse_complete: >-
+  En 3100, mines, raffineries et grands complexes industriels ont presque tous
+  quitté la Terre. La CUI, née pour construire des passages, reçoit désormais
+  des contrats pour démonter des ports, dépolluer des estuaires, restaurer des
+  sols et maintenir l’approvisionnement pendant des décennies. Les forêts, les
+  marais et les cours d’eau reviennent sans chasser les villes, les villages et
+  les cultures. Deux ombres demeurent. Le droit d’habiter ce jardin doit rester
+  ordinaire, alors que sa douceur dépend d’équipements fournis par des sociétés
+  spatiales qui discutent ce qu’elles doivent encore au berceau. Et la médecine
+  n’a pas aboli la mort. Le jour où l’humanité annonce avoir atteint le type II,
+  un homme coupe le message pour écouter sa femme mourir dans une maison
+  entourée d’arbres : on a su rendre sa jeunesse au paysage, pas garder celle
+  qu’il aime.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: cosmique
+  dominantes:
+  - sociale
+  - politique
+  - infrastructurelle
+  - economique
+  tonalites:
+  - optimiste
+  - ambigue
+  - tragique
+entites:
+  organisations:
+  - compagnie-universelle-des-infrastructures-cui
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Contrebalancer la réussite écologique et énergétique par deux limites qu’elle
+  ne résout pas : la dette politique du jardin terrestre envers l’espace et la
+  mortalité intime au cœur même de l’Arcadie restaurée.

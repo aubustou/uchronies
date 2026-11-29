@@ -1,0 +1,13 @@
+schema_version: 2
+numero: "7-193"
+slug: la-memoire-a-tores-nait-avant-la-fin-de-la-guerre
+titre: La mémoire à tores naît avant la fin de la guerre
+resume: En 1944, des ingénieurs militaires utilisent de petits noyaux magnétiques bistables pour retenir l’état d’un calculateur. Une piste expérimentale transforme plus tôt l’après-guerre informatique.
+date_divergence: '1944'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1944, les difficultés de fiabilité et de capacité des calculateurs électroniques militaires poussent une équipe américaine à utiliser de petits noyaux de matériau magnétique comme éléments bistables adressables, anticipant la mémoire à tores développée au MIT au tournant des années 1950.
+notes_conception: C’est une prémisse spéculative — matériaux, uniformité des tores et adressage sont des verrous. Même une mémoire médiocre peut cependant orienter les recherches ; si elle mûrit avant 1950, les premiers ordinateurs deviennent surtout plus fiables et plus faciles à programmer.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: speculative, echelle: mondiale, dominantes: [scientifique, militaire, economique], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}

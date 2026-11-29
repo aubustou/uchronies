@@ -1,0 +1,40 @@
+schema_version: 2
+numero: "5-62"
+slug: le-larousse-des-cures
+titre: Le Larousse des curés
+resume: >-
+  En 1873, une édition catholique du Grand Dictionnaire universel est autorisée :
+  écoles, bibliothèques paroissiales et familles catholiques cherchent désormais
+  le monde dans le même outil que la République.
+date_divergence: '1873'
+precision_date: annee
+lieux_divergence:
+  - nom: Rome
+    latitude: 41.9028
+    longitude: 12.4964
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1873, lorsque le Grand Dictionnaire universel du XIXe siècle de Pierre Larousse est examiné par Rome, l’éditeur accepte de publier une édition catholique où quelques articles religieux sont corrigés ou accompagnés de notices contradictoires ; cette version échappe ainsi à la condamnation qui frappe historiquement le dictionnaire.
+notes_conception: |-
+  Ce n’est plus seulement un livre que les catholiques peuvent lire : c’est l’outil avec lequel ils cherchent tous les autres sujets. Écoles confessionnelles, bibliothèques paroissiales et familles catholiques utilisent le même réservoir de connaissances que la République.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - religieuse
+    - culturelle
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

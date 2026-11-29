@@ -1,0 +1,67 @@
+schema_version: 2
+numero: "1-146"
+slug: la-paque-de-l-exile
+titre: La Pâque de l’exilé
+resume: >-
+  Vers l’an 30, Ponce Pilate condamne Jésus à l’exil plutôt qu’à la crucifixion.
+  Interdit de Judée, il reprend sa prédication à Capharnaüm tandis que ses
+  proches retournent sans lui à Jérusalem et apprennent à répondre en son
+  absence.
+date_divergence: '0030'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers l’an 30, à Jérusalem, pendant la Pâque, Ponce Pilate juge Jésus de
+  Nazareth, accusé de prétendre à la royauté. Dans les récits évangéliques, le
+  préfet romain le condamne à la crucifixion. Dans cette version, Pilate estime
+  que le danger vient de la foule que Jésus peut réunir à Jérusalem pendant les
+  fêtes. Il le condamne à l’exil et lui interdit de revenir en Judée. Reconduit
+  sous escorte jusqu’à la limite de la Samarie, Jésus regagne la Galilée et
+  reprend sa prédication à Capharnaüm. Sa mère et ses disciples peuvent rentrer
+  avec lui. L’année suivante, ils restent libres de monter à Jérusalem pour la
+  Pâque. Lui seul devra rester en arrière.
+notes_conception: |-
+  La première année, Pierre veut rester auprès de Jésus. C’est Jésus qui lui demande d’accompagner Marie. Elle tient à retourner au Temple, elle a fait ce chemin toute sa vie et elle aimerait bien que son fils cesse de décider à sa place qu’elle y serait en danger. Pierre part avec elle. Quelques jours plus tard, il se retrouve à Jérusalem devant des disciples qui lui demandent ce que Jésus pense d’une querelle survenue depuis son départ. Il avait promis de rapporter la question. Pour la première fois, on lui demande de répondre lui-même.
+
+  Je garderais surtout **le repas du retour**. Marie raconte à Jésus qui elle a revu, chez qui ils ont logé, qui est mort depuis l’an dernier. Puis elle sort de son sac un petit couteau oublié chez leurs hôtes lors de leur précédent séjour. Elle le lui avait entendu réclamer cent fois. Jésus avait passé toute la semaine à se demander ce que signifiait célébrer la Pâque loin de Jérusalem. Sa mère, elle, s’est souvenue du tiroir où il range ses affaires.
+
+  Au bout de quelques années, des familles de Judée viennent passer la fête avec lui en Galilée. Un enfant les entend préparer le voyage et demande depuis quand on monte à Capharnaüm pour la Pâque. Son père lui répond : « Depuis que ton grand-père y serait tout seul. » La coutume peut commencer comme ça.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - sociale
+  - institutionnelle
+  - politique
+  tonalites:
+  - ambigue
+  - optimiste
+entites:
+  personnages:
+  - jesus
+  - ponce-pilate
+  - marie-mere-de-jesus
+  - pierre
+  lieux:
+  - jerusalem
+  - judee
+  - galilee
+  - capharnaum
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - barabbas-est-crucifie-a-la-place-de-jesus
+apport_original: >-
+  Remplacer la Passion par une absence durable : l’exil laisse Jésus vivant mais
+  incapable de rejoindre Jérusalem, donne à Pierre une première autorité
+  pratique et fait naître une coutume pascale d’un devoir familial envers celui
+  qui resterait seul.

@@ -1,0 +1,74 @@
+schema_version: 2
+numero: "3-12"
+slug: rabelais-theorise-le-collectivisme
+titre: Rabelais théorise le collectivisme
+resume: À Lyon, en 1532, Rabelais répond à la faim d’un métayer par un traité sur les « biens nourriciers
+  ». De la grange paroissiale aux coopératives urbaines, sa diffusion contraint la France à partager
+  les moyens de vivre sans résoudre les exclusions du commun.
+date_divergence: '1532'
+precision_date: annee
+lieux_divergence:
+- nom: Hôtel-Dieu de Lyon, France
+  commune: Lyon
+  pays: France
+  latitude: 45.759199
+  longitude: 4.836148
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'À l’automne 1532, Rabelais soigne à l’Hôtel-Dieu de Lyon Pierre Chassagne, métayer
+  beaujolais affamé parce que le seigle de sa paroisse a servi à payer rente, dîme et dettes. Au début
+  de 1533, son traité anonyme *De la bonne grange, du gouvernement des laboureurs et de la liberté
+  des ventres* distingue les biens de personne des « biens nourriciers » : terres, moulins, greniers,
+  bêtes de trait et grands outils dont dépend la vie de plusieurs foyers. Le livre inspire des réserves
+  à comptes publics et responsables révocables ; les guerres de Religion, la monarchie administrative,
+  la Révolution et l’industrialisation transforment peu à peu cette pratique en droit des patrimoines
+  nécessaires et des coopératives. En 1889, une République parlementaire complétée par une Charte
+  des communes protège une part des moyens de subsistance et de travail, mais demeure travaillée par
+  le pouvoir des notables locaux, la nécessité de coordonner l’industrie et la dépossession coloniale
+  menée au nom même du commun.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - sociale
+  - economique
+  - culturelle
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - satirique
+  - tragique
+editorial:
+  question_centrale: Comment un droit collectif sur les moyens de vivre peut-il protéger les dépendants
+    sans transformer le commun en pouvoir de notables, de police ou de conquête ?
+  singularite: Le collectivisme français ne naît ni d’un manifeste du XIXe siècle ni d’une prise du
+    pouvoir, mais d’une satire rabelaisienne sur la grange, prolongée pendant trois siècles par des
+    comptes, des clefs et des droits de révocation.
+  conflit_structurant: Les communautés veulent soustraire le pain et les outils essentiels à la vente
+    forcée ; l’État, les propriétaires et les communes prospères cherchent chacun à contrôler ce patrimoine
+    au nom de l’ordre, de l’efficacité ou de la solidarité.
+  motifs:
+    - idee-devenue-institution
+    - centre-contre-peripherie
+    - la-reussite-comme-catastrophe
+apport_original: Une généalogie matérielle du collectivisme français qui part des subsistances de
+  la Renaissance, passe par les communaux et les coopératives, et oblige Marx à penser à la fois la
+  force concrète et les clôtures du commun.
+entites:
+  personnages:
+  - francois-rabelais
+  - henri-iv
+  - napoleon-bonaparte
+  - karl-marx
+relations:
+  variantes: []
+  scenarios_apparentes: []

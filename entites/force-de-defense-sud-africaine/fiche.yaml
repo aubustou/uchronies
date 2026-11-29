@@ -1,0 +1,10 @@
+schema_version: 1
+slug: force-de-defense-sud-africaine
+nom: 'Force de défense sud-africaine'
+type: institution
+qualite: 'Armée de l''Afrique du Sud de 1957 à 1994'
+alias:
+- 'South African Defence Force'
+- 'SADF'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/South_African_Defence_Force

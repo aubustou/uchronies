@@ -1,0 +1,7 @@
+schema_version: 1
+slug: vinted
+nom: Vinted
+type: entreprise
+qualite: Place de marché de seconde main disposant de porte-monnaie pour les vendeurs
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Vinted

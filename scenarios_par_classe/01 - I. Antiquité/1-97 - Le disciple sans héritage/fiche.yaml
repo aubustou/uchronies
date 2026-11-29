@@ -1,0 +1,39 @@
+schema_version: 2
+numero: "1-97"
+slug: le-disciple-sans-heritage
+titre: Le disciple sans héritage
+resume: >-
+  Vers 30, durant le dernier voyage de Jésus vers Jérusalem, en Judée, l’homme riche qui
+  lui demande comment obtenir la vie éternelle accepte la réponse que les Évangiles
+  synoptiques le montrent refuser. Il vend ses biens, en distribue le produit aux pauvres
+  et rejoint personnellement le groupe itinérant de Jésus.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, durant le dernier voyage de Jésus vers Jérusalem, en Judée, l’homme riche qui lui demande comment obtenir la vie éternelle accepte la réponse que les Évangiles synoptiques le montrent refuser. Il vend ses biens, en distribue le produit aux pauvres et rejoint personnellement le groupe itinérant de Jésus.
+notes_conception: |-
+  Le prêche reste celui de l’épisode connu. La nouveauté est qu’un homme l’applique et que les autres doivent vivre avec lui. Sa famille conteste la vente, certains bénéficiaires veulent le suivre et les disciples qui ont gardé une maison se retrouvent comparés à lui. Après la mort de Jésus, il peut devenir le précédent qu’invoqueront aussi bien les communautés de renonçants que les familles qui veulent protéger leur héritage.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

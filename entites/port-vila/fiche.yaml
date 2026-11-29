@@ -1,0 +1,6 @@
+schema_version: 1
+slug: port-vila
+nom: Port-Vila
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Port-Vila

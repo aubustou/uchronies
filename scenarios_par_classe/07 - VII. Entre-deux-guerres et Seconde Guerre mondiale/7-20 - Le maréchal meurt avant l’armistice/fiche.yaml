@@ -1,0 +1,25 @@
+schema_version: 2
+numero: "7-20"
+slug: le-marechal-meurt-avant-larmistice
+titre: Le maréchal meurt avant l’armistice
+resume: Philippe Pétain est victime d’une attaque cérébrale le 15 juin 1940, au moment où son prestige rend presque inévitable la demande d’armistice.
+date_divergence: '1940-06-15'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Philippe Pétain est victime d’une attaque cérébrale le 15 juin 1940, au moment où son prestige rend presque inévitable la demande d’armistice.
+
+
+  Sans lui, Weygand, Laval, Reynaud, Mandel et les parlementaires se déchirent. Aucun homme ne possède assez d’autorité pour incarner la capitulation. La France se fragmente entre un gouvernement métropolitain favorable à l’armistice, un Parlement réfugié en Afrique du Nord et plusieurs commandements militaires refusant de reconnaître l’un ou l’autre.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []

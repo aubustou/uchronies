@@ -1,0 +1,41 @@
+schema_version: 2
+numero: "1-8"
+slug: le-royaume-wisigoth-resiste-aux-vandales-aux-francs-et-aux-arabes
+titre: Le royaume wisigoth résiste aux Vandales, aux Francs et aux Arabes
+resume: Héritier de l’implantation de 418 et de la victoire de Vouillé, le royaume de Toulouse survit aux tentatives vandales, aux ambitions franques puis à la conquête arabe, avant de transformer durablement l’Europe occidentale.
+date_divergence: '418'
+entites:
+  personnages:
+  - alaric-ier
+  - alaric-ii
+  - honorius
+  - clovis-ier
+  - tariq-ibn-ziyad
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Dans la branche ouverte en 418, l’implantation durable des Wisigoths autour de Toulouse leur donne des ports, des ressources et des alliances gallo-romaines que leur établissement précaire ne leur aurait pas apportés. En 429, ils interceptent les Vandales avant leur passage vers l’Afrique et brisent leur armée. Le royaume sécurise ainsi ses communications avec l’Hispanie et évite qu’une puissance vandale ne contrôle la Méditerranée occidentale.
+
+
+Après la victoire de Vouillé, les rois wisigoths réforment l’armée et l’administration romaine de leurs provinces. Ils repoussent durablement les Francs au nord de la Loire et conservent un vaste État allant de l’Aquitaine à la péninsule Ibérique.
+
+
+Lors de l’expansion arabe du VIIIe siècle, ce royaume gothique unifié dispose de forteresses, d’une flotte et de ressources suffisantes pour contenir l’invasion. L’Europe occidentale se construit alors autour d’une monarchie romano-gothique durable, entre Atlantique et Méditerranée.'
+notes_conception: |-
+  Second jalon du cycle « Fils et filles d’Alaric le Grand ». Reprendre explicitement le royaume installé en 418 et consolidé à Vouillé dans 106 : il ne s’agit pas d’une nouvelle branche divergente.
+
+  Développer les résistances vandale, franque et arabe comme les épreuves successives de cet État, puis prolonger le récit vers les effets politiques, religieux et culturels de sa durée. Conserver les contraintes de chaque époque et ne pas transformer le royaume en puissance invincible.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+editorial:
+  motifs: []
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,40 @@
+schema_version: 2
+numero: "3-54"
+slug: l-argent-de-potosi-ne-traverse-pas-le-pacifique
+titre: L’argent de Potosí ne traverse pas le Pacifique
+resume: À partir de 1572, l'échec durable de l'amalgamation au mercure à Potosí prive le commerce de Manille d'une grande part de l'argent américain qui devait acheter les produits chinois.
+date_divergence: '1572'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À partir des années 1570, l'adaptation du procédé d'amalgamation au mercure aux
+  minerais de Potosí échoue durablement, tandis que l'exploitation du mercure de
+  Huancavelica reste insuffisante pour accroître fortement la production d'argent
+  du Pérou. Le commerce transpacifique entre Manille et Acapulco, ouvert dans les
+  années 1570, dispose ainsi de beaucoup moins de métal américain pour acheter
+  les soieries, porcelaines et autres produits chinois.
+lieux_divergence:
+  - nom: Potosí, Bolivie
+    latitude: -19.5836
+    longitude: -65.7531
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - economique
+    - sociale
+    - infrastructurelle
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

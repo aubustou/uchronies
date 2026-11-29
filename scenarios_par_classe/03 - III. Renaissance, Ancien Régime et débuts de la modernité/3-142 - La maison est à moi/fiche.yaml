@@ -1,0 +1,66 @@
+schema_version: 2
+numero: "3-142"
+slug: la-maison-est-a-moi
+titre: La maison est à moi
+resume: >-
+  Louis XVI transforme un conflit de préséance avec le duc d'Orléans en affaire
+  de fidélité personnelle. En forçant les officiers de sa maison à choisir leur
+  camp, il donne une portée politique à chaque geste d'un prince qu'il voulait
+  seulement humilier.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI succède à Louis XV avec un
+  tempérament inspiré de Mourad III Bey, dernier souverain de la dynastie
+  mouradite de Tunis, qui prend le pouvoir en 1699 au terme d'une querelle
+  familiale. Louis XVI considère les rivalités entre branches des Bourbons
+  comme des offenses à régler personnellement. Dès les premiers mois du règne,
+  il transforme un conflit de préséance avec le duc d'Orléans en disgrâce et
+  exige que les officiers attachés à sa maison choisissent publiquement leur
+  camp.
+notes_conception: |-
+  - La greffe part de Mourad III Bey de Tunis. Louis XVI conserve les usages de cour, les droits des princes du sang et les institutions françaises ; il ne connaît ni Mourad ni la dynastie mouradite.
+  - Sélim s'en prend aux maisons princières parce qu'elles peuvent lui disputer le trône. Ce Mourad français fabrique la querelle pour une humiliation qu'il refuse d'oublier : ne pas confondre les deux mécanismes.
+  - Le duc d'Orléans peut vendre des terres, recevoir des mécontents ou s'absenter de Versailles. Chacun de ces gestes prend désormais une signification politique qu'il n'avait pas nécessairement au départ.
+  - Définir l'incident de préséance, la sanction, les officiers sommés de choisir et les ressources propres de la maison d'Orléans. La querelle ne doit devenir une opposition politique que par ses conséquences observables.
+  - Le récit et son état final doivent s'arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - tragique
+entites:
+  personnages:
+    - louis-xv
+    - louis-xvi
+    - philippe-egalite
+  organisations:
+    - maison-de-bourbon
+  lieux:
+    - chateau-de-versailles
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire naître une opposition dynastique non d'un projet de conquête du trône,
+  mais d'une querelle de préséance que la publicité des choix imposés transforme
+  en test national de fidélité.

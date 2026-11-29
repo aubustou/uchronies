@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "7-121"
+slug: le-pere-castor-sinstalle-a-forgeneuve
+titre: Le Père Castor s’installe à Forgeneuve
+resume: Paul Faucher fixe sur place atelier et école expérimentale.
+date_divergence: '1930'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Au début des années 1930, Paul Faucher installe à Forgeneuve, sur la commune de Meuzac dont sa famille est originaire, l’atelier permanent et l’école expérimentale associés aux futurs Albums du Père Castor.
+notes_conception: Faire de Meuzac un centre national de pédagogie et d’Éducation nouvelle.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

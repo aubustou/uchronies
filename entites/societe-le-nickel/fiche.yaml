@@ -1,0 +1,8 @@
+schema_version: 1
+slug: societe-le-nickel
+nom: Société Le Nickel
+type: entreprise
+alias:
+- SLN
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_Le_Nickel

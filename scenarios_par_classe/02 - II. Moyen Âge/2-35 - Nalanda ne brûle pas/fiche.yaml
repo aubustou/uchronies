@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "2-35"
+slug: nalanda-ne-brule-pas
+titre: Nalanda ne brûle pas
+resume: Le grand établissement monastique survit au XIIe siècle.
+date_divergence: '1193'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À la fin du XIIe siècle, le complexe monastique et universitaire de Nalanda échappe à sa destruction et obtient la protection d’un pouvoir régional qui lui permet de poursuivre son activité.
+notes_conception: >-
+  Construire une continuité institutionnelle universitaire indienne jusqu’à l’époque moderne.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

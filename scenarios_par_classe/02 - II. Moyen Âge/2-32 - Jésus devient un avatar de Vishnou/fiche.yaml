@@ -1,0 +1,80 @@
+schema_version: 2
+numero: "2-32"
+slug: jesus-devient-un-avatar-de-vishnou
+titre: Jésus devient un avatar de Vishnou
+resume: Au Ve siècle, les chrétiens du Malabar traduisent l’Incarnation dans le langage des avatars et font de Jésus une figure indienne.
+date_divergence: '0450'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 450, des maîtres chrétiens du Malabar cessent de traiter le mot « avatar »
+  comme une simple image commode. Pour expliquer comment le Verbe peut prendre
+  chair sans cesser d’être divin, ils soutiennent que Jésus est la descente de
+  Vishnou dans une condition humaine historique. La croix, la résurrection, le
+  dharma et la délivrance sont discutés dans une même grammaire théologique.
+
+  Cette christologie ne produit pas une Église uniforme. Certaines écoles font
+  du Nazaréen un avatar complet ; d’autres une manifestation partielle, un guru
+  divin ou l’accomplissement singulier d’une présence plus vaste. Les Évangiles,
+  lus en syriaque puis en langues du Sud, deviennent les textes d’une grande
+  tradition christo-vaishnavite concurrente des autres traditions de Vishnou.
+
+  Durant les siècles suivants, cette lecture quitte les communautés chrétiennes
+  pour pénétrer des cercles vaishnavites. Jésus reçoit des généalogies sacrées,
+  des incarnations antérieures et des rapports toujours disputés avec Rama et
+  Krishna. Quand les Européens arrivent, ils ne rencontrent donc pas seulement
+  une ancienne Église orientale : ils rencontrent un Jésus indien depuis près
+  d’un millénaire.
+notes_conception: |-
+  ## Place dans le cycle
+
+  Cette fiche dépend du cycle chronologique *Jésus, avatar de Vishnou*. Elle en ouvre la chronologie et doit préparer `les-portugais-decouvrent-jesus-vishnou` (*Les Portugais découvrent Jésus-Vishnou*).
+
+  ## Fonction dans le parcours
+
+  C’est le scénario fondateur. Il ne doit pas raconter quinze siècles de conséquences : il doit montrer comment une analogie de traduction devient progressivement une proposition théologique indigène.
+
+  Le point important est que personne ne se réunit en 450 pour décider que « Jésus est Vishnou ». La divergence doit être diffuse, probablement produite par quelques maîtres, clercs et communautés prises entre christianisme syriaque, commerce avec la Perse et environnement religieux du sud de l’Inde. Une présence chrétienne liée au monde perse est historiquement défendable à cette époque, mais les sources deviennent réellement solides surtout à partir des Ve-VIe siècles ; il faut donc conserver une part de brouillard documentaire.
+
+  ## Mécanisme à montrer
+
+  Au départ, avatar est une comparaison pédagogique : pour expliquer l’Incarnation, un chrétien accepte qu’un interlocuteur lui dise en substance « donc votre Dieu est descendu parmi les hommes ». Puis une génération suivante prend cette équivalence au sérieux.
+
+  Le christianisme indien ne doit surtout pas devenir immédiatement de « l’hindouisme avec Jésus ». Les Évangiles, la Passion, la Résurrection, Thomas, la liturgie syriaque et les liens ecclésiastiques perses subsistent. C’est précisément leur coexistence avec la pensée vaishnavite qui crée le phénomène.
+
+  Faire apparaître rapidement plusieurs interprétations concurrentes : Jésus avatar complet de Vishnou ; manifestation exceptionnelle ; incarnation propre aux peuples occidentaux ; maître divin sans identité stricte avec Vishnou. Le désaccord est une caractéristique du système, pas un problème à résoudre.
+
+  ## Ce qu’il faut éviter
+
+  Ne jamais traiter « l’hindouisme » comme une Église capable d’accepter officiellement Jésus. Certaines écoles s’y intéressent, d’autres s’en moquent, d’autres le refusent. Éviter également que Jésus devienne immédiatement un avatar majeur à l’échelle de l’Inde. Au départ, c’est une bizarrerie du Malabar dont la fécondité vient précisément de sa lente diffusion.
+
+  ## Image finale
+
+  Vers l’an 800 ou 900, un chrétien du Malabar peut encore assister à une liturgie chrétienne reconnaissable tout en possédant une cosmologie que Constantinople ou Rome considéreraient comme monstrueuse. À côté, un vaishnavite qui n’est absolument pas chrétien connaît déjà Jésus comme une manifestation possible de Vishnou. Le Christ est devenu indien avant que l’Europe occidentale sache vraiment que cette transformation a eu lieu.
+
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - culturelle
+  tonalites:
+  - ambigue
+  - epique
+editorial:
+  motifs: []
+entites:
+  personnages:
+  - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

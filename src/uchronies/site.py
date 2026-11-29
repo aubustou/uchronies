@@ -24,6 +24,7 @@ import yaml
 from PIL import Image
 
 SOURCE_DIR = Path.cwd() / "scenarios_par_classe"
+REDIRECTIONS_SCENARIOS = "redirections-scenarios.yaml"
 SCENARIO_FILENAMES = ("scenario.md", "scenario-complet.md", "developpement.md")
 SOURCES_FILENAME = "sources.md"
 VIGNETTES_DIRNAME = "vignettes"
@@ -143,6 +144,10 @@ QUALITE_PORTRAIT_WEBP = 82
 # À incrémenter si l'encodeur change sans que ses paramètres n'entrent dans la clé.
 VERSION_CACHE_IMAGES = "1"
 LONGUEUR_PROSE_REPLIEE = 80
+# Un numéro « classe-rang » reste une chaîne : les guillemets le disent au lecteur.
+MOTIF_NUMERO_CLASSE = re.compile(r"\d+-\d+")
+# Forme d'un numéro de fiche : « classe-rang », sans zéro de tête.
+MOTIF_NUMERO_FICHE = re.compile(r"(0|[1-9][0-9]*)-(0|[1-9][0-9]*)")
 
 
 @dataclass
@@ -399,6 +404,12 @@ class Uchronie:
         return bool(self.scenarios)
 
     @property
+    def cle_numero(self) -> tuple[int, int]:
+        """Classe et rang du numéro, pour trier sans dépendre du texte du dossier."""
+        classe, _, rang = self.identifiant.partition("-")
+        return (int(classe) if classe.isdigit() else 0, int(rang) if rang.isdigit() else 0)
+
+    @property
     def periode_filtre(self) -> str:
         return periode_filtre(self.classe_id, self.annee_divergence)
 
@@ -491,6 +502,8 @@ class EcrivainFiche(yaml.SafeDumper):
 
 def _represente_texte(dumper: EcrivainFiche, texte: str) -> yaml.ScalarNode:
     style = ">" if len(texte) > LONGUEUR_PROSE_REPLIEE or "\n" in texte else None
+    if style is None and MOTIF_NUMERO_CLASSE.fullmatch(texte):
+        style = '"'
     return dumper.represent_scalar("tag:yaml.org,2002:str", texte, style=style)
 
 
@@ -1247,7 +1260,7 @@ def charge_uchronie(
     scenarios = trouve_scenarios(fiche_path.parent)
     return Uchronie(
         identifiant=identifiant,
-        slug=f"{classe_id_texte}-{identifiant}",
+        slug=identifiant,
         slug_editorial=valeur_texte(metadata, "slug", fiche_path),
         titre=valeur_texte(metadata, "titre", fiche_path),
         classe=classe,
@@ -1303,6 +1316,24 @@ def charge_uchronie(
     )
 
 
+def charge_redirections_scenarios(source: Path = SOURCE_DIR) -> dict[str, str]:
+    """Anciennes adresses de scénarios, à rediriger vers leur numéro actuel."""
+    chemin = source.parent / REDIRECTIONS_SCENARIOS
+    if not chemin.is_file():
+        return {}
+    contenu = yaml.safe_load(chemin.read_text(encoding="utf-8")) or {}
+    if not isinstance(contenu, dict):
+        raise ValueError(f"{chemin}: la table doit associer une ancienne adresse à un numéro.")
+    redirections: dict[str, str] = {}
+    for ancienne, numero in contenu.items():
+        if not isinstance(ancienne, str) or not isinstance(numero, str):
+            raise ValueError(f"{chemin}: entrée invalide {ancienne!r} → {numero!r}.")
+        if MOTIF_NUMERO_CLASSE.fullmatch(ancienne) is None:
+            raise ValueError(f"{chemin}: l'ancienne adresse {ancienne!r} doit avoir la forme <classe>-<numéro>.")
+        redirections[ancienne] = numero
+    return redirections
+
+
 def charge_uchronies(source: Path = SOURCE_DIR) -> list[Uchronie]:
     """Charge les uchronies depuis un corpus dont la racine est configurable."""
     source = source.resolve()
@@ -1318,6 +1349,8 @@ def charge_uchronies(source: Path = SOURCE_DIR) -> list[Uchronie]:
         charge_uchronie(fiche_path, jaquettes_defaut_dir, personnages, organisations)
         for fiche_path in sorted(source.glob("*/*/fiche.yaml"))
     ]
+    # Le nom de dossier ne dit plus l'ordre : « 1-10 » y précède « 1-2 ».
+    uchronies.sort(key=lambda item: (item.classe_id, item.cle_numero))
     for uchronie in uchronies:
         # Une entrée absente est un dossier non encore suivi par Git : la date déclarée
         # reste alors utile lors de la préparation locale d'une publication.
@@ -1341,6 +1374,43 @@ def dossier_uchronie_depuis_chemin_git(chemin: str, racine_git: Path, source: Pa
     if len(relatif.parts) < 3:
         return None
     return source / relatif.parts[0] / relatif.parts[1]
+
+
+def _chemin_actuel(chemin: str, fichiers: dict[str, str], dossiers: dict[str, str]) -> str:
+    """Suit les renommages de fichiers et de dossiers jusqu'au chemin d'aujourd'hui."""
+    if chemin in fichiers:
+        return fichiers[chemin]
+    parent, _, nom = chemin.rpartition("/")
+    if parent in dossiers:
+        return f"{dossiers[parent]}/{nom}"
+    return chemin
+
+
+def _entrees_historique(flux: bytes) -> list[tuple[str, list[tuple[str, ...]]]]:
+    """Découpe une sortie `git log -z --format=%x00%H%x00%cI --name-status`.
+
+    Chaque commit donne sa date et ses entrées : `(statut, chemin)` pour une
+    modification, `(statut, ancien, nouveau)` pour un renommage ou une copie.
+    """
+    jetons = flux.decode("utf-8").split("\0")
+    commits: list[tuple[str, list[tuple[str, ...]]]] = []
+    index = 0
+    while index < len(jetons):
+        if jetons[index]:
+            index += 1
+            continue
+        if index + 2 >= len(jetons):
+            break
+        date = jetons[index + 2]
+        index += 3
+        entrees: list[tuple[str, ...]] = []
+        while index < len(jetons) and jetons[index]:
+            statut = jetons[index].lstrip("\n")
+            nombre = 2 if statut[0] in "RC" else 1
+            entrees.append((statut, *(jetons[index + rang] for rang in range(1, nombre + 1))))
+            index += 1 + nombre
+        commits.append((date, entrees))
+    return commits
 
 
 def dates_publication_git(source: Path) -> dict[Path, str]:
@@ -1379,7 +1449,9 @@ def dates_publication_git(source: Path) -> dict[Path, str]:
                 "log",
                 "-z",
                 "--format=%x00%H%x00%cI",
-                "--name-only",
+                "--name-status",
+                "-M",
+                "-l5000",
                 "--",
                 chemin_source,
             ],
@@ -1398,23 +1470,35 @@ def dates_publication_git(source: Path) -> dict[Path, str]:
         if Path(entree).name == "scenario.md"
         if (dossier := dossier_uchronie_depuis_chemin_git(entree, racine_git, source)) is not None
     }
-    elements = historique.stdout.decode("utf-8").split("\0")
-    index = 0
-    while index + 2 < len(elements):
-        if elements[index]:
-            index += 1
-            continue
-        date = elements[index + 2]
-        index += 3
-        while index < len(elements) and elements[index]:
-            chemin = elements[index].lstrip("\n")
-            if Path(chemin).name != "scenario.md":
-                index += 1
+    fichiers: dict[str, str] = {}
+    dossiers: dict[str, str] = {}
+    for date, entrees in _entrees_historique(historique.stdout):
+        for entree in entrees:
+            statut, *chemins = entree
+            if statut[0] != "R":
                 continue
-            dossier = dossier_uchronie_depuis_chemin_git(chemin, racine_git, source)
+            ancien, nouveau = chemins
+            fichiers[ancien] = _chemin_actuel(nouveau, fichiers, dossiers)
+            ancien_dossier, _, _ = ancien.rpartition("/")
+            nouveau_dossier, _, _ = nouveau.rpartition("/")
+            if ancien_dossier and nouveau_dossier and ancien_dossier != nouveau_dossier:
+                dossiers[ancien_dossier] = dossiers.get(nouveau_dossier, nouveau_dossier)
+        supprimes = {_chemin_actuel(entree[1], fichiers, dossiers) for entree in entrees if entree[0] == "D"}
+        for entree in entrees:
+            statut, *chemins = entree
+            chemin = chemins[0]
+            if statut == "R100":
+                # Un renommage pur ne révise pas le texte : la date reste celle du contenu.
+                continue
+            if statut == "A" and chemin in supprimes:
+                # Un dossier renommé sans appariement apparaît comme A + D.
+                continue
+            cible = _chemin_actuel(chemin, fichiers, dossiers)
+            if Path(cible).name != "scenario.md":
+                continue
+            dossier = dossier_uchronie_depuis_chemin_git(cible, racine_git, source)
             if dossier in dates and not dates[dossier]:
                 dates[dossier] = date
-            index += 1
     return dates
 
 
@@ -1443,11 +1527,11 @@ def dates_ajout_git(source: Path) -> dict[Path, str]:
                 "-C",
                 str(racine_git),
                 "log",
-                "--reverse",
                 "-z",
                 "--format=%x00%H%x00%cI",
-                "--name-only",
-                "--diff-filter=A",
+                "--name-status",
+                "-M",
+                "-l5000",
                 "--",
                 chemin_source,
             ],
@@ -1460,20 +1544,34 @@ def dates_ajout_git(source: Path) -> dict[Path, str]:
         return {}
 
     dates: dict[Path, str] = {}
-    elements = historique.stdout.decode("utf-8").split("\0")
-    index = 0
-    while index + 2 < len(elements):
-        if elements[index]:
-            index += 1
-            continue
-        date = elements[index + 2]
-        index += 3
-        while index < len(elements) and elements[index]:
-            chemin = elements[index].lstrip("\n")
-            dossier = dossier_uchronie_depuis_chemin_git(chemin, racine_git, source)
-            if dossier is not None and chemin.endswith("/fiche.yaml"):
-                dates.setdefault(dossier, date)
-            index += 1
+    fichiers: dict[str, str] = {}
+    dossiers: dict[str, str] = {}
+    # La lecture va du plus récent au plus ancien : le dernier « A » rencontré
+    # pour une fiche est celui de sa création.
+    for date, entrees in _entrees_historique(historique.stdout):
+        for entree in entrees:
+            statut, *chemins = entree
+            if statut[0] != "R":
+                continue
+            ancien, nouveau = chemins
+            fichiers[ancien] = _chemin_actuel(nouveau, fichiers, dossiers)
+            ancien_dossier, _, _ = ancien.rpartition("/")
+            nouveau_dossier, _, _ = nouveau.rpartition("/")
+            if ancien_dossier and nouveau_dossier and ancien_dossier != nouveau_dossier:
+                dossiers[ancien_dossier] = dossiers.get(nouveau_dossier, nouveau_dossier)
+        supprimes = {_chemin_actuel(entree[1], fichiers, dossiers) for entree in entrees if entree[0] == "D"}
+        for entree in entrees:
+            if entree[0] != "A":
+                continue
+            chemin = entree[1]
+            if chemin in supprimes:
+                continue
+            cible = _chemin_actuel(chemin, fichiers, dossiers)
+            if not cible.endswith("/fiche.yaml"):
+                continue
+            dossier = dossier_uchronie_depuis_chemin_git(cible, racine_git, source)
+            if dossier is not None:
+                dates[dossier] = date
     return dates
 
 
@@ -2346,7 +2444,7 @@ def section_dernieres_publications(rendu: Rendu, uchronies: list[Uchronie]) -> s
     developpes = [uchronie for uchronie in uchronies if uchronie.developpe and uchronie.statut != "a_revoir"]
     if not developpes:
         return ""
-    recents = sorted(developpes, key=lambda item: (item.date_publication, int(item.identifiant)), reverse=True)[:4]
+    recents = sorted(developpes, key=lambda item: (item.date_publication, item.cle_numero), reverse=True)[:4]
     return f"""<section class="section" id="publications">
 <div class="section-tete"><h2>Dernières publications</h2><a class="lien-section" href="#catalogue">Tout le catalogue →</a></div>
 <div class="grille-affiches">{"".join(rendu.affiche(uchronie) for uchronie in recents)}</div></section>"""
@@ -3068,7 +3166,7 @@ def page_motif(motif: Motif, membres: list[Uchronie], rendu: Rendu) -> str:
 def apparitions_par_personnage(uchronies: list[Uchronie]) -> dict[str, list[Uchronie]]:
     """Regroupe les scénarios de chaque personnage, du plus ancien au plus récent."""
     apparitions: dict[str, list[Uchronie]] = {}
-    for uchronie in sorted(uchronies, key=lambda item: (item.annee_divergence, item.identifiant)):
+    for uchronie in sorted(uchronies, key=lambda item: (item.annee_divergence, item.cle_numero)):
         for personnage in uchronie.personnages:
             apparitions.setdefault(personnage.slug, []).append(uchronie)
     return apparitions
@@ -3139,7 +3237,7 @@ def portee_par_personnage(
         for incarnation in incarnations.get(slug, []):
             couvertes += apparitions.get(incarnation.slug, [])
         uniques = {uchronie.slug: uchronie for uchronie in couvertes}
-        portee[slug] = sorted(uniques.values(), key=lambda item: (item.annee_divergence, item.identifiant))
+        portee[slug] = sorted(uniques.values(), key=lambda item: (item.annee_divergence, item.cle_numero))
     return portee
 
 
@@ -3299,7 +3397,7 @@ def page_index_personnages(
 def apparitions_par_entite(uchronies: list[Uchronie]) -> dict[str, list[Uchronie]]:
     """Regroupe les scénarios de chaque entité, du plus ancien au plus récent."""
     apparitions: dict[str, list[Uchronie]] = {}
-    for uchronie in sorted(uchronies, key=lambda item: (item.annee_divergence, item.identifiant)):
+    for uchronie in sorted(uchronies, key=lambda item: (item.annee_divergence, item.cle_numero)):
         for entite in [*uchronie.organisations, *uchronie.lieux_cites]:
             apparitions.setdefault(entite.slug, []).append(uchronie)
     return apparitions
@@ -3434,7 +3532,7 @@ def page_atelier(rendu: Rendu, uchronies: list[Uchronie], classes: list[str]) ->
     # y compris lorsque ces dernières sont déjà passées en bibliothèque ou en canon.
     chantiers = sorted(
         {uchronie.slug: uchronie for uchronie in atelier + a_reprendre}.values(),
-        key=lambda item: (item.classe_id, item.identifiant),
+        key=lambda item: (item.classe_id, item.cle_numero),
     )
     classes_presentes = [classe for classe in classes if any(item.classe == classe for item in chantiers)]
     groupes = [
@@ -3479,7 +3577,7 @@ def scenarios_par_motif(uchronies: list[Uchronie], motifs: dict[str, Motif]) -> 
         for motif in uchronie.motifs:
             groupes.setdefault(motif, []).append(uchronie)
     for membres in groupes.values():
-        membres.sort(key=lambda item: (item.annee_divergence, item.identifiant))
+        membres.sort(key=lambda item: (item.annee_divergence, item.cle_numero))
     return dict(sorted(groupes.items(), key=lambda entree: (-len(entree[1]), libelle_motif(entree[0], motifs))))
 
 
@@ -3507,6 +3605,7 @@ def genere(
     classes = charge_classes(source)
     vocabulaire_motifs = charge_motifs(source)
     parcours = charge_parcours(source)
+    redirections_scenarios = charge_redirections_scenarios(source)
     personnages = charge_personnages(source)
     entites = charge_entites(source)
     verifie_motifs(uchronies, vocabulaire_motifs)
@@ -3545,7 +3644,7 @@ def genere(
         )
 
     pages = sortie / "scenarios"
-    nettoie_pages(pages, {uchronie.slug for uchronie in uchronies})
+    nettoie_pages(pages, {uchronie.slug for uchronie in uchronies} | set(redirections_scenarios))
     pages_collections = sortie / "collections"
     redirections_collections = {
         redirection: ensemble.identifiant for ensemble in parcours.values() for redirection in ensemble.redirections
@@ -3586,6 +3685,29 @@ def genere(
                 "../",
                 version_assets,
                 "catalogue",
+            ),
+            encoding="utf-8",
+        )
+
+    par_numero = {uchronie.identifiant: uchronie for uchronie in uchronies}
+    for ancienne, numero in redirections_scenarios.items():
+        cible_uchronie = par_numero.get(numero)
+        if cible_uchronie is None:
+            raise ValueError(f"{REDIRECTIONS_SCENARIOS}: {ancienne} renvoie vers le numéro inconnu {numero!r}.")
+        cible = f"{cible_uchronie.slug}.html"
+        (pages / f"{ancienne}.html").write_text(
+            page_html(
+                cible_uchronie.titre,
+                f'<article class="fiche"><p>Ce scénario a changé d’adresse : '
+                f'<a href="{cible}">{html.escape(cible_uchronie.titre)}</a>.</p></article>',
+                f"Redirection vers « {cible_uchronie.titre} ».",
+                f"scenarios/{ancienne}.html",
+                None,
+                "../",
+                version_assets,
+                "catalogue",
+                cible,
+                '<meta name="robots" content="noindex">',
             ),
             encoding="utf-8",
         )

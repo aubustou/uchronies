@@ -1,0 +1,12 @@
+schema_version: 1
+slug: winnie-madikizela-mandela
+nom: 'Winnie Madikizela-Mandela'
+fictif: false
+nom_de_tri: 'Madikizela-Mandela, Winnie'
+qualite: 'Militante antiapartheid sud-africaine'
+naissance: '1936'
+mort: '2018'
+alias:
+- 'Winnie Mandela'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Winnie_Madikizela-Mandela

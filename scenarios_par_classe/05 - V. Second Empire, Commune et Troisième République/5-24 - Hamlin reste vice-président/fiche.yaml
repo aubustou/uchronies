@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "5-24"
+slug: hamlin-reste-vice-president
+titre: Hamlin reste vice-président
+resume: Lincoln ne remplace pas Hannibal Hamlin par Andrew Johnson en 1864.
+date_divergence: '1864'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1864, Abraham Lincoln conserve le républicain antiesclavagiste Hannibal Hamlin comme colistier au lieu de choisir Andrew Johnson ; après l’assassinat de Lincoln en 1865, Hamlin devient président des États-Unis.
+notes_conception: >-
+  Faire partir toute la divergence de la Reconstruction du changement de successeur.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

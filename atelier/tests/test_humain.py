@@ -227,7 +227,7 @@ def test_la_commande_verifie_et_confronte(tmp_path, capsys):
 def test_les_gabarits_de_la_seance_sont_vides_et_pointent_sur_les_trois_documents(domaine):
     """Les trois scénarios fixés le 17 novembre 2026 : documents présents, brouillons à l'écart."""
     gabarits = sorted(SEANCE.glob("*.saisie.json"))
-    assert [humain.numero_scenario(humain.charge_saisie(g)) for g in gabarits] == ["1412", "210", "705"]
+    assert [humain.numero_scenario(humain.charge_saisie(g)) for g in gabarits] == ["14-11", "2-10", "7-5"]
     for gabarit in gabarits:
         saisie = humain.charge_saisie(gabarit)
         assert saisie["evenements"] == [] and saisie["entites"] == [] and saisie["exhaustive"] is True

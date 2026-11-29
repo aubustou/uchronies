@@ -1,0 +1,84 @@
+schema_version: 2
+numero: "11-2"
+slug: le-pen-president
+titre: Le Pen président !
+resume: Le 29 avril 2002, des pièces judiciaires fictives compromettent Chirac et ouvrent la voie à la
+  victoire de Le Pen le 5 mai. Privé de majorité, celui-ci subit presque cinq ans de cohabitation avant
+  l’élection de Bayrou.
+date_divergence: '2002-04-29'
+entites:
+  personnages:
+  - jean-marie-le-pen
+  - jacques-chirac
+  - bruno-gollnisch
+  - jean-marc-ayrault
+  - yves-guena
+  - francois-bayrou
+  - dominique-strauss-kahn
+  - nicolas-sarkozy
+  - marine-le-pen
+  - francois-hollande
+  - bernard-thibault
+  - marc-blondel
+  - gerard-vautrin
+  personnages_libres:
+  - Monique Rousselot
+  - Mourad Aït-Ouali
+  - Françoise Kervella
+  - Lucien Chabert
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le 29 avril 2002, des documents fictifs issus d’un dossier judiciaire parisien parviennent
+  aux rédactions et ruinent la défense de Jacques Chirac. L’abstention, les bulletins blancs et un transfert
+  massif de voix vers Jean-Marie Le Pen renversent le second tour du 5 mai. Le gouvernement Bruno Gollnisch
+  est censuré dès le 23 mai ; une majorité de gauche issue des législatives impose Jean-Marc Ayrault à
+  Matignon en juin.
+
+
+  La cohabitation dure jusqu’en 2007. Les contre-pouvoirs contiennent les projets de préférence nationale
+  et les menaces de recours à l’exception, sans empêcher les discriminations quotidiennes, l’usure administrative
+  ni l’affaiblissement diplomatique. Les compromis sociaux et budgétaires divisent aussi les adversaires
+  du président. Le Pen quitte finalement l’Élysée après sa défaite électorale ; François Bayrou y entre
+  le 17 mai 2007, dans une République préservée mais durablement abîmée.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: La France des années 2000
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+notes_conception: 'Datation : le titre du chapitre I et le récit nomment le 5 mai 2002 comme basculement
+  électoral. La fiche retient le 29 avril, première rupture causale explicitement datée dans ce même chapitre
+  : la transmission des pièces fictives aux rédactions. Cette affaire est inventée et ne constitue pas
+  une accusation historique supplémentaire contre Chirac. Paris représente le dossier et les rédactions
+  ; aucune adresse précise n’est donnée. Le transfert électoral nécessaire est une hypothèse particulièrement
+  forte, expressément assumée par le texte.'
+lieux_divergence:
+- nom: Paris, France — diffusion des pièces judiciaires fictives
+  latitude: 48.8566
+  longitude: 2.3522
+editorial:
+  question_centrale: Que peuvent préserver les contre-pouvoirs lorsqu’un président élu combat les règles
+    qui limitent son pouvoir ?
+  singularite: Une présidence frontiste contenue par une cohabitation presque intégrale, racontée aussi
+    depuis les guichets, les ateliers et les logements où la continuité du droit a un coût.
+  conflit_structurant: La légitimité présidentielle affronte la majorité parlementaire et la légalité
+    administrative ; la coalition qui protège les institutions doit aussi répondre aux conflits sociaux
+    qu’elle voudrait parfois différer.
+  motifs:
+    - victoire-empoisonnee
+    - imitation-de-l-adversaire

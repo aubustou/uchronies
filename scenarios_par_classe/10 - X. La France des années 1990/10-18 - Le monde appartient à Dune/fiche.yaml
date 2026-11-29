@@ -1,0 +1,61 @@
+schema_version: 2
+numero: "10-18"
+slug: le-monde-appartient-a-dune
+titre: Le monde appartient à Dune
+resume: Le 15 octobre 1990, au MIPCOM de Cannes, Michel Seydoux autorise une diffusion mondiale coordonnée de la trilogie de Jodorowsky. Ce rendez-vous fixe Dune comme le vocabulaire populaire qui soupçonne le sauveur et les victoires libératrices, jusqu'à la contre-mythologie tolkienienne des années 2000.
+date_divergence: '1990-10-15'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le 15 octobre 1990, au MIPCOM de Cannes, Michel Seydoux accepte une licence commune de diffusion télévisuelle et vidéo pour les trois Dune de Jodorowsky. Les soirées coordonnées de la fin octobre transforment une culture de cassettes, de jouets et de citations dispersées en événement mondial, exactement quand la guerre du Golfe et la chute de l''URSS invitent les puissances occidentales à se raconter une victoire définitive.
+
+  La trilogie ne change pas les décisions militaires à elle seule, mais elle rend populaire une question politique : qu''est-ce que le vainqueur prépare après sa libération ? La France réemploie ce soupçon dans ses débats sur le Golfe, les Balkans, l''Irak, la Libye et le Sahel, jusqu''à en faire parfois un alibi de l''inaction ou une théorie confuse des élites.
+
+  À partir de 2001, les films de Peter Jackson offrent une contre-mythologie : Tolkien permet de croire à un mal qu''il faut combattre et à une victoire qui peut être juste. La querelle entre duniens et tolkiéniens devient la grammaire de plusieurs générations, avant que les guerres réelles, les usages orientalistes et les plateformes ne l''obligent à se corriger.'
+lieux_divergence:
+- nom: Palais des Festivals et des Congrès, Cannes, France
+  commune: Cannes
+  pays: France
+  latitude: 43.5509
+  longitude: 7.0179
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: La France des années 1990
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - culturelle
+  - politique
+  - sociale
+  tonalites:
+  - ambigue
+  - satirique
+  - tragique
+editorial:
+  question_centrale: Une culture populaire qui soupçonne le messie peut-elle empêcher les croisades libératrices de se raconter comme des victoires pures, sans faire de l'inaction une vertu ?
+  singularite: Après la production et le merchandising de la trilogie, une décision de diffusion prise à Cannes fait d'une œuvre franco-mexicano-italienne un langage commun pour discuter de la guerre, du salut et de l'après-victoire.
+  conflit_structurant: Les duniens veulent déjouer la prophétie qui fabrique le vainqueur ; les tolkiéniens refusent que ce soupçon transforme chaque combat nécessaire en renoncement ou chaque institution en conspiration.
+  motifs:
+    - homme-providentiel
+    - victoire-empoisonnee
+entites:
+  personnages:
+  - michel-seydoux
+  - alejandro-jodorowsky
+  - francois-mitterrand
+  - george-h-w-bush
+  - peter-jackson
+  - jacques-chirac
+  - dominique-de-villepin
+  personnages_libres:
+  - Leïla Sebbar
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Le scénario prolonge les récits de production de Dune en faisant d'une licence audiovisuelle et de sa réception en 1990 le moteur matériel d'une géographie morale durable, puis en confrontant cette méfiance du sauveur à la promesse tolkienienne d'une victoire juste.

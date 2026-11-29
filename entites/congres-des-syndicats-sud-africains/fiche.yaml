@@ -1,0 +1,10 @@
+schema_version: 1
+slug: congres-des-syndicats-sud-africains
+nom: 'Congrès des syndicats sud-africains'
+type: organisation
+qualite: 'Confédération syndicale sud-africaine fondée en 1985'
+alias:
+- 'COSATU'
+- 'Congress of South African Trade Unions'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Congress_of_South_African_Trade_Unions

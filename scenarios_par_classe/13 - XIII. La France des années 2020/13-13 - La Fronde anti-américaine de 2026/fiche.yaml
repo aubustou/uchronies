@@ -1,0 +1,114 @@
+schema_version: 2
+numero: "13-13"
+slug: la-fronde-anti-americaine-de-2026
+titre: La Fronde anti-américaine de 2026
+resume: >-
+  Le 4 septembre 2026, des sanctions secondaires américaines frappent des filiales de CMA CGM
+  accusées de commerce avec l'Iran. Paris nomme l'affaire mise sous tutelle stratégique, sort du
+  commandement intégré de l'OTAN et bâtit une coalition européenne ; la trêve de Mascate, en
+  mars 2027, laisse une France plus autonome, plus pauvre et recomposée par la présidentielle
+  de la souveraineté.
+date_divergence: '2026-09-04'
+precision_date: jour
+lieux_divergence:
+  - nom: Tour CMA CGM, Marseille, France
+    commune: Marseille
+    pays: France
+    latitude: 43.3106
+    longitude: 5.3650
+entites:
+  personnages:
+    - donald-trump
+    - emmanuel-macron
+    - rodolphe-saade
+    - sebastien-lecornu
+    - fabien-mandon
+  personnages_libres:
+    - Bérénice Delbos
+    - Thierry Warmeril
+    - Hélène Colombani
+    - Damien Penvern
+    - Émilie Quaghebeur
+    - Joanny Arrighi
+  organisations:
+    - cma-cgm
+    - otan
+    - office-of-foreign-assets-control
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le point de départ est très proche de la situation réelle de l'été 2026 : l'administration
+  Trump poursuit sa politique tarifaire contre l'Union européenne, les relations diplomatiques
+  franco-américaines se dégradent et Washington retient l'agrément du nouvel ambassadeur
+  français. Les membres de l'OTAN ont accepté de porter leur effort de défense à 5 % du PIB
+  d'ici 2035, et les ambitions américaines sur le Groenland ont nourri en Europe des réflexions
+  explicites sur les moyens de résister à une éventuelle coercition américaine.
+
+  Dans l'uchronie, Trump va un cran plus loin. Le 4 septembre 2026, Washington impose des
+  sanctions secondaires à une grande entreprise française qui continue de commercer avec un
+  État placé sous embargo américain. Simultanément, les États-Unis menacent de suspendre
+  certains renseignements militaires, composants aéronautiques et services numériques si Paris
+  refuse de s'aligner sur leur politique étrangère.
+
+  Le gouvernement français considère que ce n'est plus un conflit commercial, mais une tentative
+  de **mise sous tutelle stratégique**.
+
+  Une union nationale anti-américaine apparaît, mais chacun y entre pour des raisons
+  différentes : les gaullistes veulent restaurer l'indépendance nationale ; la gauche radicale
+  dénonce l'impérialisme économique ; le Rassemblement national réclame la sortie du
+  commandement intégré de l'OTAN ; les écologistes attaquent les hydrocarbures et les
+  plateformes numériques américaines ; les industriels veulent protéger Airbus, Dassault,
+  Ariane, EDF, Thales et les banques françaises ; l'armée redoute que ses systèmes dépendent de
+  logiciels, satellites ou composants américains ; les agriculteurs voient dans les droits de
+  douane américains la fin du libre-échange occidental.
+
+  La fracture principale de la vie politique française cesse momentanément d'être
+  gauche-droite. Elle oppose les **continentalistes**, favorables à l'autonomie européenne, aux
+  **atlantistes**, qui considèrent qu'une rupture avec Washington livrerait l'Europe à Moscou
+  et Pékin.
+
+  Le scénario retenu déroule cette prémisse jusqu'à son épuisement : sanctions le 4 septembre,
+  discours de Vincennes et sortie du commandement intégré, pacte continental européen,
+  consultation nucléaire, trêve de Mascate en mars 2027, puis présidentielle d'avril-mai 2027
+  gagnée par le souverainisme européen. La Fronde n'aboutit ni à une victoire gaullienne, ni à
+  un désastre économique, ni à un régime autoritaire : elle aboutit à une trêve asymétrique,
+  coûteuse et institutionnalisée, et à une France durablement recomposée.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_revision: '2026-09-22'
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - politique
+    - economique
+    - militaire
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - pessimiste
+editorial:
+  question_centrale: >-
+    Une puissance moyenne peut-elle refuser la tutelle d'un allié protecteur sans ruiner les
+    coalitions et l'économie qui la font exister ?
+  singularite: >-
+    La rupture franco-américaine est racontée comme une Fronde : une coalition improbable qui
+    arrache des concessions réelles, perd la guerre qu'elle provoque et laisse un État plus
+    concentré qu'avant — ni victoire gaullienne, ni effondrement, ni autoritarisme.
+  conflit_structurant: >-
+    Chaque camp de la coalition frondeuse veut une souveraineté différente, et le prix du non
+    adressé à Washington — croissance, terroirs, unité européenne — frappe d'abord ceux qui le
+    réclament le plus fort.
+  motifs:
+    - victoire-empoisonnee
+    - la-reussite-comme-catastrophe
+    - confederation-instable
+relations:
+  variantes: []
+  scenarios_apparentes: []

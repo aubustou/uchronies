@@ -1,0 +1,9 @@
+schema_version: 1
+slug: unite-de-vlakplaas
+nom: 'Unité de Vlakplaas'
+type: groupe
+qualite: 'Unité de contre-insurrection de la police sud-africaine'
+alias:
+- 'Vlakplaas'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Vlakplaas

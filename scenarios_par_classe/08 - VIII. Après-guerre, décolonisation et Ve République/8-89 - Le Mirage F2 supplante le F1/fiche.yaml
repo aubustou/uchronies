@@ -1,0 +1,74 @@
+schema_version: 2
+numero: "8-89"
+slug: le-mirage-f2-supplante-le-f1
+titre: Le Mirage F2 supplante le F1
+resume: >-
+  En 1967, la France choisit d’industrialiser le Mirage F2, grand biplace de
+  pénétration à aile en flèche. Ce choix réoriente la gamme Dassault et rend
+  décisif le compromis entre autonomie nationale et moteur américain.
+date_divergence: '1967'
+precision_date: annee
+lieux_divergence:
+  - nom: Paris, France
+    latitude: 48.86
+    longitude: 2.35
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1967, l’armée de l’air française choisit de poursuivre jusqu’à
+  l’industrialisation le Dassault Mirage F2, prototype biplace à aile haute en
+  flèche conçu pour la pénétration à basse altitude et ayant volé en juin 1966.
+  Elle maintient cette mission prioritaire et accepte de financer les équipements
+  et la motorisation nécessaires à une version de série. Dans l’histoire réelle,
+  le programme F2/F3 fut arrêté après plusieurs changements de besoins et une
+  préférence pour la géométrie variable, tandis que le Mirage F1, plus léger
+  et initialement financé par Dassault, trouvait sa voie vers la production.
+  Le F2 reçoit cette fois la place centrale dans les commandes nationales.
+notes_conception: |-
+  Ne pas réduire l’histoire réelle à un simple concours F2 contre F1. La
+  divergence fixe la priorité de mission et les crédits qui rendent la série
+  possible. Le titre exprime l’effet industriel de cette décision.
+
+  Étudier la pénétration à basse altitude, les systèmes de navigation, la
+  charge militaire et la place d’un biplace dans les unités. Distinguer le F2
+  volant du F3 resté à l’état de projet ; ce dernier n’est pas le prototype
+  industrialisé par la prémisse.
+
+  La motorisation d’origine américaine pose un problème politique aussi bien
+  que technique. Décrire licences, approvisionnements et éventuelle adaptation
+  nationale avec leurs délais, sans faire apparaître un moteur de remplacement
+  interchangeable sur décision ministérielle.
+
+  Suivre les coûts, le maintien d’une défense aérienne suffisante, les
+  débouchés étrangers et l’évolution de la gamme Dassault. Le succès du F2
+  peut réduire les moyens du F1 et des ailes variables sans les effacer
+  automatiquement de tous les projets.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - militaire
+    - economique
+    - scientifique
+    - politique
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Jusqu’où la France accepte-t-elle une dépendance technologique pour
+    donner à sa doctrine de pénétration l’avion qu’elle réclame ?
+  singularite: >-
+    Un grand biplace à aile en flèche reçoit les commandes qui doivent
+    transformer un prototype motorisé aux États-Unis en programme national.
+  motifs:
+    - prototypes-reveles
+relations:
+  variantes: []
+  scenarios_apparentes: []

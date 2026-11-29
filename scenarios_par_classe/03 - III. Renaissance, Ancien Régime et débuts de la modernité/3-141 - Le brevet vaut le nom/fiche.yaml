@@ -1,0 +1,68 @@
+schema_version: 2
+numero: "3-141"
+slug: le-brevet-vaut-le-nom
+titre: Le brevet vaut le nom
+resume: >-
+  Louis XVI redistribue les commandements selon les services rendus et brise les
+  clientèles qui structurent les régiments. Il obtient des officiers capables et
+  fidèles, mais rend leur neutralité presque impossible lorsque la nation leur
+  demande de ne plus servir la personne du roi.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI succède à Louis XV avec le
+  tempérament de Gengis Khan, qui, après son accession à la tête des Mongols en
+  1206, réorganisa les groupes de parenté en unités soumises à une nouvelle
+  hiérarchie de service. Dans une monarchie française où la naissance et les
+  protections familiales pèsent sur l'accès au commandement, Louis XVI
+  redistribue les postes d'officiers en fonction des services rendus et
+  réaffecte les hommes pour défaire les réseaux de clientèle au sein des
+  régiments.
+notes_conception: |-
+  - Procéder à une greffe de conception du service au 10 mai 1774. Louis XVI ne connaît ni Gengis Khan ni l'organisation mongole et réforme l'armée au moyen des grades, brevets, mutations, inspections et ordonnances françaises.
+  - Les nouveaux officiers peuvent être excellents et très attachés au roi. Montrer les promotions, les résistances nobiliaires et les gains militaires réels produits par la réforme.
+  - Le problème arrive quand les députés réclament que l'armée serve la nation et que les officiers promus par Louis XVI entendent dans cette formule la menace de perdre leur place.
+  - L'armée devient plus efficace, mais sa neutralité dans la crise politique est plus difficile. Distinguer fidélité à la personne du roi, obéissance aux ordres légaux, solidarité de corps et intérêt de carrière.
+  - Le récit et son état final doivent s'arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - militaire
+    - politique
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+    - epique
+entites:
+  personnages:
+    - louis-xv
+    - louis-xvi
+  organisations:
+    - armee-francaise
+    - etats-generaux
+    - assemblee-nationale
+  lieux:
+    - chateau-de-versailles
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire d'une réforme méritocratique réussie le piège de la crise suivante :
+  les officiers qui doivent leur brevet au roi sont les mieux placés pour
+  défendre l'État et les moins disposés à distinguer l'État de leur protecteur.

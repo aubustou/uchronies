@@ -1,0 +1,7 @@
+schema_version: 1
+slug: centrale-nucleaire-de-koeberg
+nom: 'Centrale nucléaire de Koeberg'
+type: lieu
+qualite: 'Centrale nucléaire au nord du Cap, construite par un consortium français'
+alias:
+- 'Koeberg'

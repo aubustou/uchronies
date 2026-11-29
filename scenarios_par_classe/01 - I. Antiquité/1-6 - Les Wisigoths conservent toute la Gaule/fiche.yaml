@@ -1,0 +1,131 @@
+schema_version: 2
+numero: "1-6"
+slug: les-wisigoths-conservent-toute-la-gaule
+titre: Les Wisigoths conservent toute la Gaule
+resume: En 418, Honorius attache des revenus d’Aquitaine à la charge du roi des Goths. Un siècle
+  plus tard, les accords noués avec les cités permettent à Alaric II de vaincre Clovis à Vouillé
+  et de maintenir à Toulouse le centre d’un royaume qui s’étend de la Loire au détroit de Gibraltar.
+date_divergence: '418'
+precision_date: annee
+lieux_divergence:
+- nom: Ravenne, siège de la cour impériale
+  latitude: 44.4179
+  longitude: 12.1997
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  À Ravenne en 418, sur le conseil de Galla Placidia, Honorius modifie le mandat de Constance. Les revenus attribués à Wallia se transmettront au roi des Goths reconnu par les siens, à charge de garder les routes et de fournir des hommes à l’Empire. Toulouse garde les états de livraison et les cités peuvent faire valoir leurs quittances devant les représentants des deux pouvoirs.
+
+  De Wallia à Euric, les rois reprennent les dettes de leurs prédécesseurs et négocient avec les magistrats, les évêques et les propriétaires qui fournissent grain, chevaux et crédit. À mesure que l’autorité impériale se défait, Toulouse reprend la part de revenu autrefois réservée à Rome. En 507, les engagements obtenus par Alaric II lui permettent de garder des hommes et des chevaux frais en réserve. Clovis meurt à Vouillé et Thierry rallie les forces franques autour des bases rhénanes.
+
+  En 530, Alaric II tient toujours sa cour à Toulouse. Son fils Amalaric relie la capitale aux cités hispaniques jusqu’au détroit de Gibraltar. Entre la Loire et le Rhin, des villes négocient leur autonomie, tandis que les Burgondes et les Ostrogoths bornent l’influence de Toulouse sur le Rhône. La cour doit toujours à ses créanciers les moyens d’exercer son autorité.
+notes_conception: |-
+  Premier jalon du cycle « Fils et filles d’Alaric le Grand ». Établir ici l’implantation wisigothique de 418, son enracinement gallo-romain et la victoire contre les Francs à Vouillé : ce sont les fondations communes de la branche.
+
+  Le second volet, 108, prolonge ce royaume face aux Vandales puis aux armées arabes et en déploie les conséquences de longue durée. Ne pas épuiser ici ces crises ultérieures.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - institutionnelle
+  - economique
+  - politique
+  - militaire
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: Comment une concession impériale devient-elle le fondement d’un royaume capable
+    de survivre à Rome et de battre les Francs ?
+  singularite: De la double clef du grenier aux réserves de Vouillé, le récit suit les quittances,
+    les dettes et les garanties qui permettent à Toulouse de mobiliser des hommes et des chevaux.
+  conflit_structurant: Pour lever des troupes et étendre son autorité, le roi doit honorer les accords
+    des cités et ménager les familles qui avancent le grain et les chevaux.
+  motifs:
+  - idee-devenue-institution
+  - empire-des-flux
+  - naissances-alternatives-de-la-france
+entites:
+  personnages:
+  - honorius
+  - galla-placidia
+  - constance-iii
+  - alaric-ier
+  - wallia
+  - theodoric-ier
+  - aetius
+  - theodoric-ii
+  - euric
+  - syagrius
+  - alaric-ii
+  - clovis-ier
+  - theodoric-le-grand
+  - thierry-ier
+  - amalaric
+  - leontia-de-bordeaux
+  - proba-de-bordeaux
+  organisations:
+  - basilique-saint-martin-de-tours
+  - burgondes
+  - cites-provinciales-de-lempire-romain
+  - concile-dagde
+  - eglises-de-gaule
+  - empire-romain
+  - francs
+  - huns
+  - royaume-ostrogoth
+  - royaume-wisigoth
+  - sueves
+  - vandales
+  lieux:
+  - afrique
+  - agde
+  - aquitaine-antique
+  - aquitaine-seconde
+  - arles
+  - atlantique
+  - auvergne
+  - barcelone
+  - bordeaux
+  - clermont-auvergne
+  - detroit-de-gibraltar
+  - gades
+  - garonne
+  - gaule
+  - hispanie
+  - loire
+  - mediterranee
+  - merida
+  - narbonne
+  - paris
+  - peninsule-italienne
+  - poitiers
+  - pyrenees
+  - ravenne
+  - reims
+  - rhin
+  - rhone
+  - rome-ville
+  - soissons
+  - tarragone
+  - tolede
+  - toulouse
+  - tours
+  - treves
+  - vouille
+  personnages_libres:
+  - Marcellus, greffier à Toulouse
+  - Fredigern
+  - Audentius
+  - Gundulf
+  - Faustinus de Gadès
+relations:
+  variantes: []
+  scenarios_apparentes: []

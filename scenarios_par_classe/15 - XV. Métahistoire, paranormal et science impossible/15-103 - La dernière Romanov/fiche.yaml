@@ -1,0 +1,80 @@
+schema_version: 2
+numero: "15-103"
+slug: la-derniere-romanov
+titre: La dernière Romanov
+resume: >-
+  En 1922, Anna Anderson revendique sa véritable identité : elle est Anastasia, sauvée secrètement après l’exécution des Romanov en juillet 1918. La confusion avec Franziska Schanzkowska et les expertises qui la prolongent condamnent l’héritière à passer sa vie à prouver qui elle est.
+date_divergence: '1922'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    Anastasia survit dans la nuit du 16 au 17 juillet 1918 et est recueillie à Berlin le 17 février 1920. La revendication publique de 1922 révèle une identité déjà dissimulée depuis plusieurs années.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Dans la nuit du 16 au 17 juillet 1918, à Iekaterinbourg, en Russie, lorsque des agents bolcheviques exécutent l’ancien tsar Nicolas II, son épouse Alexandra, leurs cinq enfants et plusieurs membres de leur entourage dans la maison Ipatiev, la grande-duchesse Anastasia Nikolaïevna survit miraculeusement à la fusillade. Dans cette histoire alternative, un soldat participant à l’opération découvre la jeune fille encore vivante et organise secrètement son évacuation, lui permettant de quitter la Russie après plusieurs mois d’errance. Le 17 février 1920, Anastasia est recueillie à Berlin après avoir été retrouvée dans le canal de la Landwehr, mais elle refuse d’abord de révéler son identité. À partir de 1922, sous le nom d’Anna Anderson, elle raconte sa survie et revendique publiquement son appartenance à la famille impériale russe. Son témoignage est entièrement authentique : Anna Anderson est véritablement la fille survivante de Nicolas II, tandis que les investigations qui l’associent à
+  l’ouvrière polonaise Franziska Schanzkowska résultent d’une confusion entre deux femmes dont les parcours ont partiellement convergé dans l’Allemagne de l’après-guerre.
+notes_conception: >-
+  - Reconstituer les circonstances matérielles permettant à Anastasia de survivre à l’exécution de juillet 1918.
+
+  - Déterminer l’identité du soldat ayant organisé son sauvetage et retracer son voyage jusqu’à Berlin.
+
+  - Étudier les conséquences physiques et psychologiques de ses blessures et de ses années de clandestinité.
+
+  - Examiner le rôle des émigrés russes qui reconnaissent ou contestent son identité.
+
+  - Déterminer le parcours indépendant de Franziska Schanzkowska et l’origine de la confusion entre les deux femmes.
+
+  - Explorer les conséquences de la présence d’une véritable Romanov survivante pour les monarchistes russes, l’Union soviétique et les cours européennes.
+
+  - Reconstituer les procès successoraux et les conflits concernant les avoirs de la famille impériale.
+
+  - Intégrer les analyses génétiques de la fin du XXe siècle : leur discordance avec l’identité véritable d’Anderson doit reposer sur une erreur d’attribution ou de conservation des échantillons propre à cette branche.
+
+  - Examiner les conséquences de la découverte tardive de preuves incontestables établissant qu’Anastasia a survécu.
+
+  - Conserver la singularité de son destin : l’héritière d’une dynastie disparue passe l’essentiel de son existence à tenter de démontrer qui elle est.
+
+
+  Cette branche est indépendante de celle de Naundorff et des autres scénarios du parcours. Anna Anderson et Franziska Schanzkowska sont deux personnes distinctes. Les modifications de provenance des échantillons appartiennent à cet univers alternatif et ne remettent pas en cause, dans notre histoire, l’exclusion génétique de l’identité Romanov.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - tragique
+  - ambigue
+editorial:
+  question_centrale: >-
+    Que devient une survivante dont toute l’existence dépend de faire reconnaître une identité que les preuves disponibles semblent exclure ?
+entites:
+  personnages:
+  - nicolas-ii
+  personnages_libres:
+  - Anna Anderson
+  - Franziska Schanzkowska
+  organisations:
+  - famille-romanov
+  - emigration-russe
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - lhorloger-etait-roi
+lieux_divergence:
+- nom: Iekaterinbourg, Russie
+  latitude: 56.839
+  longitude: 60.605
+- nom: Berlin, Allemagne
+  latitude: 52.52
+  longitude: 13.405

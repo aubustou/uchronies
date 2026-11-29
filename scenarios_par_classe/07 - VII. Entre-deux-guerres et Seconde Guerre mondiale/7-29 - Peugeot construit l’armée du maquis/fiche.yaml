@@ -1,0 +1,25 @@
+schema_version: 2
+numero: "7-29"
+slug: peugeot-construit-larmee-du-maquis
+titre: Peugeot construit l’armée du maquis
+resume: À Sochaux, la direction de Peugeot et certains ingénieurs passent d’un sabotage discret à un double jeu industriel. Les véhicules livrés aux Allemands sont volontairement fragiles, tandis que des pièces détachées permettent d’assembler clandestinement des automitrailleuses dans les forêts du Jura.
+date_divergence: '1943'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'À Sochaux, la direction de Peugeot et certains ingénieurs passent d’un sabotage discret à un double jeu industriel. Les véhicules livrés aux Allemands sont volontairement fragiles, tandis que des pièces détachées permettent d’assembler clandestinement des automitrailleuses dans les forêts du Jura.
+
+
+  En 1944, le maquis franc-comtois possède une petite force mécanisée. Après la guerre, Peugeot devient moins un constructeur privé qu’une puissance politique régionale disposant de ses anciens combattants, de ses usines et de sa propre doctrine sociale.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -168,9 +168,9 @@ configuration livrée) et entrelacées par tour, comme le protocole l'exige :
 
 ```bash
 C="../scenarios_par_classe"
-D1="$C/14 - XIV. Scénarios composites et croisements proposés/1412 - La République syndicale de 1995/scenario.md"
-D2="$C/02 - II. Moyen Âge/210 - Les Valois disparaissent à Poitiers/scenario.md"
-D3="$C/07 - VII. Entre-deux-guerres et Seconde Guerre mondiale/705 - Hitler respecte réellement l’armistice/scenario.md"
+D1="$C/14 - XIV. Scénarios composites et croisements proposés/14-11 - La République syndicale de 1995/scenario.md"
+D2="$C/02 - II. Moyen Âge/2-10 - Les Valois disparaissent à Poitiers/scenario.md"
+D3="$C/07 - VII. Entre-deux-guerres et Seconde Guerre mondiale/7-5 - Hitler respecte réellement l’armistice/scenario.md"
 for tour in 1 2 3 4 5; do
   atelier banc "$D1" "$D2" "$D3" --sans-cache --sortie "banc/humain-tour-$tour"
 done
