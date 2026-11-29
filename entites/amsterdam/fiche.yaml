@@ -1,0 +1,6 @@
+schema_version: 1
+slug: amsterdam
+nom: Amsterdam
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Amsterdam

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: ratisbonne
+nom: Ratisbonne
+type: lieu
+alias:
+  - Regensburg
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ratisbonne
