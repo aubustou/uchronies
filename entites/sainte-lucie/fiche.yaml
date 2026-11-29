@@ -1,0 +1,9 @@
+schema_version: 1
+slug: sainte-lucie
+nom: Sainte-Lucie
+type: etat
+alias:
+- Saint Lucia
+qualite: Colonie britannique, puis État indépendant en 1979
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sainte-Lucie

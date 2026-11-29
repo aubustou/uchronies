@@ -1,0 +1,9 @@
+schema_version: 1
+slug: federation-des-indes-occidentales
+nom: Fédération des Indes occidentales
+type: institution
+alias:
+- West Indies Federation
+qualite: Fédération caribéenne de 1958 à 1962
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Fédération_des_Indes_occidentales

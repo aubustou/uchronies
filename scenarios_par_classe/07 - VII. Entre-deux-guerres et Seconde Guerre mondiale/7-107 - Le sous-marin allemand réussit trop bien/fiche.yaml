@@ -12,8 +12,8 @@ premisse_complete: >-
   En mars 1942, l’attaque allemande contre le port de Castries cause assez de dégâts pour convaincre les États-Unis d’y installer une grande base aéronavale permanente pendant la guerre.
 notes_conception: Laisser à Sainte-Lucie un port et un aéroport disproportionnés après 1945.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
@@ -28,3 +28,31 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - allemagne
+  - armee-des-etats-unis
+  - comite-francais-de-la-liberation-nationale
+  - etat-francais
+  - etats-unis
+  - federation-des-indes-occidentales
+  - france
+  - marine-des-etats-unis
+  - royaume-uni
+  - sainte-lucie
+  lieux:
+  - aeroport-de-la-vigie
+  - castries
+  - fort-de-france
+  - gros-islet
+  - hewanorra
+  - ile-de-sainte-lucie
+  - le-lamentin
+  - londres
+  - marchand-castries
+  - martinique
+  - port-de-castries
+  - reduit
+  - trinite-ile
+  - vieux-fort
+  - washington
