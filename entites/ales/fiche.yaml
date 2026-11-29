@@ -1,0 +1,8 @@
+schema_version: 1
+slug: ales
+nom: Alès
+type: lieu
+alias:
+  - Alais
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alès

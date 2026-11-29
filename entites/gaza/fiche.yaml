@@ -1,0 +1,6 @@
+schema_version: 1
+slug: gaza
+nom: Gaza
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gaza

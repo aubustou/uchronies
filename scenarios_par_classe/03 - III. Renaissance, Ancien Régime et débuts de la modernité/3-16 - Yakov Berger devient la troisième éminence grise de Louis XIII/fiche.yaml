@@ -14,8 +14,8 @@ notes_conception: |-
 
   Il reste entièrement un homme de 1626 : ses questions, ses sources, son langage et ses hypothèses doivent venir des savoirs juifs, humanistes et techniques alors accessibles. Il ne faut pas lui prêter une rationalité déjà cartésienne ou leibnizienne, ni une méthode scientifique moderne, ni information sur l’avenir, ni technologie ou catégories intellectuelles anachroniques.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: III
@@ -26,6 +26,39 @@ entites:
   - richelieu
   - pere-joseph
   - yakov-berger
+  organisations:
+  - cabinet-des-secrets-du-roi
+  - conseil-du-roi
+  - couronne-dangleterre
+  - couronne-de-france
+  - communautes-reformees-francaises
+  - electorat-de-saxe
+  - espagne
+  - france
+  - monarchie-des-habsbourg
+  - ordre-des-freres-mineurs-capucins
+  - parlement-de-paris
+  - saint-empire-romain-germanique
+  lieux:
+  - ales
+  - amsterdam
+  - bale
+  - chateau-des-ducs-de-bretagne
+  - corbie
+  - francfort-sur-le-main
+  - gaza
+  - la-rochelle
+  - loire
+  - londres
+  - mantoue
+  - montpellier
+  - nantes
+  - paris
+  - ratisbonne
+  - rocroi
+  - saint-germain-en-laye
+  - venise
+  - versailles
 relations:
   variantes: []
   scenarios_apparentes: []
