@@ -33,7 +33,8 @@ concurrencer le celluloïd. Baekeland, qui dispose des revenus de son
 invention dans le papier photographique, explore quant à lui les
 possibilités d'une gomme-laque de synthèse. Le 18 juin 1907, il ouvre dans
 son laboratoire de Snug Rock un cahier où il note des essais d'imprégnation
-du bois. Nathaniel Thurlow l'assiste dans ses recherches.
+du bois. Nathaniel Thurlow travaille avec lui sur les substituts de la
+gomme-laque. Les deux hommes poursuivent parfois des essais séparés.
 
 Dans l'histoire établie, Baekeland obtient un procédé qui permet de pousser
 le durcissement sous chaleur et pression en évitant que la pièce ne se
@@ -92,10 +93,12 @@ Il reste des publications, des brevets et quelques petites fabrications de
 liants. La matière qui aurait relié ces expériences à la grande série
 électrique manque. Aucun fournisseur ne se présente avec une plaque moulée,
 un prix ferme à cent mille exemplaires et une garantie sur l'année entière.
-Avec elle disparaissent les équipes qui auraient appris à faire les moules,
-à caractériser les charges et à organiser la réception des lots. Les
-chimistes qui reviennent sur ces problèmes une génération plus tard
-héritent d'une bibliothèque et de très peu d'outillage.
+Les outilleurs savent toujours usiner des moules. Leurs clients leur
+commandent des formes pour le caoutchouc, le métal ou les dérivés de la
+cellulose. Ce qui manque aux résines, c'est une industrie qui les achète
+tous les mois, paie la mise au point des presses et renvoie au formulateur
+les pièces qui ont lâché en service. Dans l'électricité, ce travail
+d'apprentissage s'engage autour des fours.
 
 # II. 1910–1918 — Le poids des premiers réseaux
 
@@ -164,7 +167,7 @@ buis et de porcelaine. Frédéric Legrand dispose à Limoges d'une
 fabrication, d'équipes et d'une clientèle de vaisselle qui sait ce que
 coûte une commande livrée trop tard. En 1924, l'entreprise prend le nom de
 F. Legrand et Cie. [Historique de
-Legrand](https://www.legrand.com/fr/le-groupe/notre-histoire)
+Legrand](https://www.legrand.com/en/group/our-history)
 
 Dans cette branche, la demande électrique remplit d'abord les espaces
 libres entre les commandes de table. On compte les boîtes qui peuvent
@@ -283,6 +286,25 @@ tient. L'économie de matière obtenue à Limoges se mesure rarement par une
 silhouette entièrement nouvelle. On la reconnaît au fait que l'appareil
 tient enfin dans la boîte d'expédition de l'année précédente.
 
+## Un concurrent au catalogue
+
+Au milieu des années trente, un importateur propose à un électricien de
+Limoges des capots clairs à base de résines urée-formaldéhyde. Les capots
+allègent les colis. L'électricien les essaie dans les appartements, puis
+demande au fournisseur de garantir aussi les supports de contacts d'un
+couloir de buanderie. Celui-ci ne garantit que les capots. Les supports
+restent en porcelaine et il faut toujours assembler les deux pièces.
+
+Legrand garde quelques séries mixtes. Un autre fabricant peut fort bien
+gagner le marché des capots et des boutons, mais la compagnie qui remplace
+un coupe-circuit exige encore un socle qualifié et disponible en stock.
+Pour son premier four-tunnel, à la veille de la guerre, Legrand réserve
+des séries de douilles et de socles assez longues pour que le four
+fonctionne sans interruption. Les petites séries restent aux anciennes
+cuissons. Les ateliers qui ne peuvent garantir cette cadence continuent
+à vendre aux grandes maisons les références dont elles ont besoin par
+intermittence.
+
 # V. 1939–1945 — Les commandes et les réquisitions
 
 ## Les mêmes pièces pour plusieurs maîtres
@@ -320,6 +342,14 @@ n'immobilise pas tout un secteur. Les plus petits ateliers obtiennent des
 travaux de sous-traitance avec la promesse que le donneur d'ordre trouvera
 le cuivre. Ils apprennent aussi à livrer à l'heure sans savoir si leur
 facture sera réglée dans la monnaie que vaut encore leur devis.
+
+En 1944, Jean Verspieren et Édouard Decoster prennent le contrôle de
+l'entreprise, comme dans l'histoire établie. Le premier inventaire qu'ils
+font établir sépare les machines présentes des machines en état de
+produire. Ils maintiennent les commandes de table qui procurent des
+rentrées immédiates, puis réservent l'argent des premières extensions à
+l'appareillage. Deux ans plus tard, les nouveaux acheteurs publics
+trouvent en face d'eux une direction déjà engagée dans ce chantier.
 
 À la Libération, le relevé des établissements montre des fours à réparer,
 des moules dispersés et des ouvriers qui ont travaillé des mois loin de
@@ -373,7 +403,9 @@ registre dans lequel l'eau soude bientôt toutes les pages. Au matin, parmi
 les tasses fendues par la chute des planchers, elle retrouve un tampon de
 contrôle dont le manche est calciné. Les moules des séries électriques les
 plus demandées sont en partie ailleurs, chez des sous-traitants ou dans les
-ateliers épargnés.
+ateliers épargnés. Depuis les pénuries de la guerre, le bureau des
+commandes tient à ce qu'un second atelier puisse reprendre les séries
+dont l'interruption ferait perdre un client.
 
 Édouard Decoster et Jean Verspieren doivent décider avec ce qui reste de
 bâtiments, de trésorerie et d'assurances. Des grossistes de vaisselle
@@ -473,16 +505,24 @@ rarement. Le personnel du service commercial découvre que les mêmes
 contacts téléphoniques donnent accès à des commandes deux fois plus
 importantes qu'avant le rachat.
 
-En Belgique, l'entreprise reprend en 1955 un fabricant qui a de bons
-débouchés dans les immeubles et les ateliers. L'année suivante, une maison
-italienne lui apporte un vaste réseau de petits distributeurs habitués à
-travailler avec peu de stock. Viennent ensuite un fabricant suisse, qui
-maîtrise les tolérances sur de petites pièces pour instruments, et, en
-1959, une entreprise ouest-allemande qui sait produire en grande série des
-bornes et leurs accessoires pour armoires.
+En Belgique, l'entreprise prend en 1955 une participation majoritaire
+chez un fournisseur d'immeubles et d'ateliers. Depuis deux ans, cette
+maison monte sous licence des appareils dont elle achète les socles à
+Limoges. Son propriétaire veut financer une seconde chaîne et obtient de
+conserver des parts ainsi que la direction commerciale. En Italie,
+Legrand entre l'année suivante au capital d'un fabricant qui organise les
+livraisons aux petits distributeurs. Il le rachète par étapes, à mesure
+que les deux catalogues trouvent des clients communs.
 
-Il faut négocier avec les banques, réinvestir les bénéfices et payer
-certaines reprises en titres pour ménager la trésorerie. À chaque achat, le
+Les bénéfices paient surtout les stocks et les premiers acomptes. Pour
+obtenir un crédit plus long, la direction présente aux banques les comptes
+des agences et les commandes reconduites de la reconstruction. Une partie
+du prix des reprises est versée en titres. Les vendeurs gardent ainsi de
+quoi peser sur la politique des filiales. Legrand prend ensuite le
+contrôle d'un atelier suisse de pièces pour instruments et, en 1959,
+d'un fabricant ouest-allemand de borniers dont il distribue déjà les
+accessoires en France. Dans les deux cas, il accepte de laisser sur place
+les équipes, les outillages et le service après-vente. À chaque achat, le
 siège reçoit en plus des comptes des feuilles de cotes que les usines ne
 peuvent réunir sans difficulté. Un socle presque identique est une mauvaise
 affaire si son remplacement oblige à refaire le mur ou à changer une fiche.
@@ -552,15 +592,22 @@ matières plastiques trouvent place dans les capots, les commandes et, pour
 certaines qualités, les pièces isolantes. Un matériau destiné à supporter
 un arc ou une borne chaude doit encore faire ses preuves séparément.
 
-La date qui compte pour l'installateur arrive plus tard que celle des
-premières synthèses. Pendant les premières années d'après-guerre, plus de
-quatre décennies après les essais de Yonkers, les résines restent chères ou
-cantonnées à des applications précises. La grande série demande des
-approvisionnements constants, des mélanges définis, des moules et des
-années de résultats. Cette fois, des fabricants de vernis, de stratifiés et
-de composants peuvent avancer l'argent parce que leurs premiers débouchés
-existent déjà. La céramique fournit à la fois le marché à prendre et les
-éprouvettes de référence.
+Les recherches engagées avant et pendant la guerre ne se sont pas
+arrêtées avec les phénoliques. Dans les années quarante, des formulateurs
+essaient les polyesters dans des stratifiés et les époxydes dans des
+applications où l'on paie volontiers une résine chère pour enrober une
+petite pièce. Pour équiper des milliers de logements au prix du catalogue,
+il faut encore apporter au fabricant d'appareillage un mélange stable,
+des moules et des résultats d'essais sur plusieurs livraisons.
+
+Les premiers clients des formulateurs financent cet apprentissage pour
+leurs propres usages. Les marchés de reconstruction restent entre-temps
+acquis aux pièces cuites, qui disposent déjà de cotes, de stocks et de
+prix éprouvés. À la fin des années cinquante, des fabricants de résine
+s'associent à des mouleurs pour offrir à la fois la matière et la pièce
+finie. Ils commencent par les enveloppes, où les économies de poids se
+voient dès le premier devis. Pour les supports de contacts, leurs clients
+continuent à comparer les séries moulées aux éprouvettes de porcelaine.
 
 En 1960, un grossiste livre à Henri une boîte d'appareils à capot de
 résine, d'une marque nouvelle. Henri en commande d'autres pour un chantier
@@ -593,7 +640,13 @@ dans la même valise une ancienne borne, le modèle hybride et un échantillon
 moulé. Ils ont aussi le droit de promettre que le magasin de pièces de
 rechange restera ouvert. Une marque spécialisée dans le plastique peut
 offrir une pièce moins chère. Il lui faut aussi convaincre le grossiste
-d'immobiliser du capital sur un deuxième stock.
+d'immobiliser du capital sur un deuxième stock. Là où le distributeur
+américain travaille déjà avec des fournisseurs locaux, c'est Legrand qui
+se heurte à cet obstacle. General Electric peut faire homologuer ses
+propres matériels avec les fabricants de tableaux qui les commandent
+depuis des années. La première série américaine de Legrand sort sous
+licence chez un partenaire qui choisit les références et garde une part
+de la marge.
 
 ## Racheter le métier
 
@@ -685,9 +738,16 @@ premiers clients sont les anciens employeurs. À Limoges, les alternances
 entre concurrence et sous-traitance rendent les recrutements difficiles à
 prévoir, même pour le groupe dominant.
 
-Dans les centraux téléphoniques et les armoires de commande, Legrand traite
-de plus en plus directement avec les opérateurs et les fabricants
-d'appareils. Il rivalise par secteurs avec Siemens, Philips ou General
+En 1975, la filiale allemande propose de répondre à un appel d'offres
+pour des centrales téléphoniques avec un fabricant local de commutateurs.
+Elle monte les répartiteurs et garantit les rechanges. Le siège de Limoges
+engage le laboratoire sur dix ans de suivi des isolants et met en commun
+les compétences des filiales suisse et française pour qualifier les
+pièces. En contrepartie, le client veut les plans des interfaces et le
+droit de commander ailleurs si la filiale cesse de livrer. Legrand gagne
+une première tranche avec cette clause. Dans les armoires de commande
+aussi, il traite désormais directement avec les opérateurs et les
+fabricants d'appareils. Il rivalise par secteurs avec Siemens, Philips ou General
 Electric. Sa présence dans les appels d'offres internationaux, ses filiales
 et son poids dans les discussions sur les normes lui donnent une influence
 comparable à la leur. Les métiers sur lesquels ces entreprises ont bâti
