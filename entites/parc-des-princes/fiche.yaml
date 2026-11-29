@@ -1,0 +1,7 @@
+schema_version: 1
+slug: parc-des-princes
+nom: Parc des Princes
+type: lieu
+qualite: Stade parisien
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Parc_des_Princes
