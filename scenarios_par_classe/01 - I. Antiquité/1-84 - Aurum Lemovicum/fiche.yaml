@@ -41,8 +41,8 @@ notes_conception: |-
   du pays de Saint-Yrieix, en maintenant des savoir-faire et des infrastructures
   disparus dans notre chronologie.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: I
@@ -58,3 +58,37 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - lemovices
+    - empire-romain
+    - administration-imperiale-romaine
+    - atelier-monetaire-de-lyon
+    - armee-romaine
+    - empire-des-gaules
+    - royaume-wisigoth
+    - francs
+    - royaumes-merovingiens
+    - communaute-dattane
+    - basilique-saint-martin-de-tours
+    - duche-daquitaine
+    - pouvoir-royal-carolingien
+    - chapitre-de-saint-yrieix
+    - france
+  lieux:
+    - gaule
+    - limousin
+    - haute-vienne
+    - glandon
+    - la-fagassiere
+    - peninsule-iberique
+    - lyon
+    - limoges
+    - isle-riviere
+    - aquitaine-antique
+    - vouille
+    - saint-yrieix-la-perche
+    - tours
+    - francfort-sur-le-main
+  organisations_libres:
+    - District minier impérial de Glandon
