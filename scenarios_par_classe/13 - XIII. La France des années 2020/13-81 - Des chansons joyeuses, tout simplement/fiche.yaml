@@ -67,9 +67,27 @@ entites:
     - patrick-sebastien
   organisations:
     - live-nation
+    - tiktok
+    - paris-saint-germain
+    - sacem
+    - universite-concordia
+    - france
+    - royaume-des-pays-bas
+    - bresil
+    - espagne
+  organisations_libres:
+    - Le Fauteuil
+    - Réseau des salles de création parisiennes
+  lieux:
+    - paris
+    - breda
+    - montreal
+    - belo-horizonte
+    - parc-des-princes
+    - canada
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: XIII

@@ -1,0 +1,7 @@
+schema_version: 1
+slug: montreal
+nom: Montréal
+type: lieu
+qualite: Ville du Québec
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Montr%C3%A9al
