@@ -7,8 +7,12 @@ resume: >-
   « Toc Toc » en stratégie mondiale pour le répertoire de Patrick Sébastien.
   En quelques années, ses chansons deviennent des rituels festifs globaux sans
   que l’artiste ni ses détracteurs français n’aient à changer de langage.
-date_divergence: '2026'
-precision_date: annee
+date_divergence: "2026-10-19"
+precision_date: jour
+lieux_divergence:
+  - nom: Paris, France
+    latitude: 48.8566
+    longitude: 2.3522
 source_idee:
   type: originale
   auteur: moi
@@ -65,6 +69,22 @@ notes_conception: |-
 entites:
   personnages:
     - patrick-sebastien
+    - elodie-vignal
+    - joris-van-gils
+    - lina-costa
+    - mateus-braga
+    - sanne-de-wit
+    - dani-llorens
+    - ariane-beaulieu
+    - marion-cloutier
+    - antoine-seguret
+    - helene-jarry
+    - ariane-proulx
+    - zoe-le-bihan
+  personnages_libres:
+    - Rémi Le Bihan
+    - Denise Gagnon
+    - Maude
   organisations:
     - live-nation
     - tiktok
@@ -89,6 +109,7 @@ publication:
   format: scenario
   statut: publie
   niveau_editorial: atelier
+  date_revision: "2026-11-29"
 classement:
   classe: XIII
   periode: La France des années 2020
@@ -102,6 +123,16 @@ classement:
     - optimiste
     - ambigue
     - satirique
+editorial:
+  question_centrale: >-
+    Pourquoi une chanson que des foules reprennent dans plusieurs pays
+    reste-t-elle indigne d’une grande scène aux yeux de certains programmateurs ?
+  singularite: >-
+    Le succès se mesure dans les fêtes qui reviennent chaque année.
+    Les cafés, les tribunes et les DJ donnent aux refrains une durée
+    qui dépasse celle de la tournée et de la mode sur TikTok.
+  motifs:
+    - musique-autrement
 relations:
   variantes: []
   scenarios_apparentes: []

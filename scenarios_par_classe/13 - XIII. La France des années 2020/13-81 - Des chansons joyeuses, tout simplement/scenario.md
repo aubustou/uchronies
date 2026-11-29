@@ -2,9 +2,9 @@
 
 ## Prologue — L’homme du disque
 
-À Breda, au dernier soir du carnaval de 2027, une fille demande à Joris van Gils de
+À Breda, le 9 février 2027, au dernier soir du carnaval, une jeune femme demande à Joris van Gils de
 remettre la chanson des poissons. Elle n’a pas de téléphone sur elle, ses poches sont
-cousues à l’intérieur d’un costume de mousse et c’est la première fois qu’elle vient
+cousues à l’intérieur d’une sardine en mousse argentée et c’est la première fois qu’elle vient
 dans ce café. Pour lui préciser le morceau, elle écarte les coudes. Deux personnes qui
 attendent au comptoir écartent les coudes à leur tour.
 
@@ -27,8 +27,9 @@ jamais rencontré personne qui le connaisse par ses coudes.
 le morceau circule largement sur TikTok avec une danse où l’on mime une personne qui
 frappe à une porte. Les reprises traversent les frontières. Le refrain donne au morceau
 un deuxième nom, « Kicékéla », sous lequel des auditeurs le cherchent même quand ils
-ignorent son titre. L’origine précise du tout premier enchaînement reste difficile à
-établir dans une circulation faite de reprises et de republications.
+ignorent son titre. Le 29 septembre 2026, le chanteur relaie lui-même le phénomène sur
+sa chaîne. La circulation par reprises et republications laisse incertaine l’origine
+du premier enchaînement. [Publication de Patrick Sébastien](https://www.youtube.com/watch?v=BgatPOOFfmo)
 
 En France, « Les Sardines » et « Tourner les serviettes » appartiennent déjà aux fins de banquet, aux soirées dansantes et à la mémoire des émissions de variétés. Des gens qui ne possèdent aucun disque de Sébastien connaissent les gestes. Les vidéos courtes font apparaître en quelques semaines, à l’étranger, cet écart familier entre savoir une chanson et suivre la carrière de celui qui la chante. [Répertoire officiel de Patrick Sébastien](https://www.patricksebastien.fr/)
 
@@ -51,11 +52,17 @@ les dates si personne ne danse. Le directeur inscrit son accord au compte rendu.
 licence publicitaire de quelques secondes, que la réunion devait envisager, cesse d’être
 la seule affaire que le bureau parisien se propose de tirer de la vague.
 
+Dans le compte rendu, Élodie inscrit un plafond de dépenses par ville. À Montréal,
+le promoteur peut louer le matériel sur place. À Paris, le chanteur peut venir avec
+son orchestre sans réserver d’hôtel à toute l’équipe. Breda sert d’essai à une autre
+échelle. On y paiera du temps de régie et quelques passages de DJ pour voir comment
+les chansons se glissent dans une fête qui existe déjà.
+
 L’appel à Sébastien a lieu après le déjeuner. Il demande quel morceau veulent les
 Américains. Élodie lui explique que son premier interlocuteur étranger appelle de Breda
 et qu’il a surtout une question de calendrier. Sébastien demande dans quel pays se
-trouve Breda. Avec la réponse, il demande quand tombe le carnaval. C’est la première
-question à laquelle il faut une réponse avant d’appeler un avocat.
+trouve Breda. Avec la réponse, il demande quand tombe le carnaval. Il veut savoir
+ce qu’il pourra promettre à ses musiciens avant d’appeler un avocat.
 
 # II. Octobre-décembre 2026 — Réserver des samedis
 
@@ -87,8 +94,10 @@ effectivement bloqué.
 
 Le 9 décembre, à Paris, les deux parties signent pour six spectacles participatifs avec
 l’artiste, trois passages en festival et trois collaborations avec des DJ travaillant
-dans différents pays. Trois spectacles sont fermes dès la signature, les suivants sont
-assortis de dates limites de confirmation. Une indemnité de réservation revient aux
+dans différents pays. Paris, Montréal et une date d’été aux Pays-Bas sont fermes dès la signature.
+Les autres spectacles sont assortis de dates limites de confirmation. Les essais
+de carnaval restent de petites dépenses de programmation chez des partenaires
+locaux. Une indemnité de réservation revient aux
 musiciens pour les samedis fermes annulés par la production. La somme absorbe l’argent
 prévu pour une seconde campagne de publicité en France.
 
@@ -182,11 +191,18 @@ quart d’heure à répartir des convives qui se sont crus à la même table. Qu
 spectateurs remettent leur manteau quand le numéro qu’ils sont venus filmer est terminé.
 Sébastien les salue en leur souhaitant bon courage pour la correspondance.
 
-La première date de Montréal part avec 1 140 billets vendus pour une jauge de 1 800. Sur
-le même budget, la production doit transporter une partie de l’équipe et louer le gros
-du matériel sur place. La marge prévue disparaît avant le départ. La date reste au
-calendrier parce qu’elle est ferme et que l’encaissement permet de payer la salle et les
-prestataires. Élodie renonce au deuxième soir dont elle avait demandé le devis.
+À Montréal, 1 140 billets ont été vendus pour une jauge de 1 800 lorsque la production
+doit confirmer les vols. Les recettes ne couvriront probablement pas le transport, la
+salle et les prestataires. Annuler obligerait à rembourser les billets en plus de payer
+les réservations fermes. Élodie chiffre les deux pertes avec le promoteur québécois.
+Il maintient la date, regroupe les gradins ouverts au public et reprend la balance avec
+une équipe plus petite. Élodie renonce au deuxième soir dont elle avait demandé le devis.
+
+Au retour, le directeur lui demande si les vidéos de Montréal justifient un nouvel
+achat de publicité. Elle lui montre la feuille de paie de la salle et les réservations
+d’Ariane pour l’été. Il consent à payer les répétitions et les déplacements du trio de
+DJ. Chaque promoteur devra confirmer ses propres dépenses avant que l’orchestre bloque
+une autre traversée.
 
 Dans la file montréalaise, Denise Gagnon arrive avec sa petite-fille Maude. Denise a
 connu Sébastien à la télévision et presse Maude de garder de la batterie pour filmer les
@@ -222,7 +238,8 @@ sur la base de l’autre.
 
 ### Quelqu’un traduit
 
-La traductrice de Montréal, Marion Cloutier, prépare pour une date néerlandaise des
+La traductrice de Montréal, Marion Cloutier, prépare pour le spectacle d’été aux
+Pays-Bas des
 sous-titres de scène que le régisseur peut avancer à la main. Les titres et prénoms
 restent affichés. Le public rit à une plaisanterie sur les tournées et s’arrête net à la
 suivante, qui demande de connaître un jeu télévisé français. Dans le silence, Sébastien
@@ -256,6 +273,14 @@ villes demandent une date à la production le même jour. Dans deux d’entre el
 promoteurs veulent surtout le passage de DJ. Élodie cesse de compter une demande de
 devis comme une place vendue. Les tableaux de fin d’année rapetissent au moment même où
 les chansons deviennent plus faciles à placer en public.
+
+En septembre, le directeur propose de rendre au service central les samedis encore
+sous option. Élodie arrive à la réunion avec deux acomptes de festivals et une offre
+d’un réseau de salles espagnoles pour Dani. Elle rend deux grandes dates et conserve
+une soirée où l’orchestre et le DJ peuvent partager la location. Live Nation accepte
+de financer les adaptations que ses partenaires veulent programmer. Les salles
+choisissent leurs artistes et paient selon leur jauge. Les petites fêtes continuent
+de reprendre les chansons avec les groupes qu’elles connaissent déjà.
 
 ### Trois fins de match
 
@@ -303,14 +328,14 @@ posé avec son travail.
 
 ## Le fichier de Sanne
 
-En janvier, le distributeur du remix de Sanne suspend la sortie numérique pendant qu’un
-dossier d’autorisations se complète. L’accord sur l’œuvre et celui pour réutiliser
-l’enregistrement original doivent tous deux arriver. L’un des courriers couvre
-l’exploitation en club dans un territoire, l’autre englobe la mise en ligne sur
-plusieurs marchés sans viser la même durée. Sanne paie deux semaines de studio sur un
-projet dont la date publique vient de disparaître.
+Sanne avait obtenu pour les dates de 2027 des accords limités aux représentations
+prévues. En janvier 2028, son distributeur suspend la sortie numérique. Il manque encore
+un accord sur l’adaptation de l’œuvre pour certains marchés et le producteur de
+l’enregistrement original n’a autorisé qu’une exploitation plus courte que celle
+annoncée. Elle paie le studio où elle a fait préparer le mix destiné à la publication.
+La date annoncée disparaît du calendrier sans que le prix de la séance change.
 
-Dani a fait jouer ses propres musiciens. Il peut fournir leurs feuilles de séance et il détient les droits nécessaires sur cette nouvelle prise. Son éditeur lui réclame encore les autorisations relatives à la transformation de la chanson. Marion, sollicitée pour un couplet dans une autre langue, le facture comme adaptation et s’enquiert de la part qui lui reviendra si le texte est exploité. La production a traité tout cela comme une prestation de traduction au tarif de la répétition. Le projet attend que les personnes qui l’ont fait puissent s’entendre sur le prix. [Guide juridique de la Sacem](https://www.createursediteurs.sacem.fr/brochures-documents/guide-pratique-juridique)
+Dani a fait jouer ses propres musiciens. Il peut fournir leurs feuilles de séance et il détient les droits nécessaires sur cette nouvelle prise. Son éditeur lui réclame encore les autorisations relatives à la transformation de la chanson. Marion, sollicitée pour un couplet dans une autre langue, le facture comme adaptation et s’enquiert de la part qui lui reviendra si le texte est exploité. La production a traité tout cela comme une prestation de traduction au tarif de la répétition. Le projet attend que les personnes qui l’ont fait puissent s’entendre sur le prix. [Code de la propriété intellectuelle](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069414/LEGISCTA000006114031/)
 
 Élodie obtient finalement un budget pour les autorisations des trois collaborations et
 des délais compatibles avec les calendriers de sortie. La version de Sanne paraît au
@@ -374,7 +399,7 @@ demande passe de la rubrique des corrections au service juridique.
 
 ## Une case pour le patrimoine
 
-Le Réseau des salles de création parisiennes, un groupement public fictif, discutent
+Le Réseau des salles de création parisiennes, un groupement public fictif, discute
 d’une soirée sur les formes du refrain. Une commission accepte volontiers un ensemble de
 musique savante qui promet de juxtaposer des airs de bal et des pièces de concert. Le
 dossier proposant l’orchestre de Sébastien divise les membres. La saison dispose de deux
@@ -460,12 +485,10 @@ l’exercice avec le son, puis sans. Personne ne se rappelle le commentaire qu�
 deux jours à rédiger sur la troisième vidéo. Tout le monde se rappelle l’endroit où la
 basse couvre les voix.
 
-La distinction honorifique proposée à Sébastien par le groupe de recherche est une
-invitation à raconter son travail devant des étudiants. Il demande à Lina s’ils ont
+Le groupe de recherche invite Sébastien à raconter son travail devant les étudiants. Il demande à Lina s’ils ont
 besoin d’un discours. Elle lui répond qu’ils ont demandé la version qu’il chante avec
-ses musiciens. Le budget permet de payer deux transports depuis Paris. Le reste de
-l’orchestre arrive par visioconférence le jour de la rencontre, chaque musicien à
-l’endroit où il répète déjà.
+ses musiciens. Le budget permet de payer deux transports depuis Paris. La classe écoutera les prises de l’orchestre préparées avec Lina. Le batteur a promis
+de rester joignable après sa répétition pour répondre aux questions.
 
 ### Où commence la chanson
 
