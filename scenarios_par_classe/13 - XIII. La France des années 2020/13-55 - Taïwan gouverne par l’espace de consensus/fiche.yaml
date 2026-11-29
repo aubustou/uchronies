@@ -16,8 +16,8 @@ premisse_complete: >-
   calculable. Ce n’est pas un gouvernement par IA : c’est un gouvernement par topologie des opinions, où les coalitions possibles
   sont rendues visibles avant de devenir des majorités.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: XIII
@@ -35,3 +35,30 @@ relations:
   variantes: []
   scenarios_apparentes: []
 apport_original: Faire de la visualisation des compromis une contrainte de légitimité parlementaire, non un remplacement technologique de la démocratie.
+entites:
+  organisations:
+  - assemblee-nationale
+  - chine
+  - commission-electorale-centrale-taiwan
+  - conseil-detat
+  - conseil-national-du-developpement-taiwan
+  - forces-armees-taiwanaises
+  - france
+  - kuomintang
+  - ministere-de-leconomie-taiwan
+  - ministere-des-transports-taiwan
+  - parti-democrate-progressiste
+  - parti-populaire-taiwanais
+  - taipower
+  - taiwan
+  - uber
+  - vtaiwan
+  - yuan-executif
+  - yuan-legislatif
+  lieux:
+  - detroit-de-taiwan
+  - hsinchu
+  - kaohsiung
+  - nantes
+  - paris
+  - taipei

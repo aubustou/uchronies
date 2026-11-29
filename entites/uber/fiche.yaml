@@ -1,0 +1,6 @@
+schema_version: 1
+slug: uber
+nom: Uber
+type: entreprise
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Uber

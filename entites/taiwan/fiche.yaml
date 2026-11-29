@@ -1,0 +1,8 @@
+schema_version: 1
+slug: taiwan
+nom: Taïwan
+type: etat
+alias:
+- République de Chine
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Taïwan
