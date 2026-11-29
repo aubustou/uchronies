@@ -7,9 +7,12 @@ resume: >-
   confie aux Pasdaran le contrôle de l’enrichissement des élites. La République
   islamique devient plus autoritaire, mais aussi plus cohérente et difficile à
   délégitimer aux yeux d’une partie de sa population.
-date_divergence: '1979'
-precision_date: annee
+date_divergence: "1979-11-25"
+precision_date: jour
 lieux_divergence:
+  - nom: Qom, Iran
+    latitude: 34.6456
+    longitude: 50.8721
   - nom: Téhéran, Iran
     latitude: 35.6892
     longitude: 51.3890
@@ -405,10 +408,11 @@ notes_conception: |-
 
   **Ils décidèrent de ne jamais en reconstruire.**
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: "2026-11-29"
 classement:
   classe: VIII
   periode: Après-guerre, décolonisation et Ve République
@@ -424,13 +428,59 @@ classement:
   tonalites:
     - ambigue
     - tragique
+editorial:
+  question_centrale: >-
+    Que gagne un régime quand ses chefs renoncent à s’enrichir et que
+    l’institution qui les contrôle garde ses comptes secrets ?
+  singularite: >-
+    Les cadres des Pasdaran renoncent à transmettre les biens qu’ils
+    administrent. Le Corps conserve les entreprises et acquiert le droit
+    d’enquêter sur ceux qui gouvernent.
+  motifs:
+    - idee-devenue-institution
 entites:
+  personnages:
+    - rouhollah-khomeini
+    - ali-khamenei
+    - akbar-hachemi-rafsandjani
+    - mahmoud-ahmadinejad
+    - mir-hossein-moussavi
+    - jina-mahsa-amini
+    - zahra-sadeghi
+    - hossein-ranjbar
+    - leila-ranjbar
+    - morteza-navvabi
+    - hossein-vahidi
   personnages_libres:
-    - Rouhollah Khomeini
-    - Akbar Hachemi Rafsandjani
+    - Mohammad Reza Pahlavi
   organisations:
+    - iran
     - corps-des-gardiens-de-la-revolution-islamique
     - khatam-al-anbiya
+    - fondation-des-desherites
+    - conseil-de-la-revolution-iranienne
+    - fonds-des-martyrs-iran
+    - conseil-des-gardiens-de-la-constitution
+    - assemblee-des-experts
+    - basij
+    - mouvement-vert-iran
+    - hezbollah
+    - conseil-supreme-de-la-revolution-islamique-en-irak
+    - irak
+    - liban
+    - etats-unis
+    - france
+    - conseil-de-securite-des-nations-unies
+    - agence-internationale-de-lenergie-atomique-aiea
+  lieux:
+    - teheran
+    - shemiran
+    - qom
+    - abadan
+    - khorramshahr
+    - beyrouth
+    - bagdad
+    - paris
 relations:
   variantes: []
   scenarios_apparentes: []

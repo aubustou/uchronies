@@ -10,7 +10,7 @@ le déplacement et, à la place de l'adresse, le mot « fondation ».
 L'employée s'appelait Zahra Sadeghi. Elle avait appris la comptabilité dans une
 entreprise de pièces détachées de Téhéran. Elle savait qu'une porte sans adresse
 était une dépense qu'on ne pouvait imputer à personne. Le serrurier, lui,
-voulait seulement savoir à quel guichet réclamer ses cent vingt rials.
+voulait seulement savoir à quel guichet réclamer sa facture.
 
 Quarante ans plus tard, la république issue de cette affaire savait à qui
 appartenait presque chaque porte de ministre. Elle connaissait également
@@ -34,11 +34,15 @@ Fondation des déshérités. Le sort des biens du régime renversé faisait part
 de la lutte pour définir les obligations du nouveau pouvoir.
 
 Dans la chronologie historique, la Constitution de 1979 prévit déjà, à
-l'article 142, l'examen du patrimoine de hauts dirigeants et de leur famille
-avant et après leur mandat. L'article 150 donna aux Gardiens la charge de
-préserver la Révolution et ses acquis. Dans le texte constitutionnel révisé en
-1989, l'examen du patrimoine releva du chef du pouvoir judiciaire. Ces
-dispositions historiques fournissent le point de comparaison du récit.
+l'article 142, l'examen par la Cour suprême du patrimoine du Guide
+ou des membres du Conseil de direction, du président, du Premier
+ministre et des ministres, ainsi que de celui de leurs conjoints et
+enfants, avant et après leur mandat. L'article 49
+prévoyait la récupération des fortunes illicites. L'article 150 chargeait
+les Gardiens de préserver la Révolution et ses acquis. La révision de 1989
+confia l'examen des patrimoines au chef du pouvoir judiciaire. La bifurcation
+porta sur ceux qui tenaient les registres, sur la fréquence des contrôles
+et sur les fonctions auxquelles ils s'appliquaient.
 [Constitution iranienne de 1979, révisée en 1989](https://peacemaker.un.org/sites/default/files/document/files/2022/07/iriranconstitution1979281989290.pdf)
 
 ## La divergence
@@ -79,11 +83,22 @@ la clé de Shemiran. Il fallut encore trois mois pour récupérer l'autre.
 
 ## Les deux inventaires
 
-Le Conseil de la révolution donna à l'inspection de petits bureaux et
-détacha des agents des domaines et du fisc auprès du Sepah. Ils reçurent
-des piles d'actes où des noms différents désignaient la même parcelle.
-Les renseignements s'amélioraient à chaque fois qu'une banque ou un notaire
-pouvait répondre au contrôle sans passer par l'autorité contrôlée.
+Après le référendum constitutionnel de décembre, des magistrats
+firent valoir que la décision de Qom empiétait sur la compétence que
+le texte venait de confier à la Cour suprême. Le Conseil de la
+révolution maintint les Gardiens à la tête de l'instruction et réserva
+aux juges la décision sur les biens. Il détacha des agents des domaines
+et du fisc auprès de l'inspection. Zahra Sadeghi put enfin faire corriger
+dans l'inventaire le nom du quartier où se trouvait la villa.
+
+Le premier dossier qui revint de la cour portait deux évaluations
+contradictoires du même terrain. L'officier qui avait demandé la saisie
+avait pris pour prix d'achat l'estimation faite au lendemain de la chute
+du Shah. Un magistrat demanda l'acte et le relevé du versement. La saisie
+fut levée. À la séance suivante, la banque transmit directement
+l'attestation aux juges. À l'inspection, certains officiers apprirent
+ainsi que faire ouvrir un dossier ne garantissait pas d'en décider
+l'issue.
 
 La loi d'application de 1980 obligea ministres, hauts magistrats, dirigeants
 de fondations, commandants et religieux investis d'une charge publique
@@ -106,9 +121,12 @@ candidats à des fonctions dont il avait grand besoin.
 
 Khomeini soumit sa maison à un inventaire et fit inscrire les fonds attachés
 à sa charge dans un registre séparé. Les dépenses du bureau relevaient
-d'un visa judiciaire et d'un visa de l'inspection. Une clause soumit les
-siens à la même interdiction professionnelle que les proches des ministres,
-avec contrôle annuel et publication des décisions de restitution.
+d'un visa judiciaire et d'un visa de l'inspection. Une clause étendit aux siens les exclusions appliquées
+aux proches des ministres pour les marchés, concessions et nouvelles
+licences. Le contrôle annuel rendait possible une restitution en cours
+de mandat. La publication de la décision permettait à chacun de voir
+si un logement dont on parlait depuis des mois avait effectivement été
+repris.
 
 ## L'affaire de la maison aux mûriers
 
@@ -216,8 +234,18 @@ refusa toujours de dire dans quel cimetière chercher.
 
 Après la mort de Khomeini en juin 1989, Ali Khamenei devint Guide et Akbar
 Hachemi Rafsandjani accéda à la présidence quelques semaines plus tard.
-Le changement de génération au sommet mit la règle à l'épreuve au moment
-où la remise en état du pays demandait des capitaux et des entrepreneurs.
+La nouvelle direction aurait pu retirer aux Gardiens la préparation des
+dossiers en confiant le contrôle au chef du pouvoir judiciaire. Elle
+maintint leur rôle d'enquête. Des familles attendaient toujours des
+indemnisations, et leur rendre compte des biens récupérés engageait
+désormais la parole du successeur autant que celle de Khomeini.
+
+Le chef du pouvoir judiciaire hérita du visa des restitutions. Le
+nouveau Guide demanda aux magistrats de traiter aussi les dossiers des
+commandants affectés à la reconstruction. Sans cet engagement, le Corps
+aurait pu se soustraire à une règle qu'il appliquait déjà aux ministres.
+Les juges pouvaient refuser une saisie. Ils reçurent rarement de dossier
+que le Corps n'avait pas choisi d'instruire.
 
 Dans un dossier de reconstruction, trois chiffres résumaient l'urgence.
 Il fallait remettre en service deux pompes et une ligne électrique pour
@@ -250,8 +278,10 @@ Hossein devait rendre sa signature avec ses clés.
 Il avait encore droit à un salaire et à une retraite. Une part des
 bénéfices finançait les pensions et les dispensaires, une autre les
 structures militaires et les nouveaux chantiers. Lorsqu'un dépassement
-fut absorbé par un crédit destiné à un village, cette ligne resta
-parfaitement régulière aux yeux de l'inspection patrimoniale.
+fut absorbé par un crédit destiné à un village, l'inspection boucla son
+rapport après avoir établi qu'aucun cadre n'avait touché d'argent. Le
+village attendit un nouveau vote de crédits. Il avait déjà fait creuser
+la tranchée dans laquelle les tuyaux devaient passer.
 
 ## Les maisons du Guide
 
@@ -425,7 +455,11 @@ Le Sepah et le Basij participèrent à la répression. Leïla fut arrêtée
 avec l'un de ses collègues. Tous deux sortirent après plusieurs
 semaines. Le collègue perdit son habilitation professionnelle. Leïla
 garda la sienne et trouva dans son dossier une mention enjoignant à
-son employeur de la signaler en cas de nouvel incident.
+son employeur de la signaler en cas de nouvel incident. Elle demanda
+quelle commission avait examiné les deux cas. Son directeur lui répondit
+qu'il avait reçu deux lettres et qu'elles ne donnaient aucun nom.
+Elle termina le chantier avec un autre collègue. Elle avait gardé son
+salaire, et celui qui savait où les plans étaient faux avait perdu le sien.
 
 Hossein avait signé, au niveau du commandement, l'ordre de maintenir
 l'interdiction des rassemblements après les premiers morts. Sa
@@ -524,11 +558,10 @@ le financement.
 En 2018, les États-Unis se retirèrent de l'accord et rétablirent
 leurs sanctions. Le risque pour les banques et fournisseurs européens
 effaça une grande partie des commandes envisagées. Khatam reprit
-certains lots avec des équipements qu'il pouvait se procurer et
-garda le reste en attente. Le secteur privé iranien réclama une
-ouverture des marchés intérieurs. Le gouvernement accorda des
-commandes de secours aux groupes qui avaient déjà les engins.
-[Compte rendu des Nations unies sur la mise en œuvre de l'accord](https://www.youtube.com/watch?v=9ynUOlr-DmU)
+certains lots et laissa le reste en attente. Le secteur privé iranien
+réclama l'ouverture des marchés intérieurs. Le gouvernement accorda
+des commandes de secours aux groupes qui avaient déjà les engins.
+[Archives du département d'État américain, 8 mai 2018](https://2017-2021.state.gov/background-briefing-on-president-trumps-decision-to-withdraw-from-the-jcpoa/)
 
 ## Le prix du plein
 
@@ -607,7 +640,7 @@ condamné et cessa de le saluer.
 ## Le commandant rentre
 
 En décembre 2023, Hossein rentra tard chez lui dans un immeuble
-anonyme de Téhéran. Une vieille Saipa occupait sa place de
+anonyme de Téhéran. Il gara sa vieille Saipa dans le
 parking. Il éteignit le moteur, nota le kilométrage parce que le
 compteur de carburant était en panne, puis monta à pied.
 
@@ -705,13 +738,13 @@ convoquerait l'autre lors du prochain conflit.
 
 # Conclusion — Ce que la France a gagné, perdu et déformé
 
-À Paris, les négociateurs avaient gagné des interlocuteurs capables
-de faire durer un engagement lorsque la survie d'une fortune
-personnelle cessait d'être en jeu. Ils avaient perdu une partie de
-l'espoir de voir les sanctions détacher rapidement les dirigeants
-de leurs soutiens. On pouvait rendre la vie plus chère dans les
-immeubles où habitaient ces soutiens. Les chefs rentraient
-quelquefois dans les mêmes immeubles.
+À Paris, le retrait américain avait ramené la négociation à une
+question sur laquelle la sobriété des dirigeants iraniens ne donnait
+aucune prise. La France pouvait rester partie à l'accord et ses banques
+refuser de financer un chantier. Les diplomates pouvaient observer que
+certains partisans du régime continuaient de lui faire confiance sous les
+sanctions. Ils avaient beaucoup plus de mal à savoir combien de temps
+dureraient les aides et les pensions auxquelles cette confiance tenait.
 
 Les ingénieurs français avaient vu des chantiers réels et tenté
 d'y vendre leurs équipements. Les comptes sur lesquels auraient
@@ -721,7 +754,7 @@ d'un dirigeant et l'opacité de l'institution qu'il dirigeait
 tenaient sur des feuillets voisins.
 
 Sadeghi avait gardé le reçu du serrurier. Il montrait qu'un
-petit fournisseur avait fini par toucher cent vingt rials et
+artisan avait fini par être payé et
 qu'une maison avait été rendue à une fondation. Elle le rangeait
 avec les lettres où elle avait demandé ce qu'était devenu
 son frère. Les réponses qu'elle avait reçues n'occupaient
