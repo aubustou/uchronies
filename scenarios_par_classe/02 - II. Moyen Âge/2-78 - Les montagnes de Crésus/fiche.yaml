@@ -55,7 +55,8 @@ classement:
     - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - aurum-lemovicum
 apport_original: >-
   Faire de l’abondance aurifère le moteur d’une centralisation capétienne
   précoce, tout en conservant les limites monétaires et politiques de la rente.
