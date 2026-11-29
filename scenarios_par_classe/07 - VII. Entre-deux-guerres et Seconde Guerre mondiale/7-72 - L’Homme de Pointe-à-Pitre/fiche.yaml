@@ -34,8 +34,7 @@ notes_conception: |-
 entites:
   personnages:
     - charles-de-gaulle
-  personnages_libres:
-    - Georges Robert
+    - georges-robert
 publication:
   format: premisse
   statut: a_developper

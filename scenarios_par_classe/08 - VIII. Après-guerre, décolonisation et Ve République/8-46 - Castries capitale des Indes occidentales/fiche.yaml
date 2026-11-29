@@ -28,4 +28,5 @@ classement:
   - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - le-sous-marin-allemand-reussit-trop-bien
