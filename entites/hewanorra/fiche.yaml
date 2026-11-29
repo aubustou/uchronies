@@ -1,0 +1,10 @@
+schema_version: 1
+slug: hewanorra
+nom: Aéroport international de Hewanorra
+type: lieu
+alias:
+- Hewanorra
+- Beane Field
+qualite: Ancien terrain militaire de Vieux Fort
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Aéroport_international_Hewanorra
