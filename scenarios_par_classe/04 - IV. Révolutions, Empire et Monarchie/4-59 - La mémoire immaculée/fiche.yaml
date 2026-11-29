@@ -1,0 +1,54 @@
+schema_version: 2
+numero: "4-59"
+slug: la-memoire-immaculee
+titre: La mémoire immaculée
+resume: >-
+  Le 20 novembre 1792, l’armoire de fer ne livre aucune preuve des subsides
+  secrets reçus par Mirabeau. Mort depuis dix-neuf mois, l’orateur conserve sa
+  place au Panthéon et devient un héros disputé du XIXe siècle.
+date_divergence: "1792-11-20"
+precision_date: jour
+lieux_divergence:
+  - nom: "Paris, France"
+    latitude: 48.8566
+    longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 20 novembre 1792, lors de la découverte de l’armoire de fer du palais des
+  Tuileries, à Paris, les révolutionnaires ne retrouvent aucune des pièces
+  compromettantes qui avaient historiquement révélé les subsides secrets versés
+  par Louis XVI au comte de Mirabeau, mort le 2 avril 1791. Faute de preuve
+  documentaire de ses relations clandestines avec la couronne, le célèbre
+  orateur de l’Assemblée constituante conserve sa réputation de grand homme de la
+  Révolution française, et sa dépouille demeure au Panthéon au lieu d’en être
+  exclue en septembre 1794.
+notes_conception: |-
+  Mirabeau reste le même homme : seule sa postérité change. Explorer sa
+  transformation en incarnation durable de la monarchie constitutionnelle, la
+  fonction de son tombeau au Panthéon et les usages concurrents de son héritage
+  par les monarchistes constitutionnels et les républicains.
+
+  Suivre cette mémoire au-delà de la Révolution, notamment en 1830, en 1848 et
+  sous la Troisième République. La monarchie de Juillet peut faire de Mirabeau un
+  ancêtre intellectuel prestigieux, tandis que l’absence de scandale documentaire
+  laisse aux historiens et aux partis une figure nationale beaucoup plus stable.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

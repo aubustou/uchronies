@@ -1,0 +1,93 @@
+schema_version: 2
+numero: "4-70"
+slug: la-martinique-ne-se-rend-pas
+titre: La Martinique ne se rend pas
+resume: >-
+  Le 8 février 1794, Rochambeau promet la liberté aux recrues esclaves et à leurs familles. La résistance fait échouer la conquête britannique et enracine une abolition que Bonaparte renonce à défaire, sans supprimer les contraintes du travail colonial.
+date_divergence: '1794-02-08'
+precision_date: jour
+lieux_divergence:
+- nom: Fort-Royal (actuelle Fort-de-France), Martinique, France
+  latitude: 14.6
+  longitude: -61.07
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 8 février 1794, à Fort-Royal, Rochambeau ordonne une mobilisation générale des hommes esclaves avec liberté immédiate pour les engagés et leurs familles reconnues. Une résistance dispersée prolonge la campagne jusqu’au rembarquement britannique de mai. L’abolition générale est promulguée localement le 18 juin, puis défendue par des unités issues de l’émancipation. Joseph et Rosalie Desravines, personnages fictifs, en éprouvent les gains et les limites : papiers familiaux, jardin, salaire et promotion militaire coexistent avec réquisitions, arrestations et dépendance au crédit.
+
+  En 1802, Bonaparte renonce par calcul à l’expédition de Saint-Domingue et confirme la liberté générale, mais laisse subsister des règlements coercitifs de travail. Le compromis avec Louverture diffère l’indépendance haïtienne jusqu’en 1811 ; la reconnaissance de 1825 évite l’indemnité historique sur les personnes. La Louisiane est néanmoins vendue et la Martinique capitule en 1809 avec garantie de l’état libre des habitants. Jusqu’au 27 avril 1848, les descendants des émancipés disputent aux propriétaires et aux administrations la mobilité, la terre et l’égalité politique : la disparition de la propriété humaine n’abolit pas la domination coloniale.
+notes_conception: >-
+  Le 8 février 1794 est la date fictive de l’ordre divergent explicitement fixée au chapitre I, et non celle d’un ordre historique attesté. Le point cartographique représente Fort-Royal à l’échelle de la ville ; le bâtiment du quartier général n’est pas identifié. Les coordonnées sont arrondies au centième de degré pour ne pas suggérer une localisation documentaire plus précise.
+
+  Les dates et actes alternatifs (promulgation du 18 juin 1794, loi du 20 mai 1802, protocole du Cap, indépendance de 1811, traité de 1825 et décret de 1848) appartiennent au récit. Les dates des fiches de personnes réelles décrivent leurs biographies historiques, non leur devenir alternatif. Les Desravines sont des personnages originaux, sans modèle individuel déclaré.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - militaire
+  - sociale
+  - economique
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Que vaut la liberté civile lorsque la terre, le crédit et la police du travail restent aux mains des dominants ?
+  singularite: >-
+    Une abolition martiniquaise défendue par les familles et les corps militaires transforme le calcul impérial de 1802, puis se mesure pendant deux générations aux contrats et aux papiers.
+  conflit_structurant: >-
+    Les émancipés veulent pouvoir partir et transmettre ; les propriétaires et les gouvernements veulent stabiliser le travail et les recettes coloniales.
+  motifs:
+  - ordre-et-liberte-liberte-et-ordre
+  - centre-contre-peripherie
+  - empire-des-flux
+entites:
+  personnages:
+  - napoleon-bonaparte
+  - toussaint-louverture
+  - louis-xviii
+  - donatien-de-rochambeau
+  - charles-grey-1er-comte-grey
+  - john-jervis
+  - victor-hugues
+  - louis-delgres
+  - denis-decres
+  - charles-mathieu-isidore-decaen
+  - jean-jacques-dessalines
+  - henri-christophe
+  - alexandre-petion
+  - victor-schoelcher
+  - william-wilberforce
+  - joseph-desravines
+  - rosalie-desravines
+  - pierre-desravines
+  - andre-rigaud
+  personnages_libres:
+  - Léger-Félicité Sonthonax
+  - Étienne Polverel
+  - Moïse
+  - Charles Victoire Emmanuel Leclerc
+  - Jean-Baptiste Raymond de Lacrosse
+  - Antoine Richepance
+  - Thomas Jefferson
+  organisations:
+  - convention-nationale
+  - royal-navy
+jaquette:
+  description: >-
+    Joseph et Rosalie, un outil, un mousquet et des papiers de liberté devant une batterie des hauteurs de Fort-Royal, en 1794.
+  credit: Image originale générée avec l’outil intégré imagegen le 28 octobre 2026.
+  prompt: >-
+    Peinture historique réaliste, portrait 2:3, 1024 × 1536. Martinique, février 1794 : un charpentier noir nouvellement engagé, chemise de lin et pantalon de toile, tient un outil et porte un mousquet à silex ; à ses côtés une cultivatrice noire serre un feuillet plié sans écriture visible. Des défenseurs noirs et libres de couleur aménagent une batterie sur les hauteurs de Fort-Royal ; ravines, végétation tropicale et vaisseaux britanniques dans la baie. Aube après la pluie, ocres, verts profonds, mer bleu gris ; dignité, fatigue et détermination. Aucun titre, texte, logo, signature, filigrane ni objet moderne.

@@ -1,0 +1,17 @@
+schema_version: 2
+numero: "7-191"
+slug: shannon-formalise-l-information-pendant-la-guerre
+titre: Shannon formalise l’information pendant la guerre
+resume: Aux Bell Laboratories en 1942, Claude Shannon diffuse une théorie de l’information née des communications et de la cryptographie militaires, six ans avant sa publication historique.
+date_divergence: '1942'
+precision_date: annee
+lieux_divergence:
+  - nom: Bell Laboratories, New York, États-Unis
+    latitude: 40.7249
+    longitude: -74.012
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1942, Claude Shannon généralise aux Bell Laboratories ses réflexions sur la mesure de l’information, le bruit et la capacité des canaux et diffuse auprès des services militaires une formulation proche de sa future théorie mathématique de la communication.
+notes_conception: Ne pas seulement avancer un article — faire rencontrer la théorie aux radios, télétypes, radars, liaisons chiffrées et transmissions transocéaniques. Le secret peut paradoxalement en retarder la diffusion civile après 1945, malgré l’usage précoce de codage, redondance et capacité.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: speculative, echelle: mondiale, dominantes: [scientifique, militaire, economique], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}

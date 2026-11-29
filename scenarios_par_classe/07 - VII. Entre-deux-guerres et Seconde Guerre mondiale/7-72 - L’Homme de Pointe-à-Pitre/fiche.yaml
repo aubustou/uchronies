@@ -1,0 +1,68 @@
+schema_version: 2
+numero: "7-72"
+slug: lhomme-de-pointe-a-pitre
+titre: L’Homme de Pointe-à-Pitre
+resume: >-
+  En juin 1940, la Guadeloupe se libère elle-même de Vichy et appelle de Gaulle
+  à venir gouverner. La périphérie antillaise fonde le premier siège territorial
+  de la France libre et fait des Caraïbes son premier champ de bataille.
+date_divergence: '1940-06'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En juin 1940, les élus de Guadeloupe ne se contentent pas de demander la poursuite de la guerre. Appuyés par une partie de la population et par des militaires refusant l’armistice, ils neutralisent l’administration vichyste et proclament que la Guadeloupe continuera le combat.
+
+  De Gaulle comprend immédiatement ce que Londres voit surtout comme une complication dans la zone d’influence américaine : pour la première fois, un territoire français ne lui demande pas de le conquérir, mais de venir gouverner.
+
+  Il traverse l’Atlantique et installe à Pointe-à-Pitre le premier siège territorial de la France libre.
+
+  La situation est presque absurde. Quelques îles françaises des Caraïbes prétendent incarner une puissance vaincue de quarante millions d’habitants. Mais la dissidence gagne. La Guyane, Saint-Pierre-et-Miquelon et certains territoires du Pacifique regardent vers les Antilles. La Martinique reste cependant tenue par l’amiral Robert, avec ses navires, ses soldats et les réserves françaises qui y ont été mises à l’abri.
+
+  La première campagne de la France libre n’a donc pas lieu en Afrique : elle se déroule dans les Caraïbes.
+notes_conception: |-
+  ### Principe
+
+  La graine historique existe : dès juin 1940, les conseils généraux de Guadeloupe et de Martinique manifestent leur volonté de poursuivre la guerre, avant que l’autorité de l’amiral Robert n’impose Vichy.
+
+  La périphérie fonde le centre. De Gaulle ne vient pas sauver les Antilles : ce sont politiquement les Antilles qui sauvent de Gaulle. Cette origine rend impossible une restauration impériale parfaitement identique à celle d’avant-guerre.
+
+  Washington devient l’adversaire diplomatique le plus gênant : les États-Unis ne veulent ni opération britannique ni guerre franco-française incontrôlée dans les Caraïbes. La conquête ou le ralliement de la Martinique forme le grand premier acte ; la France libre caraïbe peut seulement ensuite rejoindre l’AEF et retrouver une géographie mondiale.
+
+  La départementalisation de 1946 devient moins un octroi parisien qu’une dette de la métropole envers les territoires qui ont porté sa souveraineté.
+entites:
+  personnages:
+    - charles-de-gaulle
+  personnages_libres:
+    - Georges Robert
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - militaire
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Que doit la métropole aux territoires périphériques qui ont sauvé sa
+    souveraineté ?
+  singularite: >-
+    La Guadeloupe ne se rallie pas à une France libre déjà constituée : elle en
+    devient le premier centre territorial et appelle de Gaulle à gouverner.
+  conflit_structurant: >-
+    Une France libre antillaise gagne une base politique, mais se heurte aussitôt
+    à Vichy en Martinique et à la vigilance américaine sur sa zone d’influence.
+  motifs: []

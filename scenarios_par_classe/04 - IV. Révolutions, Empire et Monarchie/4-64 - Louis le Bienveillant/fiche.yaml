@@ -1,0 +1,59 @@
+schema_version: 2
+numero: "4-64"
+slug: louis-le-bienveillant
+titre: Louis le Bienveillant
+resume: >-
+  Dès son avènement en 1774, Louis XVI conduit lui-même une réforme fiscale,
+  agricole et administrative du royaume. En 1776, il maintient Turgot contre la
+  cour et tente une révolution par le haut avant que la crise ne l’impose.
+date_divergence: "1774-05-10"
+precision_date: jour
+lieux_divergence:
+  - nom: "Versailles, France"
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  À son accession au trône de France le 10 mai 1774, Louis XVI, âgé de dix-neuf
+  ans, manifeste un tempérament énergique, une grande indépendance envers sa cour
+  et une volonté constante d’améliorer les conditions d’existence de ses sujets.
+  Au lieu de multiplier les hésitations et les reculs devant les privilégiés, il
+  prend personnellement la direction des réformes fiscales, agricoles et
+  administratives du royaume. En mai 1776, contrairement à l’histoire réelle, il
+  refuse notamment de sacrifier son contrôleur général des finances, Anne Robert
+  Jacques Turgot, aux oppositions de la cour et des parlements, et engage
+  durablement l’autorité royale dans la transformation des institutions françaises.
+notes_conception: |-
+  Il ne s’agit pas de rendre bienveillant un roi historiquement cruel, mais de
+  donner de la constance à un souverain qui a soutenu plusieurs réformes avant de
+  reculer. Explorer une fiscalité faisant contribuer les privilégiés, l’appui du
+  roi sur les paysans et les villes contre les élites traditionnelles, une
+  représentation nationale précoce et une meilleure gestion des crises de dette
+  et de subsistances.
+
+  La libéralisation du commerce des grains peut contredire la volonté d’assurer
+  du pain abordable. L’intervention dans la guerre d’Indépendance américaine met
+  aussi les finances à l’épreuve. Une révolution par le haut peut transformer la
+  France avant 1789 tout en détruisant progressivement les fondements sociaux de
+  la monarchie qui la conduit.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - economique
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

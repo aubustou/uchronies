@@ -1,0 +1,53 @@
+schema_version: 2
+numero: "1-0"
+slug: vercingetorix-gagne-a-alesia
+titre: Vercingétorix gagne à Alésia
+resume: Une armée de secours gauloise mieux coordonnée brise les lignes romaines autour d’Alésia ; César est tué ou capturé et son armée évacue la Gaule.
+date_divergence: '-0052'
+entites:
+  personnages:
+  - vercingetorix
+  - jules-cesar
+precision_date: annee
+lieux_divergence:
+- nom: Alésia (Alise-Sainte-Reine, France)
+  latitude: 47.5373
+  longitude: 4.4982
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Une armée de secours gauloise mieux coordonnée brise les lignes romaines autour d’Alésia. César est tué ou capturé, et son armée doit évacuer la Gaule.
+
+
+  Vercingétorix tente alors de transformer la coalition militaire en véritable royaume fédéral. Mais les Éduens, les Arvernes, les Séquanes et les peuples belges refusent de se soumettre durablement. La Gaule indépendante devient une confédération instable, obligée d’adopter les techniques administratives et militaires romaines pour survivre.
+
+
+  À Rome, la mort de César empêche la naissance de l’Empire sous sa forme historique.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - militaire
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Une victoire militaire peut-elle transformer une coalition gauloise en État durable ?
+  singularite: 'La victoire ne crée pas immédiatement une Gaule unifiée : elle ouvre une crise institutionnelle.'
+  conflit_structurant: L’indépendance exige d’imiter les méthodes de l’ennemi romain.
+  motifs:
+    - victoire-empoisonnee
+    - confederation-instable
+    - imitation-de-l-adversaire
+    - naissances-alternatives-de-la-france

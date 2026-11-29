@@ -1,0 +1,96 @@
+schema_version: 2
+numero: "8-8"
+slug: la-france-devient-le-vatican-mondial-de-latome-civil
+titre: La France devient le Vatican mondial de l’atome civil
+resume: Le 6 mars 1974, Messmer impose des garanties durables à chaque grande exportation nucléaire. En
+  2024, Paris encadre une communauté de vingt-neuf États, dont la dépendance technique engage aussi ses
+  finances et sa diplomatie.
+date_divergence: '1974-03-06'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'À Matignon, le 6 mars 1974, Pierre Messmer ajoute au programme nucléaire intérieur
+  un arbitrage liant les grandes exportations au financement, à la formation, au combustible, à la gestion
+  des matières usées, à la sûreté et au secours. L’Office français des garanties atomiques civiles, créé
+  dans cette branche en septembre, organise une responsabilité française continue sans remplacer les autorités
+  nationales ni l’AIEA.
+
+
+  Le pacte de Saclay transforme progressivement les crédits, les qualifications et les attestations en
+  leviers de souveraineté. Les exploitants espagnols, marocains et turcs apprennent à contester cette
+  tutelle tout en utilisant ses protections. Les crises financières, les accidents extérieurs, le putsch
+  turc et le sinistre fictif de Safi révèlent les limites du dispositif : protéger une installation ne
+  protège ni une démocratie ni tous ses travailleurs.
+
+
+  Au 6 mars 2024, vingt-neuf États participent au système, vingt-quatre exploitent des centrales couvertes
+  et le registre comporte cent douze réacteurs hors de France. Paris conserve une position centrale dans
+  les écoles, les laboratoires et le cycle du combustible, mais assume des risques budgétaires, des obligations
+  de secours et des passifs de déchets. Les clients négocient des recours, des laboratoires extérieurs
+  et une possibilité de sortie ; la puissance française doit apprendre à répondre de la dépendance qu’elle
+  a organisée.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - institutionnelle
+  - infrastructurelle
+  - economique
+  - politique
+  - scientifique
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Hôtel de Matignon, Paris, France
+  latitude: 48.8542
+  longitude: 2.3207
+editorial:
+  question_centrale: Que doit une puissance aux pays dont elle garantit durablement une part de la souveraineté
+    énergétique ?
+  singularite: 'Un empire contractuel de sûreté, de crédit et de qualification : les obligations du fournisseur
+    grandissent avec sa capacité à rendre ses clients dépendants.'
+  conflit_structurant: La continuité des installations protège les populations tout en favorisant les
+    créanciers, les régimes connus et la tutelle technique française.
+  motifs:
+  - empire-des-flux
+  - centre-contre-peripherie
+  - idee-devenue-institution
+entites:
+  personnages:
+  - pierre-messmer
+  - georges-pompidou
+  - valery-giscard-d-estaing
+  - jacques-chirac
+  - francois-mitterrand
+  - henri-le-goff
+  - rafael-valcarcel
+  - driss-el-fassi
+  - selcuk-arikan
+  - francoise-kerbrat
+  personnages_libres:
+  - Pilar
+  - Abdeljalil Rguig
+  organisations:
+    - office-francais-des-garanties-atomiques-civiles-ofgac
+    - pacte-dexploitation-de-saclay
+    - brigade-civile-dassistance-radiologique
+    - cea
+    - edf
+    - framatome
+    - cogema
+    - westinghouse
+    - agence-internationale-de-lenergie-atomique-aiea
+    - groupe-des-fournisseurs-nucleaires
+    - cgt

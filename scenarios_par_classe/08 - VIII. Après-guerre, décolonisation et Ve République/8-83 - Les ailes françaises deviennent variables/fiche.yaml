@@ -1,0 +1,74 @@
+schema_version: 2
+numero: "8-83"
+slug: les-ailes-francaises-deviennent-variables
+titre: Les ailes françaises deviennent variables
+resume: >-
+  En 1974, la France finance une version opérationnelle du Mirage G8 à
+  géométrie variable. Une filière de chasseurs biréacteurs se construit autour
+  d’un choix technique qui engage les doctrines, les budgets et l’entretien.
+date_divergence: '1974'
+precision_date: annee
+lieux_divergence:
+  - nom: Paris, France
+    latitude: 48.86
+    longitude: 2.35
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1974, le gouvernement français décide de poursuivre le programme du
+  Dassault Mirage G8, avion biréacteur à géométrie variable dont les deux
+  prototypes ont volé en 1971 et 1972, et finance le développement d’une version
+  opérationnelle destinée à l’armée de l’air. Au lieu de laisser cette formule
+  au stade expérimental, il accepte le coût d’une industrialisation et d’une
+  mise au point prolongées. La France s’engage ainsi dans une famille de
+  chasseurs à ailes mobiles dont la production et le soutien doivent trouver
+  leur place parmi les autres programmes de combat.
+notes_conception: |-
+  Distinguer le G8 01 biplace, qui vole en mai 1971, du G8 02 monoplace, qui
+  vole en juillet 1972. La filiation avec le Mirage G et le G4 ne signifie pas
+  que tous ces appareils répondent à la même mission ni utilisent le même
+  moteur. Les prototypes G8 ne constituent pas une chaîne de série prête.
+
+  Définir la mission prioritaire avant de choisir les équipements :
+  interception, pénétration ou polyvalence. Examiner les mécanismes d’ailes,
+  la fatigue structurale, les emports et le passage à la motorisation prévue
+  pour la série. Accorder plusieurs années aux essais et à l’industrialisation.
+
+  Explorer les coûts d’entretien, la dépendance technologique et les budgets
+  retirés aux autres programmes. La comparaison avec le Mirage 2000 porte sur
+  les arbitrages futurs ; ne pas présenter en 1974 ce dernier comme un appareil
+  déjà disponible.
+
+  Suivre l’effet sur les exportations, les coopérations européennes et les
+  choix conduisant au Rafale. Une filière entretenue par l’État peut survivre
+  sans être compétitive, ou pousser les militaires à adopter une doctrine
+  adaptée aux machines qu’ils ont déjà financées.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - militaire
+    - scientifique
+    - economique
+    - politique
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Une solution technique choisie pour sa souplesse peut-elle enfermer
+    durablement la France dans ses coûts et sa doctrine ?
+  singularite: >-
+    Les ailes mobiles passent de l’essai à une filière industrielle dont les
+    exigences de soutien orientent les générations suivantes de chasseurs.
+  motifs:
+    - prototypes-reveles
+relations:
+  variantes: []
+  scenarios_apparentes: []

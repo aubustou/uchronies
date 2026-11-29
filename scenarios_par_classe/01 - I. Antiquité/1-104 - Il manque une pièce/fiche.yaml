@@ -1,0 +1,42 @@
+schema_version: 2
+numero: "1-104"
+slug: il-manque-une-piece
+titre: Il manque une pièce
+resume: >-
+  Dans cette version, Judas marchande jusqu’à en obtenir soixante et exige d’être payé
+  d’avance. Après la condamnation, il regrette d’avoir livré Jésus et se rend au Temple
+  pour tenter de le faire libérer. Il emporte trente pièces et garde les trente autres,
+  persuadé que la moitié suffira à défaire le marché.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, à Jérusalem, à l’approche de la Pâque, Judas Iscariote, l’un des Douze, propose aux grands prêtres de leur livrer Jésus. Dans l’Évangile selon Matthieu, ils lui comptent trente pièces d’argent, qu’il rapporte au Temple après la condamnation de Jésus. Dans cette version, Judas marchande jusqu’à en obtenir soixante et exige d’être payé d’avance. Après la condamnation, il regrette d’avoir livré Jésus et se rend au Temple pour tenter de le faire libérer. Il emporte trente pièces et garde les trente autres, persuadé que la moitié suffira à défaire le marché.
+notes_conception: |-
+  - **Entourage.** La cupidité fait monter le prix. L’avarice se révèle quand Judas doit rendre l’argent. Il pourrait avoir sincèrement peur pour Jésus et, dans le même instant, trouver insupportable de repartir les mains vides.
+  - **Le détail qui le vend.** Au Temple, un prêtre recompte les pièces devant Judas et lui demande où est le reste. Judas répond du tac au tac qu’il les a dépensées. Il avait préparé cette réponse en chemin.
+  - **Ce que les disciples retiennent.** Plus tard, Judas peut leur dire qu’il est retourné au Temple et qu’il a offert de rendre l’argent. Tout est vrai jusqu’au moment où quelqu’un lui demande combien.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - oui-c-est-lui

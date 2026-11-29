@@ -1,0 +1,10 @@
+schema_version: 1
+slug: kobie-coetsee
+nom: 'Kobie Coetsee'
+fictif: false
+nom_de_tri: 'Coetsee, Kobie'
+qualite: 'Ministre sud-africain de la Justice de 1980 à 1994'
+naissance: '1931'
+mort: '2000'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Kobie_Coetsee

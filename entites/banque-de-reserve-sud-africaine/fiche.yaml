@@ -1,0 +1,7 @@
+schema_version: 1
+slug: banque-de-reserve-sud-africaine
+nom: 'Banque de réserve sud-africaine'
+type: institution
+qualite: 'Banque centrale de l''Afrique du Sud'
+alias:
+- 'South African Reserve Bank'

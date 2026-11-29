@@ -1,0 +1,58 @@
+schema_version: 2
+numero: "6-39"
+slug: les-drapeaux-blancs-de-tabriz
+titre: Les drapeaux blancs de Tabriz
+resume: >-
+  Le 17 juillet 1908, Sattar Khan renonce à retirer les drapeaux blancs des
+  quartiers de Tabriz qui capitulent devant les royalistes. La défense se
+  désagrège, privant le constitutionnalisme perse de son principal foyer de
+  résistance, sans rendre sa disparition définitive certaine.
+date_divergence: '1908-07-17'
+precision_date: jour
+lieux_divergence:
+  - nom: Tabriz, Perse (Iran actuel)
+    latitude: 38.08
+    longitude: 46.29
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 17 juillet 1908, à Tabriz, en Perse, Sattar Khan, chef luti engagé dans la
+  révolution constitutionnelle contre Mohammad Ali Shah, renonce à arracher
+  les drapeaux blancs hissés par les quartiers qui capitulent devant les
+  forces royalistes. Contrairement à l’histoire réelle, où son refus de la
+  reddition relance la résistance et contribue à sauver le mouvement
+  constitutionnel, la défense de Tabriz se désagrège.
+notes_conception: |-
+  Historiquement, Sattar Khan avait parcouru les quartiers pour faire
+  disparaître les drapeaux blancs et convaincre les combattants de reprendre
+  les armes. La divergence porte sur ce geste et sur son rôle dans la reprise
+  de la résistance.
+
+  Explorer la disparition du principal foyer de résistance constitutionnelle
+  en 1908, l’avenir de Mohammad Ali Shah, les réactions russes et britanniques,
+  et les possibilités de survie du constitutionnalisme perse sans la victoire
+  de Tabriz.
+
+  L’enjeu n’est pas nécessairement d’empêcher toute constitution iranienne,
+  mais de déterminer si celle-ci peut renaître sans ses héros populaires.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - politique
+    - militaire
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

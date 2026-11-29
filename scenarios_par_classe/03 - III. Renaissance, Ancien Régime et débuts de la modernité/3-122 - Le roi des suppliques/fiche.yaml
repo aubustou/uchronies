@@ -1,0 +1,73 @@
+schema_version: 2
+numero: "3-122"
+slug: le-roi-des-suppliques
+titre: Le roi des suppliques
+resume: >-
+  En 1774, Louis XVI reçoit le tempérament politique d'Henri VI d'Angleterre.
+  Il approuve ses ministres en audience, laisse ses proches multiplier les
+  exceptions et diffère tout arbitrage qui désavouerait un fidèle. Le roi peut
+  rester aimé après avoir perdu le pouvoir de faire exécuter ses décisions.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI succède à Louis XV à la tête d'une
+  monarchie française endettée où toute réforme fiscale se heurte aux
+  privilèges. Il reçoit le tempérament politique d'Henri VI d'Angleterre, dont
+  les faveurs aux ducs de Suffolk et de Somerset ont alimenté les rivalités de
+  cour. Louis XVI laisse ses proches distribuer les faveurs et diffère les
+  arbitrages dès qu'ils exigent de désavouer un fidèle.
+notes_conception: |-
+  - Procéder à une greffe de tempérament au 10 mai 1774. Louis XVI conserve sa famille, son éducation, ses connaissances et les institutions françaises. Il ne connaît ni Henri VI, ni Suffolk, ni Somerset, ni la guerre des Deux-Roses. Il reproduit une manière de gouverner où la bienveillance personnelle, la faveur et l'aversion pour le conflit rendent incertaine l'autorité de la décision royale.
+  - Ne pas réduire Henri VI à sa maladie ni transformer Louis XVI en souverain continuellement incapable. Le modèle retenu est politique : direction intermittente, générosité dans les concessions, soutien accordé à des proches rivaux et difficulté à retirer une faveur lorsque son coût devient manifeste.
+  - Turgot peut garder son poste et recevoir l'approbation du roi en audience. Le lendemain, un proche obtient une exception qui vide la mesure de son effet. Turgot dispose encore du titre, des bureaux et de la signature royale ; il découvre que chacun de ses agents peut produire une supplique plus récente contredisant ses instructions.
+  - Donner un avantage initial à la disponibilité du roi. Les solliciteurs se sentent entendus, les factions espèrent encore obtenir réparation sans rompre avec la Couronne et Louis XVI conserve une popularité personnelle que ses ministres plus tranchants n'ont pas. Cette popularité devient trompeuse quand elle ne permet plus de hiérarchiser les ordres donnés en son nom.
+  - Faire des faveurs des objets concrets : exemption d'un nouvel impôt, pension, office, marché public, maintien d'un droit provincial ou ordre adressé à un intendant. Une exception isolée peut être supportable ; leur accumulation révèle quels groupes ont appris à contourner le ministre en passant par la chambre ou l'entourage du roi.
+  - À force de promesses incompatibles, chaque faction traite directement avec les autres. Les magistrats négocient avec les financiers, les ministres avec les chefs de cour et les provinces avec leurs créanciers sans attendre un arbitrage royal qui pourra être défait par la prochaine audience. Le roi reste le destinataire de toutes les suppliques mais cesse d'être le point où elles deviennent une politique.
+  - Le premier refus fiscal sérieux fournit le test commun du miroir. Déterminer qui peut encore lever l'impôt, obtenir du crédit et faire exécuter une décision lorsque le roi refuse de choisir entre son ministre, ses favoris et le corps qui conteste la réforme. Une monarchie de faveurs peut survivre en déléguant de fait ces pouvoirs à plusieurs coalitions concurrentes.
+  - Ne pas faire des bons ministres une solution automatique. Ils peuvent rédiger les exceptions, imposer un registre public des décisions, menacer de démissionner ensemble ou refuser d'endosser un ordre contradictoire. Chacune de ces protections transforme leur conflit discret avec les favoris en question ouverte sur l'auteur réel de la volonté royale.
+  - Jusqu'en 1815 au plus tard, suivre la séparation possible entre popularité, couronne et gouvernement. Louis XVI peut rester sur le trône, recevoir des marques d'affection et pardonner à tous, alors que l'impôt, le crédit et l'exécution des décisions passent déjà par une assemblée, une faction de cour ou des accords provinciaux qui n'ont plus besoin de lui.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+entites:
+  personnages:
+    - louis-xv
+    - louis-xvi
+    - henri-vi
+    - anne-robert-jacques-turgot
+  organisations:
+    - parlement-de-paris
+    - etats-generaux
+  lieux:
+    - chateau-de-versailles
+    - hotel-des-menus-plaisirs
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Retirer au miroir son biais en faveur des souverains qui possèdent déjà une
+  politique : Louis XVI peut disposer de ministres compétents et d'une réelle
+  popularité, mais rendre l'un et l'autre inutiles en accordant assez de faveurs
+  pour que personne ne sache quelle décision royale doit être exécutée.

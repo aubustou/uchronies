@@ -1,0 +1,68 @@
+schema_version: 2
+numero: "7-132"
+slug: reinberger-a-un-billet-de-train
+titre: Reinberger a un billet de train
+resume: >-
+  En janvier 1940, Helmuth Reinberger prend le train pour Cologne et les plans
+  allemands ne tombent pas en Belgique. Fall Gelb reste plus conventionnel : les
+  Alliés rencontrent l’essentiel de l’offensive et l’armée française peut survivre
+  au mois de mai.
+date_divergence: '1940-01-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Mechelen, Belgique
+    latitude: 51.0259
+    longitude: 4.4775
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 10 janvier 1940, le major Helmuth Reinberger doit rejoindre Cologne avec des
+  documents secrets relatifs à Fall Gelb. Plutôt que de prendre le train de nuit,
+  il accepte une place dans le petit avion du major Hoenmanns. Perdu dans le
+  brouillard, l’appareil atterrit en catastrophe en Belgique et une partie des
+  documents tombe aux mains des autorités belges.
+
+  Dans cette branche, Reinberger regarde son billet déjà payé et refuse l’offre.
+
+  Il arrive à Cologne par le train.
+
+  Il faut éviter ici la causalité trop parfaite : le plan Manstein existait déjà
+  sous forme de propositions et l’importance exacte de l’incident de Mechelen dans
+  son adoption reste discutée. Mais sans compromission du plan initial, sans alerte
+  belge et sans réaction alliée observable à cette alerte, les adversaires de
+  Manstein disposent de meilleurs arguments pour conserver une offensive plus
+  conventionnelle centrée sur la Belgique.
+
+  Hitler écoute encore Manstein en février, mais Halder obtient un compromis moins
+  radical. Les Panzer ne sont pas massés avec la même audace dans les Ardennes et
+  Sedan n’est plus le centre de gravité absolu de l’offensive.
+
+  Le 10 mai, les armées françaises et britanniques entrent toujours en Belgique.
+  Cette fois, elles rencontrent effectivement l’essentiel de l’effort allemand. La
+  campagne devient une gigantesque bataille de rencontre plutôt que le piège
+  opératif qui coupe les meilleures armées alliées de la France.
+
+  Il n’est pas nécessaire que Gamelin devienne Napoléon. Il suffit que l’armée
+  française survive au mois de mai.
+
+  La France peut gagner la campagne de 1940 parce qu’un officier allemand utilise
+  le billet de train qu’il avait déjà acheté.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - militaire
+    - politique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

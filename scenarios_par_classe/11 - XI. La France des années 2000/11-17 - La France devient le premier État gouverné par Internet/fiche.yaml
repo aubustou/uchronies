@@ -1,0 +1,67 @@
+schema_version: 2
+numero: "11-17"
+slug: la-france-devient-le-premier-etat-gouverne-par-internet
+titre: La France devient le premier État gouverné par Internet
+resume: >-
+  Le 22 janvier 2007, un scandale fictif fédère Mandat commun, qui gagne les législatives et institutionnalise la participation en ligne. En 2012, la capture des circuits d’identité et de validation permet à des inconnus de diriger une partie de l’administration pendant treize jours, imposant une reconstruction des preuves et des recours.
+date_divergence: '2007-01-22'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: >-
+  À Paris, la publication des dossiers d’Arcueil le 22 janvier 2007 fédère des réseaux militants dans Mandat commun. Sa victoire aux législatives impose une cohabitation entre Nicolas Sarkozy et Étienne Kervadec. Les contributions citoyennes alimentent les travaux parlementaires, les ministres sont évalués et des enveloppes budgétaires sont soumises à consultation, sans remplacer les élections ordinaires. Le Passe citoyen simplifie les démarches mais concentre les correspondances d’identité et les procédures de reprise. Après l’élection de Kervadec à la présidence en 2012, des intrus exploitent la maintenance sous-traitée : résultats altérés, identifiants rendus inutilisables et fausses consignes appliquées du 12 au 24 novembre. La reconstruction mobilise registres locaux, copies indépendantes et avances sociales. En mars 2017, la participation subsiste avec des preuves alternatives et des recours renforcés, tandis que des dossiers restent litigieux et que les organisateurs du Bureau demeurent
+  inconnus.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XI
+  periode: La France des années 2000
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - politique
+  - institutionnelle
+  - infrastructurelle
+  - sociale
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Qui peut encore garantir un droit lorsque le circuit numérique chargé de le reconnaître devient l’instrument de sa suspension ?
+  singularite: >-
+    Une démocratie participative constitutionnelle est capturée par ses procédures de maintenance et d’identité, puis réparée par la pluralité des preuves et des responsabilités humaines.
+  conflit_structurant: >-
+    La simplicité d’un accès commun concentre le pouvoir de validation ; l’autonomie des services et les recours exigent des traces indépendantes, des moyens humains et du temps.
+  motifs:
+  - etat-et-impossible
+  - idee-devenue-institution
+  - la-reussite-comme-catastrophe
+relations:
+  variantes: []
+  scenarios_apparentes: []
+notes_conception: >-
+  La divergence est un événement fictif explicitement daté au chapitre I, et non la victoire électorale de juin 2007. Paris est le seul lieu de publication précisé : aucun siège de rédaction ni adresse ne peut être localisé. Le titre désigne une doctrine gouvernementale revendiquée, sans attribuer à la France l’invention des services publics numériques ou du vote par Internet. L’attribution existante de l’idée à ChatGPT est conservée.
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8567
+  longitude: 2.3519
+entites:
+  personnages:
+  - nicolas-sarkozy
+  - etienne-kervadec
+  - mireille-chastang
+  - lucien-rigal
+  - nadege-vautrin
+  - gerard-lachaume
+  - francoise-renaudin
+  personnages_libres:
+  - Saïd Berrached
+  organisations:
+  - mandat-commun
+  - orbe-services
+  - le-bureau
+  - cnil

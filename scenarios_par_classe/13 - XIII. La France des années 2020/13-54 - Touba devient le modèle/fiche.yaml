@@ -1,0 +1,61 @@
+schema_version: 2
+numero: "13-54"
+slug: touba-devient-le-modele
+titre: Touba devient le modèle
+resume: Le 18 octobre 2027, Bassirou Diomaye Faye renonce à un décret spécial pour Touba et lance un régime commun de municipalités à charte. La ville mouride devient le laboratoire d’un pluralisme territorial où droits individuels, services publics et pouvoir confrérique doivent demeurer distincts.
+date_divergence: '2027-10-18'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Après des inondations et des évacuations sans recours clair à Touba, Bassirou Diomaye Faye refuse un décret d’exception et
+  annonce une loi organique ouverte à tout territoire répondant aux mêmes conditions. La première Charte de Touba associe la
+  municipalité, la confrérie mouride et l’État pour organiser les services urbains, le Magal et le patrimoine, sans céder la
+  justice, la police, l’état civil ou les droits constitutionnels. Les recours, les budgets publics et les élections transforment
+  l’autorité morale en pouvoir discutable ; Tivaouane puis Médina Baye réclament des dispositifs distincts. En 2043, le Sénégal
+  n’est ni théocratique ni uniforme : Touba demeure l’exemple imparfait d’une coopération territoriale révisable, tenue par
+  l’égalité des habitants et par les responsabilités nationales.
+lieux_divergence:
+  - nom: Touba, Sénégal
+    commune: Touba
+    pays: Sénégal
+    latitude: 14.85
+    longitude: -15.88333
+entites:
+  personnages:
+    - bassirou-diomaye-faye
+    - cheikh-ahmadou-bamba
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - institutionnelle
+  - politique
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Une République laïque peut-elle donner un cadre public à une autorité religieuse territoriale sans transformer les habitants
+    en sujets de cette autorité ?
+  singularite: >-
+    Le récit ne traite pas Touba comme une enclave : il suit, sur seize ans, la conversion d’arrangements confrériques implicites
+    en compétences municipales contrôlées, contestables et révisables.
+  conflit_structurant: >-
+    La reconnaissance de la capacité d’organisation mouride améliore les services et la responsabilité publique, mais elle ne
+    reste légitime qu’en préservant des recours, des budgets séparés et une sortie réelle pour les habitants.
+  motifs:
+    - idee-devenue-institution
+    - centre-contre-peripherie
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - l-esplanade-devient-un-condominium-sacre
+apport_original: Explorer une autonomie confessionnelle urbaine reconnue par un État laïque sans la réduire à une sécession.

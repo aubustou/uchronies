@@ -1,0 +1,13 @@
+schema_version: 2
+numero: "7-195"
+slug: les-tetracyclines-arrivent-pendant-la-guerre
+titre: Les tétracyclines arrivent pendant la guerre
+resume: En 1942, la recherche américaine sur les microorganismes du sol isole un antibiotique de la famille des tétracyclines. La guerre accélère son industrialisation, ses usages et les résistances.
+date_divergence: '1942'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1942, des programmes américains stimulés par les premiers succès de la pénicilline isolent un composé de la famille des tétracyclines et démontrent son activité contre un ensemble d’infections plus large que celui traité par la pénicilline.
+notes_conception: Pas de molécule magique — industrialisation, toxicité, dosage et résistances exigent des essais. La guerre apporte patients, laboratoires, fermentation et besoins tropicaux ; l’usage humain, vétérinaire et agricole commence plus tôt, avec des résistances comme contre-effet majeur.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: speculative, echelle: mondiale, dominantes: [scientifique, sociale, militaire, economique], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}

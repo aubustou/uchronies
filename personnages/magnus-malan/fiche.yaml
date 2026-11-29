@@ -1,0 +1,10 @@
+schema_version: 1
+slug: magnus-malan
+nom: 'Magnus Malan'
+fictif: false
+nom_de_tri: 'Malan, Magnus'
+qualite: 'Général et ministre sud-africain de la Défense de 1980 à 1991'
+naissance: '1930'
+mort: '2011'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Magnus_Malan

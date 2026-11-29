@@ -1,0 +1,51 @@
+schema_version: 2
+numero: "1-86"
+slug: le-lucay-gallo-romain
+titre: Le Luçay gallo-romain
+resume: >-
+  Vers le milieu du Ier siècle, les autorités romaines font de Luçay-le-Mâle un
+  vicus métallurgique. Routes, bas-fourneaux et traditions corporatives donnent
+  au bourg une profondeur historique inhabituelle pour le Berry.
+date_divergence: '0050'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers le milieu du Ier siècle de notre ère, les autorités romaines de la Gaule
+  exploitent systématiquement les ressources en minerai de fer et en eau du
+  territoire correspondant aujourd’hui à Luçay-le-Mâle, où des traces
+  d’occupation gallo-romaine sont notamment signalées à Charnay. Au lieu d’un
+  domaine rural dispersé dans la vallée du Modon, elles y établissent un vicus
+  métallurgique doté de bas-fourneaux, d’ateliers et d’une liaison routière
+  permanente avec les principaux marchés de la région, faisant de Luçay un centre
+  régional du travail du fer qui survit à la fin de l’Empire.
+notes_conception: |-
+  L’enjeu est d’explorer une continuité de quinze siècles, non d’attribuer à un
+  vicus antique des capacités industrielles anachroniques. Le bourg médiéval ne
+  se constitue plus autour d’un château sur un territoire presque vierge : il
+  hérite d’une agglomération, de voies de circulation, de déchets métallurgiques
+  et peut-être d’une identité corporative très ancienne.
+
+  Examiner la viabilité des ressources locales, les débouchés du fer et les
+  formes de survie possibles pendant l’Antiquité tardive. Mesurer ensuite les
+  effets d’un héritage artisanal persistant sur les forges de l’Ancien Régime,
+  les carrières, le réseau de peuplement et la mémoire locale.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - economique
+    - infrastructurelle
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

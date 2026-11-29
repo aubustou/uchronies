@@ -1,0 +1,35 @@
+schema_version: 2
+numero: "13-56"
+slug: la-belgique-se-donne-une-chambre-tiree-au-sort
+titre: La Belgique se donne une chambre tirée au sort
+resume: La Belgique fédérale généralise l’expérience d’Ostbelgien, créant une seconde légitimité démocratique face aux élus.
+date_divergence: '2027'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le dispositif permanent de la Communauté germanophone d’Ostbelgien convainc la Belgique fédérale de créer une chambre citoyenne
+  tirée au sort, chargée de proposer, d’amender et de suivre certaines politiques. Les élections ne disparaissent pas. Mais deux
+  légitimités démocratiques commencent à se répondre : les députés affirment avoir été élus ; les citoyens tirés au sort répondent
+  qu’ils ressemblent davantage au pays réel. Les Pays-Bas puis l’Union européenne observent et imitent l’expérience. Ce qui devait
+  corriger la démocratie représentative devient le grand conflit constitutionnel du milieu du siècle.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Ne pas opposer tirage au sort et élections, mais organiser leur rivalité durable comme deux sources de représentation.

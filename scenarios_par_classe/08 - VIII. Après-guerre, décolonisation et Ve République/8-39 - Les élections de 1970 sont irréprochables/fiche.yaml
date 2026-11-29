@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "8-39"
+slug: les-elections-de-1970-sont-irreprochables
+titre: Les élections de 1970 sont irréprochables
+resume: Pas de récit puissant de fraude autour de Rojas Pinilla.
+date_divergence: '1970'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  L’élection présidentielle colombienne de 1970 est organisée et dépouillée de manière suffisamment transparente pour qu’aucun camp ne puisse durablement imposer le récit d’une victoire volée à Gustavo Rojas Pinilla.
+notes_conception: Retirer au futur M-19 l’un de ses mythes fondateurs.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

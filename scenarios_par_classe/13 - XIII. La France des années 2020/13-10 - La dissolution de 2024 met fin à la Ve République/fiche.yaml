@@ -1,0 +1,81 @@
+schema_version: 2
+numero: "13-10"
+slug: la-dissolution-de-2024-met-fin-a-la-ve-republique
+titre: La dissolution de 2024 met fin à la Ve République
+resume: >-
+  Le 23 juillet 2024, Emmanuel Macron nomme Lucie Castets à Matignon. Les censures successives
+  et les budgets provisoires imposent finalement une révision qui remplace la censure simple
+  par l'obligation de proposer un gouvernement alternatif.
+date_divergence: '2024-07-23'
+precision_date: jour
+lieux_divergence:
+  - nom: Palais de l'Élysée, Paris, France
+    latitude: 48.8703
+    longitude: 2.3164
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le Nouveau Front populaire arrivé en tête des législatives de 2024 propose Lucie Castets
+  pour Matignon. Emmanuel Macron la nomme dès le 23 juillet, espérant qu'un gouvernement de
+  gauche sans majorité révélera ses contradictions. La Première ministre est renversée après
+  quelques semaines ; les gouvernements qui suivent échouent à faire voter un budget durable.
+  Les crédits provisoires permettent à l'État de tenir, mais ruinent les investissements et
+  transforment chaque motion de censure en vote sur l'existence même des services publics.
+  Après deux ans de crise, une convention institutionnelle puis un référendum installent une
+  censure constructive : renverser un gouvernement oblige désormais l'Assemblée à en désigner
+  un autre, avec son cadre budgétaire.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_revision: '2026-10-20'
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+editorial:
+  question_centrale: >-
+    Comment un État peut-il continuer à décider lorsque l'Assemblée sait renverser tous les
+    gouvernements mais ne sait pas encore en choisir un ?
+  singularite: >-
+    La crise constitutionnelle se mesure dans les crédits trimestriels, les marchés reportés
+    et les dépenses qu'aucune coalition n'accepte de financer ensemble.
+  conflit_structurant: >-
+    La protection contre un exécutif minoritaire devient elle-même une paralysie jusqu'à ce que
+    l'opposition soit tenue d'assumer le gouvernement qu'elle réclame.
+  motifs:
+    - etat-et-impossible
+    - ordre-et-liberte-liberte-et-ordre
+entites:
+  personnages:
+    - emmanuel-macron
+    - gabriel-attal
+    - francois-bayrou
+    - jordan-bardella
+    - marine-le-pen
+    - jean-luc-melenchon
+    - lucie-castets
+  personnages_libres:
+    - Maya Bérard
+    - Karim Habib
+    - Claire Derenne
+    - Élodie Marchal
+  organisations:
+    - assemblee-nationale
+    - senat
+    - conseil-constitutionnel
+    - nouveau-front-populaire
+relations:
+  variantes: []
+  scenarios_apparentes: []

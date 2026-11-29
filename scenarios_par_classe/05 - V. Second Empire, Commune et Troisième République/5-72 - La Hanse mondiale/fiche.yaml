@@ -1,0 +1,146 @@
+schema_version: 2
+numero: "5-72"
+slug: la-hanse-mondiale
+titre: La Hanse mondiale
+resume: >-
+  En 1866, Bismarck renonce à l’unification politique allemande et refonde une
+  Hanse commerciale et navale sous protection prussienne. En 1870, une dépêche
+  remaniée sur Heligoland menace de précipiter cette puissance des échanges
+  dans une confrontation avec la Grande-Bretagne.
+date_divergence: '1866'
+precision_date: annee
+lieux_divergence:
+  - nom: Berlin, Prusse (Allemagne actuelle)
+    latitude: 52.52
+    longitude: 13.41
+  - nom: Hambourg, Allemagne actuelle
+    latitude: 53.55
+    longitude: 9.99
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1866, après sa victoire sur l’Autriche, le ministre-président prussien
+  Otto von Bismarck renonce à constituer une Confédération d’Allemagne du Nord
+  destinée à préparer l’unification politique allemande. Convaincu par le
+  blocus maritime danois de 1864 que la puissance prussienne restera vulnérable
+  sans maîtrise des mers, il s’appuie sur Hambourg, Brême et Lübeck pour
+  refonder la Ligue hanséatique sous la forme d’une alliance commerciale,
+  navale et diplomatique placée sous protection prussienne. Il fait de la
+  Grande-Bretagne, plutôt que de la France, le principal rival de cette nouvelle
+  puissance, en exploitant notamment le ressentiment suscité par la place
+  prépondérante accordée à Wellington dans la mémoire de Waterloo, au détriment
+  de Blücher et de l’armée prussienne. En 1870, Bismarck provoque délibérément
+  une crise diplomatique avec Londres autour de la possession britannique
+  d’Heligoland, en manipulant la publication d’un échange diplomatique sur le
+  modèle de la dépêche d’Ems.
+notes_conception: |-
+  **Une autre construction allemande.** Explorer l’émergence d’une puissance
+  allemande structurée par les échanges, les compagnies maritimes, les banques,
+  les réseaux consulaires et les établissements commerciaux outre-mer, plutôt
+  que par l’unification territoriale. La Prusse conserve sa puissance militaire
+  continentale, tandis que les villes hanséatiques acquièrent une influence
+  économique et politique croissante. Cette réorientation doit néanmoins
+  préserver les intérêts industriels et douaniers des États allemands,
+  notamment ceux liés au Zollverein.
+
+  **La géographie comme contrainte fondamentale.** La nouvelle Hanse dispose
+  de Hambourg, Brême et des ports prussiens, mais reste vulnérable aux blocus.
+  Les communications baltiques dépendent des détroits danois, tandis que les
+  estuaires de l’Elbe, de la Weser et de l’Ems peuvent être surveillés par une
+  puissance maritime supérieure. Développer Wilhelmshaven, Emden, Kiel,
+  Stettin, Dantzig et les autres installations de la côte prussienne. Étudier
+  l’accélération du projet de canal reliant la mer du Nord à la Baltique,
+  ainsi que les tensions entre construction navale commerciale et militaire.
+
+  **La tentation territoriale.** La dépendance envers les débouchés maritimes
+  étrangers encourage les militaires prussiens à réclamer le contrôle des
+  côtes frisonnes néerlandaises, des embouchures du Rhin, de Rotterdam et
+  éventuellement d’Anvers. Ces ambitions se heurtent à la souveraineté des
+  Pays-Bas, à la neutralité belge et aux intérêts britanniques. Examiner les
+  divergences entre les négociants hanséatiques, favorables à l’ouverture
+  commerciale, et les militaires, tentés de garantir cette ouverture par la
+  conquête. Ne pas présupposer que l’annexion de nouveaux ports permettrait
+  de vaincre un blocus britannique.
+
+  **Waterloo et la construction d’un adversaire.** Bismarck exploite
+  politiquement la rivalité mémorielle entre Wellington et Blücher. La thèse
+  d’une victoire prussienne confisquée par les Britanniques doit être traitée
+  comme une construction nationaliste, non comme une vérité historique.
+  Étudier comment cette relecture de 1815 peut progressivement faire de
+  Londres l’adversaire symbolique d’une Allemagne dont le projet national
+  n’est plus principalement dirigé contre Paris.
+
+  **La dépêche d’Heligoland.** En 1870, une confrontation navale ou diplomatique
+  autour de cette possession britannique fournit à Bismarck l’occasion de
+  provoquer Londres. Comme lors de la dépêche d’Ems historique, il transforme
+  un échange diplomatique en affrontement d’honneur par une publication
+  soigneusement remaniée. Explorer les réactions du gouvernement Gladstone,
+  de l’opinion britannique, des villes hanséatiques et des États allemands.
+  Une déclaration de guerre britannique ne doit pas être considérée comme
+  automatique : les institutions parlementaires et l’ampleur réelle de
+  l’incident conditionnent l’escalade.
+
+  **Une guerre maritime asymétrique.** Si le conflit éclate, la Royal Navy
+  dispose d’une supériorité considérable. La Prusse peut défendre son territoire
+  continental, mais difficilement ses communications océaniques. Explorer une
+  guerre de blocus, des affrontements limités en mer du Nord, des opérations
+  contre Heligoland et la perturbation du commerce hanséatique mondial. La
+  survie de la ligue pourrait dépendre davantage de la diplomatie et de la
+  résistance économique que des victoires militaires.
+
+  **La place de la France.** L’absence de politique d’unification dirigée
+  contre la France remet en question les circonstances de la guerre
+  franco-prussienne de 1870. Napoléon III pourrait demeurer au pouvoir et
+  chercher à tirer avantage de la rivalité anglo-prussienne. Ne pas présupposer
+  une alliance franco-britannique : les ambitions françaises sur le Rhin,
+  le Luxembourg et la Belgique, ainsi que les rapports de Paris avec Londres,
+  compliquent les équilibres diplomatiques.
+
+  **Les conséquences à long terme.** Étudier l’apparition éventuelle d’un
+  militarisme naval allemand plusieurs décennies avant Guillaume II, une
+  course aux armements anticipée, le déplacement des ambitions coloniales
+  allemandes et une recomposition des alliances européennes. Le paradoxe
+  central réside dans le risque qu’une organisation créée pour développer
+  librement les échanges mondiaux soit entraînée dans une guerre dévastatrice
+  par la puissance militaire chargée de la protéger.
+
+  **Limite structurante.** Ne pas supposer que Bismarck abandonne spontanément
+  sa prudence diplomatique historique. Sa réorientation maritime doit produire
+  des avantages politiques identifiables, et sa provocation de 1870 doit
+  reposer sur un calcul plausible, éventuellement erroné, des réactions
+  britanniques.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - economique
+    - politique
+    - militaire
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - tragique
+editorial:
+  question_centrale: >-
+    Une ligue vouée au commerce mondial peut-elle survivre à la rivalité
+    navale de la puissance militaire chargée de la protéger ?
+  singularite: >-
+    Bismarck organise une puissance allemande autour des ports et des flux,
+    puis menace sa prospérité par une dépêche d’Heligoland dirigée contre
+    la Grande-Bretagne.
+  motifs:
+    - empire-des-flux
+    - centre-contre-peripherie
+    - idee-devenue-institution
+    - la-reussite-comme-catastrophe
+    - imitation-de-l-adversaire
+relations:
+  variantes: []
+  scenarios_apparentes: []

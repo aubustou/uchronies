@@ -1,0 +1,60 @@
+schema_version: 2
+numero: "5-12"
+slug: la-commune-choisit-la-liberte-pour-retablir-lordre
+titre: La Commune choisit la liberté pour rétablir l’ordre
+resume: >-
+  Le 28 mars 1871, la Commune refuse de devenir un gouvernement révolutionnaire central et impose des mandats révocables aux quartiers, aux ateliers et à la Garde nationale ; cette autonomie négociée évite la Semaine sanglante mais transforme durablement la République française.
+date_divergence: '1871-03-28'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 28 mars 1871, après que la Garde nationale a évité une fusillade contre des manifestants hostiles, le Conseil de la Commune refuse une Commission exécutive concentrée. Son « serment des mandats » place les délégués sous le contrôle des mairies, des ateliers et des bataillons. Paris ne prétend plus gouverner la France : il propose un pacte de libertés municipales qui, au prix de compromis sociaux et militaires, rend possible une paix négociée avec Versailles.
+lieux_divergence:
+- nom: Hôtel de Ville de Paris
+  commune: Paris
+  pays: France
+  latitude: 48.8566
+  longitude: 2.3522
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - sociale
+  - economique
+  - institutionnelle
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Une révolution peut-elle préserver sa liberté lorsqu’elle renonce à devenir un pouvoir central capable de tout décider ?
+  singularite: >-
+    La Commune survit non par une victoire militaire, mais par une procédure de mandats révocables qui rend une paix imparfaite politiquement possible.
+  conflit_structurant: >-
+    La décentralisation protège les habitants de l’arbitraire, mais elle ralentit la défense, la redistribution et les décisions qu’exigent les crises.
+  motifs:
+  - ordre-et-liberte-liberte-et-ordre
+  - centre-contre-peripherie
+entites:
+  personnages:
+  - adolphe-thiers
+  - eugene-varlin
+  - jules-valles
+  - leo-frankel
+  - louis-rossel
+  organisations:
+  - commune-de-paris
+  - garde-nationale
+  - assemblee-nationale
+relations:
+  variantes: []
+  scenarios_apparentes: []

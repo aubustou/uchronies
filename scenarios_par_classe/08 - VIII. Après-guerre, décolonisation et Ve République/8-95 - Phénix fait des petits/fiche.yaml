@@ -1,0 +1,61 @@
+schema_version: 2
+numero: "8-95"
+slug: phenix-fait-des-petits
+titre: Phénix fait des petits
+resume: >-
+  Le 12 mai 1977, la France remplace l’autorisation de Superphénix par la commande de deux réacteurs préindustriels dérivés de Phénix. La filière surgénératrice progresse par étapes, confrontée aux risques du sodium, au coût du cycle du combustible et à la concurrence des réacteurs à eau.
+date_divergence: '1977-05-12'
+precision_date: jour
+lieux_divergence:
+- nom: Marcoule, Gard, France
+  latitude: 44.14
+  longitude: 4.71
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En mai 1977, le gouvernement français décide de transformer le réacteur expérimental Phénix de Marcoule, dans le Gard, en modèle d’une filière de petites centrales surgénératrices produites en série. Mis en service industriel en juillet 1974, Phénix est un réacteur à neutrons rapides de 250 MW électriques, refroidi au sodium, destiné à démontrer la possibilité de mieux exploiter le combustible nucléaire. Au lieu d’autoriser directement la construction du réacteur Superphénix de 1 200 MW à Creys-Malville, le gouvernement confie au Commissariat à l’énergie atomique et à EDF la réalisation de deux réacteurs préindustriels dérivés de Phénix, dont les résultats doivent conditionner une production en série. La France privilégie ainsi la multiplication progressive d’installations éprouvées et perfectionnées plutôt que le passage immédiat à un surgénérateur géant.
+notes_conception: >-
+  - Divergence précise : le 12 mai 1977, date de l’autorisation historique de Superphénix, constitue un point de divergence particulièrement pertinent. Le programme de 1 200 MW est remplacé par un développement progressif fondé sur Phénix.
+
+  - Industrialisation : distinguer le réacteur expérimental de Marcoule d’un modèle reproductible industriellement. Deux nouvelles unités ne signifient pas une filière immédiatement rentable. Leur construction impose des modifications de conception, des procédures de sûreté standardisées et l’organisation d’une chaîne de fournisseurs.
+
+  - Économie du combustible : explorer la surgénération, le retraitement et le recyclage du plutonium, mais aussi les coûts et les installations nécessaires au fonctionnement d’un cycle fermé.
+
+  - Sécurité : le sodium liquide réagit violemment avec l’eau et l’air. Les risques de fuite, d’incendie, d’inspection des circuits et de maintenance doivent rester centraux. La multiplication des réacteurs peut multiplier les occasions d’incident autant qu’elle améliore l’expérience industrielle.
+
+  - Concurrence : confronter cette filière aux réacteurs à eau pressurisée déjà engagés dans le programme électronucléaire français. La réussite scientifique des surgénérateurs ne garantit pas leur compétitivité.
+
+  - Conséquences à explorer : exportations, coopération européenne, indépendance énergétique, débats antinucléaires, gestion du plutonium, évolution de la politique nucléaire française jusqu’au XXIe siècle.
+
+  - Limite : ne pas présenter Phénix comme une technologie dépourvue de défauts. L’histoire réelle a montré des difficultés importantes, notamment les anomalies de réactivité constatées en 1989-1990. La multiplication de réacteurs plus petits ne les fait pas automatiquement disparaître.
+
+
+  Le choix d’une étape intermédiaire possède un fondement historique : une commission d’enquête parlementaire a relevé que le passage direct de Phénix à Superphénix avait été contesté et qu’un palier d’environ 600 MW avait été envisagé.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - economique
+  - infrastructurelle
+  - politique
+  tonalites:
+  - ambigue
+editorial:
+  motifs:
+  - prototypes-reveles
+entites:
+  organisations:
+  - cea
+  - edf
+relations:
+  variantes: []
+  scenarios_apparentes: []

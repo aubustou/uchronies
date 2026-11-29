@@ -1,0 +1,35 @@
+schema_version: 2
+numero: "7-43"
+slug: la-nouvelle-caledonie-devient-larsenal-du-pacifique
+titre: La Nouvelle-Calédonie devient l’arsenal du Pacifique
+resume: Les réserves de nickel et la position de Nouméa conduisent les États-Unis à investir massivement dans l’île. Les troupes américaines y sont bientôt plus nombreuses que les habitants européens.
+date_divergence: '1942'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Les réserves de nickel et la position de Nouméa conduisent les États-Unis à investir massivement dans l’île. Les troupes américaines y sont bientôt plus nombreuses que les habitants européens.
+
+
+  Les autorités locales, les Kanaks, les gaullistes et les industriels du nickel négocient chacun avec Washington. En 1945, la Nouvelle-Calédonie dispose d’infrastructures militaires, d’une monnaie de fait américaine et d’un mouvement réclamant un statut de république associée du Pacifique.'
+publication:
+  format: scenario
+  statut: a_revoir
+  niveau_editorial: atelier
+  mise_en_avant: false
+revision:
+  categorie: format
+  problemes:
+  - "Le resume reprend mot pour mot le premier paragraphe de premisse_complete, au lieu de décrire le scénario réellement écrit."
+  - "Le classement se limite à la classe et à la période ; plausibilité, échelle, dominantes et tonalités manquent."
+  - "La fiche n'a ni lieux_divergence ni entites, alors que le récit nomme Nouméa et fait négocier des acteurs identifiables."
+  - "Le scénario n'a ni jaquette ni prompt de jaquette."
+  priorites:
+  - "Réécrire le resume d'après le texte, puis renseigner le classement complet, le lieu de divergence et les personnages décisifs."
+  - "Produire la jaquette et son prompt."
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []

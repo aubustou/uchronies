@@ -1,0 +1,6 @@
+schema_version: 1
+slug: inde
+nom: Inde
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Inde

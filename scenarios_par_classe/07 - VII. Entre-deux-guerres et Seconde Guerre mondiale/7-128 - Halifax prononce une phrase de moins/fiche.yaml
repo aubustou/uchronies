@@ -1,0 +1,65 @@
+schema_version: 2
+numero: "7-128"
+slug: halifax-prononce-une-phrase-de-moins
+titre: Halifax prononce une phrase de moins
+resume: >-
+  En mai 1940, Edward Halifax ne se retire pas de la succession de Chamberlain.
+  Devenu Premier ministre, il autorise une médiation italienne : la guerre à
+  l’Ouest s’achève et Hitler peut se tourner vers l’Union soviétique sans front
+  britannique.
+date_divergence: '1940-05-09'
+precision_date: jour
+lieux_divergence:
+  - nom: Londres, Royaume-Uni
+    latitude: 51.5072
+    longitude: -0.1276
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 9 mai 1940, lorsque Neville Chamberlain consulte ses principaux collègues
+  sur sa succession, Edward Halifax ne développe pas l’objection qui, dans notre
+  histoire, le conduit à s’écarter : il ne souligne pas qu’un Premier ministre
+  siégeant à la Chambre des lords serait handicapé pour conduire le gouvernement
+  en temps de guerre. Halifax était alors le favori d’une large partie de
+  l’establishment conservateur et c’est son retrait qui ouvre finalement la voie à
+  Churchill.
+
+  Le 10 mai, le roi appelle donc Halifax à former le gouvernement. Churchill
+  reçoit un grand ministère de guerre, mais n’en devient pas le chef. Lorsque la
+  situation française s’effondre et que l’armée britannique se retrouve enfermée
+  autour de Dunkerque, le débat qui eut réellement lieu à la fin de mai sur une
+  médiation italienne tourne autrement : Halifax, désormais Premier ministre,
+  autorise Mussolini à sonder Berlin sur les conditions d’une paix négociée.
+  Historiquement, Halifax défendit précisément cette possibilité tant que
+  l’indépendance britannique pouvait être garantie.
+
+  Hitler n’a pas besoin d’envahir l’Angleterre. Il lui suffit de proposer assez peu
+  pour que Londres puisse présenter la paix comme une sauvegarde de l’Empire :
+  évacuation de l’Europe continentale, reconnaissance des conquêtes allemandes,
+  restitution de quelques colonies, neutralité britannique. La guerre à l’Ouest
+  s’achève en 1940. L’Allemagne peut ensuite tourner l’essentiel de ses forces
+  contre l’Union soviétique sans front britannique, sans bataille d’Angleterre
+  prolongée et, surtout, sans îles Britanniques servant de gigantesque porte-avions
+  américain.
+
+  L’Axe ne gagne pas parce que Hitler devient plus intelligent. Il gagne parce que
+  Halifax ne prononce pas une phrase.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - militaire
+  tonalites:
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,32 @@
+schema_version: 2
+numero: "4-35"
+slug: bigorie-reste-dans-le-grenier
+titre: Bigorie reste dans le grenier
+resume: >-
+  En 1793, le propriétaire de la ferme réussit à convaincre les poursuivants qu’il est parti.
+date_divergence: '1793'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1793, le propriétaire de la ferme où se cache le député girondin Aubin Bigorie du Chambon réussit à convaincre ses poursuivants qu’il a déjà quitté Lubersac et Bigorie survit jusqu’à la chute de Robespierre.
+notes_conception: >-
+  Le point de divergence est un mensonge de quelques secondes ; la conséquence locale est une forte tradition républicaine autour du survivant.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

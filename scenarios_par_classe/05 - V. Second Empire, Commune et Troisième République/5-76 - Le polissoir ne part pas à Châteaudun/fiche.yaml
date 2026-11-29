@@ -1,0 +1,81 @@
+schema_version: 2
+numero: "5-76"
+slug: le-polissoir-ne-part-pas-a-chateaudun
+titre: Le polissoir ne part pas à Châteaudun
+resume: Le 18 septembre 1898, un cultivateur de Gohory refuse le transfert du polissoir à Châteaudun.
+  Son maintien sur place fait naître un atelier néolithique de référence, au prix d'un siècle de
+  négociations entre famille, commune et musée.
+date_divergence: '1898-09-18'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: À Gohory, le 18 septembre 1898, Désiré Huchereau refuse que le polissoir quitte
+  sa parcelle et autorise Émile Vannier à l'étudier sur place. Les sondages constituent progressivement
+  un dossier de fabrication d'outils néolithiques. Une convention privée en 1920, l'achat d'une petite
+  emprise par la commune en 1948 et la collaboration avec le musée assurent sa transmission jusqu'en
+  2020. Les collections réexaminées consolident certaines observations tout en réduisant les prétentions
+  du « type Gohory ». Le village garde la pierre, mais partage avec le musée les coûts, les archives
+  et les responsabilités d'un patrimoine peu touristique.
+notes_conception: 'Le 18 septembre 1898 est une date fictionnelle explicite du chapitre I, non la
+  date attestée d''un transport réel. L''année 1920 date la relance contractuelle. La parcelle est
+  fictive : le repère cartographique localise le bourg de Gohory, sans prétendre localiser le bloc.
+  La divergence de 1898 range le scénario en classe V, comme les autres divergences des années
+  1890 ; il y reçoit le numéro 576 à la place de l''ancien 100729 de classe VII. Les propriétaires, chercheurs et actes de cette branche sont inventés.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - scientifique
+  - institutionnelle
+  - culturelle
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  organisations:
+  - france
+  - commune-de-gohory
+  - societe-dunoise
+  - musee-des-beaux-arts-et-dhistoire-naturelle-de-chateaudun
+  - ministere-de-la-culture
+  lieux:
+  - gohory
+  - chateaudun
+  - eure-et-loir
+  personnages:
+  - desire-huchereau
+  - emile-vannier-gohory
+  - louis-fessard
+  - augustine-huchereau
+  - leon-huchereau
+  - roger-huchereau
+  - madeleine-huchereau
+  - andre-coudray-gohory
+  - sylvie-bellanger
+  - lucien-briere-gohory
+  personnages_libres:
+  - Jules Pichard
+lieux_divergence:
+- nom: Gohory, Eure-et-Loir (repère communal ; parcelle fictive)
+  latitude: 48.1672
+  longitude: 1.23
+editorial:
+  question_centrale: Qui doit payer et décider lorsqu'un objet privé devient un patrimoine commun
+    ?
+  singularite: Une pierre maintenue dans son champ produit un siècle de conventions, d'inventaires
+    et de corrections scientifiques, sans transformer la trajectoire nationale.
+  conflit_structurant: Le consentement des propriétaires et les contraintes agricoles affrontent
+    les exigences de conservation, d'accès public et de preuve scientifique.
+  motifs:
+  - gardiens-de-continuite
+  - idee-devenue-institution

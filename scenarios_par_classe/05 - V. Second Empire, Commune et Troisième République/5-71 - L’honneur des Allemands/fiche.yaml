@@ -1,0 +1,97 @@
+schema_version: 2
+numero: "5-71"
+slug: l-honneur-des-allemands
+titre: L’honneur des Allemands
+resume: >-
+  En juillet 1870, Guillaume Ier désavoue publiquement Bismarck pour son usage
+  de la dépêche d’Ems. L’indignation allemande contre la provocation ouvre une
+  crise politique intérieure, tandis que Napoléon III propose une médiation
+  sans compensation territoriale.
+date_divergence: '1870-07'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En juillet 1870, alors que la candidature d’un prince de Hohenzollern au trône
+  d’Espagne vient de provoquer une crise entre la France et la Prusse, Otto von
+  Bismarck publie une version abrégée et durcie de la dépêche d’Ems, relatant un
+  entretien entre le roi de Prusse Guillaume Ier et l’ambassadeur français
+  Vincent Benedetti. Destinée à pousser la France à déclarer la guerre et à
+  rassembler les États allemands derrière la Prusse, cette publication provoque
+  au contraire la colère de Guillaume, qui accuse son ministre d’avoir
+  instrumentalisé sa parole et compromis son honneur. Le roi fait publier le
+  compte rendu intégral et désavoue publiquement Bismarck. Dans les États
+  allemands, la révélation déclenche une indignation croissante contre les
+  dirigeants accusés de vouloir provoquer une guerre par une manipulation
+  déshonorante. Napoléon III renonce à l’escalade, reconnaît publiquement que
+  Guillaume n’a pas insulté la France et propose le concours diplomatique
+  français au règlement de la crise, en annonçant qu’il ne réclamera aucune
+  compensation territoriale. La tentative d’unification allemande par la guerre
+  ouvre ainsi une crise politique intérieure dont la France se propose de
+  faciliter la résolution.
+notes_conception: |-
+  - **Faire de l’honneur le moteur du retournement.** Guillaume ne devient ni
+    pacifiste ni démocrate : il refuse que son ministre utilise son autorité
+    pour produire une offense diplomatique et lui imposer une guerre. La
+    divergence décisive réside dans son désaveu public, qui rend la dénonciation
+    de Bismarck crédible auprès d’un public allemand peu disposé à croire Paris.
+
+  - **Respecter la nature de la dépêche.** Bismarck durcit l’effet du compte
+    rendu par ses coupes ; il n’invente pas entièrement l’entretien. Guillaume
+    avait autorisé une communication à la presse. Le conflit porte donc sur
+    l’usage politique de cette autorisation et sur la volonté de provoquer une
+    rupture, plutôt que sur la découverte d’un faux grossier.
+
+  - **Construire la propagation de la colère.** L’indignation ne gagne pas
+    uniformément les populations allemandes. Elle se diffuse par les journaux,
+    les assemblées, les associations et les réunions publiques. La défense de
+    Bismarck par une partie des dirigeants transforme progressivement une
+    affaire ministérielle en contestation des pratiques du pouvoir : pourquoi
+    les populations devraient-elles payer de leur sang une crise délibérément
+    aggravée ?
+
+  - **Donner plusieurs sens à l’opposition.** Les conservateurs défendent la
+    dignité du roi ; les libéraux réclament des garanties parlementaires ; les
+    démocrates contestent la diplomatie des princes ; les particularistes
+    allemands refusent la prépondérance prussienne. Leur accord sur la
+    condamnation de Bismarck masque des projets incompatibles.
+
+  - **Faire de l’aide française une offre crédible, puis un problème.**
+    Napoléon III commence par reconnaître l’honneur de Guillaume, abandonner
+    les exigences supplémentaires envers la Prusse et proposer une médiation
+    sans revendication territoriale. Il cherche néanmoins à préserver
+    l’influence française et à empêcher une coalition hostile. Toute aide
+    financière, tout soutien partisan ou toute intervention militaire risque
+    de ranimer le nationalisme antifrançais.
+
+  - **Placer le roi devant les conséquences de son geste.** Guillaume entend
+    reprendre la maîtrise de sa politique ; les contestataires réclament
+    bientôt un contrôle durable sur les décisions de guerre. La France peut
+    alors se retrouver sollicitée simultanément par un souverain qui veut
+    restaurer son autorité et par des opposants qui veulent la limiter.
+
+  - **Laisser ouverte la question de l’unité allemande.** La chute éventuelle
+    de Bismarck n’efface pas les aspirations nationales. Explorer une
+    unification parlementaire, une fédération plus équilibrée ou une réaction
+    autoritaire, sans considérer aucune issue comme acquise. Le cœur du
+    scénario est la lutte pour déterminer qui peut parler et agir au nom de
+    l’Allemagne.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

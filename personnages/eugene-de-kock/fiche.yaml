@@ -1,0 +1,9 @@
+schema_version: 1
+slug: eugene-de-kock
+nom: 'Eugene de Kock'
+fictif: false
+nom_de_tri: 'De Kock, Eugene'
+qualite: 'Officier de police sud-africain, commandant de l''unité de Vlakplaas'
+naissance: '1949'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Eugene_de_Kock

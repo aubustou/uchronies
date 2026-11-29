@@ -1,6 +1,6 @@
 # Vukadin Radulović
 
-Personnage fictif du scénario 534, né vers 1821 dans les environs de Čevo.
+Personnage fictif du scénario 5-34, né vers 1821 dans les environs de Čevo.
 Cultivateur, éleveur et transporteur occasionnel, il partage avec Stana les
 charges d'une maison rurale et les obligations de mobilisation.
 

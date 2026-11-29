@@ -1,0 +1,109 @@
+schema_version: 2
+numero: "7-4"
+slug: la-france-contre-attaque-sans-attendre
+titre: La France contre-attaque sans attendre
+resume: >-
+  Entre les deux guerres, la France cesse de faire de Verdun l’épouvantail
+  absolu de sa pensée militaire. En mai 1940, après Sedan, elle répond à une
+  percée qu’elle n’a pas prévue par des contre-attaques immédiates, risquées et
+  potentiellement coûteuses plutôt que par l’attente d’un front reconstitué.
+date_divergence: '1919'
+precision_date: annee
+lieux_divergence:
+  - nom: France
+    latitude: 46.2276
+    longitude: 2.2137
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Entre 1919 et 1939, la France tire de la Première Guerre mondiale une leçon différente de celle qui domine historiquement : Verdun et les grandes offensives meurtrières ne deviennent pas l’épouvantail absolu de la pensée militaire et politique française. L’armée, le gouvernement et une large partie de l’opinion acceptent qu’une guerre contre l’Allemagne puisse à nouveau provoquer de très lourdes pertes si celles-ci permettent de conserver l’initiative stratégique. Lorsque Maurice Gamelin prend le commandement des forces françaises à la veille de la Seconde Guerre mondiale, il dirige ainsi une armée dont la doctrine privilégie davantage la manœuvre, la contre-attaque immédiate et l’acceptation du risque opérationnel que la recherche d’une bataille méthodiquement préparée destinée à limiter les pertes.
+notes_conception: |-
+  ## Gamelin est le produit de cette France
+
+  La divergence doit dépasser Gamelin. Les écoles militaires des années 1920 et
+  1930 enseignent toujours l’importance du feu et de l’artillerie : les Français
+  ne deviennent pas magiquement des disciples de Guderian. Elles accordent
+  toutefois beaucoup plus de valeur à l’initiative des échelons subalternes,
+  aux réserves mobiles, aux rencontres imprévues et à l’exploitation rapide d’une
+  rupture. La bataille conduite historique perd donc son caractère presque
+  normatif, avec sa progression réglée, ses calendriers et sa centralisation du
+  commandement.
+
+  ## Le coût humain change de statut
+
+  Le changement le plus intéressant est psychologique : perdre 50 000 hommes
+  dans une opération qui échoue reste une catastrophe militaire ; les perdre
+  dans une opération nécessaire ne constitue plus, en soi, une catastrophe
+  nationale. Cela infléchit les décisions bien avant mai 1940. Pendant la drôle
+  de guerre, les projets offensifs sont étudiés avec beaucoup moins de
+  répugnance. L’offensive de la Sarre, en septembre 1939, peut devenir une
+  véritable opération plutôt qu’une avance extrêmement prudente, sans que les
+  difficultés matérielles françaises et les fortifications allemandes en fassent
+  automatiquement une marche triomphale vers le Rhin.
+
+  ## Attaquer avant d’être prêt
+
+  En mai 1940, cette mentalité produit surtout une différence essentielle : la
+  France accepte de contre-attaquer avant d’être prête. Une pénétration ennemie
+  n’attend plus que l’artillerie, les transmissions, les unités et les états-
+  majors aient reconstitué un dispositif parfait. Des formations peuvent recevoir
+  l’ordre de foncer vers un point de rupture avec ce qu’elles ont sous la main.
+  C’est précisément le type de situation dans lequel le système français
+  historique était mal à l’aise.
+
+  La gestion des réserves peut aussi changer. Gamelin avait engagé une grande
+  partie des meilleures forces mobiles vers la Belgique dans le cadre de la
+  manœuvre Dyle, tandis que les Allemands concentraient leur effort décisif dans
+  les Ardennes et à Sedan. Dans cette France, l’état-major peut vouloir conserver
+  derrière le front une masse de manœuvre véritablement sacrifiable : plusieurs
+  divisions blindées ou motorisées dont la fonction n’est pas de renforcer
+  méthodiquement une ligne, mais de se précipiter sur une crise et d’accepter de
+  se faire étriller pour ralentir une percée.
+
+  ## Brûler ses cartes pour garder le tempo
+
+  Il ne faut surtout pas transformer la prémisse en « la France devient
+  offensive, donc elle gagne ». Elle peut prendre des décisions plus dangereuses :
+  offensive prématurée contre la ligne Siegfried en 1939, bataille extrêmement
+  coûteuse en Belgique, ou contre-attaque blindée lancée trop tôt. Le scénario
+  devient intéressant parce que la France de 1940 ressemble moins à un homme qui
+  protège son capital et davantage à un joueur qui accepte de brûler ses cartes
+  pour conserver le tempo.
+
+  Le plan allemand de mai 1940 dépend non seulement de sa vitesse, mais aussi du
+  fait que la percée de Sedan provoque une désarticulation du système de
+  commandement français avant qu’une réaction cohérente puisse être montée. Ici,
+  les Allemands peuvent découvrir une chose qu’ils n’avaient pas vraiment prévue :
+  derrière Sedan, les Français ne cherchent pas immédiatement à reconstruire un
+  front. Ils attaquent.
+
+  Le cœur du scénario doit rester là, plutôt que dans une France qui aurait
+  anticipé exactement le plan Manstein. Elle se trompe peut-être exactement comme
+  historiquement, laisse les Allemands traverser les Ardennes, mais répond à la
+  catastrophe d’une manière complètement différente lorsque Sedan saute.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - militaire
+    - politique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  La victoire n’est pas présupposée : la bifurcation tient à la disposition
+  française à consentir des pertes pour reprendre le tempo, même au prix de
+  décisions opérationnelles plus téméraires et parfois pires.

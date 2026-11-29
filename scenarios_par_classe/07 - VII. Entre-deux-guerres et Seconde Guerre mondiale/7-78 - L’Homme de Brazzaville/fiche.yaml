@@ -1,0 +1,69 @@
+schema_version: 2
+numero: "7-78"
+slug: lhomme-de-brazzaville
+titre: L’Homme de Brazzaville
+resume: >-
+  En octobre 1940, de Gaulle ne repart pas de Brazzaville : l’AEF devient la
+  capitale provisoire de la France libre. L’Empire qui a soutenu la France ne
+  peut ensuite redevenir sans heurt une simple périphérie coloniale.
+date_divergence: '1940-10-27'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  À l’été 1940, l’Afrique équatoriale française commence à basculer. Le Tchad se rallie, puis le Cameroun et le Congo. Pour la première fois, de Gaulle possède non quelques bureaux londoniens mais un ensemble territorial continu, des administrations, des ressources et des hommes.
+
+  En octobre, il vient à Brazzaville créer le Conseil de défense de l’Empire.
+
+  Dans notre histoire, Londres reste son centre.
+
+  Ici, de Gaulle annonce qu’il ne repart pas.
+
+  Brazzaville devient la capitale provisoire de la France libre.
+
+  Les ambassades passent encore largement par Londres et les opérations navales dépendent des Alliés, mais les décisions françaises sont prises sur territoire français. Félix Éboué devient l’un des personnages centraux du régime. Fonctionnaires africains, soldats coloniaux et représentants des territoires ralliés voient fonctionner quotidiennement un État qui prétend devoir son existence à l’Empire.
+
+  En 1944, lorsque Paris est sur le point d’être libéré, une question devenue impossible à esquiver attend de Gaulle : peut-on demander à Brazzaville d’avoir été capitale de la France pendant quatre ans, puis lui expliquer qu’elle redevient une colonie ?
+notes_conception: |-
+  ### Principe
+
+  Cette uchronie consiste à prendre au sérieux ce qui s’est presque produit : le ralliement du Tchad, du Cameroun et du Congo donne à la France libre son premier socle territorial ; le Conseil de défense de l’Empire est créé à Brazzaville le 27 octobre 1940.
+
+  Brazzaville est le scénario majeur sur l’Empire. Il ne produit pas magiquement une décolonisation heureuse, mais rend le statu quo beaucoup plus difficile à restaurer. Félix Éboué devient presque nécessairement le numéro deux civil du gaullisme et des cadres africains entrent tôt dans l’administration centrale.
+
+  La conférence de Brazzaville de 1944 ne peut plus être une réflexion convoquée de l’extérieur sur l’avenir colonial : elle devient presque une assemblée constituante impériale, même si de Gaulle refuse encore l’indépendance. L’issue intéressante est une Union française fédérale plus sérieuse, avec des conflits constitutionnels plutôt que la fiction d’une souveraineté détenue par Paris seul.
+entites:
+  personnages:
+    - charles-de-gaulle
+    - felix-eboue
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Un Empire devenu capitale de la France peut-il ensuite redevenir une simple
+    périphérie administrative ?
+  singularite: >-
+    De Gaulle exerce quatre ans le pouvoir depuis Brazzaville et fait des agents
+    africains les participants quotidiens d’un État français en guerre.
+  conflit_structurant: >-
+    La légitimité impériale de la France libre rend la restauration coloniale
+    possible militairement, mais de moins en moins soutenable politiquement.
+  motifs: []

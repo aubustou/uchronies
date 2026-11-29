@@ -1,0 +1,73 @@
+schema_version: 2
+numero: "3-123"
+slug: les-etats-de-trois-semaines
+titre: Les États de trois semaines
+resume: >-
+  En 1774, Louis XVI reçoit la conception de la prérogative royale de Charles
+  Ier d'Angleterre. Contraint de convoquer les États généraux pour obtenir de
+  l'argent, il les renvoie dès qu'ils subordonnent l'impôt à des garanties. La
+  Couronne perd alors l'assemblée dont son crédit avait besoin.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI hérite de la dette de la monarchie
+  française et des conflits entre la Couronne et les parlements. Il reçoit la
+  conception de la prérogative royale de Charles Ier d'Angleterre, qui convoqua
+  le Parlement en 1640 faute d'argent pour la guerre contre les Écossais et mit
+  fin à sa session en moins d'un mois. Louis XVI considère que des États
+  généraux convoqués pour accorder des ressources outrepassent leur mandat dès
+  qu'ils subordonnent l'impôt à des garanties politiques.
+notes_conception: |-
+  - Procéder à une greffe de conception politique au 10 mai 1774. Louis XVI ne connaît ni Charles Ier, ni la Petition of Right, ni les guerres des Trois Royaumes. Il partage la conviction qu'accorder l'impôt relève du devoir des représentants, tandis que conditionner cet accord porte atteinte à une prérogative royale antérieure à leur réunion.
+  - Ne pas convoquer nécessairement les États généraux en 1789. La crise du crédit, une guerre ou l'échec successif des ministres peut forcer le roi à les réunir plus tôt. Leur durée de trois semaines doit résulter d'un calendrier précis : ouverture, vérification des pouvoirs, présentation des besoins, formulation des garanties et décision de renvoi.
+  - Les députés ne commencent pas tous en révolutionnaires. Beaucoup viennent avec mandat de trouver de l'argent à la Couronne, de consentir un impôt ou de consolider une dette. C'est le refus royal d'associer ces ressources à des comptes, à une durée ou à une périodicité des États qui peut leur faire conclure que le crédit exige désormais un contrôle politique.
+  - L'épreuve commence lorsque le roi se prive lui-même de l'assemblée dont dépend son crédit. Une dissolution peut préserver sa prérogative sur le papier tout en faisant monter le taux des emprunts, suspendre les souscriptions et pousser des créanciers à demander quelles recettes seront légalement affectées au remboursement.
+  - Faire partir la rupture des provinces et des bureaux autant que de Paris. Des députés rentrés chez eux publient leurs demandes, les états provinciaux conditionnent des avances, des cours refusent d'enregistrer de nouveaux édits et des villes organisent entre elles le crédit que la Couronne ne parvient plus à garantir.
+  - Construire le contrepoint avec Guillaume III sans importer l'histoire anglaise. Là où le roi constitutionnel par intérêt accepte de limiter la Couronne en échange du consentement fiscal et d'un crédit solide, ce Louis XVI interprète le même marché comme une usurpation. Son refus peut conserver davantage de pouvoir immédiat et détruire l'instrument financier qui devait le rendre effectif.
+  - Le premier refus fiscal sérieux fournit le test commun : après le renvoi des États, qui peut lever l'impôt, obtenir du crédit et faire exécuter une décision ? Le roi peut recourir à des édits, à des avances de financiers et aux intendants, mais chacun doit savoir si les parlements enregistreront, si les contribuables paieront et si les prêteurs renouvelleront leurs fonds.
+  - Ne pas conclure automatiquement à une guerre civile anglaise en France. Le roi peut rappeler les mêmes États, en convoquer d'autres selon de nouvelles règles, négocier séparément avec les ordres ou obtenir une ressource provisoire. Chaque expédient doit cependant modifier les conditions de la convocation suivante et la confiance accordée à sa parole.
+  - Jusqu'en 1815 au plus tard, suivre une monarchie qui peut rester juridiquement absolue tout en perdant la capacité matérielle de décider. La rupture décisive n'est pas forcément la chute du trône, mais le moment où créanciers, provinces et administrations agissent comme si l'assentiment royal ne suffisait plus à rendre une décision exécutable.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - economique
+    - sociale
+  tonalites:
+    - tragique
+    - ambigue
+entites:
+  personnages:
+    - louis-xv
+    - louis-xvi
+    - charles-ier-d-angleterre
+  organisations:
+    - parlement-de-paris
+    - etats-generaux
+  lieux:
+    - chateau-de-versailles
+    - hotel-des-menus-plaisirs
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Opposer directement besoin de crédit et conception absolue de la prérogative :
+  le roi renvoie l'assemblée qui lui refuse un impôt sans garanties, sauve en
+  apparence son autorité et découvre que cette autorité ne suffit plus à faire
+  prêter ni payer.

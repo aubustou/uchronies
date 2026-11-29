@@ -1,0 +1,74 @@
+schema_version: 2
+numero: "8-85"
+slug: le-taon-pique-le-marche-de-l-otan
+titre: Le Taon pique le marché de l’OTAN
+resume: >-
+  En 1958, les pays européens engagés dans le programme de chasseur léger de
+  l’OTAN retiennent le Breguet Taon après réexamen de la sélection. Sa mise en
+  série devient une épreuve de partage industriel et d’équipement commun.
+date_divergence: '1958'
+precision_date: annee
+lieux_divergence:
+  - nom: Paris, France — siège de l’OTAN à cette date
+    latitude: 48.86
+    longitude: 2.35
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1958, à la suite d’un réexamen du concours de chasseur léger d’appui
+  tactique de l’OTAN, les pays européens engagés dans le programme retiennent
+  le Breguet Br.1001 Taon, prototype français ayant volé en juillet 1957, et
+  négocient des commandes accompagnées d’un partage de sa production. Dans
+  l’histoire réelle, la sélection avait bénéficié au Fiat G.91 italien. Le
+  soutien français et l’accord de partenaires sur les licences de fabrication
+  donnent cette fois au Taon les moyens d’achever sa mise au point puis
+  d’entrer en série, avec l’ambition d’en faire un appareil d’appui commun.
+notes_conception: |-
+  Les évaluations du concours ont lieu en 1957. Pour conserver la divergence
+  proposée en 1958, poser explicitement un réexamen de la sélection, plutôt
+  que déplacer les essais historiques d’une année.
+
+  L’OTAN ne dispose pas d’un achat unique qui imposerait automatiquement
+  l’appareil à toutes les armées. Identifier les premiers clients, leurs
+  commandes et les engagements qui financent l’outillage. Conserver une
+  opposition italienne et la possibilité que certains pays choisissent un
+  autre avion.
+
+  Explorer la coopération industrielle européenne, les licences, la fourniture
+  des réacteurs et le partage du soutien. La vitesse du prototype ne dispense
+  pas d’achever les essais d’armement, d’évaluer l’entretien et de maîtriser
+  le coût par appareil.
+
+  Suivre la place nouvelle de Breguet dans les avions de combat et les effets
+  sur ses rapprochements industriels ultérieurs. Le succès d’une cellule
+  française peut aussi rendre sa production dépendante de décisions prises
+  par plusieurs États partenaires.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - militaire
+    - economique
+    - politique
+    - institutionnelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Un avion commun peut-il rapprocher les armées européennes lorsque
+    chacun de ses acheteurs exige sa part de production et de décision ?
+  singularite: >-
+    Le Taon devient un programme industriel multinational dont le véritable
+    concours commence avec les négociations de commandes et de licences.
+  motifs:
+    - prototypes-reveles
+relations:
+  variantes: []
+  scenarios_apparentes: []

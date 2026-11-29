@@ -1,0 +1,38 @@
+schema_version: 2
+numero: "7-141"
+slug: vous-avez-entendu
+titre: Vous avez entendu ?
+resume: >-
+  Grâce à une BBC plus insistante, une part bien plus large de la France entend
+  directement l’appel du 18 Juin et découvre aussitôt de Gaulle comme acteur
+  politique.
+date_divergence: '1940-06-18'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 18 juin 1940, la BBC annonce à plusieurs reprises dans ses émissions
+  francophones l’intervention du général Charles de Gaulle, lui accorde un
+  horaire de forte audience et rediffuse son appel plusieurs fois dans la soirée
+  et le lendemain. Une fraction beaucoup plus importante de la population
+  française et des militaires en cours de démobilisation entend ainsi directement
+  son invitation à poursuivre la guerre.
+notes_conception: >-
+  Éviter l’équation simpliste « plus d’auditeurs, donc une armée de Français
+  libres » : les départs restent matériellement difficiles, mais de Gaulle existe
+  immédiatement dans le débat métropolitain et Vichy doit lui répondre.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes: [politique, culturelle, militaire]
+  tonalites: [ambigue]
+relations:
+  variantes: []
+  scenarios_apparentes: []

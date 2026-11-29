@@ -2,7 +2,7 @@ id: evangiles-divergents
 type: miroir
 titre: Les Évangiles divergents
 question: Quelle Église naît lorsque la mémoire de Jésus change avant d’être fixée ?
-resume: Trente divergences sur Jésus, ses témoins et la transmission de sa parole ouvrent plusieurs christianismes possibles.
+resume: Quarante-cinq divergences sur Jésus, ses témoins et la transmission de sa parole ouvrent plusieurs christianismes possibles.
 niveau_editorial: atelier
 redirections:
 - evangiles-divergents
@@ -67,3 +67,33 @@ membres:
   role: Un chat familier entre dans la mémoire des gestes quotidiens de Jésus et de l’accueil des malades.
 - scenario: selon-la-perruche
   role: Une question répétée par la perruche devient un rite de table pour les absents, de la Galilée à la vallée du Rhône.
+- scenario: la-paque-de-l-exile
+  role: L’exil remplace la crucifixion, maintient Jésus en Galilée et oblige ses disciples à répondre pour la première fois en son absence.
+- scenario: la-seconde-nuit
+  role: La survie de Jésus pendant le sabbat transforme l’attente en temps d’action et fait d’un condamné gracié le premier témoin revenu auprès de lui.
+- scenario: les-anges-ne-le-retiennent-pas
+  role: La mort au sommet du Temple transforme le refus de tenter Dieu en réponse fondatrice à l’absence des anges pendant la Passion.
+- scenario: comme-jean
+  role: La décapitation de Jésus fait d’un ancien disciple de Jean le dépositaire du savoir concret nécessaire pour ensevelir un second maître.
+- scenario: chacun-son-tour
+  role: Le port collectif de la croix transforme une aide ambiguë au supplice en coutume où le porteur conserve le droit de demander la relève.
+- scenario: les-douze-du-pays
+  role: Douze voisins païens portent la parole d’un maître juif et doivent ensuite accueillir les Juifs qui rejoignent leur mouvement.
+- scenario: les-douze-du-bout-du-monde
+  role: Douze étrangers repartent vers leurs pays et font de la transmission chrétienne un réseau de lettres, de langues et de retours.
+- scenario: aucun-signe-ne-leur-sera-donne
+  role: L’absence de miracles oblige les témoins à transmettre une parole dont les effets se mesurent aux vies reprises plutôt qu’aux corps guéris.
+- scenario: les-douze-epees
+  role: Douze disciples armés obéissent à l’ordre de déposer leurs épées et doivent décider après Pâques lequel des deux gestes transmettre.
+- scenario: oui-c-est-lui
+  role: Un passant reconnaît innocemment Jésus et laisse aux disciples la mémoire d’une arrestation que personne n’a eu besoin de trahir.
+- scenario: je-suis-la
+  role: Une réponse divine qui n’empêche pas la mort transforme cinq mots entendus au Golgotha en geste de présence auprès des mourants.
+- scenario: le-fils-des-maries-de-cana
+  role: Le fils de Jésus et de Marie de Magdala grandit entre l’attente du retour de son père et l’autorité que les communautés projettent sur lui.
+- scenario: la-reputation-de-marie-de-magdala
+  role: Une homélie distingue Marie de Magdala de la pécheresse de Luc et fait de son soutien matériel le modèle d’une charge paroissiale féminine.
+- scenario: les-maries-de-cana
+  role: Le mariage de Jésus et de Marie de Magdala donne au signe de Cana une mémoire conjugale et à l’annonce pascale la question du retour à la maison.
+- scenario: dis-seulement-une-parole
+  role: Une méthode grecque donne aux paroles de Jésus un pouvoir imparfait sur les convergences et transforme une phrase de la Passion en condamnation indéfinie.

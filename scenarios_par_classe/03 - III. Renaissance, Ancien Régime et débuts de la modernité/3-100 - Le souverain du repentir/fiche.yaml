@@ -1,0 +1,52 @@
+schema_version: 2
+numero: "3-100"
+slug: le-souverain-du-repentir
+titre: Le souverain du repentir
+resume: >-
+  Louis XVI reçoit la philosophie morale de l’Ashoka d’après le Kalinga et fait de
+  la réduction des souffrances, de la modération pénale et de la paix des
+  principes de gouvernement.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, Louis XVI hérite de la couronne de France avec la philosophie
+  morale, le souci du bien-être des êtres vivants et la réticence à employer la
+  violence qui caractérisèrent Ashoka après sa conquête sanglante du Kalinga.
+  Alors que la monarchie possède une puissante armée, des colonies et un appareil
+  judiciaire sévère, il fait de la réduction des souffrances humaines, de la
+  modération des châtiments et de la recherche de solutions pacifiques des
+  principes fondamentaux de son gouvernement.
+notes_conception: |-
+  Ashoka n’avait ni dissous ses armées ni renoncé à toute coercition. La guerre
+  d’indépendance américaine place donc le roi devant un dilemme réel : soutenir
+  un peuple insurgé, affaiblir la Grande-Bretagne et éviter lui-même la guerre ne
+  sont pas des objectifs parfaitement compatibles.
+
+  La traite, l’esclavage colonial et la peine doivent être examinés sans supposer
+  un abolitionnisme moderne automatique. Le pouvoir moral doit aussi décider ce
+  qu’il fait lorsque ses sujets refusent ses injonctions vertueuses.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - politique
+    - sociale
+    - religieuse
+    - militaire
+  tonalites:
+    - optimiste
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

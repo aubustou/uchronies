@@ -1,0 +1,72 @@
+schema_version: 2
+numero: "3-144"
+slug: le-roi-se-souviendra-de-vos-noms
+titre: Le roi se souviendra de vos noms
+resume: >-
+  En 1774, Louis XVI maintient la réforme Maupeou et saisit les biens de
+  magistrats qui en réclament publiquement la révocation. La peur fait taire les
+  protestations, puis gagne les prêteurs de la Couronne et rapproche des élites
+  que le roi croyait avoir soumises séparément.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI succède à Louis XV avec le
+  tempérament politique de Vlad III Țepeș, prince de Valachie au XVe siècle. Il
+  hérite d'une monarchie endettée et de la réforme du chancelier Maupeou, qui a
+  écarté les anciens magistrats du parlement de Paris en 1771. Alors que le
+  Louis XVI historique les rappelle en novembre 1774, ce roi maintient leur
+  éviction et fait saisir les biens de plusieurs magistrats qui en réclament
+  publiquement la révocation. Pour lui, contester une décision de la Couronne
+  est un acte de déloyauté qui doit coûter à celui qui s'y risque.
+notes_conception: |-
+  - Procéder à une greffe de tempérament politique au 10 mai 1774. Louis XVI conserve son identité, son éducation et les institutions françaises ; il ne connaît ni Vlad III Țepeș ni la Valachie du XVe siècle. La violence transposée passe d'abord par les charges, les biens, les procédures et la réputation, non par la reproduction littérale des supplices associés à Vlad.
+  - Au début, la politique fonctionne. Des familles retirent leurs protestations pour sauver leurs biens. Le roi prend leur silence pour un ralliement, tandis que ses ministres découvrent qu'il devient difficile de lui rapporter une objection sans exposer celui qui l'a formulée.
+  - La peur finit par atteindre le crédit. Les prêteurs voient qu'une querelle politique peut emporter une fortune ; certains exigent davantage de garanties ou refusent de renouveler leurs avances. La Couronne obtient plus vite l'obéissance de ses officiers et trouve moins facilement l'argent pour les payer.
+  - La rupture peut venir de gens qui tiennent à la monarchie. Des magistrats, des nobles et des financiers se retrouvent autour d'une exigence commune : pour continuer à servir et à financer la Couronne, ils veulent une autorité capable de protéger leurs personnes et leurs biens contre une décision du roi lui-même.
+  - Conserver une scène où un ministre apporte la liste des familles qui ont retiré leur protestation, puis celle des prêteurs qui refusent de renouveler leurs avances. Le roi reconnaît plusieurs noms. Ce recoupement doit matérialiser le passage de la soumission apparente à la coalition.
+  - Distinguer les violences attestées de Vlad, leur amplification dans les récits hostiles et la logique politique que la prémisse lui prête. Ne pas réduire son règne à une légende noire tenue pour transparente.
+  - Le récit et son état final doivent s'arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - economique
+    - sociale
+  tonalites:
+    - tragique
+    - ambigue
+entites:
+  personnages:
+    - louis-xv
+    - louis-xvi
+    - rene-nicolas-de-maupeou
+  organisations:
+    - parlement-de-paris
+    - conseil-du-roi
+    - caisse-d-escompte
+  lieux:
+    - chateau-de-versailles
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Relier directement la terreur politique au crédit monarchique : en faisant
+  payer personnellement toute objection, le roi obtient le silence des élites,
+  puis rend nécessaire leur coalition pour que leurs biens puissent de nouveau
+  garantir les avances dont la Couronne dépend.

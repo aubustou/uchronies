@@ -1,0 +1,60 @@
+schema_version: 2
+numero: "1-154"
+slug: le-cheval-du-samaritain
+titre: Le cheval du Samaritain
+resume: >-
+  Vers l’an 30, Jésus parcourt la Galilée sur le cheval de sa famille. Après
+  avoir transporté un blessé jusqu’à une auberge, il donne sa propre place au
+  Samaritain de la parabole, puis entre à Jérusalem sur la même monture.
+date_divergence: '0030'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 30, en Galilée, Jésus de Nazareth parcourt à cheval les villages où il
+  annonce le Royaume de Dieu. Avant son départ de Nazareth, Marie lui a donné le
+  cheval de la famille, qu’il soigne lui-même. Un jour, sur la route de Jéricho à
+  Jérusalem, Jésus trouve un inconnu blessé, le hisse en selle et tient la bride
+  jusqu’à une auberge. Dans l’Évangile selon Luc, Jésus raconte une parabole où
+  un Samaritain porte ainsi secours à un voyageur. Dans cette version, il tire la
+  parabole de sa propre expérience, mais donne au Samaritain la place qu’il a
+  lui-même tenue. Quelques jours plus tard, lorsqu’il entre à Jérusalem pour la
+  Pâque, Jésus monte le cheval sur lequel il a transporté le blessé.
+notes_conception: |-
+  Le cheval donne à Jésus une liberté que ses disciples n’ont pas. Il peut aller voir un malade à deux villages de là et rentrer avant la nuit. Dès que cela se sait, on vient le chercher. Un matin, deux familles l’attendent devant la même porte. C’est Pierre qui doit expliquer à la seconde pourquoi Jésus est parti avec la première. Le soir, il lui demande de lui apprendre à monter.
+
+  Je garderais surtout le blessé. Encore mal remis, il assiste à l’entrée de Jésus dans Jérusalem depuis le seuil d’une maison. Il reconnaît d’abord le cheval, puis l’homme qui le monte. Ses voisins étendent leurs manteaux sur le chemin. Lui demande à sa fille d’apporter un seau d’eau : il se rappelle la montée depuis Jéricho et la sueur de la bête sous sa main.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - sociale
+  - culturelle
+  tonalites:
+  - ambigue
+  - optimiste
+entites:
+  personnages:
+  - jesus
+  - marie-mere-de-jesus
+  - pierre
+  lieux:
+  - galilee
+  - jerusalem
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - le-samaritain-presente-la-note
+apport_original: >-
+  Donner à la parabole une origine vécue sans laisser Jésus s’en attribuer le
+  mérite : le cheval relie le secours anonyme, les déplacements inégaux du
+  ministère et l’entrée à Jérusalem sous le regard du blessé qui reconnaît
+  d’abord la monture.

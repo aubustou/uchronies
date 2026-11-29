@@ -1,0 +1,38 @@
+schema_version: 2
+numero: "7-166"
+slug: mittelhauser-tient-le-levant
+titre: Mittelhauser tient le Levant
+resume: >-
+  Mittelhauser ne revient pas sur sa parole de juin 1940 : l’armée du Levant
+  poursuit la guerre aux côtés des Britanniques au lieu de devenir vichyste.
+date_divergence: '1940-06-25'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 25 juin 1940, le général Eugène Mittelhauser, commandant les forces françaises
+  du Levant, refuse de revenir sur ses déclarations en faveur de la poursuite de la
+  guerre aux côtés des Britanniques. Après avoir rencontré le général Wavell et
+  envisagé d’envoyer des troupes défendre l’Égypte, il annonce à ses officiers que
+  l’armée du Levant ne se soumettra pas aux directives d’un gouvernement capitulard
+  et place ses forces sous une coordination militaire avec Londres.
+notes_conception: >-
+  Le ralliement est d’abord militaire et peut rester fragile sans le haut-
+  commissaire : la fidélité des unités, la réaction des autorités civiles et la
+  question du commandement avec de Gaulle doivent demeurer ouvertes. La campagne
+  franco-française de 1941 cesse néanmoins d’être l’horizon inévitable.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: regionale
+  dominantes: [militaire, politique, institutionnelle]
+  tonalites: [ambigue]
+relations:
+  variantes: []
+  scenarios_apparentes: []

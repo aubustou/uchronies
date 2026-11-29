@@ -1,0 +1,6 @@
+schema_version: 1
+slug: pantheon-paris
+nom: Panthéon de Paris
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Panth%C3%A9on_(Paris)

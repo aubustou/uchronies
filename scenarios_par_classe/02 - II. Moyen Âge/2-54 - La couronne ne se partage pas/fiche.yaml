@@ -1,0 +1,62 @@
+schema_version: 2
+numero: "2-54"
+slug: la-couronne-ne-se-partage-pas
+titre: La couronne ne se partage pas
+resume: >-
+  Vers 850, Lothaire Ier transforme la réconciliation de Strasbourg en règle de
+  succession : l’autorité impériale est indivisible et les princes ne gouvernent
+  plus que par délégation. L’Empire tente ainsi de survivre aux arrangements
+  familiaux sans abolir les droits ni les ambitions de ses héritiers.
+date_divergence: '0842-02-14'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 850, dans l’Empire franc resté uni après la réconciliation de Strasbourg,
+  Lothaire Ier entreprend d’empêcher les partages successoraux qui ont déchiré sa
+  famille. Il promulgue une ordonnance qui renforce les principes de l’*Ordinatio
+  imperii* de 817 : la dignité impériale et les institutions communes sont
+  indivisibles ; un seul souverain hérite de l’autorité suprême ; les autres
+  membres de la famille ne peuvent gouverner que par délégation impériale.
+
+  Une assemblée des grands laïcs et ecclésiastiques ratifie la réforme. Elle ne
+  supprime pas les droits patrimoniaux des princes, mais distingue ceux-ci de la
+  souveraineté politique et affirme la permanence de l’Empire au-delà des
+  arrangements familiaux.
+notes_conception: |-
+  Déterminer les garanties réellement disponibles : serments, archives, cours,
+  inspections, otages, dotations et arbitrages ecclésiastiques. Les institutions
+  deviennent plus continues, sans cesser de dépendre des fidélités personnelles,
+  des grands propriétaires et des moyens militaires locaux.
+
+  Étudier les compensations offertes aux héritiers écartés et les rébellions
+  qu’elles ne suffisent pas à éviter. La réforme ne doit pas faire de Lothaire un
+  législateur omnipotent : sa force tient à la mémoire récente de Strasbourg, à
+  une coalition de bénéficiaires et à l’intérêt que trouvent les élites à disposer
+  d’un arbitre impérial. Cet épisode doit fournir au cycle sa grammaire juridique,
+  mais laisser ouverte la question de savoir si une règle successorale survit à
+  ceux qui l’ont imposée.
+entites:
+  personnages:
+    - lothaire-ier
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: fantastique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire du refus du partage une construction juridique et administrative
+  contestée, plutôt qu’une simple préférence familiale durablement respectée.

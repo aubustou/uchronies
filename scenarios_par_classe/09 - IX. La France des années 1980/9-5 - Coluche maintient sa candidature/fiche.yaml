@@ -1,0 +1,32 @@
+schema_version: 2
+numero: "9-5"
+slug: coluche-maintient-sa-candidature
+titre: Coluche maintient sa candidature
+resume: Coluche obtient autour de 10 % des voix à la présidentielle de 1981. Il ne gagne probablement pas, mais bouleverse l’équilibre électoral et peut provoquer la défaite de Mitterrand.
+date_divergence: '1981'
+entites:
+  personnages:
+  - coluche
+  - francois-mitterrand
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Sa campagne ne s’effondre pas. Soutenu par des intellectuels, des artistes, des chômeurs et une partie de la jeunesse, il obtient autour de 10 % des voix en 1981.
+
+
+  Il ne devient probablement pas président, mais détruit l’équilibre électoral. Mitterrand peut perdre dès le premier tour ou être battu au second faute de reports suffisants.
+
+
+  Coluche transforme ensuite sa candidature en mouvement politique permanent : une force populiste libertaire, sociale, antinucléaire et hostile aux partis. Les Restos du Cœur deviennent peut-être l’embryon d’un réseau national de solidarité parallèle à l’État.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IX
+  periode: La France des années 1980
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,40 @@
+schema_version: 2
+numero: "1-124"
+slug: jesus-de-medine
+titre: Jésus de Médine
+resume: >-
+  Vers 10, Joseph et Marie s’établissent avec Jésus à Yathrib, l’oasis d’Arabie
+  occidentale qui prendra plus tard le nom de Médine. Devenu adulte, Jésus y est sollicité
+  pour arbitrer une querelle entre deux familles qui revendiquent la récolte d’une même
+  palmeraie. Il propose que chacune choisisse, dans la famille adverse, l’homme dont elle
+  accepterait le jugement.
+date_divergence: "0010"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 10, Joseph et Marie s’établissent avec Jésus à Yathrib, l’oasis d’Arabie occidentale qui prendra plus tard le nom de Médine. Devenu adulte, Jésus y est sollicité pour arbitrer une querelle entre deux familles qui revendiquent la récolte d’une même palmeraie. Il propose que chacune choisisse, dans la famille adverse, l’homme dont elle accepterait le jugement. Les deux hommes doivent manger ensemble jusqu’à ce qu’ils s’accordent. Ce repas devient la manière dont les disciples de Jésus, à Yathrib, reçoivent ceux qui viennent leur soumettre un différend.
+notes_conception: |-
+  Le prolongement est un scénario à lui seul. Six siècles plus tard, si les gens de La Mecque cherchent refuge à Yathrib, ils y trouvent des familles pour lesquelles accueillir un prophète, lui demander de juger et consentir à son jugement sont trois décisions distinctes. Chacune peut invoquer Jésus pour expliquer jusqu’où elle est prête à aller.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

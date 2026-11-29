@@ -1,0 +1,10 @@
+schema_version: 1
+slug: bureau-de-cooperation-civile
+nom: 'Bureau de coopération civile'
+type: groupe
+qualite: 'Réseau clandestin des forces spéciales sud-africaines créé en 1986'
+alias:
+- 'Civil Cooperation Bureau'
+- 'CCB'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Civil_Cooperation_Bureau
