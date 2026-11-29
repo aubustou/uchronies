@@ -6,8 +6,12 @@ resume: >-
   L’échec collectif des résines phénoliques laisse la porcelaine dominer
   l’électrification pendant quarante ans et donne à Limoges, avec Legrand, le
   temps de devenir l’un des grands centres mondiaux de l’industrie électrique.
-date_divergence: '1907'
-precision_date: annee
+date_divergence: "1907-07-13"
+precision_date: jour
+lieux_divergence:
+  - nom: Yonkers, État de New York, États-Unis
+    latitude: 40.9304
+    longitude: -73.8979
 source_idee:
   type: originale
   auteur: moi
@@ -242,8 +246,18 @@ notes_conception: |-
 
   Et un fabricant limougeaud d'appareillage électrique finit par devenir l'un des plus puissants groupes industriels d'Europe.
 entites:
+  personnages:
+    - leo-baekeland
+    - nathaniel-thurlow
+    - jean-mondot
+    - frederic-legrand
+    - edouard-decoster
+    - jean-verspieren
+    - jeanne-peny
+    - baptiste-chastaing
+    - henri-leyrat
   personnages_libres:
-    - Leo Baekeland
+    - Adolf Luft
   organisations:
     - legrand
     - edf
@@ -278,6 +292,7 @@ publication:
   statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: "2026-11-29"
 classement:
   classe: VI
   periode: La route vers la Grande Guerre
@@ -292,6 +307,13 @@ classement:
     - ambigue
     - epique
 editorial:
+  question_centrale: >-
+    Comment une ville de porcelainiers garde-t-elle le marché de
+    l’appareillage quand le plastique finit par s’imposer ?
+  singularite: >-
+    Legrand finance le passage aux résines avec les ventes de porcelaine
+    et conserve les cotes, les stocks de rechange et les réseaux de pose
+    qui l’ont porté à l’étranger.
   motifs:
     - centre-contre-peripherie
 relations:
