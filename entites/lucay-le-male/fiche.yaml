@@ -1,0 +1,10 @@
+schema_version: 1
+slug: lucay-le-male
+nom: Luçay-le-Mâle
+type: lieu
+alias:
+  - Luçay
+qualite: Commune de l’Indre où furent établies les forges de Luçay
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lu%C3%A7ay-le-M%C3%A2le
+  wikidata: Q1137585
