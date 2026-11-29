@@ -3,23 +3,31 @@ numero: "1-84"
 slug: aurum-lemovicum
 titre: Aurum Lemovicum
 resume: >-
-  Vers 20 av. J.-C., Auguste maintient et étend les mines d’or des Lémovices à
-  Glandon. Ce district impérial apporte routes, ateliers et populations à un
-  territoire dont l’activité aurifère avait décliné après la conquête romaine.
+  À l’automne 20 av. J.-C., un délégué d’Auguste engage les fonds impériaux
+  pour relancer les mines d’or lémovices. La route, les ateliers et les ouvrages
+  de drainage façonnent le pays de Saint-Yrieix jusqu’en 1100.
 date_divergence: '-0020'
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: |-
-  Vers 20 av. J.-C., sous le principat d’Auguste, l’administration romaine
-  décide de maintenir et d’étendre l’exploitation des mines d’or que les Gaulois
-  lémovices exploitaient depuis plusieurs siècles dans le secteur de l’actuelle
-  commune de Glandon, en Haute-Vienne, au lieu de laisser décliner cette activité
-  après la conquête de la Gaule. Elle transforme les exploitations locales en un
-  district minier placé sous contrôle impérial, finance les infrastructures
-  nécessaires et organise l’acheminement de l’or vers les circuits monétaires et
-  commerciaux de l’Empire.
+premisse_complete: >-
+  À La Fagassière, le délégué Lucius Vibius écoute le maître de taille Cavaros,
+  obtient l’accès aux filons et aux eaux, puis engage la dépense de route
+  avant le résultat du premier chantier de drainage. Le district livre son
+  or aux circuits impériaux, notamment à Lyon, et fait vivre un bourg
+  d’ouvriers et de fournisseurs. À mesure que les chantiers se contractent et
+  que les pouvoirs se succèdent, les riverains, les comtes et la communauté
+  d’Attanum se partagent recettes et charges. En 1100, l’or reste un appoint
+  dans une économie de deniers d’argent. À Saint-Yrieix, les métiers, les
+  avances de vivres et les journées de curage attachées aux tenures font
+  durer l’exploitation.
+lieux_divergence:
+  - nom: La Fagassière
+    commune: Château-Chervix
+    pays: France
+    latitude: 45.569
+    longitude: 1.348
 notes_conception: |-
   C’est probablement la plus ancienne de ces divergences, et celle dont les
   conséquences peuvent s’étendre le plus loin dans le temps.
@@ -48,17 +56,64 @@ classement:
   classe: I
   periode: Antiquité
   plausibilite: historique
-  echelle: europeenne
+  echelle: regionale
   dominantes:
     - economique
     - sociale
     - infrastructurelle
   tonalites:
     - ambigue
+editorial:
+  question_centrale: >-
+    Qui finance l’entretien d’une mine quand le pouvoir qui l’a ouverte
+    disparaît, et qui hérite des bénéfices et des charges ?
+  singularite: >-
+    Du premier drainage augustéen aux clauses de curage de 1093, une mine
+    d’appoint transforme les métiers, le crédit et les droits d’eau
+    d’un même pays sur onze siècles.
+  conflit_structurant: >-
+    Les autorités et les créanciers se disputent le produit de la pesée
+    tandis que les foyers riverains avancent les vivres, fournissent le
+    travail de curage et subissent les dégâts du lavage.
+  motifs:
+    - gardiens-de-continuite
+    - centre-contre-peripherie
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - les-montagnes-de-cresus
 entites:
+  personnages:
+    - auguste
+    - lucius-vibius-de-la-fagassiere
+    - cavaros
+    - litavicca
+    - vitalis-de-la-fagassiere
+    - lupicinus-du-district
+    - florentinus-du-district
+    - aredius-dattane
+    - leudegisilus-du-pays-aredien
+    - baudegisilus-dattanum
+    - pepin-le-bref
+    - charlemagne
+    - adalbert-du-district
+    - aimeri-de-saint-yrieix
+    - aude-de-saint-yrieix
+  personnages_libres:
+    - Senorix
+    - Secundus, préposé au registre
+    - Tertius
+    - Antiochus
+    - Aprilis
+    - Amantius
+    - Severinus
+    - Colomba
+    - Sigrada
+    - Mummolus
+    - Hermentrude
+    - Géraud, voiturier du district
+    - Ebrard
+    - Rotrude
   organisations:
     - lemovices
     - empire-romain
@@ -75,6 +130,7 @@ entites:
     - pouvoir-royal-carolingien
     - chapitre-de-saint-yrieix
     - france
+    - district-minier-imperial-de-glandon
   lieux:
     - gaule
     - limousin
@@ -90,5 +146,3 @@ entites:
     - saint-yrieix-la-perche
     - tours
     - francfort-sur-le-main
-  organisations_libres:
-    - District minier impérial de Glandon
