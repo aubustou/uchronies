@@ -52,4 +52,5 @@ classement:
     - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - danton-ne-se-laisse-pas-faire

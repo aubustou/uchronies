@@ -1,0 +1,13 @@
+schema_version: 1
+slug: jacques-nicolas-billaud-varenne
+nom: Jacques-Nicolas Billaud-Varenne
+fictif: false
+nom_de_tri: Billaud-Varenne, Jacques-Nicolas
+qualite: Conventionnel de Paris et membre du Comité de salut public
+naissance: '1756'
+mort: '1819'
+alias:
+- Billaud-Varenne
+- Billaud
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques-Nicolas_Billaud-Varenne

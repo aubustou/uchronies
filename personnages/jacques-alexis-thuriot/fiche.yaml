@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jacques-alexis-thuriot
+nom: Jacques Alexis Thuriot
+fictif: false
+nom_de_tri: Thuriot, Jacques Alexis
+qualite: Conventionnel de la Marne et ancien membre du Comité de salut public
+naissance: '1753'
+mort: '1829'
+alias:
+- Thuriot
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_Alexis_Thuriot

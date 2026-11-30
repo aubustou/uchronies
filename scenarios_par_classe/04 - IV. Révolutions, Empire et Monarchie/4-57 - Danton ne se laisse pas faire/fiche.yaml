@@ -3,28 +3,37 @@ numero: "4-57"
 slug: danton-ne-se-laisse-pas-faire
 titre: Danton ne se laisse pas faire
 resume: >-
-  Le 30 mars 1794, averti de son arrestation prochaine, Danton mobilise ses
-  alliés à la Convention. Les Indulgents tentent de porter leur affrontement
-  avec les comités au grand jour avant que la Terreur ne les réduise au silence.
+  Le 30 mars 1794, aux Tuileries, Danton fait circuler une motion avant son
+  arrestation. L’audience publique lui sauve la vie et donne aux députés une
+  garantie durable contre l’exécutif, tandis que les détentions administratives
+  perdurent.
 date_divergence: "1794-03-30"
 precision_date: jour
 lieux_divergence:
-  - nom: "Paris, France"
-    latitude: 48.8566
-    longitude: 2.3522
+  - nom: Palais des Tuileries, Paris, France
+    latitude: 48.8622
+    longitude: 2.3311
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: |-
-  Le 30 mars 1794, à Paris, Georges Jacques Danton, ancien ministre de la Justice
-  et figure majeure de la Révolution française, apprend que le Comité de salut
-  public s’apprête à faire arrêter les dirigeants des Indulgents, dont il fait
-  partie, pour les traduire devant le Tribunal révolutionnaire. Au lieu de
-  demeurer passif face à la menace, comme il le fit historiquement avant son
-  arrestation dans la nuit du 30 au 31 mars, il entreprend immédiatement de
-  mobiliser ses alliés à la Convention nationale pour dénoncer une épuration
-  politique et obtenir que les députés examinent publiquement les accusations
-  portées contre lui.
+premisse_complete: >-
+  Prévenu aux Tuileries le 30 mars 1794, Danton dicte à Louis Legendre une
+  motion demandant que la Convention entende publiquement les députés visés et
+  examine les pièces de l’affaire des Indes avant leur renvoi au Tribunal
+  révolutionnaire. Les arrestations ont lieu, mais Legendre présente le texte
+  signé dès le lendemain. La Convention refuse l’accusation commune et libère
+  Danton, Camille Desmoulins et Pierre Philippeaux. Fabre d’Églantine est
+  condamné dans une procédure séparée.
+
+  Le projet du 22 prairial est enterré et Robespierre perd son siège au Comité
+  de salut public tout en restant député. La Constitution de l’an III inscrit
+  l’audience publique des élus mis en cause. Cette garantie aide les conseils
+  à résister aux pressions du Directoire puis de l’armée de Bonaparte, mais
+  sert aussi à ajourner des affaires embarrassantes. À la fin de 1800, les
+  conseils délibèrent encore et le Directoire subsiste. Jeanne et Étienne Pichon
+  et le commis Pierre Gervais suivent, depuis le marché, l’imprimerie et les
+  bureaux, le sort des détenus qui attendent toujours de connaître les motifs
+  de leur arrestation.
 notes_conception: |-
   Danton s’est défendu avec vigueur à son procès ; la divergence porte sur son
   initiative avant l’arrestation. Étudier sa capacité à exploiter les divisions
@@ -50,13 +59,59 @@ classement:
     - politique
     - institutionnelle
     - sociale
+    - economique
   tonalites:
     - ambigue
     - tragique
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - la-republique-de-la-raison
+editorial:
+  question_centrale: >-
+    Qui peut obliger la République à rendre publiques les preuves d’une accusation ?
+  singularite: >-
+    Une motion signée avant l’arrestation de Danton devient une garantie
+    constitutionnelle pour les élus. Une lingère, un compositeur d’imprimerie
+    et un commis en mesurent la portée à partir des mandats et des registres.
+  conflit_structurant: >-
+    Les députés défendent leur droit d’être entendus en public alors que la
+    police conserve la détention administrative et que la guerre les rend
+    dépendants des moyens de l’exécutif.
+  motifs:
+    - ordre-et-liberte-liberte-et-ordre
+    - idee-devenue-institution
 entites:
+  personnages:
+    - georges-jacques-danton
+    - louis-legendre
+    - camille-desmoulins
+    - maximilien-robespierre
+    - louis-antoine-de-saint-just
+    - pierre-philippeaux
+    - jacques-alexis-thuriot
+    - fabre-d-eglantine
+    - bertrand-barere
+    - jean-marie-collot-d-herbois
+    - lazare-carnot
+    - georges-couthon
+    - jacques-nicolas-billaud-varenne
+    - paul-barras
+    - napoleon-bonaparte
+    - jean-francois-delacroix
+    - francois-chabot
+    - marie-jean-herault-de-sechelles
+    - lucile-desmoulins
+    - antoine-quentin-fouquier-tinville
+    - jean-baptiste-carrier
+    - jean-baptiste-jourdan
+    - francois-athanase-charette
+    - pierre-daunou
+    - francois-antoine-de-boissy-d-anglas
+    - toussaint-louverture
+    - jeanne-pichon
+    - etienne-pichon
+    - pierre-gervais
   organisations:
     - convention-nationale
     - comite-de-salut-public

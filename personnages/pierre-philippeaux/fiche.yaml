@@ -1,0 +1,12 @@
+schema_version: 1
+slug: pierre-philippeaux
+nom: Pierre Philippeaux
+fictif: false
+nom_de_tri: Philippeaux, Pierre
+qualite: Conventionnel de la Sarthe et représentant en mission dans l’Ouest
+naissance: '1754'
+mort: '1794'
+alias:
+- Philippeaux
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Philippeaux

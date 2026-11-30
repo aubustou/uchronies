@@ -1,0 +1,12 @@
+schema_version: 1
+slug: louis-legendre
+nom: Louis Legendre
+fictif: false
+nom_de_tri: Legendre, Louis
+qualite: Conventionnel de Paris et ancien boucher, allié de Danton
+naissance: '1752'
+mort: '1797'
+alias:
+- Legendre
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_Legendre_(homme_politique)

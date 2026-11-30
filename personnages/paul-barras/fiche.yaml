@@ -1,0 +1,12 @@
+schema_version: 1
+slug: paul-barras
+nom: Paul Barras
+fictif: false
+nom_de_tri: Barras, Paul
+qualite: Conventionnel du Var puis membre du Directoire
+naissance: '1755'
+mort: '1829'
+alias:
+- Barras
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Paul_Barras
