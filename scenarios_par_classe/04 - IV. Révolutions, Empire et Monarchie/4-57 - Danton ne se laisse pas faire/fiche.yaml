@@ -37,8 +37,8 @@ notes_conception: |-
   Danton à employer à son tour les mécanismes d’élimination politique dont il
   cherche à se protéger.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -56,3 +56,40 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - convention-nationale
+    - comite-de-salut-public
+    - comite-de-surete-generale
+    - tribunal-revolutionnaire
+    - compagnie-des-indes
+    - indulgents
+    - hebertistes
+    - montagne-convention
+    - plaine-convention
+    - le-vieux-cordelier
+    - club-des-jacobins
+    - club-des-cordeliers
+    - commune-de-paris
+    - garde-nationale
+    - armee-de-sambre-et-meuse
+    - conseil-des-cinq-cents
+    - conseil-des-anciens
+    - directoire
+    - france
+    - royaume-de-prusse
+    - autriche
+    - royaume-de-grande-bretagne
+  lieux:
+    - paris
+    - palais-des-tuileries
+    - lyon
+    - nantes
+    - sambre
+    - pays-bas-autrichiens
+    - bale
+    - toulon
+    - peninsule-italienne
+    - saint-domingue
+    - egypte-ottomane
+    - vienne
