@@ -1,0 +1,6 @@
+schema_version: 1
+slug: egypte
+nom: République d’Égypte
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Égypte
