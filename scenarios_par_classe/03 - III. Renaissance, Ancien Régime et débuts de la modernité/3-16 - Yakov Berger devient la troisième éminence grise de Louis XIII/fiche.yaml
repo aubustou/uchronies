@@ -2,9 +2,21 @@ schema_version: 2
 numero: "3-16"
 slug: yakov-berger-devient-la-troisieme-eminence-grise-de-louis-xiii
 titre: Yakov Berger devient la troisième éminence grise de Louis XIII
-resume: Richelieu, le père Joseph et un savant juif donnent à Louis XIII trois manières concurrentes de connaître le royaume et ses ennemis.
-date_divergence: '1626'
-precision_date: annee
+resume: >-
+  À Nantes, Louis XIII ordonne à Richelieu, au père Joseph et au savant juif
+  Yakov Berger de lui écrire séparément. Le troisième réseau cherche les
+  mains et les procédés dont le royaume pourrait avoir besoin. À la mort
+  du roi, la régente doit décider qui paiera ces recherches et qui pourra
+  en ouvrir les coffres.
+date_divergence: "1626-07-11"
+precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: Louis XIII place les correspondants de Yakov Berger sous sa protection directe.
+lieux_divergence:
+  - nom: Château des ducs de Bretagne, Nantes, France
+    latitude: 47.2161
+    longitude: -1.5493
 source_idee:
   type: originale
   auteur: moi
@@ -17,48 +29,73 @@ publication:
   format: scenario
   statut: publie
   niveau_editorial: atelier
+  date_revision: "2026-12-01"
 classement:
   classe: III
   periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - scientifique
+    - religieuse
+    - institutionnelle
+  tonalites:
+    - ambigue
 entites:
   personnages:
-  - louis-xiii
-  - richelieu
-  - pere-joseph
-  - yakov-berger
+    - anne-dautriche
+    - charles-ier-d-angleterre
+    - claude-basset
+    - etienne-collet
+    - gaston-dorleans
+    - giacomo-zorzi
+    - guillaume-fabre
+    - jules-mazarin
+    - louis-xiii
+    - louis-xiv
+    - marie-de-medicis
+    - mathurin-le-pavec
+    - pere-joseph
+    - perrine-lhoste
+    - pierre-renaudot
+    - richelieu
+    - yakov-berger
+  personnages_libres:
+    - Nicolas Bérault
   organisations:
-  - cabinet-des-secrets-du-roi
-  - conseil-du-roi
-  - couronne-dangleterre
-  - couronne-de-france
-  - communautes-reformees-francaises
-  - electorat-de-saxe
-  - espagne
-  - france
-  - monarchie-des-habsbourg
-  - ordre-des-freres-mineurs-capucins
-  - parlement-de-paris
-  - saint-empire-romain-germanique
+    - cabinet-des-secrets-du-roi
+    - conseil-du-roi
+    - couronne-dangleterre
+    - couronne-de-france
+    - communautes-reformees-francaises
+    - electorat-de-saxe
+    - espagne
+    - france
+    - monarchie-des-habsbourg
+    - ordre-des-freres-mineurs-capucins
+    - parlement-de-paris
+    - saint-empire-romain-germanique
   lieux:
-  - ales
-  - amsterdam
-  - bale
-  - chateau-des-ducs-de-bretagne
-  - corbie
-  - francfort-sur-le-main
-  - gaza
-  - la-rochelle
-  - loire
-  - londres
-  - mantoue
-  - montpellier
-  - nantes
-  - paris
-  - ratisbonne
-  - rocroi
-  - saint-germain-en-laye
-  - venise
-  - versailles
+    - ales
+    - amsterdam
+    - bale
+    - chateau-des-ducs-de-bretagne
+    - corbie
+    - francfort-sur-le-main
+    - gaza
+    - la-rochelle
+    - loire
+    - londres
+    - mantoue
+    - montpellier
+    - nantes
+    - paris
+    - ratisbonne
+    - rocroi
+    - saint-germain-en-laye
+    - venise
+    - versailles
 relations:
   variantes: []
   scenarios_apparentes: []
