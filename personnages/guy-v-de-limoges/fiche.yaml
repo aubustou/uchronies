@@ -1,0 +1,10 @@
+schema_version: 1
+slug: guy-v-de-limoges
+nom: Guy V de Limoges
+fictif: false
+qualite: Successeur d’Adémar V à la tête de la vicomté de Limoges
+mort: '1230-03-29'
+alias:
+- Gui V
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Liste_des_vicomtes_de_Limoges

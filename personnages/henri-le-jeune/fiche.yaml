@@ -1,0 +1,9 @@
+schema_version: 1
+slug: henri-le-jeune
+nom: Henri le Jeune
+fictif: false
+qualite: Coroi d’Angleterre et adversaire de Richard en Limousin
+naissance: '1155-02-28'
+mort: '1183-06-11'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_le_Jeune

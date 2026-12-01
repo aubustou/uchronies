@@ -3,23 +3,33 @@ numero: "2-70"
 slug: les-capuchons-de-la-liberte
 titre: Les capuchons de la liberté
 resume: >-
-  En 1183, les habitants de Saint-Julien-le-Vendômois repoussent les routiers
-  avec les Capuchonnés et pérennisent leur milice en association de paroisses.
-  La lutte contre le brigandage devient une expérience de défense et d’autonomie
-  rurales.
-date_divergence: '1183'
-precision_date: annee
+  Le 28 août 1183, Saint-Julien-le-Vendômois accueille deux émissaires des
+  Capuchonnés. Après avoir repoussé les routiers, quatre paroisses se jurent
+  secours et bâtissent une alliance qui négocie ses propres gardes, contributions
+  et droits de justice.
+date_divergence: "1183-08-28"
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: |-
-  En 1183, alors que des bandes de routiers ravagent le Vendonnais, dans le
-  Limousin, les habitants de la paroisse de Saint-Julien-le-Vendômois accueillent
-  des émissaires des Capuchonnés, une confrérie populaire armée apparue au
-  Puy-en-Velay pour combattre les mercenaires et défendre la paix. Les villageois
-  organisent une milice qui parvient à repousser les pillards, puis établissent
-  une association permanente de défense entre plusieurs paroisses voisines, dont
-  les membres refusent de se soumettre aux exactions des seigneurs locaux.
+lieux_divergence:
+  - nom: Saint-Julien-le-Vendômois
+    latitude: 45.4614
+    longitude: 1.3290
+premisse_complete: >-
+  Le 28 août 1183, le prêtre Bernard accueille deux Capuchonnés venus du Puy
+  à Saint-Julien-le-Vendômois. Les habitants leur demandent de rester et
+  choisissent Aimeric et Hélie pour mener la défense. Après le retrait des
+  routiers, quatre paroisses jurent de se porter secours, de réserver du grain
+  à la garde et de refuser les réquisitions sans droit reconnu. Leurs rentes
+  coutumières restent dues.
+
+  Le pacte survit par des accords successifs avec les seigneurs, la vicomté,
+  l’Église et la couronne de France. En 1268, sept paroisses entretiennent des
+  gardes, lèvent des contributions et disposent de jurés pour certaines petites
+  causes. Les foyers les mieux pourvus en terres, attelages et cautions pèsent
+  davantage dans les décisions, tandis que les journées de garde coûtent aux
+  plus pauvres des journées de salaire.
 notes_conception: |-
   Cette prémisse ouvre la possibilité d’une sorte de Confédération suisse née en
   Limousin un siècle avant celle des cantons alpins.
@@ -50,14 +60,53 @@ classement:
   echelle: regionale
   dominantes:
     - politique
-    - militaire
+    - institutionnelle
     - sociale
   tonalites:
     - ambigue
+editorial:
+  question_centrale: >-
+    Qui décide du prix de la défense commune quand sept paroisses doivent
+    répondre les unes pour les autres ?
+  singularite: >-
+    Du premier tour de garde au coffre à trois clés, trois générations
+    transforment un serment de secours en droits que les foyers peuvent faire
+    valoir devant un collecteur ou une cour.
+  conflit_structurant: >-
+    Pour faire respecter leurs franchises, les paroisses doivent obtenir la
+    protection des autorités qui leur réclament des hommes et des ressources.
+    Le poids des cautions donne plus de voix aux foyers les mieux pourvus.
+  motifs:
+    - idee-devenue-institution
+    - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+    - guilhem-capuchonne
+    - bernard-de-saint-julien
+    - aimeric-de-saint-julien
+    - helie-de-saint-julien
+    - ermengarde-du-vendonnais
+    - raimond-du-vendonnais
+    - pierre-de-lubersac
+    - arnaut-du-vendonnais
+    - aude-de-lubersac
+    - etienne-du-vendonnais
+    - henri-le-jeune
+    - richard-coeur-de-lion
+    - ademar-v-de-limoges
+    - guy-v-de-limoges
+    - jean-sans-terre
+    - philippe-auguste
+    - guy-vi-de-limoges
+    - henri-iii-dangleterre
+    - marguerite-de-bourgogne-limoges
+    - marie-de-limoges
+    - louis-ix
+  personnages_libres:
+    - Alais
   organisations:
     - capuchonnes
     - vicomte-de-limoges
@@ -68,8 +117,7 @@ entites:
     - diocese-de-limoges
     - eglise-catholique
     - abbaye-saint-pierre-duzerche
-  organisations_libres:
-    - Association des paroisses du Vendonnais
+    - association-des-paroisses-du-vendonnais
   lieux:
     - saint-julien-le-vendomois
     - limousin

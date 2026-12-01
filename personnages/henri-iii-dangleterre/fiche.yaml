@@ -1,0 +1,9 @@
+schema_version: 1
+slug: henri-iii-dangleterre
+nom: Henri III d’Angleterre
+fictif: false
+qualite: Roi d’Angleterre et duc d’Aquitaine, signataire de la paix de 1259
+naissance: '1207-10-01'
+mort: '1272-11-16'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_III_(roi_d%27Angleterre)
