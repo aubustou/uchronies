@@ -19,6 +19,25 @@ avance et la liberté de vendre. L'ouvrier veut des commandes et le droit d'arr�
 travail. Le ministre veut que les banques lui obéissent et que ses créanciers continuent à
 les croire.
 
+## Repères historiques et convention du récit
+
+Le socle réel comprend la faillite de Lehman Brothers, l'intervention franco-belgo-
+luxembourgeoise dans Dexia, les opérations exceptionnelles de la Banque centrale européenne
+et le plan concerté présenté les 12 et 13 octobre 2008. Dans l'histoire établie, la France
+garantit le refinancement et renforce les fonds propres sans prendre le contrôle général des
+banques de dépôts.
+
+Le refus présidentiel de sept heures vingt, la nationalisation, le contrôle français des
+capitaux et toutes les lois, élections, décisions de justice et données chiffrées qui en
+découlent appartiennent à la branche alternative. Les responsables publics cités conservent
+leurs fonctions historiques jusqu'au point de divergence ; leurs décisions ultérieures sont
+uchroniques.
+
+Gilberte et Solène Le Guen, Étienne Ravez, Hervé Lormel, Jacques Le Nôtre et Michel Quéméré
+sont fictifs. L'atelier de Saint-Nazaire et les institutions créées après la bifurcation le
+sont également. Ils donnent une échelle concrète aux effets du crédit dirigé sans prétendre
+reconstituer une entreprise réelle.
+
 # I. Le point de divergence — Un autre lundi à l'Élysée
 
 ## La situation historique établie
@@ -114,17 +133,19 @@ fournisseur, lui, exige désormais un acompte.
 
 La loi distingue le capital des dépôts et de la dette. Dans BNP Paribas et Société Générale,
 l'État reçoit la majorité des droits de vote par transfert de titres, puis souscrit à une
-augmentation de capital. Les actions transférées donnent droit à indemnité. Les porteurs
-conservent une créance sur l'État, dont le montant est révisable par le juge. Les cours
-d'une seule séance de panique ne servent pas de barème.
+augmentation de capital. Les actions transférées donnent lieu, au jour du transfert, à une
+indemnité provisionnelle payée en obligations d'État. Les porteurs peuvent demander au juge
+un complément : la loi retient la valeur antérieure à l'annonce, corrigée des pertes déjà
+établies, et non le seul cours d'une séance de panique.
 
-Le Crédit agricole exige un autre montage. Le transfert porte sur la tête cotée, complété
-par une tutelle sur ses engagements et un accord avec les caisses régionales. Les parts des
-sociétaires restent en place. Deux réseaux mutualistes acceptent une recapitalisation et des
-commissaires du gouvernement plutôt qu'une expropriation de l'ensemble des caisses. Le
-périmètre public commande ainsi l'essentiel du crédit bancaire national, avec plusieurs
-formes de propriété. Les assureurs et les petites banques indépendantes restent soumis aux
-règles générales.
+Le Crédit agricole exige un autre montage. Les caisses régionales conservent leurs parts et
+la majorité qu'elles détiennent dans la tête cotée. En échange de la garantie publique,
+elles apportent temporairement une partie de leurs droits de vote à une convention de
+contrôle et acceptent un veto de l'État sur le bilan consolidé. Deux autres réseaux
+mutualistes choisissent une recapitalisation et des commissaires du gouvernement plutôt
+qu'une expropriation de l'ensemble des caisses. Le périmètre public commande ainsi
+l'essentiel du crédit bancaire national, avec plusieurs formes de propriété. Les assureurs
+et les petites banques indépendantes restent soumis aux règles générales.
 
 Dexia échappe à la prise de contrôle française unilatérale. Ses titres, ses contrats et sa
 clientèle traversent trop de frontières. Les trois gouvernements négocient les garanties à
@@ -318,20 +339,22 @@ Ils se séparent sans trouver le nom de la personne qu'il pourrait appeler le le
 
 ## Le jugement et les échéances
 
-Le Conseil constitutionnel avait admis le principe des transferts de 2008 sous réserve d'une
-indemnité juste. Cinq ans plus tard, les décisions d'évaluation obligent le Trésor à relever
-certains montants. La valeur de référence tient compte de la situation avant la suspension
-et des pertes à constater, avec des méthodes différentes selon les banques. Ravez retrouve
-dans un dossier sa propre annotation de 2008. Elle désigne comme disponible un titre que
-l'équipe a finalement écarté. Les experts lui demandent la date à laquelle la correction est
-devenue certaine.
+Dans cette branche, le Conseil constitutionnel a admis les transferts de 2008 parce que la
+loi prévoyait une indemnité provisionnelle immédiate et un recours permettant d'en corriger
+le montant. Cinq ans plus tard, les décisions d'évaluation obligent le Trésor à verser des
+compléments. La valeur de référence tient compte de la situation avant la suspension et des
+pertes déjà certaines, avec des méthodes différentes selon les banques. Ravez retrouve dans
+un dossier sa propre annotation de 2008. Elle désigne comme disponible un titre que l'équipe
+a finalement écarté. Les experts lui demandent la date à laquelle la correction est devenue
+certaine.
 
-Les paiements d'indemnité s'étalent, les créances se négocient avec décote. Un ménage qui a
-vendu son droit pour acheter un logement n'est plus celui qui touche le supplément. Sur les
-grands titres cotés, l'État inscrit au total près de 29 milliards d'euros d'indemnisations,
-dont une part réglée en obligations. Les apports de capital, le refinancement garanti et les
-pertes de crédit relèvent de comptes distincts. L'addition des plafonds de garantie donne un
-montant spectaculaire qui ne correspond à aucun de ces comptes.
+Les compléments d'indemnité s'étalent et les créances se négocient avec décote. Un ménage qui
+a vendu son droit pour acheter un logement n'est plus celui qui touche le supplément. Sur
+les grands titres cotés, l'État inscrit plusieurs dizaines de milliards d'euros
+d'indemnisations, dont l'essentiel a été remis en obligations lors du transfert. Les apports
+de capital, le refinancement garanti et les pertes de crédit relèvent de comptes distincts.
+L'addition des plafonds de garantie donne un montant spectaculaire qui ne correspond à
+aucun de ces comptes.
 
 En 2014, le bilan des prêts industriels se dégrade. Des fournisseurs ont investi sur des
 volumes de commande que les ministères n'ont pas confirmés. En échange d'une reconduction,
@@ -342,11 +365,12 @@ davantage que les autres.
 ## Un contrôle qui change d'objet
 
 Dans le contentieux européen, la fermeture initiale de la cote a depuis longtemps cessé de
-produire ses effets ; le régime des transferts est, lui, toujours en cause. La juridiction
-européenne condamne l'autorisation générale applicable aux placements financiers des
-résidents. Le jugement laisse place à des mesures étroites justifiées par la supervision ou
-la sécurité, appréciées au cas par cas. Les partenaires menacent de faire constater la
-persistance du manquement si la loi est simplement rebaptisée.
+produire ses effets ; le régime des transferts est, lui, toujours en cause. La procédure
+d'infraction ouverte par la Commission en 2009 arrive devant la Cour de justice de l'Union
+européenne. Dans cette branche, la Cour condamne l'autorisation générale applicable aux
+placements financiers des résidents. L'arrêt laisse place à des mesures étroites justifiées
+par la supervision ou la sécurité, appréciées au cas par cas. Les partenaires menacent de
+faire constater la persistance du manquement si la loi est simplement rebaptisée.
 
 Le Parlement français abandonne le visa patrimonial. Les virements privés et les placements
 ordinaires redeviennent libres. Il conserve un examen préalable des prises de contrôle
@@ -406,12 +430,13 @@ partenaires. Le MEDEF auditionne les deux côtés. Un fournisseur qui a épuisé
 public peut défendre le matin le tarif préférentiel de son électricité et condamner
 l'après-midi le conditionnement de son crédit à un site français.
 
-Au sommet, le camp présidentiel perd son arbitre. Sarkozy ne peut briguer un troisième
-mandat consécutif. Juppé veut remettre en adjudication les contrats les plus chers tout en
-conservant la propriété publique des grandes banques. Une partie de la majorité veut
-inscrire dans la loi une préférence explicite pour les producteurs français. Les députés
-libéraux sortis en 2009 proposent de voter avec Juppé sur la concurrence. Ils demandent un
-calendrier de cession des titres bancaires qu'il refuse de leur donner.
+Au sommet, le camp présidentiel perd son arbitre. L'article 6 de la Constitution, modifié en
+juillet 2008, interdit à Sarkozy de briguer un troisième mandat consécutif. Juppé veut
+remettre en adjudication les contrats les plus chers tout en conservant la propriété
+publique des grandes banques. Une partie de la majorité veut inscrire dans la loi une
+préférence explicite pour les producteurs français. Les députés libéraux sortis en 2009
+proposent de voter avec Juppé sur la concurrence. Ils demandent un calendrier de cession des
+titres bancaires qu'il refuse de leur donner.
 
 # VIII. 2017–2018 — Ce dont hérite un successeur
 
@@ -569,8 +594,9 @@ Juppé fait publier une liste de métiers admissibles, avec des plafonds liés �
 des engagements d'économie. À peine diffusée, la liste oblige à départager la fonderie qui
 produit des pièces pour un réseau public et celle qui fournit ses propres moules.
 
-La majorité issue de l'élection de 2022, gagnée par Xavier Bertrand à la tête de la
-coalition de Juppé, prolonge les protections mais indexe une part des avances sur le coût de
+En mai 2022, Xavier Bertrand succède à Juppé à l'Élysée après avoir promis de conserver les
+banques publiques tout en réduisant les aides sans échéance. La majorité législative de sa
+coalition prolonge les protections mais indexe une part des avances sur le coût de
 financement de l'État. Financées à taux fixe par des prêts anciens, les grosses usines
 gardent un avantage sur les projets récents. Les plus solides décident de ne pas emprunter
 davantage. Les autres craignent le moment où il faudra renégocier. Les banques disposent de
@@ -603,7 +629,7 @@ encore la trace du transport des roulements de 2008.
 
 La Cinquième République conserve ses élections, ses juridictions et son Parlement. Le
 gouvernement répond du budget et du crédit garanti devant une assemblée où plusieurs groupes
-peuvent faire défection. Après deux alternances présidentielles de personnes au sein de la
+peuvent faire défection. Après les successions présidentielles de 2017 et 2022 au sein de la
 même famille de gouvernement, la propriété publique des principales banques de dépôts fait
 partie du terrain sur lequel les partis s'affrontent. Les uns demandent des cessions, les
 autres des droits de décision pour les élus locaux et les salariés. Les actionnaires
