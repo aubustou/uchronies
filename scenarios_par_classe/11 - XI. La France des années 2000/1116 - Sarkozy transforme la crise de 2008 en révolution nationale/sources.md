@@ -1,0 +1,22 @@
+# Sources et repères historiques
+
+Ces références documentent le socle réel du récit jusqu’au 13 octobre 2008 et
+les contraintes juridiques employées pour construire la branche alternative.
+Le refus présidentiel de 7 h 20, les nationalisations générales, le seuil de
+50 000 euros, les gouvernements, élections, lois, contentieux et montants
+postérieurs à la bifurcation appartiennent à l’uchronie. Gilberte et Solène Le
+Guen, Étienne Ravez, Hervé Lormel, Jacques Le Nôtre et Michel Quéméré sont
+fictifs.
+
+- Banque centrale européenne, [Rapport annuel 2008](https://www.ecb.europa.eu/pub/pdf/annrep/ar2008en.pdf) : tensions du marché monétaire après septembre 2008, opérations exceptionnelles et extension des appels d’offres à taux fixe avec allocation intégrale. Le passage aux opérations principales à allocation intégrale est annoncé le 8 octobre pour un règlement à compter du 15 octobre.
+- Présidence de la République, [conférence de presse du sommet de la zone euro, 12 octobre 2008](https://www.elysee.fr/nicolas-sarkozy/2008/10/12/conference-de-presse-conjointe-de-mm-nicolas-sarkozy-president-de-la-republique-jose-manuel-barroso-president-de-la-commission-europeenne-jean-claude-juncker-president-de-leurogroupe-et-jean-claude-trichet-president-de-la-banque-centrale-europee) : garanties publiques au refinancement, recapitalisations possibles et engagements demandés aux banques sur le crédit à l’économie.
+- Ministère de l’Économie, [Le plan français pour assurer le financement de l’économie et restaurer la confiance, 13 octobre 2008](https://www.economie.gouv.fr/files/finances/presse/dossiers_de_presse/081013plan_economie.pdf) : plafond global de 360 milliards d’euros, distinction entre garantie, refinancement et fonds propres, et accord franco-belgo-luxembourgeois sur Dexia.
+- Assemblée nationale, [dossier législatif de la loi de finances rectificative pour le financement de l’économie](https://www.assemblee-nationale.fr/13/dossiers/financement_economie.asp) : dépôt du projet le 13 octobre, adoption et publication de la loi du 16 octobre 2008, mécanismes de garantie et contreparties imposées aux bénéficiaires.
+- Commission européenne, [communication du 13 octobre 2008 sur les aides aux institutions financières pendant la crise](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:52008XC1025(01)) et [communication du 5 décembre 2008 sur les recapitalisations](https://competition-policy.ec.europa.eu/system/files/2021-04/compilation_legislation_state_aid_15_04_14_en.pdf#page=216) : possibilité d’aides et de recapitalisations temporaires, sous contrôle de leur rémunération, de leur proportionnalité et des distorsions de concurrence.
+- Union européenne, [Traité sur le fonctionnement de l’Union européenne, articles 63 à 66](https://eur-lex.europa.eu/eli/treaty/tfeu_2012/oj?locale=fr) : interdiction de principe des restrictions aux mouvements de capitaux et aux paiements, exceptions limitées et contrôle de leur nécessité. Avant l’entrée en vigueur du traité de Lisbonne, l’article 56 du traité CE portait cette interdiction.
+- Légifrance, [article 17 de la Déclaration des droits de l’homme et du citoyen](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527444/) et Conseil constitutionnel, [rappel de la décision du 16 janvier 1982 sur les nationalisations](https://qpc360.conseil-constitutionnel.fr/commentaire-decision-2012-236-qpc) : nécessité publique, indemnité juste et préalable, et évaluation des actions indépendamment de la seule perspective de nationalisation.
+- Légifrance, [article 6 de la Constitution](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241002/2023-11-14) : depuis le 25 juillet 2008, nul ne peut exercer plus de deux mandats présidentiels consécutifs.
+- Autorité des marchés financiers, [circonstances et procédure d’une suspension de cotation](https://www.amf-france.org/fr/espace-epargnants/actualites-mises-en-garde/dans-quelles-circonstances-la-cotation-dun-titre-peut-elle-etre-suspendue) : rôle d’Euronext, demande possible du président de l’AMF et publication d’un avis de suspension.
+- Service Public, [Présidence de la République](https://lannuaire.service-public.gouv.fr/gouvernement/1ad32e5b-c83c-472d-b3cc-6d7453f88b36) : adresse du palais de l’Élysée. Le point cartographique est arrondi à 48,8706° N et 2,3169° E ; il situe le palais sans prétendre identifier le salon fictif de l’arbitrage.
+
+Références consultées le 1er décembre 2026.
