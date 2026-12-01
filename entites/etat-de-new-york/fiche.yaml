@@ -1,0 +1,6 @@
+schema_version: 1
+slug: etat-de-new-york
+nom: État de New York
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/État_de_New_York

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: vienne-isere
+nom: Vienne (Isère)
+type: lieu
+alias:
+  - Vienna
+qualite: Cité romaine de la vallée du Rhône
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Vienne_(Is%C3%A8re)

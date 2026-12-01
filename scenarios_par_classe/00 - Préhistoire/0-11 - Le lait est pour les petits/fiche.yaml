@@ -1,0 +1,61 @@
+schema_version: 2
+numero: "0-11"
+slug: le-lait-est-pour-les-petits
+titre: Le lait est pour les petits
+resume: >-
+  Au Néolithique, aucune population humaine n'acquiert la persistance de la
+  lactase à l'âge adulte. La traite demeure utile, mais la survie lors des
+  mauvaises récoltes dépend des sociétés qui savent transformer immédiatement
+  le lait en produits supportables.
+date_divergence: '-7000'
+precision_date: annee
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    La date situe conventionnellement la divergence au début de l'exploitation
+    laitière néolithique. L'élevage laitier apparaît dans plusieurs régions et
+    la persistance de la lactase résulte d'évolutions distinctes ; il n'existe
+    donc ni année ni foyer unique où la branche se sépare.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Au Néolithique, quand les sociétés pastorales du Proche-Orient, d'Europe et
+  d'Afrique commencent à exploiter le lait de leurs troupeaux, Homo sapiens
+  conserve partout la même physiologie après le sevrage. La production de
+  lactase chute durant l'enfance et aucun adulte ne la maintient à un niveau
+  suffisant pour digérer une portion ordinaire de lait frais. Dans notre
+  histoire, la persistance de la lactase à l'âge adulte s'est répandue dans
+  plusieurs populations.
+notes_conception: |-
+  - La traite garde tout son intérêt. Le beurre, les fromages affinés et certains laits fermentés restent possibles, avec des teneurs en lactose différentes. Le savoir-faire décisif consiste à transformer le lait dès qu'il sort du pis.
+  - Le bon test est la mauvaise année. Quand une récolte manque, comparer les sociétés pastorales qui disposent déjà de produits laitiers consommables par les adultes, les quantités qu'elles peuvent conserver et les personnes qui maîtrisent la transformation.
+  - Ne pas confondre absence de persistance de la lactase et allergie universelle au lait. La quantité de lactose, la fermentation, l'affinage, la portion consommée et les tolérances individuelles continuent de compter.
+  - Suivre les effets sur les troupeaux et les techniques : calendrier de traite, sélection des bêtes, récipients, présures, levains, caves, commerce du sel et organisation du travail. L'avantage ne vient pas du lait seul, mais de la chaîne capable de le rendre stockable.
+  - À l'époque industrielle, le verre de lait au petit-déjeuner peut devenir le signe d'une société qui sait fabriquer de la lactase à bas prix. Le lait sans lactose est alors le lait ordinaire, tandis que le lait frais non traité devient un produit spécialisé ou risqué.
+  - Ne pas supposer une conséquence démographique identique sur tous les continents. Les espèces élevées, le climat, les céréales disponibles, les traditions de fermentation et les crises alimentaires produisent des trajectoires différentes.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: '0'
+  periode: Préhistoire
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - economique
+    - sociale
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Déplacer l'avantage du pastoralisme de la mutation vers la technique : aucune
+  population adulte ne boit couramment le lait frais, mais certaines traversent
+  les crises grâce aux savoirs qui transforment une ressource périssable en
+  aliments conservables.

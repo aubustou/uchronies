@@ -1,0 +1,11 @@
+schema_version: 1
+slug: george-washington
+nom: George Washington
+fictif: false
+qualite: Commandant de l’armée continentale et premier président des États-Unis
+nom_de_tri: Washington, George
+naissance: '1732'
+mort: '1799'
+credit_portrait: Gilbert Stuart, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/George_Washington

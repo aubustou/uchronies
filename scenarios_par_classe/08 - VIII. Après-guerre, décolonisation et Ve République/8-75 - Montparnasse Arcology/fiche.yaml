@@ -1,0 +1,84 @@
+schema_version: 2
+numero: "8-75"
+slug: montparnasse-arcology
+titre: Montparnasse Arcology
+resume: >-
+  En 1968, la tour Maine-Montparnasse devient une arcologie associant logements,
+  bureaux et services. Agrandie pendant quatre-vingts ans, elle forme en 2049
+  une ville verticale dont les institutions ne coïncident plus tout à fait avec
+  celles de Paris.
+date_divergence: "1968"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1968, à Paris, lors de l’approbation du projet de construction de la tour
+  Maine-Montparnasse à l’emplacement de l’ancienne gare du quartier, les
+  autorités françaises décident de remplacer le gratte-ciel de bureaux conçu
+  par Urbain Cassan, Eugène Beaudouin, Louis de Hoÿm de Marien et Jean Saubot
+  par une expérimentation architecturale beaucoup plus ambitieuse : une tour
+  géante associant logements, commerces, bureaux, écoles, équipements de santé,
+  jardins intérieurs et infrastructures collectives dans une même structure
+  verticale.
+
+  Le programme, inspiré des recherches contemporaines sur les mégastructures
+  urbaines, est conçu pour accueillir une population permanente disposant d’une
+  grande partie des services d’une ville ordinaire. Progressivement agrandie et
+  densifiée, la tour développe une administration interne, une économie
+  résidentielle et des systèmes techniques partiellement autonomes.
+
+  En 2049, l’ensemble Maine-Montparnasse constitue une gigantesque arcologie
+  habitée, surnommée « Montparnasse Arcology », dont la population vit dans un
+  environnement urbain vertical relié directement aux réseaux ferroviaires et
+  métropolitains parisiens.
+notes_conception: |-
+  ## Une arcologie dès l’origine
+
+  Il faut modifier profondément le projet architectural de 1968. Une tour de
+  bureaux de 210 mètres ne devient pas une cité autonome par la simple addition
+  de quelques commerces. La construction alternative est nettement plus massive
+  et associe une tour centrale, des volumes annexes et une infrastructure
+  souterraine étendue.
+
+  L’arcologie possède ses écoles, ses jardins suspendus, ses services médicaux
+  et ses commerces. Ses étages deviennent progressivement des quartiers avec
+  leurs identités, leurs assemblées d’habitants et leurs relations de voisinage.
+  La liaison avec la gare Montparnasse est fondamentale : on peut habiter,
+  travailler, étudier et prendre un train sans jamais sortir à l’air libre.
+
+  ## Une autonomie politique plus que matérielle
+
+  Une autonomie complète en eau, en alimentation et en énergie serait peu
+  vraisemblable. L’arcologie reste dépendante des infrastructures parisiennes et
+  cette dépendance donne à la municipalité des moyens de négociation.
+
+  Son problème principal est politique. Après plusieurs générations, la
+  copropriété géante, l’administration de l’ensemble et les assemblées d’étages
+  gouvernent de fait une population comparable à celle d’une commune. Une partie
+  des habitants revendique alors un statut municipal particulier. La réussite
+  technique de l’utopie verticale rend son intégration institutionnelle de plus
+  en plus difficile.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: locale
+  dominantes:
+    - infrastructurelle
+    - sociale
+    - institutionnelle
+    - politique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire de Montparnasse une ville verticale intégrée plutôt qu’un gratte-ciel
+  progressivement détourné, puis déplacer le conflit de sa viabilité technique
+  vers l’émancipation politique de sa population.

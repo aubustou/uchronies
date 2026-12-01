@@ -1,0 +1,424 @@
+schema_version: 2
+numero: "4-18"
+slug: napoleon-buonaparte-devient-le-vauban-de-l-autriche
+titre: Napoléon Buonaparte devient le Vauban de l’Autriche
+resume: >-
+  Le 15 mai 1768, Louis XV refuse le traité sur la Corse. Privé de la voie
+  française, Buonaparte devient réformateur militaire des Habsbourg ; ses
+  méthodes permettent la victoire autrichienne de 1866 et le maintien d’une
+  Allemagne confédérale en 1868.
+date_divergence: '1768-05-15'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8048
+    longitude: 2.1204
+premisse_complete: |-
+  À Versailles, le 15 mai 1768, Louis XV refuse le traité franco-génois et le financement de la conquête de l’intérieur corse. Gênes conserve une souveraineté revendiquée tandis que Paoli gouverne de fait une grande partie de l’île. La famille Buonaparte ne devient pas française : Charles cherche par Livourne et la Toscane une autre carrière pour son fils.
+
+  Admis comme cadet d’artillerie au service des Habsbourg en 1785, Napoléon apprend à transformer ses calculs en procédures acceptables. Ses succès limités en Italie et la protection de l’archiduc Charles lui permettent de réformer les dépôts, les itinéraires, les états-majors et les contrôles. Devenu maréchal, il meurt en 1832 sans avoir régné. Ses disciples adaptent ses méthodes au rail, au prix d’investissements civils, de réquisitions et d’un renforcement de la répression impériale en 1848-1849.
+
+  Sans l’effondrement d’Iéna, la Prusse se réforme moins uniformément, tout en conservant une industrie, des armes et des chefs compétents. En 1866, la concentration austro-saxonne permet à Benedek de battre les Prussiens près de Hořice, sans détruire leur armée. La paix négociée limite la victoire autrichienne et la défaite prive Bismarck de la justification politique de ses dépenses non autorisées ; il quitte le gouvernement.
+
+  Au 31 décembre 1868, une Confédération germanique rénovée associe présidence autrichienne, puissance prussienne et droits des royaumes moyens. Le compromis hongrois laisse d’autres revendications nationales ouvertes, le marché commun reste inachevé et la France républicaine surveille cet équilibre. L’efficacité administrative survit à son fondateur sans résoudre la question des libertés ni celle des peuples.
+notes_conception: |-
+  ### 1. Le point de divergence
+
+  La Corse ne passe pas sous souveraineté française en 1768.
+
+  Il faut éviter de transformer immédiatement ce changement en gigantesque divergence méditerranéenne. La République de Gênes peut conserver temporairement une souveraineté théorique sur l’île, éventuellement sous une forme de compromis avec Paoli, avant qu’un nouvel arrangement politique ne se mette en place.
+
+  L’essentiel est simplement que la famille Buonaparte ne devienne jamais française au moment décisif.
+
+  Napoléon conserve donc :
+
+  * une identité corse très forte ;
+  * une culture italienne ;
+  * une familiarité avec le français ;
+  * une situation sociale ambiguë de petite noblesse périphérique ;
+  * une immense frustration devant les systèmes qui ralentissent son ascension.
+
+  Cette frustration doit rester centrale au personnage.
+
+  ### 2. Ne pas refaire simplement « Napoléon autrichien »
+
+  Le scénario ne doit pas être une transplantation mécanique :
+
+  Napoléon sert l’Autriche → Napoléon gagne les mêmes batailles → Napoléon devient empereur d’Autriche.
+
+  Ce serait beaucoup moins intéressant.
+
+  Le système habsbourgeois doit modifier Napoléon autant que Napoléon le modifie.
+
+  Dans une armée d’Ancien Régime, il ne peut probablement pas devenir général à vingt-quatre ans. Il doit apprendre à convaincre, contourner, rédiger des mémoires, construire des réseaux et accepter des compromis.
+
+  Son génie devient donc moins politique et davantage institutionnel.
+
+  Il reste capable de campagnes fulgurantes, mais son héritage principal devient celui d’un réformateur.
+
+  ### 3. Un Vauban de la guerre de mouvement
+
+  La meilleure référence n’est pas seulement Napoléon lui-même, mais Vauban.
+
+  Buonaparte considère progressivement que la guerre commence bien avant la bataille.
+
+  Il travaille sur :
+
+  * les routes stratégiques ;
+  * les ponts ;
+  * les dépôts ;
+  * les arsenaux ;
+  * les normes d’artillerie ;
+  * les cartes militaires ;
+  * les écoles d’officiers ;
+  * les états-majors ;
+  * les systèmes de réquisition ;
+  * les communications ;
+  * la mobilisation ;
+  * les transports fluviaux ;
+  * plus tard, les chemins de fer.
+
+  Sa question permanente doit être :
+
+  **combien d’hommes peut-on mettre à tel endroit, avec des vivres et des munitions, dans quinze jours ?**
+
+  C’est cette obsession qui constitue son véritable génie dans cet univers.
+
+  ### 4. Un personnage toujours insupportable
+
+  Il ne faut surtout pas en faire un sage fonctionnaire.
+
+  Buonaparte demeure Napoléon.
+
+  Il est :
+
+  * arrogant ;
+  * impatient ;
+  * extraordinairement travailleur ;
+  * susceptible ;
+  * capable de mémoriser des montagnes de données ;
+  * méprisant envers les officiers qu’il considère médiocres ;
+  * perpétuellement furieux contre les lenteurs administratives.
+
+  Ses relations avec Vienne doivent être exécrables.
+
+  On peut accumuler les lettres où il explique à l’empereur que telle organisation est stupide, que tel général est incapable ou que telle route devrait avoir été construite dix ans plus tôt.
+
+  Il devient indispensable précisément parce qu’il est insupportable et qu’il a trop souvent raison.
+
+  ### 5. Les guerres révolutionnaires
+
+  Il faut lui laisser quelques grandes campagnes.
+
+  Sinon le lecteur ne reconnaîtra plus Napoléon.
+
+  Mais elles doivent servir sa carrière de réformateur plutôt que déboucher sur une conquête de l’Europe.
+
+  La campagne d’Italie offre naturellement la scène idéale.
+
+  Dans notre histoire, Bonaparte bat successivement Piémontais et Autrichiens en empêchant leur concentration.
+
+  Dans cet univers, il peut faire exactement l’inverse au service impérial : empêcher les armées françaises et italiennes de coordonner leurs mouvements, les frapper séparément, exploiter la géographie alpine.
+
+  Il faut conserver quelques éclairs reconnaissables :
+
+  * marches forcées ;
+  * concentration rapide ;
+  * artillerie massée ;
+  * attaques sur les communications adverses ;
+  * exploitation immédiate d’une victoire.
+
+  Les autres généraux commencent alors à comprendre que ce Corse raisonne à une autre vitesse.
+
+  ### 6. Pas d’Iéna
+
+  C’est probablement la conséquence dérivée la plus importante.
+
+  Même si la France révolutionnaire connaît de grandes victoires, elle ne dispose jamais du même outil militaire ni du même commandement que sous Napoléon.
+
+  La Prusse peut subir des défaites.
+
+  Elle ne subit pas nécessairement **Iéna-Auerstedt**, c’est-à-dire l’effondrement total de son prestige militaire et politique.
+
+  Sans ce choc :
+
+  * Stein dispose de moins de latitude ;
+  * Hardenberg également ;
+  * Scharnhorst et Gneisenau ont plus de difficulté à transformer l’armée ;
+  * l’émancipation sociale progresse plus lentement ;
+  * la bourgeoisie libérale entretient une relation différente avec l’État prussien.
+
+  Il ne faut pas dire que la Prusse ne se réforme jamais.
+
+  Il faut dire qu’elle se réforme **sans urgence existentielle**.
+
+  ### 7. Le transfert du traumatisme modernisateur
+
+  C’est l’idée centrale du XIXe siècle de ce monde.
+
+  Dans notre histoire :
+
+  **Iéna modernise la Prusse.**
+
+  Dans cet univers :
+
+  **les guerres révolutionnaires modernisent l’Autriche.**
+
+  On obtient donc progressivement une inversion des réputations.
+
+  La Prusse conserve son prestige militaire hérité de Frédéric II, mais une part croissante de ce prestige devient mythologique.
+
+  L’Autriche, elle, paraît bureaucratique et compliquée mais possède désormais derrière cette façade une organisation militaire extrêmement rationnelle.
+
+  Le contraste doit être presque trompeur.
+
+  Berlin donne l’impression d’être moderne.
+
+  Vienne paraît archaïque.
+
+  Mais au moment de mobiliser, c’est l’inverse.
+
+  ### 8. L’héritage institutionnel de Buonaparte
+
+  Il doit mourir assez tôt pour ne pas rencontrer personnellement Bismarck.
+
+  Son influence doit être devenue structurelle.
+
+  Il peut laisser :
+
+  * une académie d’état-major ;
+  * un service cartographique impérial ;
+  * un système de corps territoriaux ;
+  * une doctrine de mobilisation ;
+  * un réseau de routes militaires ;
+  * une administration permanente des dépôts ;
+  * une littérature stratégique abondante.
+
+  Ses écrits deviennent des classiques.
+
+  Les officiers autrichiens apprennent des maximes du « vieux Corse » comme les Français de notre monde apprennent les campagnes de Napoléon.
+
+  Avec le développement du chemin de fer, ses disciples adaptent naturellement ses principes.
+
+  Buonaparte n’a évidemment pas pu prévoir la locomotive dans le détail.
+
+  Mais il a créé l’administration capable de comprendre immédiatement son intérêt militaire.
+
+  ### 9. 1866 : la collision avec Bismarck
+
+  C’est le grand paiement différé du scénario.
+
+  Bismarck peut toujours apparaître.
+
+  La rivalité austro-prussienne existe toujours.
+
+  La question du Schleswig-Holstein peut toujours dégénérer.
+
+  Mais lorsqu’il tente de provoquer une guerre décisive, les conditions sont très différentes.
+
+  Il trouve devant lui une Autriche disposant :
+
+  * d’une mobilisation plus rapide ;
+  * d’un meilleur état-major ;
+  * de lignes logistiques mieux préparées ;
+  * d’une organisation plus souple ;
+  * d’une doctrine ancienne de concentration des forces.
+
+  Inversement, l’armée prussienne peut être légèrement moins avancée qu’historiquement en raison de la faiblesse relative des réformes du début du siècle.
+
+  Il ne faut pas forcément transformer la guerre en écrasement de la Prusse.
+
+  Une victoire autrichienne nette mais coûteuse est plus intéressante.
+
+  ### 10. Bismarck vaincu politiquement
+
+  Le véritable désastre pour Bismarck doit être intérieur.
+
+  Il a défié le parlement prussien sur le budget militaire parce qu’il était convaincu que les succès futurs justifieraient ses méthodes.
+
+  Dans notre histoire, Sadowa lui donne raison.
+
+  Dans cet univers, la défaite lui retire toute justification.
+
+  Les constitutionnalistes peuvent alors lui répondre :
+
+  vous avez gouverné sans budget ;
+
+  vous avez affirmé que l’armée nouvelle garantirait la victoire ;
+
+  vous avez provoqué la guerre ;
+
+  vous l’avez perdue.
+
+  Bismarck peut survivre politiquement quelque temps, mais son projet d’unification allemande sous direction prussienne est profondément discrédité.
+
+  ### 11. Ne surtout pas humilier la Prusse
+
+  C’est probablement la meilleure ironie du scénario.
+
+  La doctrine politique issue de Buonaparte peut contenir une idée simple : une victoire doit supprimer une menace, pas fabriquer une revanche.
+
+  Après la victoire de 1866, l’Autriche impose donc une paix relativement modérée.
+
+  Pas de démembrement massif.
+
+  Pas d’occupation humiliante.
+
+  Pas de tentative de réduire la Prusse à une puissance secondaire.
+
+  Vienne veut simplement empêcher Berlin d’exclure les Habsbourg de l’Allemagne.
+
+  Le vainqueur autrichien reproduit ainsi la politique que Napoléon aurait dû suivre après ses propres victoires dans notre histoire.
+
+  ### 12. Une autre Allemagne
+
+  Il faut éviter une « Grande Allemagne » trop simple.
+
+  L’Empire autrichien reste multinational.
+
+  Vienne ne peut pas absorber purement et simplement l’espace allemand.
+
+  La solution la plus crédible serait plutôt une Confédération germanique rénovée :
+
+  * institutions fédérales renforcées ;
+  * marché commun ;
+  * parlement fédéral limité ;
+  * coordination militaire ;
+  * autonomie des royaumes ;
+  * équilibre austro-prussien.
+
+  La Bavière, la Saxe et le Wurtemberg deviennent des acteurs beaucoup plus importants.
+
+  L’Allemagne se construit alors progressivement comme structure fédérale plutôt que par annexion successive autour de la Prusse.
+
+  ### 13. La réputation posthume de Napoléon
+
+  Dans ce monde, « Napoléon » n’évoque pas nécessairement immédiatement la conquête.
+
+  Buonaparte devient une sorte de combinaison de :
+
+  * Vauban ;
+  * Carnot ;
+  * Clausewitz ;
+  * Moltke ;
+  * et Napoléon.
+
+  Il est étudié comme administrateur de la guerre.
+
+  Son surnom pourrait être quelque chose comme :
+
+  **der Ordner** — l’Ordonnateur ;
+
+  ou plus simplement :
+
+  **der Korsische Marschall** — le Maréchal corse.
+
+  Les historiens débattent éternellement de la question :
+
+  aurait-il pu devenir souverain s’il avait servi un autre pays ?
+
+  La majorité conclut probablement que non.
+
+  Son génie historique fut précisément de ne jamais régner.
+
+  ### 14. Artefacts possibles
+
+  Quelques objets peuvent rendre l’univers immédiatement visible.
+
+  Un portrait officiel du vieux feld-maréchal Buonaparte en uniforme blanc autrichien, couvert de décorations, avec derrière lui une carte du Danube.
+
+  Un exemplaire de son grand traité :
+
+  **Über die Bewegung großer Heere**
+
+  *De la marche des grandes armées.*
+
+  Une carte ferroviaire militaire de 1864 annotée :
+
+  **nach den Grundsätzen Bonapartes**
+
+  « selon les principes de Bonaparte ».
+
+  Et surtout un manuel d’état-major austro-hongrois de la fin du XIXe siècle dont le premier chapitre commencerait par une phrase devenue proverbiale :
+
+  **Une armée qui attend la guerre pour commencer à marcher a déjà perdu.**
+
+  ### 15. Dernière image
+
+  1866.
+
+  Une gare de Bohême.
+
+  Les trains militaires arrivent les uns après les autres selon un horaire établi des mois auparavant.
+
+  Des régiments hongrois, bohêmes et autrichiens débarquent, rejoignent leurs dépôts et repartent immédiatement vers leurs zones de concentration.
+
+  Un jeune officier regarde sa montre.
+
+  Un colonel lui dit :
+
+  — Ne soyez pas surpris. Tout cela a été pensé il y a cinquante ans.
+
+  — Par qui ?
+
+  Le colonel désigne du menton un vieux portrait accroché dans le bureau du chef de gare.
+
+  Un petit homme en uniforme blanc.
+
+  — Par le Corse.
+entites:
+  personnages:
+  - louis-xv
+  - napoleon-bonaparte
+  - pasquale-paoli
+  - charles-bonaparte
+  - charles-louis-d-autriche-teschen
+  - otto-von-bismarck
+  - francois-joseph-ier
+  - ludwig-von-benedek
+  - helmuth-von-moltke-l-ancien
+  - guillaume-ier
+  - ferenc-deak
+  - josef-havel
+  personnages_libres: []
+  organisations:
+    - conseil-aulique-de-guerre
+    - confederation-germanique
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - militaire
+    - institutionnelle
+    - politique
+    - infrastructurelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Que devient le génie d’un conquérant lorsqu’il doit rendre une institution
+    capable de fonctionner sans lui ?
+  singularite: >-
+    Une carrière corse déplacée vers les Habsbourg relie l’apprentissage des
+    réquisitions à la mobilisation ferroviaire de 1866, puis à une Allemagne
+    confédérale qui limite la victoire de l’Autriche.
+  conflit_structurant: >-
+    La continuité et l’efficacité militaires de la monarchie se heurtent aux
+    privilèges, aux coûts civils et aux aspirations politiques de ses peuples.
+  motifs:
+    - idee-devenue-institution
+    - empire-des-flux
+    - homme-providentiel

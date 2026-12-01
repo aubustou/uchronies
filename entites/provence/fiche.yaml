@@ -1,0 +1,6 @@
+schema_version: 1
+slug: provence
+nom: Provence
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Provence

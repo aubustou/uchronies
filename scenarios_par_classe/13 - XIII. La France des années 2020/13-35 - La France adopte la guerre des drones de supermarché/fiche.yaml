@@ -1,0 +1,25 @@
+schema_version: 2
+numero: "13-35"
+slug: la-france-adopte-la-guerre-des-drones-de-supermarche
+titre: La France adopte la guerre des drones de supermarché
+resume: Des militaires français revenus d’Ukraine démontrent qu’un essaim de drones assemblés avec des composants civils peut neutraliser un équipement coûtant plusieurs millions d’euros.
+date_divergence: '2022'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Des militaires français revenus d’Ukraine démontrent qu’un essaim de drones assemblés avec des composants civils peut neutraliser un équipement coûtant plusieurs millions d’euros.
+
+
+  L’armée abandonne une partie de ses grands programmes pour créer des milliers d’ateliers locaux. Lycées professionnels, clubs d’aéromodélisme et entrepôts deviennent les nouvelles manufactures de défense nationale.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []

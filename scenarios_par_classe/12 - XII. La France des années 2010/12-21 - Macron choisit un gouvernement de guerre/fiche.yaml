@@ -1,0 +1,106 @@
+schema_version: 2
+numero: "12-21"
+slug: macron-choisit-un-gouvernement-de-guerre
+titre: Macron choisit un gouvernement de guerre
+resume: Le 14 mai 2017, Macron recrute des ministres expérimentés capables de refuser ses annonces. Leurs
+  compromis stabilisent le gouvernement jusqu’en 2024, au prix de réformes réduites et du retour des professionnels
+  de la politique.
+date_divergence: '2017-05-14'
+precision_date: jour
+lieux_divergence:
+- nom: Palais de l’Élysée, Paris, France
+  latitude: 48.8703
+  longitude: 2.3164
+entites:
+  personnages:
+  - emmanuel-macron
+  - edouard-philippe
+  - alexis-kohler
+  - bruno-le-maire
+  - francois-rebsamen
+  - marisol-touraine
+  - luc-chatel
+  - marylise-lebranchu
+  - patricia-adam
+  - jean-pierre-sueur
+  - nathalie-kosciusko-morizet
+  - gerard-collomb
+  - francois-patriat
+  - jean-yves-le-drian
+  - laurent-berger
+  - francois-bayrou
+  - marine-le-pen
+  - alain-vautrin
+  - sonia-lemaitre
+  - thierry-rousselot
+  - philippe-martinez
+  personnages_libres:
+  - Stéphane Le Foll
+  - Benoist Apparu
+  - Catherine Tasca
+  - Richard Ferrand
+  - Jean-Claude Mailly
+  organisations:
+    - haute-autorite-pour-la-transparence-de-la-vie-publique
+    - assemblee-nationale
+    - senat
+    - cfdt
+    - cgt
+    - force-ouvriere
+    - medef
+    - unedic
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le soir de son investiture, le 14 mai 2017, Emmanuel Macron impose une nouvelle méthode
+  de recrutement : expérience technique et parlementaire, capacité à soutenir un conflit, contrôle des
+  intérêts avant nomination. Édouard Philippe obtient la maîtrise du calendrier législatif ; les ministres
+  peuvent refuser une annonce dont les moyens et les votes ne sont pas assurés. Leur révocation reste
+  possible, mais devient politiquement coûteuse.
+
+
+  L’équipe formée le 24 mai associe des responsables issus de camps rivaux autour de cinq chantiers. Rebsamen
+  négocie le droit du travail et une assurance-chômage moins économe que prévu ; Chatel étale les transformations
+  scolaires ; Lebranchu protège un accès humain aux services territoriaux. Touraine fait remplacer le
+  système universel de retraite par une coordination limitée des régimes. La fiscalité favorable au capital
+  demeure, les concessions absorbent des crédits et les mobilisations sociales ne disparaissent pas.
+
+
+  La pandémie interrompt les calendriers sans que la compétence ministérielle abolisse les pénuries. Réélu
+  en 2022, Macron accepte un accord de législature avec Philippe. En 2023, la coalition maintient l’âge
+  légal général à 62 ans en augmentant progressivement les cotisations ; en 2024, elle lui fait abandonner
+  une dissolution. Au 31 décembre 2024, le pouvoir exécute mieux des ambitions plus modestes, mais favorise
+  les organisations installées, diffère des urgences écologiques et laisse ouverts les conflits de financement
+  et de représentation. Les parcours fictifs d’un ouvrier, d’une enseignante et d’un agent territorial
+  mesurent ces gains imparfaits.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XII
+  periode: La France des années 2010
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  - economique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Un président peut-il gouverner plus efficacement en donnant à ses ministres les moyens
+    de lui dire non ?
+  singularite: Macron conserve son tempérament ; le coût politique de révoquer des ministres expérimentés
+    transforme ses annonces en compromis exécutables, puis ces compromis en positions acquises.
+  conflit_structurant: La préparation des réformes protège les usagers contre l’improvisation, mais réserve
+    la négociation aux professionnels et aux organisations déjà capables de peser.
+  motifs:
+    - homme-providentiel
+    - idee-devenue-institution
+    - centre-contre-peripherie

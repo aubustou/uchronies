@@ -1,0 +1,44 @@
+schema_version: 2
+numero: "5-65"
+slug: le-cylindre-ne-cede-jamais-sa-place
+titre: Le cylindre ne cède jamais sa place
+resume: En 1887, Émile Berliner ne parvient pas à rendre le disque plat reproductible industriellement. Le cylindre phonographique demeure pendant des décennies le principal support commercial de la musique enregistrée.
+date_divergence: "1887"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1887, à Washington, les premiers travaux d’Émile Berliner sur
+  l’enregistrement sonore à disque plat échouent à produire un procédé fiable de
+  duplication industrielle. Berliner abandonne provisoirement son projet de
+  gramophone, tandis que les industriels américains poursuivent leurs
+  investissements dans le phonographe à cylindres développé à partir des
+  inventions de Thomas Edison et d’Alexander Graham Bell. Faute de concurrence
+  efficace du disque plat, les cylindres demeurent pendant plusieurs décennies
+  le principal support commercial de la musique enregistrée.
+notes_conception: >-
+  Explorer les conséquences du coût de reproduction, de la fragilité et du
+  rangement des cylindres. Un marché davantage tourné vers les collections
+  personnelles, l’enregistrement domestique et les appareils mécaniques peut
+  émerger. Il faut déterminer à quel moment un autre système de reproduction de
+  masse finit par l’emporter, sans présumer qu’il s’agit forcément du disque plat.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - economique
+    - scientifique
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

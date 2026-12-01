@@ -1,0 +1,8 @@
+schema_version: 1
+slug: rio-de-janeiro
+nom: Rio de Janeiro
+type: lieu
+alias:
+- Rio
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Rio_de_Janeiro

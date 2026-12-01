@@ -1,0 +1,118 @@
+schema_version: 2
+numero: "6-2"
+slug: humanite-unie
+titre: Humanité unie
+resume: >-
+  Raoul Villain manque Jaurès au Café du Croissant le 31 juillet 1914. La guerre
+  se déroule pareillement, mais la gauche française garde son arbitre : Tours
+  accouche en 1920 de trois partis, dont une Fédération socialiste
+  révolutionnaire qui bâtira, de la Résistance à la Libération, une République
+  sociale et une Internationale de Paris — hostiles au fascisme comme à la
+  tutelle soviétique.
+date_divergence: '1914-07-31'
+precision_date: jour
+entites:
+  personnages:
+    - jean-longuet
+    - pierre-renaudel
+    - ludovic-oscar-frossard
+    - jean-jaures
+    - leon-blum
+    - boris-souvarine
+    - marceau-pivert
+    - maurice-thorez
+    - marcel-cachin
+    - pierre-monatte
+    - ho-chi-minh
+    - raoul-villain
+  personnages_libres:
+    - Paul Faure
+    - Charles Rappoport
+    - Carlo Rosselli
+  organisations:
+    - federation-socialiste-revolutionnaire
+    - humanite-unie
+    - sfic
+source_idee:
+  type: inspiration
+  oeuvre: Hearts of Iron IV
+  support: jeu_video
+premisse_complete: >-
+  Le 31 juillet 1914 à 21 h 40, au Café du Croissant, Raoul Villain tire deux
+  coups de feu sur Jean Jaurès penché vers son voisin de table : les deux balles
+  le manquent. La guerre commence le lendemain comme dans notre histoire et
+  s'achève pareillement ; ce qui change est que la gauche française garde,
+  pendant la guerre puis à Tours, l'arbitre que notre histoire a perdu. Le
+  congrès de Tours aboutit à trois partis : une SFIC communiste réduite, la
+  vieille maison SFIO, et une Fédération socialiste révolutionnaire jaurésienne
+  qui garde L'Humanité, les municipalités, les coopératives et les syndicats.
+
+
+  La Fédération refuse à la fois les ligues et la discipline de Moscou,
+  s'enracine dans les communes et les conseils, arme son antifascisme doctrinal
+  d'un office de documentation qui décapite la Cagoule dès 1937, entre au
+  Front populaire en 1936 avec la loi Zeldin sur les conseils d'atelier, et
+  traverse la défaite de 1940 comme organisation clandestine — l'Agence, puis
+  Humanité unie. À la Libération, ses comités négocient avec de Gaulle, portent
+  les nationalisations et la sécurité sociale avec les intéressés, et font
+  adopter le 27 octobre 1946 une Constitution de République sociale, à deux
+  chambres, dont le Conseil de la République Économique et Sociale.
+
+
+  Le 27 octobre 1946, la France de la République sociale est une puissance
+  moyenne, rationnée, dépendante du crédit Blum-Byrnes, en trêve armée avec la
+  République démocratique du Viêt Nam de Nguyễn Ái Quốc, en conflit larvé avec
+  les colons d'Algérie — et le centre d'une Internationale de Paris que Moscou
+  traite comme son ennemie la plus dangereuse et Washington comme une énigme
+  fâcheuse.
+apport_original: >-
+  Là où l'inspiration initiale supposait un socialisme français détaché de
+  Moscou par décret, le scénario fait reposer ce détachement sur une
+  organisation : un parti troisième né de Tours, doté de journaux, de communes,
+  de coopératives et de syndicats avant d'être doté d'une doctrine. La
+  troisième voie n'y est pas un slogan de tribune mais une administration de
+  la pénurie, avec ses coûts — la division durable de la gauche, la dépendance
+  au dollar, un empire colonial réformé sur le papier et contesté dans les
+  rues.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_revision: '2026-09-21'
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+lieux_divergence:
+  - nom: Café du Croissant, Paris, France
+    commune: Paris
+    pays: France
+    latitude: 48.8692
+    longitude: 2.3433
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Que peut une voix qui a survécu — et que perdent ceux qui n'ont plus
+    d'arbitre ?
+  singularite: >-
+    La divergence ne change ni le cours de la guerre ni le rapport des armées :
+    elle change la composition du congrès de Tours, et avec lui la géométrie
+    entière de la gauche française, jusqu'à une Internationale de Paris en 1946.
+  conflit_structurant: >-
+    Chaque étape rapproche la Fédération du pouvoir et l'éloigne de la
+    révolution : ce qui la sauve en 1940 la transforme en administration en
+    1946.
+  motifs:
+    - homme-providentiel
+    - idee-devenue-institution
+    - ordre-et-liberte-liberte-et-ordre

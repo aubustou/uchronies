@@ -1,0 +1,67 @@
+schema_version: 2
+numero: "5-9"
+slug: la-commune-gagne-la-bataille-de-la-memoire
+titre: La Commune gagne la bataille de la mémoire
+resume: Dès le 16 mai 1871, des communards dispersent doubles, témoignages et images hors de Paris ; la défaite demeure, mais la République ne peut plus confisquer seule le récit de sa répression.
+date_divergence: '1871-05-16'
+precision_date: jour
+lieux_divergence:
+- nom: Hôtel de Ville de Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  La défaite militaire de la Commune demeure, mais, à partir du 16 mai 1871,
+  des imprimeurs, ambulancières, employés municipaux et militants multiplient
+  les doubles de leurs listes, journaux, images et témoignages. Ces fragments
+  gagnent Londres, Bruxelles et Genève avant et pendant la Semaine sanglante.
+
+  Les exilés les transforment en dossiers contradictoires sur les disparus, les
+  procès et la répression. La IIIe République ne peut plus monopoliser le récit
+  de la guerre civile : l’amnistie intervient plus tôt, la gauche conserve des
+  réseaux locaux et la Commune devient durablement une pratique de la preuve,
+  autant qu’une mémoire insurrectionnelle.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - sociale
+  - institutionnelle
+  - culturelle
+  tonalites:
+  - ambigue
+  - tragique
+entites:
+  personnages:
+  - adolphe-thiers
+  - charles-longuet
+  - eugene-varlin
+  - jean-allemane
+  - karl-marx
+  - louise-michel
+  - nathalie-lemel
+  - patrice-de-mac-mahon
+  - prosper-olivier-lissagaray
+  - victor-hugo
+editorial:
+  question_centrale: Qu’est-ce qu’une République peut encore dissimuler lorsque les vaincus ont conservé leurs propres preuves ?
+  singularite: La Commune reste militairement vaincue ; la bifurcation tient à la circulation précoce de doubles, de listes et de témoignages vérifiables.
+  conflit_structurant: Les réseaux de mémoire protègent les victimes de l’État mais risquent aussi de transformer une révolution en procédure.
+  motifs:
+    - gardiens-de-continuite
+relations:
+  variantes: []
+  scenarios_apparentes: []
+jaquette:
+  description: Sur un quai de Seine pluvieux en mai 1871, une charrette emporte une caisse ouverte de journaux, dossiers et plaques photographiques vers une péniche, tandis que Paris fume au loin.
+apport_original: Le scénario suit le destin matériel des doubles, des listes et des archives pour imaginer une Commune vaincue qui transforme durablement les usages français de la preuve, sans effacer ni les violences de 1871 ni les conflits ultérieurs.

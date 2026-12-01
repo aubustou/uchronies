@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "7-105"
+slug: geneve-surveille-vraiment-bruxelles
+titre: Genève surveille vraiment Bruxelles
+resume: Le mandat Ruanda-Urundi reste administrativement séparé du Congo.
+date_divergence: '1923'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Dans les années 1920, la Société des Nations interdit à la Belgique d’intégrer administrativement le Ruanda-Urundi au Congo belge et exige des budgets et administrations distincts.
+notes_conception: Renforcer très tôt l’existence institutionnelle propre du Rwanda et du Burundi.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

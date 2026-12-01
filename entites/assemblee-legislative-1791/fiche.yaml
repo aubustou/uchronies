@@ -1,0 +1,10 @@
+schema_version: 1
+slug: assemblee-legislative-1791
+nom: Assemblée nationale législative
+type: institution
+alias:
+- Assemblée législative
+- La Législative
+qualite: Assemblée de la monarchie constitutionnelle française de 1791 à 1792.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Assemblée_nationale_législative_(Révolution_française)

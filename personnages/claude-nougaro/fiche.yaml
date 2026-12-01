@@ -1,0 +1,10 @@
+schema_version: 1
+slug: claude-nougaro
+nom: Claude Nougaro
+fictif: false
+nom_de_tri: Nougaro, Claude
+qualite: Chanteur français dont le phrasé et le répertoire sont nourris par le jazz
+naissance: '1929-09-09'
+mort: '2004-03-04'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Claude_Nougaro

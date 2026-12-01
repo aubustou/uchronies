@@ -1,0 +1,12 @@
+schema_version: 1
+slug: adelaide-labille-guiard
+nom: Adélaïde Labille-Guiard
+fictif: false
+qualite: Portraitiste reçue à l’Académie royale de peinture et de sculpture en 1783
+nom_de_tri: Labille-Guiard, Adélaïde
+naissance: '1749'
+mort: '1803'
+alias:
+- Labille-Guiard
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ad%C3%A9la%C3%AFde_Labille-Guiard

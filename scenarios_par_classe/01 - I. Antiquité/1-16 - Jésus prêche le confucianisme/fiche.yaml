@@ -1,0 +1,38 @@
+schema_version: 2
+numero: "1-16"
+slug: jesus-preche-le-confucianisme
+titre: Jésus prêche le confucianisme
+resume: Jésus fait de la piété filiale, de l'exemple moral du gouvernant et de l'harmonie des relations humaines le cœur de son enseignement.
+date_divergence: '0030'
+entites:
+  personnages:
+  - jesus
+  - confucius
+precision_date: annee
+lieux_divergence:
+- nom: Capharnaüm, Palestine
+  latitude: 32.88
+  longitude: 35.573
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Vers l''an 30, des recueils de maximes venus de Chine circulent, par les routes d''Asie centrale, parmi les marchands et les lettrés de Syrie. Jésus y découvre une pensée attribuée à Confucius et y reconnaît un complément à la Loi : l''ordre juste ne repose pas d''abord sur la contrainte, mais sur la vertu de ceux qui gouvernent et sur des devoirs réciproques entre parents, enfants, maîtres, élèves et voisins.
+
+
+  Sa prédication présente le Royaume de Dieu comme une communauté de ren, l''humanité bienveillante. Il insiste sur la piété filiale, la correction des rites, l''étude et l''examen de soi. Les puissants doivent donner l''exemple avant de commander ; les riches doivent remplir les obligations attachées à leur rang ; les humbles doivent pouvoir apprendre et être reconnus pour leur mérite. Les paraboles deviennent des leçons sur le gouvernement vertueux, la juste mesure et la restauration de l''harmonie plutôt que des appels au renversement immédiat du monde.
+
+
+  Après sa mort, les disciples organisent des écoles autant que des assemblées de fidèles. L''Église naissante forme des scribes, conseille les magistrats et juge les dirigeants à leur conduite plus qu''à leur naissance. Lorsque Rome découvre ce christianisme, elle n''y voit pas seulement une espérance messianique, mais une doctrine concurrente de l''autorité impériale : le souverain peut-il réclamer l''obéissance s''il n''incarne pas lui-même la vertu ?'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+editorial:
+  motifs: []
+relations:
+  variantes: []
+  scenarios_apparentes: []

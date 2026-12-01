@@ -1,0 +1,9 @@
+schema_version: 1
+slug: waffen-ss
+nom: Waffen-SS
+type: organisation
+qualite: Branche armée de la SS du régime nazi.
+alias:
+- Waffen SS
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Waffen-SS

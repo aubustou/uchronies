@@ -1,0 +1,6 @@
+schema_version: 1
+slug: choisy-le-roi
+nom: Choisy-le-Roi
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Choisy-le-Roi

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: antoine-quentin-fouquier-tinville
+nom: Antoine Quentin Fouquier-Tinville
+fictif: false
+nom_de_tri: Fouquier-Tinville, Antoine Quentin
+qualite: Accusateur public du Tribunal révolutionnaire
+naissance: '1746'
+mort: '1795'
+alias:
+- Fouquier-Tinville
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Antoine_Fouquier-Tinville

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: kurt-cobain
+nom: Kurt Cobain
+fictif: false
+nom_de_tri: Cobain, Kurt
+qualite: Chanteur et guitariste de Nirvana
+naissance: '1967-02-20'
+mort: '1994-04-05'
+alias:
+- Kurt Donald Cobain
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Kurt_Cobain

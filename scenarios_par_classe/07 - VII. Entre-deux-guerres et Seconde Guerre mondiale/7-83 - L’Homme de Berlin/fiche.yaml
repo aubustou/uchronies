@@ -1,0 +1,87 @@
+schema_version: 2
+numero: "7-83"
+slug: lhomme-de-berlin
+titre: L’Homme de Berlin
+resume: Capturé à Saint-Martin-de-Boscherville le 16 juin 1940, de Gaulle devient le symbole d’une France
+  libre gouvernée sans lui. Libéré après la mort de Hitler en juillet 1944, il refuse une paix séparée
+  et doit, à son retour, composer avec les institutions nées de son absence.
+date_divergence: '1940-06-16'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 16 juin 1940, une panne contraint l’avion qui ramène Charles de Gaulle de Londres à se poser dans une prairie de Saint-Martin-de-Boscherville, en territoire occupé. Capturé, le sous-secrétaire d’État est gardé par Berlin malgré les demandes ultérieures de Vichy. Son texte de refus, exfiltré par des prisonniers et des intermédiaires, est lu par René Cassin à la BBC le 20 juillet 1940.
+
+  La France libre se construit autour d’une présidence empêchée : Cassin, Muselier, Catroux et Éboué prennent des décisions dont ils assument eux-mêmes les signatures. Les rares billets du captif définissent des principes, mais leurs délais et leur incertitude interdisent un commandement depuis la cellule. À Alger, en 1943, un comité réunit les légitimités militaires, territoriales et résistantes sans les confondre avec celle du prisonnier.
+
+  Friedrich Albrecht, interprète allemand fictif, relie le dossier de captivité aux préparatifs des conjurés. Le récit fait d’un délai gagné dans leurs formalités la possibilité d’emporter ensemble deux charges explosives le 20 juillet 1944. Hitler meurt ; Walkyrie donne aux insurgés une maîtrise partielle de Berlin. De Gaulle est libéré dans la nuit du 20 au 21 juillet, puis refuse de servir une paix occidentale séparée ou la préservation des conquêtes allemandes.
+
+  Le Reich se fracture. Une capitulation principale est signée le 28 septembre, sans arrêter immédiatement les combats ni les persécutions dans les territoires réfractaires. De Gaulle reste à Berlin pour faire vérifier les libérations, puis revient par Metz le 18 octobre et Paris le 21. Un vote lui confie la direction du Gouvernement provisoire le 25 octobre : son prestige ne remplace pas un mandat.
+
+  Le compromis constitutionnel de 1946 établit une république parlementaire et une présidence d’arbitrage. De Gaulle l’exerce de janvier 1947 à janvier 1954, puis laisse René Coty lui succéder. Au 20 juillet 1955, la France a renforcé sa présence dans les affaires allemandes et la mémoire des captifs, mais demeure dépendante de ses alliés, confrontée à deux Allemagnes et aux contradictions coloniales. La légende du chef qui aurait tout dirigé masque le travail collectif accompli sans lui.
+notes_conception: |-
+  Le récit est achevé : préserver la distinction entre autorité symbolique du captif et décisions exécutoires des responsables libres. Le succès de Walkyrie est une seconde bifurcation contingente, rendue possible par un circuit administratif fictif ; il ne découle pas nécessairement de la capture.
+
+  Le point cartographique représente la commune de Saint-Martin-de-Boscherville, non une parcelle d’atterrissage attestée. Les lieux de détention près de Berlin et de Potsdam sont fictifs. Les dates des personnages réels dans le référentiel restent celles de notre histoire.
+
+  La jaquette doit évoquer le prologue au Bendlerblock en juillet 1944, sans Berlin rasé ni pose triomphale. La consigne actuelle interdit tout texte, y compris le marquage KG décrit dans le récit. Le prompt de remplacement est conservé dans jaquette-prompt.md.
+
+  Émile Vautrin, adjudant instituteur de ce récit, est un homonyme distinct de l’ajusteur fictif du programme Bugatti 110P déjà documenté dans le corpus. Son libellé de fiche est désambiguïsé sans modifier le scénario.
+entites:
+  personnages:
+  - charles-de-gaulle
+  - adolf-hitler
+  - claus-von-stauffenberg
+  - ludwig-beck
+  - carl-friedrich-goerdeler
+  - rene-cassin
+  - emile-muselier
+  - georges-catroux
+  - felix-eboue
+  - jean-moulin
+  - henri-giraud
+  - winston-churchill
+  - franklin-d-roosevelt
+  - joseph-staline
+  - rene-coty
+  - friedrich-albrecht
+  - emile-vautrin-berlin
+  personnages_libres: []
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - militaire
+  - institutionnelle
+  - culturelle
+  tonalites:
+  - ambigue
+  - tragique
+editorial:
+  question_centrale: Que vaut l’autorité d’un chef captif lorsque ceux qui gouvernent en son nom acquièrent
+    leur propre légitimité ?
+  singularite: Un gaullisme de captivité fait naître des institutions collégiales avant le retour du général
+    ; sa libération par les conjurés allemands lui impose de séparer reconnaissance personnelle, capitulation
+    et justice.
+  conflit_structurant: Le prestige indivisible du prisonnier affronte la responsabilité effective de ceux
+    qui ont combattu, administré et signé sans lui.
+  motifs:
+  - homme-providentiel
+  - idee-devenue-institution
+  - centre-contre-peripherie
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Saint-Martin-de-Boscherville, France (repère communal de l’atterrissage fictif)
+  latitude: 49.4442
+  longitude: 0.9628

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: palais-du-louvre
+nom: Palais du Louvre
+type: lieu
+alias:
+- Louvre
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Palais_du_Louvre

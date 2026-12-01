@@ -1,0 +1,12 @@
+schema_version: 1
+slug: fabre-d-eglantine
+nom: Fabre d’Églantine
+fictif: false
+qualite: Dramaturge et conventionnel impliqué dans la liquidation de la Compagnie des Indes
+naissance: '1750'
+mort: '1794'
+alias:
+- Fabre
+- Philippe Fabre
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Fabre_d%27%C3%89glantine

@@ -1,0 +1,7 @@
+schema_version: 1
+slug: althing
+nom: Althing
+type: institution
+alias:
+  - Alþingi
+qualite: Parlement de l’Islande

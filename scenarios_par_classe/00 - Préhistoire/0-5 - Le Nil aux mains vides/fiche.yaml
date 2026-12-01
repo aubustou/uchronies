@@ -1,0 +1,56 @@
+schema_version: 2
+numero: "0-5"
+slug: le-nil-aux-mains-vides
+titre: Le Nil aux mains vides
+resume: >-
+  Dès le Néolithique, les crues du Nil déposent des limons moins fertilisants :
+  l'Égypte demeure unifiée par son fleuve, mais son moindre surplus agricole
+  transforme l'État pharaonique, ses rapports avec ses voisins et la
+  Méditerranée.
+date_divergence: '-6000'
+precision_date: annee
+lieux_divergence:
+  - nom: Haute vallée du Nil, Égypte
+    latitude: 25.5
+    longitude: 32.5
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Dès le début du Néolithique dans la vallée du Nil, vers 6000 av. J.-C., les
+  sédiments transportés par le fleuve depuis ses bassins versants africains
+  sont sensiblement moins riches en éléments fertilisants que dans notre
+  histoire. Le débit du Nil et la régularité de ses crues demeurent globalement
+  inchangés, mais les terres agricoles de la vallée et du delta égyptiens
+  produisent durablement des récoltes moins abondantes, privant les sociétés
+  qui s'y développent d'une partie de leur surplus agricole historique.
+notes_conception: >-
+  Explorer les conséquences de cette moindre fertilité sur l'émergence de
+  l'État pharaonique, la densité démographique, la concentration des richesses,
+  la monumentalité funéraire, les innovations agronomiques, les rapports avec
+  la Nubie et le Levant, ainsi que les grands circuits céréaliers
+  méditerranéens. Ne pas supposer que l'Égypte disparaît ou que son unification
+  échoue nécessairement : la géographie du Nil continue de favoriser les
+  communications et l'intégration politique. Distinguer une baisse modérée des
+  rendements, qui transforme la civilisation égyptienne, d'un appauvrissement
+  majeur, susceptible de modifier jusqu'à l'apparition des premières dynasties.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: '0'
+  periode: Préhistoire
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - economique
+    - sociale
+    - politique
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,6 @@
+schema_version: 1
+slug: bassin-parisien
+nom: Bassin parisien
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bassin_parisien

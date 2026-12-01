@@ -1,0 +1,113 @@
+schema_version: 2
+numero: "7-130"
+slug: il-fait-meilleur-temps-dans-le-pacifique-les-5-et-6-decembre-1941
+titre: Il fait meilleur temps dans le Pacifique les 5 et 6 décembre 1941
+resume: 'Les 5 et 6 décembre 1941, une mer calme ramène l’Enterprise à Pearl Harbor avant l’attaque qui
+  le met hors de combat. Son absence permet une victoire navale japonaise à Midway : la guerre se prolonge,
+  Nouméa devient plus indispensable et le retour français en Indochine plus tardif et contesté.'
+date_divergence: '1941-12-05'
+precision_date: jour
+lieux_divergence:
+- nom: Pearl Harbor, Oahu, États-Unis — port de retour de l’Enterprise
+  latitude: 21.3679
+  longitude: -157.9771
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Les 5 et 6 décembre 1941, la houle reste faible sur la route de Wake à Oahu. L’Enterprise
+  rejoint Pearl Harbor dans l’après-midi du 6. Le lendemain, des torpilles et une bombe le frappent près
+  de Ford Island ; les incendies et l’envahissement des machines le rendent indisponible. Renfloué, il
+  ne sera pas reconstruit comme porte-avions.
+
+
+  Privée de ce pont d’envol, la marine américaine réduit ses raids et annule l’expédition Doolittle. Yamamoto
+  obtient néanmoins le maintien de l’opération contre Midway. En juin 1942, le Yorktown détruit le Soryu,
+  mais l’Akagi et le Kaga échappent à la convergence historique des bombardiers. Le Yorktown est perdu,
+  le Hornet endommagé se replie. Les Japonais remportent la bataille navale sans réussir à occuper l’atoll.
+
+
+  L’offensive américaine dans le Pacifique sud est différée. Nouméa devient une base plus indispensable,
+  dont les moyens américains renforcent et contraignent à la fois la souveraineté française. Les contrats
+  militaires transforment le travail et les revenus sans abolir les hiérarchies coloniales. L’industrie
+  américaine finit par renverser le rapport de forces ; les campagnes sont recomposées, non simplement
+  décalées.
+
+
+  Les Mariannes sont conquises en 1945. Le projet Manhattan conserve son calendrier technique, mais le
+  commandement attend des bases équipées : Hiroshima et Kokura sont frappées en septembre dans cette branche.
+  Le Japon annonce sa reddition le 18 septembre et la signe le 2 octobre. Le prolongement de l’occupation
+  aggrave les contraintes en Indochine et retarde le retour français. Un accord franco-vietnamien fictif
+  est signé le 12 juin 1946 ; au 31 décembre, il subsiste formellement, tandis que les ports, les recettes
+  et la souveraineté restent disputés.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - militaire
+  - politique
+  - economique
+  - sociale
+  tonalites:
+  - tragique
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+notes_conception: 'La divergence commence en mer le 5 décembre 1941, et non lors de l’attaque du 7. Pearl
+  Harbor sert de repère cartographique représentatif du retour : ses coordonnées ne prétendent localiser
+  ni le groupe naval le 5 décembre ni son mouillage fictif près de Ford Island. Le maintien de Midway
+  sans raid Doolittle, le résultat tactique et le délai d’emploi nucléaire sont des hypothèses explicites,
+  documentées comme telles dans sources.md.'
+editorial:
+  question_centrale: Que change une victoire navale lorsqu’elle prolonge une guerre sans donner les moyens
+    de la gagner ?
+  singularite: Deux jours de mer calme retirent un pont d’envol à Midway ; le récit suit ensuite ce temps
+    perdu jusque dans les ateliers, les contrats de Nouméa et les comptes du riz au Tonkin.
+  conflit_structurant: Le gain de temps militaire japonais se heurte à la puissance industrielle américaine
+    ; l’utilité logistique française se heurte aux souverainetés et aux droits qu’elle prétend restaurer
+    sans les négocier.
+  motifs:
+  - empire-des-flux
+  - victoire-empoisonnee
+entites:
+  personnages:
+  - william-halsey
+  - george-murray
+  - chester-nimitz
+  - isoroku-yamamoto
+  - chuichi-nagumo
+  - ernest-king
+  - joseph-rochefort
+  - frank-jack-fletcher
+  - marc-mitscher
+  - philippe-leclerc-de-hauteclocque
+  - jean-sainteny
+  - franklin-d-roosevelt
+  - harry-s-truman
+  - douglas-macarthur
+  - charles-de-gaulle
+  - georges-thierry-d-argenlieu
+  - jean-decoux
+  - ho-chi-minh
+  - joseph-staline
+  - hirohito
+  - thomas-kelleher
+  - emile-rolly
+  - berthe-rolly
+  - pham-van-dinh-tonkin
+  personnages_libres:
+  - James Doolittle
+  - Max Leslie
+  organisations:
+    - united-states-navy
+    - station-hypo
+    - marine-imperiale-japonaise
+    - france-libre
+    - viet-minh

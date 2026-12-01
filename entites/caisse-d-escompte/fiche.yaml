@@ -1,0 +1,6 @@
+schema_version: 1
+slug: caisse-d-escompte
+nom: Caisse d’escompte
+type: institution
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Caisse_d%27escompte

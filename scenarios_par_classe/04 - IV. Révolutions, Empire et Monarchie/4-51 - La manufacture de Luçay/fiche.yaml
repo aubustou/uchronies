@@ -1,0 +1,69 @@
+schema_version: 2
+numero: "4-51"
+slug: la-manufacture-de-lucay
+titre: La manufacture de Luçay
+resume: >-
+  En 1794, la Convention fait des forges de Luçay-le-Mâle une manufacture
+  nationale permanente. Cet établissement public berrichon survit en se
+  spécialisant dans la réparation et les petites séries, au prix d’une longue
+  dépendance du territoire envers les commandes de l’État.
+date_divergence: '1794'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1794, la Convention transforme la réquisition des forges de Luçay-le-Mâle
+  en manufacture nationale permanente et conserve Jean-Baptiste-Charles Legendre
+  de Luçay comme administrateur technique sous contrôle public. L’établissement
+  ne devient jamais un grand arsenal : il traverse les régimes en réparant,
+  contrôlant et produisant de petites séries, tout en faisant du bourg berrichon
+  un territoire industriel durable mais dépendant des commandes de l’État.
+notes_conception: |-
+  Le scénario donne au Berry un petit bassin industriel public avant la grande
+  industrialisation. Étudier les marchés militaires, le statut administratif de
+  la manufacture, ses approvisionnements en combustible et en minerai, ainsi que
+  la capacité de son personnel à traverser les changements de régime.
+
+  L’enjeu est de savoir si Luçay peut traverser le XIXe siècle comme une
+  mini-Ruelle ou une mini-Imphy, sans lui attribuer mécaniquement une place
+  nationale démesurée. Explorer ses relations avec les ouvriers, les paysans, les
+  réseaux de transport et les industriels privés qui contestent ou exploitent ce
+  statut exceptionnel.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_revision: '2026-11-29'
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - economique
+    - militaire
+    - sociale
+  tonalites:
+    - ambigue
+lieux_divergence:
+  - nom: Luçay-le-Mâle, France
+    commune: Luçay-le-Mâle
+    pays: France
+    latitude: 47.12996
+    longitude: 1.44173
+entites:
+  personnages:
+    - jean-baptiste-charles-legendre-de-lucay
+    - mathieu-foussel
+    - anne-billaud
+    - lise-pichon
+  organisations:
+    - commission-des-armes-et-des-poudres
+    - manufacture-nationale-de-lucay
+  lieux:
+    - lucay-le-male
+relations:
+  variantes: []
+  scenarios_apparentes: []

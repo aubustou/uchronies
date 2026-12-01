@@ -1,0 +1,7 @@
+schema_version: 1
+slug: capharnaum
+nom: Capharnaüm
+type: lieu
+qualite: Localité antique sur la rive nord du lac de Tibériade
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Capharna%C3%BCm

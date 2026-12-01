@@ -1,0 +1,7 @@
+schema_version: 1
+slug: judee
+nom: Judée
+type: lieu
+qualite: Région du Levant méridional qui comprend Jérusalem
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jud%C3%A9e

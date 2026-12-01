@@ -1,0 +1,32 @@
+schema_version: 2
+numero: "12-23"
+slug: le-seigle-vient-de-hromova-balka
+titre: Le seigle vient de Hromova Balka
+resume: >-
+  Une entreprise céréalière récente choisit ce village pour ses bâtiments. # VII. Gohory, Eure-et-Loir
+date_divergence: '2015'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Au début du XXIe siècle, une entreprise céréalière du secteur choisit les anciens bâtiments agricoles de Hromova Balka pour installer ses silos, son atelier de transformation et le conditionnement d’une spécialité de seigle vendue sous le nom du village.
+notes_conception: >-
+  Dans un village de quelques dizaines d’habitants, quelques dizaines d’emplois constituent déjà une divergence majeure.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XII
+  periode: La France des années 2010
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

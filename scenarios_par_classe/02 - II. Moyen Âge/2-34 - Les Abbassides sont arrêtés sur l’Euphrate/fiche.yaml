@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "2-34"
+slug: les-abbassides-sont-arretes-sur-leuphrate
+titre: Les Abbassides sont arrêtés sur l’Euphrate
+resume: La révolution de 750 échoue.
+date_divergence: '750'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 750, les Omeyyades remportent la confrontation décisive contre la révolution abbasside et conservent leur califat centré sur Damas.
+notes_conception: Maintenir durablement en Syrie le centre politique du monde musulman.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

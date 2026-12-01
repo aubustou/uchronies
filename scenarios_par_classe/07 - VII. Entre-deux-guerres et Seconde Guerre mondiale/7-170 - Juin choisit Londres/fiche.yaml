@@ -1,0 +1,39 @@
+schema_version: 2
+numero: "7-170"
+slug: juin-choisit-londres
+titre: Juin choisit Londres
+resume: >-
+  Libéré de captivité en 1941, Juin rejoint Londres plutôt que l’armée d’Afrique :
+  de Gaulle gagne un commandant de premier rang et Vichy perd son spécialiste de
+  l’AFN.
+date_divergence: '1941-06'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En juin 1941, libéré de captivité allemande à la demande du gouvernement de
+  Pétain afin de servir en Afrique du Nord, le général Alphonse Juin refuse de
+  rejoindre le Maroc et gagne la Grande-Bretagne. Il se rallie à Charles de Gaulle
+  en apportant sa connaissance de l’armée d’Afrique, de ses officiers et de ses
+  possibilités militaires, au moment même où Vichy comptait faire de lui l’un des
+  piliers de son dispositif nord-africain.
+notes_conception: >-
+  Ne pas faire de Juin un passe-partout : son arrivée renforce spectaculairement
+  les capacités de commandement de la France libre et son regard sur l’AFN, mais
+  elle peut aussi créer une rivalité avec les chefs déjà ralliés et durcir la
+  surveillance vichyste sur l’armée d’Afrique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes: [militaire, politique]
+  tonalites: [ambigue]
+relations:
+  variantes: []
+  scenarios_apparentes: []

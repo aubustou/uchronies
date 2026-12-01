@@ -1,0 +1,6 @@
+schema_version: 1
+slug: olympia
+nom: Olympia
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Olympia_(Paris)

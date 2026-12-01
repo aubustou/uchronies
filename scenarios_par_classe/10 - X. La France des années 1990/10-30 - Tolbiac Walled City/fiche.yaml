@@ -1,0 +1,82 @@
+schema_version: 2
+numero: "10-30"
+slug: tolbiac-walled-city
+titre: Tolbiac Walled City
+resume: >-
+  En 1991, Paris Rive Gauche devient une infrastructure ouverte à la construction
+  progressive au-dessus des voies. En 2049, une cité suspendue de logements, de
+  commerces et de passerelles domine les trains du sud-est parisien.
+date_divergence: "1991"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1991, à Paris, dans le 13e arrondissement, lors de la création de la zone
+  d’aménagement concerté Paris Rive Gauche destinée à transformer les anciens
+  terrains industriels et ferroviaires entre la gare d’Austerlitz et
+  Ivry-sur-Seine, les pouvoirs publics choisissent de construire au-dessus du
+  faisceau ferroviaire une vaste infrastructure porteuse, sur laquelle les
+  promoteurs et les habitants pourront édifier progressivement leurs propres
+  bâtiments.
+
+  L’opération, destinée à fournir davantage de logements sans supprimer les
+  installations ferroviaires, se développe selon un système de concessions de
+  volumes constructibles et d’extensions successives. Face à la pénurie de
+  logements parisiens, les autorités multiplient les dérogations et finissent
+  par perdre le contrôle de la densification.
+
+  En 2049, une gigantesque cité suspendue, composée de bâtiments superposés, de
+  passerelles, de commerces et de logements, domine les voies ferrées du
+  sud-est parisien. Surnommée « Tolbiac Walled City », elle forme une ville
+  verticale dont une grande partie des habitants vit et circule au-dessus des
+  trains.
+notes_conception: |-
+  ## Une ville sans sol ordinaire
+
+  La ZAC Paris Rive Gauche et ses emprises industrielles et ferroviaires
+  fournissent l’ancrage réel. Le site possède une particularité que les autres
+  villes murées n’ont pas : l’intégralité du système urbain doit composer avec
+  les trains, les vibrations, les contraintes de sécurité ferroviaire et les
+  limites des ouvrages porteurs.
+
+  Cette situation engendre une architecture de logements suspendus, de marchés
+  au-dessus des voies, de rues intérieures et de quartiers accessibles par des
+  ascenseurs depuis les gares. La Bibliothèque nationale de France peut subsister
+  comme un ensemble monumental au milieu de cette densification ou prendre une
+  forme différente dans la branche alternative.
+
+  ## Deux pouvoirs superposés
+
+  Les cheminots et les autorités ferroviaires gardent le contrôle du niveau
+  inférieur, tandis qu’une société urbaine presque autonome se développe au-dessus
+  de leurs installations. Les accès techniques, les risques d’incendie, les
+  évacuations et les interruptions de trafic obligent pourtant les deux mondes à
+  négocier sans cesse.
+
+  Dans un éventuel croisement avec Bercy, une passerelle sur la Seine pourrait
+  devenir un axe commercial majeur entre les deux cités. Cette connexion reste
+  une possibilité de récit et non une condition de leur existence.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: X
+  periode: La France des années 1990
+  plausibilite: speculative
+  echelle: locale
+  dominantes:
+    - infrastructurelle
+    - sociale
+    - institutionnelle
+    - economique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Construire une ville qui ne dispose jamais d’un sol ordinaire et dont
+  l’autonomie demeure limitée par le pouvoir ferroviaire, les charges et les
+  trains qui continuent de circuler sous ses habitants.

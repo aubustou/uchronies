@@ -1,0 +1,6 @@
+schema_version: 1
+slug: billboard
+nom: Billboard
+type: media
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Billboard_(magazine)

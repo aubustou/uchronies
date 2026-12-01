@@ -1,0 +1,8 @@
+schema_version: 1
+slug: universite-harvard
+nom: Université Harvard
+type: institution
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Université_Harvard
+alias:
+- Harvard

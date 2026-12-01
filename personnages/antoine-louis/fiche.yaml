@@ -1,0 +1,10 @@
+schema_version: 1
+slug: antoine-louis
+nom: Antoine Louis
+fictif: false
+nom_de_tri: Louis, Antoine
+qualite: Chirurgien consulté sur l’application du code pénal de 1791
+naissance: '1723'
+mort: '1792'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Antoine_Louis

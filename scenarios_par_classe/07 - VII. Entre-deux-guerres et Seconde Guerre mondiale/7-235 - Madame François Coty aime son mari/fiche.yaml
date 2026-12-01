@@ -1,0 +1,72 @@
+schema_version: 2
+numero: "7-235"
+slug: madame-francois-coty-aime-son-mari
+titre: Madame François Coty aime son mari
+resume: >-
+  En 1929, Yvonne Le Baron renonce à divorcer de François Coty à condition de
+  prendre le contrôle du Figaro et de séparer la presse de la parfumerie. Coty
+  conserve L'Ami du peuple, qui doit désormais financer seul ses combats
+  nationalistes.
+date_divergence: '1929'
+precision_date: annee
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Paris, en 1929, Yvonne Alexandrine Le Baron renonce à divorcer de François
+  Coty, le parfumeur qui a acquis Le Figaro et lancé le quotidien populaire
+  L'Ami du peuple pour diffuser ses idées nationalistes. Elle lui propose de
+  rester avec lui à condition qu'il lui cède le contrôle du Figaro et qu'il
+  cesse de couvrir les pertes de ses journaux avec les bénéfices de la
+  parfumerie. François accepte. Dès 1929, Yvonne prend la tête du Figaro et
+  François conserve la direction de L'Ami du peuple, qui doit désormais vivre
+  de ses ventes et de sa publicité.
+notes_conception: |-
+  - Yvonne l'aime assez pour risquer une scène tous les matins. La première éclate quand François descend déjeuner et découvre que son éditorial a été refusé par son propre journal. C'est elle qui lui tend le numéro.
+  - François a voulu que L'Ami du peuple soit un quotidien populaire vendu bien moins cher que ses concurrents. Privé des bénéfices de la parfumerie, il doit choisir entre augmenter son prix, réduire ses ambitions, trouver des annonceurs ou convaincre des bailleurs de financer sa ligne politique.
+  - La séparation financière ne modère pas automatiquement François Coty. Elle transforme les moyens dont il dispose, les alliances qu'il recherche et le prix que ses soutiens peuvent exiger de lui.
+  - En 1933, la création de Solidarité française devient l'épreuve du pacte conjugal. François peut tenir parole sur les journaux et trouver tout de même le moyen de dépenser une fortune en politique. Yvonne doit alors décider si elle lui a demandé ce qu'elle voulait vraiment.
+  - Suivre parallèlement la transformation du Figaro. Sa nouvelle propriétaire doit choisir une direction, regagner un lectorat modéré sans fabriquer un journal sans caractère et résister aux tentatives de François pour intervenir par le mariage dans une rédaction qu'il ne contrôle plus juridiquement.
+  - Ne pas faire d'Yvonne une tutrice infaillible ni réduire le mariage à une plaisanterie domestique. Le transfert du pouvoir éditorial, la protection de l'entreprise de parfumerie et la circulation de l'argent entre patrimoine conjugal, presse et action politique doivent produire des conflits juridiques et économiques précis.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - economique
+  - culturelle
+  - sociale
+  tonalites:
+  - satirique
+  - ambigue
+entites:
+  personnages:
+  - francois-coty
+  - yvonne-le-baron
+  organisations:
+  - le-figaro
+  - l-ami-du-peuple
+  - parfums-coty
+  - solidarite-francaise
+  lieux:
+  - paris
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - madame-coty-aime-son-mari
+apport_original: >-
+  Le geste conjugal ne change pas les opinions de François Coty : il sépare
+  seulement, cinq ans avant sa mort, son pouvoir de presse de sa fortune
+  industrielle et place son épouse à la tête du journal qu'elle aurait
+  historiquement contrôlé après lui.

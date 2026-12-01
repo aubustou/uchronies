@@ -1,0 +1,165 @@
+schema_version: 2
+numero: "7-68"
+slug: la-republique-dordre-nait-place-de-la-concorde
+titre: La République d’ordre naît place de la Concorde
+resume: >-
+  Le 6 février 1934, François de La Rocque maintient les Croix-de-Feu dans la
+  rue. Leur victoire ne porte pas un chef de Ligue au pouvoir : elle permet à
+  Gaston Doumergue de remplacer la IIIe République parlementaire par une
+  République présidentielle, conservatrice et sociale, dont La Rocque apprend
+  ensuite à devenir l’héritier.
+date_divergence: '1934-02-06'
+precision_date: jour
+lieux_divergence:
+  - nom: Paris, France
+    latitude: 48.8566
+    longitude: 2.3522
+entites:
+  personnages:
+    - francois-de-la-rocque
+    - edouard-daladier
+    - albert-lebrun
+  personnages_libres:
+    - Gaston Doumergue
+  organisations:
+    - solidarite-francaise
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 6 février 1934, les Ligues ne se dispersent pas.
+
+  François de La Rocque, convaincu que le gouvernement Daladier a perdu toute légitimité après l’affaire Stavisky, donne aux Croix-de-Feu l’ordre qu’il n’a jamais donné dans notre histoire : marcher jusqu’au Palais-Bourbon et tenir leurs positions. Leur discipline transforme une manifestation confuse en démonstration de force organisée.
+
+  Lorsque les premiers manifestants franchissent les barrages, les forces de l’ordre hésitent. Beaucoup de ceux qui avancent sont d’anciens combattants, décorés de 1914-1918. Plusieurs unités refusent d’ouvrir le feu. D’autres tirent. Les morts se comptent bientôt par dizaines.
+
+  À l’aube du 7 février, Paris semble au bord de la guerre civile.
+
+  Daladier démissionne. Mais cette fois, la simple formation d’un nouveau cabinet ne suffit plus. Les associations d’anciens combattants, les Ligues et une partie de la droite exigent la fin du « régime des partis ». À gauche, la CGT et les partis ouvriers préparent la riposte. Dans les états-majors, certains officiers font savoir qu’ils ne garantiront pas indéfiniment l’ordre si la Chambre tente de reprendre ses habitudes.
+
+  Le président Albert Lebrun rappelle Gaston Doumergue.
+
+  L’ancien président de la République accepte de former un gouvernement à une condition : il exige les moyens de réformer immédiatement les institutions.
+
+  Devant la menace d’une insurrection de droite et d’une contre-insurrection de gauche, la Chambre cède.
+
+  Les Ligues ont gagné.
+
+  Mais aucune d’entre elles ne prend le pouvoir.
+
+  Doumergue utilise la crise pour construire une nouvelle République : président du Conseil renforcé, droit de dissolution facilité, réduction du pouvoir parlementaire, limitation des motions de censure, référendum, administration préfectorale renforcée et exécutif capable de gouverner sans négocier quotidiennement sa survie avec les groupes parlementaires.
+
+  La République française ne disparaît pas.
+
+  Elle cesse simplement d’être parlementaire.
+
+  La droite traditionnelle se félicite d’avoir sauvé l’État du fascisme et du communisme. Les Ligues proclament avoir abattu le régime des partis. Les Croix-de-Feu deviennent la grande organisation civique du nouveau système.
+
+  La Rocque découvre alors qu’il n’a pas besoin d’être Mussolini.
+
+  Il peut attendre.
+
+  En quelques années, les Croix-de-Feu deviennent une immense organisation sociale et politique : anciens combattants, œuvres familiales, mouvements de jeunesse, syndicats professionnels, associations féminines et réseaux municipaux. Le mouvement abandonne progressivement l’apparence d’une ligue pour devenir le grand parti populaire de la République d’ordre.
+
+  Lorsque Doumergue quitte le pouvoir, le nouveau régime possède déjà son héritier.
+
+  La France vient d’inventer en 1934 quelque chose qui ressemble étrangement à ce qu’elle appellera, dans une autre histoire, la Ve République.
+
+  Mais cette République-là n’aura jamais connu de Gaulle.
+
+  Elle sera née place de la Concorde.
+notes_conception: |-
+  ## L’objectif
+
+  L’objectif du scénario n’est pas de produire une France fasciste par simple analogie avec l’Italie ou l’Allemagne.
+
+  Le 6 février 1934 constitue une crise réelle du régime, mais les Ligues françaises ne possèdent ni l’unité idéologique, ni le commandement, ni le projet institutionnel nécessaires à une prise directe du pouvoir. Leur victoire doit donc être indirecte.
+
+  Le point de divergence repose sur deux modifications limitées.
+
+  La première est la décision de La Rocque de ne pas disperser les Croix-de-Feu. Leur importance tient moins à leur nombre qu’à leur discipline. Dans une manifestation constituée de groupes concurrents et mal coordonnés, une organisation capable d’exécuter des ordres collectifs peut donner l’impression qu’un véritable mouvement insurrectionnel existe.
+
+  La seconde est une hésitation plus importante des forces de l’ordre. Il ne faut pas faire basculer miraculeusement toute l’armée du côté des Ligues. Il suffit que certaines unités refusent de tirer, que les morts soient plus nombreux et que le gouvernement ne puisse plus être certain de disposer instantanément de tous ses moyens coercitifs.
+
+  La crise devient alors institutionnelle.
+
+  Doumergue est le personnage idéal pour empêcher le scénario de tomber dans le cliché du fascisme français. Républicain conservateur, ancien président et figure rassurante, il peut recevoir des pouvoirs qu’un chef de Ligue ne pourrait obtenir. Il transforme une victoire de rue en réforme constitutionnelle.
+
+  Le paradoxe doit rester au centre du scénario : les Ligues remportent leur combat contre le parlementarisme, mais se font confisquer leur révolution par les élites de l’État.
+
+  Le nouveau régime ne doit pas être une dictature totale. Il reste une République conservatrice avec élections, presse, opposition et Parlement, mais l’exécutif domine désormais clairement les institutions. Le modèle pertinent est moins Mussolini que la future Constitution française de 1958, durcie par le contexte des années 1930.
+
+  ## Les conséquences politiques
+
+  Cette anticipation transforme profondément la politique française.
+
+  La crise du 6 février prend la place qu’occuperont, dans notre histoire, la défaite de 1940 puis la crise algérienne dans la délégitimation du parlementarisme.
+
+  Le Front populaire devient dès lors beaucoup plus difficile à concevoir sous sa forme historique. La gauche peut conserver une importante puissance électorale et syndicale, mais elle doit lutter contre un système institutionnel construit précisément pour empêcher une majorité parlementaire instable de contrôler seule le gouvernement.
+
+  Le PCF peut être soit maintenu dans la légalité sous surveillance, soit interdit après une nouvelle crise sociale. Il est préférable, au moins initialement, de le maintenir : une République autoritaire mais juridiquement républicaine est plus intéressante qu’une dictature immédiatement répressive.
+
+  La SFIO devient le principal défenseur du parlementarisme traditionnel, situation assez ironique puisque celui-ci était déjà largement discrédité dans une partie de l’opinion.
+
+  La droite parlementaire, elle, croit avoir domestiqué les Ligues. Elle comprend progressivement qu’elle vient surtout de créer l’espace politique permettant à La Rocque de construire un véritable parti de masse.
+
+  C’est là que les Croix-de-Feu doivent connaître leur mutation essentielle.
+
+  Dans notre histoire, leur dissolution en 1936 conduit La Rocque à créer le Parti social français. Ici, la transformation peut commencer plus tôt et devenir beaucoup plus importante. Le mouvement peut dépasser la droite classique en développant une culture d’encadrement social : patronages, sport, œuvres de secours, associations professionnelles et organisations locales.
+
+  Il ne faut pas nécessairement faire de La Rocque un dictateur.
+
+  Il est plus intéressant d’en faire l’homme qui comprend avant les autres que le nouveau régime récompense celui qui contrôle l’électorat, les réseaux locaux et la société civile plutôt que celui qui possède les bandes les plus violentes.
+
+  Les autres Ligues deviennent alors les perdantes de leur propre victoire.
+
+  L’Action française reste trop monarchiste pour devenir le centre du nouveau régime. Les Jeunesses patriotes et Solidarité française paraissent progressivement archaïques. Les mouvements explicitement fascistes accusent La Rocque d’avoir trahi la révolution en acceptant les institutions.
+
+  Le régime peut ainsi développer une opposition paradoxale entre une extrême droite qui considère la République d’ordre trop modérée et une gauche qui la juge déjà autoritaire.
+
+  ## La politique extérieure
+
+  Sur le plan international, il faut éviter de faire automatiquement entrer la France dans l’orbite de Mussolini ou Hitler.
+
+  Un gouvernement français issu d’une réaction nationaliste peut au contraire être beaucoup plus méfiant envers l’Allemagne. Le nationalisme français des anciens combattants est largement marqué par la mémoire de 1914-1918.
+
+  La politique de réarmement pourrait donc commencer plus tôt.
+
+  C’est l’une des principales conséquences potentielles à explorer : une France politiquement plus conservatrice mais militairement plus lucide face au Reich.
+
+  Le rapport avec l’Italie fasciste est plus ambigu. Doumergue puis La Rocque peuvent rechercher une entente latine avec Mussolini afin d’isoler Hitler. Cela rend la guerre d’Éthiopie et les sanctions contre l’Italie particulièrement importantes.
+
+  Le scénario ne doit cependant pas devenir immédiatement une uchronie de la Seconde Guerre mondiale. Son cœur reste institutionnel.
+
+  La question fondamentale est :
+
+  **que devient la France si la crise qui tue la IIIe République a lieu en 1934 plutôt qu’en 1940 ?**
+
+  La réponse doit produire un régime reconnaissable mais étrange : une République présidentielle, conservatrice, nationaliste, sociale et profondément méfiante envers les partis.
+
+  Le 6 février 1934 cesse ainsi d’être une émeute ambiguë de l’histoire française.
+
+  Il devient son 13 mai 1958 avec vingt-quatre ans d’avance.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+editorial:
+  motifs:
+    - homme-providentiel
+relations:
+  variantes: []
+  scenarios_apparentes: []

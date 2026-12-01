@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "4-9"
+slug: ce-netait-pas-blucher
+titre: Ce n’était pas Blücher
+resume: À Waterloo, l’armée prussienne attendue se révèle être le corps de Grouchy. Son arrivée à temps permet à Napoléon de retourner la bataille.
+date_divergence: '1815'
+entites:
+  personnages:
+  - gebhard-leberecht-von-blucher
+  - napoleon-bonaparte
+precision_date: annee
+lieux_divergence:
+- nom: Waterloo, Belgique
+  latitude: 50.6806
+  longitude: 4.412
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: À Waterloo, les colonnes aperçues à l’est ne sont pas celles de Blücher, mais le corps de Grouchy. Arrivé à temps sur le champ de bataille, il prend les Prussiens de flanc et permet à Napoléon de retourner la bataille.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+relations:
+  variantes: []
+  scenarios_apparentes: []

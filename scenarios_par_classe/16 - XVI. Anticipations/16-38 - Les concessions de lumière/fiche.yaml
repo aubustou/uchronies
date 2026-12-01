@@ -1,0 +1,54 @@
+schema_version: 2
+numero: "16-38"
+slug: les-concessions-de-lumiere
+titre: Les concessions de lumière
+resume: >-
+  En 2400, la CUI finance des collecteurs solaires capables d’équiper leurs
+  successeurs, tandis que les habitats contestent une croissance qui détourne
+  leurs ressources au profit d’un avenir sans limite convenue.
+date_divergence: '2400'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: La Compagnie universelle des infrastructures développe l’ascenseur spatial à Kourou
+  element: Prolongement du cycle « Du Panama à l’orbite »
+premisse_complete: >-
+  En 2400, des industriels installent dans le système solaire intérieur des
+  collecteurs dont l’énergie alimente sur place les usines, les habitats et les
+  centres de calcul. La CUI fournit des équipements compatibles, du financement,
+  de la maintenance et des contrats de livraison ; chaque installation peut
+  fabriquer une partie de celles qui la suivront. L’essaim naissant ne répond
+  pourtant à aucun plan commun. Les promoteurs veulent consacrer une part
+  croissante de la production à de nouveaux collecteurs, tandis que des
+  communautés réclament des logements, des protections et une vie meilleure
+  dans les établissements existants. Certaines concessions choisissent
+  l’expansion, d’autres la stabilité. La CUI doit maintenir leurs échanges sans
+  pouvoir imposer un rythme unique à une civilisation qui commence à entourer
+  le Soleil.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: cosmique
+  dominantes:
+  - infrastructurelle
+  - economique
+  - scientifique
+  - politique
+  tonalites:
+  - ambigue
+  - epique
+entites:
+  organisations:
+  - compagnie-universelle-des-infrastructures-cui
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire naître l’essaim de Dyson de concessions incompatibles et de décisions
+  locales sur l’usage du surplus, plutôt que d’un projet total décidé par une
+  humanité unifiée.

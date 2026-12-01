@@ -1,0 +1,6 @@
+schema_version: 1
+slug: noumea
+nom: Nouméa
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Noum%C3%A9a

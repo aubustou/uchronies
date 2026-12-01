@@ -1,0 +1,9 @@
+schema_version: 1
+slug: lac-de-tiberiade
+nom: Lac de Tibériade
+type: lieu
+alias:
+  - Lac de Galilée
+qualite: Lac d’eau douce qui borde la Galilée
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lac_de_Tib%C3%A9riade

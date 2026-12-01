@@ -1,0 +1,6 @@
+schema_version: 1
+slug: ferme-generale
+nom: Ferme générale
+type: institution
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ferme_générale

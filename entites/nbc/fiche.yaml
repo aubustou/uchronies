@@ -1,0 +1,8 @@
+schema_version: 1
+slug: nbc
+nom: NBC
+type: media
+alias:
+- National Broadcasting Company
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/National_Broadcasting_Company

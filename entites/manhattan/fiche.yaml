@@ -1,0 +1,6 @@
+schema_version: 1
+slug: manhattan
+nom: Manhattan
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Manhattan

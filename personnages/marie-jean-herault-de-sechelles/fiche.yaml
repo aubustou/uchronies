@@ -1,0 +1,12 @@
+schema_version: 1
+slug: marie-jean-herault-de-sechelles
+nom: Marie-Jean Hérault de Séchelles
+fictif: false
+nom_de_tri: Hérault de Séchelles, Marie-Jean
+qualite: Conventionnel et membre du Comité de salut public
+naissance: '1759'
+mort: '1794'
+alias:
+- Hérault de Séchelles
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Marie-Jean_H%C3%A9rault_de_S%C3%A9chelles

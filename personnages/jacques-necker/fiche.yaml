@@ -1,0 +1,13 @@
+schema_version: 1
+slug: jacques-necker
+nom: Jacques Necker
+fictif: false
+qualite: Banquier genevois et directeur général des finances de Louis XVI
+nom_de_tri: Necker, Jacques
+naissance: '1732'
+mort: '1804'
+alias:
+- Necker
+credit_portrait: D'après Joseph-Siffred Duplessis, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Necker,_Jacques_-_Duplessis.jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_Necker

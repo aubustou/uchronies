@@ -1,0 +1,72 @@
+schema_version: 2
+numero: "15-88"
+slug: douze-hommes-en-noir
+titre: Douze hommes en noir
+resume: >-
+  En juillet 1947, l’armée américaine récupère à Roswell un véritable engin extraterrestre et des corps non humains. Truman crée en septembre Majestic 12 pour étudier et dissimuler la découverte. Le programme pourrait devenir plus puissant que l’État qui l’a fondé.
+date_divergence: 1947-07
+precision_date: mois
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    Juillet 1947 date la récupération contrefactuelle de l’engin à Roswell ; la création de Majestic 12 intervient en septembre. La diffusion des documents dans les années 1980 est une révélation ultérieure.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En juillet 1947, près de Roswell, au Nouveau-Mexique, l’armée américaine récupère les débris d’un engin présenté publiquement comme appartenant à un ballon météorologique. Dans cette histoire alternative, les débris proviennent réellement d’un véhicule spatial extraterrestre accidenté, à bord duquel se trouvent les restes de plusieurs êtres non humains. En septembre 1947, le président Harry S. Truman autorise secrètement la création d’un comité de douze responsables scientifiques, militaires et du renseignement, désigné sous le nom de Majestic 12, chargé d’étudier les technologies récupérées, de dissimuler leur provenance et d’organiser les relations éventuelles avec les civilisations extraterrestres. Les documents attribués à cette organisation, rendus publics à partir des années 1980 et considérés comme des falsifications dans l’histoire réelle, décrivent dans cette branche les activités authentiques d’un programme gouvernemental clandestin.
+notes_conception: >-
+  - Reconstituer les conditions de l’accident de Roswell et la nature des êtres retrouvés.
+
+  - Déterminer l’identité des douze responsables initiaux et les règles de succession au sein du comité.
+
+  - Explorer les conséquences scientifiques de l’étude des matériaux, des systèmes de propulsion et de la biologie extraterrestre.
+
+  - Développer les rapports de Majestic 12 avec les présidents successifs, la CIA, le Pentagone et les services militaires.
+
+  - Examiner l’influence éventuelle des découvertes sur l’aéronautique, l’informatique et la conquête spatiale.
+
+  - Étudier les difficultés du secret lorsque le programme finit par disposer de moyens techniques supérieurs à ceux de l’État qui l’a créé.
+
+  - Conserver les contradictions documentaires des archives MJ-12 comme une difficulté à expliquer, plutôt que de les faire disparaître.
+
+  - Faire de l’autonomie progressive du comité une question institutionnelle centrale : une organisation chargée de protéger le gouvernement peut-elle finir par le dominer ?
+
+
+  Cette branche est indépendante des autres scénarios du parcours. L’épave extraterrestre, les corps et le comité sont les réalités alternatives retenues ; l’existence de documents publics contestés ne les établit pas dans notre histoire. Leurs incohérences doivent recevoir une explication propre à la branche.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - institutionnelle
+  - scientifique
+  - militaire
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Qui contrôle un comité secret lorsque les technologies qu’il possède lui donnent plus de moyens que le gouvernement auquel il doit obéir ?
+entites:
+  personnages:
+  - harry-s-truman
+  personnages_libres: []
+  organisations:
+  - majestic-12
+  - cia
+  - pentagone
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Roswell, Nouveau-Mexique, États-Unis
+  latitude: 33.394
+  longitude: -104.523
+- nom: Washington, États-Unis
+  latitude: 38.907
+  longitude: -77.037

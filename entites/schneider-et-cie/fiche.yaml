@@ -1,0 +1,8 @@
+schema_version: 1
+slug: schneider-et-cie
+nom: Schneider et Cie
+type: entreprise
+alias:
+  - Schneider
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Schneider_et_Cie

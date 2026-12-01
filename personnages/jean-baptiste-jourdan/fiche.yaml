@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jean-baptiste-jourdan
+nom: Jean-Baptiste Jourdan
+fictif: false
+nom_de_tri: Jourdan, Jean-Baptiste
+qualite: Général de la République à la tête de l’armée de Sambre-et-Meuse
+naissance: '1762'
+mort: '1833'
+alias:
+- Jourdan
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Baptiste_Jourdan

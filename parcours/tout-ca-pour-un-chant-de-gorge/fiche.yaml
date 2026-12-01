@@ -1,0 +1,32 @@
+id: tout-ca-pour-un-chant-de-gorge
+type: cycle
+titre: Tout ça pour un chant de gorge
+question: Jusqu’où une crise née d’un chant diphonique peut-elle s’étendre lorsque chaque réponse à l’impossible obéit à une logique historique, militaire et géopolitique rigoureuse ?
+resume: >-
+  De l’invasion inca de 1995 à la fuite de Charlemagne et JoeyStarr dans une
+  Estafette de la Gendarmerie, la France devient le théâtre d’une guerre entre
+  empires ressuscités, ninjas et flotte mariale, racontée avec un sérieux
+  historiographique inversement proportionnel à sa vraisemblance.
+niveau_editorial: atelier
+membres:
+  - scenario: les-incas-sous-les-bombes
+    numero: '1'
+    relation: principal
+    role: Le chant diphonique de JoeyStarr attire les Mongols, mais les Incas les devancent et occupent la France.
+  - scenario: la-guerre-des-deux-empires
+    numero: '2'
+    relation: principal
+    role: L’arrivée des Mongols transforme l’occupation inca en guerre impériale sur le territoire français.
+  - scenario: l-empire-contre-attaque
+    numero: '3'
+    relation: principal
+    role: Charlemagne et les clans ninjas ouvrent un troisième front et plongent la République dans une crise constitutionnelle.
+  - scenario: notre-dame-des-soucoupes
+    numero: '4'
+    relation: principal
+    role: La flotte de la Vierge Marie impose aux belligérants une paix dont la nature demeure théologiquement indécidable.
+  - scenario: l-estafette-de-la-derniere-chance
+    numero: '5'
+    relation: principal
+    role: Les anciens ennemis échappent à la pacification mariale dans une Estafette et transforment l’épopée en road movie.
+

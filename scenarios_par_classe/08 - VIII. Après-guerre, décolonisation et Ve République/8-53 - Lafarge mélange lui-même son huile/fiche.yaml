@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "8-53"
+slug: lafarge-melange-lui-meme-son-huile
+titre: Lafarge mélange lui-même son huile
+resume: Minerva décroche très tôt un gros marché automobile ou sportif.
+date_divergence: '1950'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Après la Seconde Guerre mondiale, l’entreprise Minerva, fondée à Meuzac, décroche un important contrat dans l’automobile ou la compétition qui lui permet de développer sur place une grande activité de fabrication de lubrifiants.
+notes_conception: Faire de Minerva un « Motul limousin » sans déplacer son siège.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

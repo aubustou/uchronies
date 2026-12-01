@@ -1,0 +1,7 @@
+schema_version: 1
+slug: conciergerie
+nom: Conciergerie
+type: lieu
+qualite: Ancienne prison du palais de la Cité, à Paris.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Conciergerie

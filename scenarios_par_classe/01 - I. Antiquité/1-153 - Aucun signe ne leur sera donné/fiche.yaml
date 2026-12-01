@@ -1,0 +1,58 @@
+schema_version: 2
+numero: "1-153"
+slug: aucun-signe-ne-leur-sera-donne
+titre: Aucun signe ne leur sera donné
+resume: >-
+  Vers l’an 30, Jésus n’accomplit aucun miracle. Le paralytique de Capharnaüm
+  repart sur son brancard, mais prend au sérieux le pardon annoncé, revient
+  écouter Jésus et ouvre sa maison à une communauté qui doit vivre sans signe.
+date_divergence: '0030'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 30, en Galilée, Jésus de Nazareth annonce le Royaume de Dieu, rassemble
+  des disciples et enseigne en paraboles. Au cours de sa vie publique, il
+  n’accomplit aucun des miracles que lui attribuent les Évangiles canoniques. À
+  Capharnaüm, quatre hommes lui amènent un paralytique sur un brancard. Jésus
+  l’écoute et lui annonce que ses péchés sont pardonnés. Le soir, ses compagnons
+  le ramènent chez lui sur le même brancard. Quelques jours plus tard, à sa
+  demande, ils le reconduisent auprès de Jésus. Il devient l’un de ses disciples
+  et l’un des hôtes chez qui la communauté se réunit.
+notes_conception: |-
+  J’en ferais un homme qui prend Jésus au sérieux quand il lui dit que ses péchés sont pardonnés. Il y a notamment une affaire avec son frère qui lui pèse depuis des années. Au retour, il demande à ses porteurs de faire un détour par chez lui. Les quatre hésitent sur le seuil. « Vous pouvez me laisser ici. Ça risque d’être long. »
+
+  Quelques semaines plus tard, c’est Jésus qui vient dîner chez lui. Je raconterais ce repas du point de vue d’un des porteurs. Il était venu à Capharnaüm dans l’espoir de voir son ami marcher. Ce soir, il les entend discuter tous les deux du pardon. L’ancien paralytique des récits évangéliques aurait eu une guérison à raconter. Cet homme-ci a une objection que Jésus n’avait encore entendue de personne : **« Tu m’as dit que j’étais pardonné. Tu aurais pu me prévenir du temps qu’il faudrait à mon frère. »**
+
+  Le ton du scénario tient au repas qui continue. On leur ressert des lentilles, Jésus demande ce que le frère a répondu, et quelqu’un remet de l’huile dans la lampe parce que tous les convives veulent entendre la suite.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - sociale
+  - culturelle
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - optimiste
+entites:
+  personnages:
+  - jesus
+  lieux:
+  - galilee
+  - capharnaum
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Retirer tous les miracles sans retirer les conséquences de la parole : le
+  paralytique reste paralysé, mais le pardon devient une action longue envers
+  son frère et sa maison un lieu où la communauté apprend à écouter sans preuve.

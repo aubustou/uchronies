@@ -1,0 +1,35 @@
+schema_version: 2
+numero: "3-1"
+slug: richelieu-invente-le-gouvernement-par-le-theatre
+titre: Richelieu invente le gouvernement par le théâtre
+resume: Richelieu comprend que le théâtre peut servir à mesurer les réactions politiques. Les pièces de Corneille sont modifiées selon les villes et les réactions du public sont consignées.
+date_divergence: '1624'
+entites:
+  personnages:
+  - richelieu
+  - louis-xiii
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Il comprend que le théâtre peut servir à tester les réactions politiques de la population. Les pièces de Corneille deviennent des expériences contrôlées : on modifie une scène selon les villes et on observe les réactions du public.
+
+
+  La France crée ainsi le premier système de **sondage politique émotionnel**.
+
+
+  Sous Louis XIV, chaque grande réforme est d’abord présentée sous forme de tragédie, de farce ou d’opéra. L’État sait ce que le peuple acceptera avant même de promulguer la loi.
+
+
+  La Comédie-Française devient à la fois parlement, institut de sondage et service de renseignement.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+relations:
+  variantes: []
+  scenarios_apparentes: []

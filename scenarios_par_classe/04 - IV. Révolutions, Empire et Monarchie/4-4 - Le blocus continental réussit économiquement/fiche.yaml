@@ -1,0 +1,101 @@
+schema_version: 2
+numero: "4-4"
+slug: le-blocus-continental-reussit-economiquement
+titre: Le blocus continental réussit économiquement
+resume: Le 21 novembre 1806, Napoléon remplace le blocus intégral par une protection finançant manufactures
+  et infrastructures. Une industrie franco-rhénane précoce impose à Vienne de conserver un marché commun
+  que la France ne gouverne plus seule.
+date_divergence: '1806-11-21'
+entites:
+  personnages:
+  - napoleon-bonaparte
+  - louis-philippe-ier
+  - jacques-delamare
+  - matthias-schmitz
+  - johann-reuter
+  - madeleine-quesnel
+  personnages_libres: []
+  organisations:
+  - france
+  - royaume-de-prusse
+  - empire-dautriche
+  - empire-russe
+  - royaume-uni
+  - royaume-des-pays-bas
+  - royaume-ditalie-napoleonien
+  - empire-francais
+  - confederation-du-rhin
+  - conseil-detat
+  - banque-de-france
+  - conservatoire-des-arts-et-metiers
+  - ponts-et-chaussees
+  - congres-de-vienne
+  - union-douaniere-europeenne-francaise
+  lieux:
+  - berlin
+  - iena
+  - auerstaedt
+  - iles-britanniques
+  - grande-bretagne
+  - londres
+  - paris
+  - rouen
+  - cologne
+  - liege
+  - rhenanie
+  - francfort-sur-le-main
+  - vienne
+  - tilsit
+  - espagne
+  - peninsule-iberique
+  - europe
+  - allemagne
+  - territoires-polonais
+  - belgique
+  organisations_libres:
+  - Fonds d’équipement continental
+  - Conférence douanière de Francfort
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  À Berlin, le 21 novembre 1806, Napoléon substitue à l’interdiction générale des échanges britanniques un tarif protecteur, des licences d’importation et un programme d’équipement. Les recettes douanières, les contributions des vaincus et des avances privées garanties financent manufactures, liaisons entre bassins et diffusion de mesures communes. L’accès progressif des alliés au marché français rend les investissements rentables, au prix de réquisitions, de rentes et d’une concentration des fortunes.
+
+  L’accélération industrielle des bassins français et rhénans n’empêche ni la guerre d’Espagne, ni la campagne de Russie, ni l’effondrement impérial. En 1815, les souverains conservent cependant les débouchés et les créances dans une Union douanière européenne française : la France doit partager la décision tarifaire avec ses partenaires. La conférence de Francfort administre ce compromis entre États souverains.
+
+  Au 30 juin 1835, après la révolution française de 1830 et la séparation belge, le marché demeure. L’avance d’une vingtaine d’années concerne certains équipements et bassins moteurs, sans domination mondiale ni industrialisation uniforme. Les consommateurs paient la protection, les ouvriers restent sans droits sociaux communs et les dépendances maritimes persistent. L’héritage économique napoléonien survit parce qu’il échappe à son fondateur et à la maîtrise exclusive de la France.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - economique
+  - institutionnelle
+  - infrastructurelle
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Berlin, Prusse
+  latitude: 52.5167
+  longitude: 13.3833
+editorial:
+  question_centrale: Un marché créé par la conquête peut-il survivre à son fondateur sans perpétuer sa
+    domination ?
+  singularite: La survie économique de l’œuvre napoléonienne exige la dépossession politique de la France
+    ; certificats, garanties et ateliers relient des monarchies que leurs frontières séparent.
+  conflit_structurant: Préserver les investissements et les débouchés communs contre les souverainetés,
+    les rentes protectionnistes et le coût social de l’industrialisation.
+  motifs:
+  - idee-devenue-institution
+  - empire-des-flux

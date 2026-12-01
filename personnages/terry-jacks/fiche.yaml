@@ -1,0 +1,9 @@
+schema_version: 1
+slug: terry-jacks
+nom: Terry Jacks
+fictif: false
+nom_de_tri: Jacks, Terry
+qualite: Chanteur canadien, numéro un aux États-Unis avec Seasons in the Sun en 1974
+naissance: '1944-03-29'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Terry_Jacks

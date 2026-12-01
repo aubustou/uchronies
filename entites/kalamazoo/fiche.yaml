@@ -1,0 +1,7 @@
+schema_version: 1
+slug: kalamazoo
+nom: "Kalamazoo"
+type: lieu
+qualite: "Ville du Michigan où est établie Upjohn"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Kalamazoo

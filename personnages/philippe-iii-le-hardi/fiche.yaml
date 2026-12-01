@@ -1,0 +1,11 @@
+schema_version: 1
+slug: philippe-iii-le-hardi
+nom: Philippe III le Hardi
+fictif: false
+qualite: Fils de Louis IX et roi de France de 1270 à 1285
+naissance: '1245'
+mort: '1285-10-05'
+alias:
+  - Philippe III de France
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Philippe_III_le_Hardi

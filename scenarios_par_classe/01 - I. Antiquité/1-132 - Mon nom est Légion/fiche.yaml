@@ -1,0 +1,42 @@
+schema_version: 2
+numero: "1-132"
+slug: mon-nom-est-legion
+titre: Mon nom est Légion
+resume: >-
+  Dans cette version, c’est un Gaulois qui servait comme auxiliaire auprès d’une légion
+  romaine. Il a déserté avec plusieurs compagnons et reste le seul survivant du groupe.
+  Depuis son arrivée, personne au village n’a compris un mot de ce qu’il raconte en
+  gaulois. Quand Jésus lui demande son nom, il essaie encore une fois d’expliquer d’où il
+  vient.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, sur la rive orientale du lac de Galilée, Jésus rencontre un homme qui vit parmi les tombeaux. Dans l’Évangile selon Marc, cet homme est habité par une multitude d’esprits qui se donnent le nom de « Légion ». Dans cette version, c’est un Gaulois qui servait comme auxiliaire auprès d’une légion romaine. Il a déserté avec plusieurs compagnons et reste le seul survivant du groupe. Depuis son arrivée, personne au village n’a compris un mot de ce qu’il raconte en gaulois. Quand Jésus lui demande son nom, il essaie encore une fois d’expliquer d’où il vient. De tout son récit, les disciples ne retiennent qu’un mot, « légion ».
+notes_conception: |-
+  Jésus peut l’aider avant que personne sache traduire. Il s’assied, laisse l’homme parler jusqu’au bout et obtient qu’on lui apporte à manger. Le soir, les disciples racontent déjà la guérison d’un possédé. Le Gaulois dort enfin sous un toit, chez des gens qui se trompent toujours sur lui.
+
+  Je ferais arriver l’interprète quelques jours plus tard. En apprenant qu’il répétait les noms de ses compagnons, on comprend pourquoi il retournait aux tombeaux chaque fois qu’on l’en éloignait. Il cherchait quelqu’un qui puisse prononcer ces noms après lui. Le disciple qui a le plus raconté le miracle est aussi le premier à lui demander de les reprendre, un par un.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,6 @@
+schema_version: 1
+slug: new-york
+nom: New York
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/New_York

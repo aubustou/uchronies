@@ -1,0 +1,40 @@
+schema_version: 2
+numero: "1-119"
+slug: jesus-de-vindobona
+titre: Jésus de Vindobona
+resume: >-
+  Au début du Ier siècle, Joseph quitte la Galilée avec Marie et Jésus pour travailler
+  auprès de bateliers sur le Danube. La famille s’établit sur le territoire de l’actuelle
+  Vienne, en amont du site où Rome aménagera le camp de Vindobona. Jésus grandit parmi les
+  familles qui assurent le passage entre les deux rives. Vers 30, une crue isole plusieurs
+  hameaux.
+date_divergence: "0001"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Au début du Ier siècle, Joseph quitte la Galilée avec Marie et Jésus pour travailler auprès de bateliers sur le Danube. La famille s’établit sur le territoire de l’actuelle Vienne, en amont du site où Rome aménagera le camp de Vindobona. Jésus grandit parmi les familles qui assurent le passage entre les deux rives. Vers 30, une crue isole plusieurs hameaux. En organisant les repas dans les maisons qui reçoivent les sinistrés, Jésus forme une première communauté dont les membres s’engagent à accueillir les habitants de l’autre rive aussi longtemps que leur propre maison demeure habitable. Le cadre de son enfance est celui des établissements celtiques du Danube antérieurs à la forteresse romaine.
+notes_conception: |-
+  La promesse précède la frontière. Lorsque Rome fortifie le fleuve, les petits-enfants des disciples possèdent encore, sur la rive opposée, une maison où leur famille a le droit d’entrer. Le premier conflit avec le commandant du camp peut tenir dans la déposition très sincère d’un batelier. Il a simplement ramené son beau-frère chez lui.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes: []

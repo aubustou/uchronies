@@ -1,0 +1,6 @@
+schema_version: 1
+slug: norvege
+nom: Norvège
+type: etat
+liens:
+  wikidata: Q20

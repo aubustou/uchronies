@@ -1,0 +1,12 @@
+schema_version: 1
+slug: soliman-ier
+nom: Soliman Ier
+fictif: false
+qualite: Sultan ottoman de 1520 à 1566, dit le Législateur
+mort: "1566"
+alias:
+  - Soliman le Magnifique
+  - Soliman le Législateur
+  - Süleyman
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Soliman_le_Magnifique

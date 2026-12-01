@@ -2,12 +2,14 @@ id: louis-xvi-au-miroir-des-souverains
 type: miroir
 titre: Louis XVI au miroir des souverains
 question: >-
-  La forme prise par la Révolution française dépendait-elle du caractère de Louis
-  XVI, ou des contradictions qu’aucun souverain n’aurait pu résoudre ?
+  Après le premier refus fiscal sérieux, qui peut encore lever l’impôt, obtenir
+  du crédit et faire exécuter une décision ?
 resume: >-
-  Trente-deux expériences conservent Louis XVI sur le trône et font varier son
-  tempérament, sa philosophie du pouvoir ou ses capacités, afin de comparer leurs
-  effets jusqu’en 1815 au plus tard.
+  Cinquante-deux expériences conservent Louis XVI sur le trône et font varier
+  son tempérament, sa philosophie du pouvoir, ses capacités, les circonstances
+  qui l’entourent ou la méthode de gouvernement qu’il emprunte. Elles ne mesurent
+  pas leur réussite à l’évitement de la Révolution, mais comparent l’autorité qui
+  subsiste après le premier refus fiscal sérieux, jusqu’en 1815 au plus tard.
 niveau_editorial: atelier
 membres:
   - scenario: louis-xvi-possede-le-caractere-de-charles-x
@@ -40,12 +42,14 @@ membres:
       souveraineté capable de fonctionner sans lui.
   - scenario: louis-xvi-avec-la-personnalite-de-clovis-ier
     role: >-
-      Le Clovis des chroniques transforme institutions et armée en fidélités
-      personnelles au souverain.
+      Les fidélités nouées par le roi lui permettent de garder la Bastille. Après
+      la guerre civile, il conserve la Couronne en cédant à une chambre le
+      consentement à l’impôt.
   - scenario: l-universelle-araigne
     role: >-
-      La ruse de Louis XI dissout les coalitions jusqu’au jour où ses intrigues
-      menacent toute confiance politique.
+      Quand les quittances de Rouen révèlent les promesses contradictoires du roi,
+      les trois ordres réclament ensemble l’ouverture des comptes. Louis XVI
+      garde la couronne en cédant aux députés le contrôle de l’impôt.
   - scenario: le-roi-soleil-deuxieme-service
     role: >-
       La conception louis-quatorzienne du pouvoir tente de sauver par la
@@ -60,12 +64,13 @@ membres:
       l’épreuve d’une guerre résolue.
   - scenario: le-batailleur
     role: >-
-      La justice royale de Louis VI place le souverain à la tête d’un mouvement
-      antiseigneurial qu’il ne contrôle pas nécessairement.
+      En retirant la justice aux seigneurs, le roi donne aux communautés les moyens
+      de défendre leurs droits. Les députés s’en saisissent pour contrôler ses comptes.
   - scenario: le-premier-valois
     role: >-
-      L’honneur militaire de Philippe VI fait dépendre la légitimité du roi de ses
-      engagements contre la Grande-Bretagne.
+      Fidèle à Madrid après Yorktown, Louis XVI prolonge la guerre et accroît la
+      dette. Les députés obtiennent le vote annuel des crédits, puis le roi
+      abdique en faveur de son fils lors d’une crise sur l’emploi des fonds.
   - scenario: le-dernier-valois
     role: >-
       L’arbitrage administratif d’Henri III bascule dans la violence lorsqu’une
@@ -108,8 +113,8 @@ membres:
       fonctions publiques, patrimoines privés et pouvoirs politiques.
   - scenario: le-pacificateur-institutionnel
     role: >-
-      Tokugawa Ieyasu construit un ordre moins dépendant de la personne du roi,
-      mais susceptible de figer ses hiérarchies.
+      Le tempérament de Tokugawa Ieyasu conduit Louis XVI à soumettre l’impôt
+      à des règles qui lui survivent et laissent subsister les privilèges.
   - scenario: le-roi-constitutionnel-par-interet
     role: >-
       Guillaume III échange la limitation de la couronne contre le consentement à
@@ -138,3 +143,102 @@ membres:
     role: >-
       Napoléon tente d’accomplir depuis le trône les transformations que la
       Révolution rendra historiquement possibles.
+  - scenario: le-roi-talonneur
+    role: >-
+      La faconde et le goût de la contradiction de Vincent Moscato transforment
+      le conseil en spectacle, jusqu'à ce qu'une assemblée veuille débattre et
+      décider sans le roi.
+  - scenario: le-credit-de-sa-majeste
+    role: >-
+      La négociation comme épreuve de force et l'exigence de fidélité personnelle
+      opposent le crédit du roi à celui de ses ministres, puis à celui d'une
+      assemblée capable de signer ses propres refus.
+  - scenario: le-pari-du-roi
+    role: >-
+      L'intelligence des objections pousse le roi à croire le désaccord surmonté,
+      puis à rouvrir le jeu institutionnel lorsqu'il découvre que ses
+      interlocuteurs n'ont pas été convaincus.
+  - scenario: le-roi-maintient-sa-confiance-au-groupe
+    role: >-
+      La protection du groupe et l'ambiguïté des réponses donnent du temps au
+      roi, jusqu'au jour où ses interlocuteurs transforment en reconnaissance
+      constitutionnelle une formule qu'il croyait encore négociable.
+  - scenario: le-roi-avait-donne-ses-instructions
+    role: >-
+      L'hésitation produit des ordres incompatibles, puis l'obstination défend
+      ces ordres contre les faits et remplace les ministres sans réviser la
+      décision qu'ils ne pouvaient exécuter.
+  - scenario: le-roi-des-suppliques
+    role: >-
+      La faveur et les exceptions conservent au roi sa popularité personnelle,
+      mais rendent ses ministres impuissants et dispersent entre les factions le
+      pouvoir de faire exécuter une décision.
+  - scenario: les-etats-de-trois-semaines
+    role: >-
+      Le roi renvoie l'assemblée qui conditionne l'impôt à des garanties et se
+      prive ainsi de l'institution dont son crédit avait besoin.
+  - scenario: la-concession-revocable
+    role: >-
+      La représentation rétablit d'abord le crédit, puis les exceptions par
+      lesquelles le roi reprend sa liberté détruisent la confiance des modérés
+      qui avaient garanti le compromis.
+  - scenario: le-serment-du-roi
+    role: >-
+      Le serment constitutionnel préserve le trône jusqu'au jour où la preuve du
+      double jeu royal oblige les monarchistes à choisir entre le roi et la
+      parole qu'ils avaient défendue.
+  - scenario: combien-en-reste-t-il
+    role: >-
+      Le calme et la méthode de Joffre permettent au roi d'atteindre l'objectif
+      d'approvisionnement de Paris, tandis que les paroisses qui en supportent
+      le coût disparaissent du compte rendu officiel de la réussite.
+  - scenario: sire-le-conseil-est-remis-a-demain
+    role: >-
+      Le caractère du roi ne change pas : seule la conjoncture s'infléchit en sa
+      faveur. Chaque report d'audience lui laisse le temps de revenir sur une
+      décision, jusqu'à ce qu'il prenne sa patience pour un talent.
+  - scenario: le-roi-a-cree-le-reseau
+    role: >-
+      Le réseau de correspondance donne au royaume une information rapide et des
+      habitudes de travail communes. En 1789, les correspondants n'ont plus
+      besoin du roi pour se convoquer.
+  - scenario: le-roi-a-promis-la-date
+    role: >-
+      Les dates de mise à l'eau publiques disciplinent les arsenaux et
+      remplissent les rades. Le jour de la guerre, il faut expliquer que les
+      bâtiments lancés n'ont ni équipage, ni canons, ni vivres.
+  - scenario: livre-au-prix-convenu
+    role: >-
+      Les marchés de longue durée font baisser les coûts et rendent les
+      fournisseurs banquiers des petits producteurs. Quelques maisons peuvent
+      suspendre ensemble les livraisons et faire attendre la Couronne.
+  - scenario: les-elus-du-roi
+    role: >-
+      Quelques protégés transforment une branche de l'économie et prêtent au
+      roi. Leurs privilèges deviennent les acquis d'une ville que l'Assemblée ne
+      peut abolir sans la ruiner.
+  - scenario: le-conseil-du-progres
+    role: >-
+      La caisse royale finance les inventions et attache financiers, savants et
+      ministres au même projet. Elle finit par produire deux procès-verbaux pour
+      une seule décision.
+  - scenario: la-prochaine-regence
+    role: >-
+      Le roi reste en bonne santé, mais chacun négocie déjà la régence : la reine
+      et Provence traitent séparément, et des députés royalistes demandent une
+      constitution pour s'en protéger.
+  - scenario: sa-majeste-recoit-a-onze-heures
+    role: >-
+      Titre, maison et cour survivent au transfert des finances à l'Assemblée.
+      Le roi continue de recevoir et de promettre, jusqu'au jour où sa cour coûte
+      trop cher à ceux qui la paient.
+  - scenario: la-garde-demande-audience
+    role: >-
+      Les commandements vont aux fidèles, qui rapportent l'humeur des officiers.
+      Le jour où la garde laisse passer une délégation, il faut décider si
+      l'abdication sauve la dynastie ou donne du temps aux adversaires.
+  - scenario: le-dernier-ministere
+    role: >-
+      Le roi se décharge sur un réformateur et part en laissant croire qu'il
+      reviendra. Le ministre obtient le droit de négocier au nom d'une signature
+      qui n'engage plus personne.

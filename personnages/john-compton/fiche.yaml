@@ -1,0 +1,13 @@
+schema_version: 1
+slug: john-compton
+nom: John Compton
+fictif: false
+nom_de_tri: Compton, John
+qualite: Chef du gouvernement de Sainte-Lucie à l’indépendance en 1979
+alias:
+  - Sir John Compton
+  - John George Melvin Compton
+naissance: "1925-04-29"
+mort: "2007-09-07"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/John_Compton

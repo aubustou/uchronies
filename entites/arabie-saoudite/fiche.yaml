@@ -1,0 +1,6 @@
+schema_version: 1
+slug: arabie-saoudite
+nom: Arabie saoudite
+type: etat
+liens:
+  wikidata: Q851

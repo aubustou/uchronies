@@ -1,0 +1,17 @@
+schema_version: 2
+numero: "7-185"
+slug: peenemunde-n-obtient-jamais-une-v-2-fiable
+titre: Peenemünde n’obtient jamais une V-2 fiable
+resume: Après de nouveaux échecs en 1942, le Reich réduit le programme A-4. La V-2 ne devient pas une arme de série et les vainqueurs de 1945 capturent beaucoup moins d’expérience balistique.
+date_divergence: '1942'
+precision_date: annee
+lieux_divergence:
+  - nom: Peenemünde, Allemagne
+    latitude: 54.1376
+    longitude: 13.77
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1942, de nouveaux échecs majeurs des essais A-4 à Peenemünde conduisent Hitler et les responsables de l’armement à réduire fortement le programme de Wernher von Braun au profit d’armes produisibles immédiatement, empêchant la V-2 fiable et produite en série.
+notes_conception: L’effet militaire direct est limité. L’enjeu est 1945 — moins de fusées, de pièces, de documents et d’équipes expérimentées pour Américains et Soviétiques. Missiles et astronautique repartent des fusées des années 1930 avec un décalage de plusieurs années, non une disparition durable.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: historique, echelle: mondiale, dominantes: [scientifique, militaire, economique], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: [les-etoiles-de-sa-majeste]}

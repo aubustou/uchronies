@@ -1,0 +1,65 @@
+schema_version: 2
+numero: "3-14"
+slug: ronsard-ressuscite-les-dieux
+titre: Ronsard ressuscite les dieux
+resume: Ronsard réhabilite les dieux antiques et locaux comme manifestations partielles du divin.
+date_divergence: '1550'
+entites:
+  personnages:
+  - pierre-de-ronsard
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Hydriques, Évangéliques bachiques et Poétiques s’affrontent pour définir la joie, le corps et le divin.
+notes_conception: |-
+  ## Place dans le cycle
+
+  Cette fiche dépend du cycle chronologique *L’Église hydrique*. Elle conclut le cycle en prolongeant `rabelais-rend-le-vin-au-christ` (*Rabelais rend le vin au Christ*) ; elle ne doit pas ouvrir une suite indépendante.
+
+  ## Ronsard et la Réforme poétique
+
+  Ronsard doit occuper dans cette chronologie la fonction historique de Calvin : non pas celle du premier révolutionnaire, mais celle de l’homme qui transforme une rupture intellectuelle encore chaotique en système religieux cohérent. Il ne faut donc pas faire de Ronsard un simple disciple de Rabelais. Rabelais détruit une certitude ; Ronsard construit une théologie.
+
+  La génération de Ronsard grandit dans un monde où la controverse bachique a déjà rendu possible l’idée que l’Église hydrique puisse s’être trompée pendant des siècles. Cette révolution intellectuelle ouvre une question beaucoup plus dangereuse : si une tradition aussi ancienne peut s’être trompée sur la Cène, sur quoi d’autre peut-elle s’être trompée ?
+
+  Ronsard pousse alors jusqu’au bout un principe seulement implicite chez Rabelais : si la Création est bonne et si Dieu se révèle dans le monde créé, rien n’oblige à limiter cette révélation à une seule tradition historique. Il réinterprète les dieux antiques, les divinités locales, certaines figures héroïques et une partie du culte des saints comme des manifestations partielles, imparfaites ou symboliques du divin.
+
+  Cette théologie ne doit pas être un paganisme restauré au sens strict. Ronsard ne croit pas nécessairement que Jupiter réside matériellement sur l’Olympe. Il considère plutôt Jupiter, Apollon, Dionysos, Diane ou les anciennes divinités gauloises comme des manières historiques de percevoir certains attributs d’une réalité divine unique et infiniment supérieure à chacune de ses représentations. Le mouvement peut donc être simultanément polythéiste dans ses formes et moniste dans sa métaphysique. C’est précisément cette ambiguïté qui doit produire des siècles de controverses.
+
+  Ronsard accorde également au langage poétique une fonction religieuse fondamentale. Là où les Hydriques privilégient l’institution et où les Bachiques privilégient le texte retrouvé et le banquet, les Poétiques considèrent que certaines vérités divines ne peuvent être exprimées correctement que par le mythe, l’image, la musique et la poésie. La poésie cesse alors d’être une simple décoration du culte. Elle devient une méthode théologique.
+
+  La Pléiade joue dans cette évolution le rôle que Genève et les réseaux réformés jouèrent historiquement pour le calvinisme. Ses membres ne sont plus seulement des poètes associés par un programme littéraire. Ils deviennent traducteurs, hymnographes, enseignants, théologiens, compilateurs et organisateurs d’une nouvelle culture religieuse.
+
+  La *Défense et illustration de la langue française* prend dans cette chronologie une dimension presque confessionnelle. La langue vernaculaire doit être suffisamment riche pour nommer toutes les formes du divin. Renouveler la poésie française devient donc indirectement une entreprise religieuse. La réforme linguistique et la réforme spirituelle avancent ensemble.
+
+  Ronsard doit cependant rester profondément différent de Rabelais par tempérament. Là où Rabelais tolère volontiers le désordre, la contradiction et le rire, Ronsard veut donner une forme durable à la révolution. Il cherche des liturgies, établit des hymnes, organise un calendrier, distingue les manifestations légitimes du divin des superstitions populaires, tente de définir dans quelles conditions une ancienne divinité peut être réintégrée au culte, construit une hiérarchie des mythes et une doctrine de leur interprétation. C’est ce besoin de cohérence, bien davantage que son contenu théologique, qui en fait le Calvin de cet univers.
+
+  Une tension doit rapidement apparaître entre Bachiques et Poétiques. Les Bachiques peuvent considérer que Ronsard transforme une révolution simple — rendre au monde sa joie et au texte sa vérité — en nouvelle scolastique. Les Poétiques répondent que Rabelais a ouvert des questions qu’il refuse ensuite de résoudre.
+
+  Cette opposition produit une relation presque comique entre les deux fondateurs. Ronsard traite Rabelais comme le grand Réformateur dont il faut systématiser les intuitions. Rabelais considère probablement Ronsard comme un garçon extrêmement doué qui commet l’erreur impardonnable de prendre ses plaisanteries au sérieux. Cette différence générationnelle est importante : Rabelais appartient encore au monde qui précède la rupture ; Ronsard appartient déjà au monde produit par elle.
+
+  Les Poétiques doivent également absorber quantité de cultes locaux. Des sources, forêts, montagnes, saints régionaux, héros et divinités oubliées peuvent être réinterprétés comme manifestations particulières du divin. Cela leur donne une capacité d’expansion très différente de celle des Bachiques. Le Bachisme est particulièrement puissant dans les régions viticoles et urbaines ; la religion poétique peut pénétrer beaucoup plus facilement les campagnes, puisqu’elle ne demande pas nécessairement de détruire les traditions locales. Elle les rebaptise, les réordonne et leur offre une justification théologique.
+
+  Cette souplesse constitue cependant un problème permanent. Les théologiens poétiques doivent constamment décider où s’arrête la manifestation du divin et où commence la simple superstition. Une branche rationaliste cherchera probablement à réduire le nombre de figures reconnues. Une branche populaire aura tendance à multiplier les manifestations. Des sanctuaires locaux peuvent ainsi continuer pratiquement inchangés tout en changeant trois fois de justification doctrinale.
+
+  Il est utile que Ronsard lui-même reste plus conservateur que certains de ses successeurs. Il systématise une pluralité du divin mais n’approuve pas nécessairement toutes les formes de syncrétisme que cette doctrine permettra ensuite. Comme Calvin face à certaines conséquences du protestantisme, il découvre que la logique de son système peut aller beaucoup plus loin qu’il ne le souhaite.
+
+  Le scénario doit enfin éviter de présenter les Poétiques comme une religion naturellement tolérante. La reconnaissance d’une pluralité de manifestations divines ne garantit nullement la tolérance politique. Un théologien poétique peut parfaitement considérer qu’une manifestation particulière est fausse, dégradée, dangereuse ou idolâtre. Une cité poétique peut censurer certaines pratiques au nom même de la bonne interprétation du mythe. Ronsard doit vouloir créer de l’ordre, pas organiser un carnaval permanent.
+
+  Au terme du processus, l’Europe occidentale ne se partage plus seulement entre orthodoxie et hérésie, mais entre trois conceptions du rapport au divin : les Hydriques considèrent que Dieu se révèle principalement par une institution, des sacrements et la maîtrise sacrée de l’eau ; les Bachiques considèrent que le monde créé est bon, que la tradition doit être soumise aux textes et que le banquet est une forme essentielle de communion ; les Poétiques considèrent que le divin se manifeste sous des formes multiples et que la poésie, le mythe et le symbole permettent d’en saisir des aspects irréductibles à une doctrine unique.
+
+  Rabelais a provoqué le schisme. Ronsard lui donne une cosmologie.
+
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+editorial:
+  motifs: []
+relations:
+  variantes: []
+  scenarios_apparentes: []

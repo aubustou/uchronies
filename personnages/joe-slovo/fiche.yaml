@@ -1,0 +1,10 @@
+schema_version: 1
+slug: joe-slovo
+nom: 'Joe Slovo'
+fictif: false
+nom_de_tri: 'Slovo, Joe'
+qualite: 'Dirigeant du Parti communiste sud-africain et d''Umkhonto we Sizwe'
+naissance: '1926'
+mort: '1995'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Joe_Slovo

@@ -1,0 +1,29 @@
+schema_version: 2
+numero: "13-61"
+slug: thomas-pesquet-ne-doit-pas-revenir-sur-terre
+titre: Thomas Pesquet ne doit pas revenir sur Terre
+resume: En 2021, un microorganisme expérimental mute à bord de l’ISS. Pesquet et son équipage peuvent rentrer, mais aucun État n’accepte le risque de les laisser atterrir.
+date_divergence: 2021-06
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En juin 2021, un microorganisme expérimental destiné à mesurer les effets de la microgravité présente, dans un laboratoire de l’ISS, des mutations inattendues. Le confinement de laboratoire a limité la contamination matérielle, mais non l’exposition possible de plusieurs membres de l’équipage, dont Thomas Pesquet.
+
+  Rien ne prouve que l’organisme soit dangereux sur Terre. Rien ne permet non plus de l’exclure. Les agences spatiales retardent donc le retour, le temps de mettre au point une décontamination crédible. Puis les gouvernements interdisent l’atterrissage : la capsule est sûre de voler, ses passagers veulent rentrer, mais aucun territoire ne veut devenir le lieu d’une contamination irréversible.
+
+  Commence une négociation absurde entre États partenaires, assurances, autorités sanitaires et juridictions d’atterrissage. L’ISS devient le premier lazaret extraterrestre. La conséquence durable n’est pas une conquête spatiale, mais un droit de quarantaine orbital : Pesquet devient le Français que la Terre refuse, et l’humanité découvre qu’elle n’a jamais prévu de frontière sanitaire au-dessus de l’atmosphère.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  motifs: []

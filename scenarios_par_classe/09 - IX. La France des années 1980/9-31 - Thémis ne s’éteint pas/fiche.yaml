@@ -1,0 +1,46 @@
+schema_version: 2
+numero: "9-31"
+slug: themis-ne-seteint-pas
+titre: Thémis ne s’éteint pas
+resume: >-
+  En 1986, EDF et l’État prolongent Thémis et financent un deuxième démonstrateur solaire thermodynamique à sels fondus. Le maintien de cette filière ouvre des perspectives industrielles tout en imposant de résoudre les difficultés de stockage, d’exploitation et de compétitivité.
+date_divergence: '1986'
+precision_date: annee
+lieux_divergence:
+- nom: Centrale Thémis, Targasonne, France
+  latitude: 42.5
+  longitude: 1.97
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1986, EDF et l’État français décident de prolonger le programme de recherche de la centrale solaire thermodynamique Thémis, mise en service en 1983 à Targasonne dans les Pyrénées-Orientales et arrêtée après trois années d’expérimentation. Malgré les performances économiques décevantes du premier prototype, un deuxième démonstrateur à sels fondus est financé pour corriger les pertes thermiques, les difficultés d’exploitation et les défaillances observées.
+notes_conception: >-
+  Explorer l’apparition d’une industrie française du solaire thermodynamique, notamment tournée vers les marchés méditerranéens et désertiques. Conserver les difficultés réelles du stockage thermique et de la compétitivité.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IX
+  periode: La France des années 1980
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - economique
+  - infrastructurelle
+  - politique
+  tonalites:
+  - ambigue
+editorial:
+  motifs:
+  - prototypes-reveles
+entites:
+  organisations:
+  - edf
+  - cnrs
+relations:
+  variantes: []
+  scenarios_apparentes: []

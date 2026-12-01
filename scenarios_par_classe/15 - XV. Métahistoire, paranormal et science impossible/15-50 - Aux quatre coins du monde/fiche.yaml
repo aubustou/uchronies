@@ -1,0 +1,62 @@
+schema_version: 2
+numero: "15-50"
+slug: aux-quatre-coins-du-monde
+titre: Aux quatre coins du monde
+resume: >-
+  En 1893, la carte d’Orlando Ferguson décrit correctement une Terre immobile à quatre coins. La géométrie particulière de ce monde existe depuis toujours, tandis que les géographes ont construit un modèle sphérique cohérent mais erroné.
+date_divergence: '1893'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    La forme terrestre représentée par Ferguson est celle du monde depuis son origine ; sa carte de 1893 n’en constitue pas la création.
+source_idee:
+  type: inspiration
+  auteur: Orlando Ferguson
+  oeuvre: Map of the Square and Stationary Earth
+  element: >-
+    Rendre matériellement exactes, dans un univers alternatif, les affirmations précisées par la prémisse.
+premisse_complete: >-
+  En 1893, à Hot Springs, dans le Dakota du Sud, Orlando Ferguson publie une carte intitulée Map of the Square and Stationary Earth, représentant une Terre immobile dont la configuration possède quatre coins, conformément à son interprétation littérale de centaines de passages bibliques. Dans cette histoire alternative, la cosmographie figurant sur cette carte est matériellement exacte : la Terre n’est pas une planète sphérique mais un monde possédant quatre régions angulaires réelles, dont la géographie et la structure générale correspondent à la représentation de Ferguson. Les scientifiques de toutes les époques ont élaboré une géographie mathématique cohérente mais fondamentalement erronée.
+notes_conception: >-
+  - Respecter la géométrie particulière de la carte originale plutôt que d’inventer un carré parfaitement régulier.
+
+  - Déterminer les propriétés physiques des quatre coins et les possibilités de les atteindre.
+
+  - Explorer les liens entre la configuration réelle du monde et les textes religieux utilisés par Ferguson.
+
+  - Reconstituer une géodésie et une astronomie compatibles avec cette forme terrestre.
+
+  - Examiner les conséquences des explorations géographiques qui atteignent les régions marginales du monde.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Seules les affirmations retenues dans sa prémisse deviennent matériellement exactes ; leur auteur ne devient ni omniscient ni automatiquement légitime. Toute extension documentaire doit être vérifiée avant de modifier la réalité alternative. Les notes développent les conséquences sans fournir de condition indispensable à la compréhension de la prémisse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: cosmique
+  dominantes:
+  - scientifique
+  - religieuse
+  - culturelle
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Que rencontre-t-on aux marges d’un monde dont les quatre coins sont aussi des arguments religieux ?
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages: []
+  personnages_libres:
+  - Orlando Ferguson
+lieux_divergence:
+- nom: Hot Springs, Dakota du Sud
+  latitude: 43.432
+  longitude: -103.474

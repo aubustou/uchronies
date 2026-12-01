@@ -11,7 +11,7 @@ Elle dépose **`jaquette.png` en 1024 × 1536** dans le dossier du scénario, pl
 
 Elle **n'écrit aucun WebP**. `uchronies-generer` le fait déjà et mieux : il réduit à
 720 px de large (soit 720 × 1080 pour une source 2:3), encode en qualité 82, nomme
-`assets/jaquettes/<classe>-<numéro>.webp` et calcule le paramètre de cache `?v=` comme
+`assets/jaquettes/<numéro>.webp` et calcule le paramètre de cache `?v=` comme
 les douze premiers caractères du SHA-256 du WebP publié. Réencoder à la main
 contournerait le cache de `.uchronies-cache/images/` et risquerait de diverger du
 nommage. `verifier_sortie.py` contrôle le résultat plutôt que de le refaire.

@@ -1,0 +1,82 @@
+schema_version: 2
+numero: "9-27"
+slug: une-place-pour-chaque-chose
+titre: Une place pour chaque chose
+resume: >-
+  En 1982, la décentralisation impose qu’une seule autorité finance, organise et
+  entretienne chaque compétence publique. Quarante-quatre ans plus tard, la France
+  est administrativement plus lisible, mais ses territoires sont plus inégaux et
+  certains projets que les financements croisés auraient sauvés n’ont jamais vu
+  le jour.
+date_divergence: '1982'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En France, en 1982, François Mitterrand et son ministre de l’Intérieur Gaston
+  Defferre font adopter une version profondément différente de la grande loi de
+  décentralisation du 2 mars. La réforme conserve le transfert de pouvoirs de
+  l’État vers les collectivités territoriales, mais lui associe un principe
+  général de responsabilité administrative : chaque compétence publique doit avoir
+  une autorité décisionnaire clairement identifiée, chargée de financer et
+  d’organiser aussi bien les équipements que leur fonctionnement et leur entretien.
+
+  La création de tout nouvel organisme public doit être justifiée par une mission
+  impossible à remplir dans les structures existantes, et chaque organisme fait
+  l’objet d’un réexamen périodique de son utilité. Ces principes sont rendus
+  applicables par les lois de répartition des compétences adoptées à partir de
+  1983.
+notes_conception: |-
+  ## Changer les règles d’accumulation
+
+  Le scénario n’abolit pas la bureaucratie française. Il modifie les règles selon
+  lesquelles elle se développe pendant quarante-quatre ans. Il faut suivre la
+  décentralisation, l’intercommunalité, les transferts successifs de compétences,
+  la multiplication des agences publiques dans les années 1990 et 2000, ainsi que
+  les financements européens, dont les exigences ne disparaissent pas parce que
+  l’administration française change.
+
+  ## Des solutions empêchées avec les problèmes
+
+  Le principe de responsabilité unique interdit ou limite certains financements
+  croisés utiles. Il peut favoriser les territoires riches, priver de petits
+  acteurs d’un partenaire de dernier recours et créer des administrations plus
+  cloisonnées. L’absence d’une agence redondante en 2026 peut aussi signifier
+  l’absence d’une expertise que personne d’autre n’a entretenue.
+
+  La France issue de cette divergence doit donc être plus simple sans devenir
+  automatiquement meilleure. Sa lisibilité rend les responsabilités politiques
+  plus difficiles à esquiver, mais la cohésion territoriale repose sur des
+  mécanismes explicites plutôt que sur l’empilement des guichets et des
+  cofinancements. L’enjeu narratif est de découvrir ce que le pays a gagné et perdu
+  en empêchant, dès l’origine, des solutions individuellement raisonnables de
+  former un système collectivement incohérent.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IX
+  periode: La France des années 1980
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - institutionnelle
+    - politique
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - la-republique-des-ramettes
+    - l-etat-a-blanc
+    - un-pays-sans-guichet
+    - l-etat-existe-encore
+    - le-feu-derriere-le-barrage
+apport_original: >-
+  Prévenir l’empilement administratif au lieu de le corriger, puis examiner aussi
+  les protections, les expertises et les solidarités territoriales qui ne naissent
+  jamais lorsque chaque compétence reste enfermée dans une responsabilité unique.

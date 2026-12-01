@@ -1,0 +1,13 @@
+schema_version: 1
+slug: louis-xvii
+nom: Louis-Charles de France
+fictif: false
+qualite: Second fils de Louis XVI et de Marie-Antoinette
+naissance: "1785-03-27"
+mort: "1795-06-08"
+alias:
+  - Louis-Charles
+  - Louis XVII
+credit_portrait: Alexander Kucharsky, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Louis_Charles_of_France5.jpg).
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Louis_XVII

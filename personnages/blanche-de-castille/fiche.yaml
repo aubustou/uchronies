@@ -1,0 +1,9 @@
+schema_version: 1
+slug: blanche-de-castille
+nom: Blanche de Castille
+fictif: false
+qualite: Reine de France et régente pendant la première croisade de Louis IX
+naissance: '1188'
+mort: '1252'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Blanche_de_Castille

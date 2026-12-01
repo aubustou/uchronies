@@ -1,0 +1,10 @@
+schema_version: 1
+slug: hector-berlioz
+nom: Hector Berlioz
+fictif: false
+nom_de_tri: Berlioz, Hector
+qualite: Compositeur français et défenseur précoce des instruments d’Adolphe Sax
+naissance: '1803-12-11'
+mort: '1869-03-08'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hector_Berlioz

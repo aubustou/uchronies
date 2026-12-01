@@ -1,0 +1,9 @@
+schema_version: 1
+slug: legion-x-fretensis
+nom: Legio X Fretensis
+type: organisation
+alias:
+  - Dixième légion Fretensis
+qualite: Légion romaine en garnison à Jérusalem après le siège de 70
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Legio_X_Fretensis

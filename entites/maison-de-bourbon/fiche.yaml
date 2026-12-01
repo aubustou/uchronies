@@ -1,0 +1,7 @@
+schema_version: 1
+slug: maison-de-bourbon
+nom: Maison de Bourbon
+type: groupe
+qualite: Maison souveraine dont est issu Louis XVI.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Maison_de_Bourbon

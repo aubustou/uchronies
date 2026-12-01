@@ -1,0 +1,8 @@
+schema_version: 1
+slug: afrique-du-sud
+nom: 'Afrique du Sud'
+type: etat
+alias:
+- 'République sud-africaine'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Afrique_du_Sud

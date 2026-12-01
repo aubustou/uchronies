@@ -1,0 +1,8 @@
+schema_version: 1
+slug: iles-des-saintes
+nom: Îles des Saintes
+type: lieu
+alias:
+- Les Saintes
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Îles_des_Saintes

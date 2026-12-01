@@ -1,0 +1,67 @@
+schema_version: 2
+numero: "15-74"
+slug: les-veritables-maitres-du-mensonge
+titre: Les véritables maîtres du mensonge
+resume: >-
+  En 1903, la diffusion des Protocoles ouvre une opération internationale de propagande coordonnée. Le document reste un faux : une coalition clandestine fabrique l’accusation antisémite pour provoquer des violences et dissimuler ses propres opérations politiques et financières.
+date_divergence: '1903'
+precision_date: annee
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    La publication de 1903 devient une opération internationale coordonnée par une coalition fictive ; les Protocoles demeurent un faux et les populations juives sont les victimes de l’accusation fabriquée.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1903, à Saint-Pétersbourg, dans l’Empire russe, le journal antisémite Znamia, dirigé par Pavel Krouchevan, commence à publier les Protocoles des Sages de Sion, un faux document prétendant révéler un complot juif mondial. Dans cette histoire alternative, la publication constitue la première étape d’une opération internationale clandestine : plusieurs réseaux de propagande et de renseignement européens coordonnent secrètement la diffusion du faux afin de fabriquer un ennemi commun, de provoquer des violences antisémites et de détourner l’attention des véritables opérations politiques et financières qu’ils organisent. Au cours du XXe siècle, cette coalition clandestine développe de nouvelles versions de la même accusation pour influencer des gouvernements et des mouvements politiques, tandis que les populations juives, étrangères à cette machination, en subissent les conséquences.
+notes_conception: >-
+  - Déterminer les responsables de l’opération, leurs intérêts et leurs relations avec les institutions de l’Empire russe.
+
+  - Reconstituer les réseaux internationaux de diffusion de la propagande antisémite.
+
+  - Explorer les effets de cette manipulation sur les mouvements nationalistes, les guerres et les persécutions du XXe siècle.
+
+  - Examiner les possibilités de découverte de la coalition et les tentatives de ses victimes pour exposer les mécanismes du faux.
+
+  - Distinguer les acteurs historiques de la propagande antisémite des membres de l’organisation clandestine ajoutée par la divergence.
+
+  - Étudier comment une accusation systématiquement démentie peut continuer à fonctionner comme instrument politique pendant plusieurs générations.
+
+  - Conserver l’entorse volontaire à la règle du parcours : le complot réel dans cette branche est celui qui fabrique les complots imaginaires, sans faire d’une population ethnique ou religieuse un conspirateur collectif.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Les Protocoles demeurent un faux antisémite et les populations juives sont les victimes des accusations fabriquées. La fiction ajoute une coalition internationale coordonnant leur diffusion, sans présenter l’identité discutée des auteurs historiques du faux comme définitivement établie.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - culturelle
+  - sociale
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - tragique
+editorial:
+  question_centrale: >-
+    Comment exposer un complot dont l’instrument est de persuader le public qu’une population innocente en organise un autre ?
+entites:
+  personnages: []
+  personnages_libres:
+  - Pavel Krouchevan
+  organisations:
+  - znamia
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Saint-Pétersbourg, Empire russe
+  latitude: 59.934
+  longitude: 30.335

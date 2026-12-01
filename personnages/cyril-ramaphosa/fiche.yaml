@@ -1,0 +1,9 @@
+schema_version: 1
+slug: cyril-ramaphosa
+nom: 'Cyril Ramaphosa'
+fictif: false
+nom_de_tri: 'Ramaphosa, Cyril'
+qualite: 'Syndicaliste des mines et négociateur constitutionnel sud-africain'
+naissance: '1952'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Cyril_Ramaphosa

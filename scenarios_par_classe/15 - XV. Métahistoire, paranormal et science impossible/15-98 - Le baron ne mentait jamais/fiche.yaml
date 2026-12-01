@@ -1,0 +1,77 @@
+schema_version: 2
+numero: "15-98"
+slug: le-baron-ne-mentait-jamais
+titre: Le baron ne mentait jamais
+resume: >-
+  En 1785, le recueil de Raspe transforme en littérature les aventures fantastiques réellement vécues par Münchhausen. Les souvenirs personnels du baron sont authentiques, mais les ajouts de ses adaptateurs finissent par les rendre presque impossibles à distinguer de la fiction.
+date_divergence: '1785'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    Les aventures remontent notamment au service russe des années 1730 et 1740, puis aux chasses et aux voyages du baron. La publication de 1785 révèle littérairement des événements antérieurs ; elle ne crée pas leurs propriétés extraordinaires.
+source_idee:
+  type: inspiration
+  auteur: Hieronymus Karl Friedrich von Münchhausen
+  oeuvre: Récits personnels attribués au baron de Münchhausen
+  element: >-
+    Rendre vrais les récits personnellement attribuables au baron, en distinguant leur corpus des inventions de Raspe, de Bürger et des adaptateurs.
+premisse_complete: >-
+  Entre les années 1730 et 1740, au cours de son service dans l’armée russe et de ses campagnes militaires contre les Ottomans, Hieronymus Karl Friedrich, baron de Münchhausen, officier allemand originaire de Bodenwerder, connaît réellement une succession d’aventures extraordinaires qui défient les connaissances ordinaires de son époque. Après son retour dans ses terres du Brunswick-Lunebourg, il raconte à ses invités ses exploits militaires, ses chasses invraisemblables et ses voyages extraordinaires, sans obtenir d’autre réaction que l’amusement et l’incrédulité. Dans cette histoire alternative, toutes les aventures fantastiques que Münchhausen a personnellement racontées correspondent à des événements véritablement vécus, même lorsque leur déroulement semble contredire les lois de la physique. Lorsque Rudolf Erich Raspe publie à Londres, en 1785, un recueil inspiré des histoires du baron, le monde découvre sous une forme littéraire et satirique les souvenirs authentiques d’un homme ayant
+  rencontré des phénomènes que la science de son temps ne pouvait expliquer.
+notes_conception: >-
+  - Constituer un corpus des anecdotes que le baron a vraisemblablement racontées lui-même, en les distinguant des inventions de Raspe, de Gottfried August Bürger et des adaptateurs ultérieurs.
+
+  - Reconstituer les événements extraordinaires survenus pendant ses campagnes militaires, ses chasses et ses voyages.
+
+  - Ne pas imposer d’explication scientifique unique : les phénomènes peuvent relever de propriétés exceptionnelles du monde, d’accidents surnaturels ou de circonstances très particulières.
+
+  - Explorer la réaction des compagnons de régiment ayant assisté à certaines aventures.
+
+  - Examiner les conséquences de l’existence d’objets, d’animaux ou de phénomènes inconnus rencontrés par le baron.
+
+  - Conserver la contradiction entre son extraordinaire expérience personnelle et sa vie relativement ordinaire de gentilhomme campagnard.
+
+  - Étudier les conséquences de la publication de 1785 : les récits véritables sont désormais confondus avec les ajouts littéraires et deviennent pratiquement impossibles à prendre au sérieux.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Le baron historique a raison sur ses propres récits ; chaque anecdote ajoutée au corpus demande une attribution documentaire. Les ouvrages et adaptations ne deviennent pas intégralement vrais par le seul emploi de son nom.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: mondiale
+  dominantes:
+  - culturelle
+  - militaire
+  - scientifique
+  tonalites:
+  - satirique
+  - epique
+editorial:
+  question_centrale: >-
+    Comment reconnaître des souvenirs fantastiques authentiques lorsque la littérature les a mêlés à ses propres inventions ?
+  motifs:
+  - litterature-autrement
+entites:
+  personnages: []
+  personnages_libres:
+  - Hieronymus Karl Friedrich von Münchhausen
+  - Rudolf Erich Raspe
+  - Gottfried August Bürger
+  organisations:
+  - armee-russe
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Bodenwerder, Brunswick-Lunebourg
+  latitude: 51.98
+  longitude: 9.52
+- nom: Londres, Angleterre
+  latitude: 51.507
+  longitude: -0.128

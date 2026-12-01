@@ -1,0 +1,10 @@
+schema_version: 1
+slug: ferdinand-vii-d-espagne
+nom: Ferdinand VII d'Espagne
+alias:
+  - Ferdinand VII
+fictif: false
+nom_de_tri: Ferdinand VII d'Espagne
+qualite: Roi d'Espagne
+naissance: '1784-10-14'
+mort: '1833-09-29'

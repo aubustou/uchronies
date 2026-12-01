@@ -1,8 +1,8 @@
 id: les-jesus
 type: miroir
 titre: Les Jésus
-question: Quelle religion naît lorsque Jésus prêche autrement, ou grandit ailleurs ?
-resume: Dix bifurcations changent le message, le milieu ou le rôle politique de Jésus avant que le christianisme ne se fixe.
+question: Quelle religion naît lorsque Jésus prêche autrement, grandit ailleurs ou déplace son ministère ?
+resume: Quarante-neuf bifurcations changent le message, le milieu ou le centre du ministère de Jésus avant que le christianisme ne se fixe.
 niveau_editorial: atelier
 redirections:
 - les-jesus
@@ -27,3 +27,81 @@ membres:
   role: Massalia partage les origines avec la Judée.
 - scenario: jesus-change-le-vin-en-eau
   role: L’eau plutôt que le vin organise la puissance chrétienne.
+- scenario: le-sabbat-des-serviteurs
+  role: Le repos des serviteurs fait de l’égalité domestique une règle explicite du sabbat.
+- scenario: le-pardon-des-absents
+  role: Le pardon appartient à la victime et ne peut plus être exigé ni accordé à sa place.
+- scenario: la-maison-du-puits
+  role: Sychar devient le centre samaritain d’un ministère qui cesse de graviter autour de la Galilée.
+- scenario: jesus-au-dela-du-jourdain
+  role: Pétra remplace la Galilée comme base d’un ministère placé hors du pouvoir d’Antipas.
+- scenario: le-retour-qui-n-a-pas-lieu
+  role: L’exil familial devient définitif et fait d’Alexandrie la patrie du prédicateur adulte.
+- scenario: l-ane-de-bethphage
+  role: Le refus de l’entrée à Jérusalem maintient Jésus à Béthanie et détourne son ministère de la confrontation au Temple.
+- scenario: le-lendemain-des-pains
+  role: Le devoir de nourrir chaque jour fixe les disciples auprès des affamés et oppose service durable et itinérance.
+- scenario: le-samaritain-presente-la-note
+  role: La dette du Samaritain fait du soin prolongé une obligation collective de ceux qui viennent après le premier secours.
+- scenario: jesus-reste-au-pays-des-geraseniens
+  role: Jésus reste auprès des familles ruinées par la perte des porcs et fait de la réparation matérielle le centre local de son ministère.
+- scenario: jesus-fait-le-chemin-d-ethiopie
+  role: Jésus accompagne un fonctionnaire éthiopien encore vivant et déplace sa prédication le long du Nil jusqu’à Méroé.
+- scenario: jesus-d-hippone
+  role: Hippone mêle l’héritage juif de Jésus aux langues et aux traditions de l’Afrique du Nord.
+- scenario: jesus-de-samarkande
+  role: Maracanda inscrit l’enfance et le ministère de Jésus dans les réseaux caravaniers de l’Asie centrale.
+- scenario: jesus-du-pont-euxin
+  role: Sinope fait du littoral pontique et de ses ports le premier horizon du ministère.
+- scenario: jesus-de-vindobona
+  role: Le Danube donne au ministère de Jésus une géographie de bateliers située au-delà des futurs centres chrétiens.
+- scenario: jesus-de-rome
+  role: Le Trastevere place la prédication de Jésus au cœur des hiérarchies sociales et religieuses de Rome.
+- scenario: jesus-de-babylone
+  role: Néhardéa fait naître le ministère dans une diaspora juive ancienne sous domination parthe.
+- scenario: jesus-de-saba
+  role: Marib associe la prédication de Jésus aux communautés artisanales et hydrauliques de l’Arabie du Sud.
+- scenario: jesus-de-medine
+  role: Yathrib fait de Jésus un arbitre entre familles au sein d’une oasis d’Arabie occidentale.
+- scenario: jesus-scribe
+  role: Le métier de scribe donne à Jésus la pratique des contrats, des dettes et de l’écrit avant sa prédication.
+- scenario: jesus-laboureur
+  role: Le travail de la terre oblige Jésus à concilier l’itinérance du maître avec les saisons et les responsabilités d’un fermier.
+- scenario: jesus-accepte-la-premiere-tentation-de-satan-le-pain-pour-soi
+  role: Le pain changé pour soi place un miracle intéressé à l’origine du ministère.
+- scenario: jesus-accepte-la-deuxieme-tentation-de-satan-les-anges-le-portent
+  role: Le saut du Temple donne à Jésus une renommée miraculeuse avant qu’il ait prononcé son enseignement.
+- scenario: jesus-accepte-la-troisieme-tentation-de-satan-le-roi-de-tous-les-royaumes
+  role: L’autorité universelle accordée par Satan fait de Jésus un souverain avant d’en faire un prédicateur.
+- scenario: jesus-prophete-en-son-pays
+  role: La reconnaissance de Nazareth donne au prophète un centre fidèle auquel il revient entre ses voyages.
+- scenario: jesus-est-venu-abolir-la-loi
+  role: L’abolition explicite de la Loi oblige les disciples à fonder leurs jugements sans les commandements du Sinaï.
+- scenario: le-dieu-des-publicains-et-des-prostituees
+  role: Un collecteur de taxes et une prostituée président le repas et déplacent l’autorité vers ceux que le groupe tenait à l’écart.
+- scenario: jesus-apporte-la-paix-et-non-l-epee
+  role: La paix devient une obligation concrète qui interdit aux disciples de quitter une maison divisée par leur prédication.
+- scenario: matthieu-iii-11-le-bapteme-de-feu
+  role: Une flamme transmise de lampe en lampe fait du baptême de feu un rite matériel et reproductible.
+- scenario: l-agneau-de-dieu-est-intouchable
+  role: Le refus d’égorger l’agneau pascal transforme une consigne de table en discipline durable envers les animaux.
+- scenario: la-paque-de-l-exile
+  role: L’interdiction de revenir en Judée transforme l’absence de Jésus à Jérusalem en responsabilité pour ses proches et fait de Capharnaüm une destination pascale.
+- scenario: les-douze-du-bout-du-monde
+  role: Ptolémaïs donne au ministère un port cosmopolite dont les douze disciples repartent vers leurs langues et leurs pays d’origine.
+- scenario: aucun-signe-ne-leur-sera-donne
+  role: Un ministère sans miracles fait du pardon, de la conversation et de l’hospitalité les seuls signes laissés aux disciples.
+- scenario: le-cheval-du-samaritain
+  role: Le cheval familial étend le ministère de Jésus et transforme un secours vécu sur la route en parabole attribuée à un Samaritain.
+- scenario: jesus-de-samarie
+  role: Une enfance au pied du Garizim fait de Jésus un Samaritain aux yeux des Galiléens et inverse l’étranger de l’épisode du puits.
+- scenario: les-douze-epees
+  role: L’armement public des Douze transforme leur accueil dans les villages avant que Jésus leur ordonne de renoncer ensemble à la résistance.
+- scenario: jesus-de-la-mer
+  role: Le métier de marin fait du navire de Joseph le premier lieu d’un ministère fondé sur les places, les rations et l’hospitalité à bord.
+- scenario: le-fils-des-maries-de-cana
+  role: Le mariage de Jésus et de Marie de Magdala donne au signe de Cana un foyer, un enfant et une possible succession familiale.
+- scenario: les-maries-de-cana
+  role: Les propres noces de Jésus font de la maison qu’il fonde avec Marie de Magdala le premier lieu stable de sa communauté.
+- scenario: dis-seulement-une-parole
+  role: Jésus expérimente une parole qui incline les événements ordinaires et découvre que chaque miracle reporte son coût sur ceux qui l’accomplissent.

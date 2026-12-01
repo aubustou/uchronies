@@ -1,0 +1,7 @@
+schema_version: 1
+slug: jerusalem
+nom: Jérusalem
+type: lieu
+qualite: Ville du Temple au Ier siècle
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/J%C3%A9rusalem

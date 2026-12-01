@@ -1,0 +1,40 @@
+schema_version: 2
+numero: "3-48"
+slug: montesquieu-devient-frequentable
+titre: Montesquieu devient fréquentable
+resume: >-
+  En 1762, Rome laisse De l’esprit des lois hors de l’Index : le
+  constitutionnalisme français cesse d’être aussi facilement confondu avec une
+  philosophie hostile à l’Église.
+date_divergence: '1762'
+precision_date: annee
+lieux_divergence:
+  - nom: Rome
+    latitude: 41.9028
+    longitude: 12.4964
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1762, Rome renonce à inscrire De l’esprit des lois de Montesquieu à l’Index après que des défenseurs catholiques convainquent les censeurs que la séparation des pouvoirs décrit des mécanismes politiques sans nier l’origine divine de l’autorité ; historiquement, l’ouvrage est condamné cette année-là.
+notes_conception: |-
+  Le constitutionnalisme cesse d’être aussi facilement assimilable à une philosophie hostile à l’Église. En 1789 puis en 1814-1830, il existe potentiellement un camp catholique constitutionnel beaucoup plus cohérent et intellectuellement armé.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - religieuse
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

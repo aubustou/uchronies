@@ -1,0 +1,125 @@
+schema_version: 2
+numero: "7-232"
+slug: destins-de-la-france-victorieuse-de-1942-le-monde
+titre: Destins de la France victorieuse de 1942 — Le Monde
+resume: >-
+  La victoire de 1942 laisse à Paris la prépondérance continentale, à Londres
+  ses ambitions et à Washington sa puissance économique. Moscou, Berlin,
+  Tokyo et les peuples qui réclament leur souveraineté transforment ensuite
+  cet équilibre jusqu’à le rendre méconnaissable en 1985.
+date_divergence: '1939-09'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Au printemps 1942, la capitulation allemande place la France au centre du règlement européen. Elle ne lui donne aucun droit durable à gouverner les ambitions des autres. Les Britanniques ont combattu pour empêcher une hégémonie continentale ; les Américains disposent d’une économie dont les Européens ont besoin ; Staline conserve un immense territoire, son appareil de coercition et des armées que l’invasion allemande n’a pas détruites. Les gouvernements polonais, tchécoslovaque, belge et néerlandais attendent de la victoire la sécurité de leurs États. Ils devront décider jusqu’où cette sécurité exige d’accepter la direction française.
+
+  Le premier affrontement porte sur l’Allemagne. Paris veut désarmer le Reich, contrôler la Ruhr et prévenir une nouvelle guerre. Londres redoute qu’un bassin industriel allemand administré dans l’intérêt français déséquilibre durablement le continent. Les autorités allemandes qui ont accepté la capitulation réclament une souveraineté que les vainqueurs entendent différer. En 1945, une fédération étroitement surveillée remplace le Reich ; trente ans plus tard, ses industriels, ses électeurs et ses dirigeants jugent épuisées les raisons de leur subordination. La puissance qui devait stabiliser l’Europe devient le principal contestataire du système construit par Laval et Monnet.
+
+  L’Union soviétique sort de la crise avec davantage d’habitants, d’usines et de villes que dans notre histoire. Elle n’a ni le prestige de Stalingrad ni l’empire européen de 1945. Son intervention tardive contre une Allemagne affaiblie et son pacte antérieur avec Hitler alimentent les critiques des communistes indépendants. Cette faiblesse de légitimité laisse pourtant subsister des ressources considérables. Les successeurs de Staline peuvent investir dans l’armement, la recherche et l’influence extérieure. Les États d’Europe centrale doivent compter avec une puissance soviétique qui poursuit ses propres objectifs ; leur avenir ne se réduit pas au choix entre obéir à Moscou et suivre Paris.
+
+  Le Royaume-Uni défend un réseau maritime, financier et impérial qui lui donne d’autres priorités que celles de la France. Une guerre européenne plus courte lui épargne une partie de l’épuisement sans résoudre ses conflits sociaux ni la question indienne. Churchill ne reçoit pas automatiquement la carrière du sauveur solitaire de 1940 ; Attlee ne reçoit pas davantage une victoire électorale déjà écrite. Nehru et les autres dirigeants indiens réclament une souveraineté dont le calendrier dépend aussi de leurs mobilisations, de leurs divisions et des réponses britanniques. Dans les négociations commerciales comme dans les règlements coloniaux, Londres peut coopérer avec Paris, s’en éloigner ou chercher l’appui américain.
+
+  Washington conserve la première économie mondiale et des moyens scientifiques, industriels et financiers capables de remodeler les rapports de force. Roosevelt a aidé des alliés qui ont gagné sans occupation de la France ni destruction générale de l’Europe occidentale. Ses successeurs doivent négocier leurs débouchés, leurs bases et leurs garanties avec des gouvernements moins dépendants. Le dollar, les entreprises américaines et les techniques nouvelles leur donnent cependant des instruments d’influence qui travaillent pendant des décennies. L’absence du règlement historique de 1945 ouvre une compétition durable pour organiser le commerce, le crédit et la sécurité collective.
+
+  En Asie, Tokyo renonce à l’offensive générale vers le sud en 1941 et n’attaque pas Pearl Harbor. L’Indochine reste sous autorité française et les Indes néerlandaises ne deviennent pas une réserve pétrolière japonaise conquise. La guerre de Chine continue, avec ses occupations, ses massacres et ses destructions. Le Japon affronte un conflit coûteux et une pression commerciale croissante ; la fin de la guerre européenne permet aux puissances occidentales de peser davantage sur ses choix. Un règlement négocié conduit le Japon à abandonner progressivement ses conquêtes. Ce retrait rencontre des résistances militaires, tandis que subsiste un régime impérial qui n’a connu ni capitulation de 1945 ni occupation américaine.
+
+  La Chine issue de ce règlement conserve des divisions politiques et territoriales profondes. Tchang Kaï-chek et Mao poursuivent leur lutte dans des conditions différentes, sans transfert automatique du dénouement de 1949, de la retraite à Taïwan ou des alliances de notre guerre froide. La Corée et la Mandchourie deviennent des enjeux du retrait japonais. Sukarno doit obtenir l’indépendance indonésienne face à une métropole restée souveraine, sans recevoir le même effondrement colonial de 1942. Les choix chinois, indiens et indonésiens créent progressivement des centres de puissance qui modifient les calculs de Londres, de Washington, de Moscou et de Paris.
+
+  Au Moyen-Orient et en Afrique, les monarchies, les mouvements nationaux, les producteurs de pétrole et les nouveaux États cherchent des partenaires et des marges de décision. Les réfugiés juifs, l’avenir de la Palestine, les concessions pétrolières et les voies maritimes imposent des règlements propres à cette chronologie. L’Italie et l’Espagne portent aussi la question d’autoritarismes que la guerre n’a pas nécessairement renversés. La diplomatie française doit composer avec des régimes, des revendications et des mémoires dont elle ne choisit pas la légitimité.
+
+  Le 14 juillet 1985, la France demeure une grande puissance nucléaire, le centre d’un système continental et le partenaire dominant d’une communauté d’États associés. Autour d’elle, une Allemagne prospère exige l’égalité politique, les États-Unis dominent l’économie mondiale, le Royaume-Uni préserve ses intérêts, le Japon est redevenu un concurrent industriel et l’Union soviétique conserve un poids militaire considérable. Les États asiatiques et africains ont appris à négocier entre ces puissances. Quarante-trois ans après la victoire, la difficulté française consiste à consentir aux arrangements qui permettent encore de coopérer avec eux.
+notes_conception: |-
+  ## Place dans le cycle et continuité
+
+  Le Monde est le volet principal numéro 7 de « Destins de la France victorieuse de 1942 », après L’Empire. Sa divergence reste celle du 709, en septembre 1939. Le récit couvre surtout le règlement de 1942–1945 puis l’évolution internationale jusqu’au 14 juillet 1985. Rappeler brièvement la guerre commune ; réserver son récit détaillé à la révision du 709.
+
+  Lire avant développement la fiche du cycle, son tronc-commun.md, L’Action et la prémisse de L’Empire. Respecter la victoire du printemps 1942, la continuité de la IIIe République, Mandel au règlement de la paix, l’organisation européenne de Laval et Monnet, la transformation de l’Empire en communauté d’États souverains associés et la contestation allemande des années 1970–1985. La succession des gouvernements français est fixée dans le tronc commun. Les dates, frontières et accords internationaux encore ouverts doivent être arrêtés en coordination avec la révision du 709, puis reportés dans le tronc commun lorsque leur développement est acquis.
+
+  Le 709 établit l’état du monde à la fin de 1942 dans la chronologie des Destins. Le Monde développe les trajectoires étrangères ; L’Action conserve l’histoire des partis et gouvernements français, L’Épée les carrières et institutions militaires, Le Savoir les institutions scientifiques et L’Empire les sociétés sous domination française et les négociations de leur émancipation. Traiter les interactions nécessaires entre ces histoires sans reprendre leurs développements. Le 709 sert aussi de prologue à « L’abyme regarde en toi », dont la variante « La victoire ne se partage pas » retient une victoire en 1941. Les choix internationaux de Le Monde appartiennent au fil des Destins et ne doivent pas être imposés à cet autre cycle.
+
+  ## Construire une chronologie internationale
+
+  Organiser les chapitres autour de décisions et de crises datées qui engagent plusieurs pays. Le plan de travail est : règlement européen de 1942–1945 ; sortie de la guerre de Chine et négociations asiatiques pendant les années 1940 ; concurrence entre puissances et succession soviétique dans les années 1950 ; nouveaux États, énergie et souveraineté entre 1960 et 1975 ; contestation du système continental et nouvel équilibre entre 1975 et 1985. Les temporalités asiatiques et européennes se chevauchent : les articuler explicitement sans fabriquer une guerre mondiale unique.
+
+  Le plan du scénario développé reste celui du corpus : prologue, # I. Le point de divergence, chapitres chronologiques en chiffres romains, # État final — 14 juillet 1985, puis # Conclusion — Ce que la France a gagné, perdu et déformé. Le bilan final doit préciser les États, les frontières importantes, les régimes, les engagements militaires et les rapports économiques effectivement retenus. Arrêter un dénouement pour chaque fil majeur ; les pistes de recherche ci-dessous ne doivent pas rester un catalogue de possibilités dans le récit publié.
+
+  ## Le choix japonais et le règlement chinois
+
+  L’hypothèse de travail est l’absence d’offensive générale japonaise au sud et d’attaque de Pearl Harbor en décembre 1941, puis une sortie négociée des conquêtes continentales. Cette bifurcation doit être expliquée dès 1940–1942 dans le 709 : résistance française en Indochine, calcul japonais face aux moyens britanniques et néerlandais, ressources pétrolières, sanctions et arbitrages américains. La victoire européenne de 1942 change les rapports de force ultérieurs ; elle n’explique pas une décision antérieure.
+
+  Documenter le coût de l’enlisement en Chine, les importations japonaises, les positions de l’armée et de la marine, les moyens réels des puissances coloniales et les concessions nécessaires à un accord. Une France intacte dispose de forces limitées en Asie. Faire de la négociation un conflit politique japonais : identifier le gouvernement qui la mène, les militaires qui la combattent, les garanties obtenues et le rôle de la cour. Fixer la date et les termes du retrait, le sort de la Corée et de la Mandchourie ainsi que la responsabilité pour les crimes commis. Conserver l’absence de coup de force japonais de 1945 en Indochine prévue par L’Empire.
+
+  La victoire communiste chinoise de 1949, le refuge nationaliste à Taïwan, la division coréenne et les guerres de Corée et du Vietnam doivent être réexaminés à partir de leurs causes propres. Étudier le rapport militaire entre Tchang et Mao, les bases rurales, la fiscalité, les intérêts soviétiques, les aides étrangères et les effets du retrait japonais avant d’arrêter l’issue chinoise. En 1985, le Japon industriel du tronc commun doit avoir une histoire économique et politique intelligible, avec des rapports précis à la Chine et aux États-Unis.
+
+  ## Les puissances européennes et soviétique
+
+  Pour l’Allemagne, partir du compromis de capitulation choisi dans le 709 : limites de l’occupation, traitement des dirigeants nazis et des militaires, réparations, Ruhr, souveraineté et relations avec les voisins. Une dénazification incomplète peut entretenir des réseaux autoritaires ; montrer aussi les forces qui construisent la démocratie fédérale acquise dans L’Action. Dater le retour de la souveraineté et expliquer comment la prospérité donne aux gouvernements allemands les moyens de contester Paris.
+
+  Pour l’URSS, examiner ensemble les ressources préservées et la légitimité patriotique absente. La moindre destruction peut favoriser la formation, la consommation ou l’investissement autant que l’armement. La stagnation précoce n’est pas un résultat automatique de l’absence de Grande Guerre patriotique. Fixer le bilan territorial de l’intervention soviétique, la succession de Staline, la politique nationale et les moyens d’influence étrangers. Ne pas importer sans justification la même date de décès, les mêmes dirigeants, une déstalinisation identique ou une course spatiale au même calendrier.
+
+  Suivre le Royaume-Uni comme une puissance dotée de ses propres débats économiques, sociaux et impériaux. L’ascension de Churchill et l’alternance travailliste doivent recevoir des causes adaptées. Pour l’Italie, décider dès le règlement européen si Mussolini est demeuré neutre, comment le régime traverse la défaite allemande et qui lui succède. Pour l’Espagne, étudier la survie de Franco, ses appuis et sa succession. Une moindre défaite du fascisme international laisse des continuités politiques ; elle ne garantit ni leur pérennité ni l’absence d’opposition intérieure.
+
+  ## Washington, les nouveaux États et les institutions
+
+  Les États-Unis conservent des moyens économiques et scientifiques considérables. Expliquer leurs choix électoraux, leur rôle dans le Pacifique, le commerce, le crédit et les alliances plutôt que conclure à leur effacement parce que les Européens n’ont pas été détruits. Ne pas reproduire automatiquement les mandats de Roosevelt, la succession Truman, Bretton Woods, le plan Marshall, l’ONU ou l’OTAN. Pour chaque institution retenue, identifier l’objectif, les participants et le compromis qui la rend possible.
+
+  Les mouvements d’émancipation ont leurs propres organisations et leurs propres conflits. Examiner l’Inde et les revendications musulmanes sans supposer une partition en 1947 ni une unité pacifique garantie. Suivre Sukarno et les négociations indonésiennes sans occupation japonaise ; donner aux gouvernements asiatiques et africains des choix diplomatiques qui affectent les grandes puissances. Les rapprochements entre nouveaux États doivent être construits avant d’employer le nom ou le programme des non-alignés historiques.
+
+  Pour le Moyen-Orient, distinguer l’avenir de la Palestine, les projets sionistes, les réfugiés et survivants juifs, les mouvements arabes, les monarchies et les producteurs de pétrole. La réduction de l’extermination nazie ne supprime ni l’antisémitisme, ni les déplacements, ni les revendications politiques antérieures. La création d’Israël, ses frontières et les conflits régionaux exigent leur propre enchaînement. Le pétrole, les concessions, les prix et le contrôle des routes peuvent nourrir des crises énergétiques, sans rejouer mécaniquement celles de 1973 et 1979.
+
+  ## Puissance, documentation et écriture
+
+  Respecter les possibilités industrielles et financières des programmes nucléaires, militaires et scientifiques. Dater les premières capacités, préciser les partenariats, les dépendances et les arbitrages budgétaires. Une arme française ne rend pas la France maîtresse de toutes les négociations ; une URSS sans empire européen conserve des moyens d'action ; l'Allemagne et le Japon ne deviennent pas prospères par la seule absence de destruction.
+
+  Donner des acteurs et des intérêts aux autres pays. Éviter les slogans sur les « maîtres du monde », les jugements comme « mollassonne », les portraits nationaux intemporels et la succession de listes de gains et de pertes. Déployer les choix, leurs résistances et leurs effets dans des paragraphes suivis. Les trajectoires individuelles et les mandats étrangers doivent être vérifiés à partir de la divergence ; distinguer les faits d’avant septembre 1939 des décisions uchroniques.
+
+  Repères documentaires pour le développement : [Office of the Historian — Japan, China, the United States and the Road to Pearl Harbor, 1937–41](https://history.state.gov/milestones/1937-1945/pearl-harbor), pour les rapports entre guerre de Chine, avancée en Indochine, sanctions et décisions japonaises ; [The National Archives — Indian independence, part one](https://www.nationalarchives.gov.uk/education/teaching-resources/indian-independence-part-one/), pour les documents et positions britanniques et indiennes de 1939 à 1947. Ces repères documentent notre histoire et ne prouvent pas les issues proposées. Compléter les sources avant de dater les accords et changements de régime de cette branche.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - militaire
+  - economique
+  tonalites:
+  - ambigue
+entites:
+  personnages:
+  - joseph-staline
+  - franklin-d-roosevelt
+  - winston-churchill
+  - clement-attlee
+  - tchang-kai-chek
+  - mao-zedong
+  - jawaharlal-nehru
+  - sukarno
+  - benito-mussolini
+  - francisco-franco
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Comment les autres puissances et les peuples qui réclament leur souveraineté
+    transforment-ils un ordre international que la victoire de 1942 permet à
+    la France de diriger sans lui donner les moyens de le figer ?
+  singularite: >-
+    Le volet suit les initiatives étrangères, le règlement asiatique et
+    l’émancipation des nouveaux États pour expliquer comment se transforme
+    jusqu’en 1985 la prépondérance française établie par le scénario 7-9.
+  conflit_structurant: >-
+    Paris cherche à conserver les garanties de sa victoire, tandis que ses
+    partenaires, ses anciens adversaires et les nouveaux États veulent des
+    règles qui leur donnent davantage de souveraineté et d’influence.
+  motifs:
+  - victoire-empoisonnee
+  - centre-contre-peripherie

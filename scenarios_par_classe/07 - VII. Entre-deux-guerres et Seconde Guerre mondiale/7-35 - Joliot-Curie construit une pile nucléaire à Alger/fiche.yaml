@@ -1,0 +1,101 @@
+schema_version: 2
+numero: "7-35"
+slug: joliot-curie-construit-une-pile-nucleaire-a-alger
+titre: Joliot-Curie construit une pile nucléaire à Alger
+resume: >-
+  Le 16 juin 1940, Frédéric Joliot-Curie rejoint Halban et Kowarski avec les
+  bidons d’eau lourde, mais leur ordre de mission est détourné de Londres vers
+  Alger. La pile qui y diverge en 1945 donne à la France libre un savoir utile,
+  sans lui donner prise sur la bombe américaine ni résoudre la domination
+  coloniale qui a permis son refuge.
+date_divergence: '1940-06-16'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Frédéric Joliot-Curie quitte la France avec les stocks d’eau lourde,
+  plusieurs spécialistes du Collège de France et des documents sur la réaction
+  en chaîne. Plutôt que de tout remettre aux Britanniques, le groupe s’installe
+  en Algérie.
+
+  La France libre devient un partenaire scientifique indispensable du projet
+  atomique allié. De Gaulle apprend dès 1942 que la guerre peut aboutir à une
+  arme capable de détruire une ville et exige une participation française aux
+  décisions nucléaires.
+notes_conception: >-
+  La bifurcation ne présume ni qu’Alger rallie la France libre en 1940, ni que
+  le stock réel d’eau lourde suffit à construire une pile. Elle repose sur le
+  détournement, le 16 juin, de l’ordre réel qui envoyait Halban et Kowarski à
+  Londres. La criticité d’Alger I en octobre 1945 reste une hypothèse
+  contrefactuelle : elle exige des livraisons alliées, des années de travail et
+  une installation de puissance infime. L’état final est fixé avant que les
+  arrangements algéro-français ne se stabilisent.
+lieux_divergence:
+  - nom: Bordeaux, France — ordre de mission modifié et départ du matériel
+    latitude: 44.8378
+    longitude: -0.5792
+  - nom: Alger, Algérie — refuge scientifique choisi par la branche
+    latitude: 36.7538
+    longitude: 3.0588
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_revision: '2026-10-13'
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - politique
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+editorial:
+  question_centrale: >-
+    Une participation scientifique peut-elle donner à une puissance vaincue une
+    voix politique, sans transformer la science en droit sur le territoire qui
+    l’abrite ?
+  singularite: >-
+    Une pile très précoce ne fait pas de la France une puissance atomique en
+    1945 : elle transforme Alger en atelier disputé, puis en héritage difficile
+    de l’indépendance algérienne.
+  conflit_structurant: >-
+    Le savoir qui préserve l’autonomie française repose sur des alliances dont
+    Paris ne contrôle pas les secrets et sur une colonie dont les habitants ne
+    contrôlent pas l’institution.
+  motifs:
+    - idee-devenue-institution
+    - centre-contre-peripherie
+    - empire-des-flux
+    - victoire-empoisonnee
+entites:
+  personnages:
+    - frederic-joliot-curie
+    - irene-joliot-curie
+    - raoul-dautry
+    - charles-de-gaulle
+    - hans-von-halban
+    - lew-kowarski
+  personnages_libres:
+    - Jules Sautel
+    - Esther Aboulker
+    - Belkacem Aït Hamou
+  organisations:
+    - college-de-france
+    - france-libre
+    - cea
+    - tube-alloys
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Déplacer la continuité atomique française à Alger pour faire de la première
+  pile un problème de souverainetés, de flux alliés et de travail colonial,
+  plutôt qu’un raccourci vers une bombe française.

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: justinien-ier
+nom: Justinien Ier
+fictif: false
+qualite: Empereur romain d’Orient de 527 à 565
+alias:
+- Justinien
+mort: '0565'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Justinien_Ier

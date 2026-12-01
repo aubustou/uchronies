@@ -1,0 +1,62 @@
+schema_version: 2
+numero: "2-78"
+slug: les-montagnes-de-cresus
+titre: Les montagnes de Crésus
+resume: >-
+  À partir de 1180, d’immenses filons d’or découverts autour de Saint-Yrieix
+  font du royaume de France le premier producteur mondial du métal précieux et
+  donnent aux Capétiens les moyens d’édifier très tôt un État centralisé.
+date_divergence: "1180"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À partir de 1180, des mineurs découvrent autour de Saint-Yrieix, dans le
+  Limousin du royaume de France, des filons aurifères d’une ampleur sans
+  précédent, formant un ensemble de gisements accessibles qui s’étend sous une
+  grande partie du Massif central. Ces réserves, considérablement plus
+  abondantes que celles de l’histoire réelle, font progressivement de la
+  monarchie capétienne le premier producteur mondial d’or. Les rois de France
+  établissent un monopole royal sur l’exploitation et consacrent une partie des
+  revenus à des investissements permanents.
+notes_conception: |-
+  La France devient l’équivalent européen de l’empire de Mansa Moussa. Dès le
+  règne de Philippe Auguste, un souverain capable de financer forteresses,
+  administration et armées sans dépendre constamment des seigneurs dispose d’un
+  avantage considérable.
+
+  L’abondance ne doit toutefois pas être traitée comme une richesse sans coût.
+  Le métal est précieux parce qu’il est rare : des mises sur le marché trop
+  massives provoquent sa dépréciation et de l’inflation. La monarchie doit donc
+  limiter la production exportée et convertir ses recettes en terres,
+  infrastructures, marchandises et participations commerciales.
+
+  Le cœur du scénario est l’apparition possible d’un État capétien
+  extraordinairement centralisé deux ou trois siècles avant son heure. Cette
+  puissance suffit-elle à empêcher la formation des autres grandes puissances
+  européennes, ou finance-t-elle au contraire les coalitions qui cherchent à la
+  contenir ?
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - economique
+    - politique
+    - institutionnelle
+    - militaire
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - aurum-lemovicum
+apport_original: >-
+  Faire de l’abondance aurifère le moteur d’une centralisation capétienne
+  précoce, tout en conservant les limites monétaires et politiques de la rente.

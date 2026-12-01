@@ -1,0 +1,7 @@
+schema_version: 1
+slug: sacem
+nom: Sacem
+type: organisation
+qualite: Société de gestion des droits des auteurs, compositeurs et éditeurs de musique
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Société_des_auteurs,_compositeurs_et_éditeurs_de_musique

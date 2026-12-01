@@ -1,0 +1,6 @@
+schema_version: 1
+slug: the-new-yorker
+nom: The New Yorker
+type: media
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/The_New_Yorker

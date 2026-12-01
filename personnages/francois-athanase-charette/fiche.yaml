@@ -1,0 +1,12 @@
+schema_version: 1
+slug: francois-athanase-charette
+nom: François Athanase Charette de La Contrie
+fictif: false
+nom_de_tri: Charette de La Contrie, François Athanase
+qualite: Chef de l’insurrection vendéenne et négociateur de la paix de La Jaunaye
+naissance: '1763'
+mort: '1796'
+alias:
+- Charette
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Athanase_Charette_de_La_Contrie

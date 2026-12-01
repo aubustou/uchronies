@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "7-117"
+slug: les-strasbourgeois-ne-repartent-pas-tous
+titre: Les Strasbourgeois ne repartent pas tous
+resume: Retour en Alsace retardé ou plus difficile.
+date_divergence: '1945'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Après l’évacuation de 1939-1940, le retour en Alsace est assez retardé ou difficile pour qu’une part nettement plus importante des réfugiés strasbourgeois décide de rester définitivement à Périgueux.
+notes_conception: >-
+  Accroître durablement population, capitaux et savoir-faire sans faire de Périgueux une ville alsacienne.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

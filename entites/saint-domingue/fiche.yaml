@@ -1,0 +1,6 @@
+schema_version: 1
+slug: saint-domingue
+nom: Saint-Domingue
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Saint-Domingue_(colonie_française)

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: john-jay
+nom: John Jay
+fictif: false
+qualite: Diplomate américain et négociateur de la paix avec la Grande-Bretagne
+nom_de_tri: Jay, John
+naissance: '1745'
+mort: '1829'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/John_Jay

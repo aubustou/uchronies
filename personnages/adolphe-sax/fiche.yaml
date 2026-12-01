@@ -1,0 +1,12 @@
+schema_version: 1
+slug: adolphe-sax
+nom: Adolphe Sax
+fictif: false
+nom_de_tri: Sax, Adolphe
+qualite: Facteur belge d’instruments à vent, inventeur du saxophone
+alias:
+  - Antoine-Joseph Sax
+naissance: '1814-11-06'
+mort: '1894-02-04'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Adolphe_Sax

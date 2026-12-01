@@ -1,0 +1,5 @@
+schema_version: 1
+slug: nvidia
+nom: "Nvidia"
+type: entreprise
+qualite: "Concepteur américain des accélérateurs H20 et H200"

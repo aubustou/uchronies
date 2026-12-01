@@ -2,7 +2,7 @@ id: evangiles-divergents
 type: miroir
 titre: Les Évangiles divergents
 question: Quelle Église naît lorsque la mémoire de Jésus change avant d’être fixée ?
-resume: Des divergences sur Jésus, ses témoins et la transmission de sa parole ouvrent plusieurs christianismes possibles.
+resume: Quarante-cinq divergences sur Jésus, ses témoins et la transmission de sa parole ouvrent plusieurs christianismes possibles.
 niveau_editorial: atelier
 redirections:
 - evangiles-divergents
@@ -27,3 +27,73 @@ membres:
   role: La mémoire vivante l’emporte sur le texte fixé.
 - scenario: pierre-ne-renie-pas-jesus
   role: La fidélité de Pierre prive Rome de sa succession locale et renforce des conciles dépendants des puissants.
+- scenario: le-disciple-sans-heritage
+  role: L’homme riche accepte de tout vendre et transforme une exhortation individuelle en précédent durable de dépossession.
+- scenario: les-disciples-de-jean-arrivent-ensemble
+  role: Les disciples de Jean rejoignent Jésus en corps constitué et préservent leur baptême comme source d’autorité concurrente.
+- scenario: la-table-de-tyr
+  role: Une table ouverte à Tyr fait de l’accueil commun des Juifs et des païens un foyer de transmission.
+- scenario: lazare-prend-la-route
+  role: Lazare devient le témoin itinérant de sa propre résurrection au cœur du groupe apostolique.
+- scenario: joseph-arrive-apres-le-sabbat
+  role: L’absence de tombe connue oblige les disciples à transmettre la résurrection sans sépulture fondatrice.
+- scenario: jean-laisse-jesus-sur-la-rive
+  role: Le refus définitif de Jean sépare les deux ministères et prive Jésus du baptême qui les reliait.
+- scenario: il-manque-une-piece
+  role: Les trente pièces conservées par Judas divisent la mémoire de sa trahison entre remords et profit.
+- scenario: le-prix-de-la-nuit
+  role: La torture de Judas transforme la trahison volontaire en localisation arrachée sous la contrainte.
+- scenario: le-seul-qui-ait-compris
+  role: Judas devient l’unique dépositaire d’un enseignement secret qui donne à la trahison une fonction salvatrice.
+- scenario: pierre-ne-renie-pas-jesus-devant-les-pretres
+  role: Pierre livre Jésus pour sauver les autres disciples et place une trahison calculée à l’origine de son autorité.
+- scenario: l-autre-fils-de-zebedee
+  role: Jean demeure auprès de Zébédée et devient l’hôte sédentaire d’un mouvement conduit sur les routes par Jacques.
+- scenario: le-treizieme-est-un-enfant
+  role: Un enfant accueilli parmi les Douze inscrit la parole et les questions des plus jeunes dans la transmission.
+- scenario: le-second-fils-de-marie
+  role: La maternité commune de Jésus et Jacques entre explicitement dans la tradition apostolique.
+- scenario: joseph-hacohen
+  role: L’ascendance sacerdotale de Joseph rattache l’enfance de Jésus au Temple autant qu’à la Galilée.
+- scenario: les-rois-mages-reviennent-vers-herode
+  role: Le retour confiant des mages donne à Hérode un accès direct à l’enfant qu’il redoute.
+- scenario: mon-nom-est-legion
+  role: Un auxiliaire gaulois pris pour un possédé transforme une incompréhension linguistique en récit d’exorcisme.
+- scenario: jean-garde-le-conseil-du-prince
+  role: Jean demeure le conseiller libre d’Antipas et inscrit son baptême dans les équilibres de la cour.
+- scenario: le-chien-du-bon-pasteur
+  role: Le chien de Nazareth devient le gardien concret des disciples et nourrit la mémoire du Bon Pasteur.
+- scenario: l-evangile-selon-le-chat
+  role: Un chat familier entre dans la mémoire des gestes quotidiens de Jésus et de l’accueil des malades.
+- scenario: selon-la-perruche
+  role: Une question répétée par la perruche devient un rite de table pour les absents, de la Galilée à la vallée du Rhône.
+- scenario: la-paque-de-l-exile
+  role: L’exil remplace la crucifixion, maintient Jésus en Galilée et oblige ses disciples à répondre pour la première fois en son absence.
+- scenario: la-seconde-nuit
+  role: La survie de Jésus pendant le sabbat transforme l’attente en temps d’action et fait d’un condamné gracié le premier témoin revenu auprès de lui.
+- scenario: les-anges-ne-le-retiennent-pas
+  role: La mort au sommet du Temple transforme le refus de tenter Dieu en réponse fondatrice à l’absence des anges pendant la Passion.
+- scenario: comme-jean
+  role: La décapitation de Jésus fait d’un ancien disciple de Jean le dépositaire du savoir concret nécessaire pour ensevelir un second maître.
+- scenario: chacun-son-tour
+  role: Le port collectif de la croix transforme une aide ambiguë au supplice en coutume où le porteur conserve le droit de demander la relève.
+- scenario: les-douze-du-pays
+  role: Douze voisins païens portent la parole d’un maître juif et doivent ensuite accueillir les Juifs qui rejoignent leur mouvement.
+- scenario: les-douze-du-bout-du-monde
+  role: Douze étrangers repartent vers leurs pays et font de la transmission chrétienne un réseau de lettres, de langues et de retours.
+- scenario: aucun-signe-ne-leur-sera-donne
+  role: L’absence de miracles oblige les témoins à transmettre une parole dont les effets se mesurent aux vies reprises plutôt qu’aux corps guéris.
+- scenario: les-douze-epees
+  role: Douze disciples armés obéissent à l’ordre de déposer leurs épées et doivent décider après Pâques lequel des deux gestes transmettre.
+- scenario: oui-c-est-lui
+  role: Un passant reconnaît innocemment Jésus et laisse aux disciples la mémoire d’une arrestation que personne n’a eu besoin de trahir.
+- scenario: je-suis-la
+  role: Une réponse divine qui n’empêche pas la mort transforme cinq mots entendus au Golgotha en geste de présence auprès des mourants.
+- scenario: le-fils-des-maries-de-cana
+  role: Le fils de Jésus et de Marie de Magdala grandit entre l’attente du retour de son père et l’autorité que les communautés projettent sur lui.
+- scenario: la-reputation-de-marie-de-magdala
+  role: Une homélie distingue Marie de Magdala de la pécheresse de Luc et fait de son soutien matériel le modèle d’une charge paroissiale féminine.
+- scenario: les-maries-de-cana
+  role: Le mariage de Jésus et de Marie de Magdala donne au signe de Cana une mémoire conjugale et à l’annonce pascale la question du retour à la maison.
+- scenario: dis-seulement-une-parole
+  role: Une méthode grecque donne aux paroles de Jésus un pouvoir imparfait sur les convergences et transforme une phrase de la Passion en condamnation indéfinie.

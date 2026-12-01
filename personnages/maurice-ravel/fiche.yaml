@@ -1,0 +1,10 @@
+schema_version: 1
+slug: maurice-ravel
+nom: Maurice Ravel
+fictif: false
+nom_de_tri: Ravel, Maurice
+qualite: Compositeur français, auteur du Boléro
+naissance: '1875-03-07'
+mort: '1937-12-28'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Maurice_Ravel

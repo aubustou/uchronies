@@ -1,0 +1,7 @@
+schema_version: 1
+slug: ukraine
+nom: Ukraine
+type: etat
+qualite: République soviétique devenue indépendante en 1991.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ukraine

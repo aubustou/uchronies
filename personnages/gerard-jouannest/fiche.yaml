@@ -1,0 +1,10 @@
+schema_version: 1
+slug: gerard-jouannest
+nom: Gérard Jouannest
+fictif: false
+nom_de_tri: Jouannest, Gérard
+qualite: Pianiste de scène et compositeur de Jacques Brel
+naissance: '1933-05-02'
+mort: '2018-05-16'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/G%C3%A9rard_Jouannest

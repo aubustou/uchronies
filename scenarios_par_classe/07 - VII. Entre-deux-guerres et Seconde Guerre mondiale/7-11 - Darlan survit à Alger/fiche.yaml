@@ -1,0 +1,51 @@
+schema_version: 2
+numero: "7-11"
+slug: darlan-survit-a-alger
+titre: Darlan survit à Alger
+resume: >-
+  Arrêté puis fusillé à Paris, Fernand Bonnier de La Chapelle ne peut assassiner
+  Darlan. Le Haut-Commissariat d'Alger prolonge alors, dans la France
+  combattante, les hiérarchies et les appareils de Vichy jusqu'à la sortie de
+  guerre.
+date_divergence: '1942-12-12'
+entites:
+  personnages:
+  - francois-darlan
+  - fernand-bonnier-de-la-chapelle
+  - henri-giraud
+  - charles-de-gaulle
+  organisations:
+    - haut-commissariat-de-france-en-afrique
+    - armee-d-afrique
+    - forces-francaises-libres
+    - conseil-national-de-la-resistance
+precision_date: jour
+lieux_divergence:
+- nom: Alger, Algérie
+  latitude: 36.7538
+  longitude: 3.0588
+source_idee:
+  type: inspiration
+  oeuvre: La Bataille de Gaulle
+  support: film
+premisse_complete: >-
+  Arrêté puis fusillé à Paris, Fernand Bonnier de La Chapelle ne peut
+  assassiner Darlan, dont le régime d'Alger prolonge l'héritage de Vichy dans
+  la France combattante.
+notes_conception: >-
+  La branche suit moins une victoire personnelle de Darlan qu'une sortie de
+  guerre sans rupture juridique immédiate avec l'appareil d'Alger : épuration,
+  institutions, droits civiques en Algérie et place de l'Union française en
+  portent le coût durable.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_revision: '2026-09-11'
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []

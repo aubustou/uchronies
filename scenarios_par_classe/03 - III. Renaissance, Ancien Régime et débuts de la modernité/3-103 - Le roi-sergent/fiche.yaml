@@ -1,0 +1,50 @@
+schema_version: 2
+numero: "3-103"
+slug: le-roi-sergent
+titre: Le roi-sergent
+resume: >-
+  L’austérité de Frédéric-Guillaume Ier pousse Louis XVI à réduire le faste de
+  Versailles, surveiller les comptes et discipliner l’armée, au risque de couper
+  les liens qui attachaient la noblesse au trône.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 10 mai 1774, Louis XVI succède à Louis XV avec le tempérament austère,
+  économe, autoritaire et passionné d’organisation militaire de
+  Frédéric-Guillaume Ier de Prusse. Alors que les finances françaises sont
+  fragilisées par les dépenses militaires et le fonctionnement de la cour, il
+  réduit brutalement le faste de Versailles, surveille personnellement les
+  comptes et réorganise l’administration ainsi que l’armée pour obtenir un État
+  capable de fonctionner avec rigueur et économie.
+notes_conception: |-
+  Distinguer ce souverain de son fils Frédéric II : il bâtit d’abord l’appareil
+  discipliné que l’autre emploiera. À Versailles, pensions, charges, cérémonial
+  et dépenses somptuaires deviennent les cibles immédiates.
+
+  L’amélioration des finances a un coût politique. En retirant à la noblesse les
+  avantages et les relations personnelles qui la fixaient à la cour, le roi peut
+  assainir l’État tout en affaiblissant son propre trône.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - economique
+    - militaire
+    - institutionnelle
+    - politique
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

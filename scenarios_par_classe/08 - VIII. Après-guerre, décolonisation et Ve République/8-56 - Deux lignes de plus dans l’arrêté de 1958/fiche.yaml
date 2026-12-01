@@ -1,0 +1,50 @@
+schema_version: 2
+numero: "8-56"
+slug: deux-lignes-de-plus-dans-larrete-de-1958
+titre: Deux lignes de plus dans l’arrêté de 1958
+resume: >-
+  Le 19 juillet 1958, la tutelle de l’industrie lourde fait de FAMAK, à Kluczbork,
+  le pôle pilote polonais des grues portuaires et de la manutention continue ; cette
+  spécialisation donne à la ville les moyens de survivre à 1989, mais la rend durablement
+  dépendante des ports, du charbon et des marchés extérieurs.
+date_divergence: "1958-07-19"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1958, l’arrêté qui place l’usine FAMAK de Kluczbork sous la tutelle de l’industrie
+  lourde en fait également l’établissement pilote polonais pour les grues portuaires et
+  les systèmes de manutention continue. Cette spécialisation industrielle précoce donne
+  à l’usine une compétence exportatrice capable de traverser, au prix de pertes sociales
+  et de nouvelles dépendances, la crise de la Pologne populaire puis la transition de 1989.
+notes_conception: >-
+  Construire autour de FAMAK un grand pôle mécanique exportateur, éventuellement capable
+  de survivre après 1989.
+lieux_divergence:
+  - nom: Varsovie, Pologne
+    latitude: 52.2297
+    longitude: 21.0122
+  - nom: Kluczbork, Pologne
+    latitude: 50.9726
+    longitude: 18.2185
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  date_revision: "2026-09-20"
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - economique
+    - infrastructurelle
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

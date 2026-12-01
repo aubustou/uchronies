@@ -1,0 +1,82 @@
+schema_version: 2
+numero: "7-211"
+slug: le-dernier-reglement-de-comptes
+titre: Le dernier règlement de comptes
+resume: >-
+  Le 5 mai 1945, les renforts américains atteignent trop tard le château d’Itter.
+  Les Waffen-SS exécutent les prisonniers français, dont Daladier, Reynaud,
+  Weygand, Gamelin et Jouhaux, quelques jours avant la capitulation allemande.
+date_divergence: '1945-05-05'
+precision_date: jour
+lieux_divergence:
+  - nom: Château d’Itter, Autriche
+    latitude: 47.4667
+    longitude: 12.1403
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 5 mai 1945, au château d’Itter, dans le Tyrol autrichien, les renforts
+  américains chargés de secourir une petite garnison composée de soldats
+  américains, de militaires allemands opposés aux nazis et de résistants
+  autrichiens arrivent plusieurs heures trop tard.
+
+  Les Waffen-SS qui assiègent le château parviennent à submerger ses défenseurs
+  et exécutent les personnalités françaises détenues sur place, parmi lesquelles
+  les anciens présidents du Conseil Édouard Daladier et Paul Reynaud, les généraux
+  Maxime Weygand et Maurice Gamelin, le syndicaliste Léon Jouhaux, le dirigeant
+  politique François de La Rocque, le champion de tennis Jean Borotra et
+  Marie-Agnès de Gaulle, sœur du général Charles de Gaulle.
+
+  Ces personnalités, dont les parcours résument plusieurs des grandes fractures
+  politiques françaises de l’entre-deux-guerres et de la Seconde Guerre mondiale,
+  périssent quelques jours avant la capitulation allemande, au lieu d’être
+  libérées lors de la bataille historique.
+notes_conception: |-
+  Examiner les circonstances militaires permettant aux Waffen-SS de prendre le
+  château, les motivations de leurs chefs et les possibilités de fuite ou de
+  survie de certains prisonniers. Évaluer le rôle du lieutenant américain John C.
+  Lee, du major allemand Josef Gangl et des résistants autrichiens dans les
+  dernières heures de la défense.
+
+  Explorer les conséquences politiques et mémorielles de la disparition
+  simultanée de plusieurs personnalités françaises aux parcours antagonistes :
+  anciens responsables de la Troisième République, chefs militaires de 1940,
+  personnalités compromises avec Vichy puis opposées à l’occupation allemande,
+  représentants du syndicalisme et membres de la famille de Gaulle.
+
+  Étudier les effets sur l’épuration, les procès de l’après-guerre, les
+  témoignages relatifs à la défaite de 1940 et les carrières politiques qui
+  auraient normalement repris après la Libération. Accorder une place particulière
+  aux trajectoires d’Édouard Daladier, de Paul Reynaud et de Léon Jouhaux, ainsi
+  qu’aux conséquences personnelles et politiques de la mort de Marie-Agnès de
+  Gaulle.
+
+  Ne pas assimiler les prisonniers à un groupe politique homogène. Leur présence
+  commune résulte précisément de parcours très différents. Ne pas présupposer non
+  plus que leur disparition modifie nécessairement l’ensemble des institutions
+  françaises : distinguer les conséquences immédiates, les effets de mémoire et
+  les transformations politiques réellement plausibles.
+
+  Point historique vérifié : le château fut effectivement défendu conjointement
+  par des militaires américains et allemands contre les SS. Les renforts arrivèrent
+  dans l’après-midi du 5 mai, permettant la libération des prisonniers.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - militaire
+    - sociale
+    - culturelle
+  tonalites:
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

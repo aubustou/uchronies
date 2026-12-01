@@ -1,0 +1,59 @@
+schema_version: 2
+numero: "15-66"
+slug: les-trainees-de-la-mort
+titre: Les traînées de la mort
+resume: >-
+  À la fin des années 1990, certaines traînées d’avion révèlent de véritables épandages clandestins. Une partie du trafic civil et militaire sert depuis cette décennie un programme mondial de modification environnementale, distinct des condensations ordinaires.
+date_divergence: '1999'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    Les épandages de cette branche commencent dans les années 1990 ; la diffusion des accusations est documentée en 1999, sans dater le premier vol clandestin.
+source_idee:
+  type: inspiration
+  auteur: Auteurs des théories sur les chemtrails
+  oeuvre: Récits d’épandages clandestins diffusés à la fin des années 1990
+  element: >-
+    Rendre matériellement exactes, dans un univers alternatif, les affirmations précisées par la prémisse.
+premisse_complete: >-
+  À la fin des années 1990, aux États-Unis, plusieurs auteurs et observateurs développent une théorie selon laquelle certaines traînées persistantes laissées par les avions de ligne ne sont pas de simples phénomènes de condensation atmosphérique, mais résultent d’épandages clandestins de substances chimiques ou biologiques destinées à modifier le climat, l’environnement ou le comportement des populations. Dans cette histoire alternative, ces accusations sont exactes : un programme aérien secret disperse effectivement, à partir des années 1990, des composés artificiels dans la haute atmosphère en utilisant une partie du trafic aérien civil et militaire. Les traînées visibles dans le ciel constituent les manifestations occasionnelles d’une opération mondiale de modification environnementale dont les objectifs et les conséquences réels sont dissimulés aux populations.
+notes_conception: >-
+  - Déterminer la composition des substances dispersées et leurs véritables propriétés.
+
+  - Reconstituer les infrastructures industrielles, logistiques et aéronautiques nécessaires au programme.
+
+  - Explorer les conséquences sur les précipitations, les températures, les écosystèmes et la santé publique.
+
+  - Examiner les responsabilités des compagnies aériennes, des constructeurs, des États et des organisations clandestines.
+
+  - Étudier les anomalies scientifiques et météorologiques que les chercheurs commencent à observer.
+
+  - Distinguer les traînées de condensation ordinaires des épandages réels dans cet univers.
+
+  - Ne pas intégrer automatiquement HAARP au dispositif ; les deux scénarios sont indépendants.
+
+
+  Cette branche est indépendante des autres scénarios du parcours. Seules les affirmations retenues dans sa prémisse deviennent matériellement exactes ; leur auteur ne devient ni omniscient ni automatiquement légitime. Toute extension documentaire doit être vérifiée avant de modifier la réalité alternative. Les notes développent les conséquences sans fournir de condition indispensable à la compréhension de la prémisse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - politique
+  - infrastructurelle
+  tonalites:
+  - tragique
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment distinguer un phénomène atmosphérique ordinaire des traces d’un programme clandestin qui en imite l’apparence ?
+relations:
+  variantes: []
+  scenarios_apparentes: []

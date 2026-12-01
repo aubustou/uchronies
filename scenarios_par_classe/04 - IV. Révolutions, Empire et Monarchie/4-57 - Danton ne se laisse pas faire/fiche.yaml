@@ -1,0 +1,150 @@
+schema_version: 2
+numero: "4-57"
+slug: danton-ne-se-laisse-pas-faire
+titre: Danton ne se laisse pas faire
+resume: >-
+  Le 30 mars 1794, aux Tuileries, Danton fait circuler une motion avant son
+  arrestation. L’audience publique lui sauve la vie et donne aux députés une
+  garantie durable contre l’exécutif, tandis que les détentions administratives
+  perdurent.
+date_divergence: "1794-03-30"
+precision_date: jour
+lieux_divergence:
+  - nom: Palais des Tuileries, Paris, France
+    latitude: 48.8622
+    longitude: 2.3311
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Prévenu aux Tuileries le 30 mars 1794, Danton dicte à Louis Legendre une
+  motion demandant que la Convention entende publiquement les députés visés et
+  examine les pièces de l’affaire des Indes avant leur renvoi au Tribunal
+  révolutionnaire. Les arrestations ont lieu, mais Legendre présente le texte
+  signé dès le lendemain. La Convention refuse l’accusation commune et libère
+  Danton, Camille Desmoulins et Pierre Philippeaux. Fabre d’Églantine est
+  condamné dans une procédure séparée.
+
+  Le projet du 22 prairial est enterré et Robespierre perd son siège au Comité
+  de salut public tout en restant député. La Constitution de l’an III inscrit
+  l’audience publique des élus mis en cause. Cette garantie aide les conseils
+  à résister aux pressions du Directoire puis de l’armée de Bonaparte, mais
+  sert aussi à ajourner des affaires embarrassantes. À la fin de 1800, les
+  conseils délibèrent encore et le Directoire subsiste. Jeanne et Étienne Pichon
+  et le commis Pierre Gervais suivent, depuis le marché, l’imprimerie et les
+  bureaux, le sort des détenus qui attendent toujours de connaître les motifs
+  de leur arrestation.
+notes_conception: |-
+  Danton s’est défendu avec vigueur à son procès ; la divergence porte sur son
+  initiative avant l’arrestation. Étudier sa capacité à exploiter les divisions
+  de la Montagne, le choix de Robespierre entre affrontement et négociation, et
+  le retour éventuel de Camille Desmoulins au premier plan.
+
+  Ne pas transformer Danton en champion naturel d’une démocratie libérale : son
+  passé, ses compromis et les accusations de corruption subsistent. Une victoire
+  des Indulgents peut accélérer la sortie de la Terreur, mais aussi conduire
+  Danton à employer à son tour les mécanismes d’élimination politique dont il
+  cherche à se protéger.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - sociale
+    - economique
+  tonalites:
+    - ambigue
+    - tragique
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - la-republique-de-la-raison
+editorial:
+  question_centrale: >-
+    Qui peut obliger la République à rendre publiques les preuves d’une accusation ?
+  singularite: >-
+    Une motion signée avant l’arrestation de Danton devient une garantie
+    constitutionnelle pour les élus. Une lingère, un compositeur d’imprimerie
+    et un commis en mesurent la portée à partir des mandats et des registres.
+  conflit_structurant: >-
+    Les députés défendent leur droit d’être entendus en public alors que la
+    police conserve la détention administrative et que la guerre les rend
+    dépendants des moyens de l’exécutif.
+  motifs:
+    - ordre-et-liberte-liberte-et-ordre
+    - idee-devenue-institution
+entites:
+  personnages:
+    - georges-jacques-danton
+    - louis-legendre
+    - camille-desmoulins
+    - maximilien-robespierre
+    - louis-antoine-de-saint-just
+    - pierre-philippeaux
+    - jacques-alexis-thuriot
+    - fabre-d-eglantine
+    - bertrand-barere
+    - jean-marie-collot-d-herbois
+    - lazare-carnot
+    - georges-couthon
+    - jacques-nicolas-billaud-varenne
+    - paul-barras
+    - napoleon-bonaparte
+    - jean-francois-delacroix
+    - francois-chabot
+    - marie-jean-herault-de-sechelles
+    - lucile-desmoulins
+    - antoine-quentin-fouquier-tinville
+    - jean-baptiste-carrier
+    - jean-baptiste-jourdan
+    - francois-athanase-charette
+    - pierre-daunou
+    - francois-antoine-de-boissy-d-anglas
+    - toussaint-louverture
+    - jeanne-pichon
+    - etienne-pichon
+    - pierre-gervais
+  organisations:
+    - convention-nationale
+    - comite-de-salut-public
+    - comite-de-surete-generale
+    - tribunal-revolutionnaire
+    - compagnie-des-indes
+    - indulgents
+    - hebertistes
+    - montagne-convention
+    - plaine-convention
+    - le-vieux-cordelier
+    - club-des-jacobins
+    - club-des-cordeliers
+    - commune-de-paris
+    - garde-nationale
+    - armee-de-sambre-et-meuse
+    - conseil-des-cinq-cents
+    - conseil-des-anciens
+    - directoire
+    - france
+    - royaume-de-prusse
+    - autriche
+    - royaume-de-grande-bretagne
+  lieux:
+    - paris
+    - palais-des-tuileries
+    - lyon
+    - nantes
+    - sambre
+    - pays-bas-autrichiens
+    - bale
+    - toulon
+    - peninsule-italienne
+    - saint-domingue
+    - egypte-ottomane
+    - vienne

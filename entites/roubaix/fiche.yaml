@@ -1,0 +1,6 @@
+schema_version: 1
+slug: roubaix
+nom: Roubaix
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Roubaix

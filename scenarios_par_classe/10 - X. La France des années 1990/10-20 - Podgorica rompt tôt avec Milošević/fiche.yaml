@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "10-20"
+slug: podgorica-rompt-tot-avec-milosevic
+titre: Podgorica rompt tôt avec Milošević
+resume: Le Monténégro accepte le plan européen en 1991.
+date_divergence: '1991'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1991, le gouvernement monténégrin refuse de suivre Slobodan Milošević dans la guerre contre la Croatie et accepte les propositions européennes prévoyant une confédération yougoslave lâche.
+notes_conception: Faire sortir le Monténégro de l’orbite de Belgrade quinze ans plus tôt.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: X
+  periode: La France des années 1990
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

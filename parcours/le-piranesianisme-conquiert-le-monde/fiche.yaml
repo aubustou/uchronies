@@ -1,0 +1,22 @@
+id: le-piranesianisme-conquiert-le-monde
+type: cycle
+titre: Le piranésianisme conquiert le monde
+question: Comment une école née pour reconstruire Lisbonne devient-elle un langage urbain mondial sans perdre sa complexité ni échapper à ses propres contradictions ?
+resume: >-
+  De Lisbonne en 1756 au Weissenhof de 1927, le piranésianisme passe de la
+  reconstruction antisismique à la transformation de Paris, puis affronte le
+  Bauhaus avant de féconder les mégastructures du XXe siècle.
+niveau_editorial: atelier
+membres:
+  - scenario: la-ville-qui-devait-survivre
+    numero: "1"
+    relation: principal
+    role: La reconstruction de Lisbonne fait naître une école qui unit monumentalité piranésienne, rationalité constructive et résistance aux séismes.
+  - scenario: le-paris-de-piranese
+    numero: "2"
+    relation: principal
+    role: Haussmann transforme l’héritage portugais en système urbain et donne à Paris la profondeur d’une ville tridimensionnelle.
+  - scenario: la-guerre-des-formes
+    numero: "3"
+    relation: principal
+    role: Le Weissenhof oppose le piranésianisme au Bauhaus, puis leur synthèse diffuse les mégastructures à l’échelle mondiale.

@@ -1,0 +1,31 @@
+schema_version: 2
+numero: "7-108"
+slug: les-cent-mille
+titre: Les cent mille
+resume: L’accueil massif des réfugiés de 1944 devient une institution internationale.
+date_divergence: '1944'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1944, l’accueil par Saint-Marin de dizaines de milliers de réfugiés est organisé avec le Comité international de la Croix-Rouge et devient après guerre la base d’une institution permanente consacrée aux populations déplacées.
+notes_conception: >-
+  Donner au micro-État une spécialité internationale comparable à celles de Genève ou La Haye.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

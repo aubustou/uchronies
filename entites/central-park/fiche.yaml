@@ -1,0 +1,6 @@
+schema_version: 1
+slug: central-park
+nom: Central Park
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Central_Park

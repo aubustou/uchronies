@@ -1,0 +1,68 @@
+schema_version: 2
+numero: "7-77"
+slug: lhomme-du-caire
+titre: L’Homme du Caire
+resume: >-
+  En avril 1941, de Gaulle choisit Le Caire pour siège politique de la France
+  libre. Bir Hakeim devient le baptême national d’une France reconstruite par la
+  guerre méditerranéenne, de l’Égypte à l’Italie puis à la métropole.
+date_divergence: '1941-04-01'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Au printemps 1941, après plusieurs mois passés entre Londres et l’Afrique française libre, de Gaulle arrive au Caire pour coordonner l’action française au Moyen-Orient. Historiquement, il repart. Ici, il décide que Londres a cessé d’être le meilleur endroit pour conduire la guerre française.
+
+  Le siège politique de la France libre est transféré en Égypte.
+
+  Le Caire offre ce que Londres ne peut fournir : un grand théâtre terrestre où des soldats français peuvent combattre sous leur drapeau, une proximité immédiate avec l’Afrique française libre, le Levant, la Méditerranée et les routes de l’Empire.
+
+  La mythologie gaulliste change presque immédiatement. L’appel du 18 Juin reste l’acte fondateur, mais Bir Hakeim devient le véritable baptême national. La France libre n’est plus d’abord une voix sur les ondes : elle est une petite armée française qui se bat dans le désert pour regagner progressivement la Méditerranée.
+
+  Lorsque l’Axe est rejeté d’Afrique, de Gaulle remonte vers Tunis, puis l’Italie et enfin la France.
+
+  La reconquête française suit ainsi la géographie d’Hannibal à l’envers.
+notes_conception: |-
+  ### Principe
+
+  C’est l’une des variantes les plus plausibles : de Gaulle séjourne réellement au Caire à partir du 1er avril 1941, rencontre Wavell, et la France libre possède déjà un commandement important en Égypte. La divergence est donc son choix de ne plus faire de Londres son siège permanent.
+
+  À la différence de Jérusalem, Le Caire est le scénario de la guerre méditerranéenne et de la puissance militaire. Bir Hakeim, El-Alamein, la Syrie, le Fezzan et la Tunisie deviennent le récit de la renaissance française ; la 2e DB peut naître d’une armée structurée autour du désert.
+
+  Après-guerre, la France pense plus tôt une continuité stratégique Marseille-Alger-Tunis-Le Caire-Levant. Le prix est une dépendance accrue au commandement britannique sur le terrain, qui nourrit chez de Gaulle une méfiance particulièrement forte envers toute intégration militaire supranationale.
+entites:
+  personnages:
+    - archibald-wavell
+    - charles-de-gaulle
+  personnages_libres: []
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - militaire
+    - politique
+    - institutionnelle
+  tonalites:
+    - epique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Une nation vaincue peut-elle reconstruire sa légitimité par une guerre
+    méditerranéenne conduite sous la tutelle tactique de son allié britannique ?
+  singularite: >-
+    Le Caire substitue à la voix de Londres le récit militaire de Bir Hakeim et
+    d’une reconquête qui remonte du désert vers la France.
+  conflit_structurant: >-
+    Plus les armées britanniques rendent la résurrection française possible,
+    plus de Gaulle refuse qu’elles fixent durablement son cadre stratégique.
+  motifs: []

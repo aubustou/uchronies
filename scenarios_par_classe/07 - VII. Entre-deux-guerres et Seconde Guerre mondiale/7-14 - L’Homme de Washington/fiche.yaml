@@ -1,0 +1,35 @@
+schema_version: 2
+numero: "7-14"
+slug: lhomme-de-washington
+titre: L’Homme de Washington
+resume: Dès juillet 1940, Roosevelt reconnaît De Gaulle comme le représentant de la France combattante, malgré les objections de Jean Monnet. La France libre gagne une légitimité précoce qui transforme la guerre, la Libération et l’Europe d’après-guerre.
+date_divergence: 1940-06
+entites:
+  personnages:
+  - franklin-d-roosevelt
+  - charles-de-gaulle
+  - jean-monnet
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - lhomme-de-moscou
+editorial:
+  question_centrale: Une reconnaissance étrangère précoce renforce-t-elle une souveraineté combattante, ou la rend-elle dépendante de son premier protecteur ?
+  singularite: Roosevelt reconnaît de Gaulle avant que la France libre ne soit devenue une évidence militaire, faisant de la légitimité diplomatique un moteur de guerre.
+  conflit_structurant: La France gagne des moyens d’action et une voix alliée, mais doit ensuite empêcher Washington de définir seul le prix politique de cette aide.
+  motifs:
+    - centre-contre-peripherie
+    - homme-providentiel
+    - victoire-empoisonnee

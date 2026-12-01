@@ -1,0 +1,11 @@
+schema_version: 1
+slug: rabbi-akiva
+nom: Rabbi Akiva
+fictif: false
+qualite: Maître de la Loi de la génération de la révolte de Bar Kokhba
+alias:
+- Akiva
+- Akiva ben Yosseph
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Rabbi_Akiva
+nom_de_tri: Akiva

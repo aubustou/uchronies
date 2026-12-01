@@ -1,0 +1,6 @@
+schema_version: 1
+slug: instagram
+nom: Instagram
+type: organisation
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Instagram
