@@ -1,0 +1,11 @@
+schema_version: 1
+slug: philippe-auguste
+nom: Philippe Auguste
+fictif: false
+qualite: Roi de France qui place les paroisses sous sa sauvegarde dans le récit
+naissance: '1165'
+mort: '1223-07-14'
+alias:
+- Philippe II
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Philippe_II_Auguste

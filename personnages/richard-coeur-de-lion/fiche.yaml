@@ -1,0 +1,11 @@
+schema_version: 1
+slug: richard-coeur-de-lion
+nom: Richard Cœur de Lion
+fictif: false
+qualite: Duc d’Aquitaine puis roi d’Angleterre
+naissance: '1157-09-08'
+mort: '1199-04-06'
+alias:
+- Richard Ier
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Richard_C%C5%93ur_de_Lion

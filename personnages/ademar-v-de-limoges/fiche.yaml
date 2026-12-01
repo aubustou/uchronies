@@ -1,0 +1,11 @@
+schema_version: 1
+slug: ademar-v-de-limoges
+nom: Adémar V de Limoges
+fictif: false
+qualite: Vicomte qui accorde sa sauvegarde aux premières paroisses dans le récit
+mort: '1199'
+alias:
+- Adémar de Limoges
+- Adémar Boson
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ad%C3%A9mar_V_de_Limoges
