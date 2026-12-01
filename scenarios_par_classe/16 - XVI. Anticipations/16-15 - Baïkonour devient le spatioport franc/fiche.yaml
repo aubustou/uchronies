@@ -14,10 +14,22 @@ premisse_complete: >-
   cosmodrome, sa ville et ses lancements. Baïkonour devient un Tanger, un Shanghai ou un Dantzig de l’ère spatiale, mais non un
   port franc : un spatioport franc. Chaque lancement engage alors un équilibre instable entre souveraineté terrestre, accès
   orbital, concurrence technologique et coexistence quotidienne de puissances qui ne veulent pas se céder le sol.
+lieux_divergence:
+- nom: Astana, Kazakhstan
+  commune: Astana
+  pays: Kazakhstan
+  latitude: 51.17
+  longitude: 71.45
+- nom: Baïkonour, Kazakhstan
+  commune: Baïkonour
+  pays: Kazakhstan
+  latitude: 45.62
+  longitude: 63.32
 publication:
   format: scenario
   statut: publie
   niveau_editorial: atelier
+  date_revision: '2026-12-01'
 classement:
   classe: XVI
   periode: Anticipations
@@ -26,15 +38,39 @@ classement:
   dominantes:
   - politique
   - infrastructurelle
+  - institutionnelle
   - scientifique
   tonalites:
   - ambigue
-  - epique
+editorial:
+  question_centrale: >-
+    Comment partager l’accès à l’orbite sans partager la souveraineté sur le sol qui rend cet accès possible ?
+  singularite: >-
+    La ville, le cosmodrome et chaque lancement relèvent de droits distincts dont la coexistence se négocie facture après facture.
+  conflit_structurant: >-
+    Le Kazakhstan veut convertir une dépendance héritée en autorité réelle, tandis que chaque partenaire réclame une garantie
+    d’accès sans accepter le contrôle territorial de ses rivaux.
+  motifs:
+  - empire-des-flux
+  - confederation-instable
 relations:
   variantes: []
   scenarios_apparentes: []
 apport_original: Déplacer l’anomalie territoriale actuelle de Baïkonour vers une internationalisation concrète de l’accès à l’espace.
 entites:
+  personnages:
+  - aigoul-saparova
+  - dana-orazbayeva
+  - pavel-tchernov
+  - mael-vignal
+  - madina-bektassova
+  - leila-abdrakhmanova
+  personnages_libres:
+  - Elena Sokolova
+  - Gulmira Nurgaliyeva
+  - Raghav Kulkarni
+  - Anagha Rao
+  - Marat Seïtov
   organisations:
   - agence-spatiale-europeenne
   - kazakhstan
@@ -45,10 +81,9 @@ entites:
   - union-sovietique
   - cnes
   - ministere-des-armees
-  organisations_libres:
-  - Autorité commune du spatioport
-  - Municipalité de Baïkonour
-  - Orbe Passage
+  - autorite-commune-du-spatioport
+  - municipalite-de-baikonour
+  - orbe-passage
   lieux:
   - baikonour
   - cosmodrome-de-baikonour
