@@ -5,9 +5,10 @@
 À Baïkonour, Aïgoul Saparova reçoit deux demandes le dernier matin
 ouvré du bail russe. Le directeur du pas de tir veut savoir si ses
 équipes pourront rentrer en ville avec les anciens laissez-passer.
-Une directrice d’école demande qui paiera le fioul de sa chaudière
-après minuit. L’un a mis en copie trois ministères. L’autre a joint
-une facture dont le délai expire le lundi suivant.
+Elena Sokolova, directrice d’une école de quartier, demande qui paiera
+le fioul de sa chaudière après minuit. L’un a mis en copie trois
+ministères. L’autre a joint une facture dont le délai expire le lundi
+suivant.
 
 Saparova est comptable des réseaux municipaux. Elle est née en 2012
 à Törétam, de l’autre côté de la clôture, et a fait ses études à
@@ -35,25 +36,48 @@ vallée du Syr-Daria. Lors de la dissolution de l’Union soviétique,
 le Kazakhstan devient souverain sur un ensemble dont l’exploitation
 dépend largement de personnels, de commandes et de matériels russes.
 
-Le contrat de location de décembre 1994 porte sur la ville et le
-cosmodrome. L’accord russo-kazakh de janvier 2004 prolonge le bail
-jusqu’en 2050. Une coopération sur certaines installations existe
-déjà, notamment avec le projet Baïterek. Du côté européen,
-l’exploitation de Soyouz à Kourou offre un précédent de coopération
-sur un même site. Le dernier vol de Soyouz depuis la Guyane a lieu
-en février 2022. Ces expériences montrent que l’on peut partager des
-services au sol et conserver des chaînes de décision distinctes.
+Le contrat de location du 10 décembre 1994 porte sur un complexe qui
+comprend la ville et le cosmodrome. Un accord de 1995 maintient
+Baïkonour comme unité administrative du Kazakhstan tout en organisant
+son fonctionnement sous bail et l’exercice de compétences russes. Le
+montage ne transforme donc pas la ville en territoire russe : il
+superpose propriété kazakhe, gestion locative, organes municipaux et
+règles de compétence. L’accord russo-kazakh du 9 janvier 2004 prolonge
+le bail jusqu’en 2050.
 
-Le droit spatial fournit aussi une limite au futur arrangement. Le
-territoire depuis lequel part un objet compte pour la responsabilité
-internationale. Quand plusieurs États de lancement sont concernés,
-ils déterminent lequel immatricule l’objet suivant les règles
-applicables. Un accord entre eux peut répartir les charges, sans
-retirer leurs droits aux tiers. Ces règles précèdent la divergence.
+Une coopération sur certaines installations existe déjà avant la
+divergence. Le projet Baïterek répartit entre les deux pays la
+modernisation du sol et le développement du lanceur. En avril 2026,
+un premier tir d’essai de Soyouz-5/Sunkar depuis le complexe rénové
+confirme que le Kazakhstan peut exploiter une infrastructure commune
+sans disposer seul de toute la chaîne industrielle. Du côté européen,
+l’exploitation de Soyouz à Kourou fournit un autre précédent. Le
+dernier vol de ce lanceur depuis la Guyane a lieu en février 2022.
+Ces expériences ne prouvent pas qu’un site multilatéral fonctionnera ;
+elles montrent quelles opérations peuvent être séparées et où les
+dépendances demeurent.
+
+Le Kazakhstan conserve aussi, avant 2050, des organismes chargés de
+l’inventaire des biens loués, de la préservation des installations
+restituées et de l’évaluation des effets environnementaux et sanitaires
+des activités spatiales. La branche alternative ne part donc pas d’un
+terrain sans administration. Elle part d’un empilement de registres,
+de compétences et de passifs que la fin du bail rend soudain exigibles.
+
+Le droit spatial fournit aussi une limite au futur arrangement. Un
+État qui lance, fait lancer ou accueille le départ sur son territoire
+peut être un État de lancement. Quand plusieurs États le sont, ils
+déterminent lequel immatricule l’objet ; cette immatriculation ne fait
+pas disparaître les responsabilités des autres. Pour un dommage causé
+au sol, la convention de 1972 prévoit une responsabilité absolue de
+l’État de lancement et, lors d’un lancement conjoint, une responsabilité
+solidaire envers la victime. Les partenaires peuvent répartir entre eux
+la charge financière, sans opposer ce partage aux États tiers. Ces
+règles précèdent la divergence.
 [Accord de 2004 présenté par les autorités
 kazakhes](https://www.gov.kz/org/kazcosmos/press/news/details/3211?lang=ru)
 · [Historique de Soyouz par
-l’ESA](https://www.esa.int/About_Us/50_years_of_ESA/Soyuz) ·
+l’ESA](https://www.esa.int/fr/articles/about-us/directorates/space-transportation/soyuz) ·
 [Convention sur
 l’immatriculation](https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/registration-convention.html)
 
@@ -65,9 +89,9 @@ de reprendre seul l’exploitation et de mettre le complexe en
 fermeture. Il remet à la délégation russe un protocole de continuité
 de dix-huit mois et invite l’Agence spatiale européenne, l’Inde et
 la Chine à négocier des droits d’usage. Le registre de la commission
-porte la mention « fin de bail » au 31 décembre à minuit. Ce
-calendrier de restitution et les décisions qui suivent appartiennent
-à la branche alternative.
+porte la mention « fin de bail » au 31 décembre à minuit. La date
+exacte de cette restitution, le refus kazakh et toutes les décisions
+qui suivent appartiennent à la branche alternative.
 
 La vice-ministre Dana Orazbayeva, juriste passée par le contentieux
 des concessions ferroviaires, présente deux colonnes de chiffres.
@@ -87,6 +111,15 @@ de transport sont garantis douze semaines par les deux
 gouvernements. L’école reçoit son virement lundi. Pour les
 laissez-passer, la réponse tient sur un feuillet provisoire tamponné
 par la police kazakhe. Il est valable trente jours.
+
+Moscou n’accepte pas par conversion au multilatéralisme. Ses sites
+nationaux absorbent les programmes militaires et les missions dont
+elle veut garder seule la chaîne de commandement, mais ils ne peuvent
+reprendre en quelques mois les équipes, les stocks et les commandes
+encore liés à Baïkonour. Refuser le protocole lui ferait perdre des
+équipements immobilisés et l’accès aux archives techniques au moment
+même où leur propriété doit être établie. La continuité lui coûte une
+présence réduite ; une rupture immédiate lui coûterait le calendrier.
 
 # II. 2051–2052 — L’inventaire avant le traité
 
@@ -147,6 +180,33 @@ gouvernements prolongent le protocole de continuité par tranches de
 six mois, avec une avance séparée pour la ville. À chaque
 prorogation, il faut refaire voter les crédits à Astana.
 
+## La condition de Kourou
+
+La France soutient la négociation européenne sans vouloir faire de
+Baïkonour le remplaçant de la Guyane. Le Centre national d’études
+spatiales reçoit mandat d’examiner les procédures de sauvegarde et la
+qualification des charges, non de garantir les tirs. Le ministère des
+Armées exclut ses missions souveraines du futur dispositif. Le
+ministère chargé de la recherche propose en revanche de réserver des
+services pour les missions scientifiques communes.
+
+À Paris, les industriels demandent que l’argent versé au Kazakhstan
+ouvre un droit de priorité. Les élus guyanais répondent qu’une priorité
+achetée en Asie centrale ne doit pas servir à réduire l’entretien de
+Kourou. Le compromis français sépare dès 2052 deux lignes : une
+contribution aux réservations de l’ESA à Baïkonour et une capacité
+minimale entretenue au Centre spatial guyanais. Aucun prix bas obtenu
+sur le premier site ne peut annuler automatiquement le crédit du
+second.
+
+Cette double dépense rend l’offre française moins généreuse que ne
+l’espérait l’autorité provisoire. Elle lui apporte cependant quelque
+chose que les avances ponctuelles ne donnent pas : une réservation
+pluriannuelle, un protocole de contrôle des charges et un client qui
+assume publiquement de ne pas confondre accès partagé et autonomie
+stratégique. L’Inde reprend dans sa propre lettre la séparation entre
+créneaux garantis et missions déplacées sur un site national.
+
 # III. 2053–2055 — Le statut du spatioport
 
 ## Les droits d’usage
@@ -172,6 +232,14 @@ l’usage de salles de préparation et réserve des services sur des
 aires dont l’exploitation revient aux opérateurs agréés. Elle
 finance ses propres installations et des postes de qualification
 ouverts aux résidents.
+
+Ces droits ne font de personne le propriétaire d’un morceau de
+Kazakhstan. Ils portent sur des emprises, des services et des durées.
+Pour chaque vol, le dossier nomme les États qui font lancer l’objet,
+l’État choisi pour l’immatriculer, l’opérateur responsable du tir et
+l’assureur qui couvrira leurs recours internes. Le Kazakhstan demeure
+État de lancement du fait de son territoire, même lorsqu’un partenaire
+paie la fusée et inscrit le satellite sur son registre.
 
 L’entreprise privée Orbe Passage obtient une licence de courtage de
 cinq ans. Elle loue de la place sur des vols et revend des services
@@ -300,6 +368,14 @@ investissements qu’elle a consentis soient pris en compte lors du
 renouvellement de ses droits. Elle obtient une durée ferme pour le
 calcul du tarif et paie sa cotisation.
 
+Le paiement local ne solde pas le droit international. La convention
+de site oblige l’opérateur et son assureur à indemniser rapidement les
+dommages vérifiés ; le Kazakhstan et les autres États de lancement
+conservent leurs obligations envers un État tiers et leurs recours
+entre eux. Seïtov n’a pas à attendre une note diplomatique pour
+remplacer sa citerne. En échange, il signe un reçu qui distingue
+l’avance d’urgence du règlement de la bergerie et des pertes de lait.
+
 ## L’enquête et les dépôts anciens
 
 Quand les enquêteurs examinent les sols à proximité du sinistre,
@@ -325,23 +401,26 @@ vote intervient dans onze mois, au terme de l’exercice comptable.
 ## La nationalité du satellite
 
 Un satellite de cartographie payé par un client kazakh, assemblé
-sous contrat européen et porté par un opérateur indien ouvre le
+sous contrat européen et lancé par un opérateur indien ouvre le
 premier gros contentieux sur l’immatriculation. Le client croit
 qu’il pourra choisir le registre comme il choisit son assureur. En
-prenant livraison, il découvre que les gouvernements concernés
-doivent s’accorder avant le vol sur l’État qui immatriculera
-l’objet. Le constructeur français avait déjà préparé une notice avec
-un autre pays dans l’en-tête.
+prenant livraison, il découvre que le Kazakhstan, depuis le territoire
+duquel l’objet doit partir, et l’Inde, dont un organisme procure le
+lancement, doivent déterminer avant le vol lequel l’immatriculera.
+Le constructeur français n’est pas devenu un État de lancement par le
+seul assemblage ; il avait pourtant préparé une notice avec la France
+dans l’en-tête, selon le modèle d’un autre contrat.
 
 Orazbayeva, revenue comme conseillère du conseil après avoir quitté
 le ministère, fait partir les courriers diplomatiques avant la
 convocation des commerciaux. Le Kazakhstan immatriculera cet objet.
 Les engagements entre les parties attribuent aussi l’exploitation en
-orbite et les frais d’un éventuel recours. La clause préserve les
-obligations internationales. Le vol part avec six semaines de retard
-et un client qui a perdu son premier contrat d’images. L’autorité
-met ensuite la preuve d’accord sur le registre parmi les pièces du
-dossier à déposer avant l’achat ferme du créneau.
+orbite et les frais d’un éventuel recours. La clause répartit les
+charges internes sans effacer les obligations internationales. Le vol
+part avec six semaines de retard et un client qui a perdu son premier
+contrat d’images. L’autorité met ensuite la preuve d’accord sur le
+registre parmi les pièces du dossier à déposer avant l’achat ferme du
+créneau.
 
 ## Le jugement que personne ne peut abriter derrière une grille
 
