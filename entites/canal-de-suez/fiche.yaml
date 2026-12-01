@@ -1,0 +1,6 @@
+schema_version: 1
+slug: canal-de-suez
+nom: Canal de Suez
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Canal_de_Suez

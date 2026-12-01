@@ -1,0 +1,8 @@
+schema_version: 1
+slug: golan
+nom: Golan
+type: lieu
+alias:
+- Plateau du Golan
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Plateau_du_Golan

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: parti-baas
+nom: Parti Baas
+type: mouvement
+alias:
+- Baas
+qualite: Parti panarabe implanté notamment en Syrie et en Irak
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Parti_Baas

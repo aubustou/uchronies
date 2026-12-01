@@ -1,0 +1,9 @@
+schema_version: 1
+slug: force-durgence-des-nations-unies
+nom: Force d’urgence des Nations unies
+type: organisation
+alias:
+- FUNU
+qualite: Force de maintien de la paix mise en place après la crise de Suez
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Force_d'urgence_des_Nations_unies
