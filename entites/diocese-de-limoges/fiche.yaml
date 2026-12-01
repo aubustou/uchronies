@@ -1,0 +1,9 @@
+schema_version: 1
+slug: diocese-de-limoges
+nom: Diocèse de Limoges
+type: institution
+alias:
+  - Évêché de Limoges
+qualite: Siège épiscopal dont relèvent les paroisses du Vendonnais
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Diocèse_de_Limoges

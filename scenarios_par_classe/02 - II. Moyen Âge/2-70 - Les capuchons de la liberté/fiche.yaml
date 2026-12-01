@@ -40,8 +40,8 @@ notes_conception: |-
   organisation locale suffisamment durable pour transformer une révolte contre le
   brigandage en expérience politique.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: II
@@ -57,3 +57,32 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - capuchonnes
+    - vicomte-de-limoges
+    - duche-daquitaine
+    - couronne-dangleterre
+    - couronne-de-france
+    - abbaye-saint-martial-de-limoges
+    - diocese-de-limoges
+    - eglise-catholique
+    - abbaye-saint-pierre-duzerche
+  organisations_libres:
+    - Association des paroisses du Vendonnais
+  lieux:
+    - saint-julien-le-vendomois
+    - limousin
+    - lubersac
+    - segur-le-chateau
+    - le-puy-en-velay
+    - limoges
+    - martel
+    - normandie
+    - uzerche
+    - vezere
+  lieux_libres:
+    - Vendonnais
+    - Velay
+    - La Roche-aux-Moines
+    - Bouvines
