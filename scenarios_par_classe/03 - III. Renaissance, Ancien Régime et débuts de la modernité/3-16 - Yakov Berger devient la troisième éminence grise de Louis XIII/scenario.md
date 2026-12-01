@@ -3,9 +3,10 @@
 ## Prologue — La seconde lentille
 
 Le roi tient une petite lunette dont le marchand assure qu'elle permet de
-reconnaître un pavillon à deux lieues. Il la braque sur une girouette, voit
-deux girouettes et la rend. Le marchand incrimine le jour. Yakov Berger
-tourne le tube d'un quart de tour : les deux girouettes tournent ensemble. Il
+reconnaître un pavillon à deux lieues. Il la braque sur une girouette.
+L'image est nette d'un côté et s'étale de l'autre. Le marchand incrimine
+le jour. Yakov Berger tourne le tube d'un quart de tour : le défaut tourne
+avec le verre. Il
 demande le prix des verres seuls, le nom de celui qui les a polis et le
 nombre de pièces que cet homme jette avant d'en livrer une. Le marchand
 répond seulement à la première question.
@@ -34,7 +35,7 @@ son avenir. Une union riche peut donner au prince une maison plus forte. Une
 rupture avec le roi peut donner à ses familiers un rôle qu'ils n'auront
 jamais sous un frère obéissant.
 
-En juillet 1626, la cour est à Nantes et le comte de Chalais est arrêté. Le 11, Gaston s'explique devant le roi en présence de Marie de Médicis, de Richelieu et de plusieurs conseillers. Ses déclarations portent entre autres sur les places où il aurait pu se retirer. Cet interrogatoire et le procès de Chalais appartiennent à l'histoire établie. La consultation particulière qui suit appartient au récit. [Étude de James B. Collins sur la crise de 1626](https://books.openedition.org/pur/pdf/21226)
+En juillet 1626, la cour est à Nantes et le comte de Chalais est arrêté. Le 11, Gaston s'explique devant le roi en présence de Marie de Médicis, de Richelieu et de plusieurs conseillers. Ses déclarations portent entre autres sur les places où il aurait pu se retirer. Le mariage reste prévu et le procès de Chalais suit son cours.
 
 François Leclerc du Tremblay, le père Joseph, est déjà un intermédiaire de
 Richelieu. Le capucin connaît le prix du silence dans une communauté et celui
@@ -49,9 +50,13 @@ Le 11 juillet 1626, au château des ducs de Bretagne, après les explications
 de Gaston, Louis fait rappeler un homme qu'un marchand nantais a amené devant
 l'entourage du cardinal à propos d'un marché de lunettes. Le roi veut savoir
 s'il suffit à son frère de gagner un port pour le rendre effectivement maître
-de la place. Richelieu a les noms des officiers. Berger réclame ceux des
-pilotes salariés, des maîtres qui réparent les pompes et des créanciers des
-fournisseurs de biscuit.
+de la place. Richelieu a les noms des officiers. Berger réclame ceux des pilotes salariés,
+des charpentiers de marine et des fournisseurs de biscuit. Un officier peut
+faire ouvrir les portes. Il faut encore quelqu’un qui connaisse les passes,
+des hommes pour tenir à flot les barques et du crédit pour nourrir ceux qui
+embarquent. Berger demande à un marchand présent si ses voituriers
+livreraient du blé au premier venu pourvu d'un billet de Monsieur.
+Le marchand veut savoir qui signerait la quittance.
 
 Le cardinal demande combien de temps il lui faut pour répondre. Berger récite
 les noms de trois cautions relevées la veille dans deux contrats. Puis il
@@ -67,7 +72,7 @@ profil. Louis lui demande où il a appris le français. Berger répond qu'il a
 commencé par les connaissements et que la conversation des honnêtes gens lui
 coûte plus que leurs additions.
 
-Né vers 1593 à Francfort-sur-le-Main dans une famille juive, Yakov a d'abord appris à retenir un passage hébreu avec ses commentaires. Son père négocie de petites fournitures de métal. Lors des violences contre les Juifs de Francfort en 1614, la famille perd son logement et ses créances deviennent difficiles à recouvrer. Yakov poursuit des affaires de commission à Amsterdam auprès d'une maison de négociants portugais. Leur langue s'ajoute au latin laborieux qu'il achète, le soir, à un correcteur d'imprimerie. Il arrive sur la Loire dans le sillage d'une cargaison et avec la recommandation de son commettant. [Histoire de la communauté juive de Francfort](https://jg-ffm.de/unsere-gemeinde/geschichte)
+Né vers 1593 à Francfort-sur-le-Main dans une famille juive, Yakov a d'abord appris à retenir un passage hébreu avec ses commentaires. Son père négocie de petites fournitures de métal. Lors des violences contre les Juifs de Francfort en 1614, la famille perd son logement et ses créances deviennent difficiles à recouvrer. Yakov poursuit des affaires de commission à Amsterdam auprès d'une maison de négociants portugais. Leur langue s'ajoute au latin laborieux qu'il achète, le soir, à un correcteur d'imprimerie. Il arrive sur la Loire dans le sillage d'une cargaison et avec la recommandation de son commettant.
 
 Richelieu propose naturellement de prendre l'homme à son service. Le père
 Joseph offre de s'assurer de sa personne et, tout en disant cela, lui demande
@@ -84,9 +89,10 @@ demande combien de temps durera l'essai. Jusqu'à ce que le roi se soit trompé
 en suivant un de leurs avis, répond Louis. Il veut alors pouvoir retrouver
 les deux autres.
 
-Ce geste est la bifurcation. Jusqu'au mariage de Gaston et à l'exécution de
-Chalais, en août, la crise suit son cours historique. Aucun avis de Berger ne
-sauve le condamné. Dans le registre des avances, cependant, il faut désormais
+En août, Gaston épouse Marie de Bourbon et Chalais est exécuté à Nantes.
+Le marchand de lunettes, qui croyait toucher le prix du voyage dans les
+comptes de Richelieu, est renvoyé chez le secrétaire du roi. Dans le registre
+des avances, il faut désormais
 une quittance de plus. La première paie du papier, une selle d'occasion et
 une dette chez le marchand de lunettes.
 
@@ -110,11 +116,11 @@ les obligations qu'une communauté tient publiquement pour sacrées et qu'un
 négociateur risque de prendre pour de simples façons de marchander.
 
 Berger paie deux correspondants à la pièce, l'un par un marchand de Nantes,
-l'autre par la maison qui l'a recommandé. À Paris, Étienne Cottin, fils d'un
+l'autre par la maison qui l'a recommandé. À Paris, Étienne Collet, fils d'un
 procureur et bon copiste, sert de main au secrétaire pour les extraits. Il
 sait établir un compte mais confond une lime et une râpe. Berger l'envoie
 faire poser un verrou chez un artisan et lui demande de rapporter le nom de
-chaque outil que l'homme a touché. Cottin revient furieux : le maître a
+chaque outil que l'homme a touché. Collet revient furieux : le maître a
 travaillé devant lui, ses garçons ont fait disparaître l'établi du fond.
 
 Tous trois empruntent des chevaux aux mêmes postes et de l'argent aux mêmes
@@ -127,7 +133,7 @@ chaque ouvrage.
 
 ## Les choses dont on entend parler
 
-Berger emprunte un exemplaire du *De re metallica*. Le livre imprimé à Bâle en 1556 donne à voir des machines que ses correspondants décrivent sans dessin. Il le lit chez Cottin parce que le créancier du prêteur réclame le volume. À côté d'une roue magnifique, il fait écrire combien de temps un homme doit tenir une cheville pendant que deux autres lèvent la pièce. Les figures imprimées donnent rarement ce genre de renseignement. [Édition de 1556 du traité d'Agricola](https://www.loc.gov/resource/rbc.2017rosen0910/)
+Berger emprunte un exemplaire du *De re metallica*. Le livre imprimé à Bâle en 1556 donne à voir des machines que ses correspondants décrivent sans dessin. Il le lit chez Collet parce que le créancier du prêteur réclame le volume. À côté d'une roue magnifique, il fait écrire combien de temps un homme doit tenir une cheville pendant que deux autres lèvent la pièce. Les figures imprimées donnent rarement ce genre de renseignement.
 
 Il recueille aussi le récit d'un mineur persuadé que certains bruits
 souterrains annoncent une présence mauvaise. Il demande si les bruits se
@@ -146,7 +152,11 @@ opposer. La semaine suivante, il revient avec un autre.
 
 ## La Rochelle et les trois rapports
 
-Dans l'histoire comme dans cette branche, la Couronne d'Angleterre dépêche une flotte en 1627, le siège de La Rochelle se prolonge et la ville capitule le 28 octobre 1628. La faim reste l'arme décisive. Les communautés réformées françaises gardent ensuite les garanties religieuses que permet la paix d'Alès en 1629, avec la perte de leur appareil politique et militaire. [Dossier des musées de La Rochelle sur le siège](https://museedesbeauxarts.larochelle.fr/fileadmin/mediatheque_musee_beaux_arts/Dossiers_pedagogiques/Le_Grand_siege_1628.pdf), [Musée protestant sur la paix d’Alès](https://museeprotestant.org/notice/les-dernieres-guerres-de-religion-1621-1629/)
+En 1627, Charles Ier envoie le duc de Buckingham au secours de La Rochelle.
+L'expédition échoue à prendre la citadelle de Saint-Martin-de-Ré. La ville
+tient jusqu'à la fin d'octobre 1628, lorsque la faim la contraint à capituler. L'année suivante, la paix
+d'Alès maintient les garanties religieuses de l'édit de Nantes et retire
+aux réformés leurs places de sûreté et leurs moyens d'action politique.
 
 Le roi reçoit des gens du cardinal le relevé des intérêts anglais, avec ce
 que coûte une expédition à Londres et ceux qui peuvent en faire un grief au
@@ -160,7 +170,7 @@ vent un ouvrage dérive, qui remplace les cordages, combien de fois le même
 fournisseur facture un lot. Un patron de barque de Nantes, Mathurin Le Pavec,
 lui signale une différence entre les cordages présentés au marché et ceux
 remis aux ouvriers. Il l'a remarquée parce qu'il doit payer de sa poche les
-reprises à quai. Cottin accuse le fournisseur. Le Pavec lui fait rayer son
+reprises à quai. Collet accuse le fournisseur. Le Pavec lui fait rayer son
 accusation : entre le magasin et le chantier, trois personnes ont touché au
 lot.
 
@@ -174,7 +184,7 @@ d'abord à faire viser le bon. Il apprend que les sorties sont sous garde et
 que des bouches expulsées de la ville ont déjà péri entre les lignes.
 
 Il trouve le garçon après la capitulation, chez une tante qui a gardé pour
-lui un peu de farine. Dans son relevé, Cottin a laissé un espace pour « suite
+lui un peu de farine. Dans son relevé, Collet a laissé un espace pour « suite
 du marché ». Le Pavec dicte le nom de l'enfant, les six journées de travail
 qu'il a perdues en le cherchant et le prix de la farine. Le secrétaire
 conserve le prix dans son extrait. Le registre entier reste dans le coffre.
@@ -203,7 +213,7 @@ une pièce pour le litige et une pour la chose que la couronne désire garder.
 À Paris, un marchand offre contre cent écus des feuilles qu'il donne pour les
 relevés de plusieurs mines de Saxe. Berger reconnaît un tracé qu'il a déjà vu
 sur la gravure d'un autre pays. Il admet pourtant que le vendeur a peut-être
-copié des annotations véritables sur un fond de fantaisie. Cottin fait
+copié des annotations véritables sur un fond de fantaisie. Collet fait
 extraire une seule feuille. Deux témoins qui connaissent le pays, consultés à
 des semaines d'intervalle, y reconnaissent un embranchement et se querellent
 sur le sens d'un mot.
@@ -212,8 +222,12 @@ La dépense qui instruit une affaire politique peut être attribuée à une
 ambassade. Celle qui vient d'être faite apprend seulement qu'il faudrait
 chercher un arpenteur en plus d'un mineur. Le commis propose de la mettre
 parmi les livres achetés. Berger réclame une rubrique pour les choses
-proposées au roi dont l'utilité demeure à découvrir. Louis l'autorise à y
-inscrire jusqu'à quatre cents livres pour l'année, sur mandements distincts.
+proposées au roi dont l'utilité demeure à découvrir. En février 1630, Louis autorise son secrétaire à y inscrire jusqu'à
+quatre cents livres pour l'année, sur mandements distincts. Il exige que
+Berger dépose chaque mémoire acquis, avec la question qui en a motivé
+l'achat. Richelieu veut que le secrétaire puisse fermer la dépense dès
+qu'un rapport conclut à l'inutilité d'une pièce. Louis admet que l'on paie
+l'examen de cette conclusion, une fois, sur la même somme.
 Le plafond déplaît à tous et a l'avantage de figurer sur un papier que le
 secrétaire peut montrer.
 
@@ -225,10 +239,16 @@ deux porteurs. En campagne il arrive qu'il faille trois semaines.
 
 ## Ratisbonne et Versailles
 
-En 1630, dans le fil historique conservé ici, le père Joseph négocie à Ratisbonne dans l'affaire de la succession de Mantoue. La France ne ratifie pas l'accord négocié. En novembre, la journée des Dupes confirme la confiance de Louis XIII à Richelieu contre Marie de Médicis. Le Cabinet ne fournit au roi aucun secret qui décide du sort du cardinal. [Mémoires du cardinal de Richelieu](https://fr.wikisource.org/wiki/M%C3%A9moires_du_cardinal_de_Richelieu/Texte_entier/Volume_1), [Chronologie du château de Versailles](https://www.chateauversailles.fr/decouvrir/histoire/les-grandes-dates)
+À Ratisbonne, le père Joseph négocie en 1630 avec Charles Brûlart de
+Léon les conditions d'un accord dans la guerre de succession de Mantoue.
+Louis XIII refuse de ratifier le traité. Les 10 et 11 novembre, Marie de
+Médicis presse son fils de se séparer de Richelieu. Au Luxembourg, le
+cardinal peut croire tout perdu. Le lendemain, à Versailles, Louis lui
+renouvelle sa confiance. Collet passe ces deux jours à Paris, avec ses
+cahiers et les créanciers qui attendent un nom au bas de leurs billets.
 
 Avant que l'issue de la querelle soit connue, un homme de la reine mère vient
-cependant demander à Cottin un état des fonds employés par le juif. Cottin
+cependant demander à Collet un état des fonds employés par le juif. Collet
 dispose de reçus impeccables pour la cire, de quittances douteuses pour les
 voyages et de trois achats dont le nom révèlerait tout ce qu'on a entrepris.
 Il laisse le visiteur choisir entre deux expéditions du même état. Dans la
@@ -285,7 +305,13 @@ paie guère en colère.
 
 ## Le privilège et le garçon
 
-Un fabricant parisien d'instruments, Claude Basset, monte les pièces. Il
+En septembre 1632, Claude Basset, fabricant parisien d'instruments,
+monte un verre de Zorzi dans un tube qu'il a déjà livré à un pilote.
+L'oculaire et le verre du bout demandent un autre écartement. Basset
+reprend l'emboîture et fait viser au garçon une enseigne de l'autre
+côté de la rue. Le verre est bon, mais le tube se déboîte lorsqu'un
+homme le règle d'une main. Le pilote accepte de revenir après la
+réfection si on lui laisse choisir l'heure de l'essai. Il
 reçoit le droit de livrer les premières lunettes au roi pour un prix convenu,
 payable après réception. Les jurés de son métier exigent que le garçon qui
 vient porter les verres cesse de toucher aux montures. Zorzi se déclare prêt
@@ -299,7 +325,7 @@ homme qui peut le faire renvoyer. Basset essaie deux fois de diminuer le
 salaire convenu. Chaque fois, il lui suffit de rappeler que les jurés ne
 reconnaissent pas les années d'apprentissage du garçon.
 
-Cottin inventorie huit lunettes en 1634, dont cinq sont admises. Une sixième
+Collet inventorie huit lunettes en 1634, dont cinq sont admises. Une sixième
 reste chez le fabricant afin qu'il puisse refaire une pièce cassée sans
 dépouiller une lunette bonne. Louis demande combien il faut de savoir pour
 que toutes les autres soient semblables. Basset lui répond qu'il faudrait
@@ -331,8 +357,9 @@ troisième.
 
 ## Le manuscrit qui revient
 
-À Amsterdam, un correspondant du Cabinet recopie chez un médecin des passages
-d'un manuscrit sur les fièvres, dont quelques feuillets sont en hébreu. Il
+À Amsterdam, un correspondant du Cabinet emprunte à un médecin son
+manuscrit sur les fièvres. Il en recopie quelques feuillets, dont deux
+sont en hébreu, et fait passer le volume à Paris avec l'accord du prêteur. Il
 croit rendre service en omettant les avis contradictoires. Lorsque Berger lit
 la copie, il retrouve un passage familier et se rappelle l'objection qui le
 suivait dans un autre livre. Il commande les feuillets voisins. Le médecin
@@ -342,7 +369,7 @@ plat.
 
 Le Cabinet rembourse la réparation, mais la maison d'Amsterdam doit présenter
 des excuses sans pouvoir dire qui a emprunté le livre. Elle cesse de
-recommander les étrangers envoyés par Cottin. Il faut ensuite un an pour
+recommander les étrangers envoyés par Collet. Il faut ensuite un an pour
 qu'un praticien accepte de venir à Paris à titre de simple visiteur. Il
 emmène son cahier avec lui en repartant. L'établissement paie son voyage et
 ne possède, à la fin, qu'un récit fait de mémoire par celui qui a assisté à
@@ -352,9 +379,8 @@ deux consultations.
 
 ## Les cinq lunettes et les deux voitures
 
-En mai 1635, la France entre ouvertement en guerre contre l'Espagne, comme
-dans l'histoire établie. Dans cette branche, Richelieu fait demander au
-Cabinet les lunettes reçues. Deux sont déjà prêtées, une se trouve chez un
+En mai 1635, la France entre ouvertement en guerre contre l'Espagne.
+Richelieu fait demander au Cabinet les lunettes reçues. Deux sont déjà prêtées, une se trouve chez un
 capitaine reparti avec elle, et la boîte de la meilleure s'ouvre sur un tube
 fendu. Le cardinal dispose au bout du compte de deux instruments à distribuer
 à des officiers qu'il importe de ménager.
@@ -363,17 +389,16 @@ Les lettres de 1635 et 1636 apprennent au cardinal ce que des partisans des
 Habsbourg espèrent d'une offensive et quels seigneurs français attendent de
 voir l'issue avant d'engager leurs hommes. Le père Joseph fait tenir à part
 les avis sur les passages que des communautés locales défendent par serment
-et sur les secours qu'elles jugent licite d'accepter. Berger demande combien
+et sur les secours qu'elles jugent licites. Berger demande combien
 de voitures peuvent porter une même charge après une semaine de pluies. Trois
 nouvelles quittances arrivent pour ces recherches au moment où la caisse
 manque de numéraire.
 
-En 1636, les adversaires du roi prennent Corbie et la menace soulève Paris.
-Le choc stratégique reste celui du règne historique. La différence est
-sensible à un échelon inférieur. Dans un magasin encombré, un commissaire
+En août 1636, les Espagnols prennent Corbie. À Paris, les levées et les
+réquisitions se pressent. Dans un magasin encombré, un commissaire
 retient deux voitures faute de savoir quelle quantité de fer elles peuvent
 emporter sans se rompre. Le Cabinet lui adresse enfin une note de Le Pavec
-sur le chargement de barques. Cottin a copié la mauvaise pièce sous un titre
+sur le chargement de barques. Collet a copié la mauvaise pièce sous un titre
 qui dit seulement « port ».
 
 ### La remise des fers
@@ -399,7 +424,7 @@ ses frais.
 
 ## La réserve contre l'urgence
 
-Au retour de la campagne, Louis exige qu'un capitaine puisse obtenir dans la
+En décembre 1636, après la reprise de Corbie, Louis exige qu'un capitaine puisse obtenir dans la
 journée un renseignement sur un lot, une pièce ou un ouvrier effectivement
 payé par le roi. Le secrétaire consent à tenir une liste courte, copiée en
 double. Chacune des deux copies vaut à celui qui la détient le crédit de
@@ -443,8 +468,8 @@ médecin songe sérieusement à rendre son brevet.
 
 ## La dernière lecture du père Joseph
 
-En 1638, année où naît le dauphin, le père Joseph décline et meurt en
-décembre, comme dans l'histoire établie. Il maintient jusque-là la protection
+L'année de la naissance du dauphin, le père Joseph décline et meurt en
+décembre 1638. Il maintient jusque-là la protection
 qu'il a donnée à Berger auprès de religieux qui demandent de quel droit un
 juif a ses entrées chez un secrétaire du roi. Il ne se lasse pas de demander
 ensuite à Berger pourquoi cet homme protégé s'obstine à rester séparé de
@@ -471,9 +496,13 @@ gens payés par le Cabinet.
 
 ## Ce qui est acquis et réservé
 
-Une instruction de 1639 signée sur ordre du roi impose aux commis du Cabinet
-de distinguer le mémoire qu'on achète, la chose que l'on peut montrer et la
-permission de la faire enseigner. Pour un procédé acquis aux frais de la
+En mars 1639, Louis XIII fait signer une instruction qui impose aux
+commis du Cabinet de distinguer le mémoire qu'on achète, la chose que l'on peut montrer et la
+permission de la faire enseigner. Collet réclame une formule qu'il puisse
+inscrire sur les pièces. Le secrétaire lui fait écrire « réservé au
+service du roi » au dos d'un dessin de meule. La minute du marché reste
+communicable aux juges en cas de plainte. Le dessin ne sort qu'en vertu
+d'un ordre distinct, même lorsque le marché est acquitté. Pour un procédé acquis aux frais de la
 couronne, un brevet peut réserver la copie des descriptions et la
 transmission aux maîtres désignés. Toute extension exige un ordre
 particulier. Les anciens privilèges de métier continuent de décider de la
@@ -484,7 +513,7 @@ valable après la rupture d'une alliance. Les dépositaires de la
 correspondance religieuse y voient une autre difficulté : on peut savoir
 comment une chose est faite sans savoir à qui on doit quelque chose pour
 l'avoir apprise. Berger veut distinguer ce qu'il a lu de ce qu'un ouvrier lui
-a confié sous promesse de discrétion. Cottin doit garder une trace de la
+a confié sous promesse de discrétion. Collet doit garder une trace de la
 promesse pour que leurs successeurs la connaissent. À force de les protéger
 par écrit, ils font de ces voix des pièces que quelqu'un pourra saisir.
 
@@ -523,7 +552,7 @@ voyage. Le cousin traverse le royaume sous la caution de cet homme. Le
 prochain voyage lui coûtera le montant de la caution s'il ne trouve personne
 pour la renouveler.
 
-Dans le registre, Cottin trouve une vieille objection du père Joseph à la
+Dans le registre, Collet trouve une vieille objection du père Joseph à la
 formule qui ferait de la protection de Berger celle de toute sa maison. Il
 trouve aussi un billet où le religieux demande que le savant puisse disposer
 de ses samedis quand le roi n'exige pas sa présence. Il transmet les deux
@@ -568,11 +597,11 @@ si un homme l'a appelé ce jour-là d'une galerie voisine. La réponse lui coût
 deux lettres et ne vient jamais.
 
 Il garde l'histoire au revers d'un dessin, où le clerc qui classe les cartes
-n'ira pas la chercher. Quand Cottin la découvre, il demande quel usage en
+n'ira pas la chercher. Quand Collet la découvre, il demande quel usage en
 fera un intendant. Berger reprend le dessin et lui indique du doigt l'endroit
 où l'ouvrier se trouvait. On peut peut-être entendre de là des hommes qu'on
 croit séparés par une grande épaisseur. Il ferait volontiers payer un mineur
-pour aller écouter. Cottin passe le dessin au secrétaire avec la demande
+pour aller écouter. Collet passe le dessin au secrétaire avec la demande
 d'argent, en laissant le récit au revers.
 
 ## Le creux et le compte
@@ -603,15 +632,16 @@ des nouvelles d'un four finit par être invité à porter des lettres pour le
 parti français. Il refuse une fois, accepte la seconde et ne peut désormais
 expliquer à son associé ni pour qui il part ni pour quel prix.
 
-En 1642, l'affaire de Cinq-Mars et les intelligences avec l'Espagne ramènent
-le péril de cour au premier plan. Le dénouement historique demeure. Dans
-cette branche, la quête des preuves remonte aussi jusqu'à un livre de dettes
-d'un marchand employé par Berger. Rien dans le livre n'établit une
+En 1642, l'affaire de Cinq-Mars et les intelligences avec l'Espagne
+ramènent le péril de cour au premier plan. Les hommes de Richelieu réclament
+des quittances pour établir à quel titre on a franchi la frontière.
+Leur enquête remonte jusqu'au livre de dettes d'un marchand employé
+par Berger. Rien dans le livre n'établit une
 intelligence avec l'ennemi. Il dit pourtant assez des voyages et des payeurs
 pour qu'on puisse le croire suspect aux yeux d'un homme qui ignore ses
 travaux.
 
-Cottin assemble les quittances nécessaires et obtient que le marchand soit
+Collet assemble les quittances nécessaires et obtient que le marchand soit
 relâché avec son livre. Le cardinal conserve un extrait où figurent des
 correspondants étrangers. Six semaines plus tard, l'un d'eux refuse une
 lettre française après avoir reçu la visite d'un autre émissaire du roi. Le
@@ -644,7 +674,7 @@ fournisseur impute le défaut au transport. Le garçon Zorzi finit par
 retrouver sur une pièce une marque d'un autre atelier. Le bon ouvrier est
 celui que le solliciteur paie à la pièce et dont il s'attribue l'ouvrage.
 
-Cottin veut inscrire les deux noms, l'un pour l'adresse et l'autre pour la
+Collet veut inscrire les deux noms, l'un pour l'adresse et l'autre pour la
 main. Le commis chargé de la dépense fait observer qu'il n'a reçu la
 quittance que du premier. Cette année-là, le Cabinet recommence le contrat et
 doit payer l'intermédiaire pour sortir de l'ancien. La main qui fait
@@ -655,10 +685,14 @@ qu'une seule livraison avant qu'elle loue plus cher ses journées ailleurs.
 
 ## Le coffre du cardinal
 
-Richelieu meurt le 4 décembre 1642. Dans l'histoire établie, Mazarin lui succède auprès du roi et Louis XIII meurt le 14 mai 1643. La minorité de Louis XIV ouvre la régence d'Anne d'Autriche. La guerre avec l'Espagne continue. Ces repères restent communs aux deux histoires. La transmission des affaires techniques donne, dans cette branche, un objet de plus à la lutte pour disposer des papiers de l'ancien règne. [Chronologie de Louis XIV publiée par le château de Versailles](https://www.chateauversailles.fr/resources/pdf/fr/presse/dp_louisxiv.pdf)
+Richelieu meurt le 4 décembre 1642. Mazarin lui succède auprès de Louis
+XIII. La guerre continue et les fournisseurs qui ont obtenu la signature
+du cardinal veulent savoir qui visera leurs prochaines livraisons.
+Les officiers demandent la même chose pour leurs avances. La plupart
+ignorent encore qu'une partie des quittances se trouve chez Berger.
 
 Mazarin demande un état des dépenses et la liste des correspondants que le
-cardinal a employés. Cottin lui présente trois paquets pour chacune de ces
+cardinal a employés. Collet lui présente trois paquets pour chacune de ces
 demandes. Le nouveau ministre sait d'expérience que le même homme peut
 négocier pour le roi, pour son supérieur et pour lui-même. Il cherche les
 noms qui reviennent. Il en trouve peu, parce qu'une maison marchande paie son
@@ -685,16 +719,17 @@ Le savant comprend qu'il doit agir avant l'ouverture de la succession. Il
 fait coter les mémoires par affaires et indique de sa main les pièces qui ne
 doivent leur sens qu'à un objet conservé ailleurs. Il ajoute sur certains un
 billet extrêmement court pour rappeler quelle question a provoqué la dépense.
-Cottin trouve un billet sous une carte soigneusement gardée depuis dix ans :
+Collet trouve un billet sous une carte soigneusement gardée depuis dix ans :
 « Sommes-nous certains du nom de la rivière ? » La carte porte plusieurs
 pages d'annotations et personne, depuis dix ans, n'a répondu.
 
 ## La clef de la reine
 
-Après la mort de Louis, les officiers qui servent le nouveau roi font état
-des commissions qu'ils attendent de voir confirmées. Le Parlement de Paris
-intervient dans l'établissement de la régence. Dans les jours de la
-transition, Anne d'Autriche prescrit que le Cabinet fournisse les pièces
+Louis XIII meurt le 14 mai 1643. Le 18 mai, le Parlement de Paris
+reconnaît à Anne d'Autriche l'entière administration des affaires de la
+régence. Dans l'attente de commissions nouvelles, des officiers cherchent
+à faire viser les dépenses qu'ils ont déjà engagées. Le jour même, Anne
+prescrit que le Cabinet fournisse les pièces
 nécessaires aux marchés et que le coffre des correspondants ne s'ouvre qu'en
 présence d'un homme qu'elle désigne.
 
@@ -710,9 +745,10 @@ s'attribuer directement une charge que Louis se réservait.
 
 ## Deux emplois de la même journée
 
-À Rocroi, les forces commandées par le duc d'Enghien affrontent l'armée espagnole. La victoire du 19 mai appartient à l'histoire établie et se produit aussi ici. La conduite de la bataille demeure aux mains des officiers présents. Avant l'engagement, un aide cherche l'origine d'une lunette qu'il tient d'un autre officier et dont un verre a bougé. Il découvre un petit numéro sur la monture. Le numéro lui importe moins que le verre et il se contente de le coincer. [Le musée de l’Armée sur la bataille de Rocroi](https://www.musee-armee.fr/fileadmin/user_upload/Documents/Support-Visite-Fiches-Objets/Fiches-periode-louis-XIV/MA_fiche-conde.pdf)
+À Rocroi, avant que les forces du duc d'Enghien n'affrontent l'armée
+espagnole, un aide cherche l'origine d'une lunette qu'il tient d'un autre officier et dont un verre a bougé. Il découvre un petit numéro sur la monture. Le numéro lui importe moins que le verre et il se contente de le coincer. Le combat s'achève par la victoire française.
 
-À Paris, Cottin est en train de copier le même numéro dans un état des objets
+À Paris, Collet est en train de copier le même numéro dans un état des objets
 à retrouver. Le sort de la journée lui est inconnu. Il doit préparer la paie
 d'un monteur et il a besoin de savoir si l'instrument est admis au service.
 Le billet de livraison le dit. En acquittant la dépense avant d'apprendre la
@@ -721,10 +757,10 @@ gagné la bataille.
 
 Berger vient avec une demande pour acheter le cahier d'un médecin qui a servi
 près de la frontière. Il ne sait pas si le cahier contient des remarques sur
-les maladies ou seulement des demandes de remboursement. Cottin peut payer
+les maladies ou seulement des demandes de remboursement. Collet peut payer
 les travaux déjà commandés. Pour faire ouvrir une dépense neuve, ils
 présentent le billet à l'homme de la régente. Celui-ci veut savoir ce qui est
-offert quand le vendeur exige un prix avant de le laisser lire. Cottin
+offert quand le vendeur exige un prix avant de le laisser lire. Collet
 renvoie à la commission de 1626. L'homme relit la commission et fait demander
 une estimation.
 
@@ -736,8 +772,12 @@ Louis XIV a quatre ans. Anne d'Autriche tient la régence et Mazarin dispose
 du crédit nécessaire pour réclamer les avis de l'ancien ministère. Le Cabinet
 des Secrets du Roi existe toujours. Berger peut y travailler, les clefs
 demeurent réparties et les marchés qui courent ont un titre de paiement.
-L'ordre qui entretenait la recherche de choses encore sans usage attend un
-renouvellement.
+Le visa donné le 18 mai vaut pour les marchés déjà ouverts. Il paie le
+monteur de Rocroi mais ne rend plus disponible le crédit qui permettait
+d'acheter un mémoire avant d'en connaître l'emploi. Anne se réserve les
+avances nouvelles. Mazarin demande que le secrétaire lui apporte, avec
+chaque demande, le nom de celui qui pourra juger la pièce. Pour le cahier
+du médecin, Collet doit faire revenir Fabre, alors en tournée hors de Paris.
 
 Le service des intentions relève des gens d'État qui héritent des
 correspondances de Richelieu. Les avis sur les fidélités et les croyances
@@ -770,8 +810,11 @@ véhicules que les gens du pays peuvent fournir. On sait retrouver le nom d'un
 artisan qui a fait ses preuves. Rien ne garantit que le métal, le bois ou
 l'argent seront disponibles quand l'armée l'appellera.
 
-Dans les échanges avec Amsterdam, l'argent français ouvre des portes et les
-ferme aussi. Un associé peut perdre sa place à force de recommander des
+À Amsterdam, la maison du premier commettant de Berger accepte encore les
+commandes de verre payées d'avance. Elle exige deux signatures pour un
+voyage. Un atelier français paie donc moins cher une pièce de rechange
+qu'une saison d'apprentissage, et reste tributaire des maîtres qui
+consentent à venir. Un associé peut perdre sa place à force de recommander des
 voyageurs. Le marché d'une carte se conclut plus facilement que le départ
 d'un ménage. La nouvelle catégorie de secret a donné à la France des motifs
 durables de négocier avec des gens qu'un ambassadeur ne recevait guère. Elle
