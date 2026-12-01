@@ -2,14 +2,36 @@ schema_version: 2
 numero: "8-30"
 slug: nasser-accepte-le-federalisme
 titre: Nasser accepte le fédéralisme
-resume: La République arabe unie devient une véritable fédération en 1958.
-date_divergence: '1958'
-precision_date: annee
+resume: >-
+  Le 1er février 1958, Nasser accepte une fédération qui laisse à la Syrie
+  son gouvernement, son budget et ses partis. L’union est toujours en place fin 1978,
+  mais l’accord nécessaire des deux États empêche Sadate de négocier seul
+  avec Israël.
+date_divergence: "1958-02-01"
+precision_date: jour
+lieux_divergence:
+  - nom: Le Caire, Égypte
+    latitude: 30.06263
+    longitude: 31.24967
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Lors de la création de la République arabe unie en 1958, Gamal Abdel Nasser accepte une véritable fédération égypto-syrienne maintenant un gouvernement, des partis et une large autonomie administrative à Damas.
+  Au Caire, Nasser accepte que l’Égypte et la Syrie partagent la représentation
+  extérieure et le commandement en campagne tout en conservant leurs
+  gouvernements, leurs budgets et leurs lois. La Syrie garde ses partis et
+  obtient une voix égale à celle de l’Égypte au Conseil des États pour les
+  décisions qui engagent le pacte. Une cour arbitrale siège à Damas.
+
+
+  Le compromis permet de régler la crise des nominations militaires de 1961
+  sans sécession et donne à Damas voix au chapitre dans la succession de
+  Nasser. Il résiste aux défaites de 1967, à la guerre de 1973 et à
+  l’intervention au Liban, mais le refus syrien bloque le voyage de Sadate
+  à Jérusalem. Fin 1978, les désengagements militaires tiennent par secteur et
+  la paix reste hors de portée. Des comptes du douanier Naïm al-Khatib aux
+  crédits d’importation négociés par sa fille Huda, la répartition des pouvoirs
+  se mesure aux délais, aux recours et aux garanties que chacun peut obtenir.
 notes_conception: Donner au panarabisme un État fonctionnel plutôt qu’une fusion centralisée.
 publication:
   format: scenario
@@ -19,16 +41,60 @@ classement:
   classe: VIII
   periode: Après-guerre, décolonisation et Ve République
   plausibilite: historique
-  echelle: mondiale
+  echelle: regionale
   dominantes:
   - politique
   - institutionnelle
+  - economique
   tonalites:
   - ambigue
+editorial:
+  question_centrale: >-
+    Comment une fédération peut-elle engager ses deux membres à l’extérieur
+    quand chacun doit pouvoir refuser la décision de l’autre ?
+  singularite: >-
+    Le pacte panarabe se lit dans les registres d’un douanier et les demandes
+    de crédit de sa fille autant que dans les votes qui encadrent la guerre
+    et la diplomatie.
+  conflit_structurant: >-
+    Le Caire doit pouvoir engager la fédération, tandis que Damas veut garder
+    la maîtrise de ses recettes et peser sur tout mandat qui engage son
+    territoire. Le droit de refus qui préserve l’union limite les accords
+    que son président peut conclure.
+  motifs:
+  - centre-contre-peripherie
+  - idee-devenue-institution
+  - empire-des-flux
 relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+  - gamal-abdel-nasser
+  - choukri-al-kouatli
+  - sabri-al-assali
+  - salaheddine-bitar
+  - akram-hourani
+  - abdel-hamid-sarraj
+  - khaled-bakdache
+  - abdel-hakim-amer
+  - abdel-karim-al-nahlawi
+  - michel-aflak
+  - abdel-karim-kassem
+  - anouar-el-sadate
+  - ali-sabri
+  - camille-chamoun
+  - fouad-chehab
+  - menahem-begin
+  - jimmy-carter
+  - naim-al-khatib
+  - huda-al-khatib
+  - charles-de-gaulle
+  - valery-giscard-d-estaing
+  personnages_libres:
+  - Fatma
+  - Selim
+  - Nawal
   organisations:
   - france
   - royaume-uni

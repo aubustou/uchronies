@@ -1,0 +1,13 @@
+schema_version: 1
+slug: menahem-begin
+nom: Menahem Begin
+fictif: false
+qualite: Premier ministre israélien à partir de 1977
+nom_de_tri: Begin, Menahem
+alias:
+- Begin
+- Menachem Begin
+naissance: '1913-08-16'
+mort: '1992-03-09'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Menahem_Begin

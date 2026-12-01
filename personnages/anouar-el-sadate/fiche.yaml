@@ -1,0 +1,13 @@
+schema_version: 1
+slug: anouar-el-sadate
+nom: Anouar el-Sadate
+fictif: false
+qualite: Président égyptien et successeur de Gamal Abdel Nasser
+nom_de_tri: Sadate, Anouar el-
+alias:
+- Sadate
+- Anwar al-Sadat
+naissance: '1918-12-25'
+mort: '1981-10-06'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Anouar_el-Sadate

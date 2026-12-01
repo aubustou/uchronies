@@ -1,0 +1,13 @@
+schema_version: 1
+slug: abdel-karim-kassem
+nom: Abdel Karim Kassem
+fictif: false
+qualite: Officier qui renverse la monarchie irakienne et dirige la République d’Irak
+nom_de_tri: Kassem, Abdel Karim
+alias:
+- Kassem
+- Abdul Karim Qasim
+naissance: '1914'
+mort: '1963-02-09'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Abdel_Karim_Kassem

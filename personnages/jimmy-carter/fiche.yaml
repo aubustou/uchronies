@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jimmy-carter
+nom: Jimmy Carter
+fictif: false
+qualite: Président des États-Unis et médiateur dans les pourparlers israélo-arabes
+nom_de_tri: Carter, Jimmy
+alias:
+- James Earl Carter Jr.
+naissance: '1924-10-01'
+mort: '2024-12-29'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jimmy_Carter

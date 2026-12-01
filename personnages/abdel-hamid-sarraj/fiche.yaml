@@ -1,0 +1,13 @@
+schema_version: 1
+slug: abdel-hamid-sarraj
+nom: Abdel Hamid Sarraj
+fictif: false
+qualite: Officier et responsable du renseignement syrien
+nom_de_tri: Sarraj, Abdel Hamid
+alias:
+- Sarraj
+- Abdel Hamid al-Sarraj
+naissance: '1925'
+mort: '2013-09-23'
+liens:
+  wikidata: Q307244
