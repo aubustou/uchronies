@@ -1,0 +1,9 @@
+schema_version: 1
+slug: abbaye-saint-martial-de-limoges
+nom: Abbaye Saint-Martial de Limoges
+type: institution
+alias:
+  - Saint-Martial de Limoges
+qualite: Abbaye dont le trésor est mis à contribution par Henri le Jeune en 1183
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Abbaye_Saint-Martial_de_Limoges
