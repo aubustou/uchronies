@@ -77,6 +77,108 @@ verify-fiches:
   script:
     - uchronies-verifier
 
+# --- Revue de code assistée sur les merge requests -------------------------
+# OpenCodeReview lit le diff de la MR, interroge le modèle servi sur la H200 et
+# publie chaque constat en discussion inline, plus une note de synthèse
+# réécrite à chaque pipeline. La publication est faite par
+# `scripts/revue_mr.py`, le script d'exemple GitLab du projet amont, vendoré
+# tel quel ; c'est lui qui parle à l'API Discussions.
+#
+# Le job ne tourne que dans le pipeline de la MR, jamais sur `master` seul : une
+# revue n'a de sens qu'avec une cible de fusion. `interruptible` et
+# `resource_group` évitent deux revues concurrentes sur la même MR quand
+# plusieurs pushes s'enchaînent.
+#
+# `OCR_FAIL_ON_SEVERITY=critical` rend la revue bloquante pour un défaut
+# critique seulement : le pipeline rouge refuse alors la fusion, comme pour
+# `quality` ou `tests`. Retirer la variable rend le job purement consultatif.
+#
+# GITLAB_API_TOKEN est un jeton de projet au scope `api`, porté par le compte
+# robot « OpenCodeReview Bot ». Il n'est pas protégé : une variable protégée
+# n'est pas exposée aux pipelines de merge request, qui tournent sur la branche
+# source. Le jeton reste donc lisible par quiconque peut pousser une branche
+# dans ce dépôt public — d'où un scope limité au projet et une expiration.
+revue-code:
+  stage: verify
+  image: python:3.13-alpine
+  interruptible: true
+  resource_group: revue-mr-$CI_MERGE_REQUEST_IID
+  timeout: 30 minutes
+  variables:
+    # Le diff porte sur toute la MR : `git grep` et le merge-base ont besoin de
+    # l'historique, que le clone partiel du runner ne fournit pas.
+    GIT_DEPTH: "0"
+    OCR_VERSION: "1.14.7"
+    OCR_LLM_URL: "http://5.104.100.74:30030/v1/chat/completions"
+    OCR_LLM_MODEL: "deepseek-v4.1-flash"
+    # Le serveur H200 ne demande pas de clé ; OCR exige néanmoins une valeur.
+    OCR_LLM_AUTH_TOKEN: "sans-cle"
+    OCR_LANGUAGE: "French"
+    # Le script poste des emojis : sans cela, un conteneur sans locale les
+    # refuserait sur stdout et la publication échouerait avant l'appel API.
+    PYTHONIOENCODING: "utf-8"
+    # Un push sur la MR relance le job : la synthèse est réécrite en place et
+    # les constats portant déjà sur les mêmes lignes ne sont pas repostés.
+    OCR_STICKY_SUMMARY: "true"
+    OCR_INCREMENTAL: "true"
+    OCR_FAIL_ON_SEVERITY: "critical"
+  before_script:
+    # OCR est un binaire Go statique : il tourne sur Alpine, mais refuse de
+    # démarrer avant Git 2.41, absent de l'image python.
+    - apk add --no-cache git nodejs npm
+    - npm install -g "@alibaba-group/open-code-review@${OCR_VERSION}"
+  script:
+    - |
+      ocr config set llm.url "$OCR_LLM_URL"
+      ocr config set llm.auth_token "$OCR_LLM_AUTH_TOKEN"
+      ocr config set llm.model "$OCR_LLM_MODEL"
+      ocr config set llm.use_anthropic false
+      ocr config set language "$OCR_LANGUAGE"
+    # `CI_COMMIT_SHA` plutôt que la référence de la branche source : c'est ce
+    # que le runner a réellement extrait, y compris pour une MR venue d'un fork.
+    - |
+      mkdir -p .ocr
+      set +e
+      ocr review \
+        --from "origin/${CI_MERGE_REQUEST_TARGET_BRANCH_NAME}" \
+        --to "$CI_COMMIT_SHA" \
+        --background "$CI_MERGE_REQUEST_TITLE" \
+        --timeout 10 \
+        --format json --audience agent \
+        > .ocr/ocr-result.json 2> .ocr/ocr-stderr.log
+      OCR_EXIT_CODE=$?
+      set -e
+      cat .ocr/ocr-stderr.log
+      echo "ocr review : code $OCR_EXIT_CODE"
+    # La publication tourne même si la revue a échoué : le script poste alors
+    # la trace d'erreur en synthèse, et le job reste rouge.
+    - |
+      set +e
+      python3 scripts/revue_mr.py .ocr/ocr-result.json
+      POST_EXIT_CODE=$?
+      set -e
+    - |
+      : "${OCR_EXIT_CODE:=0}"
+      : "${POST_EXIT_CODE:=0}"
+      if [ "$OCR_EXIT_CODE" != "0" ]; then
+        echo "ocr review a échoué (code $OCR_EXIT_CODE) ; la trace est dans la synthèse de la MR."
+        exit "$OCR_EXIT_CODE"
+      fi
+      if [ "$POST_EXIT_CODE" != "0" ]; then
+        echo "La publication a échoué (code $POST_EXIT_CODE) ; voir la synthèse de la MR."
+        exit "$POST_EXIT_CODE"
+      fi
+  artifacts:
+    # Conservés même en échec : c'est là qu'on lit pourquoi la revue n'a pas
+    # abouti. Une semaine suffit, la MR reste la référence.
+    when: always
+    expire_in: 1 week
+    paths:
+      - .ocr/ocr-result.json
+      - .ocr/ocr-stderr.log
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+
 build-public:
   stage: verify
   variables:

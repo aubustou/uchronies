@@ -46,7 +46,9 @@ pythonpath = ["src"]
 [tool.ruff]
 target-version = "py311"
 line-length = 120
-extend-exclude = ["public", "site_uchronies"]
+# `scripts/revue_mr.py` est vendoré tel quel depuis alibaba/open-code-review :
+# le reformater ferait diverger chaque mise à jour du fichier amont.
+extend-exclude = ["public", "site_uchronies", "scripts/revue_mr.py"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP"]

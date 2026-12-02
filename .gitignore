@@ -8,5 +8,6 @@ __pycache__/
 .worktrees/
 .vibe/
 logs/
+.ocr/
 tools/jaquettes/banc-essai/
 tools/banc_glm/sorties/

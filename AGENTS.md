@@ -69,6 +69,12 @@ runs ruff, pytest on 3.11 and 3.13, `uchronies-verifier` and the
 when the change touches them — and the project refuses a merge on a red
 pipeline.
 
+`revue-code` adds an LLM code review on every merge request. OpenCodeReview
+(`ocr`) reads the diff and posts inline discussions with a summary note;
+`scripts/revue_mr.py` is its vendored GitLab posting script. The job only
+fails on a `critical` finding, and `.gitlab-ci.yml` holds the model endpoint
+and the review settings.
+
 The commands above are for the two cases the gates do not cover: reproducing a
 failure the pipeline reported, and judging a change to the rendering. For the
 second one, generate the site and open the affected page — the CI only checks
