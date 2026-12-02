@@ -134,6 +134,11 @@ revue-code:
       ocr config set llm.model "$OCR_LLM_MODEL"
       ocr config set llm.use_anthropic false
       ocr config set language "$OCR_LANGUAGE"
+    # La stratégie `fetch` du runner ne récupère que la ref qu'il construit :
+    # `origin/<cible>` n'existe donc pas forcément, et `GIT_DEPTH` n'approfondit
+    # que les refs déjà récupérées. Sans cette ligne, `--from` échoue en
+    # « unknown revision » sur un runner au dépôt vierge.
+    - git fetch --no-tags origin "$CI_MERGE_REQUEST_TARGET_BRANCH_NAME"
     # `CI_COMMIT_SHA` plutôt que la référence de la branche source : c'est ce
     # que le runner a réellement extrait, y compris pour une MR venue d'un fork.
     - |
@@ -151,21 +156,27 @@ revue-code:
       cat .ocr/ocr-stderr.log
       echo "ocr review : code $OCR_EXIT_CODE"
     # La publication tourne même si la revue a échoué : le script poste alors
-    # la trace d'erreur en synthèse, et le job reste rouge.
+    # la trace d'erreur en synthèse.
     - |
       set +e
       python3 scripts/revue_mr.py .ocr/ocr-result.json
       POST_EXIT_CODE=$?
       set -e
+    # Une panne du modèle ou du service de revue ne doit pas bloquer la fusion :
+    # seule la sévérité décidée par `OCR_FAIL_ON_SEVERITY` fait échouer le job,
+    # et c'est `POST_EXIT_CODE` qui la porte. Un échec d'infrastructure reste
+    # visible en fin de job et dans les artefacts.
     - |
       : "${OCR_EXIT_CODE:=0}"
       : "${POST_EXIT_CODE:=0}"
       if [ "$OCR_EXIT_CODE" != "0" ]; then
-        echo "ocr review a échoué (code $OCR_EXIT_CODE) ; la trace est dans la synthèse de la MR."
-        exit "$OCR_EXIT_CODE"
+        echo "ATTENTION : ocr review a échoué (code $OCR_EXIT_CODE) ; aucune revue n'a été publiée."
+      fi
+      if ! grep -q '^OCR_SUMMARY_URL=.' .ocr/ocr-stats.env 2>/dev/null; then
+        echo "ATTENTION : aucune note de synthèse n'a été publiée ; voir les traces ci-dessus."
       fi
       if [ "$POST_EXIT_CODE" != "0" ]; then
-        echo "La publication a échoué (code $POST_EXIT_CODE) ; voir la synthèse de la MR."
+        echo "La revue a trouvé un défaut de sévérité bloquante ; voir la synthèse de la MR."
         exit "$POST_EXIT_CODE"
       fi
   artifacts:
@@ -176,6 +187,7 @@ revue-code:
     paths:
       - .ocr/ocr-result.json
       - .ocr/ocr-stderr.log
+      - .ocr/ocr-stats.env
   rules:
     - if: $CI_PIPELINE_SOURCE == "merge_request_event"
 
