@@ -91,9 +91,9 @@ verify-fiches:
 #
 # Il ne se déclenche que si la MR touche du code : OCR ne sait pas relire le
 # Markdown, si bien qu'une MR qui ne change que des fiches ou des scénarios
-# n'aurait rien à examiner et paierait vingt minutes de revue pour rien. Les
-# extensions reconnues (Python, YAML, TOML, JSON, shell…) bornent déjà ce que
-# l'outil peut voir.
+# n'aurait rien à examiner et paierait plusieurs dizaines de minutes de revue
+# pour rien. Les extensions reconnues (Python, YAML, TOML, JSON, shell…)
+# bornent déjà ce que l'outil peut voir.
 #
 # `OCR_FAIL_ON_SEVERITY=critical` rend la revue bloquante pour un défaut
 # critique seulement : le pipeline rouge refuse alors la fusion, comme pour
@@ -169,7 +169,7 @@ revue-code:
         --from "origin/${CI_MERGE_REQUEST_TARGET_BRANCH_NAME}" \
         --to "$CI_COMMIT_SHA" \
         --background "$CI_MERGE_REQUEST_TITLE" \
-        --timeout 20 \
+        --timeout 25 \
         --exclude "scenarios_par_classe/**,personnages/**,entites/**,parcours/**,motifs.yaml,redirections-scenarios.yaml,scripts/revue_mr.py" \
         --format json --audience agent \
         > .ocr/ocr-result.json 2> .ocr/ocr-stderr.log
@@ -177,11 +177,23 @@ revue-code:
       set -e
       cat .ocr/ocr-stderr.log
       echo "ocr review : code $OCR_EXIT_CODE"
+      # L'URL du modèle reste hors du dépôt, mais une note de MR n'est pas un
+      # log filtré par GitLab : on la retire aussi des traces publiées.
+      sed -i "s|${OCR_LLM_URL}|<point d'acces>|g" .ocr/ocr-result.json .ocr/ocr-stderr.log 2>/dev/null || true
     # La publication tourne même si la revue a échoué : le script poste alors
-    # la trace d'erreur en synthèse.
+    # la trace d'erreur en synthèse. Le script vient de la branche cible, jamais
+    # de la MR : il s'exécute avec le jeton de projet, et une branche ne doit
+    # pas pouvoir en changer le code. À la première MR qui l'introduit, il
+    # n'existe pas encore en face ; on retombe alors sur la version de la MR.
     - |
+      if git show "origin/${CI_MERGE_REQUEST_TARGET_BRANCH_NAME}:scripts/revue_mr.py" > .ocr/revue_mr.py 2>/dev/null; then
+        echo "Publication avec scripts/revue_mr.py de origin/${CI_MERGE_REQUEST_TARGET_BRANCH_NAME}."
+      else
+        cp scripts/revue_mr.py .ocr/revue_mr.py
+        echo "ATTENTION : scripts/revue_mr.py absent de la branche cible ; version de la MR utilisée."
+      fi
       set +e
-      python3 scripts/revue_mr.py .ocr/ocr-result.json
+      python3 .ocr/revue_mr.py .ocr/ocr-result.json
       POST_EXIT_CODE=$?
       set -e
     # Une panne du modèle ou du service de revue ne doit pas bloquer la fusion :
@@ -214,7 +226,7 @@ revue-code:
       constats = resultat.get("comments") if isinstance(resultat, dict) else None
       if not isinstance(constats, list):
           sys.exit(2)
-      bloquants = [c for c in constats if seuil and rangs.get(str(c.get("severity") or "").lower(), 0) >= seuil]
+      bloquants = [c for c in constats if seuil and rangs.get(str(c.get("severity") or "").strip().lower(), 0) >= seuil]
       if not bloquants:
           sys.exit(1)
       print("%d constat(s) de sévérité %s ; la fusion est refusée." % (len(bloquants), sys.argv[1]))

@@ -47,10 +47,9 @@ pythonpath = ["src"]
 target-version = "py311"
 line-length = 120
 # `scripts/revue_mr.py` est vendoré tel quel depuis alibaba/open-code-review :
-# le reformater ferait diverger chaque mise à jour du fichier amont.
-# `force-exclude` étend l'exclusion aux chemins passés nommément, comme le font
-# les hooks pre-commit.
-force-exclude = true
+# le reformater ferait diverger chaque mise à jour du fichier amont. Les hooks
+# `ruff-check` et `ruff-format` de pre-commit passent déjà `--force-exclude`,
+# qui fait respecter cette exclusion aux chemins nommés.
 extend-exclude = ["public", "site_uchronies", "scripts/revue_mr.py"]
 
 [tool.ruff.lint]
