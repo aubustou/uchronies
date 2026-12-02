@@ -1,0 +1,7 @@
+schema_version: 1
+slug: nexon
+nom: Nexon
+type: lieu
+qualite: Commune ferroviaire de la Haute-Vienne
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Nexon_(Haute-Vienne)

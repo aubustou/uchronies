@@ -12,8 +12,8 @@ premisse_complete: >-
   Lors de l’ouverture de la ligne ferroviaire à Coussac-Bonneval au XIXe siècle, un embranchement industriel relie immédiatement la gare aux carrières de kaolin et aux établissements porcelainiers voisins.
 notes_conception: Prolonger la vie du bassin céramique local.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: V
@@ -28,3 +28,28 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - compagnie-du-chemin-de-fer-de-paris-a-orleans
+  - manufacture-de-la-seynie
+  - manufacture-de-porcelaine-de-bonneval
+  - sncf
+  - edf
+  - france
+  - allemagne
+  organisations_libres:
+  - Société des embranchements céramiques de Coussac
+  - Porcelaines techniques de Coussac
+  lieux:
+  - coussac-bonneval
+  - saint-yrieix-la-perche
+  - limoges
+  - nexon
+  - brive-la-gaillarde
+  - uzerche
+  - marcognac
+  lieux_libres:
+  - Marsac
+  - Marsaguet
+  - Pierrefiche
+  - Moulin de la Garde

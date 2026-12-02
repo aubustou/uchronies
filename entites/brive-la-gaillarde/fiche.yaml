@@ -1,0 +1,9 @@
+schema_version: 1
+slug: brive-la-gaillarde
+nom: Brive-la-Gaillarde
+type: lieu
+alias:
+- Brive
+qualite: Ville et nœud ferroviaire de la Corrèze
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Brive-la-Gaillarde
