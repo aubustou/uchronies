@@ -114,7 +114,7 @@ revue-code:
   image: python:3.13-alpine
   interruptible: true
   resource_group: revue-mr-$CI_MERGE_REQUEST_IID
-  timeout: 30 minutes
+  timeout: 60 minutes
   variables:
     # Le diff porte sur toute la MR : `git grep` et le merge-base ont besoin de
     # l'historique, que le clone partiel du runner ne fournit pas.
@@ -123,6 +123,10 @@ revue-code:
     OCR_LLM_MODEL: "deepseek-v4.1-flash"
     # Le serveur H200 ne demande pas de clé ; OCR exige néanmoins une valeur.
     OCR_LLM_AUTH_TOKEN: "sans-cle"
+    # La H200 sert aussi les sessions de développement : sous charge, une
+    # requête peut attendre plusieurs minutes. Le plafond de 300 s par requête
+    # d'OCR faisait échouer la revue entière ; on l'élargit.
+    OCR_LLM_TIMEOUT: "900"
     OCR_LANGUAGE: "French"
     # Le script poste des emojis : sans cela, un conteneur sans locale les
     # refuserait sur stdout et la publication échouerait avant l'appel API.
@@ -165,7 +169,7 @@ revue-code:
         --from "origin/${CI_MERGE_REQUEST_TARGET_BRANCH_NAME}" \
         --to "$CI_COMMIT_SHA" \
         --background "$CI_MERGE_REQUEST_TITLE" \
-        --timeout 10 \
+        --timeout 20 \
         --exclude "scenarios_par_classe/**,personnages/**,entites/**,parcours/**,motifs.yaml,redirections-scenarios.yaml,scripts/revue_mr.py" \
         --format json --audience agent \
         > .ocr/ocr-result.json 2> .ocr/ocr-stderr.log
