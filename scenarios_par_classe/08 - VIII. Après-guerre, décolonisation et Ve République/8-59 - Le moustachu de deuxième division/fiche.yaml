@@ -57,8 +57,8 @@ lieux_divergence:
     latitude: 41.0082
     longitude: 28.9784
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VIII
@@ -78,6 +78,45 @@ entites:
   organisations:
     - milli-selamet-partisi-msp
     - refah-partisi
+    - turquie
+    - france
+    - irak
+    - etats-unis
+    - union-europeenne
+    - otan
+    - chypre
+    - iett
+    - agence-anadolu
+    - trt
+    - galatasaray-sk
+    - anavatan-partisi
+    - dogru-yol-partisi
+    - cumhuriyet-halk-partisi
+    - fazilet-partisi
+    - saadet-partisi
+    - adalet-ve-kalkinma-partisi
+    - milliyetci-calisma-partisi
+    - conseil-de-securite-nationale-turc
+    - cour-constitutionnelle-turque
+    - grande-assemblee-nationale-de-turquie
+    - fonds-monetaire-international
+    - municipalite-metropolitaine-d-istanbul
+  organisations_libres:
+    - Camialtı
+    - Haliç Gençlik
+    - Marmara Spor
+  lieux:
+    - ankara
+    - paris
+    - istanbul
+    - beyoglu
+    - kasimpasa
+    - rize
+    - corne-d-or
+    - mer-de-marmara
+    - anatolie
+    - bruxelles
+    - helsinki
 relations:
   variantes: []
   scenarios_apparentes: []
