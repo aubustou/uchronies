@@ -97,7 +97,11 @@ verify-fiches:
 # robot « OpenCodeReview Bot ». Il n'est pas protégé : une variable protégée
 # n'est pas exposée aux pipelines de merge request, qui tournent sur la branche
 # source. Le jeton reste donc lisible par quiconque peut pousser une branche
-# dans ce dépôt public — d'où un scope limité au projet et une expiration.
+# dans ce dépôt public — d'où un scope limité au projet, une expiration, et une
+# règle qui écarte les MR venues d'un fork.
+#
+# L'URL du modèle vit dans les variables CI/CD du projet : c'est un point
+# d'accès d'infrastructure, pas une valeur à figer dans un dépôt public.
 revue-code:
   stage: verify
   image: python:3.13-alpine
@@ -109,7 +113,6 @@ revue-code:
     # l'historique, que le clone partiel du runner ne fournit pas.
     GIT_DEPTH: "0"
     OCR_VERSION: "1.14.7"
-    OCR_LLM_URL: "http://5.104.100.74:30030/v1/chat/completions"
     OCR_LLM_MODEL: "deepseek-v4.1-flash"
     # Le serveur H200 ne demande pas de clé ; OCR exige néanmoins une valeur.
     OCR_LLM_AUTH_TOKEN: "sans-cle"
@@ -136,19 +139,22 @@ revue-code:
       ocr config set language "$OCR_LANGUAGE"
     # La stratégie `fetch` du runner ne récupère que la ref qu'il construit :
     # `origin/<cible>` n'existe donc pas forcément, et `GIT_DEPTH` n'approfondit
-    # que les refs déjà récupérées. Sans cette ligne, `--from` échoue en
-    # « unknown revision » sur un runner au dépôt vierge.
-    - git fetch --no-tags origin "$CI_MERGE_REQUEST_TARGET_BRANCH_NAME"
+    # que les refs déjà récupérées. L'échec n'est pas bloquant : la revue
+    # signalera elle-même qu'elle n'a pas de base de comparaison.
+    - 'git fetch --no-tags origin "$CI_MERGE_REQUEST_TARGET_BRANCH_NAME" || echo "ATTENTION : branche cible non récupérable."'
     # `CI_COMMIT_SHA` plutôt que la référence de la branche source : c'est ce
-    # que le runner a réellement extrait, y compris pour une MR venue d'un fork.
+    # que le runner a réellement extrait.
     - |
       mkdir -p .ocr
+      # Le script vendoré n'est pas relu : sa revue relèverait de l'amont et
+      # coûte à elle seule une vingtaine de minutes.
       set +e
       ocr review \
         --from "origin/${CI_MERGE_REQUEST_TARGET_BRANCH_NAME}" \
         --to "$CI_COMMIT_SHA" \
         --background "$CI_MERGE_REQUEST_TITLE" \
         --timeout 10 \
+        --exclude "scripts/revue_mr.py" \
         --format json --audience agent \
         > .ocr/ocr-result.json 2> .ocr/ocr-stderr.log
       OCR_EXIT_CODE=$?
@@ -163,9 +169,9 @@ revue-code:
       POST_EXIT_CODE=$?
       set -e
     # Une panne du modèle ou du service de revue ne doit pas bloquer la fusion :
-    # seule la sévérité décidée par `OCR_FAIL_ON_SEVERITY` fait échouer le job,
-    # et c'est `POST_EXIT_CODE` qui la porte. Un échec d'infrastructure reste
-    # visible en fin de job et dans les artefacts.
+    # seule une sévérité au moins égale à `OCR_FAIL_ON_SEVERITY` le fait. Le
+    # script sort non nul pour les deux causes, on relit donc le résultat au
+    # lieu de croire son code de retour.
     - |
       : "${OCR_EXIT_CODE:=0}"
       : "${POST_EXIT_CODE:=0}"
@@ -176,8 +182,27 @@ revue-code:
         echo "ATTENTION : aucune note de synthèse n'a été publiée ; voir les traces ci-dessus."
       fi
       if [ "$POST_EXIT_CODE" != "0" ]; then
-        echo "La revue a trouvé un défaut de sévérité bloquante ; voir la synthèse de la MR."
-        exit "$POST_EXIT_CODE"
+        set +e
+        python3 - "$OCR_FAIL_ON_SEVERITY" <<'PY'
+      import json, sys
+      rangs = {"low": 1, "medium": 2, "high": 3, "critical": 4}
+      seuil = rangs.get((sys.argv[1] if len(sys.argv) > 1 else "").strip().lower(), 0)
+      try:
+          with open(".ocr/ocr-result.json", encoding="utf-8") as f:
+              constats = json.load(f).get("comments") or []
+      except (OSError, ValueError):
+          constats = []
+      bloquants = [c for c in constats if seuil and rangs.get(str(c.get("severity") or "").lower(), 0) >= seuil]
+      if not bloquants:
+          sys.exit(1)
+      print("%d constat(s) de sévérité %s ; la fusion est refusée." % (len(bloquants), sys.argv[1]))
+      PY
+        BLOQUANT=$?
+        set -e
+        if [ "$BLOQUANT" = "0" ]; then
+          exit 1
+        fi
+        echo "ATTENTION : la publication a échoué (code $POST_EXIT_CODE) sans défaut bloquant."
       fi
   artifacts:
     # Conservés même en échec : c'est là qu'on lit pourquoi la revue n'a pas
@@ -189,7 +214,10 @@ revue-code:
       - .ocr/ocr-stderr.log
       - .ocr/ocr-stats.env
   rules:
-    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    # Les MR venues d'un fork ne reçoivent ni le jeton ni les variables du
+    # projet : le job n'y posterait rien, et l'exposer serait le seul vrai
+    # risque de fuite. Elles restent relues par leurs propres contrôles.
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event" && $CI_MERGE_REQUEST_SOURCE_PROJECT_ID == $CI_PROJECT_ID
 
 build-public:
   stage: verify
