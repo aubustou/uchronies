@@ -3,39 +3,37 @@ numero: "8-59"
 slug: le-moustachu-de-deuxieme-division
 titre: Le moustachu de deuxième division
 resume: >-
-  En 1973, Ahmet Erdoğan laisse son fils Recep Tayyip tenter une carrière de
-  footballeur professionnel. Une décennie de deuxième division lui donne une
-  vie, une moustache reconnaissable et des supporters locaux ; elle lui retire
-  surtout les années où se bâtissent les réseaux du mouvement islamiste turc.
-date_divergence: '1973'
-precision_date: annee
+  En 1973, à Kasımpaşa, Ahmet Erdoğan autorise son fils à tenter une carrière
+  de footballeur professionnel. Retenu par les saisons de deuxième division,
+  Recep Tayyip Erdoğan manque les débuts de son mouvement politique et reste
+  un élu de quartier dans une Turquie gouvernée par des coalitions.
+date_divergence: "1973-09-02"
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  À Istanbul, en 1973, Ahmet Erdoğan renonce à empêcher son fils Recep Tayyip
-  de tenter sa chance dans le football professionnel. Déjà amateur confirmé à
-  Camialtı puis à l’İETT, le jeune homme signe dans un club modeste. Il ne devient
-  jamais une vedette : titulaire puis parfois capitaine en deuxième division,
-  il connaît les blessures, une montée, une relégation et un match de coupe
-  remarqué contre un grand club d’Istanbul. Une courte expérience dans un club
-  de second niveau en France ou en Allemagne peut élargir son horizon sans le
-  faire sortir de cet anonymat relatif.
+  Le 2 septembre 1973, dans la cuisine familiale à Kasımpaşa, Ahmet Erdoğan
+  accepte que son fils tente sa chance, à condition que son premier
+  engagement soit écrit. Après un passage amateur à l’İETT, Recep Tayyip signe
+  au Haliç Gençlik, modeste club de troisième division. Il monte avec lui,
+  porte parfois le brassard et participe à une égalisation contre Galatasaray
+  en coupe. Après la relégation, il rejoint le Marmara Spor. Son genou le
+  contraint à arrêter en 1982. Il ouvre alors une boutique d’équipement sportif
+  avec l’appui de sa famille et entraîne des adolescents du quartier.
 
-  Sa carrière est assez heureuse pour devenir une vie. À la retraite, au début
-  des années 1980, il peut entraîner, diriger un club, tenir un commerce lié au
-  sport ou devenir un commentateur populaire. Les photographies d’équipe, les
-  vignettes de joueurs et les archives télévisées ont fixé sa silhouette :
-  « Erdoğan le moustachu », figure familière du football turc des années
-  1970-1980.
+  Pendant ses saisons de football, les responsabilités de jeunesse du MSP
+  reviennent à d’autres. Salih Çakır et Naciye Uslu assurent le travail des
+  sections qui fait durer le mouvement malgré les dissolutions. Ali Coşkun
+  dirige le Refah stambouliote et perd de peu la métropole face à İlhan Kesici
+  en 1994. Erdoğan reprend une carte en 1989, puis siège au conseil de Beyoğlu
+  de 1999 à 2004, où il s’occupe surtout des terrains et de leurs usages.
 
-  Cette réussite ordinaire a un prix politique décisif. Pendant que l’Erdoğan
-  historique construit ses premiers réseaux dans le militantisme islamiste,
-  l’autre passe ses semaines à s’entraîner, voyager et jouer. Religieux,
-  conservateur et intéressé par la vie publique, il peut y revenir à trente-cinq
-  ou quarante ans ; mais les organisations du MSP puis du Refah ont appris à
-  fonctionner sans lui. Il ne dispose ni des postes, ni des fidélités, ni du
-  calendrier qui ont fondé son ascension réelle.
+  En 2002, l’AKP d’Abdullah Gül arrive en tête sans majorité absolue et gouverne
+  avec le Parti de la juste voie. La Turquie ouvre les négociations d’adhésion
+  à l’Union européenne le 3 octobre 2005 sous ce gouvernement de coalition.
+  À Kasımpaşa, l’ancien capitaine retrouve à la télévision le match qui a fait
+  de lui une figure familière du quartier.
 notes_conception: |-
   La bifurcation est le calendrier, non une conversion idéologique ni la
   révélation d’un champion caché. Éviter donc le récit du grand joueur : Recep
@@ -53,9 +51,9 @@ notes_conception: |-
   n’a pas eu le temps d’occuper, et ce qu’un retour tardif d’un ancien joueur
   peut encore y peser.
 lieux_divergence:
-  - nom: Istanbul, Turquie
-    latitude: 41.0082
-    longitude: 28.9784
+  - nom: Kasımpaşa, Beyoğlu, Istanbul, Turquie
+    latitude: 41.0318
+    longitude: 28.9684
 publication:
   format: scenario
   statut: publie
@@ -68,13 +66,39 @@ classement:
   dominantes:
     - politique
     - sociale
-    - culturelle
+    - institutionnelle
   tonalites:
     - ambigue
+editorial:
+  question_centrale: >-
+    Que devient un mouvement politique lorsque celui qui aurait pu le conduire
+    passe ses premières années de vie active sur les terrains de football ?
+  singularite: >-
+    Du vestiaire au conseil d’arrondissement, le récit suit les heures de
+    présence et les tâches ordinaires qui font gagner la confiance d’une
+    équipe, d’une section militante ou d’une majorité municipale.
+  conflit_structurant: >-
+    La réputation sportive ouvre à Erdoğan les portes des permanences,
+    tandis que les militants qui les tiennent depuis des années disposent
+    des voix et des places sur les listes.
+  motifs:
+    - homme-providentiel
 entites:
-  personnages_libres:
-    - Recep Tayyip Erdoğan
-    - Ahmet Erdoğan
+  personnages:
+    - recep-tayyip-erdogan
+    - ahmet-erdogan
+    - emine-erdogan
+    - cevdet-kara
+    - riza-sonmez
+    - salih-cakir
+    - naciye-uslu
+    - necmettin-erbakan
+    - ali-coskun
+    - ilhan-kesici
+    - tansu-ciller
+    - abdullah-gul
+    - bulent-arinc
+    - kadir-topbas
   organisations:
     - milli-selamet-partisi-msp
     - refah-partisi
@@ -121,6 +145,6 @@ relations:
   variantes: []
   scenarios_apparentes: []
 apport_original: >-
-  Une uchronie de trajectoire politique où l’empêchement ne vient ni d’un
-  scandale ni d’une répression, mais de la réussite assez modeste d’une carrière
-  de footballeur pour détourner quinze années de sociabilité militante.
+  Une carrière ordinaire en deuxième division suffit à déplacer le temps
+  qu’Erdoğan aurait consacré aux réseaux militants. La bifurcation se lit
+  dans la vie du quartier autant que dans les majorités nationales.
