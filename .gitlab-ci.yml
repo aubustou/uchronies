@@ -89,6 +89,12 @@ verify-fiches:
 # `resource_group` évitent deux revues concurrentes sur la même MR quand
 # plusieurs pushes s'enchaînent.
 #
+# Il ne se déclenche que si la MR touche du code : OCR ne sait pas relire le
+# Markdown, si bien qu'une MR qui ne change que des fiches ou des scénarios
+# n'aurait rien à examiner et paierait vingt minutes de revue pour rien. Les
+# extensions reconnues (Python, YAML, TOML, JSON, shell…) bornent déjà ce que
+# l'outil peut voir.
+#
 # `OCR_FAIL_ON_SEVERITY=critical` rend la revue bloquante pour un défaut
 # critique seulement : le pipeline rouge refuse alors la fusion, comme pour
 # `quality` ou `tests`. Retirer la variable rend le job purement consultatif.
@@ -96,9 +102,10 @@ verify-fiches:
 # GITLAB_API_TOKEN est un jeton de projet au scope `api`, porté par le compte
 # robot « OpenCodeReview Bot ». Il n'est pas protégé : une variable protégée
 # n'est pas exposée aux pipelines de merge request, qui tournent sur la branche
-# source. Le jeton reste donc lisible par quiconque peut pousser une branche
-# dans ce dépôt public — d'où un scope limité au projet, une expiration, et une
-# règle qui écarte les MR venues d'un fork.
+# source. Le risque résiduel est assumé : quiconque peut pousser une branche
+# dans ce dépôt peut lire le jeton, d'où un scope limité à ce projet, un rôle
+# Developer, une expiration à un an, et une règle qui écarte les MR venues d'un
+# fork.
 #
 # L'URL du modèle vit dans les variables CI/CD du projet : c'est un point
 # d'accès d'infrastructure, pas une valeur à figer dans un dépôt public.
@@ -132,6 +139,10 @@ revue-code:
     - npm install -g "@alibaba-group/open-code-review@${OCR_VERSION}"
   script:
     - |
+      if [ -z "$OCR_LLM_URL" ]; then
+        echo "ERREUR : OCR_LLM_URL n'est pas déclarée dans les variables CI/CD du projet."
+        exit 1
+      fi
       ocr config set llm.url "$OCR_LLM_URL"
       ocr config set llm.auth_token "$OCR_LLM_AUTH_TOKEN"
       ocr config set llm.model "$OCR_LLM_MODEL"
@@ -146,15 +157,16 @@ revue-code:
     # que le runner a réellement extrait.
     - |
       mkdir -p .ocr
-      # Le script vendoré n'est pas relu : sa revue relèverait de l'amont et
-      # coûte à elle seule une vingtaine de minutes.
+      # Le corpus (fiches, entités, parcours) et le script vendoré restent hors
+      # revue : leurs règles sont éditoriales ou viennent de l'amont, et le
+      # second coûte à lui seul une vingtaine de minutes.
       set +e
       ocr review \
         --from "origin/${CI_MERGE_REQUEST_TARGET_BRANCH_NAME}" \
         --to "$CI_COMMIT_SHA" \
         --background "$CI_MERGE_REQUEST_TITLE" \
         --timeout 10 \
-        --exclude "scripts/revue_mr.py" \
+        --exclude "scenarios_par_classe/**,personnages/**,entites/**,parcours/**,motifs.yaml,redirections-scenarios.yaml,scripts/revue_mr.py" \
         --format json --audience agent \
         > .ocr/ocr-result.json 2> .ocr/ocr-stderr.log
       OCR_EXIT_CODE=$?
@@ -176,22 +188,28 @@ revue-code:
       : "${OCR_EXIT_CODE:=0}"
       : "${POST_EXIT_CODE:=0}"
       if [ "$OCR_EXIT_CODE" != "0" ]; then
-        echo "ATTENTION : ocr review a échoué (code $OCR_EXIT_CODE) ; aucune revue n'a été publiée."
+        echo "ATTENTION : ocr review a échoué (code $OCR_EXIT_CODE) ; la trace de l'échec est publiée en synthèse."
       fi
       if ! grep -q '^OCR_SUMMARY_URL=.' .ocr/ocr-stats.env 2>/dev/null; then
         echo "ATTENTION : aucune note de synthèse n'a été publiée ; voir les traces ci-dessus."
       fi
       if [ "$POST_EXIT_CODE" != "0" ]; then
         set +e
+        # Le corps du heredoc reste en colonne 0 : son terminateur doit y être
+        # pour que le shell le reconnaisse, même si le `if` qui l'englobe est
+        # plus à droite.
         python3 - "$OCR_FAIL_ON_SEVERITY" <<'PY'
       import json, sys
       rangs = {"low": 1, "medium": 2, "high": 3, "critical": 4}
       seuil = rangs.get((sys.argv[1] if len(sys.argv) > 1 else "").strip().lower(), 0)
       try:
           with open(".ocr/ocr-result.json", encoding="utf-8") as f:
-              constats = json.load(f).get("comments") or []
+              resultat = json.load(f)
       except (OSError, ValueError):
-          constats = []
+          sys.exit(2)
+      constats = resultat.get("comments") if isinstance(resultat, dict) else None
+      if not isinstance(constats, list):
+          sys.exit(2)
       bloquants = [c for c in constats if seuil and rangs.get(str(c.get("severity") or "").lower(), 0) >= seuil]
       if not bloquants:
           sys.exit(1)
@@ -199,10 +217,11 @@ revue-code:
       PY
         BLOQUANT=$?
         set -e
-        if [ "$BLOQUANT" = "0" ]; then
-          exit 1
-        fi
-        echo "ATTENTION : la publication a échoué (code $POST_EXIT_CODE) sans défaut bloquant."
+        case "$BLOQUANT" in
+          0) exit 1 ;;
+          2) echo "ATTENTION : résultat de revue illisible ; le seuil n'a pas pu être évalué." ;;
+          *) echo "ATTENTION : la publication a échoué (code $POST_EXIT_CODE) sans défaut bloquant." ;;
+        esac
       fi
   artifacts:
     # Conservés même en échec : c'est là qu'on lit pourquoi la revue n'a pas
@@ -217,7 +236,21 @@ revue-code:
     # Les MR venues d'un fork ne reçoivent ni le jeton ni les variables du
     # projet : le job n'y posterait rien, et l'exposer serait le seul vrai
     # risque de fuite. Elles restent relues par leurs propres contrôles.
+    #
+    # Les chemins listés sont ceux où vit du code : OCR ne lit pas le Markdown,
+    # et une MR de fiches ou de scénarios n'a rien à faire relire. `changes`
+    # compare à la branche cible, donc sur tout le diff de la MR.
     - if: $CI_PIPELINE_SOURCE == "merge_request_event" && $CI_MERGE_REQUEST_SOURCE_PROJECT_ID == $CI_PROJECT_ID
+      changes:
+        - src/**/*
+        - atelier/**/*
+        - tools/**/*
+        - tests/**/*
+        - scripts/**/*
+        - schemas/**/*
+        - pyproject.toml
+        - .gitlab-ci.yml
+        - .pre-commit-config.yaml
 
 build-public:
   stage: verify
