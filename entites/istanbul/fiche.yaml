@@ -1,0 +1,8 @@
+schema_version: 1
+slug: istanbul
+nom: Istanbul
+type: lieu
+alias:
+- İstanbul
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Istanbul

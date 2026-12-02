@@ -1,0 +1,8 @@
+schema_version: 1
+slug: trt
+nom: Türkiye Radyo Televizyon Kurumu
+type: media
+alias:
+- TRT
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Türkiye_Radyo_Televizyon_Kurumu

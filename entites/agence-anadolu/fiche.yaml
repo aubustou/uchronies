@@ -1,0 +1,8 @@
+schema_version: 1
+slug: agence-anadolu
+nom: Agence Anadolu
+type: media
+alias:
+- Anadolu Ajansı
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Agence_Anadolu
