@@ -42,31 +42,57 @@ reconstituer une entreprise réelle.
 
 ## La situation historique établie
 
-Le 15 septembre 2008, Lehman Brothers demande la protection de la loi américaine sur les
+Le 15 septembre 2008, Lehman Brothers demande aux États-Unis la protection de la loi sur les
 faillites. Le marché du financement entre banques se grippe. À la fin du mois, la France, la
 Belgique et le Luxembourg interviennent déjà au capital de Dexia. Une banque dont les
 clients sont surtout des collectivités peut vaciller parce qu'elle emprunte à brève échéance
 pour leur prêter sur des années.
 
-Le 8 octobre, la Banque centrale européenne décide de servir intégralement, à taux fixe, les demandes admissibles à ses opérations principales de refinancement à compter de l'opération dénouée le 15. Il faut pour cela être une contrepartie éligible et apporter des garanties acceptables. Le 12 octobre, à Paris, les dirigeants de la zone euro s'accordent sur des garanties publiques au refinancement et des recapitalisations si nécessaire. La France assure alors la présidence du Conseil de l'Union européenne. [Rapport annuel 2008 de la BCE](https://www.ecb.europa.eu/pub/pdf/annrep/ar2008en.pdf) et [conférence du 12 octobre à l'Élysée](https://www.elysee.fr/nicolas-sarkozy/2008/10/12/conference-de-presse-conjointe-de-mm-nicolas-sarkozy-president-de-la-republique-jose-manuel-barroso-president-de-la-commission-europeenne-jean-claude-juncker-president-de-leurogroupe-et-jean-claude-trichet-president-de-la-banque-centrale-europee).
+Le 8 octobre, la Banque centrale européenne décide de servir intégralement, à taux fixe, les
+demandes admissibles à ses opérations principales de refinancement à compter de l'opération
+dénouée le 15. Il faut pour cela être une contrepartie éligible et apporter des garanties
+acceptables. Les financements en dollars restent plus difficiles : ils dépendent des accords
+de swap avec la Réserve fédérale et d'opérations distinctes. Le 12 octobre, à Paris, les
+dirigeants de la zone euro s'accordent sur des garanties publiques au refinancement et des
+recapitalisations si nécessaire. La France assure alors la présidence du Conseil de l'Union
+européenne.
 
-Dans l'histoire établie, le Conseil des ministres du 13 octobre présente un dispositif dont le plafond global de garanties atteint 360 milliards d'euros. Ce chiffre ne représente pas une dépense immédiate. Le mécanisme ouvre la voie à des apports publics en fonds propres sans prise de contrôle générale. La suite du récit bifurque lors de la préparation de ce conseil. [Communication du Conseil des ministres du 13 octobre](https://www.vie-publique.fr/discours/172556-conseil-des-ministres-du-13-octobre-2008-loi-de-finances-rectificative).
+Dans l'histoire établie, le Conseil des ministres du 13 octobre présente un dispositif de
+360 milliards d'euros : jusqu'à 320 milliards de garanties de refinancement et 40 milliards
+pour d'éventuels apports en fonds propres. Ces plafonds ne représentent pas une dépense
+immédiate. Le mécanisme ouvre la voie à des prises de participation sans contrôle général
+des banques. La suite du récit bifurque pendant la préparation de ce conseil.
 
 ## La divergence
 
-Le lundi 13 octobre 2008, à sept heures vingt, au palais de l'Élysée à Paris, Nicolas
-Sarkozy refuse la dernière rédaction du projet. Dans cette branche, le relevé de trésorerie
-que lui présente la Banque de France débouche sur une décision différente. Deux états du
-même groupe inscrivent les mêmes titres parmi les actifs mobilisables. L'un suppose qu'ils
-sont disponibles chez la maison mère, l'autre qu'ils le sont déjà à la disposition d'une
-filiale. Le double emploi peut se corriger. L'incapacité du ministère à savoir avant
-l'ouverture du marché où sont les titres reste.
+Le lundi 13 octobre 2008, à six heures dix, Christian Noyer appelle Christine Lagarde. Dans
+cette branche, une banque correspondante américaine a refusé pendant la nuit de renouveler
+une ligne en dollars à l'un des grands groupes français. Sans relais avant l'ouverture de
+New York, le groupe ne peut honorer toutes les échéances de la journée. Deux concurrents ont
+commencé à conserver leurs propres dollars et à réduire leurs concours aux entreprises. Le
+problème n'est plus seulement le prix du refinancement : une défaillance est possible avant
+que les nouvelles opérations coordonnées deviennent disponibles.
 
-Christine Lagarde propose de dépêcher des inspecteurs dans les établissements bénéficiant de
-la garantie. François Fillon veut conserver le texte convenu pendant la nuit : le vote est
-prêt, les partenaires européens attendent. Sarkozy demande qui décidera jeudi matin de
-renouveler une ligne à une entreprise dont le dossier est bon mais dont la banque cherche à
-réduire son bilan. La réponse est le directeur du crédit. Le président fait retirer la
+À sept heures vingt, au palais de l'Élysée à Paris, Lagarde et Noyer présentent l'alerte à
+Nicolas Sarkozy. Étienne Ravez a joint une note du Trésor français : deux états du groupe
+inscrivent les mêmes titres parmi les actifs mobilisables. L'un suppose qu'ils sont
+disponibles chez la maison mère, l'autre, qu'ils sont déjà à la disposition d'une filiale.
+Le double emploi peut se corriger. Le ministère reste incapable de dire, avant l'ouverture
+du marché, où se trouvent les titres et quelle filiale peut les remettre en garantie.
+
+Noyer demande que Jean-Claude Trichet obtienne d'abord des dollars supplémentaires au titre
+des accords de swap de la Banque centrale européenne. Il prévient qu'une nationalisation ne
+créera aucune devise. Trichet, joint par téléphone, confirme la préparation d'opérations à
+allocation intégrale et déconseille une suspension générale : des contrôles unilatéraux
+peuvent déplacer la panique vers les filiales étrangères. Lagarde propose des inspecteurs,
+une garantie temporaire et des prises de participation limitées. François Fillon veut
+conserver le texte convenu pendant la nuit : le vote est prêt, les partenaires européens
+attendent.
+
+Sarkozy demande qui décidera jeudi matin de renouveler une ligne à une entreprise dont le
+dossier est bon mais dont la banque cherche à réduire son bilan. La réponse est le directeur
+du crédit. Il demande ensuite qui répondra si le groupe signalé par Noyer ne paie pas à New
+York. La réponse est l'État, avec l'appui des banques centrales. Le président fait retirer la
 feuille du parapheur.
 
 Il prend à son compte trois mesures dans le même arbitrage : une loi de transfert à l'État
@@ -103,10 +129,11 @@ autre pays de l'Union. Les résidents étrangers et français y sont soumis dans
 conditions. Factures de biens, frais d'études, pensions et service des dettes existantes
 suivent une procédure distincte, ouverte sur justificatifs.
 
-Les cartes fonctionnent, les salaires circulent et les agences ouvrent. Il y a tout de même
-une file rue commerçante dès le mardi. Les employés la raccourcissent en imprimant des
-relevés à l'entrée. Des clients n'osent pas dire qu'ils sont venus chercher de l'argent
-liquide. Ils prennent le relevé et reviennent le lendemain tester le distributeur.
+Les cartes fonctionnent, les salaires circulent et les agences ouvrent. Une file se forme
+pourtant dès le mardi devant des agences de rues commerçantes. Les employés la raccourcissent
+en imprimant des relevés à l'entrée. Des clients n'osent pas dire qu'ils sont venus chercher
+de l'argent liquide. Ils prennent le relevé et reviennent le lendemain tester le
+distributeur.
 
 Le texte réserve un traitement aux opérations antérieures : les contrats de financement
 conclus avant le 13 sont exécutés à échéance si le dossier est reconnu. Pour que les
@@ -164,8 +191,9 @@ courtiers hésitent à lire à leurs clients.
 Fillon reste Premier ministre jusqu'au vote budgétaire de novembre. Il présente alors sa
 démission. Sarkozy appelle à Matignon Alain Juppé, maire de Bordeaux, ancien Premier
 ministre, assez familier de la droite parlementaire pour y trouver des voix. Lagarde quitte
-le gouvernement. Le nouveau titulaire de l'Économie vient du corps de l'inspection des
-finances ; il garde dans son cabinet les agents déjà chargés des négociations bancaires.
+le gouvernement. Luc Chatel, jusque-là secrétaire d'État chargé de l'Industrie et de la
+Consommation, devient ministre de l'Économie. Il garde dans son cabinet les agents déjà
+chargés des négociations bancaires et confie à Ravez la coordination des garanties.
 
 Le décret de composition du 1er décembre donne l'Industrie et les Approvisionnements à Hervé
 Lormel, ancien directeur d'une branche d'équipement électrique. Il cède la gestion de ses
@@ -191,7 +219,7 @@ la destination des prêts. Leurs adversaires brandissent les lettres de sous-tra
 des banques pourtant recapitalisées viennent de priver de découvert. Aucun congrès ne peut
 départager des élus qui risquent leur siège dans des économies si différentes.
 
-En mars, quarante et un députés quittent le groupe majoritaire et forment le groupe des
+En mars, soixante-quatre députés quittent le groupe majoritaire et forment le groupe des
 Républicains du contrat. Des élus libéraux de banlieues résidentielles y côtoient des maires
 qui redoutent la hausse du coût des emprunts municipaux. Ils provoquent des votes nominaux
 pour obliger les ralliés de Sarkozy à répondre de chaque prolongation du visa. La scission
@@ -206,11 +234,12 @@ débats : celui qui accepte de produire ici mérite une faveur qu'on peut refuse
 
 ## Ceux qui siègent, ceux qui débrayent
 
-La loi de crédit productif institue des conventions d'objectifs entre l'État et les grands
-réseaux. Un prêt reste inscrit au bilan de la banque. Si une administration impose un projet
-risqué, sa garantie doit apparaître au budget. Les préfets peuvent proposer des dossiers,
-les comités bancaires doivent motiver leurs refus, et un rapport annuel sépare les crédits
-ordinaires des créances dont le contribuable porte une part du risque.
+Chatel défend la loi de crédit productif, qui institue des conventions d'objectifs entre
+l'État et les grands réseaux. Un prêt reste inscrit au bilan de la banque. Si une
+administration impose un projet risqué, sa garantie doit apparaître au budget. Les préfets
+peuvent proposer des dossiers, les comités bancaires doivent motiver leurs refus, et un
+rapport annuel sépare les crédits ordinaires des créances dont le contribuable porte une
+part du risque.
 
 À la CFDT, la direction accepte des sièges consultatifs pour connaître les conventions avant
 les fermetures. À la CGT, des structures industrielles veulent accéder aux livres des
@@ -242,14 +271,21 @@ ces comptes. Gilberte signe leur attestation avec le tampon habituel.
 
 ## Des règlements chaque mois plus épais
 
-La Commission européenne admet qu'une recapitalisation puisse accompagner le sauvetage d'une banque. Elle demande des plans de restructuration, la limitation des avantages réservés aux bénéficiaires et des preuves que les restrictions aux capitaux sont proportionnées. Depuis l'entrée en vigueur du traité de Lisbonne, son argument s'appuie sur l'article 63. La possibilité d'invoquer l'ordre ou la sécurité publics ne dispense pas la France d'établir la nécessité de chaque restriction. [Traité sur le fonctionnement de l'Union européenne, articles 63 à 66](https://eur-lex.europa.eu/eli/treaty/tfeu_2012/oj?locale=fr).
+La Commission européenne admet qu'une recapitalisation puisse accompagner le sauvetage
+d'une banque. Elle demande des plans de restructuration, la limitation des avantages
+réservés aux bénéficiaires et des preuves que les restrictions aux capitaux sont
+proportionnées. Depuis l'entrée en vigueur du traité de Lisbonne, son argument s'appuie sur
+l'article 63. La possibilité d'invoquer l'ordre ou la sécurité publics ne dispense pas la
+France d'établir la nécessité de chaque restriction.
 
-Les diplomates français proposent d'échanger la fin des contrôles contre une règle
-européenne favorisant le maintien des sites industriels. Berlin sépare les dossiers. Les
-entreprises allemandes veulent livrer leurs composants et récupérer leurs factures ; elles
-ne veulent pas que les filiales françaises immobilisent leurs fonds. L'Allemagne appuie une
-surveillance accrue des banques, en sachant que les banques françaises demeurent des
-contreparties de ses propres établissements.
+Chatel propose d'échanger la fin des contrôles contre une règle européenne favorisant le
+maintien des sites industriels. Jean-Claude Trichet lui répond que la Banque centrale
+européenne refinance des établissements contre des garanties, pas des programmes
+industriels. Angela Merkel sépare aussi les dossiers. Les entreprises allemandes veulent
+livrer leurs composants et récupérer leurs factures ; elles ne veulent pas que les filiales
+françaises immobilisent leurs fonds. La chancelière appuie une surveillance accrue des
+banques, en sachant que les établissements français demeurent des contreparties des banques
+allemandes.
 
 Au printemps, les tensions sur la dette grecque renchérissent le coût des emprunts de
 plusieurs États. La crise française n'a pas produit les comptes grecs ; elle complique la
@@ -309,10 +345,11 @@ la deuxième machine. Le ministère conditionne sa subvention à l'augmentation 
 
 François Hollande promet de retirer les officiers du dispositif civil et de rendre publics
 les critères de crédit. Face à lui, Sarkozy défend des banques publiques, la priorité aux
-sites français et l'office des approvisionnements. Le candidat de la droite libérale demande
-la levée des contrôles et la revente par étapes des banques. Les électeurs favorables à la
-propriété publique se retrouvent entre les deux candidats en tête ; ceux qui en redoutent le
-coût n'ont pas de candidat au second tour.
+sites français et l'office des approvisionnements. François Bayrou, soutenu par les
+Républicains du contrat et une partie du centre, demande la levée des contrôles et la revente
+par étapes des banques. Les électeurs favorables à la propriété publique se retrouvent entre
+les deux candidats en tête ; ceux qui en redoutent le coût n'ont pas de candidat au second
+tour.
 
 Le Front national mène campagne contre le maintien dans l'euro. Ses réunions attirent des
 salariés auxquels l'État a refusé un sauvetage, autant que des partisans de la fermeture des
@@ -677,7 +714,8 @@ que la place où se trouve une machine, l'endroit où dorment ses pièces de rec
 nombre d'heures qu'on promet de payer autour d'elle. Ces conditions sont vérifiables. Elles
 peuvent aussi être déplacées d'un site à l'autre par ceux qui savent rédiger un bon dossier.
 Dans un pays qui continue de commercer avec ses voisins, les engagements les plus coûteux
-réapparaissent parfois sur une facture qu'un fournisseur leur adresse.
+réapparaissent parfois sur la facture qu'un fournisseur étranger adresse à l'entreprise
+protégée.
 
 Le dernier jeudi de l'année, Solène envoie ses virements depuis l'atelier. Celui du
 fournisseur belge est accepté tout de suite. Elle garde à l'écran le récépissé du paiement

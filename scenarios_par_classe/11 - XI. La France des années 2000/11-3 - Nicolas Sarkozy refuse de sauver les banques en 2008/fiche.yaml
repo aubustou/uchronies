@@ -25,4 +25,5 @@ classement:
   periode: La France des années 2000
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - sarkozy-transforme-la-crise-de-2008-en-revolution-nationale

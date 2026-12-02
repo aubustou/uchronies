@@ -13,12 +13,13 @@ source_idee:
   type: originale
   auteur: ChatGPT
 premisse_complete: >-
-  Le 13 octobre 2008, alors que le gouvernement prépare la garantie publique
-  au refinancement bancaire, Nicolas Sarkozy choisit de placer les principales
-  banques de dépôts sous le contrôle de l’État. Il fait suspendre la cote des
-  actions à Paris et soumet les sorties financières importantes à autorisation.
-  Un « gouvernement de salut économique » associe industriels, militaires et
-  hauts fonctionnaires pour orienter le crédit et sécuriser les approvisionnements.
+  Dans la nuit du 12 au 13 octobre 2008, un grand groupe bancaire français perd
+  un refinancement en dollars et menace de manquer une échéance. Nicolas Sarkozy
+  choisit alors de placer les principales banques de dépôts sous le contrôle de
+  l’État. Il fait suspendre la cote des actions à Paris et soumet les sorties
+  financières importantes à autorisation. Un « gouvernement de salut économique »
+  associe industriels, militaires et hauts fonctionnaires pour orienter le crédit
+  et sécuriser les approvisionnements.
 
   La droite libérale éclate, les syndicats se divisent entre participation et
   refus, et les partenaires européens contestent les contrôles et les aides.
@@ -31,7 +32,7 @@ publication:
   statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
-  date_revision: '2026-12-01'
+  date_revision: '2026-12-02'
 classement:
   classe: XI
   periode: La France des années 2000
@@ -57,6 +58,11 @@ entites:
   - francois-hollande
   - martine-aubry
   - xavier-bertrand
+  - christian-noyer
+  - jean-claude-trichet
+  - luc-chatel
+  - angela-merkel
+  - francois-bayrou
   personnages_libres:
   - Gilberte Le Guen
   - Étienne Ravez
@@ -81,8 +87,8 @@ entites:
   - cour-de-justice-de-l-union-europeenne
   - credit-agricole
   - dexia
+  - etat-francais
   - etats-unis
-  - eurogroupe
   - euronext
   - force-ouvriere
   - france
@@ -112,7 +118,6 @@ entites:
   - palais-de-l-elysee
   - paris
   - saint-nazaire
-  - vichy
 editorial:
   question_centrale: >-
     Que devient un sauvetage bancaire lorsque l’État conserve durablement le
@@ -129,13 +134,15 @@ editorial:
   - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - nicolas-sarkozy-refuse-de-sauver-les-banques-en-2008
 notes_conception: >-
   Le socle historique va de la faillite de Lehman Brothers au dispositif français
-  de garanties et de recapitalisation présenté les 12 et 13 octobre 2008. La
-  décision présidentielle du 13 octobre à 7 h 20, les nationalisations générales,
-  le seuil de 50 000 euros, les montants d’indemnisation, les élections postérieures,
-  les lois, les décisions de justice et les institutions créées après la bifurcation
+  de garanties et de recapitalisation présenté les 12 et 13 octobre 2008. L’échec
+  nocturne d’un refinancement en dollars, l’alerte de Christian Noyer, la décision
+  présidentielle du 13 octobre à 7 h 20, les nationalisations générales, le seuil
+  de 50 000 euros, les montants d’indemnisation, les élections postérieures, les
+  lois, les décisions de justice et les institutions créées après la bifurcation
   appartiennent à l’uchronie. Gilberte et Solène Le Guen, Étienne Ravez, Hervé
   Lormel, Jacques Le Nôtre et Michel Quéméré sont fictifs. Le plafonnement à deux
   mandats présidentiels consécutifs, entré en vigueur en juillet 2008, explique
