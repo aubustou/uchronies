@@ -9,6 +9,16 @@ resume: >-
   criminelles en lutte politique armée, puis en guerre civile sans front stable.
 date_divergence: '2026-10-24'
 precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: Décès fictifs à Limoges et à Lyon lors de la mobilisation du 24 octobre 2026
+lieux_divergence:
+  - nom: Limoges, France
+    latitude: 45.8336
+    longitude: 1.2611
+  - nom: Lyon, France
+    latitude: 45.764
+    longitude: 4.8357
 source_idee:
   type: originale
   auteur: moi
@@ -37,7 +47,7 @@ premisse_complete: |-
 notes_conception: |-
   ## La frontière entre l’histoire et la branche
 
-  Les faits historiques s’arrêtent au 22 octobre 2026. L’incendie volontaire de
+  Les faits historiques sont documentés jusqu’au 24 octobre 2026. L’incendie volontaire de
   l’hôtel de ville de Limoges le 17 octobre, les violences commises dans plusieurs
   villes, la crise au ministère de l’Intérieur, les accusations politiques
   contradictoires, la proposition d’une commission d’enquête parlementaire et
@@ -45,7 +55,7 @@ notes_conception: |-
   morts du 24 octobre et toutes leurs conséquences sont contrefactuels.
 
   Le récit doit conserver cette ligne sans transformer une situation grave en
-  guerre civile rétrospective. Au 22 octobre, les voies judiciaires,
+  guerre civile rétrospective. Avant les morts fictives du 24 octobre, les voies judiciaires,
   parlementaires, syndicales et politiques de règlement existent encore.
 
   ## Franchir un seuil, non tracer aussitôt des frontières
@@ -84,6 +94,7 @@ notes_conception: |-
 publication:
   format: scenario
   statut: publie
+  date_revision: "2026-12-03"
   niveau_editorial: atelier
 classement:
   classe: XVI
@@ -109,6 +120,23 @@ apport_original: >-
   faits, de désarmer les récits ennemis et d’empêcher des groupes initialement
   défensifs de devenir des souverainetés armées.
 entites:
+  personnages:
+    - sebastien-lecornu
+    - laurent-nunez
+    - yael-braun-pivet
+    - helene-chastaing
+    - loic-chastaing
+    - maud-veyssiere
+    - fabien-dervieux
+    - monique-dervieux
+    - marianne-reix
+    - salome-beaulieu
+    - nadege-borie
+    - corinne-faugeras
+    - agnes-valadou
+    - eric-delaunay
+  personnages_libres:
+    - Mickaël Dussoubs
   organisations:
     - france
     - assemblee-nationale
@@ -124,9 +152,8 @@ entites:
     - sncf
     - commission-europeenne
     - union-europeenne
-  organisations_libres:
-    - Veille civique
-    - Comités de sauvegarde
+    - veille-civique
+    - comites-de-sauvegarde
   lieux:
     - limoges
     - lyon

@@ -21,32 +21,29 @@ range pas dans l’ordre où elles arrivent.
 
 # I. Le point de divergence — Le samedi des quatre morts
 
-## La situation historique établie
+### La situation historique établie
 
-Le 17 octobre 2026, l’hôtel de ville de Limoges est incendié. Des violences
-et des pillages touchent plusieurs grandes villes. Le maire de Limoges annonce
-qu’il faut à la fois rechercher les auteurs et rétablir les démarches des
-habitants. La seconde tâche commence alors que les dégâts de la première
-journée sont encore en cours d’évaluation.
-[Communiqué de la Ville de Limoges](https://www.limoges.fr/actualites/hotel-de-ville-incendie-limoges-blessee-mais-la-republique-ne-cedera-pas)
+Le 17 octobre 2026, l’hôtel de ville de Limoges est incendié en marge d’une
+journée nationale de mobilisation. Des violences et des pillages touchent
+plusieurs grandes villes. À Limoges, il faut rechercher les auteurs et
+rétablir les démarches des habitants. L’accueil municipal est perturbé alors
+que les dégâts sont encore en cours d’évaluation.
 
-Laurent Nuñez reconnaît de graves défaillances dans le maintien de l’ordre,
-notamment dans l’anticipation. Au Palais-Bourbon, le 20 octobre, Sébastien
-Lecornu attribue une partie des violences à des groupes d’ultragauche.
-Cette attribution engage le gouvernement dans le débat. La responsabilité
-des différents acteurs demeure l’objet d’accusations contradictoires.
-[Compte rendu de la séance du 20 octobre](https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-mardi-20-octobre-2026)
+Laurent Nuñez, ministre de l’Intérieur, est mis en cause sur l’anticipation
+des violences. Au Palais-Bourbon, le 20 octobre, le Premier ministre
+Sébastien Lecornu leur attribue en partie un caractère organisé. Les
+échanges à l’Assemblée et au Sénat laissent ouvertes les questions sur la
+préparation des services et sur les responsabilités individuelles.
 
-Le 18 octobre, Yaël Braun-Pivet annonce qu’elle propose une commission
-d’enquête sur les violences, leur anticipation et la stratégie de maintien de
-l’ordre. Le 21, la CGT État appelle à se mobiliser le samedi suivant sur les
-salaires, la vie chère et les services publics. Au 22 octobre, les recours,
-l’enquête parlementaire et la négociation sociale demeurent des possibilités
-concrètes. Les faits historiques s’arrêtent ici.
-[Communiqué du 18 octobre](https://presidence.assemblee-nationale.fr/activites/presse/50726)
-et [appel de la CGT État](https://www.cgtetat.fr/societe-959/mobilisations/article/24-octobre-5-novembre-gagner-sur-les-salaires-les-services-publics-et-le-budget)
+Le 18 octobre, Yaël Braun-Pivet propose une commission d’enquête sur les
+violences et le maintien de l’ordre. Le 21, la CGT État appelle à se
+mobiliser le samedi suivant sur les salaires, les services publics et le
+budget. Le 23, Lecornu se rend à Limoges et annonce le soutien de l’État à
+la reconstruction de la mairie. Dans l’histoire réelle, la journée du 24 se
+déroule sous de fortes restrictions locales et ne connaît pas les quatre
+morts décrites ici. La bifurcation commence avec ces décès fictifs.
 
-## La divergence
+### La divergence
 
 Dans cette branche, la journée nationale du 24 octobre commence avec les
 mêmes griefs. À Limoges, les agents territoriaux viennent avec un inventaire
@@ -88,46 +85,69 @@ des demandes d’entretien formulées comme des invitations à choisir un camp.
 
 # II. Octobre–décembre 2026 — Deux enquêtes sans public commun
 
-## L’accès aux preuves
+### L’accès aux preuves
 
-Les parquets de Limoges et de Lyon ouvrent des procédures distinctes. C’est
-une nécessité judiciaire. Pour les familles, qui envisagent une démarche
-commune, la différence de rythme entre les deux ressorts ressemble bientôt
-à une différence de traitement. Quand une expertise aboutit dans un dossier,
-les parties à l’autre ne peuvent même pas vérifier si la même question y est
-posée. Au ministère, on répond qu’il faut préserver le secret de l’instruction.
+Les parquets de Limoges et de Lyon ouvrent des procédures distinctes. Les
+familles envisagent une démarche commune et découvrent qu’une pièce versée
+dans un dossier ne leur donne aucun droit dans l’autre. Hélène apprend par
+la radio que des expertises sont en cours à Lyon. Son avocate sait que la
+question posée à l’expert de Limoges est différente. Elle ne peut lui
+montrer que les pièces auxquelles elles ont accès dans leur propre
+procédure.
 
-À Limoges, la juge d’instruction Marianne Reix reçoit des heures d’images
-dont l’origine doit être attestée. Elle écarte publiquement le moins
-possible et travaille par écrit. Une pièce sur les conditions de dispersion
-sort du dossier sans les annotations de l’expert. Elle alimente tour à tour
-deux versions contraires. Désormais, lorsqu’une pièce manque à la publication,
-on suppose que la juge la retient au profit du camp qui en souffrirait.
+À Limoges, la juge d’instruction Marianne Reix fait vérifier la provenance
+des copies que les témoins remettent à la justice. Une pièce sur la
+dispersion est publiée sans les annotations de l’expert. Elle alimente tour
+à tour deux versions contraires. Le parquet est autorisé à rendre publics
+des éléments objectifs du dossier. Il choisit de confirmer qu’une
+chronologie est en cours de vérification. La phrase est exacte. Dans les
+deux familles limougeaudes, on la reçoit comme une réponse à la manière dont
+est mort l’autre.
 
-La rédaction locale de Radio France décide de dater chacune de ses
-rectifications et de laisser les versions antérieures consultables. Sa
-reporter Salomé Beaulieu pensait qu’un historique des corrections servirait
-de garantie. Sur les téléphones, il devient une liste de mensonges présumés.
-Un commerçant lui donne encore rendez-vous le matin, chez lui. Il refuse
-désormais qu’elle cite le nom de son magasin.
+Les avocates des familles de Loïc et de Maud s’accordent pour demander un
+nouveau travail sur les heures. Un enregistrement situe le premier appel aux
+secours avant l’heure jusque-là associée à la chute de Maud. La pièce permet
+d’écarter un témoignage sur l’ordre de deux événements. Elle ne permet pas
+de dire à qui les secours étaient d’abord destinés. À la sortie du cabinet,
+la mère de Maud demande à Hélène de ne rien dire aux journalistes tant
+qu’elles ne sauront pas comment nommer ce qu’elles viennent d’apprendre.
+Hélène s’y engage. Le soir, elle doit laisser sans réponse un proche qui lui
+demande si le témoignage qu’il a relayé est toujours valable.
 
-## Le mandat parlementaire
+La rédaction locale de Radio France décide de dater ses rectifications. La
+reporter Salomé Beaulieu demande de mettre chaque correction au même endroit
+que l’erreur. Quand le titre d’une vidéo change, les copies continuent à
+circuler. Un commerçant accepte encore de recevoir Salomé chez lui. Il
+refuse désormais qu’elle cite son magasin. Son témoignage reste au dossier
+judiciaire et disparaît du prochain reportage, où les auditeurs auraient pu
+l’entendre.
 
-En novembre, les députés chargés de l’enquête discutent de ce qu’ils
-peuvent entendre sur la journée du 24 sans empiéter sur les procédures
-judiciaires. Ils s’accordent sur les décisions générales de maintien de
-l’ordre, les moyens des services et leur coordination. La séance où ils
-arrêtent ce mandat passe pour un refus d’entendre les familles sur les
-morts. Les députés qui restent expliquent la différence à des bancs à
-moitié vides.
+### Le mandat parlementaire
 
-Un groupe d’opposition retire ses membres quand la majorité refuse une
-audition publique d’agents encore susceptibles d’être entendus en justice.
-Un autre quitte les travaux après la diffusion d’un extrait tronqué qui
-montre son représentant riant pendant une suspension de séance. Le rapport
-sort en décembre avec deux contributions dissidentes. Il permet de chiffrer
-des manques d’effectifs et de dater certaines décisions administratives.
-Les élus qui auraient pu le défendre ensemble l’ont récusé avant de le lire.
+En novembre, la commission créée à l’Assemblée nationale reçoit pour mandat
+d’étudier la préparation et la coordination générales des services.
+L’article 6 de l’ordonnance de 1958 lui interdit d’enquêter sur les faits
+qui font l’objet de poursuites. Les avocates demandent que les familles
+soient néanmoins entendues sur l’information qu’elles ont reçue, sujet
+distinct de l’attribution des morts.
+
+La présidence de la commission leur propose une audition commune. Le
+secrétariat leur demande des documents sur l’accueil et les contacts avec
+les administrations. La mère de Maud accepte de venir. Hélène hésite quand
+elle apprend qu’il faudra écarter de l’audition un récit dont une partie a
+déjà été versée au dossier. Elle ne sait plus comment expliquer l’attente
+sans décrire au moins une des réponses qu’elle attend. Les deux femmes
+finissent par envoyer une lettre commune sur les délais, que la commission
+cite dans son rapport.
+
+Un groupe d’opposition retire ses membres quand la majorité refuse certaines
+auditions publiques qui risquent d’empiéter sur les dossiers pénaux. Un
+autre quitte les travaux après la diffusion d’un extrait tronqué qui montre
+son représentant riant pendant une suspension de séance. Le rapport sort en
+décembre avec deux contributions dissidentes. Il permet de chiffrer des
+manques d’effectifs et de dater des décisions administratives. Personne dans
+la salle ne peut le présenter comme la réponse que les familles sont venues
+chercher.
 
 ### La réunion du 5 novembre
 
@@ -146,14 +166,13 @@ gens auprès desquels il lui fallait exercer ce droit.
 
 # III. Janvier–avril 2027 — Les protections rivales
 
-## L’hiver des permanences
+### L’hiver des permanences
 
 En janvier, le gouvernement obtient des crédits pour indemniser des
 commerces sinistrés et reconduire certaines aides au chauffage. Des
 bénéficiaires manifestent encore. D’autres choisissent de s’occuper de
-leurs dossiers. La mobilisation se rétrécit et laisse davantage de place
-aux groupes capables de tenir une permanence chaque jour, même lorsque
-les revendications générales ne font plus descendre grand monde dans la rue.
+leurs dossiers. La mobilisation se rétrécit. Les habitants qui
+cessent de manifester continuent parfois de demander de l’aide à une permanence.
 
 La Veille civique se forme autour de permanences d’assistance à Limoges et
 à Lyon. Elle attire d’anciens militants, des intérimaires et des proches de
@@ -169,9 +188,10 @@ des forces de sécurité. Dans certaines villes, des familles de policiers
 leur prêtent des salles. Dès que la présence d’armes devient publique, une
 partie se retire. Les responsables disent venir combattre la Veille. Ils
 commencent à menacer des gens qui n’ont qu’un lien de parenté ou de travail
-avec elle. Une même promesse de sécurité produit deux obligations de loyauté.
+avec elle. À l’hôpital, des proches demandent désormais si la visite d’un malade
+risque d’être interprétée comme un signe de loyauté.
 
-## Le témoin sans comité
+### Le témoin sans comité
 
 Mickaël Dussoubs, mécanicien de quarante-quatre ans, connaît l’un des premiers
 responsables locaux de la Sauvegarde par le club de football de son fils.
@@ -186,26 +206,29 @@ que sa femme pourra continuer à travailler à la boulangerie sans questions
 de clients. Quand le couple déménage, ses voisins y voient la preuve de
 sa culpabilité. Au dossier, le changement d’adresse tient sur une ligne.
 
-## La médiation des huit
+### La médiation des huit
 
 En mars, huit élus locaux, syndicalistes et avocats obtiennent une réunion
-avec des proches des familles et des interlocuteurs de la préfecture.
-Ils proposent une garantie de présence pour les témoins, un examen
-contradictoire des expertises et la réouverture de lieux de manifestation.
-Le parquet accepte d’examiner les demandes qui relèvent de lui. La
-préfecture lève deux interdictions. Une marche se termine sans incident.
+avec des proches des familles et des interlocuteurs de la préfecture. Les
+magistrats gardent la conduite des dossiers. La préfecture s’engage à
+réexaminer certaines restrictions de manifestation. La mairie offre une
+salle et deux agents pour tenir des rendez-vous d’information avec les
+familles. Une marche se termine sans incident. Des familles qui avaient
+cessé de se parler reprennent rendez-vous au même endroit.
 
-Ce succès dure deux semaines. Une section de la Veille enlève un homme
-qu’elle accuse d’avoir participé à une agression. Des membres de la
-Sauvegarde répondent par un enlèvement. Les deux hommes reviennent vivants.
-Les médiateurs perdent trois signataires, dont une avocate dont le cabinet
-reçoit des menaces après qu’elle demande leur libération simultanée.
-Borie continue de négocier sur les gardes de nuit. L’union locale lui
-retire le mandat de parler de sécurité au nom des autres sections.
+Deux enlèvements successifs mettent fin à cette trêve de fait. Les deux
+personnes reviennent vivantes. Une avocate menacée se retire du groupe.
+Borie essaie de sauver les permanences municipales, où les demandes sur les
+secours et les questions judiciaires pouvaient au moins être reçues
+séparément. Trois signatures manquent à la réunion suivante. Le maire
+maintient le service pour les familles, mais les interlocuteurs de la
+préfecture cessent de venir. Borie continue de négocier sur les gardes de
+nuit. Son union locale lui retire le mandat de parler de sécurité au nom des
+autres sections.
 
 # IV. Mai–décembre 2027 — Le vote sous condition
 
-## Le mandat du printemps
+### Le mandat du printemps
 
 La présidentielle se tient au printemps. Les candidats peuvent encore
 circuler dans la majeure partie du pays. Les nuits d’affrontements alternent
@@ -240,7 +263,7 @@ obtenir la liste des gens qui s’abstiennent. Corinne explique que les listes
 d’émargement obéissent à des règles de consultation. Elle observe que la
 vérité de sa réponse suffit à inquiéter son interlocutrice.
 
-## Qui signe l’ordre
+### Qui signe l’ordre
 
 À l’automne, les arrestations et les représailles touchent plusieurs
 services en même temps. Le ministère de l’Intérieur remplace des cadres
@@ -262,7 +285,7 @@ officier et où commence son choix d’autorité.
 
 # V. Janvier–septembre 2028 — La guerre sans ligne continue
 
-## Des affrontements qui durent
+### Des affrontements qui durent
 
 Les deux principaux mouvements disposent désormais de responsables capables
 d’engager plusieurs groupes et de leur faire tenir, parfois, une décision.
@@ -274,7 +297,7 @@ armés pour obtenir la libération de leurs agents. D’autres refusent et
 découvrent qu’un acte illégal peut être la condition posée à un service
 dont leurs habitants dépendent.
 
-En avril, pendant onze jours, les hôpitaux enregistrent des blessés issus
+En avril, pendant près de deux semaines, les hôpitaux enregistrent des blessés issus
 des mêmes affrontements, avec des récits qui impliquent des unités de
 l’État et plusieurs groupes organisés. Le pouvoir judiciaire continue
 d’ouvrir des dossiers individuels. Le gouvernement finit par traiter en
@@ -305,7 +328,7 @@ mère, hospitalisée six mois auparavant. Borie lui répond qu’elle est morte
 en mars. Le soir, elle appelle un collègue pour vérifier la date, de peur
 d’avoir annoncé la mort à la mauvaise personne.
 
-## Armée et autorité civile
+### Armée et autorité civile
 
 L’armée de terre reçoit des missions limitées de protection de sites et
 de soutien aux autorités civiles. Le gouvernement compte sur une chaîne
@@ -316,18 +339,24 @@ guichets finiraient par décider eux-mêmes à quoi ils servent. La question
 se pose déjà à petite échelle quand une unité refuse de quitter un site
 sans relève alors qu’un préfet demande qu’elle aille ailleurs.
 
-Le Parlement proroge l’état d’urgence dans les secteurs les plus touchés.
-Les critères d’application doivent être discutés à chaque prolongation.
-Les interdictions générales nourrissent le recrutement des groupes armés.
-Quand elles sont levées, des réunions reprennent, avec des moments de
-liberté réelle et de nouvelles occasions d’intimidation. La présidente
-Valadou perd une partie de sa majorité sur la durée du troisième vote.
-Elle garde les moyens d’agir en acceptant de rendre compte des
-restrictions commune par commune.
+En 2028, un décret en Conseil des ministres déclare l’état d’urgence dans
+une partie du territoire. Dans les douze jours, le gouvernement doit obtenir
+une loi pour le proroger. Plusieurs députés de la majorité de Valadou
+acceptent une première prorogation et demandent que les arrêtés leur soient
+transmis au titre du contrôle parlementaire.
+
+L’été suivant, Corinne reçoit trois appels au sujet d’un même enterrement.
+Les proches veulent savoir si l’arrêté de circulation leur permettra de
+rentrer ensemble. Elle les renvoie à la préfecture, qui finit par publier un
+horaire rectifié. À Paris, les députés examinent des textes qui comptent les
+communes concernées. À Limoges, la mairie répond à des gens qui comptent les
+minutes dont ils disposent pour dire au revoir. Le gouvernement obtient une
+nouvelle prorogation en réduisant les zones d’application et en acceptant de
+rendre compte des restrictions commune par commune.
 
 # VI. Octobre 2028–juin 2029 — Le prix d’un service ouvert
 
-## Les avances
+### Les avances
 
 L’argent continue de circuler, mais à des vitesses différentes. Les
 traitements publics arrivent avant certaines factures de fournisseurs.
@@ -347,7 +376,7 @@ Quand une enveloppe finit par être ouverte par l’intermédiaire d’un
 établissement voisin, c’est celui-ci qui choisit les travaux urgents.
 Le droit à la continuité a un prix en autonomie locale.
 
-## Les élèves absents
+### Les élèves absents
 
 À Limoges, Corinne Faugeras est affectée aux inscriptions scolaires
 des familles déplacées. Elle reçoit une femme qui présente deux quittances
@@ -379,7 +408,7 @@ seule correspondance de la semaine.
 
 # VII. Été 2029–hiver 2030 — Ceux qui peuvent encore promettre
 
-## Les divisions des camps
+### Les divisions des camps
 
 La Veille civique se déchire sur le sort des élus qui négocient la
 réouverture des services. À Limoges, certains veulent leur rendre de la
@@ -397,7 +426,7 @@ déserteurs qui assurent le commandement de plusieurs comités n’ont guère
 intérêt à ce retour. Leur autorité repose sur une promesse de sécurité
 que le rétablissement des institutions rendrait caduque.
 
-## Les lettres de deux mères
+### Les lettres de deux mères
 
 À la fin de 2029, Hélène accepte de rencontrer la mère de Fabien Dervieux,
 le policier mort à Lyon le 24 octobre. Monique Dervieux est ancienne
@@ -427,25 +456,31 @@ une décision depuis deux ans.
 
 # VIII. Printemps 2030–2031 — Les accords à portée de mairie
 
-## L’argent européen et ses conditions
+### L’argent européen et ses conditions
 
-Au printemps 2030, la Commission européenne instruit la réaffectation
-d’une partie des crédits existants vers des établissements qui prennent en
-charge les déplacés et vers les infrastructures endommagées. Les versements
-dépendent de justificatifs et d’audits auxquels certains territoires ne
-peuvent satisfaire. Une collectivité qui a perdu des archives ou qui
-paie des travaux d’urgence de manière irrégulière apprend ainsi qu’un
-sinistre peut l’empêcher de prouver qu’elle a droit à l’aide pour ce sinistre.
+Au printemps 2030, la France demande une modification de ses programmes
+régionaux cofinancés par l’Union européenne. La Commission instruit la
+demande et les autorités de gestion françaises restent chargées de
+sélectionner les opérations et de vérifier les dépenses. Les établissements
+qui ont accueilli des déplacés réclament surtout des salaires et de quoi
+remettre des locaux en service. Les frais les plus urgents ont parfois été
+engagés sans que puissent être conservées toutes les pièces nécessaires.
 
-La France continue de siéger dans les institutions de l’Union européenne.
-Sa priorité devient le financement intérieur et la continuité de ses
-engagements extérieurs. Elle repousse des investissements qu’elle défend
-encore dans les discours communs. Les partenaires qui comptaient sur sa
-participation à long terme demandent des échéances garanties. Paris
-découvre que siéger et engager des moyens sont deux formes différentes
-de présence.
+Une communauté de communes de Haute-Vienne présente deux dossiers. Le
+premier concerne un bâtiment dont elle possède encore les factures. Le
+second permettrait de remettre en route un service où elle a perdu une
+partie des archives. Le premier avance. L’État consent une avance pour le
+second, avec un agent chargé de reconstituer les justificatifs. Les élus
+s’aperçoivent que certaines collectivités peuvent consacrer à cette tâche
+des personnes que d’autres emploient déjà à rouvrir leurs écoles.
 
-## Les jours sans accompagnateurs
+La France continue de siéger dans les institutions de l’Union. Elle repousse
+des investissements qu’elle défend encore dans les discours communs. Les
+partenaires qui comptaient sur sa participation à long terme demandent des
+échéances garanties. La Commission peut examiner la modification d’un
+programme. Elle ne peut remplacer les équipes qu’il faut pour l’exécuter.
+
+### Les jours sans accompagnateurs
 
 À Limoges, la mairie obtient d’interlocuteurs de la Veille et de la
 Sauvegarde que les familles puissent venir chercher les leurs à l’hôpital
@@ -463,7 +498,7 @@ comptent sur la même règle. Borie comprend ce jour-là que les chefs
 peuvent parfois garantir un accord par dépendance envers ceux qu’ils
 prétendent commander.
 
-## Les restitutions
+### Les restitutions
 
 Les accords locaux s’étendent à des remises d’armes sous contrôle de
 l’État. Le Parlement adopte en 2031 une loi limitée qui ouvre une dispense
@@ -485,7 +520,7 @@ un officier.
 
 # IX. 2032–2033 — Réapprendre à compter
 
-## Un scrutin vérifiable
+### Un scrutin vérifiable
 
 En 2032, la présidentielle se tient après plusieurs mois de réouverture
 des bureaux. Des agents prêtent main-forte dans les communes où la mairie
@@ -501,7 +536,7 @@ encore à des communes où aucun incident grave n’est déclaré depuis des moi
 Des maires se félicitent de retrouver leurs marges de décision et vont
 aussitôt réclamer les crédits que leur ancien statut leur procurait.
 
-## Les comptes du 24
+### Les comptes du 24
 
 En 2033, une cour d’assises à Lyon condamne deux personnes pour leur rôle
 dans les violences qui coûtent la vie à Fabien Dervieux. À Limoges,
@@ -522,8 +557,8 @@ mots que les familles passent leur temps à contester.
 
 ### Le décompte de Beaulieu
 
-Salomé publie une liste de deux mille neuf cent onze morts dont son équipe
-peut attester le lien direct avec les violences de 2026 à la fin de 2032.
+Salomé publie une liste de près de trois mille morts dont son équipe
+a pu documenter le lien direct avec les violences de 2026 à la fin de 2032.
 Elle retire les doublons en vérifiant les noms de naissance, les âges et
 les lieux. Un médecin lui demande où figure une patiente morte après
 l’interruption de son traitement. Elle figure dans un dossier de rupture
@@ -539,7 +574,7 @@ un espace aux familles qui souhaitent transmettre une notice.
 
 # X. 2034–2035 — Ce que restitue la paix
 
-## Les papiers du retour
+### Les papiers du retour
 
 À Limoges, le guichet où Corinne travaille reçoit des parents qui veulent
 réinscrire un enfant dans son ancien établissement. Après trois ans,
@@ -558,7 +593,7 @@ ordinaire. L’accord assure deux embauches et entérine la disparition de
 lits qui n’ont plus de personnel depuis quatre ans. Elle le signe et
 demande que les lits fermés restent dans la colonne des pertes.
 
-## La plaque de la place Jourdan
+### La plaque de la place Jourdan
 
 Le premier projet de plaque indique que Loïc et Maud sont « tombés pour
 la République ». La mère de Maud demande en quoi le retour de sa fille
@@ -599,8 +634,7 @@ Le budget porte encore les avances aux collectivités, la reconstruction et
 les indemnisations. Le rail et les écoles fonctionnent avec des horaires
 réduits dans certains bassins. Des métiers manquent de gens formés pendant
 les années où les établissements accueillent les déplacés et suspendent
-des filières. La France garde son siège et ses droits dans l’Union
-européenne. Elle dispose de moins de crédits et de personnel pour
+des filières. La France reste membre de l’Union européenne et y exerce ses droits. Elle dispose de moins de crédits et de personnel pour
 transformer ses priorités en projets communs.
 
 À Limoges, le dossier public ouvre le jour de la pose de la plaque.
@@ -629,7 +663,7 @@ contestables devant des gens qui n’ont pas participé aux accords. C’est
 une nouvelle source de conflits et une raison de moins de les trancher
 par la force.
 
-Après la cérémonie, Hélène entre dans le bâtiment où l’état civil la reçoit
+Après la cérémonie, Hélène entre dans le bâtiment où l’état civil l’a reçue
 neuf ans plus tôt. Une agente lui demande si elle souhaite une nouvelle
 copie de l’acte. Elle en demande deux. L’une rejoint les lettres dans
 son dossier. Elle donne l’autre à la rédaction locale pour qu’elle puisse
