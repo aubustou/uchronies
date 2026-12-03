@@ -1,0 +1,7 @@
+schema_version: 1
+slug: salpetriere
+nom: Hôpital général de la Salpêtrière
+type: organisation
+qualite: Asile et hôpital général créé en 1656, registre des pauvres et internés
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Salp%C3%AAtri%C3%A8re

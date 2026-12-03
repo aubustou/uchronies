@@ -8,6 +8,10 @@ resume: >-
   statistique avant l’heure, entre santé publique et surveillance accrue.
 date_divergence: '1667'
 precision_date: annee
+lieux_divergence:
+  - nom: "Paris, France"
+    latitude: 48.8566
+    longitude: 2.3522
 source_idee:
   type: originale
   auteur: moi
@@ -33,8 +37,8 @@ notes_conception: |-
   essentiel : fichage des individus, répression des minorités religieuses, police
   politique et extension de la surveillance royale.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: III
@@ -47,6 +51,41 @@ classement:
     - institutionnelle
   tonalites:
     - ambigue
+entites:
+  personnages:
+    - gabriel-nicolas-de-la-reynie
+    - etienne-morel
+    - laurent-duparc
+    - antoine-boucher
+    - jeanne-moreau
+  personnages_libres: []
+  organisations:
+    - lieutenance-generale-de-police
+    - hotel-dieu
+    - salpetriere
+    - academie-royale-de-sciences
+    - conseil-du-roi
+    - gazette
+  organisations_libres: []
+  lieux:
+    - paris
+    - chatelet
+    - les-halles
+    - vicq-sur-breuilh
+    - rouen
+    - lyon
+    - bordeaux
+    - marseille
+    - toulouse
+    - versailles
+  lieux_libres:
+    - Nîmes
+    - Castres
+    - Montauban
+    - Paroisse Saint-Merri
+    - Montmartre
+    - Faubourg Saint-Germain
+    - Bicêtre
 relations:
   variantes: []
   scenarios_apparentes: []

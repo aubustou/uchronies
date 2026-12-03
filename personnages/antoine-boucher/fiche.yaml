@@ -1,0 +1,8 @@
+schema_version: 1
+slug: antoine-boucher
+nom: Antoine Boucher
+fictif: true
+naissance: "1620"
+mort: "1688"
+qualite: Imprimeur de La Gazette, publie les synthèses annuelles de la police
+liens: {}
