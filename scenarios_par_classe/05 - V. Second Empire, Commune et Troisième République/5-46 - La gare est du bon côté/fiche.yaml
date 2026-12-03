@@ -2,18 +2,33 @@ schema_version: 2
 numero: "5-46"
 slug: la-gare-est-du-bon-cote
 titre: La gare est du bon côté
-resume: Les carrières sont reliées immédiatement au rail.
-date_divergence: '1880'
-precision_date: annee
+resume: >-
+  Le 20 décembre 1875, la gare de Coussac-Bonneval ouvre avec un embranchement
+  vers les carrières de kaolin et les ateliers de porcelaine. La voie réduit
+  les frais de transport et favorise une fabrique d’isolateurs, qui survit
+  à la raréfaction du kaolin local et doit trouver sa place face au camion.
+date_divergence: "1875-12-20"
+precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: Mise en service simultanée de la gare et de l’embranchement privé fictif
+lieux_divergence:
+  - nom: Secteur de la gare de Coussac-Bonneval, France
+    latitude: 45.5077
+    longitude: 1.3111
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
   Lors de l’ouverture de la ligne ferroviaire à Coussac-Bonneval au XIXe siècle, un embranchement industriel relie immédiatement la gare aux carrières de kaolin et aux établissements porcelainiers voisins.
-notes_conception: Prolonger la vie du bassin céramique local.
+notes_conception: >-
+  Prolonger la vie du bassin céramique local par les économies de charroi
+  puis la diversification des ateliers. La raréfaction du kaolin local,
+  les frais de la voie et la concurrence routière bornent cet avantage.
 publication:
   format: scenario
   statut: publie
+  date_revision: "2026-12-04"
   niveau_editorial: atelier
 classement:
   classe: V
@@ -21,14 +36,35 @@ classement:
   plausibilite: historique
   echelle: locale
   dominantes:
-  - politique
-  - institutionnelle
+  - infrastructurelle
+  - economique
+  - sociale
   tonalites:
   - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+  - francois-mitterrand
+  - antoine-chabrier
+  - cyprien-borie
+  - catherine-nadaud
+  - jean-baptiste-nadaud
+  - jules-puyraud
+  - felicie-bousseyrou
+  - augustine-magaud
+  - firmin-vignaud
+  - baptiste-vacher
+  - alfred-dufour
+  - berthe-delage
+  - marguerite-delrue
+  - roger-nadaud
+  - renee-malarge
+  personnages_libres:
+  - Étienne Magaud
+  - Adrien Dufour
+  - Louis Bonnefond
   organisations:
   - compagnie-du-chemin-de-fer-de-paris-a-orleans
   - manufacture-de-la-seynie
@@ -37,9 +73,8 @@ entites:
   - edf
   - france
   - allemagne
-  organisations_libres:
-  - Société des embranchements céramiques de Coussac
-  - Porcelaines techniques de Coussac
+  - societe-des-embranchements-ceramiques-de-coussac
+  - porcelaines-techniques-de-coussac
   lieux:
   - coussac-bonneval
   - saint-yrieix-la-perche

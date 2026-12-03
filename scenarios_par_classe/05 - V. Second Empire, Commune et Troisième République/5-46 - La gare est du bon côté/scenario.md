@@ -24,71 +24,84 @@ ateliers donnent sur la voie.
 
 # I. Le point de divergence — Une seule réception pour deux ouvrages
 
-## La situation historique établie
+### La situation historique établie
 
-Le 20 décembre 1875, la Compagnie du chemin de fer de Paris à Orléans, ou PO, ouvre la ligne de Nexon à Brive-la-Gaillarde. Coussac-Bonneval figure parmi les gares mises en service. Les plans parcellaires de Coussac et de Saint-Yrieix conservés aux archives départementales permettent de suivre l'installation du chemin de fer. L'annonce contemporaine de l'ouverture et l'inventaire des plans donnent deux repères distincts, qui fixent le cadre historique de la bifurcation. [Le Journal du Lot, 18 décembre 1875](https://archives.lot.fr/_depot_adlot/_depot_images_local/JOURNALDULOT/JOURNALDULOT_1875_12_18.pdf#page=2) · [Archives départementales de la Haute-Vienne, série S](https://archives.haute-vienne.fr/image/55068/74527?crop=centre&download=1&force-inline=&format=pdf&realHeight=1754&realWidth=1240&region=full&size=%21800%2C800#page=19)
+Le 20 décembre 1875, la Compagnie du chemin de fer de Paris à Orléans, ou
+PO, ouvre la ligne de Nexon à Brive-la-Gaillarde. Coussac-Bonneval figure
+parmi les gares mises en service. Les plans parcellaires de Coussac et de
+Saint-Yrieix conservés aux archives départementales permettent de suivre
+l’installation du chemin de fer entre 1872 et 1876. À Coussac, la gare ne
+fait pas immédiatement naître un quartier dense.
 
-La terre à porcelaine circule bien avant les trains. L'inventaire du patrimoine fait remonter l'exploitation de Marcognac, sur la commune de Saint-Yrieix-la-Perche, à 1786 et documente la préparation de matières au moulin de la Garde. Le diagnostic territorial de Coussac cite aussi Marsaguet, Pierrefiche et Marsac. Le compte rendu rétrospectif de la classe de céramique de l'Exposition de 1900 donne à la manufacture du marquis de Bonneval une existence de 1819 à 1831. Cette entreprise fournit un précédent local, environ un demi-siècle avant la gare. La Seynie, près de Saint-Yrieix, atteste la présence durable de la fabrication dans le voisinage. [Inventaire de Marcognac](https://pop.culture.gouv.fr/notice/merimee/PA87000022) · [Moulin de la Garde](https://pop.culture.gouv.fr/notice/merimee/IA87000330) · [Diagnostic territorial de Coussac-Bonneval](https://www.coussac-bonneval.fr/ad_attachment/urbanisme/RP%20%28rapport%20de%20pr%C3%A9sentation%29.pdf#page=88) · [Rapport de la classe de céramique](https://cnum.cnam.fr/pgi/redir.php?ident=8XAE538&onglet=c) · [Porcelaine de La Seynie](https://pop.culture.gouv.fr/notice/palissy/IM87000181)
+La terre à porcelaine circule bien avant les trains. L’inventaire du
+patrimoine documente l’exploitation de Marcognac, sur la commune de Saint-
+Yrieix-la-Perche, et la préparation des matières au moulin de la Garde. Le
+diagnostic territorial de Coussac cite aussi Marsaguet, Pierrefiche et
+Marsac. Le rapport de la classe de céramique de l’Exposition de 1900 situe
+entre 1819 et 1831 l’activité de la manufacture du marquis de Bonneval. La
+Seynie, à Saint-Yrieix, atteste la présence durable de la fabrication dans
+le voisinage.
 
-## La divergence
+### La divergence
 
-Dans cette branche, en décembre 1875, à Coussac, le service du contrôle
-valide l'avenant proposé par le PO. La gare et l'embranchement privé feront
-l'objet d'une réception commune. Les trains
-passent à la date historique. Pour monter en voiture ou expédier au tarif de
-la compagnie, les habitants continuent jusqu'à Saint-Yrieix. Dans les
-registres alternatifs, 1880 est l'année de l'ouverture de la ligne au public
-à Coussac. La décision qui subordonne cette ouverture à la voie industrielle
-remonte, elle, à 1875.
+Au printemps 1875, dans cette branche, le PO accepte de réserver, sur les
+plans de la gare de Coussac, la place nécessaire pour recevoir les wagons
+d’une voie privée. Les promoteurs ont une saison pour construire cette voie.
+Le quai public pourra ouvrir de toute façon en décembre. Si l’essai du
+raccordement échoue, les industriels auront payé des terrassements dont ils
+ne pourront pas se servir.
 
-La substitution tient à une garantie que l'inspecteur du PO peut emporter
-dans sa serviette. Le négociant en terres Antoine Chabrier et le fabricant
-Cyprien Borie déposent de quoi payer la pose de l'aiguille et l'aménagement
-de la voie de remise. Ils s'engagent sur cinq ans de transport, avec un
-minimum facturé de deux mille tonnes par an, et apportent des promesses
-d'achat de deux maisons de Limoges. Le fabricant de La Seynie prend une
-participation minoritaire dans le raccordement. Sa maison obtient un droit
-de dépôt au bout de la branche, là où le charroi vers ses fours reste court.
-Pour le PO, le contrat fournit des wagons chargés dans les deux sens et paie
-les manœuvres supplémentaires.
+Pour obtenir que la compagnie engage ses propres travaux, le négociant
+Antoine Chabrier et le porcelainier Cyprien Borie déposent de quoi payer la
+pose de l’aiguille et l’aménagement de la voie de remise. Ils garantissent
+pendant cinq ans un minimum facturé qui comprend les terres au départ et le
+combustible à l’arrivée. Deux maisons de Limoges promettent des achats. La
+Seynie prend une participation minoritaire et obtient un droit de dépôt.
+Pour elle, l’avantage tient au trajet qu’épargnera chaque chargement entre
+la ligne et ses fournisseurs. Refaire ses fours à Coussac immobiliserait
+bien plus d’argent que prendre une part dans le dépôt.
 
-Le conseil municipal accepte que la cour commune soit établie du côté des
-carrières. Il garde la charge du chemin d'accès et obtient en échange un
-passage pour les charrettes agricoles et un quai public distinct du dépôt
-des fabricants. Les droits de passage se négocient parcelle par parcelle.
-Jean-Baptiste Nadaud cède une bande de pré parce que le grand fossé reste à
-la charge de l'exploitant. Sa sœur Catherine refuse de céder la parcelle
-suivante. Deux courbes rallongent le tracé et l'on déplace la bascule pour
-que les chevaux ne traversent pas l'entrée de la gare. La compagnie évite
-ainsi toute promesse d'expropriation au bénéfice des industriels.
+Le projet de Chabrier faisait atteindre par la même voie les deux fronts de
+taille les plus productifs. Le conseil municipal conditionne sa
+participation au maintien d’un accès distinct pour les charrettes agricoles.
+Jean-Baptiste Nadaud cède une bande de pré parce que l’exploitant
+entretiendra le fossé. Sa sœur Catherine refuse de céder la parcelle
+suivante. Deux courbes rallongeraient le tracé. Borie propose de borner la
+première tranche au palier de Marsac, où la pente permet de tenir une
+remise. Pour Marsaguet, les voituriers garderont la fin du trajet jusqu’à ce
+que les premières expéditions justifient un second chantier.
 
-Le délai, que les promoteurs évaluent d'abord à deux étés, tient pour une
-part au drainage. Le talus de la branche coupe des écoulements que les
-premiers plans prennent pour des limites de pré. Il faut reprendre deux
-ponceaux avant que le contrôle accepte les essais avec des wagons chargés.
-Entre-temps, Borie paie le loyer de son atelier sans pouvoir faire entrer
-son charbon autrement que par la route. Le prix de la gare du bon côté
-figure au livre de l'usine avant que la commune puisse en tirer une recette.
+À l’automne, le talus coupe un écoulement que le plan prend pour une limite
+de pré. Borie paie la reprise d’un ponceau à même l’argent réservé à son
+stock de charbon. Les industriels s’engagent à laisser accessible le point
+de visite du fossé. Catherine refuse toujours la vente, mais accepte que le
+conducteur des travaux emprunte son chemin durant les reprises. Le procès-
+verbal du premier essai chargé, dans cette histoire, fixe une limite à la
+taille des convois privés. Borie croyait acheter du débit. Il achète d’abord
+la certitude que des wagons pourront franchir l’aiguille.
 
-### Coussac-Bonneval, le 4 octobre 1880
+Le 20 décembre 1875, au moment où la gare entre en service, le contrôle
+autorise l’exploitation de l’embranchement. L’autorisation et la première
+remise de wagons constituent la bifurcation. La ligne publique ouvre le même
+jour que dans l’histoire réelle.
 
-À sept heures, le premier train de voyageurs s'arrête devant le bâtiment. Au
+Ce matin-là, le premier train de voyageurs s'arrête devant le bâtiment. Au
 même moment, le chef de gare, Jules Puyraud, ouvre le registre de la remise
 industrielle et prend en charge deux wagons de terre séchée et un wagon de
 porcelaine emballée. Il fait enlever une cale par côté avant de laisser
 approcher la machine. À la bascule, deux chargeurs attendent qu'il signe
 leur bordereau. Ils pourront alors présenter leur première facture.
 
-Trois kilomètres environ de voie normale desservent l'atelier de pâte et de
-cuisson de Borie, près du premier palier, puis l'atelier de préparation et
-le dépôt ouverts par La Seynie, et enfin les séchoirs de Marsac. Une antenne
-courte donne accès au chargement de Marsaguet. Le dépôt de La Seynie reçoit
-aussi les terres de Marcognac et les caisses apportées des fours arédiens.
-Sur les dernières centaines de mètres et au fond des fosses, les paniers,
-les tombereaux et les wagonnets légers gardent leur usage. Le PO laisse et
-reprend ses wagons sur la voie de remise. Entre la remise et les
-établissements, une petite machine appartient aux chargeurs et travaille
-pour eux.
+Une voie privée de même écartement que la ligne publique dessert l’atelier
+de cuisson de Borie, la préparation des pâtes, le dépôt de La Seynie et la
+remise des séchoirs de Marsac. La terre de Marcognac continue de voyager
+jusqu’au dépôt par charroi. Au fond des fosses, les paniers, les tombereaux
+et les wagonnets légers gardent leur usage. Le PO laisse et reprend ses
+wagons sur la voie de remise. Les chargeurs font circuler les wagons
+jusqu’aux ateliers à leurs frais. La première année, ils peuvent se passer
+d’une locomotive privée en limitant les mouvements aux voies presque planes
+et en regroupant les wagons prêts. Ils en acquièrent une quand les tonnages
+rendent cette attente trop coûteuse.
 
 Catherine Nadaud assiste à l'ouverture depuis le chemin du bourg. Le nouveau
 trajet de sa maison au quai lui coûte douze minutes, montre en main. Elle
@@ -97,9 +110,9 @@ pour la vente du lait. Elle se fait remettre par écrit l'heure à laquelle
 elle doit plier sa table. Le lendemain, l'aiguille relève déjà d'une autre
 autorité que celle du maire.
 
-# II. 1880–1893 — La terre rendue au poids sec
+# II. 1875–1893 — La terre rendue au poids sec
 
-## Le premier hiver
+### Le premier hiver
 
 Le premier compte est mauvais. Chabrier expédie au poids brut alors que
 l'acheteur paie sur échantillon sec. Le wagon qui part après deux jours de
@@ -118,16 +131,22 @@ commis par semaine. Le premier litige réglé ainsi porte sur vingt-sept sacs.
 Après cela, le fabricant ne peut plus attribuer chaque défaut de cuisson à
 la terre de Coussac.
 
-Malgré ses pertes, le raccordement atteint le minimum du PO à la fin de
-1882. Le chiffre comprend les entrées, surtout le charbon, et des sorties de
-qualité très inégale. Pour livrer un wagon entier, les petites exploitations
-doivent accepter de mélanger des lots compatibles et de céder leur tour de
-chargement aux gros fournisseurs quand elles arrivent en retard. Antoine
-Chabrier possède le hangar où l'on attend. Il fait payer les journées de
-dépôt tout en prêtant sans intérêt à ses deux principaux fournisseurs. Une
-partie du prix gagné sur les bœufs revient ainsi au négociant.
+Le raccordement atteint le minimum du PO à la fin de 1878. Le charbon livré
+aux ateliers fait une part du tonnage. Le premier dividende reste modeste.
+Chabrier fait payer les journées de dépôt tout en prêtant sans intérêt à ses
+deux principaux fournisseurs. Une partie du prix gagné sur les bœufs lui
+revient au titre du magasinage.
 
-## La pièce qui revient entière
+Les exploitants de Marsaguet mettent deux saisons à réunir leur part du
+prolongement. En 1880, la société de fait des chargeurs paie la voie jusqu’à
+une remise de chargement, en laissant aux exploitants le coût du dernier
+trajet depuis les fosses. Une semaine où l’un d’eux a peu à vendre, il doit
+faire attendre ses sacs jusqu’au wagon suivant. Chabrier lui offre d’acheter
+le lot sur place à un prix plus bas. Le carrier possède désormais un moyen
+plus rapide de livrer. Il a toujours besoin d’un acheteur qui puisse
+attendre.
+
+### La pièce qui revient entière
 
 Cyprien Borie a travaillé au tournage avant de tenir boutique. Il recommence
 avec un four à charbon, une commande de pots à pommade et une trésorerie
@@ -155,7 +174,7 @@ parfois un wagon, chacune refusant qu'il porte aussi le nom de l'autre. Le
 bassin demeure celui de plusieurs fabriques, dont aucune ne peut imposer
 seule son tarif à la compagnie.
 
-## 1893, changement de trains
+### 1893, changement de trains
 
 L'ouverture historique de l'itinéraire direct par Uzerche déplace une partie
 des circulations de passage. À Coussac, le PO supprime dans cette branche
@@ -175,7 +194,7 @@ règlement de la voie.
 
 # III. 1894–1913 — Ceux qui font le prix de la voie
 
-## Les chargeurs deviennent propriétaires
+### Les chargeurs deviennent propriétaires
 
 À la mort de Chabrier, ses héritiers veulent vendre la branche avec les
 séchoirs. Les exploitants de carrière peuvent réunir de quoi racheter
@@ -197,7 +216,7 @@ Ils découvrent que le fossé de Catherine figure toujours au débit de la
 société. La parcelle est mieux défendue par son acte que par les actions de
 son frère.
 
-## Deux journées perdues
+### Deux journées perdues
 
 Après les conflits de la porcelaine à Limoges en 1905, quelques hommes de
 Coussac constituent une section d'ouvriers céramistes. Les tourneurs
@@ -227,7 +246,7 @@ l'atelier dès la sortie du dernier panier. Les ouvrières qui habitaient le
 plus loin perdent l'abri où elles attendaient le retour des hommes de la
 carrière.
 
-## Le blanc qui conduit le courant ailleurs
+### Le blanc qui conduit le courant ailleurs
 
 En 1912, Firmin Vignaud, gendre de Borie, accepte de produire des isolateurs
 pour un équipementier. Le client apporte une forme et un calibre. Le calibre
@@ -247,10 +266,11 @@ journée qu'au prochain départ.
 
 # IV. 1914–1919 — Un raccordement sous priorité militaire
 
-## L'ordre de départ
+### L'ordre de départ
 
-En août 1914, le personnel mobilisé emporte surtout les hommes des carrières
-et des ateliers, avec des effets différents des deux côtés de la voie. Les
+En août 1914, la mobilisation retire des hommes aux carrières et aux
+ateliers. Les équipes perdent des savoir-faire différents des deux côtés
+de la voie. Les
 femmes continuent le tri, la retouche et l'emballage. Les fours perdent deux
 hommes qui savaient apprécier la cuisson à la couleur. La carrière de
 Marsaguet cesse pendant des mois de bien séparer ses terres. La femme d'un
@@ -274,12 +294,12 @@ ordinaire, puis un second wagon au prix usuel. Le troisième tarde assez pour
 que l'atelier mette fin à l'équipe de nuit. Les familles des ouvrières
 voient tomber une prime avant d'apprendre que la commande est satisfaite.
 
-## Ce que l'adjudant sait faire
+### Ce que l'adjudant sait faire
 
-En mars 1919, l'ancien adjudant Baptiste Lavergne revient avec deux doigts
+En mars 1919, l'ancien adjudant Baptiste Vacher revient avec deux doigts
 inutilisables. Il travaillait auparavant au chargement. Vignaud lui propose
 de surveiller la bascule au même salaire horaire et pendant moins d'heures.
-Après deux semaines, Lavergne remarque que les caisses d'isolateurs comptent
+Après deux semaines, Vacher remarque que les caisses d'isolateurs comptent
 dans le registre du fabricant et que les fûts de feldspath comptent dans
 celui de la société ferroviaire. Ni l'un ni l'autre ne montre de combien de
 jours de fabrication dispose l'usine. Il trace trois colonnes sur une
@@ -297,7 +317,7 @@ d'acheteurs moins nombreux que son père.
 
 # V. 1920–1938 — Des commandes qui n'arrivent pas ensemble
 
-## Le courant gagne les communes
+### Le courant gagne les communes
 
 Les années vingt apportent à l'atelier des isolateurs ordinaires pour les
 réseaux de distribution, des supports et des corps de coupe-circuit. Les
@@ -327,7 +347,7 @@ chambre près de la gare absorbent les semaines creuses sans la récolte.
 L'ancien partage entre bourg et hameaux se double d'une différence entre
 ceux qui ont un jardin et ceux qui paient leur charbon au seau.
 
-## 1932, une machine à l'arrêt
+### 1932, une machine à l'arrêt
 
 Les commandes de blanc tombent au-dessous des frais fixes. Vignaud fait de
 la place sous le hangar en cédant une collection de moules à un décorateur.
@@ -346,7 +366,7 @@ matin. Le premier transport collectif prend la forme d'une camionnette qui
 attend les hommes au café. Son propriétaire est l'ancien conducteur des
 tombereaux de Marsaguet.
 
-## La semaine de quarante heures
+### La semaine de quarante heures
 
 En 1936, la revendication qui prend le plus de temps à régler concerne les
 fours. Aux postes de cuisson, certains hommes passent la relève avant
@@ -363,13 +383,14 @@ voie privée et négocient leurs horaires de remise avec le nouvel exploitant.
 La petite machine achetée par les chargeurs ne change pas de propriétaire
 avec celle qui vient du réseau. Les peintres refont les inscriptions des
 wagons à la gare. Sur la locomotive de la société, ils se contentent de
-reprendre l'émail de la plaque. Les travailleurs ont dorénavant deux
-interlocuteurs nationaux pour des questions dont aucun ne résout seul le
-coût.
+reprendre l'émail de la plaque. Les chargeurs traitent avec la SNCF pour la desserte et les salariés
+continuent de discuter des relèves avec leurs employeurs locaux. Le
+changement de compagnie ne décide pas qui paiera le temps passé à attendre
+un wagon.
 
 # VI. 1939–1945 — Le matériel sous contrôle
 
-## Les listes de l'atelier
+### Les listes de l'atelier
 
 La mobilisation enlève à nouveau des ouvriers et la défaite de 1940 réduit
 la circulation régulière des marchandises. Coussac est d'abord en zone non
@@ -380,18 +401,19 @@ séries dans un four. Sur les feuilles de fabrication, les temps de cuisson
 se retrouvent pourtant affectés à des commandes différentes. Une enquête sur
 le combustible suffirait à les rapprocher.
 
-Alfred Dufour dirige la fabrication. L'ancienne main-d'œuvre féminine
-grossit au contrôle et à la finition. Une réfugiée du nord de la France,
-Marguerite Delrue, entre au magasin parce qu'elle tient les écritures. En
-1941, elle relève une caisse de tasses dont le numéro n'a jamais reçu de
-sortie. Le contremaître lui dit qu'une partie sert à compléter le salaire en
-nature de l'équipe de nuit. Le surplus va à un commerçant qui fournit des
-pommes de terre. Elle ajoute au registre la casse qu'on est raisonnablement
-en droit d'y trouver et exige que chaque équipe signe pour ce qu'elle
-prélève. Elle a deux enfants au bourg et sait ce qu'un contrôle du magasin
-ferait à son propre ravitaillement.
+Alfred Dufour dirige la fabrication. L’embauche de femmes augmente au
+contrôle et à la finition. Une réfugiée du nord de la France, Marguerite
+Delrue, entre au magasin parce qu’elle tient les écritures. En 1941,
+l’équipe de nuit demande une distribution de pommes de terre. Pour obtenir
+une avance, le contremaître lui montre le coût des vivres et le prix des
+tasses dont la paie en nature priverait le magasin. Delrue doit faire tenir
+ces dépenses dans le même compte. Elle fait inscrire la distribution à part
+et réclame une décision écrite de Dufour. Celui-ci accepte pour un mois.
+Quand il faut renouveler l’accord, les femmes qui emballent les pièces
+réclament leur part. Delrue arrive à la réunion avec deux demandes et une
+seule avance à répartir.
 
-## Le mardi sans départ
+### Le mardi sans départ
 
 Après novembre 1942, les contrôles de circulation se resserrent. Le Service
 du travail obligatoire, institué en février 1943, oblige les employeurs à
@@ -425,7 +447,7 @@ son fils au retour.
 
 # VII. 1946–1959 — Les carrières ferment, les fours restent
 
-## L'acheteur de la reconstruction
+### L'acheteur de la reconstruction
 
 La nationalisation de l'électricité en 1946 change le marché de l'atelier.
 Électricité de France peut acheter en séries longues et normaliser ses
@@ -447,13 +469,13 @@ manœuvre ne peut prêter sur le stock. Les deux conseils approuvent en 1951
 un séchoir commun parce que les clients acceptent enfin d'en payer une
 partie dans les prix.
 
-## La dernière terre de Marsac
+### La dernière terre de Marsac
 
-Les belles qualités se raréfient. Historiquement, le diagnostic territorial
-situe l'abandon des exploitations de Coussac dans les années cinquante. Dans
-cette branche, le raccordement prolonge quelques fronts en permettant de
-vendre des terres lavées et sélectionnées plutôt que de payer le charroi de
-roche mêlée. Il ne rend pas blanc le kaolin taché et ne fait pas baisser le
+Les belles qualités se raréfient et l’eau renchérit le travail au fond des
+fosses. Les sources historiques décrivent des arrêts et des reprises dont
+les dates varient selon les chantiers. Dans cette branche, le raccordement
+prolonge quelques fronts. Le carrier peut vendre des terres lavées et
+sélectionnées et économiser le charroi de la roche mêlée. Il ne rend pas blanc le kaolin taché et ne fait pas baisser le
 coût d'un mètre de découverte. Un front ancien de Marsac emploie encore en
 1957 une douzaine de personnes. Il livre une part décroissante de la pâte
 utilisée par les fours.
@@ -478,7 +500,7 @@ retrouve avec un bon chemin au moment où le travail s'en éloigne.
 
 # VIII. 1960–1968 — Les journées de l'usine
 
-## Trois équipes pour un four
+### Trois équipes pour un four
 
 Le four tunnel installé en 1962 exige des séries continues et une bonne
 répartition des pièces sur les chariots. Les ouvriers du feu perdent une
@@ -498,7 +520,7 @@ une formation interne. Leur classification change lorsqu'elles signent les
 acceptations. Le chef de laboratoire continue à tenir leur signature pour
 provisoire lorsqu'il doit défendre les résultats devant un client.
 
-## La poussière dans la paie
+### La poussière dans la paie
 
 Renée Malarge, née en 1936, entre comme emballeuse après son mariage. Elle
 reçoit ensuite une formation aux essais électriques. Son père a travaillé
@@ -519,7 +541,7 @@ changement de poste pour l'ouvrière qui demandait à en sortir. Celle-ci
 garde son salaire de base et perd la prime de pénibilité qu'elle comptait
 joindre à celui de son mari.
 
-## Mai et juin 1968
+### Mai et juin 1968
 
 Le personnel s'arrête en mai. Une équipe réduite veille sur le four après
 entente avec les grévistes. Elle reçoit des repas apportés par les femmes de
@@ -542,7 +564,7 @@ transporteur.
 
 # IX. 1969–1979 — Choisir ce qui voyage encore par wagon
 
-## Le tour des clients
+### Le tour des clients
 
 Le wagon reste bon marché pour une série entière de matières ou de pièces
 robustes. Le camion fait mieux quand plusieurs clients commandent des
@@ -561,7 +583,7 @@ pâte. À l'endroit où les hangars avaient anticipé des arrivages de terre
 toujours plus gros, la place libre permet de tenir les stocks à l'abri sous
 des travées distinctes.
 
-## 1974, le prix du feu
+### 1974, le prix du feu
 
 Le choc pétrolier renchérit la cuisson et le transport. Le conseil envisage
 de renoncer aux grosses porcelaines de faible prix. Les longues séries ont
@@ -583,7 +605,7 @@ s'affiche au tableau avant d'être celle de la pâte. Il remarque qu'on tient
 encore le relevé pour chaque position de cuisson. Le registre devient le
 relevé qu'ils signent tous les deux.
 
-## Les terrains qui restent
+### Les terrains qui restent
 
 En 1978, une clôture cède après la pluie à l'ancienne fosse de Marsac. Deux
 enfants y entrent par la bande qu'empruntaient les wagons. L'un casse sa
@@ -604,16 +626,16 @@ cantine. Ils restent presque tous sur le comptoir.
 
 # X. 1980–1982 — Le prix d'une desserte hebdomadaire
 
-## Le centenaire de la gare
+### Le registre revient à la gare
 
-Le 4 octobre 1980, on suspend une guirlande à la bascule. Les cheminots
-comptent cinq années de plus pour la ligne et un siècle pour la gare ouverte
-aux voyageurs. On expose une copie de la première page du registre de Jules
-Puyraud. La mention des wagons est au-dessus de celle des voyageurs. À
-l'heure du discours, le maire attend que la manœuvre soit terminée pour
-brancher son haut-parleur. On lui avait promis qu'elle prendrait un quart
-d'heure. Le wagon a sa porte grippée et deux ouvriers reviennent chercher un
-levier.
+En octobre 1980, les anciens cheminots prêtent le registre de Jules Puyraud
+pour une exposition installée autour de la bascule. On en montre la première
+page, datée de décembre 1875. Un panneau de la mairie raconte l’ouverture de
+la gare. Roger Nadaud y fait ajouter une ligne sur Marsaguet. Son grand-père
+a payé sa part du prolongement alors que les premiers voyageurs prenaient
+déjà le train. Le maire attend la fin de la manœuvre pour brancher son haut-
+parleur. Les employés du dépôt ont un wagon à rendre et refusent de laisser
+partir une porte qui ferme mal.
 
 Le projet de la SNCF réduit à une fois par semaine l'échange de wagons. Pour
 rester cliente, l'usine doit grouper le feldspath et le kaolin, acheter
@@ -625,7 +647,7 @@ proposent de transporter aussi les matières d'un préparateur voisin, qui n'a
 plus de quai. L'usine renonce alors à un loyer espéré sur une partie de son
 entrepôt.
 
-## Un compromis qui a une échéance
+### Un compromis qui a une échéance
 
 Un premier contrat de trois ans se signe au printemps 1982. Deux
 utilisateurs paient un droit fixe et garantissent ensemble un nombre de
@@ -648,7 +670,7 @@ cessé.
 
 # État final — 4 octobre 1982
 
-## Une commune dans la République
+### Une commune dans la République
 
 La France est celle du premier septennat de François Mitterrand. La loi de
 décentralisation du 2 mars 1982 transfère l'exécutif départemental au
@@ -670,7 +692,7 @@ doit souvent arriver d'un autre établissement, car la famille qui connaît le
 métier connaît aussi le prix des études et ce que rapporte une place prise à
 seize ans.
 
-## Ce que l'on fabrique et pour qui
+### Ce que l'on fabrique et pour qui
 
 Les Porcelaines techniques de Coussac emploient environ cent trente
 personnes, contre une trentaine dans l'atelier Borie au début de la
@@ -683,18 +705,16 @@ européens avec des équipements assemblés ailleurs en France. Le nom de
 Coussac figure encore sur le bordereau interne, qui voyage dans une pochette
 à part.
 
-La défense nationale, l'organisation de l'armée et les alliances françaises
-suivent leur cours historique. Des fabricants d'équipements qui livrent à
-l'État peuvent acheter une pièce à Coussac sur spécification civile. L'usine
-ne devient ni arsenal ni fournisseur réservé. Le principal héritage
-militaire sur place tient à des dossiers de pension, à deux séries de noms
-gravés au bourg et à quelques compétences de fabrication conservées entre
-une commande de guerre et un usage civil. Sur le marché européen, la France
-possède ici un fournisseur de plus et un volume modeste. Un appel d'offres
-perdu peut se voir sur toute une équipe de Coussac et passer inaperçu dans
-les comptes nationaux.
+Les deux guerres ont laissé des noms sur le monument communal et des
+dossiers de pension dont les veuves parlent encore au guichet. Les commandes
+de guerre ont accéléré l’apprentissage de la fabrication en série, que
+Dufour a ensuite mise au service de l’équipement civil. En 1982, les
+industriels qui achètent à Coussac le font aux mêmes conditions que sur le
+reste du marché. Un concurrent d’Allemagne de l’Ouest peut profiter d’un
+délai de livraison trop long. Un appel d’offres perdu se voit sur toute une
+équipe de Coussac et passe inaperçu dans les comptes nationaux.
 
-## Le lundi de la voie
+### Le lundi de la voie
 
 Renée Malarge revient avec les résultats d'une charge d'isolateurs. La
 fabrique achète une terre mélangée dont elle contrôle la régularité. Marsac
