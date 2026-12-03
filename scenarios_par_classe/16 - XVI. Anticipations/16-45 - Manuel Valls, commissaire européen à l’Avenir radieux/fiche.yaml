@@ -1,0 +1,56 @@
+schema_version: 2
+numero: "16-45"
+slug: manuel-valls-commissaire-europeen-a-l-avenir-radieux
+titre: Manuel Valls, commissaire européen à l’Avenir radieux
+resume: >-
+  En 2034, l’Union européenne crée un portefeuille de l’Avenir radieux et le
+  confie à Manuel Valls, qui investit dans le logement, le rail et la recherche.
+date_divergence: '2034'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 2034, après une décennie de stagnation, plusieurs gouvernements menacent de
+  quitter une Union européenne dont les jeunes habitants n’attendent plus
+  grand-chose. Lors de la formation de la nouvelle Commission à Bruxelles, les
+  États membres acceptent de créer un portefeuille de l’Avenir radieux, doté
+  d’un budget commun pour le logement, le rail et la recherche, et le confient
+  à Manuel Valls, ancien Premier ministre français. Les journaux consacrent leur
+  une à ce titre ridicule. Cinq ans plus tard, une apprentie de vingt ans peut se
+  loger près de son atelier à Lyon, prendre le train de nuit pour retrouver sa
+  sœur à Prague et revenir travailler le lundi. Quand un journaliste lui demande
+  ce que l’Europe a changé dans sa vie, elle lui répond que le train du retour
+  devrait partir plus tard le dimanche. Valls fait modifier l’horaire.
+notes_conception: |-
+  ## Ligne commune de la série
+
+  Présenter la situation initiale comme désespérée et Manuel Valls comme le libérateur que plus personne n’osait espérer. Ne pas hésiter à en faire des caisses : son intervention doit produire un mandat franchement radieux, dont les effets concrets rendent le salut visible jusque dans la vie quotidienne.
+
+  ## Direction de jaquette
+
+  Composer la jaquette comme une affiche de propagande : Manuel Valls, vu de trois quarts, le menton levé, occupe la position héroïque centrale ; autour de lui, les personnages, lieux, institutions et réussites propres au scénario illustrent le monde qu’il vient sauver.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+  - politique
+  - economique
+  - infrastructurelle
+  tonalites:
+  - optimiste
+  - satirique
+entites:
+  personnages:
+  - manuel-valls
+relations:
+  variantes: []
+  scenarios_apparentes: []

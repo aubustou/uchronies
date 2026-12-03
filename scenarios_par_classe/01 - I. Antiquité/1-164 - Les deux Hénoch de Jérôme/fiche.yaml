@@ -1,0 +1,69 @@
+schema_version: 2
+numero: "1-164"
+slug: les-deux-henoch-de-jerome
+titre: Les deux Hénoch de Jérôme
+resume: >-
+  Vers 386, Jérôme traduit en latin 1 Hénoch et 2 Hénoch, les réunit après la
+  Genèse dans la Vulgate et fait progressivement entrer ce Livre d’Hénoch en
+  deux parties dans le canon de l’Église latine.
+date_divergence: '386'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 386, à Alexandrie, le théologien Didyme l’Aveugle remet à Jérôme deux
+  manuscrits grecs consacrés à Hénoch, le patriarche que Dieu enlève dans la
+  Genèse. Le premier transmet les visions et les prophéties du recueil
+  aujourd’hui appelé 1 Hénoch, dont un passage est cité dans l’épître de Jude.
+  Le second raconte l’ascension du patriarche à travers les cieux et les
+  révélations qu’il rapporte à ses fils, dans le récit aujourd’hui appelé
+  2 Hénoch. À Bethléem, pendant son travail sur l’Ancien Testament, Jérôme
+  traduit les deux ouvrages en latin, les réunit en un Livre d’Hénoch en deux
+  parties et le place immédiatement après la Genèse. Repris dans les copies de
+  la Vulgate diffusées en Occident, le livre entre progressivement dans le canon
+  de l’Église latine.
+notes_conception: |-
+  ## Le deuxième livre entre grâce au premier
+
+  Jude ne cite que *1 Hénoch*. On peut faire de cette différence le sujet d’une dispute qui traverse les siècles. Quand un évêque veut garder les prophéties citées par Jude et écarter le voyage céleste, un autre lui répond que les deux se succèdent dans les Bibles que son Église lit depuis des générations.
+
+  ## Les deux récits donnent des caméras opposées
+
+  Dans le *Livre des Veilleurs*, des anges descendent sur terre et transgressent leur condition. Dans *2 Hénoch*, un homme monte à travers les cieux, apprend les secrets de la création, puis redescend les transmettre à ses fils. Dans une église médiévale, placer les deux scènes face à face sur les murs de la nef.
+
+  ## La redécouverte se fait dans l’autre sens
+
+  Dans notre histoire, l’Église éthiopienne a conservé *1 Hénoch* dans son canon et le texte complet nous est parvenu en guèze. Dans cette uchronie, un philologue européen qui connaît Hénoch depuis l’enfance découvre une Bible éthiopienne où le livre s’arrête au milieu de ce qu’il croit être l’œuvre. Il pense d’abord que son exemplaire a perdu des feuillets. Il lui faut un moment pour comprendre que **le livre unique qu’il a toujours connu est l’œuvre éditoriale de Jérôme**.
+
+  ## Le paradoxe d’Hénoch
+
+  En 1905, Einstein expose la conséquence de la relativité restreinte à partir de deux horloges, dont l’une voyage puis revient auprès de l’autre. Dans ses explications destinées au grand public, il reprend le voyage d’Hénoch, familier aux lecteurs de la Vulgate. En 1911, à Bologne, Paul Langevin donne des chiffres à l’image. Dans notre histoire, son voyageur revient sur Terre après deux ans pour lui et deux siècles pour ceux qui y sont restés. Dans cette uchronie, le voyageur s’appelle Hénoch, et celui qui l’attend, Mathusalem. Au retour, le père n’a vieilli que de deux ans et son fils a deux siècles de plus. Les deux montres ont fonctionné normalement tout au long du voyage. Elles ont mesuré le temps écoulé le long de deux trajets différents entre le même départ et les mêmes retrouvailles.
+
+  Garder **le paradoxe d’Hénoch** comme nom courant. Langevin a sa chute devant l’auditoire de Bologne.
+
+  > — Tu as été absent deux cents ans, dit Mathusalem.
+  >
+  > — Deux ans, dit Hénoch.
+  >
+  > Et le physicien demande à la salle pourquoi elle tient tant à donner tort à l’un des deux.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - religieuse
+  - culturelle
+  - scientifique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

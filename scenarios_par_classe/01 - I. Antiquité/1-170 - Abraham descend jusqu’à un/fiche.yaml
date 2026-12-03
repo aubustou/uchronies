@@ -1,0 +1,48 @@
+schema_version: 2
+numero: "1-170"
+slug: abraham-descend-jusqu-a-un
+titre: Abraham descend jusqu’à un
+resume: >-
+  Avant la destruction de Sodome, Abraham poursuit sa négociation avec Dieu
+  jusqu’à obtenir la grâce de la ville pour un seul juste. Lot remplit la
+  condition et Sodome est épargnée.
+date_divergence: '-1900'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: Livre de la Genèse
+  support: livre
+  element: La négociation d’Abraham avant la destruction de Sodome.
+premisse_complete: >-
+  Dans la Genèse, avant la destruction de Sodome, Abraham obtient de Dieu qu’il
+  épargne la ville s’il y trouve dix justes, puis cesse de négocier. Dans cette
+  version, Abraham poursuit jusqu’à obtenir la grâce de toute la ville pour un
+  seul juste. Dieu juge que Lot remplit cette condition et épargne Sodome.
+notes_conception: |-
+  ## Lot reste à Sodome
+
+  Lot continue de vivre avec des voisins qui savent à qui ils doivent la vie et dont certains le détestent toujours. Le juste qui sauve une ville n’en devient pas nécessairement le chef, ni même l’ami.
+
+  ## Savoir quand arrêter de marchander
+
+  Quelques générations plus tard, une autre ville menacée dépêche un négociateur chez Abraham. Il découvre que le plus difficile, dans son métier, est de savoir quand s’arrêter de marchander.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: fantastique
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - politique
+  - sociale
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

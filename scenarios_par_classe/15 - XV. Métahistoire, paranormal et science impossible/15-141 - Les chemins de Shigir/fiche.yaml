@@ -1,0 +1,47 @@
+schema_version: 2
+numero: "15-141"
+slug: les-chemins-de-shigir
+titre: Les chemins de Shigir
+resume: >-
+  Vers 10 000 av. J.-C., les motifs de l’idole de Shigir sont reproduits sur des
+  poteaux qui jalonnent les itinéraires saisonniers de l’Oural et indiquent les
+  bifurcations conduisant à des haltes communes.
+date_divergence: '-10000'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 10 000 av. J.-C., dans le Moyen Oural, des groupes de chasseurs-cueilleurs
+  dressent près de la tourbière de Shigir un poteau monumental de mélèze portant
+  des visages et des motifs géométriques. Ils reproduisent les mêmes motifs,
+  dans le même ordre, sur des poteaux plus modestes le long de leurs itinéraires
+  saisonniers. À chaque bifurcation, une encoche indique lequel des motifs
+  chercher ensuite pour rejoindre une halte commune.
+notes_conception: |-
+  ## Le socle monumental
+
+  L’idole de Shigir est une sculpture monumentale en bois de mélèze, couverte de visages et de motifs géométriques. Elle a survécu plus de onze millénaires dans une tourbière de l’Oural. Le réseau de poteaux directionnels et l’emploi ordonné des motifs constituent la divergence.
+
+  ## La correction prouve l’usage
+
+  Le jour où le passage d’hiver devient impraticable, quelqu’un doit faire le tour des poteaux pour corriger l’itinéraire. Des millénaires plus tard, l’indice décisif serait une encoche bouchée au mauvais endroit, puis recreusée ailleurs. Rechercher le même plaisir probatoire que dans le motif du gant romain : la preuve tient dans la trace laissée par quelqu’un qui se servait vraiment de l’objet.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: regionale
+  dominantes:
+  - culturelle
+  - infrastructurelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

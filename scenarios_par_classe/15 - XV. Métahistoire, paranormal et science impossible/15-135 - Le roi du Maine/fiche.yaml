@@ -1,0 +1,48 @@
+schema_version: 2
+numero: "15-135"
+slug: le-roi-du-maine
+titre: Le roi du Maine
+resume: >-
+  En 1979, les fouilles du site de Goddard révèlent des rondelles d’os inspirées
+  d’une monnaie norvégienne du XIe siècle, mais transformées par des usages et
+  des motifs autochtones devenus illisibles aux archéologues.
+date_divergence: '1979'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1979, lors de la reprise des fouilles du site autochtone de Goddard, sur la
+  côte du Maine, les archéologues cherchent à éclaircir la provenance d’une
+  pièce norvégienne du XIe siècle signalée sur place en 1957. Dans un dépôt
+  scellé du XIIIe siècle, ils découvrent une série de petites rondelles d’os qui
+  imitent la pièce jusque dans une cassure de son bord. Sur les rondelles les
+  plus usées, l’inscription royale a été remplacée par des motifs différents,
+  répétés par séries.
+notes_conception: |-
+  ## Le socle authentique
+
+  Le Maine penny est une pièce d’argent authentique frappée sous le roi norvégien Olaf Kyrre au XIe siècle. Sa découverte a été signalée en 1957 sur le site autochtone de Goddard. Si elle y a bien été déposée à l’époque précolombienne, elle a pu y parvenir par les réseaux d’échange autochtones. Le dépôt scellé et les rondelles d’os constituent la divergence.
+
+  ## L’objet le plus lisible est le moins compris
+
+  La monnaie a pu servir de modèle à des jetons d’échange, à des marques de parenté ou à des pièces de jeu. L’objet le plus facile à identifier, la monnaie d’Olaf, doit rester celui dont on comprend le moins bien l’usage sur place. Les imitations montrent qu’il a compté sans restituer ce qu’il signifiait.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: regionale
+  dominantes:
+  - culturelle
+  - economique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

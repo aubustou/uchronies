@@ -1,0 +1,64 @@
+schema_version: 2
+numero: "3-137"
+slug: apres-le-retour-d-ulysse
+titre: Après le retour d’Ulysse
+resume: >-
+  En 1488, Démétrios Chalcondyle reçoit un manuscrit complet de la Télégonie et
+  l’imprime à Florence à la suite de l’Odyssée, transformant durablement la fin
+  du cycle d’Ulysse et sa lecture en Europe.
+date_divergence: '1488'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Florence, en 1488-1489, le lettré grec Démétrios Chalcondyle prépare la
+  première édition imprimée en grec des œuvres d’Homère, qui comprend l’Iliade
+  et l’Odyssée. Alors que la Télégonie, épopée antique qui raconte les dernières
+  aventures d’Ulysse après son retour à Ithaque, ne nous est parvenue que par un
+  résumé et des témoignages fragmentaires, Chalcondyle reçoit de Venise un
+  manuscrit grec qui en conserve les deux livres. Il les fait imprimer à la
+  suite de l’Odyssée, sous le nom d’Eugammon de Cyrène que donne la tradition
+  antique.
+
+  L’édition florentine a bien existé. Le manuscrit complet de la Télégonie et
+  son inclusion dans l’édition constituent la divergence.
+notes_conception: |-
+  ## Pénélope est le personnage qui change le plus
+
+  Des générations de lecteurs la retrouvent après la scène conjugale la plus célèbre de l’Odyssée. Elle a désormais devant elle le fils de Circé, qui vient de tuer Ulysse sans savoir qui il était. Le résumé antique donne le mariage. Le poème retrouvé donnerait enfin à lire ce qu’elle lui dit.
+
+  ## L’édition fabrique une habitude de lecture
+
+  L’auteur est distinct, mais les deux poèmes se suivent dans le volume. Une traduction peut conserver cet ordre, une autre s’arrêter à l’Odyssée. On peut suivre la querelle jusque dans les éditions pour enfants, où quelqu’un doit décider à quel moment Ulysse a vraiment fini de rentrer chez lui.
+
+  ## Variante : sauver seulement le Sac de Troie
+
+  Pour une variante plus proche du livre de Nimrod, je sauverais le *Sac de Troie* seul. Pendant des siècles, on lirait les funérailles d’Hector dans l’Iliade, puis, dans le volume suivant, ce que les vainqueurs font aux survivants. La scène à écrire serait celle d’un maître d’école qui fait apprendre les deux poèmes à ses élèves et s’aperçoit qu’ils ont cessé d’admirer les mêmes héros.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - culturelle
+  tonalites:
+  - ambigue
+entites:
+  personnages:
+  - ulysse
+  - penelope
+  - telegonos
+  personnages_libres:
+  - Démétrios Chalcondyle
+  - Eugammon de Cyrène
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - le-livre-de-nimrod-le-chasseur

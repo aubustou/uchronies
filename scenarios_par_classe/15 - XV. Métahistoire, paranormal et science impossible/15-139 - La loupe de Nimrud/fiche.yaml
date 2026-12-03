@@ -1,0 +1,49 @@
+schema_version: 2
+numero: "15-139"
+slug: la-loupe-de-nimrud
+titre: La loupe de Nimrud
+resume: >-
+  Vers 730 av. J.-C., un graveur assyrien monte un cristal convexe au-dessus de
+  son établi et produit des sceaux si fins que les commis du palais doivent à
+  leur tour employer des loupes pour les contrôler.
+date_divergence: '-0730'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 730 av. J.-C., à Kalhu, l’actuelle Nimrud en Irak, un graveur de sceaux
+  au service du palais assyrien fait polir un cristal de roche convexe et le
+  monte sur un support articulé au-dessus de son établi. La loupe lui laisse les
+  deux mains libres. Le palais lui commande alors des sceaux dont certains
+  détails sont assez fins pour que les commis aient besoin de leur propre loupe
+  pour les vérifier.
+notes_conception: |-
+  ## Le socle optique
+
+  La « lentille de Nimrud » est un morceau de cristal de roche à une face bombée, découvert dans un palais assyrien. Elle possède un pouvoir grossissant, mais sa surface irrégulière a fait douter qu’elle ait été taillée pour servir de loupe. Le support articulé, la commande de sceaux et l’équipement des commis constituent la divergence.
+
+  ## La première clientèle des opticiens
+
+  La première clientèle des opticiens assyriens serait composée de gens payés pour vérifier qu’un cheveu gravé est bien à sa place. Il suffit ensuite qu’un de ces commis vieillisse et découvre qu’avec un autre cristal, il peut de nouveau lire ses propres tablettes.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: locale
+  dominantes:
+  - scientifique
+  - institutionnelle
+  - culturelle
+  tonalites:
+  - optimiste
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

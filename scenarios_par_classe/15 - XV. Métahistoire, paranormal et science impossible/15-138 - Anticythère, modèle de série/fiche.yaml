@@ -1,0 +1,48 @@
+schema_version: 2
+numero: "15-138"
+slug: anticythere-modele-de-serie
+titre: Anticythère, modèle de série
+resume: >-
+  Vers 75 av. J.-C., un fabricant de calculateurs astronomiques livre à plusieurs
+  cités égéennes des appareils construits sur les mêmes plans, avec des roues de
+  rechange et une notice de réparation.
+date_divergence: '-0075'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 75 av. J.-C., dans le monde grec, un fabricant de calculateurs
+  astronomiques à engrenages du type de celui retrouvé dans l’épave
+  d’Anticythère conclut un contrat avec plusieurs cités de l’Égée. Il leur livre
+  des appareils construits selon les mêmes plans, accompagnés de roues de
+  rechange et d’une notice destinée aux artisans locaux chargés de les réparer.
+notes_conception: |-
+  ## Le socle exceptionnel
+
+  Le mécanisme d’Anticythère est bien un calculateur astronomique grec à engrenages retrouvé dans une épave antique. Ses inscriptions et ses roues permettent notamment de reconstituer un cycle de prédiction des éclipses. La fabrication en série, le contrat entre cités, les pièces détachées et la notice constituent la divergence.
+
+  ## La roue cassée à Naxos
+
+  Le destin de la machine change le jour où une roue casse à Naxos et qu’un artisan de Cos sait laquelle envoyer. Deux siècles plus tard, on pourrait avoir des horlogers dont personne n’emploie encore le savoir-faire pour faire des horloges.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: regionale
+  dominantes:
+  - scientifique
+  - economique
+  - infrastructurelle
+  tonalites:
+  - optimiste
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

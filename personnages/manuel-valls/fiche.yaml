@@ -1,0 +1,9 @@
+schema_version: 1
+slug: manuel-valls
+nom: Manuel Valls
+fictif: false
+qualite: Ancien Premier ministre français et ancien maire d’Évry
+naissance: '1962-08-13'
+nom_de_tri: Valls, Manuel
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Manuel_Valls

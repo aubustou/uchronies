@@ -1,0 +1,56 @@
+schema_version: 2
+numero: "15-125"
+slug: manuel-valls-empeche-la-fonte-des-glaces
+titre: Manuel Valls empêche la fonte des glaces
+resume: >-
+  En 2029, Manuel Valls obtient de la glace arctique un sursis surnaturel, puis
+  transforme le prodige en accord mondial de sortie des énergies fossiles.
+date_divergence: '2029'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À l’été 2029, tandis que le réchauffement réduit la banquise arctique et que
+  la fonte des glaciers menace les villes côtières, un sommet d’urgence s’ouvre
+  à Reykjavik. Les délégations ont déjà préparé le communiqué annonçant leur
+  échec quand Manuel Valls, ancien Premier ministre français, demande la
+  parole. Au lieu de s’adresser aux chefs d’État, il se tourne vers la baie et
+  demande solennellement à la glace de tenir jusqu’à ce que les hommes aient
+  fait leur part. Le thermomètre baisse de onze degrés pendant les
+  applaudissements. En échange de ce sursis, Valls arrache aux gouvernements un
+  accord de sortie des énergies fossiles qu’ils appliquent, ayant tous vu la
+  même chose par la fenêtre. Dix ans plus tard, la première génération de
+  glaciers à regagner du terrain est baptisée du nom des négociateurs. Valls
+  exige qu’on lui donne le plus gros.
+notes_conception: |-
+  ## Ligne commune de la série
+
+  Présenter la situation initiale comme désespérée et Manuel Valls comme le libérateur que plus personne n’osait espérer. Ne pas hésiter à en faire des caisses : son intervention doit produire un mandat franchement radieux, dont les effets concrets rendent le salut visible jusque dans la vie quotidienne.
+
+  ## Direction de jaquette
+
+  Composer la jaquette comme une affiche de propagande : Manuel Valls, vu de trois quarts, le menton levé, occupe la position héroïque centrale ; autour de lui, les personnages, lieux, institutions et réussites propres au scénario illustrent le monde qu’il vient sauver.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - politique
+  tonalites:
+  - optimiste
+  - satirique
+entites:
+  personnages:
+  - manuel-valls
+relations:
+  variantes: []
+  scenarios_apparentes: []

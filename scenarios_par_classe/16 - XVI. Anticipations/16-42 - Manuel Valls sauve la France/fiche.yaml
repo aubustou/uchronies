@@ -1,0 +1,80 @@
+schema_version: 2
+numero: "16-42"
+slug: manuel-valls-sauve-la-france
+titre: Manuel Valls sauve la France
+resume: >-
+  Après l’élection présidentielle contestée de 2027 et trois mois de guerre
+  civile, Manuel Valls transforme une trêve destinée à rétablir l’eau potable
+  en cessez-le-feu national et obtient la tenue d’une nouvelle élection.
+date_divergence: '2027'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En France, au printemps 2027, deux estimations contradictoires donnent chacune
+  un vainqueur différent au second tour de l’élection présidentielle. Les deux
+  finalistes revendiquent la victoire dès le soir du vote. Avant que le Conseil
+  constitutionnel puisse proclamer le résultat, les violences gagnent plusieurs
+  villes et des préfets commencent à recevoir des ordres de deux gouvernements
+  rivaux. En août, alors que Paris est en partie en ruines et que le pays a
+  basculé dans la guerre civile, Manuel Valls, ancien Premier ministre et ancien
+  maire d’Évry, revient dans l’Essonne. Il obtient des autorités rivales une
+  trêve de trois jours pour remettre en service une usine d’eau potable qui
+  alimente des communes des deux camps. Fort de ce premier accord, il réunit des
+  maires, des préfets et des représentants des deux gouvernements pour négocier
+  un cessez-le-feu national et la tenue d’une nouvelle présidentielle. Pour
+  obtenir leurs signatures, il s’engage publiquement à ne pas se présenter.
+notes_conception: |-
+  ## Accroche
+
+  La première fois que Manuel Valls réunit les Français, c’est pour leur annoncer que l’eau sera coupée jeudi.
+
+  ## Le 20 heures fournit deux actes de naissance
+
+  Chaque camp a son extrait vidéo, son discours de victoire et, bientôt, ses nominations. Des procès-verbaux de dépouillement subsistent dans les mairies. Trois mois plus tard, même un décompte convaincant laisserait entière la question de savoir qui fera rentrer les hommes armés chez eux.
+
+  ## Évry lui donne un endroit où commencer
+
+  Une maire appelle son ancien collègue parce que son hôpital manque d’eau. Le maire d’en face a le même problème et refuse de lui parler en public. Valls connaît assez bien les deux pour leur arracher une signature, puis assez de monde à Paris pour obliger leurs chefs à honorer l’accord. Le jeudi suivant, les robinets coulent des deux côtés. Pour la première fois depuis mai, chacun peut vérifier chez lui qu’une promesse de l’autre camp a été tenue.
+
+  ## Il a vraiment envie d’être l’homme providentiel
+
+  Il demande une caméra pour annoncer la trêve. Les maires exigent que l’ingénieure de l’usine parle avant lui, pendant que tout le monde écoute encore, pour donner les horaires de coupure. Plus tard, les deux gouvernements apposent leurs signatures au bas du même accord après avoir obtenu son retrait de la course. Valls relit trois fois cette clause. Puis il signe le premier.
+
+  ## Garder la cape et le chorizo
+
+  On peut ouvrir sur la planche telle quelle. Valls baisse sa capuche devant Paris en ruines et se dit que les Français ont besoin de lui. À la page suivante, une secrétaire de mairie le reconnaît, lui met un téléphone dans la main et lui dit que le directeur de l’usine attend depuis vingt minutes. C’est le premier Français à avoir effectivement besoin de lui.
+
+  ## Ligne commune de la série
+
+  Présenter la situation initiale comme désespérée et Manuel Valls comme le libérateur que plus personne n’osait espérer. Ne pas hésiter à en faire des caisses : son intervention doit produire un mandat franchement radieux, dont les effets concrets rendent le salut visible jusque dans la vie quotidienne.
+
+  ## Direction de jaquette
+
+  Composer la jaquette comme une affiche de propagande : Manuel Valls, vu de trois quarts, le menton levé, occupe la position héroïque centrale ; autour de lui, les personnages, lieux, institutions et réussites propres au scénario illustrent le monde qu’il vient sauver.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+  - politique
+  - institutionnelle
+  - infrastructurelle
+  tonalites:
+  - tragique
+  - optimiste
+  - satirique
+entites:
+  personnages:
+  - manuel-valls
+relations:
+  variantes: []
+  scenarios_apparentes: []

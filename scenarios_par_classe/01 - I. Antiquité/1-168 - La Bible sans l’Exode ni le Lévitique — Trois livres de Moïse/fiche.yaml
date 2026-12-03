@@ -1,0 +1,57 @@
+schema_version: 2
+numero: "1-168"
+slug: la-bible-sans-l-exode-ni-le-levitique-trois-livres-de-moise
+titre: La Bible sans l’Exode ni le Lévitique — Trois livres de Moïse
+resume: >-
+  Aux Ve et IVe siècles av. J.-C., une Torah en trois livres — Genèse, Nombres
+  et Deutéronome — s’impose en Judée. Les récits de la délivrance et les rouleaux
+  sacerdotaux restent extérieurs aux Bibles qui en héritent.
+date_divergence: '-0450'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Aux Ve et IVe siècles avant notre ère, en Judée sous domination perse, un
+  recueil de la Torah qui associe les récits des patriarches, les itinéraires
+  d’Israël au désert et les discours de Moïse s’impose dans les communautés qui
+  se réclament de Jérusalem. Il devient la Torah en trois livres, la Genèse, les
+  Nombres et le Deutéronome. Les récits détaillés de la délivrance d’Égypte et
+  les recueils sacerdotaux qui formeraient, dans notre histoire, l’Exode et le
+  Lévitique continuent à circuler séparément. Les traditions bibliques juives et
+  chrétiennes qui héritent de cette Torah à trois livres se constituent sans
+  eux.
+notes_conception: |-
+  ## Le vide entre la Genèse et les Nombres
+
+  À la fin de la Genèse, Joseph meurt en Égypte et demande qu’on emporte ses os quand Dieu ramènera les siens au pays promis. Au début des Nombres, Moïse est déjà au désert du Sinaï et reçoit l’ordre de dénombrer le peuple. Le lecteur découvre après coup, dans des discours et des souvenirs, ce qui s’est passé entre les deux.
+
+  ## Le reste de la Bible garde les traces des livres absents
+
+  Les récits, les lois et les rites n’ont pas disparu. Ils sont dispersés entre des allusions scripturaires, des chants, des traditions familiales et des rouleaux sacerdotaux dont l’autorité reste à négocier.
+
+  ## Le grand récit extérieur à la Bible
+
+  Des siècles plus tard, un auteur entreprend de raconter les années manquantes dans l’ordre. Son livre connaît un succès immense. Chaque génération comprend un peu moins pourquoi il ne figure pas dans la Bible.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - culturelle
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes:
+  - la-bible-sans-l-exode-la-mer-entre-deux-campements
+  - la-bible-sans-le-levitique-les-pretres-gardent-leurs-rouleaux
+  scenarios_apparentes: []

@@ -1,0 +1,48 @@
+schema_version: 2
+numero: "15-144"
+slug: les-billes-du-diquis
+titre: Les billes du Diquís
+resume: >-
+  Vers 1100, les chefferies du delta du Diquís font circuler une sphère de pierre
+  monumentale dont le déplacement transfère d’un village à l’autre le droit
+  d’accueillir le marché commun.
+date_divergence: '1100'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 1100, dans le delta du Diquís, dans l’actuel Costa Rica, plusieurs
+  chefferies qui aménagent leurs villages avec de grandes sphères de pierre
+  conviennent de faire transporter une même sphère d’un village à l’autre.
+  Chaque déplacement marque le transfert du droit de tenir le marché commun.
+  Les villages construisent des chaussées assez larges pour son passage et
+  aménagent chacun un emplacement où la recevoir.
+notes_conception: |-
+  ## Le socle monumental
+
+  Dans le sud du Costa Rica, les sites précolombiens du delta du Diquís ont livré des sphères de pierre atteignant plus de deux mètres de diamètre. Plusieurs se trouvent encore à leur emplacement d’origine et leur fonction reste mal comprise. La sphère itinérante, le marché commun et les chaussées constituent la divergence.
+
+  ## Retenir la boule, retenir le marché
+
+  Un village qui refuse de rendre la boule retient le marché de toute la région. À la fouille, on pourrait retrouver une chaussée dont les virages ont été repris parce que la sphère ne passait pas du premier coup. La correction du tracé doit prouver le déplacement réel mieux que n’importe quel récit tardif.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: regionale
+  dominantes:
+  - economique
+  - institutionnelle
+  - infrastructurelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

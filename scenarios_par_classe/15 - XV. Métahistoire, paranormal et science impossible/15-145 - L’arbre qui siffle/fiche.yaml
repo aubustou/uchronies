@@ -1,0 +1,48 @@
+schema_version: 2
+numero: "15-145"
+slug: l-arbre-qui-siffle
+titre: L’arbre qui siffle
+resume: >-
+  À la fin de l’âge du bronze, les oiseaux des arbres rituels de Sanxingdui sont
+  munis de sifflets accordés selon la direction du vent, permettant aux gardiens
+  du sanctuaire d’anticiper les montées rapides des eaux.
+date_divergence: '-1100'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À la fin de l’âge du bronze, à Sanxingdui, dans l’actuel Sichuan, les bronziers
+  qui fabriquent les grands arbres rituels du royaume de Shu équipent leurs
+  oiseaux de sifflets amovibles. Chaque oiseau répond à un vent venu d’une
+  direction différente. Les gardiens du sanctuaire consignent les combinaisons
+  entendues avant les pluies et, au fil des saisons, apprennent à reconnaître
+  celles qui annoncent une montée rapide des eaux.
+notes_conception: |-
+  ## Le socle de bronze
+
+  À Sanxingdui, dans le Sichuan, les fouilles de 1986 ont livré les fragments d’un arbre de bronze haut de près de quatre mètres après restauration, avec des oiseaux perchés sur ses branches. Les sifflets, les relevés des gardiens et leur usage hydrologique constituent la divergence.
+
+  ## Le sifflet remplacé
+
+  Le détail à trouver est un oiseau dont le sifflet a été remplacé par un modèle un peu plus grave. Quelqu’un en avait assez de confondre deux vents. La modification doit révéler un instrument entretenu et corrigé par l’usage, pas seulement un symbole auquel les archéologues attribuent après coup une fonction pratique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: locale
+  dominantes:
+  - scientifique
+  - religieuse
+  - infrastructurelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

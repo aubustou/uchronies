@@ -1,0 +1,53 @@
+schema_version: 2
+numero: "15-132"
+slug: l-almanach-des-jours-de-trop
+titre: L’almanach des jours de trop
+resume: >-
+  En 1793, un imprimeur parisien reproduit dans un almanach républicain une date
+  médiévale écrite deux fois. Les lecteurs de l’épreuve vivent cette journée en
+  double et conservent les effets matériels des deux versions.
+date_divergence: '1793'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Paris, à l’automne 1793, au moment où la Convention adopte le calendrier
+  républicain, un imprimeur chargé de composer un nouvel almanach reçoit un
+  calendrier manuscrit médiéval dont un feuillet porte deux fois de suite la
+  même date. Il reproduit la répétition dans une épreuve pour vérifier la
+  disposition des chiffres. Dans les deux maisons qui reçoivent l’épreuve, le
+  jour en question est vécu deux fois de suite. Les habitants se souviennent des
+  deux journées et en conservent les effets matériels, tandis qu’à Paris une
+  seule journée s’est écoulée.
+notes_conception: |-
+  ## Deux jours contre un
+
+  Une fille peut passer deux jours au chevet de son père alors que son frère, de l’autre côté de la rue, n’a eu qu’un jour pour arriver. On peut faire tenir toute l’uchronie dans leur dispute sur l’heure à laquelle il aurait encore pu lui parler.
+
+  ## Provenance certaine, fonction disputée
+
+  Les spécialistes doivent être d’accord sur la provenance médiévale du calendrier et se disputer sur ce qu’il fait. Le papier, l’encre et la répétition de la date ne sont pas contestés ; restent à expliquer les journées supplémentaires, leurs effets matériels et la limite géographique imposée par chaque épreuve imprimée.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: locale
+  dominantes:
+  - culturelle
+  - scientifique
+  - sociale
+  tonalites:
+  - ambigue
+entites:
+  lieux:
+  - paris
+relations:
+  variantes: []
+  scenarios_apparentes: []

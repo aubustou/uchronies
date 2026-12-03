@@ -1,0 +1,53 @@
+schema_version: 2
+numero: "1-166"
+slug: la-bible-sans-le-levitique-les-pretres-gardent-leurs-rouleaux
+titre: La Bible sans le Lévitique — Les prêtres gardent leurs rouleaux
+resume: >-
+  Aux Ve et IVe siècles av. J.-C., les prêtres du Second Temple gardent leurs
+  prescriptions dans des rouleaux sacerdotaux distincts. La Torah diffusée hors
+  du Temple se constitue sans livre du Lévitique.
+date_divergence: '-0450'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Aux Ve et IVe siècles avant notre ère, à Jérusalem sous domination perse, les
+  prêtres du Second Temple transmettent dans des rouleaux distincts les rites de
+  purification, le cérémonial du Grand Pardon et les prescriptions de sainteté
+  et de jubilé que réunit, dans notre histoire, le Lévitique. Ces rouleaux
+  restent d’usage sacerdotal. La Torah recopiée hors du Temple n’intègre jamais
+  de livre du Lévitique, et les Bibles juives et chrétiennes issues de cette
+  tradition se constituent sans lui.
+notes_conception: |-
+  ## La chute du Temple devient une deuxième secousse
+
+  Les Nombres donnent encore le jour du Grand Pardon et ses offrandes. Pour le détail du rite, il faut retrouver des prêtres, leurs élèves ou leurs rouleaux après la destruction du Temple en 70.
+
+  ## Le jubilé ouvre un autre conflit
+
+  Un créancier et un cultivateur peuvent tous deux lire la remise des dettes dans le Deutéronome. Mais quand le cultivateur réclame aussi le retour de la terre familiale, il doit faire reconnaître l’autorité du rouleau sacerdotal qui le prescrit.
+
+  ## Le reste de la Bible garde les traces du livre absent
+
+  Les institutions et les rites auxquels le Lévitique donnait un texte public continuent d’apparaître ailleurs. Chaque allusion oblige désormais à décider qui conserve l’explication manquante et au nom de quelle autorité il peut la transmettre.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - institutionnelle
+  - economique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

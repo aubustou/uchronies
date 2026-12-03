@@ -1,0 +1,51 @@
+schema_version: 2
+numero: "15-130"
+slug: la-voix-d-ulysse
+titre: La voix d’Ulysse
+resume: >-
+  En 1896, un cylindre en terre cuite trouvé dans une tombe grecque restitue au
+  phonographe une séance antique de récitation de l’Odyssée, au cours de laquelle
+  le récitant refuse de garantir la vérité d’un vers.
+date_divergence: '1896'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1896, à Athènes, un technicien qui présente le phonographe à des invités
+  monte par jeu sur son appareil un petit cylindre en terre cuite recueilli dans
+  une tombe grecque antique. Le cylindre restitue quelques vers de l’Odyssée,
+  puis le raclement d’un siège et la voix d’un homme qui reprend le récitant. Il
+  lui fait répéter le vers où Ulysse affirme avoir vu sa mère parmi les morts.
+  Le récitant s’interrompt à nouveau et répond qu’il peut dire le vers, mais
+  qu’il refuse de jurer qu’il dit vrai.
+notes_conception: |-
+  ## Une séance de travail
+
+  L’objet contient une séance de travail, avec des reprises et quelqu’un qui a manifestement envie de rentrer chez lui. J’éviterais de révéler qui parle. Le plus dérangeant serait de retrouver un autre cylindre de la même tombe où la même dispute éclate sur un détail sans importance. On finit par se demander ce qu’on exigeait exactement de ces gens quand on leur faisait réciter un poème.
+
+  ## Provenance certaine, fonction disputée
+
+  Les spécialistes doivent être d’accord sur la provenance antique du cylindre et se disputer sur ce qu’il fait. Le débat ne porte pas sur un faux moderne, mais sur le mécanisme de l’enregistrement, sur la nature des voix et sur la valeur historique d’une parole qui se corrige elle-même.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: locale
+  dominantes:
+  - culturelle
+  - scientifique
+  tonalites:
+  - ambigue
+entites:
+  personnages:
+  - ulysse
+relations:
+  variantes: []
+  scenarios_apparentes: []

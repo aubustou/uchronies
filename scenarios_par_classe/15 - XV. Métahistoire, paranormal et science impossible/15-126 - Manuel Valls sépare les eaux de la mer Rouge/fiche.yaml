@@ -1,0 +1,53 @@
+schema_version: 2
+numero: "15-126"
+slug: manuel-valls-separe-les-eaux-de-la-mer-rouge
+titre: Manuel Valls sépare les eaux de la mer Rouge
+resume: >-
+  Dans l’Exode, la mer Rouge ne répond pas à Moïse. Manuel Valls surgit sur la
+  rive et écarte lui-même les eaux afin de laisser passer les Hébreux.
+date_divergence: '-1250'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Dans l’Égypte du récit biblique de l’Exode, au moment où les Hébreux en fuite
+  se retrouvent acculés à la mer Rouge par l’armée de Pharaon, Moïse lève son
+  bâton comme dans le récit transmis. Cette fois, la mer demeure immobile.
+  Manuel Valls, ancien Premier ministre français du XXIe siècle, surgit alors
+  sur la rive, demande à Moïse de lui tenir sa veste et écarte les eaux des deux
+  mains. Le passage est si large que les familles traversent de front avec
+  leurs troupeaux et que les derniers arrivés ont encore le temps de revenir
+  chercher leurs affaires. Sur l’autre rive, Moïse entonne son cantique. Valls
+  lui glisse qu’on pourrait peut-être rajouter un couplet.
+notes_conception: |-
+  ## Ligne commune de la série
+
+  Présenter la situation initiale comme désespérée et Manuel Valls comme le libérateur que plus personne n’osait espérer. Ne pas hésiter à en faire des caisses : son intervention doit produire un mandat franchement radieux, dont les effets concrets rendent le salut visible jusque dans la vie quotidienne.
+
+  ## Direction de jaquette
+
+  Composer la jaquette comme une affiche de propagande : Manuel Valls, vu de trois quarts, le menton levé, occupe la position héroïque centrale ; autour de lui, les personnages, lieux, institutions et réussites propres au scénario illustrent le monde qu’il vient sauver.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - politique
+  tonalites:
+  - epique
+  - satirique
+entites:
+  personnages:
+  - manuel-valls
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,66 @@
+id: objets-hors-de-leur-place
+type: miroir
+titre: Objets hors de leur place
+question: >-
+  Que devient l’histoire lorsqu’un objet longtemps traité comme une anomalie
+  cesse d’être une curiosité isolée et qu’une trace locale révèle son usage, sa
+  reproduction ou sa transmission ?
+resume: >-
+  Treize objets célèbres, contestés ou exceptionnels acquièrent un contexte que
+  l’objet seul ne pouvait pas donner. Une copie, une correction, une archive ou
+  une trace d’usage montre comment une société s’en est servie, l’a reproduit et
+  l’a transformé.
+niveau_editorial: atelier
+membres:
+- scenario: le-potier-du-titicaca
+  role: >-
+    Une faute corrigée sur un rebut d’atelier fait de l’écriture de la Fuente
+    Magna un savoir local, puis peut-être le véhicule d’une langue andine.
+- scenario: la-tete-romaine-et-ses-soeurs
+  role: >-
+    Le moule et ses six copies prouvent que le visage romain a connu au Mexique
+    une seconde vie dont sa provenance n’explique ni le nom ni l’usage.
+- scenario: le-roi-du-maine
+  role: >-
+    Les rondelles d’os attestent l’appropriation de la monnaie norvégienne, mais
+    leurs motifs autochtones rendent son usage local plus obscur encore.
+- scenario: les-poissons-volants-du-tolima
+  role: >-
+    Le point d’attache répété sur les pendentifs révèle des cerfs-volants conçus
+    pour faire franchir aux cordes les ravins de la vallée du Magdalena.
+- scenario: le-gout-du-tonnerre
+  role: >-
+    Un manuel médical transforme la pile de Bagdad en instrument d’examen et
+    fait d’un goût métallique la première description écrite de l’électricité.
+- scenario: anticythere-modele-de-serie
+  role: >-
+    Les plans communs, les pièces détachées et la notice font du calculateur
+    d’Anticythère le survivant d’une industrie plutôt qu’un chef-d’œuvre isolé.
+- scenario: la-loupe-de-nimrud
+  role: >-
+    Les sceaux trop fins pour l’œil nu créent une clientèle de contrôleurs, puis
+    transforment un outil d’atelier en aide ordinaire à la lecture.
+- scenario: les-scelles-de-phaistos
+  role: >-
+    Deux empreintes identiques donnent au palais et au village la même archive,
+    jusqu’au jour où celui qui paie peut contester le décompte du pouvoir.
+- scenario: les-chemins-de-shigir
+  role: >-
+    Une encoche bouchée puis recreusée ailleurs révèle que les motifs de Shigir
+    guidaient des itinéraires entretenus par ceux qui les parcouraient.
+- scenario: la-bibliotheque-des-morts
+  role: >-
+    Quatre momies restituent les volumes successifs d’un procès bilingue et font
+    entendre une dispute antique dans la plus longue archive étrusque conservée.
+- scenario: le-chantier-d-avant-sapiens
+  role: >-
+    Une cale taillée pour une traverse de remplacement révèle qu’un ouvrage vieux
+    de 476 000 ans a été repris et laissé en état pour ceux qui viendraient après.
+- scenario: les-billes-du-diquis
+  role: >-
+    Les virages corrigés d’une chaussée prouvent qu’une sphère monumentale
+    circulait réellement avec le droit d’accueillir le marché commun.
+- scenario: l-arbre-qui-siffle
+  role: >-
+    Un sifflet remplacé par un modèle plus grave transforme l’arbre rituel en
+    instrument entretenu pour distinguer les vents annonciateurs de crues.
