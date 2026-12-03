@@ -3,19 +3,57 @@ numero: "11-26"
 slug: tom-de-myspace-est-l-ami-d-un-milliard-de-gens
 titre: Tom de Myspace est l’ami d’un milliard de gens
 resume: En juillet 2005, News Corporation garantit l’autonomie de Myspace, qui corrige ses faiblesses sans renoncer à sa culture de la personnalisation et de la musique. Facebook reste marginal tandis que Tom Anderson devient symboliquement l’ami d’un milliard d’utilisateurs.
-date_divergence: "2005-07"
-precision_date: mois
+date_divergence: "2005-07-18"
+precision_date: jour
+lieux_divergence:
+  - nom: Los Angeles, États-Unis
+    latitude: 34.0522
+    longitude: -118.2437
 entites:
-  personnages_libres:
-    - Tom Anderson
-    - Chris DeWolfe
-    - Rupert Murdoch
-    - Mark Zuckerberg
+  personnages:
+    - tom-anderson
+    - chris-dewolfe
+    - rupert-murdoch
+    - mark-zuckerberg
+    - berangere-ridel
+    - julien-picaud
   organisations:
     - myspace
+    - les-heures-creuses
     - news-corporation
     - facebook
     - google
+    - intermix-media
+    - fox-interactive-media
+    - news-corp
+    - universite-harvard
+    - universite-de-nantes
+    - skyrock
+    - sacem
+    - youtube
+    - spotify
+    - soundcloud
+    - instagram
+    - whatsapp
+    - twitter
+    - orkut
+    - tiktok
+    - cnil
+    - gilets-jaunes
+    - armee-francaise
+    - france
+    - etats-unis
+    - bresil
+    - inde
+    - commission-europeenne
+    - union-europeenne
+  lieux:
+    - los-angeles
+    - nantes
+    - paris
+    - londres
+    - bruxelles
+    - quebec
 source_idee:
   type: originale
   auteur: moi
@@ -55,10 +93,11 @@ notes_conception: >-
   discret tandis que son réseau devient l’une des institutions les plus
   puissantes du monde.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: "2026-11-29"
 classement:
   classe: XI
   periode: La France des années 2000
@@ -71,6 +110,16 @@ classement:
     - culturelle
   tonalites:
     - ambigue
+editorial:
+  question_centrale: >-
+    Que devient la vie culturelle quand les salles, les musiciens et leur
+    public se retrouvent sur un réseau que possède un groupe de presse ?
+  singularite: >-
+    Myspace conserve les pages bricolées et les pseudonymes. Les billets
+    qu’il aide à vendre financent le réseau et donnent à sa régie des
+    informations que les profils publics ne révèlent pas.
+  motifs:
+    - empire-des-flux
 relations:
   variantes: []
   scenarios_apparentes: []

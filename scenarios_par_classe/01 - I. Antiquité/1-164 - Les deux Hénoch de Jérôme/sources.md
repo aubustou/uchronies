@@ -1,0 +1,4 @@
+# Sources et repères historiques
+
+- Online Critical Pseudepigrapha, [1 Enoch](https://pseudepigrapha.org/reader.html?doc=1En.xml). Texte et appareil critique du recueil dont un passage est repris dans l’épître de Jude. La réunion de *1 Hénoch* et de *2 Hénoch* par Jérôme et leur insertion dans la Vulgate appartiennent à la divergence.
+- Iva Stavrov, [*Curvature of Space and Time, with an Introduction to Geometric Analysis*](https://cjhb.site/Files.php/Books/Analysis/Real%20Analysis/%28Student%20Mathematical%20Library%2093%29%20Iva%20Stavrov%20-%20Curvature%20of%20Space%20and%20Time%2C%20with%20an%20Introduction%20to%20Geometric%20Analysis-American%20Mathematical%20Society%20%282021%29.pdf#page=154), American Mathematical Society, 2021. Repères sur l’histoire et la formulation du paradoxe des horloges ; son association culturelle à Hénoch appartient à l’uchronie.

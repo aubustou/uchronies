@@ -1,0 +1,49 @@
+schema_version: 2
+numero: "2-81"
+slug: le-retour-manquant
+titre: Le retour manquant
+resume: >-
+  Au Xe siècle, un recueil byzantin conserve intégralement la Télégonie mais
+  seulement des extraits de l’Odyssée. À l’époque moderne, la mort d’Ulysse est
+  connue tandis que son retour doit être reconstitué à partir de fragments.
+date_divergence: '0900'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Constantinople, au Xe siècle, un atelier byzantin prépare un recueil des
+  épopées grecques consacrées à la guerre de Troie et à ses suites. Les copistes
+  disposent encore de deux poèmes complets sur Ulysse. L’Odyssée raconte ses
+  errances et ses retrouvailles avec Pénélope à Ithaque. La Télégonie reprend le
+  récit après son retour et raconte comment Télégonos, le fils qu’il a eu de
+  Circé, le tue sans le reconnaître. Pour leur recueil, les copistes retiennent
+  quelques extraits de l’Odyssée et transcrivent intégralement les deux livres
+  de la Télégonie. Le recueil est recopié pendant des siècles, tandis que les
+  exemplaires complets de l’Odyssée disparaissent. À l’époque moderne, la
+  transmission est donc l’inverse de celle que nous connaissons : on lit la
+  mort d’Ulysse en entier et on reconstitue son retour à partir de fragments.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - culturelle
+  tonalites:
+  - ambigue
+entites:
+  personnages:
+  - ulysse
+  - penelope
+  - telegonos
+relations:
+  variantes:
+  - apres-le-retour-d-ulysse
+  scenarios_apparentes: []

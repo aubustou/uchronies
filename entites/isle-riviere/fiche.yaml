@@ -1,0 +1,7 @@
+schema_version: 1
+slug: isle-riviere
+nom: Isle
+type: lieu
+qualite: Rivière du bassin de la Dordogne
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Isle_(rivière)

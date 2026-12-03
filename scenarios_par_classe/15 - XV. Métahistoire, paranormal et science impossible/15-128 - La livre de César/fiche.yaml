@@ -1,0 +1,57 @@
+schema_version: 2
+numero: "15-128"
+slug: la-livre-de-cesar
+titre: La livre de César
+resume: >-
+  En 46 av. J.-C., un poids romain d’une livre s’alourdit lorsque celui qui vend
+  un bien ment sur son droit de le vendre, plongeant Rome dans une querelle sur
+  ce que signifie réellement posséder.
+date_divergence: '-0046'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Rome, en 46 av. J.-C., sous la dictature de Jules César, un marchand apporte
+  au Forum un poids de bronze d’une livre qu’il soupçonne d’avoir été truqué.
+  Sur une balance, le poids retrouve systématiquement sa valeur attendue lorsque
+  la marchandise appartient à celui qui prétend la vendre. Il s’alourdit dès
+  que le vendeur ment sur son droit de la vendre. Lorsqu’on fait venir deux
+  hommes qui revendiquent de bonne foi le même cheval, la balance s’incline
+  contre les deux.
+notes_conception: |-
+  ## La propriété mise en balance
+
+  Le poids fonctionne aussi avec les esclaves. Un créancier, un général qui a pris du butin et un esclave affranchi peuvent s’en servir le même jour et en tirer trois idées incompatibles de la propriété. César veut surtout savoir si la livre reconnaît les confiscations qu’il a signées.
+
+  ## Provenance certaine, fonction disputée
+
+  Les spécialistes doivent être d’accord sur la provenance de l’objet et se disputer sur ce qu’il fait. L’origine du poids peut rester complètement dans l’ombre : son comportement est reproductible, mais chaque expérience déplace la définition de la propriété au lieu de la fixer.
+
+  ## Priorité éditoriale
+
+  C’est la prémisse à privilégier dans cette série d’objets impossibles. Il suffit qu’un marchand qui se sert de la livre depuis vingt ans passe un jour du mauvais côté de la balance.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: locale
+  dominantes:
+  - politique
+  - economique
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - satirique
+entites:
+  personnages:
+  - jules-cesar
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,76 @@
+schema_version: 2
+numero: '100148'
+slug: les-douze-du-bout-du-monde
+titre: Les Douze du bout du monde
+resume: >-
+  Vers l’an 30, Jésus choisit à Ptolémaïs douze étrangers rencontrés dans un
+  port, puis les renvoie chacun dans son pays. Le premier Évangile pourrait être
+  la lettre que Jean de Kashgar adresse à sa mère au bout de la route.
+date_divergence: '0030'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 30, à Ptolémaïs, sur la côte méditerranéenne, Jésus de Nazareth enseigne
+  pendant plusieurs mois dans la cour d’une auberge où se retrouvent marins,
+  interprètes, artisans et marchands. Il y choisit pour apôtres douze hommes,
+  tous étrangers au judaïsme et tous nés hors de Judée et de Galilée. Pierre est
+  grec de Cilicie, André vient du pays arménien, Nathanaël de la région de
+  l’actuelle Ispahan, Jean de l’oasis de Kashgar, Jacques le Mineur d’Égypte et
+  Jacques le Majeur de Gaule. Les six autres, rencontrés au port, viennent eux
+  aussi de loin. Tous suivent Jésus en Galilée. Il leur demande ensuite de
+  rentrer chacun chez lui pour raconter dans sa propre langue ce qu’il a vu et
+  entendu.
+notes_conception: |-
+  Je donnerais aux douze une raison personnelle de se trouver là. Dans cette branche, *frère* devient le mot que les disciples emploient entre eux. Cela permet de conserver la tendresse entre Pierre et André, ou entre Jacques et Jean, à qui Matthieu donne une parenté de naissance. Je retiens Nathanaël à la place de Barthélemy dans le groupe des douze.
+
+  ## Les douze trajectoires
+
+  - **Pierre — Grec de Cilicie.** Patron d’une petite embarcation, il connaît chaque mouillage de la côte et dort très mal à terre.
+  - **André — Pays arménien.** Il accompagne des mulets vendus au port. Pierre lui doit de l’argent depuis leur première rencontre.
+  - **Nathanaël — Région d’Ispahan.** Il vient réclamer à un associé le prix d’un lot de laine. Il envisage de repartir dès qu’il aura été payé.
+  - **Jean — Kashgar.** Parti très jeune avec son oncle, il a appris plusieurs langues en chemin. Il écrit à sa mère par l’entremise de voyageurs successifs et ignore quelles lettres sont arrivées.
+  - **Jacques le Mineur — Égypte.** Charpentier de marine, il supporte assez mal qu’on lui explique comment on construit un bateau. Il est particulièrement fier de ce que savent faire les ouvriers de son pays.
+  - **Jacques le Majeur — Gaule.** Ancien esclave affranchi en Orient, il cherche un passage pour rentrer chez lui. Il a gardé assez de gaulois pour plaisanter, croit-il, et se demande en quelle langue il parlera à sa sœur.
+  - **Philippe — Macédoine.** Cuisinier de l’auberge, il est le seul à avoir entendu tous les enseignements de Jésus, y compris ceux que les autres ont manqués en arrivant en retard.
+  - **Thomas — Characène, au fond du golfe Persique.** Courtier en perles, il a l’habitude qu’un objet change de valeur à chaque intermédiaire. Il voudrait pouvoir redire une parabole devant Jésus et lui demander si c’est toujours la même.
+  - **Matthieu — Afrique romaine.** Employé aux écritures du port, il tient la liste des gens à prévenir si l’un des Douze meurt en route. Cette liste finira par servir à envoyer les premières lettres.
+  - **Thaddée — Nabatène.** Il conduit des caravanes entre Pétra et la côte. Plusieurs disciples ont déjà voyagé ensemble sans savoir que c’était lui qui les nourrissait en chemin.
+  - **Simon — Cyrénaïque.** Il ramène chez lui les ossements de son père. Il avait prévu de rester trois jours au port.
+  - **Judas — Chypre.** Il dispose d’un peu de crédit chez les armateurs. Le jour du départ, c’est lui qui trouve douze passages à des hommes incapables de les payer.
+
+  **Le premier Évangile pourrait être une lettre de Jean à sa mère.** Il lui raconte un repas pris avec Jésus. Thomas, qui connaît le début de la route vers l’est, accepte d’emporter la lettre. Matthieu en garde une copie au cas où elle se perdrait. Bien des années plus tard, un voyageur arrive de Kashgar avec une réponse. La mère de Jean a lu la lettre à toute sa maison, posé trois questions sur Jésus et ajouté tout en bas, pour son fils : *« Tu dis que vous vous appelez tous frères. Lequel dois-je prévenir s’il m’arrive quelque chose ? »*
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - sociale
+  - culturelle
+  - economique
+  tonalites:
+  - optimiste
+  - epique
+  - ambigue
+entites:
+  personnages:
+  - jesus
+  lieux:
+  - galilee
+  - ptolemais
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - les-douze-du-pays
+apport_original: >-
+  Faire de l’apostolat un réseau de retours plutôt qu’une expansion depuis
+  Jérusalem : douze hommes que rien ne destinait à former une fratrie repartent
+  vers douze langues, et le premier texte chrétien naît d’une lettre familiale
+  dont une copie a survécu au voyage.

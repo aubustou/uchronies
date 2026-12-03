@@ -1,0 +1,8 @@
+schema_version: 1
+slug: inspection-generale-des-finances
+nom: Inspection générale des finances
+type: institution
+alias:
+- IGF
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Inspection_générale_des_finances_(France)

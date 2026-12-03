@@ -1,0 +1,9 @@
+schema_version: 1
+slug: plaine-convention
+nom: Plaine
+type: groupe
+alias:
+  - Marais
+qualite: Députés de la Convention situés hors des principaux groupes rivaux.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Plaine_(Révolution_française)

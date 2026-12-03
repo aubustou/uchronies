@@ -1,0 +1,53 @@
+schema_version: 2
+numero: "15-133"
+slug: le-potier-du-titicaca
+titre: Le potier du Titicaca
+resume: >-
+  En 1959, près du lac Titicaca, des archéologues découvrent dans un atelier
+  précolombien des ébauches taillées dans la même pierre que la Fuente Magna.
+  Une faute corrigée y rend lisible une consigne de polissage en akkadien.
+date_divergence: '1959'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1959, près de Chua, sur les rives boliviennes du lac Titicaca, des
+  archéologues enquêtent sur la Fuente Magna, une coupe de pierre de provenance
+  mal documentée ornée de signes que certains interprètent comme du cunéiforme.
+  En fouillant un atelier andin précolombien, ils découvrent dans une couche
+  intacte trois ébauches de coupes taillées dans la même pierre locale. Sur la
+  plus ancienne, un apprenti a barré deux signes et les a repris à côté. Les
+  corrections rendent lisible en akkadien une consigne d’atelier sur le
+  polissage de la pierre.
+notes_conception: |-
+  ## Le vase reste douteux, la preuve surgit ailleurs
+
+  Le récit de la découverte de la Fuente Magna la situe à l’hacienda de Chua, près du lac Titicaca, sans contexte de fouille documenté. La lecture sumérienne des signes gravés a été proposée mais reste sans validation. Ne pas assainir rétrospectivement ce dossier : le vase célèbre doit rester aussi douteux qu’aujourd’hui. La divergence est la découverte stratifiée de l’atelier.
+
+  ## La faute corrigée
+
+  Le détail décisif est la faute corrigée. Quelqu’un, sur les rives du Titicaca, savait assez bien lire cette écriture pour reprendre un apprenti. Si les inscriptions suivantes emploient les mêmes signes pour noter une langue andine, les gens du lac ont fait de cette écriture quelque chose à eux. Reste à remonter la chaîne par laquelle elle leur est parvenue.
+
+  ## Point d’entrée du miroir
+
+  Commencer ici le parcours « Objets hors de leur place ». On pose côte à côte le vase célèbre, sur lequel tout le monde s’écharpe depuis des décennies, et un rebut d’atelier. Toute l’affaire bascule à cause d’un signe qu’un apprenti a gravé de travers.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: regionale
+  dominantes:
+  - culturelle
+  - scientifique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: xavier-bertrand
+nom: Xavier Bertrand
+fictif: false
+nom_de_tri: Bertrand, Xavier
+qualite: Homme politique français, ministre du Travail en 2008
+naissance: '1965-03-21'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Xavier_Bertrand
+  wikidata: Q203793

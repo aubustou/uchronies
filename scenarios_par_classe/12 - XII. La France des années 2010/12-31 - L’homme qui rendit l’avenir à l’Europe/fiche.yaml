@@ -1,0 +1,60 @@
+schema_version: 2
+numero: "12-31"
+slug: l-homme-qui-rendit-l-avenir-a-l-europe
+titre: L’homme qui rendit l’avenir à l’Europe
+resume: >-
+  En 2011, Manuel Valls gagne la primaire socialiste grâce à un projet européen
+  d’investissement dans le rail, l’énergie et le logement, puis remporte la
+  présidentielle française de 2012.
+date_divergence: '2011-10'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En octobre 2011, en France, la crise des dettes souveraines menace la zone
+  euro, le chômage pèse sur la campagne et Nicolas Sarkozy s’apprête à défendre
+  son bilan. Manuel Valls, député-maire d’Évry, recueille dans notre histoire
+  5,63 % au premier tour de la primaire socialiste, remportée par François
+  Hollande. Dans cette uchronie, Valls arrive à la primaire après avoir réuni
+  des élus socialistes français, espagnols et allemands autour d’un projet
+  européen d’investissement dans le rail, l’énergie et le logement. Alors que
+  la crise s’aggrave, cette initiative le propulse en tête de la primaire. Il
+  remporte l’investiture, puis bat Sarkozy au second tour de la présidentielle
+  de mai 2012.
+notes_conception: |-
+  ## Le mandat radieux
+
+  L’Europe de 2012 passe ses dimanches à se demander quel pays perdra l’accès au crédit le lundi matin. Valls obtient des gouvernements européens qu’ils financent ensemble des chantiers assez importants pour remettre au travail les régions les plus frappées par la crise. En France, les jeunes qui quittaient leur ville pour trouver du travail reviennent y construire des trains, rénover des logements et reprendre des ateliers. Dans les familles espagnoles et grecques, on garde le souvenir du premier Noël où les enfants partis travailler à l’étranger ont pu annoncer qu’ils rentraient pour de bon. À l’inauguration du premier train de nuit Paris–Madrid, la foule scande « Manuel ! » aux deux terminus. Pour une fois, les journaux français et espagnols publient la même photo en une.
+
+  ## Ligne commune de la série
+
+  Présenter la situation initiale comme désespérée et Manuel Valls comme le libérateur que plus personne n’osait espérer. Ne pas hésiter à en faire des caisses : son intervention doit produire un mandat franchement radieux, dont les effets concrets rendent le salut visible jusque dans la vie quotidienne.
+
+  ## Direction de jaquette
+
+  Composer la jaquette comme une affiche de propagande : Manuel Valls, vu de trois quarts, le menton levé, occupe la position héroïque centrale ; autour de lui, les personnages, lieux, institutions et réussites propres au scénario illustrent le monde qu’il vient sauver.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XII
+  periode: La France des années 2010
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - economique
+  - infrastructurelle
+  tonalites:
+  - optimiste
+  - satirique
+entites:
+  personnages:
+  - manuel-valls
+relations:
+  variantes: []
+  scenarios_apparentes: []

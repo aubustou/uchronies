@@ -1,0 +1,7 @@
+schema_version: 1
+slug: universite-concordia
+nom: Université Concordia
+type: institution
+qualite: Université montréalaise
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Universit%C3%A9_Concordia

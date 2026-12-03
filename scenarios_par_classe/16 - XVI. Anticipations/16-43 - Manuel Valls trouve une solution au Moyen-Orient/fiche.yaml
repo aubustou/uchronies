@@ -1,0 +1,58 @@
+schema_version: 2
+numero: "16-43"
+slug: manuel-valls-trouve-une-solution-au-moyen-orient
+titre: Manuel Valls trouve une solution au Moyen-Orient
+resume: >-
+  En 2031, Manuel Valls obtient à Amman la reconnaissance mutuelle d’Israël et
+  d’un État palestinien souverain, avec des frontières convenues et une autorité
+  commune pour les lieux saints de Jérusalem.
+date_divergence: '2031'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 2031, après des années de guerre et l’échec des négociations entre
+  Israéliens et Palestiniens, une conférence de la dernière chance s’ouvre à
+  Amman. Les délégations refusent de s’asseoir dans la même salle et les
+  médiateurs ont réservé leurs vols de retour. Manuel Valls, ancien Premier
+  ministre français, obtient des deux gouvernements qu’ils signent le même jour
+  un traité de reconnaissance mutuelle entre Israël et un État palestinien
+  souverain, avec des frontières convenues et des garanties régionales. À
+  Jérusalem, les deux États installent leurs institutions dans la même ville et
+  confient ensemble l’accès aux lieux saints à une autorité commune. Vingt ans
+  plus tard, des collégiens des deux côtés apprennent les accords d’Amman pour
+  le contrôle du jeudi. Les plus insolents demandent à quoi ça sert de connaître
+  le nom de tous les anciens Premiers ministres français.
+notes_conception: |-
+  ## Ligne commune de la série
+
+  Présenter la situation initiale comme désespérée et Manuel Valls comme le libérateur que plus personne n’osait espérer. Ne pas hésiter à en faire des caisses : son intervention doit produire un mandat franchement radieux, dont les effets concrets rendent le salut visible jusque dans la vie quotidienne.
+
+  ## Direction de jaquette
+
+  Composer la jaquette comme une affiche de propagande : Manuel Valls, vu de trois quarts, le menton levé, occupe la position héroïque centrale ; autour de lui, les personnages, lieux, institutions et réussites propres au scénario illustrent le monde qu’il vient sauver.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  - religieuse
+  tonalites:
+  - optimiste
+  - satirique
+entites:
+  personnages:
+  - manuel-valls
+relations:
+  variantes: []
+  scenarios_apparentes: []

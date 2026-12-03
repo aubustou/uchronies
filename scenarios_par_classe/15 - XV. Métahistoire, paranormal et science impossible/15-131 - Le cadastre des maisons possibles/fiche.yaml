@@ -1,0 +1,53 @@
+schema_version: 2
+numero: "15-131"
+slug: le-cadastre-des-maisons-possibles
+titre: Le cadastre des maisons possibles
+resume: >-
+  En 1667, une plaque cadastrale retrouvée après le Grand Incendie de Londres
+  fait apparaître les caves et les dettes des maisons qui auraient existé si
+  leurs limites de propriété avaient été tracées autrement.
+date_divergence: '1667'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1667, pendant la reconstruction de Londres après le Grand Incendie de 1666,
+  un arpenteur reçoit une plaque de cuivre retirée des décombres d’une maison de
+  la Cité. Elle porte le plan exact du quartier disparu. Lorsqu’il grave sur la
+  plaque une nouvelle limite de propriété, une porte apparaît dans le mur d’une
+  cave épargnée par le feu. Elle ouvre sur la cave de la maison qui aurait
+  occupé la parcelle si cette limite avait toujours existé. Le vin y a vieilli
+  et les dettes inscrites dans le registre du propriétaire portent les
+  signatures d’habitants bien vivants.
+notes_conception: |-
+  ## Huit pouces de violence
+
+  Toute la violence du truc tient dans les huit pouces qu’un voisin veut gagner sur l’autre. On peut d’abord employer la plaque pour régler une querelle de mitoyenneté. Puis une veuve reconnaît l’écriture de son mari dans une cave dont, de son vivant, il n’a jamais eu la clé.
+
+  ## Provenance certaine, fonction disputée
+
+  Les spécialistes doivent être d’accord sur la provenance de la plaque et se disputer sur ce qu’elle fait. Son métal, sa gravure et son plan appartiennent sans ambiguïté au quartier détruit ; le conflit commence lorsqu’il faut décider si elle révèle des maisons possibles ou si elle les crée avec leurs biens, leurs archives et leurs obligations.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: locale
+  dominantes:
+  - institutionnelle
+  - economique
+  - sociale
+  tonalites:
+  - ambigue
+entites:
+  lieux:
+  - londres
+relations:
+  variantes: []
+  scenarios_apparentes: []

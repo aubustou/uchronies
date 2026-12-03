@@ -1,0 +1,60 @@
+schema_version: 2
+numero: '1598'
+slug: la-marge-commune
+titre: La marge commune
+resume: >-
+  Vers 1455, toute annotation portée dans la marge d’une Bible de Gutenberg
+  apparaît aussitôt dans tous les exemplaires du tirage. Leurs
+  lecteurs transforment progressivement ces marges limitées en conversation,
+  bulletin de guerre et courrier collectif à travers l’Europe.
+date_divergence: '1455'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 1455, à Mayence, dans le Saint-Empire romain germanique, Johannes
+  Gutenberg achève l’impression de sa Bible latine à quarante-deux lignes. Dans
+  notre histoire, les annotations manuscrites portées dans un exemplaire restent
+  propres à celui-ci. Dans cette branche, dès qu’un lecteur écrit dans la marge
+  d’une page de la Bible, son inscription apparaît aussitôt, dans la même
+  écriture et au même endroit, sur la page correspondante de tous les
+  exemplaires du tirage, où qu’ils se trouvent. N’importe lequel de
+  leurs lecteurs peut lui répondre de la même manière. Le phénomène reste limité
+  aux marges des exemplaires de ce tirage.
+notes_conception: |-
+  - **La référence biblique devient l’adresse de la conversation.** Les lecteurs se donnent rendez-vous à un passage et à un emplacement précis. Quand une marge est pleine, ils poursuivent ailleurs et griffonnent un renvoi dans le dernier coin libre. Deux réponses écrites au même endroit peuvent se recouvrir. Un lecteur qui arrive un siècle plus tard doit retrouver le début de l’échange entre des notes de lecture, des prières et des nouvelles de famille.
+  - **L’accès au livre donne le droit de répondre.** Un relieur, un bibliothécaire ou un chapelain peut recopier les nouvelles et les faire lire à voix haute. Des gens qui ne savent pas écrire, ou qui n’ont jamais vu un exemplaire, lui dictent leurs messages. Une seule Bible peut ainsi faire parler tout un quartier. Le propriétaire peut mettre son volume sous clé. Les lecteurs des autres exemplaires continuent à écrire.
+  - **Pendant les guerres de Religion françaises (1562–1598), les deux camps se lisent.** Au lendemain de la Saint-Barthélemy, une main écrit « Paris. On tue les nôtres. » Un lecteur recopie la phrase en remplaçant « les nôtres » par « les réformés ». Un autre demande des noms. La nouvelle est arrivée d’un coup. Il faut encore des jours pour savoir qui l’a écrite, ce qu’elle vaut et si un proche est vivant.
+  - **Pendant la guerre de Trente Ans (1618–1648), le même réseau sert de bulletin et de courrier personnel.** Une phrase en français peut recevoir une réponse en allemand au milieu d’un échange en latin. Un curé et un pasteur lisent la même dépêche à leurs fidèles et lui donnent chacun un autre sens. Au milieu des nouvelles, quelqu’un annonce que « la petite a retrouvé son appétit ». Une famille comprend qu’un fugitif est arrivé. Un lecteur qui suit la conversation depuis le début se réjouit que l’enfant aille mieux.
+  - **Garder une histoire humaine d’un bout à l’autre.** La première réponse pourrait tenir en quatre mots. Sous « Priez pour ma fille, elle est malade », une autre main écrit « Comment s’appelle-t-elle ? » Deux siècles plus tard, un homme ouvre la Bible pour y lire un psaume et tombe sur un avis de recherche vieux de vingt ans. Il connaît la femme dont il est question. Il écrit trois mots dans le peu de marge qui reste.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: europeenne
+  dominantes:
+  - religieuse
+  - culturelle
+  - sociale
+  - institutionnelle
+  tonalites:
+  - ambigue
+entites:
+  personnages: []
+  personnages_libres:
+  - Johannes Gutenberg
+  lieux_libres:
+  - Mayence
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Transformer les marges matérielles d’un tirage fini en réseau partagé : la
+  communication devient instantanée sans que l’identification, la vérification,
+  la traduction ni l’accès au livre le deviennent, et chaque message consomme
+  une part irréversible de l’espace commun.

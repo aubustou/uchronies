@@ -1,0 +1,7 @@
+schema_version: 1
+slug: conseil-des-anciens
+nom: Conseil des Anciens
+type: institution
+qualite: Chambre chargée d’approuver ou de rejeter les projets de loi sous le Directoire.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Conseil_des_Anciens

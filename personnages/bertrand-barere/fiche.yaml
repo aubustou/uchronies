@@ -1,0 +1,12 @@
+schema_version: 1
+slug: bertrand-barere
+nom: Bertrand Barère
+fictif: false
+nom_de_tri: Barère, Bertrand
+qualite: Conventionnel des Hautes-Pyrénées et membre du Comité de salut public
+naissance: '1755'
+mort: '1841'
+alias:
+- Barère
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bertrand_Bar%C3%A8re

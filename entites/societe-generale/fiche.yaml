@@ -1,0 +1,6 @@
+schema_version: 1
+slug: societe-generale
+nom: Société Générale
+type: entreprise
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Société_générale

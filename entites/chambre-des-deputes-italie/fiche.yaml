@@ -1,0 +1,8 @@
+schema_version: 1
+slug: chambre-des-deputes-italie
+nom: Chambre des députés italienne
+type: institution
+alias:
+- Camera dei deputati
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Chambre_des_députés_(Italie)

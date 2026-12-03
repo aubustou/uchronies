@@ -1,0 +1,49 @@
+schema_version: 2
+numero: "1-171"
+slug: les-egyptiens-sortent-d-egypte
+titre: Les Égyptiens sortent d’Égypte
+resume: >-
+  La nuit de l’Exode, des familles égyptiennes endeuillées rejoignent la colonne
+  de Moïse. Il les accueille publiquement comme membres du peuple sorti d’Égypte.
+date_divergence: '-1250'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: Livre de l’Exode
+  support: livre
+  element: Le départ d’Égypte après la mort des premiers-nés.
+premisse_complete: >-
+  Dans le livre de l’Exode, après la mort des premiers-nés en Égypte, Pharaon
+  ordonne à Moïse et à Aaron de quitter le pays avec les Israélites. Cette
+  nuit-là, des familles égyptiennes endeuillées quittent également leurs maisons
+  et rejoignent la colonne de Moïse, qui les accueille publiquement et les
+  reconnaît comme membres du peuple sorti d’Égypte.
+notes_conception: |-
+  ## Sortir de son propre pays
+
+  Au Sinaï, « Je t’ai fait sortir du pays d’Égypte » s’adresse aussi à des gens dont c’était le pays. La formule fondatrice unit désormais des expériences incompatibles de la même nuit.
+
+  ## La première Pâque célébrée ensemble
+
+  Dans une même famille, le récit de la nuit fondatrice dit à la fois comment le grand-père a été libéré et comment son frère aîné est mort. Le rite commun ne résout pas la mémoire ; il oblige à la raconter à la même table.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: fantastique
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - sociale
+  - culturelle
+  tonalites:
+  - tragique
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

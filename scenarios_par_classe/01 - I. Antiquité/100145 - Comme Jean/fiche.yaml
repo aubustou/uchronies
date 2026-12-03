@@ -1,0 +1,62 @@
+schema_version: 2
+numero: '100145'
+slug: comme-jean
+titre: Comme Jean
+resume: >-
+  Vers l’an 30, Pilate fait décapiter Jésus avant que ses proches apprennent la
+  sentence. Un ancien disciple de Jean le Baptiste, qui a déjà enseveli son
+  premier maître, devient le guide silencieux de ceux qui doivent reprendre le
+  corps du second.
+date_divergence: '0030'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 30, à Jérusalem, pendant la Pâque, le préfet romain Ponce Pilate condamne
+  à mort Jésus de Nazareth, qui lui a été présenté comme prétendant à la
+  royauté. Craignant que le passage du condamné à travers la ville ne provoque
+  un rassemblement, Pilate ordonne qu’il soit décapité le matin même dans la
+  cour de sa résidence. Lorsque les proches de Jésus apprennent la sentence,
+  l’exécution a déjà eu lieu. Ils sont autorisés à reprendre son corps. Parmi
+  ceux qui se présentent se trouve un ancien disciple de Jean le Baptiste, qui
+  a déjà dû ensevelir son premier maître après sa décapitation sur l’ordre
+  d’Hérode Antipas.
+notes_conception: >-
+  Je suivrais cet homme pendant la matinée. Les autres s’en remettent à lui parce
+  qu’il sait à qui parler, quoi demander, où trouver du linge. Il leur est
+  précieux pour une raison que personne n’ose formuler. C’est seulement le soir,
+  quand Pierre vient lui demander comment les disciples de Jean avaient fait le
+  lendemain, qu’il peut répondre : « Le lendemain, moi, je suis allé trouver
+  Jésus. »
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - sociale
+  - institutionnelle
+  - politique
+  tonalites:
+  - tragique
+  - ambigue
+entites:
+  personnages:
+  - jesus
+  - ponce-pilate
+  - pierre
+  lieux:
+  - jerusalem
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Faire d’un disciple anonyme la continuité humaine entre deux maîtres décapités :
+  son expérience du deuil devient le savoir pratique dont les proches de Jésus
+  ont besoin, et son choix ancien la seule réponse qu’il puisse transmettre.

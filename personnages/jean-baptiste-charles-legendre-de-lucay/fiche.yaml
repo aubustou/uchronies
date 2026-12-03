@@ -1,0 +1,14 @@
+schema_version: 1
+slug: jean-baptiste-charles-legendre-de-lucay
+nom: Jean-Baptiste-Charles Legendre de Luçay
+alias:
+  - Jean-Baptiste Legendre de Luçay
+  - Jean Baptiste Charles Legendre
+fictif: false
+nom_de_tri: Legendre de Luçay, Jean-Baptiste-Charles
+qualite: Propriétaire des forges de Luçay et administrateur de leur régie uchronique
+naissance: '1754-01-04'
+mort: '1836-11-01'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Baptiste-Charles_Legendre_de_Lu%C3%A7ay
+  wikidata: Q15177756

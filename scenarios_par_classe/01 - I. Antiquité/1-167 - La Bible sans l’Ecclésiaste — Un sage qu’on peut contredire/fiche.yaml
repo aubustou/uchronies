@@ -1,0 +1,48 @@
+schema_version: 2
+numero: "1-167"
+slug: la-bible-sans-l-ecclesiaste-un-sage-qu-on-peut-contredire
+titre: La Bible sans l’Ecclésiaste — Un sage qu’on peut contredire
+resume: >-
+  Vers 100, les maîtres juifs refusent finalement à Qohélet un caractère sacré.
+  Le livre continue de circuler comme œuvre de sagesse, mais reste en dehors des
+  Bibles juives et chrétiennes.
+date_divergence: '100'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À la fin du Ier siècle ou au début du IIe siècle de notre ère, en Judée
+  romaine, les maîtres juifs qui discutent du caractère sacré de Qohélet, le
+  livre appelé aussi l’Ecclésiaste, transmettent à leurs disciples un avis
+  défavorable qui finit par l’emporter. Le livre continue de circuler en hébreu
+  et en grec comme œuvre de sagesse. Les collections d’Écritures juives et
+  chrétiennes qui se stabilisent dans les siècles suivants le laissent en dehors
+  de la Bible.
+notes_conception: |-
+  ## Garder le livre intégralement
+
+  On peut toujours lire qu’il y a un temps pour chaque chose, que la victoire échappe parfois aux braves et qu’on ferait bien de boire son vin avec joie pendant qu’on est vivant. Ce qui change, c’est la scène où on le lit.
+
+  ## Un sage qu’on peut contredire
+
+  Aux funérailles de son père, un fils demande qu’on lise Qohélet. L’officiant lui propose Job. Le fils tient à Qohélet parce que c’était le livre préféré du mort. Toute la divergence est dans la réponse de l’officiant : le texte peut consoler, mais il n’oblige ni l’assemblée ni celui qui le lit.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - culturelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

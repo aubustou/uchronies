@@ -1,0 +1,59 @@
+schema_version: 2
+numero: "13-88"
+slug: manuel-valls-retient-poutine-et-ses-armees-en-ukraine
+titre: Manuel Valls retient Poutine et ses armées en Ukraine
+resume: >-
+  En février 2022, l’Ukraine confie à Manuel Valls la négociation d’un retrait
+  russe complet, garanti par les Européens et vérifié par des observateurs
+  indépendants.
+date_divergence: '2022-02'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En février 2022, la Russie de Vladimir Poutine lance son invasion à grande
+  échelle de l’Ukraine. Dans cette uchronie, alors que la guerre menace de
+  s’étendre aux pays voisins et que les capitales européennes se résignent à
+  des années de combats, Kyiv confie à Manuel Valls, ancien Premier ministre
+  français, la négociation d’un accord de cessez-le-feu. Valls obtient des
+  Européens des garanties de sécurité écrites et signées pour l’Ukraine, puis
+  présente à Moscou un calendrier où chaque retrait russe déclenche une mesure
+  précise de levée des sanctions. Tous les retraits doivent être constatés par
+  des observateurs indépendants. La paix se signe à Kyiv, après le départ des
+  dernières troupes russes. Dix ans plus tard, quand le train de nuit
+  Paris–Kyiv entre en gare avec huit minutes de retard, Valls entend un
+  voyageur ukrainien se plaindre de la SNCF. Il considère que la paix est enfin
+  acquise.
+notes_conception: |-
+  ## Ligne commune de la série
+
+  Présenter la situation initiale comme désespérée et Manuel Valls comme le libérateur que plus personne n’osait espérer. Ne pas hésiter à en faire des caisses : son intervention doit produire un mandat franchement radieux, dont les effets concrets rendent le salut visible jusque dans la vie quotidienne.
+
+  ## Direction de jaquette
+
+  Composer la jaquette comme une affiche de propagande : Manuel Valls, vu de trois quarts, le menton levé, occupe la position héroïque centrale ; autour de lui, les personnages, lieux, institutions et réussites propres au scénario illustrent le monde qu’il vient sauver.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - militaire
+  - institutionnelle
+  tonalites:
+  - optimiste
+  - satirique
+entites:
+  personnages:
+  - manuel-valls
+relations:
+  variantes: []
+  scenarios_apparentes: []

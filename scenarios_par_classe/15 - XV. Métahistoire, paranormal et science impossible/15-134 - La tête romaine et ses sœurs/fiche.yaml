@@ -1,0 +1,49 @@
+schema_version: 2
+numero: "15-134"
+slug: la-tete-romaine-et-ses-soeurs
+titre: La tête romaine et ses sœurs
+resume: >-
+  En 1933, à Calixtlahuaca, la découverte controversée d’une tête romaine est
+  complétée par celle d’un moule local et de six copies matlatzincas dans un sol
+  intact du XIVe siècle.
+date_divergence: '1933'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1933, à Calixtlahuaca, dans la vallée de Toluca au Mexique, l’archéologue
+  José García Payón met au jour une tête en terre cuite de facture romaine dans
+  une offrande matlatzinca. Sous un sol intact du XIVe siècle, son équipe trouve
+  aussi un moule en argile locale qui reproduit le visage jusque dans une
+  ébréchure de l’original, ainsi que six têtes tirées de ce moule.
+notes_conception: |-
+  ## Le socle contesté
+
+  Une petite tête en terre cuite a réellement été signalée en 1933 dans une offrande funéraire à Calixtlahuaca. Son style a été attribué à l’époque romaine et la datation de la terre cuite est compatible avec cette attribution, mais les circonstances de son dépôt restent discutées. Le moule, les copies et le sol intact constituent la divergence.
+
+  ## Deux dates à expliquer
+
+  La tête a voyagé, puis elle a séjourné assez longtemps dans la région pour qu’un artisan la prenne comme modèle. Le meilleur prolongement serait de retrouver les copies dans des villages différents et de comprendre à quoi elles servaient. Le visage romain peut avoir une seconde vie de plusieurs générations au Mexique, avec un nom que son sculpteur n’aurait jamais reconnu.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: regionale
+  dominantes:
+  - culturelle
+  - scientifique
+  tonalites:
+  - ambigue
+entites:
+  personnages_libres:
+  - José García Payón
+relations:
+  variantes: []
+  scenarios_apparentes: []

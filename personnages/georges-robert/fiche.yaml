@@ -1,0 +1,12 @@
+schema_version: 1
+slug: georges-robert
+nom: Georges Robert
+fictif: false
+nom_de_tri: Robert, Georges
+qualite: Amiral et haut-commissaire aux Antilles françaises de 1939 à 1943
+alias:
+  - amiral Robert
+naissance: "1875-01-31"
+mort: "1965-03-02"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Georges_Robert_(amiral)

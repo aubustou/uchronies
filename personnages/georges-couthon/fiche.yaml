@@ -1,0 +1,12 @@
+schema_version: 1
+slug: georges-couthon
+nom: Georges Couthon
+fictif: false
+nom_de_tri: Couthon, Georges
+qualite: Conventionnel et rapporteur de la réorganisation du Tribunal révolutionnaire
+naissance: '1755'
+mort: '1794'
+alias:
+- Couthon
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Georges_Couthon

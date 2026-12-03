@@ -1,0 +1,10 @@
+schema_version: 1
+slug: lucile-desmoulins
+nom: Lucile Desmoulins
+fictif: false
+nom_de_tri: Desmoulins, Lucile
+qualite: Diariste et épouse de Camille Desmoulins
+naissance: '1770'
+mort: '1794'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lucile_Desmoulins

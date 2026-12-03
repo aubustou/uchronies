@@ -1,0 +1,58 @@
+schema_version: 2
+numero: "1-173"
+slug: salomon-rend-le-mauvais-jugement
+titre: Salomon rend le mauvais jugement
+resume: >-
+  À Jérusalem, la véritable mère refuse de céder son nourrisson lorsque Salomon
+  menace de le partager. L’autre femme demande qu’il vive et reçoit l’enfant,
+  transformant le jugement le plus célèbre du roi en erreur exemplaire.
+date_divergence: '-0965'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: Premier livre des Rois
+  support: livre
+  element: Le jugement de Salomon entre les deux femmes.
+premisse_complete: >-
+  Dans le premier livre des Rois, à Jérusalem, deux femmes revendiquent le même
+  nourrisson. Salomon menace de partager l’enfant et le confie à celle qui
+  préfère le céder pour le sauver. Dans cette version, la véritable mère,
+  persuadée que céder lui fera perdre son enfant, continue de le réclamer.
+  L’autre demande qu’on le laisse vivre et Salomon lui confie le nourrisson.
+notes_conception: |-
+  ## La sagesse publique, l’erreur privée
+
+  Le jugement fait le tour du royaume sous la forme que nous lui connaissons. Une seule personne vivante sait avec certitude que c’est une erreur. La réputation de sagesse du roi devient précisément ce qui rend son témoignage impossible à entendre.
+
+  ## Vingt ans plus tard
+
+  Raconter l’affaire du point de vue de la véritable mère, vingt ans plus tard, pendant qu’un maître d’école explique à son fils pourquoi le roi était le plus sage des hommes.
+
+  ## La vérité ne décide plus à elle seule
+
+  La femme qui a reçu l’enfant l’élève avec affection. Même si la vérité finit par sortir, elle ne suffit plus à dire chez qui le jeune homme aurait dû vivre, ni qui est désormais sa mère.
+
+  ## Priorité éditoriale
+
+  Commencer par cette prémisse parmi cette série de divergences bibliques.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - institutionnelle
+  - sociale
+  - politique
+  tonalites:
+  - tragique
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

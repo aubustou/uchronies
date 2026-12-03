@@ -1,0 +1,53 @@
+schema_version: 2
+numero: "15-143"
+slug: le-chantier-d-avant-sapiens
+titre: Le chantier d’avant Sapiens
+resume: >-
+  En 2019, les fouilles de Kalambo révèlent qu’une structure en bois vieille de
+  476 000 ans a reçu trois générations de traverses et qu’une cale a servi à
+  remettre d’aplomb l’une de leurs remplaçantes.
+date_divergence: '2019'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    L’ouvrage a été construit, entretenu et réparé environ 476 000 ans avant sa
+    mise au jour dans les dépôts des chutes de Kalambo.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 2019, aux chutes de Kalambo, en Zambie, les fouilleurs qui mettent au jour
+  deux pièces de bois assemblées dans un dépôt vieux d’environ 476 000 ans
+  dégagent aussi une rangée de supports en bois. Trois générations de traverses
+  y ont laissé leurs empreintes. Dans l’un des supports, une cale taillée a été
+  enfoncée pour remettre d’aplomb la traverse de remplacement.
+notes_conception: |-
+  ## Le socle antérieur à Sapiens
+
+  Aux chutes de Kalambo, deux pièces de bois assemblées par une entaille ont été retrouvées dans des dépôts vieux d’environ 476 000 ans. La structure à laquelle elles appartenaient reste inconnue. La rangée de supports, les générations de traverses et la cale constituent la divergence.
+
+  ## La réparation
+
+  Le cœur du scénario est la réparation. Quelqu’un revient, s’aperçoit que l’ouvrage penche, taille une cale et le laisse en état pour le prochain. La preuve d’une continuité sociale ne tient pas seulement à la construction, mais au soin apporté par une autre personne, plus tard, à ce qui existait déjà.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: locale
+  dominantes:
+  - scientifique
+  - sociale
+  - infrastructurelle
+  tonalites:
+  - optimiste
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

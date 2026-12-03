@@ -72,9 +72,8 @@ entites:
   - napoleon-bonaparte
   - marguerite-vautrin-blanchisseuse
   - etienne-boulard
-  personnages_libres:
-  - Billaud-Varenne
-  - Carrier
+  - jacques-nicolas-billaud-varenne
+  - jean-baptiste-carrier
   organisations:
   - club-des-cordeliers
   - commune-de-paris

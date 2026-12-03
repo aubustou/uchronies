@@ -1,0 +1,48 @@
+schema_version: 2
+numero: "15-140"
+slug: les-scelles-de-phaistos
+titre: Les scellés de Phaistos
+resume: >-
+  Vers 1650 av. J.-C., le palais de Phaistos distribue des jeux identiques de
+  poinçons aux entrepôts et aux villages, afin que chaque livraison laisse deux
+  archives concordantes de son origine, de son contenu et de sa quantité.
+date_divergence: '-1650'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 1650 av. J.-C., au palais minoen de Phaistos, en Crète, les intendants
+  adoptent pour les scellés des jarres la technique des signes individuels
+  imprimés dans l’argile dont témoigne le disque de Phaistos. Ils distribuent les
+  mêmes jeux de poinçons aux entrepôts du palais et aux villages qui les
+  approvisionnent. Chaque livraison reçoit deux empreintes identiques indiquant
+  son origine, son contenu et la quantité livrée. Le village conserve la sienne.
+notes_conception: |-
+  ## Le socle imprimé
+
+  Le disque de Phaistos, découvert en Crète, porte des signes disposés en spirale et imprimés dans l’argile humide à l’aide de petits poinçons. Le sens de l’inscription demeure inconnu. L’usage administratif partagé des poinçons et la conservation d’un double dans les villages constituent la divergence.
+
+  ## L’archive est aussi chez celui qui paie
+
+  Le premier conflit intéressant commence quand un village conteste le décompte du palais et sort son double. Tout à coup, l’archive est aussi chez celui qui paie.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: regionale
+  dominantes:
+  - institutionnelle
+  - economique
+  - culturelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

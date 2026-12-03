@@ -1,0 +1,8 @@
+schema_version: 1
+slug: union-pour-un-mouvement-populaire
+nom: Union pour un mouvement populaire
+type: organisation
+alias:
+- UMP
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Union_pour_un_mouvement_populaire

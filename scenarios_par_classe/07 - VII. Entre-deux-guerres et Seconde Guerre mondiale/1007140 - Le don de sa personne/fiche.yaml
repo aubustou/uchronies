@@ -1,0 +1,86 @@
+schema_version: 2
+numero: '1007140'
+slug: le-don-de-sa-personne
+titre: Le don de sa personne
+resume: >-
+  Dès les années 1930, un Pétain plus humble apprend à distinguer son prestige
+  de l’intérêt national. En 1940, il demande l’armistice mais maintient la
+  République, refuse les persécutions et finit par payer de sa captivité une
+  protection qui ne réconcilie pas son choix avec celui de De Gaulle.
+date_divergence: '1930'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À partir du début des années 1930, en France, le maréchal Philippe Pétain
+  conserve son orientation conservatrice et son attachement à la discipline
+  militaire, mais développe une humilité et une indépendance de jugement qui
+  l’empêchent de confondre son prestige personnel avec l’intérêt national. Il
+  accepte la contradiction, reconnaît ses propres responsabilités et ne
+  considère pas l’émancipation de son ancien collaborateur Charles de Gaulle
+  comme une offense personnelle. Devenu président du Conseil en juin 1940 après
+  l’effondrement militaire français face à l’Allemagne nazie, il demande
+  l’armistice, mais refuse de profiter de la défaite pour instaurer une dictature
+  ou engager une politique de persécution. À la tête d’un gouvernement replié à
+  Vichy, il maintient la légalité républicaine et limite la coopération avec
+  l’occupant à ce qu’il estime nécessaire à l’administration du pays. Lorsque
+  les exigences allemandes impliquent de livrer des personnes aux persécuteurs
+  nazis, il préfère risquer sa destitution et son arrestation plutôt que d’y
+  associer l’État français.
+notes_conception: |-
+  ## Intention et limite du scénario
+
+  Cette uchronie ne reprend pas la thèse du « bouclier » pour expliquer ou excuser le régime de Vichy historique. Elle imagine une divergence de personnalité, amorcée chez Pétain dès les années 1930, qui conduit à des décisions incompatibles avec celles qu’il a réellement prises.
+
+  L’émotion recherchée est celle d’une France où deux hommes profondément opposés auraient chacun trouvé le courage de servir sans se réserver le droit d’incarner seuls la nation. Leurs désaccords subsistent ; leurs conduites permettent, après la victoire, de leur rendre un hommage commun.
+
+  ## Principes de développement
+
+  - **Faire bifurquer un caractère avant les décisions.** Dès les années 1930, montrer un Pétain capable d’écouter un contradicteur, de reconnaître une erreur et d’écarter un courtisan. Ces comportements préparent ses choix de 1940. Il reste conservateur, parfois obtus et convaincu de la nécessité de l’armistice.
+  - **Conserver intégralement le discours du 17 juin 1940.** Les actes ultérieurs donnent un sens différent au don de sa personne et à sa sollicitude envers les réfugiés. Maintenir aussi l’ambiguïté dommageable de l’annonce de cesser le combat avant la conclusion de l’armistice : le courage futur n’efface pas les erreurs initiales.
+  - **Maintenir la République.** Pétain refuse de recevoir un pouvoir constituant personnel. Son gouvernement conserve des ministres capables de lui résister et assume une mission limitée d’administration sous contrainte. Préciser le fonctionnement des assemblées, les pouvoirs du président de la République et les moyens de contrôle encore possibles.
+  - **Donner un contenu matériel au bouclier.** Absence de statuts français des Juifs, refus des rafles et des livraisons, protection des étrangers persécutés comme des citoyens français. Examiner les instructions aux préfets, les pratiques policières, les fichiers et les possibilités de refuge. Mesurer la protection aux actes et à leurs résultats.
+  - **Ne pas transposer mécaniquement le Danemark.** Le gouvernement danois sous Christian X fournit un point de comparaison pour une coopération limitée puis rompue. La place stratégique de la France, son empire et les intentions allemandes peuvent provoquer une confrontation beaucoup plus précoce. Les refus français ne rendent pas l’occupant impuissant.
+  - **Supprimer le procès politique de Riom.** L’examen des responsabilités de la défaite est réservé à une enquête indépendante après la guerre, incluant le haut commandement et le propre rôle de Pétain. Blum, Daladier et les autres dirigeants ne deviennent pas les boucs émissaires nécessaires au nouveau pouvoir.
+  - **Préserver le conflit avec de Gaulle sans condamnation à mort.** Pétain peut sanctionner sa désobéissance et lui contester tout mandat national, sans assimiler la poursuite du combat à une trahison. Aucune répartition secrète des rôles : les désaccords sur l’armistice, l’Empire, la flotte et les Britanniques restent réels.
+  - **Mettre les ultras devant leurs choix.** Les collaborationnistes cherchent d’abord à isoler le maréchal, puis dénoncent ses ministres et son entourage. Lorsqu’il assume publiquement ses refus, ils doivent choisir entre le suivre et réclamer son remplacement avec l’appui allemand. Son prestige peut aussi donner de l’assurance aux fonctionnaires conservateurs qui hésitent à désobéir aux exigences de l’occupant.
+  - **Retenir sa mort en captivité comme issue du cycle.** Après sa destitution et son arrestation par les Allemands, Pétain meurt prisonnier. Déterminer la date et les circonstances selon le déroulement du scénario : son grand âge rend cette issue plausible, sans imposer une exécution ni une mort immédiate.
+  - **Faire de la Libération une concurrence de légitimités.** De Gaulle apporte la légitimité de la guerre continuée ; les compagnons irréprochables de Pétain, celle des protections assurées sur place et du refus finalement payé par leur chef. Le prestige du mort ne doit toutefois pas absoudre automatiquement tous ceux qui ont servi dans son administration.
+  - **Aboutir au double panache.** Des funérailles nationales présidées par de Gaulle reconnaissent le courage du maréchal sans trancher rétrospectivement leur désaccord de juin 1940. Le pays honore deux fidélités françaises devenues rivales, puis réunies dans la victoire.
+  - **Garder nette la portée contrefactuelle.** Le scénario explore les choix qu’aurait exigés un véritable rôle de bouclier. Il ne transforme pas cette conduite imaginaire en justification des actes du Pétain historique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - institutionnelle
+  - militaire
+  - sociale
+  tonalites:
+  - ambigue
+  - tragique
+  - epique
+entites:
+  personnages:
+  - philippe-petain
+  - charles-de-gaulle
+  - leon-blum
+  - edouard-daladier
+  organisations:
+  - france
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Soumettre la thèse imaginaire du bouclier à l’épreuve de décisions concrètes
+  et d’un prix personnel, sans la projeter sur Vichy : Pétain et de Gaulle
+  restent adversaires, mais aucun ne réserve à lui seul le courage de servir la
+  France.

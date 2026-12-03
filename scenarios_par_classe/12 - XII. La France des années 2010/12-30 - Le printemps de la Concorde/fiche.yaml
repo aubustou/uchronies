@@ -1,0 +1,59 @@
+schema_version: 2
+numero: "12-30"
+slug: le-printemps-de-la-concorde
+titre: Le printemps de la Concorde
+resume: >-
+  En janvier 2017, Manuel Valls reprend la garantie de revenu de Benoît Hamon,
+  réunit les gauches derrière sa candidature et bat Marine Le Pen à l’élection
+  présidentielle.
+date_divergence: '2017-01'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En janvier 2017, en France, après les attentats de 2015 et 2016, l’état
+  d’urgence se prolonge tandis que la gauche se déchire à la fin du quinquennat
+  de François Hollande. Dans notre histoire, Benoît Hamon bat Manuel Valls,
+  ancien Premier ministre, au second tour de la primaire de la gauche. Dans
+  cette uchronie, entre les deux tours, Valls reprend à son compte la garantie
+  de revenu défendue par Hamon et promet de confier à l’aile gauche la conduite
+  de la politique sociale. Il remporte la primaire de justesse, obtient le
+  ralliement de Hamon et d’Arnaud Montebourg, puis devance Emmanuel Macron au
+  premier tour de la présidentielle. Le 7 mai 2017, il bat Marine Le Pen.
+notes_conception: |-
+  ## Le mandat radieux
+
+  Le soir de son élection, personne ne croit que les hommes réunis derrière lui tiendront jusqu’aux législatives. Cinq ans plus tard, la garantie de revenu que Valls a empruntée à son rival a permis à des centaines de milliers de jeunes de finir leurs études ou leur apprentissage. Les anciennes villes industrielles ouvrent des ateliers au lieu d’en inaugurer les plaques commémoratives. Quand le Covid arrive, le réseau d’usines relancé depuis 2017 fournit jusqu’aux pays voisins. Le dernier jour du mandat, Hamon remet à Valls le premier exemplaire du rapport sur la garantie de revenu, dédicacé à la main. *À Manuel, qui a fini par lire la page deux.*
+
+  ## Ligne commune de la série
+
+  Présenter la situation initiale comme désespérée et Manuel Valls comme le libérateur que plus personne n’osait espérer. Ne pas hésiter à en faire des caisses : son intervention doit produire un mandat franchement radieux, dont les effets concrets rendent le salut visible jusque dans la vie quotidienne.
+
+  ## Direction de jaquette
+
+  Composer la jaquette comme une affiche de propagande : Manuel Valls, vu de trois quarts, le menton levé, occupe la position héroïque centrale ; autour de lui, les personnages, lieux, institutions et réussites propres au scénario illustrent le monde qu’il vient sauver.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XII
+  periode: La France des années 2010
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - sociale
+  - economique
+  tonalites:
+  - optimiste
+  - satirique
+entites:
+  personnages:
+  - manuel-valls
+relations:
+  variantes: []
+  scenarios_apparentes: []

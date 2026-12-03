@@ -1,0 +1,7 @@
+schema_version: 1
+slug: conseil-des-cinq-cents
+nom: Conseil des Cinq-Cents
+type: institution
+qualite: Chambre chargée de proposer les lois sous le Directoire.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Conseil_des_Cinq-Cents

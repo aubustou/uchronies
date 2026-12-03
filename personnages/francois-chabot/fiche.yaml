@@ -1,0 +1,12 @@
+schema_version: 1
+slug: francois-chabot
+nom: François Chabot
+fictif: false
+nom_de_tri: Chabot, François
+qualite: Conventionnel impliqué dans la liquidation de la Compagnie des Indes
+naissance: '1756'
+mort: '1794'
+alias:
+- Chabot
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Chabot

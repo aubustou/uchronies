@@ -1,0 +1,6 @@
+schema_version: 1
+slug: whatsapp
+nom: WhatsApp
+type: organisation
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/WhatsApp

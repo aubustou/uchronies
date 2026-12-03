@@ -1,0 +1,61 @@
+schema_version: 2
+numero: "6-46"
+slug: la-couleur-de-mossoul
+titre: La couleur de Mossoul
+resume: >-
+  En mai 1916, Sykes et Picot réservent le vilayet de Mossoul à un État kurde
+  indépendant garanti par la France et le Royaume-Uni, en échange de droits
+  commerciaux et de concessions pétrolières.
+date_divergence: '1916-05'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En mai 1916, alors que la France et le Royaume-Uni négocient secrètement le
+  partage des provinces asiatiques de l’Empire ottoman en cas de victoire, Mark
+  Sykes et François Georges-Picot ajoutent à leur accord une clause qui réserve
+  le vilayet ottoman de Mossoul à la création d’un État kurde indépendant. Dans
+  l’accord historique, Mossoul relevait de la zone d’influence française où les
+  deux puissances prévoyaient un État arabe ou une confédération d’États arabes.
+  Ici, Paris et Londres s’engagent à reconnaître et à garantir dès la paix un
+  Kurdistan formé des districts de Mossoul, de Kirkouk et de Souleimaniye, en
+  échange de droits commerciaux et de concessions pétrolières négociés avec son
+  futur gouvernement.
+notes_conception: |-
+  ## Le marché entre Sykes et Picot
+
+  Paris a une raison de proposer l’État kurde. Si les Britanniques occupent Mossoul à la fin de la guerre, la vague priorité promise à la France en 1916 risque de peser bien peu. Un gouvernement kurde reconnu par les deux puissances donne à Paris un moyen de conserver ses intérêts sur place. Londres y gagne une frontière garantie au nord de Bagdad et une part des futures concessions. La solidité du marché se mesure le jour où les troupes britanniques entrent dans Mossoul.
+
+  ## Souleimaniye fait le gouvernement, Kirkouk fait le budget
+
+  Je placerais la capitale à Souleimaniye, où le cheikh Mahmoud Barzandji dispose d’une assise locale. Il faudrait toutefois lui faire négocier son autorité avec les notables de Mossoul et de Kirkouk, ainsi qu’avec les représentants des communautés arabes, turkmènes, chrétiennes et yézidies. Dès que le pétrole rapporte, la question devient très concrète. Qui signe les concessions et quelle part des recettes reste dans le district qui les produit ?
+
+  ## À Lausanne, le Kurdistan a déjà un gouvernement
+
+  Historiquement, Sèvres envisageait d’abord l’autonomie de régions kurdes d’Anatolie, puis une indépendance sous conditions, à laquelle les Kurdes du vilayet de Mossoul auraient pu se joindre. Ici, l’État naît par le sud. Il peut exister avec les seules frontières du vilayet, mais chaque mouvement kurde en Anatolie oblige son gouvernement à choisir entre l’appui aux Kurdes de Turquie et un accord de frontière avec Ankara. C’est le premier grand choix de politique étrangère qu’il fait pour son propre compte.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  - economique
+  tonalites:
+  - ambigue
+entites:
+  lieux:
+  - mossoul
+  - kirkouk
+  - souleimaniye
+relations:
+  variantes: []
+  scenarios_apparentes: []

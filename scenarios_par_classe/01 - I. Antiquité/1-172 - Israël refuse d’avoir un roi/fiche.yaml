@@ -1,0 +1,50 @@
+schema_version: 2
+numero: "1-172"
+slug: israel-refuse-d-avoir-un-roi
+titre: Israël refuse d’avoir un roi
+resume: >-
+  Vers 1050 av. J.-C., les anciens d’Israël renoncent à réclamer un roi après
+  l’avertissement de Samuel et organisent à la place une défense commune des
+  tribus ainsi que le remplacement de ses fils corrompus.
+date_divergence: '-1050'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: Premier livre de Samuel
+  support: livre
+  element: La demande d’un roi par les anciens d’Israël.
+premisse_complete: >-
+  Dans le premier livre de Samuel, à Rama, les anciens d’Israël réclament un roi
+  au prophète Samuel, dont les fils rendent une justice corrompue. Samuel leur
+  décrit les réquisitions, les prélèvements et le service que leur imposera un
+  roi. Dans cette version, les anciens retirent leur demande et chargent Samuel
+  de réunir les tribus pour organiser leur défense commune et remplacer ses
+  fils.
+notes_conception: |-
+  ## La levée des troupes
+
+  Au premier danger, on découvre quelles tribus votent la levée de troupes, lesquelles les fournissent et lesquelles promettent de les envoyer dès la fin des moissons. Le refus de la monarchie ne dispense pas de répartir les coûts de la guerre.
+
+  ## Renvoyer David chez lui
+
+  David peut encore devenir le héros que tout le monde réclame en temps de guerre. Reste à savoir comment on le renvoie chez lui après la victoire, quand ses hommes lui obéissent déjà et que les tribus viennent de découvrir l’utilité d’un chef unique.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - militaire
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,49 @@
+schema_version: 2
+numero: "1-165"
+slug: la-bible-sans-l-exode-la-mer-entre-deux-campements
+titre: La Bible sans l’Exode — La mer entre deux campements
+resume: >-
+  Aux Ve et IVe siècles av. J.-C., les scribes de Judée conservent les lois et
+  les mentions de la sortie d’Égypte, mais ne réunissent jamais les récits de
+  Moïse et de la traversée de la mer en un livre de l’Exode.
+date_divergence: '-0450'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Aux Ve et IVe siècles avant notre ère, en Judée sous domination perse, les
+  scribes qui rassemblent les traditions de la Torah transmettent les lois de
+  Moïse et conservent les mentions de la sortie d’Égypte dans les textes qui
+  deviendront les Nombres et le Deutéronome. Les récits de l’enfance de Moïse,
+  de son appel, de son affrontement avec Pharaon et de la traversée de la mer
+  continuent à circuler séparément. Ils ne sont jamais réunis en un livre de
+  l’Exode, et les Bibles juives et chrétiennes issues de cette tradition se
+  constituent sans ce livre.
+notes_conception: |-
+  ## Le reste de la Bible garde les traces du livre absent
+
+  Sans le livre de l’Exode, les Israélites sortent toujours d’Égypte dans les Nombres. La traversée de la mer tient alors dans une liste d’étapes, entre deux noms de campement. Des générations connaissent le miracle depuis l’enfance par cette seule phrase.
+
+  ## Qui raconte la nuit de la délivrance ?
+
+  La Pâque et le Décalogue ont encore un texte dans le Deutéronome. Une communauté raconte la délivrance à partir des chants, une autre à partir des récits de famille. Des siècles plus tard, deux pèlerins fêtent la même Pâque et découvrent qu’ils ont appris des histoires différentes sur ce que Moïse a fait au bord de la mer.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - culturelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

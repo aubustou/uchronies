@@ -1,0 +1,59 @@
+schema_version: 2
+numero: "15-142"
+slug: la-bibliotheque-des-morts
+titre: La bibliothèque des morts
+resume: >-
+  En 1848, quatre momies achetées à Alexandrie se révèlent enveloppées dans les
+  volumes successifs d’un même ouvrage bilingue, qui conserve les dépositions
+  grecques et étrusques d’un procès commercial antique.
+date_divergence: '1848'
+precision_date: annee
+ancrage_temporel:
+  nature: revelation
+  origine: >-
+    Les quatre volumes ont été rédigés dans l’Antiquité puis réemployés par un
+    atelier d’embaumement égyptien ; leur unité n’est révélée qu’après l’achat
+    des momies et l’étude des bandelettes.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1848, à Alexandrie, le collectionneur croate Mihael Barić achète la momie
+  égyptienne dont les bandelettes se révéleront porter le plus long texte
+  étrusque conservé. Le marchand lui montre trois autres momies issues du même
+  lot. Barić fait consigner la position de chaque bandelette avant le
+  démaillotage. Soixante ans plus tard, une linguiste établit que les quatre
+  corps ont été enveloppés dans les volumes successifs d’un même ouvrage, qui
+  donne en grec et en étrusque les dépositions de marchands appelés à témoigner
+  dans un procès à Alexandrie.
+notes_conception: |-
+  ## Le socle extraordinaire
+
+  Le Liber Linteus de Zagreb est un livre de lin en étrusque, découpé en bandelettes et réemployé pour envelopper une momie achetée en Égypte au XIXe siècle. Les trois autres momies, l’ordre documenté de leurs bandelettes et le procès bilingue constituent la divergence.
+
+  ## Entendre une dispute dans une langue morte
+
+  On finit par entendre des gens se disputer dans une langue morte parce qu’un embaumeur a eu besoin de quatre rouleaux de tissu. Garder aux dépositions leur matérialité judiciaire : contradictions, reprises, formules et intérêts marchands doivent permettre de reconstituer la langue autant que l’affaire.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: regionale
+  dominantes:
+  - culturelle
+  - institutionnelle
+  - economique
+  tonalites:
+  - ambigue
+entites:
+  personnages_libres:
+  - Mihael Barić
+relations:
+  variantes: []
+  scenarios_apparentes: []

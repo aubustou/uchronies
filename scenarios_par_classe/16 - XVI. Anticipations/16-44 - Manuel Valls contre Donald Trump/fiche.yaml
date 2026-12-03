@@ -1,0 +1,55 @@
+schema_version: 2
+numero: "16-44"
+slug: manuel-valls-contre-donald-trump
+titre: Manuel Valls contre Donald Trump
+resume: >-
+  En 2028, Manuel Valls reçoit un mandat commun des Vingt-Sept et retourne la
+  guerre commerciale de Donald Trump en accord sans concession bilatérale.
+date_divergence: '2028'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 2028, le président américain Donald Trump déclenche, dans cette uchronie,
+  une guerre commerciale contre l’Union européenne et somme chaque capitale de
+  négocier séparément avec Washington. Les gouvernements européens commencent à
+  céder les uns après les autres lorsque Manuel Valls, ancien Premier ministre
+  français, reçoit de leur part un mandat commun de négociation. Il obtient des
+  Vingt-Sept qu’ils garantissent ensemble les commandes et les emplois menacés,
+  puis laisse Trump annoncer devant les caméras le plus grand accord commercial
+  de tous les temps. Le texte retire les droits de douane américains sans
+  concession bilatérale, et l’Union entre dans la plus longue période de
+  croissance de son histoire. Trump fait encadrer la première page, où figure sa
+  signature. Valls fait encadrer la dernière, où figurent les vingt-sept autres.
+notes_conception: |-
+  ## Ligne commune de la série
+
+  Présenter la situation initiale comme désespérée et Manuel Valls comme le libérateur que plus personne n’osait espérer. Ne pas hésiter à en faire des caisses : son intervention doit produire un mandat franchement radieux, dont les effets concrets rendent le salut visible jusque dans la vie quotidienne.
+
+  ## Direction de jaquette
+
+  Composer la jaquette comme une affiche de propagande : Manuel Valls, vu de trois quarts, le menton levé, occupe la position héroïque centrale ; autour de lui, les personnages, lieux, institutions et réussites propres au scénario illustrent le monde qu’il vient sauver.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - politique
+  - economique
+  tonalites:
+  - optimiste
+  - satirique
+entites:
+  personnages:
+  - manuel-valls
+relations:
+  variantes: []
+  scenarios_apparentes: []

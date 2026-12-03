@@ -1,0 +1,63 @@
+schema_version: 2
+numero: "16-46"
+slug: manuel-valls-accepte-la-mairie-de-benayes
+titre: Manuel Valls accepte la mairie de Benayes
+resume: >-
+  En 2032, faute de candidat aux municipales de Benayes, une conseillère appelle
+  Manuel Valls pour lui demander s’il connaît quelqu’un. Il accepte lui-même la
+  mairie et entreprend d’enrayer le déclin de la commune.
+date_divergence: '2032'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À l’approche des municipales de 2032, à Benayes, commune corrézienne d’environ
+  230 habitants, le maire sortant se retire. Le dernier commerce a fermé, la
+  toiture de la salle des fêtes prend l’eau et personne ne veut conduire la
+  liste municipale. Une conseillère appelle Manuel Valls, ancien Premier
+  ministre français, pour lui demander s’il connaît quelqu’un. Après un silence
+  qu’elle prend pour une coupure, il lui répond qu’il accepte. Il s’installe à
+  Benayes, complète la liste en faisant lui-même le tour des hameaux et, après
+  le scrutin, le nouveau conseil municipal l’élit maire. Le soir du vote, il
+  annonce sur le perron de la mairie que le temps du déclin est terminé. La
+  secrétaire de mairie lui tend un seau. Il pleut dans la salle des fêtes.
+notes_conception: |-
+  ## Le mandat radieux
+
+  Pour rouvrir le commerce, Valls invite les maires des communes voisines à déjeuner et leur fait signer une commande commune de pain pour leurs cantines. Quand la boulangère reprend le local, elle a déjà de quoi remplir son four quatre jours par semaine. La salle des fêtes retrouve son toit, le bal du 14 Juillet déborde sur la route de Lubersac et trois familles s’installent dans des maisons fermées depuis des années. À la fin du mandat, un journaliste parisien demande à Valls si Benayes lui a redonné le goût des grandes responsabilités. Le maire regarde sa montre.
+
+  — Il est onze heures cinquante. Vous me demandez ça à l’heure où il reste deux baguettes.
+
+  ## Ligne commune de la série
+
+  Présenter la situation initiale comme désespérée et Manuel Valls comme le libérateur que plus personne n’osait espérer. Ne pas hésiter à en faire des caisses : son intervention doit produire un mandat franchement radieux, dont les effets concrets rendent le salut visible jusque dans la vie quotidienne.
+
+  ## Direction de jaquette
+
+  Composer la jaquette comme une affiche de propagande : Manuel Valls, vu de trois quarts, le menton levé, occupe la position héroïque centrale ; autour de lui, les personnages, lieux, institutions et réussites propres au scénario illustrent le monde qu’il vient sauver.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: locale
+  dominantes:
+  - politique
+  - sociale
+  - institutionnelle
+  - economique
+  tonalites:
+  - optimiste
+  - satirique
+entites:
+  personnages:
+  - manuel-valls
+relations:
+  variantes: []
+  scenarios_apparentes: []

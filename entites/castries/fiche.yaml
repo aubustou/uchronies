@@ -1,0 +1,7 @@
+schema_version: 1
+slug: castries
+nom: Castries
+type: lieu
+qualite: Capitale et port de Sainte-Lucie
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Castries

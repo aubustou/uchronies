@@ -1,0 +1,51 @@
+schema_version: 2
+numero: "1-175"
+slug: dieu-comparait-dans-le-pays-d-outs
+titre: Dieu comparaît dans le pays d’Outs
+resume: >-
+  Dans le pays d’Outs, Dieu répond à la plainte de Job en comparaissant devant
+  une assemblée humaine, qui doit entendre les proches des morts et décider ce
+  qu’un jugement peut inscrire au sujet de Dieu.
+date_divergence: '-1000'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: Livre de Job
+  support: livre
+  element: La demande de Job de pouvoir plaider sa cause devant Dieu.
+premisse_complete: >-
+  Dans le livre de Job, dans le pays d’Outs, Job perd ses enfants, ses biens et
+  sa santé après que Dieu a permis à l’Accusateur de l’éprouver. Job réclame de
+  pouvoir plaider sa cause. Dans cette version, au lieu de lui répondre du
+  milieu de la tempête, Dieu accepte de comparaître devant une assemblée humaine
+  choisie avec Job et de répondre publiquement à ses questions sur la mort de
+  ses enfants.
+notes_conception: |-
+  ## Qui parle au nom des morts ?
+
+  La première décision de l’assemblée est de savoir qui a qualité pour parler au nom des morts. La femme de Job, qui les a perdus elle aussi, demande à être entendue en son propre nom.
+
+  ## Ce que le jugement peut inscrire
+
+  Même si Dieu fournit une explication que les juges trouvent recevable, il leur reste à décider ce qu’ils peuvent inscrire au jugement. Une réponse peut être comprise sans acquitter celui qui la donne, et une assemblée humaine peut reconnaître sa propre incompétence sans renoncer à consigner les faits.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: fantastique
+  echelle: locale
+  dominantes:
+  - religieuse
+  - institutionnelle
+  - sociale
+  tonalites:
+  - tragique
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
