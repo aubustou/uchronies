@@ -1,0 +1,7 @@
+schema_version: 1
+slug: cgt-etat
+nom: CGT État
+type: organisation
+alias:
+  - UFSE-CGT
+  - Union fédérale des syndicats de l’État CGT

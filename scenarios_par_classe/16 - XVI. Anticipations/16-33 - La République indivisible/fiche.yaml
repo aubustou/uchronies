@@ -82,8 +82,8 @@ notes_conception: |-
   « La République indivisible » possède une divergence datée, où une crise encore
   politiquement soluble franchit une série de seuils de violence irréversibles.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: XVI
@@ -108,3 +108,30 @@ apport_original: >-
   immédiat, mais de l’échec successif des institutions capables d’établir les
   faits, de désarmer les récits ennemis et d’empêcher des groupes initialement
   défensifs de devenir des souverainetés armées.
+entites:
+  organisations:
+    - france
+    - assemblee-nationale
+    - parlement-francais
+    - ministere-de-l-interieur
+    - police-nationale
+    - gendarmerie-nationale
+    - armee-de-terre
+    - conseil-constitutionnel
+    - cgt
+    - cgt-etat
+    - radio-france
+    - sncf
+    - commission-europeenne
+    - union-europeenne
+  organisations_libres:
+    - Veille civique
+    - Comités de sauvegarde
+  lieux:
+    - limoges
+    - lyon
+    - paris
+  lieux_libres:
+    - Place Jourdan (Limoges)
+    - Hôtel de ville de Limoges
+    - Palais-Bourbon
