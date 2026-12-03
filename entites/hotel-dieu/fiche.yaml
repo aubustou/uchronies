@@ -1,0 +1,7 @@
+schema_version: 1
+slug: hotel-dieu
+nom: Hôtel-Dieu de Paris
+type: organisation
+qualite: Plus ancien hôpital de Paris, tenu des registres de décès et d'entrées
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/H%C3%B4tel-Dieu_de_Paris

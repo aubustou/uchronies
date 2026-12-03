@@ -1,0 +1,8 @@
+schema_version: 1
+slug: jeanne-moreau
+nom: Jeanne Moreau
+fictif: true
+naissance: "1638"
+mort: "1706"
+qualite: Sage-femme de la paroisse Saint-Merri, déclarante des naissances et décès
+liens: {}

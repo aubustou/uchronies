@@ -1,0 +1,7 @@
+schema_version: 1
+slug: gazette
+nom: La Gazette
+type: media
+qualite: Journal officiel français fondé en 1631, publie les ordonnances royales
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/La_Gazette

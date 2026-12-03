@@ -1,0 +1,7 @@
+schema_version: 1
+slug: chatelet
+nom: Grand Châtelet
+type: lieu
+qualite: Siège de la prévôté et de la lieutenance de prison de Paris
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Grand_Ch%C3%A2telet

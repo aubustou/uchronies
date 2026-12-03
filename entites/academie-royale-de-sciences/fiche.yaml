@@ -1,0 +1,7 @@
+schema_version: 1
+slug: academie-royale-de-sciences
+nom: Académie royale des sciences
+type: organisation
+qualite: Fondée en 1666 par Colbert, institution savante de l'État
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Acad%C3%A9mie_royale_des_sciences
