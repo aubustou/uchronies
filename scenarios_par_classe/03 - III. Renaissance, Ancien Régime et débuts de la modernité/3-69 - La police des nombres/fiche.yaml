@@ -3,11 +3,15 @@ numero: "3-69"
 slug: la-police-des-nombres
 titre: La police des nombres
 resume: >-
-  En 1667, Gabriel Nicolas de La Reynie ajoute à la police parisienne un relevé
-  annuel standardisé des risques et de la population. La monarchie devient un État
-  statistique avant l’heure, entre santé publique et surveillance accrue.
+  À l’automne 1667, La Reynie convainc Colbert de faire relever les décès,
+  les maladies et les dangers de Paris quartier par quartier. Les bilans
+  publics aident à diriger les secours. Les pièces gardées au greffe
+  donnent aussi à la monarchie de nouveaux moyens de surveiller ses sujets.
 date_divergence: '1667'
 precision_date: annee
+ancrage_temporel:
+  nature: divergence
+  origine: Instruction fictive sur les relevés de quartier à Paris à l’automne 1667
 lieux_divergence:
   - nom: "Paris, France"
     latitude: 48.8566
@@ -39,6 +43,7 @@ notes_conception: |-
 publication:
   format: scenario
   statut: publie
+  date_revision: "2026-12-03"
   niveau_editorial: atelier
 classement:
   classe: III
@@ -54,6 +59,9 @@ classement:
 entites:
   personnages:
     - gabriel-nicolas-de-la-reynie
+    - jean-baptiste-colbert
+    - louis-xiv
+    - marc-rene-de-voyer-de-paulmy-d-argenson
     - etienne-morel
     - laurent-duparc
     - antoine-boucher
@@ -62,7 +70,9 @@ entites:
   organisations:
     - lieutenance-generale-de-police
     - hotel-dieu
+    - hopital-general-de-paris
     - salpetriere
+    - bicetre
     - academie-royale-de-sciences
     - conseil-du-roi
     - gazette
@@ -75,17 +85,10 @@ entites:
     - rouen
     - lyon
     - bordeaux
-    - marseille
-    - toulouse
     - versailles
+    - londres
   lieux_libres:
-    - Nîmes
-    - Castres
-    - Montauban
     - Paroisse Saint-Merri
-    - Montmartre
-    - Faubourg Saint-Germain
-    - Bicêtre
 relations:
   variantes: []
   scenarios_apparentes: []

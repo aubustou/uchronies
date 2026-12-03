@@ -1,216 +1,727 @@
 # La police des nombres
 
-## Prologue — Quand l'État apprend à compter ses sujets
-
-En l'an de grâce 1667, Paris compte quelque cinq cent mille âmes entassées dans ses rues étroites, ses faubourgs croissant plus vite que les remparts ne les contiennent. Le roi Louis XIV règne depuis près de vingt-cinq ans, mais il lui manque encore ce que possèdent les marchands les plus humbles : un état exact de ce qu'il possède, de ce qui entre et de ce qui sort, de ce qui meurt et de ce qui naît. Les registres paroissiaux consignent les baptêmes, les mariages et les sépultures ; les Commissaires du roi notent les impôts perçus ; mais nul ne dresse, pour la ville entière, le portrait fidèle de ses malheurs et de ses forces. C'est ce vide que Gabriel Nicolas de La Reynie, premier lieutenant général de police de Paris, vient combler.
-
-Convaincu par Colbert, le contrôleur général des Finances, La Reynie fait voter par le Conseil du roi un ordre de police qui, à compter de l'année 1667, oblige chacun des vingt quartiers de la capitale à remettre deux fois l'an un relevé standardisé : décès et maladies, naissances, incendies, logements insalubres, activités commerciales, délits et crimes. Chaque année, une synthèse de ces informations est publiée, d'abord à l'usage du roi et de ses ministres, puis, par la grâce de La Gazette, livrée à la curiosité publique. La France devient, avant l'heure, un État statistique.
-
-Ce texte suit cette bifurcation depuis son origine jusqu'à l'état final du royaume au 1er septembre 1715, jour de la mort de Louis XIV. Il distingue, chapitre après chapitre, ce qui relève de l'histoire établie et ce qui bifurque. Il montre aussi le prix de cette réussite : un fichage qui s'étend, des minorités surveillées, une police politique qui naît de la bonne intention de compter.
-
-## Repères historiques établis avant la divergence
-
-Gabriel Nicolas de La Reynie naît en 1625 au château de La Reynie, à Vicq-sur-Breuilh, en Haute-Vienne, dans le Limousin. Magistrat, il devient président au parlement de Bretagne, puis, le 15 mars 1667, Louis XIV le nomme premier lieutenant général de police de Paris, une charge créée par lettres patentes de février 1667 pour réunir sous une seule autorité la prévôté de l'hôtel, la lieutenance de prison, l'inspection des rues et le commissaire de police. La Reynie prend ses fonctions au Grand Châtelet, siège de l'ancienne prévôté, et installe son hôtel de la rue du Bouloi comme centre de l'administration nouvelle.
-
-Jean-Baptiste Colbert contrôle les finances depuis 1665. Il cherche déjà à mesurer le royaume : il fait recenser les navires, les denrées, les troupes. L'Académie royale des sciences est fondée en 1666 sur son impulsion. Les registres paroissiaux, tenus depuis l'ordonnance de Villers-Cotterêts de 1539, fournissent les seuls dénombrements réguliers de la population, mais ils sont éparpillés, souvent incomplets, et jamais consolidés à l'échelle d'une ville. La Gazette paraît depuis 1631 sous le patronage du roi ; elle publie les ordonnances et les nouvelles de la cour.
-
-La préfecture de police de Paris n'existe pas encore ; elle naîtra de la lieutenance générale de police bien après la Révolution. À cette époque, c'est la lieutenance générale de police qui incarne l'autorité policière de la capitale, sous la direction de La Reynie.
-
-# I. Le point de divergence — 1667, l'ordre des relevés
-
-### La situation historique établie
-
-Au printemps 1667, Paris sort de plusieurs années de disette et de troubles. L'hiver 1666-1667 a été rigoureux ; les denrées manquent aux Halles, et le prix du pain monte. Le Grand Châtelet reçoit chaque jour des plaintes de vols, de rixes et de meurtres, mais nul ne sait si le crime augmente ou si c'est seulement la rumeur qui enfle. La Reynie, installé rue du Bouloi, reçoit chaque semaine des rapports parcellaires de ses commissaires, sans forme commune, sans dates fixes, sans chiffres comparables d'un quartier à l'autre.
-
-### La divergence
-
-Le 22 mars 1667, La Reynie présente à Colbert et au Conseil du roi un mémoire intitulé « De la mesure des maux de la ville ». Il propose d'instituer, dans chacun des vingt quartiers de Paris, deux relevés annuels, à la Saint-Jean (24 juin) et à la Noël (25 décembre), consignant sur un formulaire commun : le nombre de décès et leur cause apparente, les maladies déclarées, les naissances, les incendies, les logements ruinés ou insalubres, le nombre d'ateliers et de boutiques ouverts, les délits jugés. Chaque commissaire de quartier remet ses feuillets à la lieutenance générale de police ; les greffiers du Châtelet les consolident ; La Reynie en fait une synthèse annuelle.
-
-Colbert, qui cherche depuis des années un moyen de gouverner par le chiffre, accepte le 5 avril 1667. Le Conseil du roi entérine l'ordonnance le 12 avril 1667. La Gazette publie l'ordonnance le 20 avril 1667, sous le titre « Pour le bien et la police de la ville de Paris ». C'est la divergence : pour la première fois, une administration d'État se dote d'un système permanent de collecte de données sur la population, non pour lever un impôt, mais pour gouverner par l'observation.
-
-### Les premiers chiffres
-
-Dès l'été 1667, Étienne Morel, commissaire au Châtelet âgé de trente-cinq ans, est chargé par La Reynie de concevoir le formulaire de quartier et de former les commissaires. Il choisit le nombre plutôt que le récit : chaque décès doit être déclaré avec son âge approximatif, son lieu, sa cause présumée ; chaque incendie avec son origine et ses dégâts ; chaque maladie avec ses symptômes. Le premier relevé, rendu à la Noël 1667, couvre dix-neuf quartiers sur vingt ; le quartier des Halles, dont le commissaire est tombé malade, fait défaut.
-
-Laurent Du parc, médecin de l'Hôtel-Dieu de Paris, est nommé correspondant médical de la lieutenance. Il traduit les causes de décès déclarées par les sagesses et les chirurgiens en une nomenclature simple : fièvre, flux de sang, petite vérole, mal caduc, faim, vieillesse, accident. Jeanne Moreau, sage-femme de la paroisse Saint-Merri, déclare les naissances et les décès de son quartier avec une régularité qui fait école.
-
-# II. 1668-1670 — Le premier dénombrement
-
-### La situation historique établie
-
-Entre 1668 et 1670, Paris connaît plusieurs crises de subsistance. L'hiver 1669-1670 est rude ; le prix du pain reste élevé. Le roi mène la guerre de Dévolution (1667-1668) puis se prépare aux conflits des années suivantes. Colbert poursuit ses enquêtes sur les manufactures et les navires.
-
-### La divergence
-
-En juin 1668, paraît la première synthèse annuelle de la lieutenance générale de police : « État des maux, des naissances et des risques de la ville de Paris, année 1667 ». Imprimée par Antoine Boucher pour La Gazette, elle révèle que 16 432 décès ont été déclarés dans dix-neuf quartiers, dont 4 212 attribués à la fièvre et 1 187 à la petite vérole. Les Halles, enfin déclarés, comptent le plus grand nombre de logements insalubres : 312 « chambres misérables » où plusieurs familles cohabitent.
-
-Le Conseil du roi, alerté par la concentration de décès dans le quartier Saint-Merri et autour des Halles, ordonne en janvier 1669 une inspection des logements les plus dégradés. Soixante-huit maisons sont déclarées inhabitables et ordonnées d'être réparées ou détruites. C'est la première fois que le pouvoir royal agit sur l'urbanisme parisien non par goût esthétique, mais par mesure statistique.
-
-### Les résistances
-
-Les marchands des Halles se plaignent que les relevés ralentissent le commerce. Les curés de paroisse, tenus de transmettre les déclarations des sagesses, craignent que l'État empiète sur leur domaine. La Reynie répond que les chiffres ne remplacent pas la confession, mais qu'ils épargnent des vies. En 1670, un feu détruit quatorze maisons rue Saint-Denis ; le relevé d'incendie permet de constater que la plupart des foyers partent des ateliers de teinture, et le Conseil ordonne l'éloignement des ateliers les plus dangereux vers la banlieue.
-
-# III. 1671-1675 — La fièvre et les registres
-
-### La situation historique établie
-
-Les années 1670 voient la France engagée dans la guerre de Hollande (1672-1678). Le coût de la guerre pèse sur les finances ; Colbert lève des impôts nouveaux. Les épidémies de fièvre sont fréquentes à Paris, sans que l'on sache distinguer une peste d'une simple fièvre saisonnière.
-
-### La divergence
-
-L'hiver 1671-1672 apporte une forte mortalité. Le relevé de la Noël 1671 enregistre 19 801 décès, contre 16 432 quatre ans plus tôt. La synthèse de 1672, dressée par Étienne Morel et son équipe de greffiers au Châtelet, montre que le quartier Saint-Marais et le faubourg Saint-Antoine sont les plus touchés. Laurent Du parc, à l'Hôtel-Dieu, note que la plupart des victimes sont des adultes jeunes, ce qui écarte l'hypothèse de la famine et suggère une maladie contagieuse.
-
-Le Conseil du roi ordonne, sur le rapport de La Reynie, l'isolement des maisons où la fièvre sévit, et l'envoi des indigents malades à la Salpêtrière. Cette mesure, justifiée par les chiffres, épargne peut-être des milliers de vies, mais elle institue aussi la pratique de l'enfermement administratif : désormais, l'État peut confiner un quartier, une maison ou un individu sur la foi d'un relevé.
-
-En 1674, la lieutenance générale de police étend le système aux décès violents : meurtres, suicides, accidents. Étienne Morel découvre que les suicides sont concentrés dans les quartiers de crédit, près du Palais et des halles au blé — une première indication que l'économie et la mort sont liées.
-
-# IV. 1676-1680 — L'extension aux provinces
-
-### La situation historique établie
-
-Colbert meurt en 1683, mais avant cela il poursuit l'œuvre de centralisation financière et administrative. Les intendants des provinces exercent déjà un pouvoir considérable sur les finances, la justice et la police locales.
-
-### La divergence
-
-Encouragé par les résultats parisiens, Colbert propose en 1676 d'étendre le système aux grandes villes du royaume : Lyon, Bordeaux, Rouen, Marseille, Toulouse. L'ordonnance de janvier 1677 charge les intendants de faire tenir dans chaque cité un relevé annuel identique à celui de Paris, transmis à la lieutenance générale de police puis au Conseil du roi. La première synthèse provinciale paraît en 1678.
-
-À Lyon, l'intendant constate que les soyeux emploient des enfants dès l'âge de sept ans, et que les décès parmi ces ouvriers sont doubles de ceux des autres quartiers. À Bordeaux, le relevé révèle que les navires négriers partent avec des équipages dont un quart meurt avant d'atteindre les côtes d'Afrique. Ces chiffres, publiés dans La Gazette, suscitent des débats dans les villes et à la cour.
-
-À Rouen, les relieurs et les imprimeurs protestent contre la publicité des chiffres commerciaux, qui, selon eux, révèle les secrets de leurs affaires à l'étranger. La Reynie répond que la sécurité du royaume prime sur le secret de boutique.
-
-# V. 1681-1685 — Les minorités sous le regard des chiffres
-
-### La situation historique établie
-
-En 1685, Louis XIV promulgue l'édit de Fontainebleau, révoquant l'édit de Nantes et interdisant le culte protestant. Des milliers de protestants fuient le royaume ; ceux qui restent sont soumis à la pression des dragonnades et à la conversion forcée.
-
-### La divergence
-
-Les relevés de police, conçus pour compter les naissances et les décès, deviennent aussi un instrument de surveillance des croyances. Dès 1681, la lieutenance générale de police tient, quartier par quartier, une liste des « suspects de religion » : ceux qui n'ont pas fait baptiser leurs enfants dans les délais, ceux qui fréquentent les assemblées secrètes, ceux dont le nom apparaît sur des listes de départ. Ces noms sont croisés avec les registres paroissiaux et les relevés de domicile.
-
-Quand l'édit de Fontainebleau est publié en octobre 1685, l'appareil statistique est prêt. Les intendants de province, s'appuyant sur les relevés de 1684, dressent rapidement la liste des familles protestantes à convertir ou à surveiller. À Nîmes, à Castres, à Montauban, les dragonnades ciblent les foyers identifiés par les chiffres. La Reynie, bien que favorable à l'unité religieuse du royaume, écrit à Colbert que le fichage des âmes est une chose, et que la conversion par la force en est une autre. Sa lettre reste sans effet.
-
-Jeanne Moreau, la sage-femme de Saint-Merri, refuse d'inscrire dans le relevé paroissial les noms des femmes qui accouchent secrètement, de peur qu'elles ne soient signalées. Elle est relevée de ses fonctions en 1686 et remplacée par une déclaration plus docile. C'est le premier prix de la police des nombres : une sage-femme honnête perd sa place parce qu'elle protège le secret de ses patientes.
-
-# VI. 1686-1690 — L'Académie et les chiffres de la vie
-
-### La situation historique établie
-
-L'Académie royale des sciences, fondée en 1666, tient ses séances à la bibliothèque du roi. Ses membres — astronomes, médecins, naturalistes — cherchent à comprendre le monde par l'observation et le calcul. La mortalité, les épidémies, les naissances les intéressent, mais ils n'ont pas de données fiables.
-
-### La divergence
-
-En 1687, La Reynie conclut un accord avec l'Académie royale des sciences : la lieutenance générale de police transmet chaque année ses relevés consolidés aux académiciens, qui en tirent des tables de mortalité et des cartes des maladies. Le président de l'Académie, appuyé par Colbert puis par son fils Colbert de Seignelay, fait de la « statistique de Paris » un objet de recherche.
-
-Les académiciens découvrent que la mortalité est plus forte dans les quartiers bas et humides, près de la Seine, que sur les hauteurs de Montmartre ou du faubourg Saint-Germain. Ils énoncent, en 1689, que l'air des quartiers pauvres « porte la maladie » — une première énonciation de ce que l'on appellera plus tard la miasme, puis l'épidémiologie. Laurent Du parc, médecin de l'Hôtel-Dieu, collabore avec eux et publie, dans les Mémoires de l'Académie, une étude sur les fièvres de l'été 1688.
-
-Ces travaux restent confidentiels, mais ils préparent l'État à réagir plus vite aux épidémies. En 1690, quand la petite vérole réapparaît, le Conseil ordonne, sur la foi des cartes de l'Académie, la fermeture temporaire des écoles des quartiers les plus touchés et l'envoi des malades à la Salpêtrière.
-
-# VII. 1691-1695 — La guerre, les pauvres et la Salpêtrière
-
-### La situation historique établie
-
-La guerre de la Ligue d'Augsbourg (1688-1697) oppose la France à une coalition européenne. Les armées sont nombreuses, les finances exsangues. Les pauvres affluent dans les villes, fuyant les campagnes ruinées par les troupes et les impôts.
-
-### La divergence
-
-Les relevés de 1691-1692 montrent une explosion du nombre de pauvres et de mendiants à Paris. Le Conseil du roi, sur le rapport de La Reynie, décide en 1693 de généraliser l'enfermement des indigents valides à la Salpêtrière et à Bicêtre. Les chiffres servent désormais à justifier l'internement : on compte les pauvres, on les classe par âge et par état de santé, on décide qui doit être enfermé et qui peut être renvoyé dans sa province d'origine.
-
-Laurent Du parc, devenu médecin en chef de la Salpêtrière en 1692, tient le registre des internés : malades mentaux, épileptiques, prostituées, mendiants, orphelins. Il note que la moitié des internés meurent dans les deux ans, surtout de fièvre et de dysenterie. Ce constat, transmis à l'Académie, mène en 1695 à une première tentative d'amélioration de l'hygiène à la Salpêtrière — séparation des malades, aération des dortoirs — mais les moyens manquent.
-
-La police des nombres a donc un double visage : elle sauve des vies en anticipant les épidémies, et elle enferme des hommes pour ce que les chiffres disent d'eux.
-
-# VIII. 1696-1700 — Le tournant de la fin de siècle
-
-### La situation historique établie
-
-La guerre continue. Les récoltes sont mauvaises en 1693-1694 ; une grande famine touche le royaume. La mortalité augmente partout. Louis XIV, vieillissant, cherche à stabiliser son royaume avant de le laisser à son arrière-petit-fils, le duc d'Anjou, futur Louis XV.
-
-### La divergence
-
-Le relevé de la Noël 1693 enregistre 31 402 décès à Paris, presque le double de 1667. La famine fait des milliers de victimes dans les campagnes ; les registres provinciaux, transmis pour la première fois de façon régulière, montrent que certaines paroisses du Limousin et de l'Auvergne perdent jusqu'à un cinquième de leur population.
-
-La Reynie, alors âgé de soixante-huit ans, commence à déléguer. Étienne Morel devient, en 1696, le premier « directeur des relevés » de la lieutenance générale de police, une charge créée pour lui. Il publie, avec l'appui de La Gazette, un « Abrégé des observations de la police de Paris » qui fait école dans les villes du royaume.
-
-En 1700, le système couvre trente-deux villes de province, de Rouen à Marseille, de Lyon à Bordeaux. Chaque intendant envoie son relevé annuel à Paris ; la lieutenance générale de police en dresse une synthèse du royaume. C'est la naissance, en germe, d'une statistique d'État.
-
-# IX. 1701-1705 — La police politique naît des chiffres
-
-### La situation historique établie
-
-La guerre de Succession d'Espagne (1701-1714) débute. La France est engagée dans un long conflit qui épuisera ses ressources. Louis XIV, âgé de soixante-trois ans, doit préparer la régence.
-
-### La divergence
-
-Les relevés de police, qui servent à compter les naissances et les morts, servent désormais à surveiller les opinions. En 1702, la lieutenance générale de police tient une liste des « personnes dont les discours sont contraires au service du roi » : ceux qui critiquent les impôts de guerre, ceux qui louent les ennemis du royaume, ceux qui fréquentent les cercles étrangers. Ces noms sont établis à partir des déclarations des commissaires de quartier, qui notent les propos tenus dans les cabarets, les maisons de négoce et les salons.
-
-En 1704, plusieurs marchands des Halles sont arrêtés pour avoir dit que la guerre ruine le royaume. Leur arrestation se fonde sur un relevé de police qui consigne leurs paroles. Étienne Morel, qui a conçu le système pour compter les maladies, s'inquiète dans une lettre privée à La Reynie : « Nous comptions les morts, nous comptons désormais les pensées. » La Reynie ne répond pas.
-
-C'est la naissance de la police politique moderne : un fichage qui ne se contente pas de compter, mais qui désigne des ennemis.
-
-# X. 1706-1710 — Les provinces et les intendants
-
-### La situation historique établie
-
-La guerre de Succession d'Espagne s'enlise. Les défaites s'accumulent. Les finances royales sont au plus bas. Les intendants de province doivent lever des impôts toujours plus lourds sur des populations appauvries.
-
-### La divergence
-
-Les relevés provinciaux, désormais consolidés à Paris, révèlent des contrastes frappants. En 1707, la synthèse du royaume montre que la mortalité infantile est plus élevée en Basse-Bretagne qu'en Île-de-France, que les villes du nord meurent davantage de fièvre que celles du midi, que les paroisses où la noblesse est nombreuse ont moins de pauvres. Ces chiffres alimentent les débats du Conseil : certains ministres proposent d'alléger les impôts dans les paroisses les plus touchées ; d'autres, au contraire, d'y renforcer la présence des troupes.
-
-L'extension du système aux intendances crée une bureaucratie nouvelle : des greffiers dans chaque ville, des formulaires imprimés, des envois réguliers à Paris. La Gazette publie chaque année un extrait de la synthèse royale, mais les chiffres complets restent réservés au roi et à ses ministres.
-
-En 1709, l'hiver le plus rigoureux du siècle — « l'hiver de la Mort » — frappe le royaume. Les relevés de janvier 1709 montrent que les décès ont triplé dans la plupart des villes. Le Conseil ordonne, sur la foi de ces chiffres, l'ouverture des greniers royaux et la distribution de pain dans les paroisses les plus touchées. Des milliers de vies sont sauvées, mais la mesure arrive trop tard pour beaucoup.
-
-# XI. 1711-1714 — La fin du règne et les tensions ouvertes
-
-### La situation historique établie
-
-Louis XIV, âgé de soixante-seize ans en 1711, perd son fils le Grand Dauphin, puis son petit-fils le duc de Bourgogne en 1712. L'héritier devient le petit duc d'Anjou, âgé de cinq ans. La régence se prépare dans l'incertitude. La guerre de Succession d'Espagne se termine par le traité d'Utrecht en 1713.
-
-### La divergence
-
-En 1711, Étienne Morel meurt à soixante-neuf ans. La Reynie, âgé de quatre-vingt-six ans, se retire progressivement de la lieutenance générale de police, qu'il a dirigée depuis 1667. Son successeur, nommé par le roi, conserve le système des relevés mais l'oriente davantage vers la surveillance politique : les listes de « suspects » s'allongent, les informes sur les pensées dangereuses se multiplient.
-
-La Gazette, sous l'imprimerie d'Antoine Boucher, publie encore les synthèses annuelles, mais les ministres en restreignent progressivement l'accès. Les chiffres des morts, des pauvres et des suspects deviennent un secret d'État.
-
-En 1714, le traité d'Utrecht met fin à la guerre. La France est exsangue, mais elle possède désormais un outil que nul autre royaume n'a : une connaissance chiffrée de sa population, de ses maladies et de ses pauvres. La police des nombres est devenue une institution permanente.
+## Prologue — La place laissée en blanc
+
+À Saint-Merri, Jeanne Moreau prête sa plume aux femmes
+qui savent signer d’une croix. Elle a beau connaître
+la rue mieux que le clerc du curé, les deux cahiers ne
+racontent jamais tout à fait la même chose. Au
+presbytère, un enfant paraît le jour de son baptême.
+Dans le carnet de la sage-femme, il peut être là
+depuis trois jours. Parfois il a déjà disparu.
+
+À l’autre bout de la rue, un logeur proteste contre la
+visite du commissaire. La poutre qui inquiète les
+voisins porte le plancher depuis le temps de son père.
+Que le commissaire revienne quand elle sera tombée. Il
+y aura alors des dégâts à constater et, s’il plaît à
+Dieu, personne dessous.
+
+Ces deux affaires n’ont aucune raison de se retrouver
+sur un même bureau. L’une concerne le curé et les
+familles, l’autre la police de la ville. En 1667, le
+premier lieutenant de police de Paris imagine un état
+annuel qui recevra des nouvelles de l’une et de
+l’autre. Pour pouvoir comparer deux quartiers, il lui
+faudra décider ce qui compte comme un enfant né, une
+maison dangereuse ou une affaire terminée. Les gens
+qui écrivent le premier de ces mots auront bientôt
+plus de pouvoir qu’ils ne le croient.
+
+# I. Le point de divergence — L’automne 1667
+
+### Le socle historique
+
+En mars 1667, Louis XIV confie à Gabriel Nicolas de La
+Reynie la nouvelle lieutenance de police de Paris. La
+charge distingue l’administration de la sûreté et du
+bon ordre des principales attributions du lieutenant
+civil. La Reynie peut agir sur le commerce des vivres,
+la voirie et la tranquillité des rues. Il dépend
+pourtant d’officiers qui ont leurs ressorts, leurs
+habitudes et leurs propres registres.
+
+L’ordonnance civile d’avril de la même année prescrit
+la tenue en double des registres paroissiaux. Le
+greffe royal doit recevoir un exemplaire. Le texte
+règle la conservation d’actes qui font preuve. Il ne
+prescrit aucun compte périodique des maladies ou des
+logements. Dans l’histoire réelle, ni cette ordonnance
+ni la création de la lieutenance ne donnent naissance
+à la série décrite ici.
+
+### La bifurcation
+
+À l’automne, dans cette autre histoire, La Reynie
+apporte à Colbert deux procès-verbaux de feu. Dans le
+premier, un commissaire a compté les maisons
+atteintes. Dans l’autre, son confrère a compté les
+foyers. Colbert lui demande si le second quartier se
+trouve en plus grand danger. Toute l’affaire tient à
+la réponse que La Reynie est obligé de lui faire. Avec
+ces deux pièces, il n’en sait rien.
+
+Il obtient de présenter au Conseil une instruction
+pour Paris. Chaque quartier remettra un relevé de Noël
+et un état intermédiaire à la Saint-Jean. Les
+commissaires réuniront les extraits que pourront
+fournir paroisses et maisons de soin, ainsi que les
+observations de police sur les boutiques, les
+incendies, les logements et les délits. Le Conseil
+recevra l’état entier. Un extrait paraîtra chaque
+année dans la Gazette. La première livraison ne
+portera que sur les mois réellement observés.
+
+Colbert accepte une dépense de papier et de copies
+sans créer de nouvel office. Il veut savoir à quel
+endroit une visite ou un secours peut encore changer
+quelque chose. La Reynie obtient que chaque
+commissaire garde au quartier les pièces qui
+permettent de corriger un état. Les greffiers du
+Châtelet recevront d’abord des sommes. La décision
+paraît économique. Elle crée pourtant deux documents,
+deux lieux de garde et, à terme, deux usages possibles
+du même travail.
+
+Étienne Morel reçoit la première liasse de feuilles
+imprimées. Les plus anciens commissaires peuvent juger
+le nouvel emploi indigne du prix de leur charge.
+Morel, lui, a appris à vivre de pièces que d’autres
+hommes doivent pouvoir relire. Il prend sur lui de
+rendre les premières feuilles avant de demander à ses
+confrères de les imiter. À la fin de décembre, le chef
+du greffe lui rend une liasse dont la moitié des cases
+reste ouverte. Jusqu’à ce jour, personne ne lui a
+expliqué par quel signe marquer une visite qui n’a pas
+eu lieu.
+
+# II. 1668-1670 — Le prix d’une case vide
+
+Morel commence par les morts parce que le registre de
+sépulture est la pièce la plus régulière qu’on puisse
+lui remettre. Il rencontre aussitôt la difficulté de
+compter avec trois adresses. L’homme des Halles qu’on
+porte à l’Hôtel-Dieu a un domicile, un lieu de décès
+et un lieu d’inhumation. Trois hommes qui se croient
+chargés du même travail peuvent chacun l’inscrire.
+
+Laurent Duparc connaît ce trajet par les billets
+humides que les porteurs déposent auprès du lit. Il a
+besoin de savoir où chercher les proches. La police
+cherche de son côté à repérer les rues où les malheurs
+se répètent. Duparc accepte de revoir les billets
+litigieux avec Morel, à condition que l’hôpital puisse
+garder un compte distinct des personnes qu’il reçoit.
+Le premier état juxtapose donc les décès enregistrés
+par les paroisses et les morts constatées dans la
+maison. Additionner les deux colonnes produirait un
+résultat précis en apparence et inutilisable.
+
+Dans le relevé des Halles, un quartier manque. Antoine
+Boucher, qui prépare l’extrait pour la Gazette, a déjà
+mis en réserve le papier de l’édition. Il voudrait
+imprimer un total en gros caractères. Morel lui
+apporte les retards et les reprises, que Boucher juge
+impossibles à faire entrer dans la page. La Reynie
+signe une épreuve où le ressort manquant figure au
+pied du chiffre. Si l’on attend chaque quartier, son
+adversaire au greffe pourra empêcher la publication en
+gardant un seul cahier.
+
+Au retour des beaux jours, des marchands utilisent la
+feuille pour lui demander des comptes. Une rue tient
+le premier rang des maisons dangereuses parce que le
+commissaire s’y est souvent déplacé. Dans la rue
+voisine, un propriétaire a refusé deux fois de laisser
+entrer l’expert. Les locataires réclament que son
+refus figure à côté des visites effectivement
+réalisées. Morel ajoute une colonne. La mauvaise
+réputation d’un quartier dépend désormais en partie de
+la diligence de son commissaire, ce qui ne dispose
+guère les officiers à se montrer diligents.
+
+Une visite finit par établir que des ouvriers couchent
+au-dessus d’un atelier dont le foyer est mal séparé de
+l’escalier. La Reynie fixe au propriétaire un délai
+pour faire les travaux, avec la perspective d’une
+fermeture. Le maître ne ferme pas son atelier. Il
+congédie deux compagnons et supprime leurs lits pour
+réduire la dépense. Dans l’état suivant, le logement a
+disparu du compte des dangers. Jeanne reconnaît un des
+deux hommes lorsqu’on l’appelle auprès de sa femme
+dans une chambre plus petite.
+
+# III. 1671-1675 — Le secours et la porte
+
+Un hiver de fièvres remplit les lits de l’Hôtel-Dieu.
+Duparc est capable de dire quels jours les porteurs
+ont amené le plus de malades. Il apprend de Jeanne que
+les ménages qui disposent d’une chambre tranquille et
+d’une servante font moins souvent porter leurs gens à
+l’hôpital. La forte proportion de journaliers dans les
+salles lui apprend autant sur les moyens de se soigner
+que sur la fièvre.
+
+Au Châtelet, Morel compare plusieurs états de
+Saint-Merri. La hausse reste visible même quand il
+écarte les dossiers dont le ressort a changé. Il
+propose de faire porter du bouillon et du bois dans
+les rues que les porteurs nomment le plus souvent. Un
+officier demande si la police doit aussi fermer les
+maisons. La Reynie consent à quelques visites
+rapprochées. Il veut éviter de payer une garde devant
+des portes que les ouvriers ont tout intérêt à
+franchir avant le jour.
+
+La première distribution se fait à un endroit où l’on
+peut faire la queue sans barrer le passage aux
+charrettes. Le clerc qui remet le bois demande un nom
+pour éviter une seconde livraison au même ménage. Une
+blanchisseuse repart les mains vides en apprenant que
+la liste sera remise au commissaire. Son bailleur lui
+a interdit d’héberger sa sœur. Si un visiteur compte
+les deux familles, elle risque sa chambre pour une
+brassée de fagots.
+
+Jeanne demande que le bois puisse être retiré par les
+personnes qui portent déjà les secours paroissiaux.
+Elle accepte d’attester la remise, mais refuse de
+donner au commissaire les noms des femmes qu’elle a
+assistées. L’arrangement fonctionne tant que celui-ci
+connaît assez bien les porteuses pour se fier à leurs
+comptes. Dans un autre quartier, la même somme est
+versée sur quittance du fournisseur, sans que Morel
+puisse établir combien de fagots sont arrivés chez les
+malades.
+
+La guerre de Hollande rend ces dépenses plus
+disputées. Colbert demande que le secours exceptionnel
+cesse au printemps. Le Châtelet peut produire des
+quittances et des visites, mais Duparc ne sait pas
+isoler l’effet du bouillon de celui du dégel. La
+dépense ordinaire est reconduite pour le papier et la
+copie. Le secours, lui, devra être redemandé au
+prochain hiver. La série qui permet de constater une
+urgence survit plus facilement qu’une caisse capable
+d’y répondre.
+
+# IV. 1676-1680 — Rouen renvoie le formulaire
+
+Colbert veut éprouver en province ce qui a tenu à
+Paris. Il fait écrire aux intendants de Rouen et de
+Lyon. À Bordeaux, le correspondant doit d’abord
+expliquer ce que l’on peut obtenir des registres de la
+ville sans demander aux armateurs de nouveaux états.
+Il s’agit d’essais financés par des voies différentes.
+L’enveloppe porte la même adresse à Paris, mais chaque
+ville paie les mains qui écrivent.
+
+À Rouen, les officiers acceptent de compter les feux
+et les visites. Les commerçants veulent savoir si les
+stocks paraîtront dans la Gazette. Une boutique qui a
+peu vendu peut encore obtenir du crédit si son
+fournisseur ignore l’étendue de ses pertes. Le greffe
+rouennais propose de ne communiquer que le nombre des
+établissements ouverts, avec un renvoi pour les
+métiers qui travaillent aussi à domicile. Colbert
+accepte. Il a besoin de connaître les capacités
+d’approvisionnement et se fait déjà remettre par
+d’autres voies des mémoires sur le négoce.
+
+À Lyon, les maîtres et les ouvriers ne dessinent pas
+les mêmes limites à l’atelier. Le maître indique
+l’adresse à laquelle passent les pièces et l’argent.
+Des métiers travaillent dans d’autres maisons sous son
+nom. Si l’intendant envoie un visiteur à la seule
+adresse déclarée, celui-ci risque de trouver une
+réserve et un commis. Le greffier lyonnais annexe un
+avertissement au relevé des métiers. Morel le fait
+copier, bien que l’avertissement prenne plus de place
+que le résultat.
+
+À Bordeaux, les listes du port comprennent des hommes
+qu’aucun curé de la ville ne verra ensevelir. Compter
+les sépultures ne donnera donc pas la mortalité des
+gens de mer. Une enquête sur les équipages demanderait
+d’autres registres et s’arrêterait souvent à la durée
+d’un voyage. Le correspondant finit par envoyer les
+feux, les visites de logements et les décès déclarés à
+terre. Colbert obtient une base pour discuter des
+quais et des secours. Il renonce à tirer de l’envoi le
+nombre d’hommes dont il pourra disposer pour la
+Marine.
+
+Boucher reçoit des extraits de longueur inégale. La
+page provinciale de la Gazette prend la forme de
+nouvelles séparées. Elle ne contient pas de palmarès
+des bonnes villes. Un lecteur peut suivre Rouen d’une
+année à l’autre tant que son greffe garde les mêmes
+conventions. Il devra demander encore ce que le maire
+ou l’officier a eu intérêt à faire entrer dans ses
+comptes. Le Conseil sait que le réseau coûte moins
+cher lorsqu’il accepte ces différences. Il perd, dans
+le même mouvement, le droit de faire une somme dont
+toutes les parties auraient le même sens.
+
+# V. 1681-1685 — La seconde demande
+
+Les mesures contre les réformés s’aggravent dans le
+royaume. Les dragonnades précèdent la révocation de
+l’édit de Nantes. En octobre 1685, l’édit de
+Fontainebleau supprime l’exercice du culte réformé.
+Cette suite appartient à l’histoire réelle. Les états
+de la lieutenance donnent ici aux officiers une
+manière supplémentaire de rendre compte de leur zèle.
+
+À Rouen, un commis doit remettre à son intendant un
+état des baptêmes que les paroisses attribuent aux
+familles récemment converties. Il a sous la main le
+dossier du quartier où le ménage exerçait son métier.
+Une absence au registre peut signaler un départ, un
+enfant mort ou un baptême porté ailleurs. Son
+supérieur lui rend son tableau avec des questions en
+marge. Il veut des familles à visiter et une pièce
+dont il pourra justifier l’envoi au Conseil.
+
+À Paris, on demande à Morel les notes qui avaient
+permis d’éclaircir les baptêmes manquants de
+Saint-Merri. Il transmet les extraits des registres et
+cherche à garder les billets de Jeanne. La Reynie lui
+rappelle que l’ordre vient de plus haut. Il obtient
+seulement que le billet soit remis avec sa date et le
+nom de celui qui en a garanti le contenu. Certains
+commissaires commencent dès lors à conserver ce qu’ils
+jetaient auparavant une fois le chiffre arrêté.
+
+Jeanne découvre la nouvelle destination de ses
+attestations lorsqu’une mère vient réclamer le billet
+qu’elle lui avait remis pour un secours. Le papier a
+déjà quitté le quartier. Jeanne consent à confirmer la
+naissance devant le curé et l’officier quand la
+famille le demande. Elle cesse de livrer ses propres
+notes. Le commissaire conseille au distributeur de
+bois de traiter avec une autre porteuse. Jeanne
+continue d’exercer auprès des femmes qui l’appellent,
+mais la perte des visites payées frappe son ménage, et
+des familles doivent chercher ailleurs quelqu’un qui
+accepte de répondre d’elles.
+
+À Noël, une partie de ce que la police pouvait voir
+par elle devient plus difficile à connaître. Une
+conversion écrite est aisée à compter. Le départ d’un
+métier se devine seulement lorsque la boutique cesse
+de payer ses fournisseurs. Les Provinces-Unies et les
+terres de refuge reçoivent des familles capables de
+travailler et d’enseigner leurs procédés. Elles les
+accueillent selon leurs besoins propres. À Paris, les
+colonnes sur lesquelles le Conseil juge le succès
+religieux restent mieux remplies que celles qui lui
+permettraient de mesurer ces pertes.
+
+# VI. 1686-1690 — Les âges incertains
+
+Morel apporte à Duparc un paquet dont les pages n’ont
+plus la même taille. Les commissaires ont modifié
+leurs feuilles à mesure que le Conseil leur a réclamé
+des précisions. Une colonne ouverte pour l’âge des
+morts reçoit souvent un âge rond. Quelques visiteurs
+inscrivent un trait pour les enfants dont on ignore
+l’année de naissance. D’autres les classent tous avec
+les nourrissons. Duparc garde deux cahiers sur sa
+table pour compter séparément les âges qu’il peut
+contrôler et les autres.
+
+Il fait présenter une partie des états anonymes à des
+membres de l’Académie royale des sciences. Les
+académiciens craignent que les murs de l’hôpital et
+les limites des paroisses ne découpent deux
+populations différentes. Ils demandent qu’on
+recommence les comparaisons sur un petit nombre de
+ressorts où l’on peut faire correspondre baptêmes et
+sépultures. La Reynie autorise la copie. Il compte se
+servir des résultats pour défendre le crédit du
+bureau. Les académiciens, eux, n’ont aucun intérêt à
+engager leur nom sur un total que le premier curé en
+désaccord pourrait défaire.
+
+Duparc suit avec eux les retours des fièvres, en
+séparant les observations des porteurs et les décès
+enregistrés. La montée des admissions précède parfois
+l’augmentation des sépultures. Ils voient aussi qu’un
+hôpital plein cesse d’admettre des gens alors que la
+maladie continue. Le médecin obtient que l’état envoyé
+aux administrateurs mentionne les refus d’entrée. La
+nouvelle ligne fait paraître le service moins
+accueillant, tout en donnant un argument à ceux qui
+veulent lui procurer des lits.
+
+Boucher n’est plus là pour composer l’extrait de 1689.
+Son successeur hérite des feuilles mises de côté pour
+régler la largeur des colonnes et la place des
+remarques. L’atelier peut conserver à peu près la même
+présentation pour les incendies. Il ne sait où mettre
+les précautions du médecin. Duparc accepte que la
+Gazette imprime une remarque sur la saison où les
+admissions montent et renonce à publier un nombre
+général de malades. Les lecteurs qui cherchent à
+comparer eux-mêmes doivent retrouver les états
+antérieurs. Ceux qui veulent savoir qui a été reçu ne
+trouveront aucun nom dans l’extrait.
+
+Ce que les savants gagnent tient à la continuité
+d’observations modestes. Ils disposent d’une suite de
+saisons qu’ils peuvent relire. Ils ont encore besoin
+d’une population dont les limites soient connues pour
+rapporter correctement les morts aux vivants. Le
+bureau a appris à mieux compter certains événements.
+Il n’a pas achevé de compter les personnes auxquelles
+ces événements peuvent arriver.
+
+# VII. 1691-1695 — La faim et la capacité des maisons
+
+La guerre de la Ligue d’Augsbourg pèse sur les achats
+de vivres. Après les mauvaises récoltes, la crise de
+1693-1694 fait monter les prix et les sépultures. Aux
+Halles, le commissaire peut joindre à ses
+procès-verbaux les prix vus au marché. Morel suit leur
+hausse pendant que l’état des morts lui parvient
+encore avec retard. Il propose de s’en servir pour
+demander des achats avant le relevé de Noël.
+
+Les acheteurs du roi ne sont pas seuls devant les
+greniers des marchands. Les munitionnaires doivent
+nourrir des troupes et savent montrer les contrats
+qu’ils tiennent. Un achat de grain pour Paris peut
+faire monter les prix sur la route empruntée par des
+villes moins riches. La Reynie obtient que l’on
+réserve des chargements déjà proches de la capitale.
+Les charrettes disponibles limitent les secours. Un
+état peut montrer où la faim est vive sans procurer
+des chevaux à qui devrait faire la livraison.
+
+Le Bureau de l’Hôpital général dispose depuis 1656 de
+maisons destinées aux pauvres. Pendant la crise, la
+police lui demande de compter les places à la
+Salpêtrière et à Bicêtre avant d’envoyer de nouveaux
+pensionnaires. Pour les agents qui amènent les
+indigents, le billet d’admission ressemble de plus en
+plus à la réponse ordinaire à toute rencontre avec un
+pauvre sans répondant. Les personnes refusées
+reviennent dans la rue et figurent de nouveau dans les
+états des visites.
+
+Duparc compare les sorties et les décès que la
+Salpêtrière accepte de lui communiquer. Il découvre
+que l’on a changé le sens d’une rubrique en cours
+d’hiver. Certaines femmes déplacées vers une autre
+salle sont portées comme sorties. Il fait reprendre
+les registres d’un dortoir et montre que l’entassement
+dure bien après l’arrivée de nouveaux lits. Il obtient
+deux salles moins chargées, au prix d’un contingent
+d’admissions plus bas. Le commissaire qui voit
+augmenter les refus demande alors qu’on puisse
+reconduire plus facilement hors de Paris les personnes
+venues d’ailleurs.
+
+Morel meurt en 1694. Dans ses dernières feuilles, les
+additions sont vérifiables et les visites restent
+difficiles à comparer. Son successeur au travail des
+copies hérite des renvois et ignore les pourparlers
+qui les ont fait accepter. En rangeant les états de la
+crise, il écarte d’une même pile les quartiers en
+retard et ceux qui ont vraiment déclaré peu de morts.
+Duparc lui fait rouvrir le dossier. Ils arrivent à
+retrouver la différence pour quelques feuilles. Le
+budget de l’année suivante n’attend pas qu’ils
+terminent.
+
+# VIII. 1696-1700 — Le nouveau lieutenant
+
+Quand La Reynie quitte la charge en 1697, il laisse
+des rapports annuels que le Conseil attend et un
+bureau dont les dépenses restent attachées à des
+crédits de copie. Marc-René de Voyer de Paulmy
+d’Argenson, son successeur historique, trouve dans les
+liasses assez de travail pour occuper plusieurs mains.
+Dans cette branche, il maintient les états parce que
+chacun de ses interlocuteurs en réclame déjà une
+partie. Les marchés veulent leurs prix, le Conseil ses
+comparaisons et les commissaires la preuve qu’ils ont
+fait les visites prescrites.
+
+Il demande ce que l’on peut tirer des relevés des
+délits. Le Châtelet lui montre des plaintes, des
+visites et des décisions qui ne surviennent pas le
+même jour. Le registre d’un commissaire
+particulièrement actif donne l’impression que le vol
+augmente autour de lui. D’Argenson exige que la
+Gazette laisse ensemble les plaintes reçues et les
+affaires traitées, avec la date de clôture. Il veut
+toutefois garder pour lui les dossiers dans lesquels
+le même homme revient à plusieurs reprises. Le
+classement interne reçoit du travail supplémentaire
+que ne révèle pas la feuille publique.
+
+L’extension historique des charges de police aux
+villes du royaume en 1699 fournit un nouveau relais.
+Le Conseil fait envoyer aux titulaires des exemples
+d’états. À Lyon, le personnel municipal a déjà le
+sien. La ville consent à rapprocher ses dates d’envoi
+de celles du formulaire parisien si l’on garde ses
+définitions du métier. À Bordeaux, l’officier dispose
+de moins de copistes qu’il ne le pensait en prenant sa
+charge. Il traite les incendies et les vivres avant
+d’écrire sur les logements. Les ressorts où le papier
+arrive le plus régulièrement sont ceux où un magistrat
+sait qui paiera le travail.
+
+Pendant ce temps, à Londres, les observations publiées
+par John Graunt datent déjà de 1662. En 1693, Edmond
+Halley a travaillé sur les données de Breslau pour sa
+table de mortalité. Ces recherches existent dans les
+deux histoires. Les correspondants français ont donc
+des travaux auxquels comparer leurs méthodes. Ils
+voudraient notamment savoir dans quelles conditions on
+peut établir des probabilités par âge. Les quartiers
+de Paris leur offrent de bonnes séries sur certains
+événements et des limites mal adaptées à un tel
+calcul. Le prestige de l’enquête royale ne résout rien
+au problème des âges.
+
+# IX. 1701-1705 — Les rues changent de numéro
+
+Au début de la guerre de Succession d’Espagne, Paris
+passe de seize à vingt quartiers de police. Dans les
+anciens cahiers, une rue appartient encore au ressort
+qui la relevait les années précédentes. Si on la
+déplace en recopiant le total entier, la nouvelle
+série attribue au nouveau quartier des incendies qui
+ont eu lieu chez son voisin. Si on refait toute la
+série, il faut rechercher les pièces qui ont permis
+d’établir chaque nombre.
+
+D’Argenson fait publier le changement de limites et
+commande aux commissaires de tenir pendant quelque
+temps la correspondance des rues. L’argent manque pour
+remonter jusqu’aux premières feuilles. Les plus
+anciennes séries resteront séparées, avec leurs
+ressorts d’origine. Ce travail oblige cependant à
+ouvrir des liasses que personne n’avait demandées
+depuis plusieurs années. Un billet écarté de l’extrait
+de la Gazette peut maintenant revenir sur le bureau du
+lieutenant sans qu’une nouvelle plainte ait été
+déposée.
+
+Un marchand des Halles crie devant un témoin que
+l’armée passe avant ceux qui paient la guerre. La
+phrase arrive dans une petite affaire de paiement. Le
+commissaire l’envoie à part, car le lieutenant veut
+être informé des troubles autour des marchés.
+D’Argenson demande les pièces déjà portées au nom du
+marchand dans son ancien ressort. L’homme a deux fois
+contesté une quittance. Dans la première affaire, le
+greffier a noté la contestation. Dans la seconde, la
+quittance a été corrigée en sa faveur. Le nouveau
+dossier est assez épais pour qu’on le retienne et trop
+pauvre pour que l’interrogatoire éclaire les
+intentions qu’on lui prête.
+
+Les confrères du marchand se présentent au Châtelet
+parce qu’ils ont besoin de lui pour payer un
+chargement commun. Ils obtiennent sa sortie sous
+garantie. L’affaire coûte une semaine de crédit et
+convainc les hommes présents de ne plus donner leur
+avis devant les agents du marché. Les commissaires
+constatent ensuite une baisse des propos signalés.
+Dans les rues où l’enquête est devenue moins franche,
+l’ordre semble s’améliorer à mesure que ceux qui
+écrivent en apprennent moins.
+
+# X. 1706-1710 — Avant le dégel
+
+Lorsque le grand hiver frappe en 1709, le bureau a des
+cahiers vieux de quarante ans. Il ne peut pas attendre
+le prochain bilan. Les porteurs et les agents des
+marchés signalent par billets les ruptures qui les
+empêchent de travailler. Aux Halles, des acheteurs
+sont prêts à déposer de l’argent en attendant le
+grain. Sur les routes, les charrois manquent et les
+cours d’eau peuvent fermer le passage. Le chiffre de
+la dernière récolte n’a guère d’emploi devant un quai
+désert.
+
+D’Argenson fait rapprocher les arrivées du marché, les
+demandes de farine et les premiers décès dont les
+paroisses sont certaines. Dans quelques quartiers, les
+listes d’assistance de la crise précédente indiquent
+encore par qui faire distribuer le pain. Les mêmes
+maisons ont parfois changé de locataires plusieurs
+fois. On remet donc la farine aux boulangers qui
+peuvent cuire, à charge de déclarer ce qu’ils ont
+livré. Le marché reçoit du grain plus tôt que ne
+l’aurait permis le rapport annuel. La capitale a pour
+elle des créanciers qui pensent encore être payés par
+la suite.
+
+À Rouen, le correspondant demande de garder une partie
+des vivres que Paris souhaite attirer. Son état est
+assez solide pour prouver que les quantités
+disponibles ont déjà des destinataires. Le Conseil
+arbitre chargement par chargement. La place qui a un
+commissaire régulier et de bonnes routes obtient une
+audience plus vite que le bourg dont le dernier
+courrier a été interrompu. Le secours suit aussi le
+réseau qui rapporte la détresse.
+
+La Reynie, retiré depuis des années, meurt en 1709.
+Morel et Duparc sont morts avant lui. Dans l’extrait
+publié après l’hiver, aucun d’eux ne pourrait
+reconnaître seul tout le travail auquel il a
+contribué. Les officiers peuvent faire état de
+livraisons plus rapides dans certaines rues, et les
+paroisses conservent leurs listes de sépultures. Un
+hiver comme celui-ci déplace tant de gens qu’il serait
+aventureux de déduire du rapprochement un nombre de
+vies sauvées. Pour le boulanger qui a pu chauffer son
+four trois jours de plus, la différence reste assez
+sensible pour justifier l’envoi de l’année suivante.
+
+# XI. 1711-1714 — Les comptes que l’on peut payer
+
+Après les morts du Grand Dauphin en 1711 et du duc de
+Bourgogne en 1712, l’héritier est un jeune enfant. Les
+hommes qui auront part au gouvernement cherchent ce
+qu’il coûtera de reprendre la maison du roi, de payer
+l’armée et de servir les créanciers. Le bureau apporte
+une suite de prix et d’achats attestés. Il ne donne
+aucun état sûr des richesses de chaque famille. Les
+exercices précédents ont montré combien de travail
+supplémentaire demanderait une telle vérification,
+même dans une seule rue.
+
+Les commissaires des vivres veulent savoir ce que les
+marchés peuvent fournir. Ils trouvent dans certains
+états des établissements encore ouverts et des délais
+de livraison. L’information leur épargne des
+déplacements. Mais après les réquisitions et les
+paiements tardifs, un marchand se fait prudent quand
+on lui demande s’il peut fournir six mois de suite. Il
+craint qu’une capacité écrite devienne une obligation
+et préfère annoncer une livraison petite qu’il est sûr
+d’honorer. La couronne a davantage de renseignements
+sur les marchés. Son crédit continue de décider de ce
+qu’elle peut en obtenir.
+
+Les traités d’Utrecht en 1713, puis les accords de
+1714 avec les Habsbourg et l’Empire, mettent fin aux
+principaux combats de la guerre. Le bureau ne joue
+aucun rôle décisif dans les concessions négociées
+entre puissances. Après la paix, ses états peuvent
+servir à recevoir des hommes de retour ou à renégocier
+des approvisionnements. Les marchands qui ont gardé
+leurs correspondants à Londres et dans les
+Provinces-Unies s’intéressent au prix des cargaisons
+et à la solidité des lettres de change. Les nouvelles
+de la Gazette sont une information parmi celles qu’ils
+achètent.
+
+D’Argenson doit décider quelles feuilles porteront les
+dépenses ordinaires. Il maintient l’extrait annuel que
+les villes savent désormais attendre. Les détails
+d’une crise sont parfois retardés par le Conseil. Les
+états de travail dont les savants ont besoin restent
+accessibles lorsqu’un ministre consent à payer la
+copie. Les rapports nominatifs, eux, restent à l’usage
+du lieutenant et de ses correspondants autorisés. Le
+papier public peut faire attendre des lecteurs. Une
+demande de la cour pour le lendemain matin passe en
+premier.
 
 # État final — 1er septembre 1715
 
-Le roi Louis XIV meurt le 1er septembre 1715, à Versailles, âgé de soixante-seize ans. Le royaume entre en régence sous le duc d'Orléans.
+Louis XIV meurt à Versailles. Le règlement de la
+régence reste à trancher. Dans les bureaux, on prépare
+les mêmes états que la veille, avec des destinataires
+qui pourront changer. L’extrait annuel continue de
+paraître. Le Conseil reçoit un dossier plus vaste,
+qu’il peut utiliser à l’ouverture d’une crise ou
+laisser attendre lorsque des affaires plus pressantes
+occupent la séance.
 
-À cette date, la police des nombres couvre Paris et trente-huit villes de province. Chaque année, deux relevés par quartier sont transmis à la lieutenance générale de police, rue du Bouloi à Paris. Les greffiers du Châtelet les consolident ; une synthèse est présentée au Conseil du roi et, en partie, publiée dans La Gazette.
+À Paris, la lieutenance et le Châtelet disposent d’une
+observation par quartiers. Les incendies et les
+visites de maisons donnent les séries les plus faciles
+à reprendre. Les maladies déclarées, les baptêmes et
+les sépultures exigent encore le concours de maisons
+et de paroisses dont les ressorts diffèrent.
+L’Hôtel-Dieu connaît ses admissions. La Salpêtrière et
+Bicêtre déclarent leurs places et leurs sorties, avec
+les intérêts de gestion qui s’attachent à chaque mot.
+Des savants peuvent revenir sur des états comparables
+sans disposer d’une table certaine des habitants du
+royaume.
 
-Les institutions :
-- La lieutenance générale de police dirige le système, avec un directeur des relevés chargé de la consolidation.
-- L'Académie royale des sciences reçoit les données et publie des tables de mortalité.
-- L'Hôtel-Dieu et la Salpêtrière tiennent les registres médicaux et des internés.
-- Les intendants de province relaient les relevés vers Paris.
+Dans certaines villes, les intendants obtiennent des
+comptes sur plusieurs années. Ailleurs, le greffe
+répond lorsque l’on demande des vivres ou lorsqu’un
+incendie force un officier à écrire. Une marchande
+voit passer chez elle un commissaire qui connaît les
+dangers du voisinage et peut demander la réparation
+d’un conduit. Elle sait aussi que le billet de cette
+visite restera dans un dossier que le lieutenant
+pourra faire rouvrir pour une autre affaire. Pour un
+ménage issu de la communauté réformée, la différence
+entre une déclaration de présence et une preuve de
+conformité religieuse dépend encore de la personne qui
+lit le dossier.
 
-La société :
-- Paris compte environ six cent mille âmes ; les villes de province sont désormais dénombrées.
-- Les pauvres sont comptés, classés, et une partie d'entre eux est internée à la Salpêtrière ou à Bicêtre.
-- Les minorités religieuses, depuis l'édit de Fontainebleau, sont surveillées par les listes des relevés.
-- Les marchands et les artisans voient leurs activités déclarées, parfois rendues publiques.
+Les approvisionnements urbains disposent de repères
+plus suivis. Une disette reste possible et touche
+d’abord ceux qui paient leur pain au jour le jour. Les
+armées peuvent profiter des indications de prix et de
+capacité à proximité de quelques marchés, mais la
+trésorerie, les contrats et le transport gardent leur
+poids. Les puissances voisines disposent de leurs
+propres enquêtes et réseaux de négoce. Les savants
+étrangers peuvent apprécier une série française sans
+que leurs gouvernements y voient une raison de
+modifier leurs intérêts.
 
-L'économie :
-- Le pouvoir royal prend certaines décisions d'approvisionnement et d'impôt sur la foi des chiffres.
-- Le secret commercial souffre de la publication des données urbaines.
-
-L'armée et la place de la France :
-- La guerre de Succession d'Espagne a laissé le royaume affaibli, mais l'État sait désormais où sont les hommes, les ressources et les besoins.
-
-Les tensions ouvertes :
-- Le fichage des âmes et des pensées reste sans contrôle légal précis.
-- Le secret médical est entamé par la transmission des causes de décès à l'État.
-- L'internement administratif des pauvres s'est banalisé.
-- La succession de Louis XIV est incertaine ; le système des relevés survivra-t-il à la régence ?
+Au Châtelet, la question la plus immédiate concerne
+l’argent des copies. Faut-il transcrire les états des
+quartiers avant de servir un magistrat qui réclame les
+pièces d’une affaire de religion ? Un commis peut
+retarder l’une de ces tâches le temps de finir
+l’autre. Celui qui aura la main sur les crédits et les
+nominations après la mort du roi décidera dans quel
+ordre elles doivent se faire.
 
 # Conclusion — Ce que la France a gagné, perdu et déformé
 
-La France a gagné un œil sur elle-même. En 1667, nul ne savait combien mouraient à Paris, ni de quoi, ni où. En 1715, le roi possède, chaque année, le portrait chiffré de son royaume : ses morts, ses malades, ses pauvres, ses commerces, ses risques. Cette connaissance a sauvé des vies : l'hiver 1709 a montré que l'État peut agir quand il sait où sont les besoins. L'Académie royale des sciences a tiré des relevés les premières tables de mortalité, germe de la démographie et de l'épidémiologie modernes.
+Lorsque La Reynie montre ses deux dossiers d’incendie
+à Colbert, il demande que des officiers puissent
+apprendre les uns du travail des autres. Une partie de
+cette promesse est tenue. Un secours peut partir avant
+que la faim soit partout visible. Un médecin peut
+comparer deux hivers. Un propriétaire qui néglige sa
+maison sait que la visite suivante laissera une trace
+de ses engagements.
 
-La France a perdu une part de la confiance entre le sujet et l'État. Les registres paroissiaux, tenus par les curés pour le salut des âmes, sont devenus des instruments de police. Une sage-femme a perdu sa place pour avoir protégé un secret. Des marchands ont été arrêtés pour des paroles consignées dans un relevé. Les pauvres sont enfermés parce qu'un chiffre les a désignés.
+Au fil des ans, la même trace acquiert un autre prix.
+Jeanne sait que le billet donné pour avoir du bois
+peut revenir comme preuve contre une famille. Les
+hommes des Halles constatent qu’une plainte ancienne
+peut changer de sens au milieu d’une nouvelle. À la
+cour, on a appris à demander à une série ce que des
+hommes isolés n’auraient guère pu lui dire. Dans la
+rue, chacun apprend à son tour ce qu’il vaut mieux ne
+pas faire écrire.
 
-La France a été déformée par cette double aventure. L'État statistique est aussi un État de surveillance : compter, c'est déjà gouverner, et gouverner par le nombre, c'est risquer de réduire l'homme à une ligne de registre. La police des nombres, née du souci de santé publique, est devenue une police politique. Elle demeure, à la mort de Louis XIV, l'héritage le plus ambigu de son règne : un outil de salut public et un instrument de contrôle, tous deux nés du même désir de connaître.
+L’héritage remis à la régence tient dans ces deux
+apprentissages. Elle reçoit des moyens meilleurs de
+voir venir certains malheurs et des registres où une
+décision utile a laissé des pièces qui pourront servir
+ailleurs. En 1667, le premier travail de Morel
+consistait à distinguer le zéro de la case vide. En
+1715, il faut aussi se demander qui avait intérêt à ce
+que la case restât vide.
