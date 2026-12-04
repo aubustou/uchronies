@@ -88,4 +88,5 @@ editorial:
     - gardiens-de-continuite
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - les-dieux-deviennent-des-personnages-historiques
