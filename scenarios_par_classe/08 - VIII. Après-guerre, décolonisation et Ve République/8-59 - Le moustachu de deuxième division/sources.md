@@ -21,3 +21,9 @@ professionnelle d’Erdoğan, son mandat à Beyoğlu et les résultats électora
 alternatifs à Istanbul. Le franchissement du seuil par le DYP en 2002 et sa
 coalition avec l’AKP relèvent également de cette branche. Le récit conserve
 la date historique de l’ouverture des négociations d’adhésion, le 3 octobre 2005.
+
+## Scrutins et recompositions partisanes
+
+- Aras et Işık, [étude du scrutin municipal stambouliote de 1994](https://dergipark.org.tr/en/download/article-file/5365463#page=13), *Journal of Economics and Administrative Sciences*, 27(2), 2026, p. 618–638. Le tableau reproduit les résultats officiels qui placent Erdoğan devant Kesici et Livaneli. La victoire de Kesici dans le récit est fictive.
+- Conseil électoral supérieur turc, [résultats des législatives de 1995](https://www.ysk.gov.tr/doc/dosyalar/docs/Milletvekili/1983-2007/Turkiye.pdf#page=3). Le Congressional Research Service, [*Turkey: Government Update*](https://www.everycrsreport.com/files/19990127_RS20030_f55467b076dcd5dcde22691e28728d7f75cc1881.pdf), retrace la coalition de 1996 et la pression du Conseil de sécurité nationale en 1997.
+- Congressional Research Service, [rapport RL31429](https://www.everycrsreport.com/files/20020522_RL31429_9e7e7343894e9cae0833aee1ae7a86b877d8399c.html), pour la dissolution du Fazilet en juin 2001 et la séparation entre le Saadet et l’AKP, et [rapport RL31794](https://www.everycrsreport.com/reports/RL31794.html) pour le vote du 1er mars 2003.

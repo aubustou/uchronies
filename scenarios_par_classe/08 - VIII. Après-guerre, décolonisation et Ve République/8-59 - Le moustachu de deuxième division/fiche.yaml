@@ -99,6 +99,12 @@ entites:
     - abdullah-gul
     - bulent-arinc
     - kadir-topbas
+  personnages_libres:
+    - Melih Gökçek
+    - Süleyman Demirel
+    - Mesut Yılmaz
+    - Kemal Derviş
+    - Ahmet Necdet Sezer
   organisations:
     - milli-selamet-partisi-msp
     - refah-partisi
