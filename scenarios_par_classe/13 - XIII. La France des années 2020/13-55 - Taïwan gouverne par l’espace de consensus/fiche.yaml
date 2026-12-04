@@ -2,9 +2,21 @@ schema_version: 2
 numero: "13-55"
 slug: taiwan-gouverne-par-l-espace-de-consensus
 titre: Taïwan gouverne par l’espace de consensus
-resume: Taïwan impose qu’un texte trouve un espace de consensus cartographiable avant son débat parlementaire, modifiant les partis sans abolir les élections.
-date_divergence: '2026'
-precision_date: annee
+resume: >-
+  En septembre 2026, Taïwan oblige les ministères à comparer certains
+  règlements aux compromis révélés par la consultation publique. Les
+  ministères peuvent les écarter en motivant leur choix et en publiant les coûts.
+  L’expérience change la négociation des textes et inspire une procédure
+  française sur le partage de l’eau.
+date_divergence: "2026-09-17"
+precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: Instruction fictive du Yuan exécutif imposant un dossier public comparatif
+lieux_divergence:
+  - nom: Siège du Yuan exécutif, Taipei, Taïwan
+    latitude: 25.046
+    longitude: 121.521
 source_idee:
   type: originale
   auteur: moi
@@ -18,6 +30,7 @@ premisse_complete: >-
 publication:
   format: scenario
   statut: publie
+  date_revision: "2026-12-04"
   niveau_editorial: atelier
 classement:
   classe: XIII
@@ -36,11 +49,20 @@ relations:
   scenarios_apparentes: []
 apport_original: Faire de la visualisation des compromis une contrainte de légitimité parlementaire, non un remplacement technologique de la démocratie.
 entites:
+  personnages:
+  - hsu-yu-chen
+  - lin-chia-ying
+  - tsai-wen-hsiung
+  - chou-chih-wei
+  - maud-le-lann
+  - yannick-riaud
+  - lai-ching-te
   organisations:
   - assemblee-nationale
   - chine
   - commission-electorale-centrale-taiwan
   - conseil-detat
+  - computational-democracy-project
   - conseil-national-du-developpement-taiwan
   - forces-armees-taiwanaises
   - france
