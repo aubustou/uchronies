@@ -1,0 +1,8 @@
+schema_version: 1
+slug: chine
+nom: Chine
+type: etat
+alias:
+  - République populaire de Chine
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Chine

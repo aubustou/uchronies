@@ -1,0 +1,6 @@
+schema_version: 1
+slug: anthropic
+nom: Anthropic
+type: entreprise
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Anthropic

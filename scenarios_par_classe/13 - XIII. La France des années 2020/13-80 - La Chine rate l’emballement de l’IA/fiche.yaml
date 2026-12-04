@@ -10,10 +10,13 @@ resume: >-
   fois son industrie, son calcul et sa recherche.
 date_divergence: '2026'
 precision_date: annee
+ancrage_temporel:
+  nature: divergence
+  origine: Le 23 novembre 2026, le jury de Zhongguancun refuse de qualifier trois agents de recherche.
 lieux_divergence:
-  - nom: Pékin, Chine
-    latitude: 39.9042
-    longitude: 116.4074
+  - nom: Zhongguancun, Pékin, Chine
+    latitude: 39.9840
+    longitude: 116.3160
 source_idee:
   type: originale
   auteur: moi
@@ -67,10 +70,11 @@ notes_conception: |-
   Cette prémisse peut être traitée seule. Elle peut aussi former le premier
   mouvement de *La Chine vole Claude*.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: "2026-12-01"
 classement:
   classe: XIII
   periode: La France des années 2020
@@ -86,6 +90,42 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  personnages:
+    - he-jian
+    - lin-xiaoyu
+    - nadege-vial
+    - remi-chabert
+  organisations:
+    - alibaba-group
+    - anthropic
+    - assemblee-nationale
+    - bureau-de-lindustrie-et-de-la-securite
+    - cea
+    - chine
+    - commission-europeenne
+    - conseil-des-affaires-detat-chinois
+    - deepseek
+    - departement-du-commerce-des-etats-unis
+    - direction-generale-de-larmement
+    - etats-unis
+    - france
+    - gouvernement-des-etats-unis
+    - ministere-chinois-de-lindustrie-et-des-technologies-de-linformation
+    - ministere-chinois-des-sciences-et-des-technologies
+    - moonshot-ai
+    - nvidia
+    - openai
+    - union-europeenne
+    - zhipu-ai
+  lieux:
+    - grenoble
+    - hangzhou
+    - paris
+    - pekin
+    - shenzhen
+    - washington
+    - zhongguancun
 apport_original: >-
   Un retard technologique devient une bifurcation industrielle parce qu’il tombe
   au moment où l’intelligence artificielle commence à améliorer les moyens mêmes
