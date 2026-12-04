@@ -1,6 +1,8 @@
 schema_version: 1
 slug: theodose-ier
 nom: Théodose Ier
+alias:
+- Théodose
 fictif: false
 qualite: Empereur romain de 379 à 395 (347-395)
 naissance: '0347-01-11'
