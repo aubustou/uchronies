@@ -41,3 +41,5 @@ possible, sans prétendre qu’elle était certaine.
   Repère la réponse internationale réelle aux attentats ; le scénario n’importe
   pas mécaniquement cette résolution dans une branche où les détournements sont
   empêchés.
+
+- US Courts, [*Federal Rules of Criminal Procedure*, règle 41](https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-app-federalru-rule41.htm), sur la compétence du juge pour délivrer un mandat fédéral. Les décisions et la mission confiée à O’Neill après septembre sont fictives.
