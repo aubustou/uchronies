@@ -1,0 +1,9 @@
+schema_version: 1
+slug: epic-records
+nom: Epic Records
+type: entreprise
+alias:
+  - Epic
+qualite: Label discographique qui publie les albums de Suprême NTM
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Epic_Records

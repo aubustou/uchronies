@@ -1,0 +1,9 @@
+schema_version: 1
+slug: unesco
+nom: UNESCO
+type: organisation
+alias:
+  - Organisation des Nations unies pour l’éducation, la science et la culture
+qualite: Organisation des Nations unies pour l’éducation, la science et la culture
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Organisation_des_Nations_unies_pour_l%27éducation,_la_science_et_la_culture

@@ -1,0 +1,7 @@
+schema_version: 1
+slug: envoye-special
+nom: Envoyé spécial
+type: media
+qualite: Magazine télévisé de reportages
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Envoyé_spécial
