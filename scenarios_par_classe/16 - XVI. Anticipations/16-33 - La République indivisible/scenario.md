@@ -62,7 +62,8 @@ même personne.
 
 Loïc Chastaing, qui tente de rejoindre un camarade, et Maud Veyssière,
 préparatrice en pharmacie de trente-huit ans, meurent à Limoges. À Lyon,
-deux autres personnes succombent dans la soirée, dont un policier. Dans
+Fabien Dervieux, policier, et Lina Perrat, régisseuse dans un théâtre,
+succombent dans la soirée. Dans
 les quatre cas, les premiers récits publics assignent des responsabilités
 avant que les médecins terminent leurs constatations. Les images permettent
 d’identifier certaines personnes et d’écarter certaines versions. Aucune
@@ -539,7 +540,11 @@ aussitôt réclamer les crédits que leur ancien statut leur procurait.
 ### Les comptes du 24
 
 En 2033, une cour d’assises à Lyon condamne deux personnes pour leur rôle
-dans les violences qui coûtent la vie à Fabien Dervieux. À Limoges,
+dans les violences qui coûtent la vie à Fabien Dervieux. Le dossier de
+Lina Perrat reste distinct. Son frère remet au greffe le registre de sortie
+du théâtre. Il permet de dater son départ, puis l’instruction bute sur un
+intervalle sans témoin. En 2035, la famille accepte une avance du fonds
+d’indemnisation sans retirer sa demande d’accès au dossier. À Limoges,
 l’instruction établit plusieurs fautes dans la conduite du dispositif,
 mais ne permet toujours pas à Hélène de connaître la suite exacte des
 gestes qui précèdent la mort de Loïc. Maud Veyssière fait l’objet d’un
