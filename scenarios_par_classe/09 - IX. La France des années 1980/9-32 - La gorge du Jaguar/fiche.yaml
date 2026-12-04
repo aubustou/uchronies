@@ -4,8 +4,8 @@ slug: la-gorge-du-jaguar
 titre: La gorge du Jaguar
 resume: >-
   En novembre 1988, Didier Morville découvre le chant diphonique mongol à Paris et se forme auprès de Trần Quang Hải. Le kharkhiraa devient la signature vocale de JoeyStarr, transforme le son de NTM et fait naître une école française du rap guttural.
-date_divergence: "1988-11"
-precision_date: mois
+date_divergence: "1988-11-24"
+precision_date: jour
 lieux_divergence:
   - nom: Paris, France
     latitude: 48.8566
@@ -38,6 +38,7 @@ notes_conception: >-
 publication:
   format: scenario
   statut: publie
+  date_revision: "2026-12-04"
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -65,6 +66,11 @@ entites:
   personnages_libres:
     - Kool Shen
     - Trần Quang Hải
+    - Batmönkh Tseren
+    - Solongo Enkh
+    - Nadia
+    - Laurent Vasseur
+    - Saruul Davaasüren
   personnages:
     - joey-starr
   organisations:
