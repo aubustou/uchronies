@@ -2,3 +2,5 @@ schema_version: 1
 slug: beyrouth
 nom: Beyrouth
 type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Beyrouth

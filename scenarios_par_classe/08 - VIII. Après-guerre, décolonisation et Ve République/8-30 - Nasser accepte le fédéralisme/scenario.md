@@ -64,15 +64,9 @@ son organisation politique officielle et son appareil de gouvernement. Toute
 obligation faite à un membre de copier la législation de l’autre disparaît
 du projet.
 
-Nasser accorde au gouvernement syrien ce qu’il n’accorde à aucun parti chez
-lui. Son calcul est immédiat. Les officiers peuvent faire acclamer l’union,
-mais il lui faudra ensuite des députés pour voter l’impôt, des magistrats
-pour arbitrer les litiges et des notables capables de répondre du
-ravitaillement. Il peut exiger leur disparition politique et engager des
-Égyptiens à leur place, ou obtenir d’eux la livraison effective d’une part
-des recettes et le contrôle civil des officiers. Al-Assali offre des
-engagements écrits sur ces deux points. Nasser a besoin du second pour faire
-accepter le premier à ses propres ministres.
+Nasser exige une direction commune de l’armée et le retrait des officiers de la vie politique. Il veut empêcher que leurs rivalités et l’influence communiste ne fixent les conditions de l’union. À la dernière conférence, Al-Assali arrive avec une décision du Conseil syrien. Celui-ci n’endossera aucun texte qui dissolve les partis ou retire aux députés leur vote sur les recettes. Une proclamation signée par les seuls officiers livrerait à Nasser la responsabilité de la Syrie sans lui assurer les crédits de son gouvernement.
+
+Al-Assali offre à la place une contribution votée dès la ratification et soumise à un contrôle commun. Al-Kouatli obtient des principaux commandants l’engagement de laisser les nominations aux autorités civiles et de reconnaître un commandement fédéral en campagne. Nasser décide de prendre cette garantie limitée. Partir sans accord laisserait précisément l’armée syrienne et ses alliances hors de sa portée. Ses ministres demandent un premier versement à échéance fixe avant d’ouvrir les dépenses communes.
 
 Les pleins pouvoirs qu’il réclame concernent la représentation extérieure et
 le commandement en campagne. Les gouvernements membres gardent le
@@ -334,15 +328,9 @@ encore des barèmes de solde différents.
 
 ## La frontière au milieu du pays
 
-En Syrie, le recensement exceptionnel de 1962 dans le nord-est prend, dans
-cette branche, la forme d’une révision administrative des registres
-nationaux. Les fonctionnaires exigent de familles kurdes les preuves de
-présence que la mobilité de leurs parents, les lacunes des registres et
-parfois le refus d’un notable local rendent impossibles à produire.
-Plusieurs milliers de dossiers deviennent litigieux. La législation sur la
-qualité de citoyen syrien relève du membre. Le droit de circuler avec un
-document de la République relève de la fédération. Chacun renvoie les
-demandeurs à l’autre.
+En 1964, en Syrie, le ministère de l’Intérieur veut mettre les anciens registres de domicile en concordance avec les titres fédéraux de circulation. Des députés de la coalition conditionnent le crédit du nouveau service à une vérification des dossiers incomplets dans le nord-est. Ils invoquent les litiges de tenure et la concurrence pour les emplois municipaux. Une disposition de la loi de crédits adoptée à Damas maintient les titres déjà délivrés et suspend l’examen des nouvelles demandes lorsqu’une commune conteste le domicile.
+
+La charge de la preuve retombe surtout sur des familles kurdes dont les registres sont incomplets ou dont les parents ont travaillé des deux côtés de la frontière. Les intéressés gardent un recours et l’administration fédérale peut intervenir sur la validité d’un titre de circulation. Elle ne peut inscrire elle-même une famille au registre syrien. Le retard des guichets devient une frontière intérieure.
 
 Selim, un commis aux écritures dont le père a fait les moissons des deux
 côtés de la frontière, a terminé son service dans une unité territoriale.

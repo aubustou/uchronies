@@ -16,3 +16,6 @@
 Le pacte accepté par Nasser, le Conseil des États paritaire et la cour arbitrale de Damas relèvent de l’uchronie. Les règles budgétaires, l’issue parlementaire de la crise de 1961 et la réunion parisienne de 1978 sont des extrapolations. Naïm et Huda al-Khatib, ainsi que les scènes de guichet et d’atelier, sont fictifs.
 
 Les dates de naissance de Michel Aflak et d’Akram Hourani varient selon les références biographiques. Elles sont laissées ouvertes dans leurs fiches.
+
+- Département d’État américain, [mémorandum du 25 janvier 1958, FRUS XIII, document 187](https://history.state.gov/historicaldocuments/frus1958-60v13/d187). Le document rapporte les conditions centralisatrices de Nasser et ses préoccupations concernant l’armée syrienne et les communistes. L’offre de dernière minute d’Al-Assali est fictive.
+- HCR, [dossier sur les réfugiés et la nationalité en Syrie](https://data.unhcr.org/en/documents/download/86737#page=53). Le recensement historique d’Al-Hasakah fut ordonné en 1962, après la sécession. La vérification administrative de 1964 et son recours relèvent de la fédération fictive.
