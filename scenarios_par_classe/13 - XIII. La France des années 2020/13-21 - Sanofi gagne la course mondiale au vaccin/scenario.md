@@ -51,9 +51,12 @@ Le vendredi 6 novembre 2020, à Marcy-l’Étoile, dans la métropole de Lyon,
 Sanofi reçoit les conclusions du comité indépendant qui surveille l'essai
 de son vaccin à ARN. Dans cette branche, le programme arrive à cet examen
 avec un dossier clinique déjà exploitable et un premier lot représentatif
-de la production. C'est l'écart posé par le scénario. L'avance suppose de
-condenser de plusieurs mois le parcours du candidat réel, dont l'annonce
-d'octobre ne portait que sur le préclinique.
+de la production. C'est l'écart posé par le scénario. Au printemps, Sanofi
+et Translate Bio ont lancé les essais cliniques sans attendre la fin des
+études précliniques, sur un protocole unique qui enchaîne les phases, et
+fabriqué le premier lot à leurs risques pendant le recrutement. L'avance
+condense ainsi de plusieurs mois le parcours du candidat réel, dont
+l'annonce d'octobre ne portait que sur le préclinique.
 
 Le comité relève 8 cas symptomatiques chez les vaccinés et 85 dans le
 groupe placebo, pour des groupes de taille comparable. Il recommande
