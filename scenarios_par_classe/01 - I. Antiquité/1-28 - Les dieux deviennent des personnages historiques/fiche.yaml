@@ -10,8 +10,8 @@ source_idee:
   auteur: moi
 premisse_complete: Leurs temples deviennent des musées, des tribunaux ou des monuments civiques.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: I
@@ -19,3 +19,27 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - empire-romain
+    - administration-imperiale-romaine
+    - armee-romaine
+    - eglises-de-gaule
+    - royaume-burgonde
+    - royaume-wisigoth
+    - francs
+    - royaumes-merovingiens
+    - france
+  lieux:
+    - thessalonique
+    - constantinople
+    - rome-ville
+    - alexandrie
+    - andrinople
+    - gaule
+    - autun
+    - lyon
+    - saone
+    - arles
+    - afrique
+    - provence

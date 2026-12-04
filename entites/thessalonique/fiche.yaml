@@ -1,0 +1,8 @@
+schema_version: 1
+slug: thessalonique
+nom: Thessalonique
+type: lieu
+alias:
+  - Salonique
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Thessalonique
