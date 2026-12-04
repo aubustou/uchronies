@@ -1,0 +1,8 @@
+# Sources
+
+- Ministère de la Culture, [création de la Maison des cultures du monde](https://www.culture.gouv.fr/nous-connaitre/decouvrir-le-ministere/histoire-du-ministere/ministere-de-la-culture-60-ans-d-action-en-500-dates/mardi-26-octobre-1982-Maison-des-cultures-du-monde) et [archives de la Maison sur son implantation boulevard Raspail](https://www.maisondesculturesdumonde.org/media/mcm/188444-2016-20e-fi-dossier-presse.pdf#page=3). Repères sur l’institution qui accueille la rencontre fictive.
+- Legacy Recordings, [discographie de Suprême NTM](https://www.legacyrecordings.fr/supreme-ntm/), et [biographie officielle du groupe](https://www.supreme-ntm.com/biographie/). Repères sur les quatre albums et les retrouvailles de 2008. Les arrangements, crédits et collaborations décrits dans le scénario sont imaginés.
+- Légifrance, [décret n° 2005-1386 du 8 novembre 2005](https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006052666/). Le texte déclare l’état d’urgence à partir du 9 novembre à zéro heure. Les annulations d’ateliers appartiennent au récit.
+- UNESCO, [décision 5.COM 6.31](https://ich.unesco.org/en/decisions/5.COM/6.31) et [notice de l’art traditionnel du khöömei mongol](https://ich.unesco.org/fr/RL/l-art-traditionnel-du-khoomei-mongol-00396). Repères sur la transmission et l’inscription de 2010. La reconnaissance documente une tradition mongole et ne découle pas des échanges imaginés dans le scénario.
+
+- BnF, [notice d’autorité de Trần Quang Hải](https://catalogue.bnf.fr/ark:/12148/cb12099230z), et [hommage de l’ICTM](https://www.ictmusic.org/sites/default/files/documents/bulletins/151-ICTM-Bulletin-Jan-2023-good.pdf#page=4), sur son travail ethnomusicologique et l’enseignement du chant diphonique.

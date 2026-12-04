@@ -45,6 +45,10 @@ programmes officiels, leurs médiateurs et leur public.
 
 ## La divergence
 
+Batmönkh Tseren, Solongo Enkh, Nadia, Laurent Vasseur et Saruul Davaasüren
+sont des personnages fictifs. La rencontre parisienne et ses suites
+appartiennent à cette branche.
+
 Le jeudi 24 novembre 1988, dans cette histoire, une visite de musiciens
 mongols à la Maison des cultures du monde comporte une rencontre en fin
 d’après-midi au théâtre de l’Alliance française, boulevard Raspail. Une
