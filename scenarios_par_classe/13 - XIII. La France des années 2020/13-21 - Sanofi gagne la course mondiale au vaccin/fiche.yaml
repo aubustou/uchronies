@@ -13,8 +13,8 @@ premisse_complete: 'En novembre 2020, Sanofi met au point le premier vaccin à A
 
   Emmanuel Macron promet d’en faire un « bien public mondial », mais Bercy, l’armée et les actionnaires de Sanofi veulent réserver les premières doses aux alliés et aux secteurs stratégiques. La puissance française des années 2020 ne repose plus sur le nucléaire, mais sur la chaîne du froid.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -23,3 +23,42 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - afrique-du-sud
+  - agence-europeenne-des-medicaments
+  - allemagne
+  - assemblee-nationale
+  - assurance-maladie
+  - biontech
+  - cgt
+  - commission-europeenne
+  - covax
+  - etats-unis
+  - france
+  - gsk
+  - organisation-mondiale-de-la-sante
+  - pfizer
+  - presidence-de-la-republique-francaise
+  - quai-dorsay
+  - rassemblement-national
+  - royaume-uni
+  - sanofi
+  - senegal
+  - service-de-sante-des-armees
+  - translate-bio
+  - tresor-francais
+  - union-africaine
+  - union-europeenne
+  lieux:
+  - aeroport-paris-charles-de-gaulle
+  - bercy
+  - berlin
+  - bruxelles
+  - dakar
+  - gueret-france
+  - lyon
+  - marcy-letoile
+  - palais-de-l-elysee
+  - paris
+  - rhin

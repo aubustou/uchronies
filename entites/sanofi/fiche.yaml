@@ -1,0 +1,8 @@
+schema_version: 1
+slug: sanofi
+nom: Sanofi
+type: entreprise
+alias:
+- Sanofi Pasteur
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sanofi
